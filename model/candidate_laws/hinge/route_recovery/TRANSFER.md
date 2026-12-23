@@ -83,6 +83,25 @@ The same fraction follows for all four three-input preparations. Equal odds fail
 
 This tests the distinction behind [compatible balance](../PROJECTION.md) on a different apparatus. Pooling **both** outputs preserves the share by addition, since each ring returns ten times its input weight across the two signs. Preserving it in a sequence of **single reported** outputs is an extra requirement. The wave has yet to supply those reports. No probability in the issued service has been inferred from observing a choice here.
 
+## Can changing the other ring remove the ambiguity?
+
+Yes, under one further condition which can be tested across preparations. **Fix the input on one ring. Switching the other ring on or off must preserve the first ring's mean contribution for each sign separately.** Apply the same rule with the rings exchanged. The selected words on either ring already stay unchanged under this switch in all 24 separated settings. A rule for keeping just one sign could break this independence.
+
+Here is the proposed test. Count one unit per active input. On a trial that reports plus, allocate these units between the rings by their shares of the plus output. Count zero towards plus on a minus trial. Do the reverse for minus. Keep every trial. This normalization and the independence requirement are additional premises about a reader. They are testable with each sign frequency measured separately.
+
+Let $n$ be the total number of active inputs, $n_i$ the number on ring $i$, and $s_i^\pm$ its two measured shares. Write $p$ for the unknown plus fraction with both rings active and $p_i$ for the fraction with only ring $i$ active. The requirement is
+
+$$
+n p s_i^+ = n_i p_i,\qquad
+n(1-p)s_i^- = n_i(1-p_i).
+$$
+
+Adding them recovers the hidden-share constraint above. The four three-input runs thus fix $p=23/30$ without using a sign frequency. In the example the isolated single needs $3(23/30)(5/23)=1/2$. The isolated double needs $3(23/30)(18/23)/2=9/10$. Giving the double fair odds instead preserves its own hidden share, but its plus contribution drops from $9/5$ to 1 when the other ring is switched off.
+
+The four runs cover every nonblank isolated input. With the isolated fractions known, the plus equation fixes all remaining joint fractions since the active shares are positive. [The solver](weights.py) checks both signs on both rings for all nine joint inputs. The unique solution on the fifteen nonblank inputs equals the normalized squared weights. Neither a probability table nor the memory rule enters the solver.
+
+This gives a falsifier for a proposed mechanism that reports a single sign. A rule may give the right marginal on one preparation and fail after the other ring changes. The test makes no claim that the wave selects a sign or that the marked apparatus already obeys these equations.
+
 ## What error correction would mean here
 
 **Measured recovery.** For inputs $(x,y,0,0)$ either recorded output is $(2x,2y,wy,wx)$. Even without $w$ the first two entries recover $x,y$. The [test](transfer.py) separately extends the measured matrices to complex inputs and checks the following identities. This extension is a calculation on the transfer.

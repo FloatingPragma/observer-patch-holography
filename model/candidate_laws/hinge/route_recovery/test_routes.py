@@ -1,5 +1,6 @@
 """Adversarial controls and replay of the exact Hinge records."""
 
+from fractions import Fraction
 from pathlib import Path
 from hashlib import sha256
 import json
@@ -7,6 +8,7 @@ import json
 import numpy as np
 import pytest
 
+from .weights import infer_fractions
 from .. import law
 from ..run import targets
 from ..screen import Screen
@@ -207,6 +209,18 @@ def test_balance_requires_the_measured_replies():
     out, _ = blocks.read_lanes(s, selected, rows, 2)
     assert out[7].tolist() == [[2, 3, 3, 1], [2, 1, 1, -1]]
     blocks.check_balance(blocks.INPUTS, out, blocks.LABELS)
+    rates = infer_fractions(blocks.INPUTS, out, blocks.LABELS)
+    assert (rates[1], rates[6], rates[7]) == (
+        Fraction(1, 2),
+        Fraction(9, 10),
+        Fraction(23, 30),
+    )
+    # Reversing the isolated double preserves its hidden share but changes
+    # its local replies relative to those in the three-input preparation.
+    changed = out.copy()
+    changed[6] = out[6, ::-1]
+    with pytest.raises(AssertionError):
+        infer_fractions(blocks.INPUTS, changed, blocks.LABELS)
     out[7] = out[7, ::-1]
     with pytest.raises(AssertionError):
         blocks.check_balance(blocks.INPUTS, out, blocks.LABELS)
