@@ -17,11 +17,11 @@ NEXT = range(23126001, 23126513)
 TRANSVERSE = ("ordinary", "direct", "rotated")
 
 
-def settled(mesh, desk, seed, arm):
+def settled(mesh, desk, seed, arm, *, alternative=Biased):
     if arm == "ordinary":
         sensor = None
     elif arm in TRANSVERSE:
-        sensor = Biased(desk, seed, rotate=arm == "direct")
+        sensor = alternative(desk, seed, rotate=arm == "direct")
     elif arm in ARMS:
         sensor = Probe(desk, seed, rotate=arm == "turned")
     else:

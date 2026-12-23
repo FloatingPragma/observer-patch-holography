@@ -24,6 +24,10 @@ The [general calculation](BALANCE.md) uses two changes to the first question. On
 
 The [intermediate bias test](biased.py) uses 512 fresh bookings from 23126001 through 23126512. The manifest SHA-256 is `211f834c274ae91d048aee14561be34d7730be7308623044fa9827f52f14fc19`. All 6,144 preparations agree across the three settled runs per booking, covering every pair 20 to 81 times. For parallel inputs each changed detector gave the three counts 67, 14 and 0, and for opposite inputs 0, 0 and 23. The two special inputs have the same probabilities across the change. The full [panels](intermediate.json) distinguish the transverse orientations. The log likelihood ratios in favour of the assigned setting are 1,803.68 and 1,762.48, each above the threshold $\log(1000)$. These test the two specific orientations against each other. They cannot exclude all other detectors. To replay, append `--biased` to both generation and reading commands with a fresh RUN directory.
 
+### Removing the analogue threshold
+
+The [binary version](SIGNS.md) accesses each prepared port through signs only. It steers probes to bracket each decision. Rerunning the last two settings in both orders gave the same complete deliveries on all 1,024 settlements. Compare the two detectors with `python -B -m model.candidate_laws.return_probe.binary "$RUN"` after generating the intermediate-bias panel. This removes the analogue output requirement while retaining the extra control of probe directions.
+
 ## Replay
 
 ~~~sh

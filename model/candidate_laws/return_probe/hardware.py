@@ -23,8 +23,8 @@ def turn(beam, axis):
     return tuple(amplitude * n - x for x, n in zip(beam, axis, strict=True))
 
 
-def agree(random, first, second, mirror=None):
-    """Enclose two uniform ball points and refine until all decisions separate."""
+def balls(random):
+    """Enclose two uniform ball points. Iterate to refine any undecided sign."""
     bits = 0
     prefixes = [[], []]
     while True:
@@ -44,20 +44,25 @@ def agree(random, first, second, mirror=None):
                         prefix.clear()
                         continue
                     if 0 < radius < 1:
-                        p = first(beam)
-                        samples.append((p * p / radius, p, beam))
+                        samples.append(beam)
                     break
             if len(samples) != 2:
                 continue
-            x, y = samples
-            if not (x[0] > y[0] or y[0] > x[0]):
-                continue
-            _, p, beam = x if x[0] > y[0] else y
-            if mirror is not None:
-                beam = turn(beam, unit_axes()[mirror])
-            product = p * second(beam)
-            if 0 not in product:
-                return bool(product > 0)
+            yield samples
+
+
+def agree(random, first, second, mirror=None):
+    for pair in balls(random):
+        x, y = [(first(beam) ** 2 / dot(beam, beam), beam) for beam in pair]
+        if not (x[0] > y[0] or y[0] > x[0]):
+            continue
+        _, beam = x if x[0] > y[0] else y
+        p = first(beam)
+        if mirror is not None:
+            beam = turn(beam, unit_axes()[mirror])
+        product = p * second(beam)
+        if 0 not in product:
+            return bool(product > 0)
 
 
 def question(random, left, right, axis, *, rotate):
