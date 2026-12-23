@@ -91,3 +91,34 @@ def test_closed_check_space(level):
     assert binary_rank(vertices) == s.n_corners - 1
     assert binary_rank(faces) == s.n_homes - 1
     assert binary_rank(vertices) + binary_rank(faces) == 3 * s.n_homes // 2
+
+
+def test_late_reports():
+    from . import late_votes
+
+    expected = json.loads(Path(__file__).with_name("late_votes.json").read_text())
+    for i, root in enumerate((0, 12)):
+        value = late_votes.run(i, root, 14130264 + i)
+        if value != expected[i]:
+            pytest.fail(f"Exact receipt mismatch on Level {i}: {value!r}")
+        assert value["minimum"] == 6
+        s = Screen(i)
+        u, v = value["side"]
+        h, k = s.slot(u, v)
+        pair = [h, s.across[h, k]]
+        assert value["support"] == sorted({*pair, *s.across[pair].ravel()})
+
+
+def test_late_signs_and_unknown_report():
+    from itertools import product
+    from .late_votes import reports
+
+    for own, d, e, f in product(range(3), repeat=4):
+        for signs in product((-1, 1), repeat=3):
+            lanes = 3 * np.array(signs) * (np.array([d, e, f]) + 3)
+            assert (
+                reports(np.array([(own + 3) % 4]), lanes[None] % 16)[0]
+                == own + 3 * d + 9 * e + 27 * f
+            )
+    with pytest.raises(ValueError, match="Invalid local residue"):
+        reports(np.array([0]), np.array([[0, 1, 4]]))

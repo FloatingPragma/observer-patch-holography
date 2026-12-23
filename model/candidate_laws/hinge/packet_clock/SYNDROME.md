@@ -39,6 +39,18 @@ For each pilot take settled signs from the first reports. Test the blank and eve
 
 The last column uses the additional promise of one side fault, and first reports with home 0 removed. First delivery signs identify the settled signs because launch counts are positive. The other endpoints supply the three lost signs. Undo the inferred repair path and the one corrupted side. Compare every sign with the pilot only afterwards. A general opening path cannot be recovered from its endpoints alone. The tests also compare all distances directly on three further trees with reversed priority. The detector uses a collective comparison. Its exhaustive dictionary is for small screens. No local protocol for assembling the reports is assumed to have run.
 
+## 2a and 2b · Five erased homes or two wrong home reports
+
+A second local comparison gives a stronger code. Keep the same promise and tree. Let a home choose **any positive multiple of sixteen** of its own complete groups. Send the low two bits of one word there and the low four bits of each of the next three incoming words. These two groups can be at different positions for different homes. They need a known residue class from release.
+
+The [packet matrix](../REVERSALS.md#1--what-the-repair-preserves) satisfies $T^4=I\bmod 4$. Squaring twice gives $T^{16}=I\bmod16$. The first word therefore gives the home's own count. On the next delivery each word is congruent to $\pm3(3+d)$ modulo sixteen where $d$ is the **sender's** incident count. The smaller of the two opposite residues is respectively $7,4,1$ for counts $0,1,2$. Hence one home can report the counts at itself and its three neighbours without reading any sign table.
+
+Treat the four decoded counts at one address as a single report. If the original count vectors differ on a set $S$, the reports differ on exactly its closed neighbourhood. There are at least two homes in $S$. Two adjacent homes together have six in their closed neighbourhoods since the dual graph has no triangle. Two nonadjacent ones have at least seven since they share at most one neighbour. A second common neighbour would make a four-cycle. The cut argument above excludes both short cycles. The blank and a single tree side attain six. Thus the new minimum distance is **exactly six**.
+
+Nearest matching corrects $e$ wrong reports and $s$ known erasures whenever $2e+s<6$. Indeed, two messages fitting the same readings could differ only on the union of their two error sets and the erasures. The sharp failures include deleting all six distinguishing reports or substituting three of them to give a tie. Faults here concern copies of the decoded reports after delivery. A damaged calibration or changing what a home sends during the repair is outside this guarantee.
+
+The [second replay](late_votes.py) uses the same preparations with new pilots. Even addresses read at 16 and 17, odd ones at 32 and 33. The [receipts](late_votes.json) cover four pilot deliveries followed by 33 deliveries per opening in the order below. Comparing all 2,211 pairs of Level 0 messages and 371,091 pairs on Level 1 gives minimum distance six on each screen. At every opening we tested one set of five deletions and one set of two substitutions plus a deletion. On Level 1 the sharp example compares the blank with failed votes at 0 and 12. Exactly homes 0, 3, 4, 7, 8 and 12 distinguish those two messages. The test removes their first five reports, or adds one modulo 81 to the first two packed reports and removes the third. The guarantee for arbitrary placements is the distance proof.
+
 ## Why the standard closed surface code needs more
 
 As a **comparison only**, put one qubit on each side and impose a product of $Z$ at each corner and a product of $X$ on the sides of each home. This is the closed [surface code](https://arxiv.org/abs/quant-ph/0110143) with the two bases named in the order of the vote test. Its two types of checks overlap on zero or two sides. With $E$ sides and $F$ homes the corner and home checks have ranks $V-1$ and $F-1$. Indeed the binary incidence matrix of a connected graph has only the all-rows dependency, and both graphs are connected. The ranks add because the two Pauli types are independent. Euler's identity gives $V+F-2=E$. The simultaneous fixed sector has dimension one.
@@ -51,7 +63,8 @@ Hinge itself computes the vote repair and sends integer packets. This comparison
 
 ~~~sh
 python -B -m model.candidate_laws.hinge.packet_clock.syndrome
+python -B -m model.candidate_laws.hinge.packet_clock.late_votes
 python -B -m pytest -q model/candidate_laws/hinge/packet_clock/test_syndrome.py model/candidate_laws/hinge/test_reversal_readout.py
 ~~~
 
-Each SHA-256 covers the concatenated compact JSON arrays of four deliveries, with each delivery flattened in home and lane order. The pilot comes first, then the blank, then pairs in lexicographic order. The [independent checks](test_syndrome.py) include the binary ranks on Levels 0 through 2.
+Each original SHA-256 covers the concatenated compact JSON arrays of four deliveries, with each delivery flattened in home and lane order. The pilot comes first, then the blank, then pairs in lexicographic order. The [independent checks](test_syndrome.py) include the binary ranks on Levels 0 through 2.

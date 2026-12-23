@@ -83,23 +83,23 @@ def trials(code, words):
     return count
 
 
-def release(s, op, root, digest):
+def release(s, op, root, digest, steps=4):
     signs, _, counts = law.settle_one_by_one(s, op, root=root)
     check, _, start = law.settle(s, op, root=root)
     if not np.array_equal(signs, check) or not np.array_equal(counts, start):
         raise ValueError("Repair replay")
     wiring = law.wiring(s, signs)
     words = law.start(s, counts).ravel().tolist()
-    other = law.start(s, start)
+    other = law.start(s, start).astype(object)
     book = []
-    for _ in range(4):
+    for _ in range(steps):
         words = law.step_one_by_one(*wiring, words)
         other = law.step(s, check, other)
         if words != other.ravel().tolist():
             raise ValueError("Wave replay")
         book.append(words)
     digest.update(json.dumps(book, separators=(",", ":")).encode())
-    return np.array(book, dtype=np.int64).reshape(4, -1, 3)
+    return np.array(book, dtype=object if steps > 4 else np.int64).reshape(steps, -1, 3)
 
 
 def run(level, root, seed):
