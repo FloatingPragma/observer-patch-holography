@@ -48,7 +48,11 @@ def release(level, seed, steps, root=0, reverse=False, straight=False):
     """Execute every local send. Only external receipts enter the books."""
     s = Screen(level)
     rank = np.arange(s.n_corners)[::-1] if reverse else None
-    opening = law.opening(s, seed)
+    return prepared(s, law.opening(s, seed), steps, root, rank, straight)
+
+
+def prepared(s, opening, steps, root=0, rank=None, straight=False):
+    """Same local execution on an explicitly prepared opening."""
     signs, (edges, slots), _ = law.settle_one_by_one(s, opening, root=root, rank=rank)
     check = checked(s, opening, root, rank, straight)
     counts = [[2] * 3 for _ in range(s.n_homes)]
