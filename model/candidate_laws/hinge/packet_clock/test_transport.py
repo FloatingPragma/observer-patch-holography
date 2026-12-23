@@ -1,13 +1,14 @@
 """Audit the recorded comparisons and check both spatial bounds independently."""
 
 from fractions import Fraction
+from itertools import combinations
 import json
 from pathlib import Path
 
 import numpy as np
 import pytest
 
-from . import erasure, front, motion
+from . import collar, erasure, front, motion
 
 
 def saved(name):
@@ -44,6 +45,26 @@ def test_no_hidden_launch():
             assert answer["cases"] == 73
             assert answer["mod9"] == ([3] if q == 3 else [4, 5])
     assert counts == {3, 4, 5}
+
+
+def test_sparse_record():
+    record = collar.collect()
+    assert record == saved("collar")
+    # Independent prediction from the sizes of the two label classes.
+    for k, item in zip((0, 3, 4), record["aperture"], strict=True):
+        assert Fraction(item["carried"]) == Fraction(k, 4)
+        assert Fraction(item["least_error"]) == Fraction(4 - k, 8)
+        assert item["ratios"] == [str(3**k), str(9**k)]
+    for station, d in zip((16363, 15527, 12779), (4, 12, 36), strict=True):
+        report = record["blind"][str(station)]
+        assert report["first"] == d - 2
+        # Every two releases in the same class differ in an even number of settings.
+        for i, j in combinations(range(8), 2):
+            equal = report["groups"][i] == report["groups"][j]
+            delta = report["order"][i] ^ report["order"][j]
+            assert equal == (delta.bit_count() == 2)
+    assert record["raw_errors_in_eight"]["book"][3] == [0, 0, 0]
+    assert record["raw_errors_in_eight"]["book"][0] == [4, 1, 0]
 
 
 def test_local_front():

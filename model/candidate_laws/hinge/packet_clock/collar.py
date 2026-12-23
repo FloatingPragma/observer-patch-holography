@@ -141,6 +141,68 @@ def prefixes(panel, stations):
     return result
 
 
+def partition(books):
+    """Eight unlabeled prefixes from one home. Reject missing or tied groups."""
+    if len(books) != 8:
+        return None
+    cols = list(zip(*books, strict=True))
+    j = next((i for i, c in enumerate(cols) if len(set(c)) > 1), None)
+    if j is None or j + 2 >= len(cols):
+        return None
+    reports = list(
+        zip(cols[j], cols[j + 1], [sum(v) % 9 for v in cols[j + 2]], strict=True)
+    )
+    rare = [[] for _ in reports]
+    for k in range(3):
+        freq = Counter(r[k] for r in reports)
+        if sorted(freq.values()) != [2, 2, 4]:
+            return None
+        for i, r in enumerate(reports):
+            if freq[r[k]] == 2:
+                rare[i].append(k)
+    poles = [i for i, c in enumerate(rare) if len(c) == 3]
+    if len(poles) != 2:
+        return None
+    group = [None] * 8
+    for b, i in enumerate(poles):
+        group[i] = b
+    for i, c in enumerate(rare):
+        if i not in poles:
+            if len(c) != 1:
+                return None
+            k = c[0]
+            match = [group[h] for h in poles if reports[h][k] == reports[i][k]]
+            if len(match) != 1:
+                return None
+            group[i] = 1 - match[0]
+    return j + 1, group
+
+
+def blind(panel):
+    from random import Random
+
+    parity = [bit(row["counts"]) for row in panel]
+    result = {}
+    for home in (16363, 15527, 12779):
+        order = list(range(8))
+        Random(home).shuffle(order)
+        books = [panel[i]["windows"][home] for i in order]
+        t, labels = partition(books)
+        expected = [parity[i] for i in order]
+        assert len({a ^ b for a, b in zip(expected, labels, strict=True)}) == 1
+        for gain in (2, -5, 3):
+            for turn in range(3):
+                changed = [
+                    [tuple(gain * x for x in v[turn:] + v[:turn]) for v in w]
+                    for w in books
+                ]
+                assert partition(changed) == (None if gain == 3 else (t, labels))
+        assert partition([w[: t + 1] for w in books]) is None
+        assert partition([w[: t + 2] for w in books]) == (t, labels)
+        result[str(home)] = dict(first=t, order=order, groups=labels)
+    return result
+
+
 def collect():
     if not __debug__:
         raise RuntimeError("Enable execution checks")
@@ -156,7 +218,7 @@ def collect():
         for i, yes in enumerate((x, y, 1 - x, 1 - y, z, 1 - z)):
             if yes:
                 op = switched(s, op, RING[i], RING[(i + 1) % 6])
-        row, _ = run(net, op, ROOT, panel=True)
+        row, _ = run(net, op, ROOT, panel=True, extra=(16363, 15527))
         words = dict(zip(sorted(net.receivers), row["residues"], strict=True))
         panel.append(
             dict(
@@ -192,6 +254,7 @@ def collect():
         aperture=aperture,
         raw_errors_in_eight=raw_control(panel, stations),
         prefixes=prefixes(panel, stations),
+        blind=blind(panel),
     )
 
 

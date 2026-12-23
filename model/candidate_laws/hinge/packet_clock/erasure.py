@@ -124,7 +124,9 @@ class Stations:
         return answers
 
 
-def run(net, opening, root, rule="hinge", steps=36, compare=False, panel=False):
+def run(
+    net, opening, root, rule="hinge", steps=36, compare=False, panel=False, extra=()
+):
     """Stream full arrivals. No stencil or inferred value enters the run."""
     s = net.s
     goal = targets(s, rule)
@@ -135,7 +137,7 @@ def run(net, opening, root, rule="hinge", steps=36, compare=False, panel=False):
     state = law.start(s, q.astype(object))
     digest = sha256()
     hidden = []
-    windows = {i: [] for i in net.receivers} if panel else {}
+    windows = {i: [] for i in net.receivers.union(extra)} if panel else {}
     for i in range(steps):
         words = law.step_one_by_one(*wire, words)
         digest.update((json.dumps(words, separators=(",", ":")) + "\n").encode())
