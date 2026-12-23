@@ -27,3 +27,28 @@ Start on Level 0 with seed 14130248 and root 0. Check every lane of 25 deliverie
 * For the two-step response also test the mixed term where the coefficient changes across a link. Deleting it leaves both the sum prediction and the predictions in a uniform region unchanged. Use the measured rate field from sums for this comparison.
 
 No clock identification follows from fitting a common finite difference. Compare principal phase frequencies and first arrivals separately. A measured change in local storage would still admit a surface apparatus explanation. Neither a source of stress nor gravity follows.
+
+## 2a and 2b · Reserve a signal which crosses a change of memory
+
+The first estimates agree across all homes of the three Hinge Pairs runs. The control lacks a separate difference estimate at home 1274 of Level 3. Test the travelling response independently. Select the following route using only the graph, tree and contact lengths. The upper row gives the ordered homes. Each lower home is off the path and shares a tree side with the one above it.
+
+~~~text
+193 204 198 199 196 240 216 219 217 222 210 211 208 656
+258 207 265 197 264 243 292 218 294 223 289 209 288 659
+~~~
+
+Use the [threefold apparatus](../hinge_return/BEAM.md) on Level 3, with Hinge Pairs pilot 14130251 and root 0. Put the same changes on all three copies of the path before repair. Mark both ends by reversing their listed sides. In the interior reverse the listed sides at positions in each of the following sets, counting from zero.
+
+~~~text
+{}   {5}   {6}   {5,6}   {4,6}   {5,7}
+~~~
+
+Negate the three opening signs of the first emitter on copy zero and the last emitter on copy one. Keep the third path for the reference. On a separate release leave the two emitter changes out at setting {5}. Execute all 15 arrivals of each release including the return reports for reading the fourteenth mean. Use fresh records for Hinge Corners, with the same pilot seed and apparatus. Use the scalar estimates on the reference copy from means 1 to 8. Retain unidentified rates.
+
+**Predictions before the signals.** Write $b_h$ for the coefficient of the centered first difference, expected to equal $2/d_h$. In each direction take the difference between the reference mean and the probe mean at the receiver, divided by two after calibration. No difference should arrive before 13. At 13 expect the initial triple carried along the unique route with the product of its signs and the factor $\tfrac12\prod_{j=1}^{13}b_j$ in route order. The extra response at 14 should be $K$ applied to this triple times
+
+$$
+\sum_{j=0}^{13}(-1)^{13-j} b_j.
+$$
+
+For the forward probe expect respectively $0,-4/35,4/35,0,8/35,-8/35$. Reverse the direction and all six signs should reverse. On Hinge Corners all six coefficients should vanish. The two single changes should have the same attenuation, and the sum over corners should miss their distinction at 14. The extra reading concerns polarization of a delivered contrast. It need not be a change of the first possible arrival or of physical duration.
