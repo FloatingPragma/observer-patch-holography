@@ -1,0 +1,74 @@
+[
+  {
+    "level": 0,
+    "root": 0,
+    "seed": 14130266,
+    "control": false,
+    "sha256": "c09aeda0d134e408a6952f121862ec82182fa9842d33f6e158baf94cc86a7424",
+    "exposures": 16,
+    "gain": 315,
+    "sides": 30,
+    "rates": {
+      "1/5": 13,
+      "1/7": 6,
+      "1/9": 1
+    },
+    "held": 180,
+    "wrong_slots": 4,
+    "constant_misses": 170
+  },
+  {
+    "level": 1,
+    "root": 12,
+    "seed": 14130267,
+    "control": false,
+    "sha256": "94287768f18998d4aaad1f72fc101f7028346f4a7864346e08e2812647b579e7",
+    "exposures": 32,
+    "gain": 315,
+    "sides": 120,
+    "rates": {
+      "1/5": 41,
+      "1/7": 38,
+      "1/9": 1
+    },
+    "held": 720,
+    "wrong_slots": 26,
+    "constant_misses": 707
+  },
+  {
+    "level": 2,
+    "root": 7,
+    "seed": 14130268,
+    "control": false,
+    "sha256": "f68990c5714281084238e5ddea614ce988464474e48ce43ade24590944b3f159",
+    "exposures": 32,
+    "gain": 315,
+    "sides": 480,
+    "rates": {
+      "1/5": 156,
+      "1/7": 158,
+      "1/9": 6
+    },
+    "held": 2880,
+    "wrong_slots": 103,
+    "constant_misses": 2818
+  },
+  {
+    "level": 3,
+    "root": 5,
+    "seed": 14130269,
+    "control": false,
+    "sha256": "09352f045aa35a6f4e4a34a785680de3fcf9cdd912f4aa691a98a93e4b14b25b",
+    "exposures": 32,
+    "gain": 315,
+    "sides": 1920,
+    "rates": {
+      "1/5": 636,
+      "1/7": 630,
+      "1/9": 14
+    },
+    "held": 11520,
+    "wrong_slots": 374,
+    "constant_misses": 11310
+  }
+]

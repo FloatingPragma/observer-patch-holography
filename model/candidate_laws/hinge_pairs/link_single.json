@@ -1,0 +1,122 @@
+[
+  {
+    "level": 0,
+    "root": 0,
+    "reverse": false,
+    "seed": 14130274,
+    "control": false,
+    "sha256": "4d81ad8c752829b404ee5e915b0384b3479498d747fc83307193b7c7ddaca1a2",
+    "gain": 315,
+    "calibrators": 17,
+    "mixed": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      3,
+      1,
+      3,
+      1
+    ],
+    "rates": {
+      "1/5": 14,
+      "1/7": 4,
+      "1/9": 2
+    },
+    "held": 160
+  },
+  {
+    "level": 1,
+    "root": 12,
+    "reverse": true,
+    "seed": 14130275,
+    "control": false,
+    "sha256": "391680f7dd94dfc38806731c1d459e3555a4dee15b4b3b9a5acfc92695c24ffc",
+    "gain": 315,
+    "calibrators": 77,
+    "mixed": [
+      1,
+      5,
+      3,
+      3,
+      1,
+      3,
+      1,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "rates": {
+      "1/5": 35,
+      "1/7": 36,
+      "1/9": 9
+    },
+    "held": 640
+  },
+  {
+    "level": 2,
+    "root": 7,
+    "reverse": false,
+    "seed": 14130276,
+    "control": false,
+    "sha256": "dacfb934d7dc0c38212bcce18c346cdab9e875a213c427757015d9523b71e040",
+    "gain": 315,
+    "calibrators": 304,
+    "mixed": [
+      5,
+      1,
+      3,
+      3,
+      3,
+      3,
+      1,
+      3,
+      3,
+      3,
+      3,
+      1
+    ],
+    "rates": {
+      "1/5": 170,
+      "1/7": 142,
+      "1/9": 8
+    },
+    "held": 2560
+  },
+  {
+    "level": 3,
+    "root": 5,
+    "reverse": true,
+    "seed": 14130277,
+    "control": false,
+    "sha256": "db21de54cf9d2c7444d13066c06e55f286fb67aab009a0d7745d93461bd36a92",
+    "gain": 315,
+    "calibrators": 1181,
+    "mixed": [
+      3,
+      3,
+      3,
+      3,
+      1,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "rates": {
+      "1/5": 644,
+      "1/7": 612,
+      "1/9": 24
+    },
+    "held": 10240
+  }
+]
