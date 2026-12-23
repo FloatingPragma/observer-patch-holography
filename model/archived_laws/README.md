@@ -6,7 +6,7 @@ The 38 laws and one comparison audit in the inventory preserve the experiments b
 
 ## Earlier experiments retained for reproduction
 
-The five packages in the table and [Rays](#rays-marked-laps) include source, tests, measurements and scorecards. Their original Python imports work through [the compatibility path](../candidate_laws/__init__.py). The [earlier layout of the five](https://github.com/FloatingPragma/observer-patch-holography/tree/e3639d14469daeb1801a6cff83923950168ae26f/model/candidate_laws) preserves the original file paths and bytes for historical receipts. See the [replay instructions](../RESTORED.md) for older dependencies. The 38-law source inventory below covers a separate collection.
+The five packages in the table, [Rays](#rays-marked-laps) and [Return Vote](#return-vote) include source, tests, measurements and scorecards. Their original Python imports work through [the compatibility path](../candidate_laws/__init__.py). The [earlier layout of the five](https://github.com/FloatingPragma/observer-patch-holography/tree/e3639d14469daeb1801a6cff83923950168ae26f/model/candidate_laws) preserves the original file paths and bytes for historical receipts. See the [replay instructions](../RESTORED.md) for older dependencies. The 38-law source inventory below covers a separate collection.
 
 | Law | What the observers compared | What remains open |
 |---|---|---|
@@ -16,13 +16,19 @@ The five packages in the table and [Rays](#rays-marked-laps) include source, tes
 | [Interval Echo](interval_echo/README.md) · [Scorecard](interval_echo/SCORECARD.md) | A memory on each seam changes when loads are repaired. The [union experiment](../experiments/interval_echo_consensus/inventory_effects/README.md#L32) compared combined outcomes. | The test supplies trace weights. The existing OpenWave baseline keeps its original scope. |
 | [Mamenas–Visser](mamenas_visser/README.md) · [Scorecard](mamenas_visser/SCORECARD.md) | A port records a sector while a phase turns within it. The [port experiment](../experiments/mamenas_visser_family_measurements/gauge_symmetry/README.md#L13) resolved twelve response directions. | That resolution required an extra reference. |
 
+### Return Vote
+
+[Law](return_vote/README.md) · [Scorecard](return_vote/SCORECARD.md) · [Original release](https://github.com/FloatingPragma/observer-patch-holography/tree/3341aed7f95614df7cb30467a2765583c32fd956/model/candidate_laws/return_vote)
+
+Two proposals choose a port and two signs at each directed contact. Votes travel around a corner, reversing on a disagreement. A reversal on return or a tied total restarts the corner. The resulting agreement, calibrated continuous response and constrained entropy minimum are documented on 20 and 80 homes. The [pentagon test](return_vote/QUANTUM.md) separates a new sharp measurement from any reading of the completed journal. [Fold](../candidate_laws/fold/README.md) retains the directions needed to compare different settings, at the cost of supplying a preparation and measurement schedule. These candidates have separate evidence.
+
 ### Rays marked laps
 
 [Rays](rays/README.md) · [Scorecard](rays/SCORECARD.md) · [Original package at 623258c91](https://github.com/FloatingPragma/observer-patch-holography/tree/623258c9190d10299685591c4bedaacc00e8ff14/model/candidate_laws/rays) · [Replay and Lean checks](rays/README.md#reproduce)
 
 On a prescribed lap around a vertex, two neighbours select the proposal with the larger absolute projection on the question axis. They agree on a word and pass twelve signs to the next contact, which uses one and replaces the pattern. On the 0, 1, 0 return, observers 9 and 36 can compare the endpoints before the middle answer arrives. The predicted agreement is three in five. Reusing the original pattern gives certainty. The [measured returns](rays/records/returns.json) and [entropy proof](rays/A3.md) preserve this distinction on the marked protocol with its declared crossing reference.
 
-Rays provides a comparison for [Return Vote](../candidate_laws/return_vote/README.md). The marked preparation supplies the questions and starting contacts. With one input and only the twelve successor directions, a detector blind to the opening label [cannot realize every required quantum measurement](rays/EFFECTS.md). The [causal orders](rays/geometry/CAUSET.md) admit both 2+1D and 3+1D fits.
+Rays provides a comparison for [Return Vote](return_vote/README.md). The marked preparation supplies the questions and starting contacts. With one input and only the twelve successor directions, a detector blind to the opening label [cannot realize every required quantum measurement](rays/EFFECTS.md). The [causal orders](rays/geometry/CAUSET.md) admit both 2+1D and 3+1D fits.
 
 ## Find an experiment
 

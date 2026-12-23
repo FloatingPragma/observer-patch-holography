@@ -1,6 +1,6 @@
 # The finite A1 architecture of Return Vote
 
-[Law](README.md) · [Three premises](../../../docs/BASIS.md#the-three-premises) · [Requirements](../REQUIREMENTS.md) · [Checker](architecture.py) · [Controls](test_architecture.py)
+[Law](README.md) · [Three premises](../../../docs/BASIS.md#the-three-premises) · [Requirements](../../candidate_laws/REQUIREMENTS.md) · [Checker](architecture.py) · [Controls](test_architecture.py)
 
 **A1 holds on the specified 20-home and 80-home apparatus and their refinement.** Take the cell, actuator, detector and service protocol as builder choices. The checks below identify their interfaces, the common record at each overlap and the oriented spherical support. This is a finite construction. Selecting an architecture from other possibilities, extending it through level 202 and identifying the final OPH law remain separate questions.
 
@@ -61,8 +61,8 @@ Forward, use the geometric subdivision $j:|K_0|\to|K_1|$ preserving each point o
 The [four archives](records/) for seeds 23123001 and 23123002 provide 2,080 nonempty checkpoints. The checker pins the uncompressed SHA-256 digests, decodes the paired words, checks every prefix against an independent accumulation, compares every local intersection and checks final delivery. Including 200 empty initial checkpoints, the checker compares **27,360 port pages** to the independently restricted book. The three gateways at each home expose only the addresses belonging to the two common corners, even after forwarding. The other nine pages remain empty. A [control](test_architecture.py) that leaks the book to an unused port fails. [Replay](run.py) separately reproduces the archived bytes. From the repository root run
 
 ```sh
-python -m model.candidate_laws.return_vote.architecture
-python -m pytest -q model/candidate_laws/return_vote/test_architecture.py
+python -m model.archived_laws.return_vote.architecture
+python -m pytest -q model/archived_laws/return_vote/test_architecture.py
 ```
 
 The finite incidence and chain checks are executable mathematics with the argument above. The Lean structures state the interface. The identification of this particular federation with that interface is made here.

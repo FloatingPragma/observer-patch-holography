@@ -14,9 +14,9 @@
 
 [Spindle scorecard](unison_spindle/SCORECARD.md) · [Loom control](unison_loom/SCORECARD.md)
 
-### Leading research candidate · Return Vote
+### Leading research candidate · Fold
 
-[Return Vote](return_vote/README.md) lets every home send a vote around its corner. A reversal or tie triggers a new attempt. The same two proposals choose the question and the comparison. This removes the marked opening and supplied questions of [Rays](../archived_laws/rays/README.md). Agreement and the entropy minimum have explicit finite hypotheses. The [quantum test](return_vote/QUANTUM.md) identifies a measurement still missing from the completed journal. [Standard scorecard](return_vote/SCORECARD.md) · [Lean proofs](return_vote/lean/README.md)
+[Fold](fold/README.md) makes a shared sign from two random lines. Earlier comparisons constrain what the same observers can answer next. On two seams they can jointly read two parities that a randomized choice of separate final readings cannot reproduce. The experiment supplies the preparation and the settings. [Return Vote](../archived_laws/return_vote/README.md) retains the stronger autonomous start. [Scorecard](fold/SCORECARD.md) · [Measurements](fold/EXPERIMENTS.md) · [Lean proofs](fold/lean/README.md)
 
 The [archive](../archived_laws/README.md) preserves earlier laws, their scorecards and reproducible comparisons.
 

@@ -96,6 +96,6 @@ the commands and the physical interpretation of the hold open.
 Run from the repository root with the model dependencies installed.
 
 ```sh
-python -m model.candidate_laws.return_vote.screen
-python -m model.candidate_laws.return_vote.instrument
+python -m model.archived_laws.return_vote.screen
+python -m model.archived_laws.return_vote.instrument
 ```

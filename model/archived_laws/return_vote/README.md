@@ -1,5 +1,7 @@
 # Return Vote
 
+**Archived research candidate.** [Fold](../../candidate_laws/fold/README.md) now tests a joint question on retained inputs. Return Vote remains the comparison for autonomous question selection and agreement around a closed corner. The scorecard belongs to the archived release.
+
 [Standard scorecard](SCORECARD.md) · [Executable rule](law.py) · [Calibration and turns](CALIBRATION.md) · [Entropy minimum](A3.md) · [Quantum test](QUANTUM.md) · [Lean proofs](lean/README.md)
 
 **Send every vote around its corner. If a vote returns reversed or the votes tie, try again. Otherwise keep the orientation that changes fewer votes.**
@@ -45,14 +47,14 @@ Observer 3 receives the same signed question at address (6,0) on both screens fo
 From the repository root with the model dependencies installed, run
 
 ```sh
-python -m model.candidate_laws.return_vote.run
-python -m model.candidate_laws.return_vote.architecture
-python -m model.candidate_laws.return_vote.instrument
-python -m model.candidate_laws.return_vote.projection
-python -m model.candidate_laws.return_vote.quantum
-python -m model.candidate_laws.return_vote.run --homes 20 --seed 23123001 --observer 3
-python -m pytest -q model/candidate_laws/return_vote
-bash model/candidate_laws/return_vote/lean/check.sh
+python -m model.archived_laws.return_vote.run
+python -m model.archived_laws.return_vote.architecture
+python -m model.archived_laws.return_vote.instrument
+python -m model.archived_laws.return_vote.projection
+python -m model.archived_laws.return_vote.quantum
+python -m model.archived_laws.return_vote.run --homes 20 --seed 23123001 --observer 3
+python -m pytest -q model/archived_laws/return_vote
+bash model/archived_laws/return_vote/lean/check.sh
 ```
 
 The [replay](run.py) compares newly generated records against the [saved runs](records/). Each file separates the delivered journals from the attempted votes used to audit the calculation. The seeds reproduce these particular trials. The probability proof assumes fresh independent proposals and fair service.
