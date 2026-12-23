@@ -67,6 +67,14 @@ def run(s, seed, rule, steps, perm, blank=False, edge=None):
     base = -np.sign(first[0]).astype(np.int8)
     rotated = base.ravel()[perm]
     setup = base * rotated * rotated.ravel()[perm]
+    return recorded_edge(s, setup, target, steps, digest, None if blank else (h, j))
+
+
+def recorded_edge(s, setup, target, steps, digest, edge):
+    """Disturb at most one tree side. Check every received word and launch."""
+    blank = edge is None
+    if not blank:
+        h, j = edge
     opening = (
         setup
         if blank

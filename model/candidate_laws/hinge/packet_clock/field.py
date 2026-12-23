@@ -7,10 +7,10 @@ from math import isqrt
 import numpy as np
 
 
-def unfold(screen, centre, radius):
+def unfold(screen, centre, radius, *, origin=(0, 0, 0, 0)):
     """Propagate a side colour by cyclic order, giving honeycomb addresses."""
     shifts = ((0, 0), (1, 0), (0, 1))
-    found = {centre: (0, 0, 0, 0, 0)}
+    found = {centre: (*origin, 0)}
     queue = deque([centre])
     while queue:
         h = queue.popleft()
