@@ -53,6 +53,36 @@ The [addresses and receipts](blocks.json) specify the corners and all six homes 
 
 **Loss.** In units of squared input length the two selected outputs together have weight 10. The other lanes from the intervening homes have weight 8 in the same units. The whole second batch has weight 54 after division of all changes by three. Each input changes six initial words, and squared weight grows by nine twice. Thus the selected portion is $5/9$ at the intervening homes and $5/27$ of the whole wave change. Both totals include all signs. No missing lane is silently treated as a failed detection.
 
+## What forces the weights?
+
+This is a deduction from the [two-ring records](blocks.json). Consider the change of a packet from the blank. Suppose its weight depends only on the absolute change, is positive away from zero and vanishes at zero. Add the three lane weights at a home. Require the total in its replies, as delivered to the three neighbours, to be the incoming total times the same gain $g$ at every home and batch. This defines a class of accounting rules. The choice of class is an assumption.
+
+Set the weight of 3 to one and call those of 6, 9 and 12 respectively $b,c,d$. The [reader](weights.py) finds all four comparisons in **each of the 24 separated settings**. It allows permutations and a common sign reversal on input. It uses the actual following deliveries for the last column of numbers.
+
+| Batch | Incoming changes | Absolute reply changes | Required equality |
+|---|---|---|---|
+| 1 | 3, 0, 0 | 3, 6, 6 | $1+2b=g$ |
+| 1 | 3, 3, 0 | 3, 3, 12 | $2+d=2g$ |
+| 1 | 3, −3, 0 | 9, 9, 0 | $2c=2g$ |
+| 2 | 6, 0, 0 | 6, 12, 12 | $b+2d=gb$ |
+
+The first two give $d=4b$. The last then gives $g=9$ since $b>0$. Hence $(b,c,d)=(4,9,16)$. Squared change in units of three is forced on these magnitudes. It also works for arbitrary triplets since the scattering matrix has mutually orthogonal rows of squared length nine. Uniqueness beyond the tested magnitudes is a separate question.
+
+## When does hiding a sign fix its odds?
+
+Use the **share of the first ring** as a comparison. In the input count its fraction of the active inputs. In each output divide its selected weight by the selected weight on both rings. Both rings use the same calibration. This comparison never exchanges the rings and so commutes with the exchange inside each ring. It concerns selected returns. The other lanes are still counted in the loss test above.
+
+For input $(1,1,1,0)$ the first ring has labels 0 and 3. Its initial share is $1/3$. The readouts in units of three are $(2,3,3,1)$ and $(2,1,1,-1)$. Their first-ring shares are $5/23$ and $5/7$. If a reader keeps just one sign on every trial, what fraction $p$ of plus replies would preserve the initial share on average when the sign is hidden?
+
+$$
+p\,\frac5{23}+(1-p)\,\frac57=\frac13
+\quad\Longrightarrow\quad p=\frac{23}{30}.
+$$
+
+The same fraction follows for all four three-input preparations. Equal odds fail. For the other eleven nonblank binary preparations the two shares coincide with the initial share. Even the nine-to-one case below therefore leaves the odds free under this comparison. The [exact replay](blocks.py) tests both outcomes of this distinction using the packet returns.
+
+This tests the distinction behind [compatible balance](../PROJECTION.md) on a different apparatus. Pooling **both** outputs preserves the share by addition, since each ring returns ten times its input weight across the two signs. Preserving it in a sequence of **single reported** outputs is an extra requirement. The wave has yet to supply those reports. No probability in the issued service has been inferred from observing a choice here.
+
 ## What error correction would mean here
 
 **Measured recovery.** For inputs $(x,y,0,0)$ either recorded output is $(2x,2y,wy,wx)$. Even without $w$ the first two entries recover $x,y$. The [test](transfer.py) separately extends the measured matrices to complex inputs and checks the following identities. This extension is a calculation on the transfer.

@@ -196,3 +196,23 @@ def test_shortcuts_and_later_return():
                             scale * transfer.IDENTITY - 21 * w * transfer.EXCHANGE
                         )
                         assert np.array_equal(after[blocks.SINGLES, i], expected)
+
+
+def test_balance_requires_the_measured_replies():
+    s = Screen(1)
+    selected = blocks.layout(s, None, True)
+    target = targets(s, "hinge")
+    rows = np.array(list(blocks.bookings(s, selected, target, 611003, None, sha256())))
+    blocks.check_gain(s, rows)
+    out, _ = blocks.read_lanes(s, selected, rows, 2)
+    assert out[7].tolist() == [[2, 3, 3, 1], [2, 1, 1, -1]]
+    blocks.check_balance(blocks.INPUTS, out, blocks.LABELS)
+    out[7] = out[7, ::-1]
+    with pytest.raises(AssertionError):
+        blocks.check_balance(blocks.INPUTS, out, blocks.LABELS)
+
+    # Spoil one actual reply from home 1 after the first single input.
+    assert sorted(abs(rows[1, 1, 1] - rows[0, 1, 1])) == [0, 0, 3]
+    rows[1, 2, s.across[1, 0], s.back[1, 0]] += 1
+    with pytest.raises(AssertionError):
+        blocks.check_gain(s, rows)

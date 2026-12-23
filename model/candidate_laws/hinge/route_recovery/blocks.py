@@ -13,6 +13,7 @@ from .pairs import change_frame, ring
 from .replay import flip, release, update
 from .routes import observed
 from .transfer import check_transfer, repeated
+from .weights import check_balance, check_gain
 
 LABELS = ((0, 3), (1, 2))
 SINGLES = [1, 2, 4, 8]
@@ -161,6 +162,8 @@ def measure(level, rule, seed, reverse, separated):
     errors = int(np.count_nonzero(read_means(screen, selected, means, 2) != out))
     if separated:
         assert errors == 0
+        check_gain(screen, rows)
+        check_balance(INPUTS, out, LABELS)
     later, _ = read_lanes(screen, selected, rows, 4)
     average = read_means(screen, selected, means, 4)
     matches = [
