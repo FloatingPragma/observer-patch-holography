@@ -5,6 +5,9 @@
 A regular honeycomb of cells has no mode above a fixed band top. A mode above
 it has to hold on to something. This lists the top modes, how many homes each
 spans and how far it sits from the twelve five-home corners.
+
+A floating-point calculation on the settled signs. It is no record of an
+observer, and its output goes to the `analysis` folder beside the run.
 """
 
 import argparse
@@ -16,7 +19,8 @@ import numpy as np
 import scipy.sparse.linalg as spl
 
 from . import law
-from .run import hops, targets
+from .analysis import hops
+from .run import targets
 from .screen import Screen
 from .spectrum import levels, operator
 
@@ -49,7 +53,7 @@ def analyse(level, seed, rule, out, count=96):
         homes_within_hops_of_a_five_home_corner={str(r): int((far <= r).sum()) for r in (0, 2, 4, 8, 16)},
         seconds=round(time.time() - clock, 1),
     )
-    folder = Path(out) / f"level-{level:02d}" / f"{rule}-{seed}"
+    folder = Path(out) / f"level-{level:02d}" / f"{rule}-{seed}" / "analysis"
     folder.mkdir(parents=True, exist_ok=True)
     (folder / "edge.json").write_text(json.dumps(result, indent=1))
     return result

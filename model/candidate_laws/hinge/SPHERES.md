@@ -1,10 +1,17 @@
 # Hinge on larger screens
 
-[Hinge](README.md) · [Scorecard](SCORECARD.md) · [Run script](run.py) · [Frequencies](spectrum.py) · [Band top](edge.py)
+[Hinge](README.md) · [Scorecard](SCORECARD.md) · [Exact run](run.py) · [Check](verify.py) · [Wave analysis](analysis.py) · [Frequencies](spectrum.py) · [Band top](edge.py)
 
 **What this tests.** Substrate: does the repair settle every corner on a refined screen, and which marks does it leave. Observer readings: what a cell reads in the wave that follows, and whether any reading stays in one place. The signed check is not part of these runs. No geometry, clock or particle identity is claimed here.
 
-**Runs.** Opening seed 321, repair tree from corner 0, wave of 2^(L+3) rounds at Level L. Level L has 20·4^L cells. Computed on one AWS machine on 23 December 2026 with [run.py](run.py), [spectrum.py](spectrum.py) and [edge.py](edge.py).
+**Runs.** Opening seed 321, repair tree from corner 0. Level L has 20·4^L cells. Computed on one AWS machine on 23 December 2026.
+
+**How each number was obtained.** Two kinds of results stand on this page, and each is marked.
+
+- **Exact.** The settlement table. The repair was executed one corner at a time, every vote read from the signs as they stood ([`settle_one_by_one`](law.py)). A second computation, from the number of missed votes below each corner, gave the same signs, the same reversed links in the same order and the same counts at every level ([check](verify.py)). Lane parity was checked in integers.
+- **Analysis.** Every other statement about the wave. These come from a floating-point calculation of the wave rule on the settled signs, with every word divided by three each round ([analysis.py](analysis.py), [spectrum.py](spectrum.py), [edge.py](edge.py)). They are calculations on the law. They are no records of an observer.
+
+[run.py](run.py) writes the records of a run: the repair corner by corner and the wave cell by cell in integers of unlimited size, with no floating-point number. A first set of files that stored the wave as floating-point numbers was withdrawn before publication. The data release of exact records is in preparation.
 
 ## A choice the 20-cell law does not make
 
@@ -15,7 +22,7 @@ On 20 cells every corner has five cells. From Level 1 on, all but twelve corners
 
 Both settle. They give different physics, shown below. Which one the law means has to be decided by a requirement of OPH. That decision is open.
 
-## Settlement
+## Settlement (exact)
 
 Every corner reaches its target at every level, under both rules. About half of all corners start off target, and the repair reverses about half of the tree's links.
 
@@ -31,7 +38,7 @@ Every corner reaches its target at every level, under both rules. About half of 
 | 7 | 327,680 | 163,842 | 81,654 | 0 | 81,944 | 49.9 % |
 | 8 | 1,310,720 | 655,362 | 327,996 | 0 | 327,960 | 50.0 % |
 
-Hinge rule. The flat rule gives the same picture (Level 8: 327,360 off target, 327,882 reversed links, 50.0 %). Level 9 is running.
+Hinge rule. The flat rule gives the same picture (Level 8: 327,360 off target, 327,882 reversed links, 50.0 %).
 
 **The repair is a global sweep.** The tree is 3·2^L corners deep (768 at Level 8) and the sweep runs from its leaves to its root. No cell can carry it out from what it sees.
 
@@ -39,12 +46,12 @@ Hinge rule. The flat rule gives the same picture (Level 8: 327,360 off target, 3
 
 ## The wave
 
-- **Reversible.** The sum of squares of all words stays constant to 2 parts in 10^15 through 2,048 rounds at Level 8.
-- **Lane parity.** At every even round, every integer a cell receives has the parity of that cell's count. Checked at every cell through round 32 at every level. It holds on any screen because the wave rule returns each word to its sender modulo 2. It reads the repair mark without the 20-cell detector, which relies on a spectrum of two frequencies that only the 20-cell screen has.
-- **No mass gap.** The lowest frequency falls with the size of the screen under both rules. On the flat rule the lowest value of the wave operator times 2^L is 0.83, 0.90, 0.83, 0.86, 0.84 for Levels 1 to 5.
-- **A fixed speed.** One count placed at one cell spreads at a constant rate that does not depend on the level: the mean distance of its power from the source grows by 0.39 cells per round under the Hinge rule and 0.51 under the flat rule (Levels 7 and 8 agree to 1 %).
+- **Reversible.** In integers the rule is three times a reflection, so the sum of squares of all words grows by exactly nine a round, and the step can be undone ([test](test_hinge.py)). Analysis: with every word divided by three, the sum stays constant to 2 parts in 10^15 through 2,048 rounds at Level 8.
+- **Lane parity (exact).** At every even round, every integer a cell receives has the parity of that cell's count. Checked in integers at every cell through round 32 at Levels 2 to 8, round 16 at Level 1 and round 8 at Level 0. It holds on any screen because the wave rule returns each word to its sender modulo 2. It reads the repair mark without the 20-cell detector, which relies on a spectrum of two frequencies that only the 20-cell screen has.
+- **No mass gap (analysis).** The lowest frequency falls with the size of the screen under both rules. On the flat rule the lowest value of the wave operator times 2^L is 0.83, 0.90, 0.83, 0.86, 0.84 for Levels 1 to 5.
+- **A fixed speed (analysis).** One count placed at one cell spreads at a constant rate that does not depend on the level: the mean distance of its power from the source grows by 0.39 cells per round under the Hinge rule and 0.51 under the flat rule (Levels 7 and 8 agree to 1 %).
 
-## Twelve bound waves under the Hinge rule
+## Twelve bound waves under the Hinge rule (analysis)
 
 A regular screen of six-cell corners has no frequency above a fixed band top (operator value √6 ≈ 2.4495, a turn of 54.74° per round). Under the Hinge rule exactly twelve modes sit above it, at 2.4879 (56.02° per round), one beside each five-cell corner.
 
@@ -69,7 +76,7 @@ Under the Hinge rule about 23 % stays for good, 16 % within two hops, at every s
 
 **Reading.** These are twelve places where a wave stays, fixed to the screen's twelve five-cell corners. They persist and can be read by the cells around them. They do not move, so they are no particles in the sense of the scorecard's OPH-18 or OpenWave's stability row.
 
-## Is there a sign of the Standard Model?
+## Is there a sign of the Standard Model? (analysis)
 
 Looked for in the wave of the settled screen at Levels 0 to 8:
 
@@ -82,4 +89,4 @@ Result: no Standard Model spectrum in the settlement and wave. The spin-1/2 beha
 
 ## Limits
 
-One opening seed. One tree. The wave runs on frozen signs: no repair happens after the settlement, so nothing here tests whether a mark or a bound wave survives further repair. The signed check has not been run on a refined screen. The frequencies of Levels 5 to 7 are the 160 nearest zero.
+One opening seed. One tree. The statements marked analysis await confirmation on the exact records of named cells. The pulse experiments place one count by hand on settled signs, which is a preparation of the calculation and no run of the repair. The wave runs on frozen signs: no repair happens after the settlement, so nothing here tests whether a mark or a bound wave survives further repair. The signed check has not been run on a refined screen. The frequencies of Levels 5 to 7 are the 160 nearest zero.

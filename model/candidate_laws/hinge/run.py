@@ -1,26 +1,34 @@
-"""Settle a screen of a given level and run the packet wave on it.
+"""Settle a screen with the law's own repair and record the packet wave in exact integers.
 
-    python -m model.candidate_laws.hinge.run LEVEL --seed 321 --out runs
+    python -m model.candidate_laws.hinge.run LEVEL --rule hinge --seed 321 --rounds 256 --out runs
 
-Writes one folder per level, rule and seed:
+Nothing in this file is approximated or done in bulk. The repair visits one
+corner at a time (`law.settle_one_by_one`). The wave is computed one home at
+a time (`law.step_one_by_one`) in Python integers, which have no size limit.
+No floating-point number enters a record. Two exact identities are checked
+while the run goes: lane parity at every even round and the sum of squares
+of all words, which grows by exactly nine a round.
 
-    screen.npz      homes (three corners each), across, back, points
+One folder per level, rule and seed:
+
+    screen.npz      homes (three corners each), across, back, points (points serve pictures only)
     opening.npy     the drawn sign at every (home, side number)
     signs.npy       the settled signs
-    reversed.npy    the reversed sides as (home, side number), in write order
+    reversed.npy    the reversed sides as (home, side number), in the order they were written
     deposits.npy    sign writes at every home, 3 + reversals at that home
     observers.npy   the homes whose every receipt is kept
-    words.npy       receipts of those homes, (round, observer, side number), divided by 3 a round
-    exact.npy       the same receipts as integers for the first rounds
-    means.npy       snapshots of the mean receipt of every home
-    rounds.npy      the rounds of those snapshots
-    pulse_*.npz     response to one count at a single home, summed over rings of equal hop distance
-    summary.json    counts and checks
+    words.bin       every receipt of those homes, as integers (read with records.read_words)
+    words.json      layout of words.bin: rounds, bytes per integer in each round, offsets
+    summary.json    counts and the exact checks made during the run
+    manifest.json   size and SHA-256 of every file
 
 `--rule hinge` asks every corner vote to be +1, the 20-home rule read
 literally. `--rule flat` asks -1 at six-home corners and +1 at the twelve
-five-home corners, a labelled control. Level 0 has no six-home corner and the
-two coincide.
+five-home corners. The law as tested on 20 homes does not choose between them.
+
+Not part of these runs: the instrument that delivers every sign and digit as
+a record into both homes' books on the 20-home reference, and the signed
+check. The files hold the signs and integers those records carry.
 """
 
 import argparse
@@ -34,9 +42,6 @@ import numpy as np
 from . import law
 from .screen import Screen
 
-EXACT_ROUNDS = 32
-
-
 def targets(screen, rule):
     t = np.ones(screen.n_corners, dtype=np.int8)
     if rule == "flat":
@@ -44,21 +49,6 @@ def targets(screen, rule):
     else:
         assert rule == "hinge"
     return t
-
-
-def hops(screen, source):
-    """Hop distance of every home from the source homes."""
-    d = np.full(screen.n_homes, -1, dtype=np.int32)
-    front = np.asarray(source, dtype=np.int64)
-    d[front] = 0
-    r = 0
-    while len(front):
-        r += 1
-        nxt = np.unique(screen.across[front].ravel())
-        nxt = nxt[d[nxt] < 0]
-        d[nxt] = r
-        front = nxt
-    return d
 
 
 def observers(screen, count, seed):
@@ -71,44 +61,26 @@ def observers(screen, count, seed):
     return np.concatenate([fixed, drawn])[: min(count, screen.n_homes)]
 
 
-def pulse(screen, signs, home, rounds):
-    """One count at one home. Power of the means on rings of equal hop distance."""
-    dist = hops(screen, [home])
-    words = np.zeros((screen.n_homes, 3))
-    words[home] = 1.0
-    ring = np.zeros((rounds + 1, dist.max() + 1), dtype=np.float64)
-    own = np.zeros(rounds + 1)
-    for t in range(rounds + 1):
-        m = law.means(words)
-        ring[t] = np.bincount(dist, weights=m * m, minlength=ring.shape[1])
-        own[t] = m[home]
-        if t < rounds:
-            words = law.step(screen, signs, words, exact=False)
-    return dict(home=home, ring=ring.astype(np.float32), own=own, shell=np.bincount(dist))
-
-
-def run(level, seed, rule, out, rounds=None, n_observers=4096, snapshots=24):
+def run(level, seed, rule, out, rounds, n_observers=128, check_every=None, progress=0):
     clock = time.time()
     screen = Screen(level)
-    rounds = rounds or 2 ** (level + 3)
     folder = Path(out) / f"level-{level:02d}" / f"{rule}-{seed}"
     folder.mkdir(parents=True, exist_ok=True)
     first = law.opening(screen, seed)
     target = targets(screen, rule)
     wrong_before = int(np.count_nonzero(law.votes(screen, first) != target))
-    signs, (h, k), deposits = law.settle(screen, first, target)
-    parent, order = law.tree(screen)
+    signs, (h, k), deposits = law.settle_one_by_one(screen, first, target)
+    _, order = law.tree(screen)
     reversals = deposits - 3
     odd = reversals % 2 == 1
     summary = dict(
-        law="hinge", rule=rule, level=level, seed=seed,
+        law="hinge", rule=rule, level=level, seed=seed, repair="one corner at a time",
         homes=screen.n_homes, sides=screen.n_sides, corners=screen.n_corners,
         corners_off_target_before=wrong_before,
         corners_off_target_after=int(np.count_nonzero(law.votes(screen, signs) != target)),
         reversed_sides=int(len(h)), tree_depth=len(order) - 1,
         homes_by_reversals=np.bincount(reversals, minlength=3).tolist(),
-        odd_homes=int(odd.sum()), odd_fraction=float(odd.mean()),
-        rounds=rounds, settle_seconds=round(time.time() - clock, 2),
+        odd_homes=int(odd.sum()), rounds=rounds, settle_seconds=round(time.time() - clock, 2),
     )
     np.savez_compressed(
         folder / "screen.npz", homes=screen.homes.astype(np.int32),
@@ -120,64 +92,47 @@ def run(level, seed, rule, out, rounds=None, n_observers=4096, snapshots=24):
     np.save(folder / "reversed.npy", np.stack([h, k], 1).astype(np.int32))
     np.save(folder / "deposits.npy", deposits.astype(np.uint8))
 
-    # The wave from the deposits, as integers while they fit and as fractions throughout.
     who = observers(screen, n_observers, seed)
-    exact = law.start(screen, deposits)
-    words = exact.astype(np.float64)
-    kept = np.zeros((rounds + 1, len(who), 3), dtype=np.float32)
-    kept_exact = np.zeros((EXACT_ROUNDS + 1, len(who), 3), dtype=np.int64)
-    marks = sorted({0, 1, 2, 3, 4, 6, *np.unique(np.geomspace(8, rounds, snapshots - 6).astype(int)).tolist(), rounds})
-    shots = np.zeros((len(marks), screen.n_homes), dtype=np.float32)
-    power = np.zeros(rounds + 1)
-    lanes_hold = True
-    for t in range(rounds + 1):
-        kept[t] = words[who]
-        power[t] = float((words * words).sum())
-        if t in marks:
-            shots[marks.index(t)] = law.means(words)
-        if t <= EXACT_ROUNDS:
-            kept_exact[t] = exact[who]
+    np.save(folder / "observers.npy", who.astype(np.int32))
+    arrives_at, sign = law.wiring(screen, signs)
+    words = [int(q) for q in deposits.tolist() for _ in range(3)]  # a home's first three receipts are its own count
+    parity = [q & 1 for q in words]
+    kept_entries = [3 * int(h) + k for h in who for k in range(3)]
+    check_every = check_every or (1 if screen.n_homes * rounds <= 50_000_000 else 16)
+    power0 = sum(q * q for q in words)
+    widths, offsets, checked = [], [], []
+    with open(folder / "words.bin", "wb") as out_file:
+        for t in range(rounds + 1):
+            kept = [words[i] for i in kept_entries]
+            width = max(1, (max(abs(q) for q in kept).bit_length() + 8) // 8)
+            offsets.append(out_file.tell())
+            widths.append(width)
+            out_file.write(b"".join(q.to_bytes(width, "little", signed=True) for q in kept))
             if t % 2 == 0:
                 # Lane parity: at an even round every receipt has the parity of the home's count.
-                lanes_hold &= bool(np.all((exact & 1) == (deposits & 1)[:, None]))
-            assert np.allclose(exact / 3.0**t, words, rtol=0, atol=1e-9 * max(1, deposits.max()))
-            if t < EXACT_ROUNDS:
-                exact = law.step(screen, signs, exact)
-        if t < rounds:
-            words = law.step(screen, signs, words, exact=False)
-    np.save(folder / "observers.npy", who.astype(np.int32))
-    np.save(folder / "words.npy", kept)
-    np.save(folder / "exact.npy", kept_exact)
-    np.save(folder / "means.npy", shots)
-    np.save(folder / "rounds.npy", np.array(marks, dtype=np.int32))
+                assert all(q & 1 == bit for q, bit in zip(words, parity)), f"lane parity fails at round {t}"
+            if t % check_every == 0 or t == rounds:
+                # The rule is three times a reflection, so the sum of squares grows by exactly 9 a round.
+                assert sum(q * q for q in words) == power0 * 9**t, f"sum of squares fails at round {t}"
+                checked.append(t)
+            if progress and t % progress == 0:
+                print(json.dumps(dict(round=t, bits=max(abs(q) for q in kept).bit_length(), seconds=round(time.time() - clock, 1))), flush=True)
+            if t < rounds:
+                words = law.step_one_by_one(arrives_at, sign, words)
+    (folder / "words.json").write_text(json.dumps(dict(
+        rounds=rounds, observers=len(who), integers_per_round=3 * len(who), byte_order="little", signed=True,
+        bytes_per_integer=widths, offset_of_round=offsets,
+        order="round, then observer in the order of observers.npy, then side number 0, 1, 2",
+    )))
     summary.update(
-        observers=len(who), snapshot_rounds=marks,
-        power_first=power[0], power_last=power[-1],
-        power_drift=float(np.abs(power - power[0]).max() / power[0]),
-        lane_parity_holds_to_round=EXACT_ROUNDS if lanes_hold else -1,
-        wave_seconds=round(time.time() - clock, 2),
+        observers=len(who), wave="one home at a time, Python integers of unlimited size",
+        lane_parity_checked_at_every_even_round_to=rounds - rounds % 2,
+        sum_of_squares_checked_exactly_at_rounds=len(checked), sum_of_squares_first=str(power0),
+        floating_point_used=False, seconds=round(time.time() - clock, 2),
     )
-
-    # One count at one home: beside a five-home corner and as far from one as the screen allows.
-    far = hops(screen, np.nonzero(np.isin(screen.homes, np.arange(12)).any(axis=1))[0])
-    for name, home in (("corner", int(np.nonzero(screen.homes == 0)[0][0])), ("open", int(far.argmax()))):
-        p = pulse(screen, signs, home, rounds)
-        np.savez_compressed(folder / f"pulse_{name}.npz", **p)
-        ring, shell = p["ring"].astype(np.float64), p["shell"]
-        total = ring.sum(axis=1)
-        radius = (ring * np.arange(ring.shape[1])).sum(axis=1) / total
-        late = ring[rounds // 2 :].mean(axis=0)
-        summary[f"pulse_{name}"] = dict(
-            home=home, hops_to_five_home_corner=int(far[home]), farthest_home=int(len(shell) - 1),
-            mean_power_first=float(total[0]), mean_power_last=float(total[-1]),
-            mean_radius_at=[[int(t), float(radius[t])] for t in marks],
-            late_share_within=[[r, float(late[: r + 1].sum() / late.sum())] for r in (0, 1, 2, 4, 8, 16) if r < len(late)],
-            late_share_if_spread_evenly=[[r, float(shell[: r + 1].sum() / shell.sum())] for r in (0, 1, 2, 4, 8, 16) if r < len(shell)],
-        )
-    summary["seconds"] = round(time.time() - clock, 2)
     digests = {}
     for path in sorted(folder.iterdir()):
-        if path.name not in ("summary.json", "manifest.json"):
+        if path.is_file() and path.name not in ("summary.json", "manifest.json"):
             digest = hashlib.sha256()
             with open(path, "rb") as f:
                 for block in iter(lambda: f.read(1 << 22), b""):
@@ -195,6 +150,7 @@ if __name__ == "__main__":
     p.add_argument("--rule", default="hinge", choices=("hinge", "flat"))
     p.add_argument("--out", default="runs")
     p.add_argument("--rounds", type=int)
-    p.add_argument("--observers", type=int, default=4096)
+    p.add_argument("--observers", type=int, default=128)
+    p.add_argument("--progress", type=int, default=0)
     a = p.parse_args()
-    print(json.dumps(run(a.level, a.seed, a.rule, a.out, a.rounds, a.observers), indent=1))
+    print(json.dumps(run(a.level, a.seed, a.rule, a.out, a.rounds or 2 ** (a.level + 3), a.observers, progress=a.progress), indent=1))

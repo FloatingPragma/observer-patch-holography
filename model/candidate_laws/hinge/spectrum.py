@@ -8,6 +8,9 @@ mode with eigenvalue x turns by the angle arcsin(x/3) a round.
     python -m model.candidate_laws.hinge.spectrum LEVEL --rule hinge --out runs
 
 Small levels are solved in full. Larger ones give the modes nearest zero.
+
+A floating-point calculation on the settled signs. It is no record of an
+observer, and its output goes to the `analysis` folder beside the run.
 """
 
 import argparse
@@ -20,7 +23,8 @@ import scipy.sparse as sp
 import scipy.sparse.linalg as spl
 
 from . import law
-from .run import hops, targets
+from .analysis import hops
+from .run import targets
 from .screen import Screen
 
 
@@ -86,7 +90,7 @@ def analyse(level, seed, rule, out, full_up_to=4, nearest=160):
         result["all_levels"] = len(levels(np.sort(pos), 1e-7))
         result["histogram_0_to_3_in_90_bins"] = hist.tolist()
         result["values_squared_integer"] = bool(np.allclose(pos**2, np.round(pos**2), atol=1e-7))
-    folder = Path(out) / f"level-{level:02d}" / f"{rule}-{seed}"
+    folder = Path(out) / f"level-{level:02d}" / f"{rule}-{seed}" / "analysis"
     folder.mkdir(parents=True, exist_ok=True)
     np.savez_compressed(folder / "spectrum.npz", values=values, share=share, centre=centre)
     (folder / "spectrum.json").write_text(json.dumps(result, indent=1))

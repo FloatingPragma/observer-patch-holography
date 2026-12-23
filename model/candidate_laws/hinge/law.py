@@ -8,9 +8,11 @@ both homes of the side. Those counts start a packet wave: a home receives three
 integers, returns to each neighbour twice the sum minus three times what that
 neighbour sent, with the side's sign.
 
-The settlement and the wave are those of the 20-home reference run, with
-every list replaced by an array. `test_hinge.py` replays the two reference
-openings word for word.
+`settle_one_by_one` and `step_one_by_one` execute the repair and the wave as
+stated, one corner and one home at a time, in integers of any size. Published
+records come from them alone. `settle` and `step` compute the same with
+arrays and serve as the independent check (`verify.py`) and for analysis.
+`test_hinge.py` replays the two 20-home reference openings word for word.
 """
 
 import numpy as np
@@ -104,6 +106,55 @@ def settle(screen, signs, target=None, root=0, rank=None):
     return signs, (h, k), deposits.astype(np.int64)
 
 
+def settle_one_by_one(screen, signs, target=None, root=0, rank=None):
+    """The repair as the law states it, one corner at a time.
+
+    Corners are visited from the last one the tree reached back to the first.
+    At each visit the corner's vote is read from the signs as they stand. A
+    corner that misses its target reverses the side toward its parent, which
+    both homes of that side read with opposite sign, and each of the two homes
+    adds one to its count. No vote is predicted and nothing is done in bulk.
+    `settle` computes the same reversals faster; `verify.py` holds the two
+    against each other.
+    """
+    if target is None:
+        target = np.ones(screen.n_corners, dtype=np.int8)
+    parent, order = tree(screen, root, rank)
+    sequence = np.concatenate(order[::-1]).tolist()
+    # The directed steps around every corner: the entries of the sign table its vote reads.
+    flat = screen.homes.ravel()
+    by_corner = np.argsort(flat, kind="stable")
+    first = np.searchsorted(flat[by_corner], np.arange(screen.n_corners + 1)).tolist()
+    by_corner = by_corner.tolist()
+    # The entry a corner reverses: the step of its ring that crosses the side toward its parent.
+    toward = {}
+    if len(order) > 1:
+        children = np.concatenate(order[1:])
+        h, k = screen.slot(children, parent[children])
+        toward = dict(zip(children.tolist(), (3 * h + k).tolist()))
+    twin = (3 * screen.across + screen.back).ravel().tolist()
+    table = signs.ravel().tolist()
+    wanted = target.tolist()
+    count = [3] * screen.n_homes
+    written = []
+    for corner in sequence:
+        vote = 1
+        for entry in by_corner[first[corner] : first[corner + 1]]:
+            vote *= table[entry]
+        if vote != wanted[corner]:
+            assert corner != root, "the targets cannot all be met on this screen"
+            entry = toward[corner]
+            table[entry] = -table[entry]
+            table[twin[entry]] = -table[twin[entry]]
+            count[entry // 3] += 1
+            count[twin[entry] // 3] += 1
+            written.append(entry)
+    settled = np.array(table, dtype=np.int8).reshape(-1, 3)
+    assert np.array_equal(votes(screen, settled), target)
+    written = np.array(written, dtype=np.int64)
+    return settled, (written // 3, written % 3), np.array(count, dtype=np.int64)
+
+
 def start(screen, deposits):
     """Every home's three first receipts are its own count of sign writes."""
     return np.repeat(np.asarray(deposits)[:, None], 3, axis=1)
@@ -121,6 +172,37 @@ def step(screen, signs, words, exact=True):
         out = out / 3
     new = np.empty_like(out)
     new[screen.across, screen.back] = out
+    return new
+
+
+def wiring(screen, signs):
+    """Where every answer goes and with which sign, as plain lists for `step_one_by_one`.
+
+    Entry 3h+k belongs to side number k of home h. The answer of h on that
+    side arrives at entry 3·across+back, the neighbour's own entry for the
+    same side.
+    """
+    return (3 * screen.across + screen.back).ravel().tolist(), signs.ravel().tolist()
+
+
+def step_one_by_one(arrives_at, sign, words):
+    """One round of the packet wave as the law states it, one home at a time.
+
+    `words` is a list of Python integers, three per home, with no limit on
+    their size. A home takes the three integers it received and answers each
+    neighbour with twice their sum minus three times what that neighbour
+    sent, with the sign it reads on that side.
+    """
+    new = [0] * len(words)
+    for i in range(0, len(words), 3):
+        a, b, c = words[i], words[i + 1], words[i + 2]
+        twice = 2 * (a + b + c)
+        answer = twice - 3 * a
+        new[arrives_at[i]] = answer if sign[i] > 0 else -answer
+        answer = twice - 3 * b
+        new[arrives_at[i + 1]] = answer if sign[i + 1] > 0 else -answer
+        answer = twice - 3 * c
+        new[arrives_at[i + 2]] = answer if sign[i + 2] > 0 else -answer
     return new
 
 
