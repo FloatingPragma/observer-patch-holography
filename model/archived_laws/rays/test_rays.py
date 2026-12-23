@@ -15,7 +15,7 @@ from .screen import screens
 
 def test_standard_scorecard():
     text = Path(__file__).with_name("SCORECARD.md").read_text(encoding="utf-8")
-    check_card(text)
+    check_card(text, archived=True)
     assert text.count("| Deferred |") == 31
 
 

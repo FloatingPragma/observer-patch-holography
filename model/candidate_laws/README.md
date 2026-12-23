@@ -14,9 +14,9 @@
 
 [Spindle scorecard](unison_spindle/SCORECARD.md) · [Loom control](unison_loom/SCORECARD.md)
 
-### Candidate · Rays
+### Leading research candidate · Return Vote
 
-[Rays](rays/README.md) passes a twelve-sign comparison from one meeting to the next. A return to the opening question after an adjacent question predicts agreement three times in five. The marked protocol gives finite agreement and an entropy minimum for a declared crossing reference. Its [geometry test](rays/geometry/README.md) exposes a limit of exact round-cap reconstruction under refinement. The final law remains open. [Rays scorecard](rays/SCORECARD.md) · [Lean proofs](rays/lean/)
+[Return Vote](return_vote/README.md) lets every home send a vote around its corner. A reversal or tie triggers a new attempt. The same two proposals choose the question and the comparison. This removes the marked opening and supplied questions of [Rays](../archived_laws/rays/README.md). Agreement and the entropy minimum have explicit finite hypotheses. The [quantum test](return_vote/QUANTUM.md) identifies a measurement still missing from the completed journal. [Standard scorecard](return_vote/SCORECARD.md) · [Lean proofs](return_vote/lean/README.md)
 
 The [archive](../archived_laws/README.md) preserves earlier laws, their scorecards and reproducible comparisons.
 

@@ -1,6 +1,6 @@
 # Rays
 
-**A candidate repair law for marked laps around the vertices of a triangular screen.** Two neighbours compare readings, agree on one word and pass a pattern of twelve signs to the next meeting. This gives a testable probability for a later reading without supplying a Born sampler. The final OPH law remains open. [Unison Spindle](../unison_spindle/README.md) remains the executable reference and [Unison Loom](../unison_loom/README.md) its control.
+**An [archived repair law](../README.md#rays-marked-laps) for marked laps around the vertices of a triangular screen.** Two neighbours compare readings, agree on one word and pass a pattern of twelve signs to the next meeting. This gives a testable probability for a later reading without supplying a Born sampler. The final OPH law remains open. [Unison Spindle](../../candidate_laws/unison_spindle/README.md) remains the executable reference and [Unison Loom](../../candidate_laws/unison_loom/README.md) its control.
 
 [Scorecard](SCORECARD.md) · [Repair](law.py) · [Marked laps](rings.py) · [Calibration](CALIBRATION.md) · [A3 proof](A3.md) · [Effect domain](EFFECTS.md) · [Geometry](geometry/README.md)
 
@@ -57,17 +57,17 @@ Free signs count the coordinates left after merging deterministic repeats and an
 From the repository root use the dependencies in [requirements.txt](../../../requirements.txt) and keep Python assertions enabled. The last command also requires Lake and the [pinned Lean toolchain](../../../Lean/lean-toolchain).
 
 ```sh
-python -m model.candidate_laws.rays.run
-python -m model.candidate_laws.rays.run --seed 23122631 --homes 20 --observer 9
-python -m model.candidate_laws.rays.instrument
-python -m model.candidate_laws.rays.projection
-python -m model.candidate_laws.rays.returns
-python -m model.candidate_laws.rays.geometry.check
-python -m model.candidate_laws.rays.geometry.causet
-python -m model.candidate_laws.rays.stationarity
-python -m pytest -q model/candidate_laws/rays
+python -m model.archived_laws.rays.run
+python -m model.archived_laws.rays.run --seed 23122631 --homes 20 --observer 9
+python -m model.archived_laws.rays.instrument
+python -m model.archived_laws.rays.projection
+python -m model.archived_laws.rays.returns
+python -m model.archived_laws.rays.geometry.check
+python -m model.archived_laws.rays.geometry.causet
+python -m model.archived_laws.rays.stationarity
+python -m pytest -q model/archived_laws/rays
 python -m model.evaluation.scorecard --check
-bash model/candidate_laws/rays/lean/check.sh
+bash model/archived_laws/rays/lean/check.sh
 ```
 
 The first command regenerates all four records and compares the uncompressed bytes with the archived releases. A different integer seed runs a new preparation and prints its hash without writing an archive. The [return experiment](returns.py) uses a shorter path with the same contact and publication rules. It reports sign triples in contact order. On 20 homes the live, single-line and reuse arms gave 590, 567 and 1,024 endpoint agreements in 1,024 trials respectively. On 80 homes the counts were 42, 37 and 64 out of 64. The first 64 indices on the fine screen repeat those of the coarse screen. The single-line and reuse arms are controls. The [Lean checks](lean/check.sh) cover transport, the conditional information projection and sign identities. The link from the physical preparation to these assumptions uses the written proofs and executable checks above.

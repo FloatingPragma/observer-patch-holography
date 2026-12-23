@@ -11,7 +11,7 @@ The [20-home comparison](CAUSET.md) asks which spacetimes fit the order of the 1
 From the repository root run the following with Python 3.10 or later, NumPy and python-flint. [Saved results](check.json) use NumPy 2.3.5 and python-flint 0.9.0. Keep assertions enabled.
 
 ~~~sh
-python -m model.candidate_laws.rays.geometry.check
+python -m model.archived_laws.rays.geometry.check
 ~~~
 
 The [reader](records.py) checks SHA-256 of the uncompressed JSON of all four [ring archives](../records/) for 20 and 80 homes and seeds 23122631 and 23122632. It checks both copies of each word, both 13-coordinate columns and agreement at each common address. The [verifier](check.py) uses only the archives. [Angular bounds](caps.py) use 192-bit Arb interval arithmetic. Floating-point searches choose witnesses. Every required inequality is checked again by enclosure. Last digits of displayed enclosures can vary between builds.

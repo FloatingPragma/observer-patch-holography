@@ -5,9 +5,9 @@ from itertools import pairwise, product
 from math import comb, log2
 import json
 
-from model.candidate_laws.rays.geometry.records import read, SEEDS
-from model.candidate_laws.rays.projection import dot_code
-from model.candidate_laws.rays.run import calibration
+from .geometry.records import read, SEEDS
+from .projection import dot_code
+from .run import calibration
 
 
 def entropy(p):

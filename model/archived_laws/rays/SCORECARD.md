@@ -1,6 +1,6 @@
 # Rays scorecard
 
-**Candidate 1 · Marked laps on 20 and 80 homes.** The final law remains open. [Rule and records](README.md) · [Sign memory](law.py) · [Full release](rings.py) · [Calibration](CALIBRATION.md) · [Entropy argument](A3.md) · [Geometry](geometry/README.md)
+**Archived candidate · Marked laps on 20 and 80 homes.** The final law remains open. [Rule and records](README.md) · [Sign memory](law.py) · [Full release](rings.py) · [Calibration](CALIBRATION.md) · [Entropy argument](A3.md) · [Geometry](geometry/README.md)
 
 Each corner has a prescribed starting contact, path and questions. A receiver counts nonempty additions on its own journal. On the short return, observers 9 and 36 receive the two endpoints before the middle. [Readout and controls](returns.py) distinguish fresh replacement from a reused line. These claims concern classical records, ideal independent proposal streams and the declared reference on fixed programmes. Independent paths may be reordered. Successors consume their own incoming sign patterns.
 
@@ -8,7 +8,7 @@ Each corner has a prescribed starting contact, path and questions. A receiver co
 
 ## Common scorecard
 
-[Requirements and evidence guide](../REQUIREMENTS.md) · OpenWave is deferred until every OPH row closes on this law.
+[Requirements and evidence guide](../../candidate_laws/REQUIREMENTS.md) · OpenWave is deferred until every OPH row closes on this law.
 
 **Start with [A1–A3](../../../docs/BASIS.md#the-three-premises).** Read the [paper’s proof map](../../../flagship/from_observer_consensus_to_standard_physics.tex#L2395) and the [Lean hypotheses](../../../Lean/README.md#what-a-law-has-to-establish) for the intended prediction. Work back from the observer’s prediction to the first unproved hypotheses. Identify which of them the same primitive repair can establish together. In the last column cite a proof about the actual repair or a named observer’s delivered records on a settled sphere. Mark a result conditional when it relies on a supplied input the law must derive, including quantum probabilities and updates.
 

@@ -8,14 +8,14 @@ from pathlib import Path
 
 from flint import arb, arb_mat, ctx
 
-from model.candidate_laws.rays.geometry.caps import (
+from .caps import (
     BITS,
     inner,
     normed,
     solve_labels,
     sumvec,
 )
-from model.candidate_laws.rays.geometry.records import SEEDS, distance, infer, read
+from .records import SEEDS, distance, infer, read
 
 
 def edges(books, graph):

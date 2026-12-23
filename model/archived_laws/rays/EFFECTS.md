@@ -1,6 +1,6 @@
 # A missing measurement in every finite-dimensional representation
 
-[Rays](README.md) · 2a · [Transition proof](A3.md) · [OPH-02](../REQUIREMENTS.md)
+[Rays](README.md) · 2a · [Transition proof](A3.md) · [OPH-02](../../candidate_laws/REQUIREMENTS.md)
 
 **The blind one-input `live` protocol cannot supply the full complex effect domain.** In any common finite-dimensional Born representation of its ideal probabilities, some effect misses the probabilities attainable by native events by at least **0.00815594** on one of four preparations. The event may be chosen to approximate the effect as well as possible, including by external randomization. The conclusion uses neither a qubit dimension assumption nor a choice of Bloch representation.
 

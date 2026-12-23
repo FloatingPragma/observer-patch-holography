@@ -1,6 +1,6 @@
 # Does Rays fill the boundary?
 
-[Candidate](README.md) · [Counting code](stationarity.py) · [Exact counts and checks](records/stock.json) · [Scorecard](SCORECARD.md)
+[Archived law](README.md) · [Counting code](stationarity.py) · [Exact counts and checks](records/stock.json) · [Scorecard](SCORECARD.md)
 
 **The entropy of a record and the logarithm of its exterior completion count balance to first order after conditioning on the total number of aligned crossings.** The unconditioned marked law misses this counting ceiling at all 2,080 nonempty local prefixes of the four programmes. Physical stationarity at fixed proper volume remains open.
 
@@ -69,4 +69,4 @@ If the displayed transfer represents an admissible change of such a ball at the 
 
 Identify the ball and an admissible family of preparations, match volumes independently, and survey the boundary using readings sensitive to the changed signs. Calibrate the gain on another change and reserve the displayed transfer as a prediction. Establish coverage of the admitted variations. The [small-ball curvature and matter arguments](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L2534) additionally need physical clocks and ranges, a first law for the same measured source, comparisons in the required frames and control of the small-ball limit. A causal embedding alone supplies none of these calibrations.
 
-From the repository root, run `python -m model.candidate_laws.rays.stationarity` and compare with [stock.json](records/stock.json).
+From the repository root, run `python -m model.archived_laws.rays.stationarity` and compare with [stock.json](records/stock.json).

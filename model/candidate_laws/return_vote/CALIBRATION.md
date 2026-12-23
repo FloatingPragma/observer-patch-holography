@@ -1,4 +1,4 @@
-# Rays calibration
+# Return Vote calibration
 
 Two neighboring homes can compare their two probe columns after translating
 the twelve port slots into the marked chart. The thirteenth slot travels
@@ -70,6 +70,6 @@ the commands and the physical interpretation of the hold open.
 Run from the repository root with the model dependencies installed.
 
 ```sh
-python -m model.candidate_laws.rays.screen
-python -m model.candidate_laws.rays.instrument
+python -m model.candidate_laws.return_vote.screen
+python -m model.candidate_laws.return_vote.instrument
 ```

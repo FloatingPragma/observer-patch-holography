@@ -101,5 +101,5 @@ The [normal-translation theorem](../../../../paper/recovering_observer_spacetime
 From the repository root with the [geometry dependencies](README.md#replay), run the command below and compare the output with [causet.json](causet.json). The optional flag `--export events.json` writes events, transfers with witness addresses, ordered pairs and positions to a new file. The [standalone explorer](explorer.html) embeds the first release’s coordinates and checks the two relations locally.
 
 ~~~sh
-python -m model.candidate_laws.rays.geometry.causet
+python -m model.archived_laws.rays.geometry.causet
 ~~~
