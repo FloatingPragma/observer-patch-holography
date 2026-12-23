@@ -8,6 +8,7 @@ from math import log, sqrt
 
 from .. import law, play
 from . import boost
+from . import mirror
 from .service import SIGNS, X, Y, Z
 from .test_service import paths
 
@@ -109,3 +110,17 @@ def test_responses():
                     unresolved.add((size, i, k))
     # Preserve the failed detection criterion in the first cohort.
     assert unresolved == {("20", 1, 1)}
+
+
+def test_fresh_mirror():
+    reports = json.loads(mirror.FILE.read_text())
+    assert set(reports) == {"20", "80"}
+    p, means = target(1)
+    for record in reports.values():
+        row = record["counts"]
+        assert len(row) == 16 and sum(row) == mirror.N
+        n, m = boost.closed(row)
+        assert abs(n / mirror.N - p) <= sqrt(log(12000) / (2 * mirror.N))
+        eps = sqrt(2 * log(12000) / n)
+        assert abs(m - means[1]) <= eps < m
+        assert mirror.score(row) >= log(200)
