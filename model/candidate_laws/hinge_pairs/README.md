@@ -20,6 +20,8 @@ On fresh releases observers [recover the entire surface](RINGS.md) as a network 
 
 [Two simultaneous switches](SURVEY.md) can be identified by each of twenty receivers. The finite survey gives three directions under a specified comparison of the switches. Six distinguishable pairs share the same mean position.
 
+[The first changed words](FRONTS.md) at the twelve rings expose cancellation along different routes. On the reserved Level 3 opening, three senders predict another 99 arrival counts. The surface already accounts for them.
+
 ## 1 · What is changed?
 
 On Hinge Corners, fixing the corner votes fixes the whole free transfer up to frame signs. An opening can change the launch but [cannot change that transfer](../hinge_corners/FREQUENCY.md#changing-the-source). Keep the same repair, contact signs, corner correspondence and initial count of writes on the two sides incident to each corner. Change what remains after a reversal.
