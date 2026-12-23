@@ -16,6 +16,7 @@ from .. import law, trial_booking
 from ..electric_response.apparatus import Experiment
 from . import work, work_packets
 from .reaction import rule
+from .first_use import rule as first_use
 from .apparatus import Pair, Challenge
 
 PIN = "b07fd7d1359da63afd2a4ce163e7583ede3d5e72"
@@ -70,6 +71,9 @@ def settle(level, seed, hand, arm, service=None):
         experiment = Experiment(True, 0)
     elif arm == "native":
         experiment = None
+    elif arm == "first":
+        experiment = None
+        allocation = first_use.Allocate(replay=service is None)
     else:
         raise ValueError("Unknown arm")
     return loom.simulate(
@@ -147,6 +151,8 @@ def trial(root, collider, level, seed, hand, arm):
         receive = partial(
             work_packets.receive, reactions=rule.Reaction(rule.PRICES[arm])
         )
+    if arm == "first":
+        receive = partial(work_packets.receive, contacts=first_use.verify)
     receipts = receive(path)[3]
     files = {
         p: sha256((path / p).read_bytes()).hexdigest() for p in trial_booking.FILES
@@ -162,6 +168,8 @@ def cases(scope):
                 yield level, seed, arm
         return
     bookings, arms = {
+        "first": (first_use.BOOKINGS, ("first",)),
+        "forecast": (first_use.FOLLOWUP, ("first",)),
         "reaction": (rule.BOOKINGS, rule.PRICES),
         "transfer": (rule.TRANSFER, rule.PRICES),
         "challenge": (CHALLENGE, SOURCES),
@@ -188,7 +196,7 @@ def run(root, collider, workers, scope="quiet"):
     )
     audit = (
         Path(__file__).with_name("work_delivery.mjs")
-        if scope in ("work", "reaction", "transfer")
+        if scope in ("work", "reaction", "transfer", "first", "forecast")
         else law.HERE / "delivery.mjs"
     )
     subprocess.run(["node", audit, collider, root, scope], check=True)
@@ -200,7 +208,15 @@ if __name__ == "__main__":
     parser.add_argument("collider", type=Path)
     parser.add_argument("--workers", type=int, default=1)
     group = parser.add_mutually_exclusive_group()
-    for scope in ("challenge", "boundary", "work", "reaction", "transfer"):
+    for scope in (
+        "challenge",
+        "boundary",
+        "work",
+        "reaction",
+        "transfer",
+        "first",
+        "forecast",
+    ):
         group.add_argument(
             "--" + scope, action="store_const", const=scope, dest="scope"
         )
