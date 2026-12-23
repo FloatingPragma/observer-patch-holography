@@ -6,6 +6,7 @@ from math import log, sqrt
 import json
 
 from .. import play, law
+from . import matched
 from .service import (
     FILE,
     ARMS,
@@ -60,6 +61,49 @@ def test_native_chart_choices():
         for g in frame:
             assert compose(g, g) == ports
             assert not any(i == j for i, j in enumerate(g))
+
+
+def report_law(arm, controlled):
+    p = dict.fromkeys(matched.KEYS, Q(0))
+    for signs, w in paths(INPUT, script(arm, frames()[0], matched=controlled)):
+        p[signs[-5], *signs[-3:]] += w
+    assert sum(p.values()) == 1
+    return p
+
+
+def test_reset_is_a_cue_and_matching_removes_it():
+    assert report_law("X", False) != report_law("turn X", False)
+    probs = {arm: report_law(arm, True) for arm in ARMS}
+    for a in "XYZ":
+        assert probs[a] == probs["turn " + a]
+    for r in matched.KEYS:
+        assert probs["pass"][r] == sum(probs[a][r] for a in "XYZ") - 2 * probs["XY"][r]
+        for arm in ARMS:
+            assert probs[arm][r] == reference(arm, r)
+
+
+def reference(arm, r):
+    if arm in ("X", "turn X", "pass"):
+        return Q(1 + read(*r), 16)
+    return Q(1, 16)
+
+
+def test_matched_frequencies():
+    eps = sqrt(log(54400) / 4096)
+    records = json.loads(matched.FILE.read_text())
+    assert set(records) == {"20", "80"}
+    for record in records.values():
+        counts = record["counts"]
+        p = matched.products(counts)
+        assert set(p) == set(ARMS)
+        for arm, values in counts.items():
+            assert sum(values) == 2048
+            assert (
+                abs(p[arm] / 2048 - (1 if arm in ("pass", "X", "turn X") else 0.5))
+                <= eps
+            )
+            for n, r in zip(values, matched.KEYS, strict=True):
+                assert abs(n / 2048 - reference(arm, r)) <= eps
 
 
 def test_every_positive_branch():

@@ -51,7 +51,21 @@ All sixteen frequencies are within the planned simultaneous radius 0.089 of thei
 
 The [plan](PLAN.md) fixes the input and seeds. Each SHA-256 covers the ordered binary SHA-256 digests of the full packed questions and deliveries in that order. The first release per arm also runs with reversed service. These are native Python Fold tests.
 
+## Can the reader tell which procedure ran?
+
+**Yes in the original panel.** The helper reset sign was positive with certainty in the single X arm and fair in the hidden X turn. The product correction cancels the effect, but the four signs offered to the reader can distinguish the procedures. The stronger calibration cannot be inferred from that panel.
+
+The [matched service](matched.py) asks the helper X question in every arm. Repeated helper X questions fill empty places. Every history now has nine questions. The reset sign is fair and independent of the concealed choice. The chart controller alone uses the earlier coin. In the exact calculation every one of the sixteen four-sign reports has the same probability under the single reading and its paired turn. The signed reconstruction works separately on **every report**. In the pass, X and X turn arms each positive product pattern has probability 1/8, and each negative pattern is forbidden. Each of the other arms gives every pattern probability 1/16.
+
+| Homes | X | Y | Z | XY | X turn | Y turn | Z turn | Predicted pass | Direct pass |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 20 | 2,048 | 987 | 1,014 | 1,009 | 2,048 | 998 | 1,066 | 2,031 | 2,048 |
+| 80 | 2,048 | 1,055 | 1,016 | 1,030 | 2,048 | 1,033 | 1,018 | 2,059 | 2,048 |
+
+These are positive counts out of 2,048 per arm. The [full cells](matched.json) follow lexicographic sign order, minus first. All 272 frequencies meet the registered simultaneous bound of 0.052 rounded upward. Propagating it gives a radius below 0.259 for the reconstructed fraction. The signed estimate on 80 homes exceeds one by 11/2048. It is left unclipped to expose sampling error. The digests now hash consecutive groups of 256 binary release digests, then hash the group digests in arm and seed order. The first release in each group also runs in the opposite order.
+
 ~~~sh
 python -m model.candidate_laws.fold.transfer.service
+python -m model.candidate_laws.fold.transfer.matched --workers 4
 python -m pytest -q model/candidate_laws/fold/transfer
 ~~~

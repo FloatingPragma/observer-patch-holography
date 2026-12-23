@@ -41,13 +41,14 @@ def fixed(*q):
     return (), (q,)
 
 
-def script(arm, frame):
+def script(arm, frame, *, matched=False):
     if arm not in ARMS:
         raise ValueError(arm)
     plan = [fixed(Z, Z, None)]
+    if matched or arm.startswith("turn"):
+        plan.append(fixed(None, None, X))
     if arm.startswith("turn"):
         # Coin at question 1 is hidden except from the chart controller.
-        plan.append(fixed(None, None, X))
         control = (1,)
         orientations = (frame["XYZ".index(arm[-1])], ports)
     else:
@@ -57,6 +58,9 @@ def script(arm, frame):
         control = ()
         orientations = (ports,)
 
+    if matched:
+        while len(plan) < 4:
+            plan.append(fixed(None, None, X))
     plan.append(fixed(None, None, Z))
     parity = len(plan)
     plan.append((control, tuple((rotate(Z, frame, g), None, X) for g in orientations)))
@@ -75,7 +79,7 @@ def read(reset, tilt, other, last):
     return reset * tilt * other * last
 
 
-def release(g, seed, questions, reverse):
+def reports(g, seed, questions, reverse):
     result = play.play(g, seed, INPUT, questions, reverse)
     rows = run.pack((law.key, q, hist) for q, hist in result)
     assert len(rows) == len(questions)
@@ -86,7 +90,12 @@ def release(g, seed, questions, reverse):
         assert all(pair == (a, b) for _, pair in page)
         assert abs(a[0][12]) == 53
         signs.append(a[0][12] // 53)
-    return read(signs[-5], *signs[-3:]), sha256(run.encode(rows)).digest()
+    return (signs[-5], *signs[-3:]), sha256(run.encode(rows)).digest()
+
+
+def release(g, seed, questions, reverse):
+    results, digest = reports(g, seed, questions, reverse)
+    return read(*results), digest
 
 
 def collect():
