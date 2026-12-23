@@ -184,7 +184,7 @@ def compare(records, pairs):
     return [str(total[2]), *map(str, sides), *map(str, total[3:])]
 
 
-def survey(bench, control, seed, trial=None):
+def survey(bench, control, seed, trial=None, *, choices=None):
     s = bench.s
 
     def run(op, index, length):
@@ -204,9 +204,10 @@ def survey(bench, control, seed, trial=None):
     base = bench.prepare(pilot[0])
     records = {}
     hashes = {}
-    choices = (
-        list(combinations(range(6), 3)) if seed != SEED + 1 else list(panel(MIRROR))
-    )
+    if choices is None:
+        choices = (
+            list(combinations(range(6), 3)) if seed != SEED + 1 else list(panel(MIRROR))
+        )
     for i, mask in enumerate(choices, 1):
         book = run(bench.opening(base, mask, True), i, STOP)
         got, response, samples = bench.read(book, control, True)
