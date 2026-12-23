@@ -12,3 +12,13 @@ Choose the tree sides by incidence. A scan of distance to the fivefold corners a
 4. Predict the other two components and the other endpoint's reading using the first moving component. Check the prediction on both rotated references. Test a mixture of two distinct snapshots and the unaltered preparation. Compare at least two further spatial weights against the dispersion inferred from the local recurrence. Test whether independent directions have the same quadratic leading term at low frequency.
 
 The folded signal is a proposed clock in units of two packet exchanges. The pooling, equal-ordinal cuts, symmetry of the apparatus and common phase law are hypotheses to track. This cannot identify an external duration simply by re-expressing the packet index. A bulk dispersion calculation on an arbitrarily large regular lattice must be distinguished from actual finite-sphere readings. No identification of a massive species follows from a nonzero frequency alone.
+
+## A different measurement after the pilot
+
+At Level 4 the first positive run gives the expected seven pairs in the first rotated comparison at both endpoints. The flat control agrees at the first appointment and differs at the next three. The first unpooled sum forecasts give 38,412 and −7,668. Keep these exploratory readings. Before Level 5 and the second literal opening, add the following independent spatial test.
+
+At one endpoint take the sum of incoming lanes in the regional contrast. Write B for signed incoming adjacency squared plus three times the identity. Apply $54+27B-B^3$ to that sum. The cubic is the multiple of the polynomial of degree at most three which is one and zero at the two branch ends and has derivative zero at both. On the coarse sublattice weight by the signed frame and the first character in the plan. Predict the ratio of the second spatial moment to the zeroth to be
+$$
+\frac{n^2}{27}\begin{pmatrix}2&-1\\-1&2\end{pmatrix}
+$$
+on the even cut numbered $2n$. This is a signed sum. No probability interpretation is intended. Recover $n$ using only the first diagonal entry. Predict the other two entries and all phases at the opposite endpoint, then swap roles. The two readers must be able to discard all receipts from the other class of homes at the cut. The first link signs are available for alignment. Test two unpooled signals, the two rotated comparisons and both endpoints. Remove the cubic term with the linear coefficient adjusted to retain the same endpoint values. Keep any accidental matches. Never give either reader the cut number or its gain. The common launch, cut convention and handoff remain shared assumptions.
