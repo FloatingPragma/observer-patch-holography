@@ -1,0 +1,147 @@
+{
+  "blank": "35cb4d6d1f2350d772b36d24ccd790b132878522cb809d5e93ee801a5a66729b",
+  "runs": {
+    "4-14130160-hinge": {
+      "raw_sha256": "44063d52f4d06cd79234325268d5e1db27523e41a5ccd0087db713062db3d7b1",
+      "centres": [
+        1022,
+        1023
+      ],
+      "patch_size": 316,
+      "conflicts": [
+        0,
+        0
+      ],
+      "counts": {
+        "forecasts": 2,
+        "correct": 2,
+        "without_ring": 0,
+        "mixed_cuts": 6,
+        "cuts": 16,
+        "spatial": 16,
+        "phase": 16,
+        "linear_match": 0,
+        "other_phases": 16,
+        "other_moments": 16
+      }
+    },
+    "4-14130161-hinge": {
+      "raw_sha256": "8f40fb55d2c6ce1659a5d2e97f1480d56eaa25ef396097aecccb309cef906e69",
+      "centres": [
+        1022,
+        1023
+      ],
+      "patch_size": 316,
+      "conflicts": [
+        0,
+        0
+      ],
+      "counts": {
+        "forecasts": 2,
+        "correct": 2,
+        "without_ring": 0,
+        "mixed_cuts": 6,
+        "cuts": 16,
+        "spatial": 16,
+        "phase": 16,
+        "linear_match": 0,
+        "other_phases": 16,
+        "other_moments": 16
+      }
+    },
+    "4-14130161-flat": {
+      "raw_sha256": "bda28beac0d5758d64de51b86e6871bf2d354f0c2adc928e8c39c7cada168ede",
+      "centres": [
+        1022,
+        1023
+      ],
+      "patch_size": 316,
+      "conflicts": [
+        72,
+        72
+      ],
+      "counts": {
+        "forecasts": 2,
+        "correct": 0,
+        "without_ring": 0,
+        "cuts": 16,
+        "spatial": 0,
+        "phase": 4,
+        "linear_match": 0,
+        "other_phases": 0,
+        "other_moments": 0
+      }
+    },
+    "5-14130160-hinge": {
+      "raw_sha256": "800abd62f0c5e3c5e68acaca4c3fdd2cc21f5e855702cd20d8519fbdb4e10ed3",
+      "centres": [
+        4095,
+        4092
+      ],
+      "patch_size": 760,
+      "conflicts": [
+        0,
+        0
+      ],
+      "counts": {
+        "forecasts": 18,
+        "correct": 18,
+        "without_ring": 0,
+        "mixed_cuts": 14,
+        "cuts": 32,
+        "spatial": 32,
+        "phase": 32,
+        "linear_match": 0,
+        "other_phases": 32,
+        "other_moments": 32
+      }
+    },
+    "5-14130161-hinge": {
+      "raw_sha256": "80736f93971edd8a30552a661086b1548c4fb6be2e22df34a80c9a4aef3b0335",
+      "centres": [
+        4095,
+        4092
+      ],
+      "patch_size": 760,
+      "conflicts": [
+        0,
+        0
+      ],
+      "counts": {
+        "forecasts": 18,
+        "correct": 18,
+        "without_ring": 0,
+        "mixed_cuts": 14,
+        "cuts": 32,
+        "spatial": 32,
+        "phase": 32,
+        "linear_match": 0,
+        "other_phases": 32,
+        "other_moments": 32
+      }
+    },
+    "5-14130161-flat": {
+      "raw_sha256": "61d1df255162b62bf36e780c410e413ddaa515ba18e15cccddba8a870597265b",
+      "centres": [
+        4095,
+        4092
+      ],
+      "patch_size": 760,
+      "conflicts": [
+        180,
+        180
+      ],
+      "counts": {
+        "forecasts": 18,
+        "correct": 0,
+        "without_ring": 0,
+        "cuts": 32,
+        "spatial": 0,
+        "phase": 4,
+        "linear_match": 0,
+        "other_phases": 0,
+        "other_moments": 0
+      }
+    }
+  }
+}

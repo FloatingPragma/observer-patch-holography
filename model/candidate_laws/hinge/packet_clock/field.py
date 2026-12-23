@@ -2,6 +2,7 @@
 
 from collections import deque
 from fractions import Fraction as Q
+from math import isqrt
 
 import numpy as np
 
@@ -14,9 +15,9 @@ def unfold(screen, centre, radius):
     while queue:
         h = queue.popleft()
         x, y, side, turn, depth = found[h]
-        if depth == radius:
-            continue
         for k, j in enumerate(screen.across[h]):
+            if depth == radius and j not in found:
+                continue
             colour = (turn + k) % 3
             a, b = shifts[colour]
             a, b = (a, b) if side == 0 else (-a, -b)
@@ -67,8 +68,10 @@ def weights(i, j):
 class Patch:
     def __init__(self, screen, centre, horizon, first):
         # The positive launch makes the outgoing signs opposite the incoming ones.
-        signs = -np.sign(first).astype(np.int8)
         chart = unfold(screen, centre, horizon + 6)
+        signs = -np.sign(first).astype(np.int8)
+        if not signs[list(chart)].all():
+            raise ValueError("Missing sign calibration")
         frame, self.conflicts = align(screen, chart, signs)
         self.ids = np.array(list(chart))
         index = {v: i for i, v in enumerate(self.ids)}
@@ -77,14 +80,22 @@ class Patch:
             [[index.get(j, 0) for j in screen.across[h]] for h in self.ids]
         )
         self.signs = signs[self.ids].astype(object)
+        # Discarded exterior values never enter the interior phase calculation.
+        # For moments, extend the finite contrast by zero through six more hops.
+        self.signs[~np.isin(screen.across[self.ids], self.ids)] = 0
+        self.active = np.array([v[2] == 0 for v in chart.values()])
+        self.moment_forms = np.zeros((4, len(chart)), dtype=object)
         coarse = []
         ring = []
         for h, (x, y, side, _, depth) in chart.items():
-            if side or x % 2 or y % 2 or depth > horizon + 2:
+            if side or x % 2 or y % 2:
                 continue
             i, j = x // 2, y // 2
             g = frame[h] * (-1) ** ((i + j) % 2)
-            coarse.append((index[h], tuple(g * w for w in weights(i, j))))
+            w = g * weights(i, j)[0]
+            self.moment_forms[:, index[h]] = (w, w * i * i, w * i * j, w * j * j)
+            if depth <= horizon + 2:
+                coarse.append((index[h], tuple(g * w for w in weights(i, j))))
             if depth == 4:
                 ring.append((h, g))
         if len(ring) != 6:
@@ -116,7 +127,7 @@ class Patch:
 
     def spectrum(self, words):
         m = words.sum(axis=1)
-        b = self.incoming(self.incoming(m)) + 3 * m
+        b = self.shift(m)
         f = self.forms @ m[self.pick]
         g = self.forms @ b[self.pick]
         return (
@@ -135,9 +146,36 @@ class Patch:
         if not reference:
             raise ValueError("No constant reference")
         # First character has 3*F as its mixed signal, second has 6*F.
-        # Each component carries half the total projection at launch.
+        # Each branch carries half the zeroth moment of the unit launch.
         factors = (1, 1, Q(1, 2), Q(1, 2), 3, 3, 3)
         return tuple(
             (Q(a, reference) * scale, Q(b, 9 * reference) * scale)
             for a, b, scale in zip(now, past, factors, strict=True)
         )
+
+    def shift(self, m):
+        return self.incoming(self.incoming(m)) + 3 * m
+
+    def moments(self, words, cubic=True):
+        """One component of the incident field. No inverse, clock or frequency input."""
+        m = words.sum(axis=1)
+        b = self.shift(m)
+        if cubic:
+            density = 54 * m + 27 * b - self.shift(self.shift(b))
+        else:
+            density = 3 * m + b
+        norm, *terms = self.moment_forms @ density
+        if not norm:
+            raise ValueError("No constant reference")
+        return tuple(Q(v, norm) for v in terms)
+
+
+def elapsed(first):
+    """Use a single diagonal moment to recover the number of paired exchanges."""
+    value = 27 * first / 2
+    if value <= 0 or value.denominator != 1:
+        raise ValueError("Nonintegral or nonpositive squared interval")
+    n = isqrt(value.numerator)
+    if n * n != value:
+        raise ValueError("Not a square")
+    return n

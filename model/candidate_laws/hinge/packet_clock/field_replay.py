@@ -1,17 +1,18 @@
 """Exact recurring field and blind phase comparisons from single Hinge releases."""
 
 from fractions import Fraction as Q
+from collections import Counter
 from hashlib import sha256
+from random import Random
 import json
 
 import numpy as np
 
 from .. import law
-from ..analysis import hops
 from ..run import targets
 from ..screen import Screen
 from ..three_regions import rotation
-from .field import Patch
+from .field import Patch, elapsed
 from .propagation import launches, release, toggle
 
 LINKS = {4: (1022, 1023), 5: (4095, 4092)}
@@ -84,14 +85,155 @@ def run(s, seed, rule, steps, perm, blank=False):
     return book, digest.hexdigest()
 
 
-def compare(book, patch, perm, reference):
-    here = 3 * patch.ids[:, None] + np.arange(3)
+def indices(patch, perm, reference):
+    here = 3 * patch.ids[patch.active, None] + np.arange(3)
     there = here
     for _ in range(reference):
         there = perm.ravel()[there]
     assert not np.intersect1d(here, there).size
-    readings = []
-    for row in book[1::2]:
-        signal = row.ravel()[here] - row.ravel()[there]
-        readings.append(patch.read(signal))
-    return readings
+    return here, there
+
+
+def snapshot(patch, row, pair, gain):
+    here, there = pair
+    signal = np.zeros((len(patch.ids), 3), dtype=object)
+    signal[patch.active] = gain * (row.ravel()[here] - row.ravel()[there])
+    return signal
+
+
+def measure(patch, words, limit):
+    # A missing reference is a failed reading, including under the control.
+    try:
+        tensor = patch.moments(words)
+        fields = patch.read(words)
+    except ValueError:
+        return None, None, None, None
+    try:
+        interval = elapsed(tensor[0])
+    except ValueError:
+        interval = None
+    try:
+        phase_index = infer(fields[1], limit)
+    except ValueError:
+        phase_index = None
+    return interval, phase_index, tensor, fields
+
+
+def spatial(n):
+    w = Q(n * n, 27)
+    return 2 * w, -w, 2 * w
+
+
+def check_cuts(book, patches, perm, reference, stats):
+    length = len(book) // 2
+    pairs = [indices(p, perm, reference) for p in patches]
+    assert not np.intersect1d(np.ravel(pairs[0]), np.ravel(pairs[1])).size
+    rng = Random(14130162 + reference)
+    comparisons = []
+    for p, pair in zip(patches, pairs, strict=True):
+        # Shuffle separately. No retrieval by appointment in the opposite book.
+        order = list(range(1, length + 1))
+        rng.shuffle(order)
+        station = []
+        for n in order:
+            words = snapshot(p, book[2 * n - 1], pair, rng.randint(2, 1000))
+            t, k, tensor, fields = measure(p, words, length)
+            station.append((t, k, tensor, fields, n))
+            stats["cuts"] += 1
+            if tensor is None:
+                stats["missing"] += 1
+                continue
+            stats["spatial"] += t == n and tensor == spatial(n)
+            stats["phase"] += k == n and fields == prediction(n)
+            try:
+                stats["linear_match"] += p.moments(words, False) == spatial(n)
+            except ValueError:
+                stats["linear_missing"] += 1
+        comparisons.append(station)
+
+    for direction in (0, 1):
+        for t, k, _, _, n in comparisons[direction]:
+            other = comparisons[1 - direction]
+            phases = (
+                []
+                if t is None
+                else [j for _, _, _, f, j in other if f == prediction(t)]
+            )
+            moments = (
+                [] if k is None else [j for _, _, m, _, j in other if m == spatial(k)]
+            )
+            stats["other_phases"] += phases == [n]
+            stats["other_moments"] += moments == [n]
+
+
+def mixtures(book, p, perm):
+    pair = indices(p, perm, 1)
+    cuts = [snapshot(p, row, pair, 1) for row in book[1::2]]
+    for x, y in zip(cuts[:-1], cuts[1:], strict=True):
+        # Equal amplitudes after removing the known ninefold raw growth.
+        z = p.read(9 * x + y)
+        for i in (1, 3):
+            assert unit(COSINES[i], z[i]) == (1 + COSINES[i]) / 2
+    return len(cuts) - 1
+
+
+def run_experiment(level, seed, rule):
+    s = Screen(level)
+    _, perm = rotation(s)
+    steps = {4: 8, 5: 16}[level]
+    book, sha = run(s, seed, rule, steps, perm)
+    patches = [Patch(s, h, steps, book[0]) for h in LINKS[level]]
+    sums = np.concatenate([(3 * launches(s, book))[None, :], book.sum(axis=2)])
+    stats = Counter()
+    for p in patches:
+        for t in range(4, steps - 3):
+            y, control = p.forecast(sums[: t + 3], t)
+            truth = sums[t + 4, p.ids[0]]
+            stats["forecasts"] += 1
+            stats["correct"] += y == truth
+            stats["without_ring"] += control == truth
+    if rule == "hinge":
+        stats["mixed_cuts"] = sum(mixtures(book, p, perm) for p in patches)
+    for reference in (1, 2):
+        check_cuts(book, patches, perm, reference, stats)
+    return dict(
+        raw_sha256=sha,
+        centres=list(LINKS[level]),
+        patch_size=len(patches[0].ids),
+        conflicts=[p.conflicts for p in patches],
+        counts=dict(stats),
+    )
+
+
+def blank_control():
+    s = Screen(4)
+    _, perm = rotation(s)
+    book, sha = run(s, 14130160, "hinge", 8, perm, blank=True)
+    for h in LINKS[4]:
+        p = Patch(s, h, 8, book[0])
+        for row in book[1::2]:
+            words = snapshot(p, row, indices(p, perm, 1), 1)
+            assert not words.any()
+            assert measure(p, words, 4) == (None,) * 4
+    return sha
+
+
+def collect():
+    if not __debug__:
+        raise RuntimeError("Enable execution checks")
+    return dict(
+        blank=blank_control(),
+        runs={
+            f"{level}-{seed}-{rule}": run_experiment(level, seed, rule)
+            for level in LINKS
+            for seed, rule in (
+                (14130160, "hinge"),
+                (14130161, "hinge"),
+                (14130161, "flat"),
+            )
+        },
+    )
+
+
+if __name__ == "__main__":
+    print(json.dumps(collect(), indent=2))
