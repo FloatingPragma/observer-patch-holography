@@ -40,3 +40,20 @@ On seed 14130212 run every subset of the seven reversals, including the blank. T
 
 For an out-of-family test use each of the six off-axis stations as an extra transmitter in turn, reversing its own tree side alone. If a reader accepts an impostor within the seven-source span, test the other five readers and the restriction to actual subsets. The law and disk are unchanged. Keep all failures. The time labels here are local sample positions. Distinct preparations do not make a trajectory.
 
+## Follow-up with three overlapping rings
+
+On 14130212 all 128 subsets transferred, but **all 36** single-home span checks on the six outside releases also passed. Eight returned binary coefficients. Check how often a second, third or later listener can disprove the identification. Keep the same six listeners. For these six outside releases find every pair that could still agree on the same seven weights. Include all twelve possible single sources on the other two rings in the new check.
+
+The further question is whether the planar result was imposed by choosing $n^2-ab$. On seed 14130213 repeat the 28-triple test with each of nineteen homes as a single transmitter and all the rest as receivers. Reverse the unique incident tree side. The [first run](survey.json) already measured some pairs. The geometry calculation predicts three sets of six sites, in the order below, around 4095.
+
+~~~text
+3419 3751 3675 3239 3163 3495
+3963 3747 4027 3235 3899 3491
+3955 3667 4019 3155 3891 3411
+~~~
+
+Feed the geometric test only equality of the two ratios, reciprocal correspondence, the above order and refusals. Allow an unknown positive distance per class. Do not prescribe its monotonicity, additivity or injectivity. Test the predicted coincidences that would force any static Euclidean fit in at most three dimensions to be planar, including the comparison of the last two rings across the common bisector. Keep the distinction between an equal reading and the assumption of an equal range. Compare with the [independent formula](ranging.py) after solving the constraints. The last two rings test whether a putative third coordinate could have been hidden by the axial preparation.
+
+Keep all ten filtered sums for each of the six listeners. Count ranks for every subset of these listeners on the full nineteen-source calibration. Look for disjoint panels with right inverses. If they exist, freeze the first disjoint pair in order of increasing panel size and then station order. Test each side on the opposite side's **ten original filtered sums per home**. If they do not, keep the rank obstruction and test which panels can resolve the sources.
+
+Use 14130214 for a new blank, the nineteen cyclic shifts of the subset at indices 0, 1, 4, 9, 15 in the displayed order with 4095 first, and the full set. Run four additional controls, each one reversal at a home outside the nineteen. Take the four lowest home numbers in the doubled lattice at triangular step count four with an incident tree side. Choose the lowest neighbour in the tree. These choices precede any nineteen-source calibration. Test each of the six homes against the seven-source calibration as well. Report false agreements. Replaying a second panel checks the surface premise. The spatial rank, clock and physical field require separate tests.
