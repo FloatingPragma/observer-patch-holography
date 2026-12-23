@@ -92,3 +92,46 @@ def test_custody():
     row["files"]["pass.npz"] = "0" * 64
     with pytest.raises(ValueError, match="pass.npz"):
         c.read(root, key, row)
+
+
+def direct_pairs(parents, i, j, span):
+    """Enumerate event pairs by propagating sets in the parent order."""
+
+    def waves(root):
+        reached = {root}
+        yield reached
+        for _ in range(span):
+            reached = {p for x in reached for p in parents[x]}
+            yield reached
+
+    early, late = list(waves(i)), list(waves(j))
+    layers = [early[t] & late[span - t] for t in range(span + 1)]
+    layers[0] = layers[-1] = set()
+    local, front = 0, Fraction()
+    for t, members in enumerate(layers):
+        for x in members:
+            local += sum(x in later for later in layers[t + 1 :])
+            previous = set()
+            for u, current in enumerate(waves(x), t):
+                if u >= span:
+                    break
+                new = current - previous
+                if u > t and new:
+                    front += Fraction(len(new & layers[u]), len(new))
+                previous = current
+    return local, front
+
+
+def test_pairs():
+    from . import pairs
+
+    parents = graph(2)
+    result = pairs.report()
+    assert result == json.loads((c.HERE / "pairs.json").read_bytes())
+    # Check same-home and displaced tips, including a near-null case.
+    table = pairs.Comparisons(parents)
+    for lag in (0, 4, 8, 12, 15):
+        j = np.flatnonzero(table.d[0] == lag)[0]
+        assert table.count(0, j, 16) == direct_pairs(parents.tolist(), 0, j, 16)
+    assert result["front"]["stationary"]["24"]["pass_count"] == 320
+    assert result["front"]["displaced"]["12"]["pass_count"] == 0

@@ -108,7 +108,7 @@ def certify(parents):
     )
 
 
-def report():
+def deliveries():
     result = {}
     first = None
     for law in ("unison_spindle", "unison_loom"):
@@ -123,6 +123,11 @@ def report():
             elif not np.array_equal(first, parents):
                 raise ValueError("recompute for different imports")
         result[law] = dict(manifest=sha256(source).hexdigest(), records=rows)
+    return first, result
+
+
+def report():
+    first, result = deliveries()
     result["certificate"] = certify(first)
     return result
 
