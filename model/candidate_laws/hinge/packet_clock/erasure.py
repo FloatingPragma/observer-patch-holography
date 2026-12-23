@@ -1,4 +1,4 @@
-"""Spatial recovery of four missing Hinge launches, without their first words."""
+"""Spatial recovery of missing Hinge launches, without their first words."""
 
 from collections import Counter, deque
 from hashlib import sha256
@@ -30,17 +30,17 @@ def stencil():
     return {p: w % 27 for p, w in terms.items() if w % 27}
 
 
-def exterior(s, patch):
+def exterior(s, patch, missing):
     # align expects a connected traversal, so go around the missing region.
-    first = next(h for h in patch if h not in HIDDEN)
+    first = next(h for h in patch if h not in missing)
     seen = {first: patch[first]}
     queue = deque([first])
     while queue:
         for i in s.across[queue.popleft()]:
-            if i in patch and i not in seen and i not in HIDDEN:
+            if i in patch and i not in seen and i not in missing:
                 queue.append(i)
                 seen[i] = patch[i]
-    assert len(seen) == len(patch) - len(HIDDEN)
+    assert len(seen) == len(patch) - len(missing)
     return seen
 
 
@@ -65,16 +65,17 @@ def fault_test(votes):
 
 
 class Stations:
-    def __init__(self, s):
+    def __init__(self, s, missing=HIDDEN):
         self.s = s
-        assert set(s.across[CENTRE]) == set(HIDDEN[1:])
-        patch = unfold(s, CENTRE, 73)
-        self.outside = exterior(s, patch)
+        self.missing = missing
+        near = unfold(s, CENTRE, 3)
+        patch = unfold(s, CENTRE, 72 + max(near[h][-1] for h in missing))
+        self.outside = exterior(s, patch, missing)
         coords = {row[:3]: int(h) for h, row in patch.items()}
         self.routes = {}
         self.receivers = set()
         terms = stencil()
-        for h in HIDDEN:
+        for h in missing:
             x, y, c = patch[h][:3]
             self.routes[h] = []
             for u, v in DIRECTIONS:
@@ -85,7 +86,7 @@ class Stations:
                     coords[a + 2 * i, b + 2 * j, c]: w for (i, j), w in terms.items()
                 }
                 assert sources.pop(h) in (1, 26)
-                assert all(patch[p][-1] >= 3 for p in sources)
+                assert all(p in self.outside for p in sources)
                 self.routes[h].append((station, sources))
         self.eligible = np.zeros((s.n_homes, 3), dtype=bool)
         self.eligible[list(self.outside)] = True
@@ -123,7 +124,7 @@ class Stations:
         return answers
 
 
-def run(net, opening, root, rule="hinge", steps=36, compare=False):
+def run(net, opening, root, rule="hinge", steps=36, compare=False, panel=False):
     """Stream full arrivals. No stencil or inferred value enters the run."""
     s = net.s
     goal = targets(s, rule)
@@ -134,6 +135,7 @@ def run(net, opening, root, rule="hinge", steps=36, compare=False):
     state = law.start(s, q.astype(object))
     digest = sha256()
     hidden = []
+    windows = {i: [] for i in net.receivers} if panel else {}
     for i in range(steps):
         words = law.step_one_by_one(*wire, words)
         digest.update((json.dumps(words, separators=(",", ":")) + "\n").encode())
@@ -142,9 +144,11 @@ def run(net, opening, root, rule="hinge", steps=36, compare=False):
         assert np.array_equal(state, row)
         if i == 0:
             first = row
+        for j, history in windows.items():
+            history.append(tuple(row[j]))
         if compare:
             residues = (row % 27).astype(np.int8)
-            residues[list(HIDDEN)] = 0
+            residues[list(net.missing)] = 0
             hidden.append(residues)
     if steps == 1:
         return -np.sign(first).astype(np.int8), digest.hexdigest()
@@ -154,12 +158,25 @@ def run(net, opening, root, rule="hinge", steps=36, compare=False):
     answers = net.recover(early, late)
     # Reveal the original at its neighbours only after decoding all the votes.
     truth = {}
-    for h in HIDDEN:
+    for h in net.missing:
         outgoing = abs(first[s.across[h], s.back[h]])
         assert np.all(outgoing == outgoing[0]) and outgoing[0] % 3 == 0
         truth[str(h)] = outgoing[0] // 3
     result = dict(sha256=digest.hexdigest(), answers=answers, truth=truth)
-    if compare:
+    if panel:
+        # These checks can use the revealed first reports, never the reader.
+        result["windows"] = windows
+        result["signs_sha256"] = sha256(
+            np.sign(first).astype(np.int8).tobytes()
+        ).hexdigest()
+        launch = abs(first[s.across[:, 0], s.back[:, 0]]) // 3
+        assert np.all(
+            launch[[i for i in range(len(launch)) if i not in net.missing]] == 3
+        )
+        strength, rem = divmod((row * row).sum(), 3 * 9**steps)
+        assert not rem and strength == int(launch @ launch)
+        result["strength"] = strength
+    if compare or panel:
         result["early_sha256"] = sha256(early.astype(np.int8).tobytes()).hexdigest()
         result["residues"] = [late[i] for i in sorted(net.receivers)]
     return result, hidden
