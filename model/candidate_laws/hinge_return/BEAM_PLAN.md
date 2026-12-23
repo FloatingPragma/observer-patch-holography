@@ -41,3 +41,15 @@ At triple 15 take the signed average over the eight settings for each pairing. T
 | 051423 | 0 | 1 | −1 |
 
 On Hinge every such comparison should vanish. Test transfer in both directions through triple 18. Check full equality to a surface predictor built from the local comparisons and first measured signs. Record possible changes of the squared profile, distinguishing them from a delay. Use pilot 14130201 with shuffled service on the eight settings of 031425 for a second comparison. Remove the probe as a control. Keep the surface explanation if it predicts the measurements.
+
+## Follow-up after the first two pilots
+
+The total on the original route through 18 arrivals sees only one of the five independent changes of source weights at fixed pair marginals. The surface calculation predicts four from linear combinations of lane averages and all five if the mean squared signal at 15 is added. Test those ranks over the rationals. Preserve the distinction between ensemble averages and individual releases.
+
+The same calculation predicts twenty distinct ratios on the **direct lane alone**, the word at 17 divided by the word at 13 after subtraction of the rotated reference. The minimum separation is $5941/944784$. Reserve a new route with the opposite turn at the first interior home. Only the graph and tree have been inspected for this choice.
+
+~~~text
+713 406 407 405 438 444 447 446 441 394 395 393 454 460
+~~~
+
+Use seed 14130202, all twenty settings, both directions, both laws. Freeze the ratios on the earlier route. Hand each reader only two exact contrasts multiplied by the same unknown signed gain. Do not supply the setting, the opposite receiver, launches, lane signs or any later readings. Recover the ordered set of three repaired sides. Use that result alone with the first route's table to predict the other receiver's entire six-triple profile, including the withheld triple 18. Reflect lane order for the changed turn. Score all forty directed decisions. A tie is a missing identification. Hinge should give twenty-way ties. Check the first setting also without a probe. Report the effect of replacing the signed reading by its total or its sum of squares. A shift in the centre of a finite power record is a reading of that aperture only.
