@@ -12,6 +12,8 @@ Use that root for every vote and every delivered word. Keep the old exposure $P-
 
 The [actuator](drive.py) uses the same matrices in the vote and the circulating memory. The [proof](BRIDGE.md) gives the equivalent complex evolution and two gaps of ratio $\phi$. No eigenvalue is given to the circuit. That equivalence establishes a reversible action on this memory. It supplies neither an ambient field nor the choice of a proper clock. The auxiliary memory, its encoding, the marked reader, the stop after a booked number of returns and the real control of the filters are part of the apparatus. It is an experiment on a changed law. The proof about the [original information minimum](../return_vote/A3.md) does not transfer to its fifth word.
 
+The [gain constraint](GAIN.md) is independent of the memory cost. If the code is linear, respects the proper chart changes and preserves the two-filter surface under small pulses, the squared ratio of its two gains is forced to be five. Their relative sign remains a choice.
+
 ## 2a · Observer measurements
 
 At corner 6 home 3 on 20 homes, or home 13 on 80, reads (6,0) and (6,3) on its first addition. The direction at (6,0) drives the turn. The next addition gives the two filter inputs at (6,9) and (6,4). The third gives the target at (6,10). Use each of the twelve selected corners once per setting and booking. Conditional on the preparation, the [reader](read.py) scores the target under every whole count from 0 to 100. The estimator receives the table of measured directions without the count label. Its best choice and retained set come from this table alone.

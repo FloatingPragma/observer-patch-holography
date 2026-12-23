@@ -53,6 +53,17 @@ def check():
     assert all(x + (1 - g) * y == zero for x, y in zip(left, right, strict=True))
     assert any(x + g * y != zero for x, y in zip(left, right, strict=True))
 
+    # A pulse cannot preserve the odd and even norms separately. Use the
+    # native pair 1,4 and multiply both contrasts by 4 (3 + u dot v).
+    gram = (v @ v.T) * (one / (2 + g))
+    odd = gram[1] + gram[4]
+    even = np.array(
+        [a * b - gram[1, 4] / 3 for a, b in zip(gram[1], gram[4], strict=True)]
+    )
+    near = instrument.A0[0, :12, :12].astype(object) @ even
+    outer = instrument.A1[0, :12, :12].astype(object) @ even
+    assert 5 * (odd @ (near + outer * (1 - g))) == 8 * one
+
     # Integer arrays give the two coefficients in Z[phi]. Check both parts
     # of each bracket, clearing sqrt(phi+2) and the factors of three.
     for i, j in np.ndindex(12, 12):
