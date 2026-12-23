@@ -11,7 +11,8 @@ from ..hinge_corners.kernel import prepared
 from .kernel import release
 from .byte_reader import P, recover, identify, design
 from .late_trial import obscure
-from . import surface_fit as rings
+from . import surface_fit
+from . import contact_code
 
 
 def stream(s, seed, root, control, lanes, offsets):
@@ -62,7 +63,7 @@ def predict(mate, loops, tree, extra, measured):
     roots = [g for g in range(1, P) if g * g % P == square]
     if len(roots) != 2:
         raise ValueError("No compatible signed gain")
-    options = [(g, rings.complete(mate, loops, a, g)) for g in roots]
+    options = [(g, surface_fit.complete(mate, loops, a, g)) for g in roots]
     options.sort(key=lambda t: t[1][extra] != measured[extra][0])
     (g, best), (_, other) = options
     if (
@@ -88,8 +89,8 @@ def trial(level, root, seed, control=False):
     first, hold1, d1 = stream(s, seed, root, control, lanes, offsets)
     initial = recover(first)
     mate = initial.mate
-    loops = rings.surface(mate)
-    tree, extra = rings.choose(mate)
+    loops = surface_fit.surface(mate)
+    tree, extra = surface_fit.choose(mate)
     selected = tree + [extra]
     selected += mate[selected].tolist()
     unseen = sorted(set(range(len(mate))) - set(selected))
@@ -102,7 +103,7 @@ def trial(level, root, seed, control=False):
     damaged = a.copy()
     d = unseen[0]
     damaged[[d, mate[d]]] = -damaged[[d, mate[d]]] % P
-    if rings.closes(damaged, loops, g):
+    if surface_fit.closes(damaged, loops, g):
         raise ValueError("Failed single contact control")
     corrupt = forecast(replace(rule, a=damaged), second)
     # Reveal unused local fits, future readings and original addresses only now.
@@ -133,6 +134,7 @@ def trial(level, root, seed, control=False):
         sha256=[d1, d2],
         pentagons=sum(len(r) == 5 for r in loops),
         hexagons=sum(len(r) == 6 for r in loops),
+        corrected_pairs=contact_code.audit(mate, loops, square, a),
         known_lanes=len(selected),
         inferred_lanes=len(unseen),
         changed_responses=int(np.count_nonzero(h[::3] != initial.h[::3])),

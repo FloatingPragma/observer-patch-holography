@@ -50,6 +50,18 @@ Use reversed priority at odd levels. [Pairs](rings.json) and [Corners](../hinge_
 
 The second control keeps reciprocity intact and violates the two incident ring products. The tests also check every omitted contact at Level 1, reverse all ring orders and remove a required tree comparison.
 
+## 2b · Correcting a bad contact after the fit
+
+Suppose observers receive the paired transmission coefficients, with one pair wrong or two pairs missing. Keep the recovered surface, its coherent ordering and the squared gain intact. No signed root is supplied. Treat the two transmissions on one contact as one symbol. Our [decoder](contact_code.py) uses the following checks.
+
+1. Choose the root by a strict majority of the twelve pentagon products. At most four such products touch two missing sides. Since the field has odd characteristic and the gain is nonzero, opposite roots give distinct fifth powers.
+2. With the root fixed, one wrong contact either breaks reciprocity, locating it directly, or breaks exactly the two ring products on that contact. The two rings share just one side. Divide the predicted ring product by the remaining measured factors to restore the missing coefficient. Restore its partner by reciprocity and check the result.
+3. For two erased contacts there is a ring containing exactly one of them, since the two pairs of incident rings are distinct. Fill that one first.
+
+Thus the minimum distance is at least three. Reversing the readout sign of one home changes its three contacts while preserving every constraint. The bound is exact. Two unknown substitutions can make a different valid report closer, and erasing all three affected contacts leaves a tie.
+
+After the prediction, the replay changed every one of the 2,550 contact pairs in turn on each law, preserving reciprocity. All corrections agreed. At Level 0 it also tried every nonzero multiplier other than one on the first contact. The tests cover all 435 pairs of erasures on a Level 0 check, a one-direction fault and the sharp three-contact ambiguity. This is classical protection of measured coefficients. A genuinely different repair, damaged training records, or a wrong graph falls outside the promise.
+
 ```sh
 python -B -m model.candidate_laws.hinge_pairs.rings_trial
 python -B -m model.candidate_laws.hinge_pairs.rings_trial --control
