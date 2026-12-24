@@ -12,6 +12,10 @@
 
 **Postulated, so it counts as an input.** The signed check is one of the law's four rules, and it is the update rule of a quantum measurement. The quantum probabilities above therefore follow by construction. They confirm the rule and are no evidence that quantum behaviour comes out of repair. In the 20-cell run the check also works on a memory of its own and never touches the signs and packets of the screen. The result OPH needs is the same numbers from two cells that use only their own signs and packets.
 
+**What the cells can recover.** On refined Hinge screens the homes can tell the two corner rules apart from their own averages. Two controlled openings determine every link sign. Across a divided side the flat control carries the same signed comparison on either route. Literal Hinge cancels it in the sum. This tests a scalar on two paths. The [marked page comparison](MEANING.md) uses a specified route and a different reading. [Proof and replays](route_recovery/README.md).
+
+**How far the wave goes.** Opposite repairs can reinforce or cancel. With a chosen set of inputs and receivers the returns give both linear maps of one weak check. Both outputs arrive together. The same reader fails on the next interval. [What can be recovered when the sign is lost](route_recovery/TRANSFER.md).
+
 **Provided by the experiment.** The questions, the private randomness, the joint memory of the checked cells and the order in which corners are repaired (a tree chosen in advance) belong to the test and are no part of the law. The gauge algebra is established for the actuator that delivers the signs, taken from the earlier candidate Fold.
 
 **Open.** Elapsed time, distances, curvature and a source of gravity. A particle that moves after release has not been shown.
@@ -44,6 +48,10 @@ A cell is a triangle of the screen. A link joins two cells. Five or six cells me
 | Order of all recorded events | fits a 3+1 dimensional chart; dropping one space axis creates false causal links |
 
 The settlement and the wave of this folder reproduce the 20-cell reference run word for word ([record](records/reference_20.json), [test](test_hinge.py)).
+
+## Scope of the signed run
+
+The [20-cell record](records/reference_20.json) and [replay](test_hinge.py) cover the opening, repair and wave. The team's separate signed history has SHA-256 `b3efb4327560bc85510ca506ca1e7c073740f22f8bcc2d1736d9e0156dc6ff7c`. Its files and readers are absent here. Statements about delayed questions, issued write numbers and the event chart in the [scorecard](SCORECARD.md) retain the team's reported grades. They await independent replay. The [memory calculation](memory.py) checks probabilities given the update. The refined experiments use the repair and wave alone.
 
 ## Run it
 
