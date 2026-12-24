@@ -10,7 +10,7 @@ On the [spatial test](BALANCE.md) two changing patterns predict a frequency at z
 
 [Receivers four and eight contacts away](REMOTE.md) also recover the gap without any record at the source. They predict a [difference in squared phase slopes](SPEED.md) that a common change of clock cannot remove. The proof gives a constraint on finite linear repairs.
 
-[Crossing two pulses](CROSSING.md) changes the intensity while preserving the linear response. Removing one repair from the medium changes the signal even beyond the changed home. In the [comparison with Hinge Ratio](../hinge_ratio/PROBE.md), Pairs gives a fixed response in the [first transmission](ratio_probe.json) and follows the same fixed rule on the [later replies](ratio_return.json).
+[Crossing two pulses](CROSSING.md) changes the intensity while preserving the linear response. Removing one repair from the medium changes the signal even beyond the changed home. In the [comparison with Hinge Ratio](../hinge_ratio/PROBE.md), Pairs gives a fixed response in the [first transmission](ratio_probe.json) and follows the same fixed rule on the [later replies](ratio_return.json). After a [receiver copies a different book](../hinge_ratio/BOOKS.md), the recovered comparisons still predict [which response follows](book_return.json).
 
 On [one ordinary release](LINK.md) the five-sided rings guarantee comparisons that calibrate the gain. From the first two deliveries the observers predict 13,600 later totals across four levels. With only [shuffled late reports](LATE.md) they also recover who replied on each side and how the histories line up. With [one byte per lane](BYTE.md) the late comparison still works under independent changes of scale. The fitted rule corrects three damaged groups in fifteen.
 

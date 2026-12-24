@@ -1,0 +1,182 @@
+[
+  {
+    "level": 0,
+    "seed": 14130318,
+    "root": 7,
+    "reverse": false,
+    "control": false,
+    "sha256": "41ac029eff5a29599452ea1f2d567381b42f9c939b6d01ed0b0a68ae100ac802",
+    "homes": 20,
+    "tests": {
+      "clean": [
+        [0,0],
+        [0,0],
+        [0,0]
+      ],
+      "flip": [
+        [1,0],
+        [1,0],
+        [1,0]
+      ],
+      "copy": [
+        [1,0],
+        [1,0],
+        [1,0]
+      ]
+    },
+    "forecasts": {
+      "ratio": {
+        "exact": 20,
+        "projective": 20
+      },
+      "fixed": {
+        "exact": 0,
+        "projective": 0
+      }
+    }
+  },
+  {
+    "level": 1,
+    "seed": 14130319,
+    "root": 0,
+    "reverse": true,
+    "control": false,
+    "sha256": "4fa7ba27f7791e57f0d6e2dd9f24d07d4e31e13a19065e7f784e1498bcb8b4e4",
+    "homes": 80,
+    "tests": {
+      "clean": [
+        [2,0],
+        [0,0],
+        [0,0]
+      ],
+      "flip": [
+        [3,0],
+        [1,0],
+        [1,0]
+      ],
+      "copy": [
+        [3,0],
+        [1,0],
+        [1,0]
+      ]
+    },
+    "forecasts": {
+      "ratio": {
+        "exact": 80,
+        "projective": 80
+      },
+      "fixed": {
+        "exact": 0,
+        "projective": 0
+      }
+    }
+  },
+  {
+    "level": 2,
+    "seed": 14130320,
+    "root": 12,
+    "reverse": false,
+    "control": false,
+    "sha256": "1db83b6f61b97754f393d27001aa7aac8e76e6d58d845006176035a135045667",
+    "homes": 320,
+    "tests": {
+      "clean": [
+        [15,1],
+        [0,0],
+        [0,0]
+      ],
+      "flip": [
+        [16,1],
+        [1,0],
+        [1,0]
+      ],
+      "copy": [
+        [16,1],
+        [1,0],
+        [1,0]
+      ]
+    },
+    "forecasts": {
+      "ratio": {
+        "exact": 320,
+        "projective": 320
+      },
+      "fixed": {
+        "exact": 0,
+        "projective": 0
+      }
+    }
+  },
+  {
+    "level": 0,
+    "seed": 14130322,
+    "root": 9,
+    "reverse": true,
+    "control": false,
+    "sha256": "98c79613dc5d18e8ae04c1e20041355a566ba14c2c0efae819115e5386294a72",
+    "homes": 20,
+    "tests": {
+      "clean": [
+        [0,0],
+        [0,0],
+        [0,0]
+      ],
+      "flip": [
+        [1,0],
+        [1,0],
+        [1,0]
+      ],
+      "copy": [
+        [1,0],
+        [1,0],
+        [1,0]
+      ]
+    },
+    "forecasts": {
+      "ratio": {
+        "exact": 20,
+        "projective": 20
+      },
+      "fixed": {
+        "exact": 0,
+        "projective": 0
+      }
+    }
+  },
+  {
+    "level": 1,
+    "seed": 14130323,
+    "root": 10,
+    "reverse": false,
+    "control": false,
+    "sha256": "d5b6b9b8b10f369884e4bd08e2684241cc96e9f761a441b088fdde23b252eca1",
+    "homes": 80,
+    "tests": {
+      "clean": [
+        [3,0],
+        [0,0],
+        [0,0]
+      ],
+      "flip": [
+        [4,0],
+        [1,0],
+        [1,0]
+      ],
+      "copy": [
+        [4,0],
+        [1,0],
+        [1,0]
+      ]
+    },
+    "forecasts": {
+      "ratio": {
+        "exact": 80,
+        "projective": 80
+      },
+      "fixed": {
+        "exact": 0,
+        "projective": 0
+      }
+    }
+  }
+]
