@@ -68,6 +68,10 @@ A second control overwrites the first contrast by $-1$ after delivery. Delete ea
 
 [The two-question witness](MODULAR.md) separates a change of detector axis from fewer triggering events. The invariant part of a measured question supplies a full-rank reference with a calculable modular step. [Three marked round trips](RELAY.md) test affine clock transfer and recover a deliberate wait at the relay. The rest of the delivery still combines travel and processing. The physical clock of an observer remains open.
 
+## Can the same correction carry an unknown input?
+
+[Choosing a question after transfer](TRANSFER.md) exposes the limit of preserving a classical message. For a fresh qubit prepared from such a message under the stated assumptions, the sharp sign score is at most two thirds. Repeating the original question or exposing the preparation can give a perfect score. Both controls do so on the same screen.
+
 ## What remains open
 
 The [proof](DERIVATION.md#2b--the-event-algebra-on-a-fresh-input) addresses equal effects and disjoint events on one fresh input. Exact executable settings use rational combinations of one and $\sqrt5$. Extending the probability functional to real settings does not construct an arbitrary real detector. The joint question resets its input. It leaves no evidence of coherent memory in a degenerate outcome. A classical private comparison reproduces these experiments. Demonstrate how the apparatus, the reference and the two operational requirements follow from the repair itself. Test which comparisons are possible on composite inputs. Proper time, spatial depth, gravity, particle identity and rest energy remain open.
@@ -80,4 +84,4 @@ From the repository root in the model environment run
 python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_balance
 ```
 
-The tests regenerate five receipts here and [two more](CLOCK.md) for the detector comparisons, [the modular witness](MODULAR.md) and [two sets of relay books](RELAY.md). The exact receipt writes $(a+bsqrt5)/d$ as $[a,b,d]$. The four book receipts include the native atlas SHA-256, first seed, block length and SHA-256 of the concatenated binary book digests in seed order. The [preparations](PLAN.md), [requests and seed order](erasure.py), [complete service](law.py) and [book digest](../janus_exchange/audit.py) specify the replay. The group sizes in the erasure runs apply to ports $(0,4,8,2)$ and $(3,7,11,1)$, independently shuffled per book. All observations refer to this experimental law.
+The tests regenerate five initial receipts, [two detector comparisons](CLOCK.md), [the modular witness](MODULAR.md), [two sets of relay books](RELAY.md) and [the transfer comparison](TRANSFER.md). The exact receipt writes $(a+b\sqrt5)/d$ as $[a,b,d]$. The four initial book receipts include the native atlas SHA-256, first seed, block length and SHA-256 of the concatenated binary book digests in seed order. The [preparations](PLAN.md), [requests and seed order](erasure.py), [complete service](law.py) and [book digest](../janus_exchange/audit.py) specify the replay. The group sizes in the erasure runs apply to ports $(0,4,8,2)$ and $(3,7,11,1)$, independently shuffled per book. All observations refer to this experimental law.
