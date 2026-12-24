@@ -24,6 +24,8 @@ The [archive](../archived_laws/README.md) preserves earlier laws, including the 
 
 A law that assumes the Born rule or prescribes the quantum update after a measurement can test their consequences. It remains incomplete until it explains why those rules follow from repair. A programmed gauge action, a supplied metric and an imposed Einstein equation leave the corresponding derivations open. No current law closes all four chains on one construction.
 
+[Janus Carry](janus_carry/README.md) tests how an earlier disagreement changes a later signal. On a prepared screen four observers can each receive a response earlier from the preceding sender than from the following one. This excludes a reciprocal travel law with fixed endpoint delays. A relay with memory explains the records.
+
 Use the [same scorecard](SCORECARD.md) for every candidate. Once the joint OPH assessment closes, check all 31 [OpenWave criteria](REQUIREMENTS.md#how-openwave-is-assessed) on that law. Existing benchmark results retain their original scope.
 
 ## How we search
