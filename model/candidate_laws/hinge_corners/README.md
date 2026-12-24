@@ -16,6 +16,8 @@ On [two simultaneous switches](../hinge_pairs/SURVEY.md) every one of twenty rec
 
 [Arrival counts](../hinge_pairs/FRONTS.md) between distant rings are predictable from three senders. [The control](fronts.json) records an extra delivery in 72 directions per level.
 
+The [erasure test](../hinge_pairs/RETENTION.md) also recovers the [control balances](retention.json) from neighbouring receivers.
+
 ## 1 · What is changed?
 
 Keep the Hinge opening and the rooted tree of corner repairs. Start after settlement. At each of the three corners of a home count the writes to the two incident sides, including their opening signs. The home keeps three local counts even when other homes touch the same corners.

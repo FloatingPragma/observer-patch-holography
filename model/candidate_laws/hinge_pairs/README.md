@@ -22,6 +22,8 @@ On fresh releases observers [recover the entire surface](RINGS.md) as a network 
 
 [The first changed words](FRONTS.md) at the twelve rings expose cancellation along different routes. On the reserved Level 3 opening, three senders predict another 99 arrival counts. The surface already accounts for them.
 
+[After a home loses its reports](RETENTION.md), neighbours recover the part of its packet balance retained between deliveries. A separate account of every transfer agrees.
+
 ## 1 · What is changed?
 
 On Hinge Corners, fixing the corner votes fixes the whole free transfer up to frame signs. An opening can change the launch but [cannot change that transfer](../hinge_corners/FREQUENCY.md#changing-the-source). Keep the same repair, contact signs, corner correspondence and initial count of writes on the two sides incident to each corner. Change what remains after a reversal.
@@ -96,7 +98,7 @@ $$
 
 All [observed profiles](pulse.json) agree. On [Hinge Corners](../hinge_corners/pair_pulse.json) every relative magnitude is one and every coefficient is zero. On both laws the first arrival stays at 13. The rotation distinguishes the two single changes, even though their prompt amplitudes agree. It measures an alternating sum of rates. Other placements with that same sum and product can give the same two readings.
 
-**Limits.** This is a response to a frozen record of local repairs, identifiable with a two-dimensional network and storage at each home. Neither a changed signal front nor a proper time delay follows. The [two phases](CLOCK.md) discriminate a change in response from one affine conversion of the recorded intervals. Stress, a third direction, gravity, moving particles and quantum measurement from the repair remain open.
+**Limits.** This is a response to a frozen record of local repairs, identifiable with a two-dimensional network and storage at each home. This pulse takes the same number of deliveries in each setting. A proper time delay remains open. The [two phases](CLOCK.md) discriminate a change in response from one affine conversion of the recorded intervals. Stress, a third direction, gravity, moving particles and quantum measurement from the repair remain open.
 
 ## Replay
 
