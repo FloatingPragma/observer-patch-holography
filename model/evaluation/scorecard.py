@@ -1,6 +1,7 @@
 """Create or check candidate scorecards against the single requirements table."""
 
 import argparse
+from hashlib import sha256
 from pathlib import Path
 import re
 
@@ -9,6 +10,16 @@ HEADING = "## Common scorecard"
 STATES = ("Open", "Conditional", "Partial", "Closed")
 OPH = ("A1", "A2", "A3") + tuple(f"OPH-{i:02}" for i in range(1, 21))
 OPENWAVE = tuple(f"OW-{i:02}" for i in range(1, 32))
+
+
+# d126cb7ef3 moved three reports from law_support into the archive. They
+# predate this rubric. Preserve their entire assessments (with LF newlines)
+# until an explicit migration. A changed file must pass the common schema.
+HISTORICAL_REPORTS = {
+    "contrast_memory_spherical_v1": "072eae0d616494c7eae1896d7cc3c4705b446e6131a44654a909609c46be25ef",
+    "interval_echo_partition_repair": "fdbb100a5e017c5384ee83aa6f97761c461778b1f2765e9f31d96b8a60f4efd9",
+    "interval_echo_published_records": "304a20ecfdeb489d6ee58eab858bf38448b2562535990b41efb7a425216ab173",
+}
 
 
 def requirements():
@@ -119,7 +130,11 @@ def cards():
     for law in sorted(LAWS.iterdir()):
         if law.is_dir() and any((law / f).exists() for f in ("README.md", "SCORECARD.md")):
             yield law / "SCORECARD.md"
-    yield from sorted((LAWS.parent / "archived_laws").glob("*/SCORECARD.md"))
+    for card in sorted((LAWS.parent / "archived_laws").glob("*/SCORECARD.md")):
+        digest = HISTORICAL_REPORTS.get(card.parent.name)
+        if digest and sha256(card.read_text(encoding="utf-8").encode()).hexdigest() == digest:
+            continue
+        yield card
 
 
 def main():

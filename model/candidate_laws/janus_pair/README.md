@@ -4,7 +4,7 @@
 
 There is a price. [Two preparations](MIXTURE.md) that agree in every single Janus comparison give different joint readings. Exact protection here excludes keeping the original qubit description of the input. Preserving even the finite preparation equivalence requires at least 21.11% disagreement on equal inputs at an oblique question.
 
-Janus Pair is an experimental variant of [Janus](../janus/README.md). [Unison Spindle](../unison_spindle/README.md) remains the reference. The final law remains open.
+Janus Pair is an experimental variant of the reference repair law, [Janus](../janus/README.md). The final law remains open.
 
 [Two sign sectors](SECTORS.md) · [Measurement constraint](MIXTURE.md) · [Plan](PLAN.md) · [Repair](law.py) · [Readers](reader.py) · [Split probe](NOISE.md) · [Scorecard](SCORECARD.md)
 

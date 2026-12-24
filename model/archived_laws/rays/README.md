@@ -1,6 +1,6 @@
 # Rays
 
-**An [archived repair law](../README.md#rays-marked-laps) for marked laps around the vertices of a triangular screen.** Two neighbours compare readings, agree on one word and pass a pattern of twelve signs to the next meeting. This gives a testable probability for a later reading without supplying a Born sampler. The final OPH law remains open. [Unison Spindle](../../candidate_laws/unison_spindle/README.md) remains the executable reference and [Unison Loom](../../candidate_laws/unison_loom/README.md) its control.
+**An [archived repair law](../README.md#rays-marked-laps) for marked laps around the vertices of a triangular screen.** Two neighbours compare readings, agree on one word and pass a pattern of twelve signs to the next meeting. This gives a testable probability for a later reading without supplying a Born sampler. The final OPH law remains open. [Unison Spindle](../unison_spindle/README.md) remains the executable reference and [Unison Loom](../unison_loom/README.md) its control.
 
 [Scorecard](SCORECARD.md) · [Repair](law.py) · [Marked laps](rings.py) · [Calibration](CALIBRATION.md) · [A3 proof](A3.md) · [Effect domain](EFFECTS.md) · [Geometry](geometry/README.md)
 

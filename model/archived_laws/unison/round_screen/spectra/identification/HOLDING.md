@@ -110,6 +110,6 @@ On these branches the mean vacancy and double turn less the single
 turn lies between −0.03124 and 0.03948 radians per write. A common
 quiet turn remains possible. Adding whole turns preserves the
 predictions. The data supply no resolved excess phase to identify
-as a rest energy. The [Loom arrival comparison](../../../../../candidate_laws/unison_loom/ARRIVAL_PHASE.md)
+as a rest energy. The [Loom arrival comparison](../../../../unison_loom/ARRIVAL_PHASE.md)
 uses a different law with exchange of hands. The two sets of
 records have separate calibrations.

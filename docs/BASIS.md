@@ -29,11 +29,11 @@ triangle holds one native observer: an icosahedral cell with twelve ports, the
 echosahedron. Native observers are not conscious and do not think. Each one
 executes a single fixed repair rule. Two neighbours compare their loads of
 zero, one or two units and even them out. In the reference construction, the
-[Unison Spindle law](../model/candidate_laws/unison_spindle/README.md), a fair
+[Unison Spindle law](../model/archived_laws/unison_spindle/README.md), a fair
 coin made of two noisy readings of the same field component on a seam settles
 an odd unit, and every home carries a five-level quantum hand that it reads
 when its load changes. Its control, the
-[Unison Loom law](../model/candidate_laws/unison_loom/README.md), differs only
+[Unison Loom law](../model/archived_laws/unison_loom/README.md), differs only
 in the free turn of that hand. In these laws observers reconstruct effective
 field descriptions of their own records, a three-dimensional reconstruction
 with gravity is shown only conditionally, and holographic decoding into three
@@ -252,7 +252,7 @@ One split more or fewer changes the cosmological constant by a factor of four.
 **The same repair must explain why an observer can use both quantum mechanics and curved 3+1D spacetime to predict new measurements.** The unitary structure in A1 and A2 constrains the port response. It does not by itself choose the probabilities of records or the update after a measurement. The [search for a complete law](../model/candidate_laws/README.md#criteria-for-one-law) asks what forces those rules and how the same exchanges produce a measurable gravitational response.
 
 Each theorem chain states its premises. The ones below are put in by hand or wait on a measurement. Every result that
-uses one says so where it is stated. The [chain on the reference law](../model/candidate_laws/unison_spindle/CHAIN.md)
+uses one says so where it is stated. The [chain on the reference law](../model/archived_laws/unison_spindle/CHAIN.md)
 says which of them its records support. The final law, the
 one that discharges all premises, has not been found.
 

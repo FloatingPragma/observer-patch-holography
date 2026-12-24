@@ -78,16 +78,16 @@ history, assign quantum probabilities and reconstruct space and time. Under
 their stated conditions, the [theorems](#what-oph-proves) recover the gauge
 algebra of the Standard Model and Einstein’s equation. You can inspect the
 assumptions in the [machine-checked proofs](Lean/README.md) and see
-[which ones the simulated observers can establish](model/candidate_laws/unison_spindle/CHAIN.md).
+[which ones the simulated observers can establish](model/candidate_laws/janus/SCORECARD.md).
 
-**Try to break the field description.** On 16 spheres settled by Unison
-Spindle, a calibrated 2+1D field accounts for 24,888 withheld readings in
-the two lowest angular bands. It uses recorded transfers and a calculated
-polarization. On eight of those spheres, the round model
-[misses the next band by 18.4 standard deviations](model/candidate_laws/unison_spindle/CENTRED.md#a-predictive-limit).
-We then fixed a [prediction that accounts for the spacing between cells](model/candidate_laws/unison_spindle/spectroscopy/DESIGN.md).
-It passed all eight checks on [80,424 readings from 48 fresh runs](model/candidate_laws/unison_spindle/spectroscopy/README.md#four-tests-with-a-specified-source).
-A classical field also fits.
+**Try to break the shared history.** On screens of 20 and 80 cells the
+repair law settles in every order of work, and every cell ends with the same
+records. A [direct calculation](model/candidate_laws/janus/DIRECT.md) predicts every answer from
+three comparisons per cell at the start, and the [order of all recorded
+events](model/candidate_laws/janus/FIELDS.md) fits a curved spacetime with three space dimensions
+and one time dimension. The same records also fit other geometries, and on
+the earliest records a neighbour's second entry can come before an entry it
+depends on ([counterexample](model/candidate_laws/janus/SPEC.md#observer-versions)).
 
 **Test a prediction against the sky.** How does the strength of primordial
 fluctuations change with scale? One [timestamped prediction](docs/FROZEN_PREDICTION_LADDER.md#fz-15)
@@ -101,9 +101,9 @@ substitute value or later release.
 
 Each result below names its paper and, where available, the Lean files
 that check the proof. Most of these theorems hold for
-every repair law that meets their premises. The runs of the reference law
-discharge some of those premises on its own records, as
-[the chain on the reference law](model/candidate_laws/unison_spindle/CHAIN.md) shows.
+every repair law that meets their premises. The records of the repair law
+discharge some of those premises, as
+[its scorecard](model/candidate_laws/janus/SCORECARD.md) shows.
 The [repair-law requirements](model/candidate_laws/REQUIREMENTS.md) link the exact paper arguments and Lean inputs
 that a law must establish on its settled observer records, including those for quantum measurement and fields.
 
@@ -193,53 +193,61 @@ Take an icosahedron, the twenty-sided die, and split each triangle into four,
 again and again. Every triangle holds one *native observer*, an
 **echosahedron**: an icosahedral cell with twelve ports, three of which lead to
 its neighbours. Native observers are not conscious and do not think. Each one
-executes a single fixed repair rule. The reference rule is the
-**[Unison Spindle law](model/candidate_laws/unison_spindle/README.md)**.
+executes the same fixed rule, **[the repair law](model/candidate_laws/janus/README.md)**, in a version
+called Janus: one face of its comparison looks back at the last answer, the
+other forward to the next request.
 
-Each cell holds zero, one or two units and a private hand, a quantum register
-with five levels in a group of three and a group of two. Each seam
-between two cells carries a link, a turn in the group of the Standard Model
-forces, together with an electric field. At each seam the two cells take two
-noisy readings of the same component of that field. They even out their units,
-and when an odd unit is left over, the cell with the higher reading keeps it.
-The gap between the two readings is pure noise, so every allocation is a fair
-coin, while their mean measures the field. The unit that moves kicks the field,
-so the comparisons that share out the units also carry waves across the screen.
-The readings turn the hands, a hand travels with a unit through the link, and a
-cell whose load changed reads its hand once and writes down the sign. Every
-cell writes one version of its journal per round, adds what its neighbours knew
-one round earlier, and seals the journal once the last news has arrived.
-
-Between writes every hand turns freely, and that turn is the one difference
-between the reference law and its control. In the Spindle law the whole hand
-turns, at two rates whose ratio is (3 + √5)/2, the ratio of the gaps of a ring
-of five. In its control, the
-**[Unison Loom law](model/candidate_laws/unison_loom/README.md)**, only the
-group of two turns, by one phase. So each Spindle sign carries two frequencies,
-which makes whole extra turns of a cell's clock detectable; a Loom sign cannot
-show them. Everything else is shared: on the same opening the two laws write
-the same loads and field readings, and only the signs and the journal entries
-that hold them differ.
+Each cell keeps one of the twelve directions of its icosahedron. A neighbour
+asks it for a direction. The cell draws one private reference direction and
+checks both its previous direction and the requested one against it, then
+reports both signs. If the signs agree, the requested direction is confirmed;
+if they disagree, it is reversed, and the cell keeps the result as its new
+direction. Both cells write down the whole exchange. Each cell answers each of
+its three neighbours once, seals those answers with the three it received, and
+then passes on every sealed record it holds until every cell holds the seal of
+every other cell.
 
 That is the entire program. The sphere starts from random draws, which is to say
-from nothing, and the cells repair until no empty cell and no full cell exist
-together.
-What their repairs leave standing are the laws of physics.
+from nothing, and the cells repair until every question is answered and every
+record delivered. The tests run on screens of 20 and 80 cells.
 
 - **One history, and no true state of rest.** Whatever order the neighbours
-  compare notes in, the same shared history comes out. No record holds a master
+  answer in, every cell ends with the same records. No record holds a master
   schedule, and nothing marks who is really at rest.
   [Proof](#one-history-from-many-observers)
 - **The forces of the Standard Model.** Their algebra, su(3) ⊕ su(2) ⊕ u(1), is
-  that of the faithful answers of the twelve ports. [Proof](#forces-and-matter)
-- **One outcome and the next prediction.** A record tells the observer which
-  answer occurred. The open question is why the probabilities of those answers
-  and the changes in subsequent predictions obey quantum mechanics. The
-  reference law specifies those rules for its hand.
-  [Proof](#quantum-theory-in-the-records)
-- **Particles are what repair cannot remove.** Repair cancels empty and full
-  cells in pairs. Where one kind is in excess, the excess stays.
-  [Proof](#forces-and-matter)
+  that of the faithful answers of the twelve ports. The makers install that
+  response, and it passes the theorem's tests. [Proof](#forces-and-matter)
+- **One outcome and the next prediction.** For the tested questions the odds
+  that the two signs disagree are those of a quantum measurement on a two-level
+  system. The makers choose how the private reference is drawn, and two of the
+  measurements observers can make have no common experiment, so the full
+  quantum rule is open. [Proof](#quantum-theory-in-the-records)
+- **A causal set and a curved spacetime.** The records of who read whose
+  record form one causal order, the starting object of causal set theory, and
+  every observer reconstructs it from its own book. On 80 cells its 1,200
+  events fit a curved spacetime with three space dimensions and one time
+  dimension. That spacetime is built to fit the order, other geometries fit
+  too, and a tick has no duration in seconds.
+  [Causal order](model/candidate_laws/janus/FIELDS.md#consensus-order)
+- **A field in the continuum limit.** On finer screens the totals of arriving
+  records approach a Gaussian field on the surface whose correlations are the
+  areas that growing hexagons share, and that field obeys a local equation
+  along six directions. It describes the spread of received information. A
+  quantum field that propagates is open.
+  [Continuum limit](model/candidate_laws/janus/FIELDS.md#continuum-limit)
+- **Particles are what observers can follow.** A particle is a lasting pattern
+  that observers can track as it moves and interacts. The repair law has not
+  yet produced one that moves after release.
+  [Scorecard](model/candidate_laws/janus/SCORECARD.md)
+
+**Where the ideas connect.** The order of the records is a causal set in the
+sense of Bombelli, Lee, Meyer and Sorkin. The law computes with signed bits
+and counts signs over a finite set of directions, which places it beside the
+bit-string physics of H. Pierre Noyes and David McGoveran and Michael
+Manthey's work on distributed computation. One history from every order of
+work is Newman's lemma, the same property that gives causal invariance in the
+Wolfram model.
 
 ### 2. A patch of the surface is a history
 
@@ -347,16 +355,16 @@ before the observations that decide each test.
 
 ## See it
 
-- **[Large Defect Collider](https://ldc.floatingpragma.ai/)**: the Unison
-  Spindle law and its control in your browser, with replays of settled spheres
-  and what their observers record.
+- **[Large Defect Collider](https://ldc.floatingpragma.ai/)**: replays of
+  settled spheres in your browser and what their observers record. Its
+  spheres were settled by an earlier repair law.
 - **[Experiments](https://floatingpragma.ai/experiments/)**: every settled
   sphere with its data and checksums.
 - **[Book](https://oph-book.floatingpragma.ai/)**: the whole story for any reader.
 
 ## Run it
 
-The [model guide](model/README.md) shows how to replay the reference law or
+The [model guide](model/README.md) shows how to replay the repair law or
 try a different one. The [reproduction guide](REPRODUCE.md) covers a clean checkout.
 
 ## Read it
@@ -365,7 +373,7 @@ try a different one. The [reproduction guide](REPRODUCE.md) covers a clean check
 | --- | --- |
 | **[Observers Who Read Their Universe into Existence](flagship/from_observer_consensus_to_standard_physics.pdf)** | The main paper: the whole argument with its proofs. Cite the [released version](https://philpapers.org/rec/MUEFOC). |
 | [Observers Are All You Need](paper/observers_are_all_you_need.pdf) | The whole argument in plain words |
-| [An Executable Observer](paper/executable_observer_construction.pdf) | The Unison Spindle law, its runs and what named observers record |
+| [An Executable Observer](paper/executable_observer_construction.pdf) | The repair law, its runs and what named observers record |
 | [Reality as a Consensus Protocol](paper/reality_as_consensus_protocol.pdf) | Neighbours who only compare and repair end with one history |
 | [Screen Microphysics](paper/screen_microphysics_and_observer_synchronization.pdf) | Why the repair rule is the only fair one, and the field on the screen |
 | [Gauge Structure](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) | Why the forces are those of the Standard Model |
@@ -377,23 +385,25 @@ The [paper index](paper/README.md) adds the companion papers on
 
 ## What we are working on
 
-**We are looking for one repair law from which quantum measurement, gauge
-symmetry, relativistic 3+1D geometry and Einstein gravity emerge together.** On our reference law, Unison Spindle,
-observers recover a consensus causal set and an effective 2+1D field at long
-wavelengths. Spindle supplies the Born probabilities for its clock readings.
-A local 3+1D description of the records assumes a source and Einstein’s
-equation. The [requirements](model/candidate_laws/REQUIREMENTS.md) and
-[default scorecard](model/candidate_laws/SCORECARD.md) track the four
-derivations on one construction. No law has closed all four. The next
-stage for a law that does is to check all 31 OpenWave criteria.
+**The repair law has to give quantum measurement, gauge symmetry,
+relativistic 3+1D geometry and Einstein gravity together.** On the repair
+law, observers agree on one history. The order of their records is a causal
+set that fits a curved 3+1D spacetime among other geometries, and the arrival
+of records has a continuum limit with a local field equation. The makers
+supply the private reference draw behind the quantum odds and the
+twelve-direction response. Clocks, distances, a particle that moves and
+gravity are open. The [requirements](model/candidate_laws/REQUIREMENTS.md) and
+the [scorecard](model/candidate_laws/janus/SCORECARD.md) track the four
+derivations on this law. Once all four close, the next stage is to check all
+31 OpenWave criteria.
 
-[Explore the candidate laws and join the search](model/candidate_laws/README.md)
+[Read the repair law and its scorecard](model/candidate_laws/janus/README.md)
 
 ## Where things are
 
 | Path | What it holds |
 | --- | --- |
-| [model/](model/README.md) | The Unison Spindle reference, its Loom control, the law search and the archive of earlier trials |
+| [model/](model/README.md) | The repair law, the law search and the archive of earlier trials |
 | [paper/](paper/README.md), [flagship/](flagship/), [extra/](extra/README.md), [cosmology/](cosmology/) | The papers |
 | [Lean/](Lean/) | The machine-checked proofs |
 | [code/](code/README.md) | Calculations behind the papers |

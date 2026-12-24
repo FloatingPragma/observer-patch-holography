@@ -9,7 +9,7 @@ energy to a vacancy or a double load.
 
 [Calculation](pair_inventory.py) · [Enumeration and controls](test_pair_inventory.py)
 · [Unison Arc readings](round_screen/spectra/identification/INVENTORY.md)
-· [Unison Loom readings](../../candidate_laws/unison_loom/INVENTORY.md)
+· [Unison Loom readings](../unison_loom/INVENTORY.md)
 
 ## 1 · What survives contact?
 

@@ -15,7 +15,7 @@ This is a candidate instrument. The final law is unknown.
 
 ## 1 · Substrate
 
-[Spindle](../../candidate_laws/unison_spindle/README.md) resets its five-mode hand
+[Spindle](../unison_spindle/README.md) resets its five-mode hand
 after each sign. [Spindle Projection](../spindle_projection/README.md)
 keeps the measured component and uses a probability sampler.
 [Rays](../../archived_laws/rays/README.md) derives a binary transition from a
@@ -88,7 +88,7 @@ stopped hand and 7.92 against an upper mean below 0.001 plus
 tests use error 0.001 under the conditional draw model.
 
 The retained dimensionless step is 0.1539 to 0.4696 on
-$[0,\sqrt{1/2}]$. The two [field meters](../../candidate_laws/unison_spindle/relative_orientation/STEP_PLAN.md)
+$[0,\sqrt{1/2}]$. The two [field meters](../unison_spindle/relative_orientation/STEP_PLAN.md)
 on the same ordinary histories give 0.3047 to 0.3706 on the
 positive branch. The hand comparison has zero power at the
 declared step by construction. The excluded alternatives

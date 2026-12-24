@@ -1,8 +1,6 @@
-"""Replay the Spindle reference, run a candidate, or inspect the carrier.
+"""Replay the reference repair law, run a candidate, or inspect the carrier.
 
-    python -m model                 replay eight reference runs
-    python -m model --full          include the confirmation cohort
-    python -m model --arrays        also compare platform-dependent array bytes
+    python -m model                 settle the stored runs of the repair law again
     python -m model run --list      show candidates with a small-sphere runner
     python -m model run --help      run a named law or trusted Python file
     python -m model carrier         check the fixed carrier

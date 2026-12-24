@@ -10,21 +10,15 @@
 
 ## Current laws
 
-### Reference · Unison Spindle
+### Reference · Janus
 
-[Unison Spindle](unison_spindle/README.md) is the executable reference. Neighbours repair their loads while a five-level hand turns at two frequencies. The first and last homes recover the same active history on replayed spheres. [Unison Loom](unison_loom/README.md) changes the free turn and gives a matched control for the second frequency. The same shared records admit geometries with different tidal responses.
+[Janus](janus/README.md) is the reference repair law. One neighbour asks for a direction. The other checks its previous direction and the request against one private reference direction and sends both signs, and the questioner confirms or reverses the request. A qubit predicts the full new page on the twelve directions. A [direct calculation](janus/DIRECT.md) recovers the same signed journals as local repair. The [order and field tests](janus/FIELDS.md) give a curved 3+1D realization of the finite order and a classical field of arriving records. Early neighbour memory, the full quantum measurement rule and an excitation that moves after release remain open. [Scorecard](janus/SCORECARD.md)
 
-[Spindle scorecard](unison_spindle/SCORECARD.md) · [Loom control](unison_loom/SCORECARD.md)
-
-### Leading research candidate · Janus
-
-[Janus](janus/README.md) sends two signs to a neighbour who compares them and returns a decision. A qubit predicts the full new page on the twelve directions. A [direct calculation](janus/DIRECT.md) recovers the same signed journals as local repair. The [order and field tests](janus/FIELDS.md) give a curved 3+1D realization of the finite order and a classical field of arriving records. Early neighbour memory, the full quantum measurement rule and an excitation that moves after release remain open. [Scorecard](janus/SCORECARD.md)
+The [archive](../archived_laws/README.md) preserves earlier laws, including the earlier reference law, with their scorecards and reproducible comparisons.
 
 ### Two experiments on Janus
 
 [Janus Exchange](janus_exchange/README.md) tests whether the next answer can move to another home after release. [Janus Pair](janus_pair/README.md) preserves one comparison through changes of question. [The price of protection](janus_pair/MIXTURE.md) is that a joint detector distinguishes preparations that give identical single replies. The protected sign has a classical transport law. Particle identity and proper duration remain open.
-
-The [archive](../archived_laws/README.md) preserves earlier laws, their scorecards and reproducible comparisons. Among them are [Hinge](../archived_laws/README.md#hinge), [Fold](../archived_laws/README.md#fold), [Double Check](../archived_laws/README.md#double-check), [Spindle Projection](../archived_laws/README.md#spindle-projection) and [Spindle Contest](../archived_laws/README.md#spindle-contest).
 
 ## Criteria for one law
 

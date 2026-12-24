@@ -124,7 +124,7 @@ three 80-home runs. This is a comparison across observers.
 ## Continuum limit
 
 **2a · What does the field describe?** For the finite screens use the
-[smooth surface construction](../unison_spindle/CENTRED.md#a-curved-surface-fits-the-whole-public-import-order)
+[smooth surface construction](../../archived_laws/unison_spindle/CENTRED.md#a-curved-surface-fits-the-whole-public-import-order)
 on the contact graph. For distinct home points its distance $D$ lies
 strictly between $d-1$ and $d$. Choose $\epsilon>0$ below half the
 smallest gap $D-(d-1)$. At each home place a smooth bump of integral

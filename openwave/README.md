@@ -7,8 +7,8 @@ the limits of the result.
 
 The Unison family of [repair laws](../model/candidate_laws/README.md) is the leading candidate
 family. Its reference law is the
-[Unison Spindle law](../model/candidate_laws/unison_spindle/README.md), and its control is the
-[Unison Loom law](../model/candidate_laws/unison_loom/README.md). In these laws observers reconstruct
+[Unison Spindle law](../model/archived_laws/unison_spindle/README.md), and its control is the
+[Unison Loom law](../model/archived_laws/unison_loom/README.md). In these laws observers reconstruct
 effective field descriptions of their own records, a three-dimensional reconstruction with gravity is
 shown only conditionally, and holographic decoding into three dimensions is work in progress. Other
 laws are under investigation, and the final law, the one that unifies the theory and discharges all

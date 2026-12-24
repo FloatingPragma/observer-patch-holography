@@ -79,39 +79,3 @@ def test_missing_or_invalid_output(tmp_path, code):
     with pytest.raises(SystemExit, match="2"):
         cli.main(["run", str(path), "--output", str(out)])
     assert not out.exists()
-
-
-@pytest.mark.parametrize("name", experiment.run_unison.NAMES)
-def test_matching_active_readings_and_quiet_start(name, capsys):
-    def read(home, seed):
-        result = invoke(capsys, name, "--observer", str(home), "--seed", str(seed))[
-            "result"
-        ]
-        assert result["receipt"]["receiver"] == home
-        assert result["receipt"]["last_repair"] == len(result["records"])
-        assert result["receipt"]["engine"] == "native"
-        return result
-
-    left, right = (read(home, 1990003) for home in (11, 16))
-    assert left["receipt"]["active_sha256"] == right["receipt"]["active_sha256"]
-    assert left["records"]
-    for a, b in zip(left["records"], right["records"], strict=True):
-        x = next(e for e in a["contacts"] if e["peer"] == 16)
-        y = next(e for e in b["contacts"] if e["peer"] == 11)
-        assert x["before"] == y["before"][::-1] and x["after"] == y["after"][::-1]
-        assert all(x[k] == y[k] for k in ("lo", "hi", "close"))
-    assert read(19, 32)["records"] == []
-
-
-def test_reply_matches_prior_collider_delivery(capsys):
-    from ..candidate_laws.unison_reply import packet
-    from ..candidate_laws.chime import sphere
-
-    result = invoke(capsys, "unison_reply", "--observer", "16")["result"]
-    _, info, tape, hand = next(x for x in packet.load() if x[0] == "1990003")
-    words = sphere._codes(info)[16].reshape(-1, 3)
-    for t, row in enumerate(result["records"]):
-        assert row["hand"] == hand[t, 16]
-        assert [e["word"] for e in row["contacts"]] == words[t].tolist()
-        assert [e["peer"] for e in row["contacts"]] == tape["lab"][t, 16].tolist()
-    assert len(result["records"]) == len(words)

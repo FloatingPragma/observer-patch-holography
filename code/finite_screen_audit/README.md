@@ -42,8 +42,8 @@ same S and K for a ring and a path with different seam cuts.
 
 ### What the first comparison can distinguish
 
-[Spindle](../../model/candidate_laws/unison_spindle/law.py) uses the
-[Loom opening](../../model/candidate_laws/unison_loom/law.py). At total
+[Spindle](../../model/archived_laws/unison_spindle/law.py) uses the
+[Loom opening](../../model/archived_laws/unison_loom/law.py). At total
 20 the [stopping rule](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/sphere.py) skips
 repair on the all-single opening. To keep its probability fixed, move
 mass between two active strings. Exchange `11` inside for `02` outside,
@@ -67,7 +67,7 @@ needs an allowed two-sided path on the same observer records, independent
 proper volume and a saturated entropy-area bound. Counting four homes
 supplies none of these measurements.
 
-The [complete Spindle test](../../model/candidate_laws/unison_spindle/conditional_entropy/OPENING.md)
+The [complete Spindle test](../../model/archived_laws/unison_spindle/conditional_entropy/OPENING.md)
 uses two active strings with counts `(1, 18, 1)`. Here even the parity
 and reversal record of **every** gate through settlement misses the
 exchange. The full transactions still locate it.
