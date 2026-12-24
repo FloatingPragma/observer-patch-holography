@@ -1,8 +1,10 @@
 # Hinge Ratio
 
-[Plan](PLAN.md) · [Rule and independent execution](kernel.py) · [Agreement](agreement.py) · [Probe and return](PROBE.md) · [Correcting a false history](BOOKS.md) · [One local phase](PHASE.md) · [Timing a pulse](PATCH.md) · [Checks](test_ratio.py) · [Scorecard](SCORECARD.md)
+[Plan](PLAN.md) · [Rule and independent execution](kernel.py) · [Agreement](agreement.py) · [Probe and return](PROBE.md) · [Correcting a false history](BOOKS.md) · [One local phase](PHASE.md) · [Timing a pulse](PATCH.md) · [One observer, 126 switches](FRONT.md) · [Checks](test_ratio.py) · [Scorecard](SCORECARD.md)
 
 **A passing signal changes how much of a second signal crosses a home.** In [eighteen comparisons](PROBE.md) the second signal arrived unchanged at the home. More incident strength reduced its transmitted contrast each time. This dependence is a design choice. The test asks whether the records reveal it separately from interference and whether it predicts what comes back later. The final law remains open.
+
+On a prepared clock, [home 63](FRONT.md) detects all 126 single switches and identifies the address in 124 cases. The control leaves twelve switches invisible through nine deliveries. Both results require the declared family of preparations. The clock reads delivery positions. Independent proper time remains open.
 
 The [Hinge Pairs control](../hinge_pairs/README.md) fixes the transfer after repair. [Changing a stored repair](../hinge_pairs/CROSSING.md) changes the transfer, while a passing pulse cannot. Hinge Ratio changes one operation. It uses the home’s current squared packet strength to choose the relative weight of the lanes it retains. The measured effect has a local account on the screen. It gives no evidence yet for a gravitational coupling or a universal clock.
 
