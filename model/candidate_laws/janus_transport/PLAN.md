@@ -1,0 +1,17 @@
+# Can a sharp answer leave a second response intact?
+
+Janus Transport is an experimental memory rule. Janus is the reference candidate. The final law remains open. Work from the [four-slot obstruction](../janus_retain/PROTECTION.md) and [loss of long reversible paths](../janus_retain/LOOPS.md). Change the memory left by one comparison. No answer is discarded.
+
+## 1 · What is necessary?
+
+Retain a second response with six measurable contrasts behind each signed port. Share the [delivery rule](../janus_balance/law.py). Every ordinary request has the Janus page probabilities regardless of that second response. Require ordinary sharp conditioning that preserves the full certain sector and no extra outcome label. In a finite trace representation with a complete two-level response per sign, find the minimum dimension and the inequivalent possibilities for the conditional action. Seek a rule expressed in directional comparisons alone. Distinguish imposed assumptions, actual records and inferred phases. Test the coverage proof and all three orders. Identify the limits under A1, A2 and A3.
+
+## 2a · A change of question that distinguishes two updates
+
+Use the shortest turn sending the last signed port to the new signed port. The control leaves the additional response fixed in one laboratory frame. Check each update against a representation of all ordinary questions, including the first sign. Track which intervention can vary the extra response without changing an ordinary question. Compare the same late detector on both rules. Verify whether ordinary requests along native directions can produce an indefinitely resolving clock, or only a finite set of returns.
+
+## 2b · Reserve all branches
+
+Open each home sharply at 0 from an independent uniform native input. Its first sign supplies an independent fair label. If the decision is negative, use the native half turn around the normal of ports 0 and 1 to register the signed port at 0. Prepare the additional response at port 1 in this registration, reversed for a negative label. On each edge from $p$ to $q$ of a requested path use the current registration to ask for $q$. On a negative decision, compose the registration on the right with the native half turn around the normal to $p,q$. This is a relabelling of later requests only. Never condition the sample on the answer. At the end ask the retained response sharply at registered port 7. Use the same registration for both rules and separately test the identity rule with its matching fixed detector. Make all remaining deliveries.
+
+Use 256 complete 20 home screens from seed 14250000 with one circuit and 96 complete 80 home screens from 14252000 with three circuits. Cycle orders by seed modulo three. Even authors use $(0,1,7,0)$ and odd authors reverse it. Compare each receipt with the next record at the service peer and the opening at home 0. Score the final sign times the first sign. Predict means $1/5+(4/5)\cos((2\mp k)\pi/5)$ for $k$ circuits forward and reverse under transport. Predict $1/\sqrt5$ with fixed memory and its matching fixed detector. Derive and check the fixed memory response to the same registered detector. Use simultaneous 95 percent Hoeffding intervals for all twelve means. Preserve the number of failures to align and all early decision strings. Distinguish branchwise predictions from an average over the different possible detector commands.
