@@ -4,7 +4,7 @@
 
 Janus Carry is an experimental relative of [Janus](../janus/README.md), the reference law. The final law remains open. This test establishes neither physical duration nor gravity. The response has a classical explanation.
 
-[Plan](PLAN.md) · [Repair](law.py) · [Readers](reader.py) · [Experiments](trial.py) · [Order test](cycle.py) · [One-bit limit](#a-limit-for-every-rule-in-this-one-bit-class) · [Receipts](results.json) · [Tests](test_carry.py) · [Scorecard](SCORECARD.md)
+[Plan](PLAN.md) · [Repair](law.py) · [Readers](reader.py) · [Experiments](trial.py) · [Order test](cycle.py) · [One-bit limit](#a-limit-for-every-rule-in-this-one-bit-class) · [Longer counters](#can-a-longer-counter-restore-the-timing-signal) · [Receipts](results.json) · [Tests](test_carry.py) · [Scorecard](SCORECARD.md)
 
 ## 1 · What is the least memory for pairing?
 
@@ -122,6 +122,20 @@ There are four choices each for $f$ and $g$. Eight have constant $f$ and cannot 
 | 1, 0 | 0, 0 | 0 | 8, 5, 10, 25 | 8/10, 6/7, 7/8, 8/9 |
 
 The [finite check](test_contact_class.py) calculates these witnesses twice, first with a bit at each edge, then with disagreement counts and a precomputed sequence of outputs at each endpoint. The strict orders exclude reciprocity for this detector even when updates may erase memory. A different detector, a different contact update on agreement or more memory lies outside the result. In particular, reciprocity of first changes is an extra ranging hypothesis. OPH does not require every detector to obey it.
+
+## Can a longer counter restore the timing signal?
+
+**Counting more disagreements cannot retain a mark-dependent first arrival across two contacts under the following tests.** Allow arbitrary deterministic memory at a contact. Start every contact in the same condition. Advance its memory only on disagreement, by the same transition each time. The opening comparison consumes an occurrence if the opening bits differ. Discard its output. After launch each disagreement can toggle the two older products according to its occurrence number. Agreement neither emits nor advances memory. Keep the 80-home chart and one negative launch product.
+
+Require every one-contact and two-contact receiver to respond by the final reply. Require the observed first arrivals to admit reciprocal costs with monotone endpoint readings as above. Test these requirements even for the opening with negative products at homes **8, 9, 22, 32, 35, 36, 73 and 79**. This pattern was selected by searching for counterexamples. These are additional instrument requirements for this argument. They go beyond the preceding one-bit test and do not assume that every OPH signal must satisfy reciprocity.
+
+There are ten updates after launch. A contact can therefore use at most eleven outputs, including the opening. Its entire behaviour here is covered by one binary word of length eleven, however large the internal memory. The [finite check](test_counter_limit.py) eliminates words by just ten required arrivals and six forbidden strict cycles of three receivers each. It takes the following steps.
+
+1. For each of the 22 senders in those checks, compute all 2,048 responses in parallel. Each bit position in an integer represents one possible rule. At a disagreement consume the next output at that position. At every update record which receivers have ever changed since launch.
+2. Keep the rules giving a response on each of the ten named paths. This leaves 1,168 words. For the six oriented triangles discard a rule only when **all six arrivals are present** and each receiver sees its preceding sender earlier. Missing responses supply no order. The successive counts are 656, 400, 280, 184, 152 and 128.
+3. Exactly the 128 words beginning with four ones pass this subset of tests. Every agreement stays idle and every disagreement acts immediately through the first three updates, even when the opening used one occurrence. All opening patterns must therefore give the same responses through position three for a given launch. At a neighbour the first change comes at one. At distance two the unique two-contact path gives the first change at two.
+
+This is a necessary condition. The 128 words need not pass the remaining tests. Later responses can still depend on the opening. To change the early signal while keeping the tests, a repair must use information beyond disagreement count or change another assumption such as the detector.
 
 ## Replay
 
