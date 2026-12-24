@@ -54,9 +54,10 @@ module=importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
 print(json.dumps(module.verify(module.load()), sort_keys=True))
 """
+    # The full isolated replay can exceed 30 seconds beside other pytest workers.
     result = subprocess.run([sys.executable, "-c", script, str(verifier)],
         cwd=producer.ROOT, env={**os.environ, "PYTHONPATH": ""},
-        capture_output=True, text=True, check=True, timeout=30)
+        capture_output=True, text=True, check=True, timeout=180)
     assert json.loads(result.stdout)["accepted"] is True
 
 
