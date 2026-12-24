@@ -6,7 +6,7 @@ mpmath==1.3.0
 networkx==3.7
 python-flint==0.9.0      # exact ball arithmetic
 jsonschema==4.26.0       # receipt schemas checked by the calculations behind the papers
-camb==2.0.5              # CMB Boltzmann calculator used by the cosmology calculations
+camb==1.6.6              # version used for the stored CMB polarization and held scores
 PyYAML==6.0.3
 pytest==9.0.2
 pytest-xdist==3.8.0
