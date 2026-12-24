@@ -5,7 +5,8 @@ import { readFileSync } from "node:fs";
 import { pinned, sha } from "../janus/pinned.mjs";
 
 const { OPP, SIDE, pageOf, screen, tape, run, wordsOf, journalVersions } = await pinned(process.argv[2]);
-const saved = JSON.parse(readFileSync(new URL("results.json", import.meta.url), "utf8"));
+const load = name => JSON.parse(readFileSync(new URL(name, import.meta.url), "utf8"));
+const saved = { ...load("results.json"), ...load("field.json").batches };
 const signed = (q,s) => s===1 ? q : OPP[q];
 const at = (data,h,i) => pageOf(data[3*h+i]);
 function parity(data,h) {
@@ -194,3 +195,8 @@ for(const [marks,pairs] of [
   }
 }
 play(1,"echo",echoes);
+
+// Hidden launch field trials. The classifier only receives signed commands.
+for(const [name,flips] of [["central",[]],["toggle",[3]]]) {
+  play(1,name,plain.map((_,i)=>timed(i,flips)));
+}
