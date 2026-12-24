@@ -23,6 +23,8 @@ def instruction(seed, home, r, request):
     rng = Random(f"Janus exchange choice/{seed}/{home}/{r}")
     slot = rng.randrange(3)
     q = rng.randrange(12) if request is None else request
+    if q not in network.ports:
+        raise ValueError("Request outside the twelve ports")
     source = Random(f"Janus exchange pole/{seed}/{home}/{r}")
     u, _ = law.exact_pole(q, iter(lambda: source.getrandbits(64), None))
     return slot, q, u

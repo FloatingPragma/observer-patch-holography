@@ -8,16 +8,7 @@ import pytest
 
 from ..janus import law as janus, network
 from . import mixture
-
-
-def add(*terms):
-    return tuple(map(sum, zip(*terms, strict=True)))
-
-
-def mul(a, b):
-    x, y = a
-    z, t = b
-    return x * z + 5 * y * t, x * t + y * z
+from .exact import add, mul, dot5
 
 
 def positive_or_zero(pair):
@@ -50,11 +41,6 @@ def test_single_equivalence_and_joint_failure():
         if q == mixture.Q:
             assert a == (960, 0)
             assert b == (-320, 640)
-
-
-def dot5(a, b):
-    sign = network.side(a, b)
-    return (5 * sign, 0) if janus.aligned(a, b) else (0, sign)
 
 
 def test_finite_sharpness():

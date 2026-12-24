@@ -20,6 +20,10 @@
 
 [Janus](janus/README.md) sends two signs to a neighbour who compares them and returns a decision. A qubit predicts the full new page on the twelve directions. A [direct calculation](janus/DIRECT.md) recovers the same signed journals as local repair. The [order and field tests](janus/FIELDS.md) give a curved 3+1D realization of the finite order and a classical field of arriving records. Early neighbour memory, the full quantum measurement rule and an excitation that moves after release remain open. [Scorecard](janus/SCORECARD.md)
 
+### Two experiments on Janus
+
+[Janus Exchange](janus_exchange/README.md) tests whether the next answer can move to another home after release. [Janus Pair](janus_pair/README.md) preserves one comparison through changes of question. [The price of protection](janus_pair/MIXTURE.md) is that a joint detector distinguishes preparations that give identical single replies. The protected sign has a classical transport law. Particle identity and proper duration remain open.
+
 The [archive](../archived_laws/README.md) preserves earlier laws, their scorecards and reproducible comparisons. Among them are [Hinge](../archived_laws/README.md#hinge), [Fold](../archived_laws/README.md#fold), [Double Check](../archived_laws/README.md#double-check), [Spindle Projection](../archived_laws/README.md#spindle-projection) and [Spindle Contest](../archived_laws/README.md#spindle-contest).
 
 ## Criteria for one law

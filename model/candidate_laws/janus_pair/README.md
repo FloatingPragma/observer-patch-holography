@@ -6,7 +6,7 @@ There is a price. [Two preparations](MIXTURE.md) that agree in every single Janu
 
 Janus Pair is an experimental variant of [Janus](../janus/README.md). [Unison Spindle](../unison_spindle/README.md) remains the reference. The final law remains open.
 
-[Measurement constraint](MIXTURE.md) · [Plan](PLAN.md) · [Repair](law.py) · [Readers](reader.py) · [Split probe](NOISE.md) · [Scorecard](SCORECARD.md)
+[Two sign sectors](SECTORS.md) · [Measurement constraint](MIXTURE.md) · [Plan](PLAN.md) · [Repair](law.py) · [Readers](reader.py) · [Split probe](NOISE.md) · [Scorecard](SCORECARD.md)
 
 ## 1 · Which reading can survive a new question?
 
@@ -65,9 +65,23 @@ The [settlement argument](../janus_exchange/README.md) applies unchanged to the 
 
 The masked predictor and the full local forecast have different jobs. The former locates a released difference from a known preparation. The latter uses both decisions from earlier pages to predict the next decision. The [split test](NOISE.md) separates the two.
 
+## 2b · Can the sign change an independent clock?
+
+[Source test](feedback.py) · [Results](feedback.json) · [Two shared events](../../../paper/screen_microphysics_and_observer_synchronization.tex#L1765-L1802) · [Third comparison](../../../Lean/Time/ClockComparison.lean#L168)
+
+On eight Level 1 screens starting at seed 14189000, compare the ordinary opening, a left reversal at 0, one at 4 and both. Leave the right preparations and question protocol unchanged. In a separate projection retain every right page, proposal, sender, delivery and local count. Exclude left signs, decisions and their copies. These are independent **of the intervention**. The two comparisons may share noise.
+
+With identical draws, the right input after every exchange is its own last decision times its request. Induct on the preceding pages. Every projected reply agrees, and first deliveries, waits and hand counts agree since their rules use the same contacts and coverage. This is a calculation on the law. Because the draws have the same distribution in every arm, the full projected distributions agree also in experiments with independent draws. No statistic of that instrument can distinguish these sources. The result requires questions chosen independently of the left signs or by the same policy on right histories. A reader that sees both comparisons can detect the sign.
+
+On the shared tape the relative signs at every version are a permutation fixed by the right reports. Hence $Z_{00}-Z_{10}-Z_{01}+Z_{11}=0$ at every home. The replay checks all 7,680 instances. The double release changes exactly 24 decisions per book over twelve counts, so the intervention did reach the joint reader. Nonlinear functions of two recorded signs need not have zero mixed difference. This excludes a change in the independent readings from these releases. It leaves other source definitions and other laws open.
+
+**Clock comparison.** At each contact both homes record the same comparison once they have their own and the other's preceding right pages. Match the ordered pair of pages including addresses without using clock labels. Select the first two comparisons and reserve the last at the lower address. Reject a repeated key as unresolved. Use the first two local count pairs $(x,u),(y,v)$ as anchors. For the last pair $(z,w)$ test $(z-x)(v-u)=(y-x)(w-u)$. At homes 0 and 4 on the first screen the pairs are $(1,1),(2,2),(12,12)$. Across the eight screens 956 of 960 contacts gave unique matches and passed. Each fails if the last reading on just one side increases by one. Four had repeated keys. The intervention arms repeat the projected records and add no clock trials.
+
+The delivery convention enforces these synchronized comparisons. Replacing both counts by their squares also passes every matched test. No value for the duration of a wait or the division between travel and processing follows. In particular a positive agreement test supplies no gravitational response to the released sign. A candidate for such a response must change an independently readable clock, return or trajectory when the source changes, or establish that change through a finite implication on the same law.
+
 ## What remains open
 
-A classical sign carried by random exchanges accounts for all the protected readings. Indeed on a fixed screen every eigenvalue of $K$ lies in $[2/3,1]$ by symmetry and degree three. The ensemble mean of this reading has only stationary or decaying modes. It supplies no oscillation frequency to identify with rest energy. Each marginal comparison still follows the Janus probabilities, while the joint instrument uses a supplied correlation. The experiment establishes neither quantum error correction nor a common Hilbert-space representation of all joint questions.
+A classical sign carried by random exchanges accounts for all the protected readings. Indeed on a fixed screen every eigenvalue of $K$ lies in $[2/3,1]$ by symmetry and degree three. The ensemble mean of this reading has only stationary or decaying modes. It supplies no oscillation frequency to identify with rest energy. Each marginal comparison still follows the Janus probabilities, while the joint instrument uses a supplied correlation. [The fresh replies](SECTORS.md) after launch have a minimal four-dimensional trace representation with two qubit blocks. Including arbitrary openings requires dimension at least seven. No quantum error correction follows.
 
 The books stop after coverage. Motion on these contacts establishes no three-dimensional path, proper duration or persistence at arbitrarily late tests. Charge, spin, statistics and a calibrated response to a source remain open. The negative decision has no assigned species.
 
@@ -79,4 +93,4 @@ Run from the OPH root with the model environment and assertions enabled.
 python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_pair
 ```
 
-For receipts run `python -B -m model.candidate_laws.janus_pair.release` and substitute `split`, `noise` or `mixture` for the other experiments. Each receipt records the atlas SHA-256 and the hash of the sequence of binary journal digests as in the [delivery rule](../janus_exchange/README.md). The [control order](release.py) is ordinary, adjacent pair, exchange disabled, unrestricted. These are new local OPH runs, separate from Janus and from the reference law.
+For receipts run `python -B -m model.candidate_laws.janus_pair.release` and substitute `split`, `noise`, `mixture`, `sectors` or `feedback` for the other experiments. Each receipt records the atlas SHA-256 and the hash of the sequence of binary journal digests as in the [delivery rule](../janus_exchange/README.md). The [control order](release.py) is ordinary, adjacent pair, exchange disabled, unrestricted. These are new local OPH runs, separate from Janus and from the reference law.

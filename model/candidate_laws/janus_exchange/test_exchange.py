@@ -11,6 +11,11 @@ from ..janus import law as janus, network as net
 from . import audit, law, oblique, readers, release
 
 
+def test_invalid_request():
+    with pytest.raises(ValueError, match="twelve ports"):
+        law.instruction(1, 0, 0, 12)
+
+
 def test_baseline():
     opening = janus.opening(20, 321)
     p, requests = opening[0]
