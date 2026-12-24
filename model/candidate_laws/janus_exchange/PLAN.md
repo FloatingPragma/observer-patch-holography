@@ -21,3 +21,11 @@ Use seeds 14182000 through 14182063 at each level, home zero, and retain every t
 ## 2b · Comparisons
 
 Test whether the endpoints can predict the next signed decision from their reports alone. Compare a local hand with the number of transfers. Determine what information is missing to turn those comparisons into physical duration. The [particle test](../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L149-L154) also needs tests at arbitrarily late visits. Finite release data, a supplied axis or a property of the simulator alone cannot establish that criterion.
+
+## 2a and 2b · Changing the detector
+
+Changing from 0 to an adjacent direction after the first page lost the single negative decision in all 32 controls. In a separate experiment ask whether a signed contrast still moves. Use complete Level 1 books and one fixed tilt to direction 1 at version one. Continue asking 1. Hide all signed decisions and all copies from the predictor. Supply home 0 as the source, the contacts, local counts and two treatments. In one use only the last new decisions. In the other, obtain the earlier proposals and the first signs x, withholding y as well as w. Keep all outcomes, including inferred stays and contradictions.
+
+Predict the displacement distribution by the matrix with diagonal 5/6 and 1/18 per contact. If the proposed permutation argument works, the contrast from reversing the preparation at home 0 is twice the cosine of the tilt times this distribution. Also predict a joint outcome law and how much information is lost without the earlier comparisons. Derive and check the likelihood against an independent vacuum sample. Keep the forecast from the contact matrix separate from a simulation. In a negative control shift the predicted location to a neighbour before reading the result.
+
+Use 128 releases in each arm, disjoint seeds 14182300 to 14182427 for the vacuum and 14182500 to 14182627 for the reversed preparation. Reserve every final author decision until both predictors have committed. Report the first sign and proposal method on movers separately and give finite sample error. Distinguish an inferred random permutation from a physical trajectory. Do not select only runs with a negative answer at the prediction.
