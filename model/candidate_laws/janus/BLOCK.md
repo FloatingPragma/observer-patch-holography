@@ -39,9 +39,39 @@ On the four nonzero entries the likelihood difference has sign $y_1y_2$. The tot
 
 In the calibrated experiment a single decision carries no partition information. A pair still predicts the partition on 60.12 percent of trials. Any correction requiring these records to hide that partition fails even though every one-site response is calibrated. The four openings are classical preparations. This measures a leak in their delivered records. It makes no claim that the four homes prepared an entangled state.
 
+## 2a and 2b · Hiding the partition also loses it
+
+In the [fourth preparation](BLOCK_PLAN.md) we change the correlations between the private probes. This is a supplied preparation, separate from the independent tickets. No repair step changes. In each group select one of four positions uniformly. Give that position a negative mask sign and the other three positive signs with probability $1/2+g$. Otherwise reverse them all. For each slot draw from the calibrated distribution at request 1, conditional on the comparison between 0 and 1 giving its assigned mask sign. The [preparer](block.py) makes these choices independently of the openings before the first service.
+
+Every slot still has the original pole law because each mask has mean $g$. If $x$ is the opening pattern and $y$ the four decisions, the probability of $y$ given $x$ is
+
+$
+\Pr(y\mid x)=\begin{cases}
+(1+g\,x\cdot y)/8 & \prod_i x_i y_i=-1,\\
+0 & \text{otherwise}.
+\end{cases}
+$
+
+For either partition, averaging over its unobserved fair global sign gives probability $1/8$ on every odd string. Conditional on the masks the orientations of the poles are still independent and fair, so the two individual pulses reveal no further information. This privacy statement is for one four-author group. The shared label and global sign in this experiment could leak through comparisons **between** groups. Never count them as independently prepared labels. The pair score, mask product and contrast within each group cancel the global sign and partition exactly, so their noise comes from independent groups.
+
+On another 1,024 complete screens the contrast was $9080/20480=0.4434$. The partition detector was correct on $2544/5120=49.69$ percent of groups. It scored $2576/5120=50.31$ percent on the second pages, orienting their decisions relative to port 1. The parity was $-1$ in every group. For these four tests the simultaneous 95 percent radius is $\sqrt{\log(160)/(2\cdot5120)}<0.0223$ for the three variable means. The average of the four signed products in one group is either $-1/2$ or $1/2$.
+
+At the first signed reset each author keeps the signed requested axis as its next input. Its distribution is already fixed by the released reply. All later private tickets are fresh. Therefore every subsequent **own** page of these four authors, given their first replies, is independent of the initial label. The old pages persist but no later detector on these four page streams can recover a perfectly hidden label. This last assertion assumes the fair hidden orientation and no other groups, receipts from them, preparation log or shared seed. It applies to this particular native reset. A protected memory needs a further response that remains available after the reply.
+
+### Audit with the complete journal
+
+The single-group restriction matters. The first entry of one group and the second entry of another share a hidden orientation. Their product cancels it. When each group's mask is independent, this guess is correct with probability $(1+g^2)/2=3/5$. The retrospective score was 1,217 of 2,048. On two fresh arms the [reader](block.mjs) used groups 0 and 1 and groups 2 and 3. It also tried the second reports, which add a transmission factor $(1+5g)/6$ per author.
+
+| Orientation | First reports | Prediction | Second reports | Prediction |
+|---|---:|---:|---:|---:|
+| Shared | 1,223 / 2,048 | 0.6000 | 1,045 / 2,048 | 0.5291 |
+| Private to each group | 1,027 / 2,048 | 0.5000 | 1,016 / 2,048 | 0.5000 |
+
+The simultaneous 95 percent radius for the four scores is $\sqrt{\log(160)/4096}<0.0353$. The second readings alone lack the resolution to separate the two predictions. With independent fair orientations the first group distributions multiply given the partition and each is identical for both labels. Subsequent tickets are independent and every delivery is a copy of the resulting pages. Thus the **whole delivered journal** is independent of the label in the ideal private-orientation preparation. This statement concerns the public records on these tapes with the trial order and seed withheld. The separate comparison with a common orientation shows why testing one group is insufficient.
+
 ## Replay
 
-The [kernel](block.mjs) checks the three source hashes after newline normalization, settles each complete sphere and extracts each recipient's delivered seals. The [independent Python run](block.py) uses the Janus service and three orders. Each receipt records the first seed, number of screens and SHA-256 of concatenated binary [full-history digests](network.py) in increasing seed order. Histograms are by partition in the stated order, then by the four signs as bits, minus coded one with the first sign most significant. Both implementations agree on all three hashes and all counts.
+The [kernel](block.mjs) checks the three source hashes after newline normalization, settles each complete sphere and extracts each recipient's delivered seals. The [independent Python run](block.py) uses the Janus service and three orders. Each receipt records the first seed, number of screens and SHA-256 of concatenated binary [full-history digests](network.py) in increasing seed order. Histograms are by partition in the stated order, then by the four signs as bits, negative one and first sign most significant. Both implementations agree on all six hashes and all counts.
 
 From OPH, with a checkout of [this Collider revision](https://github.com/muellerberndt/large-defect-collider/tree/5d5f8d0ba25e476bd5c22aeb7787974d41160801) at the location named by the environment variable below, run
 

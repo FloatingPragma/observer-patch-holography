@@ -48,6 +48,10 @@ For $m$ comparisons the simultaneous 95 percent Hoeffding radius is $d\sqrt{\log
 
 An earlier version used the ordinary sharp request when the last signed tag already matched the retained direction. After one weak reply on axis $q$, that flag occurs with probability $(1+g)/2$ on the balanced mixture of its two poles and zero on a balanced oblique pair, where $g=1/\sqrt5$. Both preparations have zero mean contrast. The flag therefore breaks mixture equivalence. The corrected protocol always sends the registered request through the late comparison. Its private sharp table is identical in the affected cases. Replaying all seeds leaves the sign counts unchanged. The [old book digests](leak.json) and [header reconstruction](trial.py) preserve the failed test.
 
+## Can correction protect every answer?
+
+A [four-slot calculation](PROTECTION.md) gives identical early reports with two different later phase predictions. Keeping the original local updates forces the independent distribution and exposes a joint label. Correcting every branch needs a different memory operation. The proposed joint operation remains a calculation.
+
 ## Replay
 
 From the repository root in the model environment run

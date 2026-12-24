@@ -52,6 +52,24 @@ def test_collider_screen_digests():
         Path(__file__).with_name("block.json").read_text(encoding="utf-8")
     )
     g = 1 / sqrt(5)
+    extra = got["masked"]
+    row = extra["totals"]
+    n = sum(map(sum, row["histogram"]))
+    r = sqrt(log(160) / (2 * n))
+    assert n == 5120 and row["parity"] == -n
+    assert abs(row["products"] / (4 * n) - g) <= r
+    assert abs(row["correct"] / n - 0.5) <= r and abs(extra["later"] / n - 0.5) <= r
+    for bins in row["histogram"]:
+        assert all((m > 0) == (i.bit_count() % 2 == 1) for i, m in enumerate(bins))
+    for name in ("shared", "private"):
+        c = (1 + 5 * g) / 6
+        expected = (
+            ((1 + g * g) / 2, (1 + g * g * c * c) / 2)
+            if name == "shared"
+            else (0.5, 0.5)
+        )
+        for actual, forecast in zip(got[name]["cross"], expected, strict=True):
+            assert abs(actual / 2048 - forecast) <= sqrt(log(160) / 4096)
     for row, c in [
         (got["ordinary"]["totals"], (1 + 5 * g) / 6),
         (got["ordinary"]["oblique"], g),
@@ -69,3 +87,14 @@ def test_collider_screen_digests():
     assert (calibrated["products"] - literal["products"]) / (4 * 5120) > 2 * sqrt(
         log(480) / 10240
     )
+
+
+def test_correlated_preparation():
+    for i in range(24):
+        seed = 14236000 + i
+        start = block.prepare(seed, "masked", (1, 1, -1, -1))
+        for j in range(0, 20, 4):
+            probes = [offers[0][1] for _, offers in start[j : j + 4]]
+            signs = [network.side(0, k) * network.side(1, k) for k in probes]
+            assert prod(signs) == -1
+            assert signs == [block.masks(seed, h) for h in range(j, j + 4)]

@@ -17,15 +17,57 @@ for (const [name, hash] of Object.entries({
   const data = readFileSync(file(name), "utf8").replaceAll("\r\n", "\n");
   assert.equal(sha().update(data).digest("hex"), hash);
 }
-const { run, tape, digestOfRun, journalVersions, wordsOf, pageOf } = await import(file("janus.js"));
-const { SIDE, OPP } = await import(file("janus-tables.js"));
+const { PyRandom, run, tape, digestOfRun, journalVersions, wordsOf, pageOf } = await import(file("janus.js"));
+const { SIDE, OPP, CUT, STRICT } = await import(file("janus-tables.js"));
 const homes = Array.from({ length: 20 }, (_, h) => h);
 const axis = (p) => Math.min(p, OPP[p]);
 
+function word(rng) {
+  rng.bits64();
+  return (BigInt(rng.high) << 32n) + BigInt(rng.low);
+}
+
+function mask(seed, block) {
+  const rng = new PyRandom("Janus block sign/" + seed + "/" + block);
+  const slot = rng.u32() >>> 30;
+  const n = word(rng);
+  const size = 1n << 64n;
+  const low = (k) => 2n*k <= size || 5n*(2n*k-size)**2n < 4n*size**2n;
+  assert.equal(low(n), low(n+1n), "Mask requires a longer ticket");
+  return [0,1,2,3].map((j) => (j === slot ? -1 : 1) * (low(n) ? 1 : -1));
+}
+
+function probe(seed, h, target) {
+  const rng = new PyRandom("Janus block probe/" + seed + "/" + h);
+  for (;;) {
+    const n = word(rng);
+    let u = 0;
+    while (u < 11 && n >= CUT[1][u]) {
+      assert(n !== CUT[1][u] || !STRICT[1][u], "Probe requires a longer ticket");
+      u++;
+    }
+    if (SIDE[0][u]*SIDE[1][u] === target) return u;
+  }
+}
+
+const masked = (arm) => ["masked","shared","private"].includes(arm);
+function flip(seed, arm, group) {
+  if (arm !== "private") return 1;
+  return new PyRandom("Janus block orientation/" + seed + "/" + group).u32() >>> 31 ? 1 : -1;
+}
+
 function prepare(settings, arm, pattern) {
-  const input = homes.map((h) => ({ opening: pattern[h % 4] === 1 ? 0 : 3 }));
+  const input = homes.map((h) => ({ opening: pattern[h % 4] * flip(settings.seeds[0],arm,h >> 2) === 1 ? 0 : 3 }));
   if (arm !== "ordinary") {
     for (const row of input) row.requests = [1, null, null];
+  }
+  if (masked(arm)) {
+    const [seed] = settings.seeds;
+    for (let h = 0; h < 20; h += 4) {
+      mask(seed, h/4).forEach((z, j) => {
+        input[h+j].poles = [probe(seed, h+j, z), null, null];
+      });
+    }
   }
   if (arm === "calibrated") {
     // At this pin a replacement request leaves the original pole untouched.
@@ -39,7 +81,7 @@ function prepare(settings, arm, pattern) {
   return Object.fromEntries(input.entries());
 }
 
-function delivered(files, seed) {
+function delivered(files, seed, slot = 0) {
   const words = wordsOf(files.get("journals-all.u32"));
   const pages = files.get("pages-" + seed + ".bin");
   let at = 0;
@@ -51,7 +93,7 @@ function delivered(files, seed) {
       const held = new Map();
       for (const { runs } of journalVersions(words.subarray(at + 2, stop))) {
         for (let j = 0; j < runs.length; j += 2) {
-          for (let i = runs[j]; i < runs[j + 1]; ++i) held.set(i, pageOf(pages[3 * i]));
+          for (let i = runs[j]; i < runs[j + 1]; ++i) held.set(i, pageOf(pages[3 * i + slot]));
         }
       }
       assert.equal(held.size, 20);
@@ -77,6 +119,8 @@ function record(row, pages, partition, pattern) {
 }
 
 function experiment(arm, first) {
+  let later = 0;
+  const cross = [0,0];
   const totals = count(), oblique = count(), history = sha();
   for (let k = 0; k < 1024; ++k) {
     const seed = first + k, partition = (k >> 1) & 1;
@@ -85,20 +129,33 @@ function experiment(arm, first) {
     const { files } = run({ ...settings, prepare: prepare(settings, arm, pattern) });
     history.update(digestOfRun(0, seed, files), "hex");
     const rows = delivered(files, seed);
+    if (masked(arm)) {
+      const responses = delivered(files, seed, 1).map(([,q,,w]) => SIDE[1][q]*w);
+      for (const i of [0,8]) {
+        cross[0] += Number(rows[i][3]*rows[i+5][3] === pattern[0]*pattern[1]);
+        cross[1] += Number(responses[i]*responses[i+5] === pattern[0]*pattern[1]);
+      }
+      for (let i = 0; i < 20; i += 4) {
+        later += Number(responses[i]*responses[i+1] === pattern[0]*pattern[1]);
+      }
+    }
     for (let i = 0; i < 20; i += 4) {
       const group = rows.slice(i, i + 4);
-      record(totals, group, partition, pattern);
+      record(totals, group, partition, pattern.map((v) => v * flip(seed,arm,i/4)));
       if (arm === "ordinary" && group.every(([, q]) => axis(q) !== 0)) {
         record(oblique, group, partition, pattern);
       }
     }
   }
   return { first, screens: 1024, sha256: history.digest("hex"), totals,
-    ...(arm === "ordinary" ? { oblique } : {}) };
+    ...(arm === "ordinary" ? { oblique } : {}), ...(masked(arm) ? { later, cross } : {}) };
 }
 
 console.log(JSON.stringify({
   ordinary: experiment("ordinary", 14230000),
   request: experiment("request", 14232000),
   calibrated: experiment("calibrated", 14234000),
+  masked: experiment("masked", 14236000),
+  shared: experiment("shared", 14238000),
+  private: experiment("private", 14240000),
 }, null, 2));
