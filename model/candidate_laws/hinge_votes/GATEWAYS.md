@@ -37,7 +37,7 @@ This implication uses the actual continuous motor. The signs in a journal alone 
 
 ## 2a · What a blind correction would erase
 
-Fix two nonopposite axes $i,j$ and the supplied hold $T=1.6309682414-\phi$. Allow either sign of each pulse $U_k=\exp(TD_k)$. A word is a product of pulses, including the empty product. The following is an upper bound on the length needed for an obstruction. It does not assert that every such word occurs in the journal protocol.
+Fix two nonopposite axes $i,j$ and the supplied hold $T=1.6309682414-\phi$. Allow either sign of each pulse $U_k=\exp(TD_k)$. A word is a product of pulses, including the empty product. The following is an upper bound on the length needed for an obstruction. It does not assert that every such word occurs in the journal protocol. The [test on reachable histories](CUT.md) uses only the first two or three versions and allows one comparison across a boundary.
 
 1. The absolute row sums of each skew generator are at most 12. Its eigenvalues $ix$ have $|x|\le12$. Since $0<T<0.013$, distinct $x$ give distinct $\exp(iTx)$. Interpolate the values $ix\exp(6iTx)$ on those points by a polynomial of degree at most twelve. Diagonalizing the generator gives $D_k=U_k^{-6}p(U_k)$. Thus each generator lies in the complex linear span of signed words of length at most six.
 2. Expand the length-five brackets in the table as sums of products. It follows that $C$ lies in the word span through length thirty. The equal setting acts only on the plane of the hand and satisfies $C^3=-12C$. Consequently $\exp(TC)$ is a quadratic polynomial in $C$ and lies in the word span through length sixty. A linear combination of words need not itself be a realizable sequence.
