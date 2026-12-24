@@ -19,3 +19,13 @@ Additionally rerun the previous order test at homes 12, 17, 16, 14 with only hom
 Follow-up chosen after the first response and shortest path results. Use the second ordinary opening on each chart and fresh controlled single launches at every address from 14576000 and 14577000. Rotate the omission through every address. Withhold both that sender and that receiver, all opening signs, all gateway and contact information, and everything after response two. Expose the other authors' response products including their own returns. Supply just the correspondence between senders and receivers, one vacant address, local word alignment relative to launch and the length to predict.
 
 Reconstruct the two response matrices by conservation and reciprocity. Derive which pairs respond immediately or through memory. For each omission, predict the rest of the missing sender's book of responses across the whole screen, including its return. Score the transposed direction separately as a consistency check. Demand exact agreement on both screens. Use the reconstruction with address zero absent to forecast the ordinary second booking given just its launch products. Include an all-immediate control on the recovered graph. Test loss of one early response position and the ambiguity of two absent addresses by changing the address assignment. These tests concern the response products only.
+
+## 2b · Compare all response positions across the two charts
+
+Follow-up selected by solving the product equations on the two charts. Test it on fresh full services before changing the decoder. Compare the 20 parents with their four children each on 80 homes. Copy the launch and opening products of each parent to its four children. No page, verdict or private pole is shared between runs. On a homogeneous opening measure the central launch $H$, parity $C$ of three corner products at position 2, and parities $A,B$ of the three outward corner receipts through slot 0 at positions 1 and 5. Predict the launch and all four following parent products as
+
+$$
+(H,A,H+A+C,H+A+B,A+C+B).
+$$
+
+Compare the prediction independently using outward slot 2. Require both choices to work for every basis launch and on 16 further launches. Take those launches from the 16 ordinary 20-home bookings. Include quiet and the three neighbours of home 0 together to check indistinguishability from within the patch's own products. Repeat the basis with a single opening mark at home 0 as a scope control. Start at 14581000 for parents and 14582000 for children. Distinguish the launch and responses from the opening. Use no scheduler information and leave the elapsed time comparison open.
