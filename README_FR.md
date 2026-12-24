@@ -411,7 +411,7 @@ part d’un clone vierge.
 | [Observers Are All You Need](paper/observers_are_all_you_need.pdf) | Tout l’argument en mots simples |
 | [An Executable Observer](paper/executable_observer_construction.pdf) | La loi de réparation, ses exécutions et ce qu’enregistrent des observateurs nommés |
 | [Reality as a Consensus Protocol](paper/reality_as_consensus_protocol.pdf) | Des voisins qui ne font que comparer et réparer aboutissent à une seule histoire |
-| [Screen Microphysics](paper/screen_microphysics_and_observer_synchronization.pdf) | Pourquoi la règle de réparation est la seule équitable, et le champ sur l’écran |
+| [Screen Microphysics](paper/screen_microphysics_and_observer_synchronization.pdf) | La cellule à douze ports, la seule règle équitable pour égaliser une charge, et le champ sur l’écran |
 | [Gauge Structure](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) | Pourquoi les forces sont celles du Modèle standard |
 | [The Particle Zoo](paper/deriving_the_particle_zoo_from_observer_consistency.pdf) | Quels motifs durables les observateurs savent distinguer |
 | [Spacetime and Einstein Dynamics](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) | D’une parcelle à un espace-temps partagé avec gravitation |
