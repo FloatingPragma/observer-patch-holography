@@ -2,7 +2,7 @@
 
 [Plan](FRONT_PLAN.md) · [Prediction and reader](blind.py) · [Blind trial](blind_trial.py) · [Stream](stream.py) · [Resolution](precision.py) · [Tests](test_blind.py)
 
-**In an unmarked stream home 63 detects all 126 single switches on Hinge Ratio and identifies 124 sources.** Hinge Pairs has exact cancellations. Some changes arrive late and others stay invisible within the window. Both readings use a prepared clock. The final law remains open.
+**In an unmarked stream home 63 identifies 124 of 126 single switches on Hinge Ratio from the first alarm. A second reading resolves both remaining sources in a new rotated test.** Hinge Pairs has exact cancellations. Some changes arrive late and others stay invisible within the window. Both readings use a prepared clock. The final law remains open.
 
 ## 2a · What home 63 gets
 
@@ -68,6 +68,16 @@ Adding these alternatives changes twelve response sets on Pairs. Three late sign
 
 On the [reserved rotated chart](../hinge_pairs/rotated.json), switch each of the 27 homes at distances four and five on Pairs. All 27 alarms retain the true source under the extended comparison. Eleven identify it uniquely. Six arrive late. In the receipts the original decisions remain under `trials`. The `revisions` array replaces only the changed decisions. Offsets count from group three for scoring. They do not enter the comparison.
 
+## 2a · Can a later reading settle the last tie?
+
+At switches 5 and 10 the unrotated detector receives **exactly** $(-62/25,18758/20265,-62/25)$ in group three. A more precise reading of this triple cannot tell the sources apart. Looking ahead in the original runs suggested testing group five. This choice used the original comparison.
+
+The [reserved follow-up](FRONT_PLAN.md#can-another-reading-resolve-the-ratio-tie) uses a smaller sphere to predict the distinction. Prepare the same regular pattern at Level 2 home 15. Transfer the two source locations by chart coordinates. Run the exact rational law there to delivery five. The required paths fit in the radius-five disk. The first triples coincide and the fifth lines separate even with one detector bin of uncertainty. Rotate the slot order by the declared chart turn before using the two predictions on Level 3.
+
+The [new reader](follow.py) first applies the full stream comparison, including the fixed law’s delayed alternatives. It consults the report **two groups after the alarm** only for the stated pair. Removing that later report preserves the tie. The supplied calibration identifies the two possible addresses in the prepared chart. It gives no metrical scale linking the spheres.
+
+On the [rotated follow-up](follow.json) the coarse sources 33 and 38 map to 21 and 26. The first alarm identifies 124 of 126 source addresses. The later comparison resolves 21 and 26. All 126 decisions match the hidden source, rule and arrival position. The quiet release raises no alarm. The coarse calibration uses seed 14130338. The Level 3 test uses seed 14130337 and a chart turn of two. Both have root zero. The result covers the declared switches on Ratio with 25 fractional bits. The fixed control’s cancellations remain.
+
 ## Scope and replay
 
 The single-triple trial uses seed 14130334, the streams 14130335 and the rotated control 14130336. All use root zero. These repeat a controlled pattern with fresh exteriors. The local preparations overlap and the trials are not independent statistical samples. The receipts include the SHA-256 digest of every full execution under the [two replay conventions](PATCH.md#how-accurate-is-the-ratio-execution). All detector bins are determined at the stated precision.
@@ -80,6 +90,7 @@ python -B -m model.candidate_laws.hinge_ratio.blind_trial --control
 python -B -m model.candidate_laws.hinge_ratio.stream
 python -B -m model.candidate_laws.hinge_ratio.stream --control
 python -B -m model.candidate_laws.hinge_ratio.stream --control --rotate
+python -B -m model.candidate_laws.hinge_ratio.follow
 python -B -m model.candidate_laws.hinge_ratio.precision
-python -B -m pytest -q model/candidate_laws/hinge_ratio/test_blind.py
+python -B -m pytest -q model/candidate_laws/hinge_ratio/test_blind.py model/candidate_laws/hinge_ratio/test_follow.py
 ~~~

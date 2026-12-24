@@ -4,7 +4,7 @@
 
 **A passing signal changes how much of a second signal crosses a home.** In [eighteen comparisons](PROBE.md) the second signal arrived unchanged at the home. More incident strength reduced its transmitted contrast each time. This dependence is a design choice. The test asks whether the records reveal it separately from interference and whether it predicts what comes back later. The final law remains open.
 
-On a prepared clock, [home 63](FRONT.md) detects all 126 single switches and identifies the address in 124 cases. The control leaves twelve switches invisible through nine deliveries. Both results require the declared family of preparations. The clock reads delivery positions. Independent proper time remains open.
+On a prepared clock, [home 63](FRONT.md) detects all 126 single switches and identifies 124 addresses from the first alarm. In a [rotated test](follow.json) the next comparison resolves the remaining two using a calibration from a smaller sphere. The control leaves twelve switches invisible through nine deliveries. Both results require the declared family of preparations. The clock reads delivery positions. Independent proper time remains open.
 
 The [Hinge Pairs control](../hinge_pairs/README.md) fixes the transfer after repair. [Changing a stored repair](../hinge_pairs/CROSSING.md) changes the transfer, while a passing pulse cannot. Hinge Ratio changes one operation. It uses the home’s current squared packet strength to choose the relative weight of the lanes it retains. The measured effect has a local account on the screen. It gives no evidence yet for a gravitational coupling or a universal clock.
 
