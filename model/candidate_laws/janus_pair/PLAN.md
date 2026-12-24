@@ -27,3 +27,11 @@ The original split control at probability 1/8 gave 6,454 discrepancies in 112,64
 * Predict the final negative rate at the forecast address from the masked path. For each of the ten intermediate transitions use $1-2s/3$ on a stay and $(1-s)^2$ on an exchange. Multiply once more by $1-2s/3$ for the final measurement. This test may use only proposals and second input signs up to version ten.
 
 Use per-release uncertainty and a separate calculation for the fresh discrepancies. No update to the repair itself.
+
+## 2a · Does the protected instrument keep Janus preparation equivalences?
+
+Use two mixtures whose complete one-input Janus response is identical at every request. Fix request $q=0$, right input $a=1$, and $g=1/\sqrt5$. Let $b,c$ be the two neighbours of $q$ with dot product $-g$ against $a$. The first left preparation uses $q,-q$ with probabilities $(1+g)/2,(1-g)/2$. The second uses $a,b,c$ with weights $g,(1-g)/2,(1-g)/2$. Keep the preparation label, chosen directions and pole private.
+
+Enumerate the two full one-input distributions and the two joint responses using the exact pole weights. Test whether any detector can preserve the two marginals and those equivalences while retaining perfect agreement. The target is a difference of at least $(4g-1-3g^2)/2$ in positive relative decisions with the common pole. Test a sharp bound on the error that preserving the equivalence would require. Separate the finite effect menu from arbitrary qubit measurements.
+
+Settle 64 complete Level 1 books in each arm starting at seeds 14186000 and 14186100. Draw each home's mixture independently with Janus poles. Fix only the launch request and use uniform questions thereafter. Recover the first pages independently from the two groups of readers. Retain the full joint table and report the marginal and agreement differences. Count the 80 independent launch choices per book once each. Keep this instrument check separate from particle detection.
