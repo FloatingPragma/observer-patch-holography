@@ -109,3 +109,20 @@ $$
 The left side increases for $p>1/80$ and exceeds 2.45 at $p=0.70$. The [rational check](test_field.py) uses $56^{14}(24/79)^6>2.72^{49}$ and $e<2.72$. This excludes 70% even if the reader uses the joint distribution of every sum across every receiver.
 
 These bounds compare single releases at fixed resolution and preparation class. Additional channels, more releases with the same unknown sender or an exposed preparation label change the experiment.
+
+## 2b · How many early observations can suffice?
+
+The [separate groups](FIELD.md#do-two-groups-agree-and-predict-a-third) have the better, ordered instrument. Even so, a single group has too little information for reliable location. **In either bank every one of the eight early group choices has accuracy below 65%** under the corresponding uniform twenty-address prior. For senders in 0 through 19 with receivers in 60 through 79, and with these roles reversed, the bound is below 28%.
+
+There is also a design limit independent of that division of addresses. With the same channel and prior, even arbitrary binary templates need **at least 121 comparisons** for 90% accuracy. This is a necessary count for an example design target. It gives no guarantee that 121 suffice. Twenty homes reading seven words each give only 120 adjacent comparisons. The limit concerns the chosen signed direction alone. Giving the detector both signs, another channel or a new type of measurement changes it.
+
+To prove this, each edge triple exposes one noisy input sign with reliability $5^{-k/2}$ when $k$ of its three factors are oblique. The probabilities of $k=0,1,2,3$ are $(1,15,75,125)/216$ regardless of input. The ordered likelihood already factors through these observations, and they are independent conditional on the launch. Put
+
+$$
+ f(x)=\tfrac12[(1+x)\log(1+x)+(1-x)\log(1-x)].
+$$
+
+With mean input sign $\mu$, subtracting the marginal divergence from the conditional divergence gives information $E[f(5^{-k/2})-f(\mu 5^{-k/2})]$. The first expectation is below 0.01972 nats. The [fraction calculation](capacity.py) takes $f(1)=\log 2<0.694$ and for the remaining terms sums the first four powers of $q=5^{-k}$ in the even series. The tail is at most $q^5/[90(1-q)]$. The subtracted expectation is at least $\mu^2/54$ since $E[5^{-k}]=1/27$.
+
+Add the separate bounds. Even ignoring the subtraction gives less than 2.37 nats in 120 comparisons. For twenty candidates the binary success bound uses
+$p\log(20p)+(1-p)\log(20(1-p)/19)$, greater than 2.37 at 90%. Using each group's actual template biases gives less than 1.31 nats in all cases and less than 0.28 in the two specified directions. These lie below the binary bounds at 65% and 28% respectively. The [checks](test_field.py) verify the inequalities with rational arithmetic. A stronger location algorithm alone cannot overcome these limits.

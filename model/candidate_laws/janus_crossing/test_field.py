@@ -233,3 +233,69 @@ def test_summed_limits():
     assert aggregate.winner(np.array([-np.inf, -np.inf])) == ()
     assert aggregate.winner(np.array([-1400.0, -1400.000000001])) == (0, 1)
     assert aggregate.winner(np.array([-1400.0, -1400.1])) == (0,)
+
+
+def test_block_separation():
+    from . import panels
+
+    masks = np.ones((80, 80, 9), dtype=int)
+    hidden = np.full((80, 9), -3, dtype=int)
+
+    def watch(proposals, observed, degree):
+        assert observed.shape[1] == 6
+        assert np.all(observed == 1) and np.all(degree == 0)
+        return (0,)
+
+    inputs = []
+    for i in range(80):
+        p = i // 20
+        a, b = hidden.copy(), hidden.copy()
+        for other in (p + 1, p - 1):
+            a[panels.panel(other), :6] = 1
+            b[panels.panel(other), :6] = 0
+        a[panels.panel(p + 2), 7:] = 1
+        inputs.append((a, b))
+    results = panels.compare(masks, masks, inputs, watch)
+    assert results["proposed"] == results["score"] == 80 * 40
+    assert results["pooled"] == 4
+    assert results["ties"] == 40
+    assert panels.tail([results]) == 1
+
+
+def test_forecast_swap():
+    from . import panels
+
+    records = json.loads(locate.RECORD.read_text(encoding="utf-8"))["batches"].values()
+    for signal, w, l in (("x", 31, 26), ("y", 47, 20)):
+        rows = [r["scores"]["panels"][signal] for r in records]
+        assert sum(r["wins"] for r in rows) == w
+        assert sum(r["losses"] for r in rows) == l
+        assert sum(r["ties"] for r in rows) == 80 - w - l
+        assert (panels.tail(rows) < F(1, 1000)) == (signal == "y")
+
+
+def test_early_limits():
+    from . import panels
+    from math import factorial
+
+    # Certify log(2)<.694 and e<2.7183 using the exponential series.
+    assert sum(F(694, 1000) ** j / factorial(j) for j in range(8)) > 2
+    upper = F(27183, 10000)
+    assert (
+        sum(F(1, factorial(j)) for j in range(10)) + F(11, 10 * factorial(10)) < upper
+    )
+    assert capacity.comparison_ceiling() < F(1972, 100000)
+    assert 120 * capacity.comparison_ceiling() < F(237, 100)
+    assert (18**90) * F(2, 19) ** 10 > upper**237
+    # At .65 among twenty alternatives, information exceeds 1.31 nats.
+    assert (13**65) * F(7, 19) ** 35 > upper**131
+    # At .28 it exceeds .28 nats.
+    assert F(28, 5) ** 7 * F(72, 95) ** 18 > upper**7
+    for codes, *_ in locate.setups():
+        for p in range(4):
+            for direction in (1, -1):
+                subset = codes[panels.panel(p), panels.panel(p + direction), :6]
+                limit = capacity.ordered_information(subset)
+                assert limit < F(131, 100)
+                if (p, direction) in ((0, -1), (3, 1)):
+                    assert limit < F(28, 100)

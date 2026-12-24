@@ -6,7 +6,7 @@ import json
 
 import numpy as np
 
-from . import field, clock, reader, trial, aggregate, capacity
+from . import field, clock, reader, trial, aggregate, capacity, panels
 
 RECORD = Path(__file__).with_name("field.json")
 HOMES = tuple(range(80))
@@ -164,7 +164,12 @@ def setups():
     )
     eligible = fixed[None, :] & ~np.eye(80, dtype=bool)
     selected = (flip != base) & (flip != frozen) & eligible[:, :, None]
-    return [(v, shifts(w), selected) for v, w in zip((base, flip), diff, strict=True)]
+    return [
+        (v, shifts(w), selected, f)
+        for v, w, f in zip(
+            (base, flip), diff, (model(near, a, "static"), frozen), strict=True
+        )
+    ]
 
 
 def collect(records):
@@ -172,8 +177,12 @@ def collect(records):
 
 
 def evaluate(record, setup, words):
-    masks, ticks, keep = setup
+    masks, ticks, keep, frozen = setup
     scores = score(masks, record, ticks, keep)
+    scores["panels"] = {
+        label: panels.compare(masks, frozen, [(r[k], r[k + 1]) for r in record], decide)
+        for label, k in (("x", 0), ("y", 3))
+    }
     scores["full_sums"] = aggregate.classify(masks, words)
     scores["ordered_floor"] = str(capacity.accuracy_floor(masks))
     scores["sum_nats_ceiling"] = str(capacity.information(masks))

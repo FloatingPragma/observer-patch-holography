@@ -90,3 +90,22 @@ def information(masks):
         )
         r = alpha + c * r
     return upper
+
+
+@cache
+def comparison_ceiling():
+    """Information of the symmetric binary input, with an outward series tail."""
+    total = F(694, 1000)
+    for k in (1, 2, 3):
+        q = F(1, 5**k)
+        value = sum(q**i / (2 * i * (2 * i - 1)) for i in range(1, 5))
+        value += q**5 / (90 * (1 - q))
+        total += comb(3, k) * 5**k * value
+    return total / 216
+
+
+def ordered_information(masks):
+    """Known bank, equiprobable candidate subset, selected receivers and windows."""
+    n = masks.shape[0]
+    biases = masks.astype(np.int64).sum(axis=0).ravel()
+    return len(biases) * comparison_ceiling() - F(int(biases @ biases), 54 * n * n)

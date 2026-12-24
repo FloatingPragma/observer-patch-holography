@@ -90,6 +90,23 @@ The scores lie in $[-1,1]$. For disjoint pairs, every function invariant under r
 
 The [accuracy bounds](INFORMATION.md) separate the two instruments for **any** decoder of these sums. They do not compare a different field, an extra preparation or a longer history. The tests locate a signal from ordered records on a surface. The two-channel controller remains a complete classical explanation.
 
+### Do two groups agree and predict a third?
+
+This [follow-up](FIELD_PLAN.md#2b--independent-groups-and-later-prediction) reuses the 160 releases. Give the readers the bank and the block of twenty consecutive addresses containing the sender. Omit that block. For example, when it is 0 through 19, the first two groups contain 20 through 39 and 60 through 79. Reserve 40 through 59 as the third group. Rotate the assignment for the other blocks. Membership, alignment and the ability to pool records are supplied.
+
+The [two groups](panels.py) use words 1 through 7 independently, then pool them. Each decision compares the same twenty senders. Count a tie or no compatible sender as unresolved. Only the pooled decision predicts the opposite group's changes from word 8 to 9 and from 9 to 10. Abstentions contribute zero.
+
+| Bank | First right | Second right | Same unique choice | Both right | Pooled right | Pooled unresolved |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Central marks | 25 | 17 | 7 | 4 | 38 | 0 |
+| Change at 3 | 18 | 21 | 7 | 5 | 34 | 2 |
+
+Agreement was rare. Five of the fourteen agreed decisions were wrong. Together the groups found 72 senders out of 160, compared with five on the first-sign control. These data fail a requirement of reliable independent identification.
+
+Multiply each later ordered detector sign by its forecast and sum. The two totals were 280 over 3,200 predictions and 276 over 3,120. The frozen comparison agreed on all the first bank's forecasts. In the second it disagreed on 702, where the Crossing score was only 20 over 702. This weaker comparison leaves a frozen explanation open at the detector's precision.
+
+To test whether the forecasts carried information about the particular release, exchange the third group's readings within the prescribed address pairs. With second signs the actual matching won 47 times, lost 20 and tied 13. With first signs it won 31, lost 26 and tied 23. Conditional on the non-ties, if the held-out records were independently exchangeable within pairs given the forecasts, the one-sided probability of at least 47 wins would be about 0.000654. The same calculation gives 0.2983 for the control. This comparison treats each pair as a unit. The two later signs share their forecast, and the trials already served the location experiment above. This is evidence for an association across groups on these records. It does not show that the same object persisted or that an early group delivered its prediction to a later group before settlement.
+
 ## Replay
 
 The [receipts](field.json) give starting seeds, counts and SHA-256 digests in [the same order and encoding](README.md#replay) as the other Crossing runs. The [Collider driver](collider.mjs) checks the new 160 streams together with the original 442. It uses the same pinned kernel. The matched reset calculation and the bounds are separate from those settlements.
