@@ -11,3 +11,9 @@ Try all relative lags from −2 to 2 on each directed comparison. Require exact 
 ## 2a · Field prediction
 
 Align to the latest starting home in each patch. Give the phase reader just the first two aligned pairs. Test the next three, which fit even when one home starts one entry earlier. Include quiet cases. Check the offset modulo five on active windows and the inferred difference between patches when both are active. As a control ignore the inferred offsets. Predict exact forecasts for correctly aligned windows and some failures for the control. This tests matching records inside each patch. It gives no absolute rate and requires a separate check of the symmetry assumption.
+
+## Mask correction before any score
+
+The first run stopped at the first mask lookup. The ten-author vector lies within four contacts. Its companion needs four more homes at distance five from each centre. Thus the original two-channel test on the unaugmented patches is undefined.
+
+Keep the two radius four patches for a separate, one-channel check. Give the detector four consecutive first components and check the fifth. For the planned two-channel comparison, add only 40, 41, 48, 50 to the patch around 0 and 53, 54, 65, 66 to the patch around 58. These two extended patches of 33 remain disjoint. Make both comparisons on every planned start with the same offsets. Keep every rejection and score the aligned and unaligned controls separately.
