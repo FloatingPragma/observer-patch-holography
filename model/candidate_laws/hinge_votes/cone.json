@@ -1,0 +1,44 @@
+{
+  "left": {
+    "level": 3,
+    "seed": 14130417,
+    "home": 63,
+    "source": 72,
+    "pilot": "b346f1ef39c23ba7a1319d06f184a3e8ce0f149a3d1d5105b4b8ba0e4d1cce57",
+    "quiet": "3b4d2d73fa6871c50a8a56c919b894953e9ca262db08992f254b054cb6077492",
+    "pulse": "fea7cfdcc749c8653ce8e1b0cc0da6e71724a5eac2e2e9c65eabb6e5a7a79c5f",
+    "error": "2262274901/10633823966279326983230456482242756608"
+  },
+  "right": {
+    "level": 4,
+    "seed": 14130418,
+    "home": 192,
+    "source": 109,
+    "pilot": "5d4f6cfab445292846d1fd02b5da45863bc068cdb48908df785015fc435d0bf1",
+    "quiet": "3ccc3a3e5ce094ef5a4aa793b0f50ceee0cb387e05d2deff7dd4e2f00afca18b",
+    "pulse": "6b50869c3e4c8f830948f057465be31500d693ea6ebd9beac584a2fa07366c39",
+    "error": "2262274901/5316911983139663491615228241121378304"
+  },
+  "comparisons": [
+    {
+      "rotation": 2,
+      "held": 4536,
+      "next_words": 1224,
+      "next_disagreements": 585
+    },
+    {
+      "rotation": 2,
+      "held": 4536,
+      "next_words": 1224,
+      "next_disagreements": 585
+    }
+  ],
+  "rotation_errors": [
+    89,
+    89,
+    0
+  ],
+  "quiet_errors": 39,
+  "pulse_words": 643,
+  "pulse_homes": 39
+}
