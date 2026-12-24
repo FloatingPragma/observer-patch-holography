@@ -11,3 +11,9 @@ At Level 0 condition on the nine first words at home zero all being $+2$. Take t
 ## 2b · What a change of records can show
 
 Compare multiplicities of the joint answers with those remaining when home zero keeps its second report and forgets the first reports of its neighbours. Count ties even if every word agrees. Check separately what the modular action on written records can change, and what an extension with other instruments would have to establish. Report a counterexample to equal weights even if seen only after discarding records. No inference of physical duration from the group number. The final law remains open.
+
+## A bias visible in the receipts
+
+Use the same conditional table. At each neighbour classify the two exterior signs, and the two exterior corner bits on those contacts. Predict a twofold ambiguity just when both bits vanish and the signs oppose. Test whether a sign of one specified exterior contact at each such neighbour resolves all ties. Compare exact replies with words rounded to 48 fractional bits.
+
+Tilt the conditional opening probabilities by $1+t(2u-1)$ for $|t|<1$, using the first magnitude for corner 6 as $u+2$. This is a declared preparation. Repeat using the positive sign on the report from 3 to 1 as the bit. Compare the first variation of entropy in bits on the patch, on the second report at home zero and with the missing signs restored. Predict zero for the patch in both trials, one quarter for the corner tilt at home zero and zero for the sign control. Check from multiplicities and a separate count of ambiguous pairs.
