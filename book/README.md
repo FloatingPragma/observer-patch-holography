@@ -58,9 +58,9 @@ and is not used for emphasis. There are no em-dashes anywhere, by rule.
 
 ## Where the claims come from
 
-The book tells the story of one law, [the Unison Spindle law](../model/candidate_laws/unison_spindle/README.md),
+The book tells the story of one law, [the Unison Spindle law](../model/archived_laws/unison_spindle/README.md),
 the reference law of the model and of the Unison family of repair laws, the leading candidate family, with
-[the Unison Loom law](../model/candidate_laws/unison_loom/README.md) as its control. Other laws are under
+[the Unison Loom law](../model/archived_laws/unison_loom/README.md) as its control. Other laws are under
 investigation. The final law, the one that unifies the theory and discharges all premises, has not been found,
 and the search for it is work in progress. Chapter 10 follows one pass and one journal on a sphere of 320
 homes. Chapters 15 to 17 show how an observer turns the records on its patch of the surface into a ball of
@@ -70,7 +70,7 @@ which readings of gravity, charge and particles the records leave open. The
 law as its control.
 
 The papers keep apart what is proved, what is computed and what its makers supply. The law's
-[guide](../model/candidate_laws/unison_spindle/README.md) says what each result rests on and which pieces are
+[guide](../model/archived_laws/unison_spindle/README.md) says what each result rests on and which pieces are
 supplied, and the [basis](../docs/BASIS.md#open-premises) lists the premises that wait on a measurement. Statements about experience and ethics rest on further steps named in the last chapters.
 
 [Chapter 29](30-chapter-29.md#counting-the-sphere-from-inside) explains why the sphere has 202 splits:

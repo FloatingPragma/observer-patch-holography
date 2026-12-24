@@ -12,19 +12,19 @@ Count complete active writes in the agreed journal. This is a test of
 a candidate signal before attaching an elapsed time to it. A moving
 hand, an electric reading and a phase accumulated by an apparatus can
 all contain information that the loads lack. In particular the
-[Loom seal reader](../../candidate_laws/unison_loom/SEAL.md) uses additional readings.
+[Loom seal reader](../unison_loom/SEAL.md) uses additional readings.
 With the transfers hidden, observers can [recover the signed
 charge map](CHARGE_IDENTITY.md) and forecast the next one.
 
 [Contact counts](charge_modes.py) · [Independent checks](test_charge_modes.py)
 · [Arc reader](round_screen/spectra/identification/charge_choice.py)
-· [Loom reader](../../candidate_laws/unison_loom/charge_choice.py) · [Other endpoint](../../candidate_laws/unison_loom/test_charge_choice.py)
+· [Loom reader](../unison_loom/charge_choice.py) · [Other endpoint](../unison_loom/test_charge_choice.py)
 
 ## 1 · What is random at one contact?
 
 Freeze the partners and their order. Write x and y for the loads at
 the lower and higher address just before they compare. In both
-[Arc](candidate.py) and [Loom](../../candidate_laws/unison_loom/law.py), the same
+[Arc](candidate.py) and [Loom](../unison_loom/law.py), the same
 field reading enters both opening meters. Its value drops out of
 their difference. The two fresh independent Gaussian errors have
 the same variance. Their difference has fair sign even given their
@@ -56,7 +56,7 @@ Use all active contacts once, including the last write. For Arc use
 the twenty unforced complete spheres at levels 0 through 4 in
 [the matched release](round_screen/spectra/identification/archive.py).
 For Loom use the eight complete settlements at levels 1 and 2 in
-[its own manifest](../../candidate_laws/unison_loom/manifest.json). Receivers 0 and
+[its own manifest](../unison_loom/manifest.json). Receivers 0 and
 the last home compare the same active commitment on each sphere.
 The second address is 19, 79, 319, 1279 or 5119 according to level.
 The readers report each booking, addresses, digest and counts.

@@ -13,7 +13,7 @@ Whole-sphere execution order serves only to replay the calculation.
 [Duet](candidate.py) implements the original `ExponentialRepair` on the
 20-home sphere (L0). It uses [Chime's surface](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/sphere.py) and
 [port operators](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/ports.py), [Unison's appointments](../unison/candidate.py)
-and the [Loom layout](../../candidate_laws/unison_loom/reader.py) for the 30 neighbour
+and the [Loom layout](../unison_loom/reader.py) for the 30 neighbour
 contacts, their port settings and 12 oriented pentagons.
 
 A home has a load of 0, 1 or 2 and a portable five-level quantum system

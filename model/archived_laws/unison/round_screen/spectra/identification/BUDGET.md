@@ -12,7 +12,7 @@ waits fits all five return dates.
 Arc is the reference law. The final law has not been found.
 
 [Reader](budget.py) · [Measurements](budget.json) · [Checks](test_budget.py)
-· [The second echo argument on Loom](../../../../../candidate_laws/unison_loom/ECHO_BUDGET.md)
+· [The second echo argument on Loom](../../../../unison_loom/ECHO_BUDGET.md)
 
 ## Two sets of dates
 

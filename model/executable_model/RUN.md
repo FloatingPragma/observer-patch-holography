@@ -4,8 +4,7 @@ From the repository root, install [the dependencies](../../requirements.txt) wit
 
 ~~~sh
 python -m model run --list
-python -m model run unison_spindle --seed 1990003 --observer 16
-python -m model run unison_loom --seed 1990003 --observer 16
+python -m model run janus --seed 321 --observer 6
 python -m model run folio --seed 1990003 --observer 16
 ~~~
 
@@ -36,13 +35,11 @@ Implement `run(board, *, level, seed, observer)`. The [runner](experiment.py) pr
 
 The runner performs input and output checks. It cannot certify that a custom program executed its stated rule or that its observer could access an exported value. Include a reproducible comparison, ideally one that could distinguish your rule from a simpler one.
 
-## Compare existing laws
+## Read the repair law
 
-[The Unison adapters](run_unison.py) call the native Python settlement and delivery code for Spindle and Loom. They export the selected home's own active writes from its verified delivery. The [Collider](https://github.com/muellerberndt/large-defect-collider) and the individual candidates' replay instructions provide the independent forward execution used in published experiments.
+The [standard runner](../candidate_laws/janus/runner.py) of the repair law exports every record of the selected home in registered cell numbering. It accepts levels 0 and 1. The first three records are the home's own replies, each a page `(x, q, y, w)`: the two reported signs, the requested direction and the decision. Every later record is one local version and lists the complete new seals it received, with each author's replies and the receipts it holds. The receipt gives the matching screen home. Match pages at two receivers before comparing clocks. A local version number alone supplies no physical duration.
 
-Each active record has a local version, three contacts in visit order, a hand sign (zero for no read) and the corner readings. Each contact gives the peer, its recorded word, the two loads before and after in local-first order, the offers `lo` and `hi` ordered by home number, and the closing meter. Match contacts at two receivers before comparing clocks. A local version number alone supplies no physical duration.
-
-Folio returns one record for each of the selected home's twelve accounts, called tabs. Compare the number of attempts, approvals and payments on each tab. For a clock comparison across 80 homes, run `python -m model run folio --level 1 --seed 20270714 --observer 0`.
+[Folio](../archived_laws/folio/README.md), an archived law, returns one record for each of the selected home's twelve accounts, called tabs. Compare the number of attempts, approvals and payments on each tab. For a clock comparison across 80 homes, run `python -m model run folio --level 1 --seed 20270714 --observer 0`.
 
 ## Share a result
 

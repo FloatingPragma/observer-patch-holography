@@ -86,7 +86,7 @@ In part, and the line is sharp.
 
 - **Put in:** twelve ports, the cell's symmetry and five inner levels. On the
   reference law, the
-  [Unison Spindle law](../model/candidate_laws/unison_spindle/README.md), each home
+  [Unison Spindle law](../model/archived_laws/unison_spindle/README.md), each home
   keeps a private five-level hand, and each seam between two homes carries a link in
   S(U(3) × U(2)) with an electric field. Every contact turns the hand by a port turn built from the declared
   generators, and when an odd total moves a unit the two hands change homes through
@@ -102,7 +102,7 @@ In part, and the line is sharp.
 - **Open:** no record of the reference law forces the twelve port controls, and the
   global form of the group is open.
 
-The control law, [Unison Loom](../model/candidate_laws/unison_loom/README.md),
+The control law, [Unison Loom](../model/archived_laws/unison_loom/README.md),
 differs from Spindle only in the free turn of the hand. Loom turns the two doublet
 levels by one phase per write. Spindle turns the whole hand with two frequencies, so
 one recorded sign carries both. Extra whole turns of a home's clock then change its
@@ -110,8 +110,8 @@ recorded signs, where Loom's single phase is blind to them.
 
 [Gauge paper](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) ·
 [Port algebra](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/ALGEBRA.md) ·
-[Field response](../model/candidate_laws/unison_spindle/RECIPROCAL.md) ·
-[Clock](../model/candidate_laws/unison_spindle/CLOCK.md)
+[Field response](../model/archived_laws/unison_spindle/RECIPROCAL.md) ·
+[Clock](../model/archived_laws/unison_spindle/CLOCK.md)
 
 ## 6. Where is the electron?
 
@@ -145,9 +145,9 @@ angular directions in the slow band, and a field on a curved surface can carry a
 it. Every active appointment fits a supplied three-dimensional chart that expands,
 holds steady or contracts, and without a record of which signals miss a deadline a
 line fits as well.
-[Field in the observer's sky](../model/candidate_laws/unison_spindle/HORIZON.md) ·
-[Three directions](../model/candidate_laws/unison_spindle/SPREAD.md) ·
-[Charts](../model/candidate_laws/unison_spindle/RADAR.md)
+[Field in the observer's sky](../model/archived_laws/unison_spindle/HORIZON.md) ·
+[Three directions](../model/archived_laws/unison_spindle/SPREAD.md) ·
+[Charts](../model/archived_laws/unison_spindle/RADAR.md)
 
 ## 8. Does a grid of cells break relativity?
 
@@ -173,7 +173,7 @@ no independent clock and no beam area, so the balance of entropy and area is unr
 there. They fix neither a ruler nor a physical clock, and they select neither an
 expanding nor a static chart. The unit of area is set by Newton's constant, so a
 reading of the balance would test the form of the law and give no value for Newton's
-constant. [What gravity would predict for a light beam](../model/candidate_laws/unison_spindle/FOCUSING.md)
+constant. [What gravity would predict for a light beam](../model/archived_laws/unison_spindle/FOCUSING.md)
 
 ## 10. Where are the Big Bang and cosmic time?
 
@@ -264,9 +264,9 @@ menu is finite, the action is supplied and the reading was chosen after the reco
 were seen. On Spindle's records the unscaled quantum current predicts far more
 fluctuation than recorded, a small action fits, and a classical Gaussian current gives
 the same joint law.
-[Impulses](../model/candidate_laws/unison_spindle/HORIZON.md) ·
-[Quantum surface](../model/candidate_laws/unison_loom/QUANTUM_SURFACE.md) ·
-[Current noise](../model/candidate_laws/unison_spindle/NULL_CURRENT.md)
+[Impulses](../model/archived_laws/unison_spindle/HORIZON.md) ·
+[Quantum surface](../model/archived_laws/unison_loom/QUANTUM_SURFACE.md) ·
+[Current noise](../model/archived_laws/unison_spindle/NULL_CURRENT.md)
 
 ## 16. Does an observer have to be conscious, and where is layer 2?
 

@@ -4,35 +4,34 @@
 
 The model runs a sphere of observers. Each observer has an icosahedral cell with twelve ports and three neighbours on the sphere. The [carrier](executable_model/README.md) fixes which comparisons are possible. The smallest complete sphere has 20 cells.
 
-**The repair law is exchangeable.** It specifies how neighbours compare their loads, share an indivisible unit, update memory and write a record. On the reference law, comparisons continue until the loads agree as closely as the total permits. Observers then finish exchanging and sealing their records. A proposed physical description must predict measurements in those records.
+**The repair law is exchangeable.** It specifies how neighbours compare, repair a disagreement, update memory and write a record. On the [repair law](candidate_laws/janus/README.md) one neighbour asks for a direction, the other checks its previous direction and the request against one private reference direction and reports both signs, and the request is confirmed or reversed. Every home answers each neighbour once, seals its records and passes on every seal until every home holds every seal. A proposed physical description must predict measurements in those records.
 
-**The [common scorecard](candidate_laws/SCORECARD.md) requires one law to derive quantum measurement, gauge symmetry, quantum fields on a relativistic 3+1D geometry and Einstein gravity.** Spindle supplies the Born rule in its clock instrument. Replaying its reading checks that implementation. To establish the probability rule and the update, derive them from the delivered repair records on a settled sphere. Use those same records to establish the premises of the field, geometry and gravity theorems on that law.
+**The [common scorecard](candidate_laws/SCORECARD.md) requires one law to derive quantum measurement, gauge symmetry, quantum fields on a relativistic 3+1D geometry and Einstein gravity.** On the repair law the makers supply the weighting of the private reference draw, which gives the quantum odds of the tested questions. To establish the probability rule and the update, derive them from the delivered repair records on a settled sphere. Use those same records to establish the premises of the field, geometry and gravity theorems on that law. [Scorecard](candidate_laws/janus/SCORECARD.md)
 
 [**Repair laws, criteria and results →**](candidate_laws/README.md)
 
 ## Run it
 
-From the repository root, install the Python requirements and replay the eight reference runs on spheres of 80 and 320 cells.
+From the repository root, install the Python requirements and settle the stored runs of the repair law again on spheres of 20 and 80 cells.
 
 ```sh
 python -m pip install -r requirements.txt
 python -m model
 ```
 
-The [runner](executable_model/spindle.py) settles each sphere again and compares the integer history and the receipts at the first and last homes. Use `--full` for eight additional runs or `python -m model carrier` to check the wiring.
+The [runner](executable_model/reference.py) settles each sphere again under three orders of ready work and compares every book, clock and received seal with the records. Use `python -m model carrier` to check the wiring.
 
 ## Try a different law
 
 ```sh
 python -m model run --list
-python -m model run unison_spindle --level 0 --observer 16
-python -m model run unison_loom --level 0 --observer 16
+python -m model run janus --level 0 --seed 321 --observer 6
 python -m model run model/executable_model/example.py
 ```
 
-[Copy the example and change its rule](executable_model/RUN.md). The experiment command returns the selected observer’s records as JSON. It assigns no score. The default replay remains Spindle.
+[Copy the example and change its rule](executable_model/RUN.md). The experiment command returns the selected observer’s records as JSON. It assigns no score.
 
-[Replay precision and clocks](REFERENCE.md#replay-precision) · [Records](candidate_laws/unison_spindle/manifest.json)
+[Replay precision and clocks](REFERENCE.md#replay-precision) · [Records](candidate_laws/janus/records/results.json)
 
 ## Cosmological carrier and calibrated postdictions
 

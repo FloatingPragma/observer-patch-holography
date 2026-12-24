@@ -9,8 +9,8 @@ compiled program. `python3 tools/check_lean_library.py` searches for all three.
 **Where to start.** Each paper ends with a table that links every machine-checked step to its
 theorem here. A linked theorem states its assumptions in its own signature, and the paper says in
 words what they mean. What a proof here does not do is measure anything: the readings lie with the
-[Unison Spindle law](../model/candidate_laws/unison_spindle/README.md), the reference law, and its
-control, the [Unison Loom law](../model/candidate_laws/unison_loom/README.md).
+[Unison Spindle law](../model/archived_laws/unison_spindle/README.md), the reference law, and its
+control, the [Unison Loom law](../model/archived_laws/unison_loom/README.md).
 
 | Folder | What it proves |
 | --- | --- |
