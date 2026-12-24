@@ -4,6 +4,8 @@ import importlib.util
 import math
 from pathlib import Path
 
+from cosmology.rar_deep_regime.replay_checks import check_replay, pinned_json
+
 
 def module(name):
     path = Path(__file__).parent / (name + ".py")
@@ -15,8 +17,11 @@ def module(name):
 
 def test_sample_inverse_units_and_endpoint_conservatism():
     measure = module("measure")
-    archive = measure.load(measure.HERE / "results.json")
-    assert measure.report() == archive
+    archive = pinned_json(
+        measure.HERE / "results.json",
+        "cfe2a9b5eb635e7b6633c65515a2e42cac41539372a9c88e04bf897ebd6964e9",
+    )
+    check_replay(archive, measure.report(), rel_tol=2e-12)
     assert len(archive["six_galaxies"]) == 6
     assert archive["misses"] == [6, 6]
     for row in archive["six_galaxies"]:

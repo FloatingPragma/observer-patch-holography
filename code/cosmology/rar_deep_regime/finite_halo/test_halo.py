@@ -9,6 +9,7 @@ import numpy as np
 from scipy.integrate import quad
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
+from cosmology.rar_deep_regime.replay_checks import check_replay, pinned_json
 from cosmology.rar_deep_regime.finite_halo import measure, transfer
 
 
@@ -80,14 +81,17 @@ def test_truncated_shear_by_projecting_shells():
 
 def test_data_and_profile_envelopes():
     raw = json.loads(measure.lensing_profile.RECEIPT.read_text())
-    saved = json.loads((measure.HERE / "results.json").read_text())
+    saved = pinned_json(
+        measure.HERE / "results.json",
+        "cd29b806eae845042a5bc808ab4971670df0a6bd0dab24b05736fdf770c16b86",
+    )
     for label, summary in saved["surveys"].items():
         checked = measure.shear_stack(
             raw["profiles"][label],
             raw["fitted_sparc_a0_m_s2"],
             raw["sparc_cluster_bootstrap_95pct_m_s2"][1],
         )
-        assert checked == summary
+        check_replay(summary, checked, rel_tol=2e-12)
         # Dense independent edge/radius enumeration verifies the finite-knot supremum.
         p = raw["profiles"][label]
         low = np.asarray(p["lower_bin_edge_m_s2"])
@@ -125,8 +129,11 @@ def test_reverse_calibration_units_and_roundtrip():
     from cosmology.rar_deep_regime.finite_halo import calibration
 
     value = calibration.run()
-    saved = json.loads((measure.HERE / "calibration.json").read_text())
-    assert json.loads(json.dumps(value)) == saved
+    saved = pinned_json(
+        measure.HERE / "calibration.json",
+        "62c6bc0e3e438b2f248fc9c27c263e9febf9acc219cd297f59fa03e472a20144",
+    )
+    check_replay(saved, value, rel_tol=2e-12)
     rings = json.loads(
         (measure.HERE.parent / "udg_transfer" / "rings.json").read_text()
     )

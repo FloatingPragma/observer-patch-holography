@@ -11,11 +11,10 @@ estimator, paired bootstrap with the declared seed), serializes the result
 as canonical JSON (sorted keys, two-space indent, trailing newline), and
 byte-compares it against ``runtime/joint_likelihood_fixed_frame_receipt.json``.
 
-Byte equality of floating-point output requires the same arithmetic
-evaluation order as the producer contract; the declared formulas below fix
-that order.  The verification certifies that the committed receipt is
-exactly the declared computation on the committed snapshot bytes, replayed
-by code written separately from the producer.
+The committed bytes must match the published digest. For a fresh calculation
+on another math library, only fitted quantities and their derived statistics
+allow finite relative roundoff. Counts, flags, grid choices and inputs must
+agree exactly.
 
 What is not proved here.  Replay equality does not authenticate provenance
 or custody of the snapshot, does not calibrate the covariance family, does
@@ -36,8 +35,26 @@ from typing import Any
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
+if __name__ == "__main__":
+    sys.path.insert(0, str(HERE.parents[2]))
+from cosmology.rar_deep_regime.replay_checks import first_difference  # noqa: E402
+
 DATA = HERE.parent / "data"
 RECEIPT_PATH = HERE / "runtime" / "joint_likelihood_fixed_frame_receipt.json"
+RECEIPT_SHA256 = "e69259fce62efefb2186bde5660cddc2d77cee53efa5e8cfc3b53b9f45561cb7"
+# A binary64 change in the objective can move the interpolated endpoints
+# by several dozen ulps. No absolute floor applies to the small accelerations.
+FIT_RTOL = 1e-12
+FIT_FIELDS = frozenset({
+    "a0_delta_objective_contour68_m_s2", "a0_delta_objective_contour95_m_s2",
+    "a0_m_s2", "a0_objective_min_parabola_refined_m_s2",
+    "chi2_data_at_objective_min", "min_penalized_objective",
+    "contour68_all_components_log10", "contour95_all_components_log10",
+    "delta_objective_contour68_log10", "delta_objective_contour95_log10", "log10",
+    "reduced_chi2_dof_full_nuisance", "reduced_chi2_dof_no_nuisance",
+    "a0_b_unweighted_log_mean_m_s2", "channel_b_common_a0_m_s2",
+    "point_log10_ratio_b_over_a", "log10_ratio_95pct",
+})
 
 # Declared constants, restated independently of the producer.
 KPC_M = 3.0856775814913673e19
@@ -921,30 +938,8 @@ def compute() -> dict[str, Any]:
     }
 
 
-def first_difference(a: Any, b: Any, path: str = "$") -> str | None:
-    if type(a) is not type(b):
-        return f"{path}: type {type(a).__name__} vs {type(b).__name__}"
-    if isinstance(a, dict):
-        for key in sorted(set(a) | set(b)):
-            if key not in a:
-                return f"{path}.{key}: only in receipt"
-            if key not in b:
-                return f"{path}.{key}: only in recomputation"
-            found = first_difference(a[key], b[key], f"{path}.{key}")
-            if found:
-                return found
-        return None
-    if isinstance(a, list):
-        if len(a) != len(b):
-            return f"{path}: length {len(a)} vs {len(b)}"
-        for i, (x, y) in enumerate(zip(a, b)):
-            found = first_difference(x, y, f"{path}[{i}]")
-            if found:
-                return found
-        return None
-    if a != b:
-        return f"{path}: {a!r} vs {b!r}"
-    return None
+def replay_difference(receipt: dict, fresh: dict) -> str | None:
+    return first_difference(receipt, fresh, fields=FIT_FIELDS, rel_tol=FIT_RTOL)
 
 
 def main() -> int:
@@ -952,13 +947,19 @@ def main() -> int:
     ap.add_argument("--receipt", type=Path, default=RECEIPT_PATH)
     args = ap.parse_args()
     committed = args.receipt.read_bytes()
+    digest = hashlib.sha256(committed).hexdigest()
+    if digest != RECEIPT_SHA256:
+        print("FAIL: the committed receipt digest changed")
+        return 1
     fresh_obj = compute()
     fresh = (json.dumps(fresh_obj, indent=2, sort_keys=True) + "\n").encode("utf-8")
     if fresh == committed:
-        digest = hashlib.sha256(committed).hexdigest()
         print(f"PASS: byte-identical recomputation, sha256 {digest}")
         return 0
-    diff = first_difference(json.loads(committed), fresh_obj)
+    diff = replay_difference(json.loads(committed), json.loads(fresh))
+    if diff is None:
+        print(f"PASS: portable replay at relative tolerance {FIT_RTOL}, sha256 {digest}")
+        return 0
     print(f"FAIL: recomputation differs from receipt at {diff}")
     return 1
 

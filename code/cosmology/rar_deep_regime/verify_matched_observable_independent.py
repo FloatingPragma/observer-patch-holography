@@ -34,17 +34,21 @@ import numpy as np
 from scipy import optimize
 
 HERE = Path(__file__).resolve().parent
+if __name__ == "__main__":
+    sys.path.insert(0, str(HERE.parents[1]))
+from cosmology.rar_deep_regime.replay_checks import first_difference as compare_json  # noqa: E402
+
 DATA = HERE / "data"
 RECEIPT_PATH = HERE / "runtime" / "matched_observable_receipt.json"
 RECEIPT_SHA256 = "11774ce1fe1e6475ad50d75ef9d0f10d5f36f9f307e55b1671b660efd81066f5"
 FIT_RTOL = 1e-9
 # Keep declared cuts, reference scales and quoted mixed-proxy numbers exact.
-FIT_FIELDS = {
+FIT_FIELDS = frozenset({
     "a0_m_s2", "a0_inverse_variance_weighted_m_s2", "a0_same_radius_mass_variant_m_s2",
     "a0_unweighted_log_mean_m_s2", "median_propagated_sigma_log10_dex", "scatter_dex",
     "channel_a_common_a0_m_s2", "channel_b_common_a0_m_s2", "log10_ratio_95pct",
     "point_log10_ratio_b_over_a", "displacement_removed_dex", "matched_point_log10_ratio",
-}
+})
 MIXED_PROXY_RECEIPT = HERE / "receipts" / "sparc_deep_regime_diagnostic.json"
 
 # Physical and convention constants, restated independently of the producer.
@@ -599,36 +603,8 @@ def compute() -> dict[str, Any]:
     }
 
 
-def first_difference(a: Any, b: Any, path: str = "$") -> str | None:
-    if type(a) is not type(b):
-        return f"{path}: type {type(a).__name__} vs {type(b).__name__}"
-    if isinstance(a, dict):
-        for key in sorted(set(a) | set(b)):
-            if key not in a:
-                return f"{path}.{key}: only in receipt"
-            if key not in b:
-                return f"{path}.{key}: only in recomputation"
-            found = first_difference(a[key], b[key], f"{path}.{key}")
-            if found:
-                return found
-        return None
-    if isinstance(a, list):
-        if len(a) != len(b):
-            return f"{path}: length {len(a)} vs {len(b)}"
-        for i, (x, y) in enumerate(zip(a, b)):
-            found = first_difference(x, y, f"{path}[{i}]")
-            if found:
-                return found
-        return None
-    if isinstance(a, float):
-        field = path.rsplit(".", 1)[-1].split("[", 1)[0]
-        relative = FIT_RTOL if field in FIT_FIELDS else 0.0
-        if math.isfinite(a) and math.isfinite(b) and math.isclose(a, b, rel_tol=relative, abs_tol=0.0):
-            return None
-        return f"{path}: {a!r} vs {b!r}"
-    if a != b:
-        return f"{path}: {a!r} vs {b!r}"
-    return None
+def first_difference(a: Any, b: Any) -> str | None:
+    return compare_json(a, b, rel_tol=FIT_RTOL, fields=FIT_FIELDS)
 
 
 def main() -> int:
