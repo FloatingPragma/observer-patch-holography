@@ -66,11 +66,11 @@ def challenges():
 
 
 @cache
-def response(d, a):
+def response(d, a, opening=0):
     """Paired contrast, first products and differences across all ten words."""
     near = trial.neighbours(1)
-    delta = (d,) + reader.free(near, 0, d, 10)
-    signal = reader.forecast(near, 0, a, d, 10)
+    delta = (d,) + reader.free(near, opening, d, 10)
+    signal = reader.forecast(near, opening, a, d, 10)
     trace = list(delta[1:])
     for h, adj in enumerate(near):
         for j, k in combinations(adj, 2):

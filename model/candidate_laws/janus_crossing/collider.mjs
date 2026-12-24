@@ -6,7 +6,8 @@ import { pinned, sha } from "../janus/pinned.mjs";
 
 const { OPP, SIDE, pageOf, screen, tape, run, wordsOf, journalVersions } = await pinned(process.argv[2]);
 const load = name => JSON.parse(readFileSync(new URL(name, import.meta.url), "utf8"));
-const saved = { ...load("results.json"), ...load("field.json").batches, paired: load("paired.json") };
+const saved = { ...load("results.json"), ...load("field.json").batches, paired: load("paired.json"),
+                free: load("free.json") };
 const signed = (q,s) => s===1 ? q : OPP[q];
 const at = (data,h,i) => pageOf(data[3*h+i]);
 function parity(data,h) {
@@ -222,3 +223,4 @@ for(const change of [-1,3]) for(const mask of patterns) {
 }
 for(const mask of patterns.slice(0,4)) pair(mask,7);
 play(1,"paired",probes);
+play(1,"free",Array.from({length:24},()=>[]));
