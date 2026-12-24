@@ -156,3 +156,32 @@ def test_distinct_repeated_words():
 def test_negative_width():
     with pytest.raises(ValueError, match="width"):
         inverse.distances(-1, 3, 16)
+
+
+def test_competing_approaches():
+    stops = {}
+    right = wrong = misses = 0
+    for trial in REPORTS:
+        for report in trial["reports"]:
+            if not report.get("other"):
+                continue
+            sign = 5 - 2 * report["b"]
+            score = report["joined"]
+            assert score["corner"] == trial["corner"] and score["change"] == sign
+            assert len(set(score["pair"])) == 2
+            for other, scored in zip(report["other"], score["scored"], strict=True):
+                home, d, arrival, lanes, options, stop = other
+                j, first, clock, mean, errors, baseline = scored
+                assert home == j and first == d and clock == [d] and mean
+                assert errors == 0 and baseline > 0
+                misses += baseline
+                stops[stop] = stops.get(stop, 0) + 1
+                if len(options) == 1:
+                    if options == [sign * d]:
+                        right += 1
+                    else:
+                        wrong += 1
+                if arrival is None or arrival > d:
+                    assert d == 5
+    assert (right, wrong, misses) == (82, 10, 348)
+    assert stops == dict(lanes=58, silent=2, range=4, clock=14, response=20)

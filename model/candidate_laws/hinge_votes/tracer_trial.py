@@ -16,6 +16,8 @@ from . import (
     tracer,
     tracer_audit,
     tracer_inverse,
+    tracer_multi,
+    tracer_merge,
 )
 
 SETTINGS = {
@@ -165,18 +167,35 @@ def experiment(level, turn=0):
                 )
             with ctx.workprec(128):
                 panel = receivers(s, seen, depth, paths, zone, radius)
+                gain = Q(3, b)
+                books = {
+                    j: rays.detector(
+                        data[: radius - zone[j], j] * gain, error * gain, relay.BITS
+                    )
+                    for j in sorted(paths)
+                    if depth[j] >= 3 and depth[j] + zone[j] <= radius
+                }
+                panel["other"] = tracer_multi.panel(books, paths, depth)
                 if panel["positive"] != (12 if sign == 1 else 0):
                     raise ValueError("Source sign missed")
                 blind = {}
                 background = np.sign(seen[0, :, 0, :]).astype(int)
+                for j in zone:
+                    if zone[j] > radius:
+                        background[j] = 0
+                if panel["other"]:
+                    panel["joined"] = tracer_merge.score(
+                        s, background, books, panel["other"]
+                    )
                 for j, _, _ in panel["timed"]:
-                    gain = Q(3, b)
-                    words = rays.detector(data[:, j] * gain, error * gain, relay.BITS)
+                    words = books[j]
                     if not np.array_equal(
                         calibration.setdefault(j, words[:2]), words[:2]
                     ):
                         raise ValueError("Different normalized calibration")
                     position, alarm, _ = hear(words)
+                    if tracer_multi.assess(words)["stop"] != "accepted":
+                        raise ValueError("Isolated path failed the combined test")
                     coarse = rays.detector(
                         data[position - 1, j] * gain, error * gain, 16
                     )

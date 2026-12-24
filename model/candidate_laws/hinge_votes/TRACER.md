@@ -85,6 +85,36 @@ Count the remaining fraction of the original 20 by adding inward and subtracting
 
 Four fifths remain in the six homes after one group. The first increase is at group three in eight releases and at group five in both rotated Level 3 releases. The signal returns as well as spreads. The two Level 3 preparations even reverse which load keeps more at twelve groups. The comparison supplies no stable mass ordering or persistent species.
 
+## When several paths meet
+
+The distance theorem assumes a unique approach. An observer may have no independent assurance of that condition. Keep every other receiver meeting the same depth and chart bounds. This adds 98 comparisons with several paths at the smallest distance. Test the first detectable contrast through the end of the quiet domain, using the largest lane spread. The [single-receiver test](tracer_multi.py) sees no path count or source label.
+
+| What the receiver can infer | Comparisons |
+| --- | ---: |
+| Correct sign and distance from the bands alone | 82 |
+| Unique but wrong answer | 10 |
+| No matching band | 4 |
+| No detected contrast in the window | 2 |
+
+A stricter test accepts all 244 earlier readings and rejects all 98 here. Two reports are silent, 58 change several lanes, four give no range and fourteen fail to match the range to a unique clock reading. The last twenty fail the predicted exceptional word test. This finite separation leaves other geometries and preparations untested.
+
+**Two earlier witnesses recover the missing responses.** Supply the addresses in the timing panel, including both classes of path, and the cyclic contacts and first signs on the disk. Use only the first three received groups at the panel homes. Choose the first two homes by address with contrast at the third group. Each must independently identify the corner and the change by the repeated-word test. Homes 5 and 10 agree on corner 586 on both Level 3 preparations. Homes 28 and 30 agree on corner 12 on Level 4. Both load changes work in each case.
+
+The [joint reader](tracer_merge.py) forecasts all later first approaches in the panel before opening their subsequent records. At the first possible change, let $v_i$ be the change of incoming column $i$, and $x_i$ its quiet value per entry. Start with the one exceptional launch change on each incident home. Follow all contacts going one step farther from this inferred region. The [one-path calculation](TRACER_BOUND.md) extends by replacing its $\delta$ and onward change with
+
+$
+\delta=\frac1{15}\sum_i(2x_i\mathbf1^T v_i+\|v_i\|^2),\qquad
+v'=k(1+\delta)\left[\sum_i v_i+\delta(D-\delta z)\mathbf1\right].
+$
+
+Indeed each arriving column contributes separately to the change in square. Only their sum enters the weighted reflection at an onward contact. On that contact the incoming change is still zero, so the direct subtraction adds no change. Induction on contact distance determines each earliest report from the two witnesses and the supplied chart. The calculation uses no later or retained simulator words.
+
+All **882 withheld entries** in the 98 comparisons fell in their predicted bins. Keeping only the first predecessor at each encounter, in local slot order, missed 348 entries and at least one per report. The sum changed at the predicted position in every case. The still-quiet lanes independently identified that position. At homes 109 and 205 on Level 4 the sum changed at five but the first detectable contrast came at seven in both releases. At Level 3 home 15 on the original disk, the sum changed at five while the observation window ended without detectable contrast. Differences can cancel to detector precision even when the sum responds.
+
+The same trial supplies the chart, address panel and preparation family. These are held-out predictions of later records in a joint reconstruction. Whether the witnesses could communicate the prediction to a particular receiver before it hears the signal is a separate question.
+
+In the report each `other` row gives home, depth, first contrast position or a missing value, number of changed lanes, signed range options and the stopping reason. The `joined` block supplies the witnesses, inferred source and change, then each receiver, first change from quiet, compatible positions, whether the sum changed, and word misses using all predecessors and using just one.
+
 ## Resolution and replay
 
 Use the [reserved settings](TRACER_PLAN.md), root zero and the complete sphere. The first four pilots also give uniform and sign-switch controls at both backgrounds. Both controls have zero contrast throughout. The final pilot tests only the two altered openings. The timing panel requires a unique shortest path, distance at least three, and distance plus contacts to the centre at most the chart radius. This leaves no timed home on Level 2. The count of eligible receivers per sign on the remaining four pilots is 24, 60, 24 and 14.
