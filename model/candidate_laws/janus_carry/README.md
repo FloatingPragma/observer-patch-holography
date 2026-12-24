@@ -4,7 +4,7 @@
 
 Janus Carry is an experimental relative of [Janus](../janus/README.md), the reference law. The final law remains open. This test establishes neither physical duration nor gravity. The response has a classical explanation.
 
-[Plan](PLAN.md) · [Repair](law.py) · [Readers](reader.py) · [Experiments](trial.py) · [Order test](cycle.py) · [Receipts](results.json) · [Tests](test_carry.py) · [Scorecard](SCORECARD.md)
+[Plan](PLAN.md) · [Repair](law.py) · [Readers](reader.py) · [Experiments](trial.py) · [Order test](cycle.py) · [One-bit limit](#a-limit-for-every-rule-in-this-one-bit-class) · [Receipts](results.json) · [Tests](test_carry.py) · [Scorecard](SCORECARD.md)
 
 ## 1 · What is the least memory for pairing?
 
@@ -101,6 +101,27 @@ s_{j-1}+d_{j-1,j}<s_{j+1}+d_{j+1,j},
 $$
 
 where indices run around the cycle. Summing gives identical totals on both sides. Thus **no such reciprocal description** works on these four comparisons. A source-dependent receiver, history-dependent relay or nonreciprocal propagation escapes this exclusion. The contact memory itself gives a relay explanation. The experiment leaves flight time, proper duration and a physical source of curvature unresolved.
+
+## A limit for every rule in this one-bit class
+
+**No choice of the two truth tables below passes all three tests on the 80-home chart.** This is a finite calculation on a specified class. The Janus Carry trials above are the only settlement evidence used for the cycle. The other cases are counterexamples calculated from binary equations.
+
+Keep the launch convention, the older product in the update, the contact graph and the first-change reader. Give each contact one bit initially equal to the difference of the opening bits. Agreement emits nothing and leaves the bit alone. On disagreement apply the same functions on every edge. Emit $f(m)$ at both ends, adding it to the older products modulo two, and then store $g(m)$. No other inputs enter the functions. The tests require all of the following.
+
+1. Changing the opening mark can change a later product reading at fixed launch.
+2. On the plain and single-mark screens every neighbour can reach its neighbour with a single launch, including a marked receiver.
+3. Within each preparation the strict arrival comparisons admit reciprocal costs with arbitrary fixed sender delays and monotone receiver functions. Only compare arrivals present in the records.
+
+There are four choices each for $f$ and $g$. Eight have constant $f$ and cannot pass the first test. Otherwise write $z$ for the unique silent state. Four cases have $g(z)=z$. If $z=0$, all contacts on the plain screen remain silent. If $z=1$, the three contacts at the mark remain silent. Either stops a required signal. In the remaining four cases the same strict cycle argument applies.
+
+| $f(0),f(1)$ | $g(0),g(1)$ | Mark | Receivers in cyclic order | First change from previous / next sender |
+|---|---|---|---|---|
+| 0, 1 | 1, 0 | 0 | 12, 17, 16, 14 | 7/10, 9/10, 7/10, 9/10 |
+| 1, 0 | 1, 0 | absent | 0, 24, 14 | 5/7, 5/7, 5/7 |
+| 0, 1 | 1, 1 | 0 | 4, 19, 8, 15 | 4/7, 7/8, 4/7, 7/8 |
+| 1, 0 | 0, 0 | 0 | 8, 5, 10, 25 | 8/10, 6/7, 7/8, 8/9 |
+
+The [finite check](test_contact_class.py) calculates these witnesses twice, first with a bit at each edge, then with disagreement counts and a precomputed sequence of outputs at each endpoint. The strict orders exclude reciprocity for this detector even when updates may erase memory. A different detector, a different contact update on agreement or more memory lies outside the result. In particular, reciprocity of first changes is an extra ranging hypothesis. OPH does not require every detector to obey it.
 
 ## Replay
 
