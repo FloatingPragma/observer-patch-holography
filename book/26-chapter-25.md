@@ -2,7 +2,7 @@
 
 The crew of the International Space Station float about four hundred kilometers above the ground, where the Earth's gravity is close to nine tenths as strong as it is at the surface. Gravity has kept hold of them. The station and everybody aboard are falling around the planet together, and that is the whole of the trick.
 
-Albert Einstein worked this out in the autumn of 1907. He was examining patents in Bern and owed Johannes Stark a review article on relativity for a yearbook of radioactivity and electronics, and he was assembling it at his desk in the office when the thought arrived that he described fifteen years afterward, in a lecture in Kyoto on 14 December 1922, as the happiest of his life. If a person falls freely, he will not feel his own weight.
+Albert Einstein worked this out in the autumn of 1907. He was examining patents in Bern and owed Johannes Stark a review article on relativity for a yearbook of radioactivity and electronics, and he was assembling it at his desk in the office when the thought arrived that he described fifteen years afterward, in a lecture in Kyoto on December 14, 1922, as the happiest of his life. If a person falls freely, he will not feel his own weight.
 
 Every other influence in physics discriminates. A magnet lifts a steel paperclip and does nothing at all to an aluminum one of the same mass, because the response depends on what the object is made of. Gravity pulls harder on a heavier object by exactly the factor that makes a heavier object harder to shift, the two cancel, and everything falls at one rate, which is why David Scott could stand on the Moon in August 1971 with a hammer in one hand and a falcon feather in the other and drop them together for the camera. Write the description in a frame that falls along with everything else and gravity drops out of it.
 
@@ -40,7 +40,7 @@ Einstein reached the equation without that term in November 1915, by requiring t
 
 ## Four pages in 1995
 
-Ted Jacobson's paper occupies pages 1260 to 1263 of volume 75 of *Physical Review Letters*, titled "Thermodynamics of Spacetime: The Einstein Equation of State".
+Ted Jacobson's paper occupies pages 1260 to 1263 of volume 75 of *Physical Review Letters*, titled "Thermodynamics of Spacetime: The Einstein Equation of State."
 
 He needed three things. An observer who accelerates steadily has a horizon behind it, a boundary past which signals never arrive. A horizon carries an entropy equal to a quarter of its area. And an accelerating observer finds empty space warm, at a temperature set by its acceleration. Then Clausius's relation, which is the first thing anybody learns about heat: the heat flowing into a system, divided by the temperature it arrives at, equals the entropy that heat buys.
 

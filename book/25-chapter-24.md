@@ -1,10 +1,10 @@
 # 24. Why Does a Region's Memory Scale With Its Surface?
 
-John Archibald Wheeler confessed to a crime in his office at Princeton, and the crime was tea. He would set a cup of hot tea next to a glass of iced tea and let the two come to a common temperature. Energy is conserved in that operation, every joule of it accounted for. Something else goes up and does not come back down, because the difference between hot and cold, once mixed, cannot be unmixed by any procedure anybody has found in two centuries of looking. The evidence of what he had done stays in the world afterwards, spread too thin for any instrument to gather it back up.
+John Archibald Wheeler confessed to a crime in his office at Princeton, and the crime was tea. He would set a cup of hot tea next to a glass of iced tea and let the two come to a common temperature. Energy is conserved in that operation, every joule of it accounted for. Something else goes up and does not come back down, because the difference between hot and cold, once mixed, cannot be unmixed by any procedure anybody has found in two centuries of looking. The evidence of what he had done stays in the world afterward, spread too thin for any instrument to gather it back up.
 
 Then the twist, which he put in 1970 to Jacob Bekenstein, the graduate student sitting in the room: "Jacob, if a black hole comes by, I can drop both tea cups into the black hole and conceal the evidence of my crime."
 
-Chapter twenty-three priced a deleted bit in joules and derived the law the crime obeys. The total entropy of the world does not fall. Wheeler was describing a way to make it fall, using the one object in the universe that swallows things without giving anything back. The argument bites because nobody outside can be told afterwards what was in the cups.
+Chapter twenty-three priced a deleted bit in joules and derived the law the crime obeys. The total entropy of the world does not fall. Wheeler was describing a way to make it fall, using the one object in the universe that swallows things without giving anything back. The argument bites because nobody outside can be told afterward what was in the cups.
 
 A black hole is a place rather than an object. The place is defined by a failure. Pack enough mass into a small enough region and there is a surface around it across which signals travel inward and never outward, made of no material whatever. A light ray sent outward from just beyond it gets away. One sent outward from the surface itself stays on the surface forever. Outside that surface, the entire object is described by three numbers, which are its mass, its electric charge and how fast it spins. Two holes agreeing on those three are the same hole to everything in the universe beyond them, however different the histories that made them.
 
@@ -16,7 +16,7 @@ Bekenstein was twenty-five, a National Science Foundation predoctoral fellow at 
 
 ## A quarter of the area
 
-Hawking thought this was wrong, and he had a good reason: anything with an entropy and an energy has a temperature, anything with a temperature radiates, and a black hole was the one object in physics defined by letting nothing out. He set out to show that the numbers could not be made to work. What his calculation produced instead was a temperature, a thermal spectrum, and a rate of emission, published in *Nature* on 1 March 1974 in two pages titled "Black hole explosions?". The temperature fixed the constant Bekenstein had been unable to pin down, and turned a proportionality into an equation.
+Hawking thought this was wrong, and he had a good reason: anything with an entropy and an energy has a temperature, anything with a temperature radiates, and a black hole was the one object in physics defined by letting nothing out. He set out to show that the numbers could not be made to work. What his calculation produced instead was a temperature, a thermal spectrum, and a rate of emission, published in *Nature* on March 1, 1974, in two pages titled "Black hole explosions?". The temperature fixed the constant Bekenstein had been unable to pin down, and turned a proportionality into an equation.
 
 Take the area of the horizon, count it in units of a very small square, and take a quarter of the count.
 
@@ -126,4 +126,4 @@ So the number belongs to the piece rather than to the whole surface, putting a f
 
 A patch knows its screen one seam at a time, through its own ports. A ruler laid along the same screen reads it four Planck squares to every natural unit of memory.
 
-Wheeler's two teacups went in carrying entropy nobody could gather back afterwards. The surface around the hole grew by enough to cover them. That surface is made of no material at all. The only property it has to offer is a size. A count of what somebody would have to be told came out balanced, exactly, against a shape.
+Wheeler's two teacups went in carrying entropy nobody could gather back afterward. The surface around the hole grew by enough to cover them. That surface is made of no material at all. The only property it has to offer is a size. A count of what somebody would have to be told came out balanced, exactly, against a shape.

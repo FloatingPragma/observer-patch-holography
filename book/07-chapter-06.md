@@ -80,7 +80,7 @@ Every flight goes up. Take any corner of the drawing, cover the rest, and there 
 
 The Penroses sent a copy to Escher, who put the staircase into a lithograph in March 1960 and populated it with a file of monks trudging around the roof of a monastery forever.
 
-The staircase is the coin problem drawn. Each edge of the loop carries a record, in this case "up", every local record is fine, and the sum around the loop is not zero. What is impossible is not any of the steps. It is the closing.
+The staircase is the coin problem drawn. Each edge of the loop carries a record, in this case "up," every local record is fine, and the sum around the loop is not zero. What is impossible is not any of the steps. It is the closing.
 
 ## A magnet that cannot decide
 

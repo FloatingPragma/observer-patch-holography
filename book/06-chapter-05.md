@@ -22,7 +22,7 @@ Every item on that list is a relation between one part of the table and another.
 
 A quantity that comes out the same under a change in how you look is called an **invariant** of that change.
 
-The order matters here. It is the order most treatments get backwards. The invariant comes first. You find out what survives, and only then do you have any business asking what it survived.
+The order matters here. It is the order most treatments get backward. The invariant comes first. You find out what survives, and only then do you have any business asking what it survived.
 
 ## A square and a pencil
 
@@ -65,7 +65,7 @@ Count along any row of the finished grid. Each of the eight moves appears exactl
 
 Closed, undoable, and containing the do-nothing move. A collection of changes with those properties is called a **group**. Mathematicians have been calling it that since the 1830s. The word arrives last on purpose. The object was in your hands before it had a name. It would have been there if nobody had ever named it.
 
-The three properties fit on one line of symbols. Write G for the collection of the eight moves, g and h for any two moves in it, and a dot between them for doing g and then doing h. Write e for leaving the square alone, and g with a raised minus one for the move that undoes g. The rounded E is read as "is one of". The conditions come in the order closure, do-nothing move, undo, because the undo is defined by what it gets you back to.
+The three properties fit on one line of symbols. Write G for the collection of the eight moves, g and h for any two moves in it, and a dot between them for doing g and then doing h. Write e for leaving the square alone, and g with a raised minus one for the move that undoes g. The rounded E is read as "is one of." The conditions come in the order closure, do-nothing move, undo, because the undo is defined by what it gets you back to.
 
 $$g \cdot h \in G \qquad e \cdot g = g \cdot e = g \qquad g \cdot g^{-1} = g^{-1} \cdot g = e$$
 
@@ -87,7 +87,7 @@ Chapter four asked what has to hold between two record-keepers before they can b
 
 Those are the conditions on the paper square. Undoable is the inverse. Chaining is closure. Translating a party's account into its own terms, which changes nothing, is the do-nothing move.
 
-The overlap rule of chapter four and the symmetry of a square are one thing seen from two directions. The translations between observers form a group, in the way the moves of a square do. The question "what do Alice and Bob agree about" is the question "what does that group leave alone".
+The overlap rule of chapter four and the symmetry of a square are one thing seen from two directions. The translations between observers form a group, in the way the moves of a square do. The question "what do Alice and Bob agree about" is the question "what does that group leave alone."
 
 Which gives the sentence the rest of this book depends on.
 
@@ -95,13 +95,13 @@ A symmetry is a change that leaves a named invariant alone, so a symmetry is the
 
 Brown is not physical in this exact sense: it is what changes when you switch from Alice's channel to Bob's. The world does not change when you make that switch. The distance from corner to corner does not change. That one is the table.
 
-## Nought degrees
+## Zero degrees
 
 The clearest case of a quantity everybody treated as a fact about the world, until it was subtracted, is the one printed on every map.
 
 Latitude has an origin the planet supplies. The equator is where the spin axis says it is. Any surveyor anywhere can find it without asking permission. Longitude has no such thing. The Earth is very close to symmetric about its spin axis, which means that turning the whole planet through some angle about that axis leaves every measurable relation between places exactly as it was. Rotating everything is a symmetry, so the number you attach to a meridian is a labeling. No experiment can read it off the ground.
 
-For three centuries this was treated as an unsettled question rather than an empty one. The French measured from Paris, the Spanish from Cádiz or Tenerife, the Americans from Washington, and captains carried tables for converting between them. In October 1884 forty-one delegates from twenty-six nations sat down in Washington to fix it, and on the thirteenth they voted: twenty-two in favour of Greenwich, one against, which was San Domingo, and two abstentions, which were France and Brazil. France went on printing charts from Paris for another quarter of a century.
+For three centuries this was treated as an unsettled question rather than an empty one. The French measured from Paris, the Spanish from Cádiz or Tenerife, the Americans from Washington, and captains carried tables for converting between them. In October 1884 forty-one delegates from twenty-six nations sat down in Washington to fix it, and on the thirteenth they voted: twenty-two in favor of Greenwich, one against, which was San Domingo, and two abstentions, which were France and Brazil. France went on printing charts from Paris for another quarter of a century.
 
 What the conference settled was a convention, and everybody in the room knew it. The tell is in the mechanism, because there is no other way to settle it. You cannot measure which meridian is the real zero, and you cannot be wrong about it either. After the vote, two charts could be compared without conversion arithmetic.
 
@@ -137,9 +137,9 @@ Galois stopped looking at the equation and looked instead at the symmetries of i
 
 The submissions went badly. Cauchy took the first memoir in 1829 and it never appeared. Fourier took the second in 1830, for the Academy's Grand Prix, and died in May of that year with the manuscript among his papers, where it was not found. Poisson took the third in 1831 and reported in July that the reasoning was neither sufficiently clear nor sufficiently developed for the Academy to judge it.
 
-On the night of 29 May 1832 Galois wrote to his friend Auguste Chevalier, setting out the results and asking him to make a public request: that Jacobi or Gauss be asked to give an opinion, not on whether the theorems were true, but on whether they were important. In the margin of one page, beside an argument he had not finished, he wrote that there was something to complete in the demonstration and that he did not have the time.
+On the night of May 29, 1832, Galois wrote to his friend Auguste Chevalier, setting out the results and asking him to make a public request: that Jacobi or Gauss be asked to give an opinion, not on whether the theorems were true, but on whether they were important. In the margin of one page, beside an argument he had not finished, he wrote that there was something to complete in the demonstration and that he did not have the time.
 
-He was shot in a duel the following morning and died on 31 May, aged twenty. The letter was published in 1846. What was in it is taught to undergraduates in their first year. It is why the eight moves of a piece of paper have a name.
+He was shot in a duel the following morning and died on May 31, aged twenty. The letter was published in 1846. What was in it is taught to undergraduates in their first year. It is why the eight moves of a piece of paper have a name.
 
 ## The size of an atom
 

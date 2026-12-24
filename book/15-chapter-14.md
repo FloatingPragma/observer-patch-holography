@@ -48,7 +48,7 @@ $$\text{ports} - \text{seams} + \text{faces} = \frac{\text{ports}}{6}$$
 
 The left side is two for anything that closes into a sphere, so the right side is two, and the ports number twelve. Feed twelve back through the two double counts: the seams number thirty and the faces number twenty. That is the icosahedron chapters six through twelve have been running on, arrived at from four conditions, the ring of five among them, and a page of arithmetic.
 
-Run the argument backwards. Twelve ports with five faces around each of them make ports minus seams plus faces equal to a sixth of twelve, which is two, and among closed surfaces the value two belongs to the sphere alone. Two is the largest value any closed surface reaches. The only other positive value is one, belonging to a one-sided surface that cannot sit in ordinary space without cutting through itself. Twelve ports with five faces at each force a sphere, and a sphere with five faces at each port forces twelve ports.
+Run the argument backward. Twelve ports with five faces around each of them make ports minus seams plus faces equal to a sixth of twelve, which is two, and among closed surfaces the value two belongs to the sphere alone. Two is the largest value any closed surface reaches. The only other positive value is one, belonging to a one-sided surface that cannot sit in ordinary space without cutting through itself. Twelve ports with five faces at each force a sphere, and a sphere with five faces at each port forces twelve ports.
 
 ## Four around a point, six around a point
 
@@ -70,9 +70,9 @@ Every one of those turns leaves the object standing where it stood and shuffles 
 
 Every turn in the whole collection is accounted for exactly once: send the chosen port to one of its twelve destinations, then spin about the destination in one of five ways. Twelve times five is sixty. That multiplication is the general fact, and works from any starting point: the size of an orbit times the size of a stabilizer is the size of the group.
 
-Which means the count can be run backwards through any feature of the object, and run with the object in your hand.
+Which means the count can be run backward through any feature of the object, and run with the object in your hand.
 
-Pinch a twenty-sided die between finger and thumb at the centers of two opposite faces and turn it about that pinch. A third of the way round it fills its own outline again, because the triangle under your thumb has three corners and takes each of them in turn, which is three positions in a full turn counting the one you started in. Move the pinch to two opposite corners, where five triangles meet under each fingertip, and turn it again. Five positions. Take the awkward grip, at the midpoints of two opposite edges, and there are two, the second being the half turn about the line through those midpoints.
+Pinch a twenty-sided die between finger and thumb at the centers of two opposite faces and turn it about that pinch. A third of the way around it fills its own outline again, because the triangle under your thumb has three corners and takes each of them in turn, which is three positions in a full turn counting the one you started in. Move the pinch to two opposite corners, where five triangles meet under each fingertip, and turn it again. Five positions. Take the awkward grip, at the midpoints of two opposite edges, and there are two, the second being the half turn about the line through those midpoints.
 
 Three, five and two, read off with a hand rather than argued. Every face can be carried to every other face by some turn in the collection, and every edge to every other edge, so each of those three numbers is a stabilizer sitting under a full orbit. Multiply each one by the number of things of its kind on the solid.
 
