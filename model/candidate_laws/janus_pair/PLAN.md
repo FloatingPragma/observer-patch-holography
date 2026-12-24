@@ -17,3 +17,13 @@ At Level 1, use independent uniform questions and one reversal at home 0. Keep t
 ## 2b · Comparisons
 
 Ask each home to predict its next relative decision from earlier pages on the actual contacts. Ask two disjoint sets of readers to recover the movement separately on the 80-home screen. Test the path forecast with every signed decision, first input sign and reply to the request hidden. Use final deliveries as an independent check of what was written. State what is supplied, what survives changed questions and what fails to establish particle identity, geometry and proper time.
+
+## 2a and 2b · Separating two sources of loss
+
+The original split control at probability 1/8 gave 6,454 discrepancies in 112,640 comparisons. A fresh measurement error of 1/24 alone predicts about 4,693. Retain the original test. Check the following additional forecast on those books and separately on 128 new complete Level 1 releases from seed 14185600 at the same split rate.
+
+* When a pair exchanges, multiply the earlier predicted sign by the products of the two request signs at both ends. In a split apparatus these products can differ. The corrected prediction precedes the fresh page.
+* With split probability $s$, the corrected error rate should be $s/3$. A transposition after launch should give the original reader an error rate $s/3+(1-2s/3)(s-s^2/2)$. Give the prediction separately on stays and transfers. Record both directions of correction.
+* Predict the final negative rate at the forecast address from the masked path. For each of the ten intermediate transitions use $1-2s/3$ on a stay and $(1-s)^2$ on an exchange. Multiply once more by $1-2s/3$ for the final measurement. This test may use only proposals and second input signs up to version ten.
+
+Use per-release uncertainty and a separate calculation for the fresh discrepancies. No update to the repair itself.
