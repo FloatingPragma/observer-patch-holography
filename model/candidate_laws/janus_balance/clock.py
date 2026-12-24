@@ -6,7 +6,6 @@ import json
 
 from ..janus import network
 from ..janus_exchange.audit import check, digest
-from ..janus_exchange.law import settle_pages
 from . import audit, echo, law, menu
 
 GROUPS = ((0, 5, 2), (1, 3, 6), (8, 9, 13), (10, 16, 11), (14, 7, 15), (19, 18, 17))
@@ -46,8 +45,7 @@ def register(rows):
 def settle(seed, repeat, order):
     settings = {h: at(kind, -t) for h, (_, kind, t) in ROLES.items()}
 
-    def write(h, r, old, heard, neighbours):
-        direction = START[h] if not r else network.pole(old.page.q, old.page.w)
+    def instrument(h, r, old, heard):
         registered = None
         request = None
         if h in ROLES:
@@ -58,10 +56,9 @@ def settle(seed, repeat, order):
             request = law.JOINT
         elif repeat and r and h in SOURCES:
             request = old.request
-        slot, request, draw = law.ticket(seed, h, r, request, registered)
-        return law.service(0, h, neighbours[slot], direction, request, draw, registered)
+        return request, registered
 
-    return settle_pages(0, order, write, law.relay)
+    return law.run(0, seed, START, instrument, order)
 
 
 def replay(seed, repeat, books):

@@ -6,7 +6,6 @@ from random import Random
 
 from ..janus import network
 from ..janus_exchange.audit import check, digest
-from ..janus_exchange.law import settle_pages
 from . import audit, clock, law
 from .exact import Q
 from .fringe import response
@@ -39,8 +38,7 @@ def settle(seed, rival, order):
     counts = dict.fromkeys(clock.ROLES, 0)
     draws = {h: index(seed, h) for h in SECOND}
 
-    def write(h, r, old, heard, neighbours):
-        direction = START[h] if not r else network.pole(old.page.q, old.page.w)
+    def instrument(h, r, old, heard):
         request = setting = None
         if h in clock.ROLES:
             source = clock.ROLES[h][0]
@@ -51,10 +49,9 @@ def settle(seed, rival, order):
                 n = r - n
             setting = clock.register(clock.at(1, n - 2))
             request = law.JOINT
-        slot, request, draw = law.ticket(seed, h, r, request, setting)
-        return law.service(0, h, neighbours[slot], direction, request, draw, setting)
+        return request, setting
 
-    return settle_pages(0, order, write, law.relay)
+    return law.run(0, seed, START, instrument, order)
 
 
 def replay(seed, rival, books):

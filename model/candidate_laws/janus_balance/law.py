@@ -1,5 +1,6 @@
 """Report one outcome from a private switch, without a preliminary sharp question."""
 
+from functools import lru_cache
 from random import Random
 from typing import NamedTuple
 
@@ -68,18 +69,35 @@ def relay(level, j, h, reply):
 def settle(
     level, seed, start, question=uniform_after_launch, *, order=0, registered=None
 ):
+    def fixed(h, r, old, heard):
+        return question(h, r), registered
+
+    return run(level, seed, start, fixed, order)
+
+
+@lru_cache(maxsize=256)
+def certified(rows):
+    return menu.compile_menu(rows)
+
+
+def run(level, seed, start, protocol, order):
+    """Select the instrument from local earlier records before drawing the ticket."""
     if (
         level not in (0, 1)
         or len(start) != network.levels()[level][0].n_homes
         or any(p not in network.ports for p in start)
     ):
         raise ValueError("Invalid opening")
-    if registered is not None and menu.compile_menu(registered.outlets) != registered:
-        raise ValueError("Uncertified outlet table")
+    verified = {}
 
     def write(h, r, old, heard, neighbours):
         direction = start[h] if not r else network.pole(old.page.q, old.page.w)
-        slot, request, draw = ticket(seed, h, r, question(h, r), registered)
+        request, registered = protocol(h, r, old, heard)
+        if registered is not None and id(registered) not in verified:
+            if certified(registered.outlets) != registered:
+                raise ValueError("Uncertified outlet table")
+            verified[id(registered)] = registered
+        slot, request, draw = ticket(seed, h, r, request, registered)
         return service(level, h, neighbours[slot], direction, request, draw, registered)
 
     return settle_pages(level, order, write, relay)
