@@ -1,0 +1,23 @@
+# Can the neighbours measure a change of response in two ways?
+
+**Hinge Votes · 1, 2a and 2b · OPH-09, OPH-11 and OPH-12.** The [lag](RELAY.md) depends on the window. Try a local comparison without fitting a pulse shape. Can the three corners reveal how the local square changed even if the absolute gain of the latest comparison is missing? The final law remains open.
+
+## Derive before running
+
+At one home let $X_j$ be the incoming triples on the three sides and $Y_j$ the triples its neighbours receive from it, in the sender's frame. Group numbers refer to the supplied correspondence of complete local groups as in the [contact comparison](CONTACT.md). A response at $j$ arrives at $j+1$. The sum $X_j+Y_{j+1}$ should be three copies of a common column $Z_j$. Read $s_j$ by counting the incoming square less the outgoing square since launch, dividing by the launch square and adding one. Write $A_j$ for the column sum of $X_j$ and $Q_j=(3/2+s_j^2)Z_j$. Use $K$ for the previous corner minus the next one.
+
+Eliminating both retained words should give the following three directions for a prediction.
+
+$$
+U=Q_{j-1}+A_{j+1}+A_{j-1}-3Z_{j-1},\quad V=KZ_j,\quad
+C=2s_{j-1}Z_{j-1}-(Q_{j-1}-A_{j-1})/s_{j-1}.
+$$
+
+Predict $Q_{j+1}=U+s_{j+1}s_j V+(s_{j+1}-s_{j-1})C$ from receipts through group $j+1$. First check every word of the withheld $Y_{j+2}$. Then infer $s_{j+1}-s_{j-1}$ independently of the recent balance increments from the direction alone of $Z_{j+1}$, using a determinant with $U,V,C$. Require the same answer when one recipient is corrupted and a positive gain is hidden on the recovered column. Count cases where even arbitrary real coefficients of $U,V$ cannot replace $C$. Keep every unresolved inverse and apparent zero. The test addresses this particular two-direction explanation. It supplies no direct interpretation of the square as physical energy or of the coefficients as clock rates.
+
+## Fixed comparisons
+
+* Run all homes on Levels 0, 1 and 2 at seeds 14130419 to 14130421 in order, root zero, with the original opening distribution. No quiet disk for these. Use ten groups. Test every $j$ from two through eight.
+* On Level 3 prepare the regular disk of radius ten at 63, turn zero and colour one, from pilot seed 14130422. Compare the quiet opening and separate switches at 7 and 72. Score the same seven predictions at 63. Keep the quiet control even if the inverse has no rank.
+* Use the full [repair and independent replay](kernel.py), 112 fractional bits for the execution and 48 for the delivered words. Treat first reports as exact integers. Use enclosing intervals. Report a resolved inverse only for absolute error below $10^{-6}$ and require consistency with the flux comparison. Use the same threshold for the sign of a resolved change. Compare all three choices of corrupt recipient on the prepared disk and rotate the bad address elsewhere. Check two false recipients as a failure control. All faults occur in the collected book after delivery.
+* Check the field equation independently on unrounded rational deliveries from the smallest sphere. Preserve a singular case separately. Any link to effective geometry or gravity needs another measurement.
