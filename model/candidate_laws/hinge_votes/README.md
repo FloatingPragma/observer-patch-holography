@@ -1,8 +1,8 @@
 # Hinge Votes
 
-[Plan](PLAN.md) · [Repair](kernel.py) · [Preparation](prepare.py) · [Two phases](PHASES.md) · [Correcting the first reports](CORRECTION.md) · [Checks](test_clocks.py) · [Scorecard](SCORECARD.md)
+[Plan](PLAN.md) · [Repair](kernel.py) · [Preparation](prepare.py) · [Two phases](PHASES.md) · [Clocks at separate homes](CONTACT.md) · [Correcting the first reports](CORRECTION.md) · [Checks](test_clocks.py) · [Scorecard](SCORECARD.md)
 
-**One local report tells its position in two ways.** At home 192 on Level 4, one reader takes the sum across corners. Another takes only differences. Each uses two reports to calibrate. Each then places the other fourteen in order, even after separate shuffles, gain changes and rounding. The two rates have an irrational ratio. The readers share an apparatus and a prepared pattern. The experiment leaves open whether either measures proper time.
+**One local report tells its position in two ways.** At home 192 on Level 4, one reader takes the sum across corners. Another takes only differences. Each uses two reports to calibrate. Each then places the other fourteen in order, even after separate shuffles, gain changes and rounding. The two rates have an irrational ratio. The readers share an apparatus and a prepared pattern. In a [separate comparison](CONTACT.md), two homes identify the messages between them by content and measure a return after two local positions. The experiment leaves open whether either measures proper time.
 
 Hinge Votes is a candidate. The [reference and its control](../README.md) remain separate. The final law remains open.
 
