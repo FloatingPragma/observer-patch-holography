@@ -6,7 +6,7 @@ import { pinned, sha } from "../janus/pinned.mjs";
 
 const { OPP, SIDE, pageOf, screen, tape, run, wordsOf, journalVersions } = await pinned(process.argv[2]);
 const load = name => JSON.parse(readFileSync(new URL(name, import.meta.url), "utf8"));
-const saved = { ...load("results.json"), ...load("field.json").batches };
+const saved = { ...load("results.json"), ...load("field.json").batches, paired: load("paired.json") };
 const signed = (q,s) => s===1 ? q : OPP[q];
 const at = (data,h,i) => pageOf(data[3*h+i]);
 function parity(data,h) {
@@ -200,3 +200,25 @@ play(1,"echo",echoes);
 for(const [name,flips] of [["central",[]],["toggle",[3]]]) {
   play(1,name,plain.map((_,i)=>timed(i,flips)));
 }
+
+// Independent preparations for the two-channel reader.
+const probes=[];
+function pair(mask,reverse) {
+  const a=plain.map((_,h)=>mask(h)?-1:1);
+  const b=a.map((v,h)=>((h%4===3)!==(h===reverse))?-v:v);
+  probes.push([plain,[a,b]]);
+}
+const patterns=[
+  h=>h===0 || h===29, h=>h===3 || h===79, h=>h<3, h=>[9,21,50].includes(h),
+  h=>h%2===0, h=>h<40, h=>h%5===0, h=>h.toString(2).split("1").length%2===0,
+];
+for(const change of [-1,3]) pair(()=>false,change);
+for(const change of [-1,3]) for(const mask of patterns) {
+  const swap=h=>mask(h)!==((h%4===3)!==(h===change));
+  for(const f of [mask,swap]) {
+    pair(f,change);
+    pair(h=>!f(h),change);
+  }
+}
+for(const mask of patterns.slice(0,4)) pair(mask,7);
+play(1,"paired",probes);

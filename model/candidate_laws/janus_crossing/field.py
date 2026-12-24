@@ -142,9 +142,4 @@ def banks(only=None):
         if only is not None and name != only:
             continue
         batch = trial.Batch(1, start)
-        records = []
-        for i in range(80):
-            v = 1 << i
-            books = batch.book(opening=0, launch=(v, source ^ v))
-            records.append(sensors(books))
-        yield name, source, batch, records
+        yield name, source, batch

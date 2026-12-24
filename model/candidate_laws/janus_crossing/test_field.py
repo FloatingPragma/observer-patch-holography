@@ -15,10 +15,23 @@ from . import aggregate, capacity, clock, field, law, locate, trial, reader
 @pytest.mark.parametrize("index,name", [(0, "central"), (1, "toggle")])
 def test_field_streams(index, name):
     saved = json.loads(locate.RECORD.read_text(encoding="utf-8"))
-    _, _, batch, data = next(field.banks(name))
+    _, source, batch = next(field.banks(name))
     masks = locate.setups()[index]
-    actual = locate.evaluate(locate.collect(data), masks, [v[-1] for v in data])
-    assert batch.receipt(actual) == saved["batches"][name]
+    actual = locate.release(source, batch, masks)
+    assert actual == saved["batches"][name]
+    groups = actual["scores"]["paired"]
+    assert (
+        groups["unique_single"]
+        == groups["complete"]
+        == groups["cycled_rejected"]
+        == 240
+    )
+    assert (
+        groups["counter_misses"]
+        == groups["contrast_misses"]
+        == groups["product_misses"]
+        == 0
+    )
     assert field.table()[2] == saved["moments"]
     assert capacity.information(masks[0]) < F(245, 100)
     assert capacity.accuracy_floor(masks[0]) > (F(77, 100), F(84, 100))[index]

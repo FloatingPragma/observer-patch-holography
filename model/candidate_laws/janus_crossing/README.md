@@ -6,6 +6,8 @@ Janus Crossing is an experimental relative of [Janus](../janus/README.md), the r
 
 A [field reader](FIELD.md) located 145 of 160 hidden launches from later signed directions alone. Keeping the two ends of each triple preserves the full likelihood with 264 labels. Even the best reader of the 304 possible vector sums has a [strictly lower accuracy ceiling](INFORMATION.md) on the same ideal preparations.
 
+With [both first directions](PAIRED.md), three disjoint groups can each recover the same four possible launches after seven words. Two extra local measurements distinguish them. Each group correctly predicted another group's later comparisons on all 66 fresh releases in the two allowed preparations.
+
 [Plan](PLAN.md) · [Repair](law.py) · [Reader](reader.py) · [Receipts](results.json) · [Scorecard](SCORECARD.md)
 
 ## 1 · Repair and memory
@@ -177,4 +179,4 @@ python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidat
 node model/candidate_laws/janus_crossing/collider.mjs "$LDC/docs/kernel"
 ~~~
 
-The [Collider driver](collider.mjs) expands a determinant of sign differences instead of the six terms of the extra comparison. The [pinned kernel](https://github.com/muellerberndt/large-defect-collider/tree/dbdd6930eba53271a0022056ac61b8a697fa128b/docs/kernel) executes each group of three and checks the corresponding receipts. The driver checks the authored streams of all 442 initial settlements and the [160 field releases](field.json) by batch. [Python](trial.py) checks outer delivery and the complete books. The two programs share the booking and screen specifications.
+The [Collider driver](collider.mjs) expands a determinant of sign differences instead of the six terms of the extra comparison. The [pinned kernel](https://github.com/muellerberndt/large-defect-collider/tree/dbdd6930eba53271a0022056ac61b8a697fa128b/docs/kernel) executes each group of three and checks the corresponding receipts. The driver checks the authored streams of all 442 initial settlements and the [160 field releases](field.json), plus the [70 paired tests](paired.json), by batch. [Python](trial.py) checks outer delivery and the complete books. The two programs share the booking and screen specifications.

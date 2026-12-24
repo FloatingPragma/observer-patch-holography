@@ -1,12 +1,13 @@
 """Address predictions from field observations, with exact comparisons."""
 
+from collections import Counter
 from functools import cache
 from pathlib import Path
 import json
 
 import numpy as np
 
-from . import field, clock, reader, trial, aggregate, capacity, panels
+from . import field, clock, reader, trial, aggregate, capacity, panels, paired
 
 RECORD = Path(__file__).with_name("field.json")
 HOMES = tuple(range(80))
@@ -189,12 +190,23 @@ def evaluate(record, setup, words):
     return scores
 
 
+def release(source, batch, setup):
+    records = []
+    additional = Counter()
+    for i in HOMES:
+        v = 1 << i
+        books = batch.book(opening=0, launch=(v, source ^ v))
+        records.append(field.sensors(books))
+        additional.update(paired.score(books))
+    scores = evaluate(collect(records), setup, [v[-1] for v in records])
+    scores["paired"] = additional
+    return batch.receipt(scores)
+
+
 def run():
     batches = {}
-    for (name, _, batch, data), setup in zip(field.banks(), setups(), strict=True):
-        batches[name] = batch.receipt(
-            evaluate(collect(data), setup, [v[-1] for v in data])
-        )
+    for (name, source, batch), setup in zip(field.banks(), setups(), strict=True):
+        batches[name] = release(source, batch, setup)
     return dict(moments=field.table()[2], batches=batches)
 
 
