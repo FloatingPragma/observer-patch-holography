@@ -15,3 +15,9 @@ Use nearest bins with 16 fractional bits, then 8 and 0 as sensitivity checks. Ke
 ## 2b · Shared readings
 
 Before opening ab, predict the signed entropy coefficient at all receivers from membership of the four marks in their version-five views and the number of hidden eligible corners. Compare with the extension counts from the delivered reports. Check both signs and any zero responses. At home 15 compare the wave detector with the two exterior readings. The transfer varies pair probabilities at fixed signing. All other preparation weights stay fixed. Preserve the distinction between an ensemble response and an event in one run.
+
+## A follow-up without the three calibration releases
+
+The calibrated detector worked at 8 and 16 fractional bits on both signings. Applying the first calibration to the second signing lost the entire response. A chart inspection after that result found two incoming columns at home 5 with a unique approach each. The covered contacts for corners 14 and 56 are slots 1 and 2. Both first arrivals are six contacts from their sources. The other two corners cannot reach home 5 by this version.
+
+Use the same variation. At home 5 take only the two columns at version five. Report a coincidence when both have nonzero spread after rounding to 48 fractional bits. Predict one only for ab in the four preparations. Test a new signing from seed 14171002 as well as both prior signings. Check the reverse slot order, wrong pairs, integer bins and the withheld response. Bound the exact spread for every signing using the launch square in each backward neighbourhood. Carry the rounding bound of the executed law through to the detector. Ask whether this gives a prediction of the first entropy variation from two local wave readings with no repeat of the calibration. The detector need only give the difference under this transfer. Check what happens under other placements.
