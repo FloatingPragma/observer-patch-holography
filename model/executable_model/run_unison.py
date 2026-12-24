@@ -12,9 +12,9 @@ NAMES = (
 def _deliver(name, level, seed, home):
     """Use the law's own read mask, appointment order and seal check."""
     if name in ("unison_spindle", "unison_loom"):
-        from ..unison import observer, versions
-        from ..unison_loom.law import simulate
-        from ..unison_spindle.law import settle
+        from ..candidate_laws.unison import observer, versions
+        from ..candidate_laws.unison_loom.law import simulate
+        from ..candidate_laws.unison_spindle.law import settle
 
         execute = settle if name == "unison_spindle" else simulate
         result = execute(level, seed)
@@ -22,14 +22,14 @@ def _deliver(name, level, seed, home):
         return observer.delivered(*result, home, corner_bundle=True)
 
     if name == "unison_thread":
-        from ..unison_thread import law as reader
-        from ..unison_thread.law import simulate
+        from ..candidate_laws.unison_thread import law as reader
+        from ..candidate_laws.unison_thread.law import simulate
     elif name == "unison_relay":
-        from ..unison_relay import law as reader
-        from ..unison_relay.law import simulate
+        from ..candidate_laws.unison_relay import law as reader
+        from ..candidate_laws.unison_relay.law import simulate
     elif name == "unison_reply":
-        from ..unison_reply import records as reader
-        from ..unison_reply.law import simulate
+        from ..candidate_laws.unison_reply import records as reader
+        from ..candidate_laws.unison_reply.law import simulate
     else:
         raise ValueError(f"unknown Unison law {name!r}")
 
@@ -44,7 +44,7 @@ def run(name, *, level, seed, observer):
     Contact loads are [self, peer]. The offer labels lo and hi refer to the
     lower and higher home numbers. Both endpoints report the same close.
     """
-    from ..chime import memory, sphere
+    from ..candidate_laws.chime import memory, sphere
 
     if level not in (0, 1, 2) or not 0 <= observer < 20 * 4**level:
         raise ValueError("expected a home on a level 0, 1 or 2 sphere")

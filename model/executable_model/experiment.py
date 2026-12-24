@@ -9,7 +9,7 @@ import runpy
 import sys
 
 from . import carrier, validation
-from ..candidate_laws.common import run_unison
+from . import run_unison
 
 CANDIDATES = Path(__file__).resolve().parents[1] / "candidate_laws"
 

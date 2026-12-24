@@ -38,7 +38,7 @@ The runner performs input and output checks. It cannot certify that a custom pro
 
 ## Compare existing laws
 
-[The Unison adapters](../candidate_laws/common/run_unison.py) call the native Python settlement and delivery code for Spindle and Loom. They export the selected home's own active writes from its verified delivery. The [Collider](https://github.com/muellerberndt/large-defect-collider) and the individual candidates' replay instructions provide the independent forward execution used in published experiments.
+[The Unison adapters](run_unison.py) call the native Python settlement and delivery code for Spindle and Loom. They export the selected home's own active writes from its verified delivery. The [Collider](https://github.com/muellerberndt/large-defect-collider) and the individual candidates' replay instructions provide the independent forward execution used in published experiments.
 
 Each active record has a local version, three contacts in visit order, a hand sign (zero for no read) and the corner readings. Each contact gives the peer, its recorded word, the two loads before and after in local-first order, the offers `lo` and `hi` ordered by home number, and the closing meter. Match contacts at two receivers before comparing clocks. A local version number alone supplies no physical duration.
 
