@@ -73,3 +73,36 @@ With independent uniform directions after launch, the next address is selected b
 Now hold the private draws identical across two runs. This keeps the **second** signs fixed. A second equivalent permutation exchanges mutual pairs precisely when $y_i q_i=y_j q_j$. For opposite answers this equality holds exactly when the first signs differ. Again equal answers make the extra swaps invisible. With the same pole a reversed input flips the next first sign and decision with certainty. Thus a single difference survives at every step of the paired comparison, even under repeated tilts. [All 32 pairs](discrimination.json) from 14184000 show this. The first-sign and second-sign permutations in the ordinary member end at different addresses in 18 pairs. Neither construction identifies an apparatus-independent particle.
 
 The [particle criterion](../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L149-L154) also requires persistence over arbitrarily late tests. These finite books establish transport on a restricted menu and a loss bound on another. They leave coherent propagation, three-dimensional localization, charge, spin, exchange statistics and rest energy open.
+
+## A constraint on alternative repairs
+
+Can a different permutation of the active signs correct this loss? The following bound allows even reversible logic on *all* $N$ signs. It concerns a fixed observer interface.
+
+* At each step the active memory is one sign per home on a known axis. Between questions a bijection may rearrange all $2^N$ sign patterns. It can depend on the previously exposed proposals, requests and first signs. In particular it may use first signs at the current exchange before choosing the next input.
+* Each next request is fresh and uniform. The input axes and the bijection are fixed before it arrives. The next probes are independent across homes. Given the public history the new first signs are independent fair signs even given the new decisions.
+* The final reader receives this public history and the complete final answers. It has no additional memory channel from earlier decisions. Exposing those decisions or using them to choose the next public settings can transmit the answer directly.
+
+Measure entropy in nats. Write $D(P)=N\log 2-H(P)$ for the deficit from a uniform sign vector. Work separately for each preparation and conditional on the public history. A bijection preserves this deficit.
+
+For a sign of mean $a$, the deficit is
+
+$$
+d(a)=\frac{(1+a)\log(1+a)+(1-a)\log(1-a)}2
+=\sum_{k\ge1}\frac{a^{2k}}{2k(2k-1)}.
+$$
+
+This follows by integrating the series for the derivative, with endpoints by continuity. Hence $d(ca)\le c^2 d(a)$ whenever $|c|\le1$. For a fixed next request let $c_i$ be the cosine at site $i$. Given the preceding input signs in any fixed site ordering, the next reading at $i$ has conditional mean $c_i$ times its conditional input mean. Conditioning on the preceding *output* signs instead only mixes these distributions, since the probes are independent. Concavity of entropy and the chain rule therefore bound the output deficit by the sum of input conditional deficits weighted by $c_i^2$. No independence between input signs is required.
+
+Each fresh direction gives $\mathbb E[c_i^2]=1/3$. Averaging over the public history and iterating gives
+
+$$
+\mathbb E D(P_t)\le 3^{-t}N\log 2.
+$$
+
+For two equally likely preparations, the mutual information between the label and the reader's data is bounded above by the mean deficit under those preparations. The public history has the same law for both, and the entropy of their final mixture is at most $N\log 2$. If the posterior label bias at a reading is $a$, this information is $\mathbb E d(a)\ge (\mathbb E|a|)^2/2$. Optimal accuracy is thus at most
+
+$$
+\frac12\left(1+\sqrt{2N\log(2)\,3^{-t}}\right).
+$$
+
+At 80 homes and eleven fresh questions the cap is 51.26% even allowing a different reversible encoder at every step. A fixed sequence of oblique turns with every $c_i^2=1/5$ gives the same bound with $5^{-t}$. This calculation concerns the specified class of measurements and memories. It leaves room for correlated probe errors, additional active memory or an irreversible recovery operation. Each would need its own evidence.

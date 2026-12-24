@@ -13,7 +13,7 @@ class Reply(NamedTuple):
 
 class Entry(NamedTuple):
     tick: int
-    reply: Reply | None
+    reply: object | None
     received: tuple
     new: tuple
 
@@ -45,6 +45,23 @@ def receive(level, j, h, reply):
 
 
 def settle(level, seed, opening, request, *, exchange=True, order=0):
+    if (
+        level not in (0, 1)
+        or len(opening) != network.levels()[level][0].n_homes
+        or any(p not in network.ports for p in opening)
+    ):
+        raise ValueError("Invalid opening")
+
+    def write(h, r, old, heard, neighbours):
+        p = opening[h] if not r else retain(h, old, heard[old.peer], exchange)
+        slot, q, u = instruction(seed, h, r, request(h, r))
+        peer = neighbours[slot]
+        return Reply(peer, law.service(level, h, peer, p, q, u))
+
+    return settle_pages(level, order, write, receive)
+
+
+def settle_pages(level, order, write, receive):
     """At each home, commit the first reply immediately. Later pages read
     only earlier versions. A last receipt follows coverage on these screens.
     """
@@ -54,8 +71,6 @@ def settle(level, seed, opening, request, *, exchange=True, order=0):
         raise ValueError("Invalid screen or schedule")
     near = network.levels()[level][0].across.tolist()
     n = len(near)
-    if len(opening) != n or any(p not in network.ports for p in opening):
-        raise ValueError("Invalid opening")
     books = [[] for _ in near]
     known = [{} for _ in near]
     live = set(range(n))
@@ -94,16 +109,9 @@ def settle(level, seed, opening, request, *, exchange=True, order=0):
             written = None
             live.remove(h)
         else:
-            if r:
-                if not added:
-                    raise RuntimeError("No growth before coverage")
-                old = books[h][-1].reply
-                p = retain(h, old, heard[old.peer], exchange)
-            else:
-                p = opening[h]
-            slot, q, u = instruction(seed, h, r, request(h, r))
-            peer = near[h][slot]
-            written = Reply(peer, law.service(level, h, peer, p, q, u))
+            if r and not added:
+                raise RuntimeError("No growth before coverage")
+            written = write(h, r, books[h][-1].reply if r else None, heard, near[h])
             if not r:
                 known[h][h] = added[h] = written
         tick = network.hand(r)["version"]

@@ -1,0 +1,82 @@
+# Janus Pair
+
+**Can observers change their questions without losing the one disagreement they released?** They can on both tested screens if two comparisons use the same local probe. A forecast that sees just one input sign per home and the contact choices finds every disagreement. Independently drawing the two probes breaks the prediction even though each comparison by itself still has the same probabilities.
+
+There is a price. [Two preparations](MIXTURE.md) that agree in every single Janus comparison give different joint readings. Exact protection here excludes keeping the original qubit description of the input. Preserving even the finite preparation equivalence requires at least 21.11% disagreement on equal inputs at an oblique question.
+
+Janus Pair is an experimental variant of [Janus](../janus/README.md). [Unison Spindle](../unison_spindle/README.md) remains the reference. The final law remains open.
+
+[Measurement constraint](MIXTURE.md) · [Plan](PLAN.md) · [Repair](law.py) · [Readers](reader.py) · [Split probe](NOISE.md) · [Scorecard](SCORECARD.md)
+
+## 1 · Which reading can survive a new question?
+
+The [one-input test](../janus_exchange/READERS.md) loses fresh evidence when observers ask oblique questions. Even keeping all the first signs cannot prevent that loss. Work backwards from a narrower aim. Require one bit that an observer can read from a new page under **every** direction on the twelve-port menu. The reader knows the direction and can read both signs of each comparison. It cannot consult old decisions, a seed or a hidden label.
+
+Write $s(p,u)=\operatorname{sign}(p\cdot u)$. Each comparison uses the [Janus pole distribution](../janus/law.py), with positive weight at all twelve poles. With one input $p$ and a request $q$ off its axis all four sign pairs are possible. Given any two inputs there is a request off both axes. With independently drawn probes, even two inputs on either side can be defeated by one request off all four axes.
+
+Now compare two inputs to the **same** pole. For a known request, the two complete replies reduce to the two input signs and one request sign. Enumerate all $12^2$ ordered inputs. Join two inputs if their possible reports are disjoint at every request. [Exhaustion](test_pair.py) finds exactly 144 unordered edges, all of the form
+
+$$
+\{(p,p),(a,-a)\},\qquad p,a\text{ arbitrary}.
+$$
+
+Thus every choice of one parallel and one antiparallel input works. No third message can join such a pair. This proves the minimum of two input directions and identifies the distinction for this one-question code, with these probe rules. It says nothing about the minimum over other alphabets, instruments or readers with access to history.
+
+## 1 · What the repair needs
+
+Each home chooses a contact uniformly, using the [same indexed tape and delivery rules](../janus_exchange/law.py) as Janus Exchange. Both inputs answer the same request $q$. Each sends its input sign $x$ and its request sign $y$ over the native contact. The peer sends back the decision $w=xy$. Use subscripts $L,R$ to distinguish the two comparisons. Their product $Z=w_Lw_R$ measures agreement. Two equal input directions give $+1$ and opposite directions give $-1$ on every common probe. Even a general opening gives a pair on one axis after the first page.
+
+At the next question, if the two homes selected each other and their right input signs agree, exchange their left input signs. In every case form the next two directions from the local request, multiplying each by its input sign after the possible exchange and its local request sign. Earlier pages remain unchanged. No location, trajectory or count of disagreements enters the update.
+
+**Why share the probe?** Allow any joint distribution of the two poles given $q$ with the Janus marginals, independent between homes and independent of the inputs. First demand exact retention without exchange for every allowed input pair on one axis. A possible draw $(u,v)$ must obey
+
+$$
+s(p,u)s(q,u)=s(p,v)s(q,v)\quad\text{for all }p.
+$$
+
+[Testing every draw](test_pair.py) leaves only $v=u$ and $v=-u$ for every $q$. Write $D=y_Ly_R$. The two choices give $D=+1$ and $-1$ respectively. When homes $i,j$ exchange, the relative sign of the next input at $i$ is $Z_jD_iD_j$, by substituting the received left sign and using equal right signs. Universal transfer therefore requires the same convention at both ends. If a pair of supported draws can differ in convention, choose each prior right input along its local right pole, and the two left inputs respectively parallel and opposite to their right inputs. Both right signs are positive and the disagreement fails to cross. The [counterexample check](test_pair.py) covers every pair of surviving draws.
+
+For this fixed exchange, arbitrary questions and independent local draws, perfect retention and transfer force a common pole up to a single fixed inversion convention. The executable takes $v=u$. This is a conditional constraint on engineering the comparison. The requirement of perfect retention itself is a design choice.
+
+## 2a · Fresh transport
+
+On the common probe $D_iD_j=1$. At an exchange the next relative decision at each home is its partner's old decision. Else it is its own. This is true on **every** question sequence, including different directions at neighbouring homes. The number of negative decisions is conserved. The change at a home equals the incoming negative indicator minus the outgoing one on the selected pair. No other home changes through that pair.
+
+The right input sign is fair at each fresh comparison by inversion of the pole. Thus a particular contact exchanges with probability $1/18$ under the independent choices. The [single-disagreement transition law](../janus_exchange/README.md) is $K=(15I+A)/18$ with $A$ the contact adjacency. A known contact sequence of mutual choices with equal right signs determines the forecast address. The experiment hides all left signs, request signs and decisions until that forecast is fixed.
+
+Each home starts with one randomly chosen direction used twice, except for one reversed left input at the named source. Questions change independently and uniformly at all homes, including the source. These are fresh simulations of the complete OPH variant. [Release books](release.json) give the native atlas and journal hashes, exact starting seeds and every trace.
+
+| Homes | Source | Runs | Moves / opportunities | Never moved | At source at two | Reached at least two contacts away |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 20 | 0 | 64 | 43 / 320 | 30 | 50 | 6 |
+| 20 | 7 | 16 | 13 / 80 | 7 | 9 | 2 |
+| 80 | 0 | 64 | 113 / 704 | 12 | 42 | 25 |
+| 80 | 7 | 16 | 37 / 176 | 3 | 10 | 11 |
+
+All 78,400 next relative decisions agree with the forecast from the preceding pair of pages. On Level 1 with seed 14185100 the negative follows 7, 5, 5, 14, 15, 14, 14, 15, 15, 15, 15, 15. The first-move probability per opportunity is $1/6$ and the return probability at two is $19/27$. These are model probabilities. The same seeds recur across sizes and controls. The exact transfer identity supplies the forecast without fitting a rate to the table.
+
+In sixteen controls at each size, disabling exchange froze the negative at 0. No reversal gave no negatives. Two adjacent reversals remained two, including 4 and 8 mutual encounters respectively. The measurements cannot distinguish interchange of two equal signs. With unrestricted opening directions the first comparisons produced 155 and 634 negative decisions across the sixteen runs at the two sizes. Their counts also persisted.
+
+## 2b · Who can check the transfer?
+
+Every home receives the preceding three neighbouring reports before writing the next page. It can forecast its own relative sign. On Level 1 the [two disjoint groups](../janus_exchange/readers.py) separately reconstruct all proposals and right input signs through version ten. They obtain the same forecasts and the same new decisions through eleven using their own journals. The last receipt provides the direct copies of the final comparisons. These groups read copies of the same events. They are separate witnesses to agreement, so counting them twice as statistical trials would be wrong.
+
+The [settlement argument](../janus_exchange/README.md) applies unchanged to the two-page report. It uses exact first-page shells, indexed local randomness, only earlier versions, immutable entries and equal coverage radii 5 and 11. [Independent replay](audit.py) shares the choices and atlas, calculates signs by adjacency and checks simultaneous disjoint exchanges, every hand count, first delivery and received page. [Schedule checks](test_pair.py) use low, high and random ready orders with settings varying across homes.
+
+The masked predictor and the full local forecast have different jobs. The former locates a released difference from a known preparation. The latter uses both decisions from earlier pages to predict the next decision. The [split test](NOISE.md) separates the two.
+
+## What remains open
+
+A classical sign carried by random exchanges accounts for all the protected readings. Indeed on a fixed screen every eigenvalue of $K$ lies in $[2/3,1]$ by symmetry and degree three. The ensemble mean of this reading has only stationary or decaying modes. It supplies no oscillation frequency to identify with rest energy. Each marginal comparison still follows the Janus probabilities, while the joint instrument uses a supplied correlation. The experiment establishes neither quantum error correction nor a common Hilbert-space representation of all joint questions.
+
+The books stop after coverage. Motion on these contacts establishes no three-dimensional path, proper duration or persistence at arbitrarily late tests. Charge, spin, statistics and a calibrated response to a source remain open. The negative decision has no assigned species.
+
+## Replay
+
+Run from the OPH root with the model environment and assertions enabled.
+
+```sh
+python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_pair
+```
+
+For receipts run `python -B -m model.candidate_laws.janus_pair.release` and substitute `split`, `noise` or `mixture` for the other experiments. Each receipt records the atlas SHA-256 and the hash of the sequence of binary journal digests as in the [delivery rule](../janus_exchange/README.md). The [control order](release.py) is ordinary, adjacent pair, exchange disabled, unrestricted. These are new local OPH runs, separate from Janus and from the reference law.
