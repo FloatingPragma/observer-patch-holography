@@ -25,3 +25,9 @@ Before reading the openings choose one of four positions uniformly. With probabi
 ## 2b · Privacy versus memory
 
 Predict contrast $1/\sqrt5$, partition score $1/2$, parity $-1$ and uniform released decisions on all eight odd strings for either partition. On second pages use signs relative to axis 1 to repeat the pair guess. Predict score $1/2$. Report simultaneous 95 percent Hoeffding bounds for the four statistics. Check the string distribution exactly and preserve the histograms. Derive which information even a later detector cannot recover after the native reset and what a putative protected instrument would have to retain.
+
+## 2b · Audit the whole journal
+
+The single-group result need not hold when a common preparation label and its hidden orientation are reused. For the mask trial inspect one sign from the first group and the second from another. The product should guess the partition with probability $3/5$ if their orientations agree. Show this as a retrospective check, then repeat on 1,024 unseen complete screens starting at 14238000. At 14240000 use another 1,024 screens with an independent, hidden fair orientation in each group. Hold the partition schedule fixed. The detector at homes 0 and 19 can inspect the complete journal. It must not know the seed, allocation order, orientation or label.
+
+Pair groups 0 and 1, then groups 2 and 3. Test on both the first and second decisions with the same orientation conventions as before. Use the same mask correlations within each group. The shared-orientation scores should be $(1+g^2)/2$ and $(1+g^2[(1+5g)/6]^2)/2$. Independent orientations should give $1/2$ in both comparisons. Give simultaneous 95 percent Hoeffding radii over the four new comparisons. Compare the joint conditional distributions exactly, including all pages and their copies, under independent ideal tickets.
