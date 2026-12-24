@@ -23,3 +23,13 @@ For each release predict which of 80 addresses sent the probe, knowing its bank.
 For a different question give the reader the sending address. Keep only the homes where the two predicted difference traces agree throughout. Exclude the sender. Take only the disjoint pairs above where bank two predicts the opposite change of first product from **both** bank one and frozen memory in bank two. Test the command correlation separately on these same sites in both releases. A decoder which always reports the faster arrival or always gives the same answer cannot distinguish these preparations. Record ties and measured counts. The selection uses calculations only. No detector result enters selection.
 
 The assignment of a first-sign product, the choice of signal directions and all contact rules are supplied. A successful prediction would locate an intervention in a recorded field. It would leave a controller explanation, persistence, charges, the clock of a ball and physical ranging open.
+
+## 2b · Independent groups and later prediction
+
+This follow-up uses the same 160 records after the full-address scores were known. The following comparisons are fixed before computing these group scores. There are no new releases.
+
+Split addresses by integer division by 20. Supply the bank and the block containing the sender. Omit that entire block. Blocks one step ahead and one step behind in cyclic order separately read only positions 1 through 7. Each chooses among all twenty possible senders by the ordered likelihood. Report agreement, unique correct agreements and false agreements. Pool their readings to make a third decision. Leave a tie or impossible observation unresolved.
+
+Reserve the opposite block's positions 8 to 10. Predict its two successive changes at all twenty homes from the pooled decision. Give unresolved trials zero vote. For each bank compare with the predictions of the same decision using frozen memory. Report totals over all proposed signs and separately the comparisons where the forecasts are opposite. Score second signed directions and repeat the entire procedure on first signed directions as a control.
+
+Check that the prediction contains information specific to the release. Pair addresses ten apart within the same sending block, lower half against upper half. Compare the sum of the two scores with the score obtained by exchanging their withheld records. Count wins, losses and ties across the eighty pairs. Give the exact one-sided sign test conditional on non-ties under exchangeability of the held-out records within each pair independently of the forecasts. Score one primary comparison on the second signed directions. Keep the first directions as a control. The supplied alignment of the books remains a condition.
