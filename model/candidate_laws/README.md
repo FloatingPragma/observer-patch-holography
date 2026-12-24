@@ -26,6 +26,8 @@ A law that assumes the Born rule or prescribes the quantum update after a measur
 
 [Janus Carry](janus_carry/README.md) tests how an earlier disagreement changes a later signal. On a prepared screen four observers can each receive a response earlier from the preceding sender than from the following one. This excludes a reciprocal travel law with fixed endpoint delays. A relay with memory explains the records.
 
+[Janus Recall](janus_recall/README.md) tests how much one missing observer leaves in other books. [Janus Crossing](janus_crossing/README.md) changes the response by comparing two channels. [Two receivers](janus_crossing/REGION.md) recover both launch signs together. Each alone is blind to both. The resulting entropy change balances a statistical area term at three resolutions to leading order. The next term breaks the common calibration for sufficiently small balls. A physical area remains open.
+
 Use the [same scorecard](SCORECARD.md) for every candidate. Once the joint OPH assessment closes, check all 31 [OpenWave criteria](REQUIREMENTS.md#how-openwave-is-assessed) on that law. Existing benchmark results retain their original scope.
 
 ## How we search
