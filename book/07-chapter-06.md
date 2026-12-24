@@ -110,7 +110,7 @@ Two thousand and forty-eight is a number you can exhaust. So exhaust it.
 
 First the machine needs a move. The one used here is the spanning tree of two sections ago, run as a procedure: take eleven of the thirty edges, enough to reach all twelve observers without closing a loop, and root them at one observer. An observer repairs by copying its parent's bit through the record on the edge between them. That is the whole move. The remaining nineteen edges are never repaired against. They are the conditions being checked.
 
-This is a demonstration. Chapter nine will work out a rule for settling disagreements under four plain demands, and chapter ten builds a separate model to test that rule. The twelve dots here are twelve complete observers for the purposes of the exercise. Later the same pattern of connections will help us understand the workings of a single observer.
+This is a demonstration. Chapter nine will work out a rule for settling disagreements under four plain demands, and chapter ten builds a separate model, with a repair rule of its own, to test repair over a whole network. The twelve dots here are twelve complete observers for the purposes of the exercise. Later the same pattern of connections will help us understand the workings of a single observer.
 
 It also stops. Repairs run outward from the root. An observer that has just been fixed can be unsettled again if its parent changes later, but its parent sits nearer the root, and nothing unsettles the root at all, so agreement sets from the root outward and every run runs out of work. A run can only stop when every observer agrees with its parent, and with the root pinned that leaves exactly one assignment.
 

@@ -72,7 +72,7 @@ With independent uniform directions after launch, the next address is selected b
 
 Now hold the private draws identical across two runs. This keeps the **second** signs fixed. A second equivalent permutation exchanges mutual pairs precisely when $y_i q_i=y_j q_j$. For opposite answers this equality holds exactly when the first signs differ. Again equal answers make the extra swaps invisible. With the same pole a reversed input flips the next first sign and decision with certainty. Thus a single difference survives at every step of the paired comparison, even under repeated tilts. [All 32 pairs](discrimination.json) from 14184000 show this. The first-sign and second-sign permutations in the ordinary member end at different addresses in 18 pairs. Neither construction identifies an apparatus-independent particle.
 
-The [particle criterion](../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L149-L154) also requires persistence over arbitrarily late tests. These finite books establish transport on a restricted menu and a loss bound on another. They leave coherent propagation, three-dimensional localization, charge, spin, exchange statistics and rest energy open.
+The [particle criterion](../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L152-L157) also requires persistence over arbitrarily late tests. These finite books establish transport on a restricted menu and a loss bound on another. They leave coherent propagation, three-dimensional localization, charge, spin, exchange statistics and rest energy open.
 
 ## A constraint on alternative repairs
 

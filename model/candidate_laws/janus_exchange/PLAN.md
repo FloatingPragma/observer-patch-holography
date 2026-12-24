@@ -2,7 +2,7 @@
 
 [Janus](../janus/README.md) · [Frame](../FRAME.md) · [Common tests](../REQUIREMENTS.md)
 
-Janus Exchange is a separate experiment on the Janus page. No change to Janus or to the reference law is assumed. The final law remains open.
+Janus Exchange is a separate experiment on the Janus page. The Janus reference candidate is unchanged. The final law remains open.
 
 ## 1 · What is changed?
 
@@ -20,7 +20,7 @@ Use seeds 14182000 through 14182063 at each level, home zero, and retain every t
 
 ## 2b · Comparisons
 
-Test whether the endpoints can predict the next signed decision from their reports alone. Compare a local hand with the number of transfers. Determine what information is missing to turn those comparisons into physical duration. The [particle test](../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L149-L154) also needs tests at arbitrarily late visits. Finite release data, a supplied axis or a property of the simulator alone cannot establish that criterion.
+Test whether the endpoints can predict the next signed decision from their reports alone. Compare a local hand with the number of transfers. Determine what information is missing to turn those comparisons into physical duration. The [particle test](../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L152-L157) also needs tests at arbitrarily late visits. Finite release data, a supplied axis or a property of the simulator alone cannot establish that criterion.
 
 ## 2a and 2b · Changing the detector
 

@@ -33,7 +33,7 @@ The Fixed-Point Computation That Implements Physics}
 \input{tex_fragments/figures/FIGURE_STYLE.tex}
 \input{tex_fragments/LEAN_STYLE.tex}
 % The shared model page cites this paper; here the citation points to its own sections.
-\AtBeginDocument{\bibcite{ophConsensus}{Sections~\ref*{sec:loads}, \ref*{sec:observer-journal}}}
+\AtBeginDocument{\bibcite{ophConsensus}{Sections~\ref*{sec:repair-law}, \ref*{sec:observer-journal}}}
 
 \begin{document}
 \maketitle
@@ -51,17 +51,17 @@ that are possible at the same moment can be brought together again, then every
 fair order of work ends in the same place. One thing stands in the way: a loop of
 comparisons that does not close, like the day that goes missing on a trip around
 the world. Such loops are exactly what no change of private conventions can hide,
-and this freedom is gauge freedom. The Unison Spindle law, the reference law of
-Observer Patch Holography, meets the conditions. Its native observers do not think.
-They execute one fixed repair rule, end with the same records in every legal order of
-work and rebuild one shared history. On every settled sphere of the law two
-receivers with different arrival records rebuild the same one. The
-patch around each observer, a ball of contacts, holds its history, and nothing
-beyond it can reach the observer. Who read whose record is one causal order that
-all share, and it has no durations. Written records commute, and running the work
-on many machines, or with small errors, changes nothing that observers read.
-The final law, the one that unifies the theory and discharges all premises, has
-not been found, and we are searching for it.
+and this freedom is gauge freedom. The conditions are tested on the repair law of
+Observer Patch Holography. Its limits come first: before its seal a home's replies need
+not wait for its neighbours, so the memory condition of the journals holds from the seal
+on and is open research before it, and its probabilities rest on a supplied draw of
+private poles. Its native observers do not think. They execute one fixed repair rule and
+end with the same records in every legal order of work after a bounded number of moves,
+by Newman's lemma. From the seal on, the patch around each observer, a ball of contacts,
+holds its history, and nothing beyond it can reach the observer. Who read whose record
+is one causal order that all share, and it has no durations; on \(80\) homes it orders
+\(1{,}200\) events. Written records commute, and running the work on many machines, or
+with small errors, changes nothing that observers read.
 \end{abstract}
 
 \section{The argument in one page}
@@ -103,8 +103,9 @@ some entry unchanged (Theorem~\ref{thm:holonomy}). \tagProved
 \item Renaming entries in private changes no comparison. The loops, up to one
 common renaming, are all that a renaming cannot hide
 (Theorem~\ref{thm:gauge}). This is the content of gauge freedom. \tagProved
-\item In the Unison Spindle law the evening-out of loads in a pass has one outcome for
-every order that respects the sealed priority (Theorem~\ref{thm:pass}). \tagLean
+\item On the repair law every order of ready work stops after a bounded number of moves
+with the same replies, receipts, seals and collections (Theorem~\ref{thm:settlement}).
+\tagProved
 \item The journals have one outcome for every order of work, and the journal of
 an observer after \(k\) rounds is the ball of cells within \(k\) contacts
 (Theorems~\ref{thm:journal-ball} and~\ref{thm:journals}). \tagLean
@@ -139,7 +140,7 @@ come first, and the shared world is what they agree on. In that order the puzzle
 not arise, and what is left of each is a theorem.
 \begin{itemize}[leftmargin=2em,itemsep=2pt]
 \item \emph{No true schedule, so no frame to privilege.} Every order of work leaves
-the same records (Theorems~\ref{thm:confluence}, \ref{thm:pass}
+the same records (Theorems~\ref{thm:confluence}, \ref{thm:settlement}
 and~\ref{thm:journals}). No observer can read off in which order the cells worked,
 and a version number is one observer's own count, with no duration attached
 (Proposition~\ref{prop:no-duration}).
@@ -258,8 +259,9 @@ alone, and it says that what they leave does not depend on who corrected first.
 Think of relatives who settle the date of a reunion by telephone, two at a time:
 whoever calls whom, the calendars end alike. So objectivity is agreement, and the
 shared universe is the history the observers agree on. The proof is checked in
-Lean, and the law of the model meets its premises on every finite sphere
-(Theorems~\ref{thm:pass} and~\ref{thm:journals}).
+Lean. The repair law meets its premises on every screen on which it is specified
+(Theorem~\ref{thm:settlement}), and its journals meet them from the seal on
+(Theorem~\ref{thm:journals}).
 \end{intuition}
 
 \begin{proof}
@@ -658,107 +660,105 @@ reads and no repair touches is a copy of the same kind, and it changes no fact.
 
 \subsection{Closed loops in the model}
 
-In the Unison Spindle law loads, readings and journal entries are copied as they
-stand, so their carry rule is \(1\) on every contact, and every loop of them closes.
-The private hand of a home is a vector of five levels, and it is carried by a rule of
-the kind of Theorem~\ref{thm:gauge}. Every seam holds a link, a unitary matrix with
-one block of three levels and one block of two, and when a moved unit leaves an odd
-total the two hands change homes through it \spindleref{README.md}{the law}
-\tagModel. Around each corner the links of its five or six seams multiply to a loop
-product. Renaming the frame of the hand at every home conjugates this product, so
-the traces of its two blocks are what no renaming can hide, and these traces are
-what the homes read at their corners and write into their journals
-\loomref{connection.py}{loop readings} \tagModel. The loops need not close: the
-links move with every transfer and with the loops themselves. They stand in no way of
-a shared record. The records are the readings, copied as they stand, and the loops
-are among the things that the records report.
+In the repair law pages, seals and collections are copied as they stand, so their carry
+rule is \(1\) on every contact, and every loop of them closes~\cite{ophRepairLaw}.
+\tagModel\ A proper turn of the cell applied at once to the input direction, the question
+and the pole preserves every dot product, so it changes neither sign nor the decision of
+a page: the records do not depend on how the twelve directions are named, provided all
+three are named alike. An enumeration covers \(103{,}680\) rotated triples
+(\href{\ophrepo/model/candidate_laws/janus/SPEC.md\#installed-response}{installed response}). \tagRecorded\ The
+twelve-port response installed at every home meets the conditions of the gauge theorem,
+which fixes its local algebra (scorecard row OPH-06, closed;~\cite{ophGauge}). A carry
+rule whose loops fail to close needs a matter current that observers follow around a
+closed path. The law records none, and finding one is ongoing research (row OPH-07,
+open). The next two sections prove that the law reaches its shared record.
 
-At every write the hand also makes one free turn. This turn is the one difference
-between Spindle and its control, the Unison Loom law \loomref{README.md}{control
-law}. Loom turns only the block of two levels, by a fixed phase per write. Spindle
-turns the whole hand with two frequencies, so a home's own signs can detect extra
-whole turns of its clock that a single phase hides \spindleref{CLOCK.md}{clock}.
-Everything else is shared: on every booking the loads, the transfers and the field
-readings of the two laws are identical, and only the hand signs differ. The next two
-sections prove that the law reaches its shared record.
-
-\section{The law evens out loads: one pass, any order}
-\label{sec:loads}
+\section{The repair law settles: one outcome for every order}
+\label{sec:repair-law}
 
 \begin{intuition}
-Each pair of neighbours has one appointment, and each neighbour has written down
-the order of his own appointments. Nobody has a timetable for the whole street.
-Does it matter whether a pair at one end meets before or after a pair at the
-other end? It cannot, because the two pairs share no person, and neither touches
-anything the other uses. Only appointments with a common person could interfere,
-and their order is fixed in that person's calendar. So the street has one outcome
-and needs no timetable.
+Each neighbour answers a question from each of his three neighbours, in an order he has
+written down, and then waits for news. Nobody has a timetable for the whole street. Does
+it matter whether a pair at one end talks before or after a pair at the other end? It
+cannot, because the two answers are written on different pages, and each reads only pages
+that are never changed again. Only answers of one person could interfere, and their order
+is fixed in that person's calendar. So the street has one outcome and needs no timetable.
 \end{intuition}
 
-Fix one pass on a prepared sphere: which neighbours share a seam, the loads at the
-start of the pass, and the sealed ballots. In the Unison Spindle law every home visits
-its neighbours in decreasing priority of the neighbour, so the ballots give every
-contact a \emph{priority}, and two contacts of one cell never have the same one
-\cite{ophUnisonSpindle}. Call a contact \emph{written} once it has met. It is \emph{ready} when it is
-unwritten and every contact of higher priority at its two ends is written. Writing a
-contact replaces the two loads by the evened-out ones, gives an odd unit to the end
-with the higher of the two readings of the seam, and leaves a record of the two
-incoming loads on both sides. The readings are taken before any load moves, so the
-coin, the sign of their contrast, belongs to the contact. All that is used below is
-that the result of a write depends only on the contact, its coin and the two
-incoming loads.
+The premises of this paper are tested on one executable law, the repair law of observer
+patch holography, called Janus~\cite{ophExecutable,ophRepairLaw}. The project searches
+for the unifying repair law, the one from which observers reconstruct exactly our
+universe, and this law is the reference candidate in that search. Its limits come first.
+It is specified on screens of \(20\) and \(80\) triangular homes. Its pole draws are
+supplied, and so is the ensemble of fresh requests in which its probabilities are
+computed. Before its seal a home's replies need not wait for its neighbours, so the
+memory condition of the journals in Section~\ref{sec:observer-journal} holds from the
+seal on, and the condition for the earliest versions is open research (scorecard row
+OPH-01, partial).
 
-\begin{theorem}[One pass, one outcome]\label{thm:pass}
-For every finite set of contacts with such priorities, every order of work that
-writes ready contacts ends after each contact has been written once. The final
-loads and all records are the same for every order, for each outcome of the
-coins. So the joint probabilities of all loads and records are the same as well.
-\tagLean
+Every home has three neighbours in a fixed local order and the twelve vertex directions
+of an oriented icosahedron, and it keeps a current direction \(p\). When a neighbour asks
+for a direction \(q\), the home draws a private pole \(u\) among the twelve with weight
+\(|q\cdot u|/(2+2\sqrt5)\) and reports the two signs \(x=\operatorname{sign}(p\cdot u)\)
+and \(y=\operatorname{sign}(q\cdot u)\). The questioner returns their product \(w=xy\):
+agreement confirms the request, disagreement reverses it, and the home takes
+\(p\leftarrow wq\). Both keep the page \((x,q,y,w)\), and the home also sends its earlier
+pages, which the questioner stores in a slot reserved for that home. Each home answers
+each neighbour once, in its fixed order. A home with three replies and three receipts
+\emph{seals} them, and its seal is its first collection. A home whose collection has
+radius \(r\) may extend it once every neighbour has reached radius \(r\) or stopped: it
+takes the union with their collections of radius \(r\), appends a version if the union
+grew, and stops if it did not \cite{ophRepairLaw}. \tagModel
+
+A \emph{move} is one reply, one seal, one extension or one stop, and it is \emph{ready}
+when the law allows it in the present state. The opening direction, the requests and the
+pole draws of each home are fixed inputs.
+
+\begin{theorem}[One settlement for every order]\label{thm:settlement}
+On a connected screen of \(F\) homes with fixed inputs, every order of work that makes
+ready moves stops after at most \(F(F+4)\) moves. The replies, receipts, seals and
+collections are the same for every such order, for each outcome of the pole draws. So
+their joint probabilities are the same as well. \tagProved
 \end{theorem}
 
 \begin{proof}
-Let \(\mu\) be the number of unwritten contacts. Each write lowers it by one,
-which is (R1). If two ready contacts shared a cell, the one with the lower
-priority would wait for the other. So two different ready contacts share no cell.
-Each reads and writes only its two cells and its own seam, and it is ready on
-account of written contacts, which stay written. This is the condition of
-Proposition~\ref{prop:independent}, and (R2) follows. If some contact is
-unwritten, the unwritten one of highest priority is ready, so a run is complete
-exactly when all are written. Theorem~\ref{thm:confluence} gives one outcome.
+Each home makes three replies, one seal, at most \(F-1\) extensions and one stop, so the
+number of moves left is at most \(F(F+4)\) and drops by one with each move, which is
+(R1). Two different ready moves commute. Two ready replies have different authors, since
+each home answers in its fixed order. Replies write disjoint receipt slots and their
+authors' own directions, and they read only their author's earlier replies and the fixed
+inputs. A seal has all its receipts.
+Extensions read earlier versions, which never change, and a neighbour that stops leaves
+its last collection as it is. So after either of two ready moves the other remains
+ready and writes the same values, and both orders give the same state, which is (R2).
+While work remains some move is ready: a pending reply, else a missing seal, else the
+extension or stop of a live home of least radius. So a run is complete exactly when every
+home has stopped, and Theorem~\ref{thm:confluence} gives one outcome.
 \end{proof}
 
-The theorem holds for any finite set of contacts and any rule of writing, so the
-size of the sphere plays no role. In the Unison Spindle law the readings of a pass
-are taken before any load moves, and the field of the seams moves only after every
-contact of the pass is written, so the field takes no part in the order of the
-writes. The turns of a contact act on the hands of its two homes. Two contacts that
-share no home act on different hands, and the contacts of one home act in the order
-of its priorities. On every pass of the settled runs, an early and a late legal
-schedule give the same load records, a check of the law \tagModel.
+The theorem is Newman's lemma applied to the law, with the budget of moves as (R1) and
+the joining of distinct ready moves as (R2). It discharges settlement and the protection
+of earlier records on the law
+(\href{\ophrepo/model/candidate_laws/janus/SPEC.md\#settlement}{settlement}). A simulator may choose any ready move,
+and its work indices carry no clock meaning. On both screens three orders of ready work
+give the same journals and local clocks on each opening, and the final collections agree
+at all homes (\href{\ophrepo/model/candidate_laws/janus/FIELDS.md}{settlement and comparison}). \tagRecorded\ The
+signed pages also follow from the opening alone: every decision is a product of at most
+three comparison signs that each home computes from its opening before any answer arrives, and the seals computed
+in this way agree with the final book of every receiver
+(\href{\ophrepo/model/candidate_laws/janus/DIRECT.md}{direct solution}). \tagRecorded\ On \(20\) homes with seed
+\(321\) the books hold \(27\) disagreements in \(60\) exchanges.
 
-\paragraph{What the pass does to the loads.}
-Measure how uneven the loads are by the sum of their squares. Equal loads and
-loads one apart keep this sum, and a double beside an empty cell lowers it from
-\(4\) to \(2\). So no write makes the loads less even, and every pair that is two
-apart when it meets is repaired. A later appointment can open such a gap again, so
-one pass need not finish the work. The Unison Spindle law runs passes while a vacancy
-and a double both exist anywhere, which the homes agree on by flooding two presence
-bits from neighbour to neighbour, and it stops at the first agreed state without
-both. Each strict repair keeps the total load and lowers the sum of squares by two,
-and repair by strict steps alone ends after finitely many of them on every finite
-sphere \tagLean. The moves of single units by fair coins bring a remaining vacancy
-and double together with positive probability, so every sphere settles with
-probability one, with no fixed bound on the number of passes
-\lawref{SPEC.md}{settlement} \tagModel. What every order shares is the outcome,
-with every load, reading and record in it.
-
-\paragraph{The priority does real work.}
-Without it Example~\ref{ex:copy} returns. Take three homes in a row with loads
-\(0\), \(2\) and \(0\). If the left contact meets first, the loads end at
-\((1,1,0)\) or \((1,0,1)\), each with probability \(\tfrac12\). If the right
-contact meets first, they end at \((0,1,1)\) or \((1,0,1)\). \tagProved\ The
-priority is part of the preparation, and each observer needs to know only the
-order of its own three contacts.
+\paragraph{The fixed local order does real work.}
+Exchanging two questions of one home changes what it records. Home \(0\), with its
+opening fixed, answers homes \(1\) and \(5\) in its prescribed order with the decisions
+\((+,-)\). Serving \(5\) first gives \((-,-)\), listed by recipient, because the first
+reply sets the current direction that the second reads
+(\href{\ophrepo/model/candidate_laws/janus/records/schedule.txt}{schedule record}). Across four preparations,
+\(615\) of \(1{,}000\) alternative local orders changed the pages addressed.
+\tagRecorded\ The local order is part of the preparation, and each home needs to know
+only the order of its own three neighbours. Without it the outcome would be an accident
+of who asked first, as in Example~\ref{ex:copy}.
 
 \section{Journals are balls of contacts}
 \label{sec:observer-journal}
@@ -913,8 +913,9 @@ nothing for a privileged frame to be. Gorard made the same point for the models 
 Wolfram: when every order of updates gives one causal graph, a change in the order of
 updates acts like a change of reference frame and leaves the graph
 alone~\cite{wolfram2020,gorard2020}. Here the independence is a theorem about one
-fixed law on every finite sphere, checked in Lean, and on every settled sphere of the
-Unison Spindle law two receivers with different arrival records rebuild one history.
+fixed law on every finite sphere, checked in Lean, and on the repair law every order of
+ready work gives the same replies, seals and collections
+(Theorem~\ref{thm:settlement}).
 \end{intuition}
 
 \begin{proof}
@@ -958,23 +959,23 @@ comparisons give a spacetime is the subject of the spacetime
 paper~\cite{ophSpacetime}, which also proves that a cone of influence kept by the sixty
 rotations of the cell and by one boost is the round light cone.
 
-\paragraph{The journals of the Unison Spindle law.}
-In the Unison Spindle law every home commits one version per pass, and every version
-references the previous versions of its home and of its three neighbours. A version reaches
-receiver \(i\) from origin \(j\) exactly \(d(i,j)\) versions after it was written,
-one contact per version. So version \(R\) of the journal of \(i\) holds the record
-that \(j\) wrote at its version \(r\) exactly when \(r+d(i,j)\le R\), the form of
-Theorem~\ref{thm:journal-ball} for records written during the work. \tagLean\
-After the last active version \(T\) the versions keep flooding, and home \(i\)
-seals at version \(T+e_i+1\), with a seal that binds the digest of every home's
-stop version \lawref{versions.py}{delivery and seal} \tagModel. On eight settled
-spheres, four of \(80\) and four of \(320\) homes, home \(0\) and the last home keep
-distinct arrival records and rebuild the same active history, with equal digests
-\tagRecorded\ \cite{ophSimulationData}. On one settled sphere of \(320\) homes with
-\(165\) active writes, home \(0\) receives its last news at version \(188\) and seals
-at \(189\), and home \(319\) at \(186\) and \(187\), as the formula requires for
-their eccentricities \(23\) and \(21\). Both hold the same active history.
-\tagRecorded
+\paragraph{The journals of the repair law.}
+The first three versions of a home of the repair law are its own replies, and the fourth
+seals its replies with the receipts from its neighbours. From the seal on, version
+\(4+r\) is its collection of radius \(r\), extended by the rule of publishing above with
+the seals as first readings. So Theorems~\ref{thm:journal-ball} and~\ref{thm:journals}
+apply to the collections: version \(4+r\) of home \(i\) holds the seal of home \(j\)
+exactly when \(d(i,j)\le r\), and the settled collections are the same for every order of
+work (\href{\ophrepo/model/candidate_laws/janus/SPEC.md\#observer-versions}{observer versions}). \tagProved\ The three
+replies before the seal do not follow the rule. On \(20\) homes with seed \(321\) a legal
+schedule lets home \(1\) write its second version before home \(0\) writes its first.
+Changing home \(0\)'s first reply leaves home \(1\)'s first two versions unchanged, its
+seal tells the change apart, and its next version holds home \(0\)'s full seal
+(\href{\ophrepo/model/candidate_laws/janus/records/frame_check.txt}{memory test}). \tagRecorded\ The distance rule
+therefore holds between collections from the seal on, and the memory condition of the
+earliest versions is the open research step on the law (scorecard row OPH-01, partial).
+On \(80\) homes observer \(79\) holds at version \(15\) the signed replies of all \(80\)
+homes, and the final collections agree at all homes. \tagRecorded
 
 \paragraph{Nothing beyond the ball can matter.}
 The journal is one case of a general bound. For a set \(S\) of cells let
@@ -1056,11 +1057,12 @@ cyclic shift: \(\operatorname{Tr}_A\bigl((K_r\otimes1)M(K_r^\dagger\otimes1)\big
 \(r\) gives \(\operatorname{Tr}_AM\). (c) Direct computation.
 \end{proof}
 
-The comparisons of the Unison Spindle law are complete families of this kind. Each
-noisy reading of an electric matrix or of a loop is a Gaussian kernel whose rows
-integrate to one, as in (a). The pulses, the free turn and the links that act on a
-hand are unitary, and the read of a hand is a pair of projectors that add to the
-identity, followed by a reset, as in (b) \spindleref{README.md}{the law} \tagModel.
+The comparisons of the repair law are complete families of this kind. The pole of a
+reply is drawn with the weights \(|q\cdot u|/(2+2\sqrt5)\), which add to one over the
+twelve directions for every request \(q\) among them, as in (a). In the qubit description
+of a page the four effects \(\frac12P_{abq}\), with \(P_{abq}\) the projector along
+\(ab\,q\), add to the identity, so the family is complete in the sense of (b)
+\cite{ophRepairLaw} \tagModel.
 So an observer with
 separate records keeps the same statistics when the outcomes of a comparison are
 summed. The proposition is standard algebra; what the law adds is that its
@@ -1151,8 +1153,8 @@ dispute. All three together cannot be right. This is a loop that does not close,
 like those of Section~\ref{sec:holonomy}. In the model it cannot happen.
 
 \begin{corollary}[One causal order for all observers]\label{cor:shared-order}
-In the Unison Spindle law, observer \(j\) reads from its own journal which
-records of any other observer \(i\) precede its own:
+For journals kept by the rule of Section~\ref{sec:observer-journal}, observer \(j\)
+reads from its own journal which records of any other observer \(i\) precede its own:
 \[
  (i,m)\preceq(j,n)\quad\Longleftrightarrow\quad
  m+t_j(i)\le n,\qquad t_j(i)=\text{version at which \(i\) entered the journal of \(j\)}.
@@ -1171,10 +1173,20 @@ of reads returns to its start, and Theorem~\ref{thm:least-shared-witnessed-order
 gives the least order.
 \end{proof}
 
-The journals record who read whose version. Within a pass the links that
-neighbouring seams share around a corner and the agreement on whether to continue
-add further dependencies, and the full causal order of the law contains them as well
-\spindleref{README.md}{specification of the law}.
+In the repair law the collections follow this rule from the seal on, so the corollary
+holds for them: the collection \(B(i,r)\) of home \(i\) at version \(4+r\) precedes or
+equals \(B(j,s)\) exactly when \(r+d(i,j)\le s\)
+(\href{\ophrepo/model/candidate_laws/janus/FIELDS.md\#consensus-order}{consensus order}). \tagProved\ The replies
+before the seal add further dependencies, along each home's three replies to its seal
+and from each reply to its questioner's seal. Every one of them raises the version
+number, so no chain returns to its start, and
+Theorem~\ref{thm:least-shared-witnessed-order} gives the least order that contains them.
+On \(80\) homes this order has \(1{,}200\) events across all histories, with
+\(313{,}620\) ordered and \(405{,}780\) incomparable pairs, and the \(320\) replies and
+seals precede every final collection; on \(20\) homes the numbers are \(180\),
+\(8{,}400\), \(7{,}710\) and \(80\). \tagRecorded\ Applying the distance formula to the
+three reply versions would give a false prediction, since home \(1\) can write its second
+reply before home \(0\) writes its first.
 
 \begin{intuition}
 Observers in relative motion disagree about which distant events happen at the same
@@ -1191,9 +1203,9 @@ and called it happened-before~\cite{lamport1978}. What is added here is that the
 order is the past of the observers themselves, that each of them reads its part off
 its own journal, and that the parts are proved to agree. The theorem is checked in
 Lean, and so are the two facts that the corollary combines
-(Theorem~\ref{thm:journal-ball} and Proposition~\ref{prop:receipt-order}). On
-the settled spheres of the Unison Spindle law, two receivers rebuild one history from
-what each of them received.
+(Theorem~\ref{thm:journal-ball} and Proposition~\ref{prop:receipt-order}). On the
+repair law the final collections of all homes agree, and every observer reads the same
+order from them.
 \end{intuition}
 
 For a set of observers, the history that they share is this order on their records.
@@ -1202,18 +1214,15 @@ journals contain more than the neighbour who was credited with each first copy:
 the version number counts all the reads, while the credited suppliers alone would
 leave out some of them.
 
-\paragraph{Two receivers on settled spheres.}
-On each of the eight settled spheres of the Unison Spindle law, home \(0\) and the
-last home keep distinct arrival records. Each rebuilds the active history from what
-it received. The two agree on the order of the appointments, on the matched ends of
-every transfer and on the earlier records that each write imports, with equal
-digests \tagRecorded\ \cite{ophSimulationData}. So the order among the active
-records is fixed by what each receiver holds, and both find the same one. On the
-sphere of \(320\) homes with \(165\) active writes, homes \(0\) and \(319\) are
-\(13\) contacts apart. Each records the other's last active record at its own
-version \(178=165+13\), so \(t_0(319)=t_{319}(0)\), as the corollary requires
-\spindleref{INBOXES.md}{two inboxes} \tagRecorded. Delivery keeps the last hand
-sign of each home private to that home.
+\paragraph{Receivers on the repair law.}
+Observer \(19\) on \(20\) homes and observer \(79\) on \(80\) homes reconstruct the
+contacts from the seals they hold. A receipt includes the author's replies up to the one
+in question. Matching that sequence to the start of an author's list, and checking the
+reciprocal receipt at the corresponding slot, identifies every contact uniquely in these
+trials, in agreement with the supplied addresses
+(\href{\ophrepo/model/candidate_laws/janus/FIELDS.md}{settlement and comparison}). \tagRecorded\ On other inputs
+repeated identical sequences could make the match ambiguous. The private pole of a reply
+stays with its author; only the two signs and the decision enter the records.
 
 \subsection{An order has no durations}
 
@@ -1365,15 +1374,22 @@ P_a))\) and bound the two terms by \(\varepsilon\) and \(\delta\).
 The trace rule and the update are supplied here. The paper on event
 algebras~\cite{ophEvents} proves that they are the only choices: a rule that adds
 over effects is a trace with one state, and the only update that leaves every
-state certain of \(E\) as it is is \(X\mapsto\hat P_EX\hat P_E\). In the
-Unison Spindle law the loads are exact: both ends of a contact write the incoming
-and the outgoing loads of both sides into a code. The sign of the private hand is
-read sharply. A projector onto a fixed ray, chosen by the parity of the home, gives
-the probability of each outcome by the Born rule, and the hand is reset on either
-outcome \spindleref{README.md}{the hand read} \tagModel. The rule is built into
-the instrument. The noisy readings of the electric field and of the loops are
-unsharp Gaussian effects \loomref{connection.py}{field readings}. No derivation of
-the trace rule from the frequencies of the runs alone is given here.
+state certain of \(E\) as it is is \(X\mapsto\hat P_EX\hat P_E\). In the repair law
+the pages are exact: both ends of a contact keep the page \((x,q,y,w)\), and the
+questioner stores the author's earlier pages in a reserved slot \tagModel. The law has no
+projector and no reset. Its pole weighting is part of the specification, and for a fresh
+request \(q\) and an ideal pole draw the two signs of a page have the probabilities
+\(\Pr(x=a,y=b)=\frac14(1+ab\,p\cdot q)\), so the two reports disagree with probability
+\(\frac12(1-p\cdot q)\). A finite computation checked in Lean confirms this on all pairs
+of directions of the native chart
+(\href{\ophrepo/model/candidate_laws/janus/Certificate.lean}{page probabilities}). \tagLean\ These are the
+probabilities that the effects \(\frac12P_{abq}\) give to the qubit state with Bloch
+vector \(p\) (\href{\ophrepo/model/candidate_laws/janus/MEASUREMENTS.md\#the-full-page}{the full page}). \tagProved\
+So the page probabilities are discharged under the supplied draw of poles and fresh
+requests (scorecard row OPH-02, partial), and successive questions reproduce conditioning
+by one rank-one projector (row OPH-03, conditional). A common experiment for two scaled
+measurements is the open research step there. No derivation of the trace rule from the
+frequencies of the runs alone is given here.
 
 \paragraph{Whose expectation.}
 Let the branches \(\gamma\) of a complete network of instruments leave the
@@ -1412,9 +1428,9 @@ Forgetting a record averages the expectation and disturbs nothing. Two observers
 with different private histories can hold different states, and the protected
 copies of one outcome agree exactly. So conditioning is relative to an observer,
 while which record says what, and the order of Section~\ref{sec:consensus-universe},
-are shared. Wigner's friend fits this. A home acts coherently on its own hand,
-and the links of its seams carry that hand to a neighbour, but the journal of an
-observer admits only reading and copying.
+are shared. Wigner's friend fits this. A home of the repair law keeps a working
+direction that every reply may reverse, and its private pole never enters a record, but
+the journal of an observer admits only reading and copying.
 An interference experiment on a whole observer and every copy of its journal would
 need an operation that undoes those writes, and the law has none. No joint
 assignment is made across the incompatible experiments of the friend and of
@@ -1462,12 +1478,12 @@ everything reachable from \(x\) has the outcome \(N(x)\). A settled state
 reachable from \(P(d_0)\) is its outcome.
 \end{proof}
 
-The settled runs of the Unison Spindle law meet the conditions on their journals. On
-every pass an early and a late legal schedule give the same load records \tagModel.
-Two independent implementations, which serve the contacts in different legal
-orders, write the same record files byte for byte, and on all eight settled spheres
-home \(0\) and the last home rebuild the same active history from distinct arrival
-records (Section~\ref{sec:observer-journal}) \tagRecorded.
+The repair law meets the conditions on its journals. By
+Theorem~\ref{thm:settlement} every legal schedule is a run of repairs, and on both
+screens three orders of ready work give the same journals and local clocks on each
+opening. The direct solution computes every seal from the opening alone, with no
+schedule, and agrees with the final book of every receiver
+(Section~\ref{sec:repair-law}) \tagRecorded.
 
 Noise is the next question. Let \(D(q)\) be the distance of a state \(q\) to the
 settled states, and cut a run into blocks of work, each long enough to act on every
@@ -1501,9 +1517,8 @@ The contraction has to be certified for the law of each block as it is run. A
 block that is chosen after its own random outcome is seen does not meet it: for one
 fair coin \(U\), the maps with outputs \(U\) and \(1-U\) each have expected
 distance \(1/2\) from the value \(0\), and choosing whichever of the two gives \(1\)
-has distance \(1\). In the runs of the Unison Spindle law the loads and the journals
-are exact, so for them \(\varepsilon=\beta=0\). The readings of the electric field
-and of the loops sample ideal continuous Gaussian instruments.
+has distance \(1\). In the runs of the repair law the pages, seals and collections
+are exact, so for them \(\varepsilon=\beta=0\).
 
 \paragraph{A coarser screen.}
 Let a finer system with outcome map \(N_s\) and a coarser one with \(N_r\) both
@@ -1525,11 +1540,14 @@ A run from \(x\) to \(N_s(x)\) is sent to a run from \(\rho(x)\) to
 Settling the fine screen and then reading it coarsely gives what settling the
 coarse screen gives. If the two sides agree only up to an error at each step of a
 tower of screens, the errors add along the tower, and where they vanish the coarse
-outcomes have one limit~\cite{observableNormalForms}. In the Unison Spindle law the
-screen of level \(L+1\) divides each triangular home of level \(L\) into four, so
-every home of the finer sphere lies in exactly one home of the coarser one
-\tagModel. No rule is given here that carries the work of the law from a sphere to
-the next finer one and so makes this map a repair morphism.
+outcomes have one limit~\cite{observableNormalForms}. No rule is given here that
+carries the work of the repair law from a screen to its subdivision and so makes this
+map a repair morphism, and agreement between independently settled parent and child
+journals is open research (scorecard row A2, partial). The screen of \(80\) homes divides
+each triangular home of the screen of \(20\) into four, so every home of the finer screen
+lies in exactly one home of the coarser one \tagModel. In \(2{,}880\) comparisons the
+commands of a parent home survive transmission on either half of a marked seam
+(\href{\ophrepo/model/candidate_laws/janus/records/frame_check.txt}{frame check}) \tagRecorded.
 
 \section{Relation to established work}
 \label{sec:prior}
@@ -1601,13 +1619,29 @@ Wolfram proposed models in which a fixed rule rewrites a network, and called a m
 causally invariant when every order of updates gives the same causal
 graph~\cite{wolfram2020}. Gorard derived from causal invariance discrete forms of
 Lorentz and general covariance: a change in the order of updates acts like a change of
-frame~\cite{gorard2020}. Theorems~\ref{thm:confluence}, \ref{thm:pass}
-and~\ref{thm:journals} are statements of this kind for one fixed law. Two things
+frame~\cite{gorard2020}. Theorems~\ref{thm:confluence}, \ref{thm:settlement}
+and~\ref{thm:journals} are statements of this kind for one fixed law: settlement on the
+repair law is Newman's lemma with a budget of moves and the joining of distinct ready
+moves, the property that makes causal invariance work in those models. Two things
 differ. The network of cells is fixed, and space is what observers reconstruct from
 it, so the rewriting acts on records and never on space itself. And the causal order
 is read by observers inside the network off their own journals, and proved to be the
 same for all of them (Corollary~\ref{cor:shared-order}), with the proofs checked in
-Lean and the settled runs of the law published~\cite{ophSimulationData}.
+Lean and the runs of the law published~\cite{ophRepairLaw}.
+
+\paragraph{Bit-string physics.}
+The repair law exchanges two signed bits per question and their product as the
+decision, and its probabilities come from counting signs over a finite set of
+directions. This places it beside the bit-string physics of Noyes and McGoveran, with
+roots in the combinatorial hierarchy of Parker-Rhodes~\cite{noyesmcgoveran1989,
+mcgoverannoyes1989,noyes2001}, and beside Manthey's distributed computation, in which
+the exclusion and co-occurrence of processes build Clifford and quaternion
+structure~\cite{manthey1998bitbang,manthey1998hierarchy}. OPH takes from this line of
+work the aim of obtaining physics from finite, discrete, sequential events and sign
+arithmetic. It differs in its starting point: the records of observers and their
+consensus on a holographic screen. It derives qubit odds for the tested questions under
+a supplied draw of poles, and it makes no claim about coupling constants from counting
+bits. J.~Greavu pointed us to this line of work.
 
 \paragraph{Observer-first physics.}
 Everett read quantum states relative to an observer's records~\cite{everett1957}.
@@ -1626,10 +1660,10 @@ proved to be the same in every order of work, with expectations left relative
 
 \paragraph{What is new.}
 A fixed law is shown to give its native observers one shared history in every order
-of work, on every finite sphere, with the proofs checked in Lean, and on the settled
-spheres of the Unison Spindle law two receivers with distinct arrival records rebuild
-that history. The journals of the law are balls of contacts, and the causal order
-read off them is the same for all observers.
+of work, on every finite sphere, with the proofs checked in Lean, and on the repair
+law every legal schedule gives the same replies, receipts, seals and collections. From
+the seal on the journals of the law are balls of contacts, and the causal order read off
+them is the same for all observers.
 
 \section{What is proved}
 \label{sec:interfaces}
@@ -1644,11 +1678,12 @@ what remains when neighbours compare, correct and copy, in any order they like.
 Observers who only compare and repair reach one outcome in every order of work
 when repairs lower the disagreement and can be joined. A loop that does not close
 is the one obstruction that repair cannot remove, and it is exactly what private
-names cannot hide. The Unison Spindle law, the reference law, meets the premises on
-every finite sphere. Its native observers execute one fixed rule, and the settled
-sphere holds one shared history. The loads, the records of every contact and the
-journals that an observer compares with a neighbour do not depend on the order in
-which the screen did its work. Every fair order of work reaches that
+names cannot hide. The repair law meets the premises on the screens on which it is
+specified, with one open step: before its seal a home's replies need not wait for its
+neighbours, so the memory condition of the journals holds from the seal on (scorecard row
+OPH-01, partial). Its native observers execute one fixed rule, and the settled screen
+holds one shared history. The pages, seals and collections that an observer compares
+with a neighbour do not depend on the order in which the screen did its work. Every fair order of work reaches that
 outcome, and nothing beyond an observer's ball of contacts can change what it
 holds. The patch around an observer holds its history, and the histories of all
 observers are parts of one causal order. Written records commute and are read
@@ -1656,9 +1691,9 @@ again with certainty, while expectations stay with each observer. The outcome is
 the same on many machines, close to it under small errors in every block of work,
 and compatible with coarser reading wherever the work maps to coarser work.
 
-\paragraph{The chain on the reference law.} Table~\ref{tab:chain} takes the four
+\paragraph{The chain on the repair law.} Table~\ref{tab:chain} takes the four
 steps of this paper in turn. For each it names the theorem, the premise that a law
-must supply and what the records of the Unison Spindle law show. A premise is
+must supply and what the records of the repair law show. A premise is
 \emph{discharged} when a record of the law shows it on the stated domain.
 
 \begin{table}[ht]
@@ -1667,44 +1702,43 @@ must supply and what the records of the Unison Spindle law show. A premise is
 \renewcommand{\arraystretch}{1.15}
 \begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.10\textwidth}>{\raggedright\arraybackslash}p{0.16\textwidth}>{\raggedright\arraybackslash}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.31\textwidth}>{\raggedright\arraybackslash}p{0.12\textwidth}@{}}
 \toprule
-Step & Theorem & Premise the law supplies & What the records of the reference law show & Status\\
+Step & Theorem & Premise the law supplies & What the records of the repair law show & Status\\
 \midrule
-One history & Theorems~\ref{thm:confluence}, \ref{thm:pass} and~\ref{thm:journals} &
-Events that share no cell commute; fixed ballots; a finite network &
-Every pass is computed under two legal schedules with equal load records. Two
-implementations write the same files byte for byte. Both receivers hold equal active
-digests on all eight spheres, and eight further spheres of \(320\) homes pass the same
-checks. & Discharged on sixteen spheres\\
-Settlement & Strict repair ends (Section~\ref{sec:loads}) &
-Evening out lowers the sum of squared loads by two at each strict pair &
-All sixteen spheres settle by the law's own repair, and a checker counts the strict
-pairs. & Discharged\\
+One history & Theorems~\ref{thm:confluence}, \ref{thm:settlement} and~\ref{thm:journals} &
+Distinct ready moves commute; a budget of \(F(F+4)\) moves; fixed inputs &
+Three orders of ready work give the same journals and local clocks on both screens and
+every opening. Seals computed from the opening alone agree with every receiver's final
+book. & Discharged on \(20\) and \(80\) homes (OPH-01, partial)\\
 Light cone & Theorems~\ref{thm:journal-ball} and~\ref{thm:support},
 Proposition~\ref{prop:nosignal} &
-Each version references the previous versions of the neighbours &
-Each version hashes its three neighbours' previous roots. Every receiver's last news
-arrives at the active stop plus its eccentricity. Homes \(0\) and \(319\) receive
-each other's last active record \(13\) versions after the stop, at distance
-\(13\). & Discharged as an order of journals. The timing of physical signals is
-open\\
+Each version reads only earlier versions of the home and its neighbours &
+From the seal on, \(B(i,r)\) precedes \(B(j,s)\) exactly when \(r+d(i,j)\le s\). Before
+the seal home \(1\) can write its second reply before home \(0\) writes its first. &
+Discharged from the seal on. Early-version memory open\\
 Shared causal order & Theorem~\ref{thm:least-shared-witnessed-order},
 Corollaries~\ref{cor:patch} and~\ref{cor:shared-order} & No chain of reads returns
 to its start &
-Home \(0\) and the last home agree on the order of the appointments, the matched ends
-of every transfer and the imports of every write, on all eight spheres. &
-Discharged. Order only, no elapsed time\\
+Every dependency raises the version number. On \(80\) homes the order has \(1{,}200\)
+events, \(313{,}620\) ordered and \(405{,}780\) incomparable pairs, and the final
+collections agree at all homes. & Discharged. Order only, no elapsed time (OPH-09,
+open)\\
+Records & Propositions~\ref{prop:records} and~\ref{prop:relative} &
+Exact records; complete families of comparisons &
+Pages are exact. Under the supplied pole draw the two signs have the qubit
+probabilities \(\frac14(1+ab\,p\cdot q)\), checked in Lean on the native chart. &
+Conditional on the supplied draw (OPH-02, partial)\\
 \bottomrule
 \end{tabular}
-\caption{The theorems of this paper and the records of the Unison Spindle
-law~\cite{ophUnisonSpindle,ophSimulationData}.}
+\caption{The theorems of this paper and the records of the repair
+law~\cite{ophRepairLaw}.}
 \label{tab:chain}
 \end{table}
 
 The remaining link leads from this order to a spacetime: observers have to
-calibrate clocks and ranges on the records that the order connects. On the reference
-law these calibrations are open, and the order supplies no elapsed time. The final
-law, the one that unifies the theory and discharges all premises, has not been
-found, and we are searching for it.
+calibrate clocks and ranges on the records that the order connects. On the repair law
+these calibrations are open research steps (scorecard rows OPH-09 and OPH-10), and the
+order supplies no elapsed time. Discharging the remaining premises on the repair law is
+ongoing research.
 
 \section*{Where to check each step}
 
@@ -1735,21 +1769,16 @@ Renaming and loops, Theorem~\ref{thm:gauge}(a) & \tagLean &
 \leanref{Screen/HolonomyInterference}{holonomy\_\allowbreak{}rechart\_\allowbreak{}conjugate}\\
 Renaming and loops, Theorem~\ref{thm:gauge}(b) & \tagProved & this paper\\
 Up to hidden details, Theorem~\ref{thm:hidden} & \tagProved & this paper\\
-Links, loops and the hand in the law, Section~\ref{sec:holonomy} & \tagModel &
-\spindleref{law.py}{the hand}, \loomref{connection.py}{links and loop readings}\\
-The law, Section~\ref{sec:loads} & \tagModel & \spindleref{README.md}{specification and runs of the law},
-\lawref{SPEC.md}{settlement}\\
-One pass, one outcome, Theorem~\ref{thm:pass} & \tagLean &
-\lawref{Consensus.lean}{\texttt{Pass.one\_outcome}}, \lawref{Consensus.lean}{\texttt{Pass.written\_iff}},
-\leanref{Geometry/RepairEventJournal}{MultiRoundDAG.\allowbreak{}one\_\allowbreak{}outcome},
-\leanref{Geometry/RepairEventJournal}{MultiRoundDAG.\allowbreak{}written\_\allowbreak{}iff}\\
-Strict repair ends, Section~\ref{sec:loads} & \tagLean &
-\leanref{Geometry/RepairEventJournal}{strictStep\_\allowbreak{}drops\_\allowbreak{}mu},
-\leanref{Geometry/RepairEventJournal}{strict\_\allowbreak{}settling\_\allowbreak{}normalizes}\\
-Early and late legal schedules on every pass, settlement, Section~\ref{sec:loads} & \tagModel &
-\loomref{law.py}{two schedules per pass}, \lawref{SPEC.md}{settlement}\\
+Records copied across seams; pages independent of the naming of directions, Section~\ref{sec:holonomy} & \tagRecorded &
+\href{\ophrepo/model/candidate_laws/janus/SPEC.md\#installed-response}{installed response}, \href{\ophrepo/model/candidate_laws/janus/check.py}{rotated triples}\\
+The repair law, Section~\ref{sec:repair-law} & \tagModel & \href{\ophrepo/model/candidate_laws/janus/README.md}{overview}, \href{\ophrepo/model/candidate_laws/janus/SPEC.md}{rule and memory}, \href{\ophrepo/model/candidate_laws/janus/law.py}{the law}\\
+One settlement for every order, Theorem~\ref{thm:settlement} & \tagProved &
+\href{\ophrepo/model/candidate_laws/janus/SPEC.md\#settlement}{settlement},
+\leanref{ObserverPatchHolography/AbstractRewriting}{newman\_\allowbreak{}unique\_\allowbreak{}nf}\\
+Three orders of ready work; the direct solution; the fixed local order, Section~\ref{sec:repair-law} & \tagRecorded &
+\href{\ophrepo/model/candidate_laws/janus/FIELDS.md}{settlement and comparison}, \href{\ophrepo/model/candidate_laws/janus/DIRECT.md}{direct solution}, \href{\ophrepo/model/candidate_laws/janus/records/schedule.txt}{schedule record}\\
 A journal is a ball, Theorem~\ref{thm:journal-ball} & \tagLean &
-\lawref{Consensus.lean}{\texttt{Journal.known\_iff}},
+\archiveref{Consensus.lean}{\texttt{Journal.known\_iff}},
 \leanref{Geometry/ObserverReceiptShells}{holds\_\allowbreak{}iff\_\allowbreak{}graph\_\allowbreak{}ball},
 \leanref{Geometry/ObserverReceiptShells}{new\_\allowbreak{}receipt\_\allowbreak{}iff\_\allowbreak{}graph\_\allowbreak{}shell},
 \leanref{Geometry/RepairEventJournal}{eventEntry\_\allowbreak{}round\_\allowbreak{}zero\_\allowbreak{}iff}\\
@@ -1763,13 +1792,13 @@ Nothing beyond the ball, Theorem~\ref{thm:support} & \tagLean &
 \leanref{ObserverPatchHolography/Locality/AdaptiveScheduler}{adaptive\_\allowbreak{}no\_\allowbreak{}influence},
 \leanref{ObserverPatchHolography/Locality/AdaptiveScheduler}{consultation\_\allowbreak{}region\_\allowbreak{}not\_\allowbreak{}droppable}\\
 Certified journals on a cut, Section~\ref{sec:observer-journal} & \tagLean &
-\lawref{proofs/receivers/interface/Interface.lean}{prefix implication}\\
+\archiveref{proofs/receivers/interface/Interface.lean}{prefix implication}\\
 No signal by acting, Proposition~\ref{prop:nosignal} & \tagLean &
 \leanref{ObserverPatchHolography/Locality/NoSignalling}{sndMarginal\_\allowbreak{}pushJoint\_\allowbreak{}liftFst},
 \leanref{ObserverPatchHolography/Locality/NoSignalling}{ptraceFst\_\allowbreak{}local\_\allowbreak{}kraus},
 \leanref{ObserverPatchHolography/Locality/NoSignalling}{remote\_\allowbreak{}mass\_\allowbreak{}changes\_\allowbreak{}without\_\allowbreak{}row\_\allowbreak{}normalization}\\
 One set of settled journals, Theorem~\ref{thm:journals} & \tagLean &
-\lawref{Consensus.lean}{\texttt{Journal.consensus}}, \lawref{Consensus.lean}{\texttt{Journal.sealed\_forever}};
+\archiveref{Consensus.lean}{\texttt{Journal.consensus}}, \archiveref{Consensus.lean}{\texttt{Journal.sealed\_forever}};
 for publishing to a common horizon
 \leanref{Geometry/RepairEventJournal}{AsyncEventJournal.\allowbreak{}async\_\allowbreak{}eventJournal\_\allowbreak{}confluence},
 \leanref{Geometry/RepairEventJournal}{AsyncEventJournal.\allowbreak{}normal\_\allowbreak{}iff\_\allowbreak{}horizon}\\
@@ -1791,19 +1820,19 @@ Records, Proposition~\ref{prop:records}(a), (b) & \tagLean &
 \leanref{EventAlgebra/NativePublicEventGrammar}{disjoint\_\allowbreak{}union},
 \leanref{EventAlgebra/NativePublicEventGrammar}{same\_\allowbreak{}effect\_\allowbreak{}same\_\allowbreak{}probability},
 \leanref{EventAlgebra/Lueders}{bornWeight\_\allowbreak{}luedersUpdate\_\allowbreak{}self}\\
-Records in the law, Section~\ref{sec:records} & \tagModel &
-\spindleref{README.md}{sharp hand read}, \loomref{connection.py}{Gaussian field readings}\\
+Records in the law: exact pages, page probabilities in Lean, Section~\ref{sec:records} & \tagModel &
+\href{\ophrepo/model/candidate_laws/janus/MEASUREMENTS.md\#the-full-page}{the full page}, \href{\ophrepo/model/candidate_laws/janus/Certificate.lean}{page probabilities}\\
 Records under small errors, expectations, Propositions~\ref{prop:records}(c), \ref{prop:relative} & \tagProved & this paper\\
 Distributed runs, Theorem~\ref{thm:distributed} & \tagProved & this paper\\
 Small errors, Theorem~\ref{thm:noisy}(a) for one finite kernel & \tagLean &
 \leanref{ObservableNormalForms/Stochastic}{finite\_\allowbreak{}markov\_\allowbreak{}drift\_\allowbreak{}iteration}\\
 Small errors, Theorem~\ref{thm:noisy}; coarse reading, Theorem~\ref{thm:coarse} & \tagProved & this paper\\
-Two receivers rebuild one active history on eight settled spheres & \tagRecorded &
-\spindleref{manifest.json}{eight settled spheres}, \cite{ophSimulationData}\\
-Last news and seals on one sphere of \(320\) homes; mutual receipt at distance \(13\) & \tagRecorded &
-\spindleref{manifest.json}{receipts}, \spindleref{INBOXES.md}{two inboxes}\\
-The chain on the reference law, Table~\ref{tab:chain} & \tagRecorded, \tagModel &
-\spindleref{README.md}{runs of the law}, \spindleref{CLOCK_TRIAL.md}{eight further spheres}\\
+Journals of the law, the memory test before the seal, Section~\ref{sec:observer-journal} & \tagRecorded &
+\href{\ophrepo/model/candidate_laws/janus/SPEC.md\#observer-versions}{observer versions}, \href{\ophrepo/model/candidate_laws/janus/records/frame_check.txt}{memory test}, \href{\ophrepo/model/candidate_laws/janus/records/books.json}{saved books}\\
+The causal order on the law, Section~\ref{sec:consensus-universe} & \tagRecorded &
+\href{\ophrepo/model/candidate_laws/janus/FIELDS.md\#consensus-order}{consensus order}\\
+The chain on the repair law, Table~\ref{tab:chain} & \tagRecorded, \tagModel &
+\href{\ophrepo/model/candidate_laws/janus/SCORECARD.md}{scorecard}, \cite{ophRepairLaw}\\
 \bottomrule
 \end{longtable}}
 
@@ -1981,7 +2010,7 @@ and Rewrite Systems},
 
 \bibitem{ophExecutable}
 B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, B.~de~La~Fourni\`ere, S.~Norland, and J.~Greavu,
-\emph{An Executable Observer for Observer Patch Holography: The Unison Spindle Law, Agreed Journals and What Observers Measure},
+\emph{An Executable Observer for Observer Patch Holography: The Repair Law and What Observers Record},
 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}
 
@@ -2009,17 +2038,31 @@ Pragma Research,
 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography}
 
-\bibitem{ophUnisonSpindle}
-B.~M\"uller et al.,
-\emph{The Unison Spindle law: specification, runs and observer records},
+\bibitem{ophRepairLaw}
+Observer Patch Holography repository,
+\emph{The repair law: specification, runs and observer records},
 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_spindle}
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/janus}
 
-\bibitem{ophSimulationData}
-Pragma Research,
-\emph{Simulation data of the Unison Spindle law},
-2026.
-\url{https://floatingpragma.ai/experiments/lss202-data.html#data-spindle}
+\bibitem{noyesmcgoveran1989}
+H.~P.~Noyes and D.~McGoveran, ``An essay on discrete foundations for physics,'' \emph{Physics Essays} \textbf{2}
+(1989), 76--100.
+
+\bibitem{mcgoverannoyes1989}
+D.~McGoveran and H.~P.~Noyes, ``Foundations of a discrete physics,'' SLAC-PUB-4526, Stanford Linear Accelerator
+Center (1989). \url{https://www.slac.stanford.edu/pubs/slacpubs/4500/slac-pub-4526.pdf}.
+
+\bibitem{noyes2001}
+H.~P.~Noyes, \emph{Bit-String Physics: A Finite and Discrete Approach to Natural Philosophy}, ed. J.~C.~van~den~Berg,
+K\&E Series on Knots and Everything \textbf{27}, World Scientific, Singapore (2001).
+
+\bibitem{manthey1998bitbang}
+M.~Manthey, ``A combinatorial bit bang leading to quaternions,'' arXiv:quant-ph/9809033 (1998).
+\url{https://arxiv.org/abs/quant-ph/9809033}.
+
+\bibitem{manthey1998hierarchy}
+M.~Manthey, ``Distributed computation as hierarchy,'' arXiv:cs/9809019 (1998).
+\url{https://arxiv.org/abs/cs/9809019}.
 
 \end{thebibliography}
 

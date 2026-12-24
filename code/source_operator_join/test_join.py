@@ -88,13 +88,13 @@ def test_identity_is_not_a_selected_spectator_state(packet):
         consumer.verify(packet)
 
 
-def test_wrong_hinge_axis(packet):
+def test_wrong_shared_axis(packet):
     packet["embeddings"]["common_axes"] = [1]
     with pytest.raises(consumer.Rejected, match="common_axes"):
         consumer.verify(packet)
 
 
-def test_record_diagonal_cannot_replace_full_hinge(packet):
+def test_record_diagonal_cannot_replace_full_shared_factor(packet):
     packet["carrier"]["common_complex_vector_dimension"] = 13
     with pytest.raises(consumer.Rejected, match="common_complex_vector_dimension"):
         consumer.verify(packet)

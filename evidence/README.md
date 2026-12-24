@@ -5,6 +5,5 @@ timestamps that prove the date on the Bitcoin blockchain. `python tools/check_cu
 them all. The predictions in plain words are on the
 [prediction page](../docs/FROZEN_PREDICTION_LADDER.md).
 
-The readings of the model lie with its reference law, the
-[Unison Spindle law](../model/archived_laws/unison_spindle/README.md), and its control, the
-[Unison Loom law](../model/archived_laws/unison_loom/README.md).
+The readings of the model lie with the [repair law](../model/candidate_laws/janus/README.md) and its
+[stored records](../model/candidate_laws/janus/records/results.json).

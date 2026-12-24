@@ -147,10 +147,11 @@ and Lean checks the drop. That the repairs never change the number of states is 
 
 A screen of finitely many cells with finitely many labels each has a finite number of states. Let \(M_0\) be the number that
 counts for the horizon. The observer holds \(c\) of them, \(0\le c<M_0\), which means that they are excluded for the rest of
-the screen. The fraction held is \(f=c/M_0\), and \(M=M_0-c\) states are left to the horizon. For example, if all label
-patterns count, seven per cell, an observer whose records fix the labels of \(n\) cells holds the fraction \(1-7^{-n}\).
+the screen. The fraction held is \(f=c/M_0\), and \(M=M_0-c\) states are left to the horizon. For example, if the current
+directions count, twelve per cell, an observer whose records fix the directions of \(n\) cells holds the fraction
+\(1-12^{-n}\).
 
-The repairs of the law never change this number: a repair moves loads between two neighbouring cells and writes records,
+The repairs of the law never change this number: a repair sets one cell's current direction and writes records,
 adds no cell, removes none and changes no cell's set of labels. This is the fixed capacity of the title. A transfer
 between an observer and its horizon says which states the observer's records exclude; it is no repair, and the law
 supplies no process that changes the size of the groups below.
@@ -267,18 +268,16 @@ uses it.
 
 \paragraph{What the records show.} The steps behind this reading are proved in the spacetime paper \cite{ophSpacetime}.
 Each observer's journal holds exactly the cells within a given number of contacts, so it grows as a ball around the observer.
-\tagLean\ The executable model runs the Unison Spindle law, the reference law of the Unison family of repair laws, with the
-Unison Loom law as its control; the two differ only in the free turn of each cell's five-level hand
-\cite{ophExecutable,ophUnisonSpindle,ophUnisonLoom}. On its settled spheres each version references its neighbours'
-previous versions, a cell receives its last packet as many versions after the stop of the repair as the largest contact
-distance from it, and two cells \(13\) contacts apart receive each other's last active packet \(13\) versions after the
-stop~\cite{ophUnisonSpindle}. \tagRecorded\ This is journal order, and it supplies no elapsed time. A ruler built from the
+\tagLean\ The executable model runs the repair law \cite{ophExecutable,ophRepairLaw}. Its collection at version \(4+r\) holds
+every seal within \(r\) contacts, and on the screens of \(20\) and \(80\) cells the recorded dependencies follow this rule at
+every delivery, with the same journals for every order of work~\cite{ophRepairLaw}. \tagRecorded\ This is journal order, and
+it supplies no elapsed time. A ruler built from the
 Fisher information of yes-or-no questions and a clock built from pairs of answers make an empty ball the static patch of de
 Sitter space, once they are read as proper length and proper time. \tagProved\ \tagSupplied\ On the law the records select
-neither a static patch nor expansion. A direct conversion of the hand's modular turn into a de Sitter clock gives \(2.995\)
-per write, while for free comoving cells on a proposed round scale two deliveries bound the expansion per write below
-\(0.000116\), and charts that expand, hold steady or
-contract fit the recorded appointments alike~\cite{ophUnisonSpindle}. \tagRecorded\ \tagSupplied\ Clock rates together with
+neither a static patch nor expansion: on \(80\) cells the recorded order admits a curved \(3+1\)-dimensional realization
+constructed to fit it, other geometries fit as well, and the supplied modular phases of each cell's clock hand change no
+reply~\cite{ophRepairLaw}. \tagRecorded\ \tagSupplied\ Calibrated clocks and ranges on its records (OPH-09 and OPH-10 of its
+scorecard) are open research. Clock rates together with
 light echoes leave only de Sitter space among empty static round regions. \tagProved\ A three-dimensional reconstruction
 with gravity is shown only conditionally, and holographic decoding into three dimensions has not been achieved. The final
 law, the one that unifies the theory and discharges all premises, has not been found, and we are searching for it.
@@ -287,7 +286,7 @@ The spacetime paper counts what the boundary of a ball leaves open by its area, 
 observers agree on as their unit, and Einstein's equation then has \(G=1/(4\eta)\) \cite{ophSpacetime}. We read the
 horizon in the same way, \(\log M=A/4G\) with \(\hbar=c=k_B=1\) \cite{gibbonsHawking1977}. \tagSupplied\ The signs below use
 only \(\eta>0\), their sizes its value. With the cell area of Section~\ref{sec:counts} a cell carries \(0.41\) units of
-horizon entropy, less than \(\log7\simeq1.95\), so the horizon counts a part of the label patterns.
+horizon entropy, less than \(\log12\simeq2.48\), so the horizon counts a part of the label patterns.
 
 Take the vacuum case: around the observer there is nothing but a cosmological constant, with the radius \(L\), and the
 observer holds the energy \(E\) at the centre. Outside the observer the static metric has the function
@@ -922,17 +921,13 @@ B.~M\"uller, K.~Xue, J.~Kim, K.~A.~Anirudha, D.~Matscheko, and J.~Hill,
 
 \bibitem{ophExecutable}
 B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, B.~de La Fourni\`ere, S.~Norland, and J.~Greavu,
-\emph{An Executable Observer for Observer Patch Holography: The Unison Spindle Law,
-Agreed Journals and What Observers Measure}, 2026.
+\emph{An Executable Observer for Observer Patch Holography: The Repair Law and What
+Observers Record}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}
 
-\bibitem{ophUnisonSpindle}
-\emph{The Unison Spindle law: specification, runs and observer records}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_spindle}
-
-\bibitem{ophUnisonLoom}
-\emph{The Unison Loom law: control law, runs and observer records}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_loom}
+\bibitem{ophRepairLaw}
+Observer Patch Holography repository, \emph{The repair law: specification, runs and observer records}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/janus}.
 
 \bibitem{ophAlpha}
 B.~M\"uller, A.~Osika, and D.~A.~Friedman,

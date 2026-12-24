@@ -2,7 +2,7 @@
 
 **Can one home change another home's next answer after release?** Yes, on a common axis. In one run the only negative answer moves from 0 to 5 to 9 to 15. Each new author makes a fresh comparison. Change the question repeatedly and even a reader with all the first signs can lose almost all ability to identify the preparation.
 
-This is an experimental variant of the reference repair law, [Janus](../janus/README.md). The final law has yet to be found.
+This is an experimental variant of [Janus](../janus/README.md), the reference candidate for the repair law. The final law has yet to be found.
 
 [Plan](PLAN.md) · [Rule](law.py) · [Independent replay](audit.py) · [Who can see the signal?](READERS.md) · [Scorecard](SCORECARD.md)
 

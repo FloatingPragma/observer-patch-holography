@@ -95,12 +95,12 @@ def multiply(left: dict, right: dict) -> dict:
 def sparse_controls() -> int:
     x = sparse_unit((0,), (0,), (1,))
     y = sparse_unit((0,), (1,), (0,))
-    require(multiply(x, y) != multiply(y, x), "full hinge must be noncommutative")
+    require(multiply(x, y) != multiply(y, x), "full shared factor must be noncommutative")
     b = sparse_unit((1,), (0,), (1,))
     c = sparse_unit((2,), (0,), (1,))
     require(multiply(b, c) == multiply(c, b), "exclusive spectators must commute")
     # A complete triple matrix unit is a product of pair units sharing a
-    # chosen intermediate hinge value. Lean proves this for every index.
+    # chosen intermediate value of the shared factor. Lean proves this for every index.
     witnesses = [(POINTS[0], POINTS[-1]), (POINTS[-1], POINTS[0])]
     witnesses += [(POINTS[i], POINTS[(i * 317 + 61) % len(POINTS)])
                   for i in range(0, len(POINTS), 149)]

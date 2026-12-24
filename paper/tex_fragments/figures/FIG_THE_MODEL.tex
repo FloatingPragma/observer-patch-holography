@@ -1,5 +1,5 @@
 % Figure: the model at a glance. Shared by every paper that inputs tex_fragments/THE_MODEL.tex.
-% (a) one cell with twelve ports and three gateways; (b) the repair of one contact in its three cases;
+% (a) one cell with twelve ports and three gateways; (b) one exchange of the repair law: request, two signs, decision;
 % (c) contact balls: what an observer has heard after one, two and three rounds.
 \begin{tikzpicture}[x=1cm,y=1cm,
   mo home/.style={circle, draw=black!65, fill=white, line width=0.55pt, inner sep=0pt,
@@ -27,20 +27,20 @@
 \end{scope}
 % (b)
 \begin{scope}[shift={(2.75,0)}]
-  \foreach \y/\a/\b in {1.05/1/1,0.1/1/0,-0.95/2/0}
-    {\node[mo home] (L) at (0,\y) {\a}; \node[mo home] (R) at (0.85,\y) {\b};
-     \draw[black!60, line width=0.7pt] (L)--(R);
-     \draw[oph arrow] (1.25,\y)--(1.8,\y);}
-  \node[mo home] (a) at (2.2,1.05) {1}; \node[mo home] (b) at (3.05,1.05) {1};
-  \draw[black!60, line width=0.7pt] (a)--(b);
-  \node[oph label, anchor=west, align=left] at (3.4,1.05) {equal: stay};
-  \node[mo home] (a) at (2.2,0.1) {1}; \node[mo home] (b) at (3.05,0.1) {0};
-  \draw[black!60, line width=0.7pt] (a)--(b);
-  \node[oph label, anchor=west, align=left] at (3.4,0.1) {one apart: a fair\\coin picks the side};
-  \node[mo single] (a) at (2.2,-0.95) {1}; \node[mo single] (b) at (3.05,-0.95) {1};
-  \draw[ophdeclared, line width=1pt] (a)--(b);
-  \node[oph label, anchor=west, align=left] at (3.4,-0.95) {two apart: one\\unit moves over};
-  \node[mo cap] at (2.35,-1.95) {(b) one contact:\\compare, then even out};
+  \node[mo home, minimum size=6mm] (Q) at (0,1.45) {};
+  \node[mo single, minimum size=6mm] (H) at (4.3,1.45) {};
+  \node[oph label, anchor=south] at (0,1.78) {neighbour};
+  \node[oph label, anchor=south] at (4.3,1.78) {home: \(p\), pole \(u\)};
+  \draw[black!35, line width=0.5pt] (Q.south)--(0,-1.25);
+  \draw[black!35, line width=0.5pt] (H.south)--(4.3,-1.25);
+  \draw[oph arrow=ophnative] (0,0.75)--(4.3,0.75);
+  \node[oph label, anchor=south] at (2.15,0.77) {asks for \(q\)};
+  \draw[oph arrow=ophnative] (4.3,0.0)--(0,0.0);
+  \node[oph label, anchor=south] at (2.15,0.02) {\(x=\operatorname{sign}(p\cdot u)\),\ \(y=\operatorname{sign}(q\cdot u)\)};
+  \draw[oph arrow=ophdeclared] (0,-0.75)--(4.3,-0.75);
+  \node[oph label, anchor=south] at (2.15,-0.73) {\(w=xy\): \(+\) confirms, \(-\) reverses};
+  \node[oph label, anchor=north, text=ophdeclared!80!black] at (4.3,-1.28) {\(p\leftarrow wq\)};
+  \node[mo cap] at (2.15,-1.95) {(b) one contact:\\two signs, one decision};
 \end{scope}
 % (c)
 \begin{scope}[shift={(10.75,0)}]

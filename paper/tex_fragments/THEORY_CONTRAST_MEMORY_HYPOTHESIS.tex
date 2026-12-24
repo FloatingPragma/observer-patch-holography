@@ -1,38 +1,36 @@
 % Shared statement of the executable-model hypothesis for the cosmology papers.
 % Including papers define the bibliography keys ophmodel (the executable-model
-% paper), ophobservers (Observers Are All You Need), ophatlas (the specification,
-% runs and observer records of the Unison Spindle law) and ophcollider
-% (the Large Defect Collider).
+% paper), ophobservers (Observers Are All You Need) and ophatlas (the specification,
+% runs and observer records of the repair law).
 \paragraph{Executable-model hypothesis.}
-The executable model of the programme~\cite{ophmodel} runs the Unison Spindle
-law on a fixed sphere of level \(L\), tiled by \(20\cdot4^L\) triangular cells,
-the homes. Each home carries one observer, a cell with twelve ports, three of
-which meet its neighbours across the seams of its triangle. Each observer
-starts with a load of \(0\), \(1\) or \(2\) units (a vacancy, a single or a
-double) with probabilities \(1/7\), \(5/7\) and \(1/7\), with a random priority
-and with a five-level hand on one fixed ray. Each seam carries a link in
-\(S(U(3)\times U(2))\) and an electric field, and the corners hold no memory. In
-every pass both ends of every seam read the central component of the same
-electric field, each with noise of its own, and the two homes even out their
-loads; when the sum is odd, the home with the higher reading receives the spare
-unit. The contrast of the two readings is pure noise, so every placement is a
-fair coin that the field cannot bias, and their mean measures the field. The
-moving unit writes the same declared charge on its seam, the field and the
-links move by one step, and the field never acts back on the loads. A double
-meeting a vacancy becomes two singles, which lowers the sum of squared loads
-by two, and the repair stops by itself at the first load minimum that all homes
-agree on. The Unison Spindle law is the reference law of the Unison family of
-repair laws, our leading candidate family, and the Unison Loom law is its
-control. In these laws observers reconstruct effective field descriptions in
-two space dimensions and one time from their own records. A three-dimensional
-reconstruction with gravity is shown only conditionally, and holographic
-decoding into three dimensions has not been achieved. The final law, the one
+The executable model of the programme~\cite{ophmodel} runs the repair law, the
+reference candidate in the search for the unifying repair law, on a fixed
+sphere of level \(L\), tiled by \(20\cdot4^L\) triangular cells, the homes. Each
+home carries one observer, a cell with twelve ports at the corners of an
+oriented icosahedron, three of which meet its neighbours across the seams of
+its triangle. Each observer keeps a current direction, one of the twelve ports.
+When a neighbour asks it for a direction \(q\), it draws a private pole \(u\)
+among the twelve with weight proportional to \(|q\cdot u|\) and sends the signs
+\(x=\operatorname{sign}(p\cdot u)\) and \(y=\operatorname{sign}(q\cdot u)\) of
+its current direction \(p\) and of the request. The neighbour returns
+\(w=xy\), which confirms the request or reverses it, and the home takes
+\(p\leftarrow wq\). Both keep the page \((x,q,y,w)\), and the home sends all
+its earlier pages with it. Each home answers its three neighbours once, in a
+fixed order, seals its three replies and three receipts, and the repair stops
+by itself. The law is specified and tested on spheres of \(20\) and \(80\)
+homes. There every order of work gives one shared history, and the pages of
+the tested questions have the probabilities of a qubit measurement under the
+supplied pole draw. Observers reconstruct effective field descriptions from
+their own records: a classical field of arriving records in two space
+dimensions and one time, and a causal order that a curved spacetime with three
+space dimensions fits among other geometries. Gravity on the law and
+holographic decoding into three dimensions are open. The final law, the one
 that unifies the theory and discharges all premises, has not been found, and
 we are searching for it.
 
-Each observer also keeps a journal of hash-chained versions, one per pass. At
-its own version \(k\) it holds exactly the openings of the homes within \(k\)
-seams, so the version at which a reading first arrives is its contact distance;
+Each observer also keeps a journal. Its first three versions are its replies
+and the fourth its seal, and at version \(4+r\) it holds every seal within \(r\)
+seams, so the version at which a seal first arrives counts contact distance;
 every legal order of work gives the same completed journal. Versions order
 arrivals and count contact distance; they are no elapsed time. An observer's
 clock is its own count of records, and a home's first record is time zero for
@@ -41,10 +39,10 @@ reconstructed from compared records. Assigning one Planck time to an active
 record is a declared convention.
 
 Three kinds of evidence enter. Finite theorems, many checked in Lean, state what
-agreed records must satisfy under stated premises. Complete simulations of eight
-spheres of levels 1 and 2, each settled by the law's own repair, keep every
-observer's loads and readings, and receivers of each sphere rebuild one shared
-history from the packets they received~\cite{ophatlas,ophcollider}. Properties
+agreed records must satisfy under stated premises. Stored runs on spheres of
+\(20\) and \(80\) homes, each settled by the law's own repair, keep every
+observer's pages, and every order of ready work gives the same books, clocks
+and seals~\cite{ophatlas}. Properties
 computed from the definition of the law, such as the exact probabilities of its
 readings, are calculations and are called so. The hypothesis is that our
 Universe is the level-202 sphere, \(20\cdot4^{202}\) cells with one observer per
