@@ -62,6 +62,10 @@ Home 1 can write its second reply before home 0 writes its first.
 
 ## Curved spacetime
 
+[Reconstruct and export the causal set](CAUSAL.md) from one final book.
+The example checks every pair, distinguishes the receiver’s causal past
+from the common history and fits the modular intervals on supplied paths.
+
 **2b · Can a curved 3+1D spacetime preserve even the absences of causal
 links?** Give each event a coordinate $t$ equal to its version in this
 construction. Let $T$ be the last version and $\lambda=(T+1)/(T+2)$.
@@ -90,6 +94,11 @@ The construction allows moving observers. It supplies a metric from the
 order and assigns no duration in seconds to a tick.
 
 ## Arrival field
+
+The [two-sign detector](PAIR.md) keeps each sign in its requested port
+and tests the winding of the projected commands. The scalar below counts
+their products. A change of probe can alter the former while preserving
+every reading of the latter.
 
 **2a · Can observers predict replies and totals?** Each home reports two
 signs to a neighbour. Their product is the decision. The home retains

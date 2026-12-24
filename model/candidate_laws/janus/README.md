@@ -10,7 +10,7 @@ Janus is a research candidate. The final OPH law has not been found.
 The name refers to the two faces of the comparison, one looking back
 at a previous answer and one looking forward to the next request.
 
-[Rule and memory](SPEC.md) · [Direct solution](DIRECT.md) · [Measurement proof](MEASUREMENTS.md) · [Fields and causal order](FIELDS.md) · [Scorecard](SCORECARD.md)
+[Rule and memory](SPEC.md) · [Direct solution](DIRECT.md) · [Measurement proof](MEASUREMENTS.md) · [Fields and causal order](FIELDS.md) · [Research journal](JOURNAL.md) · [Scorecard](SCORECARD.md)
 
 ## What the observers can check
 
@@ -20,14 +20,49 @@ at a previous answer and one looking forward to the next request.
   mean direction by fresh questions on this menu. The [qubit calculation](MEASUREMENTS.md#the-full-page)
   predicts the entire new page. Earlier records live in a separate journal.
   A larger set of measurements [fails a common experiment test](MEASUREMENTS.md#two-events-without-a-common-refinement).
+* **An angle from one bit per triple.** Ask along $a$ twice and then
+  along $b$. Mark whether all three pairs of reports differ. If the
+  probability of a mark is $f$, the cosine between the questions is
+  $1-4f$. [Home 19's test](hierarchy/ANGLES.md) recovers a rank-three
+  table for six question axes using the Janus probe weights. This is
+  the geometry of the instrument. Spatial distances remain open.
+* **Comparisons of comparisons.** On 80 homes at seed 321, home 79
+  can distinguish [127 parity questions](hierarchy/README.md) across
+  its 15 versions after reading its final book. Home 8 sees all 127
+  nonzero seven-bit patterns in its causal past. Home 79 sees 124.
+  The observer supplies this comparison rule. The next repair
+  uses the verdict.
+* **Entropy of a shared observation.** Across [8,640 complete trials](ENTROPY.md),
+  two sign pairs can give seven parity summaries with exactly 2.75 bits of
+  entropy and 1.25 bits left unresolved at the uniform reference. At a
+  correlated reference [home 4 at v5 and home 12 at v6](GRAVITY.md)
+  detect the same change in their full records even though each author's
+  own replies have unchanged probabilities. A physical area response,
+  measured stress and gravitational strength remain open.
+* **Two returns predict a third record.** Repeat the first question
+  after an intervening request. Count how often the final verdict
+  reverses. Two such [return measurements](MODULAR.md) predict the
+  entropy derivative when the first and last questions differ.
+  The full word also gives a counted edge term for a specified
+  grouping by angle. Conserved energy remains open.
+* **Can the later replies measure an area?** In [9,216 further
+  trials](SURVEY.md) homes 4 and 12 can use the later replies to
+  distinguish mixtures of earlier agreements. Their statistical
+  geometry admits a strict local entropy ceiling at very high
+  agreement. The full books give constant curvature. A physical
+  reason to restrict the reading and a regional entropy measurement
+  are still needed.
 * **A check without replay.** From three comparisons calculated at the
   opening, a simulator can [predict every decision](DIRECT.md) by
   multiplying signs. The signed pages let a receiver reconstruct these
   comparisons. At version 9 on 20 homes with seed 321 observer 0 counts
   27 disagreements in 60 exchanges. Final directions alone lose facts.
+* **Two adjacent field cores.** On 20 homes at seed 1044 eight homes
+  hold 59 of the 60 pages by version 6. They [predict both windings](PAIR.md)
+  at version 7. One change of probe removes both in the control.
 * **A common history.** On 80 homes the final books share all 320
   replies and seals. Including local deliveries gives a 1,200-event
-  [order compatible with curved 3+1D spacetime](FIELDS.md#curved-spacetime).
+  [order compatible with curved 3+1D spacetime](CAUSAL.md).
   A [classical field on a surface](FIELDS.md#arrival-field) describes
   arriving records and has a conditional 2+1D continuum limit. The metric
   is constructed for compatibility. Physical ranging, propagating
@@ -62,8 +97,10 @@ cell 6 at level 0 is screen home 2.
 python -m model run janus --level 0 --seed 321 --observer 6
 ```
 
-The following commands reproduce the checks. The first and the five
-field modules rewrite the corresponding JSON files in [records](records/).
+The [causal set export](CAUSAL.md) checks one receiver's reconstruction
+against every local collection. The [pair test](PAIR.md) gives the
+preparation and control. The following checks regenerate the corresponding
+JSON files in [records](records/) where applicable.
 The standalone Lean file checks the finite probability identities and the direct sign update.
 
 ```sh
@@ -72,6 +109,8 @@ python -m model.candidate_laws.janus.independent
 python -m model.candidate_laws.janus.schedule
 python -m model.candidate_laws.janus.frame_check
 python -m model.candidate_laws.janus.fields.collect
+python -m model.candidate_laws.janus.fields.pair
+python -m model.candidate_laws.janus.fields.causal --homes 20 --seed 1044
 python -m model.candidate_laws.janus.fields.readings
 python -m model.candidate_laws.janus.fields.geometry
 python -m model.candidate_laws.janus.fields.control

@@ -1,0 +1,52 @@
+{
+  "external": {
+    "CODATA_2022_inverse_coupling": 1.693150523690183e+38,
+    "G_corrected_SI": 6.673671911562635e-11,
+    "G_raw_SI": 6.641892521507574e-11,
+    "absolute_difference_over_linear_uncertainty": 4.187140417598276,
+    "area_per_bit_over_reduced_compton_squared": 1.6373782292601768e-38,
+    "historical_inverse_coupling": 1.6933098734875271e+38,
+    "observed_log2": 126.9929778424667,
+    "ratio_if_local_rank_sets_G79_over_G8": 8.0,
+    "relative_difference_ppm": -94.10551479027696,
+    "shared_transfer_area_slope_over_reduced_compton_squared": -1.2975915464372943e-38
+  },
+  "janus": {
+    "-": {
+      "completions_per_word": 64,
+      "entropy_change_to_zero_correlation": 0.0,
+      "entropy_slope": 0.0,
+      "words": 1
+    },
+    "A": {
+      "completions_per_word": 16,
+      "entropy_change_to_zero_correlation": 0.0,
+      "entropy_slope": 0.0,
+      "words": 4
+    },
+    "AB": {
+      "completions_per_word": 4,
+      "entropy_change_to_zero_correlation": 0.130812035941,
+      "entropy_slope": 0.549306144334,
+      "words": 16
+    },
+    "ABC": {
+      "completions_per_word": 1,
+      "entropy_change_to_zero_correlation": 0.130812035941,
+      "entropy_slope": 0.549306144334,
+      "words": 64
+    },
+    "B": {
+      "completions_per_word": 16,
+      "entropy_change_to_zero_correlation": 0.0,
+      "entropy_slope": 0.0,
+      "words": 4
+    },
+    "BC": {
+      "completions_per_word": 4,
+      "entropy_change_to_zero_correlation": 0.0,
+      "entropy_slope": 0.0,
+      "words": 16
+    }
+  }
+}
