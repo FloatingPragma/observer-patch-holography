@@ -2,7 +2,7 @@
 
 [Hinge Votes](README.md) · [Plan](INTERFACE_PLAN.md) · [Journal](journal.py) · [Hand](native_hand.py) · [Reader](anticipate.py) · [Runs](interface.json) · [Checks](test_interface.py)
 
-**On Levels 0 through 2 all 420 homes predicted their last hand reading and all nine last wave words before the last first reports arrived.** A version earlier, home zero can face identical pages and opposite next signs. The free pulse advances a supplied cell hand. The same records still admit a [flat table on a patch](PATCH_CLOCK.md). Proper time, a gravitational source and the final law remain open.
+**On Levels 0 through 2 all 420 homes predicted their last hand reading and all nine last wave words before the last first reports arrived.** A version earlier, home zero can face identical pages and opposite next signs. The free pulse advances a supplied cell hand. [Two gateways](GATEWAYS.md) generate the installed port response. The same records still admit a [flat table on a patch](PATCH_CLOCK.md). Proper time, a gravitational source and the final law remain open.
 
 ## 1 · What is supplied and what runs
 
