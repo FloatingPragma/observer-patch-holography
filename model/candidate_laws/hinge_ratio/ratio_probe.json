@@ -1,0 +1,149 @@
+[
+  {
+    "level": 0,
+    "seed": 14130312,
+    "root": 7,
+    "reverse": false,
+    "control": false,
+    "pilot": "47a4dec06c1afd2de7168e58666414792e528ee2df0ae7ea0c9cea6c14ec7c2f",
+    "placements": [
+      {
+        "centre": 0,
+        "order": [0,1,2],
+        "arms": [1,5,2],
+        "source": 3,
+        "mark": [7,14],
+        "readings": [
+          {"switch_source":false,"switch_probe":false,"sha256":"ba063189f2148574ca7e8307ed65b185f8e15d26b1fdb83e6d6ff535a11f9734","power":"19968348/265225","probe":["36/103","-36/103","0"],"source":"14/5","reply":["1229317875000/10813807572557","-1229317875000/10813807572557","0"],"factor":"3517215031250/10813807572557","ratio":true,"fixed":false,"bits":[2,17,124]},
+          {"switch_source":true,"switch_probe":false,"sha256":"91813e79400eba435d3f44e2ff0a3fdcaa3feab83012013937c138d19821849e","power":"14876028/265225","probe":["36/103","-36/103","0"],"source":"6/5","reply":["409772625000/2783127001999","-409772625000/2783127001999","0"],"factor":"3517215031250/8349381005997","ratio":true,"fixed":false,"bits":[2,17,124]},
+          {"switch_source":false,"switch_probe":true,"sha256":"ebba077a7d33570f7689a8ddd141e0c491f690a9364e9aa499b4ee478c0dc568","power":"21753948/265225","probe":["-36/103","36/103","0"],"source":"14/5","reply":["-1229317875000/11848520513357","1229317875000/11848520513357","0"],"factor":"3517215031250/11848520513357","ratio":true,"fixed":false,"bits":[2,17,124]},
+          {"switch_source":true,"switch_probe":true,"sha256":"770b7a7d3adf6352cc10300fed842e8b69462b744c6602920c1a12f51c2a5246","power":"16661628/265225","probe":["-36/103","36/103","0"],"source":"6/5","reply":["-409772625000/3043838291599","409772625000/3043838291599","0"],"factor":"3517215031250/9131514874797","ratio":true,"fixed":false,"bits":[2,17,124]}
+        ]
+      },
+      {
+        "centre": 1,
+        "order": [0,1,2],
+        "arms": [3,6,0],
+        "source": 4,
+        "mark": [11,17],
+        "readings": [
+          {"switch_source":false,"switch_probe":false,"sha256":"a3e79d868345ebb106c4ef39f5fcdd615ef90492912a82ef859734bc92dbc0b9","power":"8765244/265225","probe":["36/103","-36/103","0"],"source":"-2/5","reply":["409772625000/2114299656271","-409772625000/2114299656271","0"],"factor":"3517215031250/6342898968813","ratio":true,"fixed":false,"bits":[2,17,123]},
+          {"switch_source":true,"switch_probe":false,"sha256":"bc6fd77ba42fe012607c21653f1add1a76b643fa485b8c8e2fbaeeef3e46c823","power":"9783708/265225","probe":["36/103","-36/103","0"],"source":"6/5","reply":["1229317875000/6605280077837","-1229317875000/6605280077837","0"],"factor":"3517215031250/6605280077837","ratio":true,"fixed":false,"bits":[2,17,124]},
+          {"switch_source":false,"switch_probe":true,"sha256":"f731007816229f66f71e82c6381aa0092d8a568b7f9d8fc487bdd3838e943ae9","power":"10550844/265225","probe":["-36/103","36/103","0"],"source":"-2/5","reply":["-409772625000/2273979317071","409772625000/2273979317071","0"],"factor":"3517215031250/6821937951213","ratio":true,"fixed":false,"bits":[2,17,122]},
+          {"switch_source":true,"switch_probe":true,"sha256":"a84d1ec9c9a81e2a17c89d1526837d3d09822a2e9c250b0eb59d692d89b837b1","power":"11569308/265225","probe":["-36/103","36/103","0"],"source":"6/5","reply":["-1229317875000/7134834874637","1229317875000/7134834874637","0"],"factor":"3517215031250/7134834874637","ratio":true,"fixed":false,"bits":[2,17,124]}
+        ]
+      },
+      {
+        "centre": 2,
+        "order": [0,1,2],
+        "arms": [0,8,4],
+        "source": 1,
+        "mark": [9,15],
+        "readings": [
+          {"switch_source":false,"switch_probe":false,"sha256":"9d543fc880dce7d5ed550ae32c7a8bb01474de3606ed5e1f16a641a2cbaa771c","power":"14876028/265225","probe":["36/103","-36/103","0"],"source":"14/5","reply":["409772625000/2783127001999","-409772625000/2783127001999","0"],"factor":"3517215031250/8349381005997","ratio":true,"fixed":false,"bits":[2,17,124]},
+          {"switch_source":true,"switch_probe":false,"sha256":"54b5fa805565f10ed5f005c952d05054eb99db565cdd693eefebbd9666b86d3b","power":"9783708/265225","probe":["36/103","-36/103","0"],"source":"6/5","reply":["1229317875000/6605280077837","-1229317875000/6605280077837","0"],"factor":"3517215031250/6605280077837","ratio":true,"fixed":false,"bits":[2,17,124]},
+          {"switch_source":false,"switch_probe":true,"sha256":"fd2581f22889d1cba99a8073ea512d58d4217b69c8dbc70e7ea09cf2ab8e0b99","power":"16661628/265225","probe":["-36/103","36/103","0"],"source":"14/5","reply":["-409772625000/3043838291599","409772625000/3043838291599","0"],"factor":"3517215031250/9131514874797","ratio":true,"fixed":false,"bits":[2,17,123]},
+          {"switch_source":true,"switch_probe":true,"sha256":"7ed019f5069a3401bb9c2744cc2b158d51bc82be9dcf056ceec7595ec71f0853","power":"11569308/265225","probe":["-36/103","36/103","0"],"source":"6/5","reply":["-1229317875000/7134834874637","1229317875000/7134834874637","0"],"factor":"3517215031250/7134834874637","ratio":true,"fixed":false,"bits":[2,17,123]}
+        ]
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "seed": 14130313,
+    "root": 0,
+    "reverse": true,
+    "control": false,
+    "pilot": "765895f27e4d556e96334f0a69e02eab2e207eaf132b8eac26eb589706183660",
+    "placements": [
+      {
+        "centre": 0,
+        "order": [0,1,2],
+        "arms": [4,3,8],
+        "source": 12,
+        "mark": [1,6],
+        "readings": [
+          {"switch_source":false,"switch_probe":false,"sha256":"84bfb06f53811938ba0c22472481ef155a5f22508045cd426f75258cbfea65d6","power":"9783708/265225","probe":["-36/103","0","36/103"],"source":"6/5","reply":["-1229317875000/6605280077837","0","1229317875000/6605280077837"],"factor":"3517215031250/6605280077837","ratio":true,"fixed":false,"bits":[2,17,124]},
+          {"switch_source":true,"switch_probe":false,"sha256":"dca7943c26ebed1901c486d4e06c8e1b5c4a76b8e28d44d18920614061ff74c4","power":"8765244/265225","probe":["-36/103","0","36/103"],"source":"-2/5","reply":["-409772625000/2114299656271","0","409772625000/2114299656271"],"factor":"3517215031250/6342898968813","ratio":true,"fixed":false,"bits":[2,17,124]},
+          {"switch_source":false,"switch_probe":true,"sha256":"2db9373c5a5fc1bd8e848f7aff11961b3bfd178368789787b3480aa093b9d0c7","power":"11569308/265225","probe":["36/103","0","-36/103"],"source":"6/5","reply":["1229317875000/7134834874637","0","-1229317875000/7134834874637"],"factor":"3517215031250/7134834874637","ratio":true,"fixed":false,"bits":[2,17,124]},
+          {"switch_source":true,"switch_probe":true,"sha256":"6f3f66dba4de00d53f5a3cf5359396179041fbe15f262678e5766eddc51540fa","power":"10550844/265225","probe":["36/103","0","-36/103"],"source":"-2/5","reply":["409772625000/2273979317071","0","-409772625000/2273979317071"],"factor":"3517215031250/6821937951213","ratio":true,"fixed":false,"bits":[2,17,124]}
+        ]
+      },
+      {
+        "centre": 1,
+        "order": [0,1,2],
+        "arms": [20,3,6],
+        "source": 28,
+        "mark": [2,9],
+        "readings": [
+          {"switch_source":false,"switch_probe":false,"sha256":"f7f5ca89dda290240e5c273324f905fc217efbc286db871bb8369a311653286c","power":"19968348/265225","probe":["36/103","-36/103","0"],"source":"14/5","reply":["1229317875000/10813807572557","-1229317875000/10813807572557","0"],"factor":"3517215031250/10813807572557","ratio":true,"fixed":false,"bits":[2,17,121]},
+          {"switch_source":true,"switch_probe":false,"sha256":"01553269fa0c97fcd5255942dbf4bdd55e7fb9581b4697aa039425d46e701bf6","power":"14876028/265225","probe":["36/103","-36/103","0"],"source":"6/5","reply":["409772625000/2783127001999","-409772625000/2783127001999","0"],"factor":"3517215031250/8349381005997","ratio":true,"fixed":false,"bits":[2,17,121]},
+          {"switch_source":false,"switch_probe":true,"sha256":"8da279f9fd021213d4d787a5a5c86efb6c8ea543d503e0644f80982534f85552","power":"21753948/265225","probe":["-36/103","36/103","0"],"source":"14/5","reply":["-1229317875000/11848520513357","1229317875000/11848520513357","0"],"factor":"3517215031250/11848520513357","ratio":true,"fixed":false,"bits":[2,17,121]},
+          {"switch_source":true,"switch_probe":true,"sha256":"d9e8b54aab77cb6aa0712e0a446157d24fcd2266097623056a8cb81e325763db","power":"16661628/265225","probe":["-36/103","36/103","0"],"source":"6/5","reply":["-409772625000/3043838291599","409772625000/3043838291599","0"],"factor":"3517215031250/9131514874797","ratio":true,"fixed":false,"bits":[2,17,121]}
+        ]
+      },
+      {
+        "centre": 2,
+        "order": [0,1,2],
+        "arms": [9,3,22],
+        "source": 32,
+        "mark": [1,6],
+        "readings": [
+          {"switch_source":false,"switch_probe":false,"sha256":"84bfb06f53811938ba0c22472481ef155a5f22508045cd426f75258cbfea65d6","power":"14876028/265225","probe":["0","36/103","-36/103"],"source":"14/5","reply":["0","409772625000/2783127001999","-409772625000/2783127001999"],"factor":"3517215031250/8349381005997","ratio":true,"fixed":false,"bits":[2,17,124]},
+          {"switch_source":true,"switch_probe":false,"sha256":"5f931ea1833d4d9c98d6fc965a8e61db086c1ef5561e19d42b5dae0494ae1772","power":"9783708/265225","probe":["0","36/103","-36/103"],"source":"6/5","reply":["0","1229317875000/6605280077837","-1229317875000/6605280077837"],"factor":"3517215031250/6605280077837","ratio":true,"fixed":false,"bits":[2,17,124]},
+          {"switch_source":false,"switch_probe":true,"sha256":"2db9373c5a5fc1bd8e848f7aff11961b3bfd178368789787b3480aa093b9d0c7","power":"16661628/265225","probe":["0","-36/103","36/103"],"source":"14/5","reply":["0","-409772625000/3043838291599","409772625000/3043838291599"],"factor":"3517215031250/9131514874797","ratio":true,"fixed":false,"bits":[2,17,124]},
+          {"switch_source":true,"switch_probe":true,"sha256":"a42ddc399e02373f56b00a43011691fb92afff93db98bbd66c2259fadbaa0a93","power":"11569308/265225","probe":["0","-36/103","36/103"],"source":"6/5","reply":["0","-1229317875000/7134834874637","1229317875000/7134834874637"],"factor":"3517215031250/7134834874637","ratio":true,"fixed":false,"bits":[2,17,124]}
+        ]
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "seed": 14130314,
+    "root": 12,
+    "reverse": false,
+    "control": false,
+    "pilot": "9aeddb5b5dcaeadf7e7934f2161be9ccea1cb349d830d53c517f873fdaacfc8e",
+    "placements": [
+      {
+        "centre": 0,
+        "order": [0,1,2],
+        "arms": [16,3,32],
+        "source": 48,
+        "mark": [1,12],
+        "readings": [
+          {"switch_source":false,"switch_probe":false,"sha256":"2b2e14160a61f8bb2ecfa3b0d81d502cf57bf899477dffc845ec83a23ca9d5db","power":"14876028/265225","probe":["36/103","-36/103","0"],"source":"14/5","reply":["409772625000/2783127001999","-409772625000/2783127001999","0"],"factor":"3517215031250/8349381005997","ratio":true,"fixed":false,"bits":[2,17,124]},
+          {"switch_source":true,"switch_probe":false,"sha256":"0bcf64a90d91049fff85d4b4b3415732272e37d1effe17a4bbbb61a80b963570","power":"9783708/265225","probe":["36/103","-36/103","0"],"source":"6/5","reply":["1229317875000/6605280077837","-1229317875000/6605280077837","0"],"factor":"3517215031250/6605280077837","ratio":true,"fixed":false,"bits":[2,17,124]},
+          {"switch_source":false,"switch_probe":true,"sha256":"0e70b7fa5e299dd36e56c32c5af21609cd26e14dd98a3588030482fdadb0291b","power":"16661628/265225","probe":["-36/103","36/103","0"],"source":"14/5","reply":["-409772625000/3043838291599","409772625000/3043838291599","0"],"factor":"3517215031250/9131514874797","ratio":true,"fixed":false,"bits":[2,17,123]},
+          {"switch_source":true,"switch_probe":true,"sha256":"f367232aaf6c195033dbdc3fa8a67b583b3bff6fed9846b3bff9bebcb7330413","power":"11569308/265225","probe":["-36/103","36/103","0"],"source":"6/5","reply":["-1229317875000/7134834874637","1229317875000/7134834874637","0"],"factor":"3517215031250/7134834874637","ratio":true,"fixed":false,"bits":[2,17,123]}
+        ]
+      },
+      {
+        "centre": 1,
+        "order": [0,1,2],
+        "arms": [12,3,18],
+        "source": 6,
+        "mark": [2,14],
+        "readings": [
+          {"switch_source":false,"switch_probe":false,"sha256":"0412af0b220377ed569c17ed7da664f47915fb8d88d58957ba05a73c18b1df08","power":"8765244/265225","probe":["-36/103","0","36/103"],"source":"6/5","reply":["-409772625000/2114299656271","0","409772625000/2114299656271"],"factor":"3517215031250/6342898968813","ratio":true,"fixed":false,"bits":[2,17,124]},
+          {"switch_source":true,"switch_probe":false,"sha256":"a64d5462f03bcbd4d5743195131b06c8b2a49fc9e6a99b46956caa9ba74b8edd","power":"1549356/53045","probe":["-36/103","0","36/103"],"source":"-2/5","reply":["-49172715000/244373235413","0","49172715000/244373235413"],"factor":"140688601250/244373235413","ratio":true,"fixed":false,"bits":[2,17,124]},
+          {"switch_source":false,"switch_probe":true,"sha256":"9ee256b84e3fc141e4be12b3c1d4f862eb5e112dc8fd0f5ad5ab322613122c3e","power":"10550844/265225","probe":["36/103","0","-36/103"],"source":"6/5","reply":["409772625000/2273979317071","0","-409772625000/2273979317071"],"factor":"3517215031250/6821937951213","ratio":true,"fixed":false,"bits":[2,17,123]},
+          {"switch_source":true,"switch_probe":true,"sha256":"40b4177228dbe76f4ab7ce25743baa9fc63a57d7efc85dfdd8bebfb4c02edfa9","power":"1906476/53045","probe":["36/103","0","-36/103"],"source":"-2/5","reply":["49172715000/261514162133","0","-49172715000/261514162133"],"factor":"140688601250/261514162133","ratio":true,"fixed":false,"bits":[2,17,123]}
+        ]
+      },
+      {
+        "centre": 2,
+        "order": [0,1,2],
+        "arms": [33,3,14],
+        "source": 44,
+        "mark": [1,12],
+        "readings": [
+          {"switch_source":false,"switch_probe":false,"sha256":"2b2e14160a61f8bb2ecfa3b0d81d502cf57bf899477dffc845ec83a23ca9d5db","power":"8765244/265225","probe":["-36/103","0","36/103"],"source":"-2/5","reply":["-409772625000/2114299656271","0","409772625000/2114299656271"],"factor":"3517215031250/6342898968813","ratio":true,"fixed":false,"bits":[2,17,124]},
+          {"switch_source":true,"switch_probe":false,"sha256":"5a44f77990f75cf166ca0e7355ab9324cdf8ecff4c2a84e8372a95ab49660b11","power":"9783708/265225","probe":["-36/103","0","36/103"],"source":"6/5","reply":["-1229317875000/6605280077837","0","1229317875000/6605280077837"],"factor":"3517215031250/6605280077837","ratio":true,"fixed":false,"bits":[2,17,124]},
+          {"switch_source":false,"switch_probe":true,"sha256":"0e70b7fa5e299dd36e56c32c5af21609cd26e14dd98a3588030482fdadb0291b","power":"10550844/265225","probe":["36/103","0","-36/103"],"source":"-2/5","reply":["409772625000/2273979317071","0","-409772625000/2273979317071"],"factor":"3517215031250/6821937951213","ratio":true,"fixed":false,"bits":[2,17,123]},
+          {"switch_source":true,"switch_probe":true,"sha256":"335741a88c7df3d98e91c899d6901e563ddb640b9cdac37b444938535d8cad7b","power":"11569308/265225","probe":["36/103","0","-36/103"],"source":"6/5","reply":["1229317875000/7134834874637","0","-1229317875000/7134834874637"],"factor":"3517215031250/7134834874637","ratio":true,"fixed":false,"bits":[2,17,123]}
+        ]
+      }
+    ]
+  }
+]
