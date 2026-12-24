@@ -234,8 +234,8 @@ for (const [arm,{calibration,test,twins}] of contrast.entries()) {
     const y=x.map((v,i)=>((i%4===3 && i!==3)!==Boolean((change>>BigInt(i))&1n))?-v:v);
     return [plain,[x,y]];
   };
-  const mixtures=Array.from({length:32},(_,i)=>{
-    const digest=sha().update("Crossing contrast "+i).digest("hex");
+  const mixtures=(size,experiment)=>Array.from({length:size},(_,i)=>{
+    const digest=sha().update("Crossing "+experiment+" "+i).digest("hex");
     let a=BigInt("0x"+digest.slice(-20));
     for (const [k,j] of [74n,76n].entries()) {
       if ((i>>k)&1) a|=1n<<j;
@@ -244,6 +244,7 @@ for (const [arm,{calibration,test,twins}] of contrast.entries()) {
     return launch(a);
   });
   play(1,"calibration",plain.map((_,i)=>launch(1n<<BigInt(i))),calibration);
-  play(1,"mixtures",mixtures,test);
+  play(1,"mixtures",mixtures(32,"contrast"),test);
+  if(!arm) play(1,"region",mixtures(64,"region"),load("region.json"));
   for(const record of twins) play(1,"ambiguity",[launch(1n^BigInt(record.scores.flip))],record);
 }

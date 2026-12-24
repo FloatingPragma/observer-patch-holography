@@ -68,16 +68,17 @@ def decode(logs, basis):
     return parity(x & BOTH)
 
 
-def shares(samples, t):
-    """Write the joint parity as one question on each book."""
+def shares(samples, t, homes=RECEIVERS, query=BOTH):
+    """Write the requested parity as one question on each of two books."""
+    left, right = homes
     rows = []
-    width = sum(map(len, samples[0][RECEIVERS[0]][: t + 1]))
-    for h in RECEIVERS:
+    width = sum(map(len, samples[0][left][: t + 1]))
+    for h in (left, right):
         cols = [column(sample, (h,), t) for sample in samples]
         rows.extend(
             sum(((v >> j) & 1) << i for i, v in enumerate(cols)) for j in range(width)
         )
-    key, x = reduce_row(paired.span(rows), BOTH, 0)
+    key, x = reduce_row(paired.span(rows), query, 0)
     if key:
         raise ValueError("The pair is still invisible")
     return x & ((1 << width) - 1), x >> width
@@ -142,15 +143,16 @@ def twin(first, seed, d, samples, homes, t, query):
     )
 
 
-def run(arm):
+def measure(arm):
     d = BASE ^ (SWITCH if arm else 0)
     bank = trial.Batch(1, 14624000 + 1000 * arm)
-    samples = []
+    singles = []
     for i in range(80):
         books = release(bank, 1 << i, d)
         if i == 0:
             first = books
-        samples.append({h: prefix(books[h]) for h in RECEIVERS})
+        singles.append({h: prefix(books[h]) for h in range(80)})
+    samples = [{h: s[h] for h in RECEIVERS} for s in singles]
     assert samples == model(bank.near, d, "cross")
     frozen = model(bank.near, d, "static")
     results = []
@@ -174,11 +176,13 @@ def run(arm):
     when = results[-1]["observed"]["first"][0]
     questions = shares(samples, when)
     held = trial.Batch(1, 14626000 + 1000 * arm)
+    mixtures = []
     correct = [0] * len(readers)
     counts = {str(t): [0] * 4 for t in ([8, 10] if arm else [10])}
     for i in range(32):
         books = release(held, mixed(i), d)
         reported = tuple(law.products(books[h][1].reply)[0] for h in SENDERS)
+        mixtures.append(({h: prefix(books[h]) for h in range(80)}, reported))
         for k, (homes, t, basis) in enumerate(readers):
             guess = decode({h: books[h][: t + 2] for h in homes}, basis)
             correct[k] += int(guess == reported[0] ^ reported[1])
@@ -191,11 +195,16 @@ def run(arm):
             for j, h in enumerate(RECEIVERS):
                 for c in (0, 1):
                     values[2 * j + c] += turns(books[h][: int(pos) + 2], c)
-    return dict(
+    record = dict(
         calibration=bank.receipt(results),
         twins=twins,
         test=held.receipt(dict(correct=correct, turns=counts)),
     )
+    return record, singles, mixtures
+
+
+def run(arm):
+    return measure(arm)[0]
 
 
 if __name__ == "__main__":

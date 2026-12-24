@@ -12,6 +12,8 @@ On [24 ordinary releases](FREE.md) the groups also read counter changes and deli
 
 In a [two-receiver test](CONTRAST.md), homes 13 and 16 could recover whether homes 74 and 76 agreed even though their combined books could never tell which author gave which answer. Changing the background made the correlation readable separately. Every difference counter kept its old tick pattern. At home 13 those ticks and a count of angular turns fail a constant-rate comparison.
 
+[Homes 43 and 51](REGION.md) each learned nothing about two launch signs at entry 3. Comparing two bits each recovered both signs on 64 of 64 new releases. Sorting their books by opening signs gives the fourth-power response needed for a [statistical entropy ceiling](RULER.md) at three resolutions. The next area term breaks the common calibration for sufficiently small balls. The sorting and statistical ruler have no established link to proper volume.
+
 [Plan](PLAN.md) · [Repair](law.py) · [Reader](reader.py) · [Receipts](results.json) · [Scorecard](SCORECARD.md)
 
 ## 1 · Repair and memory
@@ -183,4 +185,4 @@ python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidat
 node model/candidate_laws/janus_crossing/collider.mjs "$LDC/docs/kernel"
 ~~~
 
-The [Collider driver](collider.mjs) expands a determinant of sign differences instead of the six terms of the extra comparison. The [pinned kernel](https://github.com/muellerberndt/large-defect-collider/tree/dbdd6930eba53271a0022056ac61b8a697fa128b/docs/kernel) executes each group of three and checks the corresponding receipts. The driver checks the authored streams of all 442 initial settlements, the [160 field releases](field.json), the [70 paired tests](paired.json) and the [24 ordinary releases](free.json) by batch. It also checks the [two-receiver experiment](contrast.json). [Python](trial.py) checks outer delivery and the complete books. The two programs share the booking and screen specifications.
+The [Collider driver](collider.mjs) expands a determinant of sign differences instead of the six terms of the extra comparison. The [pinned kernel](https://github.com/muellerberndt/large-defect-collider/tree/dbdd6930eba53271a0022056ac61b8a697fa128b/docs/kernel) executes each group of three and checks the corresponding receipts. The driver checks the authored streams of all 442 initial settlements, the [160 field releases](field.json), the [70 paired tests](paired.json) and the [24 ordinary releases](free.json) by batch. It also checks the [two-receiver experiment](contrast.json) and the [64 new comparisons](region.json). [Python](trial.py) checks outer delivery and the complete books. The two programs share the booking and screen specifications.

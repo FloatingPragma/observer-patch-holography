@@ -1,14 +1,14 @@
 """Audit the parity detector against the row space, complete books and turning law."""
 
 from collections import Counter
-from itertools import product
+from itertools import combinations, product
 import json
 from math import log, sqrt
 
 import pytest
 
-from ..janus import network
-from . import contrast as c, free, paired, trial
+from ..janus import law, network
+from . import contrast as c, free, paired, region, ruler, trial
 
 
 def test_switch():
@@ -70,7 +70,10 @@ def test_angular_sector():
 
 @pytest.mark.parametrize("arm", [0, 1])
 def test_releases(arm):
-    record = c.run(arm)
+    record, singles, mixtures = c.measure(arm)
+    survey = ruler.survey(singles, mixtures)
+    check_pairs(singles, arm, survey)
+    assert survey == json.loads(ruler.RECORD.read_text(encoding="utf-8"))[arm]
     assert record == json.loads(c.RECORD.read_text(encoding="utf-8"))[arm]
     views = record["calibration"]["scores"]
     assert [v["observed"]["first"][0] for v in views] == (
@@ -127,3 +130,49 @@ def test_counter_calibration():
     for j in (0, 1):
         gap = 3 * (data["8"][j] / 32 - band(8)) - 2 * (data["10"][j] / 32 + band(10))
         assert gap / 5 > 0.33
+
+
+def check_pairs(singles, arm, survey):
+    """Check all individually blind pairs on the transposed measurements."""
+    for t in range(4):
+        labels = survey["prefixes"][t].split()[0]
+        blind = {
+            h: list(rows(singles, (h,), t)) for h, k in enumerate(labels) if k == "-"
+        }
+        found = []
+        for i, j in combinations(blind, 2):
+            basis = paired.span(blind[i] + blind[j])
+            if all(c.reduce_row(basis, q, 0)[0] == 0 for q in c.TESTS):
+                found.append((i, j))
+        assert found == ([region.HOMES] if t == 3 and arm == 0 else [])
+
+    homes = region.HOMES
+    for h in homes:
+        kind, basis, _ = ruler.classify(singles, (h,), 3)
+        assert kind == "-" and len(basis) == (15 if arm else 18)
+    kind, basis, _ = ruler.classify(singles, homes, 3)
+    assert (kind, len(basis)) == (("-", 27) if arm else ("F", 32))
+    if not arm:
+        scores = json.loads(region.RECORD.read_text(encoding="utf-8"))["scores"]
+        assert region.calibrate(singles) == scores["masks"]
+
+
+def test_new_releases():
+    data = json.loads(region.RECORD.read_text(encoding="utf-8"))
+    assert region.run(data["scores"]["masks"]) == data
+    assert data["scores"]["correct"] == 64
+
+
+def test_bins():
+    # The opening product in each triple fixes only its first sign.
+    labels = []
+    for a, b, x, y in product((-1, 1), repeat=4):
+        word = [law.Page(s, 0, 1, s) for s in (a * b, a, b, x * y, x, y)]
+        assert c.law.products(word) == (0, 0)
+        labels.append(region.label(word))
+    assert len(set(labels)) == 16
+    for k in range(3):
+        prefix = [tag[: 2 * k] for tag in labels]
+        twice = sum(not any(i + j) for i, j in product(prefix, repeat=2))
+        common = sum(not any(i) for i in prefix) * len(prefix)
+        assert twice * 16**k == common * 4**k == len(labels) ** 2
