@@ -1,0 +1,188 @@
+{
+  "level": 2,
+  "atlas": "e7273bbd0e814abf49f3a333ecfe58a542262aee7d2399db677d15c19fcac673",
+  "pilot": 14171102,
+  "runs": [
+    {
+      "seed": 14171100,
+      "sha256": "49fa2487d30289cb26364a806fc1fa9964f21e220f033a44b261bf9fa3e4f4e8",
+      "one": {
+        "bits": 49380,
+        "complete_5": 260,
+        "missed_bits_5": 60,
+        "missed_bits_6": 1020,
+        "missed_bits_7": 2100
+      },
+      "both": {
+        "bits": 51480,
+        "complete_5": 320,
+        "complete_6": 260,
+        "missed_bits_6": 60,
+        "missed_bits_7": 1020
+      }
+    },
+    {
+      "seed": 14171101,
+      "sha256": "5b6f3a838855b74d1aa74954a16ff7b592cf6a28507ab870c5f5c8cfe358c38f",
+      "one": {
+        "bits": 49380,
+        "complete_5": 260,
+        "missed_bits_5": 60,
+        "missed_bits_6": 1020,
+        "missed_bits_7": 2100
+      },
+      "both": {
+        "bits": 51480,
+        "complete_5": 320,
+        "complete_6": 260,
+        "missed_bits_6": 60,
+        "missed_bits_7": 1020
+      }
+    },
+    {
+      "pair": [14, 56],
+      "sha256": "33921d5476ae7383c0a0cd3fe5e8b1f18a512af970a80df507d914c6ae124907",
+      "one": {
+        "bits": 49800,
+        "complete_5": 320,
+        "missed_bits_6": 900,
+        "missed_bits_7": 1860
+      },
+      "both": {
+        "bits": 51660,
+        "complete_5": 320,
+        "complete_6": 320,
+        "missed_bits_7": 900
+      }
+    },
+    {
+      "pair": [14, 23],
+      "sha256": "daf2e8d3e82042635e9e84b037258ef1b7090d108bd6f5bb565e34abf75ee9c0",
+      "one": {
+        "bits": 49800,
+        "complete_5": 320,
+        "missed_bits_6": 900,
+        "missed_bits_7": 1860
+      },
+      "both": {
+        "bits": 51660,
+        "complete_5": 320,
+        "complete_6": 320,
+        "missed_bits_7": 900
+      }
+    },
+    {
+      "pair": [24, 23],
+      "sha256": "fd3449627c44c381a5b0a8e772fcc126a610470bcb247a3b5eb5ae02c6ea2d26",
+      "one": {
+        "bits": 49800,
+        "complete_5": 320,
+        "missed_bits_6": 900,
+        "missed_bits_7": 1860
+      },
+      "both": {
+        "bits": 51660,
+        "complete_5": 320,
+        "complete_6": 320,
+        "missed_bits_7": 900
+      }
+    },
+    {
+      "pair": [56, 24],
+      "sha256": "a232897fcd10f3faa32eac2dd49514fabf23eadee498dc4982f0883367506fbc",
+      "one": {
+        "bits": 49800,
+        "complete_5": 320,
+        "missed_bits_6": 900,
+        "missed_bits_7": 1860
+      },
+      "both": {
+        "bits": 51660,
+        "complete_5": 320,
+        "complete_6": 320,
+        "missed_bits_7": 900
+      }
+    },
+    {
+      "pair": [14, 125],
+      "sha256": "810a4528ac4e959bf22730db0c97a03c60220aeccfa88f987dfa8a16567b1fa8",
+      "one": {
+        "bits": 49800,
+        "complete_5": 320,
+        "missed_bits_6": 900,
+        "missed_bits_7": 1860
+      },
+      "both": {
+        "bits": 51660,
+        "complete_5": 320,
+        "complete_6": 320,
+        "missed_bits_7": 900
+      }
+    },
+    {
+      "pair": [20, 23],
+      "sha256": "9902dc06e45da6c3c28acfa05828992537f3522f56141e16b343b3df9d902158",
+      "one": {
+        "bits": 49800,
+        "complete_5": 320,
+        "missed_bits_6": 900,
+        "missed_bits_7": 1860
+      },
+      "both": {
+        "bits": 51660,
+        "complete_5": 320,
+        "complete_6": 320,
+        "missed_bits_7": 900
+      }
+    },
+    {
+      "pair": [102, 160],
+      "sha256": "ff08d3d2109b27d0bc355c8e21cb095e0a14b2f2e2b67542041bc56709f6f132",
+      "one": {
+        "bits": 49800,
+        "complete_5": 320,
+        "missed_bits_6": 900,
+        "missed_bits_7": 1860
+      },
+      "both": {
+        "bits": 51660,
+        "complete_5": 320,
+        "complete_6": 320,
+        "missed_bits_7": 900
+      }
+    },
+    {
+      "pair": [159, 160],
+      "sha256": "a7c482cdcc0e725aac863961c03098bab11902d627702944d8c14cb1aecf1a84",
+      "one": {
+        "bits": 49800,
+        "complete_5": 320,
+        "missed_bits_6": 900,
+        "missed_bits_7": 1860
+      },
+      "both": {
+        "bits": 51660,
+        "complete_5": 320,
+        "complete_6": 320,
+        "missed_bits_7": 900
+      }
+    }
+  ],
+  "matches": [
+    {
+      "width": 5,
+      "first_change": [1],
+      "choices": [108, 5778]
+    },
+    {
+      "width": 6,
+      "first_change": [2],
+      "choices": [96, 4560]
+    },
+    {
+      "width": 7,
+      "first_change": [3],
+      "choices": [87, 3741]
+    }
+  ]
+}
