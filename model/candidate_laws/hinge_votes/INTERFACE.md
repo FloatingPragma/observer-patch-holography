@@ -66,11 +66,23 @@ The reader can thus tell that the next layer is the last when it is nonempty and
 
 The plan specified the wave forecast at home zero. We then extended it to all homes. The [audit](interface_trial.py) reuses the calculation only for identical complete inferred inputs at the same local count. In the Level 2 control opening, reversing the three sides at home 312 keeps home zero's entire journal through version 21 and reverses the next products from homes 280, 292 and 315. This control uses a second full settlement. A prediction from available words gives no guarantee that a physical processor finishes before the next message.
 
+## When the hand stands still
+
+**2a · A check without the traffic log.** At home 15 on Level 2 the reader sees the same dial on two successive pages. Each of two projections of a single incoming column tells the pages apart. In the [follow-up](test_stopped_hand.py) the reader infers the net signed turn before consulting the new reports.
+
+Use pilot seed 14130481, the [marked disk](PHASES.md) of radius five with turn and colour zero and the fixed tree. Repeat after reversing the three sides at every home one, three or five contacts from 15. This reverses every sign in the interior while preserving corner votes. Write $a$ for the sum of incoming signs at 15. Test both $a=-1$ and $a=1$. Version zero is the first received group.
+
+On the regular disk the sum of signs alternates with distance. Three signs of sum $b=\pm1$ have product $-b$. The nine homes at distance three therefore contribute $9a$ turns. Change the opening by reversing the three sides at each of homes 30 and 44 when $a=-1$. Include home 0 when $a=1$. These homes lie four contacts away. The switches reverse four of the nine products in the first case and five in the second. In both cases the net contribution becomes $-1$. It cancels the free turn from version two to three. Without that turn the two dials differ.
+
+Both switches and the additional switch reach home 15 away from slot zero on their first arrival. The full wave changes while the three words on that slot agree with the quiet control. Calibrate only on the first two groups of this column. Use the [sum and two difference coefficients](single.py) at known gain. Present the next two groups in reverse order with sixteen fractional bits. Each projection selects versions three and two respectively among 32 candidate positions. That search range tests for aliases in the templates. It confers no extension of the quiet region. The independent replay verifies the bins on the tested groups.
+
+The dial difference is zero and the inferred interval is one version. Their difference predicts minus one signed turn, in agreement with the newly copied reports in both preparations. This identifies a disturbance of a local instrument from another reading on the same release. The comparison needs the prepared quiet lane. Both readers still refer to the same groups. They cannot separate the [time spent processing and travelling](CONTACT.md).
+
 ## Replay
 
 The [receipt](interface.json) gives levels, seeds, native atlas digests and the results. The SHA-256 for the pages takes one line per receiver and version in that order. Each line is the Python tuple of receiver, version, arrivals, dial and integer wave with one trailing newline. The wave digest follows the [kernel convention](README.md#replay) through the largest required group. These are fresh Hinge Votes executions in OPH with the stated instruments. They use no Spindle or Collider observations.
 
 ~~~sh
 python -m model.candidate_laws.hinge_votes.interface_trial
-python -m pytest -q model/candidate_laws/hinge_votes/test_interface.py
+python -m pytest -q model/candidate_laws/hinge_votes/test_interface.py model/candidate_laws/hinge_votes/test_stopped_hand.py
 ~~~
