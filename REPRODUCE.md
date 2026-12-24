@@ -8,29 +8,25 @@ python -m pip install -r requirements.txt
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 ```
 
-On Windows set `git config --global core.longpaths true` before the clone: some published
-records under `model/law_support` lie past the 260-character path limit, so a plain clone
-cannot check the tree out.
+On Windows, use `git clone -c core.longpaths=true` with the repository URL.
+Some records under `model/law_support` exceed the traditional 260-character path limit.
 
 ## The portable replay kernel
 
-The Spindle observer panels recompute their stored readings through a portable arithmetic
-kernel that lives in a sibling repository. [The CI guide](tools/CI.md) specifies the exact
-checkout and Node 22.14 or later on `PATH`:
+The Spindle observer panels use the [same arithmetic as CI](tools/CI.md#replaying-the-original-numerical-operations).
+Install Node 22.14 or later and run these commands in the repository root.
 
 ```sh
 git clone --filter=blob:none --sparse https://github.com/muellerberndt/large-defect-collider temp/replay-collider
 git -C temp/replay-collider sparse-checkout set docs/kernel
 git -C temp/replay-collider fetch --depth 1 origin 5e1371f8276a9b01989c3dbc855c178da660f31d
 git -C temp/replay-collider checkout 5e1371f8276a9b01989c3dbc855c178da660f31d
-export OPH_REPLAY_KERNEL=$PWD/temp/replay-collider/docs/kernel
+export OPH_REPLAY_KERNEL="$PWD/temp/replay-collider/docs/kernel"
 ```
 
-Without `OPH_REPLAY_KERNEL`, `model/candidate_laws/unison_spindle/wall_balance` silently
-falls back to the host linear algebra and fails against the stored panels at differences up
-to 0.4 relative, far beyond any floating point tolerance and easily mistaken for records
-that no longer reproduce. The steps are repeated here because this page claims to start
-"from a clean clone" and does not link the CI guide.
+Keep `OPH_REPLAY_KERNEL` set while testing the stored panels. Without it,
+`model/candidate_laws/unison_spindle/wall_balance` uses the host linear algebra.
+Small rounding differences can change the sampled outcomes and the resulting counts.
 
 ## The model
 
@@ -55,7 +51,7 @@ arrays depend on the linear algebra library and match byte for byte on macOS wit
 ## The calculations behind the papers
 
 ```sh
-python -m pytest -q code
+SYMPY_GROUND_TYPES=python python -m pytest -q -n 4 --dist loadfile code
 ```
 
 The [code guide](code/README.md) gives one command per result.
