@@ -31,6 +31,12 @@ Return Vote is an experimental repair law. The same two proposals at a contact c
 
 **Quantum emergence.** The [last delivery](QUANTUM.md) has an exact trace representation of dimension three or four. Equal effects have equal weights on this family. The completed journal lacks a sharp measurement required by the full event theorem. A fresh choice of measurement before commitment would require its own derivation from this repair.
 
+## What the first delivery predicts
+
+The [first-pair comparison](corner_spectrum/README.md) predicts the last direction while hiding the second addition. Unequal first directions give two irrationally related logarithmic gaps in this representation. The ordinary detector leaves equal gaps statistically viable. No phase advance is inferred.
+
+The optional arguments to [the service](law.py) let [Return Probe](../return_probe/README.md) and [Return Chord](../return_chord/README.md) run different instruments on the same circuit. Both change the experiment. Only the default call supplies records for this law.
+
 ## Observer records
 
 Observer 3 receives the same signed question at address (6,0) on both screens for each coupled seed. The local addition number changes. Rows sharing a seed reuse the old corners.

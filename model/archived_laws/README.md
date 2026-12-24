@@ -22,6 +22,12 @@ The five packages in the table, [Rays](#rays-marked-laps), [Return Vote](#return
 
 Two proposals choose a port and two signs at each directed contact. Votes travel around a corner, reversing on a disagreement. A reversal on return or a tied total restarts the corner. The resulting agreement, calibrated continuous response and constrained entropy minimum are documented on 20 and 80 homes. The [pentagon test](return_vote/QUANTUM.md) separates a new sharp measurement from any reading of the completed journal. [Fold](../candidate_laws/fold/README.md) retains the directions needed to compare different settings, at the cost of supplying a preparation and measurement schedule. These candidates have separate evidence.
 
+#### Experiments on the pentagon measurement
+
+The [ordinary forecast](return_vote/corner_spectrum/README.md) predicts the fifth word from the first two. [Return Probe](return_probe/README.md) changes the last measurement and tests which information survives a coarse answer. [Return Chord](return_chord/README.md) changes the actuator coefficient and asks whether the last word can identify a number of returns. Both experiments require additional equipment. The final law remains open.
+
+[Return Probe scorecard](return_probe/SCORECARD.md) · [Return Chord scorecard](return_chord/SCORECARD.md)
+
 ### Rays marked laps
 
 [Rays](rays/README.md) · [Scorecard](rays/SCORECARD.md) · [Original package at 623258c91](https://github.com/FloatingPragma/observer-patch-holography/tree/623258c9190d10299685591c4bedaacc00e8ff14/model/candidate_laws/rays) · [Replay and Lean checks](rays/README.md#reproduce)

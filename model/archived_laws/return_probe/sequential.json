@@ -1,0 +1,135 @@
+{
+  "manifest": "123aa5d0fbbfd20cd1b55a2c7a3db85ce7fd68cf130739f5ef74e370680b1069",
+  "seeds": 512,
+  "trials": 6144,
+  "missing": [],
+  "count_range": [
+    16,
+    75
+  ],
+  "certain": 444,
+  "repeat": {
+    "outcomes": [
+      [
+        2041,
+        2020,
+        0
+      ],
+      [
+        0,
+        0,
+        2083
+      ]
+    ],
+    "certain": [
+      [
+        213,
+        231,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "repeat_reset": {
+    "outcomes": [
+      [
+        2045,
+        2016,
+        0
+      ],
+      [
+        0,
+        0,
+        2083
+      ]
+    ],
+    "certain": [
+      [
+        222,
+        222,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "cross": {
+    "outcomes": [
+      [
+        997,
+        1064,
+        2000
+      ],
+      [
+        1045,
+        1038,
+        0
+      ]
+    ],
+    "certain": [
+      [
+        102,
+        105,
+        237
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "all_test": {
+      "rival_zeros": 0,
+      "finite_log_terms": 574.8521206862164,
+      "threshold_met": true
+    },
+    "certain_test": {
+      "rival_zeros": 0,
+      "finite_log_terms": 24.71259700756782,
+      "threshold_met": true
+    }
+  },
+  "cross_reset": {
+    "outcomes": [
+      [
+        1006,
+        1046,
+        2009
+      ],
+      [
+        1045,
+        1038,
+        0
+      ]
+    ],
+    "certain": [
+      [
+        113,
+        114,
+        217
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "all_test": {
+      "rival_zeros": 227,
+      "finite_log_terms": 139.6873988627612,
+      "threshold_met": true
+    },
+    "certain_test": {
+      "rival_zeros": 0,
+      "finite_log_terms": 43.10203178223116,
+      "threshold_met": true
+    }
+  }
+}

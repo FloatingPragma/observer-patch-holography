@@ -1,0 +1,932 @@
+{
+  "base": "b7e5c8b117a2d21c98536f1bf488f1b147a57f39",
+  "common": {
+    "L1": {
+      "centres": 80,
+      "diameter": 11,
+      "eccentricities": {
+        "11": 80
+      },
+      "partitions": [
+        {
+          "ceiling": "7/3125",
+          "equality": {
+            "C": "6/3125",
+            "centres": 80,
+            "i": 0,
+            "local": [
+              {
+                "L": 595,
+                "S": 3,
+                "distance": 3,
+                "gain": "7/9375",
+                "x": 5
+              },
+              {
+                "L": 528,
+                "S": 0,
+                "distance": 4,
+                "gain": "521/495000",
+                "x": 9
+              }
+            ]
+          },
+          "k": 8,
+          "m": 5,
+          "minima": {
+            "events": {
+              "i": 0,
+              "ratio": "3/35",
+              "x": 5
+            },
+            "front": {
+              "i": 0,
+              "ratio": "280/25421",
+              "x": 6
+            },
+            "local": {
+              "i": 0,
+              "ratio": "3/595",
+              "x": 5
+            }
+          },
+          "outside_by_radius": [
+            "2878/3125",
+            "2878/3125",
+            "13294/15625",
+            "1042/1875"
+          ],
+          "radius": 3,
+          "versions": [
+            1,
+            9,
+            17,
+            25,
+            33,
+            41
+          ]
+        },
+        {
+          "ceiling": "7/1280",
+          "equality": {
+            "C": "3/640",
+            "centres": 80,
+            "i": 0,
+            "local": [
+              {
+                "L": 595,
+                "S": 10,
+                "distance": 3,
+                "gain": "7/12800",
+                "x": 5
+              },
+              {
+                "L": 465,
+                "S": 0,
+                "distance": 5,
+                "gain": "1727/1190400",
+                "x": 23
+              }
+            ]
+          },
+          "k": 10,
+          "m": 4,
+          "minima": {
+            "events": {
+              "i": 0,
+              "ratio": "1/7",
+              "x": 5
+            },
+            "front": {
+              "i": 0,
+              "ratio": "68/2311",
+              "x": 6
+            },
+            "local": {
+              "i": 0,
+              "ratio": "2/119",
+              "x": 5
+            }
+          },
+          "outside_by_radius": [
+            "13631/15360",
+            "13631/15360",
+            "529/640",
+            "1727/2560"
+          ],
+          "radius": 3,
+          "versions": [
+            1,
+            11,
+            21,
+            31,
+            41
+          ]
+        },
+        {
+          "ceiling": "7/80",
+          "equality": {
+            "C": "3/40",
+            "centres": 80,
+            "i": 0,
+            "local": [
+              {
+                "L": 406,
+                "S": 36,
+                "distance": 6,
+                "gain": "7/2880",
+                "x": 22
+              },
+              {
+                "L": 210,
+                "S": 0,
+                "distance": 10,
+                "gain": "19/302400",
+                "x": 48
+              }
+            ]
+          },
+          "k": 20,
+          "m": 2,
+          "minima": {
+            "events": {
+              "i": 0,
+              "ratio": "9/29",
+              "x": 22
+            },
+            "front": {
+              "i": 0,
+              "ratio": "113/717",
+              "x": 71
+            },
+            "local": {
+              "i": 0,
+              "ratio": "18/203",
+              "x": 22
+            }
+          },
+          "outside_by_radius": [
+            "149/240",
+            "149/240",
+            "3109/5440",
+            "121/240",
+            "53/130",
+            "229/880",
+            "19/1440"
+          ],
+          "radius": 6,
+          "versions": [
+            1,
+            21,
+            41
+          ]
+        }
+      ],
+      "scope": "graph only"
+    },
+    "L2": {
+      "centres": 320,
+      "diameter": 23,
+      "eccentricities": {
+        "21": 200,
+        "22": 60,
+        "23": 60
+      },
+      "partitions": [
+        {
+          "ceiling": "7/3125",
+          "equality": {
+            "C": "6/3125",
+            "centres": 320,
+            "i": 0,
+            "local": [
+              {
+                "L": 595,
+                "S": 3,
+                "distance": 3,
+                "gain": "7/9375",
+                "x": 12
+              },
+              {
+                "L": 528,
+                "S": 0,
+                "distance": 4,
+                "gain": "521/495000",
+                "x": 6
+              }
+            ]
+          },
+          "k": 8,
+          "m": 5,
+          "minima": {
+            "events": {
+              "i": 0,
+              "ratio": "3/35",
+              "x": 12
+            },
+            "front": {
+              "i": 15,
+              "ratio": "19925360/2184965183",
+              "x": 17
+            },
+            "local": {
+              "i": 0,
+              "ratio": "3/595",
+              "x": 12
+            }
+          },
+          "outside_by_radius": [
+            "2878/3125",
+            "2878/3125",
+            "13294/15625",
+            "1042/1875"
+          ],
+          "radius": 3,
+          "versions": [
+            1,
+            9,
+            17,
+            25,
+            33,
+            41
+          ]
+        },
+        {
+          "ceiling": "7/1280",
+          "equality": {
+            "C": "3/640",
+            "centres": 320,
+            "i": 0,
+            "local": [
+              {
+                "L": 595,
+                "S": 10,
+                "distance": 3,
+                "gain": "7/12800",
+                "x": 12
+              },
+              {
+                "L": 465,
+                "S": 0,
+                "distance": 5,
+                "gain": "1727/1190400",
+                "x": 7
+              }
+            ]
+          },
+          "k": 10,
+          "m": 4,
+          "minima": {
+            "events": {
+              "i": 0,
+              "ratio": "1/7",
+              "x": 12
+            },
+            "front": {
+              "i": 15,
+              "ratio": "52609050/2184965183",
+              "x": 17
+            },
+            "local": {
+              "i": 0,
+              "ratio": "2/119",
+              "x": 12
+            }
+          },
+          "outside_by_radius": [
+            "13631/15360",
+            "13631/15360",
+            "529/640",
+            "1727/2560"
+          ],
+          "radius": 3,
+          "versions": [
+            1,
+            11,
+            21,
+            31,
+            41
+          ]
+        },
+        {
+          "ceiling": "7/80",
+          "equality": {
+            "C": "3/40",
+            "centres": 320,
+            "i": 0,
+            "local": [
+              {
+                "L": 406,
+                "S": 36,
+                "distance": 6,
+                "gain": "7/2880",
+                "x": 4
+              },
+              {
+                "L": 210,
+                "S": 0,
+                "distance": 10,
+                "gain": "19/302400",
+                "x": 82
+              }
+            ]
+          },
+          "k": 20,
+          "m": 2,
+          "minima": {
+            "events": {
+              "i": 0,
+              "ratio": "9/29",
+              "x": 4
+            },
+            "front": {
+              "i": 1,
+              "ratio": "11135831/97052281",
+              "x": 29
+            },
+            "local": {
+              "i": 0,
+              "ratio": "18/203",
+              "x": 4
+            }
+          },
+          "outside_by_radius": [
+            "149/240",
+            "149/240",
+            "3109/5440",
+            "121/240",
+            "53/130",
+            "229/880",
+            "19/1440"
+          ],
+          "radius": 6,
+          "versions": [
+            1,
+            21,
+            41
+          ]
+        }
+      ],
+      "scope": "all deliveries"
+    },
+    "L3": {
+      "centres": 1280,
+      "diameter": 47,
+      "eccentricities": {
+        "41": 360,
+        "42": 300,
+        "43": 200,
+        "44": 180,
+        "45": 120,
+        "46": 60,
+        "47": 60
+      },
+      "partitions": [
+        {
+          "ceiling": "7/3125",
+          "equality": {
+            "C": "6/3125",
+            "centres": 1280,
+            "i": 0,
+            "local": [
+              {
+                "L": 595,
+                "S": 3,
+                "distance": 3,
+                "gain": "7/9375",
+                "x": 12
+              },
+              {
+                "L": 528,
+                "S": 0,
+                "distance": 4,
+                "gain": "521/495000",
+                "x": 6
+              }
+            ]
+          },
+          "k": 8,
+          "m": 5,
+          "minima": {
+            "events": {
+              "i": 0,
+              "ratio": "3/35",
+              "x": 12
+            },
+            "front": {
+              "i": 13,
+              "ratio": "63233111194176/6868088589297167",
+              "x": 1
+            },
+            "local": {
+              "i": 0,
+              "ratio": "3/595",
+              "x": 12
+            }
+          },
+          "outside_by_radius": [
+            "2878/3125",
+            "2878/3125",
+            "13294/15625",
+            "1042/1875"
+          ],
+          "radius": 3,
+          "versions": [
+            1,
+            9,
+            17,
+            25,
+            33,
+            41
+          ]
+        },
+        {
+          "ceiling": "7/1280",
+          "equality": {
+            "C": "3/640",
+            "centres": 1280,
+            "i": 0,
+            "local": [
+              {
+                "L": 595,
+                "S": 10,
+                "distance": 3,
+                "gain": "7/12800",
+                "x": 12
+              },
+              {
+                "L": 465,
+                "S": 0,
+                "distance": 5,
+                "gain": "1727/1190400",
+                "x": 7
+              }
+            ]
+          },
+          "k": 10,
+          "m": 4,
+          "minima": {
+            "events": {
+              "i": 0,
+              "ratio": "1/7",
+              "x": 12
+            },
+            "front": {
+              "i": 5,
+              "ratio": "1507025520/61996891883",
+              "x": 14
+            },
+            "local": {
+              "i": 0,
+              "ratio": "2/119",
+              "x": 12
+            }
+          },
+          "outside_by_radius": [
+            "13631/15360",
+            "13631/15360",
+            "529/640",
+            "1727/2560"
+          ],
+          "radius": 3,
+          "versions": [
+            1,
+            11,
+            21,
+            31,
+            41
+          ]
+        },
+        {
+          "ceiling": "7/80",
+          "equality": {
+            "C": "3/40",
+            "centres": 1280,
+            "i": 0,
+            "local": [
+              {
+                "L": 406,
+                "S": 36,
+                "distance": 6,
+                "gain": "7/2880",
+                "x": 4
+              },
+              {
+                "L": 210,
+                "S": 0,
+                "distance": 10,
+                "gain": "19/302400",
+                "x": 25
+              }
+            ]
+          },
+          "k": 20,
+          "m": 2,
+          "minima": {
+            "events": {
+              "i": 0,
+              "ratio": "9/29",
+              "x": 4
+            },
+            "front": {
+              "i": 60,
+              "ratio": "15884176924/136116755981",
+              "x": 267
+            },
+            "local": {
+              "i": 0,
+              "ratio": "18/203",
+              "x": 4
+            }
+          },
+          "outside_by_radius": [
+            "149/240",
+            "149/240",
+            "3109/5440",
+            "121/240",
+            "53/130",
+            "229/880",
+            "19/1440"
+          ],
+          "radius": 6,
+          "versions": [
+            1,
+            21,
+            41
+          ]
+        }
+      ],
+      "scope": "graph only"
+    }
+  },
+  "deliveries": {
+    "unison_loom": {
+      "manifest": "e3258697510fb6aa50601e39b25d72e198b694b72623e49ffa0cb7fb54b80902",
+      "records": {
+        "L2-6093": {
+          "active": "82b144fc94e65878a3b9065a91b997c9cfbfec46757b7feb9503a673cd6da6ab",
+          "writes": 165
+        },
+        "L2-7093": {
+          "active": "f5ae77e6cd55ee7e9ab849db894b7049b6a46cd0ba02ef95903c830a6540fd7d",
+          "writes": 87
+        },
+        "L2-8093": {
+          "active": "e26a359a060a1cfa69d7cea4cecd50f0e9003e9afb8153679cb15bd8912c5f4c",
+          "writes": 66
+        },
+        "L2-9093": {
+          "active": "7cf9836a99023f418751931be4b0708ad74964600b66eaef8bb29cf054c3a695",
+          "writes": 44
+        }
+      }
+    },
+    "unison_spindle": {
+      "manifest": "ef85f323a14f79bf09aba688bdedbb84afb9e25c174f05976971be1a47210767",
+      "records": {
+        "L2-6093": {
+          "active": "a6f01ae70dcf27636a679643c449cbb0d2ef2f2e280984c127487252b535d545",
+          "writes": 165
+        },
+        "L2-7093": {
+          "active": "db04b921e988698ec96cfad7c9aa297b3043f559412ea35c4b9724b986f2430a",
+          "writes": 87
+        },
+        "L2-8093": {
+          "active": "a43c73cc6eaf30407429bd0c69c4619ab3403358c655003b618e1dae43576865",
+          "writes": 66
+        },
+        "L2-9093": {
+          "active": "61ca7d44ead5a953058fc5d974ab61f13c191399f3a2c9b8833e8b003bf5c155",
+          "writes": 44
+        }
+      }
+    }
+  },
+  "gains": "stationary nonnegative per centre, sender and channel",
+  "halves": {
+    "cases": {
+      "71": {
+        "by_e": {
+          "21": {
+            "C": [
+              "2610/7",
+              "1515/4"
+            ],
+            "L": 5050,
+            "S": 435,
+            "farthest": 208,
+            "i": 1,
+            "lower": "87/1010",
+            "status": "witness"
+          },
+          "22": {
+            "C": [
+              "324",
+              "14553/40"
+            ],
+            "L": 4851,
+            "S": 378,
+            "farthest": 208,
+            "i": 3,
+            "lower": "5/76",
+            "status": "witness"
+          },
+          "23": {
+            "C": [
+              "1950/7",
+              "1746/5"
+            ],
+            "L": 4656,
+            "S": 325,
+            "farthest": 208,
+            "i": 0,
+            "lower": "3/74",
+            "status": "witness"
+          }
+        },
+        "excluded": 0,
+        "versions": [
+          1,
+          72,
+          143
+        ]
+      },
+      "72": {
+        "by_e": {
+          "21": {
+            "C": [],
+            "L": 5253,
+            "S": 465,
+            "farthest": 208,
+            "i": 1,
+            "lower": "155/1751",
+            "status": "excluded"
+          },
+          "22": {
+            "C": [
+              "348",
+              "1515/4"
+            ],
+            "L": 5050,
+            "S": 406,
+            "farthest": 208,
+            "i": 3,
+            "lower": "1/13",
+            "status": "witness"
+          },
+          "23": {
+            "C": [
+              "2106/7",
+              "14553/40"
+            ],
+            "L": 4851,
+            "S": 351,
+            "farthest": 208,
+            "i": 0,
+            "lower": "1/19",
+            "status": "witness"
+          }
+        },
+        "excluded": 200,
+        "versions": [
+          1,
+          73,
+          145
+        ]
+      },
+      "75": {
+        "by_e": {
+          "21": {
+            "C": [],
+            "L": 5886,
+            "S": 561,
+            "farthest": 208,
+            "i": 1,
+            "lower": "187/1962",
+            "status": "excluded"
+          },
+          "22": {
+            "C": [
+              "2976/7",
+              "17013/40"
+            ],
+            "L": 5671,
+            "S": 496,
+            "farthest": 208,
+            "i": 3,
+            "lower": "496/5671",
+            "status": "witness"
+          },
+          "23": {
+            "C": [
+              "2610/7",
+              "819/2"
+            ],
+            "L": 5460,
+            "S": 435,
+            "farthest": 208,
+            "i": 0,
+            "lower": "29/364",
+            "status": "witness"
+          }
+        },
+        "error_at_least": "25/207",
+        "excluded": 200,
+        "minimum": "29/364",
+        "versions": [
+          1,
+          76,
+          151
+        ]
+      },
+      "76": {
+        "by_e": {
+          "21": {
+            "C": [],
+            "L": 6105,
+            "S": 595,
+            "farthest": 208,
+            "i": 1,
+            "lower": "119/1221",
+            "status": "excluded"
+          },
+          "22": {
+            "C": [],
+            "L": 5886,
+            "S": 528,
+            "farthest": 208,
+            "i": 3,
+            "lower": "88/981",
+            "status": "excluded"
+          },
+          "23": {
+            "C": [
+              "2790/7",
+              "17013/40"
+            ],
+            "L": 5671,
+            "S": 465,
+            "farthest": 208,
+            "i": 0,
+            "lower": "465/5671",
+            "status": "witness"
+          }
+        },
+        "error_at_least": "1769/13111",
+        "excluded": 260,
+        "minimum": "465/5671",
+        "versions": [
+          1,
+          77,
+          153
+        ]
+      },
+      "78": {
+        "by_e": {
+          "21": {
+            "C": [],
+            "L": 6555,
+            "S": 666,
+            "farthest": 208,
+            "i": 1,
+            "lower": "222/2185",
+            "status": "excluded"
+          },
+          "22": {
+            "C": [],
+            "L": 6328,
+            "S": 595,
+            "farthest": 208,
+            "i": 3,
+            "lower": "85/904",
+            "status": "excluded"
+          },
+          "23": {
+            "C": [
+              "3168/7",
+              "3663/8"
+            ],
+            "L": 6105,
+            "S": 528,
+            "farthest": 208,
+            "i": 0,
+            "lower": "16/185",
+            "status": "witness"
+          }
+        },
+        "error_at_least": "71/441",
+        "excluded": 260,
+        "minimum": "16/185",
+        "versions": [
+          1,
+          79,
+          157
+        ]
+      },
+      "79": {
+        "by_e": {
+          "21": {
+            "C": [],
+            "L": 6786,
+            "S": 703,
+            "farthest": 208,
+            "i": 1,
+            "lower": "703/6786",
+            "status": "excluded"
+          },
+          "22": {
+            "C": [],
+            "L": 6555,
+            "S": 630,
+            "farthest": 208,
+            "i": 3,
+            "lower": "42/437",
+            "status": "excluded"
+          },
+          "23": {
+            "C": [],
+            "L": 6328,
+            "S": 561,
+            "farthest": 208,
+            "i": 0,
+            "lower": "561/6328",
+            "status": "excluded"
+          }
+        },
+        "error_at_least": "331/1913",
+        "excluded": 320,
+        "minimum": "561/6328",
+        "versions": [
+          1,
+          80,
+          159
+        ]
+      },
+      "82": {
+        "by_e": {
+          "21": {
+            "C": [],
+            "L": 7503,
+            "S": 820,
+            "farthest": 208,
+            "i": 1,
+            "lower": "20/183",
+            "status": "excluded"
+          },
+          "22": {
+            "C": [],
+            "L": 7260,
+            "S": 741,
+            "farthest": 208,
+            "i": 3,
+            "lower": "247/2420",
+            "status": "excluded"
+          },
+          "23": {
+            "C": [],
+            "L": 7021,
+            "S": 666,
+            "farthest": 208,
+            "i": 0,
+            "lower": "666/7021",
+            "status": "excluded"
+          }
+        },
+        "error_at_least": "3635/17677",
+        "excluded": 320,
+        "minimum": "666/7021",
+        "versions": [
+          1,
+          83,
+          165
+        ]
+      }
+    },
+    "ceiling": "7/80",
+    "cubic_control": {
+      "C": 780,
+      "L": 7021,
+      "S": 666,
+      "channel": "local",
+      "i": 0,
+      "k": 82,
+      "power": 3,
+      "x": 208
+    },
+    "laws": [
+      "unison_loom",
+      "unison_spindle"
+    ],
+    "record": "L2-6093"
+  },
+  "pilot_sha256": "063dd0afdd4493cc7a7b7e9757966565e60827ba30e1957e2494761ab0739920",
+  "power": 4,
+  "question": 1407,
+  "receivers": [
+    0,
+    319
+  ],
+  "tolerance": "1/6",
+  "witness_durations": "unit parts, additive whole"
+}

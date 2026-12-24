@@ -1,11 +1,14 @@
 # Joint SPARC rotation-curve and BTFR penalized-profile objective
 
-Producer: `joint_rar_likelihood.py`. Receipt:
-`runtime/joint_likelihood_fixed_frame_receipt.json` (schema v3). Independent replay:
-`verify_joint_likelihood_independent.py` (byte-identical recomputation from
-the snapshot). Tests: `test_joint_rar_likelihood.py`. This document lists
-every choice the numbers depend on, with its status, and closes with the
-exact list of what this objective does not do.
+[`joint_rar_likelihood.py`](joint_rar_likelihood.py) produces the
+[schema v3 receipt](runtime/joint_likelihood_fixed_frame_receipt.json).
+The [independent verifier](verify_joint_likelihood_independent.py) checks
+its exact SHA-256 and repeats the calculation from the snapshot. Across
+math libraries, fitted values and derived statistics can differ by up to
+one part in a trillion in this comparison. There is no absolute tolerance.
+The declared settings, counts, flags and verdicts must agree exactly.
+[Tests](test_joint_rar_likelihood.py) check both replay and rejection of
+altered evidence.
 
 The former `runtime/joint_likelihood_receipt.json` (schema v2) remains
 byte-preserved as historical evidence. It used an inclination-dependent data
@@ -19,10 +22,11 @@ On the same deep f=0.1 sample at rho=0.4, the grid minimum changes from
 5.8210e-11 to 7.4989e-11 m/s^2 (+0.110 dex, about 29%). The reference sets
 previously reported as disconnected are connected after correction; every
 paired interval still contains zero. These remain uncalibrated diagnostics.
-Run the current producer and independent verifier with:
+To keep the published receipt intact, write the replay to a separate file.
+The independent verifier reads the published receipt.
 
 ```sh
-python3 code/cosmology/rar_deep_regime/joint_likelihood/joint_rar_likelihood.py
+python3 code/cosmology/rar_deep_regime/joint_likelihood/joint_rar_likelihood.py --output replay.json
 python3 code/cosmology/rar_deep_regime/joint_likelihood/verify_joint_likelihood_independent.py
 ```
 

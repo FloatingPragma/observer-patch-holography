@@ -284,7 +284,7 @@ PREMISES = {
 
 def certificate():
     seeds = {str(p.relative_to(ROOT)) for p in HERE.iterdir() if p.suffix in ('.py', '.md')}
-    seeds.add('model/requirements.txt')
+    seeds.add('requirements.txt')
     value = result()
     value['input_sha256'] = {p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest()
                              for p in sorted(import_closure(seeds))}

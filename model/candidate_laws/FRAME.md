@@ -1,0 +1,74 @@
+# The frame a repair law has to fit
+
+**THE SIMULATION STATE IS NOT THE UNIVERSE. A UNIVERSE IS HOW AN OBSERVER SUBJECTIVELY AND EFFECTIVELY DESCRIBES HIS RECORDS ON THE SETTLED SPHERE.**
+
+This holds for the continuum field description and for the spacetime description alike.
+
+A repair law has to fit the whole of OPH at once, and the papers with their proof library are too long to hold in mind during a search. This page is the short form. Keep it in context while you design, run or grade a law. Read the [synthesis paper](../../flagship/from_observer_consensus_to_standard_physics.tex) once in full before your first law. The [basis](../../docs/BASIS.md), the [requirements](REQUIREMENTS.md) and the [word list](../../docs/INTERPRETATION_AND_TERMS.md#the-words) hold the detail.
+
+[Candidate search](README.md) · [Requirements](REQUIREMENTS.md) · [Default scorecard](SCORECARD.md)
+
+## Two sides
+
+**Think of the simulator as a classical computer.** Everything on its side is supplied: the hardware, the software and the law. That covers the screen, the cells with their ports, the opening, the seed, the rule with its memory and constants, and the readers. Name each piece. None of them has to be derived. A reading that a supplied piece fixes is a conditional result, and its report names the piece. ([Declared design choices](../../AGENTS.md#construction-before-uniqueness) · [Keep the outcome fixed](REQUIREMENTS.md#one-list-for-every-candidate))
+
+**The theory is about the other side.** Each cell is an observer that compares with a neighbour and writes down what it learned. Space, time, fields, particles and gravity are effective descriptions of those notebooks. They are found in the records or they are absent. ([The model in one page](../../paper/tex_fragments/THE_MODEL.tex#L6-L9))
+
+## What a law does
+
+1. **It simply repairs disagreements between neighbouring cells.**
+2. **Its cells are classical.** Quantum behaviour belongs to the observers' description of their records. Where a law describes the inside of a cell by a Hilbert space, as the reference law does, that description is part of the supplied rule.
+3. **One account gives one history.** The account is the size of the sphere, the rule and one seed, from which the opening and every coin are drawn. The run is a deterministic computation from that seed. For an observer inside it the coins are chance. ([Synthesis paper, the account](../../flagship/from_observer_consensus_to_standard_physics.tex#L296-L306))
+4. **It stops by itself.** A settled sphere allows no further repair, and every order of work ends in the same settled sphere with the same records. ([Synthesis paper, one outcome and one history](../../flagship/from_observer_consensus_to_standard_physics.tex#L477-L514))
+5. **It never revises a record.** A repair writes a fresh record and changes none written before. Loads and other working values change while the repair runs. ([Screen paper, records only accumulate](../../paper/screen_microphysics_and_observer_synchronization.tex#L1863-L1877))
+
+## What every observer has
+
+Every cell implements one observer interface, and a patch of cells is an observer of the same kind. These parts come with the observer. A law supplies what they record.
+
+- **A memory: its journal.** The records are ordered and versioned, and they only grow. After k versions a journal holds the first readings of exactly the cells within k contacts, copied unchanged. The patch around an observer and the history of what it has heard are the same records. ([Synthesis paper](../../flagship/from_observer_consensus_to_standard_physics.tex#L503-L514))
+- **A record algebra.** Written records commute. Each is read again with certainty, and all of them can be read together. ([Consensus paper](../../paper/reality_as_consensus_protocol.tex#L114-L116) · [event algebras](../../extra/machine_checked_finite_event_algebras.tex#L187-L194))
+- **Its own clock.** An observer's clock is the count of its own records, and OPH reads it as the calibrated modular flow of the observer's own state. In the reference construction each cell carries a hand that turns by one fixed amount per version. That turn is the modular flow of a declared reference state, so n versions advance the modular parameter by n equal steps. The flow moves the hand and leaves every written record in place. A duration in seconds needs a calibration. No global clock exists. A pass, a sweep, a scheduler step and a round are no elapsed time. ([The model in one page](../../paper/tex_fragments/THE_MODEL.tex#L58-L63) · [the hand and its modular phase](../../paper/executable_observer_construction.tex#L611-L653) · [clocks and shared events](../../paper/screen_microphysics_and_observer_synchronization.tex#L1765-L1802) · [the clock as a modular flow](../../extra/machine_checked_finite_event_algebras.tex#L1176-L1183))
+- **A state: its table of expectations** about records that others can check. ([Synthesis paper](../../flagship/from_observer_consensus_to_standard_physics.tex#L2354-L2359))
+- **An interface with its neighbours.** A checkpoint of an observer is its records, the state it can access, this interface and the instruments that act on it. Worker numbers, queue positions, timestamps and retries belong to the computation. ([Screen paper, what an observer must keep](../../paper/screen_microphysics_and_observer_synchronization.tex#L1812-L1828))
+- **Agreement with others** wherever journals overlap. The history that a set of observers shares is an order: (i, m) comes before (j, n) exactly when m + d(i, j) ≤ n. The order holds no duration. ([Synthesis paper](../../flagship/from_observer_consensus_to_standard_physics.tex#L1163-L1183))
+- **Two layers.** A cell is a native observer. Composite observers like us are patches of very many cells and read the pooled journals of the ball around the patch. ([The model in one page](../../paper/tex_fragments/THE_MODEL.tex#L53-L56) · [a patch of observers is an observer](../../flagship/from_observer_consensus_to_standard_physics.tex#L888-L905))
+
+**Keep two clocks apart.** The clock of a cell is its count of records with the turn of its hand. It comes with the observer, and in the reference law no load, field or loop reading depends on the hand. The clock of a ball is the modular flow of the quiet state of the field on that ball, and the gravity chain reads the first law on it. That second flow is a property of the settled records. A patch whose state is flat on the answers it allows has the identity as its flow, and nothing in its description moves. ([The hand acts on nothing else](../../paper/executable_observer_construction.tex#L629-L653) · [the clock of a ball](../../flagship/from_observer_consensus_to_standard_physics.tex#L1932) · [a flat patch](../archived_laws/double_check/README.md#why-nothing-interferes))
+
+**Time in a field description is an observer's clock.** Fields are effective descriptions of the records of observers on the settled sphere. The order in which the repair ran leaves no trace in any journal. ([Consensus paper](../../paper/reality_as_consensus_protocol.tex#L906-L911))
+
+## What each theorem takes from a law
+
+| Link | The law supplies | Observers then have | Source |
+|---|---|---|---|
+| Consensus | A whole number that every repair lowers, and local forks that rejoin. Two neighbours who copy each other have no unique outcome: use a fixed priority, or records that are only added. | One settled sphere and one set of records for every order of work | [Synthesis](../../flagship/from_observer_consensus_to_standard_physics.tex#L479-L514) · [consensus](../../paper/reality_as_consensus_protocol.tex#L313-L324) |
+| Fair repair | Locality, conservation, fairness and a record of each repair | The equal split, a fair coin for an odd unit, a table of chances | [Synthesis](../../flagship/from_observer_consensus_to_standard_physics.tex#L387-L426) |
+| Loops | Carry rules on the contacts | Loop products that no repair removes | [Consensus](../../paper/reality_as_consensus_protocol.tex#L509-L557) |
+| Gauge algebra | Twelve ports that answer faithfully and reversibly on a finite-dimensional Hilbert space, with the proper turns | su(3) ⊕ su(2) ⊕ u(1) | [Synthesis](../../flagship/from_observer_consensus_to_standard_physics.tex#L660) · [A1, A2](../../docs/BASIS.md#the-three-premises) |
+| Probabilities | Experiments whose effects do not all commute, equal weights for equal effects, and answers that fit read in one experiment | The trace rule with exactly one state. The update needs an operation that leaves certain states alone. | [Event algebras](../../extra/machine_checked_finite_event_algebras.tex#L338-L374) |
+| Shared records | Records that can all be read together | A table of chances, rereading with certainty, and a bound of 2 on the score of two separated readers | [Event algebras](../../extra/machine_checked_finite_event_algebras.tex#L360-L374) · [synthesis](../../flagship/from_observer_consensus_to_standard_physics.tex#L1076-L1091) |
+| Field on a patch | The wave step on all contacts, the quiet state and the action unit, all supplied. The step is a declared time step. | A free massless quantum field in two dimensions of space and one of time. A classical field fits the readings of the reference law as well. | [Synthesis](../../flagship/from_observer_consensus_to_standard_physics.tex#L1003-L1037) |
+| Depth | Two compatible channels of one free field in the quiet state | A free field in three dimensions of space and one of time, and the observer's ball. Two such channels have not been found on the reference law. | [Synthesis](../../flagship/from_observer_consensus_to_standard_physics.tex#L1404-L1541) |
+| Gravity | A full boundary, with each joint record of ball and exterior counted once. Entropy plus area at its ceiling at fixed volume. The first law on the modular clock of the ball. | Stationarity and the Einstein relation in ten frames | [Synthesis](../../flagship/from_observer_consensus_to_standard_physics.tex#L1665-L1742) |
+| Particles | Localized excitations that persist, move and interact in observers' records on their clocks | Matter that sources that gravity | [Requirements, OPH-18](REQUIREMENTS.md#one-list-for-every-candidate) |
+
+The event-algebra theorems take the state, the question and the split between two readers as inputs ([closing remark](../../extra/machine_checked_finite_event_algebras.tex#L1235-L1237)). The first three rows and the counting half of the gravity row are statements about records and hold for classical values.
+
+## Mistakes that cost a search
+
+1. **Judging a law by what happens while the repair runs**: a wave that travels from sweep to sweep, a defect that hops once per sweep. Judge the settled records and what an observer reads on its own clock.
+2. **Reading a count of steps as time.**
+3. **Asking whether a law has a clock.** Every observer has one. Ask what the clock times: which records change with it, and whether the flow of a patch moves anything.
+4. **Asking that a supplied piece be derived.**
+5. **A law that runs forever or draws an earlier record again**, such as a bath or a constant retry rate.
+6. **A theorem for the wrong kind of repair.** The entropy inequality and the proved case of A3 belong to the conditional redraw. The repair that settles is a different map, and no theorem links the settled spheres of a law to that redraw. ([Lean](../../Lean/Thermodynamics/FiniteConditionalRepair.lean#L42-L45))
+7. **Expecting the event-algebra theorems to produce questions that exclude each other.** They take them as inputs.
+8. **Reporting a state, a wiring or a spectrum of the simulator as a result.** It is a diagnostic of the computation.
+
+## Checks before any larger run
+
+1. The complete port response (A1).
+2. Agreement on shared readings (A2).
+3. The entropy optimum under the agreed constraints (A3).
+4. **What the clock times.** Which records change along an observer's own count? Take the state of a patch as its table of expectations about the settled records. Does its modular flow move any reading? A state that is flat on the answers it allows generates the identity. ([Double Check](../archived_laws/double_check/README.md#why-nothing-interferes))

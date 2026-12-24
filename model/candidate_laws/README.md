@@ -2,6 +2,8 @@
 
 **One law must explain quantum measurement, force the gauge symmetry, and let observers recover quantum fields and curved 3+1D spacetime governed by Einstein gravity.** Start from what the same observers measure, compare and record on their own clocks after repair and delivery on a settled sphere.
 
+**Keep the whole theory in context.** A law has to fit all of OPH at once: what an observer is, what its records and its clock are, and what each theorem takes from a law. The papers and the proof library are too long to hold in mind during a search, and a search that loses them judges the state of the computation in place of the observers' records. [The frame a repair law has to fit](FRAME.md) is the short form. Keep it open while you design, run or grade a law.
+
 [One requirements list, starting with A1–A3](REQUIREMENTS.md) · [Default scorecard](SCORECARD.md) · [How to start a scorecard](../evaluation/README.md#one-scorecard-for-every-law)
 
 **Study the foundations before proposing a law.** Start with the [three premises](../../docs/BASIS.md#the-three-premises) and [what OPH already proves](REQUIREMENTS.md#what-oph-already-proves) about Lorentz symmetry, gauge forcing, holographic stationarity and quantum measurement. Explain what one primitive operation supplies for the complete port response, agreement on shared readings and constrained maximum randomness. Test the earliest doubtful implication before scaling up.

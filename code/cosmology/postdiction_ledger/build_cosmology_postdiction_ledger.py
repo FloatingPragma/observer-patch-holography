@@ -274,6 +274,7 @@ def derive_constants(
     a_ds = c**2 * math.sqrt(lambda_planck / 3.0)
     c_h0 = c * h0_si
     flagship_lambda = typed["flagship_lambda_planck_central_display"]
+    require(float(f"{lambda_planck:.3e}") == 1.089e-52, "current Planck table")
     digits = int(flagship_lambda["significant_digits"])
     require(
         float(f"{lambda_planck:.{digits - 1}e}") == float(flagship_lambda["value"]),
@@ -820,6 +821,7 @@ def dark_sector_rows(
         a0 = float(fit["a0_si_m_per_s2"])
         std = float(fit["galaxy_bootstrap_std_si_m_per_s2"])
         if upsilon == "0.5":
+            require(round(a0 / 1e-10, 2) == 1.16, "current full-RAR display")
             decimals = int(paper_display["decimals"])
             require(
                 round(a0 / 1e-10, decimals) == round(float(paper_display["value"]) / 1e-10, decimals)
@@ -889,6 +891,8 @@ def dark_sector_rows(
     by_fraction = {str(entry["deep_fraction_of_reference_a0"]): entry for entry in sweep}
     require(set(by_fraction) == {"0.3", "0.1", "0.03"}, "unexpected deep-regime fraction sweep")
     deep_display = typed["dark_matter_paper_deep_regime_a0_display"]
+    fitted = [float(v["a0_fixed_exponent_m_s2"]) / 1e-10 for v in sweep]
+    require((round(min(fitted), 2), round(max(fitted), 2)) == (0.84, 0.92), "current deep-regime range")
     for index, fraction_key in enumerate(("0.3", "0.1", "0.03")):
         entry = by_fraction[fraction_key]
         a0 = float(entry["a0_fixed_exponent_m_s2"])

@@ -1,0 +1,11 @@
+# Does closing three conditional comparisons leave a rotation?
+
+**2a · Observer measurements.** Use two tips at (6,0) on Fold. Each step prepares the spare by a one-tip question, joins by parity and releases the old sender. Use the actual signed answers to correct chart changes. At each step let q be the measured preparation sign times the measured parity. A closed branch has three equal q signs. Keep every other outcome in the joint table as well.
+
+Work in the XZ plane. In order use Z, (56,0,−33)/65 and (−1813,0,−516)/1885 for the comparison axes. Reverse the X components for a mirror test. The three receiver questions have positive transverse and longitudinal pairs (3,4)/5, (3,4)/5 and (585,928)/1097. These settings were chosen by rational arithmetic on the proposed response maps to make the filter on the scalar component close. The remaining rotation is the prediction. For a control retain the same axes and terminal controller and set all receiver pairs to (1,0).
+
+Use the positive orientation, its mirror, then the positive control. For each, prepare and read Z to X, X to Z, X to X, Z to Z and Y to Y, in that order. Use 4,096 releases per pair per size. Start at seeds 450000000 and 460000000 on 20 and 80 homes in consecutive blocks. Compare reversed service on the first release of each batch. Every home must agree on each answer.
+
+Predict a closed probability 1053/21940 on both active arms and 1/4 on the control. On the closed branches the positive means in the specified order must be 25424/54665, −25424/54665, 48393/54665, 48393/54665 and one. The mirror reverses the two off-diagonal signs. The control gives zero, zero, one, one, one. Use Hoeffding radii sqrt(log(12000)/(2n)) for the closure frequencies and sqrt(2 log(12000)/m) for the conditional means with m closures. This covers all 60 comparisons with simultaneous error at most 0.01 under independent ideal draws per setting. Fail if a predicted value is missed, a conditional mean is absent, any active off-diagonal interval includes zero, or either control cross reading excludes zero. Independently sum every positive branch of the public two-tip rule for all eight parity classes and compare to the predicted action.
+
+This programme tests the cone of response probabilities. Calling that cone the causal order of displacements would require additional measurements.

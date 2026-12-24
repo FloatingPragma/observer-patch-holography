@@ -201,6 +201,25 @@ External/source gates outside this bundle:
 11. Coupled-map extension of the joint `(P,N_CRC)` theorem, if OPH source work
    introduces cross-feedback between the local pixel and global capacity maps.
 
+## Conditional edge-capacity entropy theorem
+
+Issue #342 uses the [archived theorem and proof](https://github.com/FloatingPragma/observer-patch-holography/blob/4f6375439621936dd7f306f8797a5190ca472dd8/paper/archive/observer_patch_holography_as_string_vacuum_selector.tex#L932-L970)
+from the `archive-2026-12-17` tag. On the de Sitter static patch, assume that
+the capacity of the horizon records available to the observer equals the
+Gibbons–Hawking entropy. With horizon radius `R_dS` and Planck length
+`ell_P`, the area `A = 4 pi R_dS^2` gives the conditional relation
+`N_scr = A/(4 ell_P^2) = pi R_dS^2/ell_P^2`. For positive
+`rho = ell_P/R_dS`, the unique inverse is `rho = sqrt(pi/N_scr)`.
+
+The frozen certificate applies this inverse to the selected positive
+capacity. The identification with horizon entropy and the selection of a
+single capacity value are premises of this calculation. The formula alone
+cannot determine the physical capacity from observer records.
+
+The validator checks the frozen #342 certificate. The current verifier
+prints a conditional readback calculation under a newer schema. Keep this
+output separate so the archived evidence stays reproducible.
+
 ## Run validators
 
 From this directory:
@@ -216,7 +235,8 @@ python3 verify_issue_332_rg_naturality.py --check --output issue_332_rg_naturali
 python3 verify_issue_335_local_global_resonance.py --check --output certificates/R_local_global_hierarchy_resonance_closeout_335.json
 python3 verify_issue_337_electroweak_projection.py --check --output certificates/R_EW_tick_projection_certificate.json
 python3 verify_screen_sieve_theorem.py --check --output certificates/R_screen_sieve_icosahedral_certificate.json
-python3 verify_issue_342_readback_resolution.py --check --output certificates/R_readback_resolution_certificate.json
+python3 validators/validate_issue_342_readback_resolution.py certificates/R_readback_resolution_certificate.json
+python3 verify_issue_342_readback_resolution.py --check
 python3 verify_issue_343_m_rep_24.py --check --output certificates/R_m_rep_24_certificate.json
 python3 verify_issue_344_exact_capacity.py --check --output certificates/R_EW_global_capacity_certificate.json
 python3 verify_pixel_screen_resonance_summary.py --check --output certificates/R_pixel_screen_resonance_summary.json

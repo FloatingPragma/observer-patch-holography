@@ -16,6 +16,16 @@ A detector asks for one direction sign or the product of two signs. Its earlier 
 
 The [contest](law.py) makes a sign without drawing from a table of Born probabilities. The installed memory is substantial. Its sharp update has a quantum representation, and its selection argument needs extra assumptions about available comparisons and disturbance. The [derivation](QUANTUM.md) identifies them.
 
+## What sets the phase of a hand?
+
+In the [three-home experiment](transfer/RACE.md) two neighbours compare arrivals and a third keeps a direction. The frequency follows from the odds of a source sign. The [derivation](transfer/MODULAR.md) predicts the loss of contrast too. A separate [joint detector](transfer/PAIRS.md) reads one positive and three negative terms in the form on responses. Identifying these responses with spacetime intervals and comparing the hand to an independent clock remain open. Fold is a candidate. The final law has not been found.
+
+The [experiment index](transfer/README.md) includes the blind controls, the original missed rotation and its separate follow-up.
+
+## What geometry do the arrivals fix?
+
+With one home held out, the others [predict every group of arrivals](survey/ORDER.md) using opaque streams of signs. Two [separate counters](survey/README.md) recover the same angles in the strongest contrast between receivers and agree on all 800 held counts. The relative radii disagree before normalization. The resulting three-dimensional chart describes that signal. A physical metric and its relation to the clock hand remain open.
+
 ## What changes for an observer?
 
 At homes 2, 3 and 8, the first three signs leave a choice. The observers can read two ordinary directions or compare two parities of the same preparation. The [joint test](EXPERIMENTS.md) predicts a pair of negative signs one quarter of the time on two differently prepared mixtures. It predicts zero on either of two aligned controls. No randomized choice of the ordinary final readings reproduces all three rates.
@@ -23,6 +33,10 @@ At homes 2, 3 and 8, the first three signs leave a choice. The observers can rea
 The [one-seam programme](play.py) handles a general finite list of direction and parity questions. The [two-seam programme](relay.py) carries out a restricted sequence with just two surviving directions after the handoff. The tests compare their conditional answer laws, including unlikely branches. The latter programme has no general-purpose joint memory for arbitrary distant observers.
 
 [Return Vote](../../archived_laws/return_vote/README.md) generates its own questions around a closed corner. Fold supplies prepared directions, a marked encounter and registered questions. It earns its place here because a retained preparation supports a new measurement. Autonomous preparation, selection of the memory rule, physical currents, fields, clocks and gravity remain research questions. No spacetime dimension is inferred from the number of detector axes.
+
+## What survives a comparison?
+
+The [memory test](timing/MEMORY.md) replaces the disturbance optimization with a list of certain product readings under local rank and consistency assumptions. [Two prepared registers](timing/README.md) distinguish zero through four advances in groups of releases with the same number of questions. A [second exposure](timing/PULSE.md) reproduces the original delivery bytes until a half-strength probe separates it. These tests establish a count of triggered advances. The time between deliveries and the final law remain open.
 
 ## Reproduce
 

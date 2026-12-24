@@ -21,7 +21,7 @@ UNIT = 1 << BITS
 POLY_BITS = 96
 SCOPE = "RIGOROUS_FINITE_CHARGED_ACTION_TIME_TUBE__SUPPLIED_MODEL_PARAMETER"
 PARENT = "code/electromagnetism/runtime/whitney_charged_dynamics_receipt.json"
-PARENT_SHA256 = "bc41dbef7fc8f9c9835c3e1740c58bda8bb88d18d11663ab6ae7d8dc0f7c246d"
+PARENT_SHA256 = "19b15359f082b66e0137a3b0b3cbb7fcadf0a788e413cafd4453410598695796"
 COORDINATES = ["alpha","Re(C)","Im(C)","Re(b)","Im(b)",
                "p_Re(C)","p_Im(C)","p_Re(b)","p_Im(b)"]
 METHOD = {"name":"Picard inclusion and interval Taylor remainder",

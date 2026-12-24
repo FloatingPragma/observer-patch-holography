@@ -12,8 +12,8 @@ counterbounds, not a proposed physical replacement axiom.
 Read [the contract](CONTRACT.md), [the derivation](DERIVATION.md) and
 [the entropy-preserving replacement](BALANCED_REPLACEMENT.md) and
 [the full spectral completion](SPECTRAL_COMPLETION.md), then
-[the consumer audit](CONSUMERS.md). The paper appendix publishes the results;
-the original M1 theorems and their physical premise statuses are retained.
+[the consumer audit](CONSUMERS.md). This calculation preserves the physical
+assumptions of each claim in the archived comparison.
 
 ## Results
 
@@ -73,17 +73,28 @@ python -m m1_necessity.verify
 python -m pytest -q code/m1_necessity
 ```
 
-In the Lean project, `lake build Geometry.M1NecessityAxiomAudit` checks all
-17 public reductions and rejects both `sorryAx` and compiler-trusted proof
-axioms. The binary route subroutine and finite algebra are kernel checked;
-the universal stencil, continuum and spectral arguments are analytic proofs.
+The [finite reductions](lean/Geometry/M1Necessity.lean) and their
+[axiom audit](lean/M1NecessityAxiomAudit.lean) belong to this calculation.
+After building the Lean library, run `python tools/check_experiment_lean.py`
+from the repository root. The audit checks every public reduction and rejects
+both `sorryAx` and compiler-trusted proof axioms. Lean checks the binary
+route subroutine and finite algebra. The universal stencil, continuum and
+spectral arguments are analytic proofs.
+
+The two Lean files match the sources in
+[`Lean/Geometry` at `archive-2026-12-17`](https://github.com/FloatingPragma/observer-patch-holography/tree/archive-2026-12-17/Lean/Geometry).
+The [registry](inputs/claim_registry.yaml.gz) and
+[dependency graph](inputs/dependency_graph.json.gz) contain the complete
+[claim records from that archive](https://github.com/FloatingPragma/observer-patch-holography/tree/archive-2026-12-17/claims),
+compressed with gzip. The receipt binds the local files. The tests also
+check the original uncompressed digests. Verification needs no Git history.
 
 The committed receipt is a compact candidate certificate. Verification
 independently reconstructs the stencil with integer inequalities, executes
 outgoing graph updates (the producer gathers incoming parents), recounts cut
 pairs, checks moments and actual unstable Fourier modes, and executes every
 route with charged repeats and a boundary-tube check. It does not import the
-producer. CI runs the hostile controls on Linux.
+producer. The tests include controls that alter or remove evidence.
 
 The reference contains 298 routes (including repeated catalog targets), 2215
 charged route steps and six complete small graphs. The six baselines and

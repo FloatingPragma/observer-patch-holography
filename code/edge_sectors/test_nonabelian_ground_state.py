@@ -156,8 +156,9 @@ def test_paper_s3_identity_replays_from_original_character_hamiltonian():
     paper = (Path(__file__).resolve().parents[2]/"paper"/
              "deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex")
     text = " ".join(paper.read_text(encoding="utf-8").split())
-    assert r"x+12h-1-1/x-1/(24h+x)=0" in text
-    assert r"=\left(\frac{z-1}{z}\right)^2<1" in text
+    assert r"H(h)=\begin{pmatrix}0&0&-1\\0&24h&-1\\-1&-1&12h-1\end{pmatrix}" in text
+    assert r"x+12h-1=1/x+1/(24h+x)" in text
+    assert r"\frac{4\,p_{\mathrm{triv}}\,p_{\mathrm{sign}}}{p_{\mathrm{std}}^2} =\Bigl(\frac{z-1}{z}\Bigr)^2" in text
     for h in (.5, 1., 2., 5., 12., 100.):
         ctx, x, reference = _matrix_oracle(h)
         p = reference["probabilities"]
@@ -165,7 +166,7 @@ def test_paper_s3_identity_replays_from_original_character_hamiltonian():
         z = x+12*h
         ratio = p["sign"]/(p["std"]**2/(4*p["triv"]))
         assert abs(ratio-((z-1)/z)**2) < ctx.mpf(10)**-300
-        assert ratio < 1
+        assert ctx.mpf(1) / 4 < ratio < 1
 
 
 def test_public_s3_cli_keeps_signed_fit_and_tiny_nonzero_discrepancies():

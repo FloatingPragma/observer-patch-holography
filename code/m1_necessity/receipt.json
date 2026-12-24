@@ -3153,17 +3153,19 @@
   "schema": "oph-m1-necessity-v1",
   "sources": {
     "Lean/Geometry/FlatDiamondNormalization.lean": "28f2df01078762fc4e73a47ccc3678ffb3644a90486d6a9c1a5d5064f4b26d57",
-    "Lean/Geometry/M1Necessity.lean": "2b282b25fe3f82153d2780366b36e6eea8cd4f7685d0e08a9ebd15355062ff98",
-    "Lean/Geometry/M1NecessityAxiomAudit.lean": "41f1652a454b94dde7f3a198b4c45badba075a54d13f4ed5a23ac533c3c4f677",
     "code/m1_necessity/__init__.py": "a49a6656f96a30bd6343e498a0ca5302dae30515d4cf458d45c172933a0247ac",
-    "code/m1_necessity/audit.py": "02cb93d2f28874e48f61fbdd82b0e167f9ca1609564c810b5fec6cbf5c2dde10",
+    "code/m1_necessity/audit.py": "7b84a76ca6e83fe891484842e3bca6eb15fa8e8298a24154c66c6b7509bb0f54",
     "code/m1_necessity/balanced.py": "761bd21d8529d8ef4a114a8fc28d2794cbaff24993cf0074e148207f3a8975a3",
     "code/m1_necessity/balanced_check.py": "336f0d7002d70b31378e15efae865c540bd5c77ed5f8777c67b10fd69205200e",
     "code/m1_necessity/build.py": "02da13ead4ae1dda4bbce10d2d54fd3868e11a9c772675df85fedb8f85af9bd6",
-    "code/m1_necessity/check.py": "5b32a5391dbbdd4f2ea428b8913ff0f7359234757eaa675f85d40e49a42d26e3",
+    "code/m1_necessity/check.py": "b52bd7877e74a33848fc8b855935028f137184ffab6b8ed5a980fc73b042e3ca",
     "code/m1_necessity/consumers.json": "4a87088d7d58bd8a61a0d5560961bd5cf4f7c204776235e479d3848afddb181b",
     "code/m1_necessity/downstream.json": "55ecf3fb967547e25d66b260ee29378dd5d9b6fd65624dcc01d69cbc156bd505",
+    "code/m1_necessity/inputs/claim_registry.yaml.gz": "657537adf693c9c220bdd0898e3e8af68ce2605afcd8c743005fa60aea065b8d",
+    "code/m1_necessity/inputs/dependency_graph.json.gz": "1f85d5c46c91bcb96d2a5b7019babfff0456c4fb84b28ca097000f507c74e676",
+    "code/m1_necessity/lean/Geometry/M1Necessity.lean": "2b282b25fe3f82153d2780366b36e6eea8cd4f7685d0e08a9ebd15355062ff98",
+    "code/m1_necessity/lean/M1NecessityAxiomAudit.lean": "41f1652a454b94dde7f3a198b4c45badba075a54d13f4ed5a23ac533c3c4f677",
     "code/m1_necessity/model.py": "8193f1ebd30f00ee4ba5616839899b2dac86e6ee9ca2f3dfd71fe2022f65cb89",
-    "code/m1_necessity/verify.py": "c4cbff7d080f12acc26ff8722acf85b7487f65433ef8a2d467020ff9b75f434a"
+    "code/m1_necessity/verify.py": "566d5bf722d5ab70d1347922fcfa10840d1663d8693a86b5b319e8d29d9e0771"
   }
 }

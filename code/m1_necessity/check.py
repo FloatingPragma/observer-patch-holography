@@ -2,6 +2,7 @@
 
 from fractions import Fraction as F
 from itertools import product, permutations
+import gzip
 import hashlib
 import json
 
@@ -29,8 +30,10 @@ def no_duplicates(pairs):
 
 def strict_load(path):
     from pathlib import Path
-    return json.loads(Path(path).read_text(encoding="utf-8"), object_pairs_hook=no_duplicates,
-                      parse_constant=lambda x: (_ for _ in ()).throw(ValueError(x)))
+    reader = gzip.open if Path(path).suffix == ".gz" else open
+    with reader(path, "rt", encoding="utf-8") as source:
+        return json.load(source, object_pairs_hook=no_duplicates,
+                         parse_constant=lambda x: (_ for _ in ()).throw(ValueError(x)))
 
 
 def level(n):
