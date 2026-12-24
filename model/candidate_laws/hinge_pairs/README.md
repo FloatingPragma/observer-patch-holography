@@ -24,6 +24,8 @@ On fresh releases observers [recover the entire surface](RINGS.md) as a network 
 
 [After a home loses its reports](RETENTION.md), neighbours recover the part of its packet balance retained between deliveries. A separate account of every transfer agrees.
 
+[Six internal registers](MEMORY.md) suffice for the same packet replies at each home. The individual records exclude five for any fixed affine update with the current nine inputs.
+
 ## 1 · What is changed?
 
 On Hinge Corners, fixing the corner votes fixes the whole free transfer up to frame signs. An opening can change the launch but [cannot change that transfer](../hinge_corners/FREQUENCY.md#changing-the-source). Keep the same repair, contact signs, corner correspondence and initial count of writes on the two sides incident to each corner. Change what remains after a reversal.

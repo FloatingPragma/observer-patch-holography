@@ -16,7 +16,7 @@ On [two simultaneous switches](../hinge_pairs/SURVEY.md) every one of twenty rec
 
 [Arrival counts](../hinge_pairs/FRONTS.md) between distant rings are predictable from three senders. [The control](fronts.json) records an extra delivery in 72 directions per level.
 
-The [erasure test](../hinge_pairs/RETENTION.md) also recovers the [control balances](retention.json) from neighbouring receivers.
+The [erasure test](../hinge_pairs/RETENTION.md) also recovers the [control balances](retention.json) from neighbouring receivers. Each [control history](memory.json) also tests the [minimum affine memory](../hinge_pairs/MEMORY.md).
 
 ## 1 · What is changed?
 

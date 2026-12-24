@@ -24,7 +24,7 @@
 
 [Hinge Corners](hinge_corners/README.md) exchanges the readings of the three corners across a side. The same spatial comparison predicts sums and differences on regular patches. The lowest contrast frequency is visible on three spheres. Its spatial profile stays fixed. [Experiment scorecard](hinge_corners/SCORECARD.md)
 
-[Hinge Pairs](hinge_pairs/README.md) keeps two words per repair at each corner. One coefficient predicts both local and travelling signals. A single home reads two phases whose rates change by different factors. [Spatial comparisons](hinge_pairs/BALANCE.md) separate two patterns with equal frequencies. [Distant receivers](hinge_pairs/REMOTE.md) predict a threshold whose [phase slope](hinge_pairs/SPEED.md) differs from that of the sum. A [three-dimensional survey of switches](hinge_pairs/SURVEY.md) predicts shared placement frequencies when the panels keep the full counts. The mean position alone loses information. [Experiment scorecard](hinge_pairs/SCORECARD.md)
+[Hinge Pairs](hinge_pairs/README.md) keeps two words per repair at each corner. One coefficient predicts both local and travelling signals. A single home reads two phases whose rates change by different factors. [Spatial comparisons](hinge_pairs/BALANCE.md) separate two patterns with equal frequencies. [Distant receivers](hinge_pairs/REMOTE.md) predict a threshold whose [phase slope](hinge_pairs/SPEED.md) differs from that of the sum. In a [survey of switches](hinge_pairs/SURVEY.md) the two panels recover the same placement frequencies. Their three-dimensional mean position loses information. [Six internal numbers](hinge_pairs/MEMORY.md) per home suffice for the packet replies. [Experiment scorecard](hinge_pairs/SCORECARD.md)
 
 ### Leading research candidate · Fold
 
