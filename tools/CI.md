@@ -4,8 +4,8 @@ The model job allows 65 minutes for the full suite, including the complete archi
 
 - **`.github/workflows/ci.yml`** runs on every push to `main`, pull request and release tag.
   - `checks`: prose style, links, the custody of the frozen predictions, and the tests of the tools.
-  - `law`: the tests of the model: a fresh settlement of the eight stored runs of the Unison Spindle law, the reference
-    law, and the tests of the laws under investigation.
+  - `law`: the tests of the model: a fresh settlement of the stored runs of the repair law, the tests of the laws
+    under investigation and the replays of the archived laws.
   - `calculations` runs every test under `code/` with the pinned Python dependencies. The job allows 90 minutes.
     Each worker runs complete test files so calculations can reuse their module fixtures.
   - `papers`: builds every paper and the book and requires the committed PDFs to match.
@@ -27,17 +27,14 @@ python tools/refresh_paper_release.py --preview && python tools/build_book_pdf.p
 python tools/check_lean_library.py && (cd Lean && lake exe cache get && lake build)
 ```
 
-`python -m model` settles the eight stored runs of the Unison Spindle law (Levels 1 and 2) again by the law's own
-repair, through delivery and every seal, and compares them with the stored records. The integer history in `home.json`
-is the same on macOS and Linux for these runs and is compared byte for byte, with the integer receipts of home 0 and
-the last home. The
-floating-point arrays in `pass.npz` and `versions.npz` depend on the linear algebra library: Accelerate on macOS and
-OpenBLAS on Linux round differently. They are compared only with `--arrays` or where a stored run names the running
-platform, and the stored runs name none. CI therefore checks `home.json` and the integer receipts of all eight runs and
-no array bytes. `python -m model --full` adds the eight fresh Level 2 runs of the confirmation cohort.
+`python -m model` settles the four stored runs of the [repair law](../model/candidate_laws/janus/README.md) (20 and
+80 cells, seeds 321 and 881) again by the law's own repair, in three orders of ready work, and compares every book,
+clock and seal with the [stored records](../model/candidate_laws/janus/records/results.json). The law uses signs and
+integers only, so the comparison is exact on every platform.
 
 ## Replaying the original numerical operations
 
+The archived laws replay their sealed histories with the floating-point operations of the machine that wrote them.
 Before the model tests, prepare a separate checkout with Node 22.14 or later available.
 
 ```sh
@@ -47,11 +44,11 @@ git -C temp/replay-collider checkout --detach 5e1371f8276a9b01989c3dbc855c178da6
 export OPH_REPLAY_KERNEL="$PWD/temp/replay-collider/docs/kernel"
 ```
 
-The [archive arithmetic fixture](../model/candidate_laws/conftest.py) runs only where
-the test module requests it. It verifies the [kernel digest](../model/candidate_laws/unison_loom/archive_math.py)
+The [archive arithmetic fixture](../model/archived_laws/conftest.py) runs only where
+the test module requests it. It verifies the [kernel digest](../model/archived_laws/unison_loom/archive_math.py)
 before starting Node. The Collider supplies the operation order of the original NumPy and
 Accelerate build for port rotations, loop products and seam updates. In ordinary
-[Shuttle and Thread replays](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_shuttle/archive_draws.py),
+[archived replays](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_shuttle/archive_draws.py),
 NumPy and the Collider also draw the same normal errors from the same PCG64 state.
 The final state must agree exactly. Only the logarithm in the normal tail can change
 the accepted value. The replay rejects differences outside the tail or larger than
@@ -62,8 +59,8 @@ the same tests run with native NumPy. Different rounding can change later appoin
 the number of repairs and the seals. A native run with a different seal is a separate
 history. Keep the original digests for comparison.
 
-The native Relay, Knot, Clasp and Latch receipts also pin the Loom source
-files. The [receipt source identity check](../model/candidate_laws/unison_spindle/trial_booking.py)
+Four archived native receipt sets also pin the source files of the earlier
+control law. The [receipt source identity check](../model/archived_laws/unison_spindle/trial_booking.py)
 recognizes the original native identities of `connection.py` and `law.py`
 for their exact reviewed revisions after the portable replay adapter and
 optional control inputs were added. The original and reviewed native
@@ -72,7 +69,7 @@ implementations return identical complete settlements for Level 0 seeds
 use their actual SHA-256. The stored receipts
 retain their original source identities and their complete content hashes.
 
-The [Latch replay fixture](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_latch/conftest.py)
+One [archived replay fixture](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_latch/conftest.py)
 also selects the original arithmetic for complete settlements with ordinary
 and controlled draw streams. The [paired threshold replay](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_latch/light/reciprocal/conftest.py)
 checks the independently calculated detector rays against their recorded

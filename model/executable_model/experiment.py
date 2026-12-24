@@ -9,7 +9,6 @@ import runpy
 import sys
 
 from . import carrier, validation
-from . import run_unison
 
 CANDIDATES = Path(__file__).resolve().parents[1] / "candidate_laws"
 
@@ -17,12 +16,9 @@ CANDIDATES = Path(__file__).resolve().parents[1] / "candidate_laws"
 def candidates():
     """List entry points without executing contributors' code."""
     return sorted(
-        {name for name in run_unison.NAMES if (CANDIDATES / name).is_dir()}
-        | {
-            p.parent.name
-            for p in CANDIDATES.glob("*/runner.py")
-            if p.parent.name.isidentifier()
-        }
+        p.parent.name
+        for p in CANDIDATES.glob("*/runner.py")
+        if p.parent.name.isidentifier()
     )
 
 
@@ -93,12 +89,9 @@ def run(argv):
     inputs = dict(level=args.level, seed=args.seed, observer=args.observer)
     try:
         with redirect_stdout(sys.stderr):
-            if args.law in run_unison.NAMES:
-                result = run_unison.run(args.law, **inputs)
-            else:
-                board = carrier.federation(args.level)
-                validation.registered_seam_digest(board, args.level)
-                result = custom(args.law)(board, **inputs)
+            board = carrier.federation(args.level)
+            validation.registered_seam_digest(board, args.level)
+            result = custom(args.law)(board, **inputs)
         if not isinstance(result, dict) or not isinstance(result.get("records"), list):
             parser.error("return a dictionary with a 'records' list")
         payload = json.dumps(

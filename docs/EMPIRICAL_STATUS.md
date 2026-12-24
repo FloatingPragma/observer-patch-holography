@@ -45,7 +45,7 @@ DESI therefore asks for a stronger vacuum or a longer ruler.
 
 Status: a theorem with declared premises, the Level 202 sphere as input, the
 screen as horizon and a fixed screen count. No record of the reference law, the
-[Unison Spindle law](../model/candidate_laws/unison_spindle/README.md), reaches
+[Unison Spindle law](../model/archived_laws/unison_spindle/README.md), reaches
 Level 202, and the premise that the screen is a late observer's horizon is open on
 that law. A Level 202 slice of it is in preparation.
 

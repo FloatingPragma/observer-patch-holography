@@ -38,15 +38,15 @@ python -m model cosmology                                           # the values
 python -m pytest -q -n auto --dist loadfile model                   # every test of the laws and their readings
 ```
 
-The [Unison Spindle law](model/candidate_laws/unison_spindle/README.md) is the reference law of
-the model, and the [Unison Loom law](model/candidate_laws/unison_loom/README.md) is its control. The
+The [Unison Spindle law](model/archived_laws/unison_spindle/README.md) is the reference law of
+the model, and the [Unison Loom law](model/archived_laws/unison_loom/README.md) is its control. The
 two differ only in the free turn of each home's hand. Other laws are under investigation. The final
 law, the one that unifies the theory and discharges all premises, has not been found. The search
 for that law is work in progress. The law's page explains it, and each reading holds its counts,
 the program that produced it and a test. The stored runs settle eight complete spheres of 80 and
 320 homes. `python -m model` compares their integer histories byte for byte; the floating-point
 arrays depend on the linear algebra library and match byte for byte on macOS with Accelerate
-(`python -m model --arrays`). Their files lie in the law's `records/` folder, bound by its [manifest](model/candidate_laws/unison_spindle/manifest.json).
+(`python -m model --arrays`). Their files lie in the law's `records/` folder, bound by its [manifest](model/archived_laws/unison_spindle/manifest.json).
 
 ## The calculations behind the papers
 

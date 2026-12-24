@@ -6,5 +6,5 @@ them all. The predictions in plain words are on the
 [prediction page](../docs/FROZEN_PREDICTION_LADDER.md).
 
 The readings of the model lie with its reference law, the
-[Unison Spindle law](../model/candidate_laws/unison_spindle/README.md), and its control, the
-[Unison Loom law](../model/candidate_laws/unison_loom/README.md).
+[Unison Spindle law](../model/archived_laws/unison_spindle/README.md), and its control, the
+[Unison Loom law](../model/archived_laws/unison_loom/README.md).

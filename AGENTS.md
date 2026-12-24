@@ -6,7 +6,7 @@
 
 **Cosmology starts with what a late observer measures today.** Keep three histories distinct. The **repair history** includes events that may precede the observer’s emergence. The **observer’s history** contains the measurements and comparisons it records on its own clock, including any traces of those earlier events. A **cosmological history** is an effective reconstruction that explains those readings and predicts others. OPH has no global clock that turns repair order into cosmic time.
 
-The repository holds the reference law of OPH, the [Unison Spindle law](model/candidate_laws/unison_spindle/README.md), its control, the [Unison Loom law](model/candidate_laws/unison_loom/README.md), the research archive, the papers, the proofs they use and the book. Read the [README](README.md) for the story and the [basis](docs/BASIS.md) for the premises, the support and what would refute them.
+The repository holds the reference repair law of OPH, [Janus](model/candidate_laws/janus/README.md), the research archive, the papers, the proofs they use and the book. Read the [README](README.md) for the story and the [basis](docs/BASIS.md) for the premises, the support and what would refute them.
 
 ## The law search
 
@@ -14,7 +14,7 @@ The repository holds the reference law of OPH, the [Unison Spindle law](model/ca
 
 **One law must derive quantum measurement, gauge symmetry, relativistic 3+1D geometry and Einstein gravity from the same observer records.** Screen candidate laws against A1–A3 first. Begin with the smallest proof or observation that could exclude a proposal. Reuse proved consequences on the same law. Follow the [common requirements](model/candidate_laws/REQUIREMENTS.md). Use the [default scorecard](model/candidate_laws/SCORECARD.md) for each candidate and [check it](model/evaluation/README.md#one-scorecard-for-every-law) whenever a requirement changes. State which repair operations, randomness, settings and calibrations are supplied. A supplied reading leaves its emergence open. Close the shared foundations and all four results together before assessing that law against all 31 OpenWave criteria. Preserve earlier measurements and their scope.
 
-The reference law is Unison Spindle, and Unison Loom is its control. The two differ only in the free turn of the hand. Loom turns the group of two levels by one phase, and Spindle turns the whole five-level hand at two rates, so one Spindle sign carries two clock frequencies. On the same booking every record that does not involve the hand is identical. The [archive](model/archived_laws/README.md) preserves the earlier trials with their original scope. Spindle and Loom yield effective field readings. The three-dimensional reconstruction with gravity remains conditional, and holographic decoding into three dimensions is open. Use de Sitter for the vacuum case or as a comparison. A complete law must settle the sphere and discharge every needed premise from observers’ own repair records on the same construction.
+The reference repair law is Janus. One neighbour asks for a direction, the other checks its previous direction and the request against one private reference direction and reports both signs, and the questioner confirms or reverses the request. Both keep the whole exchange, and sealed records spread until every home holds every seal. Its [scorecard](model/candidate_laws/janus/SCORECARD.md) gives what the records establish and what stays open: every schedule gives the same books, the tested questions have qubit odds under a supplied reference draw, the order of the records admits a curved 3+1D realization, and clocks, a moving particle and gravity are open. In public text call it "the repair law" and name Janus only where the text explains what the repair law is. The [archive](model/archived_laws/README.md) preserves the earlier trials with their original scope. Use de Sitter for the vacuum case or as a comparison. A complete law must settle the sphere and discharge every needed premise from observers’ own repair records on the same construction.
 
 Keep the code, records and evidence of each law in its own folder. A reading belongs to the law whose records produced it. Say on every surface that presents the executable model which law it ran and that the final law has not been found.
 
@@ -51,11 +51,11 @@ In the Level 202 slice, call the central receiver **observer 0**. Its first home
 
 ## Records and simulator
 
-Use the settled spheres of the Unison Spindle law for readings of the reference law, with the Loom records at the same bookings as the control. Check the run manifest and cite its SHA-256 with the preparation and observer address. [Manifest](model/candidate_laws/unison_spindle/manifest.json) · [Replay guide](model/candidate_laws/unison_spindle/README.md#replay)
+Use the stored runs of the repair law for its readings. `python -m model` settles them again and compares the books, clocks and seals. Cite the preparation (size, seed, order of ready work) and the observer address. [Stored runs](model/candidate_laws/janus/records/results.json) · [Run guide](model/candidate_laws/janus/README.md#run-from-the-repository-root)
 
 Attribute a reading to an observer only when it is computed from packets that named homes received on a sphere the law's own repair settled. A result that needs a twin run with identical noise, a model covariance or the simulator state is a calculation on the law and is labelled as one.
 
-The [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider) is the simulator. Its kernel reproduces the Python records of the reference law byte for byte. Run new experiments there and save their replays. Distinguish an original detector record from a fresh experiment on a replica at the same booking.
+The [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider) is the simulator. Its kernel reproduces an earlier, archived law and has no kernel for the repair law yet. Label any Collider reading with the law that produced it. Distinguish an original detector record from a fresh experiment on a replica at the same booking.
 
 Double-check an exclusion with an independent derivation, implementation or detector control. State precisely which preparation, symmetry sector, observable and calibration it excludes. Keep hypotheses tied when the observer records cannot distinguish them.
 
@@ -87,7 +87,7 @@ Level 202 is part of the OPH architecture, and its size belongs to premise A1. T
 
 ## Tracking progress
 
-The [chain on the reference law](model/candidate_laws/unison_spindle/CHAIN.md) states what its records support, step by step, the [law's page](model/candidate_laws/unison_spindle/README.md) gives each result with its test design, and the [premises](model/archived_laws/unison/PREMISES.md) of the family list what the construction supplies. The open premises of the theorems are listed in the [basis](docs/BASIS.md#open-premises).
+The [scorecard of the repair law](model/candidate_laws/janus/SCORECARD.md) states what its records support, row by row, and [the rule](model/candidate_laws/janus/SPEC.md) lists what the construction supplies. The open premises of the theorems are listed in the [basis](docs/BASIS.md#open-premises).
 
 When a result changes the standing of a row, update its assessment in the same change. A result on a supplied apparatus, schedule or preparation makes a derivable premise Partial.
 

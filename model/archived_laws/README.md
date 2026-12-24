@@ -16,6 +16,14 @@ The five packages in the table, [Rays](#rays-marked-laps), [Return Vote](#return
 | [Interval Echo](interval_echo/README.md) · [Scorecard](interval_echo/SCORECARD.md) | A memory on each seam changes when loads are repaired. The [union experiment](../experiments/interval_echo_consensus/inventory_effects/README.md#L32) compared combined outcomes. | The test supplies trace weights. The existing OpenWave baseline keeps its original scope. |
 | [Mamenas–Visser](mamenas_visser/README.md) · [Scorecard](mamenas_visser/SCORECARD.md) | A port records a sector while a phase turns within it. The [port experiment](../experiments/mamenas_visser_family_measurements/gauge_symmetry/README.md#L13) resolved twelve response directions. | That resolution required an extra reference. |
 
+### Unison Spindle and Unison Loom
+
+[Spindle](unison_spindle/README.md) · [Spindle scorecard](unison_spindle/SCORECARD.md) · [Loom](unison_loom/README.md) · [Loom scorecard](unison_loom/SCORECARD.md) · [Theorem and evidence table](unison_spindle/CHAIN.md)
+
+Archived on 24 December 2026, when [Janus](../candidate_laws/janus/README.md) became the reference repair law. Spindle samples the probabilities of its five-level hand from a supplied quantum readout, and the load it repairs ignores the field it records. Its scorecard leaves free matter motion and its relation to the gauge and gravitational readings open. Every result on the two pages belongs to these laws and their stored spheres. None of them is a result of the repair law.
+
+Neighbours balance loads of zero, one or two units across each seam. On Spindle a fair coin made of two noisy readings of one field component settles an odd unit, and every home carries a five-level hand that it reads when its load changes. Loom differs only in the free turn of that hand and serves as its control. Eight settled spheres of 80 and 320 homes are stored with their [manifest](unison_spindle/manifest.json), and `python -m pytest model/archived_laws/unison_spindle` settles them again. The pages record a vacancy that observers follow over three active writes, field readings that distinguish a transfer from its removal, and a closed route that restores every load while the recorded field can draw unbounded work. The Collider's kernel and the Universes runs reproduce Spindle.
+
 ### Return Vote
 
 [Law](return_vote/README.md) · [Scorecard](return_vote/SCORECARD.md) · [Original release](https://github.com/FloatingPragma/observer-patch-holography/tree/3341aed7f95614df7cb30467a2765583c32fd956/model/candidate_laws/return_vote)
@@ -74,7 +82,7 @@ Double Check reads the repair law as error correction on the holographic screen.
 
 [Experiment](spindle_projection/README.md) · [Scorecard](spindle_projection/SCORECARD.md) · [Wait test](spindle_projection/WAIT.md) · [Original release](https://github.com/FloatingPragma/observer-patch-holography/tree/5e5642ef08fb95c30c357bba9e649cfecbde0f24/model/candidate_laws/spindle_projection)
 
-A memory experiment on [Unison Spindle](../candidate_laws/unison_spindle/README.md). Spindle Projection keeps the measured component of a travelling hand. Later signs distinguish it from a fixed replacement at each receiving address. The wait test separates turning between reads from turning only on a read, even with an unknown output at the first positive. The experiment supplies the sharp measurement and its update. Spindle's [crossing phase](../candidate_laws/unison_spindle/crossing_phase/README.md) reads the ordinary arms of this experiment through the original import path.
+A memory experiment on [Unison Spindle](../archived_laws/unison_spindle/README.md). Spindle Projection keeps the measured component of a travelling hand. Later signs distinguish it from a fixed replacement at each receiving address. The wait test separates turning between reads from turning only on a read, even with an unknown output at the first positive. The experiment supplies the sharp measurement and its update. Spindle's [crossing phase](../archived_laws/unison_spindle/crossing_phase/README.md) reads the ordinary arms of this experiment through the original import path.
 
 ### Spindle Contest
 

@@ -9,8 +9,8 @@ each result requires.
 
 The Unison family of [repair laws](../model/candidate_laws/README.md) is the leading candidate
 family. Its reference law is the
-[Unison Spindle law](../model/candidate_laws/unison_spindle/README.md), which the executable model
-runs, and its control is the [Unison Loom law](../model/candidate_laws/unison_loom/README.md); the
+[Unison Spindle law](../model/archived_laws/unison_spindle/README.md), which the executable model
+runs, and its control is the [Unison Loom law](../model/archived_laws/unison_loom/README.md); the
 two differ only in the free turn of each home's hand. In these laws observers reconstruct
 effective field descriptions of their own records, a three-dimensional reconstruction with
 gravity is shown only conditionally, and holographic decoding into three dimensions is work in
@@ -30,7 +30,7 @@ the theorem or physical carrier named by that branch.
 
 | Surface | What to inspect |
 | --- | --- |
-| [`../model/candidate_laws/unison_spindle/`](../model/candidate_laws/unison_spindle/README.md) | The executable model: the Unison Spindle law, its settled spheres and the journals that named homes receive |
+| [`../model/candidate_laws/unison_spindle/`](../model/archived_laws/unison_spindle/README.md) | The executable model: the Unison Spindle law, its settled spheres and the journals that named homes receive |
 | [`../model/candidate_laws/contrast_memory_spherical_v1/`](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/contrast_memory_spherical_v1/README.md) | The contrast-memory comparison law: the binding theorem, particle stability on agreed records, bound objects, port response and the unrecovered collar |
 | [`consensus/`](consensus/) | Finite patch-net repair, schedule independence, and reference-architecture benchmarks |
 | [`geometry/`](geometry/) | Screen incidence, modular clocks, event reconstruction, causal cones, and Einstein-branch receipts |

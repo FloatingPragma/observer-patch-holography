@@ -1,7 +1,7 @@
 # Can an observer predict a second sign after a move?
 
 The final law is unknown. Test one change to the memory of
-[Spindle](../../candidate_laws/unison_spindle/README.md). Keep the binary effects
+[Spindle](../unison_spindle/README.md). Keep the binary effects
 and every contact. After either sign retain the normalized
 component in its subspace, including during delivery. The
 positive space has rank one. The negative space has rank four.
@@ -55,7 +55,7 @@ a control. No hand sign at report two may enter a forecast.
    100000 cells, bounding each cell by its harmonic derivative.
    Keep every connected component. Compare with the independent
    field reading from both loop magnitudes at the same bookings,
-   using the fixed [method](../../candidate_laws/unison_spindle/relative_orientation/STEP_PLAN.md).
+   using the fixed [method](../unison_spindle/relative_orientation/STEP_PLAN.md).
    The opening turn, contact calibration, generator and link
    evolution remain supplied.
 4. Predict before the second settings. Use all homes whose three

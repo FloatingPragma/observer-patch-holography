@@ -16,7 +16,7 @@ and the final OPH law remain open.
 
 ## 1 · Substrate
 
-[Unison Spindle](../../candidate_laws/unison_spindle/README.md) records the first
+[Unison Spindle](../unison_spindle/README.md) records the first
 sign after a trip and then prepares a fresh hand. The trip can
 affect that sign. Its incoming phase cannot pass through this
 reset in the hand itself. Spindle Projection keeps the measured
@@ -124,7 +124,7 @@ count as a second independent panel.
 | First negative, crossed again | 0.3104 to 0.3716 |
 | First negative, unknown relative phase per parity | 0.1120 to 0.5000 |
 
-The [loop comparison](../../candidate_laws/unison_spindle/relative_orientation/STEP_PLAN.md)
+The [loop comparison](../unison_spindle/relative_orientation/STEP_PLAN.md)
 uses no hand signs. It finds a common product from 0.10257
 to 0.12041, using each matched ordinary history once. The
 sign comparisons vary only the turn after the first arrival.

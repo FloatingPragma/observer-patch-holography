@@ -21,7 +21,7 @@ The checker compares the wording and order of the public table with the default,
 [Duet's evaluator](../archived_laws/duet/evaluate_law.py) uses the [shared checks](evaluate.py)
 to verify its evidence and generate `EVALUATION.json` and [the scorecard](../archived_laws/duet/SCORECARD.md).
 Edit the `oph` section of [its assessment](../archived_laws/duet/assessment.json) for assessments by checklist ID. Run `python -m model.candidate_laws.duet.evaluate_law --write` to regenerate both files.
-For [Unison Spindle](../candidate_laws/unison_spindle/README.md), `python -m model` settles its stored runs again
+For the [repair law](../candidate_laws/janus/README.md), `python -m model` settles its stored runs again
 and compares them with the records.
 
 ```sh

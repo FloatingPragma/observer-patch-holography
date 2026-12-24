@@ -4,7 +4,7 @@
 the last home compare which detectors fired and which of two opening
 readings was larger. In [Unison Arc](round_screen/spectra/identification/CHARGE_IDENTITY.md)
 this determines a complete charge map by the eighth write on each of
-the twelve spheres at levels 2 to 4. In [Loom and Spindle](../../candidate_laws/unison_spindle/CHARGE_IDENTITY.md)
+the twelve spheres at levels 2 to 4. In [Loom and Spindle](../unison_spindle/CHARGE_IDENTITY.md)
 five opening writes suffice on all eight matched pairs. The receivers
 can also forecast the next map. An unidentified tag carried by a charge
 can have several possible origins even with every transfer in view.
@@ -12,7 +12,7 @@ Spindle is the reference law. Loom is its control.
 The final law has not been found.
 
 [Reader](charge_paths.py) · [Local implications in Lean](ChargePaths.lean)
-· [Contact order](charge_modes.py) · [Independent enumeration](../../candidate_laws/unison_spindle/test_charge_identity.py)
+· [Contact order](charge_modes.py) · [Independent enumeration](../unison_spindle/test_charge_identity.py)
 
 ## 1 · What is hidden
 
@@ -122,8 +122,8 @@ contacts alone gives exactly the original forecast.
 
 ## 2b · Can the field accelerate this track?
 
-In [Arc](candidate.py) and [Loom](../../candidate_laws/unison_loom/law.py), including
-[Spindle's change of hand](../../candidate_laws/unison_spindle/law.py), the two openings
+In [Arc](candidate.py) and [Loom](../unison_loom/law.py), including
+[Spindle's change of hand](../unison_spindle/law.py), the two openings
 share the same directed field value. Fix the partner order, initial loads
 and the difference of the two detector errors at each contact. Adding
 any common field shift to both readings leaves their ordering unchanged.
