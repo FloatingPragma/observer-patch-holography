@@ -4,12 +4,13 @@ Covers a synthetic fixture with known a0 and known noise (recovery inside
 the reference contours plus a deliberately limited regression sanity check),
 mutation guards for a
 flipped baryonic subtraction sign, a shifted deep cut, a wrong mass-to-light
-convention, and a broken covariance block, and byte verification of the
-committed receipt through the producer replay and the independent verifier.
+convention, and a broken covariance block. Check the published receipt digest
+and replay its numbers through the producer and the independent verifier.
 """
 
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 import subprocess
@@ -120,18 +121,45 @@ def synthetic_tables(
 
 
 # ---------------------------------------------------------------------------
-# Receipt byte verification.
+# Receipt custody and numerical replay.
 
 
 def test_committed_receipt_matches_code(result: dict) -> None:
     committed_bytes = mod.RECEIPT_PATH.read_bytes()
-    assert mod.canonical_json(result).encode("utf-8") == committed_bytes
+    assert hashlib.sha256(committed_bytes).hexdigest() == independent.RECEIPT_SHA256
     receipt = json.loads(committed_bytes)
+    assert mod.canonical_json(receipt).encode("utf-8") == committed_bytes
+    assert independent.replay_difference(receipt, json.loads(mod.canonical_json(result))) is None
     assert receipt["schema"] == mod.SCHEMA
     assert receipt["physical_claim"] is False
     assert receipt["source_derived_output"] is False
     assert receipt["seen_data_postdiction"] is True
     assert receipt["seed"] == mod.SEED
+
+
+def test_portable_replay_keeps_small_scales_and_discrete_results():
+    compare = independent.replay_difference
+    scale = 7.960901445044035e-11
+    row = {"a0_m_s2": [scale], "rho": 0.2, "objective_min_grid_index": 177,
+           "contour95_pinned_at_grid_boundary": [False, False]}
+    assert compare(row, dict(row, a0_m_s2=[7.960901445043936e-11])) is None
+    for bad in (0.0, scale * 1.00000001, math.inf, math.nan):
+        assert compare(row, dict(row, a0_m_s2=[bad])) is not None
+    for change in (dict(rho=math.nextafter(0.2, 1.0)), dict(a0_m_s2=[]),
+                   dict(objective_min_grid_index=178), dict(objective_min_grid_index=177.0),
+                   dict(contour95_pinned_at_grid_boundary=[False, 0]), dict(extra=0)):
+        assert compare(row, dict(row, **change)) is not None
+
+
+def test_altered_receipt_is_rejected_even_within_replay_tolerance(tmp_path, monkeypatch, capsys):
+    receipt = json.loads(mod.RECEIPT_PATH.read_bytes())
+    row = receipt["misfit_statement"]["observed"]["deep_f_0p3"][1]
+    row["reduced_chi2_dof_full_nuisance"] = math.nextafter(row["reduced_chi2_dof_full_nuisance"], 0.0)
+    path = tmp_path / "changed.json"
+    path.write_bytes(mod.canonical_json(receipt).encode("utf-8"))
+    monkeypatch.setattr(sys, "argv", ["verify", "--receipt", str(path)])
+    assert independent.main() == 1
+    assert "digest changed" in capsys.readouterr().out
 
 
 def test_independent_verifier_passes() -> None:
@@ -148,8 +176,6 @@ def test_independent_verifier_passes() -> None:
 def test_receipt_pins_the_snapshot_digest(result: dict) -> None:
     # The digest pins the snapshot bytes the numbers were computed from; it
     # does not authenticate provenance or custody of the snapshot itself.
-    import hashlib
-
     data = HERE.parent / "data"
     expected = hashlib.sha256(
         (data / "table1.dat").read_bytes() + (data / "table2.dat").read_bytes()
@@ -197,8 +223,6 @@ def test_corrected_snapshot_has_connected_sublevel_sets(result: dict) -> None:
 
 
 def test_historical_receipt_is_preserved_and_linked(result: dict) -> None:
-    import hashlib
-
     historical = HERE / "runtime" / "joint_likelihood_receipt.json"
     assert hashlib.sha256(historical.read_bytes()).hexdigest() == (
         "6c74e6777b0b4752ec173c364907dfafba02a3669741af5421d098aac14d088b"

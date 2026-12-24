@@ -1,0 +1,90 @@
+{
+  "calibration": {
+    "frame": 106,
+    "sha256": "5d35d3f361c041b02b6ed110fc25a7d974e2c40b412c9be59a8b66bd4058c45f",
+    "registrations": 1,
+    "anchors": [
+      4095,
+      3163,
+      3239
+    ],
+    "shared": [
+      [
+        0,
+        [
+          1,
+          1
+        ]
+      ]
+    ],
+    "local": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "homes": [
+    3235,
+    3411,
+    3747,
+    4095,
+    3163,
+    3751,
+    3667,
+    4027,
+    3955,
+    3419,
+    3239,
+    3899,
+    3675,
+    3891,
+    3155,
+    3963,
+    3495,
+    4019,
+    3491
+  ],
+  "test": {
+    "frame": 3,
+    "sha256": "f3540b046673863ce2672198f59605720c60f6e0409b17eeac09321d4f348dfa",
+    "scores": {
+      "withheld": 304,
+      "withheld_right": 304,
+      "swapped_match": 35,
+      "scalar_match": 361,
+      "eligible": 270,
+      "known_parity": 270,
+      "both_parities": 270,
+      "ambiguous": 0,
+      "wrong": 0,
+      "short_accept": 0,
+      "anchor": 57,
+      "anchor_right": 57
+    }
+  },
+  "aliases": {
+    "frame": 247,
+    "sha256": "d2775adb01cc159d74eb6627be3696841b74e1c6d912f5135477154b4ae23cdc",
+    "scores": {
+      "vectors": 16,
+      "resolved": 8,
+      "same_sum": 8
+    }
+  }
+}

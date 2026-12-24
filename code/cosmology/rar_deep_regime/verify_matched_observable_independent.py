@@ -10,11 +10,10 @@ verbatim as the committed record they quote), serializes the result as
 canonical JSON (sorted keys, two-space indent, trailing newline), and
 byte-compares it against ``runtime/matched_observable_receipt.json``.
 
-Byte equality of floating-point output requires the same arithmetic
-evaluation order as the producer contract; the formulas below fix that
-order.  The verification therefore certifies that the committed receipt is
-exactly the declared computation on the committed snapshot bytes, replayed
-by code written separately from the producer.
+The receipt itself must match its published digest. On a different math
+library the bounded log fit can move by a few parts in a trillion. Compare
+the fitted values and their derived statistics to one part in a billion
+with no absolute floor. Inputs, counts, keys and verdicts stay exact.
 
 What is not proved here.  Replay equality does not authenticate provenance
 or custody of the snapshot, does not make the diagnostic a likelihood, and
@@ -35,8 +34,21 @@ import numpy as np
 from scipy import optimize
 
 HERE = Path(__file__).resolve().parent
+if __name__ == "__main__":
+    sys.path.insert(0, str(HERE.parents[1]))
+from cosmology.rar_deep_regime.replay_checks import first_difference as compare_json  # noqa: E402
+
 DATA = HERE / "data"
 RECEIPT_PATH = HERE / "runtime" / "matched_observable_receipt.json"
+RECEIPT_SHA256 = "11774ce1fe1e6475ad50d75ef9d0f10d5f36f9f307e55b1671b660efd81066f5"
+FIT_RTOL = 1e-9
+# Keep declared cuts, reference scales and quoted mixed-proxy numbers exact.
+FIT_FIELDS = frozenset({
+    "a0_m_s2", "a0_inverse_variance_weighted_m_s2", "a0_same_radius_mass_variant_m_s2",
+    "a0_unweighted_log_mean_m_s2", "median_propagated_sigma_log10_dex", "scatter_dex",
+    "channel_a_common_a0_m_s2", "channel_b_common_a0_m_s2", "log10_ratio_95pct",
+    "point_log10_ratio_b_over_a", "displacement_removed_dex", "matched_point_log10_ratio",
+})
 MIXED_PROXY_RECEIPT = HERE / "receipts" / "sparc_deep_regime_diagnostic.json"
 
 # Physical and convention constants, restated independently of the producer.
@@ -591,30 +603,8 @@ def compute() -> dict[str, Any]:
     }
 
 
-def first_difference(a: Any, b: Any, path: str = "$") -> str | None:
-    if type(a) is not type(b):
-        return f"{path}: type {type(a).__name__} vs {type(b).__name__}"
-    if isinstance(a, dict):
-        for key in sorted(set(a) | set(b)):
-            if key not in a:
-                return f"{path}.{key}: only in receipt"
-            if key not in b:
-                return f"{path}.{key}: only in recomputation"
-            found = first_difference(a[key], b[key], f"{path}.{key}")
-            if found:
-                return found
-        return None
-    if isinstance(a, list):
-        if len(a) != len(b):
-            return f"{path}: length {len(a)} vs {len(b)}"
-        for i, (x, y) in enumerate(zip(a, b)):
-            found = first_difference(x, y, f"{path}[{i}]")
-            if found:
-                return found
-        return None
-    if a != b:
-        return f"{path}: {a!r} vs {b!r}"
-    return None
+def first_difference(a: Any, b: Any) -> str | None:
+    return compare_json(a, b, rel_tol=FIT_RTOL, fields=FIT_FIELDS)
 
 
 def main() -> int:
@@ -622,13 +612,19 @@ def main() -> int:
     ap.add_argument("--receipt", type=Path, default=RECEIPT_PATH)
     args = ap.parse_args()
     committed = args.receipt.read_bytes()
+    digest = hashlib.sha256(committed).hexdigest()
+    if digest != RECEIPT_SHA256:
+        print("FAIL: the committed receipt digest changed")
+        return 1
     fresh_obj = compute()
     fresh = (json.dumps(fresh_obj, indent=2, sort_keys=True) + "\n").encode("utf-8")
     if fresh == committed:
-        digest = hashlib.sha256(committed).hexdigest()
         print(f"PASS: byte-identical recomputation, sha256 {digest}")
         return 0
-    diff = first_difference(json.loads(committed), fresh_obj)
+    diff = first_difference(json.loads(committed), json.loads(fresh))
+    if diff is None:
+        print(f"PASS: portable replay at relative tolerance {FIT_RTOL}, sha256 {digest}")
+        return 0
     print(f"FAIL: recomputation differs from receipt at {diff}")
     return 1
 

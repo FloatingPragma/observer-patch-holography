@@ -1,11 +1,13 @@
-"""Check direct M1 consumer coverage against the current canonical registry."""
+"""Check M1 consumer coverage against the registry at archive-2026-12-17."""
 
 import hashlib
 from pathlib import Path
 
 from .check import canonical, require, strict_load
 
-ROOT = Path(__file__).resolve().parents[2]
+INPUTS = Path(__file__).resolve().parent / "inputs"
+REGISTRY = INPUTS / "claim_registry.yaml.gz"
+GRAPH = INPUTS / "dependency_graph.json.gz"
 KEYS = {"declared_golden_source_population_read_law_clock_and_count_measure",
         "M1_full_family_read_feedback_and_routing",
         "declared_metric_coarsening_voronoi_kernel_scalar_action",
@@ -22,7 +24,7 @@ OWN = {"OPH-M1-SPARSE-CAUSAL-COUNT-REPLACEMENT", "OPH-M1-CUT-OBSERVABLE-NONUNIVE
 
 def consumer_audit(registry=None, inventory=None):
     if registry is None:
-        registry = strict_load(ROOT/"claims/claim_registry.yaml")
+        registry = strict_load(REGISTRY)
     if inventory is None:
         inventory = strict_load(Path(__file__).with_name("consumers.json"))
     require(canonical(inventory) == canonical(EXPECTED), "consumer disposition mismatch")
@@ -37,8 +39,8 @@ def consumer_audit(registry=None, inventory=None):
 
 
 def downstream_audit(registry=None, graph=None, expected=None):
-    if registry is None: registry=strict_load(ROOT/'claims/claim_registry.yaml')
-    if graph is None: graph=strict_load(ROOT/'claims/dependency_graph.json')
+    if registry is None: registry=strict_load(REGISTRY)
+    if graph is None: graph=strict_load(GRAPH)
     if expected is None: expected=strict_load(Path(__file__).with_name('downstream.json'))
     reached=set(EXPECTED)
     while True:

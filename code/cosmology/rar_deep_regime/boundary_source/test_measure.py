@@ -5,6 +5,8 @@ import json
 import numpy as np
 from scipy.integrate import quad
 
+from cosmology.rar_deep_regime.replay_checks import check_replay, pinned_json
+
 from .distance import coarse_tv_envelope, run as distance_run
 from .measure import run, scores
 from .source import AREA_UNITS, HERE, THRESHOLD_MAX, rebin, shell_factor, variation
@@ -91,9 +93,10 @@ def test_held_labels_cannot_change_gain_or_prediction():
 
 def test_receipts_and_measurement_units():
     receipt = run()
-    assert json.loads(json.dumps(receipt)) == json.loads(
-        (HERE / "results.json").read_text()
-    )
+    check_replay(pinned_json(
+        HERE / "results.json",
+        "ed6886a3b40eb5f95d82ad05bd01c572243e898130d2912443eefe4b66200dd8",
+    ), receipt)
     assert len(receipt["train"]) == len(receipt["held"]) == 5
     assert set(receipt["train"]).isdisjoint(receipt["held"])
     assert all(
@@ -101,7 +104,10 @@ def test_receipts_and_measurement_units():
     )
     assert set(receipt["pair_high_low"]) == {"NGC3198", "NGC3521"}
     dist = distance_run()
-    assert dist == json.loads((HERE / "distance.json").read_text())
+    check_replay(pinned_json(
+        HERE / "distance.json",
+        "283e57163627069f71d6be297e65628616c6d2ad80b47331147ddb7b0b5ae54b",
+    ), dist)
     for row in dist.values():
         assert row["required_gain_ratio_envelope"][1] < 1
         for n, v in row["galaxies"].items():
@@ -162,8 +168,14 @@ def test_all_grid_receipts_and_source_flux():
 
     gas = atom_report()
     phase = phase_report()
-    assert gas == json.loads((HERE / "maps.json").read_text())
-    assert phase == json.loads((HERE / "stellar_co.json").read_text())
+    check_replay(pinned_json(
+        HERE / "maps.json",
+        "347471dcb75df958b374e23866f774c6f74c1065fd016bc4b19e35b768f1a3dd",
+    ), gas)
+    check_replay(pinned_json(
+        HERE / "stellar_co.json",
+        "7b6ce58516b27bbb67da1eaac77a1ae61a4450decd2dcc4ca56b11c880523666",
+    ), phase)
     source = json.loads((HERE / "map_inputs.json").read_text())
     for n, entry in gas["profiles"].items():
         meta = source[n]
@@ -188,8 +200,14 @@ def test_gas_transfer_replays_without_held_gains():
     target = run()["targets"]
     image = image_run(sources)
     radial = radial_run()
-    assert image == json.loads((HERE / "gas_image_transfer.json").read_text())
-    assert radial == json.loads((HERE / "gas_transfer.json").read_text())
+    check_replay(pinned_json(
+        HERE / "gas_image_transfer.json",
+        "6c1b721f57167018fa37a2a66ea255208413ba88257528e4a06dd08169fa0f89",
+    ), image)
+    check_replay(pinned_json(
+        HERE / "gas_transfer.json",
+        "c9372019f469216e0ec11c10ab2636ddfd880a917bc877d9580588615cf7ed67",
+    ), radial)
     for law, item in image["predictions"].items():
         ids = set(item["held"])
         assert len(ids) == 8 and ids.isdisjoint([CALIBRATOR, OTHER_PAIR_MEMBER])

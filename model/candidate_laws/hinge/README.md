@@ -12,13 +12,19 @@
 
 **Postulated, so it counts as an input.** The signed check is one of the law's four rules, and it is the update rule of a quantum measurement. The quantum probabilities above therefore follow by construction. They confirm the rule and are no evidence that quantum behaviour comes out of repair. In the 20-cell run the check also works on a memory of its own and never touches the signs and packets of the screen. The result OPH needs is the same numbers from two cells that use only their own signs and packets.
 
+**What the cells can recover.** On refined Hinge screens the homes can tell the two corner rules apart from their own averages. Two controlled openings determine every link sign. Across a divided side the flat control carries the same signed comparison on either route. Literal Hinge cancels it in the sum. This tests a scalar on two paths. The [marked page comparison](MEANING.md) uses a specified route and a different reading. [Proof and replays](route_recovery/README.md).
+
+**How far the wave goes.** Opposite repairs can reinforce or cancel. With a chosen set of inputs and receivers the returns give both linear maps of one weak check. Both outputs arrive together. The same reader fails on the next interval. [What can be recovered when the sign is lost](route_recovery/TRANSFER.md).
+
 **Provided by the experiment.** The questions, the private randomness, the joint memory of the checked cells and the order in which corners are repaired (a tree chosen in advance) belong to the test and are no part of the law. The gauge algebra is established for the actuator that delivers the signs, taken from the earlier candidate Fold.
 
 **Open.** Elapsed time, distances, curvature and a source of gravity. A particle that moves after release has not been shown.
 
+**On refined screens.** [Two groups of homes](packet_clock/FIELD.md) read the same interval in paired packet exchanges from spatial spread and phase. A [uniform bound](packet_clock/FIELD_MODES.md) gives exactly twelve positive frequencies above the regular band from Level 2 onward, counting multiplicity. Any combination in that sector retains part of its squared mean profile at the original corners. On a regular patch [a signal spreads](packet_clock/MOTION.md) while its source remains distinguishable. [One receiver](packet_clock/RANGE.md) reads a range in contacts on a prepared line. On Level 6 [six distant stations](packet_clock/ERASURE.md) recover each of four missing launch counts with a shared exterior calibration.
+
 **A wave that stays near a corner.** On the 20,480-cell screen, [three groups of observers](THREE_REGIONS.md) identify the release region on all 256 successive arrivals. Their readings nearly reverse after 16 arrivals and return after 32. An [integer proof](RETENTION.md) guarantees a changing signal near the corner through ten million arrivals. The corner itself can trap a wave. Changing the vote at six-cell corners makes the detector lose the release region on most late comparisons. The original 20-cell rule leaves that vote unspecified. [Larger screens](SPHERES.md) reach 5,242,880 cells.
 
-**Other observer tests.** [Four neighbours recover the opening](PANELS.md) · [The two-frequency clock](PHASE_READOUT.md) · [Sharp parity under supplied checks](SIGNED_INSTRUMENT.md) · [Exterior information and entropy](ENTROPY_SECTOR.md) · [A conditional range prediction](RANGES.md)
+**Other observer tests.** [Four neighbours recover the opening](PANELS.md) · [The two-frequency clock](PHASE_READOUT.md) · [Count across gaps and recover damaged records](packet_clock/README.md) · [Sharp parity under supplied checks](SIGNED_INSTRUMENT.md) · [Exterior information and entropy](ENTROPY_SECTOR.md) · [A conditional range prediction](RANGES.md)
 
 ## The rule
 
@@ -44,6 +50,10 @@ A cell is a triangle of the screen. A link joins two cells. Five or six cells me
 | Order of all recorded events | fits a 3+1 dimensional chart; dropping one space axis creates false causal links |
 
 The settlement and the wave of this folder reproduce the 20-cell reference run word for word ([record](records/reference_20.json), [test](test_hinge.py)).
+
+## Scope of the signed run
+
+The [20-cell record](records/reference_20.json) and [replay](test_hinge.py) cover the opening, repair and wave. The [four issued histories](issued/README.md) cover the two signed preparations and their controls. The [verifier](issued/verify.py) checks the expanded archive against SHA-256 `b3efb4327560bc85510ca506ca1e7c073740f22f8bcc2d1736d9e0156dc6ff7c`. The [event chart](geometry/causal/README.md) uses the order of the shared writes. The [memory calculation](memory.py) checks probabilities given the update. The refined experiments use the repair and wave alone.
 
 ## Run it
 

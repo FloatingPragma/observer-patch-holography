@@ -1,0 +1,136 @@
+{
+  "prepared": {
+    "seed": 14130228,
+    "frame": 74,
+    "sha256": "6c4a1230373575af3b2879453f75c9d2c3b577f72338c88f96d5d79089b3197e",
+    "scores": {
+      "eligible": 876,
+      "read": 876,
+      "bearing": 876,
+      "full_refused": 876,
+      "clean": 876,
+      "late": 876,
+      "wide_refused": 876,
+      "windows": 9636,
+      "right": 9636,
+      "wrong": 0,
+      "refused": 0
+    }
+  },
+  "seeds": [
+    14130230,
+    14130231
+  ],
+  "ordinary": [
+    {
+      "level": 0,
+      "sha256": "cf3e725b87178aa12e6bb197fb8aa3d14dec898d34265e75acd726e6bbf8fea4",
+      "even": {
+        "homes": 14,
+        "forecast": 14,
+        "windows": 210,
+        "right": 210,
+        "wrong": 0,
+        "ties": 0,
+        "disjoint_right": 168
+      },
+      "odd": {
+        "homes": 26,
+        "forecast": 26,
+        "windows": 390,
+        "right": 390,
+        "wrong": 0,
+        "ties": 0,
+        "disjoint_right": 312
+      }
+    },
+    {
+      "level": 1,
+      "sha256": "dd094a5b9bff1a1a65dd1d534dac9eb222c2eb2a76bb938ccc271a9975948eaf",
+      "even": {
+        "homes": 74,
+        "forecast": 74,
+        "windows": 1110,
+        "right": 1065,
+        "wrong": 0,
+        "ties": 45,
+        "disjoint_right": 852
+      },
+      "odd": {
+        "homes": 86,
+        "forecast": 86,
+        "windows": 1290,
+        "right": 1290,
+        "wrong": 0,
+        "ties": 0,
+        "disjoint_right": 1032
+      }
+    },
+    {
+      "level": 2,
+      "sha256": "2bffd056b6f4a6a952c13f0aced25a4fb1a66b7ad8ebd84b30ea9413d489690a",
+      "even": {
+        "homes": 300,
+        "forecast": 300,
+        "windows": 4500,
+        "right": 4425,
+        "wrong": 0,
+        "ties": 75,
+        "disjoint_right": 3540
+      },
+      "odd": {
+        "homes": 340,
+        "forecast": 340,
+        "windows": 5100,
+        "right": 5100,
+        "wrong": 0,
+        "ties": 0,
+        "disjoint_right": 4080
+      }
+    },
+    {
+      "level": 3,
+      "sha256": "a97132278953566e3b1df04a10dcf03fc1a72a28de2b56a15e1be9a084a988d0",
+      "even": {
+        "homes": 1262,
+        "forecast": 1262,
+        "windows": 18930,
+        "right": 18660,
+        "wrong": 0,
+        "ties": 270,
+        "disjoint_right": 14928
+      },
+      "odd": {
+        "homes": 1298,
+        "forecast": 1298,
+        "windows": 19470,
+        "right": 19470,
+        "wrong": 0,
+        "ties": 0,
+        "disjoint_right": 15576
+      }
+    },
+    {
+      "level": 4,
+      "sha256": "8d12dc0eef2edc42198fa029f24b78c0bf0b12f5cd5650b2fe10ac33ffb94dd4",
+      "even": {
+        "homes": 5136,
+        "forecast": 5136,
+        "windows": 77040,
+        "right": 75705,
+        "wrong": 0,
+        "ties": 1335,
+        "disjoint_right": 60564
+      },
+      "odd": {
+        "homes": 5104,
+        "forecast": 5104,
+        "windows": 76560,
+        "right": 76560,
+        "wrong": 0,
+        "ties": 0,
+        "disjoint_right": 61248
+      }
+    }
+  ]
+}

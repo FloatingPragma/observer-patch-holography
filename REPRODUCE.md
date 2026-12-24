@@ -8,6 +8,26 @@ python -m pip install -r requirements.txt
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 ```
 
+On Windows, use `git clone -c core.longpaths=true` with the repository URL.
+Some records under `model/law_support` exceed the traditional 260-character path limit.
+
+## The portable replay kernel
+
+The Spindle observer panels use the [same arithmetic as CI](tools/CI.md#replaying-the-original-numerical-operations).
+Install Node 22.14 or later and run these commands in the repository root.
+
+```sh
+git clone --filter=blob:none --sparse https://github.com/muellerberndt/large-defect-collider temp/replay-collider
+git -C temp/replay-collider sparse-checkout set docs/kernel
+git -C temp/replay-collider fetch --depth 1 origin 5e1371f8276a9b01989c3dbc855c178da660f31d
+git -C temp/replay-collider checkout 5e1371f8276a9b01989c3dbc855c178da660f31d
+export OPH_REPLAY_KERNEL="$PWD/temp/replay-collider/docs/kernel"
+```
+
+Keep `OPH_REPLAY_KERNEL` set while testing the stored panels. Without it,
+`model/candidate_laws/unison_spindle/wall_balance` uses the host linear algebra.
+Small rounding differences can change the sampled outcomes and the resulting counts.
+
 ## The model
 
 ```sh
@@ -31,7 +51,7 @@ arrays depend on the linear algebra library and match byte for byte on macOS wit
 ## The calculations behind the papers
 
 ```sh
-python -m pytest -q code
+SYMPY_GROUND_TYPES=python python -m pytest -q -n 4 --dist loadfile code
 ```
 
 The [code guide](code/README.md) gives one command per result.

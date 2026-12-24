@@ -1,0 +1,50 @@
+{
+  "training": {
+    "frame": 219,
+    "sha256": "194d45bcb2bf55424416cb06f50ab790e11ed6911a55573a5ce4aec006e12995",
+    "scores": {
+      "ties": 0,
+      "read": 270,
+      "first": 270,
+      "following": 270,
+      "eligible": 270,
+      "correct_step": 270
+    }
+  },
+  "frames": {
+    "pairs": 342,
+    "additional": 2898,
+    "triangles": 969
+  },
+  "unseen": {
+    "frame": 176,
+    "sha256": "741753409cc01a605d04c0440b6810c65a6a667203ee3666e25ea6c5ba644681",
+    "scores": {
+      "ties": 0,
+      "read": 876,
+      "first": 876,
+      "following": 876,
+      "eligible": 876,
+      "correct_step": 876
+    }
+  },
+  "matches": {
+    "eligible": 7728,
+    "predictions": 7728,
+    "unmatched": 0,
+    "ties": 0,
+    "right": 7728,
+    "wrong": 0,
+    "range_unique": 0,
+    "swapped_right": 300,
+    "swapped_wrong": 2928
+  },
+  "other": {
+    "frame": 42,
+    "sha256": "79931d58830249e1b8368a588615ee94473bef1e5c403e0fa6dfbdfb5f62670f",
+    "scores": {
+      "ties": 0,
+      "read": 0
+    }
+  }
+}

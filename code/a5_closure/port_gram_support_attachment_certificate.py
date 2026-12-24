@@ -20,7 +20,7 @@ GALOIS_REFERENCE = "code/a5_closure/manifests/galois_port_frame_reference.json"
 # These bytes bound every source assertion in this packet. A source change
 # requires a fresh attachment audit; the producer never silently re-pins.
 PINNED_SOURCE_SHA256 = {
-    LOCAL: "e3d32434b75ae50865df423c90ab6227ef3a394f68df222889d3ec67844014bd",
+    LOCAL: "3cfb3ab88b8a49901ea14e7c0780d6e5fc07ac70423620814a58250ea3336264",
     GEOMETRY: "de47ae19dd4ae1677d0cefb0163513f2f1f6d24dfb4dd0264506d0b17fceb843",
     "code/source_selection_model/DERIVATION.md": "e53df3ae59398a6abe2ad3b85f7871ff7ea728e72bd9de073af8bf398a86dcbe",
     "code/m1_source_realization/topology.py": "7319da3f7e9544cf334f7cf152b1aff350f822b2ace0bc786b5bef53e0429f14",
@@ -30,7 +30,7 @@ PINNED_SOURCE_SHA256 = {
     "code/a5_closure/galois_port_frame_certificate.py": "05b917898f3a2266ca54c22a9c1b174aa87f374196e4297c8bda1839a8b0452a",
     "code/a5_closure/galois_port_frame_certificate.md": "f1927c1481c87411443d42c1d48f0667a3c5cf7221a01f6a05f576dd51b13b44",
     "code/a5_closure/verify_galois_port_frame_independent.py": "0b805033eb3e7c27c812a2d0919504796f73980d5d6d75f23dd68925045fbbea",
-    GALOIS_REFERENCE: "c4c33281e2eb26e0be500f1e21c4094662f7ab045656a2c997758bed5a0cb726",
+    GALOIS_REFERENCE: "3badcc7d5de48ed2cdc87f6a9807b3f76cff93fa04da05f08aaf507418f5f546",
 }
 
 ATTACHMENT_AUDIT_CORPUS = tuple(PINNED_SOURCE_SHA256)

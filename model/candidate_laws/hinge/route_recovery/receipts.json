@@ -1,0 +1,78 @@
+{
+  "1-hinge": {
+    "sides": 180,
+    "erased": 0,
+    "later_words": 0,
+    "sha256": "e0a08be46ce966eb818bf3fc2bde7fdea78621d5734030e8e358d1167835b586",
+    "probe": {
+      "receivers": 60,
+      "sha256": "6a2f8d7c000d75a9d0a31184af2fa3b10fe14add481d71060aae1978fd7baa8b"
+    }
+  },
+  "1-flat": {
+    "sides": 180,
+    "erased": 66,
+    "later_words": 7200,
+    "sha256": "4c856bee8f5d204e7f48d966e6ae94611c632b1518e10f16c3d9733b22dad783",
+    "probe": {
+      "receivers": 60,
+      "sha256": "94f14eba18f56df1b4a97648ffebc58680b90ca5134c10731bbe4f93d84c3203"
+    }
+  },
+  "2-hinge": {
+    "sides": 720,
+    "erased": 0,
+    "later_words": 0,
+    "sha256": "359a61cd9689679bdf0bb998fda0d9b96ea4def3d0e6474a5ee96456a76df923",
+    "probe": {
+      "receivers": 240,
+      "sha256": "f967cfa3bea9c8565e7febc56d97b5a449592e63ec05ecf2cebcf2417e6ced25"
+    }
+  },
+  "2-flat": {
+    "sides": 720,
+    "erased": 246,
+    "later_words": 28800,
+    "sha256": "f1e722f0e618a6da7ccf59329b42e7185ca1c62373c6d9926d99d490109d35ed",
+    "probe": {
+      "receivers": 240,
+      "sha256": "98253280875d3bbd85e1f1610141ad59618074fecfbd355cdc1dac5eec2b4098"
+    }
+  },
+  "3-hinge": {
+    "sides": 2880,
+    "erased": 0,
+    "later_words": 0,
+    "sha256": "42f464708d88efed6d8fcc6f0c7585f6312b0fd8351e94d556632b99aa9b55f9"
+  },
+  "3-flat": {
+    "sides": 2880,
+    "erased": 966,
+    "later_words": 115200,
+    "sha256": "8737ad916098786413dc45a036743804851d4b869d99f30c23ec3fd8ecb32677"
+  },
+  "4-hinge": {
+    "sides": 11520,
+    "erased": 0,
+    "later_words": 0,
+    "sha256": "b768346e810b02b3dda6bea38e4b347ec42ea2b76194e18c4427f977a568e089"
+  },
+  "4-flat": {
+    "sides": 11520,
+    "erased": 3846,
+    "later_words": 460800,
+    "sha256": "fec2d738a9d830dd2eee17347ba9c1be3cb2798da645723e549e23f23cbd5fc1"
+  },
+  "5-hinge": {
+    "sides": 46080,
+    "erased": 0,
+    "later_words": 0,
+    "sha256": "5229bcd83ca7761870703b78d652870b789860af9cbb5e1415a229753fe13458"
+  },
+  "5-flat": {
+    "sides": 46080,
+    "erased": 15366,
+    "later_words": 1843200,
+    "sha256": "b5af94fce5b4f7163bd73890e56e425e711d755aa009c4b3c2c2985599733651"
+  }
+}

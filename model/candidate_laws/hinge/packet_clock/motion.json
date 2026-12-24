@@ -1,0 +1,115 @@
+{
+  "calibration": "c33e14fb65c7a37746abd9c6b19cd92c515fd4f9351ada262864da35885efdda",
+  "stations": {
+    "3855": {
+      "first": 16,
+      "separation": "52695018020827837264/345808252568557974187",
+      "window_share": "725212468490656492682215424/1144561273430837494885949696427"
+    },
+    "3895": {
+      "first": 8,
+      "separation": "1196225450703532729471280/6031012940045361941021383",
+      "window_share": "385984828162903164225368512/127173474825648610542883299603"
+    },
+    "4995": {
+      "first": 24,
+      "separation": "34957111797584/348347494682575",
+      "window_share": "191506060455064771336601600/1144561273430837494885949696427"
+    }
+  },
+  "coverage": {
+    "8": {
+      "best_floor": 6701,
+      "centre": 4095,
+      "actual": "3905387/14348907"
+    },
+    "16": {
+      "best_floor": 4525,
+      "centre": 4095,
+      "actual": "9868892828051/68630377364883"
+    },
+    "24": {
+      "best_floor": 3633,
+      "centre": 4095,
+      "actual": "3590668632200249865259/26588814358957503287787"
+    },
+    "32": {
+      "best_floor": 2188,
+      "centre": 4095,
+      "actual": "109834249440886644298335779/1570042899082081611640534563"
+    }
+  },
+  "runs": {
+    "14130171-hinge-0": {
+      "sha256": "3ffd85e17fe0d784de654d62129a62b02a7f4ed0b790cc4981a812a9659e95d2",
+      "readings": [
+        "0",
+        "0",
+        "0"
+      ],
+      "recoveries": 3,
+      "prediction": true,
+      "same_maximum": true
+    },
+    "14130171-hinge-1": {
+      "sha256": "9557db0f118aca371873882a909f51cfee259bc49e4c57bd6a38eb083a1d06be",
+      "readings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "recoveries": 3,
+      "prediction": true,
+      "same_maximum": true
+    },
+    "14130171-hinge-None": {
+      "sha256": "e638bb4659500e0fe0a6a40f7c26ee213728fb105d18026f278f6f669460c71a",
+      "readings": [
+        "blank",
+        "blank",
+        "blank"
+      ],
+      "recoveries": 0
+    },
+    "14130172-hinge-0": {
+      "sha256": "7be936d7027429c9c3c1fa6cf74c3881597e942d42dee03263c41cdf785df0e8",
+      "readings": [
+        "0",
+        "0",
+        "0"
+      ],
+      "recoveries": 3,
+      "prediction": true,
+      "same_maximum": true
+    },
+    "14130172-hinge-1": {
+      "sha256": "76d581820a2bb728090943e0573a1299e0cf0b1ce4527ce4caa3479dc45f5730",
+      "readings": [
+        "1",
+        "1",
+        "1"
+      ],
+      "recoveries": 3,
+      "prediction": true,
+      "same_maximum": true
+    },
+    "14130171-flat-0": {
+      "sha256": "4ccbc9b4ce04a1e030eca5ae7f3bc5601bf8c80a1a6dd94a891970b69302b7bc",
+      "readings": [
+        "other",
+        "other",
+        "other"
+      ],
+      "recoveries": 0
+    },
+    "14130171-flat-1": {
+      "sha256": "934e396e7f3feaba9d45f2fad79315d8f54a3dac62351b23f408088582489c43",
+      "readings": [
+        "other",
+        "other",
+        "other"
+      ],
+      "recoveries": 0
+    }
+  }
+}

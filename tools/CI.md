@@ -6,6 +6,8 @@ The model job allows 65 minutes for the full suite, including the complete archi
   - `checks`: prose style, links, the custody of the frozen predictions, and the tests of the tools.
   - `law`: the tests of the model: a fresh settlement of the eight stored runs of the Unison Spindle law, the reference
     law, and the tests of the laws under investigation.
+  - `calculations` runs every test under `code/` with the pinned Python dependencies. The job allows 90 minutes.
+    Each worker runs complete test files so calculations can reuse their module fixtures.
   - `papers`: builds every paper and the book and requires the committed PDFs to match.
 - **`.github/workflows/lean.yml`** runs when a proof changes. It rejects admissions, axioms and compiled evaluation, builds
   the whole library and checks the proofs kept beside the experiments, one Lean process per core. The experiment
@@ -18,6 +20,8 @@ before running the model tests. Run the same checks before a push.
 python -m pip install -r requirements.txt
 export OPH_REPLAY_KERNEL="$PWD/temp/replay-collider/docs/kernel"
 python tools/check_reader_style.py && python tools/check_links.py && python tools/check_custody.py
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 SYMPY_GROUND_TYPES=python
+python -B -m pytest -q -n 4 --dist loadfile code
 python -B -m pytest -q -W error -o consider_namespace_packages=true model tools paper/tools
 python tools/refresh_paper_release.py --preview && python tools/build_book_pdf.py
 python tools/check_lean_library.py && (cd Lean && lake exe cache get && lake build)

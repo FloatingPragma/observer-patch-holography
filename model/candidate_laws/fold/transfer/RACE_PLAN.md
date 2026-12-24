@@ -1,0 +1,17 @@
+# Can Fold build a modular phase from record comparisons?
+
+**2a · Observer measurements.** Use two seams as in the [return experiment](ECHO.md). The source is the [local preparation](LOCAL.md) in a chart where B and C ask ZZ. Give B the X pole and C the pole $(u,0,w)$. The sign of ZZ times B's subsequent Z answer is positive with probability $p=(1+w)/2$. Use $w=3/5,4/5$, hence $p=4/5,9/10$. No probability, tilt, fitted rate or spectrum enters the hand controller. A retains one X tip.
+
+Run two races on fresh B,C preparations. In the first continue on a positive sign and stop at the first negative sign. In the other interchange the signs. On the $k$th continuation compare a fresh uniform insertion position among the $k$ arrivals to the first position. Generate this position using only fresh fair B,C signs, with rejection. On a first position turn A forward by one fixed increment during the first race and backward during the second. On a miss perform the same comparison without a turn. In the control always turn. Use a ZZ join of A with a fresh X role at B and release B on an equatorial axis. At the end read A on X or Y. Correct this sign only by the product of the B release signs. Keep all races and word lengths. Fail the run on a race or a rejection loop reaching 512 attempts without a decision.
+
+Each record count has prediction Poisson with mean $-\log(1-p)$ or $-\log p$, independently. For a turn with cosine $c$ and sine $s$, the predicted complex fringe after one pair of races is
+$$
+ (p(1-p))^{1-c}\exp(i s \log(p/(1-p))).
+$$
+Turning on every continuation gives $p(1-p)/[(1-p(c+i s))(1-(1-p)(c-i s))]$. Ask whether the signed reading separates the two rules. The two arms have the same ordering and counts of questions at fixed seed up to the terminal reading. Replay each through its own Fold service. Assert matching packet histories before that reading, allowing the release settings to differ.
+
+At each size and source use 1,024 releases each for X and Y with $(c,s)=(4,3)/5$ and $(12,5)/13$. Repeat the first Y service with every turn as the control. Use blocks of 1,024 seeds starting at 530000000 and 540000000, in increasing $w$, then turn order, then X,Y. Reuse the corresponding Y seeds only for the paired control. Reverse the first service of each 32. For all 20 means use simultaneous sign radius $\sqrt{2\log(4000)/1024}$ under independent ideal proposals within each arm. Require every interval to include prediction. For the first turn require each ordinary Y interval to exclude the always-turn prediction and vice versa. Require both ordinary Y intervals to exclude zero at each size and source.
+
+**2b · Shared events.** Verify every receiver sees the same reports. The experiment asks if the logarithmic frequency and a specific loss of contrast can arise together without computing a logarithm in the rule. A renewal of these races is the supplied appointment. No duration between appointments, free evolution, spatial trajectory or gravitational redshift is assumed.
+
+**Correction before running.** The prefix check above was too strong. In [the contest](../law.py) the command at zero strength still uses the projection on the requested axis. Even on the same random streams a changed B release direction can change the fair B sign. Require matching packet histories at every unchanged question before the terminal reading, matching owners and question types everywhere, and identical ranks, source signs and lengths. Count how often the changed releases alter the packet. Decode each arm with its own B signs.

@@ -9,6 +9,7 @@ verifier.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 import subprocess
@@ -21,6 +22,7 @@ import pytest
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
+import verify_matched_observable_independent as replay  # noqa: E402
 import exterior_profile  # noqa: E402
 import matched_observable_diagnostic as mod  # noqa: E402
 import rar_deep_regime_diagnostic as base  # noqa: E402
@@ -79,8 +81,10 @@ def synthetic_tables(
 
 
 def test_committed_receipt_matches_code(result: dict) -> None:
-    receipt = json.loads(mod.RECEIPT_PATH.read_text(encoding="utf-8"))
-    assert receipt == result
+    stored = mod.RECEIPT_PATH.read_bytes()
+    assert hashlib.sha256(stored).hexdigest() == replay.RECEIPT_SHA256
+    receipt = json.loads(stored)
+    assert replay.first_difference(receipt, json.loads(json.dumps(result))) is None
     assert receipt["schema"] == mod.SCHEMA
     assert receipt["physical_claim"] is False
     assert receipt["source_derived_output"] is False
@@ -94,15 +98,27 @@ def test_channel_a_reuses_committed_corrected_fit(result: dict) -> None:
         )
     )
     primary = result["primary_fraction_0p1"]["channel_a_rar"]
-    assert primary["a0_m_s2"] == committed["deep_radial_acceleration"][
-        "a0_fixed_exponent_m_s2"
-    ]
+    assert primary["a0_m_s2"] == pytest.approx(
+        committed["deep_radial_acceleration"]["a0_fixed_exponent_m_s2"], rel=replay.FIT_RTOL, abs=0
+    )
     assert primary["n_points"] == committed["deep_radial_acceleration"]["n_points"]
     sweep_0p3 = committed["deep_radial_acceleration_fraction_sweep"][0]
     assert sweep_0p3["deep_fraction_of_reference_a0"] == 0.3
-    assert result["sensitivity_fraction_0p3"]["channel_a_rar"]["a0_m_s2"] == (
-        sweep_0p3["a0_fixed_exponent_m_s2"]
+    assert result["sensitivity_fraction_0p3"]["channel_a_rar"]["a0_m_s2"] == pytest.approx(
+        sweep_0p3["a0_fixed_exponent_m_s2"], rel=replay.FIT_RTOL, abs=0
     )
+
+
+def test_fit_roundoff_keeps_discrete_results_and_tiny_scales():
+    fit = 8.750402247718735e-11
+    reference = {"a0_m_s2": fit, "count": 175, "verdict": True}
+    compare = replay.first_difference
+    assert compare(reference, dict(reference, a0_m_s2=8.750402247734519e-11)) is None
+    assert compare({"reference_a0_m_s2": fit}, {"reference_a0_m_s2": fit * (1 + 1e-12)}) is not None
+    for value in (0.0, fit * 1.000001, math.inf, math.nan):
+        assert compare(reference, dict(reference, a0_m_s2=value)).startswith("$.a0_m_s2")
+    for change in (dict(count=176), dict(count=175.0), dict(verdict=1), dict(a0_m_s2=[]), dict(extra=0)):
+        assert compare(reference, dict(reference, **change)) is not None
 
 
 def test_anomalous_subtraction_sign_and_mass_to_light() -> None:

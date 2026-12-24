@@ -53,6 +53,8 @@ Hinge rule. The flat rule gives the same picture (Level 8: 327,360 off target, 3
 
 ## Twelve bound waves under the Hinge rule (analysis)
 
+The [exact return calculation and proof](packet_clock/FIELD_MODES.md) give the count above the band at all levels. The [ordinary patch test](packet_clock/FIELD.md) derives the regular band and checks the response on delivered words. The numerical estimates below concern the shapes and frequencies of the modes.
+
 A regular screen of six-cell corners has no frequency above a fixed band top (operator value √6 ≈ 2.4495, a turn of 54.74° per round). Under the Hinge rule exactly twelve modes sit above it, at 2.4879 (56.02° per round), one beside each five-cell corner.
 
 | Level | Modes above the band top | Their values | Cells one mode spans | Share within 4 hops of a five-cell corner |

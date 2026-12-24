@@ -26,8 +26,8 @@
       "kind": "expression",
       "expression": "(1 + sqrt(5))/2",
       "symbol": "varphi",
-      "source_file": "flagship/from_observer_consensus_to_standard_physics.tex",
-      "anchor_text": "$\\varphi=(1+\\sqrt5)/2$"
+      "source_file": "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.tex",
+      "anchor_text": "\\varphi=(1+\\sqrt5)/2"
     },
     "euler_number": {
       "kind": "expression",
@@ -68,7 +68,7 @@
       "kind": "statement",
       "statement": "dn_s/dlnk = 0 exactly for the fixed dilation exponent of the covariance-survival cocycle",
       "source_file": "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.tex",
-      "anchor_text": "A fixed exponent under continuous dilation gives zero running of the primordial index on that range."
+      "anchor_text": "A fixed exponent under continuous dilation gives zero running of the index."
     },
     "homogeneous_radial_source_family_theorem": {
       "kind": "statement",
@@ -81,13 +81,13 @@
       "kind": "statement",
       "statement": "beta_iso = 0 at the source when every species shares one local time displacement; a single scalar seed alone does not guarantee it",
       "source_file": "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.tex",
-      "anchor_text": "Adiabatic initial conditions require a common local time displacement for all species, even with a single scalar seed."
+      "anchor_text": "That photons, neutrinos and matter share one local time displacement, the adiabatic initial condition, is a further premise, even with a single scalar seed."
     },
     "zero_tensor_scalar_screen_field": {
       "kind": "statement",
       "statement": "r = 0 for linear tensors under zero initial tensor amplitude and velocity, no tensor forcing, and positive scalar power; the scalar source alone does not determine tensor initial data",
       "source_file": "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.tex",
-      "anchor_text": "A prediction of zero additionally requires zero initial displacement and velocity for every tensor mode."
+      "anchor_text": "a prediction of zero also requires zero initial displacement and velocity for every tensor mode"
     },
     "gaussian_maxent_release": {
       "kind": "statement",
@@ -100,7 +100,7 @@
       "kind": "statement",
       "statement": "Omega_K = 0: vanishing small-loop holonomy of the spatial connection identifies a flat FLRW branch without selecting it",
       "source_file": "cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.tex",
-      "anchor_text": "Exact vanishing for all tangent planes identifies \\(\\kappa=0\\) within this family. A finite uncertainty bounds curvature. The question of why the observers occupy this sector requires a selection rule."
+      "anchor_text": "curvature \\(\\kappa/a^2\\) of the slice times the enclosed area, so observers read \\(\\kappa=0\\) within their errors"
     },
     "fixed_capacity_cpl_point": {
       "kind": "statement",
@@ -114,15 +114,15 @@
       "unit": "m^-2",
       "significant_digits": 5,
       "source_file": "flagship/from_observer_consensus_to_standard_physics.tex",
-      "anchor_text": "$1.0891\\times10^{-52}$, $1.68$ percent below",
-      "note": "Lambda = 3 Omega_Lambda H0^2/c^2 at the Planck base-LambdaCDM centrals; recomputed here from the public centrals and cross-checked to four significant digits"
+      "anchor_text": "1.089\\times10^{-52}\\,\\mathrm{m^{-2}}",
+      "note": "The table gives four significant digits. The Planck central values also determine the fifth digit checked here."
     },
     "btfr_exponent_four": {
       "kind": "value",
       "value": 4,
       "symbol": "baryonic Tully-Fisher exponent in v^4 = G M_b a_0",
-      "source_file": "flagship/from_observer_consensus_to_standard_physics.tex",
-      "anchor_text": "$v^4=GM_ba_0$. Each premise has a counterexample when removed."
+      "source_file": "cosmology/oph_dark_matter_paper.tex",
+      "anchor_text": "\\(v^4=GMa_0\\), the baryonic Tully--Fisher relation"
     },
     "dark_matter_paper_btfr_exponent_display": {
       "kind": "display",
@@ -136,7 +136,7 @@
       "kind": "statement",
       "statement": "a_0 = G n^2 c with collar density n and per-cut variance constant c; exact, value open",
       "source_file": "cosmology/oph_dark_matter_paper.tex",
-      "anchor_text": "a_0=G\\,n^2c ."
+      "anchor_text": "\\(a_0=Gn^2c\\)"
     },
     "dark_matter_paper_full_rar_a0_display": {
       "kind": "display",
@@ -145,7 +145,8 @@
       "decimals": 4,
       "unit": "m s^-2",
       "source_file": "cosmology/oph_dark_matter_paper.tex",
-      "anchor_text": "a_0=(1.1613\\mathbin{\\pm}0.0802)\\times10^{-10}"
+      "anchor_text": "1.16\\times10^{-10}\\mss",
+      "note": "The paper gives two decimal places. The fit and bootstrap uncertainty here retain the precision of the original comparison."
     },
     "dark_matter_paper_deep_regime_a0_display": {
       "kind": "display",
@@ -157,7 +158,8 @@
       "decimals": 3,
       "unit": "m s^-2",
       "source_file": "cosmology/oph_dark_matter_paper.tex",
-      "anchor_text": "a_0=0.843\\times10^{-10},\\quad 0.875\\times10^{-10},\\quad 0.924\\times10^{-10}"
+      "anchor_text": "\\(0.84\\) to \\(0.92\\times10^{-10}\\mss\\)",
+      "note": "The paper gives the range to two decimal places. The three individual fits retain the precision of the original comparison."
     },
     "ringdown_fz14_registration": {
       "kind": "statement",

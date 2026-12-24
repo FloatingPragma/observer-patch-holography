@@ -1,0 +1,254 @@
+{
+  "first": {
+    "raw_sha256": "001cc2dcbfa03c1253965b360527e260a226e7e5ee4d7c45fe92857849aa35ae",
+    "root": 1022,
+    "ring": [
+      966,
+      969,
+      981,
+      984,
+      996,
+      1002
+    ],
+    "root_coefficients": {
+      "966": "16",
+      "969": "16",
+      "981": "16",
+      "984": "16",
+      "996": "-16",
+      "1002": "-16"
+    },
+    "cycle": true,
+    "reciprocal": true,
+    "aligned": true,
+    "matched_charts": 7,
+    "panels": {
+      "966": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 24,
+        "held": 16
+      },
+      "969": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 24,
+        "held": 16
+      },
+      "981": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 24,
+        "held": 16
+      },
+      "984": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 24,
+        "held": 16
+      },
+      "996": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 24,
+        "held": 16
+      },
+      "1002": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 24,
+        "held": 16
+      },
+      "1022": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 24,
+        "held": 16
+      }
+    }
+  },
+  "reversed": {
+    "raw_sha256": "08528f1716e324c9fc538a982625aa08817e5f591c88c375fed8811fc8ab7526",
+    "root": 1022,
+    "ring": [
+      966,
+      969,
+      981,
+      984,
+      996,
+      1002
+    ],
+    "root_coefficients": {
+      "966": "-16",
+      "969": "16",
+      "981": "-16",
+      "984": "16",
+      "996": "16",
+      "1002": "16"
+    },
+    "cycle": true,
+    "reciprocal": true,
+    "aligned": true,
+    "matched_charts": 7,
+    "panels": {
+      "966": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 24,
+        "held": 16
+      },
+      "969": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 24,
+        "held": 16
+      },
+      "981": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 24,
+        "held": 16
+      },
+      "984": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 24,
+        "held": 16
+      },
+      "996": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 24,
+        "held": 16
+      },
+      "1002": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 24,
+        "held": 16
+      },
+      "1022": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 24,
+        "held": 16
+      }
+    }
+  },
+  "flat": {
+    "raw_sha256": "3aac2df59eca1d7960cd4302ac1a70d6b358318b550eb586b7b716ad6634d600",
+    "root": 1022,
+    "ring": [
+      964,
+      966,
+      968,
+      969,
+      975,
+      981,
+      984,
+      986,
+      996,
+      997,
+      1002,
+      1015
+    ],
+    "root_coefficients": {
+      "964": "32",
+      "966": "-16",
+      "968": "-32",
+      "969": "16",
+      "975": "-32",
+      "981": "16",
+      "984": "16",
+      "986": "-32",
+      "996": "-16",
+      "997": "-32",
+      "1002": "16",
+      "1015": "32"
+    },
+    "cycle": false,
+    "reciprocal": true,
+    "aligned": false,
+    "matched_charts": 0,
+    "panels": {
+      "964": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 15,
+        "held": 16
+      },
+      "966": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 15,
+        "held": 16
+      },
+      "968": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 15,
+        "held": 16
+      },
+      "969": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 15,
+        "held": 16
+      },
+      "975": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 15,
+        "held": 16
+      },
+      "981": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 15,
+        "held": 16
+      },
+      "984": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 15,
+        "held": 16
+      },
+      "986": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 15,
+        "held": 16
+      },
+      "996": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 15,
+        "held": 16
+      },
+      "997": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 15,
+        "held": 16
+      },
+      "1002": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 15,
+        "held": 16
+      },
+      "1015": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 15,
+        "held": 16
+      },
+      "1022": {
+        "variables": 53,
+        "free": 3,
+        "forced_zero": 15,
+        "held": 16
+      }
+    }
+  }
+}
