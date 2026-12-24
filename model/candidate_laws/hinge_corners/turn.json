@@ -1,0 +1,50 @@
+[
+  {
+    "level": 0,
+    "root": 0,
+    "reverse": false,
+    "seed": 14130294,
+    "control": true,
+    "sha256": "301ad329b87b3b352f21d8c3adbad2319216f42771fde164b8d57182313415b4",
+    "lanes": 60,
+    "trials": 61560,
+    "pinned": 12,
+    "registered": 60,
+    "sum_held": 480,
+    "contrast_held": 960,
+    "no_turn_misses": 959,
+    "straight_misses": 954
+  },
+  {
+    "level": 1,
+    "root": 12,
+    "reverse": true,
+    "seed": 14130295,
+    "control": true,
+    "sha256": "e61d5b007880537eb567dcf4ee3f5549452d623b72113944214e50c378438d7e",
+    "lanes": 240,
+    "trials": 1023840,
+    "pinned": 12,
+    "registered": 240,
+    "sum_held": 1920,
+    "contrast_held": 3840,
+    "no_turn_misses": 3825,
+    "straight_misses": 3817
+  },
+  {
+    "level": 2,
+    "root": 7,
+    "reverse": false,
+    "seed": 14130296,
+    "control": true,
+    "sha256": "1ca9a813bd7e5337c7e631d9e4df28a0654ec8180828708596622990ff1b09ac",
+    "lanes": 960,
+    "trials": 16536960,
+    "pinned": 12,
+    "registered": 960,
+    "sum_held": 7680,
+    "contrast_held": 15360,
+    "no_turn_misses": 15293,
+    "straight_misses": 15290
+  }
+]

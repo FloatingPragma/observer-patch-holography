@@ -1,0 +1,17 @@
+# Can a single repair support two independent phase readings?
+
+**1, 2a and 2b · A1–A3 and OPH-09.** The [clock comparison](../../../Lean/Time/ClockComparison.lean#L168) needs a third appointment. The [two-frequency theorem](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1676-L1689) needs two exact fringes of irrational frequency ratio on a common time law. A single prepared [Hinge Ratio clock](../hinge_ratio/PHASE.md) gives one phase. Its three corners agree. A second phase must have an independently readable component.
+
+## Constraint and proposal
+
+First test a restriction on Hinge Ratio. Require the total square of all lanes at each home to stay at launch strength through the first two deliveries. Require nonzero launch differences between corners. Check whether tree reversals and positive settled votes permit both throughout a regular disk of radius six. Enumerate the finite cases by two calculations. This excludes only that route to two simultaneous phases.
+
+Test Hinge Votes with the same signs, settlement, corner matching, two retained lanes and strength-dependent reflection. Replace the memory of reversed sides with one bit per corner giving whether its **initial** vote failed. All incident homes agree on the bit. Launch two plus the bit in each lane at that corner. No extra retained pair per reversal. The final law remains open. Test agreement on the opening votes and how much of the joint distribution a uniform reference and local marginals would fix. The law supplies neither a twelve-port current nor a quantum instrument.
+
+## First appointments
+
+Use Levels 2, 3 and 4, homes 15, 63 and 192, chart radii 5, 10 and 16, seeds 14130339 through 14130341 and chart turns 0, 1 and 2 in that order. Root zero and ordinary priority. Run the actual pilot. Use its settled signs to orient the [local clock pattern](../hinge_ratio/PATCH_PLAN.md) and prescribe one failed corner in each triangle by a three-colouring of the chart. Realize the failures by changes of the opening before settlement. If necessary use an exterior corner for parity. Erase the marks on a matched opening and repeat. Keep the packets of the whole sphere in the evolution in each case.
+
+1. Predict two frequencies with $\sin\theta=1/5$ and $\sin\psi=2/5$. Prove or refute constant square in the prepared interior. Require the launch reports to agree after transport. Cross-check a bounded execution with independent updates and small exact runs.
+2. Calibrate two readers separately at the first receipt. Give one only corner sums and the other only differences. Neither may use an arrival index or parity. Work from the fourth powers of the phases to remove parity. Test each on reports shuffled independently of their gains. Retain the identity of the common event when comparing the readers. Infer the affine transfer from the first two events and test every later event. Preserve any ambiguity. Include controls changing each reading without changing the other, a displaced report and a gain change.
+3. Check all three corner colours on the small disk. On the larger disks include a receiver other than the centre within the prepared domain. Check that the quiet control loses the difference channel. State what is supplied about the clock, the preparation, the common time law and the event match. The [reference and its control](../README.md) remain separate.

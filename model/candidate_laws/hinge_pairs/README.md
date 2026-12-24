@@ -10,7 +10,21 @@ On the [spatial test](BALANCE.md) two changing patterns predict a frequency at z
 
 [Receivers four and eight contacts away](REMOTE.md) also recover the gap without any record at the source. They predict a [difference in squared phase slopes](SPEED.md) that a common change of clock cannot remove. The proof gives a constraint on finite linear repairs.
 
-[Crossing two pulses](CROSSING.md) changes the intensity while preserving the linear response. Removing one repair from the medium changes the signal even beyond the changed home.
+[Crossing two pulses](CROSSING.md) changes the intensity while preserving the linear response. Removing one repair from the medium changes the signal even beyond the changed home. In the [comparison with Hinge Ratio](../hinge_ratio/PROBE.md), Pairs gives a fixed response in the [first transmission](ratio_probe.json) and follows the same fixed rule on the [later replies](ratio_return.json). After a [receiver copies a different book](../hinge_ratio/BOOKS.md), the recovered comparisons still predict [which response follows](book_return.json). In a [steady preparation](../hinge_ratio/PHASE.md), both rules give [the same local phase](phase.json). On [a local clock](../hinge_ratio/PATCH.md) Pairs also timestamps [five pulses](patch.json). Across [six approaches](approach.json) two require a gain calibration or aligned neighbours when the changed word is arbitrary. With [one switch](../hinge_ratio/FRONT.md), exact cancellations on the [first arrival](blind.json) leave six late signals in the [stream](stream.json). The extended comparison keeps the true source in all 27 [rotated cases](rotated.json).
+
+On [one ordinary release](LINK.md) the five-sided rings guarantee comparisons that calibrate the gain. From the first two deliveries the observers predict 13,600 later totals across four levels. With only [shuffled late reports](LATE.md) they also recover who replied on each side and how the histories line up. With [one byte per lane](BYTE.md) the late comparison still works under independent changes of scale. The fitted rule corrects three damaged groups in fifteen.
+
+On fresh releases observers [recover the entire surface](RINGS.md) as a network of reports. Its rings predict 1,700 omitted transmission coefficients on other repairs. The reconstruction supplies no physical distances or depth.
+
+[Corner differences](TURN.md) alone recover all the contacts and relative origins again. They also reveal a local turn and assign each slot to its corner. Changing the actual routing in the control leaves all sums identical but breaks the corner assignment.
+
+[Two simultaneous switches](SURVEY.md) can be identified by each of twenty receivers. The finite survey gives three directions under a specified comparison of the switches. Six distinguishable pairs share the same mean position.
+
+[The first changed words](FRONTS.md) at the twelve rings expose cancellation along different routes. On the reserved Level 3 opening, three senders predict another 99 arrival counts. The surface already accounts for them.
+
+[After a home loses its reports](RETENTION.md), neighbours recover the part of its packet balance retained between deliveries. A separate account of every transfer agrees.
+
+[Six internal registers](MEMORY.md) suffice for the same packet replies at each home. The individual records exclude five for any fixed affine update with the current nine inputs.
 
 ## 1 · What is changed?
 
@@ -86,7 +100,7 @@ $$
 
 All [observed profiles](pulse.json) agree. On [Hinge Corners](../hinge_corners/pair_pulse.json) every relative magnitude is one and every coefficient is zero. On both laws the first arrival stays at 13. The rotation distinguishes the two single changes, even though their prompt amplitudes agree. It measures an alternating sum of rates. Other placements with that same sum and product can give the same two readings.
 
-**Limits.** This is a response to a frozen record of local repairs, identifiable with a two-dimensional network and storage at each home. Neither a changed signal front nor a proper time delay follows. The [two phases](CLOCK.md) discriminate a change in response from one affine conversion of the recorded intervals. Stress, a third direction, gravity, moving particles and quantum measurement from the repair remain open.
+**Limits.** This is a response to a frozen record of local repairs, identifiable with a two-dimensional network and storage at each home. This pulse takes the same number of deliveries in each setting. A proper time delay remains open. The [two phases](CLOCK.md) discriminate a change in response from one affine conversion of the recorded intervals. Stress, a third direction, gravity, moving particles and quantum measurement from the repair remain open.
 
 ## Replay
 

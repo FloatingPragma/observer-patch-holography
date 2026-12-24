@@ -1,0 +1,57 @@
+[
+  {
+    "level": 0,
+    "root": 0,
+    "reverse": false,
+    "seed": 14130297,
+    "sha256": [
+      "27862af607d53937a83d1fa00d2fcb0198b66dc52b0b56b7a740aaa1772ca1f3",
+      "85742ae516540ca407f73fee33a129b4f1586fc2d594e1b52168b9c504947777"
+    ],
+    "joint": [
+      [
+        45,
+        53,
+        0,
+        0
+      ]
+    ],
+    "directed": 60,
+    "equal_sums": 2400,
+    "held_each": 960,
+    "matched_on_straight": 958,
+    "straight_on_matched": 957
+  },
+  {
+    "level": 1,
+    "root": 12,
+    "reverse": true,
+    "seed": 14130298,
+    "sha256": [
+      "2ba8734a0c96cd8776ff0bb20565b3342cc2bd5381abc91f0fecf748f7d1bf81",
+      "a2fb049e2721061bc99e6d3c4213b15baec58e7518f2b612b4740a05a484e697"
+    ],
+    "joint": [],
+    "directed": 240,
+    "equal_sums": 9600,
+    "held_each": 3840,
+    "matched_on_straight": 3817,
+    "straight_on_matched": 3827
+  },
+  {
+    "level": 2,
+    "root": 7,
+    "reverse": false,
+    "seed": 14130299,
+    "sha256": [
+      "93026848e65b47a1b26adc9e0da9598efb4c57fe0deb3a5e294cc07dfe621390",
+      "2af24e5da39d7e74c383a375f57e2f66ea04dbca33eb338e03d4ebc730716d92"
+    ],
+    "joint": [],
+    "directed": 960,
+    "equal_sums": 38400,
+    "held_each": 15360,
+    "matched_on_straight": 15294,
+    "straight_on_matched": 15300
+  }
+]

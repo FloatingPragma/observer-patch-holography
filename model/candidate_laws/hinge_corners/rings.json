@@ -1,0 +1,94 @@
+[
+  {
+    "level": 0,
+    "root": 0,
+    "reverse": false,
+    "control": true,
+    "seeds": [
+      14130286,
+      14130290
+    ],
+    "sha256": [
+      "97acc4157d948fbaa9ca389a697c1173edc9ba39a2aa02db284f312e8431d8da",
+      "fad69cc078ee03cec68d4bcb92359531837bcf7047fa6f46177480ebb38c3429"
+    ],
+    "pentagons": 12,
+    "hexagons": 0,
+    "corrected_pairs": 30,
+    "known_lanes": 40,
+    "inferred_lanes": 20,
+    "changed_responses": 0,
+    "held_each": 480,
+    "wrong_root_misses": 474,
+    "changed_side_misses": 390
+  },
+  {
+    "level": 1,
+    "root": 12,
+    "reverse": true,
+    "control": true,
+    "seeds": [
+      14130287,
+      14130291
+    ],
+    "sha256": [
+      "891ed736518c77e59ede1a824f51816119e889c020b2d81401abca09840a0589",
+      "387175af80ed1ca08788531e8899f9dd3c872c64d88f1905635d9c4bac01c04f"
+    ],
+    "pentagons": 12,
+    "hexagons": 30,
+    "corrected_pairs": 120,
+    "known_lanes": 160,
+    "inferred_lanes": 80,
+    "changed_responses": 0,
+    "held_each": 1920,
+    "wrong_root_misses": 1845,
+    "changed_side_misses": 912
+  },
+  {
+    "level": 2,
+    "root": 7,
+    "reverse": false,
+    "control": true,
+    "seeds": [
+      14130288,
+      14130292
+    ],
+    "sha256": [
+      "07f85eb8aec7dfcbe21cc36e695e5e9e4d779f5dc56f06ff88ef47b546cdbd8d",
+      "4ce110ff37f7c6385d23efb2367dfef7377115e06301588d7cfc45ec35ee5920"
+    ],
+    "pentagons": 12,
+    "hexagons": 150,
+    "corrected_pairs": 480,
+    "known_lanes": 640,
+    "inferred_lanes": 320,
+    "changed_responses": 0,
+    "held_each": 7680,
+    "wrong_root_misses": 6384,
+    "changed_side_misses": 1147
+  },
+  {
+    "level": 3,
+    "root": 5,
+    "reverse": true,
+    "control": true,
+    "seeds": [
+      14130289,
+      14130293
+    ],
+    "sha256": [
+      "a8cf7442a87e8b6b74002279a2de7607baf1acf1c6d3e06005b2a5ad05c97cf9",
+      "935c11071141bc0c25aefbd43402479cf07168a09dcf3a83fac4fb51572c53cd"
+    ],
+    "pentagons": 12,
+    "hexagons": 630,
+    "corrected_pairs": 1920,
+    "known_lanes": 2560,
+    "inferred_lanes": 1280,
+    "changed_responses": 0,
+    "held_each": 30720,
+    "wrong_root_misses": 16637,
+    "changed_side_misses": 1204
+  }
+]

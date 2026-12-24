@@ -6,6 +6,18 @@
 
 Hinge Corners is an experiment on a change to the free packets of [Hinge](../hinge/README.md). [Hinge Turn](../hinge_turn/README.md) found four minima whose curvatures differ from a common speed. Here we ask for the same spatial operation on two measured signals. We obtain it locally on a regular patch for a second difference in receipt counts. [Squared principal frequencies still give different slopes](FREQUENCY.md#one-spatial-operation-and-two-frequency-tests). Unison Spindle and Loom remain the reference and control.
 
+The [single-release calibration](../hinge_pairs/LINK.md) recovers the same response of $1/5$ at every home on Levels 0 through 3. The [control readings](link_single.json) include 13,600 withheld totals. [Late reports](../hinge_pairs/LATE.md) also recover the contacts and relative origins in [four separate trials](late.json). [One byte per lane](../hinge_pairs/BYTE.md) suffices on [fresh openings](byte.json).
+
+The [ring test](../hinge_pairs/RINGS.md) transfers the recovered surface across [changes of opening](rings.json). The response stays constant on this control.
+
+[Changing the routing](../hinge_pairs/TURN.md) keeps 50,400 raw sums identical. In [both actual releases per level](turn_routing.json) the measured differences distinguish how the slots are joined.
+
+On [two simultaneous switches](../hinge_pairs/SURVEY.md) every one of twenty receivers identifies both rings. The [control records](survey.json) meet the same finite survey test. This leaves physical depth open.
+
+[Arrival counts](../hinge_pairs/FRONTS.md) between distant rings are predictable from three senders. [The control](fronts.json) records an extra delivery in 72 directions per level.
+
+The [erasure test](../hinge_pairs/RETENTION.md) also recovers the [control balances](retention.json) from neighbouring receivers. Each [control history](memory.json) also tests the [minimum affine memory](../hinge_pairs/MEMORY.md).
+
 ## 1 · What is changed?
 
 Keep the Hinge opening and the rooted tree of corner repairs. Start after settlement. At each of the three corners of a home count the writes to the two incident sides, including their opening signs. The home keeps three local counts even when other homes touch the same corners.

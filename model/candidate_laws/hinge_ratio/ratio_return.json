@@ -1,0 +1,71 @@
+[
+  {
+    "level": 0,
+    "seed": 14130315,
+    "root": 7,
+    "reverse": false,
+    "control": false,
+    "pilot": "b55232b42e18fc803a4fce3164c1f05837e8f666036fd71932c495883996ff25",
+    "placements": [
+      {
+        "centre": 0,
+        "order": [0,1,2],
+        "arms": [1,5,2],
+        "source": 3,
+        "mark": [7,14],
+        "readings": [
+          {"switch_source":false,"switch_probe":false,"sha256":"b21fa43132b2dcdcf80f50935dede341b3192f88eb46d61bee56b6e033379018","power":"14678364/265225","probe":["36/103","-36/103","0"],"source":"-2/5","reply":["1229317875000/8268244348493","-1229317875000/8268244348493","0"],"factor":"3517215031250/8268244348493","ratio":true,"fixed":false,"bits":[2,17,124,1743,23969],"later":[{"ratio":0,"fixed":9,"loss":0,"reverse":0,"contrast":false,"unit":false,"tracks":true,"held_fraction":"21049981880982070341125000/68363864606386434031371049","reflected_fraction":"22572279573302486737121049/68363864606386434031371049"},{"ratio":0,"fixed":9,"loss":6,"reverse":6,"contrast":true,"unit":false,"tracks":true},{"ratio":0,"fixed":9,"loss":9,"reverse":9,"contrast":true,"unit":false,"tracks":true}]},
+          {"switch_source":true,"switch_probe":false,"sha256":"898c2275eff1bb68f8f2b4155f65746b81bf82c50375d35094fc5dfda146b4f5","power":"15696828/265225","probe":["36/103","-36/103","0"],"source":"6/5","reply":["409772625000/2899303854799","-409772625000/2899303854799","0"],"factor":"3517215031250/8697911564397","ratio":true,"fixed":false,"bits":[2,17,124,1744,23995],"later":[{"ratio":0,"fixed":9,"loss":0,"reverse":0,"contrast":false,"unit":false,"tracks":true,"held_fraction":"2674716206823094006125000/8405962842452340875330401","reflected_fraction":"26839616568561344869723609/75653665582071067877973609"},{"ratio":0,"fixed":9,"loss":6,"reverse":6,"contrast":true,"unit":false,"tracks":true},{"ratio":0,"fixed":9,"loss":9,"reverse":9,"contrast":true,"unit":false,"tracks":true}]},
+          {"switch_source":false,"switch_probe":true,"sha256":"57b31bf4bb4cc7cb7ae537fd9e5c3aca8da7c2682153a4805df4f18e0a60b46e","power":"20611164/265225","probe":["-36/103","36/103","0"],"source":"-2/5","reply":["-1229317875000/11176101455693","1229317875000/11176101455693","0"],"factor":"3517215031250/11176101455693","ratio":true,"fixed":false,"bits":[2,17,124,1765,24196],"later":[{"ratio":0,"fixed":9,"loss":0,"reverse":0,"contrast":false,"unit":false,"tracks":true,"held_fraction":"41505099333324035541125000/124905243747943193642110249","reflected_fraction":"58658541262517281147860249/124905243747943193642110249"},{"ratio":0,"fixed":9,"loss":6,"reverse":6,"contrast":true,"unit":false,"tracks":true},{"ratio":0,"fixed":9,"loss":9,"reverse":9,"contrast":true,"unit":false,"tracks":true}]},
+          {"switch_source":true,"switch_probe":true,"sha256":"af4972bb4951644a9a4fe344adbf904ce5bea7b3eadc5a8c2085e81b36b20547","power":"21629628/265225","probe":["-36/103","36/103","0"],"source":"6/5","reply":["-409772625000/3924537179599","409772625000/3924537179599","0"],"factor":"3517215031250/11773611538797","ratio":true,"fixed":false,"bits":[2,17,124,1766,24275],"later":[{"ratio":0,"fixed":9,"loss":0,"reverse":0,"contrast":false,"unit":false,"tracks":true,"held_fraction":"5078693580506409606125000/15401992074054873581800801","reflected_fraction":"68168083289834298827957209/138617928666493862236207209"},{"ratio":0,"fixed":9,"loss":6,"reverse":6,"contrast":true,"unit":false,"tracks":true},{"ratio":0,"fixed":9,"loss":9,"reverse":9,"contrast":true,"unit":false,"tracks":true}]}
+        ]
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "seed": 14130316,
+    "root": 0,
+    "reverse": true,
+    "control": false,
+    "pilot": "9cbd45153de4bf5f326fcfb1e613e97f87e25e63445bc00c5716ad69e4d8f002",
+    "placements": [
+      {
+        "centre": 0,
+        "order": [0,1,2],
+        "arms": [4,3,8],
+        "source": 12,
+        "mark": [1,6],
+        "readings": [
+          {"switch_source":false,"switch_probe":false,"sha256":"0f30fe26305c56372b23a2b0e7e73958905b6223c6948c22582cb996760598b5","power":"14876028/265225","probe":["-36/103","0","36/103"],"source":"14/5","reply":["-409772625000/2783127001999","0","409772625000/2783127001999"],"factor":"3517215031250/8349381005997","ratio":true,"fixed":false,"bits":[2,17,123,1805,24510],"later":[{"ratio":0,"fixed":9,"loss":0,"reverse":0,"contrast":false,"unit":false,"tracks":true,"held_fraction":"2402303558188774906125000/7745795909255941749996001","reflected_fraction":"23349828007502624641714009/69712163183303475749964009"},{"ratio":0,"fixed":9,"loss":6,"reverse":6,"contrast":true,"unit":false,"tracks":true},{"ratio":0,"fixed":9,"loss":9,"reverse":9,"contrast":true,"unit":false,"tracks":true}]},
+          {"switch_source":true,"switch_probe":false,"sha256":"5e090cfb0715f44273c80a06d16b78f38ad4041fa8ef4f65e2e2558c0437a39d","power":"9783708/265225","probe":["-36/103","0","36/103"],"source":"6/5","reply":["-1229317875000/6605280077837","0","1229317875000/6605280077837"],"factor":"3517215031250/6605280077837","ratio":true,"fixed":false,"bits":[2,17,124,1813,24551],"later":[{"ratio":0,"fixed":9,"loss":0,"reverse":0,"contrast":false,"unit":false,"tracks":true,"held_fraction":"9351976022616117345125000/43629724906670364778598569","reflected_fraction":"9536145731952370480348569/43629724906670364778598569"},{"ratio":0,"fixed":9,"loss":6,"reverse":6,"contrast":true,"unit":false,"tracks":true},{"ratio":0,"fixed":9,"loss":9,"reverse":9,"contrast":true,"unit":false,"tracks":true}]},
+          {"switch_source":false,"switch_probe":true,"sha256":"829ea0a77ac48a1ab2c1ba0c8aeaa7d71876792b6c0638207cde5c22e9ad44aa","power":"16661628/265225","probe":["36/103","0","-36/103"],"source":"14/5","reply":["409772625000/3043838291599","0","-409772625000/3043838291599"],"factor":"3517215031250/9131514874797","ratio":true,"fixed":false,"bits":[2,17,124,1805,24592],"later":[{"ratio":0,"fixed":9,"loss":0,"reverse":0,"contrast":false,"unit":false,"tracks":true,"held_fraction":"3013622002587236106125000/9264951545404318953976801","reflected_fraction":"31520362733251868677541209/83384563908638870585791209"},{"ratio":0,"fixed":9,"loss":6,"reverse":6,"contrast":true,"unit":false,"tracks":true},{"ratio":0,"fixed":9,"loss":9,"reverse":9,"contrast":true,"unit":false,"tracks":true}]},
+          {"switch_source":true,"switch_probe":true,"sha256":"04f5e59283c9680ff06b8fa0716d05d674519ecf0f4526434d54680520ef080a","power":"11569308/265225","probe":["36/103","0","-36/103"],"source":"6/5","reply":["1229317875000/7134834874637","0","-1229317875000/7134834874637"],"factor":"3517215031250/7134834874637","ratio":true,"fixed":false,"bits":[2,17,124,1814,24635],"later":[{"ratio":0,"fixed":9,"loss":0,"reverse":0,"contrast":false,"unit":false,"tracks":true,"held_fraction":"13077092204967116145125000/50905868688336375505881769","reflected_fraction":"13087173331267382407631769/50905868688336375505881769"},{"ratio":0,"fixed":9,"loss":6,"reverse":6,"contrast":true,"unit":false,"tracks":true},{"ratio":0,"fixed":9,"loss":9,"reverse":9,"contrast":true,"unit":false,"tracks":true}]}
+        ]
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "seed": 14130317,
+    "root": 12,
+    "reverse": false,
+    "control": false,
+    "pilot": "5ab2c6762b8c976c2fd2a5a1b6c3aeca2c9b7310438a6d11f4beda50e49efc99",
+    "placements": [
+      {
+        "centre": 0,
+        "order": [0,1,2],
+        "arms": [16,3,32],
+        "source": 48,
+        "mark": [1,12],
+        "readings": [
+          {"switch_source":false,"switch_probe":false,"sha256":"f43202b7c37227d4e8339f222e10de3191c0c85c06cd7c3cba12d1bd9354938b","power":"16537308/265225","probe":["-36/103","36/103","0"],"source":"6/5","reply":["-1229317875000/9074191378637","1229317875000/9074191378637","0"],"factor":"3517215031250/9074191378637","ratio":true,"fixed":false,"bits":[2,17,124,1779,24177],"later":[{"ratio":0,"fixed":9,"loss":0,"reverse":0,"contrast":false,"unit":false,"tracks":true,"held_fraction":"26719359898609617645125000/82340949176130058699977769","reflected_fraction":"30879986125418564101727769/82340949176130058699977769"},{"ratio":0,"fixed":9,"loss":6,"reverse":6,"contrast":true,"unit":false,"tracks":true},{"ratio":0,"fixed":9,"loss":9,"reverse":9,"contrast":true,"unit":false,"tracks":true}]},
+          {"switch_source":true,"switch_probe":false,"sha256":"7eb4575e57d9de4c129d9348eddf3aaee2d9e86c2b06ee74517e5599ed30ee20","power":"15518844/265225","probe":["-36/103","36/103","0"],"source":"-2/5","reply":["-409772625000/2873582141071","409772625000/2873582141071","0"],"factor":"3517215031250/8620746423213","ratio":true,"fixed":false,"bits":[2,17,124,1779,24184],"later":[{"ratio":0,"fixed":9,"loss":0,"reverse":0,"contrast":false,"unit":false,"tracks":true,"held_fraction":"2614403674720673290125000/8257474321482192545027041","reflected_fraction":"26046032668751796340993369/74317268893339732905243369"},{"ratio":0,"fixed":9,"loss":6,"reverse":6,"contrast":true,"unit":false,"tracks":true},{"ratio":0,"fixed":9,"loss":9,"reverse":9,"contrast":true,"unit":false,"tracks":true}]},
+          {"switch_source":false,"switch_probe":true,"sha256":"6ad93d4b54c2a1a639fe3e8ab39af5f51d2d8bce60fe1b44f6b962d0992846fe","power":"10604508/265225","probe":["36/103","-36/103","0"],"source":"6/5","reply":["1229317875000/6837705740237","-1229317875000/6837705740237","0"],"factor":"3517215031250/6837705740237","ratio":true,"fixed":false,"bits":[2,17,123,1781,24163],"later":[{"ratio":0,"fixed":9,"loss":0,"reverse":0,"contrast":false,"unit":false,"tracks":true,"held_fraction":"10986958089499153245125000/46754219790070020120816169","reflected_fraction":"11025658548468989922566169/46754219790070020120816169"},{"ratio":0,"fixed":9,"loss":6,"reverse":6,"contrast":true,"unit":false,"tracks":true},{"ratio":0,"fixed":9,"loss":9,"reverse":9,"contrast":true,"unit":false,"tracks":true}]},
+          {"switch_source":true,"switch_probe":true,"sha256":"a172f7e424c047b85ec441d8a1f8b31d2d4db9823f6964121c7bd1fa3be7b79c","power":"9586044/265225","probe":["36/103","-36/103","0"],"source":"-2/5","reply":["409772625000/2184034550671","-409772625000/2184034550671","0"],"factor":"3517215031250/6552103652013","ratio":true,"fixed":false,"bits":[2,17,123,1781,24128],"later":[{"ratio":0,"fixed":9,"loss":0,"reverse":0,"contrast":false,"unit":false,"tracks":true,"held_fraction":"997545574909274490125000/4770006918524676866550241","reflected_fraction":"9210548940436744434702169/42930062266722091798952169"},{"ratio":0,"fixed":9,"loss":6,"reverse":6,"contrast":true,"unit":false,"tracks":true},{"ratio":0,"fixed":9,"loss":9,"reverse":9,"contrast":true,"unit":false,"tracks":true}]}
+        ]
+      }
+    ]
+  }
+]

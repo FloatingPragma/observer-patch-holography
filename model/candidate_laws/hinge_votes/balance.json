@@ -1,0 +1,284 @@
+[
+  {
+    "level": 0,
+    "seed": 14130419,
+    "homes": 20,
+    "pilot": null,
+    "runs": [
+      {
+        "source": null,
+        "sha256": "a6e92514d1d6830f18628f113c07609f3300a9c0fa85e8aa41862d7258b000c0",
+        "error": "29293803/2658455991569831745807614120560689152",
+        "forecasts": 140,
+        "changes": {
+          "decrease": 72,
+          "increase": 68
+        },
+        "excluded": 140,
+        "refined_sha256": "b146eaff3c31db3f6fa83273cb5ee947e624495ca652f1412a9b6c1ab86462d4",
+        "refined_error": "29293803/49039857307708443467467104868809893875799651909875269632",
+        "histories": [
+          {
+            "bits": 48,
+            "omit_first": false,
+            "calibrations": 6,
+            "lengths": [
+              ["complete", 9, 6],
+              ["width", 4, 2],
+              ["width", 5, 6],
+              ["width", 6, 3],
+              ["width", 7, 1],
+              ["width", 8, 2]
+            ]
+          },
+          {
+            "bits": 96,
+            "omit_first": false,
+            "calibrations": 6,
+            "lengths": [
+              ["complete", 9, 20]
+            ]
+          },
+          {
+            "bits": 96,
+            "omit_first": true,
+            "calibrations": 0,
+            "lengths": [
+              ["complete", 9, 20]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "seed": 14130420,
+    "homes": 80,
+    "pilot": null,
+    "runs": [
+      {
+        "source": null,
+        "sha256": "c2ec9eb5944fed78687d0de55027062a0bf8988b210145ce4d527cc3feee32f0",
+        "error": "113920345/5316911983139663491615228241121378304",
+        "forecasts": 560,
+        "changes": {
+          "decrease": 311,
+          "increase": 249
+        },
+        "excluded": 560,
+        "refined_sha256": "c302cfcf0304f86775605dac2b676a565583949ba98f70ed99258d4dd4c36f15",
+        "refined_error": "113920345/98079714615416886934934209737619787751599303819750539264",
+        "histories": [
+          {
+            "bits": 48,
+            "omit_first": false,
+            "calibrations": 28,
+            "lengths": [
+              ["complete", 9, 17],
+              ["width", 4, 10],
+              ["width", 5, 18],
+              ["width", 6, 6],
+              ["width", 7, 9],
+              ["width", 8, 20]
+            ]
+          },
+          {
+            "bits": 96,
+            "omit_first": false,
+            "calibrations": 28,
+            "lengths": [
+              ["complete", 9, 80]
+            ]
+          },
+          {
+            "bits": 96,
+            "omit_first": true,
+            "calibrations": 0,
+            "lengths": [
+              ["complete", 9, 80]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "seed": 14130421,
+    "homes": 320,
+    "pilot": null,
+    "runs": [
+      {
+        "source": null,
+        "sha256": "8fcb88725d6ed53c745078a7d7d740a8bf73d1156dcbffa78d5abc84eb6609c9",
+        "error": "113920345/2658455991569831745807614120560689152",
+        "forecasts": 2240,
+        "changes": {
+          "decrease": 1256,
+          "increase": 984
+        },
+        "excluded": 2240,
+        "refined_sha256": "0de1730fa7169084802611bc0cb70a4793c67b57853debb34fbdf486c645290e",
+        "refined_error": "113920345/49039857307708443467467104868809893875799651909875269632",
+        "histories": [
+          {
+            "bits": 48,
+            "omit_first": false,
+            "calibrations": 65,
+            "lengths": [
+              ["complete", 9, 89],
+              ["width", 4, 39],
+              ["width", 5, 59],
+              ["width", 6, 36],
+              ["width", 7, 43],
+              ["width", 8, 54]
+            ]
+          },
+          {
+            "bits": 96,
+            "omit_first": false,
+            "calibrations": 65,
+            "lengths": [
+              ["complete", 9, 320]
+            ]
+          },
+          {
+            "bits": 96,
+            "omit_first": true,
+            "calibrations": 0,
+            "lengths": [
+              ["complete", 9, 320]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "seed": 14130422,
+    "homes": 1,
+    "pilot": "d18420c98c38d7885c5488b259fc74e3d707e6ec96359947f1efcabff08104a8",
+    "runs": [
+      {
+        "source": null,
+        "sha256": "338d4ca68c7f5829510ad6a7ebe08a8fadada7b24ec82a47ffaeddcf9e44b861",
+        "error": "452426513/5316911983139663491615228241121378304",
+        "forecasts": 7,
+        "changes": {
+          "small": 7
+        },
+        "excluded": 0,
+        "refined_sha256": "84406ec752655faf531782534559a663dc47459cd0a8b830019c851ea3c5bad2",
+        "refined_error": "452426513/98079714615416886934934209737619787751599303819750539264",
+        "histories": [
+          {
+            "bits": 48,
+            "omit_first": false,
+            "calibrations": 0,
+            "lengths": [
+              ["width", 6, 1]
+            ]
+          },
+          {
+            "bits": 96,
+            "omit_first": false,
+            "calibrations": 0,
+            "lengths": [
+              ["complete", 9, 1]
+            ]
+          },
+          {
+            "bits": 96,
+            "omit_first": true,
+            "calibrations": 0,
+            "lengths": [
+              ["complete", 9, 1]
+            ]
+          }
+        ]
+      },
+      {
+        "source": 7,
+        "sha256": "1fef04cfb8ffbba578cceb4573675d3efb6336a2e739bd444f3241fbad8f0b78",
+        "error": "452426513/5316911983139663491615228241121378304",
+        "forecasts": 7,
+        "changes": {
+          "decrease": 5,
+          "increase": 1,
+          "small": 1
+        },
+        "excluded": 6,
+        "refined_sha256": "c52e2bc5ff5ebaf76163fb119c67c7274ed4748c20cfce24308596b1101e5b09",
+        "refined_error": "452426513/98079714615416886934934209737619787751599303819750539264",
+        "histories": [
+          {
+            "bits": 48,
+            "omit_first": false,
+            "calibrations": 0,
+            "lengths": [
+              ["width", 6, 1]
+            ]
+          },
+          {
+            "bits": 96,
+            "omit_first": false,
+            "calibrations": 0,
+            "lengths": [
+              ["complete", 9, 1]
+            ]
+          },
+          {
+            "bits": 96,
+            "omit_first": true,
+            "calibrations": 0,
+            "lengths": [
+              ["complete", 9, 1]
+            ]
+          }
+        ]
+      },
+      {
+        "source": 72,
+        "sha256": "83f031a67d3402a277a59ed24c88203647a69a1d0b5d5ebf911bc18e10920ea0",
+        "error": "452426513/5316911983139663491615228241121378304",
+        "forecasts": 7,
+        "changes": {
+          "decrease": 3,
+          "increase": 1,
+          "small": 3
+        },
+        "excluded": 4,
+        "refined_sha256": "affca7ddcd4c1216cfc0bdeb2701acc7fa6ce2381621c07ad188aa48611b4c54",
+        "refined_error": "452426513/98079714615416886934934209737619787751599303819750539264",
+        "histories": [
+          {
+            "bits": 48,
+            "omit_first": false,
+            "calibrations": 0,
+            "lengths": [
+              ["width", 6, 1]
+            ]
+          },
+          {
+            "bits": 96,
+            "omit_first": false,
+            "calibrations": 0,
+            "lengths": [
+              ["complete", 9, 1]
+            ]
+          },
+          {
+            "bits": 96,
+            "omit_first": true,
+            "calibrations": 0,
+            "lengths": [
+              ["complete", 9, 1]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
