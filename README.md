@@ -71,7 +71,10 @@ show why we study level 202 and where it conflicts with other measurements.
 **One local rule must account for everything the observers can measure.**
 Start a sphere of cells at random. Each cell compares records with its
 neighbours and applies the same repair rule. Could observers inside that
-process recover the physics of our Universe?
+process recover the physics of our Universe? Finding that rule, the unifying
+repair law with which observers reconstruct exactly our Universe, is the main
+goal of the project. The reference candidate is
+[Janus](model/candidate_laws/janus/README.md).
 
 The [eight core papers](paper/README.md) trace how observers can agree on a
 history, assign quantum probabilities and reconstruct space and time. Under
@@ -184,7 +187,7 @@ observers make of their records.
 OPH turns that idea into a program you can run. The whole story has five parts.
 
 <p align="center">
-  <img src="assets/oph-argument.png" alt="The argument in eight pictures. Two cells compare loads and even them out. Any order of work leaves one answer. A journal that has heard k rounds of news is a ball. Every cell gives the same twelve answers. The patch reads as a smooth field. The patch holds a third direction. All observers share one order of events. A full boundary that takes in more entropy means curved space.">
+  <img src="assets/oph-argument.png" alt="The argument in eight pictures. Two cells compare records and repair a disagreement. Any order of work leaves one answer. A journal that has heard k rounds of news is a ball. Every cell gives the same twelve answers. The patch reads as a smooth field. The patch holds a third direction. All observers share one order of events. A full boundary that takes in more entropy means curved space.">
 </p>
 
 ### 1. The machine: layer 1 computes the laws
@@ -193,9 +196,10 @@ Take an icosahedron, the twenty-sided die, and split each triangle into four,
 again and again. Every triangle holds one *native observer*, an
 **echosahedron**: an icosahedral cell with twelve ports, three of which lead to
 its neighbours. Native observers are not conscious and do not think. Each one
-executes the same fixed rule, **[the repair law](model/candidate_laws/janus/README.md)**, in a version
-called Janus: one face of its comparison looks back at the last answer, the
-other forward to the next request.
+executes the same fixed rule, the repair law. Its reference candidate,
+**[Janus](model/candidate_laws/janus/README.md)**, is named for two faces: one
+face of its comparison looks back at the last answer, the other forward to the
+next request.
 
 Each cell keeps one of the twelve directions of its icosahedron. A neighbour
 asks it for a direction. The cell draws one private reference direction and
@@ -237,8 +241,8 @@ record delivered. The tests run on screens of 20 and 80 cells.
   quantum field that propagates is open.
   [Continuum limit](model/candidate_laws/janus/FIELDS.md#continuum-limit)
 - **Particles are what observers can follow.** A particle is a lasting pattern
-  that observers can track as it moves and interacts. The repair law has not
-  yet produced one that moves after release.
+  that observers can track as it moves and interacts. A pattern that moves
+  after release is open on the repair law.
   [Scorecard](model/candidate_laws/janus/SCORECARD.md)
 
 **Where the ideas connect.** The order of the records is a causal set in the
@@ -385,16 +389,18 @@ The [paper index](paper/README.md) adds the companion papers on
 
 ## What we are working on
 
-**The repair law has to give quantum measurement, gauge symmetry,
-relativistic 3+1D geometry and Einstein gravity together.** On the repair
-law, observers agree on one history. The order of their records is a causal
+**We are looking for the final repair law.** The main goal of the project is
+the unifying repair law with which observers reconstruct exactly our Universe.
+It has to give quantum measurement, gauge symmetry, relativistic 3+1D geometry
+and Einstein gravity together. The reference candidate is Janus. On Janus,
+observers agree on one history. The order of their records is a causal
 set that fits a curved 3+1D spacetime among other geometries, and the arrival
 of records has a continuum limit with a local field equation. The makers
 supply the private reference draw behind the quantum odds and the
 twelve-direction response. Clocks, distances, a particle that moves and
 gravity are open. The [requirements](model/candidate_laws/REQUIREMENTS.md) and
 the [scorecard](model/candidate_laws/janus/SCORECARD.md) track the four
-derivations on this law. Once all four close, the next stage is to check all
+derivations on this candidate. Once all four close, the next stage is to check all
 31 OpenWave criteria.
 
 [Read the repair law and its scorecard](model/candidate_laws/janus/README.md)
