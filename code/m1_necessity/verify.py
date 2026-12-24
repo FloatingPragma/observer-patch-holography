@@ -6,7 +6,7 @@ from itertools import product
 from pathlib import Path
 
 from . import check, balanced_check
-from .audit import consumer_audit, downstream_audit
+from .audit import GRAPH, REGISTRY, consumer_audit, downstream_audit
 import pin_scope
 
 HERE = Path(__file__).resolve().parent
@@ -16,11 +16,9 @@ ROOT = HERE.parents[1]
 def pins():
     names = [p.relative_to(ROOT).as_posix() for p in HERE.iterdir()
              if p.suffix in (".py",".md") or p.name in ("consumers.json","downstream.json")]
-    names += ["Lean/Geometry/M1Necessity.lean","Lean/Geometry/M1NecessityAxiomAudit.lean",
-              "paper/tex_fragments/CROSSING_READ_AREA_LAW.tex",
-              "paper/tex_fragments/SOURCE_NET_FLRW_RECORD_DENSITY.tex",
-              "paper/tex_fragments/SOURCE_METRIC_SCALAR_CONTINUUM.tex",
-              "paper/tex_fragments/M1_NECESSITY.tex",
+    names += [p.relative_to(ROOT).as_posix() for p in (REGISTRY, GRAPH)]
+    names += ["code/m1_necessity/lean/Geometry/M1Necessity.lean",
+              "code/m1_necessity/lean/M1NecessityAxiomAudit.lean",
               "Lean/Geometry/FlatDiamondNormalization.lean"]
     return {name:hashlib.sha256((ROOT/name).read_bytes()).hexdigest() for name in sorted(pin_scope.bound(names))}
 

@@ -2,6 +2,8 @@
 
 from copy import deepcopy
 from fractions import Fraction as F
+import gzip
+from hashlib import sha256
 from itertools import product
 import json
 import os
@@ -123,8 +125,17 @@ def test_zero_boundary_energy_includes_missing_neighbors():
     assert boundary > 0
 
 
+def test_archived_consumer_inputs_match_original_files():
+    # SHA-256 of the uncompressed files in claims/ at archive-2026-12-17.
+    for path, digest in (
+        (audit.REGISTRY, "a80a9dd64fca3a5c01b3ff0327850bec9a6ed1fa25b8546cebf0ca5dea5b482b"),
+        (audit.GRAPH, "c6b359e84c5c8d19518ff99e6848a516132017fe7b3ed24a1b76e4b6629506cd"),
+    ):
+        assert sha256(gzip.decompress(path.read_bytes())).hexdigest() == digest
+
+
 def test_consumer_inventory_detects_an_added_dependency():
-    registry = check.strict_load(ROOT/"claims/claim_registry.yaml")
+    registry = check.strict_load(audit.REGISTRY)
     extra = deepcopy(registry["claims"][0])
     extra["claim_id"] = "NEW-M1-CONSUMER"
     extra["assumptions"] = [next(iter(audit.KEYS))]
@@ -137,8 +148,8 @@ def test_downstream_closure_rejects_omission_and_new_dependency(packet):
     expected=check.strict_load(ROOT/'code/m1_necessity/downstream.json')
     with pytest.raises(ValueError,match='coverage'):
         audit.downstream_audit(expected=expected[:-1])
-    registry=check.strict_load(ROOT/'claims/claim_registry.yaml')
-    graph=check.strict_load(ROOT/'claims/dependency_graph.json')
+    registry=check.strict_load(audit.REGISTRY)
+    graph=check.strict_load(audit.GRAPH)
     other=next(row['claim_id'] for row in registry['claims'] if row['claim_id'] not in set(expected)|audit.OWN)
     graph['edges'].append({'from':next(iter(audit.EXPECTED)),'to':other,'role':'new explicit dependency'})
     with pytest.raises(ValueError,match='coverage'):
@@ -237,6 +248,9 @@ print(verify.verify(check.strict_load(verify.HERE/'receipt.json')))
 def test_noncanonical_json_rejected(tmp_path,text):
     path = tmp_path/"bad.json";path.write_text(text,encoding="utf-8")
     with pytest.raises(ValueError): check.strict_load(path)
+    compressed = tmp_path / "bad.json.gz"
+    compressed.write_bytes(gzip.compress(path.read_bytes()))
+    with pytest.raises(ValueError): check.strict_load(compressed)
 
 
 def test_actual_optimized_cli_rejects_junk(tmp_path):
@@ -399,14 +413,24 @@ def test_entire_small_clipped_spectrum_has_the_proved_lower_bound():
 
 
 def test_all_public_lean_results_have_transitive_audits_and_ci():
-    source = (ROOT/"Lean/Geometry/M1Necessity.lean").read_text(encoding="utf-8")
-    gate = (ROOT/"Lean/Geometry/M1NecessityAxiomAudit.lean").read_text(encoding="utf-8")
+    from tools import check_experiment_lean as experiments
+
+    folder = verify.HERE / "lean"
+    proof = folder / "Geometry/M1Necessity.lean"
+    audit_file = folder / "M1NecessityAxiomAudit.lean"
+    source = proof.read_text(encoding="utf-8")
+    gate = audit_file.read_text(encoding="utf-8")
     names = re.findall(r'^theorem (\w+)',source,re.M)
     assert len(names) == 17
     assert {"OPH.M1Necessity."+n for n in names} == set(re.findall(r'^audit_m1_necessity (OPH\.\S+)',gate,re.M))
     assert '#guard_msgs in\naudit_m1_necessity sorryAx' in gate
     assert '#guard_msgs in\naudit_m1_necessity Lean.ofReduceBool' in gate
+    assert "Geometry.M1Necessity" in experiments.imports(audit_file)
+    frozen = experiments.historical_checks()
+    active = {p for p in experiments.sources() if not experiments.is_frozen(p, frozen)}
+    assert {proof, audit_file} <= active
     ci = (ROOT/".github/workflows/lean.yml").read_text(encoding="utf-8")
-    assert re.search(r'^\s*"Geometry.M1NecessityAxiomAudit"\s*$',ci,re.M)
+    assert any(line.lstrip().startswith("run:") and "tools/check_experiment_lean.py" in line
+               for line in ci.splitlines())
 
 

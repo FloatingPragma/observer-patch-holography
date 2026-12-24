@@ -1,6 +1,7 @@
 # Downstream necessity audit
 
-The machine-checked inventory selects every current claim whose assumptions
+The machine-checked inventory selects every claim in the
+[archived registry](inputs/claim_registry.yaml.gz) whose assumptions
 directly contain the golden population/read/clock/count law, the complete M1
 routing interface, the metric-kernel scalar action or the dense independent-
 record experiment. The receipt binds all five direct consumers in the claim registry.
@@ -8,7 +9,7 @@ Adding or omitting a consumer requires an explicit inventory update, not a
 silently shortened list. The dispositions concern the named results below;
 several registry rows collect much broader mixed-scope conclusions.
 
-Following these dependencies forward gives the 99 claims enumerated in
+Following the [archived dependencies](inputs/dependency_graph.json.gz) forward gives the 99 claims enumerated in
 `downstream.json`, including the five direct consumers. The receipt retains each row's exact
 assumptions, original full-row hash and every internal dependency edge with
 its stated role. A missing row or newly reachable claim fails verification.
@@ -80,7 +81,7 @@ CAR action, Gibbs reference and clock-transfer services; the latter supplies
 its biased carrier, known faithful preparation and exact flagged-code domain.
 Neither inherits the dense M1 read law, a physical continuum, particle mass
 or source-selected field interpretation from these contextual dependencies.
-The current closure audit retains their full assumptions and edge roles.
+The closure audit retains their full assumptions and edge roles.
 
 The native finite-effect coverage claim is a contextual descendant of the
 coherent-code construction. It retains its fixed weighted H66 carrier,
