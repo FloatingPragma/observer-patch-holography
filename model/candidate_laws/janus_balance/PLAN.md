@@ -15,3 +15,11 @@ Use seeds from 14190000 on Level 0 and 14191000 on Level 1. Use 32 and 16 comple
 ## 2b · Observer interface
 
 Derive the largest set of currents compatible with the supplied comparisons and distinguish it from the domain that permits positive trace effects. Check in both directions whether every ideal qubit question with finitely many answers fits and whether all disjoint event refinements follow. Separate ideal real settings, finite algebraic settings and executed trials. Check which assumptions about turns, reference, reset, clocks and physical realization the result needs.
+
+## 2a · Six comparison settings in place of arbitrary turns
+
+A detector on just the native chart can exceed the qubit effect domain. Test a new operational criterion. For each of the six axes require a second setting with the same answer names. The equal mixture of the original and the second must give the same answer frequencies as asking the original after a sharp Janus question on that axis, grouping over the intervening signs. Retain the full records in both protocols. Require the rule again after any finite succession of changes.
+
+Prove or refute that bounded answer probabilities under this one requirement force affine response on the three measured directions and the full qubit bound, even for an arbitrary starting table on the twelve preparations. Implement every change on the signed switch. Test that valid tables stay usable, that a setting outside the bound fails after finite changes and that unequal even parts and nongeometric odd parts are excluded. Distinguish assuming the closure property from verifying it for the proposed law.
+
+Test actual books with the joint menu, a held sequence of seven changes (0, 4, 8, 1, 5, 9, 0), and one more change about 4. Compare the equal mixture of the last two settings against an intervening sharp question about 4 followed by the seven-change menu. Use 32 new complete Level 0 books per input per protocol, consecutive blocks from 14192000. Keep every intervening answer. Compare grouped responses and test whether the retained labels distinguish the procedures. Check both versions all the way through settlement.
