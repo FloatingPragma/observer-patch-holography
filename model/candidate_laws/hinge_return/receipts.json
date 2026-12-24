@@ -1,0 +1,170 @@
+{
+  "controlled": {
+    "initial": "8e78ee2661c346aa0a6548e756bc800eb7aee9e27e4959a880f3ed4dce8badec",
+    "responses": {
+      "0-0": {
+        "original": "c177f50fb6ca5bef22f494d26f00a3c2f950988313427fc0096e84102ee2f30b",
+        "probe": "02564caba830d9082ad5d90bf358a9e4a19f86060597322c9c9f8c5e877381d7",
+        "prompt": [
+          "2/3",
+          "-1/3",
+          "2/3"
+        ],
+        "input_tail": "0",
+        "raw": [
+          "0",
+          "0",
+          "0"
+        ],
+        "isolated": "0"
+      },
+      "0-1": {
+        "original": "e04b82c7c834c7650d80cfe9db55e37d37f6c3b0ad6381336be4708fe93c9bea",
+        "probe": "ef5ce4c441b0e92b5dcda913116f0b657d0423e1e47e0d8eefb5058b826e5a18",
+        "prompt": [
+          "2/3",
+          "-1/3",
+          "2/3"
+        ],
+        "input_tail": "3/2",
+        "raw": [
+          "1",
+          "-1/2",
+          "1"
+        ],
+        "isolated": "0"
+      },
+      "1-0": {
+        "original": "ddc1ebece6364821de053030b779b8a68225110efaf8244babb8ef7bab8b881b",
+        "probe": "9262a14e89d6029558c0f6699a8a2ce230170594c417ab8d5e0d443d87d6be4d",
+        "prompt": [
+          "1/2",
+          "-1/2",
+          "1/2"
+        ],
+        "input_tail": "0",
+        "raw": [
+          "1/4",
+          "1/4",
+          "1/4"
+        ],
+        "isolated": "1/4"
+      },
+      "1-1": {
+        "original": "f36cf673d25543d3fb5d9b027dd3db0b62b70bd9dbfb0dd86741b7ebcfe5c36a",
+        "probe": "7405fc69c96e1d23c4485f94303a83f5d8b7348f8a80f34522ca564f1940dd04",
+        "prompt": [
+          "1/2",
+          "-1/2",
+          "1/2"
+        ],
+        "input_tail": "3/2",
+        "raw": [
+          "1",
+          "-1/2",
+          "1"
+        ],
+        "isolated": "1/4"
+      },
+      "2-0": {
+        "original": "681ae2fdc154510315517f6a5ae82eae23adf1b0644cbe205e486779981c36ea",
+        "probe": "59d66f2608d824588ad45c746c04af868adc53116cac2af912f3e8b5357f0106",
+        "prompt": [
+          "1/2",
+          "-1/2",
+          "1/2"
+        ],
+        "input_tail": "0",
+        "raw": [
+          "1/4",
+          "1/4",
+          "1/4"
+        ],
+        "isolated": "1/4"
+      },
+      "2-1": {
+        "original": "44120e6bd62b874df4c1050f2ecbfe32eb2171f43eb92c26daab297f449bd178",
+        "probe": "97ae1f44bcf4fcab6703e085ce88ab64b824fd2dfb7bc0f2734a29970d8516be",
+        "prompt": [
+          "1/2",
+          "-1/2",
+          "1/2"
+        ],
+        "input_tail": "3/2",
+        "raw": [
+          "1",
+          "-1/2",
+          "1"
+        ],
+        "isolated": "1/4"
+      },
+      "3-0": {
+        "original": "609a611b7c95a9a00783009e560eec456282a4b5acf90086eab8e4dbe331cbf2",
+        "probe": "bcf59eaa01594167f23d1105effe2b9bcf3854cc97b2a289823c2a68df43e8c4",
+        "prompt": [
+          "2/5",
+          "-3/5",
+          "2/5"
+        ],
+        "input_tail": "0",
+        "raw": [
+          "8/25",
+          "8/25",
+          "8/25"
+        ],
+        "isolated": "8/25"
+      },
+      "3-1": {
+        "original": "40d302494edb89767d17ab890b4fbb83e1d77b337d894cf1a14c3e7f87bb5b0a",
+        "probe": "f4c71740b38f2bf8e1c0053313dbc7f10c785ce85d23cf6d7739f00cf818d6d4",
+        "prompt": [
+          "2/5",
+          "-3/5",
+          "2/5"
+        ],
+        "input_tail": "3/2",
+        "raw": [
+          "23/25",
+          "-29/50",
+          "23/25"
+        ],
+        "isolated": "8/25"
+      }
+    }
+  },
+  "held": {
+    "0": {
+      "counts": {
+        "count_3": 11,
+        "predicted": 360,
+        "wrong": 0,
+        "memoryless_wrong": 156,
+        "count_4": 8,
+        "count_5": 1
+      },
+      "sha256": "096408ea40fab3cc780cb2087e18de3524a0435390a003136552af247719c8e7"
+    },
+    "1": {
+      "counts": {
+        "count_3": 46,
+        "predicted": 1440,
+        "wrong": 0,
+        "memoryless_wrong": 609,
+        "count_4": 32,
+        "count_5": 2
+      },
+      "sha256": "6cf2a7785560b000f703fc1c15e6e0b23995cbbc76d92c680f0723b152f73b1e"
+    },
+    "2": {
+      "counts": {
+        "count_3": 175,
+        "predicted": 5760,
+        "wrong": 0,
+        "memoryless_wrong": 2580,
+        "count_4": 134,
+        "count_5": 11
+      },
+      "sha256": "903f4534ce69a44d38b0967b399aaf16fbb4ac4c485eec7a3089aa31d0309479"
+    }
+  }
+}

@@ -18,6 +18,14 @@
 
 [Hinge](hinge/README.md) keeps one sign on every link between neighbouring cells. Local repair settles the vote of every corner, each repair leaves a count, and the counts start a reversible wave. A signed check between two cells gives the probabilities of quantum measurement on the tested questions; that check is a rule of the law and has not been derived from the repair. The settlement and the wave run on screens up to millions of cells. The vote of a six-cell corner is undecided and changes the wave. A particle that moves after release, calibrated time and a source of gravity are open. [Scorecard](hinge/SCORECARD.md) · [Larger screens](hinge/SPHERES.md)
 
+[Hinge Return](hinge_return/README.md) tests one change to the free wave. Each reversal leaves a word at the home. Neighbours recover a delayed response even with one faulty report. The delay depends on the signal, so it cannot by itself calibrate elapsed time. [Experiment scorecard](hinge_return/SCORECARD.md)
+
+[Hinge Turn](hinge_turn/README.md) retains two lane differences in cyclic order. Two observer groups predict later readings in two separate regions. Four smooth frequency minima appear in the prepared field. Their curvature disagrees with using the same speed as the signal through zero. [Experiment scorecard](hinge_turn/SCORECARD.md)
+
+[Hinge Corners](hinge_corners/README.md) exchanges the readings of the three corners across a side. The same spatial comparison predicts sums and differences on regular patches. The lowest contrast frequency is visible on three spheres. Its spatial profile stays fixed. [Experiment scorecard](hinge_corners/SCORECARD.md)
+
+[Hinge Pairs](hinge_pairs/README.md) keeps two words per repair at each corner. One coefficient predicts both local and travelling signals. A single home reads two phases whose rates change by different factors. [Spatial comparisons](hinge_pairs/BALANCE.md) separate two patterns with equal frequencies. [Distant receivers](hinge_pairs/REMOTE.md) predict a threshold whose [phase slope](hinge_pairs/SPEED.md) differs from that of the sum. [Experiment scorecard](hinge_pairs/SCORECARD.md)
+
 ### Leading research candidate · Fold
 
 [Fold](fold/README.md) makes a shared sign from two random lines. Earlier comparisons constrain what the same observers can answer next. On two seams they can jointly read two parities that a randomized choice of separate final readings cannot reproduce. The experiment supplies the preparation and the settings. [Return Vote](../archived_laws/return_vote/README.md) retains the stronger autonomous start. [Scorecard](fold/SCORECARD.md) · [Measurements](fold/EXPERIMENTS.md) · [Lean proofs](fold/lean/README.md)

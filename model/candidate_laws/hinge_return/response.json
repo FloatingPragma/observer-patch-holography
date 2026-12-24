@@ -1,0 +1,368 @@
+{
+  "14130140": {
+    "0-0": {
+      "original": "c177f50fb6ca5bef22f494d26f00a3c2f950988313427fc0096e84102ee2f30b",
+      "probe": "02564caba830d9082ad5d90bf358a9e4a19f86060597322c9c9f8c5e877381d7",
+      "taps": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "constant": "0",
+      "alternating": "0"
+    },
+    "0-1": {
+      "original": "e04b82c7c834c7650d80cfe9db55e37d37f6c3b0ad6381336be4708fe93c9bea",
+      "probe": "ef5ce4c441b0e92b5dcda913116f0b657d0423e1e47e0d8eefb5058b826e5a18",
+      "taps": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "constant": "0",
+      "alternating": "0"
+    },
+    "1-0": {
+      "original": "ddc1ebece6364821de053030b779b8a68225110efaf8244babb8ef7bab8b881b",
+      "probe": "9262a14e89d6029558c0f6699a8a2ce230170594c417ab8d5e0d443d87d6be4d",
+      "taps": [
+        "1/2",
+        "3/4",
+        "-3/8",
+        "3/16",
+        "-3/32",
+        "3/64",
+        "-3/128"
+      ],
+      "constant": "1/3",
+      "alternating": "3"
+    },
+    "1-1": {
+      "original": "f36cf673d25543d3fb5d9b027dd3db0b62b70bd9dbfb0dd86741b7ebcfe5c36a",
+      "probe": "7405fc69c96e1d23c4485f94303a83f5d8b7348f8a80f34522ca564f1940dd04",
+      "taps": [
+        "1/2",
+        "3/4",
+        "-3/8",
+        "3/16",
+        "-3/32",
+        "3/64",
+        "-3/128"
+      ],
+      "constant": "1/3",
+      "alternating": "3"
+    },
+    "2-0": {
+      "original": "681ae2fdc154510315517f6a5ae82eae23adf1b0644cbe205e486779981c36ea",
+      "probe": "59d66f2608d824588ad45c746c04af868adc53116cac2af912f3e8b5357f0106",
+      "taps": [
+        "1/2",
+        "3/4",
+        "-3/8",
+        "3/16",
+        "-3/32",
+        "3/64",
+        "-3/128"
+      ],
+      "constant": "1/3",
+      "alternating": "3"
+    },
+    "2-1": {
+      "original": "44120e6bd62b874df4c1050f2ecbfe32eb2171f43eb92c26daab297f449bd178",
+      "probe": "97ae1f44bcf4fcab6703e085ce88ab64b824fd2dfb7bc0f2734a29970d8516be",
+      "taps": [
+        "1/2",
+        "3/4",
+        "-3/8",
+        "3/16",
+        "-3/32",
+        "3/64",
+        "-3/128"
+      ],
+      "constant": "1/3",
+      "alternating": "3"
+    },
+    "3-0": {
+      "original": "609a611b7c95a9a00783009e560eec456282a4b5acf90086eab8e4dbe331cbf2",
+      "probe": "bcf59eaa01594167f23d1105effe2b9bcf3854cc97b2a289823c2a68df43e8c4",
+      "taps": [
+        "1/5",
+        "24/25",
+        "-24/125",
+        "24/625",
+        "-24/3125",
+        "24/15625",
+        "-24/78125"
+      ],
+      "constant": "2/3",
+      "alternating": "3/2"
+    },
+    "3-1": {
+      "original": "40d302494edb89767d17ab890b4fbb83e1d77b337d894cf1a14c3e7f87bb5b0a",
+      "probe": "f4c71740b38f2bf8e1c0053313dbc7f10c785ce85d23cf6d7739f00cf818d6d4",
+      "taps": [
+        "1/5",
+        "24/25",
+        "-24/125",
+        "24/625",
+        "-24/3125",
+        "24/15625",
+        "-24/78125"
+      ],
+      "constant": "2/3",
+      "alternating": "3/2"
+    }
+  },
+  "14130154": {
+    "0-0": {
+      "original": "522f7972036a71a64503631fe45256524999c574c7ea12d2db6375ca04094243",
+      "probe": "63d8caef26a92257bf725b53d11bf5972d8e2b28df5bad3686cf5149ccbcecbe",
+      "taps": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "constant": "0",
+      "alternating": "0"
+    },
+    "0-1": {
+      "original": "b416ea74d80ec5ef4b0faa4dcfe26106c6edab2b1a7bc33216079e5990eb361b",
+      "probe": "829ff45af83cd301a93fb1297d0c34fa77126d2baca0a7465c9042567b7bd2e5",
+      "taps": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "constant": "0",
+      "alternating": "0"
+    },
+    "1-0": {
+      "original": "cbe22ac2c75eef55eb25166f855d97325ddf2c206d3a4b04689c6602e623ddab",
+      "probe": "c9ef916cd3b16eae0248f2636927ea0837a3dabd26ffbc664eb5c271eea95ae9",
+      "taps": [
+        "1/2",
+        "3/4",
+        "-3/8",
+        "3/16",
+        "-3/32",
+        "3/64",
+        "-3/128"
+      ],
+      "constant": "1/3",
+      "alternating": "3"
+    },
+    "1-1": {
+      "original": "c99d4ee8f5af6a4666e34cbc8d22946017fe302023b8a18f9122ad526e156184",
+      "probe": "48158137fe2547cc05be12d5e0f954c582c49c43c363289a5a117fbe2b7dd3a6",
+      "taps": [
+        "1/2",
+        "3/4",
+        "-3/8",
+        "3/16",
+        "-3/32",
+        "3/64",
+        "-3/128"
+      ],
+      "constant": "1/3",
+      "alternating": "3"
+    },
+    "2-0": {
+      "original": "98f79bdcab70c694722653cf6a7ae8944540dcca276947d2dad8f4fb644374b8",
+      "probe": "b5c5c09ae62c666aba9cd2a1b04f687e1f0301ee6fd5eba5e172daa93ef8643a",
+      "taps": [
+        "1/2",
+        "3/4",
+        "-3/8",
+        "3/16",
+        "-3/32",
+        "3/64",
+        "-3/128"
+      ],
+      "constant": "1/3",
+      "alternating": "3"
+    },
+    "2-1": {
+      "original": "0bfd5c7efbb458a1becbaf2757a95e471648a95580c82b73d7188cda6b04a4d0",
+      "probe": "61699a48860d2c554e09bf7b9b658a88e232c956df9b7f146c9b831aff795d7d",
+      "taps": [
+        "1/2",
+        "3/4",
+        "-3/8",
+        "3/16",
+        "-3/32",
+        "3/64",
+        "-3/128"
+      ],
+      "constant": "1/3",
+      "alternating": "3"
+    },
+    "3-0": {
+      "original": "51f998e4d819460c286b4ee362753c128b013175d9eb79248262aeb03e544347",
+      "probe": "f2b6a365c4386dc32d6e1b425a4c57754137630941d1a2fcc2c1c85148daf523",
+      "taps": [
+        "1/5",
+        "24/25",
+        "-24/125",
+        "24/625",
+        "-24/3125",
+        "24/15625",
+        "-24/78125"
+      ],
+      "constant": "2/3",
+      "alternating": "3/2"
+    },
+    "3-1": {
+      "original": "e567966e4822133d1d0fd27a11962bb7fa74ee37bc983e00ac33fbea38e95b41",
+      "probe": "c80726b194aadf309c56c9609745e4ded04fa97c540b6b77ae0b8b54fd25dc85",
+      "taps": [
+        "1/5",
+        "24/25",
+        "-24/125",
+        "24/625",
+        "-24/3125",
+        "24/15625",
+        "-24/78125"
+      ],
+      "constant": "2/3",
+      "alternating": "3/2"
+    }
+  },
+  "14130155": {
+    "0-0": {
+      "original": "9696c58de233c35620406d4f4adc2cbfb91199ddeeb40ce68a80974173b25022",
+      "probe": "b4fcbcec1979ca10e5760c7eb23e4f43d50ba1be5e8dd97735119fe25e88701c",
+      "taps": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "constant": "0",
+      "alternating": "0"
+    },
+    "0-1": {
+      "original": "54bf007dc79be1f5bd5b58386e717098ed8bceacbd843f7b9f1ec913a850965a",
+      "probe": "e9988dbf7eccb3b1979f357d1f1431990520ad6a34e145724d0ff9b28254cdc2",
+      "taps": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "constant": "0",
+      "alternating": "0"
+    },
+    "1-0": {
+      "original": "4ba8961a49320512465dd2dcb194f8596e5110ce8ecca78f55d8ee8b5b578566",
+      "probe": "784c3117837f5ab9ba30730cbd23d43639ad3b5d96099c7f77f8b84a209a475c",
+      "taps": [
+        "1/2",
+        "3/4",
+        "-3/8",
+        "3/16",
+        "-3/32",
+        "3/64",
+        "-3/128"
+      ],
+      "constant": "1/3",
+      "alternating": "3"
+    },
+    "1-1": {
+      "original": "0afea90a26ed1257c00e9384a417680d499984b93c02080b80aac431127cfe88",
+      "probe": "118d70c45640fa8695c05285d98dae1973bb03f17d270847f0d23f60bfd69729",
+      "taps": [
+        "1/2",
+        "3/4",
+        "-3/8",
+        "3/16",
+        "-3/32",
+        "3/64",
+        "-3/128"
+      ],
+      "constant": "1/3",
+      "alternating": "3"
+    },
+    "2-0": {
+      "original": "41c075d403e37792d2dfb2c22361d47da82eb65c00499eee29664e79bb0297e8",
+      "probe": "dc5079b0efcc8ef9710a8ab5c9fa571306d3b32a4668f5615796abc9defc480c",
+      "taps": [
+        "1/2",
+        "3/4",
+        "-3/8",
+        "3/16",
+        "-3/32",
+        "3/64",
+        "-3/128"
+      ],
+      "constant": "1/3",
+      "alternating": "3"
+    },
+    "2-1": {
+      "original": "9bf6e6bf76e4d415c4c4edf584c937294ae40bcb0973a73af41feef29d0f0b57",
+      "probe": "78ef4baf5c35ef0003b9dc57305f414af7813b2bfd54894e981d4ec1a525665b",
+      "taps": [
+        "1/2",
+        "3/4",
+        "-3/8",
+        "3/16",
+        "-3/32",
+        "3/64",
+        "-3/128"
+      ],
+      "constant": "1/3",
+      "alternating": "3"
+    },
+    "3-0": {
+      "original": "2b2f5dc224e65ccb472f91ac9ea246ddb2ec4b2b145e37f8f287dc5b068896ec",
+      "probe": "26fe2dd2f883d8bd39645070387eeb531ef7d10afc9d26f01e9efb8eda736d55",
+      "taps": [
+        "1/5",
+        "24/25",
+        "-24/125",
+        "24/625",
+        "-24/3125",
+        "24/15625",
+        "-24/78125"
+      ],
+      "constant": "2/3",
+      "alternating": "3/2"
+    },
+    "3-1": {
+      "original": "ca00b5c8c9853abfcd1223658d663b3ea8391e5c32d48bd8a5337d02db2c8344",
+      "probe": "a84af11f7abf880b9236dff4eff2366d11fc7ee264455516db05ec08b5633d42",
+      "taps": [
+        "1/5",
+        "24/25",
+        "-24/125",
+        "24/625",
+        "-24/3125",
+        "24/15625",
+        "-24/78125"
+      ],
+      "constant": "2/3",
+      "alternating": "3/2"
+    }
+  }
+}
