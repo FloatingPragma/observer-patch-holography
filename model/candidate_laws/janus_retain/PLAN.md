@@ -1,0 +1,17 @@
+# Can an incomplete answer leave a later question intact?
+
+Janus Retain is an experimental memory rule derived from the [late choice constraint](../janus_balance/TRANSFER.md). The reference law is Janus. The final law remains open.
+
+## 1 · What is necessary?
+
+Keep the twelve native comparisons, two public signs, signed port and [complete delivery protocol](../janus_balance/README.md). Work backwards from the performance of a sharp question chosen after a partially informative reply. Require a qubit representation of the complete public responses to one fresh input, a compatible later qubit at each outcome and the best average later accuracy across the six axes without privileging one preparation. Determine whether this forces a unique conditional update. Compare with the [certain-state theorem](../../../extra/machine_checked_finite_event_algebras.tex#L488-L516). Separate the optimization assumption from the theorem. Check the ordinary reset as an alternative and identify whether a mixture of native directions can suffice.
+
+## 2a · A question that can be undone
+
+Use the native absolute off-axis contrast $1/\sqrt5$ for a weak comparison. Preserve the integer pulse and port alphabet. Keep the six signed response contrasts after a partial answer and compile the next question in the corresponding local frame. Use a single private switch. No discarded trial or future question may affect an answer. Make the zero contrast an identity and the sharp question the usual signed reset. Verify the complete sign probabilities and sequential consistency, including questions on changed axes. Establish precisely what is supplied for A1, A2 and A3. Check all schedules on both the 20 and 80 home screens and audit the settled books by independent calculation.
+
+## 2b · Reserve the late detector
+
+On the 20 home screen, home 0 collects every opening reply. For later replies compare each author's report with its service peer's next receipt. Start each home with an independent uniform native direction. The public signed answer to a uniform sharp opening labels the preparation. Mask that page and its copies from the late reader. Ask an independent uniform weak question. In one arm ask a fresh uniform sharp question next. In the other arm repeat the weak comparison first, then ask a fresh uniform sharp question. Keep the subsequent sharp services and terminal deliveries. All settings are fixed by indexed draws independent of inputs. Use seeds from 14220000 and 14222000 respectively, 512 full books per arm cycling the three orders.
+
+Count a correct sign on a late question aligned with the prepared axis, oriented either way. Predict success $(2+2/\sqrt5)/3$ after one weak question. The signed reset on that question gives $(1+1/(3\sqrt5))/2$. After two weak comparisons, the two opposite outcomes should together occur with probability $2/5$ independent of input and exactly restore the sharp statistics for any later direction. Check this by enumeration as well as held observations. Keep both same-sign branches. Report the unconditional distribution. Check an oblique reading by comparing late products multiplied by the native sign of the preparation relative to the question. Use simultaneous 95 percent Hoeffding bounds for the one-question score, reversal fraction, restored aligned score, restored oblique contrast, same-sign aligned score and unconditional aligned score. Do not equate predicting a fresh sign on a restricted interface with private transport, particle identity or mass.
