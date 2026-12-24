@@ -31,3 +31,9 @@ Use $B_1=Kq,C_0=2q$. For $n=1$ through $9$ solve the direction of $A_n+s_n B_n$ 
 ## Resolution check
 
 At 48 fractional bits only 112 of 420 ordinary homes completed all nine comparisons. Every termination was due to interval width. Keep those results. Run the same preparations at 176 fractional bits in both implementations. Require the same 48-bit records at every home. Repeat the history inversion with 96 fractional bits on these same releases, retaining the same angular procedure, first exception, stop rule and one faulty recipient. This measures the cost of the detector and interval procedure. It sets no lower bound for other readers. In both comparisons suppress the angular information on purpose by reporting the same direction as $B$ in a separate rank test.
+
+## Can the 99 extra calibrations be removed?
+
+At both resolutions 99 of the 420 homes used the first sum of the response. The launch alphabet and two shared corners per side suggest a way to dispense with it. Withhold this sum completely. At corner $i$ two incoming words have magnitude $q_i$. Write $a$ for the sum of incoming signs. Then $|A_{1,i}-a q_i|$ is zero or one and detects a different third magnitude. Recover $a$ from the unique odd multiple within one. This fixes the sum of the nine incoming squares without the individual reports. Add the square of the six retained launch words to compute $s_1$. This uses the launch norm identity once. The later inverse should still use only directions and sums.
+
+Test all choices of three corner values, three opposite values and three signs. Repeat the 96-bit history reader on all six releases with this initial value and no response scale. Keep the original runs. Reject an inconsistent first sum. Count stops, failed comparisons and completed histories.
