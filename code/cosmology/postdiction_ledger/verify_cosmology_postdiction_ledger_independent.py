@@ -267,6 +267,7 @@ class Expected:
             "Lambda_lP2_desi_dr2_display_std": desi_std,
         }
         display = typed["flagship_lambda_planck_central_display"]
+        require(round(lambda_planck * 1e52, 3) == 1.089, "current Planck table")
         rounded = float("%.*e" % (int(display["significant_digits"]) - 1, lambda_planck))
         require(rounded == fl(display["value"]), "flagship Lambda display cross-check")
         require(round(float(self.exact["ns_P_C"]), 5) == fl(typed["edge_center_paper_display"]["value"]), "n_s paper display")
@@ -491,6 +492,7 @@ class Expected:
                 []))
         paper = self.typed["dark_matter_paper_full_rar_a0_display"]
         primary = sparc["fits"]["disk_mass_to_light_0.5"]
+        require(round(fl(primary["a0_si_m_per_s2"]) * 1e10, 2) == 1.16, "current full-RAR display")
         require(round(fl(primary["a0_si_m_per_s2"]) / 1e-10, 4) == round(fl(paper["value"]) / 1e-10, 4), "full-RAR paper display")
         mcgaugh = self.items["mcgaugh2016_a0"]
         literature = sparc["reference_literature"]
@@ -505,6 +507,8 @@ class Expected:
             ["mcgaugh2016_a0"]))
         sweep = {str(entry["deep_fraction_of_reference_a0"]): entry for entry in deep["deep_radial_acceleration_fraction_sweep"]}
         require(set(sweep) == {"0.3", "0.1", "0.03"}, "fraction sweep keys")
+        limits = sorted(round(fl(row["a0_fixed_exponent_m_s2"]) * 1e10, 2) for row in sweep.values())
+        require((limits[0], limits[-1]) == (0.84, 0.92), "current deep-regime range")
         displays = [fl(v) for v in self.typed["dark_matter_paper_deep_regime_a0_display"]["values"]]
         for index, key in enumerate(("0.3", "0.1", "0.03")):
             entry = sweep[key]
