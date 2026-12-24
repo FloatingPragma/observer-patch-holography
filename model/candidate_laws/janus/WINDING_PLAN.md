@@ -13,3 +13,9 @@ Use both signed commands projected on their requested directions. Interpolate co
 ## 2b · What agreement is possible?
 
 Test linear interpolation between the two recorded command tables with a common fraction. Then allow the fractions to vary independently at the five homes. These are supplied reconstructions of the records. There is no common physical time. Separate the measured vertex records, an interpolation within a polygon, changes of triangulation and the identity of a moving excitation. Check whether agreement survives withholding the last page in the forecast. Distinguish an exclusion by a legal alternative from failure to certify a bound.
+
+## A contact reading and a larger screen
+
+After inspecting the two published 20-home examples, define a signed reading on a contact by following the first contour edge, then the second home's update, the reversed later edge and the reversed first home's update. In the example the sole nonzero contact reading on the two loops is on their common edge. Derive and check the balance on every corner. Determine whether the eight homes at version 6 can predict both subsequent contact readings and single-zero counts at both endpoints for all legal completions.
+
+Before inspecting the larger screen, use the published 80-home preparation 20261224 and a fresh preparation 14253500. Recover the ordered contacts from the receipts, with ambiguous matches reported. Take every corner and all consecutive pairs of collections. Keep unresolved arcs explicit. Check balance, distinguish measured transfer of a signed index from individual motion and test if multiple nonzero contacts compete at a corner. Count the cases where a nonzero index continues unchanged despite nonzero individual contact readings. Repeat the two schedules and compare with the pinned Collider. The arithmetic check of balance uses a detector identity. It makes no prediction of dynamics.
