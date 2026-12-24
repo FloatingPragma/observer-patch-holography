@@ -1,6 +1,6 @@
 # Return Vote
 
-**Archived research candidate.** [Fold](../../candidate_laws/fold/README.md) now tests a joint question on retained inputs. Return Vote remains the comparison for autonomous question selection and agreement around a closed corner. The scorecard belongs to the archived release.
+**Archived research candidate.** [Fold](../fold/README.md), also archived, tested a joint question on retained inputs. Return Vote remains the comparison for autonomous question selection and agreement around a closed corner. The scorecard belongs to the archived release.
 
 [Standard scorecard](SCORECARD.md) · [Executable rule](law.py) · [Calibration and turns](CALIBRATION.md) · [Entropy minimum](A3.md) · [Quantum test](QUANTUM.md) · [Lean proofs](lean/README.md)
 

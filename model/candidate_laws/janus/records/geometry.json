@@ -1,0 +1,91 @@
+{
+  "orders": [
+    {
+      "n": 20,
+      "T": 9,
+      "vertices": 180,
+      "edges": 520,
+      "ordered": 8400,
+      "unrelated": 7710,
+      "denominator": 11,
+      "margin_numerator": 1
+    },
+    {
+      "n": 80,
+      "T": 15,
+      "vertices": 1200,
+      "edges": 4000,
+      "ordered": 313620,
+      "unrelated": 405780,
+      "denominator": 17,
+      "margin_numerator": 1
+    }
+  ],
+  "limits": [
+    {
+      "K": 8,
+      "homes": 1280,
+      "hops": 2,
+      "ball": 10,
+      "seam": 10,
+      "intersection": 5,
+      "variance": 0.0078125,
+      "covariance": 0.00390625,
+      "diamond": 20,
+      "size_ratio": 0.3125,
+      "parallelogram_ratio": 1.25
+    },
+    {
+      "K": 16,
+      "homes": 5120,
+      "hops": 4,
+      "ball": 31,
+      "seam": 31,
+      "intersection": 13,
+      "variance": 0.0060546875,
+      "covariance": 0.0025390625,
+      "diamond": 99,
+      "size_ratio": 0.193359375,
+      "parallelogram_ratio": 1.25
+    },
+    {
+      "K": 32,
+      "homes": 20480,
+      "hops": 8,
+      "ball": 109,
+      "seam": 109,
+      "intersection": 41,
+      "variance": 0.005322265625,
+      "covariance": 0.002001953125,
+      "diamond": 629,
+      "size_ratio": 0.153564453125,
+      "parallelogram_ratio": 1.25
+    },
+    {
+      "K": 64,
+      "homes": 81920,
+      "hops": 16,
+      "ball": 409,
+      "seam": 409,
+      "intersection": 145,
+      "variance": 0.00499267578125,
+      "covariance": 0.00177001953125,
+      "diamond": 4521,
+      "size_ratio": 0.137969970703125,
+      "parallelogram_ratio": 1.25
+    },
+    {
+      "K": 128,
+      "homes": 327680,
+      "hops": 32,
+      "ball": 1585,
+      "seam": 1585,
+      "intersection": 545,
+      "variance": 0.0048370361328125,
+      "covariance": 0.0016632080078125,
+      "diamond": 34385,
+      "size_ratio": 0.13116836547851562,
+      "parallelogram_ratio": 1.25
+    }
+  ]
+}
