@@ -14,6 +14,8 @@ at a previous answer and one looking forward to the next request.
 
 ## What the observers can check
 
+[Eight observers](WINDING.md) predict the contact where two windings change. Their records allow different numbers of zeros between the two readings.
+
 The [four-author comparison](BLOCK.md) distinguishes a changed request from a recalibrated detector. Two readers can recover part of a preparation label that each separate reply hides.
 
 * **A prediction for both reports.** For input direction p and request q,

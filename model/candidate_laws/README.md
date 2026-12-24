@@ -16,9 +16,13 @@ We are looking for the final repair law: the unifying law with which observers r
 
 The [archive](../archived_laws/README.md) preserves earlier laws, including the earlier reference candidates, with their scorecards and reproducible comparisons.
 
-### Two experiments on Janus
+### Experiments on Janus
 
 [Janus Exchange](janus_exchange/README.md) tests whether the next answer can move to another home after release. [Janus Pair](janus_pair/README.md) preserves one comparison through changes of question. [The price of protection](janus_pair/MIXTURE.md) is that a joint detector distinguishes preparations that give identical single replies. The protected sign has a classical transport law. Particle identity and proper duration remain open.
+
+[The winding test](janus/WINDING.md) asks what the reference law already predicts. Eight observers identify the contact where two windings change. Their records admit different numbers of zeros between the two readings. The [four-author comparison](janus/BLOCK.md) tests what a complete journal can reveal about a joint preparation.
+
+Three experimental rules change the answer or the memory it leaves. [Janus Balance](janus_balance/README.md) implements a joint question that the sharp rule cannot ask. [Janus Retain](janus_retain/README.md) tests how much of an input survives a partial answer. [Janus Transport](janus_transport/README.md) keeps a second response on every branch and gives exactly ten return orientations on native questions. Each has its own scorecard. No combination of their results establishes a clock or a particle on the reference law.
 
 ## Criteria for one law
 
