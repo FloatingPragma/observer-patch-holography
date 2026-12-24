@@ -40,3 +40,16 @@ Test homes 0 and 29 with quiet and probe releases in both directions from 146120
 | 1771247771824257236992 | Within one contact | 7 |
 
 Keep the alternative that freezes all source comparisons at their first values. Expect it to match the first arrival for the first three cases, then give 8 and 9 for the last. Compare whole records as well as products. These prepared contrasts test information available at the receiver. They do not designate a light cone.
+
+## 2a and 2b · Can endpoint delays explain the return?
+
+This follow-up was chosen by calculation after the first incoming trials. Hold the full difference records of the four terminals fixed. Use the same equal openings and centre marks. Compare two senders with two reflectors and then interchange the roles in each pair. The senders compare the first changed incoming code against their own passive comparison. Use the sender's own counter only. Record the incoming position separately. The last receipt at position 11 has no new product and earns no clock reading.
+
+Start at 14613000. In each row use the unchanged preparation then the stated two toggles. In each condition go through the four pairs in order and try both directions, written direction first. For each try four fresh settlements in order. Use a quiet launch, a paired launch without reply, the same launch with a reply on the first marked incoming word, then a reply one word later.
+
+| Toggles | Pairs | Immediate return positions before | After | Predicted counter changes |
+| --- | --- | --- | --- | --- |
+| 20 and 22 | 3 to 21, 3 to 0, 23 to 21, 23 to 0 | 10, 2, 2, 10 | 8, 2, 2, 10 | −1, 0, 0, 0 |
+| 12 and 36 | 3 to 10, 3 to 1, 11 to 10, 11 to 1 | 10, 2, 2, 10 | 9, 2, 2, 9 | 0, 0, 0, 0 |
+
+Predict both directions, the extra entry for waiting and the entire added incoming code from the reverse pulse. Subtract the middle two changes from the sum of the outside changes. A shift in counted returns that is the sum of one term per sender and one per reflector gives zero. Expect −1 in the first case and zero in the second. The frozen calculation agrees on the first case's positions. It predicts 11 in place of each 9 in the second case. These two pairs test the separate resolution of a packet position and the prepared counter. Retain the null even if the first case succeeds.
