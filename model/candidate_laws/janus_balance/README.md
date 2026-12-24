@@ -4,7 +4,7 @@ Can a home recover a question it never asked? If the same preparation can be rep
 
 Janus Balance is a separate experimental law. It changes how a private comparison selects the answer. It builds on Janus, the current reference repair law. The reference implementation is unchanged. The final law remains open.
 
-[Plan](PLAN.md) · [Derivation](DERIVATION.md) · [Scorecard](SCORECARD.md) · [Run the tests](#replay)
+[Plan](PLAN.md) · [Derivation](DERIVATION.md) · [Scorecard](SCORECARD.md) · [Two detector clocks](CLOCK.md) · [Run the tests](#replay)
 
 ## 1 · What changes at the home
 
@@ -62,6 +62,10 @@ A second control overwrites the first contrast by $-1$ after delivery. Delete ea
 
 **Resolution.** Each campaign uses its own simultaneous 95 percent bound under independent ideal ticket draws with the listed preparations fixed. For the joint detector use $\sqrt{\log(144/0.05)/(2n)}$ for 72 frequencies. The changed detector has 36 differences with radius $\sqrt{(1/1280+1/640)\log(72/0.05)/2}$. Each erasure campaign bounds eighteen frequencies by $\epsilon=\sqrt{\log(36/0.05)/2560}$. A contrast has twice this radius. Propagate absolute coefficients through each linear reconstruction and add the held radius. The largest triple bounds are 0.53089 on contrasts and 0.21660 on joint frequencies. These are sampling bounds, conditional on the preparation and apparatus. There is no test here of a physical random source.
 
+## Can the detectors agree while using different counts?
+
+[Two words of the same changes](CLOCK.md) give two oscillating responses to negative decisions arriving from a neighbour. Their frequency ratio is irrational. From fresh replies the source can recover the distribution of its decision counts under a common count assumption. Even all mixed comparisons admit an alternative with differing counts on $569/2625$ of trials. A separate comparison at equal frequency rejects that alternative. Stretching the waits leaves both tests unchanged.
+
 ## What remains open
 
 The [proof](DERIVATION.md#2b--the-event-algebra-on-a-fresh-input) addresses equal effects and disjoint events on one fresh input. Exact executable settings use rational combinations of one and $\sqrt5$. Extending the probability functional to real settings does not construct an arbitrary real detector. The joint question resets its input. It leaves no evidence of coherent memory in a degenerate outcome. A classical private comparison reproduces these experiments. Demonstrate how the apparatus, the reference and the two operational requirements follow from the repair itself. Test which comparisons are possible on composite inputs. Proper time, spatial depth, gravity, particle identity and rest energy remain open.
@@ -74,4 +78,4 @@ From the repository root in the model environment run
 python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_balance
 ```
 
-The tests regenerate all five receipts. The exact receipt writes $(a+bsqrt5)/d$ as $[a,b,d]$. The four book receipts include the native atlas SHA-256, first seed, block length and SHA-256 of the concatenated binary book digests in seed order. The [preparations](PLAN.md), [requests and seed order](erasure.py), [complete service](law.py) and [book digest](../janus_exchange/audit.py) specify the replay. The group sizes in the erasure runs apply to ports $(0,4,8,2)$ and $(3,7,11,1)$, independently shuffled per book. All observations refer to this experimental law.
+The tests regenerate five receipts here and [two more](CLOCK.md) for the detector comparisons. The exact receipt writes $(a+bsqrt5)/d$ as $[a,b,d]$. The four book receipts include the native atlas SHA-256, first seed, block length and SHA-256 of the concatenated binary book digests in seed order. The [preparations](PLAN.md), [requests and seed order](erasure.py), [complete service](law.py) and [book digest](../janus_exchange/audit.py) specify the replay. The group sizes in the erasure runs apply to ports $(0,4,8,2)$ and $(3,7,11,1)$, independently shuffled per book. All observations refer to this experimental law.

@@ -58,7 +58,14 @@ def sample(weights, rng):
 
 
 def independent(
-    level, seed, start, books, question=law.uniform_after_launch, *, registered=None
+    level,
+    seed,
+    start,
+    books,
+    question=law.uniform_after_launch,
+    *,
+    registered=None,
+    protocol=None,
 ):
     near, dist, end = shells(level)
     n = len(near)
@@ -79,10 +86,14 @@ def independent(
                 continue
             rng = Random(f"Janus balance/{seed}/{h}/{r}")
             j = near[h][rng.randrange(3)]
-            request = question(h, r)
+            request, table = (
+                (question(h, r), registered)
+                if protocol is None
+                else protocol(h, r, book)
+            )
             if request is None:
                 request = (rng.randrange(12), 1)
-            m = law.instrument(request, registered)
+            m = law.instrument(request, table)
             k = sample(m.masses, rng)
             orient = 1 if rng.getrandbits(64) % 2 else -1
             slots = (sample(m.plus[k], rng), sample(m.minus[k], rng))

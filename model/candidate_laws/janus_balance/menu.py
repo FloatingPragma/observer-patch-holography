@@ -26,7 +26,9 @@ def sharp_outlet(p, amount=Q(1), tag=None):
     """The calibrated switch currents of one sharp Janus outlet."""
     amount = pair(amount)
     return Outlet(
-        (p, 1) if tag is None else tag, amount / 2, tuple(amount * dot(p, q) / (2 * H) for q in AXES)
+        (p, 1) if tag is None else tag,
+        amount / 2,
+        tuple(amount * dot(p, q) / (2 * H) for q in AXES),
     )
 
 
