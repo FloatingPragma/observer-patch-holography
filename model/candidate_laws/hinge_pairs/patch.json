@@ -1,0 +1,162 @@
+[
+  {
+    "level": 2,
+    "seed": 14130327,
+    "control": true,
+    "pilot": "0dcc86286ae37f69fd3a5b34260963e274e8202fc7c23c264b8e38a69aff952c",
+    "path": [15,12,1,18,19,17],
+    "lane": 2,
+    "turn": 0,
+    "window": 5,
+    "predicted": "64/625",
+    "uncertainty": "0",
+    "detector": {
+      "first": 4,
+      "ambiguous": []
+    },
+    "traces": [
+      {
+        "sha256": "f750981427fd99ac5f6d04ec0ee342d2aec1d016aac821052703706ad8681b9a",
+        "exact": "f750981427fd99ac5f6d04ec0ee342d2aec1d016aac821052703706ad8681b9a"
+      },
+      {
+        "sha256": "c5a09a54739b8f57f44141dbed28700aa82c9d5655ea161f7e0613cdf64d3364",
+        "exact": "c5a09a54739b8f57f44141dbed28700aa82c9d5655ea161f7e0613cdf64d3364"
+      }
+    ],
+    "error": "0",
+    "pulse": "64/625",
+    "separation": "64/625",
+    "matches": [
+      [5,2]
+    ]
+  },
+  {
+    "level": 3,
+    "seed": 14130328,
+    "control": true,
+    "pilot": "787da044ac7d237f6be8fa4f22f0b806a279d767f19294461a178f29e15998ee",
+    "path": [63,60,49,26,27,25,102,108,111,110,105],
+    "lane": 2,
+    "turn": 0,
+    "window": 10,
+    "predicted": "2048/1953125",
+    "uncertainty": "0",
+    "detector": {
+      "first": 11,
+      "ambiguous": []
+    },
+    "traces": [
+      {
+        "sha256": "54ba3785c7e50fba8abfd13d7c27ba8b7e194bfee19f6d36f9137007e416bb9a",
+        "exact": "54ba3785c7e50fba8abfd13d7c27ba8b7e194bfee19f6d36f9137007e416bb9a"
+      },
+      {
+        "sha256": "b3fd606c94a7b8379726443734b099365afb90841647540f7c4b498ef45748c1",
+        "exact": "b3fd606c94a7b8379726443734b099365afb90841647540f7c4b498ef45748c1"
+      }
+    ],
+    "error": "0",
+    "pulse": "2048/1953125",
+    "separation": "2048/1953125",
+    "matches": [
+      [10,2]
+    ]
+  },
+  {
+    "level": 4,
+    "seed": 14130329,
+    "control": true,
+    "pilot": "c12214cd8d071958056d005e7c0dcc9ca2e8d50101dcd486f34c948e4ca44320",
+    "path": [192,16,288,291,290,302,297,299,296,308,276,279,278,284,273,275,272],
+    "lane": 2,
+    "turn": 0,
+    "window": 16,
+    "predicted": "-131072/30517578125",
+    "uncertainty": "0",
+    "detector": {
+      "first": 19,
+      "ambiguous": []
+    },
+    "traces": [
+      {
+        "sha256": "163a5a7470bf10e1fed56e3dce370aa198080c670eb5bbde11c0ba88cffed1f8",
+        "exact": "163a5a7470bf10e1fed56e3dce370aa198080c670eb5bbde11c0ba88cffed1f8"
+      },
+      {
+        "sha256": "6bf2f774bab5e5a919a13f0e8952bec80813df0d477ac21b7fc4aa8e93ebf345",
+        "exact": "6bf2f774bab5e5a919a13f0e8952bec80813df0d477ac21b7fc4aa8e93ebf345"
+      }
+    ],
+    "error": "0",
+    "pulse": "-131072/30517578125",
+    "separation": "131072/30517578125",
+    "matches": [
+      [16,2]
+    ]
+  },
+  {
+    "level": 3,
+    "seed": 14130330,
+    "control": true,
+    "pilot": "e47dc2aa22a8c6c9c4aceacef172392bff39e256e4bb5d1714b92f426c33877d",
+    "path": [63,60,54,21,23,22,329,334],
+    "lane": 2,
+    "turn": 1,
+    "window": 10,
+    "predicted": "256/15625",
+    "uncertainty": "0",
+    "detector": {
+      "first": 7,
+      "ambiguous": []
+    },
+    "traces": [
+      {
+        "sha256": "1bceb0fe1c8c5ade02811ac2b69d24751dbe7e24eb030d8b612086186a44ed8c",
+        "exact": "1bceb0fe1c8c5ade02811ac2b69d24751dbe7e24eb030d8b612086186a44ed8c"
+      },
+      {
+        "sha256": "e4980c540f3f439afd31e2213895a8f3aa42d68574e46febfec24950c556c0ff",
+        "exact": "e4980c540f3f439afd31e2213895a8f3aa42d68574e46febfec24950c556c0ff"
+      }
+    ],
+    "error": "0",
+    "pulse": "256/15625",
+    "separation": "256/15625",
+    "matches": [
+      [7,2]
+    ]
+  },
+  {
+    "level": 3,
+    "seed": 14130331,
+    "control": true,
+    "pilot": "88c6639dc899d8b29e22fe55e9d59e17e1a7ff125d00b1c1a6607fd79cc3f6ac",
+    "path": [63,61,53,42,43,41,358,364,367,366],
+    "lane": 0,
+    "turn": 2,
+    "window": 10,
+    "predicted": "-1024/390625",
+    "uncertainty": "0",
+    "detector": {
+      "first": 9,
+      "ambiguous": []
+    },
+    "traces": [
+      {
+        "sha256": "6cb49abb6e4662ce2a843f2fec74beb4ffdeed519b56eb4d4a404c4704955e64",
+        "exact": "6cb49abb6e4662ce2a843f2fec74beb4ffdeed519b56eb4d4a404c4704955e64"
+      },
+      {
+        "sha256": "14d772280946ff73c62539be5bc6f5c37882533a4875bfe520ffbd598c166dc8",
+        "exact": "14d772280946ff73c62539be5bc6f5c37882533a4875bfe520ffbd598c166dc8"
+      }
+    ],
+    "error": "0",
+    "pulse": "-1024/390625",
+    "separation": "1024/390625",
+    "matches": [
+      [9,0]
+    ]
+  }
+]

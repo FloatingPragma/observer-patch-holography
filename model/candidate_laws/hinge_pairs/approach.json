@@ -1,0 +1,141 @@
+{
+  "control": true,
+  "level": 3,
+  "seed": 14130333,
+  "pilot": "064f15b626c27cd01f15927c7acdd13bdf51b16bc677346d49f53780bbc3dda8",
+  "quiet": "25df8f0de81f999216da35a38f73667a5cad77aefdd853addd63f9e551abcc81",
+  "error": "0",
+  "neighbours": [61,62,60],
+  "trials": [
+    {
+      "path": [63,62,50,5,7,6,73],
+      "lane": 1,
+      "sha256": "b5624c62fa1c017dc9fb14463f99a33c772c165c6a4e3907c8be30a37ae263c1",
+      "predicted": "-128/3125",
+      "bound": "0",
+      "pulse": "-128/3125",
+      "fits": [
+        [3,1],
+        [5,1],
+        [6,1],
+        [7,1],
+        [8,1],
+        [9,1]
+      ],
+      "absolute": [
+        [6,1]
+      ],
+      "separate": [
+        [6],
+        [6],
+        [6]
+      ],
+      "agreed": [6]
+    },
+    {
+      "path": [63,60,49,26,27,25,102],
+      "lane": 2,
+      "sha256": "219c81d46616f9db13d2dea3fc97dcab95fa8f3e890ced50700a69b1693518ac",
+      "predicted": "128/3125",
+      "bound": "0",
+      "pulse": "128/3125",
+      "fits": [
+        [6,2]
+      ],
+      "absolute": [
+        [6,2]
+      ],
+      "separate": [
+        [6],
+        [6],
+        [6]
+      ],
+      "agreed": [6]
+    },
+    {
+      "path": [63,62,57,10,11,9,134],
+      "lane": 1,
+      "sha256": "753e0754edef75046feb4fed8ffc173d9ca20d60feac04699fece218f5800798",
+      "predicted": "128/3125",
+      "bound": "0",
+      "pulse": "128/3125",
+      "fits": [
+        [3,1],
+        [5,1],
+        [6,1],
+        [7,1],
+        [8,1],
+        [9,1]
+      ],
+      "absolute": [
+        [6,1]
+      ],
+      "separate": [
+        [6],
+        [6],
+        [6]
+      ],
+      "agreed": [6]
+    },
+    {
+      "path": [63,61,58,37,39,38,153],
+      "lane": 0,
+      "sha256": "2e42c337050be4a5035c2f9fa17bb577646b4fc2a60573381252d78811ff9f25",
+      "predicted": "128/3125",
+      "bound": "0",
+      "pulse": "128/3125",
+      "fits": [
+        [6,0]
+      ],
+      "absolute": [
+        [6,0]
+      ],
+      "separate": [
+        [6],
+        [6],
+        [6]
+      ],
+      "agreed": [6]
+    },
+    {
+      "path": [63,60,54,21,23,22,329],
+      "lane": 2,
+      "sha256": "5cd3f2803d2a08532dd6d8ff4bff2583f6e9d654bed8c377aa0f5c7d6b580858",
+      "predicted": "-128/3125",
+      "bound": "0",
+      "pulse": "-128/3125",
+      "fits": [
+        [6,2]
+      ],
+      "absolute": [
+        [6,2]
+      ],
+      "separate": [
+        [6],
+        [6],
+        [6]
+      ],
+      "agreed": [6]
+    },
+    {
+      "path": [63,61,53,42,43,41,358],
+      "lane": 0,
+      "sha256": "83b88b9ff49bb1a0c3a835c0fbd14dbb574cf19c1187c354a4161ba78e89c748",
+      "predicted": "128/3125",
+      "bound": "0",
+      "pulse": "128/3125",
+      "fits": [
+        [6,0]
+      ],
+      "absolute": [
+        [6,0]
+      ],
+      "separate": [
+        [6],
+        [6],
+        [6]
+      ],
+      "agreed": [6]
+    }
+  ]
+}
