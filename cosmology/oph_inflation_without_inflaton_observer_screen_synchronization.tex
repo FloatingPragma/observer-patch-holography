@@ -39,8 +39,8 @@ with one global time, the puzzle is how distant regions could have exchanged a s
 field, the inflaton, whose burst of expansion once joined them. In Observer Patch Holography observers and their records come
 first. There is no container and no global clock, and today's readings trace back to the repair history of one finite screen,
 which includes repairs before any such observer emerged. A theorem shows that comparing and repairing records cannot
-coordinate the ripples: one pass of repair moves load across the rim of a region only, and news travels one contact at a
-time. A law of the screen has to supply them. The most random law that treats all sizes alike is a bell curve with a pure
+coordinate the ripples: a repair that moves a conserved count changes the mean of a region only across its rim, and news
+travels one contact at a time. A law of the screen has to supply them. The most random law that treats all sizes alike is a bell curve with a pure
 power spectrum, read on the sphere of release of the observer's effective description. If the area of one cell sets its
 slope, the same area fixes the vacuum term, so two unrelated measurements must fit together. Microwave data agree; with
 galaxy distances added, the vacuum density is too low by \(4.3\) standard deviations.
@@ -78,7 +78,8 @@ readings through the effective description. Neither the repair history nor the r
 \paragraph{What becomes natural.} Each item gives its theorem and its status.
 \begin{itemize}[leftmargin=1.5em,itemsep=1pt,topsep=2pt]
 \item \emph{One temperature everywhere.} The repair history opens with the same odds in every cell, so large regions share one mean,
-and one pass of repair, which moves load only across a rim, neither makes nor removes it (Theorem~\ref{thm:rim}). \tagProved
+and one pass of repair, which moves a conserved count only across a rim, neither makes nor removes it
+(Theorem~\ref{thm:rim}). \tagProved
 \item \emph{Ripples in step beyond the reach of light.} News travels one contact per round, and no journal holds readings from
 opposite faces of the sphere before about \(10^{61}\) rounds (Theorem~\ref{thm:news}). A round orders repairs and supplies no elapsed time. So the pattern belongs to the screen as a
 whole, as that of a crystal to the crystal: a screen law with one factor per doubling of size, at a rate set by the area of one
@@ -106,36 +107,38 @@ like the size of the country and the area like its square, so one round of trade
 average of a large country. Two large countries that started out different stay different.
 \end{intuition}
 
-Take a triangle of \(4^k\) cells that arises from one cell by \(k\) subdivisions, and let \(\bar n\) be its mean load. At the start
-the loads are independent with mean \(1\) and variance \(2/7\), so \(\bar n\) has a standard deviation of \(\sqrt{2/7}\,/2^k\).
+Take a triangle of \(4^k\) cells that arises from one cell by \(k\) subdivisions, and let \(\bar n\) be the mean of a count that
+repairs move between neighbouring cells. Let the counts start independent with mean \(1\) and variance \(2/7\), so \(\bar n\) has a
+standard deviation of \(\sqrt{2/7}\,/2^k\).
 
 \begin{theorem}[Only the rim counts]
 \label{thm:rim}
-One pass of repair changes \(\bar n\) by at most \(3/2^k\). Before and after the pass the root mean square distance of \(\bar n\)
+Let one pass of repair serve each contact once, keep the total of its two cells and move at most one unit across it. The pass
+changes \(\bar n\) by at most \(3/2^k\). Before and after the pass the root mean square distance of \(\bar n\)
 from \(1\) is at most \((\sqrt{2/7}+3)/2^k<3.54/2^k\).
 \end{theorem}
 
 \begin{proof}
-A repair keeps the total of its two cells, so contacts inside the triangle leave the sum of its loads unchanged. A repair moves at
+A repair keeps the total of its two cells, so contacts inside the triangle leave the sum of its counts unchanged. A repair moves at
 most one unit, and each contact is served once. The rim of the triangle consists of \(3\cdot2^k\) cell edges, so the sum changes by at
 most \(3\cdot2^k\), and the mean by at most \(3\cdot2^k/4^k\). The triangle inequality for the root mean square gives the second
 statement.
 \end{proof}
 
-A triangle of a million cells, \(k=10\), that starts with doubles only in an empty neighbourhood keeps a mean load above \(1.997\)
-after the pass: a surplus stays. The uniformity is put in by hand, since every cell draws its load with the same odds, and the
-pattern is of the wrong kind: over a factor of a thousand in size the unevenness of the loads falls a thousandfold, that of the sky by
-an eighth.
+A triangle of a million cells, \(k=10\), that starts with the count \(2\) in every cell inside a neighbourhood of count \(0\) keeps a
+mean above \(1.997\) after the pass: a surplus stays. \(T\) such passes change \(\bar n\) by at most \(3T/2^k\), so a region keeps
+its surplus while its side \(2^k\) is long against the number of passes. The uniformity is put in by hand, since every cell draws its opening with the
+same odds, and the pattern is of the wrong kind: over a factor of a thousand in size the unevenness of the counts falls a
+thousandfold, that of the sky by an eighth.
 
-The executable model runs the Unison Spindle law~\cite{ophExecutable,ophUnisonSpindle}, with the Unison Loom law as its
-control~\cite{ophUnisonLoom}. The two differ only in the free turn of each home's hand (Section~\ref{sec:the-model}), which
-moves no load. The law serves every contact once per pass and moves at most one unit across it \tagModel, so the theorem
-holds for each of its passes, and \(T\) passes change \(\bar n\) by at most \(3T/2^k\). Its repair settles almost surely, with
-no deterministic bound on \(T\)~\cite{ophUnisonSpindle}, and a region keeps its surplus while its side \(2^k\) is long against
-the number of passes. The final law, the one that unifies the theory and discharges all premises, has not been found. We are searching for that law. When the loads of a contact differ by one, the lower-numbered home ends with the spare
-unit exactly when its own noisy reading of the seam is the higher of the two, and the contrast of the two readings is pure
-noise, so a fair coin places it \tagModel. These coins add chance to each record. Inside a region they leave the total load
-unchanged, so they tie distant regions together only through their rims.
+The executable model runs the repair law~\cite{ophExecutable,ophRepairLaw} (Section~\ref{sec:the-model}). Its repair moves
+no count between cells: a reply reads only its author's earlier replies and fixed inputs, and the questioner's receipt copies
+it \tagModel. So no repair changes the answers of another cell, the readings of a region are fixed by the openings and inputs
+of its own cells, and repair cannot smooth a region at all, the extreme case of the theorem. Its repair
+stops after finitely many moves on every legal schedule~\cite{ophRepairLaw}. The final law, the one that unifies the theory
+and discharges all premises, has not been found. We are searching for that law. Each exchange draws a private reference
+direction, so its two signs add chance to the records of both cells of the contact \tagModel. These signs tie distant regions
+together only through the copies that cross their rims.
 
 \section{Agreement travels, it does not jump}
 \label{sec:news}
@@ -168,13 +171,11 @@ are contacts in between~\cite{ophConsensus}; an observer holding readings from \
 at most \(2r\) steps, so \(2r\ge3\cdot2^L\).
 \end{proof}
 
-For the level 202 sphere \(3\cdot2^{202}\) is \(1.9\cdot10^{61}\). On one settled sphere of \(320\) homes of the Unison Spindle
-law, homes \(0\) and \(319\) make their last active write at their own write \(165\), and each records the other's complete
-packet at its own write \(178\), thirteen writes later, as many as the two homes are contacts apart. On all eight settled
-spheres the two receivers agree on one order of appointments~\cite{ophUnisonSpindle}. \tagRecorded\ A round counts repairs
-and copies. It orders records and supplies no elapsed time. Agreement copies readings and adds no pattern: two
-regions that each report a fair coin agree on every histogram whether they share one coin or toss two. A repair adds a
-correlation of its own, since a fair coin gives the two cells of one contact opposite load changes \tagModel. Such a
+For the level 202 sphere \(3\cdot2^{202}\) is \(1.9\cdot10^{61}\). On the repair law the collection of a cell at version
+\(4+r\) holds every seal within \(r\) contacts, and on the screens of \(20\) and \(80\) cells observers agree on every seal they
+share and on one order of events~\cite{ophRepairLaw}. \tagRecorded\ A round counts repairs and copies. It orders records and supplies no elapsed time. Agreement copies readings and adds no pattern: two
+regions that each report a fair coin agree on every histogram whether they share one coin or toss two. An exchange adds a
+correlation of its own, since both cells of one contact keep the same page \tagModel. Such a
 correlation ties the two ends of one contact and gives no exponent in the wave number, so the pattern is left to a law of the
 screen.
 
@@ -303,9 +304,10 @@ The screen of \(N=20\cdot4^{202}\) cells has a fixed size, and it bounds the wor
 With the premise that it is the horizon that a late observer reads, the vacuum term of that observer's effective description
 is \(\Lambda=12\pi/A\), so the area of the screen fixes the vacuum density, \(\Lambda=12\pi/(NP\lP^2)\)~\cite{ophVacuum}. In the
 vacuum case observers who hold a ruler and a clock read this horizon as the static patch of de Sitter space, and a clock
-written from their own paired answers runs at the static de Sitter rate~\cite{ophCMB}. On the settled spheres of the Unison
-Spindle law expanding, steady and contracting charts fit the same records, so the records select neither a clock nor an
-expansion~\cite{ophUnisonSpindle}. That this ruler and clock are independent instruments awaits a formal
+written from their own paired answers runs at the static de Sitter rate~\cite{ophCMB}. On the repair law the recorded order
+admits a curved \(3+1\)-dimensional realization constructed to fit it, and other geometries fit as well, so the records
+select neither a clock nor an expansion; calibrated clocks and ranges (OPH-09 and OPH-10 on its scorecard) are open research
+there~\cite{ophRepairLaw}. That this ruler and clock are independent instruments awaits a formal
 proof~\cite{ophVacuum}. Astronomers quote
 \(\Omega_\Lambda h^2=c^2\Lambda/(3H_{100}^2)\), with \(h=H_0/H_{100}\) and \(H_{100}=100\kms\).
 
@@ -428,11 +430,12 @@ test adds one relation, \((1-n_s)\,\Omega_\Lambda h^2=K\), which the standard mo
 
 \section{What is proved, and what is open}
 
-Repair and the exchange of journals cannot do the work of an inflaton: on the Unison Spindle law, and on every law that serves
-each contact once per pass and moves at most one unit across it, this is proved for every region whose rim is long against the
-number of passes. The readings of a late observer reach back into the repair history only through such rims, through copied
-journals and through a law of the screen. The open link is a measured map from the settled loads or journals of a large
-region to a strength of the ripples for every size, showing one factor per doubling with the rate \(P/48\), or none. Without
+Repair and the exchange of journals cannot do the work of an inflaton: on every law that serves each contact once per pass and
+moves at most one unit of a conserved count across it, this is proved for every region whose rim is long against the number
+of passes, and on the repair law, whose replies read only their author's earlier replies and fixed inputs, no repair changes
+the answers of another cell at all. The readings of a late observer reach back into the repair history only through such
+rims, through copied journals and through a law of the screen. The open link is a measured map from the settled journals of a
+large region to a strength of the ripples for every size, showing one factor per doubling with the rate \(P/48\), or none. Without
 that map the law of Section~\ref{sec:slope} is a supplied piece. The final law, the one that unifies the theory and discharges
 all premises, has not been found. We are searching for that law.
 
@@ -446,10 +449,10 @@ step & kind & source\\
 \midrule
 \endhead
 Theorems~\ref{thm:rim}, \ref{thm:news}, \ref{thm:oph-screen-maxent} and Proposition~\ref{prop:shell} & proved & this paper, using~\cite{ophConsensus}\\
-each contact served once per pass; a fair coin for every spare unit; settlement & model &
-\loomref{law.py}{shared repair}, \spindleref{law.py}{law}, \lawref{SPEC.md}{settlement}\\
-journals are balls of contacts; receivers agree on one order; charts fit alike & recorded &
-\spindleref{INBOXES.md}{two inboxes}, \spindleref{RADAR.md}{charts}, \cite{ophUnisonSpindle}\\
+each reply reads only its author's earlier replies and fixed inputs; settlement & model &
+\href{\ophrepo/model/candidate_laws/janus/SPEC.md}{rule and settlement}, \cite{ophRepairLaw}\\
+journals are balls of contacts; observers agree on one order; a curved realization fits it & recorded &
+\href{\ophrepo/model/candidate_laws/janus/FIELDS.md}{order and fields}, \cite{ophRepairLaw}\\
 Theorem~\ref{thm:slope}; \(n_s=1-P/48\), half the supplied rate & proved, Lean &
 \leanref{ObserverPatchHolography/EinsteinBranch/EdgeCenterTiltCocycle}{SurvivalCocycle.\allowbreak u\_eq\_exp},
 \leanref{ObserverPatchHolography/EinsteinBranch/EdgeCenterTiltCocycle}{edgeCenter\_tilt}\\
@@ -487,14 +490,11 @@ Protocol: The Fixed-Point Computation That Implements Physics}.
 \href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2084/paper/reality_as_consensus_protocol.pdf}{PDF}.
 
 \bibitem{ophExecutable} B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, B.~de La Fourni\`ere, S.~Norland, and J.~Greavu (2026). \emph{An Executable Observer for Observer
-Patch Holography: The Unison Spindle Law, Agreed Journals and What Observers Measure}.
+Patch Holography: The Repair Law and What Observers Record}.
 \href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}{PDF}.
 
-\bibitem{ophUnisonSpindle} \emph{The Unison Spindle law: specification, runs and observer records}.
-\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_spindle}{Law and runs}.
-
-\bibitem{ophUnisonLoom} \emph{The Unison Loom law: control law, runs and observer records}.
-\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_loom}{Law and runs}.
+\bibitem{ophRepairLaw} Observer Patch Holography repository, \emph{The repair law: specification, runs and observer
+records}, 2026. \url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/janus}.
 
 \bibitem{ophVacuum} B.~M\"uller (2026). \emph{The Cosmological Vacuum of a Fixed Screen}.
 \href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2084/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf}{PDF}.

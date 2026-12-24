@@ -187,7 +187,7 @@ observers make of their records.
 OPH turns that idea into a program you can run. The whole story has five parts.
 
 <p align="center">
-  <img src="assets/oph-argument.png" alt="The argument in eight pictures. Two cells compare records and repair a disagreement. Any order of work leaves one answer. A journal that has heard k rounds of news is a ball. Every cell gives the same twelve answers. The patch reads as a smooth field. The patch holds a third direction. All observers share one order of events. A full boundary that takes in more entropy means curved space.">
+  <img src="assets/oph-argument.png" alt="The argument in eight pictures. A neighbour asks for a direction, the cell sends two signs, and the request is confirmed if they agree and reversed if not. Any order of work leaves one answer. A journal that has heard k rounds of news is a ball. Every cell gives the same twelve answers. The patch reads as a smooth field. The patch holds a third direction. All observers share one order of events. A full boundary that takes in more entropy means curved space.">
 </p>
 
 ### 1. The machine: layer 1 computes the laws
@@ -359,9 +359,9 @@ before the observations that decide each test.
 
 ## See it
 
-- **[Large Defect Collider](https://ldc.floatingpragma.ai/)**: replays of
-  settled spheres in your browser and what their observers record. Its
-  spheres were settled by an earlier repair law.
+- **[Large Defect Collider](https://ldc.floatingpragma.ai/)**: run the repair
+  law in your browser and replay what a named observer records, on spheres
+  from 20 cells to millions and on a slice of the Level 202 screen.
 - **[Experiments](https://floatingpragma.ai/experiments/)**: every settled
   sphere with its data and checksums.
 - **[Book](https://oph-book.floatingpragma.ai/)**: the whole story for any reader.

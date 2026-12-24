@@ -38,20 +38,6 @@ def test_lean_links_land_on_the_named_declarations():
                              + re.escape(name) + r"(?=[\s(:{]|$)", line), (key, file, number, name, line)
 
 
-def test_duet_report_matches_source():
-    from model.candidate_laws.duet import evaluate_law
-
-    law = sc.LAWS.parent / "archived_laws" / "duet"
-    assert evaluate_law.LAW == law
-    assessment = json.loads((law / "assessment.json").read_text(encoding="utf-8"))
-    report = json.loads((law / "EVALUATION.json").read_text(encoding="utf-8"))
-    assert report["oph"] == assessment["oph"]
-    assert report["requirements"] == assessment["groups"]
-    assert sc.section(report["oph"], archived=True) in (law / "SCORECARD.md").read_text(encoding="utf-8")
-    for path, rendered in evaluate_law.outputs(report).items():
-        assert path.read_text(encoding="utf-8") == rendered
-
-
 def test_new_card_starts_open_and_never_overwrites_existing_work(monkeypatch, tmp_path):
     (tmp_path / "REQUIREMENTS.md").write_bytes((sc.LAWS / "REQUIREMENTS.md").read_bytes())
     monkeypatch.setattr(sc, "LAWS", tmp_path)

@@ -58,19 +58,18 @@ and is not used for emphasis. There are no em-dashes anywhere, by rule.
 
 ## Where the claims come from
 
-The book tells the story of one law, [the Unison Spindle law](../model/archived_laws/unison_spindle/README.md),
-the reference law of the model and of the Unison family of repair laws, the leading candidate family, with
-[the Unison Loom law](../model/archived_laws/unison_loom/README.md) as its control. Other laws are under
-investigation. The final law, the one that unifies the theory and discharges all premises, has not been found,
-and the search for it is work in progress. Chapter 10 follows one pass and one journal on a sphere of 320
-homes. Chapters 15 to 17 show how an observer turns the records on its patch of the surface into a ball of
-space, and the later chapters report what such observers record about order, fields, clocks and range, and
-which readings of gravity, charge and particles the records leave open. The
-[Collider](https://ldc.floatingpragma.ai/) is the simulator of the Unison Spindle law, with the Unison Loom
-law as its control.
+The book tells the story of one law, [the repair law](../model/candidate_laws/janus/README.md) of the model.
+It is a research candidate: the final law, the one that unifies the theory and discharges all premises, has not
+been found. The repair law is specified and tested on spheres of 20 and 80 homes. Its limits come first: the
+weighting of its private reference draw is supplied, the earliest replies of a home can run ahead of what they
+depend on, and a particle that moves, calibrated clocks and ranges, a propagating quantum field and gravity are
+open on it. Chapter 10 explains how one exchange works and follows one run to the stop, where every home holds
+the same seals. Chapters 15 to 17 show how an observer turns the records on its patch of the surface into a
+ball of space, and the later chapters report what such observers record about order, fields, clocks and range,
+and which readings of gravity, charge and particles the records leave open.
 
 The papers keep apart what is proved, what is computed and what its makers supply. The law's
-[guide](../model/archived_laws/unison_spindle/README.md) says what each result rests on and which pieces are
+[scorecard](../model/candidate_laws/janus/SCORECARD.md) says what each result rests on and which pieces are
 supplied, and the [basis](../docs/BASIS.md#open-premises) lists the premises that wait on a measurement. Statements about experience and ethics rest on further steps named in the last chapters.
 
 [Chapter 29](30-chapter-29.md#counting-the-sphere-from-inside) explains why the sphere has 202 splits:

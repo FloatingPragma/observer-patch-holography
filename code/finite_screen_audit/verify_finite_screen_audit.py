@@ -625,7 +625,7 @@ for lv, S in SCREENS.items():
 section("PART 1D  Fixed-size stationarity tests on the OPH carriers (V counts homes)")
 
 S0 = SCREENS[0]
-W = (Fr(1, 7), Fr(5, 7), Fr(1, 7))      # Unison opening weights, also used by Loom and Spindle
+W = (Fr(1, 7), Fr(5, 7), Fr(1, 7))      # opening load weights (1, 5, 1)/7
 
 # ---- W1: product (opening) ensemble against the uniform reference tau (OPH PREMISES.md A3) ----
 ball1 = sorted(S0.ball([0], 1))

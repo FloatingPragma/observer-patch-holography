@@ -7,17 +7,13 @@ claims. These artifacts let a reader recompute the
 finite and numerical parts, inspect their inputs, and see which physical bridge
 each result requires.
 
-The Unison family of [repair laws](../model/candidate_laws/README.md) is the leading candidate
-family. Its reference law is the
-[Unison Spindle law](../model/archived_laws/unison_spindle/README.md), which the executable model
-runs, and its control is the [Unison Loom law](../model/archived_laws/unison_loom/README.md); the
-two differ only in the free turn of each home's hand. In these laws observers reconstruct
-effective field descriptions of their own records, a three-dimensional reconstruction with
-gravity is shown only conditionally, and holographic decoding into three dimensions is work in
-progress. Other laws are under investigation, and the final law, the one that unifies the theory
-and discharges all premises, has not been found. The search for it is work in progress. This
-directory contains supporting component calculations; their source-specific hypotheses are
-stated individually.
+The executable model runs the [repair law](../model/candidate_laws/janus/README.md) on screens
+of 20 and 80 cells. On it observers agree on one history, the tested questions have the odds of
+a qubit measurement under a supplied draw, and the causal order of the records admits a curved
+3+1D realization among other geometries. Calibrated clocks and ranges, a particle that moves
+after release and gravity are open research on that law, as its
+[scorecard](../model/candidate_laws/janus/SCORECARD.md) records. This directory contains
+supporting component calculations; their source-specific hypotheses are stated individually.
 
 The strongest artifacts are small and exact: finite repair checks, the
 twelve-port coefficient algebra, exterior Standard Model branching, anomaly
@@ -30,8 +26,7 @@ the theorem or physical carrier named by that branch.
 
 | Surface | What to inspect |
 | --- | --- |
-| [`../model/candidate_laws/unison_spindle/`](../model/archived_laws/unison_spindle/README.md) | The executable model: the Unison Spindle law, its settled spheres and the journals that named homes receive |
-| [`../model/candidate_laws/contrast_memory_spherical_v1/`](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/contrast_memory_spherical_v1/README.md) | The contrast-memory comparison law: the binding theorem, particle stability on agreed records, bound objects, port response and the unrecovered collar |
+| [`../model/candidate_laws/janus/`](../model/candidate_laws/janus/README.md) | The executable model: the repair law, its settled screens and the books that named cells receive |
 | [`consensus/`](consensus/) | Finite patch-net repair, schedule independence, and reference-architecture benchmarks |
 | [`geometry/`](geometry/) | Screen incidence, modular clocks, event reconstruction, causal cones, and Einstein-branch receipts |
 | [`m1_operational_clocks/`](m1_operational_clocks/) | Massive charged flights, all-band speed bounds, resolved local reads and an observable moving clock |
@@ -60,12 +55,12 @@ python3 code/consensus/reference_architecture_benchmark_suite.py
 python3 -m pytest code/consensus/test_reference_architecture_benchmark_suite.py
 ```
 
-Settle the stored runs of the reference law again, compare them with the records, and run the
-tests of the law and its readings:
+Settle the four stored runs of the repair law again, compare every book, clock and seal with
+the records, and run the tests of the law:
 
 ```bash
 python -m model
-python -m pytest -q model/candidate_laws/unison_spindle
+python -m pytest -q model/candidate_laws/janus
 ```
 
 The geometry suite is available through:

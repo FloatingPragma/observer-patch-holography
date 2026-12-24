@@ -39,6 +39,7 @@ The Carrier Layer of Observer Patch Holography}
 \setlength{\emergencystretch}{3em}
 \input{tex_fragments/figures/FIGURE_STYLE.tex}
 \input{tex_fragments/LEAN_STYLE.tex}
+\providecommand{\repairlawref}[2]{\href{\ophrepo/model/candidate_laws/janus/#1}{#2}} % the repair law {file}{words}
 \begin{document}
 \maketitle
 \OPHPaperReleaseBanner
@@ -51,20 +52,22 @@ The Carrier Layer of Observer Patch Holography}
 A sphere is tiled with cells, each a native observer: an icosahedral cell with
 twelve ports, the echosahedron. It evens out a small whole number with a
 neighbour. If the rule is local, keeps the total, favours nobody and writes down
-what happened, one rule is left among all quantum operations. The Unison Spindle
-law, the reference law, is an instance: the contrast of two noisy readings of one
-field decides who keeps an odd unit, and it is pure noise. A unit that fair repair
+what happened, one rule is left among all quantum operations. A unit that fair repair
 cannot share out is never removed. Where each repair writes the charge it moves on
-its seam, the seams around a region read the charge inside. The reference law writes
-it, and its homes read this balance in their own records. With the simplest step, the values
+its seam, the seams around a region read the charge inside. With the simplest step, the values
 that this balance leaves free form a field whose modes, pulses and quantum ground
 state become those of a free wave in two space dimensions and one time on finer
 screens. Inside one cell, its sixty turns fix three slow directions and Coulomb's
 law. Records only accumulate, so every clock, a count of records, runs one way. No
 record shows the order in which the cells worked, and long waves single out no
-velocity, so above the scale of a cell nothing marks a state of rest. The final
-law, the one that unifies the theory and discharges all premises, has not been
-found, and we are searching for it.
+velocity, so above the scale of a cell nothing marks a state of rest. The repair law
+of OPH exchanges directions in place of loads: a cell answers a neighbour's requested
+direction with two signs against one private pole, and both keep the page. It
+conserves no load and writes no charge, so a conserved current on its records is
+open, as are a field on its records that moves by the step and calibrated clocks;
+these premises are the subject of ongoing research. Its records discharge one shared
+history with protected records and a faithful twelve-port response, and a qubit
+description of its page fixes the weighting of its pole.
 \end{abstract}
 
 \section{The argument in one page}
@@ -135,9 +138,9 @@ given by one value per corner (Lemma~\ref{lem:circulation}). \tagProved
 \item \textbf{A step for the free values.} The simplest exchange between seam
 and corner values is reversible, keeps every balance and an energy, and has a
 finite speed (Theorem~\ref{thm:step}). Among local brackets it keeps exactly one
-(Theorem~\ref{thm:bracket}). \tagProved\ For weak fields the link field of the
-Unison Spindle law advances by a step of this kind (Section~\ref{sec:step}).
-\tagModel
+(Theorem~\ref{thm:bracket}). \tagProved\ On the repair law the field of arriving
+records obeys another equation, and a field on its records that moves by this step
+is open (Section~\ref{sec:step}). \tagOpen
 \item \textbf{The fine screen is a drum.} Frequencies and pulses of the step
 converge to those of the wave equation on the surface of the icosahedron
 (Theorem~\ref{thm:refinement}), and the quantum ground state of the field
@@ -152,10 +155,10 @@ observers' clocks compare, and a third tests it (Section~\ref{sec:sync}). Record
 only accumulate, so every clock runs one way (Proposition~\ref{prop:arrow}), and
 no record shows a schedule or a state of rest (Section~\ref{sec:noframe}).
 \tagProved
-\item \textbf{What remains.} On the Unison Spindle law the loop action, the charge
-direction and the precision of the readings are supplied, the field never acts back
-on the loads, and its quantum unit and quiet state are not given by the law
-(Section~\ref{sec:end}). \tagOpen
+\item \textbf{What remains.} The repair law of OPH discharges one shared history,
+the qubit odds of its page under a supplied draw and the gauge algebra of its
+ports. A conserved current, the step on its records, a quiet state and calibrated
+clocks are open on it (Section~\ref{sec:end}). \tagOpen
 \end{enumerate}
 
 \input{tex_fragments/THE_MODEL.tex}
@@ -174,12 +177,12 @@ past may decide, a coin toss has to. One way out is left: to leave the question
 open, with the odd coin on both sides at once, as a quantum coin could be. The
 requirement that the outcome is written down closes it. Nothing is left to
 choose, and each demand does work: drop one and another rule gets through
-(Figure~\ref{fig:fair}). The Unison Spindle law meets all four on every one of its
-nine pairs of loads.
+(Figure~\ref{fig:fair}). The repair law of OPH carries directions in place of
+loads. It meets its own form of the demands, and the section ends with that form.
 \end{intuition}
 
 \paragraph{What a repair may be.} Two neighbouring cells hold loads
-\(a,b\in\{0,1,\dots,M\}\); the Unison Spindle law has \(M=2\). We let quantum mechanics set the
+\(a,b\in\{0,1,\dots,M\}\). We let quantum mechanics set the
 limits. The two loads form a system with basis states \(\ket{a,b}\), and a
 repair is any quantum operation \(\Phi\) that takes a state of this system to a
 state of the two loads together with a record \(R\) of the operation's own.
@@ -248,20 +251,12 @@ four requirements.
 \end{proof}
 
 The theorem fixes what happens to the loads. It leaves free how the record is
-written, which further details it keeps and where the coin comes from. The Unison
-Spindle law, the reference law of the theory, is one way to do it
-\spindleref{README.md}{specification}. Each seam takes two independent readings of
-the same quantity, the central component of the electric field on that seam, one at
-either end and with equal noise. The two homes even out their loads, and when a unit
-is left over, the home with the higher reading keeps it. The contrast of the two
-readings is pure noise, so every allocation is a fair coin, independent of the
-field, even given the mean of the two readings, which reads the field
-\loomref{law.py}{comparator}. The fair coin is therefore structural on the law: it
-holds by construction for every state of the field. The unit that actually moves
-writes its charge on the seam (Section~\ref{sec:gauss}), and both ends write the
-incoming and the outgoing loads and both readings into their journals. \tagModel\
-The cell and its loads are choices of the model, and the theorem says nothing about
-them.
+written, which further details it keeps and where the coin comes from. One way
+lets the two ends of a seam read the same quantity, each with independent noise of
+equal size, and gives a unit that is left over to the end with the higher reading.
+The contrast of the two readings is pure noise, so every allocation is a fair coin,
+whatever the quantity read. The cell and its loads are choices of a model, and the
+theorem says nothing about them.
 Each requirement does work
 (Figure~\ref{fig:fair}). Without locality, one could level all loads of the
 screen in one stroke. Without conservation, both ends could take the larger load.
@@ -279,6 +274,32 @@ none of the four can be spared.
 passes all four is one rule.}
 \label{fig:fair}
 \end{figure}
+
+\paragraph{The repair law and the four demands.} The project looks for the unifying
+repair law, with which observers reconstruct exactly our Universe, and the repair law
+described here is the reference candidate in that search. It exchanges
+directions in place of loads, so Theorem~\ref{thm:fair}, a theorem about loads, does
+not cover it, and the law meets its own form of the demands
+\cite{ophExecutable,ophRepairLaw}.
+A cell holds one of twelve directions \(p\), the corners of an oriented icosahedron.
+When a neighbour asks for a direction \(q\), the cell draws a private pole \(u\) with
+weight proportional to \(|q\cdot u|\), sends \(x=\operatorname{sign}(p\cdot u)\) and
+\(y=\operatorname{sign}(q\cdot u)\), and takes \(wq\) as its new direction, where
+\(w=xy\) is the product that the neighbour returns. The exchange uses only \(p\),
+\(q\) and the fresh pole, which is locality. Both cells keep the whole page
+\((x,q,y,w)\) and every earlier page travels with it, which is recording; the page
+names the outgoing direction \(wq\), and distinct private poles can give the same
+page. Opposite poles have equal weights and reverse both signs, so each reported sign
+alone is fair. In place of conservation the law keeps every earlier record
+unchanged. The weighting of the pole is fixed by the page: among rules that send the
+same two signs, give opposite poles equal weights and choose the draw from the
+request alone, respecting every proper turn, a qubit description of the page holds
+for exactly one weighting, the one proportional to \(|q\cdot u|\), and then the two
+signs disagree with probability \((1-p\cdot q)/2\). \tagProved\ The geometry alone
+also allows uniform poles, so this uniqueness rests on the qubit description, and two
+scaled measurements that a qubit allows together have no common experiment on the law
+(OPH-02 of its scorecard, Partial). A common experiment for both is the open research
+step.
 
 \paragraph{What recording removes.} How much freedom does the last requirement
 take away? Drop it, forget the record, and ask instead that the repair ignores
@@ -339,31 +360,29 @@ interference experiment between two arrivals that send the same current tells
 them apart. For example, an empty pair \((0,0)\) and a waiting unit \((1,0)\) both
 send nothing with the chances \(1\) and \(\frac12\), so their coherence comes back
 at most \(1/\sqrt2\) of its size, and each further repair can only shrink it
-again. The Unison Spindle law writes both incoming loads at both ends, so all the
-blocks are diagonal.
+again. A repair that writes both incoming loads at both ends has all blocks
+diagonal.
 
 \paragraph{Repairs even out.} With \(d=a-b\) one has
 \(a^2+b^2=\frac12(s^2+d^2)\). A repair leaves \(d\) at \(0\) or \(\pm1\), so it
 never raises the sum of squared loads, and it lowers it by two exactly when a
 double meets an empty cell.
 
-The screen starts uniformly random. On the Unison Spindle law every cell draws its
-load with the weights \(1:5:1\) on \(0\), \(1\) and \(2\), independently of all
-others, and the priorities form a uniform random order. The electric field starts at
-zero, the links start at the turns of the first comparisons, and every hand starts
-at one fixed ray. The loads and the priorities single out no place and no direction.
-Repair runs in passes while a vacancy and a double both remain
-somewhere, and it stops at the first load minimum that all homes agree on, where
-the sphere holds vacancies or doubles but not both. Every strict repair lowers
-the sum of squared loads by two, and a reduction has positive probability while a
-vacancy and a double remain, so the sphere settles almost surely, with no fixed
-bound on the length of a history \lawref{SPEC.md}{settlement}. \tagModel\ Why many
-repairs, served in any order that respects the sealed priorities, end in one
-outcome is shown in the consensus paper \cite{ophConsensus}.
+The screen starts uniformly random. On the repair law every cell draws its opening
+direction and its three requests uniformly and independently, and its poles are
+fresh private draws, so the opening singles out no place and no direction. Each cell
+makes three replies, one seal, at most \(F-1\) growth moves on \(F\) cells and one
+stop, so a budget of \(F(F+4)\) moves falls with every move, and two distinct ready
+moves commute. Every legal schedule therefore gives the same replies, receipts,
+seals and collections, and earlier records are never revised \cite{ophRepairLaw}.
+\tagProved\ Before sealing, a neighbour's second entry can come before an entry it
+depends on, so the memory of the earliest versions is open (OPH-01, Partial). Why
+many repairs, served in any legal order, end in one outcome is shown in general in
+the consensus paper \cite{ophConsensus}.
 
-\paragraph{What carries the charge.} The units of the Unison Spindle law carry no
-labels, and every unit that moves writes the same declared charge on its seam
-(Section~\ref{sec:gauss}). To see what a lasting unit can carry, declare seven labels for the contents
+\paragraph{What carries the charge.} The repair law moves no units and writes no
+charge, so what a lasting unit can carry is a question about repairs of loads. To see
+it, declare seven labels for the contents
 of a cell, as the labelled code of the particles paper does \cite{ophParticles},
 with the charges
 \[
@@ -445,14 +464,14 @@ squares by two, and an exchange leaves it alone. Every strict repair removes one
 double and no repair makes one, which bounds their number.
 \end{proof}
 
-Without the labels, the same list describes the loads of the Unison Spindle law.
+Without the labels, the same list describes loads alone.
 
-\begin{corollary}[What the Unison Spindle law cannot remove]
-\label{cor:reference}
+\begin{corollary}[What fair repair of loads cannot remove]
+\label{cor:excess}
 Let \(n_0\), \(n_1\) and \(n_2\) count the empty cells, the singles and the doubles
-of the sphere. A strict repair of the Unison Spindle law removes one double and one
-empty cell together, the excess \(n_2-n_0\) never changes, and at the stop
-\(|n_2-n_0|\) cells of one kind remain. \tagProved
+of the sphere. A strict repair removes one double and one empty cell together, the
+excess \(n_2-n_0\) never changes, and if repair stops once empty cells and doubles
+are not both present, \(|n_2-n_0|\) cells of one kind remain. \tagProved
 \end{corollary}
 
 \begin{proof}
@@ -520,19 +539,11 @@ region read the charge it has gained since the first comparison, whatever
 happened inside and in whatever order. The readings are written by the repair
 itself.
 
-\paragraph{The balance on the reference law.} The Unison Spindle law makes this
-write. Each seam carries an electric matrix, and in every pass each transfer adds
-its gain, times one declared central direction, to the matrix of its seam
-\loomref{connection.py}{field step}. On the central component that both ends read
-this is~\eqref{eq:write} with \(g=1\) \tagModel. The field also feels a force from
-its own loops, which adds rounds of the kind of Section~\ref{sec:refine} and leaves
-every outward sum alone. The homes test the balance on their own records. On the four
-settled spheres of \(320\) homes the outward sums of their opening and closing
-readings follow the charge gained since the start with gain \(0.996\pm0.008\), where
-the balance predicts one \loomref{BALANCE.md}{electric balance} \tagRecorded. This
-reading uses only loads, transfers and field readings, which the reference law shares
-byte for byte with its control law~\cite{ophUnisonLoom}. Every unit writes the same
-charge, and the units carry no labels.
+\paragraph{The balance on the repair law.} The repair law makes no such write:
+its exchanges move no charge, and its seams carry pages, so the balance of
+Proposition~\ref{prop:gauss} has no reading on its records. A charge that observers
+follow on the law, with its current and its response to a closed transport path, is
+open (OPH-07), and it is the premise that this section needs on the law. \tagOpen
 
 With the declared labels every repair moves whole labels
 (Proposition~\ref{prop:lasting}), so every seam reading and every boundary sum is a
@@ -659,26 +670,18 @@ words of electrodynamics in two space dimensions, \(E\) is the electric field,
 Faraday and Ampère without current, in the alternating order used in numerical
 electrodynamics \cite{Yee1966}.
 
-\paragraph{The step in the Unison Spindle law.} In the reference law a non-abelian
-form of this step is part of the law \spindleref{README.md}{specification}. Each seam
-carries a link, a unitary matrix in \(\mathrm S(\mathrm U(3)\times\mathrm U(2))\), and
-an electric matrix in the same two blocks, zero at the start. Around each corner the
-homes read the product of the links, the loop. In a pass the electric matrix of each
-seam receives the charge that crossed it and loses \(h\) times the gradient of a
-loop action of Wilson's type, in which a ring of \(m\) seams carries the weight
-\(6/m=1/A_f\). Then each link turns by the exponential of \(h\) times its electric
-matrix, with \(h=\frac13\) \loomref{connection.py}{field step}. For weak links, small
-electric matrices and no transfers the gradient is \(CA^{-1}C\T\) applied to the
-angles of the links, separately on each of the twelve components of their algebra.
-So the pass is the step~\eqref{eq:step} with the two halves in the other order. The
-electric matrix plays the part of \(E\), and the angle of the loop around a corner,
-divided by its area, plays the part of \(b_f\) up to its sign
-\loomref{ACTION.md}{weak-field limit} \tagModel. This is a calculation on the law.
-At the opening the two readings of a seam differ by amounts of order one, so the
-weak-field regime is not given, and the quiet state of Section~\ref{sec:quiet}
-needs separate evidence on this law. The loop action, the drift, the charge
-direction, the opening links and the zero opening field are choices of the law, and
-other actions are possible. \tagSupplied
+\paragraph{The step on the repair law.} The repair law carries no link field and no
+electric matrix. The field that its observers read is a field of arriving records.
+Each cell sums the signed decisions of the complete seals it holds, and on refined
+screens, under fresh independent requests and ideal probes, these totals converge to
+a Gaussian field. Before its front reaches one of the twelve original corners, the
+limit obeys a first-order transport equation along the six directions of a hexagon
+\cite{ophRepairLaw}. \tagProved\ \tagConditional[fresh requests and ideal probes]
+That equation differs from the step~\eqref{eq:step}, and it describes the spread of
+received records: a changed probe at one cell reverses its own replies and leaves
+the other cells' own replies unchanged. Whether a field on the records of the repair
+law moves by this step, with the quiet state of Section~\ref{sec:quiet}, is open
+(OPH-11). \tagOpen
 
 \begin{figure}[!ht]
 \centering
@@ -1072,13 +1075,9 @@ with a fixed unit of action \(\kappa>0\), and the state is the ground state of
 \(Q\). No finite matrices obey a relation of this kind: the trace of a commutator
 is zero, the trace of \(i\kappa\) times the identity is not. Each mode of the
 field is therefore an oscillator with infinitely many levels, while every record
-in a journal is finite. The Unison Spindle law holds no oscillator of this kind: its
-links and electric matrices are classical. What its observers can do is describe
-their readings by such a field. On the two lowest angular bands of the early writes a
-driven field in two space dimensions and one time with a small supplied unit of
-action describes the recorded reports, and a classical Gaussian field gives the same
-joint law \loomref{QUANTUM_SURFACE.md}{quantum surface},
-\spindleref{NULL_CURRENT.md}{quantum current noise} \tagSupplied. Take the field
+in a journal is finite. The repair law holds no oscillator of this kind: its cells
+use finite classical commands and readings, and the field of its arriving records is
+classical. A quantum field of this kind on its records is open (OPH-11). Take the field
 without charges and without total flux. By
 Lemma~\ref{lem:circulation} \(E=C\varphi\) with \(\sum_fA_f\varphi_f=0\). For a
 function \(f\) on \(\Sigma\) of mean zero define the averaged readings
@@ -1303,11 +1302,13 @@ slow projector reads \(G/4=(X+\sqrt5\,Y)/20\), with \(X\) equal to \(5\) on the
 diagonal and \(-5\) at opposite ports, and \(Y\) equal to \(1\) at distance one and
 \(-1\) at distance two. The twelve answers of the gauge paper use both bands: every
 port \(p\) gives a rank-one projector \(P_p\) on a triplet from the frame of \(G\),
-and \(Q_p\) on a doublet from the frame of \(G'\) \cite{ophGauge}. The hand of a home
-of the Unison Spindle law carries these answers. It has five levels, a triplet and
-a doublet, and a measured comparison at port \(p\) turns it by
-\(\exp(izH_p)\) with \(H_p=P_p\oplus(-Q_p)\) \spindleref{README.md}{five-level
-hand}. \tagModel
+and \(Q_p\) on a doublet from the frame of \(G'\) \cite{ophGauge}. On the repair law
+an installed twelve-port actuator carries one signed direction per pulse. Its
+response passes the rank, bracket, turn and pulse tests, with dimension twelve and
+centre one, so the gauge theorem gives
+\(\mathfrak u(1)\oplus\mathfrak{su}(2)\oplus\mathfrak{su}(3)\) for that apparatus
+(OPH-06, Closed) \cite{ophRepairLaw}. \tagModel\ The reported signs alone admit other
+generators, and a five-level carrier of these answers on the law is open (OPH-08).
 
 \paragraph{Fair repair at rest.} What does the cell look like when fair repairs run
 on and on? Take any connected graph with \(p\) ports and rates \(w_e>0\) on its
@@ -1610,10 +1611,11 @@ maxima are reached together. The count is a direct enumeration.
 The value exceeds the bound \(2\) of local hidden variables \cite{CHSH1969} and
 lies below the quantum bound \(2\sqrt2\) \cite{Cirelson1980}, which needs settings
 at \(45^\circ\) that the ports do not offer. This is a statement about the
-geometry of the cell. The Unison Spindle law reads a hand only at a home whose
-load changed, with the one read the law writes, and its units carry no labels. No
-setting is chosen at either end. A Bell test needs the two members carried apart
-and read at settings chosen independently on each side.
+geometry of the cell. On the repair law the requests are fixed by the preparation
+and the pole is a private draw, so no setting is chosen independently at either end,
+and jointly prepared pairs read at independent settings are open (OPH-05). A Bell
+test needs the two members carried apart and read at settings chosen independently
+on each side.
 
 \paragraph{Six even channels.} Proposition~\ref{prop:cell} showed that the twelve
 port directions act like three perpendicular axes for every question about one
@@ -1798,13 +1800,12 @@ event rejects.
 
 No theorem fixes the duration of one count: two declarations of the tick, one
 twice the other, give the same records and different frequencies in seconds. A
-value in seconds is a calibration. On the Unison Spindle law one Planck time per
-active write is a unit convention, and every value in seconds carries it. The hand
-of that law turns with two frequencies. With the fractional rate fixed, the signs a
-home records through write 52 reject every faster choice from 1 to 78 extra whole
-turns on each sphere of 320 homes. With the rate free, 55 extra turns survive
-\spindleref{CLOCK.md}{clock}. The Unison Loom law turns one relative phase, and no
-read at whole writes can count its turns \loomref{README.md}{control law}. How
+value in seconds is a calibration. On the repair law a cell's versions are its
+clock, and the law supplies a clock hand that turns at version \(v\) by the phases
+\(\exp(-iv\pi g/6)\) with gaps \(g=(0,1,1,\rho,\rho)\), \(\rho=(3+\sqrt5)/2\), the
+relative modular phases of weights proportional to \(3^{-g}\). The hand changes no
+reply, so no record fixes its rate, and elapsed time needs a calibration against a
+second observer's clock (OPH-09, Open) \cite{ophRepairLaw}. How
 journals make shared events and agree on their order is the subject of the
 consensus paper \cite{ophConsensus}; how a patch of many cells reads a clock and a
 ruler from them is the subject of the spacetime paper \cite{ophEinstein}.
@@ -1889,7 +1890,9 @@ when time is reversed.
 \end{proof}
 
 So the direction of time is the direction in which records grow. A clock counts
-records (Section~\ref{sec:the-model}), and the count can only rise. By (b) the
+records (Section~\ref{sec:the-model}), and the count can only rise. On the repair law
+earlier records are never revised, and the collection of every cell grows by one
+contact per version until it holds every seal on the screen \cite{ophRepairLaw}. By (b) the
 settling of a uniformly random screen goes one way as well: doubles beside empty
 cells are used up and never come back. Two observers who both hold two shared
 events place them in the same order, because the order of records is one order
@@ -1916,9 +1919,8 @@ draw its own.
 
 \paragraph{The proof behind it.} Five steps carry the statement.
 \begin{enumerate}[leftmargin=*, itemsep=2pt, topsep=4pt]
-\item The state of the screen lists cells, loads, seams, hands, links, electric
-matrices and records. It holds no place in space and no time (Section~\ref{sec:the-model}).
-\tagModel
+\item The state of the screen lists cells, what they hold, seams and records. It
+holds no place in space and no time (Section~\ref{sec:the-model}). \tagModel
 \item A clock is a count of one observer's records. One shared event fixes no
 comparison, two fix one increasing affine map, and the map from the second clock
 to the first is its inverse, so neither clock is singled out. No theorem fixes the
@@ -1926,8 +1928,10 @@ duration of one count (Proposition~\ref{prop:clocks}). \tagLean
 \item The order in which the cells work leaves no trace. An observer's future
 records depend on its checkpoint alone (Theorem~\ref{thm:checkpoint}), and every
 order of work gives the same settled journals, with all their versions and
-suppliers \cite{ophConsensus}. So no record says which cells worked together, and
-no observer can read a schedule. \tagProved\ \tagLean
+suppliers \cite{ophConsensus}. On the repair law a simulator may choose any ready
+move, and its work steps carry no clock meaning \cite{ophRepairLaw}. So no record
+says which cells worked together, and no observer can read a schedule. \tagProved\
+\tagLean
 \item The field singles out no velocity at long wavelengths. Long waves move at
 one speed in every direction (Proposition~\ref{prop:symbol}), and in the limit the
 field obeys the wave equation (Theorem~\ref{thm:refinement}). On a flat patch that
@@ -2051,6 +2055,18 @@ times and clocks that count records. For the direction of time OPH needs no
 special start: every clock counts records, and records only accumulate
 (Proposition~\ref{prop:arrow}).
 
+\paragraph{Signs, bits and confluence.} The repair law of Section~\ref{sec:fair}
+exchanges two signed bits per question and a product bit as the decision, and its
+odds come from counting signs over twelve directions. This places it beside the
+bit-string physics of Noyes and McGoveran \cite{noyes2001} and Manthey's distributed
+computation, in which the exclusion and co-occurrence of processes build quaternion
+structure \cite{manthey1998bitbang}. OPH takes from this work physics made of finite,
+discrete, sequential events and the arithmetic of signs. It starts from observers'
+records on a holographic screen, derives qubit odds for its tested questions under a
+supplied draw, and claims no coupling constant from counting bits. Its one shared
+history rests on termination and local joining of its moves, the property behind
+causal invariance in the models of Wolfram \cite{Wolfram2020,Gorard2020}.
+
 \paragraph{Lasting units.} The excitations of the toric code are violations of
 its constraints that local operations can move but not remove one at a time
 \cite{Kitaev2003}. The singles of fair repair share one property with them: no
@@ -2064,12 +2080,12 @@ The reason here is simpler, a whole unit that fair sharing cannot divide.
 Two neighbours who deal fairly and keep books have no choice of rule. Their books
 alone let a ring of observers know what is inside the ring. The freedom that the
 books leave is a field on the screen. Give this field the simplest motion and a
-fine screen rings like a smooth drum, the same in every direction. In the
-reference law every transfer marks its fence, and the villagers read the balance
-from their own books.
+fine screen rings like a smooth drum, the same in every direction. In the repair
+law the villagers trade no coins: they answer each other's questions with two signs,
+keep every page, and their books agree whatever order the work took.
 \end{intuition}
 
-Four requirements leave one repair of a seam, and the Unison Spindle law is an instance.
+Four requirements leave one repair of loads on a seam.
 A charge written by the repair keeps Gauss's law at every cell and around every
 region. The values the balance leaves free sit
 on the corners of the screen. With the step~\eqref{eq:step} they form a reversible
@@ -2082,9 +2098,8 @@ angular rank six, one parity bit that seam currents cannot move, Coulomb's law
 with its least-energy field, and one local action with one reversible motion.
 Between cells, two shared events fix how two observers' clocks compare and a third
 tests it, and a checkpoint carries everything an observer's future depends on.
-A unit that fair repair cannot share out is never removed and moves whole, and on
-the Unison Spindle law an excess of doubles over empty cells, or of empty cells over
-doubles, lasts. Records only accumulate while the motions that write none can run
+A unit that fair repair cannot share out is never removed and moves whole, and an
+excess of doubles over empty cells, or of empty cells over doubles, lasts. Records only accumulate while the motions that write none can run
 backwards, so every clock runs one way, and no record shows a schedule or, above
 the scale of a cell, a state of rest. Six channels read a quadratic response in
 three directions most evenly along the six axes of the icosahedron, whose twelve
@@ -2096,27 +2111,19 @@ from their seams. If their seam and face values follow the step, a disturbance \
 cannot reach them before step \(n\), long waves arrive equally fast from all
 sides, and the screen shows the tones of Figure~\ref{fig:drum}.
 
-\paragraph{What remains.} On the Unison Spindle law every transfer writes its charge
-on its seam, and the homes read the balance of Section~\ref{sec:gauss} in their own
-records with gain \(0.996\pm0.008\) \loomref{BALANCE.md}{electric balance}.
-\tagRecorded\ The measured change of the field follows the recorded current with gain
-\(1.152\) on all \(420\) active writes, where the law predicts one
-\spindleref{RECIPROCAL.md}{field and impulse}. \tagRecorded\ A transfer also changes
-a neighbouring loop that no transfer touched, with gain \(87.03\) against \(90.25\)
-expected on \(552\) readings, and a description without the loop force loses
-\(25{,}132.7\) nats \loomref{RESULTS.md}{loop readings}. \tagRecorded\ For weak links
-the link field advances by the step~\eqref{eq:step} with the two halves in the other
-order \loomref{ACTION.md}{weak-field limit}. Its loop action, charge direction and
-instrument precision are supplied, and the weak-field regime, the commutators and a
-quiet state need evidence of their own. \tagSupplied\ The field carries the hands and
-never acts back on the loads: each allocation is a fair coin from the noise contrast.
-A driven quantum field with a small supplied action and a classical Gaussian field
-fit the measured readings equally well, so these readings do not force the quantum
-field \loomref{QUANTUM_SURFACE.md}{quantum surface},
-\spindleref{NULL_CURRENT.md}{quantum current noise}. \tagModel\ The Unison Spindle
-law is the reference law~\cite{ophUnisonSpindle}, and the Unison Loom law is its
-control~\cite{ophUnisonLoom}. The final law, the
-one that unifies the theory and discharges all premises, has not been found. We are searching for that law. \tagOpen
+\paragraph{What remains.} The repair law of OPH carries directions in place of
+loads, and it has run on screens of \(20\) and \(80\) cells \cite{ophExecutable,ophRepairLaw}.
+It conserves no load and writes no charge, so the balance of Section~\ref{sec:gauss}
+has no reading on its records, and a conserved current is open (OPH-07). Its field of
+arriving records is classical, with a continuum limit under a stated ensemble and a
+transport equation along six directions, so the step~\eqref{eq:step}, its
+commutators and a quiet state on the law are open (OPH-11). Its clock hand changes no
+reply, and calibrated elapsed time is open (OPH-09). These premises are the
+subject of ongoing research. \tagOpen\ Its records discharge one shared history for
+every order of work with every record protected, while the memory of the earliest
+versions is open (OPH-01, Partial); the qubit odds of its page under a supplied draw
+of the pole, whose weighting a qubit description fixes (OPH-02, Partial); and the
+gauge algebra of its installed twelve-port response (OPH-06, Closed). \tagProved
 
 Table~\ref{tab:check} says where each step can be checked in the public
 repository~\cite{ophrepo}.
@@ -2137,18 +2144,21 @@ Step & Kind & Source\\
 \endlastfoot
 One fair repair, Theorem~\ref{thm:fair}, and what a repair may keep coherent,
 Proposition~\ref{prop:coherent} & proved & proofs above\\
-The Unison Spindle law repairs in this way, on all nine pairs of loads & model &
-\spindleref{README.md}{specification}, \loomref{law.py}{comparator}\\
+The repair law and the four demands: locality, recording, fair signs and the
+weighting fixed by the page, Section~\ref{sec:fair} & model, proved &
+\repairlawref{SPEC.md}{rule and memory},
+\repairlawref{MEASUREMENTS.md\#which-pole-weights-work}{pole weights}\\
 Pair from a double, local balance, Propositions~\ref{prop:strict}
 and~\ref{prop:gauss} & proved & proofs above\\
 What repair cannot remove, Proposition~\ref{prop:lasting} & proved, Lean & proof
 above; \leanref{ObserverPatchHolography/DirectedSeamRepair}{\lean{pairTotal\_forward},
 \lean{output\_agreement\_or\_unit\_residual}, \lean{two\_mul\_quadratic\_drop},
 \lean{quadraticLoad\_forward\_strict}}\\
-What the Unison Spindle law cannot remove, Corollary~\ref{cor:reference} & proved &
+What fair repair of loads cannot remove, Corollary~\ref{cor:excess} & proved &
 proof above\\
-The balance on the reference law, Section~\ref{sec:gauss} & model, recorded &
-\loomref{connection.py}{field step}, \loomref{BALANCE.md}{electric balance}\\
+One shared history on the repair law, Section~\ref{sec:fair} & proved &
+\repairlawref{SPEC.md\#settlement}{settlement},
+\leanref{ObserverPatchHolography/AbstractRewriting}{\lean{newman\_unique\_nf}}\\
 Twelve corners, free values, Proposition~\ref{prop:twelve} and
 Lemma~\ref{lem:circulation} & proved & proofs above\\
 The field step, Theorem~\ref{thm:step} & proved & proof above; in Lean
@@ -2158,9 +2168,9 @@ The field step, Theorem~\ref{thm:step} & proved & proof above; in Lean
 One bracket, the field outruns a journal, Theorem~\ref{thm:bracket} and
 Corollary~\ref{cor:cone} & proved & proofs above;
 \leanref{Screen/FaceStepCone}{\lean{support\_pow\_le}}\\
-The step in the Unison Spindle law, Section~\ref{sec:step} & model &
-\spindleref{README.md}{specification}, \loomref{connection.py}{field step},
-\loomref{ACTION.md}{weak-field limit}\\
+The field of arriving records on the repair law, Section~\ref{sec:step} & proved,
+conditional & \repairlawref{FIELDS.md\#arrival-field}{arrival field},
+\repairlawref{FIELDS.md\#continuum-limit}{continuum limit}\\
 The fine screen, Proposition~\ref{prop:symbol}, Theorem~\ref{thm:refinement} and
 Corollary~\ref{cor:regular-gaussian} & proved & proofs above; no finite canonical
 pair, \leanref{EventAlgebra/ObserverProtocol}{\lean{no\_finite\_ccr}}\\
@@ -2180,7 +2190,10 @@ Three slow directions, Proposition~\ref{prop:bands} & proved, Lean &
 \lean{portGram\_galois\_eq\_four\_p3prime}, \lean{laplacian\_eigenvalues}},
 \leanref{Screen/DiscreteCoulombGreen}{\lean{uniformSeamRepair\_eq\_id\_sub\_realLaplacian}}\\
 The slow projector in whole numbers, the two frames of the twelve answers &
-proved, model & in the text; \spindleref{README.md}{five-level hand}\\
+proved & in the text\\
+The installed response of the repair law gives the gauge algebra, Section~\ref{sec:cell} &
+model, proved & \repairlawref{SPEC.md\#installed-response}{installed response},
+\leanref{Screen/SMStructureAdequacySurface}{\lean{forced\_gauge\_type}}\\
 Fair repair at rest, Theorem~\ref{thm:stationary} & proved; rates supplied &
 proof above; a four-port witness in Lean,
 \leanref{Thermodynamics/NativeRepairFourCycle}{\lean{stationary\_uniform},
@@ -2228,23 +2241,20 @@ Two shared events fix a comparison, Proposition~\ref{prop:clocks} & proved, Lean
 \leanref{Thermodynamics/PhysicalCalibrationImport}{\lean{tick\_declaration\_not\_forced}}\\
 A checkpoint carries the future, Theorem~\ref{thm:checkpoint} & proved & proof above\\
 Records only accumulate, Proposition~\ref{prop:arrow} & proved, Lean & journals
-keep their entries, \lawref{Consensus.lean}{\texttt{Journal.keeps}},
-\lawref{Consensus.lean}{\texttt{Journal.sealed\_forever}}; one order for all
+keep their entries, on the repair law \repairlawref{SPEC.md\#settlement}{earlier
+records are never revised}; one order for all
 observers, \leanref{EventAlgebra/ObserverProtocol}{\lean{shared\_order\_least}},
 \leanref{ObserverPatchHolography/Provenance/SemanticEventProvenance}{\lean{generatedBeforeEq\_isPartialOrder}}\\
 No frame to be at rest in, Section~\ref{sec:noframe} & proved, Lean & every order
 of work gives one history,
 \leanref{ObserverPatchHolography/AbstractRewriting}{\lean{newman\_unique\_nf}},
-\lawref{Consensus.lean}{\texttt{Journal.consensus}}; the tick,
+\repairlawref{SPEC.md\#settlement}{every legal schedule}; the tick,
 \leanref{Thermodynamics/PhysicalCalibrationImport}{\lean{tick\_declaration\_not\_forced}};
 the light cone and the caps, spacetime paper \cite{ophEinstein}\\
-The field on the reference law: balance, response to transfers, loop force and the
-quantum and classical descriptions, Section~\ref{sec:end} & recorded, computed &
-\loomref{BALANCE.md}{electric balance}, \spindleref{RECIPROCAL.md}{field and impulse},
-\loomref{RESULTS.md}{loop readings}, \loomref{QUANTUM_SURFACE.md}{quantum surface},
-\spindleref{NULL_CURRENT.md}{quantum current noise}, \cite{ophSimulationData}\\
-Two frequencies of the hand and the count of whole turns, Section~\ref{sec:sync} &
-recorded & \spindleref{CLOCK.md}{clock}, \spindleref{README.md}{rejected turns}\\
+The clock hand of the repair law changes no reply, Section~\ref{sec:sync} & model &
+\repairlawref{SPEC.md\#observer-versions}{observer versions}\\
+What the repair law discharges and what is open, Section~\ref{sec:end} & scorecard &
+\repairlawref{SCORECARD.md}{scorecard of the repair law}\\
 \end{longtable}}
 
 \begin{thebibliography}{99}
@@ -2252,7 +2262,7 @@ recorded & \spindleref{CLOCK.md}{clock}, \spindleref{README.md}{rejected turns}\
 
 \bibitem{ophExecutable}
 B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, B.~de La Fourni\`ere, S.~Norland, and J.~Greavu,
-\emph{An Executable Observer for Observer Patch Holography: The Unison Spindle Law, Agreed Journals and What Observers Measure}, 2026.
+\emph{An Executable Observer for Observer Patch Holography: The Repair Law and What Observers Record}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}.
 
 \bibitem{ophConsensus}
@@ -2275,19 +2285,19 @@ B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, P.~Nguyen, M.~A.~Visser, D.~Matscheko
 \emph{Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf}.
 
-\bibitem{ophSimulationData}
-Pragma Research, \emph{Simulation data of the Unison Spindle law}, 2026.
-\url{https://floatingpragma.ai/experiments/lss202-data.html#data-spindle}.
+\bibitem{ophRepairLaw}
+Observer Patch Holography repository, \emph{The repair law: specification, runs and
+observer records}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/janus}.
 
-\bibitem{ophUnisonSpindle}
-B.~M\"uller et al., \emph{The Unison Spindle law: specification, runs and observer
-records}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_spindle}.
+\bibitem{noyes2001}
+H.~P.~Noyes, \emph{Bit-String Physics: A Finite and Discrete Approach to Natural
+Philosophy}, ed. J.~C.~van~den~Berg, K\&E Series on Knots and Everything \textbf{27},
+World Scientific, Singapore (2001).
 
-\bibitem{ophUnisonLoom}
-B.~M\"uller et al., \emph{The Unison Loom law: control law, runs and observer
-records}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_loom}.
+\bibitem{manthey1998bitbang}
+M.~Manthey, ``A combinatorial bit bang leading to quaternions,''
+arXiv:quant-ph/9809033 (1998). \url{https://arxiv.org/abs/quant-ph/9809033}.
 
 \bibitem{ophrepo}
 FloatingPragma, \emph{Observer Patch Holography}: papers, Lean library and

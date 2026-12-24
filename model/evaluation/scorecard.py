@@ -49,7 +49,7 @@ def section(assessments=None, *, template=False, archived=False):
         f"[Requirements and evidence guide]({guide}REQUIREMENTS.md) · {decision}",
         "",
         f"**Start with [A1–A3]({prefix}../../docs/BASIS.md#the-three-premises).** "
-        f"Read the [paper’s proof map]({prefix}../../flagship/from_observer_consensus_to_standard_physics.tex#L2395) "
+        f"Read the [paper’s proof map]({prefix}../../flagship/from_observer_consensus_to_standard_physics.tex#L2427) "
         f"and the [Lean hypotheses]({prefix}../../Lean/README.md#what-a-law-has-to-establish) for the intended prediction. "
         "Work back from the observer’s prediction to the first unproved hypotheses. "
         "Identify which of them the same primitive repair can establish together. "
@@ -115,11 +115,10 @@ def check_card(text, *, archived=False):
 
 
 def cards():
-    """Require a card for each candidate and maintain existing archived cards."""
+    """Require a card for each candidate law. Archived cards keep their original wording."""
     for law in sorted(LAWS.iterdir()):
         if law.is_dir() and any((law / f).exists() for f in ("README.md", "SCORECARD.md")):
             yield law / "SCORECARD.md"
-    yield from sorted((LAWS.parent / "archived_laws").glob("*/SCORECARD.md"))
 
 
 def main():
