@@ -71,3 +71,44 @@ assert.deepEqual(asynchronous,record.interval.asynchronous);
 const distinct = items=>[...new Set(items.map(x=>JSON.stringify(x)))].sort();
 assert.deepEqual(peak.map(distinct),record.interval.peak.map(distinct));
 console.log("All four journals, all contact tables, three fractions and 64 selections agree.");
+
+// Recover the six observers' input to the interval test. Only delivered
+// pages enter the sums. The opening file is checked for provenance.
+const receipt = JSON.parse(readFileSync(new URL("./records/loop420.json", import.meta.url), "utf8"));
+const {run,pageOf,wordsOf,journalVersions} = await import(file("janus.js"));
+const {files} = run({mode:"sphere",level:3,seeds:["321"],named:"all",full:true,receipts:true});
+for (const [name,hash] of Object.entries(receipt.files)) {
+  assert.equal(sha(files.get(name)),hash);
+}
+const words = wordsOf(files.get("journals-all.u32"));
+const pages = files.get("pages-321.bin");
+const rows = {};
+let offset = 0;
+for (let i=0; i<1280; i++) {
+  const [h,n] = words.subarray(offset,offset+2);
+  assert.equal(h,i);
+  if (receipt.loop.includes(h)) {
+    const seen = new Set();
+    const a = new Array(12).fill(0), b = new Array(12).fill(0);
+    for (const {version,runs} of journalVersions(words.subarray(offset+2,offset+2+n))) {
+      if (version>11) break;
+      for (let j=0; j<runs.length; j+=2) {
+        for (let k=runs[j]; k<runs[j+1]; k++) {
+          assert(!seen.has(k));
+          seen.add(k);
+          for (let l=0; l<3; l++) {
+            const [x,q,y,w] = pageOf(pages[3*k+l]);
+            assert.equal(x*y,w);
+            a[q]+=x;
+            b[q]+=y;
+          }
+        }
+      }
+      if (version>=6) (rows[version]??={})[i]=[a.slice(),b.slice()];
+    }
+  }
+  offset+=2+n;
+}
+assert.equal(offset,words.length);
+assert.deepEqual(rows,receipt.commands);
+console.log("Level 3 full opening, replies, journals and 36 command pairs agree.");

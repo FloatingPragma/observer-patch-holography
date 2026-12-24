@@ -14,7 +14,7 @@ at a previous answer and one looking forward to the next request.
 
 ## What the observers can check
 
-[Eight observers](WINDING.md) predict the contact where two windings change. Their records allow different numbers of zeros between the two readings.
+[Eight observers](WINDING.md) predict the contact where two windings change. Their records allow different numbers of zeros between the two readings. On [loop 420](LOOP420.md) six homes distinguish four locations of one zero under explicit comparison rules.
 
 The [four-author comparison](BLOCK.md) distinguishes a changed request from a recalibrated detector. Two readers can recover part of a preparation label that each separate reply hides.
 

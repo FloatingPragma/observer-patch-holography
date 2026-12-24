@@ -74,6 +74,10 @@ The reader folds opposite ports into six signed coefficients and uses the native
 3. **Prove persistence.** For a common interpolation fraction, $x$ lies in the convex hull of six commands at the two ends of a triangular prism. Each side vector lies in the segment joining its endpoint values. Bilinearity gives the same sign test using all pairings, including cross terms. Split space and fraction as needed. Check the outer boundary separately by enclosing bilinear mixtures on each contact. The [receipt](winding.json) counts successful leaves for each boundary and triangle. Triangles are in combinations order along the loop. The only omitted prism is $(2,8,5)$, the explicit counterexample.
 4. **Join the pieces.** At a zero on an internal diagonal the two incident triangles agree on the edge. Nonsingular derivatives of equal orientation map their two sides locally to opposite sides of the common image edge. Such a zero has local degree of that sign and is locally unique. The vertices are on the clear boundary. With all local degrees of the same sign, outer degree of magnitude one forces a single zero. Its location varies continuously by compactness and uniqueness. This argument applies separately to each certified fan.
 
+## A four-reading comparison
+
+[Six homes on loop 420](LOOP420.md) give a contrasting result. One continuous zero survives changes of triangulation on a regular hexagon, or bounded differences in progress on a fixed triangulation.
+
 ## Replay
 
 Run from the OPH root with the model dependencies. For the last command pass the kernel directory of [Collider commit 760dc06](https://github.com/muellerberndt/large-defect-collider/tree/760dc06ff4b0fba1fa78df36c6a0481dc302b5aa/docs/kernel).
