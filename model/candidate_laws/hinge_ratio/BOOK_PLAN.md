@@ -13,3 +13,7 @@ Use the opposite signs on a contact and the settled corner votes to check signs.
 ## Preparations and controls
 
 Use fresh ordinary openings 14130318, 14130319 and 14130320 on Levels 0, 1 and 2, roots 7, 0 and 12, reversed priority on Level 1. Run each law for five full deliveries. Use the same tampering procedure on both laws. Shuffle and scale using the opening seed plus 500, once per level. Test a clean book and replace the entire book of home zero with its negative. Also substitute the record from home one there. Check every corrected number against the original records after decoding. The controlled errors are applied to copies after delivery. Use calibrated decoding with one changed address per delivery as a separate test. Preserve the digest of each actual run in the folder of its law.
+
+## Forecast correction
+
+On all six original releases the comparison recovered all four earlier groups, including the damaged books. Both forecasts then missed every home. The forecast placed the launch memory $(q,0)$ alongside the first report. The internal turn has already acted once by then. The [update](README.md#independent-execution) with $s_0=1$, $Z_0=2q$ gives $(0,q)$. Change this initial pair and test the first reply separately. Retain the original comparison in a regression test. Repeat the original forecast and run fresh openings 14130322 and 14130323 on Levels 0 and 1 with roots 9 and 10. Reverse priority only on Level 0 in this follow-up. Keep the withheld group and the reporting procedure unchanged.
