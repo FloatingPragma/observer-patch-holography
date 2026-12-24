@@ -1,0 +1,1142 @@
+{
+  "ordinary0": {
+    "first": 14600000,
+    "count": 16,
+    "pages": "cc66fa658f8dc1a0218f7d7a22fb636708bdb4d5e8c98ff8007f653b47684632",
+    "journals": "f7620094a99d160f61cf6fc6761502a1180cd4fa995bbf9f885761a57113276f",
+    "scores": {
+      "restored": 1600,
+      "unresolved": 16
+    }
+  },
+  "quiet0": {
+    "first": 14606000,
+    "count": 3,
+    "pages": "040f0b2035c0952eb2f0e006d08b56ed2cf5b59619d99f7e2480a3699d95c0e2",
+    "journals": "cc91d2ab5ec353b022ae55f57d53fe9b158c5016dadf3a6aac0c7b1b5685986b",
+    "scores": {
+      "first": [
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "source0": {
+    "first": 14604000,
+    "count": 20,
+    "pages": "fc6b569ded4176850d9b50f9c8ea16722f79c21039c54c5c937000c5c591c7a1",
+    "journals": "ee4076cc1cb9eaba58fbaf4223f78d587167e3b98ab690efdf90d323a593093d",
+    "scores": {
+      "predictions": 760,
+      "active": 288,
+      "miss": 0,
+      "simultaneous_miss": 138,
+      "later": 800,
+      "cross": 0,
+      "static": 168,
+      "first": [
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  "mixed0": {
+    "first": 14602000,
+    "count": 20,
+    "pages": "afd723655625350fe532180cc866a3c9ef7f9474e8660b33bdf7e8ad404ba4a7",
+    "journals": "87012425314d2d6b12d86422ffa65abc57ccc68d38ea02c021d4671dde9b35e3",
+    "scores": {
+      "predictions": 760,
+      "active": 210,
+      "miss": 0,
+      "simultaneous_miss": 162,
+      "later": 800,
+      "cross": 0,
+      "static": 220
+    }
+  },
+  "ordinary1": {
+    "first": 14601000,
+    "count": 16,
+    "pages": "4d9fc6bbc2d0e7ca113140bd1078badc617b667a41fec8f866e811d819c7480e",
+    "journals": "20b759fad4bc61bb51d54bb4a47c9aa4851c20015216fe588b870a7fc1c77923",
+    "scores": {
+      "restored": 14080,
+      "extra_0": 472,
+      "extra_1": 682,
+      "extra_2": 126,
+      "recovery_control_miss": 6802,
+      "clock_control_miss": 1276,
+      "identified": 16,
+      "withheld": 7680,
+      "cross": 0,
+      "free": 3896,
+      "static": 3766,
+      "simultaneous": 3828,
+      "second": 14064,
+      "second_miss": 0
+    }
+  },
+  "quiet1": {
+    "first": 14607000,
+    "count": 3,
+    "pages": "bf47e1a40313511a0dbe341c488c1b0cce54bfb9feb8f23460a7f6e08f963ee4",
+    "journals": "6999a429496b5a6347d3aaae78d0636c3d78d513cfbde9650a16bec6cb39fac7",
+    "scores": {
+      "first": [
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "source1": {
+    "first": 14605000,
+    "count": 80,
+    "pages": "a2187459ecf8a4b41ee63d4a8fe6c72935b94afd656384f477ef0a973e7d6a06",
+    "journals": "86aea2087d3ec06752466124ca88454e871182138d447847a2c245699135df11",
+    "scores": {
+      "predictions": 31600,
+      "active": 8409,
+      "miss": 0,
+      "simultaneous_miss": 6854,
+      "later": 51200,
+      "cross": 0,
+      "static": 7942,
+      "first": [
+        5,
+        3,
+        5
+      ]
+    }
+  },
+  "mixed1": {
+    "first": 14603000,
+    "count": 80,
+    "pages": "40886b96f7d3ece29ddc5406d3cae1bdeb429a8ecbde64d28fa047524da0f5fa",
+    "journals": "8a3c67ad43dcd3a939e2036c29b913c02c0cf7f941be8256119c5a4f2c10b477",
+    "scores": {
+      "predictions": 31600,
+      "active": 8128,
+      "miss": 0,
+      "simultaneous_miss": 7876,
+      "later": 51200,
+      "cross": 0,
+      "static": 13632
+    }
+  },
+  "one_way": {
+    "first": 14608000,
+    "count": 4,
+    "pages": "92ac6153522a44ebe7ffbdb5002d45a165468c70bc437fd03afc17345abc3d0a",
+    "journals": "9500d9456885f54882717435ff95a44ab3f176d39023769c1b4d267c10c7b501",
+    "scores": [
+      {
+        "start": 0,
+        "arrival": 8,
+        "ticks": 4,
+        "active": [
+          8,
+          9,
+          10
+        ],
+        "static": 8,
+        "free": 5
+      },
+      {
+        "start": 35,
+        "arrival": 8,
+        "ticks": 4,
+        "active": [
+          8,
+          9,
+          10
+        ],
+        "static": 8,
+        "free": 5
+      },
+      {
+        "start": 0,
+        "arrival": 6,
+        "ticks": 3,
+        "active": [
+          6,
+          7,
+          10
+        ],
+        "static": 9,
+        "free": 5
+      },
+      {
+        "start": 35,
+        "arrival": 6,
+        "ticks": 3,
+        "active": [
+          6,
+          7,
+          10
+        ],
+        "static": 9,
+        "free": 5
+      }
+    ]
+  },
+  "return": {
+    "first": 14609000,
+    "count": 32,
+    "pages": "9fce51d1789cd0d757147d9a07466625d4c5d75a763bc32d5c12291b2104337b",
+    "journals": "55d9d86098a55d50b0833d4142450f5d9dc467387d886e009be3d66921522cf0",
+    "scores": [
+      {
+        "start": 0,
+        "mark": 0,
+        "arrival": 4,
+        "back": 9,
+        "ticks": 5,
+        "sender": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "receiver": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "start": 1,
+        "mark": 0,
+        "arrival": 4,
+        "back": 9,
+        "ticks": 5,
+        "sender": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "receiver": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "start": 0,
+        "mark": 512,
+        "arrival": 3,
+        "back": 7,
+        "ticks": 4,
+        "sender": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "receiver": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "start": 1,
+        "mark": 512,
+        "arrival": 3,
+        "back": 7,
+        "ticks": 3,
+        "sender": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "receiver": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "start": 0,
+        "mark": 2097152,
+        "arrival": 4,
+        "back": 9,
+        "ticks": 5,
+        "sender": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "receiver": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "start": 1,
+        "mark": 2097152,
+        "arrival": 4,
+        "back": 9,
+        "ticks": 4,
+        "sender": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "receiver": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "start": 0,
+        "mark": 2097664,
+        "arrival": 3,
+        "back": 7,
+        "ticks": 4,
+        "sender": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "receiver": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "start": 1,
+        "mark": 2097664,
+        "arrival": 3,
+        "back": 7,
+        "ticks": 4,
+        "sender": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "receiver": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "clock": {
+    "first": 14610000,
+    "count": 8,
+    "pages": "5372d53b881abbc14fc04c2f7b0cecb0038e0f41f20ddbd38e6828f923496260",
+    "journals": "ae51e15fa37359a131f7a31f0bbc219b33c5e340336646582c59d2795fc52ade",
+    "scores": {
+      "active": [
+        32,
+        46,
+        40,
+        34,
+        36,
+        40,
+        40,
+        38
+      ],
+      "predicted": 1280,
+      "recovered": 7040
+    }
+  },
+  "dwell": {
+    "first": 14611000,
+    "count": 16,
+    "pages": "1a0097eddaef414489fdecc2a73d4cbf814826bd849b50d5ae64ad92a7e5cfdf",
+    "journals": "d565f04021fe41ab954c796646838d5465bdd57932ca35c6d207e48392ac0393",
+    "scores": [
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        2,
+        5,
+        3
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        2,
+        5,
+        3
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        2,
+        5,
+        3
+      ],
+      [
+        2,
+        4,
+        2
+      ],
+      [
+        2,
+        5,
+        3
+      ]
+    ]
+  },
+  "front": {
+    "first": 14612000,
+    "count": 16,
+    "pages": "61a42f01b9f357f41913b11a1892495ecd56b2f72d9f7a8d189d43966525820b",
+    "journals": "a10bb5d3b8cfbcdbf2ec8e49f3e5f6c42dd557292f95acc5b4ead6981020d49a",
+    "scores": [
+      {
+        "start": 0,
+        "arrival": 9,
+        "ticks": 5,
+        "static": 9,
+        "different": 0
+      },
+      {
+        "start": 29,
+        "arrival": 9,
+        "ticks": 5,
+        "static": 9,
+        "different": 0
+      },
+      {
+        "start": 0,
+        "arrival": 6,
+        "ticks": 3,
+        "static": 6,
+        "different": 0
+      },
+      {
+        "start": 29,
+        "arrival": 6,
+        "ticks": 3,
+        "static": 6,
+        "different": 0
+      },
+      {
+        "start": 0,
+        "arrival": 6,
+        "ticks": 3,
+        "static": 6,
+        "different": 6
+      },
+      {
+        "start": 29,
+        "arrival": 6,
+        "ticks": 3,
+        "static": 6,
+        "different": 6
+      },
+      {
+        "start": 0,
+        "arrival": 7,
+        "ticks": 4,
+        "static": 8,
+        "different": 24
+      },
+      {
+        "start": 29,
+        "arrival": 7,
+        "ticks": 4,
+        "static": 9,
+        "different": 15
+      }
+    ]
+  },
+  "echo": {
+    "first": 14613000,
+    "count": 128,
+    "pages": "10bdcf49738c3eaad6f5896b56f331eec4205881841300bc7d7d4ce5712ec3e3",
+    "journals": "78ecb8fe9b0b05aff6fc4dd6774f84dc8bf55484911234841aadebfaee031f84",
+    "scores": [
+      {
+        "marks": [
+          20,
+          22
+        ],
+        "contrast": [
+          -1,
+          -1
+        ],
+        "observations": [
+          [
+            {
+              "sender": 3,
+              "reflector": 21,
+              "first": 4,
+              "returns": [
+                [
+                  10,
+                  5
+                ],
+                [
+                  11,
+                  null
+                ]
+              ],
+              "frozen": 10
+            },
+            {
+              "sender": 21,
+              "reflector": 3,
+              "first": 6,
+              "returns": [
+                [
+                  10,
+                  5
+                ],
+                [
+                  11,
+                  null
+                ]
+              ],
+              "frozen": 10
+            },
+            {
+              "sender": 3,
+              "reflector": 0,
+              "first": 1,
+              "returns": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "frozen": 2
+            },
+            {
+              "sender": 0,
+              "reflector": 3,
+              "first": 1,
+              "returns": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "frozen": 2
+            },
+            {
+              "sender": 23,
+              "reflector": 21,
+              "first": 1,
+              "returns": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "frozen": 2
+            },
+            {
+              "sender": 21,
+              "reflector": 23,
+              "first": 1,
+              "returns": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "frozen": 2
+            },
+            {
+              "sender": 23,
+              "reflector": 0,
+              "first": 4,
+              "returns": [
+                [
+                  10,
+                  5
+                ],
+                [
+                  11,
+                  null
+                ]
+              ],
+              "frozen": 10
+            },
+            {
+              "sender": 0,
+              "reflector": 23,
+              "first": 6,
+              "returns": [
+                [
+                  10,
+                  5
+                ],
+                [
+                  11,
+                  null
+                ]
+              ],
+              "frozen": 10
+            }
+          ],
+          [
+            {
+              "sender": 3,
+              "reflector": 21,
+              "first": 4,
+              "returns": [
+                [
+                  8,
+                  4
+                ],
+                [
+                  9,
+                  5
+                ]
+              ],
+              "frozen": 8
+            },
+            {
+              "sender": 21,
+              "reflector": 3,
+              "first": 4,
+              "returns": [
+                [
+                  8,
+                  4
+                ],
+                [
+                  9,
+                  5
+                ]
+              ],
+              "frozen": 8
+            },
+            {
+              "sender": 3,
+              "reflector": 0,
+              "first": 1,
+              "returns": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "frozen": 2
+            },
+            {
+              "sender": 0,
+              "reflector": 3,
+              "first": 1,
+              "returns": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "frozen": 2
+            },
+            {
+              "sender": 23,
+              "reflector": 21,
+              "first": 1,
+              "returns": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "frozen": 2
+            },
+            {
+              "sender": 21,
+              "reflector": 23,
+              "first": 1,
+              "returns": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "frozen": 2
+            },
+            {
+              "sender": 23,
+              "reflector": 0,
+              "first": 5,
+              "returns": [
+                [
+                  10,
+                  5
+                ],
+                [
+                  11,
+                  null
+                ]
+              ],
+              "frozen": 10
+            },
+            {
+              "sender": 0,
+              "reflector": 23,
+              "first": 5,
+              "returns": [
+                [
+                  10,
+                  5
+                ],
+                [
+                  11,
+                  null
+                ]
+              ],
+              "frozen": 10
+            }
+          ]
+        ]
+      },
+      {
+        "marks": [
+          12,
+          36
+        ],
+        "contrast": [
+          0,
+          0
+        ],
+        "observations": [
+          [
+            {
+              "sender": 3,
+              "reflector": 10,
+              "first": 4,
+              "returns": [
+                [
+                  10,
+                  5
+                ],
+                [
+                  11,
+                  null
+                ]
+              ],
+              "frozen": 10
+            },
+            {
+              "sender": 10,
+              "reflector": 3,
+              "first": 6,
+              "returns": [
+                [
+                  10,
+                  5
+                ],
+                [
+                  11,
+                  null
+                ]
+              ],
+              "frozen": 10
+            },
+            {
+              "sender": 3,
+              "reflector": 1,
+              "first": 1,
+              "returns": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "frozen": 2
+            },
+            {
+              "sender": 1,
+              "reflector": 3,
+              "first": 1,
+              "returns": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "frozen": 2
+            },
+            {
+              "sender": 11,
+              "reflector": 10,
+              "first": 1,
+              "returns": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "frozen": 2
+            },
+            {
+              "sender": 10,
+              "reflector": 11,
+              "first": 1,
+              "returns": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "frozen": 2
+            },
+            {
+              "sender": 11,
+              "reflector": 1,
+              "first": 4,
+              "returns": [
+                [
+                  10,
+                  5
+                ],
+                [
+                  11,
+                  null
+                ]
+              ],
+              "frozen": 10
+            },
+            {
+              "sender": 1,
+              "reflector": 11,
+              "first": 6,
+              "returns": [
+                [
+                  10,
+                  5
+                ],
+                [
+                  11,
+                  null
+                ]
+              ],
+              "frozen": 10
+            }
+          ],
+          [
+            {
+              "sender": 3,
+              "reflector": 10,
+              "first": 4,
+              "returns": [
+                [
+                  9,
+                  5
+                ],
+                [
+                  10,
+                  5
+                ]
+              ],
+              "frozen": 11
+            },
+            {
+              "sender": 10,
+              "reflector": 3,
+              "first": 5,
+              "returns": [
+                [
+                  9,
+                  5
+                ],
+                [
+                  10,
+                  5
+                ]
+              ],
+              "frozen": 11
+            },
+            {
+              "sender": 3,
+              "reflector": 1,
+              "first": 1,
+              "returns": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "frozen": 2
+            },
+            {
+              "sender": 1,
+              "reflector": 3,
+              "first": 1,
+              "returns": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "frozen": 2
+            },
+            {
+              "sender": 11,
+              "reflector": 10,
+              "first": 1,
+              "returns": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "frozen": 2
+            },
+            {
+              "sender": 10,
+              "reflector": 11,
+              "first": 1,
+              "returns": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ],
+              "frozen": 2
+            },
+            {
+              "sender": 11,
+              "reflector": 1,
+              "first": 4,
+              "returns": [
+                [
+                  9,
+                  5
+                ],
+                [
+                  10,
+                  5
+                ]
+              ],
+              "frozen": 11
+            },
+            {
+              "sender": 1,
+              "reflector": 11,
+              "first": 5,
+              "returns": [
+                [
+                  9,
+                  5
+                ],
+                [
+                  10,
+                  5
+                ]
+              ],
+              "frozen": 11
+            }
+          ]
+        ]
+      }
+    ]
+  }
+}
