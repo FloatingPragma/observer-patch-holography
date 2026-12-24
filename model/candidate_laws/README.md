@@ -28,6 +28,8 @@
 
 [Hinge Ratio](hinge_ratio/README.md) lets a passing signal change how much of a second signal gets through. Earlier transfers predict the delayed response. The [retained fraction](hinge_ratio/PROBE.md) can fall even as the transmission falls. A [local clock](hinge_ratio/PATCH.md) times the first change. With [one switch among 126](hinge_ratio/FRONT.md), home 63 reads the arrival from its own records and identifies 124 sources at the first alarm. In a rotated follow-up, a later reading resolves the other two. [Experiment scorecard](hinge_ratio/SCORECARD.md)
 
+[Hinge Votes](hinge_votes/README.md) keeps the initial vote at each corner. At home 192 a sum and a difference each [place fourteen more reports](hinge_votes/PHASES.md) after two calibration reports. The readers share an apparatus. Across the sphere the [signs tolerate fewer errors](hinge_votes/CORRECTION.md) than the corner votes. [Experiment scorecard](hinge_votes/SCORECARD.md)
+
 ### Leading research candidate · Fold
 
 [Fold](fold/README.md) makes a shared sign from two random lines. Earlier comparisons constrain what the same observers can answer next. On two seams they can jointly read two parities that a randomized choice of separate final readings cannot reproduce. The experiment supplies the preparation and the settings. [Return Vote](../archived_laws/return_vote/README.md) retains the stronger autonomous start. [Scorecard](fold/SCORECARD.md) · [Measurements](fold/EXPERIMENTS.md) · [Lean proofs](fold/lean/README.md)

@@ -1,0 +1,254 @@
+[
+  {
+    "level": 0,
+    "seed": 14130400,
+    "base": "c50f114e19167b9e86eb291736464525e56966420dd5a7e501ec7ecd1f4d9d5e",
+    "two_votes": "77314104310e1e17ae13707976b1ef304750aa5c49fb0771b0f8c751bb638d54",
+    "one_home": "380aea9933f80652f80f19eb334ac8bd4d860d95c1ba6e102ec6748970502d2e",
+    "corners": [
+      0,
+      1
+    ],
+    "unsigned_distance": 14,
+    "replaced": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "majority_at_i": [
+      6,
+      4
+    ],
+    "additional_for_tie": 6,
+    "compatible": 2,
+    "unsigned_support": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14
+    ],
+    "signed_support": [
+      0,
+      1,
+      2,
+      5
+    ]
+  },
+  {
+    "level": 1,
+    "seed": 14130401,
+    "base": "d7bd197ff9a8299f7fec29e7695e55b2e47df28ef86d614201ceca7bfaf53f62",
+    "two_votes": "c6f82828a7bde40e0a6b912e98bee0300a853df6eb29354211799262c8c21a19",
+    "one_home": "2c251b68d57d8ab9405e69b2152e079b3055bcdbfd9d8497303be6489fc99f19",
+    "corners": [
+      0,
+      12
+    ],
+    "unsigned_distance": 16,
+    "replaced": [
+      0,
+      3,
+      4,
+      7,
+      8,
+      11,
+      12
+    ],
+    "majority_at_i": [
+      7,
+      3
+    ],
+    "additional_for_tie": 15,
+    "compatible": 2,
+    "unsigned_support": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      11,
+      12,
+      15,
+      16,
+      19,
+      20,
+      24
+    ],
+    "signed_support": [
+      0,
+      3,
+      4,
+      8
+    ]
+  },
+  {
+    "level": 2,
+    "seed": 14130402,
+    "base": "80609229087290208ba8806aa22285b624e71c7e802cfd35c805be7f7f1ad99e",
+    "two_votes": "c9f50ef039a2a8133f8675e32878324201342413fce1315fe24df0e1fa4b2146",
+    "one_home": "91a18223fcda62edde099f04340f4eb802ed4417c15e759d3c24656beb4882e8",
+    "corners": [
+      0,
+      42
+    ],
+    "unsigned_distance": 16,
+    "replaced": [
+      0,
+      3,
+      16,
+      19,
+      32,
+      35,
+      48
+    ],
+    "majority_at_i": [
+      7,
+      3
+    ],
+    "additional_for_tie": 51,
+    "compatible": 2,
+    "unsigned_support": [
+      0,
+      1,
+      2,
+      3,
+      12,
+      16,
+      17,
+      18,
+      19,
+      30,
+      32,
+      35,
+      48,
+      51,
+      64,
+      67
+    ],
+    "signed_support": [
+      0,
+      3,
+      16,
+      32
+    ]
+  },
+  {
+    "level": 3,
+    "seed": 14130403,
+    "base": "876207b7447ed9ed12a415c6c9a50bf22069b8dc340c45c94260b00006853144",
+    "two_votes": "0736e7c22a35bb5bf77f63adbb988e4a991adf8e9289e7f5d1d4a1a43e379f9d",
+    "one_home": "2919eb99213c4688f8668a73b8bef567a8cf43c231ac30b023f2dcad72e21e1e",
+    "corners": [
+      0,
+      162
+    ],
+    "unsigned_distance": 16,
+    "replaced": [
+      0,
+      3,
+      64,
+      67,
+      128,
+      131,
+      192
+    ],
+    "majority_at_i": [
+      7,
+      3
+    ],
+    "additional_for_tie": 195,
+    "compatible": 2,
+    "unsigned_support": [
+      0,
+      1,
+      2,
+      3,
+      12,
+      64,
+      65,
+      66,
+      67,
+      78,
+      128,
+      131,
+      192,
+      195,
+      256,
+      259
+    ],
+    "signed_support": [
+      0,
+      3,
+      64,
+      128
+    ]
+  },
+  {
+    "level": 4,
+    "seed": 14130404,
+    "base": "17ac39c404f70e4e2e15a6fcd8535ca59ec1d39e906b3a3683d39fd4a4ad6553",
+    "two_votes": "7d889b0b55a89d10438b3a28ffcdd0fb15cec70cc5c638c273742343f2276719",
+    "one_home": "d5821523c55a4adbb05f811f88eca6608c82413d2937d5a4d25676d6f78cb7f4",
+    "corners": [
+      0,
+      642
+    ],
+    "unsigned_distance": 16,
+    "replaced": [
+      0,
+      3,
+      256,
+      259,
+      512,
+      515,
+      768
+    ],
+    "majority_at_i": [
+      7,
+      3
+    ],
+    "additional_for_tie": 771,
+    "compatible": 2,
+    "unsigned_support": [
+      0,
+      1,
+      2,
+      3,
+      12,
+      256,
+      257,
+      258,
+      259,
+      270,
+      512,
+      515,
+      768,
+      771,
+      1024,
+      1027
+    ],
+    "signed_support": [
+      0,
+      3,
+      256,
+      512
+    ]
+  }
+]

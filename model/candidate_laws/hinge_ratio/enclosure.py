@@ -42,15 +42,21 @@ def release(screen, opening, length, bits=96):
     signs, _, counts = law.settle_one_by_one(screen, opening)
     if np.any(counts != 3) or bits <= 0:
         raise ValueError("Require unedited launch and positive precision")
+    q = np.full((screen.n_homes, 3), 2, dtype=object)
+    check = (row[:, None, :] for row in replay(screen, opening, 1 << bits))
+    return propagate(screen, signs, q, length, bits, check)
+
+
+def propagate(screen, signs, q, length, bits, check):
+    """Five active lanes per corner. The caller supplies the launch and independent replay."""
     scale = 1 << bits
-    base = 60 * scale**2
+    base = 5 * (q * q).sum(axis=1, keepdims=True) * scale**2
     dest = contacts(screen, False)
     orientation = np.column_stack([signs, np.tile([1, -1], (len(signs), 1))]).astype(
         object
     )
-    x = np.full((screen.n_homes, 3, 5), 2 * scale, dtype=object)
+    x = np.repeat(q[:, :, None] * scale, 5, axis=2)
     digest = sha256()
-    check = replay(screen, opening, scale)
     result = []
     for _ in range(length):
         p = (x * x).sum(axis=(1, 2))[:, None]
@@ -63,7 +69,7 @@ def release(screen, opening, length, bits=96):
         send[:, :, :3] += out[:, :, None]
         send[:, :, 3:] += hold[:, :, None]
         x[dest] = send * orientation[:, None, :]
-        if np.any(x != next(check)[:, None, :]):
+        if np.any(x != next(check)):
             raise ValueError("Independent rounded replay differs")
         digest.update((",".join(f"{v:x}" for v in x.flat) + "\n").encode())
         result.append(x[:, :, :3].copy() * Q(1, scale))

@@ -1,6 +1,6 @@
 # Hinge Ratio
 
-[Plan](PLAN.md) · [Rule and independent execution](kernel.py) · [Agreement](agreement.py) · [Probe and return](PROBE.md) · [Correcting a false history](BOOKS.md) · [One local phase](PHASE.md) · [Timing a pulse](PATCH.md) · [One observer, 126 switches](FRONT.md) · [Checks](test_ratio.py) · [Scorecard](SCORECARD.md)
+[Plan](PLAN.md) · [Rule and independent execution](kernel.py) · [Agreement](agreement.py) · [Probe and return](PROBE.md) · [Correcting a false history](BOOKS.md) · [One local phase](PHASE.md) · [Steady contrast](STEADY.md) · [Timing a pulse](PATCH.md) · [One observer, 126 switches](FRONT.md) · [Checks](test_ratio.py) · [Scorecard](SCORECARD.md)
 
 **A passing signal changes how much of a second signal crosses a home.** In [eighteen comparisons](PROBE.md) the second signal arrived unchanged at the home. More incident strength reduced its transmitted contrast each time. This dependence is a design choice. The test asks whether the records reveal it separately from interference and whether it predicts what comes back later. The final law remains open.
 
