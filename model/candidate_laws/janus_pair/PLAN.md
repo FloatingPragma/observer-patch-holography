@@ -1,0 +1,19 @@
+# Sharing a probe across two comparisons
+
+[Janus Exchange](../janus_exchange/README.md) loses fresh evidence on repeated oblique questions. Test whether a local error shared by two inputs protects their relative sign. Janus Pair is a separate proposed law. The final law remains open.
+
+## 1 · Construction
+
+Use the same twelve ports, indexed choices, first deliveries, earlier neighbour reports, local hand and stop condition as Janus Exchange. Use two previous directions. Compare both against the same question with the same private pole, retaining both pages. If the peers chose each other and their second input signs agree, exchange their first input signs for the next update. Keep both books unchanged. The rule has no address to follow and no stored species identifier.
+
+Require a proof for arbitrary question sequences. Determine the minimum number of collinear sign carriers for a zero-error bit under the specified Janus probe and decoder. Calculate a failure bound for alternatives that only permute one sign per home. Check independent local recalculation, different ready orders, changed axes and altered probe sharing. Separate an advantage from correlated errors from every claim of coherence.
+
+## 2a · Fresh questions
+
+At each home prepare two identical directions chosen locally. At one home reverse the first. On complete Levels 0 and 1 choose a new uniform question at every home and count including zero. Use 64 seeds at each size from 14185000 at home 0 and 16 from 14185100 at home 7. Keep all trajectories including ones that stay put. Count transfers, encounters and displacement beyond the first contact. On the first sixteen at each size also use no reversal, two adjacent reversals, disabled exchange and arbitrary noncollinear openings.
+
+At Level 1, use independent uniform questions and one reversal at home 0. Keep the shared pole at launch. Afterwards use a private second pole independently with probability 0, 1/8 or 1. Predict the response at the address recovered solely from peers and second input signs. Compare a neighbouring address and the number of discrepancies on all fresh pages. Use all 128 seeds from 14185300 for each treatment. Report sampling uncertainty. Check for indistinguishable histories with no surviving response when the two probes can disagree.
+
+## 2b · Comparisons
+
+Ask each home to predict its next relative decision from earlier pages on the actual contacts. Ask two disjoint sets of readers to recover the movement separately on the 80-home screen. Test the path forecast with every signed decision, first input sign and reply to the request hidden. Use final deliveries as an independent check of what was written. State what is supplied, what survives changed questions and what fails to establish particle identity, geometry and proper time.
