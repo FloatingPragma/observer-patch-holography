@@ -103,3 +103,12 @@ def test_all_first_sums():
             )
     with pytest.raises(ValueError, match="Inconsistent"):
         balance.launch_ratio([2] * 3, [1] * 3)
+
+
+def test_invalid_interval():
+    invalid = arb("nan")
+    assert not balance_trial.consistent(invalid, Q(2))
+    assert not balance_trial.consistent(Q(1), invalid)
+    jitter = arb(0, Q(1, 2**49))
+    assert balance_trial.consistent(jitter * jitter, 0)
+    assert not balance_trial.consistent(jitter * jitter, 1)

@@ -132,6 +132,8 @@ The [enumeration](parity.py) switches subsets of the three neighbours and six di
 
 ## Error control and replay
 
+An earlier check of the history used exponentiation to square intervals. In the tested arithmetic an interval straddling zero can then produce an undefined value that passes an overlap check. This invalidated 227 comparisons at 48 bits and 344 at 96 bits in each fine history test. The [corrected check](balance_trial.py) multiplies the intervals and requires both sides to be finite before testing overlap. Repeating every comparison with this check gives the counts above.
+
 Use the [execution bound](../hinge_ratio/PATCH.md) and require the detector bin to agree at both ends of each enclosure. The [second implementation](kernel.py) checks every routed word. Use 112 fractional bits in the execution for the 48-bit detector and 176 for the 96-bit detector. Require the finer execution to reproduce every 48-bit word. Use exact launch integers and enclose each later word by half a detector bin. Propagate intervals with Arb. Each predicted word must have radius below $10^{-9}$ and overlap the measured interval.
 
 For the determinant test add $(17,-4,9)$ at a recipient after delivery. Rotate the address across homes and positions, and try all three addresses on the disk. Use gains $5/4,6/4,7/4$ respectively on the corrected column. Two false reports move the median in every test. In the history test rotate the fault on successive columns. The balance comparison uses the unaltered book. A separate [rank test](test_balance.py) gives uniform directions and verifies that the reader stops.

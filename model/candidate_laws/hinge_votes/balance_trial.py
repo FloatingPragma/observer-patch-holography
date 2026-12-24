@@ -14,6 +14,11 @@ def enclose(raw, eps=relay.EPS):
     return np.array([arb(v, eps) for v in raw.flat], dtype=object).reshape(raw.shape)
 
 
+def consistent(left, right):
+    a, b = arb(left), arb(right)
+    return a.is_finite() and b.is_finite() and a.overlaps(b)
+
+
 def damaged(x, y, recipient):
     false = y.copy()
     false[:, recipient] += np.array([17, -4, 9])
@@ -32,7 +37,7 @@ def check(x, y, home, each):
         prediction, basis, delta = balance.predict(inputs[: j + 1], returns[: j + 1])
         result = returns[j + 1]
         if not all(
-            a.overlaps(b) for a, b in zip(prediction.flat, result.flat, strict=True)
+            consistent(a, b) for a, b in zip(prediction.flat, result.flat, strict=True)
         ):
             raise ValueError("Withheld reply missed")
         if not all(a.rad() < Q(1, 10**9) for a in prediction.flat):
@@ -50,7 +55,7 @@ def check(x, y, home, each):
             read = basis.change(direction)
             category = "singular"
             if read is not None:
-                if not read.overlaps(delta):
+                if not consistent(read, delta):
                     raise ValueError("Inconsistent measurements")
                 tol = Q(1, 10**6)
                 category = "wide"
@@ -84,11 +89,11 @@ def compare(x, y, eps, omit):
     # Only the scorer gets the independent history.
     outgoing = enclose(y[:-1], eps)
     outgoing[0] = y[0]
-    balance_s = 1 + ((incoming**2 - outgoing**2).sum(axis=(1, 2))).cumsum() / (
-        5 * sum(q * q)
-    )
+    balance_s = 1 + (
+        (incoming * incoming - outgoing * outgoing).sum(axis=(1, 2))
+    ).cumsum() / (5 * sum(q * q))
     for a, b in zip(history, balance_s[: len(history)], strict=True):
-        if not arb(a).overlaps(arb(b)):
+        if not consistent(a, b):
             raise ValueError("Reconstructed history disagrees")
     return calibrated, len(history), status
 
