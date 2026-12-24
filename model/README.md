@@ -32,7 +32,7 @@ python -m model run model/executable_model/example.py
 
 [Copy the example and change its rule](executable_model/RUN.md). The experiment command returns the selected observer’s records as JSON. It assigns no score. The default replay remains Spindle.
 
-[Replay precision and clocks](REFERENCE.md#replay-precision) · [Data](../docs/research/LSS202_DATA.md)
+[Replay precision and clocks](REFERENCE.md#replay-precision) · [Records](candidate_laws/unison_spindle/manifest.json)
 
 ## Cosmological carrier and calibrated postdictions
 

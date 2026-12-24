@@ -51,7 +51,7 @@ In the Level 202 slice, call the central receiver **observer 0**. Its first home
 
 ## Records and simulator
 
-Use the settled spheres of the Unison Spindle law for readings of the reference law, with the Loom records at the same bookings as the control. Check the run manifest and cite its SHA-256 with the preparation and observer address. [How to get the records](docs/research/LSS202_DATA.md) · [Replay guide](model/candidate_laws/unison_spindle/README.md#replay)
+Use the settled spheres of the Unison Spindle law for readings of the reference law, with the Loom records at the same bookings as the control. Check the run manifest and cite its SHA-256 with the preparation and observer address. [Manifest](model/candidate_laws/unison_spindle/manifest.json) · [Replay guide](model/candidate_laws/unison_spindle/README.md#replay)
 
 Attribute a reading to an observer only when it is computed from packets that named homes received on a sphere the law's own repair settled. A result that needs a twin run with identical noise, a model covariance or the simulator state is a calculation on the law and is labelled as one.
 

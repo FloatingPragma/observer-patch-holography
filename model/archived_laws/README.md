@@ -6,7 +6,7 @@ The 38 laws and one comparison audit in the inventory preserve the experiments b
 
 ## Earlier experiments retained for reproduction
 
-The five packages in the table, [Rays](#rays-marked-laps), [Return Vote](#return-vote), [Double Check](#double-check), [Spindle Projection](#spindle-projection) and [Spindle Contest](#spindle-contest) include source, tests, measurements and scorecards. Their original Python imports work through [the compatibility path](../candidate_laws/__init__.py). The [earlier layout of the five](https://github.com/FloatingPragma/observer-patch-holography/tree/e3639d14469daeb1801a6cff83923950168ae26f/model/candidate_laws) preserves the original file paths and bytes for historical receipts. See the [replay instructions](../RESTORED.md) for older dependencies. The 38-law source inventory below covers a separate collection.
+The five packages in the table, [Rays](#rays-marked-laps), [Return Vote](#return-vote), [Double Check](#double-check), [Spindle Projection](#spindle-projection) and [Spindle Contest](#spindle-contest) include source, tests, measurements and scorecards. Their original Python imports work through [the compatibility path](../candidate_laws/__init__.py). The [earlier layout of the five](https://github.com/FloatingPragma/observer-patch-holography/tree/e3639d14469daeb1801a6cff83923950168ae26f/model/candidate_laws) preserves the original file paths and bytes for historical receipts. The 38-law source inventory below covers a separate collection.
 
 | Law | What the observers compared | What remains open |
 |---|---|---|

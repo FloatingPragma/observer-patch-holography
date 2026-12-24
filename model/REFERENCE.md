@@ -15,7 +15,7 @@ the two readers sometimes disagree about which detector recorded the longer inte
 
 `python -m model` compares the integer history in `home.json` byte for byte and the receipts of home 0 and the last
 home. The floating-point arrays depend on the linear algebra library, and `--arrays` compares them as well; they match
-byte for byte on macOS with Accelerate. [How to get the runs](../docs/research/LSS202_DATA.md)
+byte for byte on macOS with Accelerate. [Manifest of the runs](candidate_laws/unison_spindle/manifest.json)
 
 ## The level 202 sphere
 
