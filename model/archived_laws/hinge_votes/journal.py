@@ -91,6 +91,8 @@ class Receiver:
         if not fresh:
             self.sealed = True
             return
+        if callable(tick):
+            tick = tick(self.home, len(self.book))
         if tick:
             self.hand = hand.pulse() @ self.hand
         for k, _, words in fresh:
@@ -100,7 +102,9 @@ class Receiver:
 
 
 def settle(s, opening, *, reverse=False, tick=True):
-    """Messages wait for the other two slots at the same local version."""
+    """Messages wait for all slots. A tick control may gate the free turn
+    by home and new local version. It receives no report or worker order.
+    """
     _, chart = hand.ports(s)
     observers = [
         Receiver(h, chart[h], words)
