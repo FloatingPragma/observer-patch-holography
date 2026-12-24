@@ -9,7 +9,7 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 ```
 
 On Windows, use `git clone -c core.longpaths=true` with the repository URL.
-Some records under `model/law_support` exceed the traditional 260-character path limit.
+Some records under `model/archived_laws` exceed the traditional 260-character path limit.
 
 ## The portable replay kernel
 

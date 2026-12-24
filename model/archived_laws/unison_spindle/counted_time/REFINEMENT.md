@@ -1,6 +1,6 @@
 # Why deeper copies of the same event cannot change the scaling
 
-This is a structural result about the [parent imports](../../unison_loom/journal_range.py) of Unison Spindle and Loom on the [subdivided sphere](../../../law_support/chime/sphere.py). The [finite test](README.md) uses actual Level 2 receipts. Here we ask what would happen on a sequence of longer histories. The final law remains open.
+This is a structural result about the [parent imports](../../unison_loom/journal_range.py) of Unison Spindle and Loom on the [subdivided sphere](../../chime/sphere.py). The [finite test](README.md) uses actual Level 2 receipts. Here we ask what would happen on a sequence of longer histories. The final law remains open.
 
 ## 1 · Substrate
 

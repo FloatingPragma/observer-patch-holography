@@ -142,7 +142,7 @@ The [source revision](https://github.com/FloatingPragma/observer-patch-holograph
 git worktree add --detach ../oph-law-replay 4d3146a12941fea80086e9f89e8f69ee3890fb17
 ```
 
-The per-law pages link to the source for each experiment. Current runners use the [retained support files](../law_support/README.md) for their historical controls.
+The per-law pages link to the source for each experiment. The carriers, readers and controls that the replays import, among them [Chime](chime/README.md) and the [scalar channel](scalar_channel/carrier.py), sit in this folder beside the laws.
 
 ## Earlier archives
 

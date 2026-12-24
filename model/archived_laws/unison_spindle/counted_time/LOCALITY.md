@@ -19,7 +19,7 @@ The [delivery reader](certificate.py) verifies the files and both receipts again
 | L2-8093 | 66 | Common |
 | L2-9093 | 44 | Common |
 
-Each comparison requires at least $1+mk$ writes. All eight deliveries have the same labelled imports, including self and three reciprocal neighbours. We calculate once on that shared graph. The histories give no independent statistical trials of the geometry. The sorted neighbours match the [Level 2 sphere](../../../law_support/chime/sphere.py). Levels 1 and 3 supply graph controls alone.
+Each comparison requires at least $1+mk$ writes. All eight deliveries have the same labelled imports, including self and three reciprocal neighbours. We calculate once on that shared graph. The histories give no independent statistical trials of the geometry. The sorted neighbours match the [Level 2 sphere](../../chime/sphere.py). Levels 1 and 3 supply graph controls alone.
 
 ## 2a · Observer measurements
 
