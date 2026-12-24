@@ -1,6 +1,6 @@
 # Hinge Votes
 
-[Plan](PLAN.md) · [Repair](kernel.py) · [Preparation](prepare.py) · [Two phases](PHASES.md) · [Clocks at separate homes](CONTACT.md) · [First arrivals](RAYS.md) · [Behind the first arrival](RELAY.md) · [Correcting the first reports](CORRECTION.md) · [Checks](test_clocks.py) · [Scorecard](SCORECARD.md)
+[Plan](PLAN.md) · [Repair](kernel.py) · [Preparation](prepare.py) · [Two phases](PHASES.md) · [Clocks at separate homes](CONTACT.md) · [First arrivals](RAYS.md) · [Behind the first arrival](RELAY.md) · [Local balance](BALANCE.md) · [Correcting the first reports](CORRECTION.md) · [Checks](test_clocks.py) · [Scorecard](SCORECARD.md)
 
 **One local report tells its position in two ways.** At home 192 on Level 4, one reader takes the sum across corners. Another takes only differences. Each uses two reports to calibrate. Each then places the other fourteen in order, even after separate shuffles, gain changes and rounding. The two rates have an irrational ratio. The readers share an apparatus and a prepared pattern. In a [separate comparison](CONTACT.md), two homes identify the messages between them by content and measure a return after two local positions. The experiment leaves open whether either measures proper time. [Six opposing launches](RAYS.md) rule out interpreting the first disturbances as fastest signals of a smooth stationary travel geometry under fixed detector delays. A surface rule predicts the measured arrivals. [Three disjoint paths](RELAY.md) let nearby homes time the later wave and predict a hidden lane.
 
@@ -19,7 +19,7 @@ $$
 
 3. The first three lanes cross the three contacts with the settled sign of the sender. The common corners match by name and the two remaining corners match each other. Lane three goes to lane four of the next corner. Lane four goes to lane three of the preceding corner with sign reversed. Number lanes from zero. A home can send its next group once it has the three corresponding replies. Fair delivery with ordered contacts gives the same finite prefixes by induction.
 
-The reflection preserves $P$, so repeating it before routing recovers the input. Routing is a signed permutation. Globally the square stays fixed. Locally it changes by the received external square less the sent external square. Its interpretation as energy or work remains open.
+The reflection preserves $P$, so repeating it before routing recovers the input. Routing is a signed permutation. Globally the square stays fixed. Locally it changes by the received external square less the sent external square. On ordinary openings, [two readers](BALANCE.md) agree on the changing ratio through nine groups at all 420 homes tested. One balances the squares. The other reads incoming sums and the directions of the common replies. Its interpretation as energy or work remains open.
 
 ## 2a · What reaches a reader
 
