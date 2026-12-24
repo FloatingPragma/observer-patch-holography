@@ -15,3 +15,13 @@ Make 1,024 complete 20 home screens per arm from first seeds 14230000, 14232000,
 Compare the four first decisions at homes 0 and 19 after complete delivery. For each decision multiply by the native sign of port 0 against the recorded request. Score each result against its prepared sign. Predict mean contrasts $(1+5g)/6,1/3,g$ respectively with $g=1/\sqrt5$. For the ordinary arm also record the subset where all four requests are oblique. Its predicted contrast is $g$.
 
 Use the product of the first two results to guess the partition. For each of the four comparisons with contrast $c$ predict fraction correct $(1+c^2)/2$. Predict the mean product of all four results $c^4$. Keep a histogram of the four signs by partition. Report simultaneous 95 percent Hoeffding bounds for the twelve predictions and compare the detectors with their alternatives. Disagreement in the request-only control tests a change of apparatus. The reference law uses its conditional pole draw. A label leak excludes perfect correction of a code requiring those records to hide that label, within the specified interface. This is a preparation experiment on separate native answers.
+
+## 1 and 2a · Can a correlated preparation hide the partition?
+
+Use 1,024 new complete Janus screens starting at 14236000. Use the same groups, orientations, partition cycle, kernel and readers. Supply first requests at 1 and a correlated tape for the four first private probes. The correlation is a preparation choice. It does not arise in the ordinary run.
+
+Before reading the openings choose one of four positions uniformly. With probability $1/2+1/\sqrt5$ set the mask there to minus and at the other three to plus. Otherwise reverse all four signs. Draw each probe independently from the calibrated distribution at 1 conditional on its comparison of 0 with 1 giving the assigned mask sign. Supply the probes before repair. Report every trial. The released detector has no access to the mask, probes, label or group order.
+
+## 2b · Privacy versus memory
+
+Predict contrast $1/\sqrt5$, partition score $1/2$, parity $-1$ and uniform released decisions on all eight odd strings for either partition. On second pages use signs relative to axis 1 to repeat the pair guess. Predict score $1/2$. Report simultaneous 95 percent Hoeffding bounds for the four statistics. Check the string distribution exactly and preserve the histograms. Derive which information even a later detector cannot recover after the native reset and what a putative protected instrument would have to retain.
