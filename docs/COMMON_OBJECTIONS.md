@@ -84,48 +84,38 @@ Model.
 
 In part, and the line is sharp.
 
-- **Put in:** twelve ports, the cell's symmetry and five inner levels. On the
-  reference law, the
-  [Unison Spindle law](../model/archived_laws/unison_spindle/README.md), each home
-  keeps a private five-level hand, and each seam between two homes carries a link in
-  S(U(3) × U(2)) with an electric field. Every contact turns the hand by a port turn built from the declared
-  generators, and when an odd total moves a unit the two hands change homes through
-  the seam's link.
+- **Put in:** twelve ports, the cell's symmetry and the response of its ports. On
+  the repair law each cell keeps one of the twelve directions of an oriented
+  icosahedron, and an installed two-column actuator carries one signed direction per
+  pulse.
 - **Comes out:** if the twelve answers are faithful, can be undone, close among
   themselves and turn with the cell, their algebra is su(3) ⊕ su(2) ⊕ u(1) and no
   other. Nothing about quarks or weak decays enters the proof. On the declared code
   any three ports generate all twelve directions, and five levels are the fewest
   that carry them.
-- **Recorded:** the link field responds to every transfer, with a measured gain of
-  1.152 where the law predicts one, and a transfer changes the loop reports of its
-  neighbours. The field never acts back on the loads.
-- **Open:** no record of the reference law forces the twelve port controls, and the
-  global form of the group is open.
-
-The control law, [Unison Loom](../model/archived_laws/unison_loom/README.md),
-differs from Spindle only in the free turn of the hand. Loom turns the two doublet
-levels by one phase per write. Spindle turns the whole hand with two frequencies, so
-one recorded sign carries both. Extra whole turns of a home's clock then change its
-recorded signs, where Loom's single phase is blind to them.
+- **Recorded:** the installed response has dimension twelve and centre one and passes
+  144 bracket checks, 60 proper turns and 7,200 directed codes, so it meets the
+  theorem's hypotheses for that apparatus (OPH-06 Closed).
+- **Open:** the reported signs alone admit other generators, so a matter current needs
+  its own test (OPH-07), and the global form of the group is open (OPH-08).
 
 [Gauge paper](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) ·
-[Port algebra](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_weave/ALGEBRA.md) ·
-[Field response](../model/archived_laws/unison_spindle/RECIPROCAL.md) ·
-[Clock](../model/archived_laws/unison_spindle/CLOCK.md)
+[Installed response](../model/candidate_laws/janus/SPEC.md#installed-response) ·
+[Scorecard](../model/candidate_laws/janus/SCORECARD.md)
 
 ## 6. Where is the electron?
 
-Unidentified. Among the records of the reference law we do not detect the measured
-particle spectrum, and no excitation is identified with the electron, a quark or the
-photon. Calling a pattern the electron takes its spin, its motion and its response to
-light, read by observers in the reconstructed space. Other laws are under
-investigation. The final law, the one that unifies the theory and discharges all
-premises, has not been found. The search for that law is work in progress.
+Unidentified. On the repair law an excitation that moves after release is open
+research (OPH-18), and no pattern is identified with the electron, a quark or the
+photon. Calling a pattern
+the electron takes its spin, its motion and its response to light, read by observers
+in the reconstructed space. Tracking a released excitation and detecting its motion
+independently is the open research step on this law, and the measured particle spectrum
+is a test of the unifying repair law that the project looks for.
 
 The algebra also leaves the global form of the group open. It is
 (SU(3) × SU(2) × U(1))/ℤ₆ on the five-level code, which is declared, and no record of
-the reference law selects it. A fit of the clock identifies no relativistic quantum
-field and no particle.
+the repair law selects it (OPH-08 Open).
 
 ## 7. How can a surface hold three dimensions of space?
 
@@ -133,21 +123,14 @@ The surface field has two channels: its value, and how it changes across the
 surface. For the free field a theorem shows that both channels on a patch rebuild the
 field inside a ball, so the third direction is a property of the surface records.
 
-On the reference law that premise is open, and holographic decoding into three
-dimensions is work in progress. Observer 0 can continue its incoming reports into a
-regular field in a ball. That reading depends on the chosen continuation and clock,
-and it was chosen after the records were seen. Two readings with both channels are
-excluded on the tested spheres: a finite transparent shell forgets the pulses
-too soon, and the second meter read as an outgoing field fails at the hand rate.
-
-On three of four spheres of 320 homes, homes 0 and 319 resolve a response along three
-angular directions in the slow band, and a field on a curved surface can carry all of
-it. Every active appointment fits a supplied three-dimensional chart that expands,
-holds steady or contracts, and without a record of which signals miss a deadline a
-line fits as well.
-[Field in the observer's sky](../model/archived_laws/unison_spindle/HORIZON.md) ·
-[Three directions](../model/archived_laws/unison_spindle/SPREAD.md) ·
-[Charts](../model/archived_laws/unison_spindle/RADAR.md)
+On the repair law that premise is open. Its records give a causal order: on 80 cells
+the 1,200 recorded events admit a curved realization with three space dimensions and
+one time dimension. That realization is constructed to fit the order, other
+geometries fit too, and it rebuilds no field inside a ball. The arrival of records
+gives a field on the surface with a continuum limit. Reading a second channel of that
+field into depth is open research on this law (OPH-10, OPH-11).
+[Causal order](../model/candidate_laws/janus/FIELDS.md#consensus-order) ·
+[Curved spacetime](../model/candidate_laws/janus/FIELDS.md#curved-spacetime)
 
 ## 8. Does a grid of cells break relativity?
 
@@ -159,7 +142,8 @@ clocks, and a boost relates the records of two such families.
 Spherical caps on the screen, ordered by which contains which, have the Lorentz group
 as their symmetry. That is a theorem about spherical records. It becomes the relativity of
 moving bodies once a signal, a clock and a family in motion are read on the same
-events, and that reading is an open link.
+events, and that reading is an open link. On the repair law the causal order is
+recorded, and calibrated clocks and ranges are open (OPH-09, OPH-10).
 [Spacetime paper](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 
 ## 9. Is gravity derived, or is it put in?
@@ -168,12 +152,13 @@ The implication is derived. If the information in a small ball fills its boundar
 entropy and area balance at fixed volume, then more entropy means less boundary. Read
 in ten frames, that balance is the linearized Einstein equation.
 
-Its inputs are open on the reference law. Its records hold no area at fixed volume,
-no independent clock and no beam area, so the balance of entropy and area is unread
-there. They fix neither a ruler nor a physical clock, and they select neither an
-expanding nor a static chart. The unit of area is set by Newton's constant, so a
-reading of the balance would test the form of the law and give no value for Newton's
-constant. [What gravity would predict for a light beam](../model/archived_laws/unison_spindle/FOCUSING.md)
+Its inputs are ongoing research on the repair law (OPH-12 to OPH-17 Open). Its records
+hold no area at fixed volume, no independent clock and no measured source, so the
+balance of entropy and area is unread there. They fix neither a ruler nor a physical
+clock: the curved realization of their causal order is constructed to fit it, and
+other geometries fit too. The unit of area is set by Newton's constant, so a reading
+of the balance would test the form of the law and give no value for Newton's
+constant. [Scorecard](../model/candidate_laws/janus/SCORECARD.md)
 
 ## 10. Where are the Big Bang and cosmic time?
 
@@ -234,16 +219,17 @@ It rules out local programs whose hidden records fix all answers in advance. Com
 records of the model are of that kind: they obey the bound 2, and the loophole-free Bell
 experiments reject them as a description of entangled particles.
 
-The law holds more than committed records. Each home of the reference law keeps a
-private five-level hand that turns with every version it commits. The hand is read
-sharply, with Born probability and a reset, in each write that changed the home's load
-and once at its seal. For such
-states the quantum rules are proved on finite record algebras: probabilities are traces,
-distant observers cannot signal, and the bound is 2√2, which one state attains. A
-flexible enough classical model of the signs reproduces the same probabilities. A Bell
-test on the law's own records needs settings chosen late and in private, a detector that
-compares phases, and records committed at both ends. It has not been made.
-[Finite event algebras](../extra/machine_checked_finite_event_algebras.pdf)
+On the repair law each reply comes from a fresh private draw, and under the supplied
+weighting the two signs of a page have the probabilities of a qubit measurement. A
+classical rule produces the same readings, and two scaled measurements that a qubit
+allows together have no common experiment on this law (OPH-02 Partial). For quantum
+states the quantum rules are proved on finite record algebras: probabilities are
+traces, distant observers cannot signal, and the bound is 2√2, which one state
+attains. A Bell test on the law's records needs jointly prepared systems, settings
+chosen late and in private at both ends, and records committed at both ends.
+Composite systems and Bell-type correlations are open research on this law (OPH-05).
+[Finite event algebras](../extra/machine_checked_finite_event_algebras.pdf) ·
+[The full page](../model/candidate_laws/janus/MEASUREMENTS.md#the-full-page)
 
 ## 15. Can finite cells carry a quantum field?
 
@@ -255,18 +241,13 @@ field step approach those of a free wave in 2+1 dimensions, with stated errors. 
 continuum is the limit that describes the readings.
 [Screen paper](../paper/screen_microphysics_and_observer_synchronization.pdf)
 
-On the reference law the electric reports follow the recorded transfers: summing all
-measured impulses predicts the paired reports on 3,360 components within their noise. On
-the two lowest angular bands of the records it shares with its control law, a driven
-2+1D quantum field with a supplied small action predicts 3,672 withheld measurements,
-and a classical field fits as well, within 0.0014 nats. The fourth band misses. The
-menu is finite, the action is supplied and the reading was chosen after the records
-were seen. On Spindle's records the unscaled quantum current predicts far more
-fluctuation than recorded, a small action fits, and a classical Gaussian current gives
-the same joint law.
-[Impulses](../model/archived_laws/unison_spindle/HORIZON.md) ·
-[Quantum surface](../model/archived_laws/unison_loom/QUANTUM_SURFACE.md) ·
-[Current noise](../model/archived_laws/unison_spindle/NULL_CURRENT.md)
+On the repair law a quantum field that propagates is open (OPH-11). Its records give
+a classical field of delivered records. On refined screens, under fresh independent
+requests and ideal probes, the summed decisions scaled by √(3N) approach a Gaussian
+field on the surface whose covariance is the fraction of area two balls share. Mesh
+counts at K = 128 give 0.0048370 and 0.0016632 against the predicted 0.0046875 and
+0.0015625 at t = 1/8. That field obeys a local equation along six directions.
+[Continuum limit](../model/candidate_laws/janus/FIELDS.md#continuum-limit)
 
 ## 16. Does an observer have to be conscious, and where is layer 2?
 
@@ -275,9 +256,9 @@ with one fixed rule and no inner life. Consciousness chooses no outcome in OPH, 
 paper claims to explain it.
 
 That a patch of observers behaves as one observer, with one pooled journal, is proved.
-That repairs erase some patterns and leave others is recorded. That stars, life and
-minds form among the lasting ones is the hypothesis, and no run will show it: a sphere
-of 10¹²² cells is beyond simulation.
+That cells settle into one shared history is recorded on screens of 20 and 80 cells.
+That stars, life and minds form among lasting patterns is the hypothesis, and no run
+will show it: a sphere of 10¹²² cells is beyond simulation.
 
 ## 17. What about dark matter?
 
@@ -288,8 +269,9 @@ rotation curves and the Tully–Fisher relation.
 The comparison uses one fitted acceleration scale. It describes 115 held-out galaxies to
 0.151 dex, overshoots six diffuse dwarfs, underpredicts six of seven lensing bins of
 bright galaxies, and ten galaxies admit no common scale. The rules have to be read off
-the law's own records before the profile counts as its result, and no record of the
-reference law supplies them.
+the law's own records before the profile counts as its result. No record of the
+repair law supplies them, and a measured source with its area response is open research
+on that law (OPH-14, OPH-16).
 [Dark-sector paper](../cosmology/oph_dark_matter_paper.pdf)
 
 ## 18. What is different from other programmes?
@@ -301,8 +283,17 @@ reference law supplies them.
 - **Entropy and gravity (Jacobson).** The step from stationary entropy to Einstein's
   equation is his. OPH supplies a finite version with error bounds and asks which records
   realize its inputs.
-- **Causal sets.** Both take the order of events as basic. In OPH the order comes from
-  who read whose record.
+- **Causal sets.** Both take the order of events as basic. In OPH local repair and
+  recorded reads generate the order on a finite screen, every observer reconstructs it
+  from its own book, and no points are sprinkled into a given manifold. On 80 cells the
+  repair law's 1,200-event order admits a curved 3+1D realization. Volume from counting
+  is open.
+- **Bit-string physics.** Noyes and McGoveran, and Manthey, build physics from discrete
+  sequential events and sign arithmetic. The repair law exchanges two signed bits per
+  question and counts signs over twelve directions. OPH starts from observers' records
+  and their consensus and claims no coupling constant from bit counting.
+- **Wolfram model.** One history from every order of work is Newman's lemma, the
+  property behind causal invariance there.
 - **Lattice gauge theory.** There the lattice approximates space. Here cells are hardware
   and space is reconstructed.
 - **Cellular automata.** Both run a local rule. OPH identifies physics with what its

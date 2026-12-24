@@ -68,7 +68,7 @@ Astronomers add up galaxies room by room. If gravity responds to everything that
 the part pulls on stars and light although no telescope finds it anywhere.
 \end{intuition}
 
-In Observer Patch Holography (OPH) \cite{ophConsensus} native observers repair the loads of a screen until one settled history is left, and patches
+In Observer Patch Holography (OPH) \cite{ophConsensus} native observers repair their disagreements on a screen until one settled history is left, and patches
 of very many of them reconstruct from it one shared four-dimensional world with gravity. This paper is about the gravity of
 that shared record. It asks what an observer finds who counts matter region by region and misses what the regions hold in
 common. Figure~\ref{fig:argument} gives the chain: a theorem about gravity, then a law for galaxies, then the amount of
@@ -84,9 +84,9 @@ strength (Theorem~\ref{thm:omitted}), and observers around it see probes fall fa
 (Corollary~\ref{cor:probe}). A fully recovered overlap carries no source (Proposition~\ref{prop:screen}, given a supplied
 bound; that dense records recover fully is open), and an even ambient share pulls alike on every side, so the planets
 show no quadrupole (Proposition~\ref{prop:isotropic}). Here spacetime is reconstructed, and the extra gravity is part of
-what the records hold. The executable model runs the Unison Spindle law~\cite{ophExecutable,ophUnisonSpindle}, with the
-Unison Loom law as its control (Section~\ref{sec:the-model}). Each contact writes every fair coin of its repair into the
-journals of both cells it concerns, so a list by cells misses part of its record (Section~\ref{sec:lists}). The final law,
+what the records hold. The executable model runs the repair law~\cite{ophExecutable,ophRepairLaw}
+(Section~\ref{sec:the-model}). Each exchange keeps its whole page of signs in the journals of both cells it concerns, so
+a list by cells misses part of its record (Section~\ref{sec:lists}). The final law,
 the one that unifies the theory and discharges all premises, has not been found. We are searching for that law.
 
 \paragraph{What does not fit.} How much omitted entropy surrounds a galaxy is not derived: two rules are supplied and one
@@ -239,16 +239,16 @@ them apart, and so does the entropy.}
 \label{fig:coins}
 \end{figure}
 
-The Unison Spindle law writes such records at every contact. When two neighbours with loads \(0\) and \(1\) meet, the
-lower-numbered cell ends with the unit exactly when its own noisy reading of the seam is the higher of the two, and the contrast
-of the two readings is pure noise, so a fair coin decides where it goes.
-Each cell holds the unit with probability \(\tfrac12\). Adding the two separate entropies gives \(2\ln2\).
-Together the cells have just two possible outcomes, since exactly one holds the unit. Their joint entropy is
-\(\ln2\). Both journals record the result \tagModel. A single delivery reveals the outcome. The probabilities
-come from the comparison rule.
+The repair law writes such records at every exchange. A neighbour asks a cell for a direction \(q\); the cell compares its
+current direction \(p\) and the request with one private reference direction \(u\), sends the two signs
+\(x=\operatorname{sign}(p\cdot u)\) and \(y=\operatorname{sign}(q\cdot u)\), and the neighbour returns their product as the
+decision. Both journals keep the whole page \tagModel. With the law's weighting of \(u\) the page has probability
+\(\Pr(x=a,y=b)=(1+ab\,p\cdot q)/4\), so the sign \(x\) is a fair bit for every pair of directions~\cite{ophRepairLaw}.
+Adding the two separate entropies of \(x\) gives \(2\ln2\). Together the two journals hold one copy, with entropy \(\ln2\).
+A single delivery reveals the sign. The probabilities come from the supplied weighting of the reference direction.
 
-We call \emph{luminous inventory} any list of quantities that are read region by region: how often a cell is loaded and
-with what, how much action a repair carries, or for a galaxy how much light comes from here and how much gas radiates from
+We call \emph{luminous inventory} any list of quantities that are read region by region: how often a cell reports each
+sign, how much action a repair carries, or for a galaxy how much light comes from here and how much gas radiates from
 there. Lemma~\ref{lem:list} says that such a list leaves the entropy of the whole open. It also says with which sign sharing
 enters. Gravity will respond to a contrast, the difference between the entropy of a state and that of a reference state, and
 the reference has shared records as well. At a fixed list the contrast is \(-\Delta I\). It is positive where the regions
@@ -514,7 +514,9 @@ is \(\eta\) times the change of area (Proposition `A full boundary measured by i
 vanishes, which is the third bound with \(e_s=0\) (Theorem `A full boundary trades entropy for area', all in
 \cite{ophSpacetime}) \tagLean.
 \end{itemize}
-The balance of entropy and area has not been read on the records of the Unison Spindle law. The ruler, the clock and the rate
+On the repair law the premises of the three bounds are open research: a conserved measured source, physical regions with a calibrated area
+and the fixed-volume balance of entropy and area on its own records are the open rows OPH-12 to OPH-15 of its
+scorecard~\cite{ophRepairLaw}. The ruler, the clock and the rate
 \(\eta\) are agreed by the observers and enter as calibrations \tagSupplied; with them \(G_N=1/(4\eta)\) states a unit and
 predicts no number. Extra attraction near a source needs a source term, and Theorem~\ref{thm:omitted} names one.
 
@@ -525,79 +527,53 @@ clock or an area does' of \cite{ophSpacetime}). The idea is a change of metric t
 only the way from one shell to the next. A transverse survey decides it, since on a round ball a great circle of length
 \(C\) gives the area \(C^2/\pi\).
 
-A full bound also appears at the level of a single repair.
+A full bound also appears at the level of a single comparison.
 
 \begin{proposition}[The fair gate sits at its bound]
 \label{prop:gate}
-Choose a comparison of the Unison Spindle law before its coin is read, with positive probability of an odd total.
-Let \(R=1\) record that the two incoming loads have an odd total, so that one unit is
-spare, and \(J=1\) that the repair reversed the order of the two loads. The rule gives \(J=0\) where \(R=0\) and tosses a
-fair coin where \(R=1\). Write \(q_j\) for the
+Choose a comparison with two outcomes before its outcome is read. Let \(R=1\) record that its inputs leave the outcome
+undecided, with positive probability, and \(J=1\) that the comparison reversed a default order. The rule gives \(J=0\)
+where \(R=0\) and tosses a fair coin where \(R=1\). Write \(q_j\) for the
 probability of \(J=j\) and \(m_j\) for the conditional probability of \(R=1\) given \(J=j\). For every reweighting \(p\) of the two outcomes
 that keeps these conditional frequencies,
 \[
  H(p)+\sum_jp_j\,(-\ln m_j)=-\ln c-D(p\,\|\,q),\qquad c=q_0m_0=q_1m_1=\Pr(R=1)/2>0 .
 \]
 The entropy of the outcome plus a surface term is at its ceiling at \(p=q\), and its first change vanishes there.
-\tagModel
+\tagProved
 \end{proposition}
 
 \begin{intuition}
-Where a unit is spare a fair coin places it, so among those comparisons keeping and passing are equally common.
-An outcome whose possibility was rarer leaves more open, as a rare sight leaves more unsaid. With a fair coin the entropy
-of the outcome and this openness add up to a ceiling. Any other weighting lands lower, so at the fair weights the first
-change is zero.
+Where the inputs leave the outcome open a fair coin decides it, so among those comparisons keeping and reversing are
+equally common. An outcome whose possibility was rarer leaves more open, as a rare sight leaves more unsaid. With a fair
+coin the entropy of the outcome and this openness add up to a ceiling. Any other weighting lands lower, so at the fair
+weights the first change is zero.
 \end{intuition}
 \begin{proof}
 Fairness on \(R=1\) says \(\Pr(J=0,R=1)=\Pr(J=1,R=1)\), that is \(q_0m_0=q_1m_1=c\). Insert \(-\ln m_j=\ln q_j-\ln c\). The
 left side becomes \(-\sum_jp_j\ln(p_j/q_j)-\ln c\).
 \end{proof}
 
-On the Unison Spindle law the coin is fair by construction. At an even total the two loads end equal and the gate never
-reverses their order. At an odd total the contrast of the two readings is pure noise, so keeping and reversing are equally
-likely \tagModel. The balance step of the proof, \(q_0m_0=q_1m_1\) giving equal sides of the identity, is checked in Lean
-\lawref{proofs/common/loggate/Gate.lean}{Gate.lean}. \tagLean\ This equality concerns the law of the comparison. If the incoming total is always even, \(J=1\) has zero probability and the logarithmic formula is undefined.
-With positive empirical counts the slope of the left side at the measured frequencies, transferring weight from
-\(0\) to \(1\), is \(\ln(q_0m_0/(q_1m_1))\). Sampling can leave a nonzero slope.
+The identity concerns the law of the comparison. If \(R=1\) never occurs, \(J=1\) has zero probability and the
+logarithmic formula is undefined. With positive empirical counts the slope of the left side at the measured frequencies,
+transferring weight from \(0\) to \(1\), is \(\ln(q_0m_0/(q_1m_1))\). Sampling can leave a nonzero slope. The gate
+identity concerns one comparison and leaves the regional balance open. The physical test requires an area survey on the
+same events at fixed proper volume.
 
-\paragraph{A regional control.}
-Norland \cite{norland} conditions the \(1,5,1\) opening weights on twenty units in twenty homes. Shifting weight between
-\(0211\) and \(1111\) on four homes preserves the odd-total probability on the first pair when they meet first at both ends.
-The regional entropy plus mean log completion count has slope \(2\ln5\) per unit probability transferred from
-\(1111\) to \(0211\), since the outside counts agree and the two extra singles give a factor of \(25\).
-One can exchange the strict pair with two singles outside, keeping both openings active \cite{ophExecutable}.
-The gate identity alone therefore leaves the regional balance open. The physical test requires an area survey
-on the same events at fixed proper volume.
-
-\paragraph{Can the complete load history give a positive contrast?}
-Fix the appointments, the opening total and the first stop at a specified finite write of positive probability.
-For each history \(i\) retain the opening and every load transaction once. Write \(n_i\) for the number of
-opening singles and \(b_i\) for the number of contacts with odd entering total. Under the ordinary independent
-preparation and fair comparisons the conditional weights are
+\paragraph{Can the complete journal give a positive contrast?}
+On the repair law the corresponding statement concerns complete journals~\cite{ophRepairLaw}. Fix the opening
+directions, requests and contacts, and compare every distribution \(L\) of legal public records with the law \(U\) of
+fresh independent draws. The reference \(T\) uses the same draws and signs and returns an independent fair answer at each
+encounter. A view \(V\) that shows \(m_V\) directed encounters then has \(T_V=2^{-m_V}U_V\) on legal records, so for
+positive weights \(b_V\)
 \[
- q_i=5^{n_i}2^{-b_i}/Z.
+ \sum_V b_V\,D(L_V\,\|\,T_V)=\sum_V b_V\,D(L_V\,\|\,U_V)+\ln(2)\sum_V b_V\,m_V .
 \]
-Each single contributes weight five. Each odd contact reveals one independent comparison sign. At an even
-contact either sign gives the same loads and the same decision to continue or stop. Following the appointments
-therefore gives the factor \(2^{-b_i}\) up to the first stop \cite{ophExecutable}.
-For any distribution \(p\) on these histories, write \(\Delta\) for its value less the reference value at \(q\).
-Inserting \(\ln q_i\) in the relative entropy gives
-\[
- \Delta S=-\ln(5)\,\Delta\langle n\rangle+\ln(2)\,\Delta\langle b\rangle-D(p\,\|\,q).
-\]
-At fixed means the entropy cannot increase. Its derivative at the reference vanishes on every differentiable
-two-sided path preserving both means. \tagProved\ This restricts a source inferred from these load histories.
-A regional marginal, a different reference and records of the field or the moving hand each require their own test.
-
-\paragraph{A shared bit with unchanged local frequencies.}
-Give two disjoint pairs their first appointments with each other at both ends. Require one double and one vacancy
-per pair, with singles elsewhere. Each pair leaves two singles. Write down whether its lower address gained a unit.
-These two bits are fair and independent under the conditional opening. Homes \(0\) and \(19\) recover all four
-combinations across four selected spheres at their own seals \(7\). All thirty contacts on each sphere have
-even total and no reversal. \tagRecorded\ The probabilities follow from the four equal opening weights.
-Keeping only cases with matching bits leaves each marginal fair. The joint entropy drops by \(\ln2\) and the shared
-information rises by \(\ln2\), as in Figure~\ref{fig:coins}. Selection supplies this correlation. It demonstrates
-the sign of the entropy contrast and gives no evidence for a gravitational source.
+With a full journal among the views the minimum is unique and lies at \(L=U\). \tagProved\ This is the
+maximum-randomness premise of OPH for these views, conditional on the reference (row A3 of the law's scorecard). The
+optimum follows the supplied weighting of the reference direction: uniform weights in both processes give a different
+optimum by the same proof. This restricts a source inferred from complete journals. A regional marginal, a different
+reference and the fixed-volume balance of entropy and area (OPH-15) each require their own test and are open research.
 
 \paragraph{Which source reaches the detector?}
 Norland's bond experiment (E232 in \cite{norland}) illustrates why a low energy cost alone cannot tell us how a
@@ -1267,8 +1243,8 @@ beyond those of settled galaxies.
 in ten frames. For galaxies the same counter has to return the amount and the spread of the omitted entropy. Such readings
 would take the place of the two rules and the fit of \(a_0\), and would have to tell a dwarf from a spiral. For the
 microwave sky it has to return the amount that the fitted expansion history asks for, where the acoustic peaks need it. On
-the records of the Unison Spindle law neither the omitted entropy nor the balance of entropy and area has been read. The
-final law, the one that unifies the theory and discharges all premises, has not been found. We are searching for that law.
+the records of the repair law the omitted entropy and the balance of entropy and area are open research (OPH-12 to
+OPH-15 of its scorecard). The final law, the one that unifies the theory and discharges all premises, has not been found. We are searching for that law.
 
 \begingroup\renewcommand{\Needspace}[1]{\needspace{5\baselineskip}}
 \section*{Where to check each step}\endgroup
@@ -1307,15 +1283,10 @@ The full surface (Section~\ref{sec:premises}) & \tagLean &
 \leanref{ObserverPatchHolography/EinsteinBranch/StationarityReadout}{saturated\_ceiling\_\allowbreak on\_fixed\_volume\_path},
 \cite{ophSpacetime}\\
 Angles do not fix an area (Section~\ref{sec:premises}) & \tagProved & \cite{ophSpacetime}\\
-A fair coin for every spare unit (Section~\ref{sec:lists}, Proposition~\ref{prop:gate}) & \tagModel & this paper,
-\loomref{law.py}{shared repair}, \spindleref{law.py}{law}\\
-Regional entropy at fixed total load & \tagProved & \coderef{finite_screen_audit/README.md}{opening counts}, \cite{norland}\\
-Complete load history at fixed means & \tagProved & \spindleref{conditional_entropy/INCIDENCE.md}{history weights}\\
-Two signed transfers & \tagRecorded & \spindleref{conditional_entropy/two_pairs.json}{four deliveries},
-\spindleref{conditional_entropy/test_opening.py}{fixed appointments}\\
+One page in two journals (Section~\ref{sec:lists}) & \tagModel & \cite{ophRepairLaw}\\
+The fair gate (Proposition~\ref{prop:gate}) & \tagProved & this paper\\
+Complete journals at their optimum (Section~\ref{sec:premises}) & \tagProved & \cite{ophRepairLaw}\\
 Bond response on the nine-cell ring & \tagModel & \coderef{particles/bond_response/README.md}{symmetry and bounds}, \cite{norland}\\
-The balance step of the fair gate (after Proposition~\ref{prop:gate}) & \tagLean &
-\lawref{proofs/common/loggate/Gate.lean}{Gate.lean}\\
 The deep law (Theorem~\ref{thm:deep}, Corollary~\ref{cor:orbits}) & \tagLean &
 \leanref{ObserverPatchHolography/EinsteinBranch/DeepProfileClosure}{deepProfile\_\allowbreak characterization}, for an extra mass
 that does not fall with \(M\);
@@ -1375,12 +1346,12 @@ Fixed-Point Computation That Implements Physics}, 2026.
 
 \bibitem{ophExecutable}
 B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, B.~de La Fourni\`ere, S.~Norland, and J.~Greavu, \emph{An Executable Observer for Observer Patch
-Holography: The Unison Spindle Law, Agreed Journals and What Observers Measure}, 2026.
+Holography: The Repair Law and What Observers Record}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}.
 
-\bibitem{ophUnisonSpindle}
-\emph{The Unison Spindle law: specification, runs and observer records}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_spindle}.
+\bibitem{ophRepairLaw}
+Observer Patch Holography repository, \emph{The repair law: specification, runs and observer records}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/janus}.
 
 \bibitem{ophSpacetime}
 B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, P.~Nguyen, M.~A.~Visser, D.~Matscheko, B.~de La Fourni\`ere, and S.~Norland, \emph{Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency}, 2026.

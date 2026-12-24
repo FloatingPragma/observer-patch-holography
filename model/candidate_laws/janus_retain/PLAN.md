@@ -1,6 +1,6 @@
 # Can an incomplete answer leave a later question intact?
 
-Janus Retain is an experimental memory rule derived from the [late choice constraint](../janus_balance/TRANSFER.md). The reference law is Janus. The final law remains open.
+Janus Retain is an experimental memory rule derived from the [late choice constraint](../janus_balance/TRANSFER.md). The reference candidate is Janus. The final law remains open.
 
 ## 1 · What is necessary?
 

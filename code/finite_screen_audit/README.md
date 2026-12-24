@@ -8,7 +8,10 @@ entropy variations, angular moments and the geometry of the
 [level 0–2 carriers](../../model/executable_model/carriers).
 Both use exact arithmetic. These are tests of specified ensembles and
 geometry. An application to a repair law needs the corresponding
-probabilities, variations and responses in its observer records.
+probabilities, variations and responses in its observer records. The
+load ensembles below are no records of the
+[repair law](../../model/candidate_laws/janus/README.md), whose cells
+exchange directions and signs.
 
 ## A finite stationarity test (#1078)
 
@@ -42,11 +45,9 @@ same S and K for a ring and a path with different seam cuts.
 
 ### What the first comparison can distinguish
 
-[Spindle](../../model/archived_laws/unison_spindle/law.py) uses the
-[Loom opening](../../model/archived_laws/unison_loom/law.py). At total
-20 the [stopping rule](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/chime/sphere.py) skips
-repair on the all-single opening. To keep its probability fixed, move
-mass between two active strings. Exchange `11` inside for `02` outside,
+Take a load opening with these weights and a stopping rule that skips
+repair on the all-single opening at total 20. To keep the probability
+of that opening fixed, move mass between two active strings. Exchange `11` inside for `02` outside,
 keeping the remaining loads identical and both sets of counts at
 `(3, 14, 3)`. Each string has probability `5^14 / 13367193276457881`
 under the condition on the sum. Part 1E moves half this mass in
@@ -66,11 +67,6 @@ mass. The [fixed-volume theorem](../../Lean/ObserverPatchHolography/EinsteinBran
 needs an allowed two-sided path on the same observer records, independent
 proper volume and a saturated entropy-area bound. Counting four homes
 supplies none of these measurements.
-
-The [complete Spindle test](../../model/archived_laws/unison_spindle/conditional_entropy/OPENING.md)
-uses two active strings with counts `(1, 18, 1)`. Here even the parity
-and reversal record of **every** gate through settlement misses the
-exchange. The full transactions still locate it.
 
 ## Can a receiver read distance from a first arrival?
 

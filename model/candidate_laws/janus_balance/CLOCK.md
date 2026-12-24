@@ -4,7 +4,7 @@ Yes. Two neighbours can give exactly the expected joint frequencies at every set
 
 [Plan](CLOCK_PLAN.md) · [Janus Balance](README.md) · [Exact tests](test_clock.py)
 
-This is an apparatus experiment on Janus Balance. The reference law is Janus. The final law remains open. The count here is a count of received negative decisions. It says nothing about the duration of a gap between them.
+This is an apparatus experiment on Janus Balance. The reference candidate is Janus. The final law remains open. The count here is a count of received negative decisions. It says nothing about the duration of a gap between them.
 
 ## 1 · How the two turns arise
 

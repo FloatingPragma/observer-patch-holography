@@ -1,6 +1,6 @@
 # Which event counts can two neighbours recover?
 
-This is a new apparatus experiment on Janus Balance. The reference law is Janus and the final law remains open. Work from the [two frequency condition](../../../Lean/ObserverPatchHolography/EinsteinBranch/TwoFrequencyClock.lean#L63) and the [operational changes of setting](DERIVATION.md). Keep a count of received events, an inferred continuous parameter and proper time separate.
+This is a new apparatus experiment on Janus Balance. The reference candidate is Janus and the final law remains open. Work from the [two frequency condition](../../../Lean/ObserverPatchHolography/EinsteinBranch/TwoFrequencyClock.lean#L63) and the [operational changes of setting](DERIVATION.md). Keep a count of received events, an inferred continuous parameter and proper time separate.
 
 ## 1 · Detector changes
 
@@ -26,7 +26,7 @@ Run 512 books in each arm, starting at seeds 14198000 for ordinary and 14199000 
 
 ## 2a · Distinguish fewer turns from a different generator
 
-Use the [two-query witness](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1692-L1704). On the same six groups keep the neighbours' reset tags on port 5. Their initial sharp effects ask about 5 and 4 respectively. Both start with input 5. Each newly delivered negative decision changes each detector by the pair of axes (0,1) if the source requested port 3 and (8,9) if it requested port 11. No other change occurs. Use the same signed reset and interaction as in Janus Balance. Read the opening decision and thereafter the product of successive decisions. No special clock is read from the simulator.
+Use the [two-query witness](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1728-L1740). On the same six groups keep the neighbours' reset tags on port 5. Their initial sharp effects ask about 5 and 4 respectively. Both start with input 5. Each newly delivered negative decision changes each detector by the pair of axes (0,1) if the source requested port 3 and (8,9) if it requested port 11. No other change occurs. Use the same signed reset and interaction as in Janus Balance. Read the opening decision and thereafter the product of successive decisions. No special clock is read from the simulator.
 
 Compare three new 512-book preparations, with 20 homes, orders cycling as above and seeds from 14200000, 14201000 and 14202000. In the first two preparations open each source on 0. Request port 3 always, or alternate 0 and 3 starting on 0. In the third open the source on 8 and request 11 always. Leave unused homes on input 0 with independent uniform questions. All homes settle. Audit the full prefix of each delivered report. A source must see each of the two answers as the next delivery including the terminal one.
 

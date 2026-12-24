@@ -2,7 +2,7 @@
 
 Can a home recover a question it never asked? If the same preparation can be repeated, **any three of six sharp comparisons predict the other three**. They also predict a joint experiment that [Janus cannot offer](../janus/MEASUREMENTS.md#two-events-without-a-common-refinement). This recovers probabilities across many replies. A missing individual answer stays missing.
 
-Janus Balance is a separate experimental law. It changes how a private comparison selects the answer. It builds on Janus, the current reference repair law. The reference implementation is unchanged. The final law remains open.
+Janus Balance is a separate experimental law. It changes how a private comparison selects the answer. It builds on Janus, the current reference candidate. The reference implementation is unchanged. The final law remains open.
 
 [Plan](PLAN.md) · [Derivation](DERIVATION.md) · [Scorecard](SCORECARD.md) · [Two detector clocks](CLOCK.md) · [Run the tests](#replay)
 

@@ -2,7 +2,7 @@
 
 Can a home undo an incomplete answer before it knows the next question? **It can announce a successful recovery in at most $1-1/\sqrt5$ of trials** under the [six-detector conditions](DERIVATION.md). One extra comparison attains this bound. A second derivation starts with [opposing answers and a change of orientation](SYMMETRY.md). It fixes the response without prescribing a quantum update or an accuracy objective.
 
-This is an experimental memory rule for the [Janus Balance](../janus_balance/README.md) switch. The reference law is [Janus](../janus/README.md). Its three sharp replies are unchanged. The final law remains open.
+This is an experimental memory rule for the [Janus Balance](../janus_balance/README.md) switch. The reference candidate is [Janus](../janus/README.md). Its three sharp replies are unchanged. The final law remains open.
 
 [Plan](PLAN.md) · [Scorecard](SCORECARD.md) · [Reversible phase](LOOPS.md) · [Exact calculation](certificate.py) · [Replay](#replay)
 

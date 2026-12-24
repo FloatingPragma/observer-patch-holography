@@ -2,7 +2,7 @@
 
 Home 0 sends three marks to home 1. Its third echo takes two sender steps for prompt reflection and three when home 1 holds the reply. The readings of home 1 recover the extra step. After subtraction the two round trips agree. Giving home 1 an extra turn instead breaks a reserved clock comparison.
 
-This is a Janus Balance apparatus test. The reference law is Janus and the final law remains open. [Plan](CLOCK_PLAN.md#2a-and-2b--separating-local-dwell-on-a-round-trip) · [Service and reader](relay.py) · [Tests](test_relay.py)
+This is a Janus Balance apparatus test. The reference candidate is Janus and the final law remains open. [Plan](CLOCK_PLAN.md#2a-and-2b--separating-local-dwell-on-a-round-trip) · [Service and reader](relay.py) · [Tests](test_relay.py)
 
 ## 1 · What crosses the contact
 

@@ -5,16 +5,14 @@ a model must reproduce. A package in this folder holds one result of the executa
 the benchmark asks for: a draft pull request with its own data, a replay that needs only Python and
 the limits of the result.
 
-The Unison family of [repair laws](../model/candidate_laws/README.md) is the leading candidate
-family. Its reference law is the
-[Unison Spindle law](../model/archived_laws/unison_spindle/README.md), and its control is the
-[Unison Loom law](../model/archived_laws/unison_loom/README.md). In these laws observers reconstruct
-effective field descriptions of their own records, a three-dimensional reconstruction with gravity is
-shown only conditionally, and holographic decoding into three dimensions is work in progress. Other
-laws are under investigation, and the final law, the one that unifies the theory and discharges all
-premises, has not been found. The search for it is work in progress. That law must produce exactly the
-measured particle spectrum and meet all 31 OpenWave criteria. No package is prepared for the Unison
-Spindle law.
+No package is prepared for the [repair law](../model/candidate_laws/janus/README.md). Its 31 OpenWave
+rows are deferred until the OPH rows of its [scorecard](../model/candidate_laws/janus/SCORECARD.md)
+close. On that law observers agree on one history, the tested questions have the odds of a qubit
+measurement under a supplied draw, and the causal order of the records admits a curved 3+1D
+realization among other geometries. Calibrated clocks and ranges, a particle that moves after release,
+a measured source and gravity are open research on the same law, and the OpenWave rows need them. The
+unifying repair law that the project looks for must produce exactly the measured particle spectrum and
+meet all 31 OpenWave criteria.
 
 Only the OpenWave maintainers award marks. Their
 [published column for OPH](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#oph-m10)

@@ -177,7 +177,7 @@ new empirical fit or generated bulk dataset is needed.
 | MaxEnt closure (#539, #1036/#1037) | Removes duplicated thermal machinery, strengthens conversion checks, retains the optimizer, covariance and closure-defect contracts. The live acceptance computation is replayed without rewriting pinned evidence. |
 | Gravity premise ladder, rung 3 | The Bell countermodel and independence-limited state-alignment status remain valid; the correction supplies no new axiom-side alignment derivation. |
 | Geometry, null-net and Einstein-closure consumers of the shared package | Their affected regression suites are replayed. This PR introduces no change to their input models or physical normalization. |
-| Papers, flagship, book, public claims | No new physical conclusion or target changes. The active spacetime paper's section on the energy-normalization hinge still requires a declared beta and physical energy identification. Historical `prop:msachar`/`cor:msareduction` labels from #543 no longer exist in the active paper; code comments now identify their historical origin. |
+| Papers, flagship, book, public claims | No new physical conclusion or target changes. The active spacetime paper's section on the energy-normalization step requires a declared beta and physical energy identification. Historical `prop:msachar`/`cor:msareduction` labels from #543 no longer exist in the active paper; code comments identify their historical origin. |
 | Receipts, registries, custody and frozen registrations | No bytes changed. This branch preserves the merged null-net receipt and all frozen targets. |
 
 Run the focused controls with `PYTHONPATH=code`:

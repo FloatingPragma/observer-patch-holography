@@ -44,10 +44,11 @@ sound ruler (Planck's own model 29.2). With the ruler left free both score 14.3.
 DESI therefore asks for a stronger vacuum or a longer ruler.
 
 Status: a theorem with declared premises, the Level 202 sphere as input, the
-screen as horizon and a fixed screen count. No record of the reference law, the
-[Unison Spindle law](../model/archived_laws/unison_spindle/README.md), reaches
-Level 202, and the premise that the screen is a late observer's horizon is open on
-that law. A Level 202 slice of it is in preparation.
+screen as horizon and a fixed screen count. The stored records of the
+[repair law](../model/candidate_laws/janus/README.md) cover screens of 20 and 80
+cells and reach no Level 202 sphere. The premise that the screen is a late
+observer's horizon, with its units and calibration, is open research on that law
+(OPH-20).
 
 ## The microwave sky
 
@@ -71,8 +72,9 @@ Two composition rules and one fitted acceleration scale give flat rotation curve
 and the baryonic Tully–Fisher relation. On 115 held-out galaxies of the SPARC
 sample the total accelerations fit to 0.151 dex. The law overshoots six diffuse
 dwarf galaxies, underpredicts six of seven lensing bins of bright galaxies, and
-ten galaxies admit no common scale. No record of the reference law supplies the
-source or the composition rules, so this step is open there.
+ten galaxies admit no common scale. No record of the repair law supplies the
+source or the composition rules, so this step is open research there (OPH-14,
+OPH-17).
 [Dark-sector paper](../cosmology/oph_dark_matter_paper.pdf)
 
 ## The electromagnetic coupling
@@ -81,7 +83,8 @@ One equation ties the cell area to the coupling. Two declared maps give the
 inverse coupling 136.99484 and 137.03566; measured is 137.03600. The second lies
 2.5 parts per million low with a declared quark term. With measured hadronic data
 in its place the value is 136.383 ± 0.016, which excludes the measured one. The
-missing link is a reading of the coupling from the charge records themselves. The
+missing link is a reading of the coupling from the law's own charge records, open
+research on the repair law (OPH-07, OPH-20). The
 fixed point holds for each declared map and is independent of the runs.
 [Fine-structure paper](../extra/fine_structure_constant_derivation.pdf)
 

@@ -4,7 +4,7 @@ On the 20 home screen, home 5 prepares one of twelve directions. Its next reply 
 
 [Plan](TRANSFER_PLAN.md) · [Janus Balance implementation](transfer.py) · [Receipts](transfer.json) · [Exact and sampled checks](test_transfer.py)
 
-This is an experimental law. Janus is the reference law and the final law remains open. The sign test probes what one transfer preserves. It cannot establish or exclude a particle by itself.
+This is an experimental law. Janus is the reference candidate and the final law remains open. The sign test probes what one transfer preserves. It cannot establish or exclude a particle by itself.
 
 ## 2a · Bound the reader before choosing the repair
 

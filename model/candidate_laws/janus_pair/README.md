@@ -4,7 +4,7 @@
 
 There is a price. [Two preparations](MIXTURE.md) that agree in every single Janus comparison give different joint readings. Exact protection here excludes keeping the original qubit description of the input. Preserving even the finite preparation equivalence requires at least 21.11% disagreement on equal inputs at an oblique question.
 
-Janus Pair is an experimental variant of the reference repair law, [Janus](../janus/README.md). The final law remains open.
+Janus Pair is an experimental variant of [Janus](../janus/README.md), the reference candidate for the repair law. The final law remains open.
 
 [Two sign sectors](SECTORS.md) · [Measurement constraint](MIXTURE.md) · [Plan](PLAN.md) · [Repair](law.py) · [Readers](reader.py) · [Split probe](NOISE.md) · [Scorecard](SCORECARD.md)
 
@@ -67,7 +67,7 @@ The masked predictor and the full local forecast have different jobs. The former
 
 ## 2b · Can the sign change an independent clock?
 
-[Source test](feedback.py) · [Results](feedback.json) · [Two shared events](../../../paper/screen_microphysics_and_observer_synchronization.tex#L1765-L1802) · [Third comparison](../../../Lean/Time/ClockComparison.lean#L168)
+[Source test](feedback.py) · [Results](feedback.json) · [Two shared events](../../../paper/screen_microphysics_and_observer_synchronization.tex#L1767-L1803) · [Third comparison](../../../Lean/Time/ClockComparison.lean#L168)
 
 On eight Level 1 screens starting at seed 14189000, compare the ordinary opening, a left reversal at 0, one at 4 and both. Leave the right preparations and question protocol unchanged. In a separate projection retain every right page, proposal, sender, delivery and local count. Exclude left signs, decisions and their copies. These are independent **of the intervention**. The two comparisons may share noise.
 
@@ -93,4 +93,4 @@ Run from the OPH root with the model environment and assertions enabled.
 python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_pair
 ```
 
-For receipts run `python -B -m model.candidate_laws.janus_pair.release` and substitute `split`, `noise`, `mixture`, `sectors` or `feedback` for the other experiments. Each receipt records the atlas SHA-256 and the hash of the sequence of binary journal digests as in the [delivery rule](../janus_exchange/README.md). The [control order](release.py) is ordinary, adjacent pair, exchange disabled, unrestricted. These are new local OPH runs, separate from Janus and from the reference law.
+For receipts run `python -B -m model.candidate_laws.janus_pair.release` and substitute `split`, `noise`, `mixture`, `sectors` or `feedback` for the other experiments. Each receipt records the atlas SHA-256 and the hash of the sequence of binary journal digests as in the [delivery rule](../janus_exchange/README.md). The [control order](release.py) is ordinary, adjacent pair, exchange disabled, unrestricted. These are new local OPH runs, separate from the Janus reference runs.

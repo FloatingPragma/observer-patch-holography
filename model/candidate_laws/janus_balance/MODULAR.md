@@ -1,10 +1,10 @@
 # Can a neighbour distinguish a slow signal from a changed detector?
 
-Home 0 compares the decisions of homes 5 and 2. Sending fewer negative decisions preserves the sum of their positive frequencies. A different request changes that sum, even when the response oscillates at the same frequency. The [two-query witness](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1692-L1704) distinguishes these changes.
+Home 0 compares the decisions of homes 5 and 2. Sending fewer negative decisions preserves the sum of their positive frequencies. A different request changes that sum, even when the response oscillates at the same frequency. The [two-query witness](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1728-L1740) distinguishes these changes.
 
 [Plan](CLOCK_PLAN.md#2a--distinguish-fewer-turns-from-a-different-generator) · [Apparatus](modular.py) · [Books](modular.json) · [Tests](test_modular.py)
 
-This experiment uses Janus Balance. Janus is the reference repair law. The final law remains open.
+This experiment uses Janus Balance. Janus is the reference candidate. The final law remains open.
 
 ## 1 · The changes are triggered by delivered packets
 

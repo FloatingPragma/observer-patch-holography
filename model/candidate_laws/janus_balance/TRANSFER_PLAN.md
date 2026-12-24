@@ -1,6 +1,6 @@
 # Which question can travel with a Janus Balance record?
 
-Janus Balance is experimental. The reference law is Janus. The final law remains open.
+Janus Balance is experimental. The reference candidate is Janus. The final law remains open.
 
 ## 1 · Correcting a record and carrying an input
 

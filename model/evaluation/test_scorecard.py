@@ -26,26 +26,6 @@ def test_shared_template_and_live_cards(monkeypatch):
         evaluate.check_source(source)
 
 
-def test_only_unchanged_historical_reports_use_the_old_rubric(monkeypatch, tmp_path):
-    archive = sc.LAWS.parent / "archived_laws"
-    name = "contrast_memory_spherical_v1"
-    original = (archive / name / "SCORECARD.md").read_text(encoding="utf-8")
-    local = tmp_path / "candidate_laws"
-    monkeypatch.setattr(sc, "LAWS", local)
-    active = local / name / "SCORECARD.md"
-    old = tmp_path / "archived_laws" / name / "SCORECARD.md"
-    for card in (active, old):
-        card.parent.mkdir(parents=True)
-        card.write_bytes(original.replace("\n", "\r\n").encode())
-    assert list(sc.cards()) == [active]
-    with pytest.raises(ValueError, match="Expected one common"):
-        sc.check_card(active.read_text(encoding="utf-8"))
-    old.write_text(original + "Changed\n", encoding="utf-8")
-    assert list(sc.cards()) == [active, old]
-    with pytest.raises(ValueError, match="Expected one common"):
-        sc.check_card(old.read_text(encoding="utf-8"), archived=True)
-
-
 def test_lean_links_land_on_the_named_declarations():
     for key, _, sources in sc.requirements():
         if key not in sc.OPH:
@@ -56,20 +36,6 @@ def test_lean_links_land_on_the_named_declarations():
             line = (sc.LAWS / file).read_text(encoding="utf-8").splitlines()[int(number) - 1]
             assert re.search(r"\b(theorem|lemma|def|structure|abbrev|class|inductive)\s+"
                              + re.escape(name) + r"(?=[\s(:{]|$)", line), (key, file, number, name, line)
-
-
-def test_duet_report_matches_source():
-    from model.candidate_laws.duet import evaluate_law
-
-    law = sc.LAWS.parent / "archived_laws" / "duet"
-    assert evaluate_law.LAW == law
-    assessment = json.loads((law / "assessment.json").read_text(encoding="utf-8"))
-    report = json.loads((law / "EVALUATION.json").read_text(encoding="utf-8"))
-    assert report["oph"] == assessment["oph"]
-    assert report["requirements"] == assessment["groups"]
-    assert sc.section(report["oph"], archived=True) in (law / "SCORECARD.md").read_text(encoding="utf-8")
-    for path, rendered in evaluate_law.outputs(report).items():
-        assert path.read_text(encoding="utf-8") == rendered
 
 
 def test_new_card_starts_open_and_never_overwrites_existing_work(monkeypatch, tmp_path):

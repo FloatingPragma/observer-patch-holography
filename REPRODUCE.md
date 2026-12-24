@@ -11,42 +11,24 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 On Windows, use `git clone -c core.longpaths=true` with the repository URL.
 Some records under `model/archived_laws` exceed the traditional 260-character path limit.
 
-## The portable replay kernel
-
-The Spindle observer panels use the [same arithmetic as CI](model/archived_laws/README.md#replay-the-original-numerical-operations).
-Install Node 22.14 or later and run these commands in the repository root.
-
-```sh
-git clone --filter=blob:none --sparse https://github.com/muellerberndt/large-defect-collider temp/replay-collider
-git -C temp/replay-collider sparse-checkout set docs/kernel
-git -C temp/replay-collider fetch --depth 1 origin 5e1371f8276a9b01989c3dbc855c178da660f31d
-git -C temp/replay-collider checkout 5e1371f8276a9b01989c3dbc855c178da660f31d
-export OPH_REPLAY_KERNEL="$PWD/temp/replay-collider/docs/kernel"
-```
-
-Keep `OPH_REPLAY_KERNEL` set while testing the stored panels. Without it,
-`model/candidate_laws/unison_spindle/wall_balance` uses the host linear algebra.
-Small rounding differences can change the sampled outcomes and the resulting counts.
-
 ## The model
 
 ```sh
-# the reference law: its tests, then a fresh settlement of its eight stored runs
-python -m pytest -q model/candidate_laws/unison_spindle
-python -m model                                                     # settle again and compare with the records
-python -m model cosmology                                           # the values that follow from 202 splits
-python -m pytest -q -n auto --dist loadfile model                   # every test of the laws and their readings
+python -m model                                                # settle the four stored runs again and compare every book, clock and seal
+python -m model run janus --level 0 --seed 321 --observer 6    # one observer's records as JSON
+python -m pytest -q model/candidate_laws/janus                 # the tests of the repair law
+python -m model cosmology                                      # the values that follow from 202 splits
 ```
 
-The [Unison Spindle law](model/archived_laws/unison_spindle/README.md) is the reference law of
-the model, and the [Unison Loom law](model/archived_laws/unison_loom/README.md) is its control. The
-two differ only in the free turn of each home's hand. Other laws are under investigation. The final
-law, the one that unifies the theory and discharges all premises, has not been found. The search
-for that law is work in progress. The law's page explains it, and each reading holds its counts,
-the program that produced it and a test. The stored runs settle eight complete spheres of 80 and
-320 homes. `python -m model` compares their integer histories byte for byte; the floating-point
-arrays depend on the linear algebra library and match byte for byte on macOS with Accelerate
-(`python -m model --arrays`). Their files lie in the law's `records/` folder, bound by its [manifest](model/archived_laws/unison_spindle/manifest.json).
+The stored runs of the repair law cover screens of 20 and 80 cells with seeds 321 and 881.
+`python -m model` settles these four runs again by the law's own repair, in three orders of
+ready work, and compares every book, clock and seal with the
+[stored records](model/candidate_laws/janus/records/results.json). The law uses signs and integers
+only, so the comparison is exact on every platform. The second command exports the records of
+registered cell 6 at level 0, which is screen home 2. The [law's page](model/candidate_laws/janus/README.md)
+explains the rule and gives one command for each of its readings, and its
+[scorecard](model/candidate_laws/janus/SCORECARD.md) says which theorem premises those readings
+discharge.
 
 ## The calculations behind the papers
 
