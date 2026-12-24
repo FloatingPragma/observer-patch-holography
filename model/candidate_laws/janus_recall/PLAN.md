@@ -33,3 +33,9 @@ Compare the prediction independently using outward slot 2. Require both choices 
 ### Use the opening to read nonuniform patches
 
 After the marked control, switch to a linear calculation based on all the opening comparisons already delivered to the four children. Require all five parent positions to be identifiable even if some launch bits remain ambiguous. Check this by elimination for every opening up to a common reversal. Check the rotation that carries the proof to each patch. Compare separately with full settlements. Use fresh child runs from 14583000 with the exact products of the 16 ordinary parent openings and launches copied four ways. Supply only each patch's own books to the reader. Test whether the 16 ordinary child openings themselves satisfy the copy condition.
+
+### Read ordinary fine books without copying the preparation
+
+The original 16 ordinary 80-home cases served to select this test. Try the three nonzero linear ways of combining four bits invariant under rotating the three corners. Use just the centre, parity of corners or parity of all four. Apply the same choice to both the opening and launch. This specifies a prospective 20-home experiment. Determine its complete response separately with four children, then with one and two additional contact rings of readers. No access to other books. Keep an ambiguity whenever the local comparison equations leave any of the five answers undetermined.
+
+Use 24 new ordinary 80-home runs beginning at 14585000. For each, prepare fresh 20-home releases with each of the three projected pairs, in the order centre, corners and all four, starting at 14586000. Score all determinate products. Compare how often the three prescriptions disagree. None has priority as a physical identification. These are comparisons between preparations. They do not assert that the child sphere spontaneously produces independent parent records.
