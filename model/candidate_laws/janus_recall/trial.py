@@ -11,7 +11,7 @@ import numpy as np
 from ..janus_carry.trial import check, encoded, neighbours
 from ..janus_carry.cycle import compare
 from ..janus_carry.reader import signals
-from . import law, reader, erasure
+from . import law, reader, erasure, patch, overlap
 
 RECORD = Path(__file__).with_name("results.json")
 
@@ -270,6 +270,142 @@ def launch_contrast(level):
     )
 
 
+def matched():
+    """Reproduce mixed products on the children. Withhold the ordinary parent responses."""
+    children = Batch(1, 14583000)
+    correct = active = rejected = 0
+    for i in range(16):
+        coarse = law.settle(0, 14570000 + i)
+        u, v, *_ = signals(coarse)
+        fine = children.run(opening=patch.copy(u), launch=patch.copy(v))
+        for h in range(20):
+            prediction = patch.recover(h, fine[4 * h : 4 * h + 4])
+            target = tuple(patch.product(e.reply) for e in coarse[h][1:-1])
+            assert prediction == target
+            correct += len(target) - 1
+            active += sum(target[1:])
+        independent = law.settle(1, 14571000 + i)
+        try:
+            patch.opening(independent[3][:12])
+        except patch.MixedOpening:
+            rejected += 1
+    return children.receipt(dict(correct=correct, active=active, rejected=rejected))
+
+
+def refinement():
+    parents = Batch(0, 14581000)
+    children = Batch(1, 14582000)
+    sources = [1 << i for i in range(20)]
+    ordinary = [signals(law.settle(0, 14570000 + i))[1] for i in range(16)]
+    quiet = 0
+    triple = sum(1 << j for j in parents.near[0])
+    scores = {}
+    for test, opening, launches in (
+        ("basis", 0, sources),
+        ("ordinary_launch", 0, ordinary),
+        ("collision", 0, [quiet, triple]),
+        ("marked", 1, sources),
+        ("late", 200484, [0, 455680]),
+    ):
+        miss = [0, 0]
+        active = 0
+        collision = []
+        adjusted = 0
+        delayed = []
+        for launch in launches:
+            fine = children.run(opening=patch.copy(opening), launch=patch.copy(launch))
+            forecasts = [
+                [patch.read(fine[4 * i : 4 * i + 4], side) for i in range(20)]
+                for side in (0, 2)
+            ]
+            if test in ("marked", "late"):
+                adaptive = [
+                    patch.recover(i, fine[4 * i : 4 * i + 4]) for i in range(20)
+                ]
+            coarse = parents.run(opening=opening, launch=launch)
+            for i, book in enumerate(coarse):
+                target = tuple(patch.product(e.reply) for e in book[1:-1])
+                if test in ("marked", "late"):
+                    assert adaptive[i] == target
+                    adjusted += len(target) - 1
+                active += sum(target[1:])
+                for j, answers in enumerate(forecasts):
+                    assert answers[i][0] == target[0]
+                    miss[j] += sum(
+                        a != b for a, b in zip(answers[i], target, strict=True)
+                    )
+            if test == "late":
+                incoming = tuple(
+                    tuple(
+                        patch.product(word)
+                        for book in fine[:4]
+                        for _, word in book[r].received
+                    )
+                    for r in range(2, 12)
+                )
+                delayed.append((incoming, patch.product(coarse[0][5].reply)))
+            if test == "collision":
+                own = signals(fine[:4])
+                collision.append((own, patch.product(coarse[0][2].reply)))
+        if test == "late":
+            (x, a), (y, b) = delayed
+            assert x[:9] == y[:9] and x[9] != y[9] and a != b
+        if test == "collision":
+            assert (
+                collision[0][0] == collision[1][0]
+                and collision[0][1] != collision[1][1]
+            )
+        scores[test] = dict(
+            positions=80 * len(launches), active=active, miss=miss, adjusted=adjusted
+        )
+    return {
+        "parents": parents.receipt({}),
+        "children": children.receipt({}),
+        "scores": scores,
+    }
+
+
+def ordinary_overlap():
+    fine = Batch(1, 14585000)
+    coarse = Batch(0, 14586000)
+    identified = {str(m): [0] * 3 for m in overlap.MASKS}
+    full_rank = [0] * 3
+    alternatives = active = 0
+    for _ in range(24):
+        books = fine.run()
+        forecasts = {}
+        for h in range(20):
+            for radius, group in enumerate(overlap.neighbourhoods(h, books)):
+                panel, rank = overlap.estimate(h, group)
+                full_rank[radius] += rank == 80
+                forecasts[h, radius] = panel
+        # The scoring apparatus can see every product. The reader above cannot.
+        u, v, *_ = signals(books)
+        targets = []
+        for m in overlap.MASKS:
+            result = coarse.run(
+                opening=overlap.project(u, m), launch=overlap.project(v, m)
+            )
+            targets.append(signals(result)[2:])
+            for h, book in enumerate(result):
+                truth = tuple(patch.product(e.reply) for e in book[1:-1])
+                active += sum(truth[1:])
+                for r in range(3):
+                    if m in forecasts[h, r]:
+                        assert forecasts[h, r][m] == truth
+                        identified[str(m)][r] += 1
+        for a, b, c in zip(*targets, strict=True):
+            alternatives += ((a ^ b) | (a ^ c)).bit_count()
+    return dict(
+        fine=fine.receipt({}),
+        coarse=coarse.receipt({}),
+        identified=identified,
+        full_rank=full_rank,
+        differ=alternatives,
+        active=active,
+    )
+
+
 def cycle():
     batch = Batch(1, 14574000)
     ring = (12, 17, 16, 14)
@@ -291,6 +427,12 @@ if __name__ == "__main__":
             key = experiment.__name__ + str(i)
             results[key] = experiment(i)
             print(key, results[key]["scores"], flush=True)
+    results["matched"] = matched()
+    print("matched", results["matched"]["scores"])
+    results["refinement"] = refinement()
+    print("refinement", results["refinement"]["scores"])
+    results["overlap"] = ordinary_overlap()
+    print("overlap", results["overlap"])
     results["cycle"] = cycle()
     print(results["cycle"]["scores"])
     RECORD.write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")

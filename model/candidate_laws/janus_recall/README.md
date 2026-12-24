@@ -123,6 +123,60 @@ This rules out a change in the probe response caused by another launch **in this
 
 All counts are exact on the specified finite books. The entries share releases and are dependent. No population error rate is inferred. Local positions order measurements. No independent clock converts them to elapsed time. Agreement here concerns products under the supplied correspondence. Proper time, depth, effective quantum fields, gravitational response, particle identity and mass remain open.
 
+## 2b · Can four observers read a coarser history?
+
+**For every copied opening and launch, the four children of any parent recover its launch and all four later products.** This statement concerns the 20 and 80 home charts. It needs a supplied grouping of four children per parent and a controlled preparation. Other page signs, pole draws and detailed histories differ between the two runs.
+
+Give each child its parent's opening product and launch product. A patch can use its own four books after settlement, including the first reports and direct receipts. No parent readings enter the [decoder](patch.py). Index each fine book from its launch at position 0. Receipt at position $s$ transmits the neighbour's product at position $s-1$.
+
+### Four bits for equal openings
+
+Let $H$ be the central child's launch and $C$ the parity of the three corner products at position 2. At each corner take the received product through outward slot 0. Let $A$ and $B$ be the parities of these three receipts at positions 1 and 5. The parent products from its launch onward are
+
+$
+(H,A,H+A+C,H+A+B,A+C+B).
+$
+
+Using slot 2 throughout gives the same answer. The 20 single launches span all launch choices. Linear response and both tests on every basis vector establish the formula. The five parent readings have rank four at every home. Any lossless binary summary for every launch therefore needs at least four bits, even for nonlinear encoding of this summary. This bound counts output information only.
+
+On the 20 basis launches, 16 further launches and two controls, both choices recovered all 3,040 post-launch products. Compare a quiet launch with negative launches at the three neighbours of parent 0. The four children of 0 authored identical product histories in both experiments while the first parent response differed. The receipts matter.
+
+### All copied openings
+
+Changing only the opening at parent 0 and its four children breaks the formula on 166 of 1,600 products for each slot choice. The [general reader](patch.py) uses the opening instead. By position 10 the central child has heard all opening products. Reject disagreement within a block. Fix the opening comparisons and treat the 20 parent launch bits as unknowns.
+
+1. Form the linear functionals of the launch that give the central child's launch and the six external neighbours' products delivered at positions 1 through 10.
+2. Insert those rows with their observed values into a binary linear system. The other children's launches are copies. All subsequent internal products are determined by these inputs and the local rule.
+3. Reduce each target parent row against those equations without inserting the target. Zero remainder means every compatible launch gives the same reading. A nonzero remainder admits two launches with identical input readings and different answers.
+
+The [finite proof](test_refinement.py) propagates the coefficient of each launch bit using the contact table. It checks all $2^{19}$ openings up to reversal at parent 0. Verified rotations of the fine chart preserve the groups of four and induce automorphisms transitive on the parents. This carries the result to all 20 parents. The separate reader builds its coefficients by launching basis vectors. Neither calculation substitutes for running the repair.
+
+| Rank of available launch comparisons through position 10 | 16 | 17 | 18 | 19 | 20 |
+| --- | --- | --- | --- | --- | --- |
+| Openings up to reversal | 2 | 6 | 1,752 | 121,230 | 401,298 |
+
+All five target remainders vanish in every case. Through position 9 even with the opening known, six opening classes admit different answers. The test replays a witness. Number bits by home from zero. For opening mask 200484, compare launch masks 0 and 455680. The first nine sets of receipts at the children of 0 agree in products. The tenth differs. The final parent product differs. Thus ten is sharp in the worst case for this reader's data, in local positions.
+
+On fresh settlements the reader recovers all 1,600 marked products, all 160 products of the witness pair and all 1,280 products of the 16 mixed preparations, including 670 active readings in that last set. The mixed experiment copies the two initial product columns from ordinary parent books. None of the 16 ordinary fine books meets even the opening copy assumption.
+
+### How much overlap suffices on ordinary fine screens?
+
+The copy assumption fails on ordinary fine preparations, so [this reader](overlap.py) gives each child an independent launch coordinate. Ask what the coarser observers would record in a fresh experiment whose opening and launch come from the finer books. The nonzero linear scalar projections invariant under cyclic rotation of the corners are exactly the centre, parity of the corners and parity of all four. The three corner coefficients must be equal. Use the same projection twice, for opening and launch.
+
+Pool the four children's books, then add all homes one contact out and finally those two contacts out. Read the opening from delivered first reports. Use the pooled launches and all direct receipts from outside the pool. The internal readings follow from these. As before, reduce each parent row against the visible equations. Here there are 80 independent launch bits. Require every position of the parent history to be determined. If one fails, abstain.
+
+The original 16 fine screens helped choose the test. For each of 24 new ordinary fine screens, read each of its 20 patches and then check the predictions against three independently settled parent preparations. The coarse apparatus can access the full launch. The decoder only receives the named pool of fine books.
+
+| Fine books pooled | Centre identified out of 480 | Corners | All four | Full launch identified |
+| --- | --- | --- | --- | --- |
+| Four children | 0 | 0 | 0 | 0 |
+| Plus one ring | 480 | 477 | 479 | 365 |
+| Plus two rings | 480 | 480 | 480 | 478 |
+
+With two rings all 5,760 post-launch predictions matched, including 2,854 active responses. Two patches still admit multiple fine launches. The three prescribed coarse experiments differ at 1,455 of 1,920 post-launch locations. Thus the ability to predict a stated preparation does not select which projection to use. The counts apply to these bookings. The exhaustive proof above is confined to the copied preparations.
+
+This comparison supplies the chart, address grouping, patch membership, permitted comparisons and the rule used on the coarser chart. It recovers the predicted product history of an explicitly prepared experiment. A natural relation between levels in one observer's universe remains open.
+
 ## Replay
 
 The [receipts](results.json) give starting seed, count, SHA-256 of authored page streams and SHA-256 over the sequence of book digests. Addresses run from zero to one below the home count. The seed increases by one after the listed number of repetitions. Only the matched calculation repeats each seed twice. Each word adds 100,000 to the seed for its [indexed draws](../janus/law.py).
@@ -133,4 +187,4 @@ python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidat
 node model/candidate_laws/janus_recall/collider.mjs "$LDC/docs/kernel"
 ~~~
 
-The [Collider driver](collider.mjs) uses cumulative home signs in place of contact states. The [pinned kernel](https://github.com/muellerberndt/large-defect-collider/tree/dbdd6930eba53271a0022056ac61b8a697fa128b/docs/kernel) executes the three pages of each word and checks their receipts. The driver compares all 252 authored page streams by batch. Python checks the full outer delivery through settlement.
+The [Collider driver](collider.mjs) uses cumulative home signs in place of contact states. The [pinned kernel](https://github.com/muellerberndt/large-defect-collider/tree/dbdd6930eba53271a0022056ac61b8a697fa128b/docs/kernel) executes the three pages of each word and checks their receipts. The driver compares all 484 authored page streams by batch. Python checks the full outer delivery through settlement.

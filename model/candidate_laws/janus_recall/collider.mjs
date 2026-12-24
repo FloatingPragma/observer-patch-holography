@@ -40,16 +40,17 @@ function check(files, seed, level) {
   return pages;
 }
 
-function play(level,key,bookings) {
+function play(level,key,bookings,starts=[]) {
+  const receipt=saved[key]??saved.refinement[key]??saved.overlap[key];
   const {n,across}=screen(false,level);
   const homes=Array.from({length:n},(_,i)=>i);
   const hash=sha(), records=[];
-  assert.equal(bookings.length,saved[key].count);
+  assert.equal(bookings.length,receipt.count);
   for(const [i,[initial,launch]] of bookings.entries()) {
     const prefix=homes.map(()=>1);
     let prior, previous;
     for(let r=0;r<=[5,11][level];r++) {
-      const seed=saved[key].first+Math.floor(i/saved[key].repeat)+100000*r;
+      const seed=receipt.first+Math.floor(i/receipt.repeat)+100000*r;
       const options={level,seeds:[seed],full:true,named:"all",receipts:true};
       const inputs=tape(options,homes);
       const prepare={};
@@ -84,15 +85,18 @@ function play(level,key,bookings) {
       previous=check(run({...options,prepare}).files,seed,level);
       hash.update(previous);
       if(!r) records.push(homes.map(h=>parity(previous,h)));
+      if(r===1) starts.push(homes.map(h=>parity(previous,h)));
       if(wanted) assert.deepEqual(homes.map(h=>parity(previous,h)),wanted);
     }
   }
-  assert.equal(hash.digest("hex"),saved[key].pages);
+  assert.equal(hash.digest("hex"),receipt.pages);
   console.log(key,bookings.length,"page streams checked");
   return records;
 }
 
 
+const ordinary=[];
+let initial;
 for(const level of [0,1]) {
   const cases=[];
   const addresses=Array.from({length:screen(false,level).n},(_,i)=>i);
@@ -101,7 +105,8 @@ for(const level of [0,1]) {
       addresses.map(h=>(h===0&&probe)||(h%2===1&&dense)?-1:1)]);
   }
   play(level,"launch_contrast"+level,cases);
-  const openings=play(level,"ordinary"+level,Array.from({length:16},()=>[]));
+  const openings=play(level,"ordinary"+level,Array.from({length:16},()=>[]),level?[]:ordinary);
+  if(!level) initial=openings;
   for (const [key,index] of [["releases",0],["erased",1]]) {
     const opening=openings[index];
     const launches=opening.map((_,a)=>[opening,opening.map((_,h)=>a===h?-1:1)]);
@@ -110,3 +115,27 @@ for(const level of [0,1]) {
 }
 const homes=Array.from({length:screen(false,1).n},(_,i)=>i);
 play(1,"cycle",[12,17,16,14].map(a=>[homes.map(h=>h===0?-1:1), homes.map(h=>h===a?-1:1)]));
+
+const quiet=Array(20).fill(1);
+const basis=quiet.map((_,a)=>quiet.map((_,i)=>a===i?-1:1));
+const near=Array.from(screen(false,0).across.slice(0,3));
+const triple=quiet.map((_,h)=>near.includes(h)?-1:1);
+const blocks=[...[...basis,...ordinary,quiet,triple].map(v=>[quiet,v]),...basis.map(v=>[basis[0],v])];
+const signs=mask=>quiet.map((_,h)=>(mask>>h)&1?-1:1);
+blocks.push([signs(200484),quiet],[signs(200484),signs(455680)]);
+const refine=vs=>vs.flatMap(v=>Array(4).fill(v));
+for (const [level,key] of ["parents","children"].entries()) {
+  play(level,key,level?blocks.map(pair=>pair.map(refine)):blocks);
+}
+play(1,"matched",ordinary.map((v,i)=>[refine(initial[i]),refine(v)]));
+
+const launches=[];
+const fine=play(1,"fine",Array.from({length:24},()=>[]),launches);
+const coarse=[];
+for(const [i,entry] of fine.entries()) {
+  for(const slots of [[3],[0,1,2],[0,1,2,3]]) {
+    coarse.push([entry,launches[i]].map(word=>quiet.map((_,h)=>
+      slots.reduce((p,k)=>p*word[4*h+k],1))));
+  }
+}
+play(0,"coarse",coarse);
