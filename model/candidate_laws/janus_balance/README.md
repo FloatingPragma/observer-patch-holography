@@ -66,7 +66,7 @@ A second control overwrites the first contrast by $-1$ after delivery. Delete ea
 
 [Two words of the same changes](CLOCK.md) give two oscillating responses to negative decisions arriving from a neighbour. Their frequency ratio is irrational. From fresh replies the source can recover the distribution of its decision counts under a common count assumption. Even all mixed comparisons admit an alternative with differing counts on $569/2625$ of trials. A separate comparison at equal frequency rejects that alternative. Stretching the waits leaves both tests unchanged.
 
-[The two-question witness](MODULAR.md) separates a change of detector axis from fewer triggering events. The invariant part of a measured question supplies a full-rank reference with a calculable modular step. The physical clock of an observer remains open.
+[The two-question witness](MODULAR.md) separates a change of detector axis from fewer triggering events. The invariant part of a measured question supplies a full-rank reference with a calculable modular step. [Three marked round trips](RELAY.md) test affine clock transfer and recover a deliberate wait at the relay. The rest of the delivery still combines travel and processing. The physical clock of an observer remains open.
 
 ## What remains open
 
@@ -80,4 +80,4 @@ From the repository root in the model environment run
 python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_balance
 ```
 
-The tests regenerate five receipts here and [two more](CLOCK.md) for the detector comparisons and [the modular witness](MODULAR.md). The exact receipt writes $(a+bsqrt5)/d$ as $[a,b,d]$. The four book receipts include the native atlas SHA-256, first seed, block length and SHA-256 of the concatenated binary book digests in seed order. The [preparations](PLAN.md), [requests and seed order](erasure.py), [complete service](law.py) and [book digest](../janus_exchange/audit.py) specify the replay. The group sizes in the erasure runs apply to ports $(0,4,8,2)$ and $(3,7,11,1)$, independently shuffled per book. All observations refer to this experimental law.
+The tests regenerate five receipts here and [two more](CLOCK.md) for the detector comparisons, [the modular witness](MODULAR.md) and [two sets of relay books](RELAY.md). The exact receipt writes $(a+bsqrt5)/d$ as $[a,b,d]$. The four book receipts include the native atlas SHA-256, first seed, block length and SHA-256 of the concatenated binary book digests in seed order. The [preparations](PLAN.md), [requests and seed order](erasure.py), [complete service](law.py) and [book digest](../janus_exchange/audit.py) specify the replay. The group sizes in the erasure runs apply to ports $(0,4,8,2)$ and $(3,7,11,1)$, independently shuffled per book. All observations refer to this experimental law.
