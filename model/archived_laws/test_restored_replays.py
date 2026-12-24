@@ -10,7 +10,7 @@ from model.executable_model import experiment, laws
 
 
 def test_archived_packages_replay_without_entering_discovery():
-    archive = Path(__file__).resolve().parent / "archived_laws"
+    archive = Path(__file__).resolve().parent
     earlier = {"duet", "folio", "interval_echo", "mamenas_visser", "unison"}
     assert earlier.isdisjoint(laws.names())
     assert earlier.isdisjoint(experiment.candidates())
@@ -41,7 +41,7 @@ def test_interval_echo_replay(capsys):
 def test_interval_echo_clock_matches_original_deposit():
     from model.candidate_laws.interval_echo import clock
 
-    model = Path(__file__).resolve().parent
+    model = Path(__file__).resolve().parents[1]
     pins = model / "experiments/seam_program/clocked_sources.json"
     key = "model/candidate_laws/interval_echo/clock.py"
     recorded = json.loads(pins.read_text(encoding="utf-8"))

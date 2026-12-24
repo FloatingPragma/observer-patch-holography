@@ -13,7 +13,7 @@ Some records under `model/archived_laws` exceed the traditional 260-character pa
 
 ## The portable replay kernel
 
-The Spindle observer panels use the [same arithmetic as CI](tools/CI.md#replaying-the-original-numerical-operations).
+The Spindle observer panels use the [same arithmetic as CI](model/archived_laws/README.md#replay-the-original-numerical-operations).
 Install Node 22.14 or later and run these commands in the repository root.
 
 ```sh

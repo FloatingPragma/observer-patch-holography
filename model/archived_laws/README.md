@@ -134,6 +134,51 @@ Two proposals compete in the span of a hand and its reflection. The ideal compar
 | [Unison Weave](unison_weave/README.md) | Test a carried phase against erasure at an earlier contact. |
 | [Unison Work](unison_work/README.md) | Count failures as well as completed transfers when comparing signed work. |
 
+## Replay the original numerical operations
+
+The archived laws replay their sealed histories, outside CI, with the floating-point operations of the machine that wrote them.
+Before the model tests, prepare a separate checkout with Node 22.14 or later available.
+
+```sh
+git clone --filter=blob:none --no-checkout https://github.com/muellerberndt/large-defect-collider.git temp/replay-collider
+git -C temp/replay-collider sparse-checkout set docs/kernel
+git -C temp/replay-collider checkout --detach 5e1371f8276a9b01989c3dbc855c178da660f31d
+export OPH_REPLAY_KERNEL="$PWD/temp/replay-collider/docs/kernel"
+```
+
+The [archive arithmetic fixture](conftest.py) runs only where
+the test module requests it. It verifies the [kernel digest](unison_loom/archive_math.py)
+before starting Node. The Collider supplies the operation order of the original NumPy and
+Accelerate build for port rotations, loop products and seam updates. In ordinary
+[archived replays](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_shuttle/archive_draws.py),
+NumPy and the Collider also draw the same normal errors from the same PCG64 state.
+The final state must agree exactly. Only the logarithm in the normal tail can change
+the accepted value. The replay rejects differences outside the tail or larger than
+two units in the last place. It uses the original arithmetic for the entire draw,
+without consulting any receipt. The controlled openings keep their own samplers.
+Python runs the repair, records the outcomes and verifies the deliveries. With the variable unset
+the same tests run with native NumPy. Different rounding can change later appointments,
+the number of repairs and the seals. A native run with a different seal is a separate
+history. Keep the original digests for comparison.
+
+Four archived native receipt sets also pin the source files of the earlier
+control law. The [receipt source identity check](unison_spindle/trial_booking.py)
+recognizes the original native identities of `connection.py` and `law.py`
+for their exact reviewed revisions after the portable replay adapter and
+optional control inputs were added. The original and reviewed native
+implementations return identical complete settlements for Level 0 seeds
+1990001 and 202612220 and Level 1 seed 6092. All other revisions and files
+use their actual SHA-256. The stored receipts
+retain their original source identities and their complete content hashes.
+
+One [archived replay fixture](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_latch/conftest.py)
+also selects the original arithmetic for complete settlements with ordinary
+and controlled draw streams. The [paired threshold replay](https://github.com/FloatingPragma/observer-patch-holography/blob/f74689009/model/candidate_laws/unison_latch/light/reciprocal/conftest.py)
+checks the independently calculated detector rays against their recorded
+values within rounding tolerance and uses the exact recorded preparation
+to reproduce the full receipt. Numeric reports compare floating-point
+values within stated tolerances and keep the discrete comparisons exact.
+
 ## Recover the original files
 
 The [source revision](https://github.com/FloatingPragma/observer-patch-holography/tree/4d3146a12941fea80086e9f89e8f69ee3890fb17/model/candidate_laws) contains the original code, tests, measurements and controls. The [inventory](manifest.json) gives the file count for each law. To replay an experiment with the original directory layout and dependencies, create a separate checkout from the repository root.
