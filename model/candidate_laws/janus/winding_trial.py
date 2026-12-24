@@ -6,7 +6,7 @@ from itertools import product
 import json
 
 from . import law, network
-from .fields import readings as rd, winding as w
+from .fields import pair, readings as rd, winding as w
 
 
 def command(book):
@@ -65,47 +65,19 @@ def coverage(logs):
 
 
 def forecast_inputs(books):
-    # Unknown homes use the first page itself as a temporary name.
-    seals = {}
-    for h in w.PATCH:
-        for i, s in books[h].items():
-            assert seals.setdefault(i, s) == s
-    assert len(seals) == 18
-    authors = {i: s[0] for i, s in seals.items()}
-    heads = {seq[0] for seq in authors.values()}
-    graph = {i: set() for i in authors}
-    for i, (own, inbox) in seals.items():
-        for k, seq in enumerate(inbox, 1):
-            t = len(seq)
-            if seq[0] in heads:
-                (j,) = [
-                    j
-                    for j, (other, back) in seals.items()
-                    if i != j and other[:t] == seq and back[t - 1] == own[:k]
-                ]
-            else:
-                j = seq[0]
-                old = authors.get(j, ())
-                assert old[:t] == seq[: len(old)]
-                if len(old) < t:
-                    authors[j] = seq
-            graph[i].add(j)
+    authors, known = pair.pool(books)
+    graph = {i: set(row) for i, row in known.items()}
+    for i, row in known.items():
+        for j in row:
             graph.setdefault(j, set()).add(i)
-    assert len(graph) == 20
-    a, b = graph.keys() - seals.keys()
+    a, b = graph.keys() - known.keys()
     assert len(graph[a]) == len(graph[b]) == 2
     graph[a].add(b)
     graph[b].add(a)
     assert all(len(n) == 3 for n in graph.values())
     (missing,) = [i for i in (a, b) if len(authors[i]) == 2]
     assert sum(map(len, authors.values())) == 59
-    p = authors[missing][-1]
-    tag = p.q if p.w == 1 else rd.OPP[p.q]
-    options = set()
-    for q, u in product(range(12), repeat=2):
-        x = 1 if u in rd.NEAR[tag] else -1
-        y = 1 if u in rd.NEAR[q] else -1
-        options.add(law.Page(x, q, y, x * y))
+    options = [page for page, _ in pair.forecast(books)["possible_pages"]]
     layers = [{h: set(books[h]) for h in w.PATCH}]
     for _ in range(2):
         layers.append(

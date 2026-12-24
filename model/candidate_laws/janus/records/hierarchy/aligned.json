@@ -1,0 +1,81 @@
+{
+  "author": 0,
+  "by_verdict_and_net": {
+    "+++/0": {
+      "a0": 32000,
+      "b0": 0
+    },
+    "+++/3": {
+      "a0": 32000,
+      "b0": 0
+    }
+  },
+  "different_journals": 8,
+  "example": null,
+  "histogram_moments": [
+    [
+      64000,
+      0
+    ],
+    [
+      64000,
+      0
+    ],
+    [
+      64000,
+      0
+    ],
+    [
+      64000,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "mass_format": "(a + b sqrt(5))/64000, suffix 1 means three distinct",
+  "net_distinct_summary": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      4
+    ]
+  ],
+  "opening": 0,
+  "paired_tapes": 0,
+  "receiver": 19,
+  "requests": [
+    0,
+    0,
+    0
+  ],
+  "runs": 1728,
+  "screen": 20,
+  "seed": 321,
+  "tapes_by_distinct": {
+    "0": 1728
+  },
+  "total": {
+    "a0": 64000,
+    "b0": 0
+  },
+  "version": 9
+}

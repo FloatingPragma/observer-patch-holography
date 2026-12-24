@@ -8,13 +8,8 @@ from .readings import decode, distance, HERE
 from ...hinge.screen import Screen
 
 
-def embedding(case):
-    g = decode(case["seals"])
-    d = distance(g)
-    T = len(case["arrivals"][0]) + 3
-    n = len(g)
-    assert all(len(a) == T - 3 for a in case["arrivals"])
-    graph = [[] for _ in range(T * n)]
+def dependencies(g, T):
+    """Directed reply, receipt and collection dependencies in home-major order."""
     for h, row in enumerate(g):
         for t in range(1, T + 1):
             a = h * T + t - 1
@@ -25,10 +20,25 @@ def embedding(case):
             else:
                 following = []
             for b in following:
-                diff = b % T - a % T
-                assert diff > 0
-                graph[a].append((b, diff))
-                graph[b].append((a, diff))
+                yield a, b
+
+
+def embedding(case, *, past=None):
+    g = decode(case["seals"])
+    d = distance(g)
+    n = len(g)
+    T = 4 + max(d[0].values())
+    assert len(case["arrivals"]) == n
+    for h, batches in enumerate(case["arrivals"]):
+        assert len(batches) == T - 3 == 1 + max(d[h].values())
+        for r, batch in enumerate(batches):
+            assert sorted(batch) == [i for i in range(n) if d[h][i] == r]
+    graph = [[] for _ in range(T * n)]
+    for a, b in dependencies(g, T):
+        diff = b % T - a % T
+        assert diff > 0
+        graph[a].append((b, diff))
+        graph[b].append((a, diff))
     totals = Counter()
     min_gap = T * 100
 
@@ -59,7 +69,10 @@ def embedding(case):
             if v < u or (v == u and j <= i):
                 continue
             delta = v - u
-            if smaller(i, u + 1, j, v + 1):
+            ordered = smaller(i, u + 1, j, v + 1)
+            if past is not None:
+                assert ordered == bool(past[b] & (1 << a))
+            if ordered:
                 assert span == delta
                 gap = delta * (T + 2) - span * (T + 1)
                 totals["ordered"] += 1

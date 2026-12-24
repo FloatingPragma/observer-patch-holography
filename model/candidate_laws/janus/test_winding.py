@@ -105,3 +105,53 @@ def test_opening_counts_and_orientations(reverse):
     for loop in w.LOOPS:
         for i, j in w.edges(loop):
             assert w.count(a[i], b[j]) == -w.count(b[j], a[i])
+
+
+def test_interval_with_reference_reader():
+    from .fields import pair, cores
+
+    saved = json.loads((law.RECORDS / "pair.json").read_text())["original"]
+
+    def table(v):
+        return {
+            int(h): pair.commands(
+                page for i in log[v - 6] for page in saved["seals"][i][0]
+            )
+            for h, log in saved["patch_collections"].items()
+        }
+
+    assert w.LOOPS == pair.LOOPS
+    a, b = table(6), table(7)
+    for k, t in enumerate((516, 517, 518)):
+        commands = [
+            tuple(
+                tuple((1000 - t) * x + t * y for x, y in zip(p, q, strict=True))
+                for p, q in zip(a[i], b[i], strict=True)
+            )
+            for i in pair.LOOPS[1]
+        ]
+        counts = cores.possible_counts(commands)
+        assert counts == set(map(tuple, OBSERVED["interval"]["peak"][k]))
+
+
+@pytest.mark.parametrize("reverse", (False, True))
+def test_forecast_every_last_input(reverse):
+    start = law.opening(20, 1044)
+    if reverse:
+        start = trial.flip(start, 2, 2)
+    _, logs, _, _ = law.run(0, start)
+    prefix = {h: logs[h][2] for h in w.PATCH}
+    answer, options = trial.forecast(prefix)
+    predicted = dict(options)
+    p, slots = start[19]
+    seen = set()
+    for q, u in product(network.ports, repeat=2):
+        changed = (*start[:19], (p, (*slots[:2], (q, u))))
+        _, books, _, _ = law.run(0, changed, order=2)
+        assert all(books[h][2] == prefix[h] for h in prefix)
+        page = books[0][-1][19][0][2]
+        seen.add(page)
+        assert [
+            {h: trial.command(books[h][v]) for h in prefix} for v in (2, 3, 4)
+        ] == predicted[page]
+    assert len(seen) == answer["options"]
