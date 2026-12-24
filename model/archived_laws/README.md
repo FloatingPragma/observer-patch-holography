@@ -20,7 +20,7 @@ The five packages in the table, [Rays](#rays-marked-laps), [Return Vote](#return
 
 [Law](return_vote/README.md) · [Scorecard](return_vote/SCORECARD.md) · [Original release](https://github.com/FloatingPragma/observer-patch-holography/tree/3341aed7f95614df7cb30467a2765583c32fd956/model/candidate_laws/return_vote)
 
-Two proposals choose a port and two signs at each directed contact. Votes travel around a corner, reversing on a disagreement. A reversal on return or a tied total restarts the corner. The resulting agreement, calibrated continuous response and constrained entropy minimum are documented on 20 and 80 homes. The [pentagon test](return_vote/QUANTUM.md) separates a new sharp measurement from any reading of the completed journal. [Fold](../candidate_laws/fold/README.md) retains the directions needed to compare different settings, at the cost of supplying a preparation and measurement schedule. These candidates have separate evidence.
+Two proposals choose a port and two signs at each directed contact. Votes travel around a corner, reversing on a disagreement. A reversal on return or a tied total restarts the corner. The resulting agreement, calibrated continuous response and constrained entropy minimum are documented on 20 and 80 homes. The [pentagon test](return_vote/QUANTUM.md) separates a new sharp measurement from any reading of the completed journal. [Fold](fold/README.md) retains the directions needed to compare different settings, at the cost of supplying a preparation and measurement schedule. These candidates have separate evidence.
 
 #### Experiments on the pentagon measurement
 
@@ -35,6 +35,34 @@ The [ordinary forecast](return_vote/corner_spectrum/README.md) predicts the fift
 On a prescribed lap around a vertex, two neighbours select the proposal with the larger absolute projection on the question axis. They agree on a word and pass twelve signs to the next contact, which uses one and replaces the pattern. On the 0, 1, 0 return, observers 9 and 36 can compare the endpoints before the middle answer arrives. The predicted agreement is three in five. Reusing the original pattern gives certainty. The [measured returns](rays/records/returns.json) and [entropy proof](rays/A3.md) preserve this distinction on the marked protocol with its declared crossing reference.
 
 Rays provides a comparison for [Return Vote](return_vote/README.md). The marked preparation supplies the questions and starting contacts. With one input and only the twelve successor directions, a detector blind to the opening label [cannot realize every required quantum measurement](rays/EFFECTS.md). The [causal orders](rays/geometry/CAUSET.md) admit both 2+1D and 3+1D fits.
+
+### Hinge
+
+[Law](hinge/README.md) · [Scorecard](hinge/SCORECARD.md) · [Larger screens](hinge/SPHERES.md)
+
+Archived on 24 December 2026. Local repair clears every failed corner vote, so a settled sphere keeps no defect, and the free wave that follows spreads: [no core of the signal translates](hinge/packet_clock/MOTION.md) on the regular part of the screen, and the waves that stay are [fixed to the twelve five-cell corners](hinge/SPHERES.md). No excitation that moves after release has been shown on Hinge or on the six experiments below. Their records and proofs keep their stated scope.
+
+[Hinge](hinge/README.md) keeps one sign on every link between neighbouring cells. Local repair settles the vote of every corner, each repair leaves a count, and the counts start a reversible wave. A signed check between two cells gives the probabilities of quantum measurement on the tested questions; that check is a rule of the law and has not been derived from the repair. The settlement and the wave run on screens up to millions of cells. The vote of a six-cell corner is undecided and changes the wave. A particle that moves after release, calibrated time and a source of gravity are open. [Scorecard](hinge/SCORECARD.md) · [Larger screens](hinge/SPHERES.md)
+
+[Hinge Return](hinge_return/README.md) tests one change to the free wave. Each reversal leaves a word at the home. Neighbours recover a delayed response even with one faulty report. The delay depends on the signal, so it cannot by itself calibrate elapsed time. [Experiment scorecard](hinge_return/SCORECARD.md)
+
+[Hinge Turn](hinge_turn/README.md) retains two lane differences in cyclic order. Two observer groups predict later readings in two separate regions. Four smooth frequency minima appear in the prepared field. Their curvature disagrees with using the same speed as the signal through zero. [Experiment scorecard](hinge_turn/SCORECARD.md)
+
+[Hinge Corners](hinge_corners/README.md) exchanges the readings of the three corners across a side. The same spatial comparison predicts sums and differences on regular patches. The lowest contrast frequency is visible on three spheres. Its spatial profile stays fixed. [Experiment scorecard](hinge_corners/SCORECARD.md)
+
+[Hinge Pairs](hinge_pairs/README.md) keeps two words per repair at each corner. One coefficient predicts both local and travelling signals. A single home reads two phases whose rates change by different factors. [Spatial comparisons](hinge_pairs/BALANCE.md) separate two patterns with equal frequencies. [Distant receivers](hinge_pairs/REMOTE.md) predict a threshold whose [phase slope](hinge_pairs/SPEED.md) differs from that of the sum. In a [survey of switches](hinge_pairs/SURVEY.md) the two panels recover the same placement frequencies. Their three-dimensional mean position loses information. [Six internal numbers](hinge_pairs/MEMORY.md) per home suffice for the packet replies. [Experiment scorecard](hinge_pairs/SCORECARD.md)
+
+[Hinge Ratio](hinge_ratio/README.md) lets a passing signal change how much of a second signal gets through. Earlier transfers predict the delayed response. The [retained fraction](hinge_ratio/PROBE.md) can fall even as the transmission falls. A [local clock](hinge_ratio/PATCH.md) times the first change. With [one switch among 126](hinge_ratio/FRONT.md), home 63 reads the arrival from its own records and identifies 124 sources at the first alarm. In a rotated follow-up, a later reading resolves the other two. [Experiment scorecard](hinge_ratio/SCORECARD.md)
+
+[Hinge Votes](hinge_votes/README.md) keeps the initial vote at each corner. At home 192 a sum and a difference each [place fourteen more reports](hinge_votes/PHASES.md) after two calibration reports. [Separate homes](hinge_votes/CONTACT.md) agree on a return interval in local readings. [First arrivals](hinge_votes/RAYS.md) follow a six-direction surface rule. [Separate clocks](hinge_votes/RELAY.md) place the later wave despite loss of the local phases. On ordinary openings [two measurements](hinge_votes/BALANCE.md) agree on how the local response changes. On a prepared patch the [first spread](hinge_votes/TRACER.md) gives a contact range and a change of load. Across the sphere the [signs tolerate fewer errors](hinge_votes/CORRECTION.md) than the corner votes. [Experiment scorecard](hinge_votes/SCORECARD.md)
+
+### Fold
+
+[Law](fold/README.md) · [Scorecard](fold/SCORECARD.md) · [Measurements](fold/EXPERIMENTS.md)
+
+Archived on 24 December 2026. Fold answers registered questions on a prepared apparatus. Its scorecard leaves particles, currents and free evolution open: no localized excitation has been followed through unscheduled motion. Janus reuses its marked frames and installed actuator through the original import path.
+
+[Fold](fold/README.md) makes a shared sign from two random lines. Earlier comparisons constrain what the same observers can answer next. On two seams they can jointly read two parities that a randomized choice of separate final readings cannot reproduce. The experiment supplies the preparation and the settings. [Scorecard](fold/SCORECARD.md) · [Measurements](fold/EXPERIMENTS.md) · [Lean proofs](fold/lean/README.md)
 
 ### Double Check
 

@@ -16,27 +16,11 @@
 
 [Spindle scorecard](unison_spindle/SCORECARD.md) · [Loom control](unison_loom/SCORECARD.md)
 
-### Leading research candidate · Hinge
+### Leading research candidate · Janus
 
-[Hinge](hinge/README.md) keeps one sign on every link between neighbouring cells. Local repair settles the vote of every corner, each repair leaves a count, and the counts start a reversible wave. A signed check between two cells gives the probabilities of quantum measurement on the tested questions; that check is a rule of the law and has not been derived from the repair. The settlement and the wave run on screens up to millions of cells. The vote of a six-cell corner is undecided and changes the wave. A particle that moves after release, calibrated time and a source of gravity are open. [Scorecard](hinge/SCORECARD.md) · [Larger screens](hinge/SPHERES.md)
+[Janus](janus/README.md) sends two signs to a neighbour who compares them and returns a decision. A qubit predicts the full new page on the twelve directions. A [direct calculation](janus/DIRECT.md) recovers the same signed journals as local repair. The [order and field tests](janus/FIELDS.md) give a curved 3+1D realization of the finite order and a classical field of arriving records. Early neighbour memory, the full quantum measurement rule and an excitation that moves after release remain open. [Scorecard](janus/SCORECARD.md)
 
-[Hinge Return](hinge_return/README.md) tests one change to the free wave. Each reversal leaves a word at the home. Neighbours recover a delayed response even with one faulty report. The delay depends on the signal, so it cannot by itself calibrate elapsed time. [Experiment scorecard](hinge_return/SCORECARD.md)
-
-[Hinge Turn](hinge_turn/README.md) retains two lane differences in cyclic order. Two observer groups predict later readings in two separate regions. Four smooth frequency minima appear in the prepared field. Their curvature disagrees with using the same speed as the signal through zero. [Experiment scorecard](hinge_turn/SCORECARD.md)
-
-[Hinge Corners](hinge_corners/README.md) exchanges the readings of the three corners across a side. The same spatial comparison predicts sums and differences on regular patches. The lowest contrast frequency is visible on three spheres. Its spatial profile stays fixed. [Experiment scorecard](hinge_corners/SCORECARD.md)
-
-[Hinge Pairs](hinge_pairs/README.md) keeps two words per repair at each corner. One coefficient predicts both local and travelling signals. A single home reads two phases whose rates change by different factors. [Spatial comparisons](hinge_pairs/BALANCE.md) separate two patterns with equal frequencies. [Distant receivers](hinge_pairs/REMOTE.md) predict a threshold whose [phase slope](hinge_pairs/SPEED.md) differs from that of the sum. In a [survey of switches](hinge_pairs/SURVEY.md) the two panels recover the same placement frequencies. Their three-dimensional mean position loses information. [Six internal numbers](hinge_pairs/MEMORY.md) per home suffice for the packet replies. [Experiment scorecard](hinge_pairs/SCORECARD.md)
-
-[Hinge Ratio](hinge_ratio/README.md) lets a passing signal change how much of a second signal gets through. Earlier transfers predict the delayed response. The [retained fraction](hinge_ratio/PROBE.md) can fall even as the transmission falls. A [local clock](hinge_ratio/PATCH.md) times the first change. With [one switch among 126](hinge_ratio/FRONT.md), home 63 reads the arrival from its own records and identifies 124 sources at the first alarm. In a rotated follow-up, a later reading resolves the other two. [Experiment scorecard](hinge_ratio/SCORECARD.md)
-
-[Hinge Votes](hinge_votes/README.md) keeps the initial vote at each corner. At home 192 a sum and a difference each [place fourteen more reports](hinge_votes/PHASES.md) after two calibration reports. [Separate homes](hinge_votes/CONTACT.md) agree on a return interval in local readings. [First arrivals](hinge_votes/RAYS.md) follow a six-direction surface rule. [Separate clocks](hinge_votes/RELAY.md) place the later wave despite loss of the local phases. On ordinary openings [two measurements](hinge_votes/BALANCE.md) agree on how the local response changes. On a prepared patch the [first spread](hinge_votes/TRACER.md) gives a contact range and a change of load. Across the sphere the [signs tolerate fewer errors](hinge_votes/CORRECTION.md) than the corner votes. [Experiment scorecard](hinge_votes/SCORECARD.md)
-
-### Leading research candidate · Fold
-
-[Fold](fold/README.md) makes a shared sign from two random lines. Earlier comparisons constrain what the same observers can answer next. On two seams they can jointly read two parities that a randomized choice of separate final readings cannot reproduce. The experiment supplies the preparation and the settings. [Return Vote](../archived_laws/return_vote/README.md) retains the stronger autonomous start. [Scorecard](fold/SCORECARD.md) · [Measurements](fold/EXPERIMENTS.md) · [Lean proofs](fold/lean/README.md)
-
-The [archive](../archived_laws/README.md) preserves earlier laws, their scorecards and reproducible comparisons. Among them are [Double Check](../archived_laws/README.md#double-check), [Spindle Projection](../archived_laws/README.md#spindle-projection) and [Spindle Contest](../archived_laws/README.md#spindle-contest).
+The [archive](../archived_laws/README.md) preserves earlier laws, their scorecards and reproducible comparisons. Among them are [Hinge](../archived_laws/README.md#hinge), [Fold](../archived_laws/README.md#fold), [Double Check](../archived_laws/README.md#double-check), [Spindle Projection](../archived_laws/README.md#spindle-projection) and [Spindle Contest](../archived_laws/README.md#spindle-contest).
 
 ## Criteria for one law
 
