@@ -29,3 +29,7 @@ $$
 $$
 
 Compare the prediction independently using outward slot 2. Require both choices to work for every basis launch and on 16 further launches. Take those launches from the 16 ordinary 20-home bookings. Include quiet and the three neighbours of home 0 together to check indistinguishability from within the patch's own products. Repeat the basis with a single opening mark at home 0 as a scope control. Start at 14581000 for parents and 14582000 for children. Distinguish the launch and responses from the opening. Use no scheduler information and leave the elapsed time comparison open.
+
+### Use the opening to read nonuniform patches
+
+After the marked control, switch to a linear calculation based on all the opening comparisons already delivered to the four children. Require all five parent positions to be identifiable even if some launch bits remain ambiguous. Check this by elimination for every opening up to a common reversal. Check the rotation that carries the proof to each patch. Compare separately with full settlements. Use fresh child runs from 14583000 with the exact products of the 16 ordinary parent openings and launches copied four ways. Supply only each patch's own books to the reader. Test whether the 16 ordinary child openings themselves satisfy the copy condition.
