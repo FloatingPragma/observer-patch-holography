@@ -105,6 +105,31 @@ For $j=2$ through $8$ all 26,649 predicted words agreed with the 48-bit detector
 
 A finish means agreement through all nine ratios, each with a certified half width below $10^{-6}$. At 48 bits every early stop was due to interval width. At Level 3 this happened after six readings in each release. The [counts](balance.json) keep all stopping lengths. The 96-bit follow-up reuses the same preparations. This measures the cost of the chosen procedure. It gives no minimum resolution for other readers.
 
+## A case where one more bit is necessary and sufficient
+
+[Reserved comparison](BALANCE_PLAN.md) · [Enumeration](parity.py) · [Two openings and digests](parity.json)
+
+The completed histories above do not extend to every preparation. Set every initial vote positive so $q=(2,2,2)$ throughout. Use home zero on Level 0. Keep $q$, the first two incoming sums and the first two response directions with their signs. The following two preparations have *exactly the same data* for this reader. The switch addresses refer to the settled signs reconstructed from the first reports of pilot 14130423.
+
+| Homes switched | One incoming row at group two | Both successive sums | Signs of the two uniform responses | $s_2$ |
+| --- | --- | --- | --- | ---: |
+| 1 | $(6,6,6)/5$ | $6,18/5$ | $+,+$ | $149/125$ |
+| 1, 6, 7 | $(-2,14,6)/5$ | $6,18/5$ | $+,+$ | $181/125$ |
+
+Even exact directions cannot identify the second ratio here. **One extra bit suffices for the entire unmarked sector at group two.** Ask whether an odd number of the three incoming words in one row are negative.
+
+To prove this, write $b_k$ for the three incoming signs, $a=\sum b_k$ and $a_k$ for the sign sum at neighbour $k$. The first ratio is one, $Kq=0$, and $Z_1$ has every entry $4a/5$. The second incoming words in each row are $2+4b_k a_k/5$. The return sign contributes $-1$ to $b_k a_k$. Thus the three possible words are $-2/5,6/5,14/5$.
+
+Let $l,h$ count the lowest and highest words. The second row sum is $(18+8(h-l))/5$. Given $h-l$, changing $l$ by two would change $h+l$ by four, impossible in three places. The parity therefore fixes both counts. The first sum gives $2a$. With $I$ the sum of squares of the three recovered incoming words, the outgoing square per row is $\sum_k(4a/5-2b_k)^2=12-32a^2/25$. Hence
+
+$
+s_2=1+\big(I-12+32a^2/25\big)/20 .
+$
+
+This proves sufficiency without checking a later response. The two openings prove the worst-case lower bound for this particular choice of retained readings. The full incoming records already contain the bit. There is no claim of correction of a false parity bit, or of sufficiency for later groups.
+
+The [enumeration](parity.py) switches subsets of the three neighbours and six distinct next neighbours, preserving every corner vote. It settles the complete sphere for each pattern and compares three deliveries with an unrounded replay. The nine sign choices occur in all 512 combinations. They yield 28 distinct records for the reduced reader, of which 12 admit two balances. None remain ambiguous with the bit. At 48 fractional bits the signs agree, and each sum rounds uniquely to the known grid of fifths. The [digest](parity.json) covers the newline-terminated hexadecimal execution digests in binary subset order with the listed addresses, starting with the empty subset. The example rows in that file are in fifths.
+
 ## Error control and replay
 
 Use the [execution bound](../hinge_ratio/PATCH.md) and require the detector bin to agree at both ends of each enclosure. The [second implementation](kernel.py) checks every routed word. Use 112 fractional bits in the execution for the 48-bit detector and 176 for the 96-bit detector. Require the finer execution to reproduce every 48-bit word. Use exact launch integers and enclose each later word by half a detector bin. Propagate intervals with Arb. Each predicted word must have radius below $10^{-9}$ and overlap the measured interval.
@@ -113,5 +138,6 @@ For the determinant test add $(17,-4,9)$ at a recipient after delivery. Rotate t
 
 ~~~sh
 python -m model.candidate_laws.hinge_votes.balance_trial
-python -m pytest -q model/candidate_laws/hinge_votes/test_balance.py
+python -m model.candidate_laws.hinge_votes.parity
+python -m pytest -q model/candidate_laws/hinge_votes/test_balance.py model/candidate_laws/hinge_votes/test_parity.py
 ~~~

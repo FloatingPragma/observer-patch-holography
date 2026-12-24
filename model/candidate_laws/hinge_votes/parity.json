@@ -1,0 +1,34 @@
+{
+  "pilot": "7812bbde9592c5b32ab23b06fb09e169d8dae88421314ad9b618dd77d6e3fe26",
+  "addresses": [1, 5, 2, 3, 6, 7, 9, 8, 4],
+  "patterns": 512,
+  "sha256": "1ab69e58baeee4645cb1dda2a4dc377f7b3a5645b566a2a3183aae38802e92ff",
+  "books": 28,
+  "ambiguous": 12,
+  "cases": [
+    {
+      "selected": [1],
+      "trace": "33b14e32d66533c8f4a5c68f8ee7cfe82e2b8c053627f46978fd2197d73c7e2a",
+      "words": [6, 6, 6],
+      "key": [
+        "6",
+        "18/5",
+        "1",
+        "1"
+      ],
+      "ratio": "149/125"
+    },
+    {
+      "selected": [1, 6, 7],
+      "trace": "00cdf5d380b2f222140c3d3ae3498ec53f748341837e6ec2513af6050a3d6b4b",
+      "words": [-2, 14, 6],
+      "key": [
+        "6",
+        "18/5",
+        "1",
+        "1"
+      ],
+      "ratio": "181/125"
+    }
+  ]
+}

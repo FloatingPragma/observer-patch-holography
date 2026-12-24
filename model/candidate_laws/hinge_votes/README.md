@@ -19,7 +19,7 @@ $$
 
 3. The first three lanes cross the three contacts with the settled sign of the sender. The common corners match by name and the two remaining corners match each other. Lane three goes to lane four of the next corner. Lane four goes to lane three of the preceding corner with sign reversed. Number lanes from zero. A home can send its next group once it has the three corresponding replies. Fair delivery with ordered contacts gives the same finite prefixes by induction.
 
-The reflection preserves $P$, so repeating it before routing recovers the input. Routing is a signed permutation. Globally the square stays fixed. Locally it changes by the received external square less the sent external square. On ordinary openings, [two readers](BALANCE.md) agree on the changing ratio through nine groups at all 420 homes tested. One balances the squares. The other reads incoming sums and the directions of the common replies. Its interpretation as energy or work remains open.
+The reflection preserves $P$, so repeating it before routing recovers the input. Routing is a signed permutation. Globally the square stays fixed. Locally it changes by the received external square less the sent external square. On ordinary openings, [two readers](BALANCE.md) agree on the changing ratio through nine groups at all 420 homes tested. One balances the squares. The other reads incoming sums and the directions of the common replies. With all opening votes positive, [one extra sign bit](BALANCE.md#a-case-where-one-more-bit-is-necessary-and-sufficient) is necessary in the worst case and sufficient at the second reading. The interpretation of the square as energy or work remains open.
 
 ## 2a · What reaches a reader
 
