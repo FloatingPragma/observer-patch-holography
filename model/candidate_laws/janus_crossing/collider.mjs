@@ -58,10 +58,10 @@ function relay(history,sites) {
   return odd?-1:1;
 }
 
-function play(level,key,bookings) {
+function play(level,key,bookings,record=saved[key+level]??saved[key]) {
   const {n,across,back}=screen(false,level);
   const homes=Array.from({length:n},(_,i)=>i);
-  const hash=sha(),record=saved[key+level]??saved[key];
+  const hash=sha();
   assert.equal(bookings.length,record.count);
   let sample;
   for (const [i,[opening,launch,reflector,dwell]] of bookings.entries()) {
@@ -224,3 +224,26 @@ for(const change of [-1,3]) for(const mask of patterns) {
 for(const mask of patterns.slice(0,4)) pair(mask,7);
 play(1,"paired",probes);
 play(1,"free",Array.from({length:24},()=>[]));
+
+// Correlation experiment. The twins use the first calibration tape again.
+const contrast=load("contrast.json");
+for (const [arm,{calibration,test,twins}] of contrast.entries()) {
+  const change=arm?166064215997666033664n:0n;
+  const launch=a=>{
+    const x=plain.map((_,i)=>((a>>BigInt(i))&1n)?-1:1);
+    const y=x.map((v,i)=>((i%4===3 && i!==3)!==Boolean((change>>BigInt(i))&1n))?-v:v);
+    return [plain,[x,y]];
+  };
+  const mixtures=Array.from({length:32},(_,i)=>{
+    const digest=sha().update("Crossing contrast "+i).digest("hex");
+    let a=BigInt("0x"+digest.slice(-20));
+    for (const [k,j] of [74n,76n].entries()) {
+      if ((i>>k)&1) a|=1n<<j;
+      else a&=~(1n<<j);
+    }
+    return launch(a);
+  });
+  play(1,"calibration",plain.map((_,i)=>launch(1n<<BigInt(i))),calibration);
+  play(1,"mixtures",mixtures,test);
+  for(const record of twins) play(1,"ambiguity",[launch(1n^BigInt(record.scores.flip))],record);
+}
