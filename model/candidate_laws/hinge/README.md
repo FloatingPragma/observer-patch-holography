@@ -53,7 +53,7 @@ The settlement and the wave of this folder reproduce the 20-cell reference run w
 
 ## Scope of the signed run
 
-The [20-cell record](records/reference_20.json) and [replay](test_hinge.py) cover the opening, repair and wave. The team's separate signed history has SHA-256 `b3efb4327560bc85510ca506ca1e7c073740f22f8bcc2d1736d9e0156dc6ff7c`. Its files and readers are absent here. Statements about delayed questions, issued write numbers and the event chart in the [scorecard](SCORECARD.md) retain the team's reported grades. They await independent replay. The [memory calculation](memory.py) checks probabilities given the update. The refined experiments use the repair and wave alone.
+The [20-cell record](records/reference_20.json) and [replay](test_hinge.py) cover the opening, repair and wave. The [four issued histories](issued/README.md) cover the two signed preparations and their controls. The [verifier](issued/verify.py) checks the expanded archive against SHA-256 `b3efb4327560bc85510ca506ca1e7c073740f22f8bcc2d1736d9e0156dc6ff7c`. The [event chart](geometry/causal/README.md) uses the order of the shared writes. The [memory calculation](memory.py) checks probabilities given the update. The refined experiments use the repair and wave alone.
 
 ## Run it
 
