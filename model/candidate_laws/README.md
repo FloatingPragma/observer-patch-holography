@@ -16,6 +16,10 @@ We are looking for the final repair law: the unifying law with which observers r
 
 The [archive](../archived_laws/README.md) preserves earlier laws, including the earlier reference candidates, with their scorecards and reproducible comparisons.
 
+### Two experiments on Janus
+
+[Janus Exchange](janus_exchange/README.md) tests whether the next answer can move to another home after release. [Janus Pair](janus_pair/README.md) preserves one comparison through changes of question. [The price of protection](janus_pair/MIXTURE.md) is that a joint detector distinguishes preparations that give identical single replies. The protected sign has a classical transport law. Particle identity and proper duration remain open.
+
 ## Criteria for one law
 
 A law that assumes the Born rule or prescribes the quantum update after a measurement can test their consequences. It remains incomplete until it explains why those rules follow from repair. A programmed gauge action, a supplied metric and an imposed Einstein equation leave the corresponding derivations open. No current law closes all four chains on one construction.
