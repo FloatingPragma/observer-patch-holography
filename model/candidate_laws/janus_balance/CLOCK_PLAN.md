@@ -45,3 +45,13 @@ Encode a mark by the opposite port on both outlet tags, leaving the decision wei
 Use offsets 0 and 1, with 160 complete books each. Start at seed 14203000 and advance by 160 per block, trying both offsets before changing arm. Cycle work orders. Retain every page. For each of the three ordered marks read four events locally, the send, relay arrival, reflection and sender return. Use the sign of the preceding reset to compensate each decision. Give the decoder just those sign totals pooled over ten pairs, with no page number, wire delay or source input. Admit counts from 0 to 5 compatible with both sign means using simultaneous 95 percent Hoeffding bounds for 72 means, assuming a stable event count per cohort. Check whether a mixture of counts can still fit.
 
 Reserve the third mark for a check of the first two clock matches. Predict that prompt and delayed reflection agree on the affine clock comparison and that the extra turn fails it. Test whether subtracting the measured dwell using the clock transfer restores the first round trip for the held mark. Keep the remaining ambiguity in flight, processing and readout time explicit. Check whether the detector events have counterparts independent of the delivery protocol.
+
+### A check without assuming one count across repetitions
+
+The two offsets separated all deterministic counts. They still allow nearby mixtures. Use six new cohorts per arm, one whole book offset for each count from zero to five. Fix the following compensation targets before the new runs, ordered by sender launch, relay receipt, relay reply and sender return.
+
+* Prompt marks give (0,1,1,2), (1,2,2,3) and (2,3,3,4).
+* Added dwell gives (0,1,1,2), (1,2,3,4) and (2,3,4,5).
+* Extra turn gives (0,1,1,2), (1,2,2,3) and (2,4,4,4).
+
+To improve the worst discrimination of counts up to five, apply the same detector word twice per movement and twice per offset, including the deliberate extra turn. This changes only the reader. The schedule, marks and controls cannot use any measured detector sign. Require the same latent count law across offsets. Use 160 complete books per offset per arm, 10 pairs per book, with seeds from 14205000, offset varying first. Reconstruct from the actual receipts and audit independently. Test for zero adverse outcomes at each compensated target. If none occur, bound mismatch under a distribution of event counts by inverting the probability of zero adverse readings with error probability 0.05 divided by 36. Report limits on the support, the count law, independence and any extension to joint paths.
