@@ -4,7 +4,7 @@ Can a home undo an incomplete answer before it knows the next question? **It can
 
 This is an experimental memory rule for the [Janus Balance](../janus_balance/README.md) switch. The reference law is [Janus](../janus/README.md). Its three sharp replies are unchanged. The final law remains open.
 
-[Plan](PLAN.md) · [Scorecard](SCORECARD.md) · [Exact calculation](certificate.py) · [Replay](#replay)
+[Plan](PLAN.md) · [Scorecard](SCORECARD.md) · [Reversible phase](LOOPS.md) · [Exact calculation](certificate.py) · [Replay](#replay)
 
 ## 1 · What the home retains
 
@@ -17,6 +17,8 @@ Only earlier local records affect a new reply. Every home also receives the open
 * The [score calculation](DERIVATION.md) asks how accurately the home can answer a later, independently chosen question after one partial reply. It uses only the native poles and a five-port ring. The optimal mean aligned accuracy is 96.48 percent. The signed reset on that same weak reply gives 57.45 percent.
 * The [reversal calculation](SYMMETRY.md) replaces the score and the bound on squared contrasts with explicit tests. Keep the two pole preparations, balance a ring against the axis and undo opposite answers. These leave a free turn. Registering the two adjacent ports fixes it. A fifth turn passes the reversal test and fails the withheld comparison.
 * Repeating the weak question gives a reversal on two fifths of all trials. A second detector optimized to announce recovery succeeds more often. It loses more information when it fails. The better choice depends on what the observer wants to predict.
+
+Six native weak comparisons also give a [conditional rotation](LOOPS.md). Reversing the order changes the sign product on return. Only 664 of 40,960 trials return, and the proof limits how often longer sequences can do so.
 
 **Scope of the correction.** On announced success the later probability table returns exactly. An individual random sign need never repeat. The device retains information beyond the early weak reply, which distinguishes this experiment from [transfer by a message](../janus_balance/TRANSFER.md). A classical computation suffices to realize it. The result gives no evidence yet for a protected quantum state shared across homes.
 

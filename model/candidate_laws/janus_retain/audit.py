@@ -29,7 +29,18 @@ def expected(p, q, signs, i, weak, correct=False):
     e = p if not signs else network.pole(q, signs[-1])
     if correct and len(signs) == 2 and sum(signs) != 0:
         return balance.JOINT, menu.sharp(i)
-    y = coordinate(p, q, signs, e)
+    return from_contrasts(
+        e,
+        i,
+        weak,
+        lambda k: coordinate(p, q, signs, k),
+        signs[0] if correct and len(signs) == 1 else None,
+    )
+
+
+def from_contrasts(e, i, weak, read, correction=None):
+    """Compile the replay from six projections calculated by a separate reader."""
+    y = read(e)
 
     def projection(k):
         if y == 1:
@@ -43,16 +54,16 @@ def expected(p, q, signs, i, weak, correct=False):
             return 5 * transverse(i) * transverse(k) / 2 - menu.dot(k, i)
 
         def along(s):
-            return menu.dot(e, s) + coordinate(p, q, signs, s)
+            return menu.dot(e, s) + read(s)
 
         return along(k) * along(i) / (1 + y) - menu.dot(k, i)
 
     scale = (ROOT / 5 if weak else Q(1)) / (2 * menu.H)
     load = Q(1) / 2
-    if correct and len(signs) == 1:
+    if correction is not None:
         g = ROOT / 5
         scale = g / ((1 + g) * menu.H)
-        load = (g if signs[0] == 1 else Q(1)) / (1 + g)
+        load = (g if correction == 1 else Q(1)) / (1 + g)
     row = menu.Outlet((i, 1), load, tuple(projection(k) * scale for k in menu.AXES))
     return balance.JOINT, menu.compile_menu((row, menu.remainder([row], (i, -1))))
 
