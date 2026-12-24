@@ -177,6 +177,24 @@ With two rings all 5,760 post-launch predictions matched, including 2,854 active
 
 This comparison supplies the chart, address grouping, patch membership, permitted comparisons and the rule used on the coarser chart. It recovers the predicted product history of an explicitly prepared experiment. A natural relation between levels in one observer's universe remains open.
 
+## 2b · What could change the response of a probe?
+
+The launch calculation gives a constraint for designing a later experiment. It does not show that the added response below occurs in Recall. Fix the opening and one local position. Write $G_i(x)$ for a proposed extra product bit at receiver $i$ relative to Recall for launch $x$. Require three properties.
+
+- Keep every quiet and single launch unchanged.
+- Keep total parity, so the sum of all the extra bits vanishes.
+- For every background, require the extra effect at $i$ of toggling $j$ to equal the effect at $j$ of toggling $i$. In symbols, $\Delta_j G_i=\Delta_i G_j$ with $\Delta_j f(x)=f(x+e_j)+f(x)$.
+
+The last property strengthens the reverse-launch test. It is an instrument requirement for this calculation. A general interacting field need not satisfy it.
+
+**One contact step cannot suffice.** Expand a Boolean function as a sum of square-free monomials over the binary field. This representation is unique by successively evaluating on inputs of increasing support. The first requirement removes the constant and linear terms. For $i\ne j$ the right side of the reciprocity equation is independent of bit $i$. Thus no monomial of $G_i$ involving $j$ can also involve $i$. If a monomial contains both $j$ and $k$, toggling $j$ shows by reciprocity that $G_j$ depends on $k$. A response confined to immediate neighbours would therefore require the triangle $i,j,k$. Neither chart has such a triangle.
+
+**On four participating homes there is only one nonzero choice.** Within an isolated four-home comparison a quadratic term at $i$ involving $j,k$ forces its two partners at $j$ and $k$ with the same coefficient. There is one common coefficient per triple. The possible cubic terms would each occur at just one output, so parity sets them to zero. Each pair of inputs occurs in two triples. Parity equates their coefficients, so all four triple coefficients coincide. With three or fewer homes no pair can have two such contributions.
+
+The nonzero choice flips each output when at least two of the other three inputs are set. Toggling one input changes another home's output exactly when the two remaining inputs differ. The [independent table check](test_source_limit.py) imposes the comparisons directly on every truth-table entry. The solution spaces on one through four homes have dimensions 0, 0, 0 and 1.
+
+A centre and its three neighbours fit within two contact steps. Sum this term over all such groups. For launches at two neighbours of one centre, only their common centre's group contributes, since the two launch sites have exactly one common neighbour and are not adjacent. The extra response is at the centre and the third neighbour. This gives a falsifiable target for an experiment on two simultaneous launches. Actual delivery, persistence under later repairs, calibration and a physical source interpretation would each require further work.
+
 ## Replay
 
 The [receipts](results.json) give starting seed, count, SHA-256 of authored page streams and SHA-256 over the sequence of book digests. Addresses run from zero to one below the home count. The seed increases by one after the listed number of repetitions. Only the matched calculation repeats each seed twice. Each word adds 100,000 to the seed for its [indexed draws](../janus/law.py).
