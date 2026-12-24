@@ -223,10 +223,31 @@ record delivered. The tests run on screens of 20 and 80 cells.
   system. The makers choose how the private reference is drawn, and two of the
   measurements observers can make have no common experiment, so the full
   quantum rule is open. [Proof](#quantum-theory-in-the-records)
+- **A causal set and a curved spacetime.** The records of who read whose
+  record form one causal order, the starting object of causal set theory, and
+  every observer reconstructs it from its own book. On 80 cells its 1,200
+  events fit a curved spacetime with three space dimensions and one time
+  dimension. That spacetime is built to fit the order, other geometries fit
+  too, and a tick has no duration in seconds.
+  [Causal order](model/candidate_laws/janus/FIELDS.md#consensus-order)
+- **A field in the continuum limit.** On finer screens the totals of arriving
+  records approach a Gaussian field on the surface whose correlations are the
+  areas that growing hexagons share, and that field obeys a local equation
+  along six directions. It describes the spread of received information. A
+  quantum field that propagates is open.
+  [Continuum limit](model/candidate_laws/janus/FIELDS.md#continuum-limit)
 - **Particles are what observers can follow.** A particle is a lasting pattern
   that observers can track as it moves and interacts. The repair law has not
   yet produced one that moves after release.
   [Scorecard](model/candidate_laws/janus/SCORECARD.md)
+
+**Where the ideas connect.** The order of the records is a causal set in the
+sense of Bombelli, Lee, Meyer and Sorkin. The law computes with signed bits
+and counts signs over a finite set of directions, which places it beside the
+bit-string physics of H. Pierre Noyes and David McGoveran and Michael
+Manthey's work on distributed computation. One history from every order of
+work is Newman's lemma, the same property that gives causal invariance in the
+Wolfram model.
 
 ### 2. A patch of the surface is a history
 
@@ -364,17 +385,19 @@ The [paper index](paper/README.md) adds the companion papers on
 
 ## What we are working on
 
-**We are looking for one repair law from which quantum measurement, gauge
-symmetry, relativistic 3+1D geometry and Einstein gravity emerge together.** On the repair law,
-observers agree on one history, and the order of their records fits a curved
-3+1D spacetime among other geometries. The makers supply the private
-reference draw behind the quantum odds and the twelve-direction response.
-Clocks, distances, a particle that moves and gravity are open. The [requirements](model/candidate_laws/REQUIREMENTS.md) and
-[default scorecard](model/candidate_laws/SCORECARD.md) track the four
-derivations on one construction. No law has closed all four. The next
-stage for a law that does is to check all 31 OpenWave criteria.
+**The repair law has to give quantum measurement, gauge symmetry,
+relativistic 3+1D geometry and Einstein gravity together.** On the repair
+law, observers agree on one history. The order of their records is a causal
+set that fits a curved 3+1D spacetime among other geometries, and the arrival
+of records has a continuum limit with a local field equation. The makers
+supply the private reference draw behind the quantum odds and the
+twelve-direction response. Clocks, distances, a particle that moves and
+gravity are open. The [requirements](model/candidate_laws/REQUIREMENTS.md) and
+the [scorecard](model/candidate_laws/janus/SCORECARD.md) track the four
+derivations on this law. Once all four close, the next stage is to check all
+31 OpenWave criteria.
 
-[Explore the candidate laws and join the search](model/candidate_laws/README.md)
+[Read the repair law and its scorecard](model/candidate_laws/janus/README.md)
 
 ## Where things are
 
