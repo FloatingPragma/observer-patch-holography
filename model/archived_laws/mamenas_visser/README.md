@@ -1,6 +1,6 @@
 # Mamenas-Visser law
 
-[Current collection](../../candidate_laws/README.md) · [Replay and historical dependencies](../../RESTORED.md) · [Scorecard](SCORECARD.md)
+[Current collection](../../candidate_laws/README.md) · [Scorecard](SCORECARD.md)
 
 **Piotr Mamenas and Maarten Visser discovered the Mamenas-Visser law.** A port on the 12-port cell can retain a public yes-or-no sector record while a phase inside that sector turns. In the combined clock, observers compare Interval Echo’s count of accepted repairs with an independent measurement of that phase at reunion. RER registers Mamenas-Visser as an experimental candidate. Interval Echo is the active candidate. [Specification](SPEC.md) · [Executable law](candidate.py) · [Scorecard](SCORECARD.md) · [Candidate register](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/CANDIDATE.md)
 
@@ -70,7 +70,7 @@ Run from the RER root. The package name is `mamenas_visser`. The saved records a
 python -c 'from model.candidate_laws.mamenas_visser import candidate; candidate.run(["--shots", "32"])'
 ```
 
-Use the [original checkout](../../RESTORED.md#reproducing-a-historical-comparison) for the historical comparisons below.
+Use the [checkout of 17 December](https://github.com/FloatingPragma/observer-patch-holography/tree/archive-2026-12-17) for the historical comparisons below.
 
 ```sh
 python -m model.experiments.mamenas_visser_defect_catalogue --inventory

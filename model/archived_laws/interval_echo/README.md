@@ -1,6 +1,6 @@
 # Interval Echo
 
-[Current collection](../../candidate_laws/README.md) · [Replay and historical dependencies](../../RESTORED.md) · [Scorecard](SCORECARD.md)
+[Current collection](../../candidate_laws/README.md) · [Scorecard](SCORECARD.md)
 
 The OpenWave evidence archive includes free particle persistence, a test of the same pair's colour response, and matter-wave experiments with blank and written seam memories. The research note gives the simulated patch records, controls and headless replay. [Rows 4 and 30](openwave/README.md) · [Evidence bundle](openwave/interval_echo_evidence.zip)
 
@@ -100,7 +100,7 @@ On a unit-filled host with every seam blank, the two circular orientations of a 
 
 ## Reproduce or inspect
 
-Run the archived adapter from the repository root. The [replay guide](../../RESTORED.md) identifies the checkout for the older comparisons. The default command `python -m model` selects Spindle.
+Run the archived adapter from the repository root. The older comparisons need the [checkout of 17 December](https://github.com/FloatingPragma/observer-patch-holography/tree/archive-2026-12-17). The default command `python -m model` selects Spindle.
 
 ```sh
 python -c 'from model.candidate_laws.interval_echo import candidate; raise SystemExit(candidate.run([]))'
