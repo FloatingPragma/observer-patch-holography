@@ -17,3 +17,9 @@ Align to the latest starting home in each patch. Give the phase reader just the 
 The first run stopped at the first mask lookup. The ten-author vector lies within four contacts. Its companion needs four more homes at distance five from each centre. Thus the original two-channel test on the unaugmented patches is undefined.
 
 Keep the two radius four patches for a separate, one-channel check. Give the detector four consecutive first components and check the fifth. For the planned two-channel comparison, add only 40, 41, 48, 50 to the patch around 0 and 53, 54, 65, 66 to the patch around 58. These two extended patches of 33 remain disjoint. Make both comparisons on every planned start with the same offsets. Keep every rejection and score the aligned and unaligned controls separately.
+
+## Resolving ambiguity around cycles
+
+The original reader rejected 8 and 6 paired windows and 8 and 5 single windows for ambiguous links. Retain the complete initial counts. Try a second rule on the same data, then test on 64 new Echo starts at seed 14389000. Set the same hidden offsets by index within this new series.
+
+Keep the links with a single reciprocal match. Require them to span the patch and agree on every offset difference. For each ambiguous link require a unique pair of lags compatible with that difference and unused incoming streams. Reject any remaining tie or inconsistency. Keep the same three question triples and the same withheld sign forecasts. Expect all accepted windows to align and predict exactly. Report coverage separately. Verify all new authored words independently with the Collider.
