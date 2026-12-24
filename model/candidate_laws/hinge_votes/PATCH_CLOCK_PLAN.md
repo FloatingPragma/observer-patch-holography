@@ -1,6 +1,6 @@
 # Does the correction supply motion of a patch clock?
 
-[Hinge Votes](README.md) · [The two clocks](../FRAME.md#what-every-observer-has) · [Correcting the first reports](CORRECTION.md)
+[Hinge Votes](README.md) · [The two clocks](../FRAME.md#the-observer-interface) · [Correcting the first reports](CORRECTION.md)
 
 ## 1 and 2a · What the patch keeps
 

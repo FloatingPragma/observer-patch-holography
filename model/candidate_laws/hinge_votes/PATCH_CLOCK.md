@@ -2,7 +2,7 @@
 
 [Hinge Votes](README.md) · [Plan](PATCH_CLOCK_PLAN.md) · [First reports](CORRECTION.md) · [Calculation](patch_clock.py) · [Counts](patch_clock.json) · [Checks](test_patch_clock.py)
 
-**The full first reports of any fixed set of homes have equal weights on their support under fair independent opening sides.** This remains true when they keep all later answers determined by those reports. On Level 0 home zero alone sees unequal weights. Changing the odds of one corner changes its entropy to first order. Restoring at most three signs removes that entire slope. The [clock of a ball](../FRAME.md#what-every-observer-has) and the final law remain open.
+**The full first reports of any fixed set of homes have equal weights on their support under fair independent opening sides.** This remains true when they keep all later answers determined by those reports. On Level 0 home zero alone sees unequal weights. Changing the odds of one corner changes its entropy to first order. Restoring at most three signs removes that entire slope. The [clock of a ball](../FRAME.md#the-observer-interface) and the final law remain open.
 
 ## 1 · What correction preserves
 
@@ -12,7 +12,7 @@ For any chosen homes let $X$ contain their first reports in full. Their bits hav
 
 At each home the magnitude in row $i$ on side $i$ gives its own $q_i$ because that side touches the corner. The incoming signs fix the outgoing signs by opposition. The two retained entries at row $i$ after the launch are $-q_{i+1}$ and $q_{i-1}$ in some order. A home can therefore compute its next replies from its first report. Repeat inside the set, dropping one outside layer at each reception. In particular a ball of first reports of radius $k$ fixes the centre through group $k+1$. The [checks](test_patch_clock.py) predict the next group at every home on Levels 0 through 2.
 
-Adding these replies gives $(X,f(X))$. Each answer still has the same number of openings. This applies to any deterministic additions that keep $X$ and to lossless correction within its [fault budget](CORRECTION.md). It says nothing about the statistics of the faults. The comparison pools actual delivered first reports at fixed addresses. The law has yet to supply automatic copying of every earlier report to every home in the ball.
+Adding these replies gives $(X,f(X))$. Each answer still has the same number of openings. This applies to any deterministic additions that keep $X$ and to lossless correction within its [fault budget](CORRECTION.md). It says nothing about the statistics of the faults. The comparison pools actual delivered first reports at fixed addresses. A [separate run](INTERFACE.md) implements this copying by local delivery.
 
 ## 2a · What one home forgets
 

@@ -1,0 +1,88 @@
+[
+  {
+    "level": 0,
+    "seed": 14130450,
+    "native_sha256": "99870398e3d516f899c600e9bf25ba53c7f513142ba8facbe1cedd94b23f915b",
+    "counts": {
+      "early": 0,
+      "last": 20,
+      "last_hand": 20,
+      "last_wave_words": 180,
+      "pages": 100,
+      "reversals": 14,
+      "sign_control_miss": 92,
+      "stalls": 28,
+      "unadjusted_miss": 92,
+      "unresolved": 360
+    },
+    "wave_sha256": "764d062e7525005fc0970b8f6445f94e2153fbd636a34c77abcb60b29ee6994c",
+    "pages_sha256": "108baf0939d2776e1b8e21bf36b970defc186aca403734754366942051c0d29f",
+    "terminal_zero": [4030, 730],
+    "versions": [
+      [5, 20]
+    ],
+    "twin": {
+      "switched": 19,
+      "unchanged_through": 3,
+      "next_opposite": [16, 17, 18]
+    }
+  },
+  {
+    "level": 1,
+    "seed": 14130451,
+    "native_sha256": "c7d4ad87b09d9158a3d9be60c537d1aaecc69e951e6a9979e505e0162e134d4b",
+    "counts": {
+      "early": 0,
+      "last": 80,
+      "last_hand": 80,
+      "last_wave_words": 720,
+      "pages": 880,
+      "reversals": 218,
+      "sign_control_miss": 817,
+      "stalls": 198,
+      "unadjusted_miss": 817,
+      "unresolved": 6240
+    },
+    "wave_sha256": "882f4f69d598063a88024d366a7042fa24372355fc4e1b7f224bc60bac3b00b7",
+    "pages_sha256": "569a53fe45332d34357d53c282ca2204b58c1a1cd93d2aec6c082d25aa83f5cd",
+    "terminal_zero": [3692, 1774],
+    "versions": [
+      [11, 80]
+    ],
+    "twin": {
+      "switched": 78,
+      "unchanged_through": 9,
+      "next_opposite": [70, 73, 79]
+    }
+  },
+  {
+    "level": 2,
+    "seed": 14130452,
+    "native_sha256": "e7273bbd0e814abf49f3a333ecfe58a542262aee7d2399db677d15c19fcac673",
+    "counts": {
+      "early": 900,
+      "last": 440,
+      "last_hand": 320,
+      "last_wave_words": 2880,
+      "pages": 6900,
+      "reversals": 3295,
+      "sign_control_miss": 6780,
+      "stalls": 1079,
+      "unadjusted_miss": 6780,
+      "unresolved": 100740
+    },
+    "wave_sha256": "5f42947fde72764c0b77dfca34fc72d80509ffc371317248b1d1c2abc7b036ca",
+    "pages_sha256": "3cbfa5d08ae2b604ee4f38b048684dd669670fad9c02e39057d08d29ee2ecba9",
+    "terminal_zero": [3518, -2098],
+    "versions": [
+      [21, 200],
+      [22, 60],
+      [23, 60]
+    ],
+    "twin": {
+      "switched": 312,
+      "unchanged_through": 21,
+      "next_opposite": [280, 292, 315]
+    }
+  }
+]
