@@ -1,0 +1,26 @@
+[
+  {
+    "first": 14388000, "count": 128,
+    "pages": "564c197799c79bc659bda108b375e5630f3578d8d619ee4d9dc9da19be09c3d1",
+    "strict": {
+      "single": {"patches":[{"ignored":59,"links":4440,"cycles":1080,"nonunit":0,"false_edges":0,"missing_edges":0,"differences":48720,"aligned":120,"perfect":120,"active":81,"correct":81,"ambiguous":8},{"ignored":58,"links":4551,"cycles":1107,"nonunit":0,"false_edges":0,"missing_edges":0,"differences":49938,"aligned":123,"perfect":123,"active":93,"correct":93,"ambiguous":5}],"both":62,"matched":62},
+      "paired": {"patches":[{"ignored":3,"links":4920,"cycles":1080,"nonunit":0,"false_edges":0,"missing_edges":0,"differences":63360,"aligned":120,"perfect":120,"active":81,"correct":81,"ambiguous":8},{"ignored":4,"links":5002,"cycles":1098,"nonunit":0,"false_edges":0,"missing_edges":0,"differences":64416,"aligned":122,"perfect":122,"active":92,"correct":92,"ambiguous":6}],"both":62,"matched":62}
+    },
+    "cycles": {
+      "single": {"patches":[{"ignored":59,"links":4662,"cycles":1134,"nonunit":0,"false_edges":0,"missing_edges":0,"differences":51156,"aligned":126,"perfect":126,"active":85,"correct":85,"disconnected":1,"unresolved":1},{"ignored":58,"links":4699,"cycles":1143,"nonunit":0,"false_edges":0,"missing_edges":0,"differences":51562,"aligned":127,"perfect":127,"active":96,"correct":96,"disconnected":1}],"both":67,"matched":67},
+      "paired": {"patches":[{"ignored":3,"links":5166,"cycles":1134,"nonunit":0,"false_edges":0,"missing_edges":0,"differences":66528,"aligned":126,"perfect":126,"active":85,"correct":85,"disconnected":1,"unresolved":1},{"ignored":4,"links":5166,"cycles":1134,"nonunit":0,"false_edges":0,"missing_edges":0,"differences":66528,"aligned":126,"perfect":126,"active":95,"correct":95,"disconnected":2}],"both":66,"matched":66}
+    }
+  },
+  {
+    "first": 14389000, "count": 64,
+    "pages": "55b430d82e4eb2e78ab4af51e82c2f264741fcbb597c662b60e72e27eacec8e4",
+    "strict": {
+      "single": {"patches":[{"ignored":26,"links":2257,"cycles":549,"nonunit":0,"false_edges":0,"missing_edges":0,"differences":24766,"aligned":61,"perfect":61,"active":50,"correct":50,"ambiguous":3},{"ignored":27,"links":2257,"cycles":549,"nonunit":0,"false_edges":0,"missing_edges":0,"differences":24766,"aligned":61,"perfect":61,"active":40,"correct":40,"ambiguous":3}],"both":31,"matched":31},
+      "paired": {"patches":[{"ignored":2,"links":2501,"cycles":549,"nonunit":0,"false_edges":0,"missing_edges":0,"differences":32208,"aligned":61,"perfect":61,"active":50,"correct":50,"ambiguous":3},{"ignored":0,"links":2419,"cycles":531,"nonunit":0,"false_edges":0,"missing_edges":0,"differences":31152,"aligned":59,"perfect":59,"active":39,"correct":39,"ambiguous":5}],"both":30,"matched":30}
+    },
+    "cycles": {
+      "single": {"patches":[{"ignored":26,"links":2368,"cycles":576,"nonunit":0,"false_edges":0,"missing_edges":0,"differences":25984,"aligned":64,"perfect":64,"active":52,"correct":52},{"ignored":27,"links":2368,"cycles":576,"nonunit":0,"false_edges":0,"missing_edges":0,"differences":25984,"aligned":64,"perfect":64,"active":43,"correct":43}],"both":36,"matched":36},
+      "paired": {"patches":[{"ignored":2,"links":2624,"cycles":576,"nonunit":0,"false_edges":0,"missing_edges":0,"differences":33792,"aligned":64,"perfect":64,"active":52,"correct":52},{"ignored":0,"links":2542,"cycles":558,"nonunit":0,"false_edges":0,"missing_edges":0,"differences":32736,"aligned":62,"perfect":62,"active":42,"correct":42,"disconnected":2}],"both":35,"matched":35}
+    }
+  }
+]

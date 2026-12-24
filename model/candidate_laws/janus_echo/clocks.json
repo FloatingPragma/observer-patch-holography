@@ -1,0 +1,83 @@
+{
+  "first": 14388000,
+  "count": 128,
+  "stats": {
+    "echo": {
+      "0": {
+        "active": 87,
+        "correct": 87,
+        "forecasts": 128,
+        "active_perfect": 87,
+        "single_agrees": 128
+      },
+      "58": {
+        "active": 97,
+        "correct": 97,
+        "forecasts": 128,
+        "active_perfect": 97,
+        "single_agrees": 128
+      },
+      "both": 68,
+      "matched": 68
+    },
+    "still": {
+      "0": {
+        "active": 87,
+        "correct": 18,
+        "forecasts": 41,
+        "active_perfect": 0,
+        "single_agrees": 41
+      },
+      "58": {
+        "active": 97,
+        "correct": 20,
+        "forecasts": 31,
+        "active_perfect": 0,
+        "single_agrees": 31
+      },
+      "both": 68,
+      "matched": 18
+    },
+    "free": {
+      "0": {
+        "active": 122,
+        "correct": 20,
+        "forecasts": 0,
+        "active_perfect": 0,
+        "single_agrees": 42
+      },
+      "58": {
+        "active": 119,
+        "correct": 20,
+        "forecasts": 0,
+        "active_perfect": 0,
+        "single_agrees": 53
+      },
+      "both": 113,
+      "matched": 17
+    },
+    "stagger": {
+      "0": {
+        "active": 117,
+        "correct": 41,
+        "forecasts": 4,
+        "active_perfect": 3,
+        "single_agrees": 40
+      },
+      "58": {
+        "active": 118,
+        "correct": 40,
+        "forecasts": 1,
+        "active_perfect": 1,
+        "single_agrees": 40
+      },
+      "both": 109,
+      "matched": 27
+    }
+  },
+  "pages": {
+    "echo": "564c197799c79bc659bda108b375e5630f3578d8d619ee4d9dc9da19be09c3d1",
+    "still": "eb58e3a2b0f240d915a897d5498a4cecafaad1cbfc8dd09f5fe58a7c15fe943e",
+    "free": "9d5f53f14fb62b4693037ce3f780b88412d33396060552b9ec0748a614598666"
+  }
+}

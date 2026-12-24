@@ -1,6 +1,6 @@
 # Can fresh reports locate a change without coordinated inputs?
 
-Janus Echo is an experimental relative of [Janus](../janus/README.md), the reference law. The final law remains open. Work backwards from a sign that different patches can recover in their **own later comparisons**, with every origin copy and every incoming message hidden from the detector. The prepared [three-pulse comparison](../janus/PULSES.md) kept each pair ordinary by coordinating inputs. Here each home does the orientation locally using the records already at hand.
+Janus Echo is an experimental relative of [Janus](../janus/README.md), the reference law. The final law remains open. Work backwards from a sign that different patches can recover in their **own later comparisons**, with every origin copy and every incoming message hidden from the detector. The prepared three-pulse comparison kept each pair ordinary by coordinating inputs. Here each home does the orientation locally using the records already at hand.
 
 ## 1 · Local constraint
 
