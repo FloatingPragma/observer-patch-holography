@@ -45,3 +45,9 @@ At fixed relative sign compare equal mixtures of each antipodal direction pair. 
 ## 2a · Audit the largest orientation imbalance
 
 Keep the twelve original blocks untouched. The positive relative sector at (1,10) had 154 and 217 matches in 640 trials for the two input orientations, both predicted to have the same rate. Replicate this one comparison in 256 new Level 0 books from 14188000. Assign the input sign separately at each home with an independent preparation draw. Compare the two rates with each other and with $(1-1/\sqrt5)/2$. Independently project the pole at every measured opening. Keep this selected follow-up out of the three-axis statistic.
+
+## 2b · Can the transported sign act as a source?
+
+Test the simplest proposed coupling on the same books. Change only the relative signs at 0 and its first contact. The independent instrument has the proposals, addresses, local hand counts, first deliveries, right comparisons and their copies. With these question settings, can the release affect any reading of this instrument? Test all four preparations at eight new Level 1 seeds from 14189000. Keep the public questions fixed across interventions, using the same tape only as a control on the law. Derive or refute independence of the whole projected distribution for arbitrary tapes. Test whether the two changes interact on any fresh page at a fixed tape.
+
+For each adjacent pair use a shared comparison identified by the two preceding right pages when each has received the other's report. Match by contents and addresses, hiding both local counts. Use the first two comparisons as anchors and reserve the last. Keep repeated keys unresolved. Predict the held count on the other side and change one reading to check sensitivity. Determine which clock conversions and waiting times still agree. Report the scope of any exclusion, including which sources and readers it leaves untested.
