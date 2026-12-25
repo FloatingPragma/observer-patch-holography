@@ -38,6 +38,38 @@ Here $M$ has rank 16. For a fair independent launch the chance that *some* next 
 
 For a single exceptional patch the relations on the two components alone require both of its launch bits to vanish. A fitting exception then has a quiet clock. With six immediate patches at most one launch in 256 can fit, even before testing the next position.
 
+## Can correlated launches keep all the clocks active?
+
+**All twelve can agree with their forecasts for six readings. None of the sixteen openings below allows agreement for seven.** Here a clock is active when its launch pair is nonzero. We test every launch, allowing the proposed rates to depend on that launch. The bound concerns the period-five readers above.
+
+First ignore the contact law. Let $p=Mx$ and let $U$ be the image of $M$. Applying $L$ to a launch acts on each pair by $J(a,b)=(b,a+b)$. Thus $JU=U$ since $J^3=I$. If $s$ selects the slow patches, write $p_s$ for the reading with the other pairs set to zero. The first change is possible exactly when $p_s\in U$. Indeed the fast part must give a change $J(p+p_s)$ in $U$. This condition also suffices for arbitrary shared columns throughout both cycles. Apply the ordinary period-five sequence to each part separately, repeating samples on the slow part, then add. Each part stays in $U$ because its successive values are the initial vector, its image under $J^2$, zero, then those two nonzero values in reverse order. A preimage exists for each sum. There is no guarantee that a repair will write these preimages.
+
+Even if independent phases were allowed, there is a related necessary test. At any interior position with two readings on either side, the sum of those two outer readings is $J^2$ times the present pair for an immediate cycle and $J$ times the present pair for a doubled cycle. Subtract $J^2$ times the present column of readings. Since $J+J^2=I$, the result is precisely its restriction to the slow set. That restriction must lie in $U$. The following counts use launch alignment.
+
+Count the vectors of $U$ with nonzero pairs exactly on $s$, calling the count $h(s)$. For any assignment the number of compatible fully active vectors is $h(s)h(s^c)$ since the two restrictions have disjoint support. The [calculation](restricted.py) enumerates all $2^{16}$ attainable vectors. Each uniform choice allows 2,043 fully active vectors. Of the 4,094 mixed choices, 1,290 allow at least one. Each group needs at least four members and no mixed choice allows more than 99 vectors.
+
+### What the actual repair permits
+
+Use all sixteen [openings](TIMING.md#2b--solve-for-a-local-change) that double both instruments at 0 and keep both unchanged at 58 for every launch. Elsewhere only require the period-five instrument. This leaves 340 choices of slow set with 7,920 combinations of set and fully active launch reading. All $2^{80}$ launch products are in scope.
+
+For each choice, stack into $E$ the differences between actual and required response rows through the tested position. A launch exists exactly when
+
+$$
+Ex=0,\qquad Mx=p
+$$
+
+is consistent. Every relation among these rows must vanish on the stacked right side. The [test](test_restricted.py) checks this by elimination, pairing openings related by reversing every sign. It also checks the rows by launching all eighty individual impulses in the calculation. For A, 920 combinations survive through position five. For every opening the count through position six is zero.
+
+### 2b · A misleading agreement on settled books
+
+We selected [one such launch](PLAN.md#2b--can-a-correlated-launch-imitate-a-shared-clock-conversion) by calculation. The three full settlements use the same launch, with fresh draws. Each patch sees just its first two pairs to choose the rate. The [receipt](restricted.json) lists that rate and the first missed position, with null for an unavailable rate or no miss in the book.
+
+- A gives six immediate and six doubled clocks. All agree with their forecasts through position five. At six the patches at 1, 2, 10, 13, 21, 26 and 33 miss together. At eight another three miss. Only 0 and 58 last to the end.
+- B gives incompatible starts at 2, 26 and 49 despite its agreement with A on every passive return to the sender.
+- Plain keeps the immediate rate everywhere.
+
+This excludes even selected launches for this seven-reading demand. It leaves open different event matches, inactive patches, other openings and clocks built from different measurements.
+
 ## Could another rotation-symmetric mask avoid the restriction?
 
 Keep the same period-five dynamics and take any nonzero binary mask $v$ with $(L^2+L+I)v=0$ invariant under the five turns fixing its pentagon. Allow support on the entire sphere. Transport it by the proper rotations and pair it with $Lv$. For each of the 255 choices, require $NRML=0$ as a matrix. These are linear equations in just the twelve rate bits. In each case their rank is eleven.

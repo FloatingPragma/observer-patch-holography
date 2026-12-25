@@ -4,6 +4,8 @@
 
 Two field readings can also slow together on a prepared patch. Trying to extend that prescription to all twelve overlapping patches gives a contradiction for any assignment of different rates that must work for every launch. The [overlap argument](OVERLAP.md) applies even to a nonlinear rule with more memory.
 
+Could a specially chosen launch succeed? With two opposite patches set to different rates on both instruments, we found one launch that fools all twelve period-five tests for six readings. [No launch lasts seven](OVERLAP.md#can-correlated-launches-keep-all-the-clocks-active) with every clock active on any of the sixteen openings in this test.
+
 Janus Cadence is an experimental relative of [Janus](../janus/README.md), the reference law. The final law is open. An entry here is a local count. Proper time, independently measured range, curvature and particle identity remain open.
 
 [Repair](law.py) · [Clock calculation](TIMING.md) · [Overlap test](OVERLAP.md) · [Signal tests](RETURNS.md) · [Scorecard](SCORECARD.md) · [Replay](#replay)
@@ -56,6 +58,7 @@ python -B -m model.candidate_laws.janus_cadence.trial
 python -B -m model.candidate_laws.janus_cadence.delay
 python -B -m model.candidate_laws.janus_cadence.pilot
 python -B -m model.candidate_laws.janus_cadence.calibration
+python -B -m model.candidate_laws.janus_cadence.restricted
 python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_cadence
 node model/candidate_laws/janus_cadence/collider.mjs "$LDC/docs/kernel"
 ~~~
