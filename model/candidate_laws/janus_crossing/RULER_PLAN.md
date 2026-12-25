@@ -1,0 +1,9 @@
+# Which comparisons can supply a statistical ruler?
+
+**Janus Crossing · Follow-up to the [two-sender experiment](CONTRAST.md).** Use its existing settlements. No new releases. Janus is the reference candidate. The final law remains open.
+
+**2a · Measurement.** For authors 74 and 76 vary the probabilities of the four pairs of first launch products. All other first products are independent fair signs. Keep the two difference masks and the zero opening. Use every single home's complete prefix, from launch through each of the eleven deliveries, then the combined books of 13 and 16. Classify which contrasts the receiver can distinguish. Check the classifications from the single-launch releases and test the readable answers on the original mixed releases. This is a new analysis of known data. An exploratory calculation on the recurrence already gave the counts for single homes.
+
+**2b · Statistical geometry.** Compare a fixed collection of books with a uniform draw of one named home, retaining the home label. Use Fisher information on the three preparation coordinates as in the [Janus survey](../janus/SURVEY.md). Check the complete record entropy on the same reader and the entropy when all the authors can compare. Test the leading area response at fixed statistical volume. Calibration is positive and may use the derivative along agreement once. Test the other directions, the second variation and whether that gain transfers between the two arms. The reference has fair authors with agreement probability $3/4$. The main comparison uses local entry 10, where even separate detection changes between the two arms. Report every prefix. Keep singular metrics and failed tests.
+
+The Fisher metric and a comparison across releases are supplied. A local maximum would concern a statistical ruler. Physical area, a reference selected by the law, proper time and a gravitational source require independent evidence.

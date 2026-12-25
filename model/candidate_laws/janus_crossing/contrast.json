@@ -1,0 +1,502 @@
+[
+  {
+    "calibration": {
+      "first": 14624000,
+      "count": 80,
+      "pages": "ba1f7f18dae773e3086c88aa62808a25c4e7dd425ce31d5064367282dd9f9be3",
+      "journals": "266d05023a1890a17fb07a9873de9469d49a1fd53364d08c24adb843936eff99",
+      "scores": [
+        {
+          "homes": [
+            13
+          ],
+          "observed": {
+            "ranks": [
+              1,
+              4,
+              10,
+              14,
+              15,
+              19,
+              26,
+              31,
+              35,
+              41,
+              48,
+              54
+            ],
+            "first": [
+              null,
+              null,
+              null
+            ]
+          },
+          "frozen": {
+            "ranks": [
+              1,
+              4,
+              10,
+              14,
+              15,
+              18,
+              24,
+              28,
+              32,
+              38,
+              42,
+              45
+            ],
+            "first": [
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "homes": [
+            16
+          ],
+          "observed": {
+            "ranks": [
+              1,
+              4,
+              10,
+              14,
+              17,
+              23,
+              30,
+              35,
+              43,
+              48,
+              55,
+              61
+            ],
+            "first": [
+              null,
+              null,
+              null
+            ]
+          },
+          "frozen": {
+            "ranks": [
+              1,
+              4,
+              10,
+              14,
+              16,
+              21,
+              26,
+              29,
+              34,
+              40,
+              44,
+              46
+            ],
+            "first": [
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "homes": [
+            13,
+            16
+          ],
+          "observed": {
+            "ranks": [
+              2,
+              8,
+              16,
+              22,
+              24,
+              30,
+              40,
+              45,
+              51,
+              56,
+              63,
+              67
+            ],
+            "first": [
+              10,
+              null,
+              null
+            ]
+          },
+          "frozen": {
+            "ranks": [
+              2,
+              8,
+              16,
+              22,
+              23,
+              28,
+              35,
+              39,
+              43,
+              50,
+              55,
+              56
+            ],
+            "first": [
+              null,
+              null,
+              null
+            ]
+          }
+        }
+      ]
+    },
+    "twins": [
+      {
+        "first": 14624000,
+        "count": 1,
+        "pages": "40a8307467aa17a2b4f2cc19a9ddfa92a5f9ff98634df9fa1d692b01be232c7d",
+        "journals": "d92c55073890e8f2b4dd1b2ed9072c893e11f2af89bc28fc6a4da568fb0b3e25",
+        "scores": {
+          "homes": [
+            13
+          ],
+          "position": 11,
+          "query": "0x14000000000000000000",
+          "flip": "0xc000003b508aed00465"
+        }
+      },
+      {
+        "first": 14624000,
+        "count": 1,
+        "pages": "d66c055acffdb40d537798ee1110bcc687427564cf35a33848a4e733b1817ffd",
+        "journals": "4064d2989223141c7e9fee9bfbd6457951d727cf009dcf37221f542a1a3e7a5d",
+        "scores": {
+          "homes": [
+            16
+          ],
+          "position": 11,
+          "query": "0x14000000000000000000",
+          "flip": "0x4000000200000000000"
+        }
+      },
+      {
+        "first": 14624000,
+        "count": 1,
+        "pages": "40d2e38e483ef729924a6f20a99b6e1fb7422ee75ee99444cfad24970d49d2f3",
+        "journals": "c6535d635020289eb6a81518855101ddbddc84f6890f3261759087bff91742bb",
+        "scores": {
+          "homes": [
+            13,
+            16
+          ],
+          "position": 9,
+          "query": "0x14000000000000000000",
+          "flip": "0x42000f0b00c0e500006"
+        }
+      },
+      {
+        "first": 14624000,
+        "count": 1,
+        "pages": "cf63c6cf035d9202a4df3a1038ebc4a7b02c3086caa935099cdbdc0604247f36",
+        "journals": "d8b6f99ca16a8e1287bcc0edea6d20c9d300527347006c6627c626a31d86c071",
+        "scores": {
+          "homes": [
+            13,
+            16
+          ],
+          "position": 11,
+          "query": "0x4000000000000000000",
+          "flip": "0x35300000000000000000"
+        }
+      },
+      {
+        "first": 14624000,
+        "count": 1,
+        "pages": "cf63c6cf035d9202a4df3a1038ebc4a7b02c3086caa935099cdbdc0604247f36",
+        "journals": "d8b6f99ca16a8e1287bcc0edea6d20c9d300527347006c6627c626a31d86c071",
+        "scores": {
+          "homes": [
+            13,
+            16
+          ],
+          "position": 11,
+          "query": "0x10000000000000000000",
+          "flip": "0x35300000000000000000"
+        }
+      }
+    ],
+    "test": {
+      "first": 14626000,
+      "count": 32,
+      "pages": "79f6c690b52499c8dc4577327467b2105afab9ef5275978537711c1204554929",
+      "journals": "6d85c54861833021e50e7b1af4a7cf62d2108961db218a387fc38c749e6f0c03",
+      "scores": {
+        "correct": [
+          32
+        ],
+        "turns": {
+          "10": [
+            783,
+            777,
+            780,
+            803
+          ]
+        }
+      }
+    }
+  },
+  {
+    "calibration": {
+      "first": 14625000,
+      "count": 80,
+      "pages": "572434722d8000ed773ac7202444dbf3a8c0906b29e3d628c8000cae4a9db84c",
+      "journals": "dd894cc6e8f575bf9169f282fc6296b2c48c7aa3f67ed6c434d010d8c3ac6daf",
+      "scores": [
+        {
+          "homes": [
+            13
+          ],
+          "observed": {
+            "ranks": [
+              1,
+              4,
+              10,
+              15,
+              19,
+              24,
+              30,
+              37,
+              43,
+              51,
+              58,
+              65
+            ],
+            "first": [
+              10,
+              null,
+              null
+            ]
+          },
+          "frozen": {
+            "ranks": [
+              1,
+              4,
+              10,
+              15,
+              19,
+              23,
+              29,
+              35,
+              41,
+              47,
+              53,
+              59
+            ],
+            "first": [
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "homes": [
+            16
+          ],
+          "observed": {
+            "ranks": [
+              1,
+              4,
+              10,
+              14,
+              18,
+              24,
+              31,
+              38,
+              46,
+              52,
+              56,
+              61
+            ],
+            "first": [
+              10,
+              null,
+              null
+            ]
+          },
+          "frozen": {
+            "ranks": [
+              1,
+              4,
+              10,
+              14,
+              17,
+              22,
+              28,
+              34,
+              40,
+              46,
+              51,
+              57
+            ],
+            "first": [
+              null,
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "homes": [
+            13,
+            16
+          ],
+          "observed": {
+            "ranks": [
+              2,
+              8,
+              16,
+              23,
+              29,
+              35,
+              44,
+              50,
+              56,
+              62,
+              65,
+              70
+            ],
+            "first": [
+              8,
+              null,
+              null
+            ]
+          },
+          "frozen": {
+            "ranks": [
+              2,
+              8,
+              16,
+              23,
+              28,
+              33,
+              40,
+              48,
+              54,
+              60,
+              64,
+              68
+            ],
+            "first": [
+              8,
+              null,
+              null
+            ]
+          }
+        }
+      ]
+    },
+    "twins": [
+      {
+        "first": 14625000,
+        "count": 1,
+        "pages": "f5eec60d1da23f24a6a607d60edaa92a849214c68c7a5128ba4210f122d8cdbc",
+        "journals": "f34b7a5a4d86def3dae0de3071a72b9164a5753b4d5dcd6df189491e706451bd",
+        "scores": {
+          "homes": [
+            13
+          ],
+          "position": 9,
+          "query": "0x14000000000000000000",
+          "flip": "0xc800000000a0510024a"
+        }
+      },
+      {
+        "first": 14625000,
+        "count": 1,
+        "pages": "952f3d0a7d817ddf5fb311917d7c1af32b9a07d402bb4c72b2c2c7bd58c27013",
+        "journals": "fed72870b365cf3413e75795a9e1fd66bbb83d1b0923b6a0ddd8a95a4cc725b0",
+        "scores": {
+          "homes": [
+            16
+          ],
+          "position": 9,
+          "query": "0x14000000000000000000",
+          "flip": "0x4000000000000000000"
+        }
+      },
+      {
+        "first": 14625000,
+        "count": 1,
+        "pages": "952f3d0a7d817ddf5fb311917d7c1af32b9a07d402bb4c72b2c2c7bd58c27013",
+        "journals": "fed72870b365cf3413e75795a9e1fd66bbb83d1b0923b6a0ddd8a95a4cc725b0",
+        "scores": {
+          "homes": [
+            13,
+            16
+          ],
+          "position": 7,
+          "query": "0x14000000000000000000",
+          "flip": "0x4000000000000000000"
+        }
+      },
+      {
+        "first": 14625000,
+        "count": 1,
+        "pages": "11b095a4b13aff0819790f17fcf8ced45e36858b013d3c6f1b59fc6702a1eebe",
+        "journals": "648fb725d61be7ceca98a36c37bf58ed6c503270f657b22a5fb72e319e5f9f17",
+        "scores": {
+          "homes": [
+            13,
+            16
+          ],
+          "position": 11,
+          "query": "0x4000000000000000000",
+          "flip": "0x35304200000000000000"
+        }
+      },
+      {
+        "first": 14625000,
+        "count": 1,
+        "pages": "11b095a4b13aff0819790f17fcf8ced45e36858b013d3c6f1b59fc6702a1eebe",
+        "journals": "648fb725d61be7ceca98a36c37bf58ed6c503270f657b22a5fb72e319e5f9f17",
+        "scores": {
+          "homes": [
+            13,
+            16
+          ],
+          "position": 11,
+          "query": "0x10000000000000000000",
+          "flip": "0x35304200000000000000"
+        }
+      }
+    ],
+    "test": {
+      "first": 14627000,
+      "count": 32,
+      "pages": "04fbe13da7798322057a57ca638c21340031ee4e6f3caedbd60a0ef3b751d0e5",
+      "journals": "7206466bce6058052d1818a73d94ac20438d72f2416bc93dda6817326c770e5a",
+      "scores": {
+        "correct": [
+          32,
+          32,
+          32
+        ],
+        "turns": {
+          "8": [
+            632,
+            645,
+            643,
+            634
+          ],
+          "10": [
+            794,
+            802,
+            800,
+            801
+          ]
+        }
+      }
+    }
+  }
+]

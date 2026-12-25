@@ -1,0 +1,296 @@
+{
+  "ordinary0": {
+    "first": 14570000,
+    "count": 16,
+    "repeat": 1,
+    "pages": "67f25be1ef6f309d8dce173d86aba85e577af1d81269b71a6a196fd0a2fb09f6",
+    "journals": "2d09aad4af914c962c0f3a2f729abadf6e1e5118284d724825186fe3341a68a6",
+    "scores": {
+      "unresolved": 8,
+      "identified": 8,
+      "withheld": 320,
+      "chosen": 0,
+      "immediate": 156
+    }
+  },
+  "releases0": {
+    "first": 14572000,
+    "count": 20,
+    "repeat": 1,
+    "pages": "5bfa239ea5f4438605383a900772a123354ec861c9c8a58ea526f1140b7928a9",
+    "journals": "20973b630651944e0a5f71af193ebf26b3fa2cd068364fc12c911cae2b84b7f6",
+    "scores": {
+      "off_site": 1520,
+      "predictions": 760,
+      "active": 238,
+      "miss": 0,
+      "even": 2,
+      "multiple_odd": 0,
+      "early": 0,
+      "late": 0,
+      "on_time": 276,
+      "direct": 36,
+      "delayed": 24,
+      "second": 120,
+      "second_missing": 0,
+      "second_late": 0,
+      "silent": 104,
+      "overdue": 2
+    }
+  },
+  "erased0": {
+    "first": 14576000,
+    "count": 20,
+    "repeat": 1,
+    "pages": "6c65bbda32a8ad9e97a75120495d3c8d11d371ecce4db383bfa6bc515331c5b2",
+    "journals": "b1cc8b88dcec4395df04ae7920783523ae4eae4e1c9fcabd52e1953d4e120404",
+    "scores": {
+      "two_absent": 190,
+      "same_first": 4,
+      "contact_miss": 0,
+      "sender": 0,
+      "receiver": 0,
+      "later": 800,
+      "later_active": 340,
+      "later_miss": 0,
+      "ordinary": 80,
+      "transfer": 0,
+      "control": 34
+    }
+  },
+  "launch_contrast0": {
+    "first": 14578000,
+    "count": 8,
+    "repeat": 2,
+    "pages": "d7fd231c1991fc60aeaef7efe027123d275cbaea1216538a98891c5e34057752",
+    "journals": "c34e0de668454c6f4039e3e784452c2794b004b0a3c4026aa2ac2d6d55d3123f",
+    "scores": {
+      "pages": 360,
+      "flips": [
+        49,
+        49,
+        45,
+        45
+      ],
+      "first_difference": 6
+    }
+  },
+  "ordinary1": {
+    "first": 14571000,
+    "count": 16,
+    "repeat": 1,
+    "pages": "eb878455ab8efaedb08a31acab1a173d504c0fb925863218ea42ef291e44bcde",
+    "journals": "9d3014178da106d3110984a4d764691b03e9d241400164173a1092bf0245e71e",
+    "scores": {
+      "identified": 16,
+      "withheld": 6400,
+      "chosen": 0,
+      "immediate": 3210
+    }
+  },
+  "releases1": {
+    "first": 14573000,
+    "count": 80,
+    "repeat": 1,
+    "pages": "c2cf062bffe8ea9a01881e8528a44f2d8cb585057357a901cc9d67e5226a9265",
+    "journals": "971c27477267b1d48c245a3f4609c887c68ae53495e71a5861b61ce2a7e636cc",
+    "scores": {
+      "chosen": 0,
+      "immediate": 16922,
+      "swap": 13852,
+      "off_site": 63200,
+      "predictions": 31600,
+      "active": 6395,
+      "miss": 0,
+      "even": 1076,
+      "multiple_odd": 496,
+      "early": 0,
+      "late": 704,
+      "on_time": 3938,
+      "second": 480,
+      "second_missing": 0,
+      "second_late": 12,
+      "direct": 128,
+      "delayed": 112,
+      "silent": 1678,
+      "overdue": 372
+    }
+  },
+  "erased1": {
+    "first": 14577000,
+    "count": 80,
+    "repeat": 1,
+    "pages": "934a33fa70b15342747137390ef71bc210a14880f40299ce3a28f52adbb62d66",
+    "journals": "997d7f99e319760cfa6e8c699f397627dcfcbb7d19a72f7fc375a9eb6b120605",
+    "scores": {
+      "two_absent": 3160,
+      "same_first": 63,
+      "contact_miss": 0,
+      "sender": 0,
+      "receiver": 0,
+      "later": 51200,
+      "later_active": 11898,
+      "later_miss": 0,
+      "ordinary": 800,
+      "transfer": 0,
+      "control": 412
+    }
+  },
+  "launch_contrast1": {
+    "first": 14579000,
+    "count": 8,
+    "repeat": 2,
+    "pages": "5b13d21b27f0a413468684195754512b273d1b8fa6899f556781a1366b37c28d",
+    "journals": "a3f8bfc2807ef5cd2eab3ce3daa49db1b93730318e6e2852fd0020f2ecff5e99",
+    "scores": {
+      "pages": 2880,
+      "flips": [
+        639,
+        639,
+        541,
+        541
+      ],
+      "first_difference": 6
+    }
+  },
+  "matched": {
+    "first": 14583000,
+    "count": 16,
+    "repeat": 1,
+    "pages": "8ff38260c0d15206d0435704d383e5b8a56b4b1dfeba8c12eb8189c86e505028",
+    "journals": "b80727def64029777a38c8320725b173eff04789afc75085ea59469156abfb22",
+    "scores": {
+      "correct": 1280,
+      "active": 670,
+      "rejected": 16
+    }
+  },
+  "refinement": {
+    "parents": {
+      "first": 14581000,
+      "count": 60,
+      "repeat": 1,
+      "pages": "96b9e4a8bc9d4af07051a87a4381f3b15c9fbe9db478b08ebe9c26b7701f2589",
+      "journals": "eeff165e9d0edb684610a220f72ace149492e0825bfc6e399a59805b6b22732b",
+      "scores": {}
+    },
+    "children": {
+      "first": 14582000,
+      "count": 60,
+      "repeat": 1,
+      "pages": "9eb10714eac1418e6433c78b1ea245df19a94797c5afd908a5f0a0b1e0af9758",
+      "journals": "da7a5866ad8e2cb1a99666f7abe395e15c36e615b51da4e00f8a17f2a553da32",
+      "scores": {}
+    },
+    "scores": {
+      "basis": {
+        "positions": 1600,
+        "active": 640,
+        "miss": [
+          0,
+          0
+        ],
+        "adjusted": 0
+      },
+      "ordinary_launch": {
+        "positions": 1280,
+        "active": 676,
+        "miss": [
+          0,
+          0
+        ],
+        "adjusted": 0
+      },
+      "collision": {
+        "positions": 160,
+        "active": 32,
+        "miss": [
+          0,
+          0
+        ],
+        "adjusted": 0
+      },
+      "marked": {
+        "positions": 1600,
+        "active": 644,
+        "miss": [
+          166,
+          166
+        ],
+        "adjusted": 1600
+      },
+      "late": {
+        "positions": 160,
+        "active": 34,
+        "miss": [
+          30,
+          32
+        ],
+        "adjusted": 160
+      }
+    }
+  },
+  "overlap": {
+    "fine": {
+      "first": 14585000,
+      "count": 24,
+      "repeat": 1,
+      "pages": "af4e5af7a6ac93f33515edb181584de4f7667f05e02774a936db282dde483913",
+      "journals": "646da120e3a4aadbababb1ef9450b3bb254ba74aecfe5eccc060009a2b63fa7a",
+      "scores": {}
+    },
+    "coarse": {
+      "first": 14586000,
+      "count": 72,
+      "repeat": 1,
+      "pages": "3b73297175421613109677e52e42c007094b11af276ff053f42fcac755687479",
+      "journals": "b2c84ba0ca1a0a52b44cc1a08533bc6b905e964d693d5d5d896971c45a34d547",
+      "scores": {}
+    },
+    "identified": {
+      "8": [
+        0,
+        480,
+        480
+      ],
+      "7": [
+        0,
+        477,
+        480
+      ],
+      "15": [
+        0,
+        479,
+        480
+      ]
+    },
+    "full_rank": [
+      0,
+      365,
+      478
+    ],
+    "differ": 1455,
+    "active": 2854
+  },
+  "cycle": {
+    "first": 14574000,
+    "count": 4,
+    "repeat": 1,
+    "pages": "627b88987bc953acf35630bbb8aca50aceb65814a717bfde2e015cf0e70c6e24",
+    "journals": "fd064033b56f43cd905634cd13a311774d286bcd68c664f3cb0ddcc9005334bb",
+    "scores": {
+      "previous": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "following": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  }
+}

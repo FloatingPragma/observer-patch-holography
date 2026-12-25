@@ -1,0 +1,312 @@
+{
+  "moments": [
+    353280,
+    1347840
+  ],
+  "batches": {
+    "central": {
+      "first": 14620000,
+      "count": 80,
+      "pages": "57496ae588bd3a10c3ce4c40f9360874cb48238123365c0c17160241c70f2b91",
+      "journals": "18cc5c9d8063e0da9b8041bcc5d93459566a3a87dcb3356a1b2fc57a3a5bc619",
+      "scores": {
+        "locate": {
+          "x": {
+            "ordered": {
+              "correct": 1,
+              "wrong": 50,
+              "tie": 0,
+              "impossible": 29
+            },
+            "remote": {
+              "correct": 0,
+              "wrong": 69,
+              "tie": 0,
+              "impossible": 11
+            },
+            "equal": {
+              "correct": 0,
+              "wrong": 63,
+              "tie": 17,
+              "impossible": 0
+            },
+            "summed": {
+              "correct": 1,
+              "wrong": 53,
+              "tie": 26,
+              "impossible": 0
+            }
+          },
+          "y": {
+            "ordered": {
+              "correct": 75,
+              "wrong": 5,
+              "tie": 0,
+              "impossible": 0
+            },
+            "remote": {
+              "correct": 61,
+              "wrong": 19,
+              "tie": 0,
+              "impossible": 0
+            },
+            "equal": {
+              "correct": 38,
+              "wrong": 29,
+              "tie": 13,
+              "impossible": 0
+            },
+            "summed": {
+              "correct": 5,
+              "wrong": 51,
+              "tie": 24,
+              "impossible": 0
+            }
+          }
+        },
+        "pairs": {
+          "n": 32000,
+          "x": -282,
+          "x_sum": -62,
+          "y": 5220,
+          "y_sum": 1822
+        },
+        "source": {
+          "n": 738,
+          "x": -42,
+          "x_sum": 16,
+          "y": 80,
+          "y_sum": 38
+        },
+        "changes": {
+          "n": 57600,
+          "total": 1412
+        },
+        "panels": {
+          "x": {
+            "single": [
+              1,
+              1
+            ],
+            "unresolved": [
+              11,
+              23,
+              18
+            ],
+            "agree": 3,
+            "both": 0,
+            "pooled": 1,
+            "proposed": 2480,
+            "score": -66,
+            "against": -66,
+            "disputed": 0,
+            "margin": 0,
+            "wins": 15,
+            "losses": 14,
+            "ties": 11
+          },
+          "y": {
+            "single": [
+              25,
+              17
+            ],
+            "unresolved": [
+              8,
+              13,
+              0
+            ],
+            "agree": 7,
+            "both": 4,
+            "pooled": 38,
+            "proposed": 3200,
+            "score": 280,
+            "against": 280,
+            "disputed": 0,
+            "margin": 0,
+            "wins": 24,
+            "losses": 7,
+            "ties": 9
+          }
+        },
+        "full_sums": {
+          "correct": 29,
+          "wrong": 51,
+          "tie": 0,
+          "impossible": 0
+        },
+        "ordered_floor": "1558210839/2000000000",
+        "sum_nats_ceiling": "5844175577664234589745819002998239/2543730818092333889630006856101400",
+        "paired": {
+          "releases": 80,
+          "reports": 240,
+          "rejected": 0,
+          "cycled_rejected": 240,
+          "unanimous": 80,
+          "full_misses": 0,
+          "covers": 240,
+          "unique_single": 240,
+          "targets": 19200,
+          "contrast_misses": 0,
+          "changes": 6400,
+          "counter_misses": 0,
+          "two_left": 480,
+          "complete": 240,
+          "product_targets": 38400,
+          "product_misses": 0
+        }
+      }
+    },
+    "toggle": {
+      "first": 14621000,
+      "count": 80,
+      "pages": "0745920d691841c96b90e946532d7e000224c6130531963cfa278b1a8d7fe240",
+      "journals": "cea1b62b69e0b3abe6b12a529aa310650d552320a31b30cd69d8ed8befc2f25f",
+      "scores": {
+        "locate": {
+          "x": {
+            "ordered": {
+              "correct": 0,
+              "wrong": 57,
+              "tie": 0,
+              "impossible": 23
+            },
+            "remote": {
+              "correct": 1,
+              "wrong": 64,
+              "tie": 0,
+              "impossible": 15
+            },
+            "equal": {
+              "correct": 1,
+              "wrong": 52,
+              "tie": 27,
+              "impossible": 0
+            },
+            "summed": {
+              "correct": 0,
+              "wrong": 60,
+              "tie": 20,
+              "impossible": 0
+            }
+          },
+          "y": {
+            "ordered": {
+              "correct": 70,
+              "wrong": 10,
+              "tie": 0,
+              "impossible": 0
+            },
+            "remote": {
+              "correct": 59,
+              "wrong": 21,
+              "tie": 0,
+              "impossible": 0
+            },
+            "equal": {
+              "correct": 30,
+              "wrong": 37,
+              "tie": 13,
+              "impossible": 0
+            },
+            "summed": {
+              "correct": 4,
+              "wrong": 59,
+              "tie": 17,
+              "impossible": 0
+            }
+          }
+        },
+        "pairs": {
+          "n": 32000,
+          "x": 96,
+          "x_sum": -236,
+          "y": 5046,
+          "y_sum": 2050
+        },
+        "source": {
+          "n": 738,
+          "x": -2,
+          "x_sum": -18,
+          "y": 150,
+          "y_sum": 20
+        },
+        "changes": {
+          "n": 57600,
+          "total": 1628
+        },
+        "panels": {
+          "x": {
+            "single": [
+              2,
+              1
+            ],
+            "unresolved": [
+              15,
+              14,
+              22
+            ],
+            "agree": 2,
+            "both": 0,
+            "pooled": 4,
+            "proposed": 2320,
+            "score": 32,
+            "against": 76,
+            "disputed": 434,
+            "margin": -22,
+            "wins": 16,
+            "losses": 12,
+            "ties": 12
+          },
+          "y": {
+            "single": [
+              18,
+              21
+            ],
+            "unresolved": [
+              12,
+              14,
+              2
+            ],
+            "agree": 7,
+            "both": 5,
+            "pooled": 34,
+            "proposed": 3120,
+            "score": 276,
+            "against": 236,
+            "disputed": 702,
+            "margin": 20,
+            "wins": 23,
+            "losses": 13,
+            "ties": 4
+          }
+        },
+        "full_sums": {
+          "correct": 19,
+          "wrong": 61,
+          "tie": 0,
+          "impossible": 0
+        },
+        "ordered_floor": "67828649561/80000000000",
+        "sum_nats_ceiling": "24822065191624340838780228362476481/10174923272369335558520027424405600",
+        "paired": {
+          "releases": 80,
+          "reports": 240,
+          "rejected": 0,
+          "cycled_rejected": 240,
+          "unanimous": 80,
+          "full_misses": 0,
+          "covers": 240,
+          "unique_single": 240,
+          "targets": 19200,
+          "contrast_misses": 0,
+          "changes": 8000,
+          "counter_misses": 0,
+          "two_left": 480,
+          "complete": 240,
+          "product_targets": 38400,
+          "product_misses": 0
+        }
+      }
+    }
+  }
+}
