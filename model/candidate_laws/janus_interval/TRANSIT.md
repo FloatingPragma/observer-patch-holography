@@ -34,6 +34,20 @@ Thus it is linear, with $B_j$ a monic polynomial in the binary Laplacian $L$ of 
 
 For any launch $x$ and probe $p$ the difference $B_j(x+p)+B_jx=B_jp$ is the same. Even if every observer pools the differences, the product response contains no information about the background. The [test](test_transit.py) checks this on every author and position in the six releases. That comparison requires multiple preparations. It is separate from the direct reading at 69. A physical metric, a transit time in that metric and a comparison with gravity remain open.
 
+## Can more memory delay the leading change?
+
+Even arbitrary memory cannot change one prediction if every contact always transmits a single changed bit to the measured output. More precisely, assume the following.
+
+1. Information travels at most one contact per entry. Compare two launches differing at one home with the same local draws.
+2. At a home which has yet to see that difference, the only new inputs that can differ are its three latest neighbour bits. Earlier records, settings and its own latest bit agree. If other channels can already carry the difference this assumption needs a separate check.
+3. At fixed common inputs the output bit changes when any one of the three neighbour bits is flipped, for all eight triples. This includes the intermediate triples used in a comparison of simultaneous changes.
+
+Starting at the zero triple, flip the inputs in any order to their actual values. Each flip changes the output. Thus the response is the sum of those three bits modulo two plus an arbitrary function of the common inputs. The [truth table test](test_transit.py) checks all 256 functions at fixed common inputs.
+
+At the first possible position for a change, every differing neighbour must be one contact closer to the launch. The output difference is exactly the sum of those differences. Induction from the launch gives the parity of the number of shortest paths, even when the common inputs depend nonlinearly on the past. In particular every unique shortest path delivers its first change at the same position on every background. An even path count fixes only a cancellation at that position. The argument does not fix a later arrival.
+
+In the product field of Janus Interval the previous column and the home's own current bit are the common inputs. Other signs and requests do not enter this decision. Its stronger linearity fixes the whole difference history. With a different rule, a change in later readings may coexist with a fixed leading change. A delay on the unique path above would require an actual failure of immediate sensitivity in some context, another channel at the leading change or a change to the allowed delivery or event matching.
+
 ## 1 · What is forced without another input?
 
 Keep the same two-column update $z'_h=z_{\mathrm{prior},h}+f(k_h)$, where $k_h$ is the number of neighbours currently disagreeing with $h$. Require the same isotropic rule at every home, no action on agreement and conservation of total product parity relative to the prior column on every input. These assumptions allow the home to consider all three contacts together.

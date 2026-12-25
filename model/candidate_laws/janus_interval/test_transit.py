@@ -24,6 +24,16 @@ def test_transit():
             assert changed == ([] if name == "plain" else [7, 44])
 
 
+def test_sensitivity_on_every_input():
+    # Bit j of table is the output for input triple j.
+    live = [
+        table for table in range(256)
+        if all((table >> x ^ table >> (x ^ k)) & 1 for x in range(8) for k in (1, 2, 4))
+    ]
+    parity = sum((x.bit_count() & 1) << x for x in range(8))
+    assert set(live) == {parity, 255 ^ parity}
+
+
 def test_memoryless():
     for level in (0, 1):
         near = neighbours(level)
