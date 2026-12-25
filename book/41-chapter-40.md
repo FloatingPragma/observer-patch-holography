@@ -8,7 +8,7 @@ Butte sits on one of the richest copper deposits ever found, the workings undern
 
 It came up at about a foot a month. It filled the underground workings, and then it began filling the Berkeley Pit, the open pit that had been dug into the east side of town since 1955. Water standing on broken sulfide rock turns acid, and acid takes metal out of rock. The water in the pit reached a pH of about 2.5, the acidity of lemon juice, and carries copper, arsenic, cadmium and zinc in solution.
 
-On 14 November 1995 somebody found dead snow geese floating on it. The first count was 149. The final count was 342. The count had to be revised upward because the water had stained white birds a brownish orange and made them hard to pick out.
+On November 14, 1995, somebody found dead snow geese floating on it. The first count was 149. The final count was 342. The count had to be revised upward because the water had stained white birds a brownish orange and made them hard to pick out.
 
 Every ton of that copper was legal, paid for and shipped, and the books of the companies that shipped it balanced at the end of every year they were open. The arrangement ran for a century and produced two things: metal, and a quantity of work that has to be done in Butte forever, beginning after the people who produced it stopped being there.
 

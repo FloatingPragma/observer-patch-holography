@@ -16,7 +16,7 @@ The question is harder than it looks. Take two record-keepers of the kind chapte
 
 ## What can be demanded
 
-Nothing can require Alice and Bob to match on the food truck. Only one of them was in a position to see it. A rule that penalised them for that would be a rule against having a point of view. Every observer in this book has one by construction.
+Nothing can require Alice and Bob to match on the food truck. Only one of them was in a position to see it. A rule that penalized them for that would be a rule against having a point of view. Every observer in this book has one by construction.
 
 What can be required is that they match where they both looked. Both of them saw the van. Both of them saw the corner, the traffic, the time of day, the number of lanes. That shared region is called the **overlap**, the only place where a demand can land. Outside it, two accounts differing is two windows differing, which carries no information about anybody's competence.
 
@@ -32,7 +32,7 @@ That number is the most important quantity in the book. Physics is what happens 
 
 Physics takes this problem seriously enough to spend money on it. The money is the argument.
 
-On 4 July 2012, two collaborations at CERN announced that they had found a new particle. In the papers both sent to the same journal on 31 July, ATLAS reported it at a significance of 5.9 standard deviations and CMS at five. Five is the bar particle physics sets before anybody uses the word discovery. It means the odds of a fluctuation doing it are about one in three and a half million.
+On July 4, 2012, two collaborations at CERN announced that they had found a new particle. In the papers both sent to the same journal on July 31, ATLAS reported it at a significance of 5.9 standard deviations and CMS at five. Five is the bar particle physics sets before anybody uses the word discovery. It means the odds of a fluctuation doing it are about one in three and a half million.
 
 Each collaboration also measured the particle and gave a central value with a band of uncertainty around it. The two central values were different numbers. A reader who was told that physics had converged on a value might reasonably ask which one it converged on. Neither, is the answer. What was announced was that two intervals overlapped, and overlapping is what agreement between measurements has always meant. A measurement is a claim about a range. Two measurements agree when the ranges have points in common. The sharper the measurements, the more that agreement is worth, because the ranges are smaller and there is less room to overlap by luck.
 
@@ -72,7 +72,7 @@ Two properties come free with a rate obtained that way. It can be undone, becaus
 
 Chaining is where it stops being bookkeeping. Take three firms, each pair of which shares an account, so there are three rates. Convert from the first currency to the second, from the second to the third, and from the third back to the first. You have gone in a circle and arrived back where you started. The amount you are holding should be the amount you set out with.
 
-If it is not, somebody can go round the loop repeatedly and end up with more money than they started with, having bought and sold nothing. Currency traders call this triangular arbitrage, they have machines watching for it, and when it opens it closes in milliseconds. A market closes the loop because traders are paid to close it. Between observers nobody is paid, and the round trip is simply a fact that both sides of every exchange can check.
+If it is not, somebody can go around the loop repeatedly and end up with more money than they started with, having bought and sold nothing. Currency traders call this triangular arbitrage, they have machines watching for it, and when it opens it closes in milliseconds. A market closes the loop because traders are paid to close it. Between observers nobody is paid, and the round trip is simply a fact that both sides of every exchange can check.
 
 Look first at what each firm is free to do. It can rename its own currency, count in cents instead of whole units, or rebase its books, and correct its rates to its neighbors to match. Every price anybody pays comes out as before. Along any route through the firm the change goes in on one side and comes out on the other, so nobody passing through can tell it happened. The one number no renaming can touch is the round trip: what you hold after going all the way around a loop.
 
@@ -84,11 +84,11 @@ In June 1792 two French astronomers left Paris in opposite directions to measure
 
 France wanted a unit of length that no king had defined. The Academy of Sciences had settled on one ten-millionth of the distance from the north pole to the equator. To get it, somebody had to survey the meridian arc from Dunkirk to Barcelona by triangulation and scale up. Jean-Baptiste Delambre took the northern leg, Dunkirk down to Rodez. Pierre Méchain took the south, Rodez to Barcelona. The plan allowed a year. The survey took seven, most of them conducted through a revolution and a war, with both men repeatedly arrested as suspected spies.
 
-Méchain finished his southern latitude work at the fortress on Montjuïc, the hill above Barcelona harbour, and had earlier measured the latitude at his lodgings in the city. Both were careful measurements of the same quantity by the same excellent astronomer with the same instrument. In March 1794 he compared them and they disagreed by three seconds of arc.
+Méchain finished his southern latitude work at the fortress on Montjuïc, the hill above Barcelona harbor, and had earlier measured the latitude at his lodgings in the city. Both were careful measurements of the same quantity by the same excellent astronomer with the same instrument. In March 1794 he compared them and they disagreed by three seconds of arc.
 
 Three seconds of arc is about a six-hundredth of the width of the full moon. On the ground, it is a little over ninety meters. It is a very small number, and a fatal one, because the two figures were both his and there was no third figure to adjudicate. War with Spain had closed the border behind him and he could not get back to the hill to remeasure.
 
-He concealed it. When the international commission met in Paris in 1799 to fix the meter, the numbers Méchain supplied had been adjusted to remove the discrepancy. He spent the rest of his life trying to make the disagreement go away, went back into Spain in 1803 to redo the work, contracted yellow fever, and died at Castellón de la Plana on 20 September 1804 at the age of sixty. Delambre, preparing the official record of the survey afterwards, worked through the notebooks and found the alterations.
+He concealed it. When the international commission met in Paris in 1799 to fix the meter, the numbers Méchain supplied had been adjusted to remove the discrepancy. He spent the rest of his life trying to make the disagreement go away, went back into Spain in 1803 to redo the work, contracted yellow fever, and died at Castellón de la Plana on September 20, 1804, at the age of sixty. Delambre, preparing the official record of the survey afterward, worked through the notebooks and found the alterations.
 
 Set aside the concealment, which belongs to Méchain. The structure underneath it is the one the food truck had. Two records of the same quantity failed to agree on their overlap, the leftover would not go to zero, and the one move that could have driven it to zero, going back to the hill with the instrument, had been made unavailable. He was in the position of Alice and Bob with the van permanently in the way. A mismatch that cannot be repaired does not resolve itself and does not fade.
 

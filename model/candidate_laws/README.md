@@ -24,6 +24,10 @@ The [archive](../archived_laws/README.md) preserves earlier laws, including the 
 
 Three experimental rules change the answer or the memory it leaves. [Janus Balance](janus_balance/README.md) implements a joint question that the sharp rule cannot ask. [Janus Retain](janus_retain/README.md) tests how much of an input survives a partial answer. [Janus Transport](janus_transport/README.md) keeps a second response on every branch and gives exactly ten return orientations on native questions. Each has its own scorecard. No combination of their results establishes a clock or a particle on the reference law.
 
+[Janus Echo](janus_echo/README.md) uses local disagreement to orient three replies. Disjoint patches recover a hidden sign and compare [field phases](janus_echo/CLOCK.md). These periods have no calibration as proper time. [Scorecard](janus_echo/SCORECARD.md)
+
+[Janus Carry](janus_carry/README.md) tests how an earlier disagreement changes a later signal. On a prepared screen four observers each receive a response earlier after a release at the preceding sender than after a separate release at the following one. For this detector the order excludes a reciprocal travel law with fixed endpoint delays. A relay with memory explains the records. [Scorecard](janus_carry/SCORECARD.md)
+
 ## Criteria for one law
 
 A law that assumes the Born rule or prescribes the quantum update after a measurement can test their consequences. It remains incomplete until it explains why those rules follow from repair. A programmed gauge action, a supplied metric and an imposed Einstein equation leave the corresponding derivations open. No current law closes all four chains on one construction.

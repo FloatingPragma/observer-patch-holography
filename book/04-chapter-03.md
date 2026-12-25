@@ -18,7 +18,7 @@ Lewis Carroll got there first. In *Sylvie and Bruno Concluded*, published in 189
 
 That is the whole argument. A description that leaves nothing out is a duplicate. A duplicate tells you precisely as much as the original does and adds nothing to it. Description begins where something gets left out. A boundary is what makes a thing a describer rather than a copy. It belongs at the top of the list rather than in a footnote about limitations.
 
-**It has to write.** A description exists where it is recorded and nowhere else, because an unrecorded one leaves the world in exactly the state it would have been in had nobody formed it. So there has to be a somewhere: a state, a mark, a position, a magnetisation, anything at all that can be in one configuration rather than another and stay that way.
+**It has to write.** A description exists where it is recorded and nowhere else, because an unrecorded one leaves the world in exactly the state it would have been in had nobody formed it. So there has to be a somewhere: a state, a mark, a position, a magnetization, anything at all that can be in one configuration rather than another and stay that way.
 
 **It has to read what it holds, and the reading has to make a difference.** Seal the thermostat's set number behind glass where the switch cannot get at it. Every part still works. The sensor senses, the number sits there at twenty degrees, the room is cold, and the boiler stays off, because nothing in the device ever consults the number for any purpose. What is left on the wall works as a thermometer and nothing more.
 
@@ -72,7 +72,7 @@ The list has three things on it. Anything else that gets proposed describes how 
 
 Which brings up the vocabulary problem. It has to be handled here because the word has been widely misread.
 
-The word "observer" arrived in physics through relativity, where it never meant a person and was never intended to. An observer in Einstein's sense is a coordinate frame: a convention for assigning three numbers and a time to an event. Textbooks anthropomorphise them for readability, and then have to explain that these observers are equipped with rulers laid out across all of space and clocks at every point, synchronised in advance. Nobody was confused, because everybody knew the word was shorthand for bookkeeping.
+The word "observer" arrived in physics through relativity, where it never meant a person and was never intended to. An observer in Einstein's sense is a coordinate frame: a convention for assigning three numbers and a time to an event. Textbooks anthropomorphize them for readability, and then have to explain that these observers are equipped with rulers laid out across all of space and clocks at every point, synchronized in advance. Nobody was confused, because everybody knew the word was shorthand for bookkeeping.
 
 Quantum mechanics then borrowed the same word for something that had to do the measuring. The shorthand stopped being harmless. If the theory says that an observation produces a definite outcome, and "observer" sounds like it means a person, then it sounds like the theory says people produce definite outcomes by paying attention. Which is not what any version of the mathematics says, and is nonetheless what a great many people have taken away from it.
 
@@ -88,11 +88,11 @@ An observer here is any bounded system that keeps records. A thermostat is one. 
 
 There is a second misreading, subtler than the first and more persistent, and the one that makes people suspicious of observer-centered physics for good reasons.
 
-Putting observers at the bottom sounds like putting *us* at the bottom. That sounds like a demotion of the universe in favour of the people looking at it. It sounds like the world is shaped by our attention.
+Putting observers at the bottom sounds like putting *us* at the bottom. That sounds like a demotion of the universe in favor of the people looking at it. It sounds like the world is shaped by our attention.
 
 That is the opposite of what is being said. An observer in this book does not get what it wants. It gets what it can consistently record. The second is far more restrictive than the first. The thermostat cannot decide the room is warm. It can hold a number, and the number can be wrong, and being wrong has consequences it does not choose. Everything in the next twenty-nine chapters comes from what a bounded record-keeper is *forbidden* to do: it cannot see everything, it cannot write without limit, it cannot compare what it has no access to, and it cannot disagree with its neighbors indefinitely without something giving way.
 
-There is a cheap way to feel the asymmetry. Set the thermostat to twenty-five degrees in January and switch the boiler off at the wall. The device will hold the number twenty-five for as long as you care to leave it, and the room will be freezing, and nothing anywhere in the arrangement will bend. A record-keeper may write whatever it likes. What it cannot do is make the comparison come out in its favour. That gap, between what a thing may write and what it finds when it checks, is where every result in this book comes from.
+There is a cheap way to feel the asymmetry. Set the thermostat to twenty-five degrees in January and switch the boiler off at the wall. The device will hold the number twenty-five for as long as you care to leave it, and the room will be freezing, and nothing anywhere in the arrangement will bend. A record-keeper may write whatever it likes. What it cannot do is make the comparison come out in its favor. That gap, between what a thing may write and what it finds when it checks, is where every result in this book comes from.
 
 Observer-first is constraint-first. Nothing anywhere in this book turns on anybody wanting anything.
 

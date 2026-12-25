@@ -30,7 +30,7 @@ Leave a room alone for long enough and everything in it arrives at one temperatu
 
 Look at what the single number does. Bring any object at all into the room and the number tells you which way heat will move, for that object and for every other one, without anybody consulting how the room got there. Physicists run that argument the other way daily: write down the system, work out which equilibrium it settles into, and the equilibrium follows from the machinery.
 
-Run that argument backwards.
+Run that argument backward.
 
 Chapter sixteen took a settled arrangement, the kind the repair law leaves where it finds it, and called the odds it assigns the reference. A state of that kind is in equilibrium, and equilibrium is a word with a hole in the middle of it. In equilibrium with respect to what? Being settled means being unchanged by something. A state is a list of odds. No change is named anywhere on the list.
 

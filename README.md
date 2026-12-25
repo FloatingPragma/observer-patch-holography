@@ -379,7 +379,7 @@ try a different one. The [reproduction guide](REPRODUCE.md) covers a clean check
 | [Observers Are All You Need](paper/observers_are_all_you_need.pdf) | The whole argument in plain words |
 | [An Executable Observer](paper/executable_observer_construction.pdf) | The repair law, its runs and what named observers record |
 | [Reality as a Consensus Protocol](paper/reality_as_consensus_protocol.pdf) | Neighbours who only compare and repair end with one history |
-| [Screen Microphysics](paper/screen_microphysics_and_observer_synchronization.pdf) | Why the repair rule is the only fair one, and the field on the screen |
+| [Screen Microphysics](paper/screen_microphysics_and_observer_synchronization.pdf) | The twelve-port cell, the one fair rule for evening out a load, and the field on the screen |
 | [Gauge Structure](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) | Why the forces are those of the Standard Model |
 | [The Particle Zoo](paper/deriving_the_particle_zoo_from_observer_consistency.pdf) | Which lasting patterns observers can tell apart |
 | [Spacetime and Einstein Dynamics](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) | From one patch to a shared spacetime with gravity |

@@ -2,7 +2,7 @@
 
 Michael Faraday distrusted the word pole. It had been attached to the two ends of a battery for decades and it smuggled in a theory, that something sits at each end attracting and repelling across a distance, which was the account of electrochemistry he believed was wrong. What he wanted was a pair of words naming where the current went in and where it came out, committed to nothing else.
 
-So in the spring of 1834 he wrote to William Whewell at Trinity College, Cambridge, who had the Greek. Candidates went back and forth between them: eisode, exode, zetode, dexiode, skaiode, orthode, anthode. On 5 May, Whewell came back with anode and cathode, on the ground that short words get adopted and elaborate ones do not, and threw in ion, anion and cation while he was about it. Faraday replied ten days later to say he had taken all of them, and that his colleagues' objections subsided the moment he mentioned whose idea they were.
+So in the spring of 1834 he wrote to William Whewell at Trinity College, Cambridge, who had the Greek. Candidates went back and forth between them: eisode, exode, zetode, dexiode, skaiode, orthode, anthode. On May 5, Whewell came back with anode and cathode, on the ground that short words get adopted and elaborate ones do not, and threw in ion, anion and cation while he was about it. Faraday replied ten days later to say he had taken all of them, and that his colleagues' objections subsided the moment he mentioned whose idea they were.
 
 Anode and cathode name a direction and a doorway. They say nothing whatever about what is traveling, which is why they outlived the theory they were coined for. The entries below try for the same restraint.
 
@@ -114,7 +114,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Gateway.** One of the three links joining a home of the simulated screen to the homes beside it. On the repair law every home is enrolled from the start, a piece the model supplies, and a seal written at one home enters another's collection exactly as many versions later as there are gateways between them.
 
-**Gauge.** A symmetry whose convention is picked separately at every place, and its gauge freedom is the freedom it leaves each place to pick its own labels with nobody else consulted. Twelve observers each choosing for themselves make twelve such choices, and what settles between them is the relation between their labels. On an echosahedron a cell's gauge freedom is which of its twelve ports it calls port zero and which way round it counts.
+**Gauge.** A symmetry whose convention is picked separately at every place, and its gauge freedom is the freedom it leaves each place to pick its own labels with nobody else consulted. Twelve observers each choosing for themselves make twelve such choices, and what settles between them is the relation between their labels. On an echosahedron a cell's gauge freedom is which of its twelve ports it calls port zero and which way around it counts.
 
 **Generation.** One complete list of matter states of the Standard Model, fifteen of them, ten from picking two slots out of five and five from picking four. The world runs three copies. The five levels of a cell's code have room for exactly one list, with the charge values as input. Two input clauses bound the count: fewer than three leaves matter and antimatter with no physical difference between them, and more than five and three eighths costs the weak force its weakening at short range. They put it between three and five and pick none, and three alike directions give at most two rates, so the families are not identified.
 
@@ -260,7 +260,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Tick.** One committed record of an observer. No record fixes its length; the model can take one active write to be one Planck time as a convention of units, the law itself assigns no second, and every value in seconds inherits that convention. Each observer's clock reads zero at its own first record, and no clock belongs to the world as a whole.
 
-**Tsirelson ceiling.** The quantum ceiling on the four-question score, 2 times the square root of 2, a winning fraction of about 85.36 percent. Answer sheets, and every written record with its answers fixed on each side, top out at 2, or 75 percent. A world that only forbade signalling would allow scores above the ceiling; non-commuting questions and a state put it at 2√2 exactly.
+**Tsirelson ceiling.** The quantum ceiling on the four-question score, 2 times the square root of 2, a winning fraction of about 85.36 percent. Answer sheets, and every written record with its answers fixed on each side, top out at 2, or 75 percent. A world that only forbade signaling would allow scores above the ceiling; non-commuting questions and a state put it at 2√2 exactly.
 
 **Verifier.** Anything that runs the check on the exposed readings and settles whether a patch's claim about its own work holds. The inside of the patch never enters it, because the check is arithmetic, and arithmetic is indifferent to whose readings it gets.
 

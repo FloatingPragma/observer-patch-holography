@@ -1,6 +1,6 @@
 # 8. Why Can Strangers Agree Without a Boss?
 
-Forty-three seconds without a connection between two rooms full of computers cost GitHub the better part of a day. One link kept the computers on one coast of America in touch with the ones on the other, exchanging messages to keep their copies of the records in agreement. At 22:52 UTC on 21 October 2018, maintenance work at its East Coast network hub cut that link. It came back in less than a minute.
+Forty-three seconds without a connection between two rooms full of computers cost GitHub the better part of a day. One link kept the computers on one coast of America in touch with the ones on the other, exchanging messages to keep their copies of the records in agreement. At 22:52 UTC on October 21, 2018, maintenance work at its East Coast network hub cut that link. It came back in less than a minute.
 
 During that forty-three-second break, GitHub's database-topology software did what it was built to do. It runs a leader-election protocol called Raft. It could not reach the East Coast machines, and Raft carries no test that separates a machine which has stopped answering from one that has stopped. What it does instead is count. The nodes that could hear one another formed a majority, agreed among themselves that the East Coast primary was gone, and promoted a cluster on the West Coast to accept writes in its place.
 
@@ -14,7 +14,7 @@ So how does a crowd of parties who cannot see each other's internal state, who s
 
 ## Two ways to be broken
 
-In 1982 Leslie Lamport, Robert Shostak and Marshall Pease published a paper in *ACM Transactions on Programming Languages and Systems* called "The Byzantine Generals Problem", about a group of commanders surrounding a city who must agree on whether to attack, and some of whom are traitors.
+In 1982 Leslie Lamport, Robert Shostak and Marshall Pease published a paper in *ACM Transactions on Programming Languages and Systems* called "The Byzantine Generals Problem," about a group of commanders surrounding a city who must agree on whether to attack, and some of whom are traitors.
 
 Lamport wanted a nationality for the traitors that no reader would object to, and settled on Albania, which at the time was sealed tightly enough that he doubted any Albanian would ever see the paper. His colleague Jack Goldberg pointed out that there were Albanians outside Albania and that Albania might not stay sealed forever. Byzantium, gone since 1453, raised neither problem.
 
@@ -22,7 +22,7 @@ A **crash fault** stops. The machine dies, the process is killed, the power goes
 
 A **Byzantine fault** keeps talking. It sends messages that are wrong, or that are inconsistent with each other, or that say one thing to one neighbor and something else to another, all of it with no outward sign that anything has happened. Malice is one way to get there and by far the least common. A memory cell that flips, a disk returning data from before the last write, a program that applied half of an update and then fell over: each of these produces a participant confidently answering questions with garbage. The confidence is the whole of the problem, because the other participants have no way to weigh it.
 
-On 18 May 2003 a vote-counting machine in Schaerbeek, in Brussels, credited one candidate in the Belgian general election with 4,096 votes that nobody had cast. No fault was ever found in the software. The official finding was a spontaneous inversion of a single bit in memory at the thirteenth position, a position worth two to the twelfth, which is 4,096. The machine reported the result the way it reported every other result, with no error and no warning. The reason anyone caught it was that the municipality had returned more votes than it had voters.
+On May 18, 2003, a vote-counting machine in Schaerbeek, in Brussels, credited one candidate in the Belgian general election with 4,096 votes that nobody had cast. No fault was ever found in the software. The official finding was a spontaneous inversion of a single bit in memory at the thirteenth position, a position worth two to the twelfth, which is 4,096. The machine reported the result the way it reported every other result, with no error and no warning. The reason anyone caught it was that the municipality had returned more votes than it had voters.
 
 Crash faults are cheap to survive. You wait, you notice the silence, you carry on without the missing party. Byzantine faults are expensive. The exact price is a short piece of arithmetic.
 
@@ -42,7 +42,7 @@ Notice also what the four dots require you to have before any of this starts: a 
 
 ## What Fischer, Lynch and Paterson proved
 
-In April 1985 the *Journal of the ACM* published a paper by Michael Fischer, Nancy Lynch and Michael Paterson titled "Impossibility of Distributed Consensus with One Faulty Process".
+In April 1985 the *Journal of the ACM* published a paper by Michael Fischer, Nancy Lynch and Michael Paterson titled "Impossibility of Distributed Consensus with One Faulty Process."
 
 Suppose messages always arrive eventually, but with no bound on how long they take. Suppose one single participant may crash, and only crash: no lying, no corruption, one machine that stops. Then there is no deterministic protocol that guarantees both that everybody who decides decides the same thing and that everybody decides at all.
 
@@ -58,7 +58,7 @@ The second gives up determinism. Let participants flip coins, which Michael Ben-
 
 A leader with a timeout, or a coin. Every consensus protocol running in production is one of those two, or both.
 
-The failover on 21 October 2018 was the first hatch working as designed. The nodes that could see each other formed a quorum, elected a new topology and never disagreed with one another about it, which is exactly what a protocol standing on partial synchrony promises: agreement always, progress when the network behaves. What diverged was the data underneath, because the databases accepting writes on the East Coast were not participants in the election and had made nobody any promises at all. Agreement held, about which machine was in charge rather than about the 954 writes.
+The failover on October 21, 2018, was the first hatch working as designed. The nodes that could see each other formed a quorum, elected a new topology and never disagreed with one another about it, which is exactly what a protocol standing on partial synchrony promises: agreement always, progress when the network behaves. What diverged was the data underneath, because the databases accepting writes on the East Coast were not participants in the election and had made nobody any promises at all. Agreement held, about which machine was in charge rather than about the 954 writes.
 
 ## A leader and a clock
 
@@ -68,7 +68,7 @@ What that machinery buys is a single history that every participant agrees on, i
 
 ## Twenty strangers
 
-In May 2018 a pseudonymous group calling itself Team Rocket posted a paper to a file sharing network, "Snowflake to Avalanche: A Novel Metastable Consensus Protocol Family for Cryptocurrencies", describing a way of reaching agreement in which nobody is in charge and nobody holds the tally.
+In May 2018 a pseudonymous group calling itself Team Rocket posted a paper to a file sharing network, "Snowflake to Avalanche: A Novel Metastable Consensus Protocol Family for Cryptocurrencies," describing a way of reaching agreement in which nobody is in charge and nobody holds the tally.
 
 Each participant keeps two things: its current preference, and a counter. That is the whole of its state. There is no vote count, no view of the network, no record of who said what.
 
@@ -110,7 +110,7 @@ On the simulated sphere of chapter ten the cone of the journals is exact from th
 
 Two distant readings in this world can be correlated, and chapter six built an arrangement where they are correlated by force, since the twelve observers had exactly one consistent state available to them and every one of them was pinned by it. Correlation is allowed and is ordinary. What no arrangement permits is a distant party choosing what you read. There is no dial they can turn, because the only channel between you is the wiring and the wiring has a pace, so whatever they do arrives as something that walked, or does not arrive.
 
-Correlation without communication is the shape of the Delft result from the prologue, where two laboratories 1.3 kilometers apart got answers that matched too often and could not use the matching to send each other a single bit. In an arrangement whose only channels are its overlaps, that combination is arithmetic about which observers are within how many steps of which. The name for it is **no-signalling**, arriving here before there are any particles to attach it to.
+Correlation without communication is the shape of the Delft result from the prologue, where two laboratories 1.3 kilometers apart got answers that matched too often and could not use the matching to send each other a single bit. In an arrangement whose only channels are its overlaps, that combination is arithmetic about which observers are within how many steps of which. The name for it is **no-signaling**, arriving here before there are any particles to attach it to.
 
 ## Only the conflicts
 

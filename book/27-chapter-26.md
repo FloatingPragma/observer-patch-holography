@@ -26,7 +26,7 @@ On the twelve-port carrier the ports stand in for the places. Give every port a 
 
 ## Twelve numbers that add to nothing
 
-Chapter twelve left a law sitting at the ports: what a port pushes out along its five seams is the charge it holds. That is Gauss's law with the geometry taken out of it. By itself that law picks no field, since a current going round in a circle leaves every port's books balanced, so one list of charges comes back with a whole family. One member of the family has the least energy, the one with no circulation in it.
+Chapter twelve left a law sitting at the ports: what a port pushes out along its five seams is the charge it holds. That is Gauss's law with the geometry taken out of it. By itself that law picks no field, since a current going around in a circle leaves every port's books balanced, so one list of charges comes back with a whole family. One member of the family has the least energy, the one with no circulation in it.
 
 Energy on this carrier is a sum over the thirty seams. Each seam contributes the square of the number sitting on it. Squaring is what makes circulation expensive: a current running around a loop delivers nothing to any port and puts a value on every seam it crosses, and every one of those values gets squared and added in. So the arrangement of least energy is the one that has stopped moving anything it does not have to move. On a wiring diagram with nineteen independent loops there is exactly one such arrangement for any list of charges.
 
@@ -166,7 +166,7 @@ On the five-level code the port pulses generate one group, the three blocks with
 
 Forces need something to act on. The next question is which charged matter can sit on the carrier while respecting that response.
 
-The catalogue of things that do exist makes that look difficult. The electron carries one unit of electric charge. The down quark carries one third of a unit and the up quark carries two thirds, and every quark carries one of three color charges besides, and the whole arrangement is repeated three times over with identical charges. Thirds, in a world assembled out of a table of whole numbers. And three of everything.
+The catalog of things that do exist makes that look difficult. The electron carries one unit of electric charge. The down quark carries one third of a unit and the up quark carries two thirds, and every quark carries one of three color charges besides, and the whole arrangement is repeated three times over with identical charges. Thirds, in a world assembled out of a table of whole numbers. And three of everything.
 
 ## Following the response into matter
 

@@ -24,7 +24,7 @@ it is the half that usually gets dropped.
 
 ## Introduction
 
-Imagine playing a computer game. On the screen you see a tree, a river and perhaps a rather badly behaved horse. The game works because something keeps track of where things are, what happens to them and what changes when you do something. A few simple rules, followed many times, can produce a surprisingly complicated world.
+Imagine playing a computer game. On the screen you see a tree, a river and perhaps a horse that refuses to behave. The game works because something keeps track of where things are, what happens to them and what changes when you do something. A few simple rules, followed many times, can produce a surprisingly complicated world.
 
 That makes computation a useful idea when thinking about nature. Computation is the process of working out what follows from information and rules. You do it when you add two numbers with a pencil. A traffic light does it when it changes in response to a car approaching. The word covers a great deal more than what happens in a laptop.
 
