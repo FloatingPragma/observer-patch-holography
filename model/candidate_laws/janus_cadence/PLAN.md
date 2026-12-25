@@ -35,3 +35,11 @@ For the active test give the other end of the contact 20, 23 a detector. On its 
 - Check every receipt against its author and every first delivery against the shortest contact paths. Store hashes of the books and authored pages by batch. Reproduce the page streams separately with the pinned Collider kernel. Keep a recurrence calculation separate from a settled run.
 
 No rate or area in physical units, continuum geometry, quantum dynamics or identification of matter is assumed in the score.
+
+## 2b · Can a correlated launch imitate a shared clock conversion?
+
+This follow-up uses an example selected by solving the product equations after the first trials. It tests the calculation against the executable repair. It gives no estimate of frequency in free runs.
+
+Set negative launch products at homes 1, 2, 31, 39, 42, 43, 48, 54, 57, 59, 62, 70, 71 and 75. Use no detector. Run A, B and plain in that order on 80 homes from seed 14715000, incrementing by one and scheduling as above. Repeat A in the two other orders with the same draws. Check all deliveries and reproduce the three page streams with the pinned kernel.
+
+At each of the twelve patches use only the first two period-five pairs to select a rate. Require all starts to be active. On A the patches at 0, 1, 2, 5, 13 and 33 should repeat each sample twice. The other six should advance immediately. Require all twelve forecasts to agree through position five. At position six require the first misses at exactly 1, 2, 10, 13, 21, 26 and 33. Only 0 and 58 should survive to the end. On B require incompatible starts at 2, 26 and 49. On plain require every patch to keep the immediate rate throughout. Any discrepancy rejects the corresponding prediction.
