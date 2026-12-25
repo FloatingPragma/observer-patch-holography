@@ -8,6 +8,8 @@ The change of questions is sufficient to explain the observations. These experim
 
 The [transit test](TRANSIT.md) gives a limit on the dynamics. A change of background alters the response along a path. It leaves the difference made by the probe in the product field unchanged. This restriction holds throughout the stated class of local rules without extra memory.
 
+A separate [one-bit control](alternate/README.md) delays a pulse sent after the opening from position 8 to 11 at two receivers. Every earlier receiver record is identical with the pulse present or absent at fixed background. Skipping a contact decision explains the delay. The angular calibration is unchanged. The product equation and the location claims above concern the original rule.
+
 [Design](DERIVATION.md) · [Plan](PLAN.md) · [Readings](results.json) · [Blind test](LOCATION.md) · [Scorecard](SCORECARD.md) · [Replay](#replay)
 
 ## 1 · What the homes do
@@ -57,6 +59,7 @@ python -B -m model.candidate_laws.janus_interval.trial
 python -B -m model.candidate_laws.janus_interval.search
 python -B -m model.candidate_laws.janus_interval.patches
 python -B -m model.candidate_laws.janus_interval.transit
+python -B -m model.candidate_laws.janus_interval.alternate.trial
 python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_interval
 node model/candidate_laws/janus_interval/collider.mjs "$LDC/docs/kernel"
 ~~~

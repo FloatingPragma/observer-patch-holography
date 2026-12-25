@@ -52,8 +52,10 @@ function step(seed,h,p,odd,control,targets) {
   return entry;
 }
 
-function settle(level,start,arm,hash,mark = h => arm === "source" && h === 0) {
+function settle(level,start,arm,hash,mark = h => arm === "source" && h === 0,
+                pulse = null, alternate = false) {
   const {n,across,back} = screen(false,level);
+  const memory = new Int8Array(3*n).fill(1);
   const homes = Array.from({length:n}, (_,i)=>i);
   let prior, previous;
   for (let r=0; r<=[5,11][level]; r++) {
@@ -74,9 +76,14 @@ function settle(level,start,arm,hash,mark = h => arm === "source" && h === 0) {
       for (const h of homes) {
         const tail = at(previous,h,2);
         const change = [0,1,2].map(k => product(previous,h)*product(previous,across[3*h+k]));
-        const targets = change.map((c,k) => c*at(prior ?? previous,h,k)[0]);
+        const targets = change.map((c,k) => {
+          const act = alternate && memory[3*h+k] < 0 ? 1 : c;
+          memory[3*h+k] *= c;
+          return act*at(prior ?? previous,h,k)[0];
+        });
         const odd = change.reduce((a,b) => a*b) === -1;
         prepare[h] = step(seed,h,signed(tail[1],tail[3]),odd,arm==="control",targets);
+        if (pulse === h && r === 1) prepare[h].poles[0] = OPP[prepare[h].poles[0]];
       }
     }
     const {files} = run({...options,prepare});
@@ -148,3 +155,18 @@ for (const background of [[],[6,9],[6]]) {
 }
 assert.equal(traceHash.digest("hex"),transit.pages);
 console.log("Transit",6,"authored streams checked");
+
+const late = JSON.parse(readFileSync(new URL("alternate/results.json",import.meta.url),"utf8"));
+const cases = [[0,[21,78]],[3,[7,74]],[3,[11,69]]];
+for (const [arm,receipt] of Object.entries(late)) {
+  const batch = sha();
+  for (const [i,[sender,pair]] of cases.entries()) {
+    for (const marks of [[],pair]) {
+      for (const pulse of [null,sender]) {
+        settle(1,receipt.first+i,"source",batch,h => marks.includes(h),pulse,arm==="alternate");
+      }
+    }
+  }
+  assert.equal(batch.digest("hex"),receipt.pages);
+  console.log(arm,receipt.count,"late pulse streams checked");
+}
