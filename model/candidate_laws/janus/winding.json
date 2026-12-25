@@ -1,0 +1,144 @@
+{
+  "cases": [
+    {
+      "seed": 1044,
+      "reverse": false,
+      "digest": "89bc5f41f0757bc5e8c0a0edf2171f8464143786009469d553f87152470a1f79",
+      "corners": 12,
+      "summary": {
+        "balanced": 58,
+        "multiple": 3,
+        "unchanged_with_flux": 0,
+        "unchanged_nonzero": 4,
+        "active": 15,
+        "contour_zero": 2
+      },
+      "sha256": "59b384aafad397a1c688b672579aea1ba9b6d0f9586c3ba3e8a416602b0865d0",
+      "forecast": {
+        "options": 44,
+        "counts": [
+          [1, 0],
+          [0, 0],
+          [0, 1],
+          [0, 0]
+        ],
+        "currents": [
+          [0, 0, 0, 0, 0],
+          [0, 0, 0, 0, 1],
+          [0, 0, 0, 0, 0],
+          [-1, 0, 0, 0, 0]
+        ]
+      }
+    },
+    {
+      "seed": 1044,
+      "reverse": true,
+      "digest": "758819874bfa3b3f77a7c15f6065ec9d17f1bee7938af17c02e9f581db2fb2cd",
+      "corners": 12,
+      "summary": {
+        "balanced": 54,
+        "multiple": 3,
+        "unchanged_with_flux": 0,
+        "unchanged_nonzero": 1,
+        "active": 11,
+        "contour_zero": 6
+      },
+      "sha256": "731553a88b4b19cf894a4a401cc19219c4bc011ad8759b3e8e3c4dc01ea9fb93",
+      "forecast": {
+        "options": 44,
+        "counts": [
+          [0, 0],
+          [0, 0],
+          [0, 0],
+          [0, 0]
+        ],
+        "currents": [
+          [0, 0, 0, 0, 1],
+          [0, 0, 0, 0, 0],
+          [-1, 0, 0, 0, 0],
+          [0, 0, 0, 0, 0]
+        ]
+      }
+    },
+    {
+      "seed": 20261224,
+      "reverse": false,
+      "digest": "1d5472db8abd2840628aa0b33c0cca6c444c3fba9babafd1a8468917e58b4c3c",
+      "corners": 42,
+      "summary": {
+        "balanced": 456,
+        "multiple": 26,
+        "unchanged_with_flux": 2,
+        "unchanged_nonzero": 13,
+        "active": 85,
+        "contour_zero": 6
+      },
+      "sha256": "ca2304402129db896f715bf52107813f5f5b9758db990587da263038af804853"
+    },
+    {
+      "seed": 14253500,
+      "reverse": false,
+      "digest": "cdb1a9b809f1da34464cc4742e5b9cdb2f16f0b1fea1168e66e0762bcd316e91",
+      "corners": 42,
+      "summary": {
+        "contour_zero": 6,
+        "balanced": 456,
+        "multiple": 40,
+        "unchanged_with_flux": 5,
+        "unchanged_nonzero": 17,
+        "active": 114
+      },
+      "sha256": "4669857f799bfb60388c08de8da7af00c693588f011ed83fe18ad8ebb6b7cc65"
+    }
+  ],
+  "interval": {
+    "asynchronous": [
+      [],
+      [16, 17, 20, 21]
+    ],
+    "only_five": [
+      [0, 1],
+      [1, 2],
+      [0, 1],
+      [0, 1],
+      [0, 1]
+    ],
+    "peak": [
+      [
+        [0, 1],
+        [0, 1],
+        [0, 1],
+        [0, 1],
+        [0, 1]
+      ],
+      [
+        [0, 1],
+        [0, 1],
+        [0, 1],
+        [0, 1],
+        [1, 2]
+      ],
+      [
+        [0, 1],
+        [0, 1],
+        [0, 1],
+        [0, 1],
+        [0, 1]
+      ]
+    ],
+    "prisms": [
+      {
+        "boundary": 12,
+        "triangles": [30, 21, 7, 24, 10, 11, 8, 9, 10, 4]
+      },
+      {
+        "boundary": 25,
+        "triangles": [19, 17, 10, 29, 53, 14, 64, 43, 37]
+      }
+    ]
+  },
+  "controls": {
+    "v6_changed": 37,
+    "v7_changed": 38
+  }
+}
