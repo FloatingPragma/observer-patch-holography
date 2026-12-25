@@ -16,6 +16,8 @@ For each sign, express its bit as a sum of measured rows of the two books. Each 
 
 **Fresh test.** Freeze the masks from the single launches. Give the readers no launch labels, seeds or sender books. On seeds 14628000 through 14628063, compare their answer with both recorded sender products. All 64 matched. The [mixtures](REGION_PLAN.md) balance the four sign pairs. They test decoding and do not estimate the reference agreement rate.
 
+**Can any other part of the book give the answers away?** As a follow-up, hold the draws of release 47 fixed. In each arm change the sign at 74, at 76 and at both, allowing the other launch bits to vary. Find the changes from the single-launch calibration. Require identical whole books for 43 alone at entry 3, then for 51 alone there, then for both together at entry 2. In the changed arm also test both together at entry 3. The [21 matched comparisons](matched.json) all preserved every field of the stated prefixes, including the opening signs used below. These are checks on the law. Each block starts with its baseline. The three changes in each view follow in the order above. The seed stays fixed within the block and the legal schedule cycles with the index.
+
 ## 2b · A response at three resolutions
 
 **Sorting rule.** From each receiver's own opening triple take the first signs of pages two and three. These sort the book into one of four bins. The corresponding signs from the second triple split each bin into four. Preserve every bin, including empty ones, and both identities when the books meet. Consider the entropy of **one specified bin** at each depth $k=0,1,2$ across repeated releases. Pooling all bins would recover both books at every resolution.
@@ -70,7 +72,13 @@ $$
 \bigl(R''-(a_++a_-+d)R'/2\bigr)/b .
 $$
 
-The [exact calculation](test_area.py) verifies $Q'<0$ on $0.9<z<1$. As a control the full pair metric on a sphere of radius two gives the constant $Q=-3/2800$.
+The [exact calculation](test_area.py) gives, with $t=z^2$,
+
+$$
+Q'=-\frac{256z(32204800 t^3+442150784 t^2+126782000 t-289638125)}{189(25-16t)^5}.
+$$
+
+The polynomial in parentheses is positive at $t=81/100$ and increasing for positive $t$. Thus $Q'<0$ on $0.9<z<1$. As a control the full pair metric on a sphere of radius two gives the constant $Q=-3/2800$.
 
 **Consequence.** The metric is analytic in the interior. On the compact interval $0.989\le z\le0.991$ the normal-coordinate expansion and its first derivative in the centre are uniform for sufficiently small radii. This follows by Taylor expansion of the smooth volume density in normal coordinates, followed by smooth inversion for $r/\ell$ near 1. Hence
 

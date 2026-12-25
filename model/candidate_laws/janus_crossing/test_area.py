@@ -133,6 +133,9 @@ def test_early_ceiling():
         for gain in gains:
             positive(2 / (1 + sign * z) + gain * dd, lo, hi)
     q = area_correction(w, z, transverse)
+    t = z**2
+    poly = 32204800 * t**3 + 442150784 * t**2 + 126782000 * t - 289638125
+    assert q.diff(z) == -256 * z * poly / (189 * (25 - 16 * t) ** 5)
     positive(-q.diff(z), Q(9, 10), 1)
 
 

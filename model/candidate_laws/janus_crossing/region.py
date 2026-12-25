@@ -7,6 +7,7 @@ from pathlib import Path
 from . import contrast as c, law, trial
 
 RECORD = Path(__file__).with_name("region.json")
+MATCHED = RECORD.with_name("matched.json")
 HOMES = (43, 51)
 POSITION = 3
 
@@ -50,9 +51,59 @@ def run(masks):
     return batch.receipt(dict(masks=masks, correct=correct, matches=matches))
 
 
-if __name__ == "__main__":
-    receipt, singles, _ = c.measure(0)
-    assert receipt == json.loads(c.RECORD.read_text(encoding="utf-8"))[0]
-    RECORD.write_text(
-        json.dumps(run(calibrate(singles)), indent=2) + "\n", encoding="utf-8"
+def matched(arm, singles):
+    """Change either or both authors while keeping the observed books identical."""
+    near = trial.neighbours(1)
+    seed = 14628047
+    original = launch(47)
+    d = c.BASE ^ (c.SWITCH if arm else 0)
+    pages = sha256()
+    journals = sha256()
+    masks = []
+
+    def settle(flip):
+        a = original ^ flip
+        books = law.settle(1, seed, opening=0, launch=(a, a ^ d), order=len(masks) % 3)
+        trial.check(books, near)
+        pages.update(trial.encoded(books))
+        journals.update(sha256(repr(books).encode("ascii")).digest())
+        masks.append(hex(a))
+        return books
+
+    baseline = settle(0)
+    views = [((h,), 3) for h in HOMES] + [(HOMES, 2)]
+    if arm:
+        views.append((HOMES, 3))
+    for homes, t in views:
+        _, hidden = c.calibrate(singles, homes, t)
+        # One representative for each of the four possible changes at the authors.
+        flips = {0: 0}
+        for v in hidden:
+            for x in tuple(flips.values()):
+                flips.setdefault((v ^ x) & c.BOTH, v ^ x)
+        for target in (*c.TESTS, c.BOTH):
+            changed = settle(flips[target])
+            assert all(changed[h][: t + 2] == baseline[h][: t + 2] for h in homes)
+            for h in c.SENDERS:
+                before = law.products(baseline[h][1].reply)[0]
+                after = law.products(changed[h][1].reply)[0]
+                assert before ^ after == ((target >> h) & 1)
+    return dict(
+        first=seed,
+        count=len(masks),
+        launches=masks,
+        pages=pages.hexdigest(),
+        journals=journals.hexdigest(),
     )
+
+
+if __name__ == "__main__":
+    checks = []
+    for arm, ref in enumerate(json.loads(c.RECORD.read_text(encoding="utf-8"))):
+        receipt, singles, _ = c.measure(arm)
+        assert receipt == ref
+        if not arm:
+            fresh = run(calibrate(singles))
+        checks.append(matched(arm, singles))
+    for path, results in ((RECORD, fresh), (MATCHED, checks)):
+        path.write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")

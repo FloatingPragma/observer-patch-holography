@@ -1,4 +1,4 @@
-"""Leading area of a fixed statistical volume in a survey of complete books."""
+"""Area through sixth order at fixed statistical volume for a survey of complete books."""
 
 from fractions import Fraction as Q
 from itertools import product

@@ -73,6 +73,9 @@ def test_releases(arm):
     record, singles, mixtures = c.measure(arm)
     survey = ruler.survey(singles, mixtures)
     check_pairs(singles, arm, survey)
+    controls = json.loads(region.MATCHED.read_text(encoding="utf-8"))[arm]
+    assert region.matched(arm, singles) == controls
+    assert controls["count"] == (13 if arm else 10)
     assert survey == json.loads(ruler.RECORD.read_text(encoding="utf-8"))[arm]
     assert record == json.loads(c.RECORD.read_text(encoding="utf-8"))[arm]
     views = record["calibration"]["scores"]

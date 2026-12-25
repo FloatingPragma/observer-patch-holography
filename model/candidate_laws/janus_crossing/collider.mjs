@@ -58,7 +58,7 @@ function relay(history,sites) {
   return odd?-1:1;
 }
 
-function play(level,key,bookings,record=saved[key+level]??saved[key]) {
+function play(level,key,bookings,record=saved[key+level]??saved[key],sameSeed=false) {
   const {n,across,back}=screen(false,level);
   const homes=Array.from({length:n},(_,i)=>i);
   const hash=sha();
@@ -70,7 +70,7 @@ function play(level,key,bookings,record=saved[key+level]??saved[key]) {
     for(let r=0;r<=[5,11][level];r++) {
       const pair=[];
       for(let channel=0;channel<2;channel++) {
-        const seed=record.first+i+100000*(2*r+channel);
+        const seed=record.first+(sameSeed?0:i)+100000*(2*r+channel);
         const options={level,seeds:[seed],full:true,named:"all",receipts:true};
         const inputs=tape(options,homes);
         const prepare={};
@@ -246,5 +246,7 @@ for (const [arm,{calibration,test,twins}] of contrast.entries()) {
   play(1,"calibration",plain.map((_,i)=>launch(1n<<BigInt(i))),calibration);
   play(1,"mixtures",mixtures(32,"contrast"),test);
   if(!arm) play(1,"region",mixtures(64,"region"),load("region.json"));
+  const matched=load("matched.json")[arm];
+  play(1,"same draws",matched.launches.map(x=>launch(BigInt(x))),matched,true);
   for(const record of twins) play(1,"ambiguity",[launch(1n^BigInt(record.scores.flip))],record);
 }
