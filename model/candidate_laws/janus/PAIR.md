@@ -125,7 +125,8 @@ the interval. This stronger statement uses the measured v7 commands.
 The earlier prediction of the v7 indices alone does not supply it.
 
 **Limit.** Extra opposite zeros inside a loop can cancel in its net index
-between observations. A moving or bound pair of identified particles
+between observations. A [comparison between readings](WINDING.md) finds
+such a pair in one reconstruction of this opening and predicts the contact change through v8. A moving or bound pair of identified particles
 would need further evidence. At full collection all homes have the
 same field value. A constant reading gives zero winding if nonzero
 and an undefined winding otherwise. This detector therefore cannot

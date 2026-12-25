@@ -20,6 +20,10 @@ The [archive](../archived_laws/README.md) preserves earlier laws, including the 
 
 [Janus Exchange](janus_exchange/README.md) tests whether the next answer can move to another home after release. [Janus Pair](janus_pair/README.md) preserves one comparison through changes of question. [The price of protection](janus_pair/MIXTURE.md) is that a joint detector distinguishes preparations that give identical single replies. The protected sign has a classical transport law. Particle identity and proper duration remain open.
 
+[The winding test](janus/WINDING.md) asks what the reference law already predicts. Eight observers identify the contact where two windings change. Their records admit different numbers of zeros between the two readings. The [four-author comparison](janus/BLOCK.md) tests what a complete journal can reveal about a joint preparation.
+
+Three experimental rules change the answer or the memory it leaves. [Janus Balance](janus_balance/README.md) implements a joint question that the sharp rule cannot ask. [Janus Retain](janus_retain/README.md) tests how much of an input survives a partial answer. [Janus Transport](janus_transport/README.md) keeps a second response on every branch and gives exactly ten return orientations on native questions. Each has its own scorecard. No combination of their results establishes a clock or a particle on the reference law.
+
 [Janus Echo](janus_echo/README.md) uses local disagreement to orient three replies. Disjoint patches recover a hidden sign and compare [field phases](janus_echo/CLOCK.md). These periods have no calibration as proper time. [Scorecard](janus_echo/SCORECARD.md)
 
 [Janus Carry](janus_carry/README.md) tests how an earlier disagreement changes a later signal. On a prepared screen four observers each receive a response earlier after a release at the preceding sender than after a separate release at the following one. For this detector the order excludes a reciprocal travel law with fixed endpoint delays. A relay with memory explains the records. [Scorecard](janus_carry/SCORECARD.md)
