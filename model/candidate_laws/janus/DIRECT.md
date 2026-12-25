@@ -86,7 +86,7 @@ about the public journal. Keeping $y_k$ restores it.
 
 ## Which claims transfer?
 
-[Stewart's settlement note](https://github.com/KromeMint/OPH_Repair_Assist_Answer/blob/aff0b642ca1bf7f4ae9d4d44038c5d76851d5f8d/OPH_Simultaneous_Settlement_and_Navigability.md)
+[Johnny Greavu's settlement note](https://github.com/KromeMint/OPH_Repair_Assist_Answer/blob/aff0b642ca1bf7f4ae9d4d44038c5d76851d5f8d/OPH_Simultaneous_Settlement_and_Navigability.md)
 suggests reading history directly from local journals. Janus realizes
 this for a receiver with the relevant seals and identified contacts.
 Its fixed slot order, immutable copies and delivery rule are essential

@@ -131,9 +131,9 @@ lean +leanprover/lean4:v4.29.1 model/candidate_laws/janus/Certificate.lean
 
 ## Origin
 
-Robert Aaron Lee Stewart (KromeMint) describes two internal roles and an
-external arbiter in [The Prime Framework, paper 017, §2](https://github.com/KromeMint/Published-For-Public-Review/blob/6985e79a7092afa559801c62f38f5b52c9802f9f/017_The_Prime_Framework_Foundational_Axioms_Mathematical_Architecture_and_Six_Bridges.md#L1-L33).
-His [settlement note](https://github.com/KromeMint/OPH_Repair_Assist_Answer/blob/aff0b642ca1bf7f4ae9d4d44038c5d76851d5f8d/OPH_Simultaneous_Settlement_and_Navigability.md)
+Two internal roles and an external arbiter are described in
+[The Prime Framework, paper 017, §2](https://github.com/KromeMint/Published-For-Public-Review/blob/6985e79a7092afa559801c62f38f5b52c9802f9f/017_The_Prime_Framework_Foundational_Axioms_Mathematical_Architecture_and_Six_Bridges.md#L1-L33), published on GitHub by KromeMint.
+Johnny Greavu's [settlement note](https://github.com/KromeMint/OPH_Repair_Assist_Answer/blob/aff0b642ca1bf7f4ae9d4d44038c5d76851d5f8d/OPH_Simultaneous_Settlement_and_Navigability.md)
 asks when a reader can navigate the history from local journals.
 
 Janus adapts the roles to share a single probe. The projection weights,
