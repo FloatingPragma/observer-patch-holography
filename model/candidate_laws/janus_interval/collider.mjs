@@ -52,7 +52,7 @@ function step(seed,h,p,odd,control,targets) {
   return entry;
 }
 
-function settle(level,start,arm,hash) {
+function settle(level,start,arm,hash,mark = h => arm === "source" && h === 0) {
   const {n,across,back} = screen(false,level);
   const homes = Array.from({length:n}, (_,i)=>i);
   let prior, previous;
@@ -65,7 +65,7 @@ function settle(level,start,arm,hash) {
       for (const h of homes) {
         const {pages,poles} = inputs[h];
         const sign = pages.reduce((x,v) => x*v[0],1);
-        if (sign !== (arm === "source" && !h ? -1 : 1)) {
+        if (sign !== (mark(h) ? -1 : 1)) {
           prepare[h] = {poles:[OPP[poles[0]],null,null]};
         }
       }
@@ -100,4 +100,17 @@ for (const [level,results] of saved.entries()) {
     assert.equal(hash.digest("hex"),receipt.pages);
     console.log(level,arm,receipt.count,"authored streams checked");
   }
+}
+
+const series = JSON.parse(readFileSync(new URL("search.json", import.meta.url), "utf8"));
+for (const [level,receipt] of series.entries()) {
+  const hash = sha();
+  const {n} = screen(false,level);
+  for (let i=0; i<receipt.count; i++) {
+    const seed = receipt.first+i;
+    settle(level,seed,"source",hash,h => h === i%(n+1)-1);
+    if (i === 1) settle(level,seed,"source",hash,h => h !== 0);
+  }
+  assert.equal(hash.digest("hex"),receipt.pages);
+  console.log(level,"angular search",receipt.count+1,"authored streams checked");
 }

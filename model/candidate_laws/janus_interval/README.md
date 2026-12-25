@@ -1,0 +1,56 @@
+# Janus Interval
+
+**Can observers see the same local change of rate in two readings?** On 20 and 80 homes an earlier disagreement changes the questions that observers ask. The directions retained at the ends of words have the same transition probabilities after two short responses as after one long response. A control reproduces the directional mean at both rates and fails the second reading.
+
+The change of questions is sufficient to explain the observations. These experiments establish a scale for the response. The identification with proper time is open. Janus Interval is an experimental relative of [Janus](../janus/README.md), the reference law. The final law is open.
+
+[Design](DERIVATION.md) · [Plan](PLAN.md) · [Readings](results.json) · [Blind test](LOCATION.md) · [Scorecard](SCORECARD.md) · [Replay](#replay)
+
+## 1 · What the homes do
+
+Each home writes three pages in contact order. A page reports the two signs of a [Janus comparison](../janus/law.py), the requested direction and the verdict. The verdict times the request gives the next input. Each home exchanges whole words with its three neighbours. It keeps every comparison, direct receipt and first report. The opening uses the native choices. An experiment may set the product of first signs by reversing the first pole. The following words use only earlier replies and fresh indexed draws.
+
+For each neighbour ask whether the two products differ. An odd number of disagreements selects the short response and an even number selects the long one. The [calculation](DERIVATION.md) fixes the questions by requiring a common angular response on this finite menu. It specifies neither a global clock nor a duration between individual pages. The [rule](law.py) carries the field in the three first signs by the cyclic orientation of [Janus Carry](../janus_carry/law.py). Reversing a pole preserves the verdict. Conditional on the requested axes and the provisional verdicts, the three provisional first signs are independent fair signs under ideal draws. Each allowed triple has two preimages. The final product is fixed, with uniform single signs and pairs. The apparatus supplies the indexed random draws, pole law, order of contacts and question policy. The comparison at fixed input and request does not establish a general measurement rule for adaptive settings.
+
+The [delivery algorithm](../janus_exchange/law.py) sends whole words after they are committed. A first report crosses exactly one contact per new entry along a shortest path. Induction on the entry gives the entire book because every input comes from earlier entries. A home of shortest unfinished length can always advance. The charts have common coverage radii 5 and 11. The homes take one last receipt after full coverage, with no further reply. Thus every ready order settles with the same books. The launch and five or eleven later words are available. An unequal coverage radius could require another stopping rule. A proper turn of a local frame preserves the sign comparisons when it transports the inputs and pole together. This does not establish a consistent current across refinements.
+
+## 2a · What the two readers can tell apart
+
+One reader compares the directions, the other only whether the axes agree. At a short response the predicted means are 0.25 and 0.125. The control has means 0.25 and −0.125. At a long response both rules give 0.0625 and 0.015625. Here are all free launches from the [first plan](PLAN.md). Errors are simultaneous radii rounded up.
+
+| Homes | Rule | Response | Comparisons | Direction | Axis |
+| ---: | --- | --- | ---: | ---: | ---: |
+| 20 | Interval | Long | 6,312 | 0.0529 ± 0.0477 | 0.0133 ± 0.0286 |
+| 20 | Control | Long | 6,312 | 0.0536 ± 0.0477 | 0.0215 ± 0.0286 |
+| 20 | Interval | Short | 6,488 | 0.2482 ± 0.0470 | 0.1279 ± 0.0282 |
+| 20 | Control | Short | 6,488 | 0.2575 ± 0.0470 | −0.1221 ± 0.0282 |
+| 80 | Interval | Long | 13,986 | 0.0644 ± 0.0320 | 0.0104 ± 0.0192 |
+| 80 | Control | Long | 13,986 | 0.0673 ± 0.0320 | 0.0130 ± 0.0192 |
+| 80 | Interval | Short | 14,174 | 0.2546 ± 0.0318 | 0.1318 ± 0.0191 |
+| 80 | Control | Short | 14,174 | 0.2555 ± 0.0318 | −0.1211 ± 0.0191 |
+
+Every one of the 28 means, including the empty and single-source controls, falls in the declared band. The [reader](reader.py) uses a Hoeffding radius equal to the score width times $\sqrt{\log(64/0.05)/(2n)}$. For each of up to 32 means, the conditional distribution of the next angle class is independent of the current direction. The comparison bits depend only on launch products. Given those bits in one arm, the conditional law of each innovation is fixed even at consecutive positions sharing an endpoint. This justifies pooling under independent ideal draws. Matched arms need not be independent for the union bound. The replay uses pseudorandom draws. The bands allow substantial uncertainty in a small mean. In particular the data alone do not prove the exact matrix identities.
+
+## 2b · Which events can be compared?
+
+Use an empty launch and a launch negative only at 0. Match the messages by author and word number. At each receipt mark the last signed direction before acting. The [check](trial.py) requires the messages received at the two homes to agree exactly with each other and the original. The marks refer to the same emission. The receptions are different events.
+
+Take a short response as one unit and a long one as two. On 20 homes, for the single release, recipients 1 and 10 of messages from 3 see the following cumulative counts. The first message defines a local zero.
+
+| Message | 0 | 1 | 2 | 3 | 4 | 5 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| At 1 | 0 | 1 | 2 | 3 | 4 | 5 |
+| At 10 | 0 | 2 | 4 | 5 | 6 | 8 |
+
+The first two marks give a factor of two. It predicts 4 at the third mark and misses the fourth by one. On 80 homes the recipients of messages from 0 are 3 and 4. Between messages 3 and 9 every response at 3 is short and every response at 4 is long. Both are short between 9 and 10. With no source they are long throughout on both charts. These assignments follow from the observed product comparisons and the calibrated kernel. A single angular outcome does not identify a duration. The [affine comparison](../../../Lean/Time/ClockComparison.lean) would require a correspondence between shared events on the histories being compared. Equal transit times, free ranging and a relation to a physical source are open.
+
+## Replay
+
+From the repository root with the pinned Python dependencies, set LDC to a checkout of [the Collider](https://github.com/muellerberndt/large-defect-collider/tree/90b2466781e78db6ae7ede7be553e1c8151d2940/docs/kernel). The Python implementation checks every delivery. The [separate replay](collider.mjs) reconstructs the local decisions and compares the SHA-256 digests of the authored page streams by batch. It uses the pinned native service for each word and checks the native receipts. The Python receipts also give the digests of the complete journals. Both implementations use the public contact charts and the labelled draws.
+
+~~~sh
+python -B -m model.candidate_laws.janus_interval.trial
+python -B -m model.candidate_laws.janus_interval.search
+python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_interval
+node model/candidate_laws/janus_interval/collider.mjs "$LDC/docs/kernel"
+~~~
