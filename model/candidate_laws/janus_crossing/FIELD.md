@@ -1,6 +1,6 @@
 # Can a field reader locate a hidden launch?
 
-**Yes, on these two 80-home preparations of Janus Crossing.** A reader given only later signed directions chose the correct sending address in 145 of 160 releases. With the forty possible senders excluded from the receiving group it found 120. Replacing each triple by its vector sum lost information that no choice of reader can recover. A different summary with 264 possible values preserves the whole likelihood. The sum has 304 values.
+**Yes, on these two 80-home preparations of Janus Crossing.** A reader given the chart and the bank, and from the records only the later signed directions of every home, chose the correct sending address in 145 of 160 releases. With the forty possible senders excluded from the receiving group it found 120. Replacing each triple by its vector sum lost information that no choice of reader can recover. A different summary with 264 possible values preserves the whole likelihood. The sum has 304 values.
 
 Janus Crossing is an experimental relative of [Janus](../janus/README.md), the reference law. The final law remains open. This comparison uses the signed directions $xq$ and $yq$ from the [Crossing repair](README.md#1--repair-and-memory). The result belongs to Crossing. Here the control of three signs changes the joint distribution. The propagation is an effect of that control. A correct address identifies an intervention on the supplied chart. It gives no physical distance, persistent particle, charge or mass.
 

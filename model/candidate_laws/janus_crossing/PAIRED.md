@@ -1,6 +1,6 @@
 # Can separate groups agree on a hidden launch?
 
-**Yes, up to four possibilities that give the same reading.** In Janus Crossing three groups of homes can each report exactly the same four possibilities after seven local words. They can then predict a different group's later readings. Two more local bits select the actual launch. The groups receive no opening, launch, preparation label or other group's records for that release.
+**Yes, up to four possibilities that give the same reading.** In Janus Crossing three groups of homes can each report exactly the same four possibilities after seven local words. They can then predict a different group's later readings. Two more local bits select the actual launch. The groups know that the opening is zero and that the difference is one of two patterns. They receive no launch, no label of the pattern used and no other group's records for that release.
 
 This is a finite result about two controlled channels on the [Crossing repair](README.md). [Janus](../janus/README.md) is the reference candidate. The final law remains open. The controller places a comparison in the relative orientation of two requests. That design explains the signal. The experiment supplies no evidence of a particle persisting between sites or of an independent clock.
 

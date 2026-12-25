@@ -1,6 +1,6 @@
 # Can complete books give an entropy ceiling?
 
-**Yes for a statistical ruler at one early reading. The same test fails later.** In Janus Crossing a survey of complete local books admits a strict local maximum of entropy plus the leading area term near 99.5% agreement of two authors. The survey keeps the address of the book it reads. Pooling every book into one record loses this result. The planned 75% agreement test fails at every entry. At entry 10, varying the agreement rate cannot rescue either preparation.
+**No at the planned 75% agreement, at every entry. A follow-up with a gain chosen from the calculation gives a ceiling for a statistical ruler at one early reading.** In Janus Crossing a survey of complete local books admits a strict local maximum of entropy plus the leading area term near 99.5% agreement of two authors. The survey keeps the address of the book it reads. Pooling every book into one record loses this result. At entry 10, varying the agreement rate cannot rescue either preparation.
 
 [Janus](../janus/README.md) is the reference candidate. The final law remains open. This test follows the [Janus survey](../janus/SURVEY.md). It uses the same three preparation coordinates and a different instrument. No part of the argument identifies statistical volume with proper volume.
 

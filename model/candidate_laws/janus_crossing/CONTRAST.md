@@ -92,7 +92,7 @@ Totals cover 32 releases per arm. Simultaneous 95% Hoeffding radii for the twelv
 
 **Follow-up calibration check.** At launch and positions 8 and 10 the difference counters read $(0,2,3)$ at 13 and $(0,5,6)$ at 16. The mean angular counts are $(0,20,25)$. Neither passes the [affine comparison](../../../Lean/Time/ClockComparison.lean#L168) on these local events. With zero fixed at launch, a single gain on readings $a,b$ misses at least one of the means by $|20b-25a|/(a+b)$ turns. The bounds are 2 at 13 and $5/11$ at 16. Using the simultaneous bands instead of the exact means still excludes errors of 0.33 turns or less in either channel at 13. The sampled bands need not resolve the smaller mismatch at 16.
 
-These are two local instruments on the same replies. The angular count measures work by the apparatus. It has no demonstrated relation to free motion or proper time. In particular the correlation transfer changes neither clock distribution at a fixed prefix.
+These are two local instruments on the same replies. The angular count records turns made by the apparatus and has no calibration as work. It has no demonstrated relation to free motion or proper time. In particular the correlation transfer changes neither clock distribution at a fixed prefix.
 
 ## Replay
 

@@ -28,7 +28,7 @@ Three experimental rules change the answer or the memory it leaves. [Janus Balan
 
 [Janus Carry](janus_carry/README.md) tests how an earlier disagreement changes a later signal. On a prepared screen four observers each receive a response earlier after a release at the preceding sender than after a separate release at the following one. For this detector the order excludes a reciprocal travel law with fixed endpoint delays. A relay with memory explains the records. [Scorecard](janus_carry/SCORECARD.md)
 
-[Janus Recall](janus_recall/README.md) tests how much one missing observer leaves in other books. [Janus Crossing](janus_crossing/README.md) changes the response by comparing two channels. [Two receivers](janus_crossing/REGION.md) recover both launch signs together. Each alone is blind to both. The resulting entropy change balances a statistical area term at three resolutions to leading order. The next term breaks the common calibration for sufficiently small balls. A physical area remains open.
+[Janus Recall](janus_recall/README.md) tests how much one missing observer leaves in other books. [Janus Crossing](janus_crossing/README.md) changes the response by comparing two channels. A decoder fixed on single launches reads both launch signs from the books of [two receivers](janus_crossing/REGION.md) taken together. Each book alone is blind to both. If the share of sorted records is read as a relative area, the entropy of that joint reading scales like the leading statistical area term at three sorting depths by construction. The next term breaks the common calibration for sufficiently small balls. A physical area remains open. [Recall scorecard](janus_recall/SCORECARD.md) · [Crossing scorecard](janus_crossing/SCORECARD.md)
 
 ## Criteria for one law
 

@@ -1,6 +1,6 @@
 # Can the other observers recover a missing response?
 
-**Yes, for one absent observer in the Janus Recall experiment.** Give the others two early readings of each other's signals, including their own returns. Withhold the contact map, all data from one receiver and every release by that same observer. The others recover which pairs can talk directly, which of those pairs use memory and every later product of first signs. Two missing names can remain indistinguishable. At fixed opening an additional launch cannot change the probe's propagation in this channel.
+**Yes, for one absent observer in the Janus Recall experiment.** Give the others two early readings of each other's signals, including their own returns. Withhold the contact map, all data from one receiver and every release by that same observer. The others recover which pairs can talk directly, which of those pairs use memory and every later product of first signs. The readings come from separate controlled releases with a common opening, one per sender. The correspondence of names across those releases is supplied. The products follow a binary recurrence that no pole draw enters, and exact recovery follows from it. Two missing names can remain indistinguishable. At fixed opening an additional launch cannot change the probe's propagation in this channel.
 
 Janus Recall is an experimental relative of [Janus](../janus/README.md), the reference law. The final law remains open. This is a finite classical response on a supplied screen. No clock calibration or spatial dimension follows from the response alone.
 
@@ -65,11 +65,11 @@ $$
 \left[(1+z^2)I+zL_0+\frac{z^2}{1+z}L_1\right]Y(z)=(1+z)v.
 $$
 
-The constant term of the matrix is the identity. The formal inverse exists and is symmetric since the matrix is symmetric. Thus every $T_t$ is symmetric even when the two contact operators fail to commute. This predicts the product at home $b$ after a launch at $a$ from the product at $a$ after the reverse launch. The other page signs may differ.
+The constant term of the matrix is the identity. The formal inverse exists and is symmetric since the matrix is symmetric. Thus every $T_t$ is symmetric even when the two contact operators fail to commute. This predicts the product at home $b$ after a launch at $a$ from the product at $a$ after the reverse launch. The other page signs may differ. The two launches are separate releases. The matches below follow from this symmetry, and each settlement checks the recurrence.
 
 - On 20 homes, 760 withheld readings including 238 active responses all matched. The first ordinary prefix left the contact choices ambiguous.
 - On 80 homes, 31,600 withheld readings including 6,395 active responses all matched. The contact choices recovered from the ordinary prefix also predicted all 63,200 directed off-site products. Immediate response everywhere missed 16,922. Swapping contact types missed 13,852.
-- With only home 0 marked, the four receivers 12, 17, 16 and 14 each registered both neighbouring launches in this list before full coverage. The strict cycle found in the [Carry comparison](../janus_carry/README.md#a-test-that-uses-only-order) disappears on these four releases.
+- With only home 0 marked, the four receivers 12, 17, 16 and 14 each registered both neighbouring launches in this list before full coverage. The strict cycle found in the [Carry comparison](../janus_carry/README.md#a-test-that-uses-only-order) disappears on these four releases. Section 1 selected the table by requiring reciprocal pair values on this opening, which excludes a strict cycle. The four releases check that selection on settled books.
 
 ### Why adding delays fails
 
@@ -94,7 +94,7 @@ $$
 L_0=T_1+I,\qquad L_1=T_2+I+L_0T_1.
 $$
 
-The off-diagonal entries identify every contact and its type for a simple graph in this model. The same operators predict all later products for any launch with that opening. The [tests](test_erasure.py) also compare the decoder with direct product trajectories on every simple four-home graph and every opening up to a common reversal.
+The off-diagonal entries identify every contact and its type for a simple graph in this model. The same operators predict all later products for any launch with that opening. The [tests](test_erasure.py) also compare the decoder with product trajectories of the recurrence on every simple four-home graph and every opening up to a common reversal. No repair is settled on these graphs.
 
 | Homes | Hidden sender products after position 2 | Active | Errors | Errors in the ordinary run | Immediate control errors |
 | --- | --- | --- | --- | --- | --- |

@@ -4,15 +4,15 @@ In Janus Crossing the answer is yes on a prepared 80-home screen. Homes 0 and 29
 
 Janus Crossing is an experimental relative of [Janus](../janus/README.md), the reference law. The final law remains open. This test concerns a finite classical response. Even an exact prediction of the marker leaves a description by contacts on the screen. No depth, stress, gravity, particle identity or mass follows.
 
-A [field reader](FIELD.md) located 145 of 160 hidden launches from later signed directions alone. Keeping the two ends of each triple preserves the full likelihood with 264 labels. Even the best reader of the 304 possible vector sums has a [strictly lower accuracy ceiling](INFORMATION.md) on the same ideal preparations.
+A [field reader](FIELD.md) located 145 of 160 hidden launches from the later signed directions of all 80 homes, with the chart and the prepared difference supplied. Keeping the two ends of each triple preserves the full likelihood with 264 labels. Even the best reader of the 304 possible vector sums has a [strictly lower accuracy ceiling](INFORMATION.md) on the same ideal preparations.
 
-With [both first directions](PAIRED.md), three disjoint groups can each recover the same four possible launches after seven words. Two extra local measurements distinguish them. Each group correctly predicted another group's later comparisons on all 66 fresh releases in the two allowed preparations.
+With [both first directions](PAIRED.md), three disjoint groups can each recover the same four possible launches after seven words. Two extra local measurements distinguish them. Each group correctly predicted another group's later comparisons on all 66 fresh releases in the two allowed preparations. The controller writes each comparison from the prepared masks for every draw, so these matches check the recovery and the code.
 
 On [24 ordinary releases](FREE.md) the groups also read counter changes and delivered opening reports. All three groups recovered the same four possibilities on every release without a chosen opening or launch. Assuming a uniform opening failed for every group.
 
 In a [two-receiver test](CONTRAST.md), homes 13 and 16 could recover whether homes 74 and 76 agreed even though their combined books could never tell which author gave which answer. Changing the background made the correlation readable separately. Every difference counter kept its old tick pattern. At home 13 those ticks and a count of angular turns fail a constant-rate comparison.
 
-[Homes 43 and 51](REGION.md) each learned nothing about two launch signs at entry 3. Comparing two bits each recovered both signs on 64 of 64 new releases. Sorting their books by opening signs gives the fourth-power response needed for a [statistical entropy ceiling](RULER.md) at three resolutions. The next area term breaks the common calibration for sufficiently small balls. The sorting and statistical ruler have no established link to proper volume.
+[Homes 43 and 51](REGION.md) each learned nothing about two launch signs at entry 3. Comparing two bits each recovered both signs on 64 of 64 new releases. Sorting their books by opening signs, with the bin fraction read as a relative area, gives the fourth-power response needed for a [statistical entropy ceiling](RULER.md) at three resolutions. The next area term breaks the common calibration for sufficiently small balls. The sorting and statistical ruler have no established link to proper volume.
 
 [Plan](PLAN.md) · [Repair](law.py) · [Reader](reader.py) · [Receipts](results.json) · [Scorecard](SCORECARD.md)
 
@@ -162,7 +162,7 @@ $$
  \frac{z^{f+w}}{1+z} R_{ij}.
 $$
 
-Here $f$ is the first marked arrival at $j$. Thus the first return position is the sum of the two directional first positions plus the wait. The directions themselves need not agree. The [test](echo.py) checks the entire extra code against the reverse prediction, exchanges roles and tries both immediate and delayed service. For each launch the sender compares its own active record against its passive record. A final receipt at position 11 gives a packet position only.
+Here $f$ is the first marked arrival at $j$. Thus the first return position is the sum of the two directional first positions plus the wait. The directions themselves need not agree. The [test](echo.py) checks the entire extra code against the reverse prediction, exchanges roles and tries both immediate and delayed service. For each launch the sender's record in the active release is compared with its record in a separate passive release. The incoming code of a preparation is the same for every draw, so the two releases need no shared draws. No home holds both records. A final receipt at position 11 gives a packet position only.
 
 For senders $a,b$ and reflectors $i,j$, let $s_{ai}$ be the change in the sender's counted return after changing the marks. If it comes from adding one number per sender and one per reflector, then $s_{ai}-s_{aj}-s_{bi}+s_{bj}=0$. This cancellation assumes additive shifts in the **recorded counts**. It need not survive rounding of a continuous quantity.
 

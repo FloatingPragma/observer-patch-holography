@@ -2,7 +2,7 @@
 
 **All 64 new pairs were read correctly.** In Janus Crossing, homes 43 and 51 can compare two bits each and learn both launch signs of homes 74 and 76. Separately they cannot even tell whether the authors agreed. One delivery earlier the joint reading also fails. Changing the background removes the joint signal at the tested entry.
 
-The need for both books gives a way to make the entropy change scale like the fourth power of a length in the [statistical survey](RULER.md). It works for the leading area term. **The next term rules out an exact common calibration at sufficiently small radii.** The observer comparison, sorting rule and interpretation as a region have different standing. [Janus](../janus/README.md) is the reference candidate. The final law remains open.
+The need for both books gives a way to make the entropy change scale like the fourth power of a length in the [statistical survey](RULER.md). With the bin fraction read as a relative area, the match with the leading area term holds by construction. **The next term rules out an exact common calibration at sufficiently small radii.** The observer comparison, sorting rule and interpretation as a region have different standing. [Janus](../janus/README.md) is the reference candidate. The final law remains open.
 
 [Plan](REGION_PLAN.md) · [Reader](region.py) · [Receipts](region.json) · [Checks](test_contrast.py) · [Area calculation](area.py)
 
@@ -14,7 +14,7 @@ The pair was selected in an exploratory search. The [checks](test_contrast.py) u
 
 For each sign, express its bit as a sum of measured rows of the two books. Each receiver evaluates its part locally. The [four masks](region.json) are in author order, then receiver order. The [packet order](contrast.py) starts at launch, with the last incoming bit in the least significant place. Reading the two local results together by exclusive or gives both author bits. Under a uniform launch, conditioning on either book leaves four equally likely pairs. Thus a message that always lets one receiver decide needs at least four values. Two bits attain the bound. Exchanging these messages is a proposed comparison. The settlement supplies the books.
 
-**Fresh test.** Freeze the masks from the single launches. Give the readers no launch labels, seeds or sender books. On seeds 14628000 through 14628063, compare their answer with both recorded sender products. All 64 matched. The [mixtures](REGION_PLAN.md) balance the four sign pairs. They test decoding and do not estimate the reference agreement rate.
+**Fresh test.** Freeze the masks from the single launches. Give the readers no launch labels, seeds or sender books. On seeds 14628000 through 14628063, compare their answer with both recorded sender products. All 64 matched. The [mixtures](REGION_PLAN.md) balance the four sign pairs. They test decoding and do not estimate the reference agreement rate. The packet list is the same linear function of the launch for every draw, so a miss could only come from an error in the decoder or the code.
 
 **Can any other part of the book give the answers away?** As a follow-up, hold the draws of release 47 fixed. In each arm change the sign at 74, at 76 and at both, allowing the other launch bits to vary. Find the changes from the single-launch calibration. Require identical whole books for 43 alone at entry 3, then for 51 alone there, then for both together at entry 2. In the changed arm also test both together at entry 3. The [21 matched comparisons](matched.json) all preserved every field of the stated prefixes, including the opening signs used below. These are checks on the law. Each block starts with its baseline. The three changes in each view follow in the order above. The seed stays fixed within the block and the legal schedule cycles with the index.
 
@@ -40,7 +40,7 @@ $$
 q^2\bigl[H(p)-\lambda R\bigr],\qquad \lambda=2\pi\eta\ell_0^4/15.
 $$
 
-Thus every gain in the [early interval](RULER.md#an-early-ceiling) gives the same strict local maximum at all three depths. It passes the [two-radius implication](../janus/survey/Calibration.lean#L39-L50) for the leading coefficients. The law has yet to select the gain, the high-agreement preparation, a physical area or a common proper volume.
+Thus every gain in the [early interval](RULER.md#an-early-ceiling) gives the same strict local maximum at all three depths. It passes the [two-radius implication](../janus/survey/Calibration.lean#L39-L50) for the leading coefficients. The identification above gives both terms the same factor $q^2$, so this agreement follows from it and is no independent test. The law has yet to select the gain, the high-agreement preparation, a physical area or a common proper volume.
 
 ## Does the calibration survive finite radii?
 
