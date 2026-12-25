@@ -1,0 +1,103 @@
+// Independent inputs and replay through the pinned Janus page kernel.
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { pathToFileURL } from "node:url";
+import { pinned, sha } from "../janus/pinned.mjs";
+
+const root = process.argv[2];
+const {PyRandom, OPP, SIDE, pageOf, screen, tape, run} = await pinned(root);
+const {CUT, STRICT} = await import(pathToFileURL(resolve(root, "janus-tables.js")));
+const saved = JSON.parse(readFileSync(new URL("results.json", import.meta.url), "utf8"));
+const signed = (q,b) => b === 1 ? q : OPP[q];
+const at = (data,h,k) => pageOf(data[3*h+k]);
+const product = (data,h) => at(data,h,0)[0]*at(data,h,1)[0]*at(data,h,2)[0];
+
+function draw(rng, n) {
+  const shift = Math.clz32(n);
+  let i;
+  do i = rng.u32() >>> shift; while (i >= n);
+  return i;
+}
+
+function pole(seed,h,k,q) {
+  const rng = new PyRandom(`shared probe/${seed}/${h}/${k}`);
+  rng.bits64();
+  const ticket = (BigInt(rng.high) << 32n) + BigInt(rng.low);
+  for (let u=0; u<11; u++) {
+    if (ticket < CUT[q][u]) return u;
+    if (ticket === CUT[q][u] && STRICT[q][u]) throw Error("Need more pole bits");
+  }
+  return 11;
+}
+
+function step(seed,h,p,odd,control,targets) {
+  const rng = new PyRandom(`interval choice/${seed}/${h}`);
+  const first = draw(rng,odd && !control ? 6 : 16) === 0;
+  let second;
+  if (!odd) second = draw(rng,16) === 0;
+  else second = control || first || draw(rng,8) >= 5;
+  const entry = {opening:p, requests:[]};
+  const poles = [], raw = [];
+  for (const [k,same] of [first,second,true].entries()) {
+    const menu = Array.from({length:12},(_,i)=>i).filter(i => (i===p || OPP[p]===i) === same);
+    const q = menu[draw(new PyRandom(`interval menu/${seed}/${h}/${k}`),menu.length)];
+    const u = pole(seed,h,k,q);
+    entry.requests.push(q);
+    poles.push(u);
+    raw.push(SIDE[p][u]);
+    p = signed(q, SIDE[p][u]*SIDE[q][u]);
+  }
+  entry.poles = poles.map((u,k) => signed(u,targets[k]*raw[(k+1)%3]));
+  return entry;
+}
+
+function settle(level,start,arm,hash) {
+  const {n,across,back} = screen(false,level);
+  const homes = Array.from({length:n}, (_,i)=>i);
+  let prior, previous;
+  for (let r=0; r<=[5,11][level]; r++) {
+    const seed = start + 100000*r;
+    const options = {level, seeds:[seed], full:true, named:"all", receipts:true};
+    const prepare = {};
+    if (!r && (arm === "empty" || arm === "source")) {
+      const inputs = tape(options,homes);
+      for (const h of homes) {
+        const {pages,poles} = inputs[h];
+        const sign = pages.reduce((x,v) => x*v[0],1);
+        if (sign !== (arm === "source" && !h ? -1 : 1)) {
+          prepare[h] = {poles:[OPP[poles[0]],null,null]};
+        }
+      }
+    }
+    if (r) {
+      for (const h of homes) {
+        const tail = at(previous,h,2);
+        const change = [0,1,2].map(k => product(previous,h)*product(previous,across[3*h+k]));
+        const targets = change.map((c,k) => c*at(prior ?? previous,h,k)[0]);
+        const odd = change.reduce((a,b) => a*b) === -1;
+        prepare[h] = step(seed,h,signed(tail[1],tail[3]),odd,arm==="control",targets);
+      }
+    }
+    const {files} = run({...options,prepare});
+    const pages = files.get("pages-"+seed+".bin");
+    const inbox = files.get("receipts-"+seed+".bin");
+    for (let k=0; k<3*n; k++) {
+      for (let j=0; j<3; j++) {
+        assert.equal(inbox[3*k+j], j<=back[k] ? pages[3*across[k]+j] : 255);
+      }
+    }
+    hash.update(pages);
+    prior = previous;
+    previous = pages;
+  }
+}
+
+for (const [level,results] of saved.entries()) {
+  for (const [arm,receipt] of Object.entries(results)) {
+    const hash = sha();
+    for (let i=0; i<receipt.count; i++) settle(level,receipt.first+i,arm,hash);
+    assert.equal(hash.digest("hex"),receipt.pages);
+    console.log(level,arm,receipt.count,"authored streams checked");
+  }
+}
