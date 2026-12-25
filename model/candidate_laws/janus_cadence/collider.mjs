@@ -103,6 +103,12 @@ const restricted = JSON.parse(readFileSync(new URL("restricted.json", import.met
 const selected = [1,2,31,39,42,43,48,54,57,59,62,70,71,75];
 replay(restricted,[A,B,[]].map(opening => [opening,selected]));
 
+const turns = JSON.parse(readFileSync(new URL("turns.json", import.meta.url), "utf8"));
+for (const [arm,opening] of Object.entries({A,B})) {
+  const starts = Array.from({length:8}, (_,i) => [opening,[28,36,37].filter((h,k) => i>>k & 1)]);
+  replay(turns[arm],starts);
+}
+
 const blind = [];
 for (const [h,j] of [[20,23],[23,20]]) {
   blind.push([A,[h]]);

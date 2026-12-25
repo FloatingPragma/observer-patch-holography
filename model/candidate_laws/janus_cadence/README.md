@@ -43,6 +43,8 @@ At each patch give the [reader](readings.py) the first two pairs of the first in
 
 On plain, A and B there are 148 accepted readings of the rate out of 192 patch starts. In 74 of these the second instrument is active too. A fixed unchanged rate misses 150 second-instrument readings on A and B. C preserves the first clock while breaking the comparison. With free openings the proposed clocks have many misses. This failure and the [rarity of the exact conditions](TIMING.md#2b--solve-for-a-local-change) limit the interpretation.
 
+At home 23 one preparation lets the observer recover one of three independent launch bits. The other reveals all three. Yet every [signed turn](TIMING.md#2a--what-reaches-the-signed-turns) is unchanged at matched draws. Reversing poles alone cannot make that angular reading respond.
+
 ### 2b · What a signal adds
 
 A and B agree on every passive return to the launching home in the selected product, including any formal continuation of the recurrence. Their other readings differ. A single reply from home 23 to home 20, or the reverse, distinguishes them even with the waiting time hidden, provided enough of the reply is visible. The [signal experiments](RETURNS.md) also test ordinary openings and separately calibrated replies. The recovery is exact within the two specified contact responses and the one-shot detector class. More general relay behaviour can give the same observations.
@@ -59,6 +61,7 @@ python -B -m model.candidate_laws.janus_cadence.delay
 python -B -m model.candidate_laws.janus_cadence.pilot
 python -B -m model.candidate_laws.janus_cadence.calibration
 python -B -m model.candidate_laws.janus_cadence.restricted
+python -B -m model.candidate_laws.janus_cadence.turns
 python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_cadence
 node model/candidate_laws/janus_cadence/collider.mjs "$LDC/docs/kernel"
 ~~~

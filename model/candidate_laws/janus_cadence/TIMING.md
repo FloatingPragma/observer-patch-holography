@@ -98,6 +98,24 @@ $$
 
 For any constant binary vector $b$, $\sum_j G_{ij}^2 b_j=((Gb)_i)^2$. Apply this separately to the two vectors in the diagonal of $H$, keeping the scalar coefficients outside the squares. Every diagonal series therefore agrees. Multiplication by $1+z$ gives the same passive launch returns. The tie even extends to a launch mask read back with that same mask, because the off-diagonal terms cancel again. Complete books contain other readings that can separate the two.
 
+## 2a · What reaches the signed turns?
+
+The [Janus entropy calculation](../janus/MODULAR.md) uses turns between successive signed directions. Can the two clock preparations change that reading? In Janus Cadence, reversing a pole negates both reports $x,y$. The verdict $w=xy$ and the next input $wq$ stay the same. By induction the entire list of requests and verdicts is unchanged at fixed draws, even if a detector fires. The result holds for **any** choices of pole reversals, including choices that use arbitrary past reports. The initial directions, requests, pole axes and pattern of delivery must be held fixed.
+
+Consequently any reader of these turns on a fixed list of pages has exactly the same output in the paired runs. The invariance also holds in distribution under a common draw law. This covers the counts of straight, acute and obtuse turns and a fixed score made from them. It does not import the reference law's distribution on full words into this experiment. A rule seeking a source response in these particular turns must change something beyond pole orientation, or explain a change of which pages the observer reads.
+
+**A local countercheck.** The incoming words can still reveal different information. At home 23 read the first products after launch from 20, 21 and 22 in that order. They arrive at position two. Put three independent fair bits $a,b,c$ at 28, 36 and 37. Set every other launch bit to zero. At the first change only immediate contacts act. The immediate neighbours outside the four homes at 23 are
+
+| Author | A | B |
+| --- | --- | --- |
+| 20 | none | 28 |
+| 21 | 30, 37 | 30, 37 |
+| 22 | none | 36 |
+
+The received triple is $(0,c,0)$ on A and $(a,c,b)$ on B. Its entropy at fixed opening is one bit versus three. Equivalently, on B the observer recovers all three bits. On A each outcome leaves four preparations tied in this reader. The probabilities come from taking the eight launch choices equally often. This is an entropy of a specified outcome, with no identification as stress or total book entropy.
+
+The [reader](turns.py) checks all eight preparations against the [plan](PLAN.md#2a--does-the-change-reach-the-recorded-turns). The [receipt](turns.json) covers all sixteen settlements. A separate audit compares all 23,040 pairs of authored pages in the two arms. That check uses matched draws. The local reader gets only three received words.
+
 ## A return that separates the two
 
 A contact joins homes 20 and 23. Its endpoints disagree at opening in A and agree in B. Its first off-site response occurs at position $p=2$ or $p=1$ respectively. For the stored case a two-step immediate path could interfere, but these neighbours have no common neighbour. The leading coefficient of $G_{20,23}$ is one at that same position.
