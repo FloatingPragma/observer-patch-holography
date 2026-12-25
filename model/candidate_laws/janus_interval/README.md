@@ -6,6 +6,8 @@ The change of questions is sufficient to explain the observations. These experim
 
 [Two disjoint patches](PATCHES.md) each locate the same releases from angular readings alone. In 171 trials they identify the correct launch among 3,241 possible preparations every time. The 170 distinct preparations in those trials include 89 different pairs. The same test has a sharp limit. Some ten-mark launches give identical angular readings for every observer.
 
+An [exact choice of fifteen marks](STATIONARY.md) keeps the two rates in a fixed ratio between all twelve messages from home 20. Across the thirty authors whose rate changes, two readings of the same words give **opposite signs** for the entropy response. One reading keeps the intermediate directions. Assigning the same positive source to both would require a correction.
+
 The [transit test](TRANSIT.md) gives a limit on the dynamics. A change of background alters the response along a path. It leaves the difference made by the probe in the product field unchanged. This restriction holds throughout the stated class of local rules without extra memory.
 
 A separate [one-bit control](alternate/README.md) delays a pulse sent after the opening from position 8 to 11 at two receivers. Every earlier receiver record is identical with the pulse present or absent at fixed background. Skipping a contact decision explains the delay. The angular calibration is unchanged. The product equation and the location claims above concern the original rule.
@@ -60,6 +62,7 @@ python -B -m model.candidate_laws.janus_interval.search
 python -B -m model.candidate_laws.janus_interval.patches
 python -B -m model.candidate_laws.janus_interval.transit
 python -B -m model.candidate_laws.janus_interval.alternate.trial
+python -B -m model.candidate_laws.janus_interval.stationary
 python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_interval
 node model/candidate_laws/janus_interval/collider.mjs "$LDC/docs/kernel"
 ~~~

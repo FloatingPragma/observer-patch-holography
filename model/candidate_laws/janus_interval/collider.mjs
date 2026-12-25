@@ -170,3 +170,13 @@ for (const [arm,receipt] of Object.entries(late)) {
   assert.equal(batch.digest("hex"),receipt.pages);
   console.log(arm,receipt.count,"late pulse streams checked");
 }
+
+const fixed = JSON.parse(readFileSync(new URL("stationary.json",import.meta.url),"utf8"));
+const fixedHash = sha();
+for (const marks of [[],addresses.filter(i=>i<20 && i%4!==0)]) {
+  for (let i=0; i<fixed.count; i++) {
+    settle(1,fixed.first+i,"source",fixedHash,h => marks.includes(h));
+  }
+}
+assert.equal(fixedHash.digest("hex"),fixed.pages);
+console.log("Fixed profile",2*fixed.count,"authored streams checked");
