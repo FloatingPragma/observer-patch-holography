@@ -58,7 +58,7 @@ $$
 
 A uniform first question already gives the required probability of no turn if a straight question ends the move. After an oblique question take another with probability $(25/48)/(5/6)=5/8$. The third gateway reads back the direction in either design. This construction keeps three contacts per word. The choice of which contacts do the first two comparisons is supplied.
 
-**A control that can fool one reading.** Use $T(1/16)$ once and stay straight. Its vector score agrees with $H$ and its square is also $F$. Its axis contrast has the opposite sign. Only the endpoint after one short response can expose this sign when comparing sequences containing one or two shorts. This is why squaring the means or checking a double interval alone would give an ambiguous calibration.
+**A control that can fool one reading.** Use $T(1/16)$ once and stay straight. Its vector score agrees with $H$ and its square is also $F$. Its axis contrast has the opposite sign. Comparing endpoints after one short response exposes that sign. Comparing only the start and end after two short responses gives an ambiguous calibration.
 
 ## What selects the duration?
 

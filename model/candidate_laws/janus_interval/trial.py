@@ -59,7 +59,7 @@ def release(level, arm):
     scores = {"long": Counter(), "short": Counter()}
     shared = None
     for seed in range(first, first+count):
-        books = law.settle(level, seed, order=seed % 3, launch=launch, control=arm=="control")
+        books = law.settle(level, seed, order=seed % 3, launch=launch, control=arm == "control")
         check(books, near)
         verify_field(books, near, launch)
         if seed == first and arm == "source":

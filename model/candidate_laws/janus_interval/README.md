@@ -6,6 +6,8 @@ The change of questions is sufficient to explain the observations. These experim
 
 [Two disjoint patches](PATCHES.md) each locate the same releases from angular readings alone. In 171 trials they identify the correct launch among 3,241 possible preparations every time. The 170 distinct preparations in those trials include 89 different pairs. The same test has a sharp limit. Some ten-mark launches give identical angular readings for every observer.
 
+The [transit test](TRANSIT.md) gives a limit on the dynamics. A change of background alters the response along a path. It leaves the difference made by the probe in the product field unchanged. This restriction holds throughout the stated class of local rules without extra memory.
+
 [Design](DERIVATION.md) · [Plan](PLAN.md) · [Readings](results.json) · [Blind test](LOCATION.md) · [Scorecard](SCORECARD.md) · [Replay](#replay)
 
 ## 1 · What the homes do
@@ -54,6 +56,7 @@ From the repository root with the pinned Python dependencies, set LDC to a check
 python -B -m model.candidate_laws.janus_interval.trial
 python -B -m model.candidate_laws.janus_interval.search
 python -B -m model.candidate_laws.janus_interval.patches
+python -B -m model.candidate_laws.janus_interval.transit
 python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_interval
 node model/candidate_laws/janus_interval/collider.mjs "$LDC/docs/kernel"
 ~~~

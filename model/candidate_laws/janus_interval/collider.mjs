@@ -138,3 +138,13 @@ for (const part of [twins.slice(0,10),twins.slice(10)]) {
 }
 assert.equal(hash.digest("hex"),detail.pages);
 console.log("Disjoint groups",marks.length+2,"authored streams checked");
+
+const transit = JSON.parse(readFileSync(new URL("transit.json",import.meta.url),"utf8"));
+const traceHash = sha();
+for (const background of [[],[6,9],[6]]) {
+  for (const pulse of [false,true]) {
+    settle(1,transit.seed,"source",traceHash,h => background.includes(h) || (pulse && !h));
+  }
+}
+assert.equal(traceHash.digest("hex"),transit.pages);
+console.log("Transit",6,"authored streams checked");

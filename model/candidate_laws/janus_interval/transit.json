@@ -1,0 +1,54 @@
+{
+  "seed": 14808000,
+  "path": [
+    0,
+    4,
+    7,
+    5,
+    25,
+    44,
+    47,
+    45,
+    69
+  ],
+  "outcomes": {
+    "plain": [
+      {
+        "receiver": "000000000000",
+        "response": "LLLLLLLLLLL",
+        "path": "LLLLLLLL"
+      },
+      {
+        "receiver": "000000001110",
+        "response": "LLLLLLLSSLS",
+        "path": "SSSSSSSS"
+      }
+    ],
+    "pair": [
+      {
+        "receiver": "000000000000",
+        "response": "LLLLLLLLLLL",
+        "path": "LSLLSLLL"
+      },
+      {
+        "receiver": "000000001110",
+        "response": "LLLLLLLSSLS",
+        "path": "SLSSLSSS"
+      }
+    ],
+    "single": [
+      {
+        "receiver": "000000000000",
+        "response": "LLLLLLLLLLL",
+        "path": "LSLLSLLL"
+      },
+      {
+        "receiver": "000000001110",
+        "response": "LLLLLLLSSLS",
+        "path": "SLSSLSSS"
+      }
+    ]
+  },
+  "pages": "74da83ca590e51e3877c8248f8cdb03d06bb80c52076adf101bb3562fb0abb84",
+  "journals": "1989d997fb7e9dd00331115a897f280cad7bf56c2961917bc7b5b8e63aef494b"
+}
