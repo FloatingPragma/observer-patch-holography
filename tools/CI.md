@@ -1,6 +1,6 @@
 # Continuous integration
 
-The model job allows 20 minutes. It tests the repair law, its runner and the shared model code. The archived laws and their experiments are kept for reproduction and are not tested in CI.
+The model job allows 40 minutes. It tests the repair law, its runner and the shared model code. The archived laws and their experiments are kept for reproduction and are not tested in CI.
 
 - **`.github/workflows/ci.yml`** runs on every push to `main`, pull request and release tag.
   - `checks`: prose style, links, the custody of the frozen predictions, and the tests of the tools.
