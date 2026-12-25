@@ -45,7 +45,7 @@ Conjugation $\sigma_0^{-iu}A\sigma_0^{iu}$ rotates the transverse components abo
 
 Each preparation has 512 independently seeded complete books. The groups give 3,072 sign pairs per delivery. The ordinary source starts on 0 and always asks 3. The second starts on 0 and alternates 0 and 3. The third starts on 8 and always asks 11. These are sharp questions on the source's retained axis, so the first and third give a negative product every time. The second starts positive and alternates, advancing the detectors only on every second report. All three send just as many reports. Each source sees all six pairs of readings by final delivery. The [independent replay](audit.py) rebuilds each instrument from that home's delivered prefix.
 
-Use the opening and first change of the first preparation to estimate $g=y_0$ and $\cos\alpha=(x_1-y_1)/(1-g)$. From the books these give $L=2.5564$, $\alpha=2.2380$ and principal magnitude **0.8754**. With the conservative propagated bound the interval is **0.7359 to 1.1570**. The remaining readings test the predictions from the law. Nothing is fitted to the held responses.
+Use the opening and first change of the first preparation to estimate $g=y_0$ and $\cos\alpha=(x_1-y_1)/(1-g)$. From the books these give $L=2.5564$, $\alpha=2.2380$ and principal magnitude **0.8754**. With the conservative propagated bound the interval is **0.6984 to 1.3018**. The remaining readings test the predictions from the law. Nothing is fitted to the held responses.
 
 | Preparation | $W$ at opening | $W$ after four reports | First detector mean after three |
 |---|---:|---:|---:|

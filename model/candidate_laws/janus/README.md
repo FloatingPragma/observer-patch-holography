@@ -14,10 +14,6 @@ at a previous answer and one looking forward to the next request.
 
 ## What the observers can check
 
-[Eight observers](WINDING.md) predict the contact where two windings change. Their records allow different numbers of zeros between the two readings. On [loop 420](LOOP420.md) six homes distinguish four locations of one zero under explicit comparison rules.
-
-The [four-author comparison](BLOCK.md) distinguishes a changed request from a recalibrated detector. Two readers can recover part of a preparation label that each separate reply hides.
-
 * **A prediction for both reports.** For input direction p and request q,
   the probability of disagreement is $(1-p\cdot q)/2$. Even knowing both
   signs, the observer cannot distinguish two preparations with the same
@@ -64,6 +60,17 @@ The [four-author comparison](BLOCK.md) distinguishes a changed request from a re
 * **Two adjacent field cores.** On 20 homes at seed 1044 eight homes
   hold 59 of the 60 pages by version 6. They [predict both windings](PAIR.md)
   at version 7. One change of probe removes both in the control.
+* **Where the windings change.** From their version 6 collections
+  [eight observers](WINDING.md) predict the contact where the two
+  windings change. Their records allow different numbers of zeros
+  between the two readings. On the Level 3 extension, around
+  [loop 420](LOOP420.md), chosen after inspection of the journals, six
+  homes distinguish four locations of one zero under explicit
+  comparison rules.
+* **A label in a pair of replies.** The [four-author comparison](BLOCK.md)
+  distinguishes a request changed on the tape alone from a calibrated
+  change of the question. Two replies read together recover part of a
+  preparation label that each separate reply hides.
 * **A common history.** On 80 homes the final books share all 320
   replies and seals. Including local deliveries gives a 1,200-event
   [order compatible with curved 3+1D spacetime](CAUSAL.md).
