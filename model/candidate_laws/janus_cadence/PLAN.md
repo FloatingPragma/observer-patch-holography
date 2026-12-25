@@ -43,3 +43,9 @@ This follow-up uses an example selected by solving the product equations after t
 Set negative launch products at homes 1, 2, 31, 39, 42, 43, 48, 54, 57, 59, 62, 70, 71 and 75. Use no detector. Run A, B and plain in that order on 80 homes from seed 14715000, incrementing by one and scheduling as above. Repeat A in the two other orders with the same draws. Check all deliveries and reproduce the three page streams with the pinned kernel.
 
 At each of the twelve patches use only the first two period-five pairs to select a rate. Require all starts to be active. On A the patches at 0, 1, 2, 5, 13 and 33 should repeat each sample twice. The other six should advance immediately. Require all twelve forecasts to agree through position five. At position six require the first misses at exactly 1, 2, 10, 13, 21, 26 and 33. Only 0 and 58 should survive to the end. On B require incompatible starts at 2, 26 and 49. On plain require every patch to keep the immediate rate throughout. Any discrepancy rejects the corresponding prediction.
+
+## 2a · Does the change reach the recorded turns?
+
+This follow-up tests a consequence of the contact equations found after the passive surveys. Use A and B, no detector, on 80 homes. Give the first, second and third low bits of the index to launch products at 28, 36 and 37 respectively. All other launch products are positive. Take all eight indices, using seed 14716000 plus index in both arms. Use the same delivery and replay checks as above.
+
+At home 23 read only the received words from 20, 21 and 22 at position two. In that order expect the three products in bits to be zero, the third bit, zero on A and the first, third, second bits on B. Require exact agreement. For a separate paired audit, compare every authored request and verdict between A and B. Any change rejects the predicted invariance. The paired audit needs both runs. Home 23 gets only its own receipts.
