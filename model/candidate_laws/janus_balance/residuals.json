@@ -1,0 +1,1682 @@
+{
+  "base": "17255a01a7001260e9dfeeec47b0d6a156e7e788",
+  "sources": {
+    "erasure.json": "de2a2fb0bbecef9c3c52da6ef8d1075c813629ac91bb6f7e55f0b98e41833e42",
+    "strong.json": "a2872c2b82b587d040ce50cb0a366d3ba96a1d1cb6dafaff526bdb2fbd452aca"
+  },
+  "atlas": "99870398e3d516f899c600e9bf25ba53c7f513142ba8facbe1cedd94b23f915b",
+  "scope": "Retrospective reproduction on the Janus Balance Level 0 openings",
+  "hypothesis": "Fixed assigned preparations and independent ideal tickets at distinct openings",
+  "receivers": [
+    0,
+    13
+  ],
+  "n_per_detector_block": 1280,
+  "M": 864,
+  "alpha": "1/20",
+  "log_arguments": {
+    "direct": 34560,
+    "historical": 720,
+    "equal_budget": 1440
+  },
+  "initial_log_series_terms": 16,
+  "direct_radius_ratio": {
+    "3": {
+      "historical": {
+        "sharp": [
+          0.6474785,
+          0.6474785
+        ],
+        "joint": [
+          0.63320097,
+          0.9145995
+        ]
+      },
+      "equal_budget": {
+        "sharp": [
+          0.61584973,
+          0.61584973
+        ],
+        "joint": [
+          0.60226964,
+          0.8699221
+        ]
+      }
+    },
+    "5": {
+      "historical": {
+        "sharp": [
+          0.55077811,
+          0.55077811
+        ],
+        "joint": [
+          0.61217162,
+          0.9145995
+        ]
+      },
+      "equal_budget": {
+        "sharp": [
+          0.52387307,
+          0.52387307
+        ],
+        "joint": [
+          0.58226756,
+          0.8699221
+        ]
+      }
+    }
+  },
+  "ordered_ports": [
+    0,
+    1,
+    4,
+    5,
+    8,
+    9
+  ],
+  "joint_outlets_by_index": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      -1
+    ]
+  ],
+  "matched": {
+    "rows": 576,
+    "rejected": {
+      "direct": 0,
+      "historical": 0,
+      "equal_budget": 0
+    },
+    "max_direct_fraction": 0.49252816,
+    "largest": {
+      "campaign": "strong",
+      "batches": [
+        1,
+        1
+      ],
+      "keep_ports": [
+        0,
+        1,
+        4
+      ],
+      "kind": "joint",
+      "output": 1
+    }
+  },
+  "nearest_direct_cutoff": {
+    "campaign": "erasure",
+    "batches": [
+      0,
+      1
+    ],
+    "keep_ports": [
+      5,
+      8,
+      9
+    ],
+    "kind": "sharp",
+    "output": 4,
+    "R": [
+      129,
+      43,
+      640
+    ],
+    "V": [
+      20,
+      4,
+      1
+    ],
+    "T": [
+      9245,
+      3698,
+      1600
+    ],
+    "distance": 0.49578489,
+    "rejected": true
+  },
+  "campaigns": {
+    "erasure": {
+      "comparisons": {
+        "0->0": {
+          "3": {
+            "direct": {
+              "groups_rejected": 0,
+              "groups_retained": 20,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 60,
+                "joint": 60
+              },
+              "outputs": []
+            },
+            "historical": {
+              "groups_rejected": 0,
+              "groups_retained": 20,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 60,
+                "joint": 60
+              },
+              "lost_from_direct": [],
+              "gained_over_direct": []
+            },
+            "equal_budget": {
+              "groups_rejected": 0,
+              "groups_retained": 20,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 60,
+                "joint": 60
+              },
+              "lost_from_direct": [],
+              "gained_over_direct": []
+            },
+            "max_direct_fraction": 0.28917321,
+            "max_abs_residual": {
+              "sharp": 0.06742332,
+              "joint": 0.029798
+            }
+          },
+          "5": {
+            "direct": {
+              "groups_rejected": 0,
+              "groups_retained": 6,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 6,
+                "joint": 18
+              },
+              "outputs": []
+            },
+            "historical": {
+              "groups_rejected": 0,
+              "groups_retained": 6,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 6,
+                "joint": 18
+              },
+              "lost_from_direct": [],
+              "gained_over_direct": []
+            },
+            "equal_budget": {
+              "groups_rejected": 0,
+              "groups_retained": 6,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 6,
+                "joint": 18
+              },
+              "lost_from_direct": [],
+              "gained_over_direct": []
+            },
+            "max_direct_fraction": 0.2055495,
+            "max_abs_residual": {
+              "sharp": 0.03337389,
+              "joint": 0.01571502
+            }
+          }
+        },
+        "1->1": {
+          "3": {
+            "direct": {
+              "groups_rejected": 0,
+              "groups_retained": 20,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 60,
+                "joint": 60
+              },
+              "outputs": []
+            },
+            "historical": {
+              "groups_rejected": 0,
+              "groups_retained": 20,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 60,
+                "joint": 60
+              },
+              "lost_from_direct": [],
+              "gained_over_direct": []
+            },
+            "equal_budget": {
+              "groups_rejected": 0,
+              "groups_retained": 20,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 60,
+                "joint": 60
+              },
+              "lost_from_direct": [],
+              "gained_over_direct": []
+            },
+            "max_direct_fraction": 0.35103714,
+            "max_abs_residual": {
+              "sharp": 0.05271018,
+              "joint": 0.03678515
+            }
+          },
+          "5": {
+            "direct": {
+              "groups_rejected": 0,
+              "groups_retained": 6,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 6,
+                "joint": 18
+              },
+              "outputs": []
+            },
+            "historical": {
+              "groups_rejected": 0,
+              "groups_retained": 6,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 6,
+                "joint": 18
+              },
+              "lost_from_direct": [],
+              "gained_over_direct": []
+            },
+            "equal_budget": {
+              "groups_rejected": 0,
+              "groups_retained": 6,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 6,
+                "joint": 18
+              },
+              "lost_from_direct": [],
+              "gained_over_direct": []
+            },
+            "max_direct_fraction": 0.37223754,
+            "max_abs_residual": {
+              "sharp": 0.02451432,
+              "joint": 0.02845894
+            }
+          }
+        },
+        "0->1": {
+          "3": {
+            "direct": {
+              "groups_rejected": 9,
+              "groups_retained": 11,
+              "rejected": {
+                "sharp": 11,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 49,
+                "joint": 60
+              },
+              "outputs": [
+                {
+                  "keep_ports": [
+                    0,
+                    1,
+                    5
+                  ],
+                  "sharp": [
+                    4
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    4,
+                    9
+                  ],
+                  "sharp": [
+                    1
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    5,
+                    8
+                  ],
+                  "sharp": [
+                    1,
+                    4
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    1,
+                    4
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    1,
+                    5,
+                    9
+                  ],
+                  "sharp": [
+                    4
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    1,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    4
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    4,
+                    5,
+                    8
+                  ],
+                  "sharp": [
+                    1
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    4,
+                    5,
+                    9
+                  ],
+                  "sharp": [
+                    1
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    5,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    4
+                  ],
+                  "joint": []
+                }
+              ]
+            },
+            "historical": {
+              "groups_rejected": 0,
+              "groups_retained": 20,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 60,
+                "joint": 60
+              },
+              "lost_from_direct": [
+                {
+                  "keep_ports": [
+                    0,
+                    1,
+                    5
+                  ],
+                  "sharp": [
+                    4
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    4,
+                    9
+                  ],
+                  "sharp": [
+                    1
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    5,
+                    8
+                  ],
+                  "sharp": [
+                    1,
+                    4
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    1,
+                    4
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    1,
+                    5,
+                    9
+                  ],
+                  "sharp": [
+                    4
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    1,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    4
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    4,
+                    5,
+                    8
+                  ],
+                  "sharp": [
+                    1
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    4,
+                    5,
+                    9
+                  ],
+                  "sharp": [
+                    1
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    5,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    4
+                  ],
+                  "joint": []
+                }
+              ],
+              "gained_over_direct": []
+            },
+            "equal_budget": {
+              "groups_rejected": 0,
+              "groups_retained": 20,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 60,
+                "joint": 60
+              },
+              "lost_from_direct": [
+                {
+                  "keep_ports": [
+                    0,
+                    1,
+                    5
+                  ],
+                  "sharp": [
+                    4
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    4,
+                    9
+                  ],
+                  "sharp": [
+                    1
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    5,
+                    8
+                  ],
+                  "sharp": [
+                    1,
+                    4
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    1,
+                    4
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    1,
+                    5,
+                    9
+                  ],
+                  "sharp": [
+                    4
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    1,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    4
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    4,
+                    5,
+                    8
+                  ],
+                  "sharp": [
+                    1
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    4,
+                    5,
+                    9
+                  ],
+                  "sharp": [
+                    1
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    5,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    4
+                  ],
+                  "joint": []
+                }
+              ],
+              "gained_over_direct": []
+            },
+            "max_direct_fraction": 1.50407262,
+            "max_abs_residual": {
+              "sharp": 0.35179832,
+              "joint": 0.08682925
+            }
+          },
+          "5": {
+            "direct": {
+              "groups_rejected": 3,
+              "groups_retained": 3,
+              "rejected": {
+                "sharp": 3,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 3,
+                "joint": 18
+              },
+              "outputs": [
+                {
+                  "keep_ports": [
+                    0,
+                    1,
+                    4,
+                    5,
+                    9
+                  ],
+                  "sharp": [
+                    8
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    1,
+                    5,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    4
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    4,
+                    5,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    1
+                  ],
+                  "joint": []
+                }
+              ]
+            },
+            "historical": {
+              "groups_rejected": 0,
+              "groups_retained": 6,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 6,
+                "joint": 18
+              },
+              "lost_from_direct": [
+                {
+                  "keep_ports": [
+                    0,
+                    1,
+                    4,
+                    5,
+                    9
+                  ],
+                  "sharp": [
+                    8
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    1,
+                    5,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    4
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    4,
+                    5,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    1
+                  ],
+                  "joint": []
+                }
+              ],
+              "gained_over_direct": []
+            },
+            "equal_budget": {
+              "groups_rejected": 0,
+              "groups_retained": 6,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 6,
+                "joint": 18
+              },
+              "lost_from_direct": [
+                {
+                  "keep_ports": [
+                    0,
+                    1,
+                    4,
+                    5,
+                    9
+                  ],
+                  "sharp": [
+                    8
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    1,
+                    5,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    4
+                  ],
+                  "joint": []
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    4,
+                    5,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    1
+                  ],
+                  "joint": []
+                }
+              ],
+              "gained_over_direct": []
+            },
+            "max_direct_fraction": 1.67046092,
+            "max_abs_residual": {
+              "sharp": 0.3018762,
+              "joint": 0.07010955
+            }
+          }
+        }
+      },
+      "historical_damage_candidates": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "historical_untouched_candidates": [
+        [
+          0,
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          8,
+          9
+        ]
+      ]
+    },
+    "strong": {
+      "comparisons": {
+        "0->0": {
+          "3": {
+            "direct": {
+              "groups_rejected": 0,
+              "groups_retained": 20,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 60,
+                "joint": 60
+              },
+              "outputs": []
+            },
+            "historical": {
+              "groups_rejected": 0,
+              "groups_retained": 20,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 60,
+                "joint": 60
+              },
+              "lost_from_direct": [],
+              "gained_over_direct": []
+            },
+            "equal_budget": {
+              "groups_rejected": 0,
+              "groups_retained": 20,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 60,
+                "joint": 60
+              },
+              "lost_from_direct": [],
+              "gained_over_direct": []
+            },
+            "max_direct_fraction": 0.28096486,
+            "max_abs_residual": {
+              "sharp": 0.08585642,
+              "joint": 0.03327544
+            }
+          },
+          "5": {
+            "direct": {
+              "groups_rejected": 0,
+              "groups_retained": 6,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 6,
+                "joint": 18
+              },
+              "outputs": []
+            },
+            "historical": {
+              "groups_rejected": 0,
+              "groups_retained": 6,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 6,
+                "joint": 18
+              },
+              "lost_from_direct": [],
+              "gained_over_direct": []
+            },
+            "equal_budget": {
+              "groups_rejected": 0,
+              "groups_retained": 6,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 6,
+                "joint": 18
+              },
+              "lost_from_direct": [],
+              "gained_over_direct": []
+            },
+            "max_direct_fraction": 0.25833674,
+            "max_abs_residual": {
+              "sharp": 0.04668515,
+              "joint": 0.01469513
+            }
+          }
+        },
+        "1->1": {
+          "3": {
+            "direct": {
+              "groups_rejected": 0,
+              "groups_retained": 20,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 60,
+                "joint": 60
+              },
+              "outputs": []
+            },
+            "historical": {
+              "groups_rejected": 0,
+              "groups_retained": 20,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 60,
+                "joint": 60
+              },
+              "lost_from_direct": [],
+              "gained_over_direct": []
+            },
+            "equal_budget": {
+              "groups_rejected": 0,
+              "groups_retained": 20,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 60,
+                "joint": 60
+              },
+              "lost_from_direct": [],
+              "gained_over_direct": []
+            },
+            "max_direct_fraction": 0.49252816,
+            "max_abs_residual": {
+              "sharp": 0.14094189,
+              "joint": 0.06093216
+            }
+          },
+          "5": {
+            "direct": {
+              "groups_rejected": 0,
+              "groups_retained": 6,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 6,
+                "joint": 18
+              },
+              "outputs": []
+            },
+            "historical": {
+              "groups_rejected": 0,
+              "groups_retained": 6,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 6,
+                "joint": 18
+              },
+              "lost_from_direct": [],
+              "gained_over_direct": []
+            },
+            "equal_budget": {
+              "groups_rejected": 0,
+              "groups_retained": 6,
+              "rejected": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "retained": {
+                "sharp": 6,
+                "joint": 18
+              },
+              "lost_from_direct": [],
+              "gained_over_direct": []
+            },
+            "max_direct_fraction": 0.49252816,
+            "max_abs_residual": {
+              "sharp": 0.08133439,
+              "joint": 0.03710938
+            }
+          }
+        },
+        "0->1": {
+          "3": {
+            "direct": {
+              "groups_rejected": 20,
+              "groups_retained": 0,
+              "rejected": {
+                "sharp": 60,
+                "joint": 60
+              },
+              "retained": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "outputs": [
+                {
+                  "keep_ports": [
+                    0,
+                    1,
+                    4
+                  ],
+                  "sharp": [
+                    5,
+                    8,
+                    9
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    1,
+                    5
+                  ],
+                  "sharp": [
+                    4,
+                    8,
+                    9
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    1,
+                    8
+                  ],
+                  "sharp": [
+                    4,
+                    5,
+                    9
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    1,
+                    9
+                  ],
+                  "sharp": [
+                    4,
+                    5,
+                    8
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    4,
+                    5
+                  ],
+                  "sharp": [
+                    1,
+                    8,
+                    9
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    4,
+                    8
+                  ],
+                  "sharp": [
+                    1,
+                    5,
+                    9
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    4,
+                    9
+                  ],
+                  "sharp": [
+                    1,
+                    5,
+                    8
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    5,
+                    8
+                  ],
+                  "sharp": [
+                    1,
+                    4,
+                    9
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    5,
+                    9
+                  ],
+                  "sharp": [
+                    1,
+                    4,
+                    8
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    1,
+                    4,
+                    5
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    1,
+                    4,
+                    5
+                  ],
+                  "sharp": [
+                    0,
+                    8,
+                    9
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    1,
+                    4,
+                    8
+                  ],
+                  "sharp": [
+                    0,
+                    5,
+                    9
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    1,
+                    4,
+                    9
+                  ],
+                  "sharp": [
+                    0,
+                    5,
+                    8
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    1,
+                    5,
+                    8
+                  ],
+                  "sharp": [
+                    0,
+                    4,
+                    9
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    1,
+                    5,
+                    9
+                  ],
+                  "sharp": [
+                    0,
+                    4,
+                    8
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    1,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    0,
+                    4,
+                    5
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    4,
+                    5,
+                    8
+                  ],
+                  "sharp": [
+                    0,
+                    1,
+                    9
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    4,
+                    5,
+                    9
+                  ],
+                  "sharp": [
+                    0,
+                    1,
+                    8
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    4,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    0,
+                    1,
+                    5
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    5,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    0,
+                    1,
+                    4
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            "historical": {
+              "groups_rejected": 20,
+              "groups_retained": 0,
+              "rejected": {
+                "sharp": 60,
+                "joint": 60
+              },
+              "retained": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "lost_from_direct": [],
+              "gained_over_direct": []
+            },
+            "equal_budget": {
+              "groups_rejected": 20,
+              "groups_retained": 0,
+              "rejected": {
+                "sharp": 59,
+                "joint": 60
+              },
+              "retained": {
+                "sharp": 1,
+                "joint": 0
+              },
+              "lost_from_direct": [
+                {
+                  "keep_ports": [
+                    0,
+                    4,
+                    8
+                  ],
+                  "sharp": [
+                    1
+                  ],
+                  "joint": []
+                }
+              ],
+              "gained_over_direct": []
+            },
+            "max_direct_fraction": 7.5381128,
+            "max_abs_residual": {
+              "sharp": 1.63741892,
+              "joint": 0.51218169
+            }
+          },
+          "5": {
+            "direct": {
+              "groups_rejected": 6,
+              "groups_retained": 0,
+              "rejected": {
+                "sharp": 6,
+                "joint": 18
+              },
+              "retained": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "outputs": [
+                {
+                  "keep_ports": [
+                    0,
+                    1,
+                    4,
+                    5,
+                    8
+                  ],
+                  "sharp": [
+                    9
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    1,
+                    4,
+                    5,
+                    9
+                  ],
+                  "sharp": [
+                    8
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    1,
+                    4,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    5
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    1,
+                    5,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    4
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    0,
+                    4,
+                    5,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    1
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "keep_ports": [
+                    1,
+                    4,
+                    5,
+                    8,
+                    9
+                  ],
+                  "sharp": [
+                    0
+                  ],
+                  "joint": [
+                    0,
+                    1,
+                    2
+                  ]
+                }
+              ]
+            },
+            "historical": {
+              "groups_rejected": 6,
+              "groups_retained": 0,
+              "rejected": {
+                "sharp": 6,
+                "joint": 18
+              },
+              "retained": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "lost_from_direct": [],
+              "gained_over_direct": []
+            },
+            "equal_budget": {
+              "groups_rejected": 6,
+              "groups_retained": 0,
+              "rejected": {
+                "sharp": 6,
+                "joint": 18
+              },
+              "retained": {
+                "sharp": 0,
+                "joint": 0
+              },
+              "lost_from_direct": [],
+              "gained_over_direct": []
+            },
+            "max_direct_fraction": 8.72661604,
+            "max_abs_residual": {
+              "sharp": 1.57702443,
+              "joint": 0.49330842
+            }
+          }
+        }
+      },
+      "historical_damage_candidates": [
+        [
+          0
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          8,
+          9
+        ]
+      ],
+      "historical_untouched_candidates": [
+        [
+          0,
+          1,
+          4,
+          5,
+          8,
+          9
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          8,
+          9
+        ]
+      ]
+    }
+  }
+}
