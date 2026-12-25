@@ -114,3 +114,27 @@ for (const [level,receipt] of series.entries()) {
   assert.equal(hash.digest("hex"),receipt.pages);
   console.log(level,"angular search",receipt.count+1,"authored streams checked");
 }
+
+const detail = JSON.parse(readFileSync(new URL("patches.json",import.meta.url),"utf8"));
+const {across} = screen(false,1);
+const d = Array(80).fill(Infinity);
+d[0] = 0;
+for (let t=0; t<11; t++) {
+  for (const [i,j] of across.entries()) {
+    if (d[Math.floor(i/3)] === t && d[j] > t) d[j] = t+1;
+  }
+}
+const addresses = d.map((_,i)=>i);
+const marks = [[],...addresses.map(i=>[i]),...addresses.map(i=>[i,(i+1)%80])];
+for (let t=2; t<=11; t++) marks.push([0,d.indexOf(t)]);
+assert.equal(detail.count,marks.length);
+const hash = sha();
+for (const [i,pair] of marks.entries()) {
+  settle(1,detail.first+i,"source",hash,h => pair.includes(h));
+}
+const twins = addresses.filter(h => (0x9009a9c9a9ca00000n >> BigInt(h)) & 1n);
+for (const part of [twins.slice(0,10),twins.slice(10)]) {
+  settle(1,detail.twin,"source",hash,h => part.includes(h));
+}
+assert.equal(hash.digest("hex"),detail.pages);
+console.log("Disjoint groups",marks.length+2,"authored streams checked");
