@@ -27,7 +27,7 @@ The [reader](clocks.py) receives only two ordered pairs. Starting offsets at the
 | Rule or reader | Active at 0, 58 | Correct offsets among active | All five future pairs right among active | Both active | Offset difference right among both |
 |---|---:|---:|---:|---:|---:|
 | Echo | 87, 97 | 87, 97 | 87, 97 | 68 | 68 |
-| Ignore disagreements | 87, 97 | 18, 18 | 0, 0 | 68 | 18 |
+| Ignore disagreements | 87, 97 | 18, 20 | 0, 0 | 68 | 18 |
 | Ordinary poles | 122, 119 | 20, 20 | 0, 0 | 113 | 17 |
 | Echo with one home advanced | 117, 118 | 41, 40 | 3, 1 | 109 | 27 |
 

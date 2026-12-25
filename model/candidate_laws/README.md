@@ -14,13 +14,13 @@
 
 We are looking for the final repair law: the unifying law with which observers reconstruct exactly our universe. [Janus](janus/README.md) is the reference candidate. One neighbour asks for a direction. The other checks its previous direction and the request against one private reference direction and sends both signs, and the questioner confirms or reverses the request. A qubit predicts the full new page on the twelve directions. A [direct calculation](janus/DIRECT.md) recovers the same signed journals as local repair. The [order and field tests](janus/FIELDS.md) give a curved 3+1D realization of the finite order and a classical field of arriving records. Early neighbour memory, the full quantum measurement rule and an excitation that moves after release remain open. [Scorecard](janus/SCORECARD.md)
 
-In a separate experiment, [Janus Echo](janus_echo/README.md) uses local disagreement to orient three replies. Disjoint patches recover a hidden sign and compare [field phases](janus_echo/CLOCK.md). These periods have no calibration as proper time. [Scorecard](janus_echo/SCORECARD.md)
-
 The [archive](../archived_laws/README.md) preserves earlier laws, including the earlier reference candidates, with their scorecards and reproducible comparisons.
 
-### Two experiments on Janus
+### Experiments on Janus
 
 [Janus Exchange](janus_exchange/README.md) tests whether the next answer can move to another home after release. [Janus Pair](janus_pair/README.md) preserves one comparison through changes of question. [The price of protection](janus_pair/MIXTURE.md) is that a joint detector distinguishes preparations that give identical single replies. The protected sign has a classical transport law. Particle identity and proper duration remain open.
+
+[Janus Echo](janus_echo/README.md) uses local disagreement to orient three replies. Disjoint patches recover a hidden sign and compare [field phases](janus_echo/CLOCK.md). These periods have no calibration as proper time. [Scorecard](janus_echo/SCORECARD.md)
 
 ## Criteria for one law
 

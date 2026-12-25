@@ -1,6 +1,6 @@
 # Janus Echo
 
-**Can distant patches predict a sign that nobody copies into their detector?** On the 80-home screen, three disjoint patches recover home 0's first three-sign product on all 64 starts. Each reader uses only new comparisons by its own members. Two separate [field clocks](CLOCK.md) also predict their next five readings. The signal spreads, misses some homes and has no effect on the verdicts or the clock rates.
+**Can distant patches recover a sign that nobody copies into their detector?** On the 80-home screen, three disjoint patches recover home 0's first three-sign product on all 64 starts. Each reader uses only new comparisons by its own members. The recurrence of the rule forces this recovery on every legal start, so the 64 starts check the implementation. Two separate patches also read [field phases](CLOCK.md) and predict their next five readings. The signal spreads, misses some homes and has no effect on the verdicts or the version counts.
 
 Janus Echo is an experimental relative of [Janus](../janus/README.md), the reference law. The final law remains open. This comparison concerns a binary field of the records. There is no inferred continuum, proper duration or particle.
 
