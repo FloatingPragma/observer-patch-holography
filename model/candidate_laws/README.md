@@ -16,9 +16,11 @@ We are looking for the final repair law: the unifying law with which observers r
 
 The [archive](../archived_laws/README.md) preserves earlier laws, including the earlier reference candidates, with their scorecards and reproducible comparisons.
 
-### Two experiments on Janus
+### Experiments on Janus
 
 [Janus Exchange](janus_exchange/README.md) tests whether the next answer can move to another home after release. [Janus Pair](janus_pair/README.md) preserves one comparison through changes of question. [The price of protection](janus_pair/MIXTURE.md) is that a joint detector distinguishes preparations that give identical single replies. The protected sign has a classical transport law. Particle identity and proper duration remain open.
+
+[Janus Echo](janus_echo/README.md) uses local disagreement to orient three replies. Disjoint patches recover a hidden sign and compare [field phases](janus_echo/CLOCK.md). These periods have no calibration as proper time. [Scorecard](janus_echo/SCORECARD.md)
 
 ## Criteria for one law
 
