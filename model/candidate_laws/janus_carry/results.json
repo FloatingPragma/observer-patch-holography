@@ -1,0 +1,121 @@
+{
+  "ordinary0": {
+    "first": 14560000,
+    "count": 32,
+    "pages": "c5b7d054ca167776f4c1ad6a1f20fa0face944092de50f068dca93e6a7f12afe",
+    "journals": "5060d9557a05e3a51b03badbe24ad97c1fc6cf31c7462601ea23a8243a5512a2",
+    "scores": {
+      "questions": 640,
+      "definite": 406,
+      "changed": 208,
+      "immediate_errors": 270,
+      "contacts": 960,
+      "both": 352,
+      "either": 742,
+      "full_rank": 20,
+      "full_future": 21,
+      "columns": 43
+    }
+  },
+  "probes0": {
+    "first": 14562000,
+    "count": 32,
+    "pages": "14a8859f86307ee6befc7474a0887c8c0b6da6b07819704135ac27e4b5b5bd86",
+    "journals": "031ffaaaddcc27b2735f863b20144c8d992be7544d74a4770676b511873be004",
+    "senders": [
+      0,
+      16,
+      5,
+      10
+    ],
+    "scores": {
+      "changed": 46,
+      "carry_errors": 0,
+      "immediate_errors": 152,
+      "fixed_errors": 118,
+      "withheld": 320
+    }
+  },
+  "ordinary1": {
+    "first": 14561000,
+    "count": 32,
+    "pages": "b78e3a4610c8d50f8bb310fdf35a2a53dcb4e3d57dab14f0252952a281022d0b",
+    "journals": "8faf09fa58cd278cdfcb604d88cdfc17db32db65b1e247ff849eb1529fca739a",
+    "scores": {
+      "questions": 2560,
+      "definite": 2543,
+      "changed": 1259,
+      "immediate_errors": 1108,
+      "contacts": 3840,
+      "both": 3787,
+      "either": 3827,
+      "full_rank": 32,
+      "full_future": 32,
+      "columns": 160
+    }
+  },
+  "probes1": {
+    "first": 14563000,
+    "count": 120,
+    "pages": "2294c1dec8158d8520e9feadf8c9e2802525cf042e8280462f4e77576791f46a",
+    "journals": "0cca14aa40aa7c2a0dc1c75f39723c9acf119a07fe7b9820df99c5bab7a66945",
+    "senders": [
+      0,
+      3,
+      13,
+      26,
+      27,
+      33,
+      35,
+      41,
+      49,
+      56,
+      69,
+      73,
+      48,
+      21,
+      70
+    ],
+    "scores": {
+      "changed": 182,
+      "carry_errors": 0,
+      "immediate_errors": 1558,
+      "fixed_errors": 1436,
+      "withheld": 3200
+    }
+  },
+  "positions": {
+    "first": 14564000,
+    "count": 168,
+    "pages": "68f4e2309eb3423b5ea559d0b1b323e2b3beb586e80ef14c6c2a017bc41adced",
+    "journals": "4573da064ad1dcc9c845587130bc21dbf3cc2d28d3cf31d8629a3b2af95a0f17",
+    "scores": {
+      "[1, 0, [2, 2, 2, 2], [2, 2, 2, 2]]": 40,
+      "[1, 1, [2, 2, 2, 2], [2, 2, 2, 2]]": 40,
+      "[0, 0, [7, 7, 7, 7], [7, 7, 7, 7]]": 40,
+      "[0, 1, [2, 6, 7, 7], [2, 7, 6, 7]]": 40
+    }
+  },
+  "cycle": {
+    "first": 14565000,
+    "count": 244,
+    "pages": "e65dca3045eebc597065abf9ce9fc0bbcd089b3814c5006f8f3e79d93b0d3fd7",
+    "journals": "c07697da89a202684ad0315b646188cd2e85a33580d3299ed137c180988ee20a",
+    "unmarked": [
+      [
+        false,
+        true,
+        false,
+        true
+      ],
+      [
+        true,
+        false,
+        true,
+        false
+      ]
+    ],
+    "cycles": 60,
+    "missing": 0
+  }
+}
