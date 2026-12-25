@@ -4,7 +4,7 @@ Janus Carry is a proposed change to Janus Echo. Janus is the reference. The fina
 
 ## 1 · Repair
 
-Keep the three comparisons, delivery, orientation coins and stopping rule of [Echo](https://github.com/FloatingPragma/observer-patch-holography/pull/1421). At each contact react to the second of every two disagreements in the product of first signs. The first word opens the accounts. The second word starts the signal and serves also as the older signal for its first update. Use independent draws for both unless a preparation fixes their products. After that reverse the older sign at each gateway with a completed pair, retaining Echo's fresh cyclic comparison. Check both endpoints, parity, reversibility of the product update and schedule independence. The control responds to every disagreement after the launch. Use the same opening convention on both arms.
+Keep the three comparisons, delivery, orientation coins and stopping rule of [Echo](../janus_echo/README.md). At each contact react to the second of every two disagreements in the product of first signs. The first word opens the accounts. The second word starts the signal and serves also as the older signal for its first update. Use independent draws for both unless a preparation fixes their products. After that reverse the older sign at each gateway with a completed pair, retaining Echo's fresh cyclic comparison. Check both endpoints, parity, reversibility of the product update and schedule independence. The control responds to every disagreement after the launch. Use the same opening convention on both arms.
 
 ## 2a · Prediction on one unprepared settlement
 
