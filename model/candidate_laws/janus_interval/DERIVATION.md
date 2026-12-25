@@ -60,6 +60,8 @@ A uniform first question already gives the required probability of no turn if a 
 
 **A control that can fool one reading.** Use $T(1/16)$ once and stay straight. Its vector score agrees with $H$ and its square is also $F$. Its axis contrast has the opposite sign. Comparing endpoints after one short response exposes that sign. Comparing only the start and end after two short responses gives an ambiguous calibration.
 
+**What does seeing the earlier direction buy?** A [reader without that record](COPIES.md) needs four independent preparations of the input for the short endpoint table and three for the long one. One fresh qubit comparison cannot see the axis contrast of opposite mixtures.
+
 ## What selects the duration?
 
 Write $z_i$ for the bit of the product of first signs at home $i$. With $L$ the binary graph Laplacian, the comparison bit is $d_i=(Lz)_i$. The word uses $H$ when $d_i=1$ and $F$ otherwise. These assignments put the short response at an odd number of local disagreements. The mapping is a design choice.
