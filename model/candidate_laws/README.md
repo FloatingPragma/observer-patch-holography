@@ -16,17 +16,19 @@ We are looking for the final repair law: the unifying law with which observers r
 
 The [archive](../archived_laws/README.md) preserves earlier laws, including the earlier reference candidates, with their scorecards and reproducible comparisons.
 
-### Two experiments on Janus
+### Experiments on Janus
 
 [Janus Exchange](janus_exchange/README.md) tests whether the next answer can move to another home after release. [Janus Pair](janus_pair/README.md) preserves one comparison through changes of question. [The price of protection](janus_pair/MIXTURE.md) is that a joint detector distinguishes preparations that give identical single replies. The protected sign has a classical transport law. Particle identity and proper duration remain open.
+
+[Janus Echo](janus_echo/README.md) uses local disagreement to orient three replies. Disjoint patches recover a hidden sign and compare [field phases](janus_echo/CLOCK.md). These periods have no calibration as proper time. [Scorecard](janus_echo/SCORECARD.md)
+
+[Janus Carry](janus_carry/README.md) tests how an earlier disagreement changes a later signal. On a prepared screen four observers each receive a response earlier after a release at the preceding sender than after a separate release at the following one. For this detector the order excludes a reciprocal travel law with fixed endpoint delays. A relay with memory explains the records. [Scorecard](janus_carry/SCORECARD.md)
+
+[Janus Recall](janus_recall/README.md) tests how much one missing observer leaves in other books. [Janus Crossing](janus_crossing/README.md) changes the response by comparing two channels. [Two receivers](janus_crossing/REGION.md) recover both launch signs together. Each alone is blind to both. The resulting entropy change balances a statistical area term at three resolutions to leading order. The next term breaks the common calibration for sufficiently small balls. A physical area remains open.
 
 ## Criteria for one law
 
 A law that assumes the Born rule or prescribes the quantum update after a measurement can test their consequences. It remains incomplete until it explains why those rules follow from repair. A programmed gauge action, a supplied metric and an imposed Einstein equation leave the corresponding derivations open. No current law closes all four chains on one construction.
-
-[Janus Carry](janus_carry/README.md) tests how an earlier disagreement changes a later signal. On a prepared screen four observers can each receive a response earlier from the preceding sender than from the following one. This excludes a reciprocal travel law with fixed endpoint delays. A relay with memory explains the records.
-
-[Janus Recall](janus_recall/README.md) tests how much one missing observer leaves in other books. [Janus Crossing](janus_crossing/README.md) changes the response by comparing two channels. [Two receivers](janus_crossing/REGION.md) recover both launch signs together. Each alone is blind to both. The resulting entropy change balances a statistical area term at three resolutions to leading order. The next term breaks the common calibration for sufficiently small balls. A physical area remains open.
 
 Use the [same scorecard](SCORECARD.md) for every candidate. Once the joint OPH assessment closes, check all 31 [OpenWave criteria](REQUIREMENTS.md#how-openwave-is-assessed) on that law. Existing benchmark results retain their original scope.
 

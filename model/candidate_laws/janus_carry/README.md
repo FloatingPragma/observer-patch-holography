@@ -1,6 +1,6 @@
 # Can an earlier disagreement change a later signal?
 
-**Yes. On 80 homes, observers predicted five withheld readings at every home in all 32 ordinary runs.** They saw neither the first words nor copies of those words. In a separate experiment the order of four local responses rules out reciprocal travel with fixed launch delays and monotone receiver clocks. The measured changes are in the observers' replies. Waiting for another disagreement can produce them.
+**Yes. On 80 homes, a reader that pools the visible replies of all homes predicted five withheld readings at every home in all 32 ordinary runs.** It saw neither the first words nor copies of those words. A single home with its direct receipts predicted its own final reading in 2,543 of 2,560 cases and abstained in the other 17. The rule writes these readings, so the counts measure how far the visible readings determine the withheld ones. In a separate experiment the first responses of four receivers are compared across two separate releases each, and their order rules out reciprocal travel with fixed launch delays and monotone receiver clocks. The measured changes are in the observers' replies. Waiting for another disagreement can produce them.
 
 Janus Carry is an experimental relative of [Janus](../janus/README.md), the reference law. The final law remains open. This test establishes neither physical duration nor gravity. The response has a classical explanation.
 
@@ -14,7 +14,7 @@ Suppose a contact must act once per **pair** of disagreements, letting interveni
 
 ### Repair and memory
 
-Use the oriented 20 and 80 home charts and the [Janus service](../janus/law.py). Adopt the two-entry memory and cyclic signs of [the Echo experiment](https://github.com/FloatingPragma/observer-patch-holography/pull/1421). Every word uses the next three fresh questions and private probe axes. Retain the signed request after each verdict. The first two words use ordinary pole orientations unless a preparation fixes their products. To set a product, turn the first pole over only if necessary. A turn reverses both reported signs and leaves the verdict fixed.
+Use the oriented 20 and 80 home charts and the [Janus service](../janus/law.py). Adopt the two-entry memory and cyclic signs of [the Echo experiment](../janus_echo/README.md). Every word uses the next three fresh questions and private probe axes. Retain the signed request after each verdict. The first two words use ordinary pole orientations unless a preparation fixes their products. To set a product, turn the first pole over only if necessary. A turn reverses both reported signs and leaves the verdict fixed.
 
 1. Count the disagreement at the first word as a possible unmatched one. This is the opening. The second word launches the signal. Each home also uses this word as its missing older signal.
 2. On receiving the neighbours' latest words compare each to the home's corresponding word. At a contact that completes a pair, reverse the first sign from two words back at that gateway. Otherwise retain it. These are three target signs $s_i$.
@@ -79,7 +79,7 @@ T_\text{plain}=\begin{pmatrix}7&7\\7&7\end{pmatrix},\qquad
 T_\text{marked}=\begin{pmatrix}2&6\\7&7\end{pmatrix}.
 $$
 
-The alternating sum of the four changes is $-4$. Any change expressible as a sender shift plus a receiver shift gives zero. The [40 ordered quartets](trial.py) for marks 0, 3, 76 and 79 give the same table. Immediate service gives four twos in both arms. These positions are record comparisons. A nonlinear clock could invalidate an additive interpretation.
+The alternating sum of the four changes is $-4$. Any change expressible as a sender shift plus a receiver shift gives zero. The [40 ordered quartets](trial.py) for marks 0, 3, 76 and 79 give the same table. Reversing the four routes in the marked arm gives 2, 7, 6, 7 in every quartet. In the example the launch at 4 first changes home 5 at position 6, and the launch at 5 first changes home 4 at position 7. The launch at 3 first changes home 6 at position 6, and the launch at 6 first changes home 3 at position 7. The plain arm gives seven in both directions. Immediate service gives four twos in both arms. These positions are record comparisons. A nonlinear clock could invalidate an additive interpretation.
 
 ### A test that uses only order
 
