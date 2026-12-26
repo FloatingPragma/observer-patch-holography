@@ -98,6 +98,8 @@ The two contacts agree on all copied pages and the first and last homes agree on
 
 This excludes the commuting generator explanation **for this endpoint response on fresh probes**. A classical relay following these same instructions gives exactly these results. There is no evidence here of propagation beyond the two contacts, free field evolution, proper flight time, spatial depth, gravity or mass. The interval calibrates the movement of questions across specified preparations. It does not time the service.
 
+The [support bound](SUPPORT.md) shows that the two eigenvalues here already attain the longest possible path for a fixed generator of this form.
+
 ## Replay
 
 The [receipt](path.json) contains the atlas hash, preparation, book digest and negative then positive counts in [plan order](PATH_PLAN.md). The [replay](path_trial.py) checks every delivery, the two public streams at each contact and the switches by integer comparisons. It recomputes the changed projections independently of the turn routine. The first seed of each block gives identical books under all three orders.
