@@ -6,6 +6,8 @@ The screen and the instrument in v1 both use icosahedral structure. This compari
 
 [Plan and failed calibration](PLAN.md) · [Reader](splits.py) · [Prediction](forecast.json) · [Counts](results.json) · [Integer sampler](cancel.py) · [Why cancellation works](CANCELLATION.md)
 
+[Ordered responses and orientation](DIRECTED.md) · [Recovering the field from anonymous counts](PATCHES.md)
+
 ## 2b · From one home to the smaller screen
 
 Use home 0 at ready order 2, seed 1044 on 20 homes and 2012 on 80. The [tests](test_splits.py) give the full digests. Decode the contacts by matching reciprocal signed prefixes in its final collection. Ambiguous matches stop the reconstruction. A contact distance predicts the first collection containing a seal, counted from the listener's own seal at zero. Check all 400 and 6,400 such predictions against the actual histories. These indices give no elapsed times.
@@ -28,7 +30,7 @@ $$
 X^\top D_2X=10I+2A,\qquad X^\top D_3X=6A,\qquad X^\top D_4X=10A .
 $$
 
-So $10I-X^\top D_2X/2$ gives the [port repair operator](../../../../Lean/Screen/PortGramRepairBand.lean) $5I-A$. The largest nonconstant eigenvalue of the second count divided by its row sum 20 is $(5+\sqrt5)/10$, with multiplicity three. Let $P$ project on that subspace. The entries of $4P$ at differences 0, 2, 4 and 6 are $1,1/\sqrt5,-1/\sqrt5,-1$ respectively.
+So $10I-X^\top D_2X/2$ gives the [port repair operator](../../../../Lean/Screen/PortGramRepairBand.lean) $5I-A$. The largest nonconstant eigenvalue of $X^\top D_2X/20$ is $(5+\sqrt5)/10$, with multiplicity three. Let $P$ project on that subspace. The entries of $4P$ at differences 0, 2, 4 and 6 are $1,1/\sqrt5,-1/\sqrt5,-1$ respectively.
 
 Independently stack the six signs of **all** eighty homes in $Z$. Its column product is $80I+24S$, with $S$ symmetric, zero diagonal, signs off the diagonal and $S^2=5I$. Project the twelve rows $C$ onto the leading three modes of this product and normalize to unit diagonal. The same Gram table follows, since
 

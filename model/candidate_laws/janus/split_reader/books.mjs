@@ -4,15 +4,19 @@ import { pinned } from "../pinned.mjs";
 
 const [root, firstSeed, count, mode, roster] = process.argv.slice(2);
 assert((process.argv.length === 5 || (process.argv.length === 6 && mode === "full")
-        || (process.argv.length === 7 && mode === "marks"))
+        || (process.argv.length === 7 && mode === "marks")
+        || (process.argv.length <= 7 && mode === "patch"))
        && /^\d+$/.test(firstSeed) && /^\d+$/.test(count),
-       "Usage: node books.mjs kernelPath firstSeed count [full | marks none|h1,h2,...]");
+       "Usage: node books.mjs kernelPath firstSeed count [full | marks roster | patch [roster]]");
 const first = Number(firstSeed), size = Number(count);
 assert(size > 0 && Number.isSafeInteger(first + size), "Invalid seed range");
 const { run, screen, pageOf, wordsOf, journalVersions, digestOfRun, tape, OPP } = await pinned(root);
 const level = 1;
 const { n, across, back } = screen(false, level);
 assert.equal(n, 80);
+const countSeals = mode === "marks" || mode === "patch";
+// Home 0's predeclared collection-5 bearing through neighbour 4 (PATCH_PLAN.md).
+const bearing = new Set([27, 40, 41, 44]);
 
 function sources(list) {
   if (list === "none") return new Set();
@@ -64,6 +68,8 @@ function decode(byte) {
 function finalBook(home, words, pages, receipts) {
   const book = new Array(n);
   const counts = [];
+  let bit = 0, selected = 0;
+  const flag = mode === "patch" && home === 0;
   const versions = journalVersions(words);
   for (const [i, { version, runs }] of versions.entries()) {
     assert.equal(version, 4 + i);
@@ -78,7 +84,14 @@ function finalBook(home, words, pages, receipts) {
         book[h] = pages.slice(3*h, 3*h + 3);
         // Count only a fresh author's own first verdict. Incoming prefixes
         // can contain earlier copies, which do not enter this instrument.
-        if (mode === "marks" && decode(book[h][0])[1] < 0) negatives++;
+        if (countSeals) {
+          const negative = Number(decode(book[h][0])[1] < 0);
+          negatives += negative;
+          if (flag && i === 5 && bearing.has(h)) {
+            selected++;
+            bit ^= negative;
+          }
+        }
       }
     }
     if (!i) assert(book[home]);
@@ -91,7 +104,8 @@ function finalBook(home, words, pages, receipts) {
       assert.equal(receipts[3*k + slot], own[slot]);
     }
   }
-  return { book, counts };
+  if (flag) assert.equal(selected, bearing.size);
+  return { book, counts, bit };
 }
 
 function read(files, seed) {
@@ -101,26 +115,29 @@ function read(files, seed) {
   assert.equal(pages.length, 3*n);
   assert.equal(receipts.length, 9*n);
   const readings = [];
-  let at = 0, book;
+  let at = 0, book, bit;
   for (let h = 0; h < n; h++) {
     assert.equal(words[at], h);
     const stop = at + 2 + words[at+1];
-    if (mode === "marks" || h === 0 || h === n - 1) {
+    if (countSeals || h === 0 || h === n - 1) {
       const final = finalBook(h, words.subarray(at + 2, stop), pages, receipts);
-      if (mode === "marks") readings.push(final.counts);
-      else if (h === 0) book = final.book;
+      if (countSeals) {
+        readings.push(final.counts);
+        if (h === 0) bit = final.bit;
+      } else if (h === 0) book = final.book;
       else assert.deepEqual(final.book, book);
     }
     at = stop;
   }
   assert.equal(at, words.length);
-  if (mode === "marks") return readings;
-  return book.map(triple => Array.from(triple, decode));
+  if (mode === "patch") return [readings, bit];
+  if (mode === "marks") return [readings];
+  return [book.map(triple => Array.from(triple, decode))];
 }
 
-const marked = mode === "marks" ? sources(roster) : undefined;
+const marked = roster === undefined ? undefined : sources(roster);
 for (let seed = first; seed < first + size; seed++) {
   const files = settle(seed, marked);
   const obs = read(files, seed);
-  console.log(JSON.stringify([seed, digestOfRun(level, seed, files), obs]));
+  console.log(JSON.stringify([seed, digestOfRun(level, seed, files), ...obs]));
 }
