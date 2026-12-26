@@ -180,3 +180,26 @@ for (const marks of [[],addresses.filter(i=>i<20 && i%4!==0)]) {
 }
 assert.equal(fixedHash.digest("hex"),fixed.pages);
 console.log("Fixed profile",2*fixed.count,"authored streams checked");
+
+const paired = JSON.parse(readFileSync(new URL("alternate/paired.json",import.meta.url),"utf8"));
+const bit = h => 1n << BigInt(h);
+const full = bit(80)-1n;
+const start = addresses.filter(h=>h<20 && h%4!==0).reduce((x,h)=>x|bit(h),0n);
+let profile = start;
+for (const [i,j] of across.entries()) {
+  if (start & bit(j)) profile ^= bit(Math.floor(i/3));
+}
+const eight = [start];
+for (const delta of [profile,twins.reduce((x,h)=>x|bit(h),0n),full]) {
+  eight.push(...eight.map(x=>x^delta));
+}
+for (const [arm,receipt] of Object.entries(paired)) {
+  const batch = sha();
+  for (const x of eight.sort((a,b)=>Math.sign(Number(a-b)))) {
+    for (const pulse of [null,67,33]) {
+      settle(1,receipt.seed,"source",batch,h=>Boolean(x&bit(h)),pulse,arm==="alternate");
+    }
+  }
+  assert.equal(batch.digest("hex"),receipt.pages);
+  console.log(arm,receipt.count,"paired arrival streams checked");
+}

@@ -4,6 +4,8 @@
 
 This is a control for [Janus Interval](../README.md) on 80 homes. Janus is the reference candidate and the final law is open. The observations below apply to the named rule and preparation. The [experiment with disjoint patches](../PATCHES.md) used the original rule. Its localization bounds have not been established for the alternate rule.
 
+The [paired test](PAIRED.md) uses the same alternate rule for a fixed clock profile and a pulse in each direction. One opening comparison resolves an ambiguity that survives all passive angles.
+
 ## 1 · What is changed?
 
 An opening product can be read from a copied first report even when the field moves slowly. Here the opening is identical in each pulse and no-pulse comparison. At position one a sender reverses one pole once. This changes its product without changing the verdict. Later replies travel to direct neighbours only.
