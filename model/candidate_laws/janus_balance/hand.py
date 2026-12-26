@@ -16,7 +16,7 @@ WORD = (0, 1, 8)
 CUT = 841053110433910668
 
 
-def settle(seed, order, calibrated):
+def settle(seed, order, calibrated, other):
     def follow(h, t, d, previous):
         if t == 4:
             p = network.pole(1 if previous.w == d else 7, d)
@@ -29,10 +29,10 @@ def settle(seed, order, calibrated):
         table = clock.register(clock.change(menu.sharp(previous.q).outlets, WORD))
         return p, law.JOINT, table
 
-    return reversal.settle(1, seed, order, probe=False, follow=follow)
+    return reversal.settle(1, seed, order, probe=False, follow=follow, other=other)
 
 
-def inspect(seed, books, calibrated):
+def inspect(seed, books, calibrated, other):
     def check_later(h, t, log):
         j = QUESTIONS[Random(f"Janus hand question/{seed}/{h}").randrange(3)]
         if t == 4:
@@ -49,19 +49,19 @@ def inspect(seed, books, calibrated):
         table = clock.register(clock.change(menu.sharp(j).outlets, (0, 1, 8)))
         return direction, (0, -1), table
 
-    reversal_trial.inspect(1, seed, books, False, follow=check_later)
+    reversal_trial.inspect(1, seed, books, False, follow=check_later, other=other)
 
 
-def collect(calibrated):
-    start = 18310000 if calibrated else 18300000
+def collect(calibrated, *, other=True):
+    start = 18300000+100000*other+10000*calibrated
     sha = sha256()
     counts = Counter()
     for seed in range(start, start+120):
-        books = settle(seed, seed % 3, calibrated)
+        books = settle(seed, seed % 3, calibrated, other)
         if seed == start:
             for order in range(3):
-                check(books == settle(seed, order, calibrated))
-        inspect(seed, books, calibrated)
+                check(books == settle(seed, order, calibrated, other))
+        inspect(seed, books, calibrated, other)
         sha.update(bytes.fromhex(digest(books)))
         left, right = [{h: v for entry in log for h, v in entry.new} for log in (books[0], books[79])]
         check(len(left) == 80 and left == right)

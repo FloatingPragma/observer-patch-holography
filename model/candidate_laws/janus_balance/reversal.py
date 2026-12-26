@@ -7,8 +7,8 @@ from ..janus_exchange.law import settle_pages
 from . import clock, joint, law
 
 
-def settle(level, seed, order, *, probe, follow=None):
-    if probe and follow is not None:
+def settle(level, seed, order, *, probe, follow=None, other=False):
+    if probe and (follow is not None or other):
         raise ValueError("Only the calibration has two ordinary resets")
     selected = {}
     # The pending second direction and the received mask belong only to h.
@@ -45,6 +45,8 @@ def settle(level, seed, order, *, probe, follow=None):
                 return ask(previous, (4, 1))
             if t == 3:
                 q, _ = pending.pop(h)
+                if other:
+                    return ask(q, (5 if q in (4, network.opp[4]) else 4, 1))
                 rng = Random(f"Janus second axis/{seed}/{h}")
                 return ask(q, (rng.choice((4, 5)), 1))
         if follow is not None and t in (4, 5):

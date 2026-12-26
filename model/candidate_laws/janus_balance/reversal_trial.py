@@ -10,7 +10,7 @@ from ..janus_exchange.audit import check, digest
 from . import audit, clock, joint, joint_trial, menu, relation_trial, reversal
 
 
-def inspect(level, seed, books, probe, follow=None):
+def inspect(level, seed, books, probe, follow=None, other=False):
     near, dist, end = audit.shells(level)
     for h, log in enumerate(books):
         check(len(log) == end+2)
@@ -47,6 +47,8 @@ def inspect(level, seed, books, probe, follow=None):
                 p = turn.index(network.pole(first.q, -first.w))
                 if probe:
                     request = 0, -1
+                elif other:
+                    request = 9-turn.index(first.q), 1
                 else:
                     request = 4+Random(f"Janus second axis/{seed}/{h}").randrange(2), 1
             elif follow is not None and t in (4, 5):
