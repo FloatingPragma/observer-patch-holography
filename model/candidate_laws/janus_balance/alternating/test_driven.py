@@ -10,11 +10,11 @@ import pytest
 from ...janus import network
 from .. import audit, sign_channel
 from ..exact import Q
-from . import drive_trial, law, routed, trial
+from . import drive_trial, law, routed, same, trial
 
 
-def receipt():
-    return json.loads(Path(__file__).with_name("driven.json").read_text(encoding="utf-8"))
+def receipt(name="driven"):
+    return json.loads(Path(__file__).with_name(name+".json").read_text(encoding="utf-8"))
 
 
 def turn(v):
@@ -74,7 +74,10 @@ def test_challenge_geometry():
 @pytest.mark.parametrize("index", range(4))
 def test_settled_books(index):
     arm = ("turn", "settings")[index % 2]
-    assert drive_trial.collect(index//2, arm) == receipt()[index]
+    if index < 2:
+        assert same.collect(arm) == (receipt()[index], receipt("same")[index])
+    else:
+        assert drive_trial.collect(1, arm) == receipt()[index]
 
 
 def scalar(x):
@@ -110,5 +113,34 @@ def test_source_response():
         if row["arm"] == "turn":
             assert score > bound
             assert target >= .45
+            assert .4*(score-bound)**2 >= .0273
         else:
             assert target == 0
+
+
+def simultaneous(rows):
+    results = []
+    for row in rows:
+        n = score = target = 0
+        for sign, q, first, second, count in row["rows"]:
+            a, b = drive_trial.means(sign, q)
+            weight = 1 if a > b else -1 if a < b else 0
+            score += count*weight*(first-second)
+            if row["arm"] == "turn":
+                target += count*abs(a-b)
+            n += count
+        results.append((n, score/(2*n), scalar(target)/(2*n) if target else 0,
+                        sqrt(2*log(80)/n)))
+    return results
+
+
+def test_common_detector():
+    rows = receipt("same")
+    for row, original in zip(rows, receipt()[:2], strict=True):
+        assert row["sha256"] == original["sha256"]
+        assert row["arm"] == original["arm"]
+    results = simultaneous(rows)
+    for n, score, target, radius in results:
+        assert n > 0
+        assert abs(score-target) <= radius
+    assert results[0][1]-results[0][3] > results[1][1]+results[1][3] > 0

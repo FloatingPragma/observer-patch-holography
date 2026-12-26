@@ -99,7 +99,7 @@ def eligible(books):
         yield count, q, base, source, final.page.w
 
 
-def collect(level, arm):
+def collect(level, arm, extra_reader=None):
     first = (23800000 if not level else 23820000)+(10000 if arm == "settings" else 0)
     size = 32 if level else 2048
     sha = sha256()
@@ -111,6 +111,8 @@ def collect(level, arm):
             for order in range(3):
                 check(books == routed.settle(level, seed, order, drive=arm))
         verify(level, seed, books, arm)
+        if extra_reader is not None:
+            extra_reader.observe(books)
         sha.update(bytes.fromhex(digest(books)))
         if not level and used < LIMIT:
             for trial in eligible(books):

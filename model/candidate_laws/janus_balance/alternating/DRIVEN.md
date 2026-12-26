@@ -81,7 +81,24 @@ The conditional range of $Z$ is at most $2/(1-g)$. For the residual condition al
 
 The turn interval excludes zero. The two score intervals overlap by about .012. The planned thresholds pass. The [receipt](driven.json) gives the seed range, native chart and book digests. Rows are signed excess, question port, base sign $b$, source, final answer and count. The 4,096 full 20-home releases supply both scores. The 64 additional 80-home releases test the transitions and loop identities only. Every first booking agrees across the three orders.
 
+### How much information must cross?
+
+There is a consequence of the registered score that uses no assumption about a detector angle. Fix the data used to choose the probes and the two prospective readings, keeping $U$ and $w$ hidden. Let $p=(1+g)/2$. Write $r_+,r_-$ for the two actual conditional chances of a positive answer given the source. Then $E[Z]$ under this conditioning is $\operatorname{sign}(\Delta)(r_+-r_-)$. This follows from the known source probabilities even if the predicted response table is wrong.
+
+The information in the binary answer about the source, in nats, is
+
+$$
+I=H(p r_++(1-p)r_-)-pH(r_+)-(1-p)H(r_-)
+\ \ge\ 2p(1-p)(r_+-r_-)^2,
+$$
+
+since the binary entropy has second derivative $-1/[x(1-x)]\le-4$ and is continuous at the endpoints. Averaging over the selected trials and using convexity gives $\bar I\ge(2/5)\overline{E[Z]}^2$. The positive simultaneous lower endpoint above therefore gives **at least .0273 nats per selected probe** in the turn arm. This is a lower bound for the average over these settings, using the same conditional independence assumption as the score. It uses no histogram fit and spends no additional error probability.
+
+If a proposed reader uses a message and local randomness independent of the source given that message and the predictive data, the message must convey at least this much information on average. Indeed conditioning on the message as well as the answer cannot increase the remaining source entropy. The actual comparison $bU$ conveys the whole source bit given $b$. This is an information requirement on the reader. It does not measure work, heat or the modular energy of a region.
+
 ### What the result leaves tied
+
+A [same-home comparison](SAME.md) tests whether the detector can instead use one common response across all contacts.
 
 A change of the requested native port cannot explain the entire turned table. But the law can equivalently be implemented by a detector with access to the shared comparison, measuring the question along $R u_q$ instead of rotating the input. Indeed $u_q\cdot Rv=(R u_q)\cdot v$. The sharp reset uses exactly the same reported port and answer in either implementation. All later report probabilities therefore also agree, by induction.
 
