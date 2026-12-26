@@ -29,6 +29,11 @@ def candidates(near, observed):
     rows = [(1 << i | sum(1 << j for j in contacts), 0)
             for i, contacts in enumerate(near)]
     rows.extend((1 << h, v) for h, v in observed.items())
+    return solve(rows, len(near))
+
+
+def solve(rows, n):
+    """Return one solution and the number of free bits over the binary field."""
     basis = {}
     for mask, bit in rows:
         while mask:
@@ -44,7 +49,7 @@ def candidates(near, observed):
     answer = 0
     for i, (row, bit) in sorted(basis.items()):
         answer |= (bit ^ ((row & answer).bit_count() % 2)) << i
-    return answer, len(near)-len(basis)
+    return answer, n-len(basis)
 
 
 def trace(near, profile, source, message, control=False):
@@ -52,7 +57,7 @@ def trace(near, profile, source, message, control=False):
     n = len(near)
     k = [(profile >> i) & 1 for i in range(n)]
     past = [[0]*n for _ in range(4)]
-    for t in range(1, 12):
+    for t in range(1, (6 if n == 20 else 12)):
         a, b, c, d = past[-4:]
         column = []
         for i, contacts in enumerate(near):

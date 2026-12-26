@@ -93,7 +93,7 @@ function settle(level,start,arm,hash,mark = h => arm === "source" && h === 0,
           });
         }
         const targets = change.map((c,k) => {
-          if (arm === "tail") {
+          if (arm === "tail" || arm === "free-tail") {
             const ix = 3*h+k;
             const word = r === 1 ? (c === -1 ? 7 : 0) : streak[ix];
             streak[ix] = ((word << 1) & 7) | Number(c === -1);
@@ -295,3 +295,26 @@ for (let seed=14843100; seed<14843116; seed++) {
 }
 assert.equal(tailHash.digest("hex"),tails.pages);
 console.log("Pulse contrasts",tails.count,"authored streams checked");
+
+const dynamic = JSON.parse(readFileSync(new URL("tail/changing.json",import.meta.url),"utf8"));
+for (const [level,size] of [[0,20],[1,80]]) {
+  const digest = sha();
+  const base = 14850000+1000*level;
+  const homes = addresses.slice(0,size);
+  const inputs = tape({level,seeds:[base],full:true,named:"all",receipts:true},homes);
+  const x = homes.reduce((a,h)=>inputs[h].pages.reduce((v,p)=>v*p[0],1) < 0 ? a|bit(h) : a,0n);
+  settle(level,base,"free-tail",digest);
+  for (const sender of homes) for (const t of [2,3]) {
+    settle(level,base+8+2*sender+t,"tail",digest,h=>Boolean(x&bit(h)),sender,false,[t]);
+  }
+  const changes = [0n,bit(size)-1n];
+  if (level) changes.push(0x9009a9c9a9ca00000n);
+  for (const [i,mask] of changes.entries()) {
+    for (const mode of [0,1]) {
+      settle(level,base+300+2*i+mode,"tail",digest,h=>Boolean((x^mask)&bit(h)),
+             mode ? [7,27][level] : null,false,[1,3,5]);
+    }
+  }
+  assert.equal(digest.digest("hex"),dynamic[level].pages);
+  console.log("Changing rates",level,dynamic[level].count,"authored streams checked");
+}
