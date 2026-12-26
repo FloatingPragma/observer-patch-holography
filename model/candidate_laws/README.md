@@ -30,6 +30,8 @@ Three experimental rules change the answer or the memory it leaves. [Janus Balan
 
 [Janus Recall](janus_recall/README.md) tests how much one missing observer leaves in other books. [Janus Crossing](janus_crossing/README.md) changes the response by comparing two channels. A decoder fixed on single launches reads both launch signs from the books of [two receivers](janus_crossing/REGION.md) taken together. Each book alone is blind to both. If the share of sorted records is read as a relative area, the entropy of that joint reading scales like the leading statistical area term at three sorting depths by construction. The next term breaks the common calibration for sufficiently small balls. A physical area remains open. [Recall scorecard](janus_recall/SCORECARD.md) · [Crossing scorecard](janus_crossing/SCORECARD.md)
 
+[Janus Cadence](janus_cadence/README.md) tests whether two field readings can slow together. They can on a prepared patch. Repeating the same samples at different rates fails on [overlapping patches](janus_cadence/OVERLAP.md) for a general launch. Three controlled comparisons let a sender separate a contact response from a detector wait. The extra count occurs after the packet arrives. Proper duration is open. [Scorecard](janus_cadence/SCORECARD.md)
+
 ## Criteria for one law
 
 A law that assumes the Born rule or prescribes the quantum update after a measurement can test their consequences. It remains incomplete until it explains why those rules follow from repair. A programmed gauge action, a supplied metric and an imposed Einstein equation leave the corresponding derivations open. No current law closes all four chains on one construction.
