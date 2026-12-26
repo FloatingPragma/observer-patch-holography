@@ -1,0 +1,92 @@
+// Rebuild the contact decisions and turn from the pinned Collider frames and pages.
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { pathToFileURL } from "node:url";
+import { pinned, sha } from "../../janus/pinned.mjs";
+
+const root = process.argv[2];
+const {OPP, SIDE, pageOf, screen, tape, run} = await pinned(root);
+const {TURNS} = await import(pathToFileURL(resolve(root, "janus-tables.js")));
+const saved = JSON.parse(readFileSync(new URL("results.json",import.meta.url),"utf8"));
+const {n,across,back} = screen(false,1);
+const homes = Array.from({length:n},(_,i)=>i);
+const at = (data,h,k) => pageOf(data[3*h+k]);
+const sign = (p,w) => w === 1 ? p : OPP[p];
+const retained = page => sign(page[1],page[3]);
+const product = (data,h) => at(data,h,0)[0]*at(data,h,1)[0]*at(data,h,2)[0];
+const bit = h => 1n << BigInt(h);
+const hash = sha();
+
+// The first oriented face (0,1,2) has executable labels (0,1,7).
+const generator = TURNS.find(g => g[0]===0 && g[1]===7);
+const step = Array.from({length:12},(_,a)=>{
+  const move = TURNS.find(g => g[0]===a);
+  return move.map((_,i)=>move[generator[move.indexOf(i)]]);
+});
+
+function replay(start, x=null, limit=3) {
+  let prev, prior, opening = 0n;
+  const bits = new Uint8Array(3*n);
+  for (let r=0; r<=11; r++) {
+    const seed = start+100000*r;
+    const options = {level:1,seeds:[seed],full:true,named:"all",receipts:true};
+    const inputs = tape(options,homes);
+    const prepare = {};
+    for (const h of homes) {
+      const {pages,poles,requests} = inputs[h];
+      if (!r) {
+        const original = pages.reduce((a,b)=>a*b[0],1);
+        if (x!==null && (original<0)!==Boolean(x&bit(h))) {
+          prepare[h] = {poles:[OPP[poles[0]],null,null]};
+        }
+        continue;
+      }
+      let moves = 0;
+      const goals = [0,1,2].map(k=>{
+        const i = 3*h+k;
+        const d = Number(product(prev,h)!==product(prev,across[i]));
+        const old = r===1 ? 7*d : bits[i];
+        bits[i] = (2*old+d)&7;
+        const apply = d ^ Number(old===2 || old===5);
+        moves += apply;
+        return at(prior ?? prev,h,k)[0]*(apply ? -1 : 1);
+      });
+      const axis = retained(at(prev,h,1));
+      let p = retained(at(prev,h,2));
+      for (let j=0; j<moves%(limit+1); j++) p=step[axis][p];
+      const first = p;
+      const raw = requests.map((q,k)=>{
+        const u = poles[k], a = SIDE[p][u];
+        p = sign(q,a*SIDE[q][u]);
+        return a;
+      });
+      prepare[h] = {opening:first,poles:poles.map((u,k)=>sign(u,raw[(k+1)%3]*goals[k]))};
+    }
+    const {files} = run({...options,prepare});
+    const pages = files.get("pages-"+seed+".bin");
+    const inbox = files.get("receipts-"+seed+".bin");
+    for (let i=0; i<3*n; i++) {
+      for (let j=0; j<3; j++) {
+        assert.equal(inbox[3*i+j],j<=back[i] ? pages[3*across[i]+j] : 255);
+      }
+    }
+    if (!r) for (const h of homes) if (product(pages,h)<0) opening |= bit(h);
+    hash.update(pages);
+    prior = prev;
+    prev = pages;
+  }
+  return opening;
+}
+
+for (let seed=14880000; seed<14880024; seed++) {
+  replay(seed,0n);
+  for (const limit of [3,0,1]) replay(seed,1n,limit);
+}
+for (let i=0; i<8; i++) {
+  const seed = 14881000+100*i;
+  const x = replay(seed);
+  for (let j=1; j<=11; j++) replay(seed+j,j===9 || j===11 ? x^(bit(n)-1n) : x);
+}
+assert.equal(hash.digest("hex"),saved.pages);
+console.log("Fixed questions",saved.count,"authored streams checked");

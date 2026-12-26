@@ -1,0 +1,299 @@
+{
+  "arms": {
+    "possible": {
+      "empty_40": [
+        0
+      ],
+      "empty_48": [
+        0
+      ],
+      "mark_40": [
+        2
+      ],
+      "mark_48": [
+        2
+      ],
+      "still_40": [
+        0
+      ],
+      "still_48": [
+        0
+      ],
+      "parity_40": [
+        0
+      ],
+      "parity_48": [
+        0
+      ]
+    },
+    "exclude_still": {
+      "empty_40": 0,
+      "empty_48": 0,
+      "mark_40": 18,
+      "mark_48": 17,
+      "still_40": 0,
+      "still_48": 0,
+      "parity_40": 0,
+      "parity_48": 0
+    }
+  },
+  "panels": [
+    {
+      "seed": 14881000,
+      "sizes": [
+        [
+          5,
+          2,
+          1,
+          1
+        ],
+        [
+          8,
+          1,
+          1,
+          1
+        ]
+      ],
+      "exact": [
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 14881100,
+      "sizes": [
+        [
+          2,
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          1,
+          1
+        ]
+      ],
+      "exact": [
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 14881200,
+      "sizes": [
+        [
+          8,
+          2,
+          1,
+          1
+        ],
+        [
+          30,
+          3,
+          1,
+          1
+        ]
+      ],
+      "exact": [
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 14881300,
+      "sizes": [
+        [
+          72,
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          1
+        ]
+      ],
+      "exact": [
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 14881400,
+      "sizes": [
+        [
+          48,
+          1,
+          1,
+          1
+        ],
+        [
+          10,
+          2,
+          1,
+          1
+        ]
+      ],
+      "exact": [
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 14881500,
+      "sizes": [
+        [
+          11,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ]
+      ],
+      "exact": [
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 14881600,
+      "sizes": [
+        [
+          4,
+          1,
+          1,
+          1
+        ],
+        [
+          8,
+          2,
+          1,
+          1
+        ]
+      ],
+      "exact": [
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 14881700,
+      "sizes": [
+        [
+          12,
+          12,
+          1,
+          1
+        ],
+        [
+          8,
+          1,
+          1,
+          1
+        ]
+      ],
+      "exact": [
+        1,
+        1
+      ]
+    }
+  ],
+  "stats": {
+    "events": 16896,
+    "incompatible": 0,
+    "still": 1083,
+    "parity": 878,
+    "joint": 16896,
+    "joint_still": 1083,
+    "joint_parity": 878
+  },
+  "moments": {
+    "incoming": {
+      "obtuse": 3893,
+      "acute": 10156,
+      "same": 2847
+    },
+    "0_0": {
+      "acute": 1053,
+      "same": 297,
+      "opposite": 133,
+      "obtuse": 765
+    },
+    "0_1": {
+      "acute": 1403,
+      "same": 334,
+      "obtuse": 511
+    },
+    "0_2": {
+      "obtuse": 721,
+      "acute": 1169,
+      "same": 288,
+      "opposite": 70
+    },
+    "1_0": {
+      "acute": 3085,
+      "obtuse": 2207,
+      "same": 688,
+      "opposite": 332
+    },
+    "1_1": {
+      "acute": 3236,
+      "obtuse": 2036,
+      "same": 804,
+      "opposite": 236
+    },
+    "1_2": {
+      "acute": 3828,
+      "obtuse": 1478,
+      "same": 1006
+    },
+    "2_0": {
+      "obtuse": 2243,
+      "opposite": 362,
+      "acute": 3049,
+      "same": 710
+    },
+    "2_1": {
+      "obtuse": 2862,
+      "acute": 2385,
+      "same": 451,
+      "opposite": 666
+    },
+    "2_2": {
+      "obtuse": 2008,
+      "acute": 3304,
+      "same": 814,
+      "opposite": 238
+    },
+    "3_0": {
+      "obtuse": 672,
+      "acute": 939,
+      "same": 247,
+      "opposite": 114
+    },
+    "3_1": {
+      "opposite": 181,
+      "acute": 755,
+      "obtuse": 892,
+      "same": 144
+    },
+    "3_2": {
+      "obtuse": 822,
+      "opposite": 212,
+      "acute": 808,
+      "same": 130
+    }
+  },
+  "count": 192,
+  "pages": "4bf7aa07565907a1c90ed7d20f7788434cc823d78af3cd2718f712f26cb4cf75",
+  "journals": "7bf41ec194afefea4dc806bb1f8782ab1bad748187dfb0d2858f9609da29e2c6"
+}
