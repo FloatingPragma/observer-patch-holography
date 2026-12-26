@@ -1,0 +1,244 @@
+// Independent inputs and replay through the pinned Janus page kernel.
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { pathToFileURL } from "node:url";
+import { pinned, sha } from "../janus/pinned.mjs";
+
+const root = process.argv[2];
+const {PyRandom, OPP, SIDE, pageOf, screen, tape, run} = await pinned(root);
+const {CUT, STRICT} = await import(pathToFileURL(resolve(root, "janus-tables.js")));
+const saved = JSON.parse(readFileSync(new URL("results.json", import.meta.url), "utf8"));
+const signed = (q,b) => b === 1 ? q : OPP[q];
+const at = (data,h,k) => pageOf(data[3*h+k]);
+const product = (data,h) => at(data,h,0)[0]*at(data,h,1)[0]*at(data,h,2)[0];
+
+function draw(rng, n) {
+  const shift = Math.clz32(n);
+  let i;
+  do i = rng.u32() >>> shift; while (i >= n);
+  return i;
+}
+
+function pole(seed,h,k,q) {
+  const rng = new PyRandom(`shared probe/${seed}/${h}/${k}`);
+  rng.bits64();
+  const ticket = (BigInt(rng.high) << 32n) + BigInt(rng.low);
+  for (let u=0; u<11; u++) {
+    if (ticket < CUT[q][u]) return u;
+    if (ticket === CUT[q][u] && STRICT[q][u]) throw Error("Need more pole bits");
+  }
+  return 11;
+}
+
+function step(seed,h,p,odd,control,targets) {
+  const rng = new PyRandom(`interval choice/${seed}/${h}`);
+  const first = draw(rng,odd && !control ? 6 : 16) === 0;
+  let second;
+  if (!odd) second = draw(rng,16) === 0;
+  else second = control || first || draw(rng,8) >= 5;
+  const entry = {opening:p, requests:[]};
+  const poles = [], raw = [];
+  for (const [k,same] of [first,second,true].entries()) {
+    const menu = Array.from({length:12},(_,i)=>i).filter(i => (i===p || OPP[p]===i) === same);
+    const q = menu[draw(new PyRandom(`interval menu/${seed}/${h}/${k}`),menu.length)];
+    const u = pole(seed,h,k,q);
+    entry.requests.push(q);
+    poles.push(u);
+    raw.push(SIDE[p][u]);
+    p = signed(q, SIDE[p][u]*SIDE[q][u]);
+  }
+  entry.poles = poles.map((u,k) => signed(u,targets[k]*raw[(k+1)%3]));
+  return entry;
+}
+
+function settle(level,start,arm,hash,mark = h => arm === "source" && h === 0,
+                pulse = null, alternate = false, positions = [1], echo = null, wait = 0) {
+  const {n,across,back} = screen(false,level);
+  const memory = new Int8Array(3*n).fill(1);
+  const homes = Array.from({length:n}, (_,i)=>i);
+  let prior, previous, opening, due;
+  for (let r=0; r<=[5,11][level]; r++) {
+    const seed = start + 100000*r;
+    const options = {level, seeds:[seed], full:true, named:"all", receipts:true};
+    const prepare = {};
+    if (!r && (arm === "empty" || arm === "source" || arm === "shift")) {
+      const inputs = tape(options,homes);
+      for (const h of homes) {
+        const {pages,poles} = inputs[h];
+        const sign = pages.reduce((x,v) => x*v[0],1);
+        if (sign !== (mark(h) ? -1 : 1)) {
+          prepare[h] = {poles:[OPP[poles[0]],null,null]};
+        }
+      }
+    }
+    if (r) {
+      if (r === 1) opening = previous;
+      if (echo !== null && due === undefined && [0,1,2].some(k => {
+        const peer = across[3*echo+k];
+        return product(previous,peer) !== product(opening,peer);
+      })) due = r + wait;
+      for (const h of homes) {
+        const tail = at(previous,h,2);
+        const change = [0,1,2].map(k => product(previous,h)*product(previous,across[3*h+k]));
+        const targets = change.map((c,k) => {
+          if (arm === "shift") {
+            const j = across[3*h+k];
+            const observation = product(opening,h) === product(opening,j) ? previous : prior ?? previous;
+            return product(observation,h)*product(observation,j)*at(prior ?? previous,h,k)[0];
+          }
+          const act = alternate && memory[3*h+k] < 0 ? 1 : c;
+          memory[3*h+k] *= c;
+          return act*at(prior ?? previous,h,k)[0];
+        });
+        const odd = change.reduce((a,b) => a*b) === -1;
+        prepare[h] = step(seed,h,signed(tail[1],tail[3]),odd,arm==="control",targets);
+        if ((pulse === h && positions.includes(r)) !== (echo === h && due === r))
+          prepare[h].poles[0] = OPP[prepare[h].poles[0]];
+      }
+    }
+    const {files} = run({...options,prepare});
+    const pages = files.get("pages-"+seed+".bin");
+    const inbox = files.get("receipts-"+seed+".bin");
+    for (let k=0; k<3*n; k++) {
+      for (let j=0; j<3; j++) {
+        assert.equal(inbox[3*k+j], j<=back[k] ? pages[3*across[k]+j] : 255);
+      }
+    }
+    hash.update(pages);
+    prior = previous;
+    previous = pages;
+  }
+}
+
+for (const [level,results] of saved.entries()) {
+  for (const [arm,receipt] of Object.entries(results)) {
+    const hash = sha();
+    for (let i=0; i<receipt.count; i++) settle(level,receipt.first+i,arm,hash);
+    assert.equal(hash.digest("hex"),receipt.pages);
+    console.log(level,arm,receipt.count,"authored streams checked");
+  }
+}
+
+const series = JSON.parse(readFileSync(new URL("search.json", import.meta.url), "utf8"));
+for (const [level,receipt] of series.entries()) {
+  const hash = sha();
+  const {n} = screen(false,level);
+  for (let i=0; i<receipt.count; i++) {
+    const seed = receipt.first+i;
+    settle(level,seed,"source",hash,h => h === i%(n+1)-1);
+    if (i === 1) settle(level,seed,"source",hash,h => h !== 0);
+  }
+  assert.equal(hash.digest("hex"),receipt.pages);
+  console.log(level,"angular search",receipt.count+1,"authored streams checked");
+}
+
+const detail = JSON.parse(readFileSync(new URL("patches.json",import.meta.url),"utf8"));
+const {across} = screen(false,1);
+const d = Array(80).fill(Infinity);
+d[0] = 0;
+for (let t=0; t<11; t++) {
+  for (const [i,j] of across.entries()) {
+    if (d[Math.floor(i/3)] === t && d[j] > t) d[j] = t+1;
+  }
+}
+const addresses = d.map((_,i)=>i);
+const marks = [[],...addresses.map(i=>[i]),...addresses.map(i=>[i,(i+1)%80])];
+for (let t=2; t<=11; t++) marks.push([0,d.indexOf(t)]);
+assert.equal(detail.count,marks.length);
+const hash = sha();
+for (const [i,pair] of marks.entries()) {
+  settle(1,detail.first+i,"source",hash,h => pair.includes(h));
+}
+const twins = addresses.filter(h => (0x9009a9c9a9ca00000n >> BigInt(h)) & 1n);
+for (const part of [twins.slice(0,10),twins.slice(10)]) {
+  settle(1,detail.twin,"source",hash,h => part.includes(h));
+}
+assert.equal(hash.digest("hex"),detail.pages);
+console.log("Disjoint groups",marks.length+2,"authored streams checked");
+
+const transit = JSON.parse(readFileSync(new URL("transit.json",import.meta.url),"utf8"));
+const traceHash = sha();
+for (const background of [[],[6,9],[6]]) {
+  for (const pulse of [false,true]) {
+    settle(1,transit.seed,"source",traceHash,h => background.includes(h) || (pulse && !h));
+  }
+}
+assert.equal(traceHash.digest("hex"),transit.pages);
+console.log("Transit",6,"authored streams checked");
+
+const late = JSON.parse(readFileSync(new URL("alternate/results.json",import.meta.url),"utf8"));
+const cases = [[0,[21,78]],[3,[7,74]],[3,[11,69]]];
+for (const [arm,receipt] of Object.entries(late)) {
+  const batch = sha();
+  for (const [i,[sender,pair]] of cases.entries()) {
+    for (const marks of [[],pair]) {
+      for (const pulse of [null,sender]) {
+        settle(1,receipt.first+i,"source",batch,h => marks.includes(h),pulse,arm==="alternate");
+      }
+    }
+  }
+  assert.equal(batch.digest("hex"),receipt.pages);
+  console.log(arm,receipt.count,"late pulse streams checked");
+}
+
+const fixed = JSON.parse(readFileSync(new URL("stationary.json",import.meta.url),"utf8"));
+const fixedHash = sha();
+for (const marks of [[],addresses.filter(i=>i<20 && i%4!==0)]) {
+  for (let i=0; i<fixed.count; i++) {
+    settle(1,fixed.first+i,"source",fixedHash,h => marks.includes(h));
+  }
+}
+assert.equal(fixedHash.digest("hex"),fixed.pages);
+console.log("Fixed profile",2*fixed.count,"authored streams checked");
+
+const paired = JSON.parse(readFileSync(new URL("alternate/paired.json",import.meta.url),"utf8"));
+const bit = h => 1n << BigInt(h);
+const full = bit(80)-1n;
+const start = addresses.filter(h=>h<20 && h%4!==0).reduce((x,h)=>x|bit(h),0n);
+let profile = start;
+for (const [i,j] of across.entries()) {
+  if (start & bit(j)) profile ^= bit(Math.floor(i/3));
+}
+const eight = [start];
+for (const delta of [profile,twins.reduce((x,h)=>x|bit(h),0n),full]) {
+  eight.push(...eight.map(x=>x^delta));
+}
+for (const [arm,receipt] of Object.entries(paired)) {
+  const batch = sha();
+  for (const x of eight.sort((a,b)=>Math.sign(Number(a-b)))) {
+    for (const pulse of [null,67,33]) {
+      settle(1,receipt.seed,"source",batch,h=>Boolean(x&bit(h)),pulse,arm==="alternate");
+    }
+  }
+  assert.equal(batch.digest("hex"),receipt.pages);
+  console.log(arm,receipt.count,"paired arrival streams checked");
+}
+
+const silence = JSON.parse(readFileSync(new URL("alternate/silence.json",import.meta.url),"utf8"));
+for (const [arm,receipt] of Object.entries(silence)) {
+  const batch = sha();
+  const trials = [[0,0n,0,14821000],[1,0n,0,14821001]];
+  for (const x of eight) for (const source of [67,33]) trials.push([1,x,source,14821002]);
+  for (const [level,x,sender,seed] of trials) {
+    for (const positions of [[1],[1,2,3,4,5]]) {
+      settle(level,seed,"source",batch,h=>Boolean(x&bit(h)),sender,arm==="alternate",positions);
+    }
+  }
+  assert.equal(batch.digest("hex"),receipt.pages);
+  console.log(arm,receipt.count,"pulse train streams checked");
+}
+
+const shifted = JSON.parse(readFileSync(new URL("shift/results.json",import.meta.url),"utf8"));
+const shiftHash = sha();
+for (const [i,x] of eight.entries()) {
+  const mark = h => Boolean(x&bit(h));
+  settle(1,14822000+i,"shift",shiftHash,mark);
+  for (const [s,r] of [[66,54],[54,66],[65,53],[53,65]]) {
+    settle(1,14822000+i,"shift",shiftHash,mark,s);
+    for (const wait of [0,2]) settle(1,14822000+i,"shift",shiftHash,mark,s,false,[1],r,wait);
+    settle(1,14823000+i,"shift",shiftHash,mark,s,false,[1,2,3,4,5]);
+  }
+}
+assert.equal(shiftHash.digest("hex"),shifted.pages);
+console.log("Shift",shifted.counts.runs,"authored streams checked");
