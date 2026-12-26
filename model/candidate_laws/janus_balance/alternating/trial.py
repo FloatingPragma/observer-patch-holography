@@ -18,8 +18,14 @@ SCORES = ("open_low", "open_high", "minus_low", "minus_high",
           "pair_low", "pair_high", "axis", "face", "cancel")
 
 
+@cache
+def signed_port(q, sign=1):
+    """The 24 fixed choices of axis and sign. No readings or draws are cached."""
+    return tuple(sign*z for z in return_rule.port(q))
+
+
 def reflect(v):
-    a, b = return_rule.port(0), return_rule.port(1)
+    a, b = signed_port(0), signed_port(1)
     k = (v[0]-v[1])/(1-ROOT/5)
     return tuple(x-k*(y-z) for x, y, z in zip(v, a, b, strict=True))
 
@@ -33,7 +39,7 @@ def update(v, sign, forward):
 
 @cache
 def probabilities(v, sharp, q, turned=False):
-    target = return_rule.port(q) if sharp else return_rule.M
+    target = signed_port(q) if sharp else return_rule.M
     mean = return_rule.inner(v, target)
     if turned:
         check(sharp)
@@ -64,7 +70,7 @@ def inspect(level, seed, books):
     for origin, partner in enumerate(odds.partners(level)):
         check(partner in near[origin] and odds.partners(level)[partner] == origin)
         h, j = origin, partner
-        v, sharp = return_rule.port(1), False
+        v, sharp = signed_port(1), False
         for r in range(end+1):
             rng = Random(f"Janus alternating/{level}/{seed}/{h}/{r}")
             q = rng.randrange(12) if sharp else 0
@@ -73,7 +79,7 @@ def inspect(level, seed, books):
             check((h, r) not in replies)
             replies[h, r] = j, (q, 1 if sharp else -1), (x, q, x*w, w)
             if sharp:
-                v = tuple(w*z for z in return_rule.port(q))
+                v = signed_port(q, w)
                 sharp = False
             else:
                 v, sharp = update(v, w, h < j), x > 0

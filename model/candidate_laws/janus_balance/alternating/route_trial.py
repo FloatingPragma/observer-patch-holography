@@ -8,7 +8,7 @@ from random import Random
 
 from ...janus import network
 from ...janus_exchange.audit import check, digest
-from .. import audit, four_replay, return_rule
+from .. import audit, four_replay
 from . import routed, trial
 
 
@@ -65,7 +65,7 @@ def inspect(level, seed, books, *, pulses=None, turns=None):
             h, j = a, b
             anchor, excess = 1, 0
             prior = None
-            v, sharp = return_rule.port(anchor), False
+            v, sharp = trial.signed_port(anchor), False
             for r in range(end+1):
                 slot = near[h].index(j)
                 rng = Random(f"Janus alternating/{level}/{seed}/{h}/{r}/{slot}")
@@ -81,7 +81,7 @@ def inspect(level, seed, books, *, pulses=None, turns=None):
                 check((h, r, slot) not in trace)
                 trace[h, r, slot] = ((anchor, sense), (abs(excess), -1 if excess < 0 else 1), reply)
                 if sharp:
-                    v = tuple(w*z for z in return_rule.port(q))
+                    v = trial.signed_port(q, w)
                     anchor, excess = network.pole(q, w), 0
                     sharp = False
                 else:
