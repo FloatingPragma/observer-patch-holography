@@ -12,7 +12,7 @@ The [transit test](TRANSIT.md) gives a limit on the dynamics. A change of backgr
 
 A separate [one-bit control](alternate/README.md) delays a pulse sent after the opening from position 8 to 11 at two receivers. Every earlier receiver record is identical with the pulse present or absent at fixed background. Skipping a contact decision explains the delay. The angular calibration is unchanged. The product equation and the location claims above concern the original rule.
 
-The [alternate contact](alternate/PAIRED.md) can sustain fixed clock rates and delay a pulse in the same run. It can also [hide four extra pulses](alternate/SILENCE.md) from every exterior observer. A [contact that delivers every input](shift/README.md) removes that failure on two selected pairs. On one book the sender can separate a longer route from a longer wait even when both replies arrive at position eleven. The measurements still admit a relay explanation.
+With the [alternate contact](alternate/PAIRED.md), preparations with identical passive clock records can give different pulse delays. Four extra pulses can be [invisible to every exterior observer](alternate/SILENCE.md). A [contact that keeps each input in order](shift/README.md) separates all five-bit messages on two selected pairs. In its own book the sender can separate a longer route from a longer wait even when both replies arrive at position eleven. The measurements still admit a relay explanation.
 
 [Design](DERIVATION.md) · [Plan](PLAN.md) · [Readings](results.json) · [Blind test](LOCATION.md) · [Scorecard](SCORECARD.md) · [Replay](#replay)
 
