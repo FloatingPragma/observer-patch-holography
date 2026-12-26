@@ -53,12 +53,15 @@ def detector(first, second, rng):
     return tag, y*(1 if rng.getrandbits(1) else -1)
 
 
-def joint_reply(level, h, peer, p, q, rng):
-    send = network.transmit
-    request = send(level, peer, h, law.JOINT)
-    if request != law.JOINT:
-        raise ValueError("Request changed")
+def joint_reply(level, h, peer, p, q, rng, request=law.JOINT):
     tag, mask = detector(lambda u: network.side(p, u), lambda v: network.side(q, v), rng)
+    return post(level, h, peer, request, tag, mask)
+
+
+def post(level, h, peer, request, tag, mask):
+    send = network.transmit
+    if send(level, peer, h, request) != request:
+        raise ValueError("Request changed")
     i, a = send(level, h, peer, (tag, mask))
     j, b = send(level, h, peer, (tag, mask))
     k, answer = send(level, peer, h, (i, janus.compare(a, b)))

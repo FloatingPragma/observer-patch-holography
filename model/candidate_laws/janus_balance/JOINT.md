@@ -80,7 +80,7 @@ Use a complete, separately permuted cycle of the 144 input pairs at each author.
 
 Under independent ideal draws conditional on the settings, use simultaneous Hoeffding radii $\sqrt{2\log(320)/N}$ for the bounded scores and half as much for the repeat indicators. The union over eight statistics costs at most five percent. The seeds are deterministic replays. The one-sign score bound is for a common detector denied the assignment, without across-trial learning or side information. The twenty-home intervals overlap the bound. Both eighty-home lower endpoints exceed it. The two devices remain tied at this resolution. The exact proof for the complete table rules out every one-sign-per-input realization in the class.
 
-The comparison addresses one joint measurement on a supplied pair. The full composite effect domain, a repair that preserves an unknown joint relation on repeat and degenerate conditioning remain open.
+The comparison addresses one joint measurement on a supplied pair. [A further test](RELATION.md) asks what can be recovered by storing a turn. The full composite effect domain and degenerate conditioning remain open.
 
 ## Replay
 

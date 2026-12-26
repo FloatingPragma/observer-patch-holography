@@ -6,7 +6,7 @@ Janus Balance is a separate experimental law. It changes how a private compariso
 
 [Plan](PLAN.md) · [Derivation](DERIVATION.md) · [Scorecard](SCORECARD.md) · [Two detector clocks](CLOCK.md) · [Run the tests](#replay)
 
-A [two-input detector](JOINT.md) uses at most three private signs to answer one joint question. One sign from each port cannot match this response. The two directions supplied after the answer can repeat the label with probability at most one half.
+A [two-input detector](JOINT.md) uses at most three private signs to answer one joint question. One sign from each port cannot match this response. The two directions supplied after the answer can repeat the label with probability at most one half. A [retained turn](RELATION.md) lets the home repeat a label, change the joint question and predict two later sharp signs.
 
 ## 1 · What changes at the home
 
@@ -90,4 +90,4 @@ From the repository root in the model environment run
 python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_balance
 ```
 
-The tests regenerate five initial receipts, [two detector comparisons](CLOCK.md), [the modular witness](MODULAR.md), [two sets of relay books](RELAY.md) and [the transfer comparison](TRANSFER.md). The exact receipt writes $(a+b\sqrt5)/d$ as $[a,b,d]$. The four initial book receipts include the native atlas SHA-256, first seed, block length and SHA-256 of the concatenated binary book digests in seed order. The [preparations](PLAN.md), [requests and seed order](erasure.py), [complete service](law.py) and [book digest](../janus_exchange/audit.py) specify the replay. The group sizes in the erasure runs apply to ports $(0,4,8,2)$ and $(3,7,11,1)$, independently shuffled per book. All observations refer to this experimental law.
+The tests regenerate five initial receipts, [two detector comparisons](CLOCK.md), [the modular witness](MODULAR.md), [two sets of relay books](RELAY.md), [the transfer comparison](TRANSFER.md), [the joint reply](JOINT.md) and [the retained turn](RELATION.md). The exact receipt writes $(a+b\sqrt5)/d$ as $[a,b,d]$. The four initial book receipts include the native atlas SHA-256, first seed, block length and SHA-256 of the concatenated binary book digests in seed order. The [preparations](PLAN.md), [requests and seed order](erasure.py), [complete service](law.py) and [book digest](../janus_exchange/audit.py) specify the replay. The group sizes in the erasure runs apply to ports $(0,4,8,2)$ and $(3,7,11,1)$, independently shuffled per book. All observations refer to this experimental law.
