@@ -7,7 +7,7 @@ from pathlib import Path
 
 from ...janus_carry.trial import check, encoded, neighbours
 from .. import stationary
-from . import echo, orientation, reading, rule, transfer, trial
+from . import echo, orientation, reading, returns, rule, transfer, trial
 
 RECORD = Path(__file__).with_name("paired.json")
 
@@ -15,14 +15,6 @@ RECORD = Path(__file__).with_name("paired.json")
 def local(log):
     return "0" + "".join(str(int(orientation.parity(a.reply, b.reply) < 0))
                          for a, b in zip(log[:-2], log[1:-1], strict=True))
-
-
-def direct(log):
-    records = [(), ()]
-    for a, b in zip(log[1:-1], log[2:], strict=True):
-        prior = dict(a.received)
-        records.append(tuple((j, orientation.parity(prior[j], word)) for j, word in b.received))
-    return records
 
 
 def equivalent(books, passive):
@@ -76,7 +68,8 @@ def collect():
                     log = books[h]
                     data = local(log)
                     t = echo.detect(local(pilot[h])[:11], data[:11])
-                    first = echo.detect(direct(pilot[h])[:11], direct(log)[:11])
+                    first = echo.detect(returns.incoming(pilot[h])[:11], returns.incoming(log)[:11])
+                    assert returns.detect(near, h, log) == (t, int(wait is not None))
                     counts = trial.actions(log)
                     row = [i, h, wait, data, t, first,
                            None if t is None else sum(counts[4:t]),

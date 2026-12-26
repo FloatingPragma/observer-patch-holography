@@ -29,7 +29,7 @@ function change(old,h,qs) {
   return qs.reduce((v,q,k)=>v*SIDE[at(old,h,k)[1]][q],1);
 }
 
-function replay(start, x=null, limit=3, sender=null, wait=null, paired=false) {
+function replay(start, x=null, limit=3, sender=null, wait=null, paired=false, relay=88-sender) {
   let prev, prior, opening = 0n, due=null;
   const bits = new Uint8Array(3*n);
   const history = [];
@@ -78,10 +78,10 @@ function replay(start, x=null, limit=3, sender=null, wait=null, paired=false) {
           const j = across[3*h+k];
           const [a,b,c,d] = [3,2,1,0].map(t=>row(t)[h]*row(t)[j]);
           target *= a===c && b!==a ? -d : d;
-          if (sender!==null && h===88-sender && wait!==null && due===null &&
+          if (sender!==null && h===relay && wait!==null && due===null &&
               row(0)[j]!==product(prev,j)) due=r+wait;
         }
-        if (sender!==null && ((h===sender && r===4) || (h===88-sender && due===r))) {
+        if (sender!==null && ((h===sender && r===4) || (h===relay && due===r))) {
           target = -target;
         }
         const v = change(prev,h,requests)*goals[0]*goals[1]*goals[2]*target;
@@ -176,3 +176,18 @@ for (let seed=14885000; seed<14885003; seed++) {
 for (let seed=14883000; seed<14883072; seed++) replay(seed,openings[3]);
 assert.equal(hash.digest("hex"),paired.controls);
 console.log("84 passive controls checked");
+
+const returns = JSON.parse(readFileSync(new URL("returns.json",import.meta.url),"utf8"));
+const routes = [
+  [0,1,5,6], [3,4,12,7], [10,8,0,16], [17,11,9,8],
+  [26,24,5,28], [38,35,21,32], [51,17,10,19], [72,33,35,54]
+];
+hash = sha();
+for (const [i,[h,short,single,long]] of routes.entries()) {
+  for (const seed of [14886000+10*i,14886001+10*i]) {
+    for (const wait of [null,0,1,2]) replay(seed,null,3,h,wait,true,short);
+    for (const target of [single,long]) replay(seed,null,3,h,0,true,target);
+  }
+}
+assert.equal(hash.digest("hex"),returns.pages);
+console.log("96 return streams checked");
