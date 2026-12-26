@@ -32,7 +32,9 @@ def link(level, a, b):
 
 
 def transmit(level, a, b, word):
-    return native.pulse(*link(level, a, b), *word)
+    f, g = link(level, a, b)
+    port, sign = word
+    return native.pulse(f, g, port, sign)
 
 
 def tape(n, seed):

@@ -14,6 +14,22 @@ A separate [one-bit control](alternate/README.md) delays a pulse sent after the 
 
 With the [alternate contact](alternate/PAIRED.md), preparations with identical passive clock records can give different pulse delays. Four extra pulses can be [invisible to every exterior observer](alternate/SILENCE.md). A [contact that keeps each input in order](shift/README.md) separates all five-bit messages on two selected pairs. In its own book the sender can separate a longer route from a longer wait even when both replies arrive at position eleven. The measurements still admit a relay explanation.
 
+An [exact bound on a contact](clearance/README.md) shows why a changing delay needs an extra observable under quiet reset and count conservation. Two request orientations can supply it. The endpoints recover every input with one later delivery, yet a distant group can still miss four pulses.
+
+An alternative [contact with memory](tail/README.md) keeps the first response and changes the next one. On eighty homes four observers suffice to predict the pattern of questions from a single passive release. Three cannot guarantee it with the same readings. Two disjoint groups predicted the distribution of 4,608 later turns at other homes. The chart and the relation between the products and settings are supplied.
+
+A [test with fixed questions](turn/README.md) changes the retained direction instead. Both groups recover the same opening up to a common reversal on eight preparations. Angular readings at two homes give [three rates](turn/TRANSFER.md) on shared arrivals. In a fourth preparation a constant rate predicts thirty actions by the tenth mark. The observer counts twenty-six.
+
+[Sending a pulse](turn/ECHO.md) can stop the turn count. A [second instrument](turn/PAIRED.md) uses the orientations of the questions to carry the signal while preserving the original angular readings. On every steady preparation with all homes active, sending at reply two distinguishes a short route with a wait from a longer prompt route in the specified test. Sending at three leaves some entire journals identical.
+
+A [retained pointer at each end](turn/SHARED.md) gives two measurable phase responses with an irrational ratio. Both lose contrast. Blind readers distinguished eleven contact counts on repeated trials with known pairings. [Two surveys](turn/SURVEY.md) then recovered the full contact graph from angular measurements without the map. The graphs predicted all 6,800 local signal sequences on fresh launches. The surfaces are finite contact structures. Physical length and proper time remain open.
+
+The [ring experiment](ring/README.md) adds two relays to compare the reports meeting at each corner. The nontrivial linear operation that treats them equally and preserves their sum and sum of squares predicts 32,640 later readings by the finite field equation. The [memory test](ring/MEMORY.md) explains why the resulting fluctuations still fail the quiet field requirement of OPH-11.
+
+In the [source test](ring/SOURCE.md) the observers recover all 120 ring connections from changes in reports. A [different preparation](ring/PRIME.md) allows one positive description of the second moments at three source times. A [lower bound](ring/BOUND.md) shows why a fixed local preparation with bounded outputs cannot maintain the proposed gain on every refinement.
+
+The [fourth moment](ring/FOURTH.md) reverses the assessment of the two preparations under a stronger test. Homes 0 and 3 can compare two successive differences. If all their linear combinations give the corresponding operator moments and the proposed commutator is scalar, a positive operator would have negative expectation. The same failure occurs at every contact on eighty homes.
+
 [Design](DERIVATION.md) · [Plan](PLAN.md) · [Readings](results.json) · [Blind test](LOCATION.md) · [Scorecard](SCORECARD.md) · [Replay](#replay)
 
 ## 1 · What the homes do
@@ -70,4 +86,7 @@ python -B -m model.candidate_laws.janus_interval.shift.trial
 python -B -m model.candidate_laws.janus_interval.stationary
 python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_interval
 node model/candidate_laws/janus_interval/collider.mjs "$LDC/docs/kernel"
+node model/candidate_laws/janus_interval/turn/collider.mjs "$LDC/docs/kernel"
 ~~~
+
+The second command with Node checks the [turn experiments](turn/README.md#replay) and the [ring measurements](ring/README.md#replay), including the [one-time preparation](ring/PRIME.md#replay). The first checks the other experiments, including [contact recovery](clearance/README.md) and [three remembered disagreements](tail/README.md#replay).

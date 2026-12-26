@@ -31,7 +31,7 @@ function pole(seed,h,k,q) {
   return 11;
 }
 
-function step(seed,h,p,odd,control,targets) {
+function step(seed,h,p,odd,control,targets,align=null) {
   const rng = new PyRandom(`interval choice/${seed}/${h}`);
   const first = draw(rng,odd && !control ? 6 : 16) === 0;
   let second;
@@ -43,7 +43,7 @@ function step(seed,h,p,odd,control,targets) {
     const menu = Array.from({length:12},(_,i)=>i).filter(i => (i===p || OPP[p]===i) === same);
     const q = menu[draw(new PyRandom(`interval menu/${seed}/${h}/${k}`),menu.length)];
     const u = pole(seed,h,k,q);
-    entry.requests.push(q);
+    entry.requests.push(align && SIDE[p][q] !== align[k] ? OPP[q] : q);
     poles.push(u);
     raw.push(SIDE[p][u]);
     p = signed(q, SIDE[p][u]*SIDE[q][u]);
@@ -56,13 +56,14 @@ function settle(level,start,arm,hash,mark = h => arm === "source" && h === 0,
                 pulse = null, alternate = false, positions = [1], echo = null, wait = 0) {
   const {n,across,back} = screen(false,level);
   const memory = new Int8Array(3*n).fill(1);
+  const streak = new Uint8Array(3*n);
   const homes = Array.from({length:n}, (_,i)=>i);
   let prior, previous, opening, due;
   for (let r=0; r<=[5,11][level]; r++) {
     const seed = start + 100000*r;
     const options = {level, seeds:[seed], full:true, named:"all", receipts:true};
     const prepare = {};
-    if (!r && (arm === "empty" || arm === "source" || arm === "shift")) {
+    if (!r && ["empty","source","shift","clear","tail"].includes(arm)) {
       const inputs = tape(options,homes);
       for (const h of homes) {
         const {pages,poles} = inputs[h];
@@ -81,7 +82,24 @@ function settle(level,start,arm,hash,mark = h => arm === "source" && h === 0,
       for (const h of homes) {
         const tail = at(previous,h,2);
         const change = [0,1,2].map(k => product(previous,h)*product(previous,across[3*h+k]));
+        let align = null;
+        if (arm === "clear") {
+          align = change.map((c,k) => {
+            const count = streak[3*h+k];
+            streak[3*h+k] = c === 1 ? 0 : count+1;
+            if (count === 0) return -c;
+            change[k] = count === 1 ? 1 : -1;
+            return count === 1 ? -1 : product(prior,h);
+          });
+        }
         const targets = change.map((c,k) => {
+          if (arm === "tail" || arm === "free-tail") {
+            const ix = 3*h+k;
+            const word = r === 1 ? (c === -1 ? 7 : 0) : streak[ix];
+            streak[ix] = ((word << 1) & 7) | Number(c === -1);
+            const echo = word === 2 || word === 5;
+            return (echo ? -c : c)*at(prior ?? previous,h,k)[0];
+          }
           if (arm === "shift") {
             const j = across[3*h+k];
             const observation = product(opening,h) === product(opening,j) ? previous : prior ?? previous;
@@ -92,7 +110,7 @@ function settle(level,start,arm,hash,mark = h => arm === "source" && h === 0,
           return act*at(prior ?? previous,h,k)[0];
         });
         const odd = change.reduce((a,b) => a*b) === -1;
-        prepare[h] = step(seed,h,signed(tail[1],tail[3]),odd,arm==="control",targets);
+        prepare[h] = step(seed,h,signed(tail[1],tail[3]),odd,arm==="control",targets,align);
         if ((pulse === h && positions.includes(r)) !== (echo === h && due === r))
           prepare[h].poles[0] = OPP[prepare[h].poles[0]];
       }
@@ -242,3 +260,77 @@ for (const [i,x] of eight.entries()) {
 }
 assert.equal(shiftHash.digest("hex"),shifted.pages);
 console.log("Shift",shifted.counts.runs,"authored streams checked");
+
+const clear = JSON.parse(readFileSync(new URL("clearance/results.json",import.meta.url),"utf8"));
+const clearHash = sha();
+for (const [i,[level,opening]] of [[0,0n],[0,bit(20)-1n],[1,0n],[1,full],[1,start]].entries()) {
+  for (const [j,code] of [...addresses.slice(0,32),1,31].entries()) {
+    const seed = 14830000+100*i+(j<32 ? j : 40);
+    const send = [1,2,3,4,5].filter(p=>code&(1<<(p-1)));
+    settle(level,seed,"clear",clearHash,h=>Boolean(opening&bit(h)),0,false,send);
+  }
+}
+assert.equal(clearHash.digest("hex"),clear.pages);
+console.log("Clearance",170,"authored streams checked");
+
+const tails = JSON.parse(readFileSync(new URL("tail/results.json",import.meta.url),"utf8"));
+const tailHash = sha();
+for (const [level,size,marked] of [[0,20,31n],[1,80,start]]) {
+  for (const [arm,x] of [["tail",0n],["source",marked],["tail",marked]]) {
+    for (let h=0; h<size; h++) {
+      for (const t of [1,2]) {
+        const seed = 14840000+level*1000+(x ? 300 : 0)+2*h+t;
+        settle(level,seed,arm,tailHash,i=>Boolean(x&bit(i)),h,false,[t]);
+      }
+    }
+  }
+}
+for (const code of addresses.slice(0,32)) {
+  const x = start ^ (code&1 ? full : 0n) ^ (code&2 ? 0x9009a9c9a9ca00000n : 0n);
+  const send = [1,2,3,4,5].filter(p=>code&(1<<(p-1)));
+  settle(1,14843000+code,"tail",tailHash,h=>Boolean(x&bit(h)),27,false,send);
+}
+for (let seed=14843100; seed<14843116; seed++) {
+  settle(1,seed,"tail",tailHash,h=>Boolean(start&bit(h)));
+}
+assert.equal(tailHash.digest("hex"),tails.pages);
+console.log("Pulse contrasts",tails.count,"authored streams checked");
+
+const dynamic = JSON.parse(readFileSync(new URL("tail/changing.json",import.meta.url),"utf8"));
+for (const [level,size] of [[0,20],[1,80]]) {
+  const digest = sha();
+  const base = 14850000+1000*level;
+  const homes = addresses.slice(0,size);
+  const inputs = tape({level,seeds:[base],full:true,named:"all",receipts:true},homes);
+  const x = homes.reduce((a,h)=>inputs[h].pages.reduce((v,p)=>v*p[0],1) < 0 ? a|bit(h) : a,0n);
+  settle(level,base,"free-tail",digest);
+  for (const sender of homes) for (const t of [2,3]) {
+    settle(level,base+8+2*sender+t,"tail",digest,h=>Boolean(x&bit(h)),sender,false,[t]);
+  }
+  const changes = [0n,bit(size)-1n];
+  if (level) changes.push(0x9009a9c9a9ca00000n);
+  for (const [i,mask] of changes.entries()) {
+    for (const mode of [0,1]) {
+      settle(level,base+300+2*i+mode,"tail",digest,h=>Boolean((x^mask)&bit(h)),
+             mode ? [7,27][level] : null,false,[1,3,5]);
+    }
+  }
+  assert.equal(digest.digest("hex"),dynamic[level].pages);
+  console.log("Changing rates",level,dynamic[level].count,"authored streams checked");
+}
+
+const ordinary = JSON.parse(readFileSync(new URL("tail/ordinary.json",import.meta.url),"utf8"));
+for (const [level,receipt] of ordinary.entries()) {
+  const digest = sha();
+  for (let i=0; i<16; i++) settle(level,14860000+1000*level+i,"free-tail",digest);
+  for (const x of [0n,BigInt(receipt.second)]) {
+    settle(level,14862000+level,"tail",digest,h=>Boolean(x&bit(h)));
+  }
+  assert.equal(digest.digest("hex"),receipt.pages);
+  console.log("Ordinary",level,18,"authored streams checked");
+}
+const angular = JSON.parse(readFileSync(new URL("tail/angular.json",import.meta.url),"utf8"));
+const terminal = sha();
+for (let seed=14870000; seed<14870096; seed++) settle(1,seed,"free-tail",terminal);
+assert.equal(terminal.digest("hex"),angular.pages);
+console.log("Terminal directions",96,"authored streams checked");
