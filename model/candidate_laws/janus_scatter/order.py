@@ -72,32 +72,38 @@ def independent(task):
     return trial.canonical(law.turn.record(1, books))
 
 
-def batch(kernel, rule, frames, pool):
+def verified(kernel, rule, args, pool):
     command = ["node", str(trial.HERE / "launch.mjs"), kernel, rule]
-    schedule = list(scheduled(frames))
-    args = [[seed, marks] for _, _, seed, marks in schedule]
     # Pass one small list of launch instructions to the Collider.
-    records = []
-    digest = sha256()
-    jobs = ((seed, rule, marks) for _, _, seed, marks in schedule)
+    jobs = ((seed, rule, marks) for seed, marks in args)
     with subprocess.Popen(command, stdout=subprocess.PIPE, stdin=subprocess.PIPE) as proc:
         proc.stdin.write(json.dumps(args).encode())
         proc.stdin.close()
-        for spec, raw, expected in zip(schedule, proc.stdout, pool.imap(independent, jobs), strict=True):
-            frame, case, seed, _ = spec
+        local = pool.imap(independent, jobs)
+        for (seed, _), raw, expected in zip(args, proc.stdout, local, strict=True):
             line = raw.rstrip(b"\r\n") + b"\n"
             if line != expected:
                 raise ValueError(f"Different journal for {seed=} {rule=}")
-            digest.update(line)
             data = json.loads(line)
             reader.turn.validate(data, 1)
-            outcome = study(data, frame, rule)
-            if len(records) <= case:
-                records.append(outcome)
-            elif outcome != records[case]:
-                raise ValueError(f"Translated outcomes differ at {seed=}")
+            yield line, data
         if proc.wait():
             raise ValueError("Collider run failed")
+
+
+def batch(kernel, rule, frames, pool):
+    schedule = list(scheduled(frames))
+    args = [[seed, marks] for _, _, seed, marks in schedule]
+    records = []
+    digest = sha256()
+    journals = verified(kernel, rule, args, pool)
+    for (frame, case, seed, _), (line, data) in zip(schedule, journals, strict=True):
+        digest.update(line)
+        outcome = study(data, frame, rule)
+        if len(records) <= case:
+            records.append(outcome)
+        elif outcome != records[case]:
+            raise ValueError(f"Translated outcomes differ at {seed=}")
     return dict(rule=rule, count=len(schedule), digest=digest.hexdigest(), subsets=records)
 
 

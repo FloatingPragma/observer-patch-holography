@@ -55,7 +55,7 @@ The narrowest win was 16.16. This distinguishes the specified conditional foreca
 
 All homes match openings by origin and contents on the 20- and 80-home charts. Each pair of adjacent homes can match a word to the other’s receipt one entry later. At seed 32 on 80 homes place one negative opening sign among positive signs. From contact 0 of home 0 the sign visits homes 4, 12, 16, 8 and 0, returning at receipts 5 and 10. From contact 1 it visits homes 3, 1, 6, 7, 4 and 0, returning at 6 and 12. The all-positive control has no negative arrival. These paths follow the contact order under supplied preparations.
 
-A [remote preparation](ORDER.md) reverses the order of two returns at home 0. The sign triples meet at home 16 and take different routes. The fixed rotation control leaves the order unchanged.
+A [remote preparation](ORDER.md) reverses the order of two returns at home 0. The sign triples meet at home 16 and take different routes. The fixed rotation control leaves the order unchanged. A [test of 238 preparations](SOURCE.md) identifies the selected remote sign from the order of local arrivals alone. With receipt indices all four launch choices together identify 22 preparations uniquely.
 
 The returns count exchanges. A rule in which every comparison takes the same duration and one with longer waits at particular homes can leave these books identical. Independent clocks, physical ranges, propagation in a reconstructed field and stable particle identity are open.
 
