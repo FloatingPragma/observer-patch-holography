@@ -214,6 +214,66 @@ def test_books(index):
         assert low < target < high
 
 
+def test_extra_term_from_counts():
+    # A necessary condition for a log with no AC term is d = a*c+b*e.
+    # Retain unequal outside coefficients. Use only the observed intervals.
+    row = data()[3]
+    assert row["arm"] == "tied"
+    a, c, b, d, neg_e = map(interval, (row["X"][4], row["X"][5], row["Y"][6],
+                                        row["X"][7], row["Z"][8]))
+    upper = max(x*y for x in a for y in c)-min(x*y for x in b for y in neg_e)
+    assert d[0]-upper > .007
+
+
+def sector_score(tied, k):
+    """Signed remote response of the reference itself at the specified interval."""
+    with ctx.workprec(160):
+        g = 1/arb(5).sqrt()
+        h, alpha = g.atanh(), 2*arb.pi()/5
+        t = k*alpha/(2*h)
+        norm = (2*h).cosh()+h.cosh()
+        a = arb(3).sqrt()*(2*h).sinh()/(2*norm)
+        b = ((2*h).sinh()/2+h.sinh())/norm
+        e = ((2*h).sinh()/2-h.sinh())/norm
+        d = arb(2)/5 if tied else ((2*h).cosh()-h.cosh())/norm
+        p = (4*a*a+(b+e)**2).sqrt()
+        q = b-e
+        high = ((1+d)**2-p*p)
+        low = ((1-d)**2-q*q)
+        assert high > 0 and low > 0
+        delta = t*(high/low).log()/2
+        plus = t*(p/(1+d)).atanh()
+        minus = t*(q/(1-d)).atanh()
+        weight = plus.cos()*minus.sin()-(b+e)/p*plus.sin()*minus.cos()
+        return (1-g*g)*alpha.sin()*(1+g)/2*weight*delta.cos()
+
+
+def test_reference_mismatch():
+    # Average the observed parity product, as in the actual reader. A BC
+    # term of the tied reference cancels only after summing over left.
+    for tied in (False, True):
+        for k in (1, 2):
+            predicted = sector_score(tied, k)
+            assert predicted.rad() < 1e-36
+            scores = []
+            for left, middle, right in product(SIGNS, repeat=3):
+                h = centred_log(mixture(left, middle, right, tied))
+                change = moved(h, k)
+                receiver = G*(cos(ALPHA)*X+sin(ALPHA)*Y+Z/2)
+                inside = (V*Y+U*Z)/2
+                t = np.trace(change @ tensor(receiver, inside, inside, Z/2))
+                scores.append(left*middle*right*t)
+            close(np.mean(scores), float(predicted))
+            if tied:
+                assert np.ptp(np.real(scores)) > .01
+            row = data()[3 if tied else 2]
+            low, high = interval(row["fresh"][9*(k-1)+7])
+            if tied:
+                assert high < 0 < predicted
+            else:
+                assert low < predicted < high
+
+
 def test_controls():
     rows = data()
     assert sum(len(row[name]) for row in rows for name in ("X", "Y", "Z", "fresh")) == 189
