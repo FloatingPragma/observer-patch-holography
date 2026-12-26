@@ -30,6 +30,8 @@ The [alternating variant](alternating/README.md) changes the memory on a matched
 
 In [two local return sequences](alternating/ECHO.md), changing which native directions are compared gives two incommensurate angles. Fewer than one in a hundred starts survives two cycles. A [recovery bound](alternating/RECOVERY.md) limits what three parallel comparisons can protect.
 
+A [different choice of reports](alternating/WAIT.md) retains every contact. Two terminal answers per contact recover a distribution of shared advances, with an exact limit on how many count classes they can distinguish.
+
 On [all three gateways](alternating/ROUTED.md) a full report gives an [average active count](alternating/STOP.md) under a choice of when to ask. [Sharing a pulse](alternating/PAIRED.md) preserves two comparisons across sharp resets and changes fresh joint readings through the choice of questions.
 
 A [measured source](alternating/DRIVEN.md) can change a later reply at a fixed port. On new bookings the [closed loops](alternating/FRAMES.md) exclude a calibrated family of separate frames at the sending and receiving homes. A detector calibrated separately per contact gives identical probabilities.

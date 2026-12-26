@@ -48,3 +48,5 @@ For the transverse code at $N>1$, every logical matrix element of $Z_j$ vanishes
 ## 2b · Consequence for shared readings
 
 Both ends are allowed to compare every sign. The obstruction already holds with that generous access. A proposal for an always available clock should specify which information is protected, which signs remain distinguishable and where its phase is read. Merely putting one independent copy on each gateway fails for this target. The argument does not exclude a classical book that stores an entire word, a subsystem that never underwent the weak question, or an instrument whose resolved outcomes have a common degeneracy.
+
+The [next experiment](WAIT.md) asks both partners about a fixed reference for the intervening signs. It retains the old average action and changes which reports are possible on the unknown input.
