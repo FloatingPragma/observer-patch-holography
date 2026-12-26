@@ -4,6 +4,8 @@
 
 [Plan](SAME_PLAN.md) · [Reader](same.py) · [Counts](same.json) · [Tests](test_driven.py) · [Source experiment](DRIVEN.md)
 
+The [next test](FRAMES.md) gives the senders and receivers independent frames on new releases.
+
 Follow-up on the same 20-home releases of driven alternating Janus Balance. Janus is the reference candidate and the final law is unknown. The source experiment had already scored emission 2. This audit scores different answers on emission 1. It is not an independent replication.
 
 ## 1 · Substrate

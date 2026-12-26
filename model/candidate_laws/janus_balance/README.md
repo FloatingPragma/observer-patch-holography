@@ -30,6 +30,8 @@ The [alternating variant](alternating/README.md) changes the memory on a matched
 
 On [all three gateways](alternating/ROUTED.md) a full report gives an [average active count](alternating/STOP.md) under a choice of when to ask. [Sharing a pulse](alternating/PAIRED.md) preserves two comparisons across sharp resets and changes fresh joint readings through the choice of questions.
 
+A [measured source](alternating/DRIVEN.md) can change a later reply at a fixed port. On new bookings the [closed loops](alternating/FRAMES.md) exclude a calibrated family of separate frames at the sending and receiving homes. A detector calibrated separately per contact gives identical probabilities.
+
 ## 1 · What changes at the home
 
 A peer asks a question. Inside the home a private draw chooses one of six axes and assigns one outlet for each sign. The home compares its retained direction once with that axis. It uses the matching outlet, reports two signs on the selected port and receives their product from the peer. Neither the unselected label nor the private axis travels. The home keeps the signed port as its next input. Its journal retains every earlier answer.
