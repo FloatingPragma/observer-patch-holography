@@ -76,6 +76,8 @@ All matched residuals pass in both archived campaigns.
 
 The [joint test](PAIR.md) uses existing opening comparisons to prepare two hands at once. A three-pair control has identical single-hand responses but fails a held-out comparison of their product. Four direction pairs suffice for the undiluted stationary reference. Its principal rates still disagree. [Exhausting the opening choices](ROUTING.md) rules out exact agreement at the first principal step for both shortest second hands.
 
+The [agreement clock](ODDS.md) keeps the independent reset and changes how questions move. Two neighbours record the same advances. A calibration on ordinary signs and the first hand predicts the other hand after a change of preparation. The linear rival misses the reserved reading. The supplied event rule leaves the duration of a silent wait unknown.
+
 ## Can the same correction carry an unknown input?
 
 [Choosing a question after transfer](TRANSFER.md) exposes the limit of preserving a classical message. For a fresh qubit prepared from such a message under the stated assumptions, the sharp sign score is at most two thirds. Repeating the original question or exposing the preparation can give a perfect score. Both controls do so on the same screen.
