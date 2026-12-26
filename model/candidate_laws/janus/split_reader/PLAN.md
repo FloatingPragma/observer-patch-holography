@@ -17,3 +17,7 @@ Freeze that prediction and identify the six labels outside the anchors and their
 For the twelve oblique sign means and their pooled mean, use simultaneous two-sided Hoeffding intervals with half-width $\sqrt{2\log(520)/n}$, clipped to the possible range. Missing pairs get the full interval and fail coverage of the design. This bound assumes independent ideal trials conditional on the requests, with one transition per author per run. It measures the sampling scale under those assumptions. Fixed seeds verify implementations. The alternative and the design were chosen with knowledge of the Janus law.
 
 Check the first and last book of each set with the independent Python settlement, including all signs and the digest. Preserve a digest of the full sequence. These runs test a response on fresh records of one simulator. A match does not establish a particle, a physical metric, elapsed time or a unique microscopic law.
+
+## First calibration and correction
+
+The choice 0, 1, 2 failed. It was intended to span three axes. Labels 1 and 2 returned opposite verdicts on all 284 comparisons, and eight tables fit. Stop that attempt. The 256 lines have SHA-256 `df6e619e5a3afaad68c0e97c7ee797565c8b3b5737f00ea8776dfc3626d6d7c0`. Keep 0 and 1 and add the lowest label outside those two axes as classified on that first calibration, namely 4. Repeat on 256 new screens from seed 44071000. Keep the 512 undisclosed runs, scoring and thresholds above unchanged.
