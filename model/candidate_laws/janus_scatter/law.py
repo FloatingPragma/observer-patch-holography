@@ -20,10 +20,15 @@ def read(word):
     return rotate([b.y * a[i] * prod(a) for i, b in enumerate(pages[1::2])], -route)
 
 
-def settle(level, seed, rule="scatter", mark=-2, order=0):
+def settle(level, seed, rule="scatter", mark=-2, order=0, *, negatives=None):
     """mark=-2 draws ordinary signs, -1 sets all positive, 0 or 1 marks one."""
     if mark not in (-2, -1, 0, 1) or (rule != "scatter" and mark != -2):
         raise ValueError("Invalid preparation")
+    if negatives is not None:
+        if rule == "free" or mark != -2 or level != 1 or any(k not in range(240) for k in negatives):
+            raise ValueError("Invalid launch list")
+    elif mark != -2:
+        negatives = () if mark == -1 else (mark,)
     if rule == "free":
         return turn.settle(level, seed, order=order)
     if rule not in ("scatter", "fixed"):
@@ -37,12 +42,13 @@ def settle(level, seed, rule="scatter", mark=-2, order=0):
 
         def send(k, q, y, w):
             return turn.service(level, h, neighbours[k % 3], q, y, w)
+
         if not r:
             pages = []
             for i in range(3):
                 q, w, y = rng.randrange(12), turn.bit(rng), turn.bit(rng)
-                if mark != -2:
-                    y = -1 if 3*h+i == mark else 1
+                if negatives is not None:
+                    y = -1 if 3*h+i in negatives else 1
                 pages.append(send(i, q, y, w))
             return (0, *pages)
 
