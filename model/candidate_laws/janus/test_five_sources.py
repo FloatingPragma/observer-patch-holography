@@ -82,3 +82,49 @@ def test_common_trigger_from_ada():
     assert set(edges) == set(combinations(sorted(i for i, _ in releases), 2)) - {(3, 13)}
     for alternatives in edges.values():
         assert any(all(t + d[h][k] <= width for k in (0, 4, 8, 11)) for h, t in alternatives)
+
+
+@pytest.mark.parametrize("n,expected,home_zero", [
+    (20, (80, 20), (4, 1)),
+    (80, (3440, 3200), (42, 39)),
+])
+def test_first_seal_need_not_time_first_light(n, expected, home_zero):
+    # One receiver infers all contact distances from the signed prefixes.
+    # A branch inside the open interval rules out a prompt null contact
+    # in any smooth globally hyperbolic chart reflecting the entire order.
+    logs, graph, _ = native(n)
+    d = distance(graph)
+    multiple, branched = set(), set()
+    for b in range(n):
+        routes = {b: 1}
+        for a in sorted(d[b], key=d[b].get)[1:]:
+            first = [h for h in graph[a] if d[b][h] < d[b][a]]
+            last = [h for h in graph[b] if d[a][h] < d[a][b]]
+            routes[a] = sum(routes[h] for h in first)
+            if routes[a] > 1:
+                multiple.add((a, b))
+            if routes[a] > min(len(first), len(last)):
+                branched.add((a, b))
+    assert tuple(map(len, (multiple, branched))) == expected
+    assert tuple(sum(b == 0 for a, b in pairs) for pairs in (multiple, branched)) == home_zero
+
+    # Independent check from the collections themselves. Each interval
+    # layer consists of relays on some path to the first receipt.
+    when = [{a: t for t, entry in reversed(list(enumerate(log))) for a in entry}
+            for log in logs]
+    for b, log in enumerate(logs):
+        for a, end in when[b].items():
+            if a == b:
+                continue
+            layers = [{h for h in log[end-t] if a in logs[h][t]} for t in range(end+1)]
+            assert layers[0] == {a} and layers[-1] == {b}
+            assert (max(map(len, layers)) > 1) == ((a, b) in multiple)
+            fork = any(len(logs[h][1].keys() & layers[j]) > 1
+                       for t in range(1, end) for h in layers[t] for j in (t-1, t+1))
+            assert fork == ((a, b) in branched)
+    if n == 80:
+        # Seal 14 reaches two independent entries that both feed home 4
+        # before the first receipt at 0. Version four is the local seal.
+        assert when[0][14] == 4 and when[0][4] == 1
+        assert {h for h in logs[4][1] if 14 in logs[h][2]} == {7, 12}
+        assert (14, 0) in branched

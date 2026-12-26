@@ -50,6 +50,9 @@ def test_receiver_uses_content():
     assert reader.read([peer], comparisons=True) == {(1, 0): 3}
     with pytest.raises(ValueError, match="repeated"):
         reader.read([replace(first, fresh=first.fresh*2)])
+    for packet in ((), ((0, page), (0, page))):
+        with pytest.raises(ValueError, match="Empty packet or repeated author"):
+            reader.read([replace(first, fresh=((0, packet),))], comparisons=True)
 
 
 def test_ties_and_repeated_pairs():

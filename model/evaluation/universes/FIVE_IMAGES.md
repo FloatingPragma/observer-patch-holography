@@ -26,6 +26,23 @@ $$
 
 Indeed take a regular neighbourhood, connecting components by extra arcs if necessary, and cap its boundaries. A connected simple drawing with at least three vertices has at least three sides per face, counting bridges twice. Apply Euler's formula. For a noncompact surface this argument uses only a compact subsurface carrying the finite drawing. In particular 10 pairs on five sources exclude a sphere or plane. **25 pairs on eight sources exclude even a torus.**
 
+## When the first receipt must be late
+
+The [Universes relay example](https://github.com/muellerberndt/universes/commit/9207c310b917c59b6317b9e79822b533fa3e83ec) suggests a test in **any** spacetime dimension. Let $p$ be a release and $q$ its first recorded receipt at a listener. Suppose a smooth globally hyperbolic chart reproduces the causal order **in both directions**, including the recorded incomparabilities. If $q$ is on the future light front of $p$, the open interval between them must be a disjoint union of chains with no comparisons across chains.
+
+Indeed [every causal curve between these endpoints must follow a null geodesic](https://arxiv.org/pdf/gr-qc/0609119#page=15). Through any interior event $c$, all continuations must agree. Attach each to the same segment from $p$ to $c$ and use uniqueness of geodesic continuation. The same holds backwards. Thus two incomparable events after $c$ and before $q$, or after $p$ and before $c$, force $q$ strictly inside the future cone. Two branches sharing only the endpoints would be insufficient, as opposite routes around a flat cylinder demonstrate.
+
+If the preceding reading on the listener's timelike worldline lies outside the causal future, first geometric contact falls **strictly between those two readings**. This prediction needs neither the length of a tick nor a model of expansion. It gives no lower bound on the delay in seconds. A later null ray may still reach $q$. If the records omit possible influences, the chart may order the branches and the inference need no longer hold.
+
+[Janus v1 test](../../candidate_laws/janus/test_five_sources.py) on the original settlements, before adding any memory. Mark the event of sealing a collection at each home. Take every other home's first collection containing that seal. In this part of v1 each shortest contact path gives a chain to first receipt. If the number of paths exceeds the number of distinct first hops or last hops, two share an interior segment and diverge or rejoin. Conversely an interior fork or join gives such a pair of paths. Home 0 reconstructs this test from the signed prefixes. A second calculation checks every interior layer against the senders' and listeners' actual collections.
+
+| Homes | Seed | Ordered deliveries | Multiple shortest paths | Forced timelike | Forced timelike to home 0 |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 20 | 1044 | 380 | 80 | 20 | 1 of 19 |
+| 80 | 2012 | 6,320 | 3,440 | 3,200 | 39 of 79 |
+
+For instance seal 14 reaches homes 7 and 12 on their respective version 6. These entries are incomparable. Both reach home 4 at version 7, then home 0 at version 8. Home 0 lacks the seal at version 7. A faithful chart puts first contact between versions 7 and 8 there. A collection version names a local event. No light detector fired in this test.
+
 ## How the topology predicts light arrivals
 
 Let $q$ be a late event at which Ada has received a copy of every writer's report. For each pair choose a common path from the writer to $q$, retaining earlier receipts along Ada's worldline. These choices give a list of routes from each source to $q$. Count the distinct ordinary homotopy classes with endpoints fixed (the deformations need not be causal) for that source, writing $k_i$ for the count. Here each source is incident to at least one pair.

@@ -26,6 +26,8 @@ def read(heads, *, comparisons=False):
         for origin, packet in entry.fresh:
             if releases.setdefault(origin, packet) != packet:
                 raise ValueError("Disagreement on seal")
+            if not packet or len(dict(packet)) != len(packet):
+                raise ValueError("Empty packet or repeated author")
             for author, page in packet:
                 if pages.setdefault(author, page) != page:
                     raise ValueError("Disagreement on page")

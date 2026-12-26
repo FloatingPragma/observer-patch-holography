@@ -26,7 +26,7 @@ Each journal starts from the home's last retained v1 direction. Ask one fresh Ja
 
 An entry at position $r>0$ records the previous local entry, the previous entries from its three assigned neighbours and the seals first learned there. Copy each page by the native signed relay, check every repeated copy and keep the dependencies as immutable references. The reliable addressed envelopes and references are supplied. Votes determine routing. The released signs are payload.
 
-A journal can advance when its neighbours have the required earlier entries or have finished. It stops at the first check with no new origin seal. By induction the cumulative publications at position $r$ form the closed radius-$r$ contact ball in its connected component. Each contact beyond the current ball extends a shortest path by one edge. Absence of growth implies coverage, even in the disconnected control. Neighbours' final radii differ by at most one. Every growing update has all three predecessors. A finished neighbour can be missing only on a final check. Among unfinished journals one with the shortest book can always advance. A finite bound on the number of entries and stop checks gives termination. Induction fixes each entry under every ready service order. No schedule position enters a measurement.
+A journal can advance when its neighbours have the required earlier entries or have finished. It stops at the first check with no new origin seal. By induction the cumulative publications at position $r$ form the closed radius-$r$ contact ball in its connected component. A shortest path to any missing origin crosses the next shell. Absence of growth implies coverage, even in the disconnected control. Neighbours' final radii differ by at most one. Every growing update has all three predecessors. A finished neighbour can be missing only on a final check. Among unfinished journals one with the shortest book can always advance. A finite bound on the number of entries and stop checks gives termination. Induction fixes each entry under every ready service order. No schedule position enters a measurement.
 
 The experiment keeps the finite screen, contacts and signed probes. Agreement on copies follows from delivery. Independent indexed draws, two journals, the matching function and later pooling are apparatus choices. No maximum-randomness argument selects that memory or the new probes. The reference law, its scorecard and its quantum interpretation are unchanged.
 
@@ -72,7 +72,20 @@ Use the cyclic contact order inferred from the original signed prefixes. A circu
 
 Let $B$ count odd faces. If $B=0$ every circuit on the sphere has even parity, and a consistent choice of names gives two separate sheets. Otherwise the contact graph on journals is connected. Each even face lifts to two circuits and each odd face to one of double length. Following the lifted cyclic orders and capping the circuits gives an orientable surface of Euler characteristic $2V-2E+2F-B=4-B$. At seeds 20261224 and 881 on 80 homes, $B$ is 18 and 28 respectively. These give drawings on surfaces of genus 8 and 13. They prove neither minimal genus nor a metric realizing the records.
 
-To reject more surface descriptions, the [image test](../../../evaluation/universes/FIVE_IMAGES.md) requires actual propagation, calibrated sensitivity and a listening interval. The present reader merges repeated origins. It cannot count those optical images. No identification of three spatial dimensions, proper time, gravity or particle mass follows from the pair counts alone.
+### Can the forwarded pages themselves supply every route?
+
+The [test of copies](test_packet_paths.py) goes back to the incoming packets before the listener drops duplicates. Trace the **same origin seal** through fresh sends, branching backwards whenever several senders supplied it together. Include the author's seal and the questioner's seal separately. An earlier parent reference can carry a dependency even after the writer stops forwarding that payload.
+
+Two retrospective choices give all ten pairs in the readers' common past. Both fresh draws agree. The two readers in each case are neighbours.
+
+| Seed | Comparison addresses | Reader addresses |
+| ---: | --- | --- |
+| 20261224 | 2, 9, 11, 43, 62 | 0 and 7 |
+| 881 | 1, 11, 44, 48, 56 | 2 and 41 |
+
+Each reader sees six packets per tag, one from each combination of two origins and three incoming contacts. These exhaust all sends because a neighbour forwards an origin just once, including any send on the last check for growth. Here each packet has one chain of senders. Fix a path for each contact, reversed on the return trip, with the comparison on that path and stationary waits. Start both paths at the author by including the crossing to the questioner when needed. This adds the same initial half-contact to both paths, cancelling the reverse half on the author side. Cancel immediate reversals. **All six paths reduce to one for each tag at each reader.** At seed 20261224, tag 11 reaches 0 along the reduced path 11, 14, 13, 2, 7, 0. For a control, the same reader can trace ten chains for tag 3 and retains four different reduced paths. Different paths can still agree under further deformations.
+
+On any surface with full causal exclusivity the [five-source argument](../../../evaluation/universes/FIVE_IMAGES.md) requires at least two tags with multiple route classes. Thus in this fixed drawing even the complete payload traffic fails to represent all the required classes. This excludes one way to read out propagation. A forwarded reference, a physical signal on another channel or a different mapping of contacts could give other routes. Counting optical images still requires a calibrated detector. No identification of three spatial dimensions, proper time, gravity or particle mass follows from the pair counts.
 
 ## Replay
 
