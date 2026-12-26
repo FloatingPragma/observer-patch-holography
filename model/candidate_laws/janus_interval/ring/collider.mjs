@@ -5,7 +5,7 @@ import { sha } from "../../janus/pinned.mjs";
 
 const records = JSON.parse(readFileSync(new URL("results.json", import.meta.url), "utf8"));
 
-function instrument({n, across, back}, reflect, traffic, split=false) {
+function instrument({n, across, back}, reflect, traffic, split=false, source=null) {
   const opposite = i => 3*across[i]+back[i];
   const move = (i, k) => i-i%3+(i+k)%3;
   const next = i => move(opposite(i), 1);
@@ -20,8 +20,8 @@ function instrument({n, across, back}, reflect, traffic, split=false) {
     return row;
   });
   const history = [];
-  let values;
-  return (r, launch) => {
+  let values, mark;
+  return (r, launch, signs) => {
     const offset = new Int8Array(n);
     if (r < 2) return offset;
     if (r === 2) values = launch;
@@ -38,9 +38,16 @@ function instrument({n, across, back}, reflect, traffic, split=false) {
         const j = opposite(i);
         return reflect ? 30/rings[j].length*total[j]-15*values[j] : 15*values[j];
       });
+      if (source && (r===4 || (r===8 && source.withdraw))) {
+        const {home, slot} = source;
+        if (r===4) mark = signs[home];
+        const amount = mark*(r===4 ? 2*15 : -(15**3));
+        values[opposite(3*home+slot)] += amount;
+        values[3*home+(slot+2)%3] -= amount;
+      }
     }
     const bytes = [];
-    const bound = 45**(Math.floor(r/2)-1);
+    const bound = 2*45**(Math.floor(r/2)-1);
     for (let i=0; i<3*n; i++) {
       for (const k of (r%2 ? [prev(prev(i)), next(i)] : [prev(i),i])) {
         const v = values[k];
@@ -83,4 +90,21 @@ export function checkRings(graphs, replay) {
   assert.equal(pages.digest("hex"), memory.pages);
   assert.equal(traffic.digest("hex"), memory.traffic);
   console.log("Memory", "56 streams and the balance packets checked");
+  checkSource(graphs[1], replay);
+}
+
+function checkSource(graph, replay) {
+  const saved = JSON.parse(readFileSync(new URL("source.json", import.meta.url), "utf8"));
+  const traffic = sha();
+  const pages = sha();
+  for (const [slot, start] of [14900000,14900080,14900160,14900300].entries()) {
+    for (let home=0; home<80; home++) {
+      const source = {home, slot:Math.min(slot,2), withdraw:slot!==3};
+      const balance = instrument(graph, true, traffic, true, source);
+      replay(start+home, null, {level:1, hand:"shared", balance, digest:pages});
+    }
+  }
+  assert.equal(pages.digest("hex"), saved.pages);
+  assert.equal(traffic.digest("hex"), saved.traffic);
+  console.log("Sources", "320 streams and the balance packets checked");
 }

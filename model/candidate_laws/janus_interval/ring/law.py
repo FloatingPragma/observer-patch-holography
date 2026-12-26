@@ -25,7 +25,8 @@ def relay(level, h, j, packet):
 
 def pack(pairs, power):
     """One sign per base-twelve digit. Use the same width for either operation."""
-    bound = 45**power
+    # Allow for the two bounded external inputs. Widths through power four agree.
+    bound = 2*45**power
     data = bytearray()
     for pair in pairs:
         for x in pair:
@@ -86,10 +87,11 @@ def split(bins, addition):
 
 
 class Corners:
-    def __init__(self, back, sizes, reflect, memory):
+    def __init__(self, back, sizes, reflect, memory, drive):
         self.back = back
         self.sizes = sizes
         self.reflect = reflect
+        self.drive = drive
         self.bins = [[Fraction()] for _ in sizes] if memory else None
 
     def send(self, t, old, heard, near):
@@ -104,6 +106,7 @@ class Corners:
             self.inner = tuple((left[k-1], right[k]) for k in range(3))
             return pack(self.inner, 0), 0
 
+        change = self.drive(t, old, heard) if self.drive else {}
         outer = extend(near, self.back, heard)
         if t % 2:
             self.middle = outer
@@ -123,9 +126,11 @@ class Corners:
             difference = self.bins[0][center] - self.bins[1][center]
 
         def send_back(k, side):
+            k %= 3
             x = self.inner[k][side]
             if self.reflect:
-                return (30//self.sizes[k])*sums[k] - 15*x
+                added = change.get((k, side), 0)*15**((t-2)//2)
+                return (30//self.sizes[k])*sums[k] - 15*x + added
             return 15*x
 
         # Both endpoints of the seam already have both totals.
@@ -133,9 +138,12 @@ class Corners:
         return pack(self.inner, (t-2)//2), (difference > 0) - (difference < 0)
 
 
-def settle(level, seed, *, reflect=True, memory=False, order=None):
+def settle(level, seed, *, reflect=True, memory=False, order=None, drives=None):
     near = network.levels()[level][0].across.tolist()
-    cells = [Corners(*wiring(near, h), reflect, memory) for h in range(len(near))]
+    if drives and not reflect:
+        raise ValueError("The controller requires reflection")
+    cells = [Corners(*wiring(near, h), reflect, memory, (drives or {}).get(h))
+             for h in range(len(near))]
     author = rule.writer(level, seed, None, "shared")
 
     def write(h, t, old, heard, peers):

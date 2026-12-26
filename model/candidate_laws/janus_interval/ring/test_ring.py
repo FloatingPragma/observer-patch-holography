@@ -11,7 +11,7 @@ import sympy as sp
 
 from ...janus_carry.trial import neighbours
 from ..turn import angles
-from . import law, memory, reader, trial
+from . import law, memory, reader, source, trial
 
 
 def angular_check(group):
@@ -164,3 +164,29 @@ def test_memory_records():
         angular_check(data[correct])
         assert data[correct][correct+"_excluded"] == 0 < data[correct][rival+"_excluded"]
         assert data[correct]["retain_excluded"] > 0
+
+
+def test_source_compensation():
+    # Kill the paths on their first return. Their convolution with all returns is exact.
+    first = [Fraction()]
+    alive = {0: Fraction(1)}
+    for t in range(1, 41):
+        moved = {}
+        for i, weight in alive.items():
+            for j in (i-1, i+1):
+                moved[j] = moved.get(j, 0)+weight/2
+        first.append(moved.pop(0, Fraction()))
+        alive = moved
+        assert first[t] == (0 if t % 2 else Fraction(comb(t, t//2), (t-1)*2**t))
+        assert memory.center([1]+[-x for x in first[1:]]) == 0
+
+
+def test_all_inputs():
+    data = source.collect()
+    assert data == json.loads(source.RECORD.read_text(encoding="utf-8"))
+    assert data["rank"] == 124 and data["links"] == 120
+    for arm, alternative in (("withdraw", "single"), ("single", "withdraw")):
+        stats = data[arm]
+        assert stats["means"] == 80*4*42
+        assert stats[arm+"_excluded"] == 0 < stats[alternative+"_excluded"]
+        assert stats["silent_excluded"] > 0 and stats["reversed_excluded"] > 0

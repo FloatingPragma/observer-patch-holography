@@ -6,6 +6,8 @@ This is an extension of the [shared hand in Janus Interval](../turn/SHARED.md). 
 
 [Plan](PLAN.md) · [Local operation](law.py) · [Reader](reader.py) · [Trials](trial.py) · [Receipts](results.json) · [Tests](test_ring.py)
 
+The [source experiment](SOURCE.md) identifies the response to changing a local report separately from the launch. The participants recover all 120 ring connections and predict 13,440 held totals.
+
 ## 1 · Substrate
 
 ### Why go beyond the shared hand?
