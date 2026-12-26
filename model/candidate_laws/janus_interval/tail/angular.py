@@ -34,6 +34,7 @@ def collect():
         raise RuntimeError("Enable assertions for settlement checks")
     near = neighbours(1)
     groups = {name: Counter() for name in ("short", "long", "frozen", "immediate")}
+    resolution = {label: Counter() for label in ("short", "long")}
     pages, journals = sha256(), sha256()
     for seed in range(FIRST, FIRST+COUNT):
         books = rule.settle(1, seed, None)
@@ -49,12 +50,19 @@ def collect():
             assert proposal[i] == (label == "short")
             angle = angular.observe(old.reply, entry.reply)
             groups[label][angle] += 1
+            # Retrospective audit. The original prediction used endpoints only.
+            p = angular.signed(old.reply[-1])
+            mid, end = map(angular.signed, entry.reply[:2])
+            audit = resolution[label]
+            audit["both_straight"] += p == mid == end
+            audit["first_opposite"] += angular.angle(p, mid) == "opposite"
+            audit["second_opposite"] += angular.angle(mid, end) == "opposite"
             for name, other in (("frozen", k >> i & 1), ("immediate", immediate[i])):
                 if proposal[i] != other:
                     groups[name][label+"_"+angle] += 1
         pages.update(encoded(books))
         journals.update(sha256(repr(books).encode("ascii")).digest())
-    return dict(first=FIRST, count=COUNT, groups=groups,
+    return dict(first=FIRST, count=COUNT, groups=groups, resolution=resolution,
                 pages=pages.hexdigest(), journals=journals.hexdigest())
 
 

@@ -59,6 +59,9 @@ def test_terminal_angles():
     results = angular.collect()
     assert results == json.loads(angular.RECORD.read_text(encoding="utf-8"))
     estimates = list(angular.estimates(results["groups"]))
+    for label, item in results["resolution"].items():
+        assert item["first_opposite"] == item["second_opposite"] == 0
+        assert results["groups"][label]["opposite"] > 0
     assert estimates[0][1] + estimates[1][1] == 96*48
     for label, n, value, error in estimates:
         target = {"short": 1/4, "long": 1/16}.get(label, 3/32)
