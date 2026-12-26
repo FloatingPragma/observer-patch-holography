@@ -25,7 +25,9 @@ def settle(level, seed, rule="scatter", mark=-2, order=0, *, negatives=None):
     if mark not in (-2, -1, 0, 1) or (rule != "scatter" and mark != -2):
         raise ValueError("Invalid preparation")
     if negatives is not None:
-        if rule == "free" or mark != -2 or level != 1 or any(k not in range(240) for k in negatives):
+        if rule == "free" or mark != -2 or level not in (0, 1):
+            raise ValueError("Invalid launch preparation")
+        if any(k not in range((60, 240)[level]) for k in negatives):
             raise ValueError("Invalid launch list")
     elif mark != -2:
         negatives = () if mark == -1 else (mark,)

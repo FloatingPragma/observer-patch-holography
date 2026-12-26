@@ -67,15 +67,15 @@ def scheduled(frames):
 
 
 def independent(task):
-    seed, rule, marks = task
-    books = law.settle(1, seed, rule, order=seed % 3, negatives=marks)
-    return trial.canonical(law.turn.record(1, books))
+    level, seed, rule, marks = task
+    books = law.settle(level, seed, rule, order=seed % 3, negatives=marks)
+    return trial.canonical(law.turn.record(level, books))
 
 
-def verified(kernel, rule, args, pool):
-    command = ["node", str(trial.HERE / "launch.mjs"), kernel, rule]
+def verified(kernel, rule, args, pool, level=1):
+    command = ["node", str(trial.HERE / "launch.mjs"), kernel, rule, str(level)]
     # Pass one small list of launch instructions to the Collider.
-    jobs = ((seed, rule, marks) for seed, marks in args)
+    jobs = ((level, seed, rule, marks) for seed, marks in args)
     with subprocess.Popen(command, stdout=subprocess.PIPE, stdin=subprocess.PIPE) as proc:
         proc.stdin.write(json.dumps(args).encode())
         proc.stdin.close()
@@ -85,7 +85,7 @@ def verified(kernel, rule, args, pool):
             if line != expected:
                 raise ValueError(f"Different journal for {seed=} {rule=}")
             data = json.loads(line)
-            reader.turn.validate(data, 1)
+            reader.turn.validate(data, level)
             yield line, data
         if proc.wait():
             raise ValueError("Collider run failed")

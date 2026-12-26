@@ -5,27 +5,7 @@ from itertools import product
 
 from ..janus import network
 from . import reader
-
-
-def _ring(near, h, k):
-    """Directed contacts on the positive-turn face from outgoing slot k."""
-    start = h, k
-    contacts = []
-    while True:
-        assert len(contacts) < 6
-        contacts.append(3*h+k)
-        j = near[h][k]
-        h, k = j, (near[j].index(h)+1) % 3
-        if (h, k) == start:
-            return tuple(contacts)
-
-
-def witness(near, h, j):
-    """Negative opening y slots, numbered 3*home+slot. Both hidden signs are +."""
-    a = _ring(near, h, (near[h].index(j)-1) % 3)
-    b = _ring(near, j, (near[j].index(h)-1) % 3)
-    assert len({k//3 for k in a+b}) == len(a+b)
-    return tuple(sorted(a+b))
+from .panels import ring, witness
 
 
 def test_every_hidden_contact():
@@ -59,7 +39,7 @@ def test_minimum_cover():
     independent = {1, 2, 7, 9, 10, 12, 17, 18}
     for level in (0, 1):
         near = network.levels()[level][0].across.tolist()
-        rings = {frozenset(_ring(near, h, k)) for h in range(len(near)) for k in range(3)}
+        rings = {frozenset(ring(near, h, k)) for h in range(len(near)) for k in range(3)}
         pentagons = [ring for ring in rings if len(ring) == 5]
         uses = Counter(tuple(sorted((e//3, near[e//3][e % 3])))
                        for ring in pentagons for e in ring)
