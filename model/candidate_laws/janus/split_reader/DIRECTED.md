@@ -44,3 +44,32 @@ $$
 $$
 
 Use count weights for pooling. Exclude an alternative only if at least one of its specified contrasts misses its prediction. Report misses for the original prediction as well. This bound conditions on the requests and assumes independent ideal trials across authors and releases. Overlap between intervals requires no independence. Fixed seeds test a replay. Agreement cannot establish exact equality or select between different samplers with the same response distribution.
+
+## Can an actual probe give the unequal replies?
+
+Yes. The skew term has zero diagonal and entries of magnitude at most $1/5$. To check the bound, use $Q_{ii}=1/2$ and $|Q_{ij}|=1/(2\sqrt5)$ off the diagonal. The entry at $a,b$ is $1/4-1/20$. Every other off-diagonal entry apart from its reverse contains at most one diagonal factor. Thus $T$ has the signs of $H$. Every column belongs to the range of $Q$, so $HT=(1+\sqrt5)T$.
+
+For a representative request $j$, take the axis probabilities $p=|T_{\cdot j}|/(1+\sqrt5)$ and split them equally between opposite poles. Then $HD_jp=T_{\cdot j}$. The $j$ entry is both the sum of the probabilities and one. For the opposite request keep the probabilities and reverse the signs of the means. This gives a normalized cancellation fixed point for each request. The [checks](test_directed.py) sum the pole probabilities in both signed orders for all 144 pairs. The alternative separates the fixed point condition from the reciprocity premise.
+
+## What the two homes received
+
+The [81,920 comparisons](directed.json) cover every ordered pair, with 503 to 642 readings per pair across releases. Each row gives $i,j,n,\sum R,\sum B,\sum Y$ in order. The SHA-256 covers the complete series of book lines with one line feed after each. All 734 intervals contain the cancellation predictions.
+
+| Previous axis to current axis | Signed sum / count | Simultaneous interval | Skew prediction |
+|---|---:|---:|---:|
+| 5 to 8 | −1012 / 2322 | [−0.5300, −0.3417] | −0.2472 |
+| 8 to 5 | −1044 / 2330 | [−0.5420, −0.3541] | −0.6472 |
+
+Both orders exclude the specified skew. The twelve current-request means of $Y$ range from −0.0150 to 0.0238 with half-widths below 0.0555. Each excludes the aligned-pole bias of 0.3090. Across the two panels the aligned axis estimates range from 0.2827 to 0.3484 and the others from 0.0823 to 0.1928. The 144 estimated opposite-pole differences range from −0.0911 to 0.0681 with half-widths below 0.1192. Smaller biases and departures from reciprocity remain possible. The estimates use the assumed Janus sign comparison. They give no independent physical calibration of its axes.
+
+## Replay
+
+From the repository root, set `KERNEL` as in the [book replay](README.md#replay). The report prints the mean, half-width, prediction and any alternative for every interval.
+
+~~~sh
+d=model/candidate_laws/janus/split_reader
+m=model.candidate_laws.janus.split_reader
+node "$d/books.mjs" "$KERNEL" 44091000 1024 full | python -m "$m.directed" | diff "$d/directed.json" -
+python -m "$m.directed" --report
+python -m pytest -q "$d/test_directed.py"
+~~~
