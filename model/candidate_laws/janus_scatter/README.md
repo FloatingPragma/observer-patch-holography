@@ -59,6 +59,13 @@ A [remote preparation](ORDER.md) reverses the order of two returns at home 0. Th
 
 The returns count exchanges. A rule in which every comparison takes the same duration and one with longer waits at particular homes can leave these books identical. Independent clocks, physical ranges, propagation in a reconstructed field and stable particle identity are open.
 
+## What independent groups can infer
+
+* Two [disjoint groups](PANELS.md) can locate three later reports and often predict a varying counter without seeing its owner's book. The reports fix receipt order. They do not calibrate elapsed time.
+* Some openings are [indistinguishable](BLIND.md) to readers limited to signs addressed to them. Two groups outside the hidden contacts still [distinguish four common preparations](PHASE.md) using the directions in fresh answers.
+* The [entropy of the restricted records](INFORMATION.md) follows by counting compatible histories. On 20 homes one change of preparation gives [opposite entropy derivatives](RESPONSE.md) for the two groups.
+* A peer can repeat a transmitted verdict perfectly. The [second reply](SHARP.md) excludes interpreting that repeat as direct Lüders transfer of the same linear port effects. The peer uses the received answer as a new input.
+
 ## Replay
 
 Set `KERNEL` to the [Collider kernel directory](https://github.com/muellerberndt/large-defect-collider/tree/90b2466781e78db6ae7ede7be553e1c8151d2940/docs/kernel). The [extension](collider.mjs) uses the [Turn service](../janus_turn/collider.mjs) and its [verified kernels](../janus/pinned.mjs). From the repository root run
