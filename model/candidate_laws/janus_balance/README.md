@@ -6,6 +6,8 @@ Janus Balance is a separate experimental law. It changes how a private compariso
 
 [Plan](PLAN.md) · [Derivation](DERIVATION.md) · [Scorecard](SCORECARD.md) · [Two detector clocks](CLOCK.md) · [Run the tests](#replay)
 
+A [two-input detector](JOINT.md) uses at most three private signs to answer one joint question. One sign from each port cannot match this response. The two directions supplied after the answer can repeat the label with probability at most one half.
+
 ## 1 · What changes at the home
 
 A peer asks a question. Inside the home a private draw chooses one of six axes and assigns one outlet for each sign. The home compares its retained direction once with that axis. It uses the matching outlet, reports two signs on the selected port and receives their product from the peer. Neither the unselected label nor the private axis travels. The home keeps the signed port as its next input. Its journal retains every earlier answer.
