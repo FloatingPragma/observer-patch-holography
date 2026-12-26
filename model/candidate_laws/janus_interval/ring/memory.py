@@ -22,6 +22,7 @@ def score(near, atlas, books, mode, stats):
     first = reader.initial(near, rings, [reader.launch(log) for log in books])
     later = reader.forecast(faces, first, 5, "wave")[1:]
     positions = list(zip(*later, strict=True))
+    measured = {}
     for h, log in enumerate(books):
         ids = [index[h, j] for j in near[h]]
         slots = reader.slots(near, h, [len(rings[f]) for f in ids])
@@ -32,6 +33,7 @@ def score(near, atlas, books, mode, stats):
             for k, x in enumerate(reader.measure(log, t, slots)):
                 bins[k] = law.split(bins[k], x)
                 assert bins[k][length] == center(positions[ids[k]][:length])
+                measured[ids[k], length] = bins[k][length]
                 stats["places"] += 1
             if t not in (8, 10):
                 continue
@@ -48,6 +50,9 @@ def score(near, atlas, books, mode, stats):
                 stats[name+"_excluded"] += not allowed
                 if name == mode:
                     assert allowed
+    for f, row in enumerate(faces):
+        assert measured[f, 4]+measured[f, 2]/2 == sum(
+            2*measured[g, 3]-measured[g, 1] for g in row)/len(row)
 
 
 def collect():

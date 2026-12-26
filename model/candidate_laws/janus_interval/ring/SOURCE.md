@@ -6,6 +6,8 @@ This is a controlled extension of the [ring experiment](README.md) in Janus Inte
 
 [Plan](SOURCE_PLAN.md) · [Local switches and inference](source.py) · [Records](source.json) · [Checks](test_ring.py)
 
+The [positivity test](ORDER.md) rules out using the compensated response as the commutator with one earlier source, even at arbitrarily small nonzero gain.
+
 ## 1 · Substrate
 
 ### One author and two contacts

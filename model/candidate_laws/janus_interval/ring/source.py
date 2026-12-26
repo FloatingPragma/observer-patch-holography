@@ -86,6 +86,21 @@ def read(near, atlas, books, h, k):
     return sign, data, [[int(measured[f][s]) for f in range(len(rings))] for s in range(4)]
 
 
+def zero_variance(faces, data, stored):
+    """Return n times the fourth-comparison constraint, in whole report units."""
+    n = len(faces)
+    outgoing, incoming, marks = data[:n], data[n:2*n-1], data[2*n-1:]
+    first = incoming+[sum(outgoing)-sum(incoming)]
+    drive = marks+[-sum(marks)]
+    second, third, fourth = stored[:3]
+    witness = []
+    for i, row in enumerate(faces):
+        value = fourth[i]+Fraction(second[i], 2)
+        value += sum(Fraction(UNIT*first[j]-2*third[j], len(faces[j])) for j in row)
+        witness.append(value/UNIT)
+    return witness, drive
+
+
 def responses(faces):
     """Impulse at each ring. Columns give the total observed at each destination."""
     degree = np.array(list(map(len, faces)))
@@ -173,6 +188,7 @@ def collect():
     inputs, outputs = [], []
     pages, payloads, journals = sha256(), sha256(), sha256()
     controls = Counter()
+    witness = Counter()
     held = {"withdraw": Counter(), "single": Counter()}
     for i in range(320):
         seed = 14900000+i if i < 240 else 14900300+i-240
@@ -187,6 +203,9 @@ def collect():
         journals.update(sha256(repr(books).encode("ascii")).digest())
         sign, x, y = read(near, atlas, books, h, k)
         work(near, books, h, k, sign, remove, controls)
+        observed, difference = zero_variance(atlas[1], x, y)
+        assert observed == [-v*remove for v in difference]
+        witness["compensated" if remove else "single"] += sum(bool(v) for v in observed)
         if i < 160:
             inputs.append(x)
             outputs.append(y)
@@ -195,7 +214,7 @@ def collect():
             continue
         predict(near, atlas, books, x, y, coefficients, remove, held["withdraw" if remove else "single"])
     graph = infer(coefficients[:, :, 1-len(atlas[1]):])
-    return dict(held, rank=coefficients.shape[2], links=sum(map(len, graph))//2,
+    return dict(held, rank=coefficients.shape[2], links=sum(map(len, graph))//2, nonzero=witness,
                 pages=pages.hexdigest(), traffic=payloads.hexdigest(),
                 work=[[t, sign, count] for (t, sign), count in sorted(controls.items())],
                 journals=journals.hexdigest())
