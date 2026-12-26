@@ -16,7 +16,7 @@ const sign = (p,w) => w === 1 ? p : OPP[p];
 const retained = page => sign(page[1],page[3]);
 const product = (data,h) => at(data,h,0)[0]*at(data,h,1)[0]*at(data,h,2)[0];
 const bit = h => 1n << BigInt(h);
-const hash = sha();
+let hash = sha();
 
 // The first oriented face (0,1,2) has executable labels (0,1,7).
 const generator = TURNS.find(g => g[0]===0 && g[1]===7);
@@ -90,3 +90,14 @@ for (let i=0; i<8; i++) {
 }
 assert.equal(hash.digest("hex"),saved.pages);
 console.log("Fixed questions",saved.count,"authored streams checked");
+
+const transfer = JSON.parse(readFileSync(new URL("transfer.json",import.meta.url),"utf8"));
+const triple = 0x1b272eb427b42de42dd1n;
+hash = sha();
+for (let seed=14883000; seed<14883072; seed++) {
+  for (const x of [0x1e242e4e24ee2eb4ed2bn,0x563cb2ec49ada29d4363n,triple,triple^bit(32)]) {
+    replay(seed,x);
+  }
+}
+assert.equal(hash.digest("hex"),transfer.pages);
+console.log("Shared receipts",4*transfer.repetitions,"authored streams checked");

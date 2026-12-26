@@ -18,6 +18,8 @@ An [exact bound on a contact](clearance/README.md) shows why a changing delay ne
 
 An alternative [contact with memory](tail/README.md) keeps the first response and changes the next one. On eighty homes four observers suffice to predict the pattern of questions from a single passive release. Three cannot guarantee it with the same readings. Two disjoint groups predicted the distribution of 4,608 later turns at other homes. The chart and the relation between the products and settings are supplied.
 
+A [test with fixed questions](turn/README.md) changes the retained direction instead. Both groups recover the same opening up to a common reversal on eight preparations. Angular readings at two homes give [three rates](turn/TRANSFER.md) on shared arrivals. In a fourth preparation a constant rate predicts thirty actions by the tenth mark. The observer counts twenty-six.
+
 [Design](DERIVATION.md) · [Plan](PLAN.md) · [Readings](results.json) · [Blind test](LOCATION.md) · [Scorecard](SCORECARD.md) · [Replay](#replay)
 
 ## 1 · What the homes do
