@@ -54,6 +54,19 @@ def terminal(port, weak, clock, q):
     return coin(law.inner(v, law.direction(q)))
 
 
+@cache
+def reverse_question(port, weak, clock, y):
+    v = continuation(port, weak, clock)
+    return coin(WEAK*law.inner(law.M, v)-y*CLOCK*BIAS)
+
+
+@cache
+def reverse_return(port, weak, clock, y, label):
+    v = continuation(port, weak, clock)
+    end = update(v, label*WEAK, -y*label*CLOCK, False)
+    return coin(law.inner(end, law.direction(port)))
+
+
 def settle(level, seed, order=0, *, flip=None, reverse=False, flip_reverse=None):
     """Intervene on one choice (author, partner) at its own decision point."""
     if flip_reverse is not None and not reverse:
@@ -102,14 +115,12 @@ def settle(level, seed, order=0, *, flip=None, reverse=False, flip_reverse=None)
             y = 2*rng.getrandbits(1)-1
             if flip_reverse == (h, j):
                 y = -y
-            v = continuation(port, *retained[h, j])
-            mean = WEAK*law.inner(law.M, v)-y*CLOCK*BIAS
-            label = sign_channel.draw(coin(mean), rng)
-            retained[h, j] = update(v, label*WEAK, -y*label*CLOCK, False)
+            rule = reverse_question(port, *retained[h, j], y)
+            label = sign_channel.draw(rule, rng)
+            retained[h, j] = reverse_return(port, *retained[h, j], y, label)
             return product(int(y > 0), label)
         if reverse and r == 5:
-            v = retained.pop((h, j))
-            rule = coin(law.inner(v, law.direction(port)))
+            rule = retained.pop((h, j))
             return product(port, sign_channel.draw(rule, rng))
         if r == 4:
             q = rng.choice((1, 11))
