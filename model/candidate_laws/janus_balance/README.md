@@ -74,7 +74,7 @@ All matched residuals pass in both archived campaigns.
 
 [The two-question witness](MODULAR.md) separates a change of detector axis from fewer triggering events. The invariant part of a measured question supplies a full-rank reference with a calculable modular step. [Three marked round trips](RELAY.md) test affine clock transfer and recover a deliberate wait at the relay. The rest of the delivery still combines travel and processing. A [reversal](REVERSAL.md) excludes every joint reference with two unbiased ends in the tested two-qubit description. Keeping one sign gives a compatible reference after pooling the reset label. [Retaining the label](TAG.md) breaks stationarity. Reusing an existing private comparison restores it on the second input. The [bias bound](RATE.md) excludes a common principal step for the original two hands with ordinary resets. A shorter second hand allows a calibrated step. The physical clock of an observer remains open.
 
-The [joint test](PAIR.md) uses existing opening comparisons to prepare two hands at once. A three-pair control has identical single-hand responses but fails a held-out comparison of their product. Four direction pairs suffice for the undiluted stationary reference. Its principal rates still disagree.
+The [joint test](PAIR.md) uses existing opening comparisons to prepare two hands at once. A three-pair control has identical single-hand responses but fails a held-out comparison of their product. Four direction pairs suffice for the undiluted stationary reference. Its principal rates still disagree. [Exhausting the opening choices](ROUTING.md) rules out exact agreement at the first principal step for both shortest second hands.
 
 ## Can the same correction carry an unknown input?
 
