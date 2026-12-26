@@ -14,6 +14,9 @@ at a previous answer and one looking forward to the next request.
 
 ## What the observers can check
 
+* **When to answer.** The [two-book test](STOPPED.md) bounds every local
+  stopping rule with private settings on the ordinary preparation. On 512 trials
+  one extra entry lets a reader recover the other setting and score four.
 * **A prediction for both reports.** For input direction p and request q,
   the probability of disagreement is $(1-p\cdot q)/2$. Even knowing both
   signs, the observer cannot distinguish two preparations with the same

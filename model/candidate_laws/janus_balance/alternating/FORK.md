@@ -8,6 +8,8 @@ Experimental Janus Balance. Janus is the reference candidate and the final law i
 
 A [reverse comparison](RETURN_CHOICE.md) replaces the vector assumption in one exclusion with a test on the earlier pair of signs. It also gives an explicit rival when only the separate signs can be checked.
 
+The [stopped-book bound](../../janus/STOPPED.md) tests a different escape on ordinary Janus. It lets both homes choose when to answer. Its setting privacy condition fails here because the neighbour actually sends the choice.
+
 ## 1 · What is still open when the request arrives?
 
 Use each directed contact once, including 0 to 1 on the 20-home sphere. Both directions follow the same rule with their own draws. Positions refer to a home's local book.
