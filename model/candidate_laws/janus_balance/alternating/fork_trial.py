@@ -40,7 +40,9 @@ def final_rule(port, weak, clock, q):
     return rule((base+weak*left+clock*right)/(1+weak*m+clock*(5+ROOT)/10))
 
 
-def replay(level, seed, near, end):
+def replay(level, seed, near, end, *, prefix=False):
+    if prefix:
+        end = 3
     rows = {(h, r): [None]*3 for h in range(len(near)) for r in range(end+1)}
     bias, m = (5+ROOT)/10, moments(4, 1)[0]
     for h, row in enumerate(near):
@@ -68,6 +70,10 @@ def replay(level, seed, near, end):
                 weak, clock = (label, 0) if ask else (0, label)
             x = 2*rng.getrandbits(1)-1
             words.append((x, 0, x*label, label))
+            if prefix:
+                for r, word in enumerate(words):
+                    rows[h, r][k] = word
+                continue
             rng = source(4)
             q = (1, 11)[rng.randrange(2)]
             w = trial.product(final_rule(4, weak, clock, q), rng)

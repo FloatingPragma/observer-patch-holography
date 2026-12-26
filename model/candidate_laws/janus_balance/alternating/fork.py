@@ -21,9 +21,12 @@ def coin(mean):
 @cache
 def continuation(port, weak, clock):
     """Signed weights (0 if unused) for the two readings on one response."""
-    v = law.direction(port)
+    return update(law.direction(port), weak, clock, True)
+
+
+def update(v, weak, clock, forward):
     a = 1+weak*law.inner(law.M, v)+clock*BIAS
-    moved = law.transport(v, True)
+    moved = law.transport(v, forward)
     base = law.mix(1+clock, moved, -2*clock*(1-waiting.RATE), v)
     inverse = Q(1)/a
     return law.mix(inverse, base, inverse*weak, law.M)
@@ -51,8 +54,10 @@ def terminal(port, weak, clock, q):
     return coin(law.inner(v, law.direction(q)))
 
 
-def settle(level, seed, order=0, *, flip=None):
-    """Flip only one indexed selector (author, partner) for the intervention audit."""
+def settle(level, seed, order=0, *, flip=None, reverse=False, flip_reverse=None):
+    """Intervene on one choice (author, partner) at its own decision point."""
+    if flip_reverse is not None and not reverse:
+        raise ValueError("No second comparison")
     near = network.levels()[level][0].across.tolist()
     back = [{j: near[j].index(h) for j in row} for h, row in enumerate(near)]
     openings, pending, retained = {}, {}, {}
@@ -93,6 +98,19 @@ def settle(level, seed, order=0, *, flip=None):
                 label = sign_channel.draw(coin(opening_mean(port) if weak else BIAS), rng)
                 retained[h, j] = (Q(label), Q()) if weak else (Q(), Q(label))
             return product(0, label)
+        if reverse and r == 4:
+            y = 2*rng.getrandbits(1)-1
+            if flip_reverse == (h, j):
+                y = -y
+            v = continuation(port, *retained[h, j])
+            mean = WEAK*law.inner(law.M, v)-y*CLOCK*BIAS
+            label = sign_channel.draw(coin(mean), rng)
+            retained[h, j] = update(v, label*WEAK, -y*label*CLOCK, False)
+            return product(int(y > 0), label)
+        if reverse and r == 5:
+            v = retained.pop((h, j))
+            rule = coin(law.inner(v, law.direction(port)))
+            return product(port, sign_channel.draw(rule, rng))
         if r == 4:
             q = rng.choice((1, 11))
             rule = terminal(port, *retained.pop((h, j)), q)
