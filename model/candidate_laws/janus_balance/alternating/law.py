@@ -81,12 +81,12 @@ def decision(record, request):
     return sign_channel.compile_reply((1+y)/2, limit=13 if record.sharp else 2)
 
 
-def exchange(level, seed, h, r, peer, record):
+def exchange(level, seed, h, r, peer, record, *, pulse=None):
     send = network.transmit
     rng = Random(f"Janus alternating/{level}/{seed}/{h}/{r}")
     request = (rng.randrange(12), 1) if record.sharp else law.JOINT
     code = send(level, peer, h, request)
-    x = 2*rng.getrandbits(1)-1
+    x = 2*rng.getrandbits(1)-1 if pulse is None else pulse
     w = sign_channel.draw(decision(record, code), rng)
     q = code[0]
     i, a = send(level, h, peer, (q, x))

@@ -56,7 +56,7 @@ def periods(level, fixed):
     return dict(result)
 
 
-def inspect(level, seed, books):
+def inspect(level, seed, books, *, pulses=None):
     """Walk every opening forward, reconstructing all packets before checking copies."""
     near, distances, end = audit.shells(level)
     trace = {}
@@ -69,7 +69,10 @@ def inspect(level, seed, books):
                 slot = near[h].index(j)
                 rng = Random(f"Janus alternating/{level}/{seed}/{h}/{r}/{slot}")
                 q = rng.randrange(12) if sharp else 0
-                x = 1 if rng.getrandbits(1) else -1
+                if pulses is not None and r:
+                    x = pulses[h, r][slot]
+                else:
+                    x = 1 if rng.getrandbits(1) else -1
                 w = trial.product(trial.probabilities(v, sharp, q), rng)
                 reply = j, (q, 1 if sharp else -1), (x, q, x*w, w)
                 sense = 1 if r % 2 == 0 else -1

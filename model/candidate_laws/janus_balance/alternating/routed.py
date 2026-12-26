@@ -1,5 +1,7 @@
 """Continue each incoming report, turning by its next orientation."""
 
+from math import prod
+from random import Random
 from typing import NamedTuple
 
 from ...janus import network
@@ -36,9 +38,21 @@ def relay(level, j, h, word):
                         balance.relay(level, j, h, p.reply)) for p in word)
 
 
-def settle(level, seed, order=0):
+def comparison(word, peer):
+    return prod(p.reply.page.x for p in word if p.reply.peer != peer)
+
+
+def pulses(level, seed, h, r, earlier, heard, neighbours):
+    inputs = [comparison(heard[j], h) for j in neighbours]
+    flip = 2*Random(f"Janus comparisons/{level}/{seed}/{h}/{r}").getrandbits(1)-1
+    return [flip * inputs[i-2] * inputs[i-1] * (comparison(earlier, j) if earlier else 1)
+            for i, j in enumerate(neighbours)]
+
+
+def settle(level, seed, order=0, *, paired=False):
     if level not in (0, 1):
         raise ValueError("Unregistered chart")
+    previous = {}
 
     def write(h, r, old, heard, neighbours):
         if old is None:
@@ -51,8 +65,12 @@ def settle(level, seed, order=0):
                 if pending[slot] is not None:
                     raise ValueError("Two input histories would use the same gateway")
                 pending[slot] = continue_report(packet)
+        first = [None]*3
+        if paired and old is not None:
+            first = pulses(level, seed, h, r, previous.get(h), heard, neighbours)
+            previous[h] = old
         return tuple(pack(record, law.exchange(level, seed, h, f"{r}/{slot}",
-                                              neighbours[slot], record))
+                                              neighbours[slot], record, pulse=first[slot]))
                      for slot, record in enumerate(pending))
 
     return settle_pages(level, order, write, relay)
