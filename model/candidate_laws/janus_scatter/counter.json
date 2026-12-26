@@ -1,0 +1,67 @@
+[
+  {
+    "rule": "scatter",
+    "first": 44240000,
+    "count": 256,
+    "digest": "25042f4516447ab217d362659a79e966351ab58dd9db38518b7ddfb1caf0ece7",
+    "groups": [
+      [
+        {
+          "pairs_1": 254,
+          "matches_1": 255,
+          "unique_nonaffine": 189,
+          "pairs_2": 2,
+          "matches_2": 1
+        },
+        {
+          "no_frame": 256
+        }
+      ],
+      [
+        {
+          "pairs_1": 248,
+          "matches_1": 253,
+          "unique_nonaffine": 197,
+          "pairs_2": 7,
+          "matches_2": 3,
+          "pairs_3": 1
+        },
+        {
+          "no_frame": 256
+        }
+      ]
+    ]
+  },
+  {
+    "rule": "fixed",
+    "first": 44240000,
+    "count": 256,
+    "digest": "9a8553dba08bc856829eb24a09fdc3d485df388589e7d5d615fabcc42f131737",
+    "groups": [
+      [
+        {
+          "pairs_1": 251,
+          "matches_1": 251,
+          "unique_nonaffine": 213,
+          "pairs_2": 5,
+          "matches_2": 5
+        },
+        {
+          "no_frame": 256
+        }
+      ],
+      [
+        {
+          "pairs_1": 251,
+          "matches_1": 251,
+          "unique_nonaffine": 202,
+          "pairs_2": 5,
+          "matches_2": 5
+        },
+        {
+          "no_frame": 256
+        }
+      ]
+    ]
+  }
+]

@@ -90,6 +90,7 @@ def compare(data, rule, counts):
     edges, fixed = reader.wiring(near), rule == "fixed"
     end = len(books[0])-1
     groups = panels.groups(len(near))
+    lists = []
     for i, group in enumerate(groups):
         peer = groups[1-i]
         # Forecast before consulting the peer, the appointments or the answer.
@@ -97,6 +98,7 @@ def compare(data, rule, counts):
         short = {h: rows[:3] for h, rows in observations.items()}
         first = set(panels.recover(near, short, fixed))
         full = set(panels.recover(near, observations, fixed))
+        lists.append(full)
         futures = forecast(full, edges, peer, fixed, end)
         finals = {future[-1] for future in futures}
 
@@ -110,17 +112,21 @@ def compare(data, rule, counts):
         tally["finals"][len(finals)] += 1
         if end == 12:
             transfer(tally, futures, *appointments(books, edges, peer))
+    if lists[0] & lists[1] != {truth}:
+        raise ValueError("Joint histories disagree")
+    return all(len(frames) == 1 for frames in lists)
 
 
 def experiment(kernel, pool, level, first, count, rule):
     args = [(seed, None) for seed in range(first, first+count)]
     digest = sha256()
+    both = 0
     counts = [defaultdict(Counter) for _ in range(2)]
     for line, data in order.verified(kernel, rule, args, pool, level):
         digest.update(line)
-        compare(data, rule, counts)
+        both += compare(data, rule, counts)
     return dict(level=level, first=first, count=count, rule=rule, digest=digest.hexdigest(),
-                groups=[{k: sorted(v.items()) for k, v in totals.items()} for totals in counts])
+                both=both, groups=[{k: sorted(v.items()) for k, v in totals.items()} for totals in counts])
 
 
 def twins(kernel, pool, level):
