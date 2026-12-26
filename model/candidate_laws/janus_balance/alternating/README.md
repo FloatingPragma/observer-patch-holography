@@ -4,6 +4,8 @@
 
 [Plan](PLAN.md) · [Derivation](PROOF.md) · [Service](law.py) · [Readers and audit](trial.py) · [Counts](counts.json) · [Checks](test_alternating.py)
 
+The [routed variant](ROUTED.md) removes the supplied matching. A second-page sign predicts a later comparison four contacts away. Repeated sharp questions also impose a bound on how long an input distinction can last.
+
 Experimental variant of Janus Balance. Janus is the reference candidate and the final law is unknown. This is a new local instrument for OPH-03 through OPH-05. The [ordinary service](../FRESH.md) still fails the fresh comparison.
 
 ## 1 · What crosses
