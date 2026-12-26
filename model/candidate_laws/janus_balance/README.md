@@ -6,6 +6,16 @@ Janus Balance is a separate experimental law. It changes how a private compariso
 
 [Plan](PLAN.md) · [Derivation](DERIVATION.md) · [Scorecard](SCORECARD.md) · [Two detector clocks](CLOCK.md) · [Run the tests](#replay)
 
+**How far does a change of question reach?** The [two-contact test](PATH.md) predicts an endpoint score of −.5236. The 80-home result was −.5215, falling to +.0020 when the middle home ignored the sender. The [spectral bound](SUPPORT.md) explains why that generator cannot extend unchanged to three contacts. The [pair calibration](RING.md) and its [controls](CONTACT.md) distinguish the measured response from a claim of free evolution.
+
+A [two-input detector](JOINT.md) uses at most three private signs to answer one joint question. One sign from each port cannot match this response. The two directions supplied after the answer can repeat the label with probability at most one half. A [retained turn](RELATION.md) lets the home repeat a label, change the joint question and predict two later sharp signs. A [grouped question](GROUP.md) tests whether the home can retain the distinction that the peer never asked it to report.
+
+The [four-home comparison](FOUR.md) uses the same calibration on three contacts with a [different generator](FOUR_PROOF.md). The remote score was −.4560 against a forecast of −.4736. A control kept the signal with a different joint reference whose own prediction had the opposite sign. The joint record detects that failure even though the separate readings cannot.
+
+The [three-neighbour test](TRIVALENT.md) rules out putting the same log coefficient on all contacts at once with orthogonal axes and one local response vector per home. Even arbitrary correlations between the private inputs leave the predicted agreement too low.
+
+The [five-home comparison](FIVE.md) prepares four equal contact terms by sending two reports before the probes. The [memory bound](MEMORY.md) explains why independent contact sources alone must fail here, even with arbitrarily many private alternatives.
+
 ## 1 · What changes at the home
 
 A peer asks a question. Inside the home a private draw chooses one of six axes and assigns one outlet for each sign. The home compares its retained direction once with that axis. It uses the matching outlet, reports two signs on the selected port and receives their product from the peer. Neither the unselected label nor the private axis travels. The home keeps the signed port as its next input. Its journal retains every earlier answer.
@@ -70,7 +80,19 @@ All matched residuals pass in both archived campaigns.
 
 [Two words of the same changes](CLOCK.md) give two oscillating responses to negative decisions arriving from a neighbour. Their frequency ratio is irrational. From fresh replies the source can recover the distribution of its decision counts under a common count assumption. Even all mixed comparisons admit an alternative with differing counts on $569/2625$ of trials. A separate comparison at equal frequency rejects that alternative. Stretching the waits leaves both tests unchanged.
 
-[The two-question witness](MODULAR.md) separates a change of detector axis from fewer triggering events. The invariant part of a measured question supplies a full-rank reference with a calculable modular step. [Three marked round trips](RELAY.md) test affine clock transfer and recover a deliberate wait at the relay. The rest of the delivery still combines travel and processing. The physical clock of an observer remains open.
+[The two-question witness](MODULAR.md) separates a change of detector axis from fewer triggering events. The invariant part of a measured question supplies a full-rank reference with a calculable modular step. [Three marked round trips](RELAY.md) test affine clock transfer and recover a deliberate wait at the relay. The rest of the delivery still combines travel and processing. A [reversal](REVERSAL.md) excludes every joint reference with two unbiased ends in the tested two-qubit description. Keeping one sign gives a compatible reference after pooling the reset label. [Retaining the label](TAG.md) breaks stationarity. Reusing an existing private comparison restores it on the second input. The [bias bound](RATE.md) excludes a common principal step for the original two hands with ordinary resets. A shorter second hand allows a calibrated step. The physical clock of an observer remains open.
+
+The [joint test](PAIR.md) uses existing opening comparisons to prepare two hands at once. A three-pair control has identical single-hand responses but fails a held-out comparison of their product. Four direction pairs suffice for the undiluted stationary reference. Its principal rates still disagree. [Exhausting the opening choices](ROUTING.md) rules out exact agreement at the first principal step for both shortest second hands.
+
+The [agreement clock](ODDS.md) keeps the independent reset and changes how questions move. Two neighbours record the same advances. A calibration on ordinary signs and the first hand predicts the other hand after a change of preparation. The linear rival misses the reserved reading. The supplied event rule leaves the duration of a silent wait unknown.
+
+A [second direction](QUADRATURE.md) distinguishes a reversed hand that gives exactly the same public records in distribution on the original questions. Both directions together bound half-step errors under a common elapsed parameter on a fixed range.
+
+For [two homes with flat local references](CONTACT.md), fully recording messages between independent private sources obstructs a joint modular interaction. Sharing one orientation overcomes that restriction. The interval for one native turn then fails to transfer across preparations.
+
+A [five-place ring](RING.md) gives one interval across an entire family of recorded comparisons on the same opening. Both neighbours distinguish all five positions. The journal also distinguishes two references that the ring cannot tell apart.
+
+The [two-contact experiment](PATH.md) uses the same interval on a middle home with two different comparison axes. A sum of commuting contact terms cannot produce this response. The near end depends on the far answer by the predicted amount under the stated sequence of probes. Free propagation is still open.
 
 ## Can the same correction carry an unknown input?
 
@@ -78,7 +100,7 @@ All matched residuals pass in both archived campaigns.
 
 ## What remains open
 
-The [proof](DERIVATION.md#2b--the-event-algebra-on-a-fresh-input) addresses equal effects and disjoint events on one fresh input. Exact executable settings use rational combinations of one and $\sqrt5$. Extending the probability functional to real settings does not construct an arbitrary real detector. The joint question resets its input. It leaves no evidence of coherent memory in a degenerate outcome. A classical private comparison reproduces these experiments. Demonstrate how the apparatus, the reference and the two operational requirements follow from the repair itself. Test which comparisons are possible on composite inputs. Proper time, spatial depth, gravity, particle identity and rest energy remain open.
+The [proof](DERIVATION.md#2b--the-event-algebra-on-a-fresh-input) addresses equal effects and disjoint events on one fresh input. The original menus use rational combinations of one and $\sqrt5$. The [agreement clock](ODDS.md) additionally uses certified interval comparisons. Extending the probability functional to real settings does not construct an arbitrary real detector. The joint question resets its input. It leaves no evidence of coherent memory in a degenerate outcome. A classical private comparison reproduces these experiments. Demonstrate how the apparatus, the reference and the two operational requirements follow from the repair itself. Test which comparisons are possible on composite inputs. Proper time, spatial depth, gravity, particle identity and rest energy remain open.
 
 ## Replay
 
@@ -88,4 +110,4 @@ From the repository root in the model environment run
 python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_balance
 ```
 
-The tests regenerate five initial receipts, [two detector comparisons](CLOCK.md), [the modular witness](MODULAR.md), [two sets of relay books](RELAY.md) and [the transfer comparison](TRANSFER.md). The exact receipt writes $(a+b\sqrt5)/d$ as $[a,b,d]$. The four initial book receipts include the native atlas SHA-256, first seed, block length and SHA-256 of the concatenated binary book digests in seed order. The [preparations](PLAN.md), [requests and seed order](erasure.py), [complete service](law.py) and [book digest](../janus_exchange/audit.py) specify the replay. The group sizes in the erasure runs apply to ports $(0,4,8,2)$ and $(3,7,11,1)$, independently shuffled per book. All observations refer to this experimental law.
+The tests regenerate five initial receipts, [two detector comparisons](CLOCK.md), [the modular witness](MODULAR.md), [two sets of relay books](RELAY.md), [the transfer comparison](TRANSFER.md), [the joint reply](JOINT.md) and [the retained turn](RELATION.md). They also replay [the grouped comparison](GROUP.md) from [six calibrations](SIX.md) and check [the order of the clock changes](REVERSAL.md). The [pair](PAIR.md), [agreement](ODDS.md), [orientation](QUADRATURE.md), [contact](CONTACT.md), [ring](RING.md) and [path](PATH.md) experiments include their own receipts and controls. The exact receipt writes $(a+b\sqrt5)/d$ as $[a,b,d]$. The four initial book receipts include the native atlas SHA-256, first seed, block length and SHA-256 of the concatenated binary book digests in seed order. The [preparations](PLAN.md), [requests and seed order](erasure.py), [complete service](law.py) and [book digest](../janus_exchange/audit.py) specify the replay. The group sizes in the erasure runs apply to ports $(0,4,8,2)$ and $(3,7,11,1)$, independently shuffled per book. All observations refer to this experimental law.
