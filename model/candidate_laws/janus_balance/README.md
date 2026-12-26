@@ -82,6 +82,8 @@ A [second direction](QUADRATURE.md) distinguishes a reversed hand that gives exa
 
 For [two homes with flat local references](CONTACT.md), fully recording messages between independent private sources obstructs a joint modular interaction. Sharing one orientation overcomes that restriction. The interval for one native turn then fails to transfer across preparations.
 
+A [five-place ring](RING.md) gives one interval across an entire family of recorded comparisons on the same opening. Both neighbours distinguish all five positions. The journal also distinguishes two references that the ring cannot tell apart.
+
 ## Can the same correction carry an unknown input?
 
 [Choosing a question after transfer](TRANSFER.md) exposes the limit of preserving a classical message. For a fresh qubit prepared from such a message under the stated assumptions, the sharp sign score is at most two thirds. Repeating the original question or exposing the preparation can give a perfect score. Both controls do so on the same screen.

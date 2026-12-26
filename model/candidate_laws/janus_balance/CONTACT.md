@@ -84,6 +84,8 @@ The [finite check](test_contact.py) also uses only the signed means and calibrat
 
 The rule still supplies the contact pairing, common orientation, retained reset and movement of questions. These are local settings on a specified pair. Identifying a field reference on a growing patch, its proper duration and any gravitational or mass reading remains open. This test makes no claim of a Collider run.
 
+The [next test](RING.md) keeps the single opening and updates the turn from additional ordinary comparisons.
+
 ## Replay
 
 The [plan](CONTACT_PLAN.md) fixes seeds and orders. Each group in the [receipt](contact.json) lists the two axial means and signed product followed by triples $M,E,W$ in probe order. Each cell gives negative then positive counts. The digest covers the concatenated book digests in seed order. The [audit](contact_replay.py) reconstructs the opening via the compatible vertices, turns by a native permutation and checks the signs, tags and deliveries. The first seed of each block gives the same books under all three orders.
