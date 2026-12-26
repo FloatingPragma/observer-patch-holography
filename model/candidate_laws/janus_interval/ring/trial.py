@@ -49,8 +49,7 @@ def score(near, atlas, books, mode, stats):
     for h, log in enumerate(books):
         row = near[h]
         ids = [index[h, j] for j in row]
-        back = [near[j].index(h) for j in row]
-        ports = [(len(rings[f]), back[k-1], (back[k]+1) % 3) for k, f in enumerate(ids)]
+        ports = reader.slots(near, h, [len(rings[f]) for f in ids])
         counts = list(reader.calibrate(log))
         for s in range(1, steps+1):
             t = 2*s+2
@@ -65,7 +64,8 @@ def score(near, atlas, books, mode, stats):
             shifts.update(still=0, opposite=-shifts[mode])
             for key, shift in shifts.items():
                 group[key+"_different"] += shift != shifts[mode]
-                allowed = reader.comparison(log[t].reply, log[0].reply.word, counts[t-1], shift)
+                allowed = reader.comparison(log[t].reply, log[0].reply.word, counts[t-1],
+                                            shift, group if key == mode else None)
                 group[key+"_excluded"] += not allowed
                 if key == mode:
                     assert allowed

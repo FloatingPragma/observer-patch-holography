@@ -65,6 +65,12 @@ def forecast(faces, first, n, mode):
     return result
 
 
+def slots(near, h, sizes):
+    row = near[h]
+    back = [near[j].index(h) for j in row]
+    return [(n, back[k-1], (back[k]+1) % 3) for k, n in enumerate(sizes)]
+
+
 def measure(log, t, ports):
     """Read one book through receipt t. Each slot gives a valence and two return slots."""
     inside = unpack(log[t-2].reply.pulses)
@@ -97,7 +103,7 @@ def calibrate(log):
         yield count
 
 
-def comparison(entry, first, count, shift):
+def comparison(entry, first, count, shift, totals=None):
     """Compare the predicted first input to the delivered answer."""
     axis, p = signed(first[1]), signed(first[2])
     if p not in (axis, network.opp[axis]):
@@ -105,4 +111,8 @@ def comparison(entry, first, count, shift):
         sign = network.side(axis, p)
         i = ring.index(network.pole(p, sign))
         p = network.pole(ring[(i+count+shift) % 5], sign)
-    return network.opp[p] != signed(entry.word[0])
+    reply = signed(entry.word[0])
+    if totals is not None:
+        aligned = reply in (p, network.opp[p])
+        totals["axial" if aligned else "oblique"] += network.side(p, reply)
+    return network.opp[p] != reply

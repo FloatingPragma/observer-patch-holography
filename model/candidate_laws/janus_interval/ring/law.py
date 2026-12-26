@@ -1,5 +1,6 @@
 """Two local relays, then balance at each of a home's three corners."""
 
+from fractions import Fraction
 from typing import NamedTuple
 
 from ...janus import network
@@ -74,11 +75,22 @@ def extend(near, back, heard):
                   rows[j][(back[j]+1) % 3][1]) for k, j in enumerate(near))
 
 
+def split(bins, addition):
+    """Keep distinct local balance bins. Zero receives this comparison as well."""
+    updated = [Fraction()]*(len(bins)+2)
+    for k, x in enumerate(bins):
+        updated[k] += x/2
+        updated[k+2] += x/2
+    updated[len(updated)//2] += addition
+    return updated
+
+
 class Corners:
-    def __init__(self, back, sizes, reflect):
+    def __init__(self, back, sizes, reflect, memory):
         self.back = back
         self.sizes = sizes
         self.reflect = reflect
+        self.bins = [[Fraction()] for _ in sizes] if memory else None
 
     def send(self, t, old, heard, near):
         if t == 1:
@@ -104,6 +116,11 @@ class Corners:
             assert n == 6 or a == b
             sums.append(sum(self.inner[k])+sum(self.middle[k])+a+(b if n == 6 else 0))
         difference = sums[0]*self.sizes[1] - sums[1]*self.sizes[0]
+        if self.bins is not None:
+            for k, n in enumerate(self.sizes):
+                self.bins[k] = split(self.bins[k], Fraction(sums[k], n*15**((t-4)//2)))
+            center = len(self.bins[0])//2
+            difference = self.bins[0][center] - self.bins[1][center]
 
         def send_back(k, side):
             x = self.inner[k][side]
@@ -116,9 +133,9 @@ class Corners:
         return pack(self.inner, (t-2)//2), (difference > 0) - (difference < 0)
 
 
-def settle(level, seed, *, reflect=True, order=None):
+def settle(level, seed, *, reflect=True, memory=False, order=None):
     near = network.levels()[level][0].across.tolist()
-    cells = [Corners(*wiring(near, h), reflect) for h in range(len(near))]
+    cells = [Corners(*wiring(near, h), reflect, memory) for h in range(len(near))]
     author = rule.writer(level, seed, None, "shared")
 
     def write(h, t, old, heard, peers):

@@ -24,6 +24,8 @@ A [test with fixed questions](turn/README.md) changes the retained direction ins
 
 A [retained pointer at each end](turn/SHARED.md) gives two measurable phase responses with an irrational ratio. Both lose contrast. Blind readers distinguished eleven contact counts on repeated trials with known pairings. [Two surveys](turn/SURVEY.md) then recovered the full contact graph from angular measurements without the map. The graphs predicted all 6,800 local signal sequences on fresh launches. The surfaces are finite contact structures. Physical length and proper time remain open.
 
+The [ring experiment](ring/README.md) adds two relays to compare the reports meeting at each corner. The nontrivial linear operation that treats them equally and preserves their sum and sum of squares predicts 32,640 later readings by the finite field equation. The [memory test](ring/MEMORY.md) explains why the resulting fluctuations still fail the quiet field requirement of OPH-11.
+
 [Design](DERIVATION.md) · [Plan](PLAN.md) · [Readings](results.json) · [Blind test](LOCATION.md) · [Scorecard](SCORECARD.md) · [Replay](#replay)
 
 ## 1 · What the homes do

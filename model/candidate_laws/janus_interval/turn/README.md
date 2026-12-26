@@ -8,6 +8,8 @@ This is a fixed-question variant of [Janus Interval](../README.md) using the [sa
 
 A [separate rule with a retained pointer](SHARED.md) tests whether the two ends measure the same activity. It also lets [two surveys](SURVEY.md) recover the map from the authors' readings. The original turn rule below resets its pointer at each word.
 
+An [extension to the rings](../ring/README.md) adds two local relays and a temporary detector turn. It gives the finite classical wave step on both charts. The [quiet fluctuations](../ring/MEMORY.md) remain open.
+
 ## 1 · What changes inside the home?
 
 Keep the previous two signed directions $a,p$ at the second and third gateways. A signed direction is the requested port times the verdict. At the next word count the contacts that reverse their targets. Call this number $m$. Count the actual decisions, including the correction after two successive changes in disagreement. Three contacts give $0\le m\le3$.

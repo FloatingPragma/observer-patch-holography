@@ -5,6 +5,7 @@
         "places": 1920,
         "readings": 640,
         "wave_different": 0,
+        "oblique": 256,
         "wave_excluded": 0,
         "return_different": 0,
         "return_excluded": 0,
@@ -13,7 +14,8 @@
         "still_different": 479,
         "still_excluded": 17,
         "opposite_different": 479,
-        "opposite_excluded": 52
+        "opposite_excluded": 52,
+        "axial": 98
       },
       "forecast": {
         "places": 1920
@@ -28,13 +30,15 @@
         "wave_different": 0,
         "wave_excluded": 0,
         "return_different": 0,
+        "oblique": 56,
         "return_excluded": 0,
         "mean_different": 0,
         "mean_excluded": 0,
         "still_different": 113,
         "still_excluded": 4,
         "opposite_different": 113,
-        "opposite_excluded": 16
+        "opposite_excluded": 16,
+        "axial": 18
       },
       "forecast": {
         "places": 480
@@ -53,6 +57,7 @@
         "places": 7680,
         "readings": 2560,
         "wave_different": 0,
+        "oblique": 1049,
         "wave_excluded": 0,
         "return_different": 0,
         "return_excluded": 0,
@@ -61,12 +66,14 @@
         "still_different": 2410,
         "still_excluded": 97,
         "opposite_different": 2410,
-        "opposite_excluded": 277
+        "opposite_excluded": 277,
+        "axial": 425
       },
       "forecast": {
         "places": 30720,
         "readings": 7680,
         "wave_different": 0,
+        "oblique": 2881,
         "wave_excluded": 0,
         "return_different": 5269,
         "return_excluded": 498,
@@ -75,7 +82,8 @@
         "still_different": 7634,
         "still_excluded": 277,
         "opposite_different": 7634,
-        "opposite_excluded": 764
+        "opposite_excluded": 764,
+        "axial": 1257
       },
       "pulses_per_release": 54720,
       "runs": 32
@@ -87,13 +95,15 @@
         "wave_different": 0,
         "wave_excluded": 0,
         "return_different": 0,
+        "oblique": 268,
         "return_excluded": 0,
         "mean_different": 0,
         "mean_excluded": 0,
         "still_different": 604,
         "still_excluded": 31,
         "opposite_different": 604,
-        "opposite_excluded": 76
+        "opposite_excluded": 76,
+        "axial": 96
       },
       "forecast": {
         "places": 7680,
@@ -101,13 +111,15 @@
         "wave_different": 1319,
         "wave_excluded": 108,
         "return_different": 0,
+        "oblique": 719,
         "return_excluded": 0,
         "mean_different": 754,
         "mean_excluded": 75,
         "still_different": 1814,
         "still_excluded": 61,
         "opposite_different": 1814,
-        "opposite_excluded": 168
+        "opposite_excluded": 168,
+        "axial": 339
       },
       "pulses_per_release": 54720,
       "runs": 8
