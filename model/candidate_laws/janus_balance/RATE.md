@@ -56,6 +56,20 @@ For $(0,1,8)$ the maximum is reached on ports 1 and 7 with weights $s,1-s$. Ever
 
 For $(0,1,4)$ the only pair reaches 0.64894 rounded up. Three ports containing opposites reach at most that value. For each other triple solve the three by three Gram system for coefficients of the computed maximum vector and divide by their sum. Keep nonnegative solutions. The six distinct radii are either below 0.65 or at the maximum. Hence four ports are needed. Mixing the maximum triangle with an antipode of one member suffices. The exact tests bracket the two target radii in $(0.665,0.666)$ and $(0.842,0.843)$ by rational Taylor bounds. This minimality concerns only these shortest words with the specified principal rates and ordinary resets.
 
+### Which aliases remain?
+
+The angle per change and the logarithmic gap of its reference are different quantities. For the three-direction hand even the finite ticket cut below gives an irrational **gap ratio**. Write $K=\mathbb Q(\sqrt5)$ and $h=(15+2\sqrt5)/25$. The two biases are $\sqrt s$ and $q\sqrt h$ with $q$ the nonzero rational fraction retained. The norms to the rationals of $s,h,s/h$ are $1/5,41/125,25/41$. None is a rational square. Thus adjoining the two square roots gives independent sign changes. If the gaps had rational ratio, positive powers of $(1+\sqrt s)/(1-\sqrt s)$ and $(1+q\sqrt h)/(1-q\sqrt h)$ would agree. Flipping only the second root would invert just one side of that equality, impossible since both bases exceed one.
+
+The ticket cut still gives a strictly larger bias than the ideal setting. The derivative of the gap is $2/(1-r^2)<10$ throughout this second range. Its phase at the first step differs from the intended angle by less than $10/2^{64}$ but the difference is nonzero. The exact [two-frequency theorem](../../../Lean/ObserverPatchHolography/EinsteinBranch/TwoFrequencyClock.lean#L63) needs vanishing defects and a common time law.
+
+For an integer count error $n$ on the tested chart, suppose both normalized fringes refer to the **same** error with $|n|\le 11$. Then the expected sum of the two deficits bounds the chance of an incorrect count from above after division by
+
+$$
+\min_{1\le n\le 11} (2-\cos(n\alpha)-\cos(n\theta)),\qquad \alpha=\arccos(-3/5).
+$$
+
+The cosine recurrence gives a minimum between 0.08479 and 0.08480 at three counts for $(0,1,8)$. For $(0,1,4)$ the minimum is between 0.53837 and 0.53838 at nine counts. Spending one more reset direction would therefore improve this particular noise bound by a factor above six. These bounds concern the implemented change angles. This trial does not measure a common error distribution.
+
 ## 1 · Substrate
 
 Use $(0,1,8)$, the shortest choice with three directions. At local count four the home knows $d=-a$ and $y$ from its earlier answers. Select signed port 1 on $dy=1$, otherwise signed port 7, with sign $d$. Under the intended weights this gives the maximum bias. In the calibrated arm replace the preparation by a fair sign at 1 on a fraction $p=1-r_*/r_{\max}$ of trials. This is the unique fraction for this dilution. The [test](test_hand.py) certifies the cut of 841053110433910668 among $2^{64}$ tickets by rational bounds. Rounding down changes the ideal bias by less than $2^{-64}$. The undiluted modular step is 0.77947, while the calibration targets 0.87973. The agreement in step size is built into the threshold.

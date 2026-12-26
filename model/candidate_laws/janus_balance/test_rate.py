@@ -64,6 +64,31 @@ def test_shorter_words():
         assert x.a*x.a-5*x.b*x.b == Fraction(16**2*41, 125**2)
 
 
+def test_steps_and_gaps():
+    # These are different questions. One ratio concerns log eigenvalue gaps,
+    # the other test measures the worst alias of an integer count from the words.
+    r2 = rate.limit(D)[1]
+
+    def norm(x):
+        return x.a*x.a-5*x.b*x.b
+
+    assert norm(S) == Fraction(1, 5)
+    assert norm(r2) == Fraction(41, 125)
+    assert norm(S/r2) == Fraction(25, 41)
+
+    def cosine(word):
+        x = rate.geometry(word)[0]
+        a, b = Q(1), x
+        for _ in range(11):
+            yield b
+            a, b = b, 2*x*b-a
+
+    for word, lag, floor in ((C, 9, 53837), (D, 3, 8479)):
+        losses = [2-x-y for x, y in zip(cosine(A), cosine(word), strict=True)]
+        assert losses.index(min(losses))+1 == lag
+        assert floor < 100000*min(losses) < floor+1
+
+
 def cosine_bound(q, terms=9):
     # A Taylor remainder bounded by the next degree, including the zero term.
     term = total = Fraction(1)
