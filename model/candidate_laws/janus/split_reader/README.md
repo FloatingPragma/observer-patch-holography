@@ -8,6 +8,8 @@ The screen and the instrument in v1 both use icosahedral structure. This compari
 
 [Ordered responses and orientation](DIRECTED.md) · [Recovering the field from anonymous counts](PATCHES.md)
 
+**What would let another home keep an earlier direction?** [Independent fresh comparisons](CONTRACTION.md) lose the signal in a circuit with at most three successors. [Seven correlated replies](REFLECTION.md) transmit an already measured label but break [equivalence of preparations](AFFINE.md) if used on an undisclosed input. For exact repeats under port rotations, [a bound and a construction](TURN.md) show that retaining a transverse response needs at least six real coordinates of future verdict probabilities. The native three-page data distinguish the proposed instrument from the v1 reset.
+
 ## 2b · From one home to the smaller screen
 
 Use home 0 at ready order 2, seed 1044 on 20 homes and 2012 on 80. The [tests](test_splits.py) give the full digests. Decode the contacts by matching reciprocal signed prefixes in its final collection. Ambiguous matches stop the reconstruction. A contact distance predicts the first collection containing a seal, counted from the listener's own seal at zero. Check all 400 and 6,400 such predictions against the actual histories. These indices give no elapsed times.
