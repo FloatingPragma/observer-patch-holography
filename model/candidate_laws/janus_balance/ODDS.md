@@ -83,6 +83,8 @@ All held intervals contain the exact predictions. Every final interval meets the
 
 **What remains tied.** The law now gives the prepared pair one modular interval per disagreement. Both hands respond to the same event on the same book. An external controller reproducing the event rule gives the same readings. Neither the agreement requirement nor the trigger follows from the reference Janus law. No reading changes if the same deliveries are spaced further apart. The cosine comparison alone cannot establish orientation, resolve arbitrary windings or identify a proper duration. In particular the stationary reference of the local device has not been identified with the reference of a field in a ball. No gravitational clock shift or rest mass follows.
 
+The [next comparison](QUADRATURE.md) changes the last questions to detect a reversal and bound time aliases over a specified range.
+
 ## Replay
 
 The [plan](ODDS_PLAN.md) specifies schedules and seed blocks. The receipts include the native atlas hash, preparation size and SHA-256 of concatenated book digests in seed order. The sign counts are negative then positive. The first seed of each block gives identical books under all three orders. The remaining seeds cycle through those orders. The audit checks every delivery through the terminal entry.

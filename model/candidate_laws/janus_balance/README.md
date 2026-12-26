@@ -78,6 +78,8 @@ The [joint test](PAIR.md) uses existing opening comparisons to prepare two hands
 
 The [agreement clock](ODDS.md) keeps the independent reset and changes how questions move. Two neighbours record the same advances. A calibration on ordinary signs and the first hand predicts the other hand after a change of preparation. The linear rival misses the reserved reading. The supplied event rule leaves the duration of a silent wait unknown.
 
+A [second direction](QUADRATURE.md) distinguishes a reversed hand that gives exactly the same public records in distribution on the original questions. Both directions together bound half-step errors under a common elapsed parameter on a fixed range.
+
 ## Can the same correction carry an unknown input?
 
 [Choosing a question after transfer](TRANSFER.md) exposes the limit of preserving a classical message. For a fresh qubit prepared from such a message under the stated assumptions, the sharp sign score is at most two thirds. Repeating the original question or exposing the preparation can give a perfect score. Both controls do so on the same screen.
