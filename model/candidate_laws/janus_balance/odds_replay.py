@@ -14,7 +14,7 @@ def dot(x, y):
     return sum(a*b for a, b in zip(x, y, strict=True))
 
 
-def rotated(code, count):
+def rotated(code, count, transverse=False):
     """Build Cartesian coordinates independently, oriented by the first triple."""
     g = 1/arb(5).sqrt()
     s = (1+g)/2
@@ -36,6 +36,10 @@ def rotated(code, count):
     r = dot(mean, mean).sqrt()
     normal = [x/r for x in mean]
     base = axis(5 if code else 0)
+    if transverse:
+        perp = [base[i-2]*normal[i-1]-base[i-1]*normal[i-2] for i in range(3)]
+        norm = dot(perp, perp).sqrt()
+        base = [x/norm for x in perp]
     angle = 2*count*r.atanh()
     c, t = angle.cos(), angle.sin()
     point = []
@@ -47,9 +51,9 @@ def rotated(code, count):
 
 
 @cache
-def distribution(code, count):
+def distribution(code, count, transverse=False):
     with ctx.workprec(256):
-        flows = [x/(2*(1+arb(5).sqrt())) for x in rotated(code, count)]
+        flows = [x/(2*(1+arb(5).sqrt())) for x in rotated(code, count, transverse)]
         free = (arb(1)/2-sum(map(abs, flows)))/6
         check(free > 0)
         loads = [free+abs(f) for f in flows]
@@ -68,7 +72,7 @@ def certified(rng, cuts):
     return len(cuts)
 
 
-def inspect(level, seed, books):
+def inspect(level, seed, books, *, transverse=False, reverse=False):
     near, dist, end = audit.shells(level)
     links = odds.partners(level)
     check(len(books) == len(near))
@@ -112,14 +116,17 @@ def inspect(level, seed, books):
                     q = 0 if t % 2 == 0 else 5
                     count = d*sum(log[k-1].reply.page.x != dict(log[k].received)[peer].page.x
                                   for k in range(6, t+1, 2))
-            if count:
-                cuts, sides = distribution(color if t % 2 else 0, count)
+            cross = transverse and t in (10, 11)
+            if count or cross:
+                if reverse and q == 5:
+                    count = -count
+                cuts, sides = distribution(color if t % 2 else 0, count, cross)
                 index = certified(rng, cuts)
             else:
                 table = menu.sharp(q)
                 index = audit.sample(table.masses, rng)
             sign = 2*(rng.getrandbits(64) & 1)-1
-            if count:
+            if count or cross:
                 choices = [certified(rng, (row[index],)) for row in sides]
             else:
                 choices = [audit.sample(slot[index], rng) for slot in (table.plus, table.minus)]

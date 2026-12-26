@@ -43,7 +43,7 @@ def det(u, v, w):
     return a*(e*k-f*h)-b*(d*k-f*g)+c*(d*h-e*g)
 
 
-def projections(code, count):
+def projections(code, count, transverse=False):
     """Signed contrasts of the moved question in the oriented frame 0,1,4."""
     q = 5 if code else 0
     m = [real(x) for x in preparation(code)]
@@ -54,13 +54,18 @@ def projections(code, count):
     volume = det(*gram[:3]).sqrt()
     angle = count*((1+r)/(1-r)).log()
     sine, cosine = angle.sin_cos()
+    if transverse:
+        axial = n[menu.AXES.index(q)]
+        length = (1-axial*axial).sqrt()
+        return tuple((cosine*det(dot, n, row)/volume+sine*(u-axial*v))/length
+                     for u, v, row in zip(dot, n, gram, strict=True))
     radial = n[menu.AXES.index(q)]*(1-cosine)
     return tuple(cosine*u+radial*v+sine*det(n, dot, row)/volume
                  for u, v, row in zip(dot, n, gram, strict=True))
 
 
 @cache
-def thresholds(code, count, bits):
+def thresholds(code, count, bits, transverse=False):
     """Enclose axis and conditional cuts. A ticket is accepted only off the cuts."""
     scale = 1 << bits
     with ctx.workprec(bits+80):
@@ -69,7 +74,7 @@ def thresholds(code, count, bits):
             return (int(y.lower().floor().unique_fmpz()),
                     int(y.upper().ceil().unique_fmpz()))
 
-        vector = projections(code, count)
+        vector = projections(code, count, transverse)
         if not sum(x*x for x in vector).contains(2):
             raise ArithmeticError("Unit response lost")
         currents = [x/real(menu.H) for x in vector]
@@ -84,12 +89,12 @@ def thresholds(code, count, bits):
         return axis, slots
 
 
-def select(code, count, words, slot=None):
+def select(code, count, words, slot=None, *, transverse=False):
     value = bits = 0
     for word in words:
         value = (value << 64)+word64(word)
         bits += 64
-        axis, sides = thresholds(code, count, bits)
+        axis, sides = thresholds(code, count, bits, transverse)
         cuts = axis if slot is None else (sides[slot[0]][slot[1]],)
         for i, (low, high) in enumerate(cuts):
             if value < low:
@@ -109,6 +114,7 @@ class Label(NamedTuple):
 class Dial:
     code: int
     count: int
+    transverse: bool = False
 
     @property
     def outlets(self):
@@ -116,10 +122,10 @@ class Dial:
         return Label((q, 1)), Label((q, -1))
 
     def draw(self, words):
-        axis = select(self.code, self.count, words)
+        axis = select(self.code, self.count, words, transverse=self.transverse)
         sign = 1 if word64(next(words)) & 1 else -1
-        plus = select(self.code, self.count, words, (axis, 0))
-        minus = select(self.code, self.count, words, (axis, 1))
+        plus = select(self.code, self.count, words, (axis, 0), transverse=self.transverse)
+        minus = select(self.code, self.count, words, (axis, 1), transverse=self.transverse)
         return axis, sign, plus, minus
 
 
@@ -136,7 +142,9 @@ def partners(level):
     return tuple(links[i] for i in range(len(graph)))
 
 
-def settle(level, seed, order):
+def settle(level, seed, order, *, transverse=False, reverse=False):
+    if level != 1 and (transverse or reverse):
+        raise ValueError("No advances on this chart")
     links = partners(level)
     pending = {}
     hands = {}
@@ -173,7 +181,9 @@ def settle(level, seed, order):
                 steps[h] += 1
             q = 5 if side else 0
             code = color[h] if side else 0
-            table = Dial(code, sense[h]*steps[h]) if steps[h] else menu.sharp(q)
+            moved = transverse and t >= 10
+            k = sense[h]*steps[h]*(-1 if reverse and side else 1)
+            table = Dial(code, k, moved) if k or moved else menu.sharp(q)
             reply = ask(hands[h][side], law.JOINT, table)
         hands[h][side] = network.pole(reply.page.q, reply.page.w)
         return reply
