@@ -53,6 +53,8 @@ The [four-home construction](FOUR.md) uses four distinct eigenvalues and checks 
 
 ### Full native charts
 
+The [agreement bound](TRIVALENT.md) tests a uniform proposal on all contacts without a limit on the number of eigenvalues.
+
 Assume every native contact is active and no others are. The [construction](support.py) chooses a remaining vertex of minimum positive degree and a neighbour of maximum remaining degree, breaking ties by address. It saves the pair and removes that vertex and all its neighbours from further choices. Among the selected homes its first vertex must take its saved partner. Induction forces all pairs. The [second check](test_support.py) keeps only the selected homes and deletes each saved edge separately. In every case the maximum matching then misses two homes. No other perfect matching is possible.
 
 | Homes | Contacts | Forced pairs | Minimum number implied | Four-home sets with two disjoint contacts |
