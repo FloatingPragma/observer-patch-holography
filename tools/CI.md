@@ -1,11 +1,11 @@
 # Continuous integration
 
-The model job allows 40 minutes. It tests the repair law, its runner and the shared model code. The archived laws and their experiments are kept for reproduction and are not tested in CI.
+Two parallel model jobs each allow 40 minutes. They share the same Python environment settings, warning checks and file scheduling. The archived laws and their experiments are kept for reproduction and are not tested in CI.
 
 - **`.github/workflows/ci.yml`** runs on every push to `main`, pull request and release tag.
   - `checks`: prose style, links, the custody of the frozen predictions, and the tests of the tools.
-  - `law`: the tests of the model: a fresh settlement of the stored runs of the repair law, the tests of the laws
-    under investigation and the replays of the archived laws.
+  - `law` runs the Janus Balance directory on one runner and the rest of the active model suite on another.
+    The single model command below covers both sets of tests.
   - `calculations` runs every test under `code/` with the pinned Python dependencies. The job allows 90 minutes.
     Each worker runs complete test files so calculations can reuse their module fixtures.
   - `papers`: builds every paper and the book and requires the committed PDFs to match.
