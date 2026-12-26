@@ -31,7 +31,7 @@ function pole(seed,h,k,q) {
   return 11;
 }
 
-function step(seed,h,p,odd,control,targets) {
+function step(seed,h,p,odd,control,targets,align=null) {
   const rng = new PyRandom(`interval choice/${seed}/${h}`);
   const first = draw(rng,odd && !control ? 6 : 16) === 0;
   let second;
@@ -43,7 +43,7 @@ function step(seed,h,p,odd,control,targets) {
     const menu = Array.from({length:12},(_,i)=>i).filter(i => (i===p || OPP[p]===i) === same);
     const q = menu[draw(new PyRandom(`interval menu/${seed}/${h}/${k}`),menu.length)];
     const u = pole(seed,h,k,q);
-    entry.requests.push(q);
+    entry.requests.push(align && SIDE[p][q] !== align[k] ? OPP[q] : q);
     poles.push(u);
     raw.push(SIDE[p][u]);
     p = signed(q, SIDE[p][u]*SIDE[q][u]);
@@ -56,13 +56,14 @@ function settle(level,start,arm,hash,mark = h => arm === "source" && h === 0,
                 pulse = null, alternate = false, positions = [1], echo = null, wait = 0) {
   const {n,across,back} = screen(false,level);
   const memory = new Int8Array(3*n).fill(1);
+  const streak = new Uint8Array(3*n);
   const homes = Array.from({length:n}, (_,i)=>i);
   let prior, previous, opening, due;
   for (let r=0; r<=[5,11][level]; r++) {
     const seed = start + 100000*r;
     const options = {level, seeds:[seed], full:true, named:"all", receipts:true};
     const prepare = {};
-    if (!r && (arm === "empty" || arm === "source" || arm === "shift")) {
+    if (!r && ["empty","source","shift","clear"].includes(arm)) {
       const inputs = tape(options,homes);
       for (const h of homes) {
         const {pages,poles} = inputs[h];
@@ -81,6 +82,16 @@ function settle(level,start,arm,hash,mark = h => arm === "source" && h === 0,
       for (const h of homes) {
         const tail = at(previous,h,2);
         const change = [0,1,2].map(k => product(previous,h)*product(previous,across[3*h+k]));
+        let align = null;
+        if (arm === "clear") {
+          align = change.map((c,k) => {
+            const count = streak[3*h+k];
+            streak[3*h+k] = c === 1 ? 0 : count+1;
+            if (count === 0) return -c;
+            change[k] = count === 1 ? 1 : -1;
+            return count === 1 ? -1 : product(prior,h);
+          });
+        }
         const targets = change.map((c,k) => {
           if (arm === "shift") {
             const j = across[3*h+k];
@@ -92,7 +103,7 @@ function settle(level,start,arm,hash,mark = h => arm === "source" && h === 0,
           return act*at(prior ?? previous,h,k)[0];
         });
         const odd = change.reduce((a,b) => a*b) === -1;
-        prepare[h] = step(seed,h,signed(tail[1],tail[3]),odd,arm==="control",targets);
+        prepare[h] = step(seed,h,signed(tail[1],tail[3]),odd,arm==="control",targets,align);
         if ((pulse === h && positions.includes(r)) !== (echo === h && due === r))
           prepare[h].poles[0] = OPP[prepare[h].poles[0]];
       }
@@ -242,3 +253,15 @@ for (const [i,x] of eight.entries()) {
 }
 assert.equal(shiftHash.digest("hex"),shifted.pages);
 console.log("Shift",shifted.counts.runs,"authored streams checked");
+
+const clear = JSON.parse(readFileSync(new URL("clearance/results.json",import.meta.url),"utf8"));
+const clearHash = sha();
+for (const [i,[level,opening]] of [[0,0n],[0,bit(20)-1n],[1,0n],[1,full],[1,start]].entries()) {
+  for (const [j,code] of [...addresses.slice(0,32),1,31].entries()) {
+    const seed = 14830000+100*i+(j<32 ? j : 40);
+    const send = [1,2,3,4,5].filter(p=>code&(1<<(p-1)));
+    settle(level,seed,"clear",clearHash,h=>Boolean(opening&bit(h)),0,false,send);
+  }
+}
+assert.equal(clearHash.digest("hex"),clear.pages);
+console.log("Clearance",170,"authored streams checked");

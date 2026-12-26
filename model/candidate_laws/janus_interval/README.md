@@ -14,6 +14,8 @@ A separate [one-bit control](alternate/README.md) delays a pulse sent after the 
 
 With the [alternate contact](alternate/PAIRED.md), preparations with identical passive clock records can give different pulse delays. Four extra pulses can be [invisible to every exterior observer](alternate/SILENCE.md). A [contact that keeps each input in order](shift/README.md) separates all five-bit messages on two selected pairs. In its own book the sender can separate a longer route from a longer wait even when both replies arrive at position eleven. The measurements still admit a relay explanation.
 
+An [exact bound on a contact](clearance/README.md) shows why a changing delay needs an extra observable under quiet reset and count conservation. Two request orientations can supply it. The endpoints recover every input with one later delivery, yet a distant group can still miss four pulses.
+
 [Design](DERIVATION.md) · [Plan](PLAN.md) · [Readings](results.json) · [Blind test](LOCATION.md) · [Scorecard](SCORECARD.md) · [Replay](#replay)
 
 ## 1 · What the homes do
