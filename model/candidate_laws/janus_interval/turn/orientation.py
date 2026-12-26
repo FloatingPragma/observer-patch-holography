@@ -20,7 +20,8 @@ def choose(old, settings, value):
 class Instrument:
     """One local memory per observer. No access to another book or future page."""
 
-    def __init__(self, send=False, wait=None):
+    def __init__(self, send=False, wait=None, start=4):
+        self.start = start
         self.send = send
         self.wait = wait
         self.trigger = None
@@ -41,7 +42,7 @@ class Instrument:
             if rule.reverse(self.memory, j, current != field(word)*incoming[j]):
                 updated *= -1
         self.last = old, heard, current
-        emit = self.send and t == 4
+        emit = self.send and t == self.start
         if self.wait is not None and self.trigger is not None and t == self.trigger+self.wait:
             emit = True
         return choose(old, settings, product * (-updated if emit else updated))

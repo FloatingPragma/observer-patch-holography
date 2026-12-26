@@ -20,6 +20,8 @@ An alternative [contact with memory](tail/README.md) keeps the first response an
 
 A [test with fixed questions](turn/README.md) changes the retained direction instead. Both groups recover the same opening up to a common reversal on eight preparations. Angular readings at two homes give [three rates](turn/TRANSFER.md) on shared arrivals. In a fourth preparation a constant rate predicts thirty actions by the tenth mark. The observer counts twenty-six.
 
+[Sending a pulse](turn/ECHO.md) can stop the turn count. A [second instrument](turn/PAIRED.md) uses the orientations of the questions to carry the signal while preserving the original angular readings. On every steady preparation with all homes active, sending at reply two distinguishes a short route with a wait from a longer prompt route in the specified test. Sending at three leaves some entire journals identical.
+
 [Design](DERIVATION.md) · [Plan](PLAN.md) · [Readings](results.json) · [Blind test](LOCATION.md) · [Scorecard](SCORECARD.md) · [Replay](#replay)
 
 ## 1 · What the homes do
