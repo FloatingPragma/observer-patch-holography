@@ -61,6 +61,8 @@ The returns count exchanges. A rule in which every comparison takes the same dur
 
 ## What independent groups can infer
 
+The [input axis](AXIS.md) can remain visible in a later reply even when every first verdict has the same probabilities. Changing the second verdict alone cannot remove that effect.
+
 * Two [disjoint groups](PANELS.md) can locate three later reports and often predict a varying counter without seeing its owner's book. The reports fix receipt order. They do not calibrate elapsed time.
 * Some openings are [indistinguishable](BLIND.md) to readers limited to signs addressed to them. Two groups outside the hidden contacts still [distinguish four common preparations](PHASE.md) using the directions in fresh answers.
 * The [entropy of the restricted records](INFORMATION.md) follows by counting compatible histories. On 20 homes one change of preparation gives [opposite entropy derivatives](RESPONSE.md) for the two groups.
