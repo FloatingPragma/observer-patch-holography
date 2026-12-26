@@ -32,6 +32,8 @@ In [two local return sequences](alternating/ECHO.md), changing which native dire
 
 A [different choice of reports](alternating/WAIT.md) retains every contact. Two terminal answers per contact recover a distribution of shared advances, with an exact limit on how many count classes they can distinguish.
 
+Can the same contact record both the weak sign and the clock flag before the partner asks? A [late choice](alternating/FORK.md) rules out that shortcut at full strength. With one bounded response the best simultaneous strengths lie on a circle. The [joint rule](alternating/fork.py) reaches it.
+
 On [all three gateways](alternating/ROUTED.md) a full report gives an [average active count](alternating/STOP.md) under a choice of when to ask. [Sharing a pulse](alternating/PAIRED.md) preserves two comparisons across sharp resets and changes fresh joint readings through the choice of questions.
 
 A [measured source](alternating/DRIVEN.md) can change a later reply at a fixed port. On new bookings the [closed loops](alternating/FRAMES.md) exclude a calibrated family of separate frames at the sending and receiving homes. A detector calibrated separately per contact gives identical probabilities.
