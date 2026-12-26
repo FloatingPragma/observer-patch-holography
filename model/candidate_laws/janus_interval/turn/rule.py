@@ -1,6 +1,7 @@
 """A change in the retained direction, with three independent ordinary questions."""
 
 from functools import cache
+from math import prod
 
 from ...janus import law as janus, network
 from ...janus_carry.law import field, orient, receive
@@ -17,8 +18,16 @@ def turn(axis, p, count):
     return ring[(ring.index(p)+count) % 5]
 
 
-def settle(level, seed, launch=None, mode="full", order=None, *, pulses=None):
+def reverse(memory, key, different):
+    last, span = memory.get(key, (different, 0))
+    memory[key] = different, min(2, span+1) if last != different else 0
+    return different ^ (span == 2)
+
+
+def settle(level, seed, launch=None, mode="full", order=None, *, pulses=None, instruments=None):
     size = network.levels()[level][0].n_homes
+    if instruments is not None and (pulses is not None or len(instruments) != size):
+        raise ValueError("Choose one instrument per home or the original pole pulses")
     if mode not in ("full", "still", "parity") or (launch is not None and not 0 <= launch < 1 << size):
         raise ValueError("Invalid mode or opening")
     memory = {}
@@ -37,14 +46,14 @@ def settle(level, seed, launch=None, mode="full", order=None, *, pulses=None):
             n = 0
             for j, page in zip(near, earlier.get(h, old), strict=True):
                 different = field(old) != field(heard[j])
-                last, span = memory.get((h, j), (different, 0))
-                memory[h, j] = different, min(2, span+1) if last != different else 0
-                flip = different ^ (span == 2)
+                flip = reverse(memory, (h, j), different)
                 targets.append(-page.x if flip else page.x)
                 n += flip
             earlier[h] = old
             steps = {"full": n, "still": 0, "parity": n % 2}[mode]
             p = turn(signed(old[1]), signed(old[2]), steps)
+            if instruments is not None:
+                settings = instruments[h].prepare(t, old, heard, settings, prod(targets))
             settings = orient(p, settings, targets)
             if pulses and h in pulses and pulses[h](t, heard):
                 q, u = settings[0]

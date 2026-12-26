@@ -25,14 +25,23 @@ const step = Array.from({length:12},(_,a)=>{
   return move.map((_,i)=>move[generator[move.indexOf(i)]]);
 });
 
-function replay(start, x=null, limit=3, sender=null, wait=null) {
+function change(old,h,qs) {
+  return qs.reduce((v,q,k)=>v*SIDE[at(old,h,k)[1]][q],1);
+}
+
+function replay(start, x=null, limit=3, sender=null, wait=null, paired=false) {
   let prev, prior, opening = 0n, due=null;
   const bits = new Uint8Array(3*n);
+  const history = [];
   for (let r=0; r<=11; r++) {
     const seed = start+100000*r;
     const options = {level:1,seeds:[seed],full:true,named:"all",receipts:true};
     const inputs = tape(options,homes);
     const prepare = {};
+    if (r && paired) {
+      history.push(homes.map(h=>product(prev,h)*change(
+        prior ?? prev,h,[0,1,2].map(k=>at(prev,h,k)[1]))));
+    }
     for (const h of homes) {
       const {pages,poles,requests} = inputs[h];
       if (!r) {
@@ -62,6 +71,23 @@ function replay(start, x=null, limit=3, sender=null, wait=null) {
         return a;
       });
       prepare[h] = {opening:first,poles:poles.map((u,k)=>sign(u,raw[(k+1)%3]*goals[k]))};
+      if (paired) {
+        const row = age=>history[Math.max(0,r-1-age)];
+        let target = row(1)[h];
+        for (const k of [0,1,2]) {
+          const j = across[3*h+k];
+          const [a,b,c,d] = [3,2,1,0].map(t=>row(t)[h]*row(t)[j]);
+          target *= a===c && b!==a ? -d : d;
+          if (sender!==null && h===88-sender && wait!==null && due===null &&
+              row(0)[j]!==product(prev,j)) due=r+wait;
+        }
+        if (sender!==null && ((h===sender && r===4) || (h===88-sender && due===r))) {
+          target = -target;
+        }
+        const v = change(prev,h,requests)*goals[0]*goals[1]*goals[2]*target;
+        if (v<0) prepare[h].requests = [OPP[requests[0]],null,null];
+        continue;
+      }
       if (sender!==null && h===88-sender && wait!==null && due===null) {
         const passive = [1,-1,-1,1][(r-1)%4];
         for (const k of [0,1,2]) {
@@ -127,3 +153,26 @@ for (let seed=14884000; seed<14884004; seed++) {
 for (let seed=14884100; seed<14884196; seed++) replay(seed,triple,3,43,0);
 assert.equal(hash.digest("hex"),echo.pages);
 console.log("Active returns",echo.count,"authored streams checked");
+
+const paired = JSON.parse(readFileSync(new URL("paired.json",import.meta.url),"utf8"));
+const openings = [single,0x563cb2ec49ada29d4363n,triple,triple^bit(32)];
+hash = sha();
+for (const h of [43,45]) replay(14884999,single,3,h,null,true);
+for (let seed=14885000; seed<14885003; seed++) {
+  for (const x of openings) {
+    replay(seed,x,3,null,null,true);
+    for (const h of [43,45]) {
+      for (const wait of [null,0,1,2]) replay(seed,x,3,h,wait,true);
+    }
+  }
+}
+for (let seed=14883000; seed<14883072; seed++) replay(seed,openings[3],3,43,2,true);
+assert.equal(hash.digest("hex"),paired.pages);
+console.log("Paired comparisons",paired.count,"authored streams checked");
+hash = sha();
+for (let seed=14885000; seed<14885003; seed++) {
+  for (const x of openings) replay(seed,x);
+}
+for (let seed=14883000; seed<14883072; seed++) replay(seed,openings[3]);
+assert.equal(hash.digest("hex"),paired.controls);
+console.log("84 passive controls checked");
