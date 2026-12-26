@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { pinned, sha } from "../../janus/pinned.mjs";
+import { checkRings } from "../ring/collider.mjs";
 
 const root = process.argv[2];
 const {OPP, SIDE, pageOf, screen, tape, run} = await pinned(root);
@@ -29,7 +30,8 @@ function change(old,h,qs) {
 }
 
 function replay(start, x=null, {
-  limit=3, sender=null, wait=null, paired=false, relay=88-sender, emit=4, hand=null, level=1
+  limit=3, sender=null, wait=null, paired=false, relay=88-sender, emit=4, hand=null, level=1,
+  balance=null, digest=hash
 }={}) {
   const {n,across,back} = graphs[level];
   const homes = Array.from({length:n},(_,i)=>i);
@@ -43,6 +45,8 @@ function replay(start, x=null, {
     const options = {level,seeds:[seed],full:true,named:"all",receipts:true};
     const inputs = tape(options,homes);
     const prepare = {};
+    const offset = balance?.(r, r===2 ? homes.flatMap(h => [0,1,2].map(k =>
+      SIDE[at(initial,h,k)[1]][at(prev,h,k)[1]])) : null);
     if (r && paired) {
       history.push(homes.map(h=>product(prev,h)*change(
         prior ?? prev,h,[0,1,2].map(k=>at(prev,h,k)[1]))));
@@ -73,7 +77,7 @@ function replay(start, x=null, {
       const base = hand ? initial : prev;
       const axis = retained(at(base,h,1));
       let p = retained(at(base,h,2));
-      const count = hand ? places[h]%5 : moves%(limit+1);
+      const count = hand ? (places[h]+5+(offset?.[h] ?? 0))%5 : moves%(limit+1);
       for (let j=0; j<count; j++) p=step[axis][p];
       const first = p;
       const raw = requests.map((q,k)=>{
@@ -123,12 +127,15 @@ function replay(start, x=null, {
       initial = pages;
       for (const h of homes) if (product(pages,h)<0) opening |= bit(h);
     }
-    hash.update(pages);
+    digest.update(pages);
     prior = prev;
     prev = pages;
   }
   return opening;
 }
+
+checkRings(graphs, replay);
+if (process.argv[3] === "--rings-only") process.exit(0);
 
 for (let seed=14880000; seed<14880024; seed++) {
   replay(seed,0n);

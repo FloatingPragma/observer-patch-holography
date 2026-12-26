@@ -25,6 +25,12 @@ def reverse(memory, key, different):
 
 
 def settle(level, seed, launch=None, mode="full", order=None, *, pulses=None, instruments=None):
+    write = writer(level, seed, launch, mode, pulses=pulses, instruments=instruments)
+    return settle_pages(level, seed % 3 if order is None else order, write, receive)
+
+
+def writer(level, seed, launch, mode, *, pulses=None, instruments=None):
+    """Make a fresh word writer. A detector can turn the input for one reading."""
     size = network.levels()[level][0].n_homes
     if instruments is not None and (pulses is not None or len(instruments) != size):
         raise ValueError("Choose one instrument per home or the original pole pulses")
@@ -40,7 +46,7 @@ def settle(level, seed, launch=None, mode="full", order=None, *, pulses=None, in
     def inputs(t):
         return janus.opening(size, seed + 100000*t)
 
-    def write(h, t, old, heard, near):
+    def write(h, t, old, heard, near, offset=0):
         p, settings = inputs(t)[h]
         if not t and launch is not None:
             settings = orient(p, settings, -1 if launch >> h & 1 else 1)
@@ -61,6 +67,8 @@ def settle(level, seed, launch=None, mode="full", order=None, *, pulses=None, in
                 axis, pointer = pointers.get(h, (signed(old[1]), signed(old[2])))
                 p = turn(axis, pointer, n)
                 pointers[h] = axis, p
+                if offset:
+                    p = turn(axis, p, offset)
             else:
                 steps = {"full": n, "still": 0, "parity": n % 2}[mode]
                 p = turn(signed(old[1]), signed(old[2]), steps)
@@ -77,4 +85,4 @@ def settle(level, seed, launch=None, mode="full", order=None, *, pulses=None, in
             p = signed(page)
         return tuple(pages)
 
-    return settle_pages(level, seed % 3 if order is None else order, write, receive)
+    return write
