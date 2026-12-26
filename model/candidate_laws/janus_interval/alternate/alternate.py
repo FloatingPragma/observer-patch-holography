@@ -3,7 +3,7 @@
 from .. import law
 
 
-def settle(level, seed, *, order=0, launch=None, pulse=None):
+def settle(level, seed, *, order=0, launch=None, pulse=None, positions=(1,)):
     waiting = set()
 
     def compare(h, j, different):
@@ -17,4 +17,4 @@ def settle(level, seed, *, order=0, launch=None, pulse=None):
         waiting.add((h, j))
         return True
 
-    return law.settle_with(level, seed, order, launch, False, pulse, compare)
+    return law.settle_with(level, seed, order, launch, False, pulse, compare, positions)

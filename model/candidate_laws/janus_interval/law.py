@@ -37,17 +37,19 @@ def questions(seed, h, p, short, control):
     return settings
 
 
-def settle(level, seed, *, order=0, launch=None, control=False, pulse=None):
-    return settle_with(level, seed, order, launch, control, pulse, None)
+def settle(level, seed, *, order=0, launch=None, control=False, pulse=None, positions=(1,)):
+    return settle_with(level, seed, order, launch, control, pulse, None, positions)
 
 
-def settle_with(level, seed, order, launch, control, pulse, contact):
+def settle_with(level, seed, order, launch, control, pulse, contact, positions):
     """Run the same page protocol with a separate optional contact control."""
     if level not in (0, 1):
         raise ValueError(level)
     n = network.levels()[level][0].n_homes
     if pulse is not None and not 0 <= pulse < n:
         raise ValueError(pulse)
+    if not positions or any(i < 1 or i > (5, 11)[level] for i in positions):
+        raise ValueError(positions)
     if launch is not None and not 0 <= launch < 1 << n:
         raise ValueError(launch)
     start = janus.opening(n, seed)
@@ -70,7 +72,7 @@ def settle_with(level, seed, order, launch, control, pulse, contact):
                 targets.append(-page.x if act else page.x)
             earlier[h] = old
             settings = orient(p, settings, targets)
-            if r == 1 and pulse == h:
+            if pulse == h and r in positions:
                 q, u = settings[0]
                 settings[0] = q, network.opp[u]
         pages = []

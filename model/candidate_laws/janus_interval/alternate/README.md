@@ -6,6 +6,8 @@ This is a control for [Janus Interval](../README.md) on 80 homes. Janus is the r
 
 The [paired test](PAIRED.md) uses the same alternate rule for a fixed clock profile and a pulse in each direction. One opening comparison resolves an ambiguity that survives all passive angles.
 
+An [exterior test](SILENCE.md) finds an exact loss of information. Four additional pulses can leave every record at distance three or more unchanged.
+
 ## 1 · What is changed?
 
 An opening product can be read from a copied first report even when the field moves slowly. Here the opening is identical in each pulse and no-pulse comparison. At position one a sender reverses one pole once. This changes its product without changing the verdict. Later replies travel to direct neighbours only.

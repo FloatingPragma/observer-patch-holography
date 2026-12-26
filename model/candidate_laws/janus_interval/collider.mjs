@@ -53,7 +53,7 @@ function step(seed,h,p,odd,control,targets) {
 }
 
 function settle(level,start,arm,hash,mark = h => arm === "source" && h === 0,
-                pulse = null, alternate = false) {
+                pulse = null, alternate = false, positions = [1]) {
   const {n,across,back} = screen(false,level);
   const memory = new Int8Array(3*n).fill(1);
   const homes = Array.from({length:n}, (_,i)=>i);
@@ -83,7 +83,7 @@ function settle(level,start,arm,hash,mark = h => arm === "source" && h === 0,
         });
         const odd = change.reduce((a,b) => a*b) === -1;
         prepare[h] = step(seed,h,signed(tail[1],tail[3]),odd,arm==="control",targets);
-        if (pulse === h && r === 1) prepare[h].poles[0] = OPP[prepare[h].poles[0]];
+        if (pulse === h && positions.includes(r)) prepare[h].poles[0] = OPP[prepare[h].poles[0]];
       }
     }
     const {files} = run({...options,prepare});
@@ -202,4 +202,18 @@ for (const [arm,receipt] of Object.entries(paired)) {
   }
   assert.equal(batch.digest("hex"),receipt.pages);
   console.log(arm,receipt.count,"paired arrival streams checked");
+}
+
+const silence = JSON.parse(readFileSync(new URL("alternate/silence.json",import.meta.url),"utf8"));
+for (const [arm,receipt] of Object.entries(silence)) {
+  const batch = sha();
+  const trials = [[0,0n,0,14821000],[1,0n,0,14821001]];
+  for (const x of eight) for (const source of [67,33]) trials.push([1,x,source,14821002]);
+  for (const [level,x,sender,seed] of trials) {
+    for (const positions of [[1],[1,2,3,4,5]]) {
+      settle(level,seed,"source",batch,h=>Boolean(x&bit(h)),sender,arm==="alternate",positions);
+    }
+  }
+  assert.equal(batch.digest("hex"),receipt.pages);
+  console.log(arm,receipt.count,"pulse train streams checked");
 }
