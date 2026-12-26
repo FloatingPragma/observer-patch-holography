@@ -23,24 +23,29 @@ def directions(bit, axes, coupled):
     return a, 7 if reject else 1
 
 
+def opening(level, seed, h, neighbours, coupled):
+    rng = Random(f"Janus reversal/{seed}/{h}")
+    peer = rng.choice(neighbours)
+    p, q = rng.randrange(12), rng.randrange(12)
+    axes = []
+
+    def compare(v):
+        axes.append(v)
+        return network.side(q, v)
+
+    tag, bit = joint.comparison(lambda u: network.side(p, u), compare, rng)
+    ports = directions(bit, axes, coupled)
+    mask = bit*(1 if rng.getrandbits(1) else -1)
+    return joint.post(level, h, peer, (0, 1), tag, mask), ports
+
+
 def settle(seed, order, coupled):
     pending = {}
 
     def write(h, t, old, heard, neighbours):
         if not t:
-            rng = Random(f"Janus reversal/{seed}/{h}")
-            peer = rng.choice(neighbours)
-            p, q = rng.randrange(12), rng.randrange(12)
-            axes = []
-
-            def compare(v):
-                axes.append(v)
-                return network.side(q, v)
-
-            tag, bit = joint.comparison(lambda u: network.side(p, u), compare, rng)
-            pending[h] = directions(bit, axes, coupled)
-            mask = bit*(1 if rng.getrandbits(1) else -1)
-            return joint.post(1, h, peer, (0, 1), tag, mask)
+            reply, pending[h] = opening(1, seed, h, neighbours, coupled)
+            return reply
 
         def ask(p, request=None, table=None):
             slot, selected, draw = law.ticket(seed, h, t, request, table)

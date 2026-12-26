@@ -22,7 +22,7 @@ z+(1-z)\cos\left(n\alpha\frac{\operatorname{atanh}r_B}{\operatorname{atanh}r_A}\
 z=\frac{g^2}{r_B^2}\ \text{at 4}.
 $$
 
-The first rival advances with bias itself, hence uses the ratio $r_B/r_A$ with the same first angle. Require disjoint predictions on the B comparison with 4 at $n=3$. Require the held interval to meet the logarithmic prediction and exclude the linear one there. A second rival advances on every pair. Require disjoint A intervals at counts 0 and 1 on the same final pair. Check all twelve held means against the exact sign law. All unadvanced pairs must repeat.
+The first rival advances with bias itself, hence uses the ratio $r_B/r_A$ with the same first angle. Require disjoint predictions on the B comparison with 4 at $n=3$. Require the held interval to meet the logarithmic prediction and exclude the linear one there. A second rival advances on every pair. Require disjoint A intervals at counts 0 and 1 on the same final pair. Check all twelve held means against the exact sign law. Until the first advance both hands must repeat. After a turn the setting can stay fixed while successive signs still differ.
 
 ## 2b · Shared readings
 
