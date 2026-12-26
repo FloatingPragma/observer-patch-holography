@@ -93,6 +93,8 @@ For one common phase and fixed tilts the deficits $1-m$ have a common ratio acro
 
 This construction gives calibrated **shared advances on one contact**. Adjacent contacts do not in general advance together. The test does not distinguish an added wait between opportunities, prove a common metric across contacts or establish a frequency in physical units. A controller retaining a word and computing the same response is observationally equivalent. The result gives no particle or rest mass assignment.
 
+In a [relay experiment](DWELL.md) each home runs both hands independently of its partner. A return timed at both ends distinguishes a measured wait from a delay outside the timed interval.
+
 ~~~sh
 python -B -m model.candidate_laws.janus_balance.alternating.wait_replay
 python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_balance/alternating/test_wait.py
