@@ -233,3 +233,15 @@ for (let seed=14890100; seed<14890108; seed++) {
 }
 assert.equal(hash.digest("hex"),shared.pages);
 console.log("Shared turns",shared.count,"authored streams checked");
+
+const blind = JSON.parse(readFileSync(new URL("blind.json",import.meta.url),"utf8"));
+hash = sha();
+for (const [seed,opening,hand] of [
+  [14891000,4,"shared"], [14891100,2,"local"], [14891200,5,"shared"], [14891300,3,"shared"]
+]) {
+  for (let j=0; j<96; j++) {
+    replay(seed+j,BigInt(shared.matching.openings[opening]),{sender:43,wait:2,paired:true,hand});
+  }
+}
+assert.equal(hash.digest("hex"),blind.pages);
+console.log("384 blind trials checked");
