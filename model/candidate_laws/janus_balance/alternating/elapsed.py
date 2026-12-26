@@ -79,7 +79,7 @@ def read(books, arc, position):
     return Reading(item.origin_port[1], item.reply.request[1] < 0, page.q, page.w)
 
 
-def collect():
+def collect(extra_reader=None):
     first, size = 23600000, 192
     sha = sha256()
     counts = Counter()
@@ -95,6 +95,8 @@ def collect():
             if opening.weak:
                 continue
             p = network.pole(opening.port, opening.product)
+            if extra_reader is not None:
+                extra_reader.observe(books, p, targets)
             for h, target in zip(LENGTHS, targets, strict=True):
                 key, second = score(p, read(books, target, 1+h))
                 counts[h, key] += 1

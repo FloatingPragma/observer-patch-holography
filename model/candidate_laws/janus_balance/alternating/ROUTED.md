@@ -4,6 +4,8 @@
 
 [Plan](ROUTE_PLAN.md) · [Service](routed.py) · [Readers and audit](route_trial.py) · [Counts](routed.json) · [Tests](test_routed.py) · [Instrument](PROOF.md)
 
+The [endpoint comparison](ELAPSED.md) tests which transfer counts two readings can distinguish. A [further comparison](STOP.md) lets the observer choose when to ask.
+
 Experimental routed variant of alternating Janus Balance. Janus is the reference candidate and the final law is unknown. This tests a propagation premise of OPH-09 and OPH-11. The matching of the previous experiment has been removed. The active histories travel through ordinary messages.
 
 ## 1 · What goes around the sphere
