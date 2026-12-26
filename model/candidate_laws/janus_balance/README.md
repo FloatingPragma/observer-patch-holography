@@ -18,6 +18,8 @@ The [five-home comparison](FIVE.md) prepares four equal contact terms by sending
 
 The [arithmetic test](RATES.md) shows where an exact five-home preparation needs more than ordinary sharp signs. Changing the contact strengths allows an explicit construction from the private pole draw and fair choices.
 
+The [joint step test](JOINT_STEP.md) asks both neighbours to choose their settings after the preparation. A single port pair separates the coherent prediction from independent responses once the three axial comparisons are fixed.
+
 ## 1 · What changes at the home
 
 A peer asks a question. Inside the home a private draw chooses one of six axes and assigns one outlet for each sign. The home compares its retained direction once with that axis. It uses the matching outlet, reports two signs on the selected port and receives their product from the peer. Neither the unselected label nor the private axis travels. The home keeps the signed port as its next input. Its journal retains every earlier answer.
