@@ -51,6 +51,8 @@ The six blocks cover 1,024 complete books. Under independent ideal tickets acros
 
 The calibration refers to these conditional pair references. The law supplies the shared orientation, stored sign, order of probes and direction of the turn. All tested pairs are disjoint. No signal is shown to spread across successive pairs. No waiting time without new reports, field clock, proper duration, gravitational shift or particle mass has been measured.
 
+The [next comparison](PATH.md) tests the same interval across two overlapping contacts.
+
 ## Replay
 
 The [plan](RING_PLAN.md) fixes the seed blocks and orders. Each group in the [receipt](ring.json) lists the two axial signs and signed product, then $M,E,W$ for each probe in order. Totals are negative then positive. Each digest covers the concatenated book digests in seed order. The independent replay uses the sender's full signed sum and native permutations, checks every contact decision and delivery, and compares all three orders at the first seed in each block. The tests also evaluate the four-dimensional matrix conjugation independently.

@@ -84,6 +84,8 @@ For [two homes with flat local references](CONTACT.md), fully recording messages
 
 A [five-place ring](RING.md) gives one interval across an entire family of recorded comparisons on the same opening. Both neighbours distinguish all five positions. The journal also distinguishes two references that the ring cannot tell apart.
 
+The [two-contact experiment](PATH.md) uses the same interval on a middle home with two different comparison axes. A sum of commuting contact terms cannot produce this response. The near end depends on the far answer by the predicted amount under the stated sequence of probes. Free propagation is still open.
+
 ## Can the same correction carry an unknown input?
 
 [Choosing a question after transfer](TRANSFER.md) exposes the limit of preserving a classical message. For a fresh qubit prepared from such a message under the stated assumptions, the sharp sign score is at most two thirds. Repeating the original question or exposing the preparation can give a perfect score. Both controls do so on the same screen.
