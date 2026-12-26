@@ -4,6 +4,8 @@ A home says which pair contains the answer. Does it also privately choose a memb
 
 [Plan](GROUP_PLAN.md) · [Repair](group.py) · [Path calculation](group_paths.py) · [Peer readings](group_trial.py) · [Receipts](group.json) · [Tests](test_group.py)
 
+A [second implementation](SIX.md) recovers the same replies from six calibrated tables and an equivalence for an ignored answer.
+
 This is an experimental Janus Balance service. Janus is the reference candidate and the final law is open. The question concerns OPH-03 on two local detectors with grouped answers.
 
 ## 1 · Substrate
