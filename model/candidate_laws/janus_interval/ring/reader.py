@@ -71,11 +71,11 @@ def slots(near, h, sizes):
     return [(n, back[k-1], (back[k]+1) % 3) for k, n in enumerate(sizes)]
 
 
-def measure(log, t, ports, *, prime=False):
+def measure(log, t, ports, *, passes=0):
     """Read one book through receipt t. Each slot gives a valence and two return slots."""
-    if t % 2 or t < (6 if prime else 4):
+    if passes not in (0, 1, 2) or t % 2 or t < 4+2*passes:
         raise ValueError("No complete incoming mean at this receipt")
-    scale = (3 if prime else 1)*15**((t-4)//2)
+    scale = (1, 3, 6)[passes]*15**((t-4)//2)
     inside = unpack(log[t-2].reply.pulses)
     rows = [[unpack(packet.pulses) for _, packet in log[r].received] for r in (t-1, t)]
     for k, (size, prev, after) in enumerate(ports):

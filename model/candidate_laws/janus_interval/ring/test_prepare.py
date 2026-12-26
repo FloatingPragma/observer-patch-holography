@@ -36,9 +36,9 @@ def test_seeds():
 
 def test_preparation_has_no_early_readout():
     with pytest.raises(ValueError, match="incoming mean"):
-        list(reader.measure([], 4, [], prime=True))
+        list(reader.measure([], 4, [], passes=1))
     with pytest.raises(ValueError, match="unfiltered"):
-        law.settle(0, 16500000, prime=True, memory=True)
+        law.settle(0, 16500000, passes=1, memory=True)
 
 
 def test_least_affine_power():

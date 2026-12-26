@@ -5,7 +5,9 @@ import { sha } from "../../janus/pinned.mjs";
 
 const records = JSON.parse(readFileSync(new URL("results.json", import.meta.url), "utf8"));
 
-function instrument({n, across, back}, reflect, traffic, split=false, source=null, prime=false) {
+function instrument({n, across, back}, reflect, traffic, split=false, source=null, passes=0) {
+  const prime = passes === 1;
+  const spread = passes === 2;
   const opposite = i => 3*across[i]+back[i];
   const move = (i, k) => i-i%3+(i+k)%3;
   const next = i => move(opposite(i), 1);
@@ -20,7 +22,13 @@ function instrument({n, across, back}, reflect, traffic, split=false, source=nul
     return row;
   });
   const history = [];
-  let values, mark, left, right;
+  const mean = (v, i) => 30/rings[i].length*rings[i].reduce((a,j) => a+v[j],0);
+  const reverse = v => v.map((_, i) => v[opposite(i)]);
+  const average = v => {
+    const b = reverse(v);
+    return b.map((x, i) => mean(v, opposite(i))+mean(b,i)-30*x);
+  };
+  let values, mark, left, right, base;
   return (r, launch, signs, opening) => {
     const offset = new Int8Array(n);
     if (r < 2) return offset;
@@ -30,11 +38,24 @@ function instrument({n, across, back}, reflect, traffic, split=false, source=nul
       right = launch;
       values = left.map((v, i) => (v+5)*right[opposite(i)]);
     }
-    if (r === 4 && prime) {
+    if (r === 2 && spread) {
+      base = launch.map((s, i) => 3*s+3*opening[i][0]+opening[i][3]);
+      left = launch.map((s, i) => (s-opening[i][0])/2);
+      right = reverse(left);
+      values = left.map((v, i) => 3*v+right[i]);
+    } else if (r === 4 && spread) {
+      values = left.map((_, i) => {
+        const j = opposite(i);
+        return 91*(mean(left, j)-15*left[j])+mean(right, j)-15*right[j];
+      });
+    } else if (r === 6 && spread) {
+      // Apply the mean of the two opposite maps twice on the original contrast.
+      values = average(average(left)).map((v, i) => 225*base[i]+2*v);
+    } else if (r === 4 && prime) {
       // Apply the two reflections to the original directed reports separately.
-      const reflectAt = (v, i) => 30/rings[i].length*rings[i].reduce((a,j) => a+v[j],0)-15*v[i];
-      const reverse = right.map((_, i) => right[opposite(i)]);
-      values = left.map((_, i) => reflectAt(left, opposite(i))+reflectAt(reverse, i));
+      const reflectAt = (v, i) => mean(v, i)-15*v[i];
+      const other = reverse(right);
+      values = left.map((_, i) => reflectAt(left, opposite(i))+reflectAt(other, i));
     } else if (r >= 4 && r%2 === 0) {
       const total = rings.map(row => row.reduce((a,j) => a+values[j], 0));
       history.push(total);
@@ -52,14 +73,15 @@ function instrument({n, across, back}, reflect, traffic, split=false, source=nul
       if (source && (r===start || (r===start+4 && source.withdraw))) {
         const {home, slot} = source;
         if (r===start) mark = signs[home];
-        const amount = mark*(r===start ? 2 : -1)*(prime ? 3 : 1)*15**(r/2-1);
+        const amount = mark*(r===start ? 2 : -1)*(spread ? 6 : prime ? 3 : 1)*15**(r/2-1);
         values[opposite(3*home+slot)] += amount;
         values[3*home+(slot+2)%3] -= amount;
       }
     }
     const bytes = [];
     const power = Math.floor(r/2)-1;
-    const bound = prime ? (power ? 6*45**power : 9) : 2*45**power;
+    const bound = spread ? (power<2 ? [4,4140][power] : 11025*45**(power-2))
+                         : prime ? (power ? 6*45**power : 9) : 2*45**power;
     for (let i=0; i<3*n; i++) {
       for (const k of (r%2 ? [prev(prev(i)), next(i)] : [prev(i),i])) {
         const v = values[k];
@@ -103,7 +125,8 @@ export function checkRings(graphs, replay) {
   assert.equal(traffic.digest("hex"), memory.traffic);
   console.log("Memory", "56 streams and the balance packets checked");
   checkSource(graphs[1], replay);
-  checkPreparation(graphs, replay);
+  checkPreparation(graphs, replay, 1);
+  checkPreparation(graphs, replay, 2);
 }
 
 function checkSource(graph, replay) {
@@ -122,17 +145,20 @@ function checkSource(graph, replay) {
   console.log("Sources", "320 streams and the balance packets checked");
 }
 
-function checkPreparation(graphs, replay) {
-  const saved = JSON.parse(readFileSync(new URL("prepare.json", import.meta.url), "utf8"));
+function checkPreparation(graphs, replay, passes) {
+  const twice = passes === 2;
+  const base = twice ? 16700000 : 16500000;
+  const file = twice ? "twice.json" : "prepare.json";
+  const saved = JSON.parse(readFileSync(new URL(file, import.meta.url), "utf8"));
   for (const [level, graph] of graphs.entries()) {
     const pages = sha(), traffic = sha(), controls = sha();
     const trial = (seed, source=null) => replay(seed, null, {
-      level, hand:"shared", balance:instrument(graph, true, traffic, false, source, true), digest:pages
+      level, hand:"shared", balance:instrument(graph, true, traffic, false, source, passes), digest:pages
     });
-    for (let j=0; j<16; j++) {
-      const seed = 16500000+level*100+j;
+    for (let j=0; j<(twice && !level ? 4 : 16); j++) {
+      const seed = base+level*100+j;
       trial(seed);
-      if (j<4) {
+      if (j<4 && !twice) {
         // The control receipt lists all relays before all authored pages per launch.
         const words = [];
         replay(seed, null, {
@@ -162,13 +188,14 @@ function checkPreparation(graphs, replay) {
         for (let i=0; i<labels.length; i++) if (labels[i]===b) labels[i]=a;
       }
       assert.equal(tree.length, 41);
-      for (const start of [6,8,10]) {
-        tree.forEach((tap,j) => trial(16501000+50*(start-6)+j, {...tap,start}));
+      for (const [k,start] of (twice ? [8,10] : [6,8,10]).entries()) {
+        tree.forEach((tap,j) => trial(base+1000+100*k+j, {...tap,start}));
       }
     }
     assert.equal(pages.digest("hex"), saved[level].pages);
     assert.equal(traffic.digest("hex"), saved[level].traffic);
-    assert.equal(controls.digest("hex"), saved[level].controls);
-    console.log("One preparation", level, level ? 143 : 20, "streams checked");
+    if (!twice) assert.equal(controls.digest("hex"), saved[level].controls);
+    const count = twice ? [4,98] : [20,143];
+    console.log("Preparation", passes, "level", level, count[level], "streams checked");
   }
 }
