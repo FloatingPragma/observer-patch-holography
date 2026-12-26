@@ -78,7 +78,7 @@ $$
 
 In homogeneous coordinates $(1,v)$ this is preservation of the Lorentz form up to one scale by the linear map sending $(1,j u_b)$ to $w_{bj}(1,V_{bj})$, where $u_b$ is the unit vector at port $b$. The images are linear by the preceding formula and the input rays span four dimensions. The scale is positive. These are **response coordinates**. The identity gives no physical metric, elapsed time or gravity.
 
-No native protocol for producing all these conditional alternatives at causally separate decisions follows from the identity. The next comparison must specify how the remote conditioning is implemented and which messages are visible. A model that supplies only the ordinary local resets, or that learns the remote setting before answering, cannot claim that result.
+The [private comparison count](SIGN_CHANNEL.md) shows how the same twelve labels can supply every sharp reply after a remote report. No native protocol for producing all these conditional alternatives at causally separate decisions follows from the identity. The next comparison must specify how the remote conditioning is implemented and which messages are visible. A model that supplies only the ordinary local resets, or that learns the remote setting before answering, cannot claim that result.
 
 ~~~sh
 python -B -m model.candidate_laws.janus_balance.steering_trial
