@@ -22,6 +22,8 @@ The [joint step test](JOINT_STEP.md) asks both neighbours to choose their settin
 
 The [conditional test](STEERING.md) starts with three actual comparisons and checks whether the missing probability could follow both the local answer table and the conditional single-home rule. The bounds separate on 80 homes.
 
+The [return test](RETURN.md) distinguishes two explanations of the same sequence of signs. A single fixed bias can account for the proposed sign sequence at every length. A return based only on that bias fails on the 80-home books. The proposed extension needs a growing memory for exact returns.
+
 ## 1 · What changes at the home
 
 A peer asks a question. Inside the home a private draw chooses one of six axes and assigns one outlet for each sign. The home compares its retained direction once with that axis. It uses the matching outlet, reports two signs on the selected port and receives their product from the peer. Neither the unselected label nor the private axis travels. The home keeps the signed port as its next input. Its journal retains every earlier answer.
