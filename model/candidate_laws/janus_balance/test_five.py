@@ -126,6 +126,21 @@ def data():
     return json.loads(Path(__file__).with_name("five.json").read_text(encoding="utf-8"))
 
 
+def test_coordinate_control():
+    # The original wrong sign was too small for the planned intervals to catch.
+    # Check the entry directly as well as testing the resulting spin matrix.
+    _, port = table()["centre2"][0]
+    assert float(four.coordinates(9)[2]) < 0 < float(four.coordinates(port)[2])
+    archived = json.loads(Path(__file__).with_name("five_port9.json").read_text(encoding="utf-8"))
+    for initial, fixed in zip(archived, data(), strict=True):
+        assert initial["sha256"] != fixed["sha256"]
+        for field in ("start", "size", "atlas", "paths", "homes", "cut"):
+            assert initial[field] == fixed[field]
+        for word, (minus, plus) in initial["counts"].items():
+            assert minus+plus == 1125
+            assert abs((plus-minus)/1125-predictions(initial["cut"])[word]) < sqrt(2*log(720)/1125)
+
+
 @pytest.mark.parametrize("cut", [False, True])
 def test_books(cut):
     assert five_trial.collect(cut) == data()[int(cut)]
