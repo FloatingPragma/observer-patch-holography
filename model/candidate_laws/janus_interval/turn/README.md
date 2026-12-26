@@ -6,6 +6,8 @@ This is a fixed-question variant of [Janus Interval](../README.md) using the [sa
 
 [Plan](PLAN.md) · [Rule](rule.py) · [Reader](reading.py) · [Results](results.json) · [Clock transfer](TRANSFER.md) · [Tests](test_turn.py) · [Active return](ECHO.md) · [Paired instrument](PAIRED.md)
 
+A [separate rule with a retained pointer](SHARED.md) tests whether the two ends measure the same activity. It also lets [two surveys](SURVEY.md) recover the map from the authors' readings. The original turn rule below resets its pointer at each word.
+
 ## 1 · What changes inside the home?
 
 Keep the previous two signed directions $a,p$ at the second and third gateways. A signed direction is the requested port times the verdict. At the next word count the contacts that reverse their targets. Call this number $m$. Count the actual decisions, including the correction after two successive changes in disagreement. Three contacts give $0\le m\le3$.
@@ -87,6 +89,9 @@ python -B -m model.candidate_laws.janus_interval.turn.echo
 python -B -m model.candidate_laws.janus_interval.turn.paired
 python -B -m model.candidate_laws.janus_interval.turn.returns
 python -B -m model.candidate_laws.janus_interval.turn.late
+python -B -m model.candidate_laws.janus_interval.turn.shared
+python -B -m model.candidate_laws.janus_interval.turn.blind
+python -B -m model.candidate_laws.janus_interval.turn.survey
 python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_interval/turn
 node model/candidate_laws/janus_interval/turn/collider.mjs "$LDC/docs/kernel"
 ~~~

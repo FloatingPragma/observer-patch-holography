@@ -22,6 +22,8 @@ A [test with fixed questions](turn/README.md) changes the retained direction ins
 
 [Sending a pulse](turn/ECHO.md) can stop the turn count. A [second instrument](turn/PAIRED.md) uses the orientations of the questions to carry the signal while preserving the original angular readings. On every steady preparation with all homes active, sending at reply two distinguishes a short route with a wait from a longer prompt route in the specified test. Sending at three leaves some entire journals identical.
 
+A [retained pointer at each end](turn/SHARED.md) gives two measurable phase responses with an irrational ratio. Both lose contrast. Blind readers distinguished eleven contact counts on repeated trials with known pairings. [Two surveys](turn/SURVEY.md) then recovered the full contact graph from angular measurements without the map. The graphs predicted all 6,800 local signal sequences on fresh launches. The surfaces are finite contact structures. Physical length and proper time remain open.
+
 [Design](DERIVATION.md) · [Plan](PLAN.md) · [Readings](results.json) · [Blind test](LOCATION.md) · [Scorecard](SCORECARD.md) · [Replay](#replay)
 
 ## 1 · What the homes do

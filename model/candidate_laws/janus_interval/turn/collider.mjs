@@ -9,8 +9,7 @@ const root = process.argv[2];
 const {OPP, SIDE, pageOf, screen, tape, run} = await pinned(root);
 const {TURNS} = await import(pathToFileURL(resolve(root, "janus-tables.js")));
 const saved = JSON.parse(readFileSync(new URL("results.json",import.meta.url),"utf8"));
-const {n,across,back} = screen(false,1);
-const homes = Array.from({length:n},(_,i)=>i);
+const graphs = [screen(false,0),screen(false,1)];
 const at = (data,h,k) => pageOf(data[3*h+k]);
 const sign = (p,w) => w === 1 ? p : OPP[p];
 const retained = page => sign(page[1],page[3]);
@@ -30,16 +29,18 @@ function change(old,h,qs) {
 }
 
 function replay(start, x=null, {
-  limit=3, sender=null, wait=null, paired=false, relay=88-sender, emit=4, hand=null
+  limit=3, sender=null, wait=null, paired=false, relay=88-sender, emit=4, hand=null, level=1
 }={}) {
+  const {n,across,back} = graphs[level];
+  const homes = Array.from({length:n},(_,i)=>i);
   let prev, prior, opening = 0n, due=null;
   const bits = new Uint8Array(3*n);
   const history = [];
   const places = new Uint8Array(n);
   let initial;
-  for (let r=0; r<=11; r++) {
+  for (let r=0; r<=(level ? 11 : 5); r++) {
     const seed = start+100000*r;
-    const options = {level:1,seeds:[seed],full:true,named:"all",receipts:true};
+    const options = {level,seeds:[seed],full:true,named:"all",receipts:true};
     const inputs = tape(options,homes);
     const prepare = {};
     if (r && paired) {
@@ -136,7 +137,7 @@ for (let seed=14880000; seed<14880024; seed++) {
 for (let i=0; i<8; i++) {
   const seed = 14881000+100*i;
   const x = replay(seed);
-  for (let j=1; j<=11; j++) replay(seed+j,j===9 || j===11 ? x^(bit(n)-1n) : x);
+  for (let j=1; j<=11; j++) replay(seed+j,j===9 || j===11 ? x^(bit(graphs[1].n)-1n) : x);
 }
 assert.equal(hash.digest("hex"),saved.pages);
 console.log("Fixed questions",saved.count,"authored streams checked");
@@ -245,3 +246,20 @@ for (const [seed,opening,hand] of [
 }
 assert.equal(hash.digest("hex"),blind.pages);
 console.log("384 blind trials checked");
+
+const survey = JSON.parse(readFileSync(new URL("survey.json",import.meta.url),"utf8"));
+for (const [level,receipt] of survey.entries()) {
+  const hand = "shared";
+  const patterns = level ? shared.matching.openings.map(BigInt) :
+    [0x13fe0n,0x1d6b8n,0x279d4n,0x2cf1cn,0x4af4an,0x4f0dan];
+  hash = sha();
+  for (const [i,x] of patterns.entries()) {
+    for (let j=0; j<(level ? 24 : 52); j++) replay(14892000+level*1000+100*i+j,x,{hand,level});
+  }
+  for (let j=0; j<96; j++) replay(14894000+200*level+j,null,{hand,level});
+  for (let sender=0; sender<graphs[level].n; sender++) {
+    replay(14895000+200*level+sender,null,{hand,level,sender,emit:1,paired:true});
+  }
+  assert.equal(hash.digest("hex"),receipt.pages);
+  console.log("Survey",level,receipt.count,"authored streams checked");
+}
