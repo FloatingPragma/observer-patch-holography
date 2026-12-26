@@ -80,6 +80,8 @@ The [agreement clock](ODDS.md) keeps the independent reset and changes how quest
 
 A [second direction](QUADRATURE.md) distinguishes a reversed hand that gives exactly the same public records in distribution on the original questions. Both directions together bound half-step errors under a common elapsed parameter on a fixed range.
 
+For [two homes with flat local references](CONTACT.md), fully recording messages between independent private sources obstructs a joint modular interaction. Sharing one orientation overcomes that restriction. The interval for one native turn then fails to transfer across preparations.
+
 ## Can the same correction carry an unknown input?
 
 [Choosing a question after transfer](TRANSFER.md) exposes the limit of preserving a classical message. For a fresh qubit prepared from such a message under the stated assumptions, the sharp sign score is at most two thirds. Repeating the original question or exposing the preparation can give a perfect score. Both controls do so on the same screen.
