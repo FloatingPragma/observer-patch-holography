@@ -10,7 +10,7 @@ from ..janus_exchange.audit import check, digest
 from . import audit, clock, joint, joint_trial, menu, relation_trial, reversal
 
 
-def inspect(level, seed, books, probe):
+def inspect(level, seed, books, probe, follow=None):
     near, dist, end = audit.shells(level)
     for h, log in enumerate(books):
         check(len(log) == end+2)
@@ -33,6 +33,7 @@ def inspect(level, seed, books, probe):
             peer = near[h][rng.randrange(3)]
             prev = log[t-1].reply.page
             p = network.pole(prev.q, prev.w)
+            table = None
             if t == 1:
                 source = Random(f"Janus test axis/{seed}/{h}")
                 k = source.randrange(2)+(0 if probe else 4)
@@ -48,13 +49,15 @@ def inspect(level, seed, books, probe):
                     request = 0, -1
                 else:
                     request = 4+Random(f"Janus second axis/{seed}/{h}").randrange(2), 1
+            elif follow is not None and t in (4, 5):
+                p, request, table = follow(h, t, log)
             else:
                 request = rng.randrange(12), 1
-            if request == (0, -1):
+            if table is None and request == (0, -1):
                 sign = books[near[h][0]][0].reply.page.x
                 word = (0, 1) if sign > 0 else (1, 0)
                 table = clock.register(clock.change(menu.sharp(0).outlets, word))
-            else:
+            elif table is None:
                 table = menu.sharp(request[0])
             axis = audit.sample(table.masses, rng)
             orient = 1 if rng.getrandbits(64) & 1 else -1

@@ -64,23 +64,23 @@ def test_shorter_words():
         assert x.a*x.a-5*x.b*x.b == Fraction(16**2*41, 125**2)
 
 
-def cosine_bound(q):
-    # Taylor through degree 18 with remainder bounded by the degree 19 term.
+def cosine_bound(q, terms=9):
+    # A Taylor remainder bounded by the next degree, including the zero term.
     term = total = Fraction(1)
-    for k in range(1, 10):
+    for k in range(1, terms+1):
         term *= -q*q/((2*k-1)*2*k)
         total += term
-    error = abs(term)*q/19
+    error = abs(term)*q/(2*terms+1)
     return total-error, total+error
 
 
-def exp_bound(q):
+def exp_bound(q, terms=20):
     term = total = Fraction(1)
-    for k in range(1, 21):
+    for k in range(1, terms+1):
         term *= q/k
         total += term
-    assert 0 < q < 21
-    return total, total+term*q/(21-q)
+    assert 0 < q < terms+1
+    return total, total+term*q/(terms+1-q)
 
 
 def angle(word, lower):
