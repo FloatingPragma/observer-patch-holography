@@ -318,3 +318,19 @@ for (const [level,size] of [[0,20],[1,80]]) {
   assert.equal(digest.digest("hex"),dynamic[level].pages);
   console.log("Changing rates",level,dynamic[level].count,"authored streams checked");
 }
+
+const ordinary = JSON.parse(readFileSync(new URL("tail/ordinary.json",import.meta.url),"utf8"));
+for (const [level,receipt] of ordinary.entries()) {
+  const digest = sha();
+  for (let i=0; i<16; i++) settle(level,14860000+1000*level+i,"free-tail",digest);
+  for (const x of [0n,BigInt(receipt.second)]) {
+    settle(level,14862000+level,"tail",digest,h=>Boolean(x&bit(h)));
+  }
+  assert.equal(digest.digest("hex"),receipt.pages);
+  console.log("Ordinary",level,18,"authored streams checked");
+}
+const angular = JSON.parse(readFileSync(new URL("tail/angular.json",import.meta.url),"utf8"));
+const terminal = sha();
+for (let seed=14870000; seed<14870096; seed++) settle(1,seed,"free-tail",terminal);
+assert.equal(terminal.digest("hex"),angular.pages);
+console.log("Terminal directions",96,"authored streams checked");

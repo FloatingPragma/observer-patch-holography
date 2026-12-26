@@ -16,6 +16,8 @@ With the [alternate contact](alternate/PAIRED.md), preparations with identical p
 
 An [exact bound on a contact](clearance/README.md) shows why a changing delay needs an extra observable under quiet reset and count conservation. Two request orientations can supply it. The endpoints recover every input with one later delivery, yet a distant group can still miss four pulses.
 
+An alternative [contact with memory](tail/README.md) keeps the first response and changes the next one. On eighty homes four observers suffice to predict the pattern of questions from a single passive release. Three cannot guarantee it with the same readings. Two disjoint groups predicted the distribution of 4,608 later turns at other homes. The chart and the relation between the products and settings are supplied.
+
 [Design](DERIVATION.md) · [Plan](PLAN.md) · [Readings](results.json) · [Blind test](LOCATION.md) · [Scorecard](SCORECARD.md) · [Replay](#replay)
 
 ## 1 · What the homes do
