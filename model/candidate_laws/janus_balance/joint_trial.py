@@ -40,7 +40,7 @@ def opening(p, q, rng):
     sign = 1 if p == v or p in network.frames.R[v] else -1
     tag = next(i for i, t in enumerate(joint.TURNS) if t[w] == (v if sign < 0 else network.opp[v]))
     x = sign if rng.getrandbits(1) else -sign
-    return (x, tag, x, 1), sign
+    return (x, tag, x, 1), sign, (a, b) if use_two else (u,)
 
 
 def verify(level, seed, inputs, books, control):

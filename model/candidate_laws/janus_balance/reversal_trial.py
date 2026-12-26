@@ -10,7 +10,7 @@ from ..janus_exchange.audit import check, digest
 from . import audit, clock, joint, joint_trial, law, menu, relation_trial, reversal
 
 
-def inspect(level, seed, books, probe, follow=None, other=False, tagged=None):
+def inspect(level, seed, books, probe, follow=None, other=False, tagged=None, pair=None):
     near, dist, end = audit.shells(level)
     for h, log in enumerate(books):
         check(len(log) == end+2)
@@ -25,7 +25,7 @@ def inspect(level, seed, books, probe, follow=None, other=False, tagged=None):
                 rng = Random(f"Janus reversal/{seed}/{h}")
                 peer = near[h][rng.randrange(3)]
                 p, q = rng.randrange(12), rng.randrange(12)
-                page, bit = joint_trial.opening(p, q, rng)
+                page, bit, axes = joint_trial.opening(p, q, rng)
                 check(entry.reply == (peer, (0, 1), page))
                 continue
 
@@ -39,6 +39,8 @@ def inspect(level, seed, books, probe, follow=None, other=False, tagged=None):
                 k = source.randrange(2)+(0 if probe else 4)
                 p = source.randrange(12)
                 request = joint.TURNS[prev.q][k], 1
+            elif pair is not None and t in (2, 3):
+                p, request, table = pair(log, t, bit, axes)
             elif t == 2 and not probe:
                 request = 4, 1
             elif t == (2 if probe else 3):
