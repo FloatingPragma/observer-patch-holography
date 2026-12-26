@@ -89,9 +89,10 @@ def service(level, home, peer, p, q, u):
 
 def relay(level, home, peer, page):
     x, q, y, w = page
-    (i, a), (j, b), (k, c) = (
-        network.transmit(level, home, peer, (q, sign)) for sign in (x, y, w)
-    )
+    send = network.transmit
+    i, a = send(level, home, peer, (q, x))
+    j, b = send(level, home, peer, (q, y))
+    k, c = send(level, home, peer, (q, w))
     assert i == j == k == q
     return Page(a, q, b, c)
 
