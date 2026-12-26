@@ -21,7 +21,7 @@ def measure(books, slot, allowed):
 
 
 def classify(i, j, samples):
-    n, total = samples[tuple(sorted((i, j)))]
+    n, total = samples.get(tuple(sorted((i, j))), (0, 0))
     if not n or not total or (i == j and total != n):
         raise ValueError("Missing or unresolved calibration")
     return 0 if i == j else 6 if total == -n else 2 if total > 0 else 4
