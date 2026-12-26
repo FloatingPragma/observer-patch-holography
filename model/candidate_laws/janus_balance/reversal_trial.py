@@ -7,10 +7,10 @@ from random import Random
 
 from ..janus import network
 from ..janus_exchange.audit import check, digest
-from . import audit, clock, joint, joint_trial, menu, relation_trial, reversal
+from . import audit, clock, joint, joint_trial, law, menu, relation_trial, reversal
 
 
-def inspect(level, seed, books, probe, follow=None, other=False):
+def inspect(level, seed, books, probe, follow=None, other=False, tagged=None):
     near, dist, end = audit.shells(level)
     for h, log in enumerate(books):
         check(len(log) == end+2)
@@ -25,7 +25,7 @@ def inspect(level, seed, books, probe, follow=None, other=False):
                 rng = Random(f"Janus reversal/{seed}/{h}")
                 peer = near[h][rng.randrange(3)]
                 p, q = rng.randrange(12), rng.randrange(12)
-                page = joint_trial.independent_page(p, q, rng)
+                page, bit = joint_trial.opening(p, q, rng)
                 check(entry.reply == (peer, (0, 1), page))
                 continue
 
@@ -50,7 +50,17 @@ def inspect(level, seed, books, probe, follow=None, other=False):
                 elif other:
                     request = 9-turn.index(first.q), 1
                 else:
-                    request = 4+Random(f"Janus second axis/{seed}/{h}").randrange(2), 1
+                    j = 4+Random(f"Janus second axis/{seed}/{h}").randrange(2)
+                    request = j, 1
+                    if tagged == "private":
+                        reset = Random(f"Janus private axis/{seed}/{h}").randrange(2)
+                        p = network.pole(4+reset, -first.w)
+                    elif tagged in ("reused", "public"):
+                        raw = bit if tagged == "reused" else log[0].reply.page.x
+                        p = network.pole(4+int(raw < 0), -first.w)
+                    if tagged is not None and log[1].received[0][1].page.x < 0:
+                        request = law.JOINT
+                        table = law.certified(clock.change(menu.sharp(j).outlets, (0, 1)))
             elif follow is not None and t in (4, 5):
                 p, request, table = follow(h, t, log)
             else:

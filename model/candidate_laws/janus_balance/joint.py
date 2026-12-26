@@ -42,7 +42,7 @@ def aim(ask, rng):
     return rng.choice(candidates(network.pole(u, ask(u)), network.pole(v, ask(v))))
 
 
-def detector(first, second, rng):
+def comparison(first, second, rng):
     """Each callback returns one sign. Neither port address is exposed."""
     w = aim(second, rng)
     oriented = tuple(r[w] for r in TURNS)
@@ -50,6 +50,11 @@ def detector(first, second, rng):
     y = first(oriented[j])
     # Post the turn pointing away from the first input in this opposite pair.
     tag = j if y < 0 else oriented.index(network.opp[oriented[j]])
+    return tag, y
+
+
+def detector(first, second, rng):
+    tag, y = comparison(first, second, rng)
     return tag, y*(1 if rng.getrandbits(1) else -1)
 
 
