@@ -16,6 +16,10 @@ from .exact import Q
 def independent_reply(p, q, seed, h, r, row):
     rng = Random(f"Janus paired signs/{seed}/{h}/{r}")
     peer = row[rng.randrange(3)]
+    return peer, law.JOINT, independent_page(p, q, rng)
+
+
+def independent_page(p, q, rng):
     use_two = audit.sample((1-joint.DOUBLE, joint.DOUBLE), rng)
     if use_two:
         a, b = joint.PAIRS[rng.randrange(15)]
@@ -32,7 +36,7 @@ def independent_reply(p, q, seed, h, r, row):
     sign = 1 if p == v or p in network.frames.R[v] else -1
     tag = next(i for i, t in enumerate(joint.TURNS) if t[w] == (v if sign < 0 else network.opp[v]))
     x = sign if rng.getrandbits(1) else -sign
-    return peer, law.JOINT, (x, tag, x, 1)
+    return x, tag, x, 1
 
 
 def verify(level, seed, inputs, books, control):

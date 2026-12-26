@@ -6,7 +6,7 @@ Janus Balance is a separate experimental law. It changes how a private compariso
 
 [Plan](PLAN.md) · [Derivation](DERIVATION.md) · [Scorecard](SCORECARD.md) · [Two detector clocks](CLOCK.md) · [Run the tests](#replay)
 
-A [two-input detector](JOINT.md) uses at most three private signs to answer one joint question. One sign from each port cannot match this response. The two directions supplied after the answer can repeat the label with probability at most one half. A [retained turn](RELATION.md) lets the home repeat a label, change the joint question and predict two later sharp signs.
+A [two-input detector](JOINT.md) uses at most three private signs to answer one joint question. One sign from each port cannot match this response. The two directions supplied after the answer can repeat the label with probability at most one half. A [retained turn](RELATION.md) lets the home repeat a label, change the joint question and predict two later sharp signs. A [grouped question](GROUP.md) tests whether the home can retain the distinction that the peer never asked it to report.
 
 ## 1 · What changes at the home
 
