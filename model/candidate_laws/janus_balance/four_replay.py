@@ -164,6 +164,11 @@ def inspect(level, seed, arm, books):
             post(c, t+4, right*tau)
             post(b, t+4, sigma*w)
 
+    verify(books, near, distances, end, replays, post)
+
+
+def verify(books, near, distances, end, replays, post):
+    check(len(books) == len(near))
     for h, log in enumerate(books):
         check(len(log) == end+2)
         for t, entry in enumerate(log):
