@@ -17,7 +17,7 @@ def turn(axis, p, count):
     return ring[(ring.index(p)+count) % 5]
 
 
-def settle(level, seed, launch=None, mode="full", order=None):
+def settle(level, seed, launch=None, mode="full", order=None, *, pulses=None):
     size = network.levels()[level][0].n_homes
     if mode not in ("full", "still", "parity") or (launch is not None and not 0 <= launch < 1 << size):
         raise ValueError("Invalid mode or opening")
@@ -46,6 +46,9 @@ def settle(level, seed, launch=None, mode="full", order=None):
             steps = {"full": n, "still": 0, "parity": n % 2}[mode]
             p = turn(signed(old[1]), signed(old[2]), steps)
             settings = orient(p, settings, targets)
+            if pulses and h in pulses and pulses[h](t, heard):
+                q, u = settings[0]
+                settings[0] = q, network.opp[u]
         pages = []
         for j, (q, u) in zip(near, settings, strict=True):
             page = janus.service(level, h, j, p, q, u)

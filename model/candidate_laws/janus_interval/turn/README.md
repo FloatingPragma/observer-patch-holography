@@ -4,7 +4,7 @@
 
 This is a fixed-question variant of [Janus Interval](../README.md) using the [same contact decisions](../tail/README.md). Janus remains the reference candidate and the final law is open. The angular clock measures a specified operation. Its dimensionless calibration uses a conditional qubit reference. Elapsed proper time remains open.
 
-[Plan](PLAN.md) · [Rule](rule.py) · [Reader](reading.py) · [Results](results.json) · [Clock transfer](TRANSFER.md) · [Tests](test_turn.py)
+[Plan](PLAN.md) · [Rule](rule.py) · [Reader](reading.py) · [Results](results.json) · [Clock transfer](TRANSFER.md) · [Tests](test_turn.py) · [Active return](ECHO.md)
 
 ## 1 · What changes inside the home?
 
@@ -83,6 +83,7 @@ From the repository root with the [pinned environment and Collider](../README.md
 ~~~sh
 python -B -m model.candidate_laws.janus_interval.turn.trial
 python -B -m model.candidate_laws.janus_interval.turn.transfer
+python -B -m model.candidate_laws.janus_interval.turn.echo
 python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_interval/turn
 node model/candidate_laws/janus_interval/turn/collider.mjs "$LDC/docs/kernel"
 ~~~

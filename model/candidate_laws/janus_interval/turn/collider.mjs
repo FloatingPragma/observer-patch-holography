@@ -25,8 +25,8 @@ const step = Array.from({length:12},(_,a)=>{
   return move.map((_,i)=>move[generator[move.indexOf(i)]]);
 });
 
-function replay(start, x=null, limit=3) {
-  let prev, prior, opening = 0n;
+function replay(start, x=null, limit=3, sender=null, wait=null) {
+  let prev, prior, opening = 0n, due=null;
   const bits = new Uint8Array(3*n);
   for (let r=0; r<=11; r++) {
     const seed = start+100000*r;
@@ -62,6 +62,17 @@ function replay(start, x=null, limit=3) {
         return a;
       });
       prepare[h] = {opening:first,poles:poles.map((u,k)=>sign(u,raw[(k+1)%3]*goals[k]))};
+      if (sender!==null && h===88-sender && wait!==null && due===null) {
+        const passive = [1,-1,-1,1][(r-1)%4];
+        for (const k of [0,1,2]) {
+          const j = across[3*h+k];
+          if (product(prev,j)!==(opening&bit(j) ? -passive : passive)) due=r+wait;
+        }
+      }
+      if (sender!==null && ((h===sender && r===1) || (h===88-sender && due===r))) {
+        const u = prepare[h].poles;
+        u[0]=OPP[u[0]];
+      }
     }
     const {files} = run({...options,prepare});
     const pages = files.get("pages-"+seed+".bin");
@@ -101,3 +112,18 @@ for (let seed=14883000; seed<14883072; seed++) {
 }
 assert.equal(hash.digest("hex"),transfer.pages);
 console.log("Shared receipts",4*transfer.repetitions,"authored streams checked");
+
+const echo = JSON.parse(readFileSync(new URL("echo.json",import.meta.url),"utf8"));
+const single = 0x1e242e4e24ee2eb4ed2bn;
+hash = sha();
+for (const h of [43,45]) replay(14883999,single,3,h);
+for (let seed=14884000; seed<14884004; seed++) {
+  for (const h of [43,45]) {
+    for (const wait of [null,0,1,2]) {
+      for (const x of [single,triple]) replay(seed,x,3,h,wait);
+    }
+  }
+}
+for (let seed=14884100; seed<14884196; seed++) replay(seed,triple,3,43,0);
+assert.equal(hash.digest("hex"),echo.pages);
+console.log("Active returns",echo.count,"authored streams checked");
