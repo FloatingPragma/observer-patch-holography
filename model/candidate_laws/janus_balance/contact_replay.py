@@ -7,7 +7,7 @@ from ..janus_exchange.audit import check
 from . import audit, joint_trial, menu
 
 
-def inspect(level, seed, arm, books, partners):
+def inspect(level, seed, arm, books, partners, *, samples=0, fixed=False):
     near, dist, end = audit.shells(level)
     check(len(books) == len(near))
     turn, = (r for r in network.frames.turns if r[0] == 0 and r[1] == 7)
@@ -41,20 +41,27 @@ def inspect(level, seed, arm, books, partners):
             p = prev.q if prev.w > 0 else network.opp[prev.q]
             q = 0
             if t == 1:
-                p = 0 if bit > 0 else network.opp[0]
                 s = prev.x*dict(inbound)[mate].page.x
-            elif t <= 9:
-                receiving = t in ((2, 3, 6, 7) if h < mate else (4, 5, 8, 9))
-                if not t % 2:
+            position = t-samples
+            if position <= 0:
+                p = network.opp[0] if h > mate and veto else 0
+                q = 1
+            elif position == 1:
+                p = 0 if bit > 0 else network.opp[0]
+            elif position <= ((7 if level else 3) if samples else 9):
+                receiving = position in ((2, 3, 6, 7) if h < mate else (4, 5, 8, 9))
+                if not position % 2:
                     first = turn[turn[1]] if receiving else 1
                     p = first if prev.x > 0 else network.opp[first]
                     q = first if receiving else 0
                 elif receiving:
                     q = 1
                     if arm != "muted":
-                        direction = s*dict(inbound)[mate].page.w
-                        for _ in range(1 if t < 6 else 2):
-                            q = turn[q] if direction > 0 else turn.index(q)
+                        reports = books[max(h, mate)][1:1+samples]
+                        turns = 1 if fixed else 1+sum(e.reply.page.w for e in reports)
+                        signed = s*dict(inbound)[mate].page.w*turns
+                        for _ in range(abs(signed)*(1 if position < 6 else 2)):
+                            q = turn[q] if signed > 0 else turn.index(q)
 
             ticket = Random(f"Janus balance/{seed}/{h}/{t}")
             peer = near[h][ticket.randrange(3)]
