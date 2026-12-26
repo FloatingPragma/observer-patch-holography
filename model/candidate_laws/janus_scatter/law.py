@@ -1,0 +1,74 @@
+"""Janus Scatter. Reversible contact service using the six second signs."""
+
+from math import prod
+from random import Random
+
+from ..janus import network
+from ..janus_exchange.law import settle_pages
+from ..janus_turn import law as turn
+
+
+def rotate(values, shift):
+    return [values[(k-shift) % 3] for k in range(3)]
+
+
+def read(word):
+    route, *pages = word
+    if not route:
+        return [page.y for page in pages]
+    a = [page.y for page in pages[::2]]
+    return rotate([b.y * a[i] * prod(a) for i, b in enumerate(pages[1::2])], -route)
+
+
+def settle(level, seed, rule="scatter", mark=-2, order=0):
+    """mark=-2 draws ordinary signs, -1 sets all positive, 0 or 1 marks one."""
+    if mark not in (-2, -1, 0, 1) or (rule != "scatter" and mark != -2):
+        raise ValueError("Invalid preparation")
+    if rule == "free":
+        return turn.settle(level, seed, order=order)
+    if rule not in ("scatter", "fixed"):
+        raise ValueError("Invalid rule")
+    near = network.levels()[level][0].across.tolist()
+    tapes = [Random(f"Janus turn/{seed}/{h}") for h in range(len(near))]
+    votes = {}
+
+    def write(h, r, old, heard, neighbours):
+        rng = tapes[h]
+
+        def send(k, q, y, w):
+            return turn.service(level, h, neighbours[k % 3], q, y, w)
+        if not r:
+            pages = []
+            for i in range(3):
+                q, w, y = rng.randrange(12), turn.bit(rng), turn.bit(rng)
+                if mark != -2:
+                    y = -1 if 3*h+i == mark else 1
+                pages.append(send(i, q, y, w))
+            return (0, *pages)
+
+        back = [(heard[j], near[j].index(h)) for j in neighbours]
+        u = [read(word)[k] for word, k in back]
+        v = rotate(u, 1 if rule == "fixed" or sum(u) > 0 else -1)
+        incoming = [turn.active(word, k) for word, k in back]
+        ps = [turn.direction(page) for page in incoming]
+        delta = votes[h] if r > 1 else turn.orientation(*ps) or prod(u)
+        first, second = [], []
+        for i, p in enumerate(ps):
+            request, flag = turn.compare(rng, p, None, 1)
+            a = send(i+delta, *request)
+            first.append(a)
+            other, _ = turn.compare(rng, turn.direction(a), p if flag else None, 1)
+            second.append(other)
+
+        mask = prod(a.y for a in first)
+        tally = 0
+        pages = []
+        for i, (q, _, w) in enumerate(second):
+            a = first[i]
+            b = send(i-delta, q, v[(i-delta) % 3]*a.y*mask, w)
+            pages.extend((a, b))
+            tally += turn.orientation(turn.direction(b), turn.direction(a), ps[i]) or b.y
+        votes[h] = 1 if tally > 0 else -1
+        return (delta, *pages)
+
+    return settle_pages(level, order, write, turn.receive)

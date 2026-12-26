@@ -75,7 +75,7 @@ function geometry(SIDE, OPP) {
   return { parallel, turns, tilts, index };
 }
 
-export async function setup(root) {
+export async function setup(root, sharing = null) {
   const { screen, PyRandom, OPP, SIDE } = await pinned(root);
   const { FRAME_L0, FRAME_L1, PULSE } =
     await import(pathToFileURL(resolve(root, "janus-tables.js")));
@@ -126,7 +126,8 @@ export async function setup(root) {
     if (!heard.length) {
       const word = [0];
       for (let i = 0; i < 3; i++) {
-        const q = rng.below12(), w = coin(rng), y = coin(rng);
+        const q = rng.below12(), w = coin(rng), raw = coin(rng);
+        const y = sharing ? sharing.opening(start+i, raw) : raw;
         word.push(service(contacts[start+i], q, start+i === flip ? -w : w, y));
       }
       return Object.freeze(word);
@@ -144,14 +145,20 @@ export async function setup(root) {
     if (fixed === true) delta = 1;
     if (fixed === "vote" && votes[h]) delta = votes[h];
     const word = [delta];
+    // Reserve all six pages in their original order. A joint service can
+    // use signs from different pairs before either partner sees a page.
+    const tickets = Array.from({ length: 6 }, () => ({
+      q: rng.below12(), bits: rng.u32(), branch: draw(rng), fair: coin(rng), tilt: draw(rng),
+    }));
+    const signs = tickets.map(({ bits }) => bits >>> 31 ? 1 : -1);
+    if (sharing) sharing.assign(heard, back.slice(start, start+3), delta, signs);
     let vote = 0;
     for (let i = 0; i < 3; i++) {
       let m = p[i], flagged = false;
       for (let j = 0; j < 2; j++) {
         const ch = contacts[start + (i + (j ? -delta : delta) + 3)%3];
-        // Consume an entire ticket set even when the answer is certain.
-        const q = rng.below12(), bits = rng.u32(), y = bits >>> 31 ? 1 : -1;
-        const branch = draw(rng), fair = coin(rng), tilt = draw(rng);
+        const { q, bits, branch, fair, tilt } = tickets[2*i+j];
+        const y = signs[2*i+j];
         let w = SIDE[m][q];
         if (!parallel(m,q)) {
           if (below(branch, c)) {
