@@ -32,13 +32,18 @@ def update(v, sign, forward):
 
 
 @cache
-def probabilities(v, sharp, q):
+def probabilities(v, sharp, q, turned=False):
     target = return_rule.port(q) if sharp else return_rule.M
-    p = (1+return_rule.inner(v, target))/2
-    table = sign_channel.compile_reply(p)
+    mean = return_rule.inner(v, target)
+    if turned:
+        check(sharp)
+        axis = return_rule.M
+        mean = 2*return_rule.inner(axis, target)*return_rule.inner(v, axis)/return_rule.D-mean
+    p = (1+mean)/2
+    table = sign_channel.compile_reply(p, limit=19 if turned else 13)
     weights = sign_channel.counts(len(table)-1)
     check(sum(x*y for x, y in zip(weights, table, strict=True)) == p)
-    check(len(table) <= (14 if sharp else 3))
+    check(len(table) <= (20 if turned else (14 if sharp else 3)))
     return table
 
 

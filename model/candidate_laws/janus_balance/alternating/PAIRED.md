@@ -4,6 +4,8 @@
 
 [Plan](PAIR_PLAN.md) · [Service](routed.py) · [Reader](pair_trial.py) · [Receipt](paired.json) · [Tests](test_paired.py) · [Independent pulses](ROUTED.md)
 
+The [next comparison](DRIVEN.md) lets a reported answer affect another route at a fixed question.
+
 Experimental variant of alternating Janus Balance. Janus is the reference candidate and the final law is unknown. This is a finite test of interaction and memory for OPH-04 and OPH-11. It keeps the contact chart, opening, two types of question and [alternating instrument](PROOF.md). The change is in how three first pulses share one fair choice.
 
 ## 1 · What information can survive?

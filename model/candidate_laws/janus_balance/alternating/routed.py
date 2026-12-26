@@ -38,23 +38,27 @@ def relay(level, j, h, word):
                         balance.relay(level, j, h, p.reply)) for p in word)
 
 
-def comparison(word, peer):
-    return prod(p.reply.page.x for p in word if p.reply.peer != peer)
+def comparison(word, peer, second=False):
+    return prod(p.reply.page.y if second else p.reply.page.x
+                for p in word if p.reply.peer != peer)
 
 
-def pulses(level, seed, h, r, earlier, heard, neighbours):
-    inputs = [comparison(heard[j], h) for j in neighbours]
+def pulses(level, seed, h, r, earlier, heard, neighbours, second):
+    inputs = [comparison(heard[j], h, second) for j in neighbours]
     flip = 2*Random(f"Janus comparisons/{level}/{seed}/{h}/{r}").getrandbits(1)-1
     return [flip * inputs[i-2] * inputs[i-1] * (comparison(earlier, j) if earlier else 1)
             for i, j in enumerate(neighbours)]
 
 
-def settle(level, seed, order=0, *, paired=False):
+def settle(level, seed, order=0, *, paired=False, drive=None):
     if level not in (0, 1):
         raise ValueError("Unregistered chart")
+    if drive not in (None, "settings", "turn") or (paired and drive is not None):
+        raise ValueError("Choose one coupling")
     previous = {}
 
     def write(h, r, old, heard, neighbours):
+        turned = [False]*3
         if old is None:
             pending = [law.Record(1, True)]*3
         else:
@@ -65,12 +69,15 @@ def settle(level, seed, order=0, *, paired=False):
                 if pending[slot] is not None:
                     raise ValueError("Two input histories would use the same gateway")
                 pending[slot] = continue_report(packet)
+                if drive == "turn" and pending[slot].sharp:
+                    turned[slot] = comparison(old, j) != comparison(heard[j], h)
         first = [None]*3
-        if paired and old is not None:
-            first = pulses(level, seed, h, r, previous.get(h), heard, neighbours)
+        if (paired or drive is not None) and old is not None:
+            first = pulses(level, seed, h, r, previous.get(h), heard, neighbours,
+                           drive is not None)
             previous[h] = old
-        return tuple(pack(record, law.exchange(level, seed, h, f"{r}/{slot}",
-                                              neighbours[slot], record, pulse=first[slot]))
+        return tuple(pack(record, law.exchange(level, seed, h, f"{r}/{slot}", neighbours[slot],
+                                              record, pulse=first[slot], turned=turned[slot]))
                      for slot, record in enumerate(pending))
 
     return settle_pages(level, order, write, relay)

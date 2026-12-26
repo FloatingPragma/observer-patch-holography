@@ -56,7 +56,7 @@ def periods(level, fixed):
     return dict(result)
 
 
-def inspect(level, seed, books, *, pulses=None):
+def inspect(level, seed, books, *, pulses=None, turns=None):
     """Walk every opening forward, reconstructing all packets before checking copies."""
     near, distances, end = audit.shells(level)
     trace = {}
@@ -64,6 +64,7 @@ def inspect(level, seed, books, *, pulses=None):
         for b in row:
             h, j = a, b
             anchor, excess = 1, 0
+            prior = None
             v, sharp = return_rule.port(anchor), False
             for r in range(end+1):
                 slot = near[h].index(j)
@@ -73,7 +74,8 @@ def inspect(level, seed, books, *, pulses=None):
                     x = pulses[h, r][slot]
                 else:
                     x = 1 if rng.getrandbits(1) else -1
-                w = trial.product(trial.probabilities(v, sharp, q), rng)
+                turn = turns is not None and sharp and (prior, h, r-1) in turns
+                w = trial.product(trial.probabilities(v, sharp, q, turn), rng)
                 reply = j, (q, 1 if sharp else -1), (x, q, x*w, w)
                 sense = 1 if r % 2 == 0 else -1
                 check((h, r, slot) not in trace)
@@ -85,6 +87,7 @@ def inspect(level, seed, books, *, pulses=None):
                 else:
                     v, sharp = trial.update(v, w, sense > 0), x > 0
                     excess += w
+                prior = h
                 h, j = j, near[j][(near[j].index(h)-sense) % 3]
     words = {(h, r): tuple(trace[h, r, k] for k in range(3))
              for h in range(len(near)) for r in range(end+1)}

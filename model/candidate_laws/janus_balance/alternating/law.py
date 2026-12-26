@@ -75,19 +75,24 @@ def advance(record, reply):
 
 
 @cache
-def decision(record, request):
+def decision(record, request, turned=False):
     v = responses(record.anchor, record.starts_forward, record.count)
+    if turned:
+        if not record.sharp:
+            raise ValueError("Only a terminal sharp comparison can turn")
+        v = mix(2*inner(v, M)/D, M, -1, v)
     y = inner(v, direction(request[0]) if record.sharp else M)
-    return sign_channel.compile_reply((1+y)/2, limit=13 if record.sharp else 2)
+    limit = 19 if turned else (13 if record.sharp else 2)
+    return sign_channel.compile_reply((1+y)/2, limit=limit)
 
 
-def exchange(level, seed, h, r, peer, record, *, pulse=None):
+def exchange(level, seed, h, r, peer, record, *, pulse=None, turned=False):
     send = network.transmit
     rng = Random(f"Janus alternating/{level}/{seed}/{h}/{r}")
     request = (rng.randrange(12), 1) if record.sharp else law.JOINT
     code = send(level, peer, h, request)
     x = 2*rng.getrandbits(1)-1 if pulse is None else pulse
-    w = sign_channel.draw(decision(record, code), rng)
+    w = sign_channel.draw(decision(record, code, turned), rng)
     q = code[0]
     i, a = send(level, h, peer, (q, x))
     j, b = send(level, h, peer, (q, x*w))
