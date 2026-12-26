@@ -64,11 +64,11 @@ def recover(last, edges, steps, fixed):
     return words
 
 
-def check_votes(h, book, near, count):
+def check_votes(h, book, near, count, routed=False):
     """Reconstruct routes from this author's inputs, verdicts and tie signs."""
     first = book[1][1]
     incoming = tuple(turn.inputs(near, h, first))
-    delta = turn.orientation(*incoming) or prod(
+    delta = (0 if routed else turn.orientation(*incoming)) or prod(
         y(word[1+near[j].index(h)]) for j, word in zip(near[h], first, strict=True))
     for word, heard, _ in book[1:count+1]:
         if word[0] != delta:
@@ -76,7 +76,7 @@ def check_votes(h, book, near, count):
         tally = 0
         for i, p in enumerate(turn.inputs(near, h, heard)):
             a, b = word[1+2*i:3+2*i]
-            tally += turn.orientation(turn.signed(b), turn.signed(a), p) or y(b)
+            tally += y(b) if routed else (turn.orientation(turn.signed(b), turn.signed(a), p) or y(b))
         delta = 1 if tally > 0 else -1
 
 
@@ -86,7 +86,7 @@ def audit(data, rule):
     edges, fixed = wiring(near), rule == "fixed"
     count = len(books[0])-2
     for h, book in enumerate(books):
-        check_votes(h, book, near, count)
+        check_votes(h, book, near, count, rule == "routed")
     last = [book[count][0] for book in books]
     opening = [labels(book[0][0]) for book in books]
     restored = recover(last, edges, count, fixed)

@@ -10,6 +10,8 @@ Janus Scatter is an experimental relative of Janus Turn. The final law remains o
 
 **2b · Shared records.** The homes match words on adjacent contacts and agree on delivered openings. The circuit lengths count contacts. No physical duration has been established.
 
+The [two corrections](repair/README.md) have a separate scope. In the Routed control the [entropy minimum and sharp update](repair/PROJECTION.md) address A3 and OPH-02–03 given a reference, a cover, a sign service and restrictions on comparisons. The dated exchanges leave OPH-09 open. The [memory bound](repair/MEMORY.md) limits persistence through directions alone for OPH-18. These results give no additional credit to the original Scatter rule below.
+
 ## Common scorecard
 
 [Requirements and evidence guide](../REQUIREMENTS.md) · OpenWave is deferred until every OPH row closes on this law.

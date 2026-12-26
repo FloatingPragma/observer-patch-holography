@@ -144,10 +144,11 @@ export async function setup(root, sharing = null) {
     let delta = turns[index(p[0],p[1],p[2])] || tie;
     if (fixed === true) delta = 1;
     if (fixed === "vote" && votes[h]) delta = votes[h];
+    if (fixed === "signs") delta = votes[h] || tie;
     const word = [delta];
     // Reserve all six pages in their original order. A joint service can
     // use signs from different pairs before either partner sees a page.
-    const tickets = Array.from({ length: 6 }, () => ({
+    const tickets = sharing?.probes ? sharing.probes(rng, OPP) : Array.from({ length: 6 }, () => ({
       q: rng.below12(), bits: rng.u32(), branch: draw(rng), fair: coin(rng), tilt: draw(rng),
     }));
     const signs = tickets.map(({ bits }) => bits >>> 31 ? 1 : -1);
@@ -157,10 +158,13 @@ export async function setup(root, sharing = null) {
       let m = p[i], flagged = false;
       for (let j = 0; j < 2; j++) {
         const ch = contacts[start + (i + (j ? -delta : delta) + 3)%3];
-        const { q, bits, branch, fair, tilt } = tickets[2*i+j];
+        const { q, bits, branch, fair, tilt, probe } = tickets[2*i+j];
         const y = signs[2*i+j];
         let w = SIDE[m][q];
-        if (!parallel(m,q)) {
+        if (probe !== undefined) {
+          const u = SIDE[q][probe] === y ? probe : OPP[probe];
+          w = SIDE[m][u]*SIDE[q][u];
+        } else if (!parallel(m,q)) {
           if (below(branch, c)) {
             w = fair;
             flagged = true;
@@ -173,7 +177,7 @@ export async function setup(root, sharing = null) {
         }
         const page = service(ch, q, w, y);
         word.push(page);
-        if (j === 1) vote += turns[index(signed(page),m,p[i])] || y;
+        if (j === 1) vote += fixed === "signs" ? y : (turns[index(signed(page),m,p[i])] || y);
         m = signed(page);
       }
     }
@@ -184,7 +188,7 @@ export async function setup(root, sharing = null) {
   return function settle(level, seed, hand = 1, flip = -1, fixed = false) {
     assert(level === 0 || level === 1);
     assert(Number.isSafeInteger(seed) && [-1,0,1,2].includes(hand));
-    assert([false,true,"vote"].includes(fixed));
+    assert([false,true,"vote","signs"].includes(fixed));
     const chart = charts[level], { n, near, contacts } = chart;
     assert(Number.isInteger(flip) && flip >= -1 && flip < 3*n);
     const books = near.map(() => []);

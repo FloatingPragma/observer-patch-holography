@@ -68,6 +68,12 @@ The [input axis](AXIS.md) can remain visible in a later reply even when every fi
 * The [entropy of the restricted records](INFORMATION.md) follows by counting compatible histories. On 20 homes one change of preparation gives [opposite entropy derivatives](RESPONSE.md) for the two groups.
 * A peer can repeat a transmitted verdict perfectly. The [second reply](SHARP.md) excludes interpreting that repeat as direct Lüders transfer of the same linear port effects. The peer uses the received answer as a new input.
 
+## What changes under the two repairs?
+
+The [Reset and Routed controls](repair/README.md) separate two effects of passing answers to a peer. Both remove the change after a certain repeat. Only Routed also makes opposite lotteries on different axes interchangeable in the new words. With a specified comparison and a missing signed contrast, a [weighted entropy minimum](repair/PROJECTION.md) selects its fresh word probabilities.
+
+In Routed the [whole-screen memory bound](repair/MEMORY.md) leaves less than 0.009 bit about the opening directions in fresh answers from entry 3 onward on 80 homes. This excludes copies and messages stored in the separate sign labels. Those labels still affect new directions. With the delivered opening signs two groups together identify the correct entry in 2,342 of 2,560 comparisons. The experiment measures position in a sequence. Physical clock calibration remains open.
+
 ## Replay
 
 Set `KERNEL` to the [Collider kernel directory](https://github.com/muellerberndt/large-defect-collider/tree/90b2466781e78db6ae7ede7be553e1c8151d2940/docs/kernel). The [extension](collider.mjs) uses the [Turn service](../janus_turn/collider.mjs) and its [verified kernels](../janus/pinned.mjs). From the repository root run

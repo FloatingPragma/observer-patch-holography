@@ -3,9 +3,10 @@ import assert from "node:assert/strict";
 import { once } from "node:events";
 import { setup } from "../janus_turn/collider.mjs";
 import { sharing } from "./sharing.mjs";
+import { probes } from "./repair/walk.mjs";
 
 const [root, rule, level = '1'] = process.argv.slice(2);
-assert(["scatter", "fixed"].includes(rule));
+assert(["scatter", "fixed", "reset", "routed"].includes(rule));
 let instructions = "";
 for await (const chunk of process.stdin) instructions += chunk;
 
@@ -13,13 +14,15 @@ const chart = Number(level);
 assert(chart === 0 || chart === 1);
 const series = JSON.parse(instructions);
 const negatives = series.every(([, marks]) => marks === null) ? null : [];
-const run = await setup(root, sharing(rule, negatives));
+const service = sharing(rule, negatives);
+if (rule === "reset" || rule === "routed") service.probes = probes;
+const run = await setup(root, service);
 for (const [seed, marks] of series) {
   if (negatives) {
     assert(marks.every(k => Number.isInteger(k) && k >= 0 && k < (chart ? 240 : 60)));
     assert.equal(new Set(marks).size, marks.length);
     negatives.splice(0, negatives.length, ...marks);
   }
-  const line = JSON.stringify(run(chart, seed, 1, -1, "vote"));
+  const line = JSON.stringify(run(chart, seed, 1, -1, rule === "routed" ? "signs" : "vote"));
   if (!process.stdout.write(line + "\n")) await once(process.stdout, "drain");
 }

@@ -6,6 +6,7 @@ from random import Random
 from ..janus import network
 from ..janus_exchange.law import settle_pages
 from ..janus_turn import law as turn
+from .repair import walk
 
 
 def rotate(values, shift):
@@ -33,7 +34,7 @@ def settle(level, seed, rule="scatter", mark=-2, order=0, *, negatives=None):
         negatives = () if mark == -1 else (mark,)
     if rule == "free":
         return turn.settle(level, seed, order=order)
-    if rule not in ("scatter", "fixed"):
+    if rule not in ("scatter", "fixed", "reset", "routed"):
         raise ValueError("Invalid rule")
     near = network.levels()[level][0].across.tolist()
     tapes = [Random(f"Janus turn/{seed}/{h}") for h in range(len(near))]
@@ -59,7 +60,21 @@ def settle(level, seed, rule="scatter", mark=-2, order=0, *, negatives=None):
         v = rotate(u, 1 if rule == "fixed" or sum(u) > 0 else -1)
         incoming = [turn.active(word, k) for word, k in back]
         ps = [turn.direction(page) for page in incoming]
-        delta = votes[h] if r > 1 else turn.orientation(*ps) or prod(u)
+        if r > 1:
+            delta = votes[h]
+        elif rule == "routed":
+            delta = prod(u)
+        else:
+            delta = turn.orientation(*ps) or prod(u)
+        if rule in ("reset", "routed"):
+            pairs = list(walk.pairs(level, h, neighbours, delta, ps, v, rng))
+            if rule == "routed":
+                tally = sum(b.y for _, b in pairs)
+            else:
+                tally = sum(turn.orientation(turn.direction(b), turn.direction(a), p) or b.y
+                            for p, (a, b) in zip(ps, pairs, strict=True))
+            votes[h] = 1 if tally > 0 else -1
+            return (delta, *(page for pair in pairs for page in pair))
         first, second = [], []
         for i, p in enumerate(ps):
             request, flag = turn.compare(rng, p, None, 1)
