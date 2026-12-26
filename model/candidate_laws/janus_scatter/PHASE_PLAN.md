@@ -33,7 +33,7 @@ $$
 $$
 Stop on a zero denominator. Keep scores separately by side and entry. For each side in each arm require its generating forecast to beat each rival by $\ln480$ over all selected entries, eight contacts and bookings. Both oscillating phases must beat **both** stationary predictions. Do not select contacts or entries after the runs.
 
-For a given side condition on the past through $r-2$ and the other authors’ choices at $r-1$. The compared endpoints on that side are nonadjacent, so $p,q$ are then fixed. Each hidden majority uses fresh independent draws. The probability of $a$ is proportional to $[2+a\cdot(p+q)](1+mX)$. Hence each conditional likelihood ratio against the generating rule has mean one. The entry pairs do not overlap. The probability that any rival wins by the threshold is at most $24/480$ under ideal draws. This compares the specified preparations. It makes no claim that the two sides’ observations or the matched arms are independent trials.
+For a given side condition on the past through $r-2$ and the other authors’ choices at $r-1$. The compared endpoints on that side are nonadjacent, so $p,q$ are then fixed. Each hidden majority uses fresh independent draws. The probability of $a$ is proportional to $(2+a\cdot(p+q))(1+mX)$. Hence each conditional likelihood ratio against the generating rule has mean one. The entry pairs do not overlap. The probability that any rival wins by the threshold is at most $24/480$ under ideal draws. This compares the specified preparations. It makes no claim that the two sides’ observations or the matched arms are independent trials.
 
 ## 2b · Shared records
 
