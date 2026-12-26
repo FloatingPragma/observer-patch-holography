@@ -18,7 +18,7 @@ def test_control(level):
     assert receipt["level"] == level
     assert min(receipt["counts"]) > 0
     assert sum(receipt["counts"]) == receipt["size"] == 256
-    stopped.release(level, receipt["start"])
+    assert stopped.series(level) == receipt
     early, late = Counter(), Counter()
     for x, u, v in product(range(2), repeat=3):
         y = u ^ v
