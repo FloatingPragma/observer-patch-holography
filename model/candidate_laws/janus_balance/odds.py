@@ -64,8 +64,12 @@ def projections(code, count, transverse=False):
                  for u, v, row in zip(dot, n, gram, strict=True))
 
 
-@cache
 def thresholds(code, count, bits, transverse=False):
+    return boundaries(Dial(code, count, transverse), bits)
+
+
+@cache
+def boundaries(question, bits):
     """Enclose axis and conditional cuts. A ticket is accepted only off the cuts."""
     scale = 1 << bits
     with ctx.workprec(bits+80):
@@ -74,7 +78,7 @@ def thresholds(code, count, bits, transverse=False):
             return (int(y.lower().floor().unique_fmpz()),
                     int(y.upper().ceil().unique_fmpz()))
 
-        vector = projections(code, count, transverse)
+        vector = question.vector()
         if not sum(x*x for x in vector).contains(2):
             raise ArithmeticError("Unit response lost")
         currents = [x/real(menu.H) for x in vector]
@@ -90,11 +94,15 @@ def thresholds(code, count, bits, transverse=False):
 
 
 def select(code, count, words, slot=None, *, transverse=False):
+    return pick(Dial(code, count, transverse), words, slot)
+
+
+def pick(question, words, slot=None):
     value = bits = 0
     for word in words:
         value = (value << 64)+word64(word)
         bits += 64
-        axis, sides = thresholds(code, count, bits, transverse)
+        axis, sides = boundaries(question, bits)
         cuts = axis if slot is None else (sides[slot[0]][slot[1]],)
         for i, (low, high) in enumerate(cuts):
             if value < low:
@@ -110,8 +118,19 @@ class Label(NamedTuple):
     tag: tuple[int, int]
 
 
+class SharpSwitch:
+    """Choose both alternatives from the six projections before reading a side."""
+
+    def draw(self, words):
+        axis = pick(self, words)
+        sign = 1 if word64(next(words)) & 1 else -1
+        plus = pick(self, words, (axis, 0))
+        minus = pick(self, words, (axis, 1))
+        return axis, sign, plus, minus
+
+
 @dataclass(frozen=True)
-class Dial:
+class Dial(SharpSwitch):
     code: int
     count: int
     transverse: bool = False
@@ -121,12 +140,8 @@ class Dial:
         q = 5 if self.code else 0
         return Label((q, 1)), Label((q, -1))
 
-    def draw(self, words):
-        axis = select(self.code, self.count, words, transverse=self.transverse)
-        sign = 1 if word64(next(words)) & 1 else -1
-        plus = select(self.code, self.count, words, (axis, 0), transverse=self.transverse)
-        minus = select(self.code, self.count, words, (axis, 1), transverse=self.transverse)
-        return axis, sign, plus, minus
+    def vector(self):
+        return projections(self.code, self.count, self.transverse)
 
 
 @cache
