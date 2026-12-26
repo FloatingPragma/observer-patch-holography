@@ -5,7 +5,7 @@ from itertools import combinations, combinations_with_replacement, permutations,
 from math import log, sqrt
 
 LABELS = range(12)
-ANCHORS = (0, 1, 2)
+ANCHORS = (0, 1, 4)
 
 
 def measure(books, slot, allowed):
@@ -53,10 +53,14 @@ def completions(dist, anchors, rows):
     return tables
 
 
+def disclose(dist, books, anchors):
+    counts = measure(books, 0, lambda i, j: i in anchors or j in anchors)
+    rows = {i: [classify(i, j, counts) for j in LABELS] for i in anchors}
+    return counts, rows, completions(dist, anchors, rows)
+
+
 def calibrate(dist, books):
-    counts = measure(books, 0, lambda i, j: i in ANCHORS or j in ANCHORS)
-    rows = {i: [classify(i, j, counts) for j in LABELS] for i in ANCHORS}
-    possible = completions(dist, ANCHORS, rows)
+    counts, rows, possible = disclose(dist, books, ANCHORS)
     if len(possible) != 1:
         raise ValueError(f"{len(possible)} compatible tables")
     table, = possible

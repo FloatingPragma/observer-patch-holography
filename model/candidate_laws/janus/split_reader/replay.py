@@ -7,7 +7,7 @@ import sys
 
 from .. import law, network
 from ..fields.readings import decode
-from .blind import calibrate, score
+from .blind import calibrate, disclose, score
 from .splits import port_table
 
 
@@ -35,12 +35,16 @@ def read(path, first, n):
     return digest.hexdigest(), books
 
 
-def forecast(path):
+def forecast(pilot, path):
     _, logs, _, _ = law.run(1, law.opening(80, 2012), order=2)
     seals = [logs[0][-1][i] for i in range(80)]
     dist = port_table(decode(seals))
-    digest, books = read(path, 44070000, 256)
-    return dict(digest=digest, **calibrate(dist, books))
+    initial, old = read(pilot, 44070000, 256)
+    counts, _, tables = disclose(dist, old, (0, 1, 2))
+    if len(tables) != 8 or counts[1, 2] != [284, -284]:
+        raise ValueError("Original calibration mismatch")
+    digest, books = read(path, 44071000, 256)
+    return dict(first_digest=initial, digest=digest, **calibrate(dist, books))
 
 
 def compare(frozen, path):
@@ -49,8 +53,11 @@ def compare(frozen, path):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) == 2:
-        result = forecast(sys.argv[1])
+    mode, first, second = sys.argv[1:]
+    if mode == "freeze":
+        result = forecast(first, second)
+    elif mode == "score":
+        result = compare(json.loads(Path(first).read_text()), second)
     else:
-        result = compare(json.loads(Path(sys.argv[1]).read_text()), sys.argv[2])
+        raise ValueError("Choose freeze or score")
     print(json.dumps(result, sort_keys=True))
