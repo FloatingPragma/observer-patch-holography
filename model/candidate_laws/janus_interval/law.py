@@ -41,7 +41,7 @@ def settle(level, seed, *, order=0, launch=None, control=False, pulse=None, posi
     return settle_with(level, seed, order, launch, control, pulse, None, positions)
 
 
-def settle_with(level, seed, order, launch, control, pulse, contact, positions):
+def settle_with(level, seed, order, launch, control, pulse, contact, positions, responder=None):
     """Run the same page protocol with a separate optional contact control."""
     if level not in (0, 1):
         raise ValueError(level)
@@ -72,7 +72,8 @@ def settle_with(level, seed, order, launch, control, pulse, contact, positions):
                 targets.append(-page.x if act else page.x)
             earlier[h] = old
             settings = orient(p, settings, targets)
-            if pulse == h and r in positions:
+            answer = responder is not None and responder(h, r, heard)
+            if (pulse == h and r in positions) != answer:
                 q, u = settings[0]
                 settings[0] = q, network.opp[u]
         pages = []

@@ -53,16 +53,16 @@ function step(seed,h,p,odd,control,targets) {
 }
 
 function settle(level,start,arm,hash,mark = h => arm === "source" && h === 0,
-                pulse = null, alternate = false, positions = [1]) {
+                pulse = null, alternate = false, positions = [1], echo = null, wait = 0) {
   const {n,across,back} = screen(false,level);
   const memory = new Int8Array(3*n).fill(1);
   const homes = Array.from({length:n}, (_,i)=>i);
-  let prior, previous;
+  let prior, previous, opening, due;
   for (let r=0; r<=[5,11][level]; r++) {
     const seed = start + 100000*r;
     const options = {level, seeds:[seed], full:true, named:"all", receipts:true};
     const prepare = {};
-    if (!r && (arm === "empty" || arm === "source")) {
+    if (!r && (arm === "empty" || arm === "source" || arm === "shift")) {
       const inputs = tape(options,homes);
       for (const h of homes) {
         const {pages,poles} = inputs[h];
@@ -73,17 +73,28 @@ function settle(level,start,arm,hash,mark = h => arm === "source" && h === 0,
       }
     }
     if (r) {
+      if (r === 1) opening = previous;
+      if (echo !== null && due === undefined && [0,1,2].some(k => {
+        const peer = across[3*echo+k];
+        return product(previous,peer) !== product(opening,peer);
+      })) due = r + wait;
       for (const h of homes) {
         const tail = at(previous,h,2);
         const change = [0,1,2].map(k => product(previous,h)*product(previous,across[3*h+k]));
         const targets = change.map((c,k) => {
+          if (arm === "shift") {
+            const j = across[3*h+k];
+            const observation = product(opening,h) === product(opening,j) ? previous : prior ?? previous;
+            return product(observation,h)*product(observation,j)*at(prior ?? previous,h,k)[0];
+          }
           const act = alternate && memory[3*h+k] < 0 ? 1 : c;
           memory[3*h+k] *= c;
           return act*at(prior ?? previous,h,k)[0];
         });
         const odd = change.reduce((a,b) => a*b) === -1;
         prepare[h] = step(seed,h,signed(tail[1],tail[3]),odd,arm==="control",targets);
-        if (pulse === h && positions.includes(r)) prepare[h].poles[0] = OPP[prepare[h].poles[0]];
+        if ((pulse === h && positions.includes(r)) !== (echo === h && due === r))
+          prepare[h].poles[0] = OPP[prepare[h].poles[0]];
       }
     }
     const {files} = run({...options,prepare});
@@ -217,3 +228,17 @@ for (const [arm,receipt] of Object.entries(silence)) {
   assert.equal(batch.digest("hex"),receipt.pages);
   console.log(arm,receipt.count,"pulse train streams checked");
 }
+
+const shifted = JSON.parse(readFileSync(new URL("shift/results.json",import.meta.url),"utf8"));
+const shiftHash = sha();
+for (const [i,x] of eight.entries()) {
+  const mark = h => Boolean(x&bit(h));
+  settle(1,14822000+i,"shift",shiftHash,mark);
+  for (const [s,r] of [[66,54],[54,66],[65,53],[53,65]]) {
+    settle(1,14822000+i,"shift",shiftHash,mark,s);
+    for (const wait of [0,2]) settle(1,14822000+i,"shift",shiftHash,mark,s,false,[1],r,wait);
+    settle(1,14823000+i,"shift",shiftHash,mark,s,false,[1,2,3,4,5]);
+  }
+}
+assert.equal(shiftHash.digest("hex"),shifted.pages);
+console.log("Shift",shifted.counts.runs,"authored streams checked");
