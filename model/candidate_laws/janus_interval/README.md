@@ -26,6 +26,8 @@ A [retained pointer at each end](turn/SHARED.md) gives two measurable phase resp
 
 The [ring experiment](ring/README.md) adds two relays to compare the reports meeting at each corner. The nontrivial linear operation that treats them equally and preserves their sum and sum of squares predicts 32,640 later readings by the finite field equation. The [memory test](ring/MEMORY.md) explains why the resulting fluctuations still fail the quiet field requirement of OPH-11.
 
+In the [source test](ring/SOURCE.md) the observers recover all 120 ring connections from changes in reports. A [different preparation](ring/PRIME.md) allows one positive description of the second moments at three source times. A [lower bound](ring/BOUND.md) shows why a fixed local preparation with bounded outputs cannot maintain the proposed gain on every refinement.
+
 [Design](DERIVATION.md) · [Plan](PLAN.md) · [Readings](results.json) · [Blind test](LOCATION.md) · [Scorecard](SCORECARD.md) · [Replay](#replay)
 
 ## 1 · What the homes do
@@ -82,4 +84,7 @@ python -B -m model.candidate_laws.janus_interval.shift.trial
 python -B -m model.candidate_laws.janus_interval.stationary
 python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_interval
 node model/candidate_laws/janus_interval/collider.mjs "$LDC/docs/kernel"
+node model/candidate_laws/janus_interval/turn/collider.mjs "$LDC/docs/kernel"
 ~~~
+
+The second command with Node checks the [turn experiments](turn/README.md#replay) and the [ring measurements](ring/README.md#replay), including the [one-time preparation](ring/PRIME.md#replay). The first checks the other experiments, including [contact recovery](clearance/README.md) and [three remembered disagreements](tail/README.md#replay).

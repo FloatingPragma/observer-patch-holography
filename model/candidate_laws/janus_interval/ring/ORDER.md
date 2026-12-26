@@ -4,6 +4,8 @@
 
 This is a further audit of the [source records](SOURCE.md) of Janus Interval. Janus is the reference candidate and the final law is open. The question concerns the same observed field, its symmetric moments and one specific identification of its change under a source with a commutator. It does not exclude other measurements or a description of a controller acting at several times.
 
+The [later experiment](PRIME.md) changes the preparation and tests fresh kicks. The [variance bound](BOUND.md) applies even when the preparation is nonlinear.
+
 ## 1 · Substrate
 
 Denote the neighbouring average by $P=D^{-1}J$. For each ring, $x_1,x_2,\ldots$ are the successive incoming means. The first four comparisons in the [split memory](MEMORY.md) give $y_1=x_1$, $y_2=x_2$, $y_3=x_3+x_1/2$ and $y_4=x_4+x_2/2$. Consider the reading

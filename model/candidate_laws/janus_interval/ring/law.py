@@ -23,10 +23,12 @@ def relay(level, h, j, packet):
     return Packet(word, bytes(data))
 
 
-def pack(pairs, power):
+def pack(pairs, power, prime=False):
     """One sign per base-twelve digit. Use the same width for either operation."""
     # Allow for the two bounded external inputs. Widths through power four agree.
     bound = 2*45**power
+    if prime:
+        bound = 6*45**power if power else 9
     data = bytearray()
     for pair in pairs:
         for x in pair:
@@ -86,12 +88,33 @@ def split(bins, addition):
     return updated
 
 
+def paired(page, inward, outward):
+    """Signed digit for the two directed preparations meeting on one seam."""
+    return outward*(5+(3*inward+4*page.x+page.w)//2)
+
+
+def combine(inner, data, sizes):
+    """Reflect the incoming list forwards and the outgoing list backwards, once."""
+    forward = [(30//n)*sum(abs(v)-5 for v in row) for row, n in zip(data, sizes, strict=True)]
+    reverse = [(30//n)*sum(1 if v > 0 else -1 for v in row)
+               for row, n in zip(data, sizes, strict=True)]
+
+    def entry(i, side):
+        j = (i+(1 if side else -1)) % 3
+        outgoing = abs(inner[j][1-side])-5
+        incoming = 1 if inner[i][side] > 0 else -1
+        return forward[j]-15*outgoing+reverse[i]-15*incoming
+
+    return tuple((entry(k, 0), entry(k, 1)) for k in range(3))
+
+
 class Corners:
-    def __init__(self, back, sizes, reflect, memory, drive):
+    def __init__(self, back, sizes, reflect, memory, drive, prime):
         self.back = back
         self.sizes = sizes
         self.reflect = reflect
         self.drive = drive
+        self.prime = prime
         self.bins = [[Fraction()] for _ in sizes] if memory else None
 
     def send(self, t, old, heard, near):
@@ -103,21 +126,32 @@ class Corners:
             right = [network.side(a.q, b.q) for a, b in zip(home.word, old.word, strict=True)]
             left = [network.side(others[j].word[k].q, heard[j].word[k].q)
                     for j, k in ((j, self.back[j]) for j in near)]
-            self.inner = tuple((left[k-1], right[k]) for k in range(3))
-            return pack(self.inner, 0), 0
+            if self.prime:
+                pairs = [(paired(others[j].word[self.back[j]], left[k], right[k]),
+                          paired(home.word[k], right[k], left[k])) for k, j in enumerate(near)]
+                self.inner = tuple((pairs[k-1][0], pairs[k][1]) for k in range(3))
+            else:
+                self.inner = tuple((left[k-1], right[k]) for k in range(3))
+            return pack(self.inner, 0, self.prime), 0
 
         change = self.drive(t, old, heard) if self.drive else {}
         outer = extend(near, self.back, heard)
         if t % 2:
             self.middle = outer
-            return pack(outer, (t-3)//2), 0
+            return pack(outer, (t-3)//2, self.prime), 0
 
         # On a pentagon the two paths reach the same last edge.
-        sums = []
+        data = []
         for k, n in enumerate(self.sizes):
             a, b = outer[k]
             assert n == 6 or a == b
-            sums.append(sum(self.inner[k])+sum(self.middle[k])+a+(b if n == 6 else 0))
+            data.append((self.inner[k]+self.middle[k]+outer[k])[:n])
+        if self.prime and t == 4:
+            if change:
+                raise ValueError("Preparation must precede the intervention")
+            self.inner = combine(self.inner, data, self.sizes)
+            return pack(self.inner, 1, True), 0
+        sums = list(map(sum, data))
         difference = sums[0]*self.sizes[1] - sums[1]*self.sizes[0]
         if self.bins is not None:
             for k, n in enumerate(self.sizes):
@@ -129,20 +163,22 @@ class Corners:
             k %= 3
             x = self.inner[k][side]
             if self.reflect:
-                added = change.get((k, side), 0)*15**((t-2)//2)
+                added = change.get((k, side), 0)*(3 if self.prime else 1)*15**((t-2)//2)
                 return (30//self.sizes[k])*sums[k] - 15*x + added
             return 15*x
 
         # Both endpoints of the seam already have both totals.
         self.inner = tuple((send_back(k-1, 1), send_back((k+1) % 3, 0)) for k in range(3))
-        return pack(self.inner, (t-2)//2), (difference > 0) - (difference < 0)
+        return pack(self.inner, (t-2)//2, self.prime), (difference > 0) - (difference < 0)
 
 
-def settle(level, seed, *, reflect=True, memory=False, order=None, drives=None):
+def settle(level, seed, *, reflect=True, memory=False, order=None, drives=None, prime=False):
     near = network.levels()[level][0].across.tolist()
     if drives and not reflect:
         raise ValueError("The controller requires reflection")
-    cells = [Corners(*wiring(near, h), reflect, memory, (drives or {}).get(h))
+    if prime and (not reflect or memory):
+        raise ValueError("The paired preparation uses unfiltered reflection")
+    cells = [Corners(*wiring(near, h), reflect, memory, (drives or {}).get(h), prime)
              for h in range(len(near))]
     author = rule.writer(level, seed, None, "shared")
 

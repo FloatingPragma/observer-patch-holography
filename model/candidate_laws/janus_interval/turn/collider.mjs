@@ -47,7 +47,8 @@ function replay(start, x=null, {
     const prepare = {};
     const offset = balance?.(r, r===2 ? homes.flatMap(h => [0,1,2].map(k =>
       SIDE[at(initial,h,k)[1]][at(prev,h,k)[1]])) : null,
-      r===4 ? homes.map(h => SIDE[at(prior,h,0)[1]][at(prev,h,0)[1]]) : null);
+      r>=4 ? homes.map(h => SIDE[at(prior,h,0)[1]][at(prev,h,0)[1]]) : null,
+      r===2 ? homes.flatMap(h => [0,1,2].map(k => at(initial,h,k))) : null);
     if (r && paired) {
       history.push(homes.map(h=>product(prev,h)*change(
         prior ?? prev,h,[0,1,2].map(k=>at(prev,h,k)[1]))));

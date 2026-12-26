@@ -8,6 +8,8 @@ This is an extension of the [shared hand in Janus Interval](../turn/SHARED.md). 
 
 The [source experiment](SOURCE.md) identifies the response to changing a local report separately from the launch. The participants recover all 120 ring connections and predict 13,440 held totals.
 
+The [test of operator order](ORDER.md) rules out interpreting two interventions as one initial source. A [single preparation](PRIME.md) supports a consistent response at three different launch times. A [lower bound](BOUND.md) limits any preparation with bounded local variance and a fixed range of correlations.
+
 ## 1 · Substrate
 
 ### Why go beyond the shared hand?
@@ -93,6 +95,8 @@ From the repository root with the [pinned environment and Collider](../README.md
 ~~~sh
 python -B -m model.candidate_laws.janus_interval.ring.trial
 python -B -m model.candidate_laws.janus_interval.ring.memory
+python -B -m model.candidate_laws.janus_interval.ring.source
+python -B -m model.candidate_laws.janus_interval.ring.prepare
 python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_interval/ring
 node model/candidate_laws/janus_interval/turn/collider.mjs "$LDC/docs/kernel" --rings-only
 ~~~

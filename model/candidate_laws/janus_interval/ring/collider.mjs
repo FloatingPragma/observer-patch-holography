@@ -5,7 +5,7 @@ import { sha } from "../../janus/pinned.mjs";
 
 const records = JSON.parse(readFileSync(new URL("results.json", import.meta.url), "utf8"));
 
-function instrument({n, across, back}, reflect, traffic, split=false, source=null) {
+function instrument({n, across, back}, reflect, traffic, split=false, source=null, prime=false) {
   const opposite = i => 3*across[i]+back[i];
   const move = (i, k) => i-i%3+(i+k)%3;
   const next = i => move(opposite(i), 1);
@@ -20,12 +20,22 @@ function instrument({n, across, back}, reflect, traffic, split=false, source=nul
     return row;
   });
   const history = [];
-  let values, mark;
-  return (r, launch, signs) => {
+  let values, mark, left, right;
+  return (r, launch, signs, opening) => {
     const offset = new Int8Array(n);
     if (r < 2) return offset;
     if (r === 2) values = launch;
-    if (r >= 4 && r%2 === 0) {
+    if (r === 2 && prime) {
+      left = launch.map((s, i) => (3*s+4*opening[i][0]+opening[i][3])/2);
+      right = launch;
+      values = left.map((v, i) => (v+5)*right[opposite(i)]);
+    }
+    if (r === 4 && prime) {
+      // Apply the two reflections to the original directed reports separately.
+      const reflectAt = (v, i) => 30/rings[i].length*rings[i].reduce((a,j) => a+v[j],0)-15*v[i];
+      const reverse = right.map((_, i) => right[opposite(i)]);
+      values = left.map((_, i) => reflectAt(left, opposite(i))+reflectAt(reverse, i));
+    } else if (r >= 4 && r%2 === 0) {
       const total = rings.map(row => row.reduce((a,j) => a+values[j], 0));
       history.push(total);
       // Only the first return is visible before the final (reply-free) receipt.
@@ -38,16 +48,18 @@ function instrument({n, across, back}, reflect, traffic, split=false, source=nul
         const j = opposite(i);
         return reflect ? 30/rings[j].length*total[j]-15*values[j] : 15*values[j];
       });
-      if (source && (r===4 || (r===8 && source.withdraw))) {
+      const start = source?.start ?? 4;
+      if (source && (r===start || (r===start+4 && source.withdraw))) {
         const {home, slot} = source;
-        if (r===4) mark = signs[home];
-        const amount = mark*(r===4 ? 2*15 : -(15**3));
+        if (r===start) mark = signs[home];
+        const amount = mark*(r===start ? 2 : -1)*(prime ? 3 : 1)*15**(r/2-1);
         values[opposite(3*home+slot)] += amount;
         values[3*home+(slot+2)%3] -= amount;
       }
     }
     const bytes = [];
-    const bound = 2*45**(Math.floor(r/2)-1);
+    const power = Math.floor(r/2)-1;
+    const bound = prime ? (power ? 6*45**power : 9) : 2*45**power;
     for (let i=0; i<3*n; i++) {
       for (const k of (r%2 ? [prev(prev(i)), next(i)] : [prev(i),i])) {
         const v = values[k];
@@ -91,6 +103,7 @@ export function checkRings(graphs, replay) {
   assert.equal(traffic.digest("hex"), memory.traffic);
   console.log("Memory", "56 streams and the balance packets checked");
   checkSource(graphs[1], replay);
+  checkPreparation(graphs, replay);
 }
 
 function checkSource(graph, replay) {
@@ -107,4 +120,55 @@ function checkSource(graph, replay) {
   assert.equal(pages.digest("hex"), saved.pages);
   assert.equal(traffic.digest("hex"), saved.traffic);
   console.log("Sources", "320 streams and the balance packets checked");
+}
+
+function checkPreparation(graphs, replay) {
+  const saved = JSON.parse(readFileSync(new URL("prepare.json", import.meta.url), "utf8"));
+  for (const [level, graph] of graphs.entries()) {
+    const pages = sha(), traffic = sha(), controls = sha();
+    const trial = (seed, source=null) => replay(seed, null, {
+      level, hand:"shared", balance:instrument(graph, true, traffic, false, source, true), digest:pages
+    });
+    for (let j=0; j<16; j++) {
+      const seed = 16500000+level*100+j;
+      trial(seed);
+      if (j<4) {
+        // The control receipt lists all relays before all authored pages per launch.
+        const words = [];
+        replay(seed, null, {
+          level, hand:"shared", balance:instrument(graph, true, controls),
+          digest:{update:pages => words.push(pages)}
+        });
+        for (const pages of words) controls.update(pages);
+      }
+    }
+    if (level) {
+      const labels = new Int32Array(graph.n*3).fill(-1);
+      let n = 0;
+      for (let i=0; i<labels.length; i++) {
+        if (labels[i]!==-1) continue;
+        let j = i;
+        do {
+          labels[j] = n;
+          j = 3*graph.across[j]+(graph.back[j]+1)%3;
+        } while (j!==i);
+        n++;
+      }
+      const tree = [];
+      for (let slot=0; slot<3; slot++) for (let home=0; home<graph.n; home++) {
+        const a = labels[3*home+(slot+1)%3], b = labels[3*home+(slot+2)%3];
+        if (a===b) continue;
+        tree.push({home, slot});
+        for (let i=0; i<labels.length; i++) if (labels[i]===b) labels[i]=a;
+      }
+      assert.equal(tree.length, 41);
+      for (const start of [6,8,10]) {
+        tree.forEach((tap,j) => trial(16501000+50*(start-6)+j, {...tap,start}));
+      }
+    }
+    assert.equal(pages.digest("hex"), saved[level].pages);
+    assert.equal(traffic.digest("hex"), saved[level].traffic);
+    assert.equal(controls.digest("hex"), saved[level].controls);
+    console.log("One preparation", level, level ? 143 : 20, "streams checked");
+  }
 }

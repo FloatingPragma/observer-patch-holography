@@ -71,8 +71,11 @@ def slots(near, h, sizes):
     return [(n, back[k-1], (back[k]+1) % 3) for k, n in enumerate(sizes)]
 
 
-def measure(log, t, ports):
+def measure(log, t, ports, *, prime=False):
     """Read one book through receipt t. Each slot gives a valence and two return slots."""
+    if t % 2 or t < (6 if prime else 4):
+        raise ValueError("No complete incoming mean at this receipt")
+    scale = (3 if prime else 1)*15**((t-4)//2)
     inside = unpack(log[t-2].reply.pulses)
     rows = [[unpack(packet.pulses) for _, packet in log[r].received] for r in (t-1, t)]
     for k, (size, prev, after) in enumerate(ports):
@@ -81,7 +84,7 @@ def measure(log, t, ports):
             values.extend((row[k-1][prev][0], row[k][after][1]))
         if size == 5 and values[-1] != values[-2]:
             raise ValueError("Inconsistent double return")
-        yield Fraction(sum(values[:size]), size*15**((t-4)//2))
+        yield Fraction(sum(values[:size]), size*scale)
 
 
 def calibrate(log):

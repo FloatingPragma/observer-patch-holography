@@ -18,32 +18,37 @@ UNIT = 8*15**4
 
 
 class Switch:
-    def __init__(self, peer, signs, withdraw):
+    def __init__(self, peer, signs, withdraw, start=4):
         self.peer = peer
         self.signs = signs
         self.withdraw = withdraw
+        self.start = start
 
     def __call__(self, t, old, heard):
-        if t in (3, 4):
+        if t in (self.start-1, self.start):
             q = (old if self.peer is None else heard[self.peer]).word[0].q
-            if t == 3:
+            if t == self.start-1:
                 self.prior = q
             else:
                 self.sign = network.side(self.prior, q)
                 return {slot: 2*self.sign*v for slot, v in self.signs.items()}
-        if t == 8 and self.withdraw:
+        if t == self.start+4 and self.withdraw:
             return {slot: -self.sign*v for slot, v in self.signs.items()}
         return {}
 
 
-def run(near, seed, h, k, withdraw, order=None):
+def switches(near, h, k, withdraw=False, start=4):
     """The two other homes use only the selected author's earlier direct words."""
     i, j = near[h][k-1], near[h][k]
-    drives = {
-        h: Switch(None, {(k, 0): -1, (k, 1): 1}, withdraw),
-        i: Switch(h, {(near[i].index(h), 1): -1}, withdraw),
-        j: Switch(h, {((near[j].index(h)+1) % 3, 0): 1}, withdraw),
+    return {
+        h: Switch(None, {(k, 0): -1, (k, 1): 1}, withdraw, start),
+        i: Switch(h, {(near[i].index(h), 1): -1}, withdraw, start),
+        j: Switch(h, {((near[j].index(h)+1) % 3, 0): 1}, withdraw, start),
     }
+
+
+def run(near, seed, h, k, withdraw, order=None):
+    drives = switches(near, h, k, withdraw)
     return law.settle(1, seed, memory=True, order=order, drives=drives)
 
 
