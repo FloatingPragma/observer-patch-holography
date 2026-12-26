@@ -1,6 +1,6 @@
 # Can fixed clocks hide different arrivals?
 
-**Yes. On the same alternate contact rule, the clocks stay fixed through twelve shared messages. The first detectable pulse travels in either direction in six or eight local positions.** One opening comparison at each end predicts which. This is an experiment on the [alternate contact](README.md) of Janus Interval. Janus is the reference candidate and the final law is open.
+**Yes. Without a pulse, homes 1 and 28 keep their respective rates through twelve shared messages. In separate trials, homes 67 and 33 send a pulse in either direction. When the sender releases it at position one, the receiver first detects it at position seven or nine.** One opening comparison at each end predicts which. This is an experiment on the [alternate contact](README.md) of Janus Interval. Janus is the reference candidate and the final law is open.
 
 [Plan](PAIR_PLAN.md) · [Reader](paired.py) · [Calculation](test_paired.py) · [Digests](paired.json)
 
@@ -22,7 +22,9 @@ On 80 homes take all 4,094 nonuniform profiles in the kernel of $L$. Each has 4,
 
 The [earlier thirty-home profile](../STATIONARY.md#1--what-lets-a-rate-difference-persist) retains exactly eight launches. In the absence of a pulse all eight agree on every signed direction for every home at matched draws. The opening changes pole orientations only. For the later questions the choice between short and long stays the same and orientation leaves the verdict unchanged. Induction therefore gives the equality even between endpoints. The first signs can still differ.
 
-In each settlement 1 and 28 compare the same twelve messages from 20. They keep the predicted short and long responses respectively through all eleven intervals. The comparison is within each run. It does not say that the words sent by 20 are the same across launches.
+In each no-pulse settlement, homes 1 and 28 compare the same twelve messages from 20. They keep the predicted short and long responses respectively through all eleven intervals. The comparison is within each run. It does not say that the words sent by 20 are the same across launches.
+
+A pulse can change those responses. For example, on the alternate rule at seed 14820000 with opening `0xEEEEE`, a pulse from 67 at position one changes home 1’s last response from short to long.
 
 ## 2b · A signal in both directions
 

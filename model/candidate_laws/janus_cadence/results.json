@@ -1,0 +1,239 @@
+{
+  "clocks": {
+    "plain": {
+      "first": 14700000,
+      "count": 32,
+      "pages": "4612ff97f4587c774f03ed90c611564b4f99f3a941e076b9fb105373b94ab733",
+      "journals": "407fa74be9739beeb36a06ad6ef9cc301521b41ededa4f2e1445dcc368dffd3f",
+      "scores": {
+        "0": {
+          "rate_1": 23,
+          "four_active": 9,
+          "four_errors": 0,
+          "unchanged_errors": 0,
+          "five_errors": 0,
+          "quiet": 9
+        },
+        "58": {
+          "rate_1": 26,
+          "four_active": 13,
+          "four_errors": 0,
+          "unchanged_errors": 0,
+          "five_errors": 0,
+          "quiet": 6
+        }
+      }
+    },
+    "A": {
+      "first": 14701000,
+      "count": 32,
+      "pages": "b0ee6b54611708421afdb4bbba04c46ec24782551f0cdaabbe7d5fac38184936",
+      "journals": "b9d7bfd01ef40201efab0f73ba54b52956e65c53334cf66bcff950f83ede34c9",
+      "scores": {
+        "0": {
+          "rate_2": 25,
+          "four_active": 13,
+          "four_errors": 0,
+          "unchanged_errors": 65,
+          "five_errors": 0,
+          "quiet": 7
+        },
+        "58": {
+          "quiet": 6,
+          "rate_1": 26,
+          "four_active": 11,
+          "four_errors": 0,
+          "unchanged_errors": 0,
+          "five_errors": 0
+        }
+      }
+    },
+    "B": {
+      "first": 14702000,
+      "count": 32,
+      "pages": "2bae9949310f0d921b02e9c6ec134100541812defa288104ca5e4dc18471d03d",
+      "journals": "2fe1ba7255a48b4d4729453e32f4454de752f1dfc97cbc7567d21f28273cfe2f",
+      "scores": {
+        "0": {
+          "rate_2": 22,
+          "four_active": 17,
+          "four_errors": 0,
+          "unchanged_errors": 85,
+          "five_errors": 0,
+          "quiet": 10
+        },
+        "58": {
+          "rate_1": 26,
+          "four_active": 11,
+          "four_errors": 0,
+          "unchanged_errors": 0,
+          "five_errors": 0,
+          "quiet": 6
+        }
+      }
+    },
+    "C": {
+      "first": 14703000,
+      "count": 32,
+      "pages": "81ea0a3e94a2b20c8f89f9a2579e3b1f4ceeaf1de4c49a9a39b3904c7495b81c",
+      "journals": "5431ce3b99a87322692044f9358fe0beacb88762f05178d2875dc7f9fb873a8e",
+      "scores": {
+        "0": {
+          "rate_2": 28,
+          "four_active": 14,
+          "four_errors": 92,
+          "unchanged_errors": 98,
+          "five_errors": 0,
+          "quiet": 4
+        },
+        "58": {
+          "rate_1": 25,
+          "four_active": 14,
+          "four_errors": 0,
+          "unchanged_errors": 0,
+          "five_errors": 0,
+          "quiet": 7
+        }
+      }
+    },
+    "free": {
+      "first": 14704000,
+      "count": 32,
+      "pages": "df91a0d9f0767271b4241bb8d0119905ede67a3c79a7d91911cc826549eb1b84",
+      "journals": "c332439901955b94999f6914360996c213ab047b853359c6297ac367e5df7f69",
+      "scores": {
+        "0": {
+          "rate_1": 8,
+          "four_active": 9,
+          "four_errors": 69,
+          "unchanged_errors": 64,
+          "five_errors": 91,
+          "quiet": 8,
+          "invalid": 11,
+          "rate_2": 5
+        },
+        "58": {
+          "invalid": 14,
+          "rate_2": 11,
+          "four_active": 6,
+          "four_errors": 54,
+          "unchanged_errors": 56,
+          "five_errors": 71,
+          "quiet": 7
+        }
+      }
+    }
+  },
+  "passive": {
+    "A": {
+      "first": 14705000,
+      "count": 80,
+      "pages": "dfeea3a5140fd0c6b4b9c5ed3c8419119cad3cf2cc65e558a58a47f792163063",
+      "journals": "c14029b7ef6b31978c879a4a3b74a213dafb67ac8a2f722cf7d5e55abc25ed8b",
+      "scores": {
+        "at_20": "11000110001",
+        "to_23": "00101101110"
+      }
+    },
+    "B": {
+      "first": 14706000,
+      "count": 80,
+      "pages": "79f767044b03832012fe0e13961a02c68098d0f477a9361bc4938a98f527c3a7",
+      "journals": "181cbfee6e8f1e30b0b908be778423898c330bd0eb26ec171cb761903762bd69",
+      "scores": {
+        "at_20": "11000110001",
+        "to_23": "01010100101"
+      }
+    },
+    "changed_entries": 10780
+  },
+  "active": {
+    "A": {
+      "first": 14707000,
+      "count": 12,
+      "pages": "25587d49ca98b0707fd628006c65216e7ab36a2344d951894e979177150597f3",
+      "journals": "cc81b9c658b779abba28cdd0ac4d1f50be829ea310d0e4bed8934b7a4d6fe3f9",
+      "scores": {
+        "20": {
+          "signal": [
+            "11000110001",
+            "11000000111",
+            "11000101010"
+          ],
+          "first": [
+            5,
+            6
+          ],
+          "empty": [
+            "00000000000",
+            "00000000000",
+            "00000000000"
+          ]
+        },
+        "23": {
+          "signal": [
+            "10011001100",
+            "10011111010",
+            "10011010111"
+          ],
+          "first": [
+            5,
+            6
+          ],
+          "empty": [
+            "00000000000",
+            "00000000000",
+            "00000000000"
+          ]
+        }
+      }
+    },
+    "B": {
+      "first": 14708000,
+      "count": 12,
+      "pages": "b75cef2b0432df77ec6b89dee264291a5dcc1554f0e12d201ca151e8993a847c",
+      "journals": "d81680e8001dd6d24fb6a6b7e672759c7c0086ccd8e3c8b7f683c29152396014",
+      "scores": {
+        "20": {
+          "signal": [
+            "11000110001",
+            "11011111111",
+            "11001010110"
+          ],
+          "first": [
+            3,
+            4
+          ],
+          "empty": [
+            "00000000000",
+            "00000000000",
+            "00000000000"
+          ]
+        },
+        "23": {
+          "signal": [
+            "10011001100",
+            "10000000010",
+            "10010101011"
+          ],
+          "first": [
+            3,
+            4
+          ],
+          "empty": [
+            "00000000000",
+            "00000000000",
+            "00000000000"
+          ]
+        }
+      }
+    }
+  },
+  "small": {
+    "first": 14709000,
+    "count": 16,
+    "pages": "d5c5537382a2ba1f085569fd8fedf3ba0383f7981f825fb5af8467c2a027e2d5",
+    "journals": "53102c3ebfab0da8d4f0815a0ec4b078db43feb813030891ee11531a7b9b6c06",
+    "scores": {}
+  }
+}

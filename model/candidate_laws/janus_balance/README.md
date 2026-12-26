@@ -62,6 +62,10 @@ A second control overwrites the first contrast by $-1$ after delivery. Delete ea
 
 **Resolution.** Each campaign uses its own simultaneous 95 percent bound under independent ideal ticket draws with the listed preparations fixed. For the joint detector use $\sqrt{\log(144/0.05)/(2n)}$ for 72 frequencies. The changed detector has 36 differences with radius $\sqrt{(1/1280+1/640)\log(72/0.05)/2}$. Each erasure campaign bounds eighteen frequencies by $\epsilon=\sqrt{\log(36/0.05)/2560}$. A contrast has twice this radius. Propagate absolute coefficients through each linear reconstruction and add the held radius. The largest triple bounds are 0.53089 on contrasts and 0.21660 on joint frequencies. These are sampling bounds, conditional on the preparation and apparatus. There is no test here of a physical random source.
 
+A [weighted residual analysis](RESIDUALS.md) resolves the initial swap
+for 9 of 20 triples and 3 of 6 groups of five through sharp contrasts.
+All matched residuals pass in both archived campaigns.
+
 ## Can the detectors agree while using different counts?
 
 [Two words of the same changes](CLOCK.md) give two oscillating responses to negative decisions arriving from a neighbour. Their frequency ratio is irrational. From fresh replies the source can recover the distribution of its decision counts under a common count assumption. Even all mixed comparisons admit an alternative with differing counts on $569/2625$ of trials. A separate comparison at equal frequency rejects that alternative. Stretching the waits leaves both tests unchanged.
