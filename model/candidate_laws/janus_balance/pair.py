@@ -23,7 +23,7 @@ def directions(bit, axes, coupled):
     return a, 7 if reject else 1
 
 
-def opening(level, seed, h, neighbours, coupled):
+def opening(level, seed, h, neighbours, coupled, *, orientation=None):
     rng = Random(f"Janus reversal/{seed}/{h}")
     peer = rng.choice(neighbours)
     p, q = rng.randrange(12), rng.randrange(12)
@@ -35,7 +35,11 @@ def opening(level, seed, h, neighbours, coupled):
 
     tag, bit = joint.comparison(lambda u: network.side(p, u), compare, rng)
     ports = directions(bit, axes, coupled)
-    mask = bit*(1 if rng.getrandbits(1) else -1)
+    if orientation is None:
+        orientation = 1 if rng.getrandbits(1) else -1
+    elif orientation not in (-1, 1):
+        raise ValueError("Expected a sign")
+    mask = bit*orientation
     return joint.post(level, h, peer, (0, 1), tag, mask), ports
 
 
