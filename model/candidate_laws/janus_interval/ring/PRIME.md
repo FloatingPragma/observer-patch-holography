@@ -6,6 +6,8 @@
 
 [Plan](PRIME_PLAN.md) · [Local operation](law.py) · [Forecast](prepare.py) · [Records](prepare.json) · [Checks](test_prepare.py)
 
+The [fourth moment audit](FOURTH.md) rejects a stronger interpretation of these same records, including the comparison that homes 0 and 3 can make on two consecutive readings.
+
 ## 2a · What the two readings require
 
 The [earlier test](ORDER.md) found that cancelling the return of a source by a second action could never represent one initial intervention at any nonzero gain. Here the readings have no memory filter. Let $J$ be ring adjacency, $D$ the diagonal of ring sizes and $P=D^{-1}J$. Use the [area convention](README.md) $D/6$. On a nonconstant mode $e$ of unit area norm let $Pe=\beta e$, $\beta=\cos\theta$ and $z=\beta^2$. Both charts have $0\le z<3/4$ by the [rational check](test_order.py).

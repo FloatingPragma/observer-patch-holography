@@ -28,6 +28,8 @@ The [ring experiment](ring/README.md) adds two relays to compare the reports mee
 
 In the [source test](ring/SOURCE.md) the observers recover all 120 ring connections from changes in reports. A [different preparation](ring/PRIME.md) allows one positive description of the second moments at three source times. A [lower bound](ring/BOUND.md) shows why a fixed local preparation with bounded outputs cannot maintain the proposed gain on every refinement.
 
+The [fourth moment](ring/FOURTH.md) reverses the assessment of the two preparations under a stronger test. Homes 0 and 3 can compare two successive differences. If all their linear combinations give the corresponding operator moments and the proposed commutator is scalar, a positive operator would have negative expectation. The same failure occurs at every contact on eighty homes.
+
 [Design](DERIVATION.md) · [Plan](PLAN.md) · [Readings](results.json) · [Blind test](LOCATION.md) · [Scorecard](SCORECARD.md) · [Replay](#replay)
 
 ## 1 · What the homes do

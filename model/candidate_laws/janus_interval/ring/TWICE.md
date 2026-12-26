@@ -6,6 +6,8 @@ This is Janus Interval with a new preparation. Janus is the reference candidate 
 
 [Plan](TWICE_PLAN.md) · [Local operation](twice.py) · [Forecast](prepare.py) · [Receipts](twice.json) · [Checks](test_twice.py)
 
+The [fourth moment audit](FOURTH.md) shows a cost beyond the relay count. The predicted expectation of a positive operator would be negative on all 120 pairs under the proposed identification.
+
 ## 1 · Substrate
 
 Use both directions of the [ring step](README.md) $U$ and set $H=(U+U^T)/2$. Each directed contact contributes the change of request sign $s$, the opening first report $x$ and its verdict $w$. Put $b=(s-x)/2$. Prepare

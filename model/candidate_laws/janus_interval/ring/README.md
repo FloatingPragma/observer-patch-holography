@@ -12,6 +12,8 @@ The [test of operator order](ORDER.md) rules out interpreting two interventions 
 
 A [second exchange](TWICE.md) reduces the error in relative modal power and costs an observation. A [general construction](ENVELOPE.md) bounds how many such exchanges would be sufficient on a specified interval.
 
+The [fourth moment test](FOURTH.md) rejects the proposed scalar commutator together with the recorded moments of linear combinations. The failure occurs on every adjacent ring pair on eighty homes in both revised preparations, even though their second moments pass.
+
 ## 1 · Substrate
 
 ### Why go beyond the shared hand?
@@ -100,6 +102,7 @@ python -B -m model.candidate_laws.janus_interval.ring.memory
 python -B -m model.candidate_laws.janus_interval.ring.source
 python -B -m model.candidate_laws.janus_interval.ring.prepare
 python -B -m model.candidate_laws.janus_interval.ring.prepare --spread
+python -B -m model.candidate_laws.janus_interval.ring.fourth
 python -B -m pytest -q -W error --confcutdir=model/candidate_laws model/candidate_laws/janus_interval/ring
 node model/candidate_laws/janus_interval/turn/collider.mjs "$LDC/docs/kernel" --rings-only
 ~~~
