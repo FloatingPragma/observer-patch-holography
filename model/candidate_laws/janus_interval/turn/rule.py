@@ -28,10 +28,13 @@ def settle(level, seed, launch=None, mode="full", order=None, *, pulses=None, in
     size = network.levels()[level][0].n_homes
     if instruments is not None and (pulses is not None or len(instruments) != size):
         raise ValueError("Choose one instrument per home or the original pole pulses")
-    if mode not in ("full", "still", "parity") or (launch is not None and not 0 <= launch < 1 << size):
+    if mode not in ("full", "still", "parity", "shared", "local"):
+        raise ValueError("Invalid turn rule")
+    if launch is not None and not 0 <= launch < 1 << size:
         raise ValueError("Invalid mode or opening")
     memory = {}
     earlier = {}
+    pointers = {}
 
     @cache
     def inputs(t):
@@ -48,10 +51,19 @@ def settle(level, seed, launch=None, mode="full", order=None, *, pulses=None, in
                 different = field(old) != field(heard[j])
                 flip = reverse(memory, (h, j), different)
                 targets.append(-page.x if flip else page.x)
-                n += flip
+                if mode in ("shared", "local"):
+                    question = heard[j][1].q if mode == "shared" else old[0].q
+                    n += flip and not janus.aligned(old[1].q, question)
+                else:
+                    n += flip
             earlier[h] = old
-            steps = {"full": n, "still": 0, "parity": n % 2}[mode]
-            p = turn(signed(old[1]), signed(old[2]), steps)
+            if mode in ("shared", "local"):
+                axis, pointer = pointers.get(h, (signed(old[1]), signed(old[2])))
+                p = turn(axis, pointer, n)
+                pointers[h] = axis, p
+            else:
+                steps = {"full": n, "still": 0, "parity": n % 2}[mode]
+                p = turn(signed(old[1]), signed(old[2]), steps)
             if instruments is not None:
                 settings = instruments[h].prepare(t, old, heard, settings, prod(targets))
             settings = orient(p, settings, targets)

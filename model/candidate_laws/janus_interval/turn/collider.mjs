@@ -29,10 +29,14 @@ function change(old,h,qs) {
   return qs.reduce((v,q,k)=>v*SIDE[at(old,h,k)[1]][q],1);
 }
 
-function replay(start, x=null, limit=3, sender=null, wait=null, paired=false, relay=88-sender, emit=4) {
+function replay(start, x=null, {
+  limit=3, sender=null, wait=null, paired=false, relay=88-sender, emit=4, hand=null
+}={}) {
   let prev, prior, opening = 0n, due=null;
   const bits = new Uint8Array(3*n);
   const history = [];
+  const places = new Uint8Array(n);
+  let initial;
   for (let r=0; r<=11; r++) {
     const seed = start+100000*r;
     const options = {level:1,seeds:[seed],full:true,named:"all",receipts:true};
@@ -58,12 +62,18 @@ function replay(start, x=null, limit=3, sender=null, wait=null, paired=false, re
         const old = r===1 ? 7*d : bits[i];
         bits[i] = (2*old+d)&7;
         const apply = d ^ Number(old===2 || old===5);
-        moves += apply;
+        if (hand) {
+          const a = at(prev,h,1)[1];
+          const b = hand==="shared" ? at(prev,across[i],1)[1] : at(prev,h,0)[1];
+          if (a!==b && a!==OPP[b]) places[h] += apply;
+        } else moves += apply;
         return at(prior ?? prev,h,k)[0]*(apply ? -1 : 1);
       });
-      const axis = retained(at(prev,h,1));
-      let p = retained(at(prev,h,2));
-      for (let j=0; j<moves%(limit+1); j++) p=step[axis][p];
+      const base = hand ? initial : prev;
+      const axis = retained(at(base,h,1));
+      let p = retained(at(base,h,2));
+      const count = hand ? places[h]%5 : moves%(limit+1);
+      for (let j=0; j<count; j++) p=step[axis][p];
       const first = p;
       const raw = requests.map((q,k)=>{
         const u = poles[k], a = SIDE[p][u];
@@ -108,7 +118,10 @@ function replay(start, x=null, limit=3, sender=null, wait=null, paired=false, re
         assert.equal(inbox[3*i+j],j<=back[i] ? pages[3*across[i]+j] : 255);
       }
     }
-    if (!r) for (const h of homes) if (product(pages,h)<0) opening |= bit(h);
+    if (!r) {
+      initial = pages;
+      for (const h of homes) if (product(pages,h)<0) opening |= bit(h);
+    }
     hash.update(pages);
     prior = prev;
     prev = pages;
@@ -118,7 +131,7 @@ function replay(start, x=null, limit=3, sender=null, wait=null, paired=false, re
 
 for (let seed=14880000; seed<14880024; seed++) {
   replay(seed,0n);
-  for (const limit of [3,0,1]) replay(seed,1n,limit);
+  for (const limit of [3,0,1]) replay(seed,1n,{limit});
 }
 for (let i=0; i<8; i++) {
   const seed = 14881000+100*i;
@@ -142,31 +155,31 @@ console.log("Shared receipts",4*transfer.repetitions,"authored streams checked")
 const echo = JSON.parse(readFileSync(new URL("echo.json",import.meta.url),"utf8"));
 const single = 0x1e242e4e24ee2eb4ed2bn;
 hash = sha();
-for (const h of [43,45]) replay(14883999,single,3,h);
+for (const sender of [43,45]) replay(14883999,single,{sender});
 for (let seed=14884000; seed<14884004; seed++) {
   for (const h of [43,45]) {
     for (const wait of [null,0,1,2]) {
-      for (const x of [single,triple]) replay(seed,x,3,h,wait);
+      for (const x of [single,triple]) replay(seed,x,{sender:h,wait});
     }
   }
 }
-for (let seed=14884100; seed<14884196; seed++) replay(seed,triple,3,43,0);
+for (let seed=14884100; seed<14884196; seed++) replay(seed,triple,{sender:43,wait:0});
 assert.equal(hash.digest("hex"),echo.pages);
 console.log("Active returns",echo.count,"authored streams checked");
 
 const paired = JSON.parse(readFileSync(new URL("paired.json",import.meta.url),"utf8"));
 const openings = [single,0x563cb2ec49ada29d4363n,triple,triple^bit(32)];
 hash = sha();
-for (const h of [43,45]) replay(14884999,single,3,h,null,true);
+for (const sender of [43,45]) replay(14884999,single,{sender,paired:true});
 for (let seed=14885000; seed<14885003; seed++) {
   for (const x of openings) {
-    replay(seed,x,3,null,null,true);
+    replay(seed,x,{paired:true});
     for (const h of [43,45]) {
-      for (const wait of [null,0,1,2]) replay(seed,x,3,h,wait,true);
+      for (const wait of [null,0,1,2]) replay(seed,x,{sender:h,wait,paired:true});
     }
   }
 }
-for (let seed=14883000; seed<14883072; seed++) replay(seed,openings[3],3,43,2,true);
+for (let seed=14883000; seed<14883072; seed++) replay(seed,openings[3],{sender:43,wait:2,paired:true});
 assert.equal(hash.digest("hex"),paired.pages);
 console.log("Paired comparisons",paired.count,"authored streams checked");
 hash = sha();
@@ -185,8 +198,8 @@ const routes = [
 hash = sha();
 for (const [i,[h,short,single,long]] of routes.entries()) {
   for (const seed of [14886000+10*i,14886001+10*i]) {
-    for (const wait of [null,0,1,2]) replay(seed,null,3,h,wait,true,short);
-    for (const target of [single,long]) replay(seed,null,3,h,0,true,target);
+    for (const wait of [null,0,1,2]) replay(seed,null,{sender:h,wait,paired:true,relay:short});
+    for (const relay of [single,long]) replay(seed,null,{sender:h,wait:0,paired:true,relay});
   }
 }
 assert.equal(hash.digest("hex"),returns.pages);
@@ -197,10 +210,26 @@ hash = sha();
 for (const x of openings.slice(0,2)) {
   for (let emit=1; emit<=5; emit++) {
     for (let seed=14887000; seed<14887003; seed++) {
-      replay(seed,x,3,0,2,true,12,emit);
-      replay(seed,x,3,0,0,true,15,emit);
+      replay(seed,x,{sender:0,wait:2,paired:true,relay:12,emit});
+      replay(seed,x,{sender:0,wait:0,paired:true,relay:15,emit});
     }
   }
 }
 assert.equal(hash.digest("hex"),late.pages);
 console.log("60 late controls checked");
+
+const shared = JSON.parse(readFileSync(new URL("shared.json",import.meta.url),"utf8"));
+hash = sha();
+for (let seed=14888000; seed<14888024; seed++) replay(seed);
+for (const hand of ["shared","local"]) {
+  for (const [i,x] of shared.matching.openings.entries()) {
+    for (let j=0; j<(hand==="shared" ? 60 : 16); j++) replay(14889000+100*i+j,BigInt(x),{hand});
+  }
+}
+for (let seed=14890000; seed<14890032; seed++) replay(seed,null,{hand:"shared"});
+for (let seed=14890100; seed<14890108; seed++) {
+  replay(seed,openings[3],{hand:"shared"});
+  replay(seed,openings[3],{hand:"shared",sender:43,wait:2,paired:true});
+}
+assert.equal(hash.digest("hex"),shared.pages);
+console.log("Shared turns",shared.count,"authored streams checked");
