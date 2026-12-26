@@ -63,7 +63,7 @@ function settle(level,start,arm,hash,mark = h => arm === "source" && h === 0,
     const seed = start + 100000*r;
     const options = {level, seeds:[seed], full:true, named:"all", receipts:true};
     const prepare = {};
-    if (!r && ["empty","source","shift","clear"].includes(arm)) {
+    if (!r && ["empty","source","shift","clear","tail"].includes(arm)) {
       const inputs = tape(options,homes);
       for (const h of homes) {
         const {pages,poles} = inputs[h];
@@ -93,6 +93,13 @@ function settle(level,start,arm,hash,mark = h => arm === "source" && h === 0,
           });
         }
         const targets = change.map((c,k) => {
+          if (arm === "tail") {
+            const ix = 3*h+k;
+            const word = r === 1 ? (c === -1 ? 7 : 0) : streak[ix];
+            streak[ix] = ((word << 1) & 7) | Number(c === -1);
+            const echo = word === 2 || word === 5;
+            return (echo ? -c : c)*at(prior ?? previous,h,k)[0];
+          }
           if (arm === "shift") {
             const j = across[3*h+k];
             const observation = product(opening,h) === product(opening,j) ? previous : prior ?? previous;
@@ -265,3 +272,26 @@ for (const [i,[level,opening]] of [[0,0n],[0,bit(20)-1n],[1,0n],[1,full],[1,star
 }
 assert.equal(clearHash.digest("hex"),clear.pages);
 console.log("Clearance",170,"authored streams checked");
+
+const tails = JSON.parse(readFileSync(new URL("tail/results.json",import.meta.url),"utf8"));
+const tailHash = sha();
+for (const [level,size,marked] of [[0,20,31n],[1,80,start]]) {
+  for (const [arm,x] of [["tail",0n],["source",marked],["tail",marked]]) {
+    for (let h=0; h<size; h++) {
+      for (const t of [1,2]) {
+        const seed = 14840000+level*1000+(x ? 300 : 0)+2*h+t;
+        settle(level,seed,arm,tailHash,i=>Boolean(x&bit(i)),h,false,[t]);
+      }
+    }
+  }
+}
+for (const code of addresses.slice(0,32)) {
+  const x = start ^ (code&1 ? full : 0n) ^ (code&2 ? 0x9009a9c9a9ca00000n : 0n);
+  const send = [1,2,3,4,5].filter(p=>code&(1<<(p-1)));
+  settle(1,14843000+code,"tail",tailHash,h=>Boolean(x&bit(h)),27,false,send);
+}
+for (let seed=14843100; seed<14843116; seed++) {
+  settle(1,seed,"tail",tailHash,h=>Boolean(start&bit(h)));
+}
+assert.equal(tailHash.digest("hex"),tails.pages);
+console.log("Pulse contrasts",tails.count,"authored streams checked");
