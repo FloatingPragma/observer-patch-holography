@@ -2,11 +2,12 @@
 import assert from "node:assert/strict";
 import { once } from "node:events";
 import { setup } from "../janus_turn/collider.mjs";
-import { sharing } from "./sharing.mjs";
+import { incoming, sharing } from "./sharing.mjs";
 import { probes } from "./repair/walk.mjs";
 
 const [root, rule, level = '1'] = process.argv.slice(2);
-assert(["scatter", "fixed", "reset", "routed", "alternating"].includes(rule));
+const coupled = rule === "echo" || rule === "relay";
+assert(coupled || ["scatter", "fixed", "reset", "routed", "alternating"].includes(rule));
 let instructions = "";
 for await (const chunk of process.stdin) instructions += chunk;
 
@@ -14,8 +15,18 @@ const chart = Number(level);
 assert(chart === 0 || chart === 1);
 const series = JSON.parse(instructions);
 const negatives = series.every(([, marks]) => marks === null) ? null : [];
-const service = sharing(rule, negatives);
-const signVote = rule === "routed" || rule === "alternating";
+const service = sharing(coupled ? "alternating" : rule, negatives);
+if (coupled) {
+  service.route = (heard, back, latest, older) => {
+    let count = rule === "echo" && latest !== older ? 1 : 0;
+    for (let i = 0; i < heard.length; i++) {
+      if (heard[i][0] < 0) count++;
+      if (incoming(heard[i], back[i]) < 0) count++;
+    }
+    return count % 2 ? -1 : 1;
+  };
+}
+const signVote = coupled || rule === "routed" || rule === "alternating";
 if (rule === "reset" || signVote) service.probes = probes;
 const run = await setup(root, service);
 for (const [seed, marks] of series) {

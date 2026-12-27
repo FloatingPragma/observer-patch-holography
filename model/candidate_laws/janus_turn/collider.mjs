@@ -120,7 +120,7 @@ export async function setup(root, sharing = null) {
   }
   const signed = byte => byte & 4 ? byte >> 3 : OPP[byte >> 3];
 
-  function write(h, heard, rng, chart, hand, flip, fixed, votes) {
+  function write(h, heard, rng, chart, hand, flip, fixed, votes, history) {
     const { contacts, back } = chart;
     const start = 3*h;
     if (!heard.length) {
@@ -145,6 +145,10 @@ export async function setup(root, sharing = null) {
     if (fixed === true) delta = 1;
     if (fixed === "vote" && votes[h]) delta = votes[h];
     if (fixed === "signs") delta = votes[h] || tie;
+    if (sharing?.route) {
+      delta = sharing.route(heard, back.slice(start, start+3),
+        history.at(-1)[0][0] || 1, history.at(-2)?.[0][0] || 1);
+    }
     const word = [delta];
     // Reserve all six pages in their original order. A joint service can
     // use signs from different pairs before either partner sees a page.
@@ -215,7 +219,7 @@ export async function setup(root, sharing = null) {
           }
         }
         if (r && !final && !newly.length) throw new Error("No growth before coverage");
-        const word = final ? null : write(h, heard, rng[h], chart, hand, flip, fixed, votes);
+        const word = final ? null : write(h, heard, rng[h], chart, hand, flip, fixed, votes, books[h]);
         if (!r) {
           known[h][h] = word;
           newly.push(Object.freeze([h, word]));
