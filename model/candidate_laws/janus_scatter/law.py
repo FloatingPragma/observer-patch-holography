@@ -47,11 +47,13 @@ def settle(level, seed, rule="scatter", mark=-2, order=0, *, negatives=None):
         negatives = () if mark == -1 else (mark,)
     if rule == "free":
         return turn.settle(level, seed, order=order)
-    if rule not in ("scatter", "fixed", "reset", "routed", "alternating"):
+    coupled = rule in ("echo", "relay", "agreement")
+    if not coupled and rule not in ("scatter", "fixed", "reset", "routed", "alternating"):
         raise ValueError("Invalid rule")
     near = network.levels()[level][0].across.tolist()
     tapes = [Random(f"Janus turn/{seed}/{h}") for h in range(len(near))]
     votes = {}
+    older = {}
 
     def write(h, r, old, heard, neighbours):
         rng = tapes[h]
@@ -71,7 +73,7 @@ def settle(level, seed, rule="scatter", mark=-2, order=0, *, negatives=None):
         back = [(heard[j], near[j].index(h)) for j in neighbours]
         u = [read(word)[k] for word, k in back]
         tags = None
-        if rule == "alternating":
+        if coupled or rule == "alternating":
             tags = alternate([tag(word, k) if sign < 0 else 0
                               for sign, (word, k) in zip(u, back, strict=True)])
             v = [-1 if b else 1 for b in tags]
@@ -79,6 +81,18 @@ def settle(level, seed, rule="scatter", mark=-2, order=0, *, negatives=None):
             v = rotate(u, 1 if rule == "fixed" or sum(u) > 0 else -1)
         incoming = [turn.active(word, k) for word, k in back]
         ps = [turn.direction(page) for page in incoming]
+        if coupled:
+            turns = [word[0] or 1 for word, _ in back]
+            latest, prior = old[0] or 1, older.get(h, 1)
+            older[h] = latest
+            if rule == "agreement":
+                delta = prior if len(set(turns)) == 1 and prod(u) > 0 else -prior
+            else:
+                delta = prod(u)*prod(turns)
+                if rule == "echo":
+                    delta *= prior*latest
+            pairs = walk.pairs(level, h, neighbours, delta, ps, v, rng, tags)
+            return (delta, *(page for pair in pairs for page in pair))
         if r > 1:
             delta = votes[h]
         elif rule in ("routed", "alternating"):

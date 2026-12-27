@@ -1,0 +1,9 @@
+# Recheck home 20's forward route
+
+**2a · alternating control of Janus Scatter.** The negative launch gave 382 connections in 1,024 releases through homes 3, 2 and 22. The [original test](PASSAGE_PLAN.md) expected 432. The two-sided equal-tail probability 0.00164 is below 0.00625. Keep this failure regardless of the following results. This concerns the authors' control. It does not measure home 20's weak angular correlation. The final law remains open.
+
+1. Reopen the original 1,024 negative bookings. Require their complete digest and connection count. For each of these three homes recover the decision independently from the majority of its preceding second masks and compare with its publication. Report the full joint table. These checks are exploratory.
+2. Repeat only this comparison on 4,096 new bookings. Use the first seed with negative opening tag on address 14 in each block of 100 starting at $44800000+100j$, $0\le j<4096$. Retain the single negative opening and all chart, service and termination settings. Verify each complete settlement under both implementations, including the path and the three mask votes.
+3. For each nonempty subset of the three turns, count releases in which all members forwarded the direction along the specified path. Test against $(3/4)^k$ for subset size $k$ with two-sided equal-tail binomial tests at $0.05/7$ each. Report the seven tests even if any fail. Separately compare the new triple count under $27/64$ and the original frequency $382/1024$ by their log likelihood difference. A positive value favours the original theoretical probability. Do not pool the batches or replace the original forecast.
+
+The finite seeds specify replays. The uncertainty calculation assumes independent ideal draws. Neither a discrepancy nor a successful repeat establishes the cause of the first discrepancy.

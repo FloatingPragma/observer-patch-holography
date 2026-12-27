@@ -1,0 +1,240 @@
+[
+  {
+    "level": 0,
+    "echo": {
+      "rule": "echo",
+      "count": 121,
+      "books": "c83b7f2129343f0102ac9dfb198a8c060b8340020e75e229d941db9205e88dbb",
+      "openings": "a5e5d7f292e075325480545dc66fea4ae944a6591dbb32d8b6317ffb03ddfd12",
+      "lost": 0,
+      "regular": false,
+      "errors": 1085,
+      "variants": 100,
+      "histogram": [
+        [
+          -1,
+          80
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          1,
+          40
+        ],
+        [
+          2,
+          120
+        ],
+        [
+          3,
+          80
+        ],
+        [
+          4,
+          60
+        ]
+      ]
+    },
+    "agreement": {
+      "rule": "agreement",
+      "count": 121,
+      "books": "2342a10eb0304158fc2f36903a53e19b0c2c54a39628aa496d53e423f017088d",
+      "openings": "a5e5d7f292e075325480545dc66fea4ae944a6591dbb32d8b6317ffb03ddfd12",
+      "lost": 11880,
+      "euler": 2,
+      "faces": [
+        [
+          5,
+          12
+        ]
+      ],
+      "same": true,
+      "graph": "f0bf7e63d81f491e4f3b4cb8410f2dffddfbc403efaa86bd1f0c4b2645ed6e12",
+      "regular": true,
+      "errors": 0,
+      "variants": 0,
+      "histogram": [
+        [
+          -1,
+          20
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          1,
+          60
+        ],
+        [
+          2,
+          120
+        ],
+        [
+          3,
+          120
+        ],
+        [
+          4,
+          60
+        ]
+      ]
+    },
+    "directions": {
+      "rule": "agreement",
+      "count": 64,
+      "books": "25cc24379deeaae32188679956cf1486b2c635807c03bebd8f80542e2d0cdbd5",
+      "openings": "78e44b54791fd0a1cfe737bc79da326a60254aa813c3e473e6dbe9463d5d6144",
+      "lost": 6336,
+      "turn_errors": 0,
+      "onset_errors": 0
+    }
+  },
+  {
+    "level": 1,
+    "echo": {
+      "rule": "echo",
+      "count": 481,
+      "books": "1e47f81f002d6efcb031a9190821764b6c7d5353e8f7fcc5b071b430894a1f5c",
+      "openings": "609c3ad9d15640abe1065b431fbf7fa01baee9690f083525924a5602c68a1d10",
+      "lost": 0,
+      "regular": false,
+      "errors": 21729,
+      "variants": 400,
+      "histogram": [
+        [
+          -1,
+          740
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          1,
+          160
+        ],
+        [
+          2,
+          480
+        ],
+        [
+          3,
+          360
+        ],
+        [
+          4,
+          580
+        ],
+        [
+          5,
+          780
+        ],
+        [
+          6,
+          1140
+        ],
+        [
+          7,
+          720
+        ],
+        [
+          8,
+          620
+        ],
+        [
+          9,
+          420
+        ],
+        [
+          10,
+          320
+        ]
+      ]
+    },
+    "agreement": {
+      "rule": "agreement",
+      "count": 481,
+      "books": "7a7dc5da6aba9eaa7cac13e3a158f326637ee9ffda4c2ee6d05ed974405b6c08",
+      "openings": "609c3ad9d15640abe1065b431fbf7fa01baee9690f083525924a5602c68a1d10",
+      "lost": 293760,
+      "euler": 2,
+      "faces": [
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          30
+        ]
+      ],
+      "same": true,
+      "graph": "a4cb077a643399b10b84e24833555452d3a6a1bf22fd93ec308ffc6f8dd7621f",
+      "regular": true,
+      "errors": 0,
+      "variants": 0,
+      "histogram": [
+        [
+          -1,
+          80
+        ],
+        [
+          0,
+          80
+        ],
+        [
+          1,
+          240
+        ],
+        [
+          2,
+          480
+        ],
+        [
+          3,
+          660
+        ],
+        [
+          4,
+          840
+        ],
+        [
+          5,
+          900
+        ],
+        [
+          6,
+          900
+        ],
+        [
+          7,
+          840
+        ],
+        [
+          8,
+          660
+        ],
+        [
+          9,
+          480
+        ],
+        [
+          10,
+          240
+        ]
+      ]
+    },
+    "directions": {
+      "rule": "agreement",
+      "count": 64,
+      "books": "2cc7156e385a1a82eeafa583e292bd7e8583aa923e3a6544067cfb71ffb836f5",
+      "openings": "ee3726d8567cc869895efe2149b7047fcfad3626123cdcdbf2186c4b46d43aca",
+      "lost": 39168,
+      "turn_errors": 0,
+      "onset_errors": 0
+    }
+  }
+]
