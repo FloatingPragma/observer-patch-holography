@@ -6,6 +6,8 @@ Both clocks use the same ordering of local deliveries. The data do not establish
 
 [Plan](PLAN.md) · [Reader](clocks.py) · [Experiment](trial.py) · [Counts](results.json) · [Checks](test_clocks.py)
 
+[A second vacancy](SECOND.md) can make two marks six entries apart look identical. An extra local check catches the error.
+
 ## 1 · A disturbance that stays on one circuit
 
 An occupied contact carries a negative second sign and a tag of either sign. Prepare all contacts occupied except one. Every author then sees at least two occupied inputs. The [transfer](../../law.py) moves every tag and the vacancy back one slot, negating each tag. The [inferred contacts](../echo/CHART.md) close these paths after five or six transfers. This predicts every slot from the first incoming triples. All agreed through the last receipt on 300 launches and two full controls.

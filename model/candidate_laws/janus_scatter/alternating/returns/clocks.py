@@ -6,6 +6,10 @@ from math import lcm
 from ..echo.chart import slots
 
 
+class BrokenClock(ValueError):
+    """An observed gap or disagreement inside one reference window."""
+
+
 @dataclass(frozen=True)
 class Stamp:
     turn: tuple
@@ -65,7 +69,7 @@ def ring_phase(near, h, k, book, r, size, forward):
             pos = (i-offset) % size
             value = -x if offset % 2 else x
             if not x or vector[pos] not in (None, value):
-                raise ValueError("Broken reference circuit")
+                raise BrokenClock("Broken reference circuit")
             vector[pos] = value
     if None in vector:
         raise ValueError("Incomplete phase")
