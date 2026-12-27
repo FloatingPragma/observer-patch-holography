@@ -32,3 +32,26 @@ Use both 1541 and 1542, with opposite receipt priorities. At (0, 2) add
 in three fresh settlements. In a fourth add 20,000 at 36 alone. The target
 is an amount and its local progress. Neither observer is given elapsed
 time.
+
+## Follow-up after the displaced release
+
+The first comparison missed 31% of the release at 36. Keep that failure.
+Distinguish the two external payers at each register. With D as before
+and C indexed by payer, add 31% of the following estimates of the grant
+at 36 to the original signed readings, in units.
+
+* At 28 use 7.5D − 13C15 + 2C35.
+* At 31 use −D + 3C36.
+
+Before any new comparison, predict errors under 40 and 6 for the amount
+at 36 and under 18 and 21 respectively for the corrected totals. Test
+both priorities on simultaneous grants at (0, 2, 36) of (431, 1973, 3449)
+and (23117, 283, 6301). Include an unmodelled release of 20,000 at 15.
+The two corrected totals there should differ by more than 20,000.
+
+A sharper control compares 30,780 at 0 to 64,800 at 37. Predict identical
+external door totals at both observers, even with payer identity, and
+different credit counts at a third observer, 30 (22,230 versus 63,540).
+Check separately whether the ordered words distinguish the two.
+This is a test of the retained information and calibration on the same
+law. It supplies no duration.

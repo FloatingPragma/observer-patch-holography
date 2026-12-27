@@ -29,6 +29,9 @@ export async function loadReplay(directory) {
     return bytes;
   }
   const { neighbours } = JSON.parse(checked('inputs.json')).openings;
+  const contacts = JSON.parse(readFileSync(new URL('./contacts.json', import.meta.url)));
+  assert.deepEqual(neighbours.near.slice(0, 3*38), contacts.flat());
+  assert.deepEqual(neighbours.inactive, [38,39]);
   const data = checked('level-clocks-data.js').toString();
   const prefix = 'const levelClockEvidence = ';
   assert.ok(data.startsWith(prefix) && data.endsWith(';\n'));
