@@ -1,5 +1,7 @@
 # Shared evaluation checks
 
+The [nine-door precision bound](universes/NINE_DOORS.md) asks how long a pulse in fixed units can give the exact wave on a trivalent network. This test of a proposed bench awards no grade.
+
 The [angular response bound](ANGULAR_RESPONSE.md) tests whether a proposed average of independent packet counts could give the first two lensing bands. It awards no candidate grade.
 
 ## One scorecard for every law
