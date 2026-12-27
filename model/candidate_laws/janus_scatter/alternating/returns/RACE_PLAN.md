@@ -8,7 +8,9 @@ Use the 80-home chart. Keep every contact occupied in the first arm. Empty incom
 
 ## 2a · A race with no clock conversion
 
-Use the following two streams at home 8. Read the turns from home 0 and, on a separate incoming contact, the tags from home 11. Begin with the first published comparison from 0. Keep the two streams in the order received. Hide opening copies, all other slots, all labels and the numbers of entries. Use the same detector at home 0, with its own turn and its incoming tag from 3. Check both listeners independently. These two readouts share a turn author and a reference circuit.
+Use the following two streams at home 8. Read the turns from home 0 and, on a separate incoming contact, the tags from home 11. Begin with the first published comparison from 0. Keep the two streams in the order received. Hide opening copies, all other slots, all labels and the numbers of entries. Use the same detector at home 0, with its own turn and its incoming tag from 8 (slot 2). Check both listeners independently. These two readouts share a turn author and a reference circuit.
+
+The chart check before settlement corrected the peer at slot 2 of home 0. Home 8 sends that input. Home 3 is the next recipient on the circuit. The reserved address is unchanged.
 
 Synchronize at the first positive pair of turns following the initial negative pair. Keep the four tag signs at synchronization as a word. Require that its first and last signs differ and that its first half differs from its second half. Forecast which comes first after synchronization.
 
