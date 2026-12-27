@@ -59,6 +59,12 @@ A [remote preparation](ORDER.md) reverses the order of two returns at home 0. Th
 
 The returns count exchanges. A rule in which every comparison takes the same duration and one with longer waits at particular homes can leave these books identical. Independent clocks, physical ranges, propagation in a reconstructed field and stable particle identity are open.
 
+## Which patterns move?
+
+A [pair of signs](motion/README.md) entering home 0 together meets at home 4 on the last receipt. With a known turn, each group of 40 homes identifies any opening of at most two negatives from five receipts of local products alone. With the turn hidden, both groups still predict that meeting but can disagree about its origin.
+
+On an [unlimited regular chart](motion/REGULAR.md), six negatives suffice for sustained translation and every smaller finite group returns in place. This is a calculation of the same sign operation. The settled spheres have corners and a stop. They do not test indefinite motion.
+
 ## What independent groups can infer
 
 The [input axis](AXIS.md) can remain visible in a later reply even when every first verdict has the same probabilities. Changing the second verdict alone cannot remove that effect.
