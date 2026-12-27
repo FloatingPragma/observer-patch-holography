@@ -9,6 +9,8 @@ underestimate a release by about 31%. Their agreement survived.
 For unknown sources the [panel theorem](PANELS.md) gives an exact
 criterion for bounded error, even with ordered payment records.
 **Six readers suffice and five cannot suffice** on this chart.
+The [larger charts](PANELS.md#larger-contact-charts) require 120 readers
+on Level 4 and 246 on the bounded Level 202 patch.
 
 These measurements concern funding. A quiet register can wait without
 any of these counters moving. Elapsed time, a physical energy scale and
@@ -191,7 +193,7 @@ python -B -m pytest -q -W error model/evaluation/level_indexed
 ~~~
 
 Without those files the arithmetic and saved count checks still run.
-With them the tests reproduce the three JSONL files exactly.
+With them the tests reproduce the four JSONL files exactly.
 
 * [Initial comparison](read.mjs) records the opening, grants, final D,
   C, signed and maximum readings in hundredths, directional match counts,
@@ -204,3 +206,5 @@ With them the tests reproduce the three JSONL files exactly.
   and opcode hashes, the number of differing outside words, and for
   buffered pairs the differing label locations and digests of the
   length-delimited outside books.
+* [The chart reader](charts.mjs) verifies ordinary releases and records the
+  disjoint rows, the covering panel and the local counts.

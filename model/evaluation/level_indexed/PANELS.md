@@ -10,7 +10,8 @@ Use the [contact chart](contacts.json) and the [ordinary service rule](https://g
 Settle four units per working register with any starting hands. Fix the
 resulting hands and receipt priorities. Starting with one resident each,
 add any nonnegative integer grants once, then settle. Readers know the
-opening and compare their books from release through closure. Each reader
+chart, priorities and cleared hands. They must infer the unknown grants
+from their books from release through closure. Each reader
 is a working register. It reports either counts by door and direction,
 ordered debit sides and receipt slots, or those opcodes with their five
 label bits. Exclude auxiliary pages, confirmations, the kernel's
@@ -128,3 +129,49 @@ $K/2$ on one run. The [replay](panels.mjs) uses $B=120$, $K=257$, $M=900$.
 Unbounded error refers to the mathematical rule. The kernel caps journal
 size. The sharp finite errors concern counts alone. These comparisons
 measure funding. Physical duration and the final OPH law remain open.
+
+## Larger contact charts
+
+The [ordinary releases](charts.jsonl) let us test the coverage rule on
+two larger preparations, including the bounded Level 202 patch. Only
+the coverage criterion transfers here. The sharp Level 0 error formula
+uses its own six triples.
+
+| Chart | Working registers | With collector doors | Minimum readers | Total | Reading | Error bound |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Level 0 | 38 | 6 | 6 | 114 | 110 | 6 |
+| Level 4 | 10,200 | 120 | 120 | 30,600 | 30,588 | 70 |
+| Level 202 patch | 6,426 | 326 | 246 | 19,278 | 19,216 | 412 |
+
+Here the experiment starts at stock four. The excess over one resident
+per register is the known test amount. A fixed reader panel must work
+for arbitrary nonnegative opening grants on the same chart. If every
+grant were already known to the reader, no measurement would be needed.
+
+Make a row for each boundary register and its working neighbours. Let
+$r$ count its collector doors. A panel meeting this row can count
+the losses directly at the boundary, or multiply one neighbour's
+receipt count from that payer by $r$. Each loss door differs by at
+most one from the observed door, so the latter error is at most $r$.
+Sum those bounds over the rows using indirect counts.
+
+If a panel misses an entire row, the same construction at that
+boundary works with $3-r$ working neighbours. Give each $K$ extra
+units in the second arm. The difference in total is $rK$. Under
+the common background each pair of visits takes surplus $s$ to
+$\max(0,s-r)$ if receipts come first, or $\max(3-r,s-r)$ otherwise.
+The same $M$ suffices for agreement. Both working graphs are connected.
+The argument for full label propagation still applies.
+
+The [reader](charts.mjs) finds both a covering panel and an equally
+large collection of disjoint rows before seeing a single payment.
+The disjoint rows each require a different reader, proving minimality.
+On the patch the rows overlap. Counting boundary registers alone would
+overstate the minimum by 80.
+
+The data give the disjoint row indices, all rows beginning with the
+payer, and the selected register, opcode, multiplier and count per
+reading. The checker verifies the payment total and all fourteen native
+field digests on each release. These minima concern the supplied
+absorbing contacts. They say nothing about the complete Level 202
+sphere, a physical boundary or the size of an observer's universe.

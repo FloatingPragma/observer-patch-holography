@@ -86,3 +86,17 @@ and all six triples. Predict equality of every ordered payment opcode
 outside the triple, despite the difference of 257 units. Inspect the
 upper label bits separately. No statement about those bits, copied
 pages or other extra information is needed for the prediction.
+
+## Transfer to the larger charts
+
+Before replaying their ordinary stock-four preparations, the contact
+charts predict minimum panel sizes of 6, 120 and 246 for Level 0,
+Level 4 and the bounded Level 202 patch. Use the first remaining
+boundary row meeting the fewest others. Select its reader covering
+the most remaining rows, breaking ties by register number. Demand
+independently checked disjoint rows and a covering panel of equal size.
+Charge one for each observed collector payment. For missing boundary
+registers charge the number of collector doors for each matching receipt.
+Predict absolute errors at most 6, 70 and 412 units respectively.
+Require all native field digests. The theorem permits arbitrary grants.
+The numerical comparison uses one published preparation per chart.

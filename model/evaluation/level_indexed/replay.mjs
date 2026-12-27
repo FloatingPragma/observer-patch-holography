@@ -28,7 +28,8 @@ export async function loadReplay(directory) {
     assert.equal(createHash('sha256').update(bytes).digest('hex'), hashes[name], name);
     return bytes;
   }
-  const { neighbours } = JSON.parse(checked('inputs.json')).openings;
+  const { openings } = JSON.parse(checked('inputs.json'));
+  const { neighbours } = openings;
   const contacts = JSON.parse(readFileSync(new URL('./contacts.json', import.meta.url)));
   assert.deepEqual(neighbours.near.slice(0, 3*38), contacts.flat());
   assert.deepEqual(neighbours.inactive, [38,39]);
@@ -75,7 +76,11 @@ export async function loadReplay(directory) {
     }
   }
   assert.equal(pending.size, 0);
-  return { run, cases };
+  function ordinary(name) {
+    const opening = openings[name];
+    return {opening, release: () => settle(opening)};
+  }
+  return { run, cases, ordinary };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

@@ -167,9 +167,43 @@ def test_six_readers():
                 assert row["different"] == 35
 
 
+def test_cover_and_lower_bound():
+    # An upper and a lower certificate of the same size, with no search in this test.
+    cases = [json.loads(line) for line in (HERE/"charts.jsonl").read_text().splitlines()]
+    assert [(r["active"], r["boundary"], r["readers"]) for r in cases] == [
+        (38, 6, 6), (10200, 120, 120), (6426, 326, 246)]
+    for case in cases:
+        rows = {b: peers for b, *peers in case["rows"]}
+        assert len(rows) == case["boundary"]
+        lower = case["lower"]
+        packed = [h for b in lower for h in [b, *rows[b]]]
+        assert len(set(packed)) == len(packed)
+        panel = {i for i, *_ in case["receipts"]}
+        assert len(lower) == len(panel) == case["readers"]
+        assert all(panel.intersection([b, *others]) for b, others in rows.items())
+        readings = iter(case["receipts"])
+        bound = measured = 0
+        for b, peers in rows.items():
+            r = 3-len(peers)
+            if b not in panel:
+                bound += r
+            for _ in range(r if b in panel else 1):
+                i, op, rate, count = next(readings)
+                assert count >= 0
+                if b in panel:
+                    assert i == b and 0 <= op < 3 and rate == 1
+                else:
+                    assert i in peers and 3 <= op < 6 and rate == r
+                measured += rate*count
+        assert next(readings, None) is None
+        assert case["total"] == 3*case["active"]
+        assert (bound, measured) == (case["bound"], case["measured"])
+        assert abs(measured-case["total"]) <= bound
+
+
 @pytest.mark.skipif(not os.environ.get("OPH_LEVEL_REPLAY"), reason="Pinned level-indexed files required")
 @pytest.mark.parametrize("script,receipt", [
-    ("read", "counts"), ("mixtures", "mixtures"), ("panels", "panels")])
+    ("read", "counts"), ("mixtures", "mixtures"), ("panels", "panels"), ("charts", "charts")])
 def test_full_replay(script, receipt):
     output = subprocess.check_output(["node", str(HERE/f"{script}.mjs"), os.environ["OPH_LEVEL_REPLAY"]])
     assert output.decode().splitlines() == (HERE/f"{receipt}.jsonl").read_text().splitlines()
