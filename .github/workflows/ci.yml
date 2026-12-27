@@ -47,7 +47,15 @@ jobs:
         run: python -m pytest -q tools paper/tools
 
   law:
-    name: Repair law and model tests
+    name: ${{ matrix.job_name }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - job_name: Repair law and model tests
+            targets: --ignore=model/candidate_laws/janus_balance model
+          - job_name: Janus Balance replays
+            targets: model/candidate_laws/janus_balance
     runs-on: ubuntu-latest
     timeout-minutes: 40
     env:
@@ -66,7 +74,7 @@ jobs:
       - name: Tests of the model
         run: >-
           python -B -m pytest -q -W error -n 4 --dist loadfile --durations=12 -o consider_namespace_packages=true
-          --ignore=model/archived_laws --ignore=model/experiments model
+          --ignore=model/archived_laws --ignore=model/experiments ${{ matrix.targets }}
 
   calculations:
     name: Calculations behind the papers
