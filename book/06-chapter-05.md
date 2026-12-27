@@ -117,7 +117,7 @@ A physicist in Vienna measures how fast a ball falls. A physicist on the Interna
 
 Do it again a hundred and fifty kilometers to the west. Same law. Do it in the Cretaceous: same law, and a version of this can actually be checked, because light arriving from a quasar eleven billion years old carries the spectral fingerprint of hydrogen behaving exactly as hydrogen behaves in a lamp in a basement in Vienna.
 
-The laws do not depend on where you are. They do not depend on when you are. Those are two symmetries. Shifting everything sideways in space leaves the laws alone, and shifting everything along in time leaves the laws alone. Galileo's cabin is a third change of the same kind: put the whole laboratory into smooth motion and the laws do not notice that either, which is why the flies stayed where they were. In the account of this book that third one holds above the scale of a single cell of the machine, and chapter seventeen says what a cell would show.
+The laws do not depend on where you are. They do not depend on when you are. Those are two symmetries. Shifting everything sideways in space leaves the laws alone, and shifting everything along in time leaves the laws alone. Galileo's cabin is a third change of the same kind: put the whole laboratory into smooth motion and the laws do not notice that either, which is why the flies stayed where they were. In the account of this book that third one belongs to the description observers form above the scale of a single cell of the machine, and chapter seventeen says what a cell would show.
 
 Strip them out and watch what happens to the idea of an experiment. If the law of falling depended on where you stood, a result obtained in Vienna would say nothing about a ball in Graz, and the Graz result would say nothing about the next street. If it depended on when, a measurement made on Tuesday would say nothing about Wednesday, which is to say it would say nothing at all, because a measurement is finished before anybody can use it. Repeating an experiment would be pointless. The word "law" would have no work to do.
 
@@ -158,6 +158,8 @@ So symmetry is a claim with content. The way you can tell is that it is false ab
 Alice and Bob agree about the table because there is a change, from her channel to his, that leaves something alone, and what it leaves alone is the geometry: the edges, the right angle, the hundred and twelve centimeters, the rigidity. Everything else in either account belongs to the observer that produced it.
 
 That is the same operation as the paper square, where the eight moves leave the center alone. It is the same operation as chapter four's overlaps, where the translations between records leave the shared content alone. It is the operation physics has been running since the 1830s, and each time it has been run, something everybody had taken for a property of the world has turned out to be a property of the description, and has been subtracted.
+
+The table Alice and Bob share is what survives their comparison. The room it stands in, and the space around the room, are the best account they can give of everything that survives all of their comparisons together. Later chapters show how much of that account can be derived from records, and that is the sense in which this book calls space a meaning that observers give to the records they agree on.
 
 There is a question left over, and Alice and Bob cannot answer it between them.
 

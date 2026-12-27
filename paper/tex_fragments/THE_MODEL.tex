@@ -1,84 +1,104 @@
 % The model in one page. Shared by the OPH papers; edit only with the repair law's specification at hand
-% (model/candidate_laws/janus/SPEC.md).
+% (the executable-model paper: the law, its proofs, its runs and its supplied pieces).
 \section{The model in one page}
 \label{sec:the-model}
 
 \begin{intuition}
-Picture a sphere tiled with small cells, and let each cell be an observer that does two things: answer a neighbour's
-question with two signs, and write down what it has learned. It does not think, choose or feel. It executes one fixed
-rule, as a logic gate does. Nobody sees the sphere from outside. Whatever deserves the names space, time, field or matter
-has to be found in the notebooks.
+Picture a sphere tiled with small cells. Each cell keeps a few counters and a notebook, and it follows one fixed rule: a
+cell that holds more than one counter pays one to a neighbour and hands over its notebook pages with it. The cell does
+not think, choose or feel. It executes the rule, as a logic gate does. Nobody sees the sphere from outside. Whatever
+deserves the names space, time, field or matter has to be found in the notebooks.
 \end{intuition}
 
 \paragraph{Observers and contacts.} The screen is an icosahedron whose twenty faces are subdivided \(L\) times into four,
 a sphere of \(20\cdot4^{L}\) triangular cells, the \emph{homes}, with \(30\cdot4^{L}\) seams and \(10\cdot4^{L}+2\)
-corners. Each home is one \emph{native observer}, built as an \emph{echosahedron}: a cell with twelve ports at the corners
-of an oriented icosahedron, three of which, its gateways, each meet a port of a neighbouring home across a seam
-(Figure~\ref{fig:the-model}a). The hypothesis is that our Universe is the sphere of size \(L=202\). A home keeps a current
-\emph{direction}, one of the twelve ports in a chart that all homes share. The opening gives every home a direction and,
-for each of its three neighbours in a fixed order, the direction that this neighbour will request and a private
-reference direction, the \emph{pole}. Two homes that share a seam meet there as a \emph{contact}.
+corners. A triangle is an address and fixes three neighbours. At each address sits one \emph{native observer}, built as
+an \emph{echosahedron}: a cell with twelve ports at the corners of an oriented icosahedron. The three ports of one face,
+its gateways, each meet a port of a neighbouring home across a seam, and the other nine reach no neighbour
+(Figure~\ref{fig:the-model}a). Two homes that share a seam meet there as a \emph{contact}. The hypothesis fixes two
+numbers: our Universe is the sphere of size \(L=202\), and one home has the area \(P\,\ell_P^2\) with \(P=1.63097\). No
+comparison with observation adjusts either of them.
 
-\paragraph{One rule: ask and compare.} A neighbour asks a home for a direction \(q\). The home holds its current
-direction \(p\). Its pole \(u\) is one of the twelve directions, drawn with weight proportional to \(|q\cdot u|\), and the
-home sends two signs, \(x=\operatorname{sign}(p\cdot u)\) and \(y=\operatorname{sign}(q\cdot u)\). The neighbour returns
-their product \(w=xy\): agreement confirms the request, disagreement reverses it, and the home takes \(p\leftarrow wq\)
-as its new direction (Figure~\ref{fig:the-model}b). Both keep the whole \emph{page} \((x,q,y,w)\), and the home also sends
-all its earlier pages, so the questioner holds the home's complete journal up to that page. Each home answers each of its three
-neighbours once, in a fixed order, and with three replies and three receipts it \emph{seals} them. On \(F\) homes a budget
-of \(F(F+4)\) moves falls with every move, so the repair stops by itself. The exchange repairs a mismatch between two
-reports of one home; reconciling readings that the two ends of a seam produce independently is open.
+\paragraph{One rule: pay and pass on.} A home holds a \emph{stock} of units, a \emph{hand} that points at one of its
+three gateways, and a \emph{journal}. A home at rest holds at most one unit. A home that holds more pays one unit through the
+gateway its hand shows and moves the hand to the next gateway (Figure~\ref{fig:the-model}b). The payer writes a
+\emph{debit} and the receiver a \emph{credit}, each as a new line of its own journal, and the two lines name the same
+contact. With the unit the payer hands over the records it holds, and the receiver keeps each record once. A record is
+never revised. An opening names its funding, its hands and its \emph{collectors}, homes that keep what they receive. Each
+payment is one local repair. It settles one unit of surplus, and it ends a disagreement between two notebooks, because
+afterwards the receiver holds every record the payer held. With a finite stock and a path from every home to a collector
+the payments end by themselves, and the final stocks, the final hands and the number of payments through every gateway
+are the same for every order of work with the same grants \cite{ophExecutable}. \tagLean\ The order in which a home takes payments that
+arrive together is a supplied priority. It changes no count and can change which home writes a record first.
+
+\paragraph{Records.} A home writes a record once, as an \emph{original} that names its author, the author's own clock
+reading and the records it rests on. Copies are told apart by author and number, so two homes that hold the same
+original hold identical copies. An observer's \emph{book} is its own journal together with the copies it has received.
+A debit and its credit name one contact, and a record names the records it rests on. These two relations generate one
+order of events, and every observer reconstructs its part of that order from its own book. Observers who compare books
+agree on it, and it is called their \emph{causal order}.
 
 \paragraph{The repair law.} This is the repair law of OPH, the reference candidate in the search for the unifying repair
-law. It is called Janus after the two faces of its comparison, one looking back at the previous answer and one forward to
-the next request. It is specified and tested on spheres of \(20\) and \(80\) homes. There every order of work gives one shared history, the pages of the tested questions have the
-probabilities of a qubit measurement under the supplied pole draw, and who read whose record is one causal order. In
-this law observers reconstruct effective field descriptions of their own records. A curved spacetime with three
-directions of space fits that order among other geometries, while gravity on the law and holographic decoding into
-three dimensions are ongoing research. The final law, the one that unifies the theory and discharges all premises, has
-not been found. The search for it is ongoing, and that law must produce exactly the measured particle spectrum and meet
-all 31 criteria of the OpenWave comparison.
+law. It is called level-indexed repair: one local rule runs unchanged on the sphere of every size \(L\), and each
+prediction carries its \(L\). The rule is a complete finite computation. It is settled on complete spheres up to \(L=5\)
+and on bounded regions of the sphere of size \(202\) \cite{ophExecutable}. The rule writes payments, hands and
+delivered records, and a detector mounted on a home writes an arrival as its click. The calibrated readings of late observers, from the odds of a click to a redshift, come from instrument
+responses, and a response is supplied wherever no record of the rule has replaced it. The research therefore runs a
+second form of the law, the \emph{sketch}, on complete spheres up to \(L=8\). The sketch supplies every response that
+late observers need to recover standard physics, which makes their readings at \(L=202\) equal ours by construction, and
+the supplied pieces are removed one at a time. A piece is removed on an instrument when records of the rule predict the
+reading that the piece supplied, under a control that could have failed. A curved spacetime with three directions of
+space fits the observers' order among other geometries, and gravity on the law is ongoing research. Whether
+level-indexed repair with nothing supplied is the final law, the one that unifies the theory and discharges all premises,
+is open. That law must produce exactly the measured particle spectrum and meet all 31 criteria of the OpenWave
+comparison.
 
-\paragraph{One habit: pass on the news.} The first three versions of a home's journal are its replies, and the fourth is
-its seal. From then on its \emph{collection} of seals grows by one contact per version: version \(4+r\) holds every seal
-within \(r\) contacts, until it holds every seal on the screen (Figure~\ref{fig:the-model}c). Earlier records are never
-revised, and every legal order of work gives the same replies, receipts, seals and collections \cite{ophExecutable}. On
-the earliest versions a neighbour's second reply can come before a reply it depends on, so the distance rule holds
-between collections from the seal on.
+\paragraph{One habit: pass on the news.} A record travels one contact per exchange, so an observer's book grows as a ball
+around it (Figure~\ref{fig:the-model}c). In the sketch a home also publishes at every service without a payment, and a
+record written \(d\) contacts away arrives \(d\) services after it was written. In the rule alone a record travels only
+with a unit, so news ends where the funding ends. Under fixed priorities every order of independent work delivers the
+same books \cite{ophExecutable}.
 
 \paragraph{Two layers of observers.} Native observers are layer~1. They compute the laws, which are whatever their repairs
-leave standing. Observers like us are layer~2: patches of very many cells that act as one, inside the world those laws
-make. A patch observer reads the pooled journals of its cells, so what is shown below for one native observer's journal
-holds for the ball around a patch.
+leave standing. Observers like us are layer~2: patches of very many cells that act as one, late in the repair history,
+inside the world those laws make. A patch observer reads the pooled journals of its cells, so what is shown below for one
+native observer's journal holds for the ball around a patch.
 
-\paragraph{No global clock.} The model has no universal time and no background space. An observer's clock is a count of
-its own records: its versions count local commitments. Each home also carries a supplied clock hand, which turns by fixed
-modular phases per version and changes no reply. A sequence of comparisons has an order, which is no duration. Distances,
-angles and durations enter only where observers calibrate them, and the text says where. Cosmology starts with what a
-late observer measures today. The repair history orders the events on the screen, the observer's history holds what
-that observer measures and compares on its own clock, and a cosmological history such as \(\Lambda\)CDM is an effective
+\paragraph{No global clock.} The model has no universal time and no background space. An observer's clock is its own
+record: every credit turns its clock hand by a fixed modular phase, and a counter keeps the laps. A debit turns the
+gateway hand and leaves the clock hand where it stands. The
+reference weights of the hand and the conversion of a tick into seconds are supplied. A sequence of payments has an
+order, which is no duration, and two clocks are compared through events that both books hold. Distances, angles and
+durations enter only where observers calibrate them, and the text says where. Cosmology starts with what a late observer
+measures today. The repair history orders the events on the screen, the observer's history holds what that observer
+measures and compares on its own clock, and a cosmological history such as \(\Lambda\)CDM is an effective
 reconstruction of those readings.
 
 \paragraph{Fields.} A \emph{field} is an effective description that an observer applies to its recorded history as it
-experiences that history along its own clock, the count of its records, which OPH reads as the modular flow of the
+experiences that history along its own clock, the count of its credits, which OPH reads as the modular flow of the
 observer's state. Like space and time, a field is found in the notebooks and is no part of the screen. On the repair law
-a page holds two signs and their product, so the records of an observer admit a field with two values as an effective
-description, with the odds of a qubit measurement under the supplied pole draw.
+a journal holds debits and credits through three gateways, and at every home the credits less the debits equal the
+change of stock. The records of an observer therefore admit a field of whole-number flows with a local balance as an
+effective description. The odds of a detector click are those of its supplied instrument.
 
-\paragraph{How we know.} Every statement below carries its kind. \tagModel\ follows from the law itself. \tagProved\ and
-\tagLean\ mark theorems with a written or a machine-checked proof. \tagRecorded\ is computed from the records that named
-homes received on spheres that the law's own repair settled: the stored runs on \(20\) and \(80\) homes with two seeds,
-and a reserved seed for a prediction on \(80\) homes. \tagPrepared\ is read on a settled history that also carries a
-recorded experimental operation, a pulse or a probe. \tagSupplied\ marks a calibration, detector, chart or action that we
-put in by hand, and \tagOpen\ a link that is open. A property computed from the definition of the law, such as the exact
-probability of a set of readings, is a calculation and is called so. The law, its runs and their checks are described in
-the executable-model paper \cite{ophExecutable}.
+\paragraph{How we know.} Every statement below carries its kind. \tagModel\ holds by the definition of the law or by an exhaustive check of it. \tagProved\ and
+\tagLean\ mark theorems with a written or a machine-checked proof. \tagRecorded\ is computed from the books of named
+homes on screens that the law's own repair settled, each named with its size and opening, and a label such as R3 after
+the tag names the run's row in the register of the executable-model paper, which names its public records. \tagPrepared\ is read on a
+settled history that also carries a specified preparation, such as a funded source, a pulse or a mounted detector.
+\tagSupplied\ marks a calibration, detector response, chart or action that we put in by hand, and \tagOpen\ a link that
+is open. A number also has a place. It is a fixed input, an output of the rule, a reading of a named observer on its own
+clock, or a conclusion that an observer draws with a named model. An age of the universe and an expansion rate are
+conclusions. A property computed from the definition of the law is a calculation and is called so. The law, its proofs,
+its runs and its supplied pieces are described in the executable-model paper \cite{ophExecutable}, which numbers the
+requirements that the theorems place on a law as rows OPH-01 to OPH-20.
 
 \begin{figure}[ht]
 \centering
-\resizebox{\textwidth}{!}{\input{tex_fragments/figures/FIG_THE_MODEL.tex}}
-\caption{The model. (a) An observer holds one cell with twelve ports, three of which lead to neighbours. (b) A neighbour
-asks for a direction \(q\). The home answers with two signs against its private pole, and their product \(w\) confirms
-or reverses the request. (c) Seals travel one seam per version, so an observer's collection grows as a ball around it.}
+\resizebox{0.92\textwidth}{!}{\input{tex_fragments/figures/FIG_THE_MODEL.tex}}
+\caption{The model. (a) An observer holds one cell with twelve ports, three of which lead to neighbours. (b) A home with
+more than one unit pays one through the gateway its hand shows and hands over its records. The payer books a debit, the
+receiver a credit, and the hand moves on. (c) News travels one contact per exchange, so an observer's book grows as a
+ball around it.}
 \label{fig:the-model}
 \end{figure}

@@ -17,6 +17,7 @@ python3 exterior_sm_completion.py        # exterior matter, anomalies, weak load
 python3 a5_selection_certificate.py      # sharpness data for Cohn-Kumar universal optimality
 python3 echosahedral_selector_certificate.py all  # issue #565 source selector, receipt, controls
 python3 port_current_inner_certificate.py all     # issue #566 physical port-current algebra, receipt, controls
+python3 port_code_brackets.py                     # twelve port answers: trace form, 66 brackets of rank 11, the 60 turns, at 50 digits
 python3 super_tannakian_matter_lift_certificate.py all  # issue #314 super-Tannakian matter lift, receipt, controls
 python3 axis_center_descent_certificate.py all    # issue #567 conditional kernel/lattice receipt and physical no-go
 python3 coset_carrier_certificate.py all          # A1 carrier as coset geometry of a supplied SL(2,5) source, 900 placements, receipt, controls

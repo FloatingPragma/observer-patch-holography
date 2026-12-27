@@ -12,7 +12,7 @@ Negative results of that kind are the most informative things in physics. He has
 
 The book was on the Index of forbidden works within a year and its author spent the rest of his life under house arrest.
 
-Everything that follows is that experiment, run for longer with better equipment.
+Everything that follows is that experiment, run for longer with better equipment, and with the cabin enlarged to a whole world. The passenger becomes an inhabitant of a computed world, and the question becomes whether anything it can record gives the machine away.
 
 ## Six symptoms
 
@@ -44,19 +44,21 @@ Feed it inputs and record what comes out. Change one thing at a time. Watch the 
 
 And a third habit. Never assume a component you have not found on the board. If you have not located the clock, you do not get to reason about what the clock does. If you have not located the memory, you do not get to assume there is a place where the state is being kept.
 
-This book runs that discipline under one condition, which Galileo's cabin introduced and which never goes away: the engineer is a part. There is no bench to put the machine on.
+This book runs that discipline under one condition, which Galileo's cabin introduced and which never goes away: the engineer is a part. There is no bench to put the machine on. Everything the engineer learns arrives as records inside the machine, and comparing records with other parts of it is the only test there is.
 
 ## Where the investigation goes
 
 Suppose that the successful experiments above are clues to how nature works. The first six chapters ask what it would take for two people with different views of the same thing to agree. We then look at the simplest possible rules for exchanging information and follow what happens when many little parts apply the rules over and over.
 
-With those pieces in hand we can ask how an inhabitant of such a world would measure a distance or tell the time. That opens the way to the strange behavior of atoms, the pull of gravity and the various kinds of matter. Near the end of the book we return to the question from the introduction, of how a universe could run by itself. The last four chapters ask what this picture might mean for living things and for us.
+With those pieces in hand we can ask how an inhabitant of such a world would measure a distance or tell the time. That opens the way to the strange behavior of atoms, the pull of gravity and the various kinds of matter. Near the end of the book we return to the two questions from the introduction, how a universe could run by itself and how its inhabitants could read its rules off their records. The last four chapters ask what this picture might mean for living things and for us.
 
 The everyday picture of the world is that there is a three-dimensional container, time runs inside it at one rate for everybody, objects occupy positions in it, and physics describes how the objects move.
 
-That picture is the natural view from where each of us stands, the way a flat Earth is the natural view from the middle of a field. A flat map is right for walking across town. It fails only at the edges: ships that sink hull first over the horizon, the round shadow the Earth throws on the Moon in an eclipse, noon arriving at different hours in different towns. Each of those looked like its own oddity until the picture was turned around, and then each had a plain reason. Nobody who drew a flat map was foolish. They drew what the ground showed them.
+That picture is the natural view from where each of us stands, the way a flat Earth is the natural view from the middle of a field. A flat map is right for walking across town. It fails only at the edges: ships that sink hull first over the horizon, the round shadow the Earth throws on the Moon in an eclipse, noon arriving at different hours in different towns. Each of those looked like its own oddity until the picture was turned around, and then each had a plain reason. Nobody who drew a flat map was foolish. They drew what the ground showed them. The container is drawn the same way. It is the best account that people who compare their records have found of the records they agree on, and every experiment that supports it ends in a record, a reading on a dial or a line in a notebook.
 
-This book proposes the same turn for space and time. Put the observers and their records first, and let space, time, fields and facts be what the observers reconstruct and agree on. The six symptoms above then each get a plain reason, and each reason is a theorem, a run of the model that anyone can repeat, or a premise named as one, set out in the chapters that follow. The proposal preserves the measurements that general relativity and quantum mechanics explain, the way the flat map stays right for the walk to the shops. How much of that proposal follows from the rules is the subject of the book. Where a step rests on a premise that a proof or a measurement has to settle, the chapter says which.
+This book proposes the same turn for space and time. Put the observers and their records first, and let space, time, fields and facts be the meaning that observers give to the records they agree on. The six symptoms above then each get a plain reason, a theorem from stated premises or a premise named as one, and for every premise the chapter says whether a proof establishes it, a run of the model that anyone can repeat records it, the builders of the model supply it, or it is open. The proposal preserves the measurements that general relativity and quantum mechanics explain, the way the flat map stays right for the walk to the shops.
+
+Galileo's passenger could not tell a moving ship from a ship at rest. Wherever the theorems' conditions are met, an inhabitant cannot tell a world of records from a container, because every experiment ends in records and both pictures give the same odds to every record. Where the two pictures part, readings of the sky decide, and chapter twenty-nine names the readings that would rule the proposal out. How much of the proposal follows from the rules is the subject of the book.
 
 In 2002 the programmer Joel Spolsky wrote down a rule about descriptions of that shape. All non-trivial abstractions, to some degree, are leaky. An abstraction is a simplified account that lets you work without knowing what is underneath it. It holds until the thing underneath does something the simplification has no words for, at which point it leaks. The container picture of space and time is a **leaky abstraction** and it leaks in at least six places, which you have just finished reading. What comes back through each leak is not noise. It is a wrong answer, delivered confidently, and reproducible to as many decimal places as you care to measure.
 
@@ -64,7 +66,7 @@ In 2002 the programmer Joel Spolsky wrote down a rule about descriptions of that
 
 The framework explored in this book is called Observer Patch Holography, or OPH for short. The name will make sense when we have worked through how observers gather information and how they use it to describe space. For the moment the idea can be stated in everyday words. Begin with what somebody can find out, what they can remember, and what they can check against another person's account. Work out what must be true of a world in which those checks succeed.
 
-The full argument lives in scientific papers and proofs that anyone can check. Appendix C says where to find them. Whenever an explanation depends on an assumption, a measurement or a mathematical result, the story will tell you which. Some of the proposed explanations have mathematical conditions that the computer model has yet to meet. Chapter twenty-nine discusses the measurements from which the model takes its scale.
+The full argument lives in scientific papers and proofs that anyone can check. Appendix C says where to find them. Whenever an explanation depends on an assumption, a measurement or a mathematical result, the story will tell you which. Some of the proposed explanations rest on mathematical conditions that no run of the computer model establishes, and the chapters name them as open. Chapter twenty-nine explains the two fixed numbers that give the model its scale, the size of the sphere and the area of one of its cells, and the readings of the sky that test them.
 
 There are equations in this book, not many, and every one of them is doing work. Each one is introduced by a sentence saying what it is about to say and followed by a sentence saying what it said. Every symbol in it is explained in words on the same page.
 
@@ -84,6 +86,6 @@ There is a single line that working physicists write down when somebody asks wha
 
 Nobody derives that line. It is written down and then adjusted until it matches experiment. The rules relating the three forces were chosen to match what the detectors reported. The number of particle families in it is three because experiments have found three. Somewhere between nineteen and twenty-six of the numbers in it were measured in laboratories and typed in. The line is a transcription of those results, and the most successful description of anything human beings have ever produced.
 
-By the last third of this book you will be able to read that line and say where the rules relating its forces, the steps in which electric charge comes and the three directions of the space it is written in come from, and which of its numbers enter as measured inputs.
+By the last third of this book you will be able to read that line and say from which premises the book's theorems derive the rules relating its forces, the steps in which electric charge comes and the three directions of the space it is written in, which of those premises are open, and which of its numbers enter as measured inputs.
 
 That is the promise. This prologue makes no other.

@@ -110,13 +110,13 @@ Two thousand and forty-eight is a number you can exhaust. So exhaust it.
 
 First the machine needs a move. The one used here is the spanning tree of two sections ago, run as a procedure: take eleven of the thirty edges, enough to reach all twelve observers without closing a loop, and root them at one observer. An observer repairs by copying its parent's bit through the record on the edge between them. That is the whole move. The remaining nineteen edges are never repaired against. They are the conditions being checked.
 
-This is a demonstration. Chapter nine will work out a rule for settling disagreements under four plain demands, and chapter ten builds a separate model, with a repair rule of its own, to test repair over a whole network. The twelve dots here are twelve complete observers for the purposes of the exercise. Later the same pattern of connections will help us understand the workings of a single observer.
+This is a demonstration. Chapter nine will work out a rule for settling disagreements under four plain demands, and chapter ten builds a separate model, the repair law of this book, in which neighbors hand on units and records across a whole sphere. The twelve dots here are twelve complete observers for the purposes of the exercise. Later the same pattern of connections will help us understand the workings of a single observer.
 
 It also stops. Repairs run outward from the root. An observer that has just been fixed can be unsettled again if its parent changes later, but its parent sits nearer the root, and nothing unsettles the root at all, so agreement sets from the root outward and every run runs out of work. A run can only stop when every observer agrees with its parent, and with the root pinned that leaves exactly one assignment.
 
-Start in every one of the two thousand and forty-eight states and repair until nothing is left to do. That is one **run**: one starting state, one order of working through the observers, carried to a stop. Do it in sixteen different orders. Sixteen schedules apiece, which for observers with no clock, no leader and no queue are sixteen different worlds as far as anyone inside can tell. Counted over every state, the machine has eleven thousand two hundred and sixty-four repairs available to it.
+Start in every one of the two thousand and forty-eight states and repair until nothing is left to do. That is one **run**: one starting state, one order of working through the observers, carried to a stop. Do it in sixteen different orders. Sixteen schedules apiece, which for observers with no shared clock, no leader and no queue are sixteen different worlds as far as anyone inside can tell. Counted over every state, the machine has eleven thousand two hundred and sixty-four repairs available to it.
 
-Two thousand and forty-eight states, sixteen schedules apiece, and eleven thousand two hundred and sixty-four repairs is not a sample of the states. It is all of them. Nothing here rests on a well-chosen starting configuration, because there was no choosing: every configuration this universe admits was started, and each was run in sixteen orders. The orders nobody ran are covered by an argument rather than a count, and chapter ten gives it.
+Two thousand and forty-eight states, sixteen schedules apiece, and eleven thousand two hundred and sixty-four repairs is not a sample of the states. It is all of them. Nothing here rests on a well-chosen starting configuration, because there was no choosing: every configuration this universe admits was started, and each was run in sixteen orders. The orders nobody ran are covered by an argument, the one two paragraphs back: every run stops, and a run can stop only where every observer agrees with its parent.
 
 Two results come out. The first is the boring one that has to be true before the second means anything.
 
@@ -150,7 +150,7 @@ It is a property of the way the whole thing is wired. It is as real as anything 
 
 A conserved quantity, indivisible, located, indifferent to how you approach it, that no amount of local work will destroy.
 
-The word for that costs twenty-two more chapters to earn, so it stays unsaid.
+The word for that costs twenty-two more chapters to earn. It names something that observers follow through their records, which a wiring diagram cannot supply, so it stays unsaid.
 
 ## The order of the meetings
 

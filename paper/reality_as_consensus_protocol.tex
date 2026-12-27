@@ -32,8 +32,6 @@ The Fixed-Point Computation That Implements Physics}
 \setlength{\emergencystretch}{3em}
 \input{tex_fragments/figures/FIGURE_STYLE.tex}
 \input{tex_fragments/LEAN_STYLE.tex}
-% The shared model page cites this paper; here the citation points to its own sections.
-\AtBeginDocument{\bibcite{ophConsensus}{Sections~\ref*{sec:repair-law}, \ref*{sec:observer-journal}}}
 
 \begin{document}
 \maketitle
@@ -52,16 +50,20 @@ fair order of work ends in the same place. One thing stands in the way: a loop o
 comparisons that does not close, like the day that goes missing on a trip around
 the world. Such loops are exactly what no change of private conventions can hide,
 and this freedom is gauge freedom. The conditions are tested on the repair law of
-Observer Patch Holography. Its limits come first: before its seal a home's replies need
-not wait for its neighbours, so the memory condition of the journals holds from the seal
-on and is open research before it, and its probabilities rest on a supplied draw of
-private poles. Its native observers do not think. They execute one fixed repair rule and
-end with the same records in every legal order of work after a bounded number of moves,
-by Newman's lemma. From the seal on, the patch around each observer, a ball of contacts,
-holds its history, and nothing beyond it can reach the observer. Who read whose record
-is one causal order that all share, and it has no durations; on \(80\) homes it orders
-\(1{,}200\) events. Written records commute, and running the work on many machines, or
-with small errors, changes nothing that observers read.
+Observer Patch Holography, which runs on a holographic screen of finitely many homes.
+Its native observers do not think. A home that holds more than one unit pays one to a
+neighbour and hands over its records, and no record is ever revised. With a finite stock
+and a path from every home to a collector the payments end, and the final stocks, hands
+and gateway counts are the same for every order of work.
+Under the law's rule of alternating lanes the records have one history for every order of
+independent work, while arbitrary competing orders give different readings and a supplied
+priority decides which home writes a record first. Where every service passes on the
+news, the book of an observer is a ball of contacts, and nothing beyond it can reach the
+observer. Who read whose record is a causal order. For a named set of observers on a named
+domain it is the quotient of their agreed records, with the copies of one original
+identified. It holds no duration, distance or curvature, and gravity is a separate
+implication. Written records commute, and running the work on many machines, or with small
+errors, changes nothing that observers read.
 \end{abstract}
 
 \section{The argument in one page}
@@ -99,25 +101,27 @@ possible at the same state be joinable by further repairs. Then every order of
 work ends in the same agreed state (Theorem~\ref{thm:confluence}). \tagLean
 \item When neighbours compare through a conversion, such as a time difference,
 an agreed state exists exactly when the conversions around every loop return
-some entry unchanged (Theorem~\ref{thm:holonomy}). \tagProved
+some entry unchanged (Theorem~\ref{thm:holonomy}). \tagProved\ \tagLean
 \item Renaming entries in private changes no comparison. The loops, up to one
 common renaming, are all that a renaming cannot hide
-(Theorem~\ref{thm:gauge}). This is the content of gauge freedom. \tagProved
-\item On the repair law every order of ready work stops after a bounded number of moves
-with the same replies, receipts, seals and collections (Theorem~\ref{thm:settlement}).
-\tagProved
-\item The journals have one outcome for every order of work, and the journal of
+(Theorem~\ref{thm:gauge}). This is the content of gauge freedom. \tagProved\ \tagLean
+\item On the repair law the payments end with the same stocks, hands and gateway counts
+for every order of work, and with the same journals for every order of independent work
+under a supplied priority (Theorem~\ref{thm:settlement}). \tagProved\ \tagLean
+\item Under a fixed rule of publishing the journals have one outcome for every order of work, and the journal of
 an observer after \(k\) rounds is the ball of cells within \(k\) contacts
 (Theorems~\ref{thm:journal-ball} and~\ref{thm:journals}). \tagLean
 \item Who read whose record is a causal order. Every observer finds its part in
-its own journal, all parts agree, and the order leaves every duration open
-(Section~\ref{sec:consensus-universe}). \tagProved
+its own journal, all parts agree, and the order leaves every duration open. For a named
+set of observers on a named domain it is the quotient of their agreed records
+(Corollary~\ref{cor:shared-order}, Propositions~\ref{prop:quotient}
+and~\ref{prop:no-duration}). \tagProved\ \tagLean
 \item Written records commute and are read again with certainty. What an observer
 expects next depends on its own records, and which record says what is shared
-(Section~\ref{sec:records}). \tagProved
+(Propositions~\ref{prop:records} and~\ref{prop:relative}). \tagProved\ \tagLean
 \item The outcome survives the way it is computed: on many machines with retries
 and restarts, with small errors in every block of work, and read on a coarser
-screen (Section~\ref{sec:robust}). \tagProved
+screen (Theorems~\ref{thm:distributed}, \ref{thm:noisy} and~\ref{thm:coarse}). \tagProved\ \tagLean
 \end{enumerate}
 
 Fair orders of work reach the outcome (Theorem~\ref{thm:fair-work}), and nothing
@@ -140,10 +144,10 @@ come first, and the shared world is what they agree on. In that order the puzzle
 not arise, and what is left of each is a theorem.
 \begin{itemize}[leftmargin=2em,itemsep=2pt]
 \item \emph{No true schedule, so no frame to privilege.} Every order of work leaves
-the same records (Theorems~\ref{thm:confluence}, \ref{thm:settlement}
-and~\ref{thm:journals}). No observer can read off in which order the cells worked,
-and a version number is one observer's own count, with no duration attached
-(Proposition~\ref{prop:no-duration}).
+the same records (Theorems~\ref{thm:confluence} and~\ref{thm:journals}), and on the repair
+law every order of independent work does (Theorem~\ref{thm:settlement}). No observer can
+read off in which order the cells worked, and a version number is one observer's own
+count, with no duration attached (Proposition~\ref{prop:no-duration}).
 \item \emph{A speed limit.} News crosses one contact per round, so a journal after
 \(k\) rounds is the ball of radius \(k\) (Theorem~\ref{thm:journal-ball}), and nothing
 outside the ball can matter (Theorem~\ref{thm:support}).
@@ -157,12 +161,24 @@ machine (Theorems~\ref{thm:confluence} and~\ref{thm:distributed}), and any group
 observers that holds a reading gives the same one (Corollary~\ref{cor:patch}).
 \end{itemize}
 
-In the story told by Observer Patch Holography this paper carries the agreement:
-native observers, which execute one fixed repair rule and do not think, end with
-one shared history in every order of work, and the patch of the settled sphere
-around an observer holds that observer's history.
+In the story told by Observer Patch Holography this paper carries the agreement. Under the
+premises of its theorems native observers, which execute one fixed repair rule and do not
+think, end with books that agree wherever they are compared, and the history that a named
+set of observers shares is the order of the records that their books hold in common.
 
 \input{tex_fragments/THE_MODEL.tex}
+
+\paragraph{Where the executable model enters.}
+The theorems of this paper need repairs that end, records that are never revised and
+every transfer matched at both ends. On the repair law the payments end for every opening
+with a finite stock and a path from every home to a collector, and every order of work
+gives the same final stocks, hands and gateway counts (Theorem~\ref{thm:settlement}).
+\tagProved\ In the rule alone on the complete sphere of \(20\) homes, in the standard
+opening of Section~\ref{sec:repair-law}, all \(3{,}070\) debits match their
+credits~\cite{ophExecutable}. \tagRecorded[R1]\ The opening and the priority among payments
+that arrive together are supplied. \tagSupplied\ Agreement on all overlaps of patches and under
+refinement is open, and Section~\ref{sec:robust} names the comparison that would decide
+it. \tagOpen
 
 \section{Patches and overlaps}
 \label{sec:patchnets}
@@ -192,12 +208,12 @@ the joint state \(s=(s_i)_{i\in V}\) when \(\pi_{i,e}(s_i)=\pi_{j,e}(s_j)\). The
 
 The simplest measure of disagreement is the number \(D(s)\) of contacts on which
 neighbours disagree, and \(s\in C\) exactly when \(D(s)=0\). Everything below
-uses comparisons of this kind and nothing else. In particular no observer, and
-no theorem, looks at the joint state from outside.
+uses comparisons of this kind and nothing else. The joint state is the state of the
+computation. The proofs speak about it, and no observer reads it.
 
 \begin{lemma}[Agreement travels]\label{lem:travels}
 Suppose a quantity \(a_i(s_i)\) of each patch can be read from each of its shared
-pages. In an agreed state all \(a_i(s_i)\) are equal.
+pages. In an agreed state all \(a_i(s_i)\) are equal. \tagProved
 \end{lemma}
 
 \begin{proof}
@@ -259,9 +275,9 @@ alone, and it says that what they leave does not depend on who corrected first.
 Think of relatives who settle the date of a reunion by telephone, two at a time:
 whoever calls whom, the calendars end alike. So objectivity is agreement, and the
 shared universe is the history the observers agree on. The proof is checked in
-Lean. The repair law meets its premises on every screen on which it is specified
-(Theorem~\ref{thm:settlement}), and its journals meet them from the seal on
-(Theorem~\ref{thm:journals}).
+Lean. On the repair law the premises hold for the final stocks, hands and gateway counts,
+and for the journals they hold under the law's rule of alternating lanes
+(Theorem~\ref{thm:settlement}).
 \end{intuition}
 
 \begin{proof}
@@ -295,7 +311,8 @@ whether \(a\) is possible and what it writes) and which it \emph{writes} (the se
 Assume that at every state any two different possible repairs \(a,b\) satisfy
 \(W_a\cap R_b=\varnothing\) and \(W_b\cap R_a=\varnothing\). Then \textup{(R2)}
 holds: \(a\) and \(b\) can be done in either order, with the same result. With
-\textup{(R1)}, all complete runs from one state have the same length. \tagProved
+\textup{(R1)}, all complete runs from one state have the same length and the same
+end. \tagProved\ \tagLean
 \end{proposition}
 
 \begin{proof}
@@ -307,7 +324,9 @@ For the length, use induction on \(\mu(x)\). Let two complete runs from \(x\)
 begin with different repairs, to \(y\) and to \(z\), and let \(w\) be the common
 state just found. Let \(\ell\) be the length of a complete run from \(w\). By
 induction every complete run from \(y\) has length \(\ell+1\), and so does every
-one from \(z\). Both runs from \(x\) have length \(\ell+2\).
+one from \(z\). Both runs from \(x\) have length \(\ell+2\). The same induction
+gives one end. Lean checks both statements (\leanref{EventAlgebra/IndependentRepairs}{commute},
+\leanref{EventAlgebra/IndependentRepairs}{independent\_\allowbreak{}complete\_\allowbreak{}runs\_\allowbreak{}eq}). \tagLean
 \end{proof}
 
 Lowering the disagreement is not enough by itself.
@@ -379,7 +398,7 @@ When the given data are the entries at the edge of a network and every other ent
 is computed from entries closer to the edge, the data fix everything. Let the
 observers be split into \emph{given} ones, whose entries no repair changes, and
 \emph{computed} ones, each with a rank \(1,2,\dots\). A computed observer \(v\) has
-a rule \(F_v\) that reads only observers of lower rank, and its repair replaces
+a rule \(F_v\) that reads finitely many observers, all of lower rank, and its repair replaces
 \(x_v\) by the value of \(F_v\) when the two differ. A state is agreed when every
 computed entry equals its rule.
 
@@ -389,8 +408,9 @@ computed entry equals its rule.
 given entries.
 \item In every order of work a computed observer \(v\) changes its entry at most
 \(M(v)\) times, where \(M(v)=1+\sum_uM(u)\) over the observers \(u\) that \(v\)
-reads, with \(M(u)=0\) for given ones. Every fair order of work ends at \(E(b)\),
-and so does one sweep through the observers in order of rank. \tagProved
+reads, with \(M(u)=0\) for given ones. On a finite network every fair order of work
+ends at \(E(b)\), and so does one sweep through the observers in order of rank.
+\tagProved\ \tagLean
 \end{enumerate}
 \end{proposition}
 
@@ -414,7 +434,11 @@ only after one of the observers that \(v\) reads has changed. This gives the bou
 \(M(v)\), so every order of work changes the state finitely often. When it has
 stopped changing, a fair order has tried every observer, so every rule holds and
 the state is \(E(b)\) by (a). In a sweep by rank, every observer is repaired after
-everything it reads has its final value.
+everything it reads has its final value. Lean checks (a) and (b)
+(\leanref{EventAlgebra/RankedRepair}{exists\_\allowbreak{}unique\_\allowbreak{}agreed},
+\leanref{EventAlgebra/RankedRepair}{changes\_\allowbreak{}le\_\allowbreak{}bound},
+\leanref{EventAlgebra/RankedRepair}{fair\_\allowbreak{}ends},
+\leanref{EventAlgebra/RankedRepair}{sweep\_\allowbreak{}eq}). \tagLean
 \end{proof}
 
 Two repairs at different ranks need not commute, so (R2) can fail. The order does
@@ -513,11 +537,11 @@ Let \(G\) be connected and let \(r\) be an observer.
 \begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
 \item Sending \(x\) to \(x_r\) matches the agreed states one to one with the
 entries \(f\in F\) that satisfy \(g_wf=f\) for every loop \(w\) at \(r\).
-\item If no element of \(K\) other than \(1\) fixes an entry, an agreed state
-exists exactly when \(g_w=1\) for every loop \(w\) at \(r\).
-\item Choose a spanning tree. It is enough to test the \(|E|-|V|+1\) loops that
-go out along the tree, cross one contact outside the tree, and return along the
-tree. \tagProved
+\item If some entry exists and no element of \(K\) other than \(1\) fixes an entry,
+an agreed state exists exactly when \(g_w=1\) for every loop \(w\) at \(r\).
+\item Choose a spanning tree and root it at \(r\). It is enough to test the
+\(|E|-|V|+1\) loops that go out along the tree, cross one contact outside the tree,
+and return along the tree. \tagProved\ \tagLean
 \end{enumerate}
 \end{theorem}
 
@@ -539,7 +563,7 @@ then going along \(w\) and back along \(w'\) is a loop, so
 a walk to \(u\) by the contact to \(v\) gives \(x_v=g_{vu}x_u\).
 
 (b) If \(g_wf=f\) for one entry, then \(g_w=1\). Conversely, if all loops give
-\(1\), every entry is fixed, and (a) applies.
+\(1\), every entry is fixed, and (a) applies to any of them.
 
 (c) Let \(t_v\) be the tree walk from \(r\) to \(v\). For a loop
 \(w=(v_0,\dots,v_n)\) at \(r\),
@@ -549,19 +573,24 @@ a walk to \(u\) by the contact to \(v\) gives \(x_v=g_{vu}x_u\).
 since the inner factors cancel and the walk \(t_r\) is empty. The factor of a
 tree contact is \(1\). The factor of any other contact is the product around its
 own loop, or the inverse of it. So if the listed loops fix \(f\), all loops do.
-A spanning tree has \(|V|-1\) contacts, which leaves \(|E|-|V|+1\).
+A spanning tree has \(|V|-1\) contacts, which leaves \(|E|-|V|+1\). Lean checks
+(a) to (c), with the tree given by the parent of every other observer
+(\leanref{EventAlgebra/LoopClosure}{agreed\_\allowbreak{}root\_\allowbreak{}bijective},
+\leanref{EventAlgebra/LoopClosure}{exists\_\allowbreak{}agreed\_\allowbreak{}iff},
+\leanref{EventAlgebra/TreeLoops}{tree\_\allowbreak{}loops\_\allowbreak{}suffice},
+\leanref{EventAlgebra/TreeLoops}{card\_\allowbreak{}non\allowbreak{}Tree}). \tagLean
 \end{proof}
 
 \begin{corollary}[What repair cannot remove]\label{cor:defects}
 Let \(w\) be a loop at \(r\) with \(g_wf\ne f\) for every entry \(f\). Then in every
 joint state at least one contact of \(w\) is in disagreement. With the carry
 rules fixed, no repair of entries removes it, and loops without a common contact
-each keep their own. \tagProved
+each keep their own. \tagProved\ \tagLean
 \end{corollary}
 
 \begin{proof}
 If all contacts of \(w\) agreed, (\ref{eq:carry}) along \(w\) would give
-\(x_r=g_wx_r\).
+\(x_r=g_wx_r\). Lean checks the first sentence (\leanref{EventAlgebra/LoopClosure}{defect}). \tagLean
 \end{proof}
 
 The smallest case has three observers, each with one coin, and \(K=\{0,1\}\) with
@@ -594,7 +623,7 @@ comparison. For a loop \(w\) at \(r\) it turns \(g_w\) into
 \(h_r\,g_w\,h_r^{-1}\). \tagLean
 \item Let \(g\) and \(g'\) be two systems of carry rules on \(G\), and let one
 \(k\in K\) satisfy \(g'_w=k\,g_w\,k^{-1}\) for every loop \(w\) at \(r\). Then a
-renaming turns \(g\) into \(g'\). \tagProved
+renaming turns \(g\) into \(g'\). \tagProved\ \tagLean
 \end{enumerate}
 \end{theorem}
 
@@ -620,15 +649,17 @@ along \(w\), then \(g'_\ell k=kg_\ell\) reads
 \((g'_w)^{-1}g'_{w'}k=k\,g_w^{-1}g_{w'}\), which is
 \(g'_{w'}kg_{w'}^{-1}=g'_wkg_w^{-1}\). So \(h_v\) is well defined. Extending
 \(w\) from \(u\) to \(v\) gives \(h_v=g'_{vu}h_ug_{vu}^{-1}\), that is
-\(g'_{vu}=h_vg_{vu}h_u^{-1}\).
+\(g'_{vu}=h_vg_{vu}h_u^{-1}\). Lean checks (b) with \(h_r=k\)
+(\leanref{EventAlgebra/LoopClosure}{renaming\_\allowbreak{}of\_\allowbreak{}loops}). \tagLean
 \end{proof}
 
 Physics has names for all of this. The carry rules are a \emph{connection}, the
 renaming is a \emph{gauge transformation}, and the product around a loop is a
 \emph{holonomy}. Theorem~\ref{thm:gauge} says why gauge symmetry appears wherever
 observers compare: it is the freedom to choose private names, and it leaves the
-loops as the only facts. Which group \(K\) observers find from twelve faithful port
-answers is proved in the gauge paper~\cite{ophGauge}.
+loops as the only facts. The gauge paper~\cite{ophGauge} proves which Lie algebra a cell
+has when its twelve port responses are faithful, reversible and closed under brackets,
+with all sixty turns as answers.
 
 Names are one kind of hidden detail. More generally, let a group \(\Gamma\) act
 on the joint states in a way that no shared page shows, and call two states
@@ -636,20 +667,21 @@ on the joint states in a way that no shared page shows, and call two states
 other.
 
 \begin{theorem}[One outcome up to hidden details]\label{thm:hidden}
-Suppose copies have the same measure \(\mu\), and every repair can be copied: if
-\(x\to y\) and \(x'\) is a copy of \(x\), then \(x'\to y'\) for a copy \(y'\) of
-\(y\). Let \textup{(R1)} hold, and let \textup{(R2)} hold up to copies. Then all
+Suppose every repair can be copied: if \(x\to y\) and \(x'\) is a copy of \(x\), then
+\(x'\to y'\) for a copy \(y'\) of \(y\). Let \textup{(R1)} hold, and let \textup{(R2)} hold up to copies. Then all
 complete runs from all copies of \(x\) end at copies of one state, and every
-reading that has the same value on copies has one value at the end. \tagProved
+reading that has the same value on copies has one value at the end. \tagProved\ \tagLean
 \end{theorem}
 
 \begin{proof}
 Let \([x]\) be the class of copies of \(x\), and write \([x]\to[y]\) when
-\(x\to y\). The measure is defined on classes and drops with each such step, so
-(R1) holds for classes, and (R2) holds by assumption. Because repairs can be
-copied, \(x\) is settled exactly when \([x]\) is. A complete run of states is
-therefore a complete run of classes, and Theorem~\ref{thm:confluence} gives one
-final class.
+\(x\to y\). Because repairs can be copied, \(x\) is settled exactly when \([x]\)
+is, and a complete run of states is a complete run of classes. Newman's induction on
+\(\mu\), carried out on states up to copies, gives one final class as in
+Theorem~\ref{thm:confluence}: (R2) joins two first steps from one state up to copies,
+and the induction carries both continuations to copies of one state. Lean checks the
+theorem (\leanref{EventAlgebra/HiddenCopies}{copy\_\allowbreak{}end},
+\leanref{EventAlgebra/HiddenCopies}{reading\_\allowbreak{}end}). \tagLean
 \end{proof}
 
 So the agreed facts live on classes of copies. Two observers may end with
@@ -660,105 +692,140 @@ reads and no repair touches is a copy of the same kind, and it changes no fact.
 
 \subsection{Closed loops in the model}
 
-In the repair law pages, seals and collections are copied as they stand, so their carry
-rule is \(1\) on every contact, and every loop of them closes~\cite{ophRepairLaw}.
-\tagModel\ A proper turn of the cell applied at once to the input direction, the question
-and the pole preserves every dot product, so it changes neither sign nor the decision of
-a page: the records do not depend on how the twelve directions are named, provided all
-three are named alike. An enumeration covers \(103{,}680\) rotated triples
-(\href{\ophrepo/model/candidate_laws/janus/SPEC.md\#installed-response}{installed response}). \tagRecorded\ The
-twelve-port response installed at every home meets the conditions of the gauge theorem,
-which fixes its local algebra (scorecard row OPH-06, closed;~\cite{ophGauge}). A carry
-rule whose loops fail to close needs a matter current that observers follow around a
-closed path. The law records none, and finding one is ongoing research (row OPH-07,
-open). The next two sections prove that the law reaches its shared record.
+On the repair law a record is handed over as it stands, so its carry rule is \(1\) on
+every contact and every loop of copies closes~\cite{ophExecutable}. \tagModel\ The
+installed twelve-port response is supplied, and the four demands of the gauge theorem are
+proved for that instrument~\cite{ophGauge}. \tagSupplied\ An ordinary payment applies no
+response, and no record of a running law shows the response acting on a content that
+observers follow. A carry rule whose loops fail to close needs such a record, a current
+that observers follow around a closed path, which is open (scorecard row OPH-07, current
+and interaction). \tagOpen
 
-\section{The repair law settles: one outcome for every order}
+\section{The repair law settles: what every order of work shares}
 \label{sec:repair-law}
 
 \begin{intuition}
-Each neighbour answers a question from each of his three neighbours, in an order he has
-written down, and then waits for news. Nobody has a timetable for the whole street. Does
-it matter whether a pair at one end talks before or after a pair at the other end? It
-cannot, because the two answers are written on different pages, and each reads only pages
-that are never changed again. Only answers of one person could interfere, and their order
-is fixed in that person's calendar. So the street has one outcome and needs no timetable.
+Give every neighbour some counters and a notebook. Whoever holds more than one counter
+passes one through the door his pointer shows, moves the pointer on and hands over a copy
+of his notebook pages. Does it matter who moves first? For the counters it does not. A
+counter that arrives never takes away a neighbour's reason to pay, so every order of work
+ends with the same counters in every house and the same number passed through every door.
+For the notebooks it can matter, because the pages that travel with a
+counter depend on what reached the payer before he paid. So payers and receivers take
+turns, and every receiver empties his letter box in a fixed order. Then the street has one
+history and needs no timetable.
 \end{intuition}
 
-The premises of this paper are tested on one executable law, the repair law of observer
-patch holography, called Janus~\cite{ophExecutable,ophRepairLaw}. The project searches
-for the unifying repair law, the one from which observers reconstruct exactly our
-universe, and this law is the reference candidate in that search. Its limits come first.
-It is specified on screens of \(20\) and \(80\) triangular homes. Its pole draws are
-supplied, and so is the ensemble of fresh requests in which its probabilities are
-computed. Before its seal a home's replies need not wait for its neighbours, so the
-memory condition of the journals in Section~\ref{sec:observer-journal} holds from the
-seal on, and the condition for the earliest versions is open research (scorecard row
-OPH-01, partial).
+The premises of this paper are tested on one executable law, the repair law of Observer
+Patch Holography, called level-indexed repair~\cite{ophExecutable}
+(Section~\ref{sec:the-model}). The project searches for the unifying repair law, the one from
+which observers reconstruct exactly our universe, and this law is the reference candidate
+in that search.
 
-Every home has three neighbours in a fixed local order and the twelve vertex directions
-of an oriented icosahedron, and it keeps a current direction \(p\). When a neighbour asks
-for a direction \(q\), the home draws a private pole \(u\) among the twelve with weight
-\(|q\cdot u|/(2+2\sqrt5)\) and reports the two signs \(x=\operatorname{sign}(p\cdot u)\)
-and \(y=\operatorname{sign}(q\cdot u)\). The questioner returns their product \(w=xy\):
-agreement confirms the request, disagreement reverses it, and the home takes
-\(p\leftarrow wq\). Both keep the page \((x,q,y,w)\), and the home also sends its earlier
-pages, which the questioner stores in a slot reserved for that home. Each home answers
-each neighbour once, in its fixed order. A home with three replies and three receipts
-\emph{seals} them, and its seal is its first collection. A home whose collection has
-radius \(r\) may extend it once every neighbour has reached radius \(r\) or stopped: it
-takes the union with their collections of radius \(r\), appends a version if the union
-grew, and stops if it did not \cite{ophRepairLaw}. \tagModel
+A payment is \emph{legal} when its payer holds more than one unit, and a sequence of legal
+payments is \emph{complete} when no legal payment is left. The executable form of the law
+adds an order of service. Every home keeps two \emph{registers}, one in each of two
+\emph{lanes}, each with its own stock, hand and journal, and a payment arrives at the
+neighbour's register in the other lane or at a collector. In one half-service every
+register of one lane with stock \(s\) pays \(\min(3,\max(0,s-1))\) units, at most one
+through each gateway, and then every register of the other lane takes what has arrived in
+the order of its supplied priority. The lanes alternate, so no register pays and receives
+in the same half-service~\cite{ophExecutable}. \tagModel\ Work on different payers of one
+half-service, or on different receivers, is \emph{independent}.
 
-A \emph{move} is one reply, one seal, one extension or one stop, and it is \emph{ready}
-when the law allows it in the present state. The opening direction, the requests and the
-pole draws of each home are fixed inputs.
-
-\begin{theorem}[One settlement for every order]\label{thm:settlement}
-On a connected screen of \(F\) homes with fixed inputs, every order of work that makes
-ready moves stops after at most \(F(F+4)\) moves. The replies, receipts, seals and
-collections are the same for every such order, for each outcome of the pole draws. So
-their joint probabilities are the same as well. \tagProved
+\begin{theorem}[What every order of work shares]\label{thm:settlement}
+Let the screen be finite, let the opening hold a finite stock, and let every register have
+a path of contacts to a collector.
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item Every sequence of legal payments ends.
+\item All complete sequences end with the same stocks, the same hands and the same number
+of payments through every gateway, whatever the order of work and the priorities.
+\item Under alternating lanes with fixed priorities, every order of independent work gives
+the same journals and the same books at every register. \tagProved\ \tagLean
+\end{enumerate}
 \end{theorem}
 
 \begin{proof}
-Each home makes three replies, one seal, at most \(F-1\) extensions and one stop, so the
-number of moves left is at most \(F(F+4)\) and drops by one with each move, which is
-(R1). Two different ready moves commute. Two ready replies have different authors, since
-each home answers in its fixed order. Replies write disjoint receipt slots and their
-authors' own directions, and they read only their author's earlier replies and the fixed
-inputs. A seal has all its receipts.
-Extensions read earlier versions, which never change, and a neighbour that stops leaves
-its last collection as it is. So after either of two ready moves the other remains
-ready and writes the same values, and both orders give the same state, which is (R2).
-While work remains some move is ready: a pending reply, else a missing seal, else the
-extension or stop of a live home of least radius. So a run is complete exactly when every
-home has stopped, and Theorem~\ref{thm:confluence} gives one outcome.
+(a) A payment moves one unit and destroys none, so the stocks of the registers and the
+units that the collectors keep add up to the opening stock \(S\), and no stock exceeds
+\(S\). In a sequence without end some register would pay infinitely often, and its hand,
+which moves with every payment, would send infinitely often through each gateway. A
+neighbour that is no collector would receive infinitely often. A register that receives
+infinitely often and never holds more than \(S\) units pays infinitely often, since after
+a last payment every receipt would raise its stock by one. The same holds for every
+register along a path of contacts, and the collector at its end, which never pays, would
+keep more than \(S\) units.
+
+(b) Take as the state the stocks, the hands and the number of payments made through every
+gateway. When two different registers can pay, either payment leaves the other legal,
+because a unit that arrives only adds to a stock, and both orders give the same state.
+This is (R2). By (a) no sequence of legal payments is infinite, and at most one payment
+per register is legal at a state, so by K\"onig's lemma the lengths of the sequences from
+a state are bounded, and the greatest length is a measure as in (R1).
+Theorem~\ref{thm:confluence}, which is Newman's lemma, gives one final state, and every
+choice of the priorities gives a sequence of legal payments.
+
+(c) In a half-service no paying register receives, so the units that a register pays,
+their gateways and the records it hands over are fixed by its stock, hand and book at the
+start. A receiver takes its arrivals in the order of its priority, and what one receiver
+takes changes nothing for another. Independent pieces of work therefore write different
+registers and contacts and read nothing that another writes, as in
+Proposition~\ref{prop:independent}, and induction over the half-services gives the claim.
 \end{proof}
 
-The theorem is Newman's lemma applied to the law, with the budget of moves as (R1) and
-the joining of distinct ready moves as (R2). It discharges settlement and the protection
-of earlier records on the law
-(\href{\ophrepo/model/candidate_laws/janus/SPEC.md\#settlement}{settlement}). A simulator may choose any ready move,
-and its work indices carry no clock meaning. On both screens three orders of ready work
-give the same journals and local clocks on each opening, and the final collections agree
-at all homes (\href{\ophrepo/model/candidate_laws/janus/FIELDS.md}{settlement and comparison}). \tagRecorded\ The
-signed pages also follow from the opening alone: every decision is a product of at most
-three comparison signs that each home computes from its opening before any answer arrives, and the seals computed
-in this way agree with the final book of every receiver
-(\href{\ophrepo/model/candidate_laws/janus/DIRECT.md}{direct solution}). \tagRecorded\ On \(20\) homes with seed
-\(321\) the books hold \(27\) disagreements in \(60\) exchanges.
+Part (c) concerns permutations of independent payers or of independent receivers under
+the law's rule of service with fixed priorities. Under an arbitrary legal order only
+(b) holds, and competing orders give different readings. Let registers \(X\) and \(Y\)
+hold two units each, with the hand of \(X\) at \(Y\), the hand of \(Y\) at a third
+register \(Z\), and a record at \(X\) that \(Y\) lacks. If \(X\) pays first, \(Y\) hands
+the record on to \(Z\), and if \(Y\) pays first, \(Z\) receives its unit without it. Both
+orders are legal and end with the same stocks, hands and gateway counts. Continued to
+settlement, the two orders end with the same counts and leave \(Z\) with different
+labels, which Lean checks
+(\leanref{ObserverPatchHolography/PayRule/Labels}{trio\_\allowbreak{}two\_\allowbreak{}orders},
+\leanref{ObserverPatchHolography/PayRule/Labels}{trio\_\allowbreak{}settled\_\allowbreak{}orders}). \tagLean\ Under alternating
+lanes the two cannot compete, since registers that share a contact lie in different lanes.
+A unit is pending between its issue and its receipt, and none is pending after a completed
+half-service. When a preparation grants units during service, the stocks, the collected and
+the pending units add up at every step to the opening stock and the grants deposited until
+then, (a) holds with the opening stock and all grants in place of \(S\), and
+(b) holds when every register receives the same grants~\cite{ophExecutable}. A simulator
+may take independent work in any order, and its work indices carry no clock meaning.
 
-\paragraph{The fixed local order does real work.}
-Exchanging two questions of one home changes what it records. Home \(0\), with its
-opening fixed, answers homes \(1\) and \(5\) in its prescribed order with the decisions
-\((+,-)\). Serving \(5\) first gives \((-,-)\), listed by recipient, because the first
-reply sets the current direction that the second reads
-(\href{\ophrepo/model/candidate_laws/janus/records/schedule.txt}{schedule record}). Across four preparations,
-\(615\) of \(1{,}000\) alternative local orders changed the pages addressed.
-\tagRecorded\ The local order is part of the preparation, and each home needs to know
-only the order of its own three neighbours. Without it the outcome would be an accident
-of who asked first, as in Example~\ref{ex:copy}.
+The \emph{standard opening} gives four units to every register that is no collector and
+marks five homes as sources. The marks travel with the units, and a register that first
+holds exactly two marks writes an original that names the two
+sources~\cite{ophExecutable}. \tagModel\ In the rule alone on the complete sphere of
+\(20\) homes (\(L=0\)) in the standard opening all \(3{,}070\) debits between registers
+that are no collectors match their credits, by contact and by the records handed
+over~\cite{ophExecutable}. \tagRecorded[R1]\ By Theorem~\ref{thm:settlement}(c) and the
+theorem of one history under the lane rule~\cite{ophExecutable}, reversing the order of
+independent work on the complete sphere of size \(L=1\) gives the same journals and
+books. \tagProved
+
+\paragraph{The supplied priority does real work.}
+In the rule alone on the complete sphere of size \(L=4\) two runs of the standard opening
+differ only in the priority among payments that arrive together. In the first the observer
+Ada holds at her credit \(76\) an original
+that names the sources \(0\) and \(1\), and at her credit \(79\) the confirmation that her
+neighbour Bea received it. With the priority reversed she holds another original at her
+credit \(78\) and the confirmation at \(81\), and every gateway passes the same number of
+units in both runs~\cite{ophExecutable}. \tagRecorded[R3]\ Asked at her credit \(80\) whether
+Bea has confirmed, Ada answers yes in the first run and no in the second. The priority is
+therefore part of the preparation. Without it the reading would be an accident of who was
+served first, as in Example~\ref{ex:copy}.
+
+\paragraph{What goes in by hand.}
+The opening sets the funding, the
+hands, the collectors and the marked sources, and Theorem~\ref{thm:settlement} holds for
+every opening of its class. The priority sets which home writes an original first, and a
+reading that is the same under every priority, or a priority that the rule itself fixes,
+replaces it. The sharing rule of the sketch, with the instruments that post its survey,
+sets the page on which a record arrives, and a full ball of first readings under paid
+delivery replaces it. The chart of the twenty-home fixture sets which pairs count as
+timelike, null or spacelike, and a sideways range with an independently calibrated clock
+unit replaces it. The odds of a detector click are those of its instrument, and weights
+that the records of the rule fix replace them. \tagSupplied
 
 \section{Journals are balls of contacts}
 \label{sec:observer-journal}
@@ -781,7 +848,7 @@ reading of its own cell. Version \(r+1\) keeps version \(r\) and adds an entry f
 each cell \(o\) that is in version \(r\) of some neighbour and not in version
 \(r\) of \(i\). The entry holds the first reading of \(o\), the version \(r+1\)
 at which it arrived, and its \emph{supplier}: the first such neighbour in the
-order of \(i\)'s ports. Nothing is ever removed or changed. The journal with its
+order of \(i\)'s contacts. Nothing is ever removed or changed. The journal with its
 versions is the observer's \emph{history}: what it learned, and after what.
 
 \begin{theorem}[A journal is a ball]\label{thm:journal-ball}
@@ -811,7 +878,7 @@ is the edge of everything that can have reached the observer. That edge plays th
 part of the light cone. The theorem holds on every contact graph and is checked in
 Lean, and Theorem~\ref{thm:support} below shows that no order of work gets around
 it. The bound counts contacts. Turning it into a speed in metres per second needs clocks and
-rulers, which the spacetime paper~\cite{ophSpacetime} supplies from the same records.
+rulers. The spacetime paper~\cite{ophSpacetime} states the comparisons that give them.
 \end{intuition}
 
 An observer thus measures the
@@ -913,9 +980,8 @@ nothing for a privileged frame to be. Gorard made the same point for the models 
 Wolfram: when every order of updates gives one causal graph, a change in the order of
 updates acts like a change of reference frame and leaves the graph
 alone~\cite{wolfram2020,gorard2020}. Here the independence is a theorem about one
-fixed law on every finite sphere, checked in Lean, and on the repair law every order of
-ready work gives the same replies, seals and collections
-(Theorem~\ref{thm:settlement}).
+fixed rule of publishing on every finite sphere, checked in Lean, and on the repair law
+every order of independent work gives the same books (Theorem~\ref{thm:settlement}).
 \end{intuition}
 
 \begin{proof}
@@ -949,33 +1015,34 @@ same birthdays, but the arrival versions would depend on who was quick.
 In causal set theory a regular lattice of events would single out a frame, and this is
 why causal sets are sprinkled at random into a spacetime~\cite{bhs2009}. Could the
 rounds of the work play the part of such a lattice, a time kept by the machine? The
-order of work leaves no trace in the records (Theorem~\ref{thm:journals}(c)). What the
+order of work leaves no trace in the records (Theorem~\ref{thm:journals}(c)), and on the
+repair law no order of independent work does (Theorem~\ref{thm:settlement}). What the
 records carry is each observer's own count of versions, which is that observer's
 clock. Two records with equal counts at different cells are unordered
 (Proposition~\ref{prop:receipt-order} below), and every clock that keeps the order fits
 it (Proposition~\ref{prop:no-duration}). Which distant records an observer calls
-simultaneous is therefore a choice of chart, made by comparing clocks. How these
-comparisons give a spacetime is the subject of the spacetime
-paper~\cite{ophSpacetime}, which also proves that a cone of influence kept by the sixty
-rotations of the cell and by one boost is the round light cone.
+simultaneous is therefore a choice of chart, made by comparing clocks. How such
+comparisons give an observer a spacetime account of its records is the subject of the
+spacetime paper~\cite{ophSpacetime}, which proves that a cone of influence kept by the
+sixty rotations of the cell and by one boost is the round light cone.
 
-\paragraph{The journals of the repair law.}
-The first three versions of a home of the repair law are its own replies, and the fourth
-seals its replies with the receipts from its neighbours. From the seal on, version
-\(4+r\) is its collection of radius \(r\), extended by the rule of publishing above with
-the seals as first readings. So Theorems~\ref{thm:journal-ball} and~\ref{thm:journals}
-apply to the collections: version \(4+r\) of home \(i\) holds the seal of home \(j\)
-exactly when \(d(i,j)\le r\), and the settled collections are the same for every order of
-work (\href{\ophrepo/model/candidate_laws/janus/SPEC.md\#observer-versions}{observer versions}). \tagProved\ The three
-replies before the seal do not follow the rule. On \(20\) homes with seed \(321\) a legal
-schedule lets home \(1\) write its second version before home \(0\) writes its first.
-Changing home \(0\)'s first reply leaves home \(1\)'s first two versions unchanged, its
-seal tells the change apart, and its next version holds home \(0\)'s full seal
-(\href{\ophrepo/model/candidate_laws/janus/records/frame_check.txt}{memory test}). \tagRecorded\ The distance rule
-therefore holds between collections from the seal on, and the memory condition of the
-earliest versions is the open research step on the law (scorecard row OPH-01, partial).
-On \(80\) homes observer \(79\) holds at version \(15\) the signed replies of all \(80\)
-homes, and the final collections agree at all homes. \tagRecorded
+\paragraph{The books of the repair law.}
+The sketch passes on the news by the rule of publishing above, since at every service a
+home takes the union of its book and its three neighbours' books~\cite{ophExecutable}.
+\tagModel\ Theorems~\ref{thm:journal-ball} and~\ref{thm:journals} therefore apply, with pages in the
+place of versions. An original reaches a home \(d\) contacts from its author on page
+\(1+d\), and two homes that hold one original hold identical copies. \tagProved\ In the
+sketch the page of first arrival is recorded at every home of the complete spheres of
+sizes \(L=4\) to \(8\), for the readings that supplied instruments post in one
+survey~\cite{ophExecutable}. \tagRecorded[R9]\ On a bounded region of the sphere of size
+\(202\) that reaches \(183\) contacts every page of every home holds the originals that
+Theorem~\ref{thm:journal-ball} forecasts, under one order of service~\cite{ophExecutable}.
+\tagRecorded[R10]\ Every other order gives the same books
+(Theorem~\ref{thm:journals}(c)). \tagProved\ In
+the rule alone a record
+travels only with a unit, so news ends where the funding ends, and paid delivery does not
+imply that a book holds every first reading of its ball. This is open on the rule, and the
+earliest first reading that a book misses tests it. \tagOpen
 
 \paragraph{Nothing beyond the ball can matter.}
 The journal is one case of a general bound. For a set \(S\) of cells let
@@ -1057,16 +1124,8 @@ cyclic shift: \(\operatorname{Tr}_A\bigl((K_r\otimes1)M(K_r^\dagger\otimes1)\big
 \(r\) gives \(\operatorname{Tr}_AM\). (c) Direct computation.
 \end{proof}
 
-The comparisons of the repair law are complete families of this kind. The pole of a
-reply is drawn with the weights \(|q\cdot u|/(2+2\sqrt5)\), which add to one over the
-twelve directions for every request \(q\) among them, as in (a). In the qubit description
-of a page the four effects \(\frac12P_{abq}\), with \(P_{abq}\) the projector along
-\(ab\,q\), add to the identity, so the family is complete in the sense of (b)
-\cite{ophRepairLaw} \tagModel.
-So an observer with
-separate records keeps the same statistics when the outcomes of a comparison are
-summed. The proposition is standard algebra; what the law adds is that its
-comparisons have this form.
+By this standard algebra an observer with separate records keeps the same statistics when
+the outcomes of a complete family are summed.
 
 \section{Who read whose record: one order for all}
 \label{sec:consensus-universe}
@@ -1080,7 +1139,10 @@ two neighbours compare, they find the same order, because both read it off the
 same acts of copying. This shared order is the street's past. It says what came
 before what. It does not say how many minutes passed. Lamport found the same order
 among computers that exchange messages and called it happened-before; here it is
-the order of the observers' own past.
+the order of the observers' own past. A page that two neighbours hold counts once, however
+many copies travelled. The evening on which a copy arrived and the map that each
+neighbour draws with himself in the middle stay his own, and a town with one clock on its
+tower is the meaning that each gives to his pages.
 \end{intuition}
 
 \subsection{The order of the journals}
@@ -1133,8 +1195,8 @@ this can fail, and it fails in a familiar way.
 
 \begin{theorem}[When separate histories fit together]\label{thm:least-shared-witnessed-order}
 Let finitely many observers each hold a finite set of records and some direct
-dependencies among them (``\(a\) was read by \(b\)''), and let shared records be
-identified. Let \(R\) be the union of all these dependencies. There is a partial
+dependencies among distinct records (``\(a\) was read by \(b\)''), and let shared
+records be identified. Let \(R\) be the union of all these dependencies. There is a partial
 order that contains all of them exactly when \(R\) has no cycle. Then the chains
 of \(R\) are the least such order. \tagLean
 \end{theorem}
@@ -1160,9 +1222,10 @@ reads from its own journal which records of any other observer \(i\) precede its
  m+t_j(i)\le n,\qquad t_j(i)=\text{version at which \(i\) entered the journal of \(j\)}.
 \]
 Any two observers agree on all records that both can place, with
-\(t_j(i)=t_i(j)\). All these statements together are the order of
+\(t_j(i)=t_i(j)\). If \(i\) never enters the journal of \(j\), no record of either
+precedes a record of the other. All these statements together are the order of
 Proposition~\textup{\ref{prop:receipt-order}}, the least one that contains every
-read. \tagProved
+read. \tagProved\ \tagLean
 \end{corollary}
 
 \begin{proof}
@@ -1170,23 +1233,28 @@ By Theorem~\ref{thm:journal-ball}, \(t_j(i)=d(i,j)\), which is symmetric, and th
 formula is Proposition~\ref{prop:receipt-order}. So every observer states a part
 of one and the same relation. Every read raises the version number, so no chain
 of reads returns to its start, and Theorem~\ref{thm:least-shared-witnessed-order}
-gives the least order.
+gives the least order. If \(i\) never enters the journal of \(j\), no chain of reads
+joins their records. Lean checks the corollary as this composition
+(\leanref{Geometry/JournalSharedOrder}{shared\_\allowbreak{}order},
+\leanref{Geometry/JournalSharedOrder}{precedes\_\allowbreak{}iff\_\allowbreak{}journal},
+\leanref{Geometry/JournalSharedOrder}{precedes\_\allowbreak{}least}). \tagLean
 \end{proof}
 
-In the repair law the collections follow this rule from the seal on, so the corollary
-holds for them: the collection \(B(i,r)\) of home \(i\) at version \(4+r\) precedes or
-equals \(B(j,s)\) exactly when \(r+d(i,j)\le s\)
-(\href{\ophrepo/model/candidate_laws/janus/FIELDS.md\#consensus-order}{consensus order}). \tagProved\ The replies
-before the seal add further dependencies, along each home's three replies to its seal
-and from each reply to its questioner's seal. Every one of them raises the version
-number, so no chain returns to its start, and
-Theorem~\ref{thm:least-shared-witnessed-order} gives the least order that contains them.
-On \(80\) homes this order has \(1{,}200\) events across all histories, with
-\(313{,}620\) ordered and \(405{,}780\) incomparable pairs, and the \(320\) replies and
-seals precede every final collection; on \(20\) homes the numbers are \(180\),
-\(8{,}400\), \(7{,}710\) and \(80\). \tagRecorded\ Applying the distance formula to the
-three reply versions would give a false prediction, since home \(1\) can write its second
-reply before home \(0\) writes its first.
+On the repair law each observer finds the dependencies in its own book. A line of a
+journal rests on the line before it, a credit rests on the debit that names the same
+contact, and a record names the records it rests on. Each leads from an earlier line of
+the computation to a later one, so no chain returns to its start, and
+Theorem~\ref{thm:least-shared-witnessed-order} gives the least order that contains
+them~\cite{ophExecutable}. \tagProved\ \tagLean\ Under the sharing rule of the sketch the corollary
+applies as it stands, with pages in the place of versions. On the complete sphere of
+\(20\) homes the sketch publishes along a path through all twenty, with \(22\) pages at
+each. Among the
+\(96{,}580\) pairs of its \(440\) events one event precedes the other exactly when the gap
+of pages is at least the number of contacts between the homes along the path, as in
+Proposition~\ref{prop:receipt-order}. A supplied chart with three directions of space
+sorts the pairs into \(53{,}412\) timelike, \(798\) null and \(42{,}370\) spacelike ones, a
+straight path with one direction fits the same order, and \(150\) events lie in the view
+of all twenty observers~\cite{ophExecutable}. \tagRecorded[R11]
 
 \begin{intuition}
 Observers in relative motion disagree about which distant events happen at the same
@@ -1204,8 +1272,8 @@ order is the past of the observers themselves, that each of them reads its part 
 its own journal, and that the parts are proved to agree. The theorem is checked in
 Lean, and so are the two facts that the corollary combines
 (Theorem~\ref{thm:journal-ball} and Proposition~\ref{prop:receipt-order}). On the
-repair law the final collections of all homes agree, and every observer reads the same
-order from them.
+repair law every dependency leads from an earlier line to a later one, so no loop can
+close there either.
 \end{intuition}
 
 For a set of observers, the history that they share is this order on their records.
@@ -1214,15 +1282,53 @@ journals contain more than the neighbour who was credited with each first copy:
 the version number counts all the reads, while the credited suppliers alone would
 leave out some of them.
 
-\paragraph{Receivers on the repair law.}
-Observer \(19\) on \(20\) homes and observer \(79\) on \(80\) homes reconstruct the
-contacts from the seals they hold. A receipt includes the author's replies up to the one
-in question. Matching that sequence to the start of an author's list, and checking the
-reciprocal receipt at the corresponding slot, identifies every contact uniquely in these
-trials, in agreement with the supplied addresses
-(\href{\ophrepo/model/candidate_laws/janus/FIELDS.md}{settlement and comparison}). \tagRecorded\ On other inputs
-repeated identical sequences could make the match ambiguous. The private pole of a reply
-stays with its author; only the two signs and the decision enter the records.
+\paragraph{The shared order is a quotient.}
+The shared order is stated for a set \(U\) of observers, each with its book at a stated
+cut of its own journal, and these cuts are its domain. Identify the copies of one original
+in the books of \(U\), and drop from every copy what belongs to its holder, namely the
+version or page on which it arrived, its route and supplier, the holder's clock reading at
+arrival and the holder's chart. The \emph{consensus causal set} of \(U\) holds the records
+that are left, each with its author and content, in the least order that contains the
+dependencies recorded in the books of \(U\).
+
+\begin{proposition}[The shared order is a quotient]\label{prop:quotient}
+Let \(U\subseteq V\) be sets of observers with their cuts, and let the dependencies
+recorded in the books of \(V\) have no cycle.
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item The consensus causal sets of \(U\) and of \(V\) exist, the order of \(U\) is
+contained in the order of \(V\), and \(V\) can order a pair that \(U\) leaves unordered.
+\item Let every dependency recorded in a book of \(V\) be one that its original names,
+and let every book of \(U\) that holds an original hold the originals it rests on and
+record those dependencies. Then the past of a record of \(U\) is the same in both.
+\tagProved\ \tagLean
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) Theorem~\ref{thm:least-shared-witnessed-order} gives both orders, and a chain of
+dependencies of \(U\) is a chain of \(V\). A dependency that only a book outside \(U\)
+records can close a chain between two records of \(U\). (b) Let a chain of \(V\) end at a
+record \(r\) in a book of \(U\). Its last step starts at an original that \(r\) names, so
+that book holds the original and records the step. By induction along the chain the book
+holds all of it, and the chain is a chain of \(U\).
+\end{proof}
+
+The books of the sketch meet the condition of (b) by their rule of union. \tagModel\ In
+the rule alone on a bounded region of the sphere of size \(202\) that reaches \(150\) contacts,
+in the standard opening, the reports of the neighbours Ada and Bea name \(3{,}352\)
+events in common and \(6{,}548\) together, and nineteen pairs of events across the two
+observers have no agreed direction~\cite{ophExecutable}. \tagRecorded[R4]
+
+\paragraph{What a supplied order of service changes.}
+The consensus causal set is the same for all observers of one run
+(Corollary~\ref{cor:shared-order}). Under the sharing rule of the sketch a forward and a
+reversed order of service give identical books (Theorem~\ref{thm:journals}(c)) and the
+same consensus causal sets. In the rule alone every order of independent work gives the
+same books (Theorem~\ref{thm:settlement}), and a changed priority can change which home
+writes an original first and at which of its credits an observer holds it
+(Section~\ref{sec:repair-law}). A shared order is therefore stated with its observers, its
+domain and its preparation. Without them it is the order in which the computation wrote
+its lines, which no observer holds.
 
 \subsection{An order has no durations}
 
@@ -1231,7 +1337,7 @@ Let \(P\) be a finite set of records with the order \(\preceq\), let
 \(c_0\prec c_1\prec\dots\prec c_n\) be the records of one observer in \(P\), and
 let \(\tau_0<\tau_1<\dots<\tau_n\) be any real numbers. There is a function
 \(T:P\to\mathbb R\) with \(T(c_k)=\tau_k\) for all \(k\), and with
-\(T(a)<T(b)\) whenever \(a\prec b\). \tagProved
+\(T(a)<T(b)\) whenever \(a\prec b\). \tagProved\ \tagLean
 \end{proposition}
 
 \begin{intuition}
@@ -1262,7 +1368,9 @@ as time. Proposition~\ref{prop:no-duration} says what that would add: a
 calibration. The order gives before and after. Seconds and metres need observers
 who compare clocks and ranges on these same records. The spacetime
 paper~\cite{ophSpacetime} takes this order as its input and adds those
-comparisons.
+comparisons. The order fixes no dimension either, since the twenty-home fixture above
+fits a chart with three directions of space and a path with one. Each observer fits its own
+chart to its records, and nothing requires one chart for all.
 
 \subsection{Who wrote what is a record}
 
@@ -1354,7 +1462,7 @@ reading gives \(E\) with probability \(1\). \tagLean
 \(\|[P_a,P_b]\|\le4\delta\), and for every state \(\tilde\rho\) with
 \(\|\tilde\rho-\rho\|_1\le\varepsilon\) one has
 \(|\operatorname{Tr}(\tilde\rho P_a)-\operatorname{Tr}(\rho\hat P_a)|\le
-\varepsilon+\delta\). \tagProved
+\varepsilon+\delta\). \tagProved\ \tagLean
 \end{enumerate}
 \end{proposition}
 
@@ -1368,28 +1476,28 @@ P_E)\). (c) Since \(\hat P_a\) and \(\hat P_b\) commute,
 \([P_a,P_b]=[P_a-\hat P_a,P_b]+[\hat P_a,P_b-\hat P_b]\), and
 \(\|[X,Y]\|\le2\|X\|\,\|Y\|\) with \(\|P\|\le1\). For the probability write the
 difference as \(\operatorname{Tr}((\tilde\rho-\rho)P_a)+\operatorname{Tr}(\rho(P_a-\hat
-P_a))\) and bound the two terms by \(\varepsilon\) and \(\delta\).
+P_a))\) and bound the two terms by \(\varepsilon\) and \(\delta\). Lean checks the bound on
+the commutator and the bound on the probability, with the trace norm in its dual form
+\(\sup_{\|Y\|\le1}|\operatorname{Tr}(XY)|\)
+(\leanref{EventAlgebra/RecordStability}{near\_\allowbreak{}records\_\allowbreak{}commute},
+\leanref{EventAlgebra/RecordProbability}{record\_\allowbreak{}probability\_\allowbreak{}close}). \tagLean
 \end{proof}
 
 The trace rule and the update are supplied here. The paper on event
 algebras~\cite{ophEvents} proves that they are the only choices: a rule that adds
 over effects is a trace with one state, and the only update that leaves every
-state certain of \(E\) as it is is \(X\mapsto\hat P_EX\hat P_E\). In the repair law
-the pages are exact: both ends of a contact keep the page \((x,q,y,w)\), and the
-questioner stores the author's earlier pages in a reserved slot \tagModel. The law has no
-projector and no reset. Its pole weighting is part of the specification, and for a fresh
-request \(q\) and an ideal pole draw the two signs of a page have the probabilities
-\(\Pr(x=a,y=b)=\frac14(1+ab\,p\cdot q)\), so the two reports disagree with probability
-\(\frac12(1-p\cdot q)\). A finite computation checked in Lean confirms this on all pairs
-of directions of the native chart
-(\href{\ophrepo/model/candidate_laws/janus/Certificate.lean}{page probabilities}). \tagLean\ These are the
-probabilities that the effects \(\frac12P_{abq}\) give to the qubit state with Bloch
-vector \(p\) (\href{\ophrepo/model/candidate_laws/janus/MEASUREMENTS.md\#the-full-page}{the full page}). \tagProved\
-So the page probabilities are discharged under the supplied draw of poles and fresh
-requests (scorecard row OPH-02, partial), and successive questions reproduce conditioning
-by one rank-one projector (row OPH-03, conditional). A common experiment for two scaled
-measurements is the open research step there. No derivation of the trace rule from the
-frequencies of the runs alone is given here.
+state certain of \(E\) as it is is \(X\mapsto\hat P_EX\hat P_E\). On the repair law
+the records are exact, since an original is written once and never revised, a debit and
+its credit name one contact, and two homes that hold one original hold identical copies
+\tagModel. The law has no projector and no reset. A detector mounted on a home writes an
+arrival as its click, and the odds of a click are those of its supplied
+instrument~\cite{ophExecutable}. \tagSupplied\ Weights that no supplied piece fixes, a
+memory that keeps what a measurement told apart and questions that do not commute are open
+on the law (scorecard rows OPH-02, events and Born probabilities, and OPH-03,
+conditioning), and the instrument that would show them is a reversible action on a
+retained record whose two orders differ. \tagOpen\ No derivation of the trace rule from the
+frequencies of the runs
+alone is given here.
 
 \paragraph{Whose expectation.}
 Let the branches \(\gamma\) of a complete network of instruments leave the
@@ -1405,32 +1513,37 @@ unnormalised states \(\rho_\gamma\), and let observer \(i\) keep the record
 \item If \(p_i(h)>0\), then \(\omega_{i,h}\) is a state. If observer \(j\) keeps a
 finer record, so that \(r_i\) is a function of \(r_j\), then \(\omega_{i,h}\) is the
 average of the states \(\omega_{j,h'}\) over the finer records \(h'\) with
-\(r_i=h\), weighted by \(p_j(h')/p_i(h)\).
+\(r_i=h\) and \(p_j(h')>0\), weighted by \(p_j(h')/p_i(h)\).
 \item Let observers \(i\) and \(j\) represent a shared algebra \(\mathcal B\) by
 \(\pi_i\) and \(\pi_j\) with cyclic vectors \(\Omega_i\) and \(\Omega_j\), and let
 their states agree on \(\mathcal B\). Then
-\(\pi_i(B)\Omega_i\mapsto\pi_j(B)\Omega_j\) is a well-defined unitary between the
-two cyclic subspaces, and it intertwines the representations. \tagProved
+\(\pi_i(B)\Omega_i\mapsto\pi_j(B)\Omega_j\) is a well-defined isometry of
+\(\{\pi_i(B)\Omega_i\}\) onto \(\{\pi_j(B)\Omega_j\}\) that intertwines the
+representations, and it extends to a unitary between the two cyclic subspaces.
+\tagProved\ \tagLean
 \end{enumerate}
 \end{proposition}
 
 \begin{proof}
-(a) The \(\rho_\gamma\) are positive and the instruments complete, so
-\(\omega_{i,h}\) is positive with \(\omega_{i,h}(1)=1\). The branches with
+(a) The \(\rho_\gamma\) are positive, so \(\omega_{i,h}\) is positive, and
+\(\omega_{i,h}(1)=1\) by the definition of \(p_i(h)\). The branches with
 \(r_i(\gamma)=h\) split into those with \(r_j(\gamma)=h'\), and the sum splits
 accordingly. (b) The inner products
 \(\langle\pi_i(B)\Omega_i,\pi_i(C)\Omega_i\rangle=\omega_i(B^*C)\) are the same
 for \(j\), so the map preserves them. It is therefore well defined, isometric, and
-onto a dense subspace of the second cyclic subspace, and it extends to a unitary.
+onto a dense subspace of the second cyclic subspace, and it extends to a unitary. Lean
+checks (a) and the isometry of (b)
+(\leanref{EventAlgebra/ObserverExpectations}{expect\_\allowbreak{}state},
+\leanref{EventAlgebra/ObserverExpectations}{expect\_\allowbreak{}average},
+\leanref{EventAlgebra/SharedAlgebraUnitary}{shared\_\allowbreak{}unitary}). \tagLean
 \end{proof}
 
 Forgetting a record averages the expectation and disturbs nothing. Two observers
 with different private histories can hold different states, and the protected
 copies of one outcome agree exactly. So conditioning is relative to an observer,
 while which record says what, and the order of Section~\ref{sec:consensus-universe},
-are shared. Wigner's friend fits this. A home of the repair law keeps a working
-direction that every reply may reverse, and its private pole never enters a record, but
-the journal of an observer admits only reading and copying.
+are shared. Wigner's friend fits this. A home of the repair law keeps a stock and a hand
+that every payment changes, and its journal admits only added lines and copying.
 An interference experiment on a whole observer and every copy of its journal would
 need an operation that undoes those writes, and the law has none. No joint
 assignment is made across the incompatible experiments of the friend and of
@@ -1440,7 +1553,7 @@ arguments need the reversal of the friend's measurement. Where an outcome is a
 shared fact it is written into a journal, and no operation of the law reverses it;
 where a reversal is possible, the outcome is no shared record.
 
-\section{One universe, however it is computed}
+\section{The same books, however they are computed}
 \label{sec:robust}
 
 \begin{intuition}
@@ -1467,7 +1580,7 @@ d_m\) be admissible steps. Then \(P(d_0)\to^*P(d_t)\) and \(N(P(d_t))=N(P(d_0))\
 for every \(t\). If \(P(d_m)\) is settled, it is \(N(P(d_0))\), and every reading
 of the observers has the value it has on \(N(P(d_0))\). So two such runs from one
 start agree on everything observers read, whatever the split into machines, the
-number of machines, the order of work or the restarts. \tagProved
+number of machines, the order of work or the restarts. \tagProved\ \tagLean
 \end{theorem}
 
 \begin{proof}
@@ -1475,15 +1588,15 @@ By induction on \(t\). A commit adds repairs to a run from \(P(d_0)\). A stutter
 changes nothing. A rollback returns to a state reached before. In every case
 \(P(d_{t+1})\) is reachable from \(P(d_0)\), and by Theorem~\ref{thm:confluence}
 everything reachable from \(x\) has the outcome \(N(x)\). A settled state
-reachable from \(P(d_0)\) is its outcome.
+reachable from \(P(d_0)\) is its outcome. Lean checks the theorem, with a rollback to
+the joint state of any earlier step, and the agreement of two runs on any machines
+(\leanref{EventAlgebra/DistributedRuns}{distributed},
+\leanref{EventAlgebra/DistributedRuns}{two\_\allowbreak{}runs\_\allowbreak{}agree}). \tagLean
 \end{proof}
 
-The repair law meets the conditions on its journals. By
-Theorem~\ref{thm:settlement} every legal schedule is a run of repairs, and on both
-screens three orders of ready work give the same journals and local clocks on each
-opening. The direct solution computes every seal from the opening alone, with no
-schedule, and agrees with the final book of every receiver
-(Section~\ref{sec:repair-law}) \tagRecorded.
+On the repair law Theorem~\ref{thm:settlement} supplies the conditions, for the final
+stocks, hands and gateway counts under every legal order of payments and for the journals
+and books under every order of independent work in the rule of service. \tagProved
 
 Noise is the next question. Let \(D(q)\) be the distance of a state \(q\) to the
 settled states, and cut a run into blocks of work, each long enough to act on every
@@ -1491,9 +1604,10 @@ disagreement that a complete round of repair would act on.
 
 \begin{theorem}[Small errors keep the outcome close]\label{thm:noisy}
 Assume that every block brings the expected distance down by a factor
-\(\lambda<1\) up to an error \(\varepsilon\),
+\(0\le\lambda<1\) up to an error \(\varepsilon\),
 \(\mathbb E[D(q_{\tau_{m+1}})\mid\text{start of block}]\le\lambda D(q_{\tau_m})+\varepsilon\),
-and that within a block it never exceeds \(A\,D(q_{\tau_m})+\beta\) in expectation.
+and that within a block it never exceeds \(A\,D(q_{\tau_m})+\beta\) in expectation,
+with \(A\ge0\).
 \begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
 \item \(\mathbb E[D(q_{\tau_m})]\le\lambda^mD(q_0)+\varepsilon(1-\lambda^m)/(1-\lambda)\).
 \item If the blocks have fixed ends, \(\limsup_t\mathbb E[D(q_t)]\le
@@ -1501,7 +1615,7 @@ A\varepsilon/(1-\lambda)+\beta\), and with \(\varepsilon=\beta=0\) the distance 
 to \(0\).
 \item If the settled state is unique and a reading \(M\) changes by at most \(L\)
 times the change of state, two such runs differ in their expected readings by at
-most \(2L\bigl(A\varepsilon/(1-\lambda)+\beta\bigr)\) in the long run. \tagProved
+most \(2L\bigl(A\varepsilon/(1-\lambda)+\beta\bigr)\) in the long run. \tagProved\ \tagLean
 \end{enumerate}
 \end{theorem}
 
@@ -1509,16 +1623,21 @@ most \(2L\bigl(A\varepsilon/(1-\lambda)+\beta\bigr)\) in the long run. \tagProve
 (a) Take expectations of the assumption and iterate
 \(e_{m+1}\le\lambda e_m+\varepsilon\). (b) With fixed ends the block of each time is
 fixed, so the second assumption gives \(\mathbb E[D(q_t)]\le A\,e_m+\beta\). (c) The
-reading of each run is within \(L\,D\) of the reading of the settled state, and the
-triangle inequality joins the two runs.
+expected reading of each run is within \(L\,\mathbb E[D]\) of the reading of the settled
+state, and the triangle inequality joins the two runs. Lean checks the three steps for
+the expectations once they are taken
+(\leanref{EventAlgebra/NoisyBlocks}{block\_\allowbreak{}iterate},
+\leanref{EventAlgebra/NoisyBlocks}{noisy\_\allowbreak{}eventually},
+\leanref{EventAlgebra/NoisyBlocks}{noisy\_\allowbreak{}tendsto},
+\leanref{EventAlgebra/NoisyBlocks}{two\_\allowbreak{}runs\_\allowbreak{}close}). \tagLean
 \end{proof}
 
 The contraction has to be certified for the law of each block as it is run. A
 block that is chosen after its own random outcome is seen does not meet it: for one
 fair coin \(U\), the maps with outputs \(U\) and \(1-U\) each have expected
 distance \(1/2\) from the value \(0\), and choosing whichever of the two gives \(1\)
-has distance \(1\). In the runs of the repair law the pages, seals and collections
-are exact, so for them \(\varepsilon=\beta=0\).
+has distance \(1\). In the runs of the repair law the debits, credits and records
+are exact, so for them \(\varepsilon=\beta=0\). \tagModel
 
 \paragraph{A coarser screen.}
 Let a finer system with outcome map \(N_s\) and a coarser one with \(N_r\) both
@@ -1528,26 +1647,26 @@ coarse repairs, possibly empty, from \(\rho(x)\) to \(\rho(y)\), and settled fin
 states are sent to settled coarse ones.
 
 \begin{theorem}[Settling commutes with coarse reading]\label{thm:coarse}
-For a repair morphism, \(\rho\circ N_s=N_r\circ\rho\). \tagProved
+For a repair morphism, \(\rho\circ N_s=N_r\circ\rho\). \tagProved\ \tagLean
 \end{theorem}
 
 \begin{proof}
 A run from \(x\) to \(N_s(x)\) is sent to a run from \(\rho(x)\) to
 \(\rho(N_s(x))\), which is settled. By Theorem~\ref{thm:confluence} it is
-\(N_r(\rho(x))\).
+\(N_r(\rho(x))\). Lean checks the theorem, which needs \textup{(R2)} on the coarse side
+only (\leanref{EventAlgebra/DistributedRuns}{coarse}). \tagLean
 \end{proof}
 
 Settling the fine screen and then reading it coarsely gives what settling the
 coarse screen gives. If the two sides agree only up to an error at each step of a
 tower of screens, the errors add along the tower, and where they vanish the coarse
-outcomes have one limit~\cite{observableNormalForms}. No rule is given here that
-carries the work of the repair law from a screen to its subdivision and so makes this
-map a repair morphism, and agreement between independently settled parent and child
-journals is open research (scorecard row A2, partial). The screen of \(80\) homes divides
-each triangular home of the screen of \(20\) into four, so every home of the finer screen
-lies in exactly one home of the coarser one \tagModel. In \(2{,}880\) comparisons the
-commands of a parent home survive transmission on either half of a marked seam
-(\href{\ophrepo/model/candidate_laws/janus/records/frame_check.txt}{frame check}) \tagRecorded.
+outcomes have one limit~\cite{observableNormalForms}. The sphere of size \(L+1\) divides
+each home of the sphere of size \(L\) into four, so every home of the finer screen lies in
+exactly one home of the coarser one \tagModel. No rule is given here that carries the work
+of the repair law from a screen to its subdivision and so makes this map a repair
+morphism. Agreement between independently settled parent and child books is open
+(scorecard row A2, agreement on meaning), and the reading that would establish it compares
+the two books at a deadline that the observers of both screens can reach. \tagOpen
 
 \section{Relation to established work}
 \label{sec:prior}
@@ -1604,44 +1723,45 @@ Hawking, King and McCarthy, and then Malament, showed that the causal order of a
 spacetime fixes its conformal geometry~\cite{hkm1976,malament1977}.
 Bombelli, Lee, Meyer and Sorkin proposed a locally finite order as the discrete
 spacetime~\cite{bombelli1987}; Surya reviews the programme~\cite{surya2019}. The
-order of Section~\ref{sec:consensus-universe} is locally finite, and it is derived
-from the records, not postulated. It is no Poisson sprinkling into a given
-spacetime, and nothing here assumes that a causal set determines its geometry.
-Bombelli, Henson and Sorkin proved that a sprinkling into Minkowski space singles out
-no frame, whereas a regular lattice does~\cite{bhs2009}. The order here is no
-sprinkling. The frame that a hidden schedule would define is absent because the order
-of work leaves no trace in any record (Theorem~\ref{thm:journals}); how calibrated
-clocks then select the round light cone is shown in the spacetime
-paper~\cite{ophSpacetime}.
+order of Section~\ref{sec:consensus-universe} is locally finite and derived from the
+records. It is no Poisson sprinkling into a given spacetime, and nothing here assumes
+that a causal set determines its geometry. Bombelli, Henson and Sorkin proved that a
+sprinkling into Minkowski space singles out no frame, whereas a regular lattice
+does~\cite{bhs2009}. The frame that a hidden schedule would define is absent here
+because the order of work leaves no trace in any record (Theorem~\ref{thm:journals}). The spacetime
+paper~\cite{ophSpacetime} states the premises under which calibrated clocks select the
+round light cone.
 
 \paragraph{Models built from rewriting.}
 Wolfram proposed models in which a fixed rule rewrites a network, and called a model
 causally invariant when every order of updates gives the same causal
 graph~\cite{wolfram2020}. Gorard derived from causal invariance discrete forms of
 Lorentz and general covariance: a change in the order of updates acts like a change of
-frame~\cite{gorard2020}. Theorems~\ref{thm:confluence}, \ref{thm:settlement}
-and~\ref{thm:journals} are statements of this kind for one fixed law: settlement on the
-repair law is Newman's lemma with a budget of moves and the joining of distinct ready
-moves, the property that makes causal invariance work in those models. Two things
-differ. The network of cells is fixed, and space is what observers reconstruct from
-it, so the rewriting acts on records and never on space itself. And the causal order
-is read by observers inside the network off their own journals, and proved to be the
-same for all of them (Corollary~\ref{cor:shared-order}), with the proofs checked in
-Lean and the runs of the law published~\cite{ophRepairLaw}.
+frame~\cite{gorard2020}. Theorems~\ref{thm:confluence} and~\ref{thm:journals} are statements of
+this kind for one fixed rule, and Theorem~\ref{thm:settlement} is one for every order of
+independent work of the repair law. The pay rule of the
+repair law is a rotor router, an abelian network in the sense of Bond and
+Levine~\cite{bondlevine2013},
+and the law shows where the invariance ends, since a supplied priority among payments that
+arrive together decides which home writes a record first. The network of cells is
+fixed, and space is what observers reconstruct from it, so the rewriting acts on records
+and never on space itself. The causal order is read by observers inside the network off
+their own journals and proved to be the same for all of them
+(Corollary~\ref{cor:shared-order}), with the proofs checked in Lean and the law, its runs
+and its supplied pieces described in the executable-model paper~\cite{ophExecutable}.
 
 \paragraph{Bit-string physics.}
-The repair law exchanges two signed bits per question and their product as the
-decision, and its probabilities come from counting signs over a finite set of
-directions. This places it beside the bit-string physics of Noyes and McGoveran, with
+% TODO(refactor): this paragraph described the earlier law's sign arithmetic. It is kept as a law-independent
+% acknowledgement of the line of work; the authors decide whether it stays.
+The repair law is a finite and sequential computation on whole numbers, which places it
+beside the bit-string physics of Noyes and McGoveran, with
 roots in the combinatorial hierarchy of Parker-Rhodes~\cite{noyesmcgoveran1989,
 mcgoverannoyes1989,noyes2001}, and beside Manthey's distributed computation, in which
 the exclusion and co-occurrence of processes build Clifford and quaternion
-structure~\cite{manthey1998bitbang,manthey1998hierarchy}. OPH takes from this line of
-work the aim of obtaining physics from finite, discrete, sequential events and sign
-arithmetic. It differs in its starting point: the records of observers and their
-consensus on a holographic screen. It derives qubit odds for the tested questions under
-a supplied draw of poles, and it makes no claim about coupling constants from counting
-bits. J.~Greavu pointed us to this line of work.
+structure~\cite{manthey1998bitbang,manthey1998hierarchy}. OPH shares with this line of
+work the aim of obtaining physics from finite, discrete, sequential events. It starts from
+the records of observers and their consensus, and it makes no claim about coupling
+constants from counting bits. J.~Greavu pointed us to this line of work.
 
 \paragraph{Observer-first physics.}
 Everett read quantum states relative to an observer's records~\cite{everett1957}.
@@ -1655,15 +1775,16 @@ obtain the laws of physics from the first-person states of observers by algorith
 probability~\cite{mueller2020}.
 This paper shares their starting point, the observer, and parts with them on
 where the facts are. Here they are the settled shared records of a finite network,
-proved to be the same in every order of work, with expectations left relative
-(Proposition~\ref{prop:relative}).
+the same in every order of work that the premises of Theorem~\ref{thm:confluence} cover,
+with expectations left relative (Proposition~\ref{prop:relative}).
 
 \paragraph{What is new.}
-A fixed law is shown to give its native observers one shared history in every order
-of work, on every finite sphere, with the proofs checked in Lean, and on the repair
-law every legal schedule gives the same replies, receipts, seals and collections. From
-the seal on the journals of the law are balls of contacts, and the causal order read off
-them is the same for all observers.
+A fixed rule of publishing gives its native observers the same settled journals in every
+order of work, on every finite sphere, checked in Lean. On the repair law
+the final stocks, hands and gateway counts are the same for every order of work, and every
+order of independent work gives one history under a supplied priority. The causal order
+that observers read off their books is the quotient of their agreed records, for a named
+set of observers on a named domain.
 
 \section{What is proved}
 \label{sec:interfaces}
@@ -1678,67 +1799,70 @@ what remains when neighbours compare, correct and copy, in any order they like.
 Observers who only compare and repair reach one outcome in every order of work
 when repairs lower the disagreement and can be joined. A loop that does not close
 is the one obstruction that repair cannot remove, and it is exactly what private
-names cannot hide. The repair law meets the premises on the screens on which it is
-specified, with one open step: before its seal a home's replies need not wait for its
-neighbours, so the memory condition of the journals holds from the seal on (scorecard row
-OPH-01, partial). Its native observers execute one fixed rule, and the settled screen
-holds one shared history. The pages, seals and collections that an observer compares
-with a neighbour do not depend on the order in which the screen did its work. Every fair order of work reaches that
-outcome, and nothing beyond an observer's ball of contacts can change what it
-holds. The patch around an observer holds its history, and the histories of all
-observers are parts of one causal order. Written records commute and are read
+names cannot hide. On the repair law the final stocks, hands and gateway counts are the
+same for every order of work, and the journals and books for every order of independent
+work under a supplied priority. Under the sharing rule of the sketch the books are balls
+of contacts, and nothing beyond an observer's ball can change what it holds. It is not
+shown that paid delivery alone fills a ball of first readings, or that books agree on all
+overlaps of patches and under refinement. The earliest first reading that a book misses
+decides the first, and a comparison of independently settled parent and child books at a
+deadline that both can reach decides the second. For a named set of observers on a named
+domain the shared history is one causal order, the quotient of their agreed records.
+Written records commute and are read
 again with certainty, while expectations stay with each observer. The outcome is
 the same on many machines, close to it under small errors in every block of work,
 and compatible with coarser reading wherever the work maps to coarser work.
-
-\paragraph{The chain on the repair law.} Table~\ref{tab:chain} takes the four
-steps of this paper in turn. For each it names the theorem, the premise that a law
-must supply and what the records of the repair law show. A premise is
-\emph{discharged} when a record of the law shows it on the stated domain.
+Table~\ref{tab:chain} lists the four steps of this paper with their standing on the
+repair law.
 
 \begin{table}[ht]
 \centering
 \footnotesize
 \renewcommand{\arraystretch}{1.15}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.10\textwidth}>{\raggedright\arraybackslash}p{0.16\textwidth}>{\raggedright\arraybackslash}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.31\textwidth}>{\raggedright\arraybackslash}p{0.12\textwidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.08\textwidth}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.30\textwidth}>{\raggedright\arraybackslash}p{0.18\textwidth}@{}}
 \toprule
-Step & Theorem & Premise the law supplies & What the records of the repair law show & Status\\
+Step & Theorem & Premise the law supplies & What the proofs and records of the repair law show & Standing\\
 \midrule
-One history & Theorems~\ref{thm:confluence}, \ref{thm:settlement} and~\ref{thm:journals} &
-Distinct ready moves commute; a budget of \(F(F+4)\) moves; fixed inputs &
-Three orders of ready work give the same journals and local clocks on both screens and
-every opening. Seals computed from the opening alone agree with every receiver's final
-book. & Discharged on \(20\) and \(80\) homes (OPH-01, partial)\\
-Light cone & Theorems~\ref{thm:journal-ball} and~\ref{thm:support},
+One history & Theorems~\ref{thm:confluence} and~\ref{thm:settlement} &
+Payments that end; a unit that arrives takes away no reason to pay; lanes with fixed
+priorities &
+The final stocks, hands and gateway counts are the same for every order of work, and the
+books for every order of independent work. & Proved, and recorded in the rule alone on
+complete spheres. Opening and priority supplied\\
+Light cone & Theorems~\ref{thm:journal-ball}, \ref{thm:journals} and~\ref{thm:support},
 Proposition~\ref{prop:nosignal} &
-Each version reads only earlier versions of the home and its neighbours &
-From the seal on, \(B(i,r)\) precedes \(B(j,s)\) exactly when \(r+d(i,j)\le s\). Before
-the seal home \(1\) can write its second reply before home \(0\) writes its first. &
-Discharged from the seal on. Early-version memory open\\
+Each version reads only earlier versions of its home and neighbours &
+Under the sharing rule of the sketch every original arrives on page \(1+d\) on the
+complete spheres of sizes \(4\) to \(8\). In the rule alone a record travels only with a
+unit. & Recorded for the sketch. A full ball under paid delivery is open\\
 Shared causal order & Theorem~\ref{thm:least-shared-witnessed-order},
-Corollaries~\ref{cor:patch} and~\ref{cor:shared-order} & No chain of reads returns
-to its start &
-Every dependency raises the version number. On \(80\) homes the order has \(1{,}200\)
-events, \(313{,}620\) ordered and \(405{,}780\) incomparable pairs, and the final
-collections agree at all homes. & Discharged. Order only, no elapsed time (OPH-09,
-open)\\
-Records & Propositions~\ref{prop:records} and~\ref{prop:relative} &
+Corollaries~\ref{cor:patch} and~\ref{cor:shared-order}, Proposition~\ref{prop:quotient} & No chain of
+dependencies returns to its start &
+Every dependency leads to a later line. On the complete sphere of \(20\) homes the
+\(96{,}580\) pairs among \(440\) events of the sketch follow the formula. & Proved, and
+recorded for the sketch. No elapsed time\\
+Records & Propositions \ref{prop:records} and~\ref{prop:relative} &
 Exact records; complete families of comparisons &
-Pages are exact. Under the supplied pole draw the two signs have the qubit
-probabilities \(\frac14(1+ab\,p\cdot q)\), checked in Lean on the native chart. &
-Conditional on the supplied draw (OPH-02, partial)\\
+A record is written once, and copies are identical. The odds of a detector click are those
+of its supplied instrument. & Exact by the law. The odds are supplied, and other weights
+are open\\
 \bottomrule
 \end{tabular}
-\caption{The theorems of this paper and the records of the repair
-law~\cite{ophRepairLaw}.}
+\caption{The theorems of this paper and the proofs and records of the repair
+law~\cite{ophExecutable}.}
 \label{tab:chain}
 \end{table}
 
-The remaining link leads from this order to a spacetime: observers have to
-calibrate clocks and ranges on the records that the order connects. On the repair law
-these calibrations are open research steps (scorecard rows OPH-09 and OPH-10), and the
-order supplies no elapsed time. Discharging the remaining premises on the repair law is
-ongoing research.
+The shared order holds the content of the shared records and which precedes which, and no
+duration, distance, dimension or curvature. A spacetime account needs clocks and ranges
+that observers calibrate on the records that the order connects, and the order is the frame
+in which their readings are matched. On the repair law the conversion of a tick into
+seconds and the rules of light are supplied. \tagSupplied\ A sideways range and an
+independently calibrated clock unit are open. \tagOpen\ In the spacetime
+paper~\cite{ophSpacetime} curvature and Einstein's equation follow from premises on entropy
+and area at fixed volume with calibrated clocks and ranges. No record of the repair law
+establishes the entropy premise, and a region at its entropy ceiling, with volume and area
+read by independent instruments, would establish it. \tagOpen
 
 \section*{Where to check each step}
 
@@ -1751,12 +1875,18 @@ ongoing research.
 Step & Kind & Source\\
 \midrule
 \endhead
-One outcome for every order, Theorem~\ref{thm:confluence} & \tagLean &
+One outcome, Theorem~\ref{thm:confluence} & \tagLean &
 \leanref{ObserverPatchHolography/AbstractRewriting}{newman\_\allowbreak{}unique\_\allowbreak{}nf}\\
 Given data fix the answer, Corollary~\ref{thm:boundary-conditioned-uniqueness} & \tagLean &
 \leanref{ObservableNormalForms/Exact}{singleton\_\allowbreak{}fiber\_\allowbreak{}forces\_\allowbreak{}normalForm}\\
-Repairs apart from each other, Proposition~\ref{prop:independent} & \tagProved & this paper\\
-The edge fixes the inside, Proposition~\ref{prop:ranked} & \tagProved & this paper, \cite{observableNormalForms}\\
+Independent repairs, Proposition~\ref{prop:independent} & \tagLean &
+\leanref{EventAlgebra/IndependentRepairs}{commute},
+\leanref{EventAlgebra/IndependentRepairs}{independent\_\allowbreak{}complete\_\allowbreak{}runs\_\allowbreak{}eq}\\
+The edge fixes the inside, Proposition~\ref{prop:ranked} & \tagLean &
+\leanref{EventAlgebra/RankedRepair}{exists\_\allowbreak{}unique\_\allowbreak{}agreed},
+\leanref{EventAlgebra/RankedRepair}{changes\_\allowbreak{}le\_\allowbreak{}bound},
+\leanref{EventAlgebra/RankedRepair}{fair\_\allowbreak{}ends},
+\leanref{EventAlgebra/RankedRepair}{sweep\_\allowbreak{}eq}; \cite{observableNormalForms}\\
 Fair work, Theorem~\ref{thm:fair-work}(a), (b) & \tagLean &
 \leanref{ObserverPatchHolography/Execution/AdaptiveRunStratification}{adaptiveRun\_\allowbreak{}eventually\_\allowbreak{}constant},
 \leanref{ObserverPatchHolography/Execution/AdaptiveRunStratification}{pathwiseWeakFair\_\allowbreak{}eventual\_\allowbreak{}normalForm}\\
@@ -1764,19 +1894,32 @@ Fair work, Theorem~\ref{thm:fair-work}(c) & \tagLean &
 \leanref{ObserverPatchHolography/Execution/AdaptiveRunStratification}{workConserving\_\allowbreak{}exists\_\allowbreak{}normal\_\allowbreak{}by\_\allowbreak{}rank},
 \leanref{ObserverPatchHolography/Execution/CumulativeAttemptCapacity}{boundedWaste\_\allowbreak{}exists\_\allowbreak{}normal\_\allowbreak{}by\_\allowbreak{}rank},
 \leanref{ObserverPatchHolography/Execution/RankedAttemptCapacity}{boundedWaste\_\allowbreak{}exists\_\allowbreak{}quiescent\_\allowbreak{}by\_\allowbreak{}rank}\\
-A loop that does not close, Theorem~\ref{thm:holonomy} & \tagProved & this paper\\
+A loop that does not close, Theorem~\ref{thm:holonomy} & \tagLean &
+\leanref{EventAlgebra/LoopClosure}{agreed\_\allowbreak{}root\_\allowbreak{}bijective},
+\leanref{EventAlgebra/LoopClosure}{exists\_\allowbreak{}agreed\_\allowbreak{}iff},
+\leanref{EventAlgebra/TreeLoops}{tree\_\allowbreak{}loops\_\allowbreak{}suffice},
+\leanref{EventAlgebra/TreeLoops}{card\_\allowbreak{}non\allowbreak{}Tree}\\
+What repair cannot remove, Corollary~\ref{cor:defects} & \tagLean &
+\leanref{EventAlgebra/LoopClosure}{defect}\\
 Renaming and loops, Theorem~\ref{thm:gauge}(a) & \tagLean &
 \leanref{Screen/HolonomyInterference}{holonomy\_\allowbreak{}rechart\_\allowbreak{}conjugate}\\
-Renaming and loops, Theorem~\ref{thm:gauge}(b) & \tagProved & this paper\\
-Up to hidden details, Theorem~\ref{thm:hidden} & \tagProved & this paper\\
-Records copied across seams; pages independent of the naming of directions, Section~\ref{sec:holonomy} & \tagRecorded &
-\href{\ophrepo/model/candidate_laws/janus/SPEC.md\#installed-response}{installed response}, \href{\ophrepo/model/candidate_laws/janus/check.py}{rotated triples}\\
-The repair law, Section~\ref{sec:repair-law} & \tagModel & \href{\ophrepo/model/candidate_laws/janus/README.md}{overview}, \href{\ophrepo/model/candidate_laws/janus/SPEC.md}{rule and memory}, \href{\ophrepo/model/candidate_laws/janus/law.py}{the law}\\
-One settlement for every order, Theorem~\ref{thm:settlement} & \tagProved &
-\href{\ophrepo/model/candidate_laws/janus/SPEC.md\#settlement}{settlement},
+Renaming and loops, Theorem~\ref{thm:gauge}(b) & \tagLean &
+\leanref{EventAlgebra/LoopClosure}{renaming\_\allowbreak{}of\_\allowbreak{}loops}\\
+Up to hidden details, Theorem~\ref{thm:hidden} & \tagLean &
+\leanref{EventAlgebra/HiddenCopies}{copy\_\allowbreak{}end},
+\leanref{EventAlgebra/HiddenCopies}{reading\_\allowbreak{}end}\\
+The repair law, Sections~\ref{sec:holonomy}, \ref{sec:repair-law} and~\ref{sec:records} & \tagModel & \cite{ophExecutable}\\
+Twelve-port response, Section~\ref{sec:holonomy} & \tagSupplied & \cite{ophExecutable}, \cite{ophGauge}\\
+Settlement, Theorem~\ref{thm:settlement} & \tagLean &
+\leanref{ObserverPatchHolography/PayRule/Stop}{no\_\allowbreak{}infinite\_\allowbreak{}chain},
+\leanref{ObserverPatchHolography/PayRule/Stop}{legal\_\allowbreak{}length\_\allowbreak{}le\_\allowbreak{}bound},
+\leanref{ObserverPatchHolography/PayRule/Settlement}{complete\_\allowbreak{}run\_\allowbreak{}eq},
+\leanref{ObserverPatchHolography/PayRule/Lanes}{history\_\allowbreak{}eq}; (b) also by
 \leanref{ObserverPatchHolography/AbstractRewriting}{newman\_\allowbreak{}unique\_\allowbreak{}nf}\\
-Three orders of ready work; the direct solution; the fixed local order, Section~\ref{sec:repair-law} & \tagRecorded &
-\href{\ophrepo/model/candidate_laws/janus/FIELDS.md}{settlement and comparison}, \href{\ophrepo/model/candidate_laws/janus/DIRECT.md}{direct solution}, \href{\ophrepo/model/candidate_laws/janus/records/schedule.txt}{schedule record}\\
+Competing orders and labels, the registers \(X\), \(Y\), \(Z\) of Section~\ref{sec:repair-law} & \tagLean &
+\leanref{ObserverPatchHolography/PayRule/Labels}{trio\_\allowbreak{}two\_\allowbreak{}orders},
+\leanref{ObserverPatchHolography/PayRule/Labels}{trio\_\allowbreak{}settled\_\allowbreak{}orders}\\
+Records of the rule and of the sketch, Sections~\ref{sec:repair-law} to~\ref{sec:consensus-universe}, each with its run & \tagRecorded & \cite{ophExecutable}\\
 A journal is a ball, Theorem~\ref{thm:journal-ball} & \tagLean &
 \archiveref{Consensus.lean}{\texttt{Journal.known\_iff}},
 \leanref{Geometry/ObserverReceiptShells}{holds\_\allowbreak{}iff\_\allowbreak{}graph\_\allowbreak{}ball},
@@ -1806,7 +1949,18 @@ The order of the journals, Proposition~\ref{prop:receipt-order} & \tagLean &
 \leanref{Geometry/SourceNetLayeredOrder}{layerPrec\_\allowbreak{}iff\_\allowbreak{}reflTransGen}\\
 The least shared order, Theorem~\ref{thm:least-shared-witnessed-order} & \tagLean &
 \leanref{EventAlgebra/ObserverProtocol}{shared\_\allowbreak{}order\_\allowbreak{}least}, \leanref{EventAlgebra/ObserverProtocol}{three\_\allowbreak{}chains\_\allowbreak{}cycle}\\
-One causal order, any clock fits, Section~\ref{sec:consensus-universe} & \tagProved & this paper\\
+One causal order, Corollary~\ref{cor:shared-order} & \tagLean &
+\leanref{Geometry/JournalSharedOrder}{shared\_\allowbreak{}order},
+\leanref{Geometry/JournalSharedOrder}{precedes\_\allowbreak{}iff\_\allowbreak{}journal},
+\leanref{Geometry/JournalSharedOrder}{precedes\_\allowbreak{}least}\\
+No chain returns on the repair law, after Corollary~\ref{cor:shared-order} & \tagLean &
+\leanref{ObserverPatchHolography/PayRule/Contacts}{causal\_\allowbreak{}order\_\allowbreak{}history}\\
+The quotient, Proposition~\ref{prop:quotient} & \tagLean &
+\leanref{ObserverPatchHolography/PayRule/SharedOrder}{consensus\_\allowbreak{}causal\_\allowbreak{}set},
+\leanref{ObserverPatchHolography/PayRule/SharedOrder}{more\_\allowbreak{}observers\_\allowbreak{}order\_\allowbreak{}more},
+\leanref{ObserverPatchHolography/PayRule/SharedOrder}{same\_\allowbreak{}past}\\
+Any clock fits, Proposition~\ref{prop:no-duration} & \tagLean &
+\leanref{ObserverPatchHolography/PayRule/SharedOrder}{any\_\allowbreak{}clock\_\allowbreak{}fits}\\
 Who wrote what, Proposition~\ref{prop:provenance}(a) & \tagLean &
 \leanref{ObserverPatchHolography/Provenance/SemanticEventProvenance}{generatedBeforeEq\_\allowbreak{}isPartialOrder},
 \leanref{ObserverPatchHolography/Provenance/SemanticEventProvenance}{sourceHeight\_\allowbreak{}chain\_\allowbreak{}attained},
@@ -1820,23 +1974,31 @@ Records, Proposition~\ref{prop:records}(a), (b) & \tagLean &
 \leanref{EventAlgebra/NativePublicEventGrammar}{disjoint\_\allowbreak{}union},
 \leanref{EventAlgebra/NativePublicEventGrammar}{same\_\allowbreak{}effect\_\allowbreak{}same\_\allowbreak{}probability},
 \leanref{EventAlgebra/Lueders}{bornWeight\_\allowbreak{}luedersUpdate\_\allowbreak{}self}\\
-Records in the law: exact pages, page probabilities in Lean, Section~\ref{sec:records} & \tagModel &
-\href{\ophrepo/model/candidate_laws/janus/MEASUREMENTS.md\#the-full-page}{the full page}, \href{\ophrepo/model/candidate_laws/janus/Certificate.lean}{page probabilities}\\
-Records under small errors, expectations, Propositions~\ref{prop:records}(c), \ref{prop:relative} & \tagProved & this paper\\
-Distributed runs, Theorem~\ref{thm:distributed} & \tagProved & this paper\\
+Records under small errors, Proposition~\ref{prop:records}(c), the commutator & \tagLean &
+\leanref{EventAlgebra/RecordStability}{near\_\allowbreak{}records\_\allowbreak{}commute}\\
+Records under small errors, Proposition~\ref{prop:records}(c), the probability & \tagLean &
+\leanref{EventAlgebra/RecordProbability}{record\_\allowbreak{}probability\_\allowbreak{}close}\\
+Expectations, Proposition~\ref{prop:relative} & \tagLean &
+\leanref{EventAlgebra/ObserverExpectations}{expect\_\allowbreak{}state},
+\leanref{EventAlgebra/ObserverExpectations}{expect\_\allowbreak{}average},
+\leanref{EventAlgebra/SharedAlgebraUnitary}{shared\_\allowbreak{}unitary}\\
+Distributed runs, Theorem~\ref{thm:distributed} & \tagLean &
+\leanref{EventAlgebra/DistributedRuns}{distributed},
+\leanref{EventAlgebra/DistributedRuns}{two\_\allowbreak{}runs\_\allowbreak{}agree}\\
 Small errors, Theorem~\ref{thm:noisy}(a) for one finite kernel & \tagLean &
 \leanref{ObservableNormalForms/Stochastic}{finite\_\allowbreak{}markov\_\allowbreak{}drift\_\allowbreak{}iteration}\\
-Small errors, Theorem~\ref{thm:noisy}; coarse reading, Theorem~\ref{thm:coarse} & \tagProved & this paper\\
-Journals of the law, the memory test before the seal, Section~\ref{sec:observer-journal} & \tagRecorded &
-\href{\ophrepo/model/candidate_laws/janus/SPEC.md\#observer-versions}{observer versions}, \href{\ophrepo/model/candidate_laws/janus/records/frame_check.txt}{memory test}, \href{\ophrepo/model/candidate_laws/janus/records/books.json}{saved books}\\
-The causal order on the law, Section~\ref{sec:consensus-universe} & \tagRecorded &
-\href{\ophrepo/model/candidate_laws/janus/FIELDS.md\#consensus-order}{consensus order}\\
-The chain on the repair law, Table~\ref{tab:chain} & \tagRecorded, \tagModel &
-\href{\ophrepo/model/candidate_laws/janus/SCORECARD.md}{scorecard}, \cite{ophRepairLaw}\\
+Small errors, Theorem~\ref{thm:noisy}, for the expectations & \tagLean &
+\leanref{EventAlgebra/NoisyBlocks}{block\_\allowbreak{}iterate},
+\leanref{EventAlgebra/NoisyBlocks}{noisy\_\allowbreak{}eventually},
+\leanref{EventAlgebra/NoisyBlocks}{two\_\allowbreak{}runs\_\allowbreak{}close}\\
+Coarse reading, Theorem~\ref{thm:coarse} & \tagLean &
+\leanref{EventAlgebra/DistributedRuns}{coarse}\\
 \bottomrule
 \end{longtable}}
 
+{\footnotesize\renewcommand{\Needspace}[1]{\needspace{5\baselineskip}}
 \begin{thebibliography}{99}
+\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
 
 \bibitem{churchrosser1936}
 A.~Church and J.~B.~Rosser,
@@ -2038,11 +2200,12 @@ Pragma Research,
 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography}
 
-\bibitem{ophRepairLaw}
-Observer Patch Holography repository,
-\emph{The repair law: specification, runs and observer records},
-2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/janus}
+\bibitem{bondlevine2013}
+B.~Bond and L.~Levine,
+\emph{Abelian networks I. Foundations and examples},
+SIAM J.\ Discrete Math.\ \textbf{30}, 856--874 (2016),
+\href{https://doi.org/10.1137/15M1030984}{doi:10.1137/15M1030984};
+\href{https://arxiv.org/abs/1309.3445}{arXiv:1309.3445}.
 
 \bibitem{noyesmcgoveran1989}
 H.~P.~Noyes and D.~McGoveran, ``An essay on discrete foundations for physics,'' \emph{Physics Essays} \textbf{2}
@@ -2070,6 +2233,7 @@ M.~Manthey, ``Distributed computation as hierarchy,'' arXiv:cs/9809019 (1998).
 This research project used research-grade commercial models, including
 Anthropic's Fable and OpenAI's GPT-6 Astra, for research support, software
 development, editing, and synthesis. The authors are responsible for the
-paper's claims, methods, and final text.
+paper's claims, methods, and final text.\par
+}
 
 \end{document}

@@ -157,28 +157,45 @@ lists it and says where the checked statement is narrower than ours.
 Section~\ref{sec:related} says which parts are classical.
 
 \paragraph{Why Observer Patch Holography uses these results.}
-In the executable model of Observer Patch Holography~\cite{ophExecutable} the
-repair law~\cite{ophRepairLaw} puts one observer on each triangular cell of
-a fixed sphere. The final law, the one that unifies the theory and discharges all
-premises, has not been found, and we are searching for it. Each observer answers each of
-its three neighbours once, seals the replies with their receipts and then keeps a journal
-in versions, and each further version adds the seals that its neighbours held at the
-version before. The first readings are the observation, and the settled journals are the
-consistent states. The consensus
+In the executable model of Observer Patch Holography~\cite{ophExecutable} the repair law
+puts one observer on each triangular cell of a holographic screen, a fixed sphere. A cell
+that holds more than one unit pays one through the gateway its hand shows, moves the hand
+to the next of its three gateways and hands over its records, and no record is revised.
+An opening names the funding, the hands and the collectors, cells that keep what they
+receive.
+Take a state to be an opening together with the payments made from it, the opening as the
+observation, and the states with no payment due as the consistent ones. With a finite
+stock and a path from every cell to a collector every sequence of payments ends, and the
+final stocks, the final hands and the number of payments through every gateway are the
+same for every order of work (the theorems \emph{The payments end} and \emph{The same
+counts for every order of work} of the executable-model paper~\cite{ophExecutable}).
+\tagProved\ This is condition~(b) of Theorem~\ref{thm:cross-source-modulo} for the
+equivalence that compares stocks, hands and gateway counts. Under the law's own rule of
+service, with its supplied priorities, every permutation of the independent senders and of
+the independent receivers gives the same books as well (its theorem \emph{One history under
+the lane rule}), which is the condition with equality for those orders; under an arbitrary
+legal order only the counts agree. \tagProved\ For journals kept in versions on any graph of
+contacts, where each further version adds what the neighbours held at the version
+before, the consensus
 paper~\cite{ophConsensusProtocol} proves in its theorem \emph{A journal is a ball}
 that version \(r\) holds exactly the cells within \(r\) contacts, and in its theorem
 \emph{One set of settled journals} that each publication lowers a count by one, that
 two publications commute, and that the settled journals are the same for every order
-of work. This is Theorem~\ref{thm:cross-source-modulo} with equality, reached by the
-count of Section~\ref{sec:settling}. On the repair law two ready moves commute and a
-count of remaining moves falls with each of them, so by Newman's lemma every order of
-work gives the same replies, receipts, seals and journals, and its collection at version
-\(4+r\) holds every seal within \(r\) contacts~\cite{ophRepairLaw}. \tagModel\ Its screens of
-\(20\) and \(80\) cells settle to the same journals in three orders of ready
-work~\cite{ophRepairLaw}. \tagRecorded\ This discharges the settlement premise of OPH on
-those screens (row OPH-01 of the law's scorecard, Partial: the memory of the earliest
-versions is open research). A version counts contacts. Elapsed time is a calibrated reading of an observer's own clock, which these
-theorems do not supply.
+of work. There the first readings are the observation, and the statement is
+Theorem~\ref{thm:cross-source-modulo} with equality, reached by the count of
+Section~\ref{sec:settling}. A version counts contacts. Elapsed time is a calibrated
+reading of an observer's own clock, which these theorems do not supply.
+
+\paragraph{Where the executable model enters.}
+The repair law is the reference candidate in the search for the unifying repair law, and
+the final law has not been found~\cite{ophExecutable}. By the three theorems above every
+order of work ends with the same stocks, hands and gateway counts, and under the lane rule
+with the same books. \tagProved\ In the rule alone, on the
+complete sphere of \(20\) cells from its standard opening, all \(3{,}070\) debits match
+their credits. \tagRecorded[R1]\ The opening and the priority among payments that arrive
+together are supplied. \tagSupplied\ Agreement on all overlaps of patches and under
+refinement is open. \tagOpen\ For refinement Theorem~\ref{thm:limit} asks for a
+coarsening between neighbouring sizes of the screen whose errors have a finite sum.
 
 \paragraph{What becomes natural.}
 A familiar picture of physics starts with a state of the world that exists before
@@ -1317,7 +1334,8 @@ edge, so by (b) every order flips exactly \(L\).
 
 On a path of four vertices the word \(0010\) settles at \(0000\) or at \(0011\),
 depending on the order. On the graph of the twenty triangular faces of an icosahedron,
-each joined to its three neighbours, \(133{,}630\) of the \(2^{20}\) words are settled,
+each joined to its three neighbours, an exhaustive count of all \(2^{20}\) words
+(\coderef{consensus/ballot_icosahedron.py}{script}) finds \(133{,}630\) settled words,
 and two of them are unanimous. \(474{,}412\) words can settle in more than one way.
 The graph has \(5{,}828\) independent sets and an odd cycle, so exactly \(11{,}656\)
 words reach a unanimous word under some order, and \(7{,}736\) under every fair order.
@@ -1659,7 +1677,9 @@ Step & Kind & Source\\
 \bottomrule
 \endfoot
 Journals of the observers, Section~\ref{sec:intro} & \tagLean & \leanref{Geometry/ObserverReceiptShells}{holds\_\allowbreak iff\_\allowbreak graph\_\allowbreak ball}\\
-Journals of the repair law, Section~\ref{sec:intro} & \tagRecorded & \href{\ophrepo/model/candidate_laws/janus/SPEC.md}{settlement}, \cite{ophRepairLaw}\\
+Settlement of the repair law, Section~\ref{sec:intro} & \tagProved & the executable-model paper~\cite{ophExecutable}, theorems \emph{The payments end}, \emph{The same counts for every order of work}, \emph{One history under the lane rule}\\
+Matched debits and credits, Section~\ref{sec:intro} & \tagRecorded[R1] & the executable-model paper~\cite{ophExecutable}: the rule alone, complete sphere of \(20\) cells, standard opening\\
+Opening and priority, Section~\ref{sec:intro} & \tagSupplied & the executable-model paper~\cite{ophExecutable}: the opening fixes funding, hands and collectors, and the priority fixes which cell writes a record first. A priority that the cells' own records fix, or a proof that a reading is the same under every priority, would replace the second\\
 What you see settles what you get, Theorem~\ref{thm:cross-source-modulo} & \tagLean & \leanref{ObservableNormalForms/ObserverConfluence}{boundaryIdentifiesModulo\_\allowbreak iff\_\allowbreak observerEndpointUniqueModulo}\\
 None, one or many, Corollary~\ref{cor:empty-singleton} & \tagLean & \leanref{ObservableNormalForms/Exact}{empty\_\allowbreak fiber\_\allowbreak no\_\allowbreak reachable\_\allowbreak normalForm}, \leanref{ObservableNormalForms/Exact}{singleton\_\allowbreak fiber\_\allowbreak forces\_\allowbreak normalForm}, \leanref{ObservableNormalForms/Exact}{singleton\_\allowbreak fiber\_\allowbreak weakNormalization\_\allowbreak confluent}\\
 The solver, Proposition~\ref{thm:universal} & \tagLean & \leanref{ObservableNormalForms/Exact}{observableDetermined\_\allowbreak iff\_\allowbreak unique\_\allowbreak partialNormalizer}\\
@@ -1691,7 +1711,7 @@ Federations of repairs, Theorem~\ref{thm:federation}(a) & \tagLean & \leanref{Co
 Federations of repairs, Theorem~\ref{thm:federation}(b), (c) & \tagLean & \leanref{Computation/FixedFederationComplexity}{fixedProgram\_\allowbreak acceptedSteps\_\allowbreak triangle}, \leanref{Computation/FixedFederationExecutionExamples}{negComb\_\allowbreak size\_\allowbreak lowerSteps\_\allowbreak identity}, \leanref{Computation/FixedFederationFanoutControl}{canonicalAcceptedSteps\_\allowbreak lt\_\allowbreak pow}, \leanref{Computation/FixedFederationFanoutControl}{fanoutChain\_\allowbreak exceeds\_\allowbreak triangle}\\
 Federations of repairs, Theorem~\ref{thm:federation}(d) & \tagLean & \leanref{Computation/FixedFederationExecution}{fixedRoundRobin\_\allowbreak output\_\allowbreak after\_\allowbreak one\_\allowbreak cycle}, \leanref{Computation/FixedFederationExecutionExamples}{weakFair\_\allowbreak no\_\allowbreak uniform\_\allowbreak attempt\_\allowbreak bound}, \leanref{Computation/FixedFederationComplexity}{fixedProgram\_\allowbreak nodeBoundedWaste\_\allowbreak triangle}\\
 Corollary~\ref{cor:silent-quotient}, Proposition~\ref{lem:moduli}(c), Corollaries~\ref{cor:probabilistic} and~\ref{cor:model-perturbation}, Theorems~\ref{thm:uniform-family}, \ref{thm:product-calculus} (products), \ref{thm:limit}, \ref{thm:inverse-limit}, \ref{thm:equivariant-section}, \ref{thm:ballot}, \ref{thm:oph-cumulative-attempt-capacity}(d) for every \(w\), \ref{thm:functional-lipschitz}, \ref{thm:linear-certificate}, \ref{thm:complexity}, Corollaries~\ref{cor:fair-one}, \ref{cor:certified-solver} and~\ref{cor:observability}, Example~\ref{ex:rule90} & \tagProved & this paper\\
-Counts of the ballot on the icosahedron, Section~\ref{sec:settling} & \tagModel & exhaustive enumeration of the \(2^{20}\) words\\
+Counts of the ballot on the icosahedron, Section~\ref{sec:settling} & \tagModel & exhaustive enumeration of the \(2^{20}\) words, \coderef{consensus/ballot_icosahedron.py}{script}\\
 \end{longtable}}
 
 \noindent The Lean proofs are checked in the public repository~\cite{ophrepository}.

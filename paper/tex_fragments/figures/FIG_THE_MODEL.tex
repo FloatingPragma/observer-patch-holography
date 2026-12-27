@@ -1,6 +1,6 @@
 % Figure: the model at a glance. Shared by every paper that inputs tex_fragments/THE_MODEL.tex.
-% (a) one cell with twelve ports and three gateways; (b) one exchange of the repair law: request, two signs, decision;
-% (c) contact balls: what an observer has heard after one, two and three rounds.
+% (a) one cell with twelve ports and three gateways; (b) one payment of the repair law: a unit, the records with it,
+% a debit and a credit. Third panel: contact balls, what an observer has heard after one, two and three rounds.
 \begin{tikzpicture}[x=1cm,y=1cm,
   mo home/.style={circle, draw=black!65, fill=white, line width=0.55pt, inner sep=0pt,
     minimum size=5.2mm, font=\scriptsize\bfseries},
@@ -27,20 +27,21 @@
 \end{scope}
 % (b)
 \begin{scope}[shift={(2.75,0)}]
-  \node[mo home, minimum size=6mm] (Q) at (0,1.45) {};
-  \node[mo single, minimum size=6mm] (H) at (4.3,1.45) {};
-  \node[oph label, anchor=south] at (0,1.78) {neighbour};
-  \node[oph label, anchor=south] at (4.3,1.78) {home: \(p\), pole \(u\)};
-  \draw[black!35, line width=0.5pt] (Q.south)--(0,-1.25);
-  \draw[black!35, line width=0.5pt] (H.south)--(4.3,-1.25);
+  \node[mo single, minimum size=6mm] (H) at (0,1.45) {};
+  \node[mo home, minimum size=6mm] (Q) at (4.3,1.45) {};
+  \node[oph label, anchor=south] at (0,1.78) {home: stock \(s>1\), hand};
+  \node[oph label, anchor=south] at (4.3,1.78) {neighbour};
+  \draw[black!35, line width=0.5pt] (H.south)--(0,-1.25);
+  \draw[black!35, line width=0.5pt] (Q.south)--(4.3,-1.25);
   \draw[oph arrow=ophnative] (0,0.75)--(4.3,0.75);
-  \node[oph label, anchor=south] at (2.15,0.77) {asks for \(q\)};
-  \draw[oph arrow=ophnative] (4.3,0.0)--(0,0.0);
-  \node[oph label, anchor=south] at (2.15,0.02) {\(x=\operatorname{sign}(p\cdot u)\),\ \(y=\operatorname{sign}(q\cdot u)\)};
-  \draw[oph arrow=ophdeclared] (0,-0.75)--(4.3,-0.75);
-  \node[oph label, anchor=south] at (2.15,-0.73) {\(w=xy\): \(+\) confirms, \(-\) reverses};
-  \node[oph label, anchor=north, text=ophdeclared!80!black] at (4.3,-1.28) {\(p\leftarrow wq\)};
-  \node[mo cap] at (2.15,-1.95) {(b) one contact:\\two signs, one decision};
+  \node[oph label, anchor=south] at (2.15,0.77) {one unit through the hand's gateway};
+  \draw[oph arrow=ophnative] (0,0.0)--(4.3,0.0);
+  \node[oph label, anchor=south] at (2.15,0.02) {with it: the records the payer holds};
+  \draw[black!30, line width=0.4pt, dash pattern=on 2pt off 2pt] (0,-0.75)--(4.3,-0.75);
+  \node[oph label, anchor=south] at (2.15,-0.73) {one contact, named in both journals};
+  \node[oph label, anchor=north, text=ophdeclared!80!black] at (0,-1.28) {debit, hand moves on};
+  \node[oph label, anchor=north, text=ophdeclared!80!black] at (4.3,-1.28) {credit, clock ticks};
+  \node[mo cap] at (2.15,-1.95) {(b) one payment:\\one unit, the records with it};
 \end{scope}
 % (c)
 \begin{scope}[shift={(10.75,0)}]

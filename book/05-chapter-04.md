@@ -54,7 +54,7 @@ Do that systematically and you get the tool. Start with a collection of things. 
 
 Twelve bundles come out of the clock. One of them contains 3 and 15 and 27 and 39. That bundle is what "three o'clock" names. There is no such thing as the true underlying number that three o'clock secretly is. There is a bundle, and 3 and 15 are two ways of writing it down.
 
-Which brings the two friends back. Alice's record and Bob's record differ. Where they differ by something a permitted relabeling accounts for, they are two ways of writing down one thing, in the same sense that 3 and 15 are. Where they differ by more than that, the leftover is real. Either a repair moves somebody's records, or, as chapter six will find, the leftover is a fact that no repair can move.
+Which brings the two friends back. Alice's record and Bob's record differ. Where they differ by something a permitted relabeling accounts for, they are two ways of writing down one thing, in the same sense that 3 and 15 are. Where they differ by more than that, the leftover is real. Either a repair removes it, or, as chapter six will find, the leftover is a fact that no repair can move.
 
 Everything hangs on the word permitted. The clock's rule is not a free choice made for convenience. If you declared that any two numbers count as the same you would get one bundle, which forgets everything, and a clock that says the same thing at every moment. The permitted relabelings are exactly the ones that no measurement made inside the system can detect, and no others. Working out which those are is a large part of the job of physics.
 

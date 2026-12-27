@@ -6,6 +6,9 @@ Canonical runners:
 
 - `export_verified_tree_packet_net.py`: exports the verified tree packet-net repair domain.
 - `reference_architecture_benchmark_suite.py`: runs the fixed-cutoff Z2/S3 reference-architecture benchmark suite for issue #237.
+- `ballot_icosahedron.py`: counts, over all \(2^{20}\) words on the face graph of an icosahedron, the settled words,
+  the words with more than one settled word, the independent sets and the words that reach a unanimous word under some
+  order and under every fair order, the counts that the paper on observable normal forms states for its ballot.
 - `verify_issue_517_proof_obligations.py`: recomputes the finite
   conflict-component, prepared-acceptance/lock BFT, refinement-modulus,
   \(\ell^p\), and
