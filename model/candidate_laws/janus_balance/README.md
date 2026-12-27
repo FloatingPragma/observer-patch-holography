@@ -16,6 +16,28 @@ The [three-neighbour test](TRIVALENT.md) rules out putting the same log coeffici
 
 The [five-home comparison](FIVE.md) prepares four equal contact terms by sending two reports before the probes. The [memory bound](MEMORY.md) explains why independent contact sources alone must fail here, even with arbitrarily many private alternatives.
 
+The [arithmetic test](RATES.md) shows where an exact five-home preparation needs more than ordinary sharp signs. Changing the contact strengths allows an explicit construction from the private pole draw and fair choices.
+
+The [joint step test](JOINT_STEP.md) asks both neighbours to choose their settings after the preparation. A single port pair separates the coherent prediction from independent responses once the three axial comparisons are fixed.
+
+The [conditional test](STEERING.md) starts with three actual comparisons and checks whether the missing probability could follow both the local answer table and the conditional single-home rule. The bounds separate on 80 homes.
+
+The [return test](RETURN.md) distinguishes two explanations of the same sequence of signs. A single fixed bias can account for the proposed sign sequence at every length. A return based only on that bias fails on the 80-home books. The proposed extension needs a growing memory for exact returns.
+
+The [fresh test](FRESH.md) passes on the original axis and fails on a face of three directions. The two measured parameters lie in a range where [one fixed boost](CONE.md) and the proper turns would select a round cone. The ordinary signed reset cannot supply that action.
+
+The [alternating variant](alternating/README.md) changes the memory on a matched contact. Its fresh face score exceeds the reset bound. The two directions need different updates to preserve the specified comparisons on a qubit. A static choice of orientation for each home [fails on the pentagons](alternating/PROOF.md).
+
+In [two local return sequences](alternating/ECHO.md), changing which native directions are compared gives two incommensurate angles. Fewer than one in a hundred starts survives two cycles. A [recovery bound](alternating/RECOVERY.md) limits what three parallel comparisons can protect.
+
+A [different choice of reports](alternating/WAIT.md) retains every contact. Two terminal answers per contact recover a distribution of shared advances, with an exact limit on how many count classes they can distinguish.
+
+Can the same contact record both the weak sign and the clock flag before the partner asks? A [late choice](alternating/FORK.md) rules out that shortcut at full strength. With one bounded response the best simultaneous strengths lie on a circle. The [joint rule](alternating/fork.py) reaches it.
+
+On [all three gateways](alternating/ROUTED.md) a full report gives an [average active count](alternating/STOP.md) under a choice of when to ask. [Sharing a pulse](alternating/PAIRED.md) preserves two comparisons across sharp resets and changes fresh joint readings through the choice of questions.
+
+A [measured source](alternating/DRIVEN.md) can change a later reply at a fixed port. On new bookings the [closed loops](alternating/FRAMES.md) exclude a calibrated family of separate frames at the sending and receiving homes. A detector calibrated separately per contact gives identical probabilities.
+
 ## 1 · What changes at the home
 
 A peer asks a question. Inside the home a private draw chooses one of six axes and assigns one outlet for each sign. The home compares its retained direction once with that axis. It uses the matching outlet, reports two signs on the selected port and receives their product from the peer. Neither the unselected label nor the private axis travels. The home keeps the signed port as its next input. Its journal retains every earlier answer.
