@@ -6,7 +6,7 @@ import { incoming, sharing } from "./sharing.mjs";
 import { probes } from "./repair/walk.mjs";
 
 const [root, rule, level = '1'] = process.argv.slice(2);
-const coupled = rule === "echo" || rule === "relay";
+const coupled = ["echo", "relay", "agreement"].includes(rule);
 assert(coupled || ["scatter", "fixed", "reset", "routed", "alternating"].includes(rule));
 let instructions = "";
 for await (const chunk of process.stdin) instructions += chunk;
@@ -18,12 +18,16 @@ const negatives = series.every(([, marks]) => marks === null) ? null : [];
 const service = sharing(coupled ? "alternating" : rule, negatives);
 if (coupled) {
   service.route = (heard, back, latest, older) => {
-    let count = rule === "echo" && latest !== older ? 1 : 0;
+    let turns = 0, negatives = 0;
     for (let i = 0; i < heard.length; i++) {
-      if (heard[i][0] < 0) count++;
-      if (incoming(heard[i], back[i]) < 0) count++;
+      if (heard[i][0] < 0) turns++;
+      if (incoming(heard[i], back[i]) < 0) negatives++;
     }
-    return count % 2 ? -1 : 1;
+    if (rule === "agreement") {
+      return (turns % 3 || negatives % 2) ? -older : older;
+    }
+    const change = rule === "echo" && latest !== older;
+    return (turns + negatives + Number(change)) % 2 ? -1 : 1;
   };
 }
 const signVote = coupled || rule === "routed" || rule === "alternating";

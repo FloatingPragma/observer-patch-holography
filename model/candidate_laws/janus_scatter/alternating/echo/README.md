@@ -6,6 +6,8 @@ The extra memory helps on the wider comparison. Each reader identifies 321 of 48
 
 [Plan](PLAN.md) · [Local service](../../law.py) · [Forecast](forecast.py) · [Releases](results.json) · [Checks](test_echo.py) · [Two reconstructions from ordinary records](CHART.md)
 
+The [first response test](RANGE.md) compares Echo with a nonlinear control, Agreement. The latter recovers a reciprocal contact count across all tested launches at a cost in erasure recovery.
+
 ## 1 · What information must survive?
 
 Retain the [tag rule](../COST.md), page comparisons, copying and coverage stop. Replace only the choice of turn $\delta$ that assigns the comparison pages to contacts. The old majority depended on the author's own preceding second masks. Ask instead whether an author can reconstruct one missing incoming sign or neighbour turn if all the others, its own memory and the resulting turn are known. Also require recovery of the older own turn from the later two and those same inputs. A uniform turn in the absence of occupied inputs must persist for either initial orientation.

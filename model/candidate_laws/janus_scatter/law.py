@@ -47,7 +47,7 @@ def settle(level, seed, rule="scatter", mark=-2, order=0, *, negatives=None):
         negatives = () if mark == -1 else (mark,)
     if rule == "free":
         return turn.settle(level, seed, order=order)
-    coupled = rule in ("echo", "relay")
+    coupled = rule in ("echo", "relay", "agreement")
     if not coupled and rule not in ("scatter", "fixed", "reset", "routed", "alternating"):
         raise ValueError("Invalid rule")
     near = network.levels()[level][0].across.tolist()
@@ -82,11 +82,15 @@ def settle(level, seed, rule="scatter", mark=-2, order=0, *, negatives=None):
         incoming = [turn.active(word, k) for word, k in back]
         ps = [turn.direction(page) for page in incoming]
         if coupled:
-            delta = prod(u)*prod(word[0] or 1 for word, _ in back)
-            if rule == "echo":
-                latest = old[0] or 1
-                delta *= older.get(h, 1)*latest
-                older[h] = latest
+            turns = [word[0] or 1 for word, _ in back]
+            latest, prior = old[0] or 1, older.get(h, 1)
+            older[h] = latest
+            if rule == "agreement":
+                delta = prior if len(set(turns)) == 1 and prod(u) > 0 else -prior
+            else:
+                delta = prod(u)*prod(turns)
+                if rule == "echo":
+                    delta *= prior*latest
             pairs = walk.pairs(level, h, neighbours, delta, ps, v, rng, tags)
             return (delta, *(page for pair in pairs for page in pair))
         if r > 1:
