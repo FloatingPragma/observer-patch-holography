@@ -40,6 +40,10 @@ Each group's first six readings per home give 720 different patterns over those 
 
 What if either turn is possible at each passage? Even with the whole first six receipts there are at least 64 possible continuations. At each of the six remaining turns the two contacts differ. The first different turn changes the address sequence. No prefix chooses among them without a restriction on the service.
 
+## Can they see motion without the pulse signs?
+
+In a [second experiment](DIRECTIONS.md) each group sees only the directions of incoming and fresh replies. With 256 repeated releases per preparation, both groups predict the six remaining addresses for both initial tags at home 0 and for the control. A single release has a different limit. Even disclosing the later routes as well, the success probability for a uniformly unknown alternating launch is at most 0.661 when openings and the first comparison are withheld.
+
 ## How much information can be missing?
 
 A follow-up [finite check](test_alternating.py) compares every two distinct possibilities within each group. Count the home and receipt positions where their bits differ. The two groups have the same minimum separation.
