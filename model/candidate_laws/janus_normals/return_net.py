@@ -27,7 +27,7 @@ def paired_service(own, incoming, origin, q, pole, hand):
 
 
 def settle(level, seed, hand, order=0, *, service=paired_service, prepare=law.preparation,
-           challenge=None, advance=None):
+           challenge=None, advance=None, terminal=None):
     if not __debug__ or level not in (0, 1) or hand not in (-1, 0, 1) or order not in (0, 1, 2):
         raise ValueError("Check level, hand, order and enabled assertions")
     near = network.levels()[level][0].across.tolist()
@@ -70,7 +70,9 @@ def settle(level, seed, hand, order=0, *, service=paired_service, prepare=law.pr
             request = q = challenge.last_request(h, j, q)
         else:
             request, _ = send(level, j, h, (q, 1))
-        if challenge is not None and k == 1 and incoming is not None:
+        if terminal is not None and k == 2:
+            x, y, pole = terminal(h, own[h], incoming, request, pole)
+        elif challenge is not None and k == 1 and incoming is not None:
             if challenge.positive_tags and (incoming.y != 1 or own[h][0].y != 1):
                 raise ValueError("Challenge requires two positive initial tags")
             x, y = challenge.read(h, incoming, request, pole)
