@@ -92,7 +92,59 @@ def test_receipts():
             assert row["error"]*54 > 16000*725
 
 
+def estimate(values, h):
+    d1, d2, lo, hi = values
+    d = d1+d2
+    if h == 28:
+        source = sp.Rational(15, 2)*d-13*lo+2*hi
+        total = 75*d+138*(lo+hi)
+    else:
+        source = -d+3*hi
+        total = 777*d-564*(lo+hi)
+    return source, (total+31*source)/sp.Integer(100)
+
+
+def test_separate_payers():
+    g = green()
+    for h, peers, weights, residual, corrected in [
+            (28, [15, 35], [750, -1300, 200], 4691, 417470),
+            (31, [18, 36], [-100, 0, 300], sp.Rational(1391, 2), 480643)]:
+        response = sp.Matrix([[2*g[h, k], g[peers[0], k], g[peers[1], k]] for k in (0, 2, 36)])
+        assert list(100*response.inv()[:, 2]) == weights
+        assert g[37, [h, *peers]]*40 == g[0, [h, *peers]]*19
+        signal = {(h, i): weights[0] for i in peers}
+        signal.update({(i, h): w for i, w in zip(peers, weights[1:], strict=True)})
+        _, error = certificate(g, signal)
+        assert error*120 == residual*100
+        combined = {k: v+sp.Rational(31, 100)*signal[k] for k, v in WEIGHTS[h].items()}
+        potential, error = certificate(g, combined)
+        assert error*240 == corrected
+        assert potential[0] == potential[2] == potential[36] == 100
+        assert potential[37] == sp.Rational(95, 2)
+        assert min(potential.values()) == 0
+
+    trials = [json.loads(line) for line in (HERE/"mixtures.jsonl").read_text().splitlines()]
+    assert len(trials) == 10
+    for row in trials:
+        left, right = [estimate(p["values"], h) for h, p in zip((28, 31), row["pair"], strict=True)]
+        if row["site"] == 36:
+            amount = row["count"]
+            total = row["a"]+row["b"]+amount
+            assert abs(left[0]-amount) < 40 and abs(right[0]-amount) < 6
+            assert abs(left[1]-total) < 18 and abs(right[1]-total) < 21
+        elif row["site"] == 15:
+            assert abs(left[1]-right[1]) > 20000
+    for seed in [1541, 1542]:
+        baseline, blind = [r for r in trials if r["seed"] == seed and r["site"] == 37]
+        assert baseline["a"] == 30780 and blind["count"] == 64800
+        assert [baseline["witness"], blind["witness"]] == [22230, 63540]
+        for x, y in zip(baseline["pair"], blind["pair"], strict=True):
+            assert x["values"] == y["values"]
+            assert x["digest"] != y["digest"]
+
+
 @pytest.mark.skipif(not os.environ.get("OPH_LEVEL_REPLAY"), reason="Pinned level-indexed files required")
-def test_full_replay():
-    output = subprocess.check_output(["node", str(HERE/"read.mjs"), os.environ["OPH_LEVEL_REPLAY"]])
-    assert output.decode().splitlines() == (HERE/"counts.jsonl").read_text().splitlines()
+@pytest.mark.parametrize("script,receipt", [("read", "counts"), ("mixtures", "mixtures")])
+def test_full_replay(script, receipt):
+    output = subprocess.check_output(["node", str(HERE/f"{script}.mjs"), os.environ["OPH_LEVEL_REPLAY"]])
+    assert output.decode().splitlines() == (HERE/f"{receipt}.jsonl").read_text().splitlines()

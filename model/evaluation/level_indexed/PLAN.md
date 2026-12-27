@@ -55,3 +55,23 @@ different credit counts at a third observer, 30 (22,230 versus 63,540).
 Check separately whether the ordered words distinguish the two.
 This is a test of the retained information and calibration on the same
 law. It supplies no duration.
+
+## How many readers suffice without a source list?
+
+In the preceding tests the totals at 28 and 31 missed the change from
+0 to 37. Drop the source restriction entirely. Read the six payments
+to the collector separately, or take six receipts from those payers,
+one on each of their lower numbered working contacts or one on each
+of their higher numbered contacts. Predict exact total funding for the
+first panel and error at most six units for either of the other panels.
+Compare partial counts on each matched payer rather than inventing a
+simultaneous slice.
+
+For each of 32 through 37, compare a release of 19,440 there against
+6,480 at each of its two working neighbours. Predict identical terminal
+door counts at all 35 other registers. Retain the ordered words as a
+separate test. This is a lower bound for readers of totals.
+
+Use both cleared openings. Also release (i+1)² + 7 units at every
+working register i simultaneously and test the three panels. Check
+the witnesses on the actual payment opcodes.
