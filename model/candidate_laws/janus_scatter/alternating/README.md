@@ -42,7 +42,7 @@ What if either turn is possible at each passage? Even with the whole first six r
 
 ## Can they see motion without the pulse signs?
 
-In a [second experiment](DIRECTIONS.md) each group sees only the directions of incoming and fresh replies. With 256 repeated releases per preparation, both groups predict the six remaining addresses for both initial tags at home 0 and for the control. A single release has a different limit. Even disclosing the later routes as well, the success probability for a uniformly unknown alternating launch is at most 0.661 when openings and the first comparison are withheld.
+In a [second experiment](DIRECTIONS.md) each group sees only the directions of incoming and fresh replies. With 256 repeated releases per preparation, both groups identify all six withheld addresses for both initial tags at home 0 and for the control. The last directional input comes from entry 7. It lets the groups identify the arrival at that entry and predict the next five. A single release has a different limit. Even disclosing the later routes as well, the success probability for a uniformly unknown alternating launch is at most 0.661 when openings and the first comparison are withheld.
 
 ## How much information can be missing?
 

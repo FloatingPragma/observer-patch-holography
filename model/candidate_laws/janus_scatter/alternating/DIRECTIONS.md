@@ -47,7 +47,7 @@ Under either hypothesis the chance of a wrong sign or an exact tie is at most th
 
 At outgoing address 14 prepare one negative, arriving at home 0 on slot 0. Use the [planned three batches](DIRECTIONS_PLAN.md). Each uses 256 new bookings, selecting the first opening verdict with the required initial tag in each reserved interval. Repetition means the same launch on distinct spheres. No home watches an extra 256 passes of its own sphere.
 
-The [groups](../panels.py) of 40 homes take their own directional estimates of arrivals 1 through 6 from entries 2 through 7. The [path reader](reader.py) considers all 720 possibilities. Each group separately predicts the six remaining incoming addresses. Entries 8 through 11 provide additional checks on arrival locations 7 through 10. The eventual sign records at the addressees check all forecasts including receipts 11 and 12. Neither last receipt has a later directional response in this book.
+The [groups](../panels.py) of 40 homes take their own directional estimates of arrivals 1 through 6 from entries 2 through 7. The [path reader](reader.py) considers all 720 possibilities. Each group separately identifies the address at receipt 7 and predicts the five addresses at receipts 8 through 12. The sign readings at all six addresses are withheld. Entries 8 through 11 provide additional checks on arrival locations 7 through 10. The sign records at the addressees check all six addresses including receipts 11 and 12. Neither last receipt has a later directional response in this book.
 
 | Turn | Opening tag | Homes predicted at receipts 7–12 | Smallest signed log lead | Receipt and home |
 | --- | ---: | --- | ---: | --- |

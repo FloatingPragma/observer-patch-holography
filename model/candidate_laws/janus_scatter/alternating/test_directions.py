@@ -67,8 +67,10 @@ def test_path_reader():
         assert row["matches"] == [True, True] and all(row["located"])
         assert row["weakest"][0] > 0 and row["errors"] == 0 and row["reversed_errors"] == 800
         sums = [[1 if h in site else -1 for h in range(80)] for site in row["positive"]]
-        answers, _ = directions.interpret(tables, groups, sums)
+        # Entries 2–7 suffice. The four later direction scores only check the result.
+        answers, _ = directions.interpret(tables, groups, sums[:6])
         assert all(x["suffix"] == {path[6:]} for x in answers)
+        assert directions.interpret(tables, groups, sums)[0] == answers
         sums[0][0] = 0
         with pytest.raises(ValueError):
             directions.interpret(tables, groups, sums)

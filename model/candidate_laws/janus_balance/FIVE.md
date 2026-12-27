@@ -54,7 +54,7 @@ In the cut runs the reported signs, averaged over histories, choose fair indepen
 
 ## 2b · What the homes can compare
 
-Each home answers on page 7. On page 8 each flank forwards the end answer times its outer parity. From these reports, its two inner parities and the three interior replies, home 12 returns one to three signed products on pages 9 through 11. Homes 4 and 15 independently read those products on delivery. Both copies agree with the audit from the five original probes. The same comparisons used 14 other disjoint paths. The page labels specify order, without a clock conversion.
+Each home answers on page 7. On page 8 each flank forwards the end answer times its outer parity. From these reports, its two inner parities and the three interior replies, home 12 returns one to three signed products on pages 9 through 11. Homes 4 and 15 independently read the signs on delivery. To identify the products they use the [five scheduled settings](five_trial.py). For example, XXX and YXX both give the centre tag X. Both copies agree with the audit from the five original probes. The same comparisons used 14 other disjoint paths. The page labels specify order, without a clock conversion.
 
 | Comparison | Prediction | Ordinary | Cut prediction | Cut |
 | --- | ---: | ---: | ---: | ---: |
