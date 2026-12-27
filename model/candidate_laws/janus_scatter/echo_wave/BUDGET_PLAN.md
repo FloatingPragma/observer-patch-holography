@@ -1,0 +1,13 @@
+# Can a count of transmitted signs close an information budget?
+
+**Janus Scatter · echo experiment · 2a and 2b.** Test an information budget at a contact using a second instrument for transmission. The unit is a sign, with no conversion to proper area. The final law remains open.
+
+Use 1,024 new openings starting at 54400000 on 20 homes. Run the ordinary corrected reversal and the positive return control to settlement in Python and the Collider. Score every home at its first transfer, even when the steering slot falls back to zero. Use no other opening or appointment.
+
+Call the slot zero neighbour inside and the other two outside. The reader keeps the incoming sign on slot zero, the two sharp departures on slots one and two, and the action (reflection or either turn). The second reader also keeps the outward second sign at the steering slot. A turn crosses the cut once from inside to outside. Predict eight reflection words of probability $1/40$ each and eight turn words of probability $1/10$ each. The second reader splits each reflection word in half and leaves the turn words intact. Thus the predicted entropy in bits plus twice the mean crossing count reaches $\log_2 40$. For the second reader the coefficient is three and the ceiling is $\log_2 80$.
+
+Sort separately on whether the selected second sign changes on the way back. Predict a changed fraction of one half and crossing fractions $p=1$ on a change and $p=3/5$ otherwise. Read the slot zero neighbour's product of its original sign with the sharp return and with its next fresh B verdict. Predict means $p-1$ and $(p-1)/\sqrt5$. With the positive control both signs of the means reverse. The product detector gets no action or sorting label.
+
+Under independent fair openings and fresh probes use one sample per home and release for this first transfer. Check all 16 and 24 word frequencies on reversal, the change fraction, both crossing fractions and the eight conditional products. Give these 51 comparisons one simultaneous 99 percent Hoeffding family with half widths $\sqrt{\log(10200)/(2N)}$ for frequencies and twice that for products. Keep both services paired and make no independence assumption between the comparisons. Retain all words, signs, ties and any failed forecasts in the totals. Sorting is a change of ensemble, without an intervention on the law.
+
+As a separate exact control, compare the product of the three opening signs times the three departures, using no steering reports. Predict minus one for a reversal and plus one for a turn. In the positive service it must always be plus one. Verify that the sender of the original slot zero sign has the reports needed for this check by its second receipt.
