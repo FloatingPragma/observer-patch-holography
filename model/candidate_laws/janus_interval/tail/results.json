@@ -1,0 +1,76 @@
+{
+  "cases": {
+    "empty0": {
+      "counts": {
+        "odd": 180,
+        "nonzero": 0,
+        "misses": 0,
+        "ambiguous_before": 20,
+        "recovered": 20
+      },
+      "profile": "0x0"
+    },
+    "control0": {
+      "counts": {
+        "odd": 180,
+        "nonzero": 0,
+        "misses": 60
+      },
+      "profile": null
+    },
+    "marked0": {
+      "counts": {
+        "odd": 180,
+        "nonzero": 60,
+        "misses": 0,
+        "ambiguous_before": 20,
+        "recovered": 20
+      },
+      "profile": "0x157f"
+    },
+    "empty1": {
+      "counts": {
+        "odd": 4080,
+        "nonzero": 0,
+        "misses": 0,
+        "even": 1440,
+        "ambiguous_before": 60,
+        "recovered": 80
+      },
+      "profile": "0x0"
+    },
+    "control1": {
+      "counts": {
+        "odd": 4080,
+        "nonzero": 0,
+        "misses": 1740,
+        "even": 1440
+      },
+      "profile": null
+    },
+    "marked1": {
+      "counts": {
+        "odd": 4080,
+        "nonzero": 1740,
+        "misses": 0,
+        "even": 1440,
+        "ambiguous_before": 60,
+        "recovered": 80
+      },
+      "profile": "0x50305035fffff"
+    }
+  },
+  "fresh": {
+    "16": 32,
+    "78": 32,
+    "16_control": 8,
+    "78_control": 4,
+    "short": 5280,
+    "short_straight": 903,
+    "long": 8800,
+    "long_straight": 546
+  },
+  "count": 648,
+  "pages": "74949c3864d5b4c850d5c43a94669731b385a13457a6e3806ce73e26fd55e315",
+  "journals": "c0003396d4f95bf3fac7cfc82eb2a9da28f7f850342603d6ad571c99ddd55207"
+}

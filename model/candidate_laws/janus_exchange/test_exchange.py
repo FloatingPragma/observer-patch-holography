@@ -3,12 +3,53 @@
 from collections import Counter
 from itertools import product
 from pathlib import Path
+from random import Random
 import json
 
 import pytest
 
 from ..janus import law as janus, network as net
 from . import audit, law, oblique, readers, release
+
+
+@pytest.mark.parametrize("level", [0, 1])
+@pytest.mark.parametrize("order", [0, 1, 2])
+def test_ready_choices_against_full_scan(level, order):
+    near = net.levels()[level][0].across.tolist()
+    sizes = [0]*len(near)
+    trace = []
+
+    def write(h, t, old, heard, neighbours):
+        if t == 0:
+            trace.append((h, t))
+            sizes[h] = 1
+        return h, t
+
+    def receive(level, j, h, report):
+        # A step always receives the prior reply before any forwarded copies.
+        # This records even the final receipt, which makes no call to write.
+        if report[1]+1 == sizes[h]:
+            trace.append((h, sizes[h]))
+            sizes[h] += 1
+        return report
+
+    books = law.settle_pages(level, order, write, receive)
+    pages = 7 if level == 0 else 13
+    assert sizes == list(map(len, books)) == [pages] * len(near)
+    count = [0]*len(near)
+    chooser = Random(967)
+    for home, t in trace:
+        ready = [
+            h for h, row in enumerate(near)
+            if count[h] < sizes[h] and all(count[h] <= count[j] for j in row)
+        ]
+        if order == 2:
+            expected = chooser.choice(ready)
+        else:
+            expected = ready[0] if order == 0 else ready[-1]
+        assert (home, t) == (expected, count[expected])
+        count[home] += 1
+    assert count == sizes
 
 
 def test_invalid_request():

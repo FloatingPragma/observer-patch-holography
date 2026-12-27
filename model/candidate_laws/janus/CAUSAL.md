@@ -9,6 +9,10 @@ preserves every causal comparison, including every absence of a link.
 Janus is a research candidate. The final law has not been found.
 [Rule](SPEC.md) · [Field and order](FIELDS.md) · [Reader](fields/causal.py) · [All pairs](fields/geometry.py) · [Tests](test_causal.py)
 
+The [dimension test](DIMENSION.md) gives an exact three-coordinate reader for
+these collections. It also excludes a faithful flat chart in two spatial
+dimensions while retaining a curved surface alternative.
+
 ## Repeat the measurement
 
 Run from the repository root in the [model environment](../../README.md).

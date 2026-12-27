@@ -1,5 +1,6 @@
 """Use the neighbour's first sign on mutual, opposite Janus replies."""
 
+from bisect import insort
 from random import Random
 from typing import NamedTuple
 
@@ -77,12 +78,8 @@ def settle_pages(level, order, write, receive):
     known = [{} for _ in near]
     live = set(range(n))
     chooser = Random(967)
+    ready = sorted(live)
     while live:
-        ready = [
-            h
-            for h in sorted(live)
-            if all(len(books[j]) >= len(books[h]) for j in near[h])
-        ]
         if not ready:
             raise RuntimeError("No ready home")
         h = (
@@ -120,4 +117,12 @@ def settle_pages(level, order, write, receive):
         books[h].append(
             Entry(tick, written, tuple(heard.items()), tuple(sorted(added.items())))
         )
+        # Only h advanced. Its neighbours can become ready but cannot lose
+        # readiness. Keep the same sorted choices for all three schedules.
+        ready.remove(h)
+        for k in (h, *near[h]):
+            if k in live and k not in ready and all(
+                len(books[j]) >= len(books[k]) for j in near[k]
+            ):
+                insort(ready, k)
     return tuple(map(tuple, books))
