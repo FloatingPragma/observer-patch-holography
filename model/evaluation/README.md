@@ -2,6 +2,8 @@
 
 The [angular response bound](ANGULAR_RESPONSE.md) tests whether a proposed average of independent packet counts could give the first two lensing bands. It awards no candidate grade.
 
+The [flight time bounds](universes/FLIGHT_TIMES.md) show how much delay or clock rate must vary between two Universes readers. They give a test on the next recorded wait.
+
 ## One scorecard for every law
 
 The [requirements](../candidate_laws/REQUIREMENTS.md#one-list-for-every-candidate) define the common tests. The [default scorecard](../candidate_laws/SCORECARD.md) repeats the exact wording and order of A1–A3, the 20 OPH consequences and all 31 OpenWave readings. Keep one assessment per law and version.
