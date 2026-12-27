@@ -6,14 +6,14 @@ from . import regular
 from .. import law
 
 
-def by_contact(occupied, origin_a):
+def by_contact(occupied, origin_a, turns=(1, -1)):
     incoming = defaultdict(lambda: [1, 1, 1])
     for x, y, k in occupied:
         assert incoming[x, y][k] == 1
         incoming[x, y][k] = -1
     result = []
     for (x, y), row in incoming.items():
-        out = law.rotate(row, 1 if sum(row) > 0 else -1)
+        out = law.rotate(row, turns[0] if sum(row) > 0 else turns[1])
         for k, s in enumerate(out):
             if s < 0:
                 delta = -1 if origin_a else 1

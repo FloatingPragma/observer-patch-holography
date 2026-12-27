@@ -4,7 +4,7 @@
 
 This is an exact calculation of the local operation, under an extension with no corners and no stop. The [sphere experiment](README.md) has corners and stops. It cannot observe 592 exchanges. The chart below specifies contacts. It gives no physical metric, velocities or particle count. The final law remains open.
 
-[Selection](PLAN.md) · [Enumeration](regular.py) · [Independent check](test_regular.py)
+[Selection](PLAN.md) · [Enumeration](regular.py) · [Independent check](test_regular.py) · [All nine rules and the one-bit bound](CLASS.md)
 
 ## How to specify the chart
 

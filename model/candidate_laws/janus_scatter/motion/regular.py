@@ -10,11 +10,11 @@ from collections import Counter
 OFFSETS = ((0, 0), (1, 0), (0, 1))
 
 
-def advance(state):
+def advance(state, turns=(1, -1)):
     counts = Counter((x, y) for x, y, _ in state)
     out = []
     for x, y, k in state:
-        j = (k + (1 if counts[x, y] == 1 else -1)) % 3
+        j = (k + turns[0 if counts[x, y] == 1 else 1]) % 3
         dx, dy = OFFSETS[j]
         out.append((dx-x, dy-y, j))
     return tuple(sorted(out))
@@ -40,7 +40,8 @@ def meetings(a, b):
 
 def packets(previous, size):
     if size == 1:
-        yield ((0, 0, 0),)
+        for k in range(3):
+            yield ((0, 0, k),)
     for left in range(1, size//2+1):
         for a in previous[left]:
             for b in previous[size-left]:
@@ -48,10 +49,11 @@ def packets(previous, size):
                     yield from meetings(a, b)
 
 
-def inventory(limit=5):
-    """Enumerate joins through size five. Fail on any unchecked flight or shift."""
-    if limit not in range(1, 6):
-        raise ValueError("The zero-displacement certificate stops at five")
+def inventory(limit=5, turns=(1, -1)):
+    """Enumerate all joins. Fail on an unchecked flight or nonzero shift."""
+    maximum = {(1, -1): 5, (1, 0): 5, (0, 1): 6}
+    if not 1 <= limit <= maximum.get(turns, 0):
+        raise ValueError("Outside the checked small groups")
     phases = {}
     for size in range(1, limit+1):
         seen = set()
@@ -61,14 +63,14 @@ def inventory(limit=5):
                 continue
             cycles += 1
             state = start
-            for period in range(1, 2317):
+            for period in range(1, 5551):
                 seen.add(canonical(state))
-                state = advance(state)
+                state = advance(state, turns)
                 if canonical(state) == start:
                     if period % 2:
                         # The second reflected displacement cancels the first.
                         for _ in range(period):
-                            state = advance(state)
+                            state = advance(state, turns)
                         period *= 2
                     if state != start:
                         raise ValueError("A packet moved")
@@ -95,11 +97,11 @@ EXAMPLES = (
 )
 
 
-def displacement(period, start):
+def displacement(period, start, turns=(1, -1)):
     """Check recurrence including slot orientations, testing every earlier phase."""
     state = start
     for r in range(1, period+1):
-        state = advance(state)
+        state = advance(state, turns)
         if r % 2 == 0 and canonical(state) == start:
             if r != period:
                 raise ValueError("Earlier repeat")
