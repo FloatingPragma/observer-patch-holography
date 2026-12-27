@@ -1,5 +1,9 @@
 # Shared evaluation checks
 
+The [level-indexed repair comparison](level_indexed/README.md) asks
+when observers can recover the amount released using separate local
+payment records. It tests version 0.1. The final OPH repair law is open.
+
 The [angular response bound](ANGULAR_RESPONSE.md) tests whether a proposed average of independent packet counts could give the first two lensing bands. It awards no candidate grade.
 
 ## One scorecard for every law

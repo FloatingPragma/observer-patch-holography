@@ -143,8 +143,33 @@ def test_separate_payers():
             assert x["digest"] != y["digest"]
 
 
+def test_six_readers():
+    triples = {b: {b, *row}-{40} for b, row in enumerate(NEAR) if 40 in row}
+    assert sorted(triples) == list(range(32, 38))
+    assert all(NEAR[b][1] == 40 for b in triples)
+    assert len(set.union(*triples.values())) == 18
+    cases = [json.loads(line) for line in (HERE/"panels.jsonl").read_text().splitlines()]
+    assert len(cases) == 26
+    for seed in [1541, 1542]:
+        rows = [r for r in cases if r["seed"] == seed]
+        assert [r["b"] for r in rows if "b" in r] == list(triples)
+        assert [r["buffered"] for r in rows if "buffered" in r] == list(triples)
+        for row in rows:
+            if "all" in row:
+                exact, low, high = row["all"]["totals"]
+                assert exact == sum(i*i+7 for i in range(1, N+1))
+                assert max(abs(low-exact), abs(high-exact)) <= 6
+            elif "buffered" in row:
+                assert not row["labels"] and row["books"][0] == row["books"][1]
+            else:
+                assert row["one"]["totals"] == [19440]*3
+                assert row["two"]["totals"] == [12960]*3
+                assert row["different"] == 35
+
+
 @pytest.mark.skipif(not os.environ.get("OPH_LEVEL_REPLAY"), reason="Pinned level-indexed files required")
-@pytest.mark.parametrize("script,receipt", [("read", "counts"), ("mixtures", "mixtures")])
+@pytest.mark.parametrize("script,receipt", [
+    ("read", "counts"), ("mixtures", "mixtures"), ("panels", "panels")])
 def test_full_replay(script, receipt):
     output = subprocess.check_output(["node", str(HERE/f"{script}.mjs"), os.environ["OPH_LEVEL_REPLAY"]])
     assert output.decode().splitlines() == (HERE/f"{receipt}.jsonl").read_text().splitlines()

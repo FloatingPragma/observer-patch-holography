@@ -54,4 +54,22 @@ for (const seed of [1541,1542]) {
   }
   const all = release(near.flatMap((_,i) => grant(i,(i+1)**2+7)));
   console.log(JSON.stringify({seed,all:all.summary}));
+  for (const [b,l,r] of edges) {
+    const base = [...grant(b,120),...grant(l,2700),...grant(r,2700)];
+    const one = run(seed,0,0,[...base,...grant(b,771)]);
+    const two = run(seed,0,0,[...base,...grant(l,257),...grant(r,257)]);
+    const hashes = [createHash('sha256'),createHash('sha256')];
+    const labels = [];
+    for (let h=0; h<near.length; ++h) {
+      if ([b,l,r].includes(h)) continue;
+      const [x,y] = [one,two].map(({tape,start},i) => {
+        const word = tape.subarray(start[h],start[h+1]);
+        hashes[i].update(h+':'+word.length+':').update(word);
+        return word;
+      });
+      assert.deepEqual(x.map(v => v & 7),y.map(v => v & 7));
+      if (x.some((v,i) => v !== y[i])) labels.push(h);
+    }
+    console.log(JSON.stringify({seed,buffered:b,labels,books:hashes.map(hash => hash.digest('hex'))}));
+  }
 }
