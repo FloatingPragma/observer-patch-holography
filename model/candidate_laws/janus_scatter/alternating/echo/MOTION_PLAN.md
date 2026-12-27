@@ -1,0 +1,9 @@
+# Can first responses distinguish motion at all?
+
+**Janus Scatter · Agreement · 2a and 2b.** In the [opening comparison](FORECAST_PLAN.md) the detector got every first count right even with 337,151 later contact labels wrong. Keep this failure of discrimination. Test whether any initial tags or any transport after an odd arrival are necessary to predict these counts.
+
+1. Reopen all six single launches per home on both charts and the 256 withheld ordinary 80-home releases. Require the previous digests. Given only the first occupancy bits and contact correspondence, replace every turn of the occupied set by a fixed turn of minus one slot. This is a rival decoder, not a simulator. Compare its occupancy predictions with the later inputs and its predicted first changes with the actual listener. Also compare the full turn histories under the two initial tags at every fixed isolated address. Count first differences and exact ties through the last publication. Distinguish the sign transport from the comparison turn.
+2. Repeat on 128 new ordinary releases per chart beginning at $48800000+1000L$. Withhold all later observations. Require every first count under the fixed-turn decoder to agree. Check separately that each later contact list and the complete turn history can differ. The theory predicts all first counts, with no promise of distinguishing the controls at every author.
+3. For each fixed-turn contact cycle report the actual lengths. Test the fixed-turn prediction against independent minimum distances from the odd events on the cycles. Do not initialize a different law or credit the control with an actual release.
+
+All bookings use the full Agreement service and independent Python verification. The issue is which comparisons identify the moving signal. No reading here measures its mass or elapsed proper time.
