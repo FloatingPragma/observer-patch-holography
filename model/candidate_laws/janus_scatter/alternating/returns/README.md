@@ -8,6 +8,8 @@ Both clocks use the same ordering of local deliveries. The data do not establish
 
 [A second vacancy](SECOND.md) can make two marks six entries apart look identical. A [two-bit correction](CORRECTION.md) recovers the missed count. A different readout using only turns delivered to [twenty listeners](RECEIVERS.md) reconstructs the middle of both paths.
 
+In a [race between the uncorrected rhythms](RACE.md) the two events reverse order. A clock explanation that permits missed steps needs an independent bound on how many were missed.
+
 ## 1 · A disturbance that stays on one circuit
 
 An occupied contact carries a negative second sign and a tag of either sign. Prepare all contacts occupied except one. Every author then sees at least two occupied inputs. The [transfer](../../law.py) moves every tag and the vacancy back one slot, negating each tag. The [inferred contacts](../echo/CHART.md) close these paths after five or six transfers. This predicts every slot from the first incoming triples. All agreed through the last receipt on 300 launches and two full controls.
