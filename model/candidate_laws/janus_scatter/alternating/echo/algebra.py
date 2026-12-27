@@ -1,6 +1,7 @@
 """Finite transfer calculation on the contact charts, over the two-element field."""
 
 from collections import Counter
+from math import gcd
 
 from ..reader import distances
 
@@ -50,3 +51,21 @@ def arrival(near, length):
                     seen[h].add(j)
                     timing[step-d[h][j]] += 1
     return timing, len(near)**2 - sum(timing.values())
+
+
+def walk_divisors(near):
+    """Integer walk multiplicities. Powers 0 through n-1 suffice by Cayley-Hamilton."""
+    n = len(near)
+    counts = [[int(h == j) for j in range(n)] for h in range(n)]
+    earliest = [row[:] for row in counts]
+    divisors = [row[:] for row in counts]
+    for _ in range(1, n):
+        counts = [[x+y+z for x, y, z in zip(counts[a], counts[b], counts[c], strict=True)]
+                  for a, b, c in near]
+        for h, row in enumerate(counts):
+            for j, x in enumerate(row):
+                if not earliest[h][j]:
+                    earliest[h][j] = x
+                divisors[h][j] = gcd(divisors[h][j], x)
+    return (Counter(x for row in earliest for x in row),
+            Counter(x for row in divisors for x in row))
