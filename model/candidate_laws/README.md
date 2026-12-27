@@ -36,6 +36,8 @@ Three experimental rules change the answer or the memory it leaves. [Janus Balan
 
 The [Janus directional comparison](janus/split_reader/README.md) tests which answers an observer can predict from deliveries. [Janus Turn](janus_turn/README.md) tests what survives to a later reply. [Janus Scatter](janus_scatter/README.md) keeps a reversible sign record. In its [alternating control](janus_scatter/alternating/README.md) two groups predict six more arrivals from the first six. The signal travels over contacts. Physical distance, duration and particle identity remain open. [Turn scorecard](janus_turn/SCORECARD.md) · [Scatter scorecard](janus_scatter/SCORECARD.md)
 
+[Janus Normals](janus_normals/README.md) tests whether home 8 can distinguish a reversal at home 0 from a measurement halfway through the exchange. The returned pages show a loss of contrast after the measurement. The orientation is supplied and elapsed time remains open. [Scorecard](janus_normals/SCORECARD.md)
+
 ## Criteria for one law
 
 A law that assumes the Born rule or prescribes the quantum update after a measurement can test their consequences. It remains incomplete until it explains why those rules follow from repair. A programmed gauge action, a supplied metric and an imposed Einstein equation leave the corresponding derivations open. No current law closes all four chains on one construction.

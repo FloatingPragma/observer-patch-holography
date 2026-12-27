@@ -59,9 +59,10 @@ def bounds(row):
 
     # Counts of fresh transitions may vary. Each interval uses a mixture
     # independent of the line draws. No independence between intervals.
-    first_zero = max(0., (6*(head[0]/n+delta)-1)/5)
-    first_many = (18/5)*rare(head[2]+head[3])
-    first = max(0., 1-first_zero-first_many)
+    # The mean score is 5/6 at one step and nonpositive at all other counts.
+    same = head[0]/n+delta
+    negative = rare(head[2]+head[3])
+    first = min(1., max(0., (6/5)*(1-same-3*negative)))
     tail_many = min(1., (108/5)*rare(tail[3]))
     second = max(0., (18/5)*(tail[2]/n-delta-tail_many/2))
     return dict(n=n, delta=delta, first=first, second=second,

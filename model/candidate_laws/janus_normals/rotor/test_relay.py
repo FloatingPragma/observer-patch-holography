@@ -187,12 +187,16 @@ def test_antipode_bounds():
     s = 2*m-1
     assert np.array_equal(s@s, 4*s+8*(np.eye(12, dtype=int)-np.eye(12, dtype=int)[network.opp, :]))
     assert np.array_equal(m@m@m, 2*(m@m)+4*m+10)
-    for n, bins in enumerate(((1, 5, 0, 0), (6, 20, 10, 0), (26, 110, 70, 10)), 1):
+    rows = ((1, 0, 0, 0), (1, 5, 0, 0), (6, 20, 10, 0), (26, 110, 70, 10))
+    for n, bins in enumerate(rows):
         for i, row in enumerate(np.linalg.matrix_power(m, n)):
             actual = [0]*4
             for j, entry in enumerate(row):
                 actual[3-request.classify(i, j)] += int(entry)
             assert tuple(actual) == bins
+            # The unnormalized one-step score also covers zero and three steps.
+            score = sum(actual)-actual[0]-3*sum(actual[2:])
+            assert score == (0, 5, 0, -50)[n]
 
 
 def test_direct_clock_bound():

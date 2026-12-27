@@ -46,7 +46,7 @@ $$
 
 Consequently every count at least two has probability at least $5/18$ of a negative dot product. Every count at least three has probability at least $5/108$ of the exact opposite, since every entry of $T^3$ is at least that large and subsequent steps average its rows. The probability of a negative oblique reading is at most $1/2$ at every count by the table and recursion.
 
-* From $v$ to $A$, let $U_{\rm same}$ bound the equal probability from above and $U_{-}$ bound the probability of either negative outcome. For every positive count the equal probability is $1/6$. Thus $\Pr(N=0)\le(6U_{\rm same}-1)/5$ and $\Pr(N\ge2)\le18U_{-}/5$.
+* From $v$ to $A$, let $e_n$ be the probability of an equal direction and $f_n$ the probability of either negative outcome at count $n$. The score $1-e_n-3f_n$ is zero at counts zero and two and $5/6$ at count one. For $n\ge3$ the recursion gives $f_n\ge f_{n-1}/3+5/18\ge10/27$, so the score is negative. Average over counts. With upper bounds $U_{\rm same}$ and $U_{-}$ on the respective observed probabilities, this gives $\Pr(N=1)\ge(6/5)(1-U_{\rm same}-3U_{-})$.
 * From $A$ to $Q$, let $L$ bound the negative oblique probability from below and $U$ bound the opposite probability from above. Then $\Pr(N\ge3)\le108U/5$. Only two steps can contribute a negative oblique result without also allowing the exact opposite. Thus $\Pr(N=2)\ge(18/5)(L-\tfrac12\Pr(N\ge3))$.
 
 Here probabilities can be averages over the tested paths. In the zero-error limit, the two predicted rows force one and two steps respectively. For finite samples combine the lower bounds by subtracting one from their sum. No independence between the two intervals is needed. This counts steps on a common path only when the two intervals concatenate.

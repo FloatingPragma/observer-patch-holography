@@ -1,6 +1,6 @@
 # Janus Normals
 
-**Home 8 can predict which answer home 0 will send back after a reversal.** The same detector sees a smaller response when a third neighbour reads the signal halfway. This is an experimental modification of [Janus](../janus/README.md), the reference law. The final OPH repair law is open.
+**After a reversal, home 0 can predict an exact repeat of the signed direction it received from home 8 if the last question is along that direction's axis.** Home 8 can check the prediction when the reply arrives with home 0's first page. Reading the signal halfway reduces the average response. This is an experimental modification of [Janus](../janus/README.md), the reference law. The final OPH repair law is open.
 
 **A simpler rule for the clock comparison.** [Keep the input to the second comparison](rotor/RETAIN.md) and use it as the axis of the last turn. The two collectors identify every source from the signed answers on 20 and 80 homes. The raw reference is stationary through this turn without selecting openings. Reading the next direction still reduces its mean by a factor of three. An independent elapsed time remains open. This service is a separate experiment from the reversal above.
 
