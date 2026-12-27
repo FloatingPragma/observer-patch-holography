@@ -1,5 +1,7 @@
 # Janus Scatter
 
+A separate [echo experiment](echo_wave/README.md) asks how two ordinary comparisons could produce a wave. Its [return test](echo_wave/RETURN.md) recovers the contact chart from fresh answers. [Two phases](echo_wave/PHASE.md) distinguish different numbers of exchanges. The service and controller differ from the original experiment below.
+
 **Can one opening still affect a fresh comparison at the last entry?** Yes, in this finite service. Change the split of one verdict into two pulses, leaving its product and request fixed. On 80 homes, home 0 can detect a change in the distribution of a later comparison from just three signed directions. The [calculation](SIGNAL.md) bounds the separation below by 0.00721 in total variation. With independent signs the same reading has separation below 0.000000021.
 
 The [experiment](PLAN.md) also tested ordinary random openings. Given the starting pulse signs, observers predicted which way fresh replies would favour a route. The reader of those replies saw neither their pulse signs nor the routing decision. Both screens distinguished the specified rule from the two controls.
