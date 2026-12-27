@@ -38,6 +38,8 @@ def dual(edge):
 
 def lower(samples, target, tail, v):
     """Grid inversion. Each proposal is a separate test, in increasing order."""
+    if not np.size(samples) or not np.isfinite(samples).all():
+        raise ValueError("Missing or nonfinite observations")
     if not 0 <= tail < target or v <= 0:
         raise ValueError("Insufficient separation")
     last = -1

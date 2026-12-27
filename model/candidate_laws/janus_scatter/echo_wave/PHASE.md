@@ -67,7 +67,7 @@ $$
 =2p(17/81)e^{4i\theta_\lambda}.
 $$
 
-The mean directions match four transfers with a smaller common gain. Four never occurs.
+The mean directions match four transfers with a smaller common gain. Four never occurs. The [stationary part of the wave](REFERENCE.md) provides a third reading that tests this mixture without calibrating the attenuation.
 
 ## Bounding mixtures with the calibrated response
 
@@ -84,3 +84,17 @@ $$
 By monotonicity raise every off-target mean to $E$ and the weight on $T$ to $q$. The resulting two-point mean is $Q$. Using the unclipped quadratic gives an unconditional upper bound $1+a^2 V/2$. Multiply $f(a(Y-Q))/(1+a^2 V/2)$ over releases.
 
 Test $q=0,.001,\ldots,.999$ in order, stopping when the product is at most 1,000. Report the last rejected value or zero. Overstatement requires rejecting the first true null, with probability at most .001. The ten lower bounds therefore share a separate 1 percent error budget. The 80-home fourth transfer excludes the zero-or-eight mixture. On 20 homes up to 23.2 percent of counts at four can differ under the bound. A count chosen from the route falls outside this test. Establishing duration requires an independent reading that changes when the same transfers take longer.
+
+## How much calibration does the probability bound require?
+
+The same ten bounds hold even with an unknown amount of attenuation at each step in the following larger family. Condition on the count and an external choice of gains. Keep the independent fair opening, independent signed permutation blocks across homes and steps and independent terminal errors of mean $d$. Require the local mean at step $j$ to be $g_j R$ at every home, where $R$ is the three-slot reflection and $g_j\ge0$. This constrains the full response. Agreement on just the two measured planes would be insufficient.
+
+The third component of $R(1,1,-1)$ is $5/3$. Every signed permutation of that input has third component of magnitude one. Thus $g_j\le3/5$ and the echo service attains this bound. In the [variance proof](README.md#uncertainty-of-the-readings) replace the remaining mean power by $W_j=V_K\cdots V_{j+1}$ with $V_j=g_jU$ and $W_K=I$. The terms $3(\|H^\top W_j\|_F^2-\|H^\top W_jV_j\|_F^2)$ still telescope.
+
+Set $w=0$ off target and $w=\prod_{j=1}^t(g_j/g)$ at $K=t$. The conditional score mean is at most $wT+(1-w)E$. Since $f$ is nondecreasing and convex, its value at the centered, scaled mean is bounded by
+
+$$
+w f(a(T-Q))+(1-w)f(a(E-Q)).
+$$
+
+Averaging and testing $\mathbb E w\le q$ gives the same product bound. Thus the reported lower limits also apply to $\mathbb E w\le\Pr(K=t)$ in this family. For instance, on 80 homes at four, outside the event that the count is four and **all four gains exceed .45**, $w\le.75$. The lower limit .882 therefore gives at least $(.882-.75)/.25=.528$ for that event under the same coverage statement. This inference still requires the terminal calibration and the conditional independence above.

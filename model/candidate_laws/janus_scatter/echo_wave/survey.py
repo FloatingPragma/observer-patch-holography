@@ -26,20 +26,21 @@ def blocks(directory, n, first, count, size=32):
 
 def collect(directory, n, first, wiring, *, small=False):
     data = []
-    digest = sha256()
+    digest, packets = sha256(), sha256()
     for block in blocks(directory, n, first, 2 if small else 1024, 2 if small else 32):
         digest.update(block["digest"].tobytes())
+        packets.update(block.tobytes())
         live, fixed, sham = matched(block["words"], wiring)
         if np.any(live.x != fixed.x):
             raise ValueError("Unmatched proposed launches")
         data.append((live, fixed, sham))
     logs = [Log(*(np.concatenate(column) for column in zip(*parts, strict=True)))
             for parts in zip(*data, strict=True)]
-    return digest.hexdigest(), logs
+    return digest.hexdigest(), packets.hexdigest(), logs
 
 
 def strips(log):
-    return log.when, log.x, log.fresh[:, :, 3:5]
+    return log.when, log.x, log.fresh[:, :, 3:5].copy()
 
 
 def survey(directory, n, *, small=False):
@@ -47,9 +48,9 @@ def survey(directory, n, *, small=False):
     wiring = opposite(contacts(n))
     if small:
         # Non-panel implementation check only. Two releases cannot identify a chart.
-        _, logs = collect(directory, n, first-100, wiring, small=True)
+        _, _, logs = collect(directory, n, first-100, wiring, small=True)
         return [paths(wiring, *log) for log in logs]
-    calibration, (live, _, sham) = collect(directory, n, first, wiring)
+    calibration, packets, (live, _, sham) = collect(directory, n, first, wiring)
     edge, low, high = infer(*strips(live))
     muted = correlate(*strips(sham))
     if not np.array_equal(edge, wiring):
@@ -57,7 +58,8 @@ def survey(directory, n, *, small=False):
     result = dict(n=n, calibration=calibration, edge=edge.tolist(), weakest=low,
                   strongest_other=high, sham_max=int(muted.max()),
                   sham_links=int((muted > len(sham.x)/(2*sqrt(5))).sum()))
-    result["validation"], (live, fixed, sham) = collect(directory, n, first+1024, wiring)
+    result["validation"], held, (live, fixed, sham) = collect(directory, n, first+1024, wiring)
+    result["packets"] = [packets, held]
     result["active"] = crossing(edge, *strips(live))
     result["sham"] = crossing(edge, *strips(sham))
     for label, log in (("live_paths", live), ("fixed_paths", fixed)):

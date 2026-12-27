@@ -76,11 +76,11 @@ The 12 conditional means form a separate simultaneous 99 percent family with Hoe
 
 A predictor given launches, paths and all gates, with no report revealing the switches, must commit before seeing the replies. Matching every live sign requires guessing one fair sign per distinct switch on the selected paths. Its chance is at most $2^{-D}$ in each row, with $D=905,3510,3774$ respectively. That bound excludes access to the random tapes, other paths revealing the same switch and the matched control. At launch the sender does not know the later gates or the switch. It can predict the conditional relation and check it when the other homes disclose their reports.
 
-A classical relay suffices. For example, assign entry $r$ the label $2r$ and each inter-entry relay cost one. Delay only home 0's third entry by less than one unit. Every required word still arrives in time. All scores agree while the adjacent durations differ. The records identify a sequence of exchanges. Proper time, metric range and gravity remain open.
+A classical relay suffices. For example, assign entry $r$ the label $2r$ and each inter-entry relay cost one. Delay only home 0's third entry by less than one unit. Every required word still arrives in time. All scores agree while the adjacent durations differ. The records identify a sequence of exchanges. The [stronger timing test](BARRIER.md) drops discretionary waiting altogether. Even disclosing every commitment except one leaves a sharp interval. Proper time, metric range and gravity remain open.
 
 ## Replay
 
-The [panel](panel.py) uses 54100000 through 54102047 on 20 homes and 54200000 through 54202047 on 80. At each size the first 1,024 calibrate and the next 1,024 test the returns. The [two implementations](release.py) compare complete journals through the terminal receipt, including forwarded openings. The [survey](survey.py) records SHA-256 digests for each half.
+The [panel](panel.py) uses 54100000 through 54102047 on 20 homes and 54200000 through 54202047 on 80. At each size the first 1,024 calibrate and the next 1,024 test the returns. The [two implementations](release.py) compare complete journals through the terminal receipt, including forwarded openings. The [survey](survey.py) records SHA-256 digests for each half, both for the journal digests and for the exported packets with their seeds and journal digests. The phase reader checks the exported packets against both halves of the survey before scoring.
 
 From the repository root set OPH_REPLAY_KERNEL to the [pinned Collider](../../janus/pinned.mjs) kernel directory.
 

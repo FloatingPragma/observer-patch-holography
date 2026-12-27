@@ -1,12 +1,12 @@
 # Can an echo set the weights of a wave?
 
-[Find the contacts with a later question](RETURN.md) · [Count exchanges with two phases](PHASE.md)
+[Find the contacts with a later question](RETURN.md) · [Count exchanges with two phases](PHASE.md) · [Test an ambiguity without a gain calibration](REFERENCE.md) · [Measure a full contact budget](BUDGET.md)
 
 **Janus Scatter · echo experiment · 1, 2a and 2b.** A home receives three signs. Which answer should it send back? Reading one direction on a second axis and back again gives a rule whose **mean** reflects the three inputs about their average, with gain $3/5$. Fresh replies on both spheres distinguish reversal from a positive return. Individual runs transport signs by classical permutations. A calibrated duration remains open.
 
 This experimental service changes [Janus Scatter](../README.md). [Janus v1](../../janus/README.md) is the reference. The final law remains open.
 
-[Plan](PLAN.md) · [Two steering rules](COMPARISON.md) · [Local operation](law.py) · [Readings](receipts.jsonl) · [Checks](test_wave.py)
+[Recover the rule from constraints](CONSTRAINT.md) · [Plan](PLAN.md) · [Two steering rules](COMPARISON.md) · [Local operation](law.py) · [Readings](receipts.jsonl) · [Checks](test_wave.py)
 
 ## 1 · What sets the gain?
 
@@ -56,7 +56,7 @@ $$
 | Changed report | .1901 | .1902 | 135 | .1894 | 63 |
 | Failed return | .1649 | .1657 | 262 | .1665 | 140 |
 
-A count can distinguish complete transfers from a silent wait. It supplies no duration. For example, assign commitments labels $2r$ at entry $r$ and each flight cost one. Delay only home 0's third entry by less than one unit. Every required word can arrive in time, both marks stay fixed and the intervals adjoining that entry change. Comparing these intervals requires a separate instrument sensitive to such a delay.
+The count changes with transfers and stays fixed during a silent wait. It supplies no duration. The [missing interval](BARRIER.md) persists even with immediate dispatch. For example, assign commitments labels $2r$ at entry $r$ and each flight cost one. Delay only home 0's third entry by less than one unit. Every required word can arrive in time, both marks stay fixed and the intervals adjoining that entry change. Comparing these intervals requires a separate instrument sensitive to such a delay.
 
 ## Uncertainty of the readings
 

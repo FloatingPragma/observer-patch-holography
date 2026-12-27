@@ -1,4 +1,5 @@
 """Run the phase test only on the unmodified service in the three-arm survey."""
+from hashlib import sha256
 import json
 from pathlib import Path
 import sys
@@ -19,9 +20,14 @@ def panels(directory, record):
         raise ValueError("Different survey")
     first = {20: 54100000, 80: 54200000}[n]
     pairs = []
-    for block in blocks(directory, n, first, 2048):
-        pages = unpack(block["words"][:, 2], edge)
-        pairs.append((verdict(pages[:, :, 0]), verdict(pages[:, edge, 1:14:3])))
+    for start, expected in zip((first, first+1024), record["packets"], strict=True):
+        digest = sha256()
+        for block in blocks(directory, n, start, 1024):
+            digest.update(block.tobytes())
+            pages = unpack(block["words"][:, 2], edge)
+            pairs.append((verdict(pages[:, :, 0]), verdict(pages[:, edge, 1:14:3])))
+        if digest.hexdigest() != expected:
+            raise ValueError("Packets differ from the survey")
     x, answers = [np.concatenate(t) for t in zip(*pairs, strict=True)]
     projectors = list(modes(edge))
     out = []

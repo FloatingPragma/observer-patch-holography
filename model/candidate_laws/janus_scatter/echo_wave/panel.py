@@ -23,7 +23,7 @@ def received(books, near):
     return data
 
 
-def write_part(job):
+def write_part(job, *, check=None):
     root, directory, level, mode, start, count = job
     near = contacts(20*4**level)
     if mode not in ("survey", "echo", "literal"):
@@ -38,11 +38,21 @@ def write_part(job):
             out.write(seed.to_bytes(4, "big"))
             out.write(digest)
             for books in arms:
+                if check is not None:
+                    check(books, near)
                 out.write(received(books, near))
     return path.name
 
 
-def jobs(root, directory, *, small=False, survey=False):
+REFERENCE_START = 54300000
+REFERENCE_COUNT = 1024
+
+
+def jobs(root, directory, *, small=False, survey=False, reference=False):
+    if reference:
+        for first in range(REFERENCE_START, REFERENCE_START+REFERENCE_COUNT, 32):
+            yield root, directory, 1, "echo", first, 32
+        return
     spec = ((0, 54100000, 2048), (1, 54200000, 2048)) if survey else (
         (0, 53800000, 2048), (1, 53900000, 1024))
     for level, base, n in spec:
@@ -61,11 +71,16 @@ if __name__ == "__main__":
     parser.add_argument("out", type=Path)
     parser.add_argument("-j", type=int, default=2)
     parser.add_argument("--small", action="store_true", help="use only separate smoke seeds")
-    parser.add_argument("--survey", action="store_true", help="run the three return settings")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--survey", action="store_true", help="run the three return settings")
+    mode.add_argument("--reference", action="store_true", help="run the fixed wave comparison")
     args = parser.parse_args()
+    if args.reference and args.small:
+        parser.error("The reference test requires the complete panel")
     args.out.mkdir(exist_ok=False)
     with ProcessPoolExecutor(max_workers=args.j) as pool:
-        tasks = jobs(args.kernel, args.out, small=args.small, survey=args.survey)
+        tasks = jobs(args.kernel, args.out, small=args.small, survey=args.survey,
+                     reference=args.reference)
         for i, name in enumerate(pool.map(write_part, tasks)):
             if i % 8 == 0:
                 print(i+1, name, flush=True)

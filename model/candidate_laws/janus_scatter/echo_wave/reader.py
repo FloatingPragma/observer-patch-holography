@@ -15,6 +15,10 @@ def batches(directory, level, literal, *, small=False):
     if small:
         first -= 100
         count = 2
+    yield from paired_blocks(directory, first, count, n, length, literal)
+
+
+def paired_blocks(directory, first, count, n, length, literal):
     dtype = np.dtype([("seed", ">u4"), ("digest", "u1", 32),
                       ("words", "u1", (2, 3*n, length))])
     for seed in range(first, first+count, 32):
