@@ -92,6 +92,27 @@ Use labels zero through ten. Multiply by $\sin(\pi j/10)$ and sum over $j=1,\ldo
 
 Thus a model using these directions, one radius per collection and all positive dependencies must permit an extra route between 2 and 20 at lag two somewhere in this window. This test constrains this particular conversion from the linear reader to spatial bearings. The book has no independent bearing or radius measurement. Other directions, individual trajectories and curved geometries remain open.
 
+### How many extra pairs can signal at one fixed radius?
+
+On home 79's chart, **90 unordered pairs** three contacts apart must be able to signal across any two consecutive collection intervals. The minimum on home 19's chart is **zero**. Count a pair once regardless of which home sends. Its contact distance is the first arrival lag read from the version-four seal using the published cuts above.
+
+Suppose the homes keep their chart directions at one common, constant distance from a centre in Euclidean, round spherical or hyperbolic space. All homes share one time per collection. Each interval can have its own duration, and each must allow every contact to signal. Following contacts therefore preserves every positive collection dependency, with any spare intervals spent waiting. A signal can take any shortest spatial path at unit speed. These are assumptions about possible signals in a static geometry.
+
+Let $\alpha$ be the largest angle between the directions of two homes in contact. For two homes separated by an angle $\theta\le 2\alpha$, take a direction halfway along the shorter angular arc and put an auxiliary point there at the common radius. Each half subtends at most $\alpha$. At fixed radius $R$, shortest distance $D(\theta)$ increases with angle, allowing equality. In flat space the chord is $2R\sin(\theta/2)$. On a sphere of curvature radius $s$ with $0<R<\pi s$, the cosine law gives $\sin(D/(2s))=\sin(R/s)\sin(\theta/2)$ with $0\le D\le\pi s$. In hyperbolic space it gives $\sinh(D/(2s))=\sinh(R/s)\sin(\theta/2)$. Thus each half costs at most $D(\alpha)$, which fits in either interval. The triangle inequality bounds the direct route by their sum. The auxiliary point needs no home or relay.
+
+This angle bound is sharp across the stated class. In the unit round three-sphere put the homes at $(0,u_h)$ on the equator, at radius $\pi/2$ from the pole $(1,0,0,0)$. Their shortest distance is precisely their angle. Giving every interval duration $\alpha$ fits every contact and allows exactly the pairs with $\theta\le 2\alpha$ across two intervals, including equality.
+
+| Chart | Unordered pairs three contacts apart | Of these, able to signal in the equator example | Extra pairs at greater contact distance in that example |
+| --- | ---: | ---: | ---: |
+| 20 homes | 60 | 0 | 0 |
+| 80 homes | 330 | 90 | 0 |
+
+The [exact checks](test_dimension.py) verify that every contact cosine is positive. Its squared value is the rational number $a^2/b$ from the integer triples. If $m$ is the smallest such square, $2\alpha<\pi$ and a pair qualifies exactly when its signed cosine reaches $2m-1$. Every pair on both charts lies strictly to one side of the cut. The qualifying pairs include homes 2 and 20 on every two-interval window of the larger chart.
+
+A separate retrospective count on that chart brackets the cut without taking a minimum. Every contact cosine exceeds $929/1000$, and the cosine for contact $(20,23)$ is below $93/100$. Doubling the squares and subtracting one places the cut strictly between $0.72$ and $0.74$. Of the pairs more than two contacts apart, 90 have cosine above $0.74$ and the other 2,710 have cosine below $0.72$.
+
+These counts concern available signals in the specified descriptions of the two books. Measuring a shortcut would require a signal outside the collection procedure and clocks for its departure and arrival. The bound of 90 assumes fixed directions, constant radius and unrestricted paths. Changing the directions, varying the radius or restricting the paths requires a separate count. The physical spatial dimension remains open.
+
 ## Replay
 
 ~~~sh
