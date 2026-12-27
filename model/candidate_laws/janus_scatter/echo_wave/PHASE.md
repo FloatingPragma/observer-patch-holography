@@ -6,7 +6,7 @@
 
 ## 2a · Which of five counts fits one panel?
 
-Use the [survey's sham arm](RETURN_PLAN.md), where both switches are disconnected and the ordinary [echo rule](README.md) runs. Use all 2,048 openings per size. Each of the 20 or 80 homes contributes its three received opening signs to $x$. Match fresh B verdicts in the neighbours' receipts by author and slot to form $b$. The [reader](phase_panel.py) gets one panel at a time, in order 3, 0, 4, 2, 1 with the labels hidden. It sees neither the turns nor the sharp answers. Zero means reading the opening directions directly.
+Use the [survey's sham arm](RETURN_PLAN.md), where both switches are disconnected and the ordinary [echo rule](README.md) runs. Use all 2,048 openings per size. Each of the 20 or 80 homes contributes its three received opening signs to $x$. Match fresh B verdicts in the neighbours' receipts by author and slot to form $b$. The [driver](phase_panel.py) passes one panel at a time to the [reader](phase.py), in order 3, 0, 4, 2, 1 with the labels hidden. The reader sees neither the turns nor the sharp answers. Zero means reading the opening directions directly.
 
 The survey recovers the exchange $S$ of the two ends of each contact. The analysis checks this chart against the fixed wiring before use. The error bounds below apply to the fixed chart unconditionally. Reporting only on agreement can only reduce the chance of reporting a false result. The bounds need independent releases with the stated probe draws. Panels within a release may depend on each other.
 
@@ -19,7 +19,7 @@ $$
 
 The inner product sums entrywise products. The mean follows from independent fair opening signs. The [echo variance proof](README.md#uncertainty-of-the-readings) gives coefficients $1-d^2,2d^2,3d^2$ times $\|H\|_F^2$ for the terminal, opening and steering contributions before the last bound for contractions.
 
-For a unit home mode $Av=\lambda v$, put $w=Jv$. Then $Uw=Sw$ and $USw=2(\lambda/3)Sw-w$. The plane has rotation angle $\theta_\lambda=\arccos(\lambda/3)$ and is orthogonal to the planes of orthogonal home modes. Write $P_\lambda$ for the projection onto all such planes at $\lambda$. Its rank is twice the home multiplicity.
+For a unit home mode $Av=\lambda v$ with $|\lambda|<3$, put $w=Jv$. Then $Uw=Sw$ and $USw=2(\lambda/3)Sw-w$. The plane has rotation angle $\theta_\lambda=\arccos(\lambda/3)$ and is orthogonal to the planes of orthogonal home modes. Write $P_\lambda$ for the projection onto all such planes at $\lambda$. Its rank is twice the home multiplicity.
 
 | Homes | Eigenvalues | Ranks on slots |
 | ---: | --- | --- |
