@@ -37,6 +37,8 @@ Each entry below has its own scope. Neither the early controls nor the later con
 | [Common turn](rotor/RATE.md) | Compare all 100 homes on ordinary openings | Both components of the last turn agree. Two sign conventions give incompatible modular intervals. |
 | [Two witnesses](rotor/RING.md) | Keep the original signs and condition on two local comparisons | Two independent signs are necessary in the stated class and sufficient for the largest common positive reference. Waiting remains unresolved. |
 | [Retained input](rotor/RETAIN.md) | Keep the direction used for the second answer | All homes see the same turn with no witness filter. A control remembering the local first answer gives a different response on returns. |
+| [Question selection](rotor/FEEDBACK.md) | Preserve the reference after readout with full support | A two-read bound limits the independent fraction of questions. |
+| [Early prefix](rotor/PENTAGON.md) | Allow the questioner to use both earlier pages | Five equal tickets preserve the entire page law. The current oblique direction still loses the signal. |
 | [Finite sequences](rotor/WORDS.md) | Allow adaptive sign thresholds and growing memory | An exact construction for any finite sequence. The measured contacts used at most two turns. |
 
 ## Reproduce the results

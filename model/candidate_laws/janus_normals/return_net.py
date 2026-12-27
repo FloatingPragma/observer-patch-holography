@@ -27,7 +27,7 @@ def paired_service(own, incoming, origin, q, pole, hand):
 
 
 def settle(level, seed, hand, order=0, *, service=paired_service, prepare=law.preparation,
-           challenge=None, advance=None):
+           challenge=None, advance=None, prefix_request=None):
     if not __debug__ or level not in (0, 1) or hand not in (-1, 0, 1) or order not in (0, 1, 2):
         raise ValueError("Check level, hand, order and enabled assertions")
     near = network.levels()[level][0].across.tolist()
@@ -61,6 +61,14 @@ def settle(level, seed, hand, order=0, *, service=paired_service, prepare=law.pr
         source = route(near, h)
         incoming = inbox[h][source][0] if k and source is not None else None
         send = network.transmit
+        prefix = None
+        if k == 2 and prefix_request is not None:
+            if advance is not None or challenge is not None:
+                raise ValueError("Early prefix requires ordinary requests")
+            prefix = tuple(janus.relay(level, h, j, item) for item in own[h])
+            assert prefix == tuple(own[h])
+            prior = own[j][0] if source is not None else prefix[0]
+            q, pole = prefix_request(h, prior, prefix[1])
         if advance is not None and (h, k) in advance.early:
             request = advance.early.pop((h, k))
             if request not in (q, network.opp[q]):
@@ -82,7 +90,8 @@ def settle(level, seed, hand, order=0, *, service=paired_service, prepare=law.pr
         assert a == b == request == q == back and (sx, sy, w) == (x, y, x*y)
         row = janus.Page(sx, q, sy, w)
         assert law.SIGN[signed(row)][pole[0]]*(1 if pole[1] & 1 else -1) == sx
-        prefix = tuple(janus.relay(level, h, j, item) for item in own[h])
+        if prefix is None:
+            prefix = tuple(janus.relay(level, h, j, item) for item in own[h])
         assert prefix == tuple(own[h]) and h not in inbox[j]
         inbox[j][h] = prefix + (row,)
         pages[h, j] = row
