@@ -10,6 +10,8 @@ The turn is a change to the law. Janus is the reference. The prediction concerns
 
 The [Echo and Relay controls](echo/README.md) change how the directional turn is chosen. Two homes that previously had no information about the tag can now predict the last two reports for the tested source. The [chart comparison](echo/CHART.md) recovers the same contacts by two methods and gives a limit on ranging from a binary response.
 
+On the [Agreement control](echo/RECEIPT.md), first responses [cannot certify movement](echo/BLIND.md). With one vacancy in a nearly full preparation, two readers can [time a return](returns/README.md) in local comparisons.
+
 ## 1 · What is changed?
 
 The [nine-rule calculation](../motion/CLASS.md) gives a design constraint. To move an isolated negative indefinitely on a regular chart, a reversible turn using only its occupied contact needs at least two distinguishable versions. With exactly two, motion forces the tag to reverse and the turn to alternate left and right.
