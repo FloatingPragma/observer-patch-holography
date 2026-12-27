@@ -1,0 +1,34 @@
+# Two local readings with the shared contact hidden
+
+**Level-indexed repair v0.1 · Level 0.** The final OPH repair law is open.
+Freeze the following predictions before running the new mixtures. Use the
+[public Collider](https://github.com/muellerberndt/large-defect-collider/tree/87b8d947ec9a925f1cfc03938951d7f7b4cc3b9a)
+and the supplied contact chart. Use the archived pure releases as checks
+of the preparation and as calibration data. Keep all four.
+
+**1 · Substrate.** Start each release with the cleared hands, one unit per
+working register, no further grants and the priority of the opening. The
+cyclic payments constrain the discrepancy of any two door counts to one.
+Reproduce all payment opcodes in the two books on each published release.
+Keep the five source labels and first arrivals outside this comparison.
+
+**2a · Observer measurements.** Neither 28 nor 31 counts any payment
+between them in its instrument. Write D and C for its cumulative debits
+and credits at the other two doors. In hundredths of an opening unit read
+75D + 138C at 28 and the running maximum of 777D − 564C at 31, starting
+at zero. Keep the signed reading too. At settlement the first reading
+should recover the amount granted at 0 and 2 combined to within 15.021
+units, the signed second to within 20.130. A release only at 36 should
+give 69% of the amount at both, to the same tolerances.
+
+**2b · Shared history.** Match every payment across their common contact
+by direction and ordinal. Require the same ordered list. The first
+reading minus the second should stay between −8.52 and 29.58 units on
+every match, including the control. Also compare credits alone with each
+scale set on source 0. Exclude no early or late payments.
+
+Use both 1541 and 1542, with opposite receipt priorities. At (0, 2) add
+(32400, 32400), (12347, 54321) and (557, 19003) units respectively
+in three fresh settlements. In a fourth add 20,000 at 36 alone. The target
+is an amount and its local progress. Neither observer is given elapsed
+time.
