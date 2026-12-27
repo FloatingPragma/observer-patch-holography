@@ -134,6 +134,46 @@ def test_native_arm_control_and_shared_stamp_error():
             assert (gap == 0) == (e == bound)
 
 
+@pytest.mark.parametrize("drift,first,always", [(0, 756, 1245), (Q(1, 1000), 890, 1513)])
+def test_local_counter_resolution(drift, first, always):
+    # For adjacent bands the lower count of the higher band eventually
+    # exceeds the upper count of the lower one, even allowing two lost ticks.
+    bands = sorted((Q(a) * (1 - drift), Q(b) * (1 + drift), name)
+                   for name, (a, b) in ft.Q18.items())
+    cutoff = max(1 + int((2 + l + h) / (h - l))
+                 for (_, l, _), (h, _, _) in zip(bands, bands[1:]))
+    separate = []
+    for n in range(1, cutoff + 1):
+        ranges = ft.local_counts(n, drift)
+        for lo, hi, name in bands:
+            low, high = ranges[name]
+            # Eliminate the three unknown phases. A proposed integer b
+            # needs b+1 > (n-1)lo and b-1 < (n+1)hi, both strict.
+            for b in (low - 1, low, high, high + 1):
+                possible = b + 1 > (n - 1) * lo and b - 1 < (n + 1) * hi
+                assert possible == (low <= b <= high)
+        ordered = [ranges[name] for _, _, name in bands]
+        separate.append(all(b < c for (_, b), (c, _) in zip(ordered, ordered[1:])))
+    assert separate.index(True) + 1 == first
+    assert not separate[always - 2] and all(separate[always - 1:])
+    assert always <= cutoff
+
+
+def test_same_local_counts_can_hide_different_durations():
+    assert ft.local_counts(756) == {
+        "euclidean": (114, 115), "terminalGram": (117, 118), "equalContact": (119, 120)
+    }
+    # Concrete counter phases realize the overlap one tick later.
+    for name, phase1, phase2 in (("terminalGram", 0, Q(99, 100)),
+                                  ("equalContact", Q(99, 100), 0)):
+        middle = 757 + phase2
+        last = middle + Q(ft.Q18[name][0]) * (middle - phase1)
+        assert int(last) - int(middle) == 119
+    for n, drift in ((0, 0), (True, 0), (1, -1), (2, 1), (1, 0.001)):
+        with pytest.raises(ValueError):
+            ft.local_counts(n, drift)
+
+
 def test_marker_order_and_grid_resolution():
     echo = Q(ft.CENTRAL_ECHO)
     assert ft.marker_schedule() == ((Q("34.684105"), Q("35.410473")), Q("0.205740"))

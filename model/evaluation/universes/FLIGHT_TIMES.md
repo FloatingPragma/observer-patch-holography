@@ -19,7 +19,7 @@ gives the wait length without the absolute intake.
 
 ## 2a · What the readers report
 
-The [Universes record](https://github.com/muellerberndt/universes/blob/374d4ea24598c1966f9acb1c16b522e5562636ea/data/in-flight-reporters.json#L118-L215)
+The [Universes record](https://github.com/muellerberndt/universes/blob/7223a1e0b1e14da16594d978346990bd50a38010/data/in-flight-reporters.json#L118-L215)
 selects four trips retrospectively from 4,096 admissions on the bounded
 level 202 continuing blank bank. A supplied passive tag follows the route
 12, 25, 10, 3, 10, 23, 38, 21, 8, 3, 0, 5, 12 and brings the remote
@@ -149,7 +149,7 @@ linear in $m,c,mU$ and division by positive $m$ is continuous.
   signature the tag fails to return by the cut. Keep that outcome
   separate from timed returns.
 
-**Control across preparations.** Forcing [trial 820](https://github.com/muellerberndt/universes/blob/374d4ea24598c1966f9acb1c16b522e5562636ea/data/in-flight-reporters.json#L1-L12)
+**Control across preparations.** Forcing [trial 820](https://github.com/muellerberndt/universes/blob/7223a1e0b1e14da16594d978346990bd50a38010/data/in-flight-reporters.json#L1-L12)
 onto the same origins and rate lowers the upper bound to $1111/562$,
 below $4395/2219$. That trial has a [different preparation](https://github.com/muellerberndt/universes/blob/374d4ea24598c1966f9acb1c16b522e5562636ea/data/timed-gate-returns.json#L167-L195).
 This rejects pooling the raw books under those assumptions. Inferring
@@ -158,7 +158,7 @@ changes in handling and travel from changes in clock rate.
 
 ## A second test on ordinary records
 
-**2a and 2b.** The [level 0 settlement](https://github.com/muellerberndt/universes/blob/374d4ea24598c1966f9acb1c16b522e5562636ea/data/in-flight-reporters.json#L216-L326)
+**2a and 2b.** The [level 0 settlement](https://github.com/muellerberndt/universes/blob/7223a1e0b1e14da16594d978346990bd50a38010/data/in-flight-reporters.json#L216-L326)
 uses seed 1541 and one release of 64,800 units at home 0. Its reported
 archive digest is
 `420def49ce0ebd9b1138fc3f58c1a0cb0aa4ed605896fef44028af4076aa3d23`.
@@ -238,11 +238,69 @@ ranges under the stated errors. The missing measurement is an
 independently calibrated interval ratio at home 18. Its two native
 gaps of two credits each do not measure that ratio.
 
-### Can home 18 report just the order?
+### Can home 18 use a counter without knowing its frequency?
 
-The [two proposed markers](https://github.com/muellerberndt/universes/blob/374d4ea24598c1966f9acb1c16b522e5562636ea/data/in-flight-reporters.json#L326-L394)
-replace precise timing at home 18 by two comparisons against the same
-reply. Neither marker is in the recorded run. Assume they take the same
+Yes, provided it can check the stability of an independent counter.
+Read its completed cycles at home 18's two intakes and at its reply
+(credits 114, 116 and 118). Let $n$ and $b$ be the two successive
+differences. The counter runs freely through all three readings. It needs
+no synchronization, reset or absolute frequency. Assume the three
+snapshots miss no cycles and leave the events unchanged.
+
+Let $w$ be the ratio of cycles elapsed in the two intervals, second
+over first, including fractions of a cycle. For a proposed $q$ band
+and a bound on the ratio of mean frequencies, multiply their endpoints
+to get the possible range $[l,h]$ of $w$. For $n\ge1$ the possible
+integers $b$ are exactly
+
+$$
+\lfloor(n-1)l\rfloor\ \le b\le\ \lceil(n+1)h\rceil .
+$$
+
+Indeed, let $x,y$ be the unknown fractional cycles at the two intakes.
+The reply count is $\lfloor y+w(n+y-x)\rfloor$. The expression inside
+the floor fills the open interval from $(n-1)l$ to $1+(n+1)h$ by
+continuity as $x,y$ range over $[0,1)$ and $w$ over its band. This
+uses the same middle reading twice.
+
+With equal mean frequencies the first separating count is **756**.
+The three predicted reply counts are 114–115, 117–118 and 119–120 in
+the order above. At 757 the last two alternatives can both give 119.
+Every count from **1,245** separates them all. If the mean frequency
+ratio may differ from one by 0.001, the corresponding first and
+permanent thresholds are **890** and **1,513**. To verify the finite
+[search](test_flight_times.py), take adjacent bands with facing
+endpoints $l'<h'$. Once $(n-1)h'-(n+1)l'>2$, even the two integer
+roundings leave a gap for every larger $n$.
+
+The native books supply neither this counter nor its stability check.
+At a symmetric fractional drift allowance of $411480/70820946$ (about
+0.581%), terminal Gram and equal contact can give the same cycle ratio
+even at unlimited resolution. This follows by equating their nearest
+endpoints after multiplying by one plus and one minus the allowance.
+An outcome outside every band challenges the three supplied calendars
+or the reader assumptions.
+
+### Why the direct payment cannot test marker order
+
+The [direct link control](https://github.com/muellerberndt/universes/blob/7223a1e0b1e14da16594d978346990bd50a38010/data/in-flight-reporters.json#L393-L433)
+reports 143,640 returns examined. Each direct delivery finishes within
+the sender's turn. A direct payment that 31 sends before receiving the
+reply must therefore reach 18 before 18 sends that reply. The two
+directions cannot cross in transit. On reply 11, home 31 reads marker
+7, a missing mark or the stale value 6 as the copy changes. A copied
+ordinal checks the report. It gives no independent flight duration.
+
+Both [proposed markers](https://github.com/muellerberndt/universes/blob/7223a1e0b1e14da16594d978346990bd50a38010/data/in-flight-reporters.json#L326-L392)
+would need new launches between consecutive entries at home 31, the
+send at 189 and the reply receipt at 190. On this service both must
+arrive before home 18 sends its reply (entry 239), whatever the
+geometry. The next recorded send at 31, entry 195, was already too late.
+
+### What a separate route would need
+
+For comparison, suppose two independent markers can travel while 18
+sends the reply. Neither is in the recorded run. Assume they take the same
 outward time as the prior payment and leave the reply unchanged, up to a
 bounded combined error. Then the arrival of a marker launched after
 delay $d$, relative to the reply, is $d-Pq$. Positive means after.
@@ -278,7 +336,7 @@ If travel varies freely, the order cannot select a reconstruction.
 
 Run the [bound calculation](flight_times.py) offline. An optional path
 to the raw JSON checks every extracted stamp and the archive SHA-256
-`f66b82b1e563388573b7e3ddd361d0588fa0c06afb9d40b681cd23b3a14b086a`.
+`10dfa356228a3e957e7525ed32053e74d79fdeb7691e2ff4adf560003dc8fecb`.
 
 ```sh
 python -m model.evaluation.universes.flight_times

@@ -11,8 +11,8 @@ from typing import NamedTuple
 
 
 # muellerberndt/universes, data/in-flight-reporters.json, raw bytes including LF.
-SOURCE = "374d4ea24598c1966f9acb1c16b522e5562636ea"
-SHA256 = "f66b82b1e563388573b7e3ddd361d0588fa0c06afb9d40b681cd23b3a14b086a"
+SOURCE = "7223a1e0b1e14da16594d978346990bd50a38010"
+SHA256 = "10dfa356228a3e957e7525ed32053e74d79fdeb7691e2ff4adf560003dc8fecb"
 ROUTE = (12, 25, 10, 3, 10, 23, 38, 21, 8, 3, 0, 5, 12)
 
 
@@ -75,8 +75,9 @@ def marker_gaps():
 
 
 def marker_schedule(divisions=None):
-    """Choose one delay per gap. Return delays and the strict joint error limit.
+    """Delays and strict joint error limit for an independent travelling marker.
 
+    The direct payment service cannot perform this comparison.
     With divisions, the launcher must use whole ticks of a replayed central
     echo divided into that many equal parts. None as a result means no fit.
     """
@@ -102,6 +103,23 @@ def resolution():
         yield first, second, (high - low) / (2 * (2 + low + high))
 
 
+def local_counts(intake_count, drift=0):
+    """Inclusive reply counts for an independent free-running counter at 18.
+
+    Drift bounds the departure from unity of the second interval's mean
+    frequency divided by the first's. The starting phase is unknown.
+    """
+    if type(intake_count) is not int or intake_count < 1:
+        raise ValueError("Need a positive integer intake count")
+    if type(drift) not in (int, Fraction) or not 0 <= drift < 1:
+        raise ValueError("Need exact fractional drift in [0, 1)")
+    return {
+        name: (floor((intake_count - 1) * Fraction(lo) * (1 - drift)),
+               ceil((intake_count + 1) * Fraction(hi) * (1 + drift)))
+        for name, (lo, hi) in Q18.items()
+    }
+
+
 def verify(raw):
     """Check all the extracted stamps against a local copy of the pinned record."""
     if sha256(raw).hexdigest() != SHA256:
@@ -109,6 +127,11 @@ def verify(raw):
     data = json.loads(raw)
     arms = data["originalWholeZeroDischarge"]["twoTimedArms"]
     markers = arms["twoNewMarkers"]["forecastOnly"]
+    control = arms["twoNewMarkers"]["directLinkControl"]
+    if (control["returnsExamined"] != 143640
+            or [control["reply11At31"][key][-1] for key in ("open", "withheld18", "stale18")]
+            != [7, -1, 6]):
+        raise ValueError("Direct link control differs from archive")
     if (markers["twoNewLaunchDelays"] != ["35", "177/5"]
             or markers["centralEchoUnits"] != CENTRAL_ECHO):
         raise ValueError("Marker settings differ from archive")
@@ -219,9 +242,12 @@ if __name__ == "__main__":
         print(name, "conditional round trip without handling", *bounds)
     for left, right, bound in resolution():
         print(left, right, "require stamp error below", bound)
+    for count in (756, 757, 1245):
+        print("home 18 independent counter", count, "reply ranges", local_counts(count))
     for divisions in (None, 33, 51):
         delays, margin = marker_schedule(divisions)
-        print("marker grid", divisions, "delays", *delays, "strict error limit", margin)
+        print("independent route only, grid", divisions, "delays", *delays,
+              "strict error limit", margin)
     for span in (0, 1):
         a, b = rate_bounds(FLIGHTS, span=span)
         print("leg span", span, "rate bounds", a, b, "least stamp error",
