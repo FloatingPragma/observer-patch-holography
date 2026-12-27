@@ -10,7 +10,7 @@ Janus is a research candidate. The final OPH law has not been found.
 The name refers to the two faces of the comparison, one looking back
 at a previous answer and one looking forward to the next request.
 
-[Rule and memory](SPEC.md) · [Direct solution](DIRECT.md) · [Measurement proof](MEASUREMENTS.md) · [Fields and causal order](FIELDS.md) · [Research journal](JOURNAL.md) · [Scorecard](SCORECARD.md)
+[Rule and memory](SPEC.md) · [Direct solution](DIRECT.md) · [Measurement proof](MEASUREMENTS.md) · [Predictions from deliveries](split_reader/README.md) · [Fields and causal order](FIELDS.md) · [Research journal](JOURNAL.md) · [Scorecard](SCORECARD.md)
 
 ## What the observers can check
 

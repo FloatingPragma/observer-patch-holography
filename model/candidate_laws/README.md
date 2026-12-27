@@ -34,6 +34,8 @@ Three experimental rules change the answer or the memory it leaves. [Janus Balan
 
 [Janus Cadence](janus_cadence/README.md) tests whether two field readings can slow together. They can on a prepared patch. Repeating the same samples at different rates fails on [overlapping patches](janus_cadence/OVERLAP.md) for a general launch. Three controlled comparisons let a sender separate a contact response from a detector wait. The extra count occurs after the packet arrives. Proper duration is open. [Scorecard](janus_cadence/SCORECARD.md)
 
+The [Janus directional comparison](janus/split_reader/README.md) tests which answers an observer can predict from deliveries. [Janus Turn](janus_turn/README.md) tests what survives to a later reply. [Janus Scatter](janus_scatter/README.md) keeps a reversible sign record. In its [alternating control](janus_scatter/alternating/README.md) two groups predict six more arrivals from the first six. The signal travels over contacts. Physical distance, duration and particle identity remain open. [Turn scorecard](janus_turn/SCORECARD.md) · [Scatter scorecard](janus_scatter/SCORECARD.md)
+
 ## Criteria for one law
 
 A law that assumes the Born rule or prescribes the quantum update after a measurement can test their consequences. It remains incomplete until it explains why those rules follow from repair. A programmed gauge action, a supplied metric and an imposed Einstein equation leave the corresponding derivations open. No current law closes all four chains on one construction.
