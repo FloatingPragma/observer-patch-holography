@@ -4,6 +4,8 @@
 
 [Plan](RANGE_PLAN.md) · [Reader](ranging.py) · [Full-book digests](ranging.json) · [Independent checks](test_ranging.py) · [Surface reconstruction](surface.py)
 
+The [direct receipt reader](RECEIPT.md) recovers the missing antipodes from the same books and handles multiple launches. Even with this correction, a [fixed-turn explanation](BLIND.md) predicts exactly the same first counts.
+
 ## What is actually read?
 
 Use each incoming slot with either tag as in the [alternating preparation](../README.md). Leave all other opening contacts empty. The home receiving the first occupied report is the source. It counts zero if its first active publication already has a negative turn. Each other home counts on its own list, without seeing the source's turn, the tag or the opening copies. If coverage stops new publication before a change, report absence. An empty preparation gave no changes. The two services use matched openings and identical sign trajectories.

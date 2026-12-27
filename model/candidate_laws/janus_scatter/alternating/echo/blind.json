@@ -1,0 +1,89 @@
+[
+  {
+    "level": 0,
+    "cycles": [
+      [
+        5,
+        12
+      ]
+    ],
+    "isolated": {
+      "count": 121,
+      "books": "2342a10eb0304158fc2f36903a53e19b0c2c54a39628aa496d53e423f017088d",
+      "errors": [
+        1080,
+        0,
+        0
+      ],
+      "first_difference": [
+        [
+          0,
+          60
+        ]
+      ]
+    },
+    "original": null,
+    "fresh": {
+      "count": 128,
+      "books": "d692ee2d9e3d4d68a176a56b7a4ab794bbac2d881ab598df177c603fdd9fd1e2",
+      "errors": [
+        10494,
+        2690,
+        0
+      ],
+      "first_difference": []
+    }
+  },
+  {
+    "level": 1,
+    "cycles": [
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        30
+      ]
+    ],
+    "isolated": {
+      "count": 481,
+      "books": "7a7dc5da6aba9eaa7cac13e3a158f326637ee9ffda4c2ee6d05ed974405b6c08",
+      "errors": [
+        10080,
+        36360,
+        0
+      ],
+      "first_difference": [
+        [
+          0,
+          60
+        ],
+        [
+          11,
+          180
+        ]
+      ]
+    },
+    "original": {
+      "count": 256,
+      "books": "67dca131660a1a5414fd14ac9362d509e7a38f4d3e9781a688f1a03e9c3ec6c5",
+      "errors": [
+        254956,
+        70853,
+        0
+      ],
+      "first_difference": []
+    },
+    "fresh": {
+      "count": 128,
+      "books": "60fa55f5aeb7e910dd4018c60f1d7421f1403221edf5b24641d74c2f2fc4b708",
+      "errors": [
+        127312,
+        35253,
+        0
+      ],
+      "first_difference": []
+    }
+  }
+]
