@@ -1,0 +1,13 @@
+# Can the second answer reveal a fact created after confirmation?
+
+**Janus Normals · challenge control · 1, 2a and 2b.** The neighbour calculates the product of the original reports before returning it to the author. Timing that product from the completed page can therefore put the proposed launch after the information is already available. Test a new bit with an unambiguous order relative to confirmation. The final law remains open.
+
+Use the [arrival control](ARRIVAL.md) with the same positive first tags on 20 and 80 homes. After a sender records its first confirmed page, send one extra signed pulse to that page's recipient if this is a return contact. Use the same question axis and a fresh independent fair sign $z$. Both endpoints record it in a separate local receipt. Retain all original pages. Use $zv$ instead of $v$ only as the input to the second comparison at the receiver. Keep the third comparison's sector tied to the original directions. No other question, private pole or service changes.
+
+Freeze the contact lists from the independent arrival panels. Start at 52000000 for 1024 openings on 20 homes and 52100000 for 4096 on 80. Check the complete journals against the independent implementation and both endpoints' pulse receipts. The collectors see the usual pages. Only the two endpoints need the extra receipt to score an answer. Require the number of ordered challenges to agree with the frozen list.
+
+* At every link, count all second questions on the axis of the incoming first answer. The receiver's signed direction on this axis must be $zv$. Compare to an answer fixed before the new pulse even when the ordinary first answer and the next question are known. Check that withholding $z$ and predicting $v$ alone fails.
+* Across all eligible inputs the mean of $r\cdot(zv)$ must be $1/3$ at every link. Without the correction the mean of $r\cdot v$ must be zero. Here $r$ is the receiver's signed second direction.
+* On the [complete oblique circuits](LOOP_PLAN.md), compute the same early score with $zv$ in the cross product and the original $g$. Predict zero. The late score retains the prediction $\sin(\pi/5)$. Keep the sign available only at the two ends of each challenge for this calculation.
+
+Use simultaneous 95 percent intervals across all 142 direction scores and four phase scores. For $n$ draws with absolute bound $B$ use $B\sqrt{2\log(5840)/n}$, with $B=1$ for direction and $3\sqrt5/2$ for phase. Preserve all mistakes and tied readings. These comparisons test the order of information. Transmission time, response time and time spent waiting for the next local comparison still need to be separated.
