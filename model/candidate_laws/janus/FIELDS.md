@@ -29,6 +29,18 @@ list and check the reciprocal receipt at the corresponding slot. Every
 match is unique in these trials and agrees with the supplied addresses.
 Repeated identical sequences could make the match ambiguous elsewhere.
 
+## Exclusive pairs
+
+In an [order test](signed_delivery/README.md), five marked events on
+the reference law give at most nine of the ten possible exclusive
+pairs. The bound follows from the one ordered journal at each home.
+Both screen sizes attain it. A supplied memory experiment after v1
+uses the two contact verdicts to route later records. On 80 homes
+two observers then share 25 pairs of eight marked comparisons.
+A [light return test](../../evaluation/universes/FIVE_IMAGES.md)
+gives a way to distinguish surface explanations if the observers can
+establish optical reachability.
+
 ## Consensus order
 
 **2b · Which events depend on one another?** Count a reply once, however
