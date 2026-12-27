@@ -75,3 +75,14 @@ separate test. This is a lower bound for readers of totals.
 Use both cleared openings. Also release (i+1)² + 7 units at every
 working register i simultaneously and test the three panels. Check
 the witnesses on the actual payment opcodes.
+
+## Does keeping order always suffice?
+
+In the preceding pairs all 35 outside payment words changed. Now repeat
+the construction with a common background. Take K = 257. Fund the chosen
+boundary with 120 units and both its working neighbours with 2,700 each.
+Add either 3K at the boundary or K at each neighbour. Keep both openings
+and all six triples. Predict equality of every ordered payment opcode
+outside the triple, despite the difference of 257 units. Inspect the
+upper label bits separately. No statement about those bits, copied
+pages or other extra information is needed for the prediction.
