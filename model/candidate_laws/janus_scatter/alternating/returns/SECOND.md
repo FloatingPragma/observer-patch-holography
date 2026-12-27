@@ -45,4 +45,4 @@ python -B -m model.candidate_laws.janus_scatter.alternating.returns.second "$KER
 
 The [counts](second.json) give the digest of all canonical Collider books checked against Python as in the [first experiment](README.md#replay). Histogram rows end with frequency. Meeting rows give first possible change and first actual change, with zero for none. Choice rows give launch and history counts. Width rows give receipt and number of possible pairs. Mark rows give expected delay, presence at each mark and next delay or zero if unavailable. Timing rows give outcome, local all-clear and pooled certificate. Joint rows omit the certificate. A mistake lists both launch addresses, the event address, both marks and the admitted counts.
 
-The [next test](CORRECTION_PLAN.md) asks whether exceptional turns alone can correct the mistake.
+The [slip correction](CORRECTION.md) recovers the missed count and tests fresh conditions.

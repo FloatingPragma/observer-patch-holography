@@ -1,0 +1,7 @@
+# Which receivers suffice?
+
+**Janus Scatter · Agreement · 2a and 2b.** The [two-vacancy result](CORRECTION.md) used turns from all authors. Can a smaller group do this with only what they hear? The final law remains open.
+
+Use the 20 homes on no five-cycle. Call these centres and the rest corners. Keep only the turns delivered directly by their 60 corner neighbours. Hide own words, individual sign pages, all tags and all opening copies. Pool the labelled reports after settlement. Use a catalogue that allows either deflection at each meeting without checking the earlier tags. Test all pairs on receipts 2 through 10. For each receipt find the earliest prefix of turn reports that identifies the two slots in every case. Also repeat on the [fresh bookings](CORRECTION_PLAN.md) with the same digest.
+
+A calculation before this follow-up found that missing the last turn of corner 0 can make two paths from vacancies at 0 and 21 indistinguishable. The critical sign should be the opening tag received at 41. Compare the last turn at 0 to this tag after decoding. Test every orientation-preserving chart translation of that pair, for twelve fresh seeds per translation. In the order of the [translations](../../order.py), use $49300000+12a+b$ with zero-based translation index $a$ and repeat $b$. Leave all tags random. Count every translation where both critical signs occur. Check independent Python settlement against the Collider throughout.
