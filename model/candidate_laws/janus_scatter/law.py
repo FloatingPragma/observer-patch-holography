@@ -21,6 +21,19 @@ def read(word):
     return rotate([b.y * a[i] * prod(a) for i, b in enumerate(pages[1::2])], -route)
 
 
+def tag(word, k):
+    """Use only on an occupied contact. Read the pair addressed by its second page."""
+    delta = word[0]
+    return word[1+k].x if not delta else word[1+2*((k+delta) % 3)].y
+
+
+def alternate(incoming):
+    """0 is empty. The two other values are the tags of occupied contacts."""
+    tags = [b for b in incoming if b]
+    shift = tags[0] if len(tags) == 1 else -1
+    return rotate([-b for b in incoming], shift)
+
+
 def settle(level, seed, rule="scatter", mark=-2, order=0, *, negatives=None):
     """mark=-2 draws ordinary signs, -1 sets all positive, 0 or 1 marks one."""
     if mark not in (-2, -1, 0, 1) or (rule != "scatter" and mark != -2):
@@ -34,7 +47,7 @@ def settle(level, seed, rule="scatter", mark=-2, order=0, *, negatives=None):
         negatives = () if mark == -1 else (mark,)
     if rule == "free":
         return turn.settle(level, seed, order=order)
-    if rule not in ("scatter", "fixed", "reset", "routed"):
+    if rule not in ("scatter", "fixed", "reset", "routed", "alternating"):
         raise ValueError("Invalid rule")
     near = network.levels()[level][0].across.tolist()
     tapes = [Random(f"Janus turn/{seed}/{h}") for h in range(len(near))]
@@ -57,18 +70,24 @@ def settle(level, seed, rule="scatter", mark=-2, order=0, *, negatives=None):
 
         back = [(heard[j], near[j].index(h)) for j in neighbours]
         u = [read(word)[k] for word, k in back]
-        v = rotate(u, 1 if rule == "fixed" or sum(u) > 0 else -1)
+        tags = None
+        if rule == "alternating":
+            tags = alternate([tag(word, k) if sign < 0 else 0
+                              for sign, (word, k) in zip(u, back, strict=True)])
+            v = [-1 if b else 1 for b in tags]
+        else:
+            v = rotate(u, 1 if rule == "fixed" or sum(u) > 0 else -1)
         incoming = [turn.active(word, k) for word, k in back]
         ps = [turn.direction(page) for page in incoming]
         if r > 1:
             delta = votes[h]
-        elif rule == "routed":
+        elif rule in ("routed", "alternating"):
             delta = prod(u)
         else:
             delta = turn.orientation(*ps) or prod(u)
-        if rule in ("reset", "routed"):
-            pairs = list(walk.pairs(level, h, neighbours, delta, ps, v, rng))
-            if rule == "routed":
+        if rule in ("reset", "routed", "alternating"):
+            pairs = list(walk.pairs(level, h, neighbours, delta, ps, v, rng, tags))
+            if rule in ("routed", "alternating"):
                 tally = sum(b.y for _, b in pairs)
             else:
                 tally = sum(turn.orientation(turn.direction(b), turn.direction(a), p) or b.y

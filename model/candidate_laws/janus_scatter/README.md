@@ -65,6 +65,8 @@ A [pair of signs](motion/README.md) entering home 0 together meets at home 4 on 
 
 On an [unlimited regular chart](motion/REGULAR.md), six negatives suffice for sustained translation and every smaller finite group returns in place. This is a calculation of the same sign operation. The settled spheres have corners and a stop. They do not test indefinite motion.
 
+What must change for a lone sign to travel? [Nine possible turns](motion/CLASS.md) all fail on the regular chart. Keeping one extra distinction in the existing pulses forces an alternating turn for isolated motion under the stated constraints. In the [alternating control](alternating/README.md) one sign reached nine links in 480 of 480 launches on 80 homes. Two groups each predicted the last six arrivals from the first six. The control spends one fresh mask choice per passage.
+
 ## What independent groups can infer
 
 The [input axis](AXIS.md) can remain visible in a later reply even when every first verdict has the same probabilities. Changing the second verdict alone cannot remove that effect.

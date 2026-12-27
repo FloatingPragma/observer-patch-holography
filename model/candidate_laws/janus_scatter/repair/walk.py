@@ -32,8 +32,14 @@ def page(level, h, peer, p, ticket, mask=None):
     return law.service(level, h, peer, p, q, u)
 
 
-def pairs(level, h, neighbours, shift, ps, outgoing, rng):
+def pairs(level, h, neighbours, shift, ps, outgoing, rng, tags=None):
     tickets = [draw(rng) for _ in range(6)]
+    if tags is not None:
+        for i in range(3):
+            b = tags[(i-shift) % 3]
+            if b:
+                q, _, u = tickets[2*i]
+                tickets[2*i] = q, b, u
     for i, p in enumerate(ps):
         first = page(level, h, neighbours[(i+shift) % 3], p, tickets[2*i])
         k = (i-shift) % 3
