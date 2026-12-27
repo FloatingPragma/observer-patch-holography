@@ -6,6 +6,8 @@ The turn is a change to the law. Janus is the reference. The prediction concerns
 
 [Plan](PLAN.md) · [Local operation](../law.py) · [Cost of retaining a tag](COST.md) · [Released counts](results.json) · [Checks](test_alternating.py)
 
+[Two remote readers](PASSAGE.md) tried to detect the passage from their own angular correlations. Neither resolved it. A separate routing check missed one prediction in eight. A fresh repeat agreed with the original rate. The [bound on all direct messages](VISIBILITY.md) gives the best possible discrimination limit without forwarded openings.
+
 ## 1 · What is changed?
 
 The [nine-rule calculation](../motion/CLASS.md) gives a design constraint. To move an isolated negative indefinitely on a regular chart, a reversible turn using only its occupied contact needs at least two distinguishable versions. With exactly two, motion forces the tag to reverse and the turn to alternate left and right.
