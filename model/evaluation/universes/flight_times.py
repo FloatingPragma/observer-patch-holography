@@ -11,8 +11,8 @@ from typing import NamedTuple
 
 
 # muellerberndt/universes, data/in-flight-reporters.json, raw bytes including LF.
-SOURCE = "b4a9fc5dc7b7881c0d2d2e4f101ba8f569e24da5"
-SHA256 = "92cdb2144244bf41c745539b3704fa30de93152163643698ae5d14526627a29d"
+SOURCE = "374d4ea24598c1966f9acb1c16b522e5562636ea"
+SHA256 = "f66b82b1e563388573b7e3ddd361d0588fa0c06afb9d40b681cd23b3a14b086a"
 ROUTE = (12, 25, 10, 3, 10, 23, 38, 21, 8, 3, 0, 5, 12)
 
 
@@ -67,6 +67,34 @@ def flight_sums():
             for name, (a, b) in Q18.items()}
 
 
+def marker_gaps():
+    """Open launch-delay intervals separating adjacent handling durations."""
+    pair = Fraction(CENTRAL_PAIR)
+    bands = sorted((pair * Fraction(a), pair * Fraction(b)) for a, b in Q18.values())
+    return [(lo, hi) for (_, lo), (hi, _) in zip(bands, bands[1:])]
+
+
+def marker_schedule(divisions=None):
+    """Choose one delay per gap. Return delays and the strict joint error limit.
+
+    With divisions, the launcher must use whole ticks of a replayed central
+    echo divided into that many equal parts. None as a result means no fit.
+    """
+    if divisions is not None and (type(divisions) is not int or divisions < 1):
+        raise ValueError("Need a positive integer number of divisions")
+    delays, margins = [], []
+    for lo, hi in marker_gaps():
+        delay = (lo + hi) / 2
+        if divisions is not None:
+            tick = Fraction(CENTRAL_ECHO) / divisions
+            delay = round(delay / tick) * tick
+        if not lo < delay < hi:
+            return None
+        delays.append(delay)
+        margins.append(min(delay - lo, hi - delay))
+    return tuple(delays), min(margins)
+
+
 def resolution():
     """Strict stamp error limits as fractions of the true intake separation."""
     intervals = sorted((Fraction(a), Fraction(b), name) for name, (a, b) in Q18.items())
@@ -80,6 +108,10 @@ def verify(raw):
         raise ValueError("Wrong flight archive SHA-256")
     data = json.loads(raw)
     arms = data["originalWholeZeroDischarge"]["twoTimedArms"]
+    markers = arms["twoNewMarkers"]["forecastOnly"]
+    if (markers["twoNewLaunchDelays"] != ["35", "177/5"]
+            or markers["centralEchoUnits"] != CENTRAL_ECHO):
+        raise ValueError("Marker settings differ from archive")
     example = arms["conditionalExampleWithSharedCentralAnd28Times"]
     if (example["centralPair"], example["centralEcho"]) != (CENTRAL_PAIR, CENTRAL_ECHO):
         raise ValueError("Central times differ from archive")
@@ -187,6 +219,9 @@ if __name__ == "__main__":
         print(name, "conditional round trip without handling", *bounds)
     for left, right, bound in resolution():
         print(left, right, "require stamp error below", bound)
+    for divisions in (None, 33, 51):
+        delays, margin = marker_schedule(divisions)
+        print("marker grid", divisions, "delays", *delays, "strict error limit", margin)
     for span in (0, 1):
         a, b = rate_bounds(FLIGHTS, span=span)
         print("leg span", span, "rate bounds", a, b, "least stamp error",

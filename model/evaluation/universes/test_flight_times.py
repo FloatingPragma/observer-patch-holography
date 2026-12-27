@@ -134,6 +134,35 @@ def test_native_arm_control_and_shared_stamp_error():
             assert (gap == 0) == (e == bound)
 
 
+def test_marker_order_and_grid_resolution():
+    echo = Q(ft.CENTRAL_ECHO)
+    assert ft.marker_schedule() == ((Q("34.684105"), Q("35.410473")), Q("0.205740"))
+    # Independent exhaustive scan of the actual handling bands. Check both
+    # published marker orders and every grid through the first improved one.
+    low, middle, high = ((Q("34.163477"), Q("34.163479")),
+                         (Q("35.204731"), Q("35.204733")),
+                         (Q("35.616213"), Q("35.616213")))
+    assert ft.marker_gaps() == [(low[1], middle[0]), (middle[1], high[0])]
+    for n in range(1, 52):
+        ticks = [j * echo / n for j in range(n + 1)]
+        limit = min(max(min(t - l, h - t) for t in ticks)
+                    for l, h in ((low[1], middle[0]), (middle[1], high[0])))
+        result = ft.marker_schedule(n)
+        assert (result is None) == (limit <= 0)
+        if n < 33 or n == 38:
+            assert result is None
+        if n == 33:
+            assert result is not None
+        if result is not None:
+            assert result[1] == limit
+        assert (limit > Q("0.195267")) == (n == 51)
+    assert ft.marker_schedule(51)[0] == (47 * echo / 51, 48 * echo / 51)
+    for d, e in [(35, Q("35.4")), ft.marker_schedule()[0], ft.marker_schedule(51)[0]]:
+        assert low[1] < d < middle[0] <= middle[1] < e < high[0]
+    with pytest.raises(ValueError):
+        ft.marker_schedule(0)
+
+
 def test_reject_inapplicable_inputs():
     with pytest.raises(ValueError, match="SHA-256"):
         ft.verify(b"{}")

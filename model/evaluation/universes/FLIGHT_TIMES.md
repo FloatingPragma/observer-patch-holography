@@ -19,7 +19,7 @@ gives the wait length without the absolute intake.
 
 ## 2a · What the readers report
 
-The [Universes record](https://github.com/muellerberndt/universes/blob/b4a9fc5dc7b7881c0d2d2e4f101ba8f569e24da5/data/in-flight-reporters.json#L118-L215)
+The [Universes record](https://github.com/muellerberndt/universes/blob/374d4ea24598c1966f9acb1c16b522e5562636ea/data/in-flight-reporters.json#L118-L215)
 selects four trips retrospectively from 4,096 admissions on the bounded
 level 202 continuing blank bank. A supplied passive tag follows the route
 12, 25, 10, 3, 10, 23, 38, 21, 8, 3, 0, 5, 12 and brings the remote
@@ -149,16 +149,16 @@ linear in $m,c,mU$ and division by positive $m$ is continuous.
   signature the tag fails to return by the cut. Keep that outcome
   separate from timed returns.
 
-**Control across preparations.** Forcing [trial 820](https://github.com/muellerberndt/universes/blob/b4a9fc5dc7b7881c0d2d2e4f101ba8f569e24da5/data/in-flight-reporters.json#L1-L12)
+**Control across preparations.** Forcing [trial 820](https://github.com/muellerberndt/universes/blob/374d4ea24598c1966f9acb1c16b522e5562636ea/data/in-flight-reporters.json#L1-L12)
 onto the same origins and rate lowers the upper bound to $1111/562$,
-below $4395/2219$. That trial has a [different preparation](https://github.com/muellerberndt/universes/blob/b4a9fc5dc7b7881c0d2d2e4f101ba8f569e24da5/data/timed-gate-returns.json#L167-L195).
+below $4395/2219$. That trial has a [different preparation](https://github.com/muellerberndt/universes/blob/374d4ea24598c1966f9acb1c16b522e5562636ea/data/timed-gate-returns.json#L167-L195).
 This rejects pooling the raw books under those assumptions. Inferring
 proper time or range requires an independent comparison that distinguishes
 changes in handling and travel from changes in clock rate.
 
 ## A second test on ordinary records
 
-**2a and 2b.** The [level 0 settlement](https://github.com/muellerberndt/universes/blob/b4a9fc5dc7b7881c0d2d2e4f101ba8f569e24da5/data/in-flight-reporters.json#L216-L326)
+**2a and 2b.** The [level 0 settlement](https://github.com/muellerberndt/universes/blob/374d4ea24598c1966f9acb1c16b522e5562636ea/data/in-flight-reporters.json#L216-L326)
 uses seed 1541 and one release of 64,800 units at home 0. Its reported
 archive digest is
 `420def49ce0ebd9b1138fc3f58c1a0cb0aa4ed605896fef44028af4076aa3d23`.
@@ -238,11 +238,47 @@ ranges under the stated errors. The missing measurement is an
 independently calibrated interval ratio at home 18. Its two native
 gaps of two credits each do not measure that ratio.
 
+### Can home 18 report just the order?
+
+The [two proposed markers](https://github.com/muellerberndt/universes/blob/374d4ea24598c1966f9acb1c16b522e5562636ea/data/in-flight-reporters.json#L326-L394)
+replace precise timing at home 18 by two comparisons against the same
+reply. Neither marker is in the recorded run. Assume they take the same
+outward time as the prior payment and leave the reply unchanged, up to a
+bounded combined error. Then the arrival of a marker launched after
+delay $d$, relative to the reply, is $d-Pq$. Positive means after.
+A separate repeat for each marker needs the same matched reply and
+the same bounds in both repeats.
+
+| Handling time $Pq$ in the supplied units | First marker | Second marker |
+| --- | --- | --- |
+| Euclidean, 34.163477 to 34.163479 | after | after |
+| Terminal Gram, 35.204731 to 35.204733 | before | after |
+| Equal contacts, 35.616213 | before | before |
+
+One marker must fall in each open gap between bands. The two midpoints
+**34.684105 and 35.410473** maximize the smaller clearance. The combined
+error per comparison must stay strictly below **0.205740** to guarantee
+this table. At equality the tighter gap allows a tie. The proposed delays
+35 and 35.4 give 0.195267 with the rounded bands used here.
+
+Home 31 could instead divide a reproducible **earlier** echo of length
+$E$ into equal parts. On each grid the nearest tick to each midpoint
+maximizes its clearance. The first grid with both gaps occupied has 33
+parts. A finer grid can miss a gap again, as happens at 38 parts.
+The first to beat 0.195267 has **51 parts**. Send at ticks 47 and
+48 for clearance above 0.19876. These minima concern uniform grids with
+zero at launch. They follow by [checking every tick through 51](test_flight_times.py).
+
+This design needs a calibrated trigger at 31. One native credit between
+send and reply supplies no such subdivisions. Include trigger error,
+differences in travel and any shift in handling in the combined error.
+If travel varies freely, the order cannot select a reconstruction.
+
 ## Replay
 
 Run the [bound calculation](flight_times.py) offline. An optional path
 to the raw JSON checks every extracted stamp and the archive SHA-256
-`92cdb2144244bf41c745539b3704fa30de93152163643698ae5d14526627a29d`.
+`f66b82b1e563388573b7e3ddd361d0588fa0c06afb9d40b681cd23b3a14b086a`.
 
 ```sh
 python -m model.evaluation.universes.flight_times
