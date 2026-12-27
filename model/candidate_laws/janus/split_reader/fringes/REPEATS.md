@@ -36,4 +36,4 @@ at the same simultaneous coverage under this alternative. To see the separation,
 
 For $Q\le4$ the sum of deficits is at least $Q/2-Q^2/24\ge21/32$ by the cosine bound through degree four. Above 4 the chord bound for the sine on $[0,\pi/2]$ gives at least $2Q/\pi^2>21/32$. The stated probability bound follows by dividing the sum of the two measured upper bounds by $21/32$. There is no assumption about the distribution outside the band.
 
-These repeat data constrain a precession of the last retained direction. They neither measure an elapsed duration between the collecting homes nor constrain rotations on a different algebra of joint records.
+These repeat data constrain a precession of the last retained direction. They neither measure an elapsed duration between the collecting homes nor constrain rotations on a different algebra of joint records. The [memory comparison](MEMORY.md) drops the rotation assumption and asks how well a reader could identify the middle direction while preserving repeats.

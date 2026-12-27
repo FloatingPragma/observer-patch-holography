@@ -67,8 +67,9 @@ def test_released_predictions():
             assert abs(measured-read.BIAS[group]) > width
         if key in ("parallel", "oblique"):
             assert abs(measured) > width
-            flat = (1 if key == "parallel" else read.G)/3
-            assert abs(measured-flat) > width
+            pooled = (1 if key == "parallel" else read.G)/3
+            assert abs(measured-pooled) > width
     limits = list(witness.limits(second))
     assert all(0 < alias < limit for _, limit, _, alias in limits)
-    assert sum(row[1] for row in limits)*32/21 < .002
+    assert [row[0] for row in limits] == [33315, 12641]
+    assert sum(row[1] for row in limits)*32/21 < .00154

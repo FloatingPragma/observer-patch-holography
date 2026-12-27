@@ -6,7 +6,7 @@
 
 ## 2a · What home 8 can read
 
-Look at the turns sent from home 0 and the contact tags from home 11. Start at the first delivery containing a turn from 0. Keep just two signs on each receipt. At the first four turns $--++$ remember the four corresponding tags. Ask which happens first.
+Look at the turns sent from home 0 and the contact tags from home 11. Start at the first delivery containing a turn from 0. Keep just two signs on each receipt. Require the first four turns to be $--++$ and remember the four corresponding tags. Ask which happens first.
 
 * The same four tags occur again.
 * The turn changes from negative to positive twice more.

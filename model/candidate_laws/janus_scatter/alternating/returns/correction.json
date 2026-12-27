@@ -4,315 +4,54 @@
   "catalogue": {
     "unrestricted": 31920,
     "allowed": 31320,
-    "prefixes": [
-      28920,
-      28920,
-      29400,
-      29400,
-      29880,
-      30060,
-      30360,
-      30540,
-      30780
-    ],
-    "ambiguous": [
-      240,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      60,
-      300
-    ],
+    "prefixes": [28920, 28920, 29400, 29400, 29880, 30060, 30360, 30540, 30780],
+    "ambiguous": [240, 0, 0, 0, 0, 0, 0, 0, 0, 0, 60, 300],
     "widths": [
-      [
-        1,
-        30240
-      ],
-      [
-        2,
-        540
-      ]
+      [1, 30240],
+      [2, 540]
     ]
   },
   "pairs": 2160,
   "counts": [
-    [
-      4,
-      "broken",
-      "broken",
-      "broken",
-      8680
-    ],
-    [
-      4,
-      "correct",
-      "correct",
-      "correct",
-      40128
-    ],
-    [
-      4,
-      "correct",
-      "tie",
-      "correct",
-      45810
-    ],
-    [
-      4,
-      "empty",
-      "correct",
-      "correct",
-      388
-    ],
-    [
-      4,
-      "empty",
-      "tie",
-      "correct",
-      663
-    ],
-    [
-      4,
-      "empty",
-      "tie",
-      "tie",
-      3
-    ],
-    [
-      4,
-      "tie",
-      "tie",
-      "tie",
-      328
-    ],
-    [
-      5,
-      "broken",
-      "broken",
-      "broken",
-      7048
-    ],
-    [
-      5,
-      "correct",
-      "correct",
-      "correct",
-      32000
-    ],
-    [
-      5,
-      "correct",
-      "tie",
-      "correct",
-      36504
-    ],
-    [
-      5,
-      "empty",
-      "correct",
-      "correct",
-      360
-    ],
-    [
-      5,
-      "empty",
-      "tie",
-      "correct",
-      624
-    ],
-    [
-      5,
-      "empty",
-      "tie",
-      "tie",
-      3
-    ],
-    [
-      5,
-      "tie",
-      "tie",
-      "tie",
-      261
-    ],
-    [
-      6,
-      "broken",
-      "broken",
-      "broken",
-      5350
-    ],
-    [
-      6,
-      "correct",
-      "correct",
-      "correct",
-      23927
-    ],
-    [
-      6,
-      "correct",
-      "tie",
-      "correct",
-      27264
-    ],
-    [
-      6,
-      "empty",
-      "correct",
-      "correct",
-      319
-    ],
-    [
-      6,
-      "empty",
-      "tie",
-      "correct",
-      542
-    ],
-    [
-      6,
-      "empty",
-      "tie",
-      "tie",
-      3
-    ],
-    [
-      6,
-      "tie",
-      "tie",
-      "tie",
-      195
-    ],
-    [
-      7,
-      "broken",
-      "broken",
-      "broken",
-      3587
-    ],
-    [
-      7,
-      "correct",
-      "correct",
-      "correct",
-      15977
-    ],
-    [
-      7,
-      "correct",
-      "tie",
-      "correct",
-      18152
-    ],
-    [
-      7,
-      "empty",
-      "correct",
-      "correct",
-      187
-    ],
-    [
-      7,
-      "empty",
-      "tie",
-      "correct",
-      365
-    ],
-    [
-      7,
-      "empty",
-      "tie",
-      "tie",
-      1
-    ],
-    [
-      7,
-      "tie",
-      "tie",
-      "tie",
-      131
-    ],
-    [
-      8,
-      "broken",
-      "broken",
-      "broken",
-      1824
-    ],
-    [
-      8,
-      "correct",
-      "correct",
-      "correct",
-      7988
-    ],
-    [
-      8,
-      "correct",
-      "tie",
-      "correct",
-      9033
-    ],
-    [
-      8,
-      "empty",
-      "correct",
-      "correct",
-      94
-    ],
-    [
-      8,
-      "empty",
-      "tie",
-      "correct",
-      195
-    ],
-    [
-      8,
-      "tie",
-      "tie",
-      "tie",
-      66
-    ]
+    [4, "broken", "broken", "broken", 8680],
+    [4, "correct", "correct", "correct", 40128],
+    [4, "correct", "tie", "correct", 45810],
+    [4, "empty", "correct", "correct", 388],
+    [4, "empty", "tie", "correct", 663],
+    [4, "empty", "tie", "tie", 3],
+    [4, "tie", "tie", "tie", 328],
+    [5, "broken", "broken", "broken", 7048],
+    [5, "correct", "correct", "correct", 32000],
+    [5, "correct", "tie", "correct", 36504],
+    [5, "empty", "correct", "correct", 360],
+    [5, "empty", "tie", "correct", 624],
+    [5, "empty", "tie", "tie", 3],
+    [5, "tie", "tie", "tie", 261],
+    [6, "broken", "broken", "broken", 5350],
+    [6, "correct", "correct", "correct", 23927],
+    [6, "correct", "tie", "correct", 27264],
+    [6, "empty", "correct", "correct", 319],
+    [6, "empty", "tie", "correct", 542],
+    [6, "empty", "tie", "tie", 3],
+    [6, "tie", "tie", "tie", 195],
+    [7, "broken", "broken", "broken", 3587],
+    [7, "correct", "correct", "correct", 15977],
+    [7, "correct", "tie", "correct", 18152],
+    [7, "empty", "correct", "correct", 187],
+    [7, "empty", "tie", "correct", 365],
+    [7, "empty", "tie", "tie", 1],
+    [7, "tie", "tie", "tie", 131],
+    [8, "broken", "broken", "broken", 1824],
+    [8, "correct", "correct", "correct", 7988],
+    [8, "correct", "tie", "correct", 9033],
+    [8, "empty", "correct", "correct", 94],
+    [8, "empty", "tie", "correct", 195],
+    [8, "tie", "tie", "tie", 66]
   ],
   "three": [
-    [
-      -1,
-      -1,
-      -1,
-      1,
-      -1,
-      7
-    ],
-    [
-      -1,
-      1,
-      -1,
-      1,
-      -1,
-      8
-    ],
-    [
-      1,
-      -1,
-      1,
-      0,
-      -1,
-      6
-    ],
-    [
-      1,
-      1,
-      1,
-      0,
-      0,
-      11
-    ]
+    [-1, -1, -1, 1, -1, 7],
+    [-1, 1, -1, 1, -1, 8],
+    [1, -1, 1, 0, -1, 6],
+    [1, 1, 1, 0, 0, 11]
   ]
 }

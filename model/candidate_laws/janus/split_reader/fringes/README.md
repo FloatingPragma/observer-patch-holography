@@ -62,7 +62,7 @@ Homes 0 and 79 agreed on the complete collections from 2,048 ordinary 80-home re
 
 All twelve predictions fall in the [planned intervals](PLAN.md). Both sets of last questions exclude both the flat reference and the prediction obtained by hiding the bit. The two reset readings exclude unchanged longitudinal means. These statements use the independent preparation model and the stated 95 percent simultaneous bounds. The fixed replay checks the implementation.
 
-[The independent repeat test](REPEATS.md) uses 4,096 further settlements to bound the nonzero intervals these readings could miss.
+[The independent repeat test](REPEATS.md) uses 4,096 further settlements to bound the nonzero intervals these readings could miss. A [sharp bound on copying](MEMORY.md) uses the same repeats to test all quantum instruments on the effective qubit. It separates the information in a written page from what that qubit can pass on.
 
 ## Replay
 

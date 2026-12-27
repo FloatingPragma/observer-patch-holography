@@ -10,7 +10,7 @@ The turn is a change to the law. Janus is the reference. The prediction concerns
 
 The [Echo and Relay controls](echo/README.md) change how the directional turn is chosen. Two homes that previously had no information about the tag can now predict the last two reports for the tested source. The [chart comparison](echo/CHART.md) recovers the same contacts by two methods and gives a limit on ranging from a binary response.
 
-On the [Agreement control](echo/RECEIPT.md), first responses [cannot certify movement](echo/BLIND.md). With one vacancy in a nearly full preparation, two readers can [time a return](returns/README.md) in local comparisons.
+On the [Agreement control](echo/RECEIPT.md), first responses [cannot certify movement](echo/BLIND.md). With one vacancy in a nearly full preparation, two readers can [time a return](returns/README.md) in local comparisons. A second vacancy can [fool both readers](returns/SECOND.md). The [correction](returns/CORRECTION.md) needs intermediate turns. An [event order comparison](returns/RACE.md) tests the two signals without it.
 
 ## 1 · What is changed?
 
