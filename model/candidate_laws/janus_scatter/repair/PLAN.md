@@ -7,7 +7,7 @@
 Use fresh ordinary openings. Run 768 releases on 20 homes from seed 44300000 and 256 on 80 from 44310000, consecutive on each chart. For each booking retain three complete settlements.
 
 * **Scatter** is the original positive hand. Keep the two kinds of turn and the private flag.
-* **Reset** replaces the two directional comparisons by two independent [Janus probes](../../janus/SPEC.md#one-exchange) using the [stopped counter](../../janus_interval/question_order/COUNTER.md). Keep the orientation votes.
+* **Reset** replaces the two directional comparisons by two independent [Janus probes](../../janus/SPEC.md#one-exchange) using the [stopped counter](walk.py). Keep the orientation votes.
 * **Routed** uses the Reset comparisons. Set the first route to the product of the three entering second signs. Then use the majority of the three second pages' second signs for the next route, irrespective of orientation.
 
 All arms share the openings and transport the same contact labels. The controls share fresh choices. Use independent fair requests, the original three fresh sign masks per active word and the same settlement and delivery. Orient each private probe so its report on the request gives the required mask. Test every received word and replay each Collider release independently in Python, varying the ready order by booking. Check sign transport and the route decisions separately.

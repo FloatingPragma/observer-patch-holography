@@ -1,6 +1,6 @@
 # Can a single direction retain a turn?
 
-**2a · Janus v1.** The [return experiment](../TWO_LISTS.md) asks whether a reused list could explain the pages. A return along the first axis is blind to a turn perpendicular to it. Use every ordered triple instead. Test the positive and negative middle verdicts separately. The final law remains open.
+**2a · Janus v1.** Can a reused list explain the pages? A return along the first axis is blind to a turn perpendicular to it. Use every ordered triple instead. Test the positive and negative middle verdicts separately. The final law remains open.
 
 ## Before the new settlements
 
