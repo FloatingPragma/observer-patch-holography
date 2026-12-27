@@ -100,3 +100,14 @@ registers charge the number of collector doors for each matching receipt.
 Predict absolute errors at most 6, 70 and 412 units respectively.
 Require all native field digests. The theorem permits arbitrary grants.
 The numerical comparison uses one published preparation per chart.
+
+## Follow-up with anonymous names
+
+The [active survey](SURVEY.md) asks how much of the chart readers
+can recover through controlled grants. The earlier comparison with
+1,000, 207 and 53 extras was already visible on Level 0. For the new
+test use 3,761, 29 and 111 extras at anonymous indices 7, floor(N/3)
+and N−2. Require every ordered payment opcode at every register.
+Report ties under reversed receipt priority. The reconstruction needs
+stable names and repeated resets. Check contact recovery and panel
+sizes separately from the prediction.

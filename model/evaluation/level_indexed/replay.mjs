@@ -78,7 +78,7 @@ export async function loadReplay(directory) {
   assert.equal(pending.size, 0);
   function ordinary(name) {
     const opening = openings[name];
-    return {opening, release: () => settle(opening)};
+    return {opening, release: options => settle(opening, options)};
   }
   return { run, cases, ordinary };
 }

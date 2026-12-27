@@ -11,6 +11,8 @@ criterion for bounded error, even with ordered payment records.
 **Six readers suffice and five cannot suffice** on this chart.
 The [larger charts](PANELS.md#larger-contact-charts) require 120 readers
 on Level 4 and 246 on the bounded Level 202 patch.
+The [anonymous survey](SURVEY.md) recovers the contacts from local
+records, finds the same minima and predicts fresh payment sequences.
 
 These measurements concern funding. A quiet register can wait without
 any of these counters moving. Elapsed time, a physical energy scale and
@@ -193,7 +195,7 @@ python -B -m pytest -q -W error model/evaluation/level_indexed
 ~~~
 
 Without those files the arithmetic and saved count checks still run.
-With them the tests reproduce the four JSONL files exactly.
+With them the tests reproduce all five sets of results.
 
 * [Initial comparison](read.mjs) records the opening, grants, final D,
   C, signed and maximum readings in hundredths, directional match counts,
@@ -208,3 +210,5 @@ With them the tests reproduce the four JSONL files exactly.
   length-delimited outside books.
 * [The chart reader](charts.mjs) verifies ordinary releases and records the
   disjoint rows, the covering panel and the local counts.
+* [The survey](survey.py) calibrates from first receipts, checks every
+  predicted payment sequence and repeats with reversed priority.
