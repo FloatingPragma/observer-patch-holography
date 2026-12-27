@@ -6,7 +6,7 @@ Both clocks use the same ordering of local deliveries. The data do not establish
 
 [Plan](PLAN.md) · [Reader](clocks.py) · [Experiment](trial.py) · [Counts](results.json) · [Checks](test_clocks.py)
 
-[A second vacancy](SECOND.md) can make two marks six entries apart look identical. An extra local check catches the error.
+[A second vacancy](SECOND.md) can make two marks six entries apart look identical. A [two-bit correction](CORRECTION.md) recovers the missed count. A different readout using only turns delivered to [twenty listeners](RECEIVERS.md) reconstructs the middle of both paths.
 
 ## 1 · A disturbance that stays on one circuit
 
