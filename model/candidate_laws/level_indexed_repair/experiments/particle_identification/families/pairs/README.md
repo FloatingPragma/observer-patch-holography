@@ -30,6 +30,14 @@ There is also a statistics test for this interpretation. Suppose each sector wer
 
 **Six-sector control.** The regular six-triangle recoil ring near physical home 1000 splits into two separate six-register circuits under the same sector advance and lane flip. Equal-lane starts at odd separation initially lie on different circuits. In all 18 odd-separation trials the paired directed counts equal the sum of the two singles through clearance. Co-location and separation 2 first change the counts at depths 1 and 3. [Six-sector records](hexagon.json.gz) · [Geometry of the recoil ring](../../energy/recoil/README.md)
 
+## Does Level 202 select these three classes?
+
+The complete native survey gives **identical local words at Levels 202 and 210** for all 360 paired and 120 single releases after corresponding stations are identified. This includes the first altered payment, subsequent changes of separation, all working receipts and the terminal losses. An address \(h=a4^{201}+b\) maps to \(a4^{209}+b\), preserving the lane. The candidate's absorber residue repeats because \(4^8=1\pmod{257}\). Residues alone would be insufficient. The checker verifies the actual neighboring triangle and reciprocal side at 2,160 directed doors of 720 homes, the protected exceptions, the prepared hands, funds and local priorities. It then runs the separately constructed Level 210 aperture on both collars. [Depth comparison and 201 witness](levels.json) · [Native replay](levels.py)
+
+The instrument can detect a change of refinement. Five of those directed doors change a neighbor's working status at Level 201. One belongs to an author of a Level 202 book. In the single release from sector 1 at corner 4, a side-1 payment at contact depth 11 ends at a collector on Level 202. At the corresponding site on Level 201 a working receiver records its first receipt, word `03`. The payer made the same issues through this event. The locations of the collectors can distinguish these depths. The geometric three-way reading is shared by at least two different depths and supplies no selection of the observed lepton masses. These comparisons use matched preparations of the ring. The work meter and the default funded universe at other depths require their own comparison.
+
+Run `python3 -B levels.py` to reproduce the comparison and the adjacent-level control.
+
 ## Preparation and reproduction
 
 After these same clocked flights a paid query at 130 stations distinguishes all three spatial patterns. Each pair yields precisely two additional recoverable units above its pilot baseline. [Deposit measurement and controls](work/README.md)

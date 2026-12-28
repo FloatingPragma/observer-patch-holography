@@ -39,6 +39,7 @@ ACQUISITIONS = (
     "families/pairs/meter.py",
     "families/pairs/calibrate.py",
     "families/pairs/hexagon.py",
+    "families/pairs/levels.py",
     "families/pairs/work/inventory.py",
     "families/pairs/work/transfer.py",
 )

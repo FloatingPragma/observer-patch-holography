@@ -13,6 +13,8 @@ Station 21’s sealed-outlet test establishes an exact count from two local rece
 
 ## Which open premises now have independent instruments?
 
+The OW-11 depth control repeats all 480 of the fivefold-ring survey releases at Level 210. Every corresponding Level 202 book agrees, including collector losses. A working receiver at Level 201 detects an actual change of destination status at the eleventh contact. The three configuration classes therefore give a reproducible geometric distinction across depths. [Refinement control and positive detector comparison](../experiments/particle_identification/families/pairs/README.md#does-level-202-select-these-three-classes)
+
 An angular signal that passes its shutter displaces one unit of external funding for a witnessed task. Two pulses from the same unreset source perform the task at either of two spacings measured against a pilot. For OW-29/30 the work and propagation now refer to the same emission. Carried transverse polarization, calibrated momentum and a carrier-frequency versus energy reading remain open. [Single-arrival work and pulse-spacing control](../experiments/particle_identification/photon/angular_aperture/work/README.md)
 
 For OW-01 the same emitter is tested at zero, one and two grants. Under both single-pilot backgrounds, the added deposit stays fixed while the missing deposit changes. A nonzero opposite deflection is excluded for any fixed score per deposit site on these openings. The different return at observer 7 shows why the pilot count alone fails. [Signed deposits and the clock witness](../experiments/particle_identification/families/pairs/work/README.md#where-a-missing-and-an-added-unit-are-recovered)
