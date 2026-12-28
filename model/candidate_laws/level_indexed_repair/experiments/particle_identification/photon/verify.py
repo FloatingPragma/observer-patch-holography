@@ -52,6 +52,8 @@ READERS = (
     ("capacity/score.py",),
     ("angular_aperture/read.py",),
     ("three_apertures/read.py",),
+    ("three_apertures/transverse/read.py",),
+    ("three_apertures/transverse/output/read.py",),
     ("angular_aperture/erasure/read.py",),
     ("angular_aperture/work/read.py",),
 )
@@ -102,6 +104,8 @@ ACQUISITIONS = (
     ("capacity/check.py",),
     ("angular_aperture/acquire.py",),
     ("three_apertures/measure.py",),
+    ("three_apertures/transverse/acquire.py",),
+    ("three_apertures/transverse/output/acquire.py",),
     ("three_apertures/measure.py", "--radius", "16"),
     ("angular_aperture/erasure/native.py",),
     ("angular_aperture/work/acquire.py",),

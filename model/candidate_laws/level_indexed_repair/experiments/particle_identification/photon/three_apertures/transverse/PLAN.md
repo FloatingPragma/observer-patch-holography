@@ -1,0 +1,7 @@
+# Six entrance shutters and two polarization components
+
+Fill the upstream 2038 vacancy. Use the six independently shuttered physical mouths of the original angular guide. Enroll the six sector settings in both senses exactly once per shutter choice. No marks or further grants from 1940’s first payout until capture. Observer 160 reads whether 417 paid it before the postflight closing ticket from 167. Check every exposure against the bilateral all-open path and retain no-launch blanks.
+
+Use all six singles and all fifteen pairs. Reserve pair (3,4), physical mouths 2030 and 2019, while calibrating the first five. If the first three mouth vectors are orthogonal and the fourth and fifth are both orthogonal to those three, four real dimensions force the held vectors to lie on the same line. For equal singles of 2/12 the held pair would give 0 or 8/12. The routed preparation predicts 4/12. Reserve a separate four-open setting (0,1,2,5) and the existing closed setting as positive resolution controls. Check the existing open and alternating records. Use prior records where mounting and enrollment agree.
+
+Score the real Gram rank, maximum fixed-vector contribution and the different passivity constraint for a normalized input, orthogonal shutters and a common contractive detector, including a mixed input. The sector programs are orbital route choices. No optical phase plate, common spatial/temporal mode or independent polarization calibration is supplied.

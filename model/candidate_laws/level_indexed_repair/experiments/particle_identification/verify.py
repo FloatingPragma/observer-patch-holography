@@ -22,6 +22,7 @@ READERS = (
     "joint/target_sign/transport/read.py",
     "joint/target_sign/transport/charging/read.py",
     "joint/target_sign/transport/interference/read.py",
+    "joint/target_sign/transport/interference/retained/read.py",
     "joint/prong_bearings/read.py",
     "joint/prong_bearings/catchers/read.py",
     "joint/prong_bearings/bearings.py",
@@ -106,6 +107,8 @@ READERS = (
     "matter/signed/repeated_incidence/matched_probe/range_reading/fixed_probe/read.py",
     "matter/spin/turn_aperture/read.py",
     "families/check.py",
+    "families/cyclotron/invariants.py",
+    "families/cyclotron/read.py",
     "families/first_credit/check.py",
     "families/face.py",
     "families/turns.py",
@@ -146,6 +149,7 @@ ACQUISITIONS = (
     "joint/target_sign/transport/acquire.py",
     "joint/target_sign/transport/charging/acquire.py",
     "joint/target_sign/transport/interference/acquire.py",
+    "joint/target_sign/transport/interference/retained/acquire.py",
     "joint/prong_bearings/acquire.py",
     "joint/prong_bearings/catchers/acquire.py",
     "joint/spectroscopy/native.py",
@@ -219,6 +223,7 @@ ACQUISITIONS = (
     "families/pairs/work/inventory.py",
     "families/pairs/work/transfer.py",
     "families/capture_clock/acquire.py",
+    "families/cyclotron/native.py",
     "families/capture_clock/echo.py",
 )
 OPTIONAL_ACQUISITIONS = (
