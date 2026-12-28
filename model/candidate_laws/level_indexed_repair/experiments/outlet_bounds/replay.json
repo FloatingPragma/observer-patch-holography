@@ -8,7 +8,7 @@
     "OW-24",
     "OW-25"
   ],
-  "preparation": "Use both released Level 0 collection banks. Cover the outlet books. First use one working neighbour’s own incoming tickets, then apply the original exposure cuts with between one and six outlets hidden.",
+  "preparation": "Use both released Level 0 collection banks. Cover the outlet books. First use one working neighbour’s own incoming tickets, then apply the original exposure cuts with between one and six outlets hidden. The last two frames use a separate three-source experiment on complete Level 202.",
   "scope": "Counts exits at a covered station between identified payments, or bounds the common-window total. The experiment supplies the reciprocal contact chart and cyclic service. Identifying parent and daughter species and measuring their charge and energy require independent observations.",
   "frames": [
     {
@@ -134,6 +134,44 @@
         {
           "label": "Actual exit counts",
           "value": "2, 3"
+        }
+      ]
+    },
+    {
+      "label": "Follow one original to three traps",
+      "substrate": "On a separate prepared complete Level 202 sphere, source 335 and two auxiliaries each send one spendable unit. Relay 328 writes an original when two labels meet.",
+      "observer": "Task witnesses 272, 332, 1890",
+      "clock": "Each witness’s first receipt",
+      "reading": "All three tasks succeed with the same source original. Removing either auxiliary removes precisely its corresponding deposit, even with the source label muted.",
+      "values": [
+        {
+          "label": "Original writer and credit",
+          "value": "328, 1"
+        },
+        {
+          "label": "Traps after source alone",
+          "value": "369"
+        },
+        {
+          "label": "Traps after auxiliaries alone",
+          "value": "1843, 1895"
+        }
+      ]
+    },
+    {
+      "label": "Read the hub to distinguish two launches",
+      "substrate": "Send all three units together, then repeat with the tagged unit alone through clearance before the other two. All three traps and all three task witnesses report the same paid words across these trials.",
+      "observer": "Observer 1841",
+      "clock": "First debit on local credit 3, 1",
+      "reading": "The first-debit clock separates the exposures. Three detectors authenticate the same original in both. Assigning the parent’s work to a unique deposit is possible on the parent-first exposure.",
+      "values": [
+        {
+          "label": "Possible parent traps together",
+          "value": "369, 1843, 1895"
+        },
+        {
+          "label": "Possible parent traps with parent first",
+          "value": "369"
         }
       ]
     }
