@@ -1,5 +1,7 @@
 # Where did the two payments from 32676884 go?
 
+The [incident controls](incidence/BEARINGS.md) reproduce this distant coincidence with separate launches. A [comparison of original pages](incidence/README.md) shows which payment order and local credit interval the receivers can recover.
+
 Observer K=32676868 recorded a payment on its first receipt credit **only when both outgoing paths from the two-original target reached the common catcher**. K could also distinguish that outcome by the cost of its next task. It needed one further admission after the hit and two in every control. After the incident payment all eligible stations ran freely to clearance. [Paid books](books.json.gz) · [Registered comparison](PLAN.md)
 
 At target U=32676884, source F=32676979 makes three deposits and U repays one. F pays U once more from its existing holding. U then pays W=32676887 and P=32676891. Every shot has thirteen grants before release. The unused grants go to distinct vacant spectators. The matched lower dose leaves just one original at U before the incident payment. Its only exit is W. For both doses the source, advance, incident and target work books exactly reproduce the earlier instruments, including U’s two outgoing words at the higher dose. [First-contact evidence](../README.md)
