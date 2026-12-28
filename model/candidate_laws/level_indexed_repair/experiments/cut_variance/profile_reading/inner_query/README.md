@@ -18,6 +18,10 @@ This gives a quantitative optical limit on this particular central instrument. U
 
 The query can also distinguish source *distributions*. With equal prior odds, suppose the source chooses equally from (0,12) or equally from (4,8). A singleton reading tells 0 which distribution was used. The ambiguous pair gives equal odds. The best success probability on one 16-unit query is **¾**, compared with ½ for the original twenty identical books.
 
+A paid reply from home 19 separates the last pair during the same 32-unit
+query. Observer 0 then has a four-way source reading on 1501. [Local relay
+and held controls](relay/README.md)
+
 ### What transfers to a different opening?
 
 On 1499, a dose of eight separates all four placements by its twelfth receipt. On 1500, the best of the six doses distinguishes the 6→1 move alone. No four-way decoder was found on the enrolled 1501 calibration, so none qualified for its planned transfer test. In a follow-up we applied the 1501 three-class lookup unchanged. The full 25-receipt pattern recognizes none of the eight held trials. The shorter two-receipt lookup produces two correct answers, three incorrect answers and three unknowns across those trials. A calibration learned on one opening can return a confident wrong source on another.

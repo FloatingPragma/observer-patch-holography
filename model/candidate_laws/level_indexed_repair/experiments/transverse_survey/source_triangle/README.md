@@ -2,6 +2,10 @@
 
 On all sixteen source preparations, observer 43 hears back from 95 **five of its own credits later** when the round trip avoids 66. Both routes really pay every relay in both directions. On the first bounded Level 202 opening the two returns take seven and two credits. On the held opening they take eight and three. A credit is one receipt in 43's own journal. [Enrolled routes and controls](PLAN.md) · [Native endpoint books](surveys.json.gz)
 
+Observer 95 can also send two replies at the same local credit in one
+continuation. Their order and separation are then dated in one book at
+43. [Paired returns with a controlled wait](paired_returns/README.md)
+
 ## 2a · Follow one reply
 
 Start at the eighth 45→66 probe ticket on each of the eight four-grant placements at openings 1500 and 1501. Observer 66 marks the start on a paid message to the caller. Each relay waits for a marked payment from its appointed predecessor. The far observer marks the return separately. For each claimed hop the reader pairs both ends by sender, door, absolute ordinal and payload. It checks that the payer had already received the preceding ticket in its own book. All five funded routes close on every placement, and the far responder always issues its reply before its next receipt. [Bilateral decoder](read.py) · [Hop-by-hop dates](readings.json.gz)
