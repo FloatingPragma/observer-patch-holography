@@ -128,6 +128,7 @@ READERS = (
     "matter/spin/check.py",
     "matter/spin/extra_turn/read.py",
     "matter/spin/extra_turn/doublet.py",
+    "matter/spin/extra_turn/phase_control/read.py",
     "matter/spin/signed_order/read.py",
     "matter/lineage/check.py",
 )
@@ -194,6 +195,7 @@ ACQUISITIONS = (
     "matter/signed/repeated_incidence/matched_probe/range_reading/fixed_probe/echo.py",
     "matter/spin/turn_aperture/measure.py",
     "matter/spin/extra_turn/acquire.py",
+    "matter/spin/extra_turn/phase_control/native.py",
     "matter/spin/signed_order/measure.py",
     "ordinary/measure.py",
     "ordinary/decoder.py",

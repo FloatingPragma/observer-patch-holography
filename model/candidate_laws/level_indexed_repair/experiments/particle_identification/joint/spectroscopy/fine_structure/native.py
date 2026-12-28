@@ -23,17 +23,19 @@ SETUPS = {
 def collect():
     radius, p_radial, hop = optical["original_radial"]()
     links = np.full(len(radius) - 1, hop)
-    es, s = optical["modes"](p_radial - 1/radius**2, links, 0, 0)
+    es, s = optical["modes"](p_radial - 1 / radius**2, links, 0, 0)
     r_s = radius * s[:, 0]
     lines = {}
     for shift in (0, 1, -2, -1, 2):
-        ep, p = optical["modes"](p_radial + shift/192, links, 0, 0)
-        strength = float(abs(p[:, 0] @ r_s)**2)
+        ep, p = optical["modes"](p_radial + shift / 192, links, 0, 0)
+        strength = float(abs(p[:, 0] @ r_s) ** 2)
         assert strength > 1
-        quadratures = np.array([
-            optical["quadratures"](es[0], ep[0], n * 32 * optical["DWELL"])
-            for n in range(9)
-        ])
+        quadratures = np.array(
+            [
+                optical["quadratures"](es[0], ep[0], n * 32 * optical["DWELL"])
+                for n in range(9)
+            ]
+        )
         lines[shift] = (strength, quadratures)
     assert max(abs(x[0] - lines[0][0]) for x in lines.values()) < 1e-9
     commission = optical["original"]()["books"]
