@@ -131,3 +131,5 @@ calibration. OW-19 and OW-26 remain open on these premises.
 
 Run `python3 -I -S -B check.py` with Python 3.10 or later. It checks the
 archived law outputs and reproduces the receipt. [Reader](check.py)
+
+A [shared three-ticket cross-section](volume_matching/README.md) keeps the same past and future membership while equal-date nested regions change by up to 50 tickets. It gives a named region for an independent volume calibration.

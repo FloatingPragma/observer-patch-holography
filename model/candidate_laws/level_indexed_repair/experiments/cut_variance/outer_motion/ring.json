@@ -1,0 +1,2194 @@
+{
+  "1499": {
+    "contrasts": {
+      "L0-L4": {
+        "counts": {
+          "absorbed": 7,
+          "delayed": 1,
+          "early": 2,
+          "entered": 30,
+          "fork": 3,
+          "noExteriorDifference": 37,
+          "sameExteriorDoorsOrdinalsAndCredits": 37,
+          "sameIncomingCredit": 38,
+          "sameIncomingDoor": 38,
+          "sameIncomingOrdinal": 38,
+          "sameLaunchCredit": 38,
+          "secondReachesBoundary": 7
+        },
+        "dateMatchedSecond": {
+          "deltaSum": 0,
+          "equal": 38,
+          "histogram": {
+            "0": 38
+          },
+          "inward": 0,
+          "n": 38,
+          "outward": 0
+        },
+        "expected": {
+          "45": {
+            "payees": [
+              26,
+              30
+            ],
+            "payer": 47,
+            "prior": 2,
+            "sameCommonDates": false,
+            "sides": [
+              2,
+              1
+            ],
+            "stop": "fork"
+          },
+          "47": {
+            "payees": [
+              26,
+              30
+            ],
+            "payer": 47,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              2,
+              1
+            ],
+            "stop": "fork"
+          },
+          "91": {
+            "payees": [
+              41,
+              41
+            ],
+            "payer": 62,
+            "prior": 9,
+            "sameCommonDates": true,
+            "sides": [
+              2,
+              2
+            ],
+            "stop": "entered"
+          }
+        },
+        "first": {
+          "deltaSum": -2,
+          "equal": 39,
+          "histogram": {
+            "-2": 1,
+            "0": 39
+          },
+          "inward": 1,
+          "n": 40,
+          "outward": 0
+        },
+        "fork": {
+          "deltaSum": -2,
+          "equal": 2,
+          "histogram": {
+            "-2": 1,
+            "0": 2
+          },
+          "inward": 1,
+          "n": 3,
+          "outward": 0
+        },
+        "second": {
+          "deltaSum": 0,
+          "equal": 38,
+          "histogram": {
+            "0": 38
+          },
+          "inward": 0,
+          "n": 38,
+          "outward": 0
+        },
+        "selected": {
+          "delayed": 45,
+          "early": 47,
+          "noExteriorDifference": 91
+        },
+        "strictExteriorFork": {
+          "deltaSum": -2,
+          "equal": 2,
+          "histogram": {
+            "-2": 1,
+            "0": 2
+          },
+          "inward": 1,
+          "n": 3,
+          "outward": 0
+        }
+      },
+      "L0-L8": {
+        "counts": {
+          "absorbed": 6,
+          "delayed": 2,
+          "early": 3,
+          "entered": 29,
+          "fork": 5,
+          "noExteriorDifference": 35,
+          "sameExteriorDoorsOrdinalsAndCredits": 35,
+          "sameIncomingCredit": 36,
+          "sameIncomingDoor": 37,
+          "sameIncomingOrdinal": 37,
+          "sameLaunchCredit": 37,
+          "secondReachesBoundary": 7
+        },
+        "dateMatchedSecond": {
+          "deltaSum": 0,
+          "equal": 36,
+          "histogram": {
+            "0": 36
+          },
+          "inward": 0,
+          "n": 36,
+          "outward": 0
+        },
+        "expected": {
+          "45": {
+            "payees": [
+              26,
+              66
+            ],
+            "payer": 45,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              2,
+              0
+            ],
+            "stop": "fork"
+          },
+          "47": {
+            "payees": [
+              47,
+              45
+            ],
+            "payer": 26,
+            "prior": 1,
+            "sameCommonDates": false,
+            "sides": [
+              1,
+              0
+            ],
+            "stop": "fork"
+          },
+          "51": {
+            "payees": [
+              6452,
+              6452
+            ],
+            "payer": 330,
+            "prior": 35,
+            "sameCommonDates": true,
+            "sides": [
+              2,
+              2
+            ],
+            "stop": "absorbed"
+          }
+        },
+        "first": {
+          "deltaSum": -4,
+          "equal": 38,
+          "histogram": {
+            "-2": 2,
+            "0": 38
+          },
+          "inward": 2,
+          "n": 40,
+          "outward": 0
+        },
+        "fork": {
+          "deltaSum": -6,
+          "equal": 2,
+          "histogram": {
+            "-2": 3,
+            "0": 2
+          },
+          "inward": 3,
+          "n": 5,
+          "outward": 0
+        },
+        "second": {
+          "deltaSum": 0,
+          "equal": 37,
+          "histogram": {
+            "0": 37
+          },
+          "inward": 0,
+          "n": 37,
+          "outward": 0
+        },
+        "selected": {
+          "delayed": 47,
+          "early": 45,
+          "noExteriorDifference": 51
+        },
+        "strictExteriorFork": {
+          "deltaSum": -6,
+          "equal": 2,
+          "histogram": {
+            "-2": 3,
+            "0": 2
+          },
+          "inward": 3,
+          "n": 5,
+          "outward": 0
+        }
+      },
+      "L4-L12": {
+        "counts": {
+          "absorbed": 7,
+          "delayed": 1,
+          "early": 2,
+          "entered": 30,
+          "fork": 3,
+          "noExteriorDifference": 37,
+          "sameExteriorDoorsOrdinalsAndCredits": 37,
+          "sameIncomingCredit": 38,
+          "sameIncomingDoor": 38,
+          "sameIncomingOrdinal": 38,
+          "sameLaunchCredit": 38,
+          "secondReachesBoundary": 7
+        },
+        "dateMatchedSecond": {
+          "deltaSum": 0,
+          "equal": 38,
+          "histogram": {
+            "0": 38
+          },
+          "inward": 0,
+          "n": 38,
+          "outward": 0
+        },
+        "expected": {
+          "45": {
+            "payees": [
+              30,
+              26
+            ],
+            "payer": 47,
+            "prior": 2,
+            "sameCommonDates": false,
+            "sides": [
+              1,
+              2
+            ],
+            "stop": "fork"
+          },
+          "47": {
+            "payees": [
+              30,
+              26
+            ],
+            "payer": 47,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              1,
+              2
+            ],
+            "stop": "fork"
+          },
+          "91": {
+            "payees": [
+              41,
+              41
+            ],
+            "payer": 62,
+            "prior": 9,
+            "sameCommonDates": true,
+            "sides": [
+              2,
+              2
+            ],
+            "stop": "entered"
+          }
+        },
+        "first": {
+          "deltaSum": 2,
+          "equal": 39,
+          "histogram": {
+            "0": 39,
+            "2": 1
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 1
+        },
+        "fork": {
+          "deltaSum": 2,
+          "equal": 2,
+          "histogram": {
+            "0": 2,
+            "2": 1
+          },
+          "inward": 0,
+          "n": 3,
+          "outward": 1
+        },
+        "second": {
+          "deltaSum": 0,
+          "equal": 38,
+          "histogram": {
+            "0": 38
+          },
+          "inward": 0,
+          "n": 38,
+          "outward": 0
+        },
+        "selected": {
+          "delayed": 45,
+          "early": 47,
+          "noExteriorDifference": 91
+        },
+        "strictExteriorFork": {
+          "deltaSum": 2,
+          "equal": 2,
+          "histogram": {
+            "0": 2,
+            "2": 1
+          },
+          "inward": 0,
+          "n": 3,
+          "outward": 1
+        }
+      },
+      "L8-L12": {
+        "counts": {
+          "absorbed": 6,
+          "delayed": 2,
+          "early": 3,
+          "entered": 29,
+          "fork": 5,
+          "noExteriorDifference": 35,
+          "sameExteriorDoorsOrdinalsAndCredits": 35,
+          "sameIncomingCredit": 36,
+          "sameIncomingDoor": 37,
+          "sameIncomingOrdinal": 37,
+          "sameLaunchCredit": 37,
+          "secondReachesBoundary": 7
+        },
+        "dateMatchedSecond": {
+          "deltaSum": 0,
+          "equal": 36,
+          "histogram": {
+            "0": 36
+          },
+          "inward": 0,
+          "n": 36,
+          "outward": 0
+        },
+        "expected": {
+          "45": {
+            "payees": [
+              66,
+              26
+            ],
+            "payer": 45,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              0,
+              2
+            ],
+            "stop": "fork"
+          },
+          "47": {
+            "payees": [
+              45,
+              47
+            ],
+            "payer": 26,
+            "prior": 1,
+            "sameCommonDates": false,
+            "sides": [
+              0,
+              1
+            ],
+            "stop": "fork"
+          },
+          "51": {
+            "payees": [
+              6452,
+              6452
+            ],
+            "payer": 330,
+            "prior": 35,
+            "sameCommonDates": true,
+            "sides": [
+              2,
+              2
+            ],
+            "stop": "absorbed"
+          }
+        },
+        "first": {
+          "deltaSum": 4,
+          "equal": 38,
+          "histogram": {
+            "0": 38,
+            "2": 2
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 2
+        },
+        "fork": {
+          "deltaSum": 6,
+          "equal": 2,
+          "histogram": {
+            "0": 2,
+            "2": 3
+          },
+          "inward": 0,
+          "n": 5,
+          "outward": 3
+        },
+        "second": {
+          "deltaSum": 0,
+          "equal": 37,
+          "histogram": {
+            "0": 37
+          },
+          "inward": 0,
+          "n": 37,
+          "outward": 0
+        },
+        "selected": {
+          "delayed": 47,
+          "early": 45,
+          "noExteriorDifference": 51
+        },
+        "strictExteriorFork": {
+          "deltaSum": 6,
+          "equal": 2,
+          "histogram": {
+            "0": 2,
+            "2": 3
+          },
+          "inward": 0,
+          "n": 5,
+          "outward": 3
+        }
+      },
+      "P11-L0": {
+        "counts": {
+          "absorbed": 3,
+          "delayed": 8,
+          "early": 10,
+          "entered": 19,
+          "fork": 18,
+          "forkReachesBoundary": 1,
+          "noExteriorDifference": 22,
+          "sameExteriorDoorsOrdinalsAndCredits": 22,
+          "sameIncomingCredit": 27,
+          "sameIncomingDoor": 30,
+          "sameIncomingOrdinal": 28,
+          "sameLaunchCredit": 28,
+          "secondReachesBoundary": 8
+        },
+        "dateMatchedSecond": {
+          "deltaSum": 0,
+          "equal": 27,
+          "histogram": {
+            "0": 27
+          },
+          "inward": 0,
+          "n": 27,
+          "outward": 0
+        },
+        "expected": {
+          "103": {
+            "payees": [
+              105,
+              177
+            ],
+            "payer": 136,
+            "prior": 1,
+            "sameCommonDates": false,
+            "sides": [
+              0,
+              2
+            ],
+            "stop": "fork"
+          },
+          "113": {
+            "payees": [
+              80,
+              148
+            ],
+            "payer": 113,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              0,
+              2
+            ],
+            "stop": "fork"
+          },
+          "153": {
+            "payees": [
+              194,
+              118
+            ],
+            "payer": 153,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              2,
+              0
+            ],
+            "stop": "fork"
+          },
+          "157": {
+            "payees": [
+              198,
+              120
+            ],
+            "payer": 157,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              0,
+              1
+            ],
+            "stop": "fork"
+          },
+          "159": {
+            "payees": [
+              124,
+              120
+            ],
+            "payer": 159,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              0,
+              1
+            ],
+            "stop": "fork"
+          },
+          "185": {
+            "payees": [
+              109,
+              109
+            ],
+            "payer": 144,
+            "prior": 1,
+            "sameCommonDates": true,
+            "sides": [
+              1,
+              1
+            ],
+            "stop": "entered"
+          },
+          "45": {
+            "payees": [
+              66,
+              26
+            ],
+            "payer": 45,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              0,
+              2
+            ],
+            "stop": "fork"
+          },
+          "51": {
+            "payees": [
+              30,
+              76
+            ],
+            "payer": 51,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              0,
+              1
+            ],
+            "stop": "fork"
+          },
+          "91": {
+            "payees": [
+              124,
+              62
+            ],
+            "payer": 91,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              2,
+              1
+            ],
+            "stop": "fork"
+          },
+          "93": {
+            "payees": [
+              64,
+              122
+            ],
+            "payer": 93,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              1,
+              2
+            ],
+            "stop": "fork"
+          },
+          "95": {
+            "payees": [
+              66,
+              128
+            ],
+            "payer": 95,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              0,
+              2
+            ],
+            "stop": "fork"
+          }
+        },
+        "first": {
+          "deltaSum": 0,
+          "equal": 32,
+          "histogram": {
+            "-2": 4,
+            "0": 32,
+            "2": 4
+          },
+          "inward": 4,
+          "n": 40,
+          "outward": 4
+        },
+        "fork": {
+          "deltaSum": 2,
+          "equal": 5,
+          "histogram": {
+            "-2": 6,
+            "0": 5,
+            "2": 7
+          },
+          "inward": 6,
+          "n": 18,
+          "outward": 7
+        },
+        "second": {
+          "deltaSum": 4,
+          "equal": 28,
+          "histogram": {
+            "0": 28,
+            "2": 2
+          },
+          "inward": 0,
+          "n": 30,
+          "outward": 2
+        },
+        "selected": {
+          "amountAt4RadialChange113": 113,
+          "amountAt4RadialChange153": 153,
+          "amountAt4RadialChange157": 157,
+          "amountAt4RadialChange159": 159,
+          "amountAt4RadialChange51": 51,
+          "amountAt4RadialChange91": 91,
+          "amountAt4RadialChange93": 93,
+          "amountAt4RadialChange95": 95,
+          "delayed": 103,
+          "early": 45,
+          "noExteriorDifference": 185
+        },
+        "strictExteriorFork": {
+          "deltaSum": 0,
+          "equal": 5,
+          "histogram": {
+            "-2": 6,
+            "0": 5,
+            "2": 6
+          },
+          "inward": 6,
+          "n": 17,
+          "outward": 6
+        }
+      },
+      "P7-L0": {
+        "counts": {
+          "absorbed": 3,
+          "delayed": 10,
+          "early": 8,
+          "entered": 19,
+          "fork": 18,
+          "forkReachesBoundary": 1,
+          "noExteriorDifference": 22,
+          "sameExteriorDoorsOrdinalsAndCredits": 22,
+          "sameIncomingCredit": 27,
+          "sameIncomingDoor": 32,
+          "sameIncomingOrdinal": 28,
+          "sameLaunchCredit": 28,
+          "secondReachesBoundary": 8
+        },
+        "dateMatchedSecond": {
+          "deltaSum": 0,
+          "equal": 27,
+          "histogram": {
+            "0": 27
+          },
+          "inward": 0,
+          "n": 27,
+          "outward": 0
+        },
+        "expected": {
+          "185": {
+            "payees": [
+              109,
+              109
+            ],
+            "payer": 144,
+            "prior": 1,
+            "sameCommonDates": true,
+            "sides": [
+              1,
+              1
+            ],
+            "stop": "entered"
+          },
+          "45": {
+            "payees": [
+              66,
+              26
+            ],
+            "payer": 45,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              0,
+              2
+            ],
+            "stop": "fork"
+          },
+          "47": {
+            "payees": [
+              45,
+              47
+            ],
+            "payer": 26,
+            "prior": 1,
+            "sameCommonDates": false,
+            "sides": [
+              0,
+              1
+            ],
+            "stop": "fork"
+          }
+        },
+        "first": {
+          "deltaSum": -2,
+          "equal": 33,
+          "histogram": {
+            "-2": 4,
+            "0": 33,
+            "2": 3
+          },
+          "inward": 4,
+          "n": 40,
+          "outward": 3
+        },
+        "fork": {
+          "deltaSum": 2,
+          "equal": 5,
+          "histogram": {
+            "-2": 6,
+            "0": 5,
+            "2": 7
+          },
+          "inward": 6,
+          "n": 18,
+          "outward": 7
+        },
+        "second": {
+          "deltaSum": 4,
+          "equal": 30,
+          "histogram": {
+            "0": 30,
+            "2": 2
+          },
+          "inward": 0,
+          "n": 32,
+          "outward": 2
+        },
+        "selected": {
+          "delayed": 47,
+          "early": 45,
+          "noExteriorDifference": 185
+        },
+        "strictExteriorFork": {
+          "deltaSum": 0,
+          "equal": 5,
+          "histogram": {
+            "-2": 6,
+            "0": 5,
+            "2": 6
+          },
+          "inward": 6,
+          "n": 17,
+          "outward": 6
+        }
+      }
+    },
+    "launchers": [
+      45,
+      47,
+      51,
+      91,
+      93,
+      95,
+      103,
+      105,
+      113,
+      153,
+      155,
+      157,
+      159,
+      185,
+      187,
+      189,
+      193,
+      195,
+      197,
+      199,
+      201,
+      203,
+      205,
+      207,
+      209,
+      211,
+      213,
+      215,
+      217,
+      219,
+      221,
+      223,
+      225,
+      227,
+      229,
+      231,
+      233,
+      235,
+      237,
+      239
+    ],
+    "radius": 9
+  },
+  "1500": {
+    "contrasts": {
+      "L0-L4": {
+        "counts": {
+          "absorbed": 9,
+          "entered": 31,
+          "noExteriorDifference": 40,
+          "sameExteriorDoorsOrdinalsAndCredits": 40,
+          "sameIncomingCredit": 40,
+          "sameIncomingDoor": 40,
+          "sameIncomingOrdinal": 40,
+          "sameLaunchCredit": 40,
+          "secondReachesBoundary": 6
+        },
+        "dateMatchedSecond": {
+          "deltaSum": 0,
+          "equal": 40,
+          "histogram": {
+            "0": 40
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 0
+        },
+        "expected": {
+          "45": {
+            "payees": [
+              13,
+              13
+            ],
+            "payer": 26,
+            "prior": 5,
+            "sameCommonDates": true,
+            "sides": [
+              2,
+              2
+            ],
+            "stop": "entered"
+          }
+        },
+        "first": {
+          "deltaSum": 0,
+          "equal": 40,
+          "histogram": {
+            "0": 40
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 0
+        },
+        "fork": {
+          "deltaSum": 0,
+          "equal": 0,
+          "histogram": {},
+          "inward": 0,
+          "n": 0,
+          "outward": 0
+        },
+        "second": {
+          "deltaSum": 0,
+          "equal": 40,
+          "histogram": {
+            "0": 40
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 0
+        },
+        "selected": {
+          "noExteriorDifference": 45
+        },
+        "strictExteriorFork": {
+          "deltaSum": 0,
+          "equal": 0,
+          "histogram": {},
+          "inward": 0,
+          "n": 0,
+          "outward": 0
+        }
+      },
+      "L0-L8": {
+        "counts": {
+          "absorbed": 9,
+          "delayed": 1,
+          "early": 4,
+          "entered": 26,
+          "fork": 5,
+          "noExteriorDifference": 35,
+          "sameExteriorDoorsOrdinalsAndCredits": 35,
+          "sameIncomingCredit": 36,
+          "sameIncomingDoor": 36,
+          "sameIncomingOrdinal": 36,
+          "sameLaunchCredit": 36,
+          "secondReachesBoundary": 5
+        },
+        "dateMatchedSecond": {
+          "deltaSum": 0,
+          "equal": 36,
+          "histogram": {
+            "0": 36
+          },
+          "inward": 0,
+          "n": 36,
+          "outward": 0
+        },
+        "expected": {
+          "105": {
+            "payees": [
+              136,
+              74
+            ],
+            "payer": 105,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              2,
+              1
+            ],
+            "stop": "fork"
+          },
+          "187": {
+            "payees": [
+              144,
+              230
+            ],
+            "payer": 185,
+            "prior": 2,
+            "sameCommonDates": false,
+            "sides": [
+              1,
+              2
+            ],
+            "stop": "fork"
+          },
+          "45": {
+            "payees": [
+              13,
+              13
+            ],
+            "payer": 26,
+            "prior": 5,
+            "sameCommonDates": true,
+            "sides": [
+              2,
+              2
+            ],
+            "stop": "entered"
+          }
+        },
+        "first": {
+          "deltaSum": 0,
+          "equal": 36,
+          "histogram": {
+            "-2": 2,
+            "0": 36,
+            "2": 2
+          },
+          "inward": 2,
+          "n": 40,
+          "outward": 2
+        },
+        "fork": {
+          "deltaSum": 2,
+          "equal": 0,
+          "histogram": {
+            "-2": 2,
+            "2": 3
+          },
+          "inward": 2,
+          "n": 5,
+          "outward": 3
+        },
+        "second": {
+          "deltaSum": 0,
+          "equal": 36,
+          "histogram": {
+            "0": 36
+          },
+          "inward": 0,
+          "n": 36,
+          "outward": 0
+        },
+        "selected": {
+          "delayed": 187,
+          "early": 105,
+          "noExteriorDifference": 45
+        },
+        "strictExteriorFork": {
+          "deltaSum": 2,
+          "equal": 0,
+          "histogram": {
+            "-2": 2,
+            "2": 3
+          },
+          "inward": 2,
+          "n": 5,
+          "outward": 3
+        }
+      },
+      "L4-L12": {
+        "counts": {
+          "absorbed": 9,
+          "delayed": 1,
+          "early": 4,
+          "entered": 26,
+          "fork": 5,
+          "noExteriorDifference": 35,
+          "sameExteriorDoorsOrdinalsAndCredits": 35,
+          "sameIncomingCredit": 36,
+          "sameIncomingDoor": 36,
+          "sameIncomingOrdinal": 36,
+          "sameLaunchCredit": 36,
+          "secondReachesBoundary": 5
+        },
+        "dateMatchedSecond": {
+          "deltaSum": 0,
+          "equal": 36,
+          "histogram": {
+            "0": 36
+          },
+          "inward": 0,
+          "n": 36,
+          "outward": 0
+        },
+        "expected": {
+          "105": {
+            "payees": [
+              136,
+              74
+            ],
+            "payer": 105,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              2,
+              1
+            ],
+            "stop": "fork"
+          },
+          "187": {
+            "payees": [
+              144,
+              230
+            ],
+            "payer": 185,
+            "prior": 2,
+            "sameCommonDates": false,
+            "sides": [
+              1,
+              2
+            ],
+            "stop": "fork"
+          },
+          "45": {
+            "payees": [
+              13,
+              13
+            ],
+            "payer": 26,
+            "prior": 5,
+            "sameCommonDates": true,
+            "sides": [
+              2,
+              2
+            ],
+            "stop": "entered"
+          }
+        },
+        "first": {
+          "deltaSum": 0,
+          "equal": 36,
+          "histogram": {
+            "-2": 2,
+            "0": 36,
+            "2": 2
+          },
+          "inward": 2,
+          "n": 40,
+          "outward": 2
+        },
+        "fork": {
+          "deltaSum": 2,
+          "equal": 0,
+          "histogram": {
+            "-2": 2,
+            "2": 3
+          },
+          "inward": 2,
+          "n": 5,
+          "outward": 3
+        },
+        "second": {
+          "deltaSum": 0,
+          "equal": 36,
+          "histogram": {
+            "0": 36
+          },
+          "inward": 0,
+          "n": 36,
+          "outward": 0
+        },
+        "selected": {
+          "delayed": 187,
+          "early": 105,
+          "noExteriorDifference": 45
+        },
+        "strictExteriorFork": {
+          "deltaSum": 2,
+          "equal": 0,
+          "histogram": {
+            "-2": 2,
+            "2": 3
+          },
+          "inward": 2,
+          "n": 5,
+          "outward": 3
+        }
+      },
+      "L8-L12": {
+        "counts": {
+          "absorbed": 12,
+          "entered": 28,
+          "noExteriorDifference": 40,
+          "sameExteriorDoorsOrdinalsAndCredits": 40,
+          "sameIncomingCredit": 40,
+          "sameIncomingDoor": 40,
+          "sameIncomingOrdinal": 40,
+          "sameLaunchCredit": 40,
+          "secondReachesBoundary": 5
+        },
+        "dateMatchedSecond": {
+          "deltaSum": 0,
+          "equal": 40,
+          "histogram": {
+            "0": 40
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 0
+        },
+        "expected": {
+          "45": {
+            "payees": [
+              13,
+              13
+            ],
+            "payer": 26,
+            "prior": 5,
+            "sameCommonDates": true,
+            "sides": [
+              2,
+              2
+            ],
+            "stop": "entered"
+          }
+        },
+        "first": {
+          "deltaSum": 0,
+          "equal": 40,
+          "histogram": {
+            "0": 40
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 0
+        },
+        "fork": {
+          "deltaSum": 0,
+          "equal": 0,
+          "histogram": {},
+          "inward": 0,
+          "n": 0,
+          "outward": 0
+        },
+        "second": {
+          "deltaSum": 0,
+          "equal": 40,
+          "histogram": {
+            "0": 40
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 0
+        },
+        "selected": {
+          "noExteriorDifference": 45
+        },
+        "strictExteriorFork": {
+          "deltaSum": 0,
+          "equal": 0,
+          "histogram": {},
+          "inward": 0,
+          "n": 0,
+          "outward": 0
+        }
+      },
+      "P11-L0": {
+        "counts": {
+          "absorbed": 7,
+          "delayed": 6,
+          "early": 1,
+          "entered": 26,
+          "fork": 7,
+          "noExteriorDifference": 33,
+          "sameExteriorDoorsOrdinalsAndCredits": 33,
+          "sameIncomingCredit": 35,
+          "sameIncomingDoor": 39,
+          "sameIncomingOrdinal": 36,
+          "sameLaunchCredit": 36,
+          "secondReachesBoundary": 6
+        },
+        "dateMatchedSecond": {
+          "deltaSum": 0,
+          "equal": 35,
+          "histogram": {
+            "0": 35
+          },
+          "inward": 0,
+          "n": 35,
+          "outward": 0
+        },
+        "expected": {
+          "187": {
+            "payees": [
+              148,
+              144
+            ],
+            "payer": 187,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              2,
+              1
+            ],
+            "stop": "fork"
+          },
+          "45": {
+            "payees": [
+              13,
+              13
+            ],
+            "payer": 26,
+            "prior": 5,
+            "sameCommonDates": true,
+            "sides": [
+              2,
+              2
+            ],
+            "stop": "entered"
+          },
+          "47": {
+            "payees": [
+              138,
+              76
+            ],
+            "payer": 107,
+            "prior": 4,
+            "sameCommonDates": false,
+            "sides": [
+              0,
+              1
+            ],
+            "stop": "fork"
+          }
+        },
+        "first": {
+          "deltaSum": -2,
+          "equal": 39,
+          "histogram": {
+            "-2": 1,
+            "0": 39
+          },
+          "inward": 1,
+          "n": 40,
+          "outward": 0
+        },
+        "fork": {
+          "deltaSum": -2,
+          "equal": 6,
+          "histogram": {
+            "-2": 1,
+            "0": 6
+          },
+          "inward": 1,
+          "n": 7,
+          "outward": 0
+        },
+        "second": {
+          "deltaSum": 0,
+          "equal": 39,
+          "histogram": {
+            "0": 39
+          },
+          "inward": 0,
+          "n": 39,
+          "outward": 0
+        },
+        "selected": {
+          "amountAt4RadialChange187": 187,
+          "delayed": 47,
+          "early": 187,
+          "noExteriorDifference": 45
+        },
+        "strictExteriorFork": {
+          "deltaSum": -2,
+          "equal": 6,
+          "histogram": {
+            "-2": 1,
+            "0": 6
+          },
+          "inward": 1,
+          "n": 7,
+          "outward": 0
+        }
+      },
+      "P7-L0": {
+        "counts": {
+          "absorbed": 7,
+          "delayed": 8,
+          "early": 5,
+          "entered": 20,
+          "fork": 13,
+          "forkReachesBoundary": 4,
+          "noExteriorDifference": 27,
+          "sameExteriorDoorsOrdinalsAndCredits": 27,
+          "sameIncomingCredit": 29,
+          "sameIncomingDoor": 35,
+          "sameIncomingOrdinal": 33,
+          "sameLaunchCredit": 33,
+          "secondReachesBoundary": 10
+        },
+        "dateMatchedSecond": {
+          "deltaSum": 0,
+          "equal": 29,
+          "histogram": {
+            "0": 29
+          },
+          "inward": 0,
+          "n": 29,
+          "outward": 0
+        },
+        "expected": {
+          "153": {
+            "payees": [
+              87,
+              87
+            ],
+            "payer": 118,
+            "prior": 5,
+            "sameCommonDates": true,
+            "sides": [
+              1,
+              1
+            ],
+            "stop": "entered"
+          },
+          "45": {
+            "payees": [
+              43,
+              45
+            ],
+            "payer": 66,
+            "prior": 1,
+            "sameCommonDates": false,
+            "sides": [
+              0,
+              2
+            ],
+            "stop": "fork"
+          },
+          "91": {
+            "payees": [
+              62,
+              124
+            ],
+            "payer": 91,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              1,
+              2
+            ],
+            "stop": "fork"
+          }
+        },
+        "first": {
+          "deltaSum": 4,
+          "equal": 36,
+          "histogram": {
+            "-2": 1,
+            "0": 36,
+            "2": 3
+          },
+          "inward": 1,
+          "n": 40,
+          "outward": 3
+        },
+        "fork": {
+          "deltaSum": 14,
+          "equal": 4,
+          "histogram": {
+            "-2": 1,
+            "0": 4,
+            "2": 8
+          },
+          "inward": 1,
+          "n": 13,
+          "outward": 8
+        },
+        "second": {
+          "deltaSum": 10,
+          "equal": 30,
+          "histogram": {
+            "0": 30,
+            "2": 5
+          },
+          "inward": 0,
+          "n": 35,
+          "outward": 5
+        },
+        "selected": {
+          "delayed": 45,
+          "early": 91,
+          "noExteriorDifference": 153
+        },
+        "strictExteriorFork": {
+          "deltaSum": 6,
+          "equal": 4,
+          "histogram": {
+            "-2": 1,
+            "0": 4,
+            "2": 4
+          },
+          "inward": 1,
+          "n": 9,
+          "outward": 4
+        }
+      }
+    },
+    "launchers": [
+      45,
+      47,
+      51,
+      91,
+      93,
+      95,
+      103,
+      105,
+      113,
+      153,
+      155,
+      157,
+      159,
+      185,
+      187,
+      189,
+      193,
+      195,
+      197,
+      199,
+      201,
+      203,
+      205,
+      207,
+      209,
+      211,
+      213,
+      215,
+      217,
+      219,
+      221,
+      223,
+      225,
+      227,
+      229,
+      231,
+      233,
+      235,
+      237,
+      239
+    ],
+    "radius": 9
+  },
+  "1501": {
+    "contrasts": {
+      "L0-L4": {
+        "counts": {
+          "absorbed": 3,
+          "entered": 37,
+          "noExteriorDifference": 40,
+          "sameExteriorDoorsOrdinalsAndCredits": 40,
+          "sameIncomingCredit": 40,
+          "sameIncomingDoor": 40,
+          "sameIncomingOrdinal": 40,
+          "sameLaunchCredit": 40,
+          "secondReachesBoundary": 12
+        },
+        "dateMatchedSecond": {
+          "deltaSum": 0,
+          "equal": 40,
+          "histogram": {
+            "0": 40
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 0
+        },
+        "expected": {
+          "45": {
+            "payees": [
+              13,
+              13
+            ],
+            "payer": 26,
+            "prior": 11,
+            "sameCommonDates": true,
+            "sides": [
+              2,
+              2
+            ],
+            "stop": "entered"
+          }
+        },
+        "first": {
+          "deltaSum": 0,
+          "equal": 40,
+          "histogram": {
+            "0": 40
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 0
+        },
+        "fork": {
+          "deltaSum": 0,
+          "equal": 0,
+          "histogram": {},
+          "inward": 0,
+          "n": 0,
+          "outward": 0
+        },
+        "second": {
+          "deltaSum": 0,
+          "equal": 40,
+          "histogram": {
+            "0": 40
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 0
+        },
+        "selected": {
+          "noExteriorDifference": 45
+        },
+        "strictExteriorFork": {
+          "deltaSum": 0,
+          "equal": 0,
+          "histogram": {},
+          "inward": 0,
+          "n": 0,
+          "outward": 0
+        }
+      },
+      "L0-L8": {
+        "counts": {
+          "absorbed": 3,
+          "entered": 37,
+          "noExteriorDifference": 40,
+          "sameExteriorDoorsOrdinalsAndCredits": 40,
+          "sameIncomingCredit": 40,
+          "sameIncomingDoor": 40,
+          "sameIncomingOrdinal": 40,
+          "sameLaunchCredit": 40,
+          "secondReachesBoundary": 12
+        },
+        "dateMatchedSecond": {
+          "deltaSum": 0,
+          "equal": 40,
+          "histogram": {
+            "0": 40
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 0
+        },
+        "expected": {
+          "45": {
+            "payees": [
+              13,
+              13
+            ],
+            "payer": 26,
+            "prior": 11,
+            "sameCommonDates": true,
+            "sides": [
+              2,
+              2
+            ],
+            "stop": "entered"
+          }
+        },
+        "first": {
+          "deltaSum": 0,
+          "equal": 40,
+          "histogram": {
+            "0": 40
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 0
+        },
+        "fork": {
+          "deltaSum": 0,
+          "equal": 0,
+          "histogram": {},
+          "inward": 0,
+          "n": 0,
+          "outward": 0
+        },
+        "second": {
+          "deltaSum": 0,
+          "equal": 40,
+          "histogram": {
+            "0": 40
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 0
+        },
+        "selected": {
+          "noExteriorDifference": 45
+        },
+        "strictExteriorFork": {
+          "deltaSum": 0,
+          "equal": 0,
+          "histogram": {},
+          "inward": 0,
+          "n": 0,
+          "outward": 0
+        }
+      },
+      "L4-L12": {
+        "counts": {
+          "absorbed": 3,
+          "entered": 37,
+          "noExteriorDifference": 40,
+          "sameExteriorDoorsOrdinalsAndCredits": 40,
+          "sameIncomingCredit": 40,
+          "sameIncomingDoor": 40,
+          "sameIncomingOrdinal": 40,
+          "sameLaunchCredit": 40,
+          "secondReachesBoundary": 12
+        },
+        "dateMatchedSecond": {
+          "deltaSum": 0,
+          "equal": 40,
+          "histogram": {
+            "0": 40
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 0
+        },
+        "expected": {
+          "45": {
+            "payees": [
+              13,
+              13
+            ],
+            "payer": 26,
+            "prior": 11,
+            "sameCommonDates": true,
+            "sides": [
+              2,
+              2
+            ],
+            "stop": "entered"
+          }
+        },
+        "first": {
+          "deltaSum": 0,
+          "equal": 40,
+          "histogram": {
+            "0": 40
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 0
+        },
+        "fork": {
+          "deltaSum": 0,
+          "equal": 0,
+          "histogram": {},
+          "inward": 0,
+          "n": 0,
+          "outward": 0
+        },
+        "second": {
+          "deltaSum": 0,
+          "equal": 40,
+          "histogram": {
+            "0": 40
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 0
+        },
+        "selected": {
+          "noExteriorDifference": 45
+        },
+        "strictExteriorFork": {
+          "deltaSum": 0,
+          "equal": 0,
+          "histogram": {},
+          "inward": 0,
+          "n": 0,
+          "outward": 0
+        }
+      },
+      "L8-L12": {
+        "counts": {
+          "absorbed": 3,
+          "entered": 37,
+          "noExteriorDifference": 40,
+          "sameExteriorDoorsOrdinalsAndCredits": 40,
+          "sameIncomingCredit": 40,
+          "sameIncomingDoor": 40,
+          "sameIncomingOrdinal": 40,
+          "sameLaunchCredit": 40,
+          "secondReachesBoundary": 12
+        },
+        "dateMatchedSecond": {
+          "deltaSum": 0,
+          "equal": 40,
+          "histogram": {
+            "0": 40
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 0
+        },
+        "expected": {
+          "45": {
+            "payees": [
+              13,
+              13
+            ],
+            "payer": 26,
+            "prior": 11,
+            "sameCommonDates": true,
+            "sides": [
+              2,
+              2
+            ],
+            "stop": "entered"
+          }
+        },
+        "first": {
+          "deltaSum": 0,
+          "equal": 40,
+          "histogram": {
+            "0": 40
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 0
+        },
+        "fork": {
+          "deltaSum": 0,
+          "equal": 0,
+          "histogram": {},
+          "inward": 0,
+          "n": 0,
+          "outward": 0
+        },
+        "second": {
+          "deltaSum": 0,
+          "equal": 40,
+          "histogram": {
+            "0": 40
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 0
+        },
+        "selected": {
+          "noExteriorDifference": 45
+        },
+        "strictExteriorFork": {
+          "deltaSum": 0,
+          "equal": 0,
+          "histogram": {},
+          "inward": 0,
+          "n": 0,
+          "outward": 0
+        }
+      },
+      "P11-L0": {
+        "counts": {
+          "delayed": 12,
+          "early": 6,
+          "entered": 22,
+          "fork": 18,
+          "noExteriorDifference": 22,
+          "sameExteriorDoorsOrdinalsAndCredits": 19,
+          "sameIncomingCredit": 24,
+          "sameIncomingDoor": 34,
+          "sameIncomingOrdinal": 24,
+          "sameLaunchCredit": 24,
+          "secondReachesBoundary": 9
+        },
+        "dateMatchedSecond": {
+          "deltaSum": 0,
+          "equal": 24,
+          "histogram": {
+            "0": 24
+          },
+          "inward": 0,
+          "n": 24,
+          "outward": 0
+        },
+        "expected": {
+          "103": {
+            "payees": [
+              72,
+              138
+            ],
+            "payer": 103,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              1,
+              2
+            ],
+            "stop": "fork"
+          },
+          "105": {
+            "payees": [
+              74,
+              136
+            ],
+            "payer": 105,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              1,
+              2
+            ],
+            "stop": "fork"
+          },
+          "153": {
+            "payees": [
+              87,
+              87
+            ],
+            "payer": 118,
+            "prior": 1,
+            "sameCommonDates": true,
+            "sides": [
+              1,
+              1
+            ],
+            "stop": "entered"
+          },
+          "45": {
+            "payees": [
+              45,
+              99
+            ],
+            "payer": 68,
+            "prior": 1,
+            "sameCommonDates": false,
+            "sides": [
+              1,
+              2
+            ],
+            "stop": "fork"
+          },
+          "47": {
+            "payees": [
+              30,
+              26
+            ],
+            "payer": 47,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              1,
+              2
+            ],
+            "stop": "fork"
+          }
+        },
+        "first": {
+          "deltaSum": 4,
+          "equal": 38,
+          "histogram": {
+            "0": 38,
+            "2": 2
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 2
+        },
+        "fork": {
+          "deltaSum": 14,
+          "equal": 11,
+          "histogram": {
+            "0": 11,
+            "2": 7
+          },
+          "inward": 0,
+          "n": 18,
+          "outward": 7
+        },
+        "second": {
+          "deltaSum": 2,
+          "equal": 33,
+          "histogram": {
+            "0": 33,
+            "2": 1
+          },
+          "inward": 0,
+          "n": 34,
+          "outward": 1
+        },
+        "selected": {
+          "amountAt4RadialChange103": 103,
+          "amountAt4RadialChange105": 105,
+          "delayed": 45,
+          "early": 47,
+          "noExteriorDifference": 153
+        },
+        "strictExteriorFork": {
+          "deltaSum": 14,
+          "equal": 11,
+          "histogram": {
+            "0": 11,
+            "2": 7
+          },
+          "inward": 0,
+          "n": 18,
+          "outward": 7
+        }
+      },
+      "P7-L0": {
+        "counts": {
+          "absorbed": 1,
+          "delayed": 7,
+          "early": 2,
+          "entered": 30,
+          "fork": 9,
+          "noExteriorDifference": 31,
+          "sameExteriorDoorsOrdinalsAndCredits": 28,
+          "sameIncomingCredit": 32,
+          "sameIncomingDoor": 38,
+          "sameIncomingOrdinal": 32,
+          "sameLaunchCredit": 32,
+          "secondReachesBoundary": 11
+        },
+        "dateMatchedSecond": {
+          "deltaSum": 0,
+          "equal": 32,
+          "histogram": {
+            "0": 32
+          },
+          "inward": 0,
+          "n": 32,
+          "outward": 0
+        },
+        "expected": {
+          "185": {
+            "payees": [
+              342,
+              338
+            ],
+            "payer": 401,
+            "prior": 22,
+            "sameCommonDates": false,
+            "sides": [
+              0,
+              1
+            ],
+            "stop": "fork"
+          },
+          "189": {
+            "payees": [
+              150,
+              146
+            ],
+            "payer": 189,
+            "prior": 0,
+            "sameCommonDates": false,
+            "sides": [
+              1,
+              2
+            ],
+            "stop": "fork"
+          },
+          "45": {
+            "payees": [
+              13,
+              13
+            ],
+            "payer": 26,
+            "prior": 11,
+            "sameCommonDates": true,
+            "sides": [
+              2,
+              2
+            ],
+            "stop": "entered"
+          }
+        },
+        "first": {
+          "deltaSum": 0,
+          "equal": 40,
+          "histogram": {
+            "0": 40
+          },
+          "inward": 0,
+          "n": 40,
+          "outward": 0
+        },
+        "fork": {
+          "deltaSum": 2,
+          "equal": 8,
+          "histogram": {
+            "0": 8,
+            "2": 1
+          },
+          "inward": 0,
+          "n": 9,
+          "outward": 1
+        },
+        "second": {
+          "deltaSum": 0,
+          "equal": 38,
+          "histogram": {
+            "0": 38
+          },
+          "inward": 0,
+          "n": 38,
+          "outward": 0
+        },
+        "selected": {
+          "delayed": 185,
+          "early": 189,
+          "noExteriorDifference": 45
+        },
+        "strictExteriorFork": {
+          "deltaSum": 2,
+          "equal": 8,
+          "histogram": {
+            "0": 8,
+            "2": 1
+          },
+          "inward": 0,
+          "n": 9,
+          "outward": 1
+        }
+      }
+    },
+    "launchers": [
+      45,
+      47,
+      51,
+      91,
+      93,
+      95,
+      103,
+      105,
+      113,
+      153,
+      155,
+      157,
+      159,
+      185,
+      187,
+      189,
+      193,
+      195,
+      197,
+      199,
+      201,
+      203,
+      205,
+      207,
+      209,
+      211,
+      213,
+      215,
+      217,
+      219,
+      221,
+      223,
+      225,
+      227,
+      229,
+      231,
+      233,
+      235,
+      237,
+      239
+    ],
+    "radius": 9
+  }
+}
