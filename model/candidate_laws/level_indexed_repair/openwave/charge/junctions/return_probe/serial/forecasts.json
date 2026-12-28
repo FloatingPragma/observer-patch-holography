@@ -1,0 +1,81 @@
+{
+  "alternatingControl": {
+    "groups": [
+      [
+        29,
+        30
+      ]
+    ],
+    "mode": "directions",
+    "reader": "pooled",
+    "reverse": false,
+    "seed": 6000
+  },
+  "fresh": {
+    "counts": {
+      "all39Distinct": 32,
+      "blankDistinct": 32,
+      "menus": 32,
+      "originsIdentified": 1216
+    },
+    "equalDepthLatest": [
+      18,
+      {
+        "origins": [
+          21,
+          22
+        ],
+        "reverse": false,
+        "seed": 6008
+      }
+    ],
+    "latestAt1GivenAll24At0": [
+      6,
+      {
+        "origins": [
+          7,
+          13
+        ],
+        "reverse": false,
+        "seed": 6005
+      }
+    ],
+    "unresolved": {}
+  },
+  "prior": {
+    "counts": {
+      "all39Distinct": 128,
+      "blankDistinct": 128,
+      "menus": 128,
+      "originsIdentified": 4864
+    },
+    "equalDepthLatest": [
+      24,
+      {
+        "origins": [
+          28,
+          31
+        ],
+        "reverse": false,
+        "seed": 5007
+      }
+    ],
+    "latestAt1GivenAll24At0": [
+      24,
+      {
+        "origins": [
+          28,
+          31
+        ],
+        "reverse": false,
+        "seed": 5007
+      }
+    ],
+    "unresolved": {}
+  },
+  "remoteEntryCount": 294,
+  "selectedFreshSeeds": [
+    6000,
+    6008
+  ]
+}

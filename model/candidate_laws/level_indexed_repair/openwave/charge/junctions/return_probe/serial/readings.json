@@ -1,0 +1,337 @@
+{
+  "coverage": [
+    {
+      "classified": 3,
+      "includesBlank": true,
+      "reverse": false,
+      "seed": 5007
+    },
+    {
+      "classified": 39,
+      "includesBlank": true,
+      "reverse": false,
+      "seed": 6000
+    },
+    {
+      "classified": 39,
+      "includesBlank": true,
+      "reverse": true,
+      "seed": 6000
+    },
+    {
+      "classified": 2,
+      "includesBlank": false,
+      "reverse": false,
+      "seed": 6005
+    },
+    {
+      "classified": 39,
+      "includesBlank": true,
+      "reverse": false,
+      "seed": 6008
+    },
+    {
+      "classified": 39,
+      "includesBlank": true,
+      "reverse": true,
+      "seed": 6008
+    }
+  ],
+  "examples": {
+    "alternatingAlias": {
+      "origins": [
+        29,
+        30
+      ],
+      "readers": [
+        {
+          "creditWindows": [
+            [
+              126,
+              129
+            ],
+            [
+              126,
+              129
+            ]
+          ],
+          "firstDifference": 18,
+          "hub": 0,
+          "words": [
+            [
+              1,
+              5,
+              2,
+              4,
+              0,
+              3,
+              1
+            ],
+            [
+              1,
+              4,
+              2,
+              5,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "creditWindows": [
+            [
+              271,
+              271
+            ],
+            [
+              271,
+              272
+            ]
+          ],
+          "firstDifference": 15,
+          "hub": 1,
+          "words": [
+            [
+              1
+            ],
+            [
+              1,
+              4,
+              2
+            ]
+          ]
+        }
+      ],
+      "reverse": false,
+      "seed": 6000
+    },
+    "freshEqual": {
+      "origins": [
+        21,
+        22
+      ],
+      "readers": [
+        {
+          "creditWindows": [
+            [
+              134,
+              137
+            ],
+            [
+              134,
+              137
+            ]
+          ],
+          "firstDifference": 22,
+          "hub": 0,
+          "words": [
+            [
+              2,
+              4,
+              0,
+              3,
+              1,
+              5,
+              2
+            ],
+            [
+              2,
+              4,
+              0,
+              5,
+              1,
+              3,
+              2
+            ]
+          ]
+        },
+        {
+          "creditWindows": [
+            [
+              276,
+              279
+            ],
+            [
+              276,
+              280
+            ]
+          ],
+          "firstDifference": 18,
+          "hub": 1,
+          "words": [
+            [
+              0,
+              3,
+              1,
+              5,
+              2,
+              4,
+              0
+            ],
+            [
+              0,
+              3,
+              1,
+              5,
+              2,
+              4,
+              0,
+              3,
+              1
+            ]
+          ]
+        }
+      ],
+      "reverse": false,
+      "seed": 6008
+    },
+    "freshSerial": {
+      "origins": [
+        7,
+        13
+      ],
+      "readers": [
+        {
+          "creditWindows": null,
+          "firstDifference": null,
+          "hub": 0,
+          "words": null
+        },
+        {
+          "creditWindows": [
+            [
+              258,
+              259
+            ],
+            [
+              258,
+              261
+            ]
+          ],
+          "firstDifference": 6,
+          "hub": 1,
+          "words": [
+            [
+              1,
+              5,
+              2
+            ],
+            [
+              1,
+              5,
+              2,
+              4,
+              0,
+              3,
+              1
+            ]
+          ]
+        }
+      ],
+      "reverse": false,
+      "seed": 6005
+    },
+    "priorEqual": {
+      "origins": [
+        28,
+        31
+      ],
+      "readers": [
+        {
+          "creditWindows": null,
+          "firstDifference": null,
+          "hub": 0,
+          "words": null
+        },
+        {
+          "creditWindows": [
+            [
+              285,
+              288
+            ],
+            [
+              285,
+              288
+            ]
+          ],
+          "firstDifference": 24,
+          "hub": 1,
+          "words": [
+            [
+              1,
+              5,
+              2,
+              4,
+              0,
+              3,
+              1
+            ],
+            [
+              1,
+              3,
+              2,
+              4,
+              0,
+              5,
+              1
+            ]
+          ]
+        }
+      ],
+      "reverse": false,
+      "seed": 5007
+    },
+    "priorSerial": {
+      "origins": [
+        28,
+        31
+      ],
+      "readers": [
+        {
+          "creditWindows": null,
+          "firstDifference": null,
+          "hub": 0,
+          "words": null
+        },
+        {
+          "creditWindows": [
+            [
+              285,
+              288
+            ],
+            [
+              285,
+              288
+            ]
+          ],
+          "firstDifference": 24,
+          "hub": 1,
+          "words": [
+            [
+              1,
+              5,
+              2,
+              4,
+              0,
+              3,
+              1
+            ],
+            [
+              1,
+              3,
+              2,
+              4,
+              0,
+              5,
+              1
+            ]
+          ]
+        }
+      ],
+      "reverse": false,
+      "seed": 5007
+    }
+  },
+  "trajectories": 161
+}

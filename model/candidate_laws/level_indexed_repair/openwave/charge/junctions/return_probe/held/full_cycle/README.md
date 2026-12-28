@@ -30,4 +30,6 @@ The directional counts have a separate check. If a station makes complete turns,
 
 **Evidence and scope.** The exhaustive comparisons use the [cold calibration books](../calibration.json.gz) and the single-surplus routing law. Eight predicted paired comparisons were independently run through native service, covering 19 distinct full trajectories, bilateral tickets, local admission marks and the next grant after closure. The [earlier native survey](../README.md) covers the start of each trial. This discriminates prepared origins and their calibrated binary parcel readings. It does not attach an electric charge unit or test a force.
 
+The serial experiment carries the classification onto [one uninterrupted bank](../../serial/README.md). For the late-separating 28 and 31 trials, the two observers subsequently exchanged and acknowledged the identification on that same bank. [Reports and disagreement controls](../../serial/report/README.md)
+
 Run `python3 -IBS cycle.py` for the complete classification and `python3 -IBS verify.py` to replay the native comparisons without a simulator. Run `python3 -IB science.py` to reproduce the selected full native books.

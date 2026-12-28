@@ -116,6 +116,115 @@
           "value": "19"
         }
       ]
+    },
+    {
+      "label": "Alternate two observers’ questions on one history [OW-01]",
+      "observer": "Observers 0 and 1 · 16 new Level 0 openings, both priorities",
+      "clock": "Each counts the directions between its own grants. Its partner’s grant does not start a new interval in its book.",
+      "substrate": "After the release, give one unit to 0, let it clear, then give one to 1. Repeat for 24 challenges each and close each book with a local admission.",
+      "reading": "Five challenges each give every identification this policy can make. Six grants each restore all holdings and ready doors. On opening 6000 donors 29 and 30 continue to give identical readings at both observers.",
+      "values": [
+        {
+          "label": "Unique donors",
+          "value": "1066 of 1216"
+        },
+        {
+          "label": "Unique blanks",
+          "value": "30 of 32"
+        },
+        {
+          "label": "Issues / receipts during 24 challenges at either hub",
+          "value": "84 / 60"
+        }
+      ]
+    },
+    {
+      "label": "Let observer 0 finish before observer 1 starts [OW-01]",
+      "observer": "Observers 0 and 1 · one continuous bank, opening 6000",
+      "clock": "Observer 0, probe 18: receipt credit 126 to 129 for both donors",
+      "substrate": "Observer 0 makes 162 cleared grants, restoring every ready door. Observer 1 counts 294 entries back from its first probe to recover its passive launch record, then makes its own probes.",
+      "reading": "On the same opening where alternation leaves donors 29 and 30 tied, observer 0 now tells them apart by arrival order. The two observers’ first 24 responses each distinguish all 39 alternatives in every tested opening’s forecast.",
+      "values": [
+        {
+          "label": "Entries at observer 1 during 0’s block",
+          "value": "294"
+        },
+        {
+          "label": "Fully separated 39-option forecasts",
+          "value": "160"
+        },
+        {
+          "label": "Native uninterrupted histories verified",
+          "value": "161"
+        }
+      ]
+    },
+    {
+      "label": "Send the identification back for confirmation [OW-01]",
+      "observer": "Observers 1 and 0 · opening 5007, standard priority",
+      "clock": "The receiver compares its intakes in paired windows opened by its own admissions.",
+      "substrate": "Observer 1 sends a code for its possible donors. Observer 0 compares that list with its own, sends back the result and reads 1’s acknowledgement. Each transmission uses a supplied funding protocol.",
+      "reading": "In the honest tests for donor 28, donor 31 and the blank, 1 received the inferred answers and 0 recorded three positive acknowledgements. Code 38 means blank.",
+      "values": [
+        {
+          "label": "Answers received at 1",
+          "value": "28, 31, 38"
+        },
+        {
+          "label": "Acknowledgement windows on 0’s clock",
+          "value": "8080 → 8338 → 8743"
+        },
+        {
+          "label": "Reporting units in each trial",
+          "value": "6804"
+        }
+      ]
+    },
+    {
+      "label": "Send the same report for two different donors [OW-01]",
+      "observer": "Observer 1 sends to observer 0 · alternating preparation, opening 6000",
+      "clock": "0 reads the same twelve intake counts in both reports. Its earlier local book differs.",
+      "substrate": "Observer 1’s book allows donors 16 and 19 in either trial. It sends their common class code to 0. Each observer retains its own earlier probe record.",
+      "reading": "On the first history 0’s candidates intersect the reported pair only at 16. On the second they intersect only at 19. Observer 1 receives and acknowledges each distinct answer.",
+      "values": [
+        {
+          "label": "Code sent by 1 in both trials",
+          "value": "16"
+        },
+        {
+          "label": "0’s candidates · donor 16",
+          "value": "[1, 16, 33]"
+        },
+        {
+          "label": "0’s candidates · donor 19",
+          "value": "[19, 25, 29, 30, 32, 34]"
+        },
+        {
+          "label": "Answers received at 1",
+          "value": "16 and 19"
+        }
+      ]
+    },
+    {
+      "label": "Test a wrong report with the same funding [OW-01]",
+      "observer": "Observers 0 and 1 · two controls with donor 28, opening 5007",
+      "clock": "Negative acknowledgements reach 0 in the opposite intake order from the honest case.",
+      "substrate": "In one trial flip one bit of 1’s report. In the other, substitute the valid report for 31, which 0’s own book still allows.",
+      "reading": "The flipped report gives 0 an empty intersection. Substitution gives the plausible but wrong answer 31. In both cases 1 receives the answer, rejects it against its own book, and delivers the negative acknowledgement to 0.",
+      "values": [
+        {
+          "label": "Flipped code / returned answer",
+          "value": "29 / 63 (inconclusive)"
+        },
+        {
+          "label": "Substituted code / returned answer",
+          "value": "31 / 31"
+        },
+        {
+          "label": "Negative acknowledgement windows on 0’s clock",
+          "value": "8080 → 8485 → 8743"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,9 @@
+# Can the two observers read one uninterrupted history?
+
+On one settled copy admit the unknown single (or leave it blank) and clear it. Observer 0 funds 162 successive units at its own station, each cleared before the next. Observer 1 then funds 25 in the same way. Retain the complete dated local notebooks. Use the first 24 responses at each station and its passive launch word. Each 25th admission closes that observer's 24th gate. No observer reads a remote grant or a scheduler timestamp. Infer the end of observer 1's launch from its first own probe mark and the calibrated number of entries it must have recorded during the 162 grants at 0.
+
+Check the finite full-turn implication on openings 5000–5063 at both priorities. Freeze the same directional forecasts for 6000–6015 at both priorities before collecting the new serial journals. Score all 38 possible donors plus the blank. Compare the words with those on independently probed copies. Include receiver-local admission marks and both measured credit windows on the hardest separation.
+
+On the first block, acquire the earlier last-separating pair (28 and 31 at seed 5007, standard) and the blank. On the second block, acquire all 39 preparations at both priorities for the first seed where the alternating pooled directional test failed and for the seed attaining the latest finite separation in the serial forecast, breaking ties in opening then donor order. Retain any unresolved alternatives. Audit every transferred ticket and the full turn of every working station during 0's block on the selected native trials. Keep the steering and stage marks used for that audit out of the receiver's classification.
+
+Also test the latest pair at 1 after all 24 words at 0 are available in each block. This can be an earlier grant at 1 than the maximum obtained by increasing the prefix length in both books together.

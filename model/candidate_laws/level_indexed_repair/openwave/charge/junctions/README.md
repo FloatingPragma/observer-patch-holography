@@ -31,4 +31,6 @@ On opening 4000, start at station 18 or directly at station 11. Ada receives the
 
 For two separate parts with readings \(p,p\), their combined parity is \(p+p=0\). If the incoming reading was \(b\) and all other changes sum to \(r\), conservation gives \(b=p+p+r=r\). This rules out two equal parts *with zero residual* for an odd input, on every history obeying the calibrated balance. It permits three equal odd parts. Scope matters for OW-20 as well: no sign of an electric force follows from this binary measurement. [Machine-checked balance and equal-pair theorem](Junction.lean)
 
+Two observers later compared the funding origins consistent with their own books through paid messages. Both recorded which origin they agreed on, or received the refusal when their readings disagreed. [Seven two-way reports](return_probe/serial/report/README.md)
+
 Run `python3 -IBS check.py` for the independent receipt and algebra audit. With the law’s NumPy and C toolchain, `python3 -IB acquire.py` reproduces both priority settings for all 128 distinct openings. From the repository's Lean directory run `lake env lean ../model/candidate_laws/level_indexed_repair/openwave/charge/junctions/Junction.lean`.

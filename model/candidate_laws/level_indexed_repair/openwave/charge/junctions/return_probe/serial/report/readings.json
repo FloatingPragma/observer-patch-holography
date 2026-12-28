@@ -1,0 +1,286 @@
+{
+  "calibratedIntakes": [
+    [
+      258,
+      147
+    ],
+    [
+      147,
+      258
+    ]
+  ],
+  "cases": [
+    {
+      "seed": 5007,
+      "source": 28,
+      "control": "honest",
+      "localCandidates": [
+        [
+          28,
+          31
+        ],
+        [
+          28
+        ]
+      ],
+      "sentClass": 28,
+      "answerAt0": 28,
+      "answerReceivedAt1": 28,
+      "ackAt0": 1,
+      "ackCreditsAt0": [
+        8080,
+        8338,
+        8743
+      ],
+      "intakesAt0": [
+        405,
+        258,
+        258,
+        405,
+        258,
+        405,
+        258,
+        405,
+        405,
+        258,
+        405,
+        258
+      ],
+      "reportingUnits": 6804
+    },
+    {
+      "seed": 5007,
+      "source": 31,
+      "control": "honest",
+      "localCandidates": [
+        [
+          28,
+          31
+        ],
+        [
+          31
+        ]
+      ],
+      "sentClass": 31,
+      "answerAt0": 31,
+      "answerReceivedAt1": 31,
+      "ackAt0": 1,
+      "ackCreditsAt0": [
+        8080,
+        8338,
+        8743
+      ],
+      "intakesAt0": [
+        405,
+        258,
+        258,
+        405,
+        258,
+        405,
+        258,
+        405,
+        258,
+        405,
+        258,
+        405
+      ],
+      "reportingUnits": 6804
+    },
+    {
+      "seed": 5007,
+      "source": null,
+      "control": "honest",
+      "localCandidates": [
+        [
+          38
+        ],
+        [
+          38
+        ]
+      ],
+      "sentClass": 38,
+      "answerAt0": 38,
+      "answerReceivedAt1": 38,
+      "ackAt0": 1,
+      "ackCreditsAt0": [
+        8080,
+        8338,
+        8743
+      ],
+      "intakesAt0": [
+        258,
+        405,
+        405,
+        258,
+        405,
+        258,
+        258,
+        405,
+        258,
+        405,
+        405,
+        258
+      ],
+      "reportingUnits": 6804
+    },
+    {
+      "seed": 5007,
+      "source": 28,
+      "control": "flipped",
+      "localCandidates": [
+        [
+          28,
+          31
+        ],
+        [
+          28
+        ]
+      ],
+      "sentClass": 29,
+      "answerAt0": 63,
+      "answerReceivedAt1": 63,
+      "ackAt0": 0,
+      "ackCreditsAt0": [
+        8080,
+        8485,
+        8743
+      ],
+      "intakesAt0": [
+        405,
+        258,
+        258,
+        405,
+        258,
+        405,
+        258,
+        405,
+        405,
+        258,
+        258,
+        405
+      ],
+      "reportingUnits": 6804
+    },
+    {
+      "seed": 5007,
+      "source": 28,
+      "control": "substitute",
+      "localCandidates": [
+        [
+          28,
+          31
+        ],
+        [
+          28
+        ]
+      ],
+      "sentClass": 31,
+      "answerAt0": 31,
+      "answerReceivedAt1": 31,
+      "ackAt0": 0,
+      "ackCreditsAt0": [
+        8080,
+        8485,
+        8743
+      ],
+      "intakesAt0": [
+        405,
+        258,
+        258,
+        405,
+        258,
+        405,
+        258,
+        405,
+        258,
+        405,
+        258,
+        405
+      ],
+      "reportingUnits": 6804
+    },
+    {
+      "seed": 6000,
+      "source": 16,
+      "control": "honest",
+      "localCandidates": [
+        [
+          1,
+          16,
+          33
+        ],
+        [
+          16,
+          19
+        ]
+      ],
+      "sentClass": 16,
+      "answerAt0": 16,
+      "answerReceivedAt1": 16,
+      "ackAt0": 1,
+      "ackCreditsAt0": [
+        7860,
+        8118,
+        8523
+      ],
+      "intakesAt0": [
+        405,
+        258,
+        258,
+        405,
+        405,
+        258,
+        405,
+        258,
+        405,
+        258,
+        405,
+        258
+      ],
+      "reportingUnits": 6804
+    },
+    {
+      "seed": 6000,
+      "source": 19,
+      "control": "honest",
+      "localCandidates": [
+        [
+          19,
+          25,
+          29,
+          30,
+          32,
+          34
+        ],
+        [
+          16,
+          19
+        ]
+      ],
+      "sentClass": 16,
+      "answerAt0": 19,
+      "answerReceivedAt1": 19,
+      "ackAt0": 1,
+      "ackCreditsAt0": [
+        7860,
+        8118,
+        8523
+      ],
+      "intakesAt0": [
+        405,
+        258,
+        258,
+        405,
+        405,
+        258,
+        405,
+        258,
+        405,
+        258,
+        405,
+        258
+      ],
+      "reportingUnits": 6804
+    }
+  ]
+}
