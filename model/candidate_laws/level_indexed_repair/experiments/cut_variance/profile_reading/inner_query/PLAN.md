@@ -1,0 +1,7 @@
+# Can an inner observer read both outer source moves with a fresh local grant?
+
+Use placements 0, 4, 8 and 12 on bounded Level 202 opening 1501. The existing books of all twenty homes through contact shell 3 agree on these preparations. The two outer net counts independently identify the two switches. Keep openings 1499 and 1500 for transfer controls.
+
+After each source clearing, give observer 0 a single unmarked dose of 1, 2, 4, 8, 16 or 32 units. Run to clearance with no further intervention. The dose is supplied apparatus and the same on all four settings. Observer 0 reads only the ordered incoming doors in its new journal. Exclude old entries, absolute ordinals, source labels and the absence of a later receipt. At each fixed dose allow any fixed positive number of receipts reached by all four arms. Score the partition at the longest such prefix and the first length reaching it. Also test the complete sequence of local issues and receipts with the same positive-prefix rule. Compare with the four answers already known from the outer records. If a four-way decoder exists, choose the smallest dose, then shortest prefix, on 1501. Apply the identical decoder to the two other openings and list unknown words as misses.
+
+Trace any new information back to the ordinary service. For dose one check the unique probe against paired payer and recipient tickets. Compare all doors and dates at observer 0 with the no-query control. A positive read distinguishes a source preparation on this menu. It supplies neither a lens shear nor a physical mass.

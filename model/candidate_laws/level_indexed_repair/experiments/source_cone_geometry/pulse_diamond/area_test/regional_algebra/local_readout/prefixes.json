@@ -1,0 +1,101 @@
+{
+  "groups": {
+    "allHomes": {
+      "indistinguishablePairs": [],
+      "reporters": [
+        [
+          19,
+          1
+        ],
+        [
+          1079,
+          3
+        ]
+      ],
+      "size": 2,
+      "totalEntries": 4
+    },
+    "outsideSources": {
+      "indistinguishablePairs": [],
+      "reporters": [
+        [
+          19,
+          1
+        ],
+        [
+          1079,
+          3
+        ]
+      ],
+      "size": 2,
+      "totalEntries": 4
+    },
+    "regionalTrio": {
+      "indistinguishablePairs": [],
+      "reporters": [
+        [
+          1,
+          3
+        ],
+        [
+          82,
+          24
+        ]
+      ],
+      "size": 2,
+      "totalEntries": 27
+    }
+  },
+  "opening1500Control": {
+    "commonReading": [
+      "03",
+      "040205"
+    ],
+    "lookupMatch": false,
+    "masks": [
+      2,
+      3,
+      6,
+      7,
+      10,
+      11,
+      14,
+      15
+    ]
+  },
+  "readings": {
+    "2": [
+      "05",
+      "040502"
+    ],
+    "3": [
+      "05",
+      "040203"
+    ],
+    "6": [
+      "05",
+      "050204"
+    ],
+    "7": [
+      "05",
+      "050203"
+    ],
+    "10": [
+      "03",
+      "040502"
+    ],
+    "11": [
+      "04",
+      "040203"
+    ],
+    "14": [
+      "03",
+      "050204"
+    ],
+    "15": [
+      "03",
+      "040203"
+    ]
+  },
+  "selection": "outsideSources"
+}

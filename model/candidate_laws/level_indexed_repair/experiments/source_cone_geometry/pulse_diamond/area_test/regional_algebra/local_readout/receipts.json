@@ -1,0 +1,722 @@
+{
+  "commonRecipients": 1255,
+  "receiver": 5,
+  "trials": {
+    "10/disable-1079": {
+      "armed": {
+        "1079": {
+          "credit": 1747,
+          "entry": 3497,
+          "freshEntries": 4
+        },
+        "19": {
+          "credit": 1925,
+          "entry": 3852,
+          "freshEntries": 1
+        }
+      },
+      "decoded": null,
+      "firstComplete": null,
+      "positiveReportsBeforeIssueAndReceipt": [
+        0,
+        0
+      ],
+      "pulseBoundaryOrder": {},
+      "pulseHomesIncomingCodes": {
+        "45": 1,
+        "66": 1
+      },
+      "pulseIssueDates": [
+        [
+          3867,
+          1932
+        ],
+        [
+          3873,
+          1935
+        ]
+      ],
+      "reporterPrefixesPrecedeIssueAndReceipt": {
+        "19": [
+          true,
+          true
+        ],
+        "1079": [
+          false,
+          true
+        ]
+      },
+      "reports": {
+        "19": {
+          "code": 1,
+          "credit": 1896,
+          "entry": 3794,
+          "ticket": [
+            0,
+            1,
+            641
+          ]
+        }
+      }
+    },
+    "10/disable-19": {
+      "armed": {
+        "1079": {
+          "credit": 1747,
+          "entry": 3497,
+          "freshEntries": 4
+        },
+        "19": {
+          "credit": 1925,
+          "entry": 3852,
+          "freshEntries": 1
+        }
+      },
+      "decoded": null,
+      "firstComplete": null,
+      "positiveReportsBeforeIssueAndReceipt": [
+        0,
+        0
+      ],
+      "pulseBoundaryOrder": {},
+      "pulseHomesIncomingCodes": {
+        "45": 0,
+        "66": 0
+      },
+      "pulseIssueDates": [
+        [
+          3867,
+          1932
+        ],
+        [
+          3873,
+          1935
+        ]
+      ],
+      "reporterPrefixesPrecedeIssueAndReceipt": {
+        "19": [
+          true,
+          true
+        ],
+        "1079": [
+          false,
+          true
+        ]
+      },
+      "reports": {
+        "1079": {
+          "code": 8,
+          "credit": 1905,
+          "entry": 3812,
+          "ticket": [
+            0,
+            1,
+            644
+          ]
+        }
+      }
+    },
+    "10/on": {
+      "armed": {
+        "1079": {
+          "credit": 1747,
+          "entry": 3497,
+          "freshEntries": 4
+        },
+        "19": {
+          "credit": 1925,
+          "entry": 3852,
+          "freshEntries": 1
+        }
+      },
+      "decoded": [
+        10
+      ],
+      "firstComplete": [
+        3812,
+        1905
+      ],
+      "positiveReportsBeforeIssueAndReceipt": [
+        0,
+        0
+      ],
+      "pulseBoundaryOrder": {
+        "pulse8Issue45": "boundaryBeforeReport",
+        "pulse9Receipt66": "boundaryBeforeReport"
+      },
+      "pulseHomesIncomingCodes": {
+        "45": 1,
+        "66": 1
+      },
+      "pulseIssueDates": [
+        [
+          3867,
+          1932
+        ],
+        [
+          3873,
+          1935
+        ]
+      ],
+      "reporterPrefixesPrecedeIssueAndReceipt": {
+        "19": [
+          true,
+          true
+        ],
+        "1079": [
+          false,
+          true
+        ]
+      },
+      "reports": {
+        "19": {
+          "code": 1,
+          "credit": 1896,
+          "entry": 3794,
+          "ticket": [
+            0,
+            1,
+            641
+          ]
+        },
+        "1079": {
+          "code": 8,
+          "credit": 1905,
+          "entry": 3812,
+          "ticket": [
+            0,
+            1,
+            644
+          ]
+        }
+      }
+    },
+    "11/on": {
+      "armed": {
+        "1079": {
+          "credit": 1748,
+          "entry": 3497,
+          "freshEntries": 4
+        },
+        "19": {
+          "credit": 1925,
+          "entry": 3852,
+          "freshEntries": 1
+        }
+      },
+      "decoded": [
+        11
+      ],
+      "firstComplete": [
+        3812,
+        1905
+      ],
+      "positiveReportsBeforeIssueAndReceipt": [
+        0,
+        205
+      ],
+      "pulseBoundaryOrder": {
+        "pulse8Issue45": "boundaryBeforeReport",
+        "pulse9Receipt66": "boundaryBeforeReport"
+      },
+      "pulseHomesIncomingCodes": {
+        "45": 6,
+        "66": 6
+      },
+      "pulseIssueDates": [
+        [
+          3867,
+          1932
+        ],
+        [
+          3873,
+          1935
+        ]
+      ],
+      "reporterPrefixesPrecedeIssueAndReceipt": {
+        "19": [
+          true,
+          true
+        ],
+        "1079": [
+          false,
+          true
+        ]
+      },
+      "reports": {
+        "19": {
+          "code": 2,
+          "credit": 1896,
+          "entry": 3794,
+          "ticket": [
+            12,
+            1,
+            637
+          ]
+        },
+        "1079": {
+          "code": 4,
+          "credit": 1905,
+          "entry": 3812,
+          "ticket": [
+            0,
+            1,
+            644
+          ]
+        }
+      }
+    },
+    "14/on": {
+      "armed": {
+        "1079": {
+          "credit": 1747,
+          "entry": 3496,
+          "freshEntries": 3
+        },
+        "19": {
+          "credit": 1925,
+          "entry": 3852,
+          "freshEntries": 1
+        }
+      },
+      "decoded": [
+        14
+      ],
+      "firstComplete": [
+        3812,
+        1905
+      ],
+      "positiveReportsBeforeIssueAndReceipt": [
+        0,
+        131
+      ],
+      "pulseBoundaryOrder": {
+        "pulse8Issue45": "boundaryBeforeReport",
+        "pulse9Receipt66": "boundaryBeforeReport"
+      },
+      "pulseHomesIncomingCodes": {
+        "45": 17,
+        "66": 17
+      },
+      "pulseIssueDates": [
+        [
+          3867,
+          1932
+        ],
+        [
+          3873,
+          1935
+        ]
+      ],
+      "reporterPrefixesPrecedeIssueAndReceipt": {
+        "19": [
+          true,
+          true
+        ],
+        "1079": [
+          false,
+          true
+        ]
+      },
+      "reports": {
+        "19": {
+          "code": 1,
+          "credit": 1896,
+          "entry": 3794,
+          "ticket": [
+            0,
+            1,
+            641
+          ]
+        },
+        "1079": {
+          "code": 16,
+          "credit": 1905,
+          "entry": 3812,
+          "ticket": [
+            0,
+            1,
+            644
+          ]
+        }
+      }
+    },
+    "15/on": {
+      "armed": {
+        "1079": {
+          "credit": 1748,
+          "entry": 3497,
+          "freshEntries": 4
+        },
+        "19": {
+          "credit": 1926,
+          "entry": 3853,
+          "freshEntries": 2
+        }
+      },
+      "decoded": [
+        15
+      ],
+      "firstComplete": [
+        3812,
+        1905
+      ],
+      "positiveReportsBeforeIssueAndReceipt": [
+        0,
+        131
+      ],
+      "pulseBoundaryOrder": {
+        "pulse8Issue45": "boundaryBeforeReport",
+        "pulse9Receipt66": "boundaryBeforeReport"
+      },
+      "pulseHomesIncomingCodes": {
+        "45": 5,
+        "66": 5
+      },
+      "pulseIssueDates": [
+        [
+          3867,
+          1932
+        ],
+        [
+          3873,
+          1935
+        ]
+      ],
+      "reporterPrefixesPrecedeIssueAndReceipt": {
+        "19": [
+          true,
+          true
+        ],
+        "1079": [
+          false,
+          true
+        ]
+      },
+      "reports": {
+        "19": {
+          "code": 1,
+          "credit": 1896,
+          "entry": 3794,
+          "ticket": [
+            0,
+            1,
+            641
+          ]
+        },
+        "1079": {
+          "code": 4,
+          "credit": 1905,
+          "entry": 3812,
+          "ticket": [
+            0,
+            1,
+            644
+          ]
+        }
+      }
+    },
+    "2/on": {
+      "armed": {
+        "1079": {
+          "credit": 1747,
+          "entry": 3497,
+          "freshEntries": 4
+        },
+        "19": {
+          "credit": 1925,
+          "entry": 3852,
+          "freshEntries": 1
+        }
+      },
+      "decoded": [
+        2,
+        3
+      ],
+      "firstComplete": [
+        3812,
+        1905
+      ],
+      "positiveReportsBeforeIssueAndReceipt": [
+        0,
+        0
+      ],
+      "pulseBoundaryOrder": {
+        "pulse8Issue45": "boundaryBeforeReport",
+        "pulse9Receipt66": "boundaryBeforeReport"
+      },
+      "pulseHomesIncomingCodes": {
+        "45": 3,
+        "66": 3
+      },
+      "pulseIssueDates": [
+        [
+          3867,
+          1932
+        ],
+        [
+          3873,
+          1935
+        ]
+      ],
+      "reporterPrefixesPrecedeIssueAndReceipt": {
+        "19": [
+          true,
+          true
+        ],
+        "1079": [
+          false,
+          true
+        ]
+      },
+      "reports": {
+        "19": {
+          "code": 3,
+          "credit": 1896,
+          "entry": 3794,
+          "ticket": [
+            0,
+            1,
+            641
+          ]
+        },
+        "1079": {
+          "code": 8,
+          "credit": 1905,
+          "entry": 3812,
+          "ticket": [
+            0,
+            1,
+            644
+          ]
+        }
+      }
+    },
+    "3/on": {
+      "armed": {
+        "1079": {
+          "credit": 1748,
+          "entry": 3497,
+          "freshEntries": 4
+        },
+        "19": {
+          "credit": 1925,
+          "entry": 3852,
+          "freshEntries": 1
+        }
+      },
+      "decoded": [
+        2,
+        3
+      ],
+      "firstComplete": [
+        3812,
+        1905
+      ],
+      "positiveReportsBeforeIssueAndReceipt": [
+        0,
+        205
+      ],
+      "pulseBoundaryOrder": {
+        "pulse8Issue45": "boundaryBeforeReport",
+        "pulse9Receipt66": "boundaryBeforeReport"
+      },
+      "pulseHomesIncomingCodes": {
+        "45": 7,
+        "66": 7
+      },
+      "pulseIssueDates": [
+        [
+          3867,
+          1932
+        ],
+        [
+          3873,
+          1935
+        ]
+      ],
+      "reporterPrefixesPrecedeIssueAndReceipt": {
+        "19": [
+          true,
+          true
+        ],
+        "1079": [
+          false,
+          true
+        ]
+      },
+      "reports": {
+        "19": {
+          "code": 3,
+          "credit": 1896,
+          "entry": 3794,
+          "ticket": [
+            0,
+            1,
+            641
+          ]
+        },
+        "1079": {
+          "code": 4,
+          "credit": 1905,
+          "entry": 3812,
+          "ticket": [
+            0,
+            1,
+            644
+          ]
+        }
+      }
+    },
+    "6/on": {
+      "armed": {
+        "1079": {
+          "credit": 1747,
+          "entry": 3496,
+          "freshEntries": 3
+        },
+        "19": {
+          "credit": 1925,
+          "entry": 3852,
+          "freshEntries": 1
+        }
+      },
+      "decoded": [
+        6
+      ],
+      "firstComplete": [
+        3812,
+        1905
+      ],
+      "positiveReportsBeforeIssueAndReceipt": [
+        0,
+        131
+      ],
+      "pulseBoundaryOrder": {
+        "pulse8Issue45": "boundaryBeforeReport",
+        "pulse9Receipt66": "boundaryBeforeReport"
+      },
+      "pulseHomesIncomingCodes": {
+        "45": 19,
+        "66": 19
+      },
+      "pulseIssueDates": [
+        [
+          3867,
+          1932
+        ],
+        [
+          3873,
+          1935
+        ]
+      ],
+      "reporterPrefixesPrecedeIssueAndReceipt": {
+        "19": [
+          true,
+          true
+        ],
+        "1079": [
+          false,
+          true
+        ]
+      },
+      "reports": {
+        "19": {
+          "code": 3,
+          "credit": 1896,
+          "entry": 3794,
+          "ticket": [
+            0,
+            1,
+            641
+          ]
+        },
+        "1079": {
+          "code": 16,
+          "credit": 1905,
+          "entry": 3812,
+          "ticket": [
+            0,
+            1,
+            644
+          ]
+        }
+      }
+    },
+    "7/on": {
+      "armed": {
+        "1079": {
+          "credit": 1748,
+          "entry": 3497,
+          "freshEntries": 4
+        },
+        "19": {
+          "credit": 1925,
+          "entry": 3852,
+          "freshEntries": 1
+        }
+      },
+      "decoded": [
+        7
+      ],
+      "firstComplete": [
+        3812,
+        1905
+      ],
+      "positiveReportsBeforeIssueAndReceipt": [
+        0,
+        131
+      ],
+      "pulseBoundaryOrder": {
+        "pulse8Issue45": "boundaryBeforeReport",
+        "pulse9Receipt66": "boundaryBeforeReport"
+      },
+      "pulseHomesIncomingCodes": {
+        "45": 15,
+        "66": 15
+      },
+      "pulseIssueDates": [
+        [
+          3867,
+          1932
+        ],
+        [
+          3873,
+          1935
+        ]
+      ],
+      "reporterPrefixesPrecedeIssueAndReceipt": {
+        "19": [
+          true,
+          true
+        ],
+        "1079": [
+          false,
+          true
+        ]
+      },
+      "reports": {
+        "19": {
+          "code": 3,
+          "credit": 1896,
+          "entry": 3794,
+          "ticket": [
+            0,
+            1,
+            641
+          ]
+        },
+        "1079": {
+          "code": 12,
+          "credit": 1905,
+          "entry": 3812,
+          "ticket": [
+            0,
+            1,
+            644
+          ]
+        }
+      }
+    }
+  }
+}

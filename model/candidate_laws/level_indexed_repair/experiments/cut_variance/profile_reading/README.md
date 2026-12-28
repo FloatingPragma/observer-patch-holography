@@ -16,6 +16,11 @@ For every eligible switch and aperture, both candidate locations lie beyond the 
 
 For instance, placements 11 and 15 move one grant from home 4 (shell 6) to home 13 (shell 7). On all three openings the full books through shell 2 agree. The shell-1 boundary observers count one enclosed grant in both arms. The shell-6 observers count four versus three. Contact shells specify whom to ask; their proper spacings have yet to be measured. [All comparisons and controls](read.py)
 
+A later query changes what the centre can know on opening 1501. Starting
+from the four identical inner records, observer 0 receives two dated
+payments that identify three source classes. The fourth possibility is
+separated on opening 1499 with a different calibration. [What observer 0 can read](inner_query/README.md)
+
 ### The conditional optical reading
 
 Consider cold, thin spherical shells of ordinary mass in the weak-field, thin-lens approximation, with negligible pressure and the ordinary no-slip optical coupling. Alternatively average this linear response uniformly over viewing directions at fixed centre and impact parameter, so that a compact mass at a definite radius has the same projection as a uniform thin shell. Place each calibrated aperture between its included source shells and the next shell. Compare the mean inward radial acceleration over a sphere of radius *b* with background-image tangential shear at projected radius *b*. By Gauss’s law an exterior mass makes zero contribution to that mean radial acceleration. The optical aperture is a cylinder. For a unit of mass at radius *R>b*, the projected fraction inside the aperture is the area fraction of two polar caps, \(1-c\), where \(c=\sqrt{1-(b/R)^2}\). This fraction increases for a closer mass. The comparison concerns an averaged radial force; a local orbit in an asymmetric field can feel a tide. [Lensing equations for a circular aperture](https://wwwmpa.mpa-garching.mpg.de/~komatsu/lectureseries/S_Hilbert_Gravitational_Lensing.pdf) · [Existing rotation and lensing comparisons](../../../../../../code/cosmology/rar_deep_regime/pressure_transfer/README.md)

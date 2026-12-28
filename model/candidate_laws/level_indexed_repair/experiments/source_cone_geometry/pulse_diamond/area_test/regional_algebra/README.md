@@ -1,7 +1,7 @@
 # How much of the source can the pulse region remember?
 
-On bounded opening 1501, the full paid books inside pulses 8–9 distinguish
-**seven of eight funding patterns**. A single relabelling-invariant
+On bounded opening 1501, the full paid books inside pulses 8–9 separate
+the eight funding patterns into **six individual patterns and one indistinguishable pair**. A single relabelling-invariant
 statistic identifies the same seven classes. Count the ordered pairs of
 distinct tickets, or count ordered pairs of distinct issue and receipt
 actions separately. The numbers differ, but each count determines the
@@ -45,7 +45,11 @@ selected entries. No two suffice: only 434 can split 10/11, and splitting
 one of those pairs. If the member set is supplied as a reading too, each
 of those pairs does suffice. These comparisons assume both parties know
 which entries belong in the selected region. Determining the cut was a
-pooled measurement.
+pooled measurement. A separate instrument uses one ordinary entry at
+home 19 and three at 1079 to forecast the class without consulting the
+cut. Observer 5 receives their two reports at its own credit 1905 on
+every tested 1501 placement. The same prefixes carry no placement
+contrast on opening 1500. [Direct paid readout](local_readout/README.md)
 
 Two disjoint teams, **{1,82} and {4,588}**, each recover exactly the same
 six classes from their selected entries, without the member list as an
@@ -59,8 +63,9 @@ from 434 could give both teams the seventh distinction.
 ## Entropy after conditioning on the ticket set
 
 Let K be the observed member set and R the full regional record. In the
-original exposure, each even pattern has probability (1+t)/8 and each
-odd pattern (1−t)/8. Each of the four distinct K values retains
+original exposure, count how many of the three variable switches are on
+(mask bits 1, 4 and 8). Each even count gives its pattern probability
+(1+t)/8 and each odd count gives (1−t)/8. Each of the four distinct K values retains
 probability 1/4 and contains one even and one odd setting. Given K,
 the full books recover which setting occurred on three pairs and lose
 that distinction on the remaining pair. With q=(1+t)/2 and binary
