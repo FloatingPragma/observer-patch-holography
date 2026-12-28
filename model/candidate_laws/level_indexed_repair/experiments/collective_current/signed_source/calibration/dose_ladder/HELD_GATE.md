@@ -1,0 +1,5 @@
+# One held dose for the fitted clock-report meter
+
+Freeze the exact common table printed under `both.example` in [the fit](message-scores.json). It scores each complete local paid prefix together with the remote clock marks and pair pages received through that terminal issue. Use a score of zero on every unseen input. The 137 nonzero table entries are specified by representative exposures and rational values. Its selected donor on seed 1879 is 34. Its marginal right-minus-left score alternates +1, −1 for all twelve fitted loadings.
+
+Check the dose-12 calibration from raw terminal books. Then acquire a fresh dose of 13 at donor 34 under both registered backgrounds, keeping the table, station funding and clock origins fixed. For the reading to continue, the new ticket must give a shift of +1 again. Determine whether the table had previously encountered either local input. Retain any failed forecast and both issuer notes with the receipt histories. This tests one selected score and its stated rule for unseen inputs. It supplies no electric calibration.
