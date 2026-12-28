@@ -1,5 +1,7 @@
 # Do matching source marks block a second occupation?
 
+On each fixed opening both single inputs choose the same output port. Enrolling four openings hides this response, which a lossless two-mode mixer cannot reproduce. The [exchange and multiplicity test](multiplicity/README.md) gives the split rates that would identify exchange sign and bound the populated internal dimension on a calibrated mixer.
+
 Two freely released units reached the same vacant station before it paid either one. After clearance two adjacent traps each held one unit. Changing the source marks, or sending either source first and waiting until it stopped before releasing the other, preserved this assignment. With a previously occupied second trap, the outside receiver registered a payment whether the stored and incoming marks agreed or differed. Both occupations were checked by independent positive interrogations. [Preparation](PLAN.md) · [Acquisitions](books.json.gz) · [Observer readings](readings.json)
 
 ## The two measured occupations

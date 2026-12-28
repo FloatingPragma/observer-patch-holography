@@ -11,6 +11,8 @@ READERS = (
     "charge/read.py",
     "charge/electric_parity.py",
     "joint/scale.py",
+    "joint/weak_weights/central.py",
+    "matter/exchange/multiplicity/check.py",
     "joint/bearings.py",
     "joint/resident/check.py",
     "joint/junction/check.py",

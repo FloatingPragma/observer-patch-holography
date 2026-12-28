@@ -9,6 +9,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 READERS = (
     ("gateways/check.py",),
+    ("gateways/actuation/check.py",),
     ("gateways/continuation/check.py",),
     ("gateways/continuation/page/read.py",),
     ("gateways/time_bins/check.py",),
@@ -42,6 +43,7 @@ READERS = (
 )
 ACQUISITIONS = (
     ("gateways/check.py", "--installed"),
+    ("gateways/actuation/replay.py",),
     ("gateways/continuation/trial.py",),
     ("gateways/continuation/page/deliver.py",),
     ("phase_pairs/chamber/loading/measure.py",),
