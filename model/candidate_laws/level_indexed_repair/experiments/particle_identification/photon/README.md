@@ -35,6 +35,8 @@ Receiver 160 can ask about a capture after the oscillator has given identical re
 
 Two drive pulses each nearly cancel a common reference. Their joint power then has to exceed 3.75287 at an additive phase-sensitive receiver. The held measurement exceeded 3.999, for either the distant flight or its final-contact replacement as the reference. [Measured relative signs](resonance/sign/README.md)
 
+The two oriented faces on the 1940 flight retain a signed circulation readable independently after capture. On the two subsequent pilot receipts the shared edge stays quiet, despite a nonzero change in the difference between face readings relative to the blank. This excludes a particular source-free field interpretation at the measured edge. [Source and field comparison](field_release/README.md)
+
 ## Reproduce the public records
 
 Run these commands in this directory. The first checks the registered file digests and independently scores the saved books using only the Python standard library. The second also runs the native acquisitions and the physical geometry checks. It uses the candidate’s C kernel, NumPy, shipped patch and [shared complete-sphere address helper](../sphere202.py). The stock-four calibration settles two bounded openings from scratch. Each experiment also documents its individual commands.
