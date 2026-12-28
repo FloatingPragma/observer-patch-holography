@@ -44,3 +44,26 @@ def test_two_target_inverse_and_third_target_challenge():
         inverse["solve"]((q(1), q(1)), (q(1), q(1)))
     with pytest.raises(AssertionError):
         inverse["solve"]((q(1), q(1)), (q(2), q(3)))
+
+
+def test_first_emission_and_neighbour_reconstruction():
+    experiment = PRONGS.parent / "target_sign/transport/interference/retained/first_date"
+    runpy.run_path(str(experiment / "read.py"))["main"]()
+
+
+def test_neighbour_decoder_keeps_complete_turns_ambiguous():
+    experiment = PRONGS.parent / "target_sign/transport/interference/retained/first_date"
+    decode = runpy.run_path(str(experiment / "decode.py"))["decode"]
+    assert decode([0, 0, 0], [1, 1, 1]) == (4, None)
+    for first in range(3):
+        for payments in range(16):
+            seen = [0, 0, 0]
+            for i in range(payments):
+                seen[(first + i) % 3] += 1
+            reply = (first + payments) % 3
+            expected = (1 + payments, first)
+            assert decode([0, 0, 0], seen, reply) == expected
+            if payments % 3:
+                assert decode([0, 0, 0], seen) == expected
+                with pytest.raises(AssertionError):
+                    decode([0, 0, 0], seen, (reply + 1) % 3)
