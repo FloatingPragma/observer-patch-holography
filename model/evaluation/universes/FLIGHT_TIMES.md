@@ -24,8 +24,8 @@ selects four trips retrospectively from 4,096 admissions on the bounded
 level 202 continuing blank bank. A supplied passive tag follows the route
 12, 25, 10, 3, 10, 23, 38, 21, 8, 3, 0, 5, 12 and brings the remote
 stamp back. This is a calculation on the reported trips. It runs no repair
-law and establishes no settlement of a whole level 202 sphere. The final law
-remains open.
+law and establishes no settlement of a whole level 202 sphere. The physical
+calibration of these clocks remains open.
 
 | Grant | Launch $T$ at 12 | Intake $U$ at 8 | Return $R$ at 12 |
 | ---: | ---: | ---: | ---: |

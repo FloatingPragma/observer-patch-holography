@@ -4,7 +4,7 @@
 
 The same records constrain spacetime. Four events must span three spacelike directions if one Minkowski chart preserves the comparisons in both directions. The three selected layers fit flat spacetime with three spatial dimensions. They also fit a curved surface with two spatial dimensions. These statements have different hypotheses.
 
-This is [Janus v1](README.md), the reference law. The final law remains open. The [reader](fields/dimension.py) and [exact checks](test_dimension.py) concern collections, from the seal at version four onwards. The three initial replies follow different rules.
+These bounds apply to the [Janus v1](README.md) collection rule. The [reader](fields/dimension.py) and [exact checks](test_dimension.py) concern collections, from the seal at version four onwards. The three initial replies follow different rules.
 
 ## 2b · What one receiver can reconstruct
 

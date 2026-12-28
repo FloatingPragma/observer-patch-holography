@@ -128,7 +128,7 @@ $K/2$ on one run. The [replay](panels.mjs) uses $B=120$, $K=257$, $M=900$.
 
 Unbounded error refers to the mathematical rule. The kernel caps journal
 size. The sharp finite errors concern counts alone. These comparisons
-measure funding. Physical duration and the final OPH law remain open.
+measure funding. Physical duration remains open.
 
 ## Larger contact charts
 

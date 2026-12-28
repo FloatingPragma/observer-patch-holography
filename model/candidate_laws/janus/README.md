@@ -6,7 +6,8 @@ and the request against the same private probe. It sends both signs.
 The questioner confirms the requested direction if the signs agree and
 reverses it otherwise. Both keep the whole exchange.
 
-Janus is a research candidate. The final OPH law has not been found.
+Janus is an earlier research candidate. The papers and book now use
+[level-indexed repair](../../evaluation/level_indexed/README.md).
 The name refers to the two faces of the comparison, one looking back
 at a previous answer and one looking forward to the next request.
 

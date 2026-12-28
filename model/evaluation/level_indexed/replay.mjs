@@ -1,4 +1,4 @@
-// Level-indexed repair v0.1. The final law remains open.
+// Level-indexed repair v0.1, ordinary paid service.
 // Flatten these three files from muellerberndt/large-defect-collider at
 // 87b8d947ec9a925f1cfc03938951d7f7b4cc3b9a into the directory given below.
 import assert from 'node:assert/strict';

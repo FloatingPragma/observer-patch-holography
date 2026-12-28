@@ -1,6 +1,6 @@
 # Two local readings with the shared contact hidden
 
-**Level-indexed repair v0.1 · Level 0.** The final OPH repair law is open.
+**Level-indexed repair v0.1 · Level 0.**
 Freeze the following predictions before running the new mixtures. Use the
 [public Collider](https://github.com/muellerberndt/large-defect-collider/tree/87b8d947ec9a925f1cfc03938951d7f7b4cc3b9a)
 and the supplied contact chart. Use the archived pure releases as checks

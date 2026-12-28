@@ -1,4 +1,4 @@
-"""Coarse sign totals from two independent implementations of the full reference law."""
+"""Coarse sign totals from two independent implementations of Janus v1."""
 from hashlib import sha256
 import json
 from pathlib import Path

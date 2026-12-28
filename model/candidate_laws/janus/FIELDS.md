@@ -7,7 +7,7 @@ compatibility results follow. A curved spacetime with three spatial
 dimensions can reproduce that order. A classical field on a surface can
 describe the replies as they reach each observer. These are separate
 constructions. Neither requires a full theory of quantum measurement.
-Janus is a candidate. The final law has not been found.
+Both use the signed replies of Janus v1.
 
 [Janus rule](SPEC.md) · [Scorecard](SCORECARD.md) · [Received journals](records/books.json) · [Reconstruction](fields/readings.py) · [Results](records/readings.json)
 
@@ -32,7 +32,7 @@ Repeated identical sequences could make the match ambiguous elsewhere.
 ## Exclusive pairs
 
 In an [order test](signed_delivery/README.md), five marked events on
-the reference law give at most nine of the ten possible exclusive
+Janus v1 give at most nine of the ten possible exclusive
 pairs. The bound follows from the one ordered journal at each home.
 Both screen sizes attain it. A supplied memory experiment after v1
 uses the two contact verdicts to route later records. On 80 homes

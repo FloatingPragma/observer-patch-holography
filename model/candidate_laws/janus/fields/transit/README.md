@@ -2,7 +2,7 @@
 
 A [second detector](ERASURE.md) asks how many homes can withhold their relative signs while the others can still recover every comparison.
 
-**Janus v1 · 2a and 2b.** Yes, when the two copies reach different collections. Observer 79 can get the same signed report inside the author's seal and inside a neighbour's receipt. Which comes first can change with the route. No increasing change of clock labels can turn a tie into that ordering. The signs also predict arrivals at observers outside the calibration panel. The duration of a delivery remains open. The final law has not been found.
+**Janus v1 · 2a and 2b.** Yes, when the two copies reach different collections. Observer 79 can get the same signed report inside the author's seal and inside a neighbour's receipt. Which comes first can change with the route. No increasing change of clock labels can turn a tie into that ordering. The signs also predict arrivals at observers outside the calibration panel. The duration of a delivery remains open. This comparison uses the signed pages of Janus v1.
 
 [Plan](PLAN.md) · [Detector](experiment.py) · [Reconstruction](reader.py) · [Forecast](trial.py) · [Counts and digests](results.jsonl) · [Clock theorem](CLOCK.md)
 

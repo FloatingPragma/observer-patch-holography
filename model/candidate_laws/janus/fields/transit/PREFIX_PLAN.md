@@ -1,6 +1,6 @@
 # Which signal timings could account for every prefix?
 
-**Janus v1 · 2b.** Freeze the two ordered charts inferred from the [two-channel calibration](README.md). Extend the signal test from sealed collections to the three earlier answers. Retain the identification of ability to signal with presence in the dependency order as a hypothesis under test. Every comparison here concerns records of the reference law. The optical account is supplied. The final law remains open.
+**Janus v1 · 2b.** Freeze the two ordered charts inferred from the [two-channel calibration](README.md). Extend the signal test from sealed collections to the three earlier answers. Retain the identification of ability to signal with presence in the dependency order as a hypothesis under test. Every comparison here concerns records of Janus v1. The optical account is supplied. The final law remains open.
 
 The [walks](balance.py) were selected on the known charts by searching for cancellations among inequalities. They predict that at least one indicated missing page per chart must be reachable if every contact has a fixed directional transit time and immediate onward travel is possible. Count all indicated absences independently in the fresh openings. Test reciprocal links separately on the listed five-home cycles.
 

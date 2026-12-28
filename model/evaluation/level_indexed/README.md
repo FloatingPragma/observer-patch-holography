@@ -14,9 +14,10 @@ on Level 4 and 246 on the bounded Level 202 patch.
 The [anonymous survey](SURVEY.md) recovers the contacts from local
 records, finds the same minima and predicts fresh payment sequences.
 
-These measurements concern funding. A quiet register can wait without
-any of these counters moving. Elapsed time, a physical energy scale and
-the final OPH repair law remain open.
+These measurements concern funding under level-indexed repair, the law
+in the [synthesis paper](../../../flagship/from_observer_consensus_to_standard_physics.tex).
+A quiet register can wait without any of these counters moving.
+Elapsed time and a physical energy scale remain open.
 
 [Plan and follow-ups](PLAN.md) · [Calibration checks](test_dose.py) · [Replay](#replay)
 

@@ -1,6 +1,6 @@
 # Can an ordinary comparison set the weights of a wave?
 
-**Janus Scatter · echo experiment · 1, 2a and 2b.** Work backwards from a signed linear response on the three contacts. Demand equal transmission to the other two, a negative return, positive response to a uniform input and equal attenuation for every pattern. Check whether a local comparison can give the required weights without putting the weights in the lottery. This changes the service of [Janus Scatter](../README.md). [Janus v1](../../janus/README.md) stays the reference. The final law remains open.
+**Janus Scatter · echo experiment · 1, 2a and 2b.** Work backwards from a signed linear response on the three contacts. Demand equal transmission to the other two, a negative return, positive response to a uniform input and equal attenuation for every pattern. Check whether a local comparison can give the required weights without putting the weights in the lottery. This changes the service of [Janus Scatter](../README.md). [Janus v1](../../janus/README.md) supplies the baseline for this experiment. The final law remains open.
 
 ## 1 · Intervention
 

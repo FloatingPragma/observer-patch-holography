@@ -99,8 +99,7 @@ The two orders tied at 0, 0 and 605 registers respectively.
 The recovered contacts alone gave disjoint boundary rows and covering
 panels of equal sizes 6, 120 and 246 respectively. The third result
 depends on the patch cut. These are service contacts. Their recovery
-establishes neither spatial distance nor elapsed time. The final law
-remains open.
+leaves spatial distance and elapsed time open.
 
 ## Check the records
 

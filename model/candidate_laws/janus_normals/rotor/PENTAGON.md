@@ -96,7 +96,7 @@ The [records](pentagon.jsonl) cover 2,048 paired openings from 53400000 on 20 ho
 | Homes | Rule | Mean $u\cdot t$ | Signed verdict | Axial fraction | Near fraction on negative ring | Signed verdict on negative ring |
 | ---: | --- | ---: | ---: | ---: | ---: | ---: |
 | 20 | Five tickets | 0.33399 | 0.53901 | 0.16812 | 0 | 0.16178 |
-| 20 | Control | 0.26014 | 0.37388 | 0.16812 | 0.79791 | −0.55956 |
+| 20 | Control | 0.26013 | 0.37388 | 0.16812 | 0.79791 | −0.55956 |
 | 80 | Five tickets | 0.33300 | 0.53935 | 0.16606 | 0 | 0.16374 |
 | 80 | Control | 0.25871 | 0.37323 | 0.16606 | 0.79900 | −0.55481 |
 | | Five tickets predicted | 0.33333 | 0.53934 | 0.16667 | 0 | 0.15777 |

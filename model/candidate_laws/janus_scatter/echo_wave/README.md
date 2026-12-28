@@ -4,7 +4,7 @@
 
 **Janus Scatter · echo experiment · 1, 2a and 2b.** A home receives three signs. Which answer should it send back? Reading one direction on a second axis and back again gives a rule whose **mean** reflects the three inputs about their average, with gain $3/5$. Fresh replies on both spheres distinguish reversal from a positive return. Individual runs transport signs by classical permutations. A calibrated duration remains open.
 
-This experimental service changes [Janus Scatter](../README.md). [Janus v1](../../janus/README.md) is the reference. The final law remains open.
+This experimental service changes [Janus Scatter](../README.md). [Janus v1](../../janus/README.md) supplies the baseline for this experiment.
 
 [Recover the rule from constraints](CONSTRAINT.md) · [Plan](PLAN.md) · [Two steering rules](COMPARISON.md) · [Local operation](law.py) · [Readings](receipts.jsonl) · [Checks](test_wave.py)
 

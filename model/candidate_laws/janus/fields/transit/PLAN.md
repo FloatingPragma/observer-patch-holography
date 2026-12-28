@@ -1,6 +1,6 @@
 # What can observers learn from the order of two deliveries?
 
-**Janus v1 · 2a and 2b.** The final law remains open. Test whether a change of route is distinguishable from a local clock relabeling on the same recorded signs. Use complete settlements of the [reference law](../../SPEC.md). There is no change to the repair or its clocks.
+**Janus v1 · 2a and 2b.** The final law remains open. Test whether a change of route is distinguishable from a local clock relabeling on the same recorded signs. Use complete settlements of [Janus v1](../../SPEC.md). There is no change to the repair or its clocks.
 
 ## 2a · Restrict the detector
 
