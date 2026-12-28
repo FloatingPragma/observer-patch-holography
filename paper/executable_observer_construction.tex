@@ -707,6 +707,49 @@ the order of writing rises along every arrow and the conclusions of the theorem
 \lean{journal\_\allowbreak{}order\_\allowbreak{}history}). \tagLean
 \end{proof}
 
+\begin{corollary}[The path of one additional payment count]\label{cor:quota}
+Under Theorem~\ref{thm:stop}, start two runs at the same settled cut with one
+unit per working register and all earlier payments delivered. Keep the hands,
+links and collectors fixed across openings. The preparations only grant units,
+with the same finite totals at each register except for one extra admission
+in the local history of \(s\). Let both runs clear. Count from the common
+opening. Mark each debit whose ordinal through its side exceeds the reference
+count there.
+
+The marked debits and their matching receipts form one causal path from the
+extra admission to one collector. On every cut closed under local order
+(including grant admissions) and under issue before receipt, the path carries
+one unit after admission. It is at one register, pending on one payment, or
+collected. Before admission it carries zero. \tagProved
+\end{corollary}
+
+\begin{proof}
+Clear the reference first, then release one unit at \(s\) as in
+Corollary~\ref{cor:extra}. By Theorem~\ref{thm:totals} the actual second run
+has the same final counts as this serial release. Each register therefore
+pays at least its reference quota \(Q\), and its first \(Q\) debits use the
+reference sequence of sides. Precisely the later debits are marked.
+
+At one register let \(B\) be its total ordinary grants and \(R\) its receipts
+in the reference run. It opens and finishes with one unit, so \(Q=B+R\).
+On a cut of the second run let \(F\) count its debits, \(M,X\) its unmarked
+and marked receipts, and \(D\) its extra grants admitted by the cut.
+Matching the side and ordinal gives \(M\le R\). Keeping one unit in stock gives
+\(F\le B+D+M+X\), even if some ordinary grants are pending. Its balance
+\(D+X-\max(0,F-Q)\) is therefore nonnegative. Immediately before a marked
+debit, \(F\ge Q\) and legality gives \(F+1\le B+D+M+X\), so the balance
+covers that debit.
+
+Sum the balances and add one for each pending or collected marked payment.
+A marked debit moves one to its ticket or collector. Its working receipt
+moves one to the payee. Only the extra admission changes the sum, from zero
+to one. After a marked working debit only its receipt can fund the next
+marked debit, which follows it in the payee's book. The unused sides thus give the
+serial path on actual tickets. Neighbours match each working leg by its side
+and ordinal. The terminal debit identifies the collector with the additional
+count. Which grant financed each ticket is a separate reading.
+\end{proof}
+
 \paragraph{The shared order as a quotient.} For a named set of observers the shared
 order is what their books agree on, and two operations turn the books into it. Copies of one
 original are identified. Everything that belongs to one observer's handling of a
