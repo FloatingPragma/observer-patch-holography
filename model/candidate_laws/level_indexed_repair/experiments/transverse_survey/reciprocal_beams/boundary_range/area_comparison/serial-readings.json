@@ -1,0 +1,357 @@
+{
+  "earlyTrueEchoes": {
+    "both": 1024,
+    "left": 512,
+    "right": 512
+  },
+  "exampleAt1502Mask0": {
+    "both": {
+      "callerClose": 1861,
+      "callerOpen": 1829,
+      "controlFirst": {
+        "homes": [
+          30,
+          47
+        ],
+        "issued": [
+          30,
+          3626,
+          1811
+        ],
+        "kind": "pilot",
+        "received": [
+          47,
+          3663,
+          1830
+        ],
+        "tickets": [
+          [
+            30,
+            1,
+            605
+          ]
+        ]
+      },
+      "events": 32,
+      "firstEcho": {
+        "homes": [
+          47,
+          30,
+          51,
+          30,
+          47
+        ],
+        "issued": [
+          47,
+          3662,
+          1829
+        ],
+        "kind": "far",
+        "received": [
+          47,
+          3663,
+          1830
+        ],
+        "tickets": [
+          [
+            47,
+            1,
+            611
+          ],
+          [
+            30,
+            2,
+            605
+          ],
+          [
+            51,
+            0,
+            579
+          ],
+          [
+            30,
+            1,
+            605
+          ]
+        ]
+      },
+      "lastEcho": {
+        "homes": [
+          47,
+          26,
+          13,
+          26,
+          47
+        ],
+        "issued": [
+          47,
+          3739,
+          1860
+        ],
+        "kind": "far",
+        "received": [
+          47,
+          3740,
+          1861
+        ],
+        "tickets": [
+          [
+            47,
+            2,
+            627
+          ],
+          [
+            26,
+            2,
+            646
+          ],
+          [
+            13,
+            0,
+            654
+          ],
+          [
+            26,
+            1,
+            646
+          ]
+        ]
+      }
+    },
+    "left": {
+      "callerClose": 1845,
+      "callerOpen": 1829,
+      "controlFirst": {
+        "homes": [
+          26,
+          47
+        ],
+        "issued": [
+          26,
+          3782,
+          1889
+        ],
+        "kind": "pilot",
+        "received": [
+          47,
+          3664,
+          1830
+        ],
+        "tickets": [
+          [
+            26,
+            1,
+            631
+          ]
+        ]
+      },
+      "events": 16,
+      "firstEcho": {
+        "homes": [
+          47,
+          26,
+          13,
+          26,
+          47
+        ],
+        "issued": [
+          47,
+          3663,
+          1829
+        ],
+        "kind": "far",
+        "received": [
+          47,
+          3664,
+          1830
+        ],
+        "tickets": [
+          [
+            47,
+            2,
+            612
+          ],
+          [
+            26,
+            2,
+            631
+          ],
+          [
+            13,
+            0,
+            639
+          ],
+          [
+            26,
+            1,
+            631
+          ]
+        ]
+      },
+      "lastEcho": {
+        "homes": [
+          47,
+          26,
+          13,
+          26,
+          47
+        ],
+        "issued": [
+          47,
+          3723,
+          1844
+        ],
+        "kind": "far",
+        "received": [
+          47,
+          3724,
+          1845
+        ],
+        "tickets": [
+          [
+            47,
+            2,
+            627
+          ],
+          [
+            26,
+            2,
+            646
+          ],
+          [
+            13,
+            0,
+            654
+          ],
+          [
+            26,
+            1,
+            646
+          ]
+        ]
+      }
+    },
+    "right": {
+      "callerClose": 1845,
+      "callerOpen": 1829,
+      "controlFirst": {
+        "homes": [
+          30,
+          47
+        ],
+        "issued": [
+          30,
+          3626,
+          1811
+        ],
+        "kind": "pilot",
+        "received": [
+          47,
+          3663,
+          1830
+        ],
+        "tickets": [
+          [
+            30,
+            1,
+            605
+          ]
+        ]
+      },
+      "events": 16,
+      "firstEcho": {
+        "homes": [
+          47,
+          30,
+          51,
+          30,
+          47
+        ],
+        "issued": [
+          47,
+          3662,
+          1829
+        ],
+        "kind": "far",
+        "received": [
+          47,
+          3663,
+          1830
+        ],
+        "tickets": [
+          [
+            47,
+            1,
+            611
+          ],
+          [
+            30,
+            2,
+            605
+          ],
+          [
+            51,
+            0,
+            579
+          ],
+          [
+            30,
+            1,
+            605
+          ]
+        ]
+      },
+      "lastEcho": {
+        "homes": [
+          47,
+          30,
+          51,
+          30,
+          47
+        ],
+        "issued": [
+          47,
+          3722,
+          1844
+        ],
+        "kind": "far",
+        "received": [
+          47,
+          3723,
+          1845
+        ],
+        "tickets": [
+          [
+            47,
+            1,
+            626
+          ],
+          [
+            30,
+            2,
+            620
+          ],
+          [
+            51,
+            0,
+            594
+          ],
+          [
+            30,
+            1,
+            620
+          ]
+        ]
+      }
+    }
+  },
+  "finiteAreaUpperBoundInSquaredLightCredits": "1089/8192",
+  "latePilotReturns": {
+    "both": 1024,
+    "left": 512,
+    "right": 512
+  },
+  "sourcePreparations": 32,
+  "stationaryRepeatLimit": "1/8",
+  "turns": 16
+}

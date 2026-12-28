@@ -1,0 +1,733 @@
+{
+  "emitters": [
+    0,
+    2,
+    4,
+    6
+  ],
+  "actualFundedMasks": {
+    "0": [
+      "0",
+      "0",
+      "0"
+    ],
+    "1": [
+      "1/4",
+      "1",
+      "9/4"
+    ],
+    "2": [
+      "1/4",
+      "1",
+      "9/4"
+    ],
+    "3": [
+      "1/2",
+      "2",
+      "9/2"
+    ],
+    "4": [
+      "1/4",
+      "1",
+      "9/4"
+    ],
+    "5": [
+      "1/2",
+      "2",
+      "9/2"
+    ],
+    "6": [
+      "1/2",
+      "2",
+      "9/2"
+    ],
+    "7": [
+      "3/4",
+      "3",
+      "27/4"
+    ],
+    "8": [
+      "1/4",
+      "1",
+      "9/4"
+    ],
+    "9": [
+      "1/2",
+      "2",
+      "9/2"
+    ],
+    "10": [
+      "1/2",
+      "2",
+      "9/2"
+    ],
+    "11": [
+      "3/4",
+      "3",
+      "27/4"
+    ],
+    "12": [
+      "1/2",
+      "2",
+      "9/2"
+    ],
+    "13": [
+      "3/4",
+      "3",
+      "27/4"
+    ],
+    "14": [
+      "3/4",
+      "3",
+      "27/4"
+    ],
+    "15": [
+      "1",
+      "4",
+      "9"
+    ]
+  },
+  "annularEmitters": [
+    26,
+    30,
+    62,
+    64
+  ],
+  "cumulativeVarianceByDepth": {
+    "1501": [
+      "1/4",
+      "1",
+      "9/4",
+      "4",
+      "27/4",
+      "11",
+      "17",
+      "25",
+      "35"
+    ],
+    "1502": [
+      "1/4",
+      "1",
+      "9/4",
+      "4",
+      "27/4",
+      "11",
+      "17",
+      "25",
+      "35"
+    ]
+  },
+  "cutSevenEight": [
+    "varianceSeven",
+    "varianceEight",
+    "covariance",
+    "varianceSum"
+  ],
+  "heldModes": {
+    "8": [
+      "1",
+      "1",
+      "1",
+      "4"
+    ],
+    "7": [
+      "1",
+      "0",
+      "0",
+      "1"
+    ],
+    "balanced": [
+      "1",
+      "1",
+      "1",
+      "4"
+    ],
+    "opposed": [
+      "1",
+      "1",
+      "-1",
+      "0"
+    ]
+  },
+  "blindEarlyLoad": 4,
+  "largestOneSidedEarlyTaskCount": 0,
+  "witnesses": {
+    "0/8": {
+      "earlyCount": 4,
+      "earlyPaidReceipt": [
+        [
+          [
+            157,
+            0,
+            610
+          ],
+          [
+            157,
+            3655,
+            1826
+          ],
+          [
+            198,
+            3530,
+            1764
+          ]
+        ]
+      ],
+      "earlyTaskAt45": [],
+      "allTasks": 4,
+      "signedCutSeven": "2",
+      "signedCutEight": "2",
+      "spreadEarlyCatch": {
+        "91": 1,
+        "157": 1,
+        "209": 1,
+        "215": 1
+      }
+    },
+    "0/7": {
+      "earlyCount": 4,
+      "earlyPaidReceipt": [
+        [
+          [
+            118,
+            0,
+            614
+          ],
+          [
+            118,
+            3681,
+            1839
+          ],
+          [
+            157,
+            3654,
+            1826
+          ]
+        ]
+      ],
+      "earlyTaskAt45": [],
+      "allTasks": 4,
+      "signedCutSeven": "2",
+      "signedCutEight": "0",
+      "spreadEarlyCatch": {
+        "62": 1,
+        "118": 1,
+        "164": 1,
+        "170": 1
+      }
+    },
+    "0/balanced": {
+      "earlyCount": 8,
+      "earlyPaidReceipt": [
+        [
+          [
+            157,
+            0,
+            610
+          ],
+          [
+            157,
+            3656,
+            1827
+          ],
+          [
+            198,
+            3530,
+            1764
+          ]
+        ]
+      ],
+      "earlyTaskAt45": [
+        [
+          [
+            45,
+            2,
+            639
+          ],
+          [
+            45,
+            3827,
+            1912
+          ],
+          [
+            26,
+            3781,
+            1889
+          ]
+        ]
+      ],
+      "allTasks": 12,
+      "signedCutSeven": "2",
+      "signedCutEight": "2",
+      "spreadEarlyCatch": {
+        "45": 1,
+        "51": 1,
+        "91": 1,
+        "93": 1,
+        "157": 2,
+        "209": 1,
+        "215": 1
+      }
+    },
+    "0/opposed": {
+      "earlyCount": 4,
+      "earlyPaidReceipt": [
+        [
+          [
+            157,
+            0,
+            610
+          ],
+          [
+            157,
+            3655,
+            1826
+          ],
+          [
+            198,
+            3530,
+            1764
+          ]
+        ]
+      ],
+      "earlyTaskAt45": [],
+      "allTasks": 12,
+      "signedCutSeven": "2",
+      "signedCutEight": "-2",
+      "spreadEarlyCatch": {
+        "91": 1,
+        "157": 1,
+        "209": 1,
+        "215": 1
+      }
+    },
+    "1/8": {
+      "earlyCount": 3,
+      "earlyPaidReceipt": [
+        [
+          [
+            157,
+            0,
+            610
+          ],
+          [
+            157,
+            3655,
+            1826
+          ],
+          [
+            198,
+            3530,
+            1764
+          ]
+        ]
+      ],
+      "earlyTaskAt45": [],
+      "allTasks": 4,
+      "signedCutSeven": "1",
+      "signedCutEight": "1",
+      "spreadEarlyCatch": {
+        "51": 1,
+        "91": 1,
+        "157": 1
+      }
+    },
+    "1/7": {
+      "earlyCount": 3,
+      "earlyPaidReceipt": [
+        [
+          [
+            118,
+            0,
+            614
+          ],
+          [
+            118,
+            3681,
+            1839
+          ],
+          [
+            157,
+            3654,
+            1826
+          ]
+        ]
+      ],
+      "earlyTaskAt45": [],
+      "allTasks": 4,
+      "signedCutSeven": "1",
+      "signedCutEight": "0",
+      "spreadEarlyCatch": {
+        "62": 1,
+        "74": 1,
+        "118": 1
+      }
+    },
+    "1/balanced": {
+      "earlyCount": 7,
+      "earlyPaidReceipt": [
+        [
+          [
+            157,
+            0,
+            610
+          ],
+          [
+            157,
+            3656,
+            1827
+          ],
+          [
+            198,
+            3530,
+            1764
+          ]
+        ]
+      ],
+      "earlyTaskAt45": [
+        [
+          [
+            45,
+            2,
+            639
+          ],
+          [
+            45,
+            3827,
+            1912
+          ],
+          [
+            26,
+            3781,
+            1889
+          ]
+        ]
+      ],
+      "allTasks": 12,
+      "signedCutSeven": "1",
+      "signedCutEight": "1",
+      "spreadEarlyCatch": {
+        "45": 1,
+        "51": 2,
+        "91": 1,
+        "93": 1,
+        "157": 2
+      }
+    },
+    "1/opposed": {
+      "earlyCount": 5,
+      "earlyPaidReceipt": [
+        [
+          [
+            157,
+            0,
+            610
+          ],
+          [
+            157,
+            3655,
+            1826
+          ],
+          [
+            198,
+            3530,
+            1764
+          ]
+        ]
+      ],
+      "earlyTaskAt45": [
+        [
+          [
+            45,
+            2,
+            639
+          ],
+          [
+            45,
+            3827,
+            1912
+          ],
+          [
+            26,
+            3782,
+            1889
+          ]
+        ]
+      ],
+      "allTasks": 12,
+      "signedCutSeven": "1",
+      "signedCutEight": "-1",
+      "spreadEarlyCatch": {
+        "45": 1,
+        "47": 1,
+        "51": 1,
+        "91": 1,
+        "157": 1
+      }
+    },
+    "5/8": {
+      "earlyCount": 2,
+      "earlyPaidReceipt": [
+        [
+          [
+            157,
+            0,
+            610
+          ],
+          [
+            157,
+            3655,
+            1826
+          ],
+          [
+            198,
+            3530,
+            1764
+          ]
+        ]
+      ],
+      "earlyTaskAt45": [],
+      "allTasks": 4,
+      "signedCutSeven": "0",
+      "signedCutEight": "0",
+      "spreadEarlyCatch": {
+        "51": 1,
+        "157": 1
+      }
+    },
+    "5/7": {
+      "earlyCount": 2,
+      "earlyPaidReceipt": [
+        [
+          [
+            118,
+            0,
+            614
+          ],
+          [
+            118,
+            3681,
+            1839
+          ],
+          [
+            157,
+            3654,
+            1826
+          ]
+        ]
+      ],
+      "earlyTaskAt45": [],
+      "allTasks": 4,
+      "signedCutSeven": "0",
+      "signedCutEight": "0",
+      "spreadEarlyCatch": {
+        "74": 1,
+        "118": 1
+      }
+    },
+    "5/balanced": {
+      "earlyCount": 6,
+      "earlyPaidReceipt": [
+        [
+          [
+            157,
+            0,
+            610
+          ],
+          [
+            157,
+            3655,
+            1826
+          ],
+          [
+            198,
+            3530,
+            1764
+          ]
+        ]
+      ],
+      "earlyTaskAt45": [
+        [
+          [
+            45,
+            2,
+            639
+          ],
+          [
+            45,
+            3827,
+            1912
+          ],
+          [
+            26,
+            3781,
+            1889
+          ]
+        ]
+      ],
+      "allTasks": 12,
+      "signedCutSeven": "0",
+      "signedCutEight": "0",
+      "spreadEarlyCatch": {
+        "45": 1,
+        "51": 2,
+        "91": 1,
+        "93": 1,
+        "157": 1
+      }
+    },
+    "5/opposed": {
+      "earlyCount": 6,
+      "earlyPaidReceipt": [
+        [
+          [
+            157,
+            0,
+            610
+          ],
+          [
+            157,
+            3656,
+            1827
+          ],
+          [
+            198,
+            3530,
+            1764
+          ]
+        ]
+      ],
+      "earlyTaskAt45": [
+        [
+          [
+            45,
+            2,
+            639
+          ],
+          [
+            45,
+            3827,
+            1912
+          ],
+          [
+            26,
+            3780,
+            1888
+          ]
+        ]
+      ],
+      "allTasks": 12,
+      "signedCutSeven": "0",
+      "signedCutEight": "0",
+      "spreadEarlyCatch": {
+        "45": 1,
+        "51": 1,
+        "91": 1,
+        "93": 1,
+        "157": 2
+      }
+    },
+    "15/8": {
+      "earlyCount": 0,
+      "earlyPaidReceipt": [],
+      "earlyTaskAt45": [],
+      "allTasks": 4,
+      "signedCutSeven": "-2",
+      "signedCutEight": "-2",
+      "spreadEarlyCatch": {}
+    },
+    "15/7": {
+      "earlyCount": 0,
+      "earlyPaidReceipt": [],
+      "earlyTaskAt45": [],
+      "allTasks": 4,
+      "signedCutSeven": "-2",
+      "signedCutEight": "0",
+      "spreadEarlyCatch": {}
+    },
+    "15/balanced": {
+      "earlyCount": 4,
+      "earlyPaidReceipt": [
+        [
+          [
+            157,
+            0,
+            610
+          ],
+          [
+            157,
+            3655,
+            1826
+          ],
+          [
+            198,
+            3530,
+            1764
+          ]
+        ]
+      ],
+      "earlyTaskAt45": [],
+      "allTasks": 12,
+      "signedCutSeven": "-2",
+      "signedCutEight": "-2",
+      "spreadEarlyCatch": {
+        "51": 1,
+        "91": 1,
+        "93": 1,
+        "157": 1
+      }
+    },
+    "15/opposed": {
+      "earlyCount": 8,
+      "earlyPaidReceipt": [
+        [
+          [
+            157,
+            0,
+            610
+          ],
+          [
+            157,
+            3656,
+            1827
+          ],
+          [
+            198,
+            3530,
+            1764
+          ]
+        ]
+      ],
+      "earlyTaskAt45": [
+        [
+          [
+            45,
+            2,
+            639
+          ],
+          [
+            45,
+            3827,
+            1912
+          ],
+          [
+            26,
+            3782,
+            1889
+          ]
+        ]
+      ],
+      "allTasks": 12,
+      "signedCutSeven": "-2",
+      "signedCutEight": "2",
+      "spreadEarlyCatch": {
+        "45": 1,
+        "47": 1,
+        "51": 1,
+        "91": 1,
+        "93": 2,
+        "157": 2
+      }
+    }
+  }
+}
