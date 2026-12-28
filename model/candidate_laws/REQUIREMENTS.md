@@ -1,5 +1,9 @@
 # Requirements for one OPH repair law
 
+**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
+
+Pair each experimental record with the exact premise it establishes on that law and domain. Once every premise is discharged, credit the finite chain's predicted reading even below the instrument's resolution. [Premise closure](../../AGENTS.md#closing-a-physical-premise)
+
 **What must the same law explain from what observers measure, compare and record as shared facts?** Quantum mechanics, gauge symmetry, a relativistic 3+1D world with matter, and Einstein gravity must follow together. We look for that unifying repair law, the one with which observers reconstruct exactly our Universe. The records of its reference candidate, [Janus](janus/README.md), discharge part of that chain, as its [scorecard](janus/SCORECARD.md) records row by row, and its open premises are ongoing research on the same law.
 
 [Candidate search](README.md) · [Default scorecard](SCORECARD.md) · [Create or check a scorecard](../evaluation/README.md#one-scorecard-for-every-law)

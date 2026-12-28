@@ -1,5 +1,9 @@
 # Default candidate scorecard
 
+**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
+
+Record the measurement alongside the exact premise it closes. When every premise in the finite chain is discharged on the same law and domain, record the predicted reading even below detector resolution. [Premise closure](../../AGENTS.md#closing-a-physical-premise)
+
 Record one law and version. Link its executable and memory rule. Name the preparation, legal schedules, observers, clocks, received records and domain.
 
 **First decision.** Which operation supplies the complete A1 current? Which comparison checks A2 under a turn and across an overlap? What selects the A3 minimum? Give the cheapest counterexample test and the observation that would justify a larger run.
