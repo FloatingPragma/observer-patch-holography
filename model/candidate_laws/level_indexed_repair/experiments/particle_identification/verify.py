@@ -24,6 +24,7 @@ READERS = (
     "charge/loop/local/clock.py",
     "matter/neutral_pair/read.py",
     "families/check.py",
+    "families/first_credit/check.py",
     "families/face.py",
     "families/turns.py",
     "families/flags/read.py",
