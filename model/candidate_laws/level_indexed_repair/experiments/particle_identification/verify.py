@@ -19,6 +19,7 @@ READERS = (
     "joint/rest_transfer/read.py",
     "joint/rest_transfer/witness.py",
     "joint/frequency/read.py",
+    "joint/frequency/clocks/check.py",
     "families/lines/read.py",
     "families/lines/moments.py",
     "charge/neighbourhood/check.py",

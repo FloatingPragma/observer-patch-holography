@@ -6,6 +6,8 @@ In an ideal balanced optical beam splitter, two otherwise indistinguishable sing
 
 A [second experiment with fresh instruments](memory/README.md) locates the response. At opening 15, setting just the two counting stations’ hands as a first pulse left them changes the output of a single release. On the held analyzer the pair's mean left count is 5/4 while the two singles add to 1, even with the four opening settings hidden.
 
+A [clock carried from the mixer](output_clocks/README.md) lets a counting station certify whether the two arrivals preceded the first mixer payment. On a balanced pair of openings it gets every timing comparison right while the split fraction stays at ½.
+
 ## What the four observers record
 
 Add one surplus at each of the two working sources (839,1) and (844,1). Both point to the same mixing station (838,0). Every other working site on the complete sphere starts with one resident. Two working stations adjacent to the physical collector (653,0) serve as number meters. Left is (650,1) and right is (655,1). Each compares its own locally dated debit tickets on the side that pays the collector. The acquisition verifies that every unit ends through one of those two actual sides. The collector itself has no notebook.

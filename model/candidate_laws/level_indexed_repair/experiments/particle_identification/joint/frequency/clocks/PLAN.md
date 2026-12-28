@@ -1,0 +1,5 @@
+# Which phase does a single paid arrival date?
+
+Use the already acquired angular crossover at observer 160. Pair the two settings that change only its local receiving priority. Match the actual emitting credit, original source and pilot contacts, source marks, downstream task and final receiver tick before assigning the standard three-sector dial to the science and pilot clicks. Short and long pilot arms control sensitivity to arrival order. Bound what one priority-independent incident phase could explain. Distinguish inferred dial phases from a measured phase of the excitation.
+
+On the separate repeating-source archive, match each science ticket and the last pilot ticket preceding it at W to their respective issuers. Compare source credits, pilot ordinal, pilot issuer credits and receiver credits for the four calibrated pulses and the held fifth. For a proposed constant phase rate per local tick, characterize exactly which rates could put every sampled pulse at the same phase. Check the assumption of one equal clock interval per pulse independently. Count every science receipt. This is a reanalysis of existing records.
