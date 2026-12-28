@@ -8,7 +8,7 @@ The [particle experiments and their OpenWave comparisons](PARTICLE_MEASUREMENTS.
 
 On bounded Level 202, 72’s two consecutive three-credit returns bracket zero and three payments on Ada’s independently funded clock. A separate load probe measures available work during the same identified kind of excitation. These supply comparisons for OW-02, OW-03 and OW-30. For OW-01 and OW-20, a signed timing response fitted to twelve grant sizes failed its thirteenth-dose forecast. [Independent clock](../experiments/collective_current/flight_clocks/bracketed_ticks/README.md) · [Transfer work](../experiments/collective_current/flight_clocks/load/README.md) · [Signed-source test](../experiments/collective_current/signed_source/calibration/dose_ladder/README.md)
 
-The [candidate scorecard](../SCORECARD.md#openwave-standing) marks OW-04 Solved for the finite free persistence of a localized excess current until collection. Thirty rows remain open. These local decisions concern OPH’s official reference law. OpenWave’s published grades apply to its separately pinned model.
+The [candidate scorecard](../SCORECARD.md#openwave-standing) gives the current internal assessment of each reading on this reference law. OW-04 is Solved on its finite persistence domain. OpenWave’s published grades apply to its separately pinned model.
 
 ## How to read the comparisons
 
