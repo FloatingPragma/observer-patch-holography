@@ -29,6 +29,8 @@ On complete Level 202, observer 14 receives the same paid flight through either 
 
 At 160 the last 417→160 payment of the free flight triggers a calibrated mounted oscillator. A source-off payment on that same last contact reproduces the reading. Two different impulse spacings produce resolved powers while equal pulse counts alone pay the same work. In a distinct three-output experiment the end capacities recover the work in individual slots on two different receiver cadences. [Ring after capture](resonance/README.md) · [Three work meters](partition_work/README.md)
 
+A second 417→160 payment adds one payable unit at either of two spacings. At six receiver credits the mode power falls from one to about 0.055. At thirteen it rises from one to nearly four. Receiver and outlet observers witness both comparisons. [Second-impulse measurements and replacement controls](resonance/second/README.md)
+
 ## Reproduce the public records
 
 Run these commands in this directory. The first checks the registered file digests and independently scores the saved books using only the Python standard library. The second also runs the native acquisitions and the physical geometry checks. It uses the candidate’s C kernel, NumPy, shipped patch and [shared complete-sphere address helper](../sphere202.py). The stock-four calibration settles two bounded openings from scratch. Each experiment also documents its individual commands.

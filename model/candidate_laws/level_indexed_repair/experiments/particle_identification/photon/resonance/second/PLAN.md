@@ -1,0 +1,5 @@
+# What changes on the second payment?
+
+Start from the published flight 1940→…→417→160. Repeat the first and second drive contacts at gaps 6 and 13 of receiver 160. In each last three-door burst cut immediately before the issue to 160 and compare its continuation with exactly that one payment withheld. A pilot replacement from 167 advances the same credit. A direct deposit at 160 at the withheld cut calibrates one extra usable grant. Freeze other senders. Reconstruct both intact drive prefixes from the archived trains.
+
+Independently fork each cut to (1) offer 160 sixteen further payout opportunities without funding it, verifying each affordable transfer at its three physical neighbours and closing each witness with a separate payer, and (2) measure the mounted four-dwell power with paid threshold reports at 1601. Calibrate a single impulse and the blank. Use fixed power thresholds 0.05, 0.06, 0.99, 1.01, 3.99 and 4. The prior quadratures predict a fall below the one-impulse power at gap 6 and a rise above it at gap 13; native work should rise by one for either payer. Require both collars and distinguish equality of work from proportionality to incident energy.

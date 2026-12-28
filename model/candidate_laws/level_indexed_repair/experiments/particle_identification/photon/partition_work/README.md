@@ -12,6 +12,8 @@ For the independent settings, J first steers its ready door with zero, one or tw
 
 ### A finite energy–frequency measurement
 
+The [Lean proof](Partition.lean) verifies both finite averaging identities below and the implication from zero imbalance to zero residual in every slot. A [separate thermal comparison](THERMOMETRY.md) specifies how two reservoirs, a known work transition and an independently balanced conversion could set the energy scale of the same lines.
+
 Label the three ports by unit vectors separated by 120°, written \(1,\omega,\omega^2\) with \(\omega^3=1\), \(\omega\ne1\). This is arithmetic on the three recorded totals; it assumes no angle between the physical doors. With amounts \(W_0,W_1,W_2\), the observers form \(Z=\sum_a\omega^a W_a\). Its squared magnitude is \(\sum_a W_a^2-\sum_{a<b}W_aW_b\). If slot \(i\) takes port \(s_i\), the real inner product of its label and slot \(j\)’s label is 1 for a match and −½ otherwise. Use the 27 schedules in the [reader](read.py). For every pair of distinct slots every ordered pair of ports occurs three times. The average inner product is therefore zero. Independent random draws and Poisson emission statistics are unnecessary on this finite repeated menu.
 
 For repeatable slot amounts \(e_i\) that reach their assigned outputs additively, the two identities are

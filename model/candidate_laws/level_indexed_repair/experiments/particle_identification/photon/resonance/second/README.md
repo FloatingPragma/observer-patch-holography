@@ -1,0 +1,22 @@
+# One more payable unit can lower the receiver’s stored power
+
+The second payment **417→160** adds one unit of recoverable work at both input spacings. In the same prepared histories, the calibrated receiving mode loses nearly its entire one-impulse power at spacing 6 and gains almost three single-impulse powers at spacing 13. Replacing that payment with **167→160** at the identical receiver credit adds the same work and preserves the original mode power. [Bilateral books](books.json.gz) · [Registered plan](PLAN.md)
+
+| Second intervention | Receiver credit at comparison | Payouts from 160 to its three neighbours | Stored power bracket reported at 1601 |
+|---|---:|---:|---:|
+| Withhold 417→160, gap 6 | 6 | 5 | (0.99, 1.01] |
+| Complete 417→160 | 7 | 6 | (0.05, 0.06] |
+| Pay 167→160 instead | 7 | 6 | (0.99, 1.01] |
+| Withhold 417→160, gap 13 | 13 | 12 | (0.99, 1.01] |
+| Complete 417→160 | 14 | 13 | (3.99, 4] |
+| Pay 167→160 instead | 14 | 13 | (0.99, 1.01] |
+
+The first impulse in each case is the free 16-payment flight launched at 1940. The later impulse from 417 and the intervening pilot receipts from 167 are funded by the instrument. Both payers complete a three-door turn on each selected burst. Immediately before its last permission, the selected payer has already sent two payments to its other neighbours. Withholding just the third permission drops exactly **one bilateral ticket** and preserves every earlier word. Every branch reserves the same three units for 417 and 39 for 167. The complete drive prefixes match the [previous trains](../README.md). During the equal-credit comparison the pilot's two side payments reach its own neighbours. Unrestricted apparatus elsewhere could distinguish these two histories.
+
+**The work assay pays three independent receivers.** Freeze every other sender and offer 160 sixteen permissions. Each paid issue is matched on a receiver's book. Independent payers 162, 320 and 1606 close the books of 167, 417 and 1601, respectively. Two fresh units at 160 after the close enable exactly two more payouts on every nonempty preparation. The blank allows just one after the same refill. In a separate branch, deposit one grant directly at 160 after withholding the last drive ticket. This gives six or thirteen payouts at the two spacings while preserving the one-impulse power. Pilot funding contributes to the total payout columns. The one-payment comparison isolates the incremental work.
+
+**The power assay uses separate forks of those exact cuts.** For each fixed threshold, 1601 receives a payment from 160 and one from 1606. Their order reports yes or no. The blank gives power at most 0.05 and the isolated first drive gives (0.99, 1.01]. The fixed four-dwell pickup couples equal positive impulses from 417 and uses every receipt as one clock tick. The separately calibrated signed quadratures bound the double-impulse power by (0.05500968, 0.05502502) and (3.99976168, 3.99983274) for gaps 6 and 13. These are predictions from a common normalized positive spectrum with the same pulse and coupling. The table gives the physically recorded threshold brackets. [Receiver and error bound](../README.md) · [Independent scoring](read.py)
+
+**Conditional energy accounting.** Let U calibrate the stored energy of an initially quiet mode after one isolated impulse, and assume stored energy above baseline is U times its normalized squared amplitude. Against one impulse at the same clock reading, the increments in units of U are then approximately **−0.9450** and **+2.9998**. If each second drive also delivers exactly +U of incident energy into a closed system, energy balance requires the combined change in every other energy account to be approximately **+1.9450U** or **−1.9998U**, respectively. The source, pulse generator, clock, selective coupling and recovery of outgoing energy would all have to be included to check that balance. The experiment measures tickets, spendable work and stored-mode threshold reports. It establishes that a counted positive payment does not specify an additive positive gain of this mode. Identifying a single photon's incident energy or frequency requires an independent coupling to that same flight.
+
+The prepared Level 202 prefixes and all 72 threshold reports match at radii 15 and 16. Run `python3 -IBS read.py` for the standard-library check and `python3 -IB acquire.py` for both native acquisitions.
