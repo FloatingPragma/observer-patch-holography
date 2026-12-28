@@ -197,10 +197,26 @@ def cards(read, books, diag, held):
             ("Minimum units admitted at 7", control["bounds"][1]["minimumWithAnyHands"]),
         )
     )
+    signs = json.loads((patch / "source_assay" / "readings.json").read_text())
+    control = signs["selectedControl"]
+    passive = signs["passive"]
+    frames.append(
+        frame(
+            "Test the signs of three equally funded sources",
+            "Keep 0 and 5 waiting on bounded Level 202. Admit five units at one of three stations, measure the ternary source inventory on a copy and offer each gate one unfunded task on its own copy.",
+            "Observers 0 and 5, with a separate pooled source assay",
+            f"0 pays 5 at credit {control[0]['tasks'][0]['credit']:,} and 5 pays 0 at credit {control[0]['tasks'][1]['credit']:,}.",
+            "The source signs span all three values. Both gates received the same compact tickets and could pay the same tasks on all three releases. Observer 61 distinguished the three preparations by its clock, then failed to predict the sign at the remaining sources.",
+            ("Funded stations", [r["station"] for r in control]),
+            ("Measured source increments", [r["inventory"] for r in control]),
+            ("Payers at 0 and 5", [p[0] for p in signs["returningPayers"]]),
+            ("Held clock test · wrong / unfamiliar", f"{passive['all']['wrong']} / {passive['all']['unseen']}"),
+        )
+    )
     return dict(
         id="three-source",
         title="Can one observer forecast four released units?",
-        rows=["OW-04", "OW-07", "OW-20", "OW-30"],
+        rows=["OW-01", "OW-04", "OW-07", "OW-20", "OW-30"],
         preparation="Two whole Level 0 openings, each with 972 equally enrolled preparations. Three independently funded homes and six number-resolving collecting doors. Observers 0 and 1 hold arrivals on the small sphere. A separate bounded Level 202 experiment uses receivers 0 and 5.",
         scope="Tests how preparing and probing the medium changes particle coincidences. A common two-particle response requires consistent pair inputs and detectors. Exchange sign, mass and dispersion remain unmeasured.",
         frames=frames,

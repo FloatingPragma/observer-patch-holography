@@ -2,6 +2,7 @@
   "id": "three-source",
   "title": "Can one observer forecast four released units?",
   "rows": [
+    "OW-01",
     "OW-04",
     "OW-07",
     "OW-20",
@@ -266,6 +267,31 @@
         {
           "label": "Minimum units admitted at 7",
           "value": "13331"
+        }
+      ]
+    },
+    {
+      "label": "Test the signs of three equally funded sources",
+      "substrate": "Keep 0 and 5 waiting on bounded Level 202. Admit five units at one of three stations, measure the ternary source inventory on a copy and offer each gate one unfunded task on its own copy.",
+      "observer": "Observers 0 and 5, with a separate pooled source assay",
+      "clock": "0 pays 5 at credit 1,957 and 5 pays 0 at credit 1,937.",
+      "reading": "The source signs span all three values. Both gates received the same compact tickets and could pay the same tasks on all three releases. Observer 61 distinguished the three preparations by its clock, then failed to predict the sign at the remaining sources.",
+      "values": [
+        {
+          "label": "Funded stations",
+          "value": "[40, 23, 10]"
+        },
+        {
+          "label": "Measured source increments",
+          "value": "[-1, 0, 1]"
+        },
+        {
+          "label": "Payers at 0 and 5",
+          "value": "[3, 12]"
+        },
+        {
+          "label": "Held clock test · wrong / unfamiliar",
+          "value": "5 / 25"
         }
       ]
     }

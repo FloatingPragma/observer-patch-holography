@@ -1,0 +1,2286 @@
+{
+  "ordinaryDimension": 62,
+  "sitesWithSomeNonzeroWeight": 3014,
+  "calibratedCoordinate": 6448,
+  "reporters": 1304,
+  "localSourceReporters": [
+    10,
+    12,
+    16,
+    40,
+    42,
+    44,
+    48,
+    54
+  ],
+  "passive": {
+    "observer": 61,
+    "lookup": {
+      "5": -1,
+      "6": 0,
+      "4": 1
+    },
+    "all": {
+      "unseen": 25,
+      "wrong": 5
+    },
+    "forced": {
+      "unseen": 18,
+      "wrong": 5
+    },
+    "calibrationDependent": {
+      "unseen": 7
+    }
+  },
+  "sourceCounts": {
+    "1": 2,
+    "0": 22,
+    "-1": 2,
+    "None": 7
+  },
+  "gateOpeningCredits": [
+    1956,
+    1936
+  ],
+  "reopening": {
+    "heldDimension": 63,
+    "gate": 5,
+    "freeCoordinate": 6298,
+    "firstThreePayments": [
+      {
+        "paid": 0,
+        "credit": 3784
+      },
+      {
+        "paid": 12,
+        "credit": 3784
+      },
+      {
+        "paid": 14,
+        "credit": 3784
+      }
+    ],
+    "inventoryChange": 1
+  },
+  "trials": 100,
+  "selectedControl": [
+    {
+      "station": 40,
+      "dose": 5,
+      "compactGateWords": [
+        "fd",
+        "fc"
+      ],
+      "receipts": [
+        1,
+        1
+      ],
+      "inventory": -1,
+      "doorContribution": 1,
+      "tasks": [
+        {
+          "payer": 0,
+          "payee": 5,
+          "credit": 1957
+        },
+        {
+          "payer": 5,
+          "payee": 0,
+          "credit": 1937
+        }
+      ]
+    },
+    {
+      "station": 23,
+      "dose": 5,
+      "compactGateWords": [
+        "fd",
+        "fc"
+      ],
+      "receipts": [
+        1,
+        1
+      ],
+      "inventory": 0,
+      "doorContribution": -1,
+      "tasks": [
+        {
+          "payer": 0,
+          "payee": 5,
+          "credit": 1957
+        },
+        {
+          "payer": 5,
+          "payee": 0,
+          "credit": 1937
+        }
+      ]
+    },
+    {
+      "station": 10,
+      "dose": 5,
+      "compactGateWords": [
+        "fd",
+        "fc"
+      ],
+      "receipts": [
+        1,
+        1
+      ],
+      "inventory": 1,
+      "doorContribution": 0,
+      "tasks": [
+        {
+          "payer": 0,
+          "payee": 5,
+          "credit": 1957
+        },
+        {
+          "payer": 5,
+          "payee": 0,
+          "credit": 1937
+        }
+      ]
+    }
+  ],
+  "returningPayers": [
+    [
+      3
+    ],
+    [
+      12
+    ]
+  ],
+  "bestEqualPriorGateOnlyAccuracy": "1/3",
+  "gateCollisions": [
+    {
+      "dose": 2,
+      "gateBooks": [
+        "fd",
+        ""
+      ],
+      "readings": {
+        "0": 3,
+        "-1": 40
+      },
+      "receipts": [
+        1,
+        0
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "station": 2,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 2,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 2,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 2,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 2,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 3,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 3,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 0,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 3,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 1,
+      "passiveCount": 3,
+      "held": [
+        2,
+        0
+      ],
+      "books": [
+        "fdfd",
+        ""
+      ]
+    },
+    {
+      "station": 6,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 2,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 6,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 2,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 6,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 2,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 7,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 7,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 7,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 0,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fb",
+        ""
+      ]
+    },
+    {
+      "station": 8,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 2,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 8,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 2,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 8,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 4,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 9,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 9,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 9,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 2,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 10,
+      "dose": 1,
+      "sourceUnit": -1,
+      "assay": -1,
+      "handChange": -1,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 10,
+      "dose": 2,
+      "sourceUnit": -1,
+      "assay": 1,
+      "handChange": 1,
+      "passiveCount": 3,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 10,
+      "dose": 3,
+      "sourceUnit": -1,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 3,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 12,
+      "dose": 1,
+      "sourceUnit": null,
+      "assay": -1,
+      "handChange": -1,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 12,
+      "dose": 2,
+      "sourceUnit": null,
+      "assay": 1,
+      "handChange": 1,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 12,
+      "dose": 3,
+      "sourceUnit": null,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        1
+      ],
+      "books": [
+        "",
+        "fc"
+      ]
+    },
+    {
+      "station": 14,
+      "dose": 1,
+      "sourceUnit": null,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 14,
+      "dose": 2,
+      "sourceUnit": null,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        1
+      ],
+      "books": [
+        "",
+        "fb"
+      ]
+    },
+    {
+      "station": 14,
+      "dose": 3,
+      "sourceUnit": null,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        2
+      ],
+      "books": [
+        "",
+        "fbfb"
+      ]
+    },
+    {
+      "station": 16,
+      "dose": 1,
+      "sourceUnit": -1,
+      "assay": -1,
+      "handChange": -1,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 16,
+      "dose": 2,
+      "sourceUnit": -1,
+      "assay": 1,
+      "handChange": 1,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 16,
+      "dose": 3,
+      "sourceUnit": -1,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 0,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fb",
+        ""
+      ]
+    },
+    {
+      "station": 18,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 18,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 18,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 0,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fb",
+        ""
+      ]
+    },
+    {
+      "station": 19,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 2,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 19,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 2,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 19,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 2,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 20,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 20,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 20,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 2,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 21,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 2,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 21,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 2,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 21,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 4,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 23,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 23,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 4,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 23,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 4,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 25,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 25,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 25,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 3,
+      "held": [
+        0,
+        1
+      ],
+      "books": [
+        "",
+        "fc"
+      ]
+    },
+    {
+      "station": 27,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 27,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 27,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        1
+      ],
+      "books": [
+        "",
+        "fb"
+      ]
+    },
+    {
+      "station": 29,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 29,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        1
+      ],
+      "books": [
+        "",
+        "fb"
+      ]
+    },
+    {
+      "station": 29,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        1
+      ],
+      "books": [
+        "",
+        "fb"
+      ]
+    },
+    {
+      "station": 31,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 31,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 31,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        1
+      ],
+      "books": [
+        "",
+        "fb"
+      ]
+    },
+    {
+      "station": 33,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 33,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 33,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 0,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fb",
+        ""
+      ]
+    },
+    {
+      "station": 34,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 2,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 34,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 2,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 34,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 2,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 35,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 35,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 35,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 36,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 2,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 36,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 2,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 36,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 2,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 38,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 2,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 38,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 4,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 38,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 4,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 40,
+      "dose": 1,
+      "sourceUnit": 1,
+      "assay": 1,
+      "handChange": 1,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 40,
+      "dose": 2,
+      "sourceUnit": 1,
+      "assay": -1,
+      "handChange": 1,
+      "passiveCount": 4,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 40,
+      "dose": 3,
+      "sourceUnit": 1,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 5,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 42,
+      "dose": 1,
+      "sourceUnit": null,
+      "assay": -1,
+      "handChange": -1,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 42,
+      "dose": 2,
+      "sourceUnit": null,
+      "assay": 1,
+      "handChange": 1,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 42,
+      "dose": 3,
+      "sourceUnit": null,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        1
+      ],
+      "books": [
+        "",
+        "fc"
+      ]
+    },
+    {
+      "station": 44,
+      "dose": 1,
+      "sourceUnit": null,
+      "assay": 1,
+      "handChange": 1,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 44,
+      "dose": 2,
+      "sourceUnit": null,
+      "assay": -1,
+      "handChange": -1,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 44,
+      "dose": 3,
+      "sourceUnit": null,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        1
+      ],
+      "books": [
+        "",
+        "fb"
+      ]
+    },
+    {
+      "station": 46,
+      "dose": 1,
+      "sourceUnit": null,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 46,
+      "dose": 2,
+      "sourceUnit": null,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 46,
+      "dose": 3,
+      "sourceUnit": null,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        1
+      ],
+      "books": [
+        "",
+        "fb"
+      ]
+    },
+    {
+      "station": 48,
+      "dose": 1,
+      "sourceUnit": null,
+      "assay": 1,
+      "handChange": 1,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 48,
+      "dose": 2,
+      "sourceUnit": null,
+      "assay": -1,
+      "handChange": -1,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 48,
+      "dose": 3,
+      "sourceUnit": null,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 50,
+      "dose": 1,
+      "sourceUnit": null,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 50,
+      "dose": 2,
+      "sourceUnit": null,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        1
+      ],
+      "books": [
+        "",
+        "fb"
+      ]
+    },
+    {
+      "station": 50,
+      "dose": 3,
+      "sourceUnit": null,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        1
+      ],
+      "books": [
+        "",
+        "fb"
+      ]
+    },
+    {
+      "station": 52,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 52,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 52,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 54,
+      "dose": 1,
+      "sourceUnit": 1,
+      "assay": 1,
+      "handChange": 1,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 54,
+      "dose": 2,
+      "sourceUnit": 1,
+      "assay": -1,
+      "handChange": -1,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 54,
+      "dose": 3,
+      "sourceUnit": 1,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 56,
+      "dose": 1,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 56,
+      "dose": 2,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 56,
+      "dose": 3,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 40,
+      "dose": 5,
+      "sourceUnit": 1,
+      "assay": -1,
+      "handChange": 1,
+      "passiveCount": 5,
+      "held": [
+        1,
+        1
+      ],
+      "books": [
+        "fd",
+        "fc"
+      ]
+    },
+    {
+      "station": 23,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 6,
+      "held": [
+        1,
+        1
+      ],
+      "books": [
+        "fd",
+        "fc"
+      ]
+    },
+    {
+      "station": 10,
+      "dose": 5,
+      "sourceUnit": -1,
+      "assay": 1,
+      "handChange": 0,
+      "passiveCount": 4,
+      "held": [
+        1,
+        1
+      ],
+      "books": [
+        "fd",
+        "fc"
+      ]
+    },
+    {
+      "station": 2,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 2,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 3,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 1,
+      "passiveCount": 4,
+      "held": [
+        2,
+        0
+      ],
+      "books": [
+        "fdfd",
+        ""
+      ]
+    },
+    {
+      "station": 6,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 2,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 7,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 1,
+      "passiveCount": 0,
+      "held": [
+        2,
+        0
+      ],
+      "books": [
+        "fbfb",
+        ""
+      ]
+    },
+    {
+      "station": 8,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 5,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 9,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 2,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fb",
+        ""
+      ]
+    },
+    {
+      "station": 12,
+      "dose": 5,
+      "sourceUnit": null,
+      "assay": 1,
+      "handChange": 1,
+      "passiveCount": 0,
+      "held": [
+        0,
+        3
+      ],
+      "books": [
+        "",
+        "fcfcfb"
+      ]
+    },
+    {
+      "station": 14,
+      "dose": 5,
+      "sourceUnit": null,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        3
+      ],
+      "books": [
+        "",
+        "fbfbfb"
+      ]
+    },
+    {
+      "station": 16,
+      "dose": 5,
+      "sourceUnit": -1,
+      "assay": 1,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        1,
+        1
+      ],
+      "books": [
+        "fb",
+        "fb"
+      ]
+    },
+    {
+      "station": 18,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 2,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fb",
+        ""
+      ]
+    },
+    {
+      "station": 19,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 4,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 20,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 2,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 21,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 8,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 25,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 4,
+      "held": [
+        1,
+        1
+      ],
+      "books": [
+        "fd",
+        "fc"
+      ]
+    },
+    {
+      "station": 27,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        2
+      ],
+      "books": [
+        "",
+        "fbfc"
+      ]
+    },
+    {
+      "station": 29,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        2
+      ],
+      "books": [
+        "",
+        "fbfb"
+      ]
+    },
+    {
+      "station": 31,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        1
+      ],
+      "books": [
+        "",
+        "fb"
+      ]
+    },
+    {
+      "station": 33,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 0,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fb",
+        ""
+      ]
+    },
+    {
+      "station": 34,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 2,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 35,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 2,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    },
+    {
+      "station": 36,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 5,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fd",
+        ""
+      ]
+    },
+    {
+      "station": 38,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 8,
+      "held": [
+        1,
+        1
+      ],
+      "books": [
+        "fd",
+        "fc"
+      ]
+    },
+    {
+      "station": 42,
+      "dose": 5,
+      "sourceUnit": null,
+      "assay": 1,
+      "handChange": 0,
+      "passiveCount": 3,
+      "held": [
+        1,
+        1
+      ],
+      "books": [
+        "fd",
+        "fc"
+      ]
+    },
+    {
+      "station": 44,
+      "dose": 5,
+      "sourceUnit": null,
+      "assay": -1,
+      "handChange": -1,
+      "passiveCount": 0,
+      "held": [
+        0,
+        2
+      ],
+      "books": [
+        "",
+        "fbfc"
+      ]
+    },
+    {
+      "station": 46,
+      "dose": 5,
+      "sourceUnit": null,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        2
+      ],
+      "books": [
+        "",
+        "fbfc"
+      ]
+    },
+    {
+      "station": 48,
+      "dose": 5,
+      "sourceUnit": null,
+      "assay": -1,
+      "handChange": -1,
+      "passiveCount": 0,
+      "held": [
+        0,
+        1
+      ],
+      "books": [
+        "",
+        "fb"
+      ]
+    },
+    {
+      "station": 50,
+      "dose": 5,
+      "sourceUnit": null,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 0,
+      "held": [
+        0,
+        1
+      ],
+      "books": [
+        "",
+        "fb"
+      ]
+    },
+    {
+      "station": 52,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": -1,
+      "passiveCount": 0,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fb",
+        ""
+      ]
+    },
+    {
+      "station": 54,
+      "dose": 5,
+      "sourceUnit": 1,
+      "assay": -1,
+      "handChange": 1,
+      "passiveCount": 0,
+      "held": [
+        1,
+        0
+      ],
+      "books": [
+        "fb",
+        ""
+      ]
+    },
+    {
+      "station": 56,
+      "dose": 5,
+      "sourceUnit": 0,
+      "assay": 0,
+      "handChange": 0,
+      "passiveCount": 2,
+      "held": [
+        0,
+        0
+      ],
+      "books": [
+        "",
+        ""
+      ]
+    }
+  ]
+}

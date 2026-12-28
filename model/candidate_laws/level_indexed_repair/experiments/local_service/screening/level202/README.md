@@ -46,3 +46,5 @@ Run `python3 -IBS read.py` for a cold standard-library check or `python3 -IB acq
 A two-donor control reproduces the first pair of counts exactly. For the second pair, a finite bound requires at least 12,355 units to have entered at 7, even with arbitrarily many other donors and unknown dose. [Multiple-donor control and bounds](mixture/README.md)
 
 With the same apparatus, 0 can read its two incoming contacts separately. Its own journal then gives a lower bound on the funding at a specific neighbour for both the original exposure and the imitation. [Local payer counts and control](payer/README.md)
+
+All 62 conserved ternary stock-and-door inventories on these same contacts assign zero to the original donors 3, 7 and 18. In a new five-unit test, positively, negatively and neutrally assayed sources give both waiting observers identical paid receipts and work. [Source sign and transfer control](source_assay/README.md)
