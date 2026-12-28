@@ -27,6 +27,8 @@ On the complete Level 4 short recoil guides, observer 4147 can tell the original
 
 On complete Level 202, observer 14 receives the same paid flight through either of two rotating apertures. Changing which two shutters open swaps the first and second angular harmonics. This gives an orbital control for attempts to infer spin or helicity from a fivefold turn. [Measured rolls and joint spin test](five_turns/README.md)
 
+At 160 the last 417→160 payment of the free flight triggers a calibrated mounted oscillator. A source-off payment on that same last contact reproduces the reading. Two different impulse spacings produce resolved powers while equal pulse counts alone pay the same work. In a distinct three-output experiment the end capacities recover the work in individual slots on two different receiver cadences. [Ring after capture](resonance/README.md) · [Three work meters](partition_work/README.md)
+
 ## Reproduce the public records
 
 Run these commands in this directory. The first checks the registered file digests and independently scores the saved books using only the Python standard library. The second also runs the native acquisitions and the physical geometry checks. It uses the candidate’s C kernel, NumPy, shipped patch and [shared complete-sphere address helper](../sphere202.py). The stock-four calibration settles two bounded openings from scratch. Each experiment also documents its individual commands.
