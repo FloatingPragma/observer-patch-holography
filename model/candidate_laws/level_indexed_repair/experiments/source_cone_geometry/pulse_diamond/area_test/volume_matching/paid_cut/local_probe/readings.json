@@ -1,0 +1,502 @@
+{
+  "contactOrder": [
+    "564->493",
+    "564->491",
+    "564->643",
+    "493->564",
+    "491->564",
+    "643->564"
+  ],
+  "placement11Minus10": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "sourceInteractions": {
+    "10": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "11": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "sourceReportAt643Interaction": {
+    "10": 0,
+    "11": 1
+  },
+  "trials": {
+    "10/marked": {
+      "firstSourceAtPayee": [
+        {
+          "at": [
+            3968,
+            1983
+          ],
+          "code": 14,
+          "ticket": [
+            726,
+            0,
+            672
+          ]
+        },
+        {
+          "at": [
+            3968,
+            1983
+          ],
+          "code": 14,
+          "ticket": [
+            726,
+            0,
+            672
+          ]
+        }
+      ],
+      "gainedTicket": {
+        "code": 15,
+        "payee": 643,
+        "payeeDate": [
+          3970,
+          1984
+        ],
+        "payer": 564,
+        "payerDate": [
+          3982,
+          1989
+        ],
+        "ticket": [
+          564,
+          2,
+          665
+        ]
+      },
+      "muted434PaidTicket": {
+        "code": 7,
+        "payee": 643,
+        "payeeDate": [
+          3970,
+          1984
+        ],
+        "payer": 564,
+        "payerDate": [
+          3982,
+          1989
+        ],
+        "ticket": [
+          564,
+          2,
+          665
+        ]
+      },
+      "payeePreviouslyReceivedSourceCode": true,
+      "probeOff": {
+        "at": [
+          3980,
+          1989
+        ],
+        "counts": [
+          2,
+          3,
+          2,
+          3,
+          2,
+          2
+        ],
+        "firstCodes": {
+          "1": 15,
+          "2": 14,
+          "4": 4
+        }
+      },
+      "probeOn": {
+        "at": [
+          3980,
+          1989
+        ],
+        "counts": [
+          2,
+          3,
+          3,
+          3,
+          2,
+          2
+        ],
+        "firstCodes": {
+          "1": 15,
+          "2": 14,
+          "4": 4
+        }
+      },
+      "probeResponse": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "11/marked": {
+      "firstSourceAtPayee": [
+        null,
+        {
+          "at": [
+            3970,
+            1984
+          ],
+          "code": 23,
+          "ticket": [
+            564,
+            2,
+            665
+          ]
+        }
+      ],
+      "gainedTicket": {
+        "code": 23,
+        "payee": 643,
+        "payeeDate": [
+          3970,
+          1984
+        ],
+        "payer": 564,
+        "payerDate": [
+          3982,
+          1989
+        ],
+        "ticket": [
+          564,
+          2,
+          665
+        ]
+      },
+      "muted434PaidTicket": {
+        "code": 7,
+        "payee": 643,
+        "payeeDate": [
+          3970,
+          1984
+        ],
+        "payer": 564,
+        "payerDate": [
+          3982,
+          1989
+        ],
+        "ticket": [
+          564,
+          2,
+          665
+        ]
+      },
+      "payeePreviouslyReceivedSourceCode": false,
+      "probeOff": {
+        "at": [
+          3980,
+          1989
+        ],
+        "counts": [
+          2,
+          3,
+          2,
+          3,
+          2,
+          2
+        ],
+        "firstCodes": {
+          "1": 23,
+          "2": 6,
+          "4": 4
+        }
+      },
+      "probeOn": {
+        "at": [
+          3980,
+          1989
+        ],
+        "counts": [
+          2,
+          3,
+          3,
+          3,
+          2,
+          2
+        ],
+        "firstCodes": {
+          "1": 23,
+          "2": 6,
+          "4": 4
+        }
+      },
+      "probeResponse": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "none/clear": {
+      "firstSourceAtPayee": [
+        null,
+        null
+      ],
+      "gainedTicket": {
+        "code": 0,
+        "payee": 491,
+        "payeeDate": [
+          3894,
+          1946
+        ],
+        "payer": 564,
+        "payerDate": [
+          3968,
+          1982
+        ],
+        "ticket": [
+          564,
+          1,
+          662
+        ]
+      },
+      "payeePreviouslyReceivedSourceCode": null,
+      "probeOff": {
+        "at": [
+          3967,
+          1982
+        ],
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "firstCodes": {}
+      },
+      "probeOn": {
+        "at": [
+          3967,
+          1982
+        ],
+        "counts": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "firstCodes": {}
+      },
+      "probeResponse": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "none/credit": {
+      "firstSourceAtPayee": [
+        {
+          "at": [
+            3968,
+            1983
+          ],
+          "code": 14,
+          "ticket": [
+            726,
+            0,
+            672
+          ]
+        },
+        {
+          "at": [
+            3968,
+            1983
+          ],
+          "code": 14,
+          "ticket": [
+            726,
+            0,
+            672
+          ]
+        }
+      ],
+      "gainedTicket": {
+        "code": 15,
+        "payee": 643,
+        "payeeDate": [
+          3970,
+          1984
+        ],
+        "payer": 564,
+        "payerDate": [
+          3982,
+          1989
+        ],
+        "ticket": [
+          564,
+          2,
+          665
+        ]
+      },
+      "payeePreviouslyReceivedSourceCode": true,
+      "probeOff": {
+        "at": [
+          3980,
+          1989
+        ],
+        "counts": [
+          2,
+          3,
+          2,
+          3,
+          2,
+          2
+        ],
+        "firstCodes": {
+          "1": 15,
+          "2": 14,
+          "4": 4
+        }
+      },
+      "probeOn": {
+        "at": [
+          3980,
+          1989
+        ],
+        "counts": [
+          2,
+          3,
+          3,
+          3,
+          2,
+          2
+        ],
+        "firstCodes": {
+          "1": 15,
+          "2": 14,
+          "4": 4
+        }
+      },
+      "probeResponse": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "none/marked": {
+      "firstSourceAtPayee": [
+        {
+          "at": [
+            3968,
+            1983
+          ],
+          "code": 14,
+          "ticket": [
+            726,
+            0,
+            672
+          ]
+        },
+        {
+          "at": [
+            3968,
+            1983
+          ],
+          "code": 14,
+          "ticket": [
+            726,
+            0,
+            672
+          ]
+        }
+      ],
+      "gainedTicket": {
+        "code": 15,
+        "payee": 643,
+        "payeeDate": [
+          3970,
+          1984
+        ],
+        "payer": 564,
+        "payerDate": [
+          3982,
+          1989
+        ],
+        "ticket": [
+          564,
+          2,
+          665
+        ]
+      },
+      "payeePreviouslyReceivedSourceCode": true,
+      "probeOff": {
+        "at": [
+          3980,
+          1989
+        ],
+        "counts": [
+          2,
+          3,
+          2,
+          3,
+          2,
+          2
+        ],
+        "firstCodes": {
+          "1": 15,
+          "2": 14,
+          "4": 4
+        }
+      },
+      "probeOn": {
+        "at": [
+          3980,
+          1989
+        ],
+        "counts": [
+          2,
+          3,
+          3,
+          3,
+          2,
+          2
+        ],
+        "firstCodes": {
+          "1": 15,
+          "2": 14,
+          "4": 4
+        }
+      },
+      "probeResponse": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,1146 @@
+{
+  "10/blank": {
+    "444": {
+      "callerElapsed": null,
+      "directElapsed": null,
+      "firstDirectIncomingEcho": null,
+      "firstEchoIssue": null,
+      "firstIncomingEcho": null,
+      "firstIssue": null,
+      "requestReceipt": null,
+      "responder": 724,
+      "responderBeforeEcho": null,
+      "start": {
+        "credit": 2048,
+        "entry": 4098,
+        "home": 444,
+        "stage": 0,
+        "ticket": [
+          381,
+          1,
+          683
+        ]
+      }
+    },
+    "724": {
+      "callerElapsed": null,
+      "directElapsed": null,
+      "firstDirectIncomingEcho": null,
+      "firstEchoIssue": null,
+      "firstIncomingEcho": null,
+      "firstIssue": null,
+      "requestReceipt": null,
+      "responder": 444,
+      "responderBeforeEcho": null,
+      "start": {
+        "credit": 1936,
+        "entry": 3874,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          641,
+          1,
+          633
+        ]
+      }
+    }
+  },
+  "10/both": {
+    "444": {
+      "callerElapsed": [
+        11,
+        5
+      ],
+      "directElapsed": null,
+      "firstDirectIncomingEcho": null,
+      "firstEchoIssue": {
+        "credit": 1938,
+        "entry": 3879,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          724,
+          1,
+          647
+        ]
+      },
+      "firstIncomingEcho": {
+        "credit": 2053,
+        "entry": 4109,
+        "home": 444,
+        "stage": 1,
+        "ticket": [
+          515,
+          1,
+          693
+        ]
+      },
+      "firstIssue": {
+        "credit": 2048,
+        "entry": 4099,
+        "home": 444,
+        "stage": 0,
+        "ticket": [
+          444,
+          2,
+          684
+        ]
+      },
+      "requestReceipt": {
+        "credit": 1938,
+        "entry": 3878,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          813,
+          1,
+          643
+        ]
+      },
+      "responder": 724,
+      "responderBeforeEcho": [
+        1,
+        0
+      ],
+      "start": {
+        "credit": 2048,
+        "entry": 4098,
+        "home": 444,
+        "stage": 0,
+        "ticket": [
+          381,
+          1,
+          683
+        ]
+      }
+    },
+    "724": {
+      "callerElapsed": [
+        11,
+        5
+      ],
+      "directElapsed": null,
+      "firstDirectIncomingEcho": null,
+      "firstEchoIssue": {
+        "credit": 2053,
+        "entry": 4110,
+        "home": 444,
+        "stage": 1,
+        "ticket": [
+          444,
+          2,
+          686
+        ]
+      },
+      "firstIncomingEcho": {
+        "credit": 1941,
+        "entry": 3885,
+        "home": 724,
+        "stage": 1,
+        "ticket": [
+          813,
+          1,
+          644
+        ]
+      },
+      "firstIssue": {
+        "credit": 1936,
+        "entry": 3875,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          724,
+          2,
+          647
+        ]
+      },
+      "requestReceipt": {
+        "credit": 2053,
+        "entry": 4109,
+        "home": 444,
+        "stage": 1,
+        "ticket": [
+          515,
+          1,
+          693
+        ]
+      },
+      "responder": 444,
+      "responderBeforeEcho": [
+        1,
+        0
+      ],
+      "start": {
+        "credit": 1936,
+        "entry": 3874,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          641,
+          1,
+          633
+        ]
+      }
+    }
+  },
+  "10/neighbor": {
+    "444": {
+      "callerElapsed": [
+        5,
+        2
+      ],
+      "directElapsed": [
+        5,
+        2
+      ],
+      "firstDirectIncomingEcho": {
+        "credit": 2050,
+        "entry": 4103,
+        "home": 444,
+        "stage": 1,
+        "ticket": [
+          515,
+          1,
+          692
+        ]
+      },
+      "firstEchoIssue": {
+        "credit": 2071,
+        "entry": 4145,
+        "home": 515,
+        "stage": 0,
+        "ticket": [
+          515,
+          2,
+          692
+        ]
+      },
+      "firstIncomingEcho": {
+        "credit": 2050,
+        "entry": 4103,
+        "home": 444,
+        "stage": 1,
+        "ticket": [
+          515,
+          1,
+          692
+        ]
+      },
+      "firstIssue": {
+        "credit": 2048,
+        "entry": 4099,
+        "home": 444,
+        "stage": 0,
+        "ticket": [
+          444,
+          2,
+          684
+        ]
+      },
+      "requestReceipt": {
+        "credit": 2071,
+        "entry": 4144,
+        "home": 515,
+        "stage": 0,
+        "ticket": [
+          444,
+          2,
+          684
+        ]
+      },
+      "responder": 515,
+      "responderBeforeEcho": [
+        1,
+        0
+      ],
+      "start": {
+        "credit": 2048,
+        "entry": 4098,
+        "home": 444,
+        "stage": 0,
+        "ticket": [
+          381,
+          1,
+          683
+        ]
+      }
+    },
+    "724": {
+      "callerElapsed": [
+        2,
+        1
+      ],
+      "directElapsed": [
+        2,
+        1
+      ],
+      "firstDirectIncomingEcho": {
+        "credit": 1937,
+        "entry": 3876,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          643,
+          1,
+          662
+        ]
+      },
+      "firstEchoIssue": {
+        "credit": 1981,
+        "entry": 3965,
+        "home": 643,
+        "stage": 0,
+        "ticket": [
+          643,
+          1,
+          662
+        ]
+      },
+      "firstIncomingEcho": {
+        "credit": 1937,
+        "entry": 3876,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          643,
+          1,
+          662
+        ]
+      },
+      "firstIssue": {
+        "credit": 1936,
+        "entry": 3875,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          724,
+          2,
+          647
+        ]
+      },
+      "requestReceipt": {
+        "credit": 1981,
+        "entry": 3964,
+        "home": 643,
+        "stage": 0,
+        "ticket": [
+          724,
+          2,
+          647
+        ]
+      },
+      "responder": 643,
+      "responderBeforeEcho": [
+        1,
+        0
+      ],
+      "start": {
+        "credit": 1936,
+        "entry": 3874,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          641,
+          1,
+          633
+        ]
+      }
+    }
+  },
+  "10/omit444": {
+    "444": {
+      "callerElapsed": [
+        11,
+        5
+      ],
+      "directElapsed": null,
+      "firstDirectIncomingEcho": null,
+      "firstEchoIssue": {
+        "credit": 1938,
+        "entry": 3879,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          724,
+          1,
+          647
+        ]
+      },
+      "firstIncomingEcho": {
+        "credit": 2053,
+        "entry": 4109,
+        "home": 444,
+        "stage": 1,
+        "ticket": [
+          515,
+          1,
+          693
+        ]
+      },
+      "firstIssue": {
+        "credit": 2048,
+        "entry": 4099,
+        "home": 444,
+        "stage": 0,
+        "ticket": [
+          444,
+          2,
+          684
+        ]
+      },
+      "requestReceipt": {
+        "credit": 1938,
+        "entry": 3878,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          813,
+          1,
+          643
+        ]
+      },
+      "responder": 724,
+      "responderBeforeEcho": [
+        1,
+        0
+      ],
+      "start": {
+        "credit": 2048,
+        "entry": 4098,
+        "home": 444,
+        "stage": 0,
+        "ticket": [
+          381,
+          1,
+          683
+        ]
+      }
+    },
+    "724": {
+      "callerElapsed": null,
+      "directElapsed": null,
+      "firstDirectIncomingEcho": null,
+      "firstEchoIssue": null,
+      "firstIncomingEcho": null,
+      "firstIssue": {
+        "credit": 1936,
+        "entry": 3875,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          724,
+          2,
+          647
+        ]
+      },
+      "requestReceipt": {
+        "credit": 2053,
+        "entry": 4109,
+        "home": 444,
+        "stage": 1,
+        "ticket": [
+          515,
+          1,
+          693
+        ]
+      },
+      "responder": 444,
+      "responderBeforeEcho": null,
+      "start": {
+        "credit": 1936,
+        "entry": 3874,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          641,
+          1,
+          633
+        ]
+      }
+    }
+  },
+  "10/omit724": {
+    "444": {
+      "callerElapsed": null,
+      "directElapsed": null,
+      "firstDirectIncomingEcho": null,
+      "firstEchoIssue": null,
+      "firstIncomingEcho": null,
+      "firstIssue": {
+        "credit": 2048,
+        "entry": 4099,
+        "home": 444,
+        "stage": 0,
+        "ticket": [
+          444,
+          2,
+          684
+        ]
+      },
+      "requestReceipt": {
+        "credit": 1938,
+        "entry": 3878,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          813,
+          1,
+          643
+        ]
+      },
+      "responder": 724,
+      "responderBeforeEcho": null,
+      "start": {
+        "credit": 2048,
+        "entry": 4098,
+        "home": 444,
+        "stage": 0,
+        "ticket": [
+          381,
+          1,
+          683
+        ]
+      }
+    },
+    "724": {
+      "callerElapsed": [
+        11,
+        5
+      ],
+      "directElapsed": null,
+      "firstDirectIncomingEcho": null,
+      "firstEchoIssue": {
+        "credit": 2053,
+        "entry": 4110,
+        "home": 444,
+        "stage": 1,
+        "ticket": [
+          444,
+          2,
+          686
+        ]
+      },
+      "firstIncomingEcho": {
+        "credit": 1941,
+        "entry": 3885,
+        "home": 724,
+        "stage": 1,
+        "ticket": [
+          813,
+          1,
+          644
+        ]
+      },
+      "firstIssue": {
+        "credit": 1936,
+        "entry": 3875,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          724,
+          2,
+          647
+        ]
+      },
+      "requestReceipt": {
+        "credit": 2053,
+        "entry": 4109,
+        "home": 444,
+        "stage": 1,
+        "ticket": [
+          515,
+          1,
+          693
+        ]
+      },
+      "responder": 444,
+      "responderBeforeEcho": [
+        1,
+        0
+      ],
+      "start": {
+        "credit": 1936,
+        "entry": 3874,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          641,
+          1,
+          633
+        ]
+      }
+    }
+  },
+  "11/blank": {
+    "444": {
+      "callerElapsed": null,
+      "directElapsed": null,
+      "firstDirectIncomingEcho": null,
+      "firstEchoIssue": null,
+      "firstIncomingEcho": null,
+      "firstIssue": null,
+      "requestReceipt": null,
+      "responder": 724,
+      "responderBeforeEcho": null,
+      "start": {
+        "credit": 2048,
+        "entry": 4098,
+        "home": 444,
+        "stage": 0,
+        "ticket": [
+          381,
+          1,
+          683
+        ]
+      }
+    },
+    "724": {
+      "callerElapsed": null,
+      "directElapsed": null,
+      "firstDirectIncomingEcho": null,
+      "firstEchoIssue": null,
+      "firstIncomingEcho": null,
+      "firstIssue": null,
+      "requestReceipt": null,
+      "responder": 444,
+      "responderBeforeEcho": null,
+      "start": {
+        "credit": 1936,
+        "entry": 3874,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          641,
+          1,
+          633
+        ]
+      }
+    }
+  },
+  "11/both": {
+    "444": {
+      "callerElapsed": [
+        11,
+        5
+      ],
+      "directElapsed": null,
+      "firstDirectIncomingEcho": null,
+      "firstEchoIssue": {
+        "credit": 1938,
+        "entry": 3879,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          724,
+          1,
+          647
+        ]
+      },
+      "firstIncomingEcho": {
+        "credit": 2053,
+        "entry": 4109,
+        "home": 444,
+        "stage": 1,
+        "ticket": [
+          515,
+          1,
+          693
+        ]
+      },
+      "firstIssue": {
+        "credit": 2048,
+        "entry": 4099,
+        "home": 444,
+        "stage": 0,
+        "ticket": [
+          444,
+          2,
+          684
+        ]
+      },
+      "requestReceipt": {
+        "credit": 1938,
+        "entry": 3878,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          813,
+          1,
+          643
+        ]
+      },
+      "responder": 724,
+      "responderBeforeEcho": [
+        1,
+        0
+      ],
+      "start": {
+        "credit": 2048,
+        "entry": 4098,
+        "home": 444,
+        "stage": 0,
+        "ticket": [
+          381,
+          1,
+          683
+        ]
+      }
+    },
+    "724": {
+      "callerElapsed": [
+        11,
+        5
+      ],
+      "directElapsed": null,
+      "firstDirectIncomingEcho": null,
+      "firstEchoIssue": {
+        "credit": 2053,
+        "entry": 4110,
+        "home": 444,
+        "stage": 1,
+        "ticket": [
+          444,
+          2,
+          686
+        ]
+      },
+      "firstIncomingEcho": {
+        "credit": 1941,
+        "entry": 3885,
+        "home": 724,
+        "stage": 1,
+        "ticket": [
+          813,
+          1,
+          644
+        ]
+      },
+      "firstIssue": {
+        "credit": 1936,
+        "entry": 3875,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          724,
+          2,
+          647
+        ]
+      },
+      "requestReceipt": {
+        "credit": 2053,
+        "entry": 4109,
+        "home": 444,
+        "stage": 1,
+        "ticket": [
+          515,
+          1,
+          693
+        ]
+      },
+      "responder": 444,
+      "responderBeforeEcho": [
+        1,
+        0
+      ],
+      "start": {
+        "credit": 1936,
+        "entry": 3874,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          641,
+          1,
+          633
+        ]
+      }
+    }
+  },
+  "11/neighbor": {
+    "444": {
+      "callerElapsed": [
+        5,
+        2
+      ],
+      "directElapsed": [
+        5,
+        2
+      ],
+      "firstDirectIncomingEcho": {
+        "credit": 2050,
+        "entry": 4103,
+        "home": 444,
+        "stage": 1,
+        "ticket": [
+          515,
+          1,
+          692
+        ]
+      },
+      "firstEchoIssue": {
+        "credit": 2071,
+        "entry": 4145,
+        "home": 515,
+        "stage": 0,
+        "ticket": [
+          515,
+          2,
+          692
+        ]
+      },
+      "firstIncomingEcho": {
+        "credit": 2050,
+        "entry": 4103,
+        "home": 444,
+        "stage": 1,
+        "ticket": [
+          515,
+          1,
+          692
+        ]
+      },
+      "firstIssue": {
+        "credit": 2048,
+        "entry": 4099,
+        "home": 444,
+        "stage": 0,
+        "ticket": [
+          444,
+          2,
+          684
+        ]
+      },
+      "requestReceipt": {
+        "credit": 2071,
+        "entry": 4144,
+        "home": 515,
+        "stage": 0,
+        "ticket": [
+          444,
+          2,
+          684
+        ]
+      },
+      "responder": 515,
+      "responderBeforeEcho": [
+        1,
+        0
+      ],
+      "start": {
+        "credit": 2048,
+        "entry": 4098,
+        "home": 444,
+        "stage": 0,
+        "ticket": [
+          381,
+          1,
+          683
+        ]
+      }
+    },
+    "724": {
+      "callerElapsed": [
+        2,
+        1
+      ],
+      "directElapsed": [
+        2,
+        1
+      ],
+      "firstDirectIncomingEcho": {
+        "credit": 1937,
+        "entry": 3876,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          643,
+          1,
+          662
+        ]
+      },
+      "firstEchoIssue": {
+        "credit": 1981,
+        "entry": 3965,
+        "home": 643,
+        "stage": 0,
+        "ticket": [
+          643,
+          1,
+          662
+        ]
+      },
+      "firstIncomingEcho": {
+        "credit": 1937,
+        "entry": 3876,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          643,
+          1,
+          662
+        ]
+      },
+      "firstIssue": {
+        "credit": 1936,
+        "entry": 3875,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          724,
+          2,
+          647
+        ]
+      },
+      "requestReceipt": {
+        "credit": 1981,
+        "entry": 3964,
+        "home": 643,
+        "stage": 0,
+        "ticket": [
+          724,
+          2,
+          647
+        ]
+      },
+      "responder": 643,
+      "responderBeforeEcho": [
+        1,
+        0
+      ],
+      "start": {
+        "credit": 1936,
+        "entry": 3874,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          641,
+          1,
+          633
+        ]
+      }
+    }
+  },
+  "11/omit444": {
+    "444": {
+      "callerElapsed": [
+        11,
+        5
+      ],
+      "directElapsed": null,
+      "firstDirectIncomingEcho": null,
+      "firstEchoIssue": {
+        "credit": 1938,
+        "entry": 3879,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          724,
+          1,
+          647
+        ]
+      },
+      "firstIncomingEcho": {
+        "credit": 2053,
+        "entry": 4109,
+        "home": 444,
+        "stage": 1,
+        "ticket": [
+          515,
+          1,
+          693
+        ]
+      },
+      "firstIssue": {
+        "credit": 2048,
+        "entry": 4099,
+        "home": 444,
+        "stage": 0,
+        "ticket": [
+          444,
+          2,
+          684
+        ]
+      },
+      "requestReceipt": {
+        "credit": 1938,
+        "entry": 3878,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          813,
+          1,
+          643
+        ]
+      },
+      "responder": 724,
+      "responderBeforeEcho": [
+        1,
+        0
+      ],
+      "start": {
+        "credit": 2048,
+        "entry": 4098,
+        "home": 444,
+        "stage": 0,
+        "ticket": [
+          381,
+          1,
+          683
+        ]
+      }
+    },
+    "724": {
+      "callerElapsed": null,
+      "directElapsed": null,
+      "firstDirectIncomingEcho": null,
+      "firstEchoIssue": null,
+      "firstIncomingEcho": null,
+      "firstIssue": {
+        "credit": 1936,
+        "entry": 3875,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          724,
+          2,
+          647
+        ]
+      },
+      "requestReceipt": {
+        "credit": 2053,
+        "entry": 4109,
+        "home": 444,
+        "stage": 1,
+        "ticket": [
+          515,
+          1,
+          693
+        ]
+      },
+      "responder": 444,
+      "responderBeforeEcho": null,
+      "start": {
+        "credit": 1936,
+        "entry": 3874,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          641,
+          1,
+          633
+        ]
+      }
+    }
+  },
+  "11/omit724": {
+    "444": {
+      "callerElapsed": null,
+      "directElapsed": null,
+      "firstDirectIncomingEcho": null,
+      "firstEchoIssue": null,
+      "firstIncomingEcho": null,
+      "firstIssue": {
+        "credit": 2048,
+        "entry": 4099,
+        "home": 444,
+        "stage": 0,
+        "ticket": [
+          444,
+          2,
+          684
+        ]
+      },
+      "requestReceipt": {
+        "credit": 1938,
+        "entry": 3878,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          813,
+          1,
+          643
+        ]
+      },
+      "responder": 724,
+      "responderBeforeEcho": null,
+      "start": {
+        "credit": 2048,
+        "entry": 4098,
+        "home": 444,
+        "stage": 0,
+        "ticket": [
+          381,
+          1,
+          683
+        ]
+      }
+    },
+    "724": {
+      "callerElapsed": [
+        11,
+        5
+      ],
+      "directElapsed": null,
+      "firstDirectIncomingEcho": null,
+      "firstEchoIssue": {
+        "credit": 2053,
+        "entry": 4110,
+        "home": 444,
+        "stage": 1,
+        "ticket": [
+          444,
+          2,
+          686
+        ]
+      },
+      "firstIncomingEcho": {
+        "credit": 1941,
+        "entry": 3885,
+        "home": 724,
+        "stage": 1,
+        "ticket": [
+          813,
+          1,
+          644
+        ]
+      },
+      "firstIssue": {
+        "credit": 1936,
+        "entry": 3875,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          724,
+          2,
+          647
+        ]
+      },
+      "requestReceipt": {
+        "credit": 2053,
+        "entry": 4109,
+        "home": 444,
+        "stage": 1,
+        "ticket": [
+          515,
+          1,
+          693
+        ]
+      },
+      "responder": 444,
+      "responderBeforeEcho": [
+        1,
+        0
+      ],
+      "start": {
+        "credit": 1936,
+        "entry": 3874,
+        "home": 724,
+        "stage": 0,
+        "ticket": [
+          641,
+          1,
+          633
+        ]
+      }
+    }
+  }
+}
