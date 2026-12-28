@@ -213,6 +213,26 @@ def cards(read, books, diag, held):
             ("Held clock test · wrong / unfamiliar", f"{passive['all']['wrong']} / {passive['all']['unseen']}"),
         )
     )
+    neutral = json.loads((patch.parent / "neutral_field" / "readings.json").read_text())
+    trial = neutral["1879"]
+    tasks = trial["tasks"]
+    circulation = [
+        sum(x != 0 for x in neutral[seed]["oneUnitNeutral"]["cyclePeriods"].values())
+        for seed in ("1879", "1901")
+    ]
+    exchanged = frame(
+        "[OW-20] Exchange the donors and the task readers",
+        "On two complete Level 0 openings, use grants of 162 units at 0 and 1 to predict what happens when a grant of 6,480 units moves from 3 to 2 on fresh copies.",
+        "Observer 11 counts receipts from 0. Observer 10 counts receipts from 1.",
+        "Each receiver reads its own book from the settled opening through clearance.",
+        "Both openings gave the predicted changes in paid work. The full-turn current agreed around every circuit. One-unit grants gave different readings along two routes between the same stations.",
+        *[(f"Observer {task['receiver']} · predicted / recorded change",
+           f"{task['predictedChange']:+,} / {task['observedChange']:+,}") for task in tasks],
+        ("Independent circuits with zero full-turn sum", trial["cycleRank"]),
+        ("One-unit circuits with nonzero sum · 1879 / 1901", " / ".join(map(str, circulation))),
+    )
+    exchanged["evidence"] = "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/level_indexed_repair/experiments/local_service/screening/neutral_field/README.md"
+    frames.append(exchanged)
     return dict(
         id="three-source",
         title="Can one observer forecast four released units?",

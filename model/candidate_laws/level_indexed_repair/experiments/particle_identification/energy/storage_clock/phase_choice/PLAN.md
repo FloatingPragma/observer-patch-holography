@@ -1,0 +1,8 @@
+# Can the interval predict a phase without a material oscillator?
+
+Use the [clocked occupation](../PLAN.md) with thirteen reference receipts. For each receiving priority, vary the number inside the certified occupation from zero to thirteen. Withhold the intervals 9–13 from the period check until both apparatus settings have been specified. Compare two readings.
+
+1. Reconstruct all holdings and ready doors at delivery of the work report. If they agree, apply the finite continuation theorem to ordinary grants, refusals and directed payments selected from fresh mechanical reports. Identify any earlier notebook outside that theorem. A single differing holding or eligible ready door breaks the inference.
+2. After both reports reach 5, let 5 use the difference between its two received stamps. Supply an ordinary payment counter made of 5 and neighbour 12. After the work report, select either one or three pulses per recorded tick. Read the next paid door at each station. Calibrate their joint origin once at interval zero. Forecast a period of nine ticks with one pulse and three ticks with three. Keep total funding and total issued turns of the detector identical. A complete three-door turn of 5 must advance 12 once. A changed destination, unpaid ticket or failed held forecast rejects this account.
+
+Delay the first report as in the parent control, replace one source arrival with a local admission, and withhold scientific funding. The blank tests the policy's requirement for a closing report. A periodic signal that changes after the closing work is already delivered can be produced by the reader. A frequency of freely stored matter would need a second, independently calibrated phase-sensitive coupling to that same occupation.

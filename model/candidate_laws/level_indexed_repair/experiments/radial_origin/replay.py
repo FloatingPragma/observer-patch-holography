@@ -1,4 +1,4 @@
-"""Write the four replay cuts, or check the copy opened by the Collider."""
+"""Write the replay cuts, or check the copy opened by the Collider."""
 
 import argparse
 import json
@@ -6,6 +6,7 @@ from math import ceil, floor
 from pathlib import Path
 
 from check import run
+from independent_ruler.analyse import run as read_rulers
 
 
 def interval(bounds, places=5):
@@ -31,7 +32,7 @@ def build():
             values=[dict(label=key, value=value) for key, value in values],
         )
 
-    return dict(
+    deck = dict(
         id="radial-origin",
         title="Can Ada locate the source and predict one more work reading?",
         rows=["OW-20", "OW-31"],
@@ -100,6 +101,78 @@ def build():
         ],
     )
 
+    rulers = {r["label"]: r for r in read_rulers() if r["level"] == 202}
+
+    def ruler_cut(label, arm, word, substrate, reading, values):
+        return dict(
+            label=label,
+            substrate=substrate,
+            observer="Ada (0) and Bea (5), bounded Level 202",
+            clock=" · ".join(
+                f"{who} credit {dates[word]:,}" for who, dates in arm["credits"].items()
+            ),
+            reading=reading,
+            values=[dict(label=k, value=v) for k, v in values],
+        )
+
+    wide, narrow, warped = [rulers[k] for k in ("original", "steeper", "warped")]
+    deck["preparation"] += (
+        " A second experiment hides all four settings and gives the observers an independent ordered grating calibration."
+    )
+    deck["scope"] = (
+        "A calibrated bench actuator supplies a length comparison. The signed work, grating and binding operator are mounted. Native charge-selective binding and the elementary coupling remain open."
+    )
+    deck["frames"].extend(
+        [
+            ruler_cut(
+                "Measure the unknown gaps [OW-20]",
+                wide,
+                2,
+                "On a source-off copy a swap and a grating compare each setting with the first.",
+                "Both readers locate the settings by matching three phase gaps against 160 measured translations. The source origin remains free.",
+                [
+                    ("Offsets in actuator steps", str(wide["offsets"])),
+                    ("Allowed starting positions", str(wide["start_count"])),
+                ],
+            ),
+            ruler_cut(
+                "Compare the same eight work words [OW-20]",
+                narrow,
+                10,
+                "Two mounted potentials give identical signed work words at all four settings.",
+                "The independently measured spacings change the fourth-work prediction. The narrow settings select the steeper potential.",
+                [
+                    ("Narrow offsets", str(narrow["offsets"])),
+                    (
+                        "Inverse-distance forecast",
+                        interval(narrow["registered_fits"][0]["work"]),
+                    ),
+                    (
+                        "Inverse-squared-distance forecast",
+                        interval(narrow["registered_fits"][1]["work"]),
+                    ),
+                    ("Observed", interval(narrow["reserved"])),
+                ],
+            ),
+            ruler_cut(
+                "Recover the shape through a warped ruler [OW-20]",
+                warped,
+                10,
+                "A nonlinear grating on the narrow chamber duplicates all eleven main words of the wide chamber.",
+                "Only one placement survives the independent ordered calibration. It restores the narrow offsets and the steeper work prediction.",
+                [
+                    ("Compatible placements", str(warped["start_count"])),
+                    ("Offsets", str(warped["offsets"])),
+                    (
+                        "Local grating codes, min to max",
+                        " to ".join(map(str, warped["step_codes"])),
+                    ),
+                ],
+            ),
+        ]
+    )
+    return deck
+
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
@@ -111,4 +184,4 @@ if __name__ == "__main__":
         path.write_text(content)
     else:
         assert path.read_text() == content
-        print("Four replay cuts match the decoded chamber books.")
+        print("All replay cuts match the decoded chamber books.")

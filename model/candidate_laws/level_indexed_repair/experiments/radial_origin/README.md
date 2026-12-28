@@ -41,3 +41,5 @@ For **OW-20**, the source position as a separate calibration drops out of this s
 From this directory run `python3 -B check.py`. It verifies the original book fingerprint and reads Ada and Bea separately for every preparation before comparing their clocks and predictions. [Signed books](../../openwave/chamber/books.json) · [Energy decoder and error bound](../../openwave/chamber/read.py)
 
 [Replay this comparison in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=radial-origin)
+
+Ada and Bea can now measure the aperture spacings on independent source-off copies. Two different potentials give identical work codes. A scan of 160 ordered actuator steps distinguishes their held predictions even through a deliberately nonlinear grating. [Independent ruler and its controls](independent_ruler/README.md)

@@ -5,8 +5,8 @@
     "OW-20",
     "OW-31"
   ],
-  "preparation": "A mounted source gives four signed energy readings. The aperture gaps are in the ratio 1, 2, 4. The readers reserve the fourth setting and allow each proposed interaction its own source centre.",
-  "scope": "The supplied origin and absolute length unit drop out of this chamber’s shape test. The interaction, relative aperture spacings and energy response are supplied. A changed tail preserves the impulse codes while losing two optical bands. Elementary electric strength and native atomic binding remain open.",
+  "preparation": "A mounted source gives four signed energy readings. The aperture gaps are in the ratio 1, 2, 4. The readers reserve the fourth setting and allow each proposed interaction its own source centre. A second experiment hides all four settings and gives the observers an independent ordered grating calibration.",
+  "scope": "A calibrated bench actuator supplies a length comparison. The signed work, grating and binding operator are mounted. Native charge-selective binding and the elementary coupling remain open.",
   "frames": [
     {
       "label": "Read the first gap",
@@ -77,6 +77,69 @@
         {
           "label": "Inverse-squared-distance forecast",
           "value": "0.09177–0.09930"
+        }
+      ]
+    },
+    {
+      "label": "Measure the unknown gaps [OW-20]",
+      "substrate": "On a source-off copy a swap and a grating compare each setting with the first.",
+      "observer": "Ada (0) and Bea (5), bounded Level 202",
+      "clock": "Ada credit 8,773 · Bea credit 18,498",
+      "reading": "Both readers locate the settings by matching three phase gaps against 160 measured translations. The source origin remains free.",
+      "values": [
+        {
+          "label": "Offsets in actuator steps",
+          "value": "[20, 48, 128]"
+        },
+        {
+          "label": "Allowed starting positions",
+          "value": "33"
+        }
+      ]
+    },
+    {
+      "label": "Compare the same eight work words [OW-20]",
+      "substrate": "Two mounted potentials give identical signed work words at all four settings.",
+      "observer": "Ada (0) and Bea (5), bounded Level 202",
+      "clock": "Ada credit 23,557 · Bea credit 47,874",
+      "reading": "The independently measured spacings change the fourth-work prediction. The narrow settings select the steeper potential.",
+      "values": [
+        {
+          "label": "Narrow offsets",
+          "value": "[8, 16, 32]"
+        },
+        {
+          "label": "Inverse-distance forecast",
+          "value": "0.15449–0.16710"
+        },
+        {
+          "label": "Inverse-squared-distance forecast",
+          "value": "0.13431–0.14688"
+        },
+        {
+          "label": "Observed",
+          "value": "0.13400–0.14334"
+        }
+      ]
+    },
+    {
+      "label": "Recover the shape through a warped ruler [OW-20]",
+      "substrate": "A nonlinear grating on the narrow chamber duplicates all eleven main words of the wide chamber.",
+      "observer": "Ada (0) and Bea (5), bounded Level 202",
+      "clock": "Ada credit 23,557 · Bea credit 47,874",
+      "reading": "Only one placement survives the independent ordered calibration. It restores the narrow offsets and the steeper work prediction.",
+      "values": [
+        {
+          "label": "Compatible placements",
+          "value": "1"
+        },
+        {
+          "label": "Offsets",
+          "value": "[8, 16, 32]"
+        },
+        {
+          "label": "Local grating codes, min to max",
+          "value": "384 to 41088"
         }
       ]
     }

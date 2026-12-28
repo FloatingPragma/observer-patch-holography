@@ -47,6 +47,26 @@ def storage_clock_card():
     )
 
 
+def storage_period_card():
+    folder = HERE.parents[1] / "particle_identification/energy/storage_clock/phase_choice"
+    data = runpy.run_path(str(folder / "check.py"))["check"]()
+    assert data == json.loads((folder / "readings.json").read_text())
+    direct, fast = (data["settings"][k] for k in ("1", "3"))
+    return card(
+        "Change the period after the work report arrives",
+        "Station 7 holds one unit from 18 and later pays 16. After the two reports arrive at 5, the detector samples one or three ordinary pulses per reported tick.",
+        "Observers 5 and 12 each issue a sample payment. Their payees confirm the two doors.",
+        "0 counts receipts from 3 between its acknowledgment from 7 and its payment back to 7.",
+        "Five held intervals follow either period. Both settings use the same source, reports and total detector work. Delaying the first report makes both settings read zero at every interval. A source-sensitive phase measurement remains open.",
+        [
+            ("Period · one pulse / three pulses per tick", f"{direct['period']} / {fast['period']} ticks"),
+            ("Positions at 9–13 ticks · one pulse", ", ".join(map(str, direct["held"]))),
+            ("Positions at 9–13 ticks · three pulses", ", ".join(map(str, fast["held"]))),
+            ("Detector issues at 5 / at 12", f"{data['observer5Issues']} / {data['observer12Issues']}"),
+        ],
+    )
+
+
 def detour_card():
     flight = HERE.parents[1] / "particle_identification/energy/flight"
     runpy.run_path(str(flight / "path_phase/check.py"))["run"]()
@@ -633,6 +653,7 @@ def deck():
     frames.append(donor_readout_card())
     frames.append(pooled_work_card())
     frames.append(storage_clock_card())
+    frames.append(storage_period_card())
     return dict(
         id="flight-clocks",
         title="Can a station forecast when the moving excess leaves?",

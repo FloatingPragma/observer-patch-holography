@@ -294,6 +294,32 @@
           "value": "5 / 25"
         }
       ]
+    },
+    {
+      "label": "[OW-20] Exchange the donors and the task readers",
+      "substrate": "On two complete Level 0 openings, use grants of 162 units at 0 and 1 to predict what happens when a grant of 6,480 units moves from 3 to 2 on fresh copies.",
+      "observer": "Observer 11 counts receipts from 0. Observer 10 counts receipts from 1.",
+      "clock": "Each receiver reads its own book from the settled opening through clearance.",
+      "reading": "Both openings gave the predicted changes in paid work. The full-turn current agreed around every circuit. One-unit grants gave different readings along two routes between the same stations.",
+      "values": [
+        {
+          "label": "Observer 11 · predicted / recorded change",
+          "value": "-1,480 / -1,480"
+        },
+        {
+          "label": "Observer 10 · predicted / recorded change",
+          "value": "+1,480 / +1,480"
+        },
+        {
+          "label": "Independent circuits with zero full-turn sum",
+          "value": "22"
+        },
+        {
+          "label": "One-unit circuits with nonzero sum · 1879 / 1901",
+          "value": "6 / 20"
+        }
+      ],
+      "evidence": "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/level_indexed_repair/experiments/local_service/screening/neutral_field/README.md"
     }
   ]
 }

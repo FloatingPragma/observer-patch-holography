@@ -215,6 +215,8 @@ decided at review, one at a time."
 | May the time evolution of a `dynamic` row be told on an observer's own clock? | "a sequence of records on a named observer's own clock is time evolution for these rows" | Name the observer whose records form the sequence and the calibration of its clock (section 5). |
 | Does row 19 accept the excess gravity from a source that is no particle? | Accepted in kind. The test reads "a stable neutral massive state; or the excess gravity of galaxies from the model's own source, amount and profile never fitted". | Answer the second clause, with the amount and the profile reported as fitted, declared or derived. |
 
+When a criterion is phrased in terms of a clock, a field or a spacetime, write the OPH question in terms of the records that would lead observers to use that description. Name the observer, detector and comparison. Say which part of the description is inferred, and give the predicted reading and its uncertainty. A coordinate time in a joint reconstruction requires a correspondence between the observers’ own dated events. If two descriptions agree on all those records, report that equivalence. Retain the benchmark’s numbers, controls and requirements for an unfitted prediction.
+
 **A simplest test is a sufficient test.** The table introduces itself as "The cheapest concrete experiment that
 would earn each row". The reply names rows 1, 3, 5, 6, 12 and 23 for a mechanism and rows 21 and 26 for a route,
 and the sentence in MODELS.md covers every row. "Which words of a test are route and which are reading is settled

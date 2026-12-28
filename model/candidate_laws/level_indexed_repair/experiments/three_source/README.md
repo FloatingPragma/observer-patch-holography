@@ -64,3 +64,5 @@ Two uninterrupted calibration releases on these openings predict the counts at t
 On a separate bounded Level 202 patch, one funded forwarding station can be identified from the counts at 0 and 5. The calibration uses the contact roster measured before either release. [Two-receiver source identification](../local_service/screening/level202/README.md)
 
 Allowing several donors gives an exact imitation of one pair of counts. On the other exposure the counts still give a lower bound on the funding that must have been admitted at station 7. [Multiple-donor controls](../local_service/screening/level202/mixture/README.md)
+
+Observer 11 and observer 10 can also predict the change in work at their own doors when two previously untested donors exchange roles. A one-grant control with the same normalized source balance breaks agreement between the routes. [OW-20 donor exchange](../local_service/screening/neutral_field/README.md)
