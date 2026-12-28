@@ -19,6 +19,7 @@ READERS = (
     "joint/junction/probe/check.py",
     "joint/rest_transfer/read.py",
     "joint/rest_transfer/witness.py",
+    "joint/rest_transfer/order_page/score.py",
     "joint/frequency/read.py",
     "joint/frequency/clocks/check.py",
     "families/lines/read.py",
@@ -88,6 +89,7 @@ ACQUISITIONS = (
     "joint/junction/acquisition.py",
     "joint/junction/probe/acquisition.py",
     "joint/rest_transfer/acquire.py",
+    "joint/rest_transfer/order_page/acquire.py",
     "joint/frequency/acquire.py",
     "charge/circulation/trial.py",
     "charge/transfer/acquire.py",
@@ -182,6 +184,7 @@ if __name__ == "__main__":
         for script in ACQUISITIONS:
             replay(script)
         replay("families/capture_clock/acquire.py", "--isolated")
+        replay("joint/rest_transfer/order_page/acquire.py", "--free")
         replay("families/capture_clock/echo.py", "--switch")
         replay("charge/return/run.py", "--held")
         replay("charge/loop/native.py", "--within")

@@ -17,12 +17,18 @@ from engine import FIELDS, View, native  # noqa: E402
 from trial import prices  # noqa: E402
 
 
-def run(width):
+def run(width, on_clear=None, reverse_priority_at=None):
     groups = list(prior["guides"]())
     rosters = [{}, {}]
     cases = {}
     for order, roster in enumerate(rosters):
         mesh, ids, _ = prior["assemble"](width, order, False)
+        if reverse_priority_at is not None:
+            priority = mesh.priority.copy()
+            row = priority[ids[reverse_priority_at]]
+            payers = row[row >= 0]
+            row[: len(payers)] = payers[::-1]
+            mesh = replace(mesh, priority=priority)
         names = {j: v for v, j in ids.items()}
 
         def changes(bank, old):
@@ -106,6 +112,14 @@ def run(width):
                             if events:
                                 flight.append(events)
                         arms[str(count)] = dict(launch=launch, flight=flight)
+                        if on_clear is not None:
+                            on_clear(
+                                f"{i}/{order}/{rest}/{orientation}/{count}",
+                                bank,
+                                ids,
+                                group,
+                                roster,
+                            )
                     cases[f"{i}/{order}/{rest}/{orientation}"] = dict(
                         prefix=prefix, before=before, arms=arms
                     )

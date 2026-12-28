@@ -4,6 +4,8 @@ A later, independently funded four-payment probe distinguishes the occupied sour
 
 At observer U’s **own second receipt**, one extra immediately payable task and the **entire** independently calibrated signed difference arrive together. The two preparations differed initially by one resident at S. Both received the same six grants after the resting preparation. The result holds on six prepared complete Level 202 guides, three of each sign, under both receiving priorities. On U’s next payment to T both differences are back at S. [Registered comparison](PLAN.md) · [60 native exposures, including controls](books.json.gz) · [Inventory calibration](../../charge/CLASSIFICATION.md)
 
+T can read which payer reached U first even when T's own payer, incoming mark and receipt number all agree. Changing that order preserves the work and signed inventory at U's second receipt. A separate probe resolves three return spacings. [First-payer records](order_page/README.md) · [Calibrated return detector](../../energy/flight/returns/README.md)
+
 ## 1, 2a and 2b · Which records establish the transfer?
 
 On the first guide S is 32674332, U is 32674309, its spare neighbour X is 32674310 and T is 33360898. In the resting preparations S holds one unit or zero. Neither preparation pays anything. Each of the three local tasks at S costs one less unit of external funding when occupied. U starts with one resident and points toward S. At release give **three units at S and three at X** in both cases. S points two sides before U, and X pays U on its second side. Every subsequent science payment follows ordinary service.

@@ -19,6 +19,8 @@ At the [three apertures](phase_pairs/README.md), each successful launch setting 
 
 These are separate preparations. Complete-sphere results use the exact recursively subdivided 202-level contacts on the finite region which can affect the recorded measurements. They assume the stated initial stock, ready sides, instrumentation and lack of exterior funding. The bounded stock-four experiments use the candidate’s shipped Level 202 patch. Clock readings are the receipt counts of the named observers. The package supplies no conversion from a payment to optical energy, a path length to optical phase, or a local credit to seconds. A particle identification needs independent observations of the same effective excitation, including the light-speed, electromagnetic and polarization responses appropriate to that claim. [Candidate specification](../../../SPEC.md)
 
+Observer 1712 records four visits during one unreplenished flight. At 1765 the fourth visit can arrive on either side of the same independent reference while the excitation saves one grant on the same task. [Recurring flight, reference and work standard](recurrence/README.md)
+
 ## Reproduce the public records
 
 Run these commands in this directory. The first checks the registered file digests and independently scores the saved books using only the Python standard library. The second also runs the native acquisitions and the physical geometry checks. It uses the candidate’s C kernel, NumPy, shipped patch and [shared complete-sphere address helper](../sphere202.py). The stock-four calibration settles two bounded openings from scratch. Each experiment also documents its individual commands.

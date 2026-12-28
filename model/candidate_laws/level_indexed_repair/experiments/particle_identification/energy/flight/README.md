@@ -2,6 +2,8 @@
 
 A freely released unit on bounded Level 202 fills a capture station. An independently funded interrogation there produces **one actual payment into a separate meter**. The meter can read a label the unit picked up during a detour. At a fixed reference setting, its measured phase agrees on both flight lengths. Changing only the meter's own dwell shifts that phase by **−0.121104 radians**. This identifies which part of an energy measurement reached the detector from the flight. [Protocol](PLAN.md) · [Native payment books](books.json.gz)
 
+On the signed-target guides a fixed phase-sensitive receiver gives three distinct readings from the same payer. Independent calibration pulses reproduce all three when the target source is off. [Two-return test](returns/README.md)
+
 ## 1 and 2b · What actually moved
 
 Use the seed-1499 bounded chart with reversed intake priority. The cold prepared bank has one parked unit at six working stations and vacancies elsewhere. The five ordinary source labels remain installed. The fifth has its standard mute control. The two flight preparations differ in one initial ready side at 3289. No steering or fresh funding takes place between launch and capture. There is exactly one mobile excess. Each paid leg has a matching receiver, payload and door. [Native acquisition](measure.py) · [Independent book checks](check.py)

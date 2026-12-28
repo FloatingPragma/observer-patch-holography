@@ -22,6 +22,7 @@ READERS = (
     "storage_clock/contact_probe/check.py",
     "flight/check.py",
     "flight/phase_read.py",
+    "flight/returns/read.py",
     "flight/direction/read.py",
     "dwell/read.py",
 )
@@ -40,6 +41,9 @@ NATIVE = (
     "storage_clock/contact_probe/acquire.py",
     "flight/measure.py",
     "flight/quadratures.py",
+    "flight/returns/acquire.py",
+    "flight/returns/priority.py",
+    "flight/returns/standards.py",
     "flight/direction/forecast.py",
     "flight/direction/acquire.py",
     "dwell/acquire.py",
@@ -53,5 +57,9 @@ if __name__ == "__main__":
     for name in READERS:
         subprocess.run([sys.executable, "-I", "-S", "-B", str(HERE / name)], check=True)
     if args.native:
+        subprocess.run(
+            [sys.executable, "-B", str(HERE / "flight/returns/acquire.py"), "--fine"],
+            check=True,
+        )
         for name in NATIVE:
             subprocess.run([sys.executable, "-B", str(HERE / name)], check=True)
