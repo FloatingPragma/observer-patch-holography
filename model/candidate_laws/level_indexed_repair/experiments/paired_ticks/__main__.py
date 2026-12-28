@@ -31,10 +31,11 @@ def main():
             bounds.gamma_floor(lower) * 1000
         )
     if args.native or args.sweep:
-        from . import acquire, instruments
+        from . import acquire, instruments, returns
 
         assert acquire.acquire() == bank
         summary["live"] = instruments.challenge()
+        summary["three_payments"] = returns.replay()
     if args.sweep:
         summary["sweep"] = {
             f"{s}/{r}": instruments.sweep(s, r)

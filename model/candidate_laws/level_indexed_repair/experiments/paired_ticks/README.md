@@ -9,6 +9,11 @@ the law's existing clock slots and each can tell which happened.
 The reports give a shared count on a single paid path. How much proper
 time elapsed is still open, as is the final OPH repair law.
 
+The [three-payment test](THREE.md) uses just two local books.
+On a whole Level 0 release station 3 counts four ticks inside one
+at 0. Then 0 counts three inside one at 3. Their product of twelve
+is the largest possible for this comparison under ordinary service.
+
 ## 1 · What the two homes retained
 
 Settle Level 1 with seed 1477, placement 1, stock four and ordinary
@@ -125,7 +130,8 @@ python -B -m model.candidate_laws.level_indexed_repair.experiments.paired_ticks
 ```
 
 Add `--native` to repeat 474 individual and 471 paired grants and the
-two live controls with the candidate's C11 service. Add `--sweep` to
+two live controls and the Level 0 tests with the candidate's C11
+service. Add `--sweep` to
 include all changed preparations. The [tests](../../test_paired_ticks.py)
 also exercise corrupted contacts, invalid bounds and exhaustive small
 interval packings.

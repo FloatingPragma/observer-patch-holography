@@ -119,7 +119,9 @@ def test_bad_brackets_rejected():
 
 @pytest.mark.skipif(sys.platform != "linux", reason="Native C11 check on Linux")
 def test_clock_replay_and_live_counterexample():
-    from .experiments.paired_ticks import acquire, instruments
+    from .experiments.paired_ticks import acquire, instruments, returns
 
     assert acquire.acquire() == receipts.load()
     assert instruments.challenge() == [(2, 2, 2, True), (2, 2, 3, False)]
+    for ((a, b, c), (d, e, f)), ratio in zip(returns.replay(), (9, 12), strict=True):
+        assert (e - d) * (c - b) == ratio * (b - a) * (f - e)
