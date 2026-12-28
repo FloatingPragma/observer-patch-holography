@@ -54,6 +54,8 @@ The pairs are $(0,0),(0,1),(1,0)$ for donors $0,+1,-1$ respectively on all 720 p
 
 There is also a finite limit on a downstream test. Exclude the first five paying sites of each of the three possible routes, a union of 12 sites for A or 11 for B. At fixed setup the same fifth ticket enters the first circuit. By then each visited lead payer has spent its extra unit. All differences in earlier journals and ready doors are confined to the excluded set. Outside it the opening, service order and every receipt agree. Under [ordinary service](../../../../service.c#L80) the next exterior issues and ordered receipts therefore agree if boundary inputs, including their timing and any labels, agree. Induct for any finite common continuation, including choices based on those exterior journals with shared randomness. Without access to the excluded records or a differing return from them, the best success probability for a uniform donor is $1/3$. A query paid downstream can still reach upstream. The two probes show why the boundary condition matters.
 
+A [later inquiry paid entirely at the catcher](late/README.md) breaks this isolation. Observer 32674305 names the donor on its 22nd credit even when that donor was chosen only after capture.
+
 ## Replay
 
 Run `python3 -IBS check.py` for the independent reader. Run `python3 -IB trial.py` with NumPy and a C compiler for native acquisitions at collar widths five and eight. The two widths give identical archived observations on each prepared Level 202 patch. Each archive contains 16 opening panels and 240 later panels. The 48 settings exhaust this finite menu. They are not independent random draws.
