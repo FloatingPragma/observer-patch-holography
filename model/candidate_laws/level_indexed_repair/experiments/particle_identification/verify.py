@@ -10,8 +10,10 @@ HERE = Path(__file__).resolve().parent
 READERS = (
     "charge/read.py",
     "charge/vacancy_motion/read.py",
+    "charge/vacancy_motion/signed/read.py",
     "charge/buried_target/read.py",
     "charge/flux_phase/read.py",
+    "charge/flux_phase/moment.py",
     "charge/electric_parity.py",
     "joint/scale.py",
     "joint/weak_weights/central.py",
@@ -111,6 +113,7 @@ READERS = (
 ACQUISITIONS = (
     "charge/ternary.py",
     "charge/vacancy_motion/acquire.py",
+    "charge/vacancy_motion/signed/acquire.py",
     "charge/buried_target/acquire.py",
     "joint/junction/acquisition.py",
     "joint/junction/probe/acquisition.py",

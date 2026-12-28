@@ -1,0 +1,7 @@
+# Can the priced shortage carry a fixed local sign?
+
+**1, 2a and 2b.** Rotate the previous course one ring site. In order the three regular stops A, B and C have stock coefficients −1, +1 and −1 on the established ternary meter. The terminal D is the exterior neighbour of the last intervening station. Freeze all hands across the two arms. Reverse no sign convention. The shortage arm has one fewer resident at A. In both arms independent donors at A, B and C provide the same three pulses and B, C and D are initially vacant.
+
+At the opening and each clearance, use disposable copies of the retained bank to read all 85 reporters' first paid sides and local stock prices throughout the course. Reconstruct the combined stock and ready-door charge at each reporter. Compare shortage minus reference at the current work target alone, on that target and its three neighbours, and on the remaining stations. Independently propagate the signed difference by counting both ends of each scientific payment. Use the same measurement when the reference has a compensating vacancy at the distant station 32674318, which shares A's coefficient.
+
+At each of the four stops on a separate copy, give the local donor a single grant. At D use fresh station 32670723, prepared from the start. Read who receives the probe and whether the target immediately pays a working observer. Stop before a third payment. Interrogate the two receiving priorities and two physical collar widths (5 and 9). Keep the individual response at B, C and D distinct from the sign of the global inventory.
