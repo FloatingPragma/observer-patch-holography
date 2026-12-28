@@ -1,0 +1,18 @@
+"""Replay the price comparisons and transport bound with the standard library."""
+
+from pathlib import Path
+import subprocess
+import sys
+
+import pytest
+
+JOINT = Path(__file__).parent / "experiments/particle_identification/joint"
+
+
+@pytest.mark.parametrize("reader", [
+    "junction/transport/all_lengths.py",
+    "junction/transport/handoff/readback.py",
+    "rest_transfer/read.py",
+])
+def test_transport(reader):
+    subprocess.run([sys.executable, "-IBS", str(JOINT / reader)], check=True)

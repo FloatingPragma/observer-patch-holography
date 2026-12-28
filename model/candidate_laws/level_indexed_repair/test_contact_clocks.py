@@ -12,6 +12,7 @@ from .experiments.collective_current.flight_clocks.contact_clocks import (
     score,
 )
 from .experiments.collective_current.flight_clocks.contact_clocks.storage import check
+from .experiments.collective_current.flight_clocks.contact_clocks.storage.balance import read
 
 
 def test_recomputed_forecast_and_held_receipts():
@@ -91,6 +92,27 @@ def test_an_independent_listener_dates_the_contrast():
 
 def test_free_capture_and_tied_readings():
     assert check.check() == {"free": 72, "tied_pairs": 6}
+
+
+def test_storage_against_separate_returns():
+    sizes, _, calls, controls = read.audit()
+    assert sum(sizes[g] for g in ("single", "corners", "marked")) == 22932
+    assert [calls["marked", k] for k in range(5)] == [8, 16, 24, 16, 8]
+    assert controls["blank", 4] == 72
+
+
+def test_no_tail_is_needed_for_the_two_returns():
+    roles = {u: u for u in (7, 29, 33)}
+
+    def prefix():
+        yield (33, 8)
+        yield None
+        yield (29, 1)
+        yield (7, 2)
+        yield None
+        raise AssertionError("Reader used a later entry")
+
+    assert read.two_references(roles, prefix()) == 3
 
 
 def test_hidden_modular_pointer():
