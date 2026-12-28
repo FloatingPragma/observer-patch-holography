@@ -25,3 +25,5 @@ This gives a target for the quantum team. Can one local source and detector coup
 From this directory run `python3 -I -B check.py` to verify the archived result and `python3 -I -B face.py` to check the two filters. Both use only the Python standard library and the public archive's endpoint reader.
 
 A further calculation imposes all sixty proper turns and tests whether three spatial orientations can be three different invariant masses. The ordered-pair certificate and the uniformly rotated mass-analyzer prediction are in [Could the three charged leptons be the three directions of one port band?](TURNS.md).
+
+Ada and Bea can [rule out three steady lines](lines/README.md) on held windows of a mounted optical signal. A separate finite test counts three visible modes or bounds an extra mode’s strength once their own rest-spectrum autocorrelations meet the stated positivity, timing and coverage conditions.
