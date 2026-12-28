@@ -16,6 +16,12 @@ proper time and finding the final law remain open.
 
 ## 1 · What is timed
 
+The [two-arm detector](echo/README.md) applies this calibration to a
+single travelling unit. A second unit on another arm lets 0 read
+one, two or three return intervals from its first receipt. On busy
+openings a [three-phase reader](echo/PHASE.md) recovers the calibrated
+interval on every side reached by its pulse.
+
 The openings supply two or more units to each working station. No further
 grant enters. Group consecutive incoming tickets in one book into an
 intake. Since every station retains at least one unit, any intake forces
