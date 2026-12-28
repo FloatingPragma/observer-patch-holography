@@ -159,7 +159,7 @@ Alice and Bob agree about the table because there is a change, from her channel 
 
 That is the same operation as the paper square, where the eight moves leave the center alone. It is the same operation as chapter four's overlaps, where the translations between records leave the shared content alone. It is the operation physics has been running since the 1830s, and each time it has been run, something everybody had taken for a property of the world has turned out to be a property of the description, and has been subtracted.
 
-The table Alice and Bob share is what survives their comparison. The room it stands in, and the space around the room, are the best account they can give of everything that survives all of their comparisons together. Later chapters show how much of that account can be derived from records, and that is the sense in which this book calls space a meaning that observers give to the records they agree on.
+The table Alice and Bob share is what survives their comparison. The room it stands in, and the space around the room, are the best account they can give of everything that survives all of their comparisons together. Later chapters derive that account from records, and that is the sense in which this book calls space a meaning that observers give to the records they agree on.
 
 There is a question left over, and Alice and Bob cannot answer it between them.
 
