@@ -1,0 +1,161 @@
+{
+  "allSchedules": {
+    "0/1/2": "111/011/001",
+    "0/12": "111/011/011",
+    "0/2/1": "111/010/011",
+    "01/2": "111/111/001",
+    "012": "111/111/111",
+    "02/1": "111/010/111",
+    "1/0/2": "100/111/001",
+    "1/02": "100/111/001",
+    "1/2/0": "100/111/001",
+    "12/0": "100/111/111",
+    "2/0/1": "100/010/111",
+    "2/01": "100/010/111",
+    "2/1/0": "100/010/111"
+  },
+  "controls": {
+    "0": {
+      "captures": [],
+      "hubFirstIssueCredit": null,
+      "parentOriginalAtTraps": 0,
+      "sourceReachability": [
+        "000",
+        "000",
+        "000"
+      ],
+      "width": 0
+    },
+    "1": {
+      "captures": [
+        0
+      ],
+      "hubFirstIssueCredit": 1,
+      "parentOriginalAtTraps": 1,
+      "sourceReachability": [
+        "100",
+        "000",
+        "000"
+      ],
+      "width": 1
+    },
+    "6": {
+      "captures": [
+        1,
+        2
+      ],
+      "hubFirstIssueCredit": 2,
+      "parentOriginalAtTraps": 0,
+      "sourceReachability": [
+        "000",
+        "011",
+        "011"
+      ],
+      "width": 2
+    },
+    "7": {
+      "captures": [
+        0,
+        1,
+        2
+      ],
+      "hubFirstIssueCredit": 3,
+      "parentOriginalAtTraps": 3,
+      "sourceReachability": [
+        "111",
+        "111",
+        "111"
+      ],
+      "width": 3
+    },
+    "helpersFirst": {
+      "captures": [
+        0,
+        1,
+        2
+      ],
+      "hubFirstIssueCredit": 2,
+      "parentOriginalAtTraps": 0,
+      "sourceReachability": [
+        "100",
+        "111",
+        "111"
+      ],
+      "width": 3
+    },
+    "parentFirst": {
+      "captures": [
+        0,
+        1,
+        2
+      ],
+      "hubFirstIssueCredit": 1,
+      "parentOriginalAtTraps": 3,
+      "sourceReachability": [
+        "111",
+        "011",
+        "011"
+      ],
+      "width": 3
+    }
+  },
+  "equivalenceClasses": [
+    [
+      "0/1/2"
+    ],
+    [
+      "0/12"
+    ],
+    [
+      "0/2/1"
+    ],
+    [
+      "01/2"
+    ],
+    [
+      "012"
+    ],
+    [
+      "02/1"
+    ],
+    [
+      "1/0/2",
+      "1/02",
+      "1/2/0"
+    ],
+    [
+      "12/0"
+    ],
+    [
+      "2/0/1",
+      "2/01",
+      "2/1/0"
+    ]
+  ],
+  "example": {
+    "hub": 1841,
+    "inputs": [
+      335,
+      1845,
+      1801
+    ],
+    "relays": [
+      328,
+      1846,
+      1888
+    ],
+    "tasks": [
+      272,
+      332,
+      1890
+    ],
+    "traps": [
+      369,
+      1843,
+      1895
+    ]
+  },
+  "heldAdditionalSchedules": 10,
+  "mountings": 12,
+  "threeSourceSchedules": 13
+}
