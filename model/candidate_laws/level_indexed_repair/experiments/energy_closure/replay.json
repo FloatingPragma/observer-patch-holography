@@ -4,10 +4,11 @@
   "rows": [
     "OW-02",
     "OW-03",
-    "OW-30"
+    "OW-30",
+    "OW-31"
   ],
   "preparation": "Use the original charged radial chamber on the six-station bounded Level 202 circuit. Repeat the same bound-mode preparation for each grating pulse, signed energy reading and radial population reading.",
-  "scope": "The transport is native. The prepared radial mode, kinetic operator, probability meter and its dwell and phase reference are supplied. The trials compare work and transport on that mode. The free unit’s rest energy, clock and dispersion remain open.",
+  "scope": "The transport is native. The prepared radial mode, kinetic operator, probability meter and its dwell and phase reference are supplied. The optical comparison also supplies a dipole, output channels and a quadrature meter. The free unit’s rest energy, clock and dispersion remain open.",
   "frames": [
     {
       "label": "Calibrate with two earlier kicks",
@@ -111,6 +112,31 @@
         {
           "label": "Old zero-kick energy",
           "value": "-0.124 to -0.118"
+        }
+      ]
+    },
+    {
+      "label": "Predict a sign change from two unresolved readings",
+      "substrate": "Reprepare the same radial populations with alternating signs. Read the two optical outputs separately and together on the mounted chamber.",
+      "observer": "Ada (0) and Bea (5)",
+      "clock": "Final held word at Ada credit 27,253 and Bea credit 55,218",
+      "reading": "The total switches sign. Raising the d output energy breaks both absolute forecasts. Their difference still agrees with the old work and two unresolved calibrations.",
+      "values": [
+        {
+          "label": "Bound total",
+          "value": "0.498 to 0.501"
+        },
+        {
+          "label": "Alternating total",
+          "value": "-0.101 to -0.098"
+        },
+        {
+          "label": "Forecast difference",
+          "value": "0.595 to 0.605"
+        },
+        {
+          "label": "Difference after detuning",
+          "value": "0.597 to 0.602"
         }
       ]
     }

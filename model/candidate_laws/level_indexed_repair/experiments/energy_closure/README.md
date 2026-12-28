@@ -1,6 +1,6 @@
 # Can two work readings predict which way a prepared wave moves?
 
-**On the original charged chamber, two earlier work readings predicted a reversal at two independent radial counters.** With the grating set to 8, population initially flowed outward through both counters. At setting 64 it flowed inward. The forecast for the signed ratio was **−1.594 to −1.564**. Ada and Bea independently decoded **−1.590 to −1.562** at cut 32 and **−1.586 to −1.572** at cut 64. A second energy measurement on the very same preparation gave work **423.259 to 423.269**. A free relativistic momentum mixture could account for the three earlier works on this original preparation. With the same mixture and an additive impulse, its new reading had to be **at least 838.744**. [Registered comparison](PLAN.md) · [Forecast from the old books](forecast.json) · [New readings and controls](readings.json) · [Five observer comparisons](replay.json) · [Play the experiment in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=energy-closure)
+**On the original charged chamber, two earlier work readings predicted a reversal at two independent radial counters.** With the grating set to 8, population initially flowed outward through both counters. At setting 64 it flowed inward. The forecast for the signed ratio was **−1.594 to −1.564**. Ada and Bea independently decoded **−1.590 to −1.562** at cut 32 and **−1.586 to −1.572** at cut 64. A second energy measurement on the very same preparation gave work **423.259 to 423.269**. A free relativistic momentum mixture could account for the three earlier works on this original preparation. With the same mixture and an additive impulse, its new reading had to be **at least 838.744**. [Registered comparison](PLAN.md) · [Forecast from the old books](forecast.json) · [New readings and controls](readings.json) · [Six observer comparisons](replay.json) · [Play the experiment in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=energy-closure)
 
 ## What did Ada and Bea actually read?
 
@@ -42,3 +42,5 @@ python3 -B check.py
 python3 -B acquire.py
 python3 -B cards.py
 ```
+
+Two unresolved optical calibrations and the old work readings also predict the separate s and d responses, including a reversal of the total at fixed initial radial density. The predicted difference survives a change in the output energy that breaks the two absolute forecasts. [Optical test and its controls](optical_sum/README.md)

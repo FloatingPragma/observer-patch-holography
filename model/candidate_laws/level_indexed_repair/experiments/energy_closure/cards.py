@@ -4,9 +4,12 @@ import argparse
 from decimal import Decimal, ROUND_FLOOR, ROUND_CEILING
 import json
 from pathlib import Path
-from check import inspect
+import sys
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+from check import inspect
+from optical_sum.readout import inspect as inspect_optics
 
 
 def interval(bounds, places=3):
@@ -30,14 +33,16 @@ def cards():
     d = inspect(json.loads((HERE / "books.json").read_bytes()))
     orig = d["arms"]["original"]
     alt = d["arms"]["alternating"]
+    optics = inspect_optics(json.loads((HERE / "optical_sum/books.json").read_bytes()))
+    contrast = optics["totalContrast"]
     f = d["forecast"]
     assert min(f["predictedCurrentRatio"]) < 0
     return dict(
         id="energy-closure",
         title="Can two work readings predict which way the wave moves?",
-        rows=["OW-02", "OW-03", "OW-30"],
+        rows=["OW-02", "OW-03", "OW-30", "OW-31"],
         preparation="Use the original charged radial chamber on the six-station bounded Level 202 circuit. Repeat the same bound-mode preparation for each grating pulse, signed energy reading and radial population reading.",
-        scope="The transport is native. The prepared radial mode, kinetic operator, probability meter and its dwell and phase reference are supplied. The trials compare work and transport on that mode. The free unit’s rest energy, clock and dispersion remain open.",
+        scope="The transport is native. The prepared radial mode, kinetic operator, probability meter and its dwell and phase reference are supplied. The optical comparison also supplies a dipole, output channels and a quadrature meter. The free unit’s rest energy, clock and dispersion remain open.",
         frames=[
             frame(
                 "Calibrate with two earlier kicks",
@@ -117,6 +122,25 @@ def cards():
                     ("Unchanged population words per observer", 16),
                     ("Measured energy shift", interval(d["referenceShift"])),
                     ("Old zero-kick energy", interval(orig["zero"])),
+                ],
+            ),
+            frame(
+                "Predict a sign change from two unresolved readings",
+                "Reprepare the same radial populations with alternating signs. Read the two optical outputs separately and together on the mounted chamber.",
+                "Ada (0) and Bea (5)",
+                "Final held word at Ada credit 27,253 and Bea credit 55,218",
+                "The total switches sign. Raising the d output energy breaks both absolute forecasts. Their difference still agrees with the old work and two unresolved calibrations.",
+                [
+                    ("Bound total", interval(optics["arms"]["bound"]["observed"][2])),
+                    (
+                        "Alternating total",
+                        interval(optics["arms"]["staggered"]["observed"][2]),
+                    ),
+                    ("Forecast difference", interval(contrast["forecast"])),
+                    (
+                        "Difference after detuning",
+                        interval(contrast["observed"]["detuned"]),
+                    ),
                 ],
             ),
         ],
