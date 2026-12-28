@@ -1,0 +1,33 @@
+# How much must two observers share to recover their regional records?
+
+On three bounded Level 202 openings, observers 15 and 30 can exchange **one bit from each region** and recover the joint distribution of the two measured funding counts from either side. The same two bits leave some features of the fuller journals unpredictable. On opening 1501, forwarding one more measured bit from observer 4 suffices. On openings 1499 and 1500, the observers need four bits in total. These are exact minima for the common alphabet on this sixteen-placement menu, with one decoder that works on both source preparations. [Paid exchanges](books.json.gz) · [Rank certificates and recovery errors](readings.json)
+
+| Records to recover | Opening | Smallest number of common symbols | Common report that attains it |
+|---|---:|---:|---|
+| Two regional counts | All three | 4 | Each region’s even/odd count |
+| Five-home and eighteen-home compact source journals | 1499 and 1500 | 16 | Both parities and the local admissions at 4 and 0 |
+| Same regional journals | 1501 | 8 | Both parities and the local admission at 4 |
+
+**2a and 2b.** Each operator works from the payments on its own ledger, through the original source clearance. At each of the four candidate donors, issued minus received minus three counts its admitted source grant. The mounted instrument aggregates bits through a tree of ordinary payments in each region. Both roots meet at their existing door. In a locally marked window one payment in a direction reports zero, two report one. Each root can read both directions. The first window reports each region's parity. The second forwards the enrolled witness bits. Responses with both witness inputs clamped to zero provide the two-bit control. The same 278 units fund every two-window continuation, and the schedule and encodings are supplied. [Protocol](PLAN.md) · [Native acquisition](acquire_code.py)
+
+### What recovery means here
+
+Denote the two regional readings by X and Y and the new shared report by C. Preserve the actual measured marginal (X,C), then use a fixed random decoder that sees only C to fill in Y. The reconstructed joint distribution must equal the measured (X,Y,C) distribution. Test the other direction by keeping (Y,C). This criterion concerns a distribution. It can leave several individual past histories compatible with a reading. The two local sampling kernels are mathematical reconstructions; the tickets actually carry the code.
+
+For the count measurement each of X and Y takes values 0, 1 and 2 with probabilities ¼, ½ and ¼. On a source setting with sign s equal to +1 for equal parities and −1 otherwise, the laboratory uses probability (1+ts)/16. For all −1<t<1 the same decoder works. Given a region's odd bit its count is 1. Given its even bit sample 0 or 2 with equal probabilities. The measured counts are conditionally independent given the two bits. Sending only B's parity still permits recovery of B given A, across both biases. In the opposite direction the decoder calibrated at −½ errs by ½ in total variation at +½. Sending only the parity of the sum gives error ½ in both directions. A common answer can be perfectly accurate and still fail the recovery test. [Bilateral records of the earlier summed-parity display](../README.md)
+
+### Why even a randomized report cannot use a smaller alphabet
+
+Fix the apparatus, including the conditional distribution of C at each source placement. It gets no preparation-bias input. For two different source biases −½ and +½, every nonzero joint cell (x,y,c) has likelihood ratio 3 or ⅓ according to the parity of x and y. This holds also for the compact source journals, since each region can read its own parity. The reader checks that property before forming its matrices.
+
+If both recovery directions are exact at both references, the conditional joint distribution at each c factors into a fixed left distribution times a fixed right distribution. Marginalizing either recovery equation gives the corresponding fixed conditional marginal. Thus the likelihood ratio throughout the support at c equals the ratio of its two symbol probabilities. Each symbol has one sign. A product distribution has rectangular support. Holding one coordinate fixed while varying the other shows that every row in this rectangle has the same local parity, and so does every column. One symbol therefore belongs to just one of the four parity pairs.
+
+Within each parity pair the observed two-way frequency matrix is a sum of one rank-one nonnegative matrix per available symbol. Its ordinary rational rank gives a lower bound on that number. Summing over the four disjoint parity pairs gives the stated lower bound for *any* fixed encoder; a rank lower bound alone need not be attainable in general. The rank in each block is one for counts, four for the first two full-journal openings, and two for the last. The native codes above attain each sum. Within a parity block the relative frequencies of all settings are fixed for every interior bias, so the same attaining decoders transfer throughout that interval.
+
+At +½ after calibration at −½, the parity-pair decoder for the full journals has total variation error ¾, ¾ and ⅜ across the three openings in either direction. Adding observer 4 reduces these to ½, ½ and zero. The observer-0 witness removes the remaining error. These reported errors are for the measured conditional resampling kernels. The alphabet lower bounds concern exact recovery.
+
+### What this determines about gravity
+
+The finite gravity theorem turns a vanishing *physical collar recovery defect* into zero anomalous stress for that remainder. A positive upper bound on stress gives no lower bound on attraction. Here exact recovery is established for classical compact source journals at the registered funding distribution. Applying the gravity theorem requires identifying the physical collar algebra, the physical recovery norm and the energy bound on that same region. A finer algebra could retain a defect after the funding counts have recovered exactly. A change to the funded report can also change physical work. This supplies a controlled test of a proposed source together with a way to switch its registered recovery defect off. A normalized prediction for galactic motion and lensing is still open. [Finite stress implication](../../../../../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean) · [Gravity criteria](../../../../../../../openwave/GRAVITY.md)
+
+Run `python3 -ISB read_recovery.py` for the exact arithmetic and tickets. Run `python3 -IB acquire_code.py` with NumPy and a C compiler for the native acquisition.
