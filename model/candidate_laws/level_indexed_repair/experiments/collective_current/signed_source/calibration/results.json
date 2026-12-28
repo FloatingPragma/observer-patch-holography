@@ -1,0 +1,4410 @@
+{
+  "outlets": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "calibration": {
+    "rank": 4,
+    "integerNullBasis": [
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "minimumRankCertificate": [
+      {
+        "seed": 1901,
+        "donor": 4,
+        "sites": {
+          "mL": 32,
+          "pL": 36,
+          "mR": 32,
+          "pR": 33
+        },
+        "equation": [
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "seed": 1901,
+        "donor": 7,
+        "sites": {
+          "mL": 33,
+          "pL": 36,
+          "mR": 33,
+          "pR": 32
+        },
+        "equation": [
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "seed": 1901,
+        "donor": 11,
+        "sites": {
+          "mL": 36,
+          "pL": 34,
+          "mR": 32,
+          "pR": 36
+        },
+        "equation": [
+          1,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "seed": 1901,
+        "donor": 37,
+        "sites": {
+          "mL": 32,
+          "pL": 37,
+          "mR": 32,
+          "pR": 36
+        },
+        "equation": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          -1
+        ]
+      }
+    ],
+    "sameMissing": 25,
+    "equalScoreComponents": [
+      [
+        32,
+        33,
+        34,
+        36,
+        37
+      ],
+      [
+        35
+      ]
+    ],
+    "minimumForest": [
+      {
+        "seed": 1901,
+        "donor": 4,
+        "sameMissing": 32,
+        "added": [
+          36,
+          33
+        ]
+      },
+      {
+        "seed": 1901,
+        "donor": 7,
+        "sameMissing": 33,
+        "added": [
+          36,
+          32
+        ]
+      },
+      {
+        "seed": 1901,
+        "donor": 28,
+        "sameMissing": 36,
+        "added": [
+          34,
+          32
+        ]
+      },
+      {
+        "seed": 1901,
+        "donor": 37,
+        "sameMissing": 32,
+        "added": [
+          37,
+          36
+        ]
+      }
+    ],
+    "admissibleWeakOrders": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  "held": {
+    "rank": 4,
+    "integerNullBasis": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "minimumRankCertificate": [
+      {
+        "seed": 1879,
+        "donor": 0,
+        "sites": {
+          "mL": 35,
+          "pL": 32,
+          "mR": 34,
+          "pR": 35
+        },
+        "equation": [
+          -1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "seed": 1879,
+        "donor": 16,
+        "sites": {
+          "mL": 35,
+          "pL": 36,
+          "mR": 34,
+          "pR": 36
+        },
+        "equation": [
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0
+        ]
+      },
+      {
+        "seed": 1879,
+        "donor": 24,
+        "sites": {
+          "mL": 35,
+          "pL": 36,
+          "mR": 35,
+          "pR": 34
+        },
+        "equation": [
+          0,
+          0,
+          1,
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "seed": 1879,
+        "donor": 26,
+        "sites": {
+          "mL": 32,
+          "pL": 37,
+          "mR": 35,
+          "pR": 34
+        },
+        "equation": [
+          -1,
+          0,
+          1,
+          1,
+          0,
+          -1
+        ]
+      }
+    ],
+    "sameMissing": 16,
+    "equalScoreComponents": [
+      [
+        32,
+        34,
+        35,
+        36
+      ],
+      [
+        33
+      ],
+      [
+        37
+      ]
+    ],
+    "minimumForest": [
+      {
+        "seed": 1879,
+        "donor": 2,
+        "sameMissing": 35,
+        "added": [
+          32,
+          34
+        ]
+      },
+      {
+        "seed": 1879,
+        "donor": 24,
+        "sameMissing": 35,
+        "added": [
+          36,
+          34
+        ]
+      },
+      {
+        "seed": 1879,
+        "donor": 36,
+        "sameMissing": 36,
+        "added": [
+          35,
+          34
+        ]
+      }
+    ],
+    "admissibleWeakOrders": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "combined": {
+    "rank": 5,
+    "integerNullBasis": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "minimumRankCertificate": [
+      {
+        "seed": 1901,
+        "donor": 4,
+        "sites": {
+          "mL": 32,
+          "pL": 36,
+          "mR": 32,
+          "pR": 33
+        },
+        "equation": [
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "seed": 1901,
+        "donor": 7,
+        "sites": {
+          "mL": 33,
+          "pL": 36,
+          "mR": 33,
+          "pR": 32
+        },
+        "equation": [
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "seed": 1901,
+        "donor": 11,
+        "sites": {
+          "mL": 36,
+          "pL": 34,
+          "mR": 32,
+          "pR": 36
+        },
+        "equation": [
+          1,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "seed": 1901,
+        "donor": 37,
+        "sites": {
+          "mL": 32,
+          "pL": 37,
+          "mR": 32,
+          "pR": 36
+        },
+        "equation": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          -1
+        ]
+      },
+      {
+        "seed": 1879,
+        "donor": 16,
+        "sites": {
+          "mL": 35,
+          "pL": 36,
+          "mR": 34,
+          "pR": 36
+        },
+        "equation": [
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0
+        ]
+      }
+    ],
+    "sameMissing": 41,
+    "equalScoreComponents": [
+      [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ]
+    ],
+    "minimumForest": [
+      {
+        "seed": 1901,
+        "donor": 4,
+        "sameMissing": 32,
+        "added": [
+          36,
+          33
+        ]
+      },
+      {
+        "seed": 1901,
+        "donor": 7,
+        "sameMissing": 33,
+        "added": [
+          36,
+          32
+        ]
+      },
+      {
+        "seed": 1901,
+        "donor": 28,
+        "sameMissing": 36,
+        "added": [
+          34,
+          32
+        ]
+      },
+      {
+        "seed": 1901,
+        "donor": 37,
+        "sameMissing": 32,
+        "added": [
+          37,
+          36
+        ]
+      },
+      {
+        "seed": 1879,
+        "donor": 36,
+        "sameMissing": 36,
+        "added": [
+          35,
+          34
+        ]
+      }
+    ],
+    "admissibleWeakOrders": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "heldForecasts": [
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 0,
+      "actualAddedShift": 1,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 1,
+      "actualAddedShift": -1,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 2,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 3,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 4,
+      "actualAddedShift": -1,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 5,
+      "actualAddedShift": 1,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 6,
+      "actualAddedShift": -1,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 7,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 8,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 9,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 10,
+      "actualAddedShift": 1,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 11,
+      "actualAddedShift": 1,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 12,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 13,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 14,
+      "actualAddedShift": 1,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 15,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 16,
+      "actualAddedShift": 0,
+      "passes": false
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 17,
+      "actualAddedShift": -1,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 18,
+      "actualAddedShift": 1,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 19,
+      "actualAddedShift": 1,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 20,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 21,
+      "actualAddedShift": -1,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 22,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 23,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 24,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 25,
+      "actualAddedShift": -1,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 26,
+      "actualAddedShift": 0,
+      "passes": false
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 27,
+      "actualAddedShift": -1,
+      "passes": false
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 28,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 29,
+      "actualAddedShift": 1,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 30,
+      "actualAddedShift": 0,
+      "passes": false
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 31,
+      "actualAddedShift": 1,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 32,
+      "actualAddedShift": 0,
+      "passes": false
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 33,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 34,
+      "actualAddedShift": 1,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 35,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 36,
+      "actualAddedShift": -1,
+      "passes": false
+    },
+    {
+      "scores": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "donor": 37,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 0,
+      "actualAddedShift": -1,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 1,
+      "actualAddedShift": 1,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 2,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 3,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 4,
+      "actualAddedShift": 1,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 5,
+      "actualAddedShift": -1,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 6,
+      "actualAddedShift": 1,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 7,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 8,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 9,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 10,
+      "actualAddedShift": -1,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 11,
+      "actualAddedShift": -1,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 12,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 13,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 14,
+      "actualAddedShift": -1,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 15,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 16,
+      "actualAddedShift": 0,
+      "passes": false
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 17,
+      "actualAddedShift": 1,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 18,
+      "actualAddedShift": -1,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 19,
+      "actualAddedShift": -1,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 20,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 21,
+      "actualAddedShift": 1,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 22,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 23,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 24,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 25,
+      "actualAddedShift": 1,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 26,
+      "actualAddedShift": 0,
+      "passes": false
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 27,
+      "actualAddedShift": 1,
+      "passes": false
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 28,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 29,
+      "actualAddedShift": -1,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 30,
+      "actualAddedShift": 0,
+      "passes": false
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 31,
+      "actualAddedShift": -1,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 32,
+      "actualAddedShift": 0,
+      "passes": false
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 33,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 34,
+      "actualAddedShift": -1,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 35,
+      "actualAddedShift": 0,
+      "passes": true
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 36,
+      "actualAddedShift": 1,
+      "passes": false
+    },
+    {
+      "scores": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "donor": 37,
+      "actualAddedShift": 0,
+      "passes": true
+    }
+  ],
+  "publishedDonor8FixedScoreCheck": [
+    [
+      2,
+      -1
+    ],
+    [
+      0,
+      -1
+    ]
+  ],
+  "rows": [
+    {
+      "seed": 1901,
+      "donor": 0,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 1,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 68,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 68,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 2,
+      "endpoints": {
+        "mL": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 68,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 68,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 3,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 4,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 68,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 5,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 6,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 7,
+      "endpoints": {
+        "mL": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 68,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 68,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 8,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 68,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 9,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 10,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 68,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 11,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 68,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 12,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 13,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 68,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 14,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 68,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 15,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 16,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 17,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 18,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 19,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 20,
+      "endpoints": {
+        "mL": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 68,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 68,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 21,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 22,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 23,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 68,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 68,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 24,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 25,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 26,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 27,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 28,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 68,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 29,
+      "endpoints": {
+        "mL": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 68,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 68,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 30,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 31,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 32,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 136,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 25,
+          "entry": 141,
+          "credit": 68,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 136,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 25,
+          "entry": 141,
+          "credit": 68,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 33,
+      "endpoints": {
+        "mL": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 138,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 138,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 34,
+      "endpoints": {
+        "mL": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 138,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 138,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 35,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 36,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 136,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 25,
+          "entry": 141,
+          "credit": 68,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 136,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 25,
+          "entry": 141,
+          "credit": 68,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "donor": 37,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 37,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 0,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 1,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 2,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 3,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 4,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 5,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 6,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 7,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 8,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 9,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 10,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 11,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 12,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 13,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 14,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 15,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 16,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 17,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 18,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 19,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 20,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 21,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 22,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 23,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 141,
+          "credit": 69,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 24,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 25,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 26,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 37,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 27,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 28,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 29,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 30,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 37,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 37,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 31,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 32,
+      "endpoints": {
+        "mL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 132,
+          "credit": 64,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 33,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 135,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 33,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 135,
+          "credit": 65,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 34,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 139,
+          "credit": 67,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 134,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 35,
+      "endpoints": {
+        "mL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 132,
+          "credit": 64,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 132,
+          "credit": 64,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 36,
+      "endpoints": {
+        "mL": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 136,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 136,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        }
+      }
+    },
+    {
+      "seed": 1879,
+      "donor": 37,
+      "endpoints": {
+        "mL": {
+          "site": 37,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 136,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pL": {
+          "site": 32,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "rawWord": 249
+        },
+        "mR": {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "rawWord": 249
+        },
+        "pR": {
+          "site": 37,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 135,
+          "credit": 65,
+          "rawWord": 249
+        }
+      }
+    }
+  ]
+}
