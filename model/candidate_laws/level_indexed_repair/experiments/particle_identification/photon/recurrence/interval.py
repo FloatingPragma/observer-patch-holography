@@ -10,16 +10,15 @@ HERE = Path(__file__).resolve().parent
 run = runpy.run_path(str(HERE / "acquire.py"))["run"]
 
 
-def acquire():
+def acquire(held):
     shots = {}
-    for sample, lengths in (
-        ("first", (0, 4, 6, 8, 10)),
-        ("fourth", (0, 54, 56, 58, 60, 62, 64)),
-    ):
+    early = (0, 4, 6, 8) if held else (0, 4, 6, 8, 10)
+    late = (0, 54, 56, 58, 60, 62) if held else (0, 54, 56, 58, 60, 62, 64)
+    for sample, lengths in (("first", early), ("fourth", late)):
         for side in (0, 1):
             for length in lengths:
                 for reverse in (0, 1):
-                    args = side, 1, length, 0, 1765, sample == "first", reverse
+                    args = side, 1, length, 0, 1765, sample == "first", reverse, held
                     result = run(12, *args)
                     assert result == run(13, *args)
                     books, doors, reports = result
@@ -34,11 +33,13 @@ def acquire():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true")
+    parser.add_argument("--held", action="store_true", help="use the held source guide")
     args = parser.parse_args()
-    encoded = json.dumps(acquire(), sort_keys=True, separators=(",", ":")).encode()
-    path = HERE / "interval.json.gz"
+    shots = acquire(args.held)
+    encoded = json.dumps(shots, sort_keys=True, separators=(",", ":")).encode()
+    path = HERE / ("held.json.gz" if args.held else "interval.json.gz")
     if args.record:
         with path.open("xb") as stream:
             stream.write(gzip.compress(encoded, mtime=0))
     assert gzip.decompress(path.read_bytes()) == encoded
-    print("48 sampling and priority conditions reproduced on both collars.")
+    print(f"{len(shots)} sampling and priority conditions reproduced on both collars.")

@@ -82,11 +82,24 @@ PILOT = (
 LENGTHS = (54, 58, 60, 64)
 
 
-def run(radius, side, signal, length, local, reader, early=False, reverse_gate=False):
+def run(
+    radius,
+    side,
+    signal,
+    length,
+    local,
+    reader,
+    early=False,
+    reverse_gate=False,
+    held=False,
+):
     mesh, physical, near = mounted(radius, "primary", 42, reader, CLOCK)
     stock, hand = mesh.stock.copy(), mesh.hand.copy()
     stock[physical[GATE]] = local
     stock[physical[PAYEE]] = 0
+    if held:
+        for u, adjustment in ((1714, 2), (1719, 1)):
+            hand[physical[u]] = (hand[physical[u]] + adjustment) % 3
     hand[physical[SOURCE]] = side
     hand[physical[GATE]] = near[GATE].index(PAYEE)
     if early:

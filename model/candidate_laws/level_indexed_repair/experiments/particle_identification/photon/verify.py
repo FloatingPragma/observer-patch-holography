@@ -58,6 +58,7 @@ ACQUISITIONS = (
     ("routing/acquisition.py",),
     ("recurrence/acquire.py",),
     ("recurrence/interval.py",),
+    ("recurrence/interval.py", "--held"),
     ("encounter/acquire.py",),
     ("direction/run.py",),
     ("direction/analyzer.py",),

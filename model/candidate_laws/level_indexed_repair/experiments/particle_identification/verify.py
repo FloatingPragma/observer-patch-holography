@@ -24,6 +24,7 @@ READERS = (
     "joint/frequency/clocks/check.py",
     "families/lines/read.py",
     "families/lines/moments.py",
+    "families/lines/identity/check.py",
     "families/lines/offsets/read.py",
     "families/lines/offsets/gaps.py",
     "charge/neighbourhood/check.py",

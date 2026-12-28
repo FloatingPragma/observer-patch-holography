@@ -14,17 +14,23 @@ SOURCE, CLOCK, GATE, PAYEE = 1357, 1712, 1765, 1674
 
 def main():
     packet = json.loads(gzip.decompress((HERE / "books.json.gz").read_bytes()))
-    arms = json.loads(gzip.decompress((HERE / "interval.json.gz").read_bytes()))
     reference = events(packet, packet["shots"]["0/0/64/0"])
     corridor = follow(reference, packet["pilot"][0])
+    for held, archive in ((False, "interval.json.gz"), (True, "held.json.gz")):
+        arms = json.loads(gzip.decompress((HERE / archive).read_bytes()))
+        check_samples(packet, arms, corridor, held)
+
+
+def check_samples(packet, arms, corridor, held):
     ties = {}
+    early = (4, 6, 8) if held else (4, 6, 8, 10)
+    late = (54, 56, 58, 60, 62) if held else (54, 56, 58, 60, 62, 64)
     for side in (0, 1):
-        original = events(packet, packet["shots"][f"{side}/1/0/0"])
+        original = events(packet, arms[f"fourth/{side}/0/0"])
+        if not held:
+            assert original == events(packet, packet["shots"][f"{side}/1/0/0"])
         original_route = follow(original, SOURCE)
-        for sample, lengths, mark in (
-            ("first", (4, 6, 8, 10), 1),
-            ("fourth", (54, 56, 58, 60, 62, 64), 4),
-        ):
+        for sample, lengths, mark in (("first", early, 1), ("fourth", late, 4)):
             solo_arm = arms[f"{sample}/{side}/0/0"]
             solo = events(packet, solo_arm)
             route = follow(solo, SOURCE)
@@ -72,19 +78,21 @@ def main():
                     assert first[0] == (1766 if length > len(route) - 1 else 1788)
             assert same_intake == [len(route) - 1]
             ties[side, sample] = same_intake[0]
-    assert ties == {
-        (0, "first"): 8,
-        (0, "fourth"): 62,
-        (1, "first"): 6,
-        (1, "fourth"): 56,
-    }
-    assert [Fraction(ties[i, "fourth"] - ties[i, "first"], 3) for i in (0, 1)] == [
-        18,
-        Fraction(50, 3),
-    ]
-    assert len(arms) == 48
-    print("First/fourth same-intake pilot lengths: 8/62 and 6/56.")
-    print("The three-return intervals differ by four pilot contacts on a linear scale.")
+    expected = ((6, 60), (6, 56)) if held else ((8, 62), (6, 56))
+    assert tuple((ties[i, "first"], ties[i, "fourth"]) for i in (0, 1)) == expected
+    if held:
+        first = ties[0, "first"]
+        assert first == ties[1, "first"] and ties[1, "fourth"] < 58 < ties[0, "fourth"]
+        assert len(arms) == 40
+        print("Held guide: first ties at 6 for both. The same length-58 pilot falls")
+        print("between the fourth receipts; ties are at 60 and 56.")
+    else:
+        assert [Fraction(last - first, 3) for first, last in expected] == [
+            18,
+            Fraction(50, 3),
+        ]
+        assert len(arms) == 48
+        print("Original guide: first/fourth ties at 8/62 and 6/56.")
 
 
 def decode(packet, arm):
