@@ -1,0 +1,58 @@
+"""Check all registered evidence, then optionally reacquire the native observations."""
+
+import argparse
+from hashlib import sha256
+from pathlib import Path
+import subprocess
+import sys
+
+HERE = Path(__file__).resolve().parent
+READERS = (
+    ("exchange/read.py",),
+    ("exchange/held.py",),
+    ("path_delay/score.py",),
+    ("routing/read.py",),
+    ("encounter/score.py",),
+    ("direction/score.py",),
+    ("polarization/score.py",),
+    ("capacity/score.py",),
+)
+ACQUISITIONS = (
+    ("exchange/pilot.py",),
+    ("exchange/acquire.py",),
+    ("exchange/held.py", "--acquire"),
+    ("path_delay/acquire.py",),
+    ("routing/design.py",),
+    ("routing/acquisition.py",),
+    ("encounter/acquire.py",),
+    ("direction/run.py",),
+    ("direction/analyzer.py",),
+    ("direction/whole_prefix.py",),
+    ("polarization/calibrate.py",),
+    ("polarization/readout.py",),
+    ("capacity/check.py",),
+)
+
+
+def run(jobs, python_args):
+    for script, *options in jobs:
+        print("Checking", script, *options, flush=True)
+        subprocess.run(
+            [sys.executable, *python_args, str(HERE / script), *options], check=True
+        )
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--native", action="store_true", help="also rerun the C-law acquisitions"
+    )
+    args = parser.parse_args()
+    for row in (HERE / "records.sha256").read_text().splitlines():
+        digest, filename = row.split("  ", 1)
+        if sha256((HERE / filename).read_bytes()).hexdigest() != digest:
+            raise ValueError(f"Changed registered record: {filename}")
+    run(READERS, ["-I", "-S", "-B"])
+    if args.native:
+        run(ACQUISITIONS, ["-B"])
+    print("Registered photon records verified.")

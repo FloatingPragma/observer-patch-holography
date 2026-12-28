@@ -1,0 +1,77 @@
+"""Replay the Level 202 particle comparisons and the Level 0 outlet control."""
+
+import argparse
+from pathlib import Path
+import subprocess
+import sys
+
+
+HERE = Path(__file__).resolve().parent
+READERS = (
+    "families/check.py",
+    "families/face.py",
+    "families/turns.py",
+    "families/flags/read.py",
+    "families/flags/spectrum.py",
+    "families/flags/label.py",
+    "families/flags/aliases.py",
+    "outlets/outlets.py",
+    "outlets/full/check.py",
+    "ordinary/independent/check.py",
+    "duration/check.py",
+    "duration/intervals.py",
+    "propagation/read.py",
+    "matter/spin/check.py",
+    "matter/lineage/check.py",
+)
+ACQUISITIONS = (
+    "ordinary/measure.py",
+    "ordinary/decoder.py",
+    "ordinary/signed.py",
+    "outlets/full/run.py",
+    "propagation/run.py",
+    "propagation/aperture.py",
+    "families/flags/acquire.py",
+)
+OPTIONAL_ACQUISITIONS = (
+    ("propagation/trap/check.py",),
+    ("propagation/marker_gates/check.py",),
+    ("matter/exchange/check.py",),
+    ("matter/exchange/saturation.py",),
+    ("matter/signed/motion/study.py",),
+    ("matter/signed/field/experiment.py",),
+    ("matter/signed/field/experiment.py", "--capped"),
+    ("matter/signed/field/paired.py",),
+)
+
+
+def replay(script, *options):
+    path = HERE / script
+    print("Checking", script, *options, flush=True)
+    process = subprocess.run(
+        [sys.executable, "-B", path.name, *options],
+        cwd=path.parent,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+        text=True,
+    )
+    if process.returncode:
+        sys.exit(process.stdout or f"{script} exited with status {process.returncode}")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--native", action="store_true", help="repeat all acquisitions")
+    native = parser.parse_args().native
+    for reader in READERS:
+        replay(reader)
+    # This small native replay also checks the held sixth passage against its archive.
+    replay("families/flags/repeat.py")
+    for job in OPTIONAL_ACQUISITIONS:
+        replay(*job, *(["--acquire"] if native else []))
+    if native:
+        for script in ACQUISITIONS:
+            replay(script)
+    for suite in ("energy/verify.py", "photon/verify.py"):
+        replay(suite, *(["--native"] if native else []))
+    print("Verified the particle identification experiments.")

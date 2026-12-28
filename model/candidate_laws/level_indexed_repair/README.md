@@ -2,6 +2,8 @@
 
 Level-indexed repair v0.1 is the reference repair law in RER. A station with more than one unit pays a neighbour through its next door and passes along the records it holds. The payer records the issue. The neighbour records the receipt, advances its own clock and can pass the information on. Their two entries identify the same payment. The local rule applies at every sphere level. [Specification and worked exchange](SPEC.md) · [Pseudocode, memory layout and concrete examples](DETAILS.md)
 
+The OPH papers use level-indexed repair as their reference law. The [particle register](experiments/particle_identification/README.md) records which species its observers can distinguish. [Repair laws in RER](../README.md)
+
 ## Settle a screen
 
 From the RER repository root, with Python 3.10 or later, NumPy and a C11 compiler available as `cc`, run
@@ -24,6 +26,7 @@ From this candidate directory, run `python3 -B verify.py` for the core checks. U
 | --- | --- |
 | [Two observers and one original](experiments/order/ack_readout/README.md) | Identify the payment that lets Ada acknowledge a page Bea received, and check which clock reading changes when a sender’s priority changes. |
 | [Bounded Level 202 observer trials](observer_trials/README.md) | Observer 0 receives the separate signal at credit 1954 and the original probe at 1955. In later continuations the two endpoints distinguish the source by the direction of 76 or 51 of 128 payments. |
+| [Particle identification on Level 202](experiments/particle_identification/README.md) | Follow a moving shortage, distinguish occupation from exchange, and test whether three measured spatial responses can explain the charged-lepton masses. The outlet audit traces station 21’s three exits to their exposures. |
 | [Whole-sphere recoil](experiments/recoil/README.md) | Change the incoming direction at a station while the subsequent probe follows the same route. Test which momentum assignments those paired records exclude. |
 | [Incident-port memory](experiments/port_memory/README.md) | All nine combinations of incident and ready door occur at Ada. Two candidate phase responses reproduce them and disagree on a coherent measurement. |
 | [A downstream detector](experiments/downstream/README.md) | Read the report that reaches a second station. Compare a funded receiver with a withheld grant and with preparations of equal parked parity. |

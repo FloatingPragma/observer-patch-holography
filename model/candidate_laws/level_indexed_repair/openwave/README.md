@@ -2,6 +2,8 @@
 
 In a freely released pair of preparations, Ada sees a detectable difference spread across 21 stations and return to one. On a separate mounted hydrogen experiment, Ada and Bea’s impulse measurements predict four optical bands and a spatial node test. The first result concerns stability of a response in the bare repair. The second depends on an installed binding operator. The five detailed comparisons give the preparations, observer clocks, controls and remaining premises. This is an experimental comparison with the benchmark. Only OpenWave awards its external grades. [Five measured comparisons](MEASUREMENTS.md) · [Evidence and submission standards](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md)
 
+The [particle experiments and their OpenWave comparisons](PARTICLE_MEASUREMENTS.md) follow individual payments, moving shortages and the products counted by a sealed outlet. Their controls distinguish several proposed photon, electron and family readings on this candidate law.
+
 ## How to read the comparisons
 
 Imagine that one effective physical model already predicts all the detector records. It would have to use the *same* electron, work scale, charge normalization and clock calibration wherever these recur. Now remove one borrowed input. Can the two observers still predict a reserved reading, with its losses, precision and arrival time on their own clocks? A test that succeeds for a prepared apparatus establishes its finite conclusion there. Only a proved transfer of the source, calibration and detector lets it carry another row. A route through finite theorems counts when their precise hypotheses are established on that preparation.

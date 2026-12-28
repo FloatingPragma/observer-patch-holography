@@ -1,0 +1,240 @@
+{
+  "planSHA256": "66ae565c1eb420fbd6fa6e185248d71b01421ca3d3b01059484560c89979c33c",
+  "oldBooksSHA256": "9ffb41b5e8240bbe595c10228352a22fbe6d7e99e9eb6865f76c38bb1cdf4983",
+  "forecasts": {
+    "one": [
+      -0.47389667406394853,
+      -0.45737353815476245
+    ],
+    "two": [
+      0.19033455102347813,
+      0.1972106017619244
+    ],
+    "three": [
+      -0.08206856805678316,
+      -0.07920712129404109
+    ],
+    "blank": [
+      -5.960465188081883e-08,
+      5.960465188081883e-08
+    ]
+  },
+  "exposures": {
+    "blank": {
+      "signedWord": 0,
+      "matches": {
+        "Ada": [
+          "blank"
+        ],
+        "Bea": [
+          "blank"
+        ]
+      },
+      "acquisition": {
+        "level": 202,
+        "settings": [
+          "bound/0, delay 4"
+        ],
+        "blocks": 26,
+        "grantsPerSenderPulse": 40,
+        "grantsPerReferencePulse": 120,
+        "paid": 48694,
+        "books": {
+          "Ada": {
+            "home": 0,
+            "compactBook": "eNrt0UsOgCAMQMEW6/2vLDYx8bN1pbMhZYDFCxWVNdZeK5ZeCSGEEEIIIYQQQgghhBDyBZkwond5n+dh7vNx6Tw/Ll0f6P7XHyhQoECBAgUKFChQoECBAgUKFCh4Uza0vGc7",
+            "gateEnd": 6150,
+            "gateEndCredit": 3075,
+            "frameEntries": 194,
+            "sampleCredits": [
+              2
+            ],
+            "commissionAndWordEndCredits": [
+              3229,
+              5077
+            ],
+            "finalCredit": 5077
+          },
+          "Bea": {
+            "home": 5,
+            "compactBook": "eNrt0kEKgDAMAMG2Sf//ZSWgFMTi0cNcJATrwNZs2XPk+Zwj7jlrnst8vfPcvJ3af2c9RafT6XQ6nU6n0+l0Op1Op9PpdDqdTqfT6XQ6nU6n0+l0Op1Op9PpdDqdTqfT6XQ6fa9HizoVPWoTnzbuy335xxRTTDHFFFNMMcUUU0wxxRRTTDHFFFNMMcUUU0wxxRRTTLH/FzsAtIjWuw==",
+            "gateEnd": 14352,
+            "gateEndCredit": 7176,
+            "frameEntries": 306,
+            "sampleCredits": [
+              7
+            ],
+            "commissionAndWordEndCredits": [
+              7482,
+              11154
+            ],
+            "finalCredit": 11154
+          }
+        },
+        "nativeJournalSHA256": "1fa103339e4da20b171814e9a9c76e5fdf081f95cc3f38ed40d62b286bc996fb"
+      }
+    },
+    "one": {
+      "signedWord": -3906502,
+      "matches": {
+        "Ada": [
+          "one"
+        ],
+        "Bea": [
+          "one"
+        ]
+      },
+      "acquisition": {
+        "level": 202,
+        "settings": [
+          "bound/0, delay 4"
+        ],
+        "blocks": 26,
+        "grantsPerSenderPulse": 40,
+        "grantsPerReferencePulse": 120,
+        "paid": 48694,
+        "books": {
+          "Ada": {
+            "home": 0,
+            "compactBook": "eNrt1EsOgCAMBcAW6/2vLDYx8XMBNbMhOODiUUpFZY21x4qlR0IIIYQQQgghhBBCCCGE/EEmjOivvM/nYu7zY9N5/th0/UFuCb6VwGlK4C1yiyTQBzrZaeoDt0gCCVROAq+pGrypBhszW2c7",
+            "gateEnd": 6150,
+            "gateEndCredit": 3075,
+            "frameEntries": 194,
+            "sampleCredits": [
+              2
+            ],
+            "commissionAndWordEndCredits": [
+              3229,
+              5077
+            ],
+            "finalCredit": 5077
+          },
+          "Bea": {
+            "home": 5,
+            "compactBook": "eNrt1kEKgCAUBFD1f+9/5UIohFBctnibEEkfzIiVJWu2vJ+9xTvOMe7T+HnnO7Natd9nXkWn0+l0Op1Op9PpdDqdTqfT6XQ6nU6n0+l0Op1Op9PpdDqdTqfT6XQ6nU6n0+l0On2vR4mxKmqMmTia0Ze+JCax/ySmZYlJzLfSPaZliUlMXxJz82tZYvpyxiQmMYm5+fUlMYn5u3CPOWPO2GqfCwj31rs=",
+            "gateEnd": 14352,
+            "gateEndCredit": 7176,
+            "frameEntries": 306,
+            "sampleCredits": [
+              7
+            ],
+            "commissionAndWordEndCredits": [
+              7482,
+              11154
+            ],
+            "finalCredit": 11154
+          }
+        },
+        "nativeJournalSHA256": "012a0c6622c335bd27c5d9ff7e7462ba9ebf85224667af5ff936c7524de59125"
+      }
+    },
+    "two": {
+      "signedWord": 1625678,
+      "matches": {
+        "Ada": [
+          "two"
+        ],
+        "Bea": [
+          "two"
+        ]
+      },
+      "acquisition": {
+        "level": 202,
+        "settings": [
+          "bound/0, delay 4"
+        ],
+        "blocks": 26,
+        "grantsPerSenderPulse": 40,
+        "grantsPerReferencePulse": 120,
+        "paid": 48694,
+        "books": {
+          "Ada": {
+            "home": 0,
+            "compactBook": "eNrt00sOgDAIBUCoeP8rW0lM/Gxd6WwanNYFLa+issbaa8XSKyGEEEIIIYQQQgghhBBCviATRvRX3uu5mXt9HDrXj0PXH/T9rzfQgRx4ObepA0mWZLcpBzqQZPNgikyRKdKBJL8pG0ADZzs=",
+            "gateEnd": 6150,
+            "gateEndCredit": 3075,
+            "frameEntries": 194,
+            "sampleCredits": [
+              2
+            ],
+            "commissionAndWordEndCredits": [
+              3229,
+              5077
+            ],
+            "finalCredit": 5077
+          },
+          "Bea": {
+            "home": 5,
+            "compactBook": "eNrt1EEKgCAQBVB1xvtfuRgohEhatnibEMme/J9my54jz+cccY+zxnMZX+88Z95W7b+zrqLT6XQ6nU6n0+l0Op1Op9PpdDqdTqfT6XQ6nU6n0+l0Op1Op9PpdDqdTqfT6XQ6nb7Xo0Wtih41E59m9KUv/5jEJOYe05fEtCwxibn59SUxLUtMX/qSmJtfyxLTl1OpZadSXxKTmD3/v+UDEWfWuw==",
+            "gateEnd": 14352,
+            "gateEndCredit": 7176,
+            "frameEntries": 306,
+            "sampleCredits": [
+              7
+            ],
+            "commissionAndWordEndCredits": [
+              7482,
+              11154
+            ],
+            "finalCredit": 11154
+          }
+        },
+        "nativeJournalSHA256": "a4033f5c3335bd52083499a4540bf8a1f89e666fe647e5053d56be4ba4c85509"
+      }
+    },
+    "three": {
+      "signedWord": -676521,
+      "matches": {
+        "Ada": [
+          "three"
+        ],
+        "Bea": [
+          "three"
+        ]
+      },
+      "acquisition": {
+        "level": 202,
+        "settings": [
+          "bound/0, delay 4"
+        ],
+        "blocks": 26,
+        "grantsPerSenderPulse": 40,
+        "grantsPerReferencePulse": 120,
+        "paid": 48694,
+        "books": {
+          "Ada": {
+            "home": 0,
+            "compactBook": "eNrt1UsKgDAMBcCkxvtf2RoQ/OxcltmUOFZoeFErKmvsvVZsvRJCCCGEEEIIIYQQQgghZAWZMKKv8l3Pm3nW16Z7/dn0fEDfOtCBDnyLZCADU2SKZOBNNkWmSAYykIEM/NF08PcsB39LZzs=",
+            "gateEnd": 6150,
+            "gateEndCredit": 3075,
+            "frameEntries": 194,
+            "sampleCredits": [
+              2
+            ],
+            "commissionAndWordEndCredits": [
+              3229,
+              5077
+            ],
+            "finalCredit": 5077
+          },
+          "Bea": {
+            "home": 5,
+            "compactBook": "eNrt08EKgCAQBFB11///5UIohEi8Ru8SItmT2SlL1mx5PnuLe51j3af19c5z5+3U+jvzKTqdTqfT6XQ6nU6n0+l0Op1Op9PpdDqdTqfT6XQ6nU6n0+l0Op1Op9PpdDqdTqfT6Ws9SoxTUWPsxNaOeZmXxCQmMYn9JzFT1jF31jHz8leaso65s46Zl7/SlHVMx3RMx3RMx3RMxyQmse8mdgA7l9a7",
+            "gateEnd": 14352,
+            "gateEndCredit": 7176,
+            "frameEntries": 306,
+            "sampleCredits": [
+              7
+            ],
+            "commissionAndWordEndCredits": [
+              7482,
+              11154
+            ],
+            "finalCredit": 11154
+          }
+        },
+        "nativeJournalSHA256": "7b89cb21c6fa997a1dec2794d35fd6ede927bd780c5d41034a102879fbd3cb40"
+      }
+    }
+  }
+}
