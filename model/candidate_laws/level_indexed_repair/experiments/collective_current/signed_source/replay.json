@@ -434,6 +434,56 @@
           "value": "48 / 36"
         }
       ]
+    },
+    {
+      "label": "Let one donor answer the work meter",
+      "substrate": "After either donor has paid 32676891, the meter forwards once to 32676874. On fresh copies fund the positive donor again, either holding it or allowing one payment. Then pay 32676874 again from the meter.",
+      "observer": "Receiver 32676874 and payer 32676891",
+      "clock": "The receiver records the completed task at its own credit 2.",
+      "reading": "If the selected donor paid earlier, its next payment goes elsewhere. If the other donor paid earlier, the selected donor now pays the meter and reduces its task price. Funding the donor while holding its door gives the same price for both source signs.",
+      "values": [
+        {
+          "label": "Door held · cost after + or −",
+          "value": "3, 3"
+        },
+        {
+          "label": "Door opened · cost after + or −",
+          "value": "3, 2"
+        },
+        {
+          "label": "Positive donor’s reply after +",
+          "value": "32676979"
+        },
+        {
+          "label": "Positive donor’s reply after −",
+          "value": "32676891"
+        }
+      ]
+    },
+    {
+      "label": "Exchange the routes of two signed probes",
+      "substrate": "Use the same six funding stations in both mountings. Release one unit from the source and one from the probe. Exchange the positive and negative probe routes. Each has eight paid contacts to a source station.",
+      "observer": "Receiver 32676891 pays 32676884",
+      "clock": "The receiver starts at credit zero and counts one or two arrivals before attempting its task.",
+      "reading": "Like signs cost an extra unit on the first guide. Opposite signs cost that unit on the exchanged guide. The price follows whether both releases made the same source station pay. Reversing the order of the two releases preserves the prices.",
+      "values": [
+        {
+          "label": "Positive source · costs for probes +, −, 0",
+          "value": "[1, 0, 0]"
+        },
+        {
+          "label": "Same source · exchanged guides",
+          "value": "[0, 1, 0]"
+        },
+        {
+          "label": "Like-minus-unlike contrasts",
+          "value": "[2, -2]"
+        },
+        {
+          "label": "Additional units for the blank / each single",
+          "value": "2 / 1"
+        }
+      ]
     }
   ]
 }

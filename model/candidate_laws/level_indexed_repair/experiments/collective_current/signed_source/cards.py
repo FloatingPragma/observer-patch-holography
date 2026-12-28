@@ -622,6 +622,66 @@ def deck():
             ],
         )
     )
+    incidence = (
+        HERE.parents[1] / "particle_identification/matter/signed/repeated_incidence"
+    )
+    leads = checked_readings(incidence / "closed_leads", "read.py", "check")
+    plus, minus = 32676884, 32676894
+
+    def ask(first, mode):
+        return next(
+            r
+            for r in leads["readings"]
+            if r["first"] == first and r["mode"] == mode and r["asked"] == plus
+        )
+
+    held_plus, held_minus = (ask(z, "hold") for z in (plus, minus))
+    paid_plus, paid_minus = (ask(z, "open") for z in (plus, minus))
+    assert paid_plus["sourceAssay"] == 1 and paid_minus["sourceAssay"] == -1
+    frames.append(
+        card(
+            "Let one donor answer the work meter",
+            "After either donor has paid 32676891, the meter forwards once to 32676874. "
+            "On fresh copies fund the positive donor again, either holding it or allowing one payment. Then pay 32676874 again from the meter.",
+            "Receiver 32676874 and payer 32676891",
+            f"The receiver records the completed task at its own credit {paid_plus['closingCreditAtK']}.",
+            "If the selected donor paid earlier, its next payment goes elsewhere. If the other donor paid earlier, the selected donor now pays the meter and reduces its task price. Funding the donor while holding its door gives the same price for both source signs.",
+            [
+                (
+                    "Door held · cost after + or −",
+                    f"{held_plus['grantsAtJ']}, {held_minus['grantsAtJ']}",
+                ),
+                (
+                    "Door opened · cost after + or −",
+                    f"{paid_plus['grantsAtJ']}, {paid_minus['grantsAtJ']}",
+                ),
+                ("Positive donor’s reply after +", paid_plus["questionPaidTo"]),
+                ("Positive donor’s reply after −", paid_minus["questionPaidTo"]),
+            ],
+        )
+    )
+    pairs = checked_readings(incidence / "matched_probe", "check.py", "checked")
+    first, swapped = pairs["localPriceMatrices"]
+    frames.append(
+        card(
+            "Exchange the routes of two signed probes",
+            "Use the same six funding stations in both mountings. Release one unit from the source and one from the probe. "
+            "Exchange the positive and negative probe routes. Each has eight paid contacts to a source station.",
+            f"Receiver {pairs['detector']} pays {pairs['taskPayee']}",
+            "The receiver starts at credit zero and counts one or two arrivals before attempting its task.",
+            "Like signs cost an extra unit on the first guide. Opposite signs cost that unit on the exchanged guide. "
+            "The price follows whether both releases made the same source station pay. Reversing the order of the two releases preserves the prices.",
+            [
+                ("Positive source · costs for probes +, −, 0", first[0]),
+                ("Same source · exchanged guides", swapped[0]),
+                ("Like-minus-unlike contrasts", pairs["signedDoubleDifferences"]),
+                (
+                    "Additional units for the blank / each single",
+                    f"{pairs['paidTaskBlank']} / {pairs['paidTaskEachSingle']}",
+                ),
+            ],
+        )
+    )
     return dict(
         id="signed-source",
         title="Do extra and missing grants turn equally far?",

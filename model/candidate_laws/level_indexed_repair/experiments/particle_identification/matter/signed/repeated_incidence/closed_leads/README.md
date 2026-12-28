@@ -1,0 +1,29 @@
+# Can the first donor change the price of a later payment?
+
+**A new question paid at one of the original donors changes the price by one unit.** The two donors each send their first unmarked unit to the same junction. When both donors subsequently hold their payments, every fresh mechanical test gives identical readings for either origin. After funding both donors once, even reopening the whole apparatus preserves this equivalence. The junction can still tell a neighbour which donor paid first by consulting its own earlier receipt. [Test and controls](PLAN.md) · [Paid records](books.json.gz) · [Decoded readings](readings.json)
+
+## 2a · The price at one junction
+
+Use the bounded Level 202 preparation of the [repeated-incidence experiment](../README.md). Call the positive donor 32676884 P, the negative donor 32676894 M, the junction 32676891 J and its next neighbour 32676874 K. Each donor has one resident and faces J. Give one of them one unit. Its payment takes J to receipt credit 1. J spends that unit through its ready door, giving K its first receipt. The [85-reporter assay](../check.py) on independent copies at this cut measures source increments +1 and −1, relative to the same blank. These are signs of the calibrated regional inventory.
+
+Select one donor for a second question. On every arm J then tries to pay K again. It must use three ordinary doors, to P, M and K in succession. Keep all recipients waiting during that challenge. After each refusal fund J by one and retry. K records the successful payment on its second receipt.
+
+| What happens at the selected donor before J's challenge? | Grants J needs if that donor supplied the first payment | Grants J needs if the other donor supplied it |
+| --- | ---: | ---: |
+| Request one payment without funding it | 3 | 3 |
+| Admit one unit there and leave its outgoing door closed | 3 | 3 |
+| Admit one unit there and allow it one payment | 3 | 2 |
+
+The tables for selecting P or M agree. The donor that already paid J has advanced its door and sends a new payment elsewhere. The other donor still faces J. Its paid reply raises J’s stock by one. Both ends record each ticket. Changing which source is queried reverses which signed preparation gets the discount. The comparison measures the history of the door being queried. It leaves electric coupling to an independently signed mobile probe open.
+
+## 2b · What can an observer deduce after the source doors close?
+
+After the common payment to K, the holdings coincide everywhere. Outside the two source homes, every ready door and every absolute receipt credit agrees. J alone among those exterior homes retains a different word, the payer on its earlier receipt. Let the donors receive but withhold all their future issues. Allow any finite sequence of mounted grants and payment requests whose choices depend on fresh mechanical records and common external inputs. Such a policy may include J. Its choices at J must use the same initial information in both histories. Reading J’s historical payer, or asking a donor to report its earlier issue, changes that premise.
+
+A grant changes the same holding. A request is refused at one resident or fewer. An allowed successful request takes the same next door in the two histories, raises the same recipient’s holding, and turns the same payer’s door. The written side, payer and recipient agree. Induction therefore gives the same future journals and task prices for *every* such policy within apparatus capacity. The two held donors may accumulate payments throughout. With equal prior probabilities the optimal guessing chance from the fresh observations is ½, also for a randomized policy with the same independent randomization in both preparations. [Finite proof for adaptive policies](ClosedLeads.lean) · [Native mounted step](../../../../../../service.c)
+
+A second comparison removes both holds. Fund P then M, or M then P, with the J-to-K payment between them. On either arm both donors have paid J once and J has paid K once. Every home has the same holding, ready door and absolute local counters. The 85-reporter assay returns zero on both arms. Only J has a different ordered page. In particular even the counts at J **by payer** agree. Reopening every donor now preserves all future measurements in the same mechanical class. The surviving historical question is the sign of the *first* admitted unit; the combined source assay is neutral in both preparations.
+
+**An actual historical report.** On both arms admit two units at J and four at K's other neighbour 32676879. The mounted apparatus supplies two slots for J, one before and one after the neighbour's turn. J uses exactly one slot and each payer makes three payments. With J always using the early slot, K hears J on credit 2 and 32676879 on credit 3 in both preparations. Allow J to select the early slot precisely when its old first payer was P. K now hears J, 32676879 when P was first, and 32676879, J when M was first. Both branches pay the same number of units on every contact. The first payer is successfully communicated at the cost of an explicitly history-dependent choice. The ordering of these slots is supplied laboratory access; K clocks the two actual receipts.
+
+The archive contains 32 trials per collar with both receiver priorities. Five- and nine-contact collars give identical records. These are exact comparisons on a mounted apparatus. A static force as a function of independently measured range still requires another reading. Use `python3 -IBS read.py` for the independent standard-library reader and `python3 -IB acquire.py` for a native reacquisition including the fresh sign assays. From the repository's Lean directory run `lake env lean ../model/candidate_laws/level_indexed_repair/experiments/particle_identification/matter/signed/repeated_incidence/closed_leads/ClosedLeads.lean`.

@@ -1,0 +1,73 @@
+{
+  "detector": 32676891,
+  "taskPayee": 32676884,
+  "sources": [
+    32676884,
+    32676894,
+    32676874
+  ],
+  "probes": [
+    33360896,
+    32676864,
+    32676872
+  ],
+  "signOrder": [
+    1,
+    -1,
+    0
+  ],
+  "guideContactsToBranch": 8,
+  "paidTaskBlank": 2,
+  "paidTaskEachSingle": 1,
+  "jointExposures": 72,
+  "singleExposures": 24,
+  "twoIssueCalibrations": 12,
+  "reporterCount": 85,
+  "localPriceMatrices": [
+    [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  ],
+  "signedDoubleDifferences": [
+    2,
+    -2
+  ],
+  "apparentBilinearCoefficients": [
+    "1/2",
+    "-1/2"
+  ],
+  "commonInteractionMinimaxError": "1/2",
+  "correctProbeSignWithGuideHidden": 48,
+  "enrolledWithGuideHidden": 72
+}

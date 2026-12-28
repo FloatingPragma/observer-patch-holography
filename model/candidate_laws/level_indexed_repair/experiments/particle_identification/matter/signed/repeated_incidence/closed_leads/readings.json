@@ -1,0 +1,177 @@
+{
+  "collars": [
+    5,
+    9
+  ],
+  "priorities": [
+    0,
+    1
+  ],
+  "trialsPerCollar": 32,
+  "reporters": 85,
+  "pacer": 32676879,
+  "signs": {
+    "32676884": 1,
+    "32676884+32676894": 0,
+    "32676894": -1,
+    "32676894+32676884": 0
+  },
+  "readings": [
+    {
+      "first": 32676884,
+      "asked": 32676884,
+      "mode": "empty",
+      "sourceAssay": 1,
+      "questionPaidTo": null,
+      "grantsAtJ": 3,
+      "closingCreditAtK": 2
+    },
+    {
+      "first": 32676884,
+      "asked": 32676884,
+      "mode": "hold",
+      "sourceAssay": 1,
+      "questionPaidTo": null,
+      "grantsAtJ": 3,
+      "closingCreditAtK": 2
+    },
+    {
+      "first": 32676884,
+      "asked": 32676884,
+      "mode": "open",
+      "sourceAssay": 1,
+      "questionPaidTo": 32676979,
+      "grantsAtJ": 3,
+      "closingCreditAtK": 2
+    },
+    {
+      "first": 32676884,
+      "asked": 32676894,
+      "mode": "empty",
+      "sourceAssay": 1,
+      "questionPaidTo": null,
+      "grantsAtJ": 3,
+      "closingCreditAtK": 2
+    },
+    {
+      "first": 32676884,
+      "asked": 32676894,
+      "mode": "hold",
+      "sourceAssay": 1,
+      "questionPaidTo": null,
+      "grantsAtJ": 3,
+      "closingCreditAtK": 2
+    },
+    {
+      "first": 32676884,
+      "asked": 32676894,
+      "mode": "open",
+      "sourceAssay": 1,
+      "questionPaidTo": 32676891,
+      "grantsAtJ": 2,
+      "closingCreditAtK": 2
+    },
+    {
+      "first": 32676884,
+      "second": 32676894,
+      "mode": "fixed",
+      "sourceAssay": 0,
+      "secondAndThirdPayers": [
+        32676891,
+        32676879
+      ],
+      "grantsAtJ": 2,
+      "grantsAtPacer": 4
+    },
+    {
+      "first": 32676884,
+      "second": 32676894,
+      "mode": "report",
+      "sourceAssay": 0,
+      "secondAndThirdPayers": [
+        32676891,
+        32676879
+      ],
+      "grantsAtJ": 2,
+      "grantsAtPacer": 4
+    },
+    {
+      "first": 32676894,
+      "asked": 32676884,
+      "mode": "empty",
+      "sourceAssay": -1,
+      "questionPaidTo": null,
+      "grantsAtJ": 3,
+      "closingCreditAtK": 2
+    },
+    {
+      "first": 32676894,
+      "asked": 32676884,
+      "mode": "hold",
+      "sourceAssay": -1,
+      "questionPaidTo": null,
+      "grantsAtJ": 3,
+      "closingCreditAtK": 2
+    },
+    {
+      "first": 32676894,
+      "asked": 32676884,
+      "mode": "open",
+      "sourceAssay": -1,
+      "questionPaidTo": 32676891,
+      "grantsAtJ": 2,
+      "closingCreditAtK": 2
+    },
+    {
+      "first": 32676894,
+      "asked": 32676894,
+      "mode": "empty",
+      "sourceAssay": -1,
+      "questionPaidTo": null,
+      "grantsAtJ": 3,
+      "closingCreditAtK": 2
+    },
+    {
+      "first": 32676894,
+      "asked": 32676894,
+      "mode": "hold",
+      "sourceAssay": -1,
+      "questionPaidTo": null,
+      "grantsAtJ": 3,
+      "closingCreditAtK": 2
+    },
+    {
+      "first": 32676894,
+      "asked": 32676894,
+      "mode": "open",
+      "sourceAssay": -1,
+      "questionPaidTo": 32676893,
+      "grantsAtJ": 3,
+      "closingCreditAtK": 2
+    },
+    {
+      "first": 32676894,
+      "second": 32676884,
+      "mode": "fixed",
+      "sourceAssay": 0,
+      "secondAndThirdPayers": [
+        32676891,
+        32676879
+      ],
+      "grantsAtJ": 2,
+      "grantsAtPacer": 4
+    },
+    {
+      "first": 32676894,
+      "second": 32676884,
+      "mode": "report",
+      "sourceAssay": 0,
+      "secondAndThirdPayers": [
+        32676879,
+        32676891
+      ],
+      "grantsAtJ": 2,
+      "grantsAtPacer": 4
+    }
+  ]
+}
