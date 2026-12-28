@@ -4,6 +4,8 @@
 
 In an ideal balanced optical beam splitter, two otherwise indistinguishable single photons entering the two ports in matched modes always leave together. With fully distinguishable photons the split probability is ½. This change in coincidences under a delay is the Hong–Ou–Mandel comparison. Here “together” means the two paid arrivals occur before the receiver’s next issue. A split means one count in each port of the same two-source experiment, integrated through complete absorption. Native receipt coincidence has no calibration of optical wave-packet shape or frequency. [Optical experiment and overlap formula](https://doi.org/10.1140/epjd/s10053-022-00525-0)
 
+A [second experiment with fresh instruments](memory/README.md) locates the response. At opening 15, setting just the two counting stations’ hands as a first pulse left them changes the output of a single release. On the held analyzer the pair's mean left count is 5/4 while the two singles add to 1, even with the four opening settings hidden.
+
 ## What the four observers record
 
 Add one surplus at each of the two working sources (839,1) and (844,1). Both point to the same mixing station (838,0). Every other working site on the complete sphere starts with one resident. Two working stations adjacent to the physical collector (653,0) serve as number meters. Left is (650,1) and right is (655,1). Each compares its own locally dated debit tickets on the side that pays the collector. The acquisition verifies that every unit ends through one of those two actual sides. The collector itself has no notebook.

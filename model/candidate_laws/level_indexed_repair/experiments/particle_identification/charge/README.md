@@ -2,6 +2,8 @@
 
 **Three sources give the same paid arrival, yet observers around the sources can recover three different conserved values after capture.** The value follows a change in the doors used along the way. Even the source with value zero gives the same intermediate value as the other two at the second handoff. This locates a distinction that a detector of the bare travelling unit would miss. [Plan and sequence of controls](PLAN.md) · [Readings](readings.json) · [Charge classification](CLASSIFICATION.md)
 
+A [return through the source region](return/README.md) gives a sharper test. For each of the three source readings a flight can pay any of three final witnesses. On the same launcher and reading, an earlier payment off the outward route changes the later witness when the very same flight returns there.
+
 ## What the receiver sees
 
 On the prepared complete Level 202 sphere, open a single grant at one of three registers. Keep the other grants, ready doors and stocks fixed. Registers are twice a physical triangle number plus its lane. A credit counts a payment received by the named register. The indices along a route below count transfers and imply no common elapsed time.

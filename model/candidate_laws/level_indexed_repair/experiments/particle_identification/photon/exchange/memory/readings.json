@@ -1,0 +1,91 @@
+{
+  "exposures": 88,
+  "openings": [
+    42,
+    2,
+    15,
+    0
+  ],
+  "preset_order": [
+    "00",
+    "10",
+    "01",
+    "11"
+  ],
+  "results": {
+    "held": {
+      "archived_flux": {
+        "exposures": 20,
+        "mean_wrong_count": "3/4",
+        "pair_means": [
+          "5/4",
+          "3/4"
+        ],
+        "sum_of_single_means": [
+          "1",
+          "1"
+        ],
+        "wrong_port_pair_counts": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "matching_including_marks": 0,
+      "mechanically_matching_second_legs": 8,
+      "previously_visited_second_sources": [
+        {
+          "advance": 1,
+          "opening": 2,
+          "order": "AB",
+          "prior_hex": "0c18",
+          "second_source": 1689
+        }
+      ],
+      "same_four_outputs_in_both_orders": {
+        "0": "RRLL",
+        "15": "LRLR",
+        "2": "RRRL",
+        "42": "LLLL"
+      }
+    },
+    "primary": {
+      "archived_flux": {
+        "exposures": 64,
+        "mean_wrong_count": "1/2",
+        "pair_means": [
+          "1",
+          "1"
+        ],
+        "sum_of_single_means": [
+          "1",
+          "1"
+        ],
+        "wrong_port_pair_counts": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "matching_including_marks": 8,
+      "mechanically_matching_second_legs": 8,
+      "previously_visited_second_sources": [
+        {
+          "advance": 1,
+          "opening": 2,
+          "order": "AB",
+          "prior_hex": "0400",
+          "second_source": 1689
+        }
+      ],
+      "same_four_outputs_in_both_orders": {
+        "0": "RRRL",
+        "15": "LRLR",
+        "2": "RRRR",
+        "42": "LLLL"
+      }
+    }
+  }
+}

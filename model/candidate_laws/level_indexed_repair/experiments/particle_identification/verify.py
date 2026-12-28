@@ -11,6 +11,9 @@ READERS = (
     "charge/read.py",
     "charge/read_turn.py",
     "charge/dates.py",
+    "charge/return/returns.py",
+    "charge/return/held.py",
+    "charge/return/local.py",
     "matter/neutral_pair/read.py",
     "families/check.py",
     "families/face.py",
@@ -39,6 +42,7 @@ ACQUISITIONS = (
     "charge/bystanders.py",
     "charge/turn.py",
     "charge/depth.py",
+    "charge/return/run.py",
     "matter/neutral_pair/acquire.py",
     "ordinary/measure.py",
     "ordinary/decoder.py",
@@ -97,6 +101,7 @@ if __name__ == "__main__":
     if native:
         for script in ACQUISITIONS:
             replay(script)
+        replay("charge/return/run.py", "--held")
     for suite in ("energy/verify.py", "photon/verify.py"):
         replay(suite, *(["--native"] if native else []))
     print("Verified the particle identification experiments.")

@@ -16,6 +16,8 @@ Two whole Level 0 controls clarify what survives collection. Equal batches of 10
 
 ## Photon
 
+On one mixer setting either source alone pays the left port. After a first pulse has cleared, the next pays the right. On a fresh instrument setting only the two counting stations’ doors as the first pulse left them produces the same change with a **single** pulse. Another setting requires changes elsewhere too. This locates a memory effect that can imitate a two-particle response. [Exchange and detector controls](photon/exchange/memory/README.md)
+
 Two individually balanced sources reach a common mixer on prepared complete Level 202. Its clock resolves overlapping and delayed arrivals. The output detectors see a split in half the trials in each case. Changing one ready door gives three quarters at both timings. Ideal indistinguishable photons at a balanced coherent beam splitter suppress coincidences at overlap. The tested mixer admits an exact timing-independent count explanation. Following the same free signal with an independent electromagnetic detector would let observers test its transverse polarization and energy versus frequency. [84 two-source trials and finite count proof](photon/exchange/README.md) · [Other photon detectors and their domains](photon/README.md)
 
 **One angular measurement on the same counted emission.** With one source and one common final payer, observer 160 distinguishes three axes of a six-entrance aperture by the presence of a receipt before a closing pilot. On the matching axis every signal passes. The other two settings absorb it. The measured response gives 3 on a comparison bounded by 9/4 for any model carrying only a single qubit to fixed binary analyzers. Physical entrance position supplies the distinction. With all shutters open the receiver’s complete books agree. Interpreting the six cyclic positions as equally spaced angles is a supplied convention. [Angular experiment and bound](photon/angular_aperture/README.md)
@@ -35,6 +37,8 @@ Three successive receivers on a bounded Level 202 flow detect a one-unit shortag
 In the fivefold-corner preparation the two pilot switches test a signed response at one source. Relative to one grant at 0, removing one moves the missing recoverable deposit among three sites as the pilot changes. Adding one leaves the extra deposit at the same fourth site in all settings. A nonzero equal-and-opposite displacement of these two deposits cannot be obtained by any fixed assignment of a score to each site. Observer 7's return receipt distinguishes the two single-pilot cases. [Signed measurement and the failed pilot-count prediction](families/pairs/work/README.md#where-a-missing-and-an-added-unit-are-recovered)
 
 Opposite counts on two closed boundaries can arise when the observers compare two placements of a single grant. The boundary enclosing both measures zero change. An independent survey finds one recoverable deposit in each arm. A true two-grant control deposits two units even though the first task receiver gives the same answer. [Opposite signs and the inventory measurement](matter/neutral_pair/README.md)
+
+The same launcher with the same +1 conserved reading can pay any of three final witnesses. One earlier payment off the outward route redirects all 30 returns that reach the changed station. Observer 32670725 can tell which witness was paid in 288 returns. This local three-way distinction measures the earlier route. [One returning flight and three witnesses](charge/return/README.md)
 
 ## Electron, muon and tau
 
