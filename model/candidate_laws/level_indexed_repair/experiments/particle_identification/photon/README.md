@@ -2,6 +2,8 @@
 
 **Observers can follow a single paid disturbance, recover its route and resolve genuine pairs at one absorbing output. Which of these preparations, if any, represents an electromagnetic photon remains open.** The strongest count comparison uses two independently releasable sources and two number-resolving stations facing a physical collector. Each source alone goes left or right with equal frequency. Making the inputs reach the mixer together leaves the split rate at **½**. An ideal Hong–Ou–Mandel comparison on otherwise matched single photons changes that rate from ½ to zero. [Two-source experiment and finite count theorem](exchange/README.md) · [Optical comparison](https://doi.org/10.1140/epjd/s10053-022-00525-0)
 
+There is also a [test of the installed port response](gateways/README.md) on the two paths actually paid between 32670726 and 32670751. It predicts a return outside the prepared port under specified reversible operations. The tickets identify the paths. Implementing those operations on the moving excitation remains open.
+
 | Preparation | What the receiving observers actually establish |
 | --- | --- |
 | One source, six physical entrances and a common clocked receiver on prepared complete Level 202 | Observer 160 decodes three possible axes of one counted emission. The rotor and shutter geometry supplies an extra spatial channel. Arbitrary preparations and analyzers limited to one polarization qubit would obey a smaller bound. [Unmarked angular aperture](angular_aperture/README.md) |

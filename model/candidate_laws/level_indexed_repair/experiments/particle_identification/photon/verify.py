@@ -8,6 +8,8 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    ("gateways/check.py",),
+    ("gateways/frames.py",),
     ("crossover/read.py",),
     ("exchange/read.py",),
     ("exchange/held.py",),
@@ -23,6 +25,7 @@ READERS = (
     ("angular_aperture/work/read.py",),
 )
 ACQUISITIONS = (
+    ("gateways/check.py", "--installed"),
     ("crossover/native.py",),
     ("exchange/pilot.py",),
     ("exchange/acquire.py",),
