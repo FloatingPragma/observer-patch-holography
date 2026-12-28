@@ -6,6 +6,8 @@ At observer U’s **own second receipt**, one extra immediately payable task and
 
 T can read which payer reached U first even when T's own payer, incoming mark and receipt number all agree. Changing that order preserves the work and signed inventory at U's second receipt. A separate probe resolves three return spacings. [First-payer records](order_page/README.md) · [Calibrated return detector](../../energy/flight/returns/README.md)
 
+A fixed outer receiver distinguishes two opposite-sign source histories at the same U. The association with sign reverses on three guides, and a donor-free control reproduces the receiver’s words. [Source-excluded comparison](crossed/README.md)
+
 ## 1, 2a and 2b · Which records establish the transfer?
 
 On the first guide S is 32674332, U is 32674309, its spare neighbour X is 32674310 and T is 33360898. In the resting preparations S holds one unit or zero. Neither preparation pays anything. Each of the three local tasks at S costs one less unit of external funding when occupied. U starts with one resident and points toward S. At release give **three units at S and three at X** in both cases. S points two sides before U, and X pays U on its second side. Every subsequent science payment follows ordinary service.
