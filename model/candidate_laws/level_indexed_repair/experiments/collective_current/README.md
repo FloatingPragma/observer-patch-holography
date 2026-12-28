@@ -21,6 +21,16 @@ Credits belong to the respective stations. The timed legs include working transf
 
 **Equal-dose control.** Compare the two four-unit histories directly. Moving one background grant from 0 to 1 adds ticket (32, 1, 24) and removes (36, 1, 24). The total stays four. Reading only 32 would misidentify a redistribution as a gain. [All-outlet control](readings.json)
 
+## What can a neighbour measure after the flight is over?
+
+Give station 7 one plain unit *after* collection. In the three-unit reference it pays station 8. After the fourth unit from 8 has come and gone it pays station 20. Station 20 confirms the new intake at entry 196, credit 97, in both preparations. The identifiable unit from 8 never paid at 7. At station 37 the opposite control is available. The original unit paid there twice, but its post-collection probe still goes to 26 in both exposures. These are actual neighbouring tickets read on fresh forks. The detector uses no switched bits.
+
+Release each probe separately at each of the 38 working stations, on both the reference and joint bank. Each extra payment at a station advances its next outgoing door by one position in the three-door cycle. Thus the number of additional issues modulo three predicts the direction of a fresh probe relative to that station’s calibrated reference direction. Counting just the issues financed there by the grant at 8 gives a rival forecast. Across the two exposures the excess-current forecast matches **76/76** next directions, and the funding-route forecast matches **45/76**. The detector selects the former on all 31 comparisons where they differ. There are 146 matched adjacent receipts and six first debits to collection across the 152 physical probes. [Native acquisition](probe.py) · [Complete directional readings](probes.json)
+
+**Hide the donor and the flight books.** Supply only the commissioned neighbour map, the known cyclic door order and the next directions measured on the reference bank. For each of 38 possible donors and a blank, compute which post-collection directions its released unit would leave. The finite single-unit theorem below justifies using the serial route. In both exposures, seeing station 7 pay through side 1 singles out station 8. The predicted ordered routes have 21 and 11 payments respectively and agree with the previously withheld joint chronology. This identifies the source among the specified alternatives, using its lasting effect on one neighbour. A single admitted unit, known background, calibrated directions and accessible post-collection probe are part of this test. [Direction-only decoder](source.py) · [All possible source comparisons](sources.json)
+
+A second acquisition tests that identification against all the alternatives. For each background we actually released each possible fourth grant (or none), let it clear, and sent the one-unit probe from 7. All **78** predicted directions match a neighbouring receipt. Side 1 occurs only for donor 8 on either background. The blank gives side 0. Other donors share sides 0 and 2, so the instrument cannot identify every donor. [All native source controls](source-controls.json) · [Reacquire](source_controls.py)
+
 ## Why one additional unit has a causal track
 
 Begin at a common committed opening with the same door hands, neighbours and boundary. The reference and joint trials clear completely to one permanent resident at each working site. Fix the eventual background funding by site, and add one spendable unit to the joint trial. The order in each local book (including a delayed grant’s admission) and each ticket's issue before intake constrain the causal cuts. A cut is any prefix containing the causes of every included event.
@@ -35,6 +45,8 @@ This establishes persistence and propagation of one localized unit of **excess p
 
 The original unit is already at 49 when station 72 receives its extra grant. The reference has 2,202 payments, the joint flight has 3,756, and **1,554** actual tickets form the additional chain. The original pays the new terminal ticket at 2683 (credit 449). The added grant at 72 pays the original terminal ticket at 6316. Four additional comparisons vary the late funding and include both unique and ambiguous origins. [Five comparisons and delayed-grant controls](FLIGHT.md) · [Checked records](flight.json) · [Original acquisitions](../flight_detection/README.md)
 
+On this same bounded patch, a complete turn can hide the passage from a direction-only meter. Station 99 issues three additional payments, all paid by the original. Its later probe goes to 68 through side 1 in both exposures. Its ordinal changes from 644 to 645 and its local credit from 1926 to 1929. At 68 a single extra issue changes the probed recipient from 99 to 97. Reading ordinals and local clocks distinguishes a full turn from zero where the first direction alone cannot. [Station clocks and four matched probe receipts](PATCH_PROBE.md) · [Native controls](patch_probe.py)
+
 ## Reproduce
 
 Run these commands in this directory. The first starts from the native cold preparations. The switched trials reacquire the payload interventions. The bounded-patch reader uses archived native flights.
@@ -43,8 +55,12 @@ Run these commands in this directory. The first starts from the native cold prep
 python3 -B record.py
 python3 -B read.py
 python3 -B switches.py
+python3 -B probe.py
+python3 -B source.py
+python3 -B source_controls.py
 python3 -B chart.py
 python3 -B flight.py
+python3 -B patch_probe.py
 python3 -B cards.py
 ```
 

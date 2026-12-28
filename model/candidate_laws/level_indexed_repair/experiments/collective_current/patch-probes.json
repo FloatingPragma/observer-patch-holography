@@ -1,0 +1,317 @@
+{
+  "seed": 1499,
+  "trigger": [
+    72,
+    2,
+    581
+  ],
+  "archivedFlightSHA256": "2ffb3301cf75efeee483555149d152eccaa8535fc0326463eeb0c6cad3dfd6b6",
+  "closedPreparationsVerified": [
+    "original-shut",
+    "reference-shut"
+  ],
+  "probes": [
+    {
+      "site": 99,
+      "excessIssues": 3,
+      "addedUnitIssues": 0,
+      "baselineNextSide": 1,
+      "currentPredictedSide": 1,
+      "fundingOnlyPredictedSide": 1,
+      "lastBaselinePaid": null,
+      "firstExcessPaid": [
+        99,
+        1,
+        644
+      ],
+      "lastJointPaid": [
+        99,
+        0,
+        644
+      ],
+      "baseline": {
+        "site": 99,
+        "side": 1,
+        "payee": 68,
+        "ordinal": 644,
+        "credit": 1926,
+        "issue": {
+          "owner": [
+            "4",
+            1
+          ],
+          "version": 3856,
+          "previous": 3855,
+          "kind": "debit",
+          "peer": [
+            "7",
+            0
+          ],
+          "gateway": 1,
+          "clock": {
+            "credit": 1926,
+            "laps": 642,
+            "sector": 0
+          },
+          "packetLabels": 31,
+          "contact": [
+            [
+              "4",
+              1
+            ],
+            1,
+            644
+          ],
+          "grantsSincePrevious": [
+            1
+          ]
+        },
+        "receipt": {
+          "owner": [
+            "7",
+            0
+          ],
+          "version": 3788,
+          "previous": 3787,
+          "kind": "credit",
+          "peer": [
+            "4",
+            1
+          ],
+          "gateway": 7,
+          "clock": {
+            "credit": 1893,
+            "laps": 631,
+            "sector": 0
+          },
+          "packetLabels": 31,
+          "contact": [
+            [
+              "4",
+              1
+            ],
+            1,
+            644
+          ]
+        }
+      },
+      "exposed": {
+        "site": 99,
+        "side": 1,
+        "payee": 68,
+        "ordinal": 645,
+        "credit": 1929,
+        "issue": {
+          "owner": [
+            "4",
+            1
+          ],
+          "version": 3862,
+          "previous": 3861,
+          "kind": "debit",
+          "peer": [
+            "7",
+            0
+          ],
+          "gateway": 1,
+          "clock": {
+            "credit": 1929,
+            "laps": 643,
+            "sector": 0
+          },
+          "packetLabels": 31,
+          "contact": [
+            [
+              "4",
+              1
+            ],
+            1,
+            645
+          ],
+          "grantsSincePrevious": [
+            1
+          ]
+        },
+        "receipt": {
+          "owner": [
+            "7",
+            0
+          ],
+          "version": 3790,
+          "previous": 3789,
+          "kind": "credit",
+          "peer": [
+            "4",
+            1
+          ],
+          "gateway": 7,
+          "clock": {
+            "credit": 1894,
+            "laps": 631,
+            "sector": 1
+          },
+          "packetLabels": 31,
+          "contact": [
+            [
+              "4",
+              1
+            ],
+            1,
+            645
+          ]
+        }
+      }
+    },
+    {
+      "site": 68,
+      "excessIssues": 1,
+      "addedUnitIssues": 0,
+      "baselineNextSide": 2,
+      "currentPredictedSide": 0,
+      "fundingOnlyPredictedSide": 2,
+      "lastBaselinePaid": null,
+      "firstExcessPaid": [
+        68,
+        2,
+        632
+      ],
+      "lastJointPaid": [
+        68,
+        2,
+        632
+      ],
+      "baseline": {
+        "site": 68,
+        "side": 2,
+        "payee": 99,
+        "ordinal": 632,
+        "credit": 1892,
+        "issue": {
+          "owner": [
+            "7",
+            0
+          ],
+          "version": 3788,
+          "previous": 3787,
+          "kind": "debit",
+          "peer": [
+            "4",
+            1
+          ],
+          "gateway": 7,
+          "clock": {
+            "credit": 1892,
+            "laps": 630,
+            "sector": 2
+          },
+          "packetLabels": 31,
+          "contact": [
+            [
+              "7",
+              0
+            ],
+            2,
+            632
+          ],
+          "grantsSincePrevious": [
+            1
+          ]
+        },
+        "receipt": {
+          "owner": [
+            "4",
+            1
+          ],
+          "version": 3856,
+          "previous": 3855,
+          "kind": "credit",
+          "peer": [
+            "7",
+            0
+          ],
+          "gateway": 1,
+          "clock": {
+            "credit": 1927,
+            "laps": 642,
+            "sector": 1
+          },
+          "packetLabels": 31,
+          "contact": [
+            [
+              "7",
+              0
+            ],
+            2,
+            632
+          ]
+        }
+      },
+      "exposed": {
+        "site": 68,
+        "side": 0,
+        "payee": 97,
+        "ordinal": 633,
+        "credit": 1893,
+        "issue": {
+          "owner": [
+            "7",
+            0
+          ],
+          "version": 3790,
+          "previous": 3789,
+          "kind": "debit",
+          "peer": [
+            "5",
+            1
+          ],
+          "gateway": 0,
+          "clock": {
+            "credit": 1893,
+            "laps": 631,
+            "sector": 0
+          },
+          "packetLabels": 31,
+          "contact": [
+            [
+              "7",
+              0
+            ],
+            0,
+            633
+          ],
+          "grantsSincePrevious": [
+            1
+          ]
+        },
+        "receipt": {
+          "owner": [
+            "5",
+            1
+          ],
+          "version": 3660,
+          "previous": 3659,
+          "kind": "credit",
+          "peer": [
+            "7",
+            0
+          ],
+          "gateway": 1,
+          "clock": {
+            "credit": 1829,
+            "laps": 609,
+            "sector": 2
+          },
+          "packetLabels": 31,
+          "contact": [
+            [
+              "7",
+              0
+            ],
+            0,
+            633
+          ]
+        }
+      }
+    }
+  ]
+}

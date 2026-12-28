@@ -81,6 +81,44 @@
       ]
     },
     {
+      "label": "Read the doors after collection",
+      "substrate": "When all four units have been collected, give one new plain unit to a single station. Repeat independently for every station and its three-unit reference.",
+      "observer": "7 with receivers 8 and 20, and 37 with receiver 26",
+      "clock": "Both times 20 reads the changed probe at entry 196, credit 97. The probe from 37 still pays 26.",
+      "reading": "The original from 8 never visited 7, yet 7 now sends its probe to 20. The original paid twice at 37 and that probe keeps its reference direction. Across all comparisons the remaining door rotations follow the chain of extra payments.",
+      "values": [
+        {
+          "label": "Directions predicted by extra current",
+          "value": "76"
+        },
+        {
+          "label": "Directions predicted by actual funding",
+          "value": "45"
+        },
+        {
+          "label": "Station comparisons",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "label": "Identify the earlier donor",
+      "substrate": "Conceal the grant and the preceding flight. Test 38 possible donors and a blank on each background by running the native repairs to collection.",
+      "observer": "7 sends one ordinary probe, and its neighbour checks the receipt",
+      "clock": "In the donor-8 trial, 7 pays 20 at its own credit 116. Only the first direction matters to the identification.",
+      "reading": "Side 1 singles out the earlier grant at 8 on both preparations. Other sides leave several donors possible. With the calibrated reference directions, this one reading identifies which 21- or 11-payment route occurred.",
+      "values": [
+        {
+          "label": "Native alternatives tested",
+          "value": "78"
+        },
+        {
+          "label": "Donors yielding side 1 on each preparation",
+          "value": "[[8], [8]]"
+        }
+      ]
+    },
+    {
       "label": "Repeat while a flight is under way",
       "substrate": "On the bounded Level 202 preparation leave the first unit at 49 and add one at 72 after their shared contact.",
       "observer": "72, 49, and collectors 6316 and 2683",

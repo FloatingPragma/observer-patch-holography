@@ -22,6 +22,8 @@ def cards():
     charts = json.loads((HERE / "chart.json").read_text())
     flight = json.loads((HERE / "flight.json").read_text())["comparisons"][0]
     arms = data(HERE / "switches.json.gz")
+    probe = json.loads((HERE / "probes.json").read_text())["exposures"]
+    donors = json.loads((HERE / "source-controls.json").read_text())["comparisons"]
     totals = report["countByAttribution"]
     left, right = report["calibratedCharts"]
     control = report["equalDoseControl"]
@@ -81,6 +83,34 @@ def cards():
                         for a in arms
                     }
                 ),
+            ),
+        ),
+        frame(
+            "Read the doors after collection",
+            "When all four units have been collected, give one new plain unit to a single station. Repeat independently for every station and its three-unit reference.",
+            "7 with receivers 8 and 20, and 37 with receiver 26",
+            "Both times 20 reads the changed probe at entry 196, credit 97. The probe from 37 still pays 26.",
+            "The original from 8 never visited 7, yet 7 now sends its probe to 20. The original paid twice at 37 and that probe keeps its reference direction. Across all comparisons the remaining door rotations follow the chain of extra payments.",
+            (
+                "Directions predicted by extra current",
+                sum(r["summary"]["correctCurrent"] for r in probe),
+            ),
+            (
+                "Directions predicted by actual funding",
+                sum(r["summary"]["correctFunding"] for r in probe),
+            ),
+            ("Station comparisons", sum(r["summary"]["checked"] for r in probe)),
+        ),
+        frame(
+            "Identify the earlier donor",
+            "Conceal the grant and the preceding flight. Test 38 possible donors and a blank on each background by running the native repairs to collection.",
+            "7 sends one ordinary probe, and its neighbour checks the receipt",
+            "In the donor-8 trial, 7 pays 20 at its own credit 116. Only the first direction matters to the identification.",
+            "Side 1 singles out the earlier grant at 8 on both preparations. Other sides leave several donors possible. With the calibrated reference directions, this one reading identifies which 21- or 11-payment route occurred.",
+            ("Native alternatives tested", sum(len(r["arms"]) for r in donors)),
+            (
+                "Donors yielding side 1 on each preparation",
+                [r["byObservedSide"][1] for r in donors],
             ),
         ),
         frame(
