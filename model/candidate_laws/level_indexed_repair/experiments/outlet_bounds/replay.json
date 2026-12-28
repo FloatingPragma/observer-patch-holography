@@ -1,0 +1,141 @@
+{
+  "id": "outlet-gates",
+  "title": "Can one neighbour count unseen collection events?",
+  "rows": [
+    "OW-08",
+    "OW-09",
+    "OW-18",
+    "OW-24",
+    "OW-25"
+  ],
+  "preparation": "Use both released Level 0 collection banks. Cover the outlet books. First use one working neighbour’s own incoming tickets, then apply the original exposure cuts with between one and six outlets hidden.",
+  "scope": "Counts exits at a covered station between identified payments, or bounds the common-window total. The experiment supplies the reciprocal contact chart and cyclic service. Identifying parent and daughter species and measuring their charge and energy require independent observations.",
+  "frames": [
+    {
+      "label": "Start on a real receipt",
+      "substrate": "Covered station 32 pays its working neighbour 21. The neighbour can start counting on this receipt alone.",
+      "observer": "Station 21",
+      "clock": "Credit 76 · entry 154",
+      "reading": "The receipt identifies its corresponding payer-side issue. That issue opens the comparison.",
+      "values": [
+        {
+          "label": "Door ordinal",
+          "value": "19"
+        },
+        {
+          "label": "Incoming mask",
+          "value": "31"
+        }
+      ]
+    },
+    {
+      "label": "Stop on the same working door",
+      "substrate": "The same station pays 21 again on the same working door. Each full turn of the payer’s hand includes exactly one collector debit.",
+      "observer": "Station 21",
+      "clock": "Credit 85 · entry 172",
+      "reading": "The ordinal rose from 19 to 22. The neighbour predicts exactly 3 exits in the covered payer’s local book between the two matching issues.",
+      "values": [
+        {
+          "label": "Opening ordinal",
+          "value": "19"
+        },
+        {
+          "label": "Closing ordinal",
+          "value": "22"
+        },
+        {
+          "label": "Predicted exits",
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "label": "Open the outlet book",
+      "substrate": "The sealed book at station 32 can now be read independently.",
+      "observer": "Station 32",
+      "clock": "Compare payer entries 110 and 125",
+      "reading": "The intervening collector debits confirm the prediction. Private funding amounts, an exit cap and a common scheduler time were unnecessary.",
+      "values": [
+        {
+          "label": "Sealed collector entries",
+          "value": "114, 119, 124"
+        },
+        {
+          "label": "Counted exits",
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "label": "Use a common exposure instead",
+      "substrate": "Two outlet journals are covered. Four visible neighbours retain their earlier receipts and then report how often each covered station paid them.",
+      "observer": "Stations 20, 21, 24, 25",
+      "clock": "Second opening · exposure 64",
+      "reading": "The cyclic service and mounted door order fix the hidden count even though both covered stations were directly funded. The decoder had no access to that funding.",
+      "values": [
+        {
+          "label": "Covered stations",
+          "value": "32, 33"
+        },
+        {
+          "label": "Hidden exits",
+          "value": "2"
+        },
+        {
+          "label": "Visible exits",
+          "value": "3"
+        },
+        {
+          "label": "Total",
+          "value": "5"
+        }
+      ]
+    },
+    {
+      "label": "Cover five of the six outlets",
+      "substrate": "The remaining outlet records no exit. The neighbours add their issues to the hidden stations and use equal holdings at the two exposure cuts.",
+      "observer": "Working neighbours 20, 21, 22, 24, 25, 26, 27, 28, 30, 31",
+      "clock": "Second opening · exposure 77",
+      "reading": "The sealed receipts confirm the two inferred exits. The concealed local grant and the two collecting stations are different addresses.",
+      "values": [
+        {
+          "label": "Sealed funded station",
+          "value": "35"
+        },
+        {
+          "label": "Sealed exit stations",
+          "value": "36, 37"
+        },
+        {
+          "label": "Visible exits",
+          "value": "0"
+        },
+        {
+          "label": "Total inferred",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "label": "When the books cannot decide",
+      "substrate": "Two separate native controls fund 33 and 34 together. Only the second also funds covered station 35. Its extra unit goes straight to the collector.",
+      "observer": "All other 37 working observers",
+      "clock": "Sealed station 35 · credit 54, entry 112",
+      "reading": "Every other working book and both designated readers’ reports agree. An arbitrary exposure can retain a genuine two-versus-three ambiguity.",
+      "values": [
+        {
+          "label": "Working transfers",
+          "value": "36"
+        },
+        {
+          "label": "Uncovered histories agreeing",
+          "value": "37"
+        },
+        {
+          "label": "Actual exit counts",
+          "value": "2, 3"
+        }
+      ]
+    }
+  ]
+}

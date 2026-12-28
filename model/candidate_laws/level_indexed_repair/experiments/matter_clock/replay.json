@@ -1,0 +1,116 @@
+{
+  "id": "matter-clock",
+  "title": "Two clocks on one released probe",
+  "rows": [
+    "OW-02",
+    "OW-03",
+    "OW-30"
+  ],
+  "preparation": "Bounded Level 202 patch, seed 1499, grant 15 at observer 0. These transfers precede the separate reserve at flight leg 1,976.",
+  "scope": "A control for reading a carried material phase from two raw receipt clocks. Physical phase, rest energy and matter dispersion remain open.",
+  "frames": [
+    {
+      "label": "First receipt at 17",
+      "substrate": "32 paid door 1, ticket 634, to 17.",
+      "observer": "Observer 17",
+      "clock": "Receipt 1898, local entry 3798",
+      "reading": "One released unit is being tracked by matching each payment to its neighbour’s receipt.",
+      "values": [
+        {
+          "label": "Matched flight leg",
+          "value": "561"
+        }
+      ]
+    },
+    {
+      "label": "An independent clock advances",
+      "substrate": "51 paid door 2, ticket 581, to 72.",
+      "observer": "Observer 72",
+      "clock": "Receipt 1742, local entry 3486",
+      "reading": "Station 72 receives the same unit three times before its first receipt at 28.",
+      "values": [
+        {
+          "label": "Matched flight leg",
+          "value": "586"
+        },
+        {
+          "label": "72’s three receipt counts",
+          "value": "1740, 1741, 1742"
+        }
+      ]
+    },
+    {
+      "label": "First receipt at 28",
+      "substrate": "15 paid door 0, ticket 623, to 28.",
+      "observer": "Observer 28",
+      "clock": "Receipt 1861, local entry 3724",
+      "reading": "The visit to 72 lies between the first readings at 17 and 28.",
+      "values": [
+        {
+          "label": "Matched flight leg",
+          "value": "600"
+        }
+      ]
+    },
+    {
+      "label": "Second receipt at 28",
+      "substrate": "49 paid door 2, ticket 605, to 28.",
+      "observer": "Observer 28",
+      "clock": "Receipt 1862, local entry 3726",
+      "reading": "One whole increment at 28 fits inside the first increment at 17.",
+      "values": [
+        {
+          "label": "Matched flight leg",
+          "value": "602"
+        }
+      ]
+    },
+    {
+      "label": "Forecast from four receipts",
+      "substrate": "28 paid door 1, ticket 622, to 17.",
+      "observer": "Observer 17",
+      "clock": "Receipt 1899, local entry 3800",
+      "reading": "If each credit always adds a fixed amount of a common strictly advancing phase, 28 must see its third visit before 17 sees its third.",
+      "values": [
+        {
+          "label": "Matched flight leg",
+          "value": "603"
+        }
+      ]
+    },
+    {
+      "label": "Third receipt at 17",
+      "substrate": "6 paid door 1, ticket 644, to 17.",
+      "observer": "Observer 17",
+      "clock": "Receipt 1900, local entry 3802",
+      "reading": "17 receives the original again. Its neighbour is still waiting for its third receipt.",
+      "values": [
+        {
+          "label": "Matched flight leg",
+          "value": "605"
+        }
+      ]
+    },
+    {
+      "label": "Third receipt at 28",
+      "substrate": "17 paid door 0, ticket 635, to 28.",
+      "observer": "Observer 28",
+      "clock": "Receipt 1863, local entry 3728",
+      "reading": "17 pays the original directly to 28. The third visits arrived in the opposite order to the fixed-rate forecast.",
+      "values": [
+        {
+          "label": "Matched flight leg",
+          "value": "606"
+        },
+        {
+          "label": "Expected first",
+          "value": "28"
+        },
+        {
+          "label": "Observed first",
+          "value": "17"
+        }
+      ]
+    }
+  ]
+}

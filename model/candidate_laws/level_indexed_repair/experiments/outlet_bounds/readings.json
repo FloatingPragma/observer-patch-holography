@@ -1,0 +1,7178 @@
+{
+  "0": {
+    "sourceSHA256": "7169b3ccbe33045adc6244a913426bbafd1551f17aaf762b34d81e68e73da95c",
+    "windows": 112,
+    "maskSizes": {
+      "1": {
+        "reset": {
+          "comparisons": 672,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 2
+        },
+        "prior": {
+          "comparisons": 672,
+          "exact": 85,
+          "exactWithHiddenGrant": 34,
+          "positiveLower": 34,
+          "maxWidth": 2
+        },
+        "priorWithBalances": {
+          "comparisons": 672,
+          "exact": 188,
+          "exactWithHiddenGrant": 62,
+          "positiveLower": 89,
+          "maxWidth": 2
+        },
+        "unorientedPrior": {
+          "comparisons": 672,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 2
+        },
+        "unorientedWithBalances": {
+          "comparisons": 672,
+          "exact": 111,
+          "exactWithHiddenGrant": 15,
+          "positiveLower": 69,
+          "maxWidth": 2
+        }
+      },
+      "2": {
+        "reset": {
+          "comparisons": 1680,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 4
+        },
+        "prior": {
+          "comparisons": 1680,
+          "exact": 15,
+          "exactWithHiddenGrant": 6,
+          "positiveLower": 168,
+          "maxWidth": 4
+        },
+        "priorWithBalances": {
+          "comparisons": 1680,
+          "exact": 106,
+          "exactWithHiddenGrant": 57,
+          "positiveLower": 434,
+          "maxWidth": 4
+        },
+        "unorientedPrior": {
+          "comparisons": 1680,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 4
+        },
+        "unorientedWithBalances": {
+          "comparisons": 1680,
+          "exact": 36,
+          "exactWithHiddenGrant": 9,
+          "positiveLower": 337,
+          "maxWidth": 4
+        }
+      },
+      "3": {
+        "reset": {
+          "comparisons": 2240,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 6
+        },
+        "prior": {
+          "comparisons": 2240,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 332,
+          "maxWidth": 6
+        },
+        "priorWithBalances": {
+          "comparisons": 2240,
+          "exact": 31,
+          "exactWithHiddenGrant": 16,
+          "positiveLower": 846,
+          "maxWidth": 6
+        },
+        "unorientedPrior": {
+          "comparisons": 2240,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 6
+        },
+        "unorientedWithBalances": {
+          "comparisons": 2240,
+          "exact": 7,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 658,
+          "maxWidth": 6
+        }
+      },
+      "4": {
+        "reset": {
+          "comparisons": 1680,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 8
+        },
+        "prior": {
+          "comparisons": 1680,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 328,
+          "maxWidth": 8
+        },
+        "priorWithBalances": {
+          "comparisons": 1680,
+          "exact": 6,
+          "exactWithHiddenGrant": 4,
+          "positiveLower": 824,
+          "maxWidth": 8
+        },
+        "unorientedPrior": {
+          "comparisons": 1680,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 8
+        },
+        "unorientedWithBalances": {
+          "comparisons": 1680,
+          "exact": 1,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 642,
+          "maxWidth": 8
+        }
+      },
+      "5": {
+        "reset": {
+          "comparisons": 672,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 10
+        },
+        "prior": {
+          "comparisons": 672,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 162,
+          "maxWidth": 10
+        },
+        "priorWithBalances": {
+          "comparisons": 672,
+          "exact": 1,
+          "exactWithHiddenGrant": 1,
+          "positiveLower": 401,
+          "maxWidth": 10
+        },
+        "unorientedPrior": {
+          "comparisons": 672,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 10
+        },
+        "unorientedWithBalances": {
+          "comparisons": 672,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 313,
+          "maxWidth": 10
+        }
+      },
+      "6": {
+        "reset": {
+          "comparisons": 112,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 12
+        },
+        "prior": {
+          "comparisons": 112,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 32,
+          "maxWidth": 11
+        },
+        "priorWithBalances": {
+          "comparisons": 112,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 78,
+          "maxWidth": 10
+        },
+        "unorientedPrior": {
+          "comparisons": 112,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 12
+        },
+        "unorientedWithBalances": {
+          "comparisons": 112,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 61,
+          "maxWidth": 12
+        }
+      }
+    },
+    "examples": {
+      "priorWithBalances": {
+        "1": {
+          "window": 1,
+          "hidden": [
+            32
+          ],
+          "readers": [
+            21,
+            25
+          ],
+          "hiddenCount": 1,
+          "visibleCount": 4,
+          "total": 5,
+          "directlyFundedOnOpening": [],
+          "sealedExitStations": [
+            32
+          ],
+          "witnessDoors": {
+            "32": [
+              {
+                "observer": 21,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  159,
+                  159
+                ]
+              },
+              {
+                "observer": 25,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  161,
+                  165
+                ]
+              }
+            ]
+          }
+        },
+        "2": {
+          "window": 1,
+          "hidden": [
+            32,
+            33
+          ],
+          "readers": [
+            20,
+            21,
+            24,
+            25
+          ],
+          "hiddenCount": 1,
+          "visibleCount": 4,
+          "total": 5,
+          "directlyFundedOnOpening": [
+            33
+          ],
+          "sealedExitStations": [
+            32
+          ],
+          "witnessDoors": {
+            "32": [
+              {
+                "observer": 21,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  159,
+                  159
+                ]
+              },
+              {
+                "observer": 25,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  161,
+                  165
+                ]
+              }
+            ],
+            "33": [
+              {
+                "observer": 20,
+                "toHidden": 0,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  161,
+                  165
+                ]
+              },
+              {
+                "observer": 24,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  159,
+                  159
+                ]
+              }
+            ]
+          }
+        },
+        "3": {
+          "window": 60,
+          "hidden": [
+            33,
+            34,
+            35
+          ],
+          "readers": [
+            20,
+            22,
+            23,
+            24,
+            28,
+            29
+          ],
+          "hiddenCount": 2,
+          "visibleCount": 3,
+          "total": 5,
+          "directlyFundedOnOpening": [
+            34,
+            35
+          ],
+          "sealedExitStations": [
+            33,
+            34
+          ],
+          "witnessDoors": {
+            "33": [
+              {
+                "observer": 20,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  967,
+                  971
+                ]
+              },
+              {
+                "observer": 24,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  1047,
+                  1053
+                ]
+              }
+            ],
+            "34": [
+              {
+                "observer": 23,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  953,
+                  957
+                ]
+              },
+              {
+                "observer": 29,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  931,
+                  937
+                ]
+              }
+            ],
+            "35": [
+              {
+                "observer": 22,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  995,
+                  997
+                ]
+              },
+              {
+                "observer": 28,
+                "toHidden": 0,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  939,
+                  943
+                ]
+              }
+            ]
+          }
+        },
+        "4": {
+          "window": 110,
+          "hidden": [
+            33,
+            34,
+            35,
+            36
+          ],
+          "readers": [
+            20,
+            22,
+            23,
+            24,
+            27,
+            28,
+            29,
+            31
+          ],
+          "hiddenCount": 1,
+          "visibleCount": 0,
+          "total": 1,
+          "directlyFundedOnOpening": [
+            35
+          ],
+          "sealedExitStations": [
+            34
+          ],
+          "witnessDoors": {
+            "33": [
+              {
+                "observer": 20,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1115,
+                  1115
+                ]
+              },
+              {
+                "observer": 24,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1197,
+                  1197
+                ]
+              }
+            ],
+            "34": [
+              {
+                "observer": 23,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1099,
+                  1101
+                ]
+              },
+              {
+                "observer": 29,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1075,
+                  1075
+                ]
+              }
+            ],
+            "35": [
+              {
+                "observer": 22,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1139,
+                  1141
+                ]
+              },
+              {
+                "observer": 28,
+                "toHidden": 0,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  1083,
+                  1087
+                ]
+              }
+            ],
+            "36": [
+              {
+                "observer": 27,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1125,
+                  1125
+                ]
+              },
+              {
+                "observer": 31,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1107,
+                  1111
+                ]
+              }
+            ]
+          }
+        },
+        "5": {
+          "window": 110,
+          "hidden": [
+            33,
+            34,
+            35,
+            36,
+            37
+          ],
+          "readers": [
+            20,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "hiddenCount": 1,
+          "visibleCount": 0,
+          "total": 1,
+          "directlyFundedOnOpening": [
+            35
+          ],
+          "sealedExitStations": [
+            34
+          ],
+          "witnessDoors": {
+            "33": [
+              {
+                "observer": 20,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1115,
+                  1115
+                ]
+              },
+              {
+                "observer": 24,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1197,
+                  1197
+                ]
+              }
+            ],
+            "34": [
+              {
+                "observer": 23,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1099,
+                  1101
+                ]
+              },
+              {
+                "observer": 29,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1075,
+                  1075
+                ]
+              }
+            ],
+            "35": [
+              {
+                "observer": 22,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1139,
+                  1141
+                ]
+              },
+              {
+                "observer": 28,
+                "toHidden": 0,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  1083,
+                  1087
+                ]
+              }
+            ],
+            "36": [
+              {
+                "observer": 27,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1125,
+                  1125
+                ]
+              },
+              {
+                "observer": 31,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1107,
+                  1111
+                ]
+              }
+            ],
+            "37": [
+              {
+                "observer": 26,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1157,
+                  1159
+                ]
+              },
+              {
+                "observer": 30,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1063,
+                  1063
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "unorientedWithBalances": {
+        "1": {
+          "window": 1,
+          "hidden": [
+            32
+          ],
+          "readers": [
+            21,
+            25
+          ],
+          "hiddenCount": 1,
+          "visibleCount": 4,
+          "total": 5,
+          "directlyFundedOnOpening": [],
+          "sealedExitStations": [
+            32
+          ],
+          "witnessDoors": {
+            "32": [
+              {
+                "observer": 21,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  159,
+                  159
+                ]
+              },
+              {
+                "observer": 25,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  161,
+                  165
+                ]
+              }
+            ]
+          }
+        },
+        "2": {
+          "window": 60,
+          "hidden": [
+            33,
+            34
+          ],
+          "readers": [
+            20,
+            23,
+            24,
+            29
+          ],
+          "hiddenCount": 2,
+          "visibleCount": 3,
+          "total": 5,
+          "directlyFundedOnOpening": [
+            34
+          ],
+          "sealedExitStations": [
+            33,
+            34
+          ],
+          "witnessDoors": {
+            "33": [
+              {
+                "observer": 20,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  967,
+                  971
+                ]
+              },
+              {
+                "observer": 24,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  1047,
+                  1053
+                ]
+              }
+            ],
+            "34": [
+              {
+                "observer": 23,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  953,
+                  957
+                ]
+              },
+              {
+                "observer": 29,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  931,
+                  937
+                ]
+              }
+            ]
+          }
+        },
+        "3": {
+          "window": 110,
+          "hidden": [
+            33,
+            34,
+            36
+          ],
+          "readers": [
+            20,
+            23,
+            24,
+            27,
+            29,
+            31
+          ],
+          "hiddenCount": 1,
+          "visibleCount": 0,
+          "total": 1,
+          "directlyFundedOnOpening": [],
+          "sealedExitStations": [
+            34
+          ],
+          "witnessDoors": {
+            "33": [
+              {
+                "observer": 20,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1115,
+                  1115
+                ]
+              },
+              {
+                "observer": 24,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1197,
+                  1197
+                ]
+              }
+            ],
+            "34": [
+              {
+                "observer": 23,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1099,
+                  1101
+                ]
+              },
+              {
+                "observer": 29,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1075,
+                  1075
+                ]
+              }
+            ],
+            "36": [
+              {
+                "observer": 27,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1125,
+                  1125
+                ]
+              },
+              {
+                "observer": 31,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1107,
+                  1111
+                ]
+              }
+            ]
+          }
+        },
+        "4": {
+          "window": 110,
+          "hidden": [
+            33,
+            34,
+            36,
+            37
+          ],
+          "readers": [
+            20,
+            23,
+            24,
+            26,
+            27,
+            29,
+            30,
+            31
+          ],
+          "hiddenCount": 1,
+          "visibleCount": 0,
+          "total": 1,
+          "directlyFundedOnOpening": [],
+          "sealedExitStations": [
+            34
+          ],
+          "witnessDoors": {
+            "33": [
+              {
+                "observer": 20,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1115,
+                  1115
+                ]
+              },
+              {
+                "observer": 24,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1197,
+                  1197
+                ]
+              }
+            ],
+            "34": [
+              {
+                "observer": 23,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1099,
+                  1101
+                ]
+              },
+              {
+                "observer": 29,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1075,
+                  1075
+                ]
+              }
+            ],
+            "36": [
+              {
+                "observer": 27,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1125,
+                  1125
+                ]
+              },
+              {
+                "observer": 31,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1107,
+                  1111
+                ]
+              }
+            ],
+            "37": [
+              {
+                "observer": 26,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1157,
+                  1159
+                ]
+              },
+              {
+                "observer": 30,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  1063,
+                  1063
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "prior": {
+        "1": {
+          "window": 4,
+          "hidden": [
+            33
+          ],
+          "readers": [
+            20,
+            24
+          ],
+          "hiddenCount": 1,
+          "visibleCount": 1,
+          "total": 2,
+          "directlyFundedOnOpening": [
+            33
+          ],
+          "sealedExitStations": [
+            33
+          ],
+          "witnessDoors": {
+            "33": [
+              {
+                "observer": 20,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  171,
+                  177
+                ]
+              },
+              {
+                "observer": 24,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  165,
+                  171
+                ]
+              }
+            ]
+          }
+        },
+        "2": {
+          "window": 58,
+          "hidden": [
+            34,
+            35
+          ],
+          "readers": [
+            22,
+            23,
+            28,
+            29
+          ],
+          "hiddenCount": 2,
+          "visibleCount": 3,
+          "total": 5,
+          "directlyFundedOnOpening": [
+            34,
+            35
+          ],
+          "sealedExitStations": [
+            34,
+            35
+          ],
+          "witnessDoors": {
+            "34": [
+              {
+                "observer": 23,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  945,
+                  951
+                ]
+              },
+              {
+                "observer": 29,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  925,
+                  931
+                ]
+              }
+            ],
+            "35": [
+              {
+                "observer": 22,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  987,
+                  991
+                ]
+              },
+              {
+                "observer": 28,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  931,
+                  937
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    "controls": {
+      "windows": 672,
+      "oneExitRegardlessMisses": 360,
+      "oneNeighbourCountMisses": 146
+    },
+    "allHiddenBounds": {
+      "0": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          1,
+          7
+        ]
+      },
+      "1": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          0,
+          10
+        ],
+        "priorWithBalances": [
+          1,
+          9
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          1,
+          10
+        ]
+      },
+      "2": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          0,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          5
+        ]
+      },
+      "3": {
+        "reset": [
+          0,
+          11
+        ],
+        "prior": [
+          0,
+          11
+        ],
+        "priorWithBalances": [
+          0,
+          10
+        ],
+        "unorientedPrior": [
+          0,
+          11
+        ],
+        "unorientedWithBalances": [
+          0,
+          10
+        ]
+      },
+      "4": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          1,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          0,
+          8
+        ]
+      },
+      "5": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          0,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          0,
+          8
+        ]
+      },
+      "6": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          1,
+          7
+        ]
+      },
+      "7": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          0,
+          10
+        ],
+        "priorWithBalances": [
+          1,
+          9
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          1,
+          10
+        ]
+      },
+      "8": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          7
+        ]
+      },
+      "9": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          0,
+          9
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          1,
+          9
+        ]
+      },
+      "10": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          1,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          0,
+          7
+        ]
+      },
+      "11": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          0,
+          9
+        ],
+        "priorWithBalances": [
+          0,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          0,
+          9
+        ]
+      },
+      "12": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          1,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          0,
+          9
+        ]
+      },
+      "13": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          0,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          0,
+          8
+        ]
+      },
+      "14": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          0,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          7
+        ]
+      },
+      "15": {
+        "reset": [
+          0,
+          11
+        ],
+        "prior": [
+          1,
+          10
+        ],
+        "priorWithBalances": [
+          1,
+          10
+        ],
+        "unorientedPrior": [
+          0,
+          11
+        ],
+        "unorientedWithBalances": [
+          0,
+          11
+        ]
+      },
+      "16": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "17": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          0,
+          9
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          1,
+          9
+        ]
+      },
+      "18": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          0,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "19": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          0,
+          10
+        ],
+        "priorWithBalances": [
+          0,
+          9
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          0,
+          9
+        ]
+      },
+      "20": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "21": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          0,
+          9
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          1,
+          9
+        ]
+      },
+      "22": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          1,
+          9
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          0,
+          9
+        ]
+      },
+      "23": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          0,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          7
+        ]
+      },
+      "24": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          0,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          7
+        ]
+      },
+      "25": {
+        "reset": [
+          0,
+          11
+        ],
+        "prior": [
+          1,
+          10
+        ],
+        "priorWithBalances": [
+          1,
+          10
+        ],
+        "unorientedPrior": [
+          0,
+          11
+        ],
+        "unorientedWithBalances": [
+          0,
+          11
+        ]
+      },
+      "26": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "27": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          0,
+          9
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          1,
+          9
+        ]
+      },
+      "28": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          0,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "29": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          0,
+          10
+        ],
+        "priorWithBalances": [
+          0,
+          9
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          0,
+          9
+        ]
+      },
+      "30": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "31": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          0,
+          9
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          1,
+          9
+        ]
+      },
+      "32": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          0,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          0,
+          7
+        ]
+      },
+      "33": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          1,
+          9
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          0,
+          9
+        ]
+      },
+      "34": {
+        "reset": [
+          0,
+          11
+        ],
+        "prior": [
+          1,
+          10
+        ],
+        "priorWithBalances": [
+          1,
+          10
+        ],
+        "unorientedPrior": [
+          0,
+          11
+        ],
+        "unorientedWithBalances": [
+          0,
+          11
+        ]
+      },
+      "35": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "36": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          0,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          7
+        ]
+      },
+      "37": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          1,
+          9
+        ],
+        "priorWithBalances": [
+          1,
+          9
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          0,
+          10
+        ]
+      },
+      "38": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "39": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "40": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          0,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "41": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          0,
+          9
+        ],
+        "priorWithBalances": [
+          0,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          0,
+          8
+        ]
+      },
+      "42": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "43": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          0,
+          9
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          1,
+          9
+        ]
+      },
+      "44": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          0,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          0,
+          7
+        ]
+      },
+      "45": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          1,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          0,
+          9
+        ]
+      },
+      "46": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          0,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          0,
+          8
+        ]
+      },
+      "47": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          1,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          0,
+          9
+        ]
+      },
+      "48": {
+        "reset": [
+          0,
+          12
+        ],
+        "prior": [
+          1,
+          11
+        ],
+        "priorWithBalances": [
+          1,
+          11
+        ],
+        "unorientedPrior": [
+          0,
+          12
+        ],
+        "unorientedWithBalances": [
+          0,
+          12
+        ]
+      },
+      "49": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "50": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          1,
+          7
+        ]
+      },
+      "51": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          1,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "52": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          4
+        ],
+        "priorWithBalances": [
+          0,
+          3
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          5
+        ]
+      },
+      "53": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          4
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "54": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          4
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "55": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          4
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          5
+        ]
+      },
+      "57": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          3
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          4
+        ]
+      },
+      "58": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          2,
+          8
+        ],
+        "priorWithBalances": [
+          2,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "59": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          1,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          5
+        ]
+      },
+      "60": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          1,
+          9
+        ],
+        "priorWithBalances": [
+          2,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          2,
+          9
+        ]
+      },
+      "61": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          1,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "62": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          1,
+          7
+        ],
+        "priorWithBalances": [
+          2,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          2,
+          7
+        ]
+      },
+      "63": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          1,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          5
+        ]
+      },
+      "64": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          0,
+          10
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          1,
+          9
+        ]
+      },
+      "65": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          1,
+          7
+        ]
+      },
+      "66": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "67": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "68": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          1,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "69": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "70": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          1,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "71": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          5
+        ]
+      },
+      "72": {
+        "reset": [
+          0,
+          11
+        ],
+        "prior": [
+          1,
+          10
+        ],
+        "priorWithBalances": [
+          1,
+          10
+        ],
+        "unorientedPrior": [
+          0,
+          11
+        ],
+        "unorientedWithBalances": [
+          1,
+          10
+        ]
+      },
+      "73": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          0,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "74": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          1,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "75": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          1,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          0,
+          8
+        ]
+      },
+      "76": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          1,
+          5
+        ],
+        "priorWithBalances": [
+          1,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "77": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          1,
+          6
+        ],
+        "priorWithBalances": [
+          1,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          7
+        ]
+      },
+      "78": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          0,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          0,
+          9
+        ]
+      },
+      "79": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          1,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          0,
+          9
+        ]
+      },
+      "80": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "81": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          1,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "82": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          1,
+          8
+        ],
+        "priorWithBalances": [
+          2,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          2,
+          8
+        ]
+      },
+      "83": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "84": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          1,
+          7
+        ],
+        "priorWithBalances": [
+          2,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          2,
+          7
+        ]
+      },
+      "85": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          1,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          1,
+          5
+        ]
+      },
+      "86": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          1,
+          7
+        ],
+        "priorWithBalances": [
+          2,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          2,
+          7
+        ]
+      },
+      "87": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "88": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          7
+        ]
+      },
+      "89": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          1,
+          6
+        ],
+        "priorWithBalances": [
+          1,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          0,
+          7
+        ]
+      },
+      "90": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          1,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "91": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          1,
+          9
+        ],
+        "priorWithBalances": [
+          1,
+          9
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          0,
+          10
+        ]
+      },
+      "92": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "93": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          1,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "94": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          1,
+          9
+        ],
+        "priorWithBalances": [
+          2,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          2,
+          9
+        ]
+      },
+      "95": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "96": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          1,
+          8
+        ],
+        "priorWithBalances": [
+          2,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          2,
+          8
+        ]
+      },
+      "97": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          0,
+          9
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "98": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          1,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "99": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "100": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          0,
+          9
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          1,
+          9
+        ]
+      },
+      "101": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          1,
+          7
+        ],
+        "priorWithBalances": [
+          2,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          7
+        ]
+      },
+      "102": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "103": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "104": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          1,
+          8
+        ],
+        "priorWithBalances": [
+          2,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          2,
+          8
+        ]
+      },
+      "105": {
+        "reset": [
+          0,
+          12
+        ],
+        "prior": [
+          2,
+          10
+        ],
+        "priorWithBalances": [
+          2,
+          9
+        ],
+        "unorientedPrior": [
+          0,
+          12
+        ],
+        "unorientedWithBalances": [
+          1,
+          10
+        ]
+      },
+      "106": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          4
+        ],
+        "priorWithBalances": [
+          0,
+          4
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          5
+        ]
+      },
+      "107": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "108": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          4
+        ],
+        "priorWithBalances": [
+          1,
+          4
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          4
+        ]
+      },
+      "109": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          1,
+          4
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          4
+        ]
+      },
+      "110": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          4
+        ],
+        "priorWithBalances": [
+          1,
+          2
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          3
+        ]
+      },
+      "111": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          4
+        ],
+        "priorWithBalances": [
+          0,
+          2
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          3
+        ]
+      },
+      "112": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          3
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          4
+        ]
+      }
+    },
+    "markers": {
+      "verifiedPairs": 93688,
+      "atLeastTwoExits": 92195,
+      "markerReceipts": 1505,
+      "example": {
+        "covered": 32,
+        "observer": 21,
+        "markerStart": {
+          "ordinal": 19,
+          "entry": 154,
+          "credit": 76,
+          "mask": 31
+        },
+        "markerEnd": {
+          "ordinal": 22,
+          "entry": 172,
+          "credit": 85,
+          "mask": 31
+        },
+        "payerEntries": [
+          110,
+          125
+        ],
+        "hiddenExits": 3,
+        "sealedExitEntries": [
+          114,
+          119,
+          124
+        ]
+      }
+    }
+  },
+  "1": {
+    "sourceSHA256": "46634b3f0a0a12e1d6be1d40492e4de2aee971eac08ccd520e1bca2563b90725",
+    "windows": 112,
+    "maskSizes": {
+      "1": {
+        "reset": {
+          "comparisons": 672,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 2
+        },
+        "prior": {
+          "comparisons": 672,
+          "exact": 110,
+          "exactWithHiddenGrant": 49,
+          "positiveLower": 49,
+          "maxWidth": 2
+        },
+        "priorWithBalances": {
+          "comparisons": 672,
+          "exact": 210,
+          "exactWithHiddenGrant": 68,
+          "positiveLower": 116,
+          "maxWidth": 2
+        },
+        "unorientedPrior": {
+          "comparisons": 672,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 2
+        },
+        "unorientedWithBalances": {
+          "comparisons": 672,
+          "exact": 93,
+          "exactWithHiddenGrant": 4,
+          "positiveLower": 67,
+          "maxWidth": 2
+        }
+      },
+      "2": {
+        "reset": {
+          "comparisons": 1680,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 4
+        },
+        "prior": {
+          "comparisons": 1680,
+          "exact": 31,
+          "exactWithHiddenGrant": 15,
+          "positiveLower": 232,
+          "maxWidth": 4
+        },
+        "priorWithBalances": {
+          "comparisons": 1680,
+          "exact": 156,
+          "exactWithHiddenGrant": 75,
+          "positiveLower": 534,
+          "maxWidth": 4
+        },
+        "unorientedPrior": {
+          "comparisons": 1680,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 4
+        },
+        "unorientedWithBalances": {
+          "comparisons": 1680,
+          "exact": 34,
+          "exactWithHiddenGrant": 6,
+          "positiveLower": 327,
+          "maxWidth": 4
+        }
+      },
+      "3": {
+        "reset": {
+          "comparisons": 2240,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 6
+        },
+        "prior": {
+          "comparisons": 2240,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 438,
+          "maxWidth": 6
+        },
+        "priorWithBalances": {
+          "comparisons": 2240,
+          "exact": 62,
+          "exactWithHiddenGrant": 31,
+          "positiveLower": 986,
+          "maxWidth": 6
+        },
+        "unorientedPrior": {
+          "comparisons": 2240,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 6
+        },
+        "unorientedWithBalances": {
+          "comparisons": 2240,
+          "exact": 9,
+          "exactWithHiddenGrant": 2,
+          "positiveLower": 638,
+          "maxWidth": 6
+        }
+      },
+      "4": {
+        "reset": {
+          "comparisons": 1680,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 8
+        },
+        "prior": {
+          "comparisons": 1680,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 412,
+          "maxWidth": 8
+        },
+        "priorWithBalances": {
+          "comparisons": 1680,
+          "exact": 13,
+          "exactWithHiddenGrant": 7,
+          "positiveLower": 913,
+          "maxWidth": 8
+        },
+        "unorientedPrior": {
+          "comparisons": 1680,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 8
+        },
+        "unorientedWithBalances": {
+          "comparisons": 1680,
+          "exact": 1,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 622,
+          "maxWidth": 8
+        }
+      },
+      "5": {
+        "reset": {
+          "comparisons": 672,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 10
+        },
+        "prior": {
+          "comparisons": 672,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 193,
+          "maxWidth": 9
+        },
+        "priorWithBalances": {
+          "comparisons": 672,
+          "exact": 1,
+          "exactWithHiddenGrant": 1,
+          "positiveLower": 424,
+          "maxWidth": 9
+        },
+        "unorientedPrior": {
+          "comparisons": 672,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 10
+        },
+        "unorientedWithBalances": {
+          "comparisons": 672,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 303,
+          "maxWidth": 10
+        }
+      },
+      "6": {
+        "reset": {
+          "comparisons": 112,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 12
+        },
+        "prior": {
+          "comparisons": 112,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 36,
+          "maxWidth": 10
+        },
+        "priorWithBalances": {
+          "comparisons": 112,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 79,
+          "maxWidth": 10
+        },
+        "unorientedPrior": {
+          "comparisons": 112,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 0,
+          "maxWidth": 12
+        },
+        "unorientedWithBalances": {
+          "comparisons": 112,
+          "exact": 0,
+          "exactWithHiddenGrant": 0,
+          "positiveLower": 59,
+          "maxWidth": 12
+        }
+      }
+    },
+    "examples": {
+      "prior": {
+        "1": {
+          "window": 3,
+          "hidden": [
+            32
+          ],
+          "readers": [
+            21,
+            25
+          ],
+          "hiddenCount": 1,
+          "visibleCount": 4,
+          "total": 5,
+          "directlyFundedOnOpening": [
+            32
+          ],
+          "sealedExitStations": [
+            32
+          ],
+          "witnessDoors": {
+            "32": [
+              {
+                "observer": 21,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  165,
+                  171
+                ]
+              },
+              {
+                "observer": 25,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  161,
+                  167
+                ]
+              }
+            ]
+          }
+        },
+        "2": {
+          "window": 64,
+          "hidden": [
+            32,
+            33
+          ],
+          "readers": [
+            20,
+            21,
+            24,
+            25
+          ],
+          "hiddenCount": 2,
+          "visibleCount": 3,
+          "total": 5,
+          "directlyFundedOnOpening": [
+            32,
+            33
+          ],
+          "sealedExitStations": [
+            32,
+            33
+          ],
+          "witnessDoors": {
+            "32": [
+              {
+                "observer": 21,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  671,
+                  677
+                ]
+              },
+              {
+                "observer": 25,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  679,
+                  685
+                ]
+              }
+            ],
+            "33": [
+              {
+                "observer": 20,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  673,
+                  679
+                ]
+              },
+              {
+                "observer": 24,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  661,
+                  667
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "priorWithBalances": {
+        "1": {
+          "window": 3,
+          "hidden": [
+            32
+          ],
+          "readers": [
+            21,
+            25
+          ],
+          "hiddenCount": 1,
+          "visibleCount": 4,
+          "total": 5,
+          "directlyFundedOnOpening": [
+            32
+          ],
+          "sealedExitStations": [
+            32
+          ],
+          "witnessDoors": {
+            "32": [
+              {
+                "observer": 21,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  165,
+                  171
+                ]
+              },
+              {
+                "observer": 25,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  161,
+                  167
+                ]
+              }
+            ]
+          }
+        },
+        "2": {
+          "window": 60,
+          "hidden": [
+            32,
+            33
+          ],
+          "readers": [
+            20,
+            21,
+            24,
+            25
+          ],
+          "hiddenCount": 2,
+          "visibleCount": 3,
+          "total": 5,
+          "directlyFundedOnOpening": [
+            32
+          ],
+          "sealedExitStations": [
+            32,
+            33
+          ],
+          "witnessDoors": {
+            "32": [
+              {
+                "observer": 21,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  659,
+                  665
+                ]
+              },
+              {
+                "observer": 25,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  667,
+                  673
+                ]
+              }
+            ],
+            "33": [
+              {
+                "observer": 20,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  661,
+                  667
+                ]
+              },
+              {
+                "observer": 24,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  653,
+                  655
+                ]
+              }
+            ]
+          }
+        },
+        "3": {
+          "window": 64,
+          "hidden": [
+            32,
+            33,
+            34
+          ],
+          "readers": [
+            20,
+            21,
+            23,
+            24,
+            25,
+            29
+          ],
+          "hiddenCount": 3,
+          "visibleCount": 2,
+          "total": 5,
+          "directlyFundedOnOpening": [
+            32,
+            33
+          ],
+          "sealedExitStations": [
+            32,
+            33,
+            34
+          ],
+          "witnessDoors": {
+            "32": [
+              {
+                "observer": 21,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  671,
+                  677
+                ]
+              },
+              {
+                "observer": 25,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  679,
+                  685
+                ]
+              }
+            ],
+            "33": [
+              {
+                "observer": 20,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  673,
+                  679
+                ]
+              },
+              {
+                "observer": 24,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  661,
+                  667
+                ]
+              }
+            ],
+            "34": [
+              {
+                "observer": 23,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  669,
+                  675
+                ]
+              },
+              {
+                "observer": 29,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  669,
+                  673
+                ]
+              }
+            ]
+          }
+        },
+        "4": {
+          "window": 78,
+          "hidden": [
+            32,
+            33,
+            34,
+            35
+          ],
+          "readers": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            28,
+            29
+          ],
+          "hiddenCount": 4,
+          "visibleCount": 0,
+          "total": 4,
+          "directlyFundedOnOpening": [
+            32,
+            33
+          ],
+          "sealedExitStations": [
+            32,
+            33,
+            34,
+            35
+          ],
+          "witnessDoors": {
+            "32": [
+              {
+                "observer": 21,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  713,
+                  719
+                ]
+              },
+              {
+                "observer": 25,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  721,
+                  727
+                ]
+              }
+            ],
+            "33": [
+              {
+                "observer": 20,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  715,
+                  721
+                ]
+              },
+              {
+                "observer": 24,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  703,
+                  709
+                ]
+              }
+            ],
+            "34": [
+              {
+                "observer": 23,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  711,
+                  717
+                ]
+              },
+              {
+                "observer": 29,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  711,
+                  715
+                ]
+              }
+            ],
+            "35": [
+              {
+                "observer": 22,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  705,
+                  711
+                ]
+              },
+              {
+                "observer": 28,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  691,
+                  695
+                ]
+              }
+            ]
+          }
+        },
+        "5": {
+          "window": 77,
+          "hidden": [
+            32,
+            33,
+            35,
+            36,
+            37
+          ],
+          "readers": [
+            20,
+            21,
+            22,
+            24,
+            25,
+            26,
+            27,
+            28,
+            30,
+            31
+          ],
+          "hiddenCount": 2,
+          "visibleCount": 0,
+          "total": 2,
+          "directlyFundedOnOpening": [
+            35
+          ],
+          "sealedExitStations": [
+            36,
+            37
+          ],
+          "witnessDoors": {
+            "32": [
+              {
+                "observer": 21,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  713,
+                  713
+                ]
+              },
+              {
+                "observer": 25,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  721,
+                  721
+                ]
+              }
+            ],
+            "33": [
+              {
+                "observer": 20,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  715,
+                  715
+                ]
+              },
+              {
+                "observer": 24,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  703,
+                  703
+                ]
+              }
+            ],
+            "35": [
+              {
+                "observer": 22,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  705,
+                  705
+                ]
+              },
+              {
+                "observer": 28,
+                "toHidden": 0,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  689,
+                  691
+                ]
+              }
+            ],
+            "36": [
+              {
+                "observer": 27,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  713,
+                  713
+                ]
+              },
+              {
+                "observer": 31,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  703,
+                  705
+                ]
+              }
+            ],
+            "37": [
+              {
+                "observer": 26,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  701,
+                  701
+                ]
+              },
+              {
+                "observer": 30,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  691,
+                  693
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "unorientedWithBalances": {
+        "1": {
+          "window": 14,
+          "hidden": [
+            32
+          ],
+          "readers": [
+            21,
+            25
+          ],
+          "hiddenCount": 1,
+          "visibleCount": 0,
+          "total": 1,
+          "directlyFundedOnOpening": [],
+          "sealedExitStations": [
+            32
+          ],
+          "witnessDoors": {
+            "32": [
+              {
+                "observer": 21,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  201,
+                  205
+                ]
+              },
+              {
+                "observer": 25,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  197,
+                  201
+                ]
+              }
+            ]
+          }
+        },
+        "2": {
+          "window": 68,
+          "hidden": [
+            33,
+            34
+          ],
+          "readers": [
+            20,
+            23,
+            24,
+            29
+          ],
+          "hiddenCount": 2,
+          "visibleCount": 2,
+          "total": 4,
+          "directlyFundedOnOpening": [],
+          "sealedExitStations": [
+            33,
+            34
+          ],
+          "witnessDoors": {
+            "33": [
+              {
+                "observer": 20,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  685,
+                  691
+                ]
+              },
+              {
+                "observer": 24,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  677,
+                  679
+                ]
+              }
+            ],
+            "34": [
+              {
+                "observer": 23,
+                "toHidden": 1,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  681,
+                  687
+                ]
+              },
+              {
+                "observer": 29,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  681,
+                  685
+                ]
+              }
+            ]
+          }
+        },
+        "3": {
+          "window": 112,
+          "hidden": [
+            33,
+            34,
+            35
+          ],
+          "readers": [
+            20,
+            22,
+            23,
+            24,
+            28,
+            29
+          ],
+          "hiddenCount": 1,
+          "visibleCount": 0,
+          "total": 1,
+          "directlyFundedOnOpening": [],
+          "sealedExitStations": [
+            34
+          ],
+          "witnessDoors": {
+            "33": [
+              {
+                "observer": 20,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  811,
+                  811
+                ]
+              },
+              {
+                "observer": 24,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  799,
+                  799
+                ]
+              }
+            ],
+            "34": [
+              {
+                "observer": 23,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  807,
+                  807
+                ]
+              },
+              {
+                "observer": 29,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  801,
+                  805
+                ]
+              }
+            ],
+            "35": [
+              {
+                "observer": 22,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  799,
+                  801
+                ]
+              },
+              {
+                "observer": 28,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  785,
+                  785
+                ]
+              }
+            ]
+          }
+        },
+        "4": {
+          "window": 110,
+          "hidden": [
+            33,
+            34,
+            36,
+            37
+          ],
+          "readers": [
+            20,
+            23,
+            24,
+            26,
+            27,
+            29,
+            30,
+            31
+          ],
+          "hiddenCount": 1,
+          "visibleCount": 0,
+          "total": 1,
+          "directlyFundedOnOpening": [],
+          "sealedExitStations": [
+            33
+          ],
+          "witnessDoors": {
+            "33": [
+              {
+                "observer": 20,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  805,
+                  805
+                ]
+              },
+              {
+                "observer": 24,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  797,
+                  799
+                ]
+              }
+            ],
+            "34": [
+              {
+                "observer": 23,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  801,
+                  801
+                ]
+              },
+              {
+                "observer": 29,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  801,
+                  801
+                ]
+              }
+            ],
+            "36": [
+              {
+                "observer": 27,
+                "toHidden": 0,
+                "fromHidden": 1,
+                "localCutEntries": [
+                  807,
+                  809
+                ]
+              },
+              {
+                "observer": 31,
+                "toHidden": 1,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  793,
+                  795
+                ]
+              }
+            ],
+            "37": [
+              {
+                "observer": 26,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  791,
+                  791
+                ]
+              },
+              {
+                "observer": 30,
+                "toHidden": 0,
+                "fromHidden": 0,
+                "localCutEntries": [
+                  783,
+                  783
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    "controls": {
+      "windows": 672,
+      "oneExitRegardlessMisses": 360,
+      "oneNeighbourCountMisses": 184
+    },
+    "allHiddenBounds": {
+      "0": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          0,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "1": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          0,
+          10
+        ],
+        "priorWithBalances": [
+          0,
+          10
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          0,
+          10
+        ]
+      },
+      "2": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          0,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          7
+        ]
+      },
+      "3": {
+        "reset": [
+          0,
+          11
+        ],
+        "prior": [
+          1,
+          10
+        ],
+        "priorWithBalances": [
+          1,
+          10
+        ],
+        "unorientedPrior": [
+          0,
+          11
+        ],
+        "unorientedWithBalances": [
+          0,
+          11
+        ]
+      },
+      "4": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          0,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          7
+        ]
+      },
+      "5": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          0,
+          9
+        ],
+        "priorWithBalances": [
+          0,
+          9
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          0,
+          9
+        ]
+      },
+      "6": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "7": {
+        "reset": [
+          0,
+          11
+        ],
+        "prior": [
+          1,
+          10
+        ],
+        "priorWithBalances": [
+          1,
+          10
+        ],
+        "unorientedPrior": [
+          0,
+          11
+        ],
+        "unorientedWithBalances": [
+          0,
+          11
+        ]
+      },
+      "8": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          0,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "9": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          0,
+          9
+        ],
+        "priorWithBalances": [
+          0,
+          9
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          0,
+          9
+        ]
+      },
+      "10": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          0,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          7
+        ]
+      },
+      "11": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          1,
+          9
+        ],
+        "priorWithBalances": [
+          1,
+          9
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          0,
+          10
+        ]
+      },
+      "12": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          0,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          7
+        ]
+      },
+      "13": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          0,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          0,
+          8
+        ]
+      },
+      "14": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          1,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          1,
+          7
+        ]
+      },
+      "15": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          1,
+          8
+        ],
+        "priorWithBalances": [
+          2,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          1,
+          9
+        ]
+      },
+      "16": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          1,
+          6
+        ],
+        "priorWithBalances": [
+          1,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          0,
+          7
+        ]
+      },
+      "17": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          1,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          0,
+          9
+        ]
+      },
+      "18": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "19": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          1,
+          7
+        ],
+        "priorWithBalances": [
+          2,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "20": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "21": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "22": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          1,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          0,
+          8
+        ]
+      },
+      "23": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          0,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          7
+        ]
+      },
+      "24": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          7
+        ]
+      },
+      "25": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          2,
+          8
+        ],
+        "priorWithBalances": [
+          2,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          0,
+          10
+        ]
+      },
+      "26": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          0,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          7
+        ]
+      },
+      "27": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          1,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          0,
+          8
+        ]
+      },
+      "28": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          0,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          0,
+          8
+        ]
+      },
+      "29": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          2,
+          7
+        ],
+        "priorWithBalances": [
+          2,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          0,
+          9
+        ]
+      },
+      "30": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          0,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          7
+        ]
+      },
+      "31": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          1,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          0,
+          9
+        ]
+      },
+      "32": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "33": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          1,
+          7
+        ],
+        "priorWithBalances": [
+          2,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "34": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          1,
+          9
+        ],
+        "priorWithBalances": [
+          1,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          0,
+          9
+        ]
+      },
+      "35": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "36": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          1,
+          7
+        ]
+      },
+      "37": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "38": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          1,
+          8
+        ],
+        "priorWithBalances": [
+          2,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "39": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          1,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          1,
+          7
+        ]
+      },
+      "40": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          7
+        ]
+      },
+      "41": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "42": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "43": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "44": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          7
+        ]
+      },
+      "45": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          1,
+          7
+        ]
+      },
+      "46": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          7
+        ]
+      },
+      "47": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          1,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "48": {
+        "reset": [
+          0,
+          12
+        ],
+        "prior": [
+          2,
+          10
+        ],
+        "priorWithBalances": [
+          2,
+          9
+        ],
+        "unorientedPrior": [
+          0,
+          12
+        ],
+        "unorientedWithBalances": [
+          0,
+          11
+        ]
+      },
+      "49": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          4
+        ],
+        "priorWithBalances": [
+          0,
+          4
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "50": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "51": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "52": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          5
+        ]
+      },
+      "53": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          0,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "54": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "55": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "57": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          4
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          5
+        ]
+      },
+      "58": {
+        "reset": [
+          0,
+          11
+        ],
+        "prior": [
+          1,
+          10
+        ],
+        "priorWithBalances": [
+          1,
+          9
+        ],
+        "unorientedPrior": [
+          0,
+          11
+        ],
+        "unorientedWithBalances": [
+          0,
+          10
+        ]
+      },
+      "59": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          1,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "60": {
+        "reset": [
+          0,
+          11
+        ],
+        "prior": [
+          1,
+          10
+        ],
+        "priorWithBalances": [
+          2,
+          9
+        ],
+        "unorientedPrior": [
+          0,
+          11
+        ],
+        "unorientedWithBalances": [
+          1,
+          10
+        ]
+      },
+      "61": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          1,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "62": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          0,
+          10
+        ],
+        "priorWithBalances": [
+          1,
+          9
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          1,
+          9
+        ]
+      },
+      "63": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          4
+        ],
+        "priorWithBalances": [
+          1,
+          4
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          5
+        ]
+      },
+      "64": {
+        "reset": [
+          0,
+          11
+        ],
+        "prior": [
+          2,
+          9
+        ],
+        "priorWithBalances": [
+          3,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          11
+        ],
+        "unorientedWithBalances": [
+          1,
+          9
+        ]
+      },
+      "65": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          1,
+          4
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "66": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          1,
+          9
+        ],
+        "priorWithBalances": [
+          2,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          1,
+          9
+        ]
+      },
+      "67": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          2,
+          4
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          2,
+          6
+        ]
+      },
+      "68": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          1,
+          9
+        ],
+        "priorWithBalances": [
+          3,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          2,
+          8
+        ]
+      },
+      "69": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          2,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          2,
+          6
+        ]
+      },
+      "70": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          0,
+          9
+        ],
+        "priorWithBalances": [
+          2,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          2,
+          7
+        ]
+      },
+      "71": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          4
+        ],
+        "priorWithBalances": [
+          1,
+          3
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          4
+        ]
+      },
+      "72": {
+        "reset": [
+          0,
+          11
+        ],
+        "prior": [
+          2,
+          9
+        ],
+        "priorWithBalances": [
+          3,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          11
+        ],
+        "unorientedWithBalances": [
+          1,
+          8
+        ]
+      },
+      "73": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          1,
+          4
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          5
+        ]
+      },
+      "74": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          1,
+          9
+        ],
+        "priorWithBalances": [
+          2,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          1,
+          9
+        ]
+      },
+      "75": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          1,
+          4
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          5
+        ]
+      },
+      "76": {
+        "reset": [
+          0,
+          9
+        ],
+        "prior": [
+          1,
+          8
+        ],
+        "priorWithBalances": [
+          2,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          9
+        ],
+        "unorientedWithBalances": [
+          1,
+          9
+        ]
+      },
+      "77": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          4
+        ],
+        "priorWithBalances": [
+          2,
+          3
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          2,
+          5
+        ]
+      },
+      "78": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          2,
+          8
+        ],
+        "priorWithBalances": [
+          4,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          2,
+          8
+        ]
+      },
+      "79": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          2,
+          4
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          2,
+          5
+        ]
+      },
+      "80": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          2,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          2,
+          6
+        ]
+      },
+      "81": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          4
+        ],
+        "priorWithBalances": [
+          0,
+          2
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          4
+        ]
+      },
+      "82": {
+        "reset": [
+          0,
+          12
+        ],
+        "prior": [
+          2,
+          10
+        ],
+        "priorWithBalances": [
+          2,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          12
+        ],
+        "unorientedWithBalances": [
+          0,
+          10
+        ]
+      },
+      "83": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "84": {
+        "reset": [
+          0,
+          11
+        ],
+        "prior": [
+          1,
+          10
+        ],
+        "priorWithBalances": [
+          1,
+          10
+        ],
+        "unorientedPrior": [
+          0,
+          11
+        ],
+        "unorientedWithBalances": [
+          0,
+          11
+        ]
+      },
+      "85": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "86": {
+        "reset": [
+          0,
+          10
+        ],
+        "prior": [
+          1,
+          9
+        ],
+        "priorWithBalances": [
+          1,
+          9
+        ],
+        "unorientedPrior": [
+          0,
+          10
+        ],
+        "unorientedWithBalances": [
+          0,
+          10
+        ]
+      },
+      "87": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          4
+        ],
+        "priorWithBalances": [
+          1,
+          4
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "88": {
+        "reset": [
+          0,
+          11
+        ],
+        "prior": [
+          2,
+          9
+        ],
+        "priorWithBalances": [
+          3,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          11
+        ],
+        "unorientedWithBalances": [
+          1,
+          10
+        ]
+      },
+      "89": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "90": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          7
+        ]
+      },
+      "91": {
+        "reset": [
+          0,
+          11
+        ],
+        "prior": [
+          2,
+          9
+        ],
+        "priorWithBalances": [
+          3,
+          8
+        ],
+        "unorientedPrior": [
+          0,
+          11
+        ],
+        "unorientedWithBalances": [
+          1,
+          10
+        ]
+      },
+      "92": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          4
+        ],
+        "priorWithBalances": [
+          1,
+          4
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "93": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          4
+        ],
+        "priorWithBalances": [
+          0,
+          3
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          5
+        ]
+      },
+      "94": {
+        "reset": [
+          0,
+          12
+        ],
+        "prior": [
+          2,
+          10
+        ],
+        "priorWithBalances": [
+          2,
+          9
+        ],
+        "unorientedPrior": [
+          0,
+          12
+        ],
+        "unorientedWithBalances": [
+          0,
+          11
+        ]
+      },
+      "95": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "96": {
+        "reset": [
+          0,
+          11
+        ],
+        "prior": [
+          1,
+          10
+        ],
+        "priorWithBalances": [
+          1,
+          10
+        ],
+        "unorientedPrior": [
+          0,
+          11
+        ],
+        "unorientedWithBalances": [
+          0,
+          11
+        ]
+      },
+      "97": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          1,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "98": {
+        "reset": [
+          0,
+          11
+        ],
+        "prior": [
+          1,
+          10
+        ],
+        "priorWithBalances": [
+          2,
+          9
+        ],
+        "unorientedPrior": [
+          0,
+          11
+        ],
+        "unorientedWithBalances": [
+          1,
+          10
+        ]
+      },
+      "99": {
+        "reset": [
+          0,
+          7
+        ],
+        "prior": [
+          0,
+          7
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          7
+        ],
+        "unorientedWithBalances": [
+          1,
+          7
+        ]
+      },
+      "100": {
+        "reset": [
+          0,
+          8
+        ],
+        "prior": [
+          0,
+          8
+        ],
+        "priorWithBalances": [
+          1,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          8
+        ],
+        "unorientedWithBalances": [
+          1,
+          7
+        ]
+      },
+      "101": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          4
+        ],
+        "priorWithBalances": [
+          1,
+          3
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          5
+        ]
+      },
+      "102": {
+        "reset": [
+          0,
+          11
+        ],
+        "prior": [
+          2,
+          9
+        ],
+        "priorWithBalances": [
+          3,
+          7
+        ],
+        "unorientedPrior": [
+          0,
+          11
+        ],
+        "unorientedWithBalances": [
+          1,
+          9
+        ]
+      },
+      "103": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          4
+        ],
+        "priorWithBalances": [
+          0,
+          3
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          5
+        ]
+      },
+      "104": {
+        "reset": [
+          0,
+          12
+        ],
+        "prior": [
+          2,
+          10
+        ],
+        "priorWithBalances": [
+          2,
+          9
+        ],
+        "unorientedPrior": [
+          0,
+          12
+        ],
+        "unorientedWithBalances": [
+          0,
+          11
+        ]
+      },
+      "105": {
+        "reset": [
+          0,
+          12
+        ],
+        "prior": [
+          2,
+          10
+        ],
+        "priorWithBalances": [
+          2,
+          10
+        ],
+        "unorientedPrior": [
+          0,
+          12
+        ],
+        "unorientedWithBalances": [
+          0,
+          12
+        ]
+      },
+      "106": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          4
+        ],
+        "priorWithBalances": [
+          0,
+          4
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "107": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          0,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          0,
+          6
+        ]
+      },
+      "108": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          1,
+          6
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          6
+        ]
+      },
+      "109": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          1,
+          5
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          5
+        ]
+      },
+      "110": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          5
+        ],
+        "priorWithBalances": [
+          1,
+          3
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          3
+        ]
+      },
+      "111": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          6
+        ],
+        "priorWithBalances": [
+          1,
+          4
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          4
+        ]
+      },
+      "112": {
+        "reset": [
+          0,
+          6
+        ],
+        "prior": [
+          0,
+          4
+        ],
+        "priorWithBalances": [
+          1,
+          3
+        ],
+        "unorientedPrior": [
+          0,
+          6
+        ],
+        "unorientedWithBalances": [
+          1,
+          4
+        ]
+      }
+    },
+    "markers": {
+      "verifiedPairs": 46996,
+      "atLeastTwoExits": 45940,
+      "markerReceipts": 1068,
+      "example": {
+        "covered": 32,
+        "observer": 21,
+        "markerStart": {
+          "ordinal": 20,
+          "entry": 164,
+          "credit": 81,
+          "mask": 31
+        },
+        "markerEnd": {
+          "ordinal": 23,
+          "entry": 182,
+          "credit": 90,
+          "mask": 31
+        },
+        "payerEntries": [
+          114,
+          129
+        ],
+        "hiddenExits": 3,
+        "sealedExitEntries": [
+          117,
+          122,
+          127
+        ]
+      }
+    }
+  },
+  "indistinguishable": {
+    "covered": 35,
+    "counts": [
+      2,
+      3
+    ],
+    "unmaskedObservers": 37,
+    "workingPayments": 36,
+    "addedExit": {
+      "issuer": 35,
+      "side": 1,
+      "entry": 112,
+      "credit": 54
+    }
+  }
+}

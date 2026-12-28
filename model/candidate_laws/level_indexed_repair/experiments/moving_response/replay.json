@@ -1,0 +1,117 @@
+{
+  "id": "moving-response",
+  "title": "Which charge reading could travel with a single unit?",
+  "rows": [
+    "OW-01",
+    "OW-04"
+  ],
+  "preparation": "On the same settled whole Level 0 opening, release one unit at a time from each of 37 separately enrolled donors. Follow its paired payments to collection; compare the same local books across runs.",
+  "scope": "Tests whether a reproducible source-dependent label is readable at every neutral handoff. The stationary ten-bit responses and individual flights are measured. A mobile electric charge common to every release and the physical identity of the moving excitation remain open.",
+  "frames": [
+    {
+      "label": "Calibrate the parked readings",
+      "substrate": "Pool the working stations’ closing paid directions and subtract those of their common opening.",
+      "observer": "The 38 working stations",
+      "clock": "After the final collector payment in each trial",
+      "reading": "Each source gave a distinct ten-bit response after collection. The ordinary flights contain exactly one released unit each.",
+      "values": [
+        {
+          "label": "Enrolled single releases",
+          "value": "37"
+        },
+        {
+          "label": "Paid handoffs, including collection",
+          "value": "1637"
+        },
+        {
+          "label": "Donor 3 · parked bits as integer",
+          "value": "613"
+        },
+        {
+          "label": "Donor 9 · parked bits as integer",
+          "value": "929"
+        }
+      ]
+    },
+    {
+      "label": "Find an identical receipt",
+      "substrate": "After releases at 3 or 9, station 6 sends through side 1, ticket 33, to 21.",
+      "observer": "Station 21",
+      "clock": "Credit 79 · entry 160",
+      "reading": "Its complete local history and received packet agree. Any stable response available at every receiver must give the same answer on these two flights.",
+      "values": [
+        {
+          "label": "First source",
+          "value": "3"
+        },
+        {
+          "label": "Second source",
+          "value": "9"
+        }
+      ]
+    },
+    {
+      "label": "Ask the paying neighbour",
+      "substrate": "After releases at 11 or 30, 18 sends side 1, ticket 32, to 31.",
+      "observer": "Stations 31 and 18",
+      "clock": "31 credit 77 · preceding receipt at 18 credit 92",
+      "reading": "31 receives identical clocks and has the same full book. Its payer can distinguish which neighbour sent the immediately preceding payment.",
+      "values": [
+        {
+          "label": "Received clock pair",
+          "value": "101 / 99"
+        },
+        {
+          "label": "Payer’s earlier peer · donor 11",
+          "value": "11"
+        },
+        {
+          "label": "Payer’s earlier peer · donor 30",
+          "value": "17"
+        }
+      ]
+    },
+    {
+      "label": "Read a difference at a fixed ticket",
+      "substrate": "2 sends side 2, ticket 34, to 1 on two other one-unit flights.",
+      "observer": "Station 1",
+      "clock": "Credit 101 in both trials",
+      "reading": "The received clock reports differ. The two complete books select opposite parked scalar values on the enumerated menu.",
+      "values": [
+        {
+          "label": "Clock pair · donor 19",
+          "value": "102 / 99"
+        },
+        {
+          "label": "Clock pair · donor 31",
+          "value": "101 / 100"
+        }
+      ]
+    },
+    {
+      "label": "Check every eligible handoff",
+      "substrate": "Chain equal local books across all enrolled releases. Each equal pair constrains the same proposed carried label.",
+      "observer": "Each receiver, then both endpoints together",
+      "clock": "From each local opening through its last eligible receipt",
+      "reading": "All single-receiver cases join. Paired books distinguish one donor from the others on this menu. Every nonzero additive combination of parked bits still fails somewhere.",
+      "values": [
+        {
+          "label": "Single-receiver receipts",
+          "value": "1514"
+        },
+        {
+          "label": "Two-endpoint receipts",
+          "value": "1395"
+        },
+        {
+          "label": "Paired class sizes",
+          "value": "36 and 1"
+        },
+        {
+          "label": "Nonzero parked bit combinations surviving",
+          "value": "0"
+        }
+      ]
+    }
+  ]
+}

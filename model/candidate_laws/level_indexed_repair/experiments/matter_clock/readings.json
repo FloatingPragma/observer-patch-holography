@@ -1,0 +1,291 @@
+{
+  "archives": {
+    "isolated-trials.json.gz": "5e882e3a6e94d561e2bb4e451e7f9a629a2901751766cbe4f728f0e2864c2258",
+    "reserve-trials.json.gz": "fcc4ac8f709052ba7922d7c8988f3850e675265890759c4c974af0ce57df53dc"
+  },
+  "settlement": "5f02abd718e2ad8aecf4ffdb4e58e5a4ad38babc0087d705f0b276964a893c23",
+  "pair": [
+    17,
+    28
+  ],
+  "reciprocalNeighborPairs": 45,
+  "grant15": {
+    "events": [
+      {
+        "leg": 561,
+        "payer": 32,
+        "side": 1,
+        "ordinal": 634,
+        "payerEntry": 3799,
+        "payerCredit": 1898,
+        "receiver": 17,
+        "incomingSlot": 0,
+        "receiverEntry": 3798,
+        "receiverCredit": 1898
+      },
+      {
+        "leg": 600,
+        "payer": 15,
+        "side": 0,
+        "ordinal": 623,
+        "payerEntry": 3733,
+        "payerCredit": 1865,
+        "receiver": 28,
+        "incomingSlot": 2,
+        "receiverEntry": 3724,
+        "receiverCredit": 1861
+      },
+      {
+        "leg": 602,
+        "payer": 49,
+        "side": 2,
+        "ordinal": 605,
+        "payerEntry": 3627,
+        "payerCredit": 1812,
+        "receiver": 28,
+        "incomingSlot": 0,
+        "receiverEntry": 3726,
+        "receiverCredit": 1862
+      },
+      {
+        "leg": 603,
+        "payer": 28,
+        "side": 1,
+        "ordinal": 622,
+        "payerEntry": 3727,
+        "payerCredit": 1862,
+        "receiver": 17,
+        "incomingSlot": 1,
+        "receiverEntry": 3800,
+        "receiverCredit": 1899
+      },
+      {
+        "leg": 605,
+        "payer": 6,
+        "side": 1,
+        "ordinal": 644,
+        "payerEntry": 3857,
+        "payerCredit": 1927,
+        "receiver": 17,
+        "incomingSlot": 2,
+        "receiverEntry": 3802,
+        "receiverCredit": 1900
+      },
+      {
+        "leg": 606,
+        "payer": 17,
+        "side": 0,
+        "ordinal": 635,
+        "payerEntry": 3803,
+        "payerCredit": 1900,
+        "receiver": 28,
+        "incomingSlot": 1,
+        "receiverEntry": 3728,
+        "receiverCredit": 1863
+      }
+    ],
+    "startCredit": 1953,
+    "triggerLeg": 1976,
+    "soloTransfers": 2783
+  },
+  "thirdObserver": [
+    {
+      "leg": 566,
+      "payer": 49,
+      "side": 0,
+      "ordinal": 605,
+      "payerEntry": 3623,
+      "payerCredit": 1810,
+      "receiver": 72,
+      "incomingSlot": 2,
+      "receiverEntry": 3482,
+      "receiverCredit": 1740
+    },
+    {
+      "leg": 584,
+      "payer": 103,
+      "side": 1,
+      "ordinal": 556,
+      "payerEntry": 3329,
+      "payerCredit": 1663,
+      "receiver": 72,
+      "incomingSlot": 0,
+      "receiverEntry": 3484,
+      "receiverCredit": 1741
+    },
+    {
+      "leg": 586,
+      "payer": 51,
+      "side": 2,
+      "ordinal": 581,
+      "payerEntry": 3479,
+      "payerCredit": 1738,
+      "receiver": 72,
+      "incomingSlot": 1,
+      "receiverEntry": 3486,
+      "receiverCredit": 1742
+    }
+  ],
+  "grant32Isolated": {
+    "events": [
+      {
+        "leg": 13,
+        "payer": 6,
+        "side": 1,
+        "ordinal": 648,
+        "payerEntry": 3881,
+        "payerCredit": 1939,
+        "receiver": 17,
+        "incomingSlot": 2,
+        "receiverEntry": 3820,
+        "receiverCredit": 1909
+      },
+      {
+        "leg": 14,
+        "payer": 17,
+        "side": 0,
+        "ordinal": 638,
+        "payerEntry": 3821,
+        "payerCredit": 1909,
+        "receiver": 28,
+        "incomingSlot": 1,
+        "receiverEntry": 3742,
+        "receiverCredit": 1870
+      },
+      {
+        "leg": 40,
+        "payer": 49,
+        "side": 2,
+        "ordinal": 608,
+        "payerEntry": 3645,
+        "payerCredit": 1821,
+        "receiver": 28,
+        "incomingSlot": 0,
+        "receiverEntry": 3744,
+        "receiverCredit": 1871
+      },
+      {
+        "leg": 41,
+        "payer": 28,
+        "side": 1,
+        "ordinal": 625,
+        "payerEntry": 3745,
+        "payerCredit": 1871,
+        "receiver": 17,
+        "incomingSlot": 1,
+        "receiverEntry": 3822,
+        "receiverCredit": 1910
+      },
+      {
+        "leg": 43,
+        "payer": 32,
+        "side": 1,
+        "ordinal": 638,
+        "payerEntry": 3823,
+        "payerCredit": 1910,
+        "receiver": 17,
+        "incomingSlot": 0,
+        "receiverEntry": 3824,
+        "receiverCredit": 1911
+      },
+      {
+        "leg": 742,
+        "payer": 15,
+        "side": 0,
+        "ordinal": 626,
+        "payerEntry": 3751,
+        "payerCredit": 1874,
+        "receiver": 28,
+        "incomingSlot": 2,
+        "receiverEntry": 3746,
+        "receiverCredit": 1872
+      }
+    ],
+    "startCredit": 1984,
+    "triggerLeg": 48,
+    "soloTransfers": 805
+  },
+  "admissibleGrant12": {
+    "events": [
+      {
+        "leg": 76,
+        "payer": 15,
+        "side": 0,
+        "ordinal": 621,
+        "payerEntry": 3721,
+        "payerCredit": 1859,
+        "receiver": 28,
+        "incomingSlot": 2,
+        "receiverEntry": 3712,
+        "receiverCredit": 1855
+      },
+      {
+        "leg": 78,
+        "payer": 49,
+        "side": 2,
+        "ordinal": 603,
+        "payerEntry": 3615,
+        "payerCredit": 1806,
+        "receiver": 28,
+        "incomingSlot": 0,
+        "receiverEntry": 3714,
+        "receiverCredit": 1856
+      },
+      {
+        "leg": 79,
+        "payer": 28,
+        "side": 1,
+        "ordinal": 620,
+        "payerEntry": 3715,
+        "payerCredit": 1856,
+        "receiver": 17,
+        "incomingSlot": 1,
+        "receiverEntry": 3790,
+        "receiverCredit": 1894
+      },
+      {
+        "leg": 80,
+        "payer": 17,
+        "side": 0,
+        "ordinal": 633,
+        "payerEntry": 3791,
+        "payerCredit": 1894,
+        "receiver": 28,
+        "incomingSlot": 1,
+        "receiverEntry": 3716,
+        "receiverCredit": 1857
+      },
+      {
+        "leg": 85,
+        "payer": 6,
+        "side": 1,
+        "ordinal": 642,
+        "payerEntry": 3845,
+        "payerCredit": 1921,
+        "receiver": 17,
+        "incomingSlot": 2,
+        "receiverEntry": 3792,
+        "receiverCredit": 1895
+      }
+    ],
+    "monotoneAffineValues": [
+      0,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "isolatedPatterns": {
+    "2": "AB",
+    "11": "AA",
+    "12": "BBABA",
+    "14": "BBAAB",
+    "15": "ABBAAB",
+    "19": "A",
+    "24": "AABBAA",
+    "26": "BABBAA",
+    "30": "B",
+    "32": "ABBAABAB"
+  }
+}

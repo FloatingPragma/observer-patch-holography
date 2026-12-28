@@ -1,0 +1,84 @@
+{
+  "id": "radial-origin",
+  "title": "Can Ada locate the source and predict one more work reading?",
+  "rows": [
+    "OW-20",
+    "OW-31"
+  ],
+  "preparation": "A mounted source gives four signed energy readings. The aperture gaps are in the ratio 1, 2, 4. The readers reserve the fourth setting and allow each proposed interaction its own source centre.",
+  "scope": "The supplied origin and absolute length unit drop out of this chamber’s shape test. The interaction, relative aperture spacings and energy response are supplied. A changed tail preserves the impulse codes while losing two optical bands. Elementary electric strength and native atomic binding remain open.",
+  "frames": [
+    {
+      "label": "Read the first gap",
+      "substrate": "The first two settings deliver their energy words on paid contacts.",
+      "observer": "Ada (0) and Bea (5), bounded Level 202",
+      "clock": "Ada credit 47,581 · Bea credit 95,610",
+      "reading": "The observers subtract their first energy. The unknown energy zero cancels.",
+      "values": [
+        {
+          "label": "Relative positions",
+          "value": "0 and 1 first gaps"
+        }
+      ]
+    },
+    {
+      "label": "Fit the source centre",
+      "substrate": "A third energy word arrives. Each candidate fits its centre, strength and additive energy offset using these three settings.",
+      "observer": "Ada (0) and Bea (5), bounded Level 202",
+      "clock": "Ada credit 51,277 · Bea credit 102,954",
+      "reading": "Both candidates fit the three readings. Their forecasts for the next work difference separate.",
+      "values": [
+        {
+          "label": "Inner radius, inverse-distance fit",
+          "value": "0.9633–1.0381 first gaps"
+        },
+        {
+          "label": "Inverse-distance forecast",
+          "value": "0.12097–0.12915"
+        },
+        {
+          "label": "Inverse-squared-distance forecast",
+          "value": "0.09182–0.09935"
+        }
+      ]
+    },
+    {
+      "label": "Open the fourth setting",
+      "substrate": "Both observers receive the final energy at position seven in units of the first gap.",
+      "observer": "Ada (0) and Bea (5), bounded Level 202",
+      "clock": "Ada credit 54,973 · Bea credit 110,298",
+      "reading": "One inverse-distance calibration fits all four readings. Every inverse-squared-distance calibration allowed by the first three misses the fourth.",
+      "values": [
+        {
+          "label": "Reserved work",
+          "value": "0.12065–0.13000"
+        },
+        {
+          "label": "Single-energy error bound",
+          "value": "0.002334"
+        }
+      ]
+    },
+    {
+      "label": "Shift the energy zero",
+      "substrate": "A separate chamber trial shifts the absolute energy reference.",
+      "observer": "Ada (0) and Bea (5), bounded Level 202",
+      "clock": "Ada credit 54,973 · Bea credit 110,298",
+      "reading": "The two observers repeat the comparison. The shifted reference preserves the separation between the forecasts.",
+      "values": [
+        {
+          "label": "Reserved work",
+          "value": "0.12033–0.12967"
+        },
+        {
+          "label": "Inverse-distance forecast",
+          "value": "0.12093–0.12910"
+        },
+        {
+          "label": "Inverse-squared-distance forecast",
+          "value": "0.09177–0.09930"
+        }
+      ]
+    }
+  ]
+}

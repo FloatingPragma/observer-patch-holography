@@ -46,6 +46,18 @@ The later Level 202 trial follows an individually funded moving unit, times a se
 
 For new evidence with replayable observer records, add a Collider replay, tag it with the affected OpenWave rows, and link it beside the measured comparison.
 
+## Shared premises under test
+
+The following are working assumptions one could borrow to describe the readings. A successful comparison removes an assumption only on its own preparation.
+
+| Working assumption | Rows that use it | Measurement that can remove it |
+|---|---|---|
+| A mobile excitation retains the same measurable charge, mass and phase across detectors. | 01–04, 10–15, 30 | Follow the same free transfer with two independent responses. A parked ten-bit response varies by donor, but the complete local histories on 37 flights cannot carry any of its additive bits at every neutral handoff. An observer-clock test also excludes one constant phase advance per raw credit on its tested flight. [Mobile response](../experiments/moving_response/README.md) · [Two local clocks](../experiments/matter_clock/README.md) |
+| One reversible analyzer and phase reference describe the same charged preparation through a turn, interchange, field reversal or propagation. | 05–07, 10, 12, 21, 23, 29–30 | Independently read the angular-momentum or phase transfer. Compare a reunited pair of arms after reversing the field or path. The installed port response still needs a link to that moving excitation. [Ports and their control](../PORTS.md) |
+| A closed detector counts and identifies each product with a common charge and energy scale. | 08–09, 13–18, 24–25 | With a sealed outlet, compare ticket counts with its reopened book. Local ticket intervals can establish multiplicity under hidden funding. Identifying the parent, products and their energy still needs independent detectors. [Hidden exits](../experiments/outlet_bounds/README.md) |
+| One binding and work law applies to a calibrated length scale and all states of the same matter. | 02, 15–18, 20, 22–23, 31 | Three chamber energy readings predict the fourth after eliminating the supplied radial origin. The changed tail still fits the impulse words and changes the optical bands. Measure the binding away from the sampled radii on the same identified matter. [Reserved work](../experiments/radial_origin/README.md) |
+| The same clock, radar and stress standards transfer between local surveys, released bodies and late observations. | 19, 21, 26–30 | Compare a freely released marker and an independent signal on the measured source. Then test whether every compatible reconstruction gives the claimed orbit, delay or expansion. [Local returns and compatible metrics](../observer_trials/README.md) · [Entropy and independent area](../experiments/regional_entropy/README.md) |
+
 ## Reproduce the evidence
 
 With Python 3.10 or later, NumPy and SciPy, run `python3 -B verify.py` from this directory. It checks the fingerprints of the included records, recomputes the parities and flight comparisons, decodes the mounted optical frames, calculates bands before reading the signed spectra, and covers one collector in turn. These are reanalyses of archived acquisitions. The experiments’ distinct openings, clocks and supplied apparatus are documented with their results. [Verification entry point](verify.py) · [Evidence file fingerprints](MANIFEST.sha256)
