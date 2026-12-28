@@ -1,0 +1,46 @@
+# Can the observers predict a distance they leave out?
+
+Twelve observers compare a total of **30 pairs**. Observer 13 and receiver 51 keep their mutual reading out of that table. In the longest-lived detector pattern the table predicts **¾** for their squared distance, in detector units. The calculation accepts only the named pairwise readings. It needs neither positions assigned to the twelve observers nor a way to set their clocks to the same time. [Protocol](PLAN.md) · [Exact reader and controls](read_ranges.py) · [Finite proof](Range.lean)
+
+## The six local comparisons
+
+Take observer 13 and its three neighbours 26, 4 and 24. Each of the four compares its range with the other three. Let D be a squared range measured with a single calibration. Define the star residual by multiplying the sum of the three squared ranges out of 13 by three and subtracting the three between its neighbours. In any common local Euclidean description the result is the squared length of the vector from the sum of the neighbours' positions to three times 13's position. A value of zero puts 13 at the neighbours' mean. The same test at all six working homes uses thirty distinct pairs in total, since neighbouring groups reuse some pairs. The second test compares the sum of the six squared outward lengths with the sum around the ring. [Pair list and measured residuals](range-readings.json)
+
+One can test the existence of the whole proposed description using just three numbers. Write u and v for the unknown displacements from 13 to 4 and 26. The three sides of this near triangle give their two squared lengths and their scalar product. A nonnegative two-by-two Gram matrix is exactly what is needed for two such vectors to exist. When the two balance tests hold, the six rim positions relative to 13 follow in order as 0, u, 2u+v, 2u+2v, u+2v and v. Each catcher's position follows from its rim home's mean-value equation. Conversely, insert any two vectors with that Gram matrix into this list. If they reproduce all thirty distances then one common balanced description exists. This also handles a straight or collapsed triangle. Intervals can be tested by asking whether any positive semidefinite Gram matrix simultaneously meets all thirty linear bounds on squared ranges.
+
+## The withheld side
+
+The near-arm formula predicts D(13,51) = 9[2D(13,4)+2D(13,26)−D(4,26)]. The same value can be read as 9D(4,15). A more accurate combination for a common instrumental tolerance is
+
+    D(13,51) = 2D(13,47) + 2D(47,51) − D(4,26).
+
+If the balance premises hold exactly and each input squared range has absolute error at most ε, the last expression has error at most **5ε**. Even using all thirty inputs cannot uniformly reduce this factor. An arbitrarily small perturbation of a positive definite near Gram matrix can move every enrolled reading by at most ε while moving the withheld one by 5ε. The reader verifies this perturbation on the actual thirty pairs. This is an error bound on squared ranges in a balanced realization. A single noisy table compatible with balance cannot establish exact balance in nature.
+
+For departures from balance there is a different bound. Write Hᵢ for each nonnegative star residual, H for their sum, S for the sum of the six outward squared lengths and L for S minus the sum on the rim. All are computed on a common Cartesian range description. Moving each terminal to its harmonic position changes its displacement by a vector of length √Hᵢ. The corresponding rim excess E is nonnegative and at most L+2√(SH)+H by the squared-norm identity and Cauchy–Schwarz. The proof bounds the length error on the withheld arm relative to 3(u+v) by √(17E/2)+√H₃, with H₃ at home 30. In particular the exact test has a continuous error limit. Each Hᵢ and L has error at most 12ε for per-pair squared-range errors ε. A physical application needs simultaneous uncertainty bounds or an explicit joint error model across the measured pairs. [Checked single-coordinate inequality and exact prediction](Range.lean)
+
+## A gravity test using three local ranges
+
+Use the three squared lengths a=D(13,4), b=D(13,26) and c=D(4,15). In a balanced physical description these equal |u|², |v|² and |u+v|². The near triangle has the same area as the triangle with these three side lengths. Hence **four times its area** can be read from one matched triple as √[4ab−(c−a−b)²]. The two balance premises must hold for the proposed physical ruler separately on each preparation. The common face, physical entropy identification, stationarity, cancellation of volume work and an independently fixed positive η are the assumptions of the [source-to-area implication](../clock_area/README.md).
+
+On the sixteen prepared placements give weight [1+t(−1)^(X+Y)]/16. At t=½ the implication requires η times the derivative of the **mean near area** to equal −ln(3)/12. Equivalently, **η times the difference of the even and odd groups’ mean near areas must be −ln(3)/6**. To test this, put all three ranges from one preparation on one line, compute its area, then compare the two groups. This reduction leaves three physical ranges to monitor on each placement once the thirty-pair calibration and the source theorem's other premises have been established on the variation.
+
+Does a particular pair have to get closer? In a single smoothly varying balanced geometry with a=b=c at the reference, the derivative of a+b+c is 4√3 times the derivative of the near area. A source intervention that only reweights existing histories needs a separate check. Consider the following explicit control in arbitrary squared-length units:
+
+| Equally frequent triples in one group | Mean near area |
+|---|---|
+| (5,5,4) and (3,3,4) | (2+√2)/2 |
+| (5,3,4) and (3,5,4) | √11/2 |
+
+Each of the three observers' range histograms is identical across these groups. Every triangle is nondegenerate. Only matching the ranges by their source preparation reveals the change in area. This is a mathematical control on the inference. [Exact Gram determinants](range-readings.json)
+
+There is a way to establish shortening even for the reweighted histories. For each triple set S=a+b+c and J=S−4√3 A, where A is its near area. J measures the departure from three equal squared lengths. Heron's identity gives J(S+4√3 A)=2[(a−b)²+(b−c)²+(c−a)²], so J is nonnegative and can be bounded from the measured side differences. If its even and odd group means agree, the source theorem would force η times the slope of mean S to be −ln(3)/√3. At least **one of those three named mean squared ranges** then has slope at most −ln(3)/(3√3 η). More generally, an independent upper bound B on the slope of mean J gives an upper bound [−ln(3)/√3+ηB]/3 on the smallest normalized range slope. A strictly negative bound certifies shortening. Even without any bound on shape change, at least one of the four readings −⟨a⟩′, −⟨b⟩′, −⟨c⟩′ and ⟨J⟩′ must reach ln(3)/(4√3 η), since their sum must reach ln(3)/(√3 η) under the source implication. The mounted slow detector has equal squared rim lengths 1/12 on every measured preparation and thus J=0. Its mean squared lengths are constant. Using those detector readings as the proper ranges fails this source test.
+
+## What observer 51 received on two further openings
+
+On openings 1499 and 1500, 13 issued forty pulses on each of sixteen original source preparations. The six catchers counted 18, 7, 3, 2, 3 and 7 on all 32 runs. Their projected separation from the terminal-51 reference gave the withheld **¾** every time. On 1499/0, launch seven reached 51 through 26, 47 and 30. Observer 13 issued the first ticket at its own credit 1910. Observer 51 dated the final receipt at its own credit 1734. The experiment used the ticket chain to identify that arrival. All thirty-two eight-shot controls gave a different value. When 30 kept its receipts, four to six units stopped and 51 received none. [Independent acquisitions and dated receipts](held-readings.json) · [Native replay](acquire_held.py) · [Standard-library reader](read_held.py)
+
+## Controls and physical meaning
+
+On the 40-shot training survey the slow detector sector passes both checks. Both faster sectors and the full histogram pass the six star tests, yet their outward-minus-rim sums are ¾, 12/25 and 123/100. The reader withholds its forecast on each of these three alternatives. On the earlier eight- and twenty-shot exposures, even the slow sector fails the six-equation test as a group. [Short exposure receipts](../prefix.json)
+
+For a physical range test, observers must identify each emission and return, bound the relay waits, calibrate their own clock intervals, and establish that the forward and reverse measurements admit the same local spatial configuration at the tested preparation. The old serial radar comparison puts upper bounds on two arms. It supplies neither the thirty reciprocal ranges nor a measured variation of the proper area under the source intervention. In particular ¾ is a squared separation of **detector responses**. Physical lengths, the physical area slope, and implications for gravity remain open. [One-observer echo bound](../../area_comparison/README.md) · [Source and area on one history](../clock_area/README.md)

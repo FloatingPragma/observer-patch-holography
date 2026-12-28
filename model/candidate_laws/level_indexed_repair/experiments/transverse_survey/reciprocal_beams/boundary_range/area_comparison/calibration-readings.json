@@ -1,0 +1,61 @@
+{
+  "sourceParityBeforeEchoPriming": {
+    "1501": {
+      "even": [
+        0,
+        3,
+        5,
+        6,
+        9,
+        10,
+        12,
+        15
+      ],
+      "odd": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        11,
+        13,
+        14
+      ]
+    },
+    "1502": {
+      "even": [
+        0,
+        3,
+        5,
+        6,
+        9,
+        10,
+        12,
+        15
+      ],
+      "odd": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        11,
+        13,
+        14
+      ]
+    }
+  },
+  "returnedEchoes": {
+    "both": 1024,
+    "left": 512,
+    "right": 512
+  },
+  "areaPerSquaredLightCredit": {
+    "finiteAreaUpperBoundInSquaredLightCredits": "1089/8192",
+    "stationaryRepeatLimit": "1/8"
+  },
+  "calibrationFloorInUnitsOfLn3": {
+    "finiteAreaUpperBoundInSquaredLightCredits": "4096/1089",
+    "stationaryRepeatLimit": "4"
+  }
+}

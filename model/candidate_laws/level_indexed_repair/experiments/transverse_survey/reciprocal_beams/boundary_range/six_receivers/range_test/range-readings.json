@@ -1,0 +1,229 @@
+{
+  "pairs": [
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      13
+    ],
+    [
+      1,
+      15
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      4,
+      15
+    ],
+    [
+      4,
+      24
+    ],
+    [
+      4,
+      26
+    ],
+    [
+      4,
+      28
+    ],
+    [
+      4,
+      30
+    ],
+    [
+      13,
+      15
+    ],
+    [
+      13,
+      24
+    ],
+    [
+      13,
+      26
+    ],
+    [
+      13,
+      45
+    ],
+    [
+      13,
+      47
+    ],
+    [
+      15,
+      28
+    ],
+    [
+      15,
+      30
+    ],
+    [
+      15,
+      47
+    ],
+    [
+      15,
+      51
+    ],
+    [
+      24,
+      26
+    ],
+    [
+      26,
+      30
+    ],
+    [
+      26,
+      45
+    ],
+    [
+      26,
+      47
+    ],
+    [
+      26,
+      70
+    ],
+    [
+      28,
+      30
+    ],
+    [
+      30,
+      47
+    ],
+    [
+      30,
+      51
+    ],
+    [
+      30,
+      70
+    ],
+    [
+      45,
+      47
+    ],
+    [
+      47,
+      51
+    ],
+    [
+      47,
+      70
+    ]
+  ],
+  "instruments": {
+    "1/2": {
+      "centreResiduals": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "lengthExcess": "0",
+      "largestGramDiscrepancy": "0",
+      "compatible": true,
+      "predictedHeldSquared": "3/4",
+      "sameInstrumentHeldSquared": "3/4"
+    },
+    "1/4": {
+      "centreResiduals": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "lengthExcess": "3/4",
+      "largestGramDiscrepancy": "3/8",
+      "compatible": false,
+      "predictedHeldSquared": null,
+      "sameInstrumentHeldSquared": "3/16"
+    },
+    "1/5": {
+      "centreResiduals": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "lengthExcess": "12/25",
+      "largestGramDiscrepancy": "6/25",
+      "compatible": false,
+      "predictedHeldSquared": null,
+      "sameInstrumentHeldSquared": "6/25"
+    },
+    "all": {
+      "centreResiduals": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "lengthExcess": "123/100",
+      "largestGramDiscrepancy": "123/200",
+      "compatible": false,
+      "predictedHeldSquared": null,
+      "sameInstrumentHeldSquared": "471/400"
+    }
+  },
+  "conditionalError": {
+    "maximumEnrolledChange": "1",
+    "attainedHeldChange": "5",
+    "gramPerturbation": [
+      "-1/9",
+      "-1/9",
+      "7/18"
+    ]
+  },
+  "pairedAreaControl": {
+    "together": [
+      [
+        5,
+        5,
+        4
+      ],
+      [
+        3,
+        3,
+        4
+      ]
+    ],
+    "opposite": [
+      [
+        5,
+        3,
+        4
+      ],
+      [
+        3,
+        5,
+        4
+      ]
+    ],
+    "fourSquaredAreasTogether": [
+      "16",
+      "8"
+    ],
+    "fourSquaredAreasOpposite": [
+      "11",
+      "11"
+    ]
+  }
+}

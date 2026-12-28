@@ -1,0 +1,86 @@
+{
+  "id": "charge-coverage",
+  "title": "What does one whole charge calibration cover?",
+  "rows": [
+    "OW-01"
+  ],
+  "preparation": "Whole Level 0, opening 5007. After each grant at station 0 or 1 the single surplus clears at collector 40.",
+  "scope": "Equal native response classes and calibrated outlet counts. An electric calibration on independently isolatable products remains open.",
+  "frames": [
+    {
+      "label": "Find the last distinguishable pair",
+      "substrate": "Prepare 5 grants at 0 followed by 6 or 72 at 1. On matched copies try successive challenges 0, 0, 0, 1, 1.",
+      "observer": "Observers 0 and 1",
+      "clock": "At the fifth challenge observer 1 reads its own interval between two marked admissions.",
+      "reading": "Only the last challenge separates this pair. On the entire two-source grammar every pair separates within five suitably chosen challenges.",
+      "values": [
+        {
+          "label": "Preparations distinguished",
+          "value": "972"
+        },
+        {
+          "label": "Classes after four challenges",
+          "value": "971"
+        },
+        {
+          "label": "Last receipt count, first preparation",
+          "value": "0"
+        },
+        {
+          "label": "Last receipt count, other preparation",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "label": "Apply the two returns separately",
+      "substrate": "Give six grants at one donor, six at the other, or six at each before the same probe.",
+      "observer": "Observer 0",
+      "clock": "Count receipts after observer 0 grants one probe and before it admits its own closing grant.",
+      "reading": "The joint program has the same compact future as the blank. Each source alone changes the reading.",
+      "values": [
+        {
+          "label": "Six at 0",
+          "value": "4"
+        },
+        {
+          "label": "Six at 1",
+          "value": "0"
+        },
+        {
+          "label": "Six at each",
+          "value": "1"
+        },
+        {
+          "label": "Blank",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "label": "Compare two calibrated outlet meters",
+      "substrate": "Repeat each source program 162 times and close the ready doors.",
+      "observer": "Outlet observers 32 through 37 and observer 0",
+      "clock": "The outlets count their own collector-directed issues during preparation. The later probe ends at the next admission at 0.",
+      "reading": "Both meters read one for the standard. On the repeated grant at 1 they read one and one half. Two such grants pass the held forecast.",
+      "values": [
+        {
+          "label": "Unit at 0, pooled / signed",
+          "value": "1 / 1"
+        },
+        {
+          "label": "Unit at 1, pooled / signed",
+          "value": "1 / 1/2"
+        },
+        {
+          "label": "Two units at 1, pooled / signed",
+          "value": "2 / 1"
+        },
+        {
+          "label": "Mixed program, pooled / signed",
+          "value": "3 / 2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "receiver": 2181,
+  "signalPayer": 1826,
+  "closingPayer": 2182,
+  "physicalApertureBooks": 720,
+  "comparisons": {
+    "pairedComparisons": 72,
+    "singleLaunchContrasts": 40,
+    "changedByLeadSwap": 40,
+    "heldCounts": 288
+  },
+  "example": {
+    "turnPower": 1,
+    "launch": 1,
+    "mirrorLaunch": 10,
+    "analyzer": 4,
+    "opposedAnalyzer": 7,
+    "original": [
+      [
+        4,
+        2
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "mirror": [
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "directStandard": [
+      1,
+      0
+    ],
+    "naiveRatio": "4",
+    "pairedRatio": "1",
+    "exchangedRatio": "16"
+  }
+}

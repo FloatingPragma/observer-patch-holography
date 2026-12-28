@@ -1,0 +1,78 @@
+{
+  "id": "beta-parity",
+  "rows": [
+    "OW-25"
+  ],
+  "title": "Does the directional preference survive a mirror?",
+  "preparation": "Read opposite turns and apertures on the same enrolled polar sources of the complete Level 3 setup.",
+  "scope": "These measurements distinguish orbital steering and a detector-lead exchange. A parity-violating neutron decay requires an independently tagged weak transition.",
+  "frames": [
+    {
+      "label": "Reverse the turn on one launch",
+      "substrate": "Launch around pole 1 and select apertures 4 and 7.",
+      "observer": "Observer 2181",
+      "clock": "2181 counts a hit when 1826 pays before the closing receipt from 2182.",
+      "reading": "The favoured direction switches when the mounted turn is reversed.",
+      "values": [
+        {
+          "label": "Forward turn",
+          "value": "4 / 2"
+        },
+        {
+          "label": "Reverse turn",
+          "value": "2 / 4"
+        },
+        {
+          "label": "Directional odds ratio",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "label": "Mirror the polar launch",
+      "substrate": "Use the independently mounted opposite source at pole 10, keeping the same two turn senses.",
+      "observer": "Observer 2181",
+      "clock": "2181 counts a hit when 1826 pays before the closing receipt from 2182.",
+      "reading": "The counts exchange sides. The combined comparison agrees with parity symmetry.",
+      "values": [
+        {
+          "label": "Forward turn",
+          "value": "2 / 4"
+        },
+        {
+          "label": "Reverse turn",
+          "value": "4 / 2"
+        },
+        {
+          "label": "Paired ratio",
+          "value": "1"
+        },
+        {
+          "label": "Held counts matched",
+          "value": "288"
+        }
+      ]
+    },
+    {
+      "label": "Exchange the detector leads",
+      "substrate": "On the opposite launch swap which actual aperture book is scored for each bearing.",
+      "observer": "Observer 2181",
+      "clock": "2181 counts a hit when 1826 pays before the closing receipt from 2182.",
+      "reading": "The six enrolled outcomes per setting remain accounted for. A direct calibration sector reveals the exchanged leads.",
+      "values": [
+        {
+          "label": "Paired ratio with exchanged leads",
+          "value": "16"
+        },
+        {
+          "label": "Direct sector, ordinary leads",
+          "value": "1 / 0"
+        },
+        {
+          "label": "Comparisons changed",
+          "value": "40 / 72"
+        }
+      ]
+    }
+  ]
+}
