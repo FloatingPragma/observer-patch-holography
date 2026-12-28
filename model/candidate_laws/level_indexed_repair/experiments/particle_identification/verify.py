@@ -9,6 +9,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 READERS = (
     "charge/read.py",
+    "charge/neighbourhood/check.py",
     "charge/read_turn.py",
     "charge/dates.py",
     "charge/return/returns.py",
