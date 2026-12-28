@@ -1,0 +1,4755 @@
+[
+  {
+    "seed": 1777,
+    "level": 0,
+    "fingerprint": "41ff2a3bb627d285d7e3d4f51ffbe77756f4926f826523b4f1ec349887f3a54a",
+    "eligible": [
+      2,
+      9,
+      26
+    ],
+    "gate": 2,
+    "startingGateEntry": 191,
+    "startingGateCredit": 94,
+    "intakePriority": [
+      1,
+      7,
+      13
+    ],
+    "neighbours": [
+      1,
+      7,
+      13
+    ],
+    "sectors": {
+      "0": {
+        "incidentPatterns": 1,
+        "equalFullEmittedFrames": [
+          [
+            []
+          ]
+        ],
+        "equalPayeeReceiptReadings": [
+          [
+            []
+          ]
+        ]
+      },
+      "1": {
+        "incidentPatterns": 3,
+        "equalFullEmittedFrames": [
+          [
+            [
+              1
+            ]
+          ],
+          [
+            [
+              7
+            ],
+            [
+              13
+            ]
+          ]
+        ],
+        "equalPayeeReceiptReadings": [
+          [
+            [
+              1
+            ]
+          ],
+          [
+            [
+              7
+            ],
+            [
+              13
+            ]
+          ]
+        ]
+      },
+      "2": {
+        "incidentPatterns": 3,
+        "equalFullEmittedFrames": [
+          [
+            [
+              1,
+              7
+            ],
+            [
+              1,
+              13
+            ],
+            [
+              7,
+              13
+            ]
+          ]
+        ],
+        "equalPayeeReceiptReadings": [
+          [
+            [
+              1,
+              7
+            ]
+          ],
+          [
+            [
+              1,
+              13
+            ]
+          ],
+          [
+            [
+              7,
+              13
+            ]
+          ]
+        ]
+      },
+      "3": {
+        "incidentPatterns": 1,
+        "equalFullEmittedFrames": [
+          [
+            [
+              1,
+              7,
+              13
+            ]
+          ]
+        ],
+        "equalPayeeReceiptReadings": [
+          [
+            [
+              1,
+              7,
+              13
+            ]
+          ]
+        ]
+      }
+    },
+    "twoPayeeDecoder": [
+      {
+        "receiverEntry": [
+          199,
+          183
+        ],
+        "inferredIncoming": [
+          1,
+          7
+        ]
+      },
+      {
+        "receiverEntry": [
+          199,
+          182
+        ],
+        "inferredIncoming": [
+          1,
+          13
+        ]
+      },
+      {
+        "receiverEntry": [
+          198,
+          183
+        ],
+        "inferredIncoming": [
+          7,
+          13
+        ]
+      }
+    ],
+    "thirdSourceControlWithSameTwoReceipts": [
+      1,
+      7
+    ],
+    "subsetArms": [
+      {
+        "sources": [],
+        "input": [],
+        "output": [],
+        "maxHeld": 0,
+        "fullOutput": [],
+        "twoEndReceipts": [],
+        "repeatedContact": null
+      },
+      {
+        "sources": [
+          1
+        ],
+        "input": [
+          {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              1,
+              0,
+              34
+            ],
+            "peer": 1,
+            "payer": {
+              "home": 1,
+              "entry": 198,
+              "credit": 97,
+              "ticket": [
+                1,
+                0,
+                34
+              ],
+              "peer": 2
+            },
+            "balance": 1,
+            "word": 251,
+            "marks": [
+              96,
+              95
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          }
+        ],
+        "maxHeld": 1,
+        "fullOutput": [
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1,
+            "word": 250,
+            "marks": [
+              97,
+              97
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 1,
+            "entry": 199,
+            "credit": 98,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 2
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 1,
+          "first": {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              1,
+              0,
+              34
+            ],
+            "peer": 1
+          },
+          "paidBetween": {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          },
+          "next": {
+            "home": 2,
+            "entry": 194,
+            "credit": 96,
+            "ticket": [
+              1,
+              0,
+              35
+            ],
+            "peer": 1
+          }
+        }
+      },
+      {
+        "sources": [
+          7
+        ],
+        "input": [
+          {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              7,
+              2,
+              31
+            ],
+            "peer": 7,
+            "payer": {
+              "home": 7,
+              "entry": 182,
+              "credit": 89,
+              "ticket": [
+                7,
+                2,
+                31
+              ],
+              "peer": 2
+            },
+            "balance": 1,
+            "word": 252,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          }
+        ],
+        "maxHeld": 1,
+        "fullOutput": [
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1,
+            "word": 250,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 1,
+            "entry": 198,
+            "credit": 98,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 2
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 7,
+          "first": {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              7,
+              2,
+              31
+            ],
+            "peer": 7
+          },
+          "paidBetween": {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          },
+          "next": {
+            "home": 2,
+            "entry": 196,
+            "credit": 97,
+            "ticket": [
+              7,
+              2,
+              32
+            ],
+            "peer": 7
+          }
+        }
+      },
+      {
+        "sources": [
+          13
+        ],
+        "input": [
+          {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              13,
+              0,
+              32
+            ],
+            "peer": 13,
+            "payer": {
+              "home": 13,
+              "entry": 188,
+              "credit": 92,
+              "ticket": [
+                13,
+                0,
+                32
+              ],
+              "peer": 2
+            },
+            "balance": 1,
+            "word": 253,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          }
+        ],
+        "maxHeld": 1,
+        "fullOutput": [
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1,
+            "word": 250,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 1,
+            "entry": 198,
+            "credit": 98,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 2
+          }
+        ],
+        "repeatedContact": null
+      },
+      {
+        "sources": [
+          1,
+          7
+        ],
+        "input": [
+          {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              1,
+              0,
+              34
+            ],
+            "peer": 1,
+            "payer": {
+              "home": 1,
+              "entry": 198,
+              "credit": 97,
+              "ticket": [
+                1,
+                0,
+                34
+              ],
+              "peer": 2
+            },
+            "balance": 1,
+            "word": 251,
+            "marks": [
+              96,
+              95
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 96,
+            "ticket": [
+              7,
+              2,
+              31
+            ],
+            "peer": 7,
+            "payer": {
+              "home": 7,
+              "entry": 182,
+              "credit": 89,
+              "ticket": [
+                7,
+                2,
+                31
+              ],
+              "peer": 2
+            },
+            "balance": 2,
+            "word": 252,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 2,
+            "entry": 194,
+            "credit": 96,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          },
+          {
+            "home": 2,
+            "entry": 195,
+            "credit": 96,
+            "ticket": [
+              2,
+              0,
+              33
+            ],
+            "peer": 7
+          }
+        ],
+        "maxHeld": 2,
+        "fullOutput": [
+          {
+            "home": 2,
+            "entry": 194,
+            "credit": 96,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1,
+            "word": 250,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 2,
+            "entry": 195,
+            "credit": 96,
+            "ticket": [
+              2,
+              0,
+              33
+            ],
+            "peer": 7,
+            "word": 248,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 1,
+            "entry": 199,
+            "credit": 98,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 2
+          },
+          {
+            "home": 7,
+            "entry": 183,
+            "credit": 90,
+            "ticket": [
+              2,
+              0,
+              33
+            ],
+            "peer": 2
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 1,
+          "first": {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              1,
+              0,
+              34
+            ],
+            "peer": 1
+          },
+          "paidBetween": {
+            "home": 2,
+            "entry": 194,
+            "credit": 96,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          },
+          "next": {
+            "home": 2,
+            "entry": 196,
+            "credit": 97,
+            "ticket": [
+              1,
+              0,
+              35
+            ],
+            "peer": 1
+          }
+        }
+      },
+      {
+        "sources": [
+          1,
+          13
+        ],
+        "input": [
+          {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              1,
+              0,
+              34
+            ],
+            "peer": 1,
+            "payer": {
+              "home": 1,
+              "entry": 198,
+              "credit": 97,
+              "ticket": [
+                1,
+                0,
+                34
+              ],
+              "peer": 2
+            },
+            "balance": 1,
+            "word": 251,
+            "marks": [
+              96,
+              95
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 96,
+            "ticket": [
+              13,
+              0,
+              32
+            ],
+            "peer": 13,
+            "payer": {
+              "home": 13,
+              "entry": 188,
+              "credit": 92,
+              "ticket": [
+                13,
+                0,
+                32
+              ],
+              "peer": 2
+            },
+            "balance": 2,
+            "word": 253,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 2,
+            "entry": 194,
+            "credit": 96,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          },
+          {
+            "home": 2,
+            "entry": 195,
+            "credit": 96,
+            "ticket": [
+              2,
+              0,
+              33
+            ],
+            "peer": 7
+          }
+        ],
+        "maxHeld": 2,
+        "fullOutput": [
+          {
+            "home": 2,
+            "entry": 194,
+            "credit": 96,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1,
+            "word": 250,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 2,
+            "entry": 195,
+            "credit": 96,
+            "ticket": [
+              2,
+              0,
+              33
+            ],
+            "peer": 7,
+            "word": 248,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 1,
+            "entry": 199,
+            "credit": 98,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 2
+          },
+          {
+            "home": 7,
+            "entry": 182,
+            "credit": 90,
+            "ticket": [
+              2,
+              0,
+              33
+            ],
+            "peer": 2
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 1,
+          "first": {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              1,
+              0,
+              34
+            ],
+            "peer": 1
+          },
+          "paidBetween": {
+            "home": 2,
+            "entry": 194,
+            "credit": 96,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          },
+          "next": {
+            "home": 2,
+            "entry": 198,
+            "credit": 98,
+            "ticket": [
+              1,
+              0,
+              35
+            ],
+            "peer": 1
+          }
+        }
+      },
+      {
+        "sources": [
+          7,
+          13
+        ],
+        "input": [
+          {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              7,
+              2,
+              31
+            ],
+            "peer": 7,
+            "payer": {
+              "home": 7,
+              "entry": 182,
+              "credit": 89,
+              "ticket": [
+                7,
+                2,
+                31
+              ],
+              "peer": 2
+            },
+            "balance": 1,
+            "word": 252,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 96,
+            "ticket": [
+              13,
+              0,
+              32
+            ],
+            "peer": 13,
+            "payer": {
+              "home": 13,
+              "entry": 188,
+              "credit": 92,
+              "ticket": [
+                13,
+                0,
+                32
+              ],
+              "peer": 2
+            },
+            "balance": 2,
+            "word": 253,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 2,
+            "entry": 194,
+            "credit": 96,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          },
+          {
+            "home": 2,
+            "entry": 195,
+            "credit": 96,
+            "ticket": [
+              2,
+              0,
+              33
+            ],
+            "peer": 7
+          }
+        ],
+        "maxHeld": 2,
+        "fullOutput": [
+          {
+            "home": 2,
+            "entry": 194,
+            "credit": 96,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1,
+            "word": 250,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 2,
+            "entry": 195,
+            "credit": 96,
+            "ticket": [
+              2,
+              0,
+              33
+            ],
+            "peer": 7,
+            "word": 248,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 1,
+            "entry": 198,
+            "credit": 98,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 2
+          },
+          {
+            "home": 7,
+            "entry": 183,
+            "credit": 90,
+            "ticket": [
+              2,
+              0,
+              33
+            ],
+            "peer": 2
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 7,
+          "first": {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              7,
+              2,
+              31
+            ],
+            "peer": 7
+          },
+          "paidBetween": {
+            "home": 2,
+            "entry": 194,
+            "credit": 96,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          },
+          "next": {
+            "home": 2,
+            "entry": 198,
+            "credit": 98,
+            "ticket": [
+              7,
+              2,
+              32
+            ],
+            "peer": 7
+          }
+        }
+      },
+      {
+        "sources": [
+          1,
+          7,
+          13
+        ],
+        "input": [
+          {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              1,
+              0,
+              34
+            ],
+            "peer": 1,
+            "payer": {
+              "home": 1,
+              "entry": 198,
+              "credit": 97,
+              "ticket": [
+                1,
+                0,
+                34
+              ],
+              "peer": 2
+            },
+            "balance": 1,
+            "word": 251,
+            "marks": [
+              96,
+              95
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 96,
+            "ticket": [
+              7,
+              2,
+              31
+            ],
+            "peer": 7,
+            "payer": {
+              "home": 7,
+              "entry": 182,
+              "credit": 89,
+              "ticket": [
+                7,
+                2,
+                31
+              ],
+              "peer": 2
+            },
+            "balance": 2,
+            "word": 252,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 2,
+            "entry": 194,
+            "credit": 97,
+            "ticket": [
+              13,
+              0,
+              32
+            ],
+            "peer": 13,
+            "payer": {
+              "home": 13,
+              "entry": 188,
+              "credit": 92,
+              "ticket": [
+                13,
+                0,
+                32
+              ],
+              "peer": 2
+            },
+            "balance": 3,
+            "word": 253,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 2,
+            "entry": 195,
+            "credit": 97,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          },
+          {
+            "home": 2,
+            "entry": 196,
+            "credit": 97,
+            "ticket": [
+              2,
+              0,
+              33
+            ],
+            "peer": 7
+          },
+          {
+            "home": 2,
+            "entry": 197,
+            "credit": 97,
+            "ticket": [
+              2,
+              1,
+              34
+            ],
+            "peer": 13
+          }
+        ],
+        "maxHeld": 3,
+        "fullOutput": [
+          {
+            "home": 2,
+            "entry": 195,
+            "credit": 97,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1,
+            "word": 250,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 2,
+            "entry": 196,
+            "credit": 97,
+            "ticket": [
+              2,
+              0,
+              33
+            ],
+            "peer": 7,
+            "word": 248,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 2,
+            "entry": 197,
+            "credit": 97,
+            "ticket": [
+              2,
+              1,
+              34
+            ],
+            "peer": 13,
+            "word": 249,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 1,
+            "entry": 199,
+            "credit": 98,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 2
+          },
+          {
+            "home": 7,
+            "entry": 183,
+            "credit": 90,
+            "ticket": [
+              2,
+              0,
+              33
+            ],
+            "peer": 2
+          },
+          {
+            "home": 13,
+            "entry": 189,
+            "credit": 93,
+            "ticket": [
+              2,
+              1,
+              34
+            ],
+            "peer": 2
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 1,
+          "first": {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              1,
+              0,
+              34
+            ],
+            "peer": 1
+          },
+          "paidBetween": {
+            "home": 2,
+            "entry": 195,
+            "credit": 97,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          },
+          "next": {
+            "home": 2,
+            "entry": 198,
+            "credit": 98,
+            "ticket": [
+              1,
+              0,
+              35
+            ],
+            "peer": 1
+          }
+        }
+      }
+    ],
+    "repeatedSourceControls": [
+      {
+        "sources": [
+          1,
+          1
+        ],
+        "input": [
+          {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              1,
+              0,
+              34
+            ],
+            "peer": 1,
+            "payer": {
+              "home": 1,
+              "entry": 198,
+              "credit": 97,
+              "ticket": [
+                1,
+                0,
+                34
+              ],
+              "peer": 2
+            },
+            "balance": 1,
+            "word": 251,
+            "marks": [
+              96,
+              95
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          }
+        ],
+        "maxHeld": 1,
+        "fullOutput": [
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1,
+            "word": 250,
+            "marks": [
+              97,
+              97
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 1,
+            "entry": 200,
+            "credit": 98,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 2
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 1,
+          "first": {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              1,
+              0,
+              34
+            ],
+            "peer": 1
+          },
+          "paidBetween": {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          },
+          "next": {
+            "home": 2,
+            "entry": 194,
+            "credit": 96,
+            "ticket": [
+              1,
+              0,
+              35
+            ],
+            "peer": 1
+          }
+        }
+      },
+      {
+        "sources": [
+          1,
+          1,
+          1
+        ],
+        "input": [
+          {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              1,
+              0,
+              34
+            ],
+            "peer": 1,
+            "payer": {
+              "home": 1,
+              "entry": 198,
+              "credit": 97,
+              "ticket": [
+                1,
+                0,
+                34
+              ],
+              "peer": 2
+            },
+            "balance": 1,
+            "word": 251,
+            "marks": [
+              96,
+              95
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          }
+        ],
+        "maxHeld": 1,
+        "fullOutput": [
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1,
+            "word": 250,
+            "marks": [
+              97,
+              97
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 1,
+            "entry": 201,
+            "credit": 98,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 2
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 1,
+          "first": {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              1,
+              0,
+              34
+            ],
+            "peer": 1
+          },
+          "paidBetween": {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          },
+          "next": {
+            "home": 2,
+            "entry": 194,
+            "credit": 96,
+            "ticket": [
+              1,
+              0,
+              35
+            ],
+            "peer": 1
+          }
+        }
+      },
+      {
+        "sources": [
+          7,
+          7
+        ],
+        "input": [
+          {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              7,
+              2,
+              31
+            ],
+            "peer": 7,
+            "payer": {
+              "home": 7,
+              "entry": 182,
+              "credit": 89,
+              "ticket": [
+                7,
+                2,
+                31
+              ],
+              "peer": 2
+            },
+            "balance": 1,
+            "word": 252,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          }
+        ],
+        "maxHeld": 1,
+        "fullOutput": [
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1,
+            "word": 250,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 1,
+            "entry": 198,
+            "credit": 98,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 2
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 7,
+          "first": {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              7,
+              2,
+              31
+            ],
+            "peer": 7
+          },
+          "paidBetween": {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          },
+          "next": {
+            "home": 2,
+            "entry": 196,
+            "credit": 97,
+            "ticket": [
+              7,
+              2,
+              32
+            ],
+            "peer": 7
+          }
+        }
+      },
+      {
+        "sources": [
+          7,
+          7,
+          7
+        ],
+        "input": [
+          {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              7,
+              2,
+              31
+            ],
+            "peer": 7,
+            "payer": {
+              "home": 7,
+              "entry": 182,
+              "credit": 89,
+              "ticket": [
+                7,
+                2,
+                31
+              ],
+              "peer": 2
+            },
+            "balance": 1,
+            "word": 252,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          }
+        ],
+        "maxHeld": 1,
+        "fullOutput": [
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1,
+            "word": 250,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 1,
+            "entry": 198,
+            "credit": 98,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 2
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 7,
+          "first": {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              7,
+              2,
+              31
+            ],
+            "peer": 7
+          },
+          "paidBetween": {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          },
+          "next": {
+            "home": 2,
+            "entry": 195,
+            "credit": 97,
+            "ticket": [
+              7,
+              2,
+              32
+            ],
+            "peer": 7
+          }
+        }
+      },
+      {
+        "sources": [
+          13,
+          13
+        ],
+        "input": [
+          {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              13,
+              0,
+              32
+            ],
+            "peer": 13,
+            "payer": {
+              "home": 13,
+              "entry": 188,
+              "credit": 92,
+              "ticket": [
+                13,
+                0,
+                32
+              ],
+              "peer": 2
+            },
+            "balance": 1,
+            "word": 253,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          }
+        ],
+        "maxHeld": 1,
+        "fullOutput": [
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1,
+            "word": 250,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 1,
+            "entry": 198,
+            "credit": 98,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 2
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 13,
+          "first": {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              13,
+              0,
+              32
+            ],
+            "peer": 13
+          },
+          "paidBetween": {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          },
+          "next": {
+            "home": 2,
+            "entry": 198,
+            "credit": 98,
+            "ticket": [
+              13,
+              0,
+              33
+            ],
+            "peer": 13
+          }
+        }
+      },
+      {
+        "sources": [
+          13,
+          13,
+          13
+        ],
+        "input": [
+          {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              13,
+              0,
+              32
+            ],
+            "peer": 13,
+            "payer": {
+              "home": 13,
+              "entry": 188,
+              "credit": 92,
+              "ticket": [
+                13,
+                0,
+                32
+              ],
+              "peer": 2
+            },
+            "balance": 1,
+            "word": 253,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          }
+        ],
+        "maxHeld": 1,
+        "fullOutput": [
+          {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1,
+            "word": 250,
+            "marks": [
+              99,
+              98
+            ],
+            "originalPages": [
+              4294967305,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              21474836494,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 1,
+            "entry": 198,
+            "credit": 98,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 2
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 13,
+          "first": {
+            "home": 2,
+            "entry": 192,
+            "credit": 95,
+            "ticket": [
+              13,
+              0,
+              32
+            ],
+            "peer": 13
+          },
+          "paidBetween": {
+            "home": 2,
+            "entry": 193,
+            "credit": 95,
+            "ticket": [
+              2,
+              2,
+              33
+            ],
+            "peer": 1
+          },
+          "next": {
+            "home": 2,
+            "entry": 198,
+            "credit": 98,
+            "ticket": [
+              13,
+              0,
+              33
+            ],
+            "peer": 13
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": 1901,
+    "level": 0,
+    "fingerprint": "0da59a89e9f9a8895ecac30982838a4080efb09837741cbac5e38d7d74e27820",
+    "eligible": [
+      28
+    ],
+    "gate": 28,
+    "startingGateEntry": 157,
+    "startingGateCredit": 77,
+    "intakePriority": [
+      15,
+      31,
+      35
+    ],
+    "neighbours": [
+      15,
+      31,
+      35
+    ],
+    "sectors": {
+      "0": {
+        "incidentPatterns": 1,
+        "equalFullEmittedFrames": [
+          [
+            []
+          ]
+        ],
+        "equalPayeeReceiptReadings": [
+          [
+            []
+          ]
+        ]
+      },
+      "1": {
+        "incidentPatterns": 3,
+        "equalFullEmittedFrames": [
+          [
+            [
+              15
+            ],
+            [
+              35
+            ]
+          ],
+          [
+            [
+              31
+            ]
+          ]
+        ],
+        "equalPayeeReceiptReadings": [
+          [
+            [
+              15
+            ]
+          ],
+          [
+            [
+              31
+            ],
+            [
+              35
+            ]
+          ]
+        ]
+      },
+      "2": {
+        "incidentPatterns": 3,
+        "equalFullEmittedFrames": [
+          [
+            [
+              15,
+              31
+            ],
+            [
+              31,
+              35
+            ]
+          ],
+          [
+            [
+              15,
+              35
+            ]
+          ]
+        ],
+        "equalPayeeReceiptReadings": [
+          [
+            [
+              15,
+              31
+            ]
+          ],
+          [
+            [
+              15,
+              35
+            ]
+          ],
+          [
+            [
+              31,
+              35
+            ]
+          ]
+        ]
+      },
+      "3": {
+        "incidentPatterns": 1,
+        "equalFullEmittedFrames": [
+          [
+            [
+              15,
+              31,
+              35
+            ]
+          ]
+        ],
+        "equalPayeeReceiptReadings": [
+          [
+            [
+              15,
+              31,
+              35
+            ]
+          ]
+        ]
+      }
+    },
+    "twoPayeeDecoder": [
+      {
+        "receiverEntry": [
+          185,
+          112
+        ],
+        "inferredIncoming": [
+          15,
+          31
+        ]
+      },
+      {
+        "receiverEntry": [
+          185,
+          113
+        ],
+        "inferredIncoming": [
+          15,
+          35
+        ]
+      },
+      {
+        "receiverEntry": [
+          184,
+          113
+        ],
+        "inferredIncoming": [
+          31,
+          35
+        ]
+      }
+    ],
+    "thirdSourceControlWithSameTwoReceipts": [
+      15,
+      35
+    ],
+    "subsetArms": [
+      {
+        "sources": [],
+        "input": [],
+        "output": [],
+        "maxHeld": 0,
+        "fullOutput": [],
+        "twoEndReceipts": [],
+        "repeatedContact": null
+      },
+      {
+        "sources": [
+          15
+        ],
+        "input": [
+          {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              15,
+              1,
+              32
+            ],
+            "peer": 15,
+            "payer": {
+              "home": 15,
+              "entry": 184,
+              "credit": 90,
+              "ticket": [
+                15,
+                1,
+                32
+              ],
+              "peer": 28
+            },
+            "balance": 1,
+            "word": 251,
+            "marks": [
+              97,
+              95
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              8589934604,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          }
+        ],
+        "maxHeld": 1,
+        "fullOutput": [
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15,
+            "word": 248,
+            "marks": [
+              98,
+              97
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 15,
+            "entry": 185,
+            "credit": 91,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 28
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 15,
+          "first": {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              15,
+              1,
+              32
+            ],
+            "peer": 15
+          },
+          "paidBetween": {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          },
+          "next": {
+            "home": 28,
+            "entry": 160,
+            "credit": 79,
+            "ticket": [
+              15,
+              1,
+              33
+            ],
+            "peer": 15
+          }
+        }
+      },
+      {
+        "sources": [
+          31
+        ],
+        "input": [
+          {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              31,
+              0,
+              28
+            ],
+            "peer": 31,
+            "payer": {
+              "home": 31,
+              "entry": 160,
+              "credit": 78,
+              "ticket": [
+                31,
+                0,
+                28
+              ],
+              "peer": 28
+            },
+            "balance": 1,
+            "word": 252,
+            "marks": [
+              99,
+              97
+            ],
+            "originalPages": [
+              8589934593,
+              0,
+              4294967333,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          }
+        ],
+        "maxHeld": 1,
+        "fullOutput": [
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15,
+            "word": 248,
+            "marks": [
+              99,
+              97
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 15,
+            "entry": 184,
+            "credit": 91,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 28
+          }
+        ],
+        "repeatedContact": null
+      },
+      {
+        "sources": [
+          35
+        ],
+        "input": [
+          {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              35,
+              2,
+              20
+            ],
+            "peer": 35,
+            "payer": {
+              "home": 35,
+              "entry": 112,
+              "credit": 54,
+              "ticket": [
+                35,
+                2,
+                20
+              ],
+              "peer": 28
+            },
+            "balance": 1,
+            "word": 253,
+            "marks": [
+              97,
+              96
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              17179869207,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          }
+        ],
+        "maxHeld": 1,
+        "fullOutput": [
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15,
+            "word": 248,
+            "marks": [
+              98,
+              97
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 15,
+            "entry": 184,
+            "credit": 91,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 28
+          }
+        ],
+        "repeatedContact": null
+      },
+      {
+        "sources": [
+          15,
+          31
+        ],
+        "input": [
+          {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              15,
+              1,
+              32
+            ],
+            "peer": 15,
+            "payer": {
+              "home": 15,
+              "entry": 184,
+              "credit": 90,
+              "ticket": [
+                15,
+                1,
+                32
+              ],
+              "peer": 28
+            },
+            "balance": 1,
+            "word": 251,
+            "marks": [
+              97,
+              95
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              8589934604,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 79,
+            "ticket": [
+              31,
+              0,
+              28
+            ],
+            "peer": 31,
+            "payer": {
+              "home": 31,
+              "entry": 160,
+              "credit": 78,
+              "ticket": [
+                31,
+                0,
+                28
+              ],
+              "peer": 28
+            },
+            "balance": 2,
+            "word": 252,
+            "marks": [
+              99,
+              97
+            ],
+            "originalPages": [
+              8589934593,
+              0,
+              4294967333,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 28,
+            "entry": 160,
+            "credit": 79,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          },
+          {
+            "home": 28,
+            "entry": 161,
+            "credit": 79,
+            "ticket": [
+              28,
+              1,
+              28
+            ],
+            "peer": 35
+          }
+        ],
+        "maxHeld": 2,
+        "fullOutput": [
+          {
+            "home": 28,
+            "entry": 160,
+            "credit": 79,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15,
+            "word": 248,
+            "marks": [
+              99,
+              97
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 28,
+            "entry": 161,
+            "credit": 79,
+            "ticket": [
+              28,
+              1,
+              28
+            ],
+            "peer": 35,
+            "word": 249,
+            "marks": [
+              99,
+              97
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 15,
+            "entry": 185,
+            "credit": 91,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 28
+          },
+          {
+            "home": 35,
+            "entry": 112,
+            "credit": 55,
+            "ticket": [
+              28,
+              1,
+              28
+            ],
+            "peer": 28
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 15,
+          "first": {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              15,
+              1,
+              32
+            ],
+            "peer": 15
+          },
+          "paidBetween": {
+            "home": 28,
+            "entry": 160,
+            "credit": 79,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          },
+          "next": {
+            "home": 28,
+            "entry": 164,
+            "credit": 81,
+            "ticket": [
+              15,
+              1,
+              33
+            ],
+            "peer": 15
+          }
+        }
+      },
+      {
+        "sources": [
+          15,
+          35
+        ],
+        "input": [
+          {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              15,
+              1,
+              32
+            ],
+            "peer": 15,
+            "payer": {
+              "home": 15,
+              "entry": 184,
+              "credit": 90,
+              "ticket": [
+                15,
+                1,
+                32
+              ],
+              "peer": 28
+            },
+            "balance": 1,
+            "word": 251,
+            "marks": [
+              97,
+              95
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              8589934604,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 79,
+            "ticket": [
+              35,
+              2,
+              20
+            ],
+            "peer": 35,
+            "payer": {
+              "home": 35,
+              "entry": 112,
+              "credit": 54,
+              "ticket": [
+                35,
+                2,
+                20
+              ],
+              "peer": 28
+            },
+            "balance": 2,
+            "word": 253,
+            "marks": [
+              97,
+              96
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              17179869207,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 28,
+            "entry": 160,
+            "credit": 79,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          },
+          {
+            "home": 28,
+            "entry": 161,
+            "credit": 79,
+            "ticket": [
+              28,
+              1,
+              28
+            ],
+            "peer": 35
+          }
+        ],
+        "maxHeld": 2,
+        "fullOutput": [
+          {
+            "home": 28,
+            "entry": 160,
+            "credit": 79,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15,
+            "word": 248,
+            "marks": [
+              98,
+              97
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 28,
+            "entry": 161,
+            "credit": 79,
+            "ticket": [
+              28,
+              1,
+              28
+            ],
+            "peer": 35,
+            "word": 249,
+            "marks": [
+              98,
+              97
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 15,
+            "entry": 185,
+            "credit": 91,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 28
+          },
+          {
+            "home": 35,
+            "entry": 113,
+            "credit": 55,
+            "ticket": [
+              28,
+              1,
+              28
+            ],
+            "peer": 28
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 15,
+          "first": {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              15,
+              1,
+              32
+            ],
+            "peer": 15
+          },
+          "paidBetween": {
+            "home": 28,
+            "entry": 160,
+            "credit": 79,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          },
+          "next": {
+            "home": 28,
+            "entry": 162,
+            "credit": 80,
+            "ticket": [
+              15,
+              1,
+              33
+            ],
+            "peer": 15
+          }
+        }
+      },
+      {
+        "sources": [
+          31,
+          35
+        ],
+        "input": [
+          {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              31,
+              0,
+              28
+            ],
+            "peer": 31,
+            "payer": {
+              "home": 31,
+              "entry": 160,
+              "credit": 78,
+              "ticket": [
+                31,
+                0,
+                28
+              ],
+              "peer": 28
+            },
+            "balance": 1,
+            "word": 252,
+            "marks": [
+              99,
+              97
+            ],
+            "originalPages": [
+              8589934593,
+              0,
+              4294967333,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 79,
+            "ticket": [
+              35,
+              2,
+              20
+            ],
+            "peer": 35,
+            "payer": {
+              "home": 35,
+              "entry": 112,
+              "credit": 54,
+              "ticket": [
+                35,
+                2,
+                20
+              ],
+              "peer": 28
+            },
+            "balance": 2,
+            "word": 253,
+            "marks": [
+              97,
+              96
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              17179869207,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 28,
+            "entry": 160,
+            "credit": 79,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          },
+          {
+            "home": 28,
+            "entry": 161,
+            "credit": 79,
+            "ticket": [
+              28,
+              1,
+              28
+            ],
+            "peer": 35
+          }
+        ],
+        "maxHeld": 2,
+        "fullOutput": [
+          {
+            "home": 28,
+            "entry": 160,
+            "credit": 79,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15,
+            "word": 248,
+            "marks": [
+              99,
+              97
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 28,
+            "entry": 161,
+            "credit": 79,
+            "ticket": [
+              28,
+              1,
+              28
+            ],
+            "peer": 35,
+            "word": 249,
+            "marks": [
+              99,
+              97
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 15,
+            "entry": 184,
+            "credit": 91,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 28
+          },
+          {
+            "home": 35,
+            "entry": 113,
+            "credit": 55,
+            "ticket": [
+              28,
+              1,
+              28
+            ],
+            "peer": 28
+          }
+        ],
+        "repeatedContact": null
+      },
+      {
+        "sources": [
+          15,
+          31,
+          35
+        ],
+        "input": [
+          {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              15,
+              1,
+              32
+            ],
+            "peer": 15,
+            "payer": {
+              "home": 15,
+              "entry": 184,
+              "credit": 90,
+              "ticket": [
+                15,
+                1,
+                32
+              ],
+              "peer": 28
+            },
+            "balance": 1,
+            "word": 251,
+            "marks": [
+              97,
+              95
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              8589934604,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 79,
+            "ticket": [
+              31,
+              0,
+              28
+            ],
+            "peer": 31,
+            "payer": {
+              "home": 31,
+              "entry": 160,
+              "credit": 78,
+              "ticket": [
+                31,
+                0,
+                28
+              ],
+              "peer": 28
+            },
+            "balance": 2,
+            "word": 252,
+            "marks": [
+              99,
+              97
+            ],
+            "originalPages": [
+              8589934593,
+              0,
+              4294967333,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 28,
+            "entry": 160,
+            "credit": 80,
+            "ticket": [
+              35,
+              2,
+              20
+            ],
+            "peer": 35,
+            "payer": {
+              "home": 35,
+              "entry": 112,
+              "credit": 54,
+              "ticket": [
+                35,
+                2,
+                20
+              ],
+              "peer": 28
+            },
+            "balance": 3,
+            "word": 253,
+            "marks": [
+              97,
+              96
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              17179869207,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 28,
+            "entry": 161,
+            "credit": 80,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          },
+          {
+            "home": 28,
+            "entry": 162,
+            "credit": 80,
+            "ticket": [
+              28,
+              1,
+              28
+            ],
+            "peer": 35
+          },
+          {
+            "home": 28,
+            "entry": 163,
+            "credit": 80,
+            "ticket": [
+              28,
+              2,
+              28
+            ],
+            "peer": 31
+          }
+        ],
+        "maxHeld": 3,
+        "fullOutput": [
+          {
+            "home": 28,
+            "entry": 161,
+            "credit": 80,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15,
+            "word": 248,
+            "marks": [
+              99,
+              97
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 28,
+            "entry": 162,
+            "credit": 80,
+            "ticket": [
+              28,
+              1,
+              28
+            ],
+            "peer": 35,
+            "word": 249,
+            "marks": [
+              99,
+              97
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          },
+          {
+            "home": 28,
+            "entry": 163,
+            "credit": 80,
+            "ticket": [
+              28,
+              2,
+              28
+            ],
+            "peer": 31,
+            "word": 250,
+            "marks": [
+              99,
+              97
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 15,
+            "entry": 185,
+            "credit": 91,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 28
+          },
+          {
+            "home": 35,
+            "entry": 113,
+            "credit": 55,
+            "ticket": [
+              28,
+              1,
+              28
+            ],
+            "peer": 28
+          },
+          {
+            "home": 31,
+            "entry": 161,
+            "credit": 79,
+            "ticket": [
+              28,
+              2,
+              28
+            ],
+            "peer": 28
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 15,
+          "first": {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              15,
+              1,
+              32
+            ],
+            "peer": 15
+          },
+          "paidBetween": {
+            "home": 28,
+            "entry": 161,
+            "credit": 80,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          },
+          "next": {
+            "home": 28,
+            "entry": 164,
+            "credit": 81,
+            "ticket": [
+              15,
+              1,
+              33
+            ],
+            "peer": 15
+          }
+        }
+      }
+    ],
+    "repeatedSourceControls": [
+      {
+        "sources": [
+          15,
+          15
+        ],
+        "input": [
+          {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              15,
+              1,
+              32
+            ],
+            "peer": 15,
+            "payer": {
+              "home": 15,
+              "entry": 184,
+              "credit": 90,
+              "ticket": [
+                15,
+                1,
+                32
+              ],
+              "peer": 28
+            },
+            "balance": 1,
+            "word": 251,
+            "marks": [
+              97,
+              95
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              8589934604,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          }
+        ],
+        "maxHeld": 1,
+        "fullOutput": [
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15,
+            "word": 248,
+            "marks": [
+              98,
+              97
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 15,
+            "entry": 186,
+            "credit": 91,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 28
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 15,
+          "first": {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              15,
+              1,
+              32
+            ],
+            "peer": 15
+          },
+          "paidBetween": {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          },
+          "next": {
+            "home": 28,
+            "entry": 160,
+            "credit": 79,
+            "ticket": [
+              15,
+              1,
+              33
+            ],
+            "peer": 15
+          }
+        }
+      },
+      {
+        "sources": [
+          15,
+          15,
+          15
+        ],
+        "input": [
+          {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              15,
+              1,
+              32
+            ],
+            "peer": 15,
+            "payer": {
+              "home": 15,
+              "entry": 184,
+              "credit": 90,
+              "ticket": [
+                15,
+                1,
+                32
+              ],
+              "peer": 28
+            },
+            "balance": 1,
+            "word": 251,
+            "marks": [
+              97,
+              95
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              8589934604,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          }
+        ],
+        "maxHeld": 1,
+        "fullOutput": [
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15,
+            "word": 248,
+            "marks": [
+              98,
+              97
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 15,
+            "entry": 187,
+            "credit": 91,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 28
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 15,
+          "first": {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              15,
+              1,
+              32
+            ],
+            "peer": 15
+          },
+          "paidBetween": {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          },
+          "next": {
+            "home": 28,
+            "entry": 160,
+            "credit": 79,
+            "ticket": [
+              15,
+              1,
+              33
+            ],
+            "peer": 15
+          }
+        }
+      },
+      {
+        "sources": [
+          31,
+          31
+        ],
+        "input": [
+          {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              31,
+              0,
+              28
+            ],
+            "peer": 31,
+            "payer": {
+              "home": 31,
+              "entry": 160,
+              "credit": 78,
+              "ticket": [
+                31,
+                0,
+                28
+              ],
+              "peer": 28
+            },
+            "balance": 1,
+            "word": 252,
+            "marks": [
+              99,
+              97
+            ],
+            "originalPages": [
+              8589934593,
+              0,
+              4294967333,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          }
+        ],
+        "maxHeld": 1,
+        "fullOutput": [
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15,
+            "word": 248,
+            "marks": [
+              99,
+              97
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 15,
+            "entry": 184,
+            "credit": 91,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 28
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 31,
+          "first": {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              31,
+              0,
+              28
+            ],
+            "peer": 31
+          },
+          "paidBetween": {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          },
+          "next": {
+            "home": 28,
+            "entry": 164,
+            "credit": 81,
+            "ticket": [
+              31,
+              0,
+              29
+            ],
+            "peer": 31
+          }
+        }
+      },
+      {
+        "sources": [
+          31,
+          31,
+          31
+        ],
+        "input": [
+          {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              31,
+              0,
+              28
+            ],
+            "peer": 31,
+            "payer": {
+              "home": 31,
+              "entry": 160,
+              "credit": 78,
+              "ticket": [
+                31,
+                0,
+                28
+              ],
+              "peer": 28
+            },
+            "balance": 1,
+            "word": 252,
+            "marks": [
+              99,
+              97
+            ],
+            "originalPages": [
+              8589934593,
+              0,
+              4294967333,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          }
+        ],
+        "maxHeld": 1,
+        "fullOutput": [
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15,
+            "word": 248,
+            "marks": [
+              99,
+              97
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 15,
+            "entry": 184,
+            "credit": 91,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 28
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 31,
+          "first": {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              31,
+              0,
+              28
+            ],
+            "peer": 31
+          },
+          "paidBetween": {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          },
+          "next": {
+            "home": 28,
+            "entry": 164,
+            "credit": 81,
+            "ticket": [
+              31,
+              0,
+              29
+            ],
+            "peer": 31
+          }
+        }
+      },
+      {
+        "sources": [
+          35,
+          35
+        ],
+        "input": [
+          {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              35,
+              2,
+              20
+            ],
+            "peer": 35,
+            "payer": {
+              "home": 35,
+              "entry": 112,
+              "credit": 54,
+              "ticket": [
+                35,
+                2,
+                20
+              ],
+              "peer": 28
+            },
+            "balance": 1,
+            "word": 253,
+            "marks": [
+              97,
+              96
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              17179869207,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          }
+        ],
+        "maxHeld": 1,
+        "fullOutput": [
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15,
+            "word": 248,
+            "marks": [
+              98,
+              97
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 15,
+            "entry": 184,
+            "credit": 91,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 28
+          }
+        ],
+        "repeatedContact": null
+      },
+      {
+        "sources": [
+          35,
+          35,
+          35
+        ],
+        "input": [
+          {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              35,
+              2,
+              20
+            ],
+            "peer": 35,
+            "payer": {
+              "home": 35,
+              "entry": 112,
+              "credit": 54,
+              "ticket": [
+                35,
+                2,
+                20
+              ],
+              "peer": 28
+            },
+            "balance": 1,
+            "word": 253,
+            "marks": [
+              97,
+              96
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              8589934617,
+              8589934623,
+              21474836490,
+              0,
+              17179869207,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "output": [
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          }
+        ],
+        "maxHeld": 1,
+        "fullOutput": [
+          {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15,
+            "word": 248,
+            "marks": [
+              98,
+              97
+            ],
+            "originalPages": [
+              21474836496,
+              0,
+              12884901916,
+              8589934623,
+              21474836490,
+              0,
+              4294967315,
+              0,
+              21474836482,
+              17179869220
+            ]
+          }
+        ],
+        "twoEndReceipts": [
+          {
+            "home": 15,
+            "entry": 184,
+            "credit": 91,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 28
+          }
+        ],
+        "repeatedContact": {
+          "fromHome": 35,
+          "first": {
+            "home": 28,
+            "entry": 158,
+            "credit": 78,
+            "ticket": [
+              35,
+              2,
+              20
+            ],
+            "peer": 35
+          },
+          "paidBetween": {
+            "home": 28,
+            "entry": 159,
+            "credit": 78,
+            "ticket": [
+              28,
+              0,
+              27
+            ],
+            "peer": 15
+          },
+          "next": {
+            "home": 28,
+            "entry": 162,
+            "credit": 80,
+            "ticket": [
+              35,
+              2,
+              21
+            ],
+            "peer": 35
+          }
+        }
+      }
+    ]
+  }
+]

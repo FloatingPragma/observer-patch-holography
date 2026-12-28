@@ -46,6 +46,14 @@ The later Level 202 trial follows an individually funded moving unit, times a se
 
 On the bounded Level 202 flight, stations 10 and 42 compare two pairs of meetings with the original probe. If each station assigns a constant positive proper duration to its own tick, at least one falls short of maximum elapsed proper time between its meetings by half a measured tick of station 25 or more. An explicit flat 3+1 reconstruction reproduces the full funded flight and all its measured causal relations with accelerated station clocks. An independent range or free-motion measurement is needed to infer curvature. [Matched meetings and finite implication](../experiments/flight_geometry/README.md) · [Play the two clock comparisons](https://ldc.floatingpragma.ai/?view=openwave&experiment=flight-geometry)
 
+Three new microscopic comparisons test what a matter-field description must retain.
+
+- At a cleared gate, three different incident pairs give the same two outgoing packets. Two payees identify the pair from their separate receipt entries when they know the total dose. [Gate records](../experiments/field_capacity/README.md) · [OW-04/07 replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=field-capacity)
+- On one common flight, observer 8 distinguishes prepared histories by comparing an earlier clock entry with the new received mark. The two individual reading distributions can both agree across all 19 reporting-clock settings. [Preparation controls](../experiments/flight_effects/README.md) · [OW-04 replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=flight-effects)
+- Single-outlet means add exactly on two whole-sphere preparation sets. The measured outlet-pair distributions nevertheless differ from the sum of pair exposures. A forecast based on the medium’s single-release response and sixteen readings of observer 0’s clock predicts 3,888 held four-unit outcomes. [Pair-state premise and blind predictions](../experiments/three_source/README.md) · [OW-07/30 replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=three-source)
+
+Twelve station clocks give a further conditional test of a common Minkowski reconstruction. If each keeps its own steady proper-time rate, some detector’s relative Lorentz factor between velocities on an enrolled interval must reach at least 21 in the supremum sense. A proposed four-bearing survey could probe this motion. The measured inputs so far are the paid encounters. [Clock enclosures, direction controls and topology](../experiments/flight_kinematics/README.md) · [OW-21/27 replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=flight-kinematics)
+
 For new evidence with replayable observer records, add a Collider replay, tag it with the affected OpenWave rows, and link it beside the measured comparison.
 
 ## Shared premises under test

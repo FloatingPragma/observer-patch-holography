@@ -1,0 +1,155 @@
+{
+  "id": "field-capacity",
+  "title": "Which two incoming units can the payees distinguish?",
+  "rows": [
+    "OW-04",
+    "OW-07"
+  ],
+  "preparation": "Two fully settled Level 0 banks, all eight subsets of three donors, and doubled or tripled grants at single donors.",
+  "scope": "The records establish local occupation and multiple distinguishable input configurations. A representation with one pure outgoing mode per pair reading needs residual memory on seed 1777. Individual identity after mixing, quantum statistics and the exchange phase remain open.",
+  "frames": [
+    {
+      "label": "Choose two incoming doors",
+      "substrate": "The Level 0 seed-1777 opening is fully settled. Three neighbours are ready to pay station 2.",
+      "observer": "Station 2",
+      "clock": "Opening credit 94, entry 191",
+      "reading": "The gate starts with no surplus. Each selected neighbour receives one grant. Station 2 receives none.",
+      "values": [
+        {
+          "label": "Eligible neighbours",
+          "value": "1, 7, 13"
+        },
+        {
+          "label": "Blank arm",
+          "value": "No payments through clearance"
+        }
+      ]
+    },
+    {
+      "label": "Open the grants at 1 and 7",
+      "substrate": "One unit is released at each of 1 and 7. Station 2 receives both before paying.",
+      "observer": "Gate 2 and payees 1 and 7",
+      "clock": "Gate credits 95 and 96. Payee credits 98 and 90.",
+      "reading": "Gate 2 sends identical tickets, masks, original pages and clock reports across the three pair preparations. Each payee reads its own receipt entry.",
+      "values": [
+        {
+          "label": "First payout",
+          "value": "to 1 · door 2 · ordinal 33"
+        },
+        {
+          "label": "Second payout",
+          "value": "to 7 · door 0 · ordinal 33"
+        },
+        {
+          "label": "Station 1 entry",
+          "value": "199"
+        },
+        {
+          "label": "Station 7 entry",
+          "value": "183"
+        }
+      ]
+    },
+    {
+      "label": "Open the grants at 1 and 13",
+      "substrate": "One unit is released at each of 1 and 13. Station 2 receives both before paying.",
+      "observer": "Gate 2 and payees 1 and 7",
+      "clock": "Gate credits 95 and 96. Payee credits 98 and 90.",
+      "reading": "Gate 2 sends identical tickets, masks, original pages and clock reports across the three pair preparations. Each payee reads its own receipt entry.",
+      "values": [
+        {
+          "label": "First payout",
+          "value": "to 1 · door 2 · ordinal 33"
+        },
+        {
+          "label": "Second payout",
+          "value": "to 7 · door 0 · ordinal 33"
+        },
+        {
+          "label": "Station 1 entry",
+          "value": "199"
+        },
+        {
+          "label": "Station 7 entry",
+          "value": "182"
+        }
+      ]
+    },
+    {
+      "label": "Open the grants at 7 and 13",
+      "substrate": "One unit is released at each of 7 and 13. Station 2 receives both before paying.",
+      "observer": "Gate 2 and payees 1 and 7",
+      "clock": "Gate credits 95 and 96. Payee credits 98 and 90.",
+      "reading": "Gate 2 sends identical tickets, masks, original pages and clock reports across the three pair preparations. Each payee reads its own receipt entry.",
+      "values": [
+        {
+          "label": "First payout",
+          "value": "to 1 · door 2 · ordinal 33"
+        },
+        {
+          "label": "Second payout",
+          "value": "to 7 · door 0 · ordinal 33"
+        },
+        {
+          "label": "Station 1 entry",
+          "value": "198"
+        },
+        {
+          "label": "Station 7 entry",
+          "value": "183"
+        }
+      ]
+    },
+    {
+      "label": "Let the third donor participate",
+      "substrate": "Open one grant each at stations 1, 7 and 13.",
+      "observer": "Station 2",
+      "clock": "Gate credits 95–97",
+      "reading": "Gate 2 records all three arrivals before any debit. The first two payees see the same entries as in the 1-and-7 trial. Their pair decoder required a known dose of two.",
+      "values": [
+        {
+          "label": "Available units",
+          "value": "3"
+        },
+        {
+          "label": "Third payout",
+          "value": "(2, 1, 34)"
+        }
+      ]
+    },
+    {
+      "label": "Fund the same donor twice",
+      "substrate": "Station 1 receives both grants. Its first payment goes to station 2.",
+      "observer": "Station 2",
+      "clock": "Gate credits 95 and 96",
+      "reading": "The same door delivers twice. Station 2 makes a payment between those two receipts and has only one new unit before its first payout.",
+      "values": [
+        {
+          "label": "Intervening debit entry",
+          "value": "193"
+        },
+        {
+          "label": "First occupied balance",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "label": "Repeat on a second opening",
+      "substrate": "The same selection rule on seed 1901 chooses station 28 and neighbours 15, 31 and 35.",
+      "observer": "Station 28 and payees 15 and 35",
+      "clock": "Gate payout credit 79",
+      "reading": "The payees still distinguish the three input pairs. This gate also transmits a different clock report when 31 is absent.",
+      "values": [
+        {
+          "label": "Reports with 31 participating",
+          "value": "99, 97"
+        },
+        {
+          "label": "Reports with 15 and 35",
+          "value": "98, 97"
+        }
+      ]
+    }
+  ]
+}

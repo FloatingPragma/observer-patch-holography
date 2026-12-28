@@ -1,0 +1,1743 @@
+{
+  "clockCertificateSHA256": "6030426adb42a527d0987f32d457224df64f2f3c7f733596381cc9c09f42c8e6",
+  "nativeTracks": {
+    "withheld": 2026,
+    "funded": 2026,
+    "mixed": 1976
+  },
+  "stations": [
+    34,
+    82,
+    283,
+    338,
+    350,
+    401,
+    409,
+    466,
+    610,
+    778,
+    1277,
+    1652
+  ],
+  "matchedNativeReceipts": 36,
+  "fourTicksPerOuter": 4,
+  "limits": {
+    "cylinderControl": {
+      "circumferenceSquared": 15,
+      "staticDuration": 4,
+      "windingDurationSquared": 1,
+      "constantFrameRelativeGamma": 1
+    },
+    "localDimension": 3,
+    "endpointRatio": 4,
+    "minimumMeanRelativeGamma": 16,
+    "minimumEssentialSupRelativeGamma": "21",
+    "minimumRelativeKineticOverRest": "20",
+    "relativeSpeedOverCLower": "0.9988655696859",
+    "alignedDopplerFactorLower": "41.97617696340",
+    "sameEndpointAndDurationOppositePairGamma": "31",
+    "rareChangedFraction": "1/1024",
+    "rareOppositePairGamma": "18886657",
+    "twoUniformSamplesBothQuiet": "1046529/1048576"
+  },
+  "opticalControls": {
+    "actualGamma": "21",
+    "angleGamma": "21.00000000000",
+    "rescaledColourGamma": "21.00000000000",
+    "independentEmitterDriftAngleGamma": "21.00000000000",
+    "independentEmitterDriftColourGamma": "1.000000000000",
+    "changedOneBearingRejected": true,
+    "coherentlyRedirectedSkyOnStationaryReceiverApparentGamma": "21.00000000000",
+    "threeInitialBearingsAndUnchangedColoursPermitGamma": [
+      1,
+      21
+    ],
+    "identicalSkiesGamma": "1"
+  },
+  "hypotheticalLocalOpticsOnFlatModels": {
+    "withheld/timelikeTransfers": [
+      {
+        "station": 34,
+        "outerReceipts": [
+          {
+            "leg": 614,
+            "station": 34,
+            "entry": 3870,
+            "credit": 1934,
+            "issuer": 53,
+            "side": 1,
+            "ordinal": 641
+          },
+          {
+            "leg": 1974,
+            "station": 34,
+            "entry": 3872,
+            "credit": 1935,
+            "issuer": 57,
+            "side": 1,
+            "ordinal": 645
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "16343065600",
+        "meanGammaFromAngles": "16343065600.00",
+        "largestGammaFromAngles": "130648406791.0",
+        "largestPairIndices": [
+          2,
+          3
+        ],
+        "exampleLocalSkies": [
+          {
+            "angularFactors": [
+              "2.8965405312638106831194933228044656503623386553785650690552363678e-11",
+              "8.2170715375573792268947145767144867486949082082707262581275666076e-12",
+              "3.3854114966445970645224578107718486908470428600478286674527242489e-11",
+              "2.7778817596742967180622208305174467056854601027489862528567285414e-11",
+              "1.1444798554493561123651329512405563386837737891309688561034167317e-10",
+              "3.2467257903059416240832699864155673916828785302599979696824014273e-11"
+            ],
+            "relativeColours": [
+              "1",
+              "0.29580350239676223448358242721868369341411183442473368570126600584",
+              "1.0427155587800924121197133709659377309020902700088983032936840378",
+              "0.25308794361666982236386905625274596251202156441583538240758196807"
+            ]
+          },
+          {
+            "angularFactors": [
+              "2.8965405312638106831194933228044656503623386553785650690552363678e-11",
+              "1.1444798554493561123651329512405563386837737891309688561034167317e-10",
+              "2.7778817596742967180622208305174467056854601027489862528567285414e-11",
+              "3.3854114966445970645224578107718486908470428600478286674527242489e-11",
+              "8.2170715375573792268947145767144867486949082082707262581275666076e-12",
+              "3.2467257903059416240832699864155673916828785302599979696824014273e-11"
+            ],
+            "relativeColours": [
+              "1",
+              "3.3806225818742897454604821405216002850268331082407423327862853756",
+              "0.85559481739064100330828964485570882153216783572196536976166379871",
+              "3.5250277644836487421521924956658914634946652725187769630246215769"
+            ]
+          }
+        ],
+        "exampleLastTurnGamma": "130648406791.0"
+      },
+      {
+        "station": 82,
+        "outerReceipts": [
+          {
+            "leg": 630,
+            "station": 82,
+            "entry": 3834,
+            "credit": 1916,
+            "issuer": 111,
+            "side": 1,
+            "ordinal": 641
+          },
+          {
+            "leg": 1972,
+            "station": 82,
+            "entry": 3836,
+            "credit": 1917,
+            "issuer": 115,
+            "side": 0,
+            "ordinal": 632
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "15913317904",
+        "meanGammaFromAngles": "15913317904.00",
+        "largestGammaFromAngles": "127211697607.0",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 283,
+        "outerReceipts": [
+          {
+            "leg": 637,
+            "station": 283,
+            "entry": 3778,
+            "credit": 1888,
+            "issuer": 230,
+            "side": 2,
+            "ordinal": 637
+          },
+          {
+            "leg": 1571,
+            "station": 283,
+            "entry": 3780,
+            "credit": 1889,
+            "issuer": 338,
+            "side": 1,
+            "ordinal": 628
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7708137616",
+        "meanGammaFromAngles": "7708137616.000",
+        "largestGammaFromAngles": "61599096007.00",
+        "largestPairIndices": [
+          3,
+          2
+        ]
+      },
+      {
+        "station": 338,
+        "outerReceipts": [
+          {
+            "leg": 640,
+            "station": 338,
+            "entry": 3760,
+            "credit": 1879,
+            "issuer": 397,
+            "side": 1,
+            "ordinal": 633
+          },
+          {
+            "leg": 1570,
+            "station": 338,
+            "entry": 3762,
+            "credit": 1880,
+            "issuer": 401,
+            "side": 1,
+            "ordinal": 616
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7642256400",
+        "meanGammaFromAngles": "7642256400.000",
+        "largestGammaFromAngles": "61072329031.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 350,
+        "outerReceipts": [
+          {
+            "leg": 1442,
+            "station": 350,
+            "entry": 2998,
+            "credit": 1498,
+            "issuer": 297,
+            "side": 1,
+            "ordinal": 522
+          },
+          {
+            "leg": 1584,
+            "station": 350,
+            "entry": 3000,
+            "credit": 1499,
+            "issuer": 293,
+            "side": 2,
+            "ordinal": 526
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "178169104",
+        "meanGammaFromAngles": "178169104.0000",
+        "largestGammaFromAngles": "1415332807.000",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 401,
+        "outerReceipts": [
+          {
+            "leg": 641,
+            "station": 401,
+            "entry": 3688,
+            "credit": 1843,
+            "issuer": 338,
+            "side": 0,
+            "ordinal": 628
+          },
+          {
+            "leg": 1567,
+            "station": 401,
+            "entry": 3690,
+            "credit": 1844,
+            "issuer": 466,
+            "side": 0,
+            "ordinal": 613
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7576657936",
+        "meanGammaFromAngles": "7576657936.000",
+        "largestGammaFromAngles": "60547824071.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 409,
+        "outerReceipts": [
+          {
+            "leg": 1459,
+            "station": 409,
+            "entry": 3196,
+            "credit": 1597,
+            "issuer": 474,
+            "side": 0,
+            "ordinal": 527
+          },
+          {
+            "leg": 1577,
+            "station": 409,
+            "entry": 3198,
+            "credit": 1598,
+            "issuer": 346,
+            "side": 1,
+            "ordinal": 565
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "123032464",
+        "meanGammaFromAngles": "123032464.0000",
+        "largestGammaFromAngles": "975936199.0000",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 466,
+        "outerReceipts": [
+          {
+            "leg": 642,
+            "station": 466,
+            "entry": 3666,
+            "credit": 1832,
+            "issuer": 401,
+            "side": 2,
+            "ordinal": 616
+          },
+          {
+            "leg": 1564,
+            "station": 466,
+            "entry": 3668,
+            "credit": 1833,
+            "issuer": 535,
+            "side": 0,
+            "ordinal": 622
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7511342224",
+        "meanGammaFromAngles": "7511342224.000",
+        "largestGammaFromAngles": "60025581127.00",
+        "largestPairIndices": [
+          3,
+          2
+        ]
+      },
+      {
+        "station": 610,
+        "outerReceipts": [
+          {
+            "leg": 662,
+            "station": 610,
+            "entry": 3704,
+            "credit": 1851,
+            "issuer": 535,
+            "side": 2,
+            "ordinal": 622
+          },
+          {
+            "leg": 1558,
+            "station": 610,
+            "entry": 3706,
+            "credit": 1852,
+            "issuer": 691,
+            "side": 0,
+            "ordinal": 625
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7093682176",
+        "meanGammaFromAngles": "7093682176.000",
+        "largestGammaFromAngles": "56686138631.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 778,
+        "outerReceipts": [
+          {
+            "leg": 674,
+            "station": 778,
+            "entry": 3612,
+            "credit": 1805,
+            "issuer": 869,
+            "side": 2,
+            "ordinal": 611
+          },
+          {
+            "leg": 1552,
+            "station": 778,
+            "entry": 3614,
+            "credit": 1806,
+            "issuer": 871,
+            "side": 2,
+            "ordinal": 590
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "6811531024",
+        "meanGammaFromAngles": "6811531024.000",
+        "largestGammaFromAngles": "54430201799.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 1277,
+        "outerReceipts": [
+          {
+            "leg": 281,
+            "station": 1277,
+            "entry": 3572,
+            "credit": 1785,
+            "issuer": 1168,
+            "side": 1,
+            "ordinal": 600
+          },
+          {
+            "leg": 683,
+            "station": 1277,
+            "entry": 3574,
+            "credit": 1786,
+            "issuer": 1166,
+            "side": 1,
+            "ordinal": 604
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "1427932944",
+        "meanGammaFromAngles": "1427932944.000",
+        "largestGammaFromAngles": "11395064647.00",
+        "largestPairIndices": [
+          3,
+          2
+        ]
+      },
+      {
+        "station": 1652,
+        "outerReceipts": [
+          {
+            "leg": 274,
+            "station": 1652,
+            "entry": 3074,
+            "credit": 1536,
+            "issuer": 1527,
+            "side": 2,
+            "ordinal": 539
+          },
+          {
+            "leg": 706,
+            "station": 1652,
+            "entry": 3076,
+            "credit": 1537,
+            "issuer": 1777,
+            "side": 0,
+            "ordinal": 511
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "1649009664",
+        "meanGammaFromAngles": "1649009664.000",
+        "largestGammaFromAngles": "13161557767.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      }
+    ],
+    "withheld/nullTransfers": [
+      {
+        "station": 34,
+        "outerReceipts": [
+          {
+            "leg": 614,
+            "station": 34,
+            "entry": 3870,
+            "credit": 1934,
+            "issuer": 53,
+            "side": 1,
+            "ordinal": 641
+          },
+          {
+            "leg": 1974,
+            "station": 34,
+            "entry": 3872,
+            "credit": 1935,
+            "issuer": 57,
+            "side": 1,
+            "ordinal": 645
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "16343065600",
+        "meanGammaFromAngles": "16343065600.00",
+        "largestGammaFromAngles": "130600356623.0",
+        "largestPairIndices": [
+          2,
+          3
+        ],
+        "exampleLocalSkies": [
+          {
+            "angularFactors": [
+              "2.8984795990762244542774801791492559337355748548290245965212156945e-11",
+              "8.2201177714700794694499913494843338175233955259749850997555290852e-12",
+              "3.3859694325678431995380962293590954637557660897136416441023736070e-11",
+              "2.7793667596719814694376164697594427863647297722221941047254120339e-11",
+              "1.1448559682206882616877221410592590968614760429846118859358321425e-10",
+              "3.2468232286829964288275029829432493946713923704145176494723006863e-11"
+            ],
+            "relativeColours": [
+              "1",
+              "0.29575505797731461912896678063977775054363331964723117902879544845",
+              "1.0428561070573861875294398789761824922353962411250154864478950456",
+              "0.25317417033524157501027437997087262152782389764452774438832945664"
+            ]
+          },
+          {
+            "angularFactors": [
+              "2.8984795990762244542774801791492559337355748548290245965212156945e-11",
+              "1.1448559682206882616877221410592590968614760429846118859358321425e-10",
+              "2.7793667596719814694376164697594427863647297722221941047254120339e-11",
+              "3.3859694325678431995380962293590954637557660897136416441023736070e-11",
+              "8.2201177714700794694499913494843338175233955259749850997555290852e-12",
+              "3.2468232286829964288275029829432493946713923704145176494723006863e-11"
+            ],
+            "relativeColours": [
+              "1",
+              "3.3811763248921452857191665486820446669657312291093316754036044512",
+              "0.85602651081173009877565682507812021111385055771899164836653541880",
+              "3.5260803794516226461938557106886624979887692842939268199196239455"
+            ]
+          }
+        ],
+        "exampleLastTurnGamma": "130600356623.0"
+      },
+      {
+        "station": 82,
+        "outerReceipts": [
+          {
+            "leg": 630,
+            "station": 82,
+            "entry": 3834,
+            "credit": 1916,
+            "issuer": 111,
+            "side": 1,
+            "ordinal": 641
+          },
+          {
+            "leg": 1972,
+            "station": 82,
+            "entry": 3836,
+            "credit": 1917,
+            "issuer": 115,
+            "side": 0,
+            "ordinal": 632
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "15913317904",
+        "meanGammaFromAngles": "15913317904.00",
+        "largestGammaFromAngles": "127164283631.0",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 283,
+        "outerReceipts": [
+          {
+            "leg": 637,
+            "station": 283,
+            "entry": 3778,
+            "credit": 1888,
+            "issuer": 230,
+            "side": 2,
+            "ordinal": 637
+          },
+          {
+            "leg": 1571,
+            "station": 283,
+            "entry": 3780,
+            "credit": 1889,
+            "issuer": 338,
+            "side": 1,
+            "ordinal": 628
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7708137616",
+        "meanGammaFromAngles": "7708137616.000",
+        "largestGammaFromAngles": "61566102383.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 338,
+        "outerReceipts": [
+          {
+            "leg": 640,
+            "station": 338,
+            "entry": 3760,
+            "credit": 1879,
+            "issuer": 397,
+            "side": 1,
+            "ordinal": 633
+          },
+          {
+            "leg": 1570,
+            "station": 338,
+            "entry": 3762,
+            "credit": 1880,
+            "issuer": 401,
+            "side": 1,
+            "ordinal": 616
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7642256400",
+        "meanGammaFromAngles": "7642256400.000",
+        "largestGammaFromAngles": "61039476783.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 350,
+        "outerReceipts": [
+          {
+            "leg": 1442,
+            "station": 350,
+            "entry": 2998,
+            "credit": 1498,
+            "issuer": 297,
+            "side": 1,
+            "ordinal": 522
+          },
+          {
+            "leg": 1584,
+            "station": 350,
+            "entry": 3000,
+            "credit": 1499,
+            "issuer": 293,
+            "side": 2,
+            "ordinal": 526
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "178169104",
+        "meanGammaFromAngles": "178169104.0000",
+        "largestGammaFromAngles": "1410331631.000",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 401,
+        "outerReceipts": [
+          {
+            "leg": 641,
+            "station": 401,
+            "entry": 3688,
+            "credit": 1843,
+            "issuer": 338,
+            "side": 0,
+            "ordinal": 628
+          },
+          {
+            "leg": 1567,
+            "station": 401,
+            "entry": 3690,
+            "credit": 1844,
+            "issuer": 466,
+            "side": 0,
+            "ordinal": 613
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7576657936",
+        "meanGammaFromAngles": "7576657936.000",
+        "largestGammaFromAngles": "60515113199.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 409,
+        "outerReceipts": [
+          {
+            "leg": 1459,
+            "station": 409,
+            "entry": 3196,
+            "credit": 1597,
+            "issuer": 474,
+            "side": 0,
+            "ordinal": 527
+          },
+          {
+            "leg": 1577,
+            "station": 409,
+            "entry": 3198,
+            "credit": 1598,
+            "issuer": 346,
+            "side": 1,
+            "ordinal": 565
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "123032464",
+        "meanGammaFromAngles": "123032464.0000",
+        "largestGammaFromAngles": "971783279.0000",
+        "largestPairIndices": [
+          3,
+          2
+        ]
+      },
+      {
+        "station": 466,
+        "outerReceipts": [
+          {
+            "leg": 642,
+            "station": 466,
+            "entry": 3666,
+            "credit": 1832,
+            "issuer": 401,
+            "side": 2,
+            "ordinal": 616
+          },
+          {
+            "leg": 1564,
+            "station": 466,
+            "entry": 3668,
+            "credit": 1833,
+            "issuer": 535,
+            "side": 0,
+            "ordinal": 622
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7511342224",
+        "meanGammaFromAngles": "7511342224.000",
+        "largestGammaFromAngles": "59993011631.00",
+        "largestPairIndices": [
+          3,
+          2
+        ]
+      },
+      {
+        "station": 610,
+        "outerReceipts": [
+          {
+            "leg": 662,
+            "station": 610,
+            "entry": 3704,
+            "credit": 1851,
+            "issuer": 535,
+            "side": 2,
+            "ordinal": 622
+          },
+          {
+            "leg": 1558,
+            "station": 610,
+            "entry": 3706,
+            "credit": 1852,
+            "issuer": 691,
+            "side": 0,
+            "ordinal": 625
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7093682176",
+        "meanGammaFromAngles": "7093682176.000",
+        "largestGammaFromAngles": "56654488079.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 778,
+        "outerReceipts": [
+          {
+            "leg": 674,
+            "station": 778,
+            "entry": 3612,
+            "credit": 1805,
+            "issuer": 869,
+            "side": 2,
+            "ordinal": 611
+          },
+          {
+            "leg": 1552,
+            "station": 778,
+            "entry": 3614,
+            "credit": 1806,
+            "issuer": 871,
+            "side": 2,
+            "ordinal": 590
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "6811531024",
+        "meanGammaFromAngles": "6811531024.000",
+        "largestGammaFromAngles": "54399187439.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 1277,
+        "outerReceipts": [
+          {
+            "leg": 281,
+            "station": 1277,
+            "entry": 3572,
+            "credit": 1785,
+            "issuer": 1168,
+            "side": 1,
+            "ordinal": 600
+          },
+          {
+            "leg": 683,
+            "station": 1277,
+            "entry": 3574,
+            "credit": 1786,
+            "issuer": 1166,
+            "side": 1,
+            "ordinal": 604
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "1427932944",
+        "meanGammaFromAngles": "1427932944.000",
+        "largestGammaFromAngles": "11380874031.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 1652,
+        "outerReceipts": [
+          {
+            "leg": 274,
+            "station": 1652,
+            "entry": 3074,
+            "credit": 1536,
+            "issuer": 1527,
+            "side": 2,
+            "ordinal": 539
+          },
+          {
+            "leg": 706,
+            "station": 1652,
+            "entry": 3076,
+            "credit": 1537,
+            "issuer": 1777,
+            "side": 0,
+            "ordinal": 511
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "1649009664",
+        "meanGammaFromAngles": "1649009664.000",
+        "largestGammaFromAngles": "13146306831.00",
+        "largestPairIndices": [
+          3,
+          2
+        ]
+      }
+    ],
+    "funded/timelikeTransfers": [
+      {
+        "station": 34,
+        "outerReceipts": [
+          {
+            "leg": 614,
+            "station": 34,
+            "entry": 3870,
+            "credit": 1934,
+            "issuer": 53,
+            "side": 1,
+            "ordinal": 641
+          },
+          {
+            "leg": 1974,
+            "station": 34,
+            "entry": 3872,
+            "credit": 1935,
+            "issuer": 57,
+            "side": 1,
+            "ordinal": 645
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "16343065600",
+        "meanGammaFromAngles": "16343065600.00",
+        "largestGammaFromAngles": "130648406791.0",
+        "largestPairIndices": [
+          2,
+          3
+        ],
+        "exampleLocalSkies": [
+          {
+            "angularFactors": [
+              "2.8965405312638106831194933228044656503623386553785650690552363678e-11",
+              "8.2170715375573792268947145767144867486949082082707262581275666076e-12",
+              "3.3854114966445970645224578107718486908470428600478286674527242489e-11",
+              "2.7778817596742967180622208305174467056854601027489862528567285414e-11",
+              "1.1444798554493561123651329512405563386837737891309688561034167317e-10",
+              "3.2467257903059416240832699864155673916828785302599979696824014273e-11"
+            ],
+            "relativeColours": [
+              "1",
+              "0.29580350239676223448358242721868369341411183442473368570126600584",
+              "1.0427155587800924121197133709659377309020902700088983032936840378",
+              "0.25308794361666982236386905625274596251202156441583538240758196807"
+            ]
+          },
+          {
+            "angularFactors": [
+              "2.8965405312638106831194933228044656503623386553785650690552363678e-11",
+              "1.1444798554493561123651329512405563386837737891309688561034167317e-10",
+              "2.7778817596742967180622208305174467056854601027489862528567285414e-11",
+              "3.3854114966445970645224578107718486908470428600478286674527242489e-11",
+              "8.2170715375573792268947145767144867486949082082707262581275666076e-12",
+              "3.2467257903059416240832699864155673916828785302599979696824014273e-11"
+            ],
+            "relativeColours": [
+              "1",
+              "3.3806225818742897454604821405216002850268331082407423327862853756",
+              "0.85559481739064100330828964485570882153216783572196536976166379871",
+              "3.5250277644836487421521924956658914634946652725187769630246215769"
+            ]
+          }
+        ],
+        "exampleLastTurnGamma": "130648406791.0"
+      },
+      {
+        "station": 82,
+        "outerReceipts": [
+          {
+            "leg": 630,
+            "station": 82,
+            "entry": 3834,
+            "credit": 1916,
+            "issuer": 111,
+            "side": 1,
+            "ordinal": 641
+          },
+          {
+            "leg": 1972,
+            "station": 82,
+            "entry": 3836,
+            "credit": 1917,
+            "issuer": 115,
+            "side": 0,
+            "ordinal": 632
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "15913317904",
+        "meanGammaFromAngles": "15913317904.00",
+        "largestGammaFromAngles": "127211697607.0",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 283,
+        "outerReceipts": [
+          {
+            "leg": 637,
+            "station": 283,
+            "entry": 3778,
+            "credit": 1888,
+            "issuer": 230,
+            "side": 2,
+            "ordinal": 637
+          },
+          {
+            "leg": 1571,
+            "station": 283,
+            "entry": 3780,
+            "credit": 1889,
+            "issuer": 338,
+            "side": 1,
+            "ordinal": 628
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7708137616",
+        "meanGammaFromAngles": "7708137616.000",
+        "largestGammaFromAngles": "61599096007.00",
+        "largestPairIndices": [
+          3,
+          2
+        ]
+      },
+      {
+        "station": 338,
+        "outerReceipts": [
+          {
+            "leg": 640,
+            "station": 338,
+            "entry": 3760,
+            "credit": 1879,
+            "issuer": 397,
+            "side": 1,
+            "ordinal": 633
+          },
+          {
+            "leg": 1570,
+            "station": 338,
+            "entry": 3762,
+            "credit": 1880,
+            "issuer": 401,
+            "side": 1,
+            "ordinal": 616
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7642256400",
+        "meanGammaFromAngles": "7642256400.000",
+        "largestGammaFromAngles": "61072329031.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 350,
+        "outerReceipts": [
+          {
+            "leg": 1442,
+            "station": 350,
+            "entry": 2998,
+            "credit": 1498,
+            "issuer": 297,
+            "side": 1,
+            "ordinal": 522
+          },
+          {
+            "leg": 1584,
+            "station": 350,
+            "entry": 3000,
+            "credit": 1499,
+            "issuer": 293,
+            "side": 2,
+            "ordinal": 526
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "178169104",
+        "meanGammaFromAngles": "178169104.0000",
+        "largestGammaFromAngles": "1415332807.000",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 401,
+        "outerReceipts": [
+          {
+            "leg": 641,
+            "station": 401,
+            "entry": 3688,
+            "credit": 1843,
+            "issuer": 338,
+            "side": 0,
+            "ordinal": 628
+          },
+          {
+            "leg": 1567,
+            "station": 401,
+            "entry": 3690,
+            "credit": 1844,
+            "issuer": 466,
+            "side": 0,
+            "ordinal": 613
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7576657936",
+        "meanGammaFromAngles": "7576657936.000",
+        "largestGammaFromAngles": "60547824071.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 409,
+        "outerReceipts": [
+          {
+            "leg": 1459,
+            "station": 409,
+            "entry": 3196,
+            "credit": 1597,
+            "issuer": 474,
+            "side": 0,
+            "ordinal": 527
+          },
+          {
+            "leg": 1577,
+            "station": 409,
+            "entry": 3198,
+            "credit": 1598,
+            "issuer": 346,
+            "side": 1,
+            "ordinal": 565
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "123032464",
+        "meanGammaFromAngles": "123032464.0000",
+        "largestGammaFromAngles": "975936199.0000",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 466,
+        "outerReceipts": [
+          {
+            "leg": 642,
+            "station": 466,
+            "entry": 3666,
+            "credit": 1832,
+            "issuer": 401,
+            "side": 2,
+            "ordinal": 616
+          },
+          {
+            "leg": 1564,
+            "station": 466,
+            "entry": 3668,
+            "credit": 1833,
+            "issuer": 535,
+            "side": 0,
+            "ordinal": 622
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7511342224",
+        "meanGammaFromAngles": "7511342224.000",
+        "largestGammaFromAngles": "60025581127.00",
+        "largestPairIndices": [
+          3,
+          2
+        ]
+      },
+      {
+        "station": 610,
+        "outerReceipts": [
+          {
+            "leg": 662,
+            "station": 610,
+            "entry": 3704,
+            "credit": 1851,
+            "issuer": 535,
+            "side": 2,
+            "ordinal": 622
+          },
+          {
+            "leg": 1558,
+            "station": 610,
+            "entry": 3706,
+            "credit": 1852,
+            "issuer": 691,
+            "side": 0,
+            "ordinal": 625
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7093682176",
+        "meanGammaFromAngles": "7093682176.000",
+        "largestGammaFromAngles": "56686138631.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 778,
+        "outerReceipts": [
+          {
+            "leg": 674,
+            "station": 778,
+            "entry": 3612,
+            "credit": 1805,
+            "issuer": 869,
+            "side": 2,
+            "ordinal": 611
+          },
+          {
+            "leg": 1552,
+            "station": 778,
+            "entry": 3614,
+            "credit": 1806,
+            "issuer": 871,
+            "side": 2,
+            "ordinal": 590
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "6811531024",
+        "meanGammaFromAngles": "6811531024.000",
+        "largestGammaFromAngles": "54430201799.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 1277,
+        "outerReceipts": [
+          {
+            "leg": 281,
+            "station": 1277,
+            "entry": 3572,
+            "credit": 1785,
+            "issuer": 1168,
+            "side": 1,
+            "ordinal": 600
+          },
+          {
+            "leg": 683,
+            "station": 1277,
+            "entry": 3574,
+            "credit": 1786,
+            "issuer": 1166,
+            "side": 1,
+            "ordinal": 604
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "1427932944",
+        "meanGammaFromAngles": "1427932944.000",
+        "largestGammaFromAngles": "11395064647.00",
+        "largestPairIndices": [
+          3,
+          2
+        ]
+      },
+      {
+        "station": 1652,
+        "outerReceipts": [
+          {
+            "leg": 274,
+            "station": 1652,
+            "entry": 3074,
+            "credit": 1536,
+            "issuer": 1527,
+            "side": 2,
+            "ordinal": 539
+          },
+          {
+            "leg": 706,
+            "station": 1652,
+            "entry": 3076,
+            "credit": 1537,
+            "issuer": 1777,
+            "side": 0,
+            "ordinal": 511
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "1649009664",
+        "meanGammaFromAngles": "1649009664.000",
+        "largestGammaFromAngles": "13161557767.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      }
+    ],
+    "funded/nullTransfers": [
+      {
+        "station": 34,
+        "outerReceipts": [
+          {
+            "leg": 614,
+            "station": 34,
+            "entry": 3870,
+            "credit": 1934,
+            "issuer": 53,
+            "side": 1,
+            "ordinal": 641
+          },
+          {
+            "leg": 1974,
+            "station": 34,
+            "entry": 3872,
+            "credit": 1935,
+            "issuer": 57,
+            "side": 1,
+            "ordinal": 645
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "16343065600",
+        "meanGammaFromAngles": "16343065600.00",
+        "largestGammaFromAngles": "130600356623.0",
+        "largestPairIndices": [
+          2,
+          3
+        ],
+        "exampleLocalSkies": [
+          {
+            "angularFactors": [
+              "2.8984795990762244542774801791492559337355748548290245965212156945e-11",
+              "8.2201177714700794694499913494843338175233955259749850997555290852e-12",
+              "3.3859694325678431995380962293590954637557660897136416441023736070e-11",
+              "2.7793667596719814694376164697594427863647297722221941047254120339e-11",
+              "1.1448559682206882616877221410592590968614760429846118859358321425e-10",
+              "3.2468232286829964288275029829432493946713923704145176494723006863e-11"
+            ],
+            "relativeColours": [
+              "1",
+              "0.29575505797731461912896678063977775054363331964723117902879544845",
+              "1.0428561070573861875294398789761824922353962411250154864478950456",
+              "0.25317417033524157501027437997087262152782389764452774438832945664"
+            ]
+          },
+          {
+            "angularFactors": [
+              "2.8984795990762244542774801791492559337355748548290245965212156945e-11",
+              "1.1448559682206882616877221410592590968614760429846118859358321425e-10",
+              "2.7793667596719814694376164697594427863647297722221941047254120339e-11",
+              "3.3859694325678431995380962293590954637557660897136416441023736070e-11",
+              "8.2201177714700794694499913494843338175233955259749850997555290852e-12",
+              "3.2468232286829964288275029829432493946713923704145176494723006863e-11"
+            ],
+            "relativeColours": [
+              "1",
+              "3.3811763248921452857191665486820446669657312291093316754036044512",
+              "0.85602651081173009877565682507812021111385055771899164836653541880",
+              "3.5260803794516226461938557106886624979887692842939268199196239455"
+            ]
+          }
+        ],
+        "exampleLastTurnGamma": "130600356623.0"
+      },
+      {
+        "station": 82,
+        "outerReceipts": [
+          {
+            "leg": 630,
+            "station": 82,
+            "entry": 3834,
+            "credit": 1916,
+            "issuer": 111,
+            "side": 1,
+            "ordinal": 641
+          },
+          {
+            "leg": 1972,
+            "station": 82,
+            "entry": 3836,
+            "credit": 1917,
+            "issuer": 115,
+            "side": 0,
+            "ordinal": 632
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "15913317904",
+        "meanGammaFromAngles": "15913317904.00",
+        "largestGammaFromAngles": "127164283631.0",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 283,
+        "outerReceipts": [
+          {
+            "leg": 637,
+            "station": 283,
+            "entry": 3778,
+            "credit": 1888,
+            "issuer": 230,
+            "side": 2,
+            "ordinal": 637
+          },
+          {
+            "leg": 1571,
+            "station": 283,
+            "entry": 3780,
+            "credit": 1889,
+            "issuer": 338,
+            "side": 1,
+            "ordinal": 628
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7708137616",
+        "meanGammaFromAngles": "7708137616.000",
+        "largestGammaFromAngles": "61566102383.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 338,
+        "outerReceipts": [
+          {
+            "leg": 640,
+            "station": 338,
+            "entry": 3760,
+            "credit": 1879,
+            "issuer": 397,
+            "side": 1,
+            "ordinal": 633
+          },
+          {
+            "leg": 1570,
+            "station": 338,
+            "entry": 3762,
+            "credit": 1880,
+            "issuer": 401,
+            "side": 1,
+            "ordinal": 616
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7642256400",
+        "meanGammaFromAngles": "7642256400.000",
+        "largestGammaFromAngles": "61039476783.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 350,
+        "outerReceipts": [
+          {
+            "leg": 1442,
+            "station": 350,
+            "entry": 2998,
+            "credit": 1498,
+            "issuer": 297,
+            "side": 1,
+            "ordinal": 522
+          },
+          {
+            "leg": 1584,
+            "station": 350,
+            "entry": 3000,
+            "credit": 1499,
+            "issuer": 293,
+            "side": 2,
+            "ordinal": 526
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "178169104",
+        "meanGammaFromAngles": "178169104.0000",
+        "largestGammaFromAngles": "1410331631.000",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 401,
+        "outerReceipts": [
+          {
+            "leg": 641,
+            "station": 401,
+            "entry": 3688,
+            "credit": 1843,
+            "issuer": 338,
+            "side": 0,
+            "ordinal": 628
+          },
+          {
+            "leg": 1567,
+            "station": 401,
+            "entry": 3690,
+            "credit": 1844,
+            "issuer": 466,
+            "side": 0,
+            "ordinal": 613
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7576657936",
+        "meanGammaFromAngles": "7576657936.000",
+        "largestGammaFromAngles": "60515113199.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 409,
+        "outerReceipts": [
+          {
+            "leg": 1459,
+            "station": 409,
+            "entry": 3196,
+            "credit": 1597,
+            "issuer": 474,
+            "side": 0,
+            "ordinal": 527
+          },
+          {
+            "leg": 1577,
+            "station": 409,
+            "entry": 3198,
+            "credit": 1598,
+            "issuer": 346,
+            "side": 1,
+            "ordinal": 565
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "123032464",
+        "meanGammaFromAngles": "123032464.0000",
+        "largestGammaFromAngles": "971783279.0000",
+        "largestPairIndices": [
+          3,
+          2
+        ]
+      },
+      {
+        "station": 466,
+        "outerReceipts": [
+          {
+            "leg": 642,
+            "station": 466,
+            "entry": 3666,
+            "credit": 1832,
+            "issuer": 401,
+            "side": 2,
+            "ordinal": 616
+          },
+          {
+            "leg": 1564,
+            "station": 466,
+            "entry": 3668,
+            "credit": 1833,
+            "issuer": 535,
+            "side": 0,
+            "ordinal": 622
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7511342224",
+        "meanGammaFromAngles": "7511342224.000",
+        "largestGammaFromAngles": "59993011631.00",
+        "largestPairIndices": [
+          3,
+          2
+        ]
+      },
+      {
+        "station": 610,
+        "outerReceipts": [
+          {
+            "leg": 662,
+            "station": 610,
+            "entry": 3704,
+            "credit": 1851,
+            "issuer": 535,
+            "side": 2,
+            "ordinal": 622
+          },
+          {
+            "leg": 1558,
+            "station": 610,
+            "entry": 3706,
+            "credit": 1852,
+            "issuer": 691,
+            "side": 0,
+            "ordinal": 625
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "7093682176",
+        "meanGammaFromAngles": "7093682176.000",
+        "largestGammaFromAngles": "56654488079.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 778,
+        "outerReceipts": [
+          {
+            "leg": 674,
+            "station": 778,
+            "entry": 3612,
+            "credit": 1805,
+            "issuer": 869,
+            "side": 2,
+            "ordinal": 611
+          },
+          {
+            "leg": 1552,
+            "station": 778,
+            "entry": 3614,
+            "credit": 1806,
+            "issuer": 871,
+            "side": 2,
+            "ordinal": 590
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "6811531024",
+        "meanGammaFromAngles": "6811531024.000",
+        "largestGammaFromAngles": "54399187439.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 1277,
+        "outerReceipts": [
+          {
+            "leg": 281,
+            "station": 1277,
+            "entry": 3572,
+            "credit": 1785,
+            "issuer": 1168,
+            "side": 1,
+            "ordinal": 600
+          },
+          {
+            "leg": 683,
+            "station": 1277,
+            "entry": 3574,
+            "credit": 1786,
+            "issuer": 1166,
+            "side": 1,
+            "ordinal": 604
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "1427932944",
+        "meanGammaFromAngles": "1427932944.000",
+        "largestGammaFromAngles": "11380874031.00",
+        "largestPairIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "station": 1652,
+        "outerReceipts": [
+          {
+            "leg": 274,
+            "station": 1652,
+            "entry": 3074,
+            "credit": 1536,
+            "issuer": 1527,
+            "side": 2,
+            "ordinal": 539
+          },
+          {
+            "leg": 706,
+            "station": 1652,
+            "entry": 3076,
+            "credit": 1537,
+            "issuer": 1777,
+            "side": 0,
+            "ordinal": 511
+          }
+        ],
+        "modeledHalves": 4,
+        "orderedOpticalPairs": 16,
+        "chordRatioSquared": "1649009664",
+        "meanGammaFromAngles": "1649009664.000",
+        "largestGammaFromAngles": "13146306831.00",
+        "largestPairIndices": [
+          3,
+          2
+        ]
+      }
+    ]
+  }
+}

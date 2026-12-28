@@ -1,0 +1,138 @@
+{
+  "id": "three-source",
+  "title": "Can one observer forecast four released units?",
+  "rows": [
+    "OW-07",
+    "OW-30"
+  ],
+  "preparation": "Two whole Level 0 openings, each with 972 equally enrolled preparations. Three independently funded homes and six number-resolving collecting doors.",
+  "scope": "Tests how preparing and probing the medium changes particle coincidences. A common two-particle response requires consistent pair inputs and detectors. Exchange sign, mass and dispersion remain unmeasured.",
+  "frames": [
+    {
+      "label": "Calibrate three independent releases",
+      "substrate": "On a fully settled Level 0 sphere, prepare the medium with counted grants at 0 and 1. Release a single unit at 0, 1 or 8.",
+      "observer": "Sources 0, 1 and 8 and the six collecting-door operators",
+      "clock": "Each station counts its own receipts. Every exposure ends at clearance.",
+      "reading": "The same six outlet totals are recovered by adding the single-source counts in every one of the eight source settings.",
+      "values": [
+        {
+          "label": "Prepared profiles per opening",
+          "value": "972"
+        },
+        {
+          "label": "Openings",
+          "value": "2"
+        },
+        {
+          "label": "All sources open · counts at 32–37 on first opening",
+          "value": "[539, 490, 465, 475, 464, 483]"
+        }
+      ]
+    },
+    {
+      "label": "Let 34 and 35 compare their counts",
+      "substrate": "Test each pair of sources, then release all three. Count every pair consisting of one terminal debit at 34 and one at 35.",
+      "observer": "Stations 34 and 35",
+      "clock": "Number-resolving terminal books between opening and clearance",
+      "reading": "A common free propagation model with unchanged pair preparations predicts that the three-source count equals the sum of the two-source counts.",
+      "values": [
+        {
+          "label": "Two-source counts",
+          "value": "[80, 70, 73]"
+        },
+        {
+          "label": "Forecast",
+          "value": "223"
+        },
+        {
+          "label": "Observed",
+          "value": "200"
+        }
+      ]
+    },
+    {
+      "label": "Repeat the same comparison on another opening",
+      "substrate": "Settle the independent seed-1901 sphere and run every source setting on its 972 enrolled profiles.",
+      "observer": "Stations 34 and 35 and the four remaining outlets",
+      "clock": "The scoring counts debits across each complete exposure.",
+      "reading": "The same pair again falls below its forecast. The redistribution across all 21 possible outlet pairs preserves the six individual means.",
+      "values": [
+        {
+          "label": "Two-source forecast",
+          "value": "207"
+        },
+        {
+          "label": "Three-source reading",
+          "value": "194"
+        },
+        {
+          "label": "Total variation · first and second openings",
+          "value": "83/2916, 175/2916"
+        }
+      ]
+    },
+    {
+      "label": "Why a sequence of single releases forecasts the outcome",
+      "substrate": "On the first display preparation each source alone pays outlet 34. Allow the medium to change after each successive release.",
+      "observer": "32, 34 and 35",
+      "clock": "34 credits 60 · 35 credits 59 · 32 credits 59",
+      "reading": "The joint release and each separately cleared ordering pay the same three outlets. Calibrating the profile after each single release predicts the joint occupations in both censuses.",
+      "values": [
+        {
+          "label": "Outlets in the recorded serial order",
+          "value": "[34, 35, 32]"
+        },
+        {
+          "label": "Collector ordinals",
+          "value": "[21, 21, 21]"
+        }
+      ]
+    },
+    {
+      "label": "Read the medium using only observer 0’s clock",
+      "substrate": "Release one probe at 0, wait for clearance and repeat. Keep the increase in 0’s own receipt count between marked grants.",
+      "observer": "Observer 0",
+      "clock": "Relative receipt counts, with the initial reading withheld",
+      "reading": "Two enrolled preparations have the same first fifteen readings. The sixteenth distinguishes them, completing a dictionary for all 1,944 preparations.",
+      "values": [
+        {
+          "label": "Distinct 15-probe records",
+          "value": "1943"
+        },
+        {
+          "label": "Distinct 16-probe records",
+          "value": "1944"
+        },
+        {
+          "label": "Sixteenth readings in the surviving pair",
+          "value": "[3, 1]"
+        }
+      ]
+    },
+    {
+      "label": "Forecast a new four-unit release",
+      "substrate": "Give the predictor only the 16 clock increases. Use the single-release calibration to account for the probe payments, then predict two new four-unit settings.",
+      "observer": "Observer 0 and collecting stations 32–37",
+      "clock": "0 ends its probe train at credit 131 in the displayed trial",
+      "reading": "Both six-outlet forecasts were frozen before either four-unit result was read. A control consults the profile from before the probes disturbed it.",
+      "values": [
+        {
+          "label": "Counts for grants (2, 1, 1) at (0, 1, 8)",
+          "value": "[0, 1, 1, 1, 1, 0]"
+        },
+        {
+          "label": "Counts for grants (1, 2, 1)",
+          "value": "[1, 1, 0, 1, 1, 0]"
+        },
+        {
+          "label": "Correct full outlet records",
+          "value": "3888 / 3888"
+        },
+        {
+          "label": "Correct with the pre-probe profile",
+          "value": "75 / 3888"
+        }
+      ]
+    }
+  ]
+}

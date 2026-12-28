@@ -1,0 +1,883 @@
+{
+  "grantSources": [
+    0,
+    1,
+    8
+  ],
+  "masksInPairOrder": [
+    3,
+    5,
+    6
+  ],
+  "profileOverlap": 0,
+  "arms": [
+    {
+      "seed": 1879,
+      "cold": "7a87e935d8dc53b9966162d61f3346f47aeff0f70dd1551ea288e44db48d67dc",
+      "profiles": 972,
+      "meanCountNumerators": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          168,
+          156,
+          168,
+          156,
+          168,
+          156
+        ],
+        [
+          156,
+          168,
+          156,
+          168,
+          156,
+          168
+        ],
+        [
+          324,
+          324,
+          324,
+          324,
+          324,
+          324
+        ],
+        [
+          215,
+          166,
+          141,
+          151,
+          140,
+          159
+        ],
+        [
+          383,
+          322,
+          309,
+          307,
+          308,
+          315
+        ],
+        [
+          371,
+          334,
+          297,
+          319,
+          296,
+          327
+        ],
+        [
+          539,
+          490,
+          465,
+          475,
+          464,
+          483
+        ]
+      ],
+      "pairBins": [
+        {
+          "outlets": [
+            32,
+            32
+          ],
+          "controls": [
+            0,
+            0,
+            0
+          ],
+          "forecast": 0,
+          "measured": 6,
+          "difference": 6
+        },
+        {
+          "outlets": [
+            32,
+            33
+          ],
+          "controls": [
+            73,
+            85,
+            87
+          ],
+          "forecast": 245,
+          "measured": 226,
+          "difference": -19
+        },
+        {
+          "outlets": [
+            32,
+            34
+          ],
+          "controls": [
+            53,
+            72,
+            63
+          ],
+          "forecast": 188,
+          "measured": 198,
+          "difference": 10
+        },
+        {
+          "outlets": [
+            32,
+            35
+          ],
+          "controls": [
+            67,
+            85,
+            84
+          ],
+          "forecast": 236,
+          "measured": 236,
+          "difference": 0
+        },
+        {
+          "outlets": [
+            32,
+            36
+          ],
+          "controls": [
+            62,
+            66,
+            61
+          ],
+          "forecast": 189,
+          "measured": 190,
+          "difference": 1
+        },
+        {
+          "outlets": [
+            32,
+            37
+          ],
+          "controls": [
+            69,
+            75,
+            76
+          ],
+          "forecast": 220,
+          "measured": 216,
+          "difference": -4
+        },
+        {
+          "outlets": [
+            33,
+            33
+          ],
+          "controls": [
+            0,
+            0,
+            0
+          ],
+          "forecast": 0,
+          "measured": 1,
+          "difference": 1
+        },
+        {
+          "outlets": [
+            33,
+            34
+          ],
+          "controls": [
+            57,
+            45,
+            44
+          ],
+          "forecast": 146,
+          "measured": 161,
+          "difference": 15
+        },
+        {
+          "outlets": [
+            33,
+            35
+          ],
+          "controls": [
+            60,
+            49,
+            54
+          ],
+          "forecast": 163,
+          "measured": 169,
+          "difference": 6
+        },
+        {
+          "outlets": [
+            33,
+            36
+          ],
+          "controls": [
+            60,
+            66,
+            64
+          ],
+          "forecast": 190,
+          "measured": 196,
+          "difference": 6
+        },
+        {
+          "outlets": [
+            33,
+            37
+          ],
+          "controls": [
+            74,
+            77,
+            85
+          ],
+          "forecast": 236,
+          "measured": 226,
+          "difference": -10
+        },
+        {
+          "outlets": [
+            34,
+            34
+          ],
+          "controls": [
+            1,
+            2,
+            1
+          ],
+          "forecast": 4,
+          "measured": 8,
+          "difference": 4
+        },
+        {
+          "outlets": [
+            34,
+            35
+          ],
+          "controls": [
+            80,
+            70,
+            73
+          ],
+          "forecast": 223,
+          "measured": 200,
+          "difference": -23
+        },
+        {
+          "outlets": [
+            34,
+            36
+          ],
+          "controls": [
+            64,
+            49,
+            46
+          ],
+          "forecast": 159,
+          "measured": 161,
+          "difference": 2
+        },
+        {
+          "outlets": [
+            34,
+            37
+          ],
+          "controls": [
+            68,
+            69,
+            69
+          ],
+          "forecast": 206,
+          "measured": 194,
+          "difference": -12
+        },
+        {
+          "outlets": [
+            35,
+            35
+          ],
+          "controls": [
+            0,
+            0,
+            0
+          ],
+          "forecast": 0,
+          "measured": 7,
+          "difference": 7
+        },
+        {
+          "outlets": [
+            35,
+            36
+          ],
+          "controls": [
+            71,
+            68,
+            68
+          ],
+          "forecast": 207,
+          "measured": 192,
+          "difference": -15
+        },
+        {
+          "outlets": [
+            35,
+            37
+          ],
+          "controls": [
+            46,
+            35,
+            40
+          ],
+          "forecast": 121,
+          "measured": 139,
+          "difference": 18
+        },
+        {
+          "outlets": [
+            36,
+            36
+          ],
+          "controls": [
+            0,
+            0,
+            0
+          ],
+          "forecast": 0,
+          "measured": 1,
+          "difference": 1
+        },
+        {
+          "outlets": [
+            36,
+            37
+          ],
+          "controls": [
+            67,
+            59,
+            57
+          ],
+          "forecast": 183,
+          "measured": 187,
+          "difference": 4
+        },
+        {
+          "outlets": [
+            37,
+            37
+          ],
+          "controls": [
+            0,
+            0,
+            0
+          ],
+          "forecast": 0,
+          "measured": 2,
+          "difference": 2
+        }
+      ],
+      "absoluteMassMoved": 83,
+      "distance": "83/2916",
+      "display": {
+        "outlets": [
+          34,
+          35
+        ],
+        "controls": [
+          80,
+          70,
+          73
+        ],
+        "forecast": 223,
+        "measured": 200,
+        "difference": -23
+      },
+      "sourceOrderControls": [
+        972,
+        972
+      ],
+      "frozenCorrect": {
+        "0": 972,
+        "1": 972,
+        "2": 972,
+        "3": 223,
+        "4": 972,
+        "5": 193,
+        "6": 223,
+        "7": 18
+      },
+      "witness": {
+        "grantsBefore": [
+          9,
+          0
+        ],
+        "outlets": [
+          34,
+          35
+        ],
+        "pairs": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "singles": [
+          34,
+          34,
+          34
+        ],
+        "frozenTriple": [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        "jointTriple": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 1901,
+      "cold": "0da59a89e9f9a8895ecac30982838a4080efb09837741cbac5e38d7d74e27820",
+      "profiles": 972,
+      "meanCountNumerators": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          168,
+          156,
+          168,
+          156,
+          168,
+          156
+        ],
+        [
+          156,
+          168,
+          156,
+          168,
+          156,
+          168
+        ],
+        [
+          324,
+          324,
+          324,
+          324,
+          324,
+          324
+        ],
+        [
+          218,
+          162,
+          162,
+          137,
+          140,
+          153
+        ],
+        [
+          386,
+          318,
+          330,
+          293,
+          308,
+          309
+        ],
+        [
+          374,
+          330,
+          318,
+          305,
+          296,
+          321
+        ],
+        [
+          542,
+          486,
+          486,
+          461,
+          464,
+          477
+        ]
+      ],
+      "pairBins": [
+        {
+          "outlets": [
+            32,
+            32
+          ],
+          "controls": [
+            0,
+            1,
+            1
+          ],
+          "forecast": 2,
+          "measured": 4,
+          "difference": 2
+        },
+        {
+          "outlets": [
+            32,
+            33
+          ],
+          "controls": [
+            64,
+            80,
+            78
+          ],
+          "forecast": 222,
+          "measured": 223,
+          "difference": 1
+        },
+        {
+          "outlets": [
+            32,
+            34
+          ],
+          "controls": [
+            30,
+            47,
+            39
+          ],
+          "forecast": 116,
+          "measured": 171,
+          "difference": 55
+        },
+        {
+          "outlets": [
+            32,
+            35
+          ],
+          "controls": [
+            68,
+            74,
+            78
+          ],
+          "forecast": 220,
+          "measured": 214,
+          "difference": -6
+        },
+        {
+          "outlets": [
+            32,
+            36
+          ],
+          "controls": [
+            99,
+            111,
+            101
+          ],
+          "forecast": 311,
+          "measured": 265,
+          "difference": -46
+        },
+        {
+          "outlets": [
+            32,
+            37
+          ],
+          "controls": [
+            63,
+            72,
+            76
+          ],
+          "forecast": 211,
+          "measured": 203,
+          "difference": -8
+        },
+        {
+          "outlets": [
+            33,
+            33
+          ],
+          "controls": [
+            0,
+            0,
+            1
+          ],
+          "forecast": 1,
+          "measured": 3,
+          "difference": 2
+        },
+        {
+          "outlets": [
+            33,
+            34
+          ],
+          "controls": [
+            103,
+            97,
+            95
+          ],
+          "forecast": 295,
+          "measured": 243,
+          "difference": -52
+        },
+        {
+          "outlets": [
+            33,
+            35
+          ],
+          "controls": [
+            40,
+            35,
+            42
+          ],
+          "forecast": 117,
+          "measured": 148,
+          "difference": 31
+        },
+        {
+          "outlets": [
+            33,
+            36
+          ],
+          "controls": [
+            70,
+            58,
+            61
+          ],
+          "forecast": 189,
+          "measured": 184,
+          "difference": -5
+        },
+        {
+          "outlets": [
+            33,
+            37
+          ],
+          "controls": [
+            47,
+            48,
+            52
+          ],
+          "forecast": 147,
+          "measured": 168,
+          "difference": 21
+        },
+        {
+          "outlets": [
+            34,
+            34
+          ],
+          "controls": [
+            0,
+            0,
+            0
+          ],
+          "forecast": 0,
+          "measured": 0,
+          "difference": 0
+        },
+        {
+          "outlets": [
+            34,
+            35
+          ],
+          "controls": [
+            73,
+            67,
+            67
+          ],
+          "forecast": 207,
+          "measured": 194,
+          "difference": -13
+        },
+        {
+          "outlets": [
+            34,
+            36
+          ],
+          "controls": [
+            34,
+            34,
+            34
+          ],
+          "forecast": 102,
+          "measured": 141,
+          "difference": 39
+        },
+        {
+          "outlets": [
+            34,
+            37
+          ],
+          "controls": [
+            84,
+            85,
+            83
+          ],
+          "forecast": 252,
+          "measured": 223,
+          "difference": -29
+        },
+        {
+          "outlets": [
+            35,
+            35
+          ],
+          "controls": [
+            0,
+            0,
+            0
+          ],
+          "forecast": 0,
+          "measured": 2,
+          "difference": 2
+        },
+        {
+          "outlets": [
+            35,
+            36
+          ],
+          "controls": [
+            67,
+            58,
+            55
+          ],
+          "forecast": 180,
+          "measured": 172,
+          "difference": -8
+        },
+        {
+          "outlets": [
+            35,
+            37
+          ],
+          "controls": [
+            76,
+            59,
+            63
+          ],
+          "forecast": 198,
+          "measured": 190,
+          "difference": -8
+        },
+        {
+          "outlets": [
+            36,
+            36
+          ],
+          "controls": [
+            0,
+            1,
+            0
+          ],
+          "forecast": 1,
+          "measured": 3,
+          "difference": 2
+        },
+        {
+          "outlets": [
+            36,
+            37
+          ],
+          "controls": [
+            54,
+            45,
+            45
+          ],
+          "forecast": 144,
+          "measured": 160,
+          "difference": 16
+        },
+        {
+          "outlets": [
+            37,
+            37
+          ],
+          "controls": [
+            0,
+            0,
+            1
+          ],
+          "forecast": 1,
+          "measured": 5,
+          "difference": 4
+        }
+      ],
+      "absoluteMassMoved": 175,
+      "distance": "175/2916",
+      "display": {
+        "outlets": [
+          34,
+          35
+        ],
+        "controls": [
+          73,
+          67,
+          67
+        ],
+        "forecast": 207,
+        "measured": 194,
+        "difference": -13
+      },
+      "sourceOrderControls": [
+        972,
+        972
+      ],
+      "frozenCorrect": {
+        "0": 972,
+        "1": 972,
+        "2": 972,
+        "3": 198,
+        "4": 972,
+        "5": 164,
+        "6": 211,
+        "7": 17
+      },
+      "witness": {
+        "grantsBefore": [
+          4,
+          0
+        ],
+        "outlets": [
+          34,
+          35
+        ],
+        "pairs": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "singles": [
+          34,
+          35,
+          34
+        ],
+        "frozenTriple": [
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        "jointTriple": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    }
+  ]
+}

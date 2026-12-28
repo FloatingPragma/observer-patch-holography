@@ -1,0 +1,121 @@
+{
+  "id": "flight-kinematics",
+  "title": "Can local bearings test the motion inferred from a clock?",
+  "rows": [
+    "OW-21",
+    "OW-27"
+  ],
+  "preparation": "Trace the same funded unit between repeated native receipts. Each of twelve stations encloses four other recorded ticks within one of its own. Attach a prospective four-direction sky reader to explicit flat comparison paths.",
+  "scope": "The native books identify the meetings. The velocity bound requires a common 3+1 Minkowski chart and separately steady proper time per local receipt. The four-beam angles are computed on comparison paths. The native run has no independent four-bearing instrument or gravitational clock calibration.",
+  "frames": [
+    {
+      "label": "Trace one of the twelve clocks",
+      "substrate": "The original is received twice at station 34, and on its intervening flight visits four enrolled stations for complete local ticks.",
+      "observer": "Station 34, with stations 82, 283, 338 and 1277",
+      "clock": "34 credits 1934→1935 · entries 3870→3872",
+      "reading": "A single tick at 34 encloses four successive tick intervals. Both matched tickets and the four intervals recur in all three recorded preparations.",
+      "values": [
+        {
+          "label": "Opening ticket",
+          "value": "53, 1, 641"
+        },
+        {
+          "label": "Closing ticket",
+          "value": "57, 1, 645"
+        },
+        {
+          "label": "Original receipt numbers",
+          "value": "614–1974"
+        }
+      ]
+    },
+    {
+      "label": "Compare twelve independent rates",
+      "substrate": "Each of the twelve stations has an enclosing tick and all four of its inner ticks belong to the same group.",
+      "observer": "The twelve receiving stations",
+      "clock": "36 distinct local receipt stamps, before mixing at payment 1976",
+      "reading": "If each keeps its own constant proper period, the shortest-period station encloses at least four of its own periods in a causal comparison path. Its identity can remain unknown.",
+      "values": [
+        {
+          "label": "Stations",
+          "value": "12"
+        },
+        {
+          "label": "Matched receipts",
+          "value": "36"
+        },
+        {
+          "label": "Minimum chord / own duration",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "label": "Predict a relative motion reading",
+      "substrate": "In one common 3+1 Minkowski chart the recorded time comparison bounds how far apart two of that station's velocities must be.",
+      "observer": "At least one station in the enrolled group",
+      "clock": "Two as-yet unlocalized instants of its single outer interval",
+      "reading": "The largest relative Lorentz factor must reach 21, or approach it as a supremum. This predicts a dimensionless kinetic-energy comparison for an independent local instrument.",
+      "values": [
+        {
+          "label": "Relative Lorentz factor",
+          "value": "21"
+        },
+        {
+          "label": "Kinetic / rest-energy floor",
+          "value": "20"
+        },
+        {
+          "label": "Proper-time pair mean floor",
+          "value": "16"
+        }
+      ]
+    },
+    {
+      "label": "Read two four-direction skies",
+      "substrate": "Place four stable, independent directions at infinity in the funded flat comparison. Compute the six inter-source angles at each of two appointments.",
+      "observer": "Station 34 in the explicit flat fit",
+      "clock": "Two modeled velocity pieces between local credits 1934 and 1935",
+      "reading": "The two angular skies recover the fitted velocity change. Other flat trajectories can give different readings. These optical appointments are model outputs.",
+      "values": [
+        {
+          "label": "Local viewing directions",
+          "value": "4"
+        },
+        {
+          "label": "Angle pairs per appointment",
+          "value": "6"
+        },
+        {
+          "label": "34 fitted turn γ",
+          "value": "130648406791.0"
+        }
+      ]
+    },
+    {
+      "label": "Change the source controls",
+      "substrate": "Change the four source colours independently with their bearings fixed. In another control redirect the whole sky at a stationary receiver.",
+      "observer": "Prospective local four-beam instrument",
+      "clock": "Two comparison appointments in each optical control",
+      "reading": "Colour drift spoils the colour-only inference but preserves the angular answer. A coherent change in the sources' directions can mimic receiver motion in both instruments.",
+      "values": [
+        {
+          "label": "True γ with colour drift",
+          "value": "21"
+        },
+        {
+          "label": "Angular answer",
+          "value": "21"
+        },
+        {
+          "label": "Colour answer",
+          "value": "1"
+        },
+        {
+          "label": "Moving-sky sham, actual / apparent γ",
+          "value": "1 / 21"
+        }
+      ]
+    }
+  ]
+}
