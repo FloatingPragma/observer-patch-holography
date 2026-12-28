@@ -29,7 +29,11 @@ def localized_words(start, height, sites):
     diagonal = (
         kinetic - np.cumsum(drop[::-1])[::-1] + height * (np.arange(1, 4096) >= start)
     )
-    link = -kinetic / 2
+    return response_words(diagonal, -kinetic / 2, sites)
+
+
+def response_words(diagonal, link, sites):
+    """Localized signed return at the two registered laboratory delays."""
     assert np.max(np.abs(diagonal)) + 2 * abs(link) < NORM_LIMIT
     words = []
     for site in sites:
