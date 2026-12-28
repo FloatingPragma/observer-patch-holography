@@ -381,6 +381,27 @@
           "value": "10 of 12"
         }
       ]
+    },
+    {
+      "label": "Identify both donors on two receipts",
+      "substrate": "Give six donor stations fixed provenance marks. Calibrate them on six solo flights. Test paired releases on both guide lengths using the previously measured exchange of destinations on joint release.",
+      "observer": "Receiver 1841 reads the payer and mark on each incoming ticket.",
+      "clock": "On credits 1 and 2, 1888 then 1846 pay in both trials. Joint release gives marks 7 then 7. Releasing 1835 first gives 5 then 7.",
+      "reading": "1841 identifies 2027 then 1835 on joint release and the reverse order on serial release. The passive marks preserve which grants can pay and what the arrivals can buy. When the in-flight probes spend extra grants, the same decoder can name an unfunded donor, 1875.",
+      "values": [
+        {
+          "label": "Paired flights with both donors identified in order",
+          "value": "72"
+        },
+        {
+          "label": "Matched work payments after capture",
+          "value": "228"
+        },
+        {
+          "label": "Impossible donor orders with the funded probes",
+          "value": "3 of 24"
+        }
+      ]
     }
   ]
 }

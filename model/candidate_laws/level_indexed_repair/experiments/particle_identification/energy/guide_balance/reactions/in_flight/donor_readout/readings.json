@@ -1,0 +1,248 @@
+{
+  "controls": [
+    {
+      "placement": "blank",
+      "possibleAnswers": 8,
+      "shots": 72
+    },
+    {
+      "placement": "joined",
+      "possibleAnswers": 4,
+      "shots": 72
+    }
+  ],
+  "disturbance": {
+    "funding compatible": 6,
+    "funding impossible": 3,
+    "rejected": 15
+  },
+  "examples": {
+    "0,2/00/ij": {
+      "receipts": [
+        [
+          1846,
+          3
+        ],
+        [
+          1888,
+          7
+        ]
+      ],
+      "result": [
+        "serial",
+        2027,
+        1835
+      ]
+    },
+    "0,2/00/ji": {
+      "receipts": [
+        [
+          1888,
+          5
+        ],
+        [
+          1846,
+          7
+        ]
+      ],
+      "result": [
+        "serial",
+        1835,
+        2027
+      ]
+    },
+    "0,2/00/joint": {
+      "receipts": [
+        [
+          1888,
+          7
+        ],
+        [
+          1846,
+          7
+        ]
+      ],
+      "result": [
+        "joint",
+        2027,
+        1835
+      ]
+    },
+    "0,4/00/ij": {
+      "receipts": [
+        [
+          1846,
+          3
+        ],
+        [
+          328,
+          7
+        ]
+      ],
+      "result": [
+        "serial",
+        2027,
+        1875
+      ]
+    },
+    "0,4/00/ji": {
+      "receipts": [
+        [
+          328,
+          6
+        ],
+        [
+          1846,
+          7
+        ]
+      ],
+      "result": [
+        "serial",
+        1875,
+        2027
+      ]
+    },
+    "0,4/00/joint": {
+      "receipts": [
+        [
+          1846,
+          7
+        ],
+        [
+          328,
+          7
+        ]
+      ],
+      "result": [
+        "joint",
+        1875,
+        2027
+      ]
+    },
+    "2,4/00/ij": {
+      "receipts": [
+        [
+          1888,
+          5
+        ],
+        [
+          328,
+          7
+        ]
+      ],
+      "result": [
+        "serial",
+        1835,
+        1875
+      ]
+    },
+    "2,4/00/ji": {
+      "receipts": [
+        [
+          328,
+          6
+        ],
+        [
+          1888,
+          7
+        ]
+      ],
+      "result": [
+        "serial",
+        1875,
+        1835
+      ]
+    },
+    "2,4/00/joint": {
+      "receipts": [
+        [
+          1888,
+          7
+        ],
+        [
+          328,
+          7
+        ]
+      ],
+      "result": [
+        "joint",
+        1875,
+        1835
+      ]
+    },
+    "disturbance": {
+      "case": "0,2/00/ij",
+      "compatible": [
+        [
+          2000,
+          1835
+        ],
+        [
+          2000,
+          1896
+        ],
+        [
+          2027,
+          1835
+        ],
+        [
+          2027,
+          1896
+        ]
+      ],
+      "guide": "long",
+      "receipts": [
+        [
+          1846,
+          3
+        ],
+        [
+          328,
+          7
+        ]
+      ],
+      "result": [
+        "serial",
+        2027,
+        1875
+      ]
+    }
+  },
+  "indistinguishablePerShot": [
+    {
+      "answers": 4,
+      "placement": "blank",
+      "shots": 24
+    },
+    {
+      "answers": 8,
+      "placement": "blank",
+      "shots": 48
+    },
+    {
+      "answers": 4,
+      "placement": "joined",
+      "shots": 72
+    }
+  ],
+  "jointCorrect": 24,
+  "pairedCorrect": 72,
+  "serialCorrect": 48,
+  "shortSoloCalibration": {
+    "328": {
+      "1875": 6,
+      "1977": 9
+    },
+    "1846": {
+      "2011": 12,
+      "2027": 3
+    },
+    "1888": {
+      "1835": 5,
+      "1913": 10
+    }
+  },
+  "swappedWrong": 48,
+  "threeBitMountingsExcluded": 21952,
+  "workTickets": 228
+}

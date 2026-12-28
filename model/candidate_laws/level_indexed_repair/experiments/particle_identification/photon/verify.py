@@ -11,6 +11,7 @@ READERS = (
     ("gateways/check.py",),
     ("gateways/frames.py",),
     ("gateways/return_test/check.py",),
+    ("gateways/isolated_receiver/read.py",),
     ("gateways/blind.py",),
     ("crossover/read.py",),
     ("exchange/read.py",),
@@ -28,6 +29,7 @@ READERS = (
 )
 ACQUISITIONS = (
     ("gateways/check.py", "--installed"),
+    ("gateways/isolated_receiver/acquire.py",),
     ("crossover/native.py",),
     ("exchange/pilot.py",),
     ("exchange/acquire.py",),

@@ -5,8 +5,8 @@
     "OW-06",
     "OW-07"
   ],
-  "preparation": "Whole Level 0, seed 1777. Settle once and fork the same opening for one funded unit at each donor. Read each branch through the first receipt of Ada’s reissued unit.",
-  "scope": "A native which-path measurement and an exact bound for a proposed phase experiment on the measured sharp records. Coherent preparation, joint analyzer control and spin remain open.",
+  "preparation": "The first five frames follow single releases on the same settled Level 0 opening, seed 1777. The final frame uses a separate Level 202 guide with an independently timed receiver.",
+  "scope": "The records identify who can read the route, when a receiver can detect a late arrival, and which information must be controlled in a phase experiment. Coherent preparation, a working phase analyzer and spin remain open.",
   "frames": [
     {
       "label": "Compare two arrivals at Ada",
@@ -114,6 +114,31 @@
         {
           "label": "Paths dephased",
           "value": "1/2"
+        }
+      ]
+    },
+    {
+      "label": "Time an arrival with the route hidden",
+      "substrate": "Cross input gateways 0, 1, 7 with both routes. The same payer, 32670751, sends the signal to W.",
+      "observer": "W (32670746) and its clock observers",
+      "clock": "Prompt signal on W’s credit 2, shutter on 3. Delayed signal on credit 3, after the shutter on 2.",
+      "reading": "Across different inputs on opposite routes, W and its clocks have identical unmarked books. A source mark identifies the input while the route stays hidden.",
+      "values": [
+        {
+          "label": "Matching input pairs · silent",
+          "value": "6 of 6"
+        },
+        {
+          "label": "Matching pairs · source marked",
+          "value": "0 of 6"
+        },
+        {
+          "label": "Inputs identified · source marked",
+          "value": "6 of 6"
+        },
+        {
+          "label": "Best route score · source marked",
+          "value": "3 of 6"
         }
       ]
     }

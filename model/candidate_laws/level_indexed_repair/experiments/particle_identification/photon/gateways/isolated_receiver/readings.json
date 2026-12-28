@@ -1,0 +1,111 @@
+{
+  "completePromptScoresOutOfSix": {
+    "arm": {
+      "arm": 6,
+      "input": 2,
+      "pair": 2
+    },
+    "both": {
+      "arm": 6,
+      "input": 6,
+      "pair": 6
+    },
+    "input": {
+      "arm": 3,
+      "input": 6,
+      "pair": 3
+    },
+    "silent": {
+      "arm": 3,
+      "input": 2,
+      "pair": 1
+    }
+  },
+  "crossInputOverlapsOnWitnessAndClockBooks": {
+    "arm": {
+      "0/1": 0,
+      "0/7": 0,
+      "1/0": 0,
+      "1/7": 0,
+      "7/0": 0,
+      "7/1": 0
+    },
+    "both": {
+      "0/1": 0,
+      "0/7": 0,
+      "1/0": 0,
+      "1/7": 0,
+      "7/0": 0,
+      "7/1": 0
+    },
+    "input": {
+      "0/1": 0,
+      "0/7": 0,
+      "1/0": 0,
+      "1/7": 0,
+      "7/0": 0,
+      "7/1": 0
+    },
+    "silent": {
+      "0/1": 1,
+      "0/7": 1,
+      "1/0": 1,
+      "1/7": 1,
+      "7/0": 1,
+      "7/1": 1
+    }
+  },
+  "examples": {
+    "both/blank": {
+      "scienceCredit": null,
+      "shutterCredit": 2,
+      "throughShutter": "0405",
+      "witnessBook": "040500"
+    },
+    "both/delayed": {
+      "scienceCredit": 3,
+      "shutterCredit": 2,
+      "throughShutter": "0405",
+      "witnessBook": "0405004b49"
+    },
+    "both/prompt": {
+      "scienceCredit": 2,
+      "shutterCredit": 3,
+      "throughShutter": "044b4805",
+      "witnessBook": "044b480549"
+    },
+    "silent/blank": {
+      "scienceCredit": null,
+      "shutterCredit": 2,
+      "throughShutter": "0405",
+      "witnessBook": "040500"
+    },
+    "silent/delayed": {
+      "scienceCredit": 3,
+      "shutterCredit": 2,
+      "throughShutter": "0405",
+      "witnessBook": "0405000301"
+    },
+    "silent/prompt": {
+      "scienceCredit": 2,
+      "shutterCredit": 3,
+      "throughShutter": "04030005",
+      "witnessBook": "0403000501"
+    }
+  },
+  "physicalGatewayLabels": [
+    0,
+    1,
+    7
+  ],
+  "referencePayers": [
+    32670741,
+    32670731
+  ],
+  "sciencePayer": 32670751,
+  "totalPromptPaymentsByArm": [
+    26,
+    20
+  ],
+  "witness": 32670746
+}

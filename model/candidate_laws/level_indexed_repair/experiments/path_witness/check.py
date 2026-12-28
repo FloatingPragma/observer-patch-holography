@@ -189,12 +189,21 @@ def replay(result):
     early, late = held["minimumPair"]["lastTwoPayments"]
     other = indirect["minimumPair"]["lastTwoPayments"]
     probs = result["sharpRecordComparison"]["positiveJointParity"]
+    isolated = HERE.parent / "particle_identification/photon/gateways/isolated_receiver"
+    witness = runpy.run_path(str(isolated / "read.py"))["run"]()
+    assert witness == json.loads((isolated / "readings.json").read_text())
+    prompt = witness["examples"]["silent/prompt"]
+    delayed = witness["examples"]["silent/delayed"]
+    pairs = witness["crossInputOverlapsOnWitnessAndClockBooks"]
+    size = len(pairs["silent"])
+    settings = len(witness["physicalGatewayLabels"]) * len(witness["totalPromptPaymentsByArm"])
+    reported = witness["completePromptScoresOutOfSix"]["input"]
     def frame(label, substrate, observer, clock, reading, *v):
         return dict(label=label,substrate=substrate,observer=observer,clock=clock,reading=reading,
                     values=[dict(label=k,value=str(value)) for k,value in v])
     return dict(id="path-witness",title="Who remembers which door the unit came through?",rows=["OW-06","OW-07"],
-                preparation="Whole Level 0, seed 1777. Settle once and fork the same opening for one funded unit at each donor. Read each branch through the first receipt of Ada’s reissued unit.",
-                scope="A native which-path measurement and an exact bound for a proposed phase experiment on the measured sharp records. Coherent preparation, joint analyzer control and spin remain open.",
+                preparation="The first five frames follow single releases on the same settled Level 0 opening, seed 1777. The final frame uses a separate Level 202 guide with an independently timed receiver.",
+                scope="The records identify who can read the route, when a receiver can detect a late arrival, and which information must be controlled in a phase experiment. Coherent preparation, a working phase analyzer and spin remain open.",
                 frames=[
                     frame("Compare two arrivals at Ada",
                           f"Fund station {sides[0]} or {sides[1]} separately. Each pays Ada directly through its own side 2.",
@@ -224,6 +233,15 @@ def replay(result):
                           ("Stations holding marks",", ".join(map(str,held["minimumPair"]["differing"]))),
                           ("Positive phase, predicted P(+)",probs["positive"]),("Negative phase",probs["negative"]),
                           ("Paths dephased",probs["unreadWhichPath"])),
+                    frame("Time an arrival with the route hidden",
+                          f"Cross input gateways {', '.join(map(str, witness['physicalGatewayLabels']))} with both routes. The same payer, {witness['sciencePayer']}, sends the signal to W.",
+                          f"W ({witness['witness']}) and its clock observers",
+                          f"Prompt signal on W’s credit {prompt['scienceCredit']}, shutter on {prompt['shutterCredit']}. Delayed signal on credit {delayed['scienceCredit']}, after the shutter on {delayed['shutterCredit']}.",
+                          "Across different inputs on opposite routes, W and its clocks have identical unmarked books. A source mark identifies the input while the route stays hidden.",
+                          ("Matching input pairs · silent", f"{sum(pairs['silent'].values())} of {size}"),
+                          ("Matching pairs · source marked", f"{sum(pairs['input'].values())} of {size}"),
+                          ("Inputs identified · source marked", f"{reported['input']} of {settings}"),
+                          ("Best route score · source marked", f"{reported['arm']} of {settings}")),
                 ])
 
 
