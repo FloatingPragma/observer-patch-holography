@@ -23,6 +23,10 @@ by indirect routes through traffic. The result establishes neither
 curvature nor a fourth physical spatial direction. Free motion, clock
 calibration, the physical signal and the final law remain open.
 
+The [reverse signals](reciprocity/README.md) test whether the
+stations can set their rates by exchanging marks. Three observers
+can exclude reciprocal first arrivals from the order alone.
+
 ## 1 · What was recorded
 
 Settle a complete Level 3 sphere with stock four. The five native bits
