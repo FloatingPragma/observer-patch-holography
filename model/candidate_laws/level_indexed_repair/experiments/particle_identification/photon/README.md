@@ -4,6 +4,8 @@
 
 A single grant reached observer 1765 after four returns even when every installed port generator was set to zero. The complete tickets agreed across all three actuator settings. An explicit command at the instrument distinguished the settings. A single-contact measurement on an independently prepared probe would test whether the tracked excitation experiences that action. [Actuator intervention and forecast](gateways/actuation/README.md) · [Two-path comparison](gateways/README.md)
 
+At 1285 an incident seed triggered two payments on the emitter’s first receipt credit. At the absorbing counters the additional payment went to the output opposite the seed’s own output on all four settings. [Seeded release, counted outputs and timing control](seeded_emission/README.md)
+
 At the [three apertures](phase_pairs/README.md), each successful launch setting reaches 160 through just one mouth. Two fixed coherent components fitting the pooled rates would require a change of at least 19.2 percentage points on one pair under opposite quarter turns of relative phase. Preparing and applying that phase comparison remains open.
 
 | Preparation | What the receiving observers actually establish |
