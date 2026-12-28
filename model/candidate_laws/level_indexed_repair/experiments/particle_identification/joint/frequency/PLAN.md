@@ -1,0 +1,5 @@
+# Can one funded ordinary source transmit a pulse repetition rate?
+
+**2a and 2b.** Prepare two reservoirs and a receiving station W. A separate pilot pays W at a continuing rate. Change the funding or the feed of the other source and count pilot receipts between successive signal receipts in W’s own notebook. Look for at least three intervals of the same size on a finite preparation. Date the signal and pilot by the matched payer–receiver tickets. Keep the same W, pilot, clock definition and release protocol across settings. Test dark and pilot-only arms, vary W's initial paying door and check when a returned W payment can affect the emitter. If a returning payment contributes, include it in the source account. Use a calibrated initial condition, hold later intervals or a new mounting for prediction, and count any failures.
+
+The work reservoir and any reference units are supplied once at opening. Beyond it only ordinary repair can issue. A repeated optical arrival, even if resolved by a separately funded reference, would establish repetition of the source. A single excitation's internal period and its relation to energy require another measurement.
