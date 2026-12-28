@@ -1,5 +1,7 @@
 """Sharp dimension tests on the collection order in native Janus books."""
 
+from collections import Counter
+from fractions import Fraction
 from itertools import combinations, product
 
 import pytest
@@ -100,6 +102,83 @@ def test_radial_constraints(native):
     assert dist[2][20] == 3 and chord(2, 20, 187, 250) > 0
     # (1-187/250)/(1-93/100) = 18/5 < (5+sqrt(5))/2.
     assert 63*100*5 == 250*7*18 and 11**2 < 5*5**2
+
+
+def unordered_cosines(dist, points):
+    for i, j in combinations(range(len(dist)), 2):
+        u, v = points[i], points[j]
+        b = dot(u, u)*dot(v, v)
+        assert b > 0
+        yield (i, j), dist[i][j], dot(u, v), b
+
+
+def reaches_cut(a, b, cut):
+    return compare(a, b, cut.numerator, cut.denominator) >= 0
+
+
+@pytest.mark.parametrize("square, boundary", [
+    (Fraction(9, 25), -7), (Fraction(1, 2), 0), (Fraction(16, 25), 7),
+])
+def test_two_interval_boundary(square, boundary):
+    # Candidate cosine in units of 1/25. Equality is a null arrival.
+    cut = 2*square - 1
+    assert not reaches_cut(boundary - 1, 25**2, cut)
+    assert reaches_cut(boundary, 25**2, cut)
+    assert reaches_cut(boundary + 1, 25**2, cut)
+
+
+def test_static_shell_minimum(native):
+    dist, points = native
+    pairs = list(unordered_cosines(dist, points))
+    contacts = [(a, b) for _, lag, a, b in pairs if lag == 1]
+    assert len(contacts) == 3*len(dist)//2
+    assert all(0 < a and a*a <= b for a, b in contacts)
+    contact_square = min(Fraction(a*a, b) for a, b in contacts)
+    cut = 2*contact_square - 1
+    assert cut < 1  # Same-home pairs are strictly inside.
+    extras = {}
+    for pair, lag, a, b in pairs:
+        assert compare(a, b, cut.numerator, cut.denominator) != 0
+        reachable = reaches_cut(a, b, cut)
+        if lag <= 2:
+            assert reachable
+        elif reachable:
+            extras[pair] = lag
+    lag_three = sum(lag == 3 for _, lag, _, _ in pairs)
+    if len(dist) == 80:
+        assert lag_three == 330
+        assert Counter(extras.values()) == {3: 90}
+        assert extras[2, 20] == 3
+    else:
+        assert lag_three == 60
+        assert not extras
+
+
+def test_static_shell_contact_bounds(native):
+    dist, points = native
+    if len(dist) != 80:
+        return
+    # Bound cos(2 alpha) from both sides without finding the widest angle.
+    low = Fraction(929, 1000)
+    high = Fraction(93, 100)
+    assert Fraction(72, 100) < 2*low**2 - 1 < 2*high**2 - 1 < Fraction(74, 100)
+    assert dist[20][23] == 1
+    above = {}
+    below = 0
+    for pair, lag, a, b in unordered_cosines(dist, points):
+        if lag == 1:
+            assert compare(a, b, low.numerator, low.denominator) > 0
+            if pair == (20, 23):
+                assert compare(a, b, high.numerator, high.denominator) < 0
+        elif lag > 2:
+            if compare(a, b, 74, 100) > 0:
+                above[pair] = lag
+            else:
+                assert compare(a, b, 72, 100) < 0
+                below += 1
+    assert Counter(above.values()) == {3: 90}
+    assert above[2, 20] == 3
+    assert below == 2710
 
 
 def test_no_five_position_margin(native):
