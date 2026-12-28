@@ -1,0 +1,61 @@
+{
+  "controlFourMomentum": [
+    8,
+    0,
+    0,
+    0
+  ],
+  "projections": [
+    "xy",
+    "xz",
+    "yz"
+  ],
+  "threeRayRestEnergyForecast": [
+    "3",
+    "5/2",
+    "5/2"
+  ],
+  "angularWitness": {
+    "two": [
+      "0",
+      "0",
+      "0"
+    ],
+    "three": [
+      "3072/25",
+      "0",
+      "0"
+    ],
+    "collinearSplit": [
+      "0",
+      "0",
+      "0"
+    ],
+    "four": [
+      "128",
+      "0",
+      "0"
+    ],
+    "twoPlusSoftOpposite": [
+      "799/1250",
+      "0",
+      "0"
+    ]
+  },
+  "illustrativeUncertainty": {
+    "entryHalfWidth": "1/100",
+    "backgroundEnergyUpper": "1/5",
+    "witnessInterval": [
+      "61043197/500000",
+      "61838403/500000"
+    ],
+    "twoRayWithBackgroundUpper": "641601/6250"
+  },
+  "nativeCoveredWorkComparison": {
+    "positiveForecasts": 72,
+    "parentPresent": 156,
+    "indistinguishableLatePairs": 84,
+    "distinctParentDeleted": 36,
+    "jointBinaryForecasts": 24
+  }
+}

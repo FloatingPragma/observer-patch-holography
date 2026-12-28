@@ -677,11 +677,27 @@ def deck():
     frames.append(storage_clock_card())
     frames.append(storage_period_card())
     frames.append(occupied_probe_card())
+    mixture = HERE.parents[1] / "particle_identification/photon/angular_aperture/work/pulse_mixture"
+    samples = json.loads((mixture / "readings.json").read_bytes())
+    assert samples["8"] == samples["20"]
+    singles, mixed = samples["8"]["twoSingles"], samples["8"]["blankAndDouble"]
+    assert len(singles) == len(mixed) == 3
+    pulse = card(
+        "[OW-02] [OW-15] Compare two pulse mixtures",
+        "On a separate bounded Level 202 guide, 1940 sends one pulse on each of two trials, or stays dark once and sends two on the other. Choose zero, one or two challenge grants at 160.",
+        "Receiver 162 dates the paid task from 167 against an independent closing payment from 185",
+        "Success gives 167 at credit 1 and 185 at credit 2. On failure 162 receives only the closing payment.",
+        "With the same two emitted pulses in each pair of trials, the ordering of the task frequencies reverses when one challenge grant is added. Both preparations pass the two-grant challenge.",
+        [(f"{k} challenge grants · two singles / dark plus double", f"{singles[k]}/2 · {mixed[k]}/2")
+         for k in range(3)],
+    )
+    pulse["evidence"] = "../../particle_identification/photon/angular_aperture/work/pulse_mixture/README.md"
+    frames.append(pulse)
     return dict(
         id="flight-clocks",
         title="Can a station forecast when the moving excess leaves?",
-        rows=["OW-02", "OW-03", "OW-30"],
-        preparation="Compare one extra grant during a finite background with a separate cleared reference. The excess is identified by outgoing door ordinals and matched receipts.",
+        rows=["OW-02", "OW-03", "OW-15", "OW-30"],
+        preparation="Compare one extra grant during a finite background with a separate cleared reference. The excess is identified by outgoing door ordinals and matched receipts. A separate Level 202 pulse mixture is scored at receiver 162.",
         scope="Predicts local notebook credits and entries of the moving excess under fixed background grants, cyclic doors and full clearance. The clock measures its station’s receipts. A calibrated phase or energy of the excitation remains open.",
         frames=frames,
     )

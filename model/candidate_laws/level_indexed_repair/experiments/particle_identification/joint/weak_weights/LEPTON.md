@@ -16,7 +16,7 @@ The singlet rate is \(R_i=Kq_{Ri}^2\) for common \(K=\langle|g'b|^2\rangle/36>0\
 | **\(9/10\)** | **(6,2)** | **The higher-rate probe is colourless** |
 | \(1\) | (2,0), (4,0), (6,0) | An enrolled neutral singlet leaves the higher magnitude ambiguous |
 
-For either bold reading, if the higher-rate probe is the **lower** doublet member, then \(q_R=q_L-3=-6\) and \(q_L=-3\). Its left and right electromagnetic weights are both \(Q=T_3+Y=-1\). For the upper member the pair is \((q_L,q_R)=(3,6)\), giving \(Q=+1\). The sign uses the independently oriented scalar and ladder. No absolute probe charge or beam strength was measured to obtain it.
+For either bold reading, if the higher-rate probe is the **lower** doublet member, then \(q_R=q_L-3=-6\) and \(q_L=-3\). Its left and right electromagnetic weights are both \(Q=T_3+Y=-1\). For the upper member the pair is \((q_L,q_R)=(3,6)\), giving \(Q=+1\). The sign uses the independently oriented scalar and ladder. No absolute probe charge or beam strength was measured to obtain it. [Formal proof on the exterior table and mixed-probe bounds](LeptonRate.lean)
 
 For simultaneous rate intervals and an established ordering, the allowed fraction runs from \(H_{\rm lo}/(H_{\rm lo}+L_{\rm hi})\) to \(H_{\rm hi}/(H_{\rm hi}+L_{\rm lo})\), where \(H,L\) denote the high and low **right** rates. Intersect with the table. An interval of width less than \(1/10\) contains at most one code. For example \(H\in[35,37]\), \(L\in[15,17]\) permits only \(9/13\). An empty intersection challenges the calibration or roster. Use the [chiral differences and their uncertainties](../RATES.md#a-common-mixture-of-pulses) separately to bound the beam’s mean squared Z component.
 

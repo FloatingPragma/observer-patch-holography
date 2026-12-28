@@ -249,7 +249,7 @@ def replay(results):
     record = dict(
         id="moving-response", title="Which charge reading could travel with a single unit?",
         rows=["OW-01", "OW-04"],
-        preparation="On a settled whole Level 0 opening, release one unit from each of 37 donors in separate trials and follow its paired payments to collection. The capture at station 7 uses a separately prepared Level 0 opening.",
+        preparation="On a settled whole Level 0 opening, release one unit from each of 37 donors in separate trials and follow its paired payments to collection. The fresh-resident and source-original comparisons at station 7 each use a separate prepared Level 0 opening.",
         scope="Tests whether a reproducible source-dependent label is readable at every neutral handoff. The stationary ten-bit responses and individual flights are measured. A mobile electric charge common to every release and the physical identity of the moving excitation remain open.",
         frames=[
             event("Calibrate the parked readings",
@@ -349,6 +349,43 @@ def replay(results):
         ("Parity calibration", f"Mask {mask} · one of 64"),
     )
     cut["evidence"] = "returns/exterior/README.md"
+    record["frames"].append(cut)
+
+    originals = json.loads((capture_dir / "original/readings.json").read_bytes())
+    sources = ("22", "24", "28")
+    for opening in originals.values():
+        signs = [opening["sourceReadings"][u][0] for u in sources]
+        assert signs == [-1, 0, 1]
+        assert ["common/" + u for u in sources] in opening["completePanelClasses"]
+        assert ["branch/22", "branch/24"] in opening["completePanelClasses"]
+        for observed in opening["blinded"].values():
+            author, tasks = observed["author"], observed["tasks"]
+            assert tasks["one"] == ([8] if author is not None else [])
+            assert tasks["two"] == ([8, 20] if author is not None else [8])
+            assert tasks["adaptive"] == tasks["two" if author == 15 else "one"]
+    cut = event(
+        "Can 7 distinguish the sources after capture?",
+        "On a fresh Level 0 bank, release one unit at 22, 24 or 28. Relay 2 pays 7 on side 0, ticket 1. All three funded packets carry the same three label bits.",
+        "Station 7 and its two task detectors, 8 and 20",
+        "7 receives on credit 1 · the merger stamps the original on its own credit 1",
+        "When the original record is made at the common merger, all three sources leave identical complete panel books. Their independently measured source signs differ.",
+        ("Source 22 / 24 / 28", "−1 / 0 / +1"), ("Original author in all three trials", "1"),
+        ("Receiver's label mask", "7"), ("Adaptive task, all three trials", "7 pays 8"),
+    )
+    cut["evidence"] = "../particle_identification/fresh_capture/original/README.md"
+    record["frames"].append(cut)
+    cut = event(
+        "Change where the original is written",
+        "Prepare the same three labels so the original is stamped before the merger. The supplied detector at 7 requests a second grant only when that stamp names 15.",
+        "Station 7 and its payees 8 and 20",
+        "The branch author stamps on credit 1 · each paid detector confirms on its own first credit",
+        "7 now pays both detectors after a release at 28. Fixing the grants makes all funded sources pay the same detectors. This measures the packet’s recorded origin. Its physical electric response remains open.",
+        ("Original author · source 22 / 24 / 28", "9 / 9 / 15"),
+        ("Adaptive payees · author 9 / 15", "8 only / 8 and 20"),
+        ("Fixed one / two grants · funded", "8 only / 8 and 20"),
+        ("Fixed one / two grants · blank", "none / 8 only"),
+    )
+    cut["evidence"] = "../particle_identification/fresh_capture/original/README.md"
     record["frames"].append(cut)
     record["paymentsLabel"] = "Opening 1597, donor 0 · two paid contacts on the same free flight"
     record["payments"] = [
