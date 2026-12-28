@@ -1,0 +1,5965 @@
+{
+  "seed": 1777,
+  "parentsSHA256": "d66cc56f9ba817d094f1127b68914ddc3147720a660fc645510310a053f44228",
+  "rawSHA256": "eee02001ecbcfca3106073f79c704beff49e6e7f9ffdae0906df236f5b0707db",
+  "openings": [
+    {
+      "prior": 0,
+      "ready": 1,
+      "payee": 11,
+      "sourceCounts": {
+        "launched at Ada": 1,
+        "collected before Ada": 12,
+        "0": 11,
+        "2": 3,
+        "1": 11
+      },
+      "crossInputPairs": 121,
+      "sameOutgoingCompactStamp": 121,
+      "sameCompactBothEnds": 0,
+      "sameOutgoingPacket": 11,
+      "sameRecipientEntry": 0,
+      "sameFullReceiver": 0,
+      "minimumChangedSites": 3,
+      "minimumPair": {
+        "sources": [
+          3,
+          11
+        ],
+        "differing": [
+          0,
+          3,
+          11
+        ],
+        "sameCompactBothEnds": false,
+        "sameOutgoingPacket": true,
+        "sameRecipientEntry": false,
+        "sameEntirePayee": false,
+        "lastTwoPayments": [
+          [
+            {
+              "home": 3,
+              "peer": 0,
+              "side": 2,
+              "ticket": 34,
+              "issueEntry": 196,
+              "issueCredit": 96,
+              "receiptEntry": 202,
+              "receiptCredit": 100,
+              "mask": 31,
+              "reportedClocks": [
+                99,
+                98
+              ]
+            },
+            {
+              "home": 0,
+              "peer": 11,
+              "side": 1,
+              "ticket": 35,
+              "issueEntry": 203,
+              "issueCredit": 100,
+              "receiptEntry": 200,
+              "receiptCredit": 99,
+              "mask": 31,
+              "reportedClocks": [
+                100,
+                98
+              ]
+            }
+          ],
+          [
+            {
+              "home": 11,
+              "peer": 0,
+              "side": 2,
+              "ticket": 34,
+              "issueEntry": 200,
+              "issueCredit": 98,
+              "receiptEntry": 202,
+              "receiptCredit": 100,
+              "mask": 31,
+              "reportedClocks": [
+                97,
+                98
+              ]
+            },
+            {
+              "home": 0,
+              "peer": 11,
+              "side": 1,
+              "ticket": 35,
+              "issueEntry": 203,
+              "issueCredit": 100,
+              "receiptEntry": 201,
+              "receiptCredit": 99,
+              "mask": 31,
+              "reportedClocks": [
+                100,
+                98
+              ]
+            }
+          ]
+        ]
+      },
+      "selectedReceiverMatch": null,
+      "changeHistogram": {
+        "3": 1,
+        "4": 2,
+        "5": 2,
+        "6": 1,
+        "8": 2,
+        "9": 3,
+        "10": 2,
+        "11": 1,
+        "12": 1,
+        "13": 3,
+        "14": 8,
+        "15": 8,
+        "16": 8,
+        "17": 8,
+        "18": 10,
+        "19": 3,
+        "20": 6,
+        "21": 7,
+        "22": 10,
+        "23": 6,
+        "24": 9,
+        "25": 2,
+        "26": 5,
+        "27": 5,
+        "28": 6,
+        "29": 1,
+        "30": 1
+      },
+      "allFootprints": [
+        {
+          "sources": [
+            3,
+            11
+          ],
+          "differing": [
+            0,
+            3,
+            11
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": true,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            14
+          ],
+          "differing": [
+            0,
+            3,
+            11,
+            14
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            16
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            9,
+            10,
+            11,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            30,
+            31,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            17
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            32,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            18
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            9,
+            10,
+            11,
+            17,
+            18,
+            25,
+            26
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            24
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            31,
+            33,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            27
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            9,
+            10,
+            11,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            31,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            29
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17,
+            19,
+            25,
+            26,
+            29,
+            30,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            31
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            9,
+            10,
+            11,
+            17,
+            18,
+            25,
+            26,
+            31
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            34
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17,
+            19,
+            25,
+            26,
+            29,
+            30,
+            34,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            36
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            9,
+            10,
+            11,
+            17,
+            18,
+            25,
+            26,
+            27,
+            31,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            4,
+            11
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            21,
+            24,
+            25,
+            26,
+            27,
+            32,
+            33,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": true,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            4,
+            14
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            21,
+            24,
+            25,
+            26,
+            27,
+            32,
+            33,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            4,
+            16
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            16,
+            17,
+            18,
+            19,
+            21,
+            24,
+            25,
+            26,
+            27,
+            30,
+            31,
+            32,
+            33,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            4,
+            17
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            16,
+            17,
+            18,
+            19,
+            21,
+            24,
+            25,
+            26,
+            33
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            4,
+            18
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            21,
+            24,
+            25,
+            26,
+            27,
+            32,
+            33,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            4,
+            24
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            21,
+            24,
+            25,
+            26,
+            27,
+            31,
+            32,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            4,
+            27
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            21,
+            24,
+            25,
+            26,
+            27,
+            31,
+            32,
+            33,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            4,
+            29
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            24,
+            25,
+            26,
+            27,
+            29,
+            30,
+            32,
+            33,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            4,
+            31
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            21,
+            24,
+            25,
+            26,
+            27,
+            31,
+            32,
+            33,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            4,
+            34
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            24,
+            25,
+            26,
+            27,
+            29,
+            30,
+            32,
+            33,
+            34,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            4,
+            36
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            21,
+            24,
+            25,
+            26,
+            27,
+            31,
+            32,
+            33,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            6,
+            11
+          ],
+          "differing": [
+            0,
+            3,
+            4,
+            6,
+            9,
+            11,
+            21,
+            24
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": true,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            6,
+            14
+          ],
+          "differing": [
+            0,
+            3,
+            4,
+            6,
+            9,
+            11,
+            14,
+            21,
+            24
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            6,
+            16
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            9,
+            10,
+            11,
+            15,
+            16,
+            17,
+            18,
+            19,
+            21,
+            24,
+            25,
+            26,
+            27,
+            30,
+            31,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            6,
+            17
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            21,
+            24,
+            25,
+            26,
+            27,
+            32,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            6,
+            18
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            17,
+            18,
+            21,
+            24,
+            25,
+            26
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            6,
+            24
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            16,
+            17,
+            18,
+            19,
+            21,
+            24,
+            25,
+            26,
+            27,
+            31,
+            33,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            6,
+            27
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            16,
+            17,
+            18,
+            19,
+            21,
+            24,
+            25,
+            26,
+            27,
+            31,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            6,
+            29
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17,
+            19,
+            21,
+            24,
+            25,
+            26,
+            29,
+            30,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            6,
+            31
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            17,
+            18,
+            21,
+            24,
+            25,
+            26,
+            31
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            6,
+            34
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17,
+            19,
+            21,
+            24,
+            25,
+            26,
+            29,
+            30,
+            34,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            6,
+            36
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            17,
+            18,
+            21,
+            24,
+            25,
+            26,
+            27,
+            31,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            9,
+            11
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            17,
+            21,
+            24,
+            25,
+            26,
+            27,
+            33,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": true,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            9,
+            14
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            14,
+            17,
+            21,
+            24,
+            25,
+            26,
+            27,
+            33,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            9,
+            16
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            9,
+            10,
+            11,
+            15,
+            16,
+            17,
+            18,
+            19,
+            21,
+            24,
+            26,
+            27,
+            30,
+            31,
+            33,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            9,
+            17
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            21,
+            24,
+            25,
+            26,
+            27,
+            32,
+            33,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            9,
+            18
+          ],
+          "differing": [
+            0,
+            3,
+            4,
+            6,
+            9,
+            11,
+            17,
+            18,
+            21,
+            24,
+            25,
+            26,
+            27,
+            33,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            9,
+            24
+          ],
+          "differing": [
+            0,
+            3,
+            6,
+            9,
+            11,
+            16,
+            17,
+            18,
+            19,
+            21,
+            24,
+            27,
+            31,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            9,
+            27
+          ],
+          "differing": [
+            0,
+            3,
+            4,
+            6,
+            9,
+            11,
+            16,
+            17,
+            18,
+            19,
+            21,
+            24,
+            27,
+            31,
+            33,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            9,
+            29
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17,
+            19,
+            21,
+            24,
+            26,
+            27,
+            29,
+            30,
+            33,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            9,
+            31
+          ],
+          "differing": [
+            0,
+            3,
+            4,
+            6,
+            9,
+            11,
+            17,
+            18,
+            21,
+            24,
+            27,
+            31,
+            33,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            9,
+            34
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17,
+            19,
+            21,
+            24,
+            26,
+            27,
+            29,
+            30,
+            33,
+            34,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            9,
+            36
+          ],
+          "differing": [
+            0,
+            3,
+            4,
+            6,
+            9,
+            11,
+            17,
+            18,
+            21,
+            24,
+            27,
+            31,
+            33,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            10,
+            11
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            19
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": true,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            10,
+            14
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            19
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            10,
+            16
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            30,
+            31,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            10,
+            17
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            32,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            10,
+            18
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            25,
+            26
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            10,
+            24
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            31,
+            33,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            10,
+            27
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            31,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            10,
+            29
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            19,
+            25,
+            26,
+            29,
+            30,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            10,
+            31
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            25,
+            26,
+            31
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            10,
+            34
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            19,
+            25,
+            26,
+            29,
+            30,
+            34,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            10,
+            36
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            25,
+            26,
+            27,
+            31,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            12,
+            11
+          ],
+          "differing": [
+            0,
+            3,
+            11,
+            12
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": true,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            12,
+            14
+          ],
+          "differing": [
+            0,
+            3,
+            11,
+            12,
+            14
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            12,
+            16
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            30,
+            31,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            12,
+            17
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            32,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            12,
+            18
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            17,
+            18,
+            25,
+            26
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            12,
+            24
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            12,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            31,
+            33,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            12,
+            27
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            31,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            12,
+            29
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            19,
+            25,
+            26,
+            29,
+            30,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            12,
+            31
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            17,
+            18,
+            25,
+            26,
+            31
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            12,
+            34
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            19,
+            25,
+            26,
+            29,
+            30,
+            34,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            12,
+            36
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            17,
+            18,
+            25,
+            26,
+            27,
+            31,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            15,
+            11
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            10,
+            11,
+            12,
+            15
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": true,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            15,
+            14
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            10,
+            11,
+            12,
+            14,
+            15
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            15,
+            16
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            30,
+            31,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            15,
+            17
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            32,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            15,
+            18
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            25,
+            26
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            15,
+            24
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            31,
+            33,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            15,
+            27
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            31,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            15,
+            29
+          ],
+          "differing": [
+            0,
+            3,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            19,
+            25,
+            26,
+            29,
+            30,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            15,
+            31
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            25,
+            26,
+            31
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            15,
+            34
+          ],
+          "differing": [
+            0,
+            3,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            19,
+            25,
+            26,
+            29,
+            30,
+            34,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            15,
+            36
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            25,
+            26,
+            27,
+            31,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            19,
+            11
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            19,
+            24,
+            25,
+            26,
+            27,
+            30,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": true,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            19,
+            14
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            19,
+            24,
+            25,
+            26,
+            27,
+            30,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            19,
+            16
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            27,
+            31,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            19,
+            17
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            25,
+            26,
+            30,
+            32,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            19,
+            18
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            30,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            19,
+            24
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            26,
+            27,
+            30,
+            31,
+            33,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            19,
+            27
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            26,
+            27,
+            30,
+            31,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            19,
+            29
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            19,
+            24,
+            27,
+            29,
+            30,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            19,
+            31
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            26,
+            27,
+            30,
+            31,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            19,
+            34
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            19,
+            24,
+            27,
+            29,
+            30,
+            34,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            19,
+            36
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            26,
+            27,
+            30,
+            31,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            23,
+            11
+          ],
+          "differing": [
+            0,
+            3,
+            11,
+            12,
+            23
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": true,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            23,
+            14
+          ],
+          "differing": [
+            0,
+            3,
+            11,
+            12,
+            14,
+            23
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            23,
+            16
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            30,
+            31,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            23,
+            17
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            32,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            23,
+            18
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            17,
+            18,
+            23,
+            25,
+            26
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            23,
+            24
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            31,
+            33,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            23,
+            27
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            25,
+            26,
+            27,
+            31,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            23,
+            29
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            19,
+            23,
+            25,
+            26,
+            29,
+            30,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            23,
+            31
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            17,
+            18,
+            23,
+            25,
+            26,
+            31
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            23,
+            34
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            19,
+            23,
+            25,
+            26,
+            29,
+            30,
+            34,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            23,
+            36
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            17,
+            18,
+            23,
+            25,
+            26,
+            27,
+            31,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            28,
+            11
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            10,
+            11,
+            12,
+            15,
+            28
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": true,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            28,
+            14
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            10,
+            11,
+            12,
+            14,
+            15,
+            28
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            28,
+            16
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            28,
+            30,
+            31,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            28,
+            17
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            28,
+            32,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            28,
+            18
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            25,
+            26,
+            28
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            28,
+            24
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            28,
+            31,
+            33,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            28,
+            27
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            28,
+            31,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            28,
+            29
+          ],
+          "differing": [
+            0,
+            3,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            19,
+            25,
+            26,
+            28,
+            29,
+            30,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            28,
+            31
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            25,
+            26,
+            28,
+            31
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            28,
+            34
+          ],
+          "differing": [
+            0,
+            3,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            19,
+            25,
+            26,
+            28,
+            29,
+            30,
+            34,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            28,
+            36
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            25,
+            26,
+            27,
+            28,
+            31,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            35,
+            11
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            10,
+            11,
+            12,
+            15,
+            28,
+            35
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": true,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            35,
+            14
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            10,
+            11,
+            12,
+            14,
+            15,
+            28,
+            35
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            35,
+            16
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            28,
+            30,
+            31,
+            35,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            35,
+            17
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            28,
+            32,
+            35,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            35,
+            18
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            25,
+            26,
+            28,
+            35
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            35,
+            24
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            28,
+            31,
+            33,
+            35,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            35,
+            27
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            24,
+            25,
+            26,
+            27,
+            28,
+            31,
+            35,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            35,
+            29
+          ],
+          "differing": [
+            0,
+            3,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            19,
+            25,
+            26,
+            28,
+            29,
+            30,
+            35,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            35,
+            31
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            25,
+            26,
+            28,
+            31,
+            35
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            35,
+            34
+          ],
+          "differing": [
+            0,
+            3,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            19,
+            25,
+            26,
+            28,
+            29,
+            30,
+            34,
+            35,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            35,
+            36
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            9,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            25,
+            26,
+            27,
+            28,
+            31,
+            35,
+            36
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        }
+      ],
+      "receiverLocalTests": [
+        {
+          "source": 3,
+          "side": 0,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 99,
+          "entry": 200
+        },
+        {
+          "source": 4,
+          "side": 0,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 99,
+          "entry": 200
+        },
+        {
+          "source": 6,
+          "side": 0,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 99,
+          "entry": 200
+        },
+        {
+          "source": 9,
+          "side": 0,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 99,
+          "entry": 200
+        },
+        {
+          "source": 10,
+          "side": 0,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 99,
+          "entry": 200
+        },
+        {
+          "source": 11,
+          "side": 1,
+          "earlierIssuesToAda": 1,
+          "receivedAt": 99,
+          "entry": 201
+        },
+        {
+          "source": 12,
+          "side": 0,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 99,
+          "entry": 200
+        },
+        {
+          "source": 14,
+          "side": 1,
+          "earlierIssuesToAda": 1,
+          "receivedAt": 100,
+          "entry": 202
+        },
+        {
+          "source": 15,
+          "side": 0,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 99,
+          "entry": 200
+        },
+        {
+          "source": 16,
+          "side": 1,
+          "earlierIssuesToAda": 1,
+          "receivedAt": 100,
+          "entry": 202
+        },
+        {
+          "source": 17,
+          "side": 1,
+          "earlierIssuesToAda": 1,
+          "receivedAt": 100,
+          "entry": 202
+        },
+        {
+          "source": 18,
+          "side": 1,
+          "earlierIssuesToAda": 1,
+          "receivedAt": 100,
+          "entry": 202
+        },
+        {
+          "source": 19,
+          "side": 0,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 99,
+          "entry": 200
+        },
+        {
+          "source": 23,
+          "side": 0,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 99,
+          "entry": 200
+        },
+        {
+          "source": 24,
+          "side": 1,
+          "earlierIssuesToAda": 1,
+          "receivedAt": 100,
+          "entry": 202
+        },
+        {
+          "source": 27,
+          "side": 1,
+          "earlierIssuesToAda": 1,
+          "receivedAt": 100,
+          "entry": 202
+        },
+        {
+          "source": 28,
+          "side": 0,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 99,
+          "entry": 200
+        },
+        {
+          "source": 29,
+          "side": 1,
+          "earlierIssuesToAda": 1,
+          "receivedAt": 100,
+          "entry": 202
+        },
+        {
+          "source": 31,
+          "side": 1,
+          "earlierIssuesToAda": 1,
+          "receivedAt": 100,
+          "entry": 202
+        },
+        {
+          "source": 34,
+          "side": 1,
+          "earlierIssuesToAda": 1,
+          "receivedAt": 100,
+          "entry": 202
+        },
+        {
+          "source": 35,
+          "side": 0,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 99,
+          "entry": 200
+        },
+        {
+          "source": 36,
+          "side": 1,
+          "earlierIssuesToAda": 1,
+          "receivedAt": 100,
+          "entry": 202
+        }
+      ],
+      "deliveredClockPairs": {
+        "0": [
+          [
+            100,
+            98
+          ]
+        ],
+        "1": [
+          [
+            100,
+            98
+          ],
+          [
+            100,
+            99
+          ]
+        ]
+      }
+    },
+    {
+      "prior": 4,
+      "ready": 2,
+      "payee": 5,
+      "sourceCounts": {
+        "launched at Ada": 1,
+        "1": 17,
+        "0": 1,
+        "collected before Ada": 19
+      },
+      "crossInputPairs": 17,
+      "sameOutgoingCompactStamp": 17,
+      "sameCompactBothEnds": 16,
+      "sameOutgoingPacket": 0,
+      "sameRecipientEntry": 0,
+      "sameFullReceiver": 0,
+      "minimumChangedSites": 12,
+      "minimumPair": {
+        "sources": [
+          3,
+          11
+        ],
+        "differing": [
+          0,
+          3,
+          5,
+          10,
+          11,
+          12,
+          15,
+          20,
+          23,
+          29,
+          33,
+          34
+        ],
+        "sameCompactBothEnds": true,
+        "sameOutgoingPacket": false,
+        "sameRecipientEntry": false,
+        "sameEntirePayee": false,
+        "lastTwoPayments": [
+          [
+            {
+              "home": 3,
+              "peer": 0,
+              "side": 2,
+              "ticket": 37,
+              "issueEntry": 214,
+              "issueCredit": 105,
+              "receiptEntry": 224,
+              "receiptCredit": 109,
+              "mask": 31,
+              "reportedClocks": [
+                108,
+                106
+              ]
+            },
+            {
+              "home": 0,
+              "peer": 5,
+              "side": 2,
+              "ticket": 39,
+              "issueEntry": 225,
+              "issueCredit": 109,
+              "receiptEntry": 214,
+              "receiptCredit": 106,
+              "mask": 31,
+              "reportedClocks": [
+                109,
+                106
+              ]
+            }
+          ],
+          [
+            {
+              "home": 11,
+              "peer": 0,
+              "side": 2,
+              "ticket": 37,
+              "issueEntry": 218,
+              "issueCredit": 107,
+              "receiptEntry": 224,
+              "receiptCredit": 109,
+              "mask": 31,
+              "reportedClocks": [
+                108,
+                107
+              ]
+            },
+            {
+              "home": 0,
+              "peer": 5,
+              "side": 2,
+              "ticket": 39,
+              "issueEntry": 225,
+              "issueCredit": 109,
+              "receiptEntry": 214,
+              "receiptCredit": 106,
+              "mask": 31,
+              "reportedClocks": [
+                109,
+                107
+              ]
+            }
+          ]
+        ]
+      },
+      "selectedReceiverMatch": null,
+      "changeHistogram": {
+        "12": 1,
+        "13": 1,
+        "18": 1,
+        "20": 1,
+        "21": 2,
+        "22": 3,
+        "23": 3,
+        "24": 3,
+        "25": 2
+      },
+      "allFootprints": [
+        {
+          "sources": [
+            3,
+            1
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            23,
+            25,
+            26,
+            29,
+            30,
+            34,
+            37
+          ],
+          "sameCompactBothEnds": true,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            2
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            23,
+            25,
+            26,
+            29,
+            30,
+            33,
+            34,
+            37
+          ],
+          "sameCompactBothEnds": true,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            5
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            23,
+            25,
+            26,
+            29,
+            30,
+            33,
+            34,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            10
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            19,
+            20,
+            23,
+            25,
+            26,
+            28,
+            30,
+            33,
+            37
+          ],
+          "sameCompactBothEnds": true,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            11
+          ],
+          "differing": [
+            0,
+            3,
+            5,
+            10,
+            11,
+            12,
+            15,
+            20,
+            23,
+            29,
+            33,
+            34
+          ],
+          "sameCompactBothEnds": true,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            13
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            23,
+            25,
+            26,
+            29,
+            30,
+            33,
+            34,
+            37
+          ],
+          "sameCompactBothEnds": true,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            14
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            10,
+            11,
+            12,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            23,
+            25,
+            26,
+            29,
+            30,
+            33,
+            34,
+            37
+          ],
+          "sameCompactBothEnds": true,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            16
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            23,
+            25,
+            26,
+            29,
+            30,
+            33,
+            34,
+            37
+          ],
+          "sameCompactBothEnds": true,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            17
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            19,
+            20,
+            23,
+            29,
+            33,
+            34
+          ],
+          "sameCompactBothEnds": true,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            18
+          ],
+          "differing": [
+            0,
+            3,
+            5,
+            10,
+            11,
+            12,
+            15,
+            18,
+            20,
+            23,
+            29,
+            33,
+            34
+          ],
+          "sameCompactBothEnds": true,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            19
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            19,
+            20,
+            23,
+            25,
+            26,
+            29,
+            30,
+            33,
+            34,
+            37
+          ],
+          "sameCompactBothEnds": true,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            26
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            19,
+            20,
+            23,
+            25,
+            26,
+            29,
+            33,
+            34
+          ],
+          "sameCompactBothEnds": true,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            27
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            23,
+            25,
+            26,
+            27,
+            29,
+            30,
+            33,
+            34,
+            37
+          ],
+          "sameCompactBothEnds": true,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            29
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            19,
+            20,
+            23,
+            25,
+            26,
+            29,
+            30,
+            33,
+            34,
+            37
+          ],
+          "sameCompactBothEnds": true,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            30
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            19,
+            20,
+            23,
+            25,
+            26,
+            29,
+            30,
+            33,
+            34,
+            37
+          ],
+          "sameCompactBothEnds": true,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            36
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            23,
+            25,
+            26,
+            27,
+            29,
+            30,
+            33,
+            34,
+            36,
+            37
+          ],
+          "sameCompactBothEnds": true,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            37
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            19,
+            20,
+            23,
+            25,
+            26,
+            29,
+            33,
+            34,
+            37
+          ],
+          "sameCompactBothEnds": true,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        }
+      ],
+      "receiverLocalTests": [
+        {
+          "source": 1,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 106,
+          "entry": 214
+        },
+        {
+          "source": 2,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 106,
+          "entry": 214
+        },
+        {
+          "source": 3,
+          "side": 0,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 106,
+          "entry": 214
+        },
+        {
+          "source": 5,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 106,
+          "entry": 215
+        },
+        {
+          "source": 10,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 106,
+          "entry": 214
+        },
+        {
+          "source": 11,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 106,
+          "entry": 214
+        },
+        {
+          "source": 13,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 106,
+          "entry": 214
+        },
+        {
+          "source": 14,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 106,
+          "entry": 214
+        },
+        {
+          "source": 16,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 106,
+          "entry": 214
+        },
+        {
+          "source": 17,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 106,
+          "entry": 214
+        },
+        {
+          "source": 18,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 106,
+          "entry": 214
+        },
+        {
+          "source": 19,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 106,
+          "entry": 214
+        },
+        {
+          "source": 26,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 106,
+          "entry": 214
+        },
+        {
+          "source": 27,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 106,
+          "entry": 214
+        },
+        {
+          "source": 29,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 106,
+          "entry": 214
+        },
+        {
+          "source": 30,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 106,
+          "entry": 214
+        },
+        {
+          "source": 36,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 106,
+          "entry": 214
+        },
+        {
+          "source": 37,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 106,
+          "entry": 214
+        }
+      ],
+      "deliveredClockPairs": {
+        "0": [
+          [
+            109,
+            106
+          ]
+        ],
+        "1": [
+          [
+            109,
+            107
+          ],
+          [
+            109,
+            108
+          ]
+        ]
+      }
+    },
+    {
+      "prior": 11,
+      "ready": 0,
+      "payee": 3,
+      "sourceCounts": {
+        "launched at Ada": 1,
+        "collected before Ada": 26,
+        "0": 5,
+        "1": 6
+      },
+      "crossInputPairs": 30,
+      "sameOutgoingCompactStamp": 30,
+      "sameCompactBothEnds": 0,
+      "sameOutgoingPacket": 5,
+      "sameRecipientEntry": 0,
+      "sameFullReceiver": 0,
+      "minimumChangedSites": 6,
+      "minimumPair": {
+        "sources": [
+          3,
+          11
+        ],
+        "differing": [
+          0,
+          3,
+          6,
+          11,
+          12,
+          15
+        ],
+        "sameCompactBothEnds": false,
+        "sameOutgoingPacket": true,
+        "sameRecipientEntry": false,
+        "sameEntirePayee": false,
+        "lastTwoPayments": [
+          [
+            {
+              "home": 3,
+              "peer": 0,
+              "side": 2,
+              "ticket": 40,
+              "issueEntry": 232,
+              "issueCredit": 114,
+              "receiptEntry": 249,
+              "receiptCredit": 118,
+              "mask": 31,
+              "reportedClocks": [
+                117,
+                116
+              ]
+            },
+            {
+              "home": 0,
+              "peer": 3,
+              "side": 0,
+              "ticket": 44,
+              "issueEntry": 250,
+              "issueCredit": 118,
+              "receiptEntry": 233,
+              "receiptCredit": 115,
+              "mask": 31,
+              "reportedClocks": [
+                118,
+                116
+              ]
+            }
+          ],
+          [
+            {
+              "home": 11,
+              "peer": 0,
+              "side": 2,
+              "ticket": 40,
+              "issueEntry": 236,
+              "issueCredit": 116,
+              "receiptEntry": 249,
+              "receiptCredit": 118,
+              "mask": 31,
+              "reportedClocks": [
+                117,
+                116
+              ]
+            },
+            {
+              "home": 0,
+              "peer": 3,
+              "side": 0,
+              "ticket": 44,
+              "issueEntry": 250,
+              "issueCredit": 118,
+              "receiptEntry": 228,
+              "receiptCredit": 113,
+              "mask": 31,
+              "reportedClocks": [
+                118,
+                116
+              ]
+            }
+          ]
+        ]
+      },
+      "selectedReceiverMatch": null,
+      "changeHistogram": {
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 2,
+        "12": 5,
+        "13": 1,
+        "15": 2,
+        "16": 3,
+        "17": 1,
+        "18": 4,
+        "19": 3,
+        "20": 2,
+        "21": 2,
+        "24": 1
+      },
+      "allFootprints": [
+        {
+          "sources": [
+            3,
+            11
+          ],
+          "differing": [
+            0,
+            3,
+            6,
+            11,
+            12,
+            15
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": true,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            13
+          ],
+          "differing": [
+            0,
+            2,
+            3,
+            6,
+            11,
+            12,
+            13,
+            14,
+            15,
+            22
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            14
+          ],
+          "differing": [
+            0,
+            3,
+            6,
+            11,
+            12,
+            14,
+            15
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            17
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            17,
+            18,
+            25,
+            26
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            18
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            11,
+            12,
+            15,
+            17,
+            18
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            3,
+            26
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            17,
+            18,
+            25,
+            26,
+            32,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            4,
+            11
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            17,
+            18,
+            21,
+            24,
+            25,
+            26
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": true,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            4,
+            13
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            21,
+            22,
+            24,
+            25,
+            26
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            4,
+            14
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            21,
+            24,
+            25,
+            26
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            4,
+            17
+          ],
+          "differing": [
+            0,
+            3,
+            4,
+            6,
+            9,
+            11,
+            12,
+            15,
+            17,
+            18,
+            21,
+            24
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            4,
+            18
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            17,
+            18,
+            21,
+            24,
+            25,
+            26
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            4,
+            26
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            8,
+            9,
+            11,
+            12,
+            15,
+            17,
+            18,
+            21,
+            24,
+            25,
+            26,
+            32,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            6,
+            11
+          ],
+          "differing": [
+            0,
+            3,
+            6,
+            9,
+            11,
+            12,
+            15,
+            21
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": true,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            6,
+            13
+          ],
+          "differing": [
+            0,
+            2,
+            3,
+            6,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            21,
+            22
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            6,
+            14
+          ],
+          "differing": [
+            0,
+            3,
+            6,
+            9,
+            11,
+            12,
+            14,
+            15,
+            21
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            6,
+            17
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            17,
+            18,
+            21,
+            25,
+            26
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            6,
+            18
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            9,
+            11,
+            12,
+            15,
+            17,
+            18,
+            21
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            6,
+            26
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            17,
+            18,
+            21,
+            25,
+            26,
+            32,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            9,
+            11
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            9,
+            11,
+            12,
+            15,
+            17,
+            21,
+            24
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": true,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            9,
+            13
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            21,
+            22,
+            24
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            9,
+            14
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            9,
+            11,
+            12,
+            14,
+            15,
+            17,
+            21,
+            24
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            9,
+            17
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            17,
+            18,
+            21,
+            24,
+            25,
+            26
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            9,
+            18
+          ],
+          "differing": [
+            0,
+            3,
+            4,
+            6,
+            9,
+            11,
+            12,
+            15,
+            17,
+            18,
+            21,
+            24
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            9,
+            26
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            17,
+            18,
+            21,
+            24,
+            25,
+            26,
+            32,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            24,
+            11
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            9,
+            11,
+            12,
+            15,
+            17,
+            20,
+            21,
+            24,
+            27,
+            33
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": true,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            24,
+            13
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            20,
+            21,
+            22,
+            24,
+            27,
+            33
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            24,
+            14
+          ],
+          "differing": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            9,
+            11,
+            12,
+            14,
+            15,
+            17,
+            20,
+            21,
+            24,
+            27,
+            33
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            24,
+            17
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            17,
+            18,
+            20,
+            21,
+            24,
+            25,
+            26,
+            27,
+            33
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            24,
+            18
+          ],
+          "differing": [
+            0,
+            3,
+            4,
+            6,
+            9,
+            11,
+            12,
+            15,
+            17,
+            18,
+            20,
+            21,
+            24,
+            27,
+            33
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        },
+        {
+          "sources": [
+            24,
+            26
+          ],
+          "differing": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            15,
+            17,
+            18,
+            20,
+            21,
+            24,
+            25,
+            26,
+            27,
+            32,
+            33,
+            37
+          ],
+          "sameCompactBothEnds": false,
+          "sameOutgoingPacket": false,
+          "sameRecipientEntry": false,
+          "sameEntirePayee": false
+        }
+      ],
+      "receiverLocalTests": [
+        {
+          "source": 3,
+          "side": 0,
+          "earlierIssuesToAda": 1,
+          "receivedAt": 115,
+          "entry": 233
+        },
+        {
+          "source": 4,
+          "side": 0,
+          "earlierIssuesToAda": 1,
+          "receivedAt": 116,
+          "entry": 234
+        },
+        {
+          "source": 6,
+          "side": 0,
+          "earlierIssuesToAda": 1,
+          "receivedAt": 116,
+          "entry": 234
+        },
+        {
+          "source": 9,
+          "side": 0,
+          "earlierIssuesToAda": 1,
+          "receivedAt": 116,
+          "entry": 234
+        },
+        {
+          "source": 11,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 113,
+          "entry": 228
+        },
+        {
+          "source": 13,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 113,
+          "entry": 228
+        },
+        {
+          "source": 14,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 113,
+          "entry": 228
+        },
+        {
+          "source": 17,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 114,
+          "entry": 230
+        },
+        {
+          "source": 18,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 113,
+          "entry": 228
+        },
+        {
+          "source": 24,
+          "side": 0,
+          "earlierIssuesToAda": 1,
+          "receivedAt": 116,
+          "entry": 234
+        },
+        {
+          "source": 26,
+          "side": 1,
+          "earlierIssuesToAda": 0,
+          "receivedAt": 114,
+          "entry": 230
+        }
+      ],
+      "deliveredClockPairs": {
+        "0": [
+          [
+            118,
+            116
+          ]
+        ],
+        "1": [
+          [
+            118,
+            116
+          ],
+          [
+            118,
+            117
+          ]
+        ]
+      }
+    }
+  ],
+  "sharpRecordComparison": {
+    "assumption": "Orthogonal product records, equal coherent branch amplitudes, arbitrary local basis control and no opposite-arm record outside the included stations or preparation apparatus.",
+    "sites": [
+      0,
+      3,
+      11
+    ],
+    "allSubsystems": [
+      {
+        "access": [],
+        "reducedStatesDiffer": false
+      },
+      {
+        "access": [
+          0
+        ],
+        "reducedStatesDiffer": false
+      },
+      {
+        "access": [
+          3
+        ],
+        "reducedStatesDiffer": false
+      },
+      {
+        "access": [
+          0,
+          3
+        ],
+        "reducedStatesDiffer": false
+      },
+      {
+        "access": [
+          11
+        ],
+        "reducedStatesDiffer": false
+      },
+      {
+        "access": [
+          0,
+          11
+        ],
+        "reducedStatesDiffer": false
+      },
+      {
+        "access": [
+          3,
+          11
+        ],
+        "reducedStatesDiffer": false
+      },
+      {
+        "access": [
+          0,
+          3,
+          11
+        ],
+        "reducedStatesDiffer": true
+      }
+    ],
+    "positiveJointParity": {
+      "positive": "1",
+      "negative": "0",
+      "unreadWhichPath": "1/2"
+    }
+  }
+}

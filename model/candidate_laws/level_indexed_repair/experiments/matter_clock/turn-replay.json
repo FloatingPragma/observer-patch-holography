@@ -1,0 +1,92 @@
+{
+  "id": "turn-tally",
+  "title": "Whose turn did station 72 count?",
+  "rows": [
+    "OW-03"
+  ],
+  "preparation": "On bounded Level 202, grant 15 releases one original at 0. Fork immediately after 72’s first issue of the original to 49. Withhold or add one unit at 72.",
+  "scope": "Tests whether a local turn tally follows the same freely travelling excitation. Both lineages are identified through collection. A material phase or frequency remains unmeasured.",
+  "frames": [
+    {
+      "label": "A shared starting receipt",
+      "substrate": "49 has received the original from 72 on side 2, ticket 581.",
+      "observer": "Stations 72 and 49",
+      "clock": "72 credit 1740, entry 3483 · 49 credit 1811, entry 3624",
+      "reading": "The two preparations share every payment up to this cut.",
+      "values": [
+        {
+          "label": "Shared transfers from release",
+          "value": "581"
+        }
+      ]
+    },
+    {
+      "label": "Withhold the extra grant",
+      "substrate": "103 pays 72 on its side 1, ticket 556. Then 51 pays 72 on side 2, ticket 581.",
+      "observer": "Station 72",
+      "clock": "Credits 1741, 1742 · entries 3484, 3486",
+      "reading": "Both receipts fund the original. Its three visits make 72 issue on doors 2, 0, 1.",
+      "values": [
+        {
+          "label": "Original transfers after the cut",
+          "value": "2202"
+        }
+      ]
+    },
+    {
+      "label": "Launch a local reference",
+      "substrate": "The comparison arm admits one unit at 72 while the original is already at 49. Station 72 pays 51 on door 0, ticket 582.",
+      "observer": "Station 72",
+      "clock": "Credit 1740 · entry 3484",
+      "reading": "The new unit turns the hand once without advancing the receipt clock.",
+      "values": [
+        {
+          "label": "Local grants at the cut",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "label": "Read the same two tickets",
+      "substrate": "The same tickets from 51 and 103 now arrive in reversed order, from 51 first.",
+      "observer": "Station 72",
+      "clock": "Credits 1741, 1742 · entries 3485, 3487",
+      "reading": "Both arrivals are the local reference. At 1743 the reference returns once more, this time from 49.",
+      "values": [
+        {
+          "label": "Original returns after the cut",
+          "value": "0"
+        },
+        {
+          "label": "Reference returns",
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "label": "Trace the terminal debits backwards",
+      "substrate": "Both separately funded trajectories reach their collector debit. Each intervening working payment has one possible funding receipt or opening unit.",
+      "observer": "Issuers 2683 and 6316",
+      "clock": "Original credit 449, entry 901 · reference credit 110, entry 223",
+      "reading": "Reading the tickets backwards recovers 49 for the original and 72 for the reference. The local turn counted at 72 cannot identify a material cycle.",
+      "values": [
+        {
+          "label": "Original transfers",
+          "value": "1569"
+        },
+        {
+          "label": "Reference transfers",
+          "value": "2187"
+        },
+        {
+          "label": "Original terminal ticket",
+          "value": "2683, side 0, ordinal 151"
+        },
+        {
+          "label": "Reference terminal ticket",
+          "value": "6316, side 0, ordinal 38"
+        }
+      ]
+    }
+  ]
+}

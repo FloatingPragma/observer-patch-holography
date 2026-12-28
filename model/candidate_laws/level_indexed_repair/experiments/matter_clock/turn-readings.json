@@ -1,0 +1,226 @@
+{
+  "root": "5f02abd718e2ad8aecf4ffdb4e58e5a4ad38babc0087d705f0b276964a893c23",
+  "booksContentSHA256": "5b844c87b4ac481f8c2cf0f8aa564a2680fea60630173adcd85109d892933a27",
+  "originalPrefixTransfers": 581,
+  "commonPrefixDigest": "1083a081936583fca6cd0a20d725be13972b4669f011fd01c44983fcc075a588",
+  "originalAt49": [
+    49,
+    3624,
+    1811,
+    1,
+    581
+  ],
+  "localMarker": [
+    72,
+    3483,
+    1740,
+    2,
+    581
+  ],
+  "isolatedControl": {
+    "12": {
+      "words": "fdfafbf8fcf9",
+      "visits": [
+        {
+          "credit": 1737,
+          "entry": 3476,
+          "fromPeer": 49,
+          "toPeer": 49,
+          "nextSide": 2
+        },
+        {
+          "credit": 1738,
+          "entry": 3478,
+          "fromPeer": 103,
+          "toPeer": 51,
+          "nextSide": 0
+        },
+        {
+          "credit": 1739,
+          "entry": 3480,
+          "fromPeer": 51,
+          "toPeer": 103,
+          "nextSide": 1
+        }
+      ]
+    },
+    "15": {
+      "words": "fdfafbf8fcf9",
+      "visits": [
+        {
+          "credit": 1740,
+          "entry": 3482,
+          "fromPeer": 49,
+          "toPeer": 49,
+          "nextSide": 2
+        },
+        {
+          "credit": 1741,
+          "entry": 3484,
+          "fromPeer": 103,
+          "toPeer": 51,
+          "nextSide": 0
+        },
+        {
+          "credit": 1742,
+          "entry": 3486,
+          "fromPeer": 51,
+          "toPeer": 103,
+          "nextSide": 1
+        }
+      ]
+    }
+  },
+  "withheld": {
+    "49": {
+      "transfers": 2202,
+      "ticketDigest": "2d17f17ad017cafedb0525aadd65b22dc3c436078fefdd948fd1c02a7fa66232",
+      "terminal": {
+        "payer": 6316,
+        "side": 0,
+        "ordinal": 38
+      },
+      "terminalCredit": 110,
+      "terminalEntry": 223,
+      "station72": [
+        {
+          "kind": "receipt",
+          "leg": 17,
+          "credit": 1741,
+          "entry": 3484,
+          "peer": 103,
+          "payer": 103,
+          "side": 1,
+          "ordinal": 556
+        },
+        {
+          "kind": "issue",
+          "leg": 18,
+          "credit": 1741,
+          "entry": 3485,
+          "peer": 51,
+          "payer": 72,
+          "side": 0,
+          "ordinal": 582
+        },
+        {
+          "kind": "receipt",
+          "leg": 19,
+          "credit": 1742,
+          "entry": 3486,
+          "peer": 51,
+          "payer": 51,
+          "side": 2,
+          "ordinal": 581
+        },
+        {
+          "kind": "issue",
+          "leg": 20,
+          "credit": 1742,
+          "entry": 3487,
+          "peer": 103,
+          "payer": 72,
+          "side": 1,
+          "ordinal": 582
+        }
+      ]
+    }
+  },
+  "localGrant": {
+    "49": {
+      "transfers": 1569,
+      "ticketDigest": "daf61c71c0b9aa92df7a0f10bc5306b1fe427a33923698fca31fbc2f50ff35c9",
+      "terminal": {
+        "payer": 2683,
+        "side": 0,
+        "ordinal": 151
+      },
+      "terminalCredit": 449,
+      "terminalEntry": 901,
+      "station72": []
+    },
+    "72": {
+      "transfers": 2187,
+      "ticketDigest": "286568435a70f5f39da09b5a7171aaa6742a9fa4cebc7b8a5ff4e32d888a9c51",
+      "terminal": {
+        "payer": 6316,
+        "side": 0,
+        "ordinal": 38
+      },
+      "terminalCredit": 110,
+      "terminalEntry": 223,
+      "station72": [
+        {
+          "kind": "issue",
+          "leg": 1,
+          "credit": 1740,
+          "entry": 3484,
+          "peer": 51,
+          "payer": 72,
+          "side": 0,
+          "ordinal": 582
+        },
+        {
+          "kind": "receipt",
+          "leg": 2,
+          "credit": 1741,
+          "entry": 3485,
+          "peer": 51,
+          "payer": 51,
+          "side": 2,
+          "ordinal": 581
+        },
+        {
+          "kind": "issue",
+          "leg": 3,
+          "credit": 1741,
+          "entry": 3486,
+          "peer": 103,
+          "payer": 72,
+          "side": 1,
+          "ordinal": 582
+        },
+        {
+          "kind": "receipt",
+          "leg": 6,
+          "credit": 1742,
+          "entry": 3487,
+          "peer": 103,
+          "payer": 103,
+          "side": 1,
+          "ordinal": 556
+        },
+        {
+          "kind": "issue",
+          "leg": 7,
+          "credit": 1742,
+          "entry": 3488,
+          "peer": 49,
+          "payer": 72,
+          "side": 2,
+          "ordinal": 582
+        },
+        {
+          "kind": "receipt",
+          "leg": 10,
+          "credit": 1743,
+          "entry": 3489,
+          "peer": 49,
+          "payer": 49,
+          "side": 0,
+          "ordinal": 606
+        },
+        {
+          "kind": "issue",
+          "leg": 11,
+          "credit": 1743,
+          "entry": 3490,
+          "peer": 51,
+          "payer": 72,
+          "side": 0,
+          "ordinal": 583
+        }
+      ]
+    }
+  }
+}

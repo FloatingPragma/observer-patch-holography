@@ -1,0 +1,109 @@
+{
+  "id": "outer-binding",
+  "title": "Two observers measure the outer step in a radial chamber",
+  "rows": [
+    "OW-20",
+    "OW-31"
+  ],
+  "preparation": "Prepare one site at each of four radial bins. Keep the earlier work meter, common radial ruler and funded Ada–Bea link. Compare the original and stepped chambers with three controls.",
+  "scope": "A static-work reading distinguishes the two previously documented optical rivals on this mounted chamber. Finite aperture, the supplied radial operator and the energy and length standards limit the claim.",
+  "frames": [
+    {
+      "label": "Mark the eight sample slots",
+      "substrate": "The apparatus assigns the first eight direct Ada–Bea contacts to the eight external quadrature readings, two per radial bin.",
+      "observer": "Ada and Bea, each on their own direct-contact book",
+      "clock": "Ada credits 2–23 · Bea 7–55",
+      "reading": "Each book identifies the sample slots. Their signed values become readable when the later funded messages arrive.",
+      "values": [
+        {
+          "label": "Bins",
+          "value": "318, 319, 320, 321"
+        },
+        {
+          "label": "Mounted edge radius",
+          "value": "20 at bin 320"
+        }
+      ]
+    },
+    {
+      "label": "Read the unaltered chamber",
+      "substrate": "The funded encoder sends the signed words in equal-cost symbols.",
+      "observer": "Ada and Bea",
+      "clock": "Ada 14317 · Bea 29514 credits after the sixth word",
+      "reading": "The central gap agrees with the smooth continuation calibrated inside.",
+      "values": [
+        {
+          "label": "Extra work, 319→320",
+          "value": "-0.00483 to 0.00452"
+        },
+        {
+          "label": "Range unit",
+          "value": "Mounted energy"
+        }
+      ]
+    },
+    {
+      "label": "Read the held step",
+      "substrate": "The same preparations are repeated on the second chamber. The decoder receives its own eight codes with the opening label hidden.",
+      "observer": "Ada and Bea",
+      "clock": "Ada 14317 · Bea 29514 credits after the sixth word",
+      "reading": "The extra work across the edge is positive and resolved on both clocks. The static books distinguish this chamber before any optical lookup.",
+      "values": [
+        {
+          "label": "Extra work, 319→320",
+          "value": "0.03651 to 0.04586"
+        },
+        {
+          "label": "Against measured original",
+          "value": "0.03200 to 0.05068"
+        },
+        {
+          "label": "Mounted step",
+          "value": "+0.04"
+        }
+      ]
+    },
+    {
+      "label": "Halve and move the step",
+      "substrate": "In separate controls the mounted step is halved, or displaced outward by one radial bin.",
+      "observer": "Ada and Bea",
+      "clock": "Complete messages · Ada credit 18013 · Bea credit 36858",
+      "reading": "Both the amount and the adjacent gap where it appears can be distinguished on these books.",
+      "values": [
+        {
+          "label": "Half step, 319→320",
+          "value": "0.01437 to 0.02372"
+        },
+        {
+          "label": "Moved step, 319→320",
+          "value": "-0.00483 to 0.00452"
+        },
+        {
+          "label": "Moved step, 320→321",
+          "value": "0.03651 to 0.04586"
+        }
+      ]
+    },
+    {
+      "label": "Change a more distant shell",
+      "substrate": "A further control introduces the same +0.04 step at radius 24, beyond all four sites.",
+      "observer": "Ada and Bea",
+      "clock": "Complete messages · Ada credit 18013 · Bea credit 36858",
+      "reading": "Both complete observer books agree byte for byte with the unaltered chamber. These static readings leave the distant potential undetermined.",
+      "values": [
+        {
+          "label": "First changed bin",
+          "value": "384"
+        },
+        {
+          "label": "Highest sampled bin",
+          "value": "321"
+        },
+        {
+          "label": "Matching observer histories",
+          "value": "2 of 2 on each mount"
+        }
+      ]
+    }
+  ]
+}

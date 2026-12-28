@@ -1,0 +1,121 @@
+{
+  "id": "path-witness",
+  "title": "Who remembers which door the unit came through?",
+  "rows": [
+    "OW-06",
+    "OW-07"
+  ],
+  "preparation": "Whole Level 0, seed 1777. Settle once and fork the same opening for one funded unit at each donor. Read each branch through the first receipt of Ada’s reissued unit.",
+  "scope": "A native which-path measurement and an exact bound for a proposed phase experiment on the measured sharp records. Coherent preparation, joint analyzer control and spin remain open.",
+  "frames": [
+    {
+      "label": "Compare two arrivals at Ada",
+      "substrate": "Fund station 3 or 11 separately. Each pays Ada directly through its own side 2.",
+      "observer": "Ada (0)",
+      "clock": "Credit 100 · entry 202 in both runs",
+      "reading": "Ada receives side 0 in one trial and side 1 in the other. The incoming tickets establish a distinguishable incident record.",
+      "values": [
+        {
+          "label": "First payer",
+          "value": "3"
+        },
+        {
+          "label": "Other payer",
+          "value": "11"
+        },
+        {
+          "label": "Issue ordinal at each payer",
+          "value": "34"
+        }
+      ]
+    },
+    {
+      "label": "Read the identical outgoing packet",
+      "substrate": "Ada pays Bea from her first ready door. The packet carries all the same pages and reported clocks.",
+      "observer": "Ada (0)",
+      "clock": "Credit 100 · entry 203",
+      "reading": "Both launches produce the same side, ordinal and outgoing packet. The signed and ordinary exchanges agree on this measurement.",
+      "values": [
+        {
+          "label": "Side",
+          "value": "1"
+        },
+        {
+          "label": "Ticket",
+          "value": "35"
+        },
+        {
+          "label": "Reported clock pair",
+          "value": "100 / 98"
+        }
+      ]
+    },
+    {
+      "label": "Ask Bea about her own book",
+      "substrate": "Bea now holds the unit. She can check whether she has already paid Ada since opening.",
+      "observer": "Bea (11)",
+      "clock": "Credit 99 in both runs",
+      "reading": "For every arrival on these two input doors, Bea’s earlier issue to Ada identifies input 1. Its absence identifies input 0 at this marked receipt.",
+      "values": [
+        {
+          "label": "Receipt entry · launch 3",
+          "value": "200"
+        },
+        {
+          "label": "Receipt entry · launch 11",
+          "value": "201"
+        },
+        {
+          "label": "Eligible launches",
+          "value": "22"
+        }
+      ]
+    },
+    {
+      "label": "Use an independent output door",
+      "substrate": "After four cleared grants at Ada, repeat the two donor trials. This time Ada pays station 5.",
+      "observer": "Station 5",
+      "clock": "Credit 106 · entry 214 on both selected trials",
+      "reading": "The compact stamps match. The reported Bea clock carried to station 5 reveals the difference.",
+      "values": [
+        {
+          "label": "Launch 3",
+          "value": "109 / 106"
+        },
+        {
+          "label": "Launch 11",
+          "value": "109 / 107"
+        },
+        {
+          "label": "Matching endpoint stamps",
+          "value": "16 of 17 pairs"
+        }
+      ]
+    },
+    {
+      "label": "What a phase test must control",
+      "substrate": "In the shortest pair, only three working stations have different histories at the cut. Each holds a sharp record distinguishing the branches.",
+      "observer": "Ada, station 3 and Bea",
+      "clock": "At Bea’s receipt on credit 99 · original opening",
+      "reading": "With ideal coherent preparation and control of all three records, their joint parity can test the relative sign. An uncontrolled orthogonal path record removes that contrast.",
+      "values": [
+        {
+          "label": "Stations holding marks",
+          "value": "0, 3, 11"
+        },
+        {
+          "label": "Positive phase, predicted P(+)",
+          "value": "1"
+        },
+        {
+          "label": "Negative phase",
+          "value": "0"
+        },
+        {
+          "label": "Paths dephased",
+          "value": "1/2"
+        }
+      ]
+    }
+  ]
+}

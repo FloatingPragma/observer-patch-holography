@@ -39,6 +39,10 @@ During the first gap on the right, the same packet visited station 72 on its own
 
 With only weak monotonicity and fixed rates at 17 and 28, the three ordered gaps on the right must all have zero advance. The assignment 0, 0, 1, 1, 2, 2 to the six visits exhibits this possibility. It requires complete phase stasis through the three visits at 72. A modulo-only detector without an independent cycle count also leaves the unwrapped phase undetermined.
 
+## Can station 72 keep the missing cycle tally?
+
+We compared its three receipts with its own three outgoing tickets, then repeated the same released flight with a locally funded reference at 72. In the reference arm both later clock counts, 1741 and 1742, were still recorded. The added reference made both visits. The original reached collection without returning. Matching the tickets backwards verifies the change of identity. [Local turn test, control and native replay](TURN.md) · [Five replay frames](turn-replay.json)
+
 ## Controls and scope
 
 - **Same neighbours, different isolated release.** On release 12 they record the sequence 28, 28, 17, 28, 17. Two fixed per-station affine readings 0, 2, 3, 4, 5 respect every comparison. The test can admit a fixed calibration.
