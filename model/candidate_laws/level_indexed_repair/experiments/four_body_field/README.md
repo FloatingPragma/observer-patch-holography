@@ -39,7 +39,58 @@ Take two legal orderings of the endpoints. In the first, schedule the next avail
 
 ## One clocked geometry and one field for each four-unit history
 
-The [coordinate files](charts.json.gz) identify events by the original issue/receipt keys. In each chart every recorded precedence is future timelike and every remaining pair is strictly spacelike. The [verifier](metric.py) checks their integer squared intervals. The same calculation on the [single-donor triples](triple-charts.json.gz) verifies two spatial coordinates on each. Embedding a plane in three spatial dimensions preserves all readings. Fits are per history. Of the six complete histories, five have explicit 2+1 charts. For the four-unit 1901 release with two units at station 1, only a 3+1 upper bound is established here. These comparisons allow an observer to distinguish a line from a plane; the records presented here leave the need for a third independent spatial direction open.
+The [original coordinates](charts.json.gz) identify events by issue and receipt keys. The [integer verifier](metric.py) checks every pair. The [single-donor triples](triple-charts.json.gz) have two spatial coordinates each. The four-unit 1901 history with two units at station 1 originally had a 3+1 upper bound. The next comparison supplies a plane for it as well.
+
+## Can the same six histories use light signals and a plane?
+
+**2b · All six histories have minimum spatial dimension two** under
+the exact-order assumption above, with either null or timelike
+internal payments. This includes the 1901 exposure with two units
+at station 1. The [original charts](charts.json.gz) include a 3+1
+fit for that exposure. Keep it as a third alternative.
+
+The [new charts](plane-null.json.gz) give integer triples (t,x,y)
+in sorted (payer, side, ordinal, endpoint) order, with issue before
+receipt on each ticket. Each exposure uses its own chart. Across
+1,710 events the [verifier](planes.py) checks all 246,242 pairs
+within their exposures. Every one of the 844 internal payments has
+a future null displacement. The other 202,982 ordered pairs are
+strictly timelike. All 42,416 incomparable pairs are spacelike.
+Collector debits have no recorded second endpoint.
+
+For the other fit send (t,x,y) to (251t,250x,250y). All payments
+become strictly timelike. The integer check finds every incomparable
+pair still spacelike. In both fits each station can keep one unit of
+proper time per receipt interval. In the first fit each local segment
+has squared chord length above four. Thus even doubling the period
+at just one station leaves room for the accelerated interpolation
+below. No cross-station synchronization was supplied.
+
+More generally, prescribe any finite positive durations on successive
+local segments. Multiply all coordinates by a common factor larger
+than every desired duration divided by its local proper chord length.
+All causal comparisons and all null links survive. The midpoint
+construction then realizes those durations independently. This
+freedom relies on an unfixed scale, freely accelerated observers and
+no constraints on unrecorded contacts. Even with the original scale
+fixed, the two-period example already defeats unique calibration.
+An independent rate, range or motion bound on the same appointments
+would supply additional information.
+
+We found the charts by varying the event coordinates after the runs.
+We penalized wrong order on covering pairs and required selected
+incomparabilities to remain spacelike. For the last plane we first
+contracted chains whose internal points had no branching or selected
+constraint, reduced the third coordinate and reinserted the points.
+We then sought null payments. Each issue and intake belongs to just
+one transfer, so after rounding the issue we could put its intake
+at the exact offset (p²+q²,p²−q²,2pq) for integers p,q. The search
+alone proves nothing. Only the complete pair checks on the final
+integer points enter the result. These are fits to existing books.
+They establish neither a physical signal speed nor the dimension of
+a continuum outside those records.
+
+## Clocked charts for the four-unit exposures
 
 | Opening | Units at 0,1,8 | Local entries | Timelike pairs | Spacelike pairs | Complete local receipt intervals |
 |---|---|---:|---:|---:|---:|
@@ -63,6 +114,7 @@ python3 -B obstruction.py
 python3 -B hidden_paths.py
 python3 -I -S -B metric.py
 python3 -I -S -B metric.py --triples
+python3 -B planes.py
 python3 -I -S -B occupation.py
 python3 -B occupation.py --verify-opening
 python3 -B cards.py
