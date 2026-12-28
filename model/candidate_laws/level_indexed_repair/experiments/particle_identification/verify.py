@@ -65,6 +65,7 @@ READERS = (
     "families/pairs/report.py",
     "families/pairs/work/read.py",
     "families/pairs/work/read_transfer.py",
+    "families/capture_clock/check.py",
     "families/flags/aliases.py",
     "outlets/outlets.py",
     "outlets/three_captures/read.py",
@@ -132,6 +133,8 @@ ACQUISITIONS = (
     "families/pairs/levels.py",
     "families/pairs/work/inventory.py",
     "families/pairs/work/transfer.py",
+    "families/capture_clock/acquire.py",
+    "families/capture_clock/echo.py",
 )
 OPTIONAL_ACQUISITIONS = (
     ("families/pairs/work/signed_pilots.py",),
@@ -174,6 +177,8 @@ if __name__ == "__main__":
     if native:
         for script in ACQUISITIONS:
             replay(script)
+        replay("families/capture_clock/acquire.py", "--isolated")
+        replay("families/capture_clock/echo.py", "--switch")
         replay("charge/return/run.py", "--held")
         replay("charge/loop/native.py", "--within")
     for suite in ("energy/verify.py", "photon/verify.py"):
