@@ -1,0 +1,485 @@
+{
+  "1499": {
+    "regionalClasses": [
+      8,
+      16
+    ],
+    "rings": [
+      {
+        "depth": 0,
+        "homes": 2,
+        "jointClasses": 6,
+        "unresolvedDirections": 0,
+        "exchanges": []
+      },
+      {
+        "depth": 1,
+        "homes": 6,
+        "jointClasses": 8,
+        "unresolvedDirections": 0,
+        "exchanges": []
+      },
+      {
+        "depth": 2,
+        "homes": 14,
+        "jointClasses": 8,
+        "unresolvedDirections": 0,
+        "exchanges": []
+      },
+      {
+        "depth": 3,
+        "homes": 24,
+        "jointClasses": 8,
+        "unresolvedDirections": 0,
+        "exchanges": []
+      },
+      {
+        "depth": 4,
+        "homes": 38,
+        "jointClasses": 8,
+        "unresolvedDirections": 0,
+        "exchanges": []
+      },
+      {
+        "depth": 5,
+        "homes": 55,
+        "jointClasses": 8,
+        "unresolvedDirections": 0,
+        "exchanges": []
+      },
+      {
+        "depth": 6,
+        "homes": 78,
+        "jointClasses": 16,
+        "unresolvedDirections": 0,
+        "exchanges": []
+      }
+    ]
+  },
+  "1500": {
+    "regionalClasses": [
+      9,
+      13
+    ],
+    "rings": [
+      {
+        "depth": 0,
+        "homes": 2,
+        "jointClasses": 5,
+        "unresolvedDirections": 1,
+        "exchanges": [
+          [
+            [
+              6,
+              15
+            ],
+            [
+              7,
+              14
+            ]
+          ]
+        ]
+      },
+      {
+        "depth": 1,
+        "homes": 6,
+        "jointClasses": 6,
+        "unresolvedDirections": 1,
+        "exchanges": [
+          [
+            [
+              6,
+              15
+            ],
+            [
+              7,
+              14
+            ]
+          ]
+        ]
+      },
+      {
+        "depth": 2,
+        "homes": 14,
+        "jointClasses": 9,
+        "unresolvedDirections": 1,
+        "exchanges": [
+          [
+            [
+              6,
+              15
+            ],
+            [
+              7,
+              14
+            ]
+          ]
+        ]
+      },
+      {
+        "depth": 3,
+        "homes": 24,
+        "jointClasses": 11,
+        "unresolvedDirections": 1,
+        "exchanges": [
+          [
+            [
+              6,
+              15
+            ],
+            [
+              7,
+              14
+            ]
+          ]
+        ]
+      },
+      {
+        "depth": 4,
+        "homes": 38,
+        "jointClasses": 14,
+        "unresolvedDirections": 0,
+        "exchanges": []
+      },
+      {
+        "depth": 5,
+        "homes": 55,
+        "jointClasses": 16,
+        "unresolvedDirections": 0,
+        "exchanges": []
+      },
+      {
+        "depth": 6,
+        "homes": 78,
+        "jointClasses": 16,
+        "unresolvedDirections": 0,
+        "exchanges": []
+      }
+    ],
+    "chosen": [
+      [
+        6,
+        15
+      ],
+      [
+        7,
+        14
+      ]
+    ],
+    "matchedThrough": 3,
+    "countsByArm": {
+      "6": [
+        1,
+        1,
+        2
+      ],
+      "15": [
+        0,
+        0,
+        0
+      ],
+      "7": [
+        1,
+        0,
+        1
+      ],
+      "14": [
+        0,
+        1,
+        1
+      ]
+    },
+    "localSelections": 4096,
+    "multiplicityRatios": [
+      "1/4",
+      "1/2",
+      "3/4",
+      "1",
+      "3/2",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  "1501": {
+    "regionalClasses": [
+      4,
+      11
+    ],
+    "rings": [
+      {
+        "depth": 0,
+        "homes": 2,
+        "jointClasses": 2,
+        "unresolvedDirections": 3,
+        "exchanges": [
+          [
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              8
+            ]
+          ],
+          [
+            [
+              3,
+              9
+            ],
+            [
+              1,
+              11
+            ]
+          ],
+          [
+            [
+              9,
+              12
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        ]
+      },
+      {
+        "depth": 1,
+        "homes": 6,
+        "jointClasses": 3,
+        "unresolvedDirections": 3,
+        "exchanges": [
+          [
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              8
+            ]
+          ],
+          [
+            [
+              3,
+              9
+            ],
+            [
+              1,
+              11
+            ]
+          ],
+          [
+            [
+              9,
+              12
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        ]
+      },
+      {
+        "depth": 2,
+        "homes": 14,
+        "jointClasses": 4,
+        "unresolvedDirections": 3,
+        "exchanges": [
+          [
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              8
+            ]
+          ],
+          [
+            [
+              3,
+              9
+            ],
+            [
+              1,
+              11
+            ]
+          ],
+          [
+            [
+              9,
+              12
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        ]
+      },
+      {
+        "depth": 3,
+        "homes": 24,
+        "jointClasses": 10,
+        "unresolvedDirections": 2,
+        "exchanges": [
+          [
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              8
+            ]
+          ],
+          [
+            [
+              9,
+              12
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        ]
+      },
+      {
+        "depth": 4,
+        "homes": 38,
+        "jointClasses": 10,
+        "unresolvedDirections": 2,
+        "exchanges": [
+          [
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              8
+            ]
+          ],
+          [
+            [
+              9,
+              12
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        ]
+      },
+      {
+        "depth": 5,
+        "homes": 55,
+        "jointClasses": 11,
+        "unresolvedDirections": 2,
+        "exchanges": [
+          [
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              8
+            ]
+          ],
+          [
+            [
+              9,
+              12
+            ],
+            [
+              8,
+              13
+            ]
+          ]
+        ]
+      },
+      {
+        "depth": 6,
+        "homes": 78,
+        "jointClasses": 16,
+        "unresolvedDirections": 0,
+        "exchanges": []
+      }
+    ],
+    "additionalReading": {
+      "homes": [
+        1,
+        3
+      ],
+      "suffixLengths": {
+        "0": [
+          8,
+          6
+        ],
+        "9": [
+          9,
+          5
+        ],
+        "1": [
+          8,
+          5
+        ],
+        "8": [
+          9,
+          6
+        ]
+      }
+    },
+    "chosen": [
+      [
+        0,
+        9
+      ],
+      [
+        1,
+        8
+      ]
+    ],
+    "matchedThrough": 5,
+    "countsByArm": {
+      "0": [
+        2,
+        2,
+        4
+      ],
+      "9": [
+        1,
+        1,
+        2
+      ],
+      "1": [
+        2,
+        1,
+        3
+      ],
+      "8": [
+        1,
+        2,
+        3
+      ]
+    },
+    "localSelections": 128,
+    "multiplicityRatios": [
+      "1/4",
+      "1/2",
+      "3/4",
+      "1",
+      "3/2",
+      "2",
+      "3",
+      "4"
+    ]
+  }
+}
