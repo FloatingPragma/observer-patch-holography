@@ -2,6 +2,8 @@
 
 **One launcher with the same +1 reading can pay any of three witnesses.** In one of the comparisons the entire outward flight is identical. A single setup payment at a station off that outward route changes the final witness when the flight comes back. Observer 32670725 identifies which witness was paid in all 288 returns. The conserved reading of the surrounding 85 observers answers a different question. [Forecasts and chart correction](PLAN.md) · [Initial records](books.json.gz) · [Held intervention](held.json.gz)
 
+A [common work meter](price/README.md) tested the three captures from that launcher. After a fixed recovery operation, each saves one grant at a single receiver on every intact return. Interrupting one recovery route removes that saving. The equipment changes the raw sum of 85 readings. The increment relative to a matched blank stays +1.
+
 ## 2a · Cross the source reading with the route
 
 On a prepared complete Level 202 sphere give one unmarked unit to one working station after setup. Every intermediate payer already has a resident. Once the flight starts there are no more grants until clearance. The [earlier experiment](../README.md) stopped at 33358363. Here that station has a resident too. It pays 33358366. Its first receipt and the preceding eleven directed payments from 32670726 agree across the nine extended flights.

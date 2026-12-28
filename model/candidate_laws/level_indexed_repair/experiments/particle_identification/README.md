@@ -38,7 +38,7 @@ In the fivefold-corner preparation the two pilot switches test a signed response
 
 Opposite counts on two closed boundaries can arise when the observers compare two placements of a single grant. The boundary enclosing both measures zero change. An independent survey finds one recoverable deposit in each arm. A true two-grant control deposits two units even though the first task receiver gives the same answer. [Opposite signs and the inventory measurement](matter/neutral_pair/README.md)
 
-The same launcher with the same +1 conserved reading can pay any of three final witnesses. One earlier payment off the outward route redirects all 30 returns that reach the changed station. Observer 32670725 can tell which witness was paid in 288 returns. This local three-way distinction measures the earlier route. [One returning flight and three witnesses](charge/return/README.md)
+The same launcher with the same +1 conserved reading can pay any of three final witnesses. One earlier payment off the outward route redirects all 30 returns that reach the changed station. Observer 32670725 can tell which witness was paid in 288 returns. A common detector recovers the same one-grant saving after all three captures. Interrupting one recovery path removes the saving while preserving the launch reading relative to its blank. [Three witnesses](charge/return/README.md) · [One common task](charge/return/price/README.md)
 
 ## Electron, muon and tau
 
