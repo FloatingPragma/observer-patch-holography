@@ -81,7 +81,7 @@ def apparatus(width, reverse, d):
     return cold, ids, pilots, sorted(parked)
 
 
-def prices(base, ids, sites, roster):
+def prices(base, ids, sites, roster, *, through_cost=False):
     # Two independent laboratory copies. On each, all payees are held.
     report = {}
     for lane in (0, 1):
@@ -110,7 +110,8 @@ def prices(base, ids, sites, roster):
 
             out = []
             funding = 0
-            while len(out) < 3:
+            # A later target occurrence resolves a price clipped at zero.
+            while len(out) < 3 or (through_cost and out[-3][0] == 0):
                 previous = int(bank.debit[i])
                 result = act()
                 if result == 8:

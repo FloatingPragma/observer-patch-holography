@@ -101,4 +101,43 @@ theorem circulation (walk : List Stop) :
     simp only [List.map_cons, List.sum_cons, hx, ih]
     omega
 
+/- Arbitrary finite opening stocks. Measure a repetition that needed a
+   positive cumulative grant count. A negative adjusted value is a price
+   difference relative to complete turns, never a negative admission. -/
+def repeatedPrice (s : Nat) (h d : Door) (k : Nat) : Nat :=
+  2 + rank h d + 3 * k - s
+
+def adjusted (s : Nat) (h d : Door) (k : Nat) : Int :=
+  (repeatedPrice s h d k : Int) - 3 * k
+
+theorem repeat_door (h d : Door) (k : Nat) :
+    after h (rank h d + 3 * k) = d := by
+  have cycle (a : Door) : advance (advance (advance a)) = a := by
+    revert a
+    decide
+  induction k with
+  | zero => simpa using (first h d).1
+  | succ k ih =>
+    rw [Nat.mul_succ, ← Nat.add_assoc, after, after, after, cycle]
+    exact ih
+
+theorem funded (s : Nat) (h d : Door) (k : Nat)
+    (enoughWork : 0 < repeatedPrice s h d k) :
+    adjusted s h d k = 2 + (rank h d : Int) - s := by
+  unfold adjusted
+  unfold repeatedPrice at *
+  omega
+
+/-- Credit increments plus direct grants count incoming units.
+    This version does not use a measured debit count. -/
+theorem incoming (h d : Door) (s t n f k j : Nat)
+    (balance : t + n = s + f)
+    (before : 0 < repeatedPrice s h d k)
+    (later : 0 < repeatedPrice t (after h n) d j) :
+    3 * paid h n d =
+      (f : Int) + adjusted t (after h n) d j - adjusted s h d k := by
+  rw [funded _ _ _ _ later, funded _ _ _ _ before]
+  have := turnover h d n
+  omega
+
 end RepairCircuit

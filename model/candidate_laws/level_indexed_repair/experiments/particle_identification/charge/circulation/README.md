@@ -20,6 +20,8 @@ For any oriented simple circuit sum **next price minus previous price** over its
 
 The [Lean proof](Circulation.lean) checks the first target, the grant threshold, the price difference identity and the sum along an arbitrary walk. It gives a shorter reconstruction when the two holdings are already known. For a given target, three times its count equals the total debit increment plus its price change plus the change in holdings. In the experiments each holding is two minus the minimum price. Check with the repository toolchain by running `lean` on this file from the Lean project.
 
+At larger holdings the first three tasks may all be free. [Continue through the first funded turn](repetition/README.md) to recover the counts from incoming credits and task prices at arbitrary finite holdings.
+
 ## Two independent crossings
 
 Use either order of the [two six-station circuits A and B](PLAN.md). Index them from zero in the listed orientations. The flight enters the first at 0, takes side 1 or 5, and leaves from 3 for bridge 32674307. It enters the second at 3 and leaves from 0. Two earlier grants steer the two forks independently. Each either fills a vacancy directly or lets the fork pay it. One further grant at a choice of three donors starts the unmarked flight. All 14 payments then occur by ordinary service. The prepared guides, occupied stations and receiving priority are laboratory inputs. Checkpoints name paired receipts on this path, with no shared elapsed time assumed.
