@@ -738,11 +738,9 @@ acceleration relation.
 \label{sec:scope}
 
 \begin{intuition}
-Inside a star or a planet records are dense. Whatever lies across a boundary can be guessed from this side, so nothing is
-left between the regions for a list by regions to miss. In the thin outskirts of a galaxy records are sparse, and half the
-guesses fail. So the source belongs to the outskirts, and near the Sun only the thin ambient share of the Galaxy is left.
-Spread evenly in all directions, it pulls the same way on every side and leaves no lopsided trace in the orbits of
-planets.
+If this side of a boundary records every answer on the other side, no guess fails. If it misses some answers, the error
+depends on which answers go missing. We ask whether dense records could screen a star or planet while sparse records
+in a galaxy leave room for a source. An ambient share spread evenly around the Sun leaves no lopsided trace in planetary orbits.
 \end{intuition}
 
 The rules are asserted in the deep regime only, \(g_b\ll a_0\) or \(r\gg r_M\). They say nothing about the transition
@@ -758,8 +756,8 @@ obey \(|j_0|\le C\eta\) with a constant \(C\) \tagSupplied.
 \item The energy density \(J_{00}=15j_0/(8\pi^2\ell^4)\) of the source obeys \(|J_{00}|\le15C\eta/(8\pi^2\ell^4)\), so a
 fully recovered overlap, \(\eta=0\), carries none. For a source at rest without pressure \(J_{00}\) is the density
 \(\rho_A\) of Corollary~\ref{cor:probe}.
-\item If a fair bit crosses the overlap with probability \(p\) and is erased otherwise, then \(\eta=(1-p)/2\): one half for an
-unrecorded cut, zero for a fully recorded one.
+\item Let the target \(X\) be a fair bit. Independently of its value, the complete reading \(R\) gives \(X\) with probability
+\(p\) and a single erasure symbol otherwise. Then \(\eta=(1-p)/2\).
 \item Let \(\eta\le\kappa B\,e^{-(d-r_0)/\zeta}\), with \(d\) the depth of the collar counted in record spacings and positive
 \(\kappa B\), \(\zeta\). The envelope falls below any \(\varepsilon>0\) exactly when \(d>r_0+\zeta\ln(\kappa B/\varepsilon)\), and
 then \(|J_{00}|<15C\varepsilon/(8\pi^2\ell^4)\). The defect \(\eta=0\) satisfies every such envelope, so the premise never
@@ -768,15 +766,18 @@ forces a source. An unrecorded cut with \(|j_0|=C\eta\) and \(C=\ell=1\) has \(J
 \end{proposition}
 \begin{proof}
 (a) Theorem~\ref{thm:omitted} gives \(J_{00}\), and Corollary~\ref{cor:probe}(a) gives \(\rho_A=J_{00}\) without pressure.
-(b) A guess that reads the carried bit errs only on erasures, half of the time, so its error is \((1-p)/2\). On an erasure
-the record says nothing about a fair bit, so every guess, randomized or not, errs there with probability at least one half.
+(b) For each reading, guessing the more frequent target minimizes error, including among randomized guesses. Hence
+\(\eta=\sum_r\min\{\Pr(X=0,R=r),\Pr(X=1,R=r)\}\). Only the erasure contributes here, with weight \((1-p)/2\) for each value.
 (c) \(\kappa B\,e^{-(d-r_0)/\zeta}<\varepsilon\) is \(-(d-r_0)/\zeta<\ln(\varepsilon/\kappa B)\). Then use (a). For the last
 claim put \(p=0\) in (b).
 \end{proof}
 
-That physical collars obey such an envelope, and with which \(r_0\) and \(\zeta\), is the premise of (c) \tagOpen. If both
-are microscopic, a planet or a star is screened completely, and the Solar System tests only the ambient density \(\rho_A\)
-of the Galaxy, which is uniform across the planetary orbits.
+On bounded Level~202 opening 1501, observer 4 verifies whether its grant moved. At its 130th query entry, observer 0's
+unmarked book reveals that bit on two of four equally weighted placements and merges the other two. This gives
+\(p=1/2\) and \(\eta=1/4\). Reweight the same placements so the target stays fair, the merged pair retains weight \(1/2\)
+and its chance of a one is \(t\). Then \(\eta=\min(t,1-t)/2\) for the same carrying probability.
+Identifying this exposure-weighted error for one target with a physical collar defect, and establishing its envelope in (c),
+remain open. A microscopic decay length would suppress the local source around a star or planet.
 
 \begin{proposition}[An even ambient density leaves no quadrupole]
 \label{prop:isotropic}
@@ -1350,6 +1351,7 @@ Screening (Proposition~\ref{prop:screen}) & \tagLean &
 \leanref{ObserverPatchHolography/EinsteinBranch/DarkSector}{anomalousStress\_abs\_le},
 \leanref{ObserverPatchHolography/EinsteinBranch/DarkSector}{anomalousStress\_\allowbreak eq\_zero\_of\_recovered},
 \leanref{ObserverPatchHolography/EinsteinBranch/SparseRecordDefectWitness}{recordDefect\_isLeast},
+\href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/cut_variance/source_telemetry/recovery_bound/README.md}{observer 0's recovery test},
 \leanref{ObserverPatchHolography/EinsteinBranch/CollarScaleSaturation}{envelopeBound\_lt\_iff},
 \leanref{ObserverPatchHolography/EinsteinBranch/CollarScaleSaturation}{recoveryEnvelope\_\allowbreak admits\_zero\_defect}\\
 No quadrupole (Proposition~\ref{prop:isotropic}) & \tagLean &
