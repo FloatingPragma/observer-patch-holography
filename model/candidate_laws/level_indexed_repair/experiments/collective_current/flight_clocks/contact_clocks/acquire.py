@@ -10,7 +10,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from panels import encode, panels, settings
+from panels import encode, panels, settings, transfer
 
 sys.path.insert(0, str(HERE.parents[3]))
 from engine import VERSION, Settlement, prepare
@@ -46,9 +46,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--scalar", action="store_true", help="Also replay the scalar executor")
     parser.add_argument("--capture", action="store_true", help="Write a new file once")
+    parser.add_argument("--pointer", action="store_true", help="Use the new pointer exposures")
     args = parser.parse_args()
-    data = encode([capture(options, args.scalar) for options in settings()])
-    path = HERE / "books.json.gz"
+    openings = transfer() if args.pointer else settings()
+    data = encode([capture(options, args.scalar) for options in openings])
+    path = HERE / ("pointer-books.json.gz" if args.pointer else "books.json.gz")
     if args.capture:
         with path.open("xb") as f:
             f.write(gzip.compress(data, mtime=0))

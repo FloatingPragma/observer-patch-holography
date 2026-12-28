@@ -7,6 +7,7 @@ from .experiments.collective_current.flight_clocks.contact_clocks import (
     compare,
     forecast,
     panels,
+    pointer,
     rank,
     score,
 )
@@ -90,3 +91,12 @@ def test_an_independent_listener_dates_the_contrast():
 
 def test_free_capture_and_tied_readings():
     assert check.check() == {"free": 72, "tied_pairs": 6}
+
+
+def test_hidden_modular_pointer():
+    guesses = pointer.series(True)
+    pointer.check_digest(panels.encode(guesses))
+    assert pointer.grade(guesses, True) == {
+        "tests": 9817, "called": 9021, "affine_errors": 5771,
+        "fixed_bit_errors": 2102, "sector_errors": 0, "winding_errors": 0,
+    }

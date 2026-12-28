@@ -22,9 +22,15 @@ def encode(data):
     return json.dumps(data, separators=(",", ":"), sort_keys=True).encode()
 
 
-def archive():
-    records = json.loads(gzip.decompress((HERE / "books.json.gz").read_bytes()))
-    assert [r["settings"] for r in records] == list(settings())
+def transfer():
+    for level in (0, 1, 2, 202):
+        yield dict(level=level, seed=7481, stock=4, reverse_priority=False)
+
+
+def archive(pointer=False):
+    file = "pointer-books.json.gz" if pointer else "books.json.gz"
+    records = json.loads(gzip.decompress((HERE / file).read_bytes()))
+    assert [r["settings"] for r in records] == list(transfer() if pointer else settings())
     for record in records:
         yield {int(h): site for h, site in record["sites"].items()}
 

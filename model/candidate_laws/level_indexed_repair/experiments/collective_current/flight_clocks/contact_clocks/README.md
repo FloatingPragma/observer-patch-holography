@@ -91,9 +91,39 @@ additional information. In particular, neighbours can hear from R
 after the cutoff. The forecasts use their recorded activity when
 grouping later receipts.
 
+## What does the modular dial read?
+
+The [law's dial](../../../../DETAILS.md) advances the supplied modular
+parameter by 2π/(3 ln 3) per receipt. At credit c its bright sector
+is c modulo three and its winding is the integer quotient by three.
+Can L predict **both** at the withheld receipt of R?
+
+Give the estimator one additional order bit per signal from the sender
+and R's receipt priority. Let b be one when the sender paid L before
+R and zero otherwise. On the sender's two wires the issues alternate
+after removing its third door. Each enrolled pair is consecutive in
+that restricted sequence. If i and j are the respective wire ordinals,
+j − i − b is therefore constant. The first pair fixes this offset.
+Read i at L. Compute j from the offset and b. To obtain R's credit
+add the preceding counts from the two other suppliers and one for
+each co-arrival ahead of the sender in R's priority order. The
+[estimator](pointer.py) receives no later wire ordinal at R.
+
+On the first set this gave the dial at all 44,802 complete answers.
+We then froze a [separate four-opening test](POINTER.md) at stock
+four. Both the bright sector and winding agreed on **9,021 of 9,817**
+later signals, with 796 abstentions and zero errors. Keeping b at
+its initial value missed 2,102 of the called readings. On those
+same calls a fixed affine conversion from the first two pairs of
+receipt credits failed 5,771 times. A single affine transfer between
+the two supplied dials thus fails on these signals. The extra order
+bit and the two private timing comparisons predict the reading.
+The [calibration to physical modular flow](../../../../SPEC.md)
+still requires an independent instrument on the same events.
+
 ## Replay
 
-Run these commands here with Python 3. The first three use only the
+Run these commands here with Python 3. The first four use only the
 standard library. Acquisition requires NumPy and the native Linux
 service. Adding `--scalar` checks all 14 output arrays of the independent
 executor, including the 88,993,420 journal entries, in addition to
@@ -103,7 +133,9 @@ reversing the traversal.
 python3 -IBS forecast.py
 python3 -IBS score.py
 python3 -IBS rank.py
+python3 -IBS pointer.py
 python3 -IB acquire.py --scalar
+python3 -IB acquire.py --pointer --scalar
 ```
 
 [Books and settlement fingerprints](books.json.gz) ·
@@ -111,3 +143,5 @@ python3 -IB acquire.py --scalar
 [Independent scoring](score.py). The scoring script checks both
 uncompressed SHA-256 digests before comparison. The opening controls,
 observer rosters and their compact addresses are in each record.
+The [additional books](pointer-books.json.gz) hold the individual
+settlement fingerprints for the [dial answers](pointer.json.gz).
