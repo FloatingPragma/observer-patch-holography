@@ -69,7 +69,7 @@ def layout():
     raise ValueError("Disjoint pilot and delay corridors unavailable")
 
 
-def run(radius, delay, pilot_on, second_on, first_on=True, task=False):
+def prepare(radius, delay, pilot_on, second_on, first_on, task):
     setting = layout()
     mesh, loc, stock, hand = base(radius, 2, 1)
     stock[loc(160)] = 0
@@ -94,7 +94,11 @@ def run(radius, delay, pilot_on, second_on, first_on=True, task=False):
         stock[loc(162)] = 0
         for u, v in ((160, 167), (167, 162), (185, 162)):
             hand[loc(u)] = peers(u).index(v)
-    bank = Settlement(replace(mesh, stock=stock, hand=hand))
+    return Settlement(replace(mesh, stock=stock, hand=hand)), loc
+
+
+def run(radius, delay, pilot_on, second_on, first_on=True, task=False):
+    bank, loc = prepare(radius, delay, pilot_on, second_on, first_on, task)
     target = int(first_on) + int(second_on) + int(pilot_on)
     while bank.credit[loc(160)] < target:
         assert bank.progress[0] < 100 and not bank.settled
