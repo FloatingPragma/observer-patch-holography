@@ -66,3 +66,5 @@ On a separate bounded Level 202 patch, one funded forwarding station can be iden
 Allowing several donors gives an exact imitation of one pair of counts. On the other exposure the counts still give a lower bound on the funding that must have been admitted at station 7. [Multiple-donor controls](../local_service/screening/level202/mixture/README.md)
 
 Observer 11 and observer 10 can also predict the change in work at their own doors when two previously untested donors exchange roles. A one-grant control with the same normalized source balance breaks agreement between the routes. [OW-20 donor exchange](../local_service/screening/neutral_field/README.md)
+
+A separate signed probe leaves the large 180-payment shift at observer 7 unchanged. Observer 11 can detect a smaller interaction that survives subtracting the source alone. [Two-source work comparison](../local_service/screening/neutral_field/probe/README.md)

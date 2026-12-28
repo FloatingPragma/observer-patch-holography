@@ -67,6 +67,28 @@ def storage_period_card():
     )
 
 
+def occupied_probe_card():
+    folder = HERE.parents[1] / "particle_identification/energy/storage_clock/contact_probe"
+    data = runpy.run_path(str(folder / "check.py"))["check"]()
+    assert data == json.loads((folder / "readings.json").read_text())
+    science = data["examples"]["science"]
+    muted = data["examples"]["muted"]["0-first"]
+    double = data["examples"]["double"]["0-first"]
+    return card(
+        "Probe station 7 while it still holds the source unit",
+        "18 fills 7 twice. After 7 acknowledges 0, it keeps one scientific unit. Two marked inputs reach 7 in either order after 0 sends its timed return.",
+        "7 writes the first pair. Observer 16 receives the same original when 7 next pays.",
+        "0 counts 0–13 reference receipts during the hold. Station 7 dates the probe on its own receipt clock.",
+        "Reversing the probe order changes 7’s page while the original source unit remains there. Within each order every wait gives the same page and notebook. Muting the source changes the page without changing the work.",
+        [
+            ("First pair at 7 · direct from 16 first", f"18 and 16, credit {science['16-first']['writerCredit']}"),
+            ("First pair at 7 · via 0 first", f"18 and 5, credit {science['0-first']['writerCredit']}"),
+            ("Muted source · both orders", f"5 and 16, credit {muted['writerCredit']}"),
+            ("Two stored originals · guaranteed to leave on withdrawal", f"at least {double['guaranteedExtracted']}"),
+        ],
+    )
+
+
 def detour_card():
     flight = HERE.parents[1] / "particle_identification/energy/flight"
     runpy.run_path(str(flight / "path_phase/check.py"))["run"]()
@@ -654,6 +676,7 @@ def deck():
     frames.append(pooled_work_card())
     frames.append(storage_clock_card())
     frames.append(storage_period_card())
+    frames.append(occupied_probe_card())
     return dict(
         id="flight-clocks",
         title="Can a station forecast when the moving excess leaves?",

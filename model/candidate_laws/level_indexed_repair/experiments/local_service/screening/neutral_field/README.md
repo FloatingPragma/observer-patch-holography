@@ -32,3 +32,5 @@ Repeat with one unit at 0 versus one unit at 1 on fresh copies. The divergence i
 **OW-20.** The reciprocal signed observable here is work routed between named neighbours, counted in ordinary service payments. Inferring electrical attraction or repulsion requires connecting these counts to work on an independently identified charge. The squared-count minimum supplies neither an energy unit nor a physical range. The distance dependence and the independently determined electric coupling remain open.
 
 Run `python3 -IBS verify.py` here to verify the books and predictions with the standard library. Run `python3 -IB acquire.py` with the law's NumPy dependency and a C compiler to regenerate and check the two fresh archives byte for byte after decompression.
+
+Four independently signed source and probe preparations isolate how much extra work inserting the probe causes. Every one of 108 directed working contacts has the same interaction under probe reversal on one of the two openings. [Signed probe and source-only subtraction](probe/README.md)

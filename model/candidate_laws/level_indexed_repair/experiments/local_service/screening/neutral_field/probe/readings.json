@@ -1,0 +1,425 @@
+{
+  "1879": {
+    "freeInventoryCoordinates": [
+      28,
+      29,
+      30,
+      31,
+      34,
+      35,
+      36,
+      37
+    ],
+    "assays": {
+      "0/0/0": 0,
+      "0/0/26": -1,
+      "0/0/30": 1,
+      "22/2160/0": 0,
+      "22/1/0": -1,
+      "22/1/26": 1,
+      "22/1/30": 0,
+      "22/2161/0": -1,
+      "22/2161/26": 1,
+      "22/2161/30": 0,
+      "28/2160/0": 0,
+      "28/1/0": 1,
+      "28/1/26": 0,
+      "28/1/30": -1,
+      "28/2161/0": 1,
+      "28/2161/26": 0,
+      "28/2161/30": -1
+    },
+    "heldReceipts": {
+      "22/2161/0": {
+        "7": {
+          "issuer": 2,
+          "prediction": 678,
+          "receiptCount": 678,
+          "creditWindow": [
+            90,
+            1610
+          ],
+          "sourceOnly": 678,
+          "probeOnly": 0,
+          "interaction": 0
+        },
+        "11": {
+          "issuer": 0,
+          "prediction": 521,
+          "receiptCount": 521,
+          "creditWindow": [
+            98,
+            1743
+          ],
+          "sourceOnly": 521,
+          "probeOnly": 0,
+          "interaction": 0
+        }
+      },
+      "22/2161/26": {
+        "7": {
+          "issuer": 2,
+          "prediction": 678,
+          "receiptCount": 678,
+          "creditWindow": [
+            90,
+            1610
+          ],
+          "sourceOnly": 678,
+          "probeOnly": 0,
+          "interaction": 0
+        },
+        "11": {
+          "issuer": 0,
+          "prediction": 521,
+          "receiptCount": 521,
+          "creditWindow": [
+            98,
+            1743
+          ],
+          "sourceOnly": 521,
+          "probeOnly": 0,
+          "interaction": 0
+        }
+      },
+      "22/2161/30": {
+        "7": {
+          "issuer": 2,
+          "prediction": 678,
+          "receiptCount": 678,
+          "creditWindow": [
+            90,
+            1610
+          ],
+          "sourceOnly": 678,
+          "probeOnly": 0,
+          "interaction": 0
+        },
+        "11": {
+          "issuer": 0,
+          "prediction": 521,
+          "receiptCount": 521,
+          "creditWindow": [
+            98,
+            1743
+          ],
+          "sourceOnly": 521,
+          "probeOnly": 0,
+          "interaction": 0
+        }
+      },
+      "28/2161/0": {
+        "7": {
+          "issuer": 2,
+          "prediction": 498,
+          "receiptCount": 498,
+          "creditWindow": [
+            90,
+            1367
+          ],
+          "sourceOnly": 498,
+          "probeOnly": 0,
+          "interaction": 0
+        },
+        "11": {
+          "issuer": 0,
+          "prediction": 520,
+          "receiptCount": 520,
+          "creditWindow": [
+            98,
+            1740
+          ],
+          "sourceOnly": 520,
+          "probeOnly": 0,
+          "interaction": 0
+        }
+      },
+      "28/2161/26": {
+        "7": {
+          "issuer": 2,
+          "prediction": 498,
+          "receiptCount": 498,
+          "creditWindow": [
+            90,
+            1367
+          ],
+          "sourceOnly": 498,
+          "probeOnly": 0,
+          "interaction": 0
+        },
+        "11": {
+          "issuer": 0,
+          "prediction": 520,
+          "receiptCount": 520,
+          "creditWindow": [
+            98,
+            1740
+          ],
+          "sourceOnly": 520,
+          "probeOnly": 0,
+          "interaction": 0
+        }
+      },
+      "28/2161/30": {
+        "7": {
+          "issuer": 2,
+          "prediction": 498,
+          "receiptCount": 498,
+          "creditWindow": [
+            90,
+            1367
+          ],
+          "sourceOnly": 498,
+          "probeOnly": 0,
+          "interaction": 0
+        },
+        "11": {
+          "issuer": 0,
+          "prediction": 520,
+          "receiptCount": 520,
+          "creditWindow": [
+            98,
+            1740
+          ],
+          "sourceOnly": 520,
+          "probeOnly": 0,
+          "interaction": 0
+        }
+      }
+    },
+    "workingDirectedDoors": 108,
+    "workingDoorsWithSettingDependentInteraction": 26,
+    "workingDoorsAffectedByProbeReversalAtSource": {
+      "22": 24,
+      "28": 12
+    },
+    "doorsWithNonzeroDifferenceAcrossBothReversals": {
+      "17/18": -1,
+      "17/26": -1,
+      "18/31": -1,
+      "18/17": -1,
+      "19/30": 1,
+      "26/17": -1,
+      "29/30": 1,
+      "30/29": 1,
+      "30/19": 1,
+      "31/36": -1,
+      "31/18": -1,
+      "36/31": -1
+    },
+    "interactionNonzeroWorkingDoors": {
+      "22/26": 22,
+      "22/30": 14,
+      "28/26": 12,
+      "28/30": 8
+    }
+  },
+  "1901": {
+    "freeInventoryCoordinates": [
+      28,
+      29,
+      30,
+      31,
+      34,
+      35,
+      36,
+      37
+    ],
+    "assays": {
+      "0/0/0": 0,
+      "0/0/26": -1,
+      "0/0/30": 1,
+      "22/2160/0": 0,
+      "22/1/0": -1,
+      "22/1/26": 1,
+      "22/1/30": 0,
+      "22/2161/0": -1,
+      "22/2161/26": 1,
+      "22/2161/30": 0,
+      "28/2160/0": 0,
+      "28/1/0": 1,
+      "28/1/26": 0,
+      "28/1/30": -1,
+      "28/2161/0": 1,
+      "28/2161/26": 0,
+      "28/2161/30": -1
+    },
+    "heldReceipts": {
+      "22/2161/0": {
+        "7": {
+          "issuer": 2,
+          "prediction": 678,
+          "receiptCount": 678,
+          "creditWindow": [
+            91,
+            1612
+          ],
+          "sourceOnly": 678,
+          "probeOnly": 0,
+          "interaction": 0
+        },
+        "11": {
+          "issuer": 0,
+          "prediction": 521,
+          "receiptCount": 521,
+          "creditWindow": [
+            97,
+            1740
+          ],
+          "sourceOnly": 521,
+          "probeOnly": 0,
+          "interaction": 0
+        }
+      },
+      "22/2161/26": {
+        "7": {
+          "issuer": 2,
+          "prediction": 678,
+          "receiptCount": 678,
+          "creditWindow": [
+            91,
+            1612
+          ],
+          "sourceOnly": 678,
+          "probeOnly": 0,
+          "interaction": 0
+        },
+        "11": {
+          "issuer": 0,
+          "prediction": 521,
+          "receiptCount": 521,
+          "creditWindow": [
+            97,
+            1741
+          ],
+          "sourceOnly": 521,
+          "probeOnly": 1,
+          "interaction": -1
+        }
+      },
+      "22/2161/30": {
+        "7": {
+          "issuer": 2,
+          "prediction": 678,
+          "receiptCount": 678,
+          "creditWindow": [
+            91,
+            1612
+          ],
+          "sourceOnly": 678,
+          "probeOnly": 0,
+          "interaction": 0
+        },
+        "11": {
+          "issuer": 0,
+          "prediction": 521,
+          "receiptCount": 521,
+          "creditWindow": [
+            97,
+            1741
+          ],
+          "sourceOnly": 521,
+          "probeOnly": 1,
+          "interaction": -1
+        }
+      },
+      "28/2161/0": {
+        "7": {
+          "issuer": 2,
+          "prediction": 498,
+          "receiptCount": 498,
+          "creditWindow": [
+            91,
+            1369
+          ],
+          "sourceOnly": 498,
+          "probeOnly": 0,
+          "interaction": 0
+        },
+        "11": {
+          "issuer": 0,
+          "prediction": 521,
+          "receiptCount": 521,
+          "creditWindow": [
+            97,
+            1740
+          ],
+          "sourceOnly": 521,
+          "probeOnly": 0,
+          "interaction": 0
+        }
+      },
+      "28/2161/26": {
+        "7": {
+          "issuer": 2,
+          "prediction": 498,
+          "receiptCount": 498,
+          "creditWindow": [
+            91,
+            1369
+          ],
+          "sourceOnly": 498,
+          "probeOnly": 0,
+          "interaction": 0
+        },
+        "11": {
+          "issuer": 0,
+          "prediction": 521,
+          "receiptCount": 521,
+          "creditWindow": [
+            97,
+            1741
+          ],
+          "sourceOnly": 521,
+          "probeOnly": 1,
+          "interaction": -1
+        }
+      },
+      "28/2161/30": {
+        "7": {
+          "issuer": 2,
+          "prediction": 498,
+          "receiptCount": 498,
+          "creditWindow": [
+            91,
+            1369
+          ],
+          "sourceOnly": 498,
+          "probeOnly": 0,
+          "interaction": 0
+        },
+        "11": {
+          "issuer": 0,
+          "prediction": 521,
+          "receiptCount": 521,
+          "creditWindow": [
+            97,
+            1741
+          ],
+          "sourceOnly": 521,
+          "probeOnly": 1,
+          "interaction": -1
+        }
+      }
+    },
+    "workingDirectedDoors": 108,
+    "workingDoorsWithSettingDependentInteraction": 4,
+    "workingDoorsAffectedByProbeReversalAtSource": {
+      "22": 0,
+      "28": 0
+    },
+    "doorsWithNonzeroDifferenceAcrossBothReversals": {},
+    "interactionNonzeroWorkingDoors": {
+      "22/26": 34,
+      "22/30": 34,
+      "28/26": 38,
+      "28/30": 38
+    }
+  },
+  "calibrated2160UnitTaskCounts": {
+    "0/22": 520,
+    "0/28": 520,
+    "2/22": 677,
+    "2/28": 497
+  }
+}

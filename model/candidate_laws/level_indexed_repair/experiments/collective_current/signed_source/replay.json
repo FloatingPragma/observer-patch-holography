@@ -509,6 +509,31 @@
           "value": "[64, 63]"
         }
       ]
+    },
+    {
+      "label": "Follow the work after reversing the probe’s measured sign [OW-20]",
+      "substrate": "Put both grants at probe 33360896, or put its second grant directly at the neutral neighbour 33360903. Keep the source, straight guide and total funding fixed.",
+      "observer": "Probe 33360896, catcher 33360900 and 85 signed reporters",
+      "clock": "On matched signal copies the funded probe counts incoming payments to the first marked answer.",
+      "reading": "The two preparations have opposite measured signs. The next nine payments after the bypass coincide, and the catcher saves one grant in both trials. After capture, only the launching probe chooses a different payee in the signed assay.",
+      "values": [
+        {
+          "label": "Probe preparation signs",
+          "value": "[-1, 1]"
+        },
+        {
+          "label": "First marked returns on the loaded probe",
+          "value": "[62, 62]"
+        },
+        {
+          "label": "Catcher’s first-task costs after arrival",
+          "value": "[1, 1]"
+        },
+        {
+          "label": "Probe’s next payees after capture",
+          "value": "[33363969, 33360903]"
+        }
+      ]
     }
   ]
 }

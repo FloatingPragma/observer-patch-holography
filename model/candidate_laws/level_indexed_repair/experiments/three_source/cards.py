@@ -233,6 +233,23 @@ def cards(read, books, diag, held):
     )
     exchanged["evidence"] = "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/level_indexed_repair/experiments/local_service/screening/neutral_field/README.md"
     frames.append(exchanged)
+    probe = json.loads((patch.parent / "neutral_field" / "probe" / "readings.json").read_text())
+    first, second = probe["1879"], probe["1901"]
+    held_counts = second["heldReceipts"]
+    signed_work = frame(
+        "[OW-01, OW-20] Add a probe with either measured sign",
+        "Fund 22 or 28 with 2,161 units. Give 26 or 30 one probe unit, then repeat with source alone, probe alone and blank.",
+        "Observer 7 counts payments from 2. Observer 11 counts payments from 0. The working stations pool their door readings for the sign assay.",
+        "On opening 1901, observer 7 starts at credit 91. Observer 11 starts at 97 and closes at 1,741 in all four joint exposures.",
+        "The 180 extra payments at 7 also arrived without the probe. On opening 1901 the source removed one payment that 11 would receive from the probe alone, for all four sign combinations.",
+        ("Received at 7 · source 22 / 28", " / ".join(str(held_counts[f"{s}/2161/26"]["7"]["receiptCount"]) for s in (22, 28))),
+        ("Measured source signs · 22 / 28", " / ".join(f"{second['assays'][f'{s}/2161/0']:+d}" for s in (22, 28))),
+        ("Measured probe signs · 26 / 30", " / ".join(f"{second['assays'][f'0/0/{p}']:+d}" for p in (26, 30))),
+        ("Doors sensitive to probe reversal at source 22 · 1879 / 1901",
+         " / ".join(str(a["workingDoorsAffectedByProbeReversalAtSource"]["22"]) for a in (first, second))),
+    )
+    signed_work["evidence"] = "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/level_indexed_repair/experiments/local_service/screening/neutral_field/probe/README.md"
+    frames.append(signed_work)
     return dict(
         id="three-source",
         title="Can one observer forecast four released units?",

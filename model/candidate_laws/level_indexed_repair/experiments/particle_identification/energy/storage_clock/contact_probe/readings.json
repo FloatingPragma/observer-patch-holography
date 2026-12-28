@@ -1,0 +1,180 @@
+{
+  "trialsPerPriority": 40,
+  "commonLiveCuts": 1,
+  "oldBooksAt0": 14,
+  "allOtherOldBooks": 1,
+  "waitValues": 14,
+  "distinctTrapReadingsPerOrder": 1,
+  "examples": {
+    "science": {
+      "0-first": {
+        "pair": [
+          0,
+          1
+        ],
+        "writerCredit": 4,
+        "withdrawals": 3,
+        "originalAtRead": [
+          1
+        ],
+        "originalAfterWithdrawal": [
+          0,
+          1
+        ],
+        "guaranteedExtracted": 0
+      },
+      "16-first": {
+        "pair": [
+          0,
+          2
+        ],
+        "writerCredit": 4,
+        "withdrawals": 3,
+        "originalAtRead": [
+          1
+        ],
+        "originalAfterWithdrawal": [
+          0,
+          1
+        ],
+        "guaranteedExtracted": 0
+      }
+    },
+    "muted": {
+      "0-first": {
+        "pair": [
+          1,
+          2
+        ],
+        "writerCredit": 5,
+        "withdrawals": 3,
+        "originalAtRead": [
+          1
+        ],
+        "originalAfterWithdrawal": [
+          0,
+          1
+        ],
+        "guaranteedExtracted": 0
+      },
+      "16-first": {
+        "pair": [
+          1,
+          2
+        ],
+        "writerCredit": 5,
+        "withdrawals": 3,
+        "originalAtRead": [
+          1
+        ],
+        "originalAfterWithdrawal": [
+          0,
+          1
+        ],
+        "guaranteedExtracted": 0
+      }
+    },
+    "substitute": {
+      "0-first": {
+        "pair": [
+          0,
+          1
+        ],
+        "writerCredit": 3,
+        "withdrawals": 3,
+        "originalAtRead": [
+          0,
+          1
+        ],
+        "originalAfterWithdrawal": [
+          0,
+          1
+        ],
+        "guaranteedExtracted": 0
+      },
+      "16-first": {
+        "pair": [
+          0,
+          2
+        ],
+        "writerCredit": 3,
+        "withdrawals": 3,
+        "originalAtRead": [
+          0,
+          1
+        ],
+        "originalAfterWithdrawal": [
+          0,
+          1
+        ],
+        "guaranteedExtracted": 0
+      }
+    },
+    "double": {
+      "0-first": {
+        "pair": [
+          0,
+          1
+        ],
+        "writerCredit": 5,
+        "withdrawals": 4,
+        "originalAtRead": [
+          2
+        ],
+        "originalAfterWithdrawal": [
+          0,
+          1
+        ],
+        "guaranteedExtracted": 1
+      },
+      "16-first": {
+        "pair": [
+          0,
+          2
+        ],
+        "writerCredit": 5,
+        "withdrawals": 4,
+        "originalAtRead": [
+          2
+        ],
+        "originalAfterWithdrawal": [
+          0,
+          1
+        ],
+        "guaranteedExtracted": 1
+      }
+    },
+    "blank": {
+      "0-first": {
+        "pair": [
+          1,
+          2
+        ],
+        "writerCredit": 3,
+        "withdrawals": 2,
+        "originalAtRead": [
+          0
+        ],
+        "originalAfterWithdrawal": [
+          0
+        ],
+        "guaranteedExtracted": 0
+      },
+      "16-first": {
+        "pair": [
+          1,
+          2
+        ],
+        "writerCredit": 3,
+        "withdrawals": 2,
+        "originalAtRead": [
+          0
+        ],
+        "originalAfterWithdrawal": [
+          0
+        ],
+        "guaranteedExtracted": 0
+      }
+    }
+  }
+}

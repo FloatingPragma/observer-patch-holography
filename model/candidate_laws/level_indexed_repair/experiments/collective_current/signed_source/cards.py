@@ -723,6 +723,42 @@ def deck():
             ],
         )
     )
+    fixed = checked_readings(range_folder / "fixed_probe", "read.py", "check")
+    control = fixed["bypassControls"][0]
+    extras = (fixed["probe"], control["directExtraAt"])
+    arms = [
+        next(x for x in fixed["comparisons"] if x["guide"] == 0 and x["extra"] == e)
+        for e in extras
+    ]
+    echoes = [
+        next(
+            x["receipt"]
+            for x in fixed["loadedRanges"]["readings"]
+            if x["guide"] == 0 and x["priority"] == 0 and x["extra"] == e
+        )
+        for e in extras
+    ]
+    frames.append(
+        card(
+            "Follow the work after reversing the probe’s measured sign [OW-20]",
+            f"Put both grants at probe {probe}, or put its second grant directly at the neutral neighbour "
+            f"{control['directExtraAt']}. Keep the source, straight guide and total funding fixed.",
+            f"Probe {probe}, catcher {arms[0]['secondPath'][-1]} and 85 signed reporters",
+            "On matched signal copies the funded probe counts incoming payments to the first marked answer.",
+            "The two preparations have opposite measured signs. The next nine payments after the bypass coincide, "
+            "and the catcher saves one grant in both trials. After capture, only the launching probe "
+            "chooses a different payee in the signed assay.",
+            [
+                ("Probe preparation signs", [x["probeSign"] for x in arms]),
+                ("First marked returns on the loaded probe", echoes),
+                (
+                    "Catcher’s first-task costs after arrival",
+                    [x["catcherFirstPrices"][0] for x in arms],
+                ),
+                ("Probe’s next payees after capture", control["probeNextPayees"]),
+            ],
+        )
+    )
     return dict(
         id="signed-source",
         title="Do extra and missing grants turn equally far?",

@@ -473,6 +473,31 @@
           "value": "41 / 14"
         }
       ]
+    },
+    {
+      "label": "Probe station 7 while it still holds the source unit",
+      "substrate": "18 fills 7 twice. After 7 acknowledges 0, it keeps one scientific unit. Two marked inputs reach 7 in either order after 0 sends its timed return.",
+      "observer": "7 writes the first pair. Observer 16 receives the same original when 7 next pays.",
+      "clock": "0 counts 0–13 reference receipts during the hold. Station 7 dates the probe on its own receipt clock.",
+      "reading": "Reversing the probe order changes 7’s page while the original source unit remains there. Within each order every wait gives the same page and notebook. Muting the source changes the page without changing the work.",
+      "values": [
+        {
+          "label": "First pair at 7 · direct from 16 first",
+          "value": "18 and 16, credit 4"
+        },
+        {
+          "label": "First pair at 7 · via 0 first",
+          "value": "18 and 5, credit 4"
+        },
+        {
+          "label": "Muted source · both orders",
+          "value": "5 and 16, credit 5"
+        },
+        {
+          "label": "Two stored originals · guaranteed to leave on withdrawal",
+          "value": "at least 1"
+        }
+      ]
     }
   ]
 }

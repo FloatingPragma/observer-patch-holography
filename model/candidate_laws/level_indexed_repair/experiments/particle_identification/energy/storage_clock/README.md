@@ -27,3 +27,5 @@ The two inputs that funded 7 belong to one preparation. The receipts permit eith
 Run `python3 -IBS check.py` for the record-only comparison and `python3 -IB acquire.py` to reacquire both priorities on the candidate’s native C payment service. [Acquisition](acquire.py)
 
 Two settings chosen after work delivery give different periods at equal funding on the same timed occupation. [Paid dial and finite continuation test](phase_choice/README.md)
+
+Station 7 can record which marked probe reached the still-occupied trap first. Its record responds to changing that order and to muting the source mark. It gives the same reading at fourteen waits. [Contact with the occupied trap](contact_probe/README.md)

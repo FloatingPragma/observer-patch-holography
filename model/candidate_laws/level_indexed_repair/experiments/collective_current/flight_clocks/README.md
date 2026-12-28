@@ -60,3 +60,5 @@ python3 -B returns.py
 From the RER `Lean/` directory, run `lake env lean ../model/candidate_laws/level_indexed_repair/experiments/collective_current/flight_clocks/Departure.lean`.
 
 The same stored source drives two ruled dial readings when the laboratory selects different periods after work delivery. [OW-03 detector control](../../particle_identification/energy/storage_clock/phase_choice/README.md)
+
+A nonconsuming contact with the occupied trap records both the source and which probe arrived first at 7. Fourteen measured waits give the same page. [Direct trap contact](../../particle_identification/energy/storage_clock/contact_probe/README.md)

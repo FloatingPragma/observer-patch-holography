@@ -1,0 +1,444 @@
+{
+  "probe": 33360896,
+  "source": 32676884,
+  "meter": 32676891,
+  "enrolled": 32,
+  "sourceSign": 1,
+  "captureSites": [
+    33360900,
+    32676979
+  ],
+  "loadedRanges": {
+    "trials": 192,
+    "loadedWithoutPulse": 64,
+    "fundedWithoutMark": 64,
+    "recognizedReturns": 64,
+    "readings": [
+      {
+        "guide": 0,
+        "priority": 0,
+        "extra": 32674305,
+        "receipt": 62
+      },
+      {
+        "guide": 0,
+        "priority": 0,
+        "extra": 33360896,
+        "receipt": 62
+      },
+      {
+        "guide": 0,
+        "priority": 0,
+        "extra": 33360903,
+        "receipt": 62
+      },
+      {
+        "guide": 0,
+        "priority": 0,
+        "extra": 33363969,
+        "receipt": 63
+      },
+      {
+        "guide": 0,
+        "priority": 1,
+        "extra": 32674305,
+        "receipt": 64
+      },
+      {
+        "guide": 0,
+        "priority": 1,
+        "extra": 33360896,
+        "receipt": 64
+      },
+      {
+        "guide": 0,
+        "priority": 1,
+        "extra": 33360903,
+        "receipt": 64
+      },
+      {
+        "guide": 0,
+        "priority": 1,
+        "extra": 33363969,
+        "receipt": 64
+      },
+      {
+        "guide": 1,
+        "priority": 0,
+        "extra": 32674305,
+        "receipt": 60
+      },
+      {
+        "guide": 1,
+        "priority": 0,
+        "extra": 33360896,
+        "receipt": 62
+      },
+      {
+        "guide": 1,
+        "priority": 0,
+        "extra": 33360903,
+        "receipt": 63
+      },
+      {
+        "guide": 1,
+        "priority": 0,
+        "extra": 33363969,
+        "receipt": 62
+      },
+      {
+        "guide": 1,
+        "priority": 1,
+        "extra": 32674305,
+        "receipt": 62
+      },
+      {
+        "guide": 1,
+        "priority": 1,
+        "extra": 33360896,
+        "receipt": 63
+      },
+      {
+        "guide": 1,
+        "priority": 1,
+        "extra": 33360903,
+        "receipt": 63
+      },
+      {
+        "guide": 1,
+        "priority": 1,
+        "extra": 33363969,
+        "receipt": 64
+      }
+    ]
+  },
+  "rangeReadings": [
+    {
+      "guide": 0,
+      "priority": 0,
+      "receipt": 62
+    },
+    {
+      "guide": 1,
+      "priority": 0,
+      "receipt": 62
+    },
+    {
+      "guide": 0,
+      "priority": 1,
+      "receipt": 64
+    },
+    {
+      "guide": 1,
+      "priority": 1,
+      "receipt": 63
+    }
+  ],
+  "bypassControls": [
+    {
+      "guide": 0,
+      "directExtraAt": 33360903,
+      "probeNextPayees": [
+        33363969,
+        33360903
+      ],
+      "changedSignedReporters": [
+        33360896
+      ],
+      "equalWeightedStocks": 36,
+      "equalReporters": 84
+    },
+    {
+      "guide": 1,
+      "directExtraAt": 32674305,
+      "probeNextPayees": [
+        33360903,
+        32674305
+      ],
+      "changedSignedReporters": [
+        33360896
+      ],
+      "equalWeightedStocks": 36,
+      "equalReporters": 84
+    }
+  ],
+  "comparisons": [
+    {
+      "guide": 0,
+      "extra": 33360896,
+      "probeSign": -1,
+      "secondPath": [
+        33360896,
+        33360903,
+        33360898,
+        33360921,
+        33360908,
+        32674323,
+        32674332,
+        32674309,
+        33360898,
+        33360903,
+        33360900
+      ],
+      "meterCumulativePrices": [
+        1,
+        2,
+        3
+      ],
+      "catcherFirstPrices": [
+        1,
+        1
+      ],
+      "finalJointSign": 0,
+      "freeMeterIssues": 0,
+      "freeMeterReceipts": 0,
+      "postClearanceCumulativePrices": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "guide": 0,
+      "extra": 32674305,
+      "probeSign": 1,
+      "secondPath": [
+        32674305,
+        33360896,
+        33360903,
+        33360898,
+        33360921,
+        33360908,
+        32674323,
+        32674332,
+        32674309,
+        33360898,
+        33360903,
+        33360900
+      ],
+      "meterCumulativePrices": [
+        1,
+        2,
+        3
+      ],
+      "catcherFirstPrices": [
+        1,
+        1
+      ],
+      "finalJointSign": -1,
+      "freeMeterIssues": 0,
+      "freeMeterReceipts": 0,
+      "postClearanceCumulativePrices": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "guide": 0,
+      "extra": 33360903,
+      "probeSign": 1,
+      "secondPath": [
+        33360903,
+        33360898,
+        33360921,
+        33360908,
+        32674323,
+        32674332,
+        32674309,
+        33360898,
+        33360903,
+        33360900
+      ],
+      "meterCumulativePrices": [
+        1,
+        2,
+        3
+      ],
+      "catcherFirstPrices": [
+        1,
+        1
+      ],
+      "finalJointSign": -1,
+      "freeMeterIssues": 0,
+      "freeMeterReceipts": 0,
+      "postClearanceCumulativePrices": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "guide": 0,
+      "extra": 33363969,
+      "probeSign": 1,
+      "secondPath": [
+        33363969,
+        33360896,
+        33360903,
+        33360898,
+        33360921,
+        33360908,
+        32674323,
+        32674332,
+        32674309,
+        33360898,
+        33360903,
+        33360900
+      ],
+      "meterCumulativePrices": [
+        1,
+        2,
+        3
+      ],
+      "catcherFirstPrices": [
+        1,
+        1
+      ],
+      "finalJointSign": -1,
+      "freeMeterIssues": 0,
+      "freeMeterReceipts": 0,
+      "postClearanceCumulativePrices": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "guide": 1,
+      "extra": 33360896,
+      "probeSign": -1,
+      "secondPath": [
+        33360896,
+        32674305,
+        32674310,
+        32674307,
+        32674328,
+        32674317,
+        32676882,
+        32676887,
+        32676884,
+        32676979
+      ],
+      "meterCumulativePrices": [
+        0,
+        1,
+        2
+      ],
+      "catcherFirstPrices": [
+        2,
+        1
+      ],
+      "finalJointSign": 0,
+      "freeMeterIssues": 1,
+      "freeMeterReceipts": 0,
+      "postClearanceCumulativePrices": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "guide": 1,
+      "extra": 32674305,
+      "probeSign": 1,
+      "secondPath": [
+        32674305,
+        32674310,
+        32674307,
+        32674328,
+        32674317,
+        32676882,
+        32676887,
+        32676884,
+        32676979
+      ],
+      "meterCumulativePrices": [
+        0,
+        1,
+        2
+      ],
+      "catcherFirstPrices": [
+        2,
+        1
+      ],
+      "finalJointSign": -1,
+      "freeMeterIssues": 1,
+      "freeMeterReceipts": 0,
+      "postClearanceCumulativePrices": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "guide": 1,
+      "extra": 33360903,
+      "probeSign": 1,
+      "secondPath": [
+        33360903,
+        33360898,
+        33360921,
+        33360908,
+        32674323,
+        32674332,
+        32674309,
+        33360898,
+        33360903,
+        33360900
+      ],
+      "meterCumulativePrices": [
+        0,
+        1,
+        2
+      ],
+      "catcherFirstPrices": [
+        1,
+        2
+      ],
+      "finalJointSign": -1,
+      "freeMeterIssues": 1,
+      "freeMeterReceipts": 0,
+      "postClearanceCumulativePrices": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "guide": 1,
+      "extra": 33363969,
+      "probeSign": 1,
+      "secondPath": [
+        33363969,
+        33360896,
+        32674305,
+        32674310,
+        32674307,
+        32674328,
+        32674317,
+        32676882,
+        32676887,
+        32676884,
+        32676979
+      ],
+      "meterCumulativePrices": [
+        0,
+        1,
+        2
+      ],
+      "catcherFirstPrices": [
+        2,
+        1
+      ],
+      "finalJointSign": -1,
+      "freeMeterIssues": 1,
+      "freeMeterReceipts": 0,
+      "postClearanceCumulativePrices": [
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

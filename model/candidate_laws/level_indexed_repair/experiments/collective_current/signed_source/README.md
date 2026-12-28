@@ -26,3 +26,5 @@ Run `python3 -IBS check.py` to read the archived local books with standard Pytho
 Observers 33358346 and 33358363 measured the locally spendable grant across one matched transfer. Its price after clearance depends on which neighbour can return a payment. [Moving work price](two_turns/recovery/moving_price/README.md)
 
 At the positive probe the first marked reply arrives at the same local receipt count on both guides, even though their work prices differ. [OW-20 echo and work](../../particle_identification/matter/signed/repeated_incidence/matched_probe/range_reading/README.md)
+
+At a fixed launch station a two-input sign reversal can leave the paid echo, downstream capture and work task identical. [Work at fixed probe and range reading](../../particle_identification/matter/signed/repeated_incidence/matched_probe/range_reading/fixed_probe/README.md)

@@ -320,6 +320,32 @@
         }
       ],
       "evidence": "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/level_indexed_repair/experiments/local_service/screening/neutral_field/README.md"
+    },
+    {
+      "label": "[OW-01, OW-20] Add a probe with either measured sign",
+      "substrate": "Fund 22 or 28 with 2,161 units. Give 26 or 30 one probe unit, then repeat with source alone, probe alone and blank.",
+      "observer": "Observer 7 counts payments from 2. Observer 11 counts payments from 0. The working stations pool their door readings for the sign assay.",
+      "clock": "On opening 1901, observer 7 starts at credit 91. Observer 11 starts at 97 and closes at 1,741 in all four joint exposures.",
+      "reading": "The 180 extra payments at 7 also arrived without the probe. On opening 1901 the source removed one payment that 11 would receive from the probe alone, for all four sign combinations.",
+      "values": [
+        {
+          "label": "Received at 7 · source 22 / 28",
+          "value": "678 / 498"
+        },
+        {
+          "label": "Measured source signs · 22 / 28",
+          "value": "-1 / +1"
+        },
+        {
+          "label": "Measured probe signs · 26 / 30",
+          "value": "-1 / +1"
+        },
+        {
+          "label": "Doors sensitive to probe reversal at source 22 · 1879 / 1901",
+          "value": "24 / 0"
+        }
+      ],
+      "evidence": "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/level_indexed_repair/experiments/local_service/screening/neutral_field/probe/README.md"
     }
   ]
 }
