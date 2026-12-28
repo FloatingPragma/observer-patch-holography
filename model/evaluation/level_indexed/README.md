@@ -19,7 +19,9 @@ on the Level 0 and Level 1 settlements. They recover an exact count.
 On the pooled books the fourth root of the raw event count gives
 less time for a whole interval than its parts require.
 At four widely spaced readings even freely reweighting those entries
-cannot make that clock additive. At close spacing any readings fit.
+cannot make that clock additive. At closer spacing the
+[two readers](clocks/DIAMONDS.md) can each fit a clock and disagree
+on the weights of the same events.
 Two contacts with matching early calibrations reverse the order of
 their third receipts when one hidden grant moves. An extra message
 recovers the order while leaving the relative travel times open.

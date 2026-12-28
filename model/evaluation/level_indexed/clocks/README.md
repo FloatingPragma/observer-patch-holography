@@ -97,137 +97,10 @@ all payments, including those away from the boundary.
 | Level 0, either placement | 10 and 13 | 1 and 0 |
 | Level 1 | 12 and 18 | 0 and 0 |
 
-## 2b · Can a count of events measure the gap between two credits?
-
-The [spacetime paper](../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex)
-derives a fourth root of a count ratio for a regular population
-approximating timelike diamonds. Test a particular choice of population
-on the finite R1 books. This tests a proposed application of the theorem.
-It leaves the limit theorem intact.
-
-Use the pooled order of the [executable paper](../../../../paper/executable_observer_construction.tex).
-Keep debit and credit distinct. From one tip to the next, count every
-entry strictly after the first and strictly before the second along
-the arrows. This open interval is the diamond. The [reader](diamonds.py)
-uses all working journals. A lone register need not hold that history.
-
-Take nine credits of a register, from its first through its last.
-With L credits the selected zero-based ranks are the floors of
-$j(L-1)/8$ for j from 0 to 8. Let N count the whole diamond and
-$n_i$ count each of the eight parts. A clock measuring elapsed time
-along this history must add. Even if it measures the greatest duration
-between two tips, the whole must accommodate concatenation through the
-intermediate tips. No equality of the eight durations is assumed.
-
-With a common positive scale the exact test therefore requires
-
-$$
-T=N^{1/4} \geq S=\sum_i n_i^{1/4}.
-$$
-
-If the true durations may differ from the estimates by a fraction e of
-each estimate, then $(1+e)T\geq(1-e)S$. The required error allowance
-is at least $(S-T)/(S+T)$. The table rounds the lower bounds down.
-
-| R1 reader | Whole count | Required allowance | Required weight ratio | Windows |
-| --- | --- | --- | --- | --- |
-| Level 0 Ada, 0 | 5,622 | 58.2% | 354 | 2,162 |
-| Level 0 Bea, 11 | 5,716 | 59.1% | 433 | 2,025 |
-| Level 1 Ada, 0 | 150,903 | 63.7% | 2,237 | 82,082 |
-| Level 1 Bea, 7 | 151,376 | 63.7% | 2,301 | 83,232 |
-
-Both Level 0 placements give the same numbers. For Level 1 Ada the
-part counts are 16,631, 15,913, 15,024, 13,978, 13,076, 14,501,
-16,366 and 17,429. The intervals are disjoint but need not cover the
-whole. Giving the whole every entry of the settlement and each part
-only its own register's intervening entries gives a weaker bound.
-Even this requires at least 24.9% at every Level 0 register and 5%
-at every Level 1 register. This bound needs only the local chain
-and the total size, even if the remaining order changes.
-
-**Can unequal positive event weights rescue the exact conversion?**
-Use one weight per entry across all intervals. Scale the smallest
-weight to one and call the largest K. After raising the concatenation
-inequality to the fourth power, subtract the sum of part weights.
-Only the entries of the whole outside the parts remain on the left.
-The right contains only mixed terms with positive coefficients, so
-replacing all weights there by one gives a lower bound. Thus
-
-$$
-K\left(N-\sum_i n_i\right) \geq S^4-\sum_i n_i.
-$$
-
-The ratio column is necessary with zero duration error. It makes
-no claim that an assignment exists. Removing entries changes the test.
-
-**Is the failure confined to long intervals?** For each reader the
-last column counts all start credits and strides m with room for
-two successive spans of m credits, for every $m\geq3$. Every split
-violates the exact inequality, counting all events or counting only
-credits in the same causal order. Some shorter spans escape this
-test. The windows overlap and supply no independent trials.
-
-To reproduce the scan, label each entry by its latest ancestral and
-earliest descendant credit at the reader, including itself. The first
-rank must be at least the lower tip's rank and the second at most
-the upper tip's rank. Summing this table and removing the two tips
-counts each open interval once. Integer square roots taken twice
-bound each fourth root within a millionth. The calculation supplies
-no absolute unit and makes no exclusion for a continuum limit or
-a clock calibrated independently of the count.
-
-### Would selecting a better subset fix the clock?
-
-For one chain of tips there is an exact test. Allow a fixed nonnegative
-weight per event, including zero to omit events. Keep the order and
-the tips. For each event between the outer tips, find its last strictly
-earlier tip p and first strictly later tip q. Call this its bracket.
-An event belongs to interval $(i,j)$ exactly when $i\leq p<q\leq j$.
-An intermediate tip itself has the two adjacent tips as its bracket.
-
-Let $V(i,j)$ be the sum of weights inside the interval, zero for
-$i\geq j$. Subtraction gives the total weight of bracket $(i,j)$.
-
-$$
-B(i,j)=V(i,j)-V(i+1,j)-V(i,j-1)+V(i+1,j-1).
-$$
-
-**An exact additive fourth-root clock on every pair of tips exists
-with free event weights if and only if every bracket is occupied.**
-
-Choose any strictly increasing readings t and absorb the common unit
-into the weights. Set $V(i,j)=(t_j-t_i)^4$ for $i<j$. Adjacent
-brackets require positive weight. For any longer span let x and z be
-the first and last increments and y the intervening duration, possibly
-zero. Then the required bracket weight is
-
-$$
-(x+y+z)^4-(x+y)^4-(y+z)^4+y^4 > 0.
-$$
-
-Only terms containing both x and z survive expansion. An empty bracket
-therefore rules out every choice of readings. Conversely, split each
-required weight equally among the events in its bracket. Summing over
-the brackets inside any interval telescopes to the required value.
-Thus on one chain with full support any readings fit. The construction
-uses the target readings and has no predictive force. Independent
-weights or additional clocks sharing the weights give further tests.
-
-| R1 | Four credit numbers | Whole | First three | Last three | Middle pair | Outer bracket |
-| --- | --- | --- | --- | --- | --- | --- |
-| Level 0 Ada | 1, 33, 65, 98 | 5,622 | 3,462 | 3,595 | 1,435 | 0 |
-| Level 0 Bea | 1, 32, 63, 95 | 5,716 | 3,615 | 3,695 | 1,594 | 0 |
-| Level 1 Ada | 1, 193, 385, 578 | 150,903 | 98,707 | 95,410 | 43,214 | 0 |
-| Level 1 Bea | 1, 194, 388, 582 | 151,376 | 99,375 | 95,787 | 43,786 | 0 |
-
-At credits 1, 4, 7 and 10 all six brackets are occupied for each
-reader. The tests reconstruct the six interval sums for dates
-$(0,1,2,3)$ and $(0,1,3,7)$ with exact rational weights. At the wide
-spacing even removing entries cannot fill an empty bracket. This
-exclusion concerns **additive** time along the chosen chain. It does
-not require the same weights across the two readers. Applying the
-test to a different order or to new composite events requires fresh
-counts.
+The [count-clock test](DIAMONDS.md) asks whether event counts can
+measure an interval on a register's clock. It gives an exact test
+for one chain and two examples of what changes when Ada and Bea
+compare their readings.
 
 ## 2b · A third receipt reverses after two calibrations
 
@@ -355,10 +228,17 @@ reading that separates travel from waiting.
 
 Run `python -B -m pytest -q -W error model/evaluation/level_indexed/clocks`.
 [Saved tapes](books.jsonl) cover the opening and both crossing arms.
+On Linux the [independent check](test_shared.py) settles all three
+with the [candidate service](../../../candidate_laws/level_indexed_repair/README.md),
+reverses the work traversal with fixed receipt priority, compares the
+scalar implementation and checks every saved byte.
 The [full replay](replay.mjs) uses the [three pinned files](../README.md#replay)
 in OPH_LEVEL_REPLAY. It reproduces the saved bytes and runs the controls.
 
-For R1 set OPH_PAID_RELEASE to a directory with the [manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/level-indexed-repair/20261227-lir-v1/manifest.json)
+The [candidate fixtures](../../../candidate_laws/level_indexed_repair/fixtures/README.md)
+provide both ordinary R1 histories for the offline clock tests.
+For the Collider comparison with all three histories, set
+OPH_PAID_RELEASE to a directory with the [manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/level-indexed-repair/20261227-lir-v1/manifest.json)
 as manifest.json and the history files for LIR-01-WHOLE-L0,
 LIR-01-WHOLE-L0-PLACEMENT-12 and LIR-01-WHOLE-L1, using the listed
 file names. The manifest SHA-256 is
