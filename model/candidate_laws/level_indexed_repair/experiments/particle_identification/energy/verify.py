@@ -9,6 +9,7 @@ HERE = Path(__file__).resolve().parent
 READERS = (
     "recoil/read.py",
     "recoil/controls.py",
+    "guide_balance/check.py",
     "flight/check.py",
     "flight/phase_read.py",
     "flight/direction/read.py",
@@ -19,6 +20,7 @@ NATIVE = (
     "recoil/clocks.py",
     "recoil/serial.py",
     "recoil/common.py",
+    "guide_balance/measure.py",
     "flight/measure.py",
     "flight/quadratures.py",
     "flight/direction/forecast.py",

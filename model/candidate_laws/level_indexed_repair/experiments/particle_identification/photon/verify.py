@@ -16,6 +16,9 @@ READERS = (
     ("direction/score.py",),
     ("polarization/score.py",),
     ("capacity/score.py",),
+    ("angular_aperture/read.py",),
+    ("angular_aperture/erasure/read.py",),
+    ("angular_aperture/work/read.py",),
 )
 ACQUISITIONS = (
     ("exchange/pilot.py",),
@@ -31,6 +34,10 @@ ACQUISITIONS = (
     ("polarization/calibrate.py",),
     ("polarization/readout.py",),
     ("capacity/check.py",),
+    ("angular_aperture/acquire.py",),
+    ("angular_aperture/erasure/native.py",),
+    ("angular_aperture/work/acquire.py",),
+    ("angular_aperture/work/cadence.py",),
 )
 
 
