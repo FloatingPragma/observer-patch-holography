@@ -6,13 +6,18 @@
 
 [Stig Norland’s audit](https://github.com/StigNorland/OPH-investigations/blob/1b4acede33b34527b2a3ab08bbf78f1b4af7749d/docs/OPH-AUDIT.md)
 asks what a reduced record can miss. Its tests ran on an earlier law, which the [archive](archived_laws/README.md) keeps.
-On the repair law the [signed pages](candidate_laws/janus/DIRECT.md) keep both reported signs, because the final
+On Janus the [signed pages](candidate_laws/janus/DIRECT.md) keep both reported signs, because the final
 directions alone lose facts.
 
 ## Replay precision
 
-`python -m model` settles the stored runs of the repair law again in exact integer and sign arithmetic and compares
-every book, clock and received seal. No floating-point number enters a record. [Stored runs](candidate_laws/janus/records/results.json)
+`python -m model` replays level-indexed repair on the complete Level 0 and Level 1 spheres.
+It compares every native buffer with the [released records](candidate_laws/level_indexed_repair/fixtures/README.md),
+including Ada’s and Bea’s clocks, and matches the labels in order at both ends of every working contact.
+Use `python -m model --all` to check the history fingerprints of all eleven ordinary runs.
+
+`python -m model janus` replays the four earlier [Janus runs](candidate_laws/janus/records/results.json)
+in exact integer and sign arithmetic and compares every book, clock and received seal.
 
 ## The level 202 sphere
 
@@ -22,14 +27,19 @@ A ≈ 3.52057 × 10⁵³ m² then fixes the vacuum term Λ = 12π/A ≈ 1.070823
 description and a vacuum rate of 55.26745 km/s/Mpc. With the measured matter share 0.3153 the present rate is
 66.7912 km/s/Mpc. The neighbouring levels 201 and 203 double or halve the vacuum rate, so a rough measurement picks the
 level and sharper ones test the value. Compared with the joint ΛCDM fit to the microwave sky and galaxy distances, the
-predicted vacuum density lies 4.28 standard deviations low. No record of the repair law reaches Level 202. [Calculation](cosmology.py) ·
+predicted vacuum density lies 4.28 standard deviations low. The level-indexed repair release covers only a
+[bounded region at Level 202](candidate_laws/level_indexed_repair/fixtures/README.md). [Calculation](cosmology.py) ·
 [Paper](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf)
 
 ## Clocks and what is supplied
 
 No result here uses a global clock. Each clock is a named observer's own count of its records, and a duration needs that
-observer's calibrated clock. A home's version count is its own clock, and the repair law assigns no SI second or cosmic
-epoch. On the repair law the makers supply the screen of 20 or 80 homes with its twelve directions and charts, the
+observer's calibrated clock. In [level-indexed repair](candidate_laws/level_indexed_repair/RULE.md), Ada and Bea
+count their own receipts. The opening supplies the stocks, source positions, starting hands and local priorities.
+The [scorecard](candidate_laws/level_indexed_repair/SCORECARD.md) identifies the open premises.
+
+In Janus a home's version count is its own clock. Neither law assigns an SI second or a cosmic epoch.
+For Janus the makers supply the screen of 20 or 80 homes with its twelve directions and charts, the
 two-column actuator of the twelve-direction response, the weighting of the private reference draw, the random streams
 of the opening, the requests and the reference draws, and the hand of the modular clock, which changes no reply.
 Readers add charts, clock conversions, areas and angular conventions, and each is named where it is used. The

@@ -1,4 +1,4 @@
-"""Settle the public openings and verify their released clocks and histories."""
+"""Replay level-indexed repair and verify the released clocks and histories."""
 
 from argparse import ArgumentParser
 from hashlib import sha256
@@ -17,6 +17,7 @@ else:
     from engine import FIELDS, Settlement, prepare
 
 FIXTURES = Path(__file__).resolve().parent / "fixtures"
+DEFAULT_RUNS = ("LIR-01-WHOLE-L0", "LIR-01-WHOLE-L1")
 
 
 def match_tickets(z):
@@ -46,7 +47,7 @@ def replay(row):
         row["credits"]["ada"],
         row["credits"]["bea"],
     ]
-    if row["run"] in ("LIR-01-WHOLE-L0", "LIR-01-WHOLE-L1"):
+    if row["run"] in DEFAULT_RUNS:
         path = FIXTURES / row["file"]
         assert sha256(path.read_bytes()).hexdigest() == row["fileSHA256"]
         with np.load(path, allow_pickle=False) as expected:
@@ -91,8 +92,8 @@ def mounted(row):
     ]
 
 
-def main():
-    parser = ArgumentParser(description=__doc__)
+def main(argv=None, *, prog=None):
+    parser = ArgumentParser(prog=prog, description=__doc__)
     parser.add_argument(
         "--all",
         action="store_true",
@@ -108,11 +109,16 @@ def main():
         action="store_true",
         help="Run both --all and --mounted",
     )
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     if not __debug__:
         parser.error("Run with assertions enabled")
     data = json.loads((FIXTURES / "release.json").read_bytes())
-    runs = data["runs"] if args.all or args.full else data["runs"][:2]
+    runs = data["runs"]
+    by_id = {row["run"]: row for row in runs}
+    if len(by_id) != len(runs) or not all(name in by_id for name in DEFAULT_RUNS):
+        parser.error("Expected unique run IDs and both whole-sphere Level 0 and Level 1 records")
+    if not (args.all or args.full):
+        runs = [by_id[name] for name in DEFAULT_RUNS]
     for row in runs:
         replay(row)
         print(row["run"], row["payments"], row["history"], flush=True)

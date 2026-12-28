@@ -1,6 +1,8 @@
-"""Replay the reference repair law, run a candidate, or inspect the carrier.
+"""Replay level-indexed repair, run a candidate, or inspect the carrier.
 
-    python -m model                 settle the stored runs of the repair law again
+    python -m model                 check the Level 0 and Level 1 records
+    python -m model --all           check all eleven ordinary release histories
+    python -m model janus           replay the four earlier Janus runs
     python -m model run --list      show candidates with a small-sphere runner
     python -m model run --help      run a named law or trusted Python file
     python -m model carrier         check the fixed carrier
@@ -11,17 +13,17 @@ from __future__ import annotations
 import json
 import sys
 
-COMMANDS = ('carrier', 'cosmology', 'run')
+COMMANDS = ('carrier', 'cosmology', 'run', 'janus')
 
 
 def main(argv=None):
     argv = list(sys.argv[1:] if argv is None else argv)
     command, rest = (argv[0], argv[1:]) if argv[:1] and argv[0] in COMMANDS else (None, argv)
-    if command is None:
-        if rest[:1] in (['-h'], ['--help']):
+    if command in (None, 'janus'):
+        if command is None and rest[:1] in (['-h'], ['--help']):
             print(__doc__)
         from .executable_model import laws
-        return laws.load().run(rest)
+        return laws.load(command or laws.NAME).run(rest)
     if command == 'run':
         from .executable_model import experiment
         return experiment.run(rest)

@@ -12,15 +12,18 @@ The fixed cell and the spheres of the executable model. [Model authors and audit
 | [symmetry.py](symmetry.py) | the sixty rotations of the cell as port permutations, and the incidence of ports, seams and wedges |
 | [spherical_carrier.py](spherical_carrier.py) | the census of the level 202 sphere, 20 × 4²⁰² cells |
 | [refinement.py](refinement.py) | a reader for a supplied L0–L7 refinement at its deposited SHA-256 |
-| [laws.py](laws.py) | loads the law that `python -m model` runs, the [repair law](../candidate_laws/janus/README.md) |
-| [reference.py](reference.py) | settles the stored runs of the repair law again by its own repair under three orders of ready work and compares every book, clock and received seal with the records |
+| [laws.py](laws.py) | selects [level-indexed repair](../candidate_laws/level_indexed_repair/README.md) by default |
+| [reference.py](reference.py) | calls the [release verifier](../candidate_laws/level_indexed_repair/verify.py) to compare clocks, histories and ticket labels |
+| [Janus replay](../candidate_laws/janus/replay.py) | checks the four earlier runs under three orders of ready work |
 
 Port `12 k + j` of a sphere is port `j` of cell `k`, and every cell keeps its 30 seams with the labelling of
 `CELL_SEAMS`. Ports, seams and cells are computational architecture and no physical space: space is how observers
 read their records.
 
 ```sh
-python -m model            # settle the stored runs of the repair law again and compare them with the records
+python -m model            # replay Level 0 and Level 1 of level-indexed repair
+python -m model --all      # check all eleven ordinary release histories
+python -m model janus      # replay the earlier Janus records
 python -m model carrier    # the checks of the fixed carrier
 ```
 

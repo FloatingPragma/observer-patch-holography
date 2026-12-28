@@ -35,9 +35,9 @@ Implement `run(board, *, level, seed, observer)`. The [runner](experiment.py) pr
 
 The runner performs input and output checks. It cannot certify that a custom program executed its stated rule or that its observer could access an exported value. Include a reproducible comparison, ideally one that could distinguish your rule from a simpler one.
 
-## Read the repair law
+## Read earlier candidates
 
-The [standard runner](../candidate_laws/janus/runner.py) of the repair law exports every record of the selected home in registered cell numbering. It accepts levels 0 and 1. The first three records are the home's own replies, each a page `(x, q, y, w)`: the two reported signs, the requested direction and the decision. Every later record is one local version and lists the complete new seals it received, with each author's replies and the receipts it holds. The receipt gives the matching screen home. Match pages at two receivers before comparing clocks. A local version number alone supplies no physical duration.
+The [Janus runner](../candidate_laws/janus/runner.py) exports every record of the selected home in registered cell numbering. It accepts levels 0 and 1. The first three records are the home's own replies, each a page `(x, q, y, w)` giving the two reported signs, the requested direction and the decision. Every later record is one local version and lists the complete new seals it received, with each author's replies and the receipts it holds. The receipt gives the matching screen home. Match pages at two receivers before comparing clocks. A local version number alone supplies no physical duration.
 
 [Folio](../archived_laws/folio/README.md), an archived law, returns one record for each of the selected home's twelve accounts, called tabs. Compare the number of attempts, approvals and payments on each tab. For a clock comparison across 80 homes, run `python -m model run folio --level 1 --seed 20270714 --observer 0`.
 

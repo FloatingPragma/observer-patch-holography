@@ -16,12 +16,13 @@ From the repository root, with Python 3.10 or later and a C11 compiler, settle t
 
 ```sh
 python -m pip install -r requirements.txt
+python -m model
 python -m model.candidate_laws.level_indexed_repair --level 0 --placement 12 --journal Ada
 ```
 
-Run the same command with `--journal Bea` to compare the other observer’s entries. Use `python -m model carrier` to check the wiring.
+`python -m model` checks the [Level 0 and Level 1 records](candidate_laws/level_indexed_repair/fixtures/README.md) against the released histories. Add `--all` to check all eleven ordinary runs. Repeat the journal command with `--journal Bea` to compare the other observer’s entries. Use `python -m model carrier` to check the wiring.
 
-The earlier Janus reference remains available through `python -m model`. Its runner settles the stored 20- and 80-home spheres under three orders of ready work and compares every book, clock and received seal. [Janus](candidate_laws/janus/README.md) · [Replay implementation](executable_model/reference.py)
+Use `python -m model janus` to replay the four stored [Janus](candidate_laws/janus/README.md) runs. The [Janus replay](candidate_laws/janus/replay.py) settles the 20- and 80-home spheres under three orders of ready work and compares every book, clock and received seal.
 
 ## Try a different law
 
@@ -33,7 +34,7 @@ python -m model run model/executable_model/example.py
 
 [Copy the example and change its rule](executable_model/RUN.md). The experiment command returns the selected observer’s records as JSON. It assigns no score.
 
-[Replay precision and clocks](REFERENCE.md#replay-precision) · [Records](candidate_laws/janus/records/results.json)
+[Replay precision and clocks](REFERENCE.md#replay-precision) · [Reference records](candidate_laws/level_indexed_repair/fixtures/release.json) · [Janus records](candidate_laws/janus/records/results.json)
 
 ## Cosmological carrier and calibrated postdictions
 

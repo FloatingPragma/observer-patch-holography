@@ -1,6 +1,6 @@
 ## Row
 
-The premise of the [repair law](../model/candidate_laws/janus/README.md) or the OpenWave row that this pull request addresses, or the issue it answers (#1033 audit, #1078 obstruction search):
+The premise of [level-indexed repair](../model/candidate_laws/level_indexed_repair/README.md) or the OpenWave row that this pull request addresses, or the issue it answers (#1033 audit, #1078 obstruction search):
 
 ## Evidence
 
@@ -26,7 +26,7 @@ Approaches that did not work:
 
 ## Checks
 
-- [ ] `python -m model` settles the stored runs of the repair law again and matches the records
+- [ ] `python -m model` reproduces the Level 0 and Level 1 records of level-indexed repair
 - [ ] `python tools/check_links.py` passes
 - [ ] No outcome is put in by hand, and every calibration has declared provenance
 - [ ] Every status change follows from the evidence above

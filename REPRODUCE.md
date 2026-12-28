@@ -16,9 +16,9 @@ Some records under `model/archived_laws` exceed the traditional 260-character pa
 ```sh
 python -m model.candidate_laws.level_indexed_repair --level 0                                # settle the smallest sphere under the repair law
 python -m model.candidate_laws.level_indexed_repair --level 0 --placement 12 --journal Ada   # Ada's book as JSON lines
-python -B -m model.candidate_laws.level_indexed_repair.verify                                # replay two released runs buffer by buffer
+python -m model                                                                              # replay the Level 0 and Level 1 records
 python -m pytest -q model/candidate_laws/level_indexed_repair                                # the tests of the repair law
-python -m model                                                                              # replay the earlier reference law
+python -m model janus                                                                        # replay the four earlier Janus runs
 python -m model cosmology                                                                    # the values that follow from 202 splits
 ```
 
@@ -33,7 +33,9 @@ on both sides of every working contact to match. The
 [law's page](model/candidate_laws/level_indexed_repair/README.md) explains the rule and how to settle
 larger spheres and the region of the level 202 sphere, and its
 [scorecard](model/candidate_laws/level_indexed_repair/SCORECARD.md) says which theorem premises those
-readings discharge. `python -m model` settles the four stored runs of the
+readings discharge. Use `python -m model --all` to check all eleven ordinary release histories.
+
+`python -m model janus` settles the four stored runs of the
 [earlier reference law](model/candidate_laws/janus/README.md) again, in three orders of ready work,
 and compares every book, clock and seal with its
 [stored records](model/candidate_laws/janus/records/results.json).

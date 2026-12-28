@@ -10,6 +10,43 @@ from .engine import FIELDS
 from .verify import FIXTURES, replay, scalar_and_ports
 
 
+def test_default_model_replays_the_two_released_histories(capsys):
+    from model import __main__ as cli
+
+    assert cli.main([]) == 0
+    output = capsys.readouterr().out
+    rows = json.loads((FIXTURES / "release.json").read_text())["runs"]
+    released = [r for r in rows if r["run"] in ("LIR-01-WHOLE-L0", "LIR-01-WHOLE-L1")]
+    assert output.count("LIR-01-") == len(released) == 2
+    for row in released:
+        assert f"{row['run']} {row['payments']} {row['history']}" in output
+
+
+def test_default_model_rejects_a_changed_history(monkeypatch, tmp_path, capsys):
+    from model import __main__ as cli
+    from . import verify
+
+    data = json.loads((FIXTURES / "release.json").read_text())
+    row = next(r for r in data["runs"] if r["run"] == "LIR-01-WHOLE-L0")
+    row["history"] = "0" * 64
+    (tmp_path / "release.json").write_text(json.dumps(data))
+    monkeypatch.setattr(verify, "FIXTURES", tmp_path)
+    with pytest.raises(AssertionError):
+        cli.main([])
+    assert "matched the released records" not in capsys.readouterr().out
+
+
+def test_model_requires_both_default_runs(monkeypatch, tmp_path):
+    from model import __main__ as cli
+    from . import verify
+
+    (tmp_path / "release.json").write_text('{"runs": []}')
+    monkeypatch.setattr(verify, "FIXTURES", tmp_path)
+    with pytest.raises(SystemExit) as error:
+        cli.main([])
+    assert error.value.code == 2
+
+
 def test_release_and_scalar_receipts():
     rows = json.loads((FIXTURES / "release.json").read_text())["runs"]
     for row in rows[:2]:
