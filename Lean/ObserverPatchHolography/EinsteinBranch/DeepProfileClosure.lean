@@ -15,15 +15,16 @@ that profile from two atomic premises.
   anomalous mass by the same factor) and quadrature composition in the
   baryonic source (`quadratureClosed`: per-source collar defects are
   independent, variances add, so anomalous amplitudes add in quadrature),
-  together with the regularity premises `nonneg`, `monoMass`, `nondeg`.
+  together with nonnegative amplitude (`nonneg`) and a positive witness (`nondeg`).
 * `linear_on_pos_of_additive_monotone` is a self-contained Cauchy lemma: a
   function additive and monotone on the positive reals is linear there,
   with a nonnegative slope.
 * `deepProfile_characterization`: every `DeepRegimeLaw` carries a unique
   constant `a0 > 0` with `M Mb r = r * sqrt(Mb * a0 / G)` for all positive
   `Mb` and `r`.  The committed profile is forced by the two atomic premises
-  together with the stated regularity premises; `monoMass` is load-bearing
-  in the Cauchy step and `nonneg`/`nondeg` in the square-root extraction.
+  together with the stated sign and nondegeneracy premises. Quadrature
+  makes the squared amplitude monotone in mass, as the increment is a square.
+  Nonnegativity selects the positive root and a positive witness fixes a positive slope.
 * Bridge theorems transfer `deep_radial_acceleration`,
   `circularSpeedSq_const` and `baryonic_tully_fisher` from `DeepProfile` to
   any `DeepRegimeLaw` (`law_deep_radial_acceleration`,
@@ -63,9 +64,8 @@ noncomputable section
 within radius `r` around a baryonic source of mass `Mb`.  The two atomic
 premises are `scaleCovariant` (no retained length scale in the deep regime)
 and `quadratureClosed` (independent per-source collar defects compose in
-variance, so amplitudes add in quadrature).  `nonneg`, `monoMass` and
-`nondeg` are regularity premises: an enclosed mass is nonnegative, does not
-decrease with the source, and is somewhere nonzero. -/
+variance, so amplitudes add in quadrature). The enclosed anomalous
+mass is nonnegative and somewhere positive. -/
 structure DeepRegimeLaw where
   G : ℝ
   G_pos : 0 < G
@@ -75,10 +75,31 @@ structure DeepRegimeLaw where
     M Mb (lam * r) = lam * M Mb r
   quadratureClosed : ∀ m1 m2 r : ℝ, 0 < m1 → 0 < m2 → 0 < r →
     M (m1 + m2) r ^ 2 = M m1 r ^ 2 + M m2 r ^ 2
-  monoMass : ∀ m1 m2 r : ℝ, 0 < m1 → m1 ≤ m2 → 0 < r → M m1 r ≤ M m2 r
   nondeg : ∃ m r : ℝ, 0 < m ∧ 0 < r ∧ 0 < M m r
 
 /-! ## A Cauchy lemma on the positive reals -/
+
+/-- Increasing the input of a positive-domain additive function adds
+the value on the difference. Nonnegative values therefore imply monotonicity. -/
+theorem monotone_on_pos_of_additive_nonneg (f : ℝ → ℝ)
+    (hadd : ∀ x y : ℝ, 0 < x → 0 < y → f (x + y) = f x + f y)
+    (hnonneg : ∀ x : ℝ, 0 < x → 0 ≤ f x)
+    (x y : ℝ) (hx : 0 < x) (hxy : x ≤ y) : f x ≤ f y := by
+  rcases hxy.eq_or_lt with rfl | hlt
+  · exact le_rfl
+  · have hd := sub_pos.mpr hlt
+    have h := hadd x (y - x) hx hd
+    rw [show x + (y - x) = y by ring] at h
+    linarith [hnonneg (y - x) hd]
+
+/-- At a fixed positive radius, quadrature makes the squared amplitude
+monotone in the source. Nonnegative amplitudes preserve that ordering. -/
+theorem DeepRegimeLaw.monoMass (L : DeepRegimeLaw) (m1 m2 r : ℝ)
+    (h1 : 0 < m1) (h12 : m1 ≤ m2) (hr : 0 < r) : L.M m1 r ≤ L.M m2 r := by
+  apply (sq_le_sq₀ (L.nonneg m1 r h1 hr) (L.nonneg m2 r (lt_of_lt_of_le h1 h12) hr)).mp
+  exact monotone_on_pos_of_additive_nonneg (fun m => L.M m r ^ 2)
+    (fun x y hx hy => L.quadratureClosed x y r hx hy hr)
+    (fun m _ => sq_nonneg (L.M m r)) m1 m2 h1 h12
 
 /-- A function additive and monotone on the positive reals is linear there,
 with a nonnegative slope.  Self-contained Cauchy argument: additivity gives
@@ -196,12 +217,7 @@ theorem deepProfile_characterization (L : DeepRegimeLaw) :
   have hgadd : ∀ x y : ℝ, 0 < x → 0 < y →
       L.M (x + y) 1 ^ 2 = L.M x 1 ^ 2 + L.M y 1 ^ 2 := fun x y hx hy =>
     L.quadratureClosed x y 1 hx hy one_pos
-  have hgmono : ∀ x y : ℝ, 0 < x → x ≤ y → L.M x 1 ^ 2 ≤ L.M y 1 ^ 2 := by
-    intro x y hx hxy
-    have h1 : 0 ≤ L.M x 1 := L.nonneg x 1 hx one_pos
-    have h2 : L.M x 1 ≤ L.M y 1 := L.monoMass x y 1 hx hxy one_pos
-    rw [pow_two, pow_two]
-    exact mul_self_le_mul_self h1 h2
+  have hgmono := monotone_on_pos_of_additive_nonneg _ hgadd (fun m _ => sq_nonneg (L.M m 1))
   obtain ⟨lam, hlam0, hglin0⟩ :=
     linear_on_pos_of_additive_monotone (fun m => L.M m 1 ^ 2) hgadd hgmono
   have hglin : ∀ x : ℝ, 0 < x → L.M x 1 ^ 2 = lam * x := fun x hx =>
@@ -490,8 +506,6 @@ def unitLaw : DeepRegimeLaw where
     have e2 : Real.sqrt m2 ^ 2 = m2 := Real.sq_sqrt h2.le
     rw [mul_pow, mul_pow, mul_pow, e0, e1, e2]
     ring
-  monoMass := fun m1 m2 r hm1 hm12 hr =>
-    mul_le_mul_of_nonneg_left (Real.sqrt_le_sqrt hm12) hr.le
   nondeg := ⟨1, 1, one_pos, one_pos, by norm_num [Real.sqrt_one]⟩
 
 /-- The inhabitant realizes the characterization with `a0 = 1`. -/
@@ -504,6 +518,8 @@ theorem unitLaw_char :
 
 /-! ## Per-theorem axiom audit -/
 
+#print axioms monotone_on_pos_of_additive_nonneg
+#print axioms DeepRegimeLaw.monoMass
 #print axioms linear_on_pos_of_additive_monotone
 #print axioms deepProfile_characterization
 #print axioms toDeepProfile_enclosedMass

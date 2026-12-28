@@ -12,10 +12,9 @@ dictionary for the acceleration constant.
 * `PerCutCollarModel` packages Newton's constant `G`, a cut linear
   density `n` (settled codimension-one cuts per unit radius around a
   point source, so `n * r` cuts are nested within radius `r`), and a
-  per-cut defect variance function `V` with four premises: variances of
+  per-cut defect variance function `V` with three premises: variances of
   independent per-source collar defects add (`V_additive`), the variance
-  does not decrease with the source (`V_mono`), it is nonnegative on
-  positive sources (`V_nonneg`), and it is somewhere nonzero
+  is nonnegative on positive sources (`V_nonneg`), and it is somewhere nonzero
   (`V_nondeg`).  The per-cut anomalous amplitude is
   `cutAmplitude Mb = sqrt (V Mb)` and the induced enclosed mass is
   `inducedM Mb r = n * r * cutAmplitude Mb`: each of the nested cuts
@@ -30,8 +29,7 @@ dictionary for the acceleration constant.
   identity `inducedM Mb r ^ 2 = (n * r) ^ 2 * V Mb` (`inducedM_sq`):
   squared induced masses are variances up to the fixed factor
   `(n * r) ^ 2`, and variances add.  Scale covariance holds by
-  construction, and the remaining premises follow from `V_mono`,
-  `V_nonneg`, `V_nondeg`.
+  construction, and the remaining premises follow from `V_nonneg` and `V_nondeg`.
 * `perCut_a0_dictionary` and `perCut_a0_unique`: for a model with
   variance slope `c`, the induced law realizes the committed profile with
   constant `a0 = G * n ^ 2 * c` exactly, and by
@@ -69,8 +67,7 @@ density: the number of settled codimension-one collar cuts per unit
 radius, so `n * r` cuts are nested within radius `r`.  `V m` is the
 variance of the collar defect contributed by an independent source of
 mass `m`.  The premises: variances of independent per-source defects add
-(`V_additive`), the variance does not decrease with the source
-(`V_mono`), it is nonnegative on positive sources (`V_nonneg`), and it
+(`V_additive`), it is nonnegative on positive sources (`V_nonneg`), and it
 is somewhere nonzero (`V_nondeg`). -/
 structure PerCutCollarModel where
   G : ℝ
@@ -79,9 +76,14 @@ structure PerCutCollarModel where
   n_pos : 0 < n
   V : ℝ → ℝ
   V_additive : ∀ m1 m2 : ℝ, 0 < m1 → 0 < m2 → V (m1 + m2) = V m1 + V m2
-  V_mono : ∀ m1 m2 : ℝ, 0 < m1 → m1 ≤ m2 → V m1 ≤ V m2
   V_nonneg : ∀ m : ℝ, 0 < m → 0 ≤ V m
   V_nondeg : ∃ m : ℝ, 0 < m ∧ 0 < V m
+
+/-- Adding an independent positive source increases the variance by a
+nonnegative amount. -/
+theorem PerCutCollarModel.V_mono (P : PerCutCollarModel) :
+    ∀ m1 m2 : ℝ, 0 < m1 → m1 ≤ m2 → P.V m1 ≤ P.V m2 :=
+  monotone_on_pos_of_additive_nonneg P.V P.V_additive P.V_nonneg
 
 /-- Per-cut anomalous amplitude: the standard deviation of the collar
 defect sourced by a baryonic mass `Mb`. -/
@@ -147,11 +149,6 @@ def perCutLaw (P : PerCutCollarModel) : DeepRegimeLaw where
     rw [inducedM_sq P (m1 + m2) r (by linarith), inducedM_sq P m1 r h1,
       inducedM_sq P m2 r h2, P.V_additive m1 m2 h1 h2]
     ring
-  monoMass := fun m1 m2 r hm1 hm12 hr => by
-    unfold inducedM cutAmplitude
-    exact mul_le_mul_of_nonneg_left
-      (Real.sqrt_le_sqrt (P.V_mono m1 m2 hm1 hm12))
-      (mul_nonneg P.n_pos.le hr.le)
   nondeg := by
     obtain ⟨m0, hm0, hVm0⟩ := P.V_nondeg
     exact ⟨m0, 1, hm0, one_pos, by
@@ -222,10 +219,6 @@ def thinCutModel : PerCutCollarModel where
     intro m1 m2 _ _
     show 4 * (m1 + m2) = 4 * m1 + 4 * m2
     ring
-  V_mono := by
-    intro m1 m2 _ h12
-    show 4 * m1 ≤ 4 * m2
-    linarith
   V_nonneg := by
     intro m hm
     show 0 ≤ 4 * m
@@ -240,7 +233,6 @@ def denseCutModel : PerCutCollarModel where
   n_pos := two_pos
   V := fun m => m
   V_additive := fun _ _ _ _ => rfl
-  V_mono := fun _ _ _ h => h
   V_nonneg := fun _ hm => hm.le
   V_nondeg := ⟨1, one_pos, one_pos⟩
 
@@ -286,7 +278,6 @@ def unitCollarModel : PerCutCollarModel where
   n_pos := one_pos
   V := fun m => m
   V_additive := fun _ _ _ _ => rfl
-  V_mono := fun _ _ _ h => h
   V_nonneg := fun _ hm => hm.le
   V_nondeg := ⟨1, one_pos, one_pos⟩
 
@@ -310,6 +301,7 @@ theorem unitCollarModel_dictionary :
 
 /-! ## Per-theorem axiom audit -/
 
+#print axioms PerCutCollarModel.V_mono
 #print axioms inducedM_sq
 #print axioms varianceSlope
 #print axioms perCut_isDeepRegimeLaw

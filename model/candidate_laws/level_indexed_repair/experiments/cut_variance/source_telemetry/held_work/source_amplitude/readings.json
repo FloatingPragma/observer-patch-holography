@@ -1,0 +1,245 @@
+{
+  "1499": {
+    "arms": [
+      {
+        "mask": 0,
+        "boundaryOut": 18,
+        "boundaryIn": 16,
+        "sourceAnswers": [
+          1,
+          1
+        ],
+        "reportAt0": [
+          3924,
+          1947
+        ],
+        "tasksAt22": 2
+      },
+      {
+        "mask": 4,
+        "boundaryOut": 12,
+        "boundaryIn": 11,
+        "sourceAnswers": [
+          0,
+          1
+        ],
+        "reportAt0": [
+          3863,
+          1926
+        ],
+        "tasksAt22": 2
+      },
+      {
+        "mask": 8,
+        "boundaryOut": 17,
+        "boundaryIn": 16,
+        "sourceAnswers": [
+          1,
+          0
+        ],
+        "reportAt0": [
+          3936,
+          1951
+        ],
+        "tasksAt22": 1
+      },
+      {
+        "mask": 12,
+        "boundaryOut": 13,
+        "boundaryIn": 13,
+        "sourceAnswers": [
+          0,
+          0
+        ],
+        "reportAt0": [
+          3863,
+          1926
+        ],
+        "tasksAt22": 2
+      }
+    ],
+    "meanTasksAtP0HalfTenth": [
+      "3/2",
+      "7/4",
+      "159/100"
+    ],
+    "normalizedTaskAtTenth": "9/25",
+    "normalizedRmsAtTenth": "3/5",
+    "equalArmPair": {
+      "sourceVariance": "1/2",
+      "taskVariance": "3/16",
+      "covariance": "0",
+      "sumVariance": "11/16",
+      "bothOne": "1/4",
+      "marginalProduct": "1/8"
+    },
+    "equalPairControls": {
+      "0/8": {
+        "sourceVariance": "1/4",
+        "taskVariance": "1/4",
+        "covariance": "1/4",
+        "sumVariance": "1",
+        "bothOne": "1/2",
+        "marginalProduct": "1/4"
+      },
+      "8/12": {
+        "sourceVariance": "1/4",
+        "taskVariance": "1/4",
+        "covariance": "-1/4",
+        "sumVariance": "0",
+        "bothOne": "1/2",
+        "marginalProduct": "1/4"
+      }
+    }
+  },
+  "1500": {
+    "arms": [
+      {
+        "mask": 0,
+        "boundaryOut": 23,
+        "boundaryIn": 21,
+        "sourceAnswers": [
+          1,
+          1
+        ],
+        "reportAt0": [
+          3945,
+          1955
+        ],
+        "tasksAt22": 1
+      },
+      {
+        "mask": 4,
+        "boundaryOut": 22,
+        "boundaryIn": 21,
+        "sourceAnswers": [
+          0,
+          1
+        ],
+        "reportAt0": [
+          3945,
+          1955
+        ],
+        "tasksAt22": 1
+      },
+      {
+        "mask": 8,
+        "boundaryOut": 22,
+        "boundaryIn": 21,
+        "sourceAnswers": [
+          1,
+          0
+        ],
+        "reportAt0": [
+          3941,
+          1954
+        ],
+        "tasksAt22": 2
+      },
+      {
+        "mask": 12,
+        "boundaryOut": 21,
+        "boundaryIn": 21,
+        "sourceAnswers": [
+          0,
+          0
+        ],
+        "reportAt0": [
+          3941,
+          1954
+        ],
+        "tasksAt22": 2
+      }
+    ],
+    "meanTasksAtP0HalfTenth": [
+      "3/2",
+      "3/2",
+      "3/2"
+    ],
+    "normalizedTaskAtTenth": null,
+    "normalizedRmsAtTenth": "3/5",
+    "equalArmPair": {
+      "sourceVariance": "1/2",
+      "taskVariance": "1/4",
+      "covariance": "-1/4",
+      "sumVariance": "1/4",
+      "bothOne": "1/4",
+      "marginalProduct": "1/4"
+    }
+  },
+  "1501": {
+    "arms": [
+      {
+        "mask": 0,
+        "boundaryOut": 8,
+        "boundaryIn": 6,
+        "sourceAnswers": [
+          1,
+          1
+        ],
+        "reportAt0": [
+          3879,
+          1932
+        ],
+        "tasksAt22": 2
+      },
+      {
+        "mask": 4,
+        "boundaryOut": 6,
+        "boundaryIn": 5,
+        "sourceAnswers": [
+          0,
+          1
+        ],
+        "reportAt0": [
+          3879,
+          1932
+        ],
+        "tasksAt22": 2
+      },
+      {
+        "mask": 8,
+        "boundaryOut": 8,
+        "boundaryIn": 7,
+        "sourceAnswers": [
+          1,
+          0
+        ],
+        "reportAt0": [
+          3897,
+          1938
+        ],
+        "tasksAt22": 2
+      },
+      {
+        "mask": 12,
+        "boundaryOut": 7,
+        "boundaryIn": 7,
+        "sourceAnswers": [
+          0,
+          0
+        ],
+        "reportAt0": [
+          3897,
+          1938
+        ],
+        "tasksAt22": 2
+      }
+    ],
+    "meanTasksAtP0HalfTenth": [
+      "2",
+      "2",
+      "2"
+    ],
+    "normalizedTaskAtTenth": null,
+    "normalizedRmsAtTenth": "3/5",
+    "equalArmPair": {
+      "sourceVariance": "1/2",
+      "taskVariance": "0",
+      "covariance": "0",
+      "sumVariance": "1/2",
+      "bothOne": "0",
+      "marginalProduct": "0"
+    }
+  }
+}
