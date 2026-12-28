@@ -1,0 +1,92 @@
+{
+  "id": "reference-sign",
+  "title": "Do two dark source pairs predict the third pair?",
+  "rows": [
+    "OW-12",
+    "OW-14"
+  ],
+  "preparation": "Complete Level 0. Sources 3, 11 and 5 each issue one funded transfer when enabled. Enroll four fixed door preparations with equal weight.",
+  "scope": "A held control for interpreting a signed count contrast as an elastic electric response. The source identities and the electric calibration remain open.",
+  "frames": [
+    {
+      "label": "Calibrate the receiver",
+      "substrate": "Leave all sources off. For the direct control alone, point the mixer toward receiver 11.",
+      "observer": "Receiver 11 and its two marker stations 14 and 18",
+      "clock": "Through setting, opening credit 1, closing credit 3 at receiver 11.",
+      "reading": "Receiver 11 reads the payment from 0 between its two independent markers.",
+      "values": [
+        {
+          "label": "Blank hits",
+          "value": "0/4"
+        },
+        {
+          "label": "Direct hits",
+          "value": "4/4"
+        }
+      ]
+    },
+    {
+      "label": "Open the sources separately",
+      "substrate": "Test the reference R, standard E and target T in turn. Keep the receiver and its markers fixed.",
+      "observer": "Receiver 11 and its two marker stations 14 and 18",
+      "clock": "Through setting, opening credit 1, closing credit 3 at receiver 11.",
+      "reading": "Every source gives one hit across the same four preparations.",
+      "values": [
+        {
+          "label": "R alone",
+          "value": "1/4"
+        },
+        {
+          "label": "E alone",
+          "value": "1/4"
+        },
+        {
+          "label": "T alone",
+          "value": "1/4"
+        }
+      ]
+    },
+    {
+      "label": "Calibrate two source pairs",
+      "substrate": "Open the reference with E, then with T.",
+      "observer": "Receiver 11 and its two marker stations 14 and 18",
+      "clock": "Through setting, opening credit 2, closing credit 3 at receiver 11.",
+      "reading": "Both pairs are dark. If amplitudes add at a common detector, both partners cancel the same reference. Together they must give four times the reference yield.",
+      "values": [
+        {
+          "label": "R + E",
+          "value": "0/4"
+        },
+        {
+          "label": "R + T",
+          "value": "0/4"
+        },
+        {
+          "label": "Predicted E + T",
+          "value": "4/4"
+        }
+      ]
+    },
+    {
+      "label": "Uncover the held pair",
+      "substrate": "Open E and T together. Repeat with reverse source order and reverse intake priority.",
+      "observer": "Receiver 11 and its two marker stations 14 and 18",
+      "clock": "Through setting, opening credit 2, closing credit 3 at receiver 11.",
+      "reading": "Receiver 11 counts zero. On the through setting an earlier payment reached 11 before the opening mark. The independently funded payment went out through another door.",
+      "values": [
+        {
+          "label": "Measured E + T",
+          "value": "0/4"
+        },
+        {
+          "label": "Priority and order combinations",
+          "value": "4"
+        },
+        {
+          "label": "Bilateral tickets checked",
+          "value": "672"
+        }
+      ]
+    }
+  ]
+}

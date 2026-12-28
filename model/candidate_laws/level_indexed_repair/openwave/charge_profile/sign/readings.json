@@ -1,0 +1,120 @@
+{
+  "groups": {
+    "ascending/forward": {
+      "additiveAmplitudePredictionET": "1",
+      "exposuresPerDose": 4,
+      "hits": {
+        "E": 1,
+        "ET": 0,
+        "R": 1,
+        "RE": 0,
+        "RET": 0,
+        "RT": 0,
+        "T": 1,
+        "blank": 0,
+        "direct": 4
+      },
+      "measuredET": "0"
+    },
+    "ascending/reverse": {
+      "additiveAmplitudePredictionET": "1",
+      "exposuresPerDose": 4,
+      "hits": {
+        "E": 1,
+        "ET": 0,
+        "R": 1,
+        "RE": 0,
+        "RET": 0,
+        "RT": 0,
+        "T": 1,
+        "blank": 0,
+        "direct": 4
+      },
+      "measuredET": "0"
+    },
+    "descending/forward": {
+      "additiveAmplitudePredictionET": "1",
+      "exposuresPerDose": 4,
+      "hits": {
+        "E": 1,
+        "ET": 0,
+        "R": 1,
+        "RE": 0,
+        "RET": 0,
+        "RT": 0,
+        "T": 1,
+        "blank": 0,
+        "direct": 4
+      },
+      "measuredET": "0"
+    },
+    "descending/reverse": {
+      "additiveAmplitudePredictionET": "1",
+      "exposuresPerDose": 4,
+      "hits": {
+        "E": 1,
+        "ET": 0,
+        "R": 1,
+        "RE": 0,
+        "RET": 0,
+        "RT": 0,
+        "T": 1,
+        "blank": 0,
+        "direct": 4
+      },
+      "measuredET": "0"
+    }
+  },
+  "throughReceiver11": {
+    "E": {
+      "hits": 1,
+      "startCredit": 1,
+      "stopCredit": 3
+    },
+    "ET": {
+      "hits": 0,
+      "startCredit": 2,
+      "stopCredit": 3
+    },
+    "R": {
+      "hits": 1,
+      "startCredit": 1,
+      "stopCredit": 3
+    },
+    "RE": {
+      "hits": 0,
+      "startCredit": 2,
+      "stopCredit": 3
+    },
+    "RET": {
+      "hits": 0,
+      "startCredit": 2,
+      "stopCredit": 3
+    },
+    "RT": {
+      "hits": 0,
+      "startCredit": 2,
+      "stopCredit": 3
+    },
+    "T": {
+      "hits": 1,
+      "startCredit": 1,
+      "stopCredit": 3
+    },
+    "blank": {
+      "hits": 0,
+      "startCredit": 1,
+      "stopCredit": 2
+    },
+    "direct": {
+      "hits": 1,
+      "startCredit": 1,
+      "stopCredit": 3
+    }
+  },
+  "totals": {
+    "exposures": 144,
+    "mixerAdmissions": 48,
+    "tickets": 672
+  }
+}

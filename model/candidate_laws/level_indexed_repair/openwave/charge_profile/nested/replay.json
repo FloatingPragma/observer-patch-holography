@@ -1,0 +1,128 @@
+{
+  "id": "nested-charge",
+  "title": "Where does the compensating signed reading go?",
+  "rows": [
+    "OW-14",
+    "OW-20"
+  ],
+  "preparation": "Complete Level 0, seed 1879. Measure the holdings and first paid doors of 38 observers before and after a one-unit exposure.",
+  "scope": "A ternary inventory and an addressed probe on the same cuts. The sign of an electric response and a neutron identification remain open.",
+  "frames": [
+    {
+      "label": "Charge the empty centre directly",
+      "substrate": "Grant one unit to 8.",
+      "observer": "Observer 8, neighbours 5, 25 and 7, and the exterior catchers",
+      "clock": "8's exposure credits: 0 to 0. Each independent probe pays its neighbour once before the catcher receives one credit.",
+      "reading": "The centre gains one measured unit and the shell keeps its opening reading.",
+      "values": [
+        {
+          "label": "Change at observer 8",
+          "value": "1"
+        },
+        {
+          "label": "Changes at 5, 25 and 7",
+          "value": "[0, 0, 0]"
+        },
+        {
+          "label": "Enclosed ternary change",
+          "value": "1"
+        },
+        {
+          "label": "Opening probe catchers",
+          "value": "[8, 8, 8]"
+        },
+        {
+          "label": "Final probe catchers",
+          "value": "[8, 8, 8]"
+        }
+      ]
+    },
+    {
+      "label": "Let observer 5 pay observer 8",
+      "substrate": "Grant the same unit to 5 and allow free repair.",
+      "observer": "Observer 8, neighbours 5, 25 and 7, and the exterior catchers",
+      "clock": "8's exposure credits: 0 to 1. Each independent probe pays its neighbour once before the catcher receives one credit.",
+      "reading": "The core and shell changes cancel. The probe through 5 reaches exterior observer 0.",
+      "values": [
+        {
+          "label": "Change at observer 8",
+          "value": "1"
+        },
+        {
+          "label": "Changes at 5, 25 and 7",
+          "value": "[-1, 0, 0]"
+        },
+        {
+          "label": "Enclosed ternary change",
+          "value": "0"
+        },
+        {
+          "label": "Opening probe catchers",
+          "value": "[8, 8, 8]"
+        },
+        {
+          "label": "Final probe catchers",
+          "value": "[0, 8, 8]"
+        }
+      ]
+    },
+    {
+      "label": "Move the payment to observer 25",
+      "substrate": "Return to the same opening and fund 25.",
+      "observer": "Observer 8, neighbours 5, 25 and 7, and the exterior catchers",
+      "clock": "8's exposure credits: 0 to 1. Each independent probe pays its neighbour once before the catcher receives one credit.",
+      "reading": "The compensating change moves to 25. The probe through 25 reaches observer 26.",
+      "values": [
+        {
+          "label": "Change at observer 8",
+          "value": "1"
+        },
+        {
+          "label": "Changes at 5, 25 and 7",
+          "value": "[0, -1, 0]"
+        },
+        {
+          "label": "Enclosed ternary change",
+          "value": "0"
+        },
+        {
+          "label": "Opening probe catchers",
+          "value": "[8, 8, 8]"
+        },
+        {
+          "label": "Final probe catchers",
+          "value": "[8, 26, 8]"
+        }
+      ]
+    },
+    {
+      "label": "Ask what the future probe can distinguish",
+      "substrate": "Start with 5 already turned one door ahead. Grant one unit directly to 8.",
+      "observer": "Observer 8, neighbours 5, 25 and 7, and the exterior catchers",
+      "clock": "8's exposure credits: 0 to 0. Each independent probe pays its neighbour once before the catcher receives one credit.",
+      "reading": "Every post-exposure assay and probe word matches the 5-to-8 exposure. The opening probe and the exposure receipt distinguish their histories.",
+      "values": [
+        {
+          "label": "Change at observer 8",
+          "value": "1"
+        },
+        {
+          "label": "Changes at 5, 25 and 7",
+          "value": "[0, 0, 0]"
+        },
+        {
+          "label": "Enclosed ternary change",
+          "value": "1"
+        },
+        {
+          "label": "Opening probe catchers",
+          "value": "[0, 8, 8]"
+        },
+        {
+          "label": "Final probe catchers",
+          "value": "[0, 8, 8]"
+        }
+      ]
+    }
+  ]
+}
