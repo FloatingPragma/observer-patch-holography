@@ -1,0 +1,531 @@
+{
+  "geometry": {
+    "arc": [
+      1841,
+      1846,
+      1843,
+      332,
+      335,
+      328
+    ],
+    "beam": [
+      1806,
+      1801,
+      1888,
+      1841
+    ],
+    "pilot": [
+      306,
+      311,
+      304,
+      353,
+      264,
+      271,
+      266,
+      283,
+      276,
+      371,
+      374,
+      369
+    ]
+  },
+  "settings": 32,
+  "representative": {
+    "0/other/0/1": {
+      "primingTicket": {
+        "payer": 335,
+        "recipient": 328,
+        "incoming": true,
+        "ticket": [
+          335,
+          2,
+          1
+        ],
+        "entry": 1,
+        "credit": 1,
+        "mask": 0
+      },
+      "beamTransfers": 5,
+      "apertureReceipts": [
+        {
+          "payer": 328,
+          "recipient": 369,
+          "incoming": true,
+          "ticket": [
+            328,
+            0,
+            1
+          ],
+          "entry": 1,
+          "credit": 1,
+          "mask": 0
+        }
+      ],
+      "terminalBook": []
+    },
+    "0/other/11/1": {
+      "primingTicket": {
+        "payer": 335,
+        "recipient": 328,
+        "incoming": true,
+        "ticket": [
+          335,
+          2,
+          1
+        ],
+        "entry": 1,
+        "credit": 1,
+        "mask": 0
+      },
+      "beamTransfers": 5,
+      "apertureReceipts": [
+        {
+          "payer": 328,
+          "recipient": 369,
+          "incoming": true,
+          "ticket": [
+            328,
+            0,
+            1
+          ],
+          "entry": 1,
+          "credit": 1,
+          "mask": 0
+        },
+        {
+          "payer": 374,
+          "recipient": 369,
+          "incoming": true,
+          "ticket": [
+            374,
+            2,
+            1
+          ],
+          "entry": 2,
+          "credit": 2,
+          "mask": 0
+        }
+      ],
+      "terminalBook": [
+        {
+          "payer": 369,
+          "recipient": 272,
+          "incoming": true,
+          "ticket": [
+            369,
+            0,
+            1
+          ],
+          "entry": 1,
+          "credit": 1,
+          "mask": 0
+        },
+        {
+          "payer": 272,
+          "recipient": 279,
+          "incoming": false,
+          "ticket": [
+            272,
+            1,
+            1
+          ],
+          "entry": 2,
+          "credit": 1,
+          "mask": 0
+        }
+      ]
+    },
+    "0/other/3/1": {
+      "primingTicket": {
+        "payer": 335,
+        "recipient": 328,
+        "incoming": true,
+        "ticket": [
+          335,
+          2,
+          1
+        ],
+        "entry": 1,
+        "credit": 1,
+        "mask": 0
+      },
+      "beamTransfers": 5,
+      "apertureReceipts": [
+        {
+          "payer": 374,
+          "recipient": 369,
+          "incoming": true,
+          "ticket": [
+            374,
+            2,
+            1
+          ],
+          "entry": 1,
+          "credit": 1,
+          "mask": 0
+        },
+        {
+          "payer": 328,
+          "recipient": 369,
+          "incoming": true,
+          "ticket": [
+            328,
+            0,
+            1
+          ],
+          "entry": 2,
+          "credit": 2,
+          "mask": 0
+        }
+      ],
+      "terminalBook": [
+        {
+          "payer": 369,
+          "recipient": 272,
+          "incoming": true,
+          "ticket": [
+            369,
+            0,
+            1
+          ],
+          "entry": 1,
+          "credit": 1,
+          "mask": 0
+        },
+        {
+          "payer": 272,
+          "recipient": 279,
+          "incoming": false,
+          "ticket": [
+            272,
+            1,
+            1
+          ],
+          "entry": 2,
+          "credit": 1,
+          "mask": 0
+        }
+      ]
+    },
+    "0/other/7/1": {
+      "primingTicket": {
+        "payer": 335,
+        "recipient": 328,
+        "incoming": true,
+        "ticket": [
+          335,
+          2,
+          1
+        ],
+        "entry": 1,
+        "credit": 1,
+        "mask": 0
+      },
+      "beamTransfers": 5,
+      "apertureReceipts": [
+        {
+          "payer": 328,
+          "recipient": 369,
+          "incoming": true,
+          "ticket": [
+            328,
+            0,
+            1
+          ],
+          "entry": 1,
+          "credit": 1,
+          "mask": 0
+        },
+        {
+          "payer": 374,
+          "recipient": 369,
+          "incoming": true,
+          "ticket": [
+            374,
+            2,
+            1
+          ],
+          "entry": 2,
+          "credit": 2,
+          "mask": 0
+        }
+      ],
+      "terminalBook": [
+        {
+          "payer": 369,
+          "recipient": 272,
+          "incoming": true,
+          "ticket": [
+            369,
+            0,
+            1
+          ],
+          "entry": 1,
+          "credit": 1,
+          "mask": 0
+        },
+        {
+          "payer": 272,
+          "recipient": 279,
+          "incoming": false,
+          "ticket": [
+            272,
+            1,
+            1
+          ],
+          "entry": 2,
+          "credit": 1,
+          "mask": 0
+        }
+      ]
+    },
+    "0/switch/0/1": {
+      "primingTicket": {
+        "payer": 1841,
+        "recipient": 328,
+        "incoming": true,
+        "ticket": [
+          1841,
+          0,
+          1
+        ],
+        "entry": 1,
+        "credit": 1,
+        "mask": 0
+      },
+      "beamTransfers": 9,
+      "apertureReceipts": [
+        {
+          "payer": 328,
+          "recipient": 369,
+          "incoming": true,
+          "ticket": [
+            328,
+            0,
+            1
+          ],
+          "entry": 1,
+          "credit": 1,
+          "mask": 0
+        }
+      ],
+      "terminalBook": []
+    },
+    "0/switch/11/1": {
+      "primingTicket": {
+        "payer": 1841,
+        "recipient": 328,
+        "incoming": true,
+        "ticket": [
+          1841,
+          0,
+          1
+        ],
+        "entry": 1,
+        "credit": 1,
+        "mask": 0
+      },
+      "beamTransfers": 9,
+      "apertureReceipts": [
+        {
+          "payer": 328,
+          "recipient": 369,
+          "incoming": true,
+          "ticket": [
+            328,
+            0,
+            1
+          ],
+          "entry": 1,
+          "credit": 1,
+          "mask": 0
+        },
+        {
+          "payer": 374,
+          "recipient": 369,
+          "incoming": true,
+          "ticket": [
+            374,
+            2,
+            1
+          ],
+          "entry": 2,
+          "credit": 2,
+          "mask": 0
+        }
+      ],
+      "terminalBook": [
+        {
+          "payer": 369,
+          "recipient": 272,
+          "incoming": true,
+          "ticket": [
+            369,
+            0,
+            1
+          ],
+          "entry": 1,
+          "credit": 1,
+          "mask": 0
+        },
+        {
+          "payer": 272,
+          "recipient": 279,
+          "incoming": false,
+          "ticket": [
+            272,
+            1,
+            1
+          ],
+          "entry": 2,
+          "credit": 1,
+          "mask": 0
+        }
+      ]
+    },
+    "0/switch/3/1": {
+      "primingTicket": {
+        "payer": 1841,
+        "recipient": 328,
+        "incoming": true,
+        "ticket": [
+          1841,
+          0,
+          1
+        ],
+        "entry": 1,
+        "credit": 1,
+        "mask": 0
+      },
+      "beamTransfers": 9,
+      "apertureReceipts": [
+        {
+          "payer": 374,
+          "recipient": 369,
+          "incoming": true,
+          "ticket": [
+            374,
+            2,
+            1
+          ],
+          "entry": 1,
+          "credit": 1,
+          "mask": 0
+        },
+        {
+          "payer": 328,
+          "recipient": 369,
+          "incoming": true,
+          "ticket": [
+            328,
+            0,
+            1
+          ],
+          "entry": 2,
+          "credit": 2,
+          "mask": 0
+        }
+      ],
+      "terminalBook": [
+        {
+          "payer": 369,
+          "recipient": 272,
+          "incoming": true,
+          "ticket": [
+            369,
+            0,
+            1
+          ],
+          "entry": 1,
+          "credit": 1,
+          "mask": 0
+        },
+        {
+          "payer": 272,
+          "recipient": 279,
+          "incoming": false,
+          "ticket": [
+            272,
+            1,
+            1
+          ],
+          "entry": 2,
+          "credit": 1,
+          "mask": 0
+        }
+      ]
+    },
+    "0/switch/7/1": {
+      "primingTicket": {
+        "payer": 1841,
+        "recipient": 328,
+        "incoming": true,
+        "ticket": [
+          1841,
+          0,
+          1
+        ],
+        "entry": 1,
+        "credit": 1,
+        "mask": 0
+      },
+      "beamTransfers": 9,
+      "apertureReceipts": [
+        {
+          "payer": 374,
+          "recipient": 369,
+          "incoming": true,
+          "ticket": [
+            374,
+            2,
+            1
+          ],
+          "entry": 1,
+          "credit": 1,
+          "mask": 0
+        },
+        {
+          "payer": 328,
+          "recipient": 369,
+          "incoming": true,
+          "ticket": [
+            328,
+            0,
+            1
+          ],
+          "entry": 2,
+          "credit": 2,
+          "mask": 0
+        }
+      ],
+      "terminalBook": [
+        {
+          "payer": 369,
+          "recipient": 272,
+          "incoming": true,
+          "ticket": [
+            369,
+            0,
+            1
+          ],
+          "entry": 1,
+          "credit": 1,
+          "mask": 0
+        },
+        {
+          "payer": 272,
+          "recipient": 279,
+          "incoming": false,
+          "ticket": [
+            272,
+            1,
+            1
+          ],
+          "entry": 2,
+          "credit": 1,
+          "mask": 0
+        }
+      ]
+    }
+  }
+}

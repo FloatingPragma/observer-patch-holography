@@ -1,0 +1,45 @@
+{
+  "two_pulse": {
+    "common_160_payer_order": {
+      "20": [
+        417,
+        167,
+        1601
+      ],
+      "8": [
+        417,
+        1601,
+        167
+      ]
+    },
+    "exposures": 12,
+    "first_flight_contacts": 16,
+    "pilot_contacts": 26,
+    "second_flight_contacts": 12,
+    "source": 1940,
+    "source_funding_contacts": [
+      8,
+      20
+    ],
+    "source_words_both_settings": "000401",
+    "work_tasks_one_pulse": 0,
+    "work_tasks_two_pulses": 1
+  },
+  "work": {
+    "closing_control": [
+      185,
+      162
+    ],
+    "exposures": 78,
+    "local_substitute": {
+      "0": 2,
+      "1": 1
+    },
+    "matching_price": 1,
+    "paid_task": [
+      167,
+      162
+    ],
+    "unmatched_price": 2
+  }
+}

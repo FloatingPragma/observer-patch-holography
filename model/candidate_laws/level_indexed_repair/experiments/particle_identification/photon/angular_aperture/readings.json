@@ -1,0 +1,72 @@
+{
+  "alternating_aperture": "1/2 on every axis",
+  "closing_payer": 167,
+  "common_receiver": 160,
+  "common_source": 1940,
+  "first_moment": [
+    0,
+    0
+  ],
+  "native_W": 3,
+  "native_exposures": 78,
+  "paid_path_length_range": [
+    3,
+    30
+  ],
+  "pass_by_aperture_row_and_launch_axis_column": {
+    "-1": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "1": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "qubit_max_W": "9/4",
+  "receiver_words_hex": {
+    "passed": "0403",
+    "stopped_or_dark": "03"
+  },
+  "second_moment_in_basis_one_and_exp_i_pi_over_three": [
+    [
+      1,
+      0
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      0,
+      -1
+    ]
+  ],
+  "signal_payer": 417
+}

@@ -1,0 +1,358 @@
+{
+  "archiveSHA256": {
+    "flights": "e17e71bc550ed63a803bf3426a5eb77eda0f7b2babc431f84bb221a1cf0c55cd",
+    "timing": "c36fb9f17fc1062c674f8a23d0ed97172d2a4bcbf860cbc40e696809df89d355",
+    "calibrated": "b3c5d77bfc0ee0ac09166e977f60f459b4cdc629a567f8cce600aa0ed3e29b29",
+    "hexagon": "9736b2c45130ea977cf615cb06977629eac3de8f4df84714520da361220b60ec"
+  },
+  "pentagons": {
+    "firstDivergence": [
+      {
+        "separation": 0,
+        "depth": 1,
+        "cases": 120
+      },
+      {
+        "separation": 1,
+        "depth": 5,
+        "cases": 120
+      },
+      {
+        "separation": 2,
+        "depth": 3,
+        "cases": 120
+      }
+    ],
+    "books": {
+      "matchedWorking": 8146,
+      "terminal": 14
+    },
+    "terminalDebitsPerPair": {
+      "0": 348,
+      "1": 12
+    },
+    "firstConflictOutcomes": [
+      {
+        "initial": 0,
+        "retainedSeparation": 2,
+        "cases": 60
+      },
+      {
+        "initial": 0,
+        "retainedSeparation": null,
+        "cases": 60
+      },
+      {
+        "initial": 1,
+        "retainedSeparation": 1,
+        "cases": 60
+      },
+      {
+        "initial": 1,
+        "retainedSeparation": null,
+        "cases": 60
+      },
+      {
+        "initial": 2,
+        "retainedSeparation": 1,
+        "cases": 60
+      },
+      {
+        "initial": 2,
+        "retainedSeparation": null,
+        "cases": 60
+      }
+    ],
+    "conservedScalarDomain": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "oneStepTransitions": [
+      {
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          1,
+          2
+        ],
+        "cases": 60
+      },
+      {
+        "start": [
+          0,
+          1
+        ],
+        "end": [
+          1,
+          1
+        ],
+        "cases": 300
+      },
+      {
+        "start": [
+          0,
+          1
+        ],
+        "end": [
+          1,
+          2
+        ],
+        "cases": 60
+      },
+      {
+        "start": [
+          0,
+          2
+        ],
+        "end": [
+          1,
+          1
+        ],
+        "cases": 60
+      },
+      {
+        "start": [
+          0,
+          2
+        ],
+        "end": [
+          1,
+          2
+        ],
+        "cases": 180
+      },
+      {
+        "start": [
+          1,
+          1
+        ],
+        "end": [
+          0,
+          1
+        ],
+        "cases": 300
+      },
+      {
+        "start": [
+          1,
+          1
+        ],
+        "end": [
+          0,
+          2
+        ],
+        "cases": 60
+      },
+      {
+        "start": [
+          1,
+          2
+        ],
+        "end": [
+          0,
+          2
+        ],
+        "cases": 300
+      }
+    ],
+    "positiveSenseChanges": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "negativeSenseChanges": []
+  },
+  "originalClock": {
+    "settings": 56,
+    "pilots": [
+      [
+        3,
+        2
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "localRankBothPilots": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "jointPrefixBothPilots": {
+      "0/0": [
+        "0001",
+        "05040003"
+      ],
+      "0/2": [
+        "000501",
+        "04050003"
+      ],
+      "0/4": [
+        "000501",
+        "040305"
+      ],
+      "1/0": [
+        "0001",
+        "03040005"
+      ],
+      "1/2": [
+        "000501",
+        "03040005"
+      ],
+      "1/4": [
+        "000501",
+        "040305"
+      ]
+    },
+    "otherBothPilotModes": {
+      "0/-2": [],
+      "0/-4": [],
+      "0/blank": [],
+      "0/solo": [],
+      "1/-2": [],
+      "1/-4": [],
+      "1/blank": [],
+      "1/solo": []
+    },
+    "closedPilotReturns": [],
+    "books": {
+      "matchedWorking": 616,
+      "terminal": 0
+    }
+  },
+  "recalibratedClock": {
+    "settings": 40,
+    "pilots": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "localRankBothPilots": [
+      [
+        2,
+        3,
+        3
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "jointPrefixBothPilots": {
+      "0/0": [
+        "0001",
+        "04050003"
+      ],
+      "0/2": [
+        "000501",
+        "040305"
+      ],
+      "0/4": [
+        "000501",
+        "04030005"
+      ],
+      "1/0": [
+        "0001",
+        "03040005"
+      ],
+      "1/2": [
+        "000501",
+        "040305"
+      ],
+      "1/4": [
+        "000501",
+        "04050003"
+      ]
+    },
+    "otherBothPilotModes": {
+      "0/pilots": [],
+      "0/separate": [],
+      "1/pilots": [],
+      "1/separate": []
+    },
+    "closedPilotReturns": [
+      "0/0/2",
+      "0/2/2",
+      "1/0/2",
+      "1/2/2"
+    ],
+    "books": {
+      "matchedWorking": 364,
+      "terminal": 0
+    }
+  },
+  "hexagon": {
+    "firstDivergence": [
+      {
+        "separation": 0,
+        "depth": 1,
+        "cases": 12
+      },
+      {
+        "separation": 1,
+        "depth": null,
+        "cases": 12
+      },
+      {
+        "separation": 2,
+        "depth": 3,
+        "cases": 12
+      },
+      {
+        "separation": 3,
+        "depth": null,
+        "cases": 6
+      }
+    ],
+    "books": {
+      "matchedWorking": 756,
+      "terminal": 0
+    },
+    "terminalDebitsPerPair": {
+      "0": 42
+    }
+  }
+}
