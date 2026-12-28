@@ -1,0 +1,2559 @@
+{
+  "admissions": {
+    "rank three": 3,
+    "unique positive balance": 29
+  },
+  "failedHeldClosedRecoil": {
+    "source0": 25,
+    "source1": 26
+  },
+  "gates": [
+    {
+      "gate": 0,
+      "peers": [
+        3,
+        11,
+        5
+      ],
+      "classification": "rank three"
+    },
+    {
+      "gate": 1,
+      "peers": [
+        2,
+        10,
+        4
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "87329/279764",
+        "35911/69941"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          558705,
+          558706
+        ],
+        [
+          716552,
+          716553
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              49,
+              49
+            ],
+            [
+              49,
+              49
+            ],
+            [
+              49,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "0",
+          "requiredRecoilMicrounits": [
+            0,
+            0
+          ],
+          "receiptClock": [
+            99,
+            246
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              140,
+              86
+            ],
+            [
+              140,
+              86
+            ],
+            [
+              140,
+              86
+            ]
+          ],
+          "requiredRecoilSquared": "0",
+          "requiredRecoilMicrounits": [
+            0,
+            0
+          ],
+          "receiptClock": [
+            99,
+            357
+          ]
+        }
+      }
+    },
+    {
+      "gate": 2,
+      "peers": [
+        7,
+        13,
+        1
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "21182599/6904879",
+        "4476224/6904879"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          1751505,
+          1751506
+        ],
+        [
+          805151,
+          805152
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              49,
+              49
+            ],
+            [
+              49,
+              49
+            ],
+            [
+              49,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "0",
+          "requiredRecoilMicrounits": [
+            0,
+            0
+          ],
+          "receiptClock": [
+            97,
+            244
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              86,
+              59
+            ],
+            [
+              86,
+              59
+            ],
+            [
+              86,
+              140
+            ]
+          ],
+          "requiredRecoilSquared": "29368505664/6904879",
+          "requiredRecoilMicrounits": [
+            65217311,
+            65217312
+          ],
+          "receiptClock": [
+            97,
+            355
+          ]
+        }
+      }
+    },
+    {
+      "gate": 3,
+      "peers": [
+        6,
+        12,
+        0
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "32198359/31681399",
+        "127725264/31681399"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          1008125,
+          1008126
+        ],
+        [
+          2007872,
+          2007873
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              86,
+              59
+            ],
+            [
+              86,
+              59
+            ],
+            [
+              86,
+              140
+            ]
+          ],
+          "requiredRecoilSquared": "838005457104/31681399",
+          "requiredRecoilMicrounits": [
+            162637708,
+            162637709
+          ],
+          "receiptClock": [
+            96,
+            354
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              49,
+              49
+            ],
+            [
+              49,
+              49
+            ],
+            [
+              49,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "0",
+          "requiredRecoilMicrounits": [
+            0,
+            0
+          ],
+          "receiptClock": [
+            96,
+            243
+          ]
+        }
+      }
+    },
+    {
+      "gate": 4,
+      "peers": [
+        1,
+        17,
+        9
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "5348519/2298304",
+        "2565199/2298304"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          1525502,
+          1525503
+        ],
+        [
+          1056469,
+          1056470
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              49,
+              49
+            ],
+            [
+              49,
+              49
+            ],
+            [
+              49,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "0",
+          "requiredRecoilMicrounits": [
+            0,
+            0
+          ],
+          "receiptClock": [
+            96,
+            243
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              86,
+              140
+            ],
+            [
+              86,
+              59
+            ],
+            [
+              86,
+              59
+            ]
+          ],
+          "requiredRecoilSquared": "6561",
+          "requiredRecoilMicrounits": [
+            81000000,
+            81000000
+          ],
+          "receiptClock": [
+            96,
+            354
+          ]
+        }
+      }
+    },
+    {
+      "gate": 5,
+      "peers": [
+        0,
+        16,
+        8
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "28750999/116121744",
+        "29326999/116121744"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          497587,
+          497588
+        ],
+        [
+          502547,
+          502548
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              86,
+              140
+            ],
+            [
+              86,
+              59
+            ],
+            [
+              86,
+              59
+            ]
+          ],
+          "requiredRecoilSquared": "6561",
+          "requiredRecoilMicrounits": [
+            81000000,
+            81000000
+          ],
+          "receiptClock": [
+            99,
+            357
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              49,
+              49
+            ],
+            [
+              49,
+              49
+            ],
+            [
+              49,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "0",
+          "requiredRecoilMicrounits": [
+            0,
+            0
+          ],
+          "receiptClock": [
+            99,
+            246
+          ]
+        }
+      }
+    },
+    {
+      "gate": 6,
+      "peers": [
+        9,
+        21,
+        3
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "53456917/9810092",
+        "95044197/9810092"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          2334346,
+          2334347
+        ],
+        [
+          3112621,
+          3112622
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              59,
+              49
+            ],
+            [
+              59,
+              42
+            ],
+            [
+              59,
+              86
+            ]
+          ],
+          "requiredRecoilSquared": "42163967331/2452523",
+          "requiredRecoilMicrounits": [
+            131118565,
+            131118566
+          ],
+          "receiptClock": [
+            90,
+            267
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              49,
+              59
+            ],
+            [
+              49,
+              39
+            ],
+            [
+              49,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "787245525/2452523",
+          "requiredRecoilMicrounits": [
+            17916309,
+            17916310
+          ],
+          "receiptClock": [
+            90,
+            237
+          ]
+        }
+      }
+    },
+    {
+      "gate": 7,
+      "peers": [
+        8,
+        20,
+        2
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "4012557/23420332",
+        "20714637/23420332"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          413917,
+          413918
+        ],
+        [
+          940463,
+          940464
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              49,
+              59
+            ],
+            [
+              49,
+              39
+            ],
+            [
+              49,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "853778525/5855083",
+          "requiredRecoilMicrounits": [
+            12075526,
+            12075527
+          ],
+          "receiptClock": [
+            90,
+            237
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              59,
+              49
+            ],
+            [
+              59,
+              42
+            ],
+            [
+              59,
+              86
+            ]
+          ],
+          "requiredRecoilSquared": "7223357651/5855083",
+          "requiredRecoilMicrounits": [
+            35123924,
+            35123925
+          ],
+          "receiptClock": [
+            90,
+            267
+          ]
+        }
+      }
+    },
+    {
+      "gate": 8,
+      "peers": [
+        5,
+        25,
+        7
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "24238037/87980997",
+        "1801564/6767769"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          524873,
+          524874
+        ],
+        [
+          515943,
+          515944
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              59,
+              86
+            ],
+            [
+              59,
+              42
+            ],
+            [
+              59,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "48210837508/29326999",
+          "requiredRecoilMicrounits": [
+            40545113,
+            40545114
+          ],
+          "receiptClock": [
+            92,
+            269
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              49,
+              49
+            ],
+            [
+              49,
+              39
+            ],
+            [
+              49,
+              59
+            ]
+          ],
+          "requiredRecoilSquared": "244524700/29326999",
+          "requiredRecoilMicrounits": [
+            2887536,
+            2887537
+          ],
+          "receiptClock": [
+            92,
+            239
+          ]
+        }
+      }
+    },
+    {
+      "gate": 9,
+      "peers": [
+        4,
+        24,
+        6
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "807279/2565199",
+        "9810092/7695597"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          560985,
+          560986
+        ],
+        [
+          1129055,
+          1129056
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              49,
+              49
+            ],
+            [
+              49,
+              39
+            ],
+            [
+              49,
+              59
+            ]
+          ],
+          "requiredRecoilSquared": "1676826100/7695597",
+          "requiredRecoilMicrounits": [
+            14761240,
+            14761241
+          ],
+          "receiptClock": [
+            90,
+            237
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              59,
+              86
+            ],
+            [
+              59,
+              42
+            ],
+            [
+              59,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "219051916/157053",
+          "requiredRecoilMicrounits": [
+            37346543,
+            37346544
+          ],
+          "receiptClock": [
+            90,
+            267
+          ]
+        }
+      }
+    },
+    {
+      "gate": 10,
+      "peers": [
+        15,
+        19,
+        1
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "28736/80801",
+        "5137/19012"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          596354,
+          596355
+        ],
+        [
+          519805,
+          519806
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              49,
+              49
+            ],
+            [
+              49,
+              49
+            ],
+            [
+              49,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "0",
+          "requiredRecoilMicrounits": [
+            0,
+            0
+          ],
+          "receiptClock": [
+            96,
+            243
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              86,
+              59
+            ],
+            [
+              86,
+              59
+            ],
+            [
+              86,
+              140
+            ]
+          ],
+          "requiredRecoilSquared": "33703857/19012",
+          "requiredRecoilMicrounits": [
+            42104246,
+            42104247
+          ],
+          "receiptClock": [
+            96,
+            354
+          ]
+        }
+      }
+    },
+    {
+      "gate": 11,
+      "peers": [
+        14,
+        18,
+        0
+      ],
+      "classification": "rank three"
+    },
+    {
+      "gate": 12,
+      "peers": [
+        3,
+        23,
+        15
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "7060964/32198359",
+        "38936117/96595077"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          468290,
+          468291
+        ],
+        [
+          634890,
+          634891
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              59,
+              86
+            ],
+            [
+              59,
+              42
+            ],
+            [
+              59,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "153696661789/96595077",
+          "requiredRecoilMicrounits": [
+            39889144,
+            39889145
+          ],
+          "receiptClock": [
+            89,
+            266
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              49,
+              49
+            ],
+            [
+              49,
+              39
+            ],
+            [
+              49,
+              59
+            ]
+          ],
+          "requiredRecoilSquared": "2364294100/96595077",
+          "requiredRecoilMicrounits": [
+            4947357,
+            4947358
+          ],
+          "receiptClock": [
+            89,
+            236
+          ]
+        }
+      }
+    },
+    {
+      "gate": 13,
+      "peers": [
+        2,
+        22,
+        14
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "86304484/21182599",
+        "481350917/63547797"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          2018492,
+          2018493
+        ],
+        [
+          2752204,
+          2752205
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              49,
+              49
+            ],
+            [
+              49,
+              39
+            ],
+            [
+              49,
+              59
+            ]
+          ],
+          "requiredRecoilSquared": "141698094100/63547797",
+          "requiredRecoilMicrounits": [
+            47220627,
+            47220628
+          ],
+          "receiptClock": [
+            93,
+            240
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              59,
+              86
+            ],
+            [
+              59,
+              42
+            ],
+            [
+              59,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "58531269229/63547797",
+          "requiredRecoilMicrounits": [
+            30348953,
+            30348954
+          ],
+          "receiptClock": [
+            93,
+            270
+          ]
+        }
+      }
+    },
+    {
+      "gate": 14,
+      "peers": [
+        13,
+        29,
+        11
+      ],
+      "classification": "rank three"
+    },
+    {
+      "gate": 15,
+      "peers": [
+        12,
+        28,
+        10
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "84417357/38936117",
+        "15513792/38936117"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          1472446,
+          1472447
+        ],
+        [
+          631222,
+          631223
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              49,
+              59
+            ],
+            [
+              49,
+              39
+            ],
+            [
+              49,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "23119315600/38936117",
+          "requiredRecoilMicrounits": [
+            24367510,
+            24367511
+          ],
+          "receiptClock": [
+            89,
+            236
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              59,
+              49
+            ],
+            [
+              59,
+              42
+            ],
+            [
+              59,
+              86
+            ]
+          ],
+          "requiredRecoilSquared": "3742958639/3539647",
+          "requiredRecoilMicrounits": [
+            32518277,
+            32518278
+          ],
+          "receiptClock": [
+            89,
+            266
+          ]
+        }
+      }
+    },
+    {
+      "gate": 16,
+      "peers": [
+        19,
+        27,
+        5
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "23518892/25212117",
+        "28750999/8404039"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          965836,
+          965837
+        ],
+        [
+          1849619,
+          1849620
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              59,
+              49
+            ],
+            [
+              59,
+              42
+            ],
+            [
+              59,
+              86
+            ]
+          ],
+          "requiredRecoilSquared": "141133759549/25212117",
+          "requiredRecoilMicrounits": [
+            74818810,
+            74818811
+          ],
+          "receiptClock": [
+            92,
+            269
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              49,
+              59
+            ],
+            [
+              49,
+              39
+            ],
+            [
+              49,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "1120902100/25212117",
+          "requiredRecoilMicrounits": [
+            6667748,
+            6667749
+          ],
+          "receiptClock": [
+            92,
+            239
+          ]
+        }
+      }
+    },
+    {
+      "gate": 17,
+      "peers": [
+        18,
+        26,
+        4
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "19333292/69603077",
+        "16045557/69603077"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          527034,
+          527035
+        ],
+        [
+          480134,
+          480135
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              49,
+              59
+            ],
+            [
+              49,
+              39
+            ],
+            [
+              49,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "16182718100/69603077",
+          "requiredRecoilMicrounits": [
+            15247951,
+            15247952
+          ],
+          "receiptClock": [
+            92,
+            239
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              59,
+              49
+            ],
+            [
+              59,
+              42
+            ],
+            [
+              59,
+              86
+            ]
+          ],
+          "requiredRecoilSquared": "14049623789/69603077",
+          "requiredRecoilMicrounits": [
+            14207515,
+            14207516
+          ],
+          "receiptClock": [
+            92,
+            269
+          ]
+        }
+      }
+    },
+    {
+      "gate": 18,
+      "peers": [
+        11,
+        31,
+        17
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "148500197/398986992",
+        "69603077/398986992"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          610076,
+          610077
+        ],
+        [
+          417671,
+          417672
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              59,
+              86
+            ],
+            [
+              59,
+              42
+            ],
+            [
+              59,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "677261686709/398986992",
+          "requiredRecoilMicrounits": [
+            41200158,
+            41200159
+          ],
+          "receiptClock": [
+            92,
+            269
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              49,
+              49
+            ],
+            [
+              49,
+              39
+            ],
+            [
+              49,
+              59
+            ]
+          ],
+          "requiredRecoilSquared": "232622225/24936687",
+          "requiredRecoilMicrounits": [
+            3054261,
+            3054262
+          ],
+          "receiptClock": [
+            92,
+            239
+          ]
+        }
+      }
+    },
+    {
+      "gate": 19,
+      "peers": [
+        10,
+        30,
+        16
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "23481517/5517312",
+        "8404039/1839104"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          2063000,
+          2063001
+        ],
+        [
+          2137671,
+          2137672
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              49,
+              49
+            ],
+            [
+              49,
+              39
+            ],
+            [
+              49,
+              59
+            ]
+          ],
+          "requiredRecoilSquared": "574187225/344832",
+          "requiredRecoilMicrounits": [
+            40805902,
+            40805903
+          ],
+          "receiptClock": [
+            90,
+            237
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              59,
+              86
+            ],
+            [
+              59,
+              42
+            ],
+            [
+              59,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "9684552869/5517312",
+          "requiredRecoilMicrounits": [
+            41896333,
+            41896334
+          ],
+          "receiptClock": [
+            90,
+            267
+          ]
+        }
+      }
+    },
+    {
+      "gate": 20,
+      "peers": [
+        7,
+        33,
+        23
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "6892912/4012557",
+        "145839/1337519"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          1310662,
+          1310663
+        ],
+        [
+          330207,
+          330208
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              39,
+              49
+            ],
+            [
+              39,
+              26
+            ],
+            [
+              39,
+              42
+            ]
+          ],
+          "requiredRecoilSquared": "3133611389/4012557",
+          "requiredRecoilMicrounits": [
+            27945504,
+            27945505
+          ],
+          "receiptClock": [
+            76,
+            193
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              42,
+              59
+            ],
+            [
+              42,
+              28
+            ],
+            [
+              42,
+              39
+            ]
+          ],
+          "requiredRecoilSquared": "4742014592/4012557",
+          "requiredRecoilMicrounits": [
+            34377226,
+            34377227
+          ],
+          "receiptClock": [
+            76,
+            202
+          ]
+        }
+      }
+    },
+    {
+      "gate": 21,
+      "peers": [
+        6,
+        32,
+        22
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "957312/53456917",
+        "61147917/53456917"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          133821,
+          133822
+        ],
+        [
+          1069519,
+          1069520
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              42,
+              59
+            ],
+            [
+              42,
+              28
+            ],
+            [
+              42,
+              39
+            ]
+          ],
+          "requiredRecoilSquared": "20017190192/53456917",
+          "requiredRecoilMicrounits": [
+            19350830,
+            19350831
+          ],
+          "receiptClock": [
+            76,
+            202
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              39,
+              49
+            ],
+            [
+              39,
+              26
+            ],
+            [
+              39,
+              42
+            ]
+          ],
+          "requiredRecoilSquared": "2110287749/53456917",
+          "requiredRecoilMicrounits": [
+            6283026,
+            6283027
+          ],
+          "receiptClock": [
+            76,
+            193
+          ]
+        }
+      }
+    },
+    {
+      "gate": 22,
+      "peers": [
+        21,
+        35,
+        13
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "422746637/61147917",
+        "86304484/20382639"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          2629355,
+          2629356
+        ],
+        [
+          2057720,
+          2057721
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              39,
+              42
+            ],
+            [
+              39,
+              26
+            ],
+            [
+              39,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "190407261484/61147917",
+          "requiredRecoilMicrounits": [
+            55802148,
+            55802149
+          ],
+          "receiptClock": [
+            78,
+            195
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              42,
+              39
+            ],
+            [
+              42,
+              28
+            ],
+            [
+              42,
+              59
+            ]
+          ],
+          "requiredRecoilSquared": "291230401717/61147917",
+          "requiredRecoilMicrounits": [
+            69012461,
+            69012462
+          ],
+          "receiptClock": [
+            78,
+            204
+          ]
+        }
+      }
+    },
+    {
+      "gate": 23,
+      "peers": [
+        20,
+        34,
+        12
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "20662957/437517",
+        "7060964/145839"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          6872247,
+          6872248
+        ],
+        [
+          6958171,
+          6958172
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              42,
+              39
+            ],
+            [
+              42,
+              28
+            ],
+            [
+              42,
+              59
+            ]
+          ],
+          "requiredRecoilSquared": "20083207637/437517",
+          "requiredRecoilMicrounits": [
+            214249132,
+            214249133
+          ],
+          "receiptClock": [
+            77,
+            203
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              39,
+              42
+            ],
+            [
+              39,
+              26
+            ],
+            [
+              39,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "10965411884/437517",
+          "requiredRecoilMicrounits": [
+            158312427,
+            158312428
+          ],
+          "receiptClock": [
+            77,
+            194
+          ]
+        }
+      }
+    },
+    {
+      "gate": 24,
+      "peers": [
+        27,
+        33,
+        9
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "5580592/770157",
+        "269093/85573"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          2691847,
+          2691848
+        ],
+        [
+          1773302,
+          1773303
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              39,
+              42
+            ],
+            [
+              39,
+              26
+            ],
+            [
+              39,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "2357316029/770157",
+          "requiredRecoilMicrounits": [
+            55324725,
+            55324726
+          ],
+          "receiptClock": [
+            75,
+            192
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              42,
+              39
+            ],
+            [
+              42,
+              28
+            ],
+            [
+              42,
+              59
+            ]
+          ],
+          "requiredRecoilSquared": "3235086272/770157",
+          "requiredRecoilMicrounits": [
+            64811683,
+            64811684
+          ],
+          "receiptClock": [
+            75,
+            201
+          ]
+        }
+      }
+    },
+    {
+      "gate": 25,
+      "peers": [
+        26,
+        32,
+        8
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "5712064/2312879",
+        "24238037/6938637"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          1571520,
+          1571521
+        ],
+        [
+          1869010,
+          1869011
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              42,
+              39
+            ],
+            [
+              42,
+              28
+            ],
+            [
+              42,
+              59
+            ]
+          ],
+          "requiredRecoilSquared": "624016912/223827",
+          "requiredRecoilMicrounits": [
+            52800975,
+            52800976
+          ],
+          "receiptClock": [
+            78,
+            204
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              39,
+              42
+            ],
+            [
+              39,
+              26
+            ],
+            [
+              39,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "9431315269/6938637",
+          "requiredRecoilMicrounits": [
+            36867954,
+            36867955
+          ],
+          "receiptClock": [
+            78,
+            195
+          ]
+        }
+      }
+    },
+    {
+      "gate": 26,
+      "peers": [
+        17,
+        37,
+        25
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "10094637/19333292",
+        "6938637/19333292"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          722590,
+          722591
+        ],
+        [
+          599079,
+          599080
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              39,
+              49
+            ],
+            [
+              39,
+              26
+            ],
+            [
+              39,
+              42
+            ]
+          ],
+          "requiredRecoilSquared": "137508161/439393",
+          "requiredRecoilMicrounits": [
+            17690400,
+            17690401
+          ],
+          "receiptClock": [
+            78,
+            195
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              42,
+              59
+            ],
+            [
+              42,
+              28
+            ],
+            [
+              42,
+              39
+            ]
+          ],
+          "requiredRecoilSquared": "1263855647/1757572",
+          "requiredRecoilMicrounits": [
+            26815887,
+            26815888
+          ],
+          "receiptClock": [
+            78,
+            204
+          ]
+        }
+      }
+    },
+    {
+      "gate": 27,
+      "peers": [
+        16,
+        36,
+        24
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "17579757/23518892",
+        "770157/23518892"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          864565,
+          864566
+        ],
+        [
+          180959,
+          180960
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              42,
+              59
+            ],
+            [
+              42,
+              28
+            ],
+            [
+              42,
+              39
+            ]
+          ],
+          "requiredRecoilSquared": "20406975637/23518892",
+          "requiredRecoilMicrounits": [
+            29456483,
+            29456484
+          ],
+          "receiptClock": [
+            76,
+            202
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              39,
+              49
+            ],
+            [
+              39,
+              26
+            ],
+            [
+              39,
+              42
+            ]
+          ],
+          "requiredRecoilSquared": "2542408651/5879723",
+          "requiredRecoilMicrounits": [
+            20794297,
+            20794298
+          ],
+          "receiptClock": [
+            76,
+            193
+          ]
+        }
+      }
+    },
+    {
+      "gate": 28,
+      "peers": [
+        15,
+        35,
+        31
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "112380079/28139119",
+        "34048484/28139119"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          1998432,
+          1998433
+        ],
+        [
+          1100002,
+          1100003
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              39,
+              49
+            ],
+            [
+              39,
+              26
+            ],
+            [
+              39,
+              42
+            ]
+          ],
+          "requiredRecoilSquared": "42072837023/28139119",
+          "requiredRecoilMicrounits": [
+            38667460,
+            38667461
+          ],
+          "receiptClock": [
+            75,
+            192
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              42,
+              59
+            ],
+            [
+              42,
+              28
+            ],
+            [
+              42,
+              39
+            ]
+          ],
+          "requiredRecoilSquared": "48277194239/28139119",
+          "requiredRecoilMicrounits": [
+            41420540,
+            41420541
+          ],
+          "receiptClock": [
+            75,
+            201
+          ]
+        }
+      }
+    },
+    {
+      "gate": 29,
+      "peers": [
+        14,
+        34,
+        30
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "111489717/378227717",
+        "80533932/378227717"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          542926,
+          542927
+        ],
+        [
+          461437,
+          461438
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              42,
+              59
+            ],
+            [
+              42,
+              28
+            ],
+            [
+              42,
+              39
+            ]
+          ],
+          "requiredRecoilSquared": "254801712997/378227717",
+          "requiredRecoilMicrounits": [
+            25955206,
+            25955207
+          ],
+          "receiptClock": [
+            78,
+            204
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              39,
+              49
+            ],
+            [
+              39,
+              26
+            ],
+            [
+              39,
+              42
+            ]
+          ],
+          "requiredRecoilSquared": "92903077909/378227717",
+          "requiredRecoilMicrounits": [
+            15672503,
+            15672504
+          ],
+          "receiptClock": [
+            78,
+            195
+          ]
+        }
+      }
+    },
+    {
+      "gate": 30,
+      "peers": [
+        29,
+        37,
+        19
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "25030157/80533932",
+        "23481517/80533932"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          557496,
+          557497
+        ],
+        [
+          539974,
+          539975
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              39,
+              42
+            ],
+            [
+              39,
+              26
+            ],
+            [
+              39,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "1323940543/26844644",
+          "requiredRecoilMicrounits": [
+            7022721,
+            7022722
+          ],
+          "receiptClock": [
+            76,
+            193
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              42,
+              39
+            ],
+            [
+              42,
+              28
+            ],
+            [
+              42,
+              59
+            ]
+          ],
+          "requiredRecoilSquared": "1792119679/26844644",
+          "requiredRecoilMicrounits": [
+            8170613,
+            8170614
+          ],
+          "receiptClock": [
+            76,
+            202
+          ]
+        }
+      }
+    },
+    {
+      "gate": 31,
+      "peers": [
+        28,
+        36,
+        18
+      ],
+      "classification": "unique positive balance",
+      "weightRay": [
+        1,
+        1,
+        1
+      ],
+      "momentumRatioSquared": [
+        "1",
+        "14565557/102145452",
+        "148500197/102145452"
+      ],
+      "momentumRatiosMicrounits": [
+        [
+          1000000,
+          1000000
+        ],
+        [
+          377619,
+          377620
+        ],
+        [
+          1205740,
+          1205741
+        ]
+      ],
+      "commonMagnitudeCompatible": false,
+      "held": {
+        "source0": {
+          "issuesAndReceipts": [
+            [
+              42,
+              39
+            ],
+            [
+              42,
+              28
+            ],
+            [
+              42,
+              59
+            ]
+          ],
+          "requiredRecoilSquared": "74564977637/102145452",
+          "requiredRecoilMicrounits": [
+            27018294,
+            27018295
+          ],
+          "receiptClock": [
+            75,
+            201
+          ]
+        },
+        "source1": {
+          "issuesAndReceipts": [
+            [
+              39,
+              42
+            ],
+            [
+              39,
+              26
+            ],
+            [
+              39,
+              49
+            ]
+          ],
+          "requiredRecoilSquared": "17828366069/102145452",
+          "requiredRecoilMicrounits": [
+            13211321,
+            13211322
+          ],
+          "receiptClock": [
+            75,
+            192
+          ]
+        }
+      }
+    }
+  ],
+  "worked": 3,
+  "independentProbe": {
+    "release": 3,
+    "length": 54,
+    "firstPayee": 6,
+    "changedPath": 38,
+    "changedFirstPayee": 19,
+    "changedReaderMetadata": {
+      "boundary": true,
+      "reversed": true,
+      "source0": true,
+      "source1": true
+    },
+    "positiveExamples": [
+      {
+        "earlierSource": 0,
+        "firstPayee": 12,
+        "length": 41
+      },
+      {
+        "earlierSource": 1,
+        "firstPayee": 0,
+        "length": 59
+      }
+    ]
+  }
+}

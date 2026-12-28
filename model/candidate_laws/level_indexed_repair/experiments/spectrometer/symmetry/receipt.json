@@ -1,0 +1,502 @@
+{
+  "law": "level_indexed_repair/0.1",
+  "source": {
+    "ports.py": "52a95feb6fe977943c6be29a00391f2d0466eb3bd76e5dcf1b7a5ae91e0332b7",
+    "opening.py": "c48e65b8c43c83f45eac165fcc804ad80ce0328efb5ec7df00cc091e415ed198",
+    "service.c": "4b136a4e788e76ac72e79664a755012de8744975756a2f3d9a2d50ab08e6f7b6",
+    "engine.py": "8556f7eb821ded3f5ae9315a2356df92c6b233ef64a6307659cbf13b41c35995",
+    "reference.py": "41eed5cd1a7036f1adc47a6e37cd1306b5929022ab60983185ea6246075d287d"
+  },
+  "level": 1,
+  "placement": 1,
+  "handSeed": 1477,
+  "ordinary": {
+    "stock": 4,
+    "muteFifth": false,
+    "history": "0bbd0a12e356702b140516fdab211fbdaa819a04e49470f061b447adc34cecdf",
+    "scalarFields": [
+      "ack",
+      "credit",
+      "debit",
+      "direct",
+      "first",
+      "front",
+      "hand",
+      "known",
+      "mask",
+      "offer",
+      "page",
+      "sent",
+      "stock",
+      "tape"
+    ],
+    "readers": [
+      {
+        "observer": [
+          "0",
+          0
+        ],
+        "confirmedCredit": 577,
+        "consecutiveDebitPairs": 578,
+        "reversePairs": 0,
+        "isolatedPassages": 108,
+        "inOutCounts": [
+          [
+            0,
+            41,
+            0
+          ],
+          [
+            9,
+            0,
+            28
+          ],
+          [
+            28,
+            0,
+            2
+          ]
+        ],
+        "independentTags": 2,
+        "identifyingReceipts": [
+          {
+            "credit": 404,
+            "version": 810,
+            "arrival": 7,
+            "departure": 7
+          },
+          {
+            "credit": 412,
+            "version": 826,
+            "arrival": 0,
+            "departure": 1
+          },
+          {
+            "credit": 432,
+            "version": 866,
+            "arrival": 1,
+            "departure": 0
+          },
+          {
+            "credit": 476,
+            "version": 954,
+            "arrival": 1,
+            "departure": 7
+          }
+        ]
+      },
+      {
+        "observer": [
+          "3",
+          1
+        ],
+        "confirmedCredit": 579,
+        "consecutiveDebitPairs": 580,
+        "reversePairs": 0,
+        "isolatedPassages": 83,
+        "inOutCounts": [
+          [
+            33,
+            1,
+            0
+          ],
+          [
+            1,
+            13,
+            4
+          ],
+          [
+            0,
+            4,
+            27
+          ]
+        ],
+        "independentTags": 1,
+        "identifyingReceipts": [
+          {
+            "credit": 408,
+            "version": 818,
+            "arrival": 1,
+            "departure": 7
+          },
+          {
+            "credit": 415,
+            "version": 832,
+            "arrival": 0,
+            "departure": 0
+          },
+          {
+            "credit": 450,
+            "version": 902,
+            "arrival": 7,
+            "departure": 7
+          },
+          {
+            "credit": 458,
+            "version": 918,
+            "arrival": 1,
+            "departure": 1
+          },
+          {
+            "credit": 574,
+            "version": 1150,
+            "arrival": 1,
+            "departure": 0
+          }
+        ]
+      }
+    ]
+  },
+  "muted": {
+    "stock": 4,
+    "muteFifth": true,
+    "history": "5fc21ac10682c17881863712002bfdcdbf478f1620a7c28935f5e3715d23c11d",
+    "scalarFields": [
+      "ack",
+      "credit",
+      "debit",
+      "direct",
+      "first",
+      "front",
+      "hand",
+      "known",
+      "mask",
+      "offer",
+      "page",
+      "sent",
+      "stock",
+      "tape"
+    ],
+    "readers": [
+      {
+        "observer": [
+          "0",
+          0
+        ],
+        "confirmedCredit": 577,
+        "consecutiveDebitPairs": 578,
+        "reversePairs": 0,
+        "isolatedPassages": 108,
+        "inOutCounts": [
+          [
+            0,
+            41,
+            0
+          ],
+          [
+            9,
+            0,
+            28
+          ],
+          [
+            28,
+            0,
+            2
+          ]
+        ],
+        "independentTags": 2,
+        "identifyingReceipts": [
+          {
+            "credit": 404,
+            "version": 810,
+            "arrival": 7,
+            "departure": 7
+          },
+          {
+            "credit": 412,
+            "version": 826,
+            "arrival": 0,
+            "departure": 1
+          },
+          {
+            "credit": 432,
+            "version": 866,
+            "arrival": 1,
+            "departure": 0
+          },
+          {
+            "credit": 476,
+            "version": 954,
+            "arrival": 1,
+            "departure": 7
+          }
+        ]
+      },
+      {
+        "observer": [
+          "3",
+          1
+        ],
+        "confirmedCredit": 579,
+        "consecutiveDebitPairs": 580,
+        "reversePairs": 0,
+        "isolatedPassages": 83,
+        "inOutCounts": [
+          [
+            33,
+            1,
+            0
+          ],
+          [
+            1,
+            13,
+            4
+          ],
+          [
+            0,
+            4,
+            27
+          ]
+        ],
+        "independentTags": 1,
+        "identifyingReceipts": [
+          {
+            "credit": 408,
+            "version": 818,
+            "arrival": 1,
+            "departure": 7
+          },
+          {
+            "credit": 415,
+            "version": 832,
+            "arrival": 0,
+            "departure": 0
+          },
+          {
+            "credit": 450,
+            "version": 902,
+            "arrival": 7,
+            "departure": 7
+          },
+          {
+            "credit": 458,
+            "version": 918,
+            "arrival": 1,
+            "departure": 1
+          },
+          {
+            "credit": 574,
+            "version": 1150,
+            "arrival": 1,
+            "departure": 0
+          }
+        ]
+      }
+    ]
+  },
+  "changedGrant": {
+    "stock": 2,
+    "muteFifth": false,
+    "history": "c7b57fe48fdf7bdeb910f2fdaac4516dbe6d5171c4e07a0cf2181ee869540bca",
+    "scalarFields": [
+      "ack",
+      "credit",
+      "debit",
+      "direct",
+      "first",
+      "front",
+      "hand",
+      "known",
+      "mask",
+      "offer",
+      "page",
+      "sent",
+      "stock",
+      "tape"
+    ],
+    "readers": [
+      {
+        "observer": [
+          "0",
+          0
+        ],
+        "confirmedCredit": 192,
+        "consecutiveDebitPairs": 191,
+        "reversePairs": 0,
+        "isolatedPassages": 89,
+        "inOutCounts": [
+          [
+            18,
+            3,
+            8
+          ],
+          [
+            4,
+            16,
+            5
+          ],
+          [
+            6,
+            18,
+            11
+          ]
+        ],
+        "independentTags": 1,
+        "identifyingReceipts": [
+          {
+            "credit": 18,
+            "version": 36,
+            "arrival": 7,
+            "departure": 1
+          },
+          {
+            "credit": 52,
+            "version": 104,
+            "arrival": 1,
+            "departure": 7
+          },
+          {
+            "credit": 86,
+            "version": 172,
+            "arrival": 0,
+            "departure": 0
+          },
+          {
+            "credit": 117,
+            "version": 234,
+            "arrival": 1,
+            "departure": 1
+          },
+          {
+            "credit": 154,
+            "version": 308,
+            "arrival": 0,
+            "departure": 7
+          }
+        ]
+      },
+      {
+        "observer": [
+          "3",
+          1
+        ],
+        "confirmedCredit": 197,
+        "consecutiveDebitPairs": 196,
+        "reversePairs": 0,
+        "isolatedPassages": 118,
+        "inOutCounts": [
+          [
+            1,
+            50,
+            0
+          ],
+          [
+            0,
+            0,
+            34
+          ],
+          [
+            33,
+            0,
+            0
+          ]
+        ],
+        "independentTags": 2,
+        "identifyingReceipts": [
+          {
+            "credit": 3,
+            "version": 6,
+            "arrival": 0,
+            "departure": 0
+          },
+          {
+            "credit": 10,
+            "version": 20,
+            "arrival": 0,
+            "departure": 1
+          },
+          {
+            "credit": 44,
+            "version": 88,
+            "arrival": 1,
+            "departure": 7
+          },
+          {
+            "credit": 90,
+            "version": 180,
+            "arrival": 7,
+            "departure": 0
+          }
+        ]
+      }
+    ]
+  },
+  "installed": {
+    "rank": 12,
+    "brackets": 144,
+    "properTurns": 60,
+    "gatewayPorts": [
+      0,
+      1,
+      7
+    ],
+    "gatewayRank": 3,
+    "controlRank": 11
+  },
+  "decomposition": {
+    "commandCentre": 1,
+    "angularIdeals": [
+      3,
+      8
+    ],
+    "tripletAdjacency": "+sqrt(5)",
+    "realProbeBlocks": [
+      2,
+      3,
+      8
+    ],
+    "tripletPositiveSquaredRateAsOnePhi": [
+      2,
+      1
+    ]
+  },
+  "calibration": {
+    "gatewayBracketRanks": [
+      3,
+      6,
+      12
+    ],
+    "fullPairs": 60,
+    "commutingOppositePairs": 6,
+    "positiveSquaredRatesAsOnePhi": [
+      [
+        3,
+        -1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        12,
+        0
+      ]
+    ],
+    "zeroMultiplicity": 3,
+    "commutator01NormSquaredAsOnePhi": [
+      44,
+      20
+    ],
+    "commutator01Entry01": -2,
+    "orderForecast": {
+      "exposure": 0.005,
+      "entry01": -4.999875e-05,
+      "lower": -6.5e-05,
+      "upper": -3.5e-05,
+      "commuting": 0
+    },
+    "commutingControl": {
+      "rank": 12,
+      "matchedSinglePortSpectra": 12,
+      "commutator01Entry01": 0
+    }
+  }
+}

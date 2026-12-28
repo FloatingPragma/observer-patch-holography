@@ -1,0 +1,124 @@
+{
+  "forecastSHA256": "62b9faaea843b9e7ca4e83f061656f474a50ddc0a75a5e4d2a66ea2c3d32a2f2",
+  "heldBooksSHA256": "dbc206d5b19a22288368ac63a38a5c3cfce2c05bd07b6513d0aaa11d6ccceb9d",
+  "sink": 6452,
+  "endpointTicketFields": [
+    "sender at the common door",
+    "paid ordinal",
+    "mask"
+  ],
+  "sources": {
+    "0": {
+      "grants": 78,
+      "allShared": 131,
+      "localWords": 98606,
+      "testedWindows": 8515,
+      "maxWindowDiscrepancyAboutCentre": "15907328102125/11977971063501",
+      "exposures": {
+        "128": {
+          "adaIssued": 76,
+          "beaIssued": 52,
+          "forecast": [
+            70,
+            82
+          ],
+          "passed": true,
+          "otherSourceForecast": [
+            44,
+            58
+          ],
+          "wrongSourcePassed": false,
+          "cutRecords": [
+            {
+              "ticket": [
+                0,
+                659,
+                31
+              ],
+              "adaCreditVersion": [
+                1956,
+                3931
+              ],
+              "beaCreditVersion": [
+                1937,
+                3877
+              ]
+            },
+            {
+              "ticket": [
+                0,
+                735,
+                31
+              ],
+              "adaCreditVersion": [
+                2107,
+                4310
+              ],
+              "beaCreditVersion": [
+                2093,
+                4189
+              ]
+            }
+          ]
+        }
+      },
+      "allPayments": 49342
+    },
+    "5": {
+      "grants": 75,
+      "allShared": 131,
+      "localWords": 98689,
+      "testedWindows": 8515,
+      "maxWindowDiscrepancyAboutCentre": "9613273276828/6116952046267",
+      "exposures": {
+        "128": {
+          "adaIssued": 51,
+          "beaIssued": 77,
+          "forecast": [
+            44,
+            58
+          ],
+          "passed": true,
+          "otherSourceForecast": [
+            70,
+            82
+          ],
+          "wrongSourcePassed": false,
+          "cutRecords": [
+            {
+              "ticket": [
+                5,
+                647,
+                31
+              ],
+              "adaCreditVersion": [
+                1957,
+                3931
+              ],
+              "beaCreditVersion": [
+                1936,
+                3877
+              ]
+            },
+            {
+              "ticket": [
+                5,
+                724,
+                31
+              ],
+              "adaCreditVersion": [
+                2109,
+                4235
+              ],
+              "beaCreditVersion": [
+                2093,
+                4265
+              ]
+            }
+          ]
+        }
+      },
+      "allPayments": 49382
+    }
+  }
+}

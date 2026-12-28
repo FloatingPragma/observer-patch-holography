@@ -1,0 +1,104 @@
+{
+  "equalFields": [
+    "near",
+    "priority",
+    "stock (including collector)",
+    "hand",
+    "mask"
+  ],
+  "progress": [
+    [
+      19728,
+      2
+    ],
+    [
+      19728,
+      2
+    ]
+  ],
+  "activeMask": 31,
+  "namedReaders": [
+    0,
+    5
+  ],
+  "changedPriorLocalCompactBooks": [
+    3,
+    8,
+    19,
+    21,
+    34,
+    53,
+    57,
+    158
+  ],
+  "firstMinusSecondAbsoluteOffsets": {
+    "credit": {
+      "3": -1,
+      "21": -1,
+      "53": 1,
+      "57": 1
+    },
+    "debit": {
+      "8": -3,
+      "34": 3
+    },
+    "sent": {
+      "8": [
+        -1,
+        -1,
+        -1
+      ],
+      "34": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "nativeReportsEqual": [
+    "page",
+    "offer",
+    "ack",
+    "known",
+    "front at both reader credits",
+    "direct",
+    "first"
+  ],
+  "commonAdaptiveControl": {
+    "simultaneousDonors": [
+      19,
+      8
+    ],
+    "nextDonor": 5,
+    "identicalCompactSHA256": [
+      "0924668ea797d70531afb273af652f8feed1ee34da52f61cfc3b017a7c4a1248",
+      "05d4ee61e186eedd1a451c65c94325945bb20bc2e2d5c6396671a006c5fd1804"
+    ],
+    "localWords": [
+      3502,
+      213
+    ]
+  },
+  "announcedDifference": [
+    {
+      "firstDonorAt19": 34,
+      "grantAt19": true,
+      "addedAdaReceipts": 3,
+      "adaInterrogation": {
+        "ownIssueVersion": 3941,
+        "ownIssueCredit": 1961,
+        "firstPayee": 3
+      }
+    },
+    {
+      "firstDonorAt19": 8,
+      "grantAt19": false,
+      "addedAdaReceipts": 0,
+      "adaInterrogation": {
+        "ownIssueVersion": 3935,
+        "ownIssueCredit": 1958,
+        "firstPayee": 3
+      }
+    }
+  ]
+}

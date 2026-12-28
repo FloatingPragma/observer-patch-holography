@@ -1,0 +1,33 @@
+# Level-indexed repair
+
+Level-indexed repair v0.1 is the reference repair law in RER. A station with more than one unit pays a neighbour through its next door and passes along the records it holds. The payer records the issue. The neighbour records the receipt, advances its own clock and can pass the information on. Their two entries identify the same payment. The local rule applies at every sphere level. [Specification and worked exchange](SPEC.md) · [Pseudocode, memory layout and concrete examples](DETAILS.md)
+
+## Settle a screen
+
+From the RER repository root, with Python 3.10 or later, NumPy and a C11 compiler available as `cc`, run
+
+```sh
+python3 -m model.candidate_laws.level_indexed_repair --level 0
+python3 -m model.candidate_laws.level_indexed_repair --level 0 --placement 12 --journal Ada
+python3 -m model.candidate_laws.level_indexed_repair --level 0 --placement 12 --journal Bea
+```
+
+The last two commands give the observers' separate books for the same opening. Bea’s fifth entry and Ada’s sixth identify one payment. Ada’s seventh and Bea’s seventh identify the return. Match the shared contact identifier before comparing either observer’s local time. [Recorded entries](experiments/receipt_memory/neighbours.json)
+
+The CLI prepares whole spheres at levels 0–5. `--level 202` settles the included 3,226-home patch with its stated absorbing boundary. `--help` lists changes to funding, initial directions and receiving priority, the two-shot laboratory, and checkpoint and resume options.
+
+## Reproduce the measurements
+
+From this candidate directory, run `python3 -B verify.py` for the core checks. Use `python3 -B verify.py --full` for the extended comparisons. The experiment pages give their own acquisition or replay commands and dependencies.
+
+| Experiment | Reading to reproduce |
+| --- | --- |
+| [Two observers and one original](experiments/order/ack_readout/README.md) | Identify the payment that lets Ada acknowledge a page Bea received, and check which clock reading changes when a sender’s priority changes. |
+| [Bounded Level 202 observer trials](observer_trials/README.md) | Observer 0 receives the separate signal at credit 1954 and the original probe at 1955. In later continuations the two endpoints distinguish the source by the direction of 76 or 51 of 128 payments. |
+| [Whole-sphere recoil](experiments/recoil/README.md) | Change the incoming direction at a station while the subsequent probe follows the same route. Test which momentum assignments those paired records exclude. |
+| [Incident-port memory](experiments/port_memory/README.md) | All nine combinations of incident and ready door occur at Ada. Two candidate phase responses reproduce them and disagree on a coherent measurement. |
+| [A downstream detector](experiments/downstream/README.md) | Read the report that reaches a second station. Compare a funded receiver with a withheld grant and with preparations of equal parked parity. |
+| [Regional entropy and area](experiments/regional_entropy/README.md) | Two bystanders read the same four paid messages. Changing the question changes the entropy slope, giving an independent area measurement a sign to test. |
+| [OpenWave comparisons](openwave/README.md) | Follow all 31 measurements back to their premises. Replay the free-flight, charge, optical and collection controls used in the assessment. |
+
+The [candidate scorecard](SCORECARD.md) connects each OPH requirement to records, supplied apparatus and remaining premises. The [public data release](https://floatingpragma.ai/experiments/) holds the settled runs cited in the papers. Its identifier is `20261227-lir-v1`. The follow-up trials here identify their own openings and comparison data.

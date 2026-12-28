@@ -1,0 +1,70 @@
+{
+  "parent": {
+    "root": "5f02abd718e2ad8aecf4ffdb4e58e5a4ad38babc0087d705f0b276964a893c23",
+    "postflight": "f4d0fdfad9ba8d981010fddf2fc3d367a54cbaedccda1dc1a793ffb18fc28c97",
+    "fundedBooksSHA256": "1de4eca4a435fe161f6b87c1f783cbe574bcb23d6eb063681ac2b89fa1f327e2",
+    "fullLocalWords": 8758,
+    "externalShell": [
+      3,
+      5,
+      7,
+      9,
+      11,
+      1
+    ],
+    "activeStations": 6426,
+    "gatePostflightCredit": 1944,
+    "gatePostflightVersion": 3892,
+    "triggerTicket": [
+      19,
+      2,
+      649
+    ],
+    "triggerCredit": 1943
+  },
+  "coverage": {
+    "matchedPriorWorkingTickets": 6639699,
+    "smallestWorkingSideExposure": 8,
+    "outletPayments": 19300,
+    "outletSides": 430
+  },
+  "certificateContentsSHA256": "22d27a6b0dfb72e3319f2e217f6108018e97cbdf289d750f9201913855558102",
+  "stations": 6426,
+  "barrierMinLaplacian": 268435454,
+  "barrierMax": 62446954707,
+  "greenResidualNumerators": [
+    2,
+    2
+  ],
+  "greenScale": 35184372088832,
+  "greenAbsoluteError": "62446954707/4722366447685273124864",
+  "sources": {
+    "0": {
+      "shareCentre": "7088548712135/11977971063501",
+      "shareLo": "4757044479295238131018/8038280251074384411135",
+      "shareHi": "4757044479420132040432/8038280251074384411135",
+      "allWindowErrorUpper": "390259298393535264631287943464063431/60604680708880939726245963906416640"
+    },
+    "5": {
+      "shareCentre": "2444711175683/6116952046267",
+      "shareLo": "3281235771654252370703/8210033998179555751090",
+      "shareHi": "3281235771779146280117/8210033998179555751090",
+      "allWindowErrorUpper": "1043264102715249856543474841998106729/144432445526955276233688130980413440"
+    }
+  },
+  "heldExposures": [
+    128
+  ],
+  "intervals": {
+    "128": {
+      "0": [
+        70,
+        82
+      ],
+      "5": [
+        44,
+        58
+      ]
+    }
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "inputSHA256": {
+    "radar_contact_transfer_20261228/books.json.gz": "fcc4ac8f709052ba7922d7c8988f3850e675265890759c4c974af0ce57df53dc",
+    "radar_windows_20261228/books.json.gz": "5e882e3a6e94d561e2bb4e451e7f9a629a2901751766cbe4f728f0e2864c2258",
+    "radar_contact_transfer_20261228/readings.json": "5e0a70ef970927f75727974eefb994bd7606bb241b290fb7d77ccab4d9876543"
+  },
+  "root": "5f02abd718e2ad8aecf4ffdb4e58e5a4ad38babc0087d705f0b276964a893c23",
+  "bounds": [
+    [
+      0,
+      0,
+      657,
+      0
+    ],
+    [
+      3,
+      2,
+      658,
+      1
+    ]
+  ],
+  "originalIssueCredit": 1953,
+  "referenceAt0": {
+    "site": 0,
+    "peer": 5,
+    "version": 3925,
+    "credit": 1954,
+    "ticket": [
+      5,
+      2,
+      646
+    ]
+  },
+  "originalAt0": {
+    "withheld": {
+      "site": 0,
+      "peer": 3,
+      "version": 3925,
+      "credit": 1954,
+      "ticket": [
+        3,
+        2,
+        658
+      ]
+    },
+    "funded": {
+      "site": 0,
+      "peer": 3,
+      "version": 3927,
+      "credit": 1955,
+      "ticket": [
+        3,
+        2,
+        658
+      ]
+    }
+  },
+  "controlMix": {
+    "stopped": "two units in same holding at trigger",
+    "at": {
+      "site": 8,
+      "peer": 21,
+      "version": 3915,
+      "credit": 1956,
+      "ticket": [
+        8,
+        1,
+        653
+      ]
+    },
+    "openingSurplus": 2,
+    "certifiedLegs": 1976
+  },
+  "commonScale": 47,
+  "largestCoordinateTime": "190397",
+  "arms": {
+    "withheld": {
+      "endpoints": 4052,
+      "unorderedPairs": 0,
+      "stations": 749,
+      "coreReceipts": 2026,
+      "fullProbeAndControlSignalTickets": 2026,
+      "independentCompleteSignalTickets": 0,
+      "endpointsWithFixedCoordinates": 2026,
+      "incompleteIntervalEndpoints": 0,
+      "nativeClockBracket": {},
+      "models": {
+        "timelikeProbe": {
+          "nullTickets": 0,
+          "stations": 749,
+          "timelikeStationLinks": 3303,
+          "timelikeProbeTransfers": 2026,
+          "clocks": {
+            "segments": 3303,
+            "receiptIntervals": 1277,
+            "nullTransfers": 0,
+            "maxSquaredRatio": "1/4",
+            "maxTime": "4051"
+          }
+        },
+        "nullRelays": {
+          "nullTickets": 2026,
+          "stations": 749,
+          "timelikeStationLinks": 3303,
+          "timelikeProbeTransfers": 0,
+          "clocks": {
+            "segments": 3303,
+            "receiptIntervals": 1277,
+            "nullTransfers": 2026,
+            "maxSquaredRatio": "1/8",
+            "maxTime": "4051"
+          }
+        }
+      }
+    },
+    "funded": {
+      "endpoints": 4143,
+      "unorderedPairs": 9100,
+      "stations": 766,
+      "coreReceipts": 2026,
+      "fullProbeAndControlSignalTickets": 2071,
+      "independentCompleteSignalTickets": 45,
+      "endpointsWithFixedCoordinates": 2117,
+      "incompleteIntervalEndpoints": 1,
+      "nativeClockBracket": {
+        "candidates": 28,
+        "shortest": {
+          "site": 0,
+          "fromProbeReceipt": 1975,
+          "toProbeReceipt": 2026,
+          "transfersBetweenDetections": 51,
+          "detectorTickets": [
+            [
+              34,
+              2,
+              646,
+              1
+            ],
+            [
+              3,
+              2,
+              658,
+              1
+            ]
+          ],
+          "localReceiptTickets": [
+            [
+              5,
+              2,
+              646,
+              1
+            ],
+            [
+              3,
+              2,
+              658,
+              1
+            ]
+          ],
+          "independentReceipt": [
+            true,
+            false
+          ],
+          "credits": [
+            1954,
+            1955
+          ],
+          "detectorStations": [
+            19,
+            0
+          ],
+          "detectorCredits": [
+            1943,
+            1955
+          ]
+        },
+        "observerZero": {
+          "site": 0,
+          "fromProbeReceipt": 1975,
+          "toProbeReceipt": 2026,
+          "transfersBetweenDetections": 51,
+          "detectorTickets": [
+            [
+              34,
+              2,
+              646,
+              1
+            ],
+            [
+              3,
+              2,
+              658,
+              1
+            ]
+          ],
+          "localReceiptTickets": [
+            [
+              5,
+              2,
+              646,
+              1
+            ],
+            [
+              3,
+              2,
+              658,
+              1
+            ]
+          ],
+          "independentReceipt": [
+            true,
+            false
+          ],
+          "credits": [
+            1954,
+            1955
+          ],
+          "detectorStations": [
+            19,
+            0
+          ],
+          "detectorCredits": [
+            1943,
+            1955
+          ]
+        }
+      },
+      "models": {
+        "timelikeProbe": {
+          "nullTickets": 45,
+          "stations": 766,
+          "timelikeStationLinks": 3377,
+          "timelikeProbeTransfers": 2026,
+          "clocks": {
+            "segments": 3377,
+            "receiptIntervals": 1305,
+            "nullTransfers": 45,
+            "maxSquaredRatio": "2116",
+            "maxTime": "4051"
+          }
+        },
+        "nullRelays": {
+          "nullTickets": 2071,
+          "stations": 766,
+          "timelikeStationLinks": 3377,
+          "timelikeProbeTransfers": 0,
+          "clocks": {
+            "segments": 3377,
+            "receiptIntervals": 1305,
+            "nullTransfers": 2071,
+            "maxSquaredRatio": "2116",
+            "maxTime": "4051"
+          }
+        }
+      }
+    }
+  }
+}

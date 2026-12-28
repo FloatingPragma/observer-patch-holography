@@ -1,0 +1,127 @@
+{
+  "rootFingerprint": "5f02abd718e2ad8aecf4ffdb4e58e5a4ad38babc0087d705f0b276964a893c23",
+  "nativeBooksSHA256": "fcc4ac8f709052ba7922d7c8988f3850e675265890759c4c974af0ce57df53dc",
+  "geometryReceiptSHA256": "855fa5f4c7c337a9424033f069478c3bfd2377719ecde53267012b84e938468b",
+  "geometryColumns": [
+    "ticket endpoint",
+    "site",
+    "local version",
+    "local credit",
+    "signed compact word",
+    "hold before",
+    "hold after, excluding new grant",
+    "u numerator",
+    "v numerator"
+  ],
+  "arms": {
+    "withheld": {
+      "fullLocalWords": 5565,
+      "fullIssues": 2783,
+      "collections": 1,
+      "sites": 1088,
+      "booksSHA256": "7333eef25da02715fa409c1c9c6cb6ecb946dc941ebc5180306c55d988d32fe0",
+      "uniqueReceiptToIssue": 2782,
+      "workingContactsUsedBothDirections": 1302,
+      "observedInputReadyPairs": {
+        "0,0": 153,
+        "0,1": 643,
+        "0,2": 131,
+        "1,0": 184,
+        "1,1": 130,
+        "1,2": 604,
+        "2,0": 611,
+        "2,1": 145,
+        "2,2": 181
+      },
+      "largestJointTableAtOneSite": 4,
+      "completeNineSites": [],
+      "maxLocalOccupation": 1,
+      "inMetricInterval": {
+        "endpointEvents": 4052,
+        "timelikeProbeTickets": 2026,
+        "nullReferenceTickets": 0,
+        "cuts": 4053,
+        "unorderedPairs": 0,
+        "cutCountsByGrantedAndInFlight": {
+          "1,0": 2027,
+          "1,1": 2026
+        }
+      }
+    },
+    "funded": {
+      "fullLocalWords": 8758,
+      "fullIssues": 4380,
+      "collections": 2,
+      "sites": 1599,
+      "booksSHA256": "1de4eca4a435fe161f6b87c1f783cbe574bcb23d6eb063681ac2b89fa1f327e2",
+      "uniqueReceiptToIssue": 4378,
+      "workingContactsUsedBothDirections": 1994,
+      "observedInputReadyPairs": {
+        "0,0": 239,
+        "0,1": 985,
+        "0,2": 225,
+        "1,0": 269,
+        "1,1": 219,
+        "1,2": 956,
+        "2,0": 978,
+        "2,1": 237,
+        "2,2": 270
+      },
+      "largestJointTableAtOneSite": 6,
+      "completeNineSites": [],
+      "maxLocalOccupation": 1,
+      "inMetricInterval": {
+        "endpointEvents": 4143,
+        "timelikeProbeTickets": 2026,
+        "nullReferenceTickets": 45,
+        "cuts": 13244,
+        "unorderedPairs": 9100,
+        "cutCountsByGrantedAndInFlight": {
+          "1,0": 1976,
+          "1,1": 1975,
+          "2,0": 2300,
+          "2,1": 4647,
+          "2,2": 2346
+        }
+      }
+    },
+    "mixed": {
+      "fullLocalWords": 8760,
+      "fullIssues": 4381,
+      "collections": 2,
+      "sites": 1599,
+      "booksSHA256": "f7a5d2a16f8639898f5258a237b74c760c35c6d8a82c47bc9fa815fd7eb1d53f",
+      "uniqueReceiptToIssue": 4378,
+      "workingContactsUsedBothDirections": 1994,
+      "observedInputReadyPairs": {
+        "0,0": 239,
+        "0,1": 986,
+        "0,2": 224,
+        "1,0": 273,
+        "1,1": 216,
+        "1,2": 955,
+        "2,0": 976,
+        "2,1": 237,
+        "2,2": 272
+      },
+      "largestJointTableAtOneSite": 6,
+      "completeNineSites": [],
+      "maxLocalOccupation": 2,
+      "ambiguousIssue": [
+        [
+          8,
+          1,
+          653,
+          0
+        ],
+        8,
+        3915,
+        1956,
+        249,
+        2,
+        1
+      ]
+    }
+  },
+  "uncompressedEventsSHA256": "a18d35accefd502c7eed131f8af9715620004514eb7033e5a5a2d2a1ebac2311"
+}

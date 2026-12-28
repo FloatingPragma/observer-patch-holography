@@ -1,0 +1,91 @@
+{
+  "law": "level_indexed_repair/0.1",
+  "wholeLevel": 1,
+  "stock": 4,
+  "seed": 1477,
+  "placement": 1,
+  "original": "0bbd0a12e356702b140516fdab211fbdaa819a04e49470f061b447adc34cecdf",
+  "localPriorityChanges": 756,
+  "comparedFields": [
+    "stock",
+    "hand",
+    "sent",
+    "credit",
+    "debit",
+    "mask",
+    "known",
+    "front",
+    "direct",
+    "first",
+    "progress"
+  ],
+  "unchangedOtherTapes": 756,
+  "changedPageTables": 682,
+  "changedAdaPage": 57,
+  "changedOffers": 57,
+  "changedAckStamps": 4,
+  "changedSharedReadings": 57,
+  "firstChange": {
+    "receiver": [
+      "4",
+      1
+    ],
+    "before": [
+      [
+        "0",
+        0
+      ],
+      [
+        "7",
+        0
+      ],
+      [
+        "12",
+        0
+      ]
+    ],
+    "after": [
+      [
+        "0",
+        0
+      ],
+      [
+        "12",
+        0
+      ],
+      [
+        "7",
+        0
+      ]
+    ],
+    "changedHistory": "1336f33337cb8bad774e1a6c7b833e42d2d333c2c43c12ba21e1314379a0f293",
+    "lost": [
+      {
+        "sources": [
+          1,
+          4
+        ],
+        "writer": [
+          "4",
+          1
+        ],
+        "writerCredit": 9,
+        "AdaAcknowledgementCredit": 10
+      }
+    ],
+    "gained": [
+      {
+        "sources": [
+          1,
+          4
+        ],
+        "writer": [
+          "4",
+          1
+        ],
+        "writerCredit": 8,
+        "AdaAcknowledgementCredit": 10
+      }
+    ]
+  }
+}

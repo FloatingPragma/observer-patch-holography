@@ -1,0 +1,188 @@
+{
+  "gate": 3,
+  "neighbours": [
+    6,
+    12,
+    0
+  ],
+  "menus": [
+    [
+      5,
+      6,
+      6,
+      6,
+      11,
+      15,
+      23
+    ],
+    [
+      5,
+      9,
+      11,
+      12,
+      12,
+      12,
+      21
+    ],
+    [
+      0,
+      0,
+      0,
+      9,
+      15,
+      21,
+      23
+    ]
+  ],
+  "sourceWordLength": 4,
+  "recoveredMultiplicities": 15,
+  "testedWords": 81,
+  "commonProbeLength": 68,
+  "firstSubsequentPayee": 12,
+  "verifiedScienceLegs": 72900,
+  "clock": {
+    "trainingCounts": [
+      15,
+      10,
+      12
+    ],
+    "otherCounts": [
+      11,
+      14,
+      12
+    ],
+    "firstDifferentReceipt": [
+      [
+        101,
+        6
+      ],
+      [
+        101,
+        12
+      ]
+    ],
+    "finalCredit": 132
+  },
+  "classes": [
+    {
+      "counts": [
+        0,
+        0,
+        4
+      ],
+      "permutations": 1
+    },
+    {
+      "counts": [
+        0,
+        1,
+        3
+      ],
+      "permutations": 4
+    },
+    {
+      "counts": [
+        0,
+        2,
+        2
+      ],
+      "permutations": 6
+    },
+    {
+      "counts": [
+        0,
+        3,
+        1
+      ],
+      "permutations": 4
+    },
+    {
+      "counts": [
+        0,
+        4,
+        0
+      ],
+      "permutations": 1
+    },
+    {
+      "counts": [
+        1,
+        0,
+        3
+      ],
+      "permutations": 4
+    },
+    {
+      "counts": [
+        1,
+        1,
+        2
+      ],
+      "permutations": 12
+    },
+    {
+      "counts": [
+        1,
+        2,
+        1
+      ],
+      "permutations": 12
+    },
+    {
+      "counts": [
+        1,
+        3,
+        0
+      ],
+      "permutations": 4
+    },
+    {
+      "counts": [
+        2,
+        0,
+        2
+      ],
+      "permutations": 6
+    },
+    {
+      "counts": [
+        2,
+        1,
+        1
+      ],
+      "permutations": 12
+    },
+    {
+      "counts": [
+        2,
+        2,
+        0
+      ],
+      "permutations": 6
+    },
+    {
+      "counts": [
+        3,
+        0,
+        1
+      ],
+      "permutations": 4
+    },
+    {
+      "counts": [
+        3,
+        1,
+        0
+      ],
+      "permutations": 4
+    },
+    {
+      "counts": [
+        4,
+        0,
+        0
+      ],
+      "permutations": 1
+    }
+  ]
+}

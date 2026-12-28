@@ -1,0 +1,196 @@
+{
+  "planSHA256": "aab0a850fbdc2ebd24a40d3db6f80c756e65b24dc30fc67c8329a60aff67de9d",
+  "targetSHA256": "2cb8ae13cc2b3cc00e92b2a92b8cbc90f46624161448f506bce202270ff8291b",
+  "bands": {
+    "original": {
+      "3": [
+        0.05051620280135246,
+        0.05373211253033746
+      ],
+      "4": [
+        0.06829677830780399,
+        0.0724252486734424
+      ],
+      "5": [
+        0.07652670328765251,
+        0.08107811454660065
+      ],
+      "6": [
+        0.08099730050300315,
+        0.08577859970975826
+      ]
+    },
+    "doubled": {
+      "3": [
+        0.050979936942539585,
+        0.05321826864136814
+      ],
+      "4": [
+        0.06889985175952272,
+        0.07175620949550356
+      ],
+      "5": [
+        0.07719427166741383,
+        0.0803372335873702
+      ],
+      "6": [
+        0.08169990342320602,
+        0.08499869132148788
+      ]
+    }
+  },
+  "lookup": [
+    {
+      "level": 4,
+      "source": "fillable",
+      "signedPageSHA256": "9bb95d3a5e911ec54a59e97acf726223dad8c285ee7966fc2c25be0b31dbd238",
+      "allPeakCount": 38,
+      "binsInPredictedBands": {
+        "original": {
+          "3": [
+            6828
+          ],
+          "4": [
+            9217
+          ],
+          "5": [
+            10323
+          ],
+          "6": [
+            10924
+          ]
+        },
+        "doubled": {
+          "3": [
+            6828
+          ],
+          "4": [
+            9217
+          ],
+          "5": [
+            10323
+          ],
+          "6": [
+            10924
+          ]
+        }
+      }
+    },
+    {
+      "level": 4,
+      "source": "alreadyFull",
+      "signedPageSHA256": "71af88f0d4c64e03a23ea1cd022fbbb4f292bf13786d456a8f8510619989cfd7",
+      "allPeakCount": 3,
+      "binsInPredictedBands": {
+        "original": {
+          "3": [],
+          "4": [],
+          "5": [],
+          "6": []
+        },
+        "doubled": {
+          "3": [],
+          "4": [],
+          "5": [],
+          "6": []
+        }
+      }
+    },
+    {
+      "level": 4,
+      "source": "disconnected",
+      "signedPageSHA256": null,
+      "allPeakCount": 0,
+      "binsInPredictedBands": {
+        "original": {
+          "3": [],
+          "4": [],
+          "5": [],
+          "6": []
+        },
+        "doubled": {
+          "3": [],
+          "4": [],
+          "5": [],
+          "6": []
+        }
+      }
+    },
+    {
+      "level": 202,
+      "source": "fillable",
+      "signedPageSHA256": "9bb95d3a5e911ec54a59e97acf726223dad8c285ee7966fc2c25be0b31dbd238",
+      "allPeakCount": 38,
+      "binsInPredictedBands": {
+        "original": {
+          "3": [
+            6828
+          ],
+          "4": [
+            9217
+          ],
+          "5": [
+            10323
+          ],
+          "6": [
+            10924
+          ]
+        },
+        "doubled": {
+          "3": [
+            6828
+          ],
+          "4": [
+            9217
+          ],
+          "5": [
+            10323
+          ],
+          "6": [
+            10924
+          ]
+        }
+      }
+    },
+    {
+      "level": 202,
+      "source": "alreadyFull",
+      "signedPageSHA256": "71af88f0d4c64e03a23ea1cd022fbbb4f292bf13786d456a8f8510619989cfd7",
+      "allPeakCount": 3,
+      "binsInPredictedBands": {
+        "original": {
+          "3": [],
+          "4": [],
+          "5": [],
+          "6": []
+        },
+        "doubled": {
+          "3": [],
+          "4": [],
+          "5": [],
+          "6": []
+        }
+      }
+    },
+    {
+      "level": 202,
+      "source": "disconnected",
+      "signedPageSHA256": null,
+      "allPeakCount": 0,
+      "binsInPredictedBands": {
+        "original": {
+          "3": [],
+          "4": [],
+          "5": [],
+          "6": []
+        },
+        "doubled": {
+          "3": [],
+          "4": [],
+          "5": [],
+          "6": []
+        }
+      }
+    }
+  ]
+}

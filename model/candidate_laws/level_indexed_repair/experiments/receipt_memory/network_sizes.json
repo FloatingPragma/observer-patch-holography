@@ -1,0 +1,98 @@
+{
+  "version": "level_indexed_repair/0.1",
+  "settings": {
+    "placement": 1,
+    "seed": 1477,
+    "stock": 4,
+    "mute_fifth": false,
+    "reverse_priority": false
+  },
+  "command": "python3 -B run.py --level <level> --json",
+  "conditions": "Ordinary service. Every run settled and every working register ended with one resident. Credits refer to each observer's own book.",
+  "results": [
+    {
+      "level": 0,
+      "domain": "whole sphere",
+      "triangles": 20,
+      "payments": 3184,
+      "absorbed": 114,
+      "finalCredits": {
+        "Ada": 98,
+        "Bea": 95
+      },
+      "historyDigest": "7c7bcb2c3af39047e2954f89a9333526c9fd3d0a3e9f409d702d1488e7275fa6"
+    },
+    {
+      "level": 1,
+      "domain": "whole sphere",
+      "triangles": 80,
+      "payments": 77492,
+      "absorbed": 474,
+      "finalCredits": {
+        "Ada": 578,
+        "Bea": 582
+      },
+      "historyDigest": "0bbd0a12e356702b140516fdab211fbdaa819a04e49470f061b447adc34cecdf"
+    },
+    {
+      "level": 2,
+      "domain": "whole sphere",
+      "triangles": 320,
+      "payments": 1630122,
+      "absorbed": 1914,
+      "finalCredits": {
+        "Ada": 2504,
+        "Bea": 2512
+      },
+      "historyDigest": "77eb707e073ee3ba04910515f73ff23d8bfc1a23ac19638023fed297644937ae"
+    },
+    {
+      "level": 3,
+      "domain": "whole sphere",
+      "triangles": 1280,
+      "payments": 4951931,
+      "absorbed": 7650,
+      "finalCredits": {
+        "Ada": 1654,
+        "Bea": 1669
+      },
+      "historyDigest": "00085b58497917ba09aa7abf36f9e313f3908f5172b707af43556c2ba3f4acf1"
+    },
+    {
+      "level": 4,
+      "domain": "whole sphere",
+      "triangles": 5120,
+      "payments": 21059970,
+      "absorbed": 30600,
+      "finalCredits": {
+        "Ada": 3429,
+        "Bea": 3414
+      },
+      "historyDigest": "593329dc78781c4b948873abee5b3978971f849a7e719c2d76ef13654a839eab"
+    },
+    {
+      "level": 5,
+      "domain": "whole sphere",
+      "triangles": 20480,
+      "payments": 83563278,
+      "absorbed": 122400,
+      "finalCredits": {
+        "Ada": 2650,
+        "Bea": 2666
+      },
+      "historyDigest": "c7d5c1912d7d52903c398f18e2ef00aa79164b3d9fee58013787224a86950398"
+    },
+    {
+      "level": 202,
+      "domain": "bounded patch",
+      "triangles": 3226,
+      "payments": 6643230,
+      "absorbed": 19278,
+      "finalCredits": {
+        "Ada": 1913,
+        "Bea": 1893
+      },
+      "historyDigest": "56171ebac86e7a99bd7ad1d63d3214215b310cddb545c73f982a0af6a6a02d3a"
+    }
+  ]
+}

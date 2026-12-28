@@ -1,0 +1,302 @@
+{
+  "parent": "f4d0fdfad9ba8d981010fddf2fc3d367a54cbaedccda1dc1a793ffb18fc28c97",
+  "booksSHA256": "cd8b8b4c710706a4f0a25f4702eaf1c287eb9fd2481b480e71326816e126e709",
+  "cases": {
+    "0": {
+      "crossings": 131,
+      "windows": 8515,
+      "bothFunded": 0,
+      "correctedMisses": 0,
+      "uncorrectedMisses": 4134,
+      "examples": {
+        "net": {
+          "crossings": [
+            1,
+            2
+          ],
+          "actual": [
+            0,
+            0
+          ],
+          "estimate": [
+            -1,
+            1
+          ],
+          "localCuts": [
+            [
+              {
+                "receiver": 5,
+                "credit": 1956,
+                "version": 3931,
+                "net": 19,
+                "corrected": 19
+              },
+              {
+                "receiver": 0,
+                "credit": 1957,
+                "version": 3932,
+                "net": 18,
+                "corrected": 19
+              }
+            ],
+            [
+              {
+                "receiver": 5,
+                "credit": 1937,
+                "version": 3877,
+                "net": 3,
+                "corrected": 4
+              },
+              {
+                "receiver": 0,
+                "credit": 1937,
+                "version": 3878,
+                "net": 4,
+                "corrected": 4
+              }
+            ]
+          ]
+        }
+      },
+      "closedLocalReadings": [
+        78,
+        0
+      ],
+      "payments": 49342
+    },
+    "5": {
+      "crossings": 131,
+      "windows": 8515,
+      "bothFunded": 0,
+      "correctedMisses": 0,
+      "uncorrectedMisses": 4108,
+      "examples": {
+        "net": {
+          "crossings": [
+            1,
+            2
+          ],
+          "actual": [
+            0,
+            0
+          ],
+          "estimate": [
+            1,
+            -1
+          ],
+          "localCuts": [
+            [
+              {
+                "receiver": 0,
+                "credit": 1957,
+                "version": 3931,
+                "net": 17,
+                "corrected": 18
+              },
+              {
+                "receiver": 5,
+                "credit": 1957,
+                "version": 3932,
+                "net": 18,
+                "corrected": 18
+              }
+            ],
+            [
+              {
+                "receiver": 0,
+                "credit": 1936,
+                "version": 3877,
+                "net": 5,
+                "corrected": 5
+              },
+              {
+                "receiver": 5,
+                "credit": 1937,
+                "version": 3878,
+                "net": 4,
+                "corrected": 5
+              }
+            ]
+          ]
+        }
+      },
+      "closedLocalReadings": [
+        0,
+        75
+      ],
+      "payments": 49382
+    },
+    "single": {
+      "crossings": 182,
+      "windows": 16471,
+      "bothFunded": 15477,
+      "correctedMisses": 0,
+      "uncorrectedMisses": 8265,
+      "examples": {
+        "net": {
+          "crossings": [
+            1,
+            2
+          ],
+          "actual": [
+            0,
+            0
+          ],
+          "estimate": [
+            -1,
+            1
+          ],
+          "localCuts": [
+            [
+              {
+                "receiver": 5,
+                "credit": 1956,
+                "version": 3931,
+                "net": 19,
+                "corrected": 19
+              },
+              {
+                "receiver": 0,
+                "credit": 1957,
+                "version": 3932,
+                "net": 18,
+                "corrected": 19
+              }
+            ],
+            [
+              {
+                "receiver": 5,
+                "credit": 1937,
+                "version": 3877,
+                "net": 3,
+                "corrected": 4
+              },
+              {
+                "receiver": 0,
+                "credit": 1937,
+                "version": 3878,
+                "net": 4,
+                "corrected": 4
+              }
+            ]
+          ]
+        }
+      },
+      "closedLocalReadings": [
+        32,
+        32
+      ],
+      "payments": 79763
+    },
+    "paired": {
+      "crossings": 182,
+      "windows": 16471,
+      "bothFunded": 15477,
+      "correctedMisses": 1407,
+      "uncorrectedMisses": 8972,
+      "examples": {
+        "net": {
+          "crossings": [
+            1,
+            2
+          ],
+          "actual": [
+            0,
+            0
+          ],
+          "estimate": [
+            -1,
+            1
+          ],
+          "localCuts": [
+            [
+              {
+                "receiver": 5,
+                "credit": 1956,
+                "version": 3931,
+                "net": 19,
+                "corrected": 19
+              },
+              {
+                "receiver": 0,
+                "credit": 1957,
+                "version": 3932,
+                "net": 18,
+                "corrected": 19
+              }
+            ],
+            [
+              {
+                "receiver": 5,
+                "credit": 1937,
+                "version": 3877,
+                "net": 3,
+                "corrected": 4
+              },
+              {
+                "receiver": 0,
+                "credit": 1937,
+                "version": 3878,
+                "net": 4,
+                "corrected": 4
+              }
+            ]
+          ]
+        },
+        "corrected": {
+          "crossings": [
+            1,
+            57
+          ],
+          "actual": [
+            10,
+            10
+          ],
+          "estimate": [
+            9,
+            10
+          ],
+          "localCuts": [
+            [
+              {
+                "receiver": 5,
+                "credit": 1956,
+                "version": 3931,
+                "net": 19,
+                "corrected": 19
+              },
+              {
+                "receiver": 5,
+                "credit": 2034,
+                "version": 4096,
+                "net": 28,
+                "corrected": 28
+              }
+            ],
+            [
+              {
+                "receiver": 5,
+                "credit": 1937,
+                "version": 3877,
+                "net": 3,
+                "corrected": 4
+              },
+              {
+                "receiver": 5,
+                "credit": 2006,
+                "version": 4025,
+                "net": 13,
+                "corrected": 14
+              }
+            ]
+          ]
+        }
+      },
+      "closedLocalReadings": [
+        32,
+        32
+      ],
+      "payments": 79763
+    }
+  }
+}

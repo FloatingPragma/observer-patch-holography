@@ -1,0 +1,623 @@
+{
+  "preparation": {
+    "root": "5f02abd718e2ad8aecf4ffdb4e58e5a4ad38babc0087d705f0b276964a893c23",
+    "postflight": "f4d0fdfad9ba8d981010fddf2fc3d367a54cbaedccda1dc1a793ffb18fc28c97",
+    "fundedBooksSHA256": "1de4eca4a435fe161f6b87c1f783cbe574bcb23d6eb063681ac2b89fa1f327e2",
+    "fullLocalWords": 8758,
+    "externalShell": [
+      3,
+      5,
+      7,
+      9,
+      11,
+      1
+    ],
+    "activeStations": 6426,
+    "gatePostflightCredit": 1944,
+    "gatePostflightVersion": 3892,
+    "triggerTicket": [
+      19,
+      2,
+      649
+    ],
+    "triggerCredit": 1943
+  },
+  "gate": 19,
+  "peers": [
+    6,
+    34,
+    8
+  ],
+  "tests": [
+    {
+      "neighbours": [
+        6,
+        34
+      ],
+      "arms": [
+        "6-for-34",
+        "34-for-6"
+      ],
+      "issuesAndReceipts": [
+        [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "changedGateVersions": [
+        3895,
+        3897,
+        3899,
+        3905,
+        3907
+      ],
+      "laterStationsWithDifferentCompactWords": 0,
+      "laterStationsWithDifferentBookFields": 4,
+      "sameLaterGateBook": true,
+      "differingLaterAbsoluteBooks": true
+    },
+    {
+      "neighbours": [
+        6,
+        8
+      ],
+      "arms": [
+        "6-for-8",
+        "8-for-6"
+      ],
+      "issuesAndReceipts": [
+        [
+          [
+            3,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      ],
+      "changedGateVersions": [
+        3893,
+        3895,
+        3897,
+        3899,
+        3901
+      ],
+      "laterStationsWithDifferentCompactWords": 0,
+      "laterStationsWithDifferentBookFields": 4,
+      "sameLaterGateBook": true,
+      "differingLaterAbsoluteBooks": true
+    },
+    {
+      "neighbours": [
+        34,
+        8
+      ],
+      "arms": [
+        "34-for-8",
+        "8-for-34"
+      ],
+      "issuesAndReceipts": [
+        [
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      ],
+      "changedGateVersions": [
+        3893
+      ],
+      "laterStationsWithDifferentCompactWords": 0,
+      "laterStationsWithDifferentBookFields": 5,
+      "sameLaterGateBook": true,
+      "differingLaterAbsoluteBooks": true
+    }
+  ],
+  "runs": {
+    "blank": {
+      "grants": 0,
+      "workingMechanicsSHA256": "9805812e8ac713badf917076cd11263a39682f06536f39d3d314689b81bd6673",
+      "scienceIssues": 0,
+      "gateReceipts": [],
+      "laterProbeIssues": 76,
+      "laterFirstPayee": 8,
+      "laterRouteSHA256": "da15152e0d0097ff13ca141827c1f2b3d30cf308bb2695f26b03e6d64d9d9395",
+      "laterAbsoluteBooksSHA256": "64a2a885d609c5e6be0c2519991cb398f0c936c7de900c920226ebe449f8cd02",
+      "closedGateClock": [
+        1944,
+        3892
+      ]
+    },
+    "singleAtGate": {
+      "grants": 1,
+      "workingMechanicsSHA256": "83e04f1bf6662a6c767a8b7b62fc24dd648a53b470a1066a3ed7a3a543385c2e",
+      "scienceIssues": 76,
+      "gateReceipts": [],
+      "laterProbeIssues": 1733,
+      "laterFirstPayee": 6,
+      "laterRouteSHA256": "1a3162daedc967ddb543e471d3995da9db43f8e972606978c3d0004b2d78d140",
+      "laterAbsoluteBooksSHA256": "80133265b877fff47335fc61753d68243f73323d73ac6fb51a8c35042cc47243",
+      "closedGateClock": [
+        1944,
+        3893
+      ]
+    },
+    "6-for-34": {
+      "grants": 5,
+      "workingMechanicsSHA256": "cb69f97dd35772bc6c7fdad099a4a7649582c908e9983faed4178bee7d4bf83d",
+      "scienceIssues": 2954,
+      "gateReceipts": [
+        [
+          6,
+          1945,
+          3893,
+          31
+        ],
+        [
+          6,
+          1946,
+          3895,
+          31
+        ],
+        [
+          34,
+          1947,
+          3897,
+          31
+        ],
+        [
+          6,
+          1948,
+          3899,
+          31
+        ],
+        [
+          34,
+          1949,
+          3901,
+          31
+        ],
+        [
+          6,
+          1950,
+          3903,
+          31
+        ],
+        [
+          34,
+          1951,
+          3905,
+          31
+        ],
+        [
+          8,
+          1952,
+          3907,
+          31
+        ]
+      ],
+      "laterProbeIssues": 200,
+      "laterFirstPayee": 34,
+      "laterRouteSHA256": "ed3bc22f53d29cf1bb25b4fe6b169b9559dc22c9f6209e7d726713701ab38aab",
+      "laterAbsoluteBooksSHA256": "3f8289ea00705a3796ab3289d11789b07009555dac97eb63bcd77e801e89543b",
+      "closedGateClock": [
+        1952,
+        3908
+      ]
+    },
+    "34-for-6": {
+      "grants": 5,
+      "workingMechanicsSHA256": "cb69f97dd35772bc6c7fdad099a4a7649582c908e9983faed4178bee7d4bf83d",
+      "scienceIssues": 2954,
+      "gateReceipts": [
+        [
+          6,
+          1945,
+          3893,
+          31
+        ],
+        [
+          34,
+          1946,
+          3895,
+          31
+        ],
+        [
+          6,
+          1947,
+          3897,
+          31
+        ],
+        [
+          34,
+          1948,
+          3899,
+          31
+        ],
+        [
+          34,
+          1949,
+          3901,
+          31
+        ],
+        [
+          6,
+          1950,
+          3903,
+          31
+        ],
+        [
+          8,
+          1951,
+          3905,
+          31
+        ],
+        [
+          34,
+          1952,
+          3907,
+          31
+        ]
+      ],
+      "laterProbeIssues": 200,
+      "laterFirstPayee": 34,
+      "laterRouteSHA256": "ed3bc22f53d29cf1bb25b4fe6b169b9559dc22c9f6209e7d726713701ab38aab",
+      "laterAbsoluteBooksSHA256": "a7a5a32d8cce1cd8c8f24bcdf1e5a306028e168ae65e799862d307f6e03de2a6",
+      "closedGateClock": [
+        1952,
+        3908
+      ]
+    },
+    "6-for-8": {
+      "grants": 5,
+      "workingMechanicsSHA256": "02266fbe7eafefc779cf38fb124198b0706268e52397fabcd70c210b47bd624e",
+      "scienceIssues": 2951,
+      "gateReceipts": [
+        [
+          6,
+          1945,
+          3893,
+          31
+        ],
+        [
+          6,
+          1946,
+          3895,
+          31
+        ],
+        [
+          34,
+          1947,
+          3897,
+          31
+        ],
+        [
+          6,
+          1948,
+          3899,
+          31
+        ],
+        [
+          8,
+          1949,
+          3901,
+          31
+        ],
+        [
+          34,
+          1950,
+          3903,
+          31
+        ],
+        [
+          6,
+          1951,
+          3905,
+          31
+        ],
+        [
+          8,
+          1952,
+          3907,
+          31
+        ]
+      ],
+      "laterProbeIssues": 511,
+      "laterFirstPayee": 34,
+      "laterRouteSHA256": "ba8444be13584d60235d955a2003e90b99877a2261b6a07094ac46df4d79d38e",
+      "laterAbsoluteBooksSHA256": "0976aabd4e8fb8878250e9b798161e7adb4db5e3dc07ea28ee344e645d85eff8",
+      "closedGateClock": [
+        1952,
+        3908
+      ]
+    },
+    "8-for-6": {
+      "grants": 5,
+      "workingMechanicsSHA256": "02266fbe7eafefc779cf38fb124198b0706268e52397fabcd70c210b47bd624e",
+      "scienceIssues": 2951,
+      "gateReceipts": [
+        [
+          8,
+          1945,
+          3893,
+          31
+        ],
+        [
+          8,
+          1946,
+          3895,
+          31
+        ],
+        [
+          6,
+          1947,
+          3897,
+          31
+        ],
+        [
+          34,
+          1948,
+          3899,
+          31
+        ],
+        [
+          6,
+          1949,
+          3901,
+          31
+        ],
+        [
+          34,
+          1950,
+          3903,
+          31
+        ],
+        [
+          6,
+          1951,
+          3905,
+          31
+        ],
+        [
+          8,
+          1952,
+          3907,
+          31
+        ]
+      ],
+      "laterProbeIssues": 511,
+      "laterFirstPayee": 34,
+      "laterRouteSHA256": "ba8444be13584d60235d955a2003e90b99877a2261b6a07094ac46df4d79d38e",
+      "laterAbsoluteBooksSHA256": "ac8040cc0546ffd5e45b9499437a2b52d11614610f4137ed56f7196ea9f832b6",
+      "closedGateClock": [
+        1952,
+        3908
+      ]
+    },
+    "34-for-8": {
+      "grants": 5,
+      "workingMechanicsSHA256": "8abb2c632abe75b2158b7cc1731902ac2211e08f0fee0f0175c0ea55239a7c29",
+      "scienceIssues": 2744,
+      "gateReceipts": [
+        [
+          34,
+          1945,
+          3893,
+          31
+        ],
+        [
+          8,
+          1946,
+          3895,
+          31
+        ],
+        [
+          6,
+          1947,
+          3897,
+          31
+        ],
+        [
+          34,
+          1948,
+          3899,
+          31
+        ],
+        [
+          34,
+          1949,
+          3901,
+          31
+        ],
+        [
+          34,
+          1950,
+          3903,
+          31
+        ],
+        [
+          6,
+          1951,
+          3905,
+          31
+        ],
+        [
+          8,
+          1952,
+          3907,
+          31
+        ]
+      ],
+      "laterProbeIssues": 734,
+      "laterFirstPayee": 34,
+      "laterRouteSHA256": "089820301d5e02c66684e5028f602602e3b1f08468488eaef4b1691b2a8aa49f",
+      "laterAbsoluteBooksSHA256": "7df3591421fc73013f1027137c82b8d8d748087b69b710dab52ddd33156c5186",
+      "closedGateClock": [
+        1952,
+        3908
+      ]
+    },
+    "8-for-34": {
+      "grants": 5,
+      "workingMechanicsSHA256": "8abb2c632abe75b2158b7cc1731902ac2211e08f0fee0f0175c0ea55239a7c29",
+      "scienceIssues": 2744,
+      "gateReceipts": [
+        [
+          8,
+          1945,
+          3893,
+          31
+        ],
+        [
+          8,
+          1946,
+          3895,
+          31
+        ],
+        [
+          6,
+          1947,
+          3897,
+          31
+        ],
+        [
+          34,
+          1948,
+          3899,
+          31
+        ],
+        [
+          34,
+          1949,
+          3901,
+          31
+        ],
+        [
+          34,
+          1950,
+          3903,
+          31
+        ],
+        [
+          6,
+          1951,
+          3905,
+          31
+        ],
+        [
+          8,
+          1952,
+          3907,
+          31
+        ]
+      ],
+      "laterProbeIssues": 734,
+      "laterFirstPayee": 34,
+      "laterRouteSHA256": "089820301d5e02c66684e5028f602602e3b1f08468488eaef4b1691b2a8aa49f",
+      "laterAbsoluteBooksSHA256": "dd064fdee304d3f9767c637c5098a416feb71f4859af2f42b9d1d65ef8763d2c",
+      "closedGateClock": [
+        1952,
+        3908
+      ]
+    },
+    "boundary": {
+      "grants": 430,
+      "workingMechanicsSHA256": "9805812e8ac713badf917076cd11263a39682f06536f39d3d314689b81bd6673",
+      "scienceIssues": 19278,
+      "gateReceipts": [
+        [
+          6,
+          1945,
+          3893,
+          31
+        ],
+        [
+          8,
+          1946,
+          3895,
+          31
+        ],
+        [
+          34,
+          1947,
+          3897,
+          31
+        ]
+      ],
+      "laterProbeIssues": 76,
+      "laterFirstPayee": 8,
+      "laterRouteSHA256": "da15152e0d0097ff13ca141827c1f2b3d30cf308bb2695f26b03e6d64d9d9395",
+      "laterAbsoluteBooksSHA256": "6b68209636e8848bacaf17ad047f7edfb66c9e051288d84e69514e3ee319a337",
+      "closedGateClock": [
+        1947,
+        3898
+      ]
+    }
+  }
+}

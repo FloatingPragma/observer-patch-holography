@@ -1,0 +1,414 @@
+{
+  "ordinary": {
+    "recordSHA256": "fdd1f246b25aa13adc57e51a0b4e83a70dc8ce375f03f52b69b62e965529bb42",
+    "adaFirst": {
+      "at": 76,
+      "via": [
+        7,
+        2,
+        26
+      ],
+      "writer": [
+        449,
+        56
+      ],
+      "localSeal": false,
+      "packetLabels": 19
+    },
+    "beaFirst": {
+      "at": 78,
+      "via": [
+        4,
+        1,
+        26
+      ],
+      "writer": [
+        449,
+        56
+      ],
+      "localSeal": false,
+      "packetLabels": 19
+    },
+    "acknowledgement": {
+      "writer": [
+        449,
+        56
+      ],
+      "offeredOn": [
+        0,
+        1,
+        27
+      ],
+      "beaReceiptCredit": 79,
+      "returnedOn": [
+        7,
+        2,
+        27
+      ],
+      "beaSendCredit": 81,
+      "adaReceiptCredit": 79,
+      "packetLabels": 19
+    },
+    "cut": {
+      "78": {
+        "ack": false,
+        "homes": 5781,
+        "words": 329169
+      },
+      "79": {
+        "ack": true,
+        "homes": 5951,
+        "words": 342587
+      },
+      "80": {
+        "ack": true,
+        "homes": 6053,
+        "words": 355531
+      },
+      "81": {
+        "ack": true,
+        "homes": 6104,
+        "words": 364523
+      },
+      "82": {
+        "ack": true,
+        "homes": 6277,
+        "words": 378789
+      }
+    }
+  },
+  "reversed": {
+    "recordSHA256": "3e286ea9a0572db0441906b4c5d8b291aa6e20d8bd07b345a410828e045aa29f",
+    "adaFirst": {
+      "at": 78,
+      "via": [
+        7,
+        2,
+        26
+      ],
+      "writer": [
+        288,
+        54
+      ],
+      "localSeal": false,
+      "packetLabels": 19
+    },
+    "beaFirst": {
+      "at": 76,
+      "via": [
+        4,
+        1,
+        26
+      ],
+      "writer": [
+        288,
+        54
+      ],
+      "localSeal": false,
+      "packetLabels": 19
+    },
+    "acknowledgement": {
+      "writer": [
+        288,
+        54
+      ],
+      "offeredOn": [
+        0,
+        1,
+        27
+      ],
+      "beaReceiptCredit": 81,
+      "returnedOn": [
+        7,
+        2,
+        27
+      ],
+      "beaSendCredit": 81,
+      "adaReceiptCredit": 81,
+      "packetLabels": 19
+    },
+    "cut": {
+      "78": {
+        "ack": false,
+        "homes": 5781,
+        "words": 329169
+      },
+      "79": {
+        "ack": false,
+        "homes": 5937,
+        "words": 346170
+      },
+      "80": {
+        "ack": false,
+        "homes": 6040,
+        "words": 359370
+      },
+      "81": {
+        "ack": true,
+        "homes": 6104,
+        "words": 364523
+      },
+      "82": {
+        "ack": true,
+        "homes": 6266,
+        "words": 383417
+      }
+    }
+  },
+  "compared": {
+    "0": {
+      "firstArrival": [
+        {
+          "at": 1,
+          "fromContact": [
+            7,
+            2,
+            1
+          ],
+          "labels": 0
+        },
+        {
+          "at": 1,
+          "fromContact": [
+            1025,
+            0,
+            1
+          ],
+          "labels": 0
+        }
+      ],
+      "firstDifferentLabelAtSameCredit": [
+        {
+          "at": 40,
+          "fromContact": [
+            7,
+            2,
+            14
+          ],
+          "labels": 2
+        },
+        {
+          "at": 40,
+          "fromContact": [
+            1025,
+            0,
+            14
+          ],
+          "labels": 0
+        }
+      ],
+      "firstDirectReading": [
+        {
+          "at": 1,
+          "fromContact": [
+            7,
+            2,
+            1
+          ],
+          "labels": 0,
+          "carried": null,
+          "echoOf": null,
+          "peerCredit": 3
+        },
+        {
+          "at": 3,
+          "fromContact": [
+            7,
+            2,
+            1
+          ],
+          "labels": 0,
+          "carried": null,
+          "echoOf": null,
+          "peerCredit": 3
+        }
+      ],
+      "firstDirectPacketContent": [
+        {
+          "at": 76,
+          "fromContact": [
+            7,
+            2,
+            26
+          ],
+          "labels": 19,
+          "carried": [
+            449,
+            56
+          ],
+          "echoOf": null,
+          "peerCredit": 78
+        },
+        {
+          "at": 78,
+          "fromContact": [
+            7,
+            2,
+            26
+          ],
+          "labels": 19,
+          "carried": [
+            288,
+            54
+          ],
+          "echoOf": null,
+          "peerCredit": 78
+        }
+      ]
+    },
+    "7": {
+      "firstArrival": [
+        {
+          "at": 1,
+          "fromContact": [
+            0,
+            1,
+            1
+          ],
+          "labels": 0
+        },
+        {
+          "at": 1,
+          "fromContact": [
+            4,
+            1,
+            1
+          ],
+          "labels": 0
+        }
+      ],
+      "firstDifferentLabelAtSameCredit": [
+        {
+          "at": 40,
+          "fromContact": [
+            0,
+            1,
+            14
+          ],
+          "labels": 0
+        },
+        {
+          "at": 40,
+          "fromContact": [
+            4,
+            1,
+            14
+          ],
+          "labels": 2
+        }
+      ],
+      "firstDirectReading": [
+        {
+          "at": 1,
+          "fromContact": [
+            0,
+            1,
+            1
+          ],
+          "labels": 0,
+          "carried": null,
+          "echoOf": null,
+          "peerCredit": 0
+        },
+        {
+          "at": 3,
+          "fromContact": [
+            0,
+            1,
+            1
+          ],
+          "labels": 0,
+          "carried": null,
+          "echoOf": null,
+          "peerCredit": 0
+        }
+      ],
+      "firstDirectPacketContent": [
+        {
+          "at": 79,
+          "fromContact": [
+            0,
+            1,
+            27
+          ],
+          "labels": 19,
+          "carried": [
+            449,
+            56
+          ],
+          "echoOf": null,
+          "peerCredit": 78
+        },
+        {
+          "at": 81,
+          "fromContact": [
+            0,
+            1,
+            27
+          ],
+          "labels": 19,
+          "carried": [
+            288,
+            54
+          ],
+          "echoOf": null,
+          "peerCredit": 78
+        }
+      ]
+    }
+  },
+  "singleWriterControl": {
+    "deltaSHA256": "1ceb45543f21d1c7547c90b090a696bdfac77a8f9b43e8a1a7915a6e64d2a0fa",
+    "updatedHomePrefixes": 1,
+    "removedHomePrefixes": 0,
+    "sameAdaAndBeaWords": true,
+    "adaFirst": {
+      "at": 76,
+      "via": [
+        7,
+        2,
+        26
+      ],
+      "writer": [
+        288,
+        52
+      ],
+      "localSeal": false,
+      "packetLabels": 19
+    },
+    "beaFirst": {
+      "at": 78,
+      "via": [
+        4,
+        1,
+        26
+      ],
+      "writer": [
+        288,
+        52
+      ],
+      "localSeal": false,
+      "packetLabels": 19
+    },
+    "acknowledgement": {
+      "writer": [
+        288,
+        52
+      ],
+      "offeredOn": [
+        0,
+        1,
+        27
+      ],
+      "beaReceiptCredit": 79,
+      "returnedOn": [
+        7,
+        2,
+        27
+      ],
+      "beaSendCredit": 81,
+      "adaReceiptCredit": 79,
+      "packetLabels": 19
+    }
+  }
+}

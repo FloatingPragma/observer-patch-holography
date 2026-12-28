@@ -1,0 +1,118 @@
+{
+  "source": "4a2c59e504277c6c32e1ad0a658f947b19e196d4e76560ab8194148e17d9fee0",
+  "records": [
+    {
+      "inside": false,
+      "outside": "00",
+      "at18": "0400050103",
+      "at52": "0401050204"
+    },
+    {
+      "inside": false,
+      "outside": "01",
+      "at18": "0400040104",
+      "at52": "0401040203"
+    },
+    {
+      "inside": false,
+      "outside": "10",
+      "at18": "0405000105",
+      "at52": "0401040502"
+    },
+    {
+      "inside": true,
+      "outside": "11",
+      "at18": "0405000104",
+      "at52": "0401040205"
+    }
+  ],
+  "menus": {
+    "both_high": {
+      "yesCompletions": 1,
+      "noCompletions": 3,
+      "entropySlope": 0.5493061443340549,
+      "completionSlope": -0.5493061443340549,
+      "examples": [
+        {
+          "theta": "1/4",
+          "pYes": "1/8",
+          "entropyNats": 0.37677016125643675,
+          "completionNats": 0.961285752584596,
+          "KL": 0.04823844727885791
+        },
+        {
+          "theta": "1/2",
+          "pYes": "1/4",
+          "entropyNats": 0.5623351446188083,
+          "completionNats": 0.8239592165010823,
+          "KL": 0.0
+        },
+        {
+          "theta": "3/4",
+          "pYes": "3/8",
+          "entropyNats": 0.6615632381579821,
+          "completionNats": 0.6866326804175686,
+          "KL": 0.03809844254434003
+        }
+      ]
+    },
+    "first_high_only": {
+      "yesCompletions": 1,
+      "noCompletions": 3,
+      "entropySlope": -0.5493061443340549,
+      "completionSlope": 0.5493061443340549,
+      "examples": [
+        {
+          "theta": "1/4",
+          "pYes": "3/8",
+          "entropyNats": 0.6615632381579821,
+          "completionNats": 0.6866326804175686,
+          "KL": 0.03809844254434003
+        },
+        {
+          "theta": "1/2",
+          "pYes": "1/4",
+          "entropyNats": 0.5623351446188083,
+          "completionNats": 0.8239592165010823,
+          "KL": 0.0
+        },
+        {
+          "theta": "3/4",
+          "pYes": "1/8",
+          "entropyNats": 0.37677016125643675,
+          "completionNats": 0.961285752584596,
+          "KL": 0.04823844727885791
+        }
+      ]
+    },
+    "equal": {
+      "yesCompletions": 2,
+      "noCompletions": 2,
+      "entropySlope": 0.0,
+      "completionSlope": -0.0,
+      "examples": [
+        {
+          "theta": "1/4",
+          "pYes": "1/4",
+          "entropyNats": 0.5623351446188083,
+          "completionNats": 0.6931471805599453,
+          "KL": 0.13081203594113697
+        },
+        {
+          "theta": "1/2",
+          "pYes": "1/2",
+          "entropyNats": 0.6931471805599453,
+          "completionNats": 0.6931471805599453,
+          "KL": 0.0
+        },
+        {
+          "theta": "3/4",
+          "pYes": "3/4",
+          "entropyNats": 0.5623351446188083,
+          "completionNats": 0.6931471805599453,
+          "KL": 0.13081203594113697
+        }
+      ]
+    }
+  }
+}
