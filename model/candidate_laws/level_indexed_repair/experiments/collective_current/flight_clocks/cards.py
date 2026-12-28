@@ -173,6 +173,98 @@ def deck():
             ],
         ),
     ]
+    brackets = json.loads((HERE / "bracketed_ticks/results.json").read_bytes())
+    selected = [
+        r
+        for r in brackets["bounded202"]["trains"]
+        if r["setting"]["joint"] == "reference-51" and r["events"][0][0] == 51
+    ]
+    assert len(selected) == 2
+    for r in selected:
+        assert [e[:3] for e in r["events"]] == [
+            [51, 2, 582],
+            [51, 2, 583],
+            [51, 2, 584],
+        ]
+        assert r["clock0"]["possibilities"] == [[0, 3]]
+    issue, receipt = sorted(selected, key=lambda r: r["events"][0][3])
+    issuer_ticks = [s[2] for s in issue["siteStamps"]]
+    receiver_ticks = [s[2] for s in receipt["siteStamps"]]
+    assert issuer_ticks == [1740, 1743, 1746] and receiver_ticks == [1744, 1747, 1750]
+    ada = brackets["bounded202"]["bestNamed"]
+    ada_ticks = [t["stamp"][2] for t in ada["ticks"]]
+    assert ada["clock"] == 0 and ada_ticks == [1954, 1955, 1956]
+    full = json.loads((HERE / "bracketed_ticks/native.json").read_bytes())
+    dark = full["bounded"]
+    assert dark["owner"] == 0 and dark["final"][0] == dark["final"][1]
+    assert dark["final"][0]["finalJournalLength"] == 3931
+    assert dark["receivedDark"] == dark["receivedJoint"]
+    assert all(
+        len(t["pages"]) == 10 and len(t["marks"]) == 2 for t in dark["receivedJoint"]
+    )
+    flights = [
+        r
+        for group in brackets.values()
+        for r in group["trains"]
+        if r["events"][0][3] == 0
+    ]
+    returning = next(
+        r
+        for r in flights
+        if r["setting"].get("donor") == 19 and r["events"][0][0] == 19
+    )
+    bea = next(b for b in returning["best"] if b["clock"] == 11)
+    assert bea["possibilities"] == [[3, 0]]
+    home11 = next(t for t in full["whole"] if t["donor"] == 19 and t["owner"] == 11)
+    assert home11["expandedBooksMatch"] and home11["receivedPagesAndMarksMatch"]
+    assert home11["lastTestedCredit"] == 100
+    funding = json.loads((HERE / "bracketed_ticks/witness.json").read_bytes())
+    for name, allowed, counts in [
+        ("patch", [49], [0, 3]),
+        ("whole", [0, 1, 19], [3, 0]),
+    ]:
+        for comparison in funding[name]["readings"].values():
+            assert comparison["possibleMatchedTickCounts"] == [counts]
+            ticks = [t for c in comparison["causalCertificates"] for t in c["ticks"]]
+            assert len(ticks) == 3 and all(
+                t["possibleGrantSites"] == allowed for t in ticks
+            )
+    quiet = next(r for r in flights if r["setting"].get("donor") == 12)
+    assert quiet["qualifyingClocks"] == 0
+    separated = sum(bool(r["disjoint"]) for r in flights)
+    assert (separated, len(flights)) == (8, 9)
+    frames.extend(
+        [
+            card(
+                "Compare three departures with observer 0’s independent receipts",
+                "On the bounded Level 202 flight, 51 pays 72 three times through door 2. Match ordinary intakes at outside observer 0 with the reference that withholds the extra grant.",
+                "Observer 0 (Ada), issuer 51 and receiver 72",
+                f"51’s receipt credits {' → '.join(map(str, issuer_ticks))} · 72’s {' → '.join(map(str, receiver_ticks))}",
+                "51 counts three credits in each gap. Between both the issues and the matched arrivals, Ada counts zero and then three. The original unit at 49 must fund all three of her tickets, even with an extra grant at 51.",
+                [
+                    ("Issue ordinals", "582 → 583 → 584"),
+                    ("Ada’s intervening credits", ", ".join(map(str, ada_ticks))),
+                    ("Counts on Ada’s clock", "0 then 3"),
+                    ("Ada’s matching journal at clearance", "3,931 entries"),
+                ],
+            ),
+            card(
+                "Try the same clock comparison on the held sphere",
+                "On held seed 2713, donor 19 pays 10 three times. Count ordinary receipts at observer 11 whose local paid history through the receipt matches the reference.",
+                "Observer 11 (Bea) and issuer 19 · donor 12 as control",
+                "19’s credits 93 → 96 → 99 · in the control, 12’s credits 95 → 98 → 101",
+                "Bea’s receipts through credit 100 match the reference, including the signals they carry. Three fall in the first gap and zero in the second. Donor 19 could fund them. In the donor-12 control neither gap forces a matching outside tick.",
+                [
+                    ("Bea’s matching ticks, donor 19", "3 then 0"),
+                    (
+                        "Trains distinguished by some outside clock",
+                        f"{separated} of {len(flights)}",
+                    ),
+                    ("Donor 12’s receiving station", "23"),
+                ],
+            ),
+        ]
+    )
     return dict(
         id="flight-clocks",
         title="Can a station forecast when the moving excess leaves?",
@@ -194,4 +286,4 @@ if __name__ == "__main__":
     if args.record:
         path.write_text(text)
     assert text == path.read_text()
-    print("Seven flight-clock cards match the checked local readings.")
+    print("Nine flight-clock cards match the checked local readings.")

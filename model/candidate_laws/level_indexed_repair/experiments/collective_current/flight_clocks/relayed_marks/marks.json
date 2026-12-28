@@ -1,0 +1,972 @@
+{
+  "seed": 2713,
+  "originNames": {
+    "Ada": 0,
+    "Bea": 11
+  },
+  "planSHA256": "2a1f63896df388c71ce62a58108a4d6fcb82c49a21606e2bef7ca2d5625e678c",
+  "trials": {
+    "dark": {
+      "targets": [],
+      "origins": {
+        "0": {
+          "opening": 101,
+          "receipts": [
+            {
+              "credit": 102,
+              "ticket": [
+                11,
+                2,
+                34
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 103,
+              "ticket": [
+                5,
+                0,
+                35
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 104,
+              "ticket": [
+                3,
+                2,
+                35
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 105,
+              "ticket": [
+                11,
+                2,
+                35
+              ],
+              "ordinary": true
+            }
+          ]
+        },
+        "11": {
+          "opening": 96,
+          "receipts": [
+            {
+              "credit": 97,
+              "ticket": [
+                0,
+                1,
+                35
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 98,
+              "ticket": [
+                0,
+                1,
+                36
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 99,
+              "ticket": [
+                14,
+                2,
+                32
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 100,
+              "ticket": [
+                18,
+                0,
+                32
+              ],
+              "ordinary": true
+            }
+          ]
+        }
+      },
+      "intervals": [],
+      "jointPlacementsOfAllOrdinaryOwnerTicks": []
+    },
+    "joint": {
+      "targets": [
+        {
+          "ticket": [
+            12,
+            1,
+            33
+          ],
+          "issuerEntryCredit": [
+            194,
+            95
+          ],
+          "payeeEntryCredit": [
+            160,
+            79
+          ],
+          "owners": [
+            {
+              "station": 0,
+              "sent": 101,
+              "knownOnReceipt": 101,
+              "latestPostopeningPredecessor": null,
+              "firstFollowingCredit": 106,
+              "followingTicket": [
+                3,
+                2,
+                36
+              ]
+            },
+            {
+              "station": 11,
+              "sent": 95,
+              "knownOnReceipt": 95,
+              "latestPostopeningPredecessor": null,
+              "firstFollowingCredit": 101,
+              "followingTicket": [
+                0,
+                1,
+                37
+              ]
+            }
+          ]
+        },
+        {
+          "ticket": [
+            12,
+            1,
+            34
+          ],
+          "issuerEntryCredit": [
+            200,
+            98
+          ],
+          "payeeEntryCredit": [
+            162,
+            80
+          ],
+          "owners": [
+            {
+              "station": 0,
+              "sent": 103,
+              "knownOnReceipt": 103,
+              "latestPostopeningPredecessor": 103,
+              "firstFollowingCredit": 106,
+              "followingTicket": [
+                3,
+                2,
+                36
+              ]
+            },
+            {
+              "station": 11,
+              "sent": 97,
+              "knownOnReceipt": 97,
+              "latestPostopeningPredecessor": 97,
+              "firstFollowingCredit": 101,
+              "followingTicket": [
+                0,
+                1,
+                37
+              ]
+            }
+          ]
+        },
+        {
+          "ticket": [
+            12,
+            1,
+            35
+          ],
+          "issuerEntryCredit": [
+            206,
+            101
+          ],
+          "payeeEntryCredit": [
+            168,
+            83
+          ],
+          "owners": [
+            {
+              "station": 0,
+              "sent": 108,
+              "knownOnReceipt": 108,
+              "latestPostopeningPredecessor": 108,
+              "firstFollowingCredit": null,
+              "followingTicket": null
+            },
+            {
+              "station": 11,
+              "sent": 103,
+              "knownOnReceipt": 103,
+              "latestPostopeningPredecessor": 103,
+              "firstFollowingCredit": null,
+              "followingTicket": null
+            }
+          ]
+        }
+      ],
+      "origins": {
+        "0": {
+          "opening": 101,
+          "receipts": [
+            {
+              "credit": 102,
+              "ticket": [
+                11,
+                2,
+                34
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 103,
+              "ticket": [
+                5,
+                0,
+                35
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 104,
+              "ticket": [
+                3,
+                2,
+                35
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 105,
+              "ticket": [
+                11,
+                2,
+                35
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 106,
+              "ticket": [
+                3,
+                2,
+                36
+              ],
+              "ordinary": false
+            },
+            {
+              "credit": 107,
+              "ticket": [
+                5,
+                0,
+                36
+              ],
+              "ordinary": false
+            },
+            {
+              "credit": 108,
+              "ticket": [
+                11,
+                2,
+                36
+              ],
+              "ordinary": false
+            }
+          ]
+        },
+        "11": {
+          "opening": 96,
+          "receipts": [
+            {
+              "credit": 97,
+              "ticket": [
+                0,
+                1,
+                35
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 98,
+              "ticket": [
+                0,
+                1,
+                36
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 99,
+              "ticket": [
+                14,
+                2,
+                32
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 100,
+              "ticket": [
+                18,
+                0,
+                32
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 101,
+              "ticket": [
+                0,
+                1,
+                37
+              ],
+              "ordinary": false
+            },
+            {
+              "credit": 102,
+              "ticket": [
+                14,
+                2,
+                33
+              ],
+              "ordinary": false
+            },
+            {
+              "credit": 103,
+              "ticket": [
+                18,
+                0,
+                33
+              ],
+              "ordinary": false
+            }
+          ]
+        }
+      },
+      "intervals": [
+        {
+          "fromOrdinal": 33,
+          "toOrdinal": 34,
+          "clocks": {
+            "0": {
+              "ordinary": {
+                "forcedCredits": [],
+                "compatibleCounts": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              "excess": {
+                "forcedCredits": [],
+                "compatibleCounts": [
+                  0
+                ]
+              }
+            },
+            "11": {
+              "ordinary": {
+                "forcedCredits": [],
+                "compatibleCounts": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              "excess": {
+                "forcedCredits": [],
+                "compatibleCounts": [
+                  0
+                ]
+              }
+            }
+          }
+        },
+        {
+          "fromOrdinal": 34,
+          "toOrdinal": 35,
+          "clocks": {
+            "0": {
+              "ordinary": {
+                "forcedCredits": [],
+                "compatibleCounts": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              "excess": {
+                "forcedCredits": [
+                  106,
+                  107,
+                  108
+                ],
+                "compatibleCounts": [
+                  3
+                ]
+              }
+            },
+            "11": {
+              "ordinary": {
+                "forcedCredits": [],
+                "compatibleCounts": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              "excess": {
+                "forcedCredits": [
+                  101,
+                  102,
+                  103
+                ],
+                "compatibleCounts": [
+                  3
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "jointPlacementsOfAllOrdinaryOwnerTicks": [
+        "beforeFirst",
+        "betweenFirstAndSecond"
+      ]
+    },
+    "serial": {
+      "targets": [
+        {
+          "ticket": [
+            12,
+            1,
+            33
+          ],
+          "issuerEntryCredit": [
+            194,
+            95
+          ],
+          "payeeEntryCredit": [
+            160,
+            79
+          ],
+          "owners": [
+            {
+              "station": 0,
+              "sent": 103,
+              "knownOnReceipt": 103,
+              "latestPostopeningPredecessor": 103,
+              "firstFollowingCredit": 106,
+              "followingTicket": [
+                3,
+                2,
+                36
+              ]
+            },
+            {
+              "station": 11,
+              "sent": 97,
+              "knownOnReceipt": 97,
+              "latestPostopeningPredecessor": 97,
+              "firstFollowingCredit": 101,
+              "followingTicket": [
+                0,
+                1,
+                37
+              ]
+            }
+          ]
+        },
+        {
+          "ticket": [
+            12,
+            1,
+            34
+          ],
+          "issuerEntryCredit": [
+            200,
+            98
+          ],
+          "payeeEntryCredit": [
+            162,
+            80
+          ],
+          "owners": [
+            {
+              "station": 0,
+              "sent": 104,
+              "knownOnReceipt": 104,
+              "latestPostopeningPredecessor": 104,
+              "firstFollowingCredit": 106,
+              "followingTicket": [
+                3,
+                2,
+                36
+              ]
+            },
+            {
+              "station": 11,
+              "sent": 99,
+              "knownOnReceipt": 99,
+              "latestPostopeningPredecessor": 99,
+              "firstFollowingCredit": 101,
+              "followingTicket": [
+                0,
+                1,
+                37
+              ]
+            }
+          ]
+        },
+        {
+          "ticket": [
+            12,
+            1,
+            35
+          ],
+          "issuerEntryCredit": [
+            206,
+            101
+          ],
+          "payeeEntryCredit": [
+            168,
+            83
+          ],
+          "owners": [
+            {
+              "station": 0,
+              "sent": 108,
+              "knownOnReceipt": 108,
+              "latestPostopeningPredecessor": 108,
+              "firstFollowingCredit": null,
+              "followingTicket": null
+            },
+            {
+              "station": 11,
+              "sent": 103,
+              "knownOnReceipt": 103,
+              "latestPostopeningPredecessor": 103,
+              "firstFollowingCredit": null,
+              "followingTicket": null
+            }
+          ]
+        }
+      ],
+      "origins": {
+        "0": {
+          "opening": 101,
+          "receipts": [
+            {
+              "credit": 102,
+              "ticket": [
+                11,
+                2,
+                34
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 103,
+              "ticket": [
+                5,
+                0,
+                35
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 104,
+              "ticket": [
+                3,
+                2,
+                35
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 105,
+              "ticket": [
+                11,
+                2,
+                35
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 106,
+              "ticket": [
+                3,
+                2,
+                36
+              ],
+              "ordinary": false
+            },
+            {
+              "credit": 107,
+              "ticket": [
+                5,
+                0,
+                36
+              ],
+              "ordinary": false
+            },
+            {
+              "credit": 108,
+              "ticket": [
+                11,
+                2,
+                36
+              ],
+              "ordinary": false
+            }
+          ]
+        },
+        "11": {
+          "opening": 96,
+          "receipts": [
+            {
+              "credit": 97,
+              "ticket": [
+                0,
+                1,
+                35
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 98,
+              "ticket": [
+                0,
+                1,
+                36
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 99,
+              "ticket": [
+                14,
+                2,
+                32
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 100,
+              "ticket": [
+                18,
+                0,
+                32
+              ],
+              "ordinary": true
+            },
+            {
+              "credit": 101,
+              "ticket": [
+                0,
+                1,
+                37
+              ],
+              "ordinary": false
+            },
+            {
+              "credit": 102,
+              "ticket": [
+                14,
+                2,
+                33
+              ],
+              "ordinary": false
+            },
+            {
+              "credit": 103,
+              "ticket": [
+                18,
+                0,
+                33
+              ],
+              "ordinary": false
+            }
+          ]
+        }
+      },
+      "intervals": [
+        {
+          "fromOrdinal": 33,
+          "toOrdinal": 34,
+          "clocks": {
+            "0": {
+              "ordinary": {
+                "forcedCredits": [],
+                "compatibleCounts": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              "excess": {
+                "forcedCredits": [],
+                "compatibleCounts": [
+                  0
+                ]
+              }
+            },
+            "11": {
+              "ordinary": {
+                "forcedCredits": [],
+                "compatibleCounts": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              "excess": {
+                "forcedCredits": [],
+                "compatibleCounts": [
+                  0
+                ]
+              }
+            }
+          }
+        },
+        {
+          "fromOrdinal": 34,
+          "toOrdinal": 35,
+          "clocks": {
+            "0": {
+              "ordinary": {
+                "forcedCredits": [],
+                "compatibleCounts": [
+                  0,
+                  1
+                ]
+              },
+              "excess": {
+                "forcedCredits": [
+                  106,
+                  107,
+                  108
+                ],
+                "compatibleCounts": [
+                  3
+                ]
+              }
+            },
+            "11": {
+              "ordinary": {
+                "forcedCredits": [],
+                "compatibleCounts": [
+                  0,
+                  1
+                ]
+              },
+              "excess": {
+                "forcedCredits": [
+                  101,
+                  102,
+                  103
+                ],
+                "compatibleCounts": [
+                  3
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "jointPlacementsOfAllOrdinaryOwnerTicks": [
+        "beforeFirst"
+      ]
+    }
+  },
+  "directPositiveControl": [
+    {
+      "sender": 0,
+      "receiver": 11,
+      "openingCredit": 101,
+      "contacts": [
+        {
+          "ticket": [
+            0,
+            1,
+            35
+          ],
+          "issuerCredit": 101,
+          "issuedMark": 101,
+          "receivedMark": 101
+        },
+        {
+          "ticket": [
+            0,
+            1,
+            36
+          ],
+          "issuerCredit": 102,
+          "issuedMark": 102,
+          "receivedMark": 102
+        },
+        {
+          "ticket": [
+            0,
+            1,
+            37
+          ],
+          "issuerCredit": 105,
+          "issuedMark": 105,
+          "receivedMark": 105
+        },
+        {
+          "ticket": [
+            0,
+            1,
+            38
+          ],
+          "issuerCredit": 106,
+          "issuedMark": 106,
+          "receivedMark": 106
+        },
+        {
+          "ticket": [
+            0,
+            1,
+            39
+          ],
+          "issuerCredit": 109,
+          "issuedMark": 109,
+          "receivedMark": 109
+        },
+        {
+          "ticket": [
+            0,
+            1,
+            40
+          ],
+          "issuerCredit": 111,
+          "issuedMark": 111,
+          "receivedMark": 111
+        },
+        {
+          "ticket": [
+            0,
+            1,
+            41
+          ],
+          "issuerCredit": 115,
+          "issuedMark": 115,
+          "receivedMark": 115
+        },
+        {
+          "ticket": [
+            0,
+            1,
+            42
+          ],
+          "issuerCredit": 117,
+          "issuedMark": 117,
+          "receivedMark": 117
+        }
+      ]
+    },
+    {
+      "sender": 11,
+      "receiver": 0,
+      "openingCredit": 96,
+      "contacts": [
+        {
+          "ticket": [
+            11,
+            2,
+            34
+          ],
+          "issuerCredit": 97,
+          "issuedMark": 97,
+          "receivedMark": 97
+        },
+        {
+          "ticket": [
+            11,
+            2,
+            35
+          ],
+          "issuerCredit": 100,
+          "issuedMark": 100,
+          "receivedMark": 100
+        },
+        {
+          "ticket": [
+            11,
+            2,
+            36
+          ],
+          "issuerCredit": 101,
+          "issuedMark": 101,
+          "receivedMark": 101
+        },
+        {
+          "ticket": [
+            11,
+            2,
+            37
+          ],
+          "issuerCredit": 102,
+          "issuedMark": 102,
+          "receivedMark": 102
+        },
+        {
+          "ticket": [
+            11,
+            2,
+            38
+          ],
+          "issuerCredit": 104,
+          "issuedMark": 104,
+          "receivedMark": 104
+        },
+        {
+          "ticket": [
+            11,
+            2,
+            39
+          ],
+          "issuerCredit": 108,
+          "issuedMark": 108,
+          "receivedMark": 108
+        },
+        {
+          "ticket": [
+            11,
+            2,
+            40
+          ],
+          "issuerCredit": 109,
+          "issuedMark": 109,
+          "receivedMark": 109
+        },
+        {
+          "ticket": [
+            11,
+            2,
+            41
+          ],
+          "issuerCredit": 112,
+          "issuedMark": 112,
+          "receivedMark": 112
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 """Build and verify the source-displacement cards directly from the outlet books."""
 
 import argparse
+import gzip
+from fractions import Fraction
 import json
 from pathlib import Path
 import sys
@@ -165,6 +167,141 @@ def deck():
             ],
         )
     )
+    ladder = json.loads((HERE / "calibration/dose_ladder/results.json").read_bytes())
+    two = {
+        r["donor"]: r
+        for r in ladder["ladders"]
+        if r["seed"] == 1879 and r["donor"] in (34, 37)
+    }
+    gates = [next(g for g in two[u]["gates"] if g["home"] == u) for u in (34, 37)]
+    assert [g["predicted"][2] for g in gates] == [1, -1]
+    assert [g["measured"][2] for g in gates] == [0, 0]
+    matched = [two[37]["steps"][2], two[34]["steps"][3]]
+    assert all(s["L"] == s["R"] for s in matched)
+    assert ladder["equations"] == 136
+    prefixes = json.loads(
+        (HERE / "calibration/dose_ladder/prefix-results.json").read_bytes()
+    )
+    assert (prefixes["exposures"], prefixes["donors"]) == (1828, 76)
+    assert len(prefixes["directMatches"]) == 76 and all(
+        r["doses"] for r in prefixes["directMatches"]
+    )
+    matches = sum(len(r["doses"]) for r in prefixes["directMatches"])
+    assert matches == 365 and prefixes["responseDimension"] == 0
+    assert not prefixes["positiveGainUpperBound"]
+    messages = json.loads(
+        gzip.decompress(
+            (HERE / "calibration/dose_ladder/local-messages.json.gz").read_bytes()
+        )
+    )
+    assert len(messages) == 76
+    full_ties = sum(
+        any(a["deliveriesL"] == a["deliveriesR"] for a in r["attempts"])
+        for r in messages
+    )
+    assert full_ties == 14
+    assert all(
+        ladder[k]["parameters"] == 70 and ladder[k]["responseDimension"] == 0
+        for k in ("commonGain", "zeroPropagation")
+    )
+    frames.append(
+        card(
+            "Keep the clock gates fixed and add a third unit",
+            "Keep the gates fixed for the next ticket. Across both openings, compare all 38 donors and twelve loadings with the two background preparations.",
+            "All six outlets · named clock checks at collectors 35 and 34",
+            stamps([s["L"] for s in matched]),
+            "Both gates read zero on the third ticket. For every donor, at least one loading gives the same compact paid history and local funding in both backgrounds. Any score of these records that must respond oppositely at adjacent loads reads zero throughout.",
+            [
+                (
+                    "Third ticket at donors 34 / 37",
+                    "Predicted +1 / −1 · observed 0 / 0",
+                ),
+                ("Equal pair for donor 37 / donor 34", "Dose 3 / dose 4"),
+                ("Original nonzero shifts surviving dose transfer", "0 of 76"),
+                ("Equal compact histories in 1,828 exposures", matches),
+            ],
+        )
+    )
+    measurements = json.loads(
+        gzip.decompress(
+            (HERE / "calibration/dose_ladder/marginal-messages.json.gz").read_bytes()
+        )
+    )
+    by_case = {(r["seed"], r["donor"], r["dose"], r["side"]): r for r in measurements}
+    assert len(by_case) == 1824
+    analysis = json.loads(
+        (HERE / "calibration/dose_ladder/message-scores.json").read_bytes()
+    )
+    assert (
+        analysis["compact"]["outputDimension"]
+        == analysis["pages"]["outputDimension"]
+        == 0
+    )
+    room = analysis["marks"]
+    assert (
+        room == analysis["both"]
+        and room["outputDimension"] == 37
+        and len(room["possible"]) == 52
+    )
+    left, right = [by_case[1879, 34, 4, s] for s in "LR"]
+    assert left["journalSHA256"] == right["journalSHA256"]
+    assert all(
+        t["pages"] == r["pages"]
+        for t, r in zip(left["heard"], right["heard"], strict=True)
+    )
+    first_l, first_r = left["heard"][0], right["heard"][0]
+    assert first_l["payer"] == first_r["payer"] == 23
+    assert (first_l["marks"], first_r["marks"]) == ([132, 128], [131, 128])
+
+    def signature(r):
+        return r["compact"], tuple(tuple(t["marks"]) for t in r["heard"])
+
+    scores = {
+        signature(by_case[tuple(v["example"])]): Fraction(v["value"])
+        for v in room["example"]["nonzero"]
+    }
+    assert room["example"]["donor"] == [1879, 34]
+    for seed in (1901, 1879):
+        for donor in range(38):
+            shifts = []
+            for dose in range(1, 13):
+                a, b = (
+                    scores.get(signature(by_case[seed, donor, dose, s]), 0)
+                    for s in "LR"
+                )
+                shifts.append(b - a)
+            assert all(a == -b for a, b in zip(shifts, shifts[1:]))
+            if (seed, donor) == (1879, 34):
+                assert shifts == [1, -1] * 6
+    held = json.loads((HERE / "calibration/dose_ladder/held-gate.json").read_bytes())
+    assert held["enrolled"] == [1879, 34] and (
+        held["oldShift"],
+        held["predictedShift"],
+        held["heldShift"],
+    ) == ("-1", "1", "0")
+    new = [c for c in held["cases"] if c["dose"] == 13]
+    assert len(new) == 2 and all(not c["seen"] and c["score"] == "0" for c in new)
+    frames.append(
+        card(
+            "Listen to the clock marks the payments carry",
+            "Keep all twelve loadings. At each terminal payment, also read the Ada and Bea clock marks that arrived on earlier incoming tickets. Fit a score to the recorded settings.",
+            "Collector 34 hears neighbouring payer 23 · donor 34 on seed 1879",
+            "34’s fourth marginal ticket in both backgrounds: entry 143, credit 68, ordinal 25",
+            "The journals and delivered pages agree. On 23’s first payment, 34 hears Ada at 132 in L and 131 in R, with Bea at 128 in both. The fixed table predicted +1 at dose 13. Both new inputs received its default score of zero, giving a shift of zero.",
+            [
+                (
+                    "Donor 34’s fitted shifts at doses 1–12",
+                    "+1, −1, repeated six times",
+                ),
+                (
+                    "Settings permitting a nonzero equal response",
+                    f"{len(room['possible'])} of 76",
+                ),
+                ("Independent response directions", room["outputDimension"]),
+                ("Adjacent-load comparisons", prefixes["centralDoseComparisons"]),
+            ],
+        )
+    )
     return dict(
         id="signed-source",
         title="Do extra and missing grants turn equally far?",
@@ -187,5 +324,5 @@ if __name__ == "__main__":
         p.write_text(raw)
     assert raw == p.read_text()
     print(
-        "Checked seven signed-source cards against the donor-8 and all-donor native records."
+        "Checked nine signed-source cards against the outlet books, held loadings and delivered clock marks."
     )

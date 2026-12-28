@@ -155,6 +155,52 @@
           "value": "158 / 166"
         }
       ]
+    },
+    {
+      "label": "Compare three departures with observer 0’s independent receipts",
+      "substrate": "On the bounded Level 202 flight, 51 pays 72 three times through door 2. Match ordinary intakes at outside observer 0 with the reference that withholds the extra grant.",
+      "observer": "Observer 0 (Ada), issuer 51 and receiver 72",
+      "clock": "51’s receipt credits 1740 → 1743 → 1746 · 72’s 1744 → 1747 → 1750",
+      "reading": "51 counts three credits in each gap. Between both the issues and the matched arrivals, Ada counts zero and then three. The original unit at 49 must fund all three of her tickets, even with an extra grant at 51.",
+      "values": [
+        {
+          "label": "Issue ordinals",
+          "value": "582 → 583 → 584"
+        },
+        {
+          "label": "Ada’s intervening credits",
+          "value": "1954, 1955, 1956"
+        },
+        {
+          "label": "Counts on Ada’s clock",
+          "value": "0 then 3"
+        },
+        {
+          "label": "Ada’s matching journal at clearance",
+          "value": "3,931 entries"
+        }
+      ]
+    },
+    {
+      "label": "Try the same clock comparison on the held sphere",
+      "substrate": "On held seed 2713, donor 19 pays 10 three times. Count ordinary receipts at observer 11 whose local paid history through the receipt matches the reference.",
+      "observer": "Observer 11 (Bea) and issuer 19 · donor 12 as control",
+      "clock": "19’s credits 93 → 96 → 99 · in the control, 12’s credits 95 → 98 → 101",
+      "reading": "Bea’s receipts through credit 100 match the reference, including the signals they carry. Three fall in the first gap and zero in the second. Donor 19 could fund them. In the donor-12 control neither gap forces a matching outside tick.",
+      "values": [
+        {
+          "label": "Bea’s matching ticks, donor 19",
+          "value": "3 then 0"
+        },
+        {
+          "label": "Trains distinguished by some outside clock",
+          "value": "8 of 9"
+        },
+        {
+          "label": "Donor 12’s receiving station",
+          "value": "23"
+        }
+      ]
     }
   ]
 }
