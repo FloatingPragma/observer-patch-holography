@@ -23,4 +23,6 @@ The exclusion covers **every density matrix** on this installed cell. Write $w_+
 
 The calculation uses the law's installed generator matrices. The pulse transitions, their gains and a retained target are supplied apparatus here. A Level 202 measurement would have to calibrate the successful transition on the same enrolled target, check detection and loss on both pulses, and report joint counts against the number originally enrolled. Single-pulse rates alone leave the post-click target unresolved. A measured rejection would exclude this ordinary installed representation with this instrument. Identifying an emergent matter doublet, including a possible projective action, would still require an independently calibrated weak action on that matter preparation. [Native actuation check](../../photon/gateways/actuation/README.md)
 
+A pair of these triplets admits a four-dimensional retained sector with two independently generated doublet actions. Three product-state comparisons can identify its filter. A constrained differential pulse on the retained matter is a further measurable premise. [Pair calculation and detector tests](PAIR.md)
+
 Run `python3 -IB installed.py` in this directory with NumPy available. [Checker](installed.py)
