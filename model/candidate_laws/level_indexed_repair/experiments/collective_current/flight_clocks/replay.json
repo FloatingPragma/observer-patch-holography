@@ -5,9 +5,10 @@
     "OW-02",
     "OW-03",
     "OW-15",
+    "OW-16",
     "OW-30"
   ],
-  "preparation": "Compare one extra grant during a finite background with a separate cleared reference. The excess is identified by outgoing door ordinals and matched receipts. Separate preparations compare pulse mixtures at 162 on Level 202 and five flights at 4147 on a complete Level 4 sphere.",
+  "preparation": "Compare one extra grant during a finite background with a separate cleared reference. The excess is identified by outgoing door ordinals and matched receipts. Separate preparations compare pulse mixtures at 162 on Level 202 and routes and echoes on a complete Level 4 sphere. A separate Level 3 preparation tests six directional shutters.",
   "scope": "Predicts local notebook credits and entries of the moving excess under fixed background grants, cyclic doors and full clearance. The clock measures its station’s receipts. A calibrated phase or energy of the excitation remains open.",
   "frames": [
     {
@@ -573,6 +574,98 @@
         }
       ],
       "evidence": "../../../openwave/recoil_comparison/port_tracks/short_control/README.md"
+    },
+    {
+      "label": "[OW-02] [OW-15] Read the order carried from a turn",
+      "substrate": "On one complete Level 4 opening, one unit passes through 4159 on B and C. It returns toward its payer on B and exits a different door on C.",
+      "observer": "4141 records the unmarked work test. On marked routes 4684 reads an original and can pay 4687.",
+      "clock": "4159 signs the distinct-label pair at credit 1. Each paid task reaches 4687 on its first credit.",
+      "reading": "The unmarked probe detects passage on both B and C. Swapping the donors’ tags reverses which route pays 4687. With identical tags 4684 signs its own page and neither route pays. The probe and tag controls leave the recoil energy open.",
+      "values": [
+        {
+          "label": "Unmarked task at 4141 · A / B / C",
+          "value": "0 / 1 / 1"
+        },
+        {
+          "label": "Tasks at 4687 · B / C · ordered tags",
+          "value": "1 / 0"
+        },
+        {
+          "label": "Tasks at 4687 · B / C · swapped tags",
+          "value": "0 / 1"
+        },
+        {
+          "label": "Tasks at 4687 · B / C · same tags",
+          "value": "0 / 0"
+        }
+      ],
+      "evidence": "../../../openwave/recoil_comparison/port_tracks/short_control/recoil/marked/README.md"
+    },
+    {
+      "label": "[OW-02] [OW-15] Ask two questions on one clock",
+      "substrate": "On a complete Level 4 sphere, let one surplus move between answering sites. In the equal-funding control, load both sites independently. Caller 4684 questions them in succession.",
+      "observer": "4684 dates each issue and reply. After both replies, observer 4680 checks a further payment from 4687.",
+      "clock": "With prompt replies the four dates on 4684’s receipt clock are 0 → 1 → 4 → 5.",
+      "reading": "The complete compact caller notebooks agree through the second reply on both matched preparations. Only the two independently loaded sites pay the extra task. A changing reply interval alone therefore leaves the moving target’s identity and recoil open.",
+      "values": [
+        {
+          "label": "Primary / matched exposures",
+          "value": "54 / 36"
+        },
+        {
+          "label": "Extra task at 4680 · moving / two loaded sites",
+          "value": "0 / 1"
+        },
+        {
+          "label": "Final reply credit with three additional clock arrivals",
+          "value": "8"
+        }
+      ],
+      "evidence": "../../../openwave/recoil_comparison/radar_mass/README.md"
+    },
+    {
+      "label": "[OW-16] Turn a six-axis shutter",
+      "substrate": "On a complete Level 3 sphere, release signals from opposite ends of one of six axes. Open one axis at a time and repeat after a registered 72° turn.",
+      "observer": "Observer 2181 compares the science payment from 1826 with the closing payment from 2182.",
+      "clock": "On a hit 2181 receives the signal at credit 1 and closure at credit 2. A miss gives only the closing credit.",
+      "reading": "The six shutters select the predicted axes. An axial quadrupole and a fourth-order angular response agree on all six directions. A perpendicular electric gradient on an identified bound target would distinguish their energy shifts.",
+      "values": [
+        {
+          "label": "New native source windows",
+          "value": "194"
+        },
+        {
+          "label": "Held shutter forecasts correct",
+          "value": "36 of 36"
+        },
+        {
+          "label": "Perpendicular shift relative to pole · quadrupole / fourth order",
+          "value": "-1/2 / 3/8"
+        }
+      ],
+      "evidence": "../../../openwave/recoil_comparison/quadrupole/README.md"
+    },
+    {
+      "label": "[OW-02] [OW-15] Follow one release through four reversals",
+      "substrate": "On a complete Level 0 sphere, release one unit at 27 into a prepared guide. At each encounter the target pays the station that just paid it.",
+      "observer": "Observers 5 and 0 compare both ends of the return tickets. Catcher 14 can fund a final task at 13.",
+      "clock": "Each target dates its first and second encounters on local credits 1 and 2. The task reaches 13 on its first credit.",
+      "reading": "One release completes all four reversals. An empty station at 25 stops it before the fourth encounter. One grant there resumes the remaining flight. The directions are measured. Momentum transfer and physical target recoils still need independent readings.",
+      "values": [
+        {
+          "label": "Paid contacts from launch to catcher",
+          "value": "27"
+        },
+        {
+          "label": "Targets in order",
+          "value": "5 → 0 → 5 → 0"
+        },
+        {
+          "label": "Return payees in order",
+          "value": "16 → 3 → 8 → 11"
+        }
+      ],
+      "evidence": "../../../openwave/recoil_comparison/radar_mass/serial_tracks/README.md"
     }
   ]
 }

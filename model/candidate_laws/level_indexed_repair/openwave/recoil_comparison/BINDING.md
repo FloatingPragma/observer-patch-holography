@@ -4,6 +4,8 @@ Ada measures the photon released when an identified neutron and proton bind. Bea
 
 **The laboratory precedent.** Dewey and Kessler describe measuring the wavelength of the approximately 2.2 MeV capture photon by crystal diffraction. They applied a recoil correction to infer the binding energy. Their reported binding energy is a derived quantity. The reciprocal test here adds an independently calibrated photodisintegration edge. [GAMS4 measurement](https://pmc.ncbi.nlm.nih.gov/articles/PMC4878341/) · [Original capture experiment](https://doi.org/10.1016/S0375-9601(99)00078-X)
 
+The same tagged bound species can be weighed in a reversible electric gradient to determine its quadrupole. [Calibrated line shifts, six directions and a held test](quadrupole/README.md)
+
 ## The two rest preparations
 
 Use rest energies in a common independently calibrated photon-energy unit, with \(c=1\). Write \(S=m_nc^2+m_pc^2\), \(d=m_dc^2\), and \(B=S-d\). Ada measures the capture photon energy \(K\) in the incident pair's centre-of-momentum frame as its **relative momentum goes to zero**. The recoil momentum of the bound daughter has magnitude \(K\), so \((S-K)^2=d^2+K^2\). Bea illuminates a **stationary** deuteron with a single photon. For photon energy \(E\) the invariant squared energy is \(d^2+2dE\). At the free-pair channel's kinematic edge \(T\) the outgoing particles have zero relative momentum in their own centre-of-momentum frame. They recoil together in Bea's frame. It follows that
