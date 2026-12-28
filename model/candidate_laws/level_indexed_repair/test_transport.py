@@ -21,6 +21,7 @@ def test_transport(reader):
 
 @pytest.mark.parametrize("reader", [
     "quotient.py", "small.py", "books.py", "ordinary/check.py", "ordinary/pairs.py",
+    "ordinary/standard.py",
 ])
 def test_exterior_grants_and_separate_panels(reader):
     script = JOINT.parent / "charge/neighbourhood/panels" / reader

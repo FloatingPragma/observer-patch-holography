@@ -4,6 +4,8 @@
 
 Level-indexed repair v0.1. The final law remains open. Between settlements we supply ordinary grants. The law decides each payment. This removes the [earlier device's individual permissions](../README.md). It still takes a supplied chart, a known funding programme, separate reports at clearance and the pooling of many journals. A credit counts an actual receipt. These experiments establish no conversion to proper time.
 
+A [repeatable reference](REFERENCE.md) then lets two individual observers count the copies in an unknown batch despite one extra grant anywhere. Two extra grants can fool both observers even if they compare their entire journals.
+
 ## 2b · A survey that either lane can read
 
 Divide the working registers into the two lanes. Give the readers the three ordered contacts at each station. Suppose every working station holds one unit, has at least two working neighbours and can reach a collector. Only the resident condition needs preparation. Once a site holds one it cannot spend its last unit. All measured whole openings already meet this condition.

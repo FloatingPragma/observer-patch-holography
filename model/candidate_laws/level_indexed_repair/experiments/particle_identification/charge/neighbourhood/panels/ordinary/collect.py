@@ -92,7 +92,7 @@ def challenge(base, graph, grants, reverse):
     return [sent[u] for u in sorted(graph)]
 
 
-def whole(level, varied, reverse, all_pairs=False):
+def surveyed(level, varied, reverse):
     mesh = prepare(level)
     if varied:
         rng = np.random.default_rng(10802 + level)
@@ -106,6 +106,11 @@ def whole(level, varied, reverse, all_pairs=False):
     base = sphere.Settlement(mesh).advance(reverse=reverse)
     menu = infer.whole_menu(graph, 0) + infer.whole_menu(graph, 1)
     bank, reports = survey(base, graph, ids, menu, reverse, False)
+    return base, graph, bank, reports
+
+
+def whole(level, varied, reverse, all_pairs=False):
+    base, graph, bank, reports = surveyed(level, varied, reverse)
     if all_pairs:
         donations = [[u] for u in sorted(graph)]
         donations.extend([u, v] for u, v in combinations(sorted(graph), 2))
