@@ -1,0 +1,19 @@
+# Can each group predict the other group's clocks without controlling payments?
+
+Level-indexed repair v0.1. The final law remains open. This test extends the [two reporting groups](../README.md). In a pilot with one grant to every reporter, a group could read the other group when its members received payments before their first issues. On the original 69 settings one case took nine waves after filling the vacancies to give both groups a turn. Here we remove the dependence on which lane starts. Freeze the following comparison before the new runs.
+
+## 1 · Ordinary releases only
+
+Allow external funding between complete settlements. Never stop a payment or choose a payer. Fill vacancies on the roster by one grant per member when needed. For a test of group X by group Y, split X into classes. Require each listener in Y to have X neighbours of at least two classes. In one wave, grant one unit to each X station in the current class and three to every other X station. Grant nothing elsewhere. Repeat for each class. Each listener should get a guaranteed first delivery and pay at least once. Its payers before that first issue should reveal the first door of each single-grant station. The laboratory supplies the rosters, the funding menu and separate readings at complete clearances.
+
+## 2a · The conserved reading
+
+On the Level 202 chart use the first lexicographic valid assignments with three classes for the 36 signed stations and two for the other 49, in address order. Test each side in turn. Use each group's local books only when it listens. Correct for any sign moved during the intervening clearances. Forecast the same initial residue from the two readings, including in the former late-permission controls. Use the same 69 settled settings as in the mounted test, without the timing choice. Add 12 independent backgrounds from NumPy default_rng with seeds 7200 through 7211. Draw zero or one resident and a door at every working station in the panel and its first ring of working neighbours. Compare the blank with one extra grant at each signed donor and two opposite grants together. Repeat both incoming priorities and two collars. Withhold all earlier words and loads. For a negative control ignore the changes between waves.
+
+## 2b · Complete spheres and held-out payments
+
+Use every working register on Levels 0 to 3, the default opening and a second with independently varied positive stocks and doors. Test both traversal orders. Read each lane separately. In the complete chart every working neighbour belongs to the opposite group. Predict the next door at every station after the survey and forecast the fresh counts of all directed contacts and local receipt increments. The two groups must agree before reading the other group's records. From the same surveyed clearance separately release one unit at observer 0, one at the last working station, both together, and one unit everywhere. Look for failure of simple addition of the two single responses. Compare a control that uses the doors from before the survey. Keep receipt counts, first delivery order and physical durations separate.
+
+## 2b · Testing joint responses after seeing the four controls
+
+In the default Level 2 comparison, station 623 received three credits jointly and none separately. We chose this example after inspecting the 32 tests. Now repeat on both surveyed Level 0 openings with **every** unordered pair of different working sources. From each survey predict all single and paired directed counts, then open the new records. Test whether any shared payer suffices to spoil addition. Also test a stricter rule for addition of receipt counts. At each station send the sum of its two single issue counts through one common cyclic door list. Require local balance and no cycle of final payments among the sites that pay. Include a small artificial cycle as a check on the second requirement.

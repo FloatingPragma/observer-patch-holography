@@ -6,6 +6,8 @@ There is an exact limit to what this measurement can miss. Allow any rule for co
 
 This is level-indexed repair v0.1 with a supplied measuring device. The final law remains open. The charge here is a conserved count modulo three. Its identification with electric charge remains open.
 
+[A second experiment](ordinary/README.md) removes individual payment permissions. The two groups recover the same residue under ordinary service. On complete small spheres either lane can also predict how many receipts every station will get when two sources pay together.
+
 ## 2a · One instrument and two readings
 
 Use the [calibrated stock weights and door table](../../README.md#why-the-source-reading-survives). Write the residue before measurement as
