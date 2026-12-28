@@ -148,6 +148,13 @@ def test_reference_compact_card_roundtrips_without_rewriting_grades(monkeypatch,
     text = sc.template("Official", reference_law=True)
     text = text.replace(" | Open |  |", " | Partial | [Reading](trial.md) |", 1)
     text = text.replace(" | Open |  |", " | Demonstrated | [Trial](trial.md) |", 1)
+    text = text.replace("| A3 | Maximum randomness | Open |  |",
+                        "| A3 | Maximum randomness | Conditional | [Premise](trial.md) |")
+    text = text.replace("| OW-01 | Charge quantization | Open |  |",
+                        "| OW-01 | Charge quantization | Conditional | [Premise](trial.md) |")
+    text = text.replace("| OW-04 | Stability | Open |  |",
+                        "| OW-04 | Stability | Solved | [Architecture proof](trial.md) |")
+    assert text.count(" | Conditional | ") == 2 and text.count(" | Solved | ") == 1
     text += "\n## Supporting experiments\n\nA retained comment.\n"
     card = home / "SCORECARD.md"
     card.write_text(text)
@@ -162,6 +169,9 @@ def test_reference_compact_card_roundtrips_without_rewriting_grades(monkeypatch,
         text.replace("OW-08", "OW-80"),
         text.replace("| OPH-02", "| SWAP").replace("| OPH-03", "| OPH-02").replace("| SWAP", "| OPH-03"),
         text.replace(" | Partial | ", " | Solved | "),
+        text.replace(" | Solved | ", " | Demonstrated | "),
+        text.replace(" | Conditional | [Premise](trial.md) |", " | Conditional |  |"),
+        text.replace(" | Solved | [Architecture proof](trial.md) |", " | Solved |  |"),
         text.replace(" | Demonstrated | ", " | Closed | "),
         text.replace("](trial.md)", "](https://example.com/paper)"),
         text.replace("](trial.md)", "](missing.json)"),

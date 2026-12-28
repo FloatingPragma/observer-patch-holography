@@ -99,7 +99,9 @@ def compact_template(name):
         "AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**", "",
         HEADING, "",
         "The [requirements and evidence guide](../REQUIREMENTS.md) gives each full criterion. "
-        "Use Open, Partial or Demonstrated for the local result. Link the observer records or proof for each credited row.",
+        "Use Open, Partial or Conditional on any row. A proof from the supplied simulator architecture "
+        "that establishes the complete reading earns Demonstrated on an OPH requirement and Solved on an "
+        "OpenWave row. Link local records or proof for each non-Open assessment.",
     ]
     for key, statement, _ in requirements():
         if key.startswith("*"):
@@ -140,8 +142,9 @@ def check_compact(block):
             if len(cells) != 6 or cells[-1]:
                 raise ValueError(f"Malformed compact scorecard row: {line}")
             key, title, status, note = (v.strip() for v in cells[1:-1])
-            if not title or status not in {"Open", "Partial", "Demonstrated"}:
-                raise ValueError(f"{key} needs a criterion and a compact scorecard status")
+            full = "Solved" if key in OPENWAVE else "Demonstrated"
+            if not title or status not in {"Open", "Partial", "Conditional", full}:
+                raise ValueError(f"{key} needs a criterion and one of Open, Partial, Conditional or {full}")
             if status != "Open" and not local_evidence(note):
                 raise ValueError(f"{key} needs a local evidence link to a repository file")
             ids.append(key)
