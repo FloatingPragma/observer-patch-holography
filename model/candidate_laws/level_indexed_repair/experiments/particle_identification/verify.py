@@ -20,6 +20,11 @@ READERS = (
     "joint/charge_resonance/read.py",
     "joint/target_sign/read.py",
     "joint/target_sign/transport/read.py",
+    "joint/prong_bearings/read.py",
+    "joint/prong_bearings/bearings.py",
+    "joint/prong_bearings/two_targets.py",
+    "joint/spectroscopy/read.py",
+    "joint/spectroscopy/reciprocal.py",
     "joint/counterforce/read.py",
     "joint/coast_masses/read.py",
     "joint/coast_masses/kicks/read.py",
@@ -130,6 +135,8 @@ ACQUISITIONS = (
     "joint/charge_resonance/acquire.py",
     "joint/target_sign/acquire.py",
     "joint/target_sign/transport/acquire.py",
+    "joint/prong_bearings/acquire.py",
+    "joint/spectroscopy/native.py",
     "joint/counterforce/acquire.py",
     "joint/coast_masses/kicks/native.py",
     "joint/junction/probe/acquisition.py",
@@ -242,6 +249,7 @@ if __name__ == "__main__":
             replay(script)
         replay("families/capture_clock/acquire.py", "--isolated")
         replay("joint/rest_transfer/order_page/acquire.py", "--free")
+        replay("joint/spectroscopy/native.py", "--quarter")
         replay("families/capture_clock/echo.py", "--switch")
         replay("charge/return/run.py", "--held")
         replay("charge/loop/native.py", "--within")
