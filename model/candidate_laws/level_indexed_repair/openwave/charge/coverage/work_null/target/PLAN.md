@@ -1,0 +1,11 @@
+# Switch the active return at a common reporter
+
+Retain the published Level 202 relay, all three signed preparations, and both the parked shot and the P→U shot. Match the original capture and payout tickets exactly. After payout S and T each have just issued through their common contact toward U in the relay. Align each next door back toward U by purchasing its two other tasks with two external grants. Neither alignment should pay U or change either donor's recoverable work.
+
+On independent copies try two active returns at S, one each at S and T in both orders, or two at T. Run single-return and empty controls. When an enabled donor succeeds, pay the two subsequent side tasks with two additional admissions to restore its door. On refusal or a parked slot, park those two admissions off the circuit. Keep the budgets fixed. Buy tasks at U itself to its first refusal so the same reporter measures every arm. Check the directions of its repayments against the station that paid it. Repeat with reversed receiving priority and a wider collar.
+
+The archive for the original payout predicts different available counts at S and T. A source running out on the second try predicts negative own second differences even if interchanging the two enabled donors in a mixed pair preserves total work. Compare the resulting three-work contrast with the positivity premise of the charging-work theorem. This tests the physical task instrument on the returning signed target. The switch, funding and local-time gates are part of the measuring apparatus.
+
+After the two-slot results, reserve a third slot in every program and park it on the original arms. The independent source prices put at most two spare units at S and one at T. Test SST and TSS on the continuing bank. If all spare work can return, U should pay 0, 1 or 2 tasks on the three parked preparations, and 1, 2 or 3 on the otherwise identical live-probe preparations, in either gate order.
+
+After that held check, use S three times on the positive source with the original grant parked or incident. Predict 1 and 2 actual purchases, respectively. Three identical uses in the parked comparison would test the third finite difference of any alternative scalar calibration, including a reversed one.

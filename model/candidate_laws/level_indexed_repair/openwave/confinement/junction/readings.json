@@ -1,0 +1,166 @@
+{
+  "ordinary": {
+    "0-2-24": {
+      "pairCosts": [
+        4,
+        4,
+        4
+      ],
+      "certifiedMinimum": 7,
+      "minimizingJunctions": [
+        5,
+        7,
+        9
+      ],
+      "first": {
+        "payments": 3,
+        "withdrawals": 1,
+        "incomingAtGate": [
+          0
+        ],
+        "extraEndpoints": [
+          5,
+          7,
+          27
+        ]
+      },
+      "full": {
+        "payments": 7,
+        "withdrawals": 3,
+        "incomingAtGate": [
+          0,
+          8,
+          16
+        ],
+        "extraEndpoints": []
+      }
+    },
+    "3-7-19": {
+      "pairCosts": [
+        4,
+        4,
+        4
+      ],
+      "certifiedMinimum": 6,
+      "minimizingJunctions": [
+        5
+      ],
+      "first": {
+        "payments": 3,
+        "withdrawals": 0,
+        "incomingAtGate": [],
+        "extraEndpoints": [
+          0,
+          8,
+          16
+        ]
+      },
+      "full": {
+        "payments": 6,
+        "withdrawals": 3,
+        "incomingAtGate": [
+          8,
+          0,
+          16
+        ],
+        "extraEndpoints": []
+      }
+    }
+  },
+  "reversed": {
+    "0-2-24": {
+      "pairCosts": [
+        4,
+        4,
+        4
+      ],
+      "certifiedMinimum": 7,
+      "minimizingJunctions": [
+        5,
+        7,
+        9
+      ],
+      "first": {
+        "payments": 3,
+        "withdrawals": 1,
+        "incomingAtGate": [
+          0
+        ],
+        "extraEndpoints": [
+          5,
+          7,
+          27
+        ]
+      },
+      "full": {
+        "payments": 7,
+        "withdrawals": 3,
+        "incomingAtGate": [
+          0,
+          16,
+          8
+        ],
+        "extraEndpoints": []
+      }
+    },
+    "3-7-19": {
+      "pairCosts": [
+        4,
+        4,
+        4
+      ],
+      "certifiedMinimum": 6,
+      "minimizingJunctions": [
+        5
+      ],
+      "first": {
+        "payments": 3,
+        "withdrawals": 0,
+        "incomingAtGate": [],
+        "extraEndpoints": [
+          0,
+          8,
+          16
+        ]
+      },
+      "full": {
+        "payments": 6,
+        "withdrawals": 3,
+        "incomingAtGate": [
+          16,
+          0,
+          8
+        ],
+        "extraEndpoints": []
+      }
+    }
+  },
+  "scale": {
+    "ranges": {
+      "1": 3,
+      "2": 6,
+      "3": 12,
+      "4": 11,
+      "5": 4,
+      "6": 1
+    },
+    "loops": {
+      "backtrack": [
+        2,
+        0,
+        1
+      ],
+      "cycle": [
+        8,
+        8,
+        1
+      ],
+      "held": [
+        0,
+        0,
+        1
+      ]
+    },
+    "workingGirth": 8
+  }
+}

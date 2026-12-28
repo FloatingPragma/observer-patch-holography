@@ -1,0 +1,110 @@
+{
+  "id": "junction-work",
+  "title": "What do three sources cost at one junction?",
+  "rows": [
+    "OW-13",
+    "OW-22"
+  ],
+  "preparation": "On the complete Level 0 sphere each working register starts with one resident. The same doors point toward junction 5 for both triples.",
+  "scope": "Certified minimum paid contacts for the recorded boundary modulo three. Physical colour, energy, and proper distance still require calibration.",
+  "frames": [
+    {
+      "label": "Calibrate the six pairs",
+      "observer": "The 38 working observers",
+      "clock": "Each paid contact matches the sender\u2019s issue to one receiving credit.",
+      "substrate": "Survey each working door with a single payment. For each pair steer a separate unit to the waiting partner.",
+      "reading": "All six single-grant trials reach their partners in four payments apiece. The paired contact surveys give the same distances.",
+      "values": [
+        {
+          "label": "First triple",
+          "value": "4, 4, 4"
+        },
+        {
+          "label": "Second triple",
+          "value": "4, 4, 4"
+        }
+      ]
+    },
+    {
+      "label": "Meet at the same junction",
+      "observer": "Observer 5 and the working payers",
+      "clock": "5 opens its payout after its third receipt.",
+      "substrate": "Inject one grant at each of three sources and let all working sites except 5 pay. Repeat with three different sources on the same mounting.",
+      "reading": "The common boundary test requires all three source sites to be connected. Both preparations reach the smallest possible payment count, and the two minima differ.",
+      "values": [
+        {
+          "label": "Payments from 3 7 19",
+          "value": "6"
+        },
+        {
+          "label": "Payments from 0 2 24",
+          "value": "7"
+        }
+      ]
+    },
+    {
+      "label": "Price the deposit and change the boundary",
+      "observer": "Observer 5 and its three neighbours",
+      "clock": "After the third receipt 5 pays to its first refusal. Each neighbour records one withdrawal.",
+      "substrate": "On fresh copies stop propagation after just the initial issue at each source. Look for the resulting local endpoints.",
+      "reading": "Both complete preparations buy three withdrawals. Stopping early gives three payments for each triple but leaves three additional nonzero endpoints.",
+      "values": [
+        {
+          "label": "Full withdrawals",
+          "value": "3 / 3"
+        },
+        {
+          "label": "Early withdrawals",
+          "value": "0 / 1"
+        }
+      ]
+    },
+    {
+      "label": "Price a closed circuit",
+      "observer": "Observer 5 and the seven relays",
+      "clock": "The travelling grant returns on 5\u2019s first new receipt, after which 5 pays to refusal.",
+      "substrate": "Compare the eight-edge circuit with one backtrack and the same grant held at 5. Use independent runs from all other working sites for the pair-range comparison.",
+      "reading": "The full loop leaves a net payment on eight edges; the backtrack leaves none. All three leave one affordable withdrawal at 5. On every source-to-5 path the minimum number of payments equals its contact distance.",
+      "values": [
+        {
+          "label": "Route debits",
+          "value": "0 / 2 / 8"
+        },
+        {
+          "label": "Edges with net residue",
+          "value": "0 / 0 / 8"
+        },
+        {
+          "label": "Withdrawals at 5",
+          "value": "1 / 1 / 1"
+        },
+        {
+          "label": "Pair sources",
+          "value": "37"
+        }
+      ]
+    },
+    {
+      "label": "Which links can closed circuits price?",
+      "observer": "The 38 working observers and the six two-neighbour stations",
+      "clock": "Each relay records its incoming credit and its outgoing payment. Every terminal buys one more paid task.",
+      "substrate": "Fund one unit for each of 48 circuits and 12 one-link paths. Reverse each route and compare with the grant parked at its terminal.",
+      "reading": "Every closed circuit prices the two links at 32 together. Six local differences identify all 54 link prices under an additive energy law. Every routed and parked trial buys the same one task, leaving the physical energy readings open.",
+      "values": [
+        {
+          "label": "Independent circuit readings",
+          "value": "48"
+        },
+        {
+          "label": "Rank with six differences",
+          "value": "54"
+        },
+        {
+          "label": "Routed / parked trials",
+          "value": "240 / 240"
+        }
+      ],
+      "evidence": "tomography/README.md"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "programs": 112,
+  "fundedSingles": 8,
+  "sameDonorRefunds": 3,
+  "panels": {
+    "-1/0": {
+      "freeAtST": [
+        0,
+        0
+      ],
+      "atU": {
+        "--": 0,
+        "S-": 0,
+        "SS": 0,
+        "SST": 0,
+        "ST": 0,
+        "T-": 0,
+        "TS": 0,
+        "TSS": 0,
+        "TT": 0
+      },
+      "ownSecond": [
+        0,
+        0
+      ],
+      "mixedSecond": 0,
+      "contrast": 0,
+      "fundedSingles": 0,
+      "sameDonorRefunds": 0
+    },
+    "-1/1": {
+      "freeAtST": [
+        1,
+        0
+      ],
+      "atU": {
+        "--": 0,
+        "S-": 1,
+        "SS": 1,
+        "SST": 1,
+        "ST": 1,
+        "T-": 0,
+        "TS": 1,
+        "TSS": 1,
+        "TT": 0
+      },
+      "ownSecond": [
+        -1,
+        0
+      ],
+      "mixedSecond": 0,
+      "contrast": -1,
+      "fundedSingles": 1,
+      "sameDonorRefunds": 0
+    },
+    "0/0": {
+      "freeAtST": [
+        0,
+        1
+      ],
+      "atU": {
+        "--": 0,
+        "S-": 0,
+        "SS": 0,
+        "SST": 1,
+        "ST": 1,
+        "T-": 1,
+        "TS": 1,
+        "TSS": 1,
+        "TT": 1
+      },
+      "ownSecond": [
+        0,
+        -1
+      ],
+      "mixedSecond": 0,
+      "contrast": -1,
+      "fundedSingles": 1,
+      "sameDonorRefunds": 0
+    },
+    "0/1": {
+      "freeAtST": [
+        1,
+        1
+      ],
+      "atU": {
+        "--": 0,
+        "S-": 1,
+        "SS": 1,
+        "SST": 2,
+        "ST": 2,
+        "T-": 1,
+        "TS": 2,
+        "TSS": 2,
+        "TT": 1
+      },
+      "ownSecond": [
+        -1,
+        -1
+      ],
+      "mixedSecond": 0,
+      "contrast": -2,
+      "fundedSingles": 2,
+      "sameDonorRefunds": 1
+    },
+    "1/0": {
+      "freeAtST": [
+        1,
+        1
+      ],
+      "atU": {
+        "--": 0,
+        "S-": 1,
+        "SS": 1,
+        "SSS": 1,
+        "SST": 2,
+        "ST": 2,
+        "T-": 1,
+        "TS": 2,
+        "TSS": 2,
+        "TT": 1
+      },
+      "ownSecond": [
+        -1,
+        -1
+      ],
+      "mixedSecond": 0,
+      "contrast": -2,
+      "fundedSingles": 2,
+      "sameDonorRefunds": 1
+    },
+    "1/1": {
+      "freeAtST": [
+        2,
+        1
+      ],
+      "atU": {
+        "--": 0,
+        "S-": 1,
+        "SS": 2,
+        "SSS": 2,
+        "SST": 3,
+        "ST": 2,
+        "T-": 1,
+        "TS": 2,
+        "TSS": 3,
+        "TT": 1
+      },
+      "ownSecond": [
+        0,
+        -1
+      ],
+      "mixedSecond": 0,
+      "contrast": -1,
+      "fundedSingles": 2,
+      "sameDonorRefunds": 1
+    }
+  }
+}

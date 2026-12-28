@@ -116,6 +116,11 @@ def main():
     null_reader = runpy.run_path(str(null_dir / "read.py"))
     work_null = null_reader["card"](null_reader["analyze"]())
     assert work_null == json.loads((null_dir / "card.json").read_text())
+    target_dir = null_dir / "target"
+    target_reader = runpy.run_path(str(target_dir / "read.py"))
+    target = target_reader["card"](target_reader["analyze"]())
+    assert target == json.loads((target_dir / "card.json").read_text())
+
 
 
     print(
@@ -208,6 +213,7 @@ def main():
                 ),
             },
             work_null,
+            target,
         ],
     }
 
