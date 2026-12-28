@@ -37,6 +37,29 @@ def winding_boxes(max_gap, beta, ratio, turn):
     return result
 
 
+def detector_setting(electron, muon, mass_error, turn):
+    # SI h and eV are exact. Convert h to MeV seconds using the shared clock standard.
+    units = runpy.run_path(str(HERE.parents[2] / "joint/scale.py"))
+    h = F(str(units["H"])) / (10**6 * F(str(units["EV"])))
+    gap = muon - electron
+    half_cycle = h / (2 * gap)
+    # At most 1% dwell error and the full rectangular mass error. At a phase
+    # separation of pi + delta, the two unit vectors sum to length <= |delta|.
+    phase_error = turn[1] / 2 * (F(1, 100) + F(101, 100) * mass_error / gap)
+    amplitude_limit = 1 - F(1, 100) * (2 - phase_error)
+    assert F("1.96660e-23") < half_cycle < F("1.96661e-23")
+    assert amplitude_limit < F("0.980315")
+    planck_phase = turn[1] * gap * F(str(units["PLANCK_TIME"])) / h
+    assert F("8.612e-21") < planck_phase < F("8.613e-21")
+    print(
+        f"Electron–muon half cycle: {float(half_cycle):.6g} s; "
+        f"amplitude <= {float(amplitude_limit):.7f} with 1% clock error."
+    )
+    print(
+        f"If one dwell lasts one Planck time: {float(planck_phase):.6g} rad for the gap."
+    )
+
+
 def run():
     with gzip.open(reader["ENERGY"] / "flight/quadratures.json.gz", "rt") as stream:
         pages = json.load(stream)["readerPages"]
@@ -61,6 +84,7 @@ def run():
 
     e, mu, tau = source["masses"]
     de, dmu, dtau = source["errors"]
+    detector_setting(e, mu, de + dmu, turn)
     # (tau-e)/(mu-e) increases with tau and e, and decreases with mu.
     rl = (tau - dtau - (e - de)) / (mu + dmu - (e - de))
     rh = (tau + dtau - (e + de)) / (mu - dmu - (e + de))
