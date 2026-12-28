@@ -297,6 +297,48 @@
           "value": "144"
         }
       ]
+    },
+    {
+      "label": "Send one flight past two independently set clocks",
+      "substrate": "On a separate prepared Level 202 ring, give each arm clock H2 and H5 a paid offset of zero or one receipt. Enroll all four offset pairs equally. Launch through either arm to B and let B pay back into the ring.",
+      "observer": "B reads the first pass. W reads the reports delivered after capture at D.",
+      "clock": "B’s first receipt from H3 is on B’s credit 1. After capture and a fixed grant to D, W receives its task payment on W’s credit 1.",
+      "reading": "B hears the clock on the first arm. The seven-payment flight visits that clock again. The thirteen-payment flight visits both and brings both reports to D. Both routes finish on ticket 1 through H2’s door to D.",
+      "values": [
+        {
+          "label": "Best fraction correct for “offsets equal?” at B",
+          "value": "1/2"
+        },
+        {
+          "label": "Best at W after 7 payments",
+          "value": "1/2"
+        },
+        {
+          "label": "Best at W after 13 payments",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "label": "Read both settings on one task receipt",
+      "substrate": "Repeat the thirteen-payment flight at each offset pair. Move either clock reporter to an untouched register. Calibrate the same task with a direct fill at D and with a blank.",
+      "observer": "W reads the two reported clocks on its payment from D",
+      "clock": "W’s first credit is the work receipt after either flight or a direct fill. On the blank its first receipt is the closing payment.",
+      "reading": "With both reporters in place, equal reports identify equal offsets in all four preparations. Moving either reporter leaves W right on at most half. This reads the two prepared clocks through an ordinary paid return. The phase of the moving excitation remains open.",
+      "values": [
+        {
+          "label": "W’s reports, offsets 00 / 01 / 10 / 11",
+          "value": "2,2 · 2,3 · 3,2 · 3,3"
+        },
+        {
+          "label": "Best with either reporter moved",
+          "value": "1/2"
+        },
+        {
+          "label": "Work receipts, flight / direct fill / blank",
+          "value": "1 / 1 / 0"
+        }
+      ]
     }
   ]
 }

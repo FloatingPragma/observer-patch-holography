@@ -26,4 +26,6 @@ To read the sign in this particular per-payment convention, an odd-length signal
 
 The junction actually retained bytes `0b 09` and `0d 09` for the two arcs. The outside reader saw `0b` on its first credit in both preparations. Enabling a marker on one arm gave `1b` and `0b` there, confirming sensitivity to a carried record. These were separate preparations. A loop-phase test still needs a coherent source, control of distinguishing records including the junction's, and a phase-sensitive joint readout. A frequency prediction for OW-03 or OW-30 additionally needs energy and clock calibrations on the same freely evolving excitation. [Measured arcs and spin comparison](../../../matter/spin/README.md)
 
+On the same six-sided circuit a free return now gives an independent control. When the unit visits both clock stations, the downstream witness can read whether their two settings agree in all four preparations. Either first-pass path alone leaves two indistinguishable alternatives. Both returns pay the same task. [Native clock comparison](return_clocks/README.md)
+
 Run `python3 -IBS check.py` here to match the two flight paths, decode the converter words, bound both angular differences and verify the arcs and marker control against the archived tickets. [Receipt reader](check.py)

@@ -1,0 +1,76 @@
+{
+  "exposures": 192,
+  "taskTicketsPerFlight": 1,
+  "directDepositTasks": 1,
+  "blankTasks": 0,
+  "firstReceiptClock": 1,
+  "workReceiptClock": 1,
+  "ticketOrdinal": 1,
+  "legsToCapture": [
+    7,
+    13
+  ],
+  "workClockReports": [
+    {
+      "offsets": [
+        0,
+        0
+      ],
+      "bothArms": [
+        2,
+        2
+      ],
+      "repeatedArm": [
+        2,
+        0
+      ]
+    },
+    {
+      "offsets": [
+        0,
+        1
+      ],
+      "bothArms": [
+        2,
+        3
+      ],
+      "repeatedArm": [
+        2,
+        0
+      ]
+    },
+    {
+      "offsets": [
+        1,
+        0
+      ],
+      "bothArms": [
+        3,
+        2
+      ],
+      "repeatedArm": [
+        3,
+        0
+      ]
+    },
+    {
+      "offsets": [
+        1,
+        1
+      ],
+      "bothArms": [
+        3,
+        3
+      ],
+      "repeatedArm": [
+        3,
+        0
+      ]
+    }
+  ],
+  "firstPassBest": "1/2",
+  "repeatedArmBest": "1/2",
+  "bothArmsBest": "1",
+  "mixedSenseBest": "3/4",
+  "eitherReporterSilentBest": "1/2"
+}

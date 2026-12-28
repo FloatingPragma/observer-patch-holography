@@ -36,6 +36,8 @@ Changing when the grant at 51 was admitted exposed a limit of the three local no
 
 Observer 2603 tested a different instrument on a bounded Level 202 capture. An out-and-back detour gave the same two receiver-phase readings, while changing the receiver dwell produced a resolved shift. A coherent comparison around a loop would be sensitive to a reversible link phase that cancels on the detour. [Which phase could the detour measure?](../../particle_identification/energy/flight/path_phase/README.md)
 
+On a prepared complete Level 202 sphere the same free unit could read both arm clocks and pay a downstream witness. With the same work price, the seven-payment return exposed one clock setting and the thirteen-payment return exposed both. This gives an experimental control for a proposed phase comparison. [Compare the two returns](../../particle_identification/energy/flight/path_phase/return_clocks/README.md)
+
 ## Reproduce
 
 Use the reference law’s Python environment. From this directory run the commands below. The first two reconstruct the forecast and both held preparations from the native rule. The readers check the complete inputs and the published results.

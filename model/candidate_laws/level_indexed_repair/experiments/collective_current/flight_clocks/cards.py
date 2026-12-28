@@ -52,6 +52,60 @@ def detour_card():
     )
 
 
+def arm_clock_cards():
+    folder = (
+        HERE.parents[1]
+        / "particle_identification/energy/flight/path_phase/return_clocks"
+    )
+    verified = runpy.run_path(str(folder / "read.py"))["run"]()
+    raw = (folder / "readings.json").read_text()
+    assert json.dumps(verified, indent=2) + "\n" == raw
+    result = json.loads(raw)
+    assert result["legsToCapture"] == [7, 13] and result["ticketOrdinal"] == 1
+    assert result["firstReceiptClock"] == result["workReceiptClock"] == 1
+    reports = {tuple(r["offsets"]): r for r in result["workClockReports"]}
+    assert reports[1, 0]["bothArms"] == [3, 2] and reports[0, 1]["bothArms"] == [2, 3]
+    assert reports[1, 1]["bothArms"] == [3, 3] and reports[0, 0]["bothArms"] == [2, 2]
+    return [
+        card(
+            "Send one flight past two independently set clocks",
+            "On a separate prepared Level 202 ring, give each arm clock H2 and H5 a paid offset of zero or one receipt. Enroll all four offset pairs equally. Launch through either arm to B and let B pay back into the ring.",
+            "B reads the first pass. W reads the reports delivered after capture at D.",
+            "B’s first receipt from H3 is on B’s credit 1. After capture and a fixed grant to D, W receives its task payment on W’s credit 1.",
+            "B hears the clock on the first arm. The seven-payment flight visits that clock again. The thirteen-payment flight visits both and brings both reports to D. Both routes finish on ticket 1 through H2’s door to D.",
+            [
+                (
+                    "Best fraction correct for “offsets equal?” at B",
+                    result["firstPassBest"],
+                ),
+                ("Best at W after 7 payments", result["repeatedArmBest"]),
+                ("Best at W after 13 payments", result["bothArmsBest"]),
+            ],
+        ),
+        card(
+            "Read both settings on one task receipt",
+            "Repeat the thirteen-payment flight at each offset pair. Move either clock reporter to an untouched register. Calibrate the same task with a direct fill at D and with a blank.",
+            "W reads the two reported clocks on its payment from D",
+            "W’s first credit is the work receipt after either flight or a direct fill. On the blank its first receipt is the closing payment.",
+            "With both reporters in place, equal reports identify equal offsets in all four preparations. Moving either reporter leaves W right on at most half. This reads the two prepared clocks through an ordinary paid return. The phase of the moving excitation remains open.",
+            [
+                (
+                    "W’s reports, offsets 00 / 01 / 10 / 11",
+                    " · ".join(
+                        ",".join(map(str, reports[x, y]["bothArms"]))
+                        for x, y in ((0, 0), (0, 1), (1, 0), (1, 1))
+                    ),
+                ),
+                ("Best with either reporter moved", result["eitherReporterSilentBest"]),
+                (
+                    "Work receipts, flight / direct fill / blank",
+                    f"{result['taskTicketsPerFlight']} / {result['directDepositTasks']} / {result['blankTasks']}",
+                ),
+            ],
+        ),
+    ]
+
+
 def release_cards():
     records = json.loads((HERE / "release_window/held-readings.json").read_bytes())
     grid = json.loads((HERE / "release_window/grid.json").read_bytes())
@@ -410,6 +464,7 @@ def deck():
     )
     frames.extend(release_cards())
     frames.append(detour_card())
+    frames.extend(arm_clock_cards())
     return dict(
         id="flight-clocks",
         title="Can a station forecast when the moving excess leaves?",
