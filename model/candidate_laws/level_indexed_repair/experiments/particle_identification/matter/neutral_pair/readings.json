@@ -1,0 +1,289 @@
+{
+  "preparations": 24,
+  "matchedWorkingTransfers": {
+    "prime": 24,
+    "flight": 128,
+    "task": 20,
+    "survey": 120
+  },
+  "cuts": {
+    "0/A": {
+      "A": [
+        1,
+        0
+      ],
+      "B": [
+        0,
+        1
+      ],
+      "A+neighbors": [
+        1,
+        0
+      ],
+      "B+neighbors": [
+        -1,
+        0
+      ],
+      "ring+side": [
+        1,
+        1
+      ],
+      "ring+side+trap": [
+        0,
+        0
+      ]
+    },
+    "0/other": {
+      "A": [
+        1,
+        0
+      ],
+      "B": [
+        0,
+        1
+      ],
+      "A+neighbors": [
+        1,
+        0
+      ],
+      "B+neighbors": [
+        -1,
+        0
+      ],
+      "ring+side": [
+        1,
+        1
+      ],
+      "ring+side+trap": [
+        0,
+        0
+      ]
+    },
+    "1/A": {
+      "A": [
+        1,
+        0
+      ],
+      "B": [
+        0,
+        1
+      ],
+      "A+neighbors": [
+        1,
+        0
+      ],
+      "B+neighbors": [
+        -1,
+        0
+      ],
+      "ring+side": [
+        1,
+        1
+      ],
+      "ring+side+trap": [
+        0,
+        0
+      ]
+    },
+    "1/other": {
+      "A": [
+        1,
+        0
+      ],
+      "B": [
+        0,
+        1
+      ],
+      "A+neighbors": [
+        1,
+        0
+      ],
+      "B+neighbors": [
+        -1,
+        0
+      ],
+      "ring+side": [
+        1,
+        1
+      ],
+      "ring+side+trap": [
+        0,
+        0
+      ]
+    }
+  },
+  "readings": {
+    "0/A/A": {
+      "deposits": [
+        345
+      ],
+      "task": 1,
+      "scienceWork": 4
+    },
+    "0/A/A-B": {
+      "deposits": [
+        345,
+        1852
+      ],
+      "task": 1,
+      "scienceWork": 6
+    },
+    "0/A/B": {
+      "deposits": [
+        345
+      ],
+      "task": 1,
+      "scienceWork": 1
+    },
+    "0/A/B-A": {
+      "deposits": [
+        345,
+        1852
+      ],
+      "task": 1,
+      "scienceWork": 6
+    },
+    "0/A/off": {
+      "deposits": [],
+      "task": 0,
+      "scienceWork": 0
+    },
+    "0/A/together": {
+      "deposits": [
+        345,
+        1852
+      ],
+      "task": 1,
+      "scienceWork": 6
+    },
+    "0/other/A": {
+      "deposits": [
+        345
+      ],
+      "task": 1,
+      "scienceWork": 4
+    },
+    "0/other/A-B": {
+      "deposits": [
+        345,
+        1852
+      ],
+      "task": 1,
+      "scienceWork": 12
+    },
+    "0/other/B": {
+      "deposits": [
+        345
+      ],
+      "task": 1,
+      "scienceWork": 1
+    },
+    "0/other/B-A": {
+      "deposits": [
+        345,
+        1852
+      ],
+      "task": 1,
+      "scienceWork": 12
+    },
+    "0/other/off": {
+      "deposits": [],
+      "task": 0,
+      "scienceWork": 0
+    },
+    "0/other/together": {
+      "deposits": [
+        345,
+        1852
+      ],
+      "task": 1,
+      "scienceWork": 12
+    },
+    "1/A/A": {
+      "deposits": [
+        345
+      ],
+      "task": 1,
+      "scienceWork": 4
+    },
+    "1/A/A-B": {
+      "deposits": [
+        345,
+        1852
+      ],
+      "task": 1,
+      "scienceWork": 6
+    },
+    "1/A/B": {
+      "deposits": [
+        345
+      ],
+      "task": 1,
+      "scienceWork": 1
+    },
+    "1/A/B-A": {
+      "deposits": [
+        345,
+        1852
+      ],
+      "task": 1,
+      "scienceWork": 6
+    },
+    "1/A/off": {
+      "deposits": [],
+      "task": 0,
+      "scienceWork": 0
+    },
+    "1/A/together": {
+      "deposits": [
+        345,
+        1852
+      ],
+      "task": 1,
+      "scienceWork": 6
+    },
+    "1/other/A": {
+      "deposits": [
+        345
+      ],
+      "task": 1,
+      "scienceWork": 4
+    },
+    "1/other/A-B": {
+      "deposits": [
+        345,
+        1852
+      ],
+      "task": 1,
+      "scienceWork": 12
+    },
+    "1/other/B": {
+      "deposits": [
+        345
+      ],
+      "task": 1,
+      "scienceWork": 1
+    },
+    "1/other/B-A": {
+      "deposits": [
+        345,
+        1852
+      ],
+      "task": 1,
+      "scienceWork": 12
+    },
+    "1/other/off": {
+      "deposits": [],
+      "task": 0,
+      "scienceWork": 0
+    },
+    "1/other/together": {
+      "deposits": [
+        345,
+        1852
+      ],
+      "task": 1,
+      "scienceWork": 12
+    }
+  }
+}

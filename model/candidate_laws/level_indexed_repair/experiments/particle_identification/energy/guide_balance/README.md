@@ -63,6 +63,6 @@ The result allows any common mass scale. An equal proper velocity on all three d
 
 ### Replay
 
-From this directory, `python3 measure.py` repeats both geometries, 86 releases, the work measurements and the direct standards through the native backend. `python3 check.py` reconstructs the local clocks, ticket matches, incident sources and work payments independently. From the repository's `Lean/` directory, run `lake env lean ../model/candidate_laws/level_indexed_repair/experiments/particle_identification/energy/guide_balance/GuideBalance.lean`.
+From this directory, `python3 measure.py` repeats both geometries, 86 releases, the work measurements and the direct standards through the native backend. It also checks each paid station's physical neighbours and priority slots against the loaded native contact table and the separate [aperture calibration](aperture.json). The original raw books contain the detector outcomes. `python3 -I -S -B check.py` uses only the standard library, the aperture calibration and those books to reconstruct clocks, ticket matches, incident sources and work payments independently. From the repository's `Lean/` directory, run `lake env lean ../model/candidate_laws/level_indexed_repair/experiments/particle_identification/energy/guide_balance/GuideBalance.lean`.
 
 [Prediction and crossover](PLAN.md) · [Raw books and work witnesses](books.json.gz) · [Native acquisition](measure.py) · [Independent reader and countermodel](check.py)

@@ -8,6 +8,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    ("crossover/read.py",),
     ("exchange/read.py",),
     ("exchange/held.py",),
     ("path_delay/score.py",),
@@ -21,6 +22,7 @@ READERS = (
     ("angular_aperture/work/read.py",),
 )
 ACQUISITIONS = (
+    ("crossover/native.py",),
     ("exchange/pilot.py",),
     ("exchange/acquire.py",),
     ("exchange/held.py", "--acquire"),

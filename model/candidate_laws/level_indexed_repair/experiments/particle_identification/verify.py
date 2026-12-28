@@ -8,6 +8,8 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "charge/read.py",
+    "matter/neutral_pair/read.py",
     "families/check.py",
     "families/face.py",
     "families/turns.py",
@@ -28,6 +30,10 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "charge/ternary.py",
+    "charge/acquire.py",
+    "charge/bystanders.py",
+    "matter/neutral_pair/acquire.py",
     "ordinary/measure.py",
     "ordinary/decoder.py",
     "ordinary/signed.py",
