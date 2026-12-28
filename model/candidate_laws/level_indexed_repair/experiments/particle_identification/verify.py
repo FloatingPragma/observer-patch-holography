@@ -14,6 +14,7 @@ READERS = (
     "joint/resident/check.py",
     "joint/junction/check.py",
     "joint/junction/target.py",
+    "joint/junction/transport/check.py",
     "joint/junction/probe/check.py",
     "joint/rest_transfer/read.py",
     "joint/frequency/read.py",
