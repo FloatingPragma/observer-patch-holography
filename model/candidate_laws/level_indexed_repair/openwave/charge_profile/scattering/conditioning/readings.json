@@ -1,0 +1,572 @@
+{
+  "additionalFilterReadings": 36,
+  "calibratedSignAtWithinWindowCredit": {
+    "7": 1,
+    "11": 0,
+    "14": -1
+  },
+  "continuingStageReadings": 54,
+  "initialReadings": {
+    "-1": {
+      "afterReport": {
+        "holding": 1,
+        "readyPayee": 25,
+        "ternary": -1
+      },
+      "coarsePayersAt0": [
+        5,
+        11
+      ],
+      "filters": {
+        "0": {
+          "accepted": true,
+          "atReportSign": -1,
+          "finalSign": -1,
+          "finalSignalCreditAt5": 50,
+          "orderAt0": [
+            5,
+            11
+          ]
+        },
+        "1": {
+          "accepted": false,
+          "atReportSign": 0,
+          "finalSign": -1,
+          "finalSignalCreditAt5": 50,
+          "orderAt0": [
+            11,
+            5
+          ]
+        },
+        "2": {
+          "accepted": true,
+          "atReportSign": 1,
+          "finalSign": -1,
+          "finalSignalCreditAt5": 50,
+          "orderAt0": [
+            5,
+            11
+          ]
+        }
+      },
+      "firstSign": -1,
+      "programs": {
+        "feedback": [
+          {
+            "activeTurns": 1,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              16,
+              16
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 7,
+            "sign": 0,
+            "signalCreditAt5": 29
+          }
+        ],
+        "none": [
+          {
+            "activeTurns": 0,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              16,
+              16
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 25,
+            "sign": -1,
+            "signalCreditAt5": 32
+          }
+        ],
+        "one": [
+          {
+            "activeTurns": 1,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              16,
+              16
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 7,
+            "sign": 0,
+            "signalCreditAt5": 29
+          }
+        ],
+        "one-then-two": [
+          {
+            "activeTurns": 1,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              16,
+              16
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 7,
+            "sign": 0,
+            "signalCreditAt5": 29
+          },
+          {
+            "activeTurns": 2,
+            "closingCreditAt5": 50,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              8,
+              16
+            ],
+            "markedCreditAt5": 36,
+            "readyPayeeAt8": 25,
+            "sign": -1,
+            "signalCreditAt5": 50
+          }
+        ],
+        "three": [
+          {
+            "activeTurns": 3,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              16,
+              8
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 25,
+            "sign": -1,
+            "signalCreditAt5": 32
+          }
+        ],
+        "three-then-none": [
+          {
+            "activeTurns": 3,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              16,
+              8
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 25,
+            "sign": -1,
+            "signalCreditAt5": 32
+          },
+          {
+            "activeTurns": 0,
+            "closingCreditAt5": 50,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              16,
+              16
+            ],
+            "markedCreditAt5": 36,
+            "readyPayeeAt8": 25,
+            "sign": -1,
+            "signalCreditAt5": 50
+          }
+        ],
+        "two": [
+          {
+            "activeTurns": 2,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              16,
+              16
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 5,
+            "sign": 1,
+            "signalCreditAt5": 25
+          }
+        ]
+      }
+    },
+    "0": {
+      "afterReport": {
+        "holding": 1,
+        "readyPayee": 7,
+        "ternary": 0
+      },
+      "coarsePayersAt0": [
+        11,
+        5
+      ],
+      "filters": {
+        "0": {
+          "accepted": false,
+          "atReportSign": 0,
+          "finalSign": 0,
+          "finalSignalCreditAt5": 47,
+          "orderAt0": [
+            11,
+            5
+          ]
+        },
+        "1": {
+          "accepted": true,
+          "atReportSign": 1,
+          "finalSign": 0,
+          "finalSignalCreditAt5": 47,
+          "orderAt0": [
+            5,
+            11
+          ]
+        },
+        "2": {
+          "accepted": true,
+          "atReportSign": -1,
+          "finalSign": 0,
+          "finalSignalCreditAt5": 47,
+          "orderAt0": [
+            5,
+            11
+          ]
+        }
+      },
+      "firstSign": 0,
+      "programs": {
+        "feedback": [
+          {
+            "activeTurns": 0,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              16,
+              16
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 7,
+            "sign": 0,
+            "signalCreditAt5": 29
+          }
+        ],
+        "none": [
+          {
+            "activeTurns": 0,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              16,
+              16
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 7,
+            "sign": 0,
+            "signalCreditAt5": 29
+          }
+        ],
+        "one": [
+          {
+            "activeTurns": 1,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              16,
+              16
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 5,
+            "sign": 1,
+            "signalCreditAt5": 25
+          }
+        ],
+        "one-then-two": [
+          {
+            "activeTurns": 1,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              16,
+              16
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 5,
+            "sign": 1,
+            "signalCreditAt5": 25
+          },
+          {
+            "activeTurns": 2,
+            "closingCreditAt5": 50,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              8,
+              16,
+              16
+            ],
+            "markedCreditAt5": 36,
+            "readyPayeeAt8": 7,
+            "sign": 0,
+            "signalCreditAt5": 47
+          }
+        ],
+        "three": [
+          {
+            "activeTurns": 3,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              8,
+              16
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 7,
+            "sign": 0,
+            "signalCreditAt5": 29
+          }
+        ],
+        "three-then-none": [
+          {
+            "activeTurns": 3,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              8,
+              16
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 7,
+            "sign": 0,
+            "signalCreditAt5": 29
+          },
+          {
+            "activeTurns": 0,
+            "closingCreditAt5": 50,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              16,
+              16
+            ],
+            "markedCreditAt5": 36,
+            "readyPayeeAt8": 7,
+            "sign": 0,
+            "signalCreditAt5": 47
+          }
+        ],
+        "two": [
+          {
+            "activeTurns": 2,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              8,
+              16
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 25,
+            "sign": -1,
+            "signalCreditAt5": 32
+          }
+        ]
+      }
+    },
+    "1": {
+      "afterReport": {
+        "holding": 1,
+        "readyPayee": 5,
+        "ternary": 1
+      },
+      "coarsePayersAt0": [
+        5,
+        11
+      ],
+      "filters": {
+        "0": {
+          "accepted": true,
+          "atReportSign": 1,
+          "finalSign": 1,
+          "finalSignalCreditAt5": 43,
+          "orderAt0": [
+            5,
+            11
+          ]
+        },
+        "1": {
+          "accepted": true,
+          "atReportSign": -1,
+          "finalSign": 1,
+          "finalSignalCreditAt5": 43,
+          "orderAt0": [
+            5,
+            11
+          ]
+        },
+        "2": {
+          "accepted": false,
+          "atReportSign": 0,
+          "finalSign": 1,
+          "finalSignalCreditAt5": 43,
+          "orderAt0": [
+            11,
+            5
+          ]
+        }
+      },
+      "firstSign": 1,
+      "programs": {
+        "feedback": [
+          {
+            "activeTurns": 1,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              8,
+              16,
+              16
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 25,
+            "sign": -1,
+            "signalCreditAt5": 32
+          }
+        ],
+        "none": [
+          {
+            "activeTurns": 0,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              16,
+              16
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 5,
+            "sign": 1,
+            "signalCreditAt5": 25
+          }
+        ],
+        "one": [
+          {
+            "activeTurns": 1,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              8,
+              16,
+              16
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 25,
+            "sign": -1,
+            "signalCreditAt5": 32
+          }
+        ],
+        "one-then-two": [
+          {
+            "activeTurns": 1,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              8,
+              16,
+              16
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 25,
+            "sign": -1,
+            "signalCreditAt5": 32
+          },
+          {
+            "activeTurns": 2,
+            "closingCreditAt5": 50,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              16,
+              16
+            ],
+            "markedCreditAt5": 36,
+            "readyPayeeAt8": 5,
+            "sign": 1,
+            "signalCreditAt5": 43
+          }
+        ],
+        "three": [
+          {
+            "activeTurns": 3,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              8,
+              16,
+              16
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 5,
+            "sign": 1,
+            "signalCreditAt5": 25
+          }
+        ],
+        "three-then-none": [
+          {
+            "activeTurns": 3,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              8,
+              16,
+              16
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 5,
+            "sign": 1,
+            "signalCreditAt5": 25
+          },
+          {
+            "activeTurns": 0,
+            "closingCreditAt5": 50,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              16,
+              16,
+              16
+            ],
+            "markedCreditAt5": 36,
+            "readyPayeeAt8": 5,
+            "sign": 1,
+            "signalCreditAt5": 43
+          }
+        ],
+        "two": [
+          {
+            "activeTurns": 2,
+            "closingCreditAt5": 32,
+            "holdingAt8": 1,
+            "interventionPayersAt5": [
+              8,
+              16,
+              16
+            ],
+            "markedCreditAt5": 18,
+            "readyPayeeAt8": 7,
+            "sign": 0,
+            "signalCreditAt5": 29
+          }
+        ]
+      }
+    }
+  },
+  "priorities": 2,
+  "programBranches": 42,
+  "transformedFilterBranches": 18
+}

@@ -12,6 +12,46 @@ def values(pairs):
     return [dict(label=label, value=str(value)) for label, value in pairs]
 
 
+def conditioning_frames():
+    folder = HERE / "conditioning"
+    result = runpy.run_path(str(folder / "read.py"))["check"]()
+    stored = json.loads((folder / "readings.json").read_bytes())
+    assert json.loads(json.dumps(result)) == stored
+    records = result["initialReadings"]
+    negative, zero, positive = (records[str(sign)] for sign in (-1, 0, 1))
+    first = negative["coarsePayersAt0"]
+    assert first == positive["coarsePayersAt0"] == [5, 11] and zero["coarsePayersAt0"] == [11, 5]
+    sham_credits = [r["programs"]["none"][0]["signalCreditAt5"] for r in (negative, zero, positive)]
+    rejected = []
+    for k in range(3):
+        tests = [records[str(sign)]["filters"][str(k)] for sign in (-1, 0, 1)]
+        excluded, = (sign for sign, test in zip((-1, 0, 1), tests) if not test["accepted"])
+        rejected.append(excluded)
+        assert [test["finalSign"] for test in tests] == [-1, 0, 1]
+        assert len({tuple(test["orderAt0"]) for test in tests if test["accepted"]}) == 1
+    return [
+        dict(label="Keep both signs behind the same yes answer",
+             substrate="On each one-unit resident, observer 5 reads the sign. Mount a reporter that sends 5 then 11 to 0 for a nonzero sign, and reverses them for zero. Leave the target untouched during an equal-clock sham.",
+             observer="Observer 0 reads the coarse answer. Observer 5 measures the resident again.",
+             clock="Read the later payment from 8 on 5’s own clock. Both nonzero preparations give the same compact report to 0.",
+             reading="Observer 0 learns that the sign is nonzero. Observer 5 can still distinguish which of the two signs the resident retained.",
+             values=values([("Incoming payers at 0 for either nonzero sign", first),
+                            ("Incoming payers for zero", zero["coarsePayersAt0"]),
+                            ("Later credits at 5 for −1, 0, +1", sham_credits)]),
+             evidence="conditioning/README.md"),
+        dict(label="Turn the target, ask the same question, and undo the turn",
+             substrate="Apply zero, one or two paid turns before the nonzero reporter. Undo the turns after the report. Observer 5 makes a final fine reading on the same resident.",
+             observer="Observer 0 compares accepted reports. Observer 5 checks each restored resident.",
+             clock="Each intervention stage buys three receipt credits at 5. The final fine reading ends on 5’s credit 50.",
+             reading="For each setting, the two accepted residents have the same complete compact history at 0 and distinct final readings at 5. The three settings and their complements test all six nonconstant yes/no questions on this roster. Relative phase between accepted residents remains unmeasured.",
+             values=values([("Rejected initial sign after 0, 1, 2 turns", rejected),
+                            ("Final arrival credits for −1, 0, +1", [r["filters"]["0"]["finalSignalCreditAt5"] for r in (negative, zero, positive)]),
+                            ("Turned-filter branches across both priorities", result["transformedFilterBranches"]),
+                            ("Fine readings on those branches", result["additionalFilterReadings"])]),
+             evidence="conditioning/README.md"),
+    ]
+
+
 def deck():
     result = runpy.run_path(str(HERE / "read.py"))["check"]()
     assert result == json.loads((HERE / "readings.json").read_bytes())
@@ -97,6 +137,7 @@ def deck():
                                 ("Predicted ternary readings", [trained[t] for t in second_ticks]),
                                 ("Independently assayed on the second emitting cut", [r["atEmission"]["ternary"] for r in repeated]),
                                 ("Held repeats across both intake priorities", len(repeated) * result["priorities"])])),
+            *conditioning_frames(),
         ],
     )
 
@@ -112,4 +153,4 @@ if __name__ == "__main__":
     if args.record:
         path.write_text(raw)
     assert path.read_text() == raw
-    print("Six target-sign frames match the native receipts and independent assays.")
+    print("Eight target-sign frames match the native receipts and independent assays.")

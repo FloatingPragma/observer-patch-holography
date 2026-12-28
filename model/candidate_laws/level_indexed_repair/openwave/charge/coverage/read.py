@@ -108,6 +108,11 @@ def main():
     def values(entries):
         return [{"label": label, "value": str(value)} for label, value in entries]
 
+    all_sites_dir = HERE / "all_sites"
+    all_sites = runpy.run_path(str(all_sites_dir / "read.py"))["analyze"]()
+    assert all_sites == json.loads((all_sites_dir / "readings.json").read_text())
+    witness = all_sites["example"]
+
     print(
         f"{len(consumed)} marked native intervals matched. Both held outlet readings reproduced."
     )
@@ -115,7 +120,7 @@ def main():
         "id": "charge-coverage",
         "title": "What does one whole charge calibration cover?",
         "rows": ["OW-01"],
-        "preparation": "Whole Level 0, opening 5007. After each grant at station 0 or 1 the single surplus clears at collector 40.",
+        "preparation": "Whole Level 0, opening 5007. Each grant clears at collector 40. First compare two source sites, then compare local substitutions across the whole sphere.",
         "scope": "Equal native response classes and calibrated outlet counts. An electric calibration on independently isolatable products remains open.",
         "frames": [
             {
@@ -172,6 +177,27 @@ def main():
                         (
                             "Mixed program, pooled / signed",
                             " / ".join(map(str, calibrated["mixedCycle"])),
+                        ),
+                    ]
+                ),
+            },
+            {
+                "label": "Compare grants across all working sites",
+                "substrate": "On the same cleared sphere, replace a full turn of grants by payments at its neighbours. At boundary sites balance the two programs at a second outlet.",
+                "observer": "All 38 working observers",
+                "clock": "Each observer opens a fresh window when its preparation clears. It records the local payment directions during one further grant at the tested site.",
+                "reading": "Each matched pair gives the same pooled collection and the same challenge at every station. Moving a single grant changes the challenge in every control. Individual outlet counts can still tell five matched pairs apart.",
+                "values": values(
+                    [
+                        ("Matched challenges", all_sites["matchedHeldWindows"]),
+                        (
+                            "Changed challenges in controls",
+                            all_sites["alteredControlChangesHeldProbe"],
+                        ),
+                        ("Independent source comparisons", all_sites["rank"]),
+                        (
+                            f"Payments after grant at {witness['station']}, two arms / control",
+                            " / ".join(map(str, witness["probePayments"])),
                         ),
                     ]
                 ),

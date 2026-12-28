@@ -4,7 +4,7 @@
   "rows": [
     "OW-01"
   ],
-  "preparation": "Whole Level 0, opening 5007. After each grant at station 0 or 1 the single surplus clears at collector 40.",
+  "preparation": "Whole Level 0, opening 5007. Each grant clears at collector 40. First compare two source sites, then compare local substitutions across the whole sphere.",
   "scope": "Equal native response classes and calibrated outlet counts. An electric calibration on independently isolatable products remains open.",
   "frames": [
     {
@@ -79,6 +79,31 @@
         {
           "label": "Mixed program, pooled / signed",
           "value": "3 / 2"
+        }
+      ]
+    },
+    {
+      "label": "Compare grants across all working sites",
+      "substrate": "On the same cleared sphere, replace a full turn of grants by payments at its neighbours. At boundary sites balance the two programs at a second outlet.",
+      "observer": "All 38 working observers",
+      "clock": "Each observer opens a fresh window when its preparation clears. It records the local payment directions during one further grant at the tested site.",
+      "reading": "Each matched pair gives the same pooled collection and the same challenge at every station. Moving a single grant changes the challenge in every control. Individual outlet counts can still tell five matched pairs apart.",
+      "values": [
+        {
+          "label": "Matched challenges",
+          "value": "37"
+        },
+        {
+          "label": "Changed challenges in controls",
+          "value": "37"
+        },
+        {
+          "label": "Independent source comparisons",
+          "value": "37"
+        },
+        {
+          "label": "Payments after grant at 33, two arms / control",
+          "value": "3 / 3 / 1"
         }
       ]
     }
