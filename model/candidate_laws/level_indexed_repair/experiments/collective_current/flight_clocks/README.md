@@ -40,6 +40,8 @@ On a prepared complete Level 202 sphere the same free unit could read both arm c
 
 On the tagged recoil guide a fork reads which gate supplied a payment before the common detector receives its second unit. Its two local clock readings allow a direct comparison of the proposed guide reactions. [Recoil and the tagged relay](../../particle_identification/energy/guide_balance/reactions/README.md)
 
+**What can neighbours recover without the receiving book?** On 36 held releases the other stations recovered 557 of 576 receipt comparisons. On twelve pairs of releases a bit from 34 distinguished the two orders that the outside books left open. On two further releases every journal agreed, yet the laboratory counted 144 or 146 half-visits from one return at 72 to the next. [Clock comparisons and the limit of passive memory](interval_transfer/README.md)
+
 ## Reproduce
 
 Use the reference law’s Python environment. From this directory run the commands below. The first two reconstruct the forecast and both held preparations from the native rule. The readers check the complete inputs and the published results.
