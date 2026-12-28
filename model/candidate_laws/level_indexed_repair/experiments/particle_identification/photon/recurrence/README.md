@@ -10,6 +10,8 @@ With the reporting clock at 1712, observer 1353 reads its latest credit on four 
 
 On both flights, the fourth visit to 1712 subsequently sends the same unit down **1712 → 1761 → 1766 → 1765**, carrying 1712’s mark **4**. In a matched copy, 1765 occupies the receiving clock slot. All physical ticket words agree between the two reporter placements. The fourth mark at 1765 dates a different event from the fourth receipt at 1353.
 
+An independent probe can also recover the launch setting after the original unit has been captured. A relay outside the circulation loop gives the same answer after a local source-off calibration. [Two route witnesses](which_path/README.md)
+
 ## A separately funded clock comparison and work standard
 
 Send one reference unit down a simple corridor to 1765 through payer 1788. Its route shares only 1765 with the science flight. The last science payer is 1766. The corridor and its hands stay fixed while the reference source occupies a selected starting point. The terminal reads both payers on **its own credits 1 and 2**. The reference alone gives mark 0. The science unit alone gives mark 4. Their disjoint solo books reproduce all preterminal words of the joint runs.

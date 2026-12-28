@@ -21,6 +21,7 @@ READERS = (
     "joint/rest_transfer/witness.py",
     "joint/rest_transfer/order_page/score.py",
     "joint/rest_transfer/crossed/read.py",
+    "joint/recurring_charge/read.py",
     "joint/frequency/read.py",
     "joint/frequency/clocks/check.py",
     "families/lines/read.py",
@@ -85,6 +86,7 @@ READERS = (
     "duration/intervals.py",
     "propagation/read.py",
     "matter/spin/check.py",
+    "matter/spin/signed_order/read.py",
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
@@ -94,6 +96,7 @@ ACQUISITIONS = (
     "joint/rest_transfer/acquire.py",
     "joint/rest_transfer/order_page/acquire.py",
     "joint/rest_transfer/crossed/acquire.py",
+    "joint/recurring_charge/acquire.py",
     "joint/frequency/acquire.py",
     "charge/circulation/trial.py",
     "charge/transfer/acquire.py",
@@ -126,6 +129,7 @@ ACQUISITIONS = (
     "matter/signed/repeated_incidence/matched_probe/range_reading/fixed_probe/acquire.py",
     "matter/signed/repeated_incidence/matched_probe/range_reading/fixed_probe/echo.py",
     "matter/spin/turn_aperture/measure.py",
+    "matter/spin/signed_order/measure.py",
     "ordinary/measure.py",
     "ordinary/decoder.py",
     "ordinary/signed.py",
