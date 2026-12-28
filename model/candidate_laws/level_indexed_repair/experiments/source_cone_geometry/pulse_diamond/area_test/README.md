@@ -25,7 +25,9 @@ many ordered chains. Each such set can take at most one member per chain.
 Each ticket's dates include entry and credit at both endpoints. For
 example, ticket (371,2,688) precedes (381,1,683) on placement 10. That
 precedence disappears on placement 11. These comparisons pool the local
-books after clearance.
+books after clearance. Observer 434 can also read a reversal of two
+positive entries directly on placements 10 and 11. The same detector
+was then tested unchanged on four fresh openings. [Local reading](local_order/README.md) · [Held openings](local_order/holdout/README.md)
 
 **Same source, fixed exposure.** Before the probe the eight source homes
 can compare fresh issues less receipts at each home across the source
