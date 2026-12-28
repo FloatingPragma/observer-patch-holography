@@ -1,0 +1,73 @@
+{
+  "byPriority": {
+    "reversed": {
+      "A": {
+        "compactWords": [
+          "14",
+          "12",
+          "15"
+        ],
+        "different": 3,
+        "endReceiptCredit": 1,
+        "payments": 4,
+        "returns": 0,
+        "witnessReceiptCredit": 1
+      },
+      "B": {
+        "compactWords": [
+          "14",
+          "12",
+          "15"
+        ],
+        "different": 1,
+        "endReceiptCredit": 1,
+        "payments": 3,
+        "returns": 1,
+        "witnessReceiptCredit": 1
+      }
+    },
+    "standard": {
+      "A": {
+        "compactWords": [
+          "14",
+          "12",
+          "13"
+        ],
+        "different": 3,
+        "endReceiptCredit": 1,
+        "payments": 4,
+        "returns": 0,
+        "witnessReceiptCredit": 1
+      },
+      "B": {
+        "compactWords": [
+          "14",
+          "12",
+          "13"
+        ],
+        "different": 1,
+        "endReceiptCredit": 1,
+        "payments": 3,
+        "returns": 1,
+        "witnessReceiptCredit": 1
+      }
+    }
+  },
+  "catcher": 4147,
+  "routes": {
+    "A": [
+      4129,
+      4134,
+      4133,
+      4156,
+      4147
+    ],
+    "B": [
+      4156,
+      4159,
+      4156,
+      4147
+    ]
+  },
+  "witness": 4684
+}

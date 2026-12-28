@@ -75,4 +75,23 @@ theorem count_bracket {m r t k n : ℝ} (hm : 0 < m) (hr : 0 < r)
   exact ⟨(div_lt_iff₀ hk).mpr (lt_of_mul_lt_mul_left h₁ ht.le),
     (lt_div_iff₀ hk).mpr (lt_of_mul_lt_mul_left h₂ ht.le)⟩
 
+/-- Bends of different sizes can be tested on one recorded path. Every selected
+encounter must separately satisfy the elastic balance in the same rest frame. -/
+theorem mixed_shift (x t : ℕ → ℝ) (m : ℝ)
+    (step : ∀ j, x (j+1) = x j + t j / m) (n : ℕ) :
+    x n = x 0 + (∑ j ∈ Finset.range n, t j) / m := by
+  induction n with
+  | zero => simp
+  | succ n ih => rw [step n, ih, Finset.sum_range_succ, add_div]; ring
+
+/-- Less accumulated softening puts the test mass above the mounted threshold.
+More softening puts it below. The reference angle and both masses are positive. -/
+theorem threshold_sides {m e a b : ℝ} (hm : 0 < m) (he : 0 < e) (hb : 0 < b) :
+    (a/m < b/e ↔ e*a/b < m) ∧ (b/e < a/m ↔ m < e*a/b) := by
+  constructor
+  · rw [div_lt_div_iff₀ hm he, div_lt_iff₀ hb]
+    constructor <;> intro h <;> nlinarith
+  · rw [div_lt_div_iff₀ he hm, lt_div_iff₀ hb]
+    constructor <;> intro h <;> nlinarith
+
 end OPH.RecoilComparator

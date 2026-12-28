@@ -1,0 +1,84 @@
+{
+  "end": 4147,
+  "interruption": {
+    "after": 919,
+    "before": 920,
+    "site": 5410
+  },
+  "referencePayer": 4156,
+  "tracks": {
+    "n-high": {
+      "different": 1836,
+      "distinctInteriorRegisters": 1836,
+      "endpointMask": 2,
+      "idealThresholdMeV": "939.608369263",
+      "payments": 1839,
+      "returnSites": [
+        29,
+        20
+      ],
+      "returns": 2,
+      "start": 1048
+    },
+    "n-low": {
+      "different": 1829,
+      "distinctInteriorRegisters": 1829,
+      "endpointMask": 2,
+      "idealThresholdMeV": "939.562292422",
+      "payments": 1837,
+      "returnSites": [
+        1077,
+        1127,
+        1124,
+        1149,
+        1147,
+        1114,
+        1112
+      ],
+      "returns": 7,
+      "start": 94
+    },
+    "p-high": {
+      "different": 1828,
+      "distinctInteriorRegisters": 1828,
+      "endpointMask": 2,
+      "idealThresholdMeV": "938.345107790",
+      "payments": 1835,
+      "returnSites": [
+        1077,
+        1127,
+        1124,
+        1149,
+        1147,
+        1114
+      ],
+      "returns": 6,
+      "start": 94
+    },
+    "p-low": {
+      "different": 1832,
+      "distinctInteriorRegisters": 1832,
+      "endpointMask": 2,
+      "idealThresholdMeV": "938.270553895",
+      "payments": 1836,
+      "returnSites": [
+        127,
+        87,
+        93
+      ],
+      "returns": 3,
+      "start": 113
+    },
+    "reference": {
+      "different": 1,
+      "distinctInteriorRegisters": 1,
+      "endpointMask": 0,
+      "idealThresholdMeV": "0.511000000",
+      "payments": 2,
+      "returnSites": [],
+      "returns": 0,
+      "start": 4133
+    }
+  },
+  "witness": 4684
+}
