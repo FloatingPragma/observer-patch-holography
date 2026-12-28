@@ -14,6 +14,9 @@ def frame(label, substrate, observer, clock, reading, *values):
 
 def replay():
     banks = json.loads((HERE / "readings.json").read_bytes())
+    budget = json.loads((HERE / "budget-readings.json").read_bytes())
+    budget_contrasts = [budget[key][0] for key in ("3", "sum", "difference")]
+    assert [budget[key][1] for key in ("3", "sum", "difference")] == ["1/3", "3/5", "3/5"]
     bank = banks["6264/standard"]
     trials = bank["trials"]
     pure, added, opposed = (trials[name]["60"] for name in ("3", "sum", "difference"))
@@ -47,7 +50,7 @@ def replay():
     return dict(
         id="spatial-response", title="Can the same mean contact scale give different responses?",
         rows=["OW-01", "OW-20", "OW-23"],
-        preparation="Two complete Level 0 openings and both receipt priorities. Each pattern is prepared on two copies by funding its positive or negative sites with positive grants. The scale frames show opening 6264 with standard priority. The funding test uses a fresh opening, 6266.",
+        preparation="Two complete Level 0 openings and both receipt priorities. Each pattern is prepared on two copies by funding its positive or negative sites with positive grants. The scale frames show opening 6264 with standard priority and an equal-funding control at 6267. The funding test uses a fresh opening, 6266.",
         scope="The measured scale refers to differences between neighbouring stations. A physical momentum transfer, the electric current it probes and an onset for a running coupling still need independent calibration.",
         frames=[
             frame("Count receipts at two unfunded witnesses",
@@ -62,9 +65,10 @@ def replay():
                   "Observers 7 and 1, then the working stations pooling paid sides",
                   "7 closes its two sum-pattern books at credit " + str(added["witnesses"]["7"]["endCredits"][0]) +
                   " and its two difference-pattern books at " + str(opposed["witnesses"]["7"]["endCredits"][0]) + ".",
-                  "The two mixtures differ at a single receiver but give the same pooled response. Input bandwidth alone can account for a larger response at the same mean scale.",
+                  "The original narrow and mixed arms use 240 and 480 grants each. At 120 grants per arm on a fresh opening the addressed count changes, while the normalized pooled response stays 1/3 versus 3/5. The pooled contrast measures the effect of probe width.",
                   ("Extra receipts · pure / sum / difference", f"{contrasts[2]} / {contrasts[5]} / {contrasts[6]}"),
                   ("Pooled response · pure / either mixture", f"{pure['normalizedResponse']} / {added['normalizedResponse']}"),
+                  ("At 120 grants per arm · extra receipts, pure / sum / difference", " / ".join(map(str, budget_contrasts))),
                   ("Mixture divided by pure", broadening),
                   ("Minimum largest/smallest scale ratio under the calibrated inverse-scale response", ratio)),
             frame("Release a fresh probe after settlement",
