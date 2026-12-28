@@ -1,0 +1,156 @@
+{
+  "results": {
+    "standard": {
+      "firstDistinct": {
+        "2": 19,
+        "0": 43,
+        "1": 18,
+        "3": 12,
+        "4": 2
+      },
+      "allCandidatePairs": {
+        "2": 19,
+        "0": 53,
+        "6": 1,
+        "1": 20,
+        "3": 13,
+        "5": 2,
+        "4": 3
+      },
+      "panels": 77,
+      "fullLocalIdentification": 77,
+      "identifiedParityTrials": 171,
+      "sourceTrials": 171
+    },
+    "reverse": {
+      "firstDistinct": {
+        "2": 19,
+        "0": 43,
+        "1": 18,
+        "3": 12,
+        "4": 2
+      },
+      "allCandidatePairs": {
+        "2": 19,
+        "0": 53,
+        "6": 1,
+        "1": 20,
+        "3": 13,
+        "5": 2,
+        "4": 3
+      },
+      "panels": 77,
+      "fullLocalIdentification": 77,
+      "identifiedParityTrials": 171,
+      "sourceTrials": 171
+    }
+  },
+  "examples": {
+    "2": {
+      "seed": 4000,
+      "hub": 0,
+      "leaf": 11,
+      "exterior": 18,
+      "directWord": [
+        0,
+        3,
+        1,
+        5,
+        2,
+        4,
+        0
+      ],
+      "exteriorWord": [
+        0,
+        3,
+        1
+      ]
+    },
+    "0": {
+      "seed": 4001,
+      "hub": 0,
+      "leaf": 11,
+      "exterior": 14,
+      "directWord": [
+        5,
+        1,
+        5,
+        2,
+        4,
+        0,
+        3,
+        1,
+        5,
+        2,
+        4,
+        0
+      ],
+      "exteriorWord": [
+        5,
+        1,
+        5,
+        2,
+        4,
+        0,
+        3,
+        1
+      ]
+    },
+    "1": {
+      "seed": 4002,
+      "hub": 1,
+      "leaf": 10,
+      "exterior": 15,
+      "directWord": [
+        2,
+        4,
+        0,
+        5,
+        1,
+        3,
+        2
+      ],
+      "exteriorWord": [
+        2,
+        4,
+        0,
+        3,
+        1,
+        5,
+        2
+      ]
+    },
+    "3": {
+      "seed": 4007,
+      "hub": 0,
+      "leaf": 11,
+      "exterior": 18,
+      "directWord": [
+        1,
+        5,
+        2,
+        4,
+        0,
+        3,
+        1
+      ],
+      "exteriorWord": [
+        1
+      ]
+    },
+    "4": {
+      "seed": 4023,
+      "hub": 1,
+      "leaf": 2,
+      "exterior": 13,
+      "directWord": [
+        1,
+        3,
+        2
+      ],
+      "exteriorWord": [
+        1
+      ]
+    }
+  }
+}

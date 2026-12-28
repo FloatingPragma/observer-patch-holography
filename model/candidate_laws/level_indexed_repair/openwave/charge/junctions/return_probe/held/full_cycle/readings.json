@@ -1,0 +1,249 @@
+{
+  "counts": {
+    "both": {
+      "chronological": {
+        "blankSeparated": 128,
+        "distinctClasses": 4992,
+        "distinctDonorsIdentified": 4864,
+        "donorsMatchingBlank": 0,
+        "largestClass": 1,
+        "menus": 128,
+        "menusFullyResolved": 128,
+        "parcelIdentifiedIncludingBlank": 4864,
+        "sourceTrials": 4864
+      },
+      "cycleTotals": {
+        "blankSeparated": 0,
+        "distinctClasses": 128,
+        "distinctDonorsIdentified": 0,
+        "donorsMatchingBlank": 4864,
+        "largestClass": 39,
+        "menus": 128,
+        "menusFullyResolved": 0,
+        "parcelIdentifiedIncludingBlank": 0,
+        "sourceTrials": 4864
+      },
+      "cycleTotalsWithLaunchWord": {
+        "blankSeparated": 6,
+        "distinctClasses": 2462,
+        "distinctDonorsIdentified": 1588,
+        "donorsMatchingBlank": 738,
+        "largestClass": 29,
+        "menus": 128,
+        "menusFullyResolved": 0,
+        "parcelIdentifiedIncludingBlank": 1612,
+        "sourceTrials": 4864
+      },
+      "perAdmissionCounts": {
+        "blankSeparated": 128,
+        "distinctClasses": 4992,
+        "distinctDonorsIdentified": 4864,
+        "donorsMatchingBlank": 0,
+        "largestClass": 1,
+        "menus": 128,
+        "menusFullyResolved": 128,
+        "parcelIdentifiedIncludingBlank": 4864,
+        "sourceTrials": 4864
+      }
+    },
+    "hub0": {
+      "chronological": {
+        "blankSeparated": 128,
+        "distinctClasses": 4976,
+        "distinctDonorsIdentified": 4834,
+        "donorsMatchingBlank": 0,
+        "largestClass": 3,
+        "menus": 128,
+        "menusFullyResolved": 114,
+        "parcelIdentifiedIncludingBlank": 4838,
+        "sourceTrials": 4864
+      },
+      "cycleTotals": {
+        "blankSeparated": 0,
+        "distinctClasses": 128,
+        "distinctDonorsIdentified": 0,
+        "donorsMatchingBlank": 4864,
+        "largestClass": 39,
+        "menus": 128,
+        "menusFullyResolved": 0,
+        "parcelIdentifiedIncludingBlank": 0,
+        "sourceTrials": 4864
+      },
+      "cycleTotalsWithLaunchWord": {
+        "blankSeparated": 2,
+        "distinctClasses": 1242,
+        "distinctDonorsIdentified": 464,
+        "donorsMatchingBlank": 1108,
+        "largestClass": 34,
+        "menus": 128,
+        "menusFullyResolved": 0,
+        "parcelIdentifiedIncludingBlank": 516,
+        "sourceTrials": 4864
+      },
+      "perAdmissionCounts": {
+        "blankSeparated": 128,
+        "distinctClasses": 4960,
+        "distinctDonorsIdentified": 4808,
+        "donorsMatchingBlank": 0,
+        "largestClass": 4,
+        "menus": 128,
+        "menusFullyResolved": 104,
+        "parcelIdentifiedIncludingBlank": 4820,
+        "sourceTrials": 4864
+      }
+    },
+    "hub1": {
+      "chronological": {
+        "blankSeparated": 128,
+        "distinctClasses": 4964,
+        "distinctDonorsIdentified": 4810,
+        "donorsMatchingBlank": 0,
+        "largestClass": 3,
+        "menus": 128,
+        "menusFullyResolved": 104,
+        "parcelIdentifiedIncludingBlank": 4836,
+        "sourceTrials": 4864
+      },
+      "cycleTotals": {
+        "blankSeparated": 0,
+        "distinctClasses": 128,
+        "distinctDonorsIdentified": 0,
+        "donorsMatchingBlank": 4864,
+        "largestClass": 39,
+        "menus": 128,
+        "menusFullyResolved": 0,
+        "parcelIdentifiedIncludingBlank": 0,
+        "sourceTrials": 4864
+      },
+      "cycleTotalsWithLaunchWord": {
+        "blankSeparated": 6,
+        "distinctClasses": 1218,
+        "distinctDonorsIdentified": 450,
+        "donorsMatchingBlank": 1126,
+        "largestClass": 33,
+        "menus": 128,
+        "menusFullyResolved": 0,
+        "parcelIdentifiedIncludingBlank": 486,
+        "sourceTrials": 4864
+      },
+      "perAdmissionCounts": {
+        "blankSeparated": 128,
+        "distinctClasses": 4960,
+        "distinctDonorsIdentified": 4802,
+        "donorsMatchingBlank": 0,
+        "largestClass": 3,
+        "menus": 128,
+        "menusFullyResolved": 100,
+        "parcelIdentifiedIncludingBlank": 4832,
+        "sourceTrials": 4864
+      }
+    }
+  },
+  "lastFirstDifferences": {
+    "both/chronological": 24,
+    "both/perAdmissionCounts": 25,
+    "hub0/chronological": 156,
+    "hub0/perAdmissionCounts": 145,
+    "hub1/chronological": 154,
+    "hub1/perAdmissionCounts": 155
+  },
+  "selectedCases": {
+    "both/chronological/aggregateNull": {
+      "firstDifference": 1,
+      "hubs": [
+        0,
+        1
+      ],
+      "origins": [
+        2,
+        5
+      ],
+      "reverse": false,
+      "seed": 5000
+    },
+    "both/chronological/latest": {
+      "firstDifference": 24,
+      "hubs": [
+        0,
+        1
+      ],
+      "origins": [
+        28,
+        31
+      ],
+      "reverse": false,
+      "seed": 5007
+    },
+    "hub0/chronological/aggregateNull": {
+      "firstDifference": 4,
+      "hubs": [
+        0
+      ],
+      "origins": [
+        1,
+        2
+      ],
+      "reverse": false,
+      "seed": 5000
+    },
+    "hub0/chronological/equal": {
+      "hubs": [
+        0
+      ],
+      "origins": [
+        1,
+        4
+      ],
+      "reverse": false,
+      "seed": 5012
+    },
+    "hub0/chronological/latest": {
+      "firstDifference": 156,
+      "hubs": [
+        0
+      ],
+      "origins": [
+        4,
+        17
+      ],
+      "reverse": false,
+      "seed": 5028
+    },
+    "hub1/chronological/aggregateNull": {
+      "firstDifference": 3,
+      "hubs": [
+        1
+      ],
+      "origins": [
+        0,
+        3
+      ],
+      "reverse": false,
+      "seed": 5000
+    },
+    "hub1/chronological/equal": {
+      "hubs": [
+        1
+      ],
+      "origins": [
+        0,
+        3
+      ],
+      "reverse": false,
+      "seed": 5004
+    },
+    "hub1/chronological/latest": {
+      "firstDifference": 154,
+      "hubs": [
+        1
+      ],
+      "origins": [
+        0,
+        11
+      ],
+      "reverse": false,
+      "seed": 5046
+    }
+  },
+  "sourceAndBlankCycles": 9984
+}

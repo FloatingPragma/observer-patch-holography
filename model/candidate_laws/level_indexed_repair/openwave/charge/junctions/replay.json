@@ -1,0 +1,121 @@
+{
+  "id": "parked-charge",
+  "rows": [
+    "OW-01"
+  ],
+  "frames": [
+    {
+      "label": "Follow the odd response through Ada [OW-01]",
+      "observer": "Ada (0), complete Level 0, opening 4001",
+      "clock": "Ada receives from 5 at credit 102",
+      "substrate": "One grant moves freely from a neighbour into the junction. No further funding enters the flight.",
+      "reading": "All six calibrated parities move with the payable unit across the next contact. The original holder, Ada and the exit receiver can each pay one task on separate copies at their respective cuts.",
+      "values": [
+        {
+          "label": "First payer",
+          "value": "5"
+        },
+        {
+          "label": "Next payee",
+          "value": "11"
+        },
+        {
+          "label": "Held singles exiting by another spoke",
+          "value": "86"
+        }
+      ]
+    },
+    {
+      "label": "Reunite two odd inputs [OW-01]",
+      "observer": "Ada (0), same opening",
+      "clock": "Ada credits 102 and 103",
+      "substrate": "Two distinct neighbours send one unit apiece. Ada can now pay two different neighbours without further funding.",
+      "reading": "The combined binary reading is even. If two equal outgoing responses came from one odd input, the initial odd reading would have to remain elsewhere.",
+      "values": [
+        {
+          "label": "Paying neighbours",
+          "value": "[5, 11]"
+        },
+        {
+          "label": "Grant-free tasks",
+          "value": "2"
+        },
+        {
+          "label": "Outgoing payees",
+          "value": "[11, 5]"
+        }
+      ]
+    },
+    {
+      "label": "Return to a source outside the junction [OW-01]",
+      "observer": "Observer 1, complete Level 0, opening 4023",
+      "clock": "Four separately admitted and cleared local test grants after the scientific flight",
+      "substrate": "A direct grant and an exterior grant give the same first payment at the centre. Their remote ready doors differ.",
+      "reading": "The first three challenges also give identical local words. The fourth distinguishes the alternatives when the next admission closes its reading.",
+      "values": [
+        {
+          "label": "Direct donor",
+          "value": "2"
+        },
+        {
+          "label": "Exterior donor",
+          "value": "13"
+        },
+        {
+          "label": "Direct entries",
+          "value": "3"
+        },
+        {
+          "label": "Exterior entries",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "label": "Withhold the source address [OW-01]",
+      "observer": "Observer 0 or 1, complete Level 0, 64 new openings",
+      "clock": "Local admissions close each of six successive challenges",
+      "substrate": "The solitary grant can originate at any of 38 stations. The forecast uses the cold paid directions at all working stations.",
+      "reading": "Both hubs independently reproduce the forecast words on their own copies. Several sources still give the same answers. Counts here condition on one scientific grant.",
+      "values": [
+        {
+          "label": "Scientific settings",
+          "value": "9728"
+        },
+        {
+          "label": "Unique source parity",
+          "value": "5412"
+        },
+        {
+          "label": "Unique donor",
+          "value": "5276"
+        },
+        {
+          "label": "Settings matching a blank",
+          "value": "186"
+        }
+      ]
+    },
+    {
+      "label": "Read the order on two matched copies [OW-01]",
+      "observer": "Observers 0 and 1 on separate copies, complete Level 0",
+      "clock": "Observer 1 credits 138 to 141 on challenge 24",
+      "substrate": "Each centre probes a different repeat of the same hidden launch. Two origins produce matching responses at both centres through 23 grants.",
+      "reading": "On the 24th challenge, observer 1 counts three arrivals for either origin. The orders of the three doors are reversed. Across the tested openings every pair of origins, including the blank, is distinguishable by this point.",
+      "values": [
+        {
+          "label": "Latest pair of origins",
+          "value": "[28, 31]"
+        },
+        {
+          "label": "Fully separated 39-option menus",
+          "value": "128"
+        },
+        {
+          "label": "Native full-cycle control trajectories",
+          "value": "19"
+        }
+      ]
+    }
+  ]
+}

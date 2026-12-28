@@ -1,0 +1,15 @@
+# Can the centre find the charge record left at the source?
+
+**A free continuation and at most four local test grants distinguished the direct launch from its exterior alternative in all 94 held pairs.** At the junction's first receipt the two preparations had paid the same immediately available task. The distinguishing information was left in the exterior station's paid direction. Repeated payments can bring its effect back to the observer. [Observed words and first distinguishing grants](readings.json) · [Native records](books.json.gz)
+
+On complete Level 0 openings 4000–4063, Ada (0) or station 1 receives the scientific payment and lets it clear. The laboratory then admits one unit at a time at that same centre, allowing it to clear before the next admission. The centre reads only its own incoming and outgoing door words. Its next local admission marks the end of the previous exposure. Equal whole words through one exposure may contain several entries and clock readings. Zero test grants means the initial free continuation already distinguished the preparations. Quiescence between admissions is a supplied laboratory condition.
+
+| Test grants through the first difference | 0 | 1 | 2 | 3 | 4 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Direct versus exterior pairs, per priority | 43 | 18 | 19 | 12 | 2 |
+
+For example, on opening 4023 station 1 first hears 2 in either preparation. After a launch at 2, the fourth test grant makes 1 pay, receive, and pay again. After a launch at 13 only its first payment occurs before the closing admission. The two local words agree during the initial release and the first three test grants. The new question distinguishes the preparations that the first paid contact left equivalent. [Experiment design](PLAN.md)
+
+The original candidate menu has 77 groups per priority. A group contains a specified leaf and every exterior neighbour whose opening directions send it through that leaf. A group can have more than two candidates. All 171 candidate trials per priority have an identifiable source parity on that menu. Across all 111 unordered pairs per priority, including exterior versus exterior, the latest first difference came on the sixth grant. Keeping 162 grants verifies the limit of this instrument independently of any early difference: all 38 stations return to the same holding and ready door, and the next grant repeats the first directional word. On single-unit trials each turn is determined by the current holder and the ready doors. Repeating this series therefore repeats the same directional readings indefinitely. A sum over the whole cycle loses the single-grant timing information. These readings are comparisons against a calibrated menu. A prospective test on new openings drops the restriction on possible origins. [All 38 origins](held/README.md) [Independent comparison and recurrence check](check_return.py)
+
+Run `python3 -IBS check_return.py` for the receipt audit and `python3 -IB acquire.py` to reacquire the held block at both receiver priorities. [Earlier junction work assay](../README.md)
