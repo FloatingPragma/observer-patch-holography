@@ -1,0 +1,86 @@
+{
+  "sixContactExample": {
+    "0/0": {
+      "afterCue": 0,
+      "jointTransfers": 12,
+      "taskReceipts": [
+        332,
+        1890
+      ]
+    },
+    "0/1": {
+      "afterCue": 6,
+      "jointTransfers": 12,
+      "taskReceipts": [
+        332,
+        1890,
+        304
+      ]
+    },
+    "3/0": {
+      "afterCue": 0,
+      "jointTransfers": 15,
+      "taskReceipts": [
+        332,
+        1890
+      ]
+    },
+    "3/1": {
+      "afterCue": 3,
+      "jointTransfers": 15,
+      "taskReceipts": [
+        332,
+        1890,
+        304
+      ]
+    },
+    "None/0": {
+      "afterCue": 0,
+      "jointTransfers": 18,
+      "taskReceipts": [
+        332,
+        1890,
+        304
+      ]
+    }
+  },
+  "uninterrupted": {
+    "1": {
+      "catcher": 374,
+      "distancesToCompanions": [
+        5,
+        5
+      ],
+      "grantsAfterReleaseBeforeTasks": 0,
+      "jointTransfers": 13,
+      "resetSoloTransfers": 19,
+      "serialTransfers": 13,
+      "witness": 371
+    },
+    "3": {
+      "catcher": 380,
+      "distancesToCompanions": [
+        7,
+        7
+      ],
+      "grantsAfterReleaseBeforeTasks": 0,
+      "jointTransfers": 15,
+      "resetSoloTransfers": 21,
+      "serialTransfers": 15,
+      "witness": 357
+    },
+    "6": {
+      "catcher": 353,
+      "distancesToCompanions": [
+        10,
+        10
+      ],
+      "grantsAfterReleaseBeforeTasks": 0,
+      "jointTransfers": 18,
+      "resetSoloTransfers": 24,
+      "serialTransfers": 18,
+      "witness": 304
+    }
+  },
+  "verifiedExposures": 260
+}
