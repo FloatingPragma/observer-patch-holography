@@ -11,7 +11,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 ARCHIVE = HERE.parents[2] / "experiments/particle_identification/outlets/three_captures"
 sys.path.insert(0, str(ARCHIVE.parents[1]))
-from outlets.three_captures.read import append_books, causal_order, read, verify_case
+from outlets.three_captures.read import append_books, causal_order, read, verify_case  # noqa: E402 — load the repository-local implementation.
 
 
 def chain_count(events, past):

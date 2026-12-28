@@ -12,9 +12,9 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[2]))
-from continuation import advance_reserved, reserve
-from engine import FIELDS, Settlement, View, native
-from opening import prepare
+from continuation import advance_reserved, reserve  # noqa: E402 — load the repository-local implementation.
+from engine import FIELDS, Settlement, View, native  # noqa: E402 — load the repository-local implementation.
+from opening import prepare  # noqa: E402 — load the repository-local implementation.
 
 
 def records(bank, previous):

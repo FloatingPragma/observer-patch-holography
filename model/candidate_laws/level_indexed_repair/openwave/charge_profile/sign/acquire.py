@@ -14,9 +14,9 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 LAW = HERE.parents[2]
 sys.path.insert(0, str(LAW))
-from continuation import advance_reserved, reserve
-from engine import FIELDS, Settlement, View, native
-from opening import prepare
+from continuation import advance_reserved, reserve  # noqa: E402 — load the repository-local implementation.
+from engine import FIELDS, Settlement, View, native  # noqa: E402 — load the repository-local implementation.
+from opening import prepare  # noqa: E402 — load the repository-local implementation.
 
 MIXER, RECEIVER, START, STOP = 0, 11, 14, 18
 SOURCES = (3, 11, 5)

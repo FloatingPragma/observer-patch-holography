@@ -9,7 +9,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from acquire import FIELDS, advance_reserved, apparatus, fund, mounted, prepare, records, station_map
+from acquire import FIELDS, advance_reserved, apparatus, fund, mounted, prepare, records, station_map  # noqa: E402 — load the repository-local implementation.
 
 
 def fresh(bank, u, cut):

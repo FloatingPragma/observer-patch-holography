@@ -1,12 +1,13 @@
 {
   "id": "reference-sign",
-  "title": "Do two dark source pairs predict the third pair?",
+  "title": "Can two measured source pairs predict a third?",
   "rows": [
     "OW-12",
-    "OW-14"
+    "OW-14",
+    "OW-20"
   ],
-  "preparation": "Complete Level 0. Sources 3, 11 and 5 each issue one funded transfer when enabled. Enroll four fixed door preparations with equal weight.",
-  "scope": "A held control for interpreting a signed count contrast as an elastic electric response. The source identities and the electric calibration remain open.",
+  "preparation": "Complete Level 0, three funded sources and four equally enrolled door preparations. A separate bounded Level 202 test uses three timed pulse slots on receiver 160's credit clock.",
+  "scope": "A cyclic receiver fails its held interference prediction. A mounted phase pickup passes a separate held threshold with a power-summing control. The electric transfer calibration remains open.",
   "frames": [
     {
       "label": "Calibrate the receiver",
@@ -87,6 +88,58 @@
           "value": "672"
         }
       ]
+    },
+    {
+      "label": "Calibrate a second receiver with real pulses",
+      "substrate": "On two bounded Level 202 collars, use station 417 for a drive pulse and 167 for a clock payment. Mount the calibrated phase pickup at 160.",
+      "observer": "Station 160 receives the pulses. Station 1601 reads separately funded threshold reports.",
+      "clock": "160 receives fourteen credits in every trial. Open pulses at credits 1, 7 and 14, separately or in the two reference pairs.",
+      "reading": "One reference pair reads low and the other high. A common additive mode predicts held power below 0.22 for an exact dark blank. Allowing the measured blank still puts it below 0.25.",
+      "values": [
+        {
+          "label": "Blank power",
+          "value": "At most 0.000001"
+        },
+        {
+          "label": "Single-pulse powers",
+          "value": "All greater than 0.99 and at most 1.01"
+        },
+        {
+          "label": "Credits 1 and 7",
+          "value": "At most 0.06"
+        },
+        {
+          "label": "Credits 1 and 14",
+          "value": "Greater than 3.99"
+        }
+      ],
+      "evidence": "pulse_pair/README.md"
+    },
+    {
+      "label": "Compare the held pulse pair with a power-summing control",
+      "substrate": "Open only credits 7 and 14. Process the same paid drive history with the mounted phase pickup and with a reporter that sums the individual powers.",
+      "observer": "Observer 1601 compares the order of the two payers on each fresh report.",
+      "clock": "Both reporters start from the same credit-14 cut of 160. The two receipts in each report advance 1601's own credit clock twice.",
+      "reading": "Only the power sum crosses the threshold. Within the mounted additive pickup the held reading, singles and blank force a negative pulse overlap. Measuring electric charge still requires an identified target and electric coupling.",
+      "values": [
+        {
+          "label": "Held power from threshold reports",
+          "value": "Greater than 0.06 and at most 0.25"
+        },
+        {
+          "label": "Quarter-unit report, phase pickup",
+          "value": "[1606, 160]"
+        },
+        {
+          "label": "Quarter-unit report, power sum",
+          "value": "[160, 1606]"
+        },
+        {
+          "label": "Real pulse overlap in the calibrated pickup",
+          "value": "-0.98 < overlap < -0.8649995"
+        }
+      ],
+      "evidence": "pulse_pair/README.md"
     }
   ]
 }

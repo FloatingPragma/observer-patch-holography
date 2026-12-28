@@ -6,12 +6,13 @@ from fractions import Fraction
 import gzip
 import json
 from pathlib import Path
+import runpy
 import sys
 
 HERE = Path(__file__).resolve().parent
 LAW = HERE.parents[2]
 sys.path.insert(0, str(LAW / "experiments/particle_identification/matter/neutral_pair"))
-from read import read as match_tickets
+from read import read as match_tickets  # noqa: E402 — load the repository-local implementation.
 
 MIXER, RECIPIENT, START, STOP = 0, 11, 14, 18
 SOURCES = (3, 11, 5)
@@ -81,6 +82,51 @@ def score():
     return dict(totals=dict(totals), groups=result, throughReceiver11=examples)
 
 
+def mounted_frames():
+    """Decode the independent receiver's paid threshold bits for the two later cards."""
+    result = runpy.run_path(str(HERE / "pulse_pair/read.py"))["check"]()
+    assert result == json.loads((HERE / "pulse_pair/readings.json").read_bytes())
+    cases = result["cases"]
+    limits = {mask: set(cases["blank/" + mask]["thresholdsExceededHundredths"])
+              for mask in ("100", "010", "001", "110", "101", "011")}
+    assert all(99 in limits[mask] and 101 not in limits[mask] for mask in ("100", "010", "001"))
+    assert 6 not in limits["110"] and 399 in limits["101"]
+    assert not result["blankExceedsMillionth"] and 6 in limits["011"] and 25 not in limits["011"]
+    assert cases["blank/011"]["erasedExceedsQuarter"]
+    lower = (Fraction(6, 100) - 2 * Fraction(101, 100)) / 2
+    upper = (Fraction(25, 100) - 2 * Fraction(99, 100) + Fraction(1, 10**6)) / 2
+    return [
+        dict(
+            label="Calibrate a second receiver with real pulses",
+            substrate="On two bounded Level 202 collars, use station 417 for a drive pulse and 167 for a clock payment. Mount the calibrated phase pickup at 160.",
+            observer="Station 160 receives the pulses. Station 1601 reads separately funded threshold reports.",
+            clock="160 receives fourteen credits in every trial. Open pulses at credits 1, 7 and 14, separately or in the two reference pairs.",
+            reading="One reference pair reads low and the other high. A common additive mode predicts held power below 0.22 for an exact dark blank. Allowing the measured blank still puts it below 0.25.",
+            values=[
+                dict(label="Blank power", value="At most 0.000001"),
+                dict(label="Single-pulse powers", value="All greater than 0.99 and at most 1.01"),
+                dict(label="Credits 1 and 7", value="At most 0.06"),
+                dict(label="Credits 1 and 14", value="Greater than 3.99"),
+            ],
+            evidence="pulse_pair/README.md",
+        ),
+        dict(
+            label="Compare the held pulse pair with a power-summing control",
+            substrate="Open only credits 7 and 14. Process the same paid drive history with the mounted phase pickup and with a reporter that sums the individual powers.",
+            observer="Observer 1601 compares the order of the two payers on each fresh report.",
+            clock="Both reporters start from the same credit-14 cut of 160. The two receipts in each report advance 1601's own credit clock twice.",
+            reading="Only the power sum crosses the threshold. Within the mounted additive pickup the held reading, singles and blank force a negative pulse overlap. Measuring electric charge still requires an identified target and electric coupling.",
+            values=[
+                dict(label="Held power from threshold reports", value="Greater than 0.06 and at most 0.25"),
+                dict(label="Quarter-unit report, phase pickup", value=str(result["orderedPayersAtHeldThreshold"])),
+                dict(label="Quarter-unit report, power sum", value=str(result["orderedPayersAfterErasure"])),
+                dict(label="Real pulse overlap in the calibrated pickup", value=f"{float(lower):g} < overlap < {float(upper):.7f}"),
+            ],
+            evidence="pulse_pair/README.md",
+        ),
+    ]
+
+
 def replay(result):
     group = result["groups"]["ascending/forward"]
     counts = group["hits"]
@@ -101,10 +147,10 @@ def replay(result):
         return f"{counts[key]}/{enrolled}"
 
     return dict(
-        id="reference-sign", title="Do two dark source pairs predict the third pair?",
-        rows=["OW-12", "OW-14"],
-        preparation="Complete Level 0. Sources 3, 11 and 5 each issue one funded transfer when enabled. Enroll four fixed door preparations with equal weight.",
-        scope="A held control for interpreting a signed count contrast as an elastic electric response. The source identities and the electric calibration remain open.",
+        id="reference-sign", title="Can two measured source pairs predict a third?",
+        rows=["OW-12", "OW-14", "OW-20"],
+        preparation="Complete Level 0, three funded sources and four equally enrolled door preparations. A separate bounded Level 202 test uses three timed pulse slots on receiver 160's credit clock.",
+        scope="A cyclic receiver fails its held interference prediction. A mounted phase pickup passes a separate held threshold with a power-summing control. The electric transfer calibration remains open.",
         frames=[
             frame("Calibrate the receiver", "Leave all sources off. For the direct control alone, point the mixer toward receiver 11.",
                   "Receiver 11 reads the payment from 0 between its two independent markers.",
@@ -120,6 +166,7 @@ def replay(result):
                   "Receiver 11 counts zero. On the through setting an earlier payment reached 11 before the opening mark. The independently funded payment went out through another door.",
                   [("Measured E + T", hits("ET")), ("Priority and order combinations", str(len(result["groups"]))),
                    ("Bilateral tickets checked", str(result["totals"]["tickets"]))], "ET"),
+            *mounted_frames(),
         ],
     )
 
@@ -134,7 +181,9 @@ if __name__ == "__main__":
     for filename, content in (("readings.json", result), ("replay.json", replay(result))):
         summary = json.dumps(content, sort_keys=filename == "readings.json", indent=2) + "\n"
         path = HERE / filename
-        if args.record and not path.exists():
+        if args.record and filename == "replay.json":
+            path.write_text(summary)
+        elif args.record and not path.exists():
             with path.open("x") as stream:
                 stream.write(summary)
         assert path.read_text() == summary
