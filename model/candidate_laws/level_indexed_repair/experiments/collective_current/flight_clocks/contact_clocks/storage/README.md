@@ -8,6 +8,9 @@ return reaches 7 and 16 receives nothing. The
 [earlier experiment](../../../../particle_identification/energy/storage_clock/README.md)
 uses independently funded reference ticks and a controlled release.
 Here the clock payments take part in the release itself.
+The [separate reference experiment](balance/README.md) measures
+five return counts from the first packets received by two listeners.
+It also tests how a failed launch can give the longest apparent wait.
 
 ## 1 · What pays for the task
 

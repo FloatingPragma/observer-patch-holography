@@ -15,6 +15,8 @@ READERS = (
     "joint/junction/check.py",
     "joint/junction/target.py",
     "joint/junction/transport/check.py",
+    "joint/junction/transport/all_lengths.py",
+    "joint/junction/transport/handoff/readback.py",
     "joint/junction/probe/check.py",
     "joint/rest_transfer/read.py",
     "joint/frequency/read.py",
@@ -80,6 +82,7 @@ READERS = (
 ACQUISITIONS = (
     "charge/ternary.py",
     "joint/junction/acquisition.py",
+    "joint/junction/transport/handoff/issue.py",
     "joint/junction/probe/acquisition.py",
     "joint/rest_transfer/acquire.py",
     "joint/frequency/acquire.py",

@@ -98,6 +98,31 @@ def diff(full, empty):
     )
 
 
+def predict_end(s, vacant, roster):
+    """Add the resident only to the vacant run's terminal task readings."""
+    tasks = vacant["end"][2].copy()
+    signed = Counter({s: Q[s]})
+    current = s
+    path = [s]
+    seen = set()
+    while True:
+        key = current, tuple(tasks.values())
+        assert key not in seen
+        seen.add(key)
+        units, door = tasks[current]
+        assert units in (0, 1)
+        if not units:
+            tasks[current] = (1, door)
+            break
+        dest = roster[str(current)][0][door]
+        tasks[current] = (1, (door + 1) % 3)
+        signed[current] -= Q.get(dest, 0)
+        signed[dest] += Q.get(dest, 0)
+        current = dest
+        path.append(dest)
+    return path, tasks, {v: n % 3 for v, n in signed.items() if n % 3}
+
+
 def main():
     archive = book(HERE / "books.json.gz")
     assert len(archive["guides"]) == 6 and len(archive["cases"]) == 60
@@ -126,9 +151,12 @@ def main():
                     for row in rows
                     for cut in row["cuts"]
                 )
-                empty, full = (
-                    read(row, roster, group, rest) for rest, row in enumerate(rows)
-                )
+                empty = read(rows[0], roster, group, 0)
+                path, tasks, signed = predict_end(s, empty, roster)
+                full = read(rows[1], roster, group, 1)
+                assert tasks == full["end"][2]
+                assert diff(full["end"], empty["end"]) == ({path[-1]: 1}, signed)
+                assert path[-1] == s or signed != {path[-1]: Q[s]}
                 assert diff(full["cold"], empty["cold"]) == ({s: 1}, {s: Q[s]})
                 if mode == "both":
                     assert Q.get(u, 0) == Q.get(x, 0) == 0
@@ -161,6 +189,7 @@ def main():
                 else:
                     assert ("two" in empty, "two" in full) == (False, mode == "less-S")
     print("All 60 paid preparations and both endpoint receipts checked.")
+    print("All 30 terminal task panels and sign differences recovered from vacant controls.")
 
 
 if __name__ == "__main__":
