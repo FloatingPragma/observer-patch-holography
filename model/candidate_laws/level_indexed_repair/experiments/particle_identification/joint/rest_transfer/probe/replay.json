@@ -1,0 +1,71 @@
+{
+  "id": "held-target",
+  "title": "When can a paid probe distinguish a resting preparation?",
+  "rows": [
+    "OW-01",
+    "OW-20"
+  ],
+  "preparation": "On six prepared Level 202 guides leave S vacant or give it one resident. Fund S and X equally in both arms. When U has received once from each, let T send zero, one or four payments and then resume ordinary service.",
+  "scope": "T distinguishes the preparations on five of six guides. At a further receiver two guides of opposite calibrated signs give the same count change. The response resolves the prepared holding and door difference. A sign-dependent electric force remains open.",
+  "frames": [
+    {
+      "label": "Match U’s second receipt",
+      "substrate": "Compare S vacant with S occupied. Three grants each at S and X let U receive one payment from each. T has yet to pay.",
+      "observer": "U (32674309) and T (33360898) on the first guide",
+      "clock": "U · receipt 2. T · receipt 0.",
+      "reading": "On separate price challenges, the extra unit and the calibrated signed difference both lie at U. With no probe, U’s next payments distinguish the preparations, but T receives once from U in both.",
+      "values": [
+        {
+          "label": "U’s first payees · S vacant",
+          "value": "[33360898]"
+        },
+        {
+          "label": "U’s first payees · S occupied",
+          "value": "[32674332, 33360898]"
+        }
+      ]
+    },
+    {
+      "label": "Send four payments and listen at T",
+      "substrate": "Hold other payers while T uses five grants to issue four consecutive payments, the first toward U. Release the holds and count arrivals from U.",
+      "observer": "T (33360898) listening to U (32674309)",
+      "clock": "T sends at credit 0 and reads each later arrival on its own receipt clock.",
+      "reading": "With S initially occupied, T hears from U again on its third receipt. With S vacant, only its first receipt comes from U. A single-payment pulse leaves T’s complete follow-up book identical in the two arms.",
+      "values": [
+        {
+          "label": "Credits of returns from U · S vacant",
+          "value": "[1]"
+        },
+        {
+          "label": "Credits of returns from U · S occupied",
+          "value": "[1, 3]"
+        },
+        {
+          "label": "Ordinary issues by T · vacant / occupied",
+          "value": "[2, 3]"
+        }
+      ]
+    },
+    {
+      "label": "Change the guide and turn the launch",
+      "substrate": "Compare both receiving priorities on each guide, aiming T first at U or first at its other neighbour B. Match each pulse with an unpulsed opening at that setting.",
+      "observer": "T and downstream W (first guide, 33360908)",
+      "clock": "Each station counts from the held launch to its own last recorded entry before clearance.",
+      "reading": "T hears a second payment from U on five guides. On the sixth its entire book agrees between preparations. W receives three payments instead of one on two guides of opposite calibrated signs. On the first guide W’s book agrees.",
+      "values": [
+        {
+          "label": "Four-payment comparisons resolved at T",
+          "value": "20 of 24"
+        },
+        {
+          "label": "Four-payment comparisons resolved at W",
+          "value": "8 of 24"
+        },
+        {
+          "label": "Native exposures",
+          "value": "144"
+        }
+      ]
+    }
+  ]
+}

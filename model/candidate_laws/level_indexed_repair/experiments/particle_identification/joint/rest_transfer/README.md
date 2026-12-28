@@ -1,5 +1,7 @@
 # The sign and work of a parked target meet again at U's second receipt
 
+A later, independently funded four-payment probe distinguishes the occupied source on five of these six guides. [Second probe and matched releases](probe/README.md)
+
 At observer U’s **own second receipt**, one extra immediately payable task and the **entire** independently calibrated signed difference arrive together. The two preparations differed initially by one resident at S. Both received the same six grants after the resting preparation. The result holds on six prepared complete Level 202 guides, three of each sign, under both receiving priorities. On U’s next payment to T both differences are back at S. [Registered comparison](PLAN.md) · [60 native exposures, including controls](books.json.gz) · [Inventory calibration](../../charge/CLASSIFICATION.md)
 
 ## 1, 2a and 2b · Which records establish the transfer?
