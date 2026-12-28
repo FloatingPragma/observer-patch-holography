@@ -11,7 +11,9 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 old = runpy.run_path(str(HERE.parents[1] / "charge" / "transfer" / "acquire.py"))
-physical, assemble, record, prices = (old[k] for k in ("physical", "assemble", "record", "prices"))
+physical, assemble, record, prices = (
+    old[k] for k in ("physical", "assemble", "record", "prices")
+)
 HUBS = (32676887, 32670721)
 
 
@@ -53,10 +55,20 @@ def run(width):
             for priority, roster in enumerate(rosters):
                 key = f"{h}/{role}/{priority}"
                 for holding in (0, 1, 2):
-                    bank, ids = opening(width, priority, sites, "blank", standard=holding)
-                    references[f"{key}/{holding}"] = prices(bank, ids, (c, m, n), roster, through_cost=True)
-                for setting, grants in (("blank", []), ("A", [a]), ("B", [b]), ("preset-B", [b]),
-                                       ("vacant-A", [a]), ("vacant-B", [b])):
+                    bank, ids = opening(
+                        width, priority, sites, "blank", standard=holding
+                    )
+                    references[f"{key}/{holding}"] = prices(
+                        bank, ids, (c, m, n), roster, through_cost=True
+                    )
+                for setting, grants in (
+                    ("blank", []),
+                    ("A", [a]),
+                    ("B", [b]),
+                    ("preset-B", [b]),
+                    ("vacant-A", [a]),
+                    ("vacant-B", [b]),
+                ):
                     cold, ids = opening(width, priority, sites, setting)
                     cases[f"{key}/{setting}"] = record(cold, ids, sites, roster, grants)
     return dict(hubs=HUBS, rosters=rosters, cases=cases, standards=references)
