@@ -26,7 +26,6 @@ MENU = {
 def exposure(width, priority, fixture, setting, roster):
     source, relay, target = fixture
     mesh, ids, _ = assemble(width, priority, False)
-    names = {i: u for u, i in ids.items()}
     stock = np.zeros_like(mesh.stock)
     hand = np.zeros_like(mesh.hand)
     stock[ids[source]] = stock[ids[relay]] = 1
@@ -37,11 +36,18 @@ def exposure(width, priority, fixture, setting, roster):
     hand[ids[relay]] = (side + int(setting == "turned")) % 3
     cold = physical.Settlement(replace(mesh, stock=stock, hand=hand)).advance()
 
+    count_source, count_relay = MENU[setting]
+    grants = [source] * count_source + [relay] * count_relay
+    return record(cold, ids, fixture, roster, grants)
+
+
+def record(cold, ids, fixture, roster, grants):
+    """Read tickets and challenge disposable copies at every active cut."""
+    names = {i: u for u, i in ids.items()}
+
     def panel(bank):
         return prices(bank, ids, fixture, roster, through_cost=True)
 
-    count_source, count_relay = MENU[setting]
-    grants = [source] * count_source + [relay] * count_relay
     admitted = [ids[u] for u in grants]
     bank = physical.reserve(cold, admitted)
     physical.advance_reserved(bank, admitted, limit=0)
