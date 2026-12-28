@@ -35,6 +35,7 @@ ACQUISITIONS = (
     "charge/acquire.py",
     "charge/bystanders.py",
     "charge/turn.py",
+    "charge/depth.py",
     "matter/neutral_pair/acquire.py",
     "ordinary/measure.py",
     "ordinary/decoder.py",
