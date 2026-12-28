@@ -8,7 +8,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from read_modes import AMP, GATES, I, RING, after_source, book, dsq, load, measure, mul  # noqa: E402
+from read_modes import AMP, GATES, IDENTITY, RING, after_source, book, dsq, load, measure, mul  # noqa: E402
 
 
 def metrics(coords):
@@ -66,7 +66,7 @@ def check():
                 cells.append(n)
             assert max(cells[-1]) < 3
             records[h] = cells
-        modeled = I
+        modeled = IDENTITY
         observations = []
         comparisons = min(len(stages) for stages in records.values())
         for i in range(comparisons):
