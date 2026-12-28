@@ -85,7 +85,7 @@ Exactly two observers suffice on the four unmarked settings under either priorit
 
 ## A real charge inferred from fresh payments
 
-Three grants at either signed source give exactly the same future unmarked payments as one at each of its three zero-weight neighbours. All three neighbours retain an extra earlier credit in the first arm. This separates the two measurement domains. Even an arbitrary joint reading of new payment routes has a finite capacity for distinguishing constant real increments as the load grows. [At three grants and at the general bound](TURN.md) · [Lean counting argument](Charge.lean)
+Three grants at either signed source give exactly the same future unmarked payments as one at each of its three zero-weight neighbours. All three neighbours retain an extra earlier credit in the first arm. Each can recover its entire local funding from the first new issue with absolute dates. Even an arbitrary joint reading of new payment routes alone has a finite capacity for distinguishing constant real increments as the load grows. [At three grants and at the general bound](TURN.md) · [43,180 clock readings](TURN.md#what-an-observer-can-recover-from-the-dates) · [Lean counting argument](Charge.lean)
 
 ## Replay
 

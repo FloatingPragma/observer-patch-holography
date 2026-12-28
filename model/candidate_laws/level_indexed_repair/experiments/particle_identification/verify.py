@@ -10,6 +10,7 @@ HERE = Path(__file__).resolve().parent
 READERS = (
     "charge/read.py",
     "charge/read_turn.py",
+    "charge/dates.py",
     "matter/neutral_pair/read.py",
     "families/check.py",
     "families/face.py",

@@ -25,6 +25,26 @@ $$3a_u=a_{v_1}+a_{v_2}+a_{v_3}.$$
 
 This does **not** require a sum of local stock and hand functions. With a common neutral calibration for all three neighbours it forces that same real increment at the donor. The assumption concerning their electric calibration is open. Over residues modulo three the equation permits the measured nonzero difference at one grant.
 
+## What an observer can recover from the dates
+
+Giving an observer the absolute date of its next issue changes the result. This is an analysis of the archived words from the 508 exposures. The instrument hides every earlier word and grant list. At the first new issue of each reporting station it releases three numbers.
+
+* \(r\) is the one-based entry number in the station's whole book.
+* \(c\) is the station's credit at this issue, measured from its opening.
+* \(m\) counts receipts after the local probe grant and before the issue. Identifying the grant boundary is part of the apparatus.
+
+Before the probe this station issued \(r-1-c\) payments and received \(c-m\). Each reporting station opens and clears with one unit. Local balance therefore gives the **entire earlier funding at this station** as
+
+\[
+G=(r-1-c)-(c-m)=r-1-2c+m.
+\]
+
+At 32670725 the first new issue in the three-grant comparison with 32676866 has dates \((5,3,2)\) after the donor pays and \((4,2,2)\) when the neighbours are funded directly. Those dates give 0 and 1 respectively. The donor's dates \((4,0,0)\) and \((1,0,0)\) give 3 and 0. Its fresh probe words alone agree.
+
+All 43,180 local comparisons match the withheld counts, including 1,012 nonzero readings from one through sixteen. Replacing absolute dates by positions within the probe loses every nonzero reading. Leaving out the \(m\) correction gives 13,948 errors. Even an arbitrary table keyed by station and just two of the three numbers has collisions. Removing \(r\), \(c\) or \(m\) gives 72, 62 or 15 ambiguous inputs respectively. For instance, 32670725 at entry 4 and credit 2 has funding zero when one receipt preceded its probe issue and one when two preceded it. Reading the entry and credit directly at the grant boundary would also suffice. [Absolute dates](dates.json.gz) · [Withheld scores and collisions](dates.json) · [Rebuild and score](dates.py)
+
+Thus even exact whole-number readings with opposite signs can be produced by weighting the recovered grants at two donors with opposite coefficients. Any other pair of coefficients works too. The measurement reconstructs what entered the apparatus at each reporting site. Choosing the electric response of a moving particle requires an independent interaction.
+
 ## A finite bound for arbitrary joint detectors
 
 Take any repeatable cleared preparation and two grant sites. Fix a total of $M$ units. Grant $i$ at the first and $M-i$ at the second, with all $M+1$ choices admitted. Suppose at most $M$ different responses are possible. The response can be the result of a joint survey or the set of answers to every allowed future interrogation. It can include the common total. A real score of that response that always equals
@@ -37,4 +57,4 @@ For a fixed finite chart with $N$ working registers, after clearance every worki
 
 At $M=6^N$ this proves equality of any two constant real donor increments on the mathematical law admitting all those loads and clearances. Cleared sequential single grants suffice. Each ends at a vacancy or a collector, since infinite service on the finite chart would send infinitely many units along a path to a collector. This large bound is a theorem domain, far beyond native integer capacity. The 32 histories establish the displayed local relation at three grants within capacity. Neither result excludes an electric response at a restricted range of doses, a moving composite with independent field readings or a measurement using retained history.
 
-From this directory run `python3 -B turn.py` to reacquire both physical collars and `python3 -I -S -B read_turn.py` to check all three doses, terminal payments, credit offsets and marked controls.
+From this directory run `python3 -B turn.py` to reacquire both physical collars and `python3 -I -S -B read_turn.py` to check all three doses, terminal payments, credit offsets and marked controls. Run `python3 -I -S -B dates.py` to reconstruct all first-issue dates and compare the predictions with the withheld grant lists.
