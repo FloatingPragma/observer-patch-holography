@@ -17,3 +17,9 @@ JOINT = Path(__file__).parent / "experiments/particle_identification/joint"
 ])
 def test_transport(reader):
     subprocess.run([sys.executable, "-IBS", str(JOINT / reader)], check=True)
+
+
+@pytest.mark.parametrize("reader", ["quotient.py", "small.py", "books.py"])
+def test_exterior_grants_and_separate_panels(reader):
+    script = JOINT.parent / "charge/neighbourhood/panels" / reader
+    subprocess.run([sys.executable, "-IBS", str(script)], check=True)

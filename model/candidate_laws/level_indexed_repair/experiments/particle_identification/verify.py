@@ -9,6 +9,9 @@ import sys
 HERE = Path(__file__).resolve().parent
 READERS = (
     "charge/read.py",
+    "charge/neighbourhood/panels/books.py",
+    "charge/neighbourhood/panels/quotient.py",
+    "charge/neighbourhood/panels/small.py",
     "charge/vacancy_motion/read.py",
     "charge/vacancy_motion/signed/read.py",
     "charge/buried_target/read.py",
@@ -193,6 +196,7 @@ ACQUISITIONS = (
     "charge/circulation/late/acquire_echo.py",
     "charge/circulation/late/depth/move.py",
     "charge/acquire.py",
+    "charge/neighbourhood/panels/run.py",
     "charge/bystanders.py",
     "charge/turn.py",
     "charge/depth.py",
