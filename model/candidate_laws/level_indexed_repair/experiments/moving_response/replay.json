@@ -5,7 +5,7 @@
     "OW-01",
     "OW-04"
   ],
-  "preparation": "On the same settled whole Level 0 opening, release one unit at a time from each of 37 separately enrolled donors. Follow its paired payments to collection; compare the same local books across runs.",
+  "preparation": "On a settled whole Level 0 opening, release one unit from each of 37 donors in separate trials and follow its paired payments to collection. The capture at station 7 uses a separately prepared Level 0 opening.",
   "scope": "Tests whether a reproducible source-dependent label is readable at every neutral handoff. The stationary ten-bit responses and individual flights are measured. A mobile electric charge common to every release and the physical identity of the moving excitation remain open.",
   "frames": [
     {
@@ -112,6 +112,111 @@
           "value": "0"
         }
       ]
+    },
+    {
+      "label": "Return the unit across the same bond",
+      "substrate": "On opening 1597, one surplus released at 0 passes from 26 to 37 and immediately back. Both stations recover their earlier holdings.",
+      "observer": "Stations 26 and 37",
+      "clock": "26 issues at credit 77 and receives at 78 · 37 receives and issues at credit 53",
+      "reading": "The paid doors retain opposite unit changes in the calibrated meter. All 64 calibrations that read the four reference donors as odd give an odd change at both ends.",
+      "values": [
+        {
+          "label": "Signed change at 26",
+          "value": "−1"
+        },
+        {
+          "label": "Signed change at 37",
+          "value": "+1"
+        },
+        {
+          "label": "Control return with zero change",
+          "value": "16 → 27 → 16"
+        },
+        {
+          "label": "Odd under every calibration · four fresh openings",
+          "value": "85 of 1,108 returns"
+        }
+      ],
+      "evidence": "returns/README.md"
+    },
+    {
+      "label": "Compare capture with a fresh resident",
+      "substrate": "On a separate Level 0 opening, 7 receives from donor 8 or 2, or starts with a freshly supplied unit. Each trial receives one release grant at 7 and one task grant at 20.",
+      "observer": "Station 20 and its payee 33",
+      "clock": "20 pays at its first credit · 33 confirms at its first credit",
+      "reading": "20 receives the same ticket in all three trials, and 33 confirms the same task. The selected sign remains at its donor. A separate message bit at 8 reaches 33.",
+      "values": [
+        {
+          "label": "Extra holding relative to the blank",
+          "value": "7 → 20 → 33"
+        },
+        {
+          "label": "Ternary change after the task",
+          "value": "+1 at 8 or −1 at 2"
+        },
+        {
+          "label": "Fresh resident’s ternary change",
+          "value": "0"
+        },
+        {
+          "label": "7’s issue credit after capture / fresh supply",
+          "value": "1 / 0"
+        },
+        {
+          "label": "Task grants for the same payment",
+          "value": "1 with a resident · 2 in the blank"
+        }
+      ],
+      "evidence": "../particle_identification/fresh_capture/README.md"
+    },
+    {
+      "label": "Pool the nine notebooks around 24",
+      "substrate": "On opening 1597, 33 pays 24 on side 0, ticket 20, after a release at either 12 or 35.",
+      "observer": "Station 24, its neighbours within two contacts, and the exterior reporters",
+      "clock": "24 receives at credit 79 · entry 160 in both trials",
+      "reading": "All nine nearby notebooks agree, including the carried clocks and pages. Observers at least three contacts away recover opposite source parities even with both donors’ books withheld.",
+      "values": [
+        {
+          "label": "Identical notebooks",
+          "value": "9"
+        },
+        {
+          "label": "Counted exterior tickets after release at 12 / 35",
+          "value": "13 / 18"
+        },
+        {
+          "label": "Exterior parity after release at 12 / 35",
+          "value": "1 / 0"
+        },
+        {
+          "label": "Parity calibration",
+          "value": "Mask 94 · one of 64"
+        }
+      ],
+      "evidence": "returns/exterior/README.md"
+    }
+  ],
+  "paymentsLabel": "Opening 1597, donor 0 · two paid contacts on the same free flight",
+  "payments": [
+    {
+      "from": 26,
+      "to": 37,
+      "door": 1,
+      "ordinal": 27,
+      "sendEntry": 157,
+      "sendCredit": 77,
+      "receiveEntry": 108,
+      "receiveCredit": 53
+    },
+    {
+      "from": 37,
+      "to": 26,
+      "door": 2,
+      "ordinal": 19,
+      "sendEntry": 109,
+      "sendCredit": 53,
+      "receiveEntry": 158,
+      "receiveCredit": 78
     }
   ]
 }

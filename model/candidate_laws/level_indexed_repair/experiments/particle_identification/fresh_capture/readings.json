@@ -1,0 +1,542 @@
+{
+  "localization": {
+    "equalFinalDoor": 0,
+    "feasible": 108,
+    "nonAdjacent": 0,
+    "tested": 12654
+  },
+  "observers": {
+    "reversed/23": {
+      "marked": {
+        "capture": {
+          "fullSupport": [
+            7,
+            8
+          ],
+          "holding": 7,
+          "selectedTernary": {
+            "8": 1
+          }
+        },
+        "release": {
+          "fullSupport": [
+            7,
+            8,
+            20
+          ],
+          "holding": 20,
+          "selectedTernary": {
+            "8": 1
+          }
+        },
+        "task": {
+          "fullSupport": [
+            7,
+            8,
+            20,
+            23
+          ],
+          "holding": 23,
+          "selectedTernary": {
+            "8": 1
+          }
+        }
+      },
+      "negative": {
+        "capture": {
+          "fullSupport": [
+            2,
+            7
+          ],
+          "holding": 7,
+          "selectedTernary": {
+            "2": 2
+          }
+        },
+        "release": {
+          "fullSupport": [
+            2,
+            7,
+            20
+          ],
+          "holding": 20,
+          "selectedTernary": {
+            "2": 2
+          }
+        },
+        "task": {
+          "fullSupport": [
+            2,
+            7,
+            20,
+            23
+          ],
+          "holding": 23,
+          "selectedTernary": {
+            "2": 2
+          }
+        }
+      },
+      "positive": {
+        "capture": {
+          "fullSupport": [
+            7,
+            8
+          ],
+          "holding": 7,
+          "selectedTernary": {
+            "8": 1
+          }
+        },
+        "release": {
+          "fullSupport": [
+            7,
+            8,
+            20
+          ],
+          "holding": 20,
+          "selectedTernary": {
+            "8": 1
+          }
+        },
+        "task": {
+          "fullSupport": [
+            7,
+            8,
+            20,
+            23
+          ],
+          "holding": 23,
+          "selectedTernary": {
+            "8": 1
+          }
+        }
+      },
+      "replacement": {
+        "capture": {
+          "fullSupport": [
+            7
+          ],
+          "holding": 7,
+          "selectedTernary": {}
+        },
+        "release": {
+          "fullSupport": [
+            7,
+            20
+          ],
+          "holding": 20,
+          "selectedTernary": {}
+        },
+        "task": {
+          "fullSupport": [
+            7,
+            20,
+            23
+          ],
+          "holding": 23,
+          "selectedTernary": {}
+        }
+      }
+    },
+    "reversed/33": {
+      "marked": {
+        "capture": {
+          "fullSupport": [
+            7,
+            8
+          ],
+          "holding": 7,
+          "selectedTernary": {
+            "8": 1
+          }
+        },
+        "release": {
+          "fullSupport": [
+            7,
+            8,
+            20
+          ],
+          "holding": 20,
+          "selectedTernary": {
+            "8": 1
+          }
+        },
+        "task": {
+          "fullSupport": [
+            7,
+            8,
+            20,
+            33
+          ],
+          "holding": 33,
+          "selectedTernary": {
+            "8": 1
+          }
+        }
+      },
+      "negative": {
+        "capture": {
+          "fullSupport": [
+            2,
+            7
+          ],
+          "holding": 7,
+          "selectedTernary": {
+            "2": 2
+          }
+        },
+        "release": {
+          "fullSupport": [
+            2,
+            7,
+            20
+          ],
+          "holding": 20,
+          "selectedTernary": {
+            "2": 2
+          }
+        },
+        "task": {
+          "fullSupport": [
+            2,
+            7,
+            20,
+            33
+          ],
+          "holding": 33,
+          "selectedTernary": {
+            "2": 2
+          }
+        }
+      },
+      "positive": {
+        "capture": {
+          "fullSupport": [
+            7,
+            8
+          ],
+          "holding": 7,
+          "selectedTernary": {
+            "8": 1
+          }
+        },
+        "release": {
+          "fullSupport": [
+            7,
+            8,
+            20
+          ],
+          "holding": 20,
+          "selectedTernary": {
+            "8": 1
+          }
+        },
+        "task": {
+          "fullSupport": [
+            7,
+            8,
+            20,
+            33
+          ],
+          "holding": 33,
+          "selectedTernary": {
+            "8": 1
+          }
+        }
+      },
+      "replacement": {
+        "capture": {
+          "fullSupport": [
+            7
+          ],
+          "holding": 7,
+          "selectedTernary": {}
+        },
+        "release": {
+          "fullSupport": [
+            7,
+            20
+          ],
+          "holding": 20,
+          "selectedTernary": {}
+        },
+        "task": {
+          "fullSupport": [
+            7,
+            20,
+            33
+          ],
+          "holding": 33,
+          "selectedTernary": {}
+        }
+      }
+    },
+    "standard/23": {
+      "marked": {
+        "capture": {
+          "fullSupport": [
+            7,
+            8
+          ],
+          "holding": 7,
+          "selectedTernary": {
+            "8": 1
+          }
+        },
+        "release": {
+          "fullSupport": [
+            7,
+            8,
+            20
+          ],
+          "holding": 20,
+          "selectedTernary": {
+            "8": 1
+          }
+        },
+        "task": {
+          "fullSupport": [
+            7,
+            8,
+            20,
+            23
+          ],
+          "holding": 23,
+          "selectedTernary": {
+            "8": 1
+          }
+        }
+      },
+      "negative": {
+        "capture": {
+          "fullSupport": [
+            2,
+            7
+          ],
+          "holding": 7,
+          "selectedTernary": {
+            "2": 2
+          }
+        },
+        "release": {
+          "fullSupport": [
+            2,
+            7,
+            20
+          ],
+          "holding": 20,
+          "selectedTernary": {
+            "2": 2
+          }
+        },
+        "task": {
+          "fullSupport": [
+            2,
+            7,
+            20,
+            23
+          ],
+          "holding": 23,
+          "selectedTernary": {
+            "2": 2
+          }
+        }
+      },
+      "positive": {
+        "capture": {
+          "fullSupport": [
+            7,
+            8
+          ],
+          "holding": 7,
+          "selectedTernary": {
+            "8": 1
+          }
+        },
+        "release": {
+          "fullSupport": [
+            7,
+            8,
+            20
+          ],
+          "holding": 20,
+          "selectedTernary": {
+            "8": 1
+          }
+        },
+        "task": {
+          "fullSupport": [
+            7,
+            8,
+            20,
+            23
+          ],
+          "holding": 23,
+          "selectedTernary": {
+            "8": 1
+          }
+        }
+      },
+      "replacement": {
+        "capture": {
+          "fullSupport": [
+            7
+          ],
+          "holding": 7,
+          "selectedTernary": {}
+        },
+        "release": {
+          "fullSupport": [
+            7,
+            20
+          ],
+          "holding": 20,
+          "selectedTernary": {}
+        },
+        "task": {
+          "fullSupport": [
+            7,
+            20,
+            23
+          ],
+          "holding": 23,
+          "selectedTernary": {}
+        }
+      }
+    },
+    "standard/33": {
+      "marked": {
+        "capture": {
+          "fullSupport": [
+            7,
+            8
+          ],
+          "holding": 7,
+          "selectedTernary": {
+            "8": 1
+          }
+        },
+        "release": {
+          "fullSupport": [
+            7,
+            8,
+            20
+          ],
+          "holding": 20,
+          "selectedTernary": {
+            "8": 1
+          }
+        },
+        "task": {
+          "fullSupport": [
+            7,
+            8,
+            20,
+            33
+          ],
+          "holding": 33,
+          "selectedTernary": {
+            "8": 1
+          }
+        }
+      },
+      "negative": {
+        "capture": {
+          "fullSupport": [
+            2,
+            7
+          ],
+          "holding": 7,
+          "selectedTernary": {
+            "2": 2
+          }
+        },
+        "release": {
+          "fullSupport": [
+            2,
+            7,
+            20
+          ],
+          "holding": 20,
+          "selectedTernary": {
+            "2": 2
+          }
+        },
+        "task": {
+          "fullSupport": [
+            2,
+            7,
+            20,
+            33
+          ],
+          "holding": 33,
+          "selectedTernary": {
+            "2": 2
+          }
+        }
+      },
+      "positive": {
+        "capture": {
+          "fullSupport": [
+            7,
+            8
+          ],
+          "holding": 7,
+          "selectedTernary": {
+            "8": 1
+          }
+        },
+        "release": {
+          "fullSupport": [
+            7,
+            8,
+            20
+          ],
+          "holding": 20,
+          "selectedTernary": {
+            "8": 1
+          }
+        },
+        "task": {
+          "fullSupport": [
+            7,
+            8,
+            20,
+            33
+          ],
+          "holding": 33,
+          "selectedTernary": {
+            "8": 1
+          }
+        }
+      },
+      "replacement": {
+        "capture": {
+          "fullSupport": [
+            7
+          ],
+          "holding": 7,
+          "selectedTernary": {}
+        },
+        "release": {
+          "fullSupport": [
+            7,
+            20
+          ],
+          "holding": 20,
+          "selectedTernary": {}
+        },
+        "task": {
+          "fullSupport": [
+            7,
+            20,
+            33
+          ],
+          "holding": 33,
+          "selectedTernary": {}
+        }
+      }
+    }
+  }
+}

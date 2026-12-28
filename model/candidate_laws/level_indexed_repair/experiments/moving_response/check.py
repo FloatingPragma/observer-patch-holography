@@ -246,10 +246,10 @@ def replay(results):
     sizes = sorted(map(len, joined["maximalDistinguishableClasses"]), reverse=True)
     def pair(value):
         return " / ".join(map(str,value))
-    return dict(
+    record = dict(
         id="moving-response", title="Which charge reading could travel with a single unit?",
         rows=["OW-01", "OW-04"],
-        preparation="On the same settled whole Level 0 opening, release one unit at a time from each of 37 separately enrolled donors. Follow its paired payments to collection; compare the same local books across runs.",
+        preparation="On a settled whole Level 0 opening, release one unit from each of 37 donors in separate trials and follow its paired payments to collection. The capture at station 7 uses a separately prepared Level 0 opening.",
         scope="Tests whether a reproducible source-dependent label is readable at every neutral handoff. The stationary ten-bit responses and individual flights are measured. A mobile electric charge common to every release and the physical identity of the moving excitation remain open.",
         frames=[
             event("Calibrate the parked readings",
@@ -282,6 +282,82 @@ def replay(results):
                   ("Paired class sizes", " and ".join(map(str,sizes))), ("Nonzero parked bit combinations surviving", len(joined["nonconstantSurvivingParityMasks"]))),
         ],
     )
+    returns = json.loads((HERE / "returns/readings.json").read_bytes())
+    archive = returns["archive"]
+    echo = archive["witnesses"]["bond"]
+    assert (echo["donor"], echo["outwardPayment"], echo["stations"]) == (0, 25, [26, 37, 26])
+    assert echo["offsetChanges"] == [5, 1]
+    held = [v for k, v in returns["held"].items() if k.endswith("/standard")]
+    odd = sum(v["calibrationsWithOddTransfer"]["64"] for v in held)
+    total = sum(v["eligibleReturns"] for v in held)
+    first, back = echo["tickets"]
+    cut = event(
+        "Return the unit across the same bond",
+        "On opening 1597, one surplus released at 0 passes from 26 to 37 and immediately back. Both stations recover their earlier holdings.",
+        "Stations 26 and 37",
+        f"26 issues at credit {first['issue'][1]} and receives at {back['receipt'][1]} · 37 receives and issues at credit {first['receipt'][1]}",
+        "The paid doors retain opposite unit changes in the calibrated meter. All 64 calibrations that read the four reference donors as odd give an odd change at both ends.",
+        ("Signed change at 26", "−1"), ("Signed change at 37", "+1"),
+        ("Control return with zero change", "16 → 27 → 16"),
+        ("Odd under every calibration · four fresh openings", f"{odd} of {total:,} returns"),
+    )
+    assert archive["witnesses"]["zeroControl"]["stations"] == [16, 27, 16]
+    cut["evidence"] = "returns/README.md"
+    record["frames"].append(cut)
+    capture_dir = HERE.parent / "particle_identification/fresh_capture"
+    capture = json.loads((capture_dir / "readings.json").read_bytes())["observers"]["standard/33"]
+    for name, sign in (("positive", {"8": 1}), ("negative", {"2": 2}), ("replacement", {})):
+        for stage, station in (("capture", 7), ("release", 20), ("task", 33)):
+            assert capture[name][stage]["holding"] == station
+            assert capture[name][stage]["selectedTernary"] == sign
+    cut = event(
+        "Compare capture with a fresh resident",
+        "On a separate Level 0 opening, 7 receives from donor 8 or 2, or starts with a freshly supplied unit. Each trial receives one release grant at 7 and one task grant at 20.",
+        "Station 20 and its payee 33",
+        "20 pays at its first credit · 33 confirms at its first credit",
+        "20 receives the same ticket in all three trials, and 33 confirms the same task. The selected sign remains at its donor. A separate message bit at 8 reaches 33.",
+        ("Extra holding relative to the blank", "7 → 20 → 33"),
+        ("Ternary change after the task", "+1 at 8 or −1 at 2"),
+        ("Fresh resident’s ternary change", "0"),
+        ("7’s issue credit after capture / fresh supply", "1 / 0"),
+        ("Task grants for the same payment", "1 with a resident · 2 in the blank"),
+    )
+    cut["evidence"] = "../particle_identification/fresh_capture/README.md"
+    record["frames"].append(cut)
+
+    exterior = HERE / "returns/exterior"
+    matches = json.loads((exterior / "matches.json").read_bytes())["cases"]
+    case = next(c for c in matches if c["center"] == 24)
+    witness = case["witness"]
+    mask = json.loads((exterior / "readings.json").read_bytes())["archive"]["calibration"]["24"]["mask"]
+    assert mask == case["mask"] and case["commonInteriorStockCoefficient"] == 0
+    assert [row["donor"] for row in witness["compared"]] == [12, 35]
+    at_12, at_35 = witness["compared"]
+    withheld = case["thirdPartyComparison"]
+    assert withheld["complete"] and withheld["donors"] == [12, 35]
+    first_count, second_count = (row["count"] for row in withheld["arms"])
+    assert (first_count % 2, second_count % 2) == (at_12["exteriorXor"], at_35["exteriorXor"])
+    cut = event(
+        "Pool the nine notebooks around 24",
+        f"On opening 1597, {witness['payer']} pays 24 on side {witness['side']}, ticket {witness['ordinal']}, after a release at either 12 or 35.",
+        "Station 24, its neighbours within two contacts, and the exterior reporters",
+        f"24 receives at credit {witness['receiverCredit']} · entry {witness['receiverEntry']} in both trials",
+        "All nine nearby notebooks agree, including the carried clocks and pages. Observers at least three contacts away recover opposite source parities even with both donors’ books withheld.",
+        ("Identical notebooks", len(case["ball"])),
+        ("Counted exterior tickets after release at 12 / 35", f"{first_count} / {second_count}"),
+        ("Exterior parity after release at 12 / 35", f"{at_12['exteriorXor']} / {at_35['exteriorXor']}"),
+        ("Parity calibration", f"Mask {mask} · one of 64"),
+    )
+    cut["evidence"] = "returns/exterior/README.md"
+    record["frames"].append(cut)
+    record["paymentsLabel"] = "Opening 1597, donor 0 · two paid contacts on the same free flight"
+    record["payments"] = [
+        {"from": p["issuer"], "to": p["payee"], "door": p["side"], "ordinal": p["ordinal"],
+         "sendEntry": p["issue"][0], "sendCredit": p["issue"][1],
+         "receiveEntry": p["receipt"][0], "receiveCredit": p["receipt"][1]}
+        for p in echo["tickets"]
+    ]
+    return record
 
 
 if __name__ == "__main__":
