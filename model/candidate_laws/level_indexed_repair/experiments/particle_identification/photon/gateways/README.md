@@ -2,6 +2,8 @@
 
 **Can observer 32670726 prepare port 0, follow one arm and undo the other, and recover port 0 every time?** With the [installed response](../../../../PORTS.md) acting reversibly on the traveller at exposure $1/4$ per contact, every alignment in the two menus below leaves more than **3.48%** of the squared response outside that port. This is a conditional prediction. The receipts establish which commands to test. They leave their action on the same traveller open.
 
+A [three-input test](BLIND.md) dispenses with the return trip. Y tries to identify a randomly chosen input using only the received mode. With six exposure settings and no separate report of the path, even a detector optimized for both arms must sometimes fail.
+
 ## 2a · One port, two arms, one comparison
 
 Call 32670726 X and 32670751 Y. For every one of the 54 joint releases in the [two-input experiment](../../charge/loop/README.md), match the payer, recipient and payload at both ends. Read each local side in its own marked chart. A receiving slot in a priority queue is distinct from the physical side. [Tickets](../../charge/loop/books.json.gz) · [Reader](check.py)
