@@ -47,6 +47,8 @@ def test_new_card_starts_open_and_never_overwrites_existing_work(monkeypatch, tm
     sc.main()
     text = (law / "SCORECARD.md").read_text(encoding="utf-8")
     sc.check_card(text)
+    assert "IT'S NEVER ABOUT THE STATE" in text
+    assert "[Premise closure](../../../AGENTS.md#closing-a-physical-premise)" in text
     assert text.count(" | Open | ") == len(sc.OPH)
     assert text.count(" | Deferred | ") == len(sc.OPENWAVE)
     with pytest.raises(FileExistsError):

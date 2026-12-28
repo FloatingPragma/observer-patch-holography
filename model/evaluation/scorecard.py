@@ -79,7 +79,12 @@ def section(assessments=None, *, template=False, archived=False):
 
 def template(name=None):
     title = f"# {name} scorecard" if name else "# Default candidate scorecard"
+    root = "../../.." if name else "../.."
     return f"""{title}
+
+**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
+
+Record the measurement alongside the exact premise it closes. When every premise in the finite chain is discharged on the same law and domain, record the predicted reading even below detector resolution. [Premise closure]({root}/AGENTS.md#closing-a-physical-premise)
 
 Record one law and version. Link its executable and memory rule. Name the preparation, legal schedules, observers, clocks, received records and domain.
 
