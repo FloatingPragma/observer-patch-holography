@@ -16,6 +16,8 @@ The two unresolved populations in the [two-input control](README.md) show where 
 
 A verified second moment also controls flux-angle error without a hard charge cutoff. If every applied angle in a setting differs by at most δ from its calibrated value, the error of the mean complex fringe from that cause is at most δ√S. The individual phase error in the complex plane is bounded by |q|δ, and the mean of |q| cannot exceed the root mean square. Include that error before estimating the residue fractions.
 
+The [finite Lean proof](Moment.lean) verifies the integer gap, a representative attaining it in every residue, the weighted budget and the conclusion for every positive-weight traveller at the minimum.
+
 ### What an observer could measure for the second bound
 
 On a closed surface enclosing just the tagged excitation, suppose calibrated outward electric displacement fluxes \(D_i\) obey \(\sum_i D_i=q e_*\). An independently justified positive field-energy budget \(H\) on disjoint detector regions might give \(\sum_i D_i^2/(2c_i)\le H\), with positive calibrated coefficients \(c_i\). Weighted Cauchy–Schwarz then gives

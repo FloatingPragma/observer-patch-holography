@@ -25,6 +25,8 @@ Observer 1712 records four visits during one unreplenished flight. At 1765 the f
 
 On the complete Level 4 short recoil guides, observer 4147 can tell the original routes apart by hearing the payer’s earlier door. Preparing the same routes by earlier paid contacts makes that report identical. A separate energy instrument at the same station distinguishes its two calibrated inputs on either route. [Delivered report and independent energy controls](short_recoil/README.md)
 
+On complete Level 202, observer 14 receives the same paid flight through either of two rotating apertures. Changing which two shutters open swaps the first and second angular harmonics. This gives an orbital control for attempts to infer spin or helicity from a fivefold turn. [Measured rolls and joint spin test](five_turns/README.md)
+
 ## Reproduce the public records
 
 Run these commands in this directory. The first checks the registered file digests and independently scores the saved books using only the Python standard library. The second also runs the native acquisitions and the physical geometry checks. It uses the candidate’s C kernel, NumPy, shipped patch and [shared complete-sphere address helper](../sphere202.py). The stock-four calibration settles two bounded openings from scratch. Each experiment also documents its individual commands.
