@@ -6,6 +6,8 @@ Use the [silent prompt apparatus](../isolated_receiver/README.md) on the prepare
 
 At W (32670746), the ordinary flight arrives from Y on credit 2, between the opener and closer. In the interrupted control the closer pays on credit 2. The subsequent probe itself causes a payment from Y on credit 3. The same payer appears in both histories. Counting it without W's shutter would turn the intervention into a flight detection.
 
+[A separate page experiment](page/README.md) delivers a payer's clock to W on the original flight and tests a substitute with exactly the same report.
+
 ## Two positive comparisons
 
 After clearance give 32670725 three grants and 32670721 two, together. On X's next two receipts keep the directed contact numbers on those two incoming links. They count from the opening, as in the [bilateral ticket definition](../../../../../engine.py#L301). The old payer need never be looked up. Next, on a fresh copy, add one grant at 32670723 to that assay. Compare the credit counts at which 32670744 and 32670748 first pay Y, each on its own clock.
