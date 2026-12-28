@@ -1,0 +1,527 @@
+{
+  "trials": 84,
+  "continuous": 48,
+  "interrupted": 36,
+  "reporters": 85,
+  "actuallyLaunched": 24,
+  "signedLaunches": [
+    {
+      "receiver": 32670726,
+      "source": 32670758,
+      "leadToWriter": [
+        32670758,
+        32670757,
+        32670780,
+        32670771,
+        32670774,
+        32670769,
+        32670816,
+        32670729,
+        32670734,
+        32670733,
+        32670744,
+        32670723
+      ],
+      "whole": 0,
+      "regionalBefore": -1,
+      "work": -1,
+      "reverseHits": [
+        0,
+        1
+      ]
+    },
+    {
+      "receiver": 32670726,
+      "source": 32676884,
+      "leadToWriter": [
+        32676884,
+        32676891,
+        32676874,
+        32676879,
+        32676872,
+        32670737,
+        32670742,
+        32670741,
+        32670746,
+        32670751,
+        32670744,
+        32670723
+      ],
+      "whole": 1,
+      "regionalBefore": -1,
+      "work": -1,
+      "reverseHits": [
+        0,
+        1
+      ]
+    },
+    {
+      "receiver": 32670726,
+      "source": 32676894,
+      "leadToWriter": [
+        32676894,
+        32676891,
+        32676874,
+        32676879,
+        32676872,
+        32670737,
+        32670742,
+        32670741,
+        32670746,
+        32670751,
+        32670744,
+        32670723
+      ],
+      "whole": -1,
+      "regionalBefore": -1,
+      "work": -1,
+      "reverseHits": [
+        0,
+        1
+      ]
+    },
+    {
+      "receiver": 32674326,
+      "source": 32674328,
+      "leadToWriter": [
+        32674328,
+        32674307,
+        32674310,
+        32674305,
+        33360896,
+        33360903,
+        33360900,
+        33360925,
+        33360926,
+        33360923,
+        33360906,
+        33360911,
+        33360904,
+        32674321
+      ],
+      "whole": 0,
+      "regionalBefore": 1,
+      "work": -1,
+      "reverseHits": [
+        0,
+        1
+      ]
+    },
+    {
+      "receiver": 32674326,
+      "source": 32674394,
+      "leadToWriter": [
+        32674394,
+        32674399,
+        32674392,
+        32674371,
+        33360932,
+        33360957,
+        33360958,
+        33360955,
+        33360948,
+        33360995,
+        33360998,
+        33360993,
+        33360904,
+        32674321
+      ],
+      "whole": 1,
+      "regionalBefore": 1,
+      "work": -1,
+      "reverseHits": [
+        0,
+        1
+      ]
+    },
+    {
+      "receiver": 32674326,
+      "source": 32670726,
+      "leadToWriter": [
+        32670726,
+        32670721,
+        32676864,
+        32674305,
+        33360896,
+        33360903,
+        33360900,
+        33360925,
+        33360926,
+        33360923,
+        33360906,
+        33360911,
+        33360904,
+        32674321
+      ],
+      "whole": -1,
+      "regionalBefore": 1,
+      "work": -1,
+      "reverseHits": [
+        0,
+        1
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "receiver": 32670726,
+      "upstream": 32670721,
+      "writer": 32670721,
+      "split": false,
+      "earlierVisits": 0,
+      "paths": [
+        [
+          32670721,
+          32670726
+        ]
+      ],
+      "commonIssueCredit": 0,
+      "commonIntakeCredit": 1,
+      "calibratedStockWeight": -1,
+      "before": 0,
+      "after": -1,
+      "whole": 0,
+      "workPayees": [
+        32670723,
+        32670725
+      ],
+      "targetHits": [
+        0,
+        0
+      ],
+      "earlyMinusLate": 0
+    },
+    {
+      "receiver": 32670726,
+      "upstream": 32670721,
+      "writer": 32670723,
+      "split": false,
+      "earlierVisits": 1,
+      "paths": [
+        [
+          32670723,
+          32670726,
+          32670723,
+          33358340,
+          33358343,
+          33358336,
+          32670721,
+          32670726
+        ]
+      ],
+      "commonIssueCredit": 1,
+      "commonIntakeCredit": 2,
+      "calibratedStockWeight": -1,
+      "before": -1,
+      "after": 1,
+      "whole": 0,
+      "workPayees": [
+        32670725,
+        32670721
+      ],
+      "targetHits": [
+        0,
+        1
+      ],
+      "earlyMinusLate": -1
+    },
+    {
+      "receiver": 32670726,
+      "upstream": 32670721,
+      "writer": 32670725,
+      "split": false,
+      "earlierVisits": 2,
+      "paths": [
+        [
+          32670725,
+          32670726,
+          32670723,
+          32670726,
+          32670725,
+          32670748,
+          32670739,
+          32676876,
+          32676889,
+          32676866,
+          32676871,
+          32676864,
+          32670721,
+          32670726
+        ]
+      ],
+      "commonIssueCredit": 1,
+      "commonIntakeCredit": 3,
+      "calibratedStockWeight": -1,
+      "before": 1,
+      "after": 0,
+      "whole": 0,
+      "workPayees": [
+        32670721,
+        32670723
+      ],
+      "targetHits": [
+        1,
+        0
+      ],
+      "earlyMinusLate": 1
+    },
+    {
+      "receiver": 32670726,
+      "upstream": 32670721,
+      "writer": 32670723,
+      "split": true,
+      "earlierVisits": 1,
+      "paths": [
+        [
+          32670723,
+          32670726,
+          32670723,
+          33358340,
+          33358343,
+          33358336
+        ],
+        [
+          32670721,
+          32670726
+        ]
+      ],
+      "commonIssueCredit": 0,
+      "commonIntakeCredit": 2,
+      "calibratedStockWeight": -1,
+      "before": -1,
+      "after": 1,
+      "whole": 0,
+      "workPayees": [
+        32670725,
+        32670721
+      ],
+      "targetHits": [
+        0,
+        1
+      ],
+      "earlyMinusLate": -1
+    },
+    {
+      "receiver": 32670726,
+      "upstream": 32670721,
+      "writer": 32670725,
+      "split": true,
+      "earlierVisits": 2,
+      "paths": [
+        [
+          32670725,
+          32670726,
+          32670723,
+          32670726,
+          32670725,
+          32670748,
+          32670739,
+          32676876,
+          32676889,
+          32676866,
+          32676871,
+          32676864
+        ],
+        [
+          32670721,
+          32670726
+        ]
+      ],
+      "commonIssueCredit": 0,
+      "commonIntakeCredit": 3,
+      "calibratedStockWeight": -1,
+      "before": 1,
+      "after": 0,
+      "whole": 0,
+      "workPayees": [
+        32670721,
+        32670723
+      ],
+      "targetHits": [
+        1,
+        0
+      ],
+      "earlyMinusLate": 1
+    },
+    {
+      "receiver": 32674326,
+      "upstream": 32674325,
+      "writer": 32674325,
+      "split": false,
+      "earlierVisits": 0,
+      "paths": [
+        [
+          32674325,
+          32674326
+        ]
+      ],
+      "commonIssueCredit": 0,
+      "commonIntakeCredit": 1,
+      "calibratedStockWeight": 1,
+      "before": 0,
+      "after": 1,
+      "whole": 0,
+      "workPayees": [
+        32674321,
+        32674323
+      ],
+      "targetHits": [
+        0,
+        0
+      ],
+      "earlyMinusLate": 0
+    },
+    {
+      "receiver": 32674326,
+      "upstream": 32674325,
+      "writer": 32674321,
+      "split": false,
+      "earlierVisits": 1,
+      "paths": [
+        [
+          32674321,
+          32674326,
+          32674321,
+          32674416,
+          32674423,
+          32674418,
+          32674325,
+          32674326
+        ]
+      ],
+      "commonIssueCredit": 1,
+      "commonIntakeCredit": 2,
+      "calibratedStockWeight": 1,
+      "before": 1,
+      "after": -1,
+      "whole": 0,
+      "workPayees": [
+        32674323,
+        32674325
+      ],
+      "targetHits": [
+        0,
+        1
+      ],
+      "earlyMinusLate": -1
+    },
+    {
+      "receiver": 32674326,
+      "upstream": 32674325,
+      "writer": 32674323,
+      "split": false,
+      "earlierVisits": 2,
+      "paths": [
+        [
+          32674323,
+          32674326,
+          32674321,
+          32674326,
+          32674323,
+          33360908,
+          33360921,
+          33360898,
+          32674309,
+          32674332,
+          32674335,
+          32674330,
+          32674325,
+          32674326
+        ]
+      ],
+      "commonIssueCredit": 1,
+      "commonIntakeCredit": 3,
+      "calibratedStockWeight": 1,
+      "before": -1,
+      "after": 0,
+      "whole": 0,
+      "workPayees": [
+        32674325,
+        32674321
+      ],
+      "targetHits": [
+        1,
+        0
+      ],
+      "earlyMinusLate": 1
+    },
+    {
+      "receiver": 32674326,
+      "upstream": 32674325,
+      "writer": 32674321,
+      "split": true,
+      "earlierVisits": 1,
+      "paths": [
+        [
+          32674321,
+          32674326,
+          32674321,
+          32674416,
+          32674423,
+          32674418
+        ],
+        [
+          32674325,
+          32674326
+        ]
+      ],
+      "commonIssueCredit": 0,
+      "commonIntakeCredit": 2,
+      "calibratedStockWeight": 1,
+      "before": 1,
+      "after": -1,
+      "whole": 0,
+      "workPayees": [
+        32674323,
+        32674325
+      ],
+      "targetHits": [
+        0,
+        1
+      ],
+      "earlyMinusLate": -1
+    },
+    {
+      "receiver": 32674326,
+      "upstream": 32674325,
+      "writer": 32674323,
+      "split": true,
+      "earlierVisits": 2,
+      "paths": [
+        [
+          32674323,
+          32674326,
+          32674321,
+          32674326,
+          32674323,
+          33360908,
+          33360921,
+          33360898,
+          32674309,
+          32674332,
+          32674335,
+          32674330
+        ],
+        [
+          32674325,
+          32674326
+        ]
+      ],
+      "commonIssueCredit": 0,
+      "commonIntakeCredit": 3,
+      "calibratedStockWeight": 1,
+      "before": -1,
+      "after": 0,
+      "whole": 0,
+      "workPayees": [
+        32674325,
+        32674321
+      ],
+      "targetHits": [
+        1,
+        0
+      ],
+      "earlyMinusLate": 1
+    }
+  ]
+}

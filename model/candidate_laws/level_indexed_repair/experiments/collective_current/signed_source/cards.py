@@ -578,6 +578,50 @@ def deck():
             ],
         )
     )
+    passages = checked_readings(
+        HERE.parents[1] / "particle_identification/matter/signed/repeated_incidence",
+        "check.py",
+        "check",
+    )
+    local = [r for r in passages["examples"] if r["receiver"] == 32670726]
+    intact = sorted(
+        (r for r in local if not r["split"]), key=lambda r: r["earlierVisits"]
+    )
+    middle = intact[1]
+    stopped = next(r for r in local if r["split"] and r["writer"] == middle["writer"])
+    signs = [r["earlyMinusLate"] for r in intact]
+    assert signs == [r["before"] for r in intact] == [0, -1, 1]
+    assert middle["targetHits"] == stopped["targetHits"]
+    launches = [
+        r for r in passages["signedLaunches"] if r["receiver"] == middle["receiver"]
+    ]
+    assert {r["whole"] for r in launches} == {-1, 0, 1} and {
+        r["work"] for r in launches
+    } == {-1}
+    frames.append(
+        card(
+            "Count what returns across the same bond",
+            "Let a single release visit the receiver zero, one or two times before the common incoming payment. "
+            "The release funds one task. Add one grant to pay a second task.",
+            f"Receiver {middle['receiver']} and returning payer {middle['upstream']}",
+            f"The receiver takes the common payment at credit {middle['commonIntakeCredit']} after one prior visit. "
+            f"The payer issues at credit {middle['commonIssueCredit']} on the intact return and {stopped['commonIssueCredit']} after an independent grant.",
+            "Counting a return to the payer as +1 on the first task and −1 on the second reads the receiver’s earlier visits. "
+            "It gives the same answer when the return is broken and funded independently. Three differently measured donors also give the same answer at one prior visit.",
+            [
+                ("Early minus late after 0, 1, 2 visits", "0, −1, +1"),
+                (
+                    "Receiver credits at the common receipt",
+                    ", ".join(str(r["commonIntakeCredit"]) for r in intact),
+                ),
+                ("Independent source reporters", passages["reporters"]),
+                (
+                    "Intact / interrupted exposures",
+                    f"{passages['continuous']} / {passages['interrupted']}",
+                ),
+            ],
+        )
+    )
     return dict(
         id="signed-source",
         title="Do extra and missing grants turn equally far?",

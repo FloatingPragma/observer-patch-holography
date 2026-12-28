@@ -1,0 +1,156 @@
+{
+  "workChallenges": 192,
+  "thirdPriceWithoutBridge": 1,
+  "thirdPriceWithBridge": 0,
+  "firstBatchExamples": {
+    "1833": {
+      "firstBatch": [
+        [
+          328,
+          1,
+          2,
+          2
+        ]
+      ],
+      "clearancePayments": [
+        [
+          328,
+          1,
+          2,
+          2
+        ],
+        [
+          1846,
+          1,
+          3,
+          2
+        ],
+        [
+          1888,
+          1,
+          4,
+          3
+        ]
+      ]
+    },
+    "off": {
+      "firstBatch": [
+        [
+          328,
+          1,
+          2,
+          1
+        ]
+      ],
+      "clearancePayments": [
+        [
+          328,
+          1,
+          2,
+          1
+        ],
+        [
+          1846,
+          1,
+          3,
+          2
+        ]
+      ]
+    }
+  },
+  "completePanelGroupSizes": [
+    2,
+    2,
+    8
+  ],
+  "longLiveTrials": 12,
+  "twoCreditsAtSecondAdmission": 4,
+  "edges": [
+    [
+      [
+        1833,
+        1835
+      ],
+      [
+        1835,
+        2011
+      ]
+    ],
+    [
+      [
+        1833,
+        1835
+      ],
+      [
+        1835,
+        2027
+      ]
+    ],
+    [
+      [
+        1833,
+        1913
+      ],
+      [
+        1913,
+        2011
+      ]
+    ],
+    [
+      [
+        1833,
+        1913
+      ],
+      [
+        1913,
+        2027
+      ]
+    ],
+    [
+      [
+        1833,
+        2011
+      ],
+      [
+        1835,
+        2011
+      ]
+    ],
+    [
+      [
+        1833,
+        2011
+      ],
+      [
+        1913,
+        2011
+      ]
+    ],
+    [
+      [
+        1833,
+        2027
+      ],
+      [
+        1835,
+        2027
+      ]
+    ],
+    [
+      [
+        1833,
+        2027
+      ],
+      [
+        1913,
+        2027
+      ]
+    ]
+  ],
+  "binaryPairFunctionsTested": 256,
+  "binaryPerfectlyIdentifiable": 2,
+  "testedReporterPairs": 1830,
+  "minimalReporters": 3,
+  "exampleReceiverError": 2.0,
+  "examplePooledError": 0.5
+}

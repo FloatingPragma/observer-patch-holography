@@ -1,6 +1,6 @@
 # Who remembers which door Ada used?
 
-**Bea can read the path from her own earlier payment.** In two runs Ada receives a single released unit from station 3 or from Bea (11). In both she sends Bea the same packet on side 1, ticket 35, at credit 100. Bea receives it at credit 99 in both runs. Her book shows entry **200** if station 3 was the donor and entry **201** if she herself was the donor. In the second run she has already paid Ada since the opening. The other 35 working stations have identical books at the cut. This gives the proposed phase experiment an explicit three-station control requirement. [Seven replay frames](replay.json) · [Original tickets and reported pages](tickets.json.gz)
+**Bea can read the path from her own earlier payment.** In two runs Ada receives a single released unit from station 3 or from Bea (11). In both she sends Bea the same packet on side 1, ticket 35, at credit 100. Bea receives it at credit 99 in both runs. Her book shows entry **200** if station 3 was the donor and entry **201** if she herself was the donor. In the second run she has already paid Ada since the opening. The other 35 working stations have identical books at the cut. This gives the proposed phase experiment an explicit three-station control requirement. [Eight replay frames](replay.json) · [Original tickets and reported pages](tickets.json.gz)
 
 ## What the observers can establish
 
@@ -32,6 +32,8 @@ The sixth replay frame uses a separate Level 202 guide. Observer 32670746 receiv
 
 The seventh frame follows observer 160 through a three-shutter comparison. Two arrivals on the held pair distinguish the pooled routes from both predictions of a fixed scalar amplitude at each mouth. [Preparations, controls and readings](../particle_identification/photon/three_apertures/README.md)
 
-From this directory run `python3 -I -B check.py` with the public candidate's Python, NumPy and native service requirements. The reader resettles the Level 0 opening, verifies its complete flights and rereads the Level 202 bilateral tickets before checking the seven replay frames.
+The eighth frame tests four proper turns on a complete Level 3 sphere. Observer 2181 records 4, 2, 2 and 4 arrivals out of six. The spatial sectors predict the counts, and two shared qubit frames fit the pooled rates. [Calibrated binary turn test](../particle_identification/matter/spin/turn_aperture/README.md)
+
+From this directory run `python3 -I -B check.py` with the public candidate's Python, NumPy and native service requirements. The reader resettles the Level 0 opening, verifies its complete flights and rereads the Level 202 and Level 3 bilateral tickets before checking the eight replay frames.
 
 [Replay this comparison in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=path-witness)

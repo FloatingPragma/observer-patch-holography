@@ -204,11 +204,15 @@ def replay(result):
     hits = aperture["hits"]
     enroll = aperture["fundedPerSetting"]
     scalar = " or ".join(map(str, aperture["scalarForecast"]))
+    turns_folder = HERE.parent / "particle_identification/matter/spin/turn_aperture"
+    turns = runpy.run_path(str(turns_folder / "read.py"))["run"]()
+    assert turns == json.loads((turns_folder / "readings.json").read_text())
+    pole_size, opposite_hits = turns["calibration"]
     def frame(label, substrate, observer, clock, reading, *v):
         return dict(label=label,substrate=substrate,observer=observer,clock=clock,reading=reading,
                     values=[dict(label=k,value=str(value)) for k,value in v])
     return dict(id="path-witness",title="Who remembers which door the unit came through?",rows=["OW-06","OW-07","OW-29"],
-                preparation="The first five frames follow single releases on the same settled Level 0 opening, seed 1777. The last two use separate Level 202 preparations for a timed receiver and a three-mouth aperture.",
+                preparation="The first five frames follow single releases on the same settled Level 0 opening, seed 1777. Two separate Level 202 preparations test timing and aperture counts. A complete Level 3 sphere supplies the held turn comparison.",
                 scope="The records identify who can read a route, when a signal arrived and whether the aperture counts fit one fixed complex amplitude per mouth. The coherent source, spin and electromagnetic wave interpretations remain open.",
                 frames=[
                     frame("Compare two arrivals at Ada",
@@ -257,6 +261,15 @@ def replay(result):
                           ("A+C · measured", f"{hits['5']} of {enroll}"),
                           ("All mouths closed", f"{hits['0']} of {enroll}"),
                           ("A+C · separate obstruction lifted", f"{hits['released']} of {enroll}")),
+                    frame("Turn a calibrated pole through four angles",
+                          f"Enroll {pole_size} sectors for each pole. Four guides implement the distinct nonidentity powers of the same proper 72° turn.",
+                          f"Observer {turns['detector']}",
+                          f"The signal from {turns['sciencePayer']} precedes the closing receipt from {turns['clockPayer']} when the aperture passes it.",
+                          "The spatial sectors predict the held counts. A single fixed qubit axis frame misses at least one probability. Two shared random frames fit the pooled rates.",
+                          ("Direct and opposite · arrivals", f"{pole_size} and {opposite_hits} of {pole_size}"),
+                          ("72°, 144°, 216°, 288°", f"{', '.join(map(str, turns['heldHitsOfSix']))} of {pole_size}"),
+                          ("Fixed qubit · gap with exact pole standards", f"≥ {100 * turns['fixedQubitMinimumMaximumProbabilityError']:.2f} percentage points"),
+                          ("Matched collection records", turns["matchedDirectSuffixes"])),
                 ])
 
 

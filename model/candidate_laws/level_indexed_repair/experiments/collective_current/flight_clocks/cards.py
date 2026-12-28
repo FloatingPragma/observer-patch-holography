@@ -223,6 +223,32 @@ def donor_readout_card():
     )
 
 
+def pooled_work_card():
+    folder = HERE.parents[1] / "particle_identification/energy/pooled_work"
+    result = runpy.run_path(str(folder / "readout.py"))["analyze"]()
+    assert json.dumps(result, indent=2) + "\n" == (folder / "readings.json").read_text()
+    paid = result["firstBatchExamples"]["1833"]["clearancePayments"][-1]
+    payee, _, issue, receipt = paid
+    return card(
+        "Price the third payment after two arrivals",
+        "On the long guide release 2027, then 1835. Compare a silent bridge with one grant admitted at 1833 on its first receipt from 2000. Repeat at four receiver doses.",
+        f"Observer 1841 pays its neighbours. Observer {payee} acknowledges the third task.",
+        f"With the bridge funded, 1841 pays {payee} on its credit {issue}. The task arrives on {payee}’s credit {receipt} without adding funds at 1841.",
+        "Both arrivals together could draw on 2027 and 1835, or on 1833 and 1835. Even the complete paid records permit both accounts. The task price measures the added work. A separate energy calibration is needed to identify a rest energy.",
+        [
+            (
+                "Third-door price, bridge off / on",
+                f"{result['thirdPriceWithoutBridge']} / {result['thirdPriceWithBridge']} grants",
+            ),
+            ("Work challenges across both guides", result["workChallenges"]),
+            (
+                "Observers needed to name both possible pairs on the long guide",
+                result["minimalReporters"],
+            ),
+        ],
+    )
+
+
 def release_cards():
     records = json.loads((HERE / "release_window/held-readings.json").read_bytes())
     grid = json.loads((HERE / "release_window/grid.json").read_bytes())
@@ -585,6 +611,7 @@ def deck():
     frames.append(guide_recoil_card())
     frames.append(in_flight_probe_card())
     frames.append(donor_readout_card())
+    frames.append(pooled_work_card())
     return dict(
         id="flight-clocks",
         title="Can a station forecast when the moving excess leaves?",

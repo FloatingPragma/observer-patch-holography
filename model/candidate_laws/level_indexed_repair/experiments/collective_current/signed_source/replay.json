@@ -409,6 +409,31 @@
           "value": "2 grants"
         }
       ]
+    },
+    {
+      "label": "Count what returns across the same bond",
+      "substrate": "Let a single release visit the receiver zero, one or two times before the common incoming payment. The release funds one task. Add one grant to pay a second task.",
+      "observer": "Receiver 32670726 and returning payer 32670721",
+      "clock": "The receiver takes the common payment at credit 2 after one prior visit. The payer issues at credit 1 on the intact return and 0 after an independent grant.",
+      "reading": "Counting a return to the payer as +1 on the first task and −1 on the second reads the receiver’s earlier visits. It gives the same answer when the return is broken and funded independently. Three differently measured donors also give the same answer at one prior visit.",
+      "values": [
+        {
+          "label": "Early minus late after 0, 1, 2 visits",
+          "value": "0, −1, +1"
+        },
+        {
+          "label": "Receiver credits at the common receipt",
+          "value": "1, 2, 3"
+        },
+        {
+          "label": "Independent source reporters",
+          "value": "85"
+        },
+        {
+          "label": "Intact / interrupted exposures",
+          "value": "48 / 36"
+        }
+      ]
     }
   ]
 }
