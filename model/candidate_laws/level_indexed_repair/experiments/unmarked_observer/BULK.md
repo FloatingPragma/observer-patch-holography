@@ -35,6 +35,8 @@ Both doses measure a prepared medium. The actuator supplies the initial grant, t
 
 **Transfer to a changed preparation.** Give station 8 one extra unit and let it clear before the same 178-unit diagnostic at 0. All 1,944 preparations now have paying sides outside the original menu. In every case, observer 0 can recognize that its calibration does not apply by entries 18–135. The fixed reader abstained on all 1,944 cases and issued zero incorrect predictions. On 1,799 preparations at least one of the two later six-outlet count vectors actually changed. On the unconditioned seed-1879 opening, 0 excludes every enrolled record at entry 49, on its own receipt clock 120. In both four-unit plans the payment previously collected through outlet 32 goes through 33 instead. This establishes detection of the changed preparation on these trials. Forecasts for the new preparations remain open. [Summary and witness](transfer-summary.json) · [Native experiment](transfer.py) · [1879 records](transfer-1879.json.gz) · [1901 records](transfer-1901.json.gz)
 
+The service rule also predicts the response to the extra grant without fresh calibration on those changed preparations. Reading through entry 161 in two ambiguous cases recovers all 7,776 actual forecasts across the original and altered openings. [Prediction from the old paying sides and the two permitted interventions](model_transfer/README.md)
+
 ## Reproduce
 
 Run from this directory with the candidate’s Python environment, NumPy and native compiler. The first two commands verify the readout and the decisive local comparison. The remaining commands independently regenerate the four diagnostic archives and compare their uncompressed contents.

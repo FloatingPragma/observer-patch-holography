@@ -1,0 +1,226 @@
+{
+  "originalSHA256": "12f1cb17804d2c2ef369f23fb1830da41b2ecf5e4b375afa9dd75c9803dbfd28",
+  "switchArchiveSHA256": "7b88a8d2a342176f339b9b5ca09d66724b175171c41f96b65302bb5a506d0183",
+  "trials": [
+    {
+      "seed": 1879,
+      "funding": [
+        1,
+        1,
+        1
+      ],
+      "source": 10,
+      "sourceCredit": 115,
+      "sourceEntry": 232,
+      "receiver": 9,
+      "disputedCredit": 109,
+      "disputedEntry": 220,
+      "equalDestinationBooksThrough": 223,
+      "firstMarkCredit": 111,
+      "firstMarkEntry": 224,
+      "route": [
+        {
+          "payer": 10,
+          "sendEntry": 233,
+          "sendCredit": 115,
+          "receiptEntry": 218,
+          "receiver": 15,
+          "receiveCredit": 108,
+          "ticket": [
+            10,
+            0,
+            40
+          ]
+        },
+        {
+          "payer": 15,
+          "sendEntry": 219,
+          "sendCredit": 108,
+          "receiptEntry": 224,
+          "receiver": 12,
+          "receiveCredit": 111,
+          "ticket": [
+            15,
+            0,
+            37
+          ]
+        },
+        {
+          "payer": 12,
+          "sendEntry": 227,
+          "sendCredit": 112,
+          "receiptEntry": 258,
+          "receiver": 3,
+          "receiveCredit": 128,
+          "ticket": [
+            12,
+            0,
+            39
+          ]
+        },
+        {
+          "payer": 3,
+          "sendEntry": 263,
+          "sendCredit": 130,
+          "receiptEntry": 232,
+          "receiver": 6,
+          "receiveCredit": 115,
+          "ticket": [
+            3,
+            0,
+            45
+          ]
+        },
+        {
+          "payer": 6,
+          "sendEntry": 233,
+          "sendCredit": 115,
+          "receiptEntry": 224,
+          "receiver": 9,
+          "receiveCredit": 111,
+          "ticket": [
+            6,
+            0,
+            40
+          ]
+        }
+      ],
+      "endpointWords": 297,
+      "results": {
+        "withheld": {
+          "firstAtDestination": null,
+          "markedEndpointWords": 0,
+          "activation": {
+            "callbackAfterEntry": 232,
+            "callbackCredit": 115,
+            "selectedEntry": 232
+          },
+          "destinationSHA256": "0c64f1f64f1075f2589a7bb49444e64d17311dbe62ddf6301b249f47452d767e"
+        },
+        "armed": {
+          "firstAtDestination": [
+            224,
+            111
+          ],
+          "markedEndpointWords": 257,
+          "activation": {
+            "callbackAfterEntry": 232,
+            "callbackCredit": 115,
+            "selectedEntry": 232
+          },
+          "destinationSHA256": "301b322770cd9ac6c8e4f2ade9cf17b78b44c243fa3e9285131e11d3ff70ed31"
+        }
+      }
+    },
+    {
+      "seed": 1901,
+      "funding": [
+        1,
+        1,
+        1
+      ],
+      "source": 1,
+      "sourceCredit": 124,
+      "sourceEntry": 253,
+      "receiver": 12,
+      "disputedCredit": 115,
+      "disputedEntry": 232,
+      "equalDestinationBooksThrough": 233,
+      "firstMarkCredit": 116,
+      "firstMarkEntry": 234,
+      "route": [
+        {
+          "payer": 1,
+          "sendEntry": 256,
+          "sendCredit": 125,
+          "receiptEntry": 246,
+          "receiver": 2,
+          "receiveCredit": 122,
+          "ticket": [
+            1,
+            0,
+            44
+          ]
+        },
+        {
+          "payer": 2,
+          "sendEntry": 247,
+          "sendCredit": 122,
+          "receiptEntry": 230,
+          "receiver": 7,
+          "receiveCredit": 114,
+          "ticket": [
+            2,
+            0,
+            42
+          ]
+        },
+        {
+          "payer": 7,
+          "sendEntry": 231,
+          "sendCredit": 114,
+          "receiptEntry": 190,
+          "receiver": 20,
+          "receiveCredit": 94,
+          "ticket": [
+            7,
+            1,
+            39
+          ]
+        },
+        {
+          "payer": 20,
+          "sendEntry": 193,
+          "sendCredit": 95,
+          "receiptEntry": 194,
+          "receiver": 23,
+          "receiveCredit": 96,
+          "ticket": [
+            20,
+            2,
+            33
+          ]
+        },
+        {
+          "payer": 23,
+          "sendEntry": 195,
+          "sendCredit": 96,
+          "receiptEntry": 234,
+          "receiver": 12,
+          "receiveCredit": 116,
+          "ticket": [
+            23,
+            2,
+            33
+          ]
+        }
+      ],
+      "endpointWords": 229,
+      "results": {
+        "withheld": {
+          "firstAtDestination": null,
+          "markedEndpointWords": 0,
+          "activation": {
+            "callbackAfterEntry": 254,
+            "callbackCredit": 125,
+            "selectedEntry": 253
+          },
+          "destinationSHA256": "513e07ac69021cae6877b958f62373fcaed946cd0a1cc97726c64c5a602f0427"
+        },
+        "armed": {
+          "firstAtDestination": [
+            234,
+            116
+          ],
+          "markedEndpointWords": 194,
+          "activation": {
+            "callbackAfterEntry": 254,
+            "callbackCredit": 125,
+            "selectedEntry": 253
+          },
+          "destinationSHA256": "63cb4ce050a8e6efee4191783871c56a8bab09f4de217781b8591a28e41c8900"
+        }
+      }
+    }
+  ]
+}

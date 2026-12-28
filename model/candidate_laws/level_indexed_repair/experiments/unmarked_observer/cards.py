@@ -19,6 +19,7 @@ def frame(label, substrate, observer, clock, reading, *values):
 def cards():
     bulk = read("bulk-readings.json")
     serial = read("local-readings.json")
+    model = read("model_transfer/result.json")
     transfer = read("transfer-summary.json")
     binary, door = bulk["dose178"]
     reporters = read("reporters-readings.json")["prefixCodes"]
@@ -65,10 +66,19 @@ def cards():
               "Let the large grant clear, then test each registered four-unit dose on the same closing bank. Compare the six actual collecting-door counts with the frozen forecast.",
               "Ada and collecting stations 32–37",
               "Ada recognizes her preparation before the later test is admitted",
-              "The decoder uses the local binary prefix, the enrolled calibration and the future dose. After one extra grant at station 8 every altered preparation gives an unknown prefix. The instrument forecasts only on its calibrated menu.",
+              "The decoder uses the local binary prefix, the enrolled calibration and the future dose. After one extra grant at station 8 every altered preparation gives an unknown prefix. This original dictionary forecasts only on its enrolled menu.",
               ("Correct held outlet vectors",binary["correct"]),("Preparations",bulk["profiles"]),
               ("New preparations rejected after one extra grant at 8", transfer["totals"]["byMembershipAndForecast"]["outOfMenu/noMatch"])),
     ]
+    frames.append(frame(
+        "Predict how an unfamiliar preparation will read",
+        "Allow the earlier single grant at 8 to be present or absent. Use only the original paying sides and the repair rule to calculate the possible source readings and both future dose outcomes.",
+        "Observer 0 on the two original and two altered cohorts",
+        "The last two candidates agree through 160 entries and 58 receipts. On entry 161 one receives and one pays.",
+        "The model-calculated decoder forecasts the two outlet vectors from the observed bits on all 3,888 preparations. It needs the specified menu of possible interventions. No readout from an altered preparation was fitted.",
+        ("Conflicting prefix classes at 155", model["first155ConflictingClasses"]),
+        ("Longest local read", model["minimumSufficientWorstCaseEntries"]),
+        ("Correct native outlet vectors", model["independentlyCheckedObserverForecasts"])))
     return dict(id="unmarked-observer",title="Can Ada forecast the outlets from one unfinished pulse?",
                 rows=["OW-04","OW-30"],
                 preparation="Whole stock-four Level 0 openings 1879 and 1901. Compare sixteen separate grants, one grant of sixteen and one period-matched grant of 178.",

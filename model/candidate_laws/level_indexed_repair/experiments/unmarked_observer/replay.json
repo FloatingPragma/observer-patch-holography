@@ -114,7 +114,7 @@
       "substrate": "Let the large grant clear, then test each registered four-unit dose on the same closing bank. Compare the six actual collecting-door counts with the frozen forecast.",
       "observer": "Ada and collecting stations 32–37",
       "clock": "Ada recognizes her preparation before the later test is admitted",
-      "reading": "The decoder uses the local binary prefix, the enrolled calibration and the future dose. After one extra grant at station 8 every altered preparation gives an unknown prefix. The instrument forecasts only on its calibrated menu.",
+      "reading": "The decoder uses the local binary prefix, the enrolled calibration and the future dose. After one extra grant at station 8 every altered preparation gives an unknown prefix. This original dictionary forecasts only on its enrolled menu.",
       "values": [
         {
           "label": "Correct held outlet vectors",
@@ -127,6 +127,27 @@
         {
           "label": "New preparations rejected after one extra grant at 8",
           "value": "1944"
+        }
+      ]
+    },
+    {
+      "label": "Predict how an unfamiliar preparation will read",
+      "substrate": "Allow the earlier single grant at 8 to be present or absent. Use only the original paying sides and the repair rule to calculate the possible source readings and both future dose outcomes.",
+      "observer": "Observer 0 on the two original and two altered cohorts",
+      "clock": "The last two candidates agree through 160 entries and 58 receipts. On entry 161 one receives and one pays.",
+      "reading": "The model-calculated decoder forecasts the two outlet vectors from the observed bits on all 3,888 preparations. It needs the specified menu of possible interventions. No readout from an altered preparation was fitted.",
+      "values": [
+        {
+          "label": "Conflicting prefix classes at 155",
+          "value": "1"
+        },
+        {
+          "label": "Longest local read",
+          "value": "161"
+        },
+        {
+          "label": "Correct native outlet vectors",
+          "value": "7776"
         }
       ]
     }
