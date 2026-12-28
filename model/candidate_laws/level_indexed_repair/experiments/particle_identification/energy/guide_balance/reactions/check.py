@@ -1,6 +1,6 @@
 """Check which local reaction models the recorded recoil comparisons distinguish."""
 
-from collections import defaultdict
+from collections import Counter, defaultdict
 import gzip
 from itertools import combinations
 import json
@@ -82,6 +82,15 @@ def run():
                 }
                 later = pair[1] if schedule == "ij" else pair[0]
                 assert changed == {fork[later]}
+                # All other books are equal. At this fork only the order of
+                # the same issues/receipts changes, preserving stock and hand.
+                assert Counter(bytes.fromhex(page(row, fork[later]))) == Counter(
+                    bytes.fromhex(page(control, fork[later]))
+                )
+                assert sorted(d for batch in row["funding"] for d in batch) == sorted(
+                    d for batch in control["funding"] for d in batch
+                )
+                assert row["work"] == control["work"] and len(row["work"]) == 2
                 star = stars[later]
                 differences[later].add(
                     tuple(tuple(page(case, h) for h in star) for case in (row, control))
