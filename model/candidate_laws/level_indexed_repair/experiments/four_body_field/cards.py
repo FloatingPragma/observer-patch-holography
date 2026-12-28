@@ -22,6 +22,7 @@ def cards():
     triples = read("triple-metric-summary.json")["arms"]
     occupation = read("occupation.json")
     arms = occupation["arms"]
+    switches = read("contact_deadline/readings.json")["trials"]
     witness = read("triple-obstructions.json")[0]["certificate"]
     example = arms[0]["differingBranchExample"]
     frames = [
@@ -39,6 +40,14 @@ def cards():
               "Each step holds one receipt fixed and moves its partner between comparable events. In flat 1+1 that must preserve the direction. The last pair reverses the first.",
               ("Forced pairs", "AB, AD, ED, EF, EC, BC, BA"),
               ("Receipts in second opening’s certificate", order[-1]["obstructionReceipts"])),
+        frame("Can the extra signal reach the receiver in time?",
+              "Reserve one of the five native bits, switch it at the selected source receipt and keep funding fixed. Compare all the working books with the switch off.",
+              "Station 10 to 9 on 1879, and station 1 to 12 on 1901",
+              "Compare the destination credit at the proposed deadline with its first actual marked receipt.",
+              "On both histories the bit first appears after the disputed receipt. Every original contact and the other four bits are preserved. A channel faster than these paid routes would require an independent test.",
+              ("Proposed destination credits", [r["disputedCredit"] for r in switches]),
+              ("First marked destination credits", [r["firstMarkCredit"] for r in switches]),
+              ("Original working entries", [r["endpointWords"] for r in switches])),
         frame("Give the clocks a plane",
               "Assign an integer event coordinate to every real issue and receipt. Place each station's intervening debit at a fitted fraction of a receipt interval.",
               "All participating stations on both three-unit exposures",

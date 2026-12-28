@@ -1,0 +1,104 @@
+{
+  "id": "signed-source",
+  "title": "Do extra and missing grants turn equally far?",
+  "rows": [
+    "OW-01",
+    "OW-20"
+  ],
+  "preparation": "Whole Level 0, seed 1901. Shift one of three simultaneous background grants from 0 to 1. Withhold or double the nominal unit at 8 and read all six collectors.",
+  "scope": "A held test of opposite signed outlet responses and an independent opening. Mapping this detector to electric charge and to a physical force remains open.",
+  "frames": [
+    {
+      "label": "Move one background grant",
+      "substrate": "Observer 8 receives one grant in each reference. Withhold it on a fresh copy of each opening.",
+      "observer": "All six outlet stations",
+      "clock": "36 credit 67, entry 137 · 32 credit 67, entry 137",
+      "reading": "One ticket goes missing. Relocating a background grant from 0 to 1 changes which outlet loses it.",
+      "values": [
+        {
+          "label": "Missing outlet, L",
+          "value": "36"
+        },
+        {
+          "label": "Missing outlet, R",
+          "value": "32"
+        },
+        {
+          "label": "Frozen outlet-score shift",
+          "value": "+2"
+        }
+      ]
+    },
+    {
+      "label": "Double the grant in L",
+      "substrate": "From the original L opening admit two grants at 8, alongside two at 0 and one at 1. Read all five terminal payments.",
+      "observer": "Outlet 32",
+      "clock": "32 credit 67, entry 137",
+      "reading": "The new ticket is at the positive outlet, as the equal-and-opposite prediction required for this background.",
+      "values": [
+        {
+          "label": "Predicted outlet",
+          "value": "32"
+        },
+        {
+          "label": "Observed outlet",
+          "value": "32"
+        },
+        {
+          "label": "Door / ordinal",
+          "value": "1 / 24"
+        }
+      ]
+    },
+    {
+      "label": "Hold the prediction fixed in R",
+      "substrate": "Give one background grant to 0 and two to 1. Again admit the second unit at 8 and compare every collector with its own reference.",
+      "observer": "Outlet 33 and the five other collectors",
+      "clock": "33 credit 68, entry 139",
+      "reading": "The extra ticket lands on a zero-score outlet. The response turns the other way, but falls short of the predicted magnitude.",
+      "values": [
+        {
+          "label": "Predicted outlet",
+          "value": "36"
+        },
+        {
+          "label": "Observed outlet",
+          "value": "33"
+        },
+        {
+          "label": "Predicted score shift",
+          "value": "−2"
+        },
+        {
+          "label": "Observed score shift",
+          "value": "-1"
+        }
+      ]
+    },
+    {
+      "label": "Try the independent opening",
+      "substrate": "Repeat all six doses and the same outlet scores on whole Level 0 seed 1879.",
+      "observer": "All six outlet stations",
+      "clock": "35 credit 65, entry 133 · 32 credit 65, entry 133 · 34 credit 66, entry 135",
+      "reading": "In this transfer control the missing outlet stays fixed, while the additional outlet changes. Counting establishes which station paid the extra ticket.",
+      "values": [
+        {
+          "label": "Missing outlets",
+          "value": "35 → 35"
+        },
+        {
+          "label": "Added outlets",
+          "value": "32 → 34"
+        },
+        {
+          "label": "Missing score shift",
+          "value": "0"
+        },
+        {
+          "label": "Added score shift",
+          "value": "-1"
+        }
+      ]
+    }
+  ]
+}

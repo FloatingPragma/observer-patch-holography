@@ -44,6 +44,27 @@
       ]
     },
     {
+      "label": "Can the extra signal reach the receiver in time?",
+      "substrate": "Reserve one of the five native bits, switch it at the selected source receipt and keep funding fixed. Compare all the working books with the switch off.",
+      "observer": "Station 10 to 9 on 1879, and station 1 to 12 on 1901",
+      "clock": "Compare the destination credit at the proposed deadline with its first actual marked receipt.",
+      "reading": "On both histories the bit first appears after the disputed receipt. Every original contact and the other four bits are preserved. A channel faster than these paid routes would require an independent test.",
+      "values": [
+        {
+          "label": "Proposed destination credits",
+          "value": "[109, 115]"
+        },
+        {
+          "label": "First marked destination credits",
+          "value": "[111, 116]"
+        },
+        {
+          "label": "Original working entries",
+          "value": "[297, 229]"
+        }
+      ]
+    },
+    {
       "label": "Give the clocks a plane",
       "substrate": "Assign an integer event coordinate to every real issue and receipt. Place each station's intervening debit at a fitted fraction of a receipt interval.",
       "observer": "All participating stations on both three-unit exposures",

@@ -1,0 +1,1431 @@
+{
+  "False": {
+    "initialExtraA": 506,
+    "initialExtraB": 506,
+    "paths": [
+      [
+        824,
+        919,
+        1016,
+        1121,
+        1228
+      ],
+      [
+        1012,
+        1117,
+        1224,
+        1339,
+        1228
+      ]
+    ],
+    "common": [
+      1228,
+      1343,
+      1230,
+      1123
+    ],
+    "intermediate": [
+      {
+        "u": 919,
+        "stage": 1,
+        "sign": 1,
+        "arms": {
+          "A": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              826,
+              1016
+            ],
+            "outgoing": [
+              826,
+              824
+            ],
+            "entry": 3,
+            "credit": 2,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "B": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              824,
+              826,
+              1016
+            ],
+            "outgoing": [
+              826,
+              824,
+              1016
+            ],
+            "entry": 4,
+            "credit": 3,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          },
+          "full": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              824,
+              826,
+              1016
+            ],
+            "outgoing": [
+              826,
+              824,
+              1016
+            ],
+            "entry": 4,
+            "credit": 3,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          }
+        }
+      },
+      {
+        "u": 1016,
+        "stage": 2,
+        "sign": 1,
+        "arms": {
+          "A": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1117,
+              1121
+            ],
+            "outgoing": [
+              919,
+              1117
+            ],
+            "entry": 6,
+            "credit": 2,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "B": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              919,
+              1117,
+              1121
+            ],
+            "outgoing": [
+              919,
+              1117,
+              1121
+            ],
+            "entry": 7,
+            "credit": 3,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          },
+          "full": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              919,
+              1117,
+              1121
+            ],
+            "outgoing": [
+              919,
+              1117,
+              1121
+            ],
+            "entry": 7,
+            "credit": 3,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          }
+        }
+      },
+      {
+        "u": 1121,
+        "stage": 3,
+        "sign": 1,
+        "arms": {
+          "A": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1018,
+              1228
+            ],
+            "outgoing": [
+              1018,
+              1016
+            ],
+            "entry": 9,
+            "credit": 5,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "B": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1016,
+              1018,
+              1228
+            ],
+            "outgoing": [
+              1018,
+              1016,
+              1228
+            ],
+            "entry": 10,
+            "credit": 6,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          },
+          "full": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1016,
+              1018,
+              1228
+            ],
+            "outgoing": [
+              1018,
+              1016,
+              1228
+            ],
+            "entry": 10,
+            "credit": 6,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          }
+        }
+      },
+      {
+        "u": 1117,
+        "stage": 1,
+        "sign": -1,
+        "arms": {
+          "A": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1012,
+              1016,
+              1224
+            ],
+            "outgoing": [
+              1016,
+              1012,
+              1224
+            ],
+            "entry": 4,
+            "credit": 3,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          },
+          "B": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1016,
+              1224
+            ],
+            "outgoing": [
+              1016,
+              1012
+            ],
+            "entry": 3,
+            "credit": 2,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "full": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1012,
+              1016,
+              1224
+            ],
+            "outgoing": [
+              1016,
+              1012,
+              1224
+            ],
+            "entry": 4,
+            "credit": 3,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          }
+        }
+      },
+      {
+        "u": 1224,
+        "stage": 2,
+        "sign": -1,
+        "arms": {
+          "A": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1117,
+              1335,
+              1339
+            ],
+            "outgoing": [
+              1117,
+              1335,
+              1339
+            ],
+            "entry": 7,
+            "credit": 3,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          },
+          "B": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1335,
+              1339
+            ],
+            "outgoing": [
+              1117,
+              1335
+            ],
+            "entry": 6,
+            "credit": 2,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "full": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1117,
+              1335,
+              1339
+            ],
+            "outgoing": [
+              1117,
+              1335,
+              1339
+            ],
+            "entry": 7,
+            "credit": 3,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          }
+        }
+      },
+      {
+        "u": 1339,
+        "stage": 3,
+        "sign": -1,
+        "arms": {
+          "A": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1224,
+              1228,
+              1456
+            ],
+            "outgoing": [
+              1224,
+              1456,
+              1228
+            ],
+            "entry": 10,
+            "credit": 6,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          },
+          "B": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1228,
+              1456
+            ],
+            "outgoing": [
+              1224,
+              1456
+            ],
+            "entry": 9,
+            "credit": 5,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "full": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1224,
+              1228,
+              1456
+            ],
+            "outgoing": [
+              1224,
+              1456,
+              1228
+            ],
+            "entry": 10,
+            "credit": 6,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          }
+        }
+      }
+    ],
+    "joined": [
+      {
+        "u": 1228,
+        "stage": 4,
+        "arms": {
+          "A": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1339,
+              1343
+            ],
+            "outgoing": [
+              1121,
+              1339
+            ],
+            "entry": 12,
+            "credit": 5,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "B": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1121,
+              1343
+            ],
+            "outgoing": [
+              1121,
+              1339
+            ],
+            "entry": 12,
+            "credit": 5,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "full": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1121,
+              1339,
+              1343
+            ],
+            "outgoing": [
+              1121,
+              1339,
+              1343
+            ],
+            "entry": 13,
+            "credit": 6,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          }
+        }
+      },
+      {
+        "u": 1343,
+        "stage": 5,
+        "arms": {
+          "A": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1230,
+              1460
+            ],
+            "outgoing": [
+              1228,
+              1460
+            ],
+            "entry": 15,
+            "credit": 8,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "B": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1230,
+              1460
+            ],
+            "outgoing": [
+              1228,
+              1460
+            ],
+            "entry": 15,
+            "credit": 8,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "full": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1228,
+              1230,
+              1460
+            ],
+            "outgoing": [
+              1228,
+              1460,
+              1230
+            ],
+            "entry": 16,
+            "credit": 9,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          }
+        }
+      },
+      {
+        "u": 1230,
+        "stage": 6,
+        "arms": {
+          "A": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1123,
+              1345
+            ],
+            "outgoing": [
+              1343,
+              1345
+            ],
+            "entry": 18,
+            "credit": 8,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "B": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1123,
+              1345
+            ],
+            "outgoing": [
+              1343,
+              1345
+            ],
+            "entry": 18,
+            "credit": 8,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "full": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1123,
+              1343,
+              1345
+            ],
+            "outgoing": [
+              1343,
+              1345,
+              1123
+            ],
+            "entry": 19,
+            "credit": 9,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          }
+        }
+      }
+    ],
+    "positiveTickets": {
+      "A": [
+        {
+          "u": 824,
+          "v": 919,
+          "ticket": [
+            824,
+            0,
+            1
+          ],
+          "issueEntry": 6,
+          "issueCredit": 3,
+          "receiptEntry": 5,
+          "receiptCredit": 3
+        },
+        {
+          "u": 919,
+          "v": 1016,
+          "ticket": [
+            919,
+            0,
+            1
+          ],
+          "issueEntry": 8,
+          "issueCredit": 5,
+          "receiptEntry": 8,
+          "receiptCredit": 3
+        },
+        {
+          "u": 1016,
+          "v": 1121,
+          "ticket": [
+            1016,
+            1,
+            2
+          ],
+          "issueEntry": 11,
+          "issueCredit": 5,
+          "receiptEntry": 11,
+          "receiptCredit": 6
+        },
+        {
+          "u": 1121,
+          "v": 1228,
+          "ticket": [
+            1121,
+            0,
+            2
+          ],
+          "issueEntry": 14,
+          "issueCredit": 8,
+          "receiptEntry": 14,
+          "receiptCredit": 6
+        },
+        {
+          "u": 1228,
+          "v": 1343,
+          "ticket": [
+            1228,
+            0,
+            3
+          ],
+          "issueEntry": 17,
+          "issueCredit": 8,
+          "receiptEntry": 17,
+          "receiptCredit": 9
+        },
+        {
+          "u": 1343,
+          "v": 1230,
+          "ticket": [
+            1343,
+            1,
+            3
+          ],
+          "issueEntry": 20,
+          "issueCredit": 11,
+          "receiptEntry": 21,
+          "receiptCredit": 10
+        }
+      ],
+      "B": [
+        {
+          "u": 1012,
+          "v": 1117,
+          "ticket": [
+            1012,
+            2,
+            1
+          ],
+          "issueEntry": 6,
+          "issueCredit": 3,
+          "receiptEntry": 5,
+          "receiptCredit": 3
+        },
+        {
+          "u": 1117,
+          "v": 1224,
+          "ticket": [
+            1117,
+            1,
+            1
+          ],
+          "issueEntry": 8,
+          "issueCredit": 5,
+          "receiptEntry": 8,
+          "receiptCredit": 3
+        },
+        {
+          "u": 1224,
+          "v": 1339,
+          "ticket": [
+            1224,
+            0,
+            2
+          ],
+          "issueEntry": 11,
+          "issueCredit": 5,
+          "receiptEntry": 11,
+          "receiptCredit": 6
+        },
+        {
+          "u": 1339,
+          "v": 1228,
+          "ticket": [
+            1339,
+            0,
+            2
+          ],
+          "issueEntry": 14,
+          "issueCredit": 8,
+          "receiptEntry": 15,
+          "receiptCredit": 7
+        },
+        {
+          "u": 1228,
+          "v": 1343,
+          "ticket": [
+            1228,
+            0,
+            3
+          ],
+          "issueEntry": 17,
+          "issueCredit": 8,
+          "receiptEntry": 17,
+          "receiptCredit": 9
+        },
+        {
+          "u": 1343,
+          "v": 1230,
+          "ticket": [
+            1343,
+            1,
+            3
+          ],
+          "issueEntry": 20,
+          "issueCredit": 11,
+          "receiptEntry": 21,
+          "receiptCredit": 10
+        }
+      ]
+    }
+  },
+  "True": {
+    "initialExtraA": 506,
+    "initialExtraB": 506,
+    "paths": [
+      [
+        824,
+        919,
+        1016,
+        1121,
+        1228
+      ],
+      [
+        1012,
+        1117,
+        1224,
+        1339,
+        1228
+      ]
+    ],
+    "common": [
+      1228,
+      1343,
+      1230,
+      1123
+    ],
+    "intermediate": [
+      {
+        "u": 919,
+        "stage": 1,
+        "sign": 1,
+        "arms": {
+          "A": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1016,
+              826
+            ],
+            "outgoing": [
+              826,
+              824
+            ],
+            "entry": 3,
+            "credit": 2,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "B": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1016,
+              826,
+              824
+            ],
+            "outgoing": [
+              826,
+              824,
+              1016
+            ],
+            "entry": 4,
+            "credit": 3,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          },
+          "full": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1016,
+              826,
+              824
+            ],
+            "outgoing": [
+              826,
+              824,
+              1016
+            ],
+            "entry": 4,
+            "credit": 3,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          }
+        }
+      },
+      {
+        "u": 1016,
+        "stage": 2,
+        "sign": 1,
+        "arms": {
+          "A": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1121,
+              1117
+            ],
+            "outgoing": [
+              919,
+              1117
+            ],
+            "entry": 6,
+            "credit": 2,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "B": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1121,
+              1117,
+              919
+            ],
+            "outgoing": [
+              919,
+              1117,
+              1121
+            ],
+            "entry": 7,
+            "credit": 3,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          },
+          "full": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1121,
+              1117,
+              919
+            ],
+            "outgoing": [
+              919,
+              1117,
+              1121
+            ],
+            "entry": 7,
+            "credit": 3,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          }
+        }
+      },
+      {
+        "u": 1121,
+        "stage": 3,
+        "sign": 1,
+        "arms": {
+          "A": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1228,
+              1018
+            ],
+            "outgoing": [
+              1018,
+              1016
+            ],
+            "entry": 9,
+            "credit": 5,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "B": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1228,
+              1018,
+              1016
+            ],
+            "outgoing": [
+              1018,
+              1016,
+              1228
+            ],
+            "entry": 10,
+            "credit": 6,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          },
+          "full": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1228,
+              1018,
+              1016
+            ],
+            "outgoing": [
+              1018,
+              1016,
+              1228
+            ],
+            "entry": 10,
+            "credit": 6,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          }
+        }
+      },
+      {
+        "u": 1117,
+        "stage": 1,
+        "sign": -1,
+        "arms": {
+          "A": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1224,
+              1016,
+              1012
+            ],
+            "outgoing": [
+              1016,
+              1012,
+              1224
+            ],
+            "entry": 4,
+            "credit": 3,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          },
+          "B": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1224,
+              1016
+            ],
+            "outgoing": [
+              1016,
+              1012
+            ],
+            "entry": 3,
+            "credit": 2,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "full": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1224,
+              1016,
+              1012
+            ],
+            "outgoing": [
+              1016,
+              1012,
+              1224
+            ],
+            "entry": 4,
+            "credit": 3,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          }
+        }
+      },
+      {
+        "u": 1224,
+        "stage": 2,
+        "sign": -1,
+        "arms": {
+          "A": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1339,
+              1335,
+              1117
+            ],
+            "outgoing": [
+              1117,
+              1335,
+              1339
+            ],
+            "entry": 7,
+            "credit": 3,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          },
+          "B": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1339,
+              1335
+            ],
+            "outgoing": [
+              1117,
+              1335
+            ],
+            "entry": 6,
+            "credit": 2,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "full": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1339,
+              1335,
+              1117
+            ],
+            "outgoing": [
+              1117,
+              1335,
+              1339
+            ],
+            "entry": 7,
+            "credit": 3,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          }
+        }
+      },
+      {
+        "u": 1339,
+        "stage": 3,
+        "sign": -1,
+        "arms": {
+          "A": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1456,
+              1228,
+              1224
+            ],
+            "outgoing": [
+              1224,
+              1456,
+              1228
+            ],
+            "entry": 10,
+            "credit": 6,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          },
+          "B": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1456,
+              1228
+            ],
+            "outgoing": [
+              1224,
+              1456
+            ],
+            "entry": 9,
+            "credit": 5,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "full": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1456,
+              1228,
+              1224
+            ],
+            "outgoing": [
+              1224,
+              1456,
+              1228
+            ],
+            "entry": 10,
+            "credit": 6,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          }
+        }
+      }
+    ],
+    "joined": [
+      {
+        "u": 1228,
+        "stage": 4,
+        "arms": {
+          "A": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1343,
+              1339
+            ],
+            "outgoing": [
+              1121,
+              1339
+            ],
+            "entry": 12,
+            "credit": 5,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "B": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1343,
+              1121
+            ],
+            "outgoing": [
+              1121,
+              1339
+            ],
+            "entry": 12,
+            "credit": 5,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "full": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1343,
+              1339,
+              1121
+            ],
+            "outgoing": [
+              1121,
+              1339,
+              1343
+            ],
+            "entry": 13,
+            "credit": 6,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          }
+        }
+      },
+      {
+        "u": 1343,
+        "stage": 5,
+        "arms": {
+          "A": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1460,
+              1230
+            ],
+            "outgoing": [
+              1228,
+              1460
+            ],
+            "entry": 15,
+            "credit": 8,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "B": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1460,
+              1230
+            ],
+            "outgoing": [
+              1228,
+              1460
+            ],
+            "entry": 15,
+            "credit": 8,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "full": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1460,
+              1230,
+              1228
+            ],
+            "outgoing": [
+              1228,
+              1460,
+              1230
+            ],
+            "entry": 16,
+            "credit": 9,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          }
+        }
+      },
+      {
+        "u": 1230,
+        "stage": 6,
+        "arms": {
+          "A": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1345,
+              1123
+            ],
+            "outgoing": [
+              1343,
+              1345
+            ],
+            "entry": 18,
+            "credit": 8,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "B": {
+            "width": 2,
+            "payout": 2,
+            "incoming": [
+              1345,
+              1123
+            ],
+            "outgoing": [
+              1343,
+              1345
+            ],
+            "entry": 18,
+            "credit": 8,
+            "surplusBefore": 2,
+            "surplusAfterPayout": 0
+          },
+          "full": {
+            "width": 3,
+            "payout": 3,
+            "incoming": [
+              1345,
+              1343,
+              1123
+            ],
+            "outgoing": [
+              1343,
+              1345,
+              1123
+            ],
+            "entry": 19,
+            "credit": 9,
+            "surplusBefore": 3,
+            "surplusAfterPayout": 0
+          }
+        }
+      }
+    ],
+    "positiveTickets": {
+      "A": [
+        {
+          "u": 824,
+          "v": 919,
+          "ticket": [
+            824,
+            0,
+            1
+          ],
+          "issueEntry": 6,
+          "issueCredit": 3,
+          "receiptEntry": 7,
+          "receiptCredit": 5
+        },
+        {
+          "u": 919,
+          "v": 1016,
+          "ticket": [
+            919,
+            0,
+            1
+          ],
+          "issueEntry": 8,
+          "issueCredit": 5,
+          "receiptEntry": 10,
+          "receiptCredit": 5
+        },
+        {
+          "u": 1016,
+          "v": 1121,
+          "ticket": [
+            1016,
+            1,
+            2
+          ],
+          "issueEntry": 11,
+          "issueCredit": 5,
+          "receiptEntry": 13,
+          "receiptCredit": 8
+        },
+        {
+          "u": 1121,
+          "v": 1228,
+          "ticket": [
+            1121,
+            0,
+            2
+          ],
+          "issueEntry": 14,
+          "issueCredit": 8,
+          "receiptEntry": 16,
+          "receiptCredit": 8
+        },
+        {
+          "u": 1228,
+          "v": 1343,
+          "ticket": [
+            1228,
+            0,
+            3
+          ],
+          "issueEntry": 17,
+          "issueCredit": 8,
+          "receiptEntry": 19,
+          "receiptCredit": 11
+        },
+        {
+          "u": 1343,
+          "v": 1230,
+          "ticket": [
+            1343,
+            1,
+            3
+          ],
+          "issueEntry": 20,
+          "issueCredit": 11,
+          "receiptEntry": 21,
+          "receiptCredit": 10
+        }
+      ],
+      "B": [
+        {
+          "u": 1012,
+          "v": 1117,
+          "ticket": [
+            1012,
+            2,
+            1
+          ],
+          "issueEntry": 6,
+          "issueCredit": 3,
+          "receiptEntry": 7,
+          "receiptCredit": 5
+        },
+        {
+          "u": 1117,
+          "v": 1224,
+          "ticket": [
+            1117,
+            1,
+            1
+          ],
+          "issueEntry": 8,
+          "issueCredit": 5,
+          "receiptEntry": 10,
+          "receiptCredit": 5
+        },
+        {
+          "u": 1224,
+          "v": 1339,
+          "ticket": [
+            1224,
+            0,
+            2
+          ],
+          "issueEntry": 11,
+          "issueCredit": 5,
+          "receiptEntry": 13,
+          "receiptCredit": 8
+        },
+        {
+          "u": 1339,
+          "v": 1228,
+          "ticket": [
+            1339,
+            0,
+            2
+          ],
+          "issueEntry": 14,
+          "issueCredit": 8,
+          "receiptEntry": 15,
+          "receiptCredit": 7
+        },
+        {
+          "u": 1228,
+          "v": 1343,
+          "ticket": [
+            1228,
+            0,
+            3
+          ],
+          "issueEntry": 17,
+          "issueCredit": 8,
+          "receiptEntry": 19,
+          "receiptCredit": 11
+        },
+        {
+          "u": 1343,
+          "v": 1230,
+          "ticket": [
+            1343,
+            1,
+            3
+          ],
+          "issueEntry": 20,
+          "issueCredit": 11,
+          "receiptEntry": 21,
+          "receiptCredit": 10
+        }
+      ]
+    }
+  },
+  "booksSHA256": "512329a86b6f37f8a654b8a16142872aa98327f9e4a829a19c9bbddb78354fa3"
+}

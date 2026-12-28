@@ -1,0 +1,954 @@
+[
+  {
+    "seed": 1901,
+    "sources": [
+      17,
+      20,
+      31,
+      34
+    ],
+    "localDelays": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "activeMask": 15,
+    "observedSwitchCuts": [
+      {
+        "bit": 0,
+        "site": 17,
+        "localCredit": 93,
+        "localEntry": 189,
+        "enabled": true
+      },
+      {
+        "bit": 1,
+        "site": 20,
+        "localCredit": 77,
+        "localEntry": 157,
+        "enabled": true
+      },
+      {
+        "bit": 2,
+        "site": 31,
+        "localCredit": 78,
+        "localEntry": 159,
+        "enabled": true
+      },
+      {
+        "bit": 3,
+        "site": 34,
+        "localCredit": 53,
+        "localEntry": 109,
+        "enabled": true
+      }
+    ],
+    "mechanicsEntries": 12340,
+    "mechanicsSHA256": "5490afa4186bb988b1bb54507fd842c92ccd18677e4c9431703f0477f044d46f",
+    "twoSubsequentOutletReadings": [
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "addressedSignalLineControl": {
+      "workingIssueAndReceiptPairs": 6081,
+      "collectorIssues": 178,
+      "strictlyOrderedLocalEntries": 12340,
+      "stationsWithRecords": 38
+    },
+    "readings": {
+      "nonSourceReceipts": 5562,
+      "masks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "histogram": {
+        "0": 141,
+        "1": 11,
+        "2": 5,
+        "3": 7,
+        "4": 11,
+        "5": 2,
+        "6": 4,
+        "7": 4,
+        "8": 8,
+        "9": 1,
+        "10": 8,
+        "11": 20,
+        "12": 2,
+        "13": 3,
+        "14": 6,
+        "15": 5329
+      },
+      "witnesses": [
+        {
+          "receiver": 0,
+          "entry": 205,
+          "credit": 100,
+          "mask": 0,
+          "packetMask": 0,
+          "payer": 11,
+          "payerSide": 2,
+          "ticketOrdinal": 34,
+          "payerEntry": 199,
+          "firstReceivedEntriesAndCredits": {}
+        },
+        {
+          "receiver": 0,
+          "entry": 246,
+          "credit": 114,
+          "mask": 1,
+          "packetMask": 1,
+          "payer": 11,
+          "payerSide": 2,
+          "ticketOrdinal": 38,
+          "payerEntry": 224,
+          "firstReceivedEntriesAndCredits": {
+            "0": [
+              246,
+              114
+            ]
+          }
+        },
+        {
+          "receiver": 1,
+          "entry": 210,
+          "credit": 104,
+          "mask": 2,
+          "packetMask": 2,
+          "payer": 2,
+          "payerSide": 2,
+          "ticketOrdinal": 35,
+          "payerEntry": 203,
+          "firstReceivedEntriesAndCredits": {
+            "1": [
+              210,
+              104
+            ]
+          }
+        },
+        {
+          "receiver": 4,
+          "entry": 208,
+          "credit": 103,
+          "mask": 3,
+          "packetMask": 3,
+          "payer": 9,
+          "payerSide": 0,
+          "ticketOrdinal": 34,
+          "payerEntry": 197,
+          "firstReceivedEntriesAndCredits": {
+            "0": [
+              205,
+              102
+            ],
+            "1": [
+              208,
+              103
+            ]
+          }
+        },
+        {
+          "receiver": 10,
+          "entry": 202,
+          "credit": 100,
+          "mask": 4,
+          "packetMask": 4,
+          "payer": 15,
+          "payerSide": 2,
+          "ticketOrdinal": 33,
+          "payerEntry": 193,
+          "firstReceivedEntriesAndCredits": {
+            "2": [
+              202,
+              100
+            ]
+          }
+        },
+        {
+          "receiver": 18,
+          "entry": 200,
+          "credit": 99,
+          "mask": 5,
+          "packetMask": 5,
+          "payer": 31,
+          "payerSide": 2,
+          "ticketOrdinal": 28,
+          "payerEntry": 165,
+          "firstReceivedEntriesAndCredits": {
+            "0": [
+              197,
+              98
+            ],
+            "2": [
+              200,
+              99
+            ]
+          }
+        },
+        {
+          "receiver": 1,
+          "entry": 212,
+          "credit": 105,
+          "mask": 6,
+          "packetMask": 4,
+          "payer": 10,
+          "payerSide": 2,
+          "ticketOrdinal": 35,
+          "payerEntry": 205,
+          "firstReceivedEntriesAndCredits": {
+            "1": [
+              210,
+              104
+            ],
+            "2": [
+              212,
+              105
+            ]
+          }
+        },
+        {
+          "receiver": 16,
+          "entry": 198,
+          "credit": 98,
+          "mask": 7,
+          "packetMask": 7,
+          "payer": 27,
+          "payerSide": 0,
+          "ticketOrdinal": 28,
+          "payerEntry": 165,
+          "firstReceivedEntriesAndCredits": {
+            "0": [
+              198,
+              98
+            ],
+            "1": [
+              198,
+              98
+            ],
+            "2": [
+              198,
+              98
+            ]
+          }
+        },
+        {
+          "receiver": 13,
+          "entry": 192,
+          "credit": 95,
+          "mask": 8,
+          "packetMask": 8,
+          "payer": 14,
+          "payerSide": 0,
+          "ticketOrdinal": 34,
+          "payerEntry": 198,
+          "firstReceivedEntriesAndCredits": {
+            "3": [
+              192,
+              95
+            ]
+          }
+        },
+        {
+          "receiver": 14,
+          "entry": 200,
+          "credit": 99,
+          "mask": 9,
+          "packetMask": 1,
+          "payer": 11,
+          "payerSide": 0,
+          "ticketOrdinal": 38,
+          "payerEntry": 225,
+          "firstReceivedEntriesAndCredits": {
+            "3": [
+              197,
+              98
+            ],
+            "0": [
+              200,
+              99
+            ]
+          }
+        },
+        {
+          "receiver": 2,
+          "entry": 205,
+          "credit": 102,
+          "mask": 10,
+          "packetMask": 8,
+          "payer": 13,
+          "payerSide": 0,
+          "ticketOrdinal": 33,
+          "payerEntry": 193,
+          "firstReceivedEntriesAndCredits": {
+            "1": [
+              202,
+              100
+            ],
+            "3": [
+              205,
+              102
+            ]
+          }
+        },
+        {
+          "receiver": 0,
+          "entry": 251,
+          "credit": 116,
+          "mask": 11,
+          "packetMask": 11,
+          "payer": 11,
+          "payerSide": 2,
+          "ticketOrdinal": 39,
+          "payerEntry": 229,
+          "firstReceivedEntriesAndCredits": {
+            "0": [
+              246,
+              114
+            ],
+            "1": [
+              251,
+              116
+            ],
+            "3": [
+              251,
+              116
+            ]
+          }
+        },
+        {
+          "receiver": 30,
+          "entry": 160,
+          "credit": 79,
+          "mask": 12,
+          "packetMask": 4,
+          "payer": 19,
+          "payerSide": 1,
+          "ticketOrdinal": 33,
+          "payerEntry": 193,
+          "firstReceivedEntriesAndCredits": {
+            "3": [
+              158,
+              78
+            ],
+            "2": [
+              160,
+              79
+            ]
+          }
+        },
+        {
+          "receiver": 26,
+          "entry": 163,
+          "credit": 81,
+          "mask": 13,
+          "packetMask": 12,
+          "payer": 37,
+          "payerSide": 2,
+          "ticketOrdinal": 20,
+          "payerEntry": 113,
+          "firstReceivedEntriesAndCredits": {
+            "0": [
+              162,
+              80
+            ],
+            "2": [
+              162,
+              80
+            ],
+            "3": [
+              163,
+              81
+            ]
+          }
+        },
+        {
+          "receiver": 12,
+          "entry": 199,
+          "credit": 99,
+          "mask": 14,
+          "packetMask": 8,
+          "payer": 23,
+          "payerSide": 2,
+          "ticketOrdinal": 28,
+          "payerEntry": 165,
+          "firstReceivedEntriesAndCredits": {
+            "1": [
+              198,
+              98
+            ],
+            "2": [
+              198,
+              98
+            ],
+            "3": [
+              199,
+              99
+            ]
+          }
+        },
+        {
+          "receiver": 0,
+          "entry": 255,
+          "credit": 117,
+          "mask": 15,
+          "packetMask": 15,
+          "payer": 3,
+          "payerSide": 2,
+          "ticketOrdinal": 39,
+          "payerEntry": 230,
+          "firstReceivedEntriesAndCredits": {
+            "0": [
+              246,
+              114
+            ],
+            "1": [
+              251,
+              116
+            ],
+            "3": [
+              251,
+              116
+            ],
+            "2": [
+              255,
+              117
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1879,
+    "sources": [
+      17,
+      20,
+      31,
+      34
+    ],
+    "localDelays": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "activeMask": 15,
+    "observedSwitchCuts": [
+      {
+        "bit": 0,
+        "site": 17,
+        "localCredit": 92,
+        "localEntry": 187,
+        "enabled": true
+      },
+      {
+        "bit": 1,
+        "site": 20,
+        "localCredit": 76,
+        "localEntry": 155,
+        "enabled": true
+      },
+      {
+        "bit": 2,
+        "site": 31,
+        "localCredit": 75,
+        "localEntry": 153,
+        "enabled": true
+      },
+      {
+        "bit": 3,
+        "site": 34,
+        "localCredit": 54,
+        "localEntry": 111,
+        "enabled": true
+      }
+    ],
+    "mechanicsEntries": 12300,
+    "mechanicsSHA256": "e7407136b182315f7b1cede1be0c66eb6efd6751ee3c937b23b43e3e495a69ae",
+    "twoSubsequentOutletReadings": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "addressedSignalLineControl": {
+      "workingIssueAndReceiptPairs": 6061,
+      "collectorIssues": 178,
+      "strictlyOrderedLocalEntries": 12300,
+      "stationsWithRecords": 38
+    },
+    "readings": {
+      "nonSourceReceipts": 5541,
+      "masks": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        15
+      ],
+      "histogram": {
+        "0": 69,
+        "1": 5,
+        "2": 6,
+        "4": 31,
+        "5": 10,
+        "6": 10,
+        "7": 71,
+        "15": 5339
+      },
+      "witnesses": [
+        {
+          "receiver": 0,
+          "entry": 209,
+          "credit": 102,
+          "mask": 0,
+          "packetMask": 0,
+          "payer": 5,
+          "payerSide": 0,
+          "ticketOrdinal": 35,
+          "payerEntry": 203,
+          "firstReceivedEntriesAndCredits": {}
+        },
+        {
+          "receiver": 4,
+          "entry": 196,
+          "credit": 97,
+          "mask": 1,
+          "packetMask": 1,
+          "payer": 17,
+          "payerSide": 2,
+          "ticketOrdinal": 32,
+          "payerEntry": 189,
+          "firstReceivedEntriesAndCredits": {
+            "0": [
+              196,
+              97
+            ]
+          }
+        },
+        {
+          "receiver": 1,
+          "entry": 202,
+          "credit": 100,
+          "mask": 2,
+          "packetMask": 2,
+          "payer": 2,
+          "payerSide": 2,
+          "ticketOrdinal": 34,
+          "payerEntry": 199,
+          "firstReceivedEntriesAndCredits": {
+            "1": [
+              202,
+              100
+            ]
+          }
+        },
+        {
+          "receiver": 0,
+          "entry": 233,
+          "credit": 108,
+          "mask": 4,
+          "packetMask": 4,
+          "payer": 3,
+          "payerSide": 2,
+          "ticketOrdinal": 36,
+          "payerEntry": 214,
+          "firstReceivedEntriesAndCredits": {
+            "2": [
+              233,
+              108
+            ]
+          }
+        },
+        {
+          "receiver": 0,
+          "entry": 235,
+          "credit": 110,
+          "mask": 5,
+          "packetMask": 1,
+          "payer": 11,
+          "payerSide": 2,
+          "ticketOrdinal": 37,
+          "payerEntry": 218,
+          "firstReceivedEntriesAndCredits": {
+            "2": [
+              233,
+              108
+            ],
+            "0": [
+              235,
+              110
+            ]
+          }
+        },
+        {
+          "receiver": 1,
+          "entry": 204,
+          "credit": 101,
+          "mask": 6,
+          "packetMask": 6,
+          "payer": 10,
+          "payerSide": 2,
+          "ticketOrdinal": 34,
+          "payerEntry": 201,
+          "firstReceivedEntriesAndCredits": {
+            "1": [
+              202,
+              100
+            ],
+            "2": [
+              204,
+              101
+            ]
+          }
+        },
+        {
+          "receiver": 0,
+          "entry": 239,
+          "credit": 111,
+          "mask": 7,
+          "packetMask": 7,
+          "payer": 3,
+          "payerSide": 2,
+          "ticketOrdinal": 37,
+          "payerEntry": 219,
+          "firstReceivedEntriesAndCredits": {
+            "2": [
+              233,
+              108
+            ],
+            "0": [
+              235,
+              110
+            ],
+            "1": [
+              239,
+              111
+            ]
+          }
+        },
+        {
+          "receiver": 0,
+          "entry": 248,
+          "credit": 114,
+          "mask": 15,
+          "packetMask": 15,
+          "payer": 3,
+          "payerSide": 2,
+          "ticketOrdinal": 38,
+          "payerEntry": 225,
+          "firstReceivedEntriesAndCredits": {
+            "2": [
+              233,
+              108
+            ],
+            "0": [
+              235,
+              110
+            ],
+            "1": [
+              239,
+              111
+            ],
+            "3": [
+              248,
+              114
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "seed": 1901,
+    "sources": [
+      17,
+      20,
+      31,
+      34
+    ],
+    "localDelays": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "activeMask": 7,
+    "observedSwitchCuts": [
+      {
+        "bit": 0,
+        "site": 17,
+        "localCredit": 93,
+        "localEntry": 189,
+        "enabled": true
+      },
+      {
+        "bit": 1,
+        "site": 20,
+        "localCredit": 77,
+        "localEntry": 157,
+        "enabled": true
+      },
+      {
+        "bit": 2,
+        "site": 31,
+        "localCredit": 78,
+        "localEntry": 159,
+        "enabled": true
+      },
+      {
+        "bit": 3,
+        "site": 34,
+        "localCredit": 53,
+        "localEntry": 109,
+        "enabled": false
+      }
+    ],
+    "mechanicsEntries": 12340,
+    "mechanicsSHA256": "5490afa4186bb988b1bb54507fd842c92ccd18677e4c9431703f0477f044d46f",
+    "twoSubsequentOutletReadings": [
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    ],
+    "addressedSignalLineControl": {
+      "workingIssueAndReceiptPairs": 6081,
+      "collectorIssues": 178,
+      "strictlyOrderedLocalEntries": 12340,
+      "stationsWithRecords": 38
+    },
+    "readings": {
+      "nonSourceReceipts": 5562,
+      "masks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "histogram": {
+        "0": 149,
+        "1": 12,
+        "2": 13,
+        "3": 27,
+        "4": 13,
+        "5": 5,
+        "6": 10,
+        "7": 5333
+      },
+      "witnesses": [
+        {
+          "receiver": 0,
+          "entry": 205,
+          "credit": 100,
+          "mask": 0,
+          "packetMask": 0,
+          "payer": 11,
+          "payerSide": 2,
+          "ticketOrdinal": 34,
+          "payerEntry": 199,
+          "firstReceivedEntriesAndCredits": {}
+        },
+        {
+          "receiver": 0,
+          "entry": 246,
+          "credit": 114,
+          "mask": 1,
+          "packetMask": 1,
+          "payer": 11,
+          "payerSide": 2,
+          "ticketOrdinal": 38,
+          "payerEntry": 224,
+          "firstReceivedEntriesAndCredits": {
+            "0": [
+              246,
+              114
+            ]
+          }
+        },
+        {
+          "receiver": 1,
+          "entry": 210,
+          "credit": 104,
+          "mask": 2,
+          "packetMask": 2,
+          "payer": 2,
+          "payerSide": 2,
+          "ticketOrdinal": 35,
+          "payerEntry": 203,
+          "firstReceivedEntriesAndCredits": {
+            "1": [
+              210,
+              104
+            ]
+          }
+        },
+        {
+          "receiver": 0,
+          "entry": 251,
+          "credit": 116,
+          "mask": 3,
+          "packetMask": 3,
+          "payer": 11,
+          "payerSide": 2,
+          "ticketOrdinal": 39,
+          "payerEntry": 229,
+          "firstReceivedEntriesAndCredits": {
+            "0": [
+              246,
+              114
+            ],
+            "1": [
+              251,
+              116
+            ]
+          }
+        },
+        {
+          "receiver": 10,
+          "entry": 202,
+          "credit": 100,
+          "mask": 4,
+          "packetMask": 4,
+          "payer": 15,
+          "payerSide": 2,
+          "ticketOrdinal": 33,
+          "payerEntry": 193,
+          "firstReceivedEntriesAndCredits": {
+            "2": [
+              202,
+              100
+            ]
+          }
+        },
+        {
+          "receiver": 18,
+          "entry": 200,
+          "credit": 99,
+          "mask": 5,
+          "packetMask": 5,
+          "payer": 31,
+          "payerSide": 2,
+          "ticketOrdinal": 28,
+          "payerEntry": 165,
+          "firstReceivedEntriesAndCredits": {
+            "0": [
+              197,
+              98
+            ],
+            "2": [
+              200,
+              99
+            ]
+          }
+        },
+        {
+          "receiver": 1,
+          "entry": 212,
+          "credit": 105,
+          "mask": 6,
+          "packetMask": 4,
+          "payer": 10,
+          "payerSide": 2,
+          "ticketOrdinal": 35,
+          "payerEntry": 205,
+          "firstReceivedEntriesAndCredits": {
+            "1": [
+              210,
+              104
+            ],
+            "2": [
+              212,
+              105
+            ]
+          }
+        },
+        {
+          "receiver": 0,
+          "entry": 255,
+          "credit": 117,
+          "mask": 7,
+          "packetMask": 7,
+          "payer": 3,
+          "payerSide": 2,
+          "ticketOrdinal": 39,
+          "payerEntry": 230,
+          "firstReceivedEntriesAndCredits": {
+            "0": [
+              246,
+              114
+            ],
+            "1": [
+              251,
+              116
+            ],
+            "2": [
+              255,
+              117
+            ]
+          }
+        }
+      ]
+    }
+  }
+]

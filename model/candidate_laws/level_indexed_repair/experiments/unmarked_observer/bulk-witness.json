@@ -1,0 +1,118 @@
+[
+  {
+    "preparation": [
+      1901,
+      100,
+      0
+    ],
+    "sourceOpeningCredit": 258,
+    "openingLocalEntry": 619,
+    "incomingInFirst154": 55,
+    "signedLocalReading": {
+      "owner": [
+        "0",
+        0
+      ],
+      "version": 774,
+      "previous": 773,
+      "kind": "credit",
+      "peer": [
+        "5",
+        1
+      ],
+      "gateway": 1,
+      "clock": {
+        "credit": 314,
+        "laps": 104,
+        "sector": 2
+      },
+      "packetLabels": 31,
+      "contact": [
+        [
+          "5",
+          1
+        ],
+        2,
+        105
+      ],
+      "latestForeignCredit": 311,
+      "peerFirstGateway": 1
+    },
+    "sourceCreditBeforeDecisive": 313,
+    "actualHeld": [
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "preparation": [
+      1901,
+      118,
+      4
+    ],
+    "sourceOpeningCredit": 291,
+    "openingLocalEntry": 703,
+    "incomingInFirst154": 55,
+    "signedLocalReading": {
+      "owner": [
+        "0",
+        0
+      ],
+      "version": 858,
+      "previous": 857,
+      "kind": "debit",
+      "peer": [
+        "5",
+        1
+      ],
+      "gateway": 1,
+      "clock": {
+        "credit": 346,
+        "laps": 115,
+        "sector": 1
+      },
+      "packetLabels": 31,
+      "contact": [
+        [
+          "0",
+          0
+        ],
+        1,
+        171
+      ]
+    },
+    "sourceCreditBeforeDecisive": 346,
+    "actualHeld": [
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    ]
+  }
+]

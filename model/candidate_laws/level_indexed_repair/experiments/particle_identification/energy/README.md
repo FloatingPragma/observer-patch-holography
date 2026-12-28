@@ -1,0 +1,16 @@
+# What moves in a free encounter, and what does the energy meter weigh?
+
+**Two freely released units alter each other’s motion on a prepared complete Level 202 sphere.** The target finishes two labelled positions clockwise or anticlockwise from its solo exit, depending on where the second unit enters. The incident unit takes the target’s solo exit. Matched records identify both throughout the encounters. A second guide carrying the same extra funding leaves the target on its original path. Two independent detectors also record the redirected beam arriving before a pilot that arrived ahead of the solo beam. [Passive recoil and clocks](recoil/README.md)
+
+Separate experiments on the **bounded Level 202 patch** physically admit a freely released unit, or its captured occupation, into a receiving instrument. These experiments identify which readings the flight supplied and which the instrument produced.
+
+| Observer comparison | What the records establish |
+| --- | --- |
+| Two free sources traverse one passive guide or separate guides | The two terminal positions exchange only on the coupled guide. Serial release restores each source’s solo exit despite identical final guides and an identical subsequent test. A common receiver distinguishes the two incoming doors. [Passive recoil](recoil/README.md) |
+| One unit reaches an initially vacant station directly or after an extra return | A later standard interrogation yields one payment to the meter, versus zero on a blank. A native tag acquired in flight reaches the meter. Its measured phase at fixed settings agrees across the two unmarked flight lengths. Altering the meter’s own dwell changes that phase by 0.121104 radians in magnitude. [Flight to detector](flight/README.md) |
+| Equal-length flights enter the same capture on different sides | A paid report of the incoming door drives both radial counters. At a previously unused grating magnitude of 56, both currents lie inside the ranges predicted from earlier data. Reversing the wiring reverses the signals, and fixing the report erases their directional contrast. [Two spatial counters](flight/direction/README.md) |
+| Four-unit dwell on a calibrated bound p-mode | Two observers distinguish one, two and three supplied, populated energy-branch preparations that had agreed on 28 earlier recoil words. [Mounted spectrum control](dwell/README.md) |
+
+The free recoil observations can constrain a mass comparison **conditionally**. With common total incident momentum, equal integrated guide impulse and independently calibrated distinct terminal proper velocities, the observed exchange forces equal inertial coefficients for the two free preparations. The same stopped-guide readings and outward tickets close particular guide-response calibrations. A history-dependent impulse, the physical velocity calibration and the incident momentum standard remain open. The measurements establish neither a rest mass for either release nor its identity as an electron or photon.
+
+From this directory, run `python3 -I -S -B verify.py` to check the paid records with the Python standard library. Run `python3 -B verify.py --native` to reacquire the experiments with NumPy, SciPy and the candidate’s native service. [Independent verification entry point](verify.py)

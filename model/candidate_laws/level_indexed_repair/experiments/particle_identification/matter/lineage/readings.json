@@ -1,0 +1,323 @@
+{
+  "archiveSHA256": "2ffb3301cf75efeee483555149d152eccaa8535fc0326463eeb0c6cad3dfd6b6",
+  "comparisons": [
+    {
+      "arms": [
+        "original-51",
+        "original-103"
+      ],
+      "endpoint": 2683,
+      "endpointWords": "fcf8",
+      "endRows": [
+        [
+          900,
+          449,
+          "receipt",
+          2520,
+          31,
+          null
+        ],
+        [
+          901,
+          449,
+          "issue",
+          6452,
+          31,
+          151
+        ]
+      ],
+      "possibleFunding": [
+        {
+          "grants": [
+            49,
+            51
+          ],
+          "assignments": [
+            [
+              [
+                6316,
+                0,
+                38
+              ],
+              [
+                2683,
+                0,
+                151
+              ]
+            ]
+          ],
+          "endGrantSites": [
+            51
+          ]
+        },
+        {
+          "grants": [
+            49,
+            103
+          ],
+          "assignments": [
+            [
+              [
+                2683,
+                0,
+                151
+              ],
+              [
+                6316,
+                0,
+                38
+              ]
+            ]
+          ],
+          "endGrantSites": [
+            49
+          ]
+        }
+      ],
+      "changes": 15,
+      "identicalRadius": 25,
+      "identicalStations": 820,
+      "nearestChanges": {
+        "109": {
+          "entry": 3814,
+          "a": "fd",
+          "b": "fc"
+        }
+      },
+      "nearestDifferentAdmission": 30
+    },
+    {
+      "arms": [
+        "reference-shut",
+        "original-51"
+      ],
+      "endpoint": 2683,
+      "endpointWords": "fcf8",
+      "endRows": [
+        [
+          900,
+          449,
+          "receipt",
+          2520,
+          31,
+          null
+        ],
+        [
+          901,
+          449,
+          "issue",
+          6452,
+          31,
+          151
+        ]
+      ],
+      "possibleFunding": [
+        {
+          "grants": [
+            49,
+            72
+          ],
+          "assignments": [
+            [
+              [
+                2683,
+                0,
+                151
+              ],
+              [
+                6316,
+                0,
+                38
+              ]
+            ]
+          ],
+          "endGrantSites": [
+            49
+          ]
+        },
+        {
+          "grants": [
+            49,
+            51
+          ],
+          "assignments": [
+            [
+              [
+                6316,
+                0,
+                38
+              ],
+              [
+                2683,
+                0,
+                151
+              ]
+            ]
+          ],
+          "endGrantSites": [
+            51
+          ]
+        }
+      ],
+      "changes": 6,
+      "identicalRadius": 28,
+      "identicalStations": 960,
+      "nearestChanges": {
+        "136": {
+          "entry": 3400,
+          "a": "fd",
+          "b": "fb"
+        }
+      },
+      "nearestDifferentAdmission": 31
+    },
+    {
+      "arms": [
+        "reference-51",
+        "reference-103"
+      ],
+      "endpoint": 330,
+      "endpointWords": "fcf9fbfa",
+      "endRows": [
+        [
+          1420,
+          709,
+          "receipt",
+          275,
+          31,
+          null
+        ],
+        [
+          1421,
+          709,
+          "issue",
+          275,
+          31,
+          238
+        ],
+        [
+          1422,
+          710,
+          "receipt",
+          391,
+          31,
+          null
+        ],
+        [
+          1423,
+          710,
+          "issue",
+          6452,
+          31,
+          238
+        ]
+      ],
+      "possibleFunding": [
+        {
+          "grants": [
+            49,
+            72,
+            51
+          ],
+          "assignments": [
+            [
+              [
+                6316,
+                0,
+                38
+              ],
+              [
+                330,
+                2,
+                238
+              ],
+              [
+                2683,
+                0,
+                151
+              ]
+            ],
+            [
+              [
+                6316,
+                0,
+                38
+              ],
+              [
+                2683,
+                0,
+                151
+              ],
+              [
+                330,
+                2,
+                238
+              ]
+            ]
+          ],
+          "endGrantSites": [
+            51,
+            72
+          ]
+        },
+        {
+          "grants": [
+            49,
+            72,
+            103
+          ],
+          "assignments": [
+            [
+              [
+                2683,
+                0,
+                151
+              ],
+              [
+                330,
+                2,
+                238
+              ],
+              [
+                6316,
+                0,
+                38
+              ]
+            ],
+            [
+              [
+                6316,
+                0,
+                38
+              ],
+              [
+                330,
+                2,
+                238
+              ],
+              [
+                2683,
+                0,
+                151
+              ]
+            ]
+          ],
+          "endGrantSites": [
+            72
+          ]
+        }
+      ],
+      "changes": 15,
+      "identicalRadius": 3,
+      "identicalStations": 14,
+      "nearestChanges": {
+        "324": {
+          "entry": 3184,
+          "a": "fb",
+          "b": "fc"
+        }
+      },
+      "nearestDifferentAdmission": 5
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "fronts": [
+    {
+      "depth": 1,
+      "target": 2038,
+      "entry": 5,
+      "credit": 2,
+      "shortagePayer": 2037,
+      "filledPayer": 2035,
+      "shortageReport": {
+        "entry": 9,
+        "credit": 4,
+        "receipt": true,
+        "peer": 2035,
+        "mask": 1
+      },
+      "filledReport": {
+        "entry": 5,
+        "credit": 2,
+        "receipt": true,
+        "peer": 2035,
+        "mask": 1
+      }
+    },
+    {
+      "depth": 2,
+      "target": 2037,
+      "entry": 8,
+      "credit": 5,
+      "shortagePayer": 2042,
+      "filledPayer": 2038,
+      "shortageReport": {
+        "entry": 12,
+        "credit": 7,
+        "receipt": true,
+        "peer": 2038,
+        "mask": 1
+      },
+      "filledReport": {
+        "entry": 8,
+        "credit": 5,
+        "receipt": true,
+        "peer": 2038,
+        "mask": 1
+      }
+    },
+    {
+      "depth": 3,
+      "target": 1938,
+      "entry": 11,
+      "credit": 5,
+      "shortagePayer": 1949,
+      "filledPayer": 1943,
+      "shortageReport": {
+        "entry": 15,
+        "credit": 7,
+        "receipt": true,
+        "peer": 1943,
+        "mask": 1
+      },
+      "filledReport": {
+        "entry": 11,
+        "credit": 5,
+        "receipt": true,
+        "peer": 1943,
+        "mask": 1
+      }
+    },
+    {
+      "depth": 4,
+      "target": 2011,
+      "entry": 13,
+      "credit": 7,
+      "shortagePayer": 2004,
+      "filledPayer": 1994,
+      "shortageReport": {
+        "entry": 17,
+        "credit": 9,
+        "receipt": true,
+        "peer": 1994,
+        "mask": 1
+      },
+      "filledReport": {
+        "entry": 13,
+        "credit": 7,
+        "receipt": true,
+        "peer": 1994,
+        "mask": 1
+      }
+    },
+    {
+      "depth": 5,
+      "target": 1592,
+      "entry": 17,
+      "credit": 8,
+      "shortagePayer": 1599,
+      "filledPayer": 1581,
+      "shortageReport": {
+        "entry": 21,
+        "credit": 10,
+        "receipt": true,
+        "peer": 1581,
+        "mask": 1
+      },
+      "filledReport": {
+        "entry": 17,
+        "credit": 8,
+        "receipt": true,
+        "peer": 1581,
+        "mask": 1
+      }
+    }
+  ],
+  "roundTrip": [
+    {
+      "reading": {
+        "entry": 12,
+        "credit": 7,
+        "receipt": true,
+        "peer": 2044,
+        "mask": 0
+      },
+      "reply": {
+        "entry": 16,
+        "credit": 9,
+        "receipt": true,
+        "peer": 2038,
+        "mask": 2
+      }
+    },
+    {
+      "reading": {
+        "entry": 12,
+        "credit": 7,
+        "receipt": true,
+        "peer": 2038,
+        "mask": 2
+      },
+      "reply": {
+        "entry": 12,
+        "credit": 7,
+        "receipt": true,
+        "peer": 2038,
+        "mask": 2
+      }
+    }
+  ],
+  "aperture": {
+    "rails": [
+      [
+        2035,
+        2044,
+        2021,
+        1930
+      ],
+      [
+        2035,
+        1940,
+        1947,
+        1930
+      ]
+    ],
+    "atThroat": [
+      {
+        "entry": 11,
+        "credit": 5,
+        "receipt": true,
+        "peer": 1947,
+        "mask": 1
+      },
+      {
+        "entry": 11,
+        "credit": 5,
+        "receipt": true,
+        "peer": 2021,
+        "mask": 1
+      }
+    ],
+    "downstreamHead": {
+      "entry": 14,
+      "credit": 8,
+      "receipt": true,
+      "peer": 1932,
+      "mask": 0
+    },
+    "nextRailRead": [
+      {
+        "entry": 17,
+        "credit": 9,
+        "receipt": true,
+        "peer": 1928,
+        "mask": 0
+      },
+      {
+        "entry": 17,
+        "credit": 9,
+        "receipt": true,
+        "peer": 1928,
+        "mask": 1
+      }
+    ],
+    "downstreamAnalyzer": {
+      "entry": 18,
+      "credit": 10,
+      "receipt": true,
+      "peer": 1930,
+      "mask": 2
+    }
+  }
+}

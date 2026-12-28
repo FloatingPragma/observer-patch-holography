@@ -1,0 +1,40 @@
+[
+  {
+    "plan": [
+      0,
+      0,
+      1,
+      8
+    ],
+    "spatialCoordinates": 2,
+    "actualFundingPath": {
+      "issues": 10,
+      "verifiedFutureTimelikeLegs": 18,
+      "minimumSquaredInterval": 25
+    },
+    "causalCurrent": {
+      "issues": 21,
+      "verifiedFutureTimelikeLegs": 40,
+      "minimumSquaredInterval": 100
+    }
+  },
+  {
+    "plan": [
+      0,
+      1,
+      1,
+      8
+    ],
+    "spatialCoordinates": 3,
+    "actualFundingPath": {
+      "issues": 18,
+      "verifiedFutureTimelikeLegs": 34,
+      "minimumSquaredInterval": 324
+    },
+    "causalCurrent": {
+      "issues": 11,
+      "verifiedFutureTimelikeLegs": 20,
+      "minimumSquaredInterval": 9601
+    }
+  }
+]

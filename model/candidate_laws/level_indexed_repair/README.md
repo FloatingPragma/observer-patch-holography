@@ -1,6 +1,8 @@
 # Level-indexed repair
 
-Level-indexed repair v0.1 is the reference repair law in RER. A station with more than one unit pays a neighbour through its next door and passes along the records it holds. The payer records the issue. The neighbour records the receipt, advances its own clock and can pass the information on. Their two entries identify the same payment. The local rule applies at every sphere level. [Specification and worked exchange](SPEC.md) · [Pseudocode, memory layout and concrete examples](DETAILS.md)
+Level-indexed repair v0.1 is the official OPH reference law. A station with more than one unit pays a neighbour through its next door and passes along the records it holds. The payer records the issue. The neighbour records the receipt, advances its own clock and can pass the information on. Their two entries identify the same payment. The local rule applies at every sphere level. [Specification and worked exchange](SPEC.md) · [Pseudocode, memory layout and concrete examples](DETAILS.md)
+
+The [executable-observer paper](../../../paper/executable_observer_construction.tex) studies the reference law’s repair, settlement and observer records. The [particle register](experiments/particle_identification/README.md) records which species its observers can distinguish. [Repair laws in RER](../README.md)
 
 ## Settle a screen
 
@@ -24,12 +26,18 @@ From this candidate directory, run `python3 -B verify.py` for the core checks. U
 | --- | --- |
 | [Two observers and one original](experiments/order/ack_readout/README.md) | Identify the payment that lets Ada acknowledge a page Bea received, and check which clock reading changes when a sender’s priority changes. |
 | [Bounded Level 202 observer trials](observer_trials/README.md) | Observer 0 receives the separate signal at credit 1954 and the original probe at 1955. In later continuations the two endpoints distinguish the source by the direction of 76 or 51 of 128 payments. |
-| [Paired clock readings](experiments/paired_ticks/README.md) | Two stations distinguish journeys with the same local exchanges. The twelve enrolled clocks require a relative Lorentz factor above 43 in a flat 3+1 chart if each keeps a steady rate. |
+| [Particle identification on Level 202](experiments/particle_identification/README.md) | Follow a moving shortage, distinguish occupation from exchange, and test whether three measured spatial responses can explain the charged-lepton masses. The outlet audit traces station 21’s three exits to their exposures. |
 | [Whole-sphere recoil](experiments/recoil/README.md) | Change the incoming direction at a station while the subsequent probe follows the same route. Test which momentum assignments those paired records exclude. |
+| [Paired clock readings](experiments/paired_ticks/README.md) | Two stations distinguish journeys with the same local exchanges. The twelve enrolled clocks require a relative Lorentz factor above 43 in a flat 3+1 chart if each keeps a steady rate. |
 | [Incident-port memory](experiments/port_memory/README.md) | All nine combinations of incident and ready door occur at Ada. Two candidate phase responses reproduce them and disagree on a coherent measurement. |
 | [A downstream detector](experiments/downstream/README.md) | Read the report that reaches a second station. Compare a funded receiver with a withheld grant and with preparations of equal parked parity. |
 | [Regional entropy and area](experiments/regional_entropy/README.md) | Two bystanders read the same four paid messages. Changing the question changes the entropy slope, giving an independent area measurement a sign to test. |
+| [Forecasting from one observer’s unfinished pulse](experiments/unmarked_observer/README.md) | The first 155 paid/received entries tell 0 which outlet counts will follow on the enrolled preparations. Two observers can achieve the same forecast at the smaller dose. |
 | [Which geometry can house four moving units?](experiments/four_body_field/README.md) | Three units suffice to distinguish a line from a plane by recorded order. Four-unit histories admit clocked 3+1 charts and a local prediction of every occupied door. |
+| [Which particle paid the extra count?](experiments/collective_current/README.md) | Follow two distinct routes in one exposure. At 8, a switch set after the original leaves reaches the extra collector. A bounded Level 202 flight separates the routes across 1,554 additional payments. |
+| [A switched midpoint detector](experiments/sequential_response/README.md) | Station 2 recovers the middle sign of four flights. Read the endpoint with the meter off, on and complemented, then change its funding. |
+| [Two independent energy and flow readings](experiments/energy_closure/README.md) | Two earlier work readings forecast the reversal of radial flow on a mounted charged mode. The held work distinguishes it from an additive free-momentum mixture. |
+| [How many source fronts does a receiver see?](experiments/third_direction/README.md) | Sixteen four-source combinations give a conditional dimension test. Addressed relays on a line reproduce every entry when direct detection is relaxed. |
 | [OpenWave comparisons](openwave/README.md) | Follow all 31 measurements back to their premises. Replay the free-flight, charge, optical and collection controls used in the assessment. |
 
-The [candidate scorecard](SCORECARD.md) connects each OPH requirement to records, supplied apparatus and remaining premises. The [public data release](https://floatingpragma.ai/experiments/) holds the settled runs cited in the papers. Its identifier is `20261227-lir-v1`. The follow-up trials here identify their own openings and comparison data.
+The [candidate scorecard](SCORECARD.md#openwave-standing) grades all 31 OpenWave measurements locally and connects each OPH requirement to observer records, apparatus and remaining premises. The [public data release](https://floatingpragma.ai/experiments/) holds the settled runs cited in the papers. Its identifier is `20261227-lir-v1`. The follow-up trials here identify their own openings and comparison data.

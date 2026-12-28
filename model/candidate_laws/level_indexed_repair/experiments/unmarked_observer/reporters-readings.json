@@ -1,0 +1,838 @@
+{
+  "selection1879": {
+    "preparations": 972,
+    "successors": {
+      "minimumSingleConflicts": 97,
+      "closestSingle": 0,
+      "workingPairs": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          30
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          5,
+          23
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          16,
+          18
+        ]
+      ]
+    },
+    "forecasts": {
+      "minimumSingleConflicts": 85,
+      "closestSingle": 0,
+      "workingPairs": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          30
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          5,
+          23
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          16,
+          18
+        ]
+      ]
+    },
+    "controls": []
+  },
+  "held1901": {
+    "preparations": 972,
+    "successors": {
+      "minimumSingleConflicts": 93,
+      "closestSingle": 0,
+      "workingPairs": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          8,
+          11
+        ]
+      ]
+    },
+    "forecasts": {
+      "minimumSingleConflicts": 85,
+      "closestSingle": 0,
+      "workingPairs": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          8,
+          11
+        ]
+      ]
+    },
+    "controls": [
+      {
+        "roster": [
+          0,
+          7
+        ],
+        "orderedPrefixAliases": 1,
+        "differentForecasts": 1,
+        "witness": {
+          "trueId": [
+            1901,
+            133,
+            5
+          ],
+          "alternativeId": [
+            1901,
+            13,
+            0
+          ],
+          "reporters": [
+            {
+              "station": 0,
+              "firstEntries": 70,
+              "secondEntries": 70,
+              "firstCredits": 27,
+              "secondCredits": 27,
+              "positivePrefix": "01020003040501020001020001020003040501020001020003040501020001020003040501020001040502000301050204000301050204000301050204000301050204000301"
+            },
+            {
+              "station": 7,
+              "firstEntries": 26,
+              "secondEntries": 28,
+              "firstCredits": 13,
+              "secondCredits": 14,
+              "positivePrefix": "0401040203000401050203000401050203000401050203000401"
+            }
+          ],
+          "forecasts": [
+            [
+              [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                0,
+                1,
+                1
+              ],
+              [
+                1,
+                0,
+                1,
+                0,
+                1,
+                1
+              ]
+            ]
+          ],
+          "sameSuccessor": false
+        }
+      }
+    ]
+  },
+  "combined": {
+    "preparations": 1944,
+    "successors": {
+      "minimumSingleConflicts": 190,
+      "closestSingle": 0,
+      "workingPairs": [
+        [
+          0,
+          17
+        ],
+        [
+          3,
+          8
+        ]
+      ]
+    },
+    "forecasts": {
+      "minimumSingleConflicts": 170,
+      "closestSingle": 0,
+      "workingPairs": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          3,
+          8
+        ]
+      ]
+    },
+    "controls": [
+      {
+        "roster": [
+          0,
+          7
+        ],
+        "orderedPrefixAliases": 1,
+        "differentForecasts": 1,
+        "witness": {
+          "trueId": [
+            1901,
+            133,
+            5
+          ],
+          "alternativeId": [
+            1901,
+            13,
+            0
+          ],
+          "reporters": [
+            {
+              "station": 0,
+              "firstEntries": 70,
+              "secondEntries": 70,
+              "firstCredits": 27,
+              "secondCredits": 27,
+              "positivePrefix": "01020003040501020001020001020003040501020001020003040501020001020003040501020001040502000301050204000301050204000301050204000301050204000301"
+            },
+            {
+              "station": 7,
+              "firstEntries": 26,
+              "secondEntries": 28,
+              "firstCredits": 13,
+              "secondCredits": 14,
+              "positivePrefix": "0401040203000401050203000401050203000401050203000401"
+            }
+          ],
+          "forecasts": [
+            [
+              [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                0,
+                1,
+                1
+              ],
+              [
+                1,
+                0,
+                1,
+                0,
+                1,
+                1
+              ]
+            ]
+          ],
+          "sameSuccessor": false
+        }
+      },
+      {
+        "roster": [
+          0,
+          9
+        ],
+        "orderedPrefixAliases": 2,
+        "differentForecasts": 0,
+        "witness": {
+          "trueId": [
+            1879,
+            160,
+            3
+          ],
+          "alternativeId": [
+            1879,
+            160,
+            4
+          ],
+          "reporters": [
+            {
+              "station": 0,
+              "firstEntries": 60,
+              "secondEntries": 60,
+              "firstCredits": 22,
+              "secondCredits": 22,
+              "positivePrefix": "020001020001040502000103020001040502000103020001040502000103020001040502000103020405000103050200040103020400050103020400"
+            },
+            {
+              "station": 9,
+              "firstEntries": 26,
+              "secondEntries": 26,
+              "firstCredits": 13,
+              "secondCredits": 13,
+              "positivePrefix": "0402040003010502040003010502040003010402050003010402"
+            }
+          ],
+          "forecasts": [
+            [
+              [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1
+              ]
+            ]
+          ],
+          "sameSuccessor": false
+        }
+      },
+      {
+        "roster": [
+          0
+        ],
+        "orderedPrefixAliases": 190,
+        "differentForecasts": 170,
+        "witness": {
+          "trueId": [
+            1879,
+            16,
+            0
+          ],
+          "alternativeId": [
+            1879,
+            46,
+            2
+          ],
+          "reporters": [
+            {
+              "station": 0,
+              "firstEntries": 62,
+              "secondEntries": 62,
+              "firstCredits": 23,
+              "secondCredits": 23,
+              "positivePrefix": "0200010200010405020001030200010405020001030200010405020001030200010405020001030204050001030502000401030204000501030204000501"
+            }
+          ],
+          "forecasts": [
+            [
+              [
+                1,
+                1,
+                1,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1
+              ]
+            ]
+          ],
+          "sameSuccessor": false
+        }
+      },
+      {
+        "roster": [
+          0,
+          3,
+          5,
+          11
+        ],
+        "orderedPrefixAliases": 2,
+        "differentForecasts": 2,
+        "witness": {
+          "trueId": [
+            1879,
+            115,
+            3
+          ],
+          "alternativeId": [
+            1879,
+            115,
+            4
+          ],
+          "reporters": [
+            {
+              "station": 0,
+              "firstEntries": 66,
+              "secondEntries": 66,
+              "firstCredits": 25,
+              "secondCredits": 25,
+              "positivePrefix": "020001050200010200010304020001040502000103050200010402000103020001040502000104050200030103020405000103020400050103020400050103020400"
+            },
+            {
+              "station": 3,
+              "firstEntries": 52,
+              "secondEntries": 52,
+              "firstCredits": 26,
+              "secondCredits": 26,
+              "positivePrefix": "03000301030502000301030203000304010203000301030502000401050203000401050203000401050203000401050203000401"
+            },
+            {
+              "station": 5,
+              "firstEntries": 54,
+              "secondEntries": 54,
+              "firstCredits": 27,
+              "secondCredits": 27,
+              "positivePrefix": "030103020304050001020300030103040502000103020304000103050200030103050200040103020405000103020400050103020400"
+            },
+            {
+              "station": 11,
+              "firstEntries": 46,
+              "secondEntries": 46,
+              "firstCredits": 23,
+              "secondCredits": 23,
+              "positivePrefix": "03020300030103050200030401020300030103050200030401020300040501020300040105020300040105020300"
+            }
+          ],
+          "forecasts": [
+            [
+              [
+                0,
+                0,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                1,
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                0,
+                1,
+                0,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                1,
+                1,
+                1
+              ]
+            ]
+          ],
+          "sameSuccessor": false
+        }
+      }
+    ]
+  },
+  "prefixCodes": [
+    {
+      "roster": [
+        0,
+        17
+      ],
+      "premise": "key",
+      "minimumCapSum": 84,
+      "caps": [
+        59,
+        25
+      ],
+      "beforeCapByStation": [
+        52,
+        495
+      ],
+      "fixedGuaranteedCaps": [
+        56,
+        20
+      ],
+      "differingForecastGroupsOnFixedCaps": 2,
+      "jointReportPairs": 1944,
+      "largestCandidateCount": 1,
+      "correctPerDose": 1944,
+      "maxTotalActuallyRead": 84,
+      "example": {
+        "id": [
+          1879,
+          1,
+          0
+        ],
+        "lengths": [
+          59,
+          25
+        ],
+        "relativeCredits": [
+          22,
+          13
+        ],
+        "reports": [
+          "0102000102000304010200050102000301020004050102000301020004010200030501020405000103040200050103020405000103020400050103",
+          "04010502030004010502030004010502030004010302050004"
+        ],
+        "forecasts": [
+          [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "roster": [
+        3,
+        8
+      ],
+      "premise": "key",
+      "minimumCapSum": 82,
+      "caps": [
+        49,
+        33
+      ],
+      "beforeCapByStation": [
+        603,
+        638
+      ],
+      "fixedGuaranteedCaps": [
+        40,
+        26
+      ],
+      "differingForecastGroupsOnFixedCaps": 5,
+      "jointReportPairs": 1944,
+      "largestCandidateCount": 1,
+      "correctPerDose": 1944,
+      "maxTotalActuallyRead": 82,
+      "example": {
+        "id": [
+          1879,
+          3,
+          0
+        ],
+        "lengths": [
+          49,
+          33
+        ],
+        "relativeCredits": [
+          25,
+          17
+        ],
+        "reports": [
+          "03000301030402000301030203050001030402000301030502000304010205000301040205000301040205000301040203",
+          "030105020300030103040502000103020400030501020400030105020400030105"
+        ],
+        "forecasts": [
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "roster": [
+        0,
+        9
+      ],
+      "premise": "forecast",
+      "minimumCapSum": 83,
+      "caps": [
+        62,
+        21
+      ],
+      "beforeCapByStation": [
+        111,
+        1
+      ],
+      "fixedGuaranteedCaps": [
+        56,
+        20
+      ],
+      "differingForecastGroupsOnFixedCaps": 3,
+      "jointReportPairs": 1943,
+      "largestCandidateCount": 2,
+      "correctPerDose": 1944,
+      "maxTotalActuallyRead": 83,
+      "example": {
+        "id": [
+          1879,
+          0,
+          0
+        ],
+        "lengths": [
+          62,
+          21
+        ],
+        "relativeCredits": [
+          23,
+          11
+        ],
+        "reports": [
+          "0001020400010205000102030001020400010203050001020001020304050001020304000102050003040102050003040102050003010402050003010402",
+          "040104050200030104020400030105020304000105"
+        ],
+        "forecasts": [
+          [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  ]
+}

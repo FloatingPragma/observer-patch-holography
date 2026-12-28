@@ -8,7 +8,7 @@
 
 **Cosmology starts with what a late observer measures today.** Keep three histories distinct. The **repair history** includes events that may precede the observer’s emergence. The **observer’s history** contains the measurements and comparisons it records on its own clock, including any traces of those earlier events. A **cosmological history** is an effective reconstruction that explains those readings and predicts others. OPH has no global clock that turns repair order into cosmic time.
 
-The main goal of the project is the unifying repair law with which observers reconstruct exactly our universe. The repository holds its reference candidate, [Janus](model/candidate_laws/janus/README.md), the research archive, the papers, the proofs they use and the book. Read the [README](README.md) for the story and the [basis](docs/BASIS.md) for the premises, the support and what would refute them.
+The main goal of the project is the unifying repair law with which observers reconstruct exactly our universe. The repository holds its reference law, [level-indexed repair](model/candidate_laws/level_indexed_repair/README.md), the research archive, the papers, the proofs they use and the book. Read the [README](README.md) for the story and the [basis](docs/BASIS.md) for the premises, the support and what would refute them.
 
 ## The law search
 
@@ -16,7 +16,7 @@ The main goal of the project is the unifying repair law with which observers rec
 
 **One law must derive quantum measurement, gauge symmetry, relativistic 3+1D geometry and Einstein gravity from the same observer records.** Screen candidate laws against A1–A3 first. Begin with the smallest proof or observation that could exclude a proposal. Reuse proved consequences on the same law. Follow the [common requirements](model/candidate_laws/REQUIREMENTS.md). Use the [default scorecard](model/candidate_laws/SCORECARD.md) for each candidate and [check it](model/evaluation/README.md#one-scorecard-for-every-law) whenever a requirement changes. State which repair operations, randomness, settings and calibrations are supplied. A supplied reading leaves its emergence open. Close the shared foundations and all four results together before assessing that law against all 31 OpenWave criteria. Preserve earlier measurements and their scope.
 
-The reference candidate for the repair law is Janus. One neighbour asks for a direction, the other checks its previous direction and the request against one private reference direction and reports both signs, and the questioner confirms or reverses the request. Both keep the whole exchange, and sealed records spread until every home holds every seal. Its [scorecard](model/candidate_laws/janus/SCORECARD.md) gives what the records establish and what stays open: every schedule gives the same books, the tested questions have qubit odds under a supplied reference draw, the order of the records admits a curved 3+1D realization, and clocks, a moving particle and gravity are open. In public text call it "the repair law" and name Janus only where the text explains what the repair law is. The [archive](model/archived_laws/README.md) preserves the earlier trials with their original scope. Use de Sitter for the vacuum case or as a comparison. A complete law must settle the sphere and discharge every needed premise from observers’ own repair records on the same construction.
+Level-indexed repair v0.1 is the OPH reference law. A working station with more than one unit pays through its next door. The payer and recipient each record the same contact, and the recipient advances its own clock. Store verified reference-law experiments, their controls and replay instructions in [the reference directory](model/candidate_laws/level_indexed_repair/README.md). Its [scorecard](model/candidate_laws/level_indexed_repair/SCORECARD.md) links each observer prediction to its evidence and open premises. The [Janus measurements](model/candidate_laws/janus/SCORECARD.md) concern their original law. The [archive](model/archived_laws/README.md) preserves the earlier trials with their original scope. Use de Sitter for the vacuum case or as a comparison. A complete law must settle the sphere and discharge every needed premise from observers’ own repair records on the same construction.
 
 Keep the code, records and evidence of each law in its own folder. A reading belongs to the law whose records produced it. Say on every surface that presents the executable model which law it ran and that the final law has not been found.
 
@@ -53,7 +53,7 @@ In the Level 202 slice, call the central receiver **observer 0**. Its first home
 
 ## Records and simulator
 
-Use the stored runs of the repair law for its readings. `python -m model` settles them again and compares the books, clocks and seals. Cite the preparation (size, seed, order of ready work) and the observer address. [Stored runs](model/candidate_laws/janus/records/results.json) · [Run guide](model/candidate_laws/janus/README.md#run-from-the-repository-root)
+Use the stored runs of the reference law for its readings. From the repository root, run `python3 -m model.candidate_laws.level_indexed_repair --level 0` to settle a complete small sphere. Cite the preparation, observer address, shared ticket and local credit. Specify the boundary when using the Level 202 patch. [Two observers’ stored entries](model/candidate_laws/level_indexed_repair/experiments/receipt_memory/neighbours.json) · [Run guide](model/candidate_laws/level_indexed_repair/README.md#settle-a-screen)
 
 Attribute a reading to an observer only when it is computed from packets that named homes received on a sphere the law's own repair settled. A result that needs a twin run with identical noise, a model covariance or the simulator state is a calculation on the law and is labelled as one.
 
@@ -89,7 +89,7 @@ Level 202 is part of the OPH architecture, and its size belongs to premise A1. T
 
 ## Tracking progress
 
-The [scorecard of the repair law](model/candidate_laws/janus/SCORECARD.md) states what its records support, row by row, and [the rule](model/candidate_laws/janus/SPEC.md) lists what the construction supplies. The open premises of the theorems are listed in the [basis](docs/BASIS.md#open-premises).
+The [scorecard of the repair law](model/candidate_laws/level_indexed_repair/SCORECARD.md) states what its records support, row by row, and [the rule](model/candidate_laws/level_indexed_repair/SPEC.md) lists what the construction supplies. The open premises of the theorems are listed in the [basis](docs/BASIS.md#open-premises).
 
 When a result changes the standing of a row, update its assessment in the same change. A result on a supplied apparatus, schedule or preparation makes a derivable premise Partial.
 

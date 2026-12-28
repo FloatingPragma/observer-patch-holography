@@ -1,0 +1,438 @@
+{
+  "sourceSHA256": "2ffb3301cf75efeee483555149d152eccaa8535fc0326463eeb0c6cad3dfd6b6",
+  "turnSHA256": "034010a314f1dc64b1b1e8f7f26197a2fde8c4b52481c9a75f3d134f663d0e32",
+  "comparisons": [
+    {
+      "reference": "original-shut",
+      "joint": "reference-shut",
+      "addedAt": 72,
+      "pulse": null,
+      "baselineTransfers": 2202,
+      "jointTransfers": 3756,
+      "causalExcessTransfers": 1554,
+      "orderedTicketSHA256": "b09886583da9298ae388e8c04a1ac0553973409b5800be45edaf5136f7f5351f",
+      "start": [
+        [
+          72,
+          2,
+          582
+        ],
+        [
+          3488,
+          1742
+        ]
+      ],
+      "end": [
+        [
+          2683,
+          0,
+          151
+        ],
+        [
+          901,
+          449
+        ]
+      ],
+      "baselineTerminalTickets": [
+        [
+          6316,
+          0,
+          38
+        ]
+      ],
+      "actualGrantSites": [
+        49,
+        72
+      ],
+      "possibleTerminalTicketsByGrant": [
+        [
+          [
+            2683,
+            0,
+            151
+          ]
+        ],
+        [
+          [
+            6316,
+            0,
+            38
+          ]
+        ]
+      ],
+      "actualNewExitOwnerSites": [
+        49
+      ],
+      "jointAssignments": 1,
+      "emptyWaitCuts": 4,
+      "firstEmptyWait": [
+        [
+          72,
+          3484,
+          1740,
+          72,
+          0,
+          582,
+          0
+        ]
+      ]
+    },
+    {
+      "reference": "original-shut",
+      "joint": "original-51",
+      "addedAt": 51,
+      "pulse": {
+        "home": 51,
+        "afterEntry": 3481,
+        "credit": 1739,
+        "forwardedTo": 30
+      },
+      "baselineTransfers": 2202,
+      "jointTransfers": 3753,
+      "causalExcessTransfers": 1551,
+      "orderedTicketSHA256": "a74213293e00d45fbe588486d9e7aca4eef21ca7d2fa65501be602f90b1b2706",
+      "start": [
+        [
+          51,
+          1,
+          581
+        ],
+        [
+          3482,
+          1739
+        ]
+      ],
+      "end": [
+        [
+          2683,
+          0,
+          151
+        ],
+        [
+          901,
+          449
+        ]
+      ],
+      "baselineTerminalTickets": [
+        [
+          6316,
+          0,
+          38
+        ]
+      ],
+      "actualGrantSites": [
+        49,
+        51
+      ],
+      "possibleTerminalTicketsByGrant": [
+        [
+          [
+            6316,
+            0,
+            38
+          ]
+        ],
+        [
+          [
+            2683,
+            0,
+            151
+          ]
+        ]
+      ],
+      "actualNewExitOwnerSites": [
+        51
+      ],
+      "jointAssignments": 1,
+      "emptyWaitCuts": 0,
+      "firstEmptyWait": []
+    },
+    {
+      "reference": "original-shut",
+      "joint": "original-103",
+      "addedAt": 103,
+      "pulse": {
+        "home": 103,
+        "afterEntry": 3329,
+        "credit": 1663,
+        "forwardedTo": 72
+      },
+      "baselineTransfers": 2202,
+      "jointTransfers": 3775,
+      "causalExcessTransfers": 1573,
+      "orderedTicketSHA256": "eacfdf829a6c70e2c53fcaa374d4014590b6799c865aad60c03a81f4005a9fa2",
+      "start": [
+        [
+          103,
+          0,
+          556
+        ],
+        [
+          3332,
+          1664
+        ]
+      ],
+      "end": [
+        [
+          2683,
+          0,
+          151
+        ],
+        [
+          901,
+          449
+        ]
+      ],
+      "baselineTerminalTickets": [
+        [
+          6316,
+          0,
+          38
+        ]
+      ],
+      "actualGrantSites": [
+        49,
+        103
+      ],
+      "possibleTerminalTicketsByGrant": [
+        [
+          [
+            2683,
+            0,
+            151
+          ]
+        ],
+        [
+          [
+            6316,
+            0,
+            38
+          ]
+        ]
+      ],
+      "actualNewExitOwnerSites": [
+        49
+      ],
+      "jointAssignments": 1,
+      "emptyWaitCuts": 2,
+      "firstEmptyWait": [
+        [
+          103,
+          3330,
+          1663,
+          103,
+          2,
+          556,
+          0
+        ]
+      ]
+    },
+    {
+      "reference": "reference-shut",
+      "joint": "reference-51",
+      "addedAt": 51,
+      "pulse": {
+        "home": 51,
+        "afterEntry": 3483,
+        "credit": 1740,
+        "forwardedTo": 76
+      },
+      "baselineTransfers": 3756,
+      "jointTransfers": 3898,
+      "causalExcessTransfers": 142,
+      "orderedTicketSHA256": "32cad72567c7466217c762f1b9bc42eb2887c75bf06077ae1311a22530c68c44",
+      "start": [
+        [
+          51,
+          2,
+          582
+        ],
+        [
+          3484,
+          1740
+        ]
+      ],
+      "end": [
+        [
+          330,
+          2,
+          238
+        ],
+        [
+          1423,
+          710
+        ]
+      ],
+      "baselineTerminalTickets": [
+        [
+          2683,
+          0,
+          151
+        ],
+        [
+          6316,
+          0,
+          38
+        ]
+      ],
+      "actualGrantSites": [
+        49,
+        72,
+        51
+      ],
+      "possibleTerminalTicketsByGrant": [
+        [
+          [
+            6316,
+            0,
+            38
+          ]
+        ],
+        [
+          [
+            330,
+            2,
+            238
+          ],
+          [
+            2683,
+            0,
+            151
+          ]
+        ],
+        [
+          [
+            330,
+            2,
+            238
+          ],
+          [
+            2683,
+            0,
+            151
+          ]
+        ]
+      ],
+      "actualNewExitOwnerSites": [
+        51,
+        72
+      ],
+      "jointAssignments": 2,
+      "emptyWaitCuts": 3,
+      "firstEmptyWait": [
+        [
+          109,
+          3815,
+          1906,
+          109,
+          2,
+          637,
+          0
+        ]
+      ]
+    },
+    {
+      "reference": "reference-shut",
+      "joint": "reference-103",
+      "addedAt": 103,
+      "pulse": {
+        "home": 103,
+        "afterEntry": 3331,
+        "credit": 1664,
+        "forwardedTo": 138
+      },
+      "baselineTransfers": 3756,
+      "jointTransfers": 3880,
+      "causalExcessTransfers": 124,
+      "orderedTicketSHA256": "dc3ca4457a27b321640e967cd5f9dc8256f6eaf5c6fe0a28c72c52488cd2c1a8",
+      "start": [
+        [
+          103,
+          0,
+          556
+        ],
+        [
+          3332,
+          1664
+        ]
+      ],
+      "end": [
+        [
+          330,
+          2,
+          238
+        ],
+        [
+          1423,
+          710
+        ]
+      ],
+      "baselineTerminalTickets": [
+        [
+          2683,
+          0,
+          151
+        ],
+        [
+          6316,
+          0,
+          38
+        ]
+      ],
+      "actualGrantSites": [
+        49,
+        72,
+        103
+      ],
+      "possibleTerminalTicketsByGrant": [
+        [
+          [
+            2683,
+            0,
+            151
+          ],
+          [
+            6316,
+            0,
+            38
+          ]
+        ],
+        [
+          [
+            330,
+            2,
+            238
+          ]
+        ],
+        [
+          [
+            2683,
+            0,
+            151
+          ],
+          [
+            6316,
+            0,
+            38
+          ]
+        ]
+      ],
+      "actualNewExitOwnerSites": [
+        72
+      ],
+      "jointAssignments": 2,
+      "emptyWaitCuts": 3,
+      "firstEmptyWait": [
+        [
+          109,
+          3815,
+          1906,
+          109,
+          2,
+          637,
+          0
+        ]
+      ]
+    }
+  ]
+}

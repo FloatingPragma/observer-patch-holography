@@ -1,0 +1,3 @@
+# Can two port marks act reversibly on one moving unit?
+
+Keep one freely funded surplus and a fixed five-contact route on the complete Level 202 geometry. Preload two independently placed marks, at consecutive stations, and swap their order with the launch mask held fixed. Use all 32 possible five-bit launch masks. Read at a station between the actions and at a separate receiver after both. Include both shutters, either action alone, and either action repeated. Predict identical final masks for the two orders, a distinguishable first action on unsaturated inputs, and failure to restore a newly added bit by any further sequence of such marks. The experiment tests the physical marker channel as a proposed carrier of the reversible gauge response.

@@ -1,0 +1,33 @@
+{
+  "originalCalibratedProfiles": 1944,
+  "allowedExtraGrantsAt8": [
+    0,
+    1
+  ],
+  "frozenFirst155ModelSHA256": "835a504c9370c1731fcc81310fd7389cef0632df3a23c4e1f8b1398d8a20f027",
+  "distinctObservedFirst155": 3887,
+  "distinctPairsOfOutletVectors": 320,
+  "first155ConflictingClasses": 1,
+  "maximumCorrectIfForcedToGuessAt155": 3887,
+  "minimumSufficientWorstCaseEntries": 161,
+  "matchingCompactBytesBeforeFirstDifference": 159,
+  "measuredCommonReceiptsAtOneShorter": 58,
+  "observerStops": [
+    {
+      "extraGrantAt8": 0,
+      "localEntry": 155,
+      "preparations": 1944
+    },
+    {
+      "extraGrantAt8": 1,
+      "localEntry": 155,
+      "preparations": 1942
+    },
+    {
+      "extraGrantAt8": 1,
+      "localEntry": 161,
+      "preparations": 2
+    }
+  ],
+  "independentlyCheckedObserverForecasts": 7776
+}

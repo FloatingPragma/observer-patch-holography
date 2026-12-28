@@ -1,0 +1,118 @@
+{
+  "id": "energy-closure",
+  "title": "Can two work readings predict which way the wave moves?",
+  "rows": [
+    "OW-02",
+    "OW-03",
+    "OW-30"
+  ],
+  "preparation": "Use the original charged radial chamber on the six-station bounded Level 202 circuit. Repeat the same bound-mode preparation for each grating pulse, signed energy reading and radial population reading.",
+  "scope": "The transport is native. The prepared radial mode, kinetic operator, probability meter and its dwell and phase reference are supplied. The trials compare work and transport on that mode. The free unit’s rest energy, clock and dispersion remain open.",
+  "frames": [
+    {
+      "label": "Calibrate with two earlier kicks",
+      "substrate": "Ada and Bea use their archived signed work readings at grating settings 8 and 16.",
+      "observer": "Ada at 0 and Bea at 5",
+      "clock": "Earlier complete reports by Ada credit 54,973 and Bea credit 110,298",
+      "reading": "The ratio of the two works predicts the signed high-to-low initial current ratio at both radial counters.",
+      "values": [
+        {
+          "label": "Work at 8",
+          "value": "31.329 to 31.339"
+        },
+        {
+          "label": "Work at 16",
+          "value": "117.658 to 117.668"
+        },
+        {
+          "label": "Forecast current ratio at 64 versus 8",
+          "value": "-1.594 to -1.564"
+        }
+      ]
+    },
+    {
+      "label": "Increase the kick to 64",
+      "substrate": "The original bound-mode sensor takes new signed readings at zero impulse and at opposite kicks. Its funded encoder pays each local report.",
+      "observer": "Ada and Bea",
+      "clock": "The first 10 new reports close by Ada credit 21,709 and Bea credit 44,202",
+      "reading": "The new work lies inside the chamber forecast. A fixed continuum momentum mixture with convex energy and additive kicks requires a larger value.",
+      "values": [
+        {
+          "label": "Chamber forecast",
+          "value": "420.712 to 425.577"
+        },
+        {
+          "label": "Measured work",
+          "value": "423.259 to 423.269"
+        },
+        {
+          "label": "Minimum under the convex account",
+          "value": "838.744"
+        }
+      ]
+    },
+    {
+      "label": "Read both radial populations",
+      "substrate": "Count the exterior population on each side of the short-dwell comparison after positive and negative kicks.",
+      "observer": "Ada and Bea",
+      "clock": "26 signed reports completed by Ada credit 51,277 and Bea credit 102,954",
+      "reading": "Both counters register outward flow at the smaller positive kick and inward flow at the larger one.",
+      "values": [
+        {
+          "label": "Ratio at bin 32",
+          "value": "-1.590 to -1.562"
+        },
+        {
+          "label": "Ratio at bin 64",
+          "value": "-1.586 to -1.572"
+        },
+        {
+          "label": "Transfers",
+          "value": "462694"
+        }
+      ]
+    },
+    {
+      "label": "Change the initial signs",
+      "substrate": "Alternate the signs on neighbouring radial amplitudes while keeping every starting population fixed. Apply the same impulses.",
+      "observer": "Ada and Bea",
+      "clock": "Same 26 report appointments on their respective books",
+      "reading": "The currents at both kick settings reverse. The work at 64 also reverses.",
+      "values": [
+        {
+          "label": "Work at 64",
+          "value": "-423.270 to -423.260"
+        },
+        {
+          "label": "Bin 64 current at kick 8",
+          "value": "-1.502 to -1.494"
+        },
+        {
+          "label": "Bin 64 current at kick 64",
+          "value": "2.361 to 2.370"
+        }
+      ]
+    },
+    {
+      "label": "Shift the energy reference",
+      "substrate": "Raise the prepared Hamiltonian by three energy units while keeping the independent phase reference fixed.",
+      "observer": "Ada and Bea",
+      "clock": "Final reports at Ada credit 51,277 and Bea credit 102,954",
+      "reading": "All 16 population words recur exactly and the work intervals overlap. The zero-kick energy changes relative to the separate reference.",
+      "values": [
+        {
+          "label": "Unchanged population words per observer",
+          "value": "16"
+        },
+        {
+          "label": "Measured energy shift",
+          "value": "2.995 to 3.005"
+        },
+        {
+          "label": "Old zero-kick energy",
+          "value": "-0.124 to -0.118"
+        }
+      ]
+    }
+  ]
+}

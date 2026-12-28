@@ -1,0 +1,256 @@
+{
+  "allHands": {
+    "radius": 7,
+    "physicalHomes": 85,
+    "rows": [
+      {
+        "visit": 1,
+        "lower": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "receiverCreditsAtLeast": 3
+      },
+      {
+        "visit": 2,
+        "lower": [
+          6,
+          6,
+          6,
+          6
+        ],
+        "receiverCreditsAtLeast": 6
+      },
+      {
+        "visit": 3,
+        "lower": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "receiverCreditsAtLeast": 9
+      },
+      {
+        "visit": 4,
+        "lower": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "receiverCreditsAtLeast": 11
+      },
+      {
+        "visit": 5,
+        "lower": [
+          15,
+          15,
+          15,
+          15
+        ],
+        "receiverCreditsAtLeast": 13
+      },
+      {
+        "visit": 6,
+        "lower": [
+          18,
+          18,
+          18,
+          18
+        ],
+        "receiverCreditsAtLeast": 16
+      },
+      {
+        "visit": 7,
+        "lower": [
+          21,
+          21,
+          21,
+          21
+        ],
+        "receiverCreditsAtLeast": 19
+      },
+      {
+        "visit": 8,
+        "lower": [
+          24,
+          24,
+          24,
+          24
+        ],
+        "receiverCreditsAtLeast": 21
+      },
+      {
+        "visit": 9,
+        "lower": [
+          27,
+          27,
+          27,
+          27
+        ],
+        "receiverCreditsAtLeast": 24
+      }
+    ]
+  },
+  "radiusSixBound": {
+    "radius": 6,
+    "physicalHomes": 64,
+    "rows": [
+      {
+        "visit": 1,
+        "lower": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "receiverCreditsAtLeast": 3
+      },
+      {
+        "visit": 2,
+        "lower": [
+          6,
+          6,
+          6,
+          6
+        ],
+        "receiverCreditsAtLeast": 6
+      },
+      {
+        "visit": 3,
+        "lower": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "receiverCreditsAtLeast": 9
+      },
+      {
+        "visit": 4,
+        "lower": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "receiverCreditsAtLeast": 11
+      },
+      {
+        "visit": 5,
+        "lower": [
+          15,
+          15,
+          15,
+          15
+        ],
+        "receiverCreditsAtLeast": 13
+      },
+      {
+        "visit": 6,
+        "lower": [
+          18,
+          18,
+          18,
+          18
+        ],
+        "receiverCreditsAtLeast": 16
+      },
+      {
+        "visit": 7,
+        "lower": [
+          21,
+          21,
+          21,
+          21
+        ],
+        "receiverCreditsAtLeast": 19
+      },
+      {
+        "visit": 8,
+        "lower": [
+          23,
+          23,
+          23,
+          23
+        ],
+        "receiverCreditsAtLeast": 19
+      },
+      {
+        "visit": 9,
+        "lower": [
+          23,
+          23,
+          23,
+          23
+        ],
+        "receiverCreditsAtLeast": 19
+      }
+    ]
+  },
+  "nativeLaterCounterexamples": [
+    {
+      "openingSide": 0,
+      "visit": 18,
+      "half": 36,
+      "receiverCreditBefore": 45,
+      "receiverCreditAfter": 47,
+      "missing": [
+        {
+          "payer": 702,
+          "recipient": 697,
+          "side": 2,
+          "actualIssues": [
+            1,
+            1,
+            0
+          ],
+          "issuerCredit": 50
+        }
+      ]
+    },
+    {
+      "openingSide": 1,
+      "visit": 19,
+      "half": 38,
+      "receiverCreditBefore": 48,
+      "receiverCreditAfter": 49,
+      "missing": [
+        {
+          "payer": 702,
+          "recipient": 697,
+          "side": 2,
+          "actualIssues": [
+            1,
+            1,
+            0
+          ],
+          "issuerCredit": 52
+        }
+      ]
+    },
+    {
+      "openingSide": 2,
+      "visit": 16,
+      "half": 32,
+      "receiverCreditBefore": 40,
+      "receiverCreditAfter": 43,
+      "missing": [
+        {
+          "payer": 649,
+          "recipient": 651,
+          "side": 1,
+          "actualIssues": [
+            1,
+            0,
+            1
+          ],
+          "issuerCredit": 44
+        }
+      ]
+    }
+  ]
+}

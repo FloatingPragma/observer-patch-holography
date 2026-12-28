@@ -1,0 +1,321 @@
+{
+  "booksSHA256": "7e2bda6579e93462fb2960a05003e583e0d06188539cf18f07567c0b5a27ec74",
+  "formerOutletFirstPayment": {
+    "bounded": {
+      "payerCredit": 0,
+      "payerTicket": [
+        78,
+        1,
+        1
+      ],
+      "receiverCredit": 0,
+      "receiverWords": [],
+      "terminalDebits": 1
+    },
+    "whole": {
+      "payerCredit": 0,
+      "payerTicket": [
+        78,
+        1,
+        1
+      ],
+      "receiverCredit": 1,
+      "receiverWords": [
+        5
+      ],
+      "terminalDebits": 0
+    }
+  },
+  "arms": {
+    "batch": {
+      "receivedMarkers": 10,
+      "localExits": 10,
+      "payments": 1737,
+      "forecast": 3,
+      "visitedWorking": 346,
+      "totalExits": 16,
+      "markers": [
+        {
+          "entry": 1,
+          "clock": 1,
+          "receipt": true,
+          "peer": 272,
+          "ticket": [
+            272,
+            2,
+            1
+          ],
+          "mask": 0
+        },
+        {
+          "entry": 8,
+          "clock": 5,
+          "receipt": true,
+          "peer": 272,
+          "ticket": [
+            272,
+            2,
+            4
+          ],
+          "mask": 0
+        }
+      ],
+      "markerIssues": [
+        2,
+        13
+      ],
+      "exits": [
+        {
+          "entry": 6,
+          "clock": 2,
+          "receipt": false,
+          "peer": 279,
+          "ticket": [
+            272,
+            1,
+            2
+          ],
+          "mask": 0
+        },
+        {
+          "entry": 9,
+          "clock": 2,
+          "receipt": false,
+          "peer": 279,
+          "ticket": [
+            272,
+            1,
+            3
+          ],
+          "mask": 0
+        },
+        {
+          "entry": 12,
+          "clock": 2,
+          "receipt": false,
+          "peer": 279,
+          "ticket": [
+            272,
+            1,
+            4
+          ],
+          "mask": 0
+        }
+      ]
+    },
+    "serial": {
+      "receivedMarkers": 10,
+      "localExits": 10,
+      "payments": 1737,
+      "forecast": 3,
+      "visitedWorking": 346,
+      "totalExits": 16,
+      "markers": [
+        {
+          "entry": 1,
+          "clock": 1,
+          "receipt": true,
+          "peer": 272,
+          "ticket": [
+            272,
+            2,
+            1
+          ],
+          "mask": 0
+        },
+        {
+          "entry": 13,
+          "clock": 7,
+          "receipt": true,
+          "peer": 272,
+          "ticket": [
+            272,
+            2,
+            4
+          ],
+          "mask": 0
+        }
+      ],
+      "markerIssues": [
+        2,
+        15
+      ],
+      "exits": [
+        {
+          "entry": 6,
+          "clock": 2,
+          "receipt": false,
+          "peer": 279,
+          "ticket": [
+            272,
+            1,
+            2
+          ],
+          "mask": 0
+        },
+        {
+          "entry": 11,
+          "clock": 4,
+          "receipt": false,
+          "peer": 279,
+          "ticket": [
+            272,
+            1,
+            3
+          ],
+          "mask": 0
+        },
+        {
+          "entry": 14,
+          "clock": 4,
+          "receipt": false,
+          "peer": 279,
+          "ticket": [
+            272,
+            1,
+            4
+          ],
+          "mask": 0
+        }
+      ],
+      "identifiedIsolatedPaths": [
+        {
+          "payments": 1,
+          "outlet": 272,
+          "terminal": 279
+        },
+        {
+          "payments": 5,
+          "outlet": 272,
+          "terminal": 279
+        },
+        {
+          "payments": 79,
+          "outlet": 272,
+          "terminal": 279
+        },
+        {
+          "payments": 5,
+          "outlet": 276,
+          "terminal": 279
+        },
+        {
+          "payments": 122,
+          "outlet": 1811,
+          "terminal": 1820
+        },
+        {
+          "payments": 1,
+          "outlet": 272,
+          "terminal": 279
+        },
+        {
+          "payments": 16,
+          "outlet": 1823,
+          "terminal": 1820
+        },
+        {
+          "payments": 1,
+          "outlet": 272,
+          "terminal": 279
+        },
+        {
+          "payments": 11,
+          "outlet": 272,
+          "terminal": 279
+        },
+        {
+          "payments": 183,
+          "outlet": 272,
+          "terminal": 279
+        },
+        {
+          "payments": 483,
+          "outlet": 274,
+          "terminal": 279
+        },
+        {
+          "payments": 1,
+          "outlet": 272,
+          "terminal": 279
+        },
+        {
+          "payments": 5,
+          "outlet": 276,
+          "terminal": 279
+        },
+        {
+          "payments": 3,
+          "outlet": 272,
+          "terminal": 279
+        },
+        {
+          "payments": 739,
+          "outlet": 272,
+          "terminal": 279
+        },
+        {
+          "payments": 82,
+          "outlet": 165263992197562149737978827008192759957101170741070304821162198818601447809077836456297302609928821211897803006255839576277,
+          "terminal": 165263992197562149737978827008192759957101170741070304821162198818601447809077836456297302609928821211897803006255839576278
+        }
+      ],
+      "terminalReleases": [
+        2,
+        3,
+        6
+      ]
+    },
+    "sham": {
+      "receivedMarkers": 0,
+      "localExits": 0,
+      "payments": 0,
+      "forecast": null,
+      "visitedWorking": 0,
+      "totalExits": 0
+    },
+    "single": {
+      "receivedMarkers": 0,
+      "localExits": 1,
+      "payments": 1,
+      "forecast": null,
+      "visitedWorking": 1,
+      "totalExits": 1,
+      "identifiedIsolatedPaths": [
+        {
+          "payments": 1,
+          "outlet": 272,
+          "terminal": 279
+        }
+      ]
+    }
+  },
+  "firstReceiverDifference": {
+    "batch": {
+      "entry": 5,
+      "clock": 3,
+      "receipt": true,
+      "peer": 272,
+      "ticket": [
+        272,
+        2,
+        3
+      ],
+      "mask": 0
+    },
+    "serial": {
+      "entry": 5,
+      "clock": 3,
+      "receipt": true,
+      "peer": 374,
+      "ticket": [
+        374,
+        2,
+        1
+      ],
+      "mask": 0
+    }
+  },
+  "numberOfSitesWithDifferentOrder": 58,
+  "verifiedPhysicalSides": 9500
+}

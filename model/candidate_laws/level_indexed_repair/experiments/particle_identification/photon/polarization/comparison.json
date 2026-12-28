@@ -1,0 +1,155 @@
+{
+  "priorAxes": [
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1
+    ]
+  ],
+  "equalEnrollmentPositive": [
+    [
+      "3/4",
+      "1/4",
+      "3/4",
+      "1/4"
+    ],
+    [
+      "3/4",
+      "1/4",
+      "1/4",
+      "3/4"
+    ]
+  ],
+  "newQueries": {
+    "12+3@3": {
+      "receipts": [
+        {
+          "payer": 3,
+          "side": 2,
+          "ordinal": 644,
+          "entry": 3828,
+          "credit": 1913,
+          "retained5": 1894,
+          "word": 251
+        },
+        {
+          "payer": 3,
+          "side": 2,
+          "ordinal": 644,
+          "entry": 3826,
+          "credit": 1912,
+          "retained5": 1892,
+          "word": 251
+        },
+        {
+          "payer": 3,
+          "side": 2,
+          "ordinal": 644,
+          "entry": 3826,
+          "credit": 1912,
+          "retained5": 1892,
+          "word": 251
+        },
+        {
+          "payer": 3,
+          "side": 2,
+          "ordinal": 644,
+          "entry": 3826,
+          "credit": 1912,
+          "retained5": 1892,
+          "word": 251
+        }
+      ],
+      "calibrationField": "retained5",
+      "donorOutcomes": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "polePositive": [
+        "1/2",
+        "0",
+        "1/2",
+        "0"
+      ],
+      "success": "3/4",
+      "coveredFieldRead": "credit",
+      "coveredSuccess": "3/4"
+    },
+    "0+3@5": {
+      "receipts": [
+        {
+          "payer": 5,
+          "side": 2,
+          "ordinal": 635,
+          "entry": 3837,
+          "credit": 1917,
+          "retained5": 1897,
+          "word": 252
+        },
+        {
+          "payer": 5,
+          "side": 2,
+          "ordinal": 633,
+          "entry": 3827,
+          "credit": 1912,
+          "retained5": 1894,
+          "word": 252
+        },
+        {
+          "payer": 5,
+          "side": 2,
+          "ordinal": 634,
+          "entry": 3833,
+          "credit": 1915,
+          "retained5": 1896,
+          "word": 252
+        },
+        {
+          "payer": 5,
+          "side": 2,
+          "ordinal": 633,
+          "entry": 3827,
+          "credit": 1912,
+          "retained5": 1894,
+          "word": 252
+        }
+      ],
+      "calibrationField": "retained5",
+      "donorOutcomes": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "polePositive": [
+        "1/2",
+        "1/2",
+        "0",
+        "1"
+      ],
+      "success": "3/4",
+      "coveredFieldRead": "credit",
+      "coveredSuccess": "3/4"
+    }
+  },
+  "newExposures": 8,
+  "analyzerUnitsPerExposure": 4,
+  "maxRotatedSuccess": "3/4",
+  "ideal": "(2+sqrt(2))/4",
+  "minimumWorstPoleError": "(sqrt(2)-1)/4"
+}

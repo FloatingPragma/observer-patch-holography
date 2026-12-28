@@ -1,0 +1,174 @@
+[
+  {
+    "phase": 0,
+    "sha256": "7169b3ccbe33045adc6244a913426bbafd1551f17aaf762b34d81e68e73da95c",
+    "markersAt21": [
+      [
+        19,
+        31,
+        154,
+        76
+      ],
+      [
+        22,
+        31,
+        172,
+        85
+      ]
+    ],
+    "issuesAt32": [
+      [
+        19,
+        31,
+        110,
+        53
+      ],
+      [
+        22,
+        31,
+        125,
+        59
+      ]
+    ],
+    "exitsAt32": [
+      {
+        "window": 1,
+        "grants": [
+          33,
+          34,
+          35,
+          36,
+          37
+        ],
+        "totalExits": 5,
+        "home": 32,
+        "entry": 114,
+        "credit": 55,
+        "possibleGrants": [
+          33,
+          34,
+          36,
+          37
+        ]
+      },
+      {
+        "window": 3,
+        "grants": [
+          32,
+          34,
+          35,
+          36,
+          37
+        ],
+        "totalExits": 5,
+        "home": 32,
+        "entry": 119,
+        "credit": 57,
+        "possibleGrants": [
+          32,
+          35,
+          36,
+          37
+        ]
+      },
+      {
+        "window": 4,
+        "grants": [
+          32,
+          33
+        ],
+        "totalExits": 2,
+        "home": 32,
+        "entry": 124,
+        "credit": 59,
+        "possibleGrants": [
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "phase": 1,
+    "sha256": "46634b3f0a0a12e1d6be1d40492e4de2aee971eac08ccd520e1bca2563b90725",
+    "markersAt21": [
+      [
+        20,
+        31,
+        164,
+        81
+      ],
+      [
+        23,
+        31,
+        182,
+        90
+      ]
+    ],
+    "issuesAt32": [
+      [
+        20,
+        31,
+        114,
+        55
+      ],
+      [
+        23,
+        31,
+        129,
+        61
+      ]
+    ],
+    "exitsAt32": [
+      {
+        "window": 3,
+        "grants": [
+          32,
+          34,
+          35,
+          36,
+          37
+        ],
+        "totalExits": 5,
+        "home": 32,
+        "entry": 117,
+        "credit": 56,
+        "possibleGrants": [
+          32,
+          37
+        ]
+      },
+      {
+        "window": 4,
+        "grants": [
+          32,
+          33
+        ],
+        "totalExits": 2,
+        "home": 32,
+        "entry": 122,
+        "credit": 58,
+        "possibleGrants": [
+          32
+        ]
+      },
+      {
+        "window": 7,
+        "grants": [
+          32,
+          33,
+          35,
+          36,
+          37
+        ],
+        "totalExits": 5,
+        "home": 32,
+        "entry": 127,
+        "credit": 60,
+        "possibleGrants": [
+          32,
+          37
+        ]
+      }
+    ]
+  }
+]

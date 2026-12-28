@@ -1,0 +1,164 @@
+{
+  "id": "collective-current",
+  "title": "Which particle paid the extra count?",
+  "rows": [
+    "OW-04",
+    "OW-30"
+  ],
+  "preparation": "Two complete stock-four Level 0 openings and five bounded Level 202 flight comparisons. All tracked transfers use ordinary level-indexed repair.",
+  "scope": "One conserved collective excitation relative to a calibrated background. Switched payloads are supplied interventions. Species, coherent phase and free dispersion remain open.",
+  "frames": [
+    {
+      "label": "Who paid the extra count?",
+      "substrate": "On each of two settled spheres release three units at 0, 1 and 8. Repeat with one additional unit at each working station in turn.",
+      "observer": "The 38 payers and their collecting-door operators",
+      "clock": "Each station compares successive issues through the same door against its closed three-unit book.",
+      "reading": "Exactly one extra count appears each time. The complete books distinguish three possible answers to whether the added unit paid it.",
+      "values": [
+        {
+          "label": "Must have paid",
+          "value": "3"
+        },
+        {
+          "label": "Could have paid",
+          "value": "52"
+        },
+        {
+          "label": "Could never have paid",
+          "value": "21"
+        }
+      ]
+    },
+    {
+      "label": "Follow the unit from station 8",
+      "substrate": "Open two four-unit exposures. At 0 and 1 start with two units and one, then one and two. Both times add the fourth at 8.",
+      "observer": "Station 8 and collectors 32, 36 and 37",
+      "clock": "37 reads the original unit at credit 66. The extra collector count is read at credit 67 on that collector’s own clock.",
+      "reading": "Every possible origin assignment sends the original unit to 37. Changing the background moves the extra count from 36 to 32. Its contributing payments form a single ordered chain.",
+      "values": [
+        {
+          "label": "Original routes in transfers",
+          "value": "[10, 18]"
+        },
+        {
+          "label": "Additional routes in transfers",
+          "value": "[21, 11]"
+        }
+      ]
+    },
+    {
+      "label": "Send a message after the unit leaves",
+      "substrate": "On the source’s first debit set one reserved record bit. At this point the station has already paid its last spendable unit.",
+      "observer": "Station 8 and the operators at its two possible extra exits",
+      "clock": "Station 8, entry 240, credit 118. Its next receipt has yet to arrive.",
+      "reading": "The station still holds the one-unit difference against the calibrated books. Its late message appears on every subsequent payment of that difference and reaches the extra exit.",
+      "values": [
+        {
+          "label": "Spendable units at the switch",
+          "value": "0"
+        },
+        {
+          "label": "Receiving stations",
+          "value": "[36, 32]"
+        }
+      ]
+    },
+    {
+      "label": "Turn either message on or off",
+      "substrate": "Choose an independent early bit before launch, run all four combinations, then exchange the bit assignments on each opening.",
+      "observer": "37 reads the early choice. The extra collector reads the late choice.",
+      "clock": "Read the payload on the terminal debit of each route, at entry 135 or 137 of the respective book.",
+      "reading": "The two readings recover both choices independently. The early report follows every payment funded by 8. The late report arrives at the extra collector and is absent from the original’s terminal ticket.",
+      "values": [
+        {
+          "label": "Native arms",
+          "value": "16"
+        },
+        {
+          "label": "Recovered choices",
+          "value": "[(0, 0), (0, 1), (1, 0), (1, 1)]"
+        }
+      ]
+    },
+    {
+      "label": "Read the doors after collection",
+      "substrate": "When all four units have been collected, give one new plain unit to a single station. Repeat independently for every station and its three-unit reference.",
+      "observer": "7 with receivers 8 and 20, and 37 with receiver 26",
+      "clock": "Both times 20 reads the changed probe at entry 196, credit 97. The probe from 37 still pays 26.",
+      "reading": "The original from 8 never visited 7, yet 7 now sends its probe to 20. The original paid twice at 37 and that probe keeps its reference direction. Across all comparisons the remaining door rotations follow the chain of extra payments.",
+      "values": [
+        {
+          "label": "Directions predicted by extra current",
+          "value": "76"
+        },
+        {
+          "label": "Directions predicted by actual funding",
+          "value": "45"
+        },
+        {
+          "label": "Station comparisons",
+          "value": "76"
+        }
+      ]
+    },
+    {
+      "label": "Identify the earlier donor",
+      "substrate": "Conceal the grant and the preceding flight. Test 38 possible donors and a blank on each background by running the native repairs to collection.",
+      "observer": "7 sends one ordinary probe, and its neighbour checks the receipt",
+      "clock": "In the donor-8 trial, 7 pays 20 at its own credit 116. Only the first direction matters to the identification.",
+      "reading": "Side 1 singles out the earlier grant at 8 on both preparations. Other sides leave several donors possible. With the calibrated reference directions, this one reading identifies which 21- or 11-payment route occurred.",
+      "values": [
+        {
+          "label": "Native alternatives tested",
+          "value": "78"
+        },
+        {
+          "label": "Donors yielding side 1 on each preparation",
+          "value": "[[8], [8]]"
+        }
+      ]
+    },
+    {
+      "label": "Repeat while a flight is under way",
+      "substrate": "On the bounded Level 202 preparation leave the first unit at 49 and add one at 72 after their shared contact.",
+      "observer": "72, 49, and collectors 6316 and 2683",
+      "clock": "At 72 the extra grant is spent at credit 1740. The first debit above the reference quota is at credit 1742. The new outlet reads credit 449.",
+      "reading": "Every allowed assignment sends the new unit to the old outlet. The original unit pays the additional terminal ticket at 2683.",
+      "values": [
+        {
+          "label": "Reference transfers",
+          "value": "2202"
+        },
+        {
+          "label": "Joint transfers",
+          "value": "3756"
+        },
+        {
+          "label": "Transfers on the additional chain",
+          "value": "1554"
+        }
+      ]
+    },
+    {
+      "label": "Move a grant while holding the total fixed",
+      "substrate": "Compare the two four-unit exposures directly. Move one initial background unit from station 0 to station 1.",
+      "observer": "All four collecting-door operators",
+      "clock": "Match the terminal tickets by payer, side and absolute side ordinal.",
+      "reading": "32 gains a count and 36 loses one. The full set of collecting books distinguishes this redistribution from adding a unit. A mass or phase measurement would have to identify which chain its instrument follows.",
+      "values": [
+        {
+          "label": "Gained ticket",
+          "value": "[[32, 1, 24]]"
+        },
+        {
+          "label": "Lost ticket",
+          "value": "[[36, 1, 24]]"
+        },
+        {
+          "label": "Net added",
+          "value": "0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "fixedLocalEntries": 155,
+  "initialFundingAt8": 1,
+  "laterFundingAt0": 178,
+  "fourUnitSettingsAt0_1_8": [
+    [
+      2,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      1
+    ]
+  ],
+  "outlets": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "totals": {
+    "preparations": 1944,
+    "reentering": 0,
+    "newSides": 1944,
+    "byMembershipAndForecast": {
+      "outOfMenu/noMatch": 1944
+    },
+    "bothMatchOriginal": 145,
+    "matchesPerPlan": [
+      0,
+      0
+    ],
+    "correctSideIdentity": 0
+  },
+  "examples": {
+    "outOfMenu/noMatch": {
+      "originalOpening": [
+        1879,
+        0,
+        0
+      ],
+      "matchedOpening": null,
+      "ownReceiptClock": [
+        104,
+        158
+      ],
+      "earliestOffMenuEntry": 49,
+      "ownCreditAtFirstRejection": 120,
+      "compactPrefix": "f8f9fafcf8f9faf8f9fafbfdf8f9fafbfcf8f9fafdf8f9fafcf8f9fafbfdf8f9fafcf8f9fafbfdf8f9fafcf8f9fafbfcfdf8f9fafbf8f9fafcfdf8f9fafbfdf8f9fafcf8f9fafbfdf8f9fafcf8f9fafbfcfdf8f9fafbf8f9fafcfdf8f9fafbf8f9fafcfdf8f9fafbfdf8f9fafbfcfdf8f9faf8f9fafbfcfdf8f9fafcf8f9fafbfdf8f9fafbfcfdf8f9fafcf8f9fafbf8f9fafcfdf8f9fafbfdf8f9",
+      "forecast": null,
+      "actualReadings": [
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "originalReadings": [
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  "frozenReaderDecisions": {
+    "noMatch": 1944,
+    "exactBoth": 0,
+    "wrongJoint": 0
+  },
+  "firstRejectedEntryRange": [
+    18,
+    135
+  ]
+}

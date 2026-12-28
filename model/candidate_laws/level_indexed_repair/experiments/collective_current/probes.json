@@ -1,0 +1,3317 @@
+{
+  "seed": 1901,
+  "sourceSHA256": "05f33b0cf2a4377d781358fce1ee39470c5e6ccfad50f530dfdd5b61bc177902",
+  "exposures": [
+    {
+      "base": [
+        0,
+        0,
+        1
+      ],
+      "plan": [
+        0,
+        0,
+        1,
+        8
+      ],
+      "summary": {
+        "checked": 38,
+        "correctCurrent": 38,
+        "correctFunding": 18,
+        "changed": [
+          0,
+          3,
+          5,
+          7,
+          8,
+          10,
+          11,
+          12,
+          14,
+          15,
+          16,
+          19,
+          27,
+          29,
+          30,
+          36
+        ],
+        "zeroTurn": [
+          1,
+          2,
+          4,
+          6,
+          9,
+          13,
+          17,
+          18,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          28,
+          31,
+          32,
+          33,
+          34,
+          35,
+          37
+        ],
+        "differentForecasts": [
+          0,
+          3,
+          5,
+          7,
+          8,
+          10,
+          11,
+          12,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          25,
+          26,
+          27,
+          29,
+          36,
+          37
+        ],
+        "internalReceipts": 73
+      },
+      "stations": [
+        {
+          "site": 0,
+          "currentPaid": 2,
+          "fundedPaid": 0,
+          "turn": 2,
+          "currentForecast": 1,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 0,
+            "entry": 303,
+            "credit": 138,
+            "side": 2,
+            "payee": 5,
+            "ordinal": 55,
+            "rawWord": 250,
+            "receipt": {
+              "site": 5,
+              "entry": 276,
+              "credit": 137,
+              "incomingSlot": 0,
+              "ordinal": 55,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 0,
+            "entry": 307,
+            "credit": 140,
+            "side": 1,
+            "payee": 11,
+            "ordinal": 56,
+            "rawWord": 249,
+            "receipt": {
+              "site": 11,
+              "entry": 278,
+              "credit": 138,
+              "incomingSlot": 0,
+              "ordinal": 56,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 1,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 2,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 1,
+            "entry": 261,
+            "credit": 128,
+            "side": 2,
+            "payee": 4,
+            "ordinal": 45,
+            "rawWord": 250,
+            "receipt": {
+              "site": 4,
+              "entry": 252,
+              "credit": 125,
+              "incomingSlot": 0,
+              "ordinal": 45,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 1,
+            "entry": 261,
+            "credit": 128,
+            "side": 2,
+            "payee": 4,
+            "ordinal": 45,
+            "rawWord": 250,
+            "receipt": {
+              "site": 4,
+              "entry": 252,
+              "credit": 125,
+              "incomingSlot": 0,
+              "ordinal": 45,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 2,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 0,
+          "fundingForecast": 0,
+          "reference": {
+            "site": 2,
+            "entry": 252,
+            "credit": 124,
+            "side": 0,
+            "payee": 7,
+            "ordinal": 43,
+            "rawWord": 248,
+            "receipt": {
+              "site": 7,
+              "entry": 234,
+              "credit": 116,
+              "incomingSlot": 0,
+              "ordinal": 43,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 2,
+            "entry": 252,
+            "credit": 124,
+            "side": 0,
+            "payee": 7,
+            "ordinal": 43,
+            "rawWord": 248,
+            "receipt": {
+              "site": 7,
+              "entry": 236,
+              "credit": 117,
+              "incomingSlot": 0,
+              "ordinal": 43,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 3,
+          "currentPaid": 1,
+          "fundedPaid": 0,
+          "turn": 1,
+          "currentForecast": 2,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 3,
+            "entry": 274,
+            "credit": 135,
+            "side": 1,
+            "payee": 12,
+            "ordinal": 47,
+            "rawWord": 249,
+            "receipt": {
+              "site": 12,
+              "entry": 240,
+              "credit": 119,
+              "incomingSlot": 0,
+              "ordinal": 47,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 3,
+            "entry": 276,
+            "credit": 136,
+            "side": 2,
+            "payee": 0,
+            "ordinal": 47,
+            "rawWord": 250,
+            "receipt": {
+              "site": 0,
+              "entry": 307,
+              "credit": 141,
+              "incomingSlot": 0,
+              "ordinal": 47,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 4,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 4,
+            "entry": 252,
+            "credit": 124,
+            "side": 1,
+            "payee": 17,
+            "ordinal": 43,
+            "rawWord": 249,
+            "receipt": {
+              "site": 17,
+              "entry": 234,
+              "credit": 116,
+              "incomingSlot": 0,
+              "ordinal": 43,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 4,
+            "entry": 252,
+            "credit": 124,
+            "side": 1,
+            "payee": 17,
+            "ordinal": 43,
+            "rawWord": 249,
+            "receipt": {
+              "site": 17,
+              "entry": 234,
+              "credit": 116,
+              "incomingSlot": 0,
+              "ordinal": 43,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 5,
+          "currentPaid": 2,
+          "fundedPaid": 0,
+          "turn": 2,
+          "currentForecast": 2,
+          "fundingForecast": 0,
+          "reference": {
+            "site": 5,
+            "entry": 276,
+            "credit": 136,
+            "side": 0,
+            "payee": 0,
+            "ordinal": 47,
+            "rawWord": 248,
+            "receipt": {
+              "site": 0,
+              "entry": 303,
+              "credit": 139,
+              "incomingSlot": 1,
+              "ordinal": 47,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 5,
+            "entry": 280,
+            "credit": 138,
+            "side": 2,
+            "payee": 8,
+            "ordinal": 48,
+            "rawWord": 250,
+            "receipt": {
+              "site": 8,
+              "entry": 245,
+              "credit": 121,
+              "incomingSlot": 0,
+              "ordinal": 48,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 6,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 6,
+            "entry": 240,
+            "credit": 118,
+            "side": 1,
+            "payee": 21,
+            "ordinal": 41,
+            "rawWord": 249,
+            "receipt": {
+              "site": 21,
+              "entry": 196,
+              "credit": 97,
+              "incomingSlot": 0,
+              "ordinal": 41,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 6,
+            "entry": 240,
+            "credit": 118,
+            "side": 1,
+            "payee": 21,
+            "ordinal": 41,
+            "rawWord": 249,
+            "receipt": {
+              "site": 21,
+              "entry": 196,
+              "credit": 97,
+              "incomingSlot": 0,
+              "ordinal": 41,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 7,
+          "currentPaid": 1,
+          "fundedPaid": 0,
+          "turn": 1,
+          "currentForecast": 1,
+          "fundingForecast": 0,
+          "reference": {
+            "site": 7,
+            "entry": 234,
+            "credit": 115,
+            "side": 0,
+            "payee": 8,
+            "ordinal": 40,
+            "rawWord": 248,
+            "receipt": {
+              "site": 8,
+              "entry": 242,
+              "credit": 120,
+              "incomingSlot": 1,
+              "ordinal": 40,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 7,
+            "entry": 236,
+            "credit": 116,
+            "side": 1,
+            "payee": 20,
+            "ordinal": 40,
+            "rawWord": 249,
+            "receipt": {
+              "site": 20,
+              "entry": 196,
+              "credit": 97,
+              "incomingSlot": 0,
+              "ordinal": 40,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 8,
+          "currentPaid": 2,
+          "fundedPaid": 1,
+          "turn": 2,
+          "currentForecast": 1,
+          "fundingForecast": 0,
+          "reference": {
+            "site": 8,
+            "entry": 242,
+            "credit": 119,
+            "side": 2,
+            "payee": 7,
+            "ordinal": 41,
+            "rawWord": 250,
+            "receipt": {
+              "site": 7,
+              "entry": 234,
+              "credit": 116,
+              "incomingSlot": 1,
+              "ordinal": 41,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 8,
+            "entry": 245,
+            "credit": 120,
+            "side": 1,
+            "payee": 25,
+            "ordinal": 42,
+            "rawWord": 249,
+            "receipt": {
+              "site": 25,
+              "entry": 198,
+              "credit": 98,
+              "incomingSlot": 0,
+              "ordinal": 42,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 9,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 2,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 9,
+            "entry": 236,
+            "credit": 116,
+            "side": 2,
+            "payee": 6,
+            "ordinal": 40,
+            "rawWord": 250,
+            "receipt": {
+              "site": 6,
+              "entry": 240,
+              "credit": 119,
+              "incomingSlot": 1,
+              "ordinal": 40,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 9,
+            "entry": 236,
+            "credit": 116,
+            "side": 2,
+            "payee": 6,
+            "ordinal": 40,
+            "rawWord": 250,
+            "receipt": {
+              "site": 6,
+              "entry": 240,
+              "credit": 119,
+              "incomingSlot": 1,
+              "ordinal": 40,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 10,
+          "currentPaid": 1,
+          "fundedPaid": 0,
+          "turn": 1,
+          "currentForecast": 2,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 10,
+            "entry": 250,
+            "credit": 123,
+            "side": 1,
+            "payee": 19,
+            "ordinal": 43,
+            "rawWord": 249,
+            "receipt": {
+              "site": 19,
+              "entry": 234,
+              "credit": 116,
+              "incomingSlot": 0,
+              "ordinal": 43,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 10,
+            "entry": 252,
+            "credit": 124,
+            "side": 2,
+            "payee": 1,
+            "ordinal": 43,
+            "rawWord": 250,
+            "receipt": {
+              "site": 1,
+              "entry": 261,
+              "credit": 129,
+              "incomingSlot": 2,
+              "ordinal": 43,
+              "rawWord": 253
+            }
+          }
+        },
+        {
+          "site": 11,
+          "currentPaid": 1,
+          "fundedPaid": 0,
+          "turn": 1,
+          "currentForecast": 0,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 11,
+            "entry": 276,
+            "credit": 136,
+            "side": 2,
+            "payee": 0,
+            "ordinal": 47,
+            "rawWord": 250,
+            "receipt": {
+              "site": 0,
+              "entry": 303,
+              "credit": 139,
+              "incomingSlot": 2,
+              "ordinal": 47,
+              "rawWord": 253
+            }
+          },
+          "exposed": {
+            "site": 11,
+            "entry": 278,
+            "credit": 137,
+            "side": 0,
+            "payee": 14,
+            "ordinal": 47,
+            "rawWord": 248,
+            "receipt": {
+              "site": 14,
+              "entry": 244,
+              "credit": 121,
+              "incomingSlot": 0,
+              "ordinal": 47,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 12,
+          "currentPaid": 1,
+          "fundedPaid": 0,
+          "turn": 1,
+          "currentForecast": 0,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 12,
+            "entry": 240,
+            "credit": 118,
+            "side": 2,
+            "payee": 15,
+            "ordinal": 41,
+            "rawWord": 250,
+            "receipt": {
+              "site": 15,
+              "entry": 234,
+              "credit": 116,
+              "incomingSlot": 1,
+              "ordinal": 41,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 12,
+            "entry": 242,
+            "credit": 119,
+            "side": 0,
+            "payee": 3,
+            "ordinal": 41,
+            "rawWord": 248,
+            "receipt": {
+              "site": 3,
+              "entry": 276,
+              "credit": 137,
+              "incomingSlot": 2,
+              "ordinal": 41,
+              "rawWord": 253
+            }
+          }
+        },
+        {
+          "site": 13,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 13,
+            "entry": 236,
+            "credit": 116,
+            "side": 1,
+            "payee": 22,
+            "ordinal": 40,
+            "rawWord": 249,
+            "receipt": {
+              "site": 22,
+              "entry": 194,
+              "credit": 96,
+              "incomingSlot": 0,
+              "ordinal": 40,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 13,
+            "entry": 236,
+            "credit": 116,
+            "side": 1,
+            "payee": 22,
+            "ordinal": 40,
+            "rawWord": 249,
+            "receipt": {
+              "site": 22,
+              "entry": 194,
+              "credit": 96,
+              "incomingSlot": 0,
+              "ordinal": 40,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 14,
+          "currentPaid": 1,
+          "fundedPaid": 0,
+          "turn": 1,
+          "currentForecast": 0,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 14,
+            "entry": 242,
+            "credit": 119,
+            "side": 2,
+            "payee": 11,
+            "ordinal": 41,
+            "rawWord": 250,
+            "receipt": {
+              "site": 11,
+              "entry": 276,
+              "credit": 137,
+              "incomingSlot": 1,
+              "ordinal": 41,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 14,
+            "entry": 244,
+            "credit": 120,
+            "side": 0,
+            "payee": 13,
+            "ordinal": 42,
+            "rawWord": 248,
+            "receipt": {
+              "site": 13,
+              "entry": 236,
+              "credit": 117,
+              "incomingSlot": 1,
+              "ordinal": 42,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 15,
+          "currentPaid": 1,
+          "fundedPaid": 0,
+          "turn": 1,
+          "currentForecast": 0,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 15,
+            "entry": 234,
+            "credit": 115,
+            "side": 2,
+            "payee": 10,
+            "ordinal": 40,
+            "rawWord": 250,
+            "receipt": {
+              "site": 10,
+              "entry": 250,
+              "credit": 124,
+              "incomingSlot": 1,
+              "ordinal": 40,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 15,
+            "entry": 236,
+            "credit": 116,
+            "side": 0,
+            "payee": 12,
+            "ordinal": 40,
+            "rawWord": 248,
+            "receipt": {
+              "site": 12,
+              "entry": 242,
+              "credit": 120,
+              "incomingSlot": 1,
+              "ordinal": 40,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 16,
+          "currentPaid": 2,
+          "fundedPaid": 0,
+          "turn": 2,
+          "currentForecast": 2,
+          "fundingForecast": 0,
+          "reference": {
+            "site": 16,
+            "entry": 240,
+            "credit": 118,
+            "side": 0,
+            "payee": 19,
+            "ordinal": 41,
+            "rawWord": 248,
+            "receipt": {
+              "site": 19,
+              "entry": 234,
+              "credit": 116,
+              "incomingSlot": 1,
+              "ordinal": 41,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 16,
+            "entry": 244,
+            "credit": 120,
+            "side": 2,
+            "payee": 5,
+            "ordinal": 42,
+            "rawWord": 250,
+            "receipt": {
+              "site": 5,
+              "entry": 280,
+              "credit": 139,
+              "incomingSlot": 2,
+              "ordinal": 42,
+              "rawWord": 253
+            }
+          }
+        },
+        {
+          "site": 17,
+          "currentPaid": 0,
+          "fundedPaid": 2,
+          "turn": 0,
+          "currentForecast": 0,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 17,
+            "entry": 234,
+            "credit": 115,
+            "side": 0,
+            "payee": 18,
+            "ordinal": 40,
+            "rawWord": 248,
+            "receipt": {
+              "site": 18,
+              "entry": 242,
+              "credit": 120,
+              "incomingSlot": 1,
+              "ordinal": 40,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 17,
+            "entry": 234,
+            "credit": 115,
+            "side": 0,
+            "payee": 18,
+            "ordinal": 40,
+            "rawWord": 248,
+            "receipt": {
+              "site": 18,
+              "entry": 242,
+              "credit": 120,
+              "incomingSlot": 1,
+              "ordinal": 40,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 18,
+          "currentPaid": 0,
+          "fundedPaid": 1,
+          "turn": 0,
+          "currentForecast": 2,
+          "fundingForecast": 0,
+          "reference": {
+            "site": 18,
+            "entry": 242,
+            "credit": 119,
+            "side": 2,
+            "payee": 17,
+            "ordinal": 41,
+            "rawWord": 250,
+            "receipt": {
+              "site": 17,
+              "entry": 234,
+              "credit": 116,
+              "incomingSlot": 1,
+              "ordinal": 41,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 18,
+            "entry": 242,
+            "credit": 119,
+            "side": 2,
+            "payee": 17,
+            "ordinal": 41,
+            "rawWord": 250,
+            "receipt": {
+              "site": 17,
+              "entry": 234,
+              "credit": 116,
+              "incomingSlot": 1,
+              "ordinal": 41,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 19,
+          "currentPaid": 2,
+          "fundedPaid": 0,
+          "turn": 2,
+          "currentForecast": 0,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 19,
+            "entry": 234,
+            "credit": 115,
+            "side": 1,
+            "payee": 30,
+            "ordinal": 40,
+            "rawWord": 249,
+            "receipt": {
+              "site": 30,
+              "entry": 194,
+              "credit": 96,
+              "incomingSlot": 0,
+              "ordinal": 40,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 19,
+            "entry": 238,
+            "credit": 117,
+            "side": 0,
+            "payee": 10,
+            "ordinal": 41,
+            "rawWord": 248,
+            "receipt": {
+              "site": 10,
+              "entry": 252,
+              "credit": 125,
+              "incomingSlot": 2,
+              "ordinal": 41,
+              "rawWord": 253
+            }
+          }
+        },
+        {
+          "site": 20,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 20,
+            "entry": 196,
+            "credit": 96,
+            "side": 1,
+            "payee": 33,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 33,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 0,
+              "ordinal": 34,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 20,
+            "entry": 196,
+            "credit": 96,
+            "side": 1,
+            "payee": 33,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 33,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 0,
+              "ordinal": 34,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 21,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 21,
+            "entry": 196,
+            "credit": 96,
+            "side": 1,
+            "payee": 32,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 32,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 0,
+              "ordinal": 34,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 21,
+            "entry": 196,
+            "credit": 96,
+            "side": 1,
+            "payee": 32,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 32,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 0,
+              "ordinal": 34,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 22,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 22,
+            "entry": 194,
+            "credit": 95,
+            "side": 1,
+            "payee": 35,
+            "ordinal": 33,
+            "rawWord": 249,
+            "receipt": {
+              "site": 35,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 0,
+              "ordinal": 33,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 22,
+            "entry": 194,
+            "credit": 95,
+            "side": 1,
+            "payee": 35,
+            "ordinal": 33,
+            "rawWord": 249,
+            "receipt": {
+              "site": 35,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 0,
+              "ordinal": 33,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 23,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 23,
+            "entry": 198,
+            "credit": 97,
+            "side": 1,
+            "payee": 34,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 34,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 0,
+              "ordinal": 34,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 23,
+            "entry": 198,
+            "credit": 97,
+            "side": 1,
+            "payee": 34,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 34,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 0,
+              "ordinal": 34,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 24,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 24,
+            "entry": 196,
+            "credit": 96,
+            "side": 1,
+            "payee": 33,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 33,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 24,
+            "entry": 196,
+            "credit": 96,
+            "side": 1,
+            "payee": 33,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 33,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 25,
+          "currentPaid": 0,
+          "fundedPaid": 1,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 25,
+            "entry": 198,
+            "credit": 97,
+            "side": 1,
+            "payee": 32,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 32,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 25,
+            "entry": 198,
+            "credit": 97,
+            "side": 1,
+            "payee": 32,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 32,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 26,
+          "currentPaid": 0,
+          "fundedPaid": 2,
+          "turn": 0,
+          "currentForecast": 2,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 26,
+            "entry": 196,
+            "credit": 96,
+            "side": 2,
+            "payee": 25,
+            "ordinal": 34,
+            "rawWord": 250,
+            "receipt": {
+              "site": 25,
+              "entry": 198,
+              "credit": 98,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 26,
+            "entry": 196,
+            "credit": 96,
+            "side": 2,
+            "payee": 25,
+            "ordinal": 34,
+            "rawWord": 250,
+            "receipt": {
+              "site": 25,
+              "entry": 198,
+              "credit": 98,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 27,
+          "currentPaid": 1,
+          "fundedPaid": 0,
+          "turn": 1,
+          "currentForecast": 2,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 27,
+            "entry": 196,
+            "credit": 96,
+            "side": 1,
+            "payee": 36,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 36,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 0,
+              "ordinal": 34,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 27,
+            "entry": 198,
+            "credit": 97,
+            "side": 2,
+            "payee": 24,
+            "ordinal": 34,
+            "rawWord": 250,
+            "receipt": {
+              "site": 24,
+              "entry": 196,
+              "credit": 97,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 28,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 2,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 28,
+            "entry": 198,
+            "credit": 97,
+            "side": 2,
+            "payee": 31,
+            "ordinal": 34,
+            "rawWord": 250,
+            "receipt": {
+              "site": 31,
+              "entry": 198,
+              "credit": 98,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 28,
+            "entry": 198,
+            "credit": 97,
+            "side": 2,
+            "payee": 31,
+            "ordinal": 34,
+            "rawWord": 250,
+            "receipt": {
+              "site": 31,
+              "entry": 198,
+              "credit": 98,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 29,
+          "currentPaid": 1,
+          "fundedPaid": 0,
+          "turn": 1,
+          "currentForecast": 1,
+          "fundingForecast": 0,
+          "reference": {
+            "site": 29,
+            "entry": 196,
+            "credit": 96,
+            "side": 0,
+            "payee": 14,
+            "ordinal": 34,
+            "rawWord": 248,
+            "receipt": {
+              "site": 14,
+              "entry": 242,
+              "credit": 120,
+              "incomingSlot": 2,
+              "ordinal": 34,
+              "rawWord": 253
+            }
+          },
+          "exposed": {
+            "site": 29,
+            "entry": 198,
+            "credit": 97,
+            "side": 1,
+            "payee": 34,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 34,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 30,
+          "currentPaid": 1,
+          "fundedPaid": 1,
+          "turn": 1,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 30,
+            "entry": 194,
+            "credit": 95,
+            "side": 0,
+            "payee": 29,
+            "ordinal": 33,
+            "rawWord": 248,
+            "receipt": {
+              "site": 29,
+              "entry": 196,
+              "credit": 97,
+              "incomingSlot": 1,
+              "ordinal": 33,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 30,
+            "entry": 196,
+            "credit": 96,
+            "side": 1,
+            "payee": 37,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 37,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 31,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 31,
+            "entry": 198,
+            "credit": 97,
+            "side": 1,
+            "payee": 36,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 36,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 31,
+            "entry": 198,
+            "credit": 97,
+            "side": 1,
+            "payee": 36,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 36,
+              "entry": 138,
+              "credit": 68,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 32,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 32,
+            "entry": 136,
+            "credit": 66,
+            "side": 1,
+            "payee": 40,
+            "ordinal": 24,
+            "rawWord": 249,
+            "receipt": null
+          },
+          "exposed": {
+            "site": 32,
+            "entry": 136,
+            "credit": 66,
+            "side": 1,
+            "payee": 40,
+            "ordinal": 24,
+            "rawWord": 249,
+            "receipt": null
+          }
+        },
+        {
+          "site": 33,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 0,
+          "fundingForecast": 0,
+          "reference": {
+            "site": 33,
+            "entry": 136,
+            "credit": 66,
+            "side": 0,
+            "payee": 24,
+            "ordinal": 24,
+            "rawWord": 248,
+            "receipt": {
+              "site": 24,
+              "entry": 196,
+              "credit": 97,
+              "incomingSlot": 2,
+              "ordinal": 24,
+              "rawWord": 253
+            }
+          },
+          "exposed": {
+            "site": 33,
+            "entry": 136,
+            "credit": 66,
+            "side": 0,
+            "payee": 24,
+            "ordinal": 24,
+            "rawWord": 248,
+            "receipt": {
+              "site": 24,
+              "entry": 196,
+              "credit": 97,
+              "incomingSlot": 2,
+              "ordinal": 24,
+              "rawWord": 253
+            }
+          }
+        },
+        {
+          "site": 34,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 0,
+          "fundingForecast": 0,
+          "reference": {
+            "site": 34,
+            "entry": 136,
+            "credit": 66,
+            "side": 0,
+            "payee": 23,
+            "ordinal": 24,
+            "rawWord": 248,
+            "receipt": {
+              "site": 23,
+              "entry": 198,
+              "credit": 98,
+              "incomingSlot": 2,
+              "ordinal": 24,
+              "rawWord": 253
+            }
+          },
+          "exposed": {
+            "site": 34,
+            "entry": 136,
+            "credit": 66,
+            "side": 0,
+            "payee": 23,
+            "ordinal": 24,
+            "rawWord": 248,
+            "receipt": {
+              "site": 23,
+              "entry": 198,
+              "credit": 98,
+              "incomingSlot": 2,
+              "ordinal": 24,
+              "rawWord": 253
+            }
+          }
+        },
+        {
+          "site": 35,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 2,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 35,
+            "entry": 136,
+            "credit": 66,
+            "side": 2,
+            "payee": 28,
+            "ordinal": 24,
+            "rawWord": 250,
+            "receipt": {
+              "site": 28,
+              "entry": 198,
+              "credit": 98,
+              "incomingSlot": 2,
+              "ordinal": 24,
+              "rawWord": 253
+            }
+          },
+          "exposed": {
+            "site": 35,
+            "entry": 136,
+            "credit": 66,
+            "side": 2,
+            "payee": 28,
+            "ordinal": 24,
+            "rawWord": 250,
+            "receipt": {
+              "site": 28,
+              "entry": 198,
+              "credit": 98,
+              "incomingSlot": 2,
+              "ordinal": 24,
+              "rawWord": 253
+            }
+          }
+        },
+        {
+          "site": 36,
+          "currentPaid": 1,
+          "fundedPaid": 0,
+          "turn": 1,
+          "currentForecast": 2,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 36,
+            "entry": 136,
+            "credit": 66,
+            "side": 1,
+            "payee": 40,
+            "ordinal": 24,
+            "rawWord": 249,
+            "receipt": null
+          },
+          "exposed": {
+            "site": 36,
+            "entry": 138,
+            "credit": 67,
+            "side": 2,
+            "payee": 27,
+            "ordinal": 24,
+            "rawWord": 250,
+            "receipt": {
+              "site": 27,
+              "entry": 198,
+              "credit": 98,
+              "incomingSlot": 2,
+              "ordinal": 24,
+              "rawWord": 253
+            }
+          }
+        },
+        {
+          "site": 37,
+          "currentPaid": 0,
+          "fundedPaid": 2,
+          "turn": 0,
+          "currentForecast": 2,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 37,
+            "entry": 136,
+            "credit": 66,
+            "side": 2,
+            "payee": 26,
+            "ordinal": 24,
+            "rawWord": 250,
+            "receipt": {
+              "site": 26,
+              "entry": 196,
+              "credit": 97,
+              "incomingSlot": 2,
+              "ordinal": 24,
+              "rawWord": 253
+            }
+          },
+          "exposed": {
+            "site": 37,
+            "entry": 136,
+            "credit": 66,
+            "side": 2,
+            "payee": 26,
+            "ordinal": 24,
+            "rawWord": 250,
+            "receipt": {
+              "site": 26,
+              "entry": 196,
+              "credit": 97,
+              "incomingSlot": 2,
+              "ordinal": 24,
+              "rawWord": 253
+            }
+          }
+        }
+      ]
+    },
+    {
+      "base": [
+        0,
+        1,
+        1
+      ],
+      "plan": [
+        0,
+        1,
+        1,
+        8
+      ],
+      "summary": {
+        "checked": 38,
+        "correctCurrent": 38,
+        "correctFunding": 27,
+        "changed": [
+          0,
+          5,
+          7,
+          8,
+          11,
+          17,
+          18,
+          25,
+          26,
+          32
+        ],
+        "zeroTurn": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          27,
+          28,
+          29,
+          30,
+          31,
+          33,
+          34,
+          35,
+          36,
+          37
+        ],
+        "differentForecasts": [
+          7,
+          8,
+          14,
+          16,
+          17,
+          19,
+          26,
+          29,
+          30,
+          32,
+          37
+        ],
+        "internalReceipts": 73
+      },
+      "stations": [
+        {
+          "site": 0,
+          "currentPaid": 1,
+          "fundedPaid": 1,
+          "turn": 1,
+          "currentForecast": 2,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 0,
+            "entry": 302,
+            "credit": 138,
+            "side": 1,
+            "payee": 11,
+            "ordinal": 55,
+            "rawWord": 249,
+            "receipt": {
+              "site": 11,
+              "entry": 274,
+              "credit": 136,
+              "incomingSlot": 0,
+              "ordinal": 55,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 0,
+            "entry": 304,
+            "credit": 139,
+            "side": 2,
+            "payee": 5,
+            "ordinal": 55,
+            "rawWord": 250,
+            "receipt": {
+              "site": 5,
+              "entry": 278,
+              "credit": 138,
+              "incomingSlot": 0,
+              "ordinal": 55,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 1,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 0,
+          "fundingForecast": 0,
+          "reference": {
+            "site": 1,
+            "entry": 262,
+            "credit": 128,
+            "side": 0,
+            "payee": 2,
+            "ordinal": 45,
+            "rawWord": 248,
+            "receipt": {
+              "site": 2,
+              "entry": 252,
+              "credit": 125,
+              "incomingSlot": 0,
+              "ordinal": 45,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 1,
+            "entry": 262,
+            "credit": 128,
+            "side": 0,
+            "payee": 2,
+            "ordinal": 45,
+            "rawWord": 248,
+            "receipt": {
+              "site": 2,
+              "entry": 252,
+              "credit": 125,
+              "incomingSlot": 0,
+              "ordinal": 45,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 2,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 0,
+          "fundingForecast": 0,
+          "reference": {
+            "site": 2,
+            "entry": 252,
+            "credit": 124,
+            "side": 0,
+            "payee": 7,
+            "ordinal": 43,
+            "rawWord": 248,
+            "receipt": {
+              "site": 7,
+              "entry": 234,
+              "credit": 116,
+              "incomingSlot": 0,
+              "ordinal": 43,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 2,
+            "entry": 252,
+            "credit": 124,
+            "side": 0,
+            "payee": 7,
+            "ordinal": 43,
+            "rawWord": 248,
+            "receipt": {
+              "site": 7,
+              "entry": 236,
+              "credit": 117,
+              "incomingSlot": 0,
+              "ordinal": 43,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 3,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 3,
+            "entry": 274,
+            "credit": 135,
+            "side": 1,
+            "payee": 12,
+            "ordinal": 47,
+            "rawWord": 249,
+            "receipt": {
+              "site": 12,
+              "entry": 240,
+              "credit": 119,
+              "incomingSlot": 0,
+              "ordinal": 47,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 3,
+            "entry": 274,
+            "credit": 135,
+            "side": 1,
+            "payee": 12,
+            "ordinal": 47,
+            "rawWord": 249,
+            "receipt": {
+              "site": 12,
+              "entry": 240,
+              "credit": 119,
+              "incomingSlot": 0,
+              "ordinal": 47,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 4,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 2,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 4,
+            "entry": 254,
+            "credit": 125,
+            "side": 2,
+            "payee": 9,
+            "ordinal": 43,
+            "rawWord": 250,
+            "receipt": {
+              "site": 9,
+              "entry": 236,
+              "credit": 117,
+              "incomingSlot": 0,
+              "ordinal": 43,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 4,
+            "entry": 254,
+            "credit": 125,
+            "side": 2,
+            "payee": 9,
+            "ordinal": 43,
+            "rawWord": 250,
+            "receipt": {
+              "site": 9,
+              "entry": 236,
+              "credit": 117,
+              "incomingSlot": 0,
+              "ordinal": 43,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 5,
+          "currentPaid": 1,
+          "fundedPaid": 1,
+          "turn": 1,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 5,
+            "entry": 276,
+            "credit": 136,
+            "side": 0,
+            "payee": 0,
+            "ordinal": 47,
+            "rawWord": 248,
+            "receipt": {
+              "site": 0,
+              "entry": 302,
+              "credit": 139,
+              "incomingSlot": 1,
+              "ordinal": 47,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 5,
+            "entry": 278,
+            "credit": 137,
+            "side": 1,
+            "payee": 16,
+            "ordinal": 47,
+            "rawWord": 249,
+            "receipt": {
+              "site": 16,
+              "entry": 240,
+              "credit": 119,
+              "incomingSlot": 0,
+              "ordinal": 47,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 6,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 6,
+            "entry": 240,
+            "credit": 118,
+            "side": 1,
+            "payee": 21,
+            "ordinal": 41,
+            "rawWord": 249,
+            "receipt": {
+              "site": 21,
+              "entry": 196,
+              "credit": 97,
+              "incomingSlot": 0,
+              "ordinal": 41,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 6,
+            "entry": 240,
+            "credit": 118,
+            "side": 1,
+            "payee": 21,
+            "ordinal": 41,
+            "rawWord": 249,
+            "receipt": {
+              "site": 21,
+              "entry": 196,
+              "credit": 97,
+              "incomingSlot": 0,
+              "ordinal": 41,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 7,
+          "currentPaid": 1,
+          "fundedPaid": 0,
+          "turn": 1,
+          "currentForecast": 1,
+          "fundingForecast": 0,
+          "reference": {
+            "site": 7,
+            "entry": 234,
+            "credit": 115,
+            "side": 0,
+            "payee": 8,
+            "ordinal": 40,
+            "rawWord": 248,
+            "receipt": {
+              "site": 8,
+              "entry": 242,
+              "credit": 120,
+              "incomingSlot": 1,
+              "ordinal": 40,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 7,
+            "entry": 236,
+            "credit": 116,
+            "side": 1,
+            "payee": 20,
+            "ordinal": 40,
+            "rawWord": 249,
+            "receipt": {
+              "site": 20,
+              "entry": 196,
+              "credit": 97,
+              "incomingSlot": 0,
+              "ordinal": 40,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 8,
+          "currentPaid": 2,
+          "fundedPaid": 1,
+          "turn": 2,
+          "currentForecast": 1,
+          "fundingForecast": 0,
+          "reference": {
+            "site": 8,
+            "entry": 242,
+            "credit": 119,
+            "side": 2,
+            "payee": 7,
+            "ordinal": 41,
+            "rawWord": 250,
+            "receipt": {
+              "site": 7,
+              "entry": 234,
+              "credit": 116,
+              "incomingSlot": 1,
+              "ordinal": 41,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 8,
+            "entry": 245,
+            "credit": 120,
+            "side": 1,
+            "payee": 25,
+            "ordinal": 42,
+            "rawWord": 249,
+            "receipt": {
+              "site": 25,
+              "entry": 200,
+              "credit": 99,
+              "incomingSlot": 0,
+              "ordinal": 42,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 9,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 2,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 9,
+            "entry": 236,
+            "credit": 116,
+            "side": 2,
+            "payee": 6,
+            "ordinal": 40,
+            "rawWord": 250,
+            "receipt": {
+              "site": 6,
+              "entry": 240,
+              "credit": 119,
+              "incomingSlot": 1,
+              "ordinal": 40,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 9,
+            "entry": 236,
+            "credit": 116,
+            "side": 2,
+            "payee": 6,
+            "ordinal": 40,
+            "rawWord": 250,
+            "receipt": {
+              "site": 6,
+              "entry": 240,
+              "credit": 119,
+              "incomingSlot": 1,
+              "ordinal": 40,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 10,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 10,
+            "entry": 250,
+            "credit": 123,
+            "side": 1,
+            "payee": 19,
+            "ordinal": 43,
+            "rawWord": 249,
+            "receipt": {
+              "site": 19,
+              "entry": 234,
+              "credit": 116,
+              "incomingSlot": 0,
+              "ordinal": 43,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 10,
+            "entry": 250,
+            "credit": 123,
+            "side": 1,
+            "payee": 19,
+            "ordinal": 43,
+            "rawWord": 249,
+            "receipt": {
+              "site": 19,
+              "entry": 234,
+              "credit": 116,
+              "incomingSlot": 0,
+              "ordinal": 43,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 11,
+          "currentPaid": 1,
+          "fundedPaid": 1,
+          "turn": 1,
+          "currentForecast": 2,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 11,
+            "entry": 274,
+            "credit": 135,
+            "side": 1,
+            "payee": 18,
+            "ordinal": 47,
+            "rawWord": 249,
+            "receipt": {
+              "site": 18,
+              "entry": 242,
+              "credit": 120,
+              "incomingSlot": 0,
+              "ordinal": 47,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 11,
+            "entry": 276,
+            "credit": 136,
+            "side": 2,
+            "payee": 0,
+            "ordinal": 47,
+            "rawWord": 250,
+            "receipt": {
+              "site": 0,
+              "entry": 304,
+              "credit": 140,
+              "incomingSlot": 2,
+              "ordinal": 47,
+              "rawWord": 253
+            }
+          }
+        },
+        {
+          "site": 12,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 2,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 12,
+            "entry": 240,
+            "credit": 118,
+            "side": 2,
+            "payee": 15,
+            "ordinal": 41,
+            "rawWord": 250,
+            "receipt": {
+              "site": 15,
+              "entry": 234,
+              "credit": 116,
+              "incomingSlot": 1,
+              "ordinal": 41,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 12,
+            "entry": 240,
+            "credit": 118,
+            "side": 2,
+            "payee": 15,
+            "ordinal": 41,
+            "rawWord": 250,
+            "receipt": {
+              "site": 15,
+              "entry": 234,
+              "credit": 116,
+              "incomingSlot": 1,
+              "ordinal": 41,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 13,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 13,
+            "entry": 236,
+            "credit": 116,
+            "side": 1,
+            "payee": 22,
+            "ordinal": 40,
+            "rawWord": 249,
+            "receipt": {
+              "site": 22,
+              "entry": 194,
+              "credit": 96,
+              "incomingSlot": 0,
+              "ordinal": 40,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 13,
+            "entry": 236,
+            "credit": 116,
+            "side": 1,
+            "payee": 22,
+            "ordinal": 40,
+            "rawWord": 249,
+            "receipt": {
+              "site": 22,
+              "entry": 194,
+              "credit": 96,
+              "incomingSlot": 0,
+              "ordinal": 40,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 14,
+          "currentPaid": 0,
+          "fundedPaid": 1,
+          "turn": 0,
+          "currentForecast": 2,
+          "fundingForecast": 0,
+          "reference": {
+            "site": 14,
+            "entry": 242,
+            "credit": 119,
+            "side": 2,
+            "payee": 11,
+            "ordinal": 41,
+            "rawWord": 250,
+            "receipt": {
+              "site": 11,
+              "entry": 274,
+              "credit": 136,
+              "incomingSlot": 1,
+              "ordinal": 41,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 14,
+            "entry": 242,
+            "credit": 119,
+            "side": 2,
+            "payee": 11,
+            "ordinal": 41,
+            "rawWord": 250,
+            "receipt": {
+              "site": 11,
+              "entry": 276,
+              "credit": 137,
+              "incomingSlot": 1,
+              "ordinal": 41,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 15,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 2,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 15,
+            "entry": 234,
+            "credit": 115,
+            "side": 2,
+            "payee": 10,
+            "ordinal": 40,
+            "rawWord": 250,
+            "receipt": {
+              "site": 10,
+              "entry": 250,
+              "credit": 124,
+              "incomingSlot": 1,
+              "ordinal": 40,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 15,
+            "entry": 234,
+            "credit": 115,
+            "side": 2,
+            "payee": 10,
+            "ordinal": 40,
+            "rawWord": 250,
+            "receipt": {
+              "site": 10,
+              "entry": 250,
+              "credit": 124,
+              "incomingSlot": 1,
+              "ordinal": 40,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 16,
+          "currentPaid": 0,
+          "fundedPaid": 1,
+          "turn": 0,
+          "currentForecast": 0,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 16,
+            "entry": 240,
+            "credit": 118,
+            "side": 0,
+            "payee": 19,
+            "ordinal": 41,
+            "rawWord": 248,
+            "receipt": {
+              "site": 19,
+              "entry": 234,
+              "credit": 116,
+              "incomingSlot": 1,
+              "ordinal": 41,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 16,
+            "entry": 240,
+            "credit": 118,
+            "side": 0,
+            "payee": 19,
+            "ordinal": 41,
+            "rawWord": 248,
+            "receipt": {
+              "site": 19,
+              "entry": 234,
+              "credit": 116,
+              "incomingSlot": 1,
+              "ordinal": 41,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 17,
+          "currentPaid": 1,
+          "fundedPaid": 2,
+          "turn": 1,
+          "currentForecast": 2,
+          "fundingForecast": 0,
+          "reference": {
+            "site": 17,
+            "entry": 236,
+            "credit": 116,
+            "side": 1,
+            "payee": 26,
+            "ordinal": 40,
+            "rawWord": 249,
+            "receipt": {
+              "site": 26,
+              "entry": 196,
+              "credit": 97,
+              "incomingSlot": 0,
+              "ordinal": 40,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 17,
+            "entry": 238,
+            "credit": 117,
+            "side": 2,
+            "payee": 4,
+            "ordinal": 41,
+            "rawWord": 250,
+            "receipt": {
+              "site": 4,
+              "entry": 254,
+              "credit": 126,
+              "incomingSlot": 2,
+              "ordinal": 41,
+              "rawWord": 253
+            }
+          }
+        },
+        {
+          "site": 18,
+          "currentPaid": 1,
+          "fundedPaid": 1,
+          "turn": 1,
+          "currentForecast": 0,
+          "fundingForecast": 0,
+          "reference": {
+            "site": 18,
+            "entry": 242,
+            "credit": 119,
+            "side": 2,
+            "payee": 17,
+            "ordinal": 41,
+            "rawWord": 250,
+            "receipt": {
+              "site": 17,
+              "entry": 236,
+              "credit": 117,
+              "incomingSlot": 1,
+              "ordinal": 41,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 18,
+            "entry": 244,
+            "credit": 120,
+            "side": 0,
+            "payee": 11,
+            "ordinal": 42,
+            "rawWord": 248,
+            "receipt": {
+              "site": 11,
+              "entry": 276,
+              "credit": 137,
+              "incomingSlot": 2,
+              "ordinal": 42,
+              "rawWord": 253
+            }
+          }
+        },
+        {
+          "site": 19,
+          "currentPaid": 0,
+          "fundedPaid": 1,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 19,
+            "entry": 234,
+            "credit": 115,
+            "side": 1,
+            "payee": 30,
+            "ordinal": 40,
+            "rawWord": 249,
+            "receipt": {
+              "site": 30,
+              "entry": 194,
+              "credit": 96,
+              "incomingSlot": 0,
+              "ordinal": 40,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 19,
+            "entry": 234,
+            "credit": 115,
+            "side": 1,
+            "payee": 30,
+            "ordinal": 40,
+            "rawWord": 249,
+            "receipt": {
+              "site": 30,
+              "entry": 194,
+              "credit": 96,
+              "incomingSlot": 0,
+              "ordinal": 40,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 20,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 20,
+            "entry": 196,
+            "credit": 96,
+            "side": 1,
+            "payee": 33,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 33,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 0,
+              "ordinal": 34,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 20,
+            "entry": 196,
+            "credit": 96,
+            "side": 1,
+            "payee": 33,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 33,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 0,
+              "ordinal": 34,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 21,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 21,
+            "entry": 196,
+            "credit": 96,
+            "side": 1,
+            "payee": 32,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 32,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 0,
+              "ordinal": 34,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 21,
+            "entry": 196,
+            "credit": 96,
+            "side": 1,
+            "payee": 32,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 32,
+              "entry": 138,
+              "credit": 68,
+              "incomingSlot": 0,
+              "ordinal": 34,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 22,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 22,
+            "entry": 194,
+            "credit": 95,
+            "side": 1,
+            "payee": 35,
+            "ordinal": 33,
+            "rawWord": 249,
+            "receipt": {
+              "site": 35,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 0,
+              "ordinal": 33,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 22,
+            "entry": 194,
+            "credit": 95,
+            "side": 1,
+            "payee": 35,
+            "ordinal": 33,
+            "rawWord": 249,
+            "receipt": {
+              "site": 35,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 0,
+              "ordinal": 33,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 23,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 23,
+            "entry": 198,
+            "credit": 97,
+            "side": 1,
+            "payee": 34,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 34,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 0,
+              "ordinal": 34,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 23,
+            "entry": 198,
+            "credit": 97,
+            "side": 1,
+            "payee": 34,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 34,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 0,
+              "ordinal": 34,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 24,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 24,
+            "entry": 196,
+            "credit": 96,
+            "side": 1,
+            "payee": 33,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 33,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 24,
+            "entry": 196,
+            "credit": 96,
+            "side": 1,
+            "payee": 33,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 33,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 25,
+          "currentPaid": 1,
+          "fundedPaid": 1,
+          "turn": 1,
+          "currentForecast": 2,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 25,
+            "entry": 198,
+            "credit": 97,
+            "side": 1,
+            "payee": 32,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 32,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 25,
+            "entry": 200,
+            "credit": 98,
+            "side": 2,
+            "payee": 8,
+            "ordinal": 34,
+            "rawWord": 250,
+            "receipt": {
+              "site": 8,
+              "entry": 245,
+              "credit": 121,
+              "incomingSlot": 2,
+              "ordinal": 34,
+              "rawWord": 253
+            }
+          }
+        },
+        {
+          "site": 26,
+          "currentPaid": 1,
+          "fundedPaid": 2,
+          "turn": 1,
+          "currentForecast": 0,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 26,
+            "entry": 196,
+            "credit": 96,
+            "side": 2,
+            "payee": 25,
+            "ordinal": 34,
+            "rawWord": 250,
+            "receipt": {
+              "site": 25,
+              "entry": 198,
+              "credit": 98,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 26,
+            "entry": 198,
+            "credit": 97,
+            "side": 0,
+            "payee": 17,
+            "ordinal": 34,
+            "rawWord": 248,
+            "receipt": {
+              "site": 17,
+              "entry": 238,
+              "credit": 118,
+              "incomingSlot": 2,
+              "ordinal": 34,
+              "rawWord": 253
+            }
+          }
+        },
+        {
+          "site": 27,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 27,
+            "entry": 196,
+            "credit": 96,
+            "side": 1,
+            "payee": 36,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 36,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 0,
+              "ordinal": 34,
+              "rawWord": 251
+            }
+          },
+          "exposed": {
+            "site": 27,
+            "entry": 196,
+            "credit": 96,
+            "side": 1,
+            "payee": 36,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 36,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 0,
+              "ordinal": 34,
+              "rawWord": 251
+            }
+          }
+        },
+        {
+          "site": 28,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 2,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 28,
+            "entry": 198,
+            "credit": 97,
+            "side": 2,
+            "payee": 31,
+            "ordinal": 34,
+            "rawWord": 250,
+            "receipt": {
+              "site": 31,
+              "entry": 198,
+              "credit": 98,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 28,
+            "entry": 198,
+            "credit": 97,
+            "side": 2,
+            "payee": 31,
+            "ordinal": 34,
+            "rawWord": 250,
+            "receipt": {
+              "site": 31,
+              "entry": 198,
+              "credit": 98,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 29,
+          "currentPaid": 0,
+          "fundedPaid": 1,
+          "turn": 0,
+          "currentForecast": 0,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 29,
+            "entry": 196,
+            "credit": 96,
+            "side": 0,
+            "payee": 14,
+            "ordinal": 34,
+            "rawWord": 248,
+            "receipt": {
+              "site": 14,
+              "entry": 242,
+              "credit": 120,
+              "incomingSlot": 2,
+              "ordinal": 34,
+              "rawWord": 253
+            }
+          },
+          "exposed": {
+            "site": 29,
+            "entry": 196,
+            "credit": 96,
+            "side": 0,
+            "payee": 14,
+            "ordinal": 34,
+            "rawWord": 248,
+            "receipt": {
+              "site": 14,
+              "entry": 242,
+              "credit": 120,
+              "incomingSlot": 2,
+              "ordinal": 34,
+              "rawWord": 253
+            }
+          }
+        },
+        {
+          "site": 30,
+          "currentPaid": 0,
+          "fundedPaid": 2,
+          "turn": 0,
+          "currentForecast": 0,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 30,
+            "entry": 194,
+            "credit": 95,
+            "side": 0,
+            "payee": 29,
+            "ordinal": 33,
+            "rawWord": 248,
+            "receipt": {
+              "site": 29,
+              "entry": 196,
+              "credit": 97,
+              "incomingSlot": 1,
+              "ordinal": 33,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 30,
+            "entry": 194,
+            "credit": 95,
+            "side": 0,
+            "payee": 29,
+            "ordinal": 33,
+            "rawWord": 248,
+            "receipt": {
+              "site": 29,
+              "entry": 196,
+              "credit": 97,
+              "incomingSlot": 1,
+              "ordinal": 33,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 31,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 31,
+            "entry": 198,
+            "credit": 97,
+            "side": 1,
+            "payee": 36,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 36,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          },
+          "exposed": {
+            "site": 31,
+            "entry": 198,
+            "credit": 97,
+            "side": 1,
+            "payee": 36,
+            "ordinal": 34,
+            "rawWord": 249,
+            "receipt": {
+              "site": 36,
+              "entry": 136,
+              "credit": 67,
+              "incomingSlot": 1,
+              "ordinal": 34,
+              "rawWord": 252
+            }
+          }
+        },
+        {
+          "site": 32,
+          "currentPaid": 1,
+          "fundedPaid": 0,
+          "turn": 1,
+          "currentForecast": 2,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 32,
+            "entry": 136,
+            "credit": 66,
+            "side": 1,
+            "payee": 40,
+            "ordinal": 24,
+            "rawWord": 249,
+            "receipt": null
+          },
+          "exposed": {
+            "site": 32,
+            "entry": 138,
+            "credit": 67,
+            "side": 2,
+            "payee": 21,
+            "ordinal": 24,
+            "rawWord": 250,
+            "receipt": {
+              "site": 21,
+              "entry": 196,
+              "credit": 97,
+              "incomingSlot": 2,
+              "ordinal": 24,
+              "rawWord": 253
+            }
+          }
+        },
+        {
+          "site": 33,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 0,
+          "fundingForecast": 0,
+          "reference": {
+            "site": 33,
+            "entry": 136,
+            "credit": 66,
+            "side": 0,
+            "payee": 24,
+            "ordinal": 24,
+            "rawWord": 248,
+            "receipt": {
+              "site": 24,
+              "entry": 196,
+              "credit": 97,
+              "incomingSlot": 2,
+              "ordinal": 24,
+              "rawWord": 253
+            }
+          },
+          "exposed": {
+            "site": 33,
+            "entry": 136,
+            "credit": 66,
+            "side": 0,
+            "payee": 24,
+            "ordinal": 24,
+            "rawWord": 248,
+            "receipt": {
+              "site": 24,
+              "entry": 196,
+              "credit": 97,
+              "incomingSlot": 2,
+              "ordinal": 24,
+              "rawWord": 253
+            }
+          }
+        },
+        {
+          "site": 34,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 0,
+          "fundingForecast": 0,
+          "reference": {
+            "site": 34,
+            "entry": 136,
+            "credit": 66,
+            "side": 0,
+            "payee": 23,
+            "ordinal": 24,
+            "rawWord": 248,
+            "receipt": {
+              "site": 23,
+              "entry": 198,
+              "credit": 98,
+              "incomingSlot": 2,
+              "ordinal": 24,
+              "rawWord": 253
+            }
+          },
+          "exposed": {
+            "site": 34,
+            "entry": 136,
+            "credit": 66,
+            "side": 0,
+            "payee": 23,
+            "ordinal": 24,
+            "rawWord": 248,
+            "receipt": {
+              "site": 23,
+              "entry": 198,
+              "credit": 98,
+              "incomingSlot": 2,
+              "ordinal": 24,
+              "rawWord": 253
+            }
+          }
+        },
+        {
+          "site": 35,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 2,
+          "fundingForecast": 2,
+          "reference": {
+            "site": 35,
+            "entry": 136,
+            "credit": 66,
+            "side": 2,
+            "payee": 28,
+            "ordinal": 24,
+            "rawWord": 250,
+            "receipt": {
+              "site": 28,
+              "entry": 198,
+              "credit": 98,
+              "incomingSlot": 2,
+              "ordinal": 24,
+              "rawWord": 253
+            }
+          },
+          "exposed": {
+            "site": 35,
+            "entry": 136,
+            "credit": 66,
+            "side": 2,
+            "payee": 28,
+            "ordinal": 24,
+            "rawWord": 250,
+            "receipt": {
+              "site": 28,
+              "entry": 198,
+              "credit": 98,
+              "incomingSlot": 2,
+              "ordinal": 24,
+              "rawWord": 253
+            }
+          }
+        },
+        {
+          "site": 36,
+          "currentPaid": 0,
+          "fundedPaid": 0,
+          "turn": 0,
+          "currentForecast": 1,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 36,
+            "entry": 136,
+            "credit": 66,
+            "side": 1,
+            "payee": 40,
+            "ordinal": 24,
+            "rawWord": 249,
+            "receipt": null
+          },
+          "exposed": {
+            "site": 36,
+            "entry": 136,
+            "credit": 66,
+            "side": 1,
+            "payee": 40,
+            "ordinal": 24,
+            "rawWord": 249,
+            "receipt": null
+          }
+        },
+        {
+          "site": 37,
+          "currentPaid": 0,
+          "fundedPaid": 2,
+          "turn": 0,
+          "currentForecast": 2,
+          "fundingForecast": 1,
+          "reference": {
+            "site": 37,
+            "entry": 136,
+            "credit": 66,
+            "side": 2,
+            "payee": 26,
+            "ordinal": 24,
+            "rawWord": 250,
+            "receipt": {
+              "site": 26,
+              "entry": 196,
+              "credit": 97,
+              "incomingSlot": 2,
+              "ordinal": 24,
+              "rawWord": 253
+            }
+          },
+          "exposed": {
+            "site": 37,
+            "entry": 136,
+            "credit": 66,
+            "side": 2,
+            "payee": 26,
+            "ordinal": 24,
+            "rawWord": 250,
+            "receipt": {
+              "site": 26,
+              "entry": 198,
+              "credit": 98,
+              "incomingSlot": 2,
+              "ordinal": 24,
+              "rawWord": 253
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

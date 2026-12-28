@@ -1,0 +1,1602 @@
+{
+  "1499": {
+    "rotary": {
+      "0": [
+        {
+          "firstPair": [
+            [
+              0,
+              2
+            ]
+          ],
+          "mechanicsAt4": "ebb81c70f12e1edab1e75a0ec91f7b248dc92826ce18370afc9639efe195bc5b",
+          "firstIssue": {
+            "owner": [
+              "3",
+              0
+            ],
+            "version": 2,
+            "previous": 1,
+            "kind": "debit",
+            "peer": [
+              "1",
+              1
+            ],
+            "gateway": 0,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              0,
+              1
+            ]
+          },
+          "firstPayee": 13,
+          "totalIssuedThroughEachSide": [
+            3,
+            3,
+            2
+          ],
+          "continuation": {
+            "paymentsFrom2ThroughCollection": 761,
+            "distinctExteriorStations": 225,
+            "routeSHA256": "d177a98f145a321b1bf94745cce5f2b8a94ee12a5bca3874492e61c485e340f5"
+          }
+        },
+        {
+          "firstPair": [
+            [
+              1,
+              2
+            ]
+          ],
+          "mechanicsAt4": "ebb81c70f12e1edab1e75a0ec91f7b248dc92826ce18370afc9639efe195bc5b",
+          "firstIssue": {
+            "owner": [
+              "3",
+              0
+            ],
+            "version": 2,
+            "previous": 1,
+            "kind": "debit",
+            "peer": [
+              "1",
+              1
+            ],
+            "gateway": 0,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              0,
+              1
+            ]
+          },
+          "firstPayee": 13,
+          "totalIssuedThroughEachSide": [
+            3,
+            3,
+            2
+          ],
+          "continuation": {
+            "paymentsFrom2ThroughCollection": 761,
+            "distinctExteriorStations": 225,
+            "routeSHA256": "d177a98f145a321b1bf94745cce5f2b8a94ee12a5bca3874492e61c485e340f5"
+          }
+        }
+      ],
+      "1": [
+        {
+          "firstPair": [
+            [
+              0,
+              2
+            ]
+          ],
+          "mechanicsAt4": "66a48a7ef7ce7ede767183a9fc2f31cfe77ec0edf9d9aac09f8e64e77d0f0e99",
+          "firstIssue": {
+            "owner": [
+              "3",
+              0
+            ],
+            "version": 2,
+            "previous": 1,
+            "kind": "debit",
+            "peer": [
+              "2",
+              1
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ]
+          },
+          "firstPayee": 15,
+          "totalIssuedThroughEachSide": [
+            2,
+            3,
+            2
+          ],
+          "continuation": {
+            "paymentsFrom2ThroughCollection": 757,
+            "distinctExteriorStations": 225,
+            "routeSHA256": "a099595945fbdf889f01e33752956827ee65d34f7702820e7184215954684338"
+          }
+        },
+        {
+          "firstPair": [
+            [
+              1,
+              2
+            ]
+          ],
+          "mechanicsAt4": "66a48a7ef7ce7ede767183a9fc2f31cfe77ec0edf9d9aac09f8e64e77d0f0e99",
+          "firstIssue": {
+            "owner": [
+              "3",
+              0
+            ],
+            "version": 2,
+            "previous": 1,
+            "kind": "debit",
+            "peer": [
+              "2",
+              1
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ]
+          },
+          "firstPayee": 15,
+          "totalIssuedThroughEachSide": [
+            2,
+            3,
+            2
+          ],
+          "continuation": {
+            "paymentsFrom2ThroughCollection": 757,
+            "distinctExteriorStations": 225,
+            "routeSHA256": "a099595945fbdf889f01e33752956827ee65d34f7702820e7184215954684338"
+          }
+        }
+      ],
+      "2": [
+        {
+          "firstPair": [
+            [
+              0,
+              2
+            ]
+          ],
+          "mechanicsAt4": "718b44ad28fa8a01a5ddc5046d5b93efc7f18643f5c51f8d3ac01c5fb24527ac",
+          "firstIssue": {
+            "owner": [
+              "3",
+              0
+            ],
+            "version": 2,
+            "previous": 1,
+            "kind": "debit",
+            "peer": [
+              "0",
+              1
+            ],
+            "gateway": 7,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              2,
+              1
+            ]
+          },
+          "firstPayee": 1,
+          "totalIssuedThroughEachSide": [
+            2,
+            2,
+            3
+          ],
+          "continuation": {
+            "paymentsFrom2ThroughCollection": 757,
+            "distinctExteriorStations": 225,
+            "routeSHA256": "4eaa556752ce0f39d2cd386640a391b67ad6a5d7132fb9661870e1d580c6f8d8"
+          }
+        },
+        {
+          "firstPair": [
+            [
+              1,
+              2
+            ]
+          ],
+          "mechanicsAt4": "718b44ad28fa8a01a5ddc5046d5b93efc7f18643f5c51f8d3ac01c5fb24527ac",
+          "firstIssue": {
+            "owner": [
+              "3",
+              0
+            ],
+            "version": 2,
+            "previous": 1,
+            "kind": "debit",
+            "peer": [
+              "0",
+              1
+            ],
+            "gateway": 7,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              2,
+              1
+            ]
+          },
+          "firstPayee": 1,
+          "totalIssuedThroughEachSide": [
+            2,
+            2,
+            3
+          ],
+          "continuation": {
+            "paymentsFrom2ThroughCollection": 757,
+            "distinctExteriorStations": 225,
+            "routeSHA256": "4eaa556752ce0f39d2cd386640a391b67ad6a5d7132fb9661870e1d580c6f8d8"
+          }
+        }
+      ]
+    },
+    "announcement": {
+      "forward-normal": [
+        {
+          "firstPair": [
+            [
+              0,
+              2
+            ]
+          ],
+          "mechanicsAt4": "ebb81c70f12e1edab1e75a0ec91f7b248dc92826ce18370afc9639efe195bc5b",
+          "referenceAdmission": [
+            [
+              4,
+              1,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": true,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 1,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 1
+        },
+        {
+          "firstPair": [
+            [
+              1,
+              2
+            ]
+          ],
+          "mechanicsAt4": "ebb81c70f12e1edab1e75a0ec91f7b248dc92826ce18370afc9639efe195bc5b",
+          "referenceAdmission": [
+            [
+              4,
+              3,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": false,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 2,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 2
+        }
+      ],
+      "forward-inverse": [
+        {
+          "firstPair": [
+            [
+              0,
+              2
+            ]
+          ],
+          "mechanicsAt4": "ebb81c70f12e1edab1e75a0ec91f7b248dc92826ce18370afc9639efe195bc5b",
+          "referenceAdmission": [
+            [
+              4,
+              3,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": false,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 2,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 2
+        },
+        {
+          "firstPair": [
+            [
+              1,
+              2
+            ]
+          ],
+          "mechanicsAt4": "ebb81c70f12e1edab1e75a0ec91f7b248dc92826ce18370afc9639efe195bc5b",
+          "referenceAdmission": [
+            [
+              4,
+              1,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": true,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 1,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 1
+        }
+      ],
+      "forward-early": [
+        {
+          "firstPair": [
+            [
+              0,
+              2
+            ]
+          ],
+          "mechanicsAt4": "ebb81c70f12e1edab1e75a0ec91f7b248dc92826ce18370afc9639efe195bc5b",
+          "referenceAdmission": [
+            [
+              4,
+              1,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": true,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 1,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 1
+        },
+        {
+          "firstPair": [
+            [
+              1,
+              2
+            ]
+          ],
+          "mechanicsAt4": "ebb81c70f12e1edab1e75a0ec91f7b248dc92826ce18370afc9639efe195bc5b",
+          "referenceAdmission": [
+            [
+              4,
+              1,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": true,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 1,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 1
+        }
+      ],
+      "forward-late": [
+        {
+          "firstPair": [
+            [
+              0,
+              2
+            ]
+          ],
+          "mechanicsAt4": "ebb81c70f12e1edab1e75a0ec91f7b248dc92826ce18370afc9639efe195bc5b",
+          "referenceAdmission": [
+            [
+              4,
+              3,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": false,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 2,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 2
+        },
+        {
+          "firstPair": [
+            [
+              1,
+              2
+            ]
+          ],
+          "mechanicsAt4": "ebb81c70f12e1edab1e75a0ec91f7b248dc92826ce18370afc9639efe195bc5b",
+          "referenceAdmission": [
+            [
+              4,
+              3,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": false,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 2,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 2
+        }
+      ],
+      "together-normal": [
+        {
+          "firstPair": [],
+          "mechanicsAt4": "ebb81c70f12e1edab1e75a0ec91f7b248dc92826ce18370afc9639efe195bc5b",
+          "referenceAdmission": [
+            [
+              4,
+              3,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": false,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 2,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 2
+        },
+        {
+          "firstPair": [],
+          "mechanicsAt4": "ebb81c70f12e1edab1e75a0ec91f7b248dc92826ce18370afc9639efe195bc5b",
+          "referenceAdmission": [
+            [
+              4,
+              3,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": false,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 2,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 2
+        }
+      ]
+    }
+  },
+  "1501": {
+    "rotary": {
+      "0": [
+        {
+          "firstPair": [
+            [
+              0,
+              2
+            ]
+          ],
+          "mechanicsAt4": "3c5f812d45f41696568a97389123af2dbe2c1b71b3287ba925b1b610de5bc0f2",
+          "firstIssue": {
+            "owner": [
+              "3",
+              0
+            ],
+            "version": 2,
+            "previous": 1,
+            "kind": "debit",
+            "peer": [
+              "1",
+              1
+            ],
+            "gateway": 0,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              0,
+              1
+            ]
+          },
+          "firstPayee": 13,
+          "totalIssuedThroughEachSide": [
+            2,
+            2,
+            2
+          ],
+          "continuation": {
+            "paymentsFrom2ThroughCollection": 441,
+            "distinctExteriorStations": 147,
+            "routeSHA256": "8a5d3a6e822abc226617dc3b854a24900f204c11b59ce7d3bb5133598f657307"
+          }
+        },
+        {
+          "firstPair": [
+            [
+              1,
+              2
+            ]
+          ],
+          "mechanicsAt4": "3c5f812d45f41696568a97389123af2dbe2c1b71b3287ba925b1b610de5bc0f2",
+          "firstIssue": {
+            "owner": [
+              "3",
+              0
+            ],
+            "version": 2,
+            "previous": 1,
+            "kind": "debit",
+            "peer": [
+              "1",
+              1
+            ],
+            "gateway": 0,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              0,
+              1
+            ]
+          },
+          "firstPayee": 13,
+          "totalIssuedThroughEachSide": [
+            2,
+            2,
+            2
+          ],
+          "continuation": {
+            "paymentsFrom2ThroughCollection": 441,
+            "distinctExteriorStations": 147,
+            "routeSHA256": "8a5d3a6e822abc226617dc3b854a24900f204c11b59ce7d3bb5133598f657307"
+          }
+        }
+      ],
+      "1": [
+        {
+          "firstPair": [
+            [
+              0,
+              2
+            ]
+          ],
+          "mechanicsAt4": "76374a9e974934175c06b8c686289029fec1863386f31f24a757733695b3d0bd",
+          "firstIssue": {
+            "owner": [
+              "3",
+              0
+            ],
+            "version": 2,
+            "previous": 1,
+            "kind": "debit",
+            "peer": [
+              "2",
+              1
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ]
+          },
+          "firstPayee": 15,
+          "totalIssuedThroughEachSide": [
+            1,
+            2,
+            2
+          ],
+          "continuation": {
+            "paymentsFrom2ThroughCollection": 437,
+            "distinctExteriorStations": 147,
+            "routeSHA256": "cb5b62d34541b118994276bdce4e55c47ab228174c6fa970268a90edf0c7f14a"
+          }
+        },
+        {
+          "firstPair": [
+            [
+              1,
+              2
+            ]
+          ],
+          "mechanicsAt4": "76374a9e974934175c06b8c686289029fec1863386f31f24a757733695b3d0bd",
+          "firstIssue": {
+            "owner": [
+              "3",
+              0
+            ],
+            "version": 2,
+            "previous": 1,
+            "kind": "debit",
+            "peer": [
+              "2",
+              1
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ]
+          },
+          "firstPayee": 15,
+          "totalIssuedThroughEachSide": [
+            1,
+            2,
+            2
+          ],
+          "continuation": {
+            "paymentsFrom2ThroughCollection": 437,
+            "distinctExteriorStations": 147,
+            "routeSHA256": "cb5b62d34541b118994276bdce4e55c47ab228174c6fa970268a90edf0c7f14a"
+          }
+        }
+      ],
+      "2": [
+        {
+          "firstPair": [
+            [
+              0,
+              2
+            ]
+          ],
+          "mechanicsAt4": "ae05172233461aa65cd3565207114ac3cb16b4285711efb4d2c9e0791f0ae466",
+          "firstIssue": {
+            "owner": [
+              "3",
+              0
+            ],
+            "version": 2,
+            "previous": 1,
+            "kind": "debit",
+            "peer": [
+              "0",
+              1
+            ],
+            "gateway": 7,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              2,
+              1
+            ]
+          },
+          "firstPayee": 1,
+          "totalIssuedThroughEachSide": [
+            1,
+            1,
+            2
+          ],
+          "continuation": {
+            "paymentsFrom2ThroughCollection": 377,
+            "distinctExteriorStations": 130,
+            "routeSHA256": "3cbb11c06ddf2e1613671ce8cf362dfc92ebfbc66bc9114e3d9adb8e8113cebc"
+          }
+        },
+        {
+          "firstPair": [
+            [
+              1,
+              2
+            ]
+          ],
+          "mechanicsAt4": "ae05172233461aa65cd3565207114ac3cb16b4285711efb4d2c9e0791f0ae466",
+          "firstIssue": {
+            "owner": [
+              "3",
+              0
+            ],
+            "version": 2,
+            "previous": 1,
+            "kind": "debit",
+            "peer": [
+              "0",
+              1
+            ],
+            "gateway": 7,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              2,
+              1
+            ]
+          },
+          "firstPayee": 1,
+          "totalIssuedThroughEachSide": [
+            1,
+            1,
+            2
+          ],
+          "continuation": {
+            "paymentsFrom2ThroughCollection": 377,
+            "distinctExteriorStations": 130,
+            "routeSHA256": "3cbb11c06ddf2e1613671ce8cf362dfc92ebfbc66bc9114e3d9adb8e8113cebc"
+          }
+        }
+      ]
+    },
+    "announcement": {
+      "forward-normal": [
+        {
+          "firstPair": [
+            [
+              0,
+              2
+            ]
+          ],
+          "mechanicsAt4": "3c5f812d45f41696568a97389123af2dbe2c1b71b3287ba925b1b610de5bc0f2",
+          "referenceAdmission": [
+            [
+              4,
+              1,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": true,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 1,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 1
+        },
+        {
+          "firstPair": [
+            [
+              1,
+              2
+            ]
+          ],
+          "mechanicsAt4": "3c5f812d45f41696568a97389123af2dbe2c1b71b3287ba925b1b610de5bc0f2",
+          "referenceAdmission": [
+            [
+              4,
+              3,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": false,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 2,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 2
+        }
+      ],
+      "forward-inverse": [
+        {
+          "firstPair": [
+            [
+              0,
+              2
+            ]
+          ],
+          "mechanicsAt4": "3c5f812d45f41696568a97389123af2dbe2c1b71b3287ba925b1b610de5bc0f2",
+          "referenceAdmission": [
+            [
+              4,
+              3,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": false,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 2,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 2
+        },
+        {
+          "firstPair": [
+            [
+              1,
+              2
+            ]
+          ],
+          "mechanicsAt4": "3c5f812d45f41696568a97389123af2dbe2c1b71b3287ba925b1b610de5bc0f2",
+          "referenceAdmission": [
+            [
+              4,
+              1,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": true,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 1,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 1
+        }
+      ],
+      "forward-early": [
+        {
+          "firstPair": [
+            [
+              0,
+              2
+            ]
+          ],
+          "mechanicsAt4": "3c5f812d45f41696568a97389123af2dbe2c1b71b3287ba925b1b610de5bc0f2",
+          "referenceAdmission": [
+            [
+              4,
+              1,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": true,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 1,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 1
+        },
+        {
+          "firstPair": [
+            [
+              1,
+              2
+            ]
+          ],
+          "mechanicsAt4": "3c5f812d45f41696568a97389123af2dbe2c1b71b3287ba925b1b610de5bc0f2",
+          "referenceAdmission": [
+            [
+              4,
+              1,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": true,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 1,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 1
+        }
+      ],
+      "forward-late": [
+        {
+          "firstPair": [
+            [
+              0,
+              2
+            ]
+          ],
+          "mechanicsAt4": "3c5f812d45f41696568a97389123af2dbe2c1b71b3287ba925b1b610de5bc0f2",
+          "referenceAdmission": [
+            [
+              4,
+              3,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": false,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 2,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 2
+        },
+        {
+          "firstPair": [
+            [
+              1,
+              2
+            ]
+          ],
+          "mechanicsAt4": "3c5f812d45f41696568a97389123af2dbe2c1b71b3287ba925b1b610de5bc0f2",
+          "referenceAdmission": [
+            [
+              4,
+              3,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": false,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 2,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 2
+        }
+      ],
+      "together-normal": [
+        {
+          "firstPair": [],
+          "mechanicsAt4": "3c5f812d45f41696568a97389123af2dbe2c1b71b3287ba925b1b610de5bc0f2",
+          "referenceAdmission": [
+            [
+              4,
+              3,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": false,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 2,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 2
+        },
+        {
+          "firstPair": [],
+          "mechanicsAt4": "3c5f812d45f41696568a97389123af2dbe2c1b71b3287ba925b1b610de5bc0f2",
+          "referenceAdmission": [
+            [
+              4,
+              3,
+              [
+                1
+              ]
+            ]
+          ],
+          "early": false,
+          "receipt15": {
+            "owner": [
+              "2",
+              1
+            ],
+            "version": 1,
+            "previous": 0,
+            "kind": "credit",
+            "peer": [
+              "3",
+              0
+            ],
+            "gateway": 1,
+            "clock": {
+              "credit": 1,
+              "laps": 0,
+              "sector": 1
+            },
+            "packetLabels": 7,
+            "contact": [
+              [
+                "3",
+                0
+              ],
+              1,
+              1
+            ],
+            "latestForeignCredit": 2,
+            "peerFirstGateway": 0
+          },
+          "reportedCreditOf4": 2
+        }
+      ]
+    }
+  }
+}
