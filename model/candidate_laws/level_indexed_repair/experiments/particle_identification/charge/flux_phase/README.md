@@ -35,3 +35,5 @@ Simultaneous complex measurement errors \(\epsilon_j\) imply uncertainty at most
 An independent bound on the **mean square electric charge** can identify or bound the true neutral and negative-unit fractions even when the integer charge roster is unbounded. On an enclosed, calibrated source a positive field-energy budget can supply this second reading. [Sharp finite bound and controls](MOMENT.md)
 
 Run `python3 -IBS read.py` for the native route checks, both charge alternatives, the single-traveller forecast and exact finite-grid checks.
+
+A second relative reading can distinguish the two unresolved charge distributions above if the first reference is kept. Observer 5 performed this comparison on three resident payment slots. The conditional histogram, reference-renewal control and independent charge calibration needed for applying it to particles are given in the [shared-reference experiment](../../../../openwave/charge_profile/shared_reference/README.md).

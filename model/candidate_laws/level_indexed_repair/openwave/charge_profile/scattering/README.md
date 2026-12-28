@@ -39,7 +39,7 @@ For any further finite sequence of these mounted trains with adequate funding an
 
 The measurements attach the target assay, the outward ticket, the optical comparison and the aligned reference to a single named interaction and local clock. They test a possible electric reader for OW-01, OW-14 and OW-20. For a physical identification, a probe still has to distinguish independently calibrated opposite electric sources after time alignment and separate that response from route, internal coupling and local funding. These experiments provide the timing and signed-inventory controls. No length, momentum transfer, electron unit or reciprocal force has been inferred from these books.
 
-Using this repeatable measurement, observer 0 can also select any subset of the three resident signs. Both values in an accepted pair give 0 the same compact book. After the selection, 5 still reads each original sign. [Sharp conditioning on the measured signs](conditioning/README.md)
+Using this repeatable measurement, observer 0 can also select any subset of the three resident signs. Both values in an accepted pair give 0 the same compact book. After the selection, 5 still reads each original sign. [Sharp conditioning on the measured signs](conditioning/README.md) A second independently actuated contact tests whether a response reversing with both drives scales as an electric interaction would under a linear impulse calibration. [Doubled-drive and order controls](counterprobe/README.md)
 
 Run `python3 -IBS read.py` to score the committed records and check the held comparison. With the reference-law Python environment run `python3 -IB acquire.py` to reacquire both service priorities, 84 scattering exposures with 3,780 threshold reports, plus six consecutive held trains.
 

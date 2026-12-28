@@ -1,0 +1,373 @@
+{
+  "nativePrograms": 114,
+  "cycle": {
+    "oneArmCounts": [
+      [
+        28,
+        26,
+        28,
+        26,
+        28,
+        26
+      ],
+      [
+        26,
+        28,
+        26,
+        28,
+        26,
+        28
+      ]
+    ],
+    "doubledAndMixedCounts": [
+      [
+        56,
+        52,
+        56,
+        52,
+        56,
+        52
+      ],
+      [
+        54,
+        54,
+        54,
+        54,
+        54,
+        54
+      ],
+      [
+        52,
+        56,
+        52,
+        56,
+        52,
+        56
+      ]
+    ],
+    "contrast": {
+      "pooled": "0",
+      "signed": "1/4",
+      "six": "2/365",
+      "indefinite": "0",
+      "affine": "0"
+    }
+  },
+  "unitCalibration": {
+    "pooled": {
+      "AA_AB_BB": [
+        "1",
+        "1",
+        "1"
+      ],
+      "determinant": "0"
+    },
+    "signed": {
+      "AA_AB_BB": [
+        "1",
+        "1/2",
+        "1/4"
+      ],
+      "determinant": "0"
+    },
+    "six": {
+      "AA_AB_BB": [
+        "1",
+        "364/365",
+        "1"
+      ],
+      "determinant": "729/133225"
+    },
+    "indefinite": {
+      "AA_AB_BB": [
+        "1",
+        "3/4",
+        "1/2"
+      ],
+      "determinant": "-1/16"
+    },
+    "affine": {
+      "AA_AB_BB": [
+        "0",
+        "0",
+        "0"
+      ],
+      "determinant": "0"
+    }
+  },
+  "nonzeroLocalContrasts": {
+    "pooled": 0,
+    "signed": 3,
+    "six": 5,
+    "indefinite": 0,
+    "affine": 0
+  },
+  "local": {
+    "33": {
+      "oneArmCounts": [
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "doubledAndMixedCounts": [
+        [
+          2,
+          4,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "contrast": {
+        "pooled": "0",
+        "signed": "1/144",
+        "six": "1/2190",
+        "indefinite": "0",
+        "affine": "0"
+      }
+    },
+    "34": {
+      "oneArmCounts": [
+        [
+          1,
+          0,
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "doubledAndMixedCounts": [
+        [
+          2,
+          1,
+          4,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          3,
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          2,
+          1,
+          1,
+          1
+        ]
+      ],
+      "contrast": {
+        "pooled": "0",
+        "signed": "0",
+        "six": "1/2190",
+        "indefinite": "0",
+        "affine": "0"
+      }
+    },
+    "35": {
+      "oneArmCounts": [
+        [
+          1,
+          0,
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "doubledAndMixedCounts": [
+        [
+          2,
+          1,
+          1,
+          4,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          1,
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          1,
+          2,
+          1,
+          1
+        ]
+      ],
+      "contrast": {
+        "pooled": "0",
+        "signed": "1/144",
+        "six": "1/2190",
+        "indefinite": "0",
+        "affine": "0"
+      }
+    },
+    "36": {
+      "oneArmCounts": [
+        [
+          1,
+          0,
+          1,
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "doubledAndMixedCounts": [
+        [
+          2,
+          1,
+          1,
+          1,
+          4,
+          1
+        ],
+        [
+          3,
+          1,
+          1,
+          1,
+          3,
+          1
+        ],
+        [
+          4,
+          1,
+          1,
+          1,
+          2,
+          1
+        ]
+      ],
+      "contrast": {
+        "pooled": "0",
+        "signed": "0",
+        "six": "1/2190",
+        "indefinite": "0",
+        "affine": "0"
+      }
+    },
+    "37": {
+      "oneArmCounts": [
+        [
+          1,
+          0,
+          1,
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "doubledAndMixedCounts": [
+        [
+          2,
+          1,
+          1,
+          1,
+          1,
+          4
+        ],
+        [
+          3,
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          4,
+          1,
+          1,
+          1,
+          1,
+          2
+        ]
+      ],
+      "contrast": {
+        "pooled": "0",
+        "signed": "1/144",
+        "six": "1/2190",
+        "indefinite": "0",
+        "affine": "0"
+      }
+    }
+  },
+  "inverseNorm": "1381/216"
+}
