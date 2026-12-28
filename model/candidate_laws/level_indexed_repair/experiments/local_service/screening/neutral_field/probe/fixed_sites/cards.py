@@ -143,7 +143,10 @@ def blind_frame():
     ]
     assert predictions == archived
     parity = runpy.run_path(str(folder / "signed_parity.py"))["score"]()
-    assert parity == json.loads((folder / "signed-parity.json").read_text())
+    assert (
+        json.dumps(parity, indent=2) + "\n"
+        == (folder / "signed-parity.json").read_text()
+    )
     controls = parity["controls"][name]
     keys = reader["load"]("sealed.json.gz")[name]["trials"]
     trials = {
@@ -179,6 +182,45 @@ def blind_frame():
             ),
         ],
     )
+
+
+def count_frame():
+    folder = HERE / "blind_meter/donors/pair"
+    reader = runpy.run_path(str(folder / "read.py"))
+    public = json.loads(gzip.decompress((folder / "books.json.gz").read_bytes()))
+    sealed = json.loads(gzip.decompress((folder / "sealed.json.gz").read_bytes()))
+    readings = reader["scan"](public)
+    reader["audit"](public, sealed, readings)
+    assert (
+        json.dumps(readings, sort_keys=True, indent=2) + "\n"
+        == (folder / "readings.json").read_text()
+    )
+    first = readings["standard"]["comparisons"]["AC"]["first"]
+    assert first == readings["reversed"]["comparisons"]["AC"]["first"]
+    assert first["probe"] == first["hop"] == 1 and first["payer"] == 26
+    assert [branch["payee"] for branch in first["branches"]] == [37, 17]
+    assert [branch["payeeProbeCredit"] for branch in first["branches"]] == [1, 1]
+    assert all(
+        row["everyPair"]["distinctSignaturesThroughTwo"] == 780
+        for row in readings.values()
+    )
+    cut = frame(
+        "Count hidden source grants on a fresh opening",
+        "From the same settled cut of opening 6253, supply one grant at 33, one each at 35 and 37, or none. Release a probe at 26 and repeat under both receiving priorities.",
+        "Station 26 reports its issue, and the first payee, 37 or 17, confirms the receipt.",
+        "The first issue occurs at 26’s probe credit 0 in both arms. Each payee confirms at its own first probe receipt.",
+        "The first probe follows different doors after the single and double grants. Separately, finite addition of ten binary and eight ternary readings distinguishes all 780 zero-, one- and two-grant programs on this roster. The native comparison tests three arms. It establishes a funded source count; identifying neutral decay products remains open.",
+        [
+            (
+                "First payee · one at 33 / one each at 35 and 37",
+                [branch["payee"] for branch in first["branches"]],
+            ),
+            ("First-flight lengths in payments", first["flightLengths"]),
+            ("Distinct signatures in the finite enumeration", 780),
+        ],
+    )
+    cut["evidence"] = "blind_meter/donors/pair/README.md"
+    return cut
 
 
 def replay():
@@ -222,10 +264,11 @@ def replay():
     path_frame, payments = flight_readings()
     frames.append(path_frame)
     frames.append(blind_frame())
+    frames.append(count_frame())
     return dict(
         id="fixed-sites",
         title="Can one more source grant reverse a probe reading at fixed stations?",
-        rows=["OW-01", "OW-20"],
+        rows=["OW-01", "OW-09", "OW-20"],
         preparation="On complete Level 0, settle the 38 working stations. Change the number of grants at source 22, release a separate grant at probe 26 and compare matched clearances with the probe withheld.",
         scope="The observable is the number of addressed receipts. The pooled ternary inventory does not determine the sign of this interaction. Electric charge of isolated matter, work in energy units and a Coulomb law at measured range remain open.",
         frames=frames,

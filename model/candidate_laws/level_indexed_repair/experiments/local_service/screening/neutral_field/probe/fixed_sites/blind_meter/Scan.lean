@@ -54,4 +54,37 @@ theorem signed_unit_no_equal_products :
 /-- A two-unit input does admit two equal outputs as an inventory equation. -/
 theorem even_control : (1 : ZMod 6) + 1 = 2 := by decide
 
+/-- In an additive group of preparable differences, equal electric readings
+give equal native parity precisely when every electrically neutral difference
+has even parity. Realizing the group and calibrating its charge are physical premises. -/
+theorem equal_charge_equal_parity_iff {G E : Type*} [AddCommGroup G] [AddCommGroup E]
+    (q : G →+ E) (p : G →+ ZMod 2) :
+    (∀ a b, q a = q b → p a = p b) ↔ (∀ d, q d = 0 → p d = 0) := by
+  constructor
+  · intro equal d hd
+    have h := equal d 0 (by simpa using hd)
+    simpa using h
+  · intro neutral a b hab
+    have hq : q (a - b) = 0 := by rw [map_sub, hab, sub_self]
+    have hp := neutral (a - b) hq
+    rw [map_sub, sub_eq_zero] at hp
+    exact hp
+
+/-- An electrically calibrated odd parent cannot give two equal electric
+readings when their measured parities exhaust the parent and neutral
+differences have even parity. No splitting experiment is a hypothesis. -/
+theorem unequal_electric_products {G E : Type*} [AddCommGroup G] [AddCommGroup E]
+    (q : G →+ E) (p : G →+ ZMod 2) (neutral : ∀ d, q d = 0 → p d = 0)
+    (parent a b : G) (odd : p parent = 1) (closed : p parent = p a + p b) :
+    q a ≠ q b := by
+  intro same
+  have parity := (equal_charge_equal_parity_iff q p).2 neutral a b same
+  have twice : ∀ x : ZMod 2, x + x = 0 := by decide
+  have impossible : (1 : ZMod 2) = 0 := by
+    calc
+      1 = p parent := odd.symm
+      _ = p a + p b := closed
+      _ = 0 := by rw [parity, twice]
+  exact one_ne_zero impossible
+
 end OPH.ProbeScan

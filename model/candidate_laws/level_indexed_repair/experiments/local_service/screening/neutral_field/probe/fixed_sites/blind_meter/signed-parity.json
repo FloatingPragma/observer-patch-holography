@@ -1,6 +1,23 @@
 {
   "sourceBlindComparisons": 40,
   "calibrations": {
+    "sixStandardDonors": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "selectedStandardPredictions": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distinctStandardPatterns": 64,
     "possibleCalibrations": 1024,
     "compatibleWithFourReferences": 64,
     "compatibleOddBySite": [

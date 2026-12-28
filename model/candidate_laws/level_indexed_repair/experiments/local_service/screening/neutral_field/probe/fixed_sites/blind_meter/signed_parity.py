@@ -26,10 +26,20 @@ def compare_calibrations(doors):
     matches = [mask for mask in masks if all(odd(mask, u) for u in (22, 28, 26, 30))]
     odd_counts = [sum(odd(mask, u) for mask in matches) for u in range(len(doors))]
     coverage = [sum(odd(mask, u) for u in range(len(doors))) for mask in masks]
+    standards = list(range(6))
+    standards_by_mask = {
+        mask: tuple(odd(mask, site) for site in standards) for mask in matches
+    }
+    assert len(set(standards_by_mask.values())) == len(matches)
+    selected = (1 << 2) ^ (1 << 4)
+    assert standards_by_mask[selected] == (0, 0, 1, 1, 1, 1)
     assert len(matches) == 64 and odd_counts[0] == 32
     assert odd_counts[35] == odd_counts[37] == 0
     assert max(coverage) == 28 and coverage.count(28) == 6
     return dict(
+        sixStandardDonors=standards,
+        selectedStandardPredictions=standards_by_mask[selected],
+        distinctStandardPatterns=len(set(standards_by_mask.values())),
         possibleCalibrations=len(coverage),
         compatibleWithFourReferences=len(matches),
         compatibleOddBySite=odd_counts,

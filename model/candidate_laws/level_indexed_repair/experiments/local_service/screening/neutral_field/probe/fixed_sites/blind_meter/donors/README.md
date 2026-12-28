@@ -1,5 +1,7 @@
 # Which of 38 stations received the hidden grant?
 
+A follow-up read all eight ternary channels on the same roster. It distinguishes every zero-, one- and two-grant preparation and exhibits the first directional receipt separating the measured single/pair control. [Source-count experiment and theorem](pair/README.md)
+
 Pooled probe records identified **all 38 single donors and the blank**, using the same ten binary inventory readings commissioned on earlier openings. The selected residue modulo six alone gave five distinct answers. On fresh Level 0 opening 6252 the laboratory ran all 39 preparations consecutively on one bank. Only the source windows and funding labels were sealed. Station 26 supplied the before and after probes, and each working station reported its own last pre-source and first post-source paid sides. [Registered protocol](PLAN.md) · [Predictions fixed before acquisition](forecasts.json) · [Probe-only records](books.json.gz)
 
 | Source revealed afterward | Ten-bit word as an integer | Signed ternary | Selected residue modulo six | Compatible binary calibrations reporting odd |

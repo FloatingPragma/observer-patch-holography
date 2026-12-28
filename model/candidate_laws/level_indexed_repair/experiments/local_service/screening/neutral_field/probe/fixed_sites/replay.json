@@ -3,6 +3,7 @@
   "title": "Can one more source grant reverse a probe reading at fixed stations?",
   "rows": [
     "OW-01",
+    "OW-09",
     "OW-20"
   ],
   "preparation": "On complete Level 0, settle the 38 working stations. Change the number of grants at source 22, release a separate grant at probe 26 and compare matched clearances with the probe withheld.",
@@ -124,6 +125,28 @@
           "value": "[26, 23]"
         }
       ]
+    },
+    {
+      "label": "Count hidden source grants on a fresh opening",
+      "substrate": "From the same settled cut of opening 6253, supply one grant at 33, one each at 35 and 37, or none. Release a probe at 26 and repeat under both receiving priorities.",
+      "observer": "Station 26 reports its issue, and the first payee, 37 or 17, confirms the receipt.",
+      "clock": "The first issue occurs at 26’s probe credit 0 in both arms. Each payee confirms at its own first probe receipt.",
+      "reading": "The first probe follows different doors after the single and double grants. Separately, finite addition of ten binary and eight ternary readings distinguishes all 780 zero-, one- and two-grant programs on this roster. The native comparison tests three arms. It establishes a funded source count; identifying neutral decay products remains open.",
+      "values": [
+        {
+          "label": "First payee · one at 33 / one each at 35 and 37",
+          "value": "[37, 17]"
+        },
+        {
+          "label": "First-flight lengths in payments",
+          "value": "[47, 14]"
+        },
+        {
+          "label": "Distinct signatures in the finite enumeration",
+          "value": "780"
+        }
+      ],
+      "evidence": "blind_meter/donors/pair/README.md"
     }
   ],
   "payments": [

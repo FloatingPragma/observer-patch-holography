@@ -1,0 +1,380 @@
+{
+  "reversed": {
+    "comparisons": {
+      "AB": {
+        "differentCutSides": [
+          24,
+          33
+        ],
+        "first": {
+          "branches": [
+            {
+              "edgeOrdinal": 1,
+              "payee": 20,
+              "payeeProbeCredit": 2,
+              "side": 2
+            },
+            {
+              "edgeOrdinal": 1,
+              "payee": 24,
+              "payeeProbeCredit": 1,
+              "side": 0
+            }
+          ],
+          "flightLengths": [
+            29,
+            8
+          ],
+          "hop": 6,
+          "payer": 33,
+          "payerProbeCredit": 1,
+          "probe": 3
+        }
+      },
+      "AC": {
+        "differentCutSides": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          11,
+          13,
+          16,
+          18,
+          21,
+          22,
+          24,
+          25,
+          26,
+          28,
+          30,
+          31,
+          32,
+          33,
+          35
+        ],
+        "first": {
+          "branches": [
+            {
+              "edgeOrdinal": 1,
+              "payee": 37,
+              "payeeProbeCredit": 1,
+              "side": 1
+            },
+            {
+              "edgeOrdinal": 1,
+              "payee": 17,
+              "payeeProbeCredit": 1,
+              "side": 0
+            }
+          ],
+          "flightLengths": [
+            47,
+            14
+          ],
+          "hop": 1,
+          "payer": 26,
+          "payerProbeCredit": 0,
+          "probe": 1
+        }
+      },
+      "BC": {
+        "differentCutSides": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          11,
+          13,
+          16,
+          18,
+          21,
+          22,
+          25,
+          26,
+          28,
+          30,
+          31,
+          32,
+          35
+        ],
+        "first": {
+          "branches": [
+            {
+              "edgeOrdinal": 1,
+              "payee": 37,
+              "payeeProbeCredit": 1,
+              "side": 1
+            },
+            {
+              "edgeOrdinal": 1,
+              "payee": 17,
+              "payeeProbeCredit": 1,
+              "side": 0
+            }
+          ],
+          "flightLengths": [
+            47,
+            14
+          ],
+          "hop": 1,
+          "payer": 26,
+          "payerProbeCredit": 0,
+          "probe": 1
+        }
+      }
+    },
+    "everyPair": {
+      "allChannelMatches": [],
+      "distinctFullDoubleSignatures": 741,
+      "distinctPairs": 703,
+      "distinctSignaturesThroughTwo": 780,
+      "doubleAtOneSite": 38,
+      "doubleMatchesBlank": false,
+      "previousMatches": 36
+    },
+    "readings": {
+      "A": {
+        "frozenBinary": 640,
+        "frozenTernary": 0,
+        "trits": {
+          "28": 0,
+          "29": 0,
+          "30": 0,
+          "31": 0,
+          "34": 0,
+          "35": -1,
+          "36": 0,
+          "37": -1
+        }
+      },
+      "B": {
+        "frozenBinary": 0,
+        "frozenTernary": 0,
+        "trits": {
+          "28": 0,
+          "29": 0,
+          "30": 0,
+          "31": 0,
+          "34": 0,
+          "35": 0,
+          "36": 0,
+          "37": 0
+        }
+      },
+      "C": {
+        "frozenBinary": 640,
+        "frozenTernary": 0,
+        "trits": {
+          "28": 0,
+          "29": 0,
+          "30": 0,
+          "31": 0,
+          "34": 0,
+          "35": 1,
+          "36": 0,
+          "37": 1
+        }
+      }
+    }
+  },
+  "standard": {
+    "comparisons": {
+      "AB": {
+        "differentCutSides": [
+          24,
+          33
+        ],
+        "first": {
+          "branches": [
+            {
+              "edgeOrdinal": 1,
+              "payee": 20,
+              "payeeProbeCredit": 2,
+              "side": 2
+            },
+            {
+              "edgeOrdinal": 1,
+              "payee": 24,
+              "payeeProbeCredit": 1,
+              "side": 0
+            }
+          ],
+          "flightLengths": [
+            29,
+            8
+          ],
+          "hop": 6,
+          "payer": 33,
+          "payerProbeCredit": 1,
+          "probe": 3
+        }
+      },
+      "AC": {
+        "differentCutSides": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          11,
+          13,
+          16,
+          18,
+          21,
+          22,
+          24,
+          25,
+          26,
+          28,
+          30,
+          31,
+          32,
+          33,
+          35
+        ],
+        "first": {
+          "branches": [
+            {
+              "edgeOrdinal": 1,
+              "payee": 37,
+              "payeeProbeCredit": 1,
+              "side": 1
+            },
+            {
+              "edgeOrdinal": 1,
+              "payee": 17,
+              "payeeProbeCredit": 1,
+              "side": 0
+            }
+          ],
+          "flightLengths": [
+            47,
+            14
+          ],
+          "hop": 1,
+          "payer": 26,
+          "payerProbeCredit": 0,
+          "probe": 1
+        }
+      },
+      "BC": {
+        "differentCutSides": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          11,
+          13,
+          16,
+          18,
+          21,
+          22,
+          25,
+          26,
+          28,
+          30,
+          31,
+          32,
+          35
+        ],
+        "first": {
+          "branches": [
+            {
+              "edgeOrdinal": 1,
+              "payee": 37,
+              "payeeProbeCredit": 1,
+              "side": 1
+            },
+            {
+              "edgeOrdinal": 1,
+              "payee": 17,
+              "payeeProbeCredit": 1,
+              "side": 0
+            }
+          ],
+          "flightLengths": [
+            47,
+            14
+          ],
+          "hop": 1,
+          "payer": 26,
+          "payerProbeCredit": 0,
+          "probe": 1
+        }
+      }
+    },
+    "everyPair": {
+      "allChannelMatches": [],
+      "distinctFullDoubleSignatures": 741,
+      "distinctPairs": 703,
+      "distinctSignaturesThroughTwo": 780,
+      "doubleAtOneSite": 38,
+      "doubleMatchesBlank": false,
+      "previousMatches": 36
+    },
+    "readings": {
+      "A": {
+        "frozenBinary": 640,
+        "frozenTernary": 0,
+        "trits": {
+          "28": 0,
+          "29": 0,
+          "30": 0,
+          "31": 0,
+          "34": 0,
+          "35": -1,
+          "36": 0,
+          "37": -1
+        }
+      },
+      "B": {
+        "frozenBinary": 0,
+        "frozenTernary": 0,
+        "trits": {
+          "28": 0,
+          "29": 0,
+          "30": 0,
+          "31": 0,
+          "34": 0,
+          "35": 0,
+          "36": 0,
+          "37": 0
+        }
+      },
+      "C": {
+        "frozenBinary": 640,
+        "frozenTernary": 0,
+        "trits": {
+          "28": 0,
+          "29": 0,
+          "30": 0,
+          "31": 0,
+          "34": 0,
+          "35": 1,
+          "36": 0,
+          "37": 1
+        }
+      }
+    }
+  }
+}
