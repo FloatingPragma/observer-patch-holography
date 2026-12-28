@@ -56,6 +56,10 @@ The receipt checker verifies the edge coefficients for each pairing. Closing the
 
 The two arms both left tickets. The alternatives within one joint history concern the matching of inputs to those tickets. Neither assignment is selected by the books. Nor does ambiguity make them coherent quantum alternatives. The next test needs an independent interaction that follows a source response onto one arm, a calibrated loop comparison and a phase-sensitive outcome measured without separately revealing the matching. The source readings, paid tasks and route marks alone establish no electric charge, exchange statistics or particle species.
 
+## Reading one input with one fresh receiver
+
+[A paid return into the incoming lead](readback/README.md) identifies the three original right-hand launches on the first receipt at 32674310. For all 19 launch sites, every answer occurs with every source increment. A bypass and a comparison of the complete local histories locate the information that the receiver uses.
+
 ## Replay
 
 Run `python3 -IBS routes.py` and `python3 -IBS separate.py` for independent scoring. Run `python3 -IB native.py` and `python3 -IB native.py --within` for fresh acquisitions on collars of five and eight contacts. The six single releases and four local controls accompany each set of 27 pairs. The wider menu uses ascending receiving order and no marks, with one matched blank. Every used working contact has its physical neighbour. The exterior is quiet.

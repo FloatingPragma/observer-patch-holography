@@ -338,6 +338,31 @@
           "value": "72"
         }
       ]
+    },
+    {
+      "label": "Follow the price of a payment across one handoff",
+      "substrate": "Release an unmarked unit from 32670748. On matched copies before intake, after intake and after forwarding, add grants at the tested payer until the same neighbour receives a payment.",
+      "observer": "Station 33358346 pays 33358363. Then 33358363 can pay 33358366 without another grant.",
+      "clock": "33358346 issues at entry 2, credit 1. 33358363 records the same ticket at entry 1, credit 1.",
+      "reading": "The first payer needs one fewer grant at intake. After it forwards the unit, its doors have rotated and the free next payment is available at the receiving station. At the catcher, allowing further traffic makes the third task cheaper after a direct deposit than after the 21-payment flight.",
+      "values": [
+        {
+          "label": "Grants to reach 33358363, before / at / after passage",
+          "value": "1 / 0 / 3"
+        },
+        {
+          "label": "Third task at catcher, blank / direct deposit / flight",
+          "value": "3 / 2 / 3"
+        },
+        {
+          "label": "Flights compared",
+          "value": "12"
+        },
+        {
+          "label": "Named door prices checked on matched copies",
+          "value": "396"
+        }
+      ]
     }
   ]
 }

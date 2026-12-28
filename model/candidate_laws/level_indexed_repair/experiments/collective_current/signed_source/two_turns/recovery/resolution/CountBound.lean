@@ -10,7 +10,7 @@ def surplus (stock pending : Nat) : Nat := stock + pending - 1
 clean site surplus and clean tickets in flight. The second counts clean receipts
 at the permanently tagged meter. The variable r contains unaffected terms. -/
 inductive Event : Nat → Nat → Nat → Nat → Prop where
-  | admit (r s p n) : Event (r + surplus s (p+1)) n (r + surplus (s+1) p) n
+  | admitGrant (r s p n) : Event (r + surplus s (p+1)) n (r + surplus (s+1) p) n
   | issue (r s p n) (ready : 2 ≤ s) :
       Event (r + surplus s p) n (r + surplus (s-1) p + 1) n
   | deliverClean (r s p n) :

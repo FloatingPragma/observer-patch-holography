@@ -143,6 +143,49 @@ def guide_recoil_card():
     )
 
 
+def in_flight_probe_card():
+    folder = (
+        HERE.parents[1]
+        / "particle_identification/energy/guide_balance/reactions/in_flight"
+    )
+    result = runpy.run_path(str(folder / "check.py"))["run"]()
+    assert (
+        json.dumps(result, indent=2, sort_keys=True) + "\n"
+        == (folder / "readings.json").read_text()
+    )
+    joint = result["examples"]["short/joint"]
+    serial = result["examples"]["short/ji"]
+    gate, alternate = (
+        case["marginalPayersAndWitnesses"]["2000"] for case in (joint, serial)
+    )
+    assert gate == [2007, 1, 2] and alternate == [2025, 1, 2]
+    assert all(joint["acknowledgementsBeforeSecondCapture"].values())
+    (original,) = joint["ordinaryFunding"]
+    assert tuple(original) == (2027, 1835)
+    assert original not in joint["instrumentedFunding"]
+    return card(
+        "Fund the probe while the flight is passing",
+        "Release 2027 and 1835 together, then repeat with 1835 first. On each fork’s first receipt from its gate, add one grant. Switch each probe off separately to identify the extra payment.",
+        "Forks 2000 and 1896 spend the grants. Their neighbours acknowledge each payment. Receiver 1841 records the two arrivals.",
+        f"On joint release, the extra payment from 2000 reaches {gate[0]} on its credit {gate[2]}. With 1835 first, {alternate[0]} receives it on its credit {alternate[2]}. In both cases 1896’s extra payment reaches 1903.",
+        "On the short guide, 1841 hears from the same two payers as with the probes off. Tracing the joint release rules out the original order of the two funding sources. On the long guide, 1841 can often see the disturbance itself. The extra payments measure the response to added funding. Mechanical impulse remains open.",
+        [
+            (
+                "Matched single-probe switches on paired releases",
+                result["counterfactualSwitches"],
+            ),
+            (
+                "Possible funding orders for the two short-guide joint receipts",
+                len(joint["instrumentedFunding"]),
+            ),
+            (
+                "Long-guide pairs with a new payer, 328, at 1841",
+                f"{result['longThirdSide']} of 12",
+            ),
+        ],
+    )
+
+
 def release_cards():
     records = json.loads((HERE / "release_window/held-readings.json").read_bytes())
     grid = json.loads((HERE / "release_window/grid.json").read_bytes())
@@ -503,6 +546,7 @@ def deck():
     frames.append(detour_card())
     frames.extend(arm_clock_cards())
     frames.append(guide_recoil_card())
+    frames.append(in_flight_probe_card())
     return dict(
         id="flight-clocks",
         title="Can a station forecast when the moving excess leaves?",

@@ -1,0 +1,3800 @@
+{
+  "1500": {
+    "2": {
+      "endpointBooks": {
+        "funded8": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b191c1a1d185c595b5a5d585c595b5a5d585c595b5a5d585c595b5a5d585c59",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1a1d181b191d1a1c181d191b1a1c181d191b1a1c58595a585b5c595a5d585c595b5a5d585c595b5a5d585c595b5a5d58"
+        },
+        "funded9": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b191c1a1d181b191c1a1d189c999b9a9d989c999b9a9d989c999b9a9d989c99",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1a1d181b191d1a1c181d191b1a1c181d191b1a1c181d191b1a1c98999a989c999b9a9d989c999b9a9d989c999b9a9d98"
+        },
+        "ordinary": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b193c3a3d383b397c7a7d78fbf9",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1a1d181b191d1a1c181d191b1a1c383d393b3a3c787d797b7a7cf8"
+        },
+        "silent": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b191c1a1d181b191c1a1d181b19",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1a1d181b191d1a1c181d191b1a1c181d191b1a1c181d191b1a1c18"
+        },
+        "swapped": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b199c9a9d989b99dcdaddd8fbf9",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1a1d181b191d1a1c181d191b1a1c989d999b9a9cd8ddd9dbdadcf8"
+        }
+      },
+      "funded": {
+        "8": {
+          "armedAtResponderCredit": 1964,
+          "callerIssue": 1933,
+          "direct": {
+            "caller": [
+              1933,
+              1934
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1964,
+              1964
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3930,
+          "firstMarkedAtCaller": [
+            3870,
+            1934,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            11
+          ],
+          "sourceReceipt": 1964,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1967,
+          "callerIssue": 1936,
+          "direct": {
+            "caller": [
+              1936,
+              1937
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              658
+            ],
+            "request": [
+              45,
+              0,
+              647
+            ],
+            "responder": [
+              1967,
+              1967
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3936,
+          "firstMarkedAtCaller": [
+            3876,
+            1937,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              658
+            ],
+            19
+          ],
+          "sourceReceipt": 1967,
+          "sourceTicket": [
+            45,
+            0,
+            647
+          ]
+        }
+      },
+      "passive": {
+        "7": {
+          "armedAtResponderCredit": 1961,
+          "callerIssue": 1930,
+          "direct": {
+            "caller": [
+              1930,
+              1932
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1961,
+              1963
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3924,
+          "firstMarkedAtCaller": [
+            3866,
+            1932,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              656
+            ],
+            7
+          ],
+          "sourceReceipt": 1961,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "8": {
+          "armedAtResponderCredit": 1964,
+          "callerIssue": 1933,
+          "direct": {
+            "caller": [
+              1933,
+              1935
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1964,
+              1966
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3930,
+          "firstMarkedAtCaller": [
+            3872,
+            1935,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            15
+          ],
+          "sourceReceipt": 1964,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1967,
+          "callerIssue": 1936,
+          "direct": null,
+          "enteredAt": 3936,
+          "firstMarkedAtCaller": [
+            3876,
+            1937,
+            "receive",
+            68,
+            [
+              68,
+              1,
+              638
+            ],
+            31
+          ],
+          "sourceReceipt": 1967,
+          "sourceTicket": [
+            45,
+            0,
+            647
+          ]
+        }
+      }
+    },
+    "3": {
+      "endpointBooks": {
+        "funded8": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b191c1a1d185c595b5a5d585c595b5a5d585c595b5a5d585c595b5a5d585c59",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1a1d181b191d1a1c181d191b1a1c181d191b1a1c58595a585c595b5a5d585c595b5a5d585c595b5a5d585c595b5a5d58"
+        },
+        "funded9": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b191c1a1d181b191c1a1d189c999b9a9d989c999b9a9d989c999b9a9d989c99",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1a1d181b191d1a1c181d191b1a1c181d191b1a1c181d191b1a1c98999a989c999b9a9d989c999b9a9d989c999b9a9d98"
+        },
+        "ordinary": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b193c3a3d383b397c7a7d78fbf9",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1a1d181b191d1a1c181d191b1a1c383d393b3a3c787d797b7a7cf8"
+        },
+        "silent": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b191c1a1d181b191c1a1d181b19",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1a1d181b191d1a1c181d191b1a1c181d191b1a1c181d191b1a1c18"
+        },
+        "swapped": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b199c9a9d989b99dcdaddd8fbf9",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1a1d181b191d1a1c181d191b1a1c989d999b9a9cd8ddd9dbdadcf8"
+        }
+      },
+      "funded": {
+        "8": {
+          "armedAtResponderCredit": 1964,
+          "callerIssue": 1933,
+          "direct": {
+            "caller": [
+              1933,
+              1934
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1964,
+              1964
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3930,
+          "firstMarkedAtCaller": [
+            3870,
+            1934,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            11
+          ],
+          "sourceReceipt": 1964,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1967,
+          "callerIssue": 1936,
+          "direct": {
+            "caller": [
+              1936,
+              1937
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              658
+            ],
+            "request": [
+              45,
+              0,
+              647
+            ],
+            "responder": [
+              1967,
+              1967
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3936,
+          "firstMarkedAtCaller": [
+            3876,
+            1937,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              658
+            ],
+            19
+          ],
+          "sourceReceipt": 1967,
+          "sourceTicket": [
+            45,
+            0,
+            647
+          ]
+        }
+      },
+      "passive": {
+        "7": {
+          "armedAtResponderCredit": 1961,
+          "callerIssue": 1930,
+          "direct": {
+            "caller": [
+              1930,
+              1932
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1961,
+              1963
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3924,
+          "firstMarkedAtCaller": [
+            3866,
+            1932,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              656
+            ],
+            7
+          ],
+          "sourceReceipt": 1961,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "8": {
+          "armedAtResponderCredit": 1964,
+          "callerIssue": 1933,
+          "direct": {
+            "caller": [
+              1933,
+              1935
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1964,
+              1966
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3930,
+          "firstMarkedAtCaller": [
+            3872,
+            1935,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            15
+          ],
+          "sourceReceipt": 1964,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1967,
+          "callerIssue": 1936,
+          "direct": null,
+          "enteredAt": 3936,
+          "firstMarkedAtCaller": [
+            3876,
+            1937,
+            "receive",
+            68,
+            [
+              68,
+              1,
+              638
+            ],
+            31
+          ],
+          "sourceReceipt": 1967,
+          "sourceTicket": [
+            45,
+            0,
+            647
+          ]
+        }
+      }
+    },
+    "6": {
+      "endpointBooks": {
+        "funded8": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1d181c191c1d1a181b191c1d1a181b191d1a1c185c595b5a5d585c595b5a5d585c595b5a5d585c595b5a5d585c59",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1d1a181b1d191a1c181d191b1a1c181d191b1a1c58595a585c595b5a5d585c595b5a5d585c595b5a5d585c595b5a5d58"
+        },
+        "funded9": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1d181c191c1d1a181b191c1d1a181b191d1a1c181b191c1a1d189c999b9a9d989c999b9a9d989c999b9a9d989c99",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1d1a181b1d191a1c181d191b1a1c181d191b1a1c181d191b1a1c98999a989c999b9a9d989c999b9a9d989c999b9a9d98"
+        },
+        "ordinary": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1d181c191c1d1a181b191c1d1a181b193d3a3c383b397c7a7d78fbf9",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1d1a181b1d191a1c181d191b1a1c383d393b3a3c787d797b7a7cf8"
+        },
+        "silent": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1d181c191c1d1a181b191c1d1a181b191d1a1c181b191c1a1d181b19",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1d1a181b1d191a1c181d191b1a1c181d191b1a1c181d191b1a1c18"
+        },
+        "swapped": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1d181c191c1d1a181b191c1d1a181b199d9a9c989b99dcdaddd8fbf9",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1d1a181b1d191a1c181d191b1a1c989d999b9a9cd8ddd9dbdadcf8"
+        }
+      },
+      "funded": {
+        "8": {
+          "armedAtResponderCredit": 1964,
+          "callerIssue": 1933,
+          "direct": {
+            "caller": [
+              1933,
+              1934
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1964,
+              1964
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3930,
+          "firstMarkedAtCaller": [
+            3870,
+            1934,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            11
+          ],
+          "sourceReceipt": 1964,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1967,
+          "callerIssue": 1936,
+          "direct": {
+            "caller": [
+              1936,
+              1937
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              658
+            ],
+            "request": [
+              45,
+              0,
+              647
+            ],
+            "responder": [
+              1967,
+              1967
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3936,
+          "firstMarkedAtCaller": [
+            3876,
+            1937,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              658
+            ],
+            19
+          ],
+          "sourceReceipt": 1967,
+          "sourceTicket": [
+            45,
+            0,
+            647
+          ]
+        }
+      },
+      "passive": {
+        "7": {
+          "armedAtResponderCredit": 1961,
+          "callerIssue": 1930,
+          "direct": {
+            "caller": [
+              1930,
+              1933
+            ],
+            "elapsed": 3,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1961,
+              1963
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3924,
+          "firstMarkedAtCaller": [
+            3866,
+            1932,
+            "receive",
+            26,
+            [
+              26,
+              0,
+              641
+            ],
+            7
+          ],
+          "sourceReceipt": 1961,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "8": {
+          "armedAtResponderCredit": 1964,
+          "callerIssue": 1933,
+          "direct": {
+            "caller": [
+              1933,
+              1935
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1964,
+              1966
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3930,
+          "firstMarkedAtCaller": [
+            3872,
+            1935,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            15
+          ],
+          "sourceReceipt": 1964,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1967,
+          "callerIssue": 1936,
+          "direct": null,
+          "enteredAt": 3936,
+          "firstMarkedAtCaller": [
+            3876,
+            1937,
+            "receive",
+            68,
+            [
+              68,
+              1,
+              638
+            ],
+            31
+          ],
+          "sourceReceipt": 1967,
+          "sourceTicket": [
+            45,
+            0,
+            647
+          ]
+        }
+      }
+    },
+    "7": {
+      "endpointBooks": {
+        "funded8": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1d181c191c1d1a181b191c1d1a181b191d1a1c185c595b5a5d585c595b5a5d585c595b5a5d585c595b5a5d585c59",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1d1a181b1d191a1c181d191b1a1c181d191b1a1c58595a585c595b5a5d585c595b5a5d585c595b5a5d585c595b5a5d58"
+        },
+        "funded9": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1d181c191c1d1a181b191c1d1a181b191d1a1c181b1d191a1c189c999b9a9d989c999b9a9d989c999b9a9d989c99",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1d1a181b1d191a1c181d191b1a1c181d191b1a1c181d191b1a1c98999a989c999b9a9d989c999b9a9d989c999b9a9d98"
+        },
+        "ordinary": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1d181c191c1d1a181b191c1d1a181b193d3a3c383b7d797a7c78fdf9fbfa",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1d1a181b1d191a1c181d191b1a1c383d393b3a3c787d797b7a7cf8"
+        },
+        "silent": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1d181c191c1d1a181b191c1d1a181b191d1a1c181b1d191a1c181d191b1a",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1d1a181b1d191a1c181d191b1a1c181d191b1a1c181d191b1a1c18"
+        },
+        "swapped": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1d181c191c1d1a181b191c1d1a181b199d9a9c989bddd9dadcd8fdf9fbfa",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191c1d1a181b1d191a1c181d191b1a1c989d999b9a9cd8ddd9dbdadcf8"
+        }
+      },
+      "funded": {
+        "8": {
+          "armedAtResponderCredit": 1964,
+          "callerIssue": 1933,
+          "direct": {
+            "caller": [
+              1933,
+              1934
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1964,
+              1964
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3930,
+          "firstMarkedAtCaller": [
+            3870,
+            1934,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            11
+          ],
+          "sourceReceipt": 1964,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1967,
+          "callerIssue": 1936,
+          "direct": {
+            "caller": [
+              1936,
+              1937
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              658
+            ],
+            "request": [
+              45,
+              0,
+              647
+            ],
+            "responder": [
+              1967,
+              1967
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3936,
+          "firstMarkedAtCaller": [
+            3876,
+            1937,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              658
+            ],
+            19
+          ],
+          "sourceReceipt": 1967,
+          "sourceTicket": [
+            45,
+            0,
+            647
+          ]
+        }
+      },
+      "passive": {
+        "7": {
+          "armedAtResponderCredit": 1961,
+          "callerIssue": 1930,
+          "direct": {
+            "caller": [
+              1930,
+              1933
+            ],
+            "elapsed": 3,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1961,
+              1963
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3924,
+          "firstMarkedAtCaller": [
+            3866,
+            1932,
+            "receive",
+            26,
+            [
+              26,
+              0,
+              641
+            ],
+            7
+          ],
+          "sourceReceipt": 1961,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "8": {
+          "armedAtResponderCredit": 1964,
+          "callerIssue": 1933,
+          "direct": {
+            "caller": [
+              1933,
+              1936
+            ],
+            "elapsed": 3,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1964,
+              1966
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3930,
+          "firstMarkedAtCaller": [
+            3871,
+            1935,
+            "receive",
+            26,
+            [
+              26,
+              0,
+              642
+            ],
+            15
+          ],
+          "sourceReceipt": 1964,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1967,
+          "callerIssue": 1936,
+          "direct": null,
+          "enteredAt": 3936,
+          "firstMarkedAtCaller": [
+            3876,
+            1937,
+            "receive",
+            26,
+            [
+              26,
+              0,
+              643
+            ],
+            31
+          ],
+          "sourceReceipt": 1967,
+          "sourceTicket": [
+            45,
+            0,
+            647
+          ]
+        }
+      }
+    },
+    "10": {
+      "endpointBooks": {
+        "funded8": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b191c1a1d185c595b5a5d585c595b5a5d585c595b5a5d585c595b5a5d585c59",
+          "66": "1c181c191b1a1c181d191c1d1a181b191c1a1d181b191d1a1c181d191b1a1c181d191b1a1c58595a585c595b5a5d585c595b5a5d585c595b5a5d585c595b5a5d58"
+        },
+        "funded9": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b191c1a1d181b191c1a1d189c999b9a9d989c999b9a9d989c999b9a9d989c99",
+          "66": "1c181c191b1a1c181d191c1d1a181b191c1a1d181b191d1a1c181d191b1a1c181d191b1a1c181d191b1a1c98999a989c999b9a9d989c999b9a9d989c999b9a9d98"
+        },
+        "ordinary": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b193c3a3d387b797c7a7d78fbf9",
+          "66": "1c181c191b1a1c181d191c1d1a181b191c1a1d181b191d1a1c181d191b1a1c383d393b3a3c787d797b7a7cf8"
+        },
+        "silent": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b191c1a1d181b191c1a1d181b19",
+          "66": "1c181c191b1a1c181d191c1d1a181b191c1a1d181b191d1a1c181d191b1a1c181d191b1a1c181d191b1a1c18"
+        },
+        "swapped": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b199c9a9d98dbd9dcdaddd8fbf9",
+          "66": "1c181c191b1a1c181d191c1d1a181b191c1a1d181b191d1a1c181d191b1a1c989d999b9a9cd8ddd9dbdadcf8"
+        }
+      },
+      "funded": {
+        "8": {
+          "armedAtResponderCredit": 1964,
+          "callerIssue": 1933,
+          "direct": {
+            "caller": [
+              1933,
+              1934
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1964,
+              1964
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3930,
+          "firstMarkedAtCaller": [
+            3870,
+            1934,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            11
+          ],
+          "sourceReceipt": 1964,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1967,
+          "callerIssue": 1936,
+          "direct": {
+            "caller": [
+              1936,
+              1937
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              658
+            ],
+            "request": [
+              45,
+              0,
+              647
+            ],
+            "responder": [
+              1967,
+              1967
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3936,
+          "firstMarkedAtCaller": [
+            3876,
+            1937,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              658
+            ],
+            19
+          ],
+          "sourceReceipt": 1967,
+          "sourceTicket": [
+            45,
+            0,
+            647
+          ]
+        }
+      },
+      "passive": {
+        "7": {
+          "armedAtResponderCredit": 1961,
+          "callerIssue": 1930,
+          "direct": {
+            "caller": [
+              1930,
+              1932
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1961,
+              1963
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3924,
+          "firstMarkedAtCaller": [
+            3866,
+            1932,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              656
+            ],
+            7
+          ],
+          "sourceReceipt": 1961,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "8": {
+          "armedAtResponderCredit": 1964,
+          "callerIssue": 1933,
+          "direct": {
+            "caller": [
+              1933,
+              1935
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1964,
+              1966
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3930,
+          "firstMarkedAtCaller": [
+            3870,
+            1934,
+            "receive",
+            68,
+            [
+              68,
+              1,
+              637
+            ],
+            15
+          ],
+          "sourceReceipt": 1964,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1967,
+          "callerIssue": 1936,
+          "direct": null,
+          "enteredAt": 3936,
+          "firstMarkedAtCaller": [
+            3876,
+            1937,
+            "receive",
+            68,
+            [
+              68,
+              1,
+              638
+            ],
+            31
+          ],
+          "sourceReceipt": 1967,
+          "sourceTicket": [
+            45,
+            0,
+            647
+          ]
+        }
+      }
+    },
+    "11": {
+      "endpointBooks": {
+        "funded8": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b191c1a1d185c595b5a5d585c595b5a5d585c595b5a5d585c595b5a5d585c59",
+          "66": "1c181c191b1a1c181d191c1d1a181b191c1a1d181b191d1a1c181d191b1a1c181d191b1a1c58595a585c595b5a5d585c595b5a5d585c595b5a5d585c595b5a5d58"
+        },
+        "funded9": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b191c1a1d181b191d1a1b189c999c9a9d989c999b9a9d989c999b9a9d989c99",
+          "66": "1c181c191b1a1c181d191c1d1a181b191c1a1d181b191d1a1c181d191b1a1c181d191b1a1c181c999a989b999a9c989d999b9a9d989c999b9a9d989c999b9a9d98"
+        },
+        "ordinary": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b193c3a3d387b797d7a7b78fcf9fdfafbf8fcf9",
+          "66": "1c181c191b1a1c181d191c1d1a181b191c1a1d181b191d1a1c181d191b1a1c383d393b3a3c787cf9fbfafdf8fcf9fbfa"
+        },
+        "silent": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b191c1a1d181b191d1a1b181c191d1a1b181c19",
+          "66": "1c181c191b1a1c181d191c1d1a181b191c1a1d181b191d1a1c181d191b1a1c181d191b1a1c181c191b1a1d181c191b1a"
+        },
+        "swapped": {
+          "45": "1d181d191b1d1a181d191d1a1c181d191b1a1d181c191b1a1d181c191c1a1d181b191c1a1d181b199c9a9d98dbd9dddadbd8fcf9fdfafbf8fcf9",
+          "66": "1c181c191b1a1c181d191c1d1a181b191c1a1d181b191d1a1c181d191b1a1c989d999b9a9cd8dcf9fbfafdf8fcf9fbfa"
+        }
+      },
+      "funded": {
+        "8": {
+          "armedAtResponderCredit": 1964,
+          "callerIssue": 1933,
+          "direct": {
+            "caller": [
+              1933,
+              1934
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1964,
+              1964
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3930,
+          "firstMarkedAtCaller": [
+            3870,
+            1934,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            11
+          ],
+          "sourceReceipt": 1964,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1965,
+          "callerIssue": 1936,
+          "direct": {
+            "caller": [
+              1936,
+              1937
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              647
+            ],
+            "responder": [
+              1965,
+              1965
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3932,
+          "firstMarkedAtCaller": [
+            3876,
+            1937,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            19
+          ],
+          "sourceReceipt": 1965,
+          "sourceTicket": [
+            45,
+            0,
+            647
+          ]
+        }
+      },
+      "passive": {
+        "7": {
+          "armedAtResponderCredit": 1961,
+          "callerIssue": 1930,
+          "direct": {
+            "caller": [
+              1930,
+              1932
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1961,
+              1963
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3924,
+          "firstMarkedAtCaller": [
+            3866,
+            1932,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              656
+            ],
+            7
+          ],
+          "sourceReceipt": 1961,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "8": {
+          "armedAtResponderCredit": 1964,
+          "callerIssue": 1933,
+          "direct": {
+            "caller": [
+              1933,
+              1937
+            ],
+            "elapsed": 4,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1964,
+              1966
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3930,
+          "firstMarkedAtCaller": [
+            3870,
+            1934,
+            "receive",
+            68,
+            [
+              68,
+              1,
+              637
+            ],
+            15
+          ],
+          "sourceReceipt": 1964,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1965,
+          "callerIssue": 1936,
+          "direct": {
+            "caller": [
+              1936,
+              1937
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              647
+            ],
+            "responder": [
+              1965,
+              1966
+            ],
+            "waiting": 1
+          },
+          "enteredAt": 3932,
+          "firstMarkedAtCaller": [
+            3876,
+            1937,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            31
+          ],
+          "sourceReceipt": 1965,
+          "sourceTicket": [
+            45,
+            0,
+            647
+          ]
+        }
+      }
+    },
+    "14": {
+      "endpointBooks": {
+        "funded8": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1c1d18191c1d1a181b191c1a1d181b191d1a1c185c595b5a5d585c595b5a5d585c595b5a5d585c595b5a5d585c59",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191d1a1c181b191d1a1c181d191b1a1c181d191b1a1c58595a585c595b5a5d585c595b5a5d585c595b5a5d585c595b5a5d58"
+        },
+        "funded9": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1c1d18191c1d1a181b191c1a1d181b191d1a1c181d191b1a1c189c999b9a9d989c999b9a9d989c999b9a9d989c99",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191d1a1c181b191d1a1c181d191b1a1c181d191b1a1c181d191b1a1c98999a989c999b9a9d989c999b9a9d989c999b9a9d98"
+        },
+        "ordinary": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1c1d18191c1d1a181b191c1a1d181b193d3a3c387d797b7a7c78fdf9fbfa",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191d1a1c181b191d1a1c181d191b1a1c383d393b3a3c787d797b7a7cf8"
+        },
+        "silent": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1c1d18191c1d1a181b191c1a1d181b191d1a1c181d191b1a1c181d191b1a",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191d1a1c181b191d1a1c181d191b1a1c181d191b1a1c181d191b1a1c18"
+        },
+        "swapped": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1c1d18191c1d1a181b191c1a1d181b199d9a9c98ddd9dbdadcd8fdf9fbfa",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191d1a1c181b191d1a1c181d191b1a1c989d999b9a9cd8ddd9dbdadcf8"
+        }
+      },
+      "funded": {
+        "8": {
+          "armedAtResponderCredit": 1964,
+          "callerIssue": 1933,
+          "direct": {
+            "caller": [
+              1933,
+              1934
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1964,
+              1964
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3930,
+          "firstMarkedAtCaller": [
+            3870,
+            1934,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            11
+          ],
+          "sourceReceipt": 1964,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1967,
+          "callerIssue": 1936,
+          "direct": {
+            "caller": [
+              1936,
+              1937
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              658
+            ],
+            "request": [
+              45,
+              0,
+              647
+            ],
+            "responder": [
+              1967,
+              1967
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3936,
+          "firstMarkedAtCaller": [
+            3876,
+            1937,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              658
+            ],
+            19
+          ],
+          "sourceReceipt": 1967,
+          "sourceTicket": [
+            45,
+            0,
+            647
+          ]
+        }
+      },
+      "passive": {
+        "7": {
+          "armedAtResponderCredit": 1961,
+          "callerIssue": 1930,
+          "direct": {
+            "caller": [
+              1930,
+              1933
+            ],
+            "elapsed": 3,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1961,
+              1963
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3924,
+          "firstMarkedAtCaller": [
+            3866,
+            1932,
+            "receive",
+            26,
+            [
+              26,
+              0,
+              641
+            ],
+            7
+          ],
+          "sourceReceipt": 1961,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "8": {
+          "armedAtResponderCredit": 1964,
+          "callerIssue": 1933,
+          "direct": {
+            "caller": [
+              1933,
+              1936
+            ],
+            "elapsed": 3,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1964,
+              1966
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3930,
+          "firstMarkedAtCaller": [
+            3870,
+            1934,
+            "receive",
+            26,
+            [
+              26,
+              0,
+              642
+            ],
+            15
+          ],
+          "sourceReceipt": 1964,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1967,
+          "callerIssue": 1936,
+          "direct": null,
+          "enteredAt": 3936,
+          "firstMarkedAtCaller": [
+            3876,
+            1937,
+            "receive",
+            26,
+            [
+              26,
+              0,
+              643
+            ],
+            31
+          ],
+          "sourceReceipt": 1967,
+          "sourceTicket": [
+            45,
+            0,
+            647
+          ]
+        }
+      }
+    },
+    "15": {
+      "endpointBooks": {
+        "funded8": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1c1d18191c1d1a181b191c1a1d181b191d1a1c185c595b5a5d585c595b5a5d585c595d5a5b585c595d5a5b585c59",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191d1a1c181b191d1a1c181d191b1a1c181d191b1a1c58595a585c595b5a5d585c595b5a5d585c595b5a5d585c595b5a5d58"
+        },
+        "funded9": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1c1d18191c1d1a181b191c1a1d181b191d1a1c181d191b1a1c189c999b9d9a989c999b9a9d989c999d9a9b989c99",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191d1a1c181b191d1a1c181d191b1a1c181d191b1a1c181d191b1a1c98999a989c999b9a9d989c999b9a9d989c999b9a9d98"
+        },
+        "ordinary": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1c1d18191c1d1a181b191c1a1d181b193d3a3c387d797b7a7c78fdf9fbfafcf8fdf9fbfa",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191d1a1c181b191d1a1c181d191b1a1c383d393b3a3c787d797b7a7cf8fdf9fbfafcf8"
+        },
+        "silent": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1c1d18191c1d1a181b191c1a1d181b191d1a1c181d191b1a1c181d191b1a1c181d191b1a",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191d1a1c181b191d1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c18"
+        },
+        "swapped": {
+          "45": "1d181d191b1d1a181d191d1a1c1d18191b1a1d181c191b1a1c1d18191c1d1a181b191c1a1d181b199d9a9c98ddd9dbdadcd8fdf9fbfafcf8fdf9fbfa",
+          "66": "1c181c191b1a1c181d191c1a1b1d18191d1a1c181b191d1a1c181d191b1a1c989d999b9a9cd8ddd9dbdadcf8fdf9fbfafcf8"
+        }
+      },
+      "funded": {
+        "8": {
+          "armedAtResponderCredit": 1964,
+          "callerIssue": 1933,
+          "direct": {
+            "caller": [
+              1933,
+              1934
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1964,
+              1964
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3930,
+          "firstMarkedAtCaller": [
+            3870,
+            1934,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            11
+          ],
+          "sourceReceipt": 1964,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1967,
+          "callerIssue": 1936,
+          "direct": {
+            "caller": [
+              1936,
+              1937
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              658
+            ],
+            "request": [
+              45,
+              0,
+              647
+            ],
+            "responder": [
+              1967,
+              1967
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3936,
+          "firstMarkedAtCaller": [
+            3876,
+            1937,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              658
+            ],
+            19
+          ],
+          "sourceReceipt": 1967,
+          "sourceTicket": [
+            45,
+            0,
+            647
+          ]
+        }
+      },
+      "passive": {
+        "7": {
+          "armedAtResponderCredit": 1961,
+          "callerIssue": 1930,
+          "direct": {
+            "caller": [
+              1930,
+              1933
+            ],
+            "elapsed": 3,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1961,
+              1963
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3924,
+          "firstMarkedAtCaller": [
+            3866,
+            1932,
+            "receive",
+            26,
+            [
+              26,
+              0,
+              641
+            ],
+            7
+          ],
+          "sourceReceipt": 1961,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "8": {
+          "armedAtResponderCredit": 1964,
+          "callerIssue": 1933,
+          "direct": {
+            "caller": [
+              1933,
+              1936
+            ],
+            "elapsed": 3,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1964,
+              1966
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3930,
+          "firstMarkedAtCaller": [
+            3870,
+            1934,
+            "receive",
+            26,
+            [
+              26,
+              0,
+              642
+            ],
+            15
+          ],
+          "sourceReceipt": 1964,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1967,
+          "callerIssue": 1936,
+          "direct": {
+            "caller": [
+              1936,
+              1939
+            ],
+            "elapsed": 3,
+            "reply": [
+              66,
+              2,
+              658
+            ],
+            "request": [
+              45,
+              0,
+              647
+            ],
+            "responder": [
+              1967,
+              1969
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3936,
+          "firstMarkedAtCaller": [
+            3876,
+            1937,
+            "receive",
+            26,
+            [
+              26,
+              0,
+              643
+            ],
+            31
+          ],
+          "sourceReceipt": 1967,
+          "sourceTicket": [
+            45,
+            0,
+            647
+          ]
+        }
+      }
+    }
+  },
+  "1501": {
+    "2": {
+      "endpointBooks": {
+        "funded8": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191c1a1d181b191c1a1d185c595b5a5c585d595b5a5c585d595b5a5c585d595b5a",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c58595a585d595b5a5c585d595b5a5c585d595b5a5c58"
+        },
+        "funded9": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191c1a1d181b191c1a1d181b191c1a1d189c999b9a9c989d999b9a9c989d999b9a",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c98999a989d999b9a9c989d999b9a9c98"
+        },
+        "ordinary": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191c1a1d181b193c3a3d387b797c7a7d78",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c383d393b3a3c787d797b7a7cf8"
+        },
+        "silent": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191c1a1d181b191c1a1d181b191c1a1d18",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c18"
+        },
+        "swapped": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191c1a1d181b199c9a9d98dbd9dcdaddd8",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c989d999b9a9cd8ddd9dbdadcf8"
+        }
+      },
+      "funded": {
+        "8": {
+          "armedAtResponderCredit": 1963,
+          "callerIssue": 1932,
+          "direct": {
+            "caller": [
+              1932,
+              1933
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1963,
+              1963
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3928,
+          "firstMarkedAtCaller": [
+            3868,
+            1933,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              656
+            ],
+            11
+          ],
+          "sourceReceipt": 1963,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1966,
+          "callerIssue": 1935,
+          "direct": {
+            "caller": [
+              1935,
+              1936
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1966,
+              1966
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3934,
+          "firstMarkedAtCaller": [
+            3874,
+            1936,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            19
+          ],
+          "sourceReceipt": 1966,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        }
+      },
+      "passive": {
+        "7": {
+          "armedAtResponderCredit": 1960,
+          "callerIssue": 1929,
+          "direct": {
+            "caller": [
+              1929,
+              1931
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              655
+            ],
+            "request": [
+              45,
+              0,
+              644
+            ],
+            "responder": [
+              1960,
+              1962
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3922,
+          "firstMarkedAtCaller": [
+            3864,
+            1931,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              655
+            ],
+            7
+          ],
+          "sourceReceipt": 1960,
+          "sourceTicket": [
+            45,
+            0,
+            644
+          ]
+        },
+        "8": {
+          "armedAtResponderCredit": 1963,
+          "callerIssue": 1932,
+          "direct": {
+            "caller": [
+              1932,
+              1934
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1963,
+              1965
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3928,
+          "firstMarkedAtCaller": [
+            3868,
+            1933,
+            "receive",
+            68,
+            [
+              68,
+              1,
+              637
+            ],
+            15
+          ],
+          "sourceReceipt": 1963,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1966,
+          "callerIssue": 1935,
+          "direct": null,
+          "enteredAt": 3934,
+          "firstMarkedAtCaller": null,
+          "sourceReceipt": 1966,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        }
+      }
+    },
+    "3": {
+      "endpointBooks": {
+        "funded8": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191c1a1d181b191c1a1d185c595b5a5c585d595b5a5c585d595b5a5c585d595b5a",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c58595a585d595b5a5c585d595b5a5c585d595b5a5c58"
+        },
+        "funded9": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191c1a1d181b191c1a1d181b191c1a1d189c999b9a9c989d999b9a9c989d999b9a",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c98999a989d999b9a9c989d999b9a9c98"
+        },
+        "ordinary": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191c1a1d181b193c3a3d387b797c7a7d78",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c383d393b3a3c787d797b7a7cf8"
+        },
+        "silent": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191c1a1d181b191c1a1d181b191c1a1d18",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c18"
+        },
+        "swapped": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191c1a1d181b199c9a9d98dbd9dcdaddd8",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c989d999b9a9cd8ddd9dbdadcf8"
+        }
+      },
+      "funded": {
+        "8": {
+          "armedAtResponderCredit": 1963,
+          "callerIssue": 1932,
+          "direct": {
+            "caller": [
+              1932,
+              1933
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1963,
+              1963
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3928,
+          "firstMarkedAtCaller": [
+            3868,
+            1933,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              656
+            ],
+            11
+          ],
+          "sourceReceipt": 1963,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1966,
+          "callerIssue": 1935,
+          "direct": {
+            "caller": [
+              1935,
+              1936
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1966,
+              1966
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3934,
+          "firstMarkedAtCaller": [
+            3874,
+            1936,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            19
+          ],
+          "sourceReceipt": 1966,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        }
+      },
+      "passive": {
+        "7": {
+          "armedAtResponderCredit": 1960,
+          "callerIssue": 1929,
+          "direct": {
+            "caller": [
+              1929,
+              1931
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              655
+            ],
+            "request": [
+              45,
+              0,
+              644
+            ],
+            "responder": [
+              1960,
+              1962
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3922,
+          "firstMarkedAtCaller": [
+            3864,
+            1931,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              655
+            ],
+            7
+          ],
+          "sourceReceipt": 1960,
+          "sourceTicket": [
+            45,
+            0,
+            644
+          ]
+        },
+        "8": {
+          "armedAtResponderCredit": 1963,
+          "callerIssue": 1932,
+          "direct": {
+            "caller": [
+              1932,
+              1934
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1963,
+              1965
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3928,
+          "firstMarkedAtCaller": [
+            3868,
+            1933,
+            "receive",
+            68,
+            [
+              68,
+              1,
+              637
+            ],
+            15
+          ],
+          "sourceReceipt": 1963,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1966,
+          "callerIssue": 1935,
+          "direct": null,
+          "enteredAt": 3934,
+          "firstMarkedAtCaller": null,
+          "sourceReceipt": 1966,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        }
+      }
+    },
+    "6": {
+      "endpointBooks": {
+        "funded8": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b191c1a1d185c595b5a5c585d595b5a5c585d595b5a5c585d595b5a5c585d59",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c58595a585d595b5a5c585d595b5a5c585d595b5a5c585d595b5a5c58"
+        },
+        "funded9": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b191c1a1d181b191c1a1d189c999b9a9c989d999b9a9c989d999b9a9c989d99",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c98999a989d999b9a9c989d999b9a9c989d999b9a9c98"
+        },
+        "ordinary": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b193c3a3d387b797c7a7d78fcf9fbfafdf8",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c383d393b3a3c787d797b7a7cf8fdf9fbfafcf8"
+        },
+        "silent": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b191c1a1d181b191c1a1d181c191b1a1d18",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c18"
+        },
+        "swapped": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b199c9a9d98dbd9dcdaddd8fcf9fbfafdf8",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c989d999b9a9cd8ddd9dbdadcf8fdf9fbfafcf8"
+        }
+      },
+      "funded": {
+        "8": {
+          "armedAtResponderCredit": 1963,
+          "callerIssue": 1932,
+          "direct": {
+            "caller": [
+              1932,
+              1933
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1963,
+              1963
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3928,
+          "firstMarkedAtCaller": [
+            3868,
+            1933,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              656
+            ],
+            11
+          ],
+          "sourceReceipt": 1963,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1966,
+          "callerIssue": 1935,
+          "direct": {
+            "caller": [
+              1935,
+              1936
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1966,
+              1966
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3934,
+          "firstMarkedAtCaller": [
+            3874,
+            1936,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            19
+          ],
+          "sourceReceipt": 1966,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        }
+      },
+      "passive": {
+        "7": {
+          "armedAtResponderCredit": 1960,
+          "callerIssue": 1929,
+          "direct": {
+            "caller": [
+              1929,
+              1931
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              655
+            ],
+            "request": [
+              45,
+              0,
+              644
+            ],
+            "responder": [
+              1960,
+              1962
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3922,
+          "firstMarkedAtCaller": [
+            3864,
+            1931,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              655
+            ],
+            7
+          ],
+          "sourceReceipt": 1960,
+          "sourceTicket": [
+            45,
+            0,
+            644
+          ]
+        },
+        "8": {
+          "armedAtResponderCredit": 1963,
+          "callerIssue": 1932,
+          "direct": {
+            "caller": [
+              1932,
+              1934
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1963,
+              1965
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3928,
+          "firstMarkedAtCaller": [
+            3868,
+            1933,
+            "receive",
+            68,
+            [
+              68,
+              1,
+              637
+            ],
+            15
+          ],
+          "sourceReceipt": 1963,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1966,
+          "callerIssue": 1935,
+          "direct": {
+            "caller": [
+              1935,
+              1936
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1966,
+              1968
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3934,
+          "firstMarkedAtCaller": [
+            3874,
+            1936,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            31
+          ],
+          "sourceReceipt": 1966,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        }
+      }
+    },
+    "7": {
+      "endpointBooks": {
+        "funded8": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b191c1a1d185c595b5a5c585d595b5a5c5d58595b5a5c585d595b5a5c585d59",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c58595a585d595b5a5c585d595b5a5c585d595b5a5c585d595b5a5c58"
+        },
+        "funded9": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b191c1a1d181b191c1a1d189c999b9a9c989d999b9a9c989d999b9a9c989d99",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c98999a989d999b9a9c989d999b9a9c989d999b9a9c98"
+        },
+        "ordinary": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b193c3a3d387b797c7a7d78fcf9fbfafdf8",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c383d393b3a3c787d797b7a7cf8fdf9fbfafcf8"
+        },
+        "silent": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b191c1a1d181b191c1a1d181c191b1a1d18",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c18"
+        },
+        "swapped": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b199c9a9d98dbd9dcdaddd8fcf9fbfafdf8",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c989d999b9a9cd8ddd9dbdadcf8fdf9fbfafcf8"
+        }
+      },
+      "funded": {
+        "8": {
+          "armedAtResponderCredit": 1963,
+          "callerIssue": 1932,
+          "direct": {
+            "caller": [
+              1932,
+              1933
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1963,
+              1963
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3928,
+          "firstMarkedAtCaller": [
+            3868,
+            1933,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              656
+            ],
+            11
+          ],
+          "sourceReceipt": 1963,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1966,
+          "callerIssue": 1935,
+          "direct": {
+            "caller": [
+              1935,
+              1936
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1966,
+              1966
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3934,
+          "firstMarkedAtCaller": [
+            3874,
+            1936,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            19
+          ],
+          "sourceReceipt": 1966,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        }
+      },
+      "passive": {
+        "7": {
+          "armedAtResponderCredit": 1960,
+          "callerIssue": 1929,
+          "direct": {
+            "caller": [
+              1929,
+              1931
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              655
+            ],
+            "request": [
+              45,
+              0,
+              644
+            ],
+            "responder": [
+              1960,
+              1962
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3922,
+          "firstMarkedAtCaller": [
+            3864,
+            1931,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              655
+            ],
+            7
+          ],
+          "sourceReceipt": 1960,
+          "sourceTicket": [
+            45,
+            0,
+            644
+          ]
+        },
+        "8": {
+          "armedAtResponderCredit": 1963,
+          "callerIssue": 1932,
+          "direct": {
+            "caller": [
+              1932,
+              1934
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1963,
+              1965
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3928,
+          "firstMarkedAtCaller": [
+            3868,
+            1933,
+            "receive",
+            68,
+            [
+              68,
+              1,
+              637
+            ],
+            15
+          ],
+          "sourceReceipt": 1963,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1966,
+          "callerIssue": 1935,
+          "direct": {
+            "caller": [
+              1935,
+              1936
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1966,
+              1968
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3934,
+          "firstMarkedAtCaller": [
+            3874,
+            1936,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            31
+          ],
+          "sourceReceipt": 1966,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        }
+      }
+    },
+    "10": {
+      "endpointBooks": {
+        "funded8": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191d1a1c181b191c1a1d185c595b5a5c585d595b5a5c585d595b5a5c585d595b5a5c585d59",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c58595a585d595b5a5c585d595b5a5c585d595b5a5c585d595b5a5c58"
+        },
+        "funded9": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191d1a1c181b191c1a1d181b191c1a1d189c999b9a9c989d999b9a9c989d999b9a9c989d99",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c98999a989d999b9a9c989d999b9a9c989d999b9a9c98"
+        },
+        "ordinary": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191d1a1c181b193c3a3d387b797c7a7d78",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c383d393b3a3c787d797b7a7cf8"
+        },
+        "silent": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191d1a1c181b191c1a1d181b191c1a1d18",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c18"
+        },
+        "swapped": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191d1a1c181b199c9a9d98dbd9dcdaddd8",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c989d999b9a9cd8ddd9dbdadcf8"
+        }
+      },
+      "funded": {
+        "8": {
+          "armedAtResponderCredit": 1963,
+          "callerIssue": 1932,
+          "direct": {
+            "caller": [
+              1932,
+              1933
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1963,
+              1963
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3928,
+          "firstMarkedAtCaller": [
+            3868,
+            1933,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              656
+            ],
+            11
+          ],
+          "sourceReceipt": 1963,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1966,
+          "callerIssue": 1935,
+          "direct": {
+            "caller": [
+              1935,
+              1936
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1966,
+              1966
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3934,
+          "firstMarkedAtCaller": [
+            3874,
+            1936,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            19
+          ],
+          "sourceReceipt": 1966,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        }
+      },
+      "passive": {
+        "7": {
+          "armedAtResponderCredit": 1960,
+          "callerIssue": 1929,
+          "direct": {
+            "caller": [
+              1929,
+              1931
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              655
+            ],
+            "request": [
+              45,
+              0,
+              644
+            ],
+            "responder": [
+              1960,
+              1962
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3922,
+          "firstMarkedAtCaller": [
+            3864,
+            1931,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              655
+            ],
+            7
+          ],
+          "sourceReceipt": 1960,
+          "sourceTicket": [
+            45,
+            0,
+            644
+          ]
+        },
+        "8": {
+          "armedAtResponderCredit": 1963,
+          "callerIssue": 1932,
+          "direct": {
+            "caller": [
+              1932,
+              1934
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1963,
+              1965
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3928,
+          "firstMarkedAtCaller": [
+            3868,
+            1933,
+            "receive",
+            68,
+            [
+              68,
+              1,
+              637
+            ],
+            15
+          ],
+          "sourceReceipt": 1963,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1966,
+          "callerIssue": 1935,
+          "direct": null,
+          "enteredAt": 3934,
+          "firstMarkedAtCaller": null,
+          "sourceReceipt": 1966,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        }
+      }
+    },
+    "11": {
+      "endpointBooks": {
+        "funded8": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191d1a1c181b191c1a1d185c595b5a5c585d595b5a5c585d595b5a5c585d595b5a5c585d59",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c58595a585d595b5a5c585d595b5a5c585d595b5a5c585d595b5a5c58"
+        },
+        "funded9": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191d1a1c181b191c1a1d181b191c1a1d189c999b9a9c989d999b9a9c989d999b9a9c989d99",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c98999a989d999b9a9c989d999b9a9c989d999b9a9c98"
+        },
+        "ordinary": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191d1a1c181b193c3a3d387b797c7a7d78",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c383d393b3a3c787d797b7a7cf8"
+        },
+        "silent": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191d1a1c181b191c1a1d181b191c1a1d18",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c18"
+        },
+        "swapped": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181b1c191a1d181b191c1a1d181b191d1a1c181b199c9a9d98dbd9dcdaddd8",
+          "66": "1c191c1a1b181d191c1a1c181d191b1a1c181d191b1a1c181d191b1a1c989d999b9a9cd8ddd9dbdadcf8"
+        }
+      },
+      "funded": {
+        "8": {
+          "armedAtResponderCredit": 1963,
+          "callerIssue": 1932,
+          "direct": {
+            "caller": [
+              1932,
+              1933
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1963,
+              1963
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3928,
+          "firstMarkedAtCaller": [
+            3868,
+            1933,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              656
+            ],
+            11
+          ],
+          "sourceReceipt": 1963,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1966,
+          "callerIssue": 1935,
+          "direct": {
+            "caller": [
+              1935,
+              1936
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1966,
+              1966
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3934,
+          "firstMarkedAtCaller": [
+            3874,
+            1936,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            19
+          ],
+          "sourceReceipt": 1966,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        }
+      },
+      "passive": {
+        "7": {
+          "armedAtResponderCredit": 1960,
+          "callerIssue": 1929,
+          "direct": {
+            "caller": [
+              1929,
+              1931
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              655
+            ],
+            "request": [
+              45,
+              0,
+              644
+            ],
+            "responder": [
+              1960,
+              1962
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3922,
+          "firstMarkedAtCaller": [
+            3864,
+            1931,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              655
+            ],
+            7
+          ],
+          "sourceReceipt": 1960,
+          "sourceTicket": [
+            45,
+            0,
+            644
+          ]
+        },
+        "8": {
+          "armedAtResponderCredit": 1963,
+          "callerIssue": 1932,
+          "direct": {
+            "caller": [
+              1932,
+              1934
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1963,
+              1965
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3928,
+          "firstMarkedAtCaller": [
+            3868,
+            1933,
+            "receive",
+            68,
+            [
+              68,
+              1,
+              637
+            ],
+            15
+          ],
+          "sourceReceipt": 1963,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1966,
+          "callerIssue": 1935,
+          "direct": null,
+          "enteredAt": 3934,
+          "firstMarkedAtCaller": null,
+          "sourceReceipt": 1966,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        }
+      }
+    },
+    "14": {
+      "endpointBooks": {
+        "funded8": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b191c1a1d185c595b5a5c585d595b5a5c585d595b5a5d585c595b5a5c585d59",
+          "66": "1c191c1a1b181c1d191a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c58595a585d595b5a5c585d595b5a5c585d595b5c5a585d595b5a5c58"
+        },
+        "funded9": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b191c1a1d181b191c1a1d189c999b9a9c989d999b9a9c989d999b9a9c989d99",
+          "66": "1c191c1a1b181c1d191a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c98999a989d999b9a9c989d999b9a9c989d999b9a9c98"
+        },
+        "ordinary": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b193c3a3d387b797c7a7d78fcf9fbfafdf8",
+          "66": "1c191c1a1b181c1d191a1c181d191b1a1c181d191b1a1c181d191b1a1c383d393b3a3c787d797b7a7cf8fdf9fbfafcf8"
+        },
+        "silent": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b191c1a1d181b191c1a1d181c191b1a1d18",
+          "66": "1c191c1a1b181c1d191a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c18"
+        },
+        "swapped": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b199c9a9d98dbd9dcdaddd8fcf9fbfafdf8",
+          "66": "1c191c1a1b181c1d191a1c181d191b1a1c181d191b1a1c181d191b1a1c989d999b9a9cd8ddd9dbdadcf8fdf9fbfafcf8"
+        }
+      },
+      "funded": {
+        "8": {
+          "armedAtResponderCredit": 1963,
+          "callerIssue": 1932,
+          "direct": {
+            "caller": [
+              1932,
+              1933
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1963,
+              1963
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3928,
+          "firstMarkedAtCaller": [
+            3868,
+            1933,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              656
+            ],
+            11
+          ],
+          "sourceReceipt": 1963,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1966,
+          "callerIssue": 1935,
+          "direct": {
+            "caller": [
+              1935,
+              1936
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1966,
+              1966
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3934,
+          "firstMarkedAtCaller": [
+            3874,
+            1936,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            19
+          ],
+          "sourceReceipt": 1966,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        }
+      },
+      "passive": {
+        "7": {
+          "armedAtResponderCredit": 1960,
+          "callerIssue": 1929,
+          "direct": {
+            "caller": [
+              1929,
+              1931
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              655
+            ],
+            "request": [
+              45,
+              0,
+              644
+            ],
+            "responder": [
+              1960,
+              1962
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3922,
+          "firstMarkedAtCaller": [
+            3864,
+            1931,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              655
+            ],
+            7
+          ],
+          "sourceReceipt": 1960,
+          "sourceTicket": [
+            45,
+            0,
+            644
+          ]
+        },
+        "8": {
+          "armedAtResponderCredit": 1963,
+          "callerIssue": 1932,
+          "direct": {
+            "caller": [
+              1932,
+              1934
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1963,
+              1965
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3928,
+          "firstMarkedAtCaller": [
+            3868,
+            1933,
+            "receive",
+            68,
+            [
+              68,
+              1,
+              637
+            ],
+            15
+          ],
+          "sourceReceipt": 1963,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1966,
+          "callerIssue": 1935,
+          "direct": {
+            "caller": [
+              1935,
+              1936
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1966,
+              1968
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3934,
+          "firstMarkedAtCaller": [
+            3874,
+            1936,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            31
+          ],
+          "sourceReceipt": 1966,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        }
+      }
+    },
+    "15": {
+      "endpointBooks": {
+        "funded8": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b191c1a1d185c595b5a5c585d595b5a5c585d595b5a5c585d595b5a5c585d59",
+          "66": "1c191c1a1b181c1d191a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c58595a585d595b5a5c585d595b5a5c585d595b5a5c585d595b5a5c58"
+        },
+        "funded9": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b191c1a1d181b191c1a1d189c999b9a9c989d999b9a9c989d999b9a9c989d99",
+          "66": "1c191c1a1b181c1d191a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c98999a989d999b9a9c989d999b9a9c989d999b9a9c98"
+        },
+        "ordinary": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b193c3a3d387b797c7a7d78fcf9fbfafdf8",
+          "66": "1c191c1a1b181c1d191a1c181d191b1a1c181d191b1a1c181d191b1a1c383d393b3a3c787d797b7a7cf8fdf9fbfafcf8"
+        },
+        "silent": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b191c1a1d181b191c1a1d181c191b1a1d18",
+          "66": "1c191c1a1b181c1d191a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c181d191b1a1c18"
+        },
+        "swapped": {
+          "45": "1d191d1a1d181d191b1d1a181c1d191a1d181c191b1a1d181c191b1a1d181b191c1a1d181b191c1a1d181b199c9a9d98dbd9dcdaddd8fcf9fbfafdf8",
+          "66": "1c191c1a1b181c1d191a1c181d191b1a1c181d191b1a1c181d191b1a1c989d999b9a9cd8ddd9dbdadcf8fdf9fbfafcf8"
+        }
+      },
+      "funded": {
+        "8": {
+          "armedAtResponderCredit": 1963,
+          "callerIssue": 1932,
+          "direct": {
+            "caller": [
+              1932,
+              1933
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1963,
+              1963
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3928,
+          "firstMarkedAtCaller": [
+            3868,
+            1933,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              656
+            ],
+            11
+          ],
+          "sourceReceipt": 1963,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1966,
+          "callerIssue": 1935,
+          "direct": {
+            "caller": [
+              1935,
+              1936
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1966,
+              1966
+            ],
+            "waiting": 0
+          },
+          "enteredAt": 3934,
+          "firstMarkedAtCaller": [
+            3874,
+            1936,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            19
+          ],
+          "sourceReceipt": 1966,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        }
+      },
+      "passive": {
+        "7": {
+          "armedAtResponderCredit": 1960,
+          "callerIssue": 1929,
+          "direct": {
+            "caller": [
+              1929,
+              1931
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              655
+            ],
+            "request": [
+              45,
+              0,
+              644
+            ],
+            "responder": [
+              1960,
+              1962
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3922,
+          "firstMarkedAtCaller": [
+            3864,
+            1931,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              655
+            ],
+            7
+          ],
+          "sourceReceipt": 1960,
+          "sourceTicket": [
+            45,
+            0,
+            644
+          ]
+        },
+        "8": {
+          "armedAtResponderCredit": 1963,
+          "callerIssue": 1932,
+          "direct": {
+            "caller": [
+              1932,
+              1934
+            ],
+            "elapsed": 2,
+            "reply": [
+              66,
+              2,
+              656
+            ],
+            "request": [
+              45,
+              0,
+              645
+            ],
+            "responder": [
+              1963,
+              1965
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3928,
+          "firstMarkedAtCaller": [
+            3868,
+            1933,
+            "receive",
+            68,
+            [
+              68,
+              1,
+              637
+            ],
+            15
+          ],
+          "sourceReceipt": 1963,
+          "sourceTicket": [
+            45,
+            0,
+            645
+          ]
+        },
+        "9": {
+          "armedAtResponderCredit": 1966,
+          "callerIssue": 1935,
+          "direct": {
+            "caller": [
+              1935,
+              1936
+            ],
+            "elapsed": 1,
+            "reply": [
+              66,
+              2,
+              657
+            ],
+            "request": [
+              45,
+              0,
+              646
+            ],
+            "responder": [
+              1966,
+              1968
+            ],
+            "waiting": 2
+          },
+          "enteredAt": 3934,
+          "firstMarkedAtCaller": [
+            3874,
+            1936,
+            "receive",
+            66,
+            [
+              66,
+              2,
+              657
+            ],
+            31
+          ],
+          "sourceReceipt": 1966,
+          "sourceTicket": [
+            45,
+            0,
+            646
+          ]
+        }
+      }
+    }
+  }
+}
