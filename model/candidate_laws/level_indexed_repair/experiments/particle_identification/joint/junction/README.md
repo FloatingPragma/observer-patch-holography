@@ -24,4 +24,8 @@ On the positive opening with C = 32676882, A = 32676884 and B = 32676880, M is *
 
 With B fixed, advancing A’s opening door reproduced A’s catcher receipt. A paid M on its own credit 1 in either history. Its payment was local entry 3 after A actually fired and entry 2 when the unused door was preset. With C vacant the first arrival stopped at C, which now required one additional grant to pay H. Both catchers kept the blank price. These positive task measurements determine work at a specified detector. The response depends on revisiting a source station and on the supplied doors. Equal work at C supplies no rest-mass calibration or separation of charged-lepton species.
 
+Subtracting the vacant-C run from the occupied-C run locates the displacement of the original stationary target's available work and its signed reading separately. A second independently signed beam makes the contrast especially simple. The resident adds just one scientific payment to a third catcher, while its signed difference stays entirely at C. [One incoming beam](TARGET.md) · [Two signed inlets and both deposits](probe/README.md)
+
 Run `python3 -IBS check.py` to score 72 scientific trials and 36 independent price standards. Run `python3 -IB acquisition.py` with NumPy and a C compiler for the native replay. Both collar widths, four and seven, gave identical records. [Native acquisition](acquisition.py)
+
+The [occupied and vacant target comparison](TARGET.md) follows the initial work difference at every cut. With a [second incoming beam](probe/README.md), the added resident changes the directed payment counts by one C → P payment. At clearance the extra work has reached P and the entire signed difference stays at C.
