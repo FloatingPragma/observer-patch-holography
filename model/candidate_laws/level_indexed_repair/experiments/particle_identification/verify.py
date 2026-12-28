@@ -10,6 +10,15 @@ HERE = Path(__file__).resolve().parent
 READERS = (
     "charge/read.py",
     "joint/scale.py",
+    "joint/bearings.py",
+    "joint/resident/check.py",
+    "joint/junction/check.py",
+    "joint/junction/target.py",
+    "joint/junction/probe/check.py",
+    "joint/rest_transfer/read.py",
+    "joint/frequency/read.py",
+    "families/lines/read.py",
+    "families/lines/moments.py",
     "charge/neighbourhood/check.py",
     "charge/circulation/check.py",
     "charge/transfer/check.py",
@@ -69,6 +78,10 @@ READERS = (
 )
 ACQUISITIONS = (
     "charge/ternary.py",
+    "joint/junction/acquisition.py",
+    "joint/junction/probe/acquisition.py",
+    "joint/rest_transfer/acquire.py",
+    "joint/frequency/acquire.py",
     "charge/circulation/trial.py",
     "charge/transfer/acquire.py",
     "charge/transfer/second/run.py",
