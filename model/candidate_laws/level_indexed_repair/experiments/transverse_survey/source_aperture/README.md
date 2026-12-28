@@ -41,7 +41,7 @@ Could an omitted responder have filled that interval? In one additional run all 
 Let proper radii be any three numbers $0\le a<b<c$. Use the same angular aperture throughout. Let its area obey the [focused-shell comparison](../focused_shell/README.md) $x^2 A(y)\le y^2 A(x)$ at $x\le y$, and let its volume differences equal the integrals of that same area over proper radius. Between $a$ and $b$, area is bounded below by $A(b)r^2/b^2$. Between $b$ and $c$, it is bounded above by that expression. Integrating gives
 
 $$
-  [V(c)-V(b)](b^3-a^3)\ \le\ [V(b)-V(a)](c^3-b^3).
+  [V(c)-V(b)]\,(b^3-a^3)\ \le\ [V(b)-V(a)]\,(c^3-b^3).
 $$
 
 The middle reading adds no identities. If each responding identity contributed a fixed positive proper volume, the right side would vanish and the left side would be positive. This conclusion allows unequal positive beacon weights, a common volume offset and arbitrary strictly increasing radii. It applies equally to any fixed volume readout that stays equal on identical sets and increases strictly on the observed inclusion. It does require the same aperture, the focused comparison and the coarea relation. [Machine-checked shell and plateau implications](Aperture.lean)
