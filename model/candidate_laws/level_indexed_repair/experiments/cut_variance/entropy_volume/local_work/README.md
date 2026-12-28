@@ -22,4 +22,6 @@ Observer 66 can check that accounting directly. On placement 11 of opening 1500 
 
 Whether the free destination changes is invariant under a common renaming of the doors. It agrees with the independent yes/no test at 45 (payer 26 at credits 1933 and 1935). On opening 1500 the squared change in the three prices is six on placement 11 and zero on the others. For the published pair-preserving exposure with placement-11 probability (1 + *t*)/8, the mean squared change is 3(1 + *t*)/4. On opening 1501 it is zero throughout. The readings identify a directional redistribution of available work. A source of gravity still needs an independent stress or energy calibration and an implication for observers' ranges, clock rates or light directions. [Source probability and entropy](../README.md)
 
+With the same funding paid once at the same pulse, allowing time for a neighbour to return a payment lowers 54 of the 96 task prices. The joint prices at the two long deadlines have the same distribution as the source correlation varies. [Prices through clearance](clearance/README.md)
+
 Run `python3 -I -S -B read.py` here to check every price against its dose series, the two observers' archived books and the ensemble calculation. Run `python3 -I -B measure.py` to regenerate all dated payments in memory and compare them with the archive.
