@@ -31,6 +31,10 @@ At 160 the last 417→160 payment of the free flight triggers a calibrated mount
 
 A second 417→160 payment adds one payable unit at either of two spacings. At six receiver credits the mode power falls from one to about 0.055. At thirteen it rises from one to nearly four. Receiver and outlet observers witness both comparisons. [Second-impulse measurements and replacement controls](resonance/second/README.md)
 
+Receiver 160 can ask about a capture after the oscillator has given identical readings. Five fresh grants at 160 give a different payer on its third credit for the distant flight and a one-link replacement. A two-link release reproduces its full notebook on this inquiry. [Unmarked return and source controls](resonance/inquiry/README.md)
+
+Two drive pulses each nearly cancel a common reference. Their joint power then has to exceed 3.75287 at an additive phase-sensitive receiver. The held measurement exceeded 3.999, for either the distant flight or its final-contact replacement as the reference. [Measured relative signs](resonance/sign/README.md)
+
 ## Reproduce the public records
 
 Run these commands in this directory. The first checks the registered file digests and independently scores the saved books using only the Python standard library. The second also runs the native acquisitions and the physical geometry checks. It uses the candidate’s C kernel, NumPy, shipped patch and [shared complete-sphere address helper](../sphere202.py). The stock-four calibration settles two bounded openings from scratch. Each experiment also documents its individual commands.
