@@ -423,6 +423,31 @@
           "value": "3"
         }
       ]
+    },
+    {
+      "label": "Time the work stored at station 7",
+      "substrate": "Source 18 fills a vacant trap twice. Station 7 pays an acknowledgement and retains one source unit while 3 supplies independent ticks to 0.",
+      "observer": "Observer 5 hears first from 0 and then from 14 after 7 pays 16",
+      "clock": "5 reads 0’s clock on its own first and second receipts.",
+      "reading": "Sending the first report on acknowledgement lets 5 time the stored occupation. Delaying that report until closure gives all fourteen intervals the same exterior books. The work paid at 16 is the same.",
+      "values": [
+        {
+          "label": "Clock reports · prompt",
+          "value": "[5, 14]"
+        },
+        {
+          "label": "Ticks while the unit was stored",
+          "value": "9"
+        },
+        {
+          "label": "Clock reports · delayed",
+          "value": "[14, 14]"
+        },
+        {
+          "label": "Task enabled by the occupied trap",
+          "value": "1"
+        }
+      ]
     }
   ]
 }

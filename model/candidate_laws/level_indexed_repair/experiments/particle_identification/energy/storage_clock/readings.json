@@ -1,0 +1,89 @@
+{
+  "blanks": 6,
+  "cases": 56,
+  "examples": [
+    {
+      "enclosed": 9,
+      "possibleScientificOccupancies": [
+        1
+      ],
+      "reports": [
+        14,
+        14
+      ],
+      "total": 13,
+      "trapTask": 1
+    },
+    {
+      "enclosed": 9,
+      "possibleScientificOccupancies": [
+        1
+      ],
+      "reports": [
+        5,
+        14
+      ],
+      "total": 13,
+      "trapTask": 1
+    }
+  ],
+  "scores": [
+    {
+      "bestExactSuccess": "1",
+      "distinctPooledExteriorBooks": 1,
+      "distinctReaderBooks": 1,
+      "firstReport": "at closure",
+      "referenceTicks": 0,
+      "worstIntervalError": "0"
+    },
+    {
+      "bestExactSuccess": "1",
+      "distinctPooledExteriorBooks": 1,
+      "distinctReaderBooks": 1,
+      "firstReport": "at acknowledgement",
+      "referenceTicks": 0,
+      "worstIntervalError": "0"
+    },
+    {
+      "bestExactSuccess": "1/9",
+      "distinctPooledExteriorBooks": 1,
+      "distinctReaderBooks": 1,
+      "firstReport": "at closure",
+      "referenceTicks": 8,
+      "worstIntervalError": "4"
+    },
+    {
+      "bestExactSuccess": "1",
+      "distinctPooledExteriorBooks": 9,
+      "distinctReaderBooks": 9,
+      "firstReport": "at acknowledgement",
+      "referenceTicks": 8,
+      "worstIntervalError": "0"
+    },
+    {
+      "bestExactSuccess": "1/14",
+      "distinctPooledExteriorBooks": 1,
+      "distinctReaderBooks": 1,
+      "firstReport": "at closure",
+      "referenceTicks": 13,
+      "worstIntervalError": "13/2"
+    },
+    {
+      "bestExactSuccess": "1",
+      "distinctPooledExteriorBooks": 14,
+      "distinctReaderBooks": 14,
+      "firstReport": "at acknowledgement",
+      "referenceTicks": 13,
+      "worstIntervalError": "0"
+    }
+  ],
+  "substitution": {
+    "cases": 2,
+    "enclosedTicks": 9,
+    "identicalReaderBooks": true,
+    "scientificOccupancies": [
+      0,
+      1
+    ]
+  }
+}

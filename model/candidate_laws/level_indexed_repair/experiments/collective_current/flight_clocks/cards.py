@@ -27,6 +27,26 @@ def stamp(pair):
     return f"entry {pair[0]}, credit {pair[1]}"
 
 
+def storage_clock_card():
+    folder = HERE.parents[1] / "particle_identification/energy/storage_clock"
+    data = runpy.run_path(str(folder / "check.py"))["check"]()
+    assert data == json.loads((folder / "readings.json").read_text())
+    late, prompt = data["examples"]
+    return card(
+        "Time the work stored at station 7",
+        "Source 18 fills a vacant trap twice. Station 7 pays an acknowledgement and retains one source unit while 3 supplies independent ticks to 0.",
+        "Observer 5 hears first from 0 and then from 14 after 7 pays 16",
+        "5 reads 0’s clock on its own first and second receipts.",
+        "Sending the first report on acknowledgement lets 5 time the stored occupation. Delaying that report until closure gives all fourteen intervals the same exterior books. The work paid at 16 is the same.",
+        [
+            ("Clock reports · prompt", prompt["reports"]),
+            ("Ticks while the unit was stored", prompt["enclosed"]),
+            ("Clock reports · delayed", late["reports"]),
+            ("Task enabled by the occupied trap", prompt["trapTask"]),
+        ],
+    )
+
+
 def detour_card():
     flight = HERE.parents[1] / "particle_identification/energy/flight"
     runpy.run_path(str(flight / "path_phase/check.py"))["run"]()
@@ -612,6 +632,7 @@ def deck():
     frames.append(in_flight_probe_card())
     frames.append(donor_readout_card())
     frames.append(pooled_work_card())
+    frames.append(storage_clock_card())
     return dict(
         id="flight-clocks",
         title="Can a station forecast when the moving excess leaves?",
