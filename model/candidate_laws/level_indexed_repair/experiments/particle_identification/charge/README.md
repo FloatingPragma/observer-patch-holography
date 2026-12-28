@@ -6,6 +6,8 @@ A [return through the source region](return/README.md) gives a sharper test. For
 
 With two inputs, [18 of the 85 reporters](loop/README.md) recover the two increments separately after the flights meet. The same joint books permit four matches of incoming excesses to outgoing payments.
 
+On [two successive circuits](circulation/README.md), three local task prices recover the signed flow from the change in relative costs. Two receipt credits distinguish the three donors even when a separate grant restarts the downstream flight. Both probes reach back into the source region.
+
 ## What the receiver sees
 
 On the prepared complete Level 202 sphere, open a single grant at one of three registers. Keep the other grants, ready doors and stocks fixed. Registers are twice a physical triangle number plus its lane. A credit counts a payment received by the named register. The indices along a route below count transfers and imply no common elapsed time.

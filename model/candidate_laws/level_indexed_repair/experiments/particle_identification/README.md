@@ -14,6 +14,8 @@ Two whole Level 0 controls clarify what survives collection. Equal batches of 10
 
 **What the three exits establish.** Observer 21's three exits belong to separate Level 0 exposures. With additional probes on matched copies, 21 and 25 can also recover how many grants arrived directly at the covered outlet. On prepared complete Level 202 the same rule recovers ten local exits and sixteen direct grants over the whole batch, with three exits in the original marker interval. [Active outlet measurement](outlets/active/README.md) · [Individual origin assignments](outlets/OUTLETS.md)
 
+On [two successive circuits](charge/circulation/README.md), one extra unit gives each payer in turn a task it can perform for free. A signed reading stays at the first crossing as the work moves on. Interrupting the bridge and funding the second circuit separately reproduces both circuits’ prices. The bridge and the next payer can tell the difference.
+
 ## Photon
 
 [Two neighbouring payers can recover the incident direction](photon/gateways/continuation/README.md) from their clocks even if X absorbs the launch and the later probe causes the arrival. The receiver's own clock distinguishes the late payment. On either fixed arm its ordinary records cannot distinguish the three unmarked inputs.
