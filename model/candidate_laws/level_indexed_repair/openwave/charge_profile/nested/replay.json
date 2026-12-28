@@ -123,6 +123,27 @@
           "value": "[0, 8, 8]"
         }
       ]
+    },
+    {
+      "label": "Let observer 11 read a newly delivered clock mark",
+      "substrate": "Move the centre to observer 0. Compare an issue from 3 with a direct grant at 0 and a preturned door at 3. On each cut, fund one new payment from 0 to 11.",
+      "observer": "Observer 11, with its earlier book sealed",
+      "clock": "Observer 11 receives its first credit on each exposure.",
+      "reading": "The same new payment brings a different clock mark from observer 0. Reading the mark distinguishes the two preparations at once.",
+      "values": [
+        {
+          "label": "Local credits at 11, indirect and direct",
+          "value": "[1, 1]"
+        },
+        {
+          "label": "Marks delivered from 0",
+          "value": "[1, 0]"
+        },
+        {
+          "label": "Fresh compact word at 11 on both cuts (hex)",
+          "value": "03"
+        }
+      ]
     }
   ]
 }

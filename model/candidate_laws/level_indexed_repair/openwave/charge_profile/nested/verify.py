@@ -143,6 +143,23 @@ def replay(rows):
             "reading": finding,
             "values": [{"label": name, "value": str(value)} for name, value in values],
         })
+    continued = json.loads((HERE / "continuations.json").read_text())
+    mark = continued["ordinary"]["3-to-0"]["freshAtObserver11"]
+    assert mark["localCredits"] == [1, 1] and mark["deliveredObserver0Marks"] == [1, 0]
+    assert mark["localCredits"] == continued["reversed"]["3-to-0"]["freshAtObserver11"]["localCredits"]
+    assert mark["deliveredObserver0Marks"] == continued["reversed"]["3-to-0"]["freshAtObserver11"]["deliveredObserver0Marks"]
+    frames.append({
+        "label": "Let observer 11 read a newly delivered clock mark",
+        "substrate": "Move the centre to observer 0. Compare an issue from 3 with a direct grant at 0 and a preturned door at 3. On each cut, fund one new payment from 0 to 11.",
+        "observer": "Observer 11, with its earlier book sealed",
+        "clock": "Observer 11 receives its first credit on each exposure.",
+        "reading": "The same new payment brings a different clock mark from observer 0. Reading the mark distinguishes the two preparations at once.",
+        "values": [
+            {"label": "Local credits at 11, indirect and direct", "value": str(mark["localCredits"])},
+            {"label": "Marks delivered from 0", "value": str(mark["deliveredObserver0Marks"])},
+            {"label": "Fresh compact word at 11 on both cuts (hex)", "value": mark["equalCompactWords"]["11"]},
+        ],
+    })
     return {
         "id": "nested-charge", "title": "Where does the compensating signed reading go?",
         "rows": ["OW-14", "OW-20"],
