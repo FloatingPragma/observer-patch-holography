@@ -1,4 +1,5 @@
 import Mathlib.Data.Finset.Max
+import Mathlib.Data.Fintype.Pigeonhole
 import Mathlib.Data.Real.Basic
 import Mathlib.Logic.Relation
 import Mathlib.Tactic.Linarith
@@ -52,5 +53,26 @@ theorem real_charge_uniform {V : Type*} [Fintype V] (sink : V)
     linarith [harm u hu])
   intro u
   exact le_antisymm (boundary_max sink dst reaches q harm u) (neg_le_neg_iff.mp (lower u))
+
+/-- At fixed total M, let i units come from the first donor and the
+    remainder from the second. If the number of possible responses is at
+    most M, no real reading of the response can distinguish the two
+    donors by a constant nonzero increment per substituted unit. -/
+theorem finite_response_same_slope {R : Type*} [Fintype R]
+    (M : ℕ) (bound : Fintype.card R ≤ M)
+    (response : Fin (M + 1) → R) (read : R → ℝ)
+    (base a b : ℝ)
+    (linear : ∀ i, read (response i) =
+      base + (i.val : ℝ) * a + ((M : ℝ) - i.val) * b) :
+    a = b := by
+  obtain ⟨i,j,different,same⟩ := Fintype.exists_ne_map_eq_of_card_lt response
+    (by simpa using Nat.lt_succ_of_le bound)
+  have eql := congrArg read same
+  rw [linear i, linear j] at eql
+  have z : ((i.val : ℝ) - j.val) * (a - b) = 0 := by linarith
+  rcases mul_eq_zero.mp z with ij | ab
+  · have eq : (i.val : ℝ) = j.val := sub_eq_zero.mp ij
+    exact (different (Fin.ext (Nat.cast_injective eq))).elim
+  · exact sub_eq_zero.mp ab
 
 end RepairCharge

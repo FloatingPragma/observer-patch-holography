@@ -71,6 +71,10 @@ In all four settings every scientific issue, receipt and subsequent task agrees,
 
 Exactly two observers suffice on the four unmarked settings under either priority. Each positive payer reports whether its first new issue still faces the collector or has advanced one door. Sum the two advances. One station cannot do this from its own fresh compact probe book. Of 165 active stations, 137 give one book each, including 32676871, and 28 give two books each at fixed priority. Three answers would require at least three books. This minimum concerns those probes and that menu. The full meter covers a much larger class of disturbances. [Independent counts and witnesses](readings.json)
 
+## A real charge inferred from fresh payments
+
+Three grants at either signed source give exactly the same future unmarked payments as one at each of its three zero-weight neighbours. All three neighbours retain an extra earlier credit in the first arm. This separates the two measurement domains. Even an arbitrary joint reading of new payment routes has a finite capacity for distinguishing constant real increments as the load grows. [At three grants and at the general bound](TURN.md) · [Lean counting argument](Charge.lean)
+
 ## Replay
 
 Use `python3 -I -S -B read.py` to verify the archived readings with the standard library. Use `python3 -B ternary.py` for both physical tiles and `python3 -B acquire.py` to repeat the native trials. The opening parks the guide and reporting stations and leaves other working stations empty. Every working payment is matched at both ends. Only physical collectors can receive an unmatched issue. Collars of seven and ten contacts give identical books. The reader scores the fresh probes separately from the later inspection of funding, paths and stock balance. These results concern a prepared apparatus on the reference law. Its charge orientation, selected support, initial hands and task are supplied.
