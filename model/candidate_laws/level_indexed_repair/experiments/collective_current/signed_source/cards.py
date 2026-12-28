@@ -38,10 +38,16 @@ def stamps(events):
     )
 
 
+def checked_readings(folder, reader, entry):
+    source = HERE / "two_turns" / folder
+    verified = runpy.run_path(str(source / reader))[entry]()
+    raw = (source / "readings.json").read_text()
+    assert json.dumps(verified, indent=2) + "\n" == raw
+    return json.loads(raw)
+
+
 def two_turn_cards():
-    source = HERE / "two_turns"
-    measured = runpy.run_path(str(source / "read.py"))["check"]()
-    assert measured == json.loads((source / "readings.json").read_bytes())
+    measured = checked_readings(".", "read.py", "check")
     assert measured["workOutcomes"] == [[1, 0], [0, 1]]
     assert measured["readingsAtEachTurnPair"] == [0, 1, 2]
     return [
@@ -80,6 +86,83 @@ def two_turn_cards():
             ],
         ),
     ]
+
+
+def side_contact_card():
+    measured = checked_readings("side_contact", "read.py", "run")
+    recovery = checked_readings("recovery", "price.py", "run")
+    assert recovery["task"] == [33364068, 33363979]
+    assert recovery["fixedCaptureTestGrants"] == 3
+    assert [(r["inputs"], r["extraMeterGrants"]) for r in recovery["prices"]] == [
+        (0, 2),
+        (1, 1),
+        (2, 0),
+    ]
+    work = measured["work"]
+    assert work["openLeft"]["science"] == work["openLeft"]["pilot"] == [1, 0]
+    assert work["openLeft"]["both"] == [1, 1]
+    assert work["openLeft"]["mixedDifference"] == [-1, 1]
+    assert all(
+        work[arm]["mixedDifference"] == [0, 0]
+        for arm in ("divertedLeft", "divertedRight", "openRight")
+    )
+    return card(
+        "Admit a second payment through a side contact",
+        "Fund a pilot at 33363969 alongside the science release. Aim its third payment at the left task or divert it to 33360900. Repeat with the second fork facing either task.",
+        "Left witness 33363981 and right witness 33363989",
+        "Each witness counts receipts up to its own closing payment. The common recovery meter measures the cost of one payment from 33364068 to 33363979.",
+        "With the contact open and the fork facing left, either input alone pays one left task. Together they pay one left and one right. Diverting the pilot or turning the fork right removes this extra response. All three science sources behave alike.",
+        [
+            ("Science alone / pilot alone, left and right tasks", "(1, 0) / (1, 0)"),
+            ("Both present / both absent", "(1, 1) / (0, 0)"),
+            ("Both minus each alone plus the blank", "−1 left, +1 right"),
+            (
+                "Extra grants at that meter for 0 / 1 / 2 inputs, after 3 fixed catch grants",
+                "2 / 1 / 0",
+            ),
+        ],
+    )
+
+
+def source_probe_card():
+    record = checked_readings("source_contact", "check.py", "audit")
+    rows = {
+        e["source"]: e
+        for e in record["example"]
+        if e["contact"] and not e["second"] and e["source"] is not None
+    }
+    for donor, row in rows.items():
+        through_inlet = donor == 33358336
+        assert row["sourceOfSidePayment"] == ("probe" if through_inlet else "pilot")
+        assert row["inlet"]["issue"] == ([2, 1] if through_inlet else [1, 0])
+        assert row["side"]["receipt"] == [3, 2]
+        assert row["summedWork"] == row["omittedProbeWork"] == [1, 1]
+    assert set(rows) == {32670748, 32676866, 33358336}
+    tagged = record["markedProbe"]
+    assert tagged["exposures"] == tagged["receivedZero"] + tagged["receivedOne"] == 256
+    assert (tagged["receivedOne"], tagged["receivedZero"]) == (64, 192)
+    assert all(
+        row["bit"] == int(row["source"] == 33358336) for row in tagged["examples"]
+    )
+    return card(
+        "Probe a launch site after the flight clears",
+        "After each unmarked science flight, probe 33358336. Then fund inlet 33363969 directly. In a separate repeat, put the same bit on the probe in every arm.",
+        "Inlet 33363969 and left task 33363992, with the contact open and fork facing left",
+        "The inlet issues on credit 1 after a launch from 33358336, or credit 0 after either other launch. The task receives the side payment on credit 2 for all three.",
+        "Only a previous launch at the probed site directs the probe and its bit to the side receiver. After either other launch the later pilot supplies the same side payment unmarked. The three donors give identical task counts, including when the probe is omitted.",
+        [
+            ("Final tasks, left and right", "(1, 1)"),
+            ("Bit 1 after launch at the probed site", f"{tagged['receivedOne']} of 64"),
+            (
+                "Bit 0 after either other launch or a blank",
+                f"{tagged['receivedZero']} of 192",
+            ),
+            (
+                "Equal-funding reverse-order controls",
+                record["checks"]["reverseOrderControls"],
+            ),
+        ],
+    )
 
 
 def deck():
@@ -348,12 +431,14 @@ def deck():
         )
     )
     frames.extend(two_turn_cards())
+    frames.append(side_contact_card())
+    frames.append(source_probe_card())
     return dict(
         id="signed-source",
         title="Do extra and missing grants turn equally far?",
-        rows=["OW-01", "OW-20"],
-        preparation="Whole Level 0, seed 1901. Shift one of three simultaneous background grants from 0 to 1. Withhold or double the nominal unit at 8 and read all six collectors.",
-        scope="A held test of opposite signed outlet responses and an independent opening. Mapping this detector to electric charge and to a physical force remains open.",
+        rows=["OW-01", "OW-02", "OW-20"],
+        preparation="Begin on whole Level 0, seed 1901. Shift one background grant from 0 to 1, withhold or double the unit at 8, and read all six collectors. On a separate Level 202 preparation, follow three sources through two switches to independent work witnesses.",
+        scope="The records show how loading shifts the measured outlet, how two incoming payments divide the work, and how much work one common meter recovers after capture. Electric charge and rest energy of the moving excitation remain open.",
         frames=frames,
     )
 

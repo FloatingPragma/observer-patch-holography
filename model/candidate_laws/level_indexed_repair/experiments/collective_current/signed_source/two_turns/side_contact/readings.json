@@ -1,0 +1,129 @@
+{
+  "exposures": 384,
+  "scheduleComparisons": 72,
+  "work": {
+    "divertedLeft": {
+      "blank": [
+        0,
+        0
+      ],
+      "science": [
+        1,
+        0
+      ],
+      "pilot": [
+        0,
+        0
+      ],
+      "both": [
+        1,
+        0
+      ],
+      "marginalScience": [
+        1,
+        0
+      ],
+      "mixedDifference": [
+        0,
+        0
+      ]
+    },
+    "divertedRight": {
+      "blank": [
+        0,
+        0
+      ],
+      "science": [
+        0,
+        1
+      ],
+      "pilot": [
+        0,
+        0
+      ],
+      "both": [
+        0,
+        1
+      ],
+      "marginalScience": [
+        0,
+        1
+      ],
+      "mixedDifference": [
+        0,
+        0
+      ]
+    },
+    "openLeft": {
+      "blank": [
+        0,
+        0
+      ],
+      "science": [
+        1,
+        0
+      ],
+      "pilot": [
+        1,
+        0
+      ],
+      "both": [
+        1,
+        1
+      ],
+      "marginalScience": [
+        0,
+        1
+      ],
+      "mixedDifference": [
+        -1,
+        1
+      ]
+    },
+    "openRight": {
+      "blank": [
+        0,
+        0
+      ],
+      "science": [
+        0,
+        1
+      ],
+      "pilot": [
+        1,
+        0
+      ],
+      "both": [
+        1,
+        1
+      ],
+      "marginalScience": [
+        0,
+        1
+      ],
+      "mixedDifference": [
+        0,
+        0
+      ]
+    }
+  },
+  "leftTaskClock": {
+    "observer": 33363992,
+    "credits": [
+      1,
+      2
+    ],
+    "payersPilotFirst": [
+      33363971,
+      33363999
+    ],
+    "payersScienceFirst": [
+      33363999,
+      33363971
+    ],
+    "forkPayees": [
+      33363992,
+      33363994
+    ]
+  }
+}

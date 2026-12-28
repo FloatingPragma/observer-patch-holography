@@ -3,10 +3,11 @@
   "title": "Do extra and missing grants turn equally far?",
   "rows": [
     "OW-01",
+    "OW-02",
     "OW-20"
   ],
-  "preparation": "Whole Level 0, seed 1901. Shift one of three simultaneous background grants from 0 to 1. Withhold or double the nominal unit at 8 and read all six collectors.",
-  "scope": "A held test of opposite signed outlet responses and an independent opening. Mapping this detector to electric charge and to a physical force remains open.",
+  "preparation": "Begin on whole Level 0, seed 1901. Shift one background grant from 0 to 1, withhold or double the unit at 8, and read all six collectors. On a separate Level 202 preparation, follow three sources through two switches to independent work witnesses.",
+  "scope": "The records show how loading shifts the measured outlet, how two incoming payments divide the work, and how much work one common meter recovers after capture. Electric charge and rest energy of the moving excitation remain open.",
   "frames": [
     {
       "label": "Move one background grant",
@@ -260,6 +261,56 @@
         {
           "label": "Exposures including direct and blank controls",
           "value": "320"
+        }
+      ]
+    },
+    {
+      "label": "Admit a second payment through a side contact",
+      "substrate": "Fund a pilot at 33363969 alongside the science release. Aim its third payment at the left task or divert it to 33360900. Repeat with the second fork facing either task.",
+      "observer": "Left witness 33363981 and right witness 33363989",
+      "clock": "Each witness counts receipts up to its own closing payment. The common recovery meter measures the cost of one payment from 33364068 to 33363979.",
+      "reading": "With the contact open and the fork facing left, either input alone pays one left task. Together they pay one left and one right. Diverting the pilot or turning the fork right removes this extra response. All three science sources behave alike.",
+      "values": [
+        {
+          "label": "Science alone / pilot alone, left and right tasks",
+          "value": "(1, 0) / (1, 0)"
+        },
+        {
+          "label": "Both present / both absent",
+          "value": "(1, 1) / (0, 0)"
+        },
+        {
+          "label": "Both minus each alone plus the blank",
+          "value": "−1 left, +1 right"
+        },
+        {
+          "label": "Extra grants at that meter for 0 / 1 / 2 inputs, after 3 fixed catch grants",
+          "value": "2 / 1 / 0"
+        }
+      ]
+    },
+    {
+      "label": "Probe a launch site after the flight clears",
+      "substrate": "After each unmarked science flight, probe 33358336. Then fund inlet 33363969 directly. In a separate repeat, put the same bit on the probe in every arm.",
+      "observer": "Inlet 33363969 and left task 33363992, with the contact open and fork facing left",
+      "clock": "The inlet issues on credit 1 after a launch from 33358336, or credit 0 after either other launch. The task receives the side payment on credit 2 for all three.",
+      "reading": "Only a previous launch at the probed site directs the probe and its bit to the side receiver. After either other launch the later pilot supplies the same side payment unmarked. The three donors give identical task counts, including when the probe is omitted.",
+      "values": [
+        {
+          "label": "Final tasks, left and right",
+          "value": "(1, 1)"
+        },
+        {
+          "label": "Bit 1 after launch at the probed site",
+          "value": "64 of 64"
+        },
+        {
+          "label": "Bit 0 after either other launch or a blank",
+          "value": "192 of 192"
+        },
+        {
+          "label": "Equal-funding reverse-order controls",
+          "value": "192"
         }
       ]
     }

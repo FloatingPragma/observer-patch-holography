@@ -1,0 +1,1673 @@
+{
+  "preparations": 768,
+  "checks": {
+    "bystanderControls": 64,
+    "sourceFlightsAtFixedDose": 192,
+    "reverseOrderControls": 192
+  },
+  "example": [
+    {
+      "contact": 0,
+      "second": 0,
+      "source": null,
+      "calibratedSource": null,
+      "queryPath": [
+        33358336,
+        32670721,
+        32670726,
+        32670723,
+        32670744,
+        32670733,
+        33358354,
+        33358359,
+        33358356,
+        33358451,
+        33358460,
+        33358437,
+        33358346,
+        33358363,
+        33358366,
+        33358361,
+        33358338,
+        33363973,
+        33363996,
+        33363999,
+        33363992,
+        33363981
+      ],
+      "sourceOfSidePayment": "pilot",
+      "side": {
+        "payer": 33363971,
+        "payee": 33360900,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 2
+      },
+      "inlet": {
+        "payer": 33363969,
+        "payee": 33363974,
+        "ordinal": 1,
+        "issue": [
+          1,
+          0
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 1
+      },
+      "work": {
+        "science": [
+          0,
+          0
+        ],
+        "probe": [
+          1,
+          0
+        ],
+        "pilot": [
+          0,
+          0
+        ],
+        "closing": [
+          0,
+          0
+        ]
+      },
+      "summedWork": [
+        1,
+        0
+      ],
+      "finalProbeReceipt": {
+        "payer": 33363992,
+        "payee": 33363981,
+        "ordinal": 1,
+        "receipt": [
+          1,
+          1
+        ],
+        "issue": [
+          2,
+          1
+        ]
+      },
+      "omittedProbeWork": [
+        0,
+        0
+      ],
+      "reversedSide": null
+    },
+    {
+      "contact": 0,
+      "second": 0,
+      "source": 32670748,
+      "calibratedSource": 0,
+      "queryPath": [
+        33358336,
+        32670721,
+        32670726,
+        32670725,
+        32670748,
+        32670751
+      ],
+      "sourceOfSidePayment": "pilot",
+      "side": {
+        "payer": 33363971,
+        "payee": 33360900,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 2
+      },
+      "inlet": {
+        "payer": 33363969,
+        "payee": 33363974,
+        "ordinal": 1,
+        "issue": [
+          1,
+          0
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 1
+      },
+      "work": {
+        "science": [
+          1,
+          0
+        ],
+        "probe": [
+          0,
+          0
+        ],
+        "pilot": [
+          0,
+          0
+        ],
+        "closing": [
+          0,
+          0
+        ]
+      },
+      "summedWork": [
+        1,
+        0
+      ],
+      "finalProbeReceipt": {
+        "payer": 32670748,
+        "payee": 32670751,
+        "ordinal": 1,
+        "receipt": [
+          1,
+          1
+        ],
+        "issue": [
+          3,
+          1
+        ]
+      },
+      "omittedProbeWork": [
+        1,
+        0
+      ],
+      "reversedSide": {
+        "pilot": [
+          {
+            "payer": 33363971,
+            "payee": 33360900,
+            "ordinal": 1,
+            "issue": [
+              2,
+              1
+            ],
+            "receipt": [
+              1,
+              1
+            ],
+            "door": 2
+          }
+        ]
+      }
+    },
+    {
+      "contact": 0,
+      "second": 0,
+      "source": 32676866,
+      "calibratedSource": 1,
+      "queryPath": [
+        33358336,
+        32670721,
+        32670726,
+        32670725,
+        32670748,
+        32670725,
+        32676866,
+        32676889,
+        32676876
+      ],
+      "sourceOfSidePayment": "pilot",
+      "side": {
+        "payer": 33363971,
+        "payee": 33360900,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 2
+      },
+      "inlet": {
+        "payer": 33363969,
+        "payee": 33363974,
+        "ordinal": 1,
+        "issue": [
+          1,
+          0
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 1
+      },
+      "work": {
+        "science": [
+          1,
+          0
+        ],
+        "probe": [
+          0,
+          0
+        ],
+        "pilot": [
+          0,
+          0
+        ],
+        "closing": [
+          0,
+          0
+        ]
+      },
+      "summedWork": [
+        1,
+        0
+      ],
+      "finalProbeReceipt": {
+        "payer": 32676889,
+        "payee": 32676876,
+        "ordinal": 1,
+        "receipt": [
+          1,
+          1
+        ],
+        "issue": [
+          2,
+          1
+        ]
+      },
+      "omittedProbeWork": [
+        1,
+        0
+      ],
+      "reversedSide": {
+        "pilot": [
+          {
+            "payer": 33363971,
+            "payee": 33360900,
+            "ordinal": 1,
+            "issue": [
+              2,
+              1
+            ],
+            "receipt": [
+              1,
+              1
+            ],
+            "door": 2
+          }
+        ]
+      }
+    },
+    {
+      "contact": 0,
+      "second": 0,
+      "source": 33358336,
+      "calibratedSource": 2,
+      "queryPath": [
+        33358336,
+        33363969,
+        33363974,
+        33363971,
+        33360900
+      ],
+      "sourceOfSidePayment": "probe",
+      "side": {
+        "payer": 33363971,
+        "payee": 33360900,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 2
+      },
+      "inlet": {
+        "payer": 33363969,
+        "payee": 33363974,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 1
+      },
+      "work": {
+        "science": [
+          1,
+          0
+        ],
+        "probe": [
+          0,
+          0
+        ],
+        "pilot": [
+          0,
+          0
+        ],
+        "closing": [
+          0,
+          0
+        ]
+      },
+      "summedWork": [
+        1,
+        0
+      ],
+      "finalProbeReceipt": {
+        "payer": 33363971,
+        "payee": 33360900,
+        "ordinal": 1,
+        "receipt": [
+          1,
+          1
+        ],
+        "issue": [
+          2,
+          1
+        ]
+      },
+      "omittedProbeWork": [
+        1,
+        0
+      ],
+      "reversedSide": {
+        "science": [
+          {
+            "payer": 33363971,
+            "payee": 33360900,
+            "ordinal": 1,
+            "issue": [
+              2,
+              1
+            ],
+            "receipt": [
+              1,
+              1
+            ],
+            "door": 2
+          }
+        ]
+      }
+    },
+    {
+      "contact": 0,
+      "second": 1,
+      "source": null,
+      "calibratedSource": null,
+      "queryPath": [
+        33358336,
+        32670721,
+        32670726,
+        32670723,
+        32670744,
+        32670733,
+        33358354,
+        33358359,
+        33358356,
+        33358451,
+        33358460,
+        33358437,
+        33358346,
+        33358363,
+        33358366,
+        33358361,
+        33358338,
+        33363973,
+        33363996,
+        33363999,
+        33363994,
+        33363989
+      ],
+      "sourceOfSidePayment": "pilot",
+      "side": {
+        "payer": 33363971,
+        "payee": 33360900,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 2
+      },
+      "inlet": {
+        "payer": 33363969,
+        "payee": 33363974,
+        "ordinal": 1,
+        "issue": [
+          1,
+          0
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 1
+      },
+      "work": {
+        "science": [
+          0,
+          0
+        ],
+        "probe": [
+          0,
+          1
+        ],
+        "pilot": [
+          0,
+          0
+        ],
+        "closing": [
+          0,
+          0
+        ]
+      },
+      "summedWork": [
+        0,
+        1
+      ],
+      "finalProbeReceipt": {
+        "payer": 33363994,
+        "payee": 33363989,
+        "ordinal": 1,
+        "receipt": [
+          1,
+          1
+        ],
+        "issue": [
+          2,
+          1
+        ]
+      },
+      "omittedProbeWork": [
+        0,
+        0
+      ],
+      "reversedSide": null
+    },
+    {
+      "contact": 0,
+      "second": 1,
+      "source": 32670748,
+      "calibratedSource": 0,
+      "queryPath": [
+        33358336,
+        32670721,
+        32670726,
+        32670725,
+        32670748,
+        32670751
+      ],
+      "sourceOfSidePayment": "pilot",
+      "side": {
+        "payer": 33363971,
+        "payee": 33360900,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 2
+      },
+      "inlet": {
+        "payer": 33363969,
+        "payee": 33363974,
+        "ordinal": 1,
+        "issue": [
+          1,
+          0
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 1
+      },
+      "work": {
+        "science": [
+          0,
+          1
+        ],
+        "probe": [
+          0,
+          0
+        ],
+        "pilot": [
+          0,
+          0
+        ],
+        "closing": [
+          0,
+          0
+        ]
+      },
+      "summedWork": [
+        0,
+        1
+      ],
+      "finalProbeReceipt": {
+        "payer": 32670748,
+        "payee": 32670751,
+        "ordinal": 1,
+        "receipt": [
+          1,
+          1
+        ],
+        "issue": [
+          3,
+          1
+        ]
+      },
+      "omittedProbeWork": [
+        0,
+        1
+      ],
+      "reversedSide": {
+        "pilot": [
+          {
+            "payer": 33363971,
+            "payee": 33360900,
+            "ordinal": 1,
+            "issue": [
+              2,
+              1
+            ],
+            "receipt": [
+              1,
+              1
+            ],
+            "door": 2
+          }
+        ]
+      }
+    },
+    {
+      "contact": 0,
+      "second": 1,
+      "source": 32676866,
+      "calibratedSource": 1,
+      "queryPath": [
+        33358336,
+        32670721,
+        32670726,
+        32670725,
+        32670748,
+        32670725,
+        32676866,
+        32676889,
+        32676876
+      ],
+      "sourceOfSidePayment": "pilot",
+      "side": {
+        "payer": 33363971,
+        "payee": 33360900,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 2
+      },
+      "inlet": {
+        "payer": 33363969,
+        "payee": 33363974,
+        "ordinal": 1,
+        "issue": [
+          1,
+          0
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 1
+      },
+      "work": {
+        "science": [
+          0,
+          1
+        ],
+        "probe": [
+          0,
+          0
+        ],
+        "pilot": [
+          0,
+          0
+        ],
+        "closing": [
+          0,
+          0
+        ]
+      },
+      "summedWork": [
+        0,
+        1
+      ],
+      "finalProbeReceipt": {
+        "payer": 32676889,
+        "payee": 32676876,
+        "ordinal": 1,
+        "receipt": [
+          1,
+          1
+        ],
+        "issue": [
+          2,
+          1
+        ]
+      },
+      "omittedProbeWork": [
+        0,
+        1
+      ],
+      "reversedSide": {
+        "pilot": [
+          {
+            "payer": 33363971,
+            "payee": 33360900,
+            "ordinal": 1,
+            "issue": [
+              2,
+              1
+            ],
+            "receipt": [
+              1,
+              1
+            ],
+            "door": 2
+          }
+        ]
+      }
+    },
+    {
+      "contact": 0,
+      "second": 1,
+      "source": 33358336,
+      "calibratedSource": 2,
+      "queryPath": [
+        33358336,
+        33363969,
+        33363974,
+        33363971,
+        33360900
+      ],
+      "sourceOfSidePayment": "probe",
+      "side": {
+        "payer": 33363971,
+        "payee": 33360900,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 2
+      },
+      "inlet": {
+        "payer": 33363969,
+        "payee": 33363974,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 1
+      },
+      "work": {
+        "science": [
+          0,
+          1
+        ],
+        "probe": [
+          0,
+          0
+        ],
+        "pilot": [
+          0,
+          0
+        ],
+        "closing": [
+          0,
+          0
+        ]
+      },
+      "summedWork": [
+        0,
+        1
+      ],
+      "finalProbeReceipt": {
+        "payer": 33363971,
+        "payee": 33360900,
+        "ordinal": 1,
+        "receipt": [
+          1,
+          1
+        ],
+        "issue": [
+          2,
+          1
+        ]
+      },
+      "omittedProbeWork": [
+        0,
+        1
+      ],
+      "reversedSide": {
+        "science": [
+          {
+            "payer": 33363971,
+            "payee": 33360900,
+            "ordinal": 1,
+            "issue": [
+              2,
+              1
+            ],
+            "receipt": [
+              1,
+              1
+            ],
+            "door": 2
+          }
+        ]
+      }
+    },
+    {
+      "contact": 1,
+      "second": 0,
+      "source": null,
+      "calibratedSource": null,
+      "queryPath": [
+        33358336,
+        32670721,
+        32670726,
+        32670723,
+        32670744,
+        32670733,
+        33358354,
+        33358359,
+        33358356,
+        33358451,
+        33358460,
+        33358437,
+        33358346,
+        33358363,
+        33358366,
+        33358361,
+        33358338,
+        33363973,
+        33363996,
+        33363999,
+        33363992,
+        33363981
+      ],
+      "sourceOfSidePayment": "pilot",
+      "side": {
+        "payer": 33363971,
+        "payee": 33363992,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          3,
+          2
+        ],
+        "door": 0
+      },
+      "inlet": {
+        "payer": 33363969,
+        "payee": 33363974,
+        "ordinal": 1,
+        "issue": [
+          1,
+          0
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 1
+      },
+      "work": {
+        "science": [
+          0,
+          0
+        ],
+        "probe": [
+          1,
+          0
+        ],
+        "pilot": [
+          0,
+          1
+        ],
+        "closing": [
+          0,
+          0
+        ]
+      },
+      "summedWork": [
+        1,
+        1
+      ],
+      "finalProbeReceipt": {
+        "payer": 33363992,
+        "payee": 33363981,
+        "ordinal": 1,
+        "receipt": [
+          1,
+          1
+        ],
+        "issue": [
+          2,
+          1
+        ]
+      },
+      "omittedProbeWork": [
+        1,
+        0
+      ],
+      "reversedSide": null
+    },
+    {
+      "contact": 1,
+      "second": 0,
+      "source": 32670748,
+      "calibratedSource": 0,
+      "queryPath": [
+        33358336,
+        32670721,
+        32670726,
+        32670725,
+        32670748,
+        32670751
+      ],
+      "sourceOfSidePayment": "pilot",
+      "side": {
+        "payer": 33363971,
+        "payee": 33363992,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          3,
+          2
+        ],
+        "door": 0
+      },
+      "inlet": {
+        "payer": 33363969,
+        "payee": 33363974,
+        "ordinal": 1,
+        "issue": [
+          1,
+          0
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 1
+      },
+      "work": {
+        "science": [
+          1,
+          0
+        ],
+        "probe": [
+          0,
+          0
+        ],
+        "pilot": [
+          0,
+          1
+        ],
+        "closing": [
+          0,
+          0
+        ]
+      },
+      "summedWork": [
+        1,
+        1
+      ],
+      "finalProbeReceipt": {
+        "payer": 32670748,
+        "payee": 32670751,
+        "ordinal": 1,
+        "receipt": [
+          1,
+          1
+        ],
+        "issue": [
+          3,
+          1
+        ]
+      },
+      "omittedProbeWork": [
+        1,
+        1
+      ],
+      "reversedSide": {
+        "pilot": [
+          {
+            "payer": 33363971,
+            "payee": 33363992,
+            "ordinal": 1,
+            "issue": [
+              2,
+              1
+            ],
+            "receipt": [
+              3,
+              2
+            ],
+            "door": 0
+          }
+        ]
+      }
+    },
+    {
+      "contact": 1,
+      "second": 0,
+      "source": 32676866,
+      "calibratedSource": 1,
+      "queryPath": [
+        33358336,
+        32670721,
+        32670726,
+        32670725,
+        32670748,
+        32670725,
+        32676866,
+        32676889,
+        32676876
+      ],
+      "sourceOfSidePayment": "pilot",
+      "side": {
+        "payer": 33363971,
+        "payee": 33363992,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          3,
+          2
+        ],
+        "door": 0
+      },
+      "inlet": {
+        "payer": 33363969,
+        "payee": 33363974,
+        "ordinal": 1,
+        "issue": [
+          1,
+          0
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 1
+      },
+      "work": {
+        "science": [
+          1,
+          0
+        ],
+        "probe": [
+          0,
+          0
+        ],
+        "pilot": [
+          0,
+          1
+        ],
+        "closing": [
+          0,
+          0
+        ]
+      },
+      "summedWork": [
+        1,
+        1
+      ],
+      "finalProbeReceipt": {
+        "payer": 32676889,
+        "payee": 32676876,
+        "ordinal": 1,
+        "receipt": [
+          1,
+          1
+        ],
+        "issue": [
+          2,
+          1
+        ]
+      },
+      "omittedProbeWork": [
+        1,
+        1
+      ],
+      "reversedSide": {
+        "pilot": [
+          {
+            "payer": 33363971,
+            "payee": 33363992,
+            "ordinal": 1,
+            "issue": [
+              2,
+              1
+            ],
+            "receipt": [
+              3,
+              2
+            ],
+            "door": 0
+          }
+        ]
+      }
+    },
+    {
+      "contact": 1,
+      "second": 0,
+      "source": 33358336,
+      "calibratedSource": 2,
+      "queryPath": [
+        33358336,
+        33363969,
+        33363974,
+        33363971,
+        33363992,
+        33363999,
+        33363994,
+        33363989
+      ],
+      "sourceOfSidePayment": "probe",
+      "side": {
+        "payer": 33363971,
+        "payee": 33363992,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          3,
+          2
+        ],
+        "door": 0
+      },
+      "inlet": {
+        "payer": 33363969,
+        "payee": 33363974,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 1
+      },
+      "work": {
+        "science": [
+          1,
+          0
+        ],
+        "probe": [
+          0,
+          1
+        ],
+        "pilot": [
+          0,
+          0
+        ],
+        "closing": [
+          0,
+          0
+        ]
+      },
+      "summedWork": [
+        1,
+        1
+      ],
+      "finalProbeReceipt": {
+        "payer": 33363994,
+        "payee": 33363989,
+        "ordinal": 1,
+        "receipt": [
+          1,
+          1
+        ],
+        "issue": [
+          2,
+          1
+        ]
+      },
+      "omittedProbeWork": [
+        1,
+        1
+      ],
+      "reversedSide": {
+        "science": [
+          {
+            "payer": 33363971,
+            "payee": 33363992,
+            "ordinal": 1,
+            "issue": [
+              2,
+              1
+            ],
+            "receipt": [
+              3,
+              2
+            ],
+            "door": 0
+          }
+        ]
+      }
+    },
+    {
+      "contact": 1,
+      "second": 1,
+      "source": null,
+      "calibratedSource": null,
+      "queryPath": [
+        33358336,
+        32670721,
+        32670726,
+        32670723,
+        32670744,
+        32670733,
+        33358354,
+        33358359,
+        33358356,
+        33358451,
+        33358460,
+        33358437,
+        33358346,
+        33358363,
+        33358366,
+        33358361,
+        33358338,
+        33363973,
+        33363996,
+        33363999,
+        33363994,
+        33363989
+      ],
+      "sourceOfSidePayment": "pilot",
+      "side": {
+        "payer": 33363971,
+        "payee": 33363992,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          2,
+          2
+        ],
+        "door": 0
+      },
+      "inlet": {
+        "payer": 33363969,
+        "payee": 33363974,
+        "ordinal": 1,
+        "issue": [
+          1,
+          0
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 1
+      },
+      "work": {
+        "science": [
+          0,
+          0
+        ],
+        "probe": [
+          0,
+          1
+        ],
+        "pilot": [
+          1,
+          0
+        ],
+        "closing": [
+          0,
+          0
+        ]
+      },
+      "summedWork": [
+        1,
+        1
+      ],
+      "finalProbeReceipt": {
+        "payer": 33363994,
+        "payee": 33363989,
+        "ordinal": 1,
+        "receipt": [
+          1,
+          1
+        ],
+        "issue": [
+          2,
+          1
+        ]
+      },
+      "omittedProbeWork": [
+        1,
+        0
+      ],
+      "reversedSide": null
+    },
+    {
+      "contact": 1,
+      "second": 1,
+      "source": 32670748,
+      "calibratedSource": 0,
+      "queryPath": [
+        33358336,
+        32670721,
+        32670726,
+        32670725,
+        32670748,
+        32670751
+      ],
+      "sourceOfSidePayment": "pilot",
+      "side": {
+        "payer": 33363971,
+        "payee": 33363992,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          2,
+          2
+        ],
+        "door": 0
+      },
+      "inlet": {
+        "payer": 33363969,
+        "payee": 33363974,
+        "ordinal": 1,
+        "issue": [
+          1,
+          0
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 1
+      },
+      "work": {
+        "science": [
+          0,
+          1
+        ],
+        "probe": [
+          0,
+          0
+        ],
+        "pilot": [
+          1,
+          0
+        ],
+        "closing": [
+          0,
+          0
+        ]
+      },
+      "summedWork": [
+        1,
+        1
+      ],
+      "finalProbeReceipt": {
+        "payer": 32670748,
+        "payee": 32670751,
+        "ordinal": 1,
+        "receipt": [
+          1,
+          1
+        ],
+        "issue": [
+          3,
+          1
+        ]
+      },
+      "omittedProbeWork": [
+        1,
+        1
+      ],
+      "reversedSide": {
+        "pilot": [
+          {
+            "payer": 33363971,
+            "payee": 33363992,
+            "ordinal": 1,
+            "issue": [
+              2,
+              1
+            ],
+            "receipt": [
+              2,
+              2
+            ],
+            "door": 0
+          }
+        ]
+      }
+    },
+    {
+      "contact": 1,
+      "second": 1,
+      "source": 32676866,
+      "calibratedSource": 1,
+      "queryPath": [
+        33358336,
+        32670721,
+        32670726,
+        32670725,
+        32670748,
+        32670725,
+        32676866,
+        32676889,
+        32676876
+      ],
+      "sourceOfSidePayment": "pilot",
+      "side": {
+        "payer": 33363971,
+        "payee": 33363992,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          2,
+          2
+        ],
+        "door": 0
+      },
+      "inlet": {
+        "payer": 33363969,
+        "payee": 33363974,
+        "ordinal": 1,
+        "issue": [
+          1,
+          0
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 1
+      },
+      "work": {
+        "science": [
+          0,
+          1
+        ],
+        "probe": [
+          0,
+          0
+        ],
+        "pilot": [
+          1,
+          0
+        ],
+        "closing": [
+          0,
+          0
+        ]
+      },
+      "summedWork": [
+        1,
+        1
+      ],
+      "finalProbeReceipt": {
+        "payer": 32676889,
+        "payee": 32676876,
+        "ordinal": 1,
+        "receipt": [
+          1,
+          1
+        ],
+        "issue": [
+          2,
+          1
+        ]
+      },
+      "omittedProbeWork": [
+        1,
+        1
+      ],
+      "reversedSide": {
+        "pilot": [
+          {
+            "payer": 33363971,
+            "payee": 33363992,
+            "ordinal": 1,
+            "issue": [
+              2,
+              1
+            ],
+            "receipt": [
+              2,
+              2
+            ],
+            "door": 0
+          }
+        ]
+      }
+    },
+    {
+      "contact": 1,
+      "second": 1,
+      "source": 33358336,
+      "calibratedSource": 2,
+      "queryPath": [
+        33358336,
+        33363969,
+        33363974,
+        33363971,
+        33363992,
+        33363981
+      ],
+      "sourceOfSidePayment": "probe",
+      "side": {
+        "payer": 33363971,
+        "payee": 33363992,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          2,
+          2
+        ],
+        "door": 0
+      },
+      "inlet": {
+        "payer": 33363969,
+        "payee": 33363974,
+        "ordinal": 1,
+        "issue": [
+          2,
+          1
+        ],
+        "receipt": [
+          1,
+          1
+        ],
+        "door": 1
+      },
+      "work": {
+        "science": [
+          0,
+          1
+        ],
+        "probe": [
+          1,
+          0
+        ],
+        "pilot": [
+          0,
+          0
+        ],
+        "closing": [
+          0,
+          0
+        ]
+      },
+      "summedWork": [
+        1,
+        1
+      ],
+      "finalProbeReceipt": {
+        "payer": 33363992,
+        "payee": 33363981,
+        "ordinal": 1,
+        "receipt": [
+          1,
+          1
+        ],
+        "issue": [
+          3,
+          2
+        ]
+      },
+      "omittedProbeWork": [
+        1,
+        1
+      ],
+      "reversedSide": {
+        "science": [
+          {
+            "payer": 33363971,
+            "payee": 33363992,
+            "ordinal": 1,
+            "issue": [
+              2,
+              1
+            ],
+            "receipt": [
+              2,
+              2
+            ],
+            "door": 0
+          }
+        ]
+      }
+    }
+  ],
+  "markedProbe": {
+    "exposures": 256,
+    "receivedZero": 192,
+    "receivedOne": 64,
+    "examples": [
+      {
+        "source": null,
+        "sideReceiver": 33360900,
+        "during": "pilot",
+        "bit": 0
+      },
+      {
+        "source": 32670748,
+        "sideReceiver": 33360900,
+        "during": "pilot",
+        "bit": 0
+      },
+      {
+        "source": 32676866,
+        "sideReceiver": 33360900,
+        "during": "pilot",
+        "bit": 0
+      },
+      {
+        "source": 33358336,
+        "sideReceiver": 33360900,
+        "during": "probe",
+        "bit": 1
+      },
+      {
+        "source": null,
+        "sideReceiver": 33363992,
+        "during": "pilot",
+        "bit": 0
+      },
+      {
+        "source": 32670748,
+        "sideReceiver": 33363992,
+        "during": "pilot",
+        "bit": 0
+      },
+      {
+        "source": 32676866,
+        "sideReceiver": 33363992,
+        "during": "pilot",
+        "bit": 0
+      },
+      {
+        "source": 33358336,
+        "sideReceiver": 33363992,
+        "during": "probe",
+        "bit": 1
+      }
+    ]
+  }
+}

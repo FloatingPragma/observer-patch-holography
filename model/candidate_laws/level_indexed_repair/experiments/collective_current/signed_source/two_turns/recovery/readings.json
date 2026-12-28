@@ -1,0 +1,50 @@
+{
+  "task": [
+    33364068,
+    33363979
+  ],
+  "directStandards": 16,
+  "flightAndControlSettings": 384,
+  "prices": [
+    {
+      "inputs": 0,
+      "extraMeterGrants": 2,
+      "cases": 24
+    },
+    {
+      "inputs": 1,
+      "extraMeterGrants": 1,
+      "cases": 144
+    },
+    {
+      "inputs": 2,
+      "extraMeterGrants": 0,
+      "cases": 216
+    }
+  ],
+  "twoInputCaptures": [
+    {
+      "captures": [
+        33363981,
+        33360900
+      ],
+      "cases": 54
+    },
+    {
+      "captures": [
+        33363981,
+        33363989
+      ],
+      "cases": 108
+    },
+    {
+      "captures": [
+        33363989,
+        33360900
+      ],
+      "cases": 54
+    }
+  ],
+  "scheduleTriples": 72,
+  "fixedCaptureTestGrants": 3
+}
