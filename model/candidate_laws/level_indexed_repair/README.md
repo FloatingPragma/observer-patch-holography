@@ -1,8 +1,8 @@
 # Level-indexed repair
 
-Level-indexed repair v0.1 is the reference repair law in RER. A station with more than one unit pays a neighbour through its next door and passes along the records it holds. The payer records the issue. The neighbour records the receipt, advances its own clock and can pass the information on. Their two entries identify the same payment. The local rule applies at every sphere level. [Specification and worked exchange](SPEC.md) · [Pseudocode, memory layout and concrete examples](DETAILS.md)
+Level-indexed repair v0.1 is the official OPH reference law. A station with more than one unit pays a neighbour through its next door and passes along the records it holds. The payer records the issue. The neighbour records the receipt, advances its own clock and can pass the information on. Their two entries identify the same payment. The local rule applies at every sphere level. [Specification and worked exchange](SPEC.md) · [Pseudocode, memory layout and concrete examples](DETAILS.md)
 
-The OPH papers use level-indexed repair as their reference law. The [particle register](experiments/particle_identification/README.md) records which species its observers can distinguish. [Repair laws in RER](../README.md)
+The [executable-observer paper](../../../paper/executable_observer_construction.tex) studies the reference law’s repair, settlement and observer records. The [particle register](experiments/particle_identification/README.md) records which species its observers can distinguish. [Repair laws in RER](../README.md)
 
 ## Settle a screen
 
@@ -39,4 +39,4 @@ From this candidate directory, run `python3 -B verify.py` for the core checks. U
 | [How many source fronts does a receiver see?](experiments/third_direction/README.md) | Sixteen four-source combinations give a conditional dimension test. Addressed relays on a line reproduce every entry when direct detection is relaxed. |
 | [OpenWave comparisons](openwave/README.md) | Follow all 31 measurements back to their premises. Replay the free-flight, charge, optical and collection controls used in the assessment. |
 
-The [candidate scorecard](SCORECARD.md) connects each OPH requirement to records, supplied apparatus and remaining premises. The [public data release](https://floatingpragma.ai/experiments/) holds the settled runs cited in the papers. Its identifier is `20261227-lir-v1`. The follow-up trials here identify their own openings and comparison data.
+The [candidate scorecard](SCORECARD.md#openwave-standing) grades all 31 OpenWave measurements locally and connects each OPH requirement to observer records, apparatus and remaining premises. The [public data release](https://floatingpragma.ai/experiments/) holds the settled runs cited in the papers. Its identifier is `20261227-lir-v1`. The follow-up trials here identify their own openings and comparison data.
