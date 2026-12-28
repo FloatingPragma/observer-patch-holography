@@ -32,6 +32,10 @@ Thus the clock at departure equals the credit after reference clearance plus the
 
 For OW-02, OW-03 and OW-30, the result gives an observer clock and a local work test on one identified free flight. A rest energy, a phase advancing at an independently measured frequency and a dispersion relation remain open. A clock-sensitive electric detector would also need an independently calibrated response to charge. [Scorecard](../../../SCORECARD.md#openwave-standing)
 
+Changing when the grant at 51 was admitted exposed a limit of the three local notebooks. In two preparations Ada, 51 and 72 kept identical full journals. Pooled tickets forced zero then three intervening ticks on the prompt release. Across the 36 reached retimings, one actual payer seen at station 34 predicted which timing class the comparison belonged to. A local switch let 72 receive that report on ticket 584. The switch encodes one observation at 34. [Release timing and the received report](release_window/README.md) · [Which observers establish the order?](bracketed_ticks/panel/README.md)
+
+Observer 2603 tested a different instrument on a bounded Level 202 capture. An out-and-back detour gave the same two receiver-phase readings, while changing the receiver dwell produced a resolved shift. A coherent comparison around a loop would be sensitive to a reversible link phase that cancels on the detour. [Which phase could the detour measure?](../../particle_identification/energy/flight/path_phase/README.md)
+
 ## Reproduce
 
 Use the reference law’s Python environment. From this directory run the commands below. The first two reconstruct the forecast and both held preparations from the native rule. The readers check the complete inputs and the published results.

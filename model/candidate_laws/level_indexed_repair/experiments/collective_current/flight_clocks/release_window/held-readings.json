@@ -1,0 +1,690 @@
+[
+  {
+    "referenceRelease": [
+      3484,
+      1741
+    ],
+    "darkAdaJournal": "ee31d15aafa9b3499ef3d86dc351e73889cd011469a16247bbb22a6526d738da",
+    "changedBooksAtFinalLocalGate": [
+      34,
+      36,
+      53,
+      59,
+      78,
+      86,
+      109,
+      119,
+      121,
+      156,
+      158,
+      177,
+      201,
+      248,
+      301,
+      421,
+      636
+    ],
+    "sameDepartures": 142,
+    "routeAndDepartureSHA256": "3a9389f7bcc9baa378d5fa1d94f1db3f6506c37a0e314eaff302ab9fa77c43fb",
+    "cases": [
+      {
+        "gate": 3483,
+        "release": [
+          3483,
+          1740
+        ],
+        "referenceRelease": [
+          3484,
+          1741
+        ],
+        "clocks": {
+          "issue": {
+            "entries": [
+              3484,
+              3490,
+              3496
+            ],
+            "credits": [
+              1740,
+              1743,
+              1746
+            ],
+            "adaIntervals": [
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          "receipt": {
+            "entries": [
+              3491,
+              3497,
+              3503
+            ],
+            "credits": [
+              1744,
+              1747,
+              1750
+            ],
+            "adaIntervals": [
+              [
+                0,
+                3
+              ]
+            ]
+          }
+        },
+        "observer34": {
+          "ticket": [
+            53,
+            1,
+            642
+          ],
+          "credit": 1935,
+          "entry": [
+            34,
+            3872
+          ],
+          "payerEntry": [
+            53,
+            3847
+          ],
+          "forecast": "forces 0,3",
+          "correct": true
+        },
+        "work": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "possibleFundersOfAdaTicks": [
+          [
+            49,
+            72
+          ],
+          [
+            49,
+            72
+          ],
+          [
+            49,
+            72
+          ]
+        ],
+        "adaJournalSame": true,
+        "adaReceiptsSame": true,
+        "serialLocalBooksAndArrivals": {
+          "0": true,
+          "51": true,
+          "72": true
+        },
+        "deliveredClockMarks": [
+          [
+            1953,
+            1933
+          ],
+          [
+            1953,
+            1933
+          ],
+          [
+            1956,
+            1934
+          ]
+        ],
+        "receivedPayloads": [
+          31,
+          31,
+          31
+        ]
+      },
+      {
+        "gate": "cleared",
+        "release": [
+          3483,
+          1740
+        ],
+        "referenceRelease": [
+          3484,
+          1741
+        ],
+        "clocks": {
+          "issue": {
+            "entries": [
+              3484,
+              3490,
+              3496
+            ],
+            "credits": [
+              1740,
+              1743,
+              1746
+            ],
+            "adaIntervals": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          },
+          "receipt": {
+            "entries": [
+              3491,
+              3497,
+              3503
+            ],
+            "credits": [
+              1744,
+              1747,
+              1750
+            ],
+            "adaIntervals": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          }
+        },
+        "observer34": {
+          "ticket": [
+            57,
+            1,
+            645
+          ],
+          "credit": 1935,
+          "entry": [
+            34,
+            3872
+          ],
+          "payerEntry": [
+            57,
+            3863
+          ],
+          "forecast": "allows 0,0",
+          "correct": true
+        },
+        "work": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "possibleFundersOfAdaTicks": [
+          [
+            49,
+            72
+          ],
+          [
+            49,
+            72
+          ],
+          [
+            49,
+            72
+          ]
+        ],
+        "adaJournalSame": true,
+        "adaReceiptsSame": true,
+        "serialLocalBooksAndArrivals": {
+          "0": true,
+          "51": true,
+          "72": true
+        },
+        "deliveredClockMarks": [
+          [
+            1953,
+            1933
+          ],
+          [
+            1953,
+            1933
+          ],
+          [
+            1956,
+            1934
+          ]
+        ],
+        "receivedPayloads": [
+          31,
+          31,
+          31
+        ]
+      }
+    ]
+  },
+  {
+    "referenceRelease": [
+      3486,
+      1742
+    ],
+    "darkAdaJournal": "ee31d15aafa9b3499ef3d86dc351e73889cd011469a16247bbb22a6526d738da",
+    "changedBooksAtFinalLocalGate": [
+      34,
+      36,
+      53,
+      59,
+      78,
+      86,
+      109,
+      119,
+      121,
+      156,
+      158,
+      177,
+      201,
+      248,
+      301,
+      421,
+      636
+    ],
+    "sameDepartures": 142,
+    "routeAndDepartureSHA256": "3a9389f7bcc9baa378d5fa1d94f1db3f6506c37a0e314eaff302ab9fa77c43fb",
+    "cases": [
+      {
+        "gate": 3483,
+        "release": [
+          3483,
+          1740
+        ],
+        "referenceRelease": [
+          3486,
+          1742
+        ],
+        "clocks": {
+          "issue": {
+            "entries": [
+              3484,
+              3490,
+              3496
+            ],
+            "credits": [
+              1740,
+              1743,
+              1746
+            ],
+            "adaIntervals": [
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          "receipt": {
+            "entries": [
+              3491,
+              3497,
+              3503
+            ],
+            "credits": [
+              1744,
+              1747,
+              1750
+            ],
+            "adaIntervals": [
+              [
+                0,
+                3
+              ]
+            ]
+          }
+        },
+        "observer34": {
+          "ticket": [
+            53,
+            1,
+            642
+          ],
+          "credit": 1935,
+          "entry": [
+            34,
+            3872
+          ],
+          "payerEntry": [
+            53,
+            3847
+          ],
+          "forecast": "forces 0,3",
+          "correct": true
+        },
+        "work": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "possibleFundersOfAdaTicks": [
+          [
+            49,
+            72
+          ],
+          [
+            49,
+            72
+          ],
+          [
+            49,
+            72
+          ]
+        ],
+        "adaJournalSame": true,
+        "adaReceiptsSame": true,
+        "serialLocalBooksAndArrivals": {
+          "0": true,
+          "51": true,
+          "72": true
+        },
+        "deliveredClockMarks": [
+          [
+            1953,
+            1933
+          ],
+          [
+            1953,
+            1933
+          ],
+          [
+            1956,
+            1934
+          ]
+        ],
+        "receivedPayloads": [
+          31,
+          31,
+          31
+        ]
+      },
+      {
+        "gate": "cleared",
+        "release": [
+          3483,
+          1740
+        ],
+        "referenceRelease": [
+          3486,
+          1742
+        ],
+        "clocks": {
+          "issue": {
+            "entries": [
+              3484,
+              3490,
+              3496
+            ],
+            "credits": [
+              1740,
+              1743,
+              1746
+            ],
+            "adaIntervals": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          },
+          "receipt": {
+            "entries": [
+              3491,
+              3497,
+              3503
+            ],
+            "credits": [
+              1744,
+              1747,
+              1750
+            ],
+            "adaIntervals": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                0
+              ]
+            ]
+          }
+        },
+        "observer34": {
+          "ticket": [
+            57,
+            1,
+            645
+          ],
+          "credit": 1935,
+          "entry": [
+            34,
+            3872
+          ],
+          "payerEntry": [
+            57,
+            3863
+          ],
+          "forecast": "allows 0,0",
+          "correct": true
+        },
+        "work": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "possibleFundersOfAdaTicks": [
+          [
+            49,
+            72
+          ],
+          [
+            49,
+            72
+          ],
+          [
+            49,
+            72
+          ]
+        ],
+        "adaJournalSame": true,
+        "adaReceiptsSame": true,
+        "serialLocalBooksAndArrivals": {
+          "0": true,
+          "51": true,
+          "72": true
+        },
+        "deliveredClockMarks": [
+          [
+            1953,
+            1933
+          ],
+          [
+            1953,
+            1933
+          ],
+          [
+            1956,
+            1934
+          ]
+        ],
+        "receivedPayloads": [
+          31,
+          31,
+          31
+        ]
+      }
+    ]
+  }
+]

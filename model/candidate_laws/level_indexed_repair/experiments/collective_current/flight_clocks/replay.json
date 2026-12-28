@@ -159,9 +159,9 @@
     {
       "label": "Compare three departures with observer 0’s independent receipts",
       "substrate": "On the bounded Level 202 flight, 51 pays 72 three times through door 2. Match ordinary intakes at outside observer 0 with the reference that withholds the extra grant.",
-      "observer": "Observer 0 (Ada), issuer 51 and receiver 72",
-      "clock": "51’s receipt credits 1740 → 1743 → 1746 · 72’s 1744 → 1747 → 1750",
-      "reading": "51 counts three credits in each gap. Between both the issues and the matched arrivals, Ada counts zero and then three. The original unit at 49 must fund all three of her tickets, even with an extra grant at 51.",
+      "observer": "Observer 0 (Ada), issuer 51, receiver 72 and the stations that link their records",
+      "clock": "51’s credits at issue 1740 → 1743 → 1746 · 72’s at receipt 1744 → 1747 → 1750",
+      "reading": "51 counts three credits in each gap. The pooled payment chains place zero of Ada’s receipts in the first gap and three in the second, whether measured between issues or between arrivals. Only the original unit at 49 can fund her three tickets here.",
       "values": [
         {
           "label": "Issue ordinals",
@@ -178,6 +178,14 @@
         {
           "label": "Ada’s matching journal at clearance",
           "value": "3,931 entries"
+        },
+        {
+          "label": "Journals needed for the receipt-clock count",
+          "value": "18"
+        },
+        {
+          "label": "Also match both ends of every return / every return and Ada tick",
+          "value": "19 / 21"
         }
       ]
     },
@@ -186,7 +194,7 @@
       "substrate": "On held seed 2713, donor 19 pays 10 three times. Count ordinary receipts at observer 11 whose local paid history through the receipt matches the reference.",
       "observer": "Observer 11 (Bea) and issuer 19 · donor 12 as control",
       "clock": "19’s credits 93 → 96 → 99 · in the control, 12’s credits 95 → 98 → 101",
-      "reading": "Bea’s receipts through credit 100 match the reference, including the signals they carry. Three fall in the first gap and zero in the second. Donor 19 could fund them. In the donor-12 control neither gap forces a matching outside tick.",
+      "reading": "Bea’s receipts through credit 100 match the reference, including their signals. The pooled payment chains place three in the first gap and zero in the second. Donor 19 could fund them. In the donor-12 control neither gap forces a matching outside tick.",
       "values": [
         {
           "label": "Bea’s matching ticks, donor 19",
@@ -199,6 +207,94 @@
         {
           "label": "Donor 12’s receiving station",
           "value": "23"
+        }
+      ]
+    },
+    {
+      "label": "Release at the same entry before or after clearance",
+      "substrate": "Move the reference grant at 72 to its first or second fresh receipt. In each setting, let 51 release immediately or after the reference has cleared.",
+      "observer": "51 issues, 72 receives and observer 0 (Ada) counts her receipts",
+      "clock": "51 releases at entry 3483, credit 1740 in both arms. 72’s receipt credits are 1744, 1747 and 1750.",
+      "reading": "The complete local books and delivered signals of these three observers agree across arms. Pooling the other stations’ payments forces zero then three Ada ticks in the immediate arm. After clearance, ten count pairs fit the paid order, including zero then zero.",
+      "values": [
+        {
+          "label": "Matching departure stamps per flight",
+          "value": "142"
+        },
+        {
+          "label": "Spendable units before / after each selected issue",
+          "value": "1 / 0"
+        },
+        {
+          "label": "Clock marks at 72 on the last receipt",
+          "value": "1956 and 1934"
+        }
+      ]
+    },
+    {
+      "label": "Let observer 34 predict what the shared records allow",
+      "substrate": "Keep the rule from the earlier release experiment. Test it without changing the rule at either new reference-grant date.",
+      "observer": "Observer 34 reads the payer on one local receipt",
+      "clock": "34’s entry 3872, credit 1935",
+      "reading": "An arrival from 53 forecasts that the pooled records force zero then three Ada ticks. An arrival from 57 forecasts that zero then zero is possible. All four held comparisons agree. The same forecast passed across the full tested range wherever both local release conditions were reached.",
+      "values": [
+        {
+          "label": "Ticket from 53 · side / ordinal",
+          "value": "1 / 642"
+        },
+        {
+          "label": "Ticket from 57 · side / ordinal",
+          "value": "1 / 645"
+        },
+        {
+          "label": "Held comparisons",
+          "value": "4"
+        },
+        {
+          "label": "Full range, including the held comparisons",
+          "value": "36 correct · 4 unreached"
+        }
+      ]
+    },
+    {
+      "label": "Send 34’s forecast to 72 on the returning payment",
+      "substrate": "Mute the fifth source and fit 34 with a switch that sets the fifth message bit when its payer is 53. Repeat with the switch set for payer 57 and with the switch silent.",
+      "observer": "Observer 34 reports its payer. Station 72 reads the bit from 51.",
+      "clock": "34 reads on credit 1935. At credit 1750, entry 3503, 72 receives ticket 584 on 51’s door 2.",
+      "reading": "The first two returns carry a clear fifth bit. On the third, the switch for 53 distinguishes immediate release from clearance. Reversing the switch reverses the answer. The report delivers a forecast whose timing interpretation was checked against the pooled journals.",
+      "values": [
+        {
+          "label": "Bit at 72, immediate / cleared",
+          "value": "1 / 0"
+        },
+        {
+          "label": "Reversed switch",
+          "value": "0 / 1"
+        },
+        {
+          "label": "Silent switch",
+          "value": "0 / 0"
+        }
+      ]
+    },
+    {
+      "label": "Compare a detour with one extra dwell in the receiver",
+      "substrate": "On a separate bounded Level 202 opening, launch from 3108. The longer flight adds two payments, from 3289 to 3472 and back. Both flights trigger the same phase meter at 2766.",
+      "observer": "Observer 2603 reads which of two payers arrives first",
+      "clock": "2603’s credits 1 and 2 encode one bit per exposure. Credit 3 closes the reading.",
+      "reading": "At the same receiver dwell, the three- and five-payment routes give identical coordinates. The meter resolves a change in its own dwell. A reciprocal phase cancels on the retraced edge. Between fixed endpoints every paid route has the same length parity, leaving a common phase per payment ambiguous by π.",
+      "values": [
+        {
+          "label": "Sine / cosine at dwell 4, both routes",
+          "value": "-3,906,502 / 7,423,474"
+        },
+        {
+          "label": "One extra receiver dwell, same short route",
+          "value": "-0.121104 rad"
+        },
+        {
+          "label": "Separate exposures",
+          "value": "144"
         }
       ]
     }

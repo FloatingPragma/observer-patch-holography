@@ -4,6 +4,7 @@ import argparse
 import gzip
 import json
 from pathlib import Path
+import runpy
 import sys
 
 HERE = Path(__file__).resolve().parent
@@ -24,6 +25,131 @@ def card(label, substrate, observer, clock, reading, values):
 
 def stamp(pair):
     return f"entry {pair[0]}, credit {pair[1]}"
+
+
+def detour_card():
+    flight = HERE.parents[1] / "particle_identification/energy/flight"
+    runpy.run_path(str(flight / "path_phase/check.py"))["run"]()
+    measured = json.loads(
+        gzip.decompress((flight / "quadratures.json.gz").read_bytes())
+    )["report"]
+    words = measured["decoded"]["short/locked4"]
+    shift = measured["localDwellPhaseChangeRadians"]
+    return card(
+        "Compare a detour with one extra dwell in the receiver",
+        "On a separate bounded Level 202 opening, launch from 3108. The longer flight adds two payments, from 3289 to 3472 and back. Both flights trigger the same phase meter at 2766.",
+        "Observer 2603 reads which of two payers arrives first",
+        "2603’s credits 1 and 2 encode one bit per exposure. Credit 3 closes the reading.",
+        "At the same receiver dwell, the three- and five-payment routes give identical coordinates. The meter resolves a change in its own dwell. A reciprocal phase cancels on the retraced edge. Between fixed endpoints every paid route has the same length parity, leaving a common phase per payment ambiguous by π.",
+        [
+            (
+                "Sine / cosine at dwell 4, both routes",
+                f"{words['sine']:,} / {words['cosine']:,}",
+            ),
+            ("One extra receiver dwell, same short route", f"{shift:.6f} rad"),
+            ("Separate exposures", measured["independentExposures"]),
+        ],
+    )
+
+
+def release_cards():
+    records = json.loads((HERE / "release_window/held-readings.json").read_bytes())
+    grid = json.loads((HERE / "release_window/grid.json").read_bytes())
+    totals = grid["totals"]
+    assert totals == {"correct": 36, "unreached": 4}
+    assert len(grid["cases"]) == sum(totals.values())
+    assert all(
+        row["observer34"]["correct"] for row in grid["cases"] if "observer34" in row
+    )
+    assert [r["referenceRelease"] for r in records] == [[3484, 1741], [3486, 1742]]
+    for pair in records:
+        immediate, cleared = pair["cases"]
+        assert pair["sameDepartures"] == 142
+        assert immediate["release"] == cleared["release"] == [3483, 1740]
+        assert immediate["serialLocalBooksAndArrivals"] == {
+            "0": True,
+            "51": True,
+            "72": True,
+        }
+        assert immediate["deliveredClockMarks"] == cleared["deliveredClockMarks"]
+        assert immediate["deliveredClockMarks"][-1] == [1956, 1934]
+        assert (
+            immediate["clocks"]["receipt"]["credits"]
+            == cleared["clocks"]["receipt"]["credits"]
+            == [1744, 1747, 1750]
+        )
+        assert immediate["work"] == cleared["work"] == [[1, 0]] * 3
+        assert immediate["clocks"]["receipt"]["adaIntervals"] == [[0, 3]]
+        placements = cleared["clocks"]["receipt"]["adaIntervals"]
+        assert len(placements) == 10 and [0, 0] in placements
+        for row, expected in ((immediate, [53, 1, 642]), (cleared, [57, 1, 645])):
+            report = row["observer34"]
+            assert (
+                report["correct"]
+                and report["entry"] == [34, 3872]
+                and report["credit"] == 1935
+            )
+            assert report["ticket"] == expected
+    trials = json.loads((HERE / "release_window/reporter.json").read_bytes())
+    fifth = {}
+    for trial in trials:
+        event = trial["event"]
+        assert (event["readerEntry"], event["readerCredit"]) == (3872, 1935)
+        returns = trial["returns"]
+        assert [p["ticket"] for p in returns] == [[51, 2, j] for j in (582, 583, 584)]
+        assert [p["receiptEntry"] for p in returns] == [3491, 3497, 3503]
+        assert all(p["transmittedMask"] == p["receivedMask"] for p in returns)
+        masks = [p["receivedMask"] for p in returns]
+        assert masks[:2] == [15, 15] and masks[2] in (15, 31)
+        fifth[trial["gate"], trial["reportWhenPayer"]] = masks[2] >> 4
+    assert [
+        fifth[gate, source] for gate in (3483, "cleared") for source in (53, 57, None)
+    ] == [1, 0, 0, 0, 1, 0]
+    return [
+        card(
+            "Release at the same entry before or after clearance",
+            "Move the reference grant at 72 to its first or second fresh receipt. In each setting, let 51 release immediately or after the reference has cleared.",
+            "51 issues, 72 receives and observer 0 (Ada) counts her receipts",
+            "51 releases at entry 3483, credit 1740 in both arms. 72’s receipt credits are 1744, 1747 and 1750.",
+            "The complete local books and delivered signals of these three observers agree across arms. Pooling the other stations’ payments forces zero then three Ada ticks in the immediate arm. After clearance, ten count pairs fit the paid order, including zero then zero.",
+            [
+                ("Matching departure stamps per flight", records[0]["sameDepartures"]),
+                ("Spendable units before / after each selected issue", "1 / 0"),
+                ("Clock marks at 72 on the last receipt", "1956 and 1934"),
+            ],
+        ),
+        card(
+            "Let observer 34 predict what the shared records allow",
+            "Keep the rule from the earlier release experiment. Test it without changing the rule at either new reference-grant date.",
+            "Observer 34 reads the payer on one local receipt",
+            "34’s entry 3872, credit 1935",
+            "An arrival from 53 forecasts that the pooled records force zero then three Ada ticks. An arrival from 57 forecasts that zero then zero is possible. All four held comparisons agree. The same forecast passed across the full tested range wherever both local release conditions were reached.",
+            [
+                ("Ticket from 53 · side / ordinal", "1 / 642"),
+                ("Ticket from 57 · side / ordinal", "1 / 645"),
+                ("Held comparisons", sum(len(r["cases"]) for r in records)),
+                (
+                    "Full range, including the held comparisons",
+                    f"{totals['correct']} correct · {totals['unreached']} unreached",
+                ),
+            ],
+        ),
+        card(
+            "Send 34’s forecast to 72 on the returning payment",
+            "Mute the fifth source and fit 34 with a switch that sets the fifth message bit when its payer is 53. Repeat with the switch set for payer 57 and with the switch silent.",
+            "Observer 34 reports its payer. Station 72 reads the bit from 51.",
+            "34 reads on credit 1935. At credit 1750, entry 3503, 72 receives ticket 584 on 51’s door 2.",
+            "The first two returns carry a clear fifth bit. On the third, the switch for 53 distinguishes immediate release from clearance. Reversing the switch reverses the answer. The report delivers a forecast whose timing interpretation was checked against the pooled journals.",
+            [
+                (
+                    "Bit at 72, immediate / cleared",
+                    f"{fifth[3483, 53]} / {fifth['cleared', 53]}",
+                ),
+                ("Reversed switch", f"{fifth[3483, 57]} / {fifth['cleared', 57]}"),
+                ("Silent switch", f"{fifth[3483, None]} / {fifth['cleared', None]}"),
+            ],
+        ),
+    ]
 
 
 def deck():
@@ -233,19 +359,36 @@ def deck():
     assert quiet["qualifyingClocks"] == 0
     separated = sum(bool(r["disjoint"]) for r in flights)
     assert (separated, len(flights)) == (8, 9)
+    panel = json.loads((HERE / "bracketed_ticks/panel/certificate.json").read_bytes())
+    sizes = {kind: len(roster) for kind, roster in panel["minimumRosters"].items()}
+    assert sizes == {
+        "receiverClocks": 18,
+        "bilateralReturns": 19,
+        "bilateralReturnsAndTicks": 21,
+    }
+    assert all(panel["clockIntervals"][kind] == [[0, 3]] for kind in sizes)
+    assert len(panel["clockIntervals"]["fourObservers"]) == 10
     frames.extend(
         [
             card(
                 "Compare three departures with observer 0’s independent receipts",
                 "On the bounded Level 202 flight, 51 pays 72 three times through door 2. Match ordinary intakes at outside observer 0 with the reference that withholds the extra grant.",
-                "Observer 0 (Ada), issuer 51 and receiver 72",
-                f"51’s receipt credits {' → '.join(map(str, issuer_ticks))} · 72’s {' → '.join(map(str, receiver_ticks))}",
-                "51 counts three credits in each gap. Between both the issues and the matched arrivals, Ada counts zero and then three. The original unit at 49 must fund all three of her tickets, even with an extra grant at 51.",
+                "Observer 0 (Ada), issuer 51, receiver 72 and the stations that link their records",
+                f"51’s credits at issue {' → '.join(map(str, issuer_ticks))} · 72’s at receipt {' → '.join(map(str, receiver_ticks))}",
+                "51 counts three credits in each gap. The pooled payment chains place zero of Ada’s receipts in the first gap and three in the second, whether measured between issues or between arrivals. Only the original unit at 49 can fund her three tickets here.",
                 [
                     ("Issue ordinals", "582 → 583 → 584"),
                     ("Ada’s intervening credits", ", ".join(map(str, ada_ticks))),
                     ("Counts on Ada’s clock", "0 then 3"),
                     ("Ada’s matching journal at clearance", "3,931 entries"),
+                    (
+                        "Journals needed for the receipt-clock count",
+                        sizes["receiverClocks"],
+                    ),
+                    (
+                        "Also match both ends of every return / every return and Ada tick",
+                        f"{sizes['bilateralReturns']} / {sizes['bilateralReturnsAndTicks']}",
+                    ),
                 ],
             ),
             card(
@@ -253,7 +396,7 @@ def deck():
                 "On held seed 2713, donor 19 pays 10 three times. Count ordinary receipts at observer 11 whose local paid history through the receipt matches the reference.",
                 "Observer 11 (Bea) and issuer 19 · donor 12 as control",
                 "19’s credits 93 → 96 → 99 · in the control, 12’s credits 95 → 98 → 101",
-                "Bea’s receipts through credit 100 match the reference, including the signals they carry. Three fall in the first gap and zero in the second. Donor 19 could fund them. In the donor-12 control neither gap forces a matching outside tick.",
+                "Bea’s receipts through credit 100 match the reference, including their signals. The pooled payment chains place three in the first gap and zero in the second. Donor 19 could fund them. In the donor-12 control neither gap forces a matching outside tick.",
                 [
                     ("Bea’s matching ticks, donor 19", "3 then 0"),
                     (
@@ -265,6 +408,8 @@ def deck():
             ),
         ]
     )
+    frames.extend(release_cards())
+    frames.append(detour_card())
     return dict(
         id="flight-clocks",
         title="Can a station forecast when the moving excess leaves?",
@@ -281,9 +426,12 @@ if __name__ == "__main__":
     args = cli.parse_args()
     if not __debug__:
         cli.error("Verification requires assertions")
-    text = json.dumps(deck(), ensure_ascii=False, indent=2) + "\n"
+    replay = deck()
+    text = json.dumps(replay, ensure_ascii=False, indent=2) + "\n"
     path = HERE / "replay.json"
     if args.record:
         path.write_text(text)
     assert text == path.read_text()
-    print("Nine flight-clock cards match the checked local readings.")
+    print(
+        f"{len(replay['frames'])} flight-clock cards match the checked local readings."
+    )

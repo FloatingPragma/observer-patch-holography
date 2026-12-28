@@ -5,6 +5,7 @@ import gzip
 from fractions import Fraction
 import json
 from pathlib import Path
+import runpy
 import sys
 
 HERE = Path(__file__).resolve().parent
@@ -35,6 +36,50 @@ def stamps(events):
     return " · ".join(
         f"{e['site']} credit {e['credit']}, entry {e['entry']}" for e in events
     )
+
+
+def two_turn_cards():
+    source = HERE / "two_turns"
+    measured = runpy.run_path(str(source / "read.py"))["check"]()
+    assert measured == json.loads((source / "readings.json").read_bytes())
+    assert measured["workOutcomes"] == [[1, 0], [0, 1]]
+    assert measured["readingsAtEachTurnPair"] == [0, 1, 2]
+    return [
+        card(
+            "Follow three sources through the same two switches",
+            "On a separate prepared Level 202 apparatus, set both forks before release. Follow the successive payments from each source through the first fork, a reunion and the second fork.",
+            "Witnesses 33363981 and 33363989 count the tasks their neighbours paid for",
+            "Each witness counts its receipts up to its own closing payment.",
+            "The first switch sends the unit through 33358338 or 33358348. The second selects which witness records one task. All three sources match the directly funded standard. Both witnesses read zero on a blank.",
+            [
+                ("Matched legs per source flight", measured["paidLegsPerFlight"]),
+                ("Unmarked flights", measured["unmarkedDonorFlights"]),
+                (
+                    "Additional flights with a source mark",
+                    measured["donorFlights"] - measured["unmarkedDonorFlights"],
+                ),
+                ("Tasks before closure, by switch", "(1, 0) or (0, 1)"),
+            ],
+        ),
+        card(
+            "Change the surrounding reading at fixed turns",
+            "Repeat each paid flight with both collector totals fixed. Change which bystanders pay the collectors. After the task windows close, probe the surrounding registers.",
+            f"{measured['inventoryReporters']} reporters and the same two task witnesses",
+            "Each reporter records its first fresh issue. The witnesses retain the receipts from before their closing payments.",
+            "At every switch pair the pooled probe readings can give zero, plus one or minus one modulo three. The same source still takes the same two turns and pays the same task when the bystanders change.",
+            [
+                ("Pooled readings at each pair of turns", "0, +1, −1"),
+                (
+                    "Switch, bystander and priority settings",
+                    measured["calibratedSettings"],
+                ),
+                (
+                    "Exposures including direct and blank controls",
+                    measured["exposures"],
+                ),
+            ],
+        ),
+    ]
 
 
 def deck():
@@ -302,6 +347,7 @@ def deck():
             ],
         )
     )
+    frames.extend(two_turn_cards())
     return dict(
         id="signed-source",
         title="Do extra and missing grants turn equally far?",
@@ -318,11 +364,12 @@ if __name__ == "__main__":
     args = cli.parse_args()
     if not __debug__:
         cli.error("Verification requires assertions")
-    raw = json.dumps(deck(), ensure_ascii=False, indent=2) + "\n"
+    replay = deck()
+    raw = json.dumps(replay, ensure_ascii=False, indent=2) + "\n"
     p = HERE / "replay.json"
     if args.record:
         p.write_text(raw)
     assert raw == p.read_text()
     print(
-        "Checked nine signed-source cards against the outlet books, held loadings and delivered clock marks."
+        f"{len(replay['frames'])} signed-source cards match the outlet books and two-fork controls."
     )

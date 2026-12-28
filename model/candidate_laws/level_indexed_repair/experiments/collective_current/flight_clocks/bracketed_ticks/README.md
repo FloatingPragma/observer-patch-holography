@@ -1,6 +1,6 @@
 # A second observer times two returns with a different moving unit
 
-On the bounded Level 202 flight, observer 72 received three payments from 51 at its own credits **1744, 1747 and 1750**. Between the first two, Ada (observer 0) received **zero** payments. Between the next two, she received **three**. Every one of those three ticks was financed by the original unit at 49. The grant at 51 created the measured excess current. With that grant withheld, Ada still records the same three ticks on the same tickets. Her entire 3,931-entry expanded journal agrees through clearance. The two observers can therefore distinguish intervals that look equal on 72’s own instrument using an independent physical source. [Native journals and received pages](native.json) · [Paid causal paths and funding check](witness.json)
+On the bounded Level 202 flight, observer 72 received three payments from 51 at its own credits **1744, 1747 and 1750**. Between the first two, Ada (observer 0) received **zero** payments. Between the next two, she received **three**. Every one of those three ticks was financed by the original unit at 49. The grant at 51 created the measured excess current. With that grant withheld, Ada still records the same three ticks on the same tickets. Her entire 3,931-entry expanded journal agrees through clearance. Ada supplies the independent ticks. Matching paid tickets through the intervening observers' journals puts them between 72’s receipts. [Native journals and received pages](native.json) · [Paid causal paths and funding check](witness.json)
 
 ## What the observers can compare
 
@@ -15,6 +15,8 @@ Start on the measured seed-1499 cut after 72’s side-2 ordinal 581 has reached 
 The joint books put 72's receipt of 583 before Ada’s first tick and her third tick before 72’s receipt of 584. Ada’s ticks are credits 1954, 1955 and 1956 on payments (3, side 2, ordinal 658), (5, side 2, ordinal 646) and (7, side 0, ordinal 652). Those are **all** her receipts from the common cut through collection. The attributions test allows any spendable unit present to pay, including a delayed grant only after its local admission. The original at 49 is the only possible payer along each of these three tickets. The same zero and three hold when 51 identifies the endpoints by its issues. No event needed a clock outside the observers’ records.
 
 The independent verifier builds the graph anew from compact words. A same-station span uses that observer's journal order. A step between stations must match a paid issue to its intake. Chaining these comparisons proves the two bounds, and trying every position of the target events relative to the clock ticks gives the same answer. The native reacquisition additionally compares every expanded entry at 0, including its foreign clock reports, and all ten page slots and both relayed marks on the three new receipts. [Causal certificates](witness.json) · [Native check](native.py)
+
+**Which observers have to compare books?** On this preparation 18 complete compact journals are necessary and sufficient to put Ada’s ticks between 72’s locally identified receipts. Nineteen also match the three issues at 51. Even with every other journal, omitting station 34 allows all ten possible nonnegative pairs whose sum is at most three. [Minimum panels and paid links](panel/README.md)
 
 ## A held whole-sphere reversal
 

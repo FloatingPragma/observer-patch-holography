@@ -216,6 +216,52 @@
           "value": "836"
         }
       ]
+    },
+    {
+      "label": "Follow three sources through the same two switches",
+      "substrate": "On a separate prepared Level 202 apparatus, set both forks before release. Follow the successive payments from each source through the first fork, a reunion and the second fork.",
+      "observer": "Witnesses 33363981 and 33363989 count the tasks their neighbours paid for",
+      "clock": "Each witness counts its receipts up to its own closing payment.",
+      "reading": "The first switch sends the unit through 33358338 or 33358348. The second selects which witness records one task. All three sources match the directly funded standard. Both witnesses read zero on a blank.",
+      "values": [
+        {
+          "label": "Matched legs per source flight",
+          "value": "21"
+        },
+        {
+          "label": "Unmarked flights",
+          "value": "96"
+        },
+        {
+          "label": "Additional flights with a source mark",
+          "value": "96"
+        },
+        {
+          "label": "Tasks before closure, by switch",
+          "value": "(1, 0) or (0, 1)"
+        }
+      ]
+    },
+    {
+      "label": "Change the surrounding reading at fixed turns",
+      "substrate": "Repeat each paid flight with both collector totals fixed. Change which bystanders pay the collectors. After the task windows close, probe the surrounding registers.",
+      "observer": "85 reporters and the same two task witnesses",
+      "clock": "Each reporter records its first fresh issue. The witnesses retain the receipts from before their closing payments.",
+      "reading": "At every switch pair the pooled probe readings can give zero, plus one or minus one modulo three. The same source still takes the same two turns and pays the same task when the bystanders change.",
+      "values": [
+        {
+          "label": "Pooled readings at each pair of turns",
+          "value": "0, +1, −1"
+        },
+        {
+          "label": "Switch, bystander and priority settings",
+          "value": "32"
+        },
+        {
+          "label": "Exposures including direct and blank controls",
+          "value": "320"
+        }
+      ]
     }
   ]
 }

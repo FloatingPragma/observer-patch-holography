@@ -17,6 +17,8 @@ The registered score is +1 for outlet 32, −1 for 36 and zero elsewhere. It app
 
 The all-donor follow-up tests every fixed scalar recalibration of these six outlets on the same two openings. Five actual comparisons force all scores equal even with a separate positive gain per donor. [Calibration theorem and held predictions](calibration/README.md)
 
+On a separate Level 202 apparatus the same free unit passed two independently adjustable junctions before paying one of two work witnesses. The 85-station meter distinguished three source values after the flight. Each value allowed the same two turns and the same paid work at fixed settings. A marked flight and a reversed junction each gave their own positive detector control. [Two turns and a work measurement](two_turns/README.md)
+
 [Replay the observer comparisons](https://ldc.floatingpragma.ai/?view=openwave&experiment=signed-source). Verify the cards against the actual books with `python3 -IBS cards.py`.
 
 Run `python3 -IBS check.py` to read the archived local books with standard Python. Run `python3 -B record.py` to reacquire all twelve native exposures with the candidate dependencies. The latter also verifies all eight previously exposed zero- and one-grant windows against their complete original station books.

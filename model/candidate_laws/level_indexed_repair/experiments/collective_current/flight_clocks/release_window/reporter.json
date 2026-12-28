@@ -1,0 +1,536 @@
+[
+  {
+    "gate": 3483,
+    "reportWhenPayer": 53,
+    "event": {
+      "readerEntry": 3872,
+      "readerCredit": 1935,
+      "payer": 53,
+      "thresholdAfterEntry": 3872,
+      "emitted": true
+    },
+    "returns": [
+      {
+        "issueEntry": 3484,
+        "receiptEntry": 3491,
+        "ticket": [
+          51,
+          2,
+          582
+        ],
+        "transmittedMask": 15,
+        "receivedMask": 15,
+        "marks": [
+          1953,
+          1933
+        ]
+      },
+      {
+        "issueEntry": 3490,
+        "receiptEntry": 3497,
+        "ticket": [
+          51,
+          2,
+          583
+        ],
+        "transmittedMask": 15,
+        "receivedMask": 15,
+        "marks": [
+          1953,
+          1933
+        ]
+      },
+      {
+        "issueEntry": 3496,
+        "receiptEntry": 3503,
+        "ticket": [
+          51,
+          2,
+          584
+        ],
+        "transmittedMask": 31,
+        "receivedMask": 31,
+        "marks": [
+          1956,
+          1934
+        ]
+      }
+    ],
+    "paidWordsChecked": 7793,
+    "firstReceivedTag": {
+      "0": {
+        "entry": 3925,
+        "ticket": [
+          3,
+          2,
+          658
+        ],
+        "word": 253,
+        "marks": [
+          1953,
+          1933
+        ],
+        "pages": [
+          274877906948,
+          292057776136,
+          304942678034,
+          0,
+          0,
+          433791700827,
+          0,
+          420906798405,
+          0,
+          0
+        ]
+      },
+      "51": {
+        "entry": 3491,
+        "ticket": [
+          72,
+          0,
+          585
+        ],
+        "word": 252,
+        "marks": [
+          1956,
+          1934
+        ],
+        "pages": [
+          287762808839,
+          287762808851,
+          274877907017,
+          0,
+          0,
+          433791700827,
+          0,
+          420906798405,
+          0,
+          0
+        ]
+      },
+      "72": {
+        "entry": 3499,
+        "ticket": [
+          103,
+          1,
+          558
+        ],
+        "word": 251,
+        "marks": [
+          1956,
+          1934
+        ],
+        "pages": [
+          287762808839,
+          287762808851,
+          274877907048,
+          0,
+          0,
+          433791700827,
+          0,
+          420906798405,
+          0,
+          0
+        ]
+      }
+    },
+    "paidWordDigest": "5099d6d222611b73d032e4a19c2f5044afccff3bdf4e18ca1016a4534974f673"
+  },
+  {
+    "gate": 3483,
+    "reportWhenPayer": 57,
+    "event": {
+      "readerEntry": 3872,
+      "readerCredit": 1935,
+      "payer": 53,
+      "thresholdAfterEntry": 3872,
+      "emitted": false
+    },
+    "returns": [
+      {
+        "issueEntry": 3484,
+        "receiptEntry": 3491,
+        "ticket": [
+          51,
+          2,
+          582
+        ],
+        "transmittedMask": 15,
+        "receivedMask": 15,
+        "marks": [
+          1953,
+          1933
+        ]
+      },
+      {
+        "issueEntry": 3490,
+        "receiptEntry": 3497,
+        "ticket": [
+          51,
+          2,
+          583
+        ],
+        "transmittedMask": 15,
+        "receivedMask": 15,
+        "marks": [
+          1953,
+          1933
+        ]
+      },
+      {
+        "issueEntry": 3496,
+        "receiptEntry": 3503,
+        "ticket": [
+          51,
+          2,
+          584
+        ],
+        "transmittedMask": 15,
+        "receivedMask": 15,
+        "marks": [
+          1956,
+          1934
+        ]
+      }
+    ],
+    "paidWordsChecked": 7793,
+    "firstReceivedTag": {
+      "0": null,
+      "51": null,
+      "72": null
+    },
+    "paidWordDigest": "9b65296d52767657714da837cebccf28650bb6088c55edb803d716e5d357922c"
+  },
+  {
+    "gate": 3483,
+    "reportWhenPayer": null,
+    "event": {
+      "readerEntry": 3872,
+      "readerCredit": 1935,
+      "payer": 53,
+      "thresholdAfterEntry": 3872,
+      "emitted": false
+    },
+    "returns": [
+      {
+        "issueEntry": 3484,
+        "receiptEntry": 3491,
+        "ticket": [
+          51,
+          2,
+          582
+        ],
+        "transmittedMask": 15,
+        "receivedMask": 15,
+        "marks": [
+          1953,
+          1933
+        ]
+      },
+      {
+        "issueEntry": 3490,
+        "receiptEntry": 3497,
+        "ticket": [
+          51,
+          2,
+          583
+        ],
+        "transmittedMask": 15,
+        "receivedMask": 15,
+        "marks": [
+          1953,
+          1933
+        ]
+      },
+      {
+        "issueEntry": 3496,
+        "receiptEntry": 3503,
+        "ticket": [
+          51,
+          2,
+          584
+        ],
+        "transmittedMask": 15,
+        "receivedMask": 15,
+        "marks": [
+          1956,
+          1934
+        ]
+      }
+    ],
+    "paidWordsChecked": 7793,
+    "firstReceivedTag": {
+      "0": null,
+      "51": null,
+      "72": null
+    },
+    "paidWordDigest": "9b65296d52767657714da837cebccf28650bb6088c55edb803d716e5d357922c"
+  },
+  {
+    "gate": "cleared",
+    "reportWhenPayer": 53,
+    "event": {
+      "readerEntry": 3872,
+      "readerCredit": 1935,
+      "payer": 57,
+      "thresholdAfterEntry": 3872,
+      "emitted": false
+    },
+    "returns": [
+      {
+        "issueEntry": 3484,
+        "receiptEntry": 3491,
+        "ticket": [
+          51,
+          2,
+          582
+        ],
+        "transmittedMask": 15,
+        "receivedMask": 15,
+        "marks": [
+          1953,
+          1933
+        ]
+      },
+      {
+        "issueEntry": 3490,
+        "receiptEntry": 3497,
+        "ticket": [
+          51,
+          2,
+          583
+        ],
+        "transmittedMask": 15,
+        "receivedMask": 15,
+        "marks": [
+          1953,
+          1933
+        ]
+      },
+      {
+        "issueEntry": 3496,
+        "receiptEntry": 3503,
+        "ticket": [
+          51,
+          2,
+          584
+        ],
+        "transmittedMask": 15,
+        "receivedMask": 15,
+        "marks": [
+          1956,
+          1934
+        ]
+      }
+    ],
+    "paidWordsChecked": 7793,
+    "firstReceivedTag": {
+      "0": null,
+      "51": null,
+      "72": null
+    },
+    "paidWordDigest": "d018076def3d93896d4889a1398b1a9fe71f10f6df74aa1c2694d52c9d5c1460"
+  },
+  {
+    "gate": "cleared",
+    "reportWhenPayer": 57,
+    "event": {
+      "readerEntry": 3872,
+      "readerCredit": 1935,
+      "payer": 57,
+      "thresholdAfterEntry": 3872,
+      "emitted": true
+    },
+    "returns": [
+      {
+        "issueEntry": 3484,
+        "receiptEntry": 3491,
+        "ticket": [
+          51,
+          2,
+          582
+        ],
+        "transmittedMask": 15,
+        "receivedMask": 15,
+        "marks": [
+          1953,
+          1933
+        ]
+      },
+      {
+        "issueEntry": 3490,
+        "receiptEntry": 3497,
+        "ticket": [
+          51,
+          2,
+          583
+        ],
+        "transmittedMask": 15,
+        "receivedMask": 15,
+        "marks": [
+          1953,
+          1933
+        ]
+      },
+      {
+        "issueEntry": 3496,
+        "receiptEntry": 3503,
+        "ticket": [
+          51,
+          2,
+          584
+        ],
+        "transmittedMask": 31,
+        "receivedMask": 31,
+        "marks": [
+          1956,
+          1934
+        ]
+      }
+    ],
+    "paidWordsChecked": 7793,
+    "firstReceivedTag": {
+      "0": {
+        "entry": 3925,
+        "ticket": [
+          3,
+          2,
+          658
+        ],
+        "word": 253,
+        "marks": [
+          1953,
+          1933
+        ],
+        "pages": [
+          274877906948,
+          292057776136,
+          304942678034,
+          0,
+          0,
+          433791700827,
+          0,
+          420906798405,
+          0,
+          0
+        ]
+      },
+      "51": {
+        "entry": 3491,
+        "ticket": [
+          72,
+          0,
+          585
+        ],
+        "word": 252,
+        "marks": [
+          1956,
+          1934
+        ],
+        "pages": [
+          287762808839,
+          287762808851,
+          274877907017,
+          0,
+          0,
+          433791700827,
+          0,
+          420906798405,
+          0,
+          0
+        ]
+      },
+      "72": {
+        "entry": 3499,
+        "ticket": [
+          103,
+          1,
+          558
+        ],
+        "word": 251,
+        "marks": [
+          1956,
+          1934
+        ],
+        "pages": [
+          287762808839,
+          287762808851,
+          274877907048,
+          0,
+          0,
+          433791700827,
+          0,
+          420906798405,
+          0,
+          0
+        ]
+      }
+    },
+    "paidWordDigest": "0a10c76043abf3104f467587b87e1ce8769b3b17e352513cecc679d9a712ee5f"
+  },
+  {
+    "gate": "cleared",
+    "reportWhenPayer": null,
+    "event": {
+      "readerEntry": 3872,
+      "readerCredit": 1935,
+      "payer": 57,
+      "thresholdAfterEntry": 3872,
+      "emitted": false
+    },
+    "returns": [
+      {
+        "issueEntry": 3484,
+        "receiptEntry": 3491,
+        "ticket": [
+          51,
+          2,
+          582
+        ],
+        "transmittedMask": 15,
+        "receivedMask": 15,
+        "marks": [
+          1953,
+          1933
+        ]
+      },
+      {
+        "issueEntry": 3490,
+        "receiptEntry": 3497,
+        "ticket": [
+          51,
+          2,
+          583
+        ],
+        "transmittedMask": 15,
+        "receivedMask": 15,
+        "marks": [
+          1953,
+          1933
+        ]
+      },
+      {
+        "issueEntry": 3496,
+        "receiptEntry": 3503,
+        "ticket": [
+          51,
+          2,
+          584
+        ],
+        "transmittedMask": 15,
+        "receivedMask": 15,
+        "marks": [
+          1956,
+          1934
+        ]
+      }
+    ],
+    "paidWordsChecked": 7793,
+    "firstReceivedTag": {
+      "0": null,
+      "51": null,
+      "72": null
+    },
+    "paidWordDigest": "d018076def3d93896d4889a1398b1a9fe71f10f6df74aa1c2694d52c9d5c1460"
+  }
+]
