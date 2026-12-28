@@ -1,0 +1,414 @@
+{
+  "law": "level_indexed_repair/0.1",
+  "placement": 1,
+  "handSeed": 1477,
+  "wholeLevel1": {
+    "readers": [
+      {
+        "owner": [
+          "0",
+          0
+        ],
+        "confirmedThrough": 577,
+        "directFirstThree": [
+          1,
+          4,
+          7
+        ],
+        "firstGapOtherThanThree": [
+          355,
+          357
+        ]
+      },
+      {
+        "owner": [
+          "3",
+          1
+        ],
+        "confirmedThrough": 579,
+        "directFirstThree": [
+          1,
+          4,
+          7
+        ],
+        "firstGapOtherThanThree": [
+          370,
+          374
+        ]
+      }
+    ],
+    "chainsByNumberOfContacts": {
+      "2": 105,
+      "3": 13,
+      "4": 20
+    }
+  },
+  "ada": [
+    {
+      "version": 1008,
+      "credit": 503,
+      "kind": "credit",
+      "peer": [
+        "3",
+        1
+      ],
+      "contact": [
+        [
+          "3",
+          1
+        ],
+        2,
+        170
+      ],
+      "mask": 31,
+      "surplusAfter": 1,
+      "latestForeign": 507
+    },
+    {
+      "version": 1009,
+      "credit": 504,
+      "kind": "credit",
+      "peer": [
+        "8",
+        1
+      ],
+      "contact": [
+        [
+          "8",
+          1
+        ],
+        0,
+        167
+      ],
+      "mask": 31,
+      "surplusAfter": 2,
+      "latestForeign": 507
+    },
+    {
+      "version": 1010,
+      "credit": 504,
+      "kind": "debit",
+      "peer": [
+        "8",
+        1
+      ],
+      "contact": [
+        [
+          "0",
+          0
+        ],
+        2,
+        169
+      ],
+      "mask": 31,
+      "surplusAfter": 1,
+      "latestForeign": null
+    },
+    {
+      "version": 1011,
+      "credit": 504,
+      "kind": "debit",
+      "peer": [
+        "4",
+        1
+      ],
+      "contact": [
+        [
+          "0",
+          0
+        ],
+        0,
+        169
+      ],
+      "mask": 31,
+      "surplusAfter": 0,
+      "latestForeign": null
+    },
+    {
+      "version": 1012,
+      "credit": 505,
+      "kind": "credit",
+      "peer": [
+        "4",
+        1
+      ],
+      "contact": [
+        [
+          "4",
+          1
+        ],
+        2,
+        168
+      ],
+      "mask": 31,
+      "surplusAfter": 1,
+      "latestForeign": 507
+    },
+    {
+      "version": 1013,
+      "credit": 505,
+      "kind": "debit",
+      "peer": [
+        "3",
+        1
+      ],
+      "contact": [
+        [
+          "0",
+          0
+        ],
+        1,
+        170
+      ],
+      "mask": 31,
+      "surplusAfter": 0,
+      "latestForeign": null
+    },
+    {
+      "version": 1014,
+      "credit": 506,
+      "kind": "credit",
+      "peer": [
+        "3",
+        1
+      ],
+      "contact": [
+        [
+          "3",
+          1
+        ],
+        2,
+        171
+      ],
+      "mask": 31,
+      "surplusAfter": 1,
+      "latestForeign": 510
+    },
+    {
+      "version": 1015,
+      "credit": 506,
+      "kind": "debit",
+      "peer": [
+        "8",
+        1
+      ],
+      "contact": [
+        [
+          "0",
+          0
+        ],
+        2,
+        170
+      ],
+      "mask": 31,
+      "surplusAfter": 0,
+      "latestForeign": null
+    }
+  ],
+  "bea": [
+    {
+      "version": 1022,
+      "credit": 510,
+      "kind": "credit",
+      "peer": [
+        "0",
+        0
+      ],
+      "contact": [
+        [
+          "0",
+          0
+        ],
+        1,
+        170
+      ],
+      "mask": 31,
+      "surplusAfter": 1,
+      "latestForeign": 505
+    },
+    {
+      "version": 1023,
+      "credit": 510,
+      "kind": "debit",
+      "peer": [
+        "0",
+        0
+      ],
+      "contact": [
+        [
+          "3",
+          1
+        ],
+        2,
+        171
+      ],
+      "mask": 31,
+      "surplusAfter": 0,
+      "latestForeign": null
+    }
+  ],
+  "mutedFifthWindow": [
+    {
+      "version": 1012,
+      "credit": 505,
+      "kind": "credit",
+      "peer": [
+        "4",
+        1
+      ],
+      "contact": [
+        [
+          "4",
+          1
+        ],
+        2,
+        168
+      ],
+      "mask": 15,
+      "surplusAfter": 1,
+      "latestForeign": 507
+    },
+    {
+      "version": 1013,
+      "credit": 505,
+      "kind": "debit",
+      "peer": [
+        "3",
+        1
+      ],
+      "contact": [
+        [
+          "0",
+          0
+        ],
+        1,
+        170
+      ],
+      "mask": 15,
+      "surplusAfter": 0,
+      "latestForeign": null
+    },
+    {
+      "version": 1014,
+      "credit": 506,
+      "kind": "credit",
+      "peer": [
+        "3",
+        1
+      ],
+      "contact": [
+        [
+          "3",
+          1
+        ],
+        2,
+        171
+      ],
+      "mask": 15,
+      "surplusAfter": 1,
+      "latestForeign": 510
+    },
+    {
+      "version": 1015,
+      "credit": 506,
+      "kind": "debit",
+      "peer": [
+        "8",
+        1
+      ],
+      "contact": [
+        [
+          "0",
+          0
+        ],
+        2,
+        170
+      ],
+      "mask": 15,
+      "surplusAfter": 0,
+      "latestForeign": null
+    }
+  ],
+  "level1TwoUnitGrant": {
+    "readers": [
+      {
+        "owner": [
+          "0",
+          0
+        ],
+        "confirmedThrough": 192,
+        "directFirstThree": [
+          1,
+          5,
+          7
+        ],
+        "firstGapOtherThanThree": [
+          1,
+          5
+        ]
+      },
+      {
+        "owner": [
+          "3",
+          1
+        ],
+        "confirmedThrough": 197,
+        "directFirstThree": [
+          1,
+          4,
+          7
+        ],
+        "firstGapOtherThanThree": [
+          7,
+          11
+        ]
+      }
+    ],
+    "chainsByNumberOfContacts": {
+      "2": 145,
+      "3": 7,
+      "4": 16
+    }
+  },
+  "wholeLevel4": {
+    "readers": [
+      {
+        "owner": [
+          "0",
+          0
+        ],
+        "confirmedThrough": 3427,
+        "directFirstThree": [
+          1,
+          4,
+          7
+        ],
+        "firstGapOtherThanThree": [
+          2434,
+          2439
+        ]
+      },
+      {
+        "owner": [
+          "3",
+          1
+        ],
+        "confirmedThrough": 3411,
+        "directFirstThree": [
+          1,
+          4,
+          7
+        ],
+        "firstGapOtherThanThree": [
+          2338,
+          2340
+        ]
+      }
+    ],
+    "chainsByNumberOfContacts": {
+      "2": 528,
+      "3": 70,
+      "4": 44
+    }
+  }
+}

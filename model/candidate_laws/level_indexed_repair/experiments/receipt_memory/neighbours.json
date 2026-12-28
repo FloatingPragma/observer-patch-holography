@@ -1,0 +1,399 @@
+{
+  "example": "Two adjacent observers on the complete 20-home sphere. Selected to illustrate complementary marks.",
+  "preparation": {
+    "level": 0,
+    "placement": 12,
+    "seed": 1477,
+    "stock": 4,
+    "priority": "ordinary"
+  },
+  "commands": [
+    "python3 -B run.py --level 0 --placement 12 --journal Ada",
+    "python3 -B run.py --level 0 --placement 12 --journal Bea"
+  ],
+  "note": "Append --mute-fifth for the control. Read the listed local versions. Source numbers denote set bits, starting at zero. Rebuild each list by adding the labels from incoming packets to the opening labels. Stocks are local to each event. Both histories match the independent scalar executor.",
+  "ordinary": {
+    "muteFifth": false,
+    "history": "a83ada8bff04e208cff622948dad709b4b398d8a52d51d49f0d095f0399387f4",
+    "payments": 3184,
+    "firstPayment": {
+      "Bea": {
+        "version": 5,
+        "localTick": 3,
+        "contact": [
+          [
+            "5",
+            1
+          ],
+          2,
+          1
+        ],
+        "kind": "debit",
+        "stockBefore": 6,
+        "stockAfter": 5,
+        "before": [
+          4
+        ],
+        "carried": [
+          4
+        ],
+        "after": [
+          4
+        ]
+      },
+      "Ada": {
+        "version": 6,
+        "localTick": 3,
+        "contact": [
+          [
+            "5",
+            1
+          ],
+          2,
+          1
+        ],
+        "kind": "credit",
+        "stockBefore": 3,
+        "stockAfter": 4,
+        "before": [
+          1
+        ],
+        "carried": [
+          4
+        ],
+        "after": [
+          1,
+          4
+        ],
+        "original": {
+          "sources": [
+            1,
+            4
+          ],
+          "writer": [
+            "0",
+            0
+          ],
+          "writerCredit": 3
+        }
+      }
+    },
+    "secondPayment": {
+      "Ada": {
+        "version": 7,
+        "localTick": 3,
+        "contact": [
+          [
+            "0",
+            0
+          ],
+          1,
+          2
+        ],
+        "kind": "debit",
+        "stockBefore": 4,
+        "stockAfter": 3,
+        "before": [
+          1,
+          4
+        ],
+        "carried": [
+          1,
+          4
+        ],
+        "after": [
+          1,
+          4
+        ]
+      },
+      "Bea": {
+        "version": 7,
+        "localTick": 4,
+        "contact": [
+          [
+            "0",
+            0
+          ],
+          1,
+          2
+        ],
+        "kind": "credit",
+        "stockBefore": 4,
+        "stockAfter": 5,
+        "before": [
+          4
+        ],
+        "carried": [
+          1,
+          4
+        ],
+        "after": [
+          1,
+          4
+        ],
+        "original": {
+          "sources": [
+            1,
+            4
+          ],
+          "writer": [
+            "5",
+            1
+          ],
+          "writerCredit": 4
+        }
+      }
+    },
+    "laterReturn": {
+      "Bea": {
+        "version": 11,
+        "localTick": 6,
+        "contact": [
+          [
+            "5",
+            1
+          ],
+          2,
+          2
+        ],
+        "kind": "debit",
+        "stockBefore": 6,
+        "stockAfter": 5,
+        "before": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "carried": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "after": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "Ada": {
+        "version": 12,
+        "localTick": 6,
+        "contact": [
+          [
+            "5",
+            1
+          ],
+          2,
+          2
+        ],
+        "kind": "credit",
+        "stockBefore": 3,
+        "stockAfter": 4,
+        "before": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "carried": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "after": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "acknowledged": [
+          {
+            "sources": [
+              1,
+              4
+            ],
+            "writer": [
+              "0",
+              0
+            ],
+            "writerCredit": 3,
+            "AdaAcknowledgementCredit": 6
+          }
+        ]
+      }
+    }
+  },
+  "control": {
+    "muteFifth": true,
+    "history": "3fd59e55666b4b13bcc0a29d52aa0d02d51dc35251d0ff5aeba7de830ed97663",
+    "payments": 3184,
+    "firstPayment": {
+      "Bea": {
+        "version": 5,
+        "localTick": 3,
+        "contact": [
+          [
+            "5",
+            1
+          ],
+          2,
+          1
+        ],
+        "kind": "debit",
+        "stockBefore": 6,
+        "stockAfter": 5,
+        "before": [],
+        "carried": [],
+        "after": []
+      },
+      "Ada": {
+        "version": 6,
+        "localTick": 3,
+        "contact": [
+          [
+            "5",
+            1
+          ],
+          2,
+          1
+        ],
+        "kind": "credit",
+        "stockBefore": 3,
+        "stockAfter": 4,
+        "before": [
+          1
+        ],
+        "carried": [],
+        "after": [
+          1
+        ]
+      }
+    },
+    "secondPayment": {
+      "Ada": {
+        "version": 7,
+        "localTick": 3,
+        "contact": [
+          [
+            "0",
+            0
+          ],
+          1,
+          2
+        ],
+        "kind": "debit",
+        "stockBefore": 4,
+        "stockAfter": 3,
+        "before": [
+          1
+        ],
+        "carried": [
+          1
+        ],
+        "after": [
+          1
+        ]
+      },
+      "Bea": {
+        "version": 7,
+        "localTick": 4,
+        "contact": [
+          [
+            "0",
+            0
+          ],
+          1,
+          2
+        ],
+        "kind": "credit",
+        "stockBefore": 4,
+        "stockAfter": 5,
+        "before": [],
+        "carried": [
+          1
+        ],
+        "after": [
+          1
+        ]
+      }
+    },
+    "laterReturn": {
+      "Bea": {
+        "version": 11,
+        "localTick": 6,
+        "contact": [
+          [
+            "5",
+            1
+          ],
+          2,
+          2
+        ],
+        "kind": "debit",
+        "stockBefore": 6,
+        "stockAfter": 5,
+        "before": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "carried": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "after": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "Ada": {
+        "version": 12,
+        "localTick": 6,
+        "contact": [
+          [
+            "5",
+            1
+          ],
+          2,
+          2
+        ],
+        "kind": "credit",
+        "stockBefore": 3,
+        "stockAfter": 4,
+        "before": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "carried": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "after": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+# What would have to take up the momentum when a free packet turns?
+
+At station 3 on a whole Level 0 sphere, two equal-budget preparations gave the same seven issues on the same doors and the same final balance. On its own credit **97**, the station received from **6** in one experiment and **12** in the other. The independently funded probe that followed took exactly the same **46 transfers**. A recoil assigned only to the stopped mechanical response misses a real difference of incident direction. The station's journal keeps that difference. On a second opening Ada and Bea each decoded **15 distinct directional accounts** from actual payments sent after the apparatus had returned to one common mechanical configuration. [Exchange records](exchange.json) · [All 81 held messages](announcement.json)
+
+## How to read the comparison
+
+**2a, 2b · Preparation and observers.** Start with four units per working register and run the released v0.1 engine to quiescence. On seed 1879, fund one unit at a time and allow ordinary service to finish each flight. With one movable surplus, the next working receipt uniquely funds its next issue. The archived words match every working payment at its two endpoints. A receipt advances only its owner's clock. A collector has no measured bearing or receiving clock in this experiment. The earlier four-terminal experiment supplied a chart of working stations from their paid responses. The assumed straight guides, interpretation as momentum and physical scale are separate from the measured directions. [Native rule](../../RULE.md) · [Independent chart calibration](chart.json) · [Frozen comparison](PLAN.md)
+
+Suppose an incoming or outgoing isolated packet on a given guide has a fixed momentum magnitude and takes that guide's direction in the settled detector's rest frame. Opposite traversals carry opposite momentum. Suppose also that local momentum is conserved, all other recoil is a function of the stopped balances and paying directions, and there is no additional traction on an unfunded gate. This is a definite physical account. In particular, equal starting and ending mechanical responses require zero change of the assigned mechanical recoil. Observers’ clocks, stored arrival words, stresses outside this meter and a detector independently sensitive to inertia can all supply additional information.
+
+## Calibrate on one exposure and change the source
+
+Send one unit from each of the six boundary stations. In both source orders every interior station received and issued exactly once on each of its three sides. Its subsequent mechanical response returned to the starting one. If its outward unit chord vectors are $n_i$ and its three positive guide momenta are $p_i$, closure would require $\sum_i p_i n_i=0$. Of 32 interior stations, three have three independent chords in this chart and cannot meet this condition. The other 29 give a unique positive ratio. None of those ratios has equal magnitudes on all three guides. These are constraints conditional on a recoil model. [Calibrated ratios and both source controls](results.json)
+
+Now send 162 isolated grants from station 0 using the previously measured hand-return dose. Repeat from station 1. Both preparations restore every working balance and paying direction. Among the 29 calibrated stations, the source-0 trial requires a nonzero impulse at **25** and the source-1 trial at **26**. The directly funded stations require an external input term. All the nonzero cases counted here occur at unfunded stations.
+
+| What station 3 reads | Boundary scan | Source 0 | Source 1 |
+| --- | ---: | ---: | ---: |
+| Issues to 6, 12, 0 | 1, 1, 1 | 86, 86, 86 | 49, 49, 49 |
+| Receipts from 6, 12, 0 | 1, 1, 1 | 59, 59, 140 | 49, 49, 49 |
+| Receipt clock at beginning and end | 96 → 99 | 96 → 354 | 96 → 243 |
+| Required impulse magnitude in units of $p_6$ | 0 | 162.637708–162.637709 | 0 |
+
+The three ratios are $1$, $1.008125$–$1.008126$ and $2.007872$–$2.007873$. Each traversed side contributes its outgoing momentum minus its incoming momentum. Its coefficient is therefore the **sum** of issue and receipt counts on that side. In the source-0 trial the coefficients are 145, 145 and 226. Subtracting 145 copies of the calibrated zero leaves 81 outward momentum vectors on guide 0. The station needs the opposite impulse if local balance holds. A later probe from 3 followed the same 54 transfers through collection after every closed exposure. As a sensitivity control, one preliminary grant at each possible source changed the later route in all 38 cases and its first payee in 19. The clocks carried by some of these otherwise identical routes distinguish their earlier histories. [Signed books, actual probes and intervals](books.json.gz)
+
+## A result independent of the chart
+
+Two small source menus exchange a single incoming direction at a detector. Write $L=3I-M$ for the grounded working contact Laplacian. For each station $u$ with three working neighbours, choose two of them, $v,w$. The grants in the two arms differ by $L(e_v-e_w)$ and neither arm funds $u$. Both start on the same settled opening. The actual closed books verify equal final working holdings and directions. Starting at $u$, the same follow-up probe takes the same complete route in each pair. There are **96 comparisons at 32 gates**, covering 33,868 identified science transfers. Seventy-two pairs have equal total funding, including all three pairs at 20 gates. The other 24 have different totals reaching the external collector. [Protocol and menus](EXCHANGE.md) · [Receipts and later probes](exchange-books.json.gz)
+
+There is an exact implication from the measured closing condition. At each working site, equal initial and final directions across the arms mean that the issue counts on its three sides differ by the same integer $k_i$. Conservation at each working site gives $Lk=L(e_v-e_w)$. Every component reaches a collector, so $L$ is invertible and $k=e_v-e_w$. The gate's issues agree on every side. It received once more from $v$ and once less from $w$.
+
+Let $P_v,P_w$ be any fixed outward momentum vectors, without supplying a chart. Equal recoil in the two arms and inward/outward reciprocity require $P_v=P_w$. The three comparisons at a gate force its three vectors to coincide. The uniform exposure independently requires twice their sum to vanish. Thus **this closed, mechanical recoil account permits only zero guide momentum**. The equal-budget subset alone proves this at 20 gates. The implication does not require an energy anchor. A scalar rest energy, which is unchanged on reversing direction, is outside this test.
+
+For a future independent recoil meter, a useful pair at station 3 exchanges arrivals from 12 and 0. The calibrated chart gives the magnitude of the difference between the two recoil vectors as $\sqrt{288165847/31681399}\,p_6$, about **3.016 $p_6$**. The subsequent probe takes 24 transfers in both preparations. This specifies a resolvable target once some other instrument has calibrated $p_6$.
+
+## How much of the reaction can the observers record?
+
+On fresh seed 1901, three equal-budget menus, each containing seven remote grants, return the working bank to the same response as one another. Each menu has the form $b+Le_v$ for one of station 3's neighbours. Run four menus in succession. A change from one choice to another adds one receipt on one side and removes one on another, even if the gate sees none of the source settings. Compare its three enrolled receipt totals with the four-first-menu calibration and add the known calibration multiplicities. Both the gate and the three confirming senders then recover which *counts* of the menus occurred. The order within each count class is outside this decoder. [Protocol and exact count formula](ACCUMULATION.md)
+
+All **81** possible four-menu words were fully settled. The count reader recovered all **15** multiplicities. For example, the three receipt totals were (15, 10, 12) or (11, 14, 12). Station 3 first distinguished these trials on credit 101 and ended both at 132. All 81 had identical final holdings and paying directions and the same subsequent 68-transfer probe. More generally $m$ menus on the recurrent bank yield $(m+1)(m+2)/2$ possible count triples. The grant operations act as commuting permutations on the retained directions, with three grants at a site equivalent there to one per working neighbour. The three menus therefore have the same action on that bank. Local balance fixes their receipt differences as above. When the three proposed momentum vectors are affinely independent, distinct triples at fixed $m$ require distinct vector impulses. The actual journals can store these distinctions. [Native records and independent endpoint checks](accumulation.json) · [Finite settlement proof](../../../../../Lean/ObserverPatchHolography/PayRule/Settlement.lean)
+
+**A second measurement at Ada and Bea.** Station 3 used only its own three counts to choose a four-bit announcement. Each bit spent nine additional grants at 3, either successively or as one burst. Native service made the payments. The commissioning runs established the local message frames before testing the 81 choices. Both readers decoded all 15 values from their own books. For the first example Ada read credits 133–189 and Bea 124–164. Flipping the last transmitted bit on that same preparation made both readers reject the code. The reporting device supplies 36 fresh units and an enrolled start. It establishes that the stored directional difference can control a later physical instrument. The energy for its announcement comes from the named reserve. [Calibration, failed smaller budgets and clocks](announcement.json) · [Paid message books](announcement-books.json.gz)
+
+**Implication for OpenWave.** OW-04 gains a tracked transport and direction comparison. OW-02 and OW-30 still need an independent recoil or phase measurement of that same released excitation. For OW-20 and the stress-energy premise of OW-26, an instrument can now be challenged on two preparations with equal stopped mechanics and a specified difference in required vector reaction. The size above follows from the trial momentum account. The experiment measures the directional history and its later readout; independently calibrated momentum, deposited rest energy and gravitational coupling remain open.
+
+## Repeating the comparison on the Level 202 flight instrument
+
+After both the original and the reference signal from grant 15 were collected, station 19 underwent the three independent direction swaps on the very same settled bank. In the 34-versus-8 comparison its first receipt differed by just the sender, on local credit 1945. Its other fifteen entries agreed. A fresh probe then made the same 734 payments in either arm. A change of preparation at 19 itself changed the first payee and the route of a positive-control probe. Together with a simultaneous boundary scan, the six registered arms exclude nonzero fixed reciprocal door momenta carried solely by stopped mechanical recoil at this station under local balance and no guide traction. The original particle's recoil during flight remains unmeasured. [Complete native follow-up and the two controls](../../observer_trials/README.md)
+
+Reproduce the whole Level 0 comparisons from this directory. The four acquisitions run the C service from the specified cold openings. An auxiliary terminal-count calculation sizes journals; every scientific issue and receipt comes from the actual service.
+
+```sh
+python3 -B acquire.py
+python3 -I -S -B read.py
+python3 -B exchange.py
+python3 -B accumulate.py
+python3 -B announce.py
+```

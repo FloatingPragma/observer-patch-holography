@@ -1,0 +1,350 @@
+[
+  {
+    "level": 1,
+    "mute": false,
+    "paid": 77492,
+    "history": "0bbd0a12e356702b140516fdab211fbdaa819a04e49470f061b447adc34cecdf",
+    "comparison": {
+      "adaSeal": {
+        "owner": [
+          "0",
+          0
+        ],
+        "version": 16,
+        "credit": 7,
+        "kind": "credit",
+        "peer": [
+          "3",
+          1
+        ],
+        "contact": [
+          [
+            "3",
+            1
+          ],
+          2,
+          3
+        ],
+        "before": 16,
+        "packet": 17,
+        "after": 17
+      },
+      "beaSeal": {
+        "owner": [
+          "3",
+          1
+        ],
+        "version": 15,
+        "credit": 9,
+        "kind": "credit",
+        "peer": [
+          "2",
+          0
+        ],
+        "contact": [
+          [
+            "2",
+            0
+          ],
+          1,
+          3
+        ],
+        "before": 16,
+        "packet": 17,
+        "after": 17
+      },
+      "offer": {
+        "owner": [
+          "0",
+          0
+        ],
+        "version": 19,
+        "credit": 9,
+        "kind": "debit",
+        "peer": [
+          "3",
+          1
+        ],
+        "contact": [
+          [
+            "0",
+            0
+          ],
+          1,
+          4
+        ],
+        "before": 19,
+        "packet": 19,
+        "after": 19
+      },
+      "delivery": {
+        "owner": [
+          "3",
+          1
+        ],
+        "version": 19,
+        "credit": 10,
+        "kind": "credit",
+        "peer": [
+          "0",
+          0
+        ],
+        "contact": [
+          [
+            "0",
+            0
+          ],
+          1,
+          4
+        ],
+        "before": 17,
+        "packet": 19,
+        "after": 19
+      },
+      "echo": {
+        "owner": [
+          "3",
+          1
+        ],
+        "version": 24,
+        "credit": 12,
+        "kind": "debit",
+        "peer": [
+          "0",
+          0
+        ],
+        "contact": [
+          [
+            "3",
+            1
+          ],
+          2,
+          4
+        ],
+        "before": 23,
+        "packet": 23,
+        "after": 23
+      },
+      "confirmation": {
+        "owner": [
+          "0",
+          0
+        ],
+        "version": 22,
+        "credit": 10,
+        "kind": "credit",
+        "peer": [
+          "3",
+          1
+        ],
+        "contact": [
+          [
+            "3",
+            1
+          ],
+          2,
+          4
+        ],
+        "before": 19,
+        "packet": 23,
+        "after": 23
+      }
+    },
+    "checkedAgainst": [
+      {
+        "sources": [
+          0,
+          4
+        ],
+        "writer": [
+          "0",
+          0
+        ],
+        "writerCredit": 7,
+        "AdaAcknowledgementCredit": 10
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "mute": true,
+    "paid": 77492,
+    "history": "5fc21ac10682c17881863712002bfdcdbf478f1620a7c28935f5e3715d23c11d",
+    "comparison": null,
+    "checkedAgainst": []
+  },
+  {
+    "level": 202,
+    "mute": false,
+    "paid": 6643230,
+    "history": "56171ebac86e7a99bd7ad1d63d3214215b310cddb545c73f982a0af6a6a02d3a",
+    "comparison": {
+      "adaSeal": {
+        "owner": [
+          "0",
+          0
+        ],
+        "version": 124,
+        "credit": 61,
+        "kind": "credit",
+        "peer": [
+          "41315998049390537434494706752048189989275292685267576205290549704650361952269459114074325652482205302974450751563959894016",
+          1
+        ],
+        "contact": [
+          [
+            "41315998049390537434494706752048189989275292685267576205290549704650361952269459114074325652482205302974450751563959894016",
+            1
+          ],
+          2,
+          21
+        ],
+        "before": 1,
+        "packet": 17,
+        "after": 17
+      },
+      "beaSeal": {
+        "owner": [
+          "3",
+          1
+        ],
+        "version": 127,
+        "credit": 64,
+        "kind": "credit",
+        "peer": [
+          "0",
+          0
+        ],
+        "contact": [
+          [
+            "0",
+            0
+          ],
+          1,
+          22
+        ],
+        "before": 1,
+        "packet": 17,
+        "after": 17
+      },
+      "offer": {
+        "owner": [
+          "0",
+          0
+        ],
+        "version": 127,
+        "credit": 63,
+        "kind": "debit",
+        "peer": [
+          "3",
+          1
+        ],
+        "contact": [
+          [
+            "0",
+            0
+          ],
+          1,
+          22
+        ],
+        "before": 17,
+        "packet": 17,
+        "after": 17
+      },
+      "delivery": {
+        "owner": [
+          "3",
+          1
+        ],
+        "version": 127,
+        "credit": 64,
+        "kind": "credit",
+        "peer": [
+          "0",
+          0
+        ],
+        "contact": [
+          [
+            "0",
+            0
+          ],
+          1,
+          22
+        ],
+        "before": 1,
+        "packet": 17,
+        "after": 17
+      },
+      "echo": {
+        "owner": [
+          "3",
+          1
+        ],
+        "version": 130,
+        "credit": 66,
+        "kind": "debit",
+        "peer": [
+          "0",
+          0
+        ],
+        "contact": [
+          [
+            "3",
+            1
+          ],
+          2,
+          22
+        ],
+        "before": 19,
+        "packet": 19,
+        "after": 19
+      },
+      "confirmation": {
+        "owner": [
+          "0",
+          0
+        ],
+        "version": 131,
+        "credit": 65,
+        "kind": "credit",
+        "peer": [
+          "3",
+          1
+        ],
+        "contact": [
+          [
+            "3",
+            1
+          ],
+          2,
+          22
+        ],
+        "before": 19,
+        "packet": 19,
+        "after": 19
+      }
+    },
+    "checkedAgainst": [
+      {
+        "sources": [
+          0,
+          4
+        ],
+        "writer": [
+          "0",
+          0
+        ],
+        "writerCredit": 61,
+        "AdaAcknowledgementCredit": 65
+      }
+    ]
+  },
+  {
+    "level": 202,
+    "mute": true,
+    "paid": 6643230,
+    "history": "20f49d997d0fb609e2e3d8e41b62bca01b5a4d998574234615f443ee9678689a",
+    "comparison": null,
+    "checkedAgainst": []
+  }
+]

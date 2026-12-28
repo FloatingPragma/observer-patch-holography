@@ -1,0 +1,802 @@
+{
+  "frames": [
+    {
+      "level": 4,
+      "arm": "fillable",
+      "initialBeaDoor": 0,
+      "earlierDonorGrants": 9,
+      "AdaCredit": 1,
+      "peerCredit": 4,
+      "firstDoorOnFrame": 0,
+      "enrolledDoor": 2,
+      "inferredDebits": 3,
+      "reading": 1,
+      "BeaFirstIssueCredit": 2,
+      "localBooks": {
+        "Ada": [
+          3
+        ],
+        "Bea": [
+          4,
+          4,
+          0,
+          4,
+          1,
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "level": 4,
+      "arm": "fillable",
+      "initialBeaDoor": 1,
+      "earlierDonorGrants": 7,
+      "AdaCredit": 1,
+      "peerCredit": 3,
+      "firstDoorOnFrame": 1,
+      "enrolledDoor": 2,
+      "inferredDebits": 2,
+      "reading": 1,
+      "BeaFirstIssueCredit": 2,
+      "localBooks": {
+        "Ada": [
+          3
+        ],
+        "Bea": [
+          4,
+          4,
+          1,
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "level": 4,
+      "arm": "fillable",
+      "initialBeaDoor": 2,
+      "earlierDonorGrants": 4,
+      "AdaCredit": 1,
+      "peerCredit": 2,
+      "firstDoorOnFrame": 2,
+      "enrolledDoor": 2,
+      "inferredDebits": 1,
+      "reading": 1,
+      "BeaFirstIssueCredit": 2,
+      "localBooks": {
+        "Ada": [
+          3
+        ],
+        "Bea": [
+          4,
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "level": 4,
+      "arm": "alreadyFull",
+      "initialBeaDoor": 0,
+      "earlierDonorGrants": 6,
+      "AdaCredit": 1,
+      "peerCredit": 3,
+      "firstDoorOnFrame": 0,
+      "enrolledDoor": 2,
+      "inferredDebits": 3,
+      "reading": 0,
+      "BeaFirstIssueCredit": 1,
+      "localBooks": {
+        "Ada": [
+          3
+        ],
+        "Bea": [
+          4,
+          0,
+          4,
+          1,
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "level": 4,
+      "arm": "alreadyFull",
+      "initialBeaDoor": 1,
+      "earlierDonorGrants": 4,
+      "AdaCredit": 1,
+      "peerCredit": 2,
+      "firstDoorOnFrame": 1,
+      "enrolledDoor": 2,
+      "inferredDebits": 2,
+      "reading": 0,
+      "BeaFirstIssueCredit": 1,
+      "localBooks": {
+        "Ada": [
+          3
+        ],
+        "Bea": [
+          4,
+          1,
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "level": 4,
+      "arm": "alreadyFull",
+      "initialBeaDoor": 2,
+      "earlierDonorGrants": 1,
+      "AdaCredit": 1,
+      "peerCredit": 1,
+      "firstDoorOnFrame": 2,
+      "enrolledDoor": 2,
+      "inferredDebits": 1,
+      "reading": 0,
+      "BeaFirstIssueCredit": 1,
+      "localBooks": {
+        "Ada": [
+          3
+        ],
+        "Bea": [
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "level": 202,
+      "arm": "fillable",
+      "initialBeaDoor": 0,
+      "earlierDonorGrants": 9,
+      "AdaCredit": 1,
+      "peerCredit": 4,
+      "firstDoorOnFrame": 0,
+      "enrolledDoor": 2,
+      "inferredDebits": 3,
+      "reading": 1,
+      "BeaFirstIssueCredit": 2,
+      "localBooks": {
+        "Ada": [
+          4
+        ],
+        "Bea": [
+          4,
+          4,
+          0,
+          4,
+          1,
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "level": 202,
+      "arm": "fillable",
+      "initialBeaDoor": 1,
+      "earlierDonorGrants": 7,
+      "AdaCredit": 1,
+      "peerCredit": 3,
+      "firstDoorOnFrame": 1,
+      "enrolledDoor": 2,
+      "inferredDebits": 2,
+      "reading": 1,
+      "BeaFirstIssueCredit": 2,
+      "localBooks": {
+        "Ada": [
+          4
+        ],
+        "Bea": [
+          4,
+          4,
+          1,
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "level": 202,
+      "arm": "fillable",
+      "initialBeaDoor": 2,
+      "earlierDonorGrants": 4,
+      "AdaCredit": 1,
+      "peerCredit": 2,
+      "firstDoorOnFrame": 2,
+      "enrolledDoor": 2,
+      "inferredDebits": 1,
+      "reading": 1,
+      "BeaFirstIssueCredit": 2,
+      "localBooks": {
+        "Ada": [
+          4
+        ],
+        "Bea": [
+          4,
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "level": 202,
+      "arm": "alreadyFull",
+      "initialBeaDoor": 0,
+      "earlierDonorGrants": 6,
+      "AdaCredit": 1,
+      "peerCredit": 3,
+      "firstDoorOnFrame": 0,
+      "enrolledDoor": 2,
+      "inferredDebits": 3,
+      "reading": 0,
+      "BeaFirstIssueCredit": 1,
+      "localBooks": {
+        "Ada": [
+          4
+        ],
+        "Bea": [
+          4,
+          0,
+          4,
+          1,
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "level": 202,
+      "arm": "alreadyFull",
+      "initialBeaDoor": 1,
+      "earlierDonorGrants": 4,
+      "AdaCredit": 1,
+      "peerCredit": 2,
+      "firstDoorOnFrame": 1,
+      "enrolledDoor": 2,
+      "inferredDebits": 2,
+      "reading": 0,
+      "BeaFirstIssueCredit": 1,
+      "localBooks": {
+        "Ada": [
+          4
+        ],
+        "Bea": [
+          4,
+          1,
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "level": 202,
+      "arm": "alreadyFull",
+      "initialBeaDoor": 2,
+      "earlierDonorGrants": 1,
+      "AdaCredit": 1,
+      "peerCredit": 1,
+      "firstDoorOnFrame": 2,
+      "enrolledDoor": 2,
+      "inferredDebits": 1,
+      "reading": 0,
+      "BeaFirstIssueCredit": 1,
+      "localBooks": {
+        "Ada": [
+          4
+        ],
+        "Bea": [
+          4,
+          2
+        ]
+      }
+    }
+  ],
+  "exposures": [
+    {
+      "level": 4,
+      "arm": "fillable",
+      "mode": "coupled",
+      "priorInput": 1,
+      "inferredInput": 1,
+      "AdaKnewAt": 1,
+      "BeaKnewAt": 2,
+      "samplesPerReader": 131072,
+      "Ada": {
+        "first": 17,
+        "last": 393230,
+        "sha256": "a14dfa21fdd6fcbb7db841cbdab07e8a874f06c0edc61543ac8b6c83cd59be96"
+      },
+      "Bea": {
+        "first": 41,
+        "last": 917540,
+        "sha256": "9bb95d3a5e911ec54a59e97acf726223dad8c285ee7966fc2c25be0b31dbd238"
+      },
+      "oppositeCouplingMisses": 131068
+    },
+    {
+      "level": 4,
+      "arm": "fillable",
+      "mode": "crossed",
+      "priorInput": 1,
+      "inferredInput": 1,
+      "AdaKnewAt": 1,
+      "BeaKnewAt": 2,
+      "samplesPerReader": 131072,
+      "Ada": {
+        "first": 17,
+        "last": 393230,
+        "sha256": "0fd0112a6bf2278a7e475228947f24e645b02821976ef87c08feeacc59cff6ba"
+      },
+      "Bea": {
+        "first": 41,
+        "last": 917540,
+        "sha256": "71af88f0d4c64e03a23ea1cd022fbbb4f292bf13786d456a8f8510619989cfd7"
+      },
+      "oppositeCouplingMisses": 131068
+    },
+    {
+      "level": 4,
+      "arm": "alreadyFull",
+      "mode": "coupled",
+      "priorInput": 0,
+      "inferredInput": 0,
+      "AdaKnewAt": 1,
+      "BeaKnewAt": 1,
+      "samplesPerReader": 131072,
+      "Ada": {
+        "first": 17,
+        "last": 393230,
+        "sha256": "0fd0112a6bf2278a7e475228947f24e645b02821976ef87c08feeacc59cff6ba"
+      },
+      "Bea": {
+        "first": 40,
+        "last": 917539,
+        "sha256": "71af88f0d4c64e03a23ea1cd022fbbb4f292bf13786d456a8f8510619989cfd7"
+      },
+      "oppositeCouplingMisses": 131068
+    },
+    {
+      "level": 4,
+      "arm": "alreadyFull",
+      "mode": "crossed",
+      "priorInput": 0,
+      "inferredInput": 0,
+      "AdaKnewAt": 1,
+      "BeaKnewAt": 1,
+      "samplesPerReader": 131072,
+      "Ada": {
+        "first": 17,
+        "last": 393230,
+        "sha256": "a14dfa21fdd6fcbb7db841cbdab07e8a874f06c0edc61543ac8b6c83cd59be96"
+      },
+      "Bea": {
+        "first": 40,
+        "last": 917539,
+        "sha256": "9bb95d3a5e911ec54a59e97acf726223dad8c285ee7966fc2c25be0b31dbd238"
+      },
+      "oppositeCouplingMisses": 131068
+    },
+    {
+      "level": 202,
+      "arm": "fillable",
+      "mode": "coupled",
+      "priorInput": 1,
+      "inferredInput": 1,
+      "AdaKnewAt": 1,
+      "BeaKnewAt": 2,
+      "samplesPerReader": 131072,
+      "Ada": {
+        "first": 17,
+        "last": 393230,
+        "sha256": "a14dfa21fdd6fcbb7db841cbdab07e8a874f06c0edc61543ac8b6c83cd59be96"
+      },
+      "Bea": {
+        "first": 41,
+        "last": 917540,
+        "sha256": "9bb95d3a5e911ec54a59e97acf726223dad8c285ee7966fc2c25be0b31dbd238"
+      },
+      "oppositeCouplingMisses": 131068
+    },
+    {
+      "level": 202,
+      "arm": "fillable",
+      "mode": "crossed",
+      "priorInput": 1,
+      "inferredInput": 1,
+      "AdaKnewAt": 1,
+      "BeaKnewAt": 2,
+      "samplesPerReader": 131072,
+      "Ada": {
+        "first": 17,
+        "last": 393230,
+        "sha256": "0fd0112a6bf2278a7e475228947f24e645b02821976ef87c08feeacc59cff6ba"
+      },
+      "Bea": {
+        "first": 41,
+        "last": 917540,
+        "sha256": "71af88f0d4c64e03a23ea1cd022fbbb4f292bf13786d456a8f8510619989cfd7"
+      },
+      "oppositeCouplingMisses": 131068
+    },
+    {
+      "level": 202,
+      "arm": "alreadyFull",
+      "mode": "coupled",
+      "priorInput": 0,
+      "inferredInput": 0,
+      "AdaKnewAt": 1,
+      "BeaKnewAt": 1,
+      "samplesPerReader": 131072,
+      "Ada": {
+        "first": 17,
+        "last": 393230,
+        "sha256": "0fd0112a6bf2278a7e475228947f24e645b02821976ef87c08feeacc59cff6ba"
+      },
+      "Bea": {
+        "first": 40,
+        "last": 917539,
+        "sha256": "71af88f0d4c64e03a23ea1cd022fbbb4f292bf13786d456a8f8510619989cfd7"
+      },
+      "oppositeCouplingMisses": 131068
+    },
+    {
+      "level": 202,
+      "arm": "alreadyFull",
+      "mode": "crossed",
+      "priorInput": 0,
+      "inferredInput": 0,
+      "AdaKnewAt": 1,
+      "BeaKnewAt": 1,
+      "samplesPerReader": 131072,
+      "Ada": {
+        "first": 17,
+        "last": 393230,
+        "sha256": "a14dfa21fdd6fcbb7db841cbdab07e8a874f06c0edc61543ac8b6c83cd59be96"
+      },
+      "Bea": {
+        "first": 40,
+        "last": 917539,
+        "sha256": "9bb95d3a5e911ec54a59e97acf726223dad8c285ee7966fc2c25be0b31dbd238"
+      },
+      "oppositeCouplingMisses": 131068
+    }
+  ],
+  "hiddenGrantControl": [
+    {
+      "level": 4,
+      "initialBeaDoor": 0,
+      "hiddenGrantInitialStock": 0,
+      "ordinaryInitialStock": 1,
+      "netRetention": [
+        1,
+        0
+      ],
+      "identicalFrame": {
+        "earlierDonorGrants": 6,
+        "AdaCredit": 1,
+        "peerCredit": 3,
+        "firstDoorOnFrame": 0,
+        "enrolledDoor": 2,
+        "inferredDebits": 3,
+        "reading": 0,
+        "BeaFirstIssueCredit": 1,
+        "localBooks": {
+          "Ada": [
+            3
+          ],
+          "Bea": [
+            4,
+            0,
+            4,
+            1,
+            4,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "level": 4,
+      "initialBeaDoor": 1,
+      "hiddenGrantInitialStock": 0,
+      "ordinaryInitialStock": 1,
+      "netRetention": [
+        1,
+        0
+      ],
+      "identicalFrame": {
+        "earlierDonorGrants": 4,
+        "AdaCredit": 1,
+        "peerCredit": 2,
+        "firstDoorOnFrame": 1,
+        "enrolledDoor": 2,
+        "inferredDebits": 2,
+        "reading": 0,
+        "BeaFirstIssueCredit": 1,
+        "localBooks": {
+          "Ada": [
+            3
+          ],
+          "Bea": [
+            4,
+            1,
+            4,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "level": 4,
+      "initialBeaDoor": 2,
+      "hiddenGrantInitialStock": 0,
+      "ordinaryInitialStock": 1,
+      "netRetention": [
+        1,
+        0
+      ],
+      "identicalFrame": {
+        "earlierDonorGrants": 1,
+        "AdaCredit": 1,
+        "peerCredit": 1,
+        "firstDoorOnFrame": 2,
+        "enrolledDoor": 2,
+        "inferredDebits": 1,
+        "reading": 0,
+        "BeaFirstIssueCredit": 1,
+        "localBooks": {
+          "Ada": [
+            3
+          ],
+          "Bea": [
+            4,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "level": 202,
+      "initialBeaDoor": 0,
+      "hiddenGrantInitialStock": 0,
+      "ordinaryInitialStock": 1,
+      "netRetention": [
+        1,
+        0
+      ],
+      "identicalFrame": {
+        "earlierDonorGrants": 6,
+        "AdaCredit": 1,
+        "peerCredit": 3,
+        "firstDoorOnFrame": 0,
+        "enrolledDoor": 2,
+        "inferredDebits": 3,
+        "reading": 0,
+        "BeaFirstIssueCredit": 1,
+        "localBooks": {
+          "Ada": [
+            4
+          ],
+          "Bea": [
+            4,
+            0,
+            4,
+            1,
+            4,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "level": 202,
+      "initialBeaDoor": 1,
+      "hiddenGrantInitialStock": 0,
+      "ordinaryInitialStock": 1,
+      "netRetention": [
+        1,
+        0
+      ],
+      "identicalFrame": {
+        "earlierDonorGrants": 4,
+        "AdaCredit": 1,
+        "peerCredit": 2,
+        "firstDoorOnFrame": 1,
+        "enrolledDoor": 2,
+        "inferredDebits": 2,
+        "reading": 0,
+        "BeaFirstIssueCredit": 1,
+        "localBooks": {
+          "Ada": [
+            4
+          ],
+          "Bea": [
+            4,
+            1,
+            4,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "level": 202,
+      "initialBeaDoor": 2,
+      "hiddenGrantInitialStock": 0,
+      "ordinaryInitialStock": 1,
+      "netRetention": [
+        1,
+        0
+      ],
+      "identicalFrame": {
+        "earlierDonorGrants": 1,
+        "AdaCredit": 1,
+        "peerCredit": 1,
+        "firstDoorOnFrame": 2,
+        "enrolledDoor": 2,
+        "inferredDebits": 1,
+        "reading": 0,
+        "BeaFirstIssueCredit": 1,
+        "localBooks": {
+          "Ada": [
+            4
+          ],
+          "Bea": [
+            4,
+            2
+          ]
+        }
+      }
+    }
+  ],
+  "fixedDoorMisses": [
+    {
+      "level": 4,
+      "arm": "fillable",
+      "start": 1,
+      "fixedReading": 0,
+      "trueReading": 1
+    },
+    {
+      "level": 4,
+      "arm": "fillable",
+      "start": 2,
+      "fixedReading": -1,
+      "trueReading": 1
+    },
+    {
+      "level": 4,
+      "arm": "alreadyFull",
+      "start": 1,
+      "fixedReading": -1,
+      "trueReading": 0
+    },
+    {
+      "level": 4,
+      "arm": "alreadyFull",
+      "start": 2,
+      "fixedReading": -2,
+      "trueReading": 0
+    },
+    {
+      "level": 202,
+      "arm": "fillable",
+      "start": 1,
+      "fixedReading": 0,
+      "trueReading": 1
+    },
+    {
+      "level": 202,
+      "arm": "fillable",
+      "start": 2,
+      "fixedReading": -1,
+      "trueReading": 1
+    },
+    {
+      "level": 202,
+      "arm": "alreadyFull",
+      "start": 1,
+      "fixedReading": -1,
+      "trueReading": 0
+    },
+    {
+      "level": 202,
+      "arm": "alreadyFull",
+      "start": 2,
+      "fixedReading": -2,
+      "trueReading": 0
+    }
+  ],
+  "creditOnlyAmbiguities": [
+    {
+      "level": 4,
+      "peerCredit": 2,
+      "openings": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "level": 4,
+      "peerCredit": 3,
+      "openings": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "level": 202,
+      "peerCredit": 2,
+      "openings": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "level": 202,
+      "peerCredit": 3,
+      "openings": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "blockedMeter": [
+    {
+      "level": 4,
+      "arm": "fillable",
+      "sourceSensitiveSamples": 0,
+      "signedZeroSamples": 131072,
+      "resolvedPeaks": 0
+    },
+    {
+      "level": 4,
+      "arm": "alreadyFull",
+      "sourceSensitiveSamples": 0,
+      "signedZeroSamples": 131072,
+      "resolvedPeaks": 0
+    },
+    {
+      "level": 202,
+      "arm": "fillable",
+      "sourceSensitiveSamples": 0,
+      "signedZeroSamples": 131072,
+      "resolvedPeaks": 0
+    },
+    {
+      "level": 202,
+      "arm": "alreadyFull",
+      "sourceSensitiveSamples": 0,
+      "signedZeroSamples": 131072,
+      "resolvedPeaks": 0
+    }
+  ]
+}

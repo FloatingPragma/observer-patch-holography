@@ -12,6 +12,8 @@
 
 ### Reference · level-indexed repair
 
+The [level-indexed repair candidate directory](level_indexed_repair/) contains the [runnable law and replay instructions](level_indexed_repair/README.md), [specification](level_indexed_repair/SPEC.md), [observer trials](level_indexed_repair/observer_trials/README.md) and [scorecard](level_indexed_repair/SCORECARD.md).
+
 We are looking for the final repair law: the unifying law with which observers reconstruct exactly our universe. The papers use level-indexed repair as the reference candidate: one local rule at every size, in which a cell with more than one unit pays one to the neighbour its hand shows and hands over every record it holds. The [executable-model paper](../../paper/executable_observer_construction.pdf) states the rule, its proofs, its supplied pieces and the standing of every requirement row, and its settled spheres are [public with their data](https://floatingpragma.ai/experiments/).
 
 ### Earlier reference · Janus

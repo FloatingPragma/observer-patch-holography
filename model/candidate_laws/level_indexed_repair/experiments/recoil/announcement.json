@@ -1,0 +1,128 @@
+{
+  "protocolSHA256": "6b1f5741789eea96474a2daed63ad95762e3d27d62efe384fbdb38dbc0219f88",
+  "preparationSHA256": "0cd9be508744a76affa796d651213dce0978b64538884e3e752ccdb97d15e42f",
+  "tested": [
+    {
+      "budget": 2,
+      "different": {
+        "0": [
+          false,
+          false,
+          true,
+          false
+        ],
+        "11": [
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "budget": 3,
+      "different": {
+        "0": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "11": [
+          true,
+          true,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "budget": 4,
+      "different": {
+        "0": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "11": [
+          true,
+          false,
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "budget": 6,
+      "different": {
+        "0": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "11": [
+          true,
+          true,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "budget": 9,
+      "different": {
+        "0": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "11": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    }
+  ],
+  "selected": 9,
+  "grantsPerAnnouncement": 36,
+  "cases": 81,
+  "messages": 15,
+  "clockExamples": {
+    "0000": {
+      "0": [
+        133,
+        189
+      ],
+      "11": [
+        124,
+        164
+      ]
+    },
+    "1111": {
+      "0": [
+        133,
+        189
+      ],
+      "11": [
+        124,
+        164
+      ]
+    },
+    "2222": {
+      "0": [
+        133,
+        189
+      ],
+      "11": [
+        128,
+        168
+      ]
+    }
+  },
+  "lastBitControl": "invalid at both receivers"
+}

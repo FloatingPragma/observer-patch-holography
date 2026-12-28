@@ -1,0 +1,295 @@
+{
+  "settings": {
+    "level": 202,
+    "placement": 1,
+    "stock": 4,
+    "seed": 1499,
+    "reverse_priority": true,
+    "mute_fifth": true
+  },
+  "sourceHomes": [
+    2008,
+    4858,
+    5404,
+    5578,
+    3472
+  ],
+  "shell": [
+    3,
+    5,
+    7,
+    9,
+    11,
+    1
+  ],
+  "originalOpening": "5f02abd718e2ad8aecf4ffdb4e58e5a4ad38babc0087d705f0b276964a893c23",
+  "mutedOpening": "eafa50d65d8d4b16481c9c4cf5985391b5265a24242dba9c924e498344e7a203",
+  "initialWordsChecked": 13268956,
+  "earlyInitialReceipts": {
+    "0": {
+      "unmuted": {
+        "site": 0,
+        "totalIncoming": 1914,
+        "firstForEachMask": {
+          "0": {
+            "page": 4,
+            "credit": 1,
+            "word": 3
+          },
+          "1": {
+            "page": 83,
+            "credit": 41,
+            "word": 12
+          },
+          "17": {
+            "page": 124,
+            "credit": 61,
+            "word": 139
+          },
+          "19": {
+            "page": 131,
+            "credit": 65,
+            "word": 156
+          },
+          "23": {
+            "page": 136,
+            "credit": 67,
+            "word": 187
+          },
+          "31": {
+            "page": 154,
+            "credit": 76,
+            "word": 251
+          }
+        }
+      },
+      "muted": {
+        "site": 0,
+        "totalIncoming": 1914,
+        "firstForEachMask": {
+          "0": {
+            "page": 4,
+            "credit": 1,
+            "word": 3
+          },
+          "1": {
+            "page": 83,
+            "credit": 41,
+            "word": 12
+          },
+          "3": {
+            "page": 131,
+            "credit": 65,
+            "word": 28
+          },
+          "7": {
+            "page": 136,
+            "credit": 67,
+            "word": 59
+          },
+          "15": {
+            "page": 154,
+            "credit": 76,
+            "word": 123
+          }
+        }
+      }
+    },
+    "5": {
+      "unmuted": {
+        "site": 5,
+        "totalIncoming": 1893,
+        "firstForEachMask": {
+          "0": {
+            "page": 1,
+            "credit": 1,
+            "word": 3
+          },
+          "1": {
+            "page": 79,
+            "credit": 40,
+            "word": 11
+          },
+          "3": {
+            "page": 128,
+            "credit": 65,
+            "word": 28
+          },
+          "17": {
+            "page": 129,
+            "credit": 66,
+            "word": 141
+          },
+          "23": {
+            "page": 133,
+            "credit": 67,
+            "word": 187
+          },
+          "19": {
+            "page": 134,
+            "credit": 68,
+            "word": 156
+          },
+          "31": {
+            "page": 159,
+            "credit": 81,
+            "word": 253
+          }
+        }
+      },
+      "muted": {
+        "site": 5,
+        "totalIncoming": 1893,
+        "firstForEachMask": {
+          "0": {
+            "page": 1,
+            "credit": 1,
+            "word": 3
+          },
+          "1": {
+            "page": 79,
+            "credit": 40,
+            "word": 11
+          },
+          "3": {
+            "page": 128,
+            "credit": 65,
+            "word": 28
+          },
+          "7": {
+            "page": 133,
+            "credit": 67,
+            "word": 59
+          },
+          "15": {
+            "page": 159,
+            "credit": 81,
+            "word": 125
+          }
+        }
+      }
+    }
+  },
+  "coldPredictionsThroughCredit256": {
+    "unmuted": {
+      "0": {
+        "words": 514,
+        "credits": 256,
+        "maskHistogram": {
+          "0": 41,
+          "1": 20,
+          "17": 3,
+          "19": 3,
+          "23": 9,
+          "31": 180
+        },
+        "bestConstant": 31,
+        "bestConstantErrors": 76,
+        "fullPredictedBookHex": "010200030405010200030405010200030405010200030405010200030405010200030405010200030405010200030405010200030405010200030405010200030405010200030405010200030405010200030c05090a080b0c0d090a080b0c0d090a080b0c0d090a080b0c0d090a080b0c0d090a080b0c0d090a088b0c8d898a888b9c9d999a98bbbc9db9bab8bbbcbdb9bab8bbbcbdb9bab8fbbcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fbfcfdf9faf8fb"
+      },
+      "5": {
+        "words": 511,
+        "credits": 256,
+        "maskHistogram": {
+          "0": 40,
+          "1": 24,
+          "3": 1,
+          "17": 1,
+          "19": 2,
+          "23": 12,
+          "31": 176
+        },
+        "bestConstant": 31,
+        "bestConstantErrors": 80,
+        "fullPredictedBookHex": "0304050001020304050001020304050001020304050001020304050001020304050001020304050001020304050001020304050001020304050001020304050001020304050001020304050001020b0c0508090a0b0c0d08090a0b0c0d08090a0b0c0d08090a0b0c0d08090a0b0c0d08090a0b0c0d08090a0b0c0d08090a0b1c8d98999abb9c9db8b9babbbcbdb8b9babbbcbdb8b9babbbcbdb8b9babbbcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafbfcfdf8f9fafb"
+      }
+    },
+    "muted": {
+      "0": {
+        "words": 514,
+        "credits": 256,
+        "maskHistogram": {
+          "0": 41,
+          "1": 23,
+          "3": 3,
+          "7": 9,
+          "15": 180
+        },
+        "bestConstant": 15,
+        "bestConstantErrors": 76,
+        "fullPredictedBookHex": "010200030405010200030405010200030405010200030405010200030405010200030405010200030405010200030405010200030405010200030405010200030405010200030405010200030405010200030c05090a080b0c0d090a080b0c0d090a080b0c0d090a080b0c0d090a080b0c0d090a080b0c0d090a080b0c0d090a080b1c1d191a183b3c1d393a383b3c3d393a383b3c3d393a387b3c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b7c7d797a787b"
+      },
+      "5": {
+        "words": 511,
+        "credits": 256,
+        "maskHistogram": {
+          "0": 40,
+          "1": 25,
+          "3": 3,
+          "7": 12,
+          "15": 176
+        },
+        "bestConstant": 15,
+        "bestConstantErrors": 80,
+        "fullPredictedBookHex": "0304050001020304050001020304050001020304050001020304050001020304050001020304050001020304050001020304050001020304050001020304050001020304050001020304050001020b0c0508090a0b0c0d08090a0b0c0d08090a0b0c0d08090a0b0c0d08090a0b0c0d08090a0b0c0d08090a0b0c0d08090a0b1c0d18191a3b1c1d38393a3b3c3d38393a3b3c3d38393a3b3c3d38393a3b3c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b7c7d78797a7b"
+      }
+    }
+  },
+  "arms": {
+    "withheld": {
+      "changedWords": 5565,
+      "maskPairs": {
+        "31,15": 5565
+      },
+      "comparisonBookSHA256": "7333eef25da02715fa409c1c9c6cb6ecb946dc941ebc5180306c55d988d32fe0",
+      "words": 5565,
+      "sites": 1088,
+      "nativeBookSHA256": "2ea52ffb086c1e184e48c69f4aa08b5a7847a34fe02cec762bb867f5a4902a5a",
+      "collections": 1,
+      "trigger": [
+        19,
+        2,
+        649
+      ],
+      "maxLocalOccupation": 1,
+      "uniqueReceiptToIssue": 2782
+    },
+    "funded": {
+      "changedWords": 8758,
+      "maskPairs": {
+        "31,15": 8758
+      },
+      "comparisonBookSHA256": "1de4eca4a435fe161f6b87c1f783cbe574bcb23d6eb063681ac2b89fa1f327e2",
+      "words": 8758,
+      "sites": 1599,
+      "nativeBookSHA256": "d5f71dcf1a2d5085bb7c57b81208383f6b62d579441a2c9de5c9489250d83ed1",
+      "collections": 2,
+      "trigger": [
+        19,
+        2,
+        649
+      ],
+      "maxLocalOccupation": 1,
+      "uniqueReceiptToIssue": 4378
+    },
+    "mixed": {
+      "changedWords": 8760,
+      "maskPairs": {
+        "31,15": 8760
+      },
+      "comparisonBookSHA256": "f7a5d2a16f8639898f5258a237b74c760c35c6d8a82c47bc9fa815fd7eb1d53f",
+      "words": 8760,
+      "sites": 1599,
+      "nativeBookSHA256": "704ca35295378495ddf0d51052efca02dfce26031afd746a387741c8428fcf50",
+      "collections": 2,
+      "trigger": [
+        19,
+        2,
+        649
+      ],
+      "maxLocalOccupation": 2,
+      "uniqueReceiptToIssue": 4378
+    }
+  },
+  "nativeArchiveSHA256Uncompressed": "07926bdc68c868326482057c653c7129fd3ff2b7d4a527b80d4b9fc030f643af"
+}

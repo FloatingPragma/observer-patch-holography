@@ -1,0 +1,907 @@
+{
+  "surveyed": 32,
+  "fired": [
+    6,
+    11,
+    13,
+    14,
+    15,
+    23,
+    24,
+    26,
+    30,
+    32
+  ],
+  "cases": {
+    "11": {
+      "issueAt0": 1938,
+      "triggerAt19": [
+        19,
+        3865,
+        1931,
+        2,
+        645
+      ],
+      "triggerLeg": 160,
+      "expectedLegs": 162,
+      "expectedTargets": {
+        "4": [
+          {
+            "leg": 26,
+            "received": 1900,
+            "ticket": [
+              1,
+              1,
+              642
+            ]
+          }
+        ],
+        "6": [
+          {
+            "leg": 28,
+            "received": 1918,
+            "ticket": [
+              1,
+              2,
+              643
+            ]
+          }
+        ]
+      },
+      "arms": {
+        "withheld": {
+          "certifiedLegs": 162,
+          "commonTicketPrefix": 162,
+          "exactTicketsThroughReturn": true,
+          "exactPayeesThroughReturn": true,
+          "targets": {
+            "4": [
+              {
+                "leg": 26,
+                "received": 1900,
+                "ticket": [
+                  1,
+                  1,
+                  642
+                ]
+              }
+            ],
+            "6": [
+              {
+                "leg": 28,
+                "received": 1918,
+                "ticket": [
+                  1,
+                  2,
+                  643
+                ]
+              }
+            ]
+          },
+          "end": "return",
+          "returnReceipt": {
+            "site": 0,
+            "peer": 3,
+            "version": 3891,
+            "credit": 1939,
+            "ticket": [
+              3,
+              2,
+              652
+            ]
+          },
+          "ticks": 1
+        },
+        "funded": {
+          "certifiedLegs": 162,
+          "commonTicketPrefix": 162,
+          "exactTicketsThroughReturn": true,
+          "exactPayeesThroughReturn": true,
+          "targets": {
+            "4": [
+              {
+                "leg": 26,
+                "received": 1900,
+                "ticket": [
+                  1,
+                  1,
+                  642
+                ]
+              }
+            ],
+            "6": [
+              {
+                "leg": 28,
+                "received": 1918,
+                "ticket": [
+                  1,
+                  2,
+                  643
+                ]
+              }
+            ]
+          },
+          "end": "return",
+          "returnReceipt": {
+            "site": 0,
+            "peer": 3,
+            "version": 3891,
+            "credit": 1939,
+            "ticket": [
+              3,
+              2,
+              652
+            ]
+          },
+          "ticks": 1,
+          "traceableReferenceReceipts": [
+            {
+              "site": 0,
+              "peer": 7,
+              "version": 3895,
+              "credit": 1941,
+              "ticket": [
+                7,
+                0,
+                647
+              ]
+            }
+          ],
+          "referenceTransfersToFirstHome": 127,
+          "referenceEnd": "collection",
+          "extraHomeReceipts": [],
+          "allExtraReceiptsIdentified": true,
+          "registeredPositive": false
+        },
+        "mixed": {
+          "stopped": "two units in same holding at trigger",
+          "at": {
+            "site": 8,
+            "peer": 3,
+            "version": 3887,
+            "credit": 1942,
+            "ticket": [
+              8,
+              2,
+              649
+            ]
+          },
+          "openingSurplus": 2,
+          "certifiedLegs": 160
+        }
+      }
+    },
+    "14": {
+      "issueAt0": 1948,
+      "triggerAt19": [
+        19,
+        3877,
+        1937,
+        2,
+        647
+      ],
+      "triggerLeg": 154,
+      "expectedLegs": 184,
+      "expectedTargets": {
+        "6": [
+          {
+            "leg": 4,
+            "received": 1922,
+            "ticket": [
+              19,
+              0,
+              646
+            ]
+          }
+        ]
+      },
+      "arms": {
+        "withheld": {
+          "certifiedLegs": 184,
+          "commonTicketPrefix": 184,
+          "exactTicketsThroughReturn": true,
+          "exactPayeesThroughReturn": true,
+          "targets": {
+            "6": [
+              {
+                "leg": 4,
+                "received": 1922,
+                "ticket": [
+                  19,
+                  0,
+                  646
+                ]
+              }
+            ]
+          },
+          "end": "return",
+          "returnReceipt": {
+            "site": 0,
+            "peer": 3,
+            "version": 3914,
+            "credit": 1949,
+            "ticket": [
+              3,
+              2,
+              656
+            ]
+          },
+          "ticks": 1
+        },
+        "funded": {
+          "certifiedLegs": 184,
+          "commonTicketPrefix": 184,
+          "exactTicketsThroughReturn": true,
+          "exactPayeesThroughReturn": true,
+          "targets": {
+            "6": [
+              {
+                "leg": 4,
+                "received": 1922,
+                "ticket": [
+                  19,
+                  0,
+                  646
+                ]
+              }
+            ]
+          },
+          "end": "return",
+          "returnReceipt": {
+            "site": 0,
+            "peer": 3,
+            "version": 3914,
+            "credit": 1949,
+            "ticket": [
+              3,
+              2,
+              656
+            ]
+          },
+          "ticks": 1,
+          "traceableReferenceReceipts": [
+            {
+              "site": 0,
+              "peer": 7,
+              "version": 3916,
+              "credit": 1950,
+              "ticket": [
+                7,
+                0,
+                650
+              ]
+            },
+            {
+              "site": 0,
+              "peer": 5,
+              "version": 3918,
+              "credit": 1951,
+              "ticket": [
+                5,
+                2,
+                645
+              ]
+            },
+            {
+              "site": 0,
+              "peer": 3,
+              "version": 3920,
+              "credit": 1952,
+              "ticket": [
+                3,
+                2,
+                657
+              ]
+            }
+          ],
+          "referenceTransfersToFirstHome": 521,
+          "referenceEnd": "probe arrived at occupied holding",
+          "extraHomeReceipts": [],
+          "allExtraReceiptsIdentified": true,
+          "registeredPositive": false
+        },
+        "mixed": {
+          "stopped": "two units in same holding at trigger",
+          "at": {
+            "site": 8,
+            "peer": 21,
+            "version": 3903,
+            "credit": 1950,
+            "ticket": [
+              8,
+              1,
+              651
+            ]
+          },
+          "openingSurplus": 2,
+          "certifiedLegs": 154
+        }
+      }
+    },
+    "15": {
+      "issueAt0": 1953,
+      "triggerAt19": [
+        19,
+        3889,
+        1943,
+        2,
+        649
+      ],
+      "triggerLeg": 1976,
+      "expectedLegs": 2026,
+      "expectedTargets": {
+        "6": [
+          {
+            "leg": 4,
+            "received": 1926,
+            "ticket": [
+              19,
+              0,
+              648
+            ]
+          },
+          {
+            "leg": 604,
+            "received": 1927,
+            "ticket": [
+              17,
+              2,
+              634
+            ]
+          },
+          {
+            "leg": 610,
+            "received": 1928,
+            "ticket": [
+              1,
+              2,
+              646
+            ]
+          }
+        ],
+        "4": [
+          {
+            "leg": 102,
+            "received": 1907,
+            "ticket": [
+              1,
+              1,
+              645
+            ]
+          },
+          {
+            "leg": 598,
+            "received": 1908,
+            "ticket": [
+              13,
+              1,
+              641
+            ]
+          },
+          {
+            "leg": 608,
+            "received": 1909,
+            "ticket": [
+              15,
+              1,
+              623
+            ]
+          }
+        ]
+      },
+      "arms": {
+        "withheld": {
+          "certifiedLegs": 2026,
+          "commonTicketPrefix": 2026,
+          "exactTicketsThroughReturn": true,
+          "exactPayeesThroughReturn": true,
+          "targets": {
+            "6": [
+              {
+                "leg": 4,
+                "received": 1926,
+                "ticket": [
+                  19,
+                  0,
+                  648
+                ]
+              },
+              {
+                "leg": 604,
+                "received": 1927,
+                "ticket": [
+                  17,
+                  2,
+                  634
+                ]
+              },
+              {
+                "leg": 610,
+                "received": 1928,
+                "ticket": [
+                  1,
+                  2,
+                  646
+                ]
+              }
+            ],
+            "4": [
+              {
+                "leg": 102,
+                "received": 1907,
+                "ticket": [
+                  1,
+                  1,
+                  645
+                ]
+              },
+              {
+                "leg": 598,
+                "received": 1908,
+                "ticket": [
+                  13,
+                  1,
+                  641
+                ]
+              },
+              {
+                "leg": 608,
+                "received": 1909,
+                "ticket": [
+                  15,
+                  1,
+                  623
+                ]
+              }
+            ]
+          },
+          "end": "return",
+          "returnReceipt": {
+            "site": 0,
+            "peer": 3,
+            "version": 3925,
+            "credit": 1954,
+            "ticket": [
+              3,
+              2,
+              658
+            ]
+          },
+          "ticks": 1
+        },
+        "funded": {
+          "certifiedLegs": 2026,
+          "commonTicketPrefix": 2026,
+          "exactTicketsThroughReturn": true,
+          "exactPayeesThroughReturn": true,
+          "targets": {
+            "6": [
+              {
+                "leg": 4,
+                "received": 1926,
+                "ticket": [
+                  19,
+                  0,
+                  648
+                ]
+              },
+              {
+                "leg": 604,
+                "received": 1927,
+                "ticket": [
+                  17,
+                  2,
+                  634
+                ]
+              },
+              {
+                "leg": 610,
+                "received": 1928,
+                "ticket": [
+                  1,
+                  2,
+                  646
+                ]
+              }
+            ],
+            "4": [
+              {
+                "leg": 102,
+                "received": 1907,
+                "ticket": [
+                  1,
+                  1,
+                  645
+                ]
+              },
+              {
+                "leg": 598,
+                "received": 1908,
+                "ticket": [
+                  13,
+                  1,
+                  641
+                ]
+              },
+              {
+                "leg": 608,
+                "received": 1909,
+                "ticket": [
+                  15,
+                  1,
+                  623
+                ]
+              }
+            ]
+          },
+          "end": "return",
+          "returnReceipt": {
+            "site": 0,
+            "peer": 3,
+            "version": 3927,
+            "credit": 1955,
+            "ticket": [
+              3,
+              2,
+              658
+            ]
+          },
+          "ticks": 2,
+          "traceableReferenceReceipts": [
+            {
+              "site": 0,
+              "peer": 5,
+              "version": 3925,
+              "credit": 1954,
+              "ticket": [
+                5,
+                2,
+                646
+              ]
+            }
+          ],
+          "referenceTransfersToFirstHome": 45,
+          "referenceEnd": "collection",
+          "extraHomeReceipts": [
+            {
+              "site": 0,
+              "peer": 5,
+              "version": 3925,
+              "credit": 1954,
+              "ticket": [
+                5,
+                2,
+                646
+              ]
+            }
+          ],
+          "allExtraReceiptsIdentified": true,
+          "registeredPositive": true
+        },
+        "mixed": {
+          "stopped": "two units in same holding at trigger",
+          "at": {
+            "site": 8,
+            "peer": 21,
+            "version": 3915,
+            "credit": 1956,
+            "ticket": [
+              8,
+              1,
+              653
+            ]
+          },
+          "openingSurplus": 2,
+          "certifiedLegs": 1976
+        }
+      }
+    },
+    "24": {
+      "issueAt0": 1969,
+      "triggerAt19": [
+        19,
+        3901,
+        1949,
+        2,
+        651
+      ],
+      "triggerLeg": 152,
+      "expectedLegs": 196,
+      "expectedTargets": {
+        "6": [
+          {
+            "leg": 8,
+            "received": 1930,
+            "ticket": [
+              19,
+              0,
+              650
+            ]
+          },
+          {
+            "leg": 10,
+            "received": 1931,
+            "ticket": [
+              17,
+              2,
+              635
+            ]
+          }
+        ]
+      },
+      "arms": {
+        "withheld": {
+          "certifiedLegs": 196,
+          "commonTicketPrefix": 196,
+          "exactTicketsThroughReturn": true,
+          "exactPayeesThroughReturn": true,
+          "targets": {
+            "6": [
+              {
+                "leg": 8,
+                "received": 1930,
+                "ticket": [
+                  19,
+                  0,
+                  650
+                ]
+              },
+              {
+                "leg": 10,
+                "received": 1931,
+                "ticket": [
+                  17,
+                  2,
+                  635
+                ]
+              }
+            ]
+          },
+          "end": "return",
+          "returnReceipt": {
+            "site": 0,
+            "peer": 5,
+            "version": 3966,
+            "credit": 1970,
+            "ticket": [
+              5,
+              2,
+              652
+            ]
+          },
+          "ticks": 1
+        },
+        "funded": {
+          "certifiedLegs": 196,
+          "commonTicketPrefix": 196,
+          "exactTicketsThroughReturn": true,
+          "exactPayeesThroughReturn": true,
+          "targets": {
+            "6": [
+              {
+                "leg": 8,
+                "received": 1930,
+                "ticket": [
+                  19,
+                  0,
+                  650
+                ]
+              },
+              {
+                "leg": 10,
+                "received": 1931,
+                "ticket": [
+                  17,
+                  2,
+                  635
+                ]
+              }
+            ]
+          },
+          "end": "return",
+          "returnReceipt": {
+            "site": 0,
+            "peer": 5,
+            "version": 3966,
+            "credit": 1970,
+            "ticket": [
+              5,
+              2,
+              652
+            ]
+          },
+          "ticks": 1,
+          "traceableReferenceReceipts": [],
+          "referenceTransfersToFirstHome": null,
+          "referenceEnd": "collection",
+          "extraHomeReceipts": [],
+          "allExtraReceiptsIdentified": true,
+          "registeredPositive": false
+        },
+        "mixed": {
+          "stopped": "two units in same holding at trigger",
+          "at": {
+            "site": 8,
+            "peer": 3,
+            "version": 3935,
+            "credit": 1966,
+            "ticket": [
+              8,
+              2,
+              657
+            ]
+          },
+          "openingSurplus": 2,
+          "certifiedLegs": 152
+        }
+      }
+    },
+    "32": {
+      "issueAt0": 1984,
+      "triggerAt19": [
+        19,
+        3919,
+        1958,
+        2,
+        654
+      ],
+      "triggerLeg": 48,
+      "expectedLegs": 310,
+      "expectedTargets": {
+        "6": [
+          {
+            "leg": 10,
+            "received": 1938,
+            "ticket": [
+              19,
+              0,
+              653
+            ]
+          },
+          {
+            "leg": 12,
+            "received": 1939,
+            "ticket": [
+              1,
+              2,
+              649
+            ]
+          },
+          {
+            "leg": 44,
+            "received": 1940,
+            "ticket": [
+              17,
+              2,
+              638
+            ]
+          }
+        ]
+      },
+      "arms": {
+        "withheld": {
+          "certifiedLegs": 310,
+          "commonTicketPrefix": 310,
+          "exactTicketsThroughReturn": true,
+          "exactPayeesThroughReturn": true,
+          "targets": {
+            "6": [
+              {
+                "leg": 10,
+                "received": 1938,
+                "ticket": [
+                  19,
+                  0,
+                  653
+                ]
+              },
+              {
+                "leg": 12,
+                "received": 1939,
+                "ticket": [
+                  1,
+                  2,
+                  649
+                ]
+              },
+              {
+                "leg": 44,
+                "received": 1940,
+                "ticket": [
+                  17,
+                  2,
+                  638
+                ]
+              }
+            ]
+          },
+          "end": "return",
+          "returnReceipt": {
+            "site": 0,
+            "peer": 3,
+            "version": 4004,
+            "credit": 1985,
+            "ticket": [
+              3,
+              2,
+              668
+            ]
+          },
+          "ticks": 1
+        },
+        "funded": {
+          "certifiedLegs": 310,
+          "commonTicketPrefix": 310,
+          "exactTicketsThroughReturn": true,
+          "exactPayeesThroughReturn": true,
+          "targets": {
+            "6": [
+              {
+                "leg": 10,
+                "received": 1938,
+                "ticket": [
+                  19,
+                  0,
+                  653
+                ]
+              },
+              {
+                "leg": 12,
+                "received": 1939,
+                "ticket": [
+                  1,
+                  2,
+                  649
+                ]
+              },
+              {
+                "leg": 44,
+                "received": 1940,
+                "ticket": [
+                  17,
+                  2,
+                  638
+                ]
+              }
+            ]
+          },
+          "end": "return",
+          "returnReceipt": {
+            "site": 0,
+            "peer": 3,
+            "version": 4004,
+            "credit": 1985,
+            "ticket": [
+              3,
+              2,
+              668
+            ]
+          },
+          "ticks": 1,
+          "traceableReferenceReceipts": [],
+          "referenceTransfersToFirstHome": null,
+          "referenceEnd": "collection",
+          "extraHomeReceipts": [],
+          "allExtraReceiptsIdentified": true,
+          "registeredPositive": false
+        },
+        "mixed": {
+          "stopped": "two units in same holding at trigger",
+          "at": {
+            "site": 8,
+            "peer": 21,
+            "version": 3957,
+            "credit": 1977,
+            "ticket": [
+              8,
+              1,
+              660
+            ]
+          },
+          "openingSurplus": 2,
+          "certifiedLegs": 48
+        }
+      }
+    }
+  }
+}

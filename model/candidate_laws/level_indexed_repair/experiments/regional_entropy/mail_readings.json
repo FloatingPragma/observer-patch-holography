@@ -1,0 +1,260 @@
+{
+  "calibrationSHA256": "4a2c59e504277c6c32e1ad0a658f947b19e196d4e76560ab8194148e17d9fee0",
+  "cases": {
+    "00": {
+      "science": [
+        0,
+        0
+      ],
+      "transmitted": [
+        0,
+        0
+      ],
+      "readers": {
+        "7": {
+          "samePriorContactWord": true,
+          "priorWordSHA256": "151e2270b1eb25db82dd07fe2d087413b9e63327a77655dd96cd9dd6565eecf6",
+          "priorFrontiers": [
+            1921,
+            1898
+          ],
+          "learned": "00",
+          "additionalEntries": 8,
+          "decisionCredit": 1920,
+          "startEntry": 3836,
+          "word": "0003010402030005"
+        },
+        "18": {
+          "samePriorContactWord": true,
+          "priorWordSHA256": "1b703b0d4f25c94d49a05e4f4ebbe95941c4ffab4d45d65271774dcb87e1b13e",
+          "priorFrontiers": [
+            1921,
+            1898
+          ],
+          "learned": "00",
+          "additionalEntries": 5,
+          "decisionCredit": 1931,
+          "startEntry": 3859,
+          "word": "0400050103"
+        },
+        "52": {
+          "samePriorContactWord": true,
+          "priorWordSHA256": "80db53aee3e9cf5eac7d3be8bc6abe3139032457805c47f3476292696c166c9b",
+          "priorFrontiers": [
+            1919,
+            1898
+          ],
+          "learned": "00",
+          "additionalEntries": 5,
+          "decisionCredit": 1912,
+          "startEntry": 3821,
+          "word": "0401050204"
+        }
+      }
+    },
+    "00-altered": {
+      "science": [
+        0,
+        0
+      ],
+      "transmitted": [
+        0,
+        1
+      ],
+      "readers": {
+        "7": {
+          "samePriorContactWord": true,
+          "priorWordSHA256": "151e2270b1eb25db82dd07fe2d087413b9e63327a77655dd96cd9dd6565eecf6",
+          "priorFrontiers": [
+            1921,
+            1898
+          ],
+          "learned": "01",
+          "additionalEntries": 8,
+          "decisionCredit": 1920,
+          "startEntry": 3836,
+          "word": "0003010304020003"
+        },
+        "18": {
+          "samePriorContactWord": true,
+          "priorWordSHA256": "1b703b0d4f25c94d49a05e4f4ebbe95941c4ffab4d45d65271774dcb87e1b13e",
+          "priorFrontiers": [
+            1921,
+            1898
+          ],
+          "learned": "01",
+          "additionalEntries": 5,
+          "decisionCredit": 1931,
+          "startEntry": 3859,
+          "word": "0400040104"
+        },
+        "52": {
+          "samePriorContactWord": true,
+          "priorWordSHA256": "80db53aee3e9cf5eac7d3be8bc6abe3139032457805c47f3476292696c166c9b",
+          "priorFrontiers": [
+            1919,
+            1898
+          ],
+          "learned": "01",
+          "additionalEntries": 5,
+          "decisionCredit": 1912,
+          "startEntry": 3821,
+          "word": "0401040203"
+        }
+      }
+    },
+    "01": {
+      "science": [
+        0,
+        1
+      ],
+      "transmitted": [
+        0,
+        1
+      ],
+      "readers": {
+        "7": {
+          "samePriorContactWord": true,
+          "priorWordSHA256": "151e2270b1eb25db82dd07fe2d087413b9e63327a77655dd96cd9dd6565eecf6",
+          "priorFrontiers": [
+            1921,
+            1898
+          ],
+          "learned": "01",
+          "additionalEntries": 8,
+          "decisionCredit": 1920,
+          "startEntry": 3836,
+          "word": "0003010304020003"
+        },
+        "18": {
+          "samePriorContactWord": true,
+          "priorWordSHA256": "1b703b0d4f25c94d49a05e4f4ebbe95941c4ffab4d45d65271774dcb87e1b13e",
+          "priorFrontiers": [
+            1921,
+            1898
+          ],
+          "learned": "01",
+          "additionalEntries": 5,
+          "decisionCredit": 1931,
+          "startEntry": 3859,
+          "word": "0400040104"
+        },
+        "52": {
+          "samePriorContactWord": true,
+          "priorWordSHA256": "80db53aee3e9cf5eac7d3be8bc6abe3139032457805c47f3476292696c166c9b",
+          "priorFrontiers": [
+            1919,
+            1898
+          ],
+          "learned": "01",
+          "additionalEntries": 5,
+          "decisionCredit": 1912,
+          "startEntry": 3821,
+          "word": "0401040203"
+        }
+      }
+    },
+    "10": {
+      "science": [
+        1,
+        0
+      ],
+      "transmitted": [
+        1,
+        0
+      ],
+      "readers": {
+        "7": {
+          "samePriorContactWord": false,
+          "priorWordSHA256": "8b93ded288492c7ebe0f10111d4e2e083a5179e287cbb4c9f8ab49a092303019",
+          "priorFrontiers": [
+            1921,
+            1899
+          ],
+          "learned": "10",
+          "additionalEntries": 8,
+          "decisionCredit": 1919,
+          "startEntry": 3837,
+          "word": "0001020300010204"
+        },
+        "18": {
+          "samePriorContactWord": true,
+          "priorWordSHA256": "1b703b0d4f25c94d49a05e4f4ebbe95941c4ffab4d45d65271774dcb87e1b13e",
+          "priorFrontiers": [
+            1921,
+            1899
+          ],
+          "learned": "10",
+          "additionalEntries": 5,
+          "decisionCredit": 1931,
+          "startEntry": 3859,
+          "word": "0405000105"
+        },
+        "52": {
+          "samePriorContactWord": true,
+          "priorWordSHA256": "80db53aee3e9cf5eac7d3be8bc6abe3139032457805c47f3476292696c166c9b",
+          "priorFrontiers": [
+            1919,
+            1899
+          ],
+          "learned": "10",
+          "additionalEntries": 5,
+          "decisionCredit": 1912,
+          "startEntry": 3821,
+          "word": "0401040502"
+        }
+      }
+    },
+    "11": {
+      "science": [
+        1,
+        1
+      ],
+      "transmitted": [
+        1,
+        1
+      ],
+      "readers": {
+        "7": {
+          "samePriorContactWord": false,
+          "priorWordSHA256": "8b93ded288492c7ebe0f10111d4e2e083a5179e287cbb4c9f8ab49a092303019",
+          "priorFrontiers": [
+            1921,
+            1899
+          ],
+          "learned": "11",
+          "additionalEntries": 8,
+          "decisionCredit": 1919,
+          "startEntry": 3837,
+          "word": "0001020300010203"
+        },
+        "18": {
+          "samePriorContactWord": true,
+          "priorWordSHA256": "1b703b0d4f25c94d49a05e4f4ebbe95941c4ffab4d45d65271774dcb87e1b13e",
+          "priorFrontiers": [
+            1921,
+            1899
+          ],
+          "learned": "11",
+          "additionalEntries": 5,
+          "decisionCredit": 1931,
+          "startEntry": 3859,
+          "word": "0405000104"
+        },
+        "52": {
+          "samePriorContactWord": true,
+          "priorWordSHA256": "80db53aee3e9cf5eac7d3be8bc6abe3139032457805c47f3476292696c166c9b",
+          "priorFrontiers": [
+            1919,
+            1899
+          ],
+          "learned": "11",
+          "additionalEntries": 5,
+          "decisionCredit": 1912,
+          "startEntry": 3821,
+          "word": "0401040205"
+        }
+      }
+    }
+  }
+}

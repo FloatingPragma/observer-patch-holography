@@ -1,0 +1,30 @@
+"""Check the evidence files and run the five local notebook readers."""
+
+from hashlib import sha256
+from pathlib import Path
+import re
+import subprocess
+import sys
+
+HERE = Path(__file__).resolve().parent
+
+
+def run():
+    rows = re.findall(r"^\| (\d{2}) ·", (HERE / "README.md").read_text(), re.M)
+    assert rows == [f"{n:02}" for n in range(1, 32)]
+    for entry in (HERE / "MANIFEST.sha256").read_text().splitlines():
+        digest, filename = entry.split("  ", 1)
+        assert sha256((HERE / filename).read_bytes()).hexdigest() == digest, filename
+    for script in (
+        "charge/check_halves.py",
+        "charge/donors.py",
+        "free_flight/verify.py",
+        "chamber/verify.py",
+        "collection/verify.py",
+    ):
+        subprocess.run([sys.executable, "-I", "-B", str(HERE / script)], check=True)
+    print("31 observer comparisons with five detailed microscopic readings and a collection control")
+
+
+if __name__ == "__main__":
+    run()

@@ -1,0 +1,2142 @@
+{
+  "gateways": [
+    0,
+    1,
+    7
+  ],
+  "changedOutputStations": [
+    0,
+    1,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    14,
+    15,
+    17,
+    20,
+    21,
+    25,
+    28,
+    29
+  ],
+  "heldExchange": {
+    "seed": 1777,
+    "parentFingerprint": "41ff2a3bb627d285d7e3d4f51ffbe77756f4926f826523b4f1ec349887f3a54a",
+    "settings": [
+      0,
+      1,
+      2
+    ],
+    "firstEnrollments": {
+      "0": {
+        "commonPriorAdaGrants": 1,
+        "openingVersion": 210,
+        "openingCredit": 103,
+        "lastIssueSide": 2,
+        "firstReceipts": 8,
+        "witnesses": [
+          {
+            "station": 0,
+            "source": 3,
+            "issueOffset": 1,
+            "incomingSide": 0,
+            "outgoingSide": 0,
+            "receipt": [
+              1,
+              3,
+              202,
+              99,
+              2,
+              0,
+              211,
+              104,
+              31
+            ],
+            "issue": [
+              1,
+              0,
+              212,
+              104,
+              0,
+              3,
+              203,
+              100,
+              31
+            ]
+          },
+          {
+            "station": 0,
+            "source": 5,
+            "issueOffset": 11,
+            "incomingSide": 2,
+            "outgoingSide": 0,
+            "receipt": [
+              1,
+              5,
+              206,
+              101,
+              0,
+              0,
+              211,
+              104,
+              31
+            ],
+            "issue": [
+              1,
+              0,
+              212,
+              104,
+              0,
+              3,
+              202,
+              100,
+              31
+            ]
+          }
+        ]
+      },
+      "1": {
+        "commonPriorAdaGrants": 0,
+        "openingVersion": 201,
+        "openingCredit": 99,
+        "lastIssueSide": 0,
+        "firstReceipts": 25,
+        "witnesses": [
+          {
+            "station": 0,
+            "source": 3,
+            "issueOffset": 1,
+            "incomingSide": 0,
+            "outgoingSide": 1,
+            "receipt": [
+              1,
+              3,
+              196,
+              96,
+              2,
+              0,
+              202,
+              100,
+              31
+            ],
+            "issue": [
+              1,
+              0,
+              203,
+              100,
+              1,
+              11,
+              200,
+              99,
+              31
+            ]
+          },
+          {
+            "station": 0,
+            "source": 11,
+            "issueOffset": 1,
+            "incomingSide": 1,
+            "outgoingSide": 1,
+            "receipt": [
+              1,
+              11,
+              200,
+              98,
+              2,
+              0,
+              202,
+              100,
+              31
+            ],
+            "issue": [
+              1,
+              0,
+              203,
+              100,
+              1,
+              11,
+              201,
+              99,
+              31
+            ]
+          },
+          {
+            "station": 0,
+            "source": 5,
+            "issueOffset": 17,
+            "incomingSide": 2,
+            "outgoingSide": 1,
+            "receipt": [
+              1,
+              5,
+              200,
+              98,
+              0,
+              0,
+              202,
+              100,
+              31
+            ],
+            "issue": [
+              1,
+              0,
+              203,
+              100,
+              1,
+              11,
+              200,
+              99,
+              31
+            ]
+          }
+        ]
+      },
+      "2": {
+        "commonPriorAdaGrants": 2,
+        "openingVersion": 213,
+        "openingCredit": 104,
+        "lastIssueSide": 1,
+        "firstReceipts": 23,
+        "witnesses": [
+          {
+            "station": 0,
+            "source": 1,
+            "issueOffset": 35,
+            "incomingSide": 1,
+            "outgoingSide": 2,
+            "receipt": [
+              1,
+              11,
+              213,
+              105,
+              2,
+              0,
+              214,
+              105,
+              31
+            ],
+            "issue": [
+              1,
+              0,
+              215,
+              105,
+              2,
+              5,
+              204,
+              101,
+              31
+            ]
+          },
+          {
+            "station": 0,
+            "source": 5,
+            "issueOffset": 7,
+            "incomingSide": 2,
+            "outgoingSide": 2,
+            "receipt": [
+              1,
+              5,
+              206,
+              101,
+              0,
+              0,
+              214,
+              105,
+              31
+            ],
+            "issue": [
+              1,
+              0,
+              215,
+              105,
+              2,
+              5,
+              207,
+              102,
+              31
+            ]
+          }
+        ]
+      }
+    },
+    "menus": [
+      {
+        "priorGrants": 0,
+        "readySide": 1,
+        "arrivals": 25,
+        "observedSides": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "priorGrants": 1,
+        "readySide": 0,
+        "arrivals": 8,
+        "observedSides": [
+          0,
+          2
+        ]
+      },
+      {
+        "priorGrants": 2,
+        "readySide": 2,
+        "arrivals": 23,
+        "observedSides": [
+          1,
+          2
+        ]
+      },
+      {
+        "priorGrants": 4,
+        "readySide": 2,
+        "arrivals": 18,
+        "observedSides": [
+          0,
+          1
+        ]
+      },
+      {
+        "priorGrants": 7,
+        "readySide": 0,
+        "arrivals": 8,
+        "observedSides": [
+          0,
+          2
+        ]
+      },
+      {
+        "priorGrants": 11,
+        "readySide": 0,
+        "arrivals": 11,
+        "observedSides": [
+          0,
+          1
+        ]
+      }
+    ],
+    "cumulativeWitnesses": [
+      {
+        "priorGrants": 1,
+        "pair": {
+          "station": 0,
+          "source": 3,
+          "issueOffset": 1,
+          "incomingSide": 0,
+          "outgoingSide": 0,
+          "receipt": [
+            1,
+            3,
+            202,
+            99,
+            2,
+            0,
+            211,
+            104,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            212,
+            104,
+            0,
+            3,
+            203,
+            100,
+            31
+          ]
+        }
+      },
+      {
+        "priorGrants": 0,
+        "pair": {
+          "station": 0,
+          "source": 3,
+          "issueOffset": 1,
+          "incomingSide": 0,
+          "outgoingSide": 1,
+          "receipt": [
+            1,
+            3,
+            196,
+            96,
+            2,
+            0,
+            202,
+            100,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            203,
+            100,
+            1,
+            11,
+            200,
+            99,
+            31
+          ]
+        }
+      },
+      {
+        "priorGrants": 4,
+        "pair": {
+          "station": 0,
+          "source": 3,
+          "issueOffset": 17,
+          "incomingSide": 0,
+          "outgoingSide": 2,
+          "receipt": [
+            1,
+            3,
+            214,
+            105,
+            2,
+            0,
+            224,
+            109,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            225,
+            109,
+            2,
+            5,
+            214,
+            106,
+            31
+          ]
+        }
+      },
+      {
+        "priorGrants": 11,
+        "pair": {
+          "station": 0,
+          "source": 11,
+          "issueOffset": 1,
+          "incomingSide": 1,
+          "outgoingSide": 0,
+          "receipt": [
+            1,
+            11,
+            236,
+            116,
+            2,
+            0,
+            249,
+            118,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            250,
+            118,
+            0,
+            3,
+            228,
+            113,
+            31
+          ]
+        }
+      },
+      {
+        "priorGrants": 0,
+        "pair": {
+          "station": 0,
+          "source": 11,
+          "issueOffset": 1,
+          "incomingSide": 1,
+          "outgoingSide": 1,
+          "receipt": [
+            1,
+            11,
+            200,
+            98,
+            2,
+            0,
+            202,
+            100,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            203,
+            100,
+            1,
+            11,
+            201,
+            99,
+            31
+          ]
+        }
+      },
+      {
+        "priorGrants": 2,
+        "pair": {
+          "station": 0,
+          "source": 1,
+          "issueOffset": 35,
+          "incomingSide": 1,
+          "outgoingSide": 2,
+          "receipt": [
+            1,
+            11,
+            213,
+            105,
+            2,
+            0,
+            214,
+            105,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            215,
+            105,
+            2,
+            5,
+            204,
+            101,
+            31
+          ]
+        }
+      },
+      {
+        "priorGrants": 1,
+        "pair": {
+          "station": 0,
+          "source": 5,
+          "issueOffset": 11,
+          "incomingSide": 2,
+          "outgoingSide": 0,
+          "receipt": [
+            1,
+            5,
+            206,
+            101,
+            0,
+            0,
+            211,
+            104,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            212,
+            104,
+            0,
+            3,
+            202,
+            100,
+            31
+          ]
+        }
+      },
+      {
+        "priorGrants": 0,
+        "pair": {
+          "station": 0,
+          "source": 5,
+          "issueOffset": 17,
+          "incomingSide": 2,
+          "outgoingSide": 1,
+          "receipt": [
+            1,
+            5,
+            200,
+            98,
+            0,
+            0,
+            202,
+            100,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            203,
+            100,
+            1,
+            11,
+            200,
+            99,
+            31
+          ]
+        }
+      },
+      {
+        "priorGrants": 2,
+        "pair": {
+          "station": 0,
+          "source": 5,
+          "issueOffset": 7,
+          "incomingSide": 2,
+          "outgoingSide": 2,
+          "receipt": [
+            1,
+            5,
+            206,
+            101,
+            0,
+            0,
+            214,
+            105,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            215,
+            105,
+            2,
+            5,
+            207,
+            102,
+            31
+          ]
+        }
+      }
+    ]
+  },
+  "suppliedCoherentComparison": {
+    "exchange": [
+      1,
+      1
+    ],
+    "signedExchange": [
+      1,
+      0
+    ]
+  },
+  "minWorstCaseProbabilityError": [
+    "2/3",
+    "2/3"
+  ],
+  "runs": [
+    {
+      "seed": 1477,
+      "reversedPriority": false,
+      "openingFingerprint": "7c7bcb2c3af39047e2954f89a9333526c9fd3d0a3e9f409d702d1488e7275fa6",
+      "grants": 38,
+      "pairedLegs": 3284,
+      "inputOutputPairs": 934,
+      "stations": {
+        "0": {
+          "firstArrivals": 35,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 19,
+            "1": 1,
+            "2": 15
+          }
+        },
+        "1": {
+          "firstArrivals": 36,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 1,
+          "outputGateway": 1,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 8,
+            "1": 1,
+            "2": 27
+          }
+        },
+        "2": {
+          "firstArrivals": 30,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 2,
+            "1": 21,
+            "2": 7
+          }
+        },
+        "3": {
+          "firstArrivals": 35,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 7,
+            "1": 11,
+            "2": 17
+          }
+        },
+        "4": {
+          "firstArrivals": 36,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 9,
+            "1": 23,
+            "2": 4
+          }
+        },
+        "5": {
+          "firstArrivals": 32,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 5,
+            "1": 22,
+            "2": 5
+          }
+        },
+        "6": {
+          "firstArrivals": 33,
+          "inputSides": [
+            0,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 1,
+          "countedByInput": {
+            "0": 10,
+            "2": 23
+          }
+        },
+        "7": {
+          "firstArrivals": 30,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 9,
+            "1": 1,
+            "2": 20
+          }
+        },
+        "8": {
+          "firstArrivals": 30,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 5,
+            "1": 3,
+            "2": 22
+          }
+        },
+        "9": {
+          "firstArrivals": 29,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 17,
+            "1": 5,
+            "2": 7
+          }
+        },
+        "10": {
+          "firstArrivals": 36,
+          "inputSides": [
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 1,
+          "countedByInput": {
+            "2": 36
+          }
+        },
+        "11": {
+          "firstArrivals": 34,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 2,
+            "1": 10,
+            "2": 22
+          }
+        },
+        "12": {
+          "firstArrivals": 34,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 5,
+            "1": 15,
+            "2": 14
+          }
+        },
+        "13": {
+          "firstArrivals": 27,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 2,
+            "1": 11,
+            "2": 14
+          }
+        },
+        "14": {
+          "firstArrivals": 34,
+          "inputSides": [
+            0,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 1,
+          "countedByInput": {
+            "0": 1,
+            "2": 33
+          }
+        },
+        "15": {
+          "firstArrivals": 34,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 21,
+            "1": 1,
+            "2": 12
+          }
+        },
+        "16": {
+          "firstArrivals": 31,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 19,
+            "1": 6,
+            "2": 6
+          }
+        },
+        "17": {
+          "firstArrivals": 34,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 27,
+            "1": 2,
+            "2": 5
+          }
+        },
+        "18": {
+          "firstArrivals": 34,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 22,
+            "1": 9,
+            "2": 3
+          }
+        },
+        "19": {
+          "firstArrivals": 30,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 9,
+            "1": 13,
+            "2": 8
+          }
+        },
+        "20": {
+          "firstArrivals": 30,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 1,
+          "outputGateway": 1,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 27,
+            "1": 2,
+            "2": 1
+          }
+        },
+        "21": {
+          "firstArrivals": 16,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 12,
+            "1": 3,
+            "2": 1
+          }
+        },
+        "22": {
+          "firstArrivals": 30,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 1,
+          "outputGateway": 1,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 10,
+            "1": 5,
+            "2": 15
+          }
+        },
+        "23": {
+          "firstArrivals": 31,
+          "inputSides": [
+            0,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 1,
+          "countedByInput": {
+            "0": 28,
+            "2": 3
+          }
+        },
+        "24": {
+          "firstArrivals": 19,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 2,
+            "1": 11,
+            "2": 6
+          }
+        },
+        "25": {
+          "firstArrivals": 13,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 3,
+            "1": 1,
+            "2": 9
+          }
+        },
+        "26": {
+          "firstArrivals": 19,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 14,
+            "1": 3,
+            "2": 2
+          }
+        },
+        "27": {
+          "firstArrivals": 21,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 7,
+            "1": 3,
+            "2": 11
+          }
+        },
+        "28": {
+          "firstArrivals": 34,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 1,
+          "outputGateway": 1,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 15,
+            "1": 17,
+            "2": 2
+          }
+        },
+        "29": {
+          "firstArrivals": 19,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 13,
+            "1": 3,
+            "2": 3
+          }
+        },
+        "30": {
+          "firstArrivals": 19,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 16,
+            "1": 2,
+            "2": 1
+          }
+        },
+        "31": {
+          "firstArrivals": 29,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 27,
+            "1": 1,
+            "2": 1
+          }
+        }
+      },
+      "firstWitness": [
+        {
+          "station": 0,
+          "source": 2,
+          "issueOffset": 18,
+          "incomingSide": 0,
+          "outgoingSide": 0,
+          "receipt": [
+            1,
+            3,
+            193,
+            95,
+            2,
+            0,
+            200,
+            99,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            201,
+            99,
+            0,
+            3,
+            194,
+            96,
+            31
+          ]
+        },
+        {
+          "station": 0,
+          "source": 11,
+          "issueOffset": 13,
+          "incomingSide": 1,
+          "outgoingSide": 0,
+          "receipt": [
+            1,
+            11,
+            198,
+            97,
+            2,
+            0,
+            200,
+            99,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            201,
+            99,
+            0,
+            3,
+            192,
+            95,
+            31
+          ]
+        },
+        {
+          "station": 0,
+          "source": 1,
+          "issueOffset": 31,
+          "incomingSide": 2,
+          "outgoingSide": 0,
+          "receipt": [
+            1,
+            5,
+            199,
+            98,
+            0,
+            0,
+            200,
+            99,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            201,
+            99,
+            0,
+            3,
+            192,
+            95,
+            31
+          ]
+        }
+      ],
+      "adaWitness": [
+        {
+          "station": 0,
+          "source": 2,
+          "issueOffset": 18,
+          "incomingSide": 0,
+          "outgoingSide": 0,
+          "receipt": [
+            1,
+            3,
+            193,
+            95,
+            2,
+            0,
+            200,
+            99,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            201,
+            99,
+            0,
+            3,
+            194,
+            96,
+            31
+          ]
+        },
+        {
+          "station": 0,
+          "source": 11,
+          "issueOffset": 13,
+          "incomingSide": 1,
+          "outgoingSide": 0,
+          "receipt": [
+            1,
+            11,
+            198,
+            97,
+            2,
+            0,
+            200,
+            99,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            201,
+            99,
+            0,
+            3,
+            192,
+            95,
+            31
+          ]
+        },
+        {
+          "station": 0,
+          "source": 1,
+          "issueOffset": 31,
+          "incomingSide": 2,
+          "outgoingSide": 0,
+          "receipt": [
+            1,
+            5,
+            199,
+            98,
+            0,
+            0,
+            200,
+            99,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            201,
+            99,
+            0,
+            3,
+            192,
+            95,
+            31
+          ]
+        }
+      ],
+      "matchedStation": 0,
+      "matchedWitness": [
+        {
+          "station": 0,
+          "source": 11,
+          "issueOffset": 13,
+          "incomingSide": 1,
+          "outgoingSide": 0,
+          "receipt": [
+            1,
+            11,
+            198,
+            97,
+            2,
+            0,
+            200,
+            99,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            201,
+            99,
+            0,
+            3,
+            192,
+            95,
+            31
+          ]
+        },
+        {
+          "station": 0,
+          "source": 1,
+          "issueOffset": 31,
+          "incomingSide": 2,
+          "outgoingSide": 0,
+          "receipt": [
+            1,
+            5,
+            199,
+            98,
+            0,
+            0,
+            200,
+            99,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            201,
+            99,
+            0,
+            3,
+            192,
+            95,
+            31
+          ]
+        }
+      ],
+      "commonFullSuffixPairs": 0,
+      "longestCommonFullSuffix": null
+    },
+    {
+      "seed": 1723,
+      "reversedPriority": true,
+      "openingFingerprint": "49af9b5ffb4bb3bce38ecf72d98e36e9f5554bc53a90b2eb32c5f40d9813f3bd",
+      "grants": 38,
+      "pairedLegs": 3075,
+      "inputOutputPairs": 870,
+      "stations": {
+        "0": {
+          "firstArrivals": 30,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 10,
+            "1": 9,
+            "2": 11
+          }
+        },
+        "1": {
+          "firstArrivals": 35,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 23,
+            "1": 4,
+            "2": 8
+          }
+        },
+        "2": {
+          "firstArrivals": 35,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 6,
+            "1": 16,
+            "2": 13
+          }
+        },
+        "3": {
+          "firstArrivals": 30,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 3,
+            "1": 8,
+            "2": 19
+          }
+        },
+        "4": {
+          "firstArrivals": 28,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 11,
+            "1": 5,
+            "2": 12
+          }
+        },
+        "5": {
+          "firstArrivals": 33,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 1,
+          "outputGateway": 1,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 10,
+            "1": 18,
+            "2": 5
+          }
+        },
+        "6": {
+          "firstArrivals": 25,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 11,
+            "1": 1,
+            "2": 13
+          }
+        },
+        "7": {
+          "firstArrivals": 35,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 4,
+            "1": 3,
+            "2": 28
+          }
+        },
+        "8": {
+          "firstArrivals": 32,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 25,
+            "1": 1,
+            "2": 6
+          }
+        },
+        "9": {
+          "firstArrivals": 25,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 4,
+            "1": 6,
+            "2": 15
+          }
+        },
+        "10": {
+          "firstArrivals": 32,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 1,
+          "outputGateway": 1,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 6,
+            "1": 7,
+            "2": 19
+          }
+        },
+        "11": {
+          "firstArrivals": 27,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 3,
+            "1": 14,
+            "2": 10
+          }
+        },
+        "12": {
+          "firstArrivals": 19,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 5,
+            "1": 3,
+            "2": 11
+          }
+        },
+        "13": {
+          "firstArrivals": 34,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 5,
+            "1": 12,
+            "2": 17
+          }
+        },
+        "14": {
+          "firstArrivals": 27,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 3,
+            "1": 8,
+            "2": 16
+          }
+        },
+        "15": {
+          "firstArrivals": 16,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 2,
+            "1": 4,
+            "2": 10
+          }
+        },
+        "16": {
+          "firstArrivals": 33,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 15,
+            "1": 2,
+            "2": 16
+          }
+        },
+        "17": {
+          "firstArrivals": 34,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 4,
+            "1": 23,
+            "2": 7
+          }
+        },
+        "18": {
+          "firstArrivals": 34,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 1,
+            "1": 2,
+            "2": 31
+          }
+        },
+        "19": {
+          "firstArrivals": 32,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 21,
+            "1": 3,
+            "2": 8
+          }
+        },
+        "20": {
+          "firstArrivals": 18,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 13,
+            "1": 3,
+            "2": 2
+          }
+        },
+        "21": {
+          "firstArrivals": 34,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 1,
+          "outputGateway": 1,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 13,
+            "1": 20,
+            "2": 1
+          }
+        },
+        "22": {
+          "firstArrivals": 35,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 1,
+          "outputGateway": 1,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 12,
+            "1": 1,
+            "2": 22
+          }
+        },
+        "23": {
+          "firstArrivals": 14,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 1,
+            "1": 1,
+            "2": 12
+          }
+        },
+        "24": {
+          "firstArrivals": 15,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 7,
+            "1": 1,
+            "2": 7
+          }
+        },
+        "25": {
+          "firstArrivals": 30,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 4,
+            "1": 3,
+            "2": 23
+          }
+        },
+        "26": {
+          "firstArrivals": 32,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 9,
+            "1": 4,
+            "2": 19
+          }
+        },
+        "27": {
+          "firstArrivals": 23,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 1,
+          "countedByInput": {
+            "0": 20,
+            "1": 1,
+            "2": 2
+          }
+        },
+        "28": {
+          "firstArrivals": 10,
+          "inputSides": [
+            0,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 1,
+          "countedByInput": {
+            "0": 5,
+            "2": 5
+          }
+        },
+        "29": {
+          "firstArrivals": 26,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 0,
+          "outputGateway": 0,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 18,
+            "1": 2,
+            "2": 6
+          }
+        },
+        "30": {
+          "firstArrivals": 20,
+          "inputSides": [
+            0,
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 2,
+          "countedByInput": {
+            "0": 1,
+            "1": 6,
+            "2": 13
+          }
+        },
+        "31": {
+          "firstArrivals": 17,
+          "inputSides": [
+            1,
+            2
+          ],
+          "outputSide": 2,
+          "outputGateway": 7,
+          "matchedInputCount": 1,
+          "countedByInput": {
+            "1": 3,
+            "2": 14
+          }
+        }
+      },
+      "firstWitness": [
+        {
+          "station": 0,
+          "source": 3,
+          "issueOffset": 1,
+          "incomingSide": 0,
+          "outgoingSide": 2,
+          "receipt": [
+            1,
+            3,
+            194,
+            95,
+            2,
+            0,
+            196,
+            97,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            197,
+            97,
+            2,
+            5,
+            190,
+            94,
+            31
+          ]
+        },
+        {
+          "station": 0,
+          "source": 11,
+          "issueOffset": 1,
+          "incomingSide": 1,
+          "outgoingSide": 2,
+          "receipt": [
+            1,
+            11,
+            194,
+            95,
+            2,
+            0,
+            196,
+            97,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            197,
+            97,
+            2,
+            5,
+            190,
+            94,
+            31
+          ]
+        },
+        {
+          "station": 0,
+          "source": 1,
+          "issueOffset": 31,
+          "incomingSide": 2,
+          "outgoingSide": 2,
+          "receipt": [
+            1,
+            5,
+            195,
+            96,
+            0,
+            0,
+            196,
+            97,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            197,
+            97,
+            2,
+            5,
+            196,
+            97,
+            31
+          ]
+        }
+      ],
+      "adaWitness": [
+        {
+          "station": 0,
+          "source": 3,
+          "issueOffset": 1,
+          "incomingSide": 0,
+          "outgoingSide": 2,
+          "receipt": [
+            1,
+            3,
+            194,
+            95,
+            2,
+            0,
+            196,
+            97,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            197,
+            97,
+            2,
+            5,
+            190,
+            94,
+            31
+          ]
+        },
+        {
+          "station": 0,
+          "source": 11,
+          "issueOffset": 1,
+          "incomingSide": 1,
+          "outgoingSide": 2,
+          "receipt": [
+            1,
+            11,
+            194,
+            95,
+            2,
+            0,
+            196,
+            97,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            197,
+            97,
+            2,
+            5,
+            190,
+            94,
+            31
+          ]
+        },
+        {
+          "station": 0,
+          "source": 1,
+          "issueOffset": 31,
+          "incomingSide": 2,
+          "outgoingSide": 2,
+          "receipt": [
+            1,
+            5,
+            195,
+            96,
+            0,
+            0,
+            196,
+            97,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            197,
+            97,
+            2,
+            5,
+            196,
+            97,
+            31
+          ]
+        }
+      ],
+      "matchedStation": 0,
+      "matchedWitness": [
+        {
+          "station": 0,
+          "source": 3,
+          "issueOffset": 1,
+          "incomingSide": 0,
+          "outgoingSide": 2,
+          "receipt": [
+            1,
+            3,
+            194,
+            95,
+            2,
+            0,
+            196,
+            97,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            197,
+            97,
+            2,
+            5,
+            190,
+            94,
+            31
+          ]
+        },
+        {
+          "station": 0,
+          "source": 11,
+          "issueOffset": 1,
+          "incomingSide": 1,
+          "outgoingSide": 2,
+          "receipt": [
+            1,
+            11,
+            194,
+            95,
+            2,
+            0,
+            196,
+            97,
+            31
+          ],
+          "issue": [
+            1,
+            0,
+            197,
+            97,
+            2,
+            5,
+            190,
+            94,
+            31
+          ]
+        }
+      ],
+      "commonFullSuffixPairs": 0,
+      "longestCommonFullSuffix": null
+    }
+  ]
+}

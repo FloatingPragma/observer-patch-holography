@@ -1,0 +1,113 @@
+{
+  "tail": {
+    "startRadius": 20,
+    "height": 0.04
+  },
+  "sameImpulseCodes": 28,
+  "apertureBinsUnmoved": [
+    1,
+    16,
+    128
+  ],
+  "numberOfPeaks": 12,
+  "withinRegisteredBands": {
+    "3": [
+      6873,
+      7001
+    ],
+    "4": [],
+    "5": [
+      10390
+    ],
+    "6": []
+  },
+  "allPeaks": [
+    {
+      "bin": 4,
+      "frequency": 3.117448993047128e-05,
+      "amplitude": 0.4978973590625712
+    },
+    {
+      "bin": 6873,
+      "frequency": 0.05243707107292372,
+      "amplitude": 0.346936963493018
+    },
+    {
+      "bin": 7001,
+      "frequency": 0.05341113942812064,
+      "amplitude": 0.017129837662195335
+    },
+    {
+      "bin": 10390,
+      "frequency": 0.0792659745402767,
+      "amplitude": 0.05783161343218773
+    },
+    {
+      "bin": 11276,
+      "frequency": 0.08602823480941807,
+      "amplitude": 0.0039487402971860805
+    },
+    {
+      "bin": 13686,
+      "frequency": 0.10441708709416651,
+      "amplitude": 0.0074570931703942765
+    },
+    {
+      "bin": 14531,
+      "frequency": 0.11086388404421896,
+      "amplitude": 0.00412499449485097
+    },
+    {
+      "bin": 15013,
+      "frequency": 0.11454196936490081,
+      "amplitude": 0.0021488208639394717
+    },
+    {
+      "bin": 15317,
+      "frequency": 0.11686014115991833,
+      "amplitude": 0.0012597554856942743
+    },
+    {
+      "bin": 15520,
+      "frequency": 0.1184071837357218,
+      "amplitude": 0.0007744452583383053
+    },
+    {
+      "bin": 16810,
+      "frequency": 0.12824971312464253,
+      "amplitude": 0.0005119928380052575
+    },
+    {
+      "bin": 36815,
+      "frequency": 0.28087737367167936,
+      "amplitude": 0.030495235948925236
+    }
+  ],
+  "details": {
+    "step": 0.0625,
+    "wall": 256,
+    "lowerAngular": 1,
+    "lowerEnergy": -0.12110336563142592,
+    "radialPoints": 4095,
+    "includedEigenmodes": 8190,
+    "dipoleNormSquared": 17.990106509862553
+  },
+  "alternativeSignedTapeSHA256": "de67c6e8c62b18d433891a769026f64efeb8f1a3af0714bd24ac3b3139bc76df",
+  "targetSHA256": "2cb8ae13cc2b3cc00e92b2a92b8cbc90f46624161448f506bce202270ff8291b",
+  "comparison": [
+    {
+      "level": 4,
+      "first": 41,
+      "last": 917540,
+      "archivedSignedPageSHA256": "9bb95d3a5e911ec54a59e97acf726223dad8c285ee7966fc2c25be0b31dbd238",
+      "changedCodes": 131068
+    },
+    {
+      "level": 202,
+      "first": 41,
+      "last": 917540,
+      "archivedSignedPageSHA256": "9bb95d3a5e911ec54a59e97acf726223dad8c285ee7966fc2c25be0b31dbd238",
+      "changedCodes": 131068
+    }
+  ]
+}
