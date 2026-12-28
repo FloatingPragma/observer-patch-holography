@@ -60,7 +60,8 @@ def report(home, fresh, clear, peers, first_entry):
     return code, base + i + 3
 
 
-def operate(clear, sites, missing, first_entry):
+def operate(clear, sites, missing, first_entry, *, wire_codes=None):
+    """Read the local triggers and attach the selected codes to future payments."""
     starts = [26] * 11 + [144] * 10
     trial = reserve(clear, starts)
     advance_reserved(trial, starts, limit=0)
@@ -85,7 +86,7 @@ def operate(clear, sites, missing, first_entry):
                 code=code,
             )
             if h != missing:
-                trial.mask[h] |= code
+                trial.mask[h] |= code if wire_codes is None else wire_codes[h]
             pending.remove(h)
     advance_reserved(trial)
     assert trial.settled
