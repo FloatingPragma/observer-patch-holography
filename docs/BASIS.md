@@ -132,8 +132,9 @@ Clocks, light returns and free motion can test which geometries agree with
 the records, a static de Sitter patch among them. A separate prediction is that the boundary area of a
 region at fixed volume shrinks as the entropy inside grows.
 
-No range or clock reading on the repair law selects a geometry: a credit has
-no measured duration. Its records give the first half in part. Every observer
+Two observers on the repair law can predict their receipt counts per grant from
+the contacts. Their [count ratio changes when the donor changes](../model/candidate_laws/level_indexed_repair/experiments/transverse_survey/reciprocal_beams/boundary_range/free_return/triangle_clock/README.md).
+The physical duration of a credit remains open. Every observer
 reconstructs its part of one causal order of events from its own book, and
 charts with one, two and three directions fit the tested books. A ruler
 and the clock rate of a resting reflector would tell them apart, and in the

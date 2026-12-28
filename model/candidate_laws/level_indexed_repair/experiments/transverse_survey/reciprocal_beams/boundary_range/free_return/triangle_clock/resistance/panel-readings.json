@@ -1,0 +1,981 @@
+{
+  "primaryOpening": 1502,
+  "heldOpening": 1501,
+  "doses": [
+    8,
+    64,
+    512
+  ],
+  "detectorAreaPerSourceParameter": {
+    "1502": {
+      "8": {
+        "nearAreaContrast": {
+          "low": "-1391557289693/1600000000000000",
+          "high": "-1391557289691/1600000000000000",
+          "approx": -0.000869723306,
+          "blindSlope": 0
+        },
+        "farAreaContrast": {
+          "low": "0",
+          "high": "0",
+          "approx": 0.0,
+          "blindSlope": 0
+        },
+        "squared13to51Slope": "0",
+        "placements": [
+          {
+            "x": 2,
+            "y": 2,
+            "near": "97/1152",
+            "maximumDistanceErrorUpperNano": 187016919,
+            "far": "2011/9216",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 11
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "near": "7/72",
+            "maximumDistanceErrorUpperNano": 184485610,
+            "far": "2011/9216",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 11
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "near": "97/1152",
+            "maximumDistanceErrorUpperNano": 207748704,
+            "far": "89/384",
+            "heldSquared": "11/8",
+            "source13ArrivalAt51": 11
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "near": "7/72",
+            "maximumDistanceErrorUpperNano": 207748704,
+            "far": "89/384",
+            "heldSquared": "11/8",
+            "source13ArrivalAt51": 11
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "near": "13/144",
+            "maximumDistanceErrorUpperNano": 176903909,
+            "far": "1847/9216",
+            "heldSquared": "7/6",
+            "source13ArrivalAt51": 11
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "325/3072",
+            "maximumDistanceErrorUpperNano": 182890064,
+            "far": "1847/9216",
+            "heldSquared": "7/6",
+            "source13ArrivalAt51": 11
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "13/144",
+            "maximumDistanceErrorUpperNano": 207748704,
+            "far": "2123/9216",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 11
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "near": "325/3072",
+            "maximumDistanceErrorUpperNano": 207748704,
+            "far": "2123/9216",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 11
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "near": "97/1152",
+            "maximumDistanceErrorUpperNano": 184485610,
+            "far": "2011/9216",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 11
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "7/72",
+            "maximumDistanceErrorUpperNano": 184485610,
+            "far": "2011/9216",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 11
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "97/1152",
+            "maximumDistanceErrorUpperNano": 184485610,
+            "far": "89/384",
+            "heldSquared": "11/8",
+            "source13ArrivalAt51": 11
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "near": "7/72",
+            "maximumDistanceErrorUpperNano": 184485610,
+            "far": "89/384",
+            "heldSquared": "11/8",
+            "source13ArrivalAt51": 11
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "near": "13/144",
+            "maximumDistanceErrorUpperNano": 154498808,
+            "far": "1735/9216",
+            "heldSquared": "7/6",
+            "source13ArrivalAt51": 11
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "near": "1007/9216",
+            "maximumDistanceErrorUpperNano": 182890064,
+            "far": "1735/9216",
+            "heldSquared": "7/6",
+            "source13ArrivalAt51": 11
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "near": "13/144",
+            "maximumDistanceErrorUpperNano": 179245535,
+            "far": "2011/9216",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 11
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "near": "77/768",
+            "maximumDistanceErrorUpperNano": 179245535,
+            "far": "2011/9216",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 11
+          }
+        ]
+      },
+      "64": {
+        "nearAreaContrast": {
+          "low": "0",
+          "high": "0",
+          "approx": 0.0,
+          "blindSlope": 0
+        },
+        "farAreaContrast": {
+          "low": "0",
+          "high": "0",
+          "approx": 0.0,
+          "blindSlope": 0
+        },
+        "squared13to51Slope": "0",
+        "placements": [
+          {
+            "x": 2,
+            "y": 2,
+            "near": "6615/65536",
+            "maximumDistanceErrorUpperNano": 33660314,
+            "far": "128651/589824",
+            "heldSquared": "247/192",
+            "source13ArrivalAt51": 77
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "near": "6615/65536",
+            "maximumDistanceErrorUpperNano": 33660314,
+            "far": "128651/589824",
+            "heldSquared": "247/192",
+            "source13ArrivalAt51": 77
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "near": "6615/65536",
+            "maximumDistanceErrorUpperNano": 33660314,
+            "far": "128651/589824",
+            "heldSquared": "247/192",
+            "source13ArrivalAt51": 77
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "near": "6615/65536",
+            "maximumDistanceErrorUpperNano": 33660314,
+            "far": "128651/589824",
+            "heldSquared": "247/192",
+            "source13ArrivalAt51": 77
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "near": "14915/147456",
+            "maximumDistanceErrorUpperNano": 30150372,
+            "far": "31789/147456",
+            "heldSquared": "247/192",
+            "source13ArrivalAt51": 77
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "14915/147456",
+            "maximumDistanceErrorUpperNano": 30150372,
+            "far": "31789/147456",
+            "heldSquared": "247/192",
+            "source13ArrivalAt51": 77
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "14915/147456",
+            "maximumDistanceErrorUpperNano": 27478553,
+            "far": "31789/147456",
+            "heldSquared": "247/192",
+            "source13ArrivalAt51": 77
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "near": "14915/147456",
+            "maximumDistanceErrorUpperNano": 27478553,
+            "far": "31789/147456",
+            "heldSquared": "247/192",
+            "source13ArrivalAt51": 77
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "near": "15167/147456",
+            "maximumDistanceErrorUpperNano": 35358705,
+            "far": "32621/147456",
+            "heldSquared": "125/96",
+            "source13ArrivalAt51": 77
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "15167/147456",
+            "maximumDistanceErrorUpperNano": 35358705,
+            "far": "32621/147456",
+            "heldSquared": "125/96",
+            "source13ArrivalAt51": 77
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "15167/147456",
+            "maximumDistanceErrorUpperNano": 35358705,
+            "far": "32621/147456",
+            "heldSquared": "125/96",
+            "source13ArrivalAt51": 77
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "near": "15167/147456",
+            "maximumDistanceErrorUpperNano": 35358705,
+            "far": "32621/147456",
+            "heldSquared": "125/96",
+            "source13ArrivalAt51": 77
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "near": "6671/65536",
+            "maximumDistanceErrorUpperNano": 35358705,
+            "far": "127663/589824",
+            "heldSquared": "247/192",
+            "source13ArrivalAt51": 79
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "near": "6671/65536",
+            "maximumDistanceErrorUpperNano": 35358705,
+            "far": "127663/589824",
+            "heldSquared": "247/192",
+            "source13ArrivalAt51": 79
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "near": "6671/65536",
+            "maximumDistanceErrorUpperNano": 35358705,
+            "far": "127663/589824",
+            "heldSquared": "247/192",
+            "source13ArrivalAt51": 79
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "near": "6671/65536",
+            "maximumDistanceErrorUpperNano": 35358705,
+            "far": "127663/589824",
+            "heldSquared": "247/192",
+            "source13ArrivalAt51": 79
+          }
+        ]
+      },
+      "512": {
+        "nearAreaContrast": {
+          "low": "0",
+          "high": "0",
+          "approx": 0.0,
+          "blindSlope": 0
+        },
+        "farAreaContrast": {
+          "low": "12092606191/1600000000000000",
+          "high": "2418521239/320000000000000",
+          "approx": 7.557879e-06,
+          "blindSlope": 0
+        },
+        "squared13to51Slope": "1/12288",
+        "placements": [
+          {
+            "x": 2,
+            "y": 2,
+            "near": "3914711/37748736",
+            "maximumDistanceErrorUpperNano": 4127983,
+            "far": "8196883/37748736",
+            "heldSquared": "1991/1536",
+            "source13ArrivalAt51": 623
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "near": "3914711/37748736",
+            "maximumDistanceErrorUpperNano": 4127983,
+            "far": "8196883/37748736",
+            "heldSquared": "1991/1536",
+            "source13ArrivalAt51": 623
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "near": "3914711/37748736",
+            "maximumDistanceErrorUpperNano": 3476941,
+            "far": "512555/2359296",
+            "heldSquared": "1991/1536",
+            "source13ArrivalAt51": 623
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "near": "3914711/37748736",
+            "maximumDistanceErrorUpperNano": 3476941,
+            "far": "512555/2359296",
+            "heldSquared": "1991/1536",
+            "source13ArrivalAt51": 623
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "near": "979451/9437184",
+            "maximumDistanceErrorUpperNano": 3639269,
+            "far": "255953/1179648",
+            "heldSquared": "497/384",
+            "source13ArrivalAt51": 623
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "20437/196608",
+            "maximumDistanceErrorUpperNano": 3639269,
+            "far": "255953/1179648",
+            "heldSquared": "497/384",
+            "source13ArrivalAt51": 623
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "20437/196608",
+            "maximumDistanceErrorUpperNano": 4742431,
+            "far": "255953/1179648",
+            "heldSquared": "497/384",
+            "source13ArrivalAt51": 623
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "near": "20437/196608",
+            "maximumDistanceErrorUpperNano": 4127983,
+            "far": "255953/1179648",
+            "heldSquared": "497/384",
+            "source13ArrivalAt51": 623
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "near": "3914711/37748736",
+            "maximumDistanceErrorUpperNano": 4742431,
+            "far": "255953/1179648",
+            "heldSquared": "497/384",
+            "source13ArrivalAt51": 623
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "3914711/37748736",
+            "maximumDistanceErrorUpperNano": 4127983,
+            "far": "8196883/37748736",
+            "heldSquared": "1991/1536",
+            "source13ArrivalAt51": 623
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "3914711/37748736",
+            "maximumDistanceErrorUpperNano": 3476941,
+            "far": "512555/2359296",
+            "heldSquared": "1991/1536",
+            "source13ArrivalAt51": 623
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "near": "3914711/37748736",
+            "maximumDistanceErrorUpperNano": 3476941,
+            "far": "512555/2359296",
+            "heldSquared": "1991/1536",
+            "source13ArrivalAt51": 623
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "near": "979451/9437184",
+            "maximumDistanceErrorUpperNano": 4091389,
+            "far": "8188363/37748736",
+            "heldSquared": "1987/1536",
+            "source13ArrivalAt51": 623
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "near": "20437/196608",
+            "maximumDistanceErrorUpperNano": 4091389,
+            "far": "255953/1179648",
+            "heldSquared": "497/384",
+            "source13ArrivalAt51": 623
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "near": "20437/196608",
+            "maximumDistanceErrorUpperNano": 4742431,
+            "far": "255953/1179648",
+            "heldSquared": "497/384",
+            "source13ArrivalAt51": 623
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "near": "20437/196608",
+            "maximumDistanceErrorUpperNano": 4100298,
+            "far": "255953/1179648",
+            "heldSquared": "497/384",
+            "source13ArrivalAt51": 623
+          }
+        ]
+      }
+    },
+    "1501": {
+      "8": {
+        "nearAreaContrast": {
+          "low": "17816127971/20000000000000",
+          "high": "712645118847/800000000000000",
+          "approx": 0.000890806399,
+          "blindSlope": 0
+        },
+        "farAreaContrast": {
+          "low": "0",
+          "high": "0",
+          "approx": 0.0,
+          "blindSlope": 0
+        },
+        "squared13to51Slope": "0",
+        "placements": [
+          {
+            "x": 2,
+            "y": 2,
+            "near": "325/3072",
+            "maximumDistanceErrorUpperNano": 174403129,
+            "far": "247/1152",
+            "heldSquared": "5/4",
+            "source13ArrivalAt51": 16
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "near": "5/48",
+            "maximumDistanceErrorUpperNano": 187016919,
+            "far": "247/1152",
+            "heldSquared": "5/4",
+            "source13ArrivalAt51": 16
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "near": "5/48",
+            "maximumDistanceErrorUpperNano": 204253376,
+            "far": "247/1152",
+            "heldSquared": "5/4",
+            "source13ArrivalAt51": 16
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "near": "7/72",
+            "maximumDistanceErrorUpperNano": 204253376,
+            "far": "247/1152",
+            "heldSquared": "5/4",
+            "source13ArrivalAt51": 16
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "near": "791/9216",
+            "maximumDistanceErrorUpperNano": 204951102,
+            "far": "61/288",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 16
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "911/9216",
+            "maximumDistanceErrorUpperNano": 163284436,
+            "far": "61/288",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 16
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "851/9216",
+            "maximumDistanceErrorUpperNano": 163284436,
+            "far": "661/3072",
+            "heldSquared": "4/3",
+            "source13ArrivalAt51": 16
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "near": "791/9216",
+            "maximumDistanceErrorUpperNano": 163284436,
+            "far": "661/3072",
+            "heldSquared": "4/3",
+            "source13ArrivalAt51": 16
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "near": "247/2304",
+            "maximumDistanceErrorUpperNano": 201905158,
+            "far": "247/1152",
+            "heldSquared": "5/4",
+            "source13ArrivalAt51": 16
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "325/3072",
+            "maximumDistanceErrorUpperNano": 142818943,
+            "far": "247/1152",
+            "heldSquared": "5/4",
+            "source13ArrivalAt51": 16
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "325/3072",
+            "maximumDistanceErrorUpperNano": 204253376,
+            "far": "247/1152",
+            "heldSquared": "5/4",
+            "source13ArrivalAt51": 16
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "near": "911/9216",
+            "maximumDistanceErrorUpperNano": 204253376,
+            "far": "247/1152",
+            "heldSquared": "5/4",
+            "source13ArrivalAt51": 16
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "near": "67/768",
+            "maximumDistanceErrorUpperNano": 163284436,
+            "far": "61/288",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 16
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "near": "847/9216",
+            "maximumDistanceErrorUpperNano": 163284436,
+            "far": "61/288",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 16
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "near": "791/9216",
+            "maximumDistanceErrorUpperNano": 184674295,
+            "far": "661/3072",
+            "heldSquared": "4/3",
+            "source13ArrivalAt51": 16
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "near": "245/3072",
+            "maximumDistanceErrorUpperNano": 163284436,
+            "far": "661/3072",
+            "heldSquared": "4/3",
+            "source13ArrivalAt51": 16
+          }
+        ]
+      },
+      "64": {
+        "nearAreaContrast": {
+          "low": "0",
+          "high": "0",
+          "approx": 0.0,
+          "blindSlope": 0
+        },
+        "farAreaContrast": {
+          "low": "0",
+          "high": "0",
+          "approx": 0.0,
+          "blindSlope": 0
+        },
+        "squared13to51Slope": "0",
+        "placements": [
+          {
+            "x": 2,
+            "y": 2,
+            "near": "5/48",
+            "maximumDistanceErrorUpperNano": 26583504,
+            "far": "127471/589824",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 79
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "near": "5/48",
+            "maximumDistanceErrorUpperNano": 26583504,
+            "far": "127471/589824",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 79
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "near": "5/48",
+            "maximumDistanceErrorUpperNano": 26583504,
+            "far": "127471/589824",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 79
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "near": "5/48",
+            "maximumDistanceErrorUpperNano": 26583504,
+            "far": "127471/589824",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 79
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "near": "20437/196608",
+            "maximumDistanceErrorUpperNano": 35873704,
+            "far": "128231/589824",
+            "heldSquared": "83/64",
+            "source13ArrivalAt51": 79
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "20437/196608",
+            "maximumDistanceErrorUpperNano": 35873704,
+            "far": "128231/589824",
+            "heldSquared": "83/64",
+            "source13ArrivalAt51": 79
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "59/576",
+            "maximumDistanceErrorUpperNano": 35873704,
+            "far": "128231/589824",
+            "heldSquared": "83/64",
+            "source13ArrivalAt51": 79
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "near": "59/576",
+            "maximumDistanceErrorUpperNano": 35873704,
+            "far": "128231/589824",
+            "heldSquared": "83/64",
+            "source13ArrivalAt51": 79
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "near": "5/48",
+            "maximumDistanceErrorUpperNano": 33730903,
+            "far": "1333/6144",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 79
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "5/48",
+            "maximumDistanceErrorUpperNano": 27797883,
+            "far": "1333/6144",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 79
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "5/48",
+            "maximumDistanceErrorUpperNano": 28522569,
+            "far": "1333/6144",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 79
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "near": "5/48",
+            "maximumDistanceErrorUpperNano": 26583504,
+            "far": "1333/6144",
+            "heldSquared": "31/24",
+            "source13ArrivalAt51": 79
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "near": "20437/196608",
+            "maximumDistanceErrorUpperNano": 35873704,
+            "far": "32183/147456",
+            "heldSquared": "83/64",
+            "source13ArrivalAt51": 79
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "near": "20437/196608",
+            "maximumDistanceErrorUpperNano": 35873704,
+            "far": "32183/147456",
+            "heldSquared": "83/64",
+            "source13ArrivalAt51": 79
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "near": "59/576",
+            "maximumDistanceErrorUpperNano": 30665371,
+            "far": "32183/147456",
+            "heldSquared": "83/64",
+            "source13ArrivalAt51": 79
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "near": "59/576",
+            "maximumDistanceErrorUpperNano": 35873704,
+            "far": "32183/147456",
+            "heldSquared": "83/64",
+            "source13ArrivalAt51": 79
+          }
+        ]
+      },
+      "512": {
+        "nearAreaContrast": {
+          "low": "0",
+          "high": "0",
+          "approx": 0.0,
+          "blindSlope": 0
+        },
+        "farAreaContrast": {
+          "low": "-46776211/800000000000000",
+          "high": "-46776207/800000000000000",
+          "approx": -5.847e-08,
+          "blindSlope": 0
+        },
+        "squared13to51Slope": "0",
+        "placements": [
+          {
+            "x": 2,
+            "y": 2,
+            "near": "3912695/37748736",
+            "maximumDistanceErrorUpperNano": 3015108,
+            "far": "8210359/37748736",
+            "heldSquared": "497/384",
+            "source13ArrivalAt51": 629
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "near": "3912695/37748736",
+            "maximumDistanceErrorUpperNano": 3015108,
+            "far": "8202439/37748736",
+            "heldSquared": "497/384",
+            "source13ArrivalAt51": 629
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "near": "81493/786432",
+            "maximumDistanceErrorUpperNano": 2745058,
+            "far": "8202439/37748736",
+            "heldSquared": "497/384",
+            "source13ArrivalAt51": 629
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "near": "81493/786432",
+            "maximumDistanceErrorUpperNano": 2745058,
+            "far": "2051591/9437184",
+            "heldSquared": "497/384",
+            "source13ArrivalAt51": 629
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "near": "3912695/37748736",
+            "maximumDistanceErrorUpperNano": 3666149,
+            "far": "8214599/37748736",
+            "heldSquared": "995/768",
+            "source13ArrivalAt51": 629
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "3912695/37748736",
+            "maximumDistanceErrorUpperNano": 4317191,
+            "far": "8206679/37748736",
+            "heldSquared": "995/768",
+            "source13ArrivalAt51": 629
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "3912695/37748736",
+            "maximumDistanceErrorUpperNano": 3666149,
+            "far": "8206679/37748736",
+            "heldSquared": "995/768",
+            "source13ArrivalAt51": 629
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "near": "3912695/37748736",
+            "maximumDistanceErrorUpperNano": 4317191,
+            "far": "171055/786432",
+            "heldSquared": "995/768",
+            "source13ArrivalAt51": 629
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "near": "3912695/37748736",
+            "maximumDistanceErrorUpperNano": 4968233,
+            "far": "8210359/37748736",
+            "heldSquared": "497/384",
+            "source13ArrivalAt51": 629
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "3912695/37748736",
+            "maximumDistanceErrorUpperNano": 4968233,
+            "far": "8210359/37748736",
+            "heldSquared": "497/384",
+            "source13ArrivalAt51": 629
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "near": "81493/786432",
+            "maximumDistanceErrorUpperNano": 4317191,
+            "far": "8210359/37748736",
+            "heldSquared": "497/384",
+            "source13ArrivalAt51": 629
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "near": "81493/786432",
+            "maximumDistanceErrorUpperNano": 4317191,
+            "far": "8210359/37748736",
+            "heldSquared": "497/384",
+            "source13ArrivalAt51": 629
+          },
+          {
+            "x": 0,
+            "y": 2,
+            "near": "3910631/37748736",
+            "maximumDistanceErrorUpperNano": 3666149,
+            "far": "8214599/37748736",
+            "heldSquared": "995/768",
+            "source13ArrivalAt51": 629
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "near": "3910631/37748736",
+            "maximumDistanceErrorUpperNano": 4317191,
+            "far": "8214599/37748736",
+            "heldSquared": "995/768",
+            "source13ArrivalAt51": 629
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "near": "3910631/37748736",
+            "maximumDistanceErrorUpperNano": 3666149,
+            "far": "8214599/37748736",
+            "heldSquared": "995/768",
+            "source13ArrivalAt51": 629
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "near": "3910631/37748736",
+            "maximumDistanceErrorUpperNano": 4317191,
+            "far": "8214599/37748736",
+            "heldSquared": "995/768",
+            "source13ArrivalAt51": 629
+          }
+        ]
+      }
+    }
+  }
+}

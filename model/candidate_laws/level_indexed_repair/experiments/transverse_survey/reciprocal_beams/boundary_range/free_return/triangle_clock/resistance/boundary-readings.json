@@ -1,0 +1,1996 @@
+{
+  "calibratedFrom": [
+    24,
+    1,
+    28,
+    51,
+    70,
+    45
+  ],
+  "predictedAt": [
+    13,
+    4,
+    15,
+    30,
+    47,
+    26
+  ],
+  "fortyFirstExitsAtLimit": [
+    [
+      18,
+      7,
+      3,
+      2,
+      3,
+      7
+    ],
+    [
+      7,
+      18,
+      7,
+      3,
+      2,
+      3
+    ],
+    [
+      3,
+      7,
+      18,
+      7,
+      3,
+      2
+    ],
+    [
+      2,
+      3,
+      7,
+      18,
+      7,
+      3
+    ],
+    [
+      3,
+      2,
+      3,
+      7,
+      18,
+      7
+    ],
+    [
+      7,
+      3,
+      2,
+      3,
+      7,
+      18
+    ]
+  ],
+  "comparison": {
+    "8": {
+      "1501/0": {
+        "correctOf36": 9,
+        "totalNormalizedControlOf36": 6,
+        "firstRowAt13": [
+          16,
+          5,
+          3,
+          1,
+          4,
+          8
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.09285600211602302,
+        "inverseOutsideMaxColumnSum": 2.8707419156649885,
+        "generalErrorBound": 0.7176854789162471,
+        "measuredResidualBound": 0.19669951090155152,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.009593123521435954,
+        "largestRowMassError": 0.08633095669962021
+      },
+      "1501/1": {
+        "correctOf36": 8,
+        "totalNormalizedControlOf36": 2,
+        "firstRowAt13": [
+          15,
+          7,
+          2,
+          0,
+          3,
+          9
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.10295008004816175,
+        "inverseOutsideMaxColumnSum": 3.0796825444778233,
+        "generalErrorBound": 0.7699206361194558,
+        "measuredResidualBound": 0.2097463846384693,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.023586135807616523,
+        "largestRowMassError": 0.0719062163489703
+      },
+      "1501/10": {
+        "correctOf36": 11,
+        "totalNormalizedControlOf36": 3,
+        "firstRowAt13": [
+          20,
+          4,
+          3,
+          5,
+          0,
+          7
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.086992582505143,
+        "inverseOutsideMaxColumnSum": 2.972321352222881,
+        "generalErrorBound": 0.7430803380557203,
+        "measuredResidualBound": 0.2222307536290673,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.030430244382993188,
+        "largestRowMassError": 0.09783446746471637
+      },
+      "1501/11": {
+        "correctOf36": 9,
+        "totalNormalizedControlOf36": 1,
+        "firstRowAt13": [
+          20,
+          5,
+          2,
+          5,
+          -1,
+          7
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.08880109633927044,
+        "inverseOutsideMaxColumnSum": 3.1011566547625393,
+        "generalErrorBound": 0.7752891636906348,
+        "measuredResidualBound": 0.22803649928883826,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.013801096339270435,
+        "largestRowMassError": 0.09716390945382218
+      },
+      "1501/12": {
+        "correctOf36": 7,
+        "totalNormalizedControlOf36": 4,
+        "firstRowAt13": [
+          17,
+          7,
+          3,
+          1,
+          5,
+          8
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.13673579252987508,
+        "inverseOutsideMaxColumnSum": 2.9731593422712983,
+        "generalErrorBound": 0.7432898355678246,
+        "measuredResidualBound": 0.18483825304834942,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.030405979402435463,
+        "largestRowMassError": 0.09360381774121616
+      },
+      "1501/13": {
+        "correctOf36": 4,
+        "totalNormalizedControlOf36": 2,
+        "firstRowAt13": [
+          18,
+          9,
+          2,
+          1,
+          6,
+          4
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.09226707716786293,
+        "inverseOutsideMaxColumnSum": 3.0176841024671766,
+        "generalErrorBound": 0.7544210256167941,
+        "measuredResidualBound": 0.21149103781262035,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.011143168005613354,
+        "largestRowMassError": 0.08128213989344635
+      },
+      "1501/14": {
+        "correctOf36": 7,
+        "totalNormalizedControlOf36": 3,
+        "firstRowAt13": [
+          18,
+          8,
+          2,
+          2,
+          5,
+          4
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.08367749131936418,
+        "inverseOutsideMaxColumnSum": 3.0425377061676215,
+        "generalErrorBound": 0.7606344265419054,
+        "measuredResidualBound": 0.20105141849131644,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.01625547059852501,
+        "largestRowMassError": 0.08499125405425732
+      },
+      "1501/15": {
+        "correctOf36": 6,
+        "totalNormalizedControlOf36": 3,
+        "firstRowAt13": [
+          18,
+          9,
+          2,
+          2,
+          5,
+          4
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.08352783142190368,
+        "inverseOutsideMaxColumnSum": 3.0198468609876645,
+        "generalErrorBound": 0.7549617152469161,
+        "measuredResidualBound": 0.20162256291214276,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.014384037544218018,
+        "largestRowMassError": 0.08512084135975899
+      },
+      "1501/2": {
+        "correctOf36": 7,
+        "totalNormalizedControlOf36": 6,
+        "firstRowAt13": [
+          15,
+          7,
+          2,
+          4,
+          -1,
+          10
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.11086001764025936,
+        "inverseOutsideMaxColumnSum": 2.8766627706369428,
+        "generalErrorBound": 0.7191656926592357,
+        "measuredResidualBound": 0.24422861344309163,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.03586001764025936,
+        "largestRowMassError": 0.07355070189472382
+      },
+      "1501/3": {
+        "correctOf36": 6,
+        "totalNormalizedControlOf36": 2,
+        "firstRowAt13": [
+          15,
+          8,
+          2,
+          4,
+          -2,
+          10
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.11338842283335704,
+        "inverseOutsideMaxColumnSum": 3.2354389304117244,
+        "generalErrorBound": 0.8088597326029311,
+        "measuredResidualBound": 0.24609111926232333,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.038388422833357035,
+        "largestRowMassError": 0.06879235008698434
+      },
+      "1501/4": {
+        "correctOf36": 9,
+        "totalNormalizedControlOf36": 4,
+        "firstRowAt13": [
+          18,
+          7,
+          2,
+          1,
+          6,
+          4
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.10100172445851509,
+        "inverseOutsideMaxColumnSum": 3.036682589386353,
+        "generalErrorBound": 0.7591706473465882,
+        "measuredResidualBound": 0.19289733164178433,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.02560236751041175,
+        "largestRowMassError": 0.10550214158660057
+      },
+      "1501/5": {
+        "correctOf36": 9,
+        "totalNormalizedControlOf36": 4,
+        "firstRowAt13": [
+          19,
+          4,
+          3,
+          2,
+          6,
+          5
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.12147980951919202,
+        "inverseOutsideMaxColumnSum": 3.1047150514989075,
+        "generalErrorBound": 0.7761787628747269,
+        "measuredResidualBound": 0.19503930977221695,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.02046907338329187,
+        "largestRowMassError": 0.10368537637080426
+      },
+      "1501/6": {
+        "correctOf36": 9,
+        "totalNormalizedControlOf36": 6,
+        "firstRowAt13": [
+          19,
+          4,
+          3,
+          2,
+          5,
+          6
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.10791374586343096,
+        "inverseOutsideMaxColumnSum": 2.9217061414193393,
+        "generalErrorBound": 0.7304265353548348,
+        "measuredResidualBound": 0.19865522158871624,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.022016538064646807,
+        "largestRowMassError": 0.1084600877541133
+      },
+      "1501/7": {
+        "correctOf36": 10,
+        "totalNormalizedControlOf36": 3,
+        "firstRowAt13": [
+          19,
+          4,
+          3,
+          2,
+          5,
+          6
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.11202419309416561,
+        "inverseOutsideMaxColumnSum": 3.240456999923458,
+        "generalErrorBound": 0.8101142499808645,
+        "measuredResidualBound": 0.20717690911270326,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.029115909356771597,
+        "largestRowMassError": 0.10775848498546421
+      },
+      "1501/8": {
+        "correctOf36": 9,
+        "totalNormalizedControlOf36": 3,
+        "firstRowAt13": [
+          20,
+          4,
+          3,
+          1,
+          4,
+          7
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.11463656041580103,
+        "inverseOutsideMaxColumnSum": 2.881404959697385,
+        "generalErrorBound": 0.7203512399243462,
+        "measuredResidualBound": 0.2019012646989223,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.0334729496772753,
+        "largestRowMassError": 0.11368907009354264
+      },
+      "1501/9": {
+        "correctOf36": 7,
+        "totalNormalizedControlOf36": 1,
+        "firstRowAt13": [
+          20,
+          5,
+          2,
+          1,
+          4,
+          6
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.09164585158183063,
+        "inverseOutsideMaxColumnSum": 3.1422353281794626,
+        "generalErrorBound": 0.7855588320448657,
+        "measuredResidualBound": 0.20274141511524166,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.006805771739204725,
+        "largestRowMassError": 0.09704033711688302
+      },
+      "1502/0": {
+        "correctOf36": 5,
+        "totalNormalizedControlOf36": 5,
+        "firstRowAt13": [
+          18,
+          10,
+          0,
+          4,
+          0,
+          9
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.08827148564702335,
+        "inverseOutsideMaxColumnSum": 3.394920154100681,
+        "generalErrorBound": 0.8487300385251703,
+        "measuredResidualBound": 0.23221548275175322,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.0051721832448139654,
+        "largestRowMassError": 0.05565625841564405
+      },
+      "1502/1": {
+        "correctOf36": 7,
+        "totalNormalizedControlOf36": 5,
+        "firstRowAt13": [
+          18,
+          8,
+          0,
+          4,
+          0,
+          9
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.0888082651954204,
+        "inverseOutsideMaxColumnSum": 3.2923822280895014,
+        "generalErrorBound": 0.8230955570223754,
+        "measuredResidualBound": 0.23349793558985785,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.005403253855894869,
+        "largestRowMassError": 0.055365807883530446
+      },
+      "1502/10": {
+        "correctOf36": 8,
+        "totalNormalizedControlOf36": 2,
+        "firstRowAt13": [
+          18,
+          8,
+          2,
+          1,
+          1,
+          10
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.12693766697066347,
+        "inverseOutsideMaxColumnSum": 3.1815731442528317,
+        "generalErrorBound": 0.7953932860632079,
+        "measuredResidualBound": 0.23707988257390306,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.051937666970663474,
+        "largestRowMassError": 0.026902127466541213
+      },
+      "1502/11": {
+        "correctOf36": 7,
+        "totalNormalizedControlOf36": 4,
+        "firstRowAt13": [
+          18,
+          8,
+          2,
+          0,
+          3,
+          9
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.12812194143358238,
+        "inverseOutsideMaxColumnSum": 3.184888721374858,
+        "generalErrorBound": 0.7962221803437145,
+        "measuredResidualBound": 0.22725812628801742,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.05312194143358238,
+        "largestRowMassError": 0.031170092261054407
+      },
+      "1502/12": {
+        "correctOf36": 5,
+        "totalNormalizedControlOf36": 5,
+        "firstRowAt13": [
+          20,
+          5,
+          1,
+          6,
+          1,
+          7
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.09181016741942225,
+        "inverseOutsideMaxColumnSum": 3.048797116857035,
+        "generalErrorBound": 0.7621992792142588,
+        "measuredResidualBound": 0.15545435300123614,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.015117781518401499,
+        "largestRowMassError": 0.03745164672664818
+      },
+      "1502/13": {
+        "correctOf36": 6,
+        "totalNormalizedControlOf36": 5,
+        "firstRowAt13": [
+          20,
+          5,
+          1,
+          5,
+          2,
+          6
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.08261246618707561,
+        "inverseOutsideMaxColumnSum": 3.052890460108015,
+        "generalErrorBound": 0.7632226150270037,
+        "measuredResidualBound": 0.15312097277504866,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.01375767216830981,
+        "largestRowMassError": 0.033191951813091876
+      },
+      "1502/14": {
+        "correctOf36": 8,
+        "totalNormalizedControlOf36": 3,
+        "firstRowAt13": [
+          19,
+          6,
+          2,
+          3,
+          2,
+          7
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.06973979613934723,
+        "inverseOutsideMaxColumnSum": 2.9436123179491984,
+        "generalErrorBound": 0.7359030794872996,
+        "measuredResidualBound": 0.24151205377077317,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.013840008399838072,
+        "largestRowMassError": 0.03327276869172051
+      },
+      "1502/15": {
+        "correctOf36": 8,
+        "totalNormalizedControlOf36": 5,
+        "firstRowAt13": [
+          19,
+          6,
+          2,
+          3,
+          3,
+          7
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.07316847865531705,
+        "inverseOutsideMaxColumnSum": 2.947780265679976,
+        "generalErrorBound": 0.736945066419994,
+        "measuredResidualBound": 0.22260002857704386,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.012156528792705708,
+        "largestRowMassError": 0.032273851871473684
+      },
+      "1502/2": {
+        "correctOf36": 6,
+        "totalNormalizedControlOf36": 5,
+        "firstRowAt13": [
+          17,
+          10,
+          3,
+          0,
+          0,
+          10
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.1340066581873556,
+        "inverseOutsideMaxColumnSum": 3.1934205924564947,
+        "generalErrorBound": 0.7983551481141237,
+        "measuredResidualBound": 0.23698278455215377,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.059006658187355614,
+        "largestRowMassError": 0.04487125168534594
+      },
+      "1502/3": {
+        "correctOf36": 8,
+        "totalNormalizedControlOf36": 5,
+        "firstRowAt13": [
+          18,
+          8,
+          3,
+          0,
+          0,
+          10
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.1311549578726092,
+        "inverseOutsideMaxColumnSum": 3.116150692950528,
+        "generalErrorBound": 0.779037673237632,
+        "measuredResidualBound": 0.23463779399884654,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.0561549578726092,
+        "largestRowMassError": 0.04584213432446126
+      },
+      "1502/4": {
+        "correctOf36": 9,
+        "totalNormalizedControlOf36": 5,
+        "firstRowAt13": [
+          19,
+          7,
+          1,
+          6,
+          -3,
+          7
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.14182134765033064,
+        "inverseOutsideMaxColumnSum": 3.1009815608477633,
+        "generalErrorBound": 0.7752453902119408,
+        "measuredResidualBound": 0.23062778992924493,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.06682134765033064,
+        "largestRowMassError": 0.07410943018769924
+      },
+      "1502/5": {
+        "correctOf36": 7,
+        "totalNormalizedControlOf36": 5,
+        "firstRowAt13": [
+          20,
+          5,
+          1,
+          7,
+          -3,
+          8
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.1409774177846602,
+        "inverseOutsideMaxColumnSum": 2.9923060951342495,
+        "generalErrorBound": 0.7480765237835624,
+        "measuredResidualBound": 0.22920302049407842,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.06597741778466018,
+        "largestRowMassError": 0.07496677257584339
+      },
+      "1502/6": {
+        "correctOf36": 5,
+        "totalNormalizedControlOf36": 4,
+        "firstRowAt13": [
+          19,
+          8,
+          0,
+          3,
+          0,
+          8
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.090605428147474,
+        "inverseOutsideMaxColumnSum": 2.961118201523084,
+        "generalErrorBound": 0.740279550380771,
+        "measuredResidualBound": 0.22547150408022493,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.0020512818593748333,
+        "largestRowMassError": 0.0962457157373279
+      },
+      "1502/7": {
+        "correctOf36": 7,
+        "totalNormalizedControlOf36": 4,
+        "firstRowAt13": [
+          19,
+          6,
+          1,
+          4,
+          0,
+          8
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.08133973374358991,
+        "inverseOutsideMaxColumnSum": 2.876279787286494,
+        "generalErrorBound": 0.7190699468216235,
+        "measuredResidualBound": 0.22640750903426657,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.0046622886934079314,
+        "largestRowMassError": 0.10062430288619902
+      },
+      "1502/8": {
+        "correctOf36": 9,
+        "totalNormalizedControlOf36": 3,
+        "firstRowAt13": [
+          18,
+          8,
+          1,
+          4,
+          0,
+          9
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.08512974053203864,
+        "inverseOutsideMaxColumnSum": 3.3518243687192806,
+        "generalErrorBound": 0.8379560921798201,
+        "measuredResidualBound": 0.24815297480267956,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.0003819630625283978,
+        "largestRowMassError": 0.027477942784306698
+      },
+      "1502/9": {
+        "correctOf36": 9,
+        "totalNormalizedControlOf36": 5,
+        "firstRowAt13": [
+          18,
+          8,
+          1,
+          3,
+          2,
+          9
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.08547995543814324,
+        "inverseOutsideMaxColumnSum": 3.356260311215228,
+        "generalErrorBound": 0.839065077803807,
+        "measuredResidualBound": 0.22950250219897375,
+        "allCountsCertifiedByBound": false,
+        "minEntry": -0.0013075002358537702,
+        "largestRowMassError": 0.02828111276560949
+      }
+    },
+    "64": {
+      "1501/0": {
+        "correctOf36": 34,
+        "totalNormalizedControlOf36": 11,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.017682064580374704,
+        "inverseOutsideMaxColumnSum": 2.6744198942576753,
+        "generalErrorBound": 0.08357562169555235,
+        "measuredResidualBound": 0.03042592140519154,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.045612980332641405,
+        "largestRowMassError": 0.011344024869064615
+      },
+      "1501/1": {
+        "correctOf36": 34,
+        "totalNormalizedControlOf36": 11,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.01764739226954958,
+        "inverseOutsideMaxColumnSum": 2.662897187040801,
+        "generalErrorBound": 0.08321553709502504,
+        "measuredResidualBound": 0.03042541549304433,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04590303948689834,
+        "largestRowMassError": 0.010158083800964113
+      },
+      "1501/10": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 11,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.011834635359441186,
+        "inverseOutsideMaxColumnSum": 2.6699500330113892,
+        "generalErrorBound": 0.08343593853160591,
+        "measuredResidualBound": 0.023949295487342048,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.038165364640558815,
+        "largestRowMassError": 0.008666206822212775
+      },
+      "1501/11": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 11,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.01074509560771386,
+        "inverseOutsideMaxColumnSum": 2.677070762382887,
+        "generalErrorBound": 0.08365846132446522,
+        "measuredResidualBound": 0.02784595727226306,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04156892803696441,
+        "largestRowMassError": 0.010604300898557344
+      },
+      "1501/12": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.012216196312559283,
+        "inverseOutsideMaxColumnSum": 2.7020261343117067,
+        "generalErrorBound": 0.08443831669724083,
+        "measuredResidualBound": 0.025588858946258185,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04604592382476047,
+        "largestRowMassError": 0.009113217506692795
+      },
+      "1501/13": {
+        "correctOf36": 35,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.01254906921438754,
+        "inverseOutsideMaxColumnSum": 2.702717407390338,
+        "generalErrorBound": 0.08445991898094807,
+        "measuredResidualBound": 0.02603231743282166,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04825973523520611,
+        "largestRowMassError": 0.009855539723470754
+      },
+      "1501/14": {
+        "correctOf36": 35,
+        "totalNormalizedControlOf36": 11,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.012558540293913756,
+        "inverseOutsideMaxColumnSum": 2.670991609030565,
+        "generalErrorBound": 0.08346848778220516,
+        "measuredResidualBound": 0.0210634215870935,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.03744145970608624,
+        "largestRowMassError": 0.008083098781755973
+      },
+      "1501/15": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.010460214100120853,
+        "inverseOutsideMaxColumnSum": 2.687523612487898,
+        "generalErrorBound": 0.08398511289024681,
+        "measuredResidualBound": 0.025485387260498198,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04557902702134656,
+        "largestRowMassError": 0.010068050750767412
+      },
+      "1501/2": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 11,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.011059036576068527,
+        "inverseOutsideMaxColumnSum": 2.672241323206322,
+        "generalErrorBound": 0.08350754135019756,
+        "measuredResidualBound": 0.023555736979923757,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04277571472833466,
+        "largestRowMassError": 0.011335583733234492
+      },
+      "1501/3": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 11,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.010753233468939232,
+        "inverseOutsideMaxColumnSum": 2.669384924143764,
+        "generalErrorBound": 0.08341827887949263,
+        "measuredResidualBound": 0.023539381400007723,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.043176864111092096,
+        "largestRowMassError": 0.010680586524490677
+      },
+      "1501/4": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.009652524376158246,
+        "inverseOutsideMaxColumnSum": 2.6568291151149426,
+        "generalErrorBound": 0.08302590984734196,
+        "measuredResidualBound": 0.020178320189929003,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.0460055524247849,
+        "largestRowMassError": 0.016748978001189047
+      },
+      "1501/5": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.008982111694299952,
+        "inverseOutsideMaxColumnSum": 2.6576173607228926,
+        "generalErrorBound": 0.08305054252259039,
+        "measuredResidualBound": 0.020293957724290233,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.047048696878988064,
+        "largestRowMassError": 0.015902904917162182
+      },
+      "1501/6": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.01145120222804008,
+        "inverseOutsideMaxColumnSum": 2.694856345185625,
+        "generalErrorBound": 0.08421426078705078,
+        "measuredResidualBound": 0.027908049131428338,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04568118474280741,
+        "largestRowMassError": 0.015623611886274077
+      },
+      "1501/7": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.011777805109685166,
+        "inverseOutsideMaxColumnSum": 2.6956835822324847,
+        "generalErrorBound": 0.08424011194476515,
+        "measuredResidualBound": 0.028320529755131475,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04693660518616982,
+        "largestRowMassError": 0.014766904067061808
+      },
+      "1501/8": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.01180419785281687,
+        "inverseOutsideMaxColumnSum": 2.6959130034667345,
+        "generalErrorBound": 0.08424728135833545,
+        "measuredResidualBound": 0.026033395162785546,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.045300186756270774,
+        "largestRowMassError": 0.010183591671044956
+      },
+      "1501/9": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.011726530575637278,
+        "inverseOutsideMaxColumnSum": 2.6952062436639603,
+        "generalErrorBound": 0.08422519511449876,
+        "measuredResidualBound": 0.02603250189988048,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.045929654047256824,
+        "largestRowMassError": 0.00832990601133888
+      },
+      "1502/0": {
+        "correctOf36": 34,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          6
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.012915787986441477,
+        "inverseOutsideMaxColumnSum": 2.6465230234063655,
+        "generalErrorBound": 0.08270384448144892,
+        "measuredResidualBound": 0.026174554230975394,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04152489540526273,
+        "largestRowMassError": 0.008752259030603322
+      },
+      "1502/1": {
+        "correctOf36": 34,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          6
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.012915787986441477,
+        "inverseOutsideMaxColumnSum": 2.6465230234063655,
+        "generalErrorBound": 0.08270384448144892,
+        "measuredResidualBound": 0.026174554230975394,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04152489540526273,
+        "largestRowMassError": 0.008752259030603322
+      },
+      "1502/10": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.012398436343383163,
+        "inverseOutsideMaxColumnSum": 2.6472610732692017,
+        "generalErrorBound": 0.08272690853966255,
+        "measuredResidualBound": 0.023760565961564187,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04199419316432603,
+        "largestRowMassError": 0.008231636218467488
+      },
+      "1502/11": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.012398436343383163,
+        "inverseOutsideMaxColumnSum": 2.6472610732692017,
+        "generalErrorBound": 0.08272690853966255,
+        "measuredResidualBound": 0.023760565961564187,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04199419316432603,
+        "largestRowMassError": 0.008231636218467488
+      },
+      "1502/12": {
+        "correctOf36": 35,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.013746495622819516,
+        "inverseOutsideMaxColumnSum": 2.6648454857189177,
+        "generalErrorBound": 0.08327642142871618,
+        "measuredResidualBound": 0.02126207524354661,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.040996883543005055,
+        "largestRowMassError": 0.008883865589361316
+      },
+      "1502/13": {
+        "correctOf36": 35,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.013746495622819516,
+        "inverseOutsideMaxColumnSum": 2.6648454857189177,
+        "generalErrorBound": 0.08327642142871618,
+        "measuredResidualBound": 0.02126207524354661,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.040996883543005055,
+        "largestRowMassError": 0.008883865589361316
+      },
+      "1502/14": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.010070777625813345,
+        "inverseOutsideMaxColumnSum": 2.6659826398612005,
+        "generalErrorBound": 0.08331195749566252,
+        "measuredResidualBound": 0.021225911473483135,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04149201701611786,
+        "largestRowMassError": 0.008869072670584606
+      },
+      "1502/15": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.010070777625813345,
+        "inverseOutsideMaxColumnSum": 2.6659826398612005,
+        "generalErrorBound": 0.08331195749566252,
+        "measuredResidualBound": 0.021225911473483135,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04149201701611786,
+        "largestRowMassError": 0.008869072670584606
+      },
+      "1502/2": {
+        "correctOf36": 33,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          6
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.012854934860976759,
+        "inverseOutsideMaxColumnSum": 2.657182246938365,
+        "generalErrorBound": 0.08303694521682391,
+        "measuredResidualBound": 0.02599236165918317,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04224257982602775,
+        "largestRowMassError": 0.007984043271936369
+      },
+      "1502/3": {
+        "correctOf36": 33,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          6
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.012854934860976759,
+        "inverseOutsideMaxColumnSum": 2.657182246938365,
+        "generalErrorBound": 0.08303694521682391,
+        "measuredResidualBound": 0.02599236165918317,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04224257982602775,
+        "largestRowMassError": 0.007984043271936369
+      },
+      "1502/4": {
+        "correctOf36": 35,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.015227497511040551,
+        "inverseOutsideMaxColumnSum": 2.665617868478823,
+        "generalErrorBound": 0.08330055838996323,
+        "measuredResidualBound": 0.023860230400687594,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04101010935692214,
+        "largestRowMassError": 0.009375168954093776
+      },
+      "1502/5": {
+        "correctOf36": 35,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.015227497511040551,
+        "inverseOutsideMaxColumnSum": 2.665617868478823,
+        "generalErrorBound": 0.08330055838996323,
+        "measuredResidualBound": 0.023860230400687594,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04101010935692214,
+        "largestRowMassError": 0.009375168954093776
+      },
+      "1502/6": {
+        "correctOf36": 35,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          6
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.013770572139521637,
+        "inverseOutsideMaxColumnSum": 2.677522450721022,
+        "generalErrorBound": 0.08367257658503194,
+        "measuredResidualBound": 0.028383367322789656,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.041939740814277926,
+        "largestRowMassError": 0.010249957037099579
+      },
+      "1502/7": {
+        "correctOf36": 35,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          6
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.013770572139521637,
+        "inverseOutsideMaxColumnSum": 2.677522450721022,
+        "generalErrorBound": 0.08367257658503194,
+        "measuredResidualBound": 0.028383367322789656,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.041939740814277926,
+        "largestRowMassError": 0.010249957037099579
+      },
+      "1502/8": {
+        "correctOf36": 35,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          6
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.012647626189023415,
+        "inverseOutsideMaxColumnSum": 2.646026389599856,
+        "generalErrorBound": 0.0826883246749955,
+        "measuredResidualBound": 0.02616903021012365,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04141396740965069,
+        "largestRowMassError": 0.008189005194698725
+      },
+      "1502/9": {
+        "correctOf36": 35,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          6
+        ],
+        "heldAt13Of32": 0,
+        "maximumEntryError": 0.012647626189023415,
+        "inverseOutsideMaxColumnSum": 2.646026389599856,
+        "generalErrorBound": 0.0826883246749955,
+        "measuredResidualBound": 0.02616903021012365,
+        "allCountsCertifiedByBound": false,
+        "minEntry": 0.04141396740965069,
+        "largestRowMassError": 0.008189005194698725
+      }
+    },
+    "512": {
+      "1501/0": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0016378711449292998,
+        "inverseOutsideMaxColumnSum": 2.642448206404082,
+        "generalErrorBound": 0.010322063306265946,
+        "measuredResidualBound": 0.0025011405401662305,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.04931889091282716,
+        "largestRowMassError": 0.0009146961001269557
+      },
+      "1501/1": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0015828653043687044,
+        "inverseOutsideMaxColumnSum": 2.642027899865401,
+        "generalErrorBound": 0.010320421483849223,
+        "measuredResidualBound": 0.0025334189278502835,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.04896125979393017,
+        "largestRowMassError": 0.0010221622406661396
+      },
+      "1501/10": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0015389356456467656,
+        "inverseOutsideMaxColumnSum": 2.642006668423151,
+        "generalErrorBound": 0.010320338548527933,
+        "measuredResidualBound": 0.002878712477924353,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.04988916558035229,
+        "largestRowMassError": 0.0013113126100736039
+      },
+      "1501/11": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0014380425577183774,
+        "inverseOutsideMaxColumnSum": 2.641604428450318,
+        "generalErrorBound": 0.010318767298634055,
+        "measuredResidualBound": 0.00322655936854597,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.04990136837219154,
+        "largestRowMassError": 0.0015090394365512955
+      },
+      "1501/12": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.00159094250010289,
+        "inverseOutsideMaxColumnSum": 2.643983768984771,
+        "generalErrorBound": 0.010328061597596761,
+        "measuredResidualBound": 0.003895739645719337,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.048836453093074536,
+        "largestRowMassError": 0.0010561908626096949
+      },
+      "1501/13": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0011948201525643343,
+        "inverseOutsideMaxColumnSum": 2.643509783029789,
+        "generalErrorBound": 0.010326210089960113,
+        "measuredResidualBound": 0.0036347209815100483,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.049388200663811284,
+        "largestRowMassError": 0.001466647382070969
+      },
+      "1501/14": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0016110269512096252,
+        "inverseOutsideMaxColumnSum": 2.643238889798641,
+        "generalErrorBound": 0.010325151913275942,
+        "measuredResidualBound": 0.003363455185511056,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.04887614734528452,
+        "largestRowMassError": 0.0010418734575987456
+      },
+      "1501/15": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0014684157724839666,
+        "inverseOutsideMaxColumnSum": 2.642640547883074,
+        "generalErrorBound": 0.010322814640168258,
+        "measuredResidualBound": 0.0033643000890511625,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.04879499473489031,
+        "largestRowMassError": 0.001412461832318419
+      },
+      "1501/2": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.001301388277146234,
+        "inverseOutsideMaxColumnSum": 2.642829502155583,
+        "generalErrorBound": 0.010323552742795247,
+        "measuredResidualBound": 0.002859883022947017,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.04970928345084807,
+        "largestRowMassError": 0.001443641996028736
+      },
+      "1501/3": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0012842878270928138,
+        "inverseOutsideMaxColumnSum": 2.643501947759178,
+        "generalErrorBound": 0.010326179483434289,
+        "measuredResidualBound": 0.0028631920913666244,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.0490545022577454,
+        "largestRowMassError": 0.0012716655238240292
+      },
+      "1501/4": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.002010296151341855,
+        "inverseOutsideMaxColumnSum": 2.640679362180372,
+        "generalErrorBound": 0.010315153758517078,
+        "measuredResidualBound": 0.0037955236670024267,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.049303247617192646,
+        "largestRowMassError": 0.00152402026571703
+      },
+      "1501/5": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.001964133121622088,
+        "inverseOutsideMaxColumnSum": 2.640083023958393,
+        "generalErrorBound": 0.010312824312337472,
+        "measuredResidualBound": 0.0037952642610668517,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.049378327065036226,
+        "largestRowMassError": 0.0016686974407507547
+      },
+      "1501/6": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0017828128906308323,
+        "inverseOutsideMaxColumnSum": 2.6396196306033457,
+        "generalErrorBound": 0.01031101418204432,
+        "measuredResidualBound": 0.003916557842553541,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.04923241684460225,
+        "largestRowMassError": 0.0014738040058959435
+      },
+      "1501/7": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0015724783740446993,
+        "inverseOutsideMaxColumnSum": 2.6408889837361773,
+        "generalErrorBound": 0.010315972592719443,
+        "measuredResidualBound": 0.003608221043470593,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.04924752760852811,
+        "largestRowMassError": 0.0014923897670753063
+      },
+      "1501/8": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0014539628771149467,
+        "inverseOutsideMaxColumnSum": 2.643719000288544,
+        "generalErrorBound": 0.010327027344877124,
+        "measuredResidualBound": 0.0027102959207972923,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.04961441812018494,
+        "largestRowMassError": 0.0012858088000811702
+      },
+      "1501/9": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.001500050514319373,
+        "inverseOutsideMaxColumnSum": 2.643450245392939,
+        "generalErrorBound": 0.010325977521066168,
+        "measuredResidualBound": 0.0032929076612487652,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.049708975484853965,
+        "largestRowMassError": 0.001671593170462385
+      },
+      "1502/0": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0016639632799850658,
+        "inverseOutsideMaxColumnSum": 2.6404492497960197,
+        "generalErrorBound": 0.010314254882015702,
+        "measuredResidualBound": 0.0032530754309837134,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.048336036720014935,
+        "largestRowMassError": 0.0010221902730210607
+      },
+      "1502/1": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0016541467807560147,
+        "inverseOutsideMaxColumnSum": 2.6402917946288076,
+        "generalErrorBound": 0.01031363982276878,
+        "measuredResidualBound": 0.0032526764980689614,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.048345853219243985,
+        "largestRowMassError": 0.001181402045210407
+      },
+      "1502/10": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.001865621395849069,
+        "inverseOutsideMaxColumnSum": 2.6424062048767802,
+        "generalErrorBound": 0.010321899237799923,
+        "measuredResidualBound": 0.003723004136444459,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.04813437860415093,
+        "largestRowMassError": 0.0006443192016277963
+      },
+      "1502/11": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0014098390149419723,
+        "inverseOutsideMaxColumnSum": 2.6409026968039107,
+        "generalErrorBound": 0.010316026159390276,
+        "measuredResidualBound": 0.003023934597368316,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.04886523742984842,
+        "largestRowMassError": 0.0005634263876862762
+      },
+      "1502/12": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0014356514378567828,
+        "inverseOutsideMaxColumnSum": 2.641947307412705,
+        "generalErrorBound": 0.01032010666958088,
+        "measuredResidualBound": 0.002297659636920366,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.049753315415873765,
+        "largestRowMassError": 0.001135968110040194
+      },
+      "1502/13": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0012143778656529202,
+        "inverseOutsideMaxColumnSum": 2.643282177461764,
+        "generalErrorBound": 0.010325321005710016,
+        "measuredResidualBound": 0.0024064063871057748,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.04987619088905871,
+        "largestRowMassError": 0.001288844584792014
+      },
+      "1502/14": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.001203929473211336,
+        "inverseOutsideMaxColumnSum": 2.645511507415115,
+        "generalErrorBound": 0.010334029325840294,
+        "measuredResidualBound": 0.0024071022501990567,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.049859811446754596,
+        "largestRowMassError": 0.0008992348251798115
+      },
+      "1502/15": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0012392298752540848,
+        "inverseOutsideMaxColumnSum": 2.643999681860463,
+        "generalErrorBound": 0.010328123757267434,
+        "measuredResidualBound": 0.0025742044151536637,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.049235733787109326,
+        "largestRowMassError": 0.0010297210903951527
+      },
+      "1502/2": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0019370834984557522,
+        "inverseOutsideMaxColumnSum": 2.6403056230129307,
+        "generalErrorBound": 0.01031369383989426,
+        "measuredResidualBound": 0.00366436113233423,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.04806291650154425,
+        "largestRowMassError": 0.0010508231126216889
+      },
+      "1502/3": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.001427159722654403,
+        "inverseOutsideMaxColumnSum": 2.640001843634944,
+        "generalErrorBound": 0.010312507201699,
+        "measuredResidualBound": 0.0029127052618354676,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.04878702726476743,
+        "largestRowMassError": 0.0009041684097101635
+      },
+      "1502/4": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0016447211305628624,
+        "inverseOutsideMaxColumnSum": 2.640454215191744,
+        "generalErrorBound": 0.01031427427809275,
+        "measuredResidualBound": 0.002519713165024547,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.04964745719222314,
+        "largestRowMassError": 0.0014835822760134682
+      },
+      "1502/5": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0015921453854031977,
+        "inverseOutsideMaxColumnSum": 2.640470052617318,
+        "generalErrorBound": 0.010314336143036399,
+        "measuredResidualBound": 0.002453946847264793,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.0498488194047638,
+        "largestRowMassError": 0.001625422247689925
+      },
+      "1502/6": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0010256760238278946,
+        "inverseOutsideMaxColumnSum": 2.645450748967232,
+        "generalErrorBound": 0.01033379198815325,
+        "measuredResidualBound": 0.0024075041735506474,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.049910423994341514,
+        "largestRowMassError": 0.0011034403433248354
+      },
+      "1502/7": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0015142173542807603,
+        "inverseOutsideMaxColumnSum": 2.6451022154407964,
+        "generalErrorBound": 0.01033243052906561,
+        "measuredResidualBound": 0.002575331943605268,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.049190125343537276,
+        "largestRowMassError": 0.0013005348791968255
+      },
+      "1502/8": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0014295043443522054,
+        "inverseOutsideMaxColumnSum": 2.6411195201528432,
+        "generalErrorBound": 0.010316873125597044,
+        "measuredResidualBound": 0.003068557587188786,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.04950818841132027,
+        "largestRowMassError": 0.0007210964187208546
+      },
+      "1502/9": {
+        "correctOf36": 36,
+        "totalNormalizedControlOf36": 12,
+        "firstRowAt13": [
+          18,
+          7,
+          3,
+          2,
+          3,
+          7
+        ],
+        "heldAt13Of32": 32,
+        "maximumEntryError": 0.0016883121376544447,
+        "inverseOutsideMaxColumnSum": 2.6424614199973213,
+        "generalErrorBound": 0.010322114921864536,
+        "measuredResidualBound": 0.003439366376766789,
+        "allCountsCertifiedByBound": true,
+        "minEntry": 0.048311687862345555,
+        "largestRowMassError": 0.0006949593946832339
+      }
+    }
+  }
+}
