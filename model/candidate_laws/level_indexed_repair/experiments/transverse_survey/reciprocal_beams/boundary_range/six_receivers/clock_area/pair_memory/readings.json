@@ -1,0 +1,473 @@
+{
+  "pair": {
+    "heldPairs": 256,
+    "firstForgotten": 32,
+    "independentAgreement": {
+      "-1/2/-1/2": "5/8",
+      "-1/2/0": "1/2",
+      "-1/2/1/2": "3/8",
+      "0/-1/2": "1/2",
+      "0/0": "1/2",
+      "0/1/2": "1/2",
+      "1/2/-1/2": "3/8",
+      "1/2/0": "1/2",
+      "1/2/1/2": "5/8"
+    },
+    "repeatingFirstAgreement": "1",
+    "ticketExamples": {
+      "0/0": {
+        "15": {
+          "counts": [
+            0,
+            0
+          ],
+          "parityAnswers": [
+            1,
+            1
+          ],
+          "localCredits": [
+            1877,
+            1880,
+            1882
+          ],
+          "lastTicket": [
+            15,
+            2,
+            630
+          ],
+          "issueCredit": 1880,
+          "receiptCredit": 1831
+        },
+        "30": {
+          "counts": [
+            0,
+            0
+          ],
+          "parityAnswers": [
+            1,
+            1
+          ],
+          "localCredits": [
+            1827,
+            1829,
+            1831
+          ],
+          "lastTicket": [
+            30,
+            0,
+            613
+          ],
+          "issueCredit": 1831,
+          "receiptCredit": 1882
+        }
+      },
+      "0/1": {
+        "15": {
+          "counts": [
+            0,
+            1
+          ],
+          "parityAnswers": [
+            0,
+            0
+          ],
+          "localCredits": [
+            1877,
+            1881,
+            1882
+          ],
+          "lastTicket": [
+            15,
+            2,
+            629
+          ],
+          "issueCredit": 1881,
+          "receiptCredit": 1831
+        },
+        "30": {
+          "counts": [
+            0,
+            1
+          ],
+          "parityAnswers": [
+            0,
+            0
+          ],
+          "localCredits": [
+            1827,
+            1830,
+            1831
+          ],
+          "lastTicket": [
+            30,
+            0,
+            613
+          ],
+          "issueCredit": 1831,
+          "receiptCredit": 1882
+        }
+      },
+      "1/0": {
+        "15": {
+          "counts": [
+            0,
+            1
+          ],
+          "parityAnswers": [
+            0,
+            0
+          ],
+          "localCredits": [
+            1877,
+            1881,
+            1882
+          ],
+          "lastTicket": [
+            15,
+            2,
+            629
+          ],
+          "issueCredit": 1881,
+          "receiptCredit": 1831
+        },
+        "30": {
+          "counts": [
+            0,
+            1
+          ],
+          "parityAnswers": [
+            0,
+            0
+          ],
+          "localCredits": [
+            1827,
+            1830,
+            1831
+          ],
+          "lastTicket": [
+            30,
+            0,
+            613
+          ],
+          "issueCredit": 1831,
+          "receiptCredit": 1882
+        }
+      },
+      "1/1": {
+        "15": {
+          "counts": [
+            0,
+            0
+          ],
+          "parityAnswers": [
+            1,
+            1
+          ],
+          "localCredits": [
+            1877,
+            1880,
+            1882
+          ],
+          "lastTicket": [
+            15,
+            2,
+            630
+          ],
+          "issueCredit": 1880,
+          "receiptCredit": 1831
+        },
+        "30": {
+          "counts": [
+            0,
+            0
+          ],
+          "parityAnswers": [
+            1,
+            1
+          ],
+          "localCredits": [
+            1827,
+            1829,
+            1831
+          ],
+          "lastTicket": [
+            30,
+            0,
+            613
+          ],
+          "issueCredit": 1831,
+          "receiptCredit": 1882
+        }
+      }
+    }
+  },
+  "recurrence": {
+    "0/0": {
+      "paidTo30": [
+        0
+      ],
+      "harmonicScore": "0",
+      "stoppedOnMatch": true,
+      "ticketsAt30": [
+        []
+      ]
+    },
+    "0/1/0": {
+      "paidTo30": [
+        6,
+        0
+      ],
+      "harmonicScore": "1",
+      "stoppedOnMatch": true,
+      "ticketsAt30": [
+        [
+          [
+            15,
+            2,
+            630
+          ],
+          [
+            15,
+            2,
+            631
+          ],
+          [
+            15,
+            2,
+            632
+          ],
+          [
+            15,
+            2,
+            633
+          ],
+          [
+            15,
+            2,
+            634
+          ],
+          [
+            15,
+            2,
+            635
+          ]
+        ],
+        []
+      ]
+    },
+    "0/1/2/0": {
+      "paidTo30": [
+        6,
+        3,
+        0
+      ],
+      "harmonicScore": "3/2",
+      "stoppedOnMatch": true,
+      "ticketsAt30": [
+        [
+          [
+            15,
+            2,
+            630
+          ],
+          [
+            15,
+            2,
+            631
+          ],
+          [
+            15,
+            2,
+            632
+          ],
+          [
+            15,
+            2,
+            633
+          ],
+          [
+            15,
+            2,
+            634
+          ],
+          [
+            15,
+            2,
+            635
+          ]
+        ],
+        [
+          [
+            15,
+            2,
+            795
+          ],
+          [
+            15,
+            2,
+            796
+          ],
+          [
+            15,
+            2,
+            797
+          ]
+        ],
+        []
+      ]
+    },
+    "0/1/2/4": {
+      "paidTo30": [
+        6,
+        3,
+        2
+      ],
+      "harmonicScore": "11/6",
+      "stoppedOnMatch": false,
+      "ticketsAt30": [
+        [
+          [
+            15,
+            2,
+            630
+          ],
+          [
+            15,
+            2,
+            631
+          ],
+          [
+            15,
+            2,
+            632
+          ],
+          [
+            15,
+            2,
+            633
+          ],
+          [
+            15,
+            2,
+            634
+          ],
+          [
+            15,
+            2,
+            635
+          ]
+        ],
+        [
+          [
+            15,
+            2,
+            795
+          ],
+          [
+            15,
+            2,
+            796
+          ],
+          [
+            15,
+            2,
+            797
+          ]
+        ],
+        [
+          [
+            15,
+            2,
+            961
+          ],
+          [
+            15,
+            2,
+            962
+          ]
+        ]
+      ]
+    },
+    "1/0/3/1": {
+      "paidTo30": [
+        6,
+        3,
+        0
+      ],
+      "harmonicScore": "3/2",
+      "stoppedOnMatch": true,
+      "ticketsAt30": [
+        [
+          [
+            15,
+            2,
+            630
+          ],
+          [
+            15,
+            2,
+            631
+          ],
+          [
+            15,
+            2,
+            632
+          ],
+          [
+            15,
+            2,
+            633
+          ],
+          [
+            15,
+            2,
+            634
+          ],
+          [
+            15,
+            2,
+            635
+          ]
+        ],
+        [
+          [
+            15,
+            2,
+            795
+          ],
+          [
+            15,
+            2,
+            796
+          ],
+          [
+            15,
+            2,
+            797
+          ]
+        ],
+        []
+      ]
+    },
+    "1/1": {
+      "paidTo30": [
+        0
+      ],
+      "harmonicScore": "0",
+      "stoppedOnMatch": true,
+      "ticketsAt30": [
+        []
+      ]
+    }
+  },
+  "equalAdjacentSignDistributions": {
+    "cycle": [
+      "0/0",
+      "0/1/2/0",
+      "1/1",
+      "1/0/3/1"
+    ],
+    "periodic": "3/4",
+    "independent": "2/3"
+  }
+}

@@ -1,0 +1,373 @@
+{
+  "opening": 1503,
+  "paidControlsAndTrials": 54,
+  "receivingSurveyWindows": 144,
+  "menus": [
+    {
+      "qualifiedFrequency": "1/4",
+      "exponentialEntropySlopePerEarlyFraction": "3",
+      "exponentialEntropySlopePerReversedFraction": "1/3",
+      "trueReversedBlind": [
+        "1/4",
+        "3/4",
+        "1"
+      ],
+      "maximumCountTable": [
+        [
+          "1/32",
+          "3/16",
+          "1/32"
+        ],
+        [
+          "3/16",
+          "1/8",
+          "3/16"
+        ],
+        [
+          "1/32",
+          "3/16",
+          "1/32"
+        ]
+      ],
+      "sameMargsAndWorkAlternative": [
+        [
+          "1/16",
+          "3/16",
+          "0"
+        ],
+        [
+          "3/16",
+          "1/8",
+          "3/16"
+        ],
+        [
+          "0",
+          "3/16",
+          "1/16"
+        ]
+      ],
+      "eventX0Y0": [
+        "1/32",
+        "1/16"
+      ],
+      "jointEntropyDeficit": {
+        "denominator": 8,
+        "exponential": "2"
+      },
+      "withinCellClockPatterns": [
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          3,
+          4
+        ]
+      ],
+      "completePlacementEntropyDeficitWithSameJoint": {
+        "denominator": 8,
+        "exponential": "2"
+      },
+      "differentBlindNineCellMaximum": [
+        [
+          "1/20",
+          "3/16",
+          "1/20"
+        ],
+        [
+          "3/16",
+          "1/20",
+          "3/16"
+        ],
+        [
+          "1/20",
+          "3/16",
+          "1/20"
+        ]
+      ],
+      "twelveClockWordsEntropyDeficitAtFixedWork": {
+        "denominator": 2,
+        "exponential": "9/8"
+      }
+    },
+    {
+      "qualifiedFrequency": "1/2",
+      "exponentialEntropySlopePerEarlyFraction": "1",
+      "exponentialEntropySlopePerReversedFraction": "1",
+      "trueReversedBlind": [
+        "1/2",
+        "1/2",
+        "1"
+      ],
+      "maximumCountTable": [
+        [
+          "1/16",
+          "1/8",
+          "1/16"
+        ],
+        [
+          "1/8",
+          "1/4",
+          "1/8"
+        ],
+        [
+          "1/16",
+          "1/8",
+          "1/16"
+        ]
+      ],
+      "sameMargsAndWorkAlternative": [
+        [
+          "1/8",
+          "1/8",
+          "0"
+        ],
+        [
+          "1/8",
+          "1/4",
+          "1/8"
+        ],
+        [
+          "0",
+          "1/8",
+          "1/8"
+        ]
+      ],
+      "eventX0Y0": [
+        "1/16",
+        "1/8"
+      ],
+      "jointEntropyDeficit": {
+        "denominator": 4,
+        "exponential": "2"
+      },
+      "withinCellClockPatterns": [
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          3,
+          4
+        ]
+      ],
+      "completePlacementEntropyDeficitWithSameJoint": {
+        "denominator": 4,
+        "exponential": "2"
+      },
+      "differentBlindNineCellMaximum": [
+        [
+          "1/10",
+          "1/8",
+          "1/10"
+        ],
+        [
+          "1/8",
+          "1/10",
+          "1/8"
+        ],
+        [
+          "1/10",
+          "1/8",
+          "1/10"
+        ]
+      ],
+      "twelveClockWordsEntropyDeficitAtFixedWork": {
+        "denominator": 2,
+        "exponential": "9/8"
+      }
+    },
+    {
+      "qualifiedFrequency": "3/4",
+      "exponentialEntropySlopePerEarlyFraction": "1/3",
+      "exponentialEntropySlopePerReversedFraction": "3",
+      "trueReversedBlind": [
+        "3/4",
+        "1/4",
+        "1"
+      ],
+      "maximumCountTable": [
+        [
+          "3/32",
+          "1/16",
+          "3/32"
+        ],
+        [
+          "1/16",
+          "3/8",
+          "1/16"
+        ],
+        [
+          "3/32",
+          "1/16",
+          "3/32"
+        ]
+      ],
+      "sameMargsAndWorkAlternative": [
+        [
+          "3/16",
+          "1/16",
+          "0"
+        ],
+        [
+          "1/16",
+          "3/8",
+          "1/16"
+        ],
+        [
+          "0",
+          "1/16",
+          "3/16"
+        ]
+      ],
+      "eventX0Y0": [
+        "3/32",
+        "3/16"
+      ],
+      "jointEntropyDeficit": {
+        "denominator": 8,
+        "exponential": "8"
+      },
+      "withinCellClockPatterns": [
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          3,
+          4
+        ]
+      ],
+      "completePlacementEntropyDeficitWithSameJoint": {
+        "denominator": 8,
+        "exponential": "8"
+      },
+      "differentBlindNineCellMaximum": [
+        [
+          "3/20",
+          "1/16",
+          "3/20"
+        ],
+        [
+          "1/16",
+          "3/20",
+          "1/16"
+        ],
+        [
+          "3/20",
+          "1/16",
+          "3/20"
+        ]
+      ],
+      "twelveClockWordsEntropyDeficitAtFixedWork": {
+        "denominator": 2,
+        "exponential": "9/8"
+      }
+    },
+    {
+      "qualifiedFrequency": "5/8",
+      "exponentialEntropySlopePerEarlyFraction": "3/5",
+      "exponentialEntropySlopePerReversedFraction": "5/3",
+      "trueReversedBlind": [
+        "5/8",
+        "3/8",
+        "1"
+      ],
+      "maximumCountTable": [
+        [
+          "5/64",
+          "3/32",
+          "5/64"
+        ],
+        [
+          "3/32",
+          "5/16",
+          "3/32"
+        ],
+        [
+          "5/64",
+          "3/32",
+          "5/64"
+        ]
+      ],
+      "sameMargsAndWorkAlternative": [
+        [
+          "5/32",
+          "3/32",
+          "0"
+        ],
+        [
+          "3/32",
+          "5/16",
+          "3/32"
+        ],
+        [
+          "0",
+          "3/32",
+          "5/32"
+        ]
+      ],
+      "eventX0Y0": [
+        "5/64",
+        "5/32"
+      ],
+      "jointEntropyDeficit": {
+        "denominator": 16,
+        "exponential": "32"
+      },
+      "withinCellClockPatterns": [
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          3,
+          4
+        ]
+      ],
+      "completePlacementEntropyDeficitWithSameJoint": {
+        "denominator": 16,
+        "exponential": "32"
+      },
+      "differentBlindNineCellMaximum": [
+        [
+          "1/8",
+          "3/32",
+          "1/8"
+        ],
+        [
+          "3/32",
+          "1/8",
+          "3/32"
+        ],
+        [
+          "1/8",
+          "3/32",
+          "1/8"
+        ]
+      ],
+      "twelveClockWordsEntropyDeficitAtFixedWork": {
+        "denominator": 2,
+        "exponential": "9/8"
+      }
+    }
+  ],
+  "areaInFixedDetectorCoordinates": {
+    "rimExcess": "0",
+    "sidesSquared": [
+      "1/4",
+      "1/4",
+      "3/4"
+    ],
+    "ratio": "1",
+    "normalizedAreaSquared": "3/16"
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "heldOpening": 1502,
+  "tests": {
+    "beforeLottery": {
+      "recordedComparisons": [
+        [
+          "science2",
+          false
+        ]
+      ],
+      "rejectedCoins": 0,
+      "decision": "unused",
+      "paidBeforeMark": 1,
+      "ticketsAt30": [
+        [
+          15,
+          2,
+          629
+        ],
+        [
+          51,
+          0,
+          583
+        ]
+      ],
+      "receiptCreditsAt30": [
+        1827,
+        1828
+      ]
+    },
+    "fixedHorizon": {
+      "recordedComparisons": [
+        [
+          "science2",
+          true
+        ],
+        [
+          "coinFirst",
+          false
+        ],
+        [
+          "coinSecond",
+          true
+        ],
+        [
+          "science3",
+          true
+        ]
+      ],
+      "rejectedCoins": 0,
+      "decision": "continue",
+      "paidBeforeMark": 0,
+      "ticketsAt30": [
+        [
+          51,
+          0,
+          917
+        ]
+      ],
+      "receiptCreditsAt30": [
+        3018
+      ]
+    },
+    "lotteryContinues": {
+      "recordedComparisons": [
+        [
+          "science2",
+          true
+        ],
+        [
+          "coinFirst",
+          false
+        ],
+        [
+          "coinSecond",
+          true
+        ],
+        [
+          "science3",
+          false
+        ]
+      ],
+      "rejectedCoins": 0,
+      "decision": "continue",
+      "paidBeforeMark": 1,
+      "ticketsAt30": [
+        [
+          15,
+          2,
+          1071
+        ],
+        [
+          51,
+          0,
+          917
+        ]
+      ],
+      "receiptCreditsAt30": [
+        3018,
+        3019
+      ]
+    },
+    "lotteryStops": {
+      "recordedComparisons": [
+        [
+          "science2",
+          true
+        ],
+        [
+          "coinFirst",
+          true
+        ],
+        [
+          "coinSecond",
+          false
+        ]
+      ],
+      "rejectedCoins": 0,
+      "decision": "stop",
+      "paidBeforeMark": 0,
+      "ticketsAt30": [
+        [
+          51,
+          0,
+          805
+        ]
+      ],
+      "receiptCreditsAt30": [
+        2618
+      ]
+    },
+    "oddReference": {
+      "recordedComparisons": [
+        [
+          "science2",
+          false
+        ]
+      ],
+      "rejectedCoins": 0,
+      "decision": "unused",
+      "paidBeforeMark": 1,
+      "ticketsAt30": [
+        [
+          15,
+          2,
+          629
+        ],
+        [
+          51,
+          0,
+          583
+        ]
+      ],
+      "receiptCreditsAt30": [
+        1827,
+        1828
+      ]
+    },
+    "rejectedThenContinues": {
+      "recordedComparisons": [
+        [
+          "science2",
+          true
+        ],
+        [
+          "coinFirst",
+          true
+        ],
+        [
+          "coinSecond",
+          true
+        ],
+        [
+          "coinFirst",
+          false
+        ],
+        [
+          "coinSecond",
+          true
+        ],
+        [
+          "science3",
+          false
+        ]
+      ],
+      "rejectedCoins": 1,
+      "decision": "continue",
+      "paidBeforeMark": 1,
+      "ticketsAt30": [
+        [
+          15,
+          2,
+          1363
+        ],
+        [
+          51,
+          0,
+          1137
+        ]
+      ],
+      "receiptCreditsAt30": [
+        3804,
+        3805
+      ]
+    }
+  },
+  "capThreeEarlyTaskProbability": {
+    "-1/2": "15/32",
+    "0": "5/8",
+    "1/2": "15/32"
+  },
+  "positiveHalfSlope": {
+    "3": {
+      "taskSlope": "-5/8",
+      "absoluteSlopeErrorAtMost": "77/144"
+    },
+    "8": {
+      "taskSlope": "-21377/35840",
+      "absoluteSlopeErrorAtMost": "18037/196608"
+    },
+    "16": {
+      "taskSlope": "-670972888009/1209167511552",
+      "absoluteSlopeErrorAtMost": "204471913/25769803776"
+    },
+    "32": {
+      "taskSlope": "-1429092924149652179205537126779/2601343148010370677680268902400",
+      "absoluteSlopeErrorAtMost": "16213926652453585/221360928884514619392"
+    }
+  }
+}
