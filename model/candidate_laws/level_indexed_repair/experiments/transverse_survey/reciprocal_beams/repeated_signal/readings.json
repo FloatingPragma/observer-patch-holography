@@ -1,0 +1,854 @@
+{
+  "0/47/base": {
+    "catcher": 9,
+    "emitter": 47,
+    "intervals": [
+      {
+        "catcherCredits": 1,
+        "emitterCredits": 55,
+        "receiverPeriodOverEmitterPeriod": "1/55",
+        "shots": 144
+      },
+      {
+        "catcherCredits": 1,
+        "emitterCredits": 55,
+        "receiverPeriodOverEmitterPeriod": "1/55",
+        "shots": 144
+      }
+    ],
+    "pilot": null,
+    "pilotReceipts": [],
+    "signals": [
+      {
+        "catcherCreditFromMount": 1,
+        "emitterCreditFromMount": 22,
+        "inputTicket": [
+          47,
+          1,
+          670
+        ],
+        "issue": [
+          47,
+          3861,
+          1851
+        ],
+        "outputTicket": [
+          2,
+          0,
+          646
+        ],
+        "receipt": [
+          9,
+          3864,
+          1931
+        ],
+        "shot": 60
+      },
+      {
+        "catcherCreditFromMount": 2,
+        "emitterCreditFromMount": 77,
+        "inputTicket": [
+          47,
+          1,
+          814
+        ],
+        "issue": [
+          47,
+          4348,
+          1906
+        ],
+        "outputTicket": [
+          2,
+          0,
+          647
+        ],
+        "receipt": [
+          9,
+          3865,
+          1932
+        ],
+        "shot": 204
+      },
+      {
+        "catcherCreditFromMount": 3,
+        "emitterCreditFromMount": 132,
+        "inputTicket": [
+          47,
+          1,
+          958
+        ],
+        "issue": [
+          47,
+          4835,
+          1961
+        ],
+        "outputTicket": [
+          2,
+          0,
+          648
+        ],
+        "receipt": [
+          9,
+          3866,
+          1933
+        ],
+        "shot": 348
+      }
+    ]
+  },
+  "0/47/pilot": {
+    "catcher": 9,
+    "emitter": 47,
+    "intervals": [
+      {
+        "catcherCredits": 2,
+        "emitterCredits": 55,
+        "receiverPeriodOverEmitterPeriod": "2/55",
+        "shots": 144
+      },
+      {
+        "catcherCredits": 2,
+        "emitterCredits": 55,
+        "receiverPeriodOverEmitterPeriod": "2/55",
+        "shots": 144
+      }
+    ],
+    "pilot": 18,
+    "pilotReceipts": [
+      [
+        3865,
+        1932,
+        [
+          18,
+          2,
+          642
+        ]
+      ],
+      [
+        3867,
+        1934,
+        [
+          18,
+          2,
+          643
+        ]
+      ]
+    ],
+    "signals": [
+      {
+        "catcherCreditFromMount": 1,
+        "emitterCreditFromMount": 22,
+        "inputTicket": [
+          47,
+          1,
+          670
+        ],
+        "issue": [
+          47,
+          3861,
+          1851
+        ],
+        "outputTicket": [
+          2,
+          0,
+          646
+        ],
+        "receipt": [
+          9,
+          3864,
+          1931
+        ],
+        "shot": 60
+      },
+      {
+        "catcherCreditFromMount": 3,
+        "emitterCreditFromMount": 77,
+        "inputTicket": [
+          47,
+          1,
+          814
+        ],
+        "issue": [
+          47,
+          4348,
+          1906
+        ],
+        "outputTicket": [
+          2,
+          0,
+          647
+        ],
+        "receipt": [
+          9,
+          3866,
+          1933
+        ],
+        "shot": 204
+      },
+      {
+        "catcherCreditFromMount": 5,
+        "emitterCreditFromMount": 132,
+        "inputTicket": [
+          47,
+          1,
+          958
+        ],
+        "issue": [
+          47,
+          4835,
+          1961
+        ],
+        "outputTicket": [
+          2,
+          0,
+          648
+        ],
+        "receipt": [
+          9,
+          3868,
+          1935
+        ],
+        "shot": 348
+      }
+    ]
+  },
+  "0/9/base": {
+    "catcher": 47,
+    "emitter": 9,
+    "intervals": [
+      {
+        "catcherCredits": 1,
+        "emitterCredits": 55,
+        "receiverPeriodOverEmitterPeriod": "1/55",
+        "shots": 144
+      },
+      {
+        "catcherCredits": 1,
+        "emitterCredits": 55,
+        "receiverPeriodOverEmitterPeriod": "1/55",
+        "shots": 144
+      }
+    ],
+    "pilot": null,
+    "pilotReceipts": [],
+    "signals": [
+      {
+        "catcherCreditFromMount": 1,
+        "emitterCreditFromMount": 54,
+        "inputTicket": [
+          9,
+          2,
+          786
+        ],
+        "issue": [
+          9,
+          4341,
+          1984
+        ],
+        "outputTicket": [
+          30,
+          1,
+          605
+        ],
+        "receipt": [
+          47,
+          3662,
+          1830
+        ],
+        "shot": 142
+      },
+      {
+        "catcherCreditFromMount": 2,
+        "emitterCreditFromMount": 109,
+        "inputTicket": [
+          9,
+          2,
+          930
+        ],
+        "issue": [
+          9,
+          4828,
+          2039
+        ],
+        "outputTicket": [
+          30,
+          1,
+          606
+        ],
+        "receipt": [
+          47,
+          3663,
+          1831
+        ],
+        "shot": 286
+      },
+      {
+        "catcherCreditFromMount": 3,
+        "emitterCreditFromMount": 164,
+        "inputTicket": [
+          9,
+          2,
+          1074
+        ],
+        "issue": [
+          9,
+          5315,
+          2094
+        ],
+        "outputTicket": [
+          30,
+          1,
+          607
+        ],
+        "receipt": [
+          47,
+          3664,
+          1832
+        ],
+        "shot": 430
+      }
+    ]
+  },
+  "0/9/pilot": {
+    "catcher": 47,
+    "emitter": 9,
+    "intervals": [
+      {
+        "catcherCredits": 2,
+        "emitterCredits": 55,
+        "receiverPeriodOverEmitterPeriod": "2/55",
+        "shots": 144
+      },
+      {
+        "catcherCredits": 2,
+        "emitterCredits": 55,
+        "receiverPeriodOverEmitterPeriod": "2/55",
+        "shots": 144
+      }
+    ],
+    "pilot": 26,
+    "pilotReceipts": [
+      [
+        3663,
+        1831,
+        [
+          26,
+          1,
+          631
+        ]
+      ],
+      [
+        3665,
+        1833,
+        [
+          26,
+          1,
+          632
+        ]
+      ]
+    ],
+    "signals": [
+      {
+        "catcherCreditFromMount": 1,
+        "emitterCreditFromMount": 54,
+        "inputTicket": [
+          9,
+          2,
+          786
+        ],
+        "issue": [
+          9,
+          4341,
+          1984
+        ],
+        "outputTicket": [
+          30,
+          1,
+          605
+        ],
+        "receipt": [
+          47,
+          3662,
+          1830
+        ],
+        "shot": 142
+      },
+      {
+        "catcherCreditFromMount": 3,
+        "emitterCreditFromMount": 109,
+        "inputTicket": [
+          9,
+          2,
+          930
+        ],
+        "issue": [
+          9,
+          4828,
+          2039
+        ],
+        "outputTicket": [
+          30,
+          1,
+          606
+        ],
+        "receipt": [
+          47,
+          3664,
+          1832
+        ],
+        "shot": 286
+      },
+      {
+        "catcherCreditFromMount": 5,
+        "emitterCreditFromMount": 164,
+        "inputTicket": [
+          9,
+          2,
+          1074
+        ],
+        "issue": [
+          9,
+          5315,
+          2094
+        ],
+        "outputTicket": [
+          30,
+          1,
+          607
+        ],
+        "receipt": [
+          47,
+          3666,
+          1834
+        ],
+        "shot": 430
+      }
+    ]
+  },
+  "8/47/base": {
+    "catcher": 9,
+    "emitter": 47,
+    "intervals": [
+      {
+        "catcherCredits": 1,
+        "emitterCredits": 55,
+        "receiverPeriodOverEmitterPeriod": "1/55",
+        "shots": 144
+      },
+      {
+        "catcherCredits": 1,
+        "emitterCredits": 55,
+        "receiverPeriodOverEmitterPeriod": "1/55",
+        "shots": 144
+      }
+    ],
+    "pilot": null,
+    "pilotReceipts": [],
+    "signals": [
+      {
+        "catcherCreditFromMount": 1,
+        "emitterCreditFromMount": 14,
+        "inputTicket": [
+          47,
+          1,
+          649
+        ],
+        "issue": [
+          47,
+          3790,
+          1843
+        ],
+        "outputTicket": [
+          2,
+          0,
+          646
+        ],
+        "receipt": [
+          9,
+          3864,
+          1931
+        ],
+        "shot": 39
+      },
+      {
+        "catcherCreditFromMount": 2,
+        "emitterCreditFromMount": 69,
+        "inputTicket": [
+          47,
+          1,
+          793
+        ],
+        "issue": [
+          47,
+          4277,
+          1898
+        ],
+        "outputTicket": [
+          2,
+          0,
+          647
+        ],
+        "receipt": [
+          9,
+          3865,
+          1932
+        ],
+        "shot": 183
+      },
+      {
+        "catcherCreditFromMount": 3,
+        "emitterCreditFromMount": 124,
+        "inputTicket": [
+          47,
+          1,
+          937
+        ],
+        "issue": [
+          47,
+          4764,
+          1953
+        ],
+        "outputTicket": [
+          2,
+          0,
+          648
+        ],
+        "receipt": [
+          9,
+          3866,
+          1933
+        ],
+        "shot": 327
+      }
+    ]
+  },
+  "8/47/pilot": {
+    "catcher": 9,
+    "emitter": 47,
+    "intervals": [
+      {
+        "catcherCredits": 2,
+        "emitterCredits": 55,
+        "receiverPeriodOverEmitterPeriod": "2/55",
+        "shots": 144
+      },
+      {
+        "catcherCredits": 2,
+        "emitterCredits": 55,
+        "receiverPeriodOverEmitterPeriod": "2/55",
+        "shots": 144
+      }
+    ],
+    "pilot": 18,
+    "pilotReceipts": [
+      [
+        3865,
+        1932,
+        [
+          18,
+          2,
+          642
+        ]
+      ],
+      [
+        3867,
+        1934,
+        [
+          18,
+          2,
+          643
+        ]
+      ]
+    ],
+    "signals": [
+      {
+        "catcherCreditFromMount": 1,
+        "emitterCreditFromMount": 14,
+        "inputTicket": [
+          47,
+          1,
+          649
+        ],
+        "issue": [
+          47,
+          3790,
+          1843
+        ],
+        "outputTicket": [
+          2,
+          0,
+          646
+        ],
+        "receipt": [
+          9,
+          3864,
+          1931
+        ],
+        "shot": 39
+      },
+      {
+        "catcherCreditFromMount": 3,
+        "emitterCreditFromMount": 69,
+        "inputTicket": [
+          47,
+          1,
+          793
+        ],
+        "issue": [
+          47,
+          4277,
+          1898
+        ],
+        "outputTicket": [
+          2,
+          0,
+          647
+        ],
+        "receipt": [
+          9,
+          3866,
+          1933
+        ],
+        "shot": 183
+      },
+      {
+        "catcherCreditFromMount": 5,
+        "emitterCreditFromMount": 124,
+        "inputTicket": [
+          47,
+          1,
+          937
+        ],
+        "issue": [
+          47,
+          4764,
+          1953
+        ],
+        "outputTicket": [
+          2,
+          0,
+          648
+        ],
+        "receipt": [
+          9,
+          3868,
+          1935
+        ],
+        "shot": 327
+      }
+    ]
+  },
+  "8/9/base": {
+    "catcher": 47,
+    "emitter": 9,
+    "intervals": [
+      {
+        "catcherCredits": 1,
+        "emitterCredits": 55,
+        "receiverPeriodOverEmitterPeriod": "1/55",
+        "shots": 144
+      },
+      {
+        "catcherCredits": 1,
+        "emitterCredits": 55,
+        "receiverPeriodOverEmitterPeriod": "1/55",
+        "shots": 144
+      }
+    ],
+    "pilot": null,
+    "pilotReceipts": [],
+    "signals": [
+      {
+        "catcherCreditFromMount": 1,
+        "emitterCreditFromMount": 53,
+        "inputTicket": [
+          9,
+          2,
+          783
+        ],
+        "issue": [
+          9,
+          4331,
+          1983
+        ],
+        "outputTicket": [
+          30,
+          1,
+          605
+        ],
+        "receipt": [
+          47,
+          3662,
+          1830
+        ],
+        "shot": 139
+      },
+      {
+        "catcherCreditFromMount": 2,
+        "emitterCreditFromMount": 108,
+        "inputTicket": [
+          9,
+          2,
+          927
+        ],
+        "issue": [
+          9,
+          4818,
+          2038
+        ],
+        "outputTicket": [
+          30,
+          1,
+          606
+        ],
+        "receipt": [
+          47,
+          3663,
+          1831
+        ],
+        "shot": 283
+      },
+      {
+        "catcherCreditFromMount": 3,
+        "emitterCreditFromMount": 163,
+        "inputTicket": [
+          9,
+          2,
+          1071
+        ],
+        "issue": [
+          9,
+          5305,
+          2093
+        ],
+        "outputTicket": [
+          30,
+          1,
+          607
+        ],
+        "receipt": [
+          47,
+          3664,
+          1832
+        ],
+        "shot": 427
+      }
+    ]
+  },
+  "8/9/pilot": {
+    "catcher": 47,
+    "emitter": 9,
+    "intervals": [
+      {
+        "catcherCredits": 2,
+        "emitterCredits": 55,
+        "receiverPeriodOverEmitterPeriod": "2/55",
+        "shots": 144
+      },
+      {
+        "catcherCredits": 2,
+        "emitterCredits": 55,
+        "receiverPeriodOverEmitterPeriod": "2/55",
+        "shots": 144
+      }
+    ],
+    "pilot": 26,
+    "pilotReceipts": [
+      [
+        3663,
+        1831,
+        [
+          26,
+          1,
+          631
+        ]
+      ],
+      [
+        3665,
+        1833,
+        [
+          26,
+          1,
+          632
+        ]
+      ]
+    ],
+    "signals": [
+      {
+        "catcherCreditFromMount": 1,
+        "emitterCreditFromMount": 53,
+        "inputTicket": [
+          9,
+          2,
+          783
+        ],
+        "issue": [
+          9,
+          4331,
+          1983
+        ],
+        "outputTicket": [
+          30,
+          1,
+          605
+        ],
+        "receipt": [
+          47,
+          3662,
+          1830
+        ],
+        "shot": 139
+      },
+      {
+        "catcherCreditFromMount": 3,
+        "emitterCreditFromMount": 108,
+        "inputTicket": [
+          9,
+          2,
+          927
+        ],
+        "issue": [
+          9,
+          4818,
+          2038
+        ],
+        "outputTicket": [
+          30,
+          1,
+          606
+        ],
+        "receipt": [
+          47,
+          3664,
+          1832
+        ],
+        "shot": 283
+      },
+      {
+        "catcherCreditFromMount": 5,
+        "emitterCreditFromMount": 163,
+        "inputTicket": [
+          9,
+          2,
+          1071
+        ],
+        "issue": [
+          9,
+          5305,
+          2093
+        ],
+        "outputTicket": [
+          30,
+          1,
+          607
+        ],
+        "receipt": [
+          47,
+          3666,
+          1834
+        ],
+        "shot": 427
+      }
+    ]
+  }
+}
