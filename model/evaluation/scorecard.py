@@ -1,11 +1,16 @@
 """Create or check candidate scorecards against the single requirements table."""
 
 import argparse
+from itertools import groupby
 from pathlib import Path
 import re
+from urllib.parse import unquote, urlsplit
 
 LAWS = Path(__file__).resolve().parents[1] / "candidate_laws"
 HEADING = "## Common scorecard"
+FULL_HEADER = "| ID | What the law must establish | Status | Evidence or first open premise |"
+COMPACT_HEADER = "| ID | Criterion | Status | Evidence or first open premise |"
+DIVIDER = "|---|---|---|---|"
 REFERENCE_LAW = "level_indexed_repair"
 STATES = ("Open", "Conditional", "Partial", "Closed")
 OPH = ("A1", "A2", "A3") + tuple(f"OPH-{i:02}" for i in range(1, 21))
@@ -59,8 +64,8 @@ def section(assessments=None, *, template=False, archived=False, reference_law=F
         "In the last column cite a proof about the actual repair or a named observer’s delivered records on a settled sphere. "
         "Mark a result conditional when it relies on a supplied input the law must derive, including quantum probabilities and updates.",
         "",
-        "| ID | What the law must establish | Status | Evidence or first open premise |",
-        "|---|---|---|---|",
+        FULL_HEADER,
+        DIVIDER,
     ]
     for key, statement, sources in requirements():
         if key.startswith("*"):
@@ -87,7 +92,69 @@ def section(assessments=None, *, template=False, archived=False, reference_law=F
     return "\n".join(lines)
 
 
+def compact_template(name):
+    lines = [
+        f"# {name} scorecard", "",
+        "**IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE "
+        "AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**", "",
+        HEADING, "",
+        "The [requirements and evidence guide](../REQUIREMENTS.md) gives each full criterion. "
+        "Use Open, Partial or Demonstrated for the local result. Link the observer records or proof for each credited row.",
+    ]
+    for key, statement, _ in requirements():
+        if key.startswith("*"):
+            continue
+        if key in ("A1", "OW-01"):
+            title = "OPH" if key == "A1" else "OpenWave"
+            lines.extend(["", f"### {title}", "", COMPACT_HEADER, DIVIDER])
+        title = statement.removeprefix("**").partition("**")[0].removesuffix(".")
+        lines.append(f"| {key} | {title} | Open |  |")
+    return "\n".join(lines) + "\n"
+
+
+def local_evidence(note):
+    home = LAWS / REFERENCE_LAW
+    for target in re.findall(r"(?<!!)\[[^\]]+\]\(([^)\s]+)\)", note):
+        url = urlsplit(target)
+        path = Path(unquote(url.path))
+        if not url.scheme and not url.netloc and not url.query and url.path and not path.is_absolute():
+            resolved = (home / path).resolve()
+            if resolved.is_relative_to(LAWS.parents[1]) and resolved.is_file():
+                return True
+    return False
+
+
+def check_compact(block):
+    if not re.search(r"\[[^\]]+\]\(\.\./REQUIREMENTS\.md(?:#[^)]+)?\)", block):
+        raise ValueError("The compact scorecard needs a link to ../REQUIREMENTS.md")
+    ids = []
+    for table, lines in groupby(block.splitlines(), key=lambda line: line.startswith("|")):
+        if not table:
+            continue
+        header = next(lines)
+        if header != COMPACT_HEADER or next(lines, None) != DIVIDER:
+            raise ValueError("Unexpected compact scorecard table or header")
+        start = len(ids)
+        for line in lines:
+            cells = line.split("|")
+            if len(cells) != 6 or cells[-1]:
+                raise ValueError(f"Malformed compact scorecard row: {line}")
+            key, title, status, note = (v.strip() for v in cells[1:-1])
+            if not title or status not in {"Open", "Partial", "Demonstrated"}:
+                raise ValueError(f"{key} needs a criterion and a compact scorecard status")
+            if status != "Open" and not local_evidence(note):
+                raise ValueError(f"{key} needs a local evidence link to a repository file")
+            ids.append(key)
+        if len(ids) == start:
+            raise ValueError("Empty compact scorecard table")
+    canonical = [key for key, _, _ in requirements() if not key.startswith("*")]
+    if ids != canonical:
+        raise ValueError("Review missing, duplicate or changed IDs before syncing")
+
+
 def template(name=None, *, reference_law=False):
+    if reference_law:
+        return compact_template(name or "Level-indexed repair")
     title = f"# {name} scorecard" if name else "# Default candidate scorecard"
     root = "../../.." if name else "../.."
     return f"""{title}
@@ -116,6 +183,13 @@ def refreshed_card(text, *, archived=False, reference_law=False):
         raise ValueError("Expected one common scorecard")
     before, rest = text.split(HEADING + "\n", 1)
     block, sep, after = rest.partition("\n## ")
+    if COMPACT_HEADER in block.splitlines():
+        if not reference_law:
+            raise ValueError("The compact scorecard is for the official reference law")
+        check_compact(block)
+        return text
+    if reference_law and FULL_HEADER not in block.splitlines():
+        raise ValueError("Expected an expanded or compact reference-law scorecard header")
     entries = re.findall(r"^\| (A[123]|(?:OPH|OW)-\d+) \| [^|]+ \| ([^|]+) \| ([^|]*) \|$", block, re.M)
     if tuple(k for k, _, _ in entries) != OPH + OPENWAVE:
         raise ValueError("Review missing, duplicate or changed IDs before syncing")
@@ -140,7 +214,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     actions = parser.add_mutually_exclusive_group(required=True)
     actions.add_argument("--new", metavar="LAW", help="create a scorecard in an existing law directory")
-    actions.add_argument("--sync", action="store_true", help="refresh common wording, preserving grades and evidence")
+    actions.add_argument("--sync", "--write", action="store_true", help="refresh common wording, preserving grades and evidence")
     actions.add_argument("--check", action="store_true", help="check the default and all retained scorecards")
     args = parser.parse_args()
     if args.new:

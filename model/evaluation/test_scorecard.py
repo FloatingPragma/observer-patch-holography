@@ -121,7 +121,8 @@ def test_reference_law_reviews_openwave_with_oph_premises_open(monkeypatch, tmp_
     assert sc.refreshed_card(card, reference_law=True) == card
     old = sc.template("Earlier reference law")
     migrated = sc.refreshed_card(old, reference_law=True)
-    assert migrated == sc.template("Earlier reference law", reference_law=True)
+    assert sc.FULL_HEADER in migrated
+    assert migrated == old.replace(sc.section(), sc.section(reference_law=True))
     assert " | Deferred | " not in migrated
     with pytest.raises(ValueError, match="premature"):
         sc.section(assessment)
@@ -133,4 +134,39 @@ def test_reference_law_reviews_openwave_with_oph_premises_open(monkeypatch, tmp_
     monkeypatch.setattr(sys, "argv", ["scorecard", "--new", sc.REFERENCE_LAW])
     sc.main()
     new = (tmp_path / sc.REFERENCE_LAW / "SCORECARD.md").read_text()
+    assert new.count(sc.COMPACT_HEADER) == 2 and sc.FULL_HEADER not in new
     sc.check_card(new, reference_law=True)
+
+
+def test_reference_compact_card_roundtrips_without_rewriting_grades(monkeypatch, tmp_path):
+    root = tmp_path / "model/candidate_laws"
+    home = root / sc.REFERENCE_LAW
+    home.mkdir(parents=True)
+    (root / "REQUIREMENTS.md").write_bytes((sc.LAWS / "REQUIREMENTS.md").read_bytes())
+    (home / "trial.md").write_text("One paid receipt.")
+    monkeypatch.setattr(sc, "LAWS", root)
+    text = sc.template("Official", reference_law=True)
+    text = text.replace(" | Open |  |", " | Partial | [Reading](trial.md) |", 1)
+    text = text.replace(" | Open |  |", " | Demonstrated | [Trial](trial.md) |", 1)
+    text += "\n## Supporting experiments\n\nA retained comment.\n"
+    card = home / "SCORECARD.md"
+    card.write_text(text)
+    for flag in ("--write", "--sync", "--check"):
+        monkeypatch.setattr(sys, "argv", ["scorecard", flag])
+        sc.main()
+        assert card.read_text() == text
+    with pytest.raises(ValueError):
+        sc.check_card(text)
+    for invalid in (
+        text.replace("OW-05", "OW-04"),
+        text.replace("OW-08", "OW-80"),
+        text.replace("| OPH-02", "| SWAP").replace("| OPH-03", "| OPH-02").replace("| SWAP", "| OPH-03"),
+        text.replace(" | Partial | ", " | Solved | "),
+        text.replace(" | Demonstrated | ", " | Closed | "),
+        text.replace("](trial.md)", "](https://example.com/paper)"),
+        text.replace("](trial.md)", "](missing.json)"),
+        text.replace("../REQUIREMENTS.md", "../README.md"),
+        text.replace(sc.COMPACT_HEADER, sc.COMPACT_HEADER.replace("Criterion", "Name")),
+    ):
+        with pytest.raises(ValueError):
+            sc.refreshed_card(invalid, reference_law=True)
