@@ -16,6 +16,8 @@ Two whole Level 0 controls clarify what survives collection. Equal batches of 10
 
 ## Photon
 
+[Two neighbouring payers can recover the incident direction](photon/gateways/continuation/README.md) from their clocks even if X absorbs the launch and the later probe causes the arrival. The receiver's own clock distinguishes the late payment. On either fixed arm its ordinary records cannot distinguish the three unmarked inputs.
+
 The two recorded paths between 32670726 and 32670751 give a test of the installed response on a traveller. At exposure ¼ per payment, following one and undoing the other would leave more than 3.48% of the squared response outside the prepared port under either tested convention for aligning contacts. A scalar phase alone cannot do this. The physical action and its inverse still need calibration. [One-port return test](photon/gateways/README.md)
 
 On one mixer setting either source alone pays the left port. After a first pulse has cleared, the next pays the right. On a fresh instrument setting only the two counting stations’ doors as the first pulse left them produces the same change with a **single** pulse. Another setting requires changes elsewhere too. This locates a memory effect that can imitate a two-particle response. [Exchange and detector controls](photon/exchange/memory/README.md)
@@ -45,6 +47,8 @@ The same launcher with the same +1 conserved reading can pay any of three final 
 When two inputs meet twice, observers recover both source readings after the two tasks from [two completed books or three local clocks](charge/loop/local/CLOCK.md) on all 247 pairs of launch sites. For arrivals together, four ways of matching incoming to outgoing excesses still fit the tickets. Exchanging the two arms at fixed output pairing would change a scalar propagation phase by the difference of the couplings times the loop phase. The actual hand increments give zero around the loop. [Identities at two meetings](charge/loop/README.md)
 
 ## Electron, muon and tau
+
+[At first capture](families/first_credit/README.md), observer 1841 identifies the funding donor in 48/48 serial releases. With joint releases even a perfect reading of the four supplied bits leaves all six donors connected by ambiguities. A second observer's first receipt restores identification on all 24 joint releases. These reports track funding.
 
 The twelve-port family calculation has one lowest positive frequency with three independent response directions. A mass operator invariant under proper turns would assign all three the same mass. The [fixed-charge comparison](families/TURNS.md#how-to-test-three-rest-rates-at-fixed-charge) gives a held prediction for a different possibility, three independent rest rates that survive spatial rotation.
 
