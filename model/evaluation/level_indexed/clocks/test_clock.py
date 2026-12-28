@@ -1,5 +1,6 @@
 """Offline book checks and optional full replays with the public archives."""
 from collections import Counter
+from fractions import Fraction
 from graphlib import CycleError
 from hashlib import sha256
 import json
@@ -13,6 +14,7 @@ import pytest
 
 from .books import certify, decode, layers, meter, regions, tick_layers
 from .crossing import diaries
+from .diamonds import bounds, brackets, intervals, scan
 from .phase import compare, period_bound, relay
 
 HERE = Path(__file__).parent
@@ -53,6 +55,64 @@ def check_initial(near, words, level):
     assert all(a[0] < b[0] for a, b in zip(inner, outer[18:], strict=True))
     assert [len({h for h, _ in row}) for row in (inner, outer)] == [[10, 13], [12, 18]][level]
     assert [sum(len(ids) == 1 for _, ids in row) for row in (inner, outer)] == [[1, 0], [0, 0]][level]
+    check_diamonds(books, source, level)
+
+
+def check_diamonds(books, source, level):
+    # Even granting every entry in the settlement to the whole, while
+    # retaining only each register's own interior entries in its parts.
+    total = sum(map(len, books))
+    minimum = []
+    for row in books:
+        tips = [k for k, (_, s) in enumerate(row) if s < 0]
+        cuts = [tips[j*(len(tips)-1)//8] for j in range(9)]
+        minimum.append(bounds(total, [b-a-1 for a, b in zip(cuts, cuts[1:])])[0])
+    assert min(minimum) >= [249000, 50000][level]
+    # The sharper bounds need the pooled causal order.
+    expected = [
+        {0: (5622, 582, 354, 2162), 11: (5716, 591, 433, 2025)},
+        {0: (150903, 637, 2237, 82082), 7: (151376, 637, 2301, 83232)},
+    ]
+    for i, (whole, permille, contrast, windows) in expected[level].items():
+        all_events, only_credits = intervals(books, source, i)
+        assert all_events[0, -1] == whole
+        cuts = [j*(len(all_events)-1)//8 for j in range(9)]
+        parts = [all_events[a, b] for a, b in zip(cuts, cuts[1:])]
+        error, ratio = bounds(whole, parts)
+        assert error//1000 == permille and ratio == contrast
+        assert scan(all_events) == scan(only_credits) == (windows, windows)
+        check_support(all_events, level, i)
+
+
+def check_support(counts, level, i):
+    anchors = [j*(len(counts)-1)//3 for j in range(4)]
+    wide = counts[np.ix_(anchors, anchors)]
+    assert brackets(wide)[0, 3] == 0
+    expected = [{0: (3462, 3595, 1435), 11: (3615, 3695, 1594)},
+                {0: (98707, 95410, 43214), 7: (99375, 95787, 43786)}]
+    assert (wide[0,2], wide[1,3], wide[1,2]) == expected[level][i]
+
+    small = brackets(counts[:10:3, :10:3])
+    assert min(small.values()) > 0
+    for dates in ([0, 1, 2, 3], [0, 1, 3, 7]):
+        t = np.array(dates)
+        target = (t[None,:] - t[:,None])**4
+        weight = {key: Fraction(mass, small[key]) for key, mass in brackets(target).items()}
+        assert min(weight.values()) > 0
+        for a, b in small:
+            assert target[a,b] == sum(small[p,q]*weight[p,q] for p,q in small if a <= p < q <= b)
+
+
+def test_diamond_controls():
+    # Two local tips surround an intermediate send and a complete return.
+    books = [[(1,-1), (1,1), (1,-1)], [(0,1), (0,-1), (0,1)]]
+    source = {(0,0): (1,0), (1,1): (0,1), (0,2): (1,2)}
+    full, credits = intervals(books, source, 0)
+    assert full[0,1] == 3 and credits[0,1] == 1
+    # A clock on exact fourth powers composes with zero error.
+    assert bounds(5**4, [2**4, 3**4])[0] == 0
+    exact = np.fromfunction(lambda i, j: (j-i)**4, (9,9), dtype=int)
+    assert scan(exact) == (4, 0)
 
 
 def test_two_panels():
