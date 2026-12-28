@@ -2,6 +2,10 @@
 
 **Twenty observers can have identical complete books while two more distant groups record where the ordinary funding went.** In the bounded Level 202 experiment the two outer groups recover both location switches exactly. If the source homes can be assigned increasing proper radii and positive ordinary masses, this difference has a specific optical consequence even where the inner mean radial acceleration agrees. Both predictions can then use the outer reports. The optical consequence is conditional; this experiment measures paid tickets. [Enrollment](PLAN.md) · [Finite records](comparisons.json)
 
+A second instrument asks two source homes for their net payments on their
+own books. Observer 0 receives both answers on three openings, with the
+same numerical decoding throughout. [Source balances and an optical sign test](../source_telemetry/README.md)
+
 ### What the observers know
 
 On each of openings 1499, 1500 and 1501, compare all sixteen placements of four grants. A switch moves one grant across one contact at fixed total funding. Observers date their own payments. All eight grant-capable homes independently reconstruct their local admissions by subtracting receipts from issues, since each starts and ends with one unit. At each absorber-free boundary, both ends match every crossing. A separate zero-versus-one injection at the centre gives net zero versus one independently at both inner cuts on every opening. This verifies the ordinary resource unit. A transfer to inertial or gravitational mass still requires physical calibration. [Source apparatus](../README.md)
