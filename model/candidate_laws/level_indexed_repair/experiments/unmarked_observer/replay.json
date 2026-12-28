@@ -1,0 +1,134 @@
+{
+  "id": "unmarked-observer",
+  "title": "Can Ada forecast the outlets from one unfinished pulse?",
+  "rows": [
+    "OW-04",
+    "OW-30"
+  ],
+  "preparation": "Whole stock-four Level 0 openings 1879 and 1901. Compare sixteen separate grants, one grant of sixteen and one period-matched grant of 178.",
+  "scope": "Forecasts the six collecting-door occupations on the enrolled preparations. The return period counts source grants. Physical clock frequency, particle identity and dispersion remain open.",
+  "frames": [
+    {
+      "label": "Remove the marks between probes",
+      "substrate": "On each enrolled Level 0 opening, release sixteen individually cleared units at 0. Every new entry gives one yes/no reading: did 0 pay through side 0 or 1?",
+      "observer": "Observer 0 alone",
+      "clock": "Its own book, read from the registered start",
+      "reading": "One distinguishing prefix occurs while the entries are arriving for every preparation. No pulse number or end-of-train signal is given to the predictor.",
+      "values": [
+        {
+          "label": "Preparations resolved",
+          "value": "1944"
+        },
+        {
+          "label": "Latest identifying entry",
+          "value": "66"
+        },
+        {
+          "label": "Unresolved when reading only incoming doors",
+          "value": "881"
+        }
+      ]
+    },
+    {
+      "label": "Put the sixteen units in at once",
+      "substrate": "Keep the source and amount, and remove all intermediate appointments. Check the closing door response against the single-release calibration.",
+      "observer": "Observer 0 and the six collecting doors",
+      "clock": "Each station reads its own entries",
+      "reading": "The same final paying sides give the same four-unit outlet forecasts. Observer 0 sees identical door and payload streams on some preparations with different later counts.",
+      "values": [
+        {
+          "label": "Enrolled preparations",
+          "value": "1944"
+        },
+        {
+          "label": "Diagnostic grant",
+          "value": "16"
+        }
+      ]
+    },
+    {
+      "label": "Keep sixteen units and add a second notebook",
+      "substrate": "Give the single grant of sixteen at 0. Two named stations each stop on a recognizable local prefix and compare the resulting reports.",
+      "observer": "Observers 0 and 17",
+      "clock": "Each reads its own positive entries, starting at the registered opening",
+      "reading": "Their joint reports identify every calibrated preparation and predict both four-unit doses. One station alone cannot do that at this dose. Delivery of the completed reports is supplied.",
+      "values": [
+        {
+          "label": "Maximum entries read at each site",
+          "value": "[59, 25]"
+        },
+        {
+          "label": "Distinct report pairs",
+          "value": "1944"
+        },
+        {
+          "label": "Correct forecasts per later dose",
+          "value": "1944"
+        }
+      ]
+    },
+    {
+      "label": "Use the measured return period",
+      "substrate": "Calibration gives a period of 162 releases for the medium's next-door response. Supply one grant of 16+162 to 0 at the start.",
+      "observer": "Observer 0 alone",
+      "clock": "One bit on each real entry, paid or received",
+      "reading": "The period-matched grant makes a longer local history while preserving the post-16 door response. Every run reaches the identifying entry while the pulse is still moving.",
+      "values": [
+        {
+          "label": "First sufficient fixed number of bits",
+          "value": "155"
+        },
+        {
+          "label": "Shortest complete new book",
+          "value": "734"
+        },
+        {
+          "label": "Entries if the local door is also read",
+          "value": "135"
+        }
+      ]
+    },
+    {
+      "label": "Read the 155th entry on the same contact",
+      "substrate": "On the second opening, compare two preparations with identical first 154 paid/received bits. The next matched entry involves Bea in both arms.",
+      "observer": "Ada at station 0 and Bea at station 11",
+      "clock": "Ada has received 55 payments since the opening in both arms",
+      "reading": "Ada receives from Bea in one arm and pays Bea in the other. The packet label is identical. One local bit now selects different future outlet counts.",
+      "values": [
+        {
+          "label": "Absolute entries on Ada's two books",
+          "value": "[774, 858]"
+        },
+        {
+          "label": "Local receipt clocks at that entry",
+          "value": "[314, 346]"
+        },
+        {
+          "label": "Two four-unit forecasts for dose (2,1,1)",
+          "value": "[[1, 1, 0, 0, 1, 1], [1, 1, 0, 1, 1, 0]]"
+        }
+      ]
+    },
+    {
+      "label": "Test both four-unit forecasts",
+      "substrate": "Let the large grant clear, then test each registered four-unit dose on the same closing bank. Compare the six actual collecting-door counts with the frozen forecast.",
+      "observer": "Ada and collecting stations 32–37",
+      "clock": "Ada recognizes her preparation before the later test is admitted",
+      "reading": "The decoder uses the local binary prefix, the enrolled calibration and the future dose. After one extra grant at station 8 every altered preparation gives an unknown prefix. The instrument forecasts only on its calibrated menu.",
+      "values": [
+        {
+          "label": "Correct held outlet vectors",
+          "value": "3888"
+        },
+        {
+          "label": "Preparations",
+          "value": "1944"
+        },
+        {
+          "label": "New preparations rejected after one extra grant at 8",
+          "value": "1944"
+        }
+      ]
+    }
+  ]
+}

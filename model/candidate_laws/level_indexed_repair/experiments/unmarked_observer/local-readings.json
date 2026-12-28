@@ -1,0 +1,140 @@
+{
+  "controls": {
+    "doors": {
+      "uniqueOnArrival": 1944,
+      "unresolved": 0,
+      "maximumEntriesIfResolved": 64
+    },
+    "anyDebit": {
+      "uniqueOnArrival": 1943,
+      "unresolved": 1,
+      "maximumEntriesIfResolved": 67,
+      "prefixControl": {
+        "shorter": "0202000000010200020001010101020100020002000000020102000102020101000202020101",
+        "longer": "0002020102020202000001000100020201010101000201000101020102000001020202020001",
+        "entries": 66,
+        "longerEntries": 70,
+        "outcomes": [
+          [
+            [
+              0,
+              1,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              1,
+              1
+            ]
+          ]
+        ]
+      }
+    },
+    "receivedDoorOnly": {
+      "uniqueOnArrival": 1063,
+      "unresolved": 881,
+      "maximumEntriesIfResolved": 30
+    },
+    "bit": {
+      "uniqueOnArrival": 1944,
+      "unresolved": 0,
+      "maximumEntriesIfResolved": 66
+    }
+  },
+  "held": [
+    {
+      "seed": 1879,
+      "correct": [
+        972,
+        972
+      ],
+      "maxEntries": 64,
+      "maxCreditIncrease": 25,
+      "longestExample": {
+        "phase": [
+          31,
+          5
+        ],
+        "bits": "1000110010100011001010011001010010100011001010011000101010100010",
+        "creditIncrease": 25,
+        "counts": [
+          [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            2,
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 1901,
+      "correct": [
+        972,
+        972
+      ],
+      "maxEntries": 66,
+      "maxCreditIncrease": 26,
+      "longestExample": {
+        "phase": [
+          155,
+          1
+        ],
+        "bits": "001100101001010010100101001010011000101010100011001100101000101000",
+        "creditIncrease": 26,
+        "counts": [
+          [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  ]
+}

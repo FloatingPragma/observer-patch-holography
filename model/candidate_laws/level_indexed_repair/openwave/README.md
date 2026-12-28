@@ -59,6 +59,8 @@ On two whole Level 0 openings, a three-unit release at one station already gives
 
 For new evidence with replayable observer records, add a Collider replay, tag it with the affected OpenWave rows, and link it beside the measured comparison.
 
+Observer 0 can also recognize the prepared medium during one continuous exposure. Give it one grant of 178, chosen from its measured 162-release return period, then read just the first 155 local payment/receipt entries. Those bits predict all 3,888 held four-unit outlet records on the enrolled preparations. The registered dose, calibration and subsequent funding are supplied. A period counted in grants does not measure a freely evolving excitation’s frequency. [Unmarked detector and controls](../experiments/unmarked_observer/README.md) · [OW-04/30 replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=unmarked-observer)
+
 ## Shared premises under test
 
 The following are working assumptions one could borrow to describe the readings. A successful comparison removes an assumption only on its own preparation.
