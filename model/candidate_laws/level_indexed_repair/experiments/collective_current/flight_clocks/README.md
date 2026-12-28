@@ -12,6 +12,8 @@ For example, held donor 0 paid station 3 on side 0, ordinal 37. In the concurren
 
 The whole-sphere rows include a separately run serial control for every donor. On bounded Level 202 the ticket routes were previously measured. Their enrollment fixes which clocks to predict, and the reference books give the predicted readings. Four of these five comparisons use a grant admitted only after a named local record. The counting unit is one paid ticket within one comparison. Different flights can traverse the same ticket in their respective preparations. [Comparison data](results.json.gz) · [Bounded flight preparation](../FLIGHT.md)
 
+On ordinary openings, private groups of witnesses predicted both other payers' counts and presence in 44,802 of 49,574 comparisons. On a separate free return, four observers kept identical journals across two different intervals at station 12. [Matched intakes](contact_clocks/README.md) · [Timing stored work](contact_clocks/storage/README.md)
+
 ## Why the departure time is fixed
 
 Take one working station. Let the reference pay out a total of Q units, funded by B ordinary grants or initially spendable units and R ordinary receipts, so Q = B + R. Mark each debit beyond this reference quota. One extra admission moves a single excess from its source to collection. [Path theorem](../../../../../../paper/executable_observer_construction.tex#L710)
