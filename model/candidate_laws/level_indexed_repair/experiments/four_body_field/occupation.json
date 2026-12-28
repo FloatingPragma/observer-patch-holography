@@ -1,0 +1,277 @@
+{
+  "basis": {
+    "sectors": {
+      "0": 3,
+      "1": 12,
+      "2": 21,
+      "3": 24,
+      "4": 24
+    },
+    "taggedBasis": 84,
+    "erasingIncomingDoors": 15,
+    "largestErasedClass": 8
+  },
+  "arms": [
+    {
+      "seed": 1879,
+      "plan": [
+        0,
+        0,
+        1,
+        8
+      ],
+      "events": 322,
+      "issues": 163,
+      "workingReceipts": 159,
+      "outputs": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "matchedFirstLanes": [
+        0
+      ],
+      "opcodeDisagreementsByFirstLane": {
+        "0": 0,
+        "1": 7
+      },
+      "occupiedServices": {
+        "1": 149,
+        "2": 7
+      },
+      "staleOutputs": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "staleDirectedCountL1": 90,
+      "differingBranchExample": {
+        "site": 1,
+        "hand": 2,
+        "previousHold": 0,
+        "offeredCount": 1,
+        "incomingSlots": [
+          [
+            0
+          ],
+          [
+            2
+          ]
+        ],
+        "outgoingSides": [
+          2
+        ],
+        "credits": [
+          118,
+          121
+        ],
+        "firstDebitEntries": [
+          240,
+          246
+        ]
+      }
+    },
+    {
+      "seed": 1879,
+      "plan": [
+        0,
+        1,
+        1,
+        8
+      ],
+      "events": 324,
+      "issues": 164,
+      "workingReceipts": 160,
+      "outputs": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "matchedFirstLanes": [
+        0
+      ],
+      "opcodeDisagreementsByFirstLane": {
+        "0": 0,
+        "1": 16
+      },
+      "occupiedServices": {
+        "1": 152,
+        "2": 6
+      },
+      "staleOutputs": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "staleDirectedCountL1": 88,
+      "differingBranchExample": {
+        "site": 0,
+        "hand": 2,
+        "previousHold": 0,
+        "offeredCount": 1,
+        "incomingSlots": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "outgoingSides": [
+          2
+        ],
+        "credits": [
+          132,
+          135
+        ],
+        "firstDebitEntries": [
+          287,
+          293
+        ]
+      }
+    },
+    {
+      "seed": 1901,
+      "plan": [
+        0,
+        0,
+        1,
+        8
+      ],
+      "events": 278,
+      "issues": 141,
+      "workingReceipts": 137,
+      "outputs": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "matchedFirstLanes": [
+        0
+      ],
+      "opcodeDisagreementsByFirstLane": {
+        "0": 0,
+        "1": 20
+      },
+      "occupiedServices": {
+        "1": 131,
+        "2": 5
+      },
+      "staleOutputs": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "staleDirectedCountL1": 59,
+      "differingBranchExample": {
+        "site": 2,
+        "hand": 1,
+        "previousHold": 0,
+        "offeredCount": 1,
+        "incomingSlots": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "outgoingSides": [
+          1
+        ],
+        "credits": [
+          120,
+          123
+        ],
+        "firstDebitEntries": [
+          243,
+          249
+        ]
+      }
+    },
+    {
+      "seed": 1901,
+      "plan": [
+        0,
+        1,
+        1,
+        8
+      ],
+      "events": 260,
+      "issues": 132,
+      "workingReceipts": 128,
+      "outputs": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "matchedFirstLanes": [
+        0,
+        1
+      ],
+      "opcodeDisagreementsByFirstLane": {
+        "0": 0,
+        "1": 0
+      },
+      "occupiedServices": {
+        "1": 128,
+        "2": 2
+      },
+      "staleOutputs": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "staleDirectedCountL1": 53,
+      "differingBranchExample": {
+        "site": 1,
+        "hand": 0,
+        "previousHold": 0,
+        "offeredCount": 1,
+        "incomingSlots": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "outgoingSides": [
+          0
+        ],
+        "credits": [
+          123,
+          126
+        ],
+        "firstDebitEntries": [
+          251,
+          257
+        ]
+      }
+    }
+  ]
+}

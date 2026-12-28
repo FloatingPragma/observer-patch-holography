@@ -1,0 +1,66 @@
+{
+  "booksSHA256": "12f1cb17804d2c2ef369f23fb1830da41b2ecf5e4b375afa9dd75c9803dbfd28",
+  "chartsSHA256": "9a71eb724530417e466acaa7757da567188b592f57299c94b1eb2bedb680d378",
+  "convention": "Coordinate order t,x,y[,z], metric signature +−−[−], c=1. The scale is supplied. A two-spatial-coordinate witness extends by a zero third coordinate.",
+  "localClock": "One unit of proper time per complete receipt interval on a given station's clock. Fractional times of intervening debits and the accelerated paths are fitted.",
+  "arms": [
+    {
+      "seed": 1879,
+      "grants": [
+        1,
+        1,
+        1
+      ],
+      "outletCounts": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "spatialCoordinates": 2,
+      "recordedEvents": 297,
+      "stations": 37,
+      "timelikePairs": 36582,
+      "spacelikePairs": 7374,
+      "minAbsoluteIntervalSquared": 49,
+      "observerSegments": 260,
+      "wholeClockTicks": 110,
+      "workingPayments": 147,
+      "terminalDebits": 3,
+      "occupiedObserverSegments": 151,
+      "nonuniqueFundingIssues": 4,
+      "maximumLocalSurplusAfterEntry": 2
+    },
+    {
+      "seed": 1901,
+      "grants": [
+        1,
+        1,
+        1
+      ],
+      "outletCounts": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "spatialCoordinates": 2,
+      "recordedEvents": 229,
+      "stations": 37,
+      "timelikePairs": 23460,
+      "spacelikePairs": 2646,
+      "minAbsoluteIntervalSquared": 80,
+      "observerSegments": 192,
+      "wholeClockTicks": 76,
+      "workingPayments": 113,
+      "terminalDebits": 3,
+      "occupiedObserverSegments": 120,
+      "nonuniqueFundingIssues": 7,
+      "maximumLocalSurplusAfterEntry": 2
+    }
+  ]
+}

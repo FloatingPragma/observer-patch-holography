@@ -28,6 +28,7 @@ From this candidate directory, run `python3 -B verify.py` for the core checks. U
 | [Incident-port memory](experiments/port_memory/README.md) | All nine combinations of incident and ready door occur at Ada. Two candidate phase responses reproduce them and disagree on a coherent measurement. |
 | [A downstream detector](experiments/downstream/README.md) | Read the report that reaches a second station. Compare a funded receiver with a withheld grant and with preparations of equal parked parity. |
 | [Regional entropy and area](experiments/regional_entropy/README.md) | Two bystanders read the same four paid messages. Changing the question changes the entropy slope, giving an independent area measurement a sign to test. |
+| [Which geometry can house four moving units?](experiments/four_body_field/README.md) | Three units suffice to distinguish a line from a plane by recorded order. Four-unit histories admit clocked 3+1 charts and a local prediction of every occupied door. |
 | [OpenWave comparisons](openwave/README.md) | Follow all 31 measurements back to their premises. Replay the free-flight, charge, optical and collection controls used in the assessment. |
 
 The [candidate scorecard](SCORECARD.md) connects each OPH requirement to records, supplied apparatus and remaining premises. The [public data release](https://floatingpragma.ai/experiments/) holds the settled runs cited in the papers. Its identifier is `20261227-lir-v1`. The follow-up trials here identify their own openings and comparison data.
