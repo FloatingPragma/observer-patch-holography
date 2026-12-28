@@ -84,7 +84,15 @@ def prices(seed):
                     withoutReadingCapture=interval,
                     issuedOnCredit=int(credit_at_hold[p]),
                 )
-            observed[f"{dose}/{source}"] = dict(results=results, books=book)
+            for station in (10, 11):
+                book[str(station)] = (
+                    bank.words(station)[before[station] : end[station]].tobytes().hex()
+                )
+            observed[f"{dose}/{source}"] = dict(
+                results=results,
+                books=book,
+                beforeWorkCredit={str(i): int(credit_at_hold[i]) for i in (10, 11)},
+            )
             bank.advance()
     return observed
 

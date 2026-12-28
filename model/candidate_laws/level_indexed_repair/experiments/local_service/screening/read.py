@@ -275,6 +275,50 @@ def check_work(data, fields, probes):
     return witness
 
 
+def relocate(data, fields, probes):
+    """Keep the funded amount fixed. Both task receivers differ from both sources."""
+    contrast = {}
+    for gate, task in ((0, 11), (1, 10)):
+        measured, ranges, windows = [], [], []
+        direction = data["neighbours"][gate].index(task)
+        slot = 3 + data["receivers"][task].index(gate)
+        field = fields[(0, 1), gate]
+        for source in (2, 3):
+            key = f"193/{source}"
+            shot = probes[key]
+            replies = bytes.fromhex(shot["books"][str(task)])
+            issues = bytes.fromhex(shot["books"][str(gate)])
+            sent = [w >> 3 for w in issues if w % 8 == direction]
+            assert (
+                all(w % 8 == slot for w in replies)
+                and [w >> 3 for w in replies] == sent
+            )
+            measured.append(len(replies))
+            stage = data["trials"][key]["01"][0][task]
+            incoming = (
+                sum(w % 8 >= 3 for w in bytes.fromhex(stage))
+                if isinstance(stage, str)
+                else sum(stage[3:])
+            )
+            start = data["openingCredits"][task] + incoming
+            assert start == shot["beforeWorkCredit"][str(task)]
+            windows.append([start, start + len(replies)])
+            lower, upper = predict(field, source, 193)
+            ranges.append((lower // 3, (upper + 2) // 3))
+        bound = [ranges[1][0] - ranges[0][1], ranges[1][1] - ranges[0][0]]
+        difference = measured[1] - measured[0]
+        assert bound[0] <= difference <= bound[1] and bound[0] * bound[1] > 0
+        contrast[str(task)] = dict(
+            gate=gate,
+            counts=measured,
+            difference=difference,
+            forecast=bound,
+            credits=windows,
+            captureShareChange=str(field[0][3] - field[0][2]),
+        )
+    return contrast
+
+
 def read():
     data = [
         json.loads(gzip.decompress((HERE / f"books-{seed}.json.gz").read_bytes()))
@@ -288,6 +332,7 @@ def read():
     for arm in data:
         result = summarize(arm, calibrated)
         result["namedWork"] = check_work(arm, calibrated[0], probes[str(arm["seed"])])
+        result["sourceMove"] = relocate(arm, calibrated[0], probes[str(arm["seed"])])
         results.append(result)
     return results
 
