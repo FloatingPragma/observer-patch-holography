@@ -1,0 +1,11 @@
+# Does selective release distinguish three source sites?
+
+Reuse the closed working neighbourhood of the Level 202 three-capture opening at 1841. Hold the apparatus and six terminal observers fixed. On fresh copies deposit zero to three units in every multiset on the three outer inlets, their three relays and 1841. Allow ordinary free clearance and check the same three traps against separately paid purchases. Compare at equal total dose. Record how many one-, two- and three-site preparations reproduce the full terminal response, including recognisable source marks when present.
+
+For a comparison on the same internal cut, let each relay pay 1841 once, in the same order. Either an outer inlet pays its relay, or 1841 uses a locally admitted unit to pay it first. Replace the first zero, one, two or three inlet grants in this way. At its third receipt 1841 should hold four units and can transfer three before its first refusal. For zero and three replacements it should face the same first relay. Compare the earlier books.
+
+After enumerating the dose-three records, check whether the two author reports that single out the original three inlets survive a change in total input. Admit four through twelve grants at the original author-side outer inlet alone. Preserve each terminal's full book to test whether its local receipt count catches a false positive from the two author reports.
+
+After those three actual outgoing payments, allow any chosen subset of the relays to pay their traps. On a disposable copy check all three trap purchases. Open the rest on the continuing bank and let service clear, without adding a unit. Predict that the shutter settings separately suppress and restore each witness even on the one-site preparation. Compare the original opening and an entirely unmarked opening. Work payments, donor counts, the tested source original and valence flavour answer different questions.
+
+After seeing matching unmarked terminal books, test their boundary on the fully released copies without the destructive trap checks. One new grant at the hub should pay 328 in both the one-hub and three-outer-source histories. One grant at 335 should pay 328 or 330, respectively, because only the latter history turned its door. The unfunded control should refuse at each station.

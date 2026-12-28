@@ -1,0 +1,132 @@
+{
+  "arms": 32,
+  "paths": [
+    [
+      5,
+      0,
+      3,
+      6,
+      9,
+      4
+    ],
+    [
+      5,
+      8,
+      25,
+      26,
+      17,
+      4
+    ],
+    [
+      5,
+      16,
+      19,
+      10,
+      1,
+      4
+    ]
+  ],
+  "positionTriples": 216,
+  "settings": [
+    {
+      "collected": 0,
+      "finalPayableAt4": 0,
+      "firstPayableAt5": 3,
+      "firstPayersAt4": [],
+      "laterPayments": 0,
+      "mask": 0,
+      "payableAt4": 0,
+      "transfersToArrival": 6
+    },
+    {
+      "collected": 1,
+      "finalPayableAt4": 0,
+      "firstPayableAt5": 3,
+      "firstPayersAt4": [
+        9
+      ],
+      "laterPayments": 9,
+      "mask": 1,
+      "payableAt4": 1,
+      "transfersToArrival": 9
+    },
+    {
+      "collected": 1,
+      "finalPayableAt4": 0,
+      "firstPayableAt5": 3,
+      "firstPayersAt4": [
+        1
+      ],
+      "laterPayments": 22,
+      "mask": 2,
+      "payableAt4": 1,
+      "transfersToArrival": 9
+    },
+    {
+      "collected": 2,
+      "finalPayableAt4": 0,
+      "firstPayableAt5": 3,
+      "firstPayersAt4": [
+        1,
+        9
+      ],
+      "laterPayments": 27,
+      "mask": 3,
+      "payableAt4": 2,
+      "transfersToArrival": 12
+    },
+    {
+      "collected": 1,
+      "finalPayableAt4": 0,
+      "firstPayableAt5": 3,
+      "firstPayersAt4": [
+        17
+      ],
+      "laterPayments": 6,
+      "mask": 4,
+      "payableAt4": 1,
+      "transfersToArrival": 9
+    },
+    {
+      "collected": 2,
+      "finalPayableAt4": 0,
+      "firstPayableAt5": 3,
+      "firstPayersAt4": [
+        9,
+        17
+      ],
+      "laterPayments": 13,
+      "mask": 5,
+      "payableAt4": 2,
+      "transfersToArrival": 12
+    },
+    {
+      "collected": 2,
+      "finalPayableAt4": 0,
+      "firstPayableAt5": 3,
+      "firstPayersAt4": [
+        1,
+        17
+      ],
+      "laterPayments": 66,
+      "mask": 6,
+      "payableAt4": 2,
+      "transfersToArrival": 12
+    },
+    {
+      "collected": 3,
+      "finalPayableAt4": 0,
+      "firstPayableAt5": 3,
+      "firstPayersAt4": [
+        1,
+        9,
+        17
+      ],
+      "laterPayments": 69,
+      "mask": 7,
+      "payableAt4": 3,
+      "transfersToArrival": 15
+    }
+  ],
+  "smallestMaximumDiameter": 4
+}
