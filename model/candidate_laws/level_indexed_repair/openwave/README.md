@@ -42,7 +42,9 @@ The table names the reading a late observer would need and the comparison still 
 | 30 · Massive dispersion | Measure wavelengths and frequencies on one free matter mode at several momenta. | Fix m, the clock and the length scale independently and predict another ω² = c²k² + m²c⁴/ℏ². Rule out a driven detector resonance. |
 | 31 · Atomic orbitals | Measure a discrete hydrogenic series and different spatial nodes on the same bound preparation. | Four bands and two relative node patterns pass on a calibrated chamber. Derive its binding and matter response from the repair to extend that result. [Optical records](MEASUREMENTS.md#ow-31--which-bands-and-nodes-were-predicted) |
 
-The later Level 202 trial follows an individually funded moving unit, times a second signal on observer 0’s clock, and tracks the first unit through its return. The same causal records admit both a timelike and a null description of its hops under the tested assignments. This is a constraint on the proposed matter and gravity readings in rows 03, 26, 27 and 30. [Same-flight clocks and alternative reconstructions](../observer_trials/README.md)
+The later Level 202 trial follows an individually funded moving unit, times a second signal on observer 0’s clock, and tracks the first unit through its return. The same causal records admit both a timelike and a null description of its hops under the tested assignments. This is a constraint on the proposed matter and gravity readings in rows 03, 26, 27 and 30. [Same-flight clocks and alternative reconstructions](../observer_trials/README.md) · [Replay the 2,026 payments and changed-grant controls](https://ldc.floatingpragma.ai/?view=openwave&experiment=tracked-return)
+
+For new evidence with replayable observer records, add a Collider replay, tag it with the affected OpenWave rows, and link it beside the measured comparison.
 
 ## Reproduce the evidence
 
