@@ -80,7 +80,7 @@ export async function loadReplay(directory) {
     const opening = openings[name];
     return {opening, release: options => settle(opening, options)};
   }
-  return { run, cases, ordinary };
+  return { run, cases, ordinary, settle };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

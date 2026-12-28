@@ -14,6 +14,18 @@ on Level 4 and 246 on the bounded Level 202 patch.
 The [anonymous survey](SURVEY.md) recovers the contacts from local
 records, finds the same minima and predicts fresh payment sequences.
 
+The [clock comparison](clocks/README.md) follows two disjoint groups
+on the Level 0 and Level 1 settlements. They recover an exact count.
+On the pooled books the fourth root of the raw event count gives
+less time for a whole interval than its parts require.
+At four widely spaced readings even freely reweighting those entries
+cannot make that clock additive. At closer spacing the
+[two readers](clocks/DIAMONDS.md) can each fit a clock and disagree
+on the weights of the same events.
+Two contacts with matching early calibrations reverse the order of
+their third receipts when one hidden grant moves. An extra message
+recovers the order while leaving the relative travel times open.
+
 These measurements concern funding under level-indexed repair, the law
 in the [synthesis paper](../../../flagship/from_observer_consensus_to_standard_physics.tex).
 A quiet register can wait without any of these counters moving.
@@ -196,7 +208,8 @@ python -B -m pytest -q -W error model/evaluation/level_indexed
 ~~~
 
 Without those files the arithmetic and saved count checks still run.
-With them the tests reproduce all five sets of results.
+With them the tests reproduce the five sets of results below.
+The [clock replay](clocks/README.md#replay) lists the additional archives.
 
 * [Initial comparison](read.mjs) records the opening, grants, final D,
   C, signed and maximum readings in hundredths, directional match counts,
