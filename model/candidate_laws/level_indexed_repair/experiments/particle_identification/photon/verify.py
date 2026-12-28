@@ -10,6 +10,7 @@ HERE = Path(__file__).resolve().parent
 READERS = (
     ("gateways/check.py",),
     ("gateways/frames.py",),
+    ("gateways/return_test/check.py",),
     ("gateways/blind.py",),
     ("crossover/read.py",),
     ("exchange/read.py",),

@@ -12,18 +12,20 @@ HERE = Path(__file__).resolve().parent
 GUIDE = HERE.parents[1]
 
 
-def observed_features(pages, panels):
+def observed_features(row, panels):
     # Include station identities and absent pages. A distinct function may be
     # assigned to each panel for this mounting.
+    grants = Counter(donor for batch in row["funding"] for donor in batch)
     return Counter(
-        (panel, tuple(pages.get(str(u), "") for u in panel)) for panel in panels
+        (panel, tuple((grants[u], row["pages"].get(str(u), "")) for u in panel))
+        for panel in panels
     )
 
 
 def combine(panels, exposures):
     net = Counter()
     for sign, row in exposures:
-        measured = observed_features(row["pages"], panels)
+        measured = observed_features(row, panels)
         if sign == 1:
             net.update(measured)
         else:
