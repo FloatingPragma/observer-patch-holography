@@ -1,0 +1,5 @@
+# Select the work on one bond
+
+Use the calibrated chamber Hamiltonian and its two-dwell survival meter. Set every bin below cut 32 to phase 1. On the entire upper half choose +i or −i. For nearest-neighbour hopping −128, predict the difference of measured energies is 512 times the imaginary part of the single crossing coherence in the convention conjugate(lower) times upper. Compare phase 1 against −1 on the same upper half to read the real projection with coefficient −512. Run both uniform ±8 gratings as independent controls.
+
+Enroll separate local inputs with opposite real signs, opposite imaginary signs, both earlier one-sided spill imitations and three populations bracketing the two-component threshold. On one additional three-bin input arrange equal and opposite imaginary coherences on the target and adjacent bonds. The uniform reading should cancel there while the step reading survives. Use Ada’s and Bea’s paid words, a deterministic finite-dwell bound independent of the input phases, and no earlier shutter or source labels in scoring. These are direct chamber loads and externally mounted phase settings.

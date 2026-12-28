@@ -1,0 +1,13 @@
+# Can W distinguish two releases on its next receipt?
+
+**2a and 2b.** Compare one grant at S plus four at U with five at U on each of the [six two-stage guides](../PLAN.md). At W’s first receipt the downstream books agree. The first preparation concentrates its three-valued change at W. The second also leaves a compensating change at S. Here W will pay back toward the source. The prediction uses the earlier tickets and the physical chart. The routes and controls below were chosen before acquiring the mounted series.
+
+Call the neighbour common to S and W **J**, the remaining neighbour of S besides U and J **H**, and the neighbour of U besides S and T **X**. J has cyclic doors S, K, W. Set W to pay J, J to pay S, H to pay S and K to pay J. Park an extra resident at K. Let D be the original terminal neighbour of W. Find a shortest working path from X to D excluding the old guide, H, J and K, allowing its endpoints. Search physical neighbours in increasing address order. Park one resident on each path site except X, with its first door pointing to the next site. D points to W. Leave J, H and X initially empty. The two compared funding settings share this opening.
+
+Predict unchanged bilateral scientific records through W’s first receipt compared with each corresponding original. Thereafter W spends once to J. With the signed-source release expect W → J → S → H → S → J → K → J → W. With the neutral relay release expect W → J → S → U → X, then the preselected path to D and an incoming payment D → W. No grant is admitted after launch. Predict J or D as payer at W's second credit. Date the two receipts and intervening issue on W's own journal.
+
+Withhold the resident at K or, separately, at D. Each should darken the corresponding return and preserve the other. Record clearance for a missing return. Compare two receiving priorities and two collar widths, both source signs, and conserve the funding on every paired ticket. The preparations and the two return routes are supplied. The proposed reading identifies the funding choice on this menu.
+
+## Held guide change
+
+The 72 records supported the two predicted answers and the interruptions. On a separate set of intact trials, grant one at S and four at U but rotate U’s opening door as in the original two-stage guide control. S should next pay U when the query returns from J. Predict the same 18 directed return tickets as with five at U and the same second payer D at W. Check the two earlier records separately at S, including S’s own credit on that payment. Compare with the existing rotated-guide archive before W’s first receipt. This test asks whether W’s verdict alone identifies the signed funding across these two prepared guide settings.

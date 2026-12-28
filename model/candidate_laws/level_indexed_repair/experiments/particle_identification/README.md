@@ -16,13 +16,13 @@ Two whole Level 0 controls clarify what survives collection. Equal batches of 10
 
 On [two successive circuits](charge/circulation/README.md), one extra unit gives each payer in turn a task it can perform for free. A signed reading stays at the first crossing as the work moves on. Interrupting the bridge and funding the second circuit separately reproduces both circuits’ prices. The bridge and the next payer can tell the difference. A [later inquiry](charge/circulation/late/README.md) even identifies a donor chosen after capture.
 
-[Six prepared guides](charge/transfer/second/README.md) bring the entire three-valued change and the only payable task together at two successive detectors. Between them the sign stays at a relay while the task travels around a loop. Moving one grant to the relay makes the initial reading neutral and preserves both detectors’ complete journals. The source’s closing task price distinguishes the two launches.
+[Six prepared guides](charge/transfer/second/README.md) bring the entire three-valued change and the only payable task together at two successive detectors. Between them the sign stays at a relay while the task travels around a loop. Moving one grant to the relay makes the initial reading neutral and preserves both detectors’ complete journals. The source’s closing task price distinguishes the two launches. [A return to the source](charge/transfer/second/echo/README.md) lets the final receiver distinguish the original two preparations on credit two. A change of guide defeats that test.
 
 ## Photon
 
 [Two neighbouring payers can recover the incident direction](photon/gateways/continuation/README.md) from their clocks even if X absorbs the launch and the later probe causes the arrival. The receiver's own clock distinguishes the late payment. On either fixed arm its ordinary records cannot distinguish the three unmarked inputs.
 
-[A three-aperture prediction](photon/phase_pairs/chamber/README.md) gives a minimum signed contrast for a common coherent source with at most two components and a phase-preserving transfer. [Six detector controls](photon/phase_pairs/chamber/loading/README.md) show how the chamber can imitate the work signal on a neighbouring bond. Two additional population measurements expose the spill.
+[A three-aperture prediction](photon/phase_pairs/chamber/README.md) gives a minimum signed contrast for a common coherent source with at most two components and a phase-preserving transfer. [Six detector controls](photon/phase_pairs/chamber/loading/README.md) show how the chamber can imitate the work signal on a neighbouring bond. Two additional population measurements expose the spill. A [phase shift on just one side of a cut](photon/phase_pairs/chamber/loading/step/README.md) removes both imitations and shows a signal even when two links cancel in the original instrument.
 
 The two recorded paths between 32670726 and 32670751 give a test of the installed response on a traveller. At exposure ¼ per payment, following one and undoing the other would leave more than 3.48% of the squared response outside the prepared port under either tested convention for aligning contacts. A scalar phase alone cannot do this. The physical action and its inverse still need calibration. [One-port return test](photon/gateways/README.md)
 
@@ -57,6 +57,8 @@ When two inputs meet twice, observers recover both source readings after the two
 ## Electron, muon and tau
 
 [At first capture](families/first_credit/README.md), observer 1841 identifies the funding donor in 48/48 serial releases. With joint releases even a perfect reading of the four supplied bits leaves all six donors connected by ambiguities. A second observer's first receipt restores identification on all 24 joint releases. These reports track funding.
+
+The [three guides of each sign](charge/transfer/second/copies/README.md) have identical transfer responses after matching orientations. Five local probes identify all six locations on an empty apparatus.
 
 The twelve-port family calculation has one lowest positive frequency with three independent response directions. A mass operator invariant under proper turns would assign all three the same mass. The [fixed-charge comparison](families/TURNS.md#how-to-test-three-rest-rates-at-fixed-charge) gives a held prediction for a different possibility, three independent rest rates that survive spatial rotation.
 
