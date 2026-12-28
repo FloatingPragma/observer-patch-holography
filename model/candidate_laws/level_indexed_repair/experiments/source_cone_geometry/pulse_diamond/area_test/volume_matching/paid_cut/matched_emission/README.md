@@ -20,3 +20,5 @@ Entries and credits are personal. The two receipts at 724 are four entries and t
 The native detector adds the mark only to the enrolled outgoing packet and its paired receipt. Future issues from 434 use ordinary copying. The adapter supplies this instrumentation in a temporary build. All paid actions in every home reproduce the original native journals after stripping the mark. From this folder run `python3 -I -B measure.py` to repeat the native trials (NumPy and a C compiler), and `python3 -I -S -B verify.py` for readback from the saved books. [Detector](measure.py) · [Reader](verify.py)
 
 Two emissions through a [single door timed against a second train](pulse_intervals/README.md) reach observer 564 three or four of its own receipts apart. The final test mark arrives from a different paid contact and coincides with the last reference mark on placement 11.
+
+[Six launches on one cut](bundle/README.md) separate a change at 444 from the response of the other two receivers. [The return trial](bundle/return_report/README.md) delivers that distinction to 45 and 66.

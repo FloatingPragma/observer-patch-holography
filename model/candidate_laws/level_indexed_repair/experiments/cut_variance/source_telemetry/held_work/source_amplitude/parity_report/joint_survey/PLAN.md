@@ -1,0 +1,7 @@
+# Count the source and survey the same five homes in both orders
+
+On all sixteen earlier four-grant placements of bounded Level 202 opening 1501, keep one continuous native bank. Enrol the four placements 0, 9, 1 and 8 for the matched comparison from the earlier route survey. Prefixes and ordering of the two mounted instruments will be audited separately. Four fixed local one-unit admissions tell source homes 0, 2, 4, 6 which prefix to retain for their own balance reading. No home receives a placement label.
+
+Apply the paid count exchange and the five-home region's seven-entrance first-exit survey in each order. Preserve every previously retained grant. Each exterior sender makes one turn across its three doors, funded by three units per exterior home. Only the newly received survey unit can schedule the next issue on that path. Check the prior surplus at every interior home after every path, and account for all remaining holdings at the end of both phases.
+
+**2a and 2b.** Compare the actual paired count and parity replies of 15 and 30 with the source registers. Read the seven entrance, exit and path length tuples, along with the local clock dates of their endpoint tickets and any internal visits. Check the order of date or length differences before interpreting them as geometry. The schedules, local admissions and observer start registers are supplied. Separately compare the finest shared result of the specified 15 and 30 books in these final histories, including the route payments.

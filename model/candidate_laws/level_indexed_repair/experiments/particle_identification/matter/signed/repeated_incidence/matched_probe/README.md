@@ -2,6 +2,8 @@
 
 **Observer 32676891 can charge one extra unit for like signs on one guide and one extra unit for unlike signs on another.** The same six stations supply the work in both experiments. The 85-station assay gives each source and each probe its sign independently. A swap of two equal-length probe routes reverses the measured sign dependence. The local record identifies which source station the probe traversed. [Registered comparison](PLAN.md) · [Measured prices](readings.json)
 
+Even on one guide, fitting all nine prices to a single product of source and probe strengths incurs an error of at least 3/8 of a task. Two sources with zero aggregate ternary reading and identical baseline work respond oppositely to a later probe. [Finite bound and two-source experiment](neutral_sources/README.md)
+
 ### 2a · Which pairs cost one more unit?
 
 Begin with an empty detector, whose clock reads zero. Its task is a single payment to 32676884. With no incoming work this costs two additional units. A single source grant or a single probe grant reduces the price to one on every setting. The laboratory measures price by attempting the task, supplying one local unit after each refusal until the named neighbour records the payment.

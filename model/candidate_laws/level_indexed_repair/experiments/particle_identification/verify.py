@@ -9,7 +9,16 @@ import sys
 HERE = Path(__file__).resolve().parent
 READERS = (
     "charge/read.py",
+    "charge/electric_parity.py",
     "joint/scale.py",
+    "joint/weak_weights/central.py",
+    "joint/weak_weights/ladder.py",
+    "joint/weak_weights/lepton.py",
+    "joint/weak_weights/source_witness.py",
+    "joint/weak_weights/installed.py",
+    "joint/weak_weights/gate_test/read.py",
+    "joint/weak_weights/late_choice/read.py",
+    "matter/exchange/multiplicity/check.py",
     "joint/bearings.py",
     "joint/resident/check.py",
     "joint/junction/check.py",
@@ -19,9 +28,17 @@ READERS = (
     "joint/junction/transport/handoff/readback.py",
     "joint/junction/probe/check.py",
     "joint/rest_transfer/read.py",
+    "joint/rest_transfer/witness.py",
+    "joint/rest_transfer/order_page/score.py",
+    "joint/rest_transfer/crossed/read.py",
+    "joint/recurring_charge/read.py",
     "joint/frequency/read.py",
+    "joint/frequency/clocks/check.py",
     "families/lines/read.py",
     "families/lines/moments.py",
+    "families/lines/identity/check.py",
+    "families/lines/offsets/read.py",
+    "families/lines/offsets/gaps.py",
     "charge/neighbourhood/check.py",
     "charge/circulation/check.py",
     "charge/transfer/check.py",
@@ -51,6 +68,7 @@ READERS = (
     "matter/signed/repeated_incidence/check.py",
     "matter/signed/repeated_incidence/closed_leads/read.py",
     "matter/signed/repeated_incidence/matched_probe/check.py",
+    "matter/signed/repeated_incidence/matched_probe/neutral_sources/read.py",
     "matter/signed/repeated_incidence/matched_probe/range_reading/read.py",
     "matter/signed/repeated_incidence/matched_probe/range_reading/read_marks.py",
     "matter/signed/repeated_incidence/matched_probe/range_reading/fixed_probe/read.py",
@@ -65,6 +83,7 @@ READERS = (
     "families/pairs/report.py",
     "families/pairs/work/read.py",
     "families/pairs/work/read_transfer.py",
+    "families/capture_clock/check.py",
     "families/flags/aliases.py",
     "outlets/outlets.py",
     "outlets/three_captures/read.py",
@@ -77,6 +96,7 @@ READERS = (
     "duration/intervals.py",
     "propagation/read.py",
     "matter/spin/check.py",
+    "matter/spin/signed_order/read.py",
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
@@ -85,6 +105,11 @@ ACQUISITIONS = (
     "joint/junction/transport/handoff/issue.py",
     "joint/junction/probe/acquisition.py",
     "joint/rest_transfer/acquire.py",
+    "joint/rest_transfer/order_page/acquire.py",
+    "joint/rest_transfer/crossed/acquire.py",
+    "joint/recurring_charge/acquire.py",
+    "joint/weak_weights/gate_test/acquire.py",
+    "joint/weak_weights/late_choice/acquire.py",
     "joint/frequency/acquire.py",
     "charge/circulation/trial.py",
     "charge/transfer/acquire.py",
@@ -111,11 +136,13 @@ ACQUISITIONS = (
     "matter/signed/repeated_incidence/acquire.py",
     "matter/signed/repeated_incidence/closed_leads/acquire.py",
     "matter/signed/repeated_incidence/matched_probe/acquire.py",
+    "matter/signed/repeated_incidence/matched_probe/neutral_sources/acquire.py",
     "matter/signed/repeated_incidence/matched_probe/range_reading/acquire.py",
     "matter/signed/repeated_incidence/matched_probe/range_reading/marked.py",
     "matter/signed/repeated_incidence/matched_probe/range_reading/fixed_probe/acquire.py",
     "matter/signed/repeated_incidence/matched_probe/range_reading/fixed_probe/echo.py",
     "matter/spin/turn_aperture/measure.py",
+    "matter/spin/signed_order/measure.py",
     "ordinary/measure.py",
     "ordinary/decoder.py",
     "ordinary/signed.py",
@@ -126,6 +153,7 @@ ACQUISITIONS = (
     "propagation/run.py",
     "propagation/aperture.py",
     "families/flags/acquire.py",
+    "families/lines/offsets/measure.py",
     "families/pairs/flights.py",
     "families/pairs/meter.py",
     "families/pairs/calibrate.py",
@@ -133,6 +161,8 @@ ACQUISITIONS = (
     "families/pairs/levels.py",
     "families/pairs/work/inventory.py",
     "families/pairs/work/transfer.py",
+    "families/capture_clock/acquire.py",
+    "families/capture_clock/echo.py",
 )
 OPTIONAL_ACQUISITIONS = (
     ("families/pairs/work/signed_pilots.py",),
@@ -175,6 +205,9 @@ if __name__ == "__main__":
     if native:
         for script in ACQUISITIONS:
             replay(script)
+        replay("families/capture_clock/acquire.py", "--isolated")
+        replay("joint/rest_transfer/order_page/acquire.py", "--free")
+        replay("families/capture_clock/echo.py", "--switch")
         replay("charge/return/run.py", "--held")
         replay("charge/loop/native.py", "--within")
     for suite in ("energy/verify.py", "photon/verify.py"):

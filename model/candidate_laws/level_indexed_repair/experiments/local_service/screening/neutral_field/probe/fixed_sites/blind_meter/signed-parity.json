@@ -1,0 +1,446 @@
+{
+  "sourceBlindComparisons": 40,
+  "calibrations": {
+    "sixStandardDonors": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "selectedStandardPredictions": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "distinctStandardPatterns": 64,
+    "possibleCalibrations": 1024,
+    "compatibleWithFourReferences": 64,
+    "compatibleOddBySite": [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      64,
+      32,
+      32,
+      32,
+      64,
+      32,
+      64,
+      32,
+      64,
+      32,
+      32,
+      0,
+      32,
+      0,
+      32,
+      0
+    ],
+    "maximumOddSites": 28,
+    "calibrationsAtMaximum": 6
+  },
+  "readings": {
+    "6200/reversed": [
+      {
+        "parityWord": 0,
+        "selectedParity": 0,
+        "signedTernary": -1,
+        "residueModSix": 2
+      },
+      {
+        "parityWord": 132,
+        "selectedParity": 1,
+        "signedTernary": 0,
+        "residueModSix": 3
+      },
+      {
+        "parityWord": 4,
+        "selectedParity": 1,
+        "signedTernary": 1,
+        "residueModSix": 1
+      },
+      {
+        "parityWord": 132,
+        "selectedParity": 1,
+        "signedTernary": 1,
+        "residueModSix": 1
+      },
+      {
+        "parityWord": 132,
+        "selectedParity": 1,
+        "signedTernary": -1,
+        "residueModSix": 5
+      },
+      {
+        "parityWord": 4,
+        "selectedParity": 1,
+        "signedTernary": -1,
+        "residueModSix": 5
+      },
+      {
+        "parityWord": 774,
+        "selectedParity": 1,
+        "signedTernary": -1,
+        "residueModSix": 5
+      },
+      {
+        "parityWord": 790,
+        "selectedParity": 0,
+        "signedTernary": 1,
+        "residueModSix": 4
+      },
+      {
+        "parityWord": 0,
+        "selectedParity": 0,
+        "signedTernary": 0,
+        "residueModSix": 0
+      },
+      {
+        "parityWord": 128,
+        "selectedParity": 0,
+        "signedTernary": 0,
+        "residueModSix": 0
+      }
+    ],
+    "6200/standard": [
+      {
+        "parityWord": 0,
+        "selectedParity": 0,
+        "signedTernary": -1,
+        "residueModSix": 2
+      },
+      {
+        "parityWord": 132,
+        "selectedParity": 1,
+        "signedTernary": 0,
+        "residueModSix": 3
+      },
+      {
+        "parityWord": 4,
+        "selectedParity": 1,
+        "signedTernary": 1,
+        "residueModSix": 1
+      },
+      {
+        "parityWord": 132,
+        "selectedParity": 1,
+        "signedTernary": 1,
+        "residueModSix": 1
+      },
+      {
+        "parityWord": 132,
+        "selectedParity": 1,
+        "signedTernary": -1,
+        "residueModSix": 5
+      },
+      {
+        "parityWord": 4,
+        "selectedParity": 1,
+        "signedTernary": -1,
+        "residueModSix": 5
+      },
+      {
+        "parityWord": 774,
+        "selectedParity": 1,
+        "signedTernary": -1,
+        "residueModSix": 5
+      },
+      {
+        "parityWord": 790,
+        "selectedParity": 0,
+        "signedTernary": 1,
+        "residueModSix": 4
+      },
+      {
+        "parityWord": 0,
+        "selectedParity": 0,
+        "signedTernary": 0,
+        "residueModSix": 0
+      },
+      {
+        "parityWord": 128,
+        "selectedParity": 0,
+        "signedTernary": 0,
+        "residueModSix": 0
+      }
+    ],
+    "6251/reversed": [
+      {
+        "parityWord": 132,
+        "selectedParity": 1,
+        "signedTernary": 0,
+        "residueModSix": 3
+      },
+      {
+        "parityWord": 774,
+        "selectedParity": 1,
+        "signedTernary": -1,
+        "residueModSix": 5
+      },
+      {
+        "parityWord": 4,
+        "selectedParity": 1,
+        "signedTernary": -1,
+        "residueModSix": 5
+      },
+      {
+        "parityWord": 132,
+        "selectedParity": 1,
+        "signedTernary": 1,
+        "residueModSix": 1
+      },
+      {
+        "parityWord": 4,
+        "selectedParity": 1,
+        "signedTernary": 1,
+        "residueModSix": 1
+      },
+      {
+        "parityWord": 0,
+        "selectedParity": 0,
+        "signedTernary": 0,
+        "residueModSix": 0
+      },
+      {
+        "parityWord": 0,
+        "selectedParity": 0,
+        "signedTernary": -1,
+        "residueModSix": 2
+      },
+      {
+        "parityWord": 132,
+        "selectedParity": 1,
+        "signedTernary": -1,
+        "residueModSix": 5
+      },
+      {
+        "parityWord": 128,
+        "selectedParity": 0,
+        "signedTernary": 0,
+        "residueModSix": 0
+      },
+      {
+        "parityWord": 790,
+        "selectedParity": 0,
+        "signedTernary": 1,
+        "residueModSix": 4
+      }
+    ],
+    "6251/standard": [
+      {
+        "parityWord": 132,
+        "selectedParity": 1,
+        "signedTernary": 0,
+        "residueModSix": 3
+      },
+      {
+        "parityWord": 774,
+        "selectedParity": 1,
+        "signedTernary": -1,
+        "residueModSix": 5
+      },
+      {
+        "parityWord": 4,
+        "selectedParity": 1,
+        "signedTernary": -1,
+        "residueModSix": 5
+      },
+      {
+        "parityWord": 132,
+        "selectedParity": 1,
+        "signedTernary": 1,
+        "residueModSix": 1
+      },
+      {
+        "parityWord": 4,
+        "selectedParity": 1,
+        "signedTernary": 1,
+        "residueModSix": 1
+      },
+      {
+        "parityWord": 0,
+        "selectedParity": 0,
+        "signedTernary": 0,
+        "residueModSix": 0
+      },
+      {
+        "parityWord": 0,
+        "selectedParity": 0,
+        "signedTernary": -1,
+        "residueModSix": 2
+      },
+      {
+        "parityWord": 132,
+        "selectedParity": 1,
+        "signedTernary": -1,
+        "residueModSix": 5
+      },
+      {
+        "parityWord": 128,
+        "selectedParity": 0,
+        "signedTernary": 0,
+        "residueModSix": 0
+      },
+      {
+        "parityWord": 790,
+        "selectedParity": 0,
+        "signedTernary": 1,
+        "residueModSix": 4
+      }
+    ]
+  },
+  "controls": {
+    "6200/reversed": {
+      "blank": {
+        "parityWord": 0,
+        "selectedParity": 0,
+        "signedTernary": 0,
+        "residueModSix": 0
+      },
+      "oneAt22": {
+        "parityWord": 132,
+        "selectedParity": 1,
+        "signedTernary": -1,
+        "residueModSix": 5
+      },
+      "oneAt28": {
+        "parityWord": 4,
+        "selectedParity": 1,
+        "signedTernary": 1,
+        "residueModSix": 1
+      },
+      "twoAt28": {
+        "parityWord": 0,
+        "selectedParity": 0,
+        "signedTernary": -1,
+        "residueModSix": 2
+      },
+      "oneAtBoth": {
+        "parityWord": 128,
+        "selectedParity": 0,
+        "signedTernary": 0,
+        "residueModSix": 0
+      }
+    },
+    "6200/standard": {
+      "blank": {
+        "parityWord": 0,
+        "selectedParity": 0,
+        "signedTernary": 0,
+        "residueModSix": 0
+      },
+      "oneAt22": {
+        "parityWord": 132,
+        "selectedParity": 1,
+        "signedTernary": -1,
+        "residueModSix": 5
+      },
+      "oneAt28": {
+        "parityWord": 4,
+        "selectedParity": 1,
+        "signedTernary": 1,
+        "residueModSix": 1
+      },
+      "twoAt28": {
+        "parityWord": 0,
+        "selectedParity": 0,
+        "signedTernary": -1,
+        "residueModSix": 2
+      },
+      "oneAtBoth": {
+        "parityWord": 128,
+        "selectedParity": 0,
+        "signedTernary": 0,
+        "residueModSix": 0
+      }
+    },
+    "6251/reversed": {
+      "blank": {
+        "parityWord": 0,
+        "selectedParity": 0,
+        "signedTernary": 0,
+        "residueModSix": 0
+      },
+      "oneAt22": {
+        "parityWord": 132,
+        "selectedParity": 1,
+        "signedTernary": -1,
+        "residueModSix": 5
+      },
+      "oneAt28": {
+        "parityWord": 4,
+        "selectedParity": 1,
+        "signedTernary": 1,
+        "residueModSix": 1
+      },
+      "twoAt28": {
+        "parityWord": 0,
+        "selectedParity": 0,
+        "signedTernary": -1,
+        "residueModSix": 2
+      },
+      "oneAtBoth": {
+        "parityWord": 128,
+        "selectedParity": 0,
+        "signedTernary": 0,
+        "residueModSix": 0
+      }
+    },
+    "6251/standard": {
+      "blank": {
+        "parityWord": 0,
+        "selectedParity": 0,
+        "signedTernary": 0,
+        "residueModSix": 0
+      },
+      "oneAt22": {
+        "parityWord": 132,
+        "selectedParity": 1,
+        "signedTernary": -1,
+        "residueModSix": 5
+      },
+      "oneAt28": {
+        "parityWord": 4,
+        "selectedParity": 1,
+        "signedTernary": 1,
+        "residueModSix": 1
+      },
+      "twoAt28": {
+        "parityWord": 0,
+        "selectedParity": 0,
+        "signedTernary": -1,
+        "residueModSix": 2
+      },
+      "oneAtBoth": {
+        "parityWord": 128,
+        "selectedParity": 0,
+        "signedTernary": 0,
+        "residueModSix": 0
+      }
+    }
+  }
+}

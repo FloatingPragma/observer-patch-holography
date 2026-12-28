@@ -1,0 +1,252 @@
+{
+  "exponent": 6480,
+  "singleDonorPeriods": [
+    162,
+    162,
+    6480,
+    6480,
+    6480,
+    6480,
+    6480,
+    6480,
+    6480,
+    6480,
+    6480,
+    6480,
+    6480,
+    6480,
+    6480,
+    6480,
+    6480,
+    6480,
+    6480,
+    6480,
+    2160,
+    2160,
+    2160,
+    2160,
+    2160,
+    2160,
+    2160,
+    2160,
+    2160,
+    2160,
+    2160,
+    2160,
+    6480,
+    6480,
+    6480,
+    6480,
+    6480,
+    6480
+  ],
+  "periodPaidOnEachDoor": [
+    520,
+    560,
+    497,
+    547,
+    506,
+    466,
+    475,
+    425,
+    412,
+    452,
+    677,
+    547,
+    646,
+    506,
+    475,
+    965,
+    466,
+    506,
+    646,
+    506,
+    366,
+    426,
+    546,
+    426,
+    375,
+    345,
+    366,
+    426,
+    1572,
+    372,
+    375,
+    885,
+    257,
+    247,
+    266,
+    706,
+    437,
+    247
+  ],
+  "openingCreditAt7": 93,
+  "trials": {
+    "A": {
+      "dose": 2159,
+      "probePaymentsByFlight": [
+        16,
+        5,
+        14,
+        9,
+        79
+      ],
+      "collectorPayments": 2159,
+      "donorIssues": 4715,
+      "receiptsAt7From2": 497,
+      "finalCreditAt7": 1368
+    },
+    "B": {
+      "dose": 2161,
+      "probePaymentsByFlight": [
+        88,
+        17
+      ],
+      "collectorPayments": 2161,
+      "donorIssues": 4717,
+      "receiptsAt7From2": 497,
+      "finalCreditAt7": 1369
+    },
+    "C": {
+      "dose": 1,
+      "probePaymentsByFlight": [
+        88,
+        17
+      ],
+      "collectorPayments": 1,
+      "donorIssues": 1,
+      "receiptsAt7From2": 0,
+      "finalCreditAt7": 94
+    },
+    "D": {
+      "dose": 2160,
+      "probePaymentsByFlight": [
+        16,
+        20,
+        81
+      ],
+      "collectorPayments": 2160,
+      "donorIssues": 4716,
+      "receiptsAt7From2": 497,
+      "finalCreditAt7": 1368
+    },
+    "E": {
+      "dose": 0,
+      "probePaymentsByFlight": [
+        16,
+        20,
+        81
+      ],
+      "collectorPayments": 0,
+      "donorIssues": 0,
+      "receiptsAt7From2": 0,
+      "finalCreditAt7": 93
+    }
+  },
+  "pairs": {
+    "AB": {
+      "firstDifference": {
+        "flight": 1,
+        "payment": 1,
+        "payer": 26,
+        "payees": [
+          37,
+          17
+        ]
+      },
+      "relativeParity": 0
+    },
+    "AC": {
+      "firstDifference": {
+        "flight": 1,
+        "payment": 1,
+        "payer": 26,
+        "payees": [
+          37,
+          17
+        ]
+      },
+      "relativeParity": 0
+    },
+    "AD": {
+      "firstDifference": {
+        "flight": 2,
+        "payment": 4,
+        "payer": 31,
+        "payees": [
+          36,
+          18
+        ]
+      },
+      "relativeParity": 1
+    },
+    "AE": {
+      "firstDifference": {
+        "flight": 2,
+        "payment": 4,
+        "payer": 31,
+        "payees": [
+          36,
+          18
+        ]
+      },
+      "relativeParity": 1
+    },
+    "BC": {
+      "firstDifference": null,
+      "relativeParity": 0
+    },
+    "BD": {
+      "firstDifference": {
+        "flight": 1,
+        "payment": 1,
+        "payer": 26,
+        "payees": [
+          17,
+          37
+        ]
+      },
+      "relativeParity": 1
+    },
+    "BE": {
+      "firstDifference": {
+        "flight": 1,
+        "payment": 1,
+        "payer": 26,
+        "payees": [
+          17,
+          37
+        ]
+      },
+      "relativeParity": 1
+    },
+    "CD": {
+      "firstDifference": {
+        "flight": 1,
+        "payment": 1,
+        "payer": 26,
+        "payees": [
+          17,
+          37
+        ]
+      },
+      "relativeParity": 1
+    },
+    "CE": {
+      "firstDifference": {
+        "flight": 1,
+        "payment": 1,
+        "payer": 26,
+        "payees": [
+          17,
+          37
+        ]
+      },
+      "relativeParity": 1
+    },
+    "DE": {
+      "firstDifference": null,
+      "relativeParity": 0
+    }
+  }
+}

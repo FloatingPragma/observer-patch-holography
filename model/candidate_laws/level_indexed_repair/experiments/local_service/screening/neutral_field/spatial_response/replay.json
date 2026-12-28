@@ -1,0 +1,110 @@
+{
+  "id": "spatial-response",
+  "title": "Can the same mean contact scale give different responses?",
+  "rows": [
+    "OW-01",
+    "OW-20",
+    "OW-23"
+  ],
+  "preparation": "Two complete Level 0 openings and both receipt priorities. Each pattern is prepared on two copies by funding its positive or negative sites with positive grants. The scale frames show opening 6264 with standard priority and an equal-funding control at 6267. The funding test uses a fresh opening, 6266.",
+  "scope": "The measured scale refers to differences between neighbouring stations. A physical momentum transfer, the electric current it probes and an onset for a running coupling still need independent calibration.",
+  "frames": [
+    {
+      "label": "Count receipts at two unfunded witnesses",
+      "substrate": "Apply five pure spatial patterns in turn at dose 60. For each pattern compare its two funding arms.",
+      "observer": "Observers 7 and 1, counting only receipts from station 2",
+      "clock": "On the scale-3 pattern, 7 reads from credit 93 through 299 on each arm.",
+      "reading": "Both witnesses record the same five contrasts. A contact calibration on an earlier opening predicts the counts, including the held scale-4 pattern.",
+      "values": [
+        {
+          "label": "Pure contact scales",
+          "value": "1, 2, 3, 4, 5"
+        },
+        {
+          "label": "Extra receipts at each witness",
+          "value": "60, 30, 20, 15, 12"
+        },
+        {
+          "label": "7’s two counts at scale 3",
+          "value": "91 / 71"
+        }
+      ]
+    },
+    {
+      "label": "Mix two scales while keeping their mean fixed",
+      "substrate": "Compare the pure scale-3 pattern with half the sum and half the difference of the scale-1 and scale-5 patterns. All three have mean contact scale 3.",
+      "observer": "Observers 7 and 1, then the working stations pooling paid sides",
+      "clock": "7 closes its two sum-pattern books at credit 484 and its two difference-pattern books at 469.",
+      "reading": "The original narrow and mixed arms use 240 and 480 grants each. At 120 grants per arm on a fresh opening the addressed count changes, while the normalized pooled response stays 1/3 versus 3/5. The pooled contrast measures the effect of probe width.",
+      "values": [
+        {
+          "label": "Extra receipts · pure / sum / difference",
+          "value": "20 / 36 / 24"
+        },
+        {
+          "label": "Pooled response · pure / either mixture",
+          "value": "1/3 / 3/5"
+        },
+        {
+          "label": "At 120 grants per arm · extra receipts, pure / sum / difference",
+          "value": "10 / 9 / 6"
+        },
+        {
+          "label": "Mixture divided by pure",
+          "value": "9/5"
+        },
+        {
+          "label": "Minimum largest/smallest scale ratio under the calibrated inverse-scale response",
+          "value": "5"
+        }
+      ]
+    },
+    {
+      "label": "Release a fresh probe after settlement",
+      "substrate": "On separate copies of both scale-3 arms, release unit probes from 26 and continue until every working station has paid.",
+      "observer": "Station 26 and the observers on the probe paths",
+      "clock": "The first payment of the first probe after the dose-one exposures",
+      "reading": "At dose one, 26 pays different neighbours on the two arms. At dose 60 each probe takes identical paid directions through full coverage, even though 7’s earlier receipt totals differ.",
+      "values": [
+        {
+          "label": "Dose one · first payees",
+          "value": "17 / 37"
+        },
+        {
+          "label": "Dose 60 · working stations covered",
+          "value": "38"
+        },
+        {
+          "label": "Dose 60 · earlier contrast at 7",
+          "value": "20"
+        }
+      ]
+    },
+    {
+      "label": "Recover a hidden source dose with one witness [OW-01]",
+      "substrate": "On five copies of a cleared bank, fund station 28 and release fresh probes from 26 after clearance.",
+      "observer": "The 38 stations report their first paid sides. Observer 7 also counts receipts from 2 during the source window.",
+      "clock": "On the blank, 7 stays at credit 93. After 2,160 grants, its credit reaches 1368.",
+      "reading": "The future directions alone recur after 2,160 grants. Adding one bystander’s receipt count recovers the exact difference on all ten pairs. This measures grants at the known donor. Sharp electric charge on isolated products remains open.",
+      "values": [
+        {
+          "label": "Hidden doses tested",
+          "value": "0, 1, 2,159, 2,160 and 2,161"
+        },
+        {
+          "label": "Extra receipts from 2 on the period pair",
+          "value": "497"
+        },
+        {
+          "label": "Difference from late probes alone, modulo 2,160",
+          "value": "0"
+        },
+        {
+          "label": "Difference after pooling the witness count",
+          "value": "2160"
+        }
+      ],
+      "evidence": "charge_period/PHASE.md"
+    }
+  ]
+}

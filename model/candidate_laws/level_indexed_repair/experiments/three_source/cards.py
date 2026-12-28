@@ -7,7 +7,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "local_service"))
-from screening.read import read as gate_readings
+from screening.read import read as gate_readings  # noqa: E402
 
 
 def frame(label, substrate, observer, clock, reading, *values):
@@ -250,12 +250,40 @@ def cards(read, books, diag, held):
     )
     signed_work["evidence"] = "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/level_indexed_repair/experiments/local_service/screening/neutral_field/probe/README.md"
     frames.append(signed_work)
+    deposits = json.loads((HERE.parent / "particle_identification/three_deposits/readings.json").read_bytes())
+    remote = deposits["uninterrupted"]["6"]
+    capture = frame(
+        "Release the three sources together or in sequence",
+        "On a separate bounded Level 202 guide, three sources fund one unit each. After clearance, three catchers receive one task grant apiece.",
+        "Hub 1841 and witnesses 332, 1890 and 304",
+        "1841 first pays at credit 3 for joint release and credit 1 for serial release. Each witness confirms at its own first credit.",
+        "The jointly released deposits use six fewer transfers than singles on reset copies. Serial releases on one continuing bank save the same six. Three extra round trips at the hub account for the difference.",
+        ("Joint transfers", remote["jointTransfers"]), ("Same bank, separate releases", remote["serialTransfers"]),
+        ("Three reset singles", remote["resetSoloTransfers"]),
+        ("Remote task", f"{remote['catcher']} → {remote['witness']}"),
+    )
+    capture["evidence"] = "../particle_identification/three_deposits/README.md"
+    frames.append(capture)
+    broken = deposits["sixContactExample"]
+    stop, restart = broken["3/0"], broken["3/1"]
+    assert stop["taskReceipts"] == [332, 1890] and restart["taskReceipts"] == [332, 1890, 304]
+    extract = frame(
+        "Interrupt the six-contact extraction",
+        "Leave relay 380 vacant. After the branch stops there, withhold or supply one grant at 380 and give the three catchers their usual tasks.",
+        "Companion witnesses 332 and 1890, and remote witness 304",
+        "Each successful task is confirmed on that witness’s first receipt",
+        "One grant at the break buys the remaining three transfers. Both companions still pay. The same grant threshold holds with only the remote source present.",
+        ("Remaining transfers · grant withheld / supplied", f"{stop['afterCue']} / {restart['afterCue']}"),
+        ("Witnesses with the grant withheld", "332, 1890"), ("With the grant supplied", "332, 1890, 304"),
+    )
+    extract["evidence"] = capture["evidence"]
+    frames.append(extract)
     return dict(
         id="three-source",
         title="Can one observer forecast four released units?",
-        rows=["OW-01", "OW-04", "OW-07", "OW-20", "OW-30"],
-        preparation="Two whole Level 0 openings, each with 972 equally enrolled preparations. Three independently funded homes and six number-resolving collecting doors. Observers 0 and 1 hold arrivals on the small sphere. A separate bounded Level 202 experiment uses receivers 0 and 5.",
-        scope="Tests how preparing and probing the medium changes particle coincidences. A common two-particle response requires consistent pair inputs and detectors. Exchange sign, mass and dispersion remain unmeasured.",
+        rows=["OW-01", "OW-04", "OW-07", "OW-13", "OW-16", "OW-20", "OW-22", "OW-30"],
+        preparation="Two whole Level 0 openings, each with 972 enrolled preparations. Three independently funded homes and six collecting doors. Observers 0 and 1 hold arrivals on the small sphere. Separate bounded Level 202 experiments test receivers 0 and 5, and a three-branch release at hub 1841.",
+        scope="Tests how preparing and probing the medium changes particle coincidences. A common two-particle response requires consistent pair inputs and detectors. Exchange sign, mass and dispersion remain unmeasured. The three-deposit comparison tests whether transfer savings and separation costs distinguish binding.",
         frames=frames,
     )
 

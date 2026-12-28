@@ -1,0 +1,7 @@
+# Can the pulse observers receive both answers?
+
+**2a and 2b.** Use the same two openings of the 596-ticket interval at seed 1501 (placements 10 and 11). Based on the six-emission survey, mark just 434's outgoing payment (434,1,689) with bit 1. Report the already enrolled source action at 434's entry 4133 by its usual two positive codes 8 and 16. At 444 read the mark on the previously enrolled payment from 381 at entry 4098. Report a received mark by bit 2 and an unmarked payment by bit 4. Only the original paid transfers may carry the answers.
+
+Predict that 45 and 66 can distinguish both positive answers by the ninth pulse in their own journals, including the negative finding at 444. Reverse the yes/no dictionary, mute each reporter alone and remove the emission tag alone. Removing it should convert 444’s yes to a no while preserving 434's own source report. Require every paid mechanical word to match the original trial. Discovering the changed emission used this archive. This test checks delivery of the pair in one native history and whether each intervention affects the intended reading.
+
+**Retrospective clock follow-up.** Tracing the first arrival at 45 revealed that 66 had sent the answers. For all ten exposures check the return and all transfers on these same doors. Compute sharp affine clock-window bounds separately for a single date per identified payment and for an issue followed by a receipt. Use all sixteen direct payments for the upper witnesses. This test was formulated after viewing the dates.

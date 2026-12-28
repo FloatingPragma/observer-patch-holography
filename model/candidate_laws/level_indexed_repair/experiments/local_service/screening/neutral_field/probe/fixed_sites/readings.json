@@ -1,0 +1,5024 @@
+{
+  "summary": {
+    "totalClearances": 448,
+    "independentColdSeeds": 10,
+    "receiverPriorities": 2,
+    "handReturnLengths": [
+      2160
+    ],
+    "workingContacts": 108,
+    "directedContactsWithCommonNonzeroCoefficient": {},
+    "preparationsWithAMatchedReversal": {
+      "17->18": 20,
+      "0->11": 20
+    }
+  },
+  "preparations": {
+    "1879/reversed": {
+      "firstHandReturn": 2160,
+      "clearances": 27,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 5,
+            "-1": 321,
+            "0": 1505,
+            "1": 327,
+            "2": 2
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 0,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                92,
+                94,
+                95,
+                95
+              ]
+            },
+            "1": {
+              "sourceDose": 3,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                95,
+                95,
+                95,
+                96
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 0,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                92,
+                94,
+                95,
+                95
+              ]
+            },
+            {
+              "sourceDose": 3,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                95,
+                95,
+                95,
+                96
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-2": 2,
+            "-1": 289,
+            "0": 1579,
+            "1": 287,
+            "2": 3
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 7,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 98,
+              "toCredits": [
+                103,
+                104,
+                104,
+                104
+              ]
+            },
+            "1": {
+              "sourceDose": 6,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 98,
+              "toCredits": [
+                102,
+                103,
+                103,
+                104
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 7,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 98,
+              "toCredits": [
+                103,
+                104,
+                104,
+                104
+              ]
+            },
+            {
+              "sourceDose": 25,
+              "addressedReceipts": [
+                6,
+                6,
+                6,
+                7
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 98,
+              "toCredits": [
+                117,
+                117,
+                117,
+                120
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 96,
+      "nonzeroProductCoefficients": {}
+    },
+    "1879/standard": {
+      "firstHandReturn": 2160,
+      "clearances": 27,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 5,
+            "-1": 321,
+            "0": 1505,
+            "1": 327,
+            "2": 2
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 0,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                92,
+                94,
+                95,
+                95
+              ]
+            },
+            "1": {
+              "sourceDose": 3,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                95,
+                95,
+                95,
+                96
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 0,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                92,
+                94,
+                95,
+                95
+              ]
+            },
+            {
+              "sourceDose": 3,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                95,
+                95,
+                95,
+                96
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-2": 2,
+            "-1": 289,
+            "0": 1579,
+            "1": 287,
+            "2": 3
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 7,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 98,
+              "toCredits": [
+                103,
+                104,
+                104,
+                104
+              ]
+            },
+            "1": {
+              "sourceDose": 6,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 98,
+              "toCredits": [
+                102,
+                103,
+                103,
+                104
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 7,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 98,
+              "toCredits": [
+                103,
+                104,
+                104,
+                104
+              ]
+            },
+            {
+              "sourceDose": 25,
+              "addressedReceipts": [
+                6,
+                6,
+                6,
+                7
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 98,
+              "toCredits": [
+                117,
+                117,
+                117,
+                120
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 96,
+      "nonzeroProductCoefficients": {}
+    },
+    "1901/reversed": {
+      "firstHandReturn": 2160,
+      "clearances": 25,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 3,
+            "-1": 314,
+            "0": 1527,
+            "1": 312,
+            "2": 4
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 4,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 93,
+              "toCredits": [
+                94,
+                95,
+                95,
+                95
+              ]
+            },
+            "1": {
+              "sourceDose": 6,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 93,
+              "toCredits": [
+                95,
+                95,
+                95,
+                98
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 6,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 93,
+              "toCredits": [
+                95,
+                95,
+                95,
+                98
+              ]
+            },
+            {
+              "sourceDose": 15,
+              "addressedReceipts": [
+                2,
+                3,
+                3,
+                3
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 93,
+              "toCredits": [
+                101,
+                102,
+                102,
+                102
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-1": 267,
+            "0": 1629,
+            "1": 261,
+            "2": 3
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 0,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 97,
+              "toCredits": [
+                97,
+                100,
+                99,
+                100
+              ]
+            },
+            "1": {
+              "sourceDose": 6,
+              "addressedReceipts": [
+                2,
+                2,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 97,
+              "toCredits": [
+                102,
+                102,
+                102,
+                105
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 0,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 97,
+              "toCredits": [
+                97,
+                100,
+                99,
+                100
+              ]
+            },
+            {
+              "sourceDose": 6,
+              "addressedReceipts": [
+                2,
+                2,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 97,
+              "toCredits": [
+                102,
+                102,
+                102,
+                105
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 74,
+      "nonzeroProductCoefficients": {}
+    },
+    "1901/standard": {
+      "firstHandReturn": 2160,
+      "clearances": 25,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 3,
+            "-1": 314,
+            "0": 1527,
+            "1": 312,
+            "2": 4
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 4,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 93,
+              "toCredits": [
+                94,
+                95,
+                95,
+                95
+              ]
+            },
+            "1": {
+              "sourceDose": 6,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 93,
+              "toCredits": [
+                95,
+                95,
+                95,
+                98
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 6,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 93,
+              "toCredits": [
+                95,
+                95,
+                95,
+                98
+              ]
+            },
+            {
+              "sourceDose": 15,
+              "addressedReceipts": [
+                2,
+                3,
+                3,
+                3
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 93,
+              "toCredits": [
+                101,
+                102,
+                102,
+                102
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-1": 267,
+            "0": 1629,
+            "1": 261,
+            "2": 3
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 0,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 97,
+              "toCredits": [
+                97,
+                100,
+                99,
+                100
+              ]
+            },
+            "1": {
+              "sourceDose": 6,
+              "addressedReceipts": [
+                2,
+                2,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 97,
+              "toCredits": [
+                102,
+                102,
+                102,
+                105
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 0,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 97,
+              "toCredits": [
+                97,
+                100,
+                99,
+                100
+              ]
+            },
+            {
+              "sourceDose": 6,
+              "addressedReceipts": [
+                2,
+                2,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 97,
+              "toCredits": [
+                102,
+                102,
+                102,
+                105
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 74,
+      "nonzeroProductCoefficients": {}
+    },
+    "6200/reversed": {
+      "firstHandReturn": 2160,
+      "clearances": 25,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 2,
+            "-1": 316,
+            "0": 1522,
+            "1": 320
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 0,
+              "addressedReceipts": [
+                0,
+                2,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                2,
+                1
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 89,
+              "toCredits": [
+                89,
+                94,
+                92,
+                94
+              ]
+            },
+            "1": {
+              "sourceDose": 5,
+              "addressedReceipts": [
+                2,
+                2,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 89,
+              "toCredits": [
+                96,
+                96,
+                96,
+                97
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 2,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 89,
+              "toCredits": [
+                92,
+                95,
+                96,
+                96
+              ]
+            },
+            {
+              "sourceDose": 5,
+              "addressedReceipts": [
+                2,
+                2,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 89,
+              "toCredits": [
+                96,
+                96,
+                96,
+                97
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-2": 1,
+            "-1": 297,
+            "0": 1563,
+            "1": 299
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 0,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 95,
+              "toCredits": [
+                95,
+                99,
+                98,
+                99
+              ]
+            },
+            "1": {
+              "sourceDose": 10,
+              "addressedReceipts": [
+                3,
+                3,
+                3,
+                4
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 95,
+              "toCredits": [
+                105,
+                105,
+                105,
+                106
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 11,
+              "addressedReceipts": [
+                3,
+                4,
+                4,
+                4
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 95,
+              "toCredits": [
+                105,
+                106,
+                108,
+                108
+              ]
+            },
+            {
+              "sourceDose": 14,
+              "addressedReceipts": [
+                4,
+                4,
+                4,
+                5
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 95,
+              "toCredits": [
+                108,
+                108,
+                109,
+                111
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 79,
+      "nonzeroProductCoefficients": {}
+    },
+    "6200/standard": {
+      "firstHandReturn": 2160,
+      "clearances": 25,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 2,
+            "-1": 316,
+            "0": 1522,
+            "1": 320
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 0,
+              "addressedReceipts": [
+                0,
+                2,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                2,
+                1
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 89,
+              "toCredits": [
+                89,
+                94,
+                92,
+                94
+              ]
+            },
+            "1": {
+              "sourceDose": 5,
+              "addressedReceipts": [
+                2,
+                2,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 89,
+              "toCredits": [
+                96,
+                96,
+                96,
+                97
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 2,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 89,
+              "toCredits": [
+                92,
+                95,
+                96,
+                96
+              ]
+            },
+            {
+              "sourceDose": 5,
+              "addressedReceipts": [
+                2,
+                2,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 89,
+              "toCredits": [
+                96,
+                96,
+                96,
+                97
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-2": 1,
+            "-1": 297,
+            "0": 1563,
+            "1": 299
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 0,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 95,
+              "toCredits": [
+                95,
+                99,
+                98,
+                99
+              ]
+            },
+            "1": {
+              "sourceDose": 10,
+              "addressedReceipts": [
+                3,
+                3,
+                3,
+                4
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 95,
+              "toCredits": [
+                105,
+                105,
+                105,
+                106
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 11,
+              "addressedReceipts": [
+                3,
+                4,
+                4,
+                4
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 95,
+              "toCredits": [
+                105,
+                106,
+                108,
+                108
+              ]
+            },
+            {
+              "sourceDose": 14,
+              "addressedReceipts": [
+                4,
+                4,
+                4,
+                5
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 95,
+              "toCredits": [
+                108,
+                108,
+                109,
+                111
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 79,
+      "nonzeroProductCoefficients": {}
+    },
+    "6201/reversed": {
+      "firstHandReturn": 2160,
+      "clearances": 25,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 6,
+            "-1": 300,
+            "0": 1545,
+            "1": 306,
+            "2": 3
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 3,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                97,
+                98,
+                98,
+                98
+              ]
+            },
+            "1": {
+              "sourceDose": 2,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                95,
+                95,
+                97,
+                98
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 3,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                97,
+                98,
+                98,
+                98
+              ]
+            },
+            {
+              "sourceDose": 12,
+              "addressedReceipts": [
+                3,
+                3,
+                3,
+                4
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                102,
+                102,
+                102,
+                104
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-2": 3,
+            "-1": 256,
+            "0": 1641,
+            "1": 258,
+            "2": 2
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 3,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                103,
+                105,
+                105,
+                105
+              ]
+            },
+            "1": {
+              "sourceDose": 2,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                102,
+                102,
+                103,
+                105
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 10,
+              "addressedReceipts": [
+                2,
+                3,
+                3,
+                3
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                106,
+                109,
+                109,
+                109
+              ]
+            },
+            {
+              "sourceDose": 25,
+              "addressedReceipts": [
+                6,
+                6,
+                6,
+                7
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                118,
+                119,
+                118,
+                121
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 63,
+      "nonzeroProductCoefficients": {}
+    },
+    "6201/standard": {
+      "firstHandReturn": 2160,
+      "clearances": 25,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 6,
+            "-1": 300,
+            "0": 1545,
+            "1": 306,
+            "2": 3
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 3,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                97,
+                98,
+                98,
+                98
+              ]
+            },
+            "1": {
+              "sourceDose": 2,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                95,
+                95,
+                97,
+                98
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 3,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                97,
+                98,
+                98,
+                98
+              ]
+            },
+            {
+              "sourceDose": 12,
+              "addressedReceipts": [
+                3,
+                3,
+                3,
+                4
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                102,
+                102,
+                102,
+                104
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-2": 3,
+            "-1": 256,
+            "0": 1641,
+            "1": 258,
+            "2": 2
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 3,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                103,
+                105,
+                105,
+                105
+              ]
+            },
+            "1": {
+              "sourceDose": 2,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                102,
+                102,
+                103,
+                105
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 10,
+              "addressedReceipts": [
+                2,
+                3,
+                3,
+                3
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                106,
+                109,
+                109,
+                109
+              ]
+            },
+            {
+              "sourceDose": 25,
+              "addressedReceipts": [
+                6,
+                6,
+                6,
+                7
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                118,
+                119,
+                118,
+                121
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 63,
+      "nonzeroProductCoefficients": {}
+    },
+    "6202/reversed": {
+      "firstHandReturn": 2160,
+      "clearances": 21,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 1,
+            "-1": 325,
+            "0": 1509,
+            "1": 323,
+            "2": 2
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 11,
+              "addressedReceipts": [
+                2,
+                3,
+                3,
+                3
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                99,
+                100,
+                100,
+                100
+              ]
+            },
+            "1": {
+              "sourceDose": 8,
+              "addressedReceipts": [
+                2,
+                2,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                98,
+                98,
+                98,
+                100
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 8,
+              "addressedReceipts": [
+                2,
+                2,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                98,
+                98,
+                98,
+                100
+              ]
+            },
+            {
+              "sourceDose": 11,
+              "addressedReceipts": [
+                2,
+                3,
+                3,
+                3
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                99,
+                100,
+                100,
+                100
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-2": 2,
+            "-1": 288,
+            "0": 1581,
+            "1": 286,
+            "2": 3
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 4,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                98,
+                100,
+                101,
+                101
+              ]
+            },
+            "1": {
+              "sourceDose": 1,
+              "addressedReceipts": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                98,
+                98,
+                98,
+                100
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 1,
+              "addressedReceipts": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                98,
+                98,
+                98,
+                100
+              ]
+            },
+            {
+              "sourceDose": 4,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                98,
+                100,
+                101,
+                101
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 85,
+      "nonzeroProductCoefficients": {}
+    },
+    "6202/standard": {
+      "firstHandReturn": 2160,
+      "clearances": 21,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 1,
+            "-1": 325,
+            "0": 1509,
+            "1": 323,
+            "2": 2
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 11,
+              "addressedReceipts": [
+                2,
+                3,
+                3,
+                3
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                99,
+                100,
+                100,
+                100
+              ]
+            },
+            "1": {
+              "sourceDose": 8,
+              "addressedReceipts": [
+                2,
+                2,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                98,
+                98,
+                98,
+                100
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 8,
+              "addressedReceipts": [
+                2,
+                2,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                98,
+                98,
+                98,
+                100
+              ]
+            },
+            {
+              "sourceDose": 11,
+              "addressedReceipts": [
+                2,
+                3,
+                3,
+                3
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                99,
+                100,
+                100,
+                100
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-2": 2,
+            "-1": 288,
+            "0": 1581,
+            "1": 286,
+            "2": 3
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 4,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                98,
+                100,
+                101,
+                101
+              ]
+            },
+            "1": {
+              "sourceDose": 1,
+              "addressedReceipts": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                98,
+                98,
+                98,
+                100
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 1,
+              "addressedReceipts": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                98,
+                98,
+                98,
+                100
+              ]
+            },
+            {
+              "sourceDose": 4,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                98,
+                100,
+                101,
+                101
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 85,
+      "nonzeroProductCoefficients": {}
+    },
+    "6203/reversed": {
+      "firstHandReturn": 2160,
+      "clearances": 19,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 6,
+            "-1": 310,
+            "0": 1523,
+            "1": 320,
+            "2": 1
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 1,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                92,
+                93,
+                94,
+                94
+              ]
+            },
+            "1": {
+              "sourceDose": 6,
+              "addressedReceipts": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                95,
+                95,
+                97,
+                100
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 6,
+              "addressedReceipts": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                95,
+                95,
+                97,
+                100
+              ]
+            },
+            {
+              "sourceDose": 9,
+              "addressedReceipts": [
+                3,
+                4,
+                4,
+                4
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                100,
+                103,
+                103,
+                103
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-1": 291,
+            "0": 1581,
+            "1": 285,
+            "2": 3
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 7,
+              "addressedReceipts": [
+                1,
+                3,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                2,
+                1
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                104,
+                108,
+                107,
+                108
+              ]
+            },
+            "1": {
+              "sourceDose": 6,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                2
+              ],
+              "interaction": 2,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                102,
+                102,
+                104,
+                108
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 6,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                2
+              ],
+              "interaction": 2,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                102,
+                102,
+                104,
+                108
+              ]
+            },
+            {
+              "sourceDose": 9,
+              "addressedReceipts": [
+                2,
+                3,
+                3,
+                3
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                107,
+                110,
+                110,
+                110
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 66,
+      "nonzeroProductCoefficients": {}
+    },
+    "6203/standard": {
+      "firstHandReturn": 2160,
+      "clearances": 19,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 6,
+            "-1": 310,
+            "0": 1523,
+            "1": 320,
+            "2": 1
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 1,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                92,
+                93,
+                94,
+                94
+              ]
+            },
+            "1": {
+              "sourceDose": 6,
+              "addressedReceipts": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                95,
+                95,
+                97,
+                100
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 6,
+              "addressedReceipts": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                95,
+                95,
+                97,
+                100
+              ]
+            },
+            {
+              "sourceDose": 9,
+              "addressedReceipts": [
+                3,
+                4,
+                4,
+                4
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                100,
+                103,
+                103,
+                103
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-1": 291,
+            "0": 1581,
+            "1": 285,
+            "2": 3
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 7,
+              "addressedReceipts": [
+                1,
+                3,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                2,
+                1
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                104,
+                108,
+                107,
+                108
+              ]
+            },
+            "1": {
+              "sourceDose": 6,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                2
+              ],
+              "interaction": 2,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                102,
+                102,
+                104,
+                108
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 6,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                2
+              ],
+              "interaction": 2,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                102,
+                102,
+                104,
+                108
+              ]
+            },
+            {
+              "sourceDose": 9,
+              "addressedReceipts": [
+                2,
+                3,
+                3,
+                3
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                107,
+                110,
+                110,
+                110
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 66,
+      "nonzeroProductCoefficients": {}
+    },
+    "6204/reversed": {
+      "firstHandReturn": 2160,
+      "clearances": 15,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 3,
+            "-1": 316,
+            "0": 1522,
+            "1": 316,
+            "2": 3
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 2,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                92,
+                95,
+                95,
+                95
+              ]
+            },
+            "1": {
+              "sourceDose": 1,
+              "addressedReceipts": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                92,
+                92,
+                92,
+                95
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 2,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                92,
+                95,
+                95,
+                95
+              ]
+            },
+            {
+              "sourceDose": 8,
+              "addressedReceipts": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                95,
+                95,
+                98,
+                101
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-1": 271,
+            "0": 1618,
+            "1": 271
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 2,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                100,
+                103,
+                103,
+                103
+              ]
+            },
+            "1": {
+              "sourceDose": 1,
+              "addressedReceipts": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                100,
+                100,
+                100,
+                103
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 2,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                100,
+                103,
+                103,
+                103
+              ]
+            },
+            {
+              "sourceDose": 8,
+              "addressedReceipts": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                103,
+                103,
+                106,
+                109
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 99,
+      "nonzeroProductCoefficients": {}
+    },
+    "6204/standard": {
+      "firstHandReturn": 2160,
+      "clearances": 15,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 3,
+            "-1": 316,
+            "0": 1522,
+            "1": 316,
+            "2": 3
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 2,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                92,
+                95,
+                95,
+                95
+              ]
+            },
+            "1": {
+              "sourceDose": 1,
+              "addressedReceipts": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                92,
+                92,
+                92,
+                95
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 2,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                92,
+                95,
+                95,
+                95
+              ]
+            },
+            {
+              "sourceDose": 8,
+              "addressedReceipts": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 92,
+              "toCredits": [
+                95,
+                95,
+                98,
+                101
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-1": 271,
+            "0": 1618,
+            "1": 271
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 2,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                100,
+                103,
+                103,
+                103
+              ]
+            },
+            "1": {
+              "sourceDose": 1,
+              "addressedReceipts": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                100,
+                100,
+                100,
+                103
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 2,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                100,
+                103,
+                103,
+                103
+              ]
+            },
+            {
+              "sourceDose": 8,
+              "addressedReceipts": [
+                1,
+                1,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 99,
+              "toCredits": [
+                103,
+                103,
+                106,
+                109
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 99,
+      "nonzeroProductCoefficients": {}
+    },
+    "6205/reversed": {
+      "firstHandReturn": 2160,
+      "clearances": 21,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 1,
+            "-1": 313,
+            "0": 1536,
+            "1": 305,
+            "2": 5
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 5,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 90,
+              "toCredits": [
+                95,
+                97,
+                97,
+                97
+              ]
+            },
+            "1": {
+              "sourceDose": 1,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 90,
+              "toCredits": [
+                93,
+                93,
+                95,
+                96
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 5,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 90,
+              "toCredits": [
+                95,
+                97,
+                97,
+                97
+              ]
+            },
+            {
+              "sourceDose": 14,
+              "addressedReceipts": [
+                3,
+                3,
+                3,
+                4
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 90,
+              "toCredits": [
+                99,
+                99,
+                99,
+                101
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-2": 2,
+            "-1": 260,
+            "0": 1635,
+            "1": 262,
+            "2": 1
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 5,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                100,
+                103,
+                103,
+                103
+              ]
+            },
+            "1": {
+              "sourceDose": 1,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                99,
+                99,
+                100,
+                102
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 5,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                100,
+                103,
+                103,
+                103
+              ]
+            },
+            {
+              "sourceDose": 20,
+              "addressedReceipts": [
+                5,
+                5,
+                5,
+                6
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                113,
+                113,
+                113,
+                116
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 101,
+      "nonzeroProductCoefficients": {}
+    },
+    "6205/standard": {
+      "firstHandReturn": 2160,
+      "clearances": 21,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 1,
+            "-1": 313,
+            "0": 1536,
+            "1": 305,
+            "2": 5
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 5,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 90,
+              "toCredits": [
+                95,
+                97,
+                97,
+                97
+              ]
+            },
+            "1": {
+              "sourceDose": 1,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 90,
+              "toCredits": [
+                93,
+                93,
+                95,
+                96
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 5,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 90,
+              "toCredits": [
+                95,
+                97,
+                97,
+                97
+              ]
+            },
+            {
+              "sourceDose": 14,
+              "addressedReceipts": [
+                3,
+                3,
+                3,
+                4
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 90,
+              "toCredits": [
+                99,
+                99,
+                99,
+                101
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-2": 2,
+            "-1": 260,
+            "0": 1635,
+            "1": 262,
+            "2": 1
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 5,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                100,
+                103,
+                103,
+                103
+              ]
+            },
+            "1": {
+              "sourceDose": 1,
+              "addressedReceipts": [
+                1,
+                1,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                99,
+                99,
+                100,
+                102
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 5,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                100,
+                103,
+                103,
+                103
+              ]
+            },
+            {
+              "sourceDose": 20,
+              "addressedReceipts": [
+                5,
+                5,
+                5,
+                6
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                113,
+                113,
+                113,
+                116
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 101,
+      "nonzeroProductCoefficients": {}
+    },
+    "6206/reversed": {
+      "firstHandReturn": 2160,
+      "clearances": 25,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 3,
+            "-1": 307,
+            "0": 1537,
+            "1": 313
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 0,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 90,
+              "toCredits": [
+                90,
+                93,
+                93,
+                93
+              ]
+            },
+            "1": {
+              "sourceDose": 10,
+              "addressedReceipts": [
+                3,
+                3,
+                3,
+                4
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 90,
+              "toCredits": [
+                100,
+                101,
+                101,
+                102
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 10,
+              "addressedReceipts": [
+                3,
+                3,
+                3,
+                4
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 90,
+              "toCredits": [
+                100,
+                101,
+                101,
+                102
+              ]
+            },
+            {
+              "sourceDose": 28,
+              "addressedReceipts": [
+                6,
+                7,
+                7,
+                7
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 90,
+              "toCredits": [
+                110,
+                111,
+                113,
+                113
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-2": 1,
+            "-1": 280,
+            "0": 1599,
+            "1": 278,
+            "2": 2
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 0,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                96,
+                99,
+                99,
+                99
+              ]
+            },
+            "1": {
+              "sourceDose": 4,
+              "addressedReceipts": [
+                2,
+                2,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                102,
+                102,
+                102,
+                105
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 0,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                96,
+                99,
+                99,
+                99
+              ]
+            },
+            {
+              "sourceDose": 24,
+              "addressedReceipts": [
+                7,
+                7,
+                7,
+                8
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                119,
+                119,
+                119,
+                120
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 49,
+      "nonzeroProductCoefficients": {}
+    },
+    "6206/standard": {
+      "firstHandReturn": 2160,
+      "clearances": 25,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 3,
+            "-1": 307,
+            "0": 1537,
+            "1": 313
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 0,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 90,
+              "toCredits": [
+                90,
+                93,
+                93,
+                93
+              ]
+            },
+            "1": {
+              "sourceDose": 10,
+              "addressedReceipts": [
+                3,
+                3,
+                3,
+                4
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 90,
+              "toCredits": [
+                100,
+                101,
+                101,
+                102
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 10,
+              "addressedReceipts": [
+                3,
+                3,
+                3,
+                4
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 90,
+              "toCredits": [
+                100,
+                101,
+                101,
+                102
+              ]
+            },
+            {
+              "sourceDose": 28,
+              "addressedReceipts": [
+                6,
+                7,
+                7,
+                7
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 90,
+              "toCredits": [
+                110,
+                111,
+                113,
+                113
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-2": 1,
+            "-1": 280,
+            "0": 1599,
+            "1": 278,
+            "2": 2
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 0,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                96,
+                99,
+                99,
+                99
+              ]
+            },
+            "1": {
+              "sourceDose": 4,
+              "addressedReceipts": [
+                2,
+                2,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                102,
+                102,
+                102,
+                105
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 0,
+              "addressedReceipts": [
+                0,
+                1,
+                1,
+                1
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                96,
+                99,
+                99,
+                99
+              ]
+            },
+            {
+              "sourceDose": 24,
+              "addressedReceipts": [
+                7,
+                7,
+                7,
+                8
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                119,
+                119,
+                119,
+                120
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 49,
+      "nonzeroProductCoefficients": {}
+    },
+    "6207/reversed": {
+      "firstHandReturn": 2160,
+      "clearances": 21,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 2,
+            "-1": 314,
+            "0": 1527,
+            "1": 316,
+            "2": 1
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 3,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 91,
+              "toCredits": [
+                94,
+                97,
+                97,
+                97
+              ]
+            },
+            "1": {
+              "sourceDose": 1,
+              "addressedReceipts": [
+                0,
+                0,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 91,
+              "toCredits": [
+                91,
+                91,
+                94,
+                97
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 3,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 91,
+              "toCredits": [
+                94,
+                97,
+                97,
+                97
+              ]
+            },
+            {
+              "sourceDose": 9,
+              "addressedReceipts": [
+                2,
+                2,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 91,
+              "toCredits": [
+                97,
+                97,
+                98,
+                100
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-2": 2,
+            "-1": 288,
+            "0": 1580,
+            "1": 288,
+            "2": 2
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 2,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                99,
+                102,
+                101,
+                102
+              ]
+            },
+            "1": {
+              "sourceDose": 1,
+              "addressedReceipts": [
+                0,
+                0,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                96,
+                96,
+                99,
+                102
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 2,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                99,
+                102,
+                101,
+                102
+              ]
+            },
+            {
+              "sourceDose": 17,
+              "addressedReceipts": [
+                5,
+                5,
+                5,
+                6
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                112,
+                112,
+                112,
+                115
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 106,
+      "nonzeroProductCoefficients": {}
+    },
+    "6207/standard": {
+      "firstHandReturn": 2160,
+      "clearances": 21,
+      "addressed": {
+        "17->18": {
+          "differenceHistogram": {
+            "-2": 2,
+            "-1": 314,
+            "0": 1527,
+            "1": 316,
+            "2": 1
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 3,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 91,
+              "toCredits": [
+                94,
+                97,
+                97,
+                97
+              ]
+            },
+            "1": {
+              "sourceDose": 1,
+              "addressedReceipts": [
+                0,
+                0,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 91,
+              "toCredits": [
+                91,
+                91,
+                94,
+                97
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 3,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 91,
+              "toCredits": [
+                94,
+                97,
+                97,
+                97
+              ]
+            },
+            {
+              "sourceDose": 9,
+              "addressedReceipts": [
+                2,
+                2,
+                2,
+                3
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                0,
+                -1,
+                -1,
+                1
+              ],
+              "fromCredit": 91,
+              "toCredits": [
+                97,
+                97,
+                98,
+                100
+              ]
+            }
+          ]
+        },
+        "0->11": {
+          "differenceHistogram": {
+            "-2": 2,
+            "-1": 288,
+            "0": 1580,
+            "1": 288,
+            "2": 2
+          },
+          "firstOfEachSign": {
+            "-1": {
+              "sourceDose": 2,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                99,
+                102,
+                101,
+                102
+              ]
+            },
+            "1": {
+              "sourceDose": 1,
+              "addressedReceipts": [
+                0,
+                0,
+                1,
+                2
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                -1,
+                1,
+                1,
+                0
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                96,
+                96,
+                99,
+                102
+              ]
+            }
+          },
+          "sameTernary": [
+            {
+              "sourceDose": 2,
+              "addressedReceipts": [
+                1,
+                2,
+                2,
+                2
+              ],
+              "probeMarginals": [
+                1,
+                0
+              ],
+              "interaction": -1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                99,
+                102,
+                101,
+                102
+              ]
+            },
+            {
+              "sourceDose": 17,
+              "addressedReceipts": [
+                5,
+                5,
+                5,
+                6
+              ],
+              "probeMarginals": [
+                0,
+                1
+              ],
+              "interaction": 1,
+              "ternaryReadings": [
+                1,
+                0,
+                0,
+                -1
+              ],
+              "fromCredit": 96,
+              "toCredits": [
+                112,
+                112,
+                112,
+                115
+              ]
+            }
+          ]
+        }
+      },
+      "workingDoorsWithBothSigns": 108,
+      "gridContactsWithAnInteraction": 106,
+      "nonzeroProductCoefficients": {}
+    }
+  }
+}

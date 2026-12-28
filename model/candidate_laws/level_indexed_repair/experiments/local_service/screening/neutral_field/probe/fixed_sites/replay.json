@@ -1,0 +1,455 @@
+{
+  "id": "fixed-sites",
+  "title": "Can one more source grant reverse a probe reading at fixed stations?",
+  "rows": [
+    "OW-01",
+    "OW-09",
+    "OW-20"
+  ],
+  "preparation": "On complete Level 0, settle the 38 working stations. Change the number of grants at source 22, release a separate grant at probe 26 and compare matched clearances with the probe withheld.",
+  "scope": "The observable is the number of addressed receipts. The pooled ternary inventory does not determine the sign of this interaction. Electric charge of isolated matter, work in energy units and a Coulomb law at measured range remain open.",
+  "frames": [
+    {
+      "label": "At two source grants, measure what the probe adds",
+      "substrate": "On four fresh copies, give 2 or 3 grants to 22. At each dose, leave probe 26 empty or give it one grant. Run each copy to clearance.",
+      "observer": "Receiver 18 counts only payments from 17, on complete Level 0 opening 6200.",
+      "clock": "Receiver 18 starts at credit 89; its four closing credits are 92, 95, 96, 96.",
+      "reading": "At two grants the probe adds one incoming payment to 18. At three it adds none. The extra source grant lowers the probe’s contribution by one.",
+      "values": [
+        {
+          "label": "Receipts · lower dose without / with probe, then higher dose without / with probe",
+          "value": "[1, 2, 2, 2]"
+        },
+        {
+          "label": "Counts added by the probe at the two doses",
+          "value": "[1, 0]"
+        },
+        {
+          "label": "Change in the probe’s contribution",
+          "value": "-1"
+        },
+        {
+          "label": "Pool of ternary readings in the same four runs",
+          "value": "[1, 0, 0, -1]"
+        }
+      ]
+    },
+    {
+      "label": "Keep the stations and ternary readings fixed",
+      "substrate": "On four fresh copies, give 5 or 6 grants to 22. At each dose, leave probe 26 empty or give it one grant. Run each copy to clearance.",
+      "observer": "Receiver 18 counts only payments from 17, on complete Level 0 opening 6200.",
+      "clock": "Receiver 18 starts at credit 89; its four closing credits are 96, 96, 96, 97.",
+      "reading": "At five grants the probe adds nothing. At six it adds one. All four ternary readings repeat the earlier values, yet the same increase in source funding now raises the probe’s contribution by one.",
+      "values": [
+        {
+          "label": "Receipts · lower dose without / with probe, then higher dose without / with probe",
+          "value": "[2, 2, 2, 3]"
+        },
+        {
+          "label": "Counts added by the probe at the two doses",
+          "value": "[0, 1]"
+        },
+        {
+          "label": "Change in the probe’s contribution",
+          "value": "1"
+        },
+        {
+          "label": "Pool of ternary readings in the same four runs",
+          "value": "[1, 0, 0, -1]"
+        }
+      ]
+    },
+    {
+      "label": "Repeat at a second receiver and on held openings",
+      "substrate": "Repeat the four-arm comparisons at receiver 18 and at receiver 11. Keep the source at 22 and the probe at 26 on all ten settled openings, under both receiving priorities.",
+      "observer": "Receiver 18 listens to 17; receiver 11 listens to 0.",
+      "clock": "Each receiver counts addressed arrivals between its own opening and closing credits.",
+      "reading": "Both fixed contacts show reversals with matched ternary readings in all 20 settings. Over a predicted 2,160-grant cycle, changes in the probe’s contribution take both signs at every working contact. The native clearances test selected doses.",
+      "values": [
+        {
+          "label": "Openings × priorities",
+          "value": "10 × 2"
+        },
+        {
+          "label": "Working contacts",
+          "value": "108"
+        },
+        {
+          "label": "Native clearances",
+          "value": "448"
+        },
+        {
+          "label": "Contacts with one common nonzero sign-product coefficient",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "label": "Send a series of independent probes from 26",
+      "substrate": "On separate copies, hide a cleared source dose of 46 or 47 grants at 22. Launch eight probe units one at a time from 26 on each bank, collecting each before the next. Withhold the source books and absolute clocks from the decoder.",
+      "observer": "Station 22 and its payees 35 and 13, with the flight tickets pooled along each route.",
+      "clock": "The first three flights agree payment for payment. On the fourth, station 22 records a different issue on the 29th matched leg.",
+      "reading": "Station 22 pays 35 in one preparation and 13 in the other. Matching the eight paths against the calibrated dose menu identifies one sign in each preparation. The source-only assay confirms both signs.",
+      "values": [
+        {
+          "label": "Payments on the three identical paths",
+          "value": "[12, 43, 3]"
+        },
+        {
+          "label": "Fourth flight · payments in the two preparations",
+          "value": "[30, 86]"
+        },
+        {
+          "label": "Source signs identified",
+          "value": "[-1, 1]"
+        }
+      ]
+    },
+    {
+      "label": "Read a hidden preparation without a dose menu",
+      "substrate": "Keep one bank running on opening 6251. Before and after each hidden source program, launch probes at 26 until all 38 stations have issued. Each reporter supplies its last outgoing side before the program and its first after it.",
+      "observer": "The 38 local reporters, pooling their signed and parity readings on the standard priority.",
+      "clock": "The one-at-22 trial takes five probe flights before and five after. The two-at-28 trial takes four before and six after. These counts delimit the local issue records.",
+      "reading": "The signed ternary reading is −1 on both trials. Adding parity separates them. A single grant at both stations agrees with the blank in the selected modulo-six channel, but the full ten-bit word distinguishes them.",
+      "values": [
+        {
+          "label": "Modulo-six reading · one at 22 / two at 28",
+          "value": "[5, 2]"
+        },
+        {
+          "label": "Full parity word as an integer · joint / blank",
+          "value": "[128, 0]"
+        },
+        {
+          "label": "Ternary reporters missing with one flight on each side · one at 22 / two at 28",
+          "value": "[26, 23]"
+        }
+      ]
+    },
+    {
+      "label": "Count hidden source grants on a fresh opening",
+      "substrate": "From the same settled cut of opening 6253, supply one grant at 33, one each at 35 and 37, or none. Release a probe at 26 and repeat under both receiving priorities.",
+      "observer": "Station 26 reports its issue, and the first payee, 37 or 17, confirms the receipt.",
+      "clock": "The first issue occurs at 26’s probe credit 0 in both arms. Each payee confirms at its own first probe receipt.",
+      "reading": "The first probe follows different doors after the single and double grants. Separately, finite addition of ten binary and eight ternary readings distinguishes all 780 zero-, one- and two-grant programs on this roster. The native comparison tests three arms. It establishes a funded source count; identifying neutral decay products remains open.",
+      "values": [
+        {
+          "label": "First payee · one at 33 / one each at 35 and 37",
+          "value": "[37, 17]"
+        },
+        {
+          "label": "First-flight lengths in payments",
+          "value": "[47, 14]"
+        },
+        {
+          "label": "Distinct signatures in the finite enumeration",
+          "value": "780"
+        }
+      ],
+      "evidence": "blind_meter/donors/pair/README.md"
+    }
+  ],
+  "payments": [
+    {
+      "from": 26,
+      "to": 17,
+      "door": 0,
+      "ordinal": 38,
+      "sendEntry": 219,
+      "sendCredit": 106,
+      "receiveEntry": 256,
+      "receiveCredit": 127
+    },
+    {
+      "from": 17,
+      "to": 4,
+      "door": 2,
+      "ordinal": 44,
+      "sendEntry": 257,
+      "sendCredit": 127,
+      "receiveEntry": 272,
+      "receiveCredit": 135
+    },
+    {
+      "from": 4,
+      "to": 9,
+      "door": 2,
+      "ordinal": 46,
+      "sendEntry": 273,
+      "sendCredit": 135,
+      "receiveEntry": 256,
+      "receiveCredit": 127
+    },
+    {
+      "from": 9,
+      "to": 4,
+      "door": 0,
+      "ordinal": 44,
+      "sendEntry": 257,
+      "sendCredit": 127,
+      "receiveEntry": 274,
+      "receiveCredit": 136
+    },
+    {
+      "from": 4,
+      "to": 1,
+      "door": 0,
+      "ordinal": 47,
+      "sendEntry": 275,
+      "sendCredit": 136,
+      "receiveEntry": 286,
+      "receiveCredit": 142
+    },
+    {
+      "from": 1,
+      "to": 10,
+      "door": 1,
+      "ordinal": 49,
+      "sendEntry": 287,
+      "sendCredit": 142,
+      "receiveEntry": 270,
+      "receiveCredit": 134
+    },
+    {
+      "from": 10,
+      "to": 15,
+      "door": 0,
+      "ordinal": 46,
+      "sendEntry": 271,
+      "sendCredit": 134,
+      "receiveEntry": 258,
+      "receiveCredit": 128
+    },
+    {
+      "from": 15,
+      "to": 12,
+      "door": 0,
+      "ordinal": 44,
+      "sendEntry": 259,
+      "sendCredit": 128,
+      "receiveEntry": 252,
+      "receiveCredit": 125
+    },
+    {
+      "from": 12,
+      "to": 3,
+      "door": 0,
+      "ordinal": 43,
+      "sendEntry": 253,
+      "sendCredit": 125,
+      "receiveEntry": 276,
+      "receiveCredit": 137
+    },
+    {
+      "from": 3,
+      "to": 6,
+      "door": 0,
+      "ordinal": 47,
+      "sendEntry": 277,
+      "sendCredit": 137,
+      "receiveEntry": 276,
+      "receiveCredit": 137
+    },
+    {
+      "from": 6,
+      "to": 9,
+      "door": 0,
+      "ordinal": 47,
+      "sendEntry": 277,
+      "sendCredit": 137,
+      "receiveEntry": 258,
+      "receiveCredit": 128
+    },
+    {
+      "from": 9,
+      "to": 24,
+      "door": 1,
+      "ordinal": 44,
+      "sendEntry": 259,
+      "sendCredit": 128,
+      "receiveEntry": 206,
+      "receiveCredit": 102
+    },
+    {
+      "from": 24,
+      "to": 27,
+      "door": 0,
+      "ordinal": 35,
+      "sendEntry": 207,
+      "sendCredit": 102,
+      "receiveEntry": 206,
+      "receiveCredit": 102
+    },
+    {
+      "from": 27,
+      "to": 24,
+      "door": 2,
+      "ordinal": 35,
+      "sendEntry": 207,
+      "sendCredit": 102,
+      "receiveEntry": 208,
+      "receiveCredit": 103
+    },
+    {
+      "from": 24,
+      "to": 33,
+      "door": 1,
+      "ordinal": 36,
+      "sendEntry": 209,
+      "sendCredit": 103,
+      "receiveEntry": 144,
+      "receiveCredit": 71
+    },
+    {
+      "from": 33,
+      "to": 20,
+      "door": 2,
+      "ordinal": 25,
+      "sendEntry": 145,
+      "sendCredit": 71,
+      "receiveEntry": 206,
+      "receiveCredit": 102
+    },
+    {
+      "from": 20,
+      "to": 23,
+      "door": 2,
+      "ordinal": 35,
+      "sendEntry": 207,
+      "sendCredit": 102,
+      "receiveEntry": 206,
+      "receiveCredit": 102
+    },
+    {
+      "from": 23,
+      "to": 20,
+      "door": 0,
+      "ordinal": 35,
+      "sendEntry": 207,
+      "sendCredit": 102,
+      "receiveEntry": 208,
+      "receiveCredit": 103
+    },
+    {
+      "from": 20,
+      "to": 7,
+      "door": 0,
+      "ordinal": 36,
+      "sendEntry": 209,
+      "sendCredit": 103,
+      "receiveEntry": 256,
+      "receiveCredit": 127
+    },
+    {
+      "from": 7,
+      "to": 20,
+      "door": 1,
+      "ordinal": 44,
+      "sendEntry": 257,
+      "sendCredit": 127,
+      "receiveEntry": 210,
+      "receiveCredit": 104
+    },
+    {
+      "from": 20,
+      "to": 33,
+      "door": 1,
+      "ordinal": 36,
+      "sendEntry": 211,
+      "sendCredit": 104,
+      "receiveEntry": 146,
+      "receiveCredit": 72
+    },
+    {
+      "from": 33,
+      "to": 24,
+      "door": 0,
+      "ordinal": 25,
+      "sendEntry": 147,
+      "sendCredit": 72,
+      "receiveEntry": 210,
+      "receiveCredit": 104
+    },
+    {
+      "from": 24,
+      "to": 9,
+      "door": 2,
+      "ordinal": 36,
+      "sendEntry": 211,
+      "sendCredit": 104,
+      "receiveEntry": 260,
+      "receiveCredit": 129
+    },
+    {
+      "from": 9,
+      "to": 6,
+      "door": 2,
+      "ordinal": 44,
+      "sendEntry": 261,
+      "sendCredit": 129,
+      "receiveEntry": 278,
+      "receiveCredit": 138
+    },
+    {
+      "from": 6,
+      "to": 21,
+      "door": 1,
+      "ordinal": 47,
+      "sendEntry": 279,
+      "sendCredit": 138,
+      "receiveEntry": 276,
+      "receiveCredit": 137
+    },
+    {
+      "from": 21,
+      "to": 32,
+      "door": 1,
+      "ordinal": 47,
+      "sendEntry": 277,
+      "sendCredit": 137,
+      "receiveEntry": 172,
+      "receiveCredit": 85
+    },
+    {
+      "from": 32,
+      "to": 21,
+      "door": 2,
+      "ordinal": 30,
+      "sendEntry": 173,
+      "sendCredit": 85,
+      "receiveEntry": 278,
+      "receiveCredit": 138
+    },
+    {
+      "from": 21,
+      "to": 22,
+      "door": 2,
+      "ordinal": 47,
+      "sendEntry": 279,
+      "sendCredit": 138,
+      "receiveEntry": 318,
+      "receiveCredit": 135
+    },
+    {
+      "from": 22,
+      "to": 35,
+      "door": 1,
+      "ordinal": 62,
+      "sendEntry": 319,
+      "sendCredit": 135,
+      "receiveEntry": 204,
+      "receiveCredit": 101
+    },
+    {
+      "from": 35,
+      "to": 38,
+      "door": 1,
+      "ordinal": 35,
+      "sendEntry": 205,
+      "sendCredit": 101,
+      "receiveEntry": null,
+      "receiveCredit": null
+    }
+  ],
+  "paymentsLabel": "Opening 6200, 46 hidden source grants. Follow the fourth probe from 26 to collection. Each endpoint’s entry and credit include its own earlier history; the blinded sign test compares only directions."
+}

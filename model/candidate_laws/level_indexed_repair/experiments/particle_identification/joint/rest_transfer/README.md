@@ -1,6 +1,12 @@
 # The sign and work of a parked target meet again at U's second receipt
 
+A later, independently funded four-payment probe distinguishes the occupied source on five of these six guides. [Second probe and matched releases](probe/README.md)
+
 At observer U’s **own second receipt**, one extra immediately payable task and the **entire** independently calibrated signed difference arrive together. The two preparations differed initially by one resident at S. Both received the same six grants after the resting preparation. The result holds on six prepared complete Level 202 guides, three of each sign, under both receiving priorities. On U’s next payment to T both differences are back at S. [Registered comparison](PLAN.md) · [60 native exposures, including controls](books.json.gz) · [Inventory calibration](../../charge/CLASSIFICATION.md)
+
+T can read which payer reached U first even when T's own payer, incoming mark and receipt number all agree. Changing that order preserves the work and signed inventory at U's second receipt. A separate probe resolves three return spacings. [First-payer records](order_page/README.md) · [Calibrated return detector](../../energy/flight/returns/README.md)
+
+A fixed outer receiver distinguishes two opposite-sign source histories at the same U. The association with sign reverses on three guides, and a donor-free control reproduces the receiver’s words. [Source-excluded comparison](crossed/README.md)
 
 ## 1, 2a and 2b · Which records establish the transfer?
 
@@ -23,3 +29,5 @@ The six-grant source and the receiving guide are supplied. Withholding either gr
 The [single-surplus proof](../junction/transport/BALANCE.md) gives another way to check these readings. Start with the vacant run's terminal price panel. Add one unit at S and follow the ready doors until it finds a vacancy. On the first guide with both grants, the calculation goes from **32674332 through 32674335 to 32674330**. The resulting signed differences at those stations are 1, 1 and 2 modulo three. The extra work ends at the last one. This calculation recovers every occupied terminal task panel and signed difference in all 30 pairs, including the blanks. It uses no occupied-run timings and makes no prediction about which of U’s earlier receipts carried a difference.
 
 Run `python3 -I -S -B read.py` to score the archive or `python3 -I -B acquire.py` to reproduce it using physical collars of widths four and seven. [Native acquisition](acquire.py)
+
+An independent [third-observer replay](witness.py) follows the first payee of S, chosen from the opening calibration. In all twelve joint comparisons its second receipt from S enables a payment in the occupied arm. It reaches the same threshold with X unfunded on the first guide, where the two-receipt event at U is absent. This later reading detects the original source preparation. At U’s first payment to T, every observer outside S and U still has the same scientific word in the two arms.

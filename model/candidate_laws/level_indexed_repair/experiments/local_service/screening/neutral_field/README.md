@@ -34,3 +34,5 @@ Repeat with one unit at 0 versus one unit at 1 on fresh copies. The divergence i
 Run `python3 -IBS verify.py` here to verify the books and predictions with the standard library. Run `python3 -IB acquire.py` with the law's NumPy dependency and a C compiler to regenerate and check the two fresh archives byte for byte after decompression.
 
 Four independently signed source and probe preparations isolate how much extra work inserting the probe causes. Every one of 108 directed working contacts has the same interaction under probe reversal on one of the two openings. [Signed probe and source-only subtraction](probe/README.md)
+
+Two unfunded witnesses also tested the effect of probe width. With mean contact scale fixed at 3, they counted changes of 20, 36 and 24 on the same incoming doors. [Narrow and mixed source patterns](spatial_response/README.md)

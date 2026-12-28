@@ -1,0 +1,781 @@
+{
+  "fullMeterAlternatives": [
+    [
+      null
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ],
+    [
+      6
+    ],
+    [
+      7
+    ],
+    [
+      8
+    ],
+    [
+      9
+    ],
+    [
+      10
+    ],
+    [
+      11
+    ],
+    [
+      12
+    ],
+    [
+      13
+    ],
+    [
+      14
+    ],
+    [
+      15
+    ],
+    [
+      16
+    ],
+    [
+      17
+    ],
+    [
+      18
+    ],
+    [
+      19
+    ],
+    [
+      20
+    ],
+    [
+      21
+    ],
+    [
+      22
+    ],
+    [
+      23
+    ],
+    [
+      24
+    ],
+    [
+      25
+    ],
+    [
+      26
+    ],
+    [
+      27
+    ],
+    [
+      28
+    ],
+    [
+      29
+    ],
+    [
+      30
+    ],
+    [
+      31
+    ],
+    [
+      32
+    ],
+    [
+      33
+    ],
+    [
+      34
+    ],
+    [
+      35
+    ],
+    [
+      36
+    ],
+    [
+      37
+    ]
+  ],
+  "predictedSinglePairMatches": [
+    [
+      25,
+      6,
+      22
+    ],
+    [
+      24,
+      7,
+      23
+    ],
+    [
+      23,
+      7,
+      24
+    ],
+    [
+      21,
+      8,
+      26
+    ],
+    [
+      27,
+      9,
+      20
+    ],
+    [
+      20,
+      9,
+      27
+    ],
+    [
+      29,
+      12,
+      20
+    ],
+    [
+      20,
+      12,
+      29
+    ],
+    [
+      23,
+      14,
+      30
+    ],
+    [
+      31,
+      16,
+      24
+    ],
+    [
+      24,
+      16,
+      31
+    ],
+    [
+      27,
+      18,
+      28
+    ],
+    [
+      33,
+      20,
+      24
+    ],
+    [
+      9,
+      20,
+      27
+    ],
+    [
+      12,
+      20,
+      29
+    ],
+    [
+      24,
+      20,
+      33
+    ],
+    [
+      32,
+      21,
+      25
+    ],
+    [
+      25,
+      21,
+      32
+    ],
+    [
+      35,
+      22,
+      28
+    ],
+    [
+      7,
+      23,
+      24
+    ],
+    [
+      34,
+      23,
+      29
+    ],
+    [
+      29,
+      23,
+      34
+    ],
+    [
+      16,
+      24,
+      31
+    ],
+    [
+      20,
+      24,
+      33
+    ],
+    [
+      21,
+      25,
+      32
+    ],
+    [
+      37,
+      26,
+      30
+    ],
+    [
+      36,
+      27,
+      31
+    ],
+    [
+      31,
+      27,
+      36
+    ],
+    [
+      23,
+      29,
+      34
+    ],
+    [
+      27,
+      31,
+      36
+    ],
+    [
+      36,
+      32,
+      34
+    ],
+    [
+      34,
+      32,
+      36
+    ],
+    [
+      37,
+      33,
+      35
+    ],
+    [
+      35,
+      33,
+      37
+    ],
+    [
+      32,
+      34,
+      36
+    ],
+    [
+      33,
+      35,
+      37
+    ]
+  ],
+  "sources": [
+    {
+      "comparison": 28,
+      "compatibleOdd": 0,
+      "donor": null,
+      "probes": [
+        6,
+        7
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 0
+    },
+    {
+      "comparison": 32,
+      "compatibleOdd": 32,
+      "donor": 0,
+      "probes": [
+        6,
+        5
+      ],
+      "residue": 2,
+      "ternary": -1,
+      "word": 106
+    },
+    {
+      "comparison": 4,
+      "compatibleOdd": 32,
+      "donor": 1,
+      "probes": [
+        10,
+        8
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 149
+    },
+    {
+      "comparison": 5,
+      "compatibleOdd": 32,
+      "donor": 2,
+      "probes": [
+        9,
+        9
+      ],
+      "residue": 5,
+      "ternary": -1,
+      "word": 410
+    },
+    {
+      "comparison": 27,
+      "compatibleOdd": 32,
+      "donor": 3,
+      "probes": [
+        5,
+        4
+      ],
+      "residue": 3,
+      "ternary": 0,
+      "word": 613
+    },
+    {
+      "comparison": 18,
+      "compatibleOdd": 32,
+      "donor": 4,
+      "probes": [
+        3,
+        6
+      ],
+      "residue": 5,
+      "ternary": -1,
+      "word": 806
+    },
+    {
+      "comparison": 20,
+      "compatibleOdd": 32,
+      "donor": 5,
+      "probes": [
+        6,
+        9
+      ],
+      "residue": 3,
+      "ternary": 0,
+      "word": 793
+    },
+    {
+      "comparison": 10,
+      "compatibleOdd": 32,
+      "donor": 6,
+      "probes": [
+        5,
+        9
+      ],
+      "residue": 1,
+      "ternary": 1,
+      "word": 134
+    },
+    {
+      "comparison": 1,
+      "compatibleOdd": 32,
+      "donor": 7,
+      "probes": [
+        6,
+        7
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 73
+    },
+    {
+      "comparison": 23,
+      "compatibleOdd": 32,
+      "donor": 8,
+      "probes": [
+        7,
+        4
+      ],
+      "residue": 1,
+      "ternary": 1,
+      "word": 850
+    },
+    {
+      "comparison": 30,
+      "compatibleOdd": 32,
+      "donor": 9,
+      "probes": [
+        7,
+        2
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 929
+    },
+    {
+      "comparison": 19,
+      "compatibleOdd": 32,
+      "donor": 10,
+      "probes": [
+        3,
+        5
+      ],
+      "residue": 2,
+      "ternary": -1,
+      "word": 553
+    },
+    {
+      "comparison": 12,
+      "compatibleOdd": 32,
+      "donor": 11,
+      "probes": [
+        2,
+        7
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 278
+    },
+    {
+      "comparison": 34,
+      "compatibleOdd": 32,
+      "donor": 12,
+      "probes": [
+        10,
+        2
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 649
+    },
+    {
+      "comparison": 7,
+      "compatibleOdd": 32,
+      "donor": 13,
+      "probes": [
+        3,
+        10
+      ],
+      "residue": 3,
+      "ternary": 0,
+      "word": 326
+    },
+    {
+      "comparison": 3,
+      "compatibleOdd": 32,
+      "donor": 14,
+      "probes": [
+        7,
+        7
+      ],
+      "residue": 5,
+      "ternary": -1,
+      "word": 88
+    },
+    {
+      "comparison": 33,
+      "compatibleOdd": 32,
+      "donor": 15,
+      "probes": [
+        7,
+        6
+      ],
+      "residue": 3,
+      "ternary": 0,
+      "word": 164
+    },
+    {
+      "comparison": 31,
+      "compatibleOdd": 32,
+      "donor": 16,
+      "probes": [
+        6,
+        8
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 33
+    },
+    {
+      "comparison": 8,
+      "compatibleOdd": 32,
+      "donor": 17,
+      "probes": [
+        8,
+        5
+      ],
+      "residue": 3,
+      "ternary": 0,
+      "word": 18
+    },
+    {
+      "comparison": 6,
+      "compatibleOdd": 32,
+      "donor": 18,
+      "probes": [
+        7,
+        5
+      ],
+      "residue": 5,
+      "ternary": -1,
+      "word": 292
+    },
+    {
+      "comparison": 35,
+      "compatibleOdd": 32,
+      "donor": 19,
+      "probes": [
+        7,
+        8
+      ],
+      "residue": 3,
+      "ternary": 0,
+      "word": 536
+    },
+    {
+      "comparison": 13,
+      "compatibleOdd": 32,
+      "donor": 20,
+      "probes": [
+        8,
+        8
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 641
+    },
+    {
+      "comparison": 14,
+      "compatibleOdd": 32,
+      "donor": 21,
+      "probes": [
+        5,
+        9
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 322
+    },
+    {
+      "comparison": 0,
+      "compatibleOdd": 64,
+      "donor": 22,
+      "probes": [
+        5,
+        5
+      ],
+      "residue": 5,
+      "ternary": -1,
+      "word": 132
+    },
+    {
+      "comparison": 15,
+      "compatibleOdd": 32,
+      "donor": 23,
+      "probes": [
+        8,
+        8
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 72
+    },
+    {
+      "comparison": 37,
+      "compatibleOdd": 32,
+      "donor": 24,
+      "probes": [
+        6,
+        6
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 1
+    },
+    {
+      "comparison": 38,
+      "compatibleOdd": 32,
+      "donor": 25,
+      "probes": [
+        3,
+        7
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 2
+    },
+    {
+      "comparison": 29,
+      "compatibleOdd": 64,
+      "donor": 26,
+      "probes": [
+        5,
+        5
+      ],
+      "residue": 5,
+      "ternary": -1,
+      "word": 528
+    },
+    {
+      "comparison": 26,
+      "compatibleOdd": 32,
+      "donor": 27,
+      "probes": [
+        5,
+        5
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 288
+    },
+    {
+      "comparison": 2,
+      "compatibleOdd": 64,
+      "donor": 28,
+      "probes": [
+        8,
+        4
+      ],
+      "residue": 1,
+      "ternary": 1,
+      "word": 4
+    },
+    {
+      "comparison": 22,
+      "compatibleOdd": 32,
+      "donor": 29,
+      "probes": [
+        5,
+        4
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 8
+    },
+    {
+      "comparison": 16,
+      "compatibleOdd": 64,
+      "donor": 30,
+      "probes": [
+        6,
+        10
+      ],
+      "residue": 1,
+      "ternary": 1,
+      "word": 16
+    },
+    {
+      "comparison": 25,
+      "compatibleOdd": 32,
+      "donor": 31,
+      "probes": [
+        6,
+        7
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 32
+    },
+    {
+      "comparison": 9,
+      "compatibleOdd": 32,
+      "donor": 32,
+      "probes": [
+        8,
+        8
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 320
+    },
+    {
+      "comparison": 21,
+      "compatibleOdd": 0,
+      "donor": 33,
+      "probes": [
+        5,
+        6
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 640
+    },
+    {
+      "comparison": 36,
+      "compatibleOdd": 32,
+      "donor": 34,
+      "probes": [
+        5,
+        4
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 64
+    },
+    {
+      "comparison": 17,
+      "compatibleOdd": 0,
+      "donor": 35,
+      "probes": [
+        5,
+        6
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 128
+    },
+    {
+      "comparison": 24,
+      "compatibleOdd": 32,
+      "donor": 36,
+      "probes": [
+        6,
+        5
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 256
+    },
+    {
+      "comparison": 11,
+      "compatibleOdd": 0,
+      "donor": 37,
+      "probes": [
+        3,
+        6
+      ],
+      "residue": 0,
+      "ternary": 0,
+      "word": 512
+    }
+  ],
+  "tickets": {
+    "probeCollector": 478,
+    "probeWorking": 12897,
+    "settlementCollector": 114,
+    "settlementWorking": 3068,
+    "sourceCollector": 38,
+    "sourceWorking": 658
+  }
+}

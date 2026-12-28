@@ -1,5 +1,7 @@
 # What two coherent amplitudes would imply for a physical rotation
 
+A follow-up compares two perpendicular half-turns in opposing orders. Both arms use each gate once. One measured sector-return probability suffices to predict the bright-port fraction under the calibrated gate and coherence premises. [Ordered-turn protocol and finite proof](spin_order/README.md)
+
 For OW-06 and OW-07, Ada prepares an independently identified charged excitation at rest. Bea can turn it relative to three axes calibrated with physical directions. If those turns act nontrivially and reversibly on exactly two coherent amplitudes, the spin projections and the sign of a full turn follow together. The angular momentum reading needs an action standard. The sign reading needs a coherent reference arm. Both identifications are open on level-indexed repair.
 
 ## What the observers would have to establish

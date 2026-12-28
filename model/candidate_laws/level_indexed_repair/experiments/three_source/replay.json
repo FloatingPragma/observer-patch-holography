@@ -5,11 +5,14 @@
     "OW-01",
     "OW-04",
     "OW-07",
+    "OW-13",
+    "OW-16",
     "OW-20",
+    "OW-22",
     "OW-30"
   ],
-  "preparation": "Two whole Level 0 openings, each with 972 equally enrolled preparations. Three independently funded homes and six number-resolving collecting doors. Observers 0 and 1 hold arrivals on the small sphere. A separate bounded Level 202 experiment uses receivers 0 and 5.",
-  "scope": "Tests how preparing and probing the medium changes particle coincidences. A common two-particle response requires consistent pair inputs and detectors. Exchange sign, mass and dispersion remain unmeasured.",
+  "preparation": "Two whole Level 0 openings, each with 972 enrolled preparations. Three independently funded homes and six collecting doors. Observers 0 and 1 hold arrivals on the small sphere. Separate bounded Level 202 experiments test receivers 0 and 5, and a three-branch release at hub 1841.",
+  "scope": "Tests how preparing and probing the medium changes particle coincidences. A common two-particle response requires consistent pair inputs and detectors. Exchange sign, mass and dispersion remain unmeasured. The three-deposit comparison tests whether transfer savings and separation costs distinguish binding.",
   "frames": [
     {
       "label": "Calibrate three independent releases",
@@ -346,6 +349,54 @@
         }
       ],
       "evidence": "https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/level_indexed_repair/experiments/local_service/screening/neutral_field/probe/README.md"
+    },
+    {
+      "label": "Release the three sources together or in sequence",
+      "substrate": "On a separate bounded Level 202 guide, three sources fund one unit each. After clearance, three catchers receive one task grant apiece.",
+      "observer": "Hub 1841 and witnesses 332, 1890 and 304",
+      "clock": "1841 first pays at credit 3 for joint release and credit 1 for serial release. Each witness confirms at its own first credit.",
+      "reading": "The jointly released deposits use six fewer transfers than singles on reset copies. Serial releases on one continuing bank save the same six. Three extra round trips at the hub account for the difference.",
+      "values": [
+        {
+          "label": "Joint transfers",
+          "value": "18"
+        },
+        {
+          "label": "Same bank, separate releases",
+          "value": "18"
+        },
+        {
+          "label": "Three reset singles",
+          "value": "24"
+        },
+        {
+          "label": "Remote task",
+          "value": "353 → 304"
+        }
+      ],
+      "evidence": "../particle_identification/three_deposits/README.md"
+    },
+    {
+      "label": "Interrupt the six-contact extraction",
+      "substrate": "Leave relay 380 vacant. After the branch stops there, withhold or supply one grant at 380 and give the three catchers their usual tasks.",
+      "observer": "Companion witnesses 332 and 1890, and remote witness 304",
+      "clock": "Each successful task is confirmed on that witness’s first receipt",
+      "reading": "One grant at the break buys the remaining three transfers. Both companions still pay. The same grant threshold holds with only the remote source present.",
+      "values": [
+        {
+          "label": "Remaining transfers · grant withheld / supplied",
+          "value": "0 / 3"
+        },
+        {
+          "label": "Witnesses with the grant withheld",
+          "value": "332, 1890"
+        },
+        {
+          "label": "With the grant supplied",
+          "value": "332, 1890, 304"
+        }
+      ],
+      "evidence": "../particle_identification/three_deposits/README.md"
     }
   ]
 }

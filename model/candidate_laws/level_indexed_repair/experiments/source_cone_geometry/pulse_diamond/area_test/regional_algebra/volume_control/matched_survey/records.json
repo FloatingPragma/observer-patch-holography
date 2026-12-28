@@ -1,0 +1,1771 @@
+{
+  "bookClasses": [
+    [
+      2,
+      3
+    ],
+    [
+      6
+    ],
+    [
+      7
+    ],
+    [
+      10
+    ],
+    [
+      11
+    ],
+    [
+      14
+    ],
+    [
+      15
+    ]
+  ],
+  "control7vs15": {
+    "actionBooks": {
+      "changedHomes": [
+        1,
+        4,
+        6,
+        19,
+        82,
+        111,
+        578,
+        1124
+      ],
+      "firstDifferencePerHome": [
+        {
+          "entry": 3874,
+          "first": [
+            3874,
+            1936,
+            3,
+            [
+              6,
+              0,
+              645
+            ],
+            31
+          ],
+          "home": 1,
+          "second": null
+        },
+        {
+          "entry": 3838,
+          "first": [
+            3838,
+            1918,
+            3,
+            [
+              15,
+              1,
+              626
+            ],
+            31
+          ],
+          "home": 4,
+          "second": [
+            3838,
+            1918,
+            5,
+            [
+              1,
+              1,
+              647
+            ],
+            31
+          ]
+        },
+        {
+          "entry": 3860,
+          "first": null,
+          "home": 6,
+          "second": [
+            3860,
+            1929,
+            4,
+            [
+              17,
+              2,
+              637
+            ],
+            31
+          ]
+        },
+        {
+          "entry": 3874,
+          "first": null,
+          "home": 19,
+          "second": [
+            3874,
+            1936,
+            3,
+            [
+              34,
+              2,
+              645
+            ],
+            31
+          ]
+        },
+        {
+          "entry": 3832,
+          "first": [
+            3832,
+            1915,
+            5,
+            [
+              57,
+              2,
+              643
+            ],
+            31
+          ],
+          "home": 82,
+          "second": null
+        },
+        {
+          "entry": 3845,
+          "first": [
+            3845,
+            1922,
+            4,
+            [
+              82,
+              1,
+              640
+            ],
+            31
+          ],
+          "home": 111,
+          "second": null
+        },
+        {
+          "entry": 3882,
+          "first": [
+            3882,
+            1940,
+            5,
+            [
+              505,
+              0,
+              645
+            ],
+            31
+          ],
+          "home": 578,
+          "second": null
+        },
+        {
+          "entry": 3936,
+          "first": [
+            3936,
+            1967,
+            4,
+            [
+              1233,
+              2,
+              647
+            ],
+            31
+          ],
+          "home": 1124,
+          "second": [
+            3936,
+            1967,
+            5,
+            [
+              1021,
+              2,
+              661
+            ],
+            31
+          ]
+        }
+      ],
+      "homes": [
+        142,
+        142
+      ]
+    },
+    "actionIDs": {
+      "counts": [
+        573,
+        574
+      ],
+      "onlyFirst": [
+        [
+          [
+            1,
+            0,
+            647
+          ],
+          "issue",
+          1
+        ],
+        [
+          [
+            111,
+            1,
+            642
+          ],
+          "issue",
+          111
+        ],
+        [
+          [
+            111,
+            1,
+            642
+          ],
+          "receipt",
+          82
+        ],
+        [
+          [
+            659,
+            0,
+            634
+          ],
+          "receipt",
+          578
+        ]
+      ],
+      "onlySecond": [
+        [
+          [
+            1,
+            2,
+            647
+          ],
+          "issue",
+          1
+        ],
+        [
+          [
+            1,
+            2,
+            647
+          ],
+          "receipt",
+          6
+        ],
+        [
+          [
+            6,
+            2,
+            644
+          ],
+          "issue",
+          6
+        ],
+        [
+          [
+            6,
+            2,
+            644
+          ],
+          "receipt",
+          19
+        ],
+        [
+          [
+            19,
+            2,
+            647
+          ],
+          "issue",
+          19
+        ]
+      ]
+    },
+    "actionSpans": {
+      "changedHomes": [
+        1,
+        6,
+        19,
+        82,
+        111,
+        578
+      ],
+      "homes": [
+        142,
+        142
+      ]
+    },
+    "datesAgree": true,
+    "ticketBooks": {
+      "changedHomes": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        19,
+        82,
+        111,
+        578,
+        659,
+        1124
+      ],
+      "firstDifferencePerHome": [
+        {
+          "entry": 3874,
+          "first": [
+            3874,
+            1936,
+            3,
+            [
+              6,
+              0,
+              645
+            ],
+            31
+          ],
+          "home": 1,
+          "second": null
+        },
+        {
+          "entry": 3902,
+          "first": [
+            3902,
+            1950,
+            5,
+            [
+              1,
+              0,
+              647
+            ],
+            31
+          ],
+          "home": 2,
+          "second": null
+        },
+        {
+          "entry": 3838,
+          "first": [
+            3838,
+            1918,
+            3,
+            [
+              15,
+              1,
+              626
+            ],
+            31
+          ],
+          "home": 4,
+          "second": [
+            3838,
+            1918,
+            5,
+            [
+              1,
+              1,
+              647
+            ],
+            31
+          ]
+        },
+        {
+          "entry": 3860,
+          "first": null,
+          "home": 6,
+          "second": [
+            3860,
+            1929,
+            4,
+            [
+              17,
+              2,
+              637
+            ],
+            31
+          ]
+        },
+        {
+          "entry": 3884,
+          "first": null,
+          "home": 8,
+          "second": [
+            3884,
+            1941,
+            4,
+            [
+              19,
+              2,
+              647
+            ],
+            31
+          ]
+        },
+        {
+          "entry": 3874,
+          "first": null,
+          "home": 19,
+          "second": [
+            3874,
+            1936,
+            3,
+            [
+              34,
+              2,
+              645
+            ],
+            31
+          ]
+        },
+        {
+          "entry": 3832,
+          "first": [
+            3832,
+            1915,
+            5,
+            [
+              57,
+              2,
+              643
+            ],
+            31
+          ],
+          "home": 82,
+          "second": null
+        },
+        {
+          "entry": 3845,
+          "first": [
+            3845,
+            1922,
+            4,
+            [
+              82,
+              1,
+              640
+            ],
+            31
+          ],
+          "home": 111,
+          "second": null
+        },
+        {
+          "entry": 3882,
+          "first": [
+            3882,
+            1940,
+            5,
+            [
+              505,
+              0,
+              645
+            ],
+            31
+          ],
+          "home": 578,
+          "second": null
+        },
+        {
+          "entry": 3801,
+          "first": [
+            3801,
+            1899,
+            0,
+            [
+              659,
+              0,
+              634
+            ],
+            31
+          ],
+          "home": 659,
+          "second": null
+        },
+        {
+          "entry": 3936,
+          "first": [
+            3936,
+            1967,
+            4,
+            [
+              1233,
+              2,
+              647
+            ],
+            31
+          ],
+          "home": 1124,
+          "second": [
+            3936,
+            1967,
+            5,
+            [
+              1021,
+              2,
+              661
+            ],
+            31
+          ]
+        }
+      ],
+      "homes": [
+        144,
+        144
+      ]
+    },
+    "ticketIDs": {
+      "counts": [
+        290,
+        290
+      ],
+      "onlyFirst": [
+        [
+          1,
+          0,
+          647
+        ],
+        [
+          111,
+          1,
+          642
+        ],
+        [
+          659,
+          0,
+          634
+        ]
+      ],
+      "onlySecond": [
+        [
+          1,
+          2,
+          647
+        ],
+        [
+          6,
+          2,
+          644
+        ],
+        [
+          19,
+          2,
+          647
+        ]
+      ]
+    },
+    "ticketSpans": {
+      "changedHomes": [
+        1,
+        2,
+        6,
+        8,
+        19,
+        82,
+        111,
+        578,
+        659
+      ],
+      "homes": [
+        144,
+        144
+      ]
+    }
+  },
+  "controlBothCountClasses": [
+    [
+      2,
+      3
+    ],
+    [
+      6
+    ],
+    [
+      7
+    ],
+    [
+      10
+    ],
+    [
+      11
+    ],
+    [
+      14
+    ],
+    [
+      15
+    ]
+  ],
+  "controlMembershipCounts": {
+    "2": [
+      619,
+      1230
+    ],
+    "3": [
+      619,
+      1230
+    ],
+    "6": [
+      286,
+      564
+    ],
+    "7": [
+      290,
+      573
+    ],
+    "10": [
+      415,
+      822
+    ],
+    "11": [
+      422,
+      836
+    ],
+    "14": [
+      287,
+      567
+    ],
+    "15": [
+      290,
+      574
+    ]
+  },
+  "controlStart": [
+    34,
+    1,
+    645
+  ],
+  "controlTicketCountClasses": [
+    [
+      2,
+      3
+    ],
+    [
+      6
+    ],
+    [
+      7,
+      15
+    ],
+    [
+      10
+    ],
+    [
+      11
+    ],
+    [
+      14
+    ]
+  ],
+  "pairs": {
+    "10/11": {
+      "actionBooks": {
+        "changedHomes": [
+          434
+        ],
+        "firstDifferencePerHome": [
+          {
+            "entry": 4133,
+            "first": [
+              4133,
+              2066,
+              5,
+              [
+                371,
+                2,
+                688
+              ],
+              31
+            ],
+            "home": 434,
+            "second": [
+              4133,
+              2065,
+              2,
+              [
+                434,
+                2,
+                690
+              ],
+              31
+            ]
+          }
+        ],
+        "homes": [
+          226,
+          226
+        ]
+      },
+      "actionIDs": {
+        "counts": [
+          1186,
+          1186
+        ],
+        "onlyFirst": [],
+        "onlySecond": []
+      },
+      "actionSpans": {
+        "changedHomes": [],
+        "homes": [
+          226,
+          226
+        ]
+      },
+      "datesAgree": true,
+      "ticketBooks": {
+        "changedHomes": [
+          434
+        ],
+        "firstDifferencePerHome": [
+          {
+            "entry": 4133,
+            "first": [
+              4133,
+              2066,
+              5,
+              [
+                371,
+                2,
+                688
+              ],
+              31
+            ],
+            "home": 434,
+            "second": [
+              4133,
+              2065,
+              2,
+              [
+                434,
+                2,
+                690
+              ],
+              31
+            ]
+          }
+        ],
+        "homes": [
+          226,
+          226
+        ]
+      },
+      "ticketIDs": {
+        "counts": [
+          596,
+          596
+        ],
+        "onlyFirst": [],
+        "onlySecond": []
+      },
+      "ticketSpans": {
+        "changedHomes": [],
+        "homes": [
+          226,
+          226
+        ]
+      }
+    },
+    "14/15": {
+      "actionBooks": {
+        "changedHomes": [
+          82,
+          373,
+          588,
+          665
+        ],
+        "firstDifferencePerHome": [
+          {
+            "entry": 3830,
+            "first": [
+              3830,
+              1914,
+              3,
+              [
+                115,
+                0,
+                631
+              ],
+              31
+            ],
+            "home": 82,
+            "second": [
+              3830,
+              1914,
+              4,
+              [
+                111,
+                1,
+                642
+              ],
+              31
+            ]
+          },
+          {
+            "entry": 3713,
+            "first": [
+              3713,
+              1856,
+              5,
+              [
+                314,
+                0,
+                592
+              ],
+              31
+            ],
+            "home": 373,
+            "second": [
+              3713,
+              1855,
+              0,
+              [
+                373,
+                0,
+                620
+              ],
+              31
+            ]
+          },
+          {
+            "entry": 4136,
+            "first": [
+              4136,
+              2067,
+              4,
+              [
+                665,
+                2,
+                683
+              ],
+              31
+            ],
+            "home": 588,
+            "second": [
+              4136,
+              2067,
+              3,
+              [
+                669,
+                2,
+                694
+              ],
+              31
+            ]
+          },
+          {
+            "entry": 4090,
+            "first": [
+              4090,
+              2044,
+              5,
+              [
+                584,
+                1,
+                673
+              ],
+              31
+            ],
+            "home": 665,
+            "second": [
+              4090,
+              2044,
+              4,
+              [
+                588,
+                1,
+                690
+              ],
+              31
+            ]
+          }
+        ],
+        "homes": [
+          159,
+          159
+        ]
+      },
+      "actionIDs": {
+        "counts": [
+          701,
+          701
+        ],
+        "onlyFirst": [],
+        "onlySecond": []
+      },
+      "actionSpans": {
+        "changedHomes": [],
+        "homes": [
+          159,
+          159
+        ]
+      },
+      "datesAgree": true,
+      "ticketBooks": {
+        "changedHomes": [
+          82,
+          373,
+          588,
+          665
+        ],
+        "firstDifferencePerHome": [
+          {
+            "entry": 3830,
+            "first": [
+              3830,
+              1914,
+              3,
+              [
+                115,
+                0,
+                631
+              ],
+              31
+            ],
+            "home": 82,
+            "second": [
+              3830,
+              1914,
+              4,
+              [
+                111,
+                1,
+                642
+              ],
+              31
+            ]
+          },
+          {
+            "entry": 3713,
+            "first": [
+              3713,
+              1856,
+              5,
+              [
+                314,
+                0,
+                592
+              ],
+              31
+            ],
+            "home": 373,
+            "second": [
+              3713,
+              1855,
+              0,
+              [
+                373,
+                0,
+                620
+              ],
+              31
+            ]
+          },
+          {
+            "entry": 4136,
+            "first": [
+              4136,
+              2067,
+              4,
+              [
+                665,
+                2,
+                683
+              ],
+              31
+            ],
+            "home": 588,
+            "second": [
+              4136,
+              2067,
+              3,
+              [
+                669,
+                2,
+                694
+              ],
+              31
+            ]
+          },
+          {
+            "entry": 4090,
+            "first": [
+              4090,
+              2044,
+              5,
+              [
+                584,
+                1,
+                673
+              ],
+              31
+            ],
+            "home": 665,
+            "second": [
+              4090,
+              2044,
+              4,
+              [
+                588,
+                1,
+                690
+              ],
+              31
+            ]
+          }
+        ],
+        "homes": [
+          164,
+          164
+        ]
+      },
+      "ticketIDs": {
+        "counts": [
+          357,
+          357
+        ],
+        "onlyFirst": [],
+        "onlySecond": []
+      },
+      "ticketSpans": {
+        "changedHomes": [],
+        "homes": [
+          164,
+          164
+        ]
+      }
+    },
+    "2/3": {
+      "actionBooks": {
+        "changedHomes": [],
+        "firstDifferencePerHome": [],
+        "homes": [
+          227,
+          227
+        ]
+      },
+      "actionIDs": {
+        "counts": [
+          1192,
+          1192
+        ],
+        "onlyFirst": [],
+        "onlySecond": []
+      },
+      "actionSpans": {
+        "changedHomes": [],
+        "homes": [
+          227,
+          227
+        ]
+      },
+      "datesAgree": true,
+      "ticketBooks": {
+        "changedHomes": [],
+        "firstDifferencePerHome": [],
+        "homes": [
+          227,
+          227
+        ]
+      },
+      "ticketIDs": {
+        "counts": [
+          599,
+          599
+        ],
+        "onlyFirst": [],
+        "onlySecond": []
+      },
+      "ticketSpans": {
+        "changedHomes": [],
+        "homes": [
+          227,
+          227
+        ]
+      }
+    },
+    "6/7": {
+      "actionBooks": {
+        "changedHomes": [
+          82,
+          111,
+          434,
+          588,
+          665
+        ],
+        "firstDifferencePerHome": [
+          {
+            "entry": 3832,
+            "first": [
+              3832,
+              1915,
+              4,
+              [
+                111,
+                1,
+                642
+              ],
+              31
+            ],
+            "home": 82,
+            "second": [
+              3832,
+              1915,
+              5,
+              [
+                57,
+                2,
+                643
+              ],
+              31
+            ]
+          },
+          {
+            "entry": 3845,
+            "first": [
+              3845,
+              1921,
+              1,
+              [
+                111,
+                1,
+                642
+              ],
+              31
+            ],
+            "home": 111,
+            "second": [
+              3845,
+              1922,
+              4,
+              [
+                82,
+                1,
+                640
+              ],
+              31
+            ]
+          },
+          {
+            "entry": 4131,
+            "first": [
+              4131,
+              2065,
+              4,
+              [
+                381,
+                0,
+                683
+              ],
+              31
+            ],
+            "home": 434,
+            "second": [
+              4131,
+              2064,
+              1,
+              [
+                434,
+                1,
+                689
+              ],
+              31
+            ]
+          },
+          {
+            "entry": 4137,
+            "first": [
+              4137,
+              2068,
+              4,
+              [
+                665,
+                2,
+                683
+              ],
+              31
+            ],
+            "home": 588,
+            "second": [
+              4137,
+              2067,
+              1,
+              [
+                588,
+                1,
+                690
+              ],
+              31
+            ]
+          },
+          {
+            "entry": 4090,
+            "first": [
+              4090,
+              2044,
+              5,
+              [
+                584,
+                1,
+                673
+              ],
+              31
+            ],
+            "home": 665,
+            "second": [
+              4090,
+              2044,
+              4,
+              [
+                588,
+                1,
+                690
+              ],
+              31
+            ]
+          }
+        ],
+        "homes": [
+          158,
+          158
+        ]
+      },
+      "actionIDs": {
+        "counts": [
+          696,
+          696
+        ],
+        "onlyFirst": [],
+        "onlySecond": []
+      },
+      "actionSpans": {
+        "changedHomes": [],
+        "homes": [
+          158,
+          158
+        ]
+      },
+      "datesAgree": true,
+      "ticketBooks": {
+        "changedHomes": [
+          82,
+          111,
+          434,
+          588,
+          665
+        ],
+        "firstDifferencePerHome": [
+          {
+            "entry": 3832,
+            "first": [
+              3832,
+              1915,
+              4,
+              [
+                111,
+                1,
+                642
+              ],
+              31
+            ],
+            "home": 82,
+            "second": [
+              3832,
+              1915,
+              5,
+              [
+                57,
+                2,
+                643
+              ],
+              31
+            ]
+          },
+          {
+            "entry": 3845,
+            "first": [
+              3845,
+              1921,
+              1,
+              [
+                111,
+                1,
+                642
+              ],
+              31
+            ],
+            "home": 111,
+            "second": [
+              3845,
+              1922,
+              4,
+              [
+                82,
+                1,
+                640
+              ],
+              31
+            ]
+          },
+          {
+            "entry": 4131,
+            "first": [
+              4131,
+              2065,
+              4,
+              [
+                381,
+                0,
+                683
+              ],
+              31
+            ],
+            "home": 434,
+            "second": [
+              4131,
+              2064,
+              1,
+              [
+                434,
+                1,
+                689
+              ],
+              31
+            ]
+          },
+          {
+            "entry": 4137,
+            "first": [
+              4137,
+              2068,
+              4,
+              [
+                665,
+                2,
+                683
+              ],
+              31
+            ],
+            "home": 588,
+            "second": [
+              4137,
+              2067,
+              1,
+              [
+                588,
+                1,
+                690
+              ],
+              31
+            ]
+          },
+          {
+            "entry": 4090,
+            "first": [
+              4090,
+              2044,
+              5,
+              [
+                584,
+                1,
+                673
+              ],
+              31
+            ],
+            "home": 665,
+            "second": [
+              4090,
+              2044,
+              4,
+              [
+                588,
+                1,
+                690
+              ],
+              31
+            ]
+          }
+        ],
+        "homes": [
+          162,
+          162
+        ]
+      },
+      "ticketIDs": {
+        "counts": [
+          354,
+          354
+        ],
+        "onlyFirst": [],
+        "onlySecond": []
+      },
+      "ticketSpans": {
+        "changedHomes": [],
+        "homes": [
+          162,
+          162
+        ]
+      }
+    }
+  },
+  "pulseEnd": [
+    45,
+    0,
+    646
+  ],
+  "pulseStart": [
+    45,
+    0,
+    645
+  ],
+  "sourcePairs": [
+    [
+      0,
+      3
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      6,
+      1
+    ]
+  ],
+  "sourceSettings": {
+    "2": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "3": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "6": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "7": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "10": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "11": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "14": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "15": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "summaries": {
+    "2": {
+      "digests": {
+        "actionBooks": "04ec9189eafce9e6c44467707be425f536840d6c2411dad5af4e90498336c25a",
+        "actionIDs": "ec45ea0c474a35d4fde53295d63aa186a2404469d58b958ce5f52ab56c573673",
+        "actionSpans": "d862746b133a130f2b76bb5cd31056982fef6b7fac242351cb7a7875711a20d4",
+        "dates": "2fb0f08f44e1ae02facd9d7b37604ffdd0a506e48d6e81a6f9c97e5adbeab1bf",
+        "ticketBooks": "ffcd761f413fde687c68b14d10766607f0af693d3f10adcf3b1e98c6a2853eaf",
+        "ticketIDs": "1816dfde583d20f679e75e879cdb6f08f433f9feaad2e7675134cb478cf40bb0",
+        "ticketSpans": "208519117dcea246564e14fd7b70a3f8bd7fafb2e46630c7f77ee7d8f7d2c006"
+      },
+      "ends": [
+        [
+          45,
+          3867,
+          1932
+        ],
+        [
+          66,
+          3928,
+          1963
+        ],
+        [
+          45,
+          3873,
+          1935
+        ],
+        [
+          66,
+          3934,
+          1966
+        ]
+      ]
+    },
+    "3": {
+      "digests": {
+        "actionBooks": "04ec9189eafce9e6c44467707be425f536840d6c2411dad5af4e90498336c25a",
+        "actionIDs": "ec45ea0c474a35d4fde53295d63aa186a2404469d58b958ce5f52ab56c573673",
+        "actionSpans": "d862746b133a130f2b76bb5cd31056982fef6b7fac242351cb7a7875711a20d4",
+        "dates": "2fb0f08f44e1ae02facd9d7b37604ffdd0a506e48d6e81a6f9c97e5adbeab1bf",
+        "ticketBooks": "ffcd761f413fde687c68b14d10766607f0af693d3f10adcf3b1e98c6a2853eaf",
+        "ticketIDs": "1816dfde583d20f679e75e879cdb6f08f433f9feaad2e7675134cb478cf40bb0",
+        "ticketSpans": "208519117dcea246564e14fd7b70a3f8bd7fafb2e46630c7f77ee7d8f7d2c006"
+      },
+      "ends": [
+        [
+          45,
+          3867,
+          1932
+        ],
+        [
+          66,
+          3928,
+          1963
+        ],
+        [
+          45,
+          3873,
+          1935
+        ],
+        [
+          66,
+          3934,
+          1966
+        ]
+      ]
+    },
+    "6": {
+      "digests": {
+        "actionBooks": "c544c7c58a92531635d2e98710cb47e9e4f7cfc972f5d2ee27bdefc20a9564e4",
+        "actionIDs": "2c91b5cc86c2bfef13ceb103fbd7a7b9900e6fdb4559fa53d7c83881cbc0c78e",
+        "actionSpans": "edf2cd4d958638b1663ca1200616b04129fff404ae656d6a1bfdfd67568f1336",
+        "dates": "2fb0f08f44e1ae02facd9d7b37604ffdd0a506e48d6e81a6f9c97e5adbeab1bf",
+        "ticketBooks": "cdaac22e7b16ecbc2b52ebc147d9959b483d2783d045ddd714fcf9f33253b37a",
+        "ticketIDs": "587d5a1b5c1d0bd9205690c9eda0203d029ad691cf1cc69708021c8f8277c3c0",
+        "ticketSpans": "f7caf94450911c92aba32eb52cd99558f036144bea16149a350f89ae8697c02d"
+      },
+      "ends": [
+        [
+          45,
+          3867,
+          1932
+        ],
+        [
+          66,
+          3928,
+          1963
+        ],
+        [
+          45,
+          3873,
+          1935
+        ],
+        [
+          66,
+          3934,
+          1966
+        ]
+      ]
+    },
+    "7": {
+      "digests": {
+        "actionBooks": "569a3a76b5e75e44a6a4530c4e2dabedd80410e04cada7062bc8c13913f01fff",
+        "actionIDs": "2c91b5cc86c2bfef13ceb103fbd7a7b9900e6fdb4559fa53d7c83881cbc0c78e",
+        "actionSpans": "edf2cd4d958638b1663ca1200616b04129fff404ae656d6a1bfdfd67568f1336",
+        "dates": "2fb0f08f44e1ae02facd9d7b37604ffdd0a506e48d6e81a6f9c97e5adbeab1bf",
+        "ticketBooks": "f0cc96d55a1a3a85c61616f54f705a9b06e0cde8d9e1dbe4171ca534f6203d99",
+        "ticketIDs": "587d5a1b5c1d0bd9205690c9eda0203d029ad691cf1cc69708021c8f8277c3c0",
+        "ticketSpans": "f7caf94450911c92aba32eb52cd99558f036144bea16149a350f89ae8697c02d"
+      },
+      "ends": [
+        [
+          45,
+          3867,
+          1932
+        ],
+        [
+          66,
+          3928,
+          1963
+        ],
+        [
+          45,
+          3873,
+          1935
+        ],
+        [
+          66,
+          3934,
+          1966
+        ]
+      ]
+    },
+    "10": {
+      "digests": {
+        "actionBooks": "22367f2af9da75866be4a79bdd64da1b6b719e158f858092c0f9dede0a55518c",
+        "actionIDs": "fda7d218454d57b44adaaa8899757ccc496e95f2291f9c618400d2e62de4c65d",
+        "actionSpans": "5cb5c09992fe98022a81829eb1fdb8063d2b33696ae916cad64fd0b21ef1cb7d",
+        "dates": "2fb0f08f44e1ae02facd9d7b37604ffdd0a506e48d6e81a6f9c97e5adbeab1bf",
+        "ticketBooks": "6874164a3f97542261892bd8ade95bed8e3dbe4c32b3c97c4a7ab26c1f01af4b",
+        "ticketIDs": "7e76d381383db8bfe6a74da84b024aca4d4b6aaa254f6345597a6cc926e9a73e",
+        "ticketSpans": "d66f85b9e414fd2a8f5a693a33a774cd3fcff3030fcb50d380a350c51e427b2f"
+      },
+      "ends": [
+        [
+          45,
+          3867,
+          1932
+        ],
+        [
+          66,
+          3928,
+          1963
+        ],
+        [
+          45,
+          3873,
+          1935
+        ],
+        [
+          66,
+          3934,
+          1966
+        ]
+      ]
+    },
+    "11": {
+      "digests": {
+        "actionBooks": "748eb395dfbd719bb1dfb34d117e4adf56d8237925a87928c73022caa3b5b891",
+        "actionIDs": "fda7d218454d57b44adaaa8899757ccc496e95f2291f9c618400d2e62de4c65d",
+        "actionSpans": "5cb5c09992fe98022a81829eb1fdb8063d2b33696ae916cad64fd0b21ef1cb7d",
+        "dates": "2fb0f08f44e1ae02facd9d7b37604ffdd0a506e48d6e81a6f9c97e5adbeab1bf",
+        "ticketBooks": "e02a9b240cf9210ed53098e07c16148e70f006e2ab60874cf9deb54bcfbbc9bb",
+        "ticketIDs": "7e76d381383db8bfe6a74da84b024aca4d4b6aaa254f6345597a6cc926e9a73e",
+        "ticketSpans": "d66f85b9e414fd2a8f5a693a33a774cd3fcff3030fcb50d380a350c51e427b2f"
+      },
+      "ends": [
+        [
+          45,
+          3867,
+          1932
+        ],
+        [
+          66,
+          3928,
+          1963
+        ],
+        [
+          45,
+          3873,
+          1935
+        ],
+        [
+          66,
+          3934,
+          1966
+        ]
+      ]
+    },
+    "14": {
+      "digests": {
+        "actionBooks": "606f1bfbd07bc6d00da6933ce7b345249cb130e7b18584d4b06e1d22357d557f",
+        "actionIDs": "f679d94fc0cbc63476e4640f27b8340d3a43dc7976888435166d483452e0fee9",
+        "actionSpans": "3f32279c4e6326f8dd7e55ee87ec233a906e13ce5e1d1ac9a18bff141ed056ab",
+        "dates": "2fb0f08f44e1ae02facd9d7b37604ffdd0a506e48d6e81a6f9c97e5adbeab1bf",
+        "ticketBooks": "d4fd47dad3d7c9c39a1c5966d7f6e43f524a8da8b4fe7307e93dcca63a13c078",
+        "ticketIDs": "7978833b1f19a99256a59141f74a999f26b509098288dcdc091429c8e728692d",
+        "ticketSpans": "393ea73c4771de7a9a5b62336e0217eaf64a40cbe3cd94b8c7c47a26c4f6c91c"
+      },
+      "ends": [
+        [
+          45,
+          3867,
+          1932
+        ],
+        [
+          66,
+          3928,
+          1963
+        ],
+        [
+          45,
+          3873,
+          1935
+        ],
+        [
+          66,
+          3934,
+          1966
+        ]
+      ]
+    },
+    "15": {
+      "digests": {
+        "actionBooks": "27c9a46c7b8e44deb440572d02a867d08c48a5148ea0bdf357b342a18375ed5e",
+        "actionIDs": "f679d94fc0cbc63476e4640f27b8340d3a43dc7976888435166d483452e0fee9",
+        "actionSpans": "3f32279c4e6326f8dd7e55ee87ec233a906e13ce5e1d1ac9a18bff141ed056ab",
+        "dates": "2fb0f08f44e1ae02facd9d7b37604ffdd0a506e48d6e81a6f9c97e5adbeab1bf",
+        "ticketBooks": "96bf6ad659005fdc1afa2cb85a0d379489058d7330705969b680abbff83757d7",
+        "ticketIDs": "7978833b1f19a99256a59141f74a999f26b509098288dcdc091429c8e728692d",
+        "ticketSpans": "393ea73c4771de7a9a5b62336e0217eaf64a40cbe3cd94b8c7c47a26c4f6c91c"
+      },
+      "ends": [
+        [
+          45,
+          3867,
+          1932
+        ],
+        [
+          66,
+          3928,
+          1963
+        ],
+        [
+          45,
+          3873,
+          1935
+        ],
+        [
+          66,
+          3934,
+          1966
+        ]
+      ]
+    }
+  },
+  "surveyClasses": [
+    [
+      2,
+      3
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      14,
+      15
+    ]
+  ]
+}

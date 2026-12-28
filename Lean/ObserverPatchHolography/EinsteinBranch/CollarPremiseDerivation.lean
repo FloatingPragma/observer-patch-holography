@@ -1,7 +1,7 @@
 import ObserverPatchHolography.EinsteinBranch.PerCutCollarComposition
 
 /-!
-# Per-cut collar premises from independence and cut geometry
+# Per-cut collar premises from covariance and cut geometry
 
 `PerCutCollarComposition.lean` derives the deep-regime enclosed-mass law from
 a `PerCutCollarModel` whose two load-bearing inputs are premises: additivity
@@ -9,14 +9,13 @@ of the per-cut defect variance in the source (`V_additive`) and the linear
 cut count `n * r`.  This module derives both one level deeper.
 
 * `AtomicDefectModel` packages a probability space, a family of atomic defect
-  contributions `X i : Ω → ℝ` with finite second moments, pairwise
-  independence, a common per-atom variance, and a unit mass per atom.
-  `compoundVariance_eq_sum` is Mathlib's
-  `ProbabilityTheory.IndepFun.variance_sum` applied to the model: the
+  contributions `X i : Ω → ℝ` with finite second moments, zero pairwise
+  covariance, a common per-atom variance, and a unit mass per atom.
+  `compoundVariance_eq_sum` sums the covariance matrix: the
   variance of the summed defect over any finite sub-family equals the sum of
   the per-atom variances.  `compoundVariance_disjUnion` specializes this to
   disjoint-union composition: compound variances are additive, so the
-  `V_additive` premise shape is a theorem of any atomic independent-defect
+  `V_additive` premise shape is a theorem of any atomic uncorrelated-defect
   model.  `compoundVariance_eq_slope_mul_mass` gives `V = slope * mass` on
   the modeled masses, with `slope = atomVariance / unitMass`.
 * `toPerCutCollarModel` extends the measured compound variances linearly to a
@@ -41,7 +40,7 @@ cut count `n * r`.  This module derives both one level deeper.
   linear-cut-count premise holds exactly up to a single-cut boundary term,
   with density `n = 1 / s`.
 * `composedCollarModel`, `composedDeepLaw`, `composed_deep_law`,
-  `composed_a0_unique`: an atomic independent-defect model on an
+  `composed_a0_unique`: an atomic uncorrelated-defect model on an
   `s`-separated `s`-dense cut family induces the deep-regime law with unique
   constant `a0 = G * (1 / s) ^ 2 * slope`, exact on the idealized linear
   count and within one cut amplitude of the counted enclosed mass at every
@@ -49,8 +48,10 @@ cut count `n * r`.  This module derives both one level deeper.
 * Load-bearing receipts and inhabitants: on the fair-coin space
   `headsIndicator` has variance `1 / 4` exactly, and the perfectly correlated
   pair violates variance additivity, `Var (X + X) = 1` against `1 / 2`
-  (`correlated_pair_breaks_variance_additivity`), so independence is
-  necessary.  `gappyCut` is `1`-separated with positive first cut but not
+  (`correlated_pair_breaks_variance_additivity`). Conversely,
+  `uncorrelated_dependent_readings` exhibits equal variances and zero covariance
+  for two readings whose nonzero events are mutually exclusive. `gappyCut` is
+  `1`-separated with positive first cut but not
   `1`-dense, and its cut count within radius `3` is `1`, violating the
   sandwich lower bound `2` (`density_necessary`), so density is necessary.
   `coinPairModel` (two genuinely independent coin atoms on a product space)
@@ -58,7 +59,7 @@ cut count `n * r`.  This module derives both one level deeper.
   explicit inhabitants, composed in `coinPair_unit_dictionary` to the deep
   law with constant `1 / 4`.
 
-What is not proved here: independence of the atomic defect contributions,
+What is not proved here: zero pairwise covariance of the atomic defect contributions,
 their common per-atom variance, and the separated-dense cut geometry are
 premises of the two structures; none is derived from the axioms of the
 event-algebra corpus.  Equal per-atom variance is weaker than identical
@@ -79,12 +80,12 @@ open scoped ENNReal
 
 noncomputable section
 
-/-! ## Atomic independent-defect models -/
+/-! ## Atomic defect models with zero pairwise covariance -/
 
-/-- An atomic independent-defect model for the collar defect of a compound
+/-- An atomic model for the collar defect of a compound
 source.  `X i : Ω → ℝ` is the defect contribution of atom `i` on the
 probability space `(Ω, μ)`; the contributions have finite second moments
-(`memLp`), are pairwise independent (`indep`), and share the per-atom
+(`memLp`), have zero pairwise covariance (`uncorrelated`), and share the per-atom
 variance `atomVariance > 0` (`atomVariance_eq`, weaker than identical
 distribution).  Each atom carries the mass `unitMass > 0`, so a finite atom
 family `s` models the source mass `s.card * unitMass`. -/
@@ -103,8 +104,8 @@ structure AtomicDefectModel where
   X : ι → Ω → ℝ
   /-- Finite second moments. -/
   memLp : ∀ i, MemLp (X i) 2 μ
-  /-- Pairwise independence of the atomic contributions. -/
-  indep : Pairwise fun i j => IndepFun (X i) (X j) μ
+  /-- Distinct contributions have vanishing covariance on the same preparation. -/
+  uncorrelated : Pairwise fun i j => cov[X i, X j; μ] = 0
   /-- Common per-atom variance. -/
   atomVariance : ℝ
   /-- Every atom has the common variance. -/
@@ -115,6 +116,15 @@ structure AtomicDefectModel where
   unitMass : ℝ
   /-- The unit mass is positive. -/
   unitMass_pos : 0 < unitMass
+
+/-- A pair of constituent readings and their sum suffice to test the
+covariance premise on one preparation, using variances in a common unit. -/
+theorem pair_variance_additive_iff_uncorrelated {Ω : Type*} [MeasurableSpace Ω]
+    {μ : Measure Ω} [IsProbabilityMeasure μ] {X Y : Ω → ℝ}
+    (hX : MemLp X 2 μ) (hY : MemLp Y 2 μ) :
+    Var[X + Y; μ] = Var[X; μ] + Var[Y; μ] ↔ cov[X, Y; μ] = 0 := by
+  rw [variance_add hX hY]
+  constructor <;> intro h <;> linarith
 
 namespace AtomicDefectModel
 
@@ -135,18 +145,20 @@ def slope : ℝ := M.atomVariance / M.unitMass
 /-- The variance slope is strictly positive. -/
 theorem slope_pos : 0 < M.slope := div_pos M.atomVariance_pos M.unitMass_pos
 
-/-- Variance additivity from independence: the variance of the compound
-defect over any finite sub-family is the sum of the per-atom variances.
-This is Mathlib's `ProbabilityTheory.IndepFun.variance_sum` applied to the
-model; no measure theory is reproved here. -/
+/-- Only the diagonal of the covariance matrix contributes to the variance
+of a finite sum when all distinct pairs have zero covariance. -/
 theorem compoundVariance_eq_sum (s : Finset M.ι) :
     M.compoundVariance s = ∑ i ∈ s, Var[M.X i; M.μ] := by
   unfold compoundVariance compound
-  exact IndepFun.variance_sum (fun i _ => M.memLp i) (M.indep.set_pairwise ↑s)
+  letI := M.isProb
+  rw [variance_sum' (fun i _ => M.memLp i)]
+  refine Finset.sum_congr rfl fun i hi => ?_
+  rw [← covariance_self (M.memLp i).aemeasurable]
+  exact Finset.sum_eq_single_of_mem i hi fun j _ hji => M.uncorrelated hji.symm
 
 /-- Disjoint-union composition of atom families makes the compound variance
 additive.  This is the `V_additive` premise shape of `PerCutCollarModel`,
-derived from probabilistic independence instead of assumed. -/
+derived from the vanishing off-diagonal covariances. -/
 theorem compoundVariance_disjUnion (s t : Finset M.ι) (hst : Disjoint s t) :
     M.compoundVariance (s.disjUnion t hst) =
       M.compoundVariance s + M.compoundVariance t := by
@@ -185,7 +197,6 @@ def toPerCutCollarModel (G n : ℝ) (hG : 0 < G) (hn : 0 < n) :
   n_pos := hn
   V := fun m => M.slope * m
   V_additive := fun _ _ _ _ => by ring
-  V_mono := fun _ _ _ h12 => mul_le_mul_of_nonneg_left h12 M.slope_pos.le
   V_nonneg := fun _ hm => mul_nonneg M.slope_pos.le hm.le
   V_nondeg := ⟨1, one_pos, by simpa using M.slope_pos⟩
 
@@ -198,8 +209,7 @@ theorem toPerCutCollarModel_V_measured (G n : ℝ) (hG : 0 < G) (hn : 0 < n)
 
 /-- On modeled masses the additivity of the induced variance function is the
 measured disjoint-union additivity of `compoundVariance_disjUnion`, so the
-`V_additive` field of the induced model is a theorem of independence at every
-modeled mass rather than a property of the linear extension. -/
+`V_additive` field follows at every modeled mass from the measured second moments. -/
 theorem toPerCutCollarModel_V_additive_measured (G n : ℝ) (hG : 0 < G)
     (hn : 0 < n) (s t : Finset M.ι) (hst : Disjoint s t) :
     (M.toPerCutCollarModel G n hG hn).V (M.mass s + M.mass t) =
@@ -424,7 +434,7 @@ end SeparatedDenseCutFamily
 
 /-! ## Composition: atomic model on a cut family -/
 
-/-- Per-cut collar model composed from an atomic independent-defect model and
+/-- Per-cut collar model composed from an atomic uncorrelated-defect model and
 a separated dense cut family: cut density `n = 1 / s`, variance slope from
 the atomic model. -/
 def composedCollarModel (M : AtomicDefectModel) (C : SeparatedDenseCutFamily)
@@ -475,7 +485,7 @@ theorem composed_a0_unique (M : AtomicDefectModel) (C : SeparatedDenseCutFamily)
   perCut_a0_unique (composedCollarModel M C G hG) M.slope M.slope_pos
     (fun _ _ => rfl) a0 ha0 hchar
 
-/-! ## The fair-coin space and the independence receipt -/
+/-! ## Controls for covariance and variance addition -/
 
 /-- Fair-coin measure on `Bool`: equal weight `1 / 2` on each outcome. -/
 def coinMeasure : Measure Bool :=
@@ -523,13 +533,13 @@ theorem variance_self_add_self {Ω : Type*} [MeasurableSpace Ω]
   rw [h, variance_const_mul]
   norm_num
 
-/-- Load-bearing receipt for independence: the perfectly correlated pair
+/-- The perfectly correlated pair
 `(headsIndicator, headsIndicator)` on the fair coin violates variance
 additivity of the sum.  The self-sum has variance `1`, amplitude-quadrature
 additivity would demand `1 / 2`, and the two differ.  A two-atom family with
 both contributions equal to `headsIndicator` satisfies every field of
-`AtomicDefectModel` except `indep`, and the conclusion of
-`compoundVariance_eq_sum` fails for it: independence is necessary. -/
+`AtomicDefectModel` except `uncorrelated`, and the conclusion of
+`compoundVariance_eq_sum` fails for it. -/
 theorem correlated_pair_breaks_variance_additivity :
     Var[headsIndicator + headsIndicator; coinMeasure] = 1 ∧
       Var[headsIndicator; coinMeasure] + Var[headsIndicator; coinMeasure]
@@ -546,6 +556,22 @@ theorem correlated_pair_breaks_variance_additivity :
   refine ⟨h1, h2, ?_⟩
   rw [h1, h2]
   norm_num
+
+/-- Equiprobable records (1,0), (−1,0), (0,1), (0,−1) have centered
+readings with a common variance and zero covariance. Each reading is
+nonzero with probability 1/2, yet both are never nonzero together. -/
+theorem uncorrelated_dependent_readings :
+    let x : Fin 4 → ℝ := ![1, -1, 0, 0]
+    let y : Fin 4 → ℝ := ![0, 0, 1, -1]
+    let avg := fun f : Fin 4 → ℝ => (∑ i, f i) / 4
+    avg x = 0 ∧ avg y = 0 ∧ avg (fun i => x i * y i) = 0 ∧
+      avg (fun i => x i ^ 2) = 1/2 ∧ avg (fun i => y i ^ 2) = 1/2 ∧
+      avg (fun i => if x i ≠ 0 then 1 else 0) = 1/2 ∧
+      avg (fun i => if y i ≠ 0 then 1 else 0) = 1/2 ∧
+      avg (fun i => if x i ≠ 0 ∧ y i ≠ 0 then 1 else 0) = 0 := by
+  norm_num [Fin.sum_univ_succ]
+  intro i
+  fin_cases i <;> norm_num
 
 /-! ## The density receipt -/
 
@@ -641,12 +667,12 @@ def coinPairModel : AtomicDefectModel where
       MemLp.of_discrete.comp_measurePreserving
         (measurePreserving_eval (fun _ : Fin 2 => coinMeasure) i)
     exact h
-  indep := fun i j hij => by
+  uncorrelated := fun i j hij => by
     have h : iIndepFun (fun (k : Fin 2) (ω : Fin 2 → Bool) => headsIndicator (ω k))
         (Measure.pi fun _ : Fin 2 => coinMeasure) :=
       iIndepFun_pi (X := fun _ : Fin 2 => headsIndicator)
         fun _ => Measurable.of_discrete.aemeasurable
-    exact h.indepFun hij
+    exact (h.indepFun hij).covariance_eq_zero MemLp.of_discrete MemLp.of_discrete
   atomVariance := 1 / 4
   atomVariance_eq := fun i => by
     have h := (measurePreserving_eval (fun _ : Fin 2 => coinMeasure) i).variance_fun_comp
@@ -692,6 +718,7 @@ theorem coinPair_unit_dictionary :
 /-! ## Per-theorem axiom audit -/
 
 #print axioms AtomicDefectModel.slope_pos
+#print axioms pair_variance_additive_iff_uncorrelated
 #print axioms AtomicDefectModel.compoundVariance_eq_sum
 #print axioms AtomicDefectModel.compoundVariance_disjUnion
 #print axioms AtomicDefectModel.mass_disjUnion
@@ -720,6 +747,7 @@ theorem coinPair_unit_dictionary :
 #print axioms headsIndicator_variance
 #print axioms variance_self_add_self
 #print axioms correlated_pair_breaks_variance_additivity
+#print axioms uncorrelated_dependent_readings
 #print axioms gappyCut_first_pos
 #print axioms gappyCut_separated
 #print axioms gappyCut_not_dense

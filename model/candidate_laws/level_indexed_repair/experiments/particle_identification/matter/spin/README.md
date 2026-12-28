@@ -16,6 +16,8 @@ Put one resident at each working register and one additional unit in the lane-0 
 
 Every transfer changes lane. This explains all three readings by the parity of the observed number of contacts. The ten-payment exposure includes two actual laps on one release. Five contacts visit each lane on the pentagon before any *paying* register must pay twice. On the hexagon the first lap revisits its starting register, whose ready side has by then advanced.
 
+On the signed-target preparation, B can receive identical books while Z retains an original naming the first payer. A coherent comparison that preserves Z’s outside witness has equal bright and dark probabilities even with B blind. [Local loss and external witness](signed_order/README.md)
+
 ## 2a · What the double-cover theorem predicts
 
 The framework's exact bridge starts with the finite `SL(2,5)` group and a separately reconstructed spin lift from the declared current fixture. It sends its central elements to the two matrices +I and −I in the faithful complex doublet. The bridge does not identify that doublet with the excitation carried by a paid release. The Lean obstruction rules out an injected Klein four-subgroup under the explicit hypothesis that the group has only one nontrivial involution. Neither theorem supplies a phase-sensitive observer on this orbit. [Exact bridge and stated source assumptions](../../../../../../../code/a5_closure/sl2f5_port_spin_bridge_certificate.py) · [Finite Lean theorem](../../../../../../../Lean/Screen/ExteriorSelection.lean#L126)

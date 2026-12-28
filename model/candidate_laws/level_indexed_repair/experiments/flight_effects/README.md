@@ -47,6 +47,8 @@ Each mixture below enrolls its two component schedules once, with the same fixed
 
 A trial belongs to A exactly when the pair is (93,95) or (92,93). The pair of entries distinguishes A and B on **4/4** enrolled histories. Comparing the entire earlier book with the new mark in each other reporter placement yields the same paired distribution for A and B. Nothing in this test requires comparing absolute clocks of different observers, access to the grant menu at the detector, or access to a future payment. Marginals alone fail as a criterion for equivalence of these preparation ensembles.
 
+The same two local receipts give a sharp conditioning test. Filtering by the earlier mark preserves distinct later answers on the 75 enrolled histories. [Conditioning and the reset control](conditioning/README.md)
+
 ## What the finite Born implication still needs
 
 The OPH finite Born bridge fixes a complete law of record probabilities. It requires a separately calibrated, positive, normalized matrix representation of each complete instrument, equality of probabilities whenever two implemented effects are equal, and a joint experiment with disjoint events for **every** coexistent pair of complex matrix effects. The theorem then identifies a unique density operator representing the event weights. It does not posit that agreement on a list of preparation marginals makes two preparations operationally equivalent. [Exact hypotheses](../../../../../Lean/EventAlgebra/OperationalBornBridge.lean#L122) · [Representation theorem](../../../../../Lean/EventAlgebra/OperationalBornBridge.lean#L214)

@@ -131,3 +131,5 @@ transfer directions. [Fixed-volume theorem](../../../../../../../../Lean/Observe
 
 Run `python3 -I -S -B replay.py` with Python 3.10 or later.
 [Reader](replay.py) · [Scope of the test](PLAN.md)
+
+[An internal copy](local_access/README.md) tests which distinctions survive erasure. [Two opposite changes](volume_control/README.md) test the area prediction when the constraint is on mean volume.

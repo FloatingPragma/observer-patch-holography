@@ -1,0 +1,506 @@
+{
+  "parityReadback": {
+    "enrolledOn": 1500,
+    "minimumEntrances": [
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "transfers": {
+      "1499": {
+        "unseen": 12,
+        "correct": 2,
+        "wrong": 2
+      },
+      "1500": {
+        "correct": 16
+      },
+      "1501": {
+        "unseen": 12,
+        "wrong": 2,
+        "correct": 2
+      }
+    },
+    "mask0vs1": {
+      "0": [
+        {
+          "exit": [
+            30,
+            51
+          ],
+          "internalIssues": 3,
+          "entranceTicket": [
+            1,
+            1,
+            643
+          ],
+          "exitTicket": [
+            30,
+            2,
+            604
+          ],
+          "sourceIssue": [
+            1,
+            3851,
+            1923
+          ],
+          "firstReceipt": [
+            4,
+            3805,
+            1901
+          ],
+          "lastIssue": [
+            30,
+            3619,
+            1808
+          ],
+          "outsideReceipt": [
+            51,
+            3466,
+            1732
+          ]
+        },
+        {
+          "exit": [
+            6,
+            19
+          ],
+          "internalIssues": 1,
+          "entranceTicket": [
+            1,
+            2,
+            643
+          ],
+          "exitTicket": [
+            6,
+            2,
+            640
+          ],
+          "sourceIssue": [
+            1,
+            3852,
+            1923
+          ],
+          "firstReceipt": [
+            6,
+            3835,
+            1916
+          ],
+          "lastIssue": [
+            6,
+            3836,
+            1916
+          ],
+          "outsideReceipt": [
+            19,
+            3850,
+            1924
+          ]
+        },
+        {
+          "exit": [
+            0,
+            5
+          ],
+          "internalIssues": 1,
+          "entranceTicket": [
+            3,
+            2,
+            645
+          ],
+          "exitTicket": [
+            0,
+            1,
+            640
+          ],
+          "sourceIssue": [
+            3,
+            3866,
+            1931
+          ],
+          "firstReceipt": [
+            0,
+            3833,
+            1915
+          ],
+          "lastIssue": [
+            0,
+            3834,
+            1915
+          ],
+          "outsideReceipt": [
+            5,
+            3792,
+            1895
+          ]
+        }
+      ],
+      "1": [
+        {
+          "exit": [
+            30,
+            51
+          ],
+          "internalIssues": 3,
+          "entranceTicket": [
+            1,
+            1,
+            643
+          ],
+          "exitTicket": [
+            30,
+            2,
+            604
+          ],
+          "sourceIssue": [
+            1,
+            3851,
+            1923
+          ],
+          "firstReceipt": [
+            4,
+            3805,
+            1901
+          ],
+          "lastIssue": [
+            30,
+            3619,
+            1808
+          ],
+          "outsideReceipt": [
+            51,
+            3466,
+            1732
+          ]
+        },
+        {
+          "exit": [
+            6,
+            19
+          ],
+          "internalIssues": 1,
+          "entranceTicket": [
+            1,
+            2,
+            643
+          ],
+          "exitTicket": [
+            6,
+            2,
+            640
+          ],
+          "sourceIssue": [
+            1,
+            3852,
+            1923
+          ],
+          "firstReceipt": [
+            6,
+            3835,
+            1916
+          ],
+          "lastIssue": [
+            6,
+            3836,
+            1916
+          ],
+          "outsideReceipt": [
+            19,
+            3850,
+            1924
+          ]
+        },
+        {
+          "exit": [
+            0,
+            3
+          ],
+          "internalIssues": 1,
+          "entranceTicket": [
+            3,
+            2,
+            645
+          ],
+          "exitTicket": [
+            0,
+            0,
+            640
+          ],
+          "sourceIssue": [
+            3,
+            3865,
+            1930
+          ],
+          "firstReceipt": [
+            0,
+            3832,
+            1915
+          ],
+          "lastIssue": [
+            0,
+            3833,
+            1915
+          ],
+          "outsideReceipt": [
+            3,
+            3866,
+            1931
+          ]
+        }
+      ]
+    }
+  },
+  "surveys": 240,
+  "counts": {
+    "A": {
+      "interiorIssues": 15,
+      "matchedExitDoors": 7
+    },
+    "B": {
+      "interiorIssues": 54,
+      "matchedExitDoors": 20
+    },
+    "union": {
+      "interiorIssues": 69,
+      "matchedExitDoors": 25
+    },
+    "tree": {
+      "interiorIssues": 75,
+      "matchedExitDoors": 27
+    },
+    "loop": {
+      "interiorIssues": 75,
+      "matchedExitDoors": 25
+    }
+  },
+  "enrolledEntrance": [
+    1,
+    2
+  ],
+  "enrolledExit": [
+    2,
+    1
+  ],
+  "beam": {
+    "1499": {
+      "hitMasks": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "slope": "0",
+      "firstMask": {
+        "exit": [
+          22,
+          41
+        ],
+        "internalIssues": 5,
+        "entranceTicket": [
+          1,
+          0,
+          641
+        ],
+        "exitTicket": [
+          22,
+          0,
+          649
+        ],
+        "sourceIssue": [
+          1,
+          3840,
+          1918
+        ],
+        "firstReceipt": [
+          2,
+          3869,
+          1933
+        ],
+        "lastIssue": [
+          22,
+          3887,
+          1942
+        ],
+        "outsideReceipt": [
+          41,
+          3896,
+          1947
+        ]
+      },
+      "successfulMask": {
+        "exit": [
+          2,
+          1
+        ],
+        "internalIssues": 5,
+        "entranceTicket": [
+          1,
+          0,
+          642
+        ],
+        "exitTicket": [
+          2,
+          2,
+          646
+        ],
+        "sourceIssue": [
+          1,
+          3843,
+          1918
+        ],
+        "firstReceipt": [
+          2,
+          3869,
+          1933
+        ],
+        "lastIssue": [
+          2,
+          3872,
+          1934
+        ],
+        "outsideReceipt": [
+          1,
+          3844,
+          1919
+        ]
+      },
+      "distinctFullExitMaps": 5
+    },
+    "1500": {
+      "hitMasks": [],
+      "slope": "0",
+      "firstMask": {
+        "exit": [
+          2,
+          9
+        ],
+        "internalIssues": 1,
+        "entranceTicket": [
+          1,
+          0,
+          643
+        ],
+        "exitTicket": [
+          2,
+          0,
+          648
+        ],
+        "sourceIssue": [
+          1,
+          3850,
+          1923
+        ],
+        "firstReceipt": [
+          2,
+          3881,
+          1939
+        ],
+        "lastIssue": [
+          2,
+          3882,
+          1939
+        ],
+        "outsideReceipt": [
+          9,
+          3874,
+          1936
+        ]
+      },
+      "successfulMask": null,
+      "distinctFullExitMaps": 16
+    },
+    "1501": {
+      "hitMasks": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "slope": "0",
+      "firstMask": {
+        "exit": [
+          2,
+          9
+        ],
+        "internalIssues": 1,
+        "entranceTicket": [
+          1,
+          0,
+          642
+        ],
+        "exitTicket": [
+          2,
+          0,
+          646
+        ],
+        "sourceIssue": [
+          1,
+          3844,
+          1920
+        ],
+        "firstReceipt": [
+          2,
+          3871,
+          1934
+        ],
+        "lastIssue": [
+          2,
+          3872,
+          1934
+        ],
+        "outsideReceipt": [
+          9,
+          3866,
+          1932
+        ]
+      },
+      "successfulMask": {
+        "exit": [
+          2,
+          1
+        ],
+        "internalIssues": 1,
+        "entranceTicket": [
+          1,
+          0,
+          641
+        ],
+        "exitTicket": [
+          2,
+          2,
+          646
+        ],
+        "sourceIssue": [
+          1,
+          3838,
+          1917
+        ],
+        "firstReceipt": [
+          2,
+          3869,
+          1933
+        ],
+        "lastIssue": [
+          2,
+          3870,
+          1933
+        ],
+        "outsideReceipt": [
+          1,
+          3839,
+          1918
+        ]
+      },
+      "distinctFullExitMaps": 6
+    }
+  }
+}

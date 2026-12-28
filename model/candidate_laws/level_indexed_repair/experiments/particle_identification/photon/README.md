@@ -2,7 +2,7 @@
 
 **Observers can follow a single paid disturbance, recover its route and resolve genuine pairs at one absorbing output. Which of these preparations, if any, represents an electromagnetic photon remains open.** The strongest count comparison uses two independently releasable sources and two number-resolving stations facing a physical collector. Each source alone goes left or right with equal frequency. Making the inputs reach the mixer together leaves the split rate at **½**. An ideal Hong–Ou–Mandel comparison on otherwise matched single photons changes that rate from ½ to zero. [Two-source experiment and finite count theorem](exchange/README.md) · [Optical comparison](https://doi.org/10.1140/epjd/s10053-022-00525-0)
 
-There is also a [test of the installed port response](gateways/README.md) on the two paths actually paid between 32670726 and 32670751. It predicts a return outside the prepared port under specified reversible operations. The tickets identify the paths. Implementing those operations on the moving excitation remains open.
+A single grant reached observer 1765 after four returns even when every installed port generator was set to zero. The complete tickets agreed across all three actuator settings. An explicit command at the instrument distinguished the settings. A single-contact measurement on an independently prepared probe would test whether the tracked excitation experiences that action. [Actuator intervention and forecast](gateways/actuation/README.md) · [Two-path comparison](gateways/README.md)
 
 At the [three apertures](phase_pairs/README.md), each successful launch setting reaches 160 through just one mouth. Two fixed coherent components fitting the pooled rates would require a change of at least 19.2 percentage points on one pair under opposite quarter turns of relative phase. Preparing and applying that phase comparison remains open.
 
@@ -18,6 +18,8 @@ At the [three apertures](phase_pairs/README.md), each successful launch setting 
 | A three-symbol pulse on the bounded Level 202 opening | On matched funding and a common incoming contact, a downstream observer can distinguish three previously authored marks. A quantum message confined to polarization alone could recover one of three equally likely labels at most two-thirds of the time. Other photon degrees of freedom would change that comparison. [Records and controls](capacity/README.md) |
 
 These are separate preparations. Complete-sphere results use the exact recursively subdivided 202-level contacts on the finite region which can affect the recorded measurements. They assume the stated initial stock, ready sides, instrumentation and lack of exterior funding. The bounded stock-four experiments use the candidate’s shipped Level 202 patch. Clock readings are the receipt counts of the named observers. The package supplies no conversion from a payment to optical energy, a path length to optical phase, or a local credit to seconds. A particle identification needs independent observations of the same effective excitation, including the light-speed, electromagnetic and polarization responses appropriate to that claim. [Candidate specification](../../../SPEC.md)
+
+Observer 1712 records four visits during one unreplenished flight. At 1765 the fourth visit can arrive on either side of the same independent reference while the excitation saves one grant on the same task. [Recurring flight, reference and work standard](recurrence/README.md)
 
 ## Reproduce the public records
 

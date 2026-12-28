@@ -1,0 +1,457 @@
+{
+  "archive": {
+    "donors": 37,
+    "paidTransfers": 1637,
+    "eligibleReturns": 323,
+    "rightOffsetChanges": {
+      "0": 44,
+      "1": 95,
+      "2": 34,
+      "3": 45,
+      "4": 52,
+      "5": 53
+    },
+    "calibrationsWithOddTransfer": {
+      "32": 302,
+      "64": 21
+    },
+    "forcedByBond": {
+      "26-37": 21
+    },
+    "donorsWith26_37": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      13,
+      14,
+      16,
+      17,
+      18,
+      21,
+      24,
+      25,
+      29,
+      32,
+      34
+    ],
+    "witnesses": {
+      "bond": {
+        "donor": 0,
+        "outwardPayment": 25,
+        "stations": [
+          26,
+          37,
+          26
+        ],
+        "outwardSide": 1,
+        "returnSide": 2,
+        "offsetChanges": [
+          5,
+          1
+        ],
+        "tickets": [
+          {
+            "issuer": 26,
+            "payee": 37,
+            "side": 1,
+            "ordinal": 27,
+            "issue": [
+              157,
+              77
+            ],
+            "receipt": [
+              108,
+              53
+            ]
+          },
+          {
+            "issuer": 37,
+            "payee": 26,
+            "side": 2,
+            "ordinal": 19,
+            "issue": [
+              109,
+              53
+            ],
+            "receipt": [
+              158,
+              78
+            ]
+          }
+        ]
+      },
+      "zeroControl": {
+        "donor": 1,
+        "outwardPayment": 26,
+        "stations": [
+          16,
+          27,
+          16
+        ]
+      }
+    }
+  },
+  "held": {
+    "6260/reversed": {
+      "donors": 38,
+      "paidTransfers": 1869,
+      "eligibleReturns": 369,
+      "rightOffsetChanges": {
+        "0": 51,
+        "1": 68,
+        "2": 40,
+        "3": 58,
+        "4": 53,
+        "5": 99
+      },
+      "calibrationsWithOddTransfer": {
+        "32": 343,
+        "64": 26
+      },
+      "forcedByBond": {
+        "30-37": 26
+      },
+      "donorsWith26_37": [],
+      "witnesses": {
+        "zeroControl": {
+          "donor": 0,
+          "outwardPayment": 25,
+          "stations": [
+            16,
+            27,
+            16
+          ]
+        }
+      }
+    },
+    "6260/standard": {
+      "donors": 38,
+      "paidTransfers": 1869,
+      "eligibleReturns": 369,
+      "rightOffsetChanges": {
+        "0": 51,
+        "1": 68,
+        "2": 40,
+        "3": 58,
+        "4": 53,
+        "5": 99
+      },
+      "calibrationsWithOddTransfer": {
+        "32": 343,
+        "64": 26
+      },
+      "forcedByBond": {
+        "30-37": 26
+      },
+      "donorsWith26_37": [],
+      "witnesses": {
+        "zeroControl": {
+          "donor": 0,
+          "outwardPayment": 25,
+          "stations": [
+            16,
+            27,
+            16
+          ]
+        }
+      }
+    },
+    "6261/reversed": {
+      "donors": 38,
+      "paidTransfers": 652,
+      "eligibleReturns": 96,
+      "rightOffsetChanges": {
+        "0": 22,
+        "1": 17,
+        "2": 3,
+        "3": 7,
+        "4": 11,
+        "5": 36
+      },
+      "calibrationsWithOddTransfer": {
+        "32": 92,
+        "64": 4
+      },
+      "forcedByBond": {
+        "26-37": 4
+      },
+      "donorsWith26_37": [
+        7,
+        8,
+        25,
+        32
+      ],
+      "witnesses": {
+        "zeroControl": {
+          "donor": 0,
+          "outwardPayment": 13,
+          "stations": [
+            12,
+            23,
+            12
+          ]
+        },
+        "bond": {
+          "donor": 7,
+          "outwardPayment": 18,
+          "stations": [
+            26,
+            37,
+            26
+          ],
+          "outwardSide": 1,
+          "returnSide": 2,
+          "offsetChanges": [
+            5,
+            1
+          ]
+        }
+      }
+    },
+    "6261/standard": {
+      "donors": 38,
+      "paidTransfers": 652,
+      "eligibleReturns": 96,
+      "rightOffsetChanges": {
+        "0": 22,
+        "1": 17,
+        "2": 3,
+        "3": 7,
+        "4": 11,
+        "5": 36
+      },
+      "calibrationsWithOddTransfer": {
+        "32": 92,
+        "64": 4
+      },
+      "forcedByBond": {
+        "26-37": 4
+      },
+      "donorsWith26_37": [
+        7,
+        8,
+        25,
+        32
+      ],
+      "witnesses": {
+        "zeroControl": {
+          "donor": 0,
+          "outwardPayment": 13,
+          "stations": [
+            12,
+            23,
+            12
+          ]
+        },
+        "bond": {
+          "donor": 7,
+          "outwardPayment": 18,
+          "stations": [
+            26,
+            37,
+            26
+          ],
+          "outwardSide": 1,
+          "returnSide": 2,
+          "offsetChanges": [
+            5,
+            1
+          ]
+        }
+      }
+    },
+    "6262/reversed": {
+      "donors": 38,
+      "paidTransfers": 901,
+      "eligibleReturns": 148,
+      "rightOffsetChanges": {
+        "0": 57,
+        "1": 27,
+        "2": 35,
+        "3": 6,
+        "4": 11,
+        "5": 12
+      },
+      "calibrationsWithOddTransfer": {
+        "32": 136,
+        "64": 12
+      },
+      "forcedByBond": {
+        "28-35": 12
+      },
+      "donorsWith26_37": [],
+      "witnesses": {
+        "zeroControl": {
+          "donor": 0,
+          "outwardPayment": 3,
+          "stations": [
+            16,
+            27,
+            16
+          ]
+        }
+      }
+    },
+    "6262/standard": {
+      "donors": 38,
+      "paidTransfers": 901,
+      "eligibleReturns": 148,
+      "rightOffsetChanges": {
+        "0": 57,
+        "1": 27,
+        "2": 35,
+        "3": 6,
+        "4": 11,
+        "5": 12
+      },
+      "calibrationsWithOddTransfer": {
+        "32": 136,
+        "64": 12
+      },
+      "forcedByBond": {
+        "28-35": 12
+      },
+      "donorsWith26_37": [],
+      "witnesses": {
+        "zeroControl": {
+          "donor": 0,
+          "outwardPayment": 3,
+          "stations": [
+            16,
+            27,
+            16
+          ]
+        }
+      }
+    },
+    "6263/reversed": {
+      "donors": 38,
+      "paidTransfers": 2504,
+      "eligibleReturns": 495,
+      "rightOffsetChanges": {
+        "0": 148,
+        "1": 109,
+        "2": 63,
+        "3": 31,
+        "4": 78,
+        "5": 66
+      },
+      "calibrationsWithOddTransfer": {
+        "32": 452,
+        "64": 43
+      },
+      "forcedByBond": {
+        "22-35": 31,
+        "26-37": 12
+      },
+      "donorsWith26_37": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        17,
+        18,
+        24,
+        25,
+        32
+      ],
+      "witnesses": {
+        "zeroControl": {
+          "donor": 0,
+          "outwardPayment": 26,
+          "stations": [
+            9,
+            24,
+            9
+          ]
+        },
+        "bond": {
+          "donor": 0,
+          "outwardPayment": 99,
+          "stations": [
+            26,
+            37,
+            26
+          ],
+          "outwardSide": 1,
+          "returnSide": 2,
+          "offsetChanges": [
+            5,
+            1
+          ]
+        }
+      }
+    },
+    "6263/standard": {
+      "donors": 38,
+      "paidTransfers": 2504,
+      "eligibleReturns": 495,
+      "rightOffsetChanges": {
+        "0": 148,
+        "1": 109,
+        "2": 63,
+        "3": 31,
+        "4": 78,
+        "5": 66
+      },
+      "calibrationsWithOddTransfer": {
+        "32": 452,
+        "64": 43
+      },
+      "forcedByBond": {
+        "22-35": 31,
+        "26-37": 12
+      },
+      "donorsWith26_37": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        17,
+        18,
+        24,
+        25,
+        32
+      ],
+      "witnesses": {
+        "zeroControl": {
+          "donor": 0,
+          "outwardPayment": 26,
+          "stations": [
+            9,
+            24,
+            9
+          ]
+        },
+        "bond": {
+          "donor": 0,
+          "outwardPayment": 99,
+          "stations": [
+            26,
+            37,
+            26
+          ],
+          "outwardSide": 1,
+          "returnSide": 2,
+          "offsetChanges": [
+            5,
+            1
+          ]
+        }
+      }
+    }
+  }
+}

@@ -31,10 +31,10 @@ from measure import (  # noqa:E402
 from engine import FIELDS, HERE as LAW, View  # noqa:E402
 
 
-def apparatus():
+def apparatus(header=HERE / "single_tags.h"):
     src = (LAW / "service.c").read_text()
     subs = [
-        ("} Bank;", "} Bank;\n" + (HERE / "single_tags.h").read_text(), 1),
+        ("} Bank;", "} Bank;\n" + header.read_text(), 1),
         ("int h, int v, int r) {", "int h, int v, int r, int payload) {", 1),
         ("append(b,v,3+r,b->mask[h])", "append(b,v,3+r,payload)", 1),
         (
@@ -89,12 +89,12 @@ def apparatus():
     return lib
 
 
-def operate(lib, clear, h, k):
+def operate(lib, clear, h, k, cuts=CUTS):
     trial = reserve(clear, [u for batch in BATCHES for u in batch])
     if h is None:
         lib.instrument(-1, -1, -1, -1)
     else:
-        entry, _, payer = CUTS[h]
+        entry, _, payer = cuts[h]
         lib.instrument(h, k, payer, entry)
     stops = []
     view = View(*(getattr(trial, name).ctypes.data for name in FIELDS))
@@ -110,7 +110,7 @@ def operate(lib, clear, h, k):
         stops.append(
             {
                 u: [int(trial.debit[u] + trial.credit[u]), int(trial.credit[u])]
-                for u in (*CUTS, k)
+                for u in (*cuts, k)
                 if u is not None
             }
         )

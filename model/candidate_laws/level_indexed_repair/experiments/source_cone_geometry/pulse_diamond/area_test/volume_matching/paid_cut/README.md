@@ -40,3 +40,5 @@ python3 -I -S -B verify.py --first-entry
 In a [matched-emission test](matched_emission/README.md), the same 434→503 payment reaches 724’s fixed receipt on just one placement. Both arms deliver that mark to 66. The conditional contrast follows from a local reversal of receipt and payment at 434.
 
 An [addressed echo survey](echo_survey/triangle/README.md) records positive round trips for all three pairs of cut receivers on a common funded continuation. The six local intervals recur on both placements. On the original illumination, a [one-unit probe at 564](local_probe/README.md) leaves the same extra payment on each placement and changes which source report 643 receives before clearance.
+
+[One anonymous mark](source_resolution/README.md) tests which groups recover all three choices. [Two positive answers](matched_emission/bundle/return_report/README.md) reach the pulse observers together.

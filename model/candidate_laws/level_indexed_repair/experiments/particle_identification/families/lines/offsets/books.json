@@ -1,0 +1,600 @@
+{
+  "ground": -0.12110392858594808,
+  "trials": {
+    "one": {
+      "offsets": [
+        [
+          0,
+          1
+        ]
+      ],
+      "recoil": {
+        "count": 28,
+        "mismatches": [],
+        "smallestMargin": 0.0029444
+      },
+      "closure": {
+        "original": {
+          "count": 26,
+          "mismatches": [],
+          "smallestMargin": 0.0345379
+        },
+        "alternating": {
+          "count": 26,
+          "mismatches": [],
+          "smallestMargin": 0.0347039
+        },
+        "shifted +3": {
+          "count": 26,
+          "mismatches": [],
+          "smallestMargin": 0.0345379
+        }
+      },
+      "previousLong": -3906502,
+      "orthogonalPrevious": 0.8849471969407934,
+      "oneUnit": -1013412,
+      "acquisition": {
+        "level": 202,
+        "paid": 48694,
+        "funding": {
+          "0": 1040,
+          "12": 19909
+        },
+        "nativeJournalSHA256": "a78c8348b6daa58307beab1b0bf131e4dee61c9b57da9ea9491b4e065f010f63",
+        "books": {
+          "Ada": {
+            "home": 0,
+            "gateEnd": 6150,
+            "frameEntries": 194,
+            "compactBook": "eNrt00sOgCAMBcAW6/2vLDYx8bNzSWZD6oCLR0tFZY2914qtV0IIIYQQQgghhBBCCCGErCATRvRXvuu5mWd9HbrXn0PPH+SWQAIJ3KYEEnjJpkgC78AUmSI90AM9kMA7cJt/5QBAA2c7",
+            "sampleEntries": [
+              4
+            ],
+            "sampleCredits": [
+              2
+            ],
+            "wordCompleteCredits": [
+              5077
+            ],
+            "wordCompleteEntries": [
+              11194
+            ],
+            "initialTrainingPrefixSHA256": "6bfda65d165dc8c3015d39fe0c805eea576e98fed99068b40fc00d5d63b557a0"
+          },
+          "Bea": {
+            "home": 5,
+            "gateEnd": 14352,
+            "frameEntries": 306,
+            "compactBook": "eNrt1sEKgCAQBFB11///5UIohEi8Ru8SItmLmSXKkjVbntfe4l7nWPdpfd3z3Hk7tX7OfIpOp9PpdDqdTqfT6XQ6nU6n0+l0Op1Op9PpdDqdTqfT6XQ6nU6n0+l0Op1Op9PpdPpajxLjVNQYO7G1oy99SUxiEpPYfxLTssQkJjF/sL78ZkxiEtOX75iWJaYvM2bGzJgZ05fEJOadtfzdxA4RZ9a7",
+            "sampleEntries": [
+              13
+            ],
+            "sampleCredits": [
+              7
+            ],
+            "wordCompleteCredits": [
+              11154
+            ],
+            "wordCompleteEntries": [
+              22308
+            ],
+            "initialTrainingPrefixSHA256": "a7b2d6480fe37454566b6e6cc5ce8c58158118c47f98f828c0dff4ccae506b7f"
+          }
+        }
+      }
+    },
+    "two": {
+      "offsets": [
+        [
+          -0.5431903062255521,
+          0.6541943108984122
+        ],
+        [
+          1.0276060205693445,
+          0.3458056891015878
+        ]
+      ],
+      "recoil": {
+        "count": 28,
+        "mismatches": [],
+        "smallestMargin": 0.001855
+      },
+      "closure": {
+        "original": {
+          "count": 26,
+          "mismatches": [],
+          "smallestMargin": 0.0345379
+        },
+        "alternating": {
+          "count": 26,
+          "mismatches": [],
+          "smallestMargin": 0.0347039
+        },
+        "shifted +3": {
+          "count": 26,
+          "mismatches": [],
+          "smallestMargin": 0.0345379
+        }
+      },
+      "previousLong": -3906502,
+      "orthogonalPrevious": -0.8849471969407934,
+      "oneUnit": -1099262,
+      "acquisition": {
+        "level": 202,
+        "paid": 48694,
+        "funding": {
+          "0": 1040,
+          "12": 19909
+        },
+        "nativeJournalSHA256": "5bdaaf843fb68e1be20649ab8c409f0dc2a134739f1c459ef1ac604851736f96",
+        "books": {
+          "Ada": {
+            "home": 0,
+            "gateEnd": 6150,
+            "frameEntries": 194,
+            "compactBook": "eNrt1UsOgCAMBcAW6/2vLDYx8bN3QWZD6oCLB1QrKmvsPVZsPRJCCCGEEEIIIYQQQgghZAWZMKKf8l3PyTzra9G9/ix6viC3BBL8m0Anu0US6GS76VskgU7WB260BBJIIIH/wUpncABMq2c7",
+            "sampleEntries": [
+              4
+            ],
+            "sampleCredits": [
+              2
+            ],
+            "wordCompleteCredits": [
+              5077
+            ],
+            "wordCompleteEntries": [
+              11194
+            ],
+            "initialTrainingPrefixSHA256": "6bfda65d165dc8c3015d39fe0c805eea576e98fed99068b40fc00d5d63b557a0"
+          },
+          "Bea": {
+            "home": 5,
+            "gateEnd": 14352,
+            "frameEntries": 306,
+            "compactBook": "eNrt1sEKhSAQQFF1xv//5UIohEjcRmfzEMl34I5EWbJmy/O3t7jXOdZ9Wl/PPHfeTq3/Zz5Fp9PpdDqdTqfT6XQ6nU6n0+l0Op1Op9PpdDqdTqfT6XQ6nU6n0+l0Op1Op9PpdDp9rUeJcSpqjJ3Y2jEv81JMMcW+W8yU3THFFFPMm9+UFTMvxRTz5jdld8wdU0wxxRRTTDHFfI/5HvvPlA8Z19a7",
+            "sampleEntries": [
+              13
+            ],
+            "sampleCredits": [
+              7
+            ],
+            "wordCompleteCredits": [
+              11154
+            ],
+            "wordCompleteEntries": [
+              22308
+            ],
+            "initialTrainingPrefixSHA256": "a7b2d6480fe37454566b6e6cc5ce8c58158118c47f98f828c0dff4ccae506b7f"
+          }
+        }
+      }
+    },
+    "three": {
+      "offsets": [
+        [
+          -1.5707963267948966,
+          0.2
+        ],
+        [
+          0,
+          0.6
+        ],
+        [
+          1.5707963267948966,
+          0.2
+        ]
+      ],
+      "recoil": {
+        "count": 28,
+        "mismatches": [],
+        "smallestMargin": 0.0010194
+      },
+      "closure": {
+        "original": {
+          "count": 26,
+          "mismatches": [],
+          "smallestMargin": 0.0345379
+        },
+        "alternating": {
+          "count": 26,
+          "mismatches": [],
+          "smallestMargin": 0.0347039
+        },
+        "shifted +3": {
+          "count": 26,
+          "mismatches": [],
+          "smallestMargin": 0.0345379
+        }
+      },
+      "previousLong": -3906502,
+      "orthogonalPrevious": 0.8849471969407934,
+      "oneUnit": -608047,
+      "acquisition": {
+        "level": 202,
+        "paid": 48694,
+        "funding": {
+          "0": 1040,
+          "12": 19909
+        },
+        "nativeJournalSHA256": "fe7015c9e72b6cdcca1f41f81d86ab4014834204dfddc0ee7d1a1efcb0dfd8ef",
+        "books": {
+          "Ada": {
+            "home": 0,
+            "gateEnd": 6150,
+            "frameEntries": 194,
+            "compactBook": "eNrt1EsKgDAMBcCkxvtf2RoQ/OxcltmUOFbw2cSKyhp7rxVbr4QQQgghhBBCCCGEEEIIWUEmjOirfNfzZp71telefzY9H5BbAgkk8C/SRbrIGTgDk2wOfE0J5DbJukhHS2AO/r7LAWX7Zzs=",
+            "sampleEntries": [
+              4
+            ],
+            "sampleCredits": [
+              2
+            ],
+            "wordCompleteCredits": [
+              5077
+            ],
+            "wordCompleteEntries": [
+              11194
+            ],
+            "initialTrainingPrefixSHA256": "6bfda65d165dc8c3015d39fe0c805eea576e98fed99068b40fc00d5d63b557a0"
+          },
+          "Bea": {
+            "home": 5,
+            "gateEnd": 14352,
+            "frameEntries": 306,
+            "compactBook": "eNrt1NEKgCAMBVB18/9/uRAKIRJfo/MSQ7QDd9MsWbPl+e0t7jpH3af62vNceTu1/s98ik6n0+l0Op1Op9PpdDqdTqfT6XQ6nU6n0+l0Op1Op9PpdDqdTqfT6XQ6nU6n0+l0+lqPEuNU1BgrsbWiX/olMYlJTGL/SUyXzZjE3Eq30oyZMTMmMYl5x3RZYhLTL4l5+d1KM2bGJCYx79h3+3UAKrfWuw==",
+            "sampleEntries": [
+              13
+            ],
+            "sampleCredits": [
+              7
+            ],
+            "wordCompleteCredits": [
+              11154
+            ],
+            "wordCompleteEntries": [
+              22308
+            ],
+            "initialTrainingPrefixSHA256": "a7b2d6480fe37454566b6e6cc5ce8c58158118c47f98f828c0dff4ccae506b7f"
+          }
+        }
+      }
+    },
+    "four": {
+      "offsets": [
+        [
+          -0.5431903062255521,
+          0.4906457331738091
+        ],
+        [
+          1.0276060205693445,
+          0.2593542668261909
+        ],
+        [
+          -1.5707963267948966,
+          0.125
+        ],
+        [
+          1.5707963267948966,
+          0.125
+        ]
+      ],
+      "recoil": {
+        "count": 28,
+        "mismatches": [],
+        "smallestMargin": 0.0009242
+      },
+      "closure": {
+        "original": {
+          "count": 26,
+          "mismatches": [],
+          "smallestMargin": 0.0345379
+        },
+        "alternating": {
+          "count": 26,
+          "mismatches": [],
+          "smallestMargin": 0.0347039
+        },
+        "shifted +3": {
+          "count": 26,
+          "mismatches": [],
+          "smallestMargin": 0.0345379
+        }
+      },
+      "previousLong": -3906502,
+      "orthogonalPrevious": -0.4424735984703967,
+      "oneUnit": -824447,
+      "acquisition": {
+        "level": 202,
+        "paid": 48694,
+        "funding": {
+          "0": 1040,
+          "12": 19909
+        },
+        "nativeJournalSHA256": "ede60e19a9c2706e774409b75bd1e87914c84d472fba054a03ca303af5a181b8",
+        "books": {
+          "Ada": {
+            "home": 0,
+            "gateEnd": 6150,
+            "frameEntries": 194,
+            "compactBook": "eNrt1UsKgDAMBcCkxvtf2RoQ/OxcltmUOlbwNalWVNbYe6zYeiSEEEIIIYQQQgghhBBCyAoyYURf5Xs+b+Y5vxbd559FzwfklkACCeymr6nK6SJdpIvUQA2cZOfAbkoggQT+aH/f5QBZU2c7",
+            "sampleEntries": [
+              4
+            ],
+            "sampleCredits": [
+              2
+            ],
+            "wordCompleteCredits": [
+              5077
+            ],
+            "wordCompleteEntries": [
+              11194
+            ],
+            "initialTrainingPrefixSHA256": "6bfda65d165dc8c3015d39fe0c805eea576e98fed99068b40fc00d5d63b557a0"
+          },
+          "Bea": {
+            "home": 5,
+            "gateEnd": 14352,
+            "frameEntries": 306,
+            "compactBook": "eNrt1sEKgCAQBUB11///5UIohEi8RnMJkWzkPYuyZM2W57W3uMc5xn0aX/c8Z95WrZ8zr6LT6XQ6nU6n0+l0Op1Op9PpdDqdTqfT6XQ6nU6n0+l0Op1Op9PpdDqdTqfT6XQ6nb7Wo8RYFTXGTGzN6EtfEpOYxCT2n8S0LDF96ct3zFupL4nZszPmjDlj+pKYxOxZyxKTmMQkJjF/sN/t6wAiR9a7",
+            "sampleEntries": [
+              13
+            ],
+            "sampleCredits": [
+              7
+            ],
+            "wordCompleteCredits": [
+              11154
+            ],
+            "wordCompleteEntries": [
+              22308
+            ],
+            "initialTrainingPrefixSHA256": "a7b2d6480fe37454566b6e6cc5ce8c58158118c47f98f828c0dff4ccae506b7f"
+          }
+        }
+      }
+    },
+    "fourFullTurns": {
+      "offsets": [
+        [
+          -6.283185307179586,
+          0.012
+        ],
+        [
+          0,
+          0.98
+        ],
+        [
+          6.283185307179586,
+          0.004
+        ],
+        [
+          12.566370614359172,
+          0.004
+        ]
+      ],
+      "recoil": {
+        "count": 28,
+        "mismatches": [],
+        "smallestMargin": 0.0004653
+      },
+      "closure": {
+        "original": {
+          "count": 26,
+          "mismatches": [],
+          "smallestMargin": 0.0345379
+        },
+        "alternating": {
+          "count": 26,
+          "mismatches": [],
+          "smallestMargin": 0.0347039
+        },
+        "shifted +3": {
+          "count": 26,
+          "mismatches": [],
+          "smallestMargin": 0.0345379
+        }
+      },
+      "previousLong": -3906502,
+      "orthogonalPrevious": 0.8849471969407934,
+      "oneUnit": -1013412,
+      "acquisition": {
+        "level": 202,
+        "paid": 48694,
+        "funding": {
+          "0": 1040,
+          "12": 19909
+        },
+        "nativeJournalSHA256": "a78c8348b6daa58307beab1b0bf131e4dee61c9b57da9ea9491b4e065f010f63",
+        "books": {
+          "Ada": {
+            "home": 0,
+            "gateEnd": 6150,
+            "frameEntries": 194,
+            "compactBook": "eNrt00sOgCAMBcAW6/2vLDYx8bNzSWZD6oCLR0tFZY2914qtV0IIIYQQQgghhBBCCCGErCATRvRXvuu5mWd9HbrXn0PPH+SWQAIJ3KYEEnjJpkgC78AUmSI90AM9kMA7cJt/5QBAA2c7",
+            "sampleEntries": [
+              4
+            ],
+            "sampleCredits": [
+              2
+            ],
+            "wordCompleteCredits": [
+              5077
+            ],
+            "wordCompleteEntries": [
+              11194
+            ],
+            "initialTrainingPrefixSHA256": "6bfda65d165dc8c3015d39fe0c805eea576e98fed99068b40fc00d5d63b557a0"
+          },
+          "Bea": {
+            "home": 5,
+            "gateEnd": 14352,
+            "frameEntries": 306,
+            "compactBook": "eNrt1sEKgCAQBFB11///5UIohEi8Ru8SItmLmSXKkjVbntfe4l7nWPdpfd3z3Hk7tX7OfIpOp9PpdDqdTqfT6XQ6nU6n0+l0Op1Op9PpdDqdTqfT6XQ6nU6n0+l0Op1Op9PpdPpajxLjVNQYO7G1oy99SUxiEpPYfxLTssQkJjF/sL78ZkxiEtOX75iWJaYvM2bGzJgZ05fEJOadtfzdxA4RZ9a7",
+            "sampleEntries": [
+              13
+            ],
+            "sampleCredits": [
+              7
+            ],
+            "wordCompleteCredits": [
+              11154
+            ],
+            "wordCompleteEntries": [
+              22308
+            ],
+            "initialTrainingPrefixSHA256": "a7b2d6480fe37454566b6e6cc5ce8c58158118c47f98f828c0dff4ccae506b7f"
+          }
+        }
+      }
+    }
+  },
+  "halfDwell": {
+    "one": {
+      "level": 202,
+      "paid": 48694,
+      "funding": {
+        "0": 1040,
+        "12": 19909
+      },
+      "nativeJournalSHA256": "fb6e1fd9ce9594a38e0f3859894bfb51513b71382e996873acce780e7acd350d",
+      "books": {
+        "Ada": {
+          "home": 0,
+          "gateEnd": 6150,
+          "frameEntries": 194,
+          "compactBook": "eNrt1DsOgCAQQMFdXO9/ZXETEz+tlU5DcMTiEaGissbaY8XSIyGEEEIIIYQQQgghhBBCviATRvRT3ufzZe7zY9F5/lh0/UC3AgUK/lZgNxUocJL9RQoUuIvcRQoUOMnuIrv5nmwms2c7",
+          "sampleEntries": [
+            4
+          ],
+          "sampleCredits": [
+            2
+          ],
+          "wordCompleteCredits": [
+            5077
+          ],
+          "wordCompleteEntries": [
+            11194
+          ],
+          "initialTrainingPrefixSHA256": "6bfda65d165dc8c3015d39fe0c805eea576e98fed99068b40fc00d5d63b557a0"
+        },
+        "Bea": {
+          "home": 5,
+          "gateEnd": 14352,
+          "frameEntries": 306,
+          "compactBook": "eNrt1tEKhCAQQFF1xv//5WKgECLpsYfzEiJrB+7I7mbLniPP5xxxr7PWc1lfn3nuvJ3av2c9RafT6XQ6nU6n0+l0Op1Op9PpdDqdTqfT6XQ6nU6n0+l0Op1Op9PpdDqdTqfT6XQ6fa9HizoVPWonPu2Yl3kppphiiimmmCkrpphi/vOblzummGKKKea30rzcMcUUU8w3v3kpZsqK/b/YAQCH1rs=",
+          "sampleEntries": [
+            13
+          ],
+          "sampleCredits": [
+            7
+          ],
+          "wordCompleteCredits": [
+            11154
+          ],
+          "wordCompleteEntries": [
+            22308
+          ],
+          "initialTrainingPrefixSHA256": "a7b2d6480fe37454566b6e6cc5ce8c58158118c47f98f828c0dff4ccae506b7f"
+        }
+      }
+    },
+    "fourFullTurns": {
+      "level": 202,
+      "paid": 48694,
+      "funding": {
+        "0": 1040,
+        "12": 19909
+      },
+      "nativeJournalSHA256": "c4cf2cf1e8dd9df65c412e466c9b8bf6af6be2c6ad757f4f4587206e42ecb497",
+      "books": {
+        "Ada": {
+          "home": 0,
+          "gateEnd": 6150,
+          "frameEntries": 194,
+          "compactBook": "eNrt1UsKgDAMQMGkxvtf2RoQ/Gxd6WxKHOviSaEVlTXWXiuWXgkhhBBCCCGEEEIIIYQQ8gWZMKKf8j7Pl7nPx6bz/Nh0/UC3AgUK/lbgbypwozlFChQoUOA+cIoUKFCg4D3ZAA1jZzs=",
+          "sampleEntries": [
+            4
+          ],
+          "sampleCredits": [
+            2
+          ],
+          "wordCompleteCredits": [
+            5077
+          ],
+          "wordCompleteEntries": [
+            11194
+          ],
+          "initialTrainingPrefixSHA256": "6bfda65d165dc8c3015d39fe0c805eea576e98fed99068b40fc00d5d63b557a0"
+        },
+        "Bea": {
+          "home": 5,
+          "gateEnd": 14352,
+          "frameEntries": 306,
+          "compactBook": "eNrt1sEKhSAQQFF1xv//5WKgECJp2eJsHiL5TtyJKFv2HHn+zhH3Oms9l/V1zXPn7dT+f9ZTdDqdTqfT6XQ6nU6n0+l0Op1Op9PpdDqdTqfT6XQ6nU6n0+l0Op1Op9PpdDqdTqfT93q0qFPRo3bi0455mZdiiimmmGKKmbJiivmC9R7zjCmmmGKKKaaYYublnk1ZMcUUU0wxxf5f7ADvmNa7",
+          "sampleEntries": [
+            13
+          ],
+          "sampleCredits": [
+            7
+          ],
+          "wordCompleteCredits": [
+            11154
+          ],
+          "wordCompleteEntries": [
+            22308
+          ],
+          "initialTrainingPrefixSHA256": "a7b2d6480fe37454566b6e6cc5ce8c58158118c47f98f828c0dff4ccae506b7f"
+        }
+      }
+    }
+  },
+  "disconnected": {
+    "level": 202,
+    "paid": 48694,
+    "funding": {
+      "0": 1040,
+      "12": 19909
+    },
+    "nativeJournalSHA256": "1fa103339e4da20b171814e9a9c76e5fdf081f95cc3f38ed40d62b286bc996fb",
+    "books": {
+      "Ada": {
+        "home": 0,
+        "gateEnd": 6150,
+        "frameEntries": 194,
+        "compactBook": "eNrt0UsOgCAMQMEW6/2vLDYx8bN1pbMhZYDFCxWVNdZeK5ZeCSGEEEIIIYQQQgghhBDyBZkwond5n+dh7vNx6Tw/Ll0f6P7XHyhQoECBAgUKFChQoECBAgUKFCh4Uza0vGc7",
+        "sampleEntries": [
+          4
+        ],
+        "sampleCredits": [
+          2
+        ],
+        "wordCompleteCredits": [
+          5077
+        ],
+        "wordCompleteEntries": [
+          11194
+        ],
+        "initialTrainingPrefixSHA256": "6bfda65d165dc8c3015d39fe0c805eea576e98fed99068b40fc00d5d63b557a0"
+      },
+      "Bea": {
+        "home": 5,
+        "gateEnd": 14352,
+        "frameEntries": 306,
+        "compactBook": "eNrt0kEKgDAMAMG2Sf//ZSWgFMTi0cNcJATrwNZs2XPk+Zwj7jlrnst8vfPcvJ3af2c9RafT6XQ6nU6n0+l0Op1Op9PpdDqdTqfT6XQ6nU6n0+l0Op1Op9PpdDqdTqfT6XQ6fa9HizoVPWoTnzbuy335xxRTTDHFFFNMMcUUU0wxxRRTTDHFFFNMMcUUU0wxxRRTTLH/FzsAtIjWuw==",
+        "sampleEntries": [
+          13
+        ],
+        "sampleCredits": [
+          7
+        ],
+        "wordCompleteCredits": [
+          11154
+        ],
+        "wordCompleteEntries": [
+          22308
+        ],
+        "initialTrainingPrefixSHA256": "a7b2d6480fe37454566b6e6cc5ce8c58158118c47f98f828c0dff4ccae506b7f"
+      }
+    }
+  }
+}

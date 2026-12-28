@@ -1,0 +1,122 @@
+{
+  "reversed": {
+    "extraSourcePrefix": {
+      "22": "fb",
+      "28": "fb",
+      "35": "faf8f9"
+    },
+    "identicalProbeLengths": [
+      18,
+      6,
+      33,
+      14,
+      25,
+      19,
+      82
+    ],
+    "positiveControl": {
+      "branches": [
+        {
+          "edgeOrdinal": 1,
+          "payee": 17,
+          "payeeProbeCredit": 1,
+          "side": 0
+        },
+        {
+          "edgeOrdinal": 1,
+          "payee": 37,
+          "payeeProbeCredit": 1,
+          "side": 1
+        }
+      ],
+      "flightLengths": [
+        18,
+        47
+      ],
+      "hop": 1,
+      "payer": 26,
+      "payerProbeCredit": 0,
+      "probe": 1
+    },
+    "readings": [
+      {
+        "parityWord": 128,
+        "residueModSix": 0,
+        "selectedParity": 0,
+        "signedTernary": 0
+      },
+      {
+        "parityWord": 128,
+        "residueModSix": 0,
+        "selectedParity": 0,
+        "signedTernary": 0
+      },
+      {
+        "parityWord": 0,
+        "residueModSix": 0,
+        "selectedParity": 0,
+        "signedTernary": 0
+      }
+    ]
+  },
+  "standard": {
+    "extraSourcePrefix": {
+      "22": "fd",
+      "28": "fd",
+      "35": "faf8f9"
+    },
+    "identicalProbeLengths": [
+      18,
+      6,
+      33,
+      14,
+      25,
+      19,
+      82
+    ],
+    "positiveControl": {
+      "branches": [
+        {
+          "edgeOrdinal": 1,
+          "payee": 17,
+          "payeeProbeCredit": 1,
+          "side": 0
+        },
+        {
+          "edgeOrdinal": 1,
+          "payee": 37,
+          "payeeProbeCredit": 1,
+          "side": 1
+        }
+      ],
+      "flightLengths": [
+        18,
+        47
+      ],
+      "hop": 1,
+      "payer": 26,
+      "payerProbeCredit": 0,
+      "probe": 1
+    },
+    "readings": [
+      {
+        "parityWord": 128,
+        "residueModSix": 0,
+        "selectedParity": 0,
+        "signedTernary": 0
+      },
+      {
+        "parityWord": 128,
+        "residueModSix": 0,
+        "selectedParity": 0,
+        "signedTernary": 0
+      },
+      {
+        "parityWord": 0,
+        "residueModSix": 0,
+        "selectedParity": 0,
+        "signedTernary": 0
+      }
+    ]
+  }
+}

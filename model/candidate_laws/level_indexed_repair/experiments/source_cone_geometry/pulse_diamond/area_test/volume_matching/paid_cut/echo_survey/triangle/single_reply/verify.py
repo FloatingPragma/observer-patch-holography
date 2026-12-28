@@ -12,7 +12,7 @@ from read import CUT, after_source, book, incidence, load, reachable  # noqa:E40
 ANCHORS = {312: (259, 1, 679), 444: (381, 1, 683), 724: (641, 1, 633)}
 
 
-def read(parts, homes, trial, caller, peer, words):
+def read(parts, homes, trial, caller, peer, words, anchors=ANCHORS):
     rec, _, _, paid, got, action, _ = parts
     bits = bytearray(len(rec))
     for h, row in words.items():
@@ -24,7 +24,7 @@ def read(parts, homes, trial, caller, peer, words):
     def first(home, pred):
         return next((n for n in homes[home] if pred(n)), None)
 
-    start = got[ANCHORS[caller]]
+    start = got[anchors[caller]]
     ask = first(caller, lambda n: rec[n][3] < 3 and n > start)
 
     def certify(bit, source):

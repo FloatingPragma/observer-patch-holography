@@ -20,3 +20,5 @@ Can a later, repeatedly issued reply explain why 312 counts two credits to 444, 
 Run `python3 -I -B measure.py` to replay the native books (NumPy and a C compiler). Run `python3 -I -S -B verify.py` for the independent standard-library readback. The native adapter instruments only packet labels and the receipt that arms the responder. [Detector](measure.py) · [Local tag conditions](single_tags.h) · [Readback](verify.py)
 
 Using these six first returns as reciprocal distances gives two equal sides and one shorter side. A [bound on the local clock rates](SHAPE.md) specifies how independently timed observations could exclude that interpretation.
+
+[Four observers](four_observers/README.md) exchange all twelve directed questions. In a separate joint exposure, 312 times two three-leg routes from one launch.

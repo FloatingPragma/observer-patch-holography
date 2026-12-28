@@ -1,5 +1,7 @@
 # Does the source change what the probe can make a neighbour do?
 
+With the source and probe held at the same two stations, changing the prior loading reverses the sign of the interaction at one receiver. Pooling probe tickets also recovers a signed additive inventory with the source interval sealed. [Matched receiver comparison](fixed_sites/README.md) · [Blind inventory](fixed_sites/blind_meter/SIGNED.md)
+
 Observer 7 recorded **678 payments from 2** when the source was at 22 and **498** when it was at 28. Both numbers were predicted in advance. They held when a separately funded probe had either measured sign, and when it was absent. The source therefore accounted for the entire 180-payment difference at this detector. A second receiver detected an interaction between source and probe. On opening 1901, observer 11 received one payment from 0 with the probe alone. With the source already present, adding that probe brought **zero additional payments** from 0. This one-payment deficit occurred with all four combinations of source and probe sign. [Plan](PLAN.md) · [All readings and local clocks](readings.json)
 
 ## 2a · An independently measured source and probe
