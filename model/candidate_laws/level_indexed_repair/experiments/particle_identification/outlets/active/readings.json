@@ -1,0 +1,233 @@
+{
+  "checks": {
+    "allSixWindows": 224,
+    "coveredComparisons": 1344,
+    "hiddenExits": 624,
+    "hiddenGrants": 624,
+    "level202Windows": 19,
+    "uncorrectedErrors": 172,
+    "zeroNet": 1100
+  },
+  "complete202": {
+    "batch": [
+      {
+        "exits": 10,
+        "first": -1,
+        "following": 1801,
+        "funded": 16,
+        "inward": 13,
+        "markers": 9,
+        "outward": 19,
+        "predecessor": 1801
+      }
+    ],
+    "serial": [
+      {
+        "exits": 1,
+        "first": -1,
+        "following": 369,
+        "funded": 1,
+        "inward": 0,
+        "markers": 0,
+        "outward": 0,
+        "predecessor": 1801
+      },
+      {
+        "exits": 1,
+        "first": 369,
+        "following": 369,
+        "funded": 1,
+        "inward": 2,
+        "markers": 1,
+        "outward": 2,
+        "predecessor": 1801
+      },
+      {
+        "exits": 1,
+        "first": 369,
+        "following": 369,
+        "funded": 1,
+        "inward": 2,
+        "markers": 1,
+        "outward": 2,
+        "predecessor": 1801
+      },
+      {
+        "exits": 0,
+        "first": 369,
+        "following": 1801,
+        "funded": 1,
+        "inward": 0,
+        "markers": 0,
+        "outward": 1,
+        "predecessor": 1801
+      },
+      {
+        "exits": 0,
+        "first": 1801,
+        "following": -1,
+        "funded": 1,
+        "inward": 0,
+        "markers": 1,
+        "outward": 1,
+        "predecessor": 1801
+      },
+      {
+        "exits": 1,
+        "first": -1,
+        "following": 369,
+        "funded": 1,
+        "inward": 0,
+        "markers": 0,
+        "outward": 0,
+        "predecessor": 1801
+      },
+      {
+        "exits": 0,
+        "first": 369,
+        "following": -1,
+        "funded": 1,
+        "inward": 1,
+        "markers": 1,
+        "outward": 2,
+        "predecessor": 1801
+      },
+      {
+        "exits": 1,
+        "first": -1,
+        "following": 369,
+        "funded": 1,
+        "inward": 0,
+        "markers": 0,
+        "outward": 0,
+        "predecessor": 1801
+      },
+      {
+        "exits": 1,
+        "first": 369,
+        "following": 369,
+        "funded": 1,
+        "inward": 2,
+        "markers": 1,
+        "outward": 2,
+        "predecessor": 1801
+      },
+      {
+        "exits": 1,
+        "first": 369,
+        "following": 369,
+        "funded": 1,
+        "inward": 2,
+        "markers": 1,
+        "outward": 2,
+        "predecessor": 1801
+      },
+      {
+        "exits": 0,
+        "first": 369,
+        "following": -1,
+        "funded": 1,
+        "inward": 1,
+        "markers": 1,
+        "outward": 2,
+        "predecessor": 1801
+      },
+      {
+        "exits": 1,
+        "first": -1,
+        "following": 369,
+        "funded": 1,
+        "inward": 0,
+        "markers": 0,
+        "outward": 0,
+        "predecessor": 1801
+      },
+      {
+        "exits": 0,
+        "first": 369,
+        "following": 1801,
+        "funded": 1,
+        "inward": 0,
+        "markers": 0,
+        "outward": 1,
+        "predecessor": 1801
+      },
+      {
+        "exits": 1,
+        "first": 1801,
+        "following": 369,
+        "funded": 1,
+        "inward": 1,
+        "markers": 1,
+        "outward": 1,
+        "predecessor": 1801
+      },
+      {
+        "exits": 1,
+        "first": 369,
+        "following": 369,
+        "funded": 1,
+        "inward": 2,
+        "markers": 1,
+        "outward": 2,
+        "predecessor": 1801
+      },
+      {
+        "exits": 0,
+        "first": 369,
+        "following": 1801,
+        "funded": 1,
+        "inward": 0,
+        "markers": 0,
+        "outward": 1,
+        "predecessor": 1801
+      }
+    ],
+    "sham": [
+      {
+        "exits": 0,
+        "first": -1,
+        "following": -1,
+        "funded": 0,
+        "inward": 0,
+        "markers": 0,
+        "outward": 0,
+        "predecessor": 1801
+      }
+    ],
+    "single": [
+      {
+        "exits": 1,
+        "first": -1,
+        "following": 369,
+        "funded": 1,
+        "inward": 0,
+        "markers": 0,
+        "outward": 0,
+        "predecessor": 1801
+      }
+    ]
+  },
+  "control": [
+    {
+      "exits": 0,
+      "first": -1,
+      "following": -1,
+      "funded": 0,
+      "inward": 0,
+      "markers": 0,
+      "outward": 0,
+      "predecessor": 22
+    },
+    {
+      "exits": 1,
+      "first": -1,
+      "following": 28,
+      "funded": 1,
+      "inward": 0,
+      "markers": 0,
+      "outward": 0,
+      "predecessor": 22
+    }
+  ]
+}

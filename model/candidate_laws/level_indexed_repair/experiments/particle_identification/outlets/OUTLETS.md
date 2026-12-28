@@ -1,5 +1,7 @@
 # Which event supplied station 21's three inferred exits?
 
+[Two neighbours can also recover the outlet's funding](active/README.md) when they can probe matched copies. On the first bank, station 32 received no direct grant in the first of the three exposures and one in each of the other two. The comparison below asks which grant could pay each exit.
+
 **Each exit belonged to a different, separately funded exposure.** On each of the two complete Level 0 openings, one of the three terminal debits at 32 can even be traced uniquely to that exposure's grant at 32. The others permit two or four different grant origins. The exposures were cleared separately. On these records the three debits cannot be three spendable descendants of one native grant.
 
 **What 21 knows on its own clock.** On opening 0, it receives tickets 19 and 22 from 32 at credits 76 and 85, entries 154 and 172. On opening 1, the markers are tickets 20 and 23 at credits 81 and 90, entries 164 and 182. At 32, exactly one door leads to collection. Between consecutive payments to 21 there is exactly one collector payment, by cyclicity of its three doors. The count of three follows from the difference of the marker ordinals. It fixes a count between the two *issuing events at 32*, without a source log or synchronization. The [original outlet test](../../outlet_bounds/README.md) checked the hidden book after the forecast.
