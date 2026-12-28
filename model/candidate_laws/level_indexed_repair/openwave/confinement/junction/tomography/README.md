@@ -18,4 +18,6 @@ For independent physical interpretation, subtract the closed preparation’s vac
 
 The native receipts identify the matrix and test the withdrawal control. To use it for OW-22, supply the independent energy readings on the same flux preparations, test additivity on a held path and calibrate its physical range. The 32-to-5 comparison above distinguishes alternatives that agree on every closed current. [Signed work certificate and Cornell subtraction](../../STATIC_WORK.md)
 
+Four ground-pair readings with the same two sources and the same two sinks can cancel their individual rest energies. The 32-to-5 reference resolves unequal costs at 32 until one link is so expensive that even the shortest route to its own neighbour takes a bypass. All six comparisons have been acquired, including a same-endpoint detour and parked controls. [Four-pair reading and saturation test](same_endpoints/README.md)
+
 From this directory run `python3 -IB read.py` to check the archive and inversion using the standard library. Run `python3 -IB acquire.py` with the candidate's native simulation dependencies to repeat all 480 exposures.
