@@ -10,8 +10,20 @@ import sys
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 from acquire_reports import (
-    A, B, CUT, Settlement, advance_reserved, checkpoint, grants, pay,
-    prepare, reserve, settle, since, transfers_at, tree,
+    A,
+    B,
+    CUT,
+    Settlement,
+    advance_reserved,
+    checkpoint,
+    grants,
+    pay,
+    prepare,
+    reserve,
+    settle,
+    since,
+    transfers_at,
+    tree,
 )
 
 ROOTS = ((A, 15, 30), (B, 30, 15))
@@ -68,15 +80,21 @@ def run():
     rows = {}
     for seed in (1499, 1500, 1501):
         d = CUT / ("nested_sources" if seed == 1501 else "")
-        old = json.loads(gzip.decompress((d / f"books-202-{seed}.json.gz").read_bytes()))
-        cold = Settlement(prepare(202, seed=seed, stock=4, reverse_priority=True)).advance()
+        old = json.loads(
+            gzip.decompress((d / f"books-202-{seed}.json.gz").read_bytes())
+        )
+        cold = Settlement(
+            prepare(202, seed=seed, stock=4, reverse_priority=True)
+        ).advance()
         for m in range(16):
             source = settle(cold, grants(m, old["sourcePairs"], "location"))
-            assert since(source, checkpoint(cold)) == old["modes"]["location"]["runs"][str(m)]["words"]
+            assert (
+                since(source, checkpoint(cold))
+                == old["modes"]["location"]["runs"][str(m)]["words"]
+            )
             rows[f"{seed}/{m}"] = {
-                key: transmit(source, extra) for key, extra in (
-                    ("both", (4, 0)), ("only4", (4,)), ("blank", ())
-                )
+                key: transmit(source, extra)
+                for key, extra in (("both", (4, 0)), ("only4", (4,)), ("blank", ()))
             }
     return rows
 

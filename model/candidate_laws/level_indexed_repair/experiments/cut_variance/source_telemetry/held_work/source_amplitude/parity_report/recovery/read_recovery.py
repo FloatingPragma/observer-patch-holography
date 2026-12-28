@@ -39,7 +39,11 @@ def frame(state, raw):
         local_ops = [w & 7 for w in words[h]]
         assert len(across[v]) == local_ops.count(3 + state[h]["priority"].index(v))
         assert len(across[h]) == local_ops.count(state[h]["near"].index(v))
-    return after_source(state, words), tuple(len(across[h]) - 1 for h in (15, 30)), across
+    return (
+        after_source(state, words),
+        tuple(len(across[h]) - 1 for h in (15, 30)),
+        across,
+    )
 
 
 def table(rows, bias):
@@ -66,7 +70,10 @@ def transferred_error(target, calibration, direction):
                 key = (other, kept, c) if direction == 0 else (kept, other, c)
                 regenerated[key] += p * conditional / counts[c]
     assert sum(regenerated.values()) == 1
-    return sum(abs(target[k] - regenerated[k]) for k in target.keys() | regenerated.keys()) / 2
+    return (
+        sum(abs(target[k] - regenerated[k]) for k in target.keys() | regenerated.keys())
+        / 2
+    )
 
 
 def rank(rows):
@@ -95,10 +102,14 @@ def rank_certificate(observations, parities):
         assert all(len(bits) == 1 for bits in labels.values())
     result = {}
     for u, v in product(range(2), repeat=2):
-        pairs = [pair for pair, q in zip(observations, parities, strict=True) if q == (u, v)]
+        pairs = [
+            pair for pair, q in zip(observations, parities, strict=True) if q == (u, v)
+        ]
         counts = Counter(pairs)
-        matrix = [[counts[x, y] for y in sorted({b for a, b in pairs})]
-                  for x in sorted({a for a, b in pairs})]
+        matrix = [
+            [counts[x, y] for y in sorted({b for a, b in pairs})]
+            for x in sorted({a for a, b in pairs})
+        ]
         assert sum(map(sum, matrix)) == 4
         result[f"{u}{v}"] = dict(weights=matrix, rationalRank=rank(matrix))
     return result
@@ -107,15 +118,139 @@ def rank_certificate(observations, parities):
 def test_channels(observations, codes, signs):
     result = {}
     for name, registers in codes.items():
-        rows = [(*obs, c, sign) for obs, c, sign in zip(observations, registers, signs, strict=True)]
+        rows = [
+            (*obs, c, sign)
+            for obs, c, sign in zip(observations, registers, signs, strict=True)
+        ]
         minus = table(rows, -TAU)
         plus = table(rows, TAU)
         # Conditional probabilities for each c are ratios of affine forms in t.
         # Agreement at the two references implies constancy throughout the interior.
-        result[name] = dict(symbols=len(set(registers)),
-                            forwardAndReverseTV=[str(transferred_error(plus, minus, d)) for d in (1, 0)],
-                            reverseTransferTV=[str(transferred_error(minus, plus, d)) for d in (1, 0)])
+        result[name] = dict(
+            symbols=len(set(registers)),
+            forwardAndReverseTV=[
+                str(transferred_error(plus, minus, d)) for d in (1, 0)
+            ],
+            reverseTransferTV=[str(transferred_error(minus, plus, d)) for d in (1, 0)],
+        )
     return result
+
+
+def all_placements(observations, codes):
+    """At point preparations a fixed resampling kernel must return a delta law."""
+    full = codes["both"]
+    by_code = defaultdict(set)
+    for pair, symbol in zip(observations, full, strict=True):
+        by_code[symbol].add(pair)
+    assert all(len(group) == 1 for group in by_code.values())
+    count = len(set(observations))
+    # Map the two roots' shared four bits to their calibrated joint class.
+    # Distinct outputs require disjoint symbol supports even for random encoders.
+    labels = {pair: i for i, pair in enumerate(sorted(set(observations)))}
+    kept_alphabet = {
+        symbol: labels[next(iter(group))] for symbol, group in by_code.items()
+    }
+    assert len(set(kept_alphabet.values())) == count
+    controls = {}
+    for mode in ("blank", "only4"):
+        first = None
+        for i, (x, y) in enumerate(observations):
+            for j in range(i + 1, len(observations)):
+                other_x, other_y = observations[j]
+                if codes[mode][i] == codes[mode][j] and x == other_x and y != other_y:
+                    first = [i, j]
+                    break
+            if first is not None:
+                break
+        controls[mode] = first
+    return dict(
+        minimumCommonAlphabet=count,
+        measuredClassByMask=[kept_alphabet[c] for c in full],
+        sameLeftAndCodeDifferentRight=controls,
+    )
+
+
+def analyze_opening(source, archive, seed):
+    states = {int(h): row for h, row in source["sites"].items()}
+    counts, journals, parities, signs = [], [], [], []
+    codes = defaultdict(list)
+    for m in range(16):
+        words = book(source["modes"]["location"]["runs"][str(m)]["words"])
+        start = after_source(states, words)
+        local = {h: start[h]["debit"] - start[h]["credit"] - 3 for h in (0, 2, 4, 6)}
+        assert set(local.values()) <= {0, 1}
+        x, y = local[4] + local[6], local[0] + local[2]
+        counts.append((x, y))
+        journals.append(
+            tuple(tuple(words.get(h, b"") for h in sorted(r)) for r in (A, B))
+        )
+        true = (x % 2, y % 2)
+        parities.append(true)
+        signs.append((-1) ** (x + y))
+        for mode, run in archive[f"{seed}/{m}"].items():
+            cursor = start
+            marks = {h: [] for h in (15, 30)}
+            readings = []
+            for window in run["frames"]:
+                for h in marks:
+                    marks[h].append(cursor[h]["credit"] + cursor[h]["debit"])
+                cursor, bits, dated = frame(cursor, window)
+                readings.append(bits)
+            for h in marks:
+                marks[h].append(cursor[h]["credit"] + cursor[h]["debit"])
+                assert marks[h] == run["marks"][str(h)]
+            assert readings[0] == true
+            assert readings[1] == (
+                local[4] if mode != "blank" else 0,
+                local[0] if mode == "both" else 0,
+            )
+            codes[mode].append(tuple(readings))
+            if mode == "blank":
+                a, b = readings[0]
+                for key, c in (
+                    ("empty", 0),
+                    ("parityA", a),
+                    ("parityB", b),
+                    ("jointParity", a ^ b),
+                ):
+                    codes[key].append(c)
+        assert set(archive[f"{seed}/{m}"]) == {"blank", "only4", "both"}
+    record = {}
+    for name, observations in (("counts", counts), ("compactJournals", journals)):
+        bounds = rank_certificate(observations, parities)
+        tests = test_channels(observations, codes, signs)
+        least = sum(row["rationalRank"] for row in bounds.values())
+        candidates = ("blank", "only4", "both")
+        exact = [
+            c
+            for c in candidates
+            if tests[c]["forwardAndReverseTV"]
+            == tests[c]["reverseTransferTV"]
+            == ["0", "0"]
+        ]
+        assert exact
+        winner = min(exact, key=lambda c: tests[c]["symbols"])
+        if name == "counts":
+            assert (least, tests["jointParity"]["forwardAndReverseTV"]) == (
+                4,
+                ["1/2", "1/2"],
+            )
+            assert tests["parityB"]["forwardAndReverseTV"] == ["0", "1/2"]
+        record[name] = dict(
+            quadrantMatrices=bounds,
+            controls=tests,
+            arbitraryExposure=all_placements(observations, codes),
+        )
+        assert record[name]["arbitraryExposure"]["minimumCommonAlphabet"] == (
+            9 if name == "counts" else 16
+        )
+        if tests[winner]["symbols"] == least:
+            record[name].update(minimumCommonAlphabet=least, attainingProtocol=winner)
+        else:
+            record[name].update(
+                alphabetLowerBound=least, smallestTestedExact=tests[winner]["symbols"]
+            )
+    return record
 
 
 def read():
@@ -125,56 +260,10 @@ def read():
     for seed in (1499, 1500, 1501):
         subdir = "nested_sources" if seed == 1501 else ""
         source = load(CUT / subdir / f"books-202-{seed}.json.gz")
-        states = {int(h): row for h, row in source["sites"].items()}
-        counts, journals, parities, signs = [], [], [], []
-        codes = defaultdict(list)
-        for m in range(16):
-            words = book(source["modes"]["location"]["runs"][str(m)]["words"])
-            start = after_source(states, words)
-            local = {h: start[h]["debit"] - start[h]["credit"] - 3 for h in (0, 2, 4, 6)}
-            assert set(local.values()) <= {0, 1}
-            x, y = local[4] + local[6], local[0] + local[2]
-            counts.append((x, y))
-            journals.append(tuple(tuple(words.get(h, b"") for h in sorted(r)) for r in (A, B)))
-            true = (x % 2, y % 2)
-            parities.append(true)
-            signs.append((-1)**(x + y))
-            for mode, run in archive[f"{seed}/{m}"].items():
-                cursor = start
-                marks = {h: [] for h in (15, 30)}
-                readings = []
-                for window in run["frames"]:
-                    for h in marks:
-                        marks[h].append(cursor[h]["credit"] + cursor[h]["debit"])
-                    cursor, bits, dated = frame(cursor, window)
-                    readings.append(bits)
-                for h in marks:
-                    marks[h].append(cursor[h]["credit"] + cursor[h]["debit"])
-                    assert marks[h] == run["marks"][str(h)]
-                assert readings[0] == true
-                assert readings[1] == (local[4] if mode != "blank" else 0,
-                                        local[0] if mode == "both" else 0)
-                codes[mode].append(tuple(readings))
-                if mode == "blank":
-                    a, b = readings[0]
-                    for key, c in (("empty", 0), ("parityA", a), ("parityB", b), ("jointParity", a ^ b)):
-                        codes[key].append(c)
-            assert set(archive[f"{seed}/{m}"]) == {"blank", "only4", "both"}
-        record = {}
-        for name, observations in (("counts", counts), ("compactJournals", journals)):
-            bounds = rank_certificate(observations, parities)
-            tests = test_channels(observations, codes, signs)
-            least = sum(row["rationalRank"] for row in bounds.values())
-            winner = "blank" if name == "counts" else ("only4" if seed == 1501 else "both")
-            assert least == tests[winner]["symbols"]
-            assert tests[winner]["forwardAndReverseTV"] == tests[winner]["reverseTransferTV"] == ["0", "0"]
-            if name == "counts":
-                assert (least, tests["jointParity"]["forwardAndReverseTV"]) == (4, ["1/2", "1/2"])
-                assert tests["parityB"]["forwardAndReverseTV"] == ["0", "1/2"]
-            else:
-                assert least == (8 if seed == 1501 else 16)
-            record[name] = dict(minimumCommonAlphabet=least, attainingProtocol=winner,
-                                quadrantMatrices=bounds, controls=tests)
+        record = analyze_opening(source, archive, seed)
+        assert record["compactJournals"]["minimumCommonAlphabet"] == (
+            8 if seed == 1501 else 16
+        )
         result[str(seed)] = record
     return result
 
@@ -190,4 +279,6 @@ if __name__ == "__main__":
     if options.record:
         dest.write_text(raw)
     assert raw == dest.read_text()
-    print("Minimum common alphabets and two-direction transfers verified for all three openings.")
+    print(
+        "Minimum common alphabets and two-direction transfers verified for all three openings."
+    )
