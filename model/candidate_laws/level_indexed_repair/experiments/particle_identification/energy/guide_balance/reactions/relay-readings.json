@@ -1,0 +1,41 @@
+{
+  "settings": 86,
+  "placements": 3,
+  "forkPairScoresPerPlacement": 258,
+  "affirmativeReads": {
+    "blank": 0,
+    "gates": 24,
+    "rotated": 24
+  },
+  "wrongWithUnchangedDecoderAfterRotation": 48,
+  "enrolledPairsWithAnActualBridgeReceipt": 72,
+  "allBeforeSecondReceiptAt1841": true,
+  "jointAtDownstreamCredit2": 24,
+  "serialAtDownstreamCredits1and2": [
+    24,
+    24
+  ],
+  "jointBeforeFirstReceiptAt1841": 16,
+  "jointIncomparableWithFirstReceiptAt1841": 8,
+  "serialBeforeFirstReceiptAt1841": 48,
+  "shortGuideDonors2027and1835": {
+    "joint": {
+      "payer": 1833,
+      "receiver": 1896,
+      "credit": 2,
+      "ordinal": 1,
+      "payload": 1,
+      "bareAt1896": "03000501",
+      "bareAt1841": "0304"
+    },
+    "1835First": {
+      "payer": 1833,
+      "receiver": 1896,
+      "credit": 2,
+      "ordinal": 1,
+      "payload": 2,
+      "bareAt1896": "03000501",
+      "bareAt1841": "0304"
+    }
+  }
+}

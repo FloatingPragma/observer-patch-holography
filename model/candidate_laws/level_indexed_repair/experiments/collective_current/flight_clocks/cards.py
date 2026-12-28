@@ -106,6 +106,43 @@ def arm_clock_cards():
     ]
 
 
+def guide_recoil_card():
+    guide = HERE.parents[1] / "particle_identification/energy/guide_balance"
+    reactions = guide / "reactions"
+    relay = runpy.run_path(str(reactions / "relay.py"))
+    checked = relay["run"]()
+    assert (
+        json.dumps(checked, indent=2) + "\n"
+        == (reactions / "relay-readings.json").read_text()
+    )
+    runpy.run_path(str(reactions / "check.py"))["run"]()
+    example = checked["shortGuideDonors2027and1835"]
+    joint, serial = example["joint"], example["1835First"]
+    assert joint["bareAt1841"] == serial["bareAt1841"] == "0304"
+    assert (joint["payload"], serial["payload"]) == (1, 2)
+    return card(
+        "Read the guide before inferring mass from the arrivals",
+        "On a separate prepared Level 202 guide, release donors 2027 and 1835 together, then test 1835 first. Fit fixed passive tags at three inlets. Repeat with silent tags and with the tag assignments rotated.",
+        "Observer 1896 reads the tagged guide. Receiver 1841 counts both arrivals.",
+        f"On credit {joint['credit']}, 1896 hears tag {joint['payload']} from {joint['payer']} for joint release or tag {serial['payload']} for serial release. Both events precede 1841’s second receipt.",
+        "1841’s two contacts agree. With distinct calibrated door velocities and additive local guide reactions, momentum balance gives equal mass coefficients. Masses 1, 2 and 4 also fit if impulses are freely assigned across two contacts. The relay measures the bits those assignments would use. An independent recoil measurement remains open.",
+        [
+            (
+                "Joint contrasts flagged on the fixed tagged guide",
+                checked["affirmativeReads"]["gates"],
+            ),
+            (
+                "Contrasts flagged with silent inlet tags",
+                checked["affirmativeReads"]["blank"],
+            ),
+            (
+                "Incorrect scores after rotating tags and keeping the old decoder",
+                checked["wrongWithUnchangedDecoderAfterRotation"],
+            ),
+        ],
+    )
+
+
 def release_cards():
     records = json.loads((HERE / "release_window/held-readings.json").read_bytes())
     grid = json.loads((HERE / "release_window/grid.json").read_bytes())
@@ -465,6 +502,7 @@ def deck():
     frames.extend(release_cards())
     frames.append(detour_card())
     frames.extend(arm_clock_cards())
+    frames.append(guide_recoil_card())
     return dict(
         id="flight-clocks",
         title="Can a station forecast when the moving excess leaves?",

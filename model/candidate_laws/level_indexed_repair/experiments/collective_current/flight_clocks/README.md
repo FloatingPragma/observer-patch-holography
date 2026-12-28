@@ -38,6 +38,8 @@ Observer 2603 tested a different instrument on a bounded Level 202 capture. An o
 
 On a prepared complete Level 202 sphere the same free unit could read both arm clocks and pay a downstream witness. With the same work price, the seven-payment return exposed one clock setting and the thirteen-payment return exposed both. This gives an experimental control for a proposed phase comparison. [Compare the two returns](../../particle_identification/energy/flight/path_phase/return_clocks/README.md)
 
+On the tagged recoil guide a fork reads which gate supplied a payment before the common detector receives its second unit. Its two local clock readings allow a direct comparison of the proposed guide reactions. [Recoil and the tagged relay](../../particle_identification/energy/guide_balance/reactions/README.md)
+
 ## Reproduce
 
 Use the reference law’s Python environment. From this directory run the commands below. The first two reconstruct the forecast and both held preparations from the native rule. The readers check the complete inputs and the published results.

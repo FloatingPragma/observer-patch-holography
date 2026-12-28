@@ -339,6 +339,27 @@
           "value": "1 / 1 / 0"
         }
       ]
+    },
+    {
+      "label": "Read the guide before inferring mass from the arrivals",
+      "substrate": "On a separate prepared Level 202 guide, release donors 2027 and 1835 together, then test 1835 first. Fit fixed passive tags at three inlets. Repeat with silent tags and with the tag assignments rotated.",
+      "observer": "Observer 1896 reads the tagged guide. Receiver 1841 counts both arrivals.",
+      "clock": "On credit 2, 1896 hears tag 1 from 1833 for joint release or tag 2 for serial release. Both events precede 1841’s second receipt.",
+      "reading": "1841’s two contacts agree. With distinct calibrated door velocities and additive local guide reactions, momentum balance gives equal mass coefficients. Masses 1, 2 and 4 also fit if impulses are freely assigned across two contacts. The relay measures the bits those assignments would use. An independent recoil measurement remains open.",
+      "values": [
+        {
+          "label": "Joint contrasts flagged on the fixed tagged guide",
+          "value": "24"
+        },
+        {
+          "label": "Contrasts flagged with silent inlet tags",
+          "value": "0"
+        },
+        {
+          "label": "Incorrect scores after rotating tags and keeping the old decoder",
+          "value": "48"
+        }
+      ]
     }
   ]
 }
