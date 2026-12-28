@@ -11,6 +11,7 @@ JOINT = Path(__file__).parent / "experiments/particle_identification/joint"
 
 @pytest.mark.parametrize("reader", [
     "junction/transport/all_lengths.py",
+    "junction/transport/reach/check.py",
     "junction/transport/handoff/readback.py",
     "rest_transfer/read.py",
 ])
