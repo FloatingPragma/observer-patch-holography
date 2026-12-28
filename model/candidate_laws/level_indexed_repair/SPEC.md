@@ -1,6 +1,6 @@
 # Level-indexed repair v0.1
 
-Two neighbours can agree that one paid the other by comparing their original receipts. A disagreement about which pair of source labels arrived first is different. A station keeps the first account it learned for each pair. A later transmission can teach it another pair or acknowledge a particular account that the neighbours already share. Further payments have a cost. At settlement some accounts can remain unconfirmed.
+Two neighbours can agree that one paid the other by comparing their original receipts. A disagreement about which pair of source labels arrived first is different. A station keeps the first account it learned for each pair. A later transmission can teach it another pair or acknowledge delivery of an offered original. Comparing the retained copies establishes whether the neighbours kept the same original. Further payments have a cost. At settlement some accounts can remain unconfirmed.
 
 ## An exchange between neighbours
 
@@ -36,7 +36,7 @@ Each issue uses a different one of the sender's three doors in that visit. A col
 
 A working issue appends local version \(j+1\) on its author's book without advancing the receipt clock. The payee appends on its own book, increments its credit, and records its reciprocal incoming slot and the same five-bit payload. The compact byte is \(8M+o\), with \(o=0,1,2\) for an issue and \(o=3,4,5\) for receipt slots in the receiver's priority order. Matching both originals identifies a delivered payment. Within each station a later entry follows its earlier entries. A receipt also follows the matching issue. These are causal relations between actual records.
 
-Immediately after a receipt, if the new label union strictly grew to exactly two labels, the receiver seals its own first page for that pair. It then copies still-missing pair pages from the payer. Each page preserves its author and the author's local credit. Every working transfer propagates the most recent known clock mark of each of the two designated readers by taking componentwise maxima. A receiving reader updates its own mark and records the latest delivered mark of its peer. Direct Ada-to-Bea contacts deliver offers. A matching next return can mark an original as acknowledged on Ada's own receipt clock. The stored peer-gateway and acknowledgement fields follow the precise updates in `take`. The reporter also records a comparison at Ada’s credit 200 when available. The supplied three-sector dial has one sector step per receipt and one turn per three credits.
+Immediately after a receipt, if the new label union strictly grew to exactly two labels, the receiver seals its own first page for that pair. It then copies still-missing pair pages from the payer. Each page preserves its author and the author's local credit. Every working transfer propagates the most recent known clock mark of each of the two designated readers by taking componentwise maxima. A receiving reader updates its own mark and records the latest delivered mark of its peer. Direct Ada-to-Bea contacts deliver offers. On Bea’s next direct return, Ada stamps the offered page on her receipt clock if it matches her own retained original. Bea may have kept a different original. The [paired-page control](experiments/cut_variance/echo_clock_marks/README.md) checks both copies. The peer-gateway and acknowledgement fields follow `take`. The reporter also records a comparison at Ada’s credit 200 when available. The supplied three-sector dial has one sector step per receipt and one turn per three credits.
 
 ## Scope of the preparations
 
@@ -47,6 +47,8 @@ The installed twelve-port response in [ports.py](ports.py) supplies twelve skew 
 ## Native API
 
 Run `python3 -m model.candidate_laws.level_indexed_repair --help` at the repository root or `python3 run.py --help` in this directory. Use `--journal ada` or `--journal bea` to read one local history. For an ordinary opening, `--pause-after N --save FILE` and `--resume FILE` preserve and resume a checkpoint. A whole-bank run supports `--reverse-work` to reverse independent work. The `--reverse-priority` control changes receiver order and can change agreed first copies.
+
+The text report prints two counts. The first counts the pair offers that Ada acknowledged. The second checks which of those have the same writer and credit in both readers’ notebooks. The JSON field `witnesses` lists the acknowledged offers. [Standard opening replays](experiments/cut_variance/echo_clock_marks/standard.json)
 
 ```python
 from model.candidate_laws.level_indexed_repair import (
