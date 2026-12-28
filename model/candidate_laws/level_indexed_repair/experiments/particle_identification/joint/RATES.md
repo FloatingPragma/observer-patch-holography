@@ -39,6 +39,8 @@ A control using the two example probes makes the common-beam requirement testabl
 
 The [field-direction proof](Current.lean) and [finite-mixture proof](RateMixture.lean) can each be checked with `lake env lean` from the repository’s `Lean/` directory, passing the path to the respective file.
 
+The [late-choice exposure](weak_weights/late_choice/README.md) realizes common enrollment on one receiver’s clock. Both sources reach the same station before it chooses a setting. A pilot on separate exposures correctly predicts all three excess outputs. Inserting the same pilot during readout moves every marginal count to the next door.
+
 ### What the Level 202 observers have measured
 
 One receiver's work readings on nine pairs of signed sources and probes fail the simplest single-charge product model even on one guide. A separate probe can discriminate two histories of a target at the same station while a donor-free preparation reproduces every detector word. Neither instrument separates chiral components or establishes the proportionality between its readings and a squared neutral-current amplitude. The rate test specifies an observable that would identify the field under its premises. Identifying a photon further requires tying a counted transverse emission and its energy–frequency response to that measured field. [Work controls](../matter/signed/repeated_incidence/matched_probe/neutral_sources/README.md) · [Same target and donor-free comparison](rest_transfer/crossed/README.md)
