@@ -11,6 +11,7 @@ READERS = (
     "charge/read.py",
     "charge/neighbourhood/check.py",
     "charge/circulation/check.py",
+    "charge/circulation/late/check.py",
     "charge/read_turn.py",
     "charge/dates.py",
     "charge/return/returns.py",
@@ -53,6 +54,7 @@ READERS = (
 ACQUISITIONS = (
     "charge/ternary.py",
     "charge/circulation/trial.py",
+    "charge/circulation/late/acquire_echo.py",
     "charge/acquire.py",
     "charge/bystanders.py",
     "charge/turn.py",
