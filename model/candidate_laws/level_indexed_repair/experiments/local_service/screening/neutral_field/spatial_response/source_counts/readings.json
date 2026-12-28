@@ -1,0 +1,39 @@
+{
+  "balancedMissedPairsChecked": 703,
+  "balancedOmissionsChecked": 1176,
+  "equalClosingSides": 88,
+  "fixedDirectedCounts": 38,
+  "missingCounterControl": {
+    "reversed": {
+      "counts": [
+        4,
+        3
+      ],
+      "firstProbeSideAt2": 2,
+      "payee": 7,
+      "recovered": {
+        "1": -1,
+        "2": 3,
+        "7": -1,
+        "13": -1
+      }
+    },
+    "standard": {
+      "counts": [
+        4,
+        3
+      ],
+      "firstProbeSideAt2": 2,
+      "payee": 7,
+      "recovered": {
+        "1": -1,
+        "2": 3,
+        "7": -1,
+        "13": -1
+      }
+    }
+  },
+  "pairedComparisons": 196,
+  "reportingPayees": 32,
+  "unequalClosingSides": 108
+}

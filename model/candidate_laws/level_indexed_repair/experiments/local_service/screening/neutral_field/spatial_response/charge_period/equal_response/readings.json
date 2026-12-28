@@ -1,0 +1,311 @@
+{
+  "trials": {
+    "A": {
+      "site": 28,
+      "selectedParity": 1,
+      "response": "497/2160",
+      "flightLengths": [
+        88,
+        17
+      ],
+      "countFrom2At7": 0,
+      "endCreditAt7": 94,
+      "collected": 1
+    },
+    "B": {
+      "site": 24,
+      "selectedParity": 0,
+      "response": "497/2160",
+      "flightLengths": [
+        76,
+        3,
+        63
+      ],
+      "countFrom2At7": 0,
+      "endCreditAt7": 94,
+      "collected": 1
+    },
+    "C": {
+      "site": 22,
+      "selectedParity": 1,
+      "response": "677/2160",
+      "flightLengths": [
+        52,
+        8,
+        29,
+        69
+      ],
+      "countFrom2At7": 0,
+      "endCreditAt7": 94,
+      "collected": 1
+    },
+    "D": {
+      "site": null,
+      "selectedParity": 0,
+      "response": "0",
+      "flightLengths": [
+        16,
+        20,
+        81
+      ],
+      "countFrom2At7": 0,
+      "endCreditAt7": 93,
+      "collected": 0
+    }
+  },
+  "blindPairs": {
+    "AB": {
+      "firstDifference": {
+        "flight": 1,
+        "payment": 1,
+        "payer": 26,
+        "payees": [
+          17,
+          37
+        ]
+      },
+      "relativeParity": 1,
+      "realResponse": "0"
+    },
+    "AC": {
+      "firstDifference": {
+        "flight": 1,
+        "payment": 9,
+        "payer": 22,
+        "payees": [
+          35,
+          13
+        ]
+      },
+      "relativeParity": 0,
+      "realResponse": "1/12"
+    },
+    "AD": {
+      "firstDifference": {
+        "flight": 1,
+        "payment": 1,
+        "payer": 26,
+        "payees": [
+          17,
+          37
+        ]
+      },
+      "relativeParity": 1,
+      "realResponse": "-497/2160"
+    },
+    "BC": {
+      "firstDifference": {
+        "flight": 1,
+        "payment": 1,
+        "payer": 26,
+        "payees": [
+          37,
+          17
+        ]
+      },
+      "relativeParity": 1,
+      "realResponse": "1/12"
+    },
+    "BD": {
+      "firstDifference": {
+        "flight": 1,
+        "payment": 9,
+        "payer": 8,
+        "payees": [
+          5,
+          7
+        ]
+      },
+      "relativeParity": 0,
+      "realResponse": "-497/2160"
+    },
+    "CD": {
+      "firstDifference": {
+        "flight": 1,
+        "payment": 1,
+        "payer": 26,
+        "payees": [
+          17,
+          37
+        ]
+      },
+      "relativeParity": 1,
+      "realResponse": "-677/2160"
+    }
+  },
+  "calibration": {
+    "equalScalarOppositeSelectedParity": [
+      [
+        4,
+        10
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        9,
+        17
+      ],
+      [
+        9,
+        19
+      ],
+      [
+        16,
+        18
+      ],
+      [
+        20,
+        22
+      ],
+      [
+        24,
+        28
+      ]
+    ],
+    "primitiveMultiplier": 6480,
+    "primitiveCoefficients": [
+      1960,
+      3440,
+      5492,
+      1852,
+      2414,
+      2014,
+      1798,
+      3278,
+      2311,
+      1901,
+      2414,
+      2014,
+      1798,
+      3278,
+      2311,
+      1901,
+      1771,
+      1901,
+      1771,
+      1901,
+      2031,
+      1641,
+      2031,
+      1641,
+      1491,
+      1641,
+      1518,
+      1398,
+      1491,
+      1641,
+      1518,
+      1398,
+      1094,
+      1174,
+      1094,
+      1174,
+      932,
+      1012
+    ],
+    "factorBitOddSites": [
+      8,
+      9,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      28,
+      29
+    ],
+    "nonzeroFactorBasisMask": 15,
+    "references": [
+      22,
+      28,
+      26,
+      30
+    ],
+    "referenceValues": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "anchoredCalibrations": 64,
+    "equalTwoGrantAllAnchoredOpposite": {
+      "first": [
+        5,
+        27
+      ],
+      "second": [
+        16,
+        29
+      ],
+      "commonScaledResponse": 3412
+    },
+    "compatibleWitnessPayers": [
+      0,
+      10,
+      11,
+      32,
+      33
+    ],
+    "primitiveBitMaskByWitness": {
+      "0": 21,
+      "1": 42,
+      "2": 15,
+      "3": 15,
+      "4": 51,
+      "5": 51,
+      "6": 204,
+      "7": 204,
+      "8": 819,
+      "9": 819,
+      "10": 60,
+      "11": 60,
+      "12": 195,
+      "13": 195,
+      "14": 972,
+      "15": 972,
+      "16": 768,
+      "17": 768,
+      "18": 1008,
+      "19": 1008,
+      "20": 1008,
+      "21": 1008,
+      "22": 768,
+      "23": 768,
+      "24": 972,
+      "25": 972,
+      "26": 195,
+      "27": 195,
+      "28": 819,
+      "29": 819,
+      "30": 204,
+      "31": 204,
+      "32": 60,
+      "33": 60,
+      "34": 51,
+      "35": 51,
+      "36": 15,
+      "37": 15
+    }
+  }
+}

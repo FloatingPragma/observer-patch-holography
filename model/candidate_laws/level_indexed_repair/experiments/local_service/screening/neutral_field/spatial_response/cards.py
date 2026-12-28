@@ -35,10 +35,19 @@ def replay():
     narrow = trials["3"]["1"]["firstProbeDifference"]
     assert narrow["flight"] == narrow["payment"] == 1
     assert pure["firstProbeDifference"] is None
+    period = json.loads((HERE / "charge_period/readings.json").read_text())
+    forecasts = json.loads((HERE / "charge_period/differences.json").read_text())
+    blank, funded = [next(k for k, v in period["trials"].items() if v["dose"] == d)
+                     for d in (0, 2160)]
+    earlier, later = sorted([blank, funded])
+    lift = forecasts[earlier + later]
+    assert lift["mod2160"] == 0 and abs(lift["integer"]) == 2160
+    receipt = period["trials"][funded]["receiptsAt7From2"]
+    assert receipt - period["trials"][blank]["receiptsAt7From2"] == 497
     return dict(
         id="spatial-response", title="Can the same mean contact scale give different responses?",
-        rows=["OW-20", "OW-23"],
-        preparation="Two complete Level 0 openings and both receipt priorities. Each pattern is prepared on two copies by funding its positive or negative sites with positive grants. The frames show opening 6264 with standard priority.",
+        rows=["OW-01", "OW-20", "OW-23"],
+        preparation="Two complete Level 0 openings and both receipt priorities. Each pattern is prepared on two copies by funding its positive or negative sites with positive grants. The scale frames show opening 6264 with standard priority. The funding test uses a fresh opening, 6266.",
         scope="The measured scale refers to differences between neighbouring stations. A physical momentum transfer, the electric current it probes and an onset for a running coupling still need independent calibration.",
         frames=[
             frame("Count receipts at two unfunded witnesses",
@@ -66,6 +75,15 @@ def replay():
                   ("Dose one · first payees", " / ".join(map(str, narrow["payees"]))),
                   ("Dose 60 · working stations covered", 38),
                   ("Dose 60 · earlier contrast at 7", contrasts[2])),
+            frame("Recover a hidden source dose with one witness [OW-01]",
+                  "On five copies of a cleared bank, fund station 28 and release fresh probes from 26 after clearance.",
+                  "The 38 stations report their first paid sides. Observer 7 also counts receipts from 2 during the source window.",
+                  f"On the blank, 7 stays at credit {period['openingCreditAt7']}. After 2,160 grants, its credit reaches {period['trials'][funded]['finalCreditAt7']}.",
+                  "The future directions alone recur after 2,160 grants. Adding one bystander’s receipt count recovers the exact difference on all ten pairs. This measures grants at the known donor. Sharp electric charge on isolated products remains open.",
+                  ("Hidden doses tested", "0, 1, 2,159, 2,160 and 2,161"),
+                  ("Extra receipts from 2 on the period pair", receipt),
+                  ("Difference from late probes alone, modulo 2,160", lift["mod2160"]),
+                  ("Difference after pooling the witness count", abs(lift["integer"]))) | {"evidence": "charge_period/PHASE.md"},
         ],
     )
 
