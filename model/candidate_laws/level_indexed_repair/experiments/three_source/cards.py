@@ -144,6 +144,27 @@ def cards(read, books, diag, held):
             ("Compatible station · second release", ", ".join(second_source["candidatesAtObservedCounts"])),
         )
     )
+    mixtures = json.loads((patch / "mixture" / "readings.json").read_text())
+    imitation = mixtures["mixtureReports"][0]
+    required_at_seven = next(
+        bound["minimumWithAnyHands"]
+        for bound in mixtures["target"]["7"]["bounds"]
+        if bound["sites"] == [7] and "grantBudget" not in bound
+    )
+    frames.append(
+        frame(
+            "Allow several stations to fund the same release",
+            "Keep both gates and their original opening. Fund stations 7 and 18 together. Repeat with their service order reversed.",
+            "Observers 0 and 5",
+            "In both orders their clocks close at " + " and ".join(map(str, imitation["endCredits"])),
+            "The mixed release reproduces the counts previously recorded with funding only at 3. Each gate can distinguish this preparation by the payer on its first receipt. For the other count pair the contact bounds require funding at 7 even with arbitrarily many donors.",
+            ("Grants at 7 and 18", [mixtures["mixtureFunding"][str(s)] for s in (7, 18)]),
+            ("Same two counts as the release at 3", imitation["counts"]),
+            ("First payers at gates 0 and 5 · single source", imitation["originalFirstPayers"]),
+            ("First payers · mixed sources", imitation["mixtureFirstPayers"]),
+            ("Minimum units funded at 7 for the other pair", required_at_seven),
+        )
+    )
     return dict(
         id="three-source",
         title="Can one observer forecast four released units?",

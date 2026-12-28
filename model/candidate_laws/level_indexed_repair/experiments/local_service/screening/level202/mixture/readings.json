@@ -1,0 +1,333 @@
+{
+  "forwarding": 6424,
+  "ratioOrder": [
+    7,
+    3,
+    18
+  ],
+  "minimumRatioSite": 14,
+  "target": {
+    "3": {
+      "counts": [
+        9545,
+        1848
+      ],
+      "singleEligibleAtPair": {
+        "3": [
+          16349,
+          16416
+        ]
+      },
+      "singleEligibleOverRectangle": {
+        "3": [
+          16316,
+          16451
+        ]
+      },
+      "rectangle": [
+        [
+          9526,
+          9565
+        ],
+        [
+          1832,
+          1866
+        ]
+      ],
+      "pooledFunding": {
+        "outletDoors": 430,
+        "distinctOutletPayers": 326,
+        "positiveOutletPayers": 322,
+        "outletDebits": 4991,
+        "waitingReceipts": [
+          9545,
+          1848
+        ],
+        "total": 16384
+      },
+      "bounds": [
+        {
+          "weights": [
+            "1",
+            "-2581727/500000"
+          ],
+          "sites": [
+            7
+          ],
+          "observedScore": "183563/62500",
+          "anyHandsUpperError": "43415211812881159722901267/576460748008456192000000",
+          "calibratedHandsUpperError": "1460799752976219571748501267/36893487872541196288000000",
+          "minimumWithAnyHands": 0,
+          "minimumWithCalibratedHands": 0
+        },
+        {
+          "weights": [
+            "1",
+            "-938487/250000"
+          ],
+          "sites": [
+            3,
+            7
+          ],
+          "observedScore": "81490753/31250",
+          "anyHandsUpperError": "135411580092982406940560611/2635249133752942592000000",
+          "calibratedHandsUpperError": "124111703259627174639298019/4611685984067649536000000",
+          "minimumWithAnyHands": 14872,
+          "minimumWithCalibratedHands": 15014
+        },
+        {
+          "weights": [
+            "1",
+            "4/5"
+          ],
+          "sites": [
+            3
+          ],
+          "observedScore": "55117/5",
+          "anyHandsUpperError": "5774543012995887173851/184467439362705981440",
+          "calibratedHandsUpperError": "10740611510592645223469/737869757450823925760",
+          "minimumWithAnyHands": 7778,
+          "minimumWithCalibratedHands": 12186,
+          "grantBudget": 16384,
+          "minimumTotalIfGroupAbsent": 16429
+        }
+      ]
+    },
+    "7": {
+      "counts": [
+        9530,
+        1788
+      ],
+      "singleEligibleAtPair": {
+        "7": [
+          16348,
+          16415
+        ]
+      },
+      "singleEligibleOverRectangle": {
+        "7": [
+          16317,
+          16451
+        ]
+      },
+      "rectangle": [
+        [
+          9512,
+          9551
+        ],
+        [
+          1772,
+          1806
+        ]
+      ],
+      "pooledFunding": {
+        "outletDoors": 430,
+        "distinctOutletPayers": 326,
+        "positiveOutletPayers": 319,
+        "outletDebits": 5066,
+        "waitingReceipts": [
+          9530,
+          1788
+        ],
+        "total": 16384
+      },
+      "bounds": [
+        {
+          "weights": [
+            "1",
+            "-2581727/500000"
+          ],
+          "sites": [
+            7
+          ],
+          "observedScore": "37218031/125000",
+          "anyHandsUpperError": "43415211812881159722901267/576460748008456192000000",
+          "calibratedHandsUpperError": "1460799752976219571748501267/36893487872541196288000000",
+          "minimumWithAnyHands": 12355,
+          "minimumWithCalibratedHands": 14338
+        },
+        {
+          "weights": [
+            "1",
+            "-938487/250000"
+          ],
+          "sites": [
+            3,
+            7
+          ],
+          "observedScore": "176121311/62500",
+          "anyHandsUpperError": "135411580092982406940560611/2635249133752942592000000",
+          "calibratedHandsUpperError": "124111703259627174639298019/4611685984067649536000000",
+          "minimumWithAnyHands": 16095,
+          "minimumWithCalibratedHands": 16237
+        },
+        {
+          "weights": [
+            "1",
+            "4/5"
+          ],
+          "sites": [
+            3
+          ],
+          "observedScore": "54802/5",
+          "anyHandsUpperError": "5774543012995887173851/184467439362705981440",
+          "calibratedHandsUpperError": "10740611510592645223469/737869757450823925760",
+          "minimumWithAnyHands": 0,
+          "minimumWithCalibratedHands": 0,
+          "grantBudget": 16384,
+          "minimumTotalIfGroupAbsent": 16335
+        }
+      ]
+    }
+  },
+  "mixtureFunding": {
+    "7": 15182,
+    "18": 1848
+  },
+  "mixtureReports": [
+    {
+      "pooledFunding": {
+        "outletDoors": 430,
+        "distinctOutletPayers": 326,
+        "positiveOutletPayers": 321,
+        "outletDebits": 5637,
+        "waitingReceipts": [
+          9545,
+          1848
+        ],
+        "total": 17030
+      },
+      "originalFirstPayers": [
+        3,
+        12
+      ],
+      "mixtureFirstPayers": [
+        7,
+        14
+      ],
+      "order": [
+        7,
+        18
+      ],
+      "counts": [
+        9545,
+        1848
+      ],
+      "endCredits": [
+        11501,
+        3784
+      ],
+      "firstDifferentGateEntry": [
+        1,
+        1
+      ],
+      "incomingBySlot": [
+        [
+          9242,
+          0,
+          303
+        ],
+        [
+          1534,
+          314,
+          0
+        ]
+      ],
+      "outlet": 5637
+    },
+    {
+      "pooledFunding": {
+        "outletDoors": 430,
+        "distinctOutletPayers": 326,
+        "positiveOutletPayers": 321,
+        "outletDebits": 5637,
+        "waitingReceipts": [
+          9545,
+          1848
+        ],
+        "total": 17030
+      },
+      "originalFirstPayers": [
+        3,
+        12
+      ],
+      "mixtureFirstPayers": [
+        7,
+        14
+      ],
+      "order": [
+        18,
+        7
+      ],
+      "counts": [
+        9545,
+        1848
+      ],
+      "endCredits": [
+        11501,
+        3784
+      ],
+      "firstDifferentGateEntry": [
+        1,
+        1
+      ],
+      "incomingBySlot": [
+        [
+          9242,
+          0,
+          303
+        ],
+        [
+          1534,
+          314,
+          0
+        ]
+      ],
+      "outlet": 5637
+    }
+  ],
+  "passiveObserver19": {
+    "sole3": {
+      "payers": [
+        34,
+        8,
+        6
+      ],
+      "counts": [
+        3093,
+        5838,
+        2536
+      ],
+      "receipts": 11467,
+      "endCredit": 13411
+    },
+    "blank": {
+      "payers": [
+        34,
+        8,
+        6
+      ],
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "receipts": 0,
+      "endCredit": 1944
+    },
+    "mixture": {
+      "payers": [
+        34,
+        8,
+        6
+      ],
+      "counts": [
+        746,
+        561,
+        1324
+      ],
+      "receipts": 2631,
+      "endCredit": 4575
+    }
+  }
+}

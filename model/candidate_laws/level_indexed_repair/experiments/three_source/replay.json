@@ -189,6 +189,35 @@
           "value": "7"
         }
       ]
+    },
+    {
+      "label": "Allow several stations to fund the same release",
+      "substrate": "Keep both gates and their original opening. Fund stations 7 and 18 together. Repeat with their service order reversed.",
+      "observer": "Observers 0 and 5",
+      "clock": "In both orders their clocks close at 11501 and 3784",
+      "reading": "The mixed release reproduces the counts previously recorded with funding only at 3. Each gate can distinguish this preparation by the payer on its first receipt. For the other count pair the contact bounds require funding at 7 even with arbitrarily many donors.",
+      "values": [
+        {
+          "label": "Grants at 7 and 18",
+          "value": "[15182, 1848]"
+        },
+        {
+          "label": "Same two counts as the release at 3",
+          "value": "[9545, 1848]"
+        },
+        {
+          "label": "First payers at gates 0 and 5 · single source",
+          "value": "[3, 12]"
+        },
+        {
+          "label": "First payers · mixed sources",
+          "value": "[7, 14]"
+        },
+        {
+          "label": "Minimum units funded at 7 for the other pair",
+          "value": "12355"
+        }
+      ]
     }
   ]
 }

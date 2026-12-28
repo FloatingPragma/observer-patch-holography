@@ -1,0 +1,7 @@
+# Which funding locations are necessary if several sources can pay?
+
+Reuse the 6,426 measured working-site contacts and the same two waiting gates, 0 and 5. Only gate count increments enter the inverse. Independently solve the two killed Dirichlet problems directly on the forwarding sites and certify the resulting rounded functions against the positive barrier. Recheck every eligible one-source positive integer dose. Order sites by the first harmonic share divided by the second, with both enclosures carried through the comparison.
+
+For a nonnegative mixture, use the linear score at 0 minus a fixed multiple of the count at 5. The total finite three-door remainder applies once to the whole exposure. Use the runner-up face to bound funding at 7 and the next face to bound funding at 3 and 7 together. With the total budget known, also test the sum with coefficient 4/5 on gate 5 against every source other than 3. Test the registered count pairs without using the true donor label in the calculation. Funding directly at a gate is outside this experiment.
+
+The 3 reading lies between the 7 and 18 ratios. Solve for an approximate mixture of those two *other* sources; search integer doses on the calibrated opening with native three-door walks. Reacquire an exact hit with actual payments paired at the gates. Test both funding orders. The mixture is fitted to this inverse question. Payer-resolved records, total work and a known one-source preparation are separate measurements.
