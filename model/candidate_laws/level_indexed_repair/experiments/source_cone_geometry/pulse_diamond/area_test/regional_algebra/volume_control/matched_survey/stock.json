@@ -1,0 +1,1057 @@
+{
+  "anonymousSource": {
+    "10": {
+      "menus": {
+        "4": {
+          "completions": [
+            1,
+            3
+          ],
+          "entropyGain": {
+            "exponential": "27/16",
+            "multiplier": 4
+          },
+          "equalAnswerStockSlack": {
+            "exponential": "4/3",
+            "multiplier": 2
+          },
+          "equalAnswerWeights": [
+            "1/2",
+            "1/2"
+          ],
+          "exposure": [
+            "1/4",
+            "3/4"
+          ],
+          "reference": [
+            "1/4",
+            "3/4"
+          ],
+          "sets": [
+            [
+              0
+            ],
+            [
+              1,
+              2,
+              4
+            ]
+          ],
+          "slack": {
+            "exponential": "1",
+            "multiplier": 4
+          },
+          "totalJoint": 4
+        },
+        "8": {
+          "completions": [
+            1,
+            7
+          ],
+          "entropyGain": {
+            "exponential": "823543/65536",
+            "multiplier": 8
+          },
+          "equalAnswerStockSlack": {
+            "exponential": "16/7",
+            "multiplier": 2
+          },
+          "equalAnswerWeights": [
+            "1/2",
+            "1/2"
+          ],
+          "exposure": [
+            "1/8",
+            "7/8"
+          ],
+          "reference": [
+            "1/8",
+            "7/8"
+          ],
+          "sets": [
+            [
+              0
+            ],
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          ],
+          "slack": {
+            "exponential": "1",
+            "multiplier": 8
+          },
+          "totalJoint": 8
+        }
+      },
+      "privateWords": {
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1,
+          0,
+          0
+        ],
+        "2": [
+          0,
+          1,
+          0
+        ],
+        "3": [
+          1,
+          1,
+          0
+        ],
+        "4": [
+          0,
+          0,
+          1
+        ],
+        "5": [
+          1,
+          0,
+          1
+        ],
+        "6": [
+          0,
+          1,
+          1
+        ],
+        "7": [
+          1,
+          1,
+          1
+        ]
+      },
+      "receipts": [
+        [
+          99,
+          3890,
+          1944
+        ],
+        [
+          1112,
+          4110,
+          2054
+        ],
+        [
+          1112,
+          4114,
+          2056
+        ]
+      ],
+      "shorterOutside": {
+        "completions": [
+          1,
+          4
+        ],
+        "exposure": [
+          "1/8",
+          "7/8"
+        ],
+        "reference": [
+          "1/5",
+          "4/5"
+        ],
+        "sets": [
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        ],
+        "slack": {
+          "exponential": "321696484375/274877906944",
+          "multiplier": 8
+        },
+        "totalJoint": 5
+      }
+    },
+    "11": {
+      "menus": {
+        "4": {
+          "completions": [
+            1,
+            3
+          ],
+          "entropyGain": {
+            "exponential": "27/16",
+            "multiplier": 4
+          },
+          "equalAnswerStockSlack": {
+            "exponential": "4/3",
+            "multiplier": 2
+          },
+          "equalAnswerWeights": [
+            "1/2",
+            "1/2"
+          ],
+          "exposure": [
+            "1/4",
+            "3/4"
+          ],
+          "reference": [
+            "1/4",
+            "3/4"
+          ],
+          "sets": [
+            [
+              0
+            ],
+            [
+              1,
+              2,
+              4
+            ]
+          ],
+          "slack": {
+            "exponential": "1",
+            "multiplier": 4
+          },
+          "totalJoint": 4
+        },
+        "8": {
+          "completions": [
+            1,
+            7
+          ],
+          "entropyGain": {
+            "exponential": "823543/65536",
+            "multiplier": 8
+          },
+          "equalAnswerStockSlack": {
+            "exponential": "16/7",
+            "multiplier": 2
+          },
+          "equalAnswerWeights": [
+            "1/2",
+            "1/2"
+          ],
+          "exposure": [
+            "1/8",
+            "7/8"
+          ],
+          "reference": [
+            "1/8",
+            "7/8"
+          ],
+          "sets": [
+            [
+              0
+            ],
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          ],
+          "slack": {
+            "exponential": "1",
+            "multiplier": 8
+          },
+          "totalJoint": 8
+        }
+      },
+      "privateWords": {
+        "0": [
+          0,
+          0,
+          0
+        ],
+        "1": [
+          1,
+          0,
+          0
+        ],
+        "2": [
+          0,
+          1,
+          0
+        ],
+        "3": [
+          1,
+          1,
+          0
+        ],
+        "4": [
+          0,
+          0,
+          1
+        ],
+        "5": [
+          1,
+          0,
+          1
+        ],
+        "6": [
+          0,
+          1,
+          1
+        ],
+        "7": [
+          1,
+          1,
+          1
+        ]
+      },
+      "receipts": [
+        [
+          99,
+          3890,
+          1944
+        ],
+        [
+          1112,
+          4110,
+          2054
+        ],
+        [
+          1112,
+          4114,
+          2056
+        ]
+      ],
+      "shorterOutside": {
+        "completions": [
+          1,
+          4
+        ],
+        "exposure": [
+          "1/8",
+          "7/8"
+        ],
+        "reference": [
+          "1/5",
+          "4/5"
+        ],
+        "sets": [
+          [
+            0
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        ],
+        "slack": {
+          "exponential": "321696484375/274877906944",
+          "multiplier": 8
+        },
+        "totalJoint": 5
+      }
+    }
+  },
+  "fullAtParityBias": {
+    "completions": [
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "exposure": [
+      "1/4",
+      "1/16",
+      "3/16",
+      "1/16",
+      "3/16",
+      "3/16",
+      "1/16"
+    ],
+    "reference": [
+      "1/4",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8"
+    ],
+    "sets": [
+      [
+        2,
+        3
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ],
+      [
+        10
+      ],
+      [
+        11
+      ],
+      [
+        14
+      ],
+      [
+        15
+      ]
+    ],
+    "slack": {
+      "exponential": "19683/4096",
+      "multiplier": 16
+    },
+    "totalJoint": 8
+  },
+  "fullAtUniform": {
+    "completions": [
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "exposure": [
+      "1/4",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8"
+    ],
+    "reference": [
+      "1/4",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8",
+      "1/8"
+    ],
+    "sets": [
+      [
+        2,
+        3
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ],
+      [
+        10
+      ],
+      [
+        11
+      ],
+      [
+        14
+      ],
+      [
+        15
+      ]
+    ],
+    "slack": {
+      "exponential": "1",
+      "multiplier": 8
+    },
+    "totalJoint": 8
+  },
+  "funding": {
+    "2": [
+      {
+        "finalCredit": 1915,
+        "initialCredit": 1913,
+        "issues": 3,
+        "netIssue": 1,
+        "observer": 0,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1931,
+        "initialCredit": 1928,
+        "issues": 3,
+        "netIssue": 0,
+        "observer": 3,
+        "receipts": 3
+      },
+      {
+        "finalCredit": 1934,
+        "initialCredit": 1932,
+        "issues": 2,
+        "netIssue": 0,
+        "observer": 2,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1931,
+        "initialCredit": 1930,
+        "issues": 2,
+        "netIssue": 1,
+        "observer": 9,
+        "receipts": 1
+      },
+      {
+        "finalCredit": 1897,
+        "initialCredit": 1893,
+        "issues": 5,
+        "netIssue": 1,
+        "observer": 4,
+        "receipts": 4
+      },
+      {
+        "finalCredit": 1910,
+        "initialCredit": 1906,
+        "issues": 4,
+        "netIssue": 0,
+        "observer": 13,
+        "receipts": 4
+      },
+      {
+        "finalCredit": 1913,
+        "initialCredit": 1910,
+        "issues": 4,
+        "netIssue": 1,
+        "observer": 6,
+        "receipts": 3
+      },
+      {
+        "finalCredit": 1919,
+        "initialCredit": 1915,
+        "issues": 4,
+        "netIssue": 0,
+        "observer": 1,
+        "receipts": 4
+      }
+    ],
+    "3": [
+      {
+        "finalCredit": 1915,
+        "initialCredit": 1913,
+        "issues": 2,
+        "netIssue": 0,
+        "observer": 0,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1930,
+        "initialCredit": 1928,
+        "issues": 3,
+        "netIssue": 1,
+        "observer": 3,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1934,
+        "initialCredit": 1932,
+        "issues": 2,
+        "netIssue": 0,
+        "observer": 2,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1931,
+        "initialCredit": 1930,
+        "issues": 2,
+        "netIssue": 1,
+        "observer": 9,
+        "receipts": 1
+      },
+      {
+        "finalCredit": 1897,
+        "initialCredit": 1893,
+        "issues": 5,
+        "netIssue": 1,
+        "observer": 4,
+        "receipts": 4
+      },
+      {
+        "finalCredit": 1910,
+        "initialCredit": 1906,
+        "issues": 4,
+        "netIssue": 0,
+        "observer": 13,
+        "receipts": 4
+      },
+      {
+        "finalCredit": 1913,
+        "initialCredit": 1910,
+        "issues": 4,
+        "netIssue": 1,
+        "observer": 6,
+        "receipts": 3
+      },
+      {
+        "finalCredit": 1919,
+        "initialCredit": 1915,
+        "issues": 4,
+        "netIssue": 0,
+        "observer": 1,
+        "receipts": 4
+      }
+    ],
+    "6": [
+      {
+        "finalCredit": 1915,
+        "initialCredit": 1913,
+        "issues": 3,
+        "netIssue": 1,
+        "observer": 0,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1931,
+        "initialCredit": 1928,
+        "issues": 3,
+        "netIssue": 0,
+        "observer": 3,
+        "receipts": 3
+      },
+      {
+        "finalCredit": 1933,
+        "initialCredit": 1932,
+        "issues": 1,
+        "netIssue": 0,
+        "observer": 2,
+        "receipts": 1
+      },
+      {
+        "finalCredit": 1931,
+        "initialCredit": 1930,
+        "issues": 2,
+        "netIssue": 1,
+        "observer": 9,
+        "receipts": 1
+      },
+      {
+        "finalCredit": 1895,
+        "initialCredit": 1893,
+        "issues": 2,
+        "netIssue": 0,
+        "observer": 4,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1909,
+        "initialCredit": 1906,
+        "issues": 4,
+        "netIssue": 1,
+        "observer": 13,
+        "receipts": 3
+      },
+      {
+        "finalCredit": 1913,
+        "initialCredit": 1910,
+        "issues": 4,
+        "netIssue": 1,
+        "observer": 6,
+        "receipts": 3
+      },
+      {
+        "finalCredit": 1917,
+        "initialCredit": 1915,
+        "issues": 2,
+        "netIssue": 0,
+        "observer": 1,
+        "receipts": 2
+      }
+    ],
+    "7": [
+      {
+        "finalCredit": 1915,
+        "initialCredit": 1913,
+        "issues": 2,
+        "netIssue": 0,
+        "observer": 0,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1930,
+        "initialCredit": 1928,
+        "issues": 3,
+        "netIssue": 1,
+        "observer": 3,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1933,
+        "initialCredit": 1932,
+        "issues": 1,
+        "netIssue": 0,
+        "observer": 2,
+        "receipts": 1
+      },
+      {
+        "finalCredit": 1931,
+        "initialCredit": 1930,
+        "issues": 2,
+        "netIssue": 1,
+        "observer": 9,
+        "receipts": 1
+      },
+      {
+        "finalCredit": 1895,
+        "initialCredit": 1893,
+        "issues": 2,
+        "netIssue": 0,
+        "observer": 4,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1909,
+        "initialCredit": 1906,
+        "issues": 4,
+        "netIssue": 1,
+        "observer": 13,
+        "receipts": 3
+      },
+      {
+        "finalCredit": 1913,
+        "initialCredit": 1910,
+        "issues": 4,
+        "netIssue": 1,
+        "observer": 6,
+        "receipts": 3
+      },
+      {
+        "finalCredit": 1917,
+        "initialCredit": 1915,
+        "issues": 2,
+        "netIssue": 0,
+        "observer": 1,
+        "receipts": 2
+      }
+    ],
+    "10": [
+      {
+        "finalCredit": 1915,
+        "initialCredit": 1913,
+        "issues": 3,
+        "netIssue": 1,
+        "observer": 0,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1931,
+        "initialCredit": 1928,
+        "issues": 3,
+        "netIssue": 0,
+        "observer": 3,
+        "receipts": 3
+      },
+      {
+        "finalCredit": 1934,
+        "initialCredit": 1932,
+        "issues": 2,
+        "netIssue": 0,
+        "observer": 2,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1931,
+        "initialCredit": 1930,
+        "issues": 2,
+        "netIssue": 1,
+        "observer": 9,
+        "receipts": 1
+      },
+      {
+        "finalCredit": 1897,
+        "initialCredit": 1893,
+        "issues": 5,
+        "netIssue": 1,
+        "observer": 4,
+        "receipts": 4
+      },
+      {
+        "finalCredit": 1910,
+        "initialCredit": 1906,
+        "issues": 4,
+        "netIssue": 0,
+        "observer": 13,
+        "receipts": 4
+      },
+      {
+        "finalCredit": 1914,
+        "initialCredit": 1910,
+        "issues": 4,
+        "netIssue": 0,
+        "observer": 6,
+        "receipts": 4
+      },
+      {
+        "finalCredit": 1919,
+        "initialCredit": 1915,
+        "issues": 5,
+        "netIssue": 1,
+        "observer": 1,
+        "receipts": 4
+      }
+    ],
+    "11": [
+      {
+        "finalCredit": 1915,
+        "initialCredit": 1913,
+        "issues": 2,
+        "netIssue": 0,
+        "observer": 0,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1930,
+        "initialCredit": 1928,
+        "issues": 3,
+        "netIssue": 1,
+        "observer": 3,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1934,
+        "initialCredit": 1932,
+        "issues": 2,
+        "netIssue": 0,
+        "observer": 2,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1931,
+        "initialCredit": 1930,
+        "issues": 2,
+        "netIssue": 1,
+        "observer": 9,
+        "receipts": 1
+      },
+      {
+        "finalCredit": 1897,
+        "initialCredit": 1893,
+        "issues": 5,
+        "netIssue": 1,
+        "observer": 4,
+        "receipts": 4
+      },
+      {
+        "finalCredit": 1910,
+        "initialCredit": 1906,
+        "issues": 4,
+        "netIssue": 0,
+        "observer": 13,
+        "receipts": 4
+      },
+      {
+        "finalCredit": 1914,
+        "initialCredit": 1910,
+        "issues": 4,
+        "netIssue": 0,
+        "observer": 6,
+        "receipts": 4
+      },
+      {
+        "finalCredit": 1919,
+        "initialCredit": 1915,
+        "issues": 5,
+        "netIssue": 1,
+        "observer": 1,
+        "receipts": 4
+      }
+    ],
+    "14": [
+      {
+        "finalCredit": 1915,
+        "initialCredit": 1913,
+        "issues": 3,
+        "netIssue": 1,
+        "observer": 0,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1931,
+        "initialCredit": 1928,
+        "issues": 3,
+        "netIssue": 0,
+        "observer": 3,
+        "receipts": 3
+      },
+      {
+        "finalCredit": 1934,
+        "initialCredit": 1932,
+        "issues": 2,
+        "netIssue": 0,
+        "observer": 2,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1931,
+        "initialCredit": 1930,
+        "issues": 2,
+        "netIssue": 1,
+        "observer": 9,
+        "receipts": 1
+      },
+      {
+        "finalCredit": 1897,
+        "initialCredit": 1893,
+        "issues": 4,
+        "netIssue": 0,
+        "observer": 4,
+        "receipts": 4
+      },
+      {
+        "finalCredit": 1909,
+        "initialCredit": 1906,
+        "issues": 4,
+        "netIssue": 1,
+        "observer": 13,
+        "receipts": 3
+      },
+      {
+        "finalCredit": 1914,
+        "initialCredit": 1910,
+        "issues": 4,
+        "netIssue": 0,
+        "observer": 6,
+        "receipts": 4
+      },
+      {
+        "finalCredit": 1919,
+        "initialCredit": 1915,
+        "issues": 5,
+        "netIssue": 1,
+        "observer": 1,
+        "receipts": 4
+      }
+    ],
+    "15": [
+      {
+        "finalCredit": 1915,
+        "initialCredit": 1913,
+        "issues": 2,
+        "netIssue": 0,
+        "observer": 0,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1930,
+        "initialCredit": 1928,
+        "issues": 3,
+        "netIssue": 1,
+        "observer": 3,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1934,
+        "initialCredit": 1932,
+        "issues": 2,
+        "netIssue": 0,
+        "observer": 2,
+        "receipts": 2
+      },
+      {
+        "finalCredit": 1931,
+        "initialCredit": 1930,
+        "issues": 2,
+        "netIssue": 1,
+        "observer": 9,
+        "receipts": 1
+      },
+      {
+        "finalCredit": 1897,
+        "initialCredit": 1893,
+        "issues": 4,
+        "netIssue": 0,
+        "observer": 4,
+        "receipts": 4
+      },
+      {
+        "finalCredit": 1909,
+        "initialCredit": 1906,
+        "issues": 4,
+        "netIssue": 1,
+        "observer": 13,
+        "receipts": 3
+      },
+      {
+        "finalCredit": 1914,
+        "initialCredit": 1910,
+        "issues": 4,
+        "netIssue": 0,
+        "observer": 6,
+        "receipts": 4
+      },
+      {
+        "finalCredit": 1919,
+        "initialCredit": 1915,
+        "issues": 5,
+        "netIssue": 1,
+        "observer": 1,
+        "receipts": 4
+      }
+    ]
+  },
+  "memberSetAtParityBias": {
+    "completions": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "exposure": [
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4"
+    ],
+    "reference": [
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4"
+    ],
+    "sets": [
+      [
+        2,
+        3
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "slack": {
+      "exponential": "1",
+      "multiplier": 4
+    },
+    "totalJoint": 8
+  }
+}

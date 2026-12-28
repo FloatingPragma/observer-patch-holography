@@ -43,3 +43,5 @@ An exploratory check uses all eight settings at the [original exposure](../READM
 The [Lean lemmas](VolumeBracket.lean) check compensation, the bound from the two chord inequalities, the exceptional ticket and the sign test for the [other pulse region](../../volume_matching/paid_cut/matched_emission/bundle/README.md). They do not derive entropy identification, stationarity or an admissible volume constraint. The [fixed-volume results](../../../../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/FixedVolumeRulers.lean) do not authorize replacing a fixed volume in each realization by a fixed mean. The next measurement is a spatial volume comparison independent of membership on these same four settings, followed by an independent transverse reading. No gravity strength or galactic excess follows yet.
 
 Run `python3 -I -S -B compensate.py` here. [Reader](compensate.py)
+
+The [branchwise survey and finite stock](matched_survey/README.md) test volume matching for each source pair and compute the actual stock slack at the supplied odds.

@@ -1,0 +1,1554 @@
+{
+  "10/312/444": {
+    "replyIssue": {
+      "credit": 2049,
+      "doorOrReceiveSlot": 1,
+      "entry": 4102,
+      "home": 444,
+      "stage": 1,
+      "ticket": [
+        444,
+        1,
+        685
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 2037,
+      "doorOrReceiveSlot": 2,
+      "entry": 4077,
+      "home": 312,
+      "stage": 0,
+      "ticket": [
+        312,
+        2,
+        680
+      ]
+    },
+    "requestReceipt": {
+      "credit": 2049,
+      "doorOrReceiveSlot": 1,
+      "entry": 4101,
+      "home": 444,
+      "stage": 1,
+      "ticket": [
+        511,
+        1,
+        675
+      ]
+    },
+    "returnReceipt": {
+      "credit": 2039,
+      "doorOrReceiveSlot": 0,
+      "entry": 4081,
+      "home": 312,
+      "stage": 1,
+      "ticket": [
+        371,
+        0,
+        689
+      ]
+    }
+  },
+  "10/312/564": {
+    "replyIssue": {
+      "credit": 1989,
+      "doorOrReceiveSlot": 1,
+      "entry": 3981,
+      "home": 564,
+      "stage": 0,
+      "ticket": [
+        564,
+        1,
+        664
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 2037,
+      "doorOrReceiveSlot": 2,
+      "entry": 4077,
+      "home": 312,
+      "stage": 0,
+      "ticket": [
+        312,
+        2,
+        680
+      ]
+    },
+    "requestReceipt": {
+      "credit": 1989,
+      "doorOrReceiveSlot": 1,
+      "entry": 3980,
+      "home": 564,
+      "stage": 0,
+      "ticket": [
+        493,
+        2,
+        675
+      ]
+    },
+    "returnReceipt": {
+      "credit": 2039,
+      "doorOrReceiveSlot": 0,
+      "entry": 4081,
+      "home": 312,
+      "stage": 1,
+      "ticket": [
+        371,
+        0,
+        689
+      ]
+    }
+  },
+  "10/312/724": {
+    "replyIssue": {
+      "credit": 1940,
+      "doorOrReceiveSlot": 1,
+      "entry": 3884,
+      "home": 724,
+      "stage": 1,
+      "ticket": [
+        724,
+        1,
+        648
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 2037,
+      "doorOrReceiveSlot": 2,
+      "entry": 4077,
+      "home": 312,
+      "stage": 0,
+      "ticket": [
+        312,
+        2,
+        680
+      ]
+    },
+    "requestReceipt": {
+      "credit": 1940,
+      "doorOrReceiveSlot": 2,
+      "entry": 3883,
+      "home": 724,
+      "stage": 1,
+      "ticket": [
+        641,
+        1,
+        634
+      ]
+    },
+    "returnReceipt": {
+      "credit": 2042,
+      "doorOrReceiveSlot": 0,
+      "entry": 4087,
+      "home": 312,
+      "stage": 1,
+      "ticket": [
+        371,
+        0,
+        690
+      ]
+    }
+  },
+  "10/312/together": {
+    "444": [
+      4081,
+      2039,
+      [
+        371,
+        0,
+        689
+      ],
+      13
+    ],
+    "564": [
+      4081,
+      2039,
+      [
+        371,
+        0,
+        689
+      ],
+      13
+    ],
+    "724": [
+      4087,
+      2042,
+      [
+        371,
+        0,
+        690
+      ],
+      29
+    ]
+  },
+  "10/444/312": {
+    "replyIssue": {
+      "credit": 2039,
+      "doorOrReceiveSlot": 2,
+      "entry": 4082,
+      "home": 312,
+      "stage": 1,
+      "ticket": [
+        312,
+        2,
+        681
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 2048,
+      "doorOrReceiveSlot": 2,
+      "entry": 4099,
+      "home": 444,
+      "stage": 0,
+      "ticket": [
+        444,
+        2,
+        684
+      ]
+    },
+    "requestReceipt": {
+      "credit": 2039,
+      "doorOrReceiveSlot": 0,
+      "entry": 4081,
+      "home": 312,
+      "stage": 1,
+      "ticket": [
+        371,
+        0,
+        689
+      ]
+    },
+    "returnReceipt": {
+      "credit": 2052,
+      "doorOrReceiveSlot": 1,
+      "entry": 4107,
+      "home": 444,
+      "stage": 1,
+      "ticket": [
+        511,
+        1,
+        676
+      ]
+    }
+  },
+  "10/444/564": {
+    "replyIssue": {
+      "credit": 1988,
+      "doorOrReceiveSlot": 0,
+      "entry": 3979,
+      "home": 564,
+      "stage": 0,
+      "ticket": [
+        564,
+        0,
+        664
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 2048,
+      "doorOrReceiveSlot": 2,
+      "entry": 4099,
+      "home": 444,
+      "stage": 0,
+      "ticket": [
+        444,
+        2,
+        684
+      ]
+    },
+    "requestReceipt": {
+      "credit": 1988,
+      "doorOrReceiveSlot": 0,
+      "entry": 3978,
+      "home": 564,
+      "stage": 0,
+      "ticket": [
+        643,
+        0,
+        662
+      ]
+    },
+    "returnReceipt": {
+      "credit": 2052,
+      "doorOrReceiveSlot": 1,
+      "entry": 4107,
+      "home": 444,
+      "stage": 1,
+      "ticket": [
+        511,
+        1,
+        676
+      ]
+    }
+  },
+  "10/444/724": {
+    "replyIssue": {
+      "credit": 1938,
+      "doorOrReceiveSlot": 1,
+      "entry": 3879,
+      "home": 724,
+      "stage": 0,
+      "ticket": [
+        724,
+        1,
+        647
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 2048,
+      "doorOrReceiveSlot": 2,
+      "entry": 4099,
+      "home": 444,
+      "stage": 0,
+      "ticket": [
+        444,
+        2,
+        684
+      ]
+    },
+    "requestReceipt": {
+      "credit": 1938,
+      "doorOrReceiveSlot": 0,
+      "entry": 3878,
+      "home": 724,
+      "stage": 0,
+      "ticket": [
+        813,
+        1,
+        643
+      ]
+    },
+    "returnReceipt": {
+      "credit": 2053,
+      "doorOrReceiveSlot": 0,
+      "entry": 4109,
+      "home": 444,
+      "stage": 1,
+      "ticket": [
+        515,
+        1,
+        693
+      ]
+    }
+  },
+  "10/444/together": {
+    "312": [
+      4107,
+      2052,
+      [
+        511,
+        1,
+        676
+      ],
+      11
+    ],
+    "564": [
+      4107,
+      2052,
+      [
+        511,
+        1,
+        676
+      ],
+      11
+    ],
+    "724": [
+      4109,
+      2053,
+      [
+        515,
+        1,
+        693
+      ],
+      27
+    ]
+  },
+  "10/564/312": {
+    "replyIssue": {
+      "credit": 2039,
+      "doorOrReceiveSlot": 2,
+      "entry": 4082,
+      "home": 312,
+      "stage": 1,
+      "ticket": [
+        312,
+        2,
+        681
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 1987,
+      "doorOrReceiveSlot": 2,
+      "entry": 3977,
+      "home": 564,
+      "stage": 0,
+      "ticket": [
+        564,
+        2,
+        664
+      ]
+    },
+    "requestReceipt": {
+      "credit": 2039,
+      "doorOrReceiveSlot": 0,
+      "entry": 4081,
+      "home": 312,
+      "stage": 1,
+      "ticket": [
+        371,
+        0,
+        689
+      ]
+    },
+    "returnReceipt": {
+      "credit": 1990,
+      "doorOrReceiveSlot": 0,
+      "entry": 3982,
+      "home": 564,
+      "stage": 1,
+      "ticket": [
+        643,
+        0,
+        663
+      ]
+    }
+  },
+  "10/564/444": {
+    "replyIssue": {
+      "credit": 2052,
+      "doorOrReceiveSlot": 1,
+      "entry": 4108,
+      "home": 444,
+      "stage": 1,
+      "ticket": [
+        444,
+        1,
+        686
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 1987,
+      "doorOrReceiveSlot": 2,
+      "entry": 3977,
+      "home": 564,
+      "stage": 0,
+      "ticket": [
+        564,
+        2,
+        664
+      ]
+    },
+    "requestReceipt": {
+      "credit": 2052,
+      "doorOrReceiveSlot": 1,
+      "entry": 4107,
+      "home": 444,
+      "stage": 1,
+      "ticket": [
+        511,
+        1,
+        676
+      ]
+    },
+    "returnReceipt": {
+      "credit": 1990,
+      "doorOrReceiveSlot": 0,
+      "entry": 3982,
+      "home": 564,
+      "stage": 1,
+      "ticket": [
+        643,
+        0,
+        663
+      ]
+    }
+  },
+  "10/564/724": {
+    "replyIssue": {
+      "credit": 1938,
+      "doorOrReceiveSlot": 1,
+      "entry": 3879,
+      "home": 724,
+      "stage": 0,
+      "ticket": [
+        724,
+        1,
+        647
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 1987,
+      "doorOrReceiveSlot": 2,
+      "entry": 3977,
+      "home": 564,
+      "stage": 0,
+      "ticket": [
+        564,
+        2,
+        664
+      ]
+    },
+    "requestReceipt": {
+      "credit": 1938,
+      "doorOrReceiveSlot": 0,
+      "entry": 3878,
+      "home": 724,
+      "stage": 0,
+      "ticket": [
+        813,
+        1,
+        643
+      ]
+    },
+    "returnReceipt": {
+      "credit": 1990,
+      "doorOrReceiveSlot": 0,
+      "entry": 3982,
+      "home": 564,
+      "stage": 1,
+      "ticket": [
+        643,
+        0,
+        663
+      ]
+    }
+  },
+  "10/564/together": {
+    "312": [
+      3982,
+      1990,
+      [
+        643,
+        0,
+        663
+      ],
+      23
+    ],
+    "444": [
+      3982,
+      1990,
+      [
+        643,
+        0,
+        663
+      ],
+      23
+    ],
+    "724": [
+      3982,
+      1990,
+      [
+        643,
+        0,
+        663
+      ],
+      23
+    ]
+  },
+  "10/724/312": {
+    "replyIssue": {
+      "credit": 2039,
+      "doorOrReceiveSlot": 2,
+      "entry": 4082,
+      "home": 312,
+      "stage": 1,
+      "ticket": [
+        312,
+        2,
+        681
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 1936,
+      "doorOrReceiveSlot": 2,
+      "entry": 3875,
+      "home": 724,
+      "stage": 0,
+      "ticket": [
+        724,
+        2,
+        647
+      ]
+    },
+    "requestReceipt": {
+      "credit": 2039,
+      "doorOrReceiveSlot": 0,
+      "entry": 4081,
+      "home": 312,
+      "stage": 1,
+      "ticket": [
+        371,
+        0,
+        689
+      ]
+    },
+    "returnReceipt": {
+      "credit": 1941,
+      "doorOrReceiveSlot": 0,
+      "entry": 3885,
+      "home": 724,
+      "stage": 1,
+      "ticket": [
+        813,
+        1,
+        644
+      ]
+    }
+  },
+  "10/724/444": {
+    "replyIssue": {
+      "credit": 2052,
+      "doorOrReceiveSlot": 1,
+      "entry": 4108,
+      "home": 444,
+      "stage": 1,
+      "ticket": [
+        444,
+        1,
+        686
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 1936,
+      "doorOrReceiveSlot": 2,
+      "entry": 3875,
+      "home": 724,
+      "stage": 0,
+      "ticket": [
+        724,
+        2,
+        647
+      ]
+    },
+    "requestReceipt": {
+      "credit": 2052,
+      "doorOrReceiveSlot": 1,
+      "entry": 4107,
+      "home": 444,
+      "stage": 1,
+      "ticket": [
+        511,
+        1,
+        676
+      ]
+    },
+    "returnReceipt": {
+      "credit": 1941,
+      "doorOrReceiveSlot": 0,
+      "entry": 3885,
+      "home": 724,
+      "stage": 1,
+      "ticket": [
+        813,
+        1,
+        644
+      ]
+    }
+  },
+  "10/724/564": {
+    "replyIssue": {
+      "credit": 1987,
+      "doorOrReceiveSlot": 2,
+      "entry": 3977,
+      "home": 564,
+      "stage": 0,
+      "ticket": [
+        564,
+        2,
+        664
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 1936,
+      "doorOrReceiveSlot": 2,
+      "entry": 3875,
+      "home": 724,
+      "stage": 0,
+      "ticket": [
+        724,
+        2,
+        647
+      ]
+    },
+    "requestReceipt": {
+      "credit": 1987,
+      "doorOrReceiveSlot": 2,
+      "entry": 3976,
+      "home": 564,
+      "stage": 0,
+      "ticket": [
+        491,
+        2,
+        652
+      ]
+    },
+    "returnReceipt": {
+      "credit": 1938,
+      "doorOrReceiveSlot": 0,
+      "entry": 3878,
+      "home": 724,
+      "stage": 0,
+      "ticket": [
+        813,
+        1,
+        643
+      ]
+    }
+  },
+  "10/724/together": {
+    "312": [
+      3885,
+      1941,
+      [
+        813,
+        1,
+        644
+      ],
+      15
+    ],
+    "444": [
+      3885,
+      1941,
+      [
+        813,
+        1,
+        644
+      ],
+      15
+    ],
+    "564": [
+      3878,
+      1938,
+      [
+        813,
+        1,
+        643
+      ],
+      9
+    ]
+  },
+  "11/312/444": {
+    "replyIssue": {
+      "credit": 2049,
+      "doorOrReceiveSlot": 1,
+      "entry": 4102,
+      "home": 444,
+      "stage": 1,
+      "ticket": [
+        444,
+        1,
+        685
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 2037,
+      "doorOrReceiveSlot": 2,
+      "entry": 4077,
+      "home": 312,
+      "stage": 0,
+      "ticket": [
+        312,
+        2,
+        680
+      ]
+    },
+    "requestReceipt": {
+      "credit": 2049,
+      "doorOrReceiveSlot": 1,
+      "entry": 4101,
+      "home": 444,
+      "stage": 1,
+      "ticket": [
+        511,
+        1,
+        675
+      ]
+    },
+    "returnReceipt": {
+      "credit": 2039,
+      "doorOrReceiveSlot": 0,
+      "entry": 4081,
+      "home": 312,
+      "stage": 1,
+      "ticket": [
+        371,
+        0,
+        689
+      ]
+    }
+  },
+  "11/312/564": {
+    "replyIssue": {
+      "credit": 1989,
+      "doorOrReceiveSlot": 1,
+      "entry": 3981,
+      "home": 564,
+      "stage": 0,
+      "ticket": [
+        564,
+        1,
+        664
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 2037,
+      "doorOrReceiveSlot": 2,
+      "entry": 4077,
+      "home": 312,
+      "stage": 0,
+      "ticket": [
+        312,
+        2,
+        680
+      ]
+    },
+    "requestReceipt": {
+      "credit": 1989,
+      "doorOrReceiveSlot": 1,
+      "entry": 3980,
+      "home": 564,
+      "stage": 0,
+      "ticket": [
+        493,
+        2,
+        675
+      ]
+    },
+    "returnReceipt": {
+      "credit": 2039,
+      "doorOrReceiveSlot": 0,
+      "entry": 4081,
+      "home": 312,
+      "stage": 1,
+      "ticket": [
+        371,
+        0,
+        689
+      ]
+    }
+  },
+  "11/312/724": {
+    "replyIssue": {
+      "credit": 1940,
+      "doorOrReceiveSlot": 1,
+      "entry": 3884,
+      "home": 724,
+      "stage": 1,
+      "ticket": [
+        724,
+        1,
+        648
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 2037,
+      "doorOrReceiveSlot": 2,
+      "entry": 4077,
+      "home": 312,
+      "stage": 0,
+      "ticket": [
+        312,
+        2,
+        680
+      ]
+    },
+    "requestReceipt": {
+      "credit": 1940,
+      "doorOrReceiveSlot": 2,
+      "entry": 3883,
+      "home": 724,
+      "stage": 1,
+      "ticket": [
+        641,
+        1,
+        634
+      ]
+    },
+    "returnReceipt": {
+      "credit": 2042,
+      "doorOrReceiveSlot": 0,
+      "entry": 4087,
+      "home": 312,
+      "stage": 1,
+      "ticket": [
+        371,
+        0,
+        690
+      ]
+    }
+  },
+  "11/312/together": {
+    "444": [
+      4081,
+      2039,
+      [
+        371,
+        0,
+        689
+      ],
+      13
+    ],
+    "564": [
+      4081,
+      2039,
+      [
+        371,
+        0,
+        689
+      ],
+      13
+    ],
+    "724": [
+      4087,
+      2042,
+      [
+        371,
+        0,
+        690
+      ],
+      29
+    ]
+  },
+  "11/444/312": {
+    "replyIssue": {
+      "credit": 2039,
+      "doorOrReceiveSlot": 2,
+      "entry": 4082,
+      "home": 312,
+      "stage": 1,
+      "ticket": [
+        312,
+        2,
+        681
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 2048,
+      "doorOrReceiveSlot": 2,
+      "entry": 4099,
+      "home": 444,
+      "stage": 0,
+      "ticket": [
+        444,
+        2,
+        684
+      ]
+    },
+    "requestReceipt": {
+      "credit": 2039,
+      "doorOrReceiveSlot": 0,
+      "entry": 4081,
+      "home": 312,
+      "stage": 1,
+      "ticket": [
+        371,
+        0,
+        689
+      ]
+    },
+    "returnReceipt": {
+      "credit": 2052,
+      "doorOrReceiveSlot": 1,
+      "entry": 4107,
+      "home": 444,
+      "stage": 1,
+      "ticket": [
+        511,
+        1,
+        676
+      ]
+    }
+  },
+  "11/444/564": {
+    "replyIssue": {
+      "credit": 1988,
+      "doorOrReceiveSlot": 0,
+      "entry": 3979,
+      "home": 564,
+      "stage": 0,
+      "ticket": [
+        564,
+        0,
+        664
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 2048,
+      "doorOrReceiveSlot": 2,
+      "entry": 4099,
+      "home": 444,
+      "stage": 0,
+      "ticket": [
+        444,
+        2,
+        684
+      ]
+    },
+    "requestReceipt": {
+      "credit": 1988,
+      "doorOrReceiveSlot": 0,
+      "entry": 3978,
+      "home": 564,
+      "stage": 0,
+      "ticket": [
+        643,
+        0,
+        662
+      ]
+    },
+    "returnReceipt": {
+      "credit": 2052,
+      "doorOrReceiveSlot": 1,
+      "entry": 4107,
+      "home": 444,
+      "stage": 1,
+      "ticket": [
+        511,
+        1,
+        676
+      ]
+    }
+  },
+  "11/444/724": {
+    "replyIssue": {
+      "credit": 1938,
+      "doorOrReceiveSlot": 1,
+      "entry": 3879,
+      "home": 724,
+      "stage": 0,
+      "ticket": [
+        724,
+        1,
+        647
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 2048,
+      "doorOrReceiveSlot": 2,
+      "entry": 4099,
+      "home": 444,
+      "stage": 0,
+      "ticket": [
+        444,
+        2,
+        684
+      ]
+    },
+    "requestReceipt": {
+      "credit": 1938,
+      "doorOrReceiveSlot": 0,
+      "entry": 3878,
+      "home": 724,
+      "stage": 0,
+      "ticket": [
+        813,
+        1,
+        643
+      ]
+    },
+    "returnReceipt": {
+      "credit": 2053,
+      "doorOrReceiveSlot": 0,
+      "entry": 4109,
+      "home": 444,
+      "stage": 1,
+      "ticket": [
+        515,
+        1,
+        693
+      ]
+    }
+  },
+  "11/444/together": {
+    "312": [
+      4107,
+      2052,
+      [
+        511,
+        1,
+        676
+      ],
+      11
+    ],
+    "564": [
+      4107,
+      2052,
+      [
+        511,
+        1,
+        676
+      ],
+      11
+    ],
+    "724": [
+      4109,
+      2053,
+      [
+        515,
+        1,
+        693
+      ],
+      27
+    ]
+  },
+  "11/564/312": {
+    "replyIssue": {
+      "credit": 2039,
+      "doorOrReceiveSlot": 2,
+      "entry": 4082,
+      "home": 312,
+      "stage": 1,
+      "ticket": [
+        312,
+        2,
+        681
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 1987,
+      "doorOrReceiveSlot": 2,
+      "entry": 3977,
+      "home": 564,
+      "stage": 0,
+      "ticket": [
+        564,
+        2,
+        664
+      ]
+    },
+    "requestReceipt": {
+      "credit": 2039,
+      "doorOrReceiveSlot": 0,
+      "entry": 4081,
+      "home": 312,
+      "stage": 1,
+      "ticket": [
+        371,
+        0,
+        689
+      ]
+    },
+    "returnReceipt": {
+      "credit": 1990,
+      "doorOrReceiveSlot": 0,
+      "entry": 3982,
+      "home": 564,
+      "stage": 1,
+      "ticket": [
+        643,
+        0,
+        663
+      ]
+    }
+  },
+  "11/564/444": {
+    "replyIssue": {
+      "credit": 2052,
+      "doorOrReceiveSlot": 1,
+      "entry": 4108,
+      "home": 444,
+      "stage": 1,
+      "ticket": [
+        444,
+        1,
+        686
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 1987,
+      "doorOrReceiveSlot": 2,
+      "entry": 3977,
+      "home": 564,
+      "stage": 0,
+      "ticket": [
+        564,
+        2,
+        664
+      ]
+    },
+    "requestReceipt": {
+      "credit": 2052,
+      "doorOrReceiveSlot": 1,
+      "entry": 4107,
+      "home": 444,
+      "stage": 1,
+      "ticket": [
+        511,
+        1,
+        676
+      ]
+    },
+    "returnReceipt": {
+      "credit": 1990,
+      "doorOrReceiveSlot": 0,
+      "entry": 3982,
+      "home": 564,
+      "stage": 1,
+      "ticket": [
+        643,
+        0,
+        663
+      ]
+    }
+  },
+  "11/564/724": {
+    "replyIssue": {
+      "credit": 1938,
+      "doorOrReceiveSlot": 1,
+      "entry": 3879,
+      "home": 724,
+      "stage": 0,
+      "ticket": [
+        724,
+        1,
+        647
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 1987,
+      "doorOrReceiveSlot": 2,
+      "entry": 3977,
+      "home": 564,
+      "stage": 0,
+      "ticket": [
+        564,
+        2,
+        664
+      ]
+    },
+    "requestReceipt": {
+      "credit": 1938,
+      "doorOrReceiveSlot": 0,
+      "entry": 3878,
+      "home": 724,
+      "stage": 0,
+      "ticket": [
+        813,
+        1,
+        643
+      ]
+    },
+    "returnReceipt": {
+      "credit": 1990,
+      "doorOrReceiveSlot": 0,
+      "entry": 3982,
+      "home": 564,
+      "stage": 1,
+      "ticket": [
+        643,
+        0,
+        663
+      ]
+    }
+  },
+  "11/564/together": {
+    "312": [
+      3982,
+      1990,
+      [
+        643,
+        0,
+        663
+      ],
+      23
+    ],
+    "444": [
+      3982,
+      1990,
+      [
+        643,
+        0,
+        663
+      ],
+      23
+    ],
+    "724": [
+      3982,
+      1990,
+      [
+        643,
+        0,
+        663
+      ],
+      23
+    ]
+  },
+  "11/724/312": {
+    "replyIssue": {
+      "credit": 2039,
+      "doorOrReceiveSlot": 2,
+      "entry": 4082,
+      "home": 312,
+      "stage": 1,
+      "ticket": [
+        312,
+        2,
+        681
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 1936,
+      "doorOrReceiveSlot": 2,
+      "entry": 3875,
+      "home": 724,
+      "stage": 0,
+      "ticket": [
+        724,
+        2,
+        647
+      ]
+    },
+    "requestReceipt": {
+      "credit": 2039,
+      "doorOrReceiveSlot": 0,
+      "entry": 4081,
+      "home": 312,
+      "stage": 1,
+      "ticket": [
+        371,
+        0,
+        689
+      ]
+    },
+    "returnReceipt": {
+      "credit": 1941,
+      "doorOrReceiveSlot": 0,
+      "entry": 3885,
+      "home": 724,
+      "stage": 1,
+      "ticket": [
+        813,
+        1,
+        644
+      ]
+    }
+  },
+  "11/724/444": {
+    "replyIssue": {
+      "credit": 2052,
+      "doorOrReceiveSlot": 1,
+      "entry": 4108,
+      "home": 444,
+      "stage": 1,
+      "ticket": [
+        444,
+        1,
+        686
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 1936,
+      "doorOrReceiveSlot": 2,
+      "entry": 3875,
+      "home": 724,
+      "stage": 0,
+      "ticket": [
+        724,
+        2,
+        647
+      ]
+    },
+    "requestReceipt": {
+      "credit": 2052,
+      "doorOrReceiveSlot": 1,
+      "entry": 4107,
+      "home": 444,
+      "stage": 1,
+      "ticket": [
+        511,
+        1,
+        676
+      ]
+    },
+    "returnReceipt": {
+      "credit": 1941,
+      "doorOrReceiveSlot": 0,
+      "entry": 3885,
+      "home": 724,
+      "stage": 1,
+      "ticket": [
+        813,
+        1,
+        644
+      ]
+    }
+  },
+  "11/724/564": {
+    "replyIssue": {
+      "credit": 1987,
+      "doorOrReceiveSlot": 2,
+      "entry": 3977,
+      "home": 564,
+      "stage": 0,
+      "ticket": [
+        564,
+        2,
+        664
+      ]
+    },
+    "replyWait": [
+      1,
+      0
+    ],
+    "requestIssue": {
+      "credit": 1936,
+      "doorOrReceiveSlot": 2,
+      "entry": 3875,
+      "home": 724,
+      "stage": 0,
+      "ticket": [
+        724,
+        2,
+        647
+      ]
+    },
+    "requestReceipt": {
+      "credit": 1987,
+      "doorOrReceiveSlot": 2,
+      "entry": 3976,
+      "home": 564,
+      "stage": 0,
+      "ticket": [
+        491,
+        2,
+        652
+      ]
+    },
+    "returnReceipt": {
+      "credit": 1938,
+      "doorOrReceiveSlot": 0,
+      "entry": 3878,
+      "home": 724,
+      "stage": 0,
+      "ticket": [
+        813,
+        1,
+        643
+      ]
+    }
+  },
+  "11/724/together": {
+    "312": [
+      3885,
+      1941,
+      [
+        813,
+        1,
+        644
+      ],
+      15
+    ],
+    "444": [
+      3885,
+      1941,
+      [
+        813,
+        1,
+        644
+      ],
+      15
+    ],
+    "564": [
+      3878,
+      1938,
+      [
+        813,
+        1,
+        643
+      ],
+      9
+    ]
+  }
+}
