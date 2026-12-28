@@ -1,6 +1,6 @@
 # How many source sites do three independently releasable deposits establish? [OW-13]
 
-**One site can supply all three deposits.** On a Level 202 opening, three different source sites made one admission each. A rival put all three admissions at observer 1841. On the unmarked opening the three traps and their three task witnesses recorded identical paid tickets under either preparation. Every one of the eight choices of which relays could pay a trap also gave the same result. Two observers could establish that three distinct sites were funded on the original *marked* opening, provided they independently knew the funding menu and budget. [Plan](PLAN.md) · [Native books](books.json.gz) · [Checked readings](readings.json)
+**One site can supply all three deposits. Observers can nevertheless certify when exactly three sites supplied them.** On a Level 202 opening, three different source sites made one admission each. A rival put all three admissions at observer 1841. The three traps and their three task witnesses recorded identical unmarked tickets. Every choice of which relays could pay a trap also agreed. On the original marked opening the complete terminal books and **one outside observer's price for a task** establish that exactly three of the seven eligible sites were funded, even with no upper limit imposed on the number of admissions. [Plan](PLAN.md) · [Native books](books.json.gz) · [Funding test](budget-readings.json)
 
 ## 2a · Which preparations could the six observers distinguish?
 
@@ -21,6 +21,22 @@ The receipts establish three spendable deposits and put a lower bound of three o
 On the original opening, 328 can create an identifiable record when the two enrolled marks first meet. Ask **332 and 1890** whether their books contain that record authored at **328's first receipt**. The reader reconstructs its creation and copying from the native tickets. With ordinary intake, four of the 120 preparations gave 332's report and four gave 1890's. Only the three outer inlets funded together gave both. With the other intake priority, thirteen and eleven gave the individual reports. Three preparations gave both. Each funded three different sites. The mark is an existing source-provenance control and no marking was added to represent flavour.
 
 The budget matters. In a held trial we funded only 335, increasing the dose from four to twelve. At twelve, both witnesses received the same authentic record, on both priorities. **332 read nine incoming payments on its own clock**, compared with one for the three-inlet reference. The pair of author reports diagnoses three funding sites on the bounded menu; the extra local count distinguishes this higher-dose rival. [Independent reader](read.py)
+
+## 330 can remove the assumed budget
+
+Retain the complete six marked terminal payment books and their tested original. The seven eligible funding sites are occupied at the opening. They each refused an unfunded task and bought the next with one grant. They continue to hold at least one unit since every ordinary payment requires two. After complete free clearance they therefore each hold exactly one again. The same local prices independently checked this on every matching preparation. Summing their stock balances gives
+
+$$
+\text{admissions}+\text{inward payments}=\text{outward payments}.
+$$
+
+The only outward contacts of the seven are at the three relays and the three outer inlets. Each relay paid its trap exactly once. Each outer inlet has a door to one of the observed witnesses. That witness received no such payment. Consequently the inlet completed no three-door turn and used its other outside door at most once. There were **at most six outward payments**. Any return from outside can only decrease the number of admissions consistent with those books. This proves the search bound from what the observers recorded.
+
+There are 1,716 multisets of zero through six admissions at these sites. Each was released as one batch and allowed to clear on each intake priority. Of these, eight matched all the terminal readings on ordinary priority. All eight funded three distinct sites. On the other priority **23** matched, including one two-site preparation (one grant at 335 and three at 1841), eighteen three-site preparations and four four-site preparations. Larger doses are excluded by the bound.
+
+On independently prepared copies, **330 refused a task after one grant and bought it after a second** in the three-outer-inlet reference. The two-site rival bought the task with the first grant. So did all four four-site rivals. The reference price at 330 leaves four compatible preparations on ordinary priority and eight on the other. **Every one funded exactly three different sites.** Their total doses can still be three, four or five.
+
+The other two outside observers, 1850 and 1806, can make the same comparison. All three outside sites started empty. After an incoming payment they cannot lose their last unit under the native rule. All three reporting a two-grant first-task price therefore excludes every outward payment along their bypasses. Then at most three units were funded. The three deposits in originally vacant traps require at least three because all seven original residents remain and the rest of the opening was vacant. This determines the total dose as well. These implications cover this seven-site, single-batch grammar and both tested intake priorities. [All 3,432 releases and first-task receipts](budget-books.json.gz) · [Independent audit](budget.py)
 
 ## 2b · Can observers selectively hold and release the same three deposits?
 

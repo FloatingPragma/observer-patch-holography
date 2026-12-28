@@ -208,6 +208,11 @@ def analyze():
 
 
 def replay(result):
+    budget = runpy.run_path(str(HERE / "budget.py"))["verify"]()
+    assert (
+        json.dumps(budget, indent=2) + "\n"
+        == (HERE / "budget-readings.json").read_text()
+    )
     normal, other = (result["panel"][key] for key in ("0/1", "1/1"))
     plain = result["panel"]["0/0"]["full"]
 
@@ -276,6 +281,25 @@ def replay(result):
                         "332 receipts, reference / held rival",
                         f"1 / {normal['higherCredits'][1]}",
                     ),
+                ],
+            ),
+            frame(
+                "Let an outside observer price the first task",
+                "Keep the six terminal books. At 330 attempt its ordinary first task, then add one grant at a time until it pays.",
+                "Observer 330, the three traps and their three task witnesses",
+                "The witnesses exclude a third payment by any outer inlet. At most six admissions can match those books after clearance.",
+                "On the other intake priority the terminal books permit two, three or four funded sites. Adding 330's two-grant price leaves exactly three on both priorities even without an assumed dose.",
+                [
+                    ("Programs covered per priority", budget["0"]["covered"]),
+                    (
+                        "Matching six books, ordinary / other",
+                        f"{budget['0']['matching']} / {budget['1']['matching']}",
+                    ),
+                    (
+                        "Still matching 330, ordinary / other",
+                        f"{budget['0']['quiet330']} / {budget['1']['quiet330']}",
+                    ),
+                    ("Distinct funded sites in every survivor", "3"),
                 ],
             ),
         ],

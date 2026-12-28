@@ -285,6 +285,22 @@ def herald(records):
         ONE / 2,
         (PHI - 1) / 2,
     )
+    # Effects on the even/odd superpositions of x,y require no irrational
+    # normalization in the squared probabilities. The incoherent control is
+    # their equal mixture and has identical readout for both axes.
+    low = (PHI - 1) * (PHI - 1) / 8
+    high = (PHI + 1) * (PHI + 1) / 8
+    for sense, expected in ((1, (low, high)), (-1, (high, low))):
+        assert (
+            tuple(
+                (v[0] + sense * v[1]) * (v[0] + sense * v[1]) / 2 for v in (alice, bob)
+            )
+            == expected
+        )
+    assert (low + high) / 2 == (PHI * PHI + 1) / 8
+    assert high - low == PHI / 2
+    assert 2 * (bob[0] * bob[1] - alice[0] * alice[1]) == PHI
+    assert 2 * (bob[0] * bob[2] - alice[0] * alice[2]) == ONE
     coherent = {}
     native = {}
     for a, b in product(range(2), repeat=2):
