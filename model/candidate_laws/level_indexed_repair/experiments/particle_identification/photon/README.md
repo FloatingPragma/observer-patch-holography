@@ -4,6 +4,8 @@
 
 There is also a [test of the installed port response](gateways/README.md) on the two paths actually paid between 32670726 and 32670751. It predicts a return outside the prepared port under specified reversible operations. The tickets identify the paths. Implementing those operations on the moving excitation remains open.
 
+At the [three apertures](phase_pairs/README.md), each successful launch setting reaches 160 through just one mouth. Two fixed coherent components fitting the pooled rates would require a change of at least 19.2 percentage points on one pair under opposite quarter turns of relative phase. Preparing and applying that phase comparison remains open.
+
 | Preparation | What the receiving observers actually establish |
 | --- | --- |
 | One source, six physical entrances and a common clocked receiver on prepared complete Level 202 | Observer 160 decodes three possible axes of one counted emission. The rotor and shutter geometry supplies an extra spatial channel. Arbitrary preparations and analyzers limited to one polarization qubit would obey a smaller bound. [Unmarked angular aperture](angular_aperture/README.md) |
