@@ -4,7 +4,7 @@
 
 Pair each experimental record with the exact premise it establishes on that law and domain. Once every premise is discharged, credit the finite chain's predicted reading even below the instrument's resolution. [Premise closure](../../AGENTS.md#closing-a-physical-premise)
 
-**What must the same law explain from what observers measure, compare and record as shared facts?** Quantum mechanics, gauge symmetry, a relativistic 3+1D world with matter, and Einstein gravity must follow together. We look for that unifying repair law, the one with which observers reconstruct exactly our Universe. The records of its reference candidate, [Janus](janus/README.md), discharge part of that chain, as its [scorecard](janus/SCORECARD.md) records row by row, and its open premises are ongoing research on the same law.
+**What must the same law explain from what observers measure, compare and record as shared facts?** Quantum mechanics, gauge symmetry, a relativistic 3+1D world with matter, and Einstein gravity must follow together. We look for that unifying repair law, the one with which observers reconstruct exactly our Universe. The records of its reference candidate, level-indexed repair, discharge part of that chain, as the [executable-model paper](../../paper/executable_observer_construction.pdf) records row by row, and its open premises are ongoing research on the same law. The earlier reference law, [Janus](janus/README.md), keeps its [scorecard](janus/SCORECARD.md).
 
 [Candidate search](README.md) · [Default scorecard](SCORECARD.md) · [Create or check a scorecard](../evaluation/README.md#one-scorecard-for-every-law)
 

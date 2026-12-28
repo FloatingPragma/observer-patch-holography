@@ -9,8 +9,8 @@ compiled program. `python3 tools/check_lean_library.py` searches for all three.
 **Where to start.** Each paper ends with a table that links every machine-checked step to its
 theorem here. A linked theorem states its assumptions in its own signature, and the paper says in
 words what they mean. What a proof here does not do is measure anything: the readings lie with the
-[repair law](../model/candidate_laws/janus/README.md), and its
-[scorecard](../model/candidate_laws/janus/SCORECARD.md) says which theorem premises its records
+[repair law](../paper/executable_observer_construction.pdf), level-indexed repair, and the
+[executable-model paper](../paper/executable_observer_construction.pdf) says which theorem premises its records
 discharge.
 
 | Folder | What it proves |
@@ -30,16 +30,16 @@ Start with [A1–A3](../docs/BASIS.md#the-three-premises). [CoreAxioms](Observer
 
 Use the [single checklist](../model/candidate_laws/REQUIREMENTS.md) to trace each result to the first open hypothesis on that law. The [Born bridge](EventAlgebra/OperationalBornBridge.lean#L214) uses normalized record weights and a common refinement of compatible effects. The [sharp update theorem](EventAlgebra/InstrumentSelectionByCertainStates.lean#L430) also needs the operation to preserve every input certain of that outcome. Establish both on the delivered records. The [Lorentz determinant](Geometry/CanonicalLorentzModule.lean#L100) gives an algebraic form whose physical interpretation needs calibrated clocks and ranges. [Local algebras](QFT/LocallyCovariantLimit.lean#L1226) give commutation under the causal net and refinement hypotheses. Matching the field and its dynamics to observer readings is a further step. The [small-ball premises](ObserverPatchHolography/EinsteinBranch/SmallBall.lean#L102) include stationarity, the matter kernel and the area identity. When the law’s repair and records establish every input on the same domain, credit the implied reading.
 
-**What the repair law discharges.** Each theorem stays as proved; the law's part is discharged, conditional or open, as its [scorecard](../model/candidate_laws/janus/SCORECARD.md) records on screens of 20 and 80 cells.
+**What the repair law discharges.** Each theorem stays as proved; the law's part is discharged, supplied or open, as the [executable-model paper](../paper/executable_observer_construction.pdf) records row by row. The folder [PayRule](ObserverPatchHolography/PayRule/) proves the properties of the rule itself.
 
-* [CoreAxioms](ObserverPatchHolography/CoreAxioms.lean): the installed port response and the proper turns realize parts of A1 and A2 (A1 Partial, A2 Partial), and complete journals meet the A3 minimizer for a reference with the same pole weights as the draw (A3 Conditional). Open research: early neighbour memory, restoring a live checkpoint, and agreement between independently settled parent and child journals.
-* [Newman's lemma](ObserverPatchHolography/AbstractRewriting.lean#L97): termination and local joining hold on the law's records, so every order of work gives the same replies, receipts, seals and collections, and earlier records are never revised (OPH-01 Partial). Open research: the early-version memory condition, since before the seal a neighbour's second entry can come before an entry it depends on.
-* The Born bridge: under the supplied pole draw the full page has the probabilities of a qubit measurement and a fair bit (OPH-02 Partial). Open research: a common experiment for two scaled measurements that a qubit allows together, which the bridge's common refinement requires.
-* The sharp update: successive questions reproduce rank-one conditioning through the signed direction update (OPH-03 Conditional). Open research: a degenerate outcome that keeps a distinction, and conditioning told apart from reset.
-* The [gauge type](Screen/SMStructureAdequacySurface.lean#L195): the installed twelve-port response meets its hypotheses, which gives u(1) ⊕ su(2) ⊕ su(3) for that apparatus (OPH-06 Closed). Open research: a matter current (OPH-07) and the global form of the group (OPH-08).
-* The [shared order](EventAlgebra/ObserverProtocol.lean#L127) and the Lorentz determinant: the dependencies of all recorded events form one causal order, and on 80 cells its 1,200 events admit a curved 3+1D realization constructed to fit it (OPH-10 Open). Open research: calibrated clocks and independent ranges that fix one metric (OPH-09).
-* The local algebras: under fresh independent requests the totals of arriving records have a 2+1D Gaussian continuum limit with a local equation along six directions (OPH-11 Open). Open research: a quantum field that propagates on the same geometry.
-* The small-ball premises: open on this law (OPH-12 to OPH-17). Open research: a measured source and its area response, and a moving excitation (OPH-18).
+* [CoreAxioms](ObserverPatchHolography/CoreAxioms.lean): the installed port response has rank twelve, closed brackets and all sixty turns (A1), every debit matches its credit and every turn relabels the installed generators (A2), and the joint relative entropy is least at the supplied uniform law of nine starting pairs (A3). Open research: agreement on all overlaps and under refinement, and a reference that selects the actual histories.
+* [Newman's lemma](ObserverPatchHolography/AbstractRewriting.lean#L97) and [PayRule](ObserverPatchHolography/PayRule/): the payments end for every opening with a finite stock and a path to a collector, every order of work with the same grants gives the same stocks, hands and gateway counts, the lane rule writes one history, and no record is revised (OPH-01). The priority among payments that arrive together is supplied and changes which record comes first.
+* The Born bridge: on a definite opening every ordinary reading is certain or impossible, and odds enter through a supplied ensemble (OPH-02). Open research: odds that no supplied piece fixes, and questions that do not commute.
+* The sharp update: two readers capture two clicks of a mounted program (OPH-03). Open research: a sharp instrument of the rule.
+* The [gauge type](Screen/SMStructureAdequacySurface.lean#L195): the installed twelve-port response meets its hypotheses, which gives u(1) ⊕ su(2) ⊕ su(3) for that apparatus (OPH-06). An ordinary payment applies no response. Open research: the response on a content that observers follow (OPH-07) and the global form of the group (OPH-08).
+* The [shared order](EventAlgebra/ObserverProtocol.lean#L127) and the Lorentz determinant: matched debits and credits generate one causal order, every observer has a clock in its credits, and charts with one, two and three directions fit the tested books (OPH-09, OPH-10). Open research: a sideways range with an independently calibrated clock that fixes one metric.
+* The local algebras: the books admit a field of whole-number flows with a local balance (OPH-11). Open research: a quantum field on the same records.
+* The small-ball premises: open on this law (OPH-12 to OPH-17), and Lean checks the implication from the entropy ceiling at fixed volume to the forecast of a second ruler. Open research: the ceiling premise on the law's records, a measured source and its area response, and the identity of a travelling excitation (OPH-18).
 
 ## Building
 

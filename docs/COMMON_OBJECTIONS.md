@@ -85,29 +85,30 @@ Model.
 In part, and the line is sharp.
 
 - **Put in:** twelve ports, the cell's symmetry and the response of its ports. On
-  the repair law each cell keeps one of the twelve directions of an oriented
-  icosahedron, and an installed two-column actuator carries one signed direction per
-  pulse.
+  the repair law the twelve ports of a cell sit at the corners of an oriented
+  icosahedron, three of them gateways, and the response of the ports is an
+  installed instrument.
 - **Comes out:** if the twelve answers are faithful, can be undone, close among
   themselves and turn with the cell, their algebra is su(3) ⊕ su(2) ⊕ u(1) and no
   other. Nothing about quarks or weak decays enters the proof. On the declared code
   any three ports generate all twelve directions, and five levels are the fewest
   that carry them.
-- **Recorded:** the installed response has dimension twelve and centre one and passes
-  144 bracket checks, 60 proper turns and 7,200 directed codes, so it meets the
-  theorem's hypotheses for that apparatus (OPH-06 Closed).
-- **Open:** the reported signs alone admit other generators, so a matter current needs
-  its own test (OPH-07), and the global form of the group is open (OPH-08).
+- **Checked:** the installed response has rank twelve, closed brackets and all sixty
+  turns, so it meets the theorem's hypotheses for that apparatus (OPH-06).
+- **Open:** an ordinary payment records its gateway and applies no response, so no
+  record shows the response acting on a content that observers follow (OPH-07), and
+  the global form of the group is open (OPH-08).
 
 [Gauge paper](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) ·
-[Installed response](../model/candidate_laws/janus/SPEC.md#installed-response) ·
-[Scorecard](../model/candidate_laws/janus/SCORECARD.md)
+[Executable-model paper](../paper/executable_observer_construction.pdf)
 
 ## 6. Where is the electron?
 
-Unidentified. On the repair law an excitation that moves after release is open
-research (OPH-18), and no pattern is identified with the electron, a quark or the
-photon. Calling a pattern
+Unidentified. On the repair law one unit more at the opening travels as one
+unbranched chain of extra payments, and two sets of readers with no common cell
+follow one shortage through thirty detections. Its identity through a meeting, a
+lifetime, a calibrated energy and a detector response are open research (OPH-18), and
+no pattern is identified with the electron, a quark or the photon. Calling a pattern
 the electron takes its spin, its motion and its response to light, read by observers
 in the reconstructed space. Tracking a released excitation and detecting its motion
 independently is the open research step on this law, and the measured particle spectrum
@@ -123,14 +124,12 @@ The surface field has two channels: its value, and how it changes across the
 surface. For the free field a theorem shows that both channels on a patch rebuild the
 field inside a ball, so the third direction is a property of the surface records.
 
-On the repair law that premise is open. Its records give a causal order: on 80 cells
-the 1,200 recorded events admit a curved realization with three space dimensions and
-one time dimension. That realization is constructed to fit the order, other
-geometries fit too, and it rebuilds no field inside a ball. The arrival of records
-gives a field on the surface with a continuum limit. Reading a second channel of that
-field into depth is open research on this law (OPH-10, OPH-11).
-[Causal order](../model/candidate_laws/janus/FIELDS.md#consensus-order) ·
-[Curved spacetime](../model/candidate_laws/janus/FIELDS.md#curved-spacetime)
+On the repair law that premise is open. Its records give a causal order, and charts
+with one, two and three directions fit the tested books, while nine events admit no
+chart with one direction. No chart rebuilds a field inside a ball. The books admit a
+field of whole-number flows on the surface. Reading a second channel of a field into
+depth is open research on this law (OPH-10, OPH-11).
+[Executable-model paper](../paper/executable_observer_construction.pdf)
 
 ## 8. Does a grid of cells break relativity?
 
@@ -155,10 +154,9 @@ in ten frames, that balance is the linearized Einstein equation.
 Its inputs are ongoing research on the repair law (OPH-12 to OPH-17 Open). Its records
 hold no area at fixed volume, no independent clock and no measured source, so the
 balance of entropy and area is unread there. They fix neither a ruler nor a physical
-clock: the curved realization of their causal order is constructed to fit it, and
-other geometries fit too. The unit of area is set by Newton's constant, so a reading
-of the balance would test the form of the law and give no value for Newton's
-constant. [Scorecard](../model/candidate_laws/janus/SCORECARD.md)
+clock: several geometries fit their causal order. The unit of area is set by
+Newton's constant, so a reading of the balance would test the form of the law and give
+no value for Newton's constant. [Executable-model paper](../paper/executable_observer_construction.pdf)
 
 ## 10. Where are the Big Bang and cosmic time?
 
@@ -219,17 +217,17 @@ It rules out local programs whose hidden records fix all answers in advance. Com
 records of the model are of that kind: they obey the bound 2, and the loophole-free Bell
 experiments reject them as a description of entangled particles.
 
-On the repair law each reply comes from a fresh private draw, and under the supplied
-weighting the two signs of a page have the probabilities of a qubit measurement. A
-classical rule produces the same readings, and two scaled measurements that a qubit
-allows together have no common experiment on this law (OPH-02 Partial). For quantum
+On the repair law every ordinary reading of a definite opening is certain or
+impossible, and the odds of a click enter through a supplied ensemble. Two readers
+recover one coincidence after the sphere settles, and the records commute, so the
+joint source of separated pairs is supplied (OPH-02, OPH-05). For quantum
 states the quantum rules are proved on finite record algebras: probabilities are
 traces, distant observers cannot signal, and the bound is 2√2, which one state
 attains. A Bell test on the law's records needs jointly prepared systems, settings
 chosen late and in private at both ends, and records committed at both ends.
 Composite systems and Bell-type correlations are open research on this law (OPH-05).
 [Finite event algebras](../extra/machine_checked_finite_event_algebras.pdf) ·
-[The full page](../model/candidate_laws/janus/MEASUREMENTS.md#the-full-page)
+[Executable-model paper](../paper/executable_observer_construction.pdf)
 
 ## 15. Can finite cells carry a quantum field?
 
@@ -241,13 +239,10 @@ field step approach those of a free wave in 2+1 dimensions, with stated errors. 
 continuum is the limit that describes the readings.
 [Screen paper](../paper/screen_microphysics_and_observer_synchronization.pdf)
 
-On the repair law a quantum field that propagates is open (OPH-11). Its records give
-a classical field of delivered records. On refined screens, under fresh independent
-requests and ideal probes, the summed decisions scaled by √(3N) approach a Gaussian
-field on the surface whose covariance is the fraction of area two balls share. Mesh
-counts at K = 128 give 0.0048370 and 0.0016632 against the predicted 0.0046875 and
-0.0015625 at t = 1/8. That field obeys a local equation along six directions.
-[Continuum limit](../model/candidate_laws/janus/FIELDS.md#continuum-limit)
+On the repair law a quantum field that propagates is open (OPH-11). At every cell
+the credits less the debits equal the change of its stock, so the books admit a
+classical field of whole-number flows with a local balance, and under the sharing
+rule a field of delivered records. [Executable-model paper](../paper/executable_observer_construction.pdf)
 
 ## 16. Does an observer have to be conscious, and where is layer 2?
 
@@ -256,7 +251,8 @@ with one fixed rule and no inner life. Consciousness chooses no outcome in OPH, 
 paper claims to explain it.
 
 That a patch of observers behaves as one observer, with one pooled journal, is proved.
-That cells settle into one shared history is recorded on screens of 20 and 80 cells.
+That cells settle into one shared history is proved for the repair law and recorded on
+complete spheres of up to 20,480 cells.
 That stars, life and minds form among lasting patterns is the hypothesis, and no run
 will show it: a sphere of 10¹²² cells is beyond simulation.
 
@@ -285,13 +281,14 @@ on that law (OPH-14, OPH-16).
   realize its inputs.
 - **Causal sets.** Both take the order of events as basic. In OPH local repair and
   recorded reads generate the order on a finite screen, every observer reconstructs it
-  from its own book, and no points are sprinkled into a given manifold. On 80 cells the
-  repair law's 1,200-event order admits a curved 3+1D realization. Volume from counting
-  is open.
-- **Bit-string physics.** Noyes and McGoveran, and Manthey, build physics from discrete
-  sequential events and sign arithmetic. The repair law exchanges two signed bits per
-  question and counts signs over twelve directions. OPH starts from observers' records
-  and their consensus and claims no coupling constant from bit counting.
+  from its own book, and no points are sprinkled into a given manifold. Charts with one,
+  two and three directions fit the repair law's tested books. Volume from counting is
+  open.
+- **Abelian networks and the sandpile.** The payment rule is a rotor router, an abelian
+  network in the sense of Bond and Levine and a relative of the sandpile of Bak, Tang
+  and Wiesenfeld, where every order of work ends in the same state, as Dhar showed.
+  OPH adds the records that each payment hands over and the order of events that
+  observers reconstruct from them.
 - **Wolfram model.** One history from every order of work is Newman's lemma, the
   property behind causal invariance there.
 - **Lattice gauge theory.** There the lattice approximates space. Here cells are hardware

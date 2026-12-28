@@ -16,11 +16,15 @@ Some records under `model/archived_laws` exceed the traditional 260-character pa
 ```sh
 python -m model                                                # settle the four stored runs again and compare every book, clock and seal
 python -m model run janus --level 0 --seed 321 --observer 6    # one observer's records as JSON
-python -m pytest -q model/candidate_laws/janus                 # the tests of the repair law
+python -m pytest -q model/candidate_laws/janus                 # the tests of the earlier reference law
 python -m model cosmology                                      # the values that follow from 202 splits
 ```
 
-The stored runs of the repair law cover screens of 20 and 80 cells with seeds 321 and 881.
+The runs of the repair law that the papers cite are public with their checksums at
+[floatingpragma.ai/experiments](https://floatingpragma.ai/experiments/), and the
+[executable-model paper](paper/executable_observer_construction.pdf) names each one. The runnable
+model in this repository replays the earlier reference law. Its stored runs cover screens of 20
+and 80 cells with seeds 321 and 881.
 `python -m model` settles these four runs again by the law's own repair, in three orders of
 ready work, and compares every book, clock and seal with the
 [stored records](model/candidate_laws/janus/records/results.json). The law uses signs and integers

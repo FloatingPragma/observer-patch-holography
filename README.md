@@ -74,23 +74,26 @@ neighbours and applies the same repair rule. Could observers inside that
 process recover the physics of our Universe? Finding that rule, the unifying
 repair law with which observers reconstruct exactly our Universe, is the main
 goal of the project. The reference candidate is
-[Janus](model/candidate_laws/janus/README.md).
+[level-indexed repair](paper/executable_observer_construction.pdf), one local
+rule that runs unchanged on the sphere of every size.
 
 The [eight core papers](paper/README.md) trace how observers can agree on a
 history, assign quantum probabilities and reconstruct space and time. Under
 their stated conditions, the [theorems](#what-oph-proves) recover the gauge
 algebra of the Standard Model and Einstein’s equation. You can inspect the
-assumptions in the [machine-checked proofs](Lean/README.md) and see
-[which ones the simulated observers can establish](model/candidate_laws/janus/SCORECARD.md).
+assumptions in the [machine-checked proofs](Lean/README.md), and the
+[executable-model paper](paper/executable_observer_construction.pdf) says which
+ones the simulated observers can establish and which pieces are supplied.
 
-**Try to break the shared history.** On screens of 20 and 80 cells the
-repair law settles in every order of work, and every cell ends with the same
-records. A [direct calculation](model/candidate_laws/janus/DIRECT.md) predicts every answer from
-three comparisons per cell at the start, and the [order of all recorded
-events](model/candidate_laws/janus/FIELDS.md) fits a curved spacetime with three space dimensions
-and one time dimension. The same records also fit other geometries, and on
-the earliest records a neighbour's second entry can come before an entry it
-depends on ([counterexample](model/candidate_laws/janus/SPEC.md#observer-versions)).
+**Try to break the shared history.** On complete spheres of up to 20,480 cells
+the repair law settles, and with a fixed priority every order of independent
+work ends with the same stocks, the same count of payments through every gateway and the same records.
+Every observer reconstructs its part of one order of events from its own
+records, and observers who compare records agree on it. A curved spacetime
+with three space dimensions and one time dimension fits that order, and so do
+other geometries. Every settled sphere is
+[public with its data](https://floatingpragma.ai/experiments/), and the
+[simulator](https://ldc.floatingpragma.ai/) replays the histories in a browser.
 
 **Test a prediction against the sky.** How does the strength of primordial
 fluctuations change with scale? One [timestamped prediction](docs/FROZEN_PREDICTION_LADDER.md#fz-15)
@@ -105,8 +108,8 @@ substitute value or later release.
 Each result below names its paper and, where available, the Lean files
 that check the proof. Most of these theorems hold for
 every repair law that meets their premises. The records of the repair law
-discharge some of those premises, as
-[its scorecard](model/candidate_laws/janus/SCORECARD.md) shows.
+discharge some of those premises, as the
+[executable-model paper](paper/executable_observer_construction.pdf) records premise by premise.
 The [repair-law requirements](model/candidate_laws/REQUIREMENTS.md) link the exact paper arguments and Lean inputs
 that a law must establish on its settled observer records, including those for quantum measurement and fields.
 
@@ -154,7 +157,7 @@ that a law must establish on its settled observer records, including those for q
 
 | Result | Paper | Lean |
 | --- | --- | --- |
-| When the entropy of a ball and the area of its boundary fill one budget at fixed volume, their first changes cancel, so a ball that gains entropy has less boundary area. | Spacetime paper, Theorems 7.1 and 7.2 | [Entropy](Lean/ObserverPatchHolography/EinsteinBranch/Entropy.lean), [NestedVolumes](Lean/ObserverPatchHolography/EinsteinBranch/NestedVolumes.lean), [StationarityReadout](Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean) |
+| When the entropy of a ball and the area of its boundary fill one budget at fixed volume, their first changes cancel, so a ball that gains entropy has less boundary area. | Spacetime paper, Theorems 7.1 and 7.3 | [Entropy](Lean/ObserverPatchHolography/EinsteinBranch/Entropy.lean), [NestedVolumes](Lean/ObserverPatchHolography/EinsteinBranch/NestedVolumes.lean), [StationarityReadout](Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean) |
 | Ten observers in different motion through one event whose small balls are full obtain Einstein's equation with stated errors, and the same balance on light rays in nine directions gives it as well. | Spacetime paper, Theorems 8.4, 8.7 and 9.1 | [QuantitativeSmallBall](Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean), [SmallBall](Lean/ObserverPatchHolography/EinsteinBranch/SmallBall.lean), [Tensor](Lean/ObserverPatchHolography/EinsteinBranch/Tensor.lean) |
 | Where Einstein's equation holds, released bodies fall towards energy, clocks near a source run slow, echoes return late and light bends by 4GM/(c²b). | Spacetime paper, Propositions 10.2 and 10.3 | [StaticMassFlux](Lean/ObserverPatchHolography/EinsteinBranch/StaticMassFlux.lean) |
 | When a full boundary counts every record and an inventory of luminous matter counts only part of them, the omitted part enters Einstein's equation as a source at the ordinary strength: extra gravity with no added particle. | Spacetime paper, Corollary 10.6; [dark-matter paper](cosmology/oph_dark_matter_paper.pdf), Theorem 5.3 | [SharedRecordGravity](Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean), [DarkSector](Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean) |
@@ -187,7 +190,7 @@ observers make of their records.
 OPH turns that idea into a program you can run. The whole story has five parts.
 
 <p align="center">
-  <img src="assets/oph-argument.png" alt="The argument in eight pictures. A neighbour asks for a direction, the cell sends two signs, and the request is confirmed if they agree and reversed if not. Any order of work leaves one answer. A journal that has heard k rounds of news is a ball. Every cell gives the same twelve answers. The patch reads as a smooth field. The patch holds a third direction. All observers share one order of events. A full boundary that takes in more entropy means curved space.">
+  <img src="assets/oph-argument.png" alt="The argument in eight pictures. A cell that holds more than one unit pays one to the neighbour its hand shows and hands over every record it holds, and the payments end. Any order of work leaves one answer. A journal that has heard k rounds of news is a ball. Every cell gives the same twelve answers. The patch reads as a smooth field. The patch holds a third direction. All observers share one order of events. A full boundary that takes in more entropy means curved space.">
 </p>
 
 ### 1. The machine: layer 1 computes the laws
@@ -196,60 +199,65 @@ Take an icosahedron, the twenty-sided die, and split each triangle into four,
 again and again. Every triangle holds one *native observer*, an
 **echosahedron**: an icosahedral cell with twelve ports, three of which lead to
 its neighbours. Native observers are not conscious and do not think. Each one
-executes the same fixed rule, the repair law. Its reference candidate,
-**[Janus](model/candidate_laws/janus/README.md)**, is named for two faces: one
-face of its comparison looks back at the last answer, the other forward to the
-next request.
+executes the same fixed rule, the repair law. Its reference candidate is
+called level-indexed repair, because the same rule runs unchanged on the sphere
+of every size.
 
-Each cell keeps one of the twelve directions of its icosahedron. A neighbour
-asks it for a direction. The cell draws one private reference direction and
-checks both its previous direction and the requested one against it, then
-reports both signs. If the signs agree, the requested direction is confirmed;
-if they disagree, it is reversed, and the cell keeps the result as its new
-direction. Both cells write down the whole exchange. Each cell answers each of
-its three neighbours once, seals those answers with the three it received, and
-then passes on every sealed record it holds until every cell holds the seal of
-every other cell.
+Each cell holds a few units, a hand that points at one of its three
+neighbours, and a journal. A cell that holds more than one unit pays one to the
+neighbour its hand shows, moves the hand on to the next neighbour and hands
+over every record it holds with the unit. The payer writes a debit and the
+receiver a credit, and no record is ever revised. Every credit also turns the
+receiver's clock hand.
 
-That is the entire program. The sphere starts from random draws, which is to say
-from nothing, and the cells repair until every question is answered and every
-record delivered. The tests run on screens of 20 and 80 cells.
+That is the entire program. The sphere starts from an opening that grants
+units and names the cells that keep what they receive, and the payments end by
+themselves. The tests run on complete spheres of 20 to 20,480 cells and on
+regions of the level 202 sphere.
 
-- **One history, and no true state of rest.** Whatever order the neighbours
-  answer in, every cell ends with the same records. No record holds a master
-  schedule, and nothing marks who is really at rest.
+- **One history in every order of work.** With a fixed priority among
+  payments that arrive together, every order of independent work ends with the
+  same stocks, the same count of payments through every gateway and the same
+  records. The opening and that priority are supplied.
   [Proof](#one-history-from-many-observers)
 - **The forces of the Standard Model.** Their algebra, su(3) ⊕ su(2) ⊕ u(1), is
   that of the faithful answers of the twelve ports. The makers install that
-  response, and it passes the theorem's tests. [Proof](#forces-and-matter)
-- **One outcome and the next prediction.** For the tested questions the odds
-  that the two signs disagree are those of a quantum measurement on a two-level
-  system. The makers choose how the private reference is drawn, and two of the
-  measurements observers can make have no common experiment, so the full
-  quantum rule is open. [Proof](#quantum-theory-in-the-records)
-- **A causal set and a curved spacetime.** The records of who read whose
-  record form one causal order, the starting object of causal set theory, and
-  every observer reconstructs it from its own book. On 80 cells its 1,200
-  events fit a curved spacetime with three space dimensions and one time
-  dimension. That spacetime is built to fit the order, other geometries fit
-  too, and a tick has no duration in seconds.
-  [Causal order](model/candidate_laws/janus/FIELDS.md#consensus-order)
-- **A field in the continuum limit.** On finer screens the totals of arriving
-  records approach a Gaussian field on the surface whose correlations are the
-  areas that growing hexagons share, and that field obeys a local equation
-  along six directions. It describes the spread of received information. A
-  quantum field that propagates is open.
-  [Continuum limit](model/candidate_laws/janus/FIELDS.md#continuum-limit)
+  response, and it passes the theorem's tests. An ordinary payment records its
+  gateway and applies no response. [Proof](#forces-and-matter)
+- **Clicks and their odds.** A detector mounted on a cell writes its own
+  arrivals, and two readers recover one coincidence after the sphere settles.
+  The odds of a click and the update after a measurement are supplied, so the
+  full quantum rule is open on the law. [Proof](#quantum-theory-in-the-records)
+- **A causal set and a curved spacetime.** A debit and its credit name one
+  contact, and every record names the records it rests on. Together they form
+  one causal order, the starting object of causal set theory, and every
+  observer reconstructs its part of it from its own book. Several geometries
+  fit the tested records, a curved spacetime with three space dimensions and
+  one time dimension among them, and a tick has no duration in seconds.
+  [Executable-model paper](paper/executable_observer_construction.pdf)
+- **A field of flows.** At every cell the credits less the debits equal the
+  change of its stock, so an observer's records admit a field of whole-number
+  flows with a local balance. A quantum field that propagates is open.
+  [Fields](#quantum-theory-in-the-records)
 - **Particles are what observers can follow.** A particle is a lasting pattern
-  that observers can track as it moves and interacts. A pattern that moves
-  after release is open on the repair law.
-  [Scorecard](model/candidate_laws/janus/SCORECARD.md)
+  that observers can track as it moves and interacts. One extra unit at the
+  opening travels as one unbranched chain of extra payments, and two sets of
+  readers with no common cell follow one shortage through thirty detections.
+  Identity through a meeting, a lifetime and a calibrated energy are open.
+  [Runs](https://floatingpragma.ai/experiments/)
+
+**The sketch.** The late observers that the papers compare with us read
+calibrated instruments, from the odds of a click to a redshift. A second form of the law, the sketch, supplies every instrument
+response they need to recover standard physics, so its readings on the level
+202 sphere equal ours by construction wherever a supplied piece carries them.
+The supplied pieces are removed one at a time. A piece goes when records of the
+rule predict the reading it supplied, under a control that could have failed.
 
 **Where the ideas connect.** The order of the records is a causal set in the
-sense of Bombelli, Lee, Meyer and Sorkin. The law computes with signed bits
-and counts signs over a finite set of directions, which places it beside the
-bit-string physics of H. Pierre Noyes and David McGoveran and Michael
-Manthey's work on distributed computation. One history from every order of
+sense of Bombelli, Lee, Meyer and Sorkin. The payment rule is a rotor router,
+an abelian network in the sense of Bond and Levine and a relative of the
+sandpile of Bak, Tang and Wiesenfeld, where every order of work gives the same
+final counts, as Dhar showed for the sandpile. One history from every order of
 work is Newman's lemma, the same property that gives causal invariance in the
 Wolfram model.
 
@@ -360,16 +368,19 @@ before the observations that decide each test.
 ## See it
 
 - **[Large Defect Collider](https://ldc.floatingpragma.ai/)**: run the repair
-  law in your browser and replay what a named observer records, on spheres
-  from 20 cells to millions and on a slice of the Level 202 screen.
+  law in your browser, replay the settled spheres that the papers cite and read
+  what a named observer records in its own book.
 - **[Experiments](https://floatingpragma.ai/experiments/)**: every settled
-  sphere with its data and checksums.
+  sphere with its data and checksums, by download and through an API.
 - **[Book](https://oph-book.floatingpragma.ai/)**: the whole story for any reader.
 
 ## Run it
 
-The [model guide](model/README.md) shows how to replay the repair law or
-try a different one. The [reproduction guide](REPRODUCE.md) covers a clean checkout.
+Every run of the repair law that the papers cite can be
+[downloaded](https://floatingpragma.ai/experiments/) with its checksums. The
+[model guide](model/README.md) shows how to replay the earlier candidate laws
+or try a different one. The [reproduction guide](REPRODUCE.md) covers a clean
+checkout.
 
 ## Read it
 
@@ -392,24 +403,27 @@ The [paper index](paper/README.md) adds the companion papers on
 **We are looking for the final repair law.** The main goal of the project is
 the unifying repair law with which observers reconstruct exactly our Universe.
 It has to give quantum measurement, gauge symmetry, relativistic 3+1D geometry
-and Einstein gravity together. The reference candidate is Janus. On Janus,
-observers agree on one history. The order of their records is a causal
-set that fits a curved 3+1D spacetime among other geometries, and the arrival
-of records has a continuum limit with a local field equation. The makers
-supply the private reference draw behind the quantum odds and the
-twelve-direction response. Clocks, distances, a particle that moves and
-gravity are open. The [requirements](model/candidate_laws/REQUIREMENTS.md) and
-the [scorecard](model/candidate_laws/janus/SCORECARD.md) track the four
-derivations on this candidate. Once all four close, the next stage is to check all
-31 OpenWave criteria.
+and Einstein gravity together. The reference candidate is level-indexed
+repair. On it, observers agree on one history and one causal order, every
+observer has a clock in its credits, and several geometries fit the tested
+records, a curved 3+1D spacetime among them. The opening, the priority among
+payments that arrive together, the clock weights and the twelve-port response
+are supplied, and the sketch supplies the instrument responses of late
+observers and removes them one at a time. Open on the law: click odds that no
+supplied piece fixes, questions that do not commute, a port response on records
+that observers follow, a sideways range with an independently calibrated clock,
+and a region at its entropy ceiling at fixed volume. The
+[requirements](model/candidate_laws/REQUIREMENTS.md) list what a law has to
+establish. Once those derivations close, the next stage is to check all 31
+OpenWave criteria.
 
-[Read the repair law and its scorecard](model/candidate_laws/janus/README.md)
+[Read the repair law, its runs and its supplied pieces](paper/executable_observer_construction.pdf)
 
 ## Where things are
 
 | Path | What it holds |
 | --- | --- |
-| [model/](model/README.md) | The repair law, the law search and the archive of earlier trials |
+| [model/](model/README.md) | The law search, the earlier candidate laws and the archive of earlier trials |
 | [paper/](paper/README.md), [flagship/](flagship/), [extra/](extra/README.md), [cosmology/](cosmology/) | The papers |
 | [Lean/](Lean/) | The machine-checked proofs |
 | [code/](code/README.md) | Calculations behind the papers |

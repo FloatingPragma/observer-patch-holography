@@ -76,26 +76,34 @@ d’autres mesures.
 peuvent mesurer.** Lancez une sphère de cellules au hasard. Chaque cellule
 compare ses registres avec ceux de ses voisines et applique la même règle de
 réparation. Des observateurs à l’intérieur de ce processus pourraient-ils
-retrouver la physique de notre Univers ?
+retrouver la physique de notre Univers ? Trouver cette règle, la loi de
+réparation unificatrice avec laquelle les observateurs reconstruisent exactement
+notre Univers, est le but principal du projet. Son candidat de référence est la
+[réparation indexée par niveau](paper/executable_observer_construction.pdf),
+une seule règle locale qui s’exécute sans changement sur la sphère de toute
+taille.
 
 Les [huit articles centraux](paper/README.md) retracent comment des
 observateurs peuvent s’accorder sur une histoire, attribuer des probabilités
 quantiques et reconstruire l’espace et le temps. Sous leurs conditions
 énoncées, les [théorèmes](#ce-que-démontre-oph) retrouvent l’algèbre de jauge
 du Modèle standard et l’équation d’Einstein. Vous pouvez examiner les
-hypothèses dans les [preuves vérifiées par machine](Lean/README.md) et voir
-[lesquelles les observateurs simulés peuvent établir](model/candidate_laws/janus/SCORECARD.md).
+hypothèses dans les [preuves vérifiées par machine](Lean/README.md), et
+l’[article sur le modèle exécutable](paper/executable_observer_construction.pdf)
+dit lesquelles les observateurs simulés peuvent établir et quelles pièces sont
+fournies.
 
-**Essayez de briser l’histoire partagée.** Sur des écrans de 20 et de
-80 cellules, la loi de réparation se stabilise dans tout ordre de travail, et
-chaque cellule finit avec les mêmes registres. Un
-[calcul direct](model/candidate_laws/janus/DIRECT.md) prédit chaque réponse à
-partir de trois comparaisons par cellule au départ, et
-l’[ordre de tous les événements enregistrés](model/candidate_laws/janus/FIELDS.md)
-s’ajuste à un espace-temps courbe à trois dimensions d’espace et une de temps.
-Les mêmes registres s’ajustent aussi à d’autres géométries, et sur les premiers
-registres la deuxième entrée d’une voisine peut précéder une entrée dont elle
-dépend ([contre-exemple](model/candidate_laws/janus/SPEC.md#observer-versions)).
+**Essayez de briser l’histoire partagée.** Sur des sphères complètes de
+jusqu’à 20 480 cellules, la loi de réparation se stabilise, et avec une priorité
+fixée tout ordre de travail indépendant finit avec les mêmes stocks, le même
+nombre de paiements par chaque passerelle et les mêmes registres. Chaque
+observateur reconstruit sa part d’un seul ordre des événements à partir de ses
+propres registres, et les observateurs qui comparent leurs registres s’accordent
+sur lui. Un espace-temps courbe à trois dimensions d’espace et une de temps
+s’ajuste à cet ordre, et d’autres géométries aussi. Chaque sphère stabilisée est
+[publique avec ses données](https://floatingpragma.ai/experiments/), et le
+[simulateur](https://ldc.floatingpragma.ai/) rejoue les histoires dans un
+navigateur.
 
 **Confrontez une prédiction au ciel.** Comment l’intensité des fluctuations
 primordiales change-t-elle avec l’échelle ? Une
@@ -111,8 +119,9 @@ test n’admet ni valeur de remplacement ni publication ultérieure.
 Chaque résultat ci-dessous nomme son article et, s’il y en a, les fichiers Lean
 qui vérifient la preuve. La plupart de ces théorèmes valent pour toute loi de
 réparation qui satisfait leurs prémisses. Les registres de la loi de réparation
-déchargent certaines de ces prémisses, comme le montre
-[sa fiche d’évaluation](model/candidate_laws/janus/SCORECARD.md). Les
+déchargent certaines de ces prémisses, comme l’[article sur le modèle
+exécutable](paper/executable_observer_construction.pdf) le consigne prémisse
+par prémisse. Les
 [exigences sur la loi de réparation](model/candidate_laws/REQUIREMENTS.md)
 renvoient aux arguments exacts des articles et aux entrées Lean qu’une loi doit
 établir sur les registres stabilisés de ses observateurs, y compris ceux de la
@@ -162,7 +171,7 @@ mesure quantique et des champs.
 
 | Résultat | Article | Lean |
 | --- | --- | --- |
-| Quand l’entropie d’une boule et l’aire de son bord remplissent un même budget à volume fixé, leurs premières variations se compensent, de sorte qu’une boule qui gagne de l’entropie a moins d’aire de bord. | Article sur l’espace-temps, théorèmes 7.1 et 7.2 | [Entropy](Lean/ObserverPatchHolography/EinsteinBranch/Entropy.lean), [NestedVolumes](Lean/ObserverPatchHolography/EinsteinBranch/NestedVolumes.lean), [StationarityReadout](Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean) |
+| Quand l’entropie d’une boule et l’aire de son bord remplissent un même budget à volume fixé, leurs premières variations se compensent, de sorte qu’une boule qui gagne de l’entropie a moins d’aire de bord. | Article sur l’espace-temps, théorèmes 7.1 et 7.3 | [Entropy](Lean/ObserverPatchHolography/EinsteinBranch/Entropy.lean), [NestedVolumes](Lean/ObserverPatchHolography/EinsteinBranch/NestedVolumes.lean), [StationarityReadout](Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean) |
 | Dix observateurs en mouvements différents qui passent par un même événement et dont les petites boules sont pleines obtiennent l’équation d’Einstein avec des erreurs énoncées, et le même bilan sur des rayons de lumière dans neuf directions la donne aussi. | Article sur l’espace-temps, théorèmes 8.4, 8.7 et 9.1 | [QuantitativeSmallBall](Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean), [SmallBall](Lean/ObserverPatchHolography/EinsteinBranch/SmallBall.lean), [Tensor](Lean/ObserverPatchHolography/EinsteinBranch/Tensor.lean) |
 | Là où l’équation d’Einstein vaut, les corps lâchés tombent vers l’énergie, les horloges proches d’une source retardent, les échos reviennent en retard et la lumière dévie de 4GM/(c²b). | Article sur l’espace-temps, propositions 10.2 et 10.3 | [StaticMassFlux](Lean/ObserverPatchHolography/EinsteinBranch/StaticMassFlux.lean) |
 | Quand un bord plein compte tous les registres et qu’un inventaire de la matière lumineuse n’en compte qu’une partie, la partie omise entre dans l’équation d’Einstein comme une source d’intensité ordinaire : une gravité supplémentaire sans particule ajoutée. | Article sur l’espace-temps, corollaire 10.6 ; [article sur la matière noire](cosmology/oph_dark_matter_paper.pdf), théorème 5.3 | [SharedRecordGravity](Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean), [DarkSector](Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean) |
@@ -198,7 +207,7 @@ OPH fait de cette idée un programme que l’on peut exécuter. L’histoire ent
 tient en cinq parties.
 
 <p align="center">
-  <img src="assets/oph-argument.png" alt="L’argument en huit images. Une voisine demande une direction, la cellule envoie deux signes, et la direction demandée est confirmée s’ils concordent et inversée sinon. Tout ordre de travail laisse une seule réponse. Un journal qui a reçu k tours de nouvelles est une boule. Chaque cellule donne les mêmes douze réponses. La parcelle se lit comme un champ lisse. La parcelle contient une troisième direction. Tous les observateurs partagent un même ordre des événements. Une frontière pleine qui reçoit davantage d’entropie signifie un espace courbe.">
+  <img src="assets/oph-argument.png" alt="L’argument en huit images. Une cellule qui détient plus d’une unité en paie une à la voisine que montre son aiguille et lui remet chaque registre qu’elle détient, et les paiements s’arrêtent. Tout ordre de travail laisse une seule réponse. Un journal qui a reçu k tours de nouvelles est une boule. Chaque cellule donne les mêmes douze réponses. La parcelle se lit comme un champ lisse. La parcelle contient une troisième direction. Tous les observateurs partagent un même ordre des événements. Une frontière pleine qui reçoit davantage d’entropie signifie un espace courbe.">
 </p>
 
 ### 1. La machine : la couche 1 calcule les lois
@@ -207,67 +216,71 @@ Prenez un icosaèdre, le dé à vingt faces, et divisez chaque triangle en quatr
 encore et encore. Chaque triangle abrite un *observateur natif*, un
 **échosaèdre** : une cellule icosaédrique à douze ports, dont trois mènent à ses
 voisins. Les observateurs natifs ne sont pas conscients et ne pensent pas. Chacun
-exécute la même règle fixe. Nous cherchons la loi de réparation unificatrice,
-celle avec laquelle les observateurs reconstruisent exactement notre Univers.
-Son candidat de référence est **[Janus](model/candidate_laws/janus/README.md)** :
-une face de sa comparaison regarde en arrière vers la dernière réponse, l’autre
-en avant vers la prochaine demande.
+exécute la même règle fixe, la loi de réparation. Son candidat de référence
+s’appelle la réparation indexée par niveau, parce que la même règle s’exécute
+sans changement sur la sphère de toute taille.
 
-Chaque cellule garde l’une des douze directions de son icosaèdre. Une voisine lui
-demande une direction. La cellule tire une direction de référence privée, lui
-compare sa direction précédente et la direction demandée, puis communique les
-deux signes. Si les signes concordent, la direction demandée est confirmée ;
-s’ils diffèrent, elle est inversée, et la cellule garde le résultat comme
-nouvelle direction. Les deux cellules consignent tout l’échange. Chaque cellule
-répond une fois à chacune de ses trois voisines, scelle ces réponses avec les
-trois qu’elle a reçues, puis transmet chaque registre scellé qu’elle détient,
-jusqu’à ce que chaque cellule détienne le sceau de toutes les autres.
+Chaque cellule détient quelques unités, une aiguille qui montre l’une de ses
+trois voisines, et un journal. Une cellule qui détient plus d’une unité en paie
+une à la voisine que montre son aiguille, avance l’aiguille vers la voisine
+suivante et remet avec l’unité chaque registre qu’elle détient. La cellule qui
+paie inscrit un débit, celle qui reçoit un crédit, et aucun registre n’est
+jamais révisé. Chaque crédit fait aussi tourner l’aiguille d’horloge de la
+cellule qui reçoit.
 
-C’est là tout le programme. La sphère part de tirages aléatoires, c’est-à-dire
-de rien, et les cellules réparent jusqu’à ce que chaque question ait reçu sa
-réponse et que chaque registre ait été livré. Les tests portent sur des écrans
-de 20 et de 80 cellules.
+C’est là tout le programme. La sphère part d’une ouverture qui accorde des
+unités et nomme les cellules qui gardent ce qu’elles reçoivent, et les paiements
+s’arrêtent d’eux-mêmes. Les tests portent sur des sphères complètes de 20 à
+20 480 cellules et sur des régions de la sphère de niveau 202.
 
-- **Une seule histoire, et aucun véritable état de repos.** Quel que soit l’ordre
-  dans lequel les voisines répondent, chaque cellule finit avec les mêmes
-  registres. Aucun registre ne porte d’horaire maître, et rien ne marque qui est
-  vraiment au repos.
+- **Une seule histoire dans tout ordre de travail.** Avec une priorité fixée
+  entre les paiements qui arrivent ensemble, tout ordre de travail indépendant
+  finit avec les mêmes stocks, le même nombre de paiements par chaque passerelle
+  et les mêmes registres. L’ouverture et cette priorité sont fournies.
   [Démonstration](#une-seule-histoire-pour-de-nombreux-observateurs)
 - **Les forces du Modèle standard.** Leur algèbre, su(3) ⊕ su(2) ⊕ u(1), est
   celle des réponses fidèles des douze ports. Les concepteurs installent cette
-  réponse, et elle passe les tests du théorème. [Démonstration](#forces-et-matière)
-- **Un seul résultat et la prédiction suivante.** Pour les questions testées,
-  les chances que les deux signes diffèrent sont celles d’une mesure quantique
-  sur un système à deux niveaux. Les concepteurs choisissent comment la référence
-  privée est tirée, et deux des mesures que les observateurs peuvent faire n’ont
-  pas d’expérience commune : la règle quantique complète est donc ouverte.
+  réponse, et elle passe les tests du théorème. Un paiement ordinaire consigne
+  sa passerelle et n’applique aucune réponse. [Démonstration](#forces-et-matière)
+- **Les clics et leurs chances.** Un détecteur monté sur une cellule inscrit
+  ses propres arrivées, et deux lecteurs retrouvent une même coïncidence une fois
+  la sphère stabilisée. Les chances d’un clic et la mise à jour après une mesure
+  sont fournies : la règle quantique complète est donc ouverte sur la loi.
   [Démonstration](#la-théorie-quantique-dans-les-registres)
-- **Un ensemble causal et un espace-temps courbe.** Les registres de qui a lu le
-  registre de qui forment un seul ordre causal, l’objet de départ de la théorie
-  des ensembles causaux, et chaque observateur le reconstruit à partir de son
-  propre livre. Sur 80 cellules, ses 1 200 événements s’ajustent à un
-  espace-temps courbe à trois dimensions d’espace et une de temps. Cet
-  espace-temps est construit pour s’ajuster à l’ordre, d’autres géométries s’y
-  ajustent aussi, et un top n’a pas de durée en secondes.
-  [Ordre causal](model/candidate_laws/janus/FIELDS.md#consensus-order)
-- **Un champ dans la limite continue.** Sur des écrans plus fins, les totaux des
-  registres qui arrivent tendent vers un champ gaussien sur la surface dont les
-  corrélations sont les aires que partagent des hexagones qui grandissent, et ce
-  champ obéit à une équation locale le long de six directions. Il décrit la
-  propagation de l’information reçue. Un champ quantique qui se propage est
-  ouvert.
-  [Limite continue](model/candidate_laws/janus/FIELDS.md#continuum-limit)
+- **Un ensemble causal et un espace-temps courbe.** Un débit et son crédit
+  nomment un même contact, et chaque registre nomme les registres sur lesquels
+  il repose. Ensemble, ils forment un seul ordre causal, l’objet de départ de la
+  théorie des ensembles causaux, et chaque observateur en reconstruit sa part à
+  partir de son propre livre. Plusieurs géométries s’ajustent aux registres
+  testés, parmi elles un espace-temps courbe à trois dimensions d’espace et une
+  de temps, et un top n’a pas de durée en secondes.
+  [Article sur le modèle exécutable](paper/executable_observer_construction.pdf)
+- **Un champ de flux.** En chaque cellule, les crédits moins les débits égalent
+  la variation de son stock : les registres d’un observateur admettent donc un
+  champ de flux entiers avec un bilan local. Un champ quantique qui se propage
+  est ouvert. [Champs](#la-théorie-quantique-dans-les-registres)
 - **Les particules sont ce que les observateurs peuvent suivre.** Une particule
   est un motif durable que les observateurs peuvent suivre quand il se déplace et
-  interagit. Sur la loi de réparation, une particule qui se déplace après avoir
-  été lâchée est une question ouverte.
-  [Fiche d’évaluation](model/candidate_laws/janus/SCORECARD.md)
+  interagit. Une unité de plus à l’ouverture voyage comme une seule chaîne sans
+  branche de paiements supplémentaires, et deux groupes de lecteurs sans cellule
+  commune suivent un même manque à travers trente détections. L’identité à
+  travers une rencontre, une durée de vie et une énergie calibrée sont ouvertes.
+  [Exécutions](https://floatingpragma.ai/experiments/)
+
+**L’esquisse.** Les observateurs tardifs que les articles comparent avec nous
+lisent des instruments calibrés, des chances d’un clic jusqu’à un décalage vers
+le rouge. Une seconde forme de la loi, l’esquisse, fournit chaque réponse
+d’instrument dont ils ont besoin pour retrouver la physique standard : ses
+lectures sur la sphère de niveau 202 égalent donc les nôtres par construction
+partout où une pièce fournie les porte. Les pièces fournies sont retirées une à
+une. Une pièce part quand des registres de la règle prédisent la lecture qu’elle
+fournissait, sous un contrôle qui aurait pu échouer.
 
 **Où les idées se rejoignent.** L’ordre des registres est un ensemble causal au
-sens de Bombelli, Lee, Meyer et Sorkin. La loi calcule avec des bits signés et
-compte des signes sur un ensemble fini de directions, ce qui la place à côté de
-la physique des chaînes de bits de H. Pierre Noyes et David McGoveran et des
-travaux de Michael Manthey sur le calcul distribué. Une seule histoire pour tout
+sens de Bombelli, Lee, Meyer et Sorkin. La règle de paiement est un routeur à
+rotor, un réseau abélien au sens de Bond et Levine et un parent du tas de sable
+de Bak, Tang et Wiesenfeld, où tout ordre de travail donne les mêmes comptes
+finaux, comme Dhar l’a montré pour le tas de sable. Une seule histoire pour tout
 ordre de travail, c’est le lemme de Newman, la même propriété qui donne
 l’invariance causale dans le modèle de Wolfram.
 
@@ -390,18 +403,21 @@ avant les observations qui décident de chaque test.
 ## À voir
 
 - **[Large Defect Collider](https://ldc.floatingpragma.ai/)** : exécutez la loi
-  de réparation dans votre navigateur et rejouez ce qu’enregistre un
-  observateur nommé, sur des sphères de 20 cellules à plusieurs millions et sur
-  une tranche de l’écran de niveau 202.
+  de réparation dans votre navigateur, rejouez les sphères stabilisées que
+  citent les articles et lisez ce qu’un observateur nommé enregistre dans son
+  propre livre.
 - **[Expériences](https://floatingpragma.ai/experiments/)** : chaque sphère
-  stabilisée, avec ses données et ses sommes de contrôle.
+  stabilisée, avec ses données et ses sommes de contrôle, en téléchargement et
+  par une API.
 - **[Livre](https://oph-book.floatingpragma.ai/)** : toute l’histoire, pour tout lecteur.
 
 ## À exécuter
 
-Le [guide du modèle](model/README.md) montre comment rejouer la loi de
-réparation ou en essayer une autre. Le [guide de reproduction](REPRODUCE.md)
-part d’un clone vierge.
+Chaque exécution de la loi de réparation que citent les articles se
+[télécharge](https://floatingpragma.ai/experiments/) avec ses sommes de
+contrôle. Le [guide du modèle](model/README.md) montre comment rejouer les lois
+candidates antérieures ou en essayer une autre. Le
+[guide de reproduction](REPRODUCE.md) part d’un clone vierge.
 
 ## À lire
 
@@ -426,26 +442,29 @@ anglais.
 les observateurs reconstruisent exactement notre Univers.** C’est le but
 principal du projet. Cette loi doit donner ensemble la mesure quantique, la
 symétrie de jauge, une géométrie relativiste en 3+1 dimensions et la
-gravitation d’Einstein. Son candidat de référence est Janus. Sur Janus, les
-observateurs s’accordent sur une seule histoire. L’ordre de leurs registres est
-un ensemble causal qui s’ajuste à un espace-temps courbe en 3+1 dimensions
-parmi d’autres géométries, et l’arrivée des registres a une limite continue
-avec une équation de champ locale. Les
-concepteurs fournissent le tirage de la référence privée qui sous-tend les
-chances quantiques, ainsi que la réponse à douze directions. Les horloges, les
-distances, une particule qui se déplace et la gravitation sont ouvertes. Les
-[exigences](model/candidate_laws/REQUIREMENTS.md) et la
-[fiche d’évaluation](model/candidate_laws/janus/SCORECARD.md) suivent les quatre
-dérivations sur cette loi. Une fois les quatre fermées, l’étape suivante est de
-vérifier les 31 critères d’OpenWave.
+gravitation d’Einstein. Son candidat de référence est la réparation indexée
+par niveau. Sur elle, les observateurs s’accordent sur une seule histoire et un
+seul ordre causal, chaque observateur a une horloge dans ses crédits, et
+plusieurs géométries s’ajustent aux registres testés, parmi elles un
+espace-temps courbe en 3+1 dimensions. L’ouverture, la priorité entre les
+paiements qui arrivent ensemble, les poids de l’horloge et la réponse des douze
+ports sont fournis, et l’esquisse fournit les réponses d’instrument des
+observateurs tardifs et les retire une à une. Ouverts sur la loi : des chances
+de clic qu’aucune pièce fournie ne fixe, des questions qui ne commutent pas,
+une réponse des ports sur des registres que les observateurs suivent, une
+portée latérale avec une horloge calibrée indépendamment, et une région à son
+plafond d’entropie à volume fixé. Les
+[exigences](model/candidate_laws/REQUIREMENTS.md) disent ce qu’une loi doit
+établir. Une fois ces dérivations fermées, l’étape suivante est de vérifier les
+31 critères d’OpenWave.
 
-[Lire la loi de réparation et sa fiche d’évaluation](model/candidate_laws/janus/README.md)
+[Lire la loi de réparation, ses exécutions et ses pièces fournies](paper/executable_observer_construction.pdf)
 
 ## Où se trouve quoi
 
 | Chemin | Contenu |
 | --- | --- |
-| [model/](model/README.md) | La loi de réparation, la recherche de lois et l’archive des essais antérieurs |
+| [model/](model/README.md) | La recherche de lois, les lois candidates antérieures et l’archive des essais antérieurs |
 | [paper/](paper/README.md), [flagship/](flagship/), [extra/](extra/README.md), [cosmology/](cosmology/) | Les articles |
 | [Lean/](Lean/) | Les preuves vérifiées par machine |
 | [code/](code/README.md) | Les calculs qui accompagnent les articles |

@@ -7,12 +7,14 @@ claims. These artifacts let a reader recompute the
 finite and numerical parts, inspect their inputs, and see which physical bridge
 each result requires.
 
-The executable model runs the [repair law](../model/candidate_laws/janus/README.md) on screens
-of 20 and 80 cells. On it observers agree on one history, the tested questions have the odds of
-a qubit measurement under a supplied draw, and the causal order of the records admits a curved
-3+1D realization among other geometries. Calibrated clocks and ranges, a particle that moves
-after release and gravity are open research on that law, as its
-[scorecard](../model/candidate_laws/janus/SCORECARD.md) records. This directory contains
+The papers use level-indexed repair as the repair law. Its settled spheres are
+[public with their data](https://floatingpragma.ai/experiments/), and the
+[executable-model paper](../paper/executable_observer_construction.pdf) says which theorem
+premises its records discharge: observers agree on one history and one causal order, every
+observer has a clock in its credits, and several geometries fit the tested records. Click odds
+that no supplied piece fixes, a calibrated distance, a particle that keeps its identity and
+gravity are open research on that law. The runnable model in [`../model/`](../model/README.md)
+replays the earlier reference law. This directory contains
 supporting component calculations; their source-specific hypotheses are stated individually.
 
 The strongest artifacts are small and exact: finite repair checks, the
@@ -26,7 +28,7 @@ the theorem or physical carrier named by that branch.
 
 | Surface | What to inspect |
 | --- | --- |
-| [`../model/candidate_laws/janus/`](../model/candidate_laws/janus/README.md) | The executable model: the repair law, its settled screens and the books that named cells receive |
+| [`../model/candidate_laws/janus/`](../model/candidate_laws/janus/README.md) | The earlier reference law, its settled screens and the books that named cells receive |
 | [`consensus/`](consensus/) | Finite patch-net repair, schedule independence, and reference-architecture benchmarks |
 | [`geometry/`](geometry/) | Screen incidence, modular clocks, event reconstruction, causal cones, and Einstein-branch receipts |
 | [`m1_operational_clocks/`](m1_operational_clocks/) | Massive charged flights, all-band speed bounds, resolved local reads and an observable moving clock |

@@ -10,9 +10,13 @@
 
 ## Current laws
 
-### Reference · Janus
+### Reference · level-indexed repair
 
-We are looking for the final repair law: the unifying law with which observers reconstruct exactly our universe. [Janus](janus/README.md) is the reference candidate. One neighbour asks for a direction. The other checks its previous direction and the request against one private reference direction and sends both signs, and the questioner confirms or reverses the request. A qubit predicts the full new page on the twelve directions. A [direct calculation](janus/DIRECT.md) recovers the same signed journals as local repair. The [order and field tests](janus/FIELDS.md) give a curved 3+1D realization of the finite order and a classical field of arriving records. Early neighbour memory, the full quantum measurement rule and an excitation that moves after release remain open. [Scorecard](janus/SCORECARD.md)
+We are looking for the final repair law: the unifying law with which observers reconstruct exactly our universe. The papers use level-indexed repair as the reference candidate: one local rule at every size, in which a cell with more than one unit pays one to the neighbour its hand shows and hands over every record it holds. The [executable-model paper](../../paper/executable_observer_construction.pdf) states the rule, its proofs, its supplied pieces and the standing of every requirement row, and its settled spheres are [public with their data](https://floatingpragma.ai/experiments/).
+
+### Earlier reference · Janus
+
+[Janus](janus/README.md) was the reference candidate before level-indexed repair, and its package stays here for replay. One neighbour asks for a direction. The other checks its previous direction and the request against one private reference direction and sends both signs, and the questioner confirms or reverses the request. A qubit predicts the full new page on the twelve directions. A [direct calculation](janus/DIRECT.md) recovers the same signed journals as local repair. The [order and field tests](janus/FIELDS.md) give a curved 3+1D realization of the finite order and a classical field of arriving records. Early neighbour memory, the full quantum measurement rule and an excitation that moves after release remain open. [Scorecard](janus/SCORECARD.md)
 
 The [archive](../archived_laws/README.md) preserves earlier laws, including the earlier reference candidates, with their scorecards and reproducible comparisons.
 

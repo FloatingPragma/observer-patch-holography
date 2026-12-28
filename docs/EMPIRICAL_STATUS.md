@@ -45,8 +45,9 @@ DESI therefore asks for a stronger vacuum or a longer ruler.
 
 Status: a theorem with declared premises, the Level 202 sphere as input, the
 screen as horizon and a fixed screen count. The stored records of the
-[repair law](../model/candidate_laws/janus/README.md) cover screens of 20 and 80
-cells and reach no Level 202 sphere. The premise that the screen is a late
+[repair law](../paper/executable_observer_construction.pdf) cover complete
+spheres of up to 20,480 cells and bounded regions of the Level 202 sphere, and
+none of them reads the horizon. The premise that the screen is a late
 observer's horizon, with its units and calibration, is open research on that law
 (OPH-20).
 
