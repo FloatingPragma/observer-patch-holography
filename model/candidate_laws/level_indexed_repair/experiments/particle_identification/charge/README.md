@@ -4,6 +4,8 @@
 
 A [return through the source region](return/README.md) gives a sharper test. For each of the three source readings a flight can pay any of three final witnesses. On the same launcher and reading, an earlier payment off the outward route changes the later witness when the very same flight returns there.
 
+With two inputs, [18 of the 85 reporters](loop/README.md) recover the two increments separately after the flights meet. The same joint books permit four matches of incoming excesses to outgoing payments.
+
 ## What the receiver sees
 
 On the prepared complete Level 202 sphere, open a single grant at one of three registers. Keep the other grants, ready doors and stocks fixed. Registers are twice a physical triangle number plus its lane. A credit counts a payment received by the named register. The indices along a route below count transfers and imply no common elapsed time.
