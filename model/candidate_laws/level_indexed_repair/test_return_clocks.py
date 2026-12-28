@@ -15,6 +15,10 @@ predict = import_module(f"{PACKAGE}.reciprocal_beams.return_clocks.predict")
 HERE = Path(__file__).parent / "experiments/transverse_survey/reciprocal_beams/return_clocks"
 
 
+def test_caller_memory():
+    subprocess.run([sys.executable, "-IBS", str(HERE / "kick_precision.py")], check=True)
+
+
 def test_replay():
     subprocess.run([sys.executable, "-IBS", str(HERE / "audit_returns.py")], check=True)
     data = json.loads((HERE / "readings.json").read_text(encoding="utf-8"))

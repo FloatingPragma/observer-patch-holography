@@ -43,3 +43,29 @@ A+C-2B > (22+31-2\cdot28)\frac73-(130+187-2\cdot168)\frac7{19}=0.
 $$
 
 The strict sign uses the excluded upper ends of the intervals. The six-payer lookback is therefore sharp for this class. It bounds how far back a suffix rule must look. It gives no memory bound for a different clock, variable travel times, a different rule for other turns or a reader with internal state.
+
+## What would the caller need to imitate recoil?
+
+On a **different mount**, [2035's two echoes from 2044](../../../particle_identification/joint/coast_masses/kicks/NATIVE.md) give an interval ratio $K=r/s$ and a proposed velocity $u=(K-1)/(2\sqrt K)$. On the paid credit clock the response repeats with period three in the spending arm. Keep that result. The following sensitivity test asks how much freedom an alternative, programmable clock would need to make $u$ affine in the dose. It tests local dates at 2035 only.
+
+**A resolution bound from the zero-dose controls.** Use the three starts of the target at dose zero. Require a common velocity for these starts. Allow each caller entry stamped $c$ a finer date in $[c,c+w)$ with $0<w\le 1$, in strict local order. A deterministic caller must assign identical offsets on identical local prefixes. The four stamps are $0,s,s,s+4$ for the first question, first reply, second question and second reply. The three starts give $s=2,3,4$. The first question has the same local prefix, so its offset $a$ is common. A shared $K$ must satisfy
+
+$$
+\frac{4-w}{2+w-a}< K < \frac{4+w}{4-a}.
+$$
+
+Cross multiplication gives $8-10w-w^2+2aw<0$. A width at or below $\sqrt{33}-5$ credits (about 0.745) therefore excludes even a common intercept.
+
+The bound is sharp as an infimum. For larger widths choose $a>0$ small enough to leave a strict overlap and choose $K$ inside. Put the first reply at $s+b$, launch again at $s+b+e$ and put the final reply at $s+4+H-b$, with $H$ just below $w$ and $e>0$ small. Then
+
+$$
+b=\frac{4+H-K(s+e-a)}{2+K}.
+$$
+
+At $H=w,e=0$ the two strict bounds ensure $0<b<w$ for every $s$. By continuity choose $H<w$ and $e>0$ with $0<b<H$ and $b+3e<w$. The two other issues on each turn follow its question at offsets $e,2e$ from that question. Intervening receipts from 2038 can be dated at their stamped integers. The caller first needs $s$ when the first reply arrives. This construction allows a sufficiently small change of either sign in the slope for the finite spending panel if the caller remembers the preparation.
+
+**Four distinguishable earlier histories are necessary and sufficient in this class.** On the spending panel, doses 0 (one-door shift), 1, 4 and 7 give byte-identical inquiry words at 2035. A deterministic clock that uses the inquiry plus fewer than four distinct prior conditions must identify at least two of these readings. A common affine response with nonzero slope requires four different values. Count any retained absolute credit or origin information used by the rule as prior memory.
+
+Conversely, 2035 received $n=0,1,2,3$ payments before the inquiry in these four trials. On all ten spending trials, including both zero-dose controls, the caller can form $j=0$ if $n=0$ and $j=3n+2-s$ otherwise. This equals the dose on this menu. At width 0.8 the [exact check](kick_precision.py) sets $a=0.005,e=0.001,H=0.797$. It verifies that $u=1/13+\sigma j/10000$ works for each $\sigma=-1,0,1$ by bounding $K$ between 1.16 and 1.18. All eight storage trials have identical earlier caller records and inquiries. No deterministic rule using those entries can split them.
+
+These three slopes are **deliberately programmed counterexamples**. The wider clock can use information about the preparation to imitate a response. These dates have no independent calibration or claimed agreement with other instruments. A useful control is to reset the caller at the inquiry grant, keep its incoming clock stream, and require a second instrument to date the same questions and replies independently.

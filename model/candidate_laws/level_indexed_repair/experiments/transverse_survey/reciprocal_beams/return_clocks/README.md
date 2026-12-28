@@ -59,14 +59,19 @@ All 432 hidden increments and 144 return counts matched. The controls change a r
 
 The forecast uses a potentially large pool of reports assembled by the experimenter. Delivery of that pool to a single observer would itself need a protocol. The comparisons establish receipt counts with supplied clearances and releases. An [alternative timing assignment](TIMING.md) fits all 96 alternating trials with a common travel time when one relay varies its wait. Inferring a gravitational delay from these counts would require independently distinguishing travel from service and calibrating elapsed time. OPH-09 stays partial and OW-27 conditional.
 
+## A control for a mass experiment
+
+On the separate [two-echo experiment](../../../particle_identification/joint/coast_masses/kicks/README.md), 2035 has identical inquiry words at four doses including an opening-door control. Keeping four distinct earlier histories lets a programmable caller clock imitate either sign of a dose response if the timing windows are wide enough. The [sharp resolution bound](TIMING.md#what-would-the-caller-need-to-imitate-recoil) gives a way to challenge this alternative. The measured integer credits retain their original cyclic response.
+
 ## Replay
 
-From the repository root, use Python 3.12 with assertions enabled. The first command checks the archived books and both reports using the standard library. The next three use NumPy and the native C service on Linux. They compare their results with the archives without replacing them.
+From the repository root, use Python 3.12 with assertions enabled. The first two commands check the archived books and reports using the standard library. The next three use NumPy and the native C service on Linux. They compare their results with the archives without replacing them.
 
 ```sh
 law=model/candidate_laws/level_indexed_repair
 d=$law/experiments/transverse_survey/reciprocal_beams/return_clocks
 python -IBS "$d/audit_returns.py"
+python -IBS "$d/kick_precision.py"
 python -IB "$d/acquire_clocks.py"
 python -IB "$d/acquire_whole.py"
 python -IB "$d/acquire_future.py"
