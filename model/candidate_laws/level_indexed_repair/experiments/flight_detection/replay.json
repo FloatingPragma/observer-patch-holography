@@ -1,0 +1,108 @@
+{
+  "id": "flight-detection",
+  "title": "Two paid tests of a moving original",
+  "rows": [
+    "OW-04"
+  ],
+  "preparation": "Bounded Level 202, seed 1499, grant 15. At station 72’s named issue to 49, withhold or admit a reference. In separate tests 51 and 103 each fire one meter unit after forwarding the original.",
+  "scope": "Distinguishes a prior reference encounter in the detector’s own records and follows the original through a separate, paid meter operation. Identification is conditional on known funding. A portable particle property remains open.",
+  "frames": [
+    {
+      "label": "Release the reference or withhold it",
+      "substrate": "The one freely released original reaches station 49 on side-2 ticket 581 from station 72. At that paid event, 72 can admit a separate reference.",
+      "observer": "Stations 72 and 49",
+      "clock": "72 credit 1740 · 49 credit 1811",
+      "reading": "The two preparations share every earlier payment. Each detector is armed in its own copy of the same trial.",
+      "values": [
+        {
+          "label": "Initial holder of the original",
+          "value": "49"
+        },
+        {
+          "label": "Reference source when admitted",
+          "value": "72"
+        }
+      ]
+    },
+    {
+      "label": "Interrogate the original at 51",
+      "substrate": "76 pays 51 on side 0, ticket 551, in both runs. The original funds that receipt and the immediate onward issue.",
+      "observer": "Station 51 and its two possible readout neighbours",
+      "clock": "51 credit 1739 or 1740",
+      "reading": "Ordinary service sends a fresh meter unit immediately after the forwarding issue. Its first payee agrees with the earlier route forecast in both preparations.",
+      "values": [
+        {
+          "label": "Reference withheld",
+          "value": "51 → 76 · recipient credit 1651"
+        },
+        {
+          "label": "Reference admitted",
+          "value": "51 → 72 · recipient credit 1744"
+        },
+        {
+          "label": "Prior receipts funded by the reference",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "label": "Interrogate the original at 103",
+      "substrate": "138 pays 103 on side 1, ticket 514, in both runs. The original funds that receipt and the immediate onward issue.",
+      "observer": "Station 103 and its two possible readout neighbours",
+      "clock": "103 credit 1663 or 1664",
+      "reading": "Ordinary service sends a fresh meter unit immediately after the forwarding issue. Its first payee agrees with the earlier route forecast in both preparations.",
+      "values": [
+        {
+          "label": "Reference withheld",
+          "value": "103 → 138 · recipient credit 1540"
+        },
+        {
+          "label": "Reference admitted",
+          "value": "103 → 136 · recipient credit 1701"
+        },
+        {
+          "label": "Prior receipts funded by the reference",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "label": "Leave the detector shut",
+      "substrate": "At station 103 with the reference withheld, compare firing the paid meter and withholding its unit.",
+      "observer": "Station 138",
+      "clock": "Credit 1540 · entry 3082",
+      "reading": "The very same ticket can be paid by the original. The listener’s receipt alone cannot authenticate the meter grant.",
+      "values": [
+        {
+          "label": "Payer",
+          "value": "103"
+        },
+        {
+          "label": "Ticket ordinal",
+          "value": "556"
+        },
+        {
+          "label": "Mask",
+          "value": "31"
+        }
+      ]
+    },
+    {
+      "label": "Place the extra unit with the original",
+      "substrate": "Fund the reference at occupied station 49 instead of 72. The first debit now has two possible funders.",
+      "observer": "Station 49 and the readout at 76",
+      "clock": "49 credit 1811 · entry 3625",
+      "reading": "Station 51 still sends its meter to 76. Two legal assignments of the initial units give the same observed result.",
+      "values": [
+        {
+          "label": "Eligible initial units",
+          "value": "2"
+        },
+        {
+          "label": "Meter destination",
+          "value": "76"
+        }
+      ]
+    }
+  ]
+}

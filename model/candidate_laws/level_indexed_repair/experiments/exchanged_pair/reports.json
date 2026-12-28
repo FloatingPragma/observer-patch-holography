@@ -1,0 +1,373 @@
+{
+  "seed": 1777,
+  "placement": 1,
+  "clockOwners": [
+    0,
+    11
+  ],
+  "opening": "41ff2a3bb627d285d7e3d4f51ffbe77756f4926f826523b4f1ec349887f3a54a",
+  "acquisitionSHA256": "4e3ef2c6988e220a37dcd959e541b53b2a40163d87ced2416d4cbe9f32c2ced7",
+  "commonFields": "Contact, word and mask, event entry and own credit, next door, stocks, outgoing counts, carried and retained original pages. Compared on unchanged contacts/order. The installed public journals include the local funding record.",
+  "instrumentation": "The two owners retain a per-credit foreign front. Every working station accepts, merges and forwards the two owners' clock reports. All sampled report values are on actual payments; the third station 25 confirms the forwarded payload. At a direct 0/11 contact the extra apparatus fields are jointly checked, without giving either owner a remote funding log.",
+  "readings": {
+    "0": {
+      "publicJournalEqual": true,
+      "publicJournalSHA256": "c1189ba43017b8366bcf8ae2dac3b2f1e33ebd88511bd2e542dd9edacacd8571",
+      "fullPublicEntriesComparedIncludingOpening": 206,
+      "clockFrontInstalled": true,
+      "liveLocalRows": [
+        {
+          "entry": 202,
+          "credit": 99,
+          "kind": "issue",
+          "ticket": [
+            0,
+            1,
+            35
+          ],
+          "jointCarried": [
+            99,
+            97
+          ],
+          "singleCarried": [
+            99,
+            97
+          ],
+          "jointRetained": [
+            99,
+            97
+          ],
+          "singleRetained": [
+            99,
+            97
+          ],
+          "differingFields": [],
+          "jointFullReadoutSHA256": "bd4c34ba0c7b753a4f0acbfb14467bec02b793e944cf5cb68b35a488eda12d8d",
+          "singleFullReadoutSHA256": "bd4c34ba0c7b753a4f0acbfb14467bec02b793e944cf5cb68b35a488eda12d8d"
+        },
+        {
+          "entry": 203,
+          "credit": 100,
+          "kind": "receipt",
+          "ticket": [
+            11,
+            2,
+            34
+          ],
+          "jointCarried": [
+            99,
+            99
+          ],
+          "singleCarried": [
+            99,
+            99
+          ],
+          "jointRetained": [
+            100,
+            99
+          ],
+          "singleRetained": [
+            100,
+            99
+          ],
+          "differingFields": [],
+          "jointFullReadoutSHA256": "0eb62ca810502a8e64bb13c634c4f2aaf71114a260f2df78677add998ada6ae3",
+          "singleFullReadoutSHA256": "0eb62ca810502a8e64bb13c634c4f2aaf71114a260f2df78677add998ada6ae3"
+        },
+        {
+          "entry": 204,
+          "credit": 100,
+          "kind": "issue",
+          "ticket": [
+            0,
+            2,
+            35
+          ],
+          "jointCarried": [
+            100,
+            99
+          ],
+          "singleCarried": [
+            100,
+            99
+          ],
+          "jointRetained": [
+            100,
+            99
+          ],
+          "singleRetained": [
+            100,
+            99
+          ],
+          "differingFields": [],
+          "jointFullReadoutSHA256": "404a9fab602222ae2fb3a23d184d23a1a33f8993435af421272a39c92aad8d12",
+          "singleFullReadoutSHA256": "404a9fab602222ae2fb3a23d184d23a1a33f8993435af421272a39c92aad8d12"
+        },
+        {
+          "entry": 205,
+          "credit": 101,
+          "kind": "receipt",
+          "ticket": [
+            5,
+            0,
+            34
+          ],
+          "jointCarried": [
+            100,
+            99
+          ],
+          "singleCarried": [
+            100,
+            99
+          ],
+          "jointRetained": [
+            101,
+            99
+          ],
+          "singleRetained": [
+            101,
+            99
+          ],
+          "differingFields": [],
+          "jointFullReadoutSHA256": "b06f1554b5ad41a0271dc018c444e8181d347e79ab56750e146625dff7c06b2f",
+          "singleFullReadoutSHA256": "b06f1554b5ad41a0271dc018c444e8181d347e79ab56750e146625dff7c06b2f"
+        }
+      ]
+    },
+    "8": {
+      "publicJournalEqual": true,
+      "publicJournalSHA256": "4ee55664efcefcadaf44b52a46d7b5c0f6f4009cc503918f16e73c5aa9ec23ff",
+      "fullPublicEntriesComparedIncludingOpening": 190,
+      "clockFrontInstalled": false,
+      "liveLocalRows": [
+        {
+          "entry": 184,
+          "credit": 90,
+          "kind": "issue",
+          "ticket": [
+            8,
+            0,
+            32
+          ],
+          "jointCarried": [
+            99,
+            98
+          ],
+          "singleCarried": [
+            99,
+            98
+          ],
+          "jointRetained": [
+            99,
+            98
+          ],
+          "singleRetained": [
+            99,
+            98
+          ],
+          "differingFields": [],
+          "jointFullReadoutSHA256": "abefd7a1c3e81d6b3efa2118ac0c53bc5c5dcdd0542ee27c6d3bf7ce6c6bc050",
+          "singleFullReadoutSHA256": "abefd7a1c3e81d6b3efa2118ac0c53bc5c5dcdd0542ee27c6d3bf7ce6c6bc050"
+        },
+        {
+          "entry": 185,
+          "credit": 91,
+          "kind": "receipt",
+          "ticket": [
+            5,
+            2,
+            34
+          ],
+          "jointCarried": [
+            100,
+            99
+          ],
+          "singleCarried": [
+            99,
+            98
+          ],
+          "jointRetained": [
+            100,
+            99
+          ],
+          "singleRetained": [
+            99,
+            98
+          ],
+          "differingFields": [
+            "carriedClock",
+            "retainedClock"
+          ],
+          "jointFullReadoutSHA256": "a99e1468b3047d8bed5dd29a40cb874f289fa294f69974d9a286030662b24dc0",
+          "singleFullReadoutSHA256": "71df7b0a6566f65628ac7458c29d422cdcd1d057d3436f0b765d9813ab2c9d0d"
+        },
+        {
+          "entry": 186,
+          "credit": 91,
+          "kind": "issue",
+          "ticket": [
+            8,
+            1,
+            32
+          ],
+          "jointCarried": [
+            100,
+            99
+          ],
+          "singleCarried": [
+            99,
+            98
+          ],
+          "jointRetained": [
+            100,
+            99
+          ],
+          "singleRetained": [
+            99,
+            98
+          ],
+          "differingFields": [
+            "carriedClock",
+            "retainedClock"
+          ],
+          "jointFullReadoutSHA256": "a65113d7390966dd75a25cd97b8ae616abdbb6ae19f56f4b3830af26f0e18634",
+          "singleFullReadoutSHA256": "e0a9589b629d0c5386e163f27b550ef9834efd51298a17dae9e59caef70e1a27"
+        },
+        {
+          "entry": 187,
+          "credit": 92,
+          "kind": "receipt",
+          "ticket": [
+            25,
+            2,
+            27
+          ],
+          "jointCarried": [
+            100,
+            99
+          ],
+          "singleCarried": [
+            99,
+            98
+          ],
+          "jointRetained": [
+            100,
+            99
+          ],
+          "singleRetained": [
+            99,
+            98
+          ],
+          "differingFields": [
+            "carriedClock",
+            "retainedClock"
+          ],
+          "jointFullReadoutSHA256": "050b3676f6a5bc0b729ac8b17e04acce0fbe6d16c71711c7795d43a30d4b4c6f",
+          "singleFullReadoutSHA256": "acdfe187ce31ffcc92bb2fc4c8cdeaff3be2220ac3987547cd713eba2835c976"
+        },
+        {
+          "entry": 188,
+          "credit": 92,
+          "kind": "issue",
+          "ticket": [
+            8,
+            2,
+            32
+          ],
+          "jointCarried": [
+            100,
+            99
+          ],
+          "singleCarried": [
+            99,
+            98
+          ],
+          "jointRetained": [
+            100,
+            99
+          ],
+          "singleRetained": [
+            99,
+            98
+          ],
+          "differingFields": [
+            "carriedClock",
+            "retainedClock"
+          ],
+          "jointFullReadoutSHA256": "cb73e88860cf528fd4a84472396d876ff168f65fab16dd01be6bb187d0dbb58f",
+          "singleFullReadoutSHA256": "143ea51e13f88b6095141603c4e2ee2e10e5cb2aa9c38e312d23d309eb9772d5"
+        },
+        {
+          "entry": 189,
+          "credit": 93,
+          "kind": "receipt",
+          "ticket": [
+            7,
+            0,
+            32
+          ],
+          "jointCarried": [
+            100,
+            99
+          ],
+          "singleCarried": [
+            99,
+            98
+          ],
+          "jointRetained": [
+            100,
+            99
+          ],
+          "singleRetained": [
+            99,
+            98
+          ],
+          "differingFields": [
+            "carriedClock",
+            "retainedClock"
+          ],
+          "jointFullReadoutSHA256": "b82f89ef5300bf59dae6262ef5a0e70bfc074456d81b77fe2e7034366a59b253",
+          "singleFullReadoutSHA256": "7960d43f122d35e6eec2ca5655510cdba835cdc33762ac0d8b483eb8f0e5a867"
+        }
+      ],
+      "receiptOfForwardedReportAt25": {
+        "joint": {
+          "ticket": [
+            8,
+            1,
+            32
+          ],
+          "receiver": 25,
+          "entry": 152,
+          "credit": 75,
+          "carried": [
+            100,
+            99
+          ],
+          "merged": [
+            100,
+            99
+          ]
+        },
+        "single": {
+          "ticket": [
+            8,
+            1,
+            32
+          ],
+          "receiver": 25,
+          "entry": 152,
+          "credit": 75,
+          "carried": [
+            99,
+            98
+          ],
+          "merged": [
+            99,
+            98
+          ]
+        }
+      }
+    }
+  }
+}

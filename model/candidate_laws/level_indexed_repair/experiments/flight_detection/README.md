@@ -1,0 +1,31 @@
+# Two paid tests of a moving original
+
+**Station 51 receives the original from station 76 on side 0, ticket 551, in both preparations.** Once it has passed that unit onward, 51 admits a separate meter unit. When a reference passed through twice before the original, the meter pays **72**. With the reference withheld it pays **76**. A second detector at 103 gives an independent paid reading in its own copy of the trial. All four first destinations were specified from earlier calibration before either detector was operated. [Registered forecasts](PLAN.md) · [Five replay frames](replay.json)
+
+## The experiment
+
+**1 · Substrate.** Use the same settled bounded Level 202 bank, seed 1499, opening stock 4, placement 1, reversed receiving priority, shell preparation and fourteen cleared grants as the [grant-15 trial](../../observer_trials/README.md#a-return-to-observer-0). Grant 15 is released at station 0. Station 72 sends it to 49 on side 2, ordinal 581, at 72’s credit 1740. Station 49 receives it at credit 1811. Every prefix issue and receipt agrees with the isolated flight. At this cut the original is the sole surplus and occupies 49. Withhold or admit one extra unit at 72. This is the same physical source event as the [reference intervention](../matter_clock/TURN.md). The active meters, source control and forecasts below are new. [Native acquisition](acquire.py)
+
+**2a · Observer measurements.** In each detector run, arm either 51 or 103. It waits for its designated working ticket and sends the arriving unit onward in the ordinary way. Only then does it admit one meter unit at its own station. Both source preparations use the same detector program and pay for the same number of meter units. The next door is picked by the station’s existing cyclic hand, which the earlier encounters have advanced. Either output is a positive working payment with a recipient.
+
+| Active detector | Original’s incoming ticket (payer, side, ordinal) | Reference withheld | Reference admitted at 72 |
+| --- | --- | --- | --- |
+| 51 | (76, 0, 551) | Original arrives at 51’s credit 1739. Its meter pays **76**, received at 76’s credit **1651**. | Original arrives at credit 1740. Its meter pays **72**, received at 72’s credit **1744**. |
+| 103 | (138, 1, 514) | Original arrives at 103’s credit 1663. Its meter pays **138**, received at 138’s credit **1540**. | Original arrives at credit 1664. Its meter pays **136**, received at 136’s credit **1701**. |
+
+At 51 the reference pays both preceding receipts, (72,0,582) and (72,0,583). At 103 it pays (72,1,582) and (136,1,568). With the reference withheld, there is one earlier receipt instead, funded by the original, at either detector. Thus both receivers saw the two objects in specific local orders. In the shut reference trial both detectors read those orders on one history. The two **armed** measurements use separate forks so that a pulse from one detector cannot affect the other’s reading. Four forecasts are four controlled deterministic comparisons on this bank. [Signed words and funding entries](books.json.gz) · [Reconstructed measurements](readings.json)
+
+**2b · Shared events.** The independent reader pairs issue and receipt by payer, door, directed ordinal, opposite endpoint and complete compact payload. It reconstructs the admitted stock at every local event. When exactly one unit can fund the next debit, the individual trajectory continues. Two receipts or two eligible units before a debit end the identification. In all four primary cases this independently identifies the scheduled incoming unit **and its outgoing transfer** as the original, and the new meter payment as a distinct funded unit. The earlier source choices are recorded by the apparatus. The detector operates only on its own tickets and local clock. Comparing remote clocks requires only matching the same payment.
+
+## Where identification survives
+
+At 51 with the reference withheld, the independent reader follows the original for all **2,202** further transfers from 49 through collection and the separate meter for **1,551** transfers through a different collection. Funding the reference changes the comparison. The original still reaches collection after 1,130 transfers. The meter is uniquely identifiable for eleven transfers until it meets the reference at station 34, credit 1934. At 103 with the reference present, the original and meter become indistinguishable at station 385, credit 1603, after at least 56 and 40 uniquely attributed transfers respectively. None of those later ambiguities affect the earlier measurements. [Funding and ambiguity checker](check.py)
+
+Two controls define the result's scope.
+
+- **Close the meter.** Recipients 76, 72 and 136 have no corresponding meter ticket in their respective shut runs. The fourth case is different. Without the reference, station 138 records exactly (103,2,556), entry 3082, credit 1540 and mask 31 whether the meter at 103 fires or stays shut. The original itself pays the ticket in the shut run. Thus this recipient’s stamp alone cannot authenticate which unit paid it.
+- **Change the reference location at fixed total funding.** At the same 72→49 marker, place the extra unit at occupied station 49 instead. Its very next debit at credit 1811, entry 3625, has two eligible funders. The 51 detector still pays 76 on precisely the same issue and receiving stamp as in the original-only case. Exchanging the two source assignments at the first debit preserves the entire observed payment history. The independently funded meter remains identifiable here; the apparatus cannot say which original supplied the enrolled arrival.
+
+For **OW-04**, the positive result is a paid response to two earlier identifiable encounters, read while the original is independently followed through a fresh intervention. The meter reads **detector memory** of the preceding passages. It has no measured response to a source-independent property that travels with the original through arbitrary encounters. Charge, species, mass, phase and general particle stability remain open.
+
+From this directory run `python3 -I -S -B check.py` to verify the archived readings and replay. Run `python3 -I -B acquire.py` to resettle and repeat every primary and control run with the public native service and NumPy. Both compare their outputs with the archived data.

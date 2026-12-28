@@ -1,0 +1,293 @@
+{
+  "turnBooksSHA256": "034010a314f1dc64b1b1e8f7f26197a2fde8c4b52481c9a75f3d134f663d0e32",
+  "stamps": {
+    "136": {
+      "withheld": {
+        "incoming": [
+          1697,
+          1700,
+          1700
+        ],
+        "retained": [
+          1697,
+          1700,
+          1700
+        ],
+        "contacts": [
+          {
+            "at72": 1740,
+            "entry72": 3482,
+            "payer": 49,
+            "side": 0,
+            "ordinal": 605,
+            "payerCredit": 1810,
+            "payerEntry": 3623,
+            "lastPayerReceiptEntry": 3622,
+            "report": 1697
+          },
+          {
+            "at72": 1741,
+            "entry72": 3484,
+            "payer": 103,
+            "side": 1,
+            "ordinal": 556,
+            "payerCredit": 1663,
+            "payerEntry": 3329,
+            "lastPayerReceiptEntry": 3328,
+            "report": 1700
+          },
+          {
+            "at72": 1742,
+            "entry72": 3486,
+            "payer": 51,
+            "side": 2,
+            "ordinal": 581,
+            "payerCredit": 1738,
+            "payerEntry": 3479,
+            "lastPayerReceiptEntry": 3478,
+            "report": 1700
+          }
+        ]
+      },
+      "localGrant": {
+        "incoming": [
+          1697,
+          1697,
+          1699
+        ],
+        "retained": [
+          1697,
+          1697,
+          1699
+        ],
+        "contacts": [
+          {
+            "at72": 1740,
+            "entry72": 3482,
+            "payer": 49,
+            "side": 0,
+            "ordinal": 605,
+            "payerCredit": 1810,
+            "payerEntry": 3623,
+            "lastPayerReceiptEntry": 3622,
+            "report": 1697
+          },
+          {
+            "at72": 1741,
+            "entry72": 3485,
+            "payer": 51,
+            "side": 2,
+            "ordinal": 581,
+            "payerCredit": 1738,
+            "payerEntry": 3479,
+            "lastPayerReceiptEntry": 3478,
+            "report": 1697
+          },
+          {
+            "at72": 1742,
+            "entry72": 3487,
+            "payer": 103,
+            "side": 1,
+            "ordinal": 556,
+            "payerCredit": 1663,
+            "payerEntry": 3329,
+            "lastPayerReceiptEntry": 3328,
+            "report": 1699
+          }
+        ]
+      }
+    },
+    "0": {
+      "withheld": {
+        "incoming": [
+          1953,
+          1953,
+          1953
+        ],
+        "retained": [
+          1953,
+          1953,
+          1953
+        ],
+        "contacts": [
+          {
+            "at72": 1740,
+            "entry72": 3482,
+            "payer": 49,
+            "side": 0,
+            "ordinal": 605,
+            "payerCredit": 1810,
+            "payerEntry": 3623,
+            "lastPayerReceiptEntry": 3622,
+            "report": 1953
+          },
+          {
+            "at72": 1741,
+            "entry72": 3484,
+            "payer": 103,
+            "side": 1,
+            "ordinal": 556,
+            "payerCredit": 1663,
+            "payerEntry": 3329,
+            "lastPayerReceiptEntry": 3328,
+            "report": 1953
+          },
+          {
+            "at72": 1742,
+            "entry72": 3486,
+            "payer": 51,
+            "side": 2,
+            "ordinal": 581,
+            "payerCredit": 1738,
+            "payerEntry": 3479,
+            "lastPayerReceiptEntry": 3478,
+            "report": 1953
+          }
+        ]
+      },
+      "localGrant": {
+        "incoming": [
+          1953,
+          1953,
+          1953
+        ],
+        "retained": [
+          1953,
+          1953,
+          1953
+        ],
+        "contacts": [
+          {
+            "at72": 1740,
+            "entry72": 3482,
+            "payer": 49,
+            "side": 0,
+            "ordinal": 605,
+            "payerCredit": 1810,
+            "payerEntry": 3623,
+            "lastPayerReceiptEntry": 3622,
+            "report": 1953
+          },
+          {
+            "at72": 1741,
+            "entry72": 3485,
+            "payer": 51,
+            "side": 2,
+            "ordinal": 581,
+            "payerCredit": 1738,
+            "payerEntry": 3479,
+            "lastPayerReceiptEntry": 3478,
+            "report": 1953
+          },
+          {
+            "at72": 1742,
+            "entry72": 3487,
+            "payer": 103,
+            "side": 1,
+            "ordinal": 556,
+            "payerCredit": 1663,
+            "payerEntry": 3329,
+            "lastPayerReceiptEntry": 3328,
+            "report": 1953
+          }
+        ]
+      }
+    }
+  },
+  "matched51": [
+    {
+      "arm": "withheld",
+      "commonCutEntry": 3477,
+      "subsequentWords": "fcfa",
+      "issue": {
+        "at72": 1742,
+        "entry72": 3486,
+        "payer": 51,
+        "side": 2,
+        "ordinal": 581,
+        "payerCredit": 1738,
+        "payerEntry": 3479,
+        "lastPayerReceiptEntry": 3478,
+        "report": 1700
+      },
+      "forecast": "original"
+    },
+    {
+      "arm": "localGrant",
+      "commonCutEntry": 3477,
+      "subsequentWords": "fcfa",
+      "issue": {
+        "at72": 1741,
+        "entry72": 3485,
+        "payer": 51,
+        "side": 2,
+        "ordinal": 581,
+        "payerCredit": 1738,
+        "payerEntry": 3479,
+        "lastPayerReceiptEntry": 3478,
+        "report": 1697
+      },
+      "forecast": "reference"
+    }
+  ],
+  "sourceFunding": {
+    "withheld": [
+      [
+        1698,
+        "original"
+      ],
+      [
+        1699,
+        "original"
+      ],
+      [
+        1700,
+        "original"
+      ]
+    ],
+    "localGrant": [
+      [
+        1698,
+        "original"
+      ],
+      [
+        1699,
+        "reference"
+      ],
+      [
+        1700,
+        "original"
+      ]
+    ]
+  },
+  "scoredReturns": [
+    [
+      {
+        "credit": 1741,
+        "observedBit": 1,
+        "forecast": "original",
+        "fromCompleteTrace": "original"
+      },
+      {
+        "credit": 1742,
+        "observedBit": 1,
+        "forecast": "original",
+        "fromCompleteTrace": "original"
+      }
+    ],
+    [
+      {
+        "credit": 1741,
+        "observedBit": 0,
+        "forecast": "reference",
+        "fromCompleteTrace": "reference"
+      },
+      {
+        "credit": 1742,
+        "observedBit": 0,
+        "forecast": "reference",
+        "fromCompleteTrace": "reference"
+      }
+    ]
+  ]
+}

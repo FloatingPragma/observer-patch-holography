@@ -1,0 +1,966 @@
+{
+  "booksSHA256": "2ffb3301cf75efeee483555149d152eccaa8535fc0326463eeb0c6cad3dfd6b6",
+  "originalPaymentsThroughMarker": 581,
+  "arms": {
+    "original-shut": {
+      "readers": {
+        "51": {
+          "incoming": {
+            "site": 51,
+            "peer": 76,
+            "ticket": [
+              76,
+              0,
+              551
+            ],
+            "entry": 3480,
+            "credit": 1739,
+            "mask": 31
+          },
+          "fundedBy": "original",
+          "earlier": [
+            {
+              "site": 51,
+              "peer": 72,
+              "ticket": [
+                72,
+                0,
+                582
+              ],
+              "entry": 3478,
+              "credit": 1738,
+              "mask": 31,
+              "fundedBy": "original"
+            }
+          ],
+          "forwarded": {
+            "site": 51,
+            "peer": 30,
+            "ticket": [
+              51,
+              0,
+              581
+            ],
+            "entry": 3481,
+            "credit": 1739,
+            "mask": 31
+          },
+          "onwardFunding": "original"
+        },
+        "103": {
+          "incoming": {
+            "site": 103,
+            "peer": 138,
+            "ticket": [
+              138,
+              1,
+              514
+            ],
+            "entry": 3328,
+            "credit": 1663,
+            "mask": 31
+          },
+          "fundedBy": "original",
+          "earlier": [
+            {
+              "site": 103,
+              "peer": 136,
+              "ticket": [
+                136,
+                1,
+                568
+              ],
+              "entry": 3326,
+              "credit": 1662,
+              "mask": 31,
+              "fundedBy": "original"
+            }
+          ],
+          "forwarded": {
+            "site": 103,
+            "peer": 72,
+            "ticket": [
+              103,
+              1,
+              556
+            ],
+            "entry": 3329,
+            "credit": 1663,
+            "mask": 31
+          },
+          "onwardFunding": "original"
+        }
+      },
+      "meter": null,
+      "uniqueHandoffs": {
+        "original": 2202
+      },
+      "stops": {},
+      "issuesIncludingCollection": 2202
+    },
+    "original-51": {
+      "readers": {
+        "51": {
+          "incoming": {
+            "site": 51,
+            "peer": 76,
+            "ticket": [
+              76,
+              0,
+              551
+            ],
+            "entry": 3480,
+            "credit": 1739,
+            "mask": 31
+          },
+          "fundedBy": "original",
+          "earlier": [
+            {
+              "site": 51,
+              "peer": 72,
+              "ticket": [
+                72,
+                0,
+                582
+              ],
+              "entry": 3478,
+              "credit": 1738,
+              "mask": 31,
+              "fundedBy": "original"
+            }
+          ],
+          "forwarded": {
+            "site": 51,
+            "peer": 30,
+            "ticket": [
+              51,
+              0,
+              581
+            ],
+            "entry": 3481,
+            "credit": 1739,
+            "mask": 31
+          },
+          "onwardFunding": "original"
+        },
+        "103": {
+          "incoming": {
+            "site": 103,
+            "peer": 138,
+            "ticket": [
+              138,
+              1,
+              514
+            ],
+            "entry": 3328,
+            "credit": 1663,
+            "mask": 31
+          },
+          "fundedBy": "original",
+          "earlier": [
+            {
+              "site": 103,
+              "peer": 136,
+              "ticket": [
+                136,
+                1,
+                568
+              ],
+              "entry": 3326,
+              "credit": 1662,
+              "mask": 31,
+              "fundedBy": "original"
+            }
+          ],
+          "forwarded": {
+            "site": 103,
+            "peer": 72,
+            "ticket": [
+              103,
+              1,
+              556
+            ],
+            "entry": 3329,
+            "credit": 1663,
+            "mask": 31
+          },
+          "onwardFunding": "original"
+        }
+      },
+      "meter": {
+        "issue": {
+          "site": 51,
+          "peer": 76,
+          "ticket": [
+            51,
+            1,
+            581
+          ],
+          "entry": 3482,
+          "credit": 1739,
+          "mask": 31
+        },
+        "receipt": {
+          "site": 76,
+          "peer": 51,
+          "ticket": [
+            51,
+            1,
+            581
+          ],
+          "entry": 3304,
+          "credit": 1651,
+          "mask": 31
+        },
+        "uniqueHandoffs": 1551
+      },
+      "uniqueHandoffs": {
+        "original": 2202,
+        "meter": 1551
+      },
+      "stops": {},
+      "issuesIncludingCollection": 3753,
+      "sameTicketInShutReader": null
+    },
+    "original-103": {
+      "readers": {
+        "51": {
+          "incoming": {
+            "site": 51,
+            "peer": 76,
+            "ticket": [
+              76,
+              0,
+              551
+            ],
+            "entry": 3480,
+            "credit": 1739,
+            "mask": 31
+          },
+          "fundedBy": "meter",
+          "earlier": [
+            {
+              "site": 51,
+              "peer": 72,
+              "ticket": [
+                72,
+                0,
+                582
+              ],
+              "entry": 3478,
+              "credit": 1738,
+              "mask": 31,
+              "fundedBy": "original"
+            }
+          ],
+          "forwarded": {
+            "site": 51,
+            "peer": 30,
+            "ticket": [
+              51,
+              0,
+              581
+            ],
+            "entry": 3481,
+            "credit": 1739,
+            "mask": 31
+          },
+          "onwardFunding": "meter"
+        },
+        "103": {
+          "incoming": {
+            "site": 103,
+            "peer": 138,
+            "ticket": [
+              138,
+              1,
+              514
+            ],
+            "entry": 3328,
+            "credit": 1663,
+            "mask": 31
+          },
+          "fundedBy": "original",
+          "earlier": [
+            {
+              "site": 103,
+              "peer": 136,
+              "ticket": [
+                136,
+                1,
+                568
+              ],
+              "entry": 3326,
+              "credit": 1662,
+              "mask": 31,
+              "fundedBy": "original"
+            }
+          ],
+          "forwarded": {
+            "site": 103,
+            "peer": 72,
+            "ticket": [
+              103,
+              1,
+              556
+            ],
+            "entry": 3329,
+            "credit": 1663,
+            "mask": 31
+          },
+          "onwardFunding": "original"
+        }
+      },
+      "meter": {
+        "issue": {
+          "site": 103,
+          "peer": 138,
+          "ticket": [
+            103,
+            2,
+            556
+          ],
+          "entry": 3330,
+          "credit": 1663,
+          "mask": 31
+        },
+        "receipt": {
+          "site": 138,
+          "peer": 103,
+          "ticket": [
+            103,
+            2,
+            556
+          ],
+          "entry": 3082,
+          "credit": 1540,
+          "mask": 31
+        },
+        "uniqueHandoffs": 2174
+      },
+      "uniqueHandoffs": {
+        "original": 1601,
+        "meter": 2174
+      },
+      "stops": {},
+      "issuesIncludingCollection": 3775,
+      "sameTicketInShutReader": {
+        "site": 138,
+        "peer": 103,
+        "ticket": [
+          103,
+          2,
+          556
+        ],
+        "entry": 3082,
+        "credit": 1540,
+        "mask": 31
+      }
+    },
+    "reference-shut": {
+      "readers": {
+        "51": {
+          "incoming": {
+            "site": 51,
+            "peer": 76,
+            "ticket": [
+              76,
+              0,
+              551
+            ],
+            "entry": 3482,
+            "credit": 1740,
+            "mask": 31
+          },
+          "fundedBy": "original",
+          "earlier": [
+            {
+              "site": 51,
+              "peer": 72,
+              "ticket": [
+                72,
+                0,
+                582
+              ],
+              "entry": 3478,
+              "credit": 1738,
+              "mask": 31,
+              "fundedBy": "reference"
+            },
+            {
+              "site": 51,
+              "peer": 72,
+              "ticket": [
+                72,
+                0,
+                583
+              ],
+              "entry": 3480,
+              "credit": 1739,
+              "mask": 31,
+              "fundedBy": "reference"
+            }
+          ],
+          "forwarded": {
+            "site": 51,
+            "peer": 76,
+            "ticket": [
+              51,
+              1,
+              581
+            ],
+            "entry": 3483,
+            "credit": 1740,
+            "mask": 31
+          },
+          "onwardFunding": "original"
+        },
+        "103": {
+          "incoming": {
+            "site": 103,
+            "peer": 138,
+            "ticket": [
+              138,
+              1,
+              514
+            ],
+            "entry": 3330,
+            "credit": 1664,
+            "mask": 31
+          },
+          "fundedBy": "original",
+          "earlier": [
+            {
+              "site": 103,
+              "peer": 72,
+              "ticket": [
+                72,
+                1,
+                582
+              ],
+              "entry": 3326,
+              "credit": 1662,
+              "mask": 31,
+              "fundedBy": "reference"
+            },
+            {
+              "site": 103,
+              "peer": 136,
+              "ticket": [
+                136,
+                1,
+                568
+              ],
+              "entry": 3328,
+              "credit": 1663,
+              "mask": 31,
+              "fundedBy": "reference"
+            }
+          ],
+          "forwarded": {
+            "site": 103,
+            "peer": 138,
+            "ticket": [
+              103,
+              2,
+              556
+            ],
+            "entry": 3331,
+            "credit": 1664,
+            "mask": 31
+          },
+          "onwardFunding": "original"
+        }
+      },
+      "meter": null,
+      "uniqueHandoffs": {
+        "original": 1569,
+        "reference": 2187
+      },
+      "stops": {},
+      "issuesIncludingCollection": 3756
+    },
+    "reference-51": {
+      "readers": {
+        "51": {
+          "incoming": {
+            "site": 51,
+            "peer": 76,
+            "ticket": [
+              76,
+              0,
+              551
+            ],
+            "entry": 3482,
+            "credit": 1740,
+            "mask": 31
+          },
+          "fundedBy": "original",
+          "earlier": [
+            {
+              "site": 51,
+              "peer": 72,
+              "ticket": [
+                72,
+                0,
+                582
+              ],
+              "entry": 3478,
+              "credit": 1738,
+              "mask": 31,
+              "fundedBy": "reference"
+            },
+            {
+              "site": 51,
+              "peer": 72,
+              "ticket": [
+                72,
+                0,
+                583
+              ],
+              "entry": 3480,
+              "credit": 1739,
+              "mask": 31,
+              "fundedBy": "reference"
+            }
+          ],
+          "forwarded": {
+            "site": 51,
+            "peer": 76,
+            "ticket": [
+              51,
+              1,
+              581
+            ],
+            "entry": 3483,
+            "credit": 1740,
+            "mask": 31
+          },
+          "onwardFunding": "original"
+        },
+        "103": {
+          "incoming": {
+            "site": 103,
+            "peer": 138,
+            "ticket": [
+              138,
+              1,
+              514
+            ],
+            "entry": 3330,
+            "credit": 1664,
+            "mask": 31
+          },
+          "fundedBy": "original",
+          "earlier": [
+            {
+              "site": 103,
+              "peer": 72,
+              "ticket": [
+                72,
+                1,
+                582
+              ],
+              "entry": 3326,
+              "credit": 1662,
+              "mask": 31,
+              "fundedBy": "reference"
+            },
+            {
+              "site": 103,
+              "peer": 136,
+              "ticket": [
+                136,
+                1,
+                568
+              ],
+              "entry": 3328,
+              "credit": 1663,
+              "mask": 31,
+              "fundedBy": "reference"
+            }
+          ],
+          "forwarded": {
+            "site": 103,
+            "peer": 138,
+            "ticket": [
+              103,
+              2,
+              556
+            ],
+            "entry": 3331,
+            "credit": 1664,
+            "mask": 31
+          },
+          "onwardFunding": "original"
+        }
+      },
+      "meter": {
+        "issue": {
+          "site": 51,
+          "peer": 72,
+          "ticket": [
+            51,
+            2,
+            582
+          ],
+          "entry": 3484,
+          "credit": 1740,
+          "mask": 31
+        },
+        "receipt": {
+          "site": 72,
+          "peer": 51,
+          "ticket": [
+            51,
+            2,
+            582
+          ],
+          "entry": 3491,
+          "credit": 1744,
+          "mask": 31
+        },
+        "uniqueHandoffs": 11
+      },
+      "uniqueHandoffs": {
+        "original": 1130,
+        "reference": 30,
+        "meter": 11
+      },
+      "stops": {
+        "reference": {
+          "home": 34,
+          "entry": 3869,
+          "credit": 1934,
+          "eligibleAfter": 2
+        },
+        "meter": {
+          "home": 34,
+          "entry": 3869,
+          "credit": 1934,
+          "eligibleBefore": 1,
+          "op": 5
+        }
+      },
+      "issuesIncludingCollection": 3898,
+      "sameTicketInShutReader": null
+    },
+    "reference-103": {
+      "readers": {
+        "51": {
+          "incoming": {
+            "site": 51,
+            "peer": 76,
+            "ticket": [
+              76,
+              0,
+              551
+            ],
+            "entry": 3482,
+            "credit": 1740,
+            "mask": 31
+          },
+          "fundedBy": "original",
+          "earlier": [
+            {
+              "site": 51,
+              "peer": 72,
+              "ticket": [
+                72,
+                0,
+                582
+              ],
+              "entry": 3478,
+              "credit": 1738,
+              "mask": 31,
+              "fundedBy": "reference"
+            },
+            {
+              "site": 51,
+              "peer": 72,
+              "ticket": [
+                72,
+                0,
+                583
+              ],
+              "entry": 3480,
+              "credit": 1739,
+              "mask": 31,
+              "fundedBy": "reference"
+            }
+          ],
+          "forwarded": {
+            "site": 51,
+            "peer": 76,
+            "ticket": [
+              51,
+              1,
+              581
+            ],
+            "entry": 3483,
+            "credit": 1740,
+            "mask": 31
+          },
+          "onwardFunding": "original"
+        },
+        "103": {
+          "incoming": {
+            "site": 103,
+            "peer": 138,
+            "ticket": [
+              138,
+              1,
+              514
+            ],
+            "entry": 3330,
+            "credit": 1664,
+            "mask": 31
+          },
+          "fundedBy": "original",
+          "earlier": [
+            {
+              "site": 103,
+              "peer": 72,
+              "ticket": [
+                72,
+                1,
+                582
+              ],
+              "entry": 3326,
+              "credit": 1662,
+              "mask": 31,
+              "fundedBy": "reference"
+            },
+            {
+              "site": 103,
+              "peer": 136,
+              "ticket": [
+                136,
+                1,
+                568
+              ],
+              "entry": 3328,
+              "credit": 1663,
+              "mask": 31,
+              "fundedBy": "reference"
+            }
+          ],
+          "forwarded": {
+            "site": 103,
+            "peer": 138,
+            "ticket": [
+              103,
+              2,
+              556
+            ],
+            "entry": 3331,
+            "credit": 1664,
+            "mask": 31
+          },
+          "onwardFunding": "original"
+        }
+      },
+      "meter": {
+        "issue": {
+          "site": 103,
+          "peer": 136,
+          "ticket": [
+            103,
+            0,
+            556
+          ],
+          "entry": 3332,
+          "credit": 1664,
+          "mask": 31
+        },
+        "receipt": {
+          "site": 136,
+          "peer": 103,
+          "ticket": [
+            103,
+            0,
+            556
+          ],
+          "entry": 3404,
+          "credit": 1701,
+          "mask": 31
+        },
+        "uniqueHandoffs": 40
+      },
+      "uniqueHandoffs": {
+        "original": 56,
+        "reference": 1233,
+        "meter": 40
+      },
+      "stops": {
+        "original": {
+          "home": 385,
+          "entry": 3207,
+          "credit": 1603,
+          "eligibleBefore": 1,
+          "op": 5
+        },
+        "meter": {
+          "home": 385,
+          "entry": 3207,
+          "credit": 1603,
+          "eligibleAfter": 2
+        }
+      },
+      "issuesIncludingCollection": 3880,
+      "sameTicketInShutReader": null
+    },
+    "mixed-51": {
+      "readers": {
+        "51": {
+          "incoming": {
+            "site": 51,
+            "peer": 76,
+            "ticket": [
+              76,
+              0,
+              551
+            ],
+            "entry": 3480,
+            "credit": 1739,
+            "mask": 31
+          },
+          "fundedBy": "unresolved",
+          "earlier": [
+            {
+              "site": 51,
+              "peer": 72,
+              "ticket": [
+                72,
+                0,
+                582
+              ],
+              "entry": 3478,
+              "credit": 1738,
+              "mask": 31,
+              "fundedBy": "unresolved"
+            }
+          ],
+          "forwarded": {
+            "site": 51,
+            "peer": 30,
+            "ticket": [
+              51,
+              0,
+              581
+            ],
+            "entry": 3481,
+            "credit": 1739,
+            "mask": 31
+          },
+          "onwardFunding": "unresolved"
+        },
+        "103": {
+          "incoming": {
+            "site": 103,
+            "peer": 138,
+            "ticket": [
+              138,
+              1,
+              514
+            ],
+            "entry": 3330,
+            "credit": 1664,
+            "mask": 31
+          },
+          "fundedBy": "unresolved",
+          "earlier": [
+            {
+              "site": 103,
+              "peer": 72,
+              "ticket": [
+                72,
+                1,
+                582
+              ],
+              "entry": 3326,
+              "credit": 1662,
+              "mask": 31,
+              "fundedBy": "unresolved"
+            },
+            {
+              "site": 103,
+              "peer": 136,
+              "ticket": [
+                136,
+                1,
+                568
+              ],
+              "entry": 3328,
+              "credit": 1663,
+              "mask": 31,
+              "fundedBy": "unresolved"
+            }
+          ],
+          "forwarded": {
+            "site": 103,
+            "peer": 138,
+            "ticket": [
+              103,
+              2,
+              556
+            ],
+            "entry": 3331,
+            "credit": 1664,
+            "mask": 31
+          },
+          "onwardFunding": "unresolved"
+        }
+      },
+      "meter": {
+        "issue": {
+          "site": 51,
+          "peer": 76,
+          "ticket": [
+            51,
+            1,
+            581
+          ],
+          "entry": 3482,
+          "credit": 1739,
+          "mask": 31
+        },
+        "receipt": {
+          "site": 76,
+          "peer": 51,
+          "ticket": [
+            51,
+            1,
+            581
+          ],
+          "entry": 3304,
+          "credit": 1651,
+          "mask": 31
+        },
+        "uniqueHandoffs": 1793
+      },
+      "uniqueHandoffs": {
+        "original": 0,
+        "reference": 0,
+        "meter": 1793
+      },
+      "stops": {
+        "original": {
+          "home": 49,
+          "entry": 3625,
+          "credit": 1811,
+          "eligibleBefore": 2,
+          "op": 1
+        },
+        "reference": {
+          "home": 49,
+          "entry": 3625,
+          "credit": 1811,
+          "eligibleBefore": 2,
+          "op": 1
+        }
+      },
+      "issuesIncludingCollection": 4376
+    }
+  }
+}

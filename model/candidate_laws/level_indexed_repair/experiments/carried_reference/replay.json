@@ -1,0 +1,100 @@
+{
+  "id": "carried-reference",
+  "title": "A clock report identifies who paid",
+  "rows": [
+    "OW-03"
+  ],
+  "preparation": "Use the two grant-15 flights on the bounded Level 202 bank. Compare a turn at 136 with the outstanding original and an optional second unit released at 72.",
+  "scope": "One bit distinguishes the two registered source histories at the same payment. The measured turn belongs to a reference station. A material oscillator remains open.",
+  "frames": [
+    {
+      "label": "Set the reference",
+      "substrate": "136 pays 177 twice through the same physical side, with two other doors in between.",
+      "observer": "Station 136 and its three payees",
+      "clock": "136 credits 1697 to 1700 · entries 3397 to 3403",
+      "reading": "The arrival of mark 1700 certifies one completed reference turn.",
+      "values": [
+        {
+          "label": "Side-2 ordinals",
+          "value": "567 to 568"
+        }
+      ]
+    },
+    {
+      "label": "Check the common opening",
+      "substrate": "49 pays 72. The original immediately returns to 49 before the arms diverge.",
+      "observer": "Stations 49 and 72",
+      "clock": "72 credit 1740, entry 3482 · 49 return credit 1811",
+      "reading": "The outgoing and returning reports agree on the mark previously available at 72.",
+      "values": [
+        {
+          "label": "136 mark",
+          "value": "1697"
+        }
+      ]
+    },
+    {
+      "label": "Read one unchanged payment",
+      "substrate": "With the extra grant withheld, 51 receives from 72 and pays the original back through door 2.",
+      "observer": "Station 51",
+      "clock": "51 credit 1738 · receipt entry 3478, issue entry 3479",
+      "reading": "51 already has the completed-turn report when it issues the ticket.",
+      "values": [
+        {
+          "label": "Working ticket",
+          "value": "51 / 2 / 581"
+        },
+        {
+          "label": "136 mark",
+          "value": "1700"
+        },
+        {
+          "label": "Receipt at 72",
+          "value": "1742"
+        }
+      ]
+    },
+    {
+      "label": "Add the local reference",
+      "substrate": "With the extra unit at 72, the same compact entries and the same ticket at 51 now belong to that reference.",
+      "observer": "Station 51",
+      "clock": "51 credit 1738 · receipt entry 3478, issue entry 3479",
+      "reading": "The completed-turn report has not reached 51. Its own two compact entries still read fc fa.",
+      "values": [
+        {
+          "label": "Working ticket",
+          "value": "51 / 2 / 581"
+        },
+        {
+          "label": "136 mark",
+          "value": "1697"
+        },
+        {
+          "label": "Receipt at 72",
+          "value": "1741"
+        }
+      ]
+    },
+    {
+      "label": "Check both returning units",
+      "substrate": "The incoming payers at 72 also date the other return. Complete reverse traces verify the sources.",
+      "observer": "Payers 51 and 103, compared with the two receipts at 72",
+      "clock": "72 credits 1741 and 1742 in each arm",
+      "reading": "Both original returns carry 1700. The two reference returns carry 1697 and 1699. As a placement control, reports of 0 stay at 1953 throughout.",
+      "values": [
+        {
+          "label": "Matched original returns",
+          "value": "2 of 2"
+        },
+        {
+          "label": "Matched reference returns",
+          "value": "2 of 2"
+        },
+        {
+          "label": "Control at 0",
+          "value": "Equal in both arms"
+        }
+      ]
+    }
+  ]
+}

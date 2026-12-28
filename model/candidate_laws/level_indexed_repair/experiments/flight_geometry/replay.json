@@ -1,0 +1,112 @@
+{
+  "id": "flight-geometry",
+  "title": "Can both moving stations be ideal free clocks?",
+  "rows": [
+    "OW-03",
+    "OW-04",
+    "OW-26",
+    "OW-27",
+    "OW-30"
+  ],
+  "preparation": "Follow the same singly identifiable released unit in the bounded Level 202 grant-15 records. Compare the withheld source, the reserve at 19 and the grant-at-8 mixing control. Use only local credits and matched tickets.",
+  "scope": "The interlaced readings rule out two simultaneously proper-time-maximizing stations with any two fixed clock rates on these windows. The outcome leaves accelerated detectors, varying clocks, timelike bodies and relayed signals available. A physical mass, curvature or quantum phase requires other measurements.",
+  "frames": [
+    {
+      "label": "Station 42 brackets a full tick at 10",
+      "substrate": "The original is received at 42, then twice at 10, then again at 42.",
+      "observer": "Stations 42 and 10",
+      "clock": "42 credits 1968→1969 · 10 credits 1967→1968",
+      "reading": "If 42 ages as much as every causal path joining these two receptions, its elapsed proper time must cover the tick at 10.",
+      "values": [
+        {
+          "label": "42 first / last payments",
+          "value": "2006, 2018"
+        },
+        {
+          "label": "10 first / last payments",
+          "value": "2010, 2016"
+        }
+      ]
+    },
+    {
+      "label": "Station 10 brackets two clocks",
+      "substrate": "The original revisits 42 and then 25 before returning to 10. The two inner clock intervals are disjoint.",
+      "observer": "Stations 10, 42 and 25",
+      "clock": "10 credits 1968→1969 · 42 1969→1970 · 25 1961→1962",
+      "reading": "A maximizing 10 would have to allow the tick at 42 plus a positive elapsed time at 25. Combining both tests rules out constant rates for two simultaneously maximizing stations.",
+      "values": [
+        {
+          "label": "42 payments",
+          "value": "2018, 2020"
+        },
+        {
+          "label": "25 payments",
+          "value": "2021, 2023"
+        },
+        {
+          "label": "10 payments",
+          "value": "2016, 2024"
+        }
+      ]
+    },
+    {
+      "label": "Retest the same ticket identities",
+      "substrate": "The local reserve is now funded at 19. The additional signal reaches Ada before the original returns.",
+      "observer": "Stations 10, 42, 25 and 0",
+      "clock": "Ada's original returns at credit 1955",
+      "reading": "Every receipt and credit of the three-clock test matches the withheld preparation. Changing Ada’s own return count preserves this result.",
+      "values": [
+        {
+          "label": "Objects followed",
+          "value": "One identified original"
+        },
+        {
+          "label": "Last payment in clock test",
+          "value": "2024"
+        },
+        {
+          "label": "Ada’s return without reserve",
+          "value": "1954"
+        }
+      ]
+    },
+    {
+      "label": "Check the earlier part that survives mixing",
+      "substrate": "A second unit at 8 ends unique attribution of later payments. The earlier receipts still identify the original.",
+      "observer": "Stations 72, 103 and 105",
+      "clock": "72 credits 1740–1742 · 103 credits 1662–1664 · 105 credits 1781–1782",
+      "reading": "One tick at 72 encloses one at each of 103 and 105. A subsequent tick at 103 encloses one at 72. The same obstruction is already present before the trigger.",
+      "values": [
+        {
+          "label": "Earlier legs",
+          "value": "566–587"
+        },
+        {
+          "label": "Last identified payment",
+          "value": "1976"
+        }
+      ]
+    },
+    {
+      "label": "Count separated returns over the intact flight",
+      "substrate": "Each repeated receipt at a timelike station gives endpoints that an achronal light ray cannot join on one uninterrupted segment.",
+      "observer": "749 receiving stations on each intact flight",
+      "clock": "2026 matched original receipts",
+      "reading": "If the trace consists of consecutive achronal pieces, with isolated breaks, 343 interior cuts are required. One common unit of proper time per receipt gives the separate duration bound.",
+      "values": [
+        {
+          "label": "Same-station pairs",
+          "value": "1884"
+        },
+        {
+          "label": "Required interruptions",
+          "value": "343"
+        },
+        {
+          "label": "Conditional complete-tick lower bound",
+          "value": "343"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1372 @@
+[
+  {
+    "seed": 1777,
+    "opening": "41ff2a3bb627d285d7e3d4f51ffbe77756f4926f826523b4f1ec349887f3a54a",
+    "counts": {
+      "nativeExchange": 3,
+      "nativeRoundTrip": 0,
+      "trials": 703,
+      "directBothVisited": 433,
+      "directJoint": 408,
+      "directIncompatibleOnly": 25,
+      "exchangeBothVisited": 58,
+      "exchangeJoint": 40,
+      "exchangeIncompatibleOnly": 18,
+      "bothJoint": 20,
+      "bothIdentifiedToCollection": 333
+    },
+    "cases": {
+      "direct": {
+        "pair": [
+          0,
+          1
+        ],
+        "ends": [
+          "mixed",
+          "mixed"
+        ],
+        "exchange": {
+          "visited": false,
+          "joint": null,
+          "conflict": null
+        },
+        "direct": {
+          "visited": true,
+          "joint": {
+            "legs": [
+              2,
+              2
+            ],
+            "readings": [
+              {
+                "station": 0,
+                "credit": 100,
+                "entry": 203,
+                "ticket": [
+                  11,
+                  2,
+                  34
+                ],
+                "peer": 11
+              },
+              {
+                "station": 1,
+                "credit": 98,
+                "entry": 199,
+                "ticket": [
+                  2,
+                  2,
+                  33
+                ],
+                "peer": 2
+              }
+            ],
+            "eventsInPast": 8,
+            "incomparable": true
+          },
+          "conflict": {
+            "legs": [
+              18,
+              2
+            ],
+            "readings": [
+              {
+                "station": 0,
+                "credit": 101,
+                "entry": 205,
+                "ticket": [
+                  5,
+                  0,
+                  34
+                ],
+                "peer": 5
+              },
+              {
+                "station": 1,
+                "credit": 98,
+                "entry": 199,
+                "ticket": [
+                  2,
+                  2,
+                  33
+                ],
+                "peer": 2
+              }
+            ],
+            "forcedLater": {
+              "station": 1,
+              "credit": 99,
+              "entry": 202,
+              "ticket": [
+                1,
+                2,
+                35
+              ],
+              "peer": 4
+            }
+          }
+        }
+      },
+      "mixed": {
+        "pair": [
+          0,
+          1
+        ],
+        "ends": [
+          "mixed",
+          "mixed"
+        ],
+        "exchange": {
+          "visited": false,
+          "joint": null,
+          "conflict": null
+        },
+        "direct": {
+          "visited": true,
+          "joint": {
+            "legs": [
+              2,
+              2
+            ],
+            "readings": [
+              {
+                "station": 0,
+                "credit": 100,
+                "entry": 203,
+                "ticket": [
+                  11,
+                  2,
+                  34
+                ],
+                "peer": 11
+              },
+              {
+                "station": 1,
+                "credit": 98,
+                "entry": 199,
+                "ticket": [
+                  2,
+                  2,
+                  33
+                ],
+                "peer": 2
+              }
+            ],
+            "eventsInPast": 8,
+            "incomparable": true
+          },
+          "conflict": {
+            "legs": [
+              18,
+              2
+            ],
+            "readings": [
+              {
+                "station": 0,
+                "credit": 101,
+                "entry": 205,
+                "ticket": [
+                  5,
+                  0,
+                  34
+                ],
+                "peer": 5
+              },
+              {
+                "station": 1,
+                "credit": 98,
+                "entry": 199,
+                "ticket": [
+                  2,
+                  2,
+                  33
+                ],
+                "peer": 2
+              }
+            ],
+            "forcedLater": {
+              "station": 1,
+              "credit": 99,
+              "entry": 202,
+              "ticket": [
+                1,
+                2,
+                35
+              ],
+              "peer": 4
+            }
+          }
+        }
+      },
+      "exchange": {
+        "pair": [
+          0,
+          8
+        ],
+        "ends": [
+          "collected",
+          "collected"
+        ],
+        "exchange": {
+          "visited": true,
+          "joint": {
+            "legs": [
+              4,
+              16
+            ],
+            "readings": [
+              {
+                "station": 8,
+                "credit": 91,
+                "entry": 185,
+                "ticket": [
+                  5,
+                  2,
+                  34
+                ],
+                "peer": 5
+              },
+              {
+                "station": 0,
+                "credit": 101,
+                "entry": 205,
+                "ticket": [
+                  5,
+                  0,
+                  34
+                ],
+                "peer": 5
+              }
+            ],
+            "eventsInPast": 40,
+            "incomparable": true
+          },
+          "conflict": {
+            "legs": [
+              4,
+              32
+            ],
+            "readings": [
+              {
+                "station": 8,
+                "credit": 91,
+                "entry": 185,
+                "ticket": [
+                  5,
+                  2,
+                  34
+                ],
+                "peer": 5
+              },
+              {
+                "station": 0,
+                "credit": 103,
+                "entry": 209,
+                "ticket": [
+                  11,
+                  2,
+                  35
+                ],
+                "peer": 11
+              }
+            ],
+            "forcedLater": {
+              "station": 8,
+              "credit": 93,
+              "entry": 190,
+              "ticket": [
+                8,
+                0,
+                33
+              ],
+              "peer": 5
+            }
+          }
+        },
+        "direct": {
+          "visited": true,
+          "joint": null,
+          "conflict": {
+            "legs": [
+              2,
+              34
+            ],
+            "readings": [
+              {
+                "station": 0,
+                "credit": 100,
+                "entry": 203,
+                "ticket": [
+                  11,
+                  2,
+                  34
+                ],
+                "peer": 11
+              },
+              {
+                "station": 8,
+                "credit": 94,
+                "entry": 191,
+                "ticket": [
+                  5,
+                  2,
+                  35
+                ],
+                "peer": 5
+              }
+            ],
+            "forcedLater": {
+              "station": 0,
+              "credit": 103,
+              "entry": 210,
+              "ticket": [
+                0,
+                2,
+                36
+              ],
+              "peer": 5
+            }
+          }
+        },
+        "pausedExchange": {
+          "legs": [
+            16,
+            16
+          ],
+          "readings": [
+            {
+              "station": 8,
+              "credit": 93,
+              "entry": 189,
+              "ticket": [
+                7,
+                0,
+                32
+              ],
+              "peer": 7
+            },
+            {
+              "station": 0,
+              "credit": 101,
+              "entry": 205,
+              "ticket": [
+                5,
+                0,
+                34
+              ],
+              "peer": 5
+            }
+          ],
+          "eventsInPast": 64,
+          "incomparable": true
+        },
+        "pausedRoundTrip": null
+      },
+      "nativeSwap": {
+        "pair": [
+          0,
+          8
+        ],
+        "ends": [
+          "collected",
+          "collected"
+        ],
+        "exchange": {
+          "visited": true,
+          "joint": {
+            "legs": [
+              4,
+              16
+            ],
+            "readings": [
+              {
+                "station": 8,
+                "credit": 91,
+                "entry": 185,
+                "ticket": [
+                  5,
+                  2,
+                  34
+                ],
+                "peer": 5
+              },
+              {
+                "station": 0,
+                "credit": 101,
+                "entry": 205,
+                "ticket": [
+                  5,
+                  0,
+                  34
+                ],
+                "peer": 5
+              }
+            ],
+            "eventsInPast": 40,
+            "incomparable": true
+          },
+          "conflict": {
+            "legs": [
+              4,
+              32
+            ],
+            "readings": [
+              {
+                "station": 8,
+                "credit": 91,
+                "entry": 185,
+                "ticket": [
+                  5,
+                  2,
+                  34
+                ],
+                "peer": 5
+              },
+              {
+                "station": 0,
+                "credit": 103,
+                "entry": 209,
+                "ticket": [
+                  11,
+                  2,
+                  35
+                ],
+                "peer": 11
+              }
+            ],
+            "forcedLater": {
+              "station": 8,
+              "credit": 93,
+              "entry": 190,
+              "ticket": [
+                8,
+                0,
+                33
+              ],
+              "peer": 5
+            }
+          }
+        },
+        "direct": {
+          "visited": true,
+          "joint": null,
+          "conflict": {
+            "legs": [
+              2,
+              34
+            ],
+            "readings": [
+              {
+                "station": 0,
+                "credit": 100,
+                "entry": 203,
+                "ticket": [
+                  11,
+                  2,
+                  34
+                ],
+                "peer": 11
+              },
+              {
+                "station": 8,
+                "credit": 94,
+                "entry": 191,
+                "ticket": [
+                  5,
+                  2,
+                  35
+                ],
+                "peer": 5
+              }
+            ],
+            "forcedLater": {
+              "station": 0,
+              "credit": 103,
+              "entry": 210,
+              "ticket": [
+                0,
+                2,
+                36
+              ],
+              "peer": 5
+            }
+          }
+        },
+        "pausedExchange": {
+          "legs": [
+            16,
+            16
+          ],
+          "readings": [
+            {
+              "station": 8,
+              "credit": 93,
+              "entry": 189,
+              "ticket": [
+                7,
+                0,
+                32
+              ],
+              "peer": 7
+            },
+            {
+              "station": 0,
+              "credit": 101,
+              "entry": 205,
+              "ticket": [
+                5,
+                0,
+                34
+              ],
+              "peer": 5
+            }
+          ],
+          "eventsInPast": 64,
+          "incomparable": true
+        },
+        "pausedRoundTrip": null
+      },
+      "both": {
+        "pair": [
+          2,
+          19
+        ],
+        "ends": [
+          "collected",
+          "collected"
+        ],
+        "exchange": {
+          "visited": true,
+          "joint": {
+            "legs": [
+              25,
+              29
+            ],
+            "readings": [
+              {
+                "station": 19,
+                "credit": 93,
+                "entry": 189,
+                "ticket": [
+                  16,
+                  0,
+                  32
+                ],
+                "peer": 16
+              },
+              {
+                "station": 2,
+                "credit": 99,
+                "entry": 201,
+                "ticket": [
+                  7,
+                  2,
+                  32
+                ],
+                "peer": 7
+              }
+            ],
+            "eventsInPast": 108,
+            "incomparable": true
+          },
+          "conflict": {
+            "legs": [
+              47,
+              29
+            ],
+            "readings": [
+              {
+                "station": 19,
+                "credit": 94,
+                "entry": 191,
+                "ticket": [
+                  10,
+                  1,
+                  35
+                ],
+                "peer": 10
+              },
+              {
+                "station": 2,
+                "credit": 99,
+                "entry": 201,
+                "ticket": [
+                  7,
+                  2,
+                  32
+                ],
+                "peer": 7
+              }
+            ],
+            "forcedLater": {
+              "station": 2,
+              "credit": 99,
+              "entry": 202,
+              "ticket": [
+                2,
+                1,
+                35
+              ],
+              "peer": 13
+            }
+          }
+        },
+        "direct": {
+          "visited": true,
+          "joint": {
+            "legs": [
+              2,
+              2
+            ],
+            "readings": [
+              {
+                "station": 2,
+                "credit": 95,
+                "entry": 193,
+                "ticket": [
+                  1,
+                  0,
+                  34
+                ],
+                "peer": 1
+              },
+              {
+                "station": 19,
+                "credit": 90,
+                "entry": 183,
+                "ticket": [
+                  16,
+                  0,
+                  31
+                ],
+                "peer": 16
+              }
+            ],
+            "eventsInPast": 8,
+            "incomparable": true
+          },
+          "conflict": {
+            "legs": [
+              12,
+              2
+            ],
+            "readings": [
+              {
+                "station": 2,
+                "credit": 98,
+                "entry": 199,
+                "ticket": [
+                  1,
+                  0,
+                  35
+                ],
+                "peer": 1
+              },
+              {
+                "station": 19,
+                "credit": 90,
+                "entry": 183,
+                "ticket": [
+                  16,
+                  0,
+                  31
+                ],
+                "peer": 16
+              }
+            ],
+            "forcedLater": {
+              "station": 19,
+              "credit": 90,
+              "entry": 184,
+              "ticket": [
+                19,
+                0,
+                32
+              ],
+              "peer": 10
+            }
+          }
+        },
+        "pausedExchange": null,
+        "pausedRoundTrip": null
+      },
+      "conflict": {
+        "pair": [
+          4,
+          17
+        ],
+        "ends": [
+          "mixed",
+          "mixed"
+        ],
+        "exchange": {
+          "visited": true,
+          "joint": null,
+          "conflict": {
+            "legs": [
+              29,
+              5
+            ],
+            "readings": [
+              {
+                "station": 17,
+                "credit": 93,
+                "entry": 189,
+                "ticket": [
+                  4,
+                  1,
+                  35
+                ],
+                "peer": 4
+              },
+              {
+                "station": 4,
+                "credit": 97,
+                "entry": 197,
+                "ticket": [
+                  17,
+                  2,
+                  32
+                ],
+                "peer": 17
+              }
+            ],
+            "forcedLater": {
+              "station": 4,
+              "credit": 100,
+              "entry": 204,
+              "ticket": [
+                4,
+                1,
+                35
+              ],
+              "peer": 17
+            }
+          }
+        },
+        "direct": {
+          "visited": true,
+          "joint": {
+            "legs": [
+              2,
+              4
+            ],
+            "readings": [
+              {
+                "station": 4,
+                "credit": 96,
+                "entry": 195,
+                "ticket": [
+                  9,
+                  0,
+                  31
+                ],
+                "peer": 9
+              },
+              {
+                "station": 17,
+                "credit": 90,
+                "entry": 183,
+                "ticket": [
+                  26,
+                  0,
+                  26
+                ],
+                "peer": 26
+              }
+            ],
+            "eventsInPast": 12,
+            "incomparable": true
+          },
+          "conflict": {
+            "legs": [
+              2,
+              6
+            ],
+            "readings": [
+              {
+                "station": 4,
+                "credit": 96,
+                "entry": 195,
+                "ticket": [
+                  9,
+                  0,
+                  31
+                ],
+                "peer": 9
+              },
+              {
+                "station": 17,
+                "credit": 91,
+                "entry": 185,
+                "ticket": [
+                  4,
+                  1,
+                  34
+                ],
+                "peer": 4
+              }
+            ],
+            "forcedLater": {
+              "station": 4,
+              "credit": 97,
+              "entry": 198,
+              "ticket": [
+                4,
+                1,
+                34
+              ],
+              "peer": 17
+            }
+          }
+        }
+      }
+    },
+    "censusSHA256": "0c41175eba5ed2b3e622f77d8771592939e257106e6e9e1335687eaa8ab5439b"
+  },
+  {
+    "seed": 1901,
+    "opening": "0da59a89e9f9a8895ecac30982838a4080efb09837741cbac5e38d7d74e27820",
+    "counts": {
+      "nativeExchange": 3,
+      "nativeRoundTrip": 0,
+      "trials": 703,
+      "directBothVisited": 457,
+      "directJoint": 434,
+      "directIncompatibleOnly": 23,
+      "exchangeBothVisited": 24,
+      "exchangeJoint": 17,
+      "exchangeIncompatibleOnly": 7,
+      "bothJoint": 9,
+      "bothIdentifiedToCollection": 385
+    },
+    "cases": {
+      "direct": {
+        "pair": [
+          0,
+          1
+        ],
+        "ends": [
+          "mixed",
+          "mixed"
+        ],
+        "exchange": {
+          "visited": false,
+          "joint": null,
+          "conflict": null
+        },
+        "direct": {
+          "visited": true,
+          "joint": {
+            "legs": [
+              14,
+              4
+            ],
+            "readings": [
+              {
+                "station": 0,
+                "credit": 100,
+                "entry": 203,
+                "ticket": [
+                  3,
+                  2,
+                  34
+                ],
+                "peer": 3
+              },
+              {
+                "station": 1,
+                "credit": 102,
+                "entry": 207,
+                "ticket": [
+                  10,
+                  2,
+                  34
+                ],
+                "peer": 10
+              }
+            ],
+            "eventsInPast": 36,
+            "incomparable": true
+          },
+          "conflict": null
+        }
+      },
+      "mixed": {
+        "pair": [
+          0,
+          1
+        ],
+        "ends": [
+          "mixed",
+          "mixed"
+        ],
+        "exchange": {
+          "visited": false,
+          "joint": null,
+          "conflict": null
+        },
+        "direct": {
+          "visited": true,
+          "joint": {
+            "legs": [
+              14,
+              4
+            ],
+            "readings": [
+              {
+                "station": 0,
+                "credit": 100,
+                "entry": 203,
+                "ticket": [
+                  3,
+                  2,
+                  34
+                ],
+                "peer": 3
+              },
+              {
+                "station": 1,
+                "credit": 102,
+                "entry": 207,
+                "ticket": [
+                  10,
+                  2,
+                  34
+                ],
+                "peer": 10
+              }
+            ],
+            "eventsInPast": 36,
+            "incomparable": true
+          },
+          "conflict": null
+        }
+      },
+      "conflict": {
+        "pair": [
+          0,
+          14
+        ],
+        "ends": [
+          "collected",
+          "collected"
+        ],
+        "exchange": {
+          "visited": true,
+          "joint": null,
+          "conflict": {
+            "legs": [
+              24,
+              4
+            ],
+            "readings": [
+              {
+                "station": 14,
+                "credit": 96,
+                "entry": 195,
+                "ticket": [
+                  11,
+                  0,
+                  35
+                ],
+                "peer": 11
+              },
+              {
+                "station": 0,
+                "credit": 100,
+                "entry": 203,
+                "ticket": [
+                  11,
+                  2,
+                  34
+                ],
+                "peer": 11
+              }
+            ],
+            "forcedLater": {
+              "station": 0,
+              "credit": 103,
+              "entry": 210,
+              "ticket": [
+                0,
+                1,
+                36
+              ],
+              "peer": 11
+            }
+          }
+        },
+        "direct": {
+          "visited": true,
+          "joint": {
+            "legs": [
+              18,
+              6
+            ],
+            "readings": [
+              {
+                "station": 0,
+                "credit": 101,
+                "entry": 205,
+                "ticket": [
+                  3,
+                  2,
+                  34
+                ],
+                "peer": 3
+              },
+              {
+                "station": 14,
+                "credit": 93,
+                "entry": 189,
+                "ticket": [
+                  11,
+                  0,
+                  34
+                ],
+                "peer": 11
+              }
+            ],
+            "eventsInPast": 48,
+            "incomparable": true
+          },
+          "conflict": {
+            "legs": [
+              18,
+              2
+            ],
+            "readings": [
+              {
+                "station": 0,
+                "credit": 101,
+                "entry": 205,
+                "ticket": [
+                  3,
+                  2,
+                  34
+                ],
+                "peer": 3
+              },
+              {
+                "station": 14,
+                "credit": 92,
+                "entry": 187,
+                "ticket": [
+                  29,
+                  0,
+                  27
+                ],
+                "peer": 29
+              }
+            ],
+            "forcedLater": {
+              "station": 14,
+              "credit": 92,
+              "entry": 188,
+              "ticket": [
+                14,
+                2,
+                32
+              ],
+              "peer": 11
+            }
+          }
+        }
+      },
+      "exchange": {
+        "pair": [
+          5,
+          6
+        ],
+        "ends": [
+          "collected",
+          "collected"
+        ],
+        "exchange": {
+          "visited": true,
+          "joint": {
+            "legs": [
+              19,
+              15
+            ],
+            "readings": [
+              {
+                "station": 6,
+                "credit": 93,
+                "entry": 189,
+                "ticket": [
+                  3,
+                  0,
+                  34
+                ],
+                "peer": 3
+              },
+              {
+                "station": 5,
+                "credit": 98,
+                "entry": 199,
+                "ticket": [
+                  0,
+                  2,
+                  35
+                ],
+                "peer": 0
+              }
+            ],
+            "eventsInPast": 68,
+            "incomparable": true
+          },
+          "conflict": null
+        },
+        "direct": {
+          "visited": true,
+          "joint": {
+            "legs": [
+              2,
+              2
+            ],
+            "readings": [
+              {
+                "station": 5,
+                "credit": 97,
+                "entry": 197,
+                "ticket": [
+                  8,
+                  0,
+                  32
+                ],
+                "peer": 8
+              },
+              {
+                "station": 6,
+                "credit": 90,
+                "entry": 183,
+                "ticket": [
+                  3,
+                  0,
+                  33
+                ],
+                "peer": 3
+              }
+            ],
+            "eventsInPast": 8,
+            "incomparable": true
+          },
+          "conflict": null
+        },
+        "pausedExchange": null,
+        "pausedRoundTrip": null
+      },
+      "both": {
+        "pair": [
+          5,
+          6
+        ],
+        "ends": [
+          "collected",
+          "collected"
+        ],
+        "exchange": {
+          "visited": true,
+          "joint": {
+            "legs": [
+              19,
+              15
+            ],
+            "readings": [
+              {
+                "station": 6,
+                "credit": 93,
+                "entry": 189,
+                "ticket": [
+                  3,
+                  0,
+                  34
+                ],
+                "peer": 3
+              },
+              {
+                "station": 5,
+                "credit": 98,
+                "entry": 199,
+                "ticket": [
+                  0,
+                  2,
+                  35
+                ],
+                "peer": 0
+              }
+            ],
+            "eventsInPast": 68,
+            "incomparable": true
+          },
+          "conflict": null
+        },
+        "direct": {
+          "visited": true,
+          "joint": {
+            "legs": [
+              2,
+              2
+            ],
+            "readings": [
+              {
+                "station": 5,
+                "credit": 97,
+                "entry": 197,
+                "ticket": [
+                  8,
+                  0,
+                  32
+                ],
+                "peer": 8
+              },
+              {
+                "station": 6,
+                "credit": 90,
+                "entry": 183,
+                "ticket": [
+                  3,
+                  0,
+                  33
+                ],
+                "peer": 3
+              }
+            ],
+            "eventsInPast": 8,
+            "incomparable": true
+          },
+          "conflict": null
+        },
+        "pausedExchange": null,
+        "pausedRoundTrip": null
+      },
+      "nativeSwap": {
+        "pair": [
+          6,
+          16
+        ],
+        "ends": [
+          "collected",
+          "collected"
+        ],
+        "exchange": {
+          "visited": true,
+          "joint": {
+            "legs": [
+              16,
+              20
+            ],
+            "readings": [
+              {
+                "station": 16,
+                "credit": 91,
+                "entry": 185,
+                "ticket": [
+                  5,
+                  1,
+                  34
+                ],
+                "peer": 5
+              },
+              {
+                "station": 6,
+                "credit": 93,
+                "entry": 189,
+                "ticket": [
+                  3,
+                  0,
+                  34
+                ],
+                "peer": 3
+              }
+            ],
+            "eventsInPast": 72,
+            "incomparable": true
+          },
+          "conflict": {
+            "legs": [
+              16,
+              32
+            ],
+            "readings": [
+              {
+                "station": 16,
+                "credit": 91,
+                "entry": 185,
+                "ticket": [
+                  5,
+                  1,
+                  34
+                ],
+                "peer": 5
+              },
+              {
+                "station": 6,
+                "credit": 94,
+                "entry": 191,
+                "ticket": [
+                  9,
+                  2,
+                  33
+                ],
+                "peer": 9
+              }
+            ],
+            "forcedLater": {
+              "station": 16,
+              "credit": 92,
+              "entry": 188,
+              "ticket": [
+                16,
+                1,
+                32
+              ],
+              "peer": 27
+            }
+          }
+        },
+        "direct": {
+          "visited": false,
+          "joint": null,
+          "conflict": null
+        },
+        "pausedExchange": {
+          "legs": [
+            20,
+            20
+          ],
+          "readings": [
+            {
+              "station": 16,
+              "credit": 92,
+              "entry": 187,
+              "ticket": [
+                19,
+                2,
+                32
+              ],
+              "peer": 19
+            },
+            {
+              "station": 6,
+              "credit": 93,
+              "entry": 189,
+              "ticket": [
+                3,
+                0,
+                34
+              ],
+              "peer": 3
+            }
+          ],
+          "eventsInPast": 80,
+          "incomparable": true
+        },
+        "pausedRoundTrip": null
+      }
+    },
+    "censusSHA256": "627ad8d3ba5b48a51fd628c282b8c458c603d6025390ba7ac3fe06a5d6512fd1"
+  }
+]

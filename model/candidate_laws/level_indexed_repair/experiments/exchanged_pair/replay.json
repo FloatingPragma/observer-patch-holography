@@ -1,0 +1,373 @@
+{
+  "id": "exchanged-pair",
+  "title": "Did the two released units exchange places?",
+  "rows": [
+    "OW-04",
+    "OW-07"
+  ],
+  "preparation": "Two separately funded homes on a fully settled Level 0 sphere. All 703 source pairs on each of two openings.",
+  "scope": "Matched receipts certify which original reaches each source. A three-dimensional exchange description fits the displayed paths. Both possible scalar exchange signs fit the payment readings.",
+  "frames": [
+    {
+      "label": "Two neighbours’ books are enough to check each payment",
+      "substrate": "Settle the complete Level 0 sphere. When service clears, admit one new unit at station 0 and one at station 8.",
+      "observer": "Stations 0 and 8",
+      "clock": "Each station starts from its own settled book.",
+      "reading": "Follow the issue at one end and the receipt at the other. Advance each track by one payment per frame. The paired step numbers carry no elapsed-time information.",
+      "values": [
+        {
+          "label": "Source 0 · opening credit",
+          "value": "99"
+        },
+        {
+          "label": "Source 8 · opening credit",
+          "value": "90"
+        }
+      ]
+    },
+    {
+      "label": "Payment 1 on each route",
+      "substrate": "0 pays 11. On the other route 8 pays 5.",
+      "observer": "Receiving stations 11 and 5",
+      "clock": "11 reads credit 99 · 5 reads credit 97",
+      "reading": "Each payer had one eligible unit. Both payees recorded its ticket and payload.",
+      "values": [
+        {
+          "label": "From 0 · 0 → 11",
+          "value": "side 1 · ticket 35 · issue entry 202 · receipt entry 200"
+        },
+        {
+          "label": "From 8 · 8 → 5",
+          "value": "side 0 · ticket 32 · issue entry 184 · receipt entry 196"
+        }
+      ]
+    },
+    {
+      "label": "Payment 2 on each route",
+      "substrate": "11 pays 0. On the other route 5 pays 16.",
+      "observer": "Receiving stations 0 and 16",
+      "clock": "0 reads credit 100 · 16 reads credit 90",
+      "reading": "Each payer had one eligible unit. Both payees recorded its ticket and payload.",
+      "values": [
+        {
+          "label": "From 0 · 11 → 0",
+          "value": "side 2 · ticket 34 · issue entry 201 · receipt entry 203"
+        },
+        {
+          "label": "From 8 · 5 → 16",
+          "value": "side 1 · ticket 34 · issue entry 197 · receipt entry 182"
+        }
+      ]
+    },
+    {
+      "label": "Payment 3 on each route",
+      "substrate": "0 pays 5. On the other route 16 pays 19.",
+      "observer": "Receiving stations 5 and 19",
+      "clock": "5 reads credit 98 · 19 reads credit 90",
+      "reading": "Each payer had one eligible unit. Both payees recorded its ticket and payload.",
+      "values": [
+        {
+          "label": "From 0 · 0 → 5",
+          "value": "side 2 · ticket 35 · issue entry 204 · receipt entry 198"
+        },
+        {
+          "label": "From 8 · 16 → 19",
+          "value": "side 0 · ticket 31 · issue entry 183 · receipt entry 182"
+        }
+      ]
+    },
+    {
+      "label": "Payment 4 on each route",
+      "substrate": "5 pays 8. On the other route 19 pays 16.",
+      "observer": "Receiving stations 8 and 16",
+      "clock": "8 reads credit 91 · 16 reads credit 91",
+      "reading": "Each payer had one eligible unit. Both payees recorded its ticket and payload.",
+      "values": [
+        {
+          "label": "From 0 · 5 → 8",
+          "value": "side 2 · ticket 34 · issue entry 199 · receipt entry 185"
+        },
+        {
+          "label": "From 8 · 19 → 16",
+          "value": "side 2 · ticket 31 · issue entry 183 · receipt entry 184"
+        }
+      ]
+    },
+    {
+      "label": "Payment 5 on each route",
+      "substrate": "8 pays 25. On the other route 16 pays 27.",
+      "observer": "Receiving stations 25 and 27",
+      "clock": "25 reads credit 75 · 27 reads credit 76",
+      "reading": "Each payer had one eligible unit. Both payees recorded its ticket and payload.",
+      "values": [
+        {
+          "label": "From 0 · 8 → 25",
+          "value": "side 1 · ticket 32 · issue entry 186 · receipt entry 152"
+        },
+        {
+          "label": "From 8 · 16 → 27",
+          "value": "side 1 · ticket 32 · issue entry 185 · receipt entry 154"
+        }
+      ]
+    },
+    {
+      "label": "Payment 6 on each route",
+      "substrate": "25 pays 26. On the other route 27 pays 36.",
+      "observer": "Receiving stations 26 and 36",
+      "clock": "26 reads credit 74 · 36 reads credit 54",
+      "reading": "Each payer had one eligible unit. Both payees recorded its ticket and payload.",
+      "values": [
+        {
+          "label": "From 0 · 25 → 26",
+          "value": "side 0 · ticket 26 · issue entry 153 · receipt entry 150"
+        },
+        {
+          "label": "From 8 · 27 → 36",
+          "value": "side 1 · ticket 27 · issue entry 155 · receipt entry 110"
+        }
+      ]
+    },
+    {
+      "label": "Payment 7 on each route",
+      "substrate": "26 pays 25. On the other route 36 pays 27.",
+      "observer": "Receiving stations 25 and 27",
+      "clock": "25 reads credit 76 · 27 reads credit 77",
+      "reading": "Each payer had one eligible unit. Both payees recorded its ticket and payload.",
+      "values": [
+        {
+          "label": "From 0 · 26 → 25",
+          "value": "side 2 · ticket 26 · issue entry 151 · receipt entry 154"
+        },
+        {
+          "label": "From 8 · 36 → 27",
+          "value": "side 2 · ticket 19 · issue entry 111 · receipt entry 156"
+        }
+      ]
+    },
+    {
+      "label": "Payment 8 on each route",
+      "substrate": "25 pays 32. On the other route 27 pays 24.",
+      "observer": "Receiving stations 32 and 24",
+      "clock": "32 reads credit 54 · 24 reads credit 75",
+      "reading": "Each payer had one eligible unit. Both payees recorded its ticket and payload.",
+      "values": [
+        {
+          "label": "From 0 · 25 → 32",
+          "value": "side 1 · ticket 27 · issue entry 155 · receipt entry 110"
+        },
+        {
+          "label": "From 8 · 27 → 24",
+          "value": "side 2 · ticket 27 · issue entry 157 · receipt entry 152"
+        }
+      ]
+    },
+    {
+      "label": "Payment 9 on each route",
+      "substrate": "32 pays 25. On the other route 24 pays 9.",
+      "observer": "Receiving stations 25 and 9",
+      "clock": "25 reads credit 77 · 9 reads credit 88",
+      "reading": "Each payer had one eligible unit. Both payees recorded its ticket and payload.",
+      "values": [
+        {
+          "label": "From 0 · 32 → 25",
+          "value": "side 0 · ticket 19 · issue entry 111 · receipt entry 156"
+        },
+        {
+          "label": "From 8 · 24 → 9",
+          "value": "side 2 · ticket 26 · issue entry 153 · receipt entry 178"
+        }
+      ]
+    },
+    {
+      "label": "Payment 10 on each route",
+      "substrate": "25 pays 8. On the other route 9 pays 4.",
+      "observer": "Receiving stations 8 and 4",
+      "clock": "8 reads credit 92 · 4 reads credit 96",
+      "reading": "Each payer had one eligible unit. Both payees recorded its ticket and payload.",
+      "values": [
+        {
+          "label": "From 0 · 25 → 8",
+          "value": "side 2 · ticket 27 · issue entry 157 · receipt entry 187"
+        },
+        {
+          "label": "From 8 · 9 → 4",
+          "value": "side 0 · ticket 31 · issue entry 179 · receipt entry 194"
+        }
+      ]
+    },
+    {
+      "label": "Payment 11 on each route",
+      "substrate": "8 pays 7. On the other route 4 pays 9.",
+      "observer": "Receiving stations 7 and 9",
+      "clock": "7 reads credit 90 · 9 reads credit 89",
+      "reading": "Each payer had one eligible unit. Both payees recorded its ticket and payload.",
+      "values": [
+        {
+          "label": "From 0 · 8 → 7",
+          "value": "side 2 · ticket 32 · issue entry 188 · receipt entry 182"
+        },
+        {
+          "label": "From 8 · 4 → 9",
+          "value": "side 2 · ticket 33 · issue entry 195 · receipt entry 180"
+        }
+      ]
+    },
+    {
+      "label": "Payment 12 on each route",
+      "substrate": "7 pays 2. On the other route 9 pays 24.",
+      "observer": "Receiving stations 2 and 24",
+      "clock": "2 reads credit 95 · 24 reads credit 76",
+      "reading": "Each payer had one eligible unit. Both payees recorded its ticket and payload.",
+      "values": [
+        {
+          "label": "From 0 · 7 → 2",
+          "value": "side 2 · ticket 31 · issue entry 183 · receipt entry 192"
+        },
+        {
+          "label": "From 8 · 9 → 24",
+          "value": "side 1 · ticket 31 · issue entry 181 · receipt entry 154"
+        }
+      ]
+    },
+    {
+      "label": "Payment 13 on each route",
+      "substrate": "2 pays 1. On the other route 24 pays 27.",
+      "observer": "Receiving stations 1 and 27",
+      "clock": "1 reads credit 98 · 27 reads credit 78",
+      "reading": "Each payer had one eligible unit. Both payees recorded its ticket and payload.",
+      "values": [
+        {
+          "label": "From 0 · 2 → 1",
+          "value": "side 2 · ticket 33 · issue entry 193 · receipt entry 198"
+        },
+        {
+          "label": "From 8 · 24 → 27",
+          "value": "side 0 · ticket 27 · issue entry 155 · receipt entry 158"
+        }
+      ]
+    },
+    {
+      "label": "Payment 14 on each route",
+      "substrate": "1 pays 2. On the other route 27 pays 16.",
+      "observer": "Receiving stations 2 and 16",
+      "clock": "2 reads credit 96 · 16 reads credit 92",
+      "reading": "Each payer had one eligible unit. Both payees recorded its ticket and payload.",
+      "values": [
+        {
+          "label": "From 0 · 1 → 2",
+          "value": "side 0 · ticket 34 · issue entry 199 · receipt entry 194"
+        },
+        {
+          "label": "From 8 · 27 → 16",
+          "value": "side 0 · ticket 27 · issue entry 159 · receipt entry 186"
+        }
+      ]
+    },
+    {
+      "label": "Payment 15 on each route",
+      "substrate": "2 pays 7. On the other route 16 pays 5.",
+      "observer": "Receiving stations 7 and 5",
+      "clock": "7 reads credit 91 · 5 reads credit 99",
+      "reading": "Each payer had one eligible unit. Both payees recorded its ticket and payload.",
+      "values": [
+        {
+          "label": "From 0 · 2 → 7",
+          "value": "side 0 · ticket 33 · issue entry 195 · receipt entry 184"
+        },
+        {
+          "label": "From 8 · 16 → 5",
+          "value": "side 2 · ticket 32 · issue entry 187 · receipt entry 200"
+        }
+      ]
+    },
+    {
+      "label": "Payment 16 on each route",
+      "substrate": "7 pays 8. On the other route 5 pays 0.",
+      "observer": "Receiving stations 8 and 0",
+      "clock": "8 reads credit 93 · 0 reads credit 101",
+      "reading": "Station 8 now holds the original from 0. Station 0 holds the original from 8. Both receipts are present at the same native pause.",
+      "values": [
+        {
+          "label": "From 0 · 7 → 8",
+          "value": "side 0 · ticket 32 · issue entry 185 · receipt entry 189"
+        },
+        {
+          "label": "From 8 · 5 → 0",
+          "value": "side 0 · ticket 34 · issue entry 201 · receipt entry 205"
+        }
+      ]
+    },
+    {
+      "label": "Each receiver can see the same return when funded alone",
+      "substrate": "Rerun twice, withholding one grant at a time. At the funded home the received unit can only be its own.",
+      "observer": "Station 0 on its own trial and station 8 on its own trial",
+      "clock": "0 reads credit 101 at entry 205 · 8 reads credit 93 at entry 189",
+      "reading": "Each receiver’s compact book through its selected receipt matches its two-grant book byte for byte. Pooling the intervening payments distinguishes the origins.",
+      "values": [
+        {
+          "label": "At 0 · both preparations",
+          "value": "5 → 0 · side 0 · ticket 34"
+        },
+        {
+          "label": "At 8 · both preparations",
+          "value": "7 → 8 · side 0 · ticket 32"
+        }
+      ]
+    },
+    {
+      "label": "A second observer reads what the compact book omits",
+      "substrate": "Station 8 receives the clock marks of 0 and 11 from 5 and forwards them to station 25.",
+      "observer": "Stations 8 and 25",
+      "clock": "8 reads credit 91 at entry 185 · 25 reads credit 75 at entry 152",
+      "reading": "The carried marks distinguish both grants from 8 funded alone. Station 25 confirms the difference on exactly the same ticket. Tracing which source supplied a specific unit still requires the funding records.",
+      "values": [
+        {
+          "label": "Two grants · marks at 25",
+          "value": "[100, 99]"
+        },
+        {
+          "label": "8 alone · marks at 25",
+          "value": "[99, 98]"
+        }
+      ]
+    },
+    {
+      "label": "Two genuine visits can fail the joint test",
+      "substrate": "On the same settled sphere, grant at 4 and 17. Both originals reach the opposite source.",
+      "observer": "Stations 4 and 17",
+      "clock": "4 selects entry 197 · 17 selects entry 189",
+      "reading": "The receipt at 17 already depends on entry 204 at 4. A causal history ending with both selected local stops is impossible.",
+      "values": [
+        {
+          "label": "Earlier proposed stop at 4",
+          "value": "credit 97"
+        },
+        {
+          "label": "Required later entry at 4",
+          "value": "credit 100"
+        }
+      ]
+    },
+    {
+      "label": "Repeat on a second independently settled sphere",
+      "substrate": "Repeat every source pair with seed 1901. The first native exchange there starts at 6 and 16.",
+      "observer": "Stations 16 and 6",
+      "clock": "16 reads credit 92 · 6 reads credit 93",
+      "reading": "Both originals reach the opposite source after twenty payments apiece. A spin or statistics measurement still needs a receiver sensitive to the relative phase of exchanged and direct histories.",
+      "values": [
+        {
+          "label": "Preparations in the two censuses",
+          "value": "1406"
+        },
+        {
+          "label": "Compatible exchanged prefixes",
+          "value": "57"
+        },
+        {
+          "label": "Exchange at an ordinary native pause",
+          "value": "6"
+        }
+      ]
+    }
+  ]
+}
