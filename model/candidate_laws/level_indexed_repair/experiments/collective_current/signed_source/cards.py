@@ -542,6 +542,42 @@ def deck():
             ],
         )
     )
+    bond = checked_readings(
+        HERE.parents[1] / "particle_identification/matter/signed/field/reversed_bond",
+        "check.py",
+        "verify",
+    )
+    examples = [r for r in bond["examples"] if r["mode"] in ("LtoR", "RtoL")]
+    source = examples[0]["source"]
+    forward, reverse = (
+        next(r for r in examples if r["source"] == source and r["mode"] == mode)
+        for mode in ("LtoR", "RtoL")
+    )
+    issue = forward["meterIssue"]
+    assert issue == reverse["meterIssue"]
+    first, second = forward["meterReceipt"], reverse["meterReceipt"]
+    assert first["entry"] == second["entry"] and first["credit"] == second["credit"]
+    assert forward["fieldTicket"][0] == reverse["fieldTicket"][0][::-1]
+    assert forward["delayedFirstLeg"] == reverse["delayedFirstLeg"]
+    field_left, field_right = forward["fieldTicket"][0]
+    frames.append(
+        card(
+            "Reverse one payment before releasing the work",
+            f"Two grants at either empty endpoint produce one payment across {field_left} and {field_right}. "
+            f"Each keeps one unit. Release from the same injector, {source}.",
+            f"Work meter {forward['path'][-1]}",
+            f"The meter receives at entry {first['entry']}, credit {first['credit']}, and pays "
+            f"{issue['payee']} at entry {issue['entry']}, still at credit {issue['credit']}.",
+            "The incoming payer switches when the current reverses. Repeating from the other side gives the same switch. "
+            "With funding delayed, the release stops after its first payment. The later funding gives the meter the same receipt and work.",
+            [
+                ("Payer after left → right", first["payer"]),
+                ("Payer after right → left", second["payer"]),
+                ("Task price after either capture", "1 grant"),
+                ("Task price with injector silent", "2 grants"),
+            ],
+        )
+    )
     return dict(
         id="signed-source",
         title="Do extra and missing grants turn equally far?",

@@ -384,6 +384,31 @@
           "value": "12 / 12"
         }
       ]
+    },
+    {
+      "label": "Reverse one payment before releasing the work",
+      "substrate": "Two grants at either empty endpoint produce one payment across 33358346 and 33358363. Each keeps one unit. Release from the same injector, 33358437.",
+      "observer": "Work meter 33358435",
+      "clock": "The meter receives at entry 1, credit 1, and pays 33358438 at entry 2, still at credit 1.",
+      "reading": "The incoming payer switches when the current reverses. Repeating from the other side gives the same switch. With funding delayed, the release stops after its first payment. The later funding gives the meter the same receipt and work.",
+      "values": [
+        {
+          "label": "Payer after left → right",
+          "value": "33358438"
+        },
+        {
+          "label": "Payer after right → left",
+          "value": "33358456"
+        },
+        {
+          "label": "Task price after either capture",
+          "value": "1 grant"
+        },
+        {
+          "label": "Task price with injector silent",
+          "value": "2 grants"
+        }
+      ]
     }
   ]
 }

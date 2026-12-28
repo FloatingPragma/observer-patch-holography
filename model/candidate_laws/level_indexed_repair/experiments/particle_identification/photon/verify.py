@@ -26,6 +26,7 @@ READERS = (
     ("polarization/score.py",),
     ("capacity/score.py",),
     ("angular_aperture/read.py",),
+    ("three_apertures/read.py",),
     ("angular_aperture/erasure/read.py",),
     ("angular_aperture/work/read.py",),
 )
@@ -50,6 +51,8 @@ ACQUISITIONS = (
     ("polarization/readout.py",),
     ("capacity/check.py",),
     ("angular_aperture/acquire.py",),
+    ("three_apertures/measure.py",),
+    ("three_apertures/measure.py", "--radius", "16"),
     ("angular_aperture/erasure/native.py",),
     ("angular_aperture/work/acquire.py",),
     ("angular_aperture/work/cadence.py",),

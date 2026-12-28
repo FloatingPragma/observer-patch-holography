@@ -198,12 +198,18 @@ def replay(result):
     size = len(pairs["silent"])
     settings = len(witness["physicalGatewayLabels"]) * len(witness["totalPromptPaymentsByArm"])
     reported = witness["completePromptScoresOutOfSix"]["input"]
+    mouths = HERE.parent / "particle_identification/photon/three_apertures"
+    aperture = runpy.run_path(str(mouths / "read.py"))["run"]()
+    assert aperture == json.loads((mouths / "readings.json").read_text())
+    hits = aperture["hits"]
+    enroll = aperture["fundedPerSetting"]
+    scalar = " or ".join(map(str, aperture["scalarForecast"]))
     def frame(label, substrate, observer, clock, reading, *v):
         return dict(label=label,substrate=substrate,observer=observer,clock=clock,reading=reading,
                     values=[dict(label=k,value=str(value)) for k,value in v])
-    return dict(id="path-witness",title="Who remembers which door the unit came through?",rows=["OW-06","OW-07"],
-                preparation="The first five frames follow single releases on the same settled Level 0 opening, seed 1777. The final frame uses a separate Level 202 guide with an independently timed receiver.",
-                scope="The records identify who can read the route, when a receiver can detect a late arrival, and which information must be controlled in a phase experiment. Coherent preparation, a working phase analyzer and spin remain open.",
+    return dict(id="path-witness",title="Who remembers which door the unit came through?",rows=["OW-06","OW-07","OW-29"],
+                preparation="The first five frames follow single releases on the same settled Level 0 opening, seed 1777. The last two use separate Level 202 preparations for a timed receiver and a three-mouth aperture.",
+                scope="The records identify who can read a route, when a signal arrived and whether the aperture counts fit one fixed complex amplitude per mouth. The coherent source, spin and electromagnetic wave interpretations remain open.",
                 frames=[
                     frame("Compare two arrivals at Ada",
                           f"Fund station {sides[0]} or {sides[1]} separately. Each pays Ada directly through its own side 2.",
@@ -242,6 +248,15 @@ def replay(result):
                           ("Matching pairs · source marked", f"{sum(pairs['input'].values())} of {size}"),
                           ("Inputs identified · source marked", f"{reported['input']} of {settings}"),
                           ("Best route score · source marked", f"{reported['arm']} of {settings}")),
+                    frame("Test the held aperture pair",
+                          f"Enroll {enroll} funded routes per shutter setting. Each single mouth passed {hits['1']} route. A+B and B+C passed {hits['3']} each.",
+                          f"Observer {aperture['receiver']}",
+                          f"A paid arrival from {aperture['sciencePayer']} precedes the closing receipt from {aperture['closingPayer']}.",
+                          "The two calibration pairs force the held amplitudes to add or cancel if all three are fixed complex scalars. A mixture of prepared routes fits the measured fractions.",
+                          ("A+C · fixed-amplitude forecast", f"{scalar} of {enroll}"),
+                          ("A+C · measured", f"{hits['5']} of {enroll}"),
+                          ("All mouths closed", f"{hits['0']} of {enroll}"),
+                          ("A+C · separate obstruction lifted", f"{hits['released']} of {enroll}")),
                 ])
 
 

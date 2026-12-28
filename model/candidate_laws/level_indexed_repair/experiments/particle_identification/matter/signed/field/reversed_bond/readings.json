@@ -1,0 +1,422 @@
+{
+  "exposures": 40,
+  "activeReversals": 16,
+  "shams": 16,
+  "zero": 8,
+  "delayedControls": 40,
+  "examples": [
+    {
+      "mode": "LtoR",
+      "source": 33358437,
+      "fieldTicket": [
+        [
+          33358346,
+          33358363
+        ]
+      ],
+      "path": [
+        33358437,
+        33358346,
+        33358351,
+        33358344,
+        33358433,
+        33358438,
+        33358435
+      ],
+      "meterReceipt": {
+        "entry": 1,
+        "credit": 1,
+        "payer": 33358438
+      },
+      "meterIssue": {
+        "entry": 2,
+        "credit": 1,
+        "payee": 33358438
+      },
+      "delayedFirstLeg": [
+        33358437,
+        33358346
+      ],
+      "earlyFirstAtGate": [
+        "out",
+        33358363,
+        0
+      ],
+      "lateFirstAtGate": [
+        "in",
+        33358437,
+        0
+      ]
+    },
+    {
+      "mode": "LtoR",
+      "source": 33358366,
+      "fieldTicket": [
+        [
+          33358346,
+          33358363
+        ]
+      ],
+      "path": [
+        33358366,
+        33358363,
+        33358346,
+        33358351,
+        33358344,
+        33358433,
+        33358438,
+        33358435
+      ],
+      "meterReceipt": {
+        "entry": 1,
+        "credit": 1,
+        "payer": 33358438
+      },
+      "meterIssue": {
+        "entry": 2,
+        "credit": 1,
+        "payee": 33358438
+      },
+      "delayedFirstLeg": [
+        33358366,
+        33358363
+      ],
+      "earlyFirstAtGate": [
+        "in",
+        33358346,
+        0
+      ],
+      "lateFirstAtGate": [
+        "in",
+        33358366,
+        0
+      ]
+    },
+    {
+      "mode": "RtoL",
+      "source": 33358437,
+      "fieldTicket": [
+        [
+          33358363,
+          33358346
+        ]
+      ],
+      "path": [
+        33358437,
+        33358346,
+        33358363,
+        33358356,
+        33358451,
+        33358460,
+        33358463,
+        33358456,
+        33358435
+      ],
+      "meterReceipt": {
+        "entry": 1,
+        "credit": 1,
+        "payer": 33358456
+      },
+      "meterIssue": {
+        "entry": 2,
+        "credit": 1,
+        "payee": 33358438
+      },
+      "delayedFirstLeg": [
+        33358437,
+        33358346
+      ],
+      "earlyFirstAtGate": [
+        "in",
+        33358363,
+        0
+      ],
+      "lateFirstAtGate": [
+        "in",
+        33358437,
+        0
+      ]
+    },
+    {
+      "mode": "RtoL",
+      "source": 33358366,
+      "fieldTicket": [
+        [
+          33358363,
+          33358346
+        ]
+      ],
+      "path": [
+        33358366,
+        33358363,
+        33358356,
+        33358451,
+        33358460,
+        33358463,
+        33358456,
+        33358435
+      ],
+      "meterReceipt": {
+        "entry": 1,
+        "credit": 1,
+        "payer": 33358456
+      },
+      "meterIssue": {
+        "entry": 2,
+        "credit": 1,
+        "payee": 33358438
+      },
+      "delayedFirstLeg": [
+        33358366,
+        33358363
+      ],
+      "earlyFirstAtGate": [
+        "out",
+        33358346,
+        0
+      ],
+      "lateFirstAtGate": [
+        "in",
+        33358366,
+        0
+      ]
+    },
+    {
+      "mode": "zero",
+      "source": 33358437,
+      "fieldTicket": [],
+      "path": [
+        33358437,
+        33358346,
+        33358363,
+        33358346,
+        33358351,
+        33358344,
+        33358433,
+        33358438,
+        33358435
+      ],
+      "meterReceipt": {
+        "entry": 1,
+        "credit": 1,
+        "payer": 33358438
+      },
+      "meterIssue": {
+        "entry": 2,
+        "credit": 1,
+        "payee": 33358438
+      },
+      "delayedFirstLeg": [
+        33358437,
+        33358346
+      ],
+      "earlyFirstAtGate": [
+        "in",
+        33358437,
+        0
+      ],
+      "lateFirstAtGate": [
+        "in",
+        33358437,
+        0
+      ]
+    },
+    {
+      "mode": "zero",
+      "source": 33358366,
+      "fieldTicket": [],
+      "path": [
+        33358366,
+        33358363,
+        33358346,
+        33358363,
+        33358356,
+        33358451,
+        33358460,
+        33358463,
+        33358456,
+        33358435
+      ],
+      "meterReceipt": {
+        "entry": 1,
+        "credit": 1,
+        "payer": 33358456
+      },
+      "meterIssue": {
+        "entry": 2,
+        "credit": 1,
+        "payee": 33358438
+      },
+      "delayedFirstLeg": [
+        33358366,
+        33358363
+      ],
+      "earlyFirstAtGate": [
+        "in",
+        33358366,
+        0
+      ],
+      "lateFirstAtGate": [
+        "in",
+        33358366,
+        0
+      ]
+    },
+    {
+      "mode": "shamL",
+      "source": 33358437,
+      "fieldTicket": [],
+      "path": [
+        33358437,
+        33358346,
+        33358351,
+        33358344,
+        33358433,
+        33358438,
+        33358435
+      ],
+      "meterReceipt": {
+        "entry": 1,
+        "credit": 1,
+        "payer": 33358438
+      },
+      "meterIssue": {
+        "entry": 2,
+        "credit": 1,
+        "payee": 33358438
+      },
+      "delayedFirstLeg": [
+        33358437,
+        33358346
+      ],
+      "earlyFirstAtGate": [
+        "in",
+        33358437,
+        0
+      ],
+      "lateFirstAtGate": [
+        "in",
+        33358437,
+        0
+      ]
+    },
+    {
+      "mode": "shamL",
+      "source": 33358366,
+      "fieldTicket": [],
+      "path": [
+        33358366,
+        33358363,
+        33358346,
+        33358351,
+        33358344,
+        33358433,
+        33358438,
+        33358435
+      ],
+      "meterReceipt": {
+        "entry": 1,
+        "credit": 1,
+        "payer": 33358438
+      },
+      "meterIssue": {
+        "entry": 2,
+        "credit": 1,
+        "payee": 33358438
+      },
+      "delayedFirstLeg": [
+        33358366,
+        33358363
+      ],
+      "earlyFirstAtGate": [
+        "in",
+        33358366,
+        0
+      ],
+      "lateFirstAtGate": [
+        "in",
+        33358366,
+        0
+      ]
+    },
+    {
+      "mode": "shamR",
+      "source": 33358437,
+      "fieldTicket": [],
+      "path": [
+        33358437,
+        33358346,
+        33358363,
+        33358356,
+        33358451,
+        33358460,
+        33358463,
+        33358456,
+        33358435
+      ],
+      "meterReceipt": {
+        "entry": 1,
+        "credit": 1,
+        "payer": 33358456
+      },
+      "meterIssue": {
+        "entry": 2,
+        "credit": 1,
+        "payee": 33358438
+      },
+      "delayedFirstLeg": [
+        33358437,
+        33358346
+      ],
+      "earlyFirstAtGate": [
+        "in",
+        33358437,
+        0
+      ],
+      "lateFirstAtGate": [
+        "in",
+        33358437,
+        0
+      ]
+    },
+    {
+      "mode": "shamR",
+      "source": 33358366,
+      "fieldTicket": [],
+      "path": [
+        33358366,
+        33358363,
+        33358356,
+        33358451,
+        33358460,
+        33358463,
+        33358456,
+        33358435
+      ],
+      "meterReceipt": {
+        "entry": 1,
+        "credit": 1,
+        "payer": 33358456
+      },
+      "meterIssue": {
+        "entry": 2,
+        "credit": 1,
+        "payee": 33358438
+      },
+      "delayedFirstLeg": [
+        33358366,
+        33358363
+      ],
+      "earlyFirstAtGate": [
+        "in",
+        33358366,
+        0
+      ],
+      "lateFirstAtGate": [
+        "in",
+        33358366,
+        0
+      ]
+    }
+  ]
+}

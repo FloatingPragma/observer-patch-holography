@@ -15,6 +15,7 @@ READERS = (
     "guide_balance/reactions/contrasts/check.py",
     "guide_balance/reactions/in_flight/check.py",
     "guide_balance/reactions/in_flight/donor_readout/check.py",
+    "guide_balance/reactions/donor_balance/check.py",
     "flight/check.py",
     "flight/phase_read.py",
     "flight/direction/read.py",

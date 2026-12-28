@@ -3,10 +3,11 @@
   "title": "Who remembers which door the unit came through?",
   "rows": [
     "OW-06",
-    "OW-07"
+    "OW-07",
+    "OW-29"
   ],
-  "preparation": "The first five frames follow single releases on the same settled Level 0 opening, seed 1777. The final frame uses a separate Level 202 guide with an independently timed receiver.",
-  "scope": "The records identify who can read the route, when a receiver can detect a late arrival, and which information must be controlled in a phase experiment. Coherent preparation, a working phase analyzer and spin remain open.",
+  "preparation": "The first five frames follow single releases on the same settled Level 0 opening, seed 1777. The last two use separate Level 202 preparations for a timed receiver and a three-mouth aperture.",
+  "scope": "The records identify who can read a route, when a signal arrived and whether the aperture counts fit one fixed complex amplitude per mouth. The coherent source, spin and electromagnetic wave interpretations remain open.",
   "frames": [
     {
       "label": "Compare two arrivals at Ada",
@@ -139,6 +140,31 @@
         {
           "label": "Best route score · source marked",
           "value": "3 of 6"
+        }
+      ]
+    },
+    {
+      "label": "Test the held aperture pair",
+      "substrate": "Enroll 12 funded routes per shutter setting. Each single mouth passed 1 route. A+B and B+C passed 2 each.",
+      "observer": "Observer 160",
+      "clock": "A paid arrival from 417 precedes the closing receipt from 167.",
+      "reading": "The two calibration pairs force the held amplitudes to add or cancel if all three are fixed complex scalars. A mixture of prepared routes fits the measured fractions.",
+      "values": [
+        {
+          "label": "A+C · fixed-amplitude forecast",
+          "value": "0 or 4 of 12"
+        },
+        {
+          "label": "A+C · measured",
+          "value": "2 of 12"
+        },
+        {
+          "label": "All mouths closed",
+          "value": "0 of 12"
+        },
+        {
+          "label": "A+C · separate obstruction lifted",
+          "value": "4 of 12"
         }
       ]
     }

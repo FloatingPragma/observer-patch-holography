@@ -1,0 +1,5 @@
+# A held pair of apertures at one receiver
+
+On the six-entrance angular aperture, keep the fixed source, last payer, receiver and closing clock. Enroll each of the six sector settings and two circulation senses equally. Every scientific trial releases one unit. Only entrances 2, 3 and 4 (A, B and C) can open. Keep ring station 2038 vacant in the primary trials. This removes one approach to each selected entrance independently of which mouths are open.
+
+On observer 160's clock, compare the empty setting, three singles, A+B and B+C. Hold A+C and all three out of the scalar-amplitude calibration. For stable amplitudes in one complex output and zero background, the two measured pair cross terms determine whether A and C can be mutually in quadrature. If the singles are 1/12 and both calibration pairs are 1/6, the held pair must be 0 or 1/3 in that account. A mixture choosing a single route per trial instead predicts 1/6. Verify the closed path at each absorber and the open path through the common last payer. With every other setting fixed, close all mouths and independently release the block at 2038 on A+C to resolve the two scalar predictions.
