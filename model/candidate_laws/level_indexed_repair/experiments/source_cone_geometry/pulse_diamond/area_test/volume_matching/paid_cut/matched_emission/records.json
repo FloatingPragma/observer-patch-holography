@@ -1,0 +1,644 @@
+{
+  "changedFrozenReceipts": {
+    "66": [],
+    "724": [
+      "(434, 1, 689)"
+    ]
+  },
+  "placements": {
+    "10": {
+      "detectorIntervalFromOwnCut": [
+        4,
+        2
+      ],
+      "originalFourReporterPayloads": {
+        "66": 15,
+        "724": 14
+      },
+      "returnedCopy": {
+        "localIssue": [
+          434,
+          4134,
+          2066,
+          2,
+          [
+            434,
+            2,
+            690
+          ],
+          1
+        ],
+        "localReturn": [
+          434,
+          4133,
+          2066,
+          5,
+          [
+            371,
+            2,
+            688
+          ],
+          1
+        ],
+        "necessaryEventsWhenRouteExists": [
+          [
+            371,
+            2,
+            688
+          ],
+          [
+            434,
+            2,
+            690
+          ]
+        ]
+      },
+      "trials": {
+        "(434, 0, 688)": {
+          "detectors": {
+            "66": {
+              "firstReceipt": [
+                3914,
+                1956,
+                [
+                  95,
+                  0,
+                  659
+                ]
+              ],
+              "recordedBit": 1
+            },
+            "724": {
+              "firstReceipt": [
+                3874,
+                1936,
+                [
+                  641,
+                  1,
+                  633
+                ]
+              ],
+              "recordedBit": 1
+            }
+          },
+          "emission": [
+            434,
+            4123,
+            2060
+          ],
+          "immediateReceipt": [
+            371,
+            4112,
+            2055
+          ]
+        },
+        "(434, 0, 689)": {
+          "detectors": {
+            "66": {
+              "firstReceipt": [
+                3924,
+                1961,
+                [
+                  43,
+                  2,
+                  657
+                ]
+              ],
+              "recordedBit": 1
+            },
+            "724": {
+              "firstReceipt": [
+                3874,
+                1936,
+                [
+                  641,
+                  1,
+                  633
+                ]
+              ],
+              "recordedBit": 1
+            }
+          },
+          "emission": [
+            434,
+            4129,
+            2063
+          ],
+          "immediateReceipt": [
+            371,
+            4118,
+            2058
+          ]
+        },
+        "(434, 0, 690)": {
+          "detectors": {
+            "66": {
+              "firstReceipt": [
+                3930,
+                1964,
+                [
+                  43,
+                  2,
+                  658
+                ]
+              ],
+              "recordedBit": 1
+            },
+            "724": {
+              "firstReceipt": null,
+              "recordedBit": 0
+            }
+          },
+          "emission": [
+            434,
+            4135,
+            2066
+          ],
+          "immediateReceipt": [
+            371,
+            4124,
+            2061
+          ]
+        },
+        "(434, 1, 688)": {
+          "detectors": {
+            "66": {
+              "firstReceipt": [
+                3924,
+                1961,
+                [
+                  43,
+                  2,
+                  657
+                ]
+              ],
+              "recordedBit": 1
+            },
+            "724": {
+              "firstReceipt": [
+                3874,
+                1936,
+                [
+                  641,
+                  1,
+                  633
+                ]
+              ],
+              "recordedBit": 1
+            }
+          },
+          "emission": [
+            434,
+            4125,
+            2061
+          ],
+          "immediateReceipt": [
+            503,
+            4156,
+            2077
+          ]
+        },
+        "(434, 1, 689)": {
+          "detectors": {
+            "66": {
+              "firstReceipt": [
+                3930,
+                1964,
+                [
+                  43,
+                  2,
+                  658
+                ]
+              ],
+              "recordedBit": 1
+            },
+            "724": {
+              "firstReceipt": [
+                3878,
+                1938,
+                [
+                  813,
+                  1,
+                  643
+                ]
+              ],
+              "recordedBit": 1
+            }
+          },
+          "emission": [
+            434,
+            4131,
+            2064
+          ],
+          "immediateReceipt": [
+            503,
+            4166,
+            2082
+          ]
+        },
+        "(434, 2, 689)": {
+          "detectors": {
+            "66": {
+              "firstReceipt": [
+                3924,
+                1961,
+                [
+                  43,
+                  2,
+                  657
+                ]
+              ],
+              "recordedBit": 1
+            },
+            "724": {
+              "firstReceipt": [
+                3874,
+                1936,
+                [
+                  641,
+                  1,
+                  633
+                ]
+              ],
+              "recordedBit": 1
+            }
+          },
+          "emission": [
+            434,
+            4127,
+            2062
+          ],
+          "immediateReceipt": [
+            381,
+            4086,
+            2042
+          ]
+        },
+        "(434, 2, 690)": {
+          "detectors": {
+            "66": {
+              "firstReceipt": [
+                3930,
+                1964,
+                [
+                  43,
+                  2,
+                  658
+                ]
+              ],
+              "recordedBit": 1
+            },
+            "724": {
+              "firstReceipt": [
+                3878,
+                1938,
+                [
+                  813,
+                  1,
+                  643
+                ]
+              ],
+              "recordedBit": 1
+            }
+          },
+          "emission": [
+            434,
+            4134,
+            2066
+          ],
+          "immediateReceipt": [
+            381,
+            4092,
+            2045
+          ]
+        },
+        "blank": {
+          "detectors": {
+            "66": {
+              "firstReceipt": null,
+              "recordedBit": 0
+            },
+            "724": {
+              "firstReceipt": null,
+              "recordedBit": 0
+            }
+          },
+          "emission": null,
+          "immediateReceipt": null
+        }
+      }
+    },
+    "11": {
+      "detectorIntervalFromOwnCut": [
+        4,
+        2
+      ],
+      "originalFourReporterPayloads": {
+        "66": 23,
+        "724": 6
+      },
+      "returnedCopy": {
+        "localIssue": [
+          434,
+          4133,
+          2065,
+          2,
+          [
+            434,
+            2,
+            690
+          ],
+          0
+        ],
+        "localReturn": [
+          434,
+          4134,
+          2066,
+          5,
+          [
+            371,
+            2,
+            688
+          ],
+          1
+        ],
+        "necessaryEventsWhenRouteExists": []
+      },
+      "trials": {
+        "(434, 0, 688)": {
+          "detectors": {
+            "66": {
+              "firstReceipt": [
+                3914,
+                1956,
+                [
+                  95,
+                  0,
+                  659
+                ]
+              ],
+              "recordedBit": 1
+            },
+            "724": {
+              "firstReceipt": [
+                3874,
+                1936,
+                [
+                  641,
+                  1,
+                  633
+                ]
+              ],
+              "recordedBit": 1
+            }
+          },
+          "emission": [
+            434,
+            4123,
+            2060
+          ],
+          "immediateReceipt": [
+            371,
+            4112,
+            2055
+          ]
+        },
+        "(434, 0, 689)": {
+          "detectors": {
+            "66": {
+              "firstReceipt": [
+                3924,
+                1961,
+                [
+                  43,
+                  2,
+                  657
+                ]
+              ],
+              "recordedBit": 1
+            },
+            "724": {
+              "firstReceipt": [
+                3874,
+                1936,
+                [
+                  641,
+                  1,
+                  633
+                ]
+              ],
+              "recordedBit": 1
+            }
+          },
+          "emission": [
+            434,
+            4129,
+            2063
+          ],
+          "immediateReceipt": [
+            371,
+            4118,
+            2058
+          ]
+        },
+        "(434, 0, 690)": {
+          "detectors": {
+            "66": {
+              "firstReceipt": [
+                3930,
+                1964,
+                [
+                  43,
+                  2,
+                  658
+                ]
+              ],
+              "recordedBit": 1
+            },
+            "724": {
+              "firstReceipt": null,
+              "recordedBit": 0
+            }
+          },
+          "emission": [
+            434,
+            4135,
+            2066
+          ],
+          "immediateReceipt": [
+            371,
+            4124,
+            2061
+          ]
+        },
+        "(434, 1, 688)": {
+          "detectors": {
+            "66": {
+              "firstReceipt": [
+                3924,
+                1961,
+                [
+                  43,
+                  2,
+                  657
+                ]
+              ],
+              "recordedBit": 1
+            },
+            "724": {
+              "firstReceipt": [
+                3874,
+                1936,
+                [
+                  641,
+                  1,
+                  633
+                ]
+              ],
+              "recordedBit": 1
+            }
+          },
+          "emission": [
+            434,
+            4125,
+            2061
+          ],
+          "immediateReceipt": [
+            503,
+            4156,
+            2077
+          ]
+        },
+        "(434, 1, 689)": {
+          "detectors": {
+            "66": {
+              "firstReceipt": [
+                3930,
+                1964,
+                [
+                  43,
+                  2,
+                  658
+                ]
+              ],
+              "recordedBit": 1
+            },
+            "724": {
+              "firstReceipt": null,
+              "recordedBit": 0
+            }
+          },
+          "emission": [
+            434,
+            4131,
+            2064
+          ],
+          "immediateReceipt": [
+            503,
+            4166,
+            2082
+          ]
+        },
+        "(434, 2, 689)": {
+          "detectors": {
+            "66": {
+              "firstReceipt": [
+                3924,
+                1961,
+                [
+                  43,
+                  2,
+                  657
+                ]
+              ],
+              "recordedBit": 1
+            },
+            "724": {
+              "firstReceipt": [
+                3874,
+                1936,
+                [
+                  641,
+                  1,
+                  633
+                ]
+              ],
+              "recordedBit": 1
+            }
+          },
+          "emission": [
+            434,
+            4127,
+            2062
+          ],
+          "immediateReceipt": [
+            381,
+            4086,
+            2042
+          ]
+        },
+        "(434, 2, 690)": {
+          "detectors": {
+            "66": {
+              "firstReceipt": [
+                3930,
+                1964,
+                [
+                  43,
+                  2,
+                  658
+                ]
+              ],
+              "recordedBit": 1
+            },
+            "724": {
+              "firstReceipt": [
+                3878,
+                1938,
+                [
+                  813,
+                  1,
+                  643
+                ]
+              ],
+              "recordedBit": 1
+            }
+          },
+          "emission": [
+            434,
+            4133,
+            2065
+          ],
+          "immediateReceipt": [
+            381,
+            4092,
+            2045
+          ]
+        },
+        "blank": {
+          "detectors": {
+            "66": {
+              "firstReceipt": null,
+              "recordedBit": 0
+            },
+            "724": {
+              "firstReceipt": null,
+              "recordedBit": 0
+            }
+          },
+          "emission": null,
+          "immediateReceipt": null
+        }
+      }
+    }
+  },
+  "sameIssueEntryAndCredit": {
+    "(434, 0, 688)": true,
+    "(434, 0, 689)": true,
+    "(434, 0, 690)": true,
+    "(434, 1, 688)": true,
+    "(434, 1, 689)": true,
+    "(434, 2, 689)": true,
+    "(434, 2, 690)": false
+  }
+}

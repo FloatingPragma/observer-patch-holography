@@ -35,3 +35,5 @@ Let each source move have probability one-half and let their probability of agre
 **2b · Scope of agreement.** The source marks reach 0 through paired tickets. The later task payments appear in the issuing gate’s journal and the payee’s journal. Each ticket carries its door ordinal, local entry and receipt credit at each end. The comparison joins these records after the preparation. To close a gravity premise one still needs the physical-source calibration and an implication to a corresponding range, bearing, area or free-motion reading on the same preparation.
 
 From this folder, run `python3 verify.py` and `python3 one_unit.py --read-only` for the cold journal checks. Run `python3 measure.py` and `python3 one_unit.py` to reproduce the archives from native service.
+
+Two follow-ups separate the price of a named destination from transferable work. At 11 the [three prices](price_panel/README.md) change order after source clearance, while their minimum stays fixed. At 10, three recipients [complete eight tasks apiece](all_doors/README.md) for seven or eight additional grants, depending on the source placement.

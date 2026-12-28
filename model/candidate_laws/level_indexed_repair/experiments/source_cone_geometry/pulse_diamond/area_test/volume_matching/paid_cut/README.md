@@ -36,3 +36,5 @@ python3 -I -B acquire_cut.py --first-entry
 python3 -I -S -B verify.py
 python3 -I -S -B verify.py --first-entry
 ```
+
+In a [matched-emission test](matched_emission/README.md), the same 434→503 payment reaches 724’s fixed receipt on just one placement. Both arms deliver that mark to 66. The conditional contrast follows from a local reversal of receipt and payment at 434.
