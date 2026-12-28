@@ -1,6 +1,7 @@
 """Cross-check the receipt comparison and the two unresolved releases."""
 
 from collections import defaultdict
+import json
 
 import pytest
 
@@ -8,6 +9,9 @@ from .experiments.collective_current.flight_clocks.interval_transfer import (
     check,
     comparison,
     predict,
+)
+from .experiments.collective_current.flight_clocks.interval_transfer.partners import (
+    read as partners,
 )
 
 
@@ -99,3 +103,21 @@ def test_bounds_distinguish_ties_from_impossible_cycles():
             )
     with pytest.raises(ValueError, match="Invalid operation"):
         comparison.Panel({"0": {"near": []}}, {"0": "07"})
+
+
+def test_partner_marks_and_integer_certificates():
+    data = partners.read()
+    weights = json.loads((partners.HERE / "weights.json").read_bytes())
+    partners.verify(data, weights)
+    for seed, count, minimum in [("1477", 22, 1502), ("3003", 14, 332)]:
+        books = data["chains"][seed]["books"]
+        steps = weights[seed]
+        assert len(steps) == count
+        assert min(map(min, partners.certificate(books, steps).values())) == minimum
+        with pytest.raises(ValueError, match="contradiction"):
+            partners.certificate(books, steps[1:])
+    first = next(iter(data["stars"].values()))
+    arm = next(iter(first["arms"].values()))
+    arm["marks"][0][0] = 10**6
+    with pytest.raises(AssertionError):
+        partners.score(data["stars"])

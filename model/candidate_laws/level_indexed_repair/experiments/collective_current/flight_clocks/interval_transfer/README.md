@@ -129,6 +129,13 @@ give a constraint on any proposed physical clock. Its reading must
 agree across these releases unless a further measurement distinguishes
 them.
 
+## Can the same clock serve several neighbours?
+
+On fresh settlements a counter built for one neighbour bounds all
+162,748 covered clock marks. Two complete Level 2 openings exclude
+one fixed counter per station for a class that includes this design.
+[The paired counters and the two finite obstructions](partners/README.md)
+
 ## Replay
 
 From this directory use Python 3.10 or later. The readers use the
