@@ -17,6 +17,7 @@ READERS = (
     "joint/junction/transport/check.py",
     "joint/junction/probe/check.py",
     "joint/rest_transfer/read.py",
+    "joint/rest_transfer/witness.py",
     "joint/frequency/read.py",
     "families/lines/read.py",
     "families/lines/moments.py",
