@@ -1,0 +1,7 @@
+# A late inquiry from observer 0
+
+Test 2b on the entire Level 0 sphere and the bounded 202 opening of ordinary level-indexed repair, placement 1, stock one, seed 1477. Use genuine initial hands. Reserve two of the five native label fields for a one-shot request and reply. Observer 0 activates the request at its first enrolled recurrent receipt. Choose a remote working site at greatest graph distance in its communicating component, breaking ties by register index. The remote site arms a persistent answer only when it records that question. Its first answered ticket and the return are ordinary payments. Date receipt at 0 on 0’s own credit.
+
+Independently of the source distance, the registered prediction on the single-surplus recurrent preparation with loss replaced at its actual payer is that the answer arrives within the receiving home's working degree in further home receipts. Delay the remote answer by exactly one remote working-degree worth of its own credits. The returned answer should then arrive exactly one local working-degree later. Disabling the responding circuit should silence the reserved answer without changing the query dates or transfers. No horizon area, pixel value, calibrated optical velocity, or remote clock offset is used. Distinguish this sharply recurrent instrument from a weaker general bound for ordinary funded reciprocal service and from the effective cosmological horizon.
+
+The largest measured 202 graph is a finite patch. No finite graph diameter, component saturation or renewal protocol is assumed for the physical universe.
