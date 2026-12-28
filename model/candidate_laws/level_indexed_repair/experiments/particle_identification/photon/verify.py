@@ -16,6 +16,7 @@ READERS = (
     ("phase_pairs/chamber/compare.py",),
     ("phase_pairs/chamber/loading/check_loading.py",),
     ("phase_pairs/chamber/loading/step/check_step.py",),
+    ("phase_pairs/chamber/loading/step/journals/whole.py",),
     ("gateways/frames.py",),
     ("gateways/return_test/check.py",),
     ("gateways/isolated_receiver/read.py",),
