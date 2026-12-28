@@ -1,0 +1,54 @@
+{
+  "calibrationOpening": 1501,
+  "positiveNames13": true,
+  "earlyMark": 13,
+  "allTrainingCorrectAtEarly": true,
+  "cases": {
+    "1501": {
+      "early": {
+        "correct": 16
+      },
+      "end": {
+        "correct": 16
+      },
+      "firstExcessOrdering": {
+        "nearestFirst": 16
+      },
+      "rankHistories": 12,
+      "bestLocallyLabeledSingles": 32,
+      "outOf": 32,
+      "oppositeRankExample": null
+    },
+    "1502": {
+      "early": {
+        "extremesUnresolved": 16
+      },
+      "end": {
+        "correct": 16
+      },
+      "firstExcessOrdering": {
+        "nearestFirst": 10,
+        "tie": 6
+      },
+      "rankHistories": 12,
+      "bestLocallyLabeledSingles": 32,
+      "outOf": 32,
+      "oppositeRankExample": null
+    },
+    "1503": {
+      "early": {
+        "extremesUnresolved": 16
+      },
+      "end": {
+        "correct": 16
+      },
+      "firstExcessOrdering": {
+        "nearestFirst": 16
+      },
+      "rankHistories": 18,
+      "bestLocallyLabeledSingles": 32,
+      "outOf": 32,
+      "oppositeRankExample": null
+    }
+  }
+}

@@ -1,0 +1,516 @@
+{
+  "matchedSourceProfiles": {
+    "1500": [
+      {
+        "policies": [
+          2,
+          8
+        ],
+        "variance": "3",
+        "pairedDifferent": 8,
+        "differentOnUnchangedPlacement": 0,
+        "inwardCounts": {
+          "43": [
+            8,
+            4
+          ],
+          "89": [
+            8,
+            8
+          ]
+        },
+        "jointVariation": "1/4",
+        "differentWithUnchangedPlacementAndReporterRecords": 0
+      },
+      {
+        "policies": [
+          3,
+          9
+        ],
+        "variance": "2",
+        "pairedDifferent": 10,
+        "differentOnUnchangedPlacement": 2,
+        "inwardCounts": {
+          "43": [
+            12,
+            6
+          ],
+          "89": [
+            8,
+            8
+          ]
+        },
+        "jointVariation": "3/8",
+        "differentWithUnchangedPlacementAndReporterRecords": 0
+      },
+      {
+        "policies": [
+          6,
+          12
+        ],
+        "variance": "2",
+        "pairedDifferent": 6,
+        "differentOnUnchangedPlacement": 2,
+        "inwardCounts": {
+          "43": [
+            4,
+            4
+          ],
+          "89": [
+            4,
+            4
+          ]
+        },
+        "jointVariation": "0",
+        "differentWithUnchangedPlacementAndReporterRecords": 0
+      },
+      {
+        "policies": [
+          7,
+          13
+        ],
+        "variance": "1",
+        "pairedDifferent": 10,
+        "differentOnUnchangedPlacement": 4,
+        "inwardCounts": {
+          "43": [
+            8,
+            6
+          ],
+          "89": [
+            4,
+            4
+          ]
+        },
+        "jointVariation": "1/8",
+        "differentWithUnchangedPlacementAndReporterRecords": 0
+      }
+    ],
+    "1504": [
+      {
+        "policies": [
+          2,
+          8
+        ],
+        "variance": "3",
+        "pairedDifferent": 8,
+        "differentOnUnchangedPlacement": 4,
+        "inwardCounts": {
+          "43": [
+            4,
+            11
+          ],
+          "89": [
+            14,
+            16
+          ]
+        },
+        "jointVariation": "1/2",
+        "differentWithUnchangedPlacementAndReporterRecords": 1
+      },
+      {
+        "policies": [
+          3,
+          9
+        ],
+        "variance": "2",
+        "pairedDifferent": 8,
+        "differentOnUnchangedPlacement": 4,
+        "inwardCounts": {
+          "43": [
+            4,
+            11
+          ],
+          "89": [
+            13,
+            16
+          ]
+        },
+        "jointVariation": "1/2",
+        "differentWithUnchangedPlacementAndReporterRecords": 1
+      },
+      {
+        "policies": [
+          6,
+          12
+        ],
+        "variance": "2",
+        "pairedDifferent": 7,
+        "differentOnUnchangedPlacement": 3,
+        "inwardCounts": {
+          "43": [
+            4,
+            11
+          ],
+          "89": [
+            0,
+            2
+          ]
+        },
+        "jointVariation": "7/16",
+        "differentWithUnchangedPlacementAndReporterRecords": 1
+      },
+      {
+        "policies": [
+          7,
+          13
+        ],
+        "variance": "1",
+        "pairedDifferent": 7,
+        "differentOnUnchangedPlacement": 3,
+        "inwardCounts": {
+          "43": [
+            4,
+            11
+          ],
+          "89": [
+            0,
+            2
+          ]
+        },
+        "jointVariation": "7/16",
+        "differentWithUnchangedPlacementAndReporterRecords": 1
+      }
+    ]
+  },
+  "matchedTrial": {
+    "opening": 1504,
+    "placement": 0,
+    "policies": [
+      2,
+      8
+    ],
+    "equalSourceEarlyLate": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        7,
+        5
+      ]
+    ],
+    "equalSourceReporterTicketsAndAssays": [
+      [
+        [
+          [
+            13,
+            3826,
+            1911,
+            1,
+            [
+              13,
+              1,
+              639
+            ],
+            31
+          ],
+          [
+            4,
+            3808,
+            1902,
+            4,
+            [
+              13,
+              1,
+              639
+            ],
+            31
+          ]
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          [
+            41,
+            3896,
+            1946,
+            2,
+            [
+              41,
+              2,
+              650
+            ],
+            31
+          ],
+          [
+            22,
+            3886,
+            1942,
+            3,
+            [
+              41,
+              2,
+              650
+            ],
+            31
+          ]
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ]
+      ]
+    ],
+    "motionRecords": [
+      {
+        "43": [
+          8,
+          [
+            43,
+            1,
+            651
+          ],
+          [
+            43,
+            3902,
+            1949
+          ],
+          [
+            64,
+            3919,
+            1958
+          ],
+          1,
+          2
+        ],
+        "89": [
+          6,
+          [
+            89,
+            0,
+            636
+          ],
+          [
+            89,
+            3812,
+            1904
+          ],
+          [
+            60,
+            3814,
+            1906
+          ],
+          1,
+          1
+        ]
+      },
+      {
+        "43": [
+          6,
+          [
+            43,
+            0,
+            651
+          ],
+          [
+            43,
+            3900,
+            1948
+          ],
+          [
+            24,
+            3876,
+            1937
+          ],
+          1,
+          1
+        ],
+        "89": [
+          6,
+          [
+            89,
+            0,
+            636
+          ],
+          [
+            89,
+            3812,
+            1904
+          ],
+          [
+            60,
+            3814,
+            1906
+          ],
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "sixteenFlightInwardDifferences": {
+    "1502": {
+      "during": [
+        7,
+        13,
+        18,
+        13,
+        15,
+        16,
+        12,
+        10,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "1501": {
+      "during": [
+        4,
+        6,
+        10,
+        7,
+        4,
+        0,
+        -7,
+        -6,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "1499": {
+      "during": [
+        -1,
+        -4,
+        -6,
+        -6,
+        6,
+        10,
+        8,
+        1,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "1500": {
+      "during": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "1503": {
+      "during": [
+        2,
+        3,
+        3,
+        -1,
+        3,
+        0,
+        3,
+        -1,
+        0
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equalNonzeroCalibrationSigns": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "alsoOnAllHeld": []
+}

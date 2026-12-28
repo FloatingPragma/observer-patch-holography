@@ -1,0 +1,1046 @@
+{
+  "summary": {
+    "1501": {
+      "firstExcessContact": {
+        "13/own": 14,
+        "51/own": 16,
+        "13/both": 2
+      },
+      "blindQuartetDates": {
+        "13": 16
+      },
+      "terminalCountSeparates": 12,
+      "locallyOptimalCorrectOutOf64": 64,
+      "originalDictionary": {},
+      "wholeWordLabels": 17,
+      "additiveOnAllPrefixes": 0,
+      "jointChangesEvenAtLastMark": 8
+    }
+  },
+  "cases": {
+    "1501/0": {
+      "alarms": {
+        "13": 4,
+        "51": 4
+      },
+      "blindedBothAndNeitherAt": 13,
+      "finalCountAloneSeparates": true,
+      "endpointScoreMargin": 8,
+      "responses": {
+        "1": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            13
+          ]
+        },
+        "2": {
+          "firstAtMark": 13,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            0,
+            1
+          ],
+          "replied": [
+            51
+          ]
+        },
+        "3": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            2
+          ],
+          "replied": [
+            13,
+            51
+          ]
+        }
+      },
+      "additiveThroughEnd": false,
+      "firstNonlinearAt": 16,
+      "finalMixedDifference": [
+        0,
+        0
+      ],
+      "rangeOfMixedCounts": [
+        -1,
+        1
+      ]
+    },
+    "1501/1": {
+      "alarms": {
+        "13": 4,
+        "51": 4
+      },
+      "blindedBothAndNeitherAt": 13,
+      "finalCountAloneSeparates": true,
+      "endpointScoreMargin": 8,
+      "responses": {
+        "1": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            13
+          ]
+        },
+        "2": {
+          "firstAtMark": 13,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            0,
+            1
+          ],
+          "replied": [
+            51
+          ]
+        },
+        "3": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            2
+          ],
+          "replied": [
+            13,
+            51
+          ]
+        }
+      },
+      "additiveThroughEnd": false,
+      "firstNonlinearAt": 16,
+      "finalMixedDifference": [
+        0,
+        0
+      ],
+      "rangeOfMixedCounts": [
+        -1,
+        1
+      ]
+    },
+    "1501/2": {
+      "alarms": {
+        "13": 4,
+        "51": 4
+      },
+      "blindedBothAndNeitherAt": 13,
+      "finalCountAloneSeparates": true,
+      "endpointScoreMargin": 8,
+      "responses": {
+        "1": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            1,
+            1
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            13
+          ]
+        },
+        "2": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            0,
+            1
+          ],
+          "replied": [
+            51
+          ]
+        },
+        "3": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            1,
+            1
+          ],
+          "lastExtra": [
+            1,
+            2
+          ],
+          "replied": [
+            13,
+            51
+          ]
+        }
+      },
+      "additiveThroughEnd": false,
+      "firstNonlinearAt": 12,
+      "finalMixedDifference": [
+        0,
+        0
+      ],
+      "rangeOfMixedCounts": [
+        -1,
+        1
+      ]
+    },
+    "1501/3": {
+      "alarms": {
+        "13": 4,
+        "51": 4
+      },
+      "blindedBothAndNeitherAt": 13,
+      "finalCountAloneSeparates": true,
+      "endpointScoreMargin": 8,
+      "responses": {
+        "1": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            1,
+            1
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            13
+          ]
+        },
+        "2": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            0,
+            1
+          ],
+          "replied": [
+            51
+          ]
+        },
+        "3": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            1,
+            1
+          ],
+          "lastExtra": [
+            1,
+            2
+          ],
+          "replied": [
+            13,
+            51
+          ]
+        }
+      },
+      "additiveThroughEnd": false,
+      "firstNonlinearAt": 12,
+      "finalMixedDifference": [
+        0,
+        0
+      ],
+      "rangeOfMixedCounts": [
+        -1,
+        1
+      ]
+    },
+    "1501/4": {
+      "alarms": {
+        "13": 4,
+        "51": 4
+      },
+      "blindedBothAndNeitherAt": 13,
+      "finalCountAloneSeparates": false,
+      "endpointScoreMargin": 7,
+      "responses": {
+        "1": {
+          "firstAtMark": 13,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            0
+          ],
+          "replied": [
+            13
+          ]
+        },
+        "2": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            51
+          ]
+        },
+        "3": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            13,
+            51
+          ]
+        }
+      },
+      "additiveThroughEnd": false,
+      "firstNonlinearAt": 15,
+      "finalMixedDifference": [
+        -1,
+        0
+      ],
+      "rangeOfMixedCounts": [
+        -1,
+        1
+      ]
+    },
+    "1501/5": {
+      "alarms": {
+        "13": 4,
+        "51": 4
+      },
+      "blindedBothAndNeitherAt": 13,
+      "finalCountAloneSeparates": false,
+      "endpointScoreMargin": 7,
+      "responses": {
+        "1": {
+          "firstAtMark": 13,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            0
+          ],
+          "replied": [
+            13
+          ]
+        },
+        "2": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            51
+          ]
+        },
+        "3": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            13,
+            51
+          ]
+        }
+      },
+      "additiveThroughEnd": false,
+      "firstNonlinearAt": 15,
+      "finalMixedDifference": [
+        -1,
+        0
+      ],
+      "rangeOfMixedCounts": [
+        -1,
+        1
+      ]
+    },
+    "1501/6": {
+      "alarms": {
+        "13": 4,
+        "51": 4
+      },
+      "blindedBothAndNeitherAt": 13,
+      "finalCountAloneSeparates": false,
+      "endpointScoreMargin": 8,
+      "responses": {
+        "1": {
+          "firstAtMark": 13,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            0
+          ],
+          "replied": [
+            13
+          ]
+        },
+        "2": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            51
+          ]
+        },
+        "3": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            13,
+            51
+          ]
+        }
+      },
+      "additiveThroughEnd": false,
+      "firstNonlinearAt": 15,
+      "finalMixedDifference": [
+        -1,
+        0
+      ],
+      "rangeOfMixedCounts": [
+        -1,
+        1
+      ]
+    },
+    "1501/7": {
+      "alarms": {
+        "13": 4,
+        "51": 4
+      },
+      "blindedBothAndNeitherAt": 13,
+      "finalCountAloneSeparates": false,
+      "endpointScoreMargin": 8,
+      "responses": {
+        "1": {
+          "firstAtMark": 13,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            0
+          ],
+          "replied": [
+            13
+          ]
+        },
+        "2": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            51
+          ]
+        },
+        "3": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            13,
+            51
+          ]
+        }
+      },
+      "additiveThroughEnd": false,
+      "firstNonlinearAt": 15,
+      "finalMixedDifference": [
+        -1,
+        0
+      ],
+      "rangeOfMixedCounts": [
+        -1,
+        1
+      ]
+    },
+    "1501/8": {
+      "alarms": {
+        "13": 4,
+        "51": 4
+      },
+      "blindedBothAndNeitherAt": 13,
+      "finalCountAloneSeparates": true,
+      "endpointScoreMargin": 9,
+      "responses": {
+        "1": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            13
+          ]
+        },
+        "2": {
+          "firstAtMark": 13,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            0,
+            1
+          ],
+          "replied": [
+            51
+          ]
+        },
+        "3": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            2
+          ],
+          "replied": [
+            13,
+            51
+          ]
+        }
+      },
+      "additiveThroughEnd": false,
+      "firstNonlinearAt": 16,
+      "finalMixedDifference": [
+        0,
+        0
+      ],
+      "rangeOfMixedCounts": [
+        -1,
+        1
+      ]
+    },
+    "1501/9": {
+      "alarms": {
+        "13": 4,
+        "51": 4
+      },
+      "blindedBothAndNeitherAt": 13,
+      "finalCountAloneSeparates": true,
+      "endpointScoreMargin": 9,
+      "responses": {
+        "1": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            13
+          ]
+        },
+        "2": {
+          "firstAtMark": 13,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            0,
+            1
+          ],
+          "replied": [
+            51
+          ]
+        },
+        "3": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            2
+          ],
+          "replied": [
+            13,
+            51
+          ]
+        }
+      },
+      "additiveThroughEnd": false,
+      "firstNonlinearAt": 16,
+      "finalMixedDifference": [
+        0,
+        0
+      ],
+      "rangeOfMixedCounts": [
+        -1,
+        1
+      ]
+    },
+    "1501/10": {
+      "alarms": {
+        "13": 4,
+        "51": 4
+      },
+      "blindedBothAndNeitherAt": 13,
+      "finalCountAloneSeparates": true,
+      "endpointScoreMargin": 9,
+      "responses": {
+        "1": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            13
+          ]
+        },
+        "2": {
+          "firstAtMark": 13,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            0,
+            1
+          ],
+          "replied": [
+            51
+          ]
+        },
+        "3": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            2
+          ],
+          "replied": [
+            13,
+            51
+          ]
+        }
+      },
+      "additiveThroughEnd": false,
+      "firstNonlinearAt": 16,
+      "finalMixedDifference": [
+        0,
+        0
+      ],
+      "rangeOfMixedCounts": [
+        -1,
+        1
+      ]
+    },
+    "1501/11": {
+      "alarms": {
+        "13": 4,
+        "51": 4
+      },
+      "blindedBothAndNeitherAt": 13,
+      "finalCountAloneSeparates": true,
+      "endpointScoreMargin": 9,
+      "responses": {
+        "1": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            13
+          ]
+        },
+        "2": {
+          "firstAtMark": 13,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            0,
+            1
+          ],
+          "replied": [
+            51
+          ]
+        },
+        "3": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            2
+          ],
+          "replied": [
+            13,
+            51
+          ]
+        }
+      },
+      "additiveThroughEnd": false,
+      "firstNonlinearAt": 16,
+      "finalMixedDifference": [
+        0,
+        0
+      ],
+      "rangeOfMixedCounts": [
+        -1,
+        1
+      ]
+    },
+    "1501/12": {
+      "alarms": {
+        "13": 4,
+        "51": 4
+      },
+      "blindedBothAndNeitherAt": 13,
+      "finalCountAloneSeparates": true,
+      "endpointScoreMargin": 8,
+      "responses": {
+        "1": {
+          "firstAtMark": 13,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            0
+          ],
+          "replied": [
+            13
+          ]
+        },
+        "2": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            51
+          ]
+        },
+        "3": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            1,
+            2
+          ],
+          "replied": [
+            13,
+            51
+          ]
+        }
+      },
+      "additiveThroughEnd": false,
+      "firstNonlinearAt": 15,
+      "finalMixedDifference": [
+        -1,
+        1
+      ],
+      "rangeOfMixedCounts": [
+        -1,
+        1
+      ]
+    },
+    "1501/13": {
+      "alarms": {
+        "13": 4,
+        "51": 4
+      },
+      "blindedBothAndNeitherAt": 13,
+      "finalCountAloneSeparates": true,
+      "endpointScoreMargin": 8,
+      "responses": {
+        "1": {
+          "firstAtMark": 13,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            0
+          ],
+          "replied": [
+            13
+          ]
+        },
+        "2": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            51
+          ]
+        },
+        "3": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            1,
+            2
+          ],
+          "replied": [
+            13,
+            51
+          ]
+        }
+      },
+      "additiveThroughEnd": false,
+      "firstNonlinearAt": 15,
+      "finalMixedDifference": [
+        -1,
+        1
+      ],
+      "rangeOfMixedCounts": [
+        -1,
+        1
+      ]
+    },
+    "1501/14": {
+      "alarms": {
+        "13": 4,
+        "51": 4
+      },
+      "blindedBothAndNeitherAt": 13,
+      "finalCountAloneSeparates": true,
+      "endpointScoreMargin": 8,
+      "responses": {
+        "1": {
+          "firstAtMark": 13,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            0
+          ],
+          "replied": [
+            13
+          ]
+        },
+        "2": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            51
+          ]
+        },
+        "3": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            1,
+            2
+          ],
+          "replied": [
+            13,
+            51
+          ]
+        }
+      },
+      "additiveThroughEnd": false,
+      "firstNonlinearAt": 15,
+      "finalMixedDifference": [
+        -1,
+        1
+      ],
+      "rangeOfMixedCounts": [
+        -1,
+        1
+      ]
+    },
+    "1501/15": {
+      "alarms": {
+        "13": 4,
+        "51": 4
+      },
+      "blindedBothAndNeitherAt": 13,
+      "finalCountAloneSeparates": true,
+      "endpointScoreMargin": 8,
+      "responses": {
+        "1": {
+          "firstAtMark": 13,
+          "firstExtra": [
+            1,
+            0
+          ],
+          "lastExtra": [
+            1,
+            0
+          ],
+          "replied": [
+            13
+          ]
+        },
+        "2": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            1,
+            1
+          ],
+          "replied": [
+            51
+          ]
+        },
+        "3": {
+          "firstAtMark": 12,
+          "firstExtra": [
+            0,
+            1
+          ],
+          "lastExtra": [
+            1,
+            2
+          ],
+          "replied": [
+            13,
+            51
+          ]
+        }
+      },
+      "additiveThroughEnd": false,
+      "firstNonlinearAt": 15,
+      "finalMixedDifference": [
+        -1,
+        1
+      ],
+      "rangeOfMixedCounts": [
+        -1,
+        1
+      ]
+    }
+  }
+}

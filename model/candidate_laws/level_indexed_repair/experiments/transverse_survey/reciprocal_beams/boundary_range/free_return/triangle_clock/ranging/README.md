@@ -1,0 +1,28 @@
+# Can observer 47 recognize a distant reply on its own clock?
+
+Give 47 a neighbour, 70, that pays it regularly. Between two successive payments, 47 writes down which of its other two doors received a payment, in order. Observers 13, 51 and 1 keep similar records using their own neighbours 24, 72 and 6. These are identifiable marks in each observer's own receipt clock. Each donor has enough ordinary stock to pay every door on every turn for the duration of the measurement.
+
+47 funds a request after its first mark. A target recognizes it at the first interval whose record differs from a quiet calibration of that same preparation. It can withhold a response, fund it at that alarm, or wait for two more local marks. Grants are admitted after the service batch containing the named mark. 47 detects the first interval that differs from a repeat with the same request and the response withheld. Every exposure continues to settlement. The preparation, funding, quiet template and instrument are supplied. The changes in the journals are outcomes of ordinary service. [Protocol](PLAN.md) · [Caller and target records](held-readings.json)
+
+## How much time did the reply take?
+
+| Target and preparation | Immediate answer, intervals at 47 | Answer after two more target marks, intervals at 47 |
+|---|---:|---:|
+| 13, opening 1502, placement 0 | 4 | 8 |
+| 51, opening 1503, placement 0 | 9 | 9 |
+
+In the first pair 47 starts at receipt 1830 and detects the answers at 1837 and 1846. In the second pair, 51 receives four additional ordinary payments during its wait, yet the two answers produce the same first changed interval at 47. The return dates measure when these instruments can distinguish a distant decision.
+
+For these even contact distances, the caller must wait at least **d + p₁ + p₂ + k** reference intervals. Here d is the one-way number of contacts on the shortest path avoiding the fully paying reference donors, and k is the wait at the target. Each reference interval allows one service of each of the two alternating groups of homes. Each leg costs at least d/2 intervals. If every shortest incoming path pays after the receiving observer’s reference door in its priority order, the changed payment first appears in the *next* completed interval (p = 1, otherwise 0). A longer path needs at least two more contacts. This bound concerns changes of incoming door counts on this mounting. [Reader](read.py)
+
+On 48 preparations, 47 heard all immediate nine-unit replies from 13 and 51 (two contacts away) and 30 of 48 from 1 (four contacts). At every target, raising the grant from nine to 48 gave the same first detection, including silence. With the same service order, each cumulative door count is monotone in extra funding. A target funded with three units per remaining visit already pays every door at every visit. More funding there produces identical return counts through the sixteenth mark. All 18 silent cases therefore stay silent in that window however large the immediate grant. The limit is on this detector. [Dose test](GAIN.md) · [Held counts](held-capacity-readings.json) · [Finite proof](Capacity.lean)
+
+## What can 47 infer?
+
+**Whether two distant observers answered.** On a single bank, 13 and 51 make independent decisions at their ninth marks. Give 47 four shuffled, otherwise matched trials containing each arrangement once. After each subsequent mark it counts the total arrivals so far through its two other doors, and adds those totals across marks. The unique lowest score identifies neither responder, the highest identifies both. The ordering follows from monotone payments. Separation occurred on all 48 quartets by mark 19, including both held openings. At the last mark alone, 11 quartets still had a tie at an extreme. If only 51 answered, the first extra receipt entered through the door nearest 13 on six of sixteen placements on 1502. [Joint protocol](TWO_TARGETS.md) · [Held readings](held-two-readings.json)
+
+**Which responder answered alone.** Compare the two middle records at each of the two doors through mark 24. Whichever record more often ranks high at door 26 and low at door 30 is assigned to 13. The sign of this rule was calibrated on 1501, then applied unchanged to 1502 and 1503. It correctly labeled both single responders on all 32 held quartets. All 24 permutations of each quartet gave the same assignments. Ending at mark 13, sufficient for every training preparation, left the extreme records unresolved for every held quartet. This is identification across matched repeats with a learned door orientation. [Reader and controls](single_arm/README.md)
+
+**Whether the source changed the reconstructed area.** Match all three immediate return times on repeats of each source placement, including silence. On each opening the eight even and eight odd placements give exactly the same distribution of entire triples. *Any* conversion of those three readings to an area gives identical group means. Adding all three delayed readings raises the best possible parity identification from 8/16 to 9/16 on opening 1503 alone. The fixed-volume entropy implication requires a nonzero difference of mean areas. These particular readings cannot supply it across openings. Proper range and the physical area still need an independent calibration. [Area implication](../../../six_receivers/range_test/README.md) · [Initial comparison](readings.json) · [Held comparison](held-readings.json)
+
+Replay `calls.py`, `capacity.py` and `two_targets.py` with the repository’s NumPy-enabled Python and `-IB`. Use standard-library Python with `-ISB` for `read.py`, `read_capacity.py` and `read_two.py`. Run each once as written and again with `--held`. All compare against the committed records.

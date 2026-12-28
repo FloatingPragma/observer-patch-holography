@@ -1,0 +1,357 @@
+{
+  "creditsAt51From13And47": [
+    "-192553477271939853309080/2313172092251639022469427",
+    "1901256558878718111898616/2313172092251639022469427"
+  ],
+  "calibratedThirdDonorResponse": "2184575508685293777479180912350267691/2543359612477615258599321119964004352",
+  "maximumResidualPerHop": "1468994042800765662559041/1271679806238807629299660559982002176",
+  "singleFlightSummary": {
+    "1499": {
+      "correct": 1024,
+      "noPhasesCorrect": 310,
+      "largestError": 1.2761080822065461e-11
+    },
+    "1500": {
+      "correct": 1024,
+      "noPhasesCorrect": 354,
+      "largestError": 8.324782650070601e-12
+    },
+    "1501": {
+      "correct": 1024,
+      "noPhasesCorrect": 404,
+      "largestError": 1.1406572237448356e-11
+    },
+    "1502": {
+      "correct": 1024,
+      "noPhasesCorrect": 363,
+      "largestError": 8.191243412702911e-12
+    },
+    "1503": {
+      "correct": 1024,
+      "noPhasesCorrect": 310,
+      "largestError": 9.165905815350604e-12
+    }
+  },
+  "witnesses": {
+    "1499": {
+      "grant": 58,
+      "clocks": [
+        4,
+        7,
+        1
+      ],
+      "trafficPrediction": 0.9999999999996064,
+      "rawPrediction": 5.420514126494681,
+      "rawMatched": false,
+      "largestPossibleNumericalError": 2.348440915993543e-09,
+      "errorAfterPhases": 3.9356870732709575e-13,
+      "inferredThirdGrants": 0
+    },
+    "1500": {
+      "grant": 52,
+      "clocks": [
+        3,
+        3,
+        6
+      ],
+      "trafficPrediction": 6.00000000000126,
+      "rawPrediction": 2.2160518285652433,
+      "rawMatched": false,
+      "largestPossibleNumericalError": 1.5097945288753373e-09,
+      "errorAfterPhases": -1.2605912389778845e-12,
+      "inferredThirdGrants": 0
+    },
+    "1501": {
+      "grant": 4,
+      "clocks": [
+        3,
+        7,
+        9
+      ],
+      "trafficPrediction": 8.99999999999667,
+      "rawPrediction": 5.503756301997719,
+      "rawMatched": false,
+      "largestPossibleNumericalError": 5.074619254284129e-09,
+      "errorAfterPhases": 3.3306590340579824e-12,
+      "inferredThirdGrants": 0
+    },
+    "1502": {
+      "grant": 35,
+      "clocks": [
+        1,
+        4,
+        0
+      ],
+      "trafficPrediction": 2.1129182814766183e-12,
+      "rawPrediction": 3.204462297929438,
+      "rawMatched": false,
+      "largestPossibleNumericalError": 8.698357155647505e-10,
+      "errorAfterPhases": -2.1129182814766183e-12,
+      "inferredThirdGrants": 0
+    },
+    "1503": {
+      "grant": 44,
+      "clocks": [
+        1,
+        4,
+        0
+      ],
+      "trafficPrediction": -9.861759831513633e-13,
+      "rawPrediction": 3.204462297929438,
+      "rawMatched": false,
+      "largestPossibleNumericalError": 1.1332122668911292e-09,
+      "errorAfterPhases": 9.861759831513633e-13,
+      "inferredThirdGrants": 0
+    }
+  },
+  "sourceSwap": {
+    "ab": {
+      "blocks": [
+        {
+          "clocks": [
+            145,
+            114,
+            85
+          ],
+          "trafficPrediction": 84.99999999999807,
+          "rawPrediction": 81.62946204488509,
+          "rawMatched": false,
+          "largestPossibleNumericalError": 1.0216699870837822e-07,
+          "errorAfterPhases": 1.9269828317672546e-12,
+          "inferredThirdGrants": 0
+        },
+        {
+          "clocks": [
+            140,
+            108,
+            75
+          ],
+          "trafficPrediction": 74.99999999998,
+          "rawPrediction": 77.11411621225156,
+          "rawMatched": false,
+          "largestPossibleNumericalError": 9.523603683136826e-08,
+          "errorAfterPhases": 1.9991187121122423e-11,
+          "inferredThirdGrants": 0
+        },
+        {
+          "clocks": [
+            106,
+            141,
+            108
+          ],
+          "trafficPrediction": 107.99999999995603,
+          "rawPrediction": 107.06791208517276,
+          "rawMatched": false,
+          "largestPossibleNumericalError": 9.071011872568075e-08,
+          "errorAfterPhases": 4.397286370906743e-11,
+          "inferredThirdGrants": 0
+        },
+        {
+          "clocks": [
+            112,
+            139,
+            104
+          ],
+          "trafficPrediction": 103.9999999999659,
+          "rawPrediction": 104.9246067954383,
+          "rawMatched": false,
+          "largestPossibleNumericalError": 8.32778172729004e-08,
+          "errorAfterPhases": 3.411252377061199e-11,
+          "inferredThirdGrants": 0
+        }
+      ],
+      "sameBankMixture": {
+        "clocks": [
+          503,
+          502,
+          372
+        ],
+        "trafficPrediction": 371.9999999999,
+        "rawPrediction": 370.7360971377477,
+        "rawMatched": false,
+        "largestPossibleNumericalError": 3.7139097153832763e-07,
+        "errorAfterPhases": 1.000035574325691e-10,
+        "inferredThirdGrants": 0
+      }
+    },
+    "ba": {
+      "blocks": [
+        {
+          "clocks": [
+            114,
+            146,
+            113
+          ],
+          "trafficPrediction": 112.99999999995808,
+          "rawPrediction": 110.51160527293905,
+          "rawMatched": false,
+          "largestPossibleNumericalError": 9.841734833291582e-08,
+          "errorAfterPhases": 4.1928911611603725e-11,
+          "inferredThirdGrants": 0
+        },
+        {
+          "clocks": [
+            109,
+            140,
+            105
+          ],
+          "trafficPrediction": 104.99999999994544,
+          "rawPrediction": 105.99625944030554,
+          "rawMatched": false,
+          "largestPossibleNumericalError": 8.733936093282823e-08,
+          "errorAfterPhases": 5.455718506980037e-11,
+          "inferredThirdGrants": 0
+        },
+        {
+          "clocks": [
+            140,
+            108,
+            77
+          ],
+          "trafficPrediction": 76.99999999998899,
+          "rawPrediction": 77.11411621225156,
+          "rawMatched": true,
+          "largestPossibleNumericalError": 1.007438412029655e-07,
+          "errorAfterPhases": 1.1016917312268519e-11,
+          "inferredThirdGrants": 0
+        },
+        {
+          "clocks": [
+            140,
+            108,
+            77
+          ],
+          "trafficPrediction": 77.0000000000075,
+          "rawPrediction": 77.11411621225156,
+          "rawMatched": true,
+          "largestPossibleNumericalError": 8.489042106961804e-08,
+          "errorAfterPhases": -7.499456561103523e-12,
+          "inferredThirdGrants": 0
+        }
+      ],
+      "sameBankMixture": {
+        "clocks": [
+          503,
+          502,
+          372
+        ],
+        "trafficPrediction": 371.9999999999,
+        "rawPrediction": 370.7360971377477,
+        "rawMatched": false,
+        "largestPossibleNumericalError": 3.7139097153832763e-07,
+        "errorAfterPhases": 1.000035574325691e-10,
+        "inferredThirdGrants": 0
+      }
+    }
+  },
+  "fullSourcePanel": {
+    "1501/13/8": {
+      "count": 16,
+      "recoveredCorrectly": 16,
+      "largestBound": 1.8928456886114213e-08,
+      "sourceIgnoredIntegerMismatches": 0
+    },
+    "1501/13/64": {
+      "count": 16,
+      "recoveredCorrectly": 16,
+      "largestBound": 9.517134785384949e-08,
+      "sourceIgnoredIntegerMismatches": 0
+    },
+    "1501/13/512": {
+      "count": 16,
+      "recoveredCorrectly": 16,
+      "largestBound": 7.523998078413193e-07,
+      "sourceIgnoredIntegerMismatches": 0
+    },
+    "1501/47/8": {
+      "count": 16,
+      "recoveredCorrectly": 16,
+      "largestBound": 1.6511861511663405e-08,
+      "sourceIgnoredIntegerMismatches": 0
+    },
+    "1501/47/64": {
+      "count": 16,
+      "recoveredCorrectly": 16,
+      "largestBound": 9.16527295409541e-08,
+      "sourceIgnoredIntegerMismatches": 0
+    },
+    "1501/47/512": {
+      "count": 16,
+      "recoveredCorrectly": 16,
+      "largestBound": 7.203579710839023e-07,
+      "sourceIgnoredIntegerMismatches": 0
+    },
+    "1501/51/8": {
+      "count": 16,
+      "recoveredCorrectly": 16,
+      "largestBound": 1.6292381052224756e-08,
+      "sourceIgnoredIntegerMismatches": 16
+    },
+    "1501/51/64": {
+      "count": 16,
+      "recoveredCorrectly": 16,
+      "largestBound": 8.526469301097658e-08,
+      "sourceIgnoredIntegerMismatches": 16
+    },
+    "1501/51/512": {
+      "count": 16,
+      "recoveredCorrectly": 16,
+      "largestBound": 6.846057594016592e-07,
+      "sourceIgnoredIntegerMismatches": 16
+    },
+    "1502/13/8": {
+      "count": 16,
+      "recoveredCorrectly": 16,
+      "largestBound": 1.1981322764724559e-08,
+      "sourceIgnoredIntegerMismatches": 0
+    },
+    "1502/13/64": {
+      "count": 16,
+      "recoveredCorrectly": 16,
+      "largestBound": 9.043519057122601e-08,
+      "sourceIgnoredIntegerMismatches": 0
+    },
+    "1502/13/512": {
+      "count": 16,
+      "recoveredCorrectly": 16,
+      "largestBound": 7.4536719185678e-07,
+      "sourceIgnoredIntegerMismatches": 0
+    },
+    "1502/47/8": {
+      "count": 16,
+      "recoveredCorrectly": 16,
+      "largestBound": 1.3136483077559552e-08,
+      "sourceIgnoredIntegerMismatches": 0
+    },
+    "1502/47/64": {
+      "count": 16,
+      "recoveredCorrectly": 16,
+      "largestBound": 8.714760432089762e-08,
+      "sourceIgnoredIntegerMismatches": 0
+    },
+    "1502/47/512": {
+      "count": 16,
+      "recoveredCorrectly": 16,
+      "largestBound": 7.145891004816044e-07,
+      "sourceIgnoredIntegerMismatches": 0
+    },
+    "1502/51/8": {
+      "count": 16,
+      "recoveredCorrectly": 16,
+      "largestBound": 1.4328608520405267e-08,
+      "sourceIgnoredIntegerMismatches": 16
+    },
+    "1502/51/64": {
+      "count": 16,
+      "recoveredCorrectly": 16,
+      "largestBound": 8.096518632660473e-08,
+      "sourceIgnoredIntegerMismatches": 16
+    },
+    "1502/51/512": {
+      "count": 16,
+      "recoveredCorrectly": 16,
+      "largestBound": 6.824248167310267e-07,
+      "sourceIgnoredIntegerMismatches": 16
+    }
+  }
+}

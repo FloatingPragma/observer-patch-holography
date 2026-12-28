@@ -1,0 +1,477 @@
+{
+  "threeStars": [
+    13,
+    47,
+    51
+  ],
+  "singleFlights": {
+    "1499": {
+      "allThreeCorrect": 1024,
+      "phaseBlindIncorrectAt13": 657,
+      "phaseBlindIncorrectAt47": 901,
+      "phaseBlindIncorrectAt51": 661
+    },
+    "1500": {
+      "allThreeCorrect": 1024,
+      "phaseBlindIncorrectAt13": 625,
+      "phaseBlindIncorrectAt47": 891,
+      "phaseBlindIncorrectAt51": 709
+    },
+    "1501": {
+      "allThreeCorrect": 1024,
+      "phaseBlindIncorrectAt13": 702,
+      "phaseBlindIncorrectAt47": 893,
+      "phaseBlindIncorrectAt51": 652
+    },
+    "1502": {
+      "allThreeCorrect": 1024,
+      "phaseBlindIncorrectAt13": 651,
+      "phaseBlindIncorrectAt47": 941,
+      "phaseBlindIncorrectAt51": 590
+    },
+    "1503": {
+      "allThreeCorrect": 1024,
+      "phaseBlindIncorrectAt13": 635,
+      "phaseBlindIncorrectAt47": 866,
+      "phaseBlindIncorrectAt51": 658
+    }
+  },
+  "heldPair": {
+    "grant": 49,
+    "at13": 2,
+    "at47": 4,
+    "difference": 3,
+    "placements": [
+      {
+        "mask": 1,
+        "at51": 1,
+        "shellAt51": {
+          "external": 2,
+          "phase": [
+            1,
+            -1,
+            0
+          ],
+          "twicePredicted": 2
+        }
+      },
+      {
+        "mask": 10,
+        "at51": 4,
+        "shellAt51": {
+          "external": 6,
+          "phase": [
+            2,
+            -1,
+            1
+          ],
+          "twicePredicted": 8
+        }
+      }
+    ]
+  },
+  "switchedSource": {
+    "ab": [
+      {
+        "owners": {
+          "13": 145,
+          "47": 114,
+          "51": 85
+        },
+        "neighborReports": {
+          "13": {
+            "external": 225,
+            "phase": [
+              0,
+              -1,
+              2
+            ],
+            "twicePredicted": 226
+          },
+          "47": {
+            "external": 229,
+            "phase": [
+              1,
+              -2,
+              0
+            ],
+            "twicePredicted": 228
+          },
+          "51": {
+            "external": 167,
+            "phase": [
+              1,
+              1,
+              1
+            ],
+            "twicePredicted": 170
+          }
+        },
+        "inferredFunding": [
+          64,
+          0,
+          0
+        ]
+      },
+      {
+        "owners": {
+          "13": 140,
+          "47": 108,
+          "51": 75
+        },
+        "neighborReports": {
+          "13": {
+            "external": 216,
+            "phase": [
+              0,
+              0,
+              0
+            ],
+            "twicePredicted": 216
+          },
+          "47": {
+            "external": 216,
+            "phase": [
+              0,
+              0,
+              0
+            ],
+            "twicePredicted": 216
+          },
+          "51": {
+            "external": 152,
+            "phase": [
+              0,
+              -2,
+              0
+            ],
+            "twicePredicted": 150
+          }
+        },
+        "inferredFunding": [
+          64,
+          0,
+          0
+        ]
+      },
+      {
+        "owners": {
+          "13": 106,
+          "47": 141,
+          "51": 108
+        },
+        "neighborReports": {
+          "13": {
+            "external": 216,
+            "phase": [
+              -2,
+              0,
+              -2
+            ],
+            "twicePredicted": 212
+          },
+          "47": {
+            "external": 217,
+            "phase": [
+              -1,
+              1,
+              1
+            ],
+            "twicePredicted": 218
+          },
+          "51": {
+            "external": 213,
+            "phase": [
+              1,
+              2,
+              0
+            ],
+            "twicePredicted": 216
+          }
+        },
+        "inferredFunding": [
+          0,
+          64,
+          0
+        ]
+      },
+      {
+        "owners": {
+          "13": 112,
+          "47": 139,
+          "51": 104
+        },
+        "neighborReports": {
+          "13": {
+            "external": 220,
+            "phase": [
+              1,
+              1,
+              2
+            ],
+            "twicePredicted": 224
+          },
+          "47": {
+            "external": 217,
+            "phase": [
+              -1,
+              0,
+              -2
+            ],
+            "twicePredicted": 214
+          },
+          "51": {
+            "external": 211,
+            "phase": [
+              0,
+              -2,
+              -1
+            ],
+            "twicePredicted": 208
+          }
+        },
+        "inferredFunding": [
+          0,
+          64,
+          0
+        ]
+      }
+    ],
+    "ba": [
+      {
+        "owners": {
+          "13": 114,
+          "47": 146,
+          "51": 113
+        },
+        "neighborReports": {
+          "13": {
+            "external": 228,
+            "phase": [
+              0,
+              -1,
+              1
+            ],
+            "twicePredicted": 228
+          },
+          "47": {
+            "external": 229,
+            "phase": [
+              -1,
+              0,
+              0
+            ],
+            "twicePredicted": 228
+          },
+          "51": {
+            "external": 224,
+            "phase": [
+              0,
+              1,
+              1
+            ],
+            "twicePredicted": 226
+          }
+        },
+        "inferredFunding": [
+          0,
+          64,
+          0
+        ]
+      },
+      {
+        "owners": {
+          "13": 109,
+          "47": 140,
+          "51": 105
+        },
+        "neighborReports": {
+          "13": {
+            "external": 218,
+            "phase": [
+              -1,
+              0,
+              1
+            ],
+            "twicePredicted": 218
+          },
+          "47": {
+            "external": 216,
+            "phase": [
+              1,
+              0,
+              -1
+            ],
+            "twicePredicted": 216
+          },
+          "51": {
+            "external": 210,
+            "phase": [
+              0,
+              0,
+              0
+            ],
+            "twicePredicted": 210
+          }
+        },
+        "inferredFunding": [
+          0,
+          64,
+          0
+        ]
+      },
+      {
+        "owners": {
+          "13": 140,
+          "47": 108,
+          "51": 77
+        },
+        "neighborReports": {
+          "13": {
+            "external": 217,
+            "phase": [
+              0,
+              -1,
+              0
+            ],
+            "twicePredicted": 216
+          },
+          "47": {
+            "external": 217,
+            "phase": [
+              -1,
+              0,
+              0
+            ],
+            "twicePredicted": 216
+          },
+          "51": {
+            "external": 155,
+            "phase": [
+              0,
+              0,
+              -1
+            ],
+            "twicePredicted": 154
+          }
+        },
+        "inferredFunding": [
+          64,
+          0,
+          0
+        ]
+      },
+      {
+        "owners": {
+          "13": 140,
+          "47": 108,
+          "51": 77
+        },
+        "neighborReports": {
+          "13": {
+            "external": 214,
+            "phase": [
+              0,
+              2,
+              0
+            ],
+            "twicePredicted": 216
+          },
+          "47": {
+            "external": 217,
+            "phase": [
+              0,
+              -1,
+              0
+            ],
+            "twicePredicted": 216
+          },
+          "51": {
+            "external": 154,
+            "phase": [
+              2,
+              -2,
+              0
+            ],
+            "twicePredicted": 154
+          }
+        },
+        "inferredFunding": [
+          64,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "perDonorMembership": {
+    "1": [
+      0,
+      0,
+      0
+    ],
+    "13": [
+      1,
+      0,
+      0
+    ],
+    "15": [
+      0,
+      0,
+      0
+    ],
+    "24": [
+      1,
+      0,
+      0
+    ],
+    "26": [
+      1,
+      1,
+      0
+    ],
+    "28": [
+      0,
+      0,
+      0
+    ],
+    "30": [
+      0,
+      1,
+      1
+    ],
+    "4": [
+      1,
+      0,
+      0
+    ],
+    "45": [
+      0,
+      0,
+      0
+    ],
+    "47": [
+      0,
+      1,
+      0
+    ],
+    "51": [
+      0,
+      0,
+      1
+    ],
+    "70": [
+      0,
+      1,
+      0
+    ]
+  },
+  "panelCounts": {
+    "1501/512": 192,
+    "1501/64": 192,
+    "1501/8": 192,
+    "1502/512": 192,
+    "1502/64": 192,
+    "1502/8": 192
+  }
+}

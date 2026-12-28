@@ -10,6 +10,8 @@ On a bounded Level 202 opening, observer 13 funded 128 ordinary single units, on
 
 Reversing the order gives the same direction on all three banks. Both orders end with identical cumulative counts at the two owners for each screen. The predictions concern credits per admitted unit. Interpreting a credit as elapsed physical time still needs an independent observer calibration. A proposed gravitational clock measurement would have to separate any effect of the source's gravity from the arrival traffic the clock counts.
 
+A [three-neighbour count](traffic_control/README.md) predicts the receipts at 51 even while its book and all internal transfers are hidden. A [two-target experiment](ranging/README.md) lets 47 recognize both responders on its own marked clock and test whether a return measures physical range.
+
 ## The timing comparison that fails at one credit
 
 Follow one freely moving unit. When 13 issues it and 47 later receives it, the two journals put those events in causal order. An arrival back at 13 gives another comparison in the opposite direction. Try to describe the dates with a stationary affine calibration of each local clock. Give each observer an arbitrary positive rate, a free choice of origin, and a window of width w measured in its own credits for every event stamped k, from k to k+w in that calibration. Allow all nonnegative propagation and service delays. No elapsed time is taken from the simulator.
