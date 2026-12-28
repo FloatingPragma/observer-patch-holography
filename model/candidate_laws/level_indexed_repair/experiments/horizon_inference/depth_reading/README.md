@@ -52,6 +52,8 @@ At level 5 the falling triangle above (17,0) has physical address 396. It is an 
 
 The nearby beacons at Levels 1 and 202 give the same first two return dates on the registered setups. [Level 202 local endpoint records](local-202.json) A larger baseline between two independently enrolled original corners adds a size-sensitive comparison. The ordinary [reception theorem](../README.md) still allows eventually hearing a responder in the same finite working component on an indefinitely advancing caller clock. A long wait for a fresh answer supplies a transit delay. To turn either observation into a horizon area or cosmological redshift requires a physical signal, identified sources and calibrated clocks, plus the link from their measured reception history to the capacity in the [vacuum theorem](../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean). That implication remains open on this law. No Earth redshift, expansion rate, shell area, P or horizon relation enters these acquisitions.
 
+The [two-clock radar test](radar_lapse/README.md) uses the responder’s own waiting time to predict its next pulse spacing from the first echo. On whole Levels 2–5 the far beacons rule out one jointly calibrated static interpretation.
+
 ## Replay
 
 ```sh
