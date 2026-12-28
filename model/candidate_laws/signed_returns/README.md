@@ -79,7 +79,11 @@ The comparison of the listeners' reports is made outside the service.
 The law supplies no further delivery of their joint prediction to the third.
 
 Changing the stock can change the number of receipts between identical
-phase readings. The phases measure completed comparisons. To read proper
+phase readings. In a [separate test without the clock pattern](RESPONSE.md)
+the readers recover the wave coefficients from the first paid doors and
+the responses they produce. With two units, 22 of 24 listener histories
+exclude a constant rescaling of the credit gaps for this comparison.
+The phases measure completed comparisons. To read proper
 time one would need a physical rate and an independent calibration along the
 same observer history. The [proper-time theorem](../../../Lean/Time/ProperTimeCalibration.lean)
 assumes that calibration. The classical wave leaves the quiet quantum
@@ -93,6 +97,7 @@ Run from the repository root with the model dependencies and a C compiler.
 ~~~sh
 python -B -m pytest -q -W error model/candidate_laws/signed_returns
 python -B -m model.candidate_laws.signed_returns.experiment
+python -B -m model.candidate_laws.signed_returns.response
 ~~~
 
 [The replay](experiment.py) uses placement 1, seed 1477, the default

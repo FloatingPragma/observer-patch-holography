@@ -14,6 +14,7 @@ from .experiment import PATCHES, RESULTS, links, trial
 from .flight import forecast, prepare_probe, split
 from .phase import certificate, expected, observe, sequence
 from .replay import locations, solve
+from .response import RECEIPT, response
 from .sector import challenge, invert
 from .service import Reader, run
 
@@ -68,6 +69,15 @@ def test_same_reference_triplets_at_different_credits():
         assert [max(t for _, t, _ in row) for row in triples] == credits
         values.append([[q for _, _, q in row] for row in triples])
     assert values[0] == values[1]
+
+
+def test_first_doors_with_two_compatible_clocks_and_one_failure():
+    observed = response(PATCHES[2], 1477, 2, True)
+    assert observed[4:7] == (343, 329, "1011,919")
+    assert (
+        "\t".join(map(str, observed))
+        in RECEIPT.read_text(encoding="utf-8").splitlines()
+    )
 
 
 def test_alias_and_bound():
