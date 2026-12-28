@@ -1,0 +1,399 @@
+{
+  "counterfactualSwitches": 48,
+  "examples": {
+    "long/ij": {
+      "acknowledgementsBeforeSecondCapture": {
+        "1896": true,
+        "2000": true
+      },
+      "instrumentedFunding": [
+        [
+          2000,
+          1835
+        ],
+        [
+          2000,
+          1896
+        ],
+        [
+          2027,
+          1835
+        ],
+        [
+          2027,
+          1896
+        ]
+      ],
+      "marginalPayersAndWitnesses": {
+        "1896": [
+          1833,
+          1,
+          2
+        ],
+        "2000": [
+          2007,
+          1,
+          2
+        ]
+      },
+      "ordinaryFunding": [
+        [
+          2027,
+          1835
+        ]
+      ]
+    },
+    "long/ji": {
+      "acknowledgementsBeforeSecondCapture": {
+        "1896": false,
+        "2000": false
+      },
+      "instrumentedFunding": [
+        [
+          1835,
+          2000
+        ],
+        [
+          1835,
+          2027
+        ],
+        [
+          1896,
+          2000
+        ],
+        [
+          1896,
+          2027
+        ]
+      ],
+      "marginalPayersAndWitnesses": {
+        "1896": [
+          1903,
+          1,
+          2
+        ],
+        "2000": [
+          2025,
+          1,
+          2
+        ]
+      },
+      "ordinaryFunding": [
+        [
+          1835,
+          2027
+        ]
+      ]
+    },
+    "long/joint": {
+      "acknowledgementsBeforeSecondCapture": {
+        "1896": false,
+        "2000": true
+      },
+      "instrumentedFunding": [
+        [
+          2000,
+          2027
+        ],
+        [
+          2027,
+          2000
+        ]
+      ],
+      "marginalPayersAndWitnesses": {
+        "1896": [
+          1903,
+          1,
+          2
+        ],
+        "2000": [
+          2007,
+          1,
+          2
+        ]
+      },
+      "ordinaryFunding": [
+        [
+          1835,
+          2027
+        ]
+      ]
+    },
+    "short/ij": {
+      "acknowledgementsBeforeSecondCapture": {
+        "1896": false,
+        "2000": true
+      },
+      "instrumentedFunding": [
+        [
+          2000,
+          1835
+        ],
+        [
+          2000,
+          1896
+        ],
+        [
+          2027,
+          1835
+        ],
+        [
+          2027,
+          1896
+        ]
+      ],
+      "marginalPayersAndWitnesses": {
+        "1896": [
+          1833,
+          1,
+          2
+        ],
+        "2000": [
+          2007,
+          1,
+          2
+        ]
+      },
+      "ordinaryFunding": [
+        [
+          2027,
+          1835
+        ]
+      ]
+    },
+    "short/ji": {
+      "acknowledgementsBeforeSecondCapture": {
+        "1896": true,
+        "2000": false
+      },
+      "instrumentedFunding": [
+        [
+          1835,
+          1896
+        ],
+        [
+          1896,
+          1835
+        ]
+      ],
+      "marginalPayersAndWitnesses": {
+        "1896": [
+          1903,
+          1,
+          2
+        ],
+        "2000": [
+          2025,
+          1,
+          2
+        ]
+      },
+      "ordinaryFunding": [
+        [
+          1835,
+          2027
+        ]
+      ]
+    },
+    "short/joint": {
+      "acknowledgementsBeforeSecondCapture": {
+        "1896": true,
+        "2000": true
+      },
+      "instrumentedFunding": [
+        [
+          1835,
+          2000
+        ],
+        [
+          1835,
+          2027
+        ],
+        [
+          1896,
+          2000
+        ],
+        [
+          1896,
+          2027
+        ]
+      ],
+      "marginalPayersAndWitnesses": {
+        "1896": [
+          1903,
+          1,
+          2
+        ],
+        "2000": [
+          2007,
+          1,
+          2
+        ]
+      },
+      "ordinaryFunding": [
+        [
+          2027,
+          1835
+        ]
+      ]
+    }
+  },
+  "funding": [
+    {
+      "assignments": 2,
+      "bothDonorsPossible": false,
+      "guide": "long",
+      "originalOrderPossible": false,
+      "release": "ij",
+      "shots": 3
+    },
+    {
+      "assignments": 4,
+      "bothDonorsPossible": true,
+      "guide": "long",
+      "originalOrderPossible": true,
+      "release": "ij",
+      "shots": 1
+    },
+    {
+      "assignments": 2,
+      "bothDonorsPossible": false,
+      "guide": "long",
+      "originalOrderPossible": false,
+      "release": "ji",
+      "shots": 2
+    },
+    {
+      "assignments": 4,
+      "bothDonorsPossible": true,
+      "guide": "long",
+      "originalOrderPossible": true,
+      "release": "ji",
+      "shots": 2
+    },
+    {
+      "assignments": 2,
+      "bothDonorsPossible": false,
+      "guide": "long",
+      "originalOrderPossible": false,
+      "release": "joint",
+      "shots": 3
+    },
+    {
+      "assignments": 4,
+      "bothDonorsPossible": true,
+      "guide": "long",
+      "originalOrderPossible": false,
+      "release": "joint",
+      "shots": 1
+    },
+    {
+      "assignments": 4,
+      "bothDonorsPossible": true,
+      "guide": "short",
+      "originalOrderPossible": true,
+      "release": "ij",
+      "shots": 4
+    },
+    {
+      "assignments": 2,
+      "bothDonorsPossible": false,
+      "guide": "short",
+      "originalOrderPossible": false,
+      "release": "ji",
+      "shots": 2
+    },
+    {
+      "assignments": 6,
+      "bothDonorsPossible": true,
+      "guide": "short",
+      "originalOrderPossible": true,
+      "release": "ji",
+      "shots": 2
+    },
+    {
+      "assignments": 4,
+      "bothDonorsPossible": true,
+      "guide": "short",
+      "originalOrderPossible": false,
+      "release": "joint",
+      "shots": 4
+    }
+  ],
+  "longThirdSide": 10,
+  "shots": {
+    "blank": 2,
+    "ij": 8,
+    "ji": 8,
+    "joint": 8,
+    "single": 8
+  },
+  "timeOrder": [
+    {
+      "guide": "long",
+      "receipts": 5,
+      "relation": "before",
+      "release": "ij"
+    },
+    {
+      "guide": "long",
+      "receipts": 3,
+      "relation": "unordered",
+      "release": "ij"
+    },
+    {
+      "guide": "long",
+      "receipts": 2,
+      "relation": "before",
+      "release": "ji"
+    },
+    {
+      "guide": "long",
+      "receipts": 6,
+      "relation": "unordered",
+      "release": "ji"
+    },
+    {
+      "guide": "long",
+      "receipts": 5,
+      "relation": "before",
+      "release": "joint"
+    },
+    {
+      "guide": "long",
+      "receipts": 3,
+      "relation": "unordered",
+      "release": "joint"
+    },
+    {
+      "guide": "short",
+      "receipts": 4,
+      "relation": "before",
+      "release": "ij"
+    },
+    {
+      "guide": "short",
+      "receipts": 4,
+      "relation": "unordered",
+      "release": "ij"
+    },
+    {
+      "guide": "short",
+      "receipts": 4,
+      "relation": "before",
+      "release": "ji"
+    },
+    {
+      "guide": "short",
+      "receipts": 4,
+      "relation": "unordered",
+      "release": "ji"
+    },
+    {
+      "guide": "short",
+      "receipts": 8,
+      "relation": "before",
+      "release": "joint"
+    }
+  ]
+}

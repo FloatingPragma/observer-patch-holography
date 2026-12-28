@@ -22,3 +22,5 @@ On a separate Level 202 apparatus the same free unit passed two independently ad
 [Replay the observer comparisons](https://ldc.floatingpragma.ai/?view=openwave&experiment=signed-source). Verify the cards against the actual books with `python3 -IBS cards.py`.
 
 Run `python3 -IBS check.py` to read the archived local books with standard Python. Run `python3 -B record.py` to reacquire all twelve native exposures with the candidate dependencies. The latter also verifies all eight previously exposed zero- and one-grant windows against their complete original station books.
+
+Observers 33358346 and 33358363 measured the locally spendable grant across one matched transfer. Its price after clearance depends on which neighbour can return a payment. [Moving work price](two_turns/recovery/moving_price/README.md)

@@ -360,6 +360,27 @@
           "value": "48"
         }
       ]
+    },
+    {
+      "label": "Fund the probe while the flight is passing",
+      "substrate": "Release 2027 and 1835 together, then repeat with 1835 first. On each fork’s first receipt from its gate, add one grant. Switch each probe off separately to identify the extra payment.",
+      "observer": "Forks 2000 and 1896 spend the grants. Their neighbours acknowledge each payment. Receiver 1841 records the two arrivals.",
+      "clock": "On joint release, the extra payment from 2000 reaches 2007 on its credit 2. With 1835 first, 2025 receives it on its credit 2. In both cases 1896’s extra payment reaches 1903.",
+      "reading": "On the short guide, 1841 hears from the same two payers as with the probes off. Tracing the joint release rules out the original order of the two funding sources. On the long guide, 1841 can often see the disturbance itself. The extra payments measure the response to added funding. Mechanical impulse remains open.",
+      "values": [
+        {
+          "label": "Matched single-probe switches on paired releases",
+          "value": "48"
+        },
+        {
+          "label": "Possible funding orders for the two short-guide joint receipts",
+          "value": "4"
+        },
+        {
+          "label": "Long-guide pairs with a new payer, 328, at 1841",
+          "value": "10 of 12"
+        }
+      ]
     }
   ]
 }

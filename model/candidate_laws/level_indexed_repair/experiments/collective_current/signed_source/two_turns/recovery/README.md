@@ -16,6 +16,8 @@ Sixteen direct standards deposited a known unit at every subset of the three cap
 
 A further instrument lets this same observer count up to three occupied catches on one preparation. Its outgoing payments carry a tag, which lets it separate fresh receipts from echoes. The staggered control shows when the count falls short. [One-copy count, counterexample and bound](resolution/README.md)
 
+Two successive observers can each spend one fewer grant immediately after the same transfer arrives. With ordinary feedback allowed, the price at the final catcher also depends on the last two incoming edges. [Work at a matched handoff](moving_price/README.md)
+
 For OW-02 the experiment establishes a common native work unit before and after a resolved interaction on the tested preparations. Setting that unit equal to an electron rest energy would be an additional calibration. Rest-frame identification, momentum and a phase–energy relation still need independent readings. [Reference scorecard](../../../../../SCORECARD.md#openwave-standing)
 
 Run `python3 -B recover.py` to repeat the three-contact, nine-contact and ten-contact collection leads on both finite collars. Run `python3 -IBS price.py` to check the local accounting and independently decode the task price from both ends of its paid ticket.

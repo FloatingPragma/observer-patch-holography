@@ -210,6 +210,46 @@ def occupied_catches_card():
     )
 
 
+def moving_price_card():
+    record = checked_readings("recovery/moving_price", "check.py", "verify")
+    example = record["examples"][0]
+    transfer = example["atTransfers"][1]
+    payer, door, ordinal = transfer["ticket"]
+    receiver = transfer["payee"]
+    assert (payer, receiver, door, ordinal) == (33358346, 33358363, 0, 1)
+    prices = example["prices"][str(payer)]
+    costs = [
+        dict(prices[cut])[receiver] for cut in ("upstream", "arrival", "forwarded")
+    ]
+    assert costs == [1, 0, 3]
+    next_task = example["prices"][str(receiver)]["arrival"][0]
+    assert next_task == [33358366, 0]
+    third = [example[key][-1] for key in ("freeBlank", "freeDirect", "freeFlight")]
+    assert third == [[33360914, 3], [33360914, 2], [33360914, 3]]
+    return card(
+        "Follow the price of a payment across one handoff",
+        "Release an unmarked unit from 32670748. On matched copies before intake, after intake and after forwarding, add grants at the tested payer until the same neighbour receives a payment.",
+        f"Station {payer} pays {receiver}. Then {receiver} can pay {next_task[0]} without another grant.",
+        f"{payer} issues at entry {transfer['issue'][0]}, credit {transfer['issue'][1]}. {receiver} records the same ticket at entry {transfer['intake'][0]}, credit {transfer['intake'][1]}.",
+        "The first payer needs one fewer grant at intake. After it forwards the unit, its doors have rotated and the free next payment is available at the receiving station. At the catcher, allowing further traffic makes the third task cheaper after a direct deposit than after the 21-payment flight.",
+        [
+            (
+                f"Grants to reach {receiver}, before / at / after passage",
+                " / ".join(map(str, costs)),
+            ),
+            (
+                "Third task at catcher, blank / direct deposit / flight",
+                " / ".join(str(n) for _, n in third),
+            ),
+            ("Flights compared", record["flights"]),
+            (
+                "Named door prices checked on matched copies",
+                record["isolatedDoorPrices"],
+            ),
+        ],
+    )
+
+
 def deck():
     d = score()
     primary, control = d["cohorts"]
@@ -479,6 +519,7 @@ def deck():
     frames.append(side_contact_card())
     frames.append(source_probe_card())
     frames.append(occupied_catches_card())
+    frames.append(moving_price_card())
     return dict(
         id="signed-source",
         title="Do extra and missing grants turn equally far?",

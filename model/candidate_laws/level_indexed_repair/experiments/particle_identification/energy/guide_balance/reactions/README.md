@@ -32,4 +32,6 @@ The three impulses in the table are chosen by the unequal-mass account. The timi
 
 Two four-flight comparisons cancel every additive contribution from a station or a single bond on the original unmarked guides. The same two witnesses give a nonzero signed contrast when the paying gates are tagged. With independently calibrated total recoil and terminal velocities the comparisons determine two relative mass differences. [Four-exposure controls and resolution](contrasts/README.md)
 
+During passage, paid probes at 2000 and 1896 distinguish all eight joint releases from all sixteen serial ones. They also disturb which donors can account for the two arrivals, even with the same unmarked receiver book. [Measured work and back-action](in_flight/README.md)
+
 Run `python3 -IBS check.py` here for the 24 matched comparisons, `python3 -IB relay_native.py` for the native tag controls and `python3 -IBS relay.py` to read their paired tickets. [Book comparison](check.py)
