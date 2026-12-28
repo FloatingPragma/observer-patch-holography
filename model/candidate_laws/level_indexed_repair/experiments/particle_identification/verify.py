@@ -11,6 +11,7 @@ READERS = (
     "charge/read.py",
     "charge/neighbourhood/check.py",
     "charge/circulation/check.py",
+    "charge/transfer/check.py",
     "charge/circulation/repetition/check.py",
     "charge/circulation/late/check.py",
     "charge/circulation/late/depth/verify_tiles.py",
@@ -58,6 +59,7 @@ READERS = (
 ACQUISITIONS = (
     "charge/ternary.py",
     "charge/circulation/trial.py",
+    "charge/transfer/acquire.py",
     "charge/circulation/repetition/probe.py",
     "charge/circulation/late/acquire_echo.py",
     "charge/circulation/late/depth/move.py",
