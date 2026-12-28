@@ -1,0 +1,87 @@
+{
+  "frames": [
+    {
+      "clock": "Each caller dates the launch and the answer in its own book.",
+      "label": "Compare the return order",
+      "observer": "312, 444, 564 and 724 · opening 1501",
+      "reading": "Four calls to 564 fit inside one to 312 at 724. Later two calls to 312 fit inside one to 564. Correcting for the measured reply waits also fails a separate twelve-call comparison.",
+      "substrate": "Carry twelve numbered channels on the same ordinary payments.",
+      "values": [
+        {
+          "label": "Complete per placement",
+          "value": "188"
+        },
+        {
+          "label": "Directed channels",
+          "value": "12"
+        }
+      ]
+    },
+    {
+      "clock": "Request 13 reaches 564 at credit 2042 in both placements.",
+      "label": "Trace the first copy",
+      "observer": "312 to 564 · placements 10 and 11",
+      "reading": "The relays report a different route between 78 and 81. Eight legs share the change. These copies carry one piece of evidence.",
+      "substrate": "Move the first grant from 0 to 3 while keeping the other three fixed.",
+      "values": [
+        {
+          "label": "Transfers on the two paths",
+          "value": "140 and 152"
+        },
+        {
+          "label": "Intervening receipts",
+          "value": "55 and 60"
+        }
+      ]
+    },
+    {
+      "clock": "Requests 7, 8, 9, 11 and 13",
+      "label": "Read five answers",
+      "observer": "724 and caller 312 · openings 1499 to 1501",
+      "reading": "The two books agree on which source was funded under a calibration built from these same placements. Four late answers need extra funding.",
+      "substrate": "Each intermediate station updates two bits from its waiting credits. The receiver returns the bits unchanged.",
+      "values": [
+        {
+          "label": "Correct in calibration",
+          "value": "48 of 48"
+        },
+        {
+          "label": "Added rounds for each late return",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "clock": "Same requests, same local start rule",
+      "label": "Change the opening",
+      "observer": "724 and caller 312 · opening 1502",
+      "reading": "The table fails to transfer. Seven opposite-source pairs have identical wait strings even across all thirteen requests.",
+      "substrate": "Repeat all sixteen placements with the decoding table fixed.",
+      "values": [
+        {
+          "label": "Correct",
+          "value": "2"
+        },
+        {
+          "label": "Unknown",
+          "value": "12"
+        },
+        {
+          "label": "Wrong",
+          "value": "2"
+        },
+        {
+          "label": "Ceiling from all waits",
+          "value": "9 of 16"
+        }
+      ]
+    }
+  ],
+  "id": "return-order",
+  "preparation": "Level Indexed Repair v0.1. Four grants on a bounded Level 202 patch. Each new question waits for the preceding answer.",
+  "rows": [
+    "OW-27"
+  ],
+  "scope": "Paid signals with supplied passive readers. No independent proper time, light travel time or gravitational interpretation. The final law remains open.",
+  "title": "Can a clock correction turn these replies into ranges?"
+}
