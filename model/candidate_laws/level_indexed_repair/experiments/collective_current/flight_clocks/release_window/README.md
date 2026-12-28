@@ -23,7 +23,7 @@ Calibrate on seven local releases at 51 and one clearance control with the refer
 | Entries 3483–3487 at 72 crossed with entries 3477–3483 at 51 | 31 of 35 | 53 | Only (0,3) |
 | Same five reference entries, release 51 after clearance | 5 of 5 | 57 | All ten pairs |
 
-With reference entry 3485 or 3486, 51’s entries 3480 and 3482 fall inside a committed half-service. Its exact-entry callback never fires in those four trials. Changing the gate can also change which grant financed Ada’s ticks while leaving her acquired records equal. For example, with reference date 3483 and 51 released at 3482, either 49 or 51 can pay each tick. Waiting until 3483 leaves only 49. This links the particle team’s observation about recovering prior funding from local dates to a distinct question about financing a specific later ticket. [Local funding comparison](../../../particle_identification/charge/TURN.md#what-an-observer-can-recover-from-the-dates)
+With reference entry 3485 or 3486, 51’s entries 3480 and 3482 fall inside a committed half-service. Its exact-entry callback never fires in those four trials. Changing the gate can also change which grant financed Ada’s ticks while leaving her acquired records equal. For example, with reference date 3483 and 51 released at 3482, either 49 or 51 can pay each tick. Waiting until 3483 leaves only 49. A local balance can also be tested by asking what the holder can pay. Attribution of a later tick requires matching its funding through the intervening transfers. [Local load test](../load/README.md) · [Ticket funding](../bracketed_ticks/README.md)
 
 ### Can 72 read 34’s answer on the returning excitation?
 
