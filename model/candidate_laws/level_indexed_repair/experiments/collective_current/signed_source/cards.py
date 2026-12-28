@@ -520,11 +520,7 @@ def deck():
     frames.append(source_probe_card())
     frames.append(occupied_catches_card())
     frames.append(moving_price_card())
-    query = json.loads(
-        (
-            HERE / "two_turns/recovery/moving_price/return_query/readings.json"
-        ).read_bytes()
-    )
+    query = checked_readings("recovery/moving_price/return_query", "check.py", "verify")
     left = next(r for r in query["pairs"] if r["priority"] == r["branch"] == 0)
     frames.append(
         card(

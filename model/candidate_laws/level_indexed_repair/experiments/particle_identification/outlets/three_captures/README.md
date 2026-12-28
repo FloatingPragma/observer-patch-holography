@@ -24,6 +24,8 @@ The three joint trap receipts are pairwise unordered by the stations' local book
 
 **Implication for the decay rows.** Three independently payable deposits starting from vacant traps require three units available to deposit. On this passive preparation all other initially occupied working sites retain one resident. Through the end of the flight, transfers conserve stock, there is no collection, and every issued unit above the resident comes from a recorded admission. Thus one parent grant plus at least two other grants is necessary for these readings. The three-source trial attains the bound. Each later standard is admitted after capture, and the blank calibration checks its effect. An authentic common source and three detections can therefore coexist with two independently funded inputs. OW-09, OW-18, OW-24 and OW-25 still require their respective daughter identities and energy or charge comparisons. A physical daughter need not carry one of these native units.
 
+With one witness sealed, the other two can predict its payment whenever both hear the parent original. Changing the release order gives identical visible records with two or three paid tasks. [Held detector and positive confirmation](hidden/README.md)
+
 ## Reproduce
 
 Run `python3 -IB acquire.py` to repeat 240 science exposures and their 240 three-trap tests on each of two physical collars. The experiment includes all three cyclic mountings at hubs 1841 and 330, both receiver priorities and the muted-label control. Both collars give identical records. Each active station has its true physical neighbours and intake priority, every debit has a working payee, and the prepared exterior starts quiet. The calculation uses only the finite neighbourhood that can participate.

@@ -51,7 +51,46 @@ def allocations(views, positions):
     return positions
 
 
-def verify_case(sites, roster, case):
+def check_originals(sites, roster, case, flight, marked):
+    """Recover the first label-0/1 original from compact tickets and the opening."""
+    books = append_books(flight, case["query"])
+    _, views = read(books, roster)
+    order, past = causal_order(views)
+    masks = Counter(
+        {sites["hub"]: 4, sites["relays"][0]: 2, sites["inputs"][0]: int(marked)}
+    )
+    words = {int(u): bytes.fromhex(raw) for u, raw in books.items()}
+    cut = {int(u): len(bytes.fromhex(raw)) for u, raw in flight.items()}
+    pages, at_issue, at_capture, authors = {}, {}, {}, {}
+    for u, entry in order:
+        incoming, _, _, credit, ticket = views[u][entry - 1]
+        payload = words[u][entry - 1] // 8
+        if incoming:
+            joined = masks[u] | payload
+            if joined == 3 and joined != masks[u]:
+                # A first exact meeting seals the local credit; a received
+                # original can be copied only into an empty page.
+                assert u not in pages
+                stamp = (u, credit)
+                authors[stamp] = (u, entry)
+                pages[u] = stamp
+            masks[u] = joined
+            carried = at_issue[ticket]
+            if u not in pages and carried is not None:
+                pages[u] = carried
+        else:
+            assert payload == masks[u]
+            at_issue[ticket] = pages.get(u)
+        if cut.get(u) == entry and u in pages:
+            at_capture[str(u)] = list(pages[u])
+    assert at_capture == case["flightPages"]
+    assert {str(u): list(pages[u]) for u in sites["tasks"] if u in pages} == case[
+        "witnessPages"
+    ]
+    return authors, past
+
+
+def verify_case(sites, roster, case, marked):
     inputs, traps, tasks = (sites[k] for k in ("inputs", "traps", "tasks"))
     prior = {}
     positions = {(None, None, None)}
@@ -64,7 +103,7 @@ def verify_case(sites, roster, case):
         positions = allocations(views, positions)
         prior = append_books(prior, frame)
     _, views = read(prior, roster)
-    _, past = causal_order(views)
+    authors, past = check_originals(sites, roster, case, prior, marked)
     deposits = [u for u in traps if u in views]
     for u in deposits:
         assert len(views[u]) == 1 and views[u][0][0] and views[u][0][2:4] == (1, 1)
@@ -83,6 +122,8 @@ def verify_case(sites, roster, case):
         deposits=deposits,
         positions=positions,
         words=prior,
+        authors=authors,
+        past=past,
         unordered=all(
             (u, 1) not in past[v, 1] for u, v in itertools.permutations(deposits, 2)
         ),
@@ -104,7 +145,9 @@ def score():
         traps, tasks = sites["traps"], sites["tasks"]
         author = [sites["relays"][0], 1]
         outputs = {
-            name: verify_case(sites, bank["rosters"], case)
+            name: verify_case(
+                sites, bank["rosters"], case, marked=name.startswith("1/")
+            )
             for name, case in rows.items()
         }
         for mode in modes:
@@ -125,6 +168,14 @@ def score():
         full = outputs["1/7"]
         early = outputs["1/parentFirst"]
         late = outputs["1/helpersFirst"]
+        origin = full["authors"][tuple(author)]
+        for trap, witness in zip(traps, tasks):
+            assert origin in full["past"][trap, 1]
+            assert (trap, 1) in full["past"][witness, 1]
+        assert all(
+            (u, 1) not in full["past"][v, 1]
+            for u, v in itertools.permutations(tasks, 2)
+        )
         assert full["unordered"]
         assert full["positions"] == set(itertools.permutations(traps))
         assert early["positions"] == {

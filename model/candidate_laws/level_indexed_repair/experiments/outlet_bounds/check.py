@@ -337,6 +337,14 @@ def replay(data):
         ).read_text()
     )["1841/0/0"]
 
+    hidden = json.loads(
+        (
+            HERE.parent
+            / "particle_identification/outlets/three_captures/hidden/readings.json"
+        ).read_bytes()
+    )
+    confirmation = hidden["confirmations"]["1841/0/0"]
+
     def frame(label, substrate, observer, clock, reading, *values):
         return dict(
             label=label,
@@ -354,7 +362,7 @@ def replay(data):
         id="outlet-gates",
         title="Can one neighbour count unseen collection events?",
         rows=["OW-08", "OW-09", "OW-18", "OW-24", "OW-25"],
-        preparation="Use both released Level 0 collection banks. Cover the outlet books. First use one working neighbour’s own incoming tickets, then apply the original exposure cuts with between one and six outlets hidden. The last two frames use a separate three-source experiment on complete Level 202.",
+        preparation="Use both released Level 0 collection banks. Cover the outlet books. First use one working neighbour’s own incoming tickets, then apply the original exposure cuts with between one and six outlets hidden. The last three frames use a separate three-source experiment on complete Level 202.",
         scope="Counts exits at a covered station between identified payments, or bounds the common-window total. The experiment supplies the reciprocal contact chart and cyclic service. Identifying parent and daughter species and measuring their charge and energy require independent observations.",
         frames=[
             frame(
@@ -441,6 +449,30 @@ def replay(data):
                 (
                     "Possible parent traps with parent first",
                     listed(captures["possibleParentCapture"]["parentFirst"]),
+                ),
+            ),
+            frame(
+                "Predict the covered third deposit",
+                "Seal 272’s task book. The other two witnesses read the original from 328 on their own first receipts. Independently vary all thirteen release orders.",
+                "Visible witnesses " + listed(confirmation["visibleWitnesses"]),
+                "First work receipt at each witness. Unseal only after the forecast.",
+                "Whenever both carry 328’s original, the covered trap paid its task. If the parent came late the visible journals can match the parent-deleted trial exactly. A second grant at the hidden trap produces a positive payment in either case.",
+                (
+                    "Correct positive forecasts",
+                    hidden["comparisons"]["positiveForecasts"],
+                ),
+                (
+                    "Late-parent trials matching a two-deposit control",
+                    hidden["comparisons"]["indistinguishableLatePairs"],
+                ),
+                (
+                    "Confirmation payee, empty / filled",
+                    listed(
+                        [
+                            confirmation["secondPayeeWhenEmpty"],
+                            confirmation["secondPayeeWhenFilled"],
+                        ]
+                    ),
                 ),
             ),
         ],

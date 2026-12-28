@@ -80,7 +80,7 @@ def original_pages(bank, local, selected):
     return result
 
 
-def exposure(mount, schedule, roster):
+def exposure(mount, schedule, roster, *, sealed=False):
     mesh, local, sites = mount
     inputs, traps, tasks = (sites[k] for k in ("inputs", "traps", "tasks"))
     base = Settlement(mesh).advance()
@@ -99,13 +99,38 @@ def exposure(mount, schedule, roster):
     check = reserve(bank, doses)
     advance_reserved(check, doses)
     assert check.settled
-    return dict(
+    result = dict(
         admissions=stages,
         flight=frames,
         flightPages=science_pages,
         query=books(check, before, roster),
         witnessPages=original_pages(check, local, tasks),
     )
+    if sealed:
+        # Freeze the visible evidence before the independent check behind the seal.
+        panel = [*traps[1:], *tasks[1:]]
+        result["panel"] = {}
+        for station in panel:
+            originals = []
+            for k, code in enumerate(check.page[local[station]].tolist()):
+                if code:
+                    tick, owner = divmod(code, 1 << 32)
+                    author = owner - 1
+                    originals.append(
+                        [*PAIRS[k], 2 * check.a.names[author // 2] + author % 2, tick]
+                    )
+            result["panel"][str(station)] = dict(
+                journal=list(check.journal(local[station])), originals=originals
+            )
+        before_end = snapshot(check)
+        hidden = local[traps[0]]
+        confirm = reserve(check, [hidden])
+        advance_reserved(confirm, [hidden], limit=1)
+        if confirm.debit[hidden] == check.debit[hidden]:
+            confirm.advance(limit=1)
+        assert confirm.debit[hidden] == check.debit[hidden] + 1
+        result["confirmation"] = books(confirm, before_end, roster)
+    return result
 
 
 def collect(radius):
