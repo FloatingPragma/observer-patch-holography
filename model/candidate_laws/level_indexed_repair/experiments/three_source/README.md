@@ -58,3 +58,5 @@ python3 -I -B cards.py
 ```
 
 From the repository’s Lean directory run `lake env lean ../model/candidate_laws/level_indexed_repair/experiments/three_source/PairResponse.lean` for the finite trace identity.
+
+Two uninterrupted calibration releases on these openings predict the counts at two waiting receivers, including the additional work delivered when just one releases its stored units. [Two-gate measurement](../local_service/screening/README.md)

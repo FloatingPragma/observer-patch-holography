@@ -2,9 +2,12 @@
 
 import argparse
 import json
+import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent / "local_service"))
+from screening.read import read as gate_readings
 
 
 def frame(label, substrate, observer, clock, reading, *values):
@@ -101,11 +104,33 @@ def cards(read, books, diag, held):
             ("Correct with the pre-probe profile", f"{frozen} / {totals}"),
         ),
     ]
+    first, second = gate_readings()
+    w = first["witnesses"]["2"]
+    assert w["joint"][0]["forecast"] == second["witnesses"]["2"]["joint"][0]["forecast"]
+    frames.append(
+        frame(
+            "Open the second gate without another grant",
+            "On the same whole sphere, release 193 units from station 2 while receivers 0 and 1 store their arrivals. Then let 1 pay again.",
+            "Observers 0 and 1",
+            f"Their joint readings close on credits {w['firstCutCredits'][0]} and {w['firstCutCredits'][1]}",
+            "Two calibration releases forecast both counts. Work retained at 1 can reach 0 when 1 reopens. The measured cross-response predicts the increase at 0's own clock.",
+            (
+                "At 0 · forecast and observed",
+                f"{w['joint'][0]['forecast'][0]}–{w['joint'][0]['forecast'][1]} / {w['joint'][0]['count']}",
+            ),
+            (
+                "At 1 · forecast and observed",
+                f"{w['joint'][1]['forecast'][0]}–{w['joint'][1]['forecast'][1]} / {w['joint'][1]['count']}",
+            ),
+            ("Extra at 0 · forecast", "–".join(map(str, w["laterAt0"]["forecast"]))),
+            ("Extra at 0 · observed", w["laterAt0"]["count"]),
+        )
+    )
     return dict(
         id="three-source",
         title="Can one observer forecast four released units?",
-        rows=["OW-07", "OW-30"],
-        preparation="Two whole Level 0 openings, each with 972 equally enrolled preparations. Three independently funded homes and six number-resolving collecting doors.",
+        rows=["OW-04", "OW-07", "OW-20", "OW-30"],
+        preparation="Two whole Level 0 openings, each with 972 equally enrolled preparations. Three independently funded homes and six number-resolving collecting doors. In the last exposure observers 0 and 1 hold their arrivals.",
         scope="Tests how preparing and probing the medium changes particle coincidences. A common two-particle response requires consistent pair inputs and detectors. Exchange sign, mass and dispersion remain unmeasured.",
         frames=frames,
     )

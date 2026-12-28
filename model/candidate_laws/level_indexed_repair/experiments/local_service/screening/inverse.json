@@ -1,0 +1,362 @@
+{
+  "exposures": [
+    {
+      "seed": 1879,
+      "observedCounts": [
+        29,
+        109
+      ],
+      "analyticCandidates": {
+        "2": [
+          185,
+          204
+        ],
+        "4": [
+          185,
+          204
+        ],
+        "10": [
+          185,
+          204
+        ]
+      },
+      "exactMatches": [
+        {
+          "source": 2,
+          "dose": 193,
+          "counts": [
+            29,
+            109
+          ],
+          "finalCredits": [
+            130,
+            208
+          ],
+          "incomingByPhysicalDoor": [
+            [
+              6,
+              11,
+              12
+            ],
+            [
+              98,
+              6,
+              5
+            ]
+          ]
+        },
+        {
+          "source": 2,
+          "dose": 194,
+          "counts": [
+            29,
+            109
+          ],
+          "finalCredits": [
+            130,
+            208
+          ],
+          "incomingByPhysicalDoor": [
+            [
+              6,
+              11,
+              12
+            ],
+            [
+              98,
+              6,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 1879,
+      "observedCounts": [
+        108,
+        30
+      ],
+      "analyticCandidates": {
+        "3": [
+          183,
+          202
+        ],
+        "5": [
+          183,
+          202
+        ],
+        "11": [
+          183,
+          202
+        ]
+      },
+      "exactMatches": [
+        {
+          "source": 3,
+          "dose": 193,
+          "counts": [
+            108,
+            30
+          ],
+          "finalCredits": [
+            209,
+            129
+          ],
+          "incomingByPhysicalDoor": [
+            [
+              97,
+              5,
+              6
+            ],
+            [
+              7,
+              12,
+              11
+            ]
+          ]
+        },
+        {
+          "source": 5,
+          "dose": 192,
+          "counts": [
+            108,
+            30
+          ],
+          "finalCredits": [
+            209,
+            129
+          ],
+          "incomingByPhysicalDoor": [
+            [
+              6,
+              5,
+              97
+            ],
+            [
+              12,
+              12,
+              6
+            ]
+          ]
+        },
+        {
+          "source": 11,
+          "dose": 192,
+          "counts": [
+            108,
+            30
+          ],
+          "finalCredits": [
+            209,
+            129
+          ],
+          "incomingByPhysicalDoor": [
+            [
+              6,
+              96,
+              6
+            ],
+            [
+              12,
+              7,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 1901,
+      "observedCounts": [
+        30,
+        110
+      ],
+      "analyticCandidates": {
+        "2": [
+          187,
+          206
+        ],
+        "4": [
+          187,
+          206
+        ],
+        "10": [
+          187,
+          206
+        ]
+      },
+      "exactMatches": [
+        {
+          "source": 2,
+          "dose": 193,
+          "counts": [
+            30,
+            110
+          ],
+          "finalCredits": [
+            129,
+            211
+          ],
+          "incomingByPhysicalDoor": [
+            [
+              6,
+              12,
+              12
+            ],
+            [
+              98,
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "source": 4,
+          "dose": 194,
+          "counts": [
+            30,
+            110
+          ],
+          "finalCredits": [
+            129,
+            211
+          ],
+          "incomingByPhysicalDoor": [
+            [
+              11,
+              12,
+              7
+            ],
+            [
+              6,
+              6,
+              98
+            ]
+          ]
+        },
+        {
+          "source": 10,
+          "dose": 194,
+          "counts": [
+            30,
+            110
+          ],
+          "finalCredits": [
+            129,
+            211
+          ],
+          "incomingByPhysicalDoor": [
+            [
+              11,
+              7,
+              12
+            ],
+            [
+              6,
+              98,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 1901,
+      "observedCounts": [
+        109,
+        31
+      ],
+      "analyticCandidates": {
+        "3": [
+          185,
+          204
+        ],
+        "5": [
+          185,
+          204
+        ],
+        "11": [
+          185,
+          204
+        ]
+      },
+      "exactMatches": [
+        {
+          "source": 3,
+          "dose": 193,
+          "counts": [
+            109,
+            31
+          ],
+          "finalCredits": [
+            208,
+            132
+          ],
+          "incomingByPhysicalDoor": [
+            [
+              97,
+              6,
+              6
+            ],
+            [
+              7,
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "source": 5,
+          "dose": 194,
+          "counts": [
+            109,
+            31
+          ],
+          "finalCredits": [
+            208,
+            132
+          ],
+          "incomingByPhysicalDoor": [
+            [
+              5,
+              6,
+              98
+            ],
+            [
+              12,
+              12,
+              7
+            ]
+          ]
+        },
+        {
+          "source": 11,
+          "dose": 194,
+          "counts": [
+            109,
+            31
+          ],
+          "finalCredits": [
+            208,
+            132
+          ],
+          "incomingByPhysicalDoor": [
+            [
+              5,
+              98,
+              6
+            ],
+            [
+              12,
+              7,
+              12
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "sourceDosePairsTested": 240,
+  "scope": "One unknown positive integer dose at one of the 36 forwarding stations. Only the two waiting gates' total receipts enter the inverse. Their opening credits, the physical roster and reset to the locally calibrated initial doors belong to the apparatus."
+}

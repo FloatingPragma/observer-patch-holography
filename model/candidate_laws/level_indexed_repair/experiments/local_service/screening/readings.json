@@ -1,0 +1,376 @@
+[
+  {
+    "seed": 1879,
+    "trainingResponse": [
+      [
+        "70/81",
+        "49/162"
+      ],
+      [
+        "49/162",
+        "70/81"
+      ]
+    ],
+    "singleError": [
+      "363/70",
+      "363/70"
+    ],
+    "jointError": [
+      "516/91",
+      "516/91"
+    ],
+    "crossShare": [
+      "7/20",
+      "7/20"
+    ],
+    "twoSourceStandardsSeparatedAtUnknownDose": 2,
+    "intervalChecks": 576,
+    "exactResidues": 576,
+    "separateGateIntervalsMissJointAtDose193": 72,
+    "positiveReleaseLowerBounds": 72,
+    "nearestShareMissesAtOne": 19,
+    "witnesses": {
+      "2": {
+        "joint": [
+          {
+            "count": 29,
+            "forecast": [
+              25,
+              35
+            ]
+          },
+          {
+            "count": 109,
+            "forecast": [
+              103,
+              113
+            ]
+          }
+        ],
+        "single": [
+          {
+            "count": 67,
+            "forecast": [
+              63,
+              72
+            ]
+          },
+          {
+            "count": 119,
+            "forecast": [
+              114,
+              123
+            ]
+          }
+        ],
+        "laterAt1": {
+          "count": 10,
+          "forecast": [
+            5,
+            15
+          ]
+        },
+        "laterAt0": {
+          "count": 38,
+          "forecast": [
+            33,
+            43
+          ]
+        },
+        "sourcesInsideCountBounds": {
+          "2": [
+            185,
+            204
+          ],
+          "4": [
+            185,
+            204
+          ],
+          "10": [
+            185,
+            204
+          ]
+        },
+        "firstCutCredits": [
+          130,
+          208
+        ]
+      },
+      "3": {
+        "joint": [
+          {
+            "count": 108,
+            "forecast": [
+              103,
+              113
+            ]
+          },
+          {
+            "count": 30,
+            "forecast": [
+              25,
+              35
+            ]
+          }
+        ],
+        "single": [
+          {
+            "count": 119,
+            "forecast": [
+              114,
+              123
+            ]
+          },
+          {
+            "count": 68,
+            "forecast": [
+              63,
+              72
+            ]
+          }
+        ],
+        "laterAt1": {
+          "count": 38,
+          "forecast": [
+            33,
+            42
+          ]
+        },
+        "laterAt0": {
+          "count": 11,
+          "forecast": [
+            6,
+            15
+          ]
+        },
+        "sourcesInsideCountBounds": {
+          "3": [
+            183,
+            202
+          ],
+          "5": [
+            183,
+            202
+          ],
+          "11": [
+            183,
+            202
+          ]
+        },
+        "firstCutCredits": [
+          209,
+          129
+        ]
+      }
+    },
+    "namedWork": {
+      "0": {
+        "target": 3,
+        "allPaid": 29,
+        "paidOnNamedDoor": 10,
+        "withoutReadingCapture": [
+          8,
+          12
+        ],
+        "issuedOnCredit": 130
+      },
+      "1": {
+        "target": 2,
+        "allPaid": 109,
+        "paidOnNamedDoor": 36,
+        "withoutReadingCapture": [
+          34,
+          38
+        ],
+        "issuedOnCredit": 208
+      }
+    }
+  },
+  {
+    "seed": 1901,
+    "trainingResponse": [
+      [
+        "70/81",
+        "49/162"
+      ],
+      [
+        "49/162",
+        "70/81"
+      ]
+    ],
+    "singleError": [
+      "363/70",
+      "363/70"
+    ],
+    "jointError": [
+      "516/91",
+      "516/91"
+    ],
+    "crossShare": [
+      "7/20",
+      "7/20"
+    ],
+    "twoSourceStandardsSeparatedAtUnknownDose": 2,
+    "intervalChecks": 576,
+    "exactResidues": 576,
+    "separateGateIntervalsMissJointAtDose193": 72,
+    "positiveReleaseLowerBounds": 72,
+    "nearestShareMissesAtOne": 23,
+    "witnesses": {
+      "2": {
+        "joint": [
+          {
+            "count": 30,
+            "forecast": [
+              25,
+              35
+            ]
+          },
+          {
+            "count": 110,
+            "forecast": [
+              103,
+              113
+            ]
+          }
+        ],
+        "single": [
+          {
+            "count": 67,
+            "forecast": [
+              63,
+              72
+            ]
+          },
+          {
+            "count": 120,
+            "forecast": [
+              114,
+              123
+            ]
+          }
+        ],
+        "laterAt1": {
+          "count": 10,
+          "forecast": [
+            6,
+            15
+          ]
+        },
+        "laterAt0": {
+          "count": 37,
+          "forecast": [
+            34,
+            43
+          ]
+        },
+        "sourcesInsideCountBounds": {
+          "2": [
+            187,
+            206
+          ],
+          "4": [
+            187,
+            206
+          ],
+          "10": [
+            187,
+            206
+          ]
+        },
+        "firstCutCredits": [
+          129,
+          211
+        ]
+      },
+      "3": {
+        "joint": [
+          {
+            "count": 109,
+            "forecast": [
+              103,
+              113
+            ]
+          },
+          {
+            "count": 31,
+            "forecast": [
+              25,
+              35
+            ]
+          }
+        ],
+        "single": [
+          {
+            "count": 120,
+            "forecast": [
+              114,
+              123
+            ]
+          },
+          {
+            "count": 68,
+            "forecast": [
+              63,
+              72
+            ]
+          }
+        ],
+        "laterAt1": {
+          "count": 37,
+          "forecast": [
+            33,
+            43
+          ]
+        },
+        "laterAt0": {
+          "count": 11,
+          "forecast": [
+            6,
+            16
+          ]
+        },
+        "sourcesInsideCountBounds": {
+          "3": [
+            185,
+            204
+          ],
+          "5": [
+            185,
+            204
+          ],
+          "11": [
+            185,
+            204
+          ]
+        },
+        "firstCutCredits": [
+          208,
+          132
+        ]
+      }
+    },
+    "namedWork": {
+      "0": {
+        "target": 3,
+        "allPaid": 30,
+        "paidOnNamedDoor": 10,
+        "withoutReadingCapture": [
+          8,
+          12
+        ],
+        "issuedOnCredit": 129
+      },
+      "1": {
+        "target": 2,
+        "allPaid": 110,
+        "paidOnNamedDoor": 36,
+        "withoutReadingCapture": [
+          34,
+          38
+        ],
+        "issuedOnCredit": 211
+      }
+    }
+  }
+]

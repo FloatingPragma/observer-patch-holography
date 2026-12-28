@@ -2,10 +2,12 @@
   "id": "three-source",
   "title": "Can one observer forecast four released units?",
   "rows": [
+    "OW-04",
     "OW-07",
+    "OW-20",
     "OW-30"
   ],
-  "preparation": "Two whole Level 0 openings, each with 972 equally enrolled preparations. Three independently funded homes and six number-resolving collecting doors.",
+  "preparation": "Two whole Level 0 openings, each with 972 equally enrolled preparations. Three independently funded homes and six number-resolving collecting doors. In the last exposure observers 0 and 1 hold their arrivals.",
   "scope": "Tests how preparing and probing the medium changes particle coincidences. A common two-particle response requires consistent pair inputs and detectors. Exchange sign, mass and dispersion remain unmeasured.",
   "frames": [
     {
@@ -131,6 +133,31 @@
         {
           "label": "Correct with the pre-probe profile",
           "value": "75 / 3888"
+        }
+      ]
+    },
+    {
+      "label": "Open the second gate without another grant",
+      "substrate": "On the same whole sphere, release 193 units from station 2 while receivers 0 and 1 store their arrivals. Then let 1 pay again.",
+      "observer": "Observers 0 and 1",
+      "clock": "Their joint readings close on credits 130 and 208",
+      "reading": "Two calibration releases forecast both counts. Work retained at 1 can reach 0 when 1 reopens. The measured cross-response predicts the increase at 0's own clock.",
+      "values": [
+        {
+          "label": "At 0 · forecast and observed",
+          "value": "25–35 / 29"
+        },
+        {
+          "label": "At 1 · forecast and observed",
+          "value": "103–113 / 109"
+        },
+        {
+          "label": "Extra at 0 · forecast",
+          "value": "33–43"
+        },
+        {
+          "label": "Extra at 0 · observed",
+          "value": "38"
         }
       ]
     }
