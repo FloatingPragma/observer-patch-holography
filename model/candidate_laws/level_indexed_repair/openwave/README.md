@@ -54,6 +54,9 @@ Three new microscopic comparisons test what a matter-field description must reta
 
 Twelve station clocks give a further conditional test of a common Minkowski reconstruction. If each keeps its own steady proper-time rate, some detector’s relative Lorentz factor between velocities on an enrolled interval must reach at least 21 in the supremum sense. A proposed four-bearing survey could probe this motion. The measured inputs so far are the paid encounters. [Clock enclosures, direction controls and topology](../experiments/flight_kinematics/README.md) · [OW-21/27 replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=flight-kinematics)
 
+On two whole Level 0 openings, a three-unit release at one station already gives receipts whose order fits a plane with time and excludes every single flat 1+1 chart that preserves the order in both directions. No release of one or two free units can exclude such a chart by order alone. On four held four-unit histories, the local number-field prediction gives the door at all 1,184 entries and fits the same events into 3+1 charts with calibrated local clocks. A freely propagating species, an independently measured metric, physical phase and dispersion remain open. [Dimensional controls and the number field](../experiments/four_body_field/README.md) · [OW-04/21/30 replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=four-body-field)
+
+
 For new evidence with replayable observer records, add a Collider replay, tag it with the affected OpenWave rows, and link it beside the measured comparison.
 
 ## Shared premises under test

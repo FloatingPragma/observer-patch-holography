@@ -1,0 +1,128 @@
+{
+  "booksSHA256": "0334b1d9c084c82815707bb8c6f3063c5e95cb2cae095f694ea8d8e8853d60f0",
+  "chartsSHA256": "f55e5d4c040f8148c9158f20b5794fe34655c27cf67dbcfbe50006b62e426bbc",
+  "convention": "Coordinate order t,x,y[,z], metric signature +−−[−], c=1. The scale is supplied. A two-spatial-coordinate witness extends by a zero third coordinate.",
+  "localClock": "One unit of proper time per complete receipt interval on a given station's clock. Fractional times of intervening debits and the accelerated paths are fitted.",
+  "arms": [
+    {
+      "seed": 1879,
+      "grants": [
+        0,
+        0,
+        1,
+        8
+      ],
+      "outletCounts": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "spatialCoordinates": 2,
+      "recordedEvents": 322,
+      "stations": 37,
+      "timelikePairs": 42865,
+      "spacelikePairs": 8816,
+      "minAbsoluteIntervalSquared": 9,
+      "observerSegments": 285,
+      "wholeClockTicks": 122,
+      "workingPayments": 159,
+      "terminalDebits": 4,
+      "occupiedObserverSegments": 166,
+      "nonuniqueFundingIssues": 7,
+      "maximumLocalSurplusAfterEntry": 2
+    },
+    {
+      "seed": 1879,
+      "grants": [
+        0,
+        1,
+        1,
+        8
+      ],
+      "outletCounts": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "spatialCoordinates": 2,
+      "recordedEvents": 324,
+      "stations": 38,
+      "timelikePairs": 42114,
+      "spacelikePairs": 10212,
+      "minAbsoluteIntervalSquared": 49,
+      "observerSegments": 286,
+      "wholeClockTicks": 122,
+      "workingPayments": 160,
+      "terminalDebits": 4,
+      "occupiedObserverSegments": 166,
+      "nonuniqueFundingIssues": 6,
+      "maximumLocalSurplusAfterEntry": 2
+    },
+    {
+      "seed": 1901,
+      "grants": [
+        0,
+        0,
+        1,
+        8
+      ],
+      "outletCounts": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "spatialCoordinates": 2,
+      "recordedEvents": 278,
+      "stations": 37,
+      "timelikePairs": 32232,
+      "spacelikePairs": 6271,
+      "minAbsoluteIntervalSquared": 9,
+      "observerSegments": 241,
+      "wholeClockTicks": 100,
+      "workingPayments": 137,
+      "terminalDebits": 4,
+      "occupiedObserverSegments": 142,
+      "nonuniqueFundingIssues": 5,
+      "maximumLocalSurplusAfterEntry": 2
+    },
+    {
+      "seed": 1901,
+      "grants": [
+        0,
+        1,
+        1,
+        8
+      ],
+      "outletCounts": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "spatialCoordinates": 3,
+      "recordedEvents": 260,
+      "stations": 38,
+      "timelikePairs": 26573,
+      "spacelikePairs": 7097,
+      "minAbsoluteIntervalSquared": 16,
+      "observerSegments": 222,
+      "wholeClockTicks": 90,
+      "workingPayments": 128,
+      "terminalDebits": 4,
+      "occupiedObserverSegments": 130,
+      "nonuniqueFundingIssues": 2,
+      "maximumLocalSurplusAfterEntry": 2
+    }
+  ]
+}
