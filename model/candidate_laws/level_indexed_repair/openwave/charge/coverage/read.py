@@ -112,6 +112,11 @@ def main():
     all_sites = runpy.run_path(str(all_sites_dir / "read.py"))["analyze"]()
     assert all_sites == json.loads((all_sites_dir / "readings.json").read_text())
     witness = all_sites["example"]
+    null_dir = HERE / "work_null"
+    null_reader = runpy.run_path(str(null_dir / "read.py"))
+    work_null = null_reader["card"](null_reader["analyze"]())
+    assert work_null == json.loads((null_dir / "card.json").read_text())
+
 
     print(
         f"{len(consumed)} marked native intervals matched. Both held outlet readings reproduced."
@@ -202,6 +207,7 @@ def main():
                     ]
                 ),
             },
+            work_null,
         ],
     }
 

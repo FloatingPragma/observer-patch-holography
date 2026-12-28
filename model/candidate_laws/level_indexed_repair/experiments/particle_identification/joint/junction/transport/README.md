@@ -1,6 +1,6 @@
 # Can a single surplus carry a parked target's entire signed reading?
 
-On each of the 36 calibrated signed stations S, compare a resting resident with a vacant S. Give each preparation one identical trigger at S. The vacant arm now has one resident and clears. The full arm has one extra immediately payable unit at S and the full local signed difference `q(S)`. For the next 14 payments, no distinct working station ever has **both** that one additional unit and the entire signed difference. Three specific sources admit an exclusion for every subsequent payment. [Measured work displacement](../TARGET.md) · [Calibration of the 36 signed stations](../../../charge/README.md)
+On each of the 36 calibrated signed stations S, compare a resting resident with a vacant S. Give each preparation one identical trigger at S. The vacant arm now has one resident and clears. The full arm has one extra immediately payable unit at S and the full local signed difference `q(S)`. No distinct working station ever has **both** that one additional unit and the entire signed difference. The [contact count proof](BALANCE.md) covers every length. The first 14 payments below give an independent check. [Measured work displacement](../TARGET.md) · [Calibration of the 36 signed stations](../../../charge/README.md)
 
 **The comparison.** The two preparations share every other resident and ready door. There is one moving surplus after the trigger. There is no other differential supply, later admission, or other moving payment in either arm. A forwarding site needs one parked resident in both preparations. A previously empty site can instead catch the difference and end the run. Each first door is freely chosen before release. Revisits use the next cyclic door, and each actual payment has the same native recipient weight in both reconstructions. The starting cut can also be realized by a common direct grant at S. These are finite deductions from the task-price and signed-inventory rules. [Calibrated payment rule](../../../charge/transfer/README.md)
 
@@ -16,6 +16,8 @@ After a payment u → v the one-unit difference is at v. Its signed reading grow
 | 33358340 | 33358365 |
 | 33360932 | 33360935 |
 
-There are 33 other signed origins. For them, the finite result leaves longer continuations open. The [separate two-receipt comparison at U](../../rest_transfer/README.md) funds both S and X. Its paired receiver cuts establish a positive joint reading outside the single-surplus hypothesis examined here.
+The [separate two-receipt comparison at U](../../rest_transfer/README.md) funds both S and X. Its paired receiver cuts establish a positive joint reading outside the single-surplus hypothesis examined here. At clearance the [same exclusion](BALANCE.md) applies even with several grants in common.
 
 Run `python3 -IBS check.py` in this directory with Python 3.11+ and its standard library. The reader recovers the ternary weights from the calibration archive and verifies the physical contacts, collectors and two-payment controls. It enumerates all eligible first doors and enforces their cyclic order on later visits. No simulator clock or pattern of donor identities enters the criterion.
+
+Run `python3 -IBS all_lengths.py` for the general exclusion on this chart. Changing one opening door at a neutral station gives a [positive comparison](handoff/README.md).

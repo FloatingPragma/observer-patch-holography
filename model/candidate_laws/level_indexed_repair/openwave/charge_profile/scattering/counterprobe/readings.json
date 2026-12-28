@@ -1,0 +1,365 @@
+{
+  "markerCreditAt5": 24,
+  "orderControls": 16,
+  "returnReadings": 196,
+  "targets": {
+    "-1": {
+      "mixed": {
+        "extraPilot": {
+          "bilinearComponent": "0",
+          "bilinearPrediction": "-5",
+          "cyclicPrediction": "5/2",
+          "doubled": "5/2",
+          "unit": "-5/2"
+        },
+        "standard": {
+          "bilinearComponent": "0",
+          "bilinearPrediction": "-9/2",
+          "cyclicPrediction": "9/4",
+          "doubled": "9/4",
+          "unit": "-9/4"
+        }
+      },
+      "trials": {
+        "-1/-1": {
+          "extraPilot": 11,
+          "finalTernary": 0,
+          "readyPayee": 7,
+          "standard": 10
+        },
+        "-1/0": {
+          "extraPilot": 7,
+          "finalTernary": 1,
+          "readyPayee": 5,
+          "standard": 7
+        },
+        "-1/1": {
+          "extraPilot": 14,
+          "finalTernary": -1,
+          "readyPayee": 25,
+          "standard": 13
+        },
+        "-2/-1": {
+          "extraPilot": 14,
+          "finalTernary": -1,
+          "readyPayee": 25,
+          "standard": 13
+        },
+        "-2/0": {
+          "extraPilot": 11,
+          "finalTernary": 0,
+          "readyPayee": 7,
+          "standard": 10
+        },
+        "-2/1": {
+          "extraPilot": 7,
+          "finalTernary": 1,
+          "readyPayee": 5,
+          "standard": 7
+        },
+        "0/-1": {
+          "extraPilot": 7,
+          "finalTernary": 1,
+          "readyPayee": 5,
+          "standard": 7
+        },
+        "0/0": {
+          "extraPilot": 14,
+          "finalTernary": -1,
+          "readyPayee": 25,
+          "standard": 13
+        },
+        "0/1": {
+          "extraPilot": 11,
+          "finalTernary": 0,
+          "readyPayee": 7,
+          "standard": 10
+        },
+        "1/-1": {
+          "extraPilot": 14,
+          "finalTernary": -1,
+          "readyPayee": 25,
+          "standard": 13
+        },
+        "1/0": {
+          "extraPilot": 11,
+          "finalTernary": 0,
+          "readyPayee": 7,
+          "standard": 10
+        },
+        "1/1": {
+          "extraPilot": 7,
+          "finalTernary": 1,
+          "readyPayee": 5,
+          "standard": 7
+        },
+        "2/-1": {
+          "extraPilot": 11,
+          "finalTernary": 0,
+          "readyPayee": 7,
+          "standard": 10
+        },
+        "2/0": {
+          "extraPilot": 7,
+          "finalTernary": 1,
+          "readyPayee": 5,
+          "standard": 7
+        },
+        "2/1": {
+          "extraPilot": 14,
+          "finalTernary": -1,
+          "readyPayee": 25,
+          "standard": 13
+        }
+      }
+    },
+    "0": {
+      "mixed": {
+        "extraPilot": {
+          "bilinearComponent": "0",
+          "bilinearPrediction": "-1/2",
+          "cyclicPrediction": "1/4",
+          "doubled": "1/4",
+          "unit": "-1/4"
+        },
+        "standard": {
+          "bilinearComponent": "0",
+          "bilinearPrediction": "0",
+          "cyclicPrediction": "0",
+          "doubled": "0",
+          "unit": "0"
+        }
+      },
+      "trials": {
+        "-1/-1": {
+          "extraPilot": 7,
+          "finalTernary": 1,
+          "readyPayee": 5,
+          "standard": 7
+        },
+        "-1/0": {
+          "extraPilot": 14,
+          "finalTernary": -1,
+          "readyPayee": 25,
+          "standard": 13
+        },
+        "-1/1": {
+          "extraPilot": 11,
+          "finalTernary": 0,
+          "readyPayee": 7,
+          "standard": 10
+        },
+        "-2/-1": {
+          "extraPilot": 11,
+          "finalTernary": 0,
+          "readyPayee": 7,
+          "standard": 10
+        },
+        "-2/0": {
+          "extraPilot": 7,
+          "finalTernary": 1,
+          "readyPayee": 5,
+          "standard": 7
+        },
+        "-2/1": {
+          "extraPilot": 14,
+          "finalTernary": -1,
+          "readyPayee": 25,
+          "standard": 13
+        },
+        "0/-1": {
+          "extraPilot": 14,
+          "finalTernary": -1,
+          "readyPayee": 25,
+          "standard": 13
+        },
+        "0/0": {
+          "extraPilot": 11,
+          "finalTernary": 0,
+          "readyPayee": 7,
+          "standard": 10
+        },
+        "0/1": {
+          "extraPilot": 7,
+          "finalTernary": 1,
+          "readyPayee": 5,
+          "standard": 7
+        },
+        "1/-1": {
+          "extraPilot": 11,
+          "finalTernary": 0,
+          "readyPayee": 7,
+          "standard": 10
+        },
+        "1/0": {
+          "extraPilot": 7,
+          "finalTernary": 1,
+          "readyPayee": 5,
+          "standard": 7
+        },
+        "1/1": {
+          "extraPilot": 14,
+          "finalTernary": -1,
+          "readyPayee": 25,
+          "standard": 13
+        },
+        "2/-1": {
+          "extraPilot": 7,
+          "finalTernary": 1,
+          "readyPayee": 5,
+          "standard": 7
+        },
+        "2/0": {
+          "extraPilot": 14,
+          "finalTernary": -1,
+          "readyPayee": 25,
+          "standard": 13
+        },
+        "2/1": {
+          "extraPilot": 11,
+          "finalTernary": 0,
+          "readyPayee": 7,
+          "standard": 10
+        }
+      }
+    },
+    "1": {
+      "mixed": {
+        "extraPilot": {
+          "bilinearComponent": "0",
+          "bilinearPrediction": "11/2",
+          "cyclicPrediction": "-11/4",
+          "doubled": "-11/4",
+          "unit": "11/4"
+        },
+        "standard": {
+          "bilinearComponent": "0",
+          "bilinearPrediction": "9/2",
+          "cyclicPrediction": "-9/4",
+          "doubled": "-9/4",
+          "unit": "9/4"
+        }
+      },
+      "orderControl": {
+        "25first": {
+          "25": {
+            "bilinearComponent": "1",
+            "doubled": "2",
+            "unit": "1"
+          },
+          "7": {
+            "bilinearComponent": "0",
+            "doubled": "0",
+            "unit": "0"
+          }
+        },
+        "7first": {
+          "25": {
+            "bilinearComponent": "0",
+            "doubled": "0",
+            "unit": "0"
+          },
+          "7": {
+            "bilinearComponent": "1",
+            "doubled": "2",
+            "unit": "1"
+          }
+        }
+      },
+      "trials": {
+        "-1/-1": {
+          "extraPilot": 14,
+          "finalTernary": -1,
+          "readyPayee": 25,
+          "standard": 13
+        },
+        "-1/0": {
+          "extraPilot": 11,
+          "finalTernary": 0,
+          "readyPayee": 7,
+          "standard": 10
+        },
+        "-1/1": {
+          "extraPilot": 7,
+          "finalTernary": 1,
+          "readyPayee": 5,
+          "standard": 7
+        },
+        "-2/-1": {
+          "extraPilot": 7,
+          "finalTernary": 1,
+          "readyPayee": 5,
+          "standard": 7
+        },
+        "-2/0": {
+          "extraPilot": 14,
+          "finalTernary": -1,
+          "readyPayee": 25,
+          "standard": 13
+        },
+        "-2/1": {
+          "extraPilot": 11,
+          "finalTernary": 0,
+          "readyPayee": 7,
+          "standard": 10
+        },
+        "0/-1": {
+          "extraPilot": 11,
+          "finalTernary": 0,
+          "readyPayee": 7,
+          "standard": 10
+        },
+        "0/0": {
+          "extraPilot": 7,
+          "finalTernary": 1,
+          "readyPayee": 5,
+          "standard": 7
+        },
+        "0/1": {
+          "extraPilot": 14,
+          "finalTernary": -1,
+          "readyPayee": 25,
+          "standard": 13
+        },
+        "1/-1": {
+          "extraPilot": 7,
+          "finalTernary": 1,
+          "readyPayee": 5,
+          "standard": 7
+        },
+        "1/0": {
+          "extraPilot": 14,
+          "finalTernary": -1,
+          "readyPayee": 25,
+          "standard": 13
+        },
+        "1/1": {
+          "extraPilot": 11,
+          "finalTernary": 0,
+          "readyPayee": 7,
+          "standard": 10
+        },
+        "2/-1": {
+          "extraPilot": 14,
+          "finalTernary": -1,
+          "readyPayee": 25,
+          "standard": 13
+        },
+        "2/0": {
+          "extraPilot": 11,
+          "finalTernary": 0,
+          "readyPayee": 7,
+          "standard": 10
+        },
+        "2/1": {
+          "extraPilot": 7,
+          "finalTernary": 1,
+          "readyPayee": 5,
+          "standard": 7
+        }
+      }
+    }
+  },
+  "timingTreatments": 90,
+  "units": "local credits from 5's opening marker to its one target receipt"
+}

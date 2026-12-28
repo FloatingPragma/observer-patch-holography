@@ -1,5 +1,7 @@
 # Four observers compare their view of one region
 
+**Repeated calls.** The [twelve channels together](trains/README.md) give 188 complete exchanges on each placement. Even after subtracting the respondent’s wait, [twelve of those calls](trains/TIMING.md) rule out a fixed duration per direction on any strictly increasing local clocks. Five measurements of the relay waits separate the first grant’s two locations on three calibrated openings. The fourth opening leaves opposite locations tied.
+
 At observer 564, a single question gets three answers. The marks from observers 312, 444 and 724 first arrive together on entry 3982, credit 1990. The other callers sometimes receive answers several credits apart. All four can distinguish whose reply they received. Every directed enquiry returns on each source placement. [Verified dates and reply words](records.json)
 
 | Caller | Credits from issue to first reply from 312 | From 444 | From 564 | From 724 |

@@ -4,6 +4,8 @@ Observers 0 and 1 on one complete Level 0 sphere can distinguish **972 preparati
 
 At every working site of a finite screen with one resident per site and a reachable collector, short source substitutions force the same unit on this pooled, additive reading. All 37 independent comparisons and their changed-grant controls were tested on the original sphere. [All-site proof, measured precision and controls](all_sites/README.md)
 
+Three preparations can test the physical work of charging a source against these competing outlet readings. The observers’ counts give distinct predictions on one common standard. [Work comparison and calibration](work_null/README.md)
+
 ## 2a and 2b · Which preparations did the observers cover?
 
 The measured opening is seed 5007, ordinary receiver priority. Each of 38 working observers ended its cold settlement with one unit. The dated directions of their issues determine their next paying doors. One fresh grant then travels by ordinary repair until paid to collector 40. Every worker again holds one. The preparation may repeat this procedure any finite number of times, funding either 0 or 1 at each release. The observing program begins on a cleared cut. For each subsequent challenge the selected payer reads its local compact issue and receipt directions between two of its own marked admissions. Matched preparation copies let either payer read any later challenge in this fashion. Full earlier histories, label payloads and absolute clock origins would add information. [Opening books and routing law](../junctions/return_probe/held/predict.py)

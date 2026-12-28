@@ -106,6 +106,28 @@
           "value": "3 / 3 / 1"
         }
       ]
+    },
+    {
+      "label": "Ask which charging-work reading distinguishes the two sources",
+      "substrate": "On fresh copies of opening 5007, compare two cycles at 0, one at each site, and two at 1. Each cycle has 162 grants.",
+      "observer": "Outlet observers 32 through 37",
+      "clock": "Each outlet counts its own issues to collector 40 between the cleared opening and the end of each preparation.",
+      "reading": "The six recorded counts have three repeating pairs. Three proposed charging-work meters make different predictions from these same receipts. An independent electric work measurement would distinguish them.",
+      "values": [
+        {
+          "label": "Count pair, twice at 0 / mixed / twice at 1",
+          "value": "56, 52 / 54, 54 / 52, 56"
+        },
+        {
+          "label": "Predicted work contrast, pooled / signed / six independent",
+          "value": "0 / 1/4 / 2/365"
+        },
+        {
+          "label": "Local substitutions resolved, signed / six independent",
+          "value": "3 / 5"
+        }
+      ],
+      "evidence": "work_null/README.md"
     }
   ]
 }

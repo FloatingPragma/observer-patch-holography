@@ -1,0 +1,67 @@
+{
+  "id": "shared-reference",
+  "title": "Which residents give the same difference?",
+  "rows": [
+    "OW-01",
+    "OW-09"
+  ],
+  "preparation": "A whole Level 0 sphere. Three separately funded neighbours of observer 5 each return one receipt per complete turn.",
+  "scope": "Relative resident readings on the paid clock. The two source enrollments are supplied. Charge and neutral-particle identification need a calibrated electric difference on the same products.",
+  "frames": [
+    {
+      "label": "Compare two residents",
+      "observer": "Observer 5",
+      "clock": "Count the pilot receipts before each science receipt between two funding marks.",
+      "substrate": "8 and 0 each make one payment per round. 16 makes a full turn as a timing marker.",
+      "reading": "Two source enrollments give identical counts at all five signed differences.",
+      "values": [
+        {
+          "label": "Differences",
+          "value": "\u22122, \u22121, 0, +1, +2"
+        },
+        {
+          "label": "Counts out of 81",
+          "value": "4, 20, 33, 20, 4"
+        }
+      ]
+    },
+    {
+      "label": "Keep the reference for a second comparison",
+      "observer": "Observer 5",
+      "clock": "A second marked window contains three new pilot receipts.",
+      "substrate": "Keep 8 in place. The former pilot, 16, becomes the second sample. Select the first comparison\u2019s maximum difference.",
+      "reading": "5 distinguishes the two enrollments with the second reading. Repreparing 8 independently removes that distinction.",
+      "values": [
+        {
+          "label": "Second difference zero, A",
+          "value": "4/9"
+        },
+        {
+          "label": "Second difference zero, B",
+          "value": "2/9"
+        },
+        {
+          "label": "New reference, either source",
+          "value": "11/27"
+        }
+      ]
+    },
+    {
+      "label": "Hold every two-source calibration fixed",
+      "observer": "Observer 5",
+      "clock": "Use the same two measured windows with the reference retained.",
+      "substrate": "Enroll two correlated sources with exactly the same ordered pair counts on all three pairs.",
+      "reading": "The selected second difference is always zero in one enrollment and always one in the other. Pairwise calibration alone cannot establish the population of an independently sampled third source.",
+      "values": [
+        {
+          "label": "Zero in first control",
+          "value": "1"
+        },
+        {
+          "label": "Zero in second control",
+          "value": "0"
+        }
+      ]
+    }
+  ]
+}
