@@ -1,0 +1,86 @@
+{
+  "id": "three-catch-histories",
+  "rows": [
+    "OW-24"
+  ],
+  "title": "How many lines reach three captures?",
+  "preparation": "Replay paid captures on a prepared Level 202 collar, first with selected sources removed, then in thirteen orders.",
+  "scope": "Causal width, shared originals and source ancestry are measured on paid records. A muon tag, electron, neutral ejecta and a closed energy ledger remain open.",
+  "frames": [
+    {
+      "label": "Count the chains needed to reach the traps",
+      "substrate": "Fund all three inputs on the prepared Level 202 collar. Let ordinary repair clear before paying for three separate work tests.",
+      "observer": "Traps 369, 1843 and 1895 and their witnesses 272, 332 and 1890",
+      "clock": "Each trap and each successful work witness records one receipt on its own first credit.",
+      "reading": "The three captures are pairwise unordered on the paid records. One original from 328 can still be copied to all three.",
+      "values": [
+        {
+          "label": "Minimum lines through joint catches",
+          "value": "3"
+        },
+        {
+          "label": "Catches with the original",
+          "value": "3"
+        },
+        {
+          "label": "Lines with the parent alone",
+          "value": "1"
+        },
+        {
+          "label": "Lines with only the auxiliaries",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "label": "Trace who can precede capture at 369",
+      "substrate": "Compare all inputs funded together with the parent admitted alone through clearance before the auxiliaries.",
+      "observer": "Traps and the three relays 328, 1846 and 1888",
+      "clock": "On the two histories hub 1841 makes its first payment on different credits. Every trap still catches at its own first credit.",
+      "reading": "In the joint run every relay input lies in the past of every trap. When the parent clears first, neither auxiliary input can reach the parent-arm capture.",
+      "values": [
+        {
+          "label": "Relay-to-369 ancestry, joint",
+          "value": "[1, 1, 1]"
+        },
+        {
+          "label": "Relay-to-369 ancestry, parent first",
+          "value": "[1, 0, 0]"
+        },
+        {
+          "label": "Credits at 1841's first issue",
+          "value": "[3, 1]"
+        },
+        {
+          "label": "Lines through the three traps",
+          "value": "[3, 3]"
+        }
+      ]
+    },
+    {
+      "label": "Hold the other release schedules out",
+      "substrate": "After auxiliary 1 clears, admit the parent and auxiliary 2 together or in either order. Repeat with auxiliary 2 first. Compare every held flight and detector book.",
+      "observer": "All paid flight and work stations, including two visible traps and their work witnesses",
+      "clock": "Each book retains its own entry order; concatenation adds no stage-boundary message.",
+      "reading": "These two triplets of schedules yield identical pooled readings within each triplet. The nine ancestry answers distinguish every difference that the archived panel can see.",
+      "values": [
+        {
+          "label": "Three-input schedules per mounting",
+          "value": "13"
+        },
+        {
+          "label": "Distinguishable classes",
+          "value": "9"
+        },
+        {
+          "label": "Indistinguishable groups, input 0 is the parent",
+          "value": "[['1/0/2', '1/02', '1/2/0'], ['2/0/1', '2/01', '2/1/0']]"
+        },
+        {
+          "label": "Mountings",
+          "value": "12"
+        }
+      ]
+    }
+  ]
+}

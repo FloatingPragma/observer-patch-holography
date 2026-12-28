@@ -1,0 +1,198 @@
+{
+  "end": 14,
+  "impacts": [
+    {
+      "arrivalContact": 2,
+      "credit": 1,
+      "fromAndTo": 16,
+      "observer": 5,
+      "paidTicket": [
+        5,
+        1,
+        1
+      ],
+      "receivedTicket": [
+        16,
+        2,
+        1
+      ]
+    },
+    {
+      "arrivalContact": 9,
+      "credit": 1,
+      "fromAndTo": 3,
+      "observer": 0,
+      "paidTicket": [
+        0,
+        0,
+        1
+      ],
+      "receivedTicket": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "arrivalContact": 18,
+      "credit": 2,
+      "fromAndTo": 8,
+      "observer": 5,
+      "paidTicket": [
+        5,
+        2,
+        1
+      ],
+      "receivedTicket": [
+        8,
+        0,
+        1
+      ]
+    },
+    {
+      "arrivalContact": 25,
+      "credit": 2,
+      "fromAndTo": 11,
+      "observer": 0,
+      "paidTicket": [
+        0,
+        1,
+        1
+      ],
+      "receivedTicket": [
+        11,
+        2,
+        1
+      ]
+    }
+  ],
+  "interruption": {
+    "after": 7,
+    "before": 20,
+    "site": 25
+  },
+  "paidContacts": 27,
+  "questions": {
+    "dark": [
+      {
+        "callerCredits": [
+          0,
+          1
+        ],
+        "route": [
+          5,
+          16,
+          5
+        ]
+      },
+      {
+        "callerCredits": [
+          0,
+          1
+        ],
+        "route": [
+          0,
+          3,
+          0
+        ]
+      }
+    ],
+    "direct": [
+      {
+        "callerCredits": [
+          0,
+          1
+        ],
+        "route": [
+          5,
+          16,
+          5
+        ]
+      },
+      {
+        "callerCredits": [
+          0,
+          1
+        ],
+        "route": [
+          0,
+          3,
+          0
+        ]
+      }
+    ],
+    "interrupted": [
+      {
+        "callerCredits": [
+          2
+        ],
+        "route": [
+          5,
+          0,
+          11
+        ]
+      },
+      {
+        "callerCredits": [
+          1,
+          2
+        ],
+        "route": [
+          0,
+          11,
+          0
+        ]
+      }
+    ],
+    "resumed": [
+      {
+        "callerCredits": [
+          2,
+          3
+        ],
+        "route": [
+          5,
+          0,
+          5
+        ]
+      },
+      {
+        "callerCredits": [
+          2,
+          3
+        ],
+        "route": [
+          0,
+          5,
+          0
+        ]
+      }
+    ],
+    "whole": [
+      {
+        "callerCredits": [
+          2,
+          3
+        ],
+        "route": [
+          5,
+          0,
+          5
+        ]
+      },
+      {
+        "callerCredits": [
+          2,
+          3
+        ],
+        "route": [
+          0,
+          5,
+          0
+        ]
+      }
+    ]
+  },
+  "start": 27,
+  "witness": 13
+}

@@ -69,4 +69,6 @@ On the bounded Level 202 apparatus two funded arrivals in separate exposures gav
 
 A further independent comparison uses the photon released in capture and the threshold for the reverse deuteron reaction. Their energies give the binding and mass sum on the stated kinematic domain. The capture energy and an independently known mass sum also forecast the breakup threshold. [Reciprocal capture and breakup](BINDING.md)
 
+A separate comparison weighs two resting targets by timing their free recoil after pulse reversal. Three recoil readings can test the pulse’s invariant mass without assuming it vanishes. A paid test separates independent echo sources that give the same complete caller record. [Three-recoil inference](radar_mass/CASCADE.md) · [Two replies and their source](radar_mass/native/README.md)
+
 The three face gateways admit a more specific test. On 2,144 earlier paid paths the largest sum of candidate local deflections reached only 136.931 times a single reference deflection. On a complete Level 4 sphere one paid release traversed each of four guides with 1,834–1,838 interior turns. The same receiver detected all four arrivals and the short reference, and its work readings tied throughout. The [calculated thresholds](GATEWAYS.md) and [actual observer records](port_tracks/README.md) specify which four energy-sensitive contrasts would resolve the row.

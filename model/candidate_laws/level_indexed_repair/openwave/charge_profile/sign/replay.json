@@ -1,0 +1,145 @@
+{
+  "id": "reference-sign",
+  "title": "Can two measured source pairs predict a third?",
+  "rows": [
+    "OW-12",
+    "OW-14",
+    "OW-20"
+  ],
+  "preparation": "Complete Level 0, three funded sources and four equally enrolled door preparations. A separate bounded Level 202 test uses three timed pulse slots on receiver 160's credit clock.",
+  "scope": "A cyclic receiver fails its held interference prediction. A mounted phase pickup passes a separate held threshold with a power-summing control. The electric transfer calibration remains open.",
+  "frames": [
+    {
+      "label": "Calibrate the receiver",
+      "substrate": "Leave all sources off. For the direct control alone, point the mixer toward receiver 11.",
+      "observer": "Receiver 11 and its two marker stations 14 and 18",
+      "clock": "Through setting, opening credit 1, closing credit 3 at receiver 11.",
+      "reading": "Receiver 11 reads the payment from 0 between its two independent markers.",
+      "values": [
+        {
+          "label": "Blank hits",
+          "value": "0/4"
+        },
+        {
+          "label": "Direct hits",
+          "value": "4/4"
+        }
+      ]
+    },
+    {
+      "label": "Open the sources separately",
+      "substrate": "Test the reference R, standard E and target T in turn. Keep the receiver and its markers fixed.",
+      "observer": "Receiver 11 and its two marker stations 14 and 18",
+      "clock": "Through setting, opening credit 1, closing credit 3 at receiver 11.",
+      "reading": "Every source gives one hit across the same four preparations.",
+      "values": [
+        {
+          "label": "R alone",
+          "value": "1/4"
+        },
+        {
+          "label": "E alone",
+          "value": "1/4"
+        },
+        {
+          "label": "T alone",
+          "value": "1/4"
+        }
+      ]
+    },
+    {
+      "label": "Calibrate two source pairs",
+      "substrate": "Open the reference with E, then with T.",
+      "observer": "Receiver 11 and its two marker stations 14 and 18",
+      "clock": "Through setting, opening credit 2, closing credit 3 at receiver 11.",
+      "reading": "Both pairs are dark. If amplitudes add at a common detector, both partners cancel the same reference. Together they must give four times the reference yield.",
+      "values": [
+        {
+          "label": "R + E",
+          "value": "0/4"
+        },
+        {
+          "label": "R + T",
+          "value": "0/4"
+        },
+        {
+          "label": "Predicted E + T",
+          "value": "4/4"
+        }
+      ]
+    },
+    {
+      "label": "Uncover the held pair",
+      "substrate": "Open E and T together. Repeat with reverse source order and reverse intake priority.",
+      "observer": "Receiver 11 and its two marker stations 14 and 18",
+      "clock": "Through setting, opening credit 2, closing credit 3 at receiver 11.",
+      "reading": "Receiver 11 counts zero. On the through setting an earlier payment reached 11 before the opening mark. The independently funded payment went out through another door.",
+      "values": [
+        {
+          "label": "Measured E + T",
+          "value": "0/4"
+        },
+        {
+          "label": "Priority and order combinations",
+          "value": "4"
+        },
+        {
+          "label": "Bilateral tickets checked",
+          "value": "672"
+        }
+      ]
+    },
+    {
+      "label": "Calibrate a second receiver with real pulses",
+      "substrate": "On two bounded Level 202 collars, use station 417 for a drive pulse and 167 for a clock payment. Mount the calibrated phase pickup at 160.",
+      "observer": "Station 160 receives the pulses. Station 1601 reads separately funded threshold reports.",
+      "clock": "160 receives fourteen credits in every trial. Open pulses at credits 1, 7 and 14, separately or in the two reference pairs.",
+      "reading": "One reference pair reads low and the other high. A common additive mode predicts held power below 0.22 for an exact dark blank. Allowing the measured blank still puts it below 0.25.",
+      "values": [
+        {
+          "label": "Blank power",
+          "value": "At most 0.000001"
+        },
+        {
+          "label": "Single-pulse powers",
+          "value": "All greater than 0.99 and at most 1.01"
+        },
+        {
+          "label": "Credits 1 and 7",
+          "value": "At most 0.06"
+        },
+        {
+          "label": "Credits 1 and 14",
+          "value": "Greater than 3.99"
+        }
+      ],
+      "evidence": "pulse_pair/README.md"
+    },
+    {
+      "label": "Compare the held pulse pair with a power-summing control",
+      "substrate": "Open only credits 7 and 14. Process the same paid drive history with the mounted phase pickup and with a reporter that sums the individual powers.",
+      "observer": "Observer 1601 compares the order of the two payers on each fresh report.",
+      "clock": "Both reporters start from the same credit-14 cut of 160. The two receipts in each report advance 1601's own credit clock twice.",
+      "reading": "Only the power sum crosses the threshold. Within the mounted additive pickup the held reading, singles and blank force a negative pulse overlap. Measuring electric charge still requires an identified target and electric coupling.",
+      "values": [
+        {
+          "label": "Held power from threshold reports",
+          "value": "Greater than 0.06 and at most 0.25"
+        },
+        {
+          "label": "Quarter-unit report, phase pickup",
+          "value": "[1606, 160]"
+        },
+        {
+          "label": "Quarter-unit report, power sum",
+          "value": "[160, 1606]"
+        },
+        {
+          "label": "Real pulse overlap in the calibrated pickup",
+          "value": "-0.98 < overlap < -0.8649995"
+        }
+      ],
+      "evidence": "pulse_pair/README.md"
+    }
+  ]
+}

@@ -72,6 +72,83 @@ def port_track_cards():
     return [cut, comparison]
 
 
+def recoil_and_quadrupole_cards():
+    root = HERE.parents[2] / "openwave/recoil_comparison"
+    recoil_dir = root / "port_tracks/short_control/recoil"
+    recoil = json.loads((recoil_dir / "readings.json").read_bytes())
+    marked = json.loads((recoil_dir / "marked/readings.json").read_bytes())
+    settings = ("ordered", "swapped", "same")
+    unmarked = [recoil[name]["paidProbes"]["4159"]["taskAt4141"] for name in "ABC"]
+    def task_pair(setting):
+        return " / ".join(str(marked[f"{setting}/{arm}"]["selectedTaskAt4687"]) for arm in "BC")
+
+    assert unmarked == [0, 1, 1]
+    tagged = card(
+        "[OW-02] [OW-15] Read the order carried from a turn",
+        "On one complete Level 4 opening, one unit passes through 4159 on B and C. It returns toward its payer on B and exits a different door on C.",
+        "4141 records the unmarked work test. On marked routes 4684 reads an original and can pay 4687.",
+        "4159 signs the distinct-label pair at credit 1. Each paid task reaches 4687 on its first credit.",
+        "The unmarked probe detects passage on both B and C. Swapping the donors’ tags reverses which route pays 4687. With identical tags 4684 signs its own page and neither route pays. The probe and tag controls leave the recoil energy open.",
+        [("Unmarked task at 4141 · A / B / C", " / ".join(map(str, unmarked)))]
+        + [(f"Tasks at 4687 · B / C · {setting} tags", task_pair(setting)) for setting in settings],
+    )
+    tagged["evidence"] = "../../../openwave/recoil_comparison/port_tracks/short_control/recoil/marked/README.md"
+
+    radar = json.loads((root / "radar_mass/native/readings.json").read_bytes())
+    immediate = radar["matched/standard"]["callerDates"]["0"]
+    assert radar["matched/reversed"]["callerDates"]["0"] == immediate
+    counts = [sum(v["exposures"] for k, v in radar.items() if k.startswith(group + "/"))
+              for group in ("primary", "matched")]
+    echoes = card(
+        "[OW-02] [OW-15] Ask two questions on one clock",
+        "On a complete Level 4 sphere, let one surplus move between answering sites. In the equal-funding control, load both sites independently. Caller 4684 questions them in succession.",
+        "4684 dates each issue and reply. After both replies, observer 4680 checks a further payment from 4687.",
+        "With prompt replies the four dates on 4684’s receipt clock are " + " → ".join(map(str, immediate)) + ".",
+        "The complete compact caller notebooks agree through the second reply on both matched preparations. Only the two independently loaded sites pay the extra task. A changing reply interval alone therefore leaves the moving target’s identity and recoil open.",
+        [("Primary / matched exposures", " / ".join(map(str, counts))),
+         ("Extra task at 4680 · moving / two loaded sites", "0 / 1"),
+         ("Final reply credit with three additional clock arrivals", radar["matched/standard"]["callerDates"]["3"][-1])],
+    )
+    echoes["evidence"] = "../../../openwave/recoil_comparison/radar_mass/README.md"
+
+    survey = json.loads((root / "quadrupole/readings.json").read_bytes())
+    table = survey["heldHitsOutOfTwo"]
+    destinations = survey["heldDestination"]
+    successes = sum(n == (2 if j == destinations[i] else 0)
+                    for i, row in enumerate(table) for j, n in enumerate(row))
+    assert successes == 36 and survey["level"] == 3
+    angles = card(
+        "[OW-16] Turn a six-axis shutter",
+        "On a complete Level 3 sphere, release signals from opposite ends of one of six axes. Open one axis at a time and repeat after a registered 72° turn.",
+        f"Observer {survey['catcher']} compares the science payment from {survey['sciencePayer']} with the closing payment from {survey['closingPayer']}.",
+        "On a hit 2181 receives the signal at credit 1 and closure at credit 2. A miss gives only the closing credit.",
+        "The six shutters select the predicted axes. An axial quadrupole and a fourth-order angular response agree on all six directions. A perpendicular electric gradient on an identified bound target would distinguish their energy shifts.",
+        [("New native source windows", survey["sourceWindows"]),
+         ("Held shutter forecasts correct", f"{successes} of 36"),
+         ("Perpendicular shift relative to pole · quadrupole / fourth order",
+          f"{survey['perpendicularP2']} / {survey['perpendicularP4']}")],
+    )
+    angles["evidence"] = "../../../openwave/recoil_comparison/quadrupole/README.md"
+    serial = json.loads(gzip.decompress((root / "radar_mass/serial_tracks/books.json.gz").read_bytes()))
+    bank = serial["modes"]["standard"]
+    follow = runpy.run_path(str(root / "port_tracks/read.py"))["follow"]
+    route, _ = follow(bank["books"]["whole"]["flight"], bank["roster"])
+    returns = [(b, a) for a, b, c in zip(route, route[1:], route[2:]) if a == c]
+    assert returns == [(5, 16), (0, 3), (5, 8), (0, 11)]
+    track = card(
+        "[OW-02] [OW-15] Follow one release through four reversals",
+        "On a complete Level 0 sphere, release one unit at 27 into a prepared guide. At each encounter the target pays the station that just paid it.",
+        "Observers 5 and 0 compare both ends of the return tickets. Catcher 14 can fund a final task at 13.",
+        "Each target dates its first and second encounters on local credits 1 and 2. The task reaches 13 on its first credit.",
+        "One release completes all four reversals. An empty station at 25 stops it before the fourth encounter. One grant there resumes the remaining flight. The directions are measured. Momentum transfer and physical target recoils still need independent readings.",
+        [("Paid contacts from launch to catcher", len(route) - 1),
+         ("Targets in order", " → ".join(str(b) for b, _ in returns)),
+         ("Return payees in order", " → ".join(str(a) for _, a in returns))],
+    )
+    track["evidence"] = "../../../openwave/recoil_comparison/radar_mass/serial_tracks/README.md"
+    return [tagged, echoes, angles, track]
+
+
 def storage_clock_card():
     folder = HERE.parents[1] / "particle_identification/energy/storage_clock"
     data = runpy.run_path(str(folder / "check.py"))["check"]()
@@ -739,11 +816,12 @@ def deck():
     pulse["evidence"] = "../../particle_identification/photon/angular_aperture/work/pulse_mixture/README.md"
     frames.append(pulse)
     frames.extend(port_track_cards())
+    frames.extend(recoil_and_quadrupole_cards())
     return dict(
         id="flight-clocks",
         title="Can a station forecast when the moving excess leaves?",
-        rows=["OW-02", "OW-03", "OW-15", "OW-30"],
-        preparation="Compare one extra grant during a finite background with a separate cleared reference. The excess is identified by outgoing door ordinals and matched receipts. Separate preparations compare pulse mixtures at 162 on Level 202 and five flights at 4147 on a complete Level 4 sphere.",
+        rows=["OW-02", "OW-03", "OW-15", "OW-16", "OW-30"],
+        preparation="Compare one extra grant during a finite background with a separate cleared reference. The excess is identified by outgoing door ordinals and matched receipts. Separate preparations compare pulse mixtures at 162 on Level 202 and routes and echoes on a complete Level 4 sphere. A separate Level 3 preparation tests six directional shutters.",
         scope="Predicts local notebook credits and entries of the moving excess under fixed background grants, cyclic doors and full clearance. The clock measures its station’s receipts. A calibrated phase or energy of the excitation remains open.",
         frames=frames,
     )

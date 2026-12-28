@@ -1,0 +1,202 @@
+{
+  "archiveReports": 79,
+  "blankExceedsMillionth": false,
+  "cases": {
+    "blank/000": {
+      "driveCredits": [],
+      "erasedExceedsQuarter": false,
+      "receiverCredits": 14,
+      "scienceTickets": 42,
+      "thresholdsExceededHundredths": [],
+      "workPayouts": 13
+    },
+    "blank/001": {
+      "driveCredits": [
+        14
+      ],
+      "erasedExceedsQuarter": true,
+      "receiverCredits": 14,
+      "scienceTickets": 42,
+      "thresholdsExceededHundredths": [
+        6,
+        25,
+        99
+      ],
+      "workPayouts": 13
+    },
+    "blank/010": {
+      "driveCredits": [
+        7
+      ],
+      "erasedExceedsQuarter": true,
+      "receiverCredits": 14,
+      "scienceTickets": 42,
+      "thresholdsExceededHundredths": [
+        6,
+        25,
+        99
+      ],
+      "workPayouts": 13
+    },
+    "blank/011": {
+      "driveCredits": [
+        7,
+        14
+      ],
+      "erasedExceedsQuarter": true,
+      "receiverCredits": 14,
+      "scienceTickets": 42,
+      "thresholdsExceededHundredths": [
+        6
+      ],
+      "workPayouts": 13
+    },
+    "blank/100": {
+      "driveCredits": [
+        1
+      ],
+      "erasedExceedsQuarter": true,
+      "receiverCredits": 14,
+      "scienceTickets": 42,
+      "thresholdsExceededHundredths": [
+        6,
+        25,
+        99
+      ],
+      "workPayouts": 13
+    },
+    "blank/101": {
+      "driveCredits": [
+        1,
+        14
+      ],
+      "erasedExceedsQuarter": true,
+      "receiverCredits": 14,
+      "scienceTickets": 42,
+      "thresholdsExceededHundredths": [
+        6,
+        25,
+        99,
+        101,
+        399
+      ],
+      "workPayouts": 13
+    },
+    "blank/110": {
+      "driveCredits": [
+        1,
+        7
+      ],
+      "erasedExceedsQuarter": true,
+      "receiverCredits": 14,
+      "scienceTickets": 42,
+      "thresholdsExceededHundredths": [],
+      "workPayouts": 13
+    },
+    "flight/100": {
+      "driveCredits": [
+        1
+      ],
+      "erasedExceedsQuarter": true,
+      "receiverCredits": 14,
+      "scienceTickets": 55,
+      "thresholdsExceededHundredths": [
+        6,
+        25,
+        99
+      ],
+      "workPayouts": 13
+    },
+    "flight/101": {
+      "driveCredits": [
+        1,
+        14
+      ],
+      "erasedExceedsQuarter": true,
+      "receiverCredits": 14,
+      "scienceTickets": 55,
+      "thresholdsExceededHundredths": [
+        6,
+        25,
+        99,
+        101,
+        399
+      ],
+      "workPayouts": 13
+    },
+    "flight/110": {
+      "driveCredits": [
+        1,
+        7
+      ],
+      "erasedExceedsQuarter": true,
+      "receiverCredits": 14,
+      "scienceTickets": 55,
+      "thresholdsExceededHundredths": [],
+      "workPayouts": 13
+    },
+    "replacement/100": {
+      "driveCredits": [
+        1
+      ],
+      "erasedExceedsQuarter": true,
+      "receiverCredits": 14,
+      "scienceTickets": 40,
+      "thresholdsExceededHundredths": [
+        6,
+        25,
+        99
+      ],
+      "workPayouts": 13
+    },
+    "replacement/101": {
+      "driveCredits": [
+        1,
+        14
+      ],
+      "erasedExceedsQuarter": true,
+      "receiverCredits": 14,
+      "scienceTickets": 40,
+      "thresholdsExceededHundredths": [
+        6,
+        25,
+        99,
+        101,
+        399
+      ],
+      "workPayouts": 13
+    },
+    "replacement/110": {
+      "driveCredits": [
+        1,
+        7
+      ],
+      "erasedExceedsQuarter": true,
+      "receiverCredits": 14,
+      "scienceTickets": 40,
+      "thresholdsExceededHundredths": [],
+      "workPayouts": 13
+    }
+  },
+  "commonCreditCalibrations": [
+    "100",
+    "010",
+    "001",
+    "110",
+    "101"
+  ],
+  "heldWitness": 1601,
+  "orderedPayersAfterErasure": [
+    160,
+    1606
+  ],
+  "orderedPayersAtHeldThreshold": [
+    1606,
+    160
+  ],
+  "overlapStrictBounds": [
+    "-49/50",
+    "-1729999/2000000"
+  ],
+  "targetCredit": 14
+}
