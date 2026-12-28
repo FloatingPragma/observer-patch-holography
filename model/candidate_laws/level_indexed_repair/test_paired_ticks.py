@@ -63,6 +63,27 @@ def test_closed_form_twelve_clock_bound():
     assert bounds.gamma_floor(4 * bounds.SCALE) == 21
 
 
+def test_lightlike_and_timelike_transfers_preserve_every_reading():
+    from .experiments.four_body_field import planes
+
+    assert planes.replay() == (1710, 203826, 42416, 844, 620)
+
+
+def test_lost_null_contact_is_detected():
+    from .experiments.four_body_field import planes
+
+    arm = planes.read("records")[3]
+    chart = planes.read("plane-null")[3]
+    # Stretch time for every event. The order and station clock fit survive,
+    # but a verifier checking only causal order would miss every lost null link.
+    for point in chart[2]:
+        point[0] *= 1000001
+        point[1] *= 1000000
+        point[2] *= 1000000
+    with pytest.raises(AssertionError, match="internal payment is not null"):
+        planes.verify(arm, chart)
+
+
 def test_pack_against_subsets():
     # Include adjacent, intersecting and repeated inner ticks.
     for path in ([0, 1, 1, 1, 0], [0, 2, 1, 2, 1, 0], [2, 1, 0, 1, 2, 1, 0, 2, 2, 0]):
