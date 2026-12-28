@@ -11,6 +11,7 @@ from check import score
 
 sys.path.insert(0, str(HERE / "calibration"))
 from analyze import report
+from clock_readers.check import report as clock_measurements
 
 
 def card(label, substrate, observer, clock, reading, pairs):
@@ -143,6 +144,27 @@ def deck():
             ],
         )
     )
+    clock_data = clock_measurements()
+    gates = clock_data["gates"]
+    case = gates["37"]["tickets"]
+    frames.append(
+        card(
+            "Read the terminal clock as well as the outlet",
+            "Use the same missing and added tickets from all 308 exposures. Give observer 37 one beep at its own terminal credits 65 or 66.",
+            "Observer 37 and the five other outlet stations",
+            stamps([case["mL"], case["pR"]]),
+            "The equal opposite shifts can be heard for donor 37. Another clock gate works for donor 34. Every other donor gives zero for any common score of the outlet, entry, receipt credit and ordinal that balances every comparison.",
+            [
+                ("Donor 37, missing / added", "−1 / +1"),
+                ("Donor 34, separate clock gate", "+1 / −1"),
+                (
+                    "Possible nonzero settings",
+                    f"{len(clock_data['tests']['localLookup']['possibleNonzero'])} of {clock_data['donorComparisons']}",
+                ),
+                ("Both settings", "Seed 1879"),
+            ],
+        )
+    )
     return dict(
         id="signed-source",
         title="Do extra and missing grants turn equally far?",
@@ -165,5 +187,5 @@ if __name__ == "__main__":
         p.write_text(raw)
     assert raw == p.read_text()
     print(
-        "Checked six signed-source cards against the donor-8 and all-donor native records."
+        "Checked seven signed-source cards against the donor-8 and all-donor native records."
     )

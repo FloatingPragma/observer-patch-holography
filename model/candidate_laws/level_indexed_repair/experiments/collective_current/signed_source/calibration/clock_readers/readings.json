@@ -1,0 +1,208 @@
+{
+  "exposures": 308,
+  "donorComparisons": 76,
+  "tests": {
+    "outlet": {
+      "parameters": 6,
+      "constraintRank": 5,
+      "responseDimension": 0,
+      "possibleNonzero": []
+    },
+    "outletOrdinal": {
+      "parameters": 11,
+      "constraintRank": 7,
+      "responseDimension": 0,
+      "possibleNonzero": []
+    },
+    "affineClockByOutlet": {
+      "parameters": 12,
+      "constraintRank": 8,
+      "responseDimension": 0,
+      "possibleNonzero": []
+    },
+    "affineAllByOutlet": {
+      "parameters": 24,
+      "constraintRank": 12,
+      "responseDimension": 0,
+      "possibleNonzero": []
+    },
+    "clockLookup": {
+      "parameters": 23,
+      "constraintRank": 11,
+      "responseDimension": 2,
+      "possibleNonzero": [
+        [
+          1879,
+          34
+        ],
+        [
+          1879,
+          37
+        ]
+      ]
+    },
+    "localLookup": {
+      "parameters": 27,
+      "constraintRank": 12,
+      "responseDimension": 2,
+      "possibleNonzero": [
+        [
+          1879,
+          34
+        ],
+        [
+          1879,
+          37
+        ]
+      ]
+    },
+    "openingLookup": {
+      "parameters": 28,
+      "constraintRank": 12,
+      "responseDimension": 2,
+      "possibleNonzero": [
+        [
+          1879,
+          34
+        ],
+        [
+          1879,
+          37
+        ]
+      ]
+    },
+    "lowerClearanceLookup": {
+      "parameters": 24,
+      "constraintRank": 13,
+      "responseDimension": 3,
+      "possibleNonzero": [
+        [
+          1879,
+          32
+        ],
+        [
+          1879,
+          34
+        ],
+        [
+          1879,
+          37
+        ]
+      ]
+    }
+  },
+  "zeroPropagationForPositiveGain": {
+    "localLookup": {
+      "parameters": 27,
+      "constraintRank": 10,
+      "responseDimension": 2,
+      "possibleNonzero": [
+        [
+          1879,
+          34
+        ],
+        [
+          1879,
+          37
+        ]
+      ]
+    },
+    "affineAllByOutlet": {
+      "parameters": 24,
+      "constraintRank": 10,
+      "responseDimension": 2,
+      "possibleNonzero": [
+        [
+          1879,
+          34
+        ],
+        [
+          1879,
+          37
+        ]
+      ]
+    }
+  },
+  "gates": {
+    "34": {
+      "credits": [
+        65,
+        67
+      ],
+      "shifts": [
+        1,
+        -1
+      ],
+      "twoToOneAffine": [
+        -1,
+        2
+      ],
+      "tickets": {
+        "mL": {
+          "site": 35,
+          "credit": 65,
+          "entry": 133,
+          "ordinal": 23
+        },
+        "pL": {
+          "site": 34,
+          "credit": 67,
+          "entry": 139,
+          "ordinal": 24
+        },
+        "mR": {
+          "site": 34,
+          "credit": 65,
+          "entry": 134,
+          "ordinal": 23
+        },
+        "pR": {
+          "site": 35,
+          "credit": 65,
+          "entry": 133,
+          "ordinal": 23
+        }
+      }
+    },
+    "37": {
+      "credits": [
+        65,
+        66
+      ],
+      "shifts": [
+        -1,
+        1
+      ],
+      "twoToOneAffine": [
+        -1,
+        2
+      ],
+      "tickets": {
+        "mL": {
+          "site": 37,
+          "credit": 66,
+          "entry": 136,
+          "ordinal": 24
+        },
+        "pL": {
+          "site": 32,
+          "credit": 65,
+          "entry": 133,
+          "ordinal": 23
+        },
+        "mR": {
+          "site": 34,
+          "credit": 66,
+          "entry": 135,
+          "ordinal": 23
+        },
+        "pR": {
+          "site": 37,
+          "credit": 65,
+          "entry": 135,
+          "ordinal": 24
+        }
+      }
+    }
+  }
+}

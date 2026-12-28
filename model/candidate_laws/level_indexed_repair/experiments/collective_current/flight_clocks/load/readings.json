@@ -1,0 +1,393 @@
+{
+  "calibration": [
+    [],
+    [
+      {
+        "ticket": [
+          7,
+          1,
+          39
+        ],
+        "issuerEntry": 230,
+        "payee": 20,
+        "payeeEntry": 190,
+        "payeeCredit": 94
+      }
+    ],
+    [
+      {
+        "ticket": [
+          7,
+          1,
+          39
+        ],
+        "issuerEntry": 230,
+        "payee": 20,
+        "payeeEntry": 190,
+        "payeeCredit": 94
+      },
+      {
+        "ticket": [
+          7,
+          2,
+          40
+        ],
+        "issuerEntry": 231,
+        "payee": 2,
+        "payeeEntry": 242,
+        "payeeCredit": 120
+      }
+    ]
+  ],
+  "readings": [
+    {
+      "background": "L",
+      "gate": "v241",
+      "cuts": [
+        {
+          "entry": 232,
+          "credit": 115,
+          "predicted": 1,
+          "paid": [
+            [
+              {
+                "ticket": [
+                  7,
+                  2,
+                  40
+                ],
+                "issuerEntry": 233,
+                "payee": 2,
+                "payeeEntry": 248,
+                "payeeCredit": 123
+              }
+            ],
+            [
+              {
+                "ticket": [
+                  7,
+                  2,
+                  40
+                ],
+                "issuerEntry": 233,
+                "payee": 2,
+                "payeeEntry": 248,
+                "payeeCredit": 123
+              },
+              {
+                "ticket": [
+                  7,
+                  0,
+                  40
+                ],
+                "issuerEntry": 234,
+                "payee": 8,
+                "payeeEntry": 243,
+                "payeeCredit": 120
+              }
+            ]
+          ]
+        },
+        {
+          "entry": 233,
+          "credit": 115,
+          "predicted": 0,
+          "paid": [
+            [],
+            [
+              {
+                "ticket": [
+                  7,
+                  0,
+                  40
+                ],
+                "issuerEntry": 234,
+                "payee": 8,
+                "payeeEntry": 243,
+                "payeeCredit": 120
+              }
+            ]
+          ]
+        },
+        {
+          "entry": 234,
+          "credit": 116,
+          "predicted": 1,
+          "paid": [
+            [
+              {
+                "ticket": [
+                  7,
+                  0,
+                  40
+                ],
+                "issuerEntry": 235,
+                "payee": 8,
+                "payeeEntry": 243,
+                "payeeCredit": 120
+              }
+            ],
+            [
+              {
+                "ticket": [
+                  7,
+                  0,
+                  40
+                ],
+                "issuerEntry": 235,
+                "payee": 8,
+                "payeeEntry": 243,
+                "payeeCredit": 120
+              },
+              {
+                "ticket": [
+                  7,
+                  1,
+                  40
+                ],
+                "issuerEntry": 236,
+                "payee": 20,
+                "payeeEntry": 196,
+                "payeeCredit": 97
+              }
+            ]
+          ]
+        },
+        {
+          "entry": 235,
+          "credit": 116,
+          "predicted": 0,
+          "paid": [
+            [],
+            [
+              {
+                "ticket": [
+                  7,
+                  1,
+                  40
+                ],
+                "issuerEntry": 236,
+                "payee": 20,
+                "payeeEntry": 196,
+                "payeeCredit": 97
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "background": "L",
+      "gate": "cleared",
+      "cuts": [
+        {
+          "entry": 234,
+          "credit": 116,
+          "predicted": 1,
+          "paid": [
+            [
+              {
+                "ticket": [
+                  7,
+                  0,
+                  40
+                ],
+                "issuerEntry": 235,
+                "payee": 8,
+                "payeeEntry": 243,
+                "payeeCredit": 120
+              }
+            ],
+            [
+              {
+                "ticket": [
+                  7,
+                  0,
+                  40
+                ],
+                "issuerEntry": 235,
+                "payee": 8,
+                "payeeEntry": 243,
+                "payeeCredit": 120
+              },
+              {
+                "ticket": [
+                  7,
+                  1,
+                  40
+                ],
+                "issuerEntry": 236,
+                "payee": 20,
+                "payeeEntry": 196,
+                "payeeCredit": 97
+              }
+            ]
+          ]
+        },
+        {
+          "entry": 235,
+          "credit": 116,
+          "predicted": 0,
+          "paid": [
+            [],
+            [
+              {
+                "ticket": [
+                  7,
+                  1,
+                  40
+                ],
+                "issuerEntry": 236,
+                "payee": 20,
+                "payeeEntry": 196,
+                "payeeCredit": 97
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "background": "R",
+      "gate": "v241",
+      "cuts": [
+        {
+          "entry": 234,
+          "credit": 116,
+          "predicted": 1,
+          "paid": [
+            [
+              {
+                "ticket": [
+                  7,
+                  0,
+                  40
+                ],
+                "issuerEntry": 235,
+                "payee": 8,
+                "payeeEntry": 243,
+                "payeeCredit": 120
+              }
+            ],
+            [
+              {
+                "ticket": [
+                  7,
+                  0,
+                  40
+                ],
+                "issuerEntry": 235,
+                "payee": 8,
+                "payeeEntry": 243,
+                "payeeCredit": 120
+              },
+              {
+                "ticket": [
+                  7,
+                  1,
+                  40
+                ],
+                "issuerEntry": 236,
+                "payee": 20,
+                "payeeEntry": 196,
+                "payeeCredit": 97
+              }
+            ]
+          ]
+        },
+        {
+          "entry": 235,
+          "credit": 116,
+          "predicted": 0,
+          "paid": [
+            [],
+            [
+              {
+                "ticket": [
+                  7,
+                  1,
+                  40
+                ],
+                "issuerEntry": 236,
+                "payee": 20,
+                "payeeEntry": 196,
+                "payeeCredit": 97
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "background": "R",
+      "gate": "cleared",
+      "cuts": [
+        {
+          "entry": 234,
+          "credit": 116,
+          "predicted": 1,
+          "paid": [
+            [
+              {
+                "ticket": [
+                  7,
+                  0,
+                  40
+                ],
+                "issuerEntry": 235,
+                "payee": 8,
+                "payeeEntry": 243,
+                "payeeCredit": 120
+              }
+            ],
+            [
+              {
+                "ticket": [
+                  7,
+                  0,
+                  40
+                ],
+                "issuerEntry": 235,
+                "payee": 8,
+                "payeeEntry": 243,
+                "payeeCredit": 120
+              },
+              {
+                "ticket": [
+                  7,
+                  1,
+                  40
+                ],
+                "issuerEntry": 236,
+                "payee": 20,
+                "payeeEntry": 196,
+                "payeeCredit": 97
+              }
+            ]
+          ]
+        },
+        {
+          "entry": 235,
+          "credit": 116,
+          "predicted": 0,
+          "paid": [
+            [],
+            [
+              {
+                "ticket": [
+                  7,
+                  1,
+                  40
+                ],
+                "issuerEntry": 236,
+                "payee": 20,
+                "payeeEntry": 196,
+                "payeeCredit": 97
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

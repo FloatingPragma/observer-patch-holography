@@ -1,0 +1,46 @@
+# What can observers time on the freely moving excess?
+
+**The next payer’s departure clock can be predicted before releasing the extra unit. Its arrival clock can distinguish how the unit was released.** On a new whole sphere we froze the route, door ordinal, local receipt credit and journal entry for all 38 possible donors from the three-grant background alone. The ordinary rule then made all **3,000 predicted payments** in the joint flights and again when the extra unit was admitted separately. In the joint flights, 63 internal arrivals came at an earlier local credit. The receiver could use those credits to measure a wait even though its subsequent departure stamps agreed exactly. [Frozen forecast](held-forecast.json.gz) · [Native held flights](held-flights.json.gz) · [Protocol](PLAN.md)
+
+For example, held donor 0 paid station 3 on side 0, ordinal 37. In the concurrent flight 3 received that ticket at entry 206, credit 102. In the serial flight it arrived at entry 208, credit 103. In both, 3 paid (3, 1, 36) at entry 209, credit 103. These are comparisons within 3’s own book. The last working station’s debit records collection. Each internal payment has an independent payee receipt.
+
+| Preparation | Compared flights | Departures with the predicted local credit and entry | Internal arrivals | Earlier in joint by credit | Earlier in joint by entry |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Two archived whole Level 0 openings | 80 | 698 | 618 | 86 | 88 |
+| Held whole Level 0, seed 2713, reversed receiving priority | 38 | 3,000 | 2,962 | 63 | 69 |
+| Five previously enrolled flights on bounded Level 202 | 5 | 4,944 | 4,939 | 9 | 9 |
+
+The whole-sphere rows include a separately run serial control for every donor. On bounded Level 202 the ticket routes were previously measured. Their enrollment fixes which clocks to predict, and the reference books give the predicted readings. Four of these five comparisons use a grant admitted only after a named local record. The counting unit is one paid ticket within one comparison. Different flights can traverse the same ticket in their respective preparations. [Comparison data](results.json.gz) · [Bounded flight preparation](../FLIGHT.md)
+
+## Why the departure time is fixed
+
+Take one working station. Let the reference pay out a total of Q units, funded by B ordinary grants or initially spendable units and R ordinary receipts, so Q = B + R. Mark each debit beyond this reference quota. One extra admission moves a single excess from its source to collection. [Path theorem](../../../../../../paper/executable_observer_construction.tex#L710)
+
+Immediately before a marked debit the station has already paid Q ordinary debits and p marked debits. Write b and m for the ordinary funding and ordinary receipts it has received by then, and z for its extra admissions and marked receipts together. Solvency requires Q + p + 1 ≤ b + m + z. The measured path carries one unit, so z ≤ p + 1. Since b ≤ B and m ≤ R, equality holds throughout. At that debit **every ordinary input due at this station has arrived**. Exactly one spendable unit remains above its permanent resident, and the debit spends it.
+
+Thus the clock at departure equals the credit after reference clearance plus the number of marked arrivals there so far. The local journal entry also counts the known debits. After the station’s first marked departure, every later visit adds a receipt and immediately the matching local debit, with the same credit on both entries. A first arrival can precede outstanding ordinary receipts. The number still due at arrival predicts its wait on that observer’s receipt clock. The initial donor may wait from the admission of a grant, which has no paid journal entry. The statement assumes a single extra unit, fixed background funding by station, cyclic doors, complete clearance and issued tickets received across the common opening. [Checked local implication](Departure.lean) · [Local journal reader](check.py)
+
+## Which of these readings can another observer see?
+
+**Predict a wait and transmit the result.** At 7, the count of ordinary receipts still due predicted one further tick or zero on four held preparations. A separate reporter marked the actual intervening intake. On two flights with the same donor-local prefix at 8, its return ticket arrived back at 8 at credit 120 in both. Two payload bits let 8 read which wait 7 had measured. Observer 35 received the prediction by itself in one preparation. The bits were written by the laboratory’s two local switches. [Reporter records and controls](REPORTER.md)
+
+**Ask what work the excitation can enable during that wait.** At 7’s entries 232, 233, 234 and 235, requests for service on disposable copies produced one, zero, one and zero independently witnessed transfers. Adding one calibration unit raised every answer by one. At 233 the tracked excess was still present, but 7 had to receive its next ordinary payment before it could send the excess onward. This gives a separate work reading during the clock comparison. [Load measurement at 7](load/README.md)
+
+**Test a recurring signal on two local clocks.** On a held flight, station 12 sent the same neighbour three successive same-door signals at its credits 95, 98 and 101. Observer 23 received those tickets at credits 79, 80 and 83. Each tick on the payer’s repeated visits came from the excitation itself. These records exclude one constant affine rate and a fixed one-link delay for that pair. Identifying a physical oscillation requires a separately calibrated time reference and a phase reading. [Return trains and controls](RETURNS.md)
+
+For OW-02, OW-03 and OW-30, the result gives an observer clock and a local work test on one identified free flight. A rest energy, a phase advancing at an independently measured frequency and a dispersion relation remain open. A clock-sensitive electric detector would also need an independently calibrated response to charge. [Scorecard](../../../SCORECARD.md#openwave-standing)
+
+## Reproduce
+
+Use the reference law’s Python environment. From this directory run the commands below. The first two reconstruct the forecast and both held preparations from the native rule. The readers check the complete inputs and the published results.
+
+```sh
+python3 -B held.py forecast
+python3 -B held.py flights
+python3 -B check.py
+python3 -B reporter.py
+python3 -B load/measure.py
+python3 -B returns.py
+```
+
+From the RER `Lean/` directory, run `lake env lean ../model/candidate_laws/level_indexed_repair/experiments/collective_current/flight_clocks/Departure.lean`.

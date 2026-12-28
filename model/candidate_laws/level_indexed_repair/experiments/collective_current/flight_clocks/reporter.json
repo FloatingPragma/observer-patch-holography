@@ -1,0 +1,1858 @@
+{
+  "seed": 1901,
+  "reporter": 7,
+  "donor": 8,
+  "modes": [
+    "mute",
+    "positive",
+    "swapped",
+    "zero"
+  ],
+  "trials": [
+    {
+      "background": "L",
+      "grants": [
+        0,
+        0,
+        1
+      ],
+      "gate": "opening",
+      "sourceCut": {
+        "version": 239,
+        "credit": 118,
+        "words": ""
+      },
+      "ordinaryIntakesBySlot": [
+        1,
+        0,
+        1
+      ],
+      "arrival": {
+        "peer": 8,
+        "slot": 1,
+        "ordinal": 41,
+        "entry": 232,
+        "credit": 115,
+        "missingBySlot": [
+          0,
+          0,
+          1
+        ]
+      },
+      "intervening": [
+        {
+          "slot": 2,
+          "ordinal": 33,
+          "entry": 234,
+          "credit": 116
+        }
+      ],
+      "departure": {
+        "side": 0,
+        "ordinal": 40,
+        "entry": 235,
+        "credit": 116,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "returnReceipt": {
+        "slot": 1,
+        "ordinal": 40,
+        "entry": 243,
+        "credit": 120,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "ticks": 1,
+      "terminals": [
+        {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 37,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "lamps": [
+            0,
+            0
+          ]
+        }
+      ],
+      "excessExit": {
+        "site": 36,
+        "side": 1,
+        "ordinal": 24,
+        "entry": 137,
+        "credit": 67,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "controls": [
+        {
+          "mode": "mute",
+          "departure": [
+            0,
+            0
+          ],
+          "returnReceipt": [
+            0,
+            0
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "positive",
+          "departure": [
+            1,
+            1
+          ],
+          "returnReceipt": [
+            1,
+            1
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "swapped",
+          "departure": [
+            1,
+            1
+          ],
+          "returnReceipt": [
+            1,
+            1
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "zero",
+          "departure": [
+            0,
+            1
+          ],
+          "returnReceipt": [
+            0,
+            1
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "background": "L",
+      "grants": [
+        0,
+        0,
+        1
+      ],
+      "gate": "v240",
+      "sourceCut": {
+        "version": 240,
+        "credit": 119,
+        "words": "3b"
+      },
+      "ordinaryIntakesBySlot": [
+        1,
+        0,
+        1
+      ],
+      "arrival": {
+        "peer": 8,
+        "slot": 1,
+        "ordinal": 41,
+        "entry": 232,
+        "credit": 115,
+        "missingBySlot": [
+          0,
+          0,
+          1
+        ]
+      },
+      "intervening": [
+        {
+          "slot": 2,
+          "ordinal": 33,
+          "entry": 234,
+          "credit": 116
+        }
+      ],
+      "departure": {
+        "side": 0,
+        "ordinal": 40,
+        "entry": 235,
+        "credit": 116,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "returnReceipt": {
+        "slot": 1,
+        "ordinal": 40,
+        "entry": 243,
+        "credit": 120,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "ticks": 1,
+      "terminals": [
+        {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 37,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "lamps": [
+            0,
+            0
+          ]
+        }
+      ],
+      "excessExit": {
+        "site": 36,
+        "side": 1,
+        "ordinal": 24,
+        "entry": 137,
+        "credit": 67,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "controls": [
+        {
+          "mode": "mute",
+          "departure": [
+            0,
+            0
+          ],
+          "returnReceipt": [
+            0,
+            0
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "positive",
+          "departure": [
+            1,
+            1
+          ],
+          "returnReceipt": [
+            1,
+            1
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "swapped",
+          "departure": [
+            1,
+            1
+          ],
+          "returnReceipt": [
+            1,
+            1
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "zero",
+          "departure": [
+            0,
+            1
+          ],
+          "returnReceipt": [
+            0,
+            1
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "background": "L",
+      "grants": [
+        0,
+        0,
+        1
+      ],
+      "gate": "v241",
+      "sourceCut": {
+        "version": 241,
+        "credit": 119,
+        "words": "3b39"
+      },
+      "ordinaryIntakesBySlot": [
+        1,
+        0,
+        1
+      ],
+      "arrival": {
+        "peer": 8,
+        "slot": 1,
+        "ordinal": 41,
+        "entry": 232,
+        "credit": 115,
+        "missingBySlot": [
+          0,
+          0,
+          1
+        ]
+      },
+      "intervening": [
+        {
+          "slot": 2,
+          "ordinal": 33,
+          "entry": 234,
+          "credit": 116
+        }
+      ],
+      "departure": {
+        "side": 0,
+        "ordinal": 40,
+        "entry": 235,
+        "credit": 116,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "returnReceipt": {
+        "slot": 1,
+        "ordinal": 40,
+        "entry": 243,
+        "credit": 120,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "ticks": 1,
+      "terminals": [
+        {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 37,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "lamps": [
+            0,
+            0
+          ]
+        }
+      ],
+      "excessExit": {
+        "site": 36,
+        "side": 1,
+        "ordinal": 24,
+        "entry": 137,
+        "credit": 67,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "controls": [
+        {
+          "mode": "mute",
+          "departure": [
+            0,
+            0
+          ],
+          "returnReceipt": [
+            0,
+            0
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "positive",
+          "departure": [
+            1,
+            1
+          ],
+          "returnReceipt": [
+            1,
+            1
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "swapped",
+          "departure": [
+            1,
+            1
+          ],
+          "returnReceipt": [
+            1,
+            1
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "zero",
+          "departure": [
+            0,
+            1
+          ],
+          "returnReceipt": [
+            0,
+            1
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "background": "L",
+      "grants": [
+        0,
+        0,
+        1
+      ],
+      "gate": "cleared",
+      "sourceCut": {
+        "version": 241,
+        "credit": 119,
+        "words": "3b39"
+      },
+      "ordinaryIntakesBySlot": [
+        1,
+        0,
+        1
+      ],
+      "arrival": {
+        "peer": 8,
+        "slot": 1,
+        "ordinal": 41,
+        "entry": 234,
+        "credit": 116,
+        "missingBySlot": [
+          0,
+          0,
+          0
+        ]
+      },
+      "intervening": [],
+      "departure": {
+        "side": 0,
+        "ordinal": 40,
+        "entry": 235,
+        "credit": 116,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "returnReceipt": {
+        "slot": 1,
+        "ordinal": 40,
+        "entry": 243,
+        "credit": 120,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "ticks": 0,
+      "terminals": [
+        {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 36,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 37,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "lamps": [
+            0,
+            0
+          ]
+        }
+      ],
+      "excessExit": {
+        "site": 36,
+        "side": 1,
+        "ordinal": 24,
+        "entry": 137,
+        "credit": 67,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "controls": [
+        {
+          "mode": "mute",
+          "departure": [
+            0,
+            0
+          ],
+          "returnReceipt": [
+            0,
+            0
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "positive",
+          "departure": [
+            0,
+            0
+          ],
+          "returnReceipt": [
+            0,
+            0
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "swapped",
+          "departure": [
+            0,
+            0
+          ],
+          "returnReceipt": [
+            0,
+            0
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "zero",
+          "departure": [
+            1,
+            1
+          ],
+          "returnReceipt": [
+            1,
+            1
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "background": "R",
+      "grants": [
+        0,
+        1,
+        1
+      ],
+      "gate": "opening",
+      "sourceCut": {
+        "version": 239,
+        "credit": 118,
+        "words": ""
+      },
+      "ordinaryIntakesBySlot": [
+        1,
+        0,
+        1
+      ],
+      "arrival": {
+        "peer": 8,
+        "slot": 1,
+        "ordinal": 41,
+        "entry": 234,
+        "credit": 116,
+        "missingBySlot": [
+          0,
+          0,
+          0
+        ]
+      },
+      "intervening": [],
+      "departure": {
+        "side": 0,
+        "ordinal": 40,
+        "entry": 235,
+        "credit": 116,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "returnReceipt": {
+        "slot": 1,
+        "ordinal": 40,
+        "entry": 243,
+        "credit": 120,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "ticks": 0,
+      "terminals": [
+        {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 37,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "lamps": [
+            0,
+            0
+          ]
+        }
+      ],
+      "excessExit": {
+        "site": 32,
+        "side": 1,
+        "ordinal": 24,
+        "entry": 137,
+        "credit": 67,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "controls": [
+        {
+          "mode": "mute",
+          "departure": [
+            0,
+            0
+          ],
+          "returnReceipt": [
+            0,
+            0
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "positive",
+          "departure": [
+            0,
+            0
+          ],
+          "returnReceipt": [
+            0,
+            0
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "swapped",
+          "departure": [
+            0,
+            0
+          ],
+          "returnReceipt": [
+            0,
+            0
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "zero",
+          "departure": [
+            1,
+            1
+          ],
+          "returnReceipt": [
+            1,
+            1
+          ],
+          "terminalLamps": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "background": "R",
+      "grants": [
+        0,
+        1,
+        1
+      ],
+      "gate": "v240",
+      "sourceCut": {
+        "version": 240,
+        "credit": 119,
+        "words": "3b"
+      },
+      "ordinaryIntakesBySlot": [
+        1,
+        0,
+        1
+      ],
+      "arrival": {
+        "peer": 8,
+        "slot": 1,
+        "ordinal": 41,
+        "entry": 234,
+        "credit": 116,
+        "missingBySlot": [
+          0,
+          0,
+          0
+        ]
+      },
+      "intervening": [],
+      "departure": {
+        "side": 0,
+        "ordinal": 40,
+        "entry": 235,
+        "credit": 116,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "returnReceipt": {
+        "slot": 1,
+        "ordinal": 40,
+        "entry": 243,
+        "credit": 120,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "ticks": 0,
+      "terminals": [
+        {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 37,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "lamps": [
+            0,
+            0
+          ]
+        }
+      ],
+      "excessExit": {
+        "site": 32,
+        "side": 1,
+        "ordinal": 24,
+        "entry": 137,
+        "credit": 67,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "controls": [
+        {
+          "mode": "mute",
+          "departure": [
+            0,
+            0
+          ],
+          "returnReceipt": [
+            0,
+            0
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "positive",
+          "departure": [
+            0,
+            0
+          ],
+          "returnReceipt": [
+            0,
+            0
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "swapped",
+          "departure": [
+            0,
+            0
+          ],
+          "returnReceipt": [
+            0,
+            0
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "zero",
+          "departure": [
+            1,
+            1
+          ],
+          "returnReceipt": [
+            1,
+            1
+          ],
+          "terminalLamps": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "background": "R",
+      "grants": [
+        0,
+        1,
+        1
+      ],
+      "gate": "v241",
+      "sourceCut": {
+        "version": 241,
+        "credit": 119,
+        "words": "3b39"
+      },
+      "ordinaryIntakesBySlot": [
+        1,
+        0,
+        1
+      ],
+      "arrival": {
+        "peer": 8,
+        "slot": 1,
+        "ordinal": 41,
+        "entry": 234,
+        "credit": 116,
+        "missingBySlot": [
+          0,
+          0,
+          0
+        ]
+      },
+      "intervening": [],
+      "departure": {
+        "side": 0,
+        "ordinal": 40,
+        "entry": 235,
+        "credit": 116,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "returnReceipt": {
+        "slot": 1,
+        "ordinal": 40,
+        "entry": 243,
+        "credit": 120,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "ticks": 0,
+      "terminals": [
+        {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 37,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "lamps": [
+            0,
+            0
+          ]
+        }
+      ],
+      "excessExit": {
+        "site": 32,
+        "side": 1,
+        "ordinal": 24,
+        "entry": 137,
+        "credit": 67,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "controls": [
+        {
+          "mode": "mute",
+          "departure": [
+            0,
+            0
+          ],
+          "returnReceipt": [
+            0,
+            0
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "positive",
+          "departure": [
+            0,
+            0
+          ],
+          "returnReceipt": [
+            0,
+            0
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "swapped",
+          "departure": [
+            0,
+            0
+          ],
+          "returnReceipt": [
+            0,
+            0
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "zero",
+          "departure": [
+            1,
+            1
+          ],
+          "returnReceipt": [
+            1,
+            1
+          ],
+          "terminalLamps": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "background": "R",
+      "grants": [
+        0,
+        1,
+        1
+      ],
+      "gate": "cleared",
+      "sourceCut": {
+        "version": 241,
+        "credit": 119,
+        "words": "3b39"
+      },
+      "ordinaryIntakesBySlot": [
+        1,
+        0,
+        1
+      ],
+      "arrival": {
+        "peer": 8,
+        "slot": 1,
+        "ordinal": 41,
+        "entry": 234,
+        "credit": 116,
+        "missingBySlot": [
+          0,
+          0,
+          0
+        ]
+      },
+      "intervening": [],
+      "departure": {
+        "side": 0,
+        "ordinal": 40,
+        "entry": 235,
+        "credit": 116,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "returnReceipt": {
+        "slot": 1,
+        "ordinal": 40,
+        "entry": 243,
+        "credit": 120,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "ticks": 0,
+      "terminals": [
+        {
+          "site": 32,
+          "side": 1,
+          "ordinal": 24,
+          "entry": 137,
+          "credit": 67,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 34,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 133,
+          "credit": 65,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 35,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "lamps": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 37,
+          "side": 1,
+          "ordinal": 23,
+          "entry": 135,
+          "credit": 66,
+          "lamps": [
+            0,
+            0
+          ]
+        }
+      ],
+      "excessExit": {
+        "site": 32,
+        "side": 1,
+        "ordinal": 24,
+        "entry": 137,
+        "credit": 67,
+        "lamps": [
+          0,
+          0
+        ]
+      },
+      "controls": [
+        {
+          "mode": "mute",
+          "departure": [
+            0,
+            0
+          ],
+          "returnReceipt": [
+            0,
+            0
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "positive",
+          "departure": [
+            0,
+            0
+          ],
+          "returnReceipt": [
+            0,
+            0
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "swapped",
+          "departure": [
+            0,
+            0
+          ],
+          "returnReceipt": [
+            0,
+            0
+          ],
+          "terminalLamps": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "mode": "zero",
+          "departure": [
+            1,
+            1
+          ],
+          "returnReceipt": [
+            1,
+            1
+          ],
+          "terminalLamps": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": "flight-clocks",
+  "title": "Can a station forecast when the moving excess leaves?",
+  "rows": [
+    "OW-02",
+    "OW-03",
+    "OW-30"
+  ],
+  "preparation": "Compare one extra grant during a finite background with a separate cleared reference. The excess is identified by outgoing door ordinals and matched receipts.",
+  "scope": "Predicts local notebook credits and entries of the moving excess under fixed background grants, cyclic doors and full clearance. The clock measures its station’s receipts. A calibrated phase or energy of the excitation remains open.",
+  "frames": [
+    {
+      "label": "Forecast the departure at observer 3",
+      "substrate": "On a fresh settled sphere, clear the three background grants. Before any joint exposure, follow the next doors for an extra grant at 0.",
+      "observer": "Observers 0 and 3 · held seed 2713",
+      "clock": "3’s cleared reference: entry 207, credit 102",
+      "reading": "The first additional payment from 0 reaches 3. Its next departure should use door 1, ordinal 36, when its own credit reads 103.",
+      "values": [
+        {
+          "label": "First ticket from 0",
+          "value": "Door 0 · ordinal 37"
+        },
+        {
+          "label": "Predicted recipient of 3’s payment",
+          "value": "12"
+        },
+        {
+          "label": "Predicted departure at 3",
+          "value": "entry 209, credit 103"
+        }
+      ]
+    },
+    {
+      "label": "Receive the same ticket during the background",
+      "substrate": "In one fork, admit the extra unit with the three background grants. In the other, release it after all three have cleared.",
+      "observer": "Observer 3 · first extra intake",
+      "clock": "Joint: entry 206, credit 102 · after clearance: entry 208, credit 103",
+      "reading": "In both runs 3 receives the payment issued by 0 through door 0, ordinal 37. With the background active, the payment arrives one receipt credit earlier at 3.",
+      "values": [
+        {
+          "label": "Joint arrival credit",
+          "value": "102"
+        },
+        {
+          "label": "After-clearance arrival credit",
+          "value": "103"
+        }
+      ]
+    },
+    {
+      "label": "Send the excess on to observer 12",
+      "substrate": "Observer 3 records an ordinary intake before forwarding the excess in the joint exposure. In the after-clearance control its excess intake is immediately followed by its debit.",
+      "observer": "Observer 3 · outgoing door 1, ordinal 36",
+      "clock": "Both departures: entry 209, credit 103",
+      "reading": "Both issuance stamps match the frozen forecast. The intervening wait at the same station is one receipt in the joint run and zero in the control.",
+      "values": [
+        {
+          "label": "Joint wait in 3’s receipts",
+          "value": "1"
+        },
+        {
+          "label": "After-clearance wait",
+          "value": "0"
+        },
+        {
+          "label": "Departures in donor 0’s held flight",
+          "value": "102"
+        }
+      ]
+    },
+    {
+      "label": "Check a measured wait on the Level 202 flight",
+      "substrate": "The original unit is at 49. Admit a further grant at 72 and use the separately measured original-only flight to identify the additional paid tickets.",
+      "observer": "Observer 49 · bounded Level 202, seed 1499",
+      "clock": "Joint receipt: entry 3626, credit 1812 · departure: entry 3629, credit 1813",
+      "reading": "49 receives 72’s ticket and waits one of its own receipt credits before issuing its forecast departure. The bounded trial uses the previously enrolled ticket route.",
+      "values": [
+        {
+          "label": "Incoming at 49",
+          "value": "From 72 · door 2 · ordinal 582"
+        },
+        {
+          "label": "Outgoing at 49",
+          "value": "Door 0 · ordinal 606"
+        },
+        {
+          "label": "Departures in this comparison",
+          "value": "1554"
+        }
+      ]
+    },
+    {
+      "label": "Read observer 7’s forecast at the collector",
+      "substrate": "On seed 1901, admit the extra unit when 8’s own book reaches entry 240. A calibrated observer 7 marks its expected wait and then its measured wait on two reserved report bits.",
+      "observer": "Observer 7 and collectors 36 and 32",
+      "clock": "7’s intake → debit credits: L 115 → 116 · R 116 → 116",
+      "reading": "In background L one ordinary receipt is still due. In R none is due. The terminal payment in each trial carries the two corresponding readings.",
+      "values": [
+        {
+          "label": "36 in L at own credit 67",
+          "value": "1 forecast · 1 observed"
+        },
+        {
+          "label": "32 in R at own credit 67",
+          "value": "0 forecast · 0 observed"
+        }
+      ]
+    },
+    {
+      "label": "Test what observer 7 can pay during the wait",
+      "substrate": "On a separate copy at each local entry, stop incoming transfers and let 7 pay ordinary tickets. Repeat with one calibration unit added.",
+      "observer": "Observer 7 and receiving observer 8 · seed 1901, L",
+      "clock": "7’s entries 232–235; 8 matches the return at entry 243, credit 120",
+      "reading": "At entry 233 the excess is at 7, yet 7 can make zero fresh payments. An ordinary arrival at 234 restores one payment, ticket (7, 0, 40) to 8. This detector measures available transfers.",
+      "values": [
+        {
+          "label": "Payments without preload",
+          "value": "1 → 0 → 1 → 0"
+        },
+        {
+          "label": "With one extra unit",
+          "value": "2 → 1 → 2 → 1"
+        },
+        {
+          "label": "After-clearance control, entries 234–235",
+          "value": "1 → 0"
+        },
+        {
+          "label": "Prepared calibration counts",
+          "value": "0, 1, 2"
+        }
+      ]
+    },
+    {
+      "label": "Compare all registered departures",
+      "substrate": "Count each additional issue once, including the terminal issue. Each forecast uses its issuer’s reference clearance and visits by the single excess.",
+      "observer": "Issuing and receiving observers on three sets of flights",
+      "clock": "123 paired exposures · each station’s own notebook",
+      "reading": "All 8,642 departures have the predicted local credit and entry. An arrival can move earlier. Measuring a material phase, frequency, wavelength or rest energy requires an independent instrument.",
+      "values": [
+        {
+          "label": "Archived whole-sphere departures",
+          "value": "698"
+        },
+        {
+          "label": "Held whole-sphere departures",
+          "value": "3000"
+        },
+        {
+          "label": "Bounded Level 202 departures",
+          "value": "4944"
+        },
+        {
+          "label": "Earlier arrivals by credit / entry",
+          "value": "158 / 166"
+        }
+      ]
+    }
+  ]
+}

@@ -32,8 +32,14 @@ def acquire(part):
     closed = closing_counts(prefix, background)
     assert set(closed) == set(range(38))
     paths = {str(u): forecast(closed, int(mesh.sink), u) for u in sorted(closed)}
-    forecast_record = dict(seed=SEED, base=BASE, sink=int(mesh.sink),
-                           opening=prefix, reference=background, paths=paths)
+    forecast_record = dict(
+        seed=SEED,
+        base=BASE,
+        sink=int(mesh.sink),
+        opening=prefix,
+        reference=background,
+        paths=paths,
+    )
     if part == "forecast":
         return forecast_record
     frozen = gzip.decompress((HERE / "held-forecast.json.gz").read_bytes())
@@ -42,8 +48,13 @@ def acquire(part):
     for u in sorted(closed):
         joint = settle(opening, BASE + [u])
         serial = settle(reference, [u])
-        scans.append(dict(source=u, joint=packed(working_books(opening, joint)),
-                          serial=packed(working_books(reference, serial))))
+        scans.append(
+            dict(
+                source=u,
+                joint=packed(working_books(opening, joint)),
+                serial=packed(working_books(reference, serial)),
+            )
+        )
     return dict(forecastSHA256=sha256(frozen).hexdigest(), scans=scans)
 
 

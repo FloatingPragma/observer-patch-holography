@@ -13,9 +13,11 @@ def closing_counts(opening, background):
         sent = [count + ops[k] for k, count in enumerate(book["sent"])]
         paid = sum(ops[k] for k in range(3))
         closed[int(name)] = dict(
-            near=book["near"], next=(book["lastPaid"] + paid + 1) % 3,
+            near=book["near"],
+            next=(book["lastPaid"] + paid + 1) % 3,
             credit=book["credit"] + len(words) - paid,
-            debit=book["debit"] + paid, sent=sent,
+            debit=book["debit"] + paid,
+            sent=sent,
         )
     return closed
 

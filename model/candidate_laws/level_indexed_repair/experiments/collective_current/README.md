@@ -43,6 +43,8 @@ Begin at a common committed opening with the same door hands, neighbours and bou
 
 This establishes persistence and propagation of one localized unit of **excess paid current**, relative to a measured reference, through collection. Once calibrated, a station can recognize its contributions by its own door ordinals. The excess can wait at a station with zero spendable stock and take a locally chosen signal from there. An independent charge, phase or energy detector can now be asked which route it follows.
 
+Observers can forecast the issuer’s own credit and journal entry on every payment along this path. First arrivals can occur at different credits. Station 7 reported the difference to 8, and a calibrated load measured its available work during the same flight. [Clock theorem and held forecasts](flight_clocks/README.md) · [Native load probe](flight_clocks/load/README.md)
+
 ## Bounded Level 202
 
 The original unit is already at 49 when station 72 receives its extra grant. The reference has 2,202 payments, the joint flight has 3,756, and **1,554** actual tickets form the additional chain. The original pays the new terminal ticket at 2683 (credit 449). The added grant at 72 pays the original terminal ticket at 6316. Four additional comparisons vary the late funding and include both unique and ambiguous origins. [Five comparisons and delayed-grant controls](FLIGHT.md) · [Checked records](flight.json) · [Original acquisitions](../flight_detection/README.md)

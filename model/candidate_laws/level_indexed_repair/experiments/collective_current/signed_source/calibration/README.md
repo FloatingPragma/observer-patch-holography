@@ -30,6 +30,8 @@ The identical-missing comparisons alone give components {32,33,34,36,37} and {35
 
 The exclusion covers **one fixed scalar value per terminal outlet**, read through the relative location of a missing and an additional ticket under these background changes. Another source preparation or an instrument reading the incoming history, exchanged work, local clock or travel direction tests a different observable. There is presently no electric-charge or force calibration for these outlet scores.
 
+The complete clock test lets the detector assign any score to each of the 27 observed combinations of station, credit, entry and paid ordinal. Two donors admit a nonzero opposite response. The other 74 give zero throughout this family. [Clock gates and independent gain controls](clock_readers/README.md)
+
 ## Reproduce
 
 From this directory run the following. The native acquisition requires the candidate’s dependencies; the algebraic reader uses standard Python. The held acquisition verifies the forecast input fingerprints before it admits any doubled donor.

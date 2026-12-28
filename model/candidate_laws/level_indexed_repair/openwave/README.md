@@ -6,6 +6,8 @@ The [spacetime and gravity comparisons](GRAVITY.md) follow one identified source
 
 The [particle experiments and their OpenWave comparisons](PARTICLE_MEASUREMENTS.md) follow individual payments, moving shortages and the products counted by a sealed outlet. Their controls distinguish several proposed photon, electron and family readings on the OPH reference law.
 
+For OW-02, OW-03 and OW-30, observers predicted all 3,000 departure stamps on a held whole sphere. Station 7 reported its intervening wait and a second detector measured the work available at four cuts on the same flight. For OW-01 and OW-20, even unrestricted local clock and ticket scores on two openings give a nonzero opposite response for at most two of 76 donor comparisons. [Flight clocks and work](../experiments/collective_current/flight_clocks/README.md) · [Signed-source clock gates](../experiments/collective_current/signed_source/calibration/clock_readers/README.md)
+
 The [candidate scorecard](../SCORECARD.md#openwave-standing) marks OW-04 Solved for the finite free persistence of a localized excess current until collection. Thirty rows remain open. These local decisions concern OPH’s official reference law. OpenWave’s published grades apply to its separately pinned model.
 
 ## How to read the comparisons
