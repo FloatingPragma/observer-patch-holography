@@ -99,6 +99,48 @@
           "value": "-1"
         }
       ]
+    },
+    {
+      "label": "Test the surviving calibration",
+      "substrate": "Across all 38 donors on the first opening, only outlet 35 could have a different score. Test that meter on the held opening.",
+      "observer": "Outlets 32 and 35, held donor 0",
+      "clock": "32 credit 65, entry 133 · 35 credit 65, entry 133",
+      "reading": "The meter correctly predicted that donor 0’s added ticket would move into 35. Six other donors contradicted the frozen forecasts.",
+      "values": [
+        {
+          "label": "Held added outlets",
+          "value": "32 → 35"
+        },
+        {
+          "label": "Held forecasts that passed",
+          "value": "32/38"
+        },
+        {
+          "label": "Donors in each opening",
+          "value": "38"
+        }
+      ]
+    },
+    {
+      "label": "Read the comparison that joins all six outlets",
+      "substrate": "With donor 36 the same ticket is missing in both backgrounds. The added ticket moves from 35 to 34.",
+      "observer": "Outlets 36, 35 and 34",
+      "clock": "36 credit 66, entry 136 · 35 credit 65, entry 133 · 34 credit 66, entry 135",
+      "reading": "A zero shift of the missing ticket requires 35 and 34 to score equally. Four earlier comparisons now force all six scores equal, even with a separate positive gain for every donor.",
+      "values": [
+        {
+          "label": "Equalities connecting the outlets",
+          "value": "5"
+        },
+        {
+          "label": "Rank among six scores",
+          "value": "5"
+        },
+        {
+          "label": "Remaining measurable displacement",
+          "value": "Zero"
+        }
+      ]
     }
   ]
 }

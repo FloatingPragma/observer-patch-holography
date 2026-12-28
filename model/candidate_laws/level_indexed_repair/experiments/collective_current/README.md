@@ -33,6 +33,8 @@ A second acquisition tests that identification against all the alternatives. For
 
 ## Why one additional unit has a causal track
 
+Corollary 5.3 of the executable-observer paper gives the causal-cut proof for the reference law. [Paper, pp. 11–12](../../../../../paper/executable_observer_construction.pdf#page=11) · [Theorem and proof](../../../../../paper/executable_observer_construction.tex#L710)
+
 Begin at a common committed opening with the same door hands, neighbours and boundary. The reference and joint trials clear completely to one permanent resident at each working site. Fix the eventual background funding by site, and add one spendable unit to the joint trial. The order in each local book (including a delayed grant’s admission) and each ticket's issue before intake constrain the causal cuts. A cut is any prefix containing the causes of every included event.
 
 1. At a station let B be the total baseline spendable funds admitted or initially held, and R its total baseline working receipts. Its final issue quota is Q = B + R. Its first Q debits use the same cyclic sequence of doors in either trial. The joint clearing includes every baseline quota, by the finite stack-count proof given with the bounded flight. The identities of those tickets can be matched across trials even when their receipt order, payloads and funding sources change. [Count monotonicity and delayed grants](FLIGHT.md#why-the-cut-argument-extends-to-delayed-grants)

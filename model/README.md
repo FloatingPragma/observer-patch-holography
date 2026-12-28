@@ -4,7 +4,7 @@
 
 The model runs a sphere of observers. Each observer has an icosahedral cell with twelve ports and three neighbours on the sphere. The [carrier](executable_model/README.md) fixes which comparisons are possible. The smallest complete sphere has 20 cells.
 
-**The repair law is exchangeable.** It specifies how neighbours compare, repair a disagreement, update memory and write a record. The papers use level-indexed repair as the repair law: a cell with more than one unit pays one to the neighbour its hand shows and hands over its records. Its settled spheres are [public with their data](https://floatingpragma.ai/experiments/), and the [executable-model paper](../paper/executable_observer_construction.pdf) states the rule, its proofs and its supplied pieces. The runnable package here is the [earlier reference law](candidate_laws/janus/README.md), kept for replay: one neighbour asks for a direction, the other checks its previous direction and the request against one private reference direction and reports both signs, and the request is confirmed or reversed. Every home answers each neighbour once, seals its records and passes on every seal until every home holds every seal. A proposed physical description must predict measurements in those records.
+**Level-indexed repair is the official OPH reference law.** A cell with more than one unit pays one to the neighbour its hand shows and hands over its records. The payer and receiver can identify the same payment in their own books. A proposed physical description must predict measurements they can compare. [Runnable law](candidate_laws/level_indexed_repair/README.md) · [OpenWave scorecard](candidate_laws/level_indexed_repair/SCORECARD.md#openwave-standing) · [Settled spheres and data](https://floatingpragma.ai/experiments/) · [Proofs and supplied premises](../paper/executable_observer_construction.pdf)
 
 **The [common scorecard](candidate_laws/SCORECARD.md) requires one law to derive quantum measurement, gauge symmetry, quantum fields on a relativistic 3+1D geometry and Einstein gravity.** On the repair law the odds of a click enter through a supplied ensemble, and the twelve-port response is an installed instrument. To establish the probability rule and the update, derive them from the delivered repair records on a settled sphere. Use those same records to establish the premises of the field, geometry and gravity theorems on that law. [Executable-model paper](../paper/executable_observer_construction.pdf)
 
@@ -12,14 +12,16 @@ The model runs a sphere of observers. Each observer has an icosahedral cell with
 
 ## Run it
 
-From the repository root, install the Python requirements and settle the stored runs of the repair law again on spheres of 20 and 80 cells.
+From the repository root, with Python 3.10 or later and a C11 compiler, settle the smallest complete sphere under level-indexed repair and read Ada’s journal.
 
 ```sh
 python -m pip install -r requirements.txt
-python -m model
+python -m model.candidate_laws.level_indexed_repair --level 0 --placement 12 --journal Ada
 ```
 
-The [runner](executable_model/reference.py) settles each sphere again under three orders of ready work and compares every book, clock and received seal with the records. Use `python -m model carrier` to check the wiring.
+Run the same command with `--journal Bea` to compare the other observer’s entries. Use `python -m model carrier` to check the wiring.
+
+The earlier Janus reference remains available through `python -m model`. Its runner settles the stored 20- and 80-home spheres under three orders of ready work and compares every book, clock and received seal. [Janus](candidate_laws/janus/README.md) · [Replay implementation](executable_model/reference.py)
 
 ## Try a different law
 

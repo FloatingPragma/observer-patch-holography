@@ -111,3 +111,26 @@ def test_no_substitution_between_requirements(key):
     assessment[key] = ["Closed", "No evidence."]
     with pytest.raises(ValueError, match="link"):
         sc.section(assessment)
+
+
+def test_reference_law_reviews_openwave_with_oph_premises_open(monkeypatch, tmp_path):
+    assessment = {"OW-04": ("Solved", "[Native run](records.md)")}
+    card = sc.section(assessment, reference_law=True)
+    assert card.count(" | Solved | ") == 1
+    assert card.count(" | Open | ") == len(sc.OPH) + len(sc.OPENWAVE) - 1
+    assert sc.refreshed_card(card, reference_law=True) == card
+    old = sc.template("Earlier reference law")
+    migrated = sc.refreshed_card(old, reference_law=True)
+    assert migrated == sc.template("Earlier reference law", reference_law=True)
+    assert " | Deferred | " not in migrated
+    with pytest.raises(ValueError, match="premature"):
+        sc.section(assessment)
+    with pytest.raises(ValueError, match="evidence link"):
+        sc.section({"OW-04": ("Solved", "")}, reference_law=True)
+    (tmp_path / "REQUIREMENTS.md").write_bytes((sc.LAWS / "REQUIREMENTS.md").read_bytes())
+    (tmp_path / sc.REFERENCE_LAW).mkdir()
+    monkeypatch.setattr(sc, "LAWS", tmp_path)
+    monkeypatch.setattr(sys, "argv", ["scorecard", "--new", sc.REFERENCE_LAW])
+    sc.main()
+    new = (tmp_path / sc.REFERENCE_LAW / "SCORECARD.md").read_text()
+    sc.check_card(new, reference_law=True)

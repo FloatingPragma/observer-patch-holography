@@ -1,0 +1,414 @@
+{
+  "books": {
+    "books-0-1499.json.gz": {
+      "location": {
+        "remoteEdges": 37,
+        "constantEdges": 20,
+        "oneTicketEdges": 17,
+        "twoSwitchFaces": 888,
+        "twoLocallyResponsiveSwitches": 7,
+        "affineAmongTwoResponsive": 0,
+        "momentsAgreeButPointwiseFails": [],
+        "remoteClocksWithMultipleAdditiveContributions": 0,
+        "equalMagnitudeAmongThese": 0,
+        "additiveClocks": []
+      },
+      "present": {
+        "remoteEdges": 37,
+        "constantEdges": 18,
+        "oneTicketEdges": 19,
+        "twoSwitchFaces": 888,
+        "twoLocallyResponsiveSwitches": 75,
+        "affineAmongTwoResponsive": 0,
+        "momentsAgreeButPointwiseFails": [],
+        "remoteClocksWithMultipleAdditiveContributions": 0,
+        "equalMagnitudeAmongThese": 0,
+        "additiveClocks": []
+      }
+    },
+    "books-0-1500.json.gz": {
+      "location": {
+        "remoteEdges": 37,
+        "constantEdges": 31,
+        "oneTicketEdges": 6,
+        "twoSwitchFaces": 888,
+        "twoLocallyResponsiveSwitches": 18,
+        "affineAmongTwoResponsive": 0,
+        "momentsAgreeButPointwiseFails": [],
+        "remoteClocksWithMultipleAdditiveContributions": 0,
+        "equalMagnitudeAmongThese": 0,
+        "additiveClocks": []
+      },
+      "present": {
+        "remoteEdges": 37,
+        "constantEdges": 29,
+        "oneTicketEdges": 8,
+        "twoSwitchFaces": 888,
+        "twoLocallyResponsiveSwitches": 24,
+        "affineAmongTwoResponsive": 0,
+        "momentsAgreeButPointwiseFails": [],
+        "remoteClocksWithMultipleAdditiveContributions": 0,
+        "equalMagnitudeAmongThese": 0,
+        "additiveClocks": []
+      }
+    },
+    "books-3-1499.json.gz": {
+      "location": {
+        "remoteEdges": 3790,
+        "constantEdges": 3756,
+        "oneTicketEdges": 34,
+        "twoSwitchFaces": 90960,
+        "twoLocallyResponsiveSwitches": 52,
+        "affineAmongTwoResponsive": 0,
+        "momentsAgreeButPointwiseFails": [],
+        "remoteClocksWithMultipleAdditiveContributions": 1,
+        "equalMagnitudeAmongThese": 1,
+        "additiveClocks": [
+          {
+            "home": 134,
+            "slopes": [
+              1,
+              0,
+              -1,
+              0
+            ],
+            "readings": [
+              4,
+              5,
+              4,
+              5,
+              3,
+              4,
+              3,
+              4,
+              4,
+              5,
+              4,
+              5,
+              3,
+              4,
+              3,
+              4
+            ],
+            "sameVariance": true,
+            "variance": "1/2"
+          }
+        ]
+      },
+      "present": {
+        "remoteEdges": 3790,
+        "constantEdges": 3647,
+        "oneTicketEdges": 143,
+        "twoSwitchFaces": 90960,
+        "twoLocallyResponsiveSwitches": 239,
+        "affineAmongTwoResponsive": 0,
+        "momentsAgreeButPointwiseFails": [],
+        "remoteClocksWithMultipleAdditiveContributions": 0,
+        "equalMagnitudeAmongThese": 0,
+        "additiveClocks": []
+      }
+    },
+    "books-3-1500.json.gz": {
+      "location": {
+        "remoteEdges": 3790,
+        "constantEdges": 3789,
+        "oneTicketEdges": 1,
+        "twoSwitchFaces": 90960,
+        "twoLocallyResponsiveSwitches": 0,
+        "affineAmongTwoResponsive": 0,
+        "momentsAgreeButPointwiseFails": [],
+        "remoteClocksWithMultipleAdditiveContributions": 0,
+        "equalMagnitudeAmongThese": 0,
+        "additiveClocks": []
+      },
+      "present": {
+        "remoteEdges": 3790,
+        "constantEdges": 3618,
+        "oneTicketEdges": 172,
+        "twoSwitchFaces": 90960,
+        "twoLocallyResponsiveSwitches": 1560,
+        "affineAmongTwoResponsive": 0,
+        "momentsAgreeButPointwiseFails": [],
+        "remoteClocksWithMultipleAdditiveContributions": 0,
+        "equalMagnitudeAmongThese": 0,
+        "additiveClocks": []
+      }
+    },
+    "books-202-1499.json.gz": {
+      "location": {
+        "remoteEdges": 9406,
+        "constantEdges": 9393,
+        "oneTicketEdges": 13,
+        "twoSwitchFaces": 225744,
+        "twoLocallyResponsiveSwitches": 0,
+        "affineAmongTwoResponsive": 0,
+        "momentsAgreeButPointwiseFails": [],
+        "remoteClocksWithMultipleAdditiveContributions": 5,
+        "equalMagnitudeAmongThese": 2,
+        "additiveClocks": [
+          {
+            "home": 17,
+            "slopes": [
+              0,
+              -3,
+              -3,
+              -1
+            ],
+            "readings": [
+              7,
+              7,
+              4,
+              4,
+              4,
+              4,
+              1,
+              1,
+              6,
+              6,
+              3,
+              3,
+              3,
+              3,
+              0,
+              0
+            ],
+            "sameVariance": false,
+            "variance": "19/4"
+          },
+          {
+            "home": 32,
+            "slopes": [
+              0,
+              -3,
+              -3,
+              0
+            ],
+            "readings": [
+              6,
+              6,
+              3,
+              3,
+              3,
+              3,
+              0,
+              0,
+              6,
+              6,
+              3,
+              3,
+              3,
+              3,
+              0,
+              0
+            ],
+            "sameVariance": true,
+            "variance": "9/2"
+          },
+          {
+            "home": 34,
+            "slopes": [
+              0,
+              -3,
+              -3,
+              0
+            ],
+            "readings": [
+              6,
+              6,
+              3,
+              3,
+              3,
+              3,
+              0,
+              0,
+              6,
+              6,
+              3,
+              3,
+              3,
+              3,
+              0,
+              0
+            ],
+            "sameVariance": true,
+            "variance": "9/2"
+          },
+          {
+            "home": 53,
+            "slopes": [
+              0,
+              -3,
+              -2,
+              0
+            ],
+            "readings": [
+              5,
+              5,
+              2,
+              2,
+              3,
+              3,
+              0,
+              0,
+              5,
+              5,
+              2,
+              2,
+              3,
+              3,
+              0,
+              0
+            ],
+            "sameVariance": false,
+            "variance": "13/4"
+          },
+          {
+            "home": 55,
+            "slopes": [
+              0,
+              -3,
+              -1,
+              0
+            ],
+            "readings": [
+              4,
+              4,
+              1,
+              1,
+              3,
+              3,
+              0,
+              0,
+              4,
+              4,
+              1,
+              1,
+              3,
+              3,
+              0,
+              0
+            ],
+            "sameVariance": false,
+            "variance": "5/2"
+          }
+        ]
+      },
+      "present": {
+        "remoteEdges": 9406,
+        "constantEdges": 9279,
+        "oneTicketEdges": 127,
+        "twoSwitchFaces": 225744,
+        "twoLocallyResponsiveSwitches": 408,
+        "affineAmongTwoResponsive": 0,
+        "momentsAgreeButPointwiseFails": [
+          {
+            "edge": [
+              60,
+              89
+            ],
+            "values": [
+              0,
+              0,
+              -1,
+              -1,
+              0,
+              0,
+              -1,
+              -1,
+              0,
+              0,
+              -1,
+              -1,
+              -1,
+              -1,
+              0,
+              0
+            ],
+            "slopes": [
+              0,
+              -1,
+              0,
+              0
+            ],
+            "variance": "1/4"
+          }
+        ],
+        "remoteClocksWithMultipleAdditiveContributions": 0,
+        "equalMagnitudeAmongThese": 0,
+        "additiveClocks": []
+      }
+    },
+    "books-202-1500.json.gz": {
+      "location": {
+        "remoteEdges": 9406,
+        "constantEdges": 9371,
+        "oneTicketEdges": 35,
+        "twoSwitchFaces": 225744,
+        "twoLocallyResponsiveSwitches": 140,
+        "affineAmongTwoResponsive": 0,
+        "momentsAgreeButPointwiseFails": [],
+        "remoteClocksWithMultipleAdditiveContributions": 0,
+        "equalMagnitudeAmongThese": 0,
+        "additiveClocks": []
+      },
+      "present": {
+        "remoteEdges": 9406,
+        "constantEdges": 9095,
+        "oneTicketEdges": 311,
+        "twoSwitchFaces": 225744,
+        "twoLocallyResponsiveSwitches": 1312,
+        "affineAmongTwoResponsive": 0,
+        "momentsAgreeButPointwiseFails": [],
+        "remoteClocksWithMultipleAdditiveContributions": 0,
+        "equalMagnitudeAmongThese": 0,
+        "additiveClocks": []
+      }
+    }
+  },
+  "receiptClockTransfer": {
+    "0/location": {
+      "sameMultiSourceClockSlopes": 0,
+      "firstByAddress": null
+    },
+    "0/present": {
+      "sameMultiSourceClockSlopes": 0,
+      "firstByAddress": null
+    },
+    "3/location": {
+      "sameMultiSourceClockSlopes": 0,
+      "firstByAddress": {
+        "home": 134,
+        "main": [
+          1,
+          0,
+          -1,
+          0
+        ],
+        "held": null,
+        "transferred": false
+      }
+    },
+    "3/present": {
+      "sameMultiSourceClockSlopes": 0,
+      "firstByAddress": null
+    },
+    "202/location": {
+      "sameMultiSourceClockSlopes": 0,
+      "firstByAddress": {
+        "home": 17,
+        "main": [
+          0,
+          -3,
+          -3,
+          -1
+        ],
+        "held": null,
+        "transferred": false
+      }
+    },
+    "202/present": {
+      "sameMultiSourceClockSlopes": 0,
+      "firstByAddress": null
+    }
+  }
+}

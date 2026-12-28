@@ -14,7 +14,7 @@ python3 -m model.candidate_laws.level_indexed_repair --level 0 --placement 12 --
 python3 -m model.candidate_laws.level_indexed_repair --level 0 --placement 12 --journal Bea
 ```
 
-The last two commands give the observers' separate books for the same opening. Bea’s fifth entry and Ada’s sixth identify one payment. Ada’s seventh and Bea’s seventh identify the return. Match the shared contact identifier before comparing either observer’s local time. [Recorded entries](experiments/receipt_memory/neighbours.json)
+The last two commands give the observers’ separate books for the same opening, each numbered from version 0. Bea records a payment at version 5 and Ada receives it at version 6. Both record the return at version 7. Match the shared contact identifier before comparing their local clock readings. [Recorded entries](experiments/receipt_memory/neighbours.json)
 
 The CLI prepares whole spheres at levels 0–5. `--level 202` settles the included 3,226-home patch with its stated absorbing boundary. `--help` lists changes to funding, initial directions and receiving priority, the two-shot laboratory, and checkpoint and resume options.
 

@@ -1,4 +1,4 @@
-"""Build and verify the four source-displacement cards directly from the outlet books."""
+"""Build and verify the source-displacement cards directly from the outlet books."""
 
 import argparse
 import json
@@ -8,6 +8,9 @@ import sys
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from check import score
+
+sys.path.insert(0, str(HERE / "calibration"))
+from analyze import report
 
 
 def card(label, substrate, observer, clock, reading, pairs):
@@ -89,6 +92,57 @@ def deck():
             ],
         ),
     ]
+    all_donors = report()
+    witness = next(
+        r["endpoints"]
+        for r in all_donors["rows"]
+        if r["seed"] == 1879 and r["donor"] == 0
+    )
+    special = [0, 0, 0, 1, 0, 0]
+    checked = [f for f in all_donors["heldForecasts"] if f["scores"] == special]
+    frames.append(
+        card(
+            "Test the surviving calibration",
+            "Across all 38 donors on the first opening, only outlet 35 could have a different score. Test that meter on the held opening.",
+            "Outlets 32 and 35, held donor 0",
+            stamps([witness["pL"], witness["pR"]]),
+            "The meter correctly predicted that donor 0’s added ticket would move into 35. Six other donors contradicted the frozen forecasts.",
+            [
+                (
+                    "Held added outlets",
+                    f"{witness['pL']['site']} → {witness['pR']['site']}",
+                ),
+                (
+                    "Held forecasts that passed",
+                    f"{sum(f['passes'] for f in checked)}/{len(checked)}",
+                ),
+                ("Donors in each opening", 38),
+            ],
+        )
+    )
+    witness = next(
+        r["endpoints"]
+        for r in all_donors["rows"]
+        if r["seed"] == 1879 and r["donor"] == 36
+    )
+    assert witness["mL"] == witness["mR"]
+    frames.append(
+        card(
+            "Read the comparison that joins all six outlets",
+            "With donor 36 the same ticket is missing in both backgrounds. The added ticket moves from 35 to 34.",
+            "Outlets 36, 35 and 34",
+            stamps([witness["mL"], witness["pL"], witness["pR"]]),
+            "A zero shift of the missing ticket requires 35 and 34 to score equally. Four earlier comparisons now force all six scores equal, even with a separate positive gain for every donor.",
+            [
+                (
+                    "Equalities connecting the outlets",
+                    len(all_donors["combined"]["minimumForest"]),
+                ),
+                ("Rank among six scores", all_donors["combined"]["rank"]),
+                ("Remaining measurable displacement", "Zero"),
+            ],
+        )
+    )
     return dict(
         id="signed-source",
         title="Do extra and missing grants turn equally far?",
@@ -110,4 +164,6 @@ if __name__ == "__main__":
     if args.record:
         p.write_text(raw)
     assert raw == p.read_text()
-    print("Checked four signed-source cards against twelve native exposures.")
+    print(
+        "Checked six signed-source cards against the donor-8 and all-donor native records."
+    )

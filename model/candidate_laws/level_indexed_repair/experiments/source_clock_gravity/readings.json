@@ -1,0 +1,1442 @@
+{
+  "original": {
+    "activeWorkingHomes": 6426,
+    "comparisons": {
+      "0/even": {
+        "firstChangedHome": 18,
+        "outsideDifferent": 1,
+        "receiver18FirstDifference": {
+          "centreOpcode": 3,
+          "creditBefore": 1921,
+          "localSuffixEntry": 3,
+          "shellOpcode": 4
+        },
+        "witness": {
+          "firstDifference": {
+            "centreOpcode": 3,
+            "creditBefore": 1921,
+            "localSuffixEntry": 3,
+            "shellOpcode": 4
+          },
+          "home": 18,
+          "incomingPriority": [
+            35,
+            9,
+            7
+          ],
+          "neighbors": [
+            7,
+            35,
+            9
+          ],
+          "openingCredit": 1920
+        }
+      },
+      "0/first": {
+        "firstChangedHome": null,
+        "outsideDifferent": 0,
+        "receiver18FirstDifference": null,
+        "witness": null
+      },
+      "0/odd": {
+        "firstChangedHome": 18,
+        "outsideDifferent": 1,
+        "receiver18FirstDifference": {
+          "centreOpcode": 4,
+          "creditBefore": 1921,
+          "localSuffixEntry": 3,
+          "shellOpcode": 3
+        },
+        "witness": {
+          "firstDifference": {
+            "centreOpcode": 4,
+            "creditBefore": 1921,
+            "localSuffixEntry": 3,
+            "shellOpcode": 3
+          },
+          "home": 18,
+          "incomingPriority": [
+            35,
+            9,
+            7
+          ],
+          "neighbors": [
+            7,
+            35,
+            9
+          ],
+          "openingCredit": 1920
+        }
+      },
+      "0/remote-first": {
+        "firstChangedHome": null,
+        "outsideDifferent": 0,
+        "receiver18FirstDifference": null,
+        "witness": null
+      },
+      "1/even": {
+        "firstChangedHome": 18,
+        "outsideDifferent": 1,
+        "receiver18FirstDifference": {
+          "centreOpcode": 3,
+          "creditBefore": 1921,
+          "localSuffixEntry": 3,
+          "shellOpcode": 4
+        },
+        "witness": {
+          "firstDifference": {
+            "centreOpcode": 3,
+            "creditBefore": 1921,
+            "localSuffixEntry": 3,
+            "shellOpcode": 4
+          },
+          "home": 18,
+          "incomingPriority": [
+            35,
+            9,
+            7
+          ],
+          "neighbors": [
+            7,
+            35,
+            9
+          ],
+          "openingCredit": 1920
+        }
+      },
+      "1/first": {
+        "firstChangedHome": null,
+        "outsideDifferent": 0,
+        "receiver18FirstDifference": null,
+        "witness": null
+      },
+      "1/odd": {
+        "firstChangedHome": 18,
+        "outsideDifferent": 1,
+        "receiver18FirstDifference": {
+          "centreOpcode": 4,
+          "creditBefore": 1921,
+          "localSuffixEntry": 3,
+          "shellOpcode": 3
+        },
+        "witness": {
+          "firstDifference": {
+            "centreOpcode": 4,
+            "creditBefore": 1921,
+            "localSuffixEntry": 3,
+            "shellOpcode": 3
+          },
+          "home": 18,
+          "incomingPriority": [
+            35,
+            9,
+            7
+          ],
+          "neighbors": [
+            7,
+            35,
+            9
+          ],
+          "openingCredit": 1920
+        }
+      },
+      "1/remote-first": {
+        "firstChangedHome": null,
+        "outsideDifferent": 0,
+        "receiver18FirstDifference": null,
+        "witness": null
+      }
+    },
+    "firstServiceDeltaAtFixedOtherSource": {
+      "credit": {
+        "1": 1,
+        "9": 1,
+        "11": 1
+      },
+      "debit": {
+        "2": 3
+      },
+      "sent": {
+        "2": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "measurements": {
+      "00/even": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1927,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "16731863c621e025d543258e25d9e34fe9aa96c69d24135cd30b4ec644ffb3b7",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          5,
+          1,
+          4,
+          2,
+          3,
+          0,
+          5,
+          1,
+          3,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1898
+        ],
+        "release": {
+          "creditAtRelease": 1928,
+          "observedCredit": 1928,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 4
+      },
+      "00/first": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1927,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "16731863c621e025d543258e25d9e34fe9aa96c69d24135cd30b4ec644ffb3b7",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          5,
+          1,
+          4,
+          2,
+          3,
+          0,
+          5,
+          1,
+          3,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1898
+        ],
+        "release": {
+          "creditAtRelease": 1928,
+          "observedCredit": 1928,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 4
+      },
+      "00/odd": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1927,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "975ae1f943d1ea4958822a735126e8a589b3ae599e4e041030d63b9e4742563d",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          5,
+          1,
+          3,
+          2,
+          4,
+          0,
+          5,
+          1,
+          3,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1898
+        ],
+        "release": {
+          "creditAtRelease": 1930,
+          "observedCredit": 1929,
+          "sinceCut": 2
+        },
+        "rootsOwnFirstOpcode": 4
+      },
+      "00/remote-first": {
+        "emitter": 48,
+        "emitterCreditAtCut": 1799,
+        "emitterOpeningCredit": 1799,
+        "outsideBooksSHA256": "afe7872da9de252970cbdf1d6f8d6bbe71c2cd8f77bfc287ca8f5b5dda864130",
+        "outsideEntries": 7254,
+        "receiver18Opcodes": [
+          5,
+          1,
+          3,
+          2,
+          4,
+          0,
+          5,
+          1,
+          3,
+          2,
+          4,
+          0,
+          5,
+          1,
+          3,
+          2
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1928,
+        "receiver18TerminalReporterMarks": [
+          1922,
+          1901
+        ],
+        "release": {
+          "creditAtRelease": 1800,
+          "observedCredit": 1800,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 4
+      },
+      "01/even": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1928,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "975ae1f943d1ea4958822a735126e8a589b3ae599e4e041030d63b9e4742563d",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          5,
+          1,
+          3,
+          2,
+          4,
+          0,
+          5,
+          1,
+          3,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1898
+        ],
+        "release": {
+          "creditAtRelease": 1931,
+          "observedCredit": 1930,
+          "sinceCut": 2
+        },
+        "rootsOwnFirstOpcode": 1
+      },
+      "01/first": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1928,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "16731863c621e025d543258e25d9e34fe9aa96c69d24135cd30b4ec644ffb3b7",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          5,
+          1,
+          4,
+          2,
+          3,
+          0,
+          5,
+          1,
+          3,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1898
+        ],
+        "release": {
+          "creditAtRelease": 1929,
+          "observedCredit": 1929,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 1
+      },
+      "01/odd": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1928,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "16731863c621e025d543258e25d9e34fe9aa96c69d24135cd30b4ec644ffb3b7",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          5,
+          1,
+          4,
+          2,
+          3,
+          0,
+          5,
+          1,
+          3,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1898
+        ],
+        "release": {
+          "creditAtRelease": 1929,
+          "observedCredit": 1929,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 1
+      },
+      "01/remote-first": {
+        "emitter": 48,
+        "emitterCreditAtCut": 1799,
+        "emitterOpeningCredit": 1799,
+        "outsideBooksSHA256": "afe7872da9de252970cbdf1d6f8d6bbe71c2cd8f77bfc287ca8f5b5dda864130",
+        "outsideEntries": 7254,
+        "receiver18Opcodes": [
+          5,
+          1,
+          3,
+          2,
+          4,
+          0,
+          5,
+          1,
+          3,
+          2,
+          4,
+          0,
+          5,
+          1,
+          3,
+          2
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1928,
+        "receiver18TerminalReporterMarks": [
+          1922,
+          1901
+        ],
+        "release": {
+          "creditAtRelease": 1800,
+          "observedCredit": 1800,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 1
+      },
+      "10/even": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1927,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "16731863c621e025d543258e25d9e34fe9aa96c69d24135cd30b4ec644ffb3b7",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          5,
+          1,
+          4,
+          2,
+          3,
+          0,
+          5,
+          1,
+          3,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1899
+        ],
+        "release": {
+          "creditAtRelease": 1928,
+          "observedCredit": 1928,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 4
+      },
+      "10/first": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1927,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "16731863c621e025d543258e25d9e34fe9aa96c69d24135cd30b4ec644ffb3b7",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          5,
+          1,
+          4,
+          2,
+          3,
+          0,
+          5,
+          1,
+          3,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1899
+        ],
+        "release": {
+          "creditAtRelease": 1928,
+          "observedCredit": 1928,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 4
+      },
+      "10/odd": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1927,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "975ae1f943d1ea4958822a735126e8a589b3ae599e4e041030d63b9e4742563d",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          5,
+          1,
+          3,
+          2,
+          4,
+          0,
+          5,
+          1,
+          3,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1899
+        ],
+        "release": {
+          "creditAtRelease": 1930,
+          "observedCredit": 1929,
+          "sinceCut": 2
+        },
+        "rootsOwnFirstOpcode": 4
+      },
+      "10/remote-first": {
+        "emitter": 48,
+        "emitterCreditAtCut": 1799,
+        "emitterOpeningCredit": 1799,
+        "outsideBooksSHA256": "afe7872da9de252970cbdf1d6f8d6bbe71c2cd8f77bfc287ca8f5b5dda864130",
+        "outsideEntries": 7254,
+        "receiver18Opcodes": [
+          5,
+          1,
+          3,
+          2,
+          4,
+          0,
+          5,
+          1,
+          3,
+          2,
+          4,
+          0,
+          5,
+          1,
+          3,
+          2
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1928,
+        "receiver18TerminalReporterMarks": [
+          1922,
+          1902
+        ],
+        "release": {
+          "creditAtRelease": 1800,
+          "observedCredit": 1800,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 4
+      },
+      "11/even": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1928,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "975ae1f943d1ea4958822a735126e8a589b3ae599e4e041030d63b9e4742563d",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          5,
+          1,
+          3,
+          2,
+          4,
+          0,
+          5,
+          1,
+          3,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1899
+        ],
+        "release": {
+          "creditAtRelease": 1931,
+          "observedCredit": 1930,
+          "sinceCut": 2
+        },
+        "rootsOwnFirstOpcode": 1
+      },
+      "11/first": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1928,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "16731863c621e025d543258e25d9e34fe9aa96c69d24135cd30b4ec644ffb3b7",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          5,
+          1,
+          4,
+          2,
+          3,
+          0,
+          5,
+          1,
+          3,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1899
+        ],
+        "release": {
+          "creditAtRelease": 1929,
+          "observedCredit": 1929,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 1
+      },
+      "11/odd": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1928,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "16731863c621e025d543258e25d9e34fe9aa96c69d24135cd30b4ec644ffb3b7",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          5,
+          1,
+          4,
+          2,
+          3,
+          0,
+          5,
+          1,
+          3,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1899
+        ],
+        "release": {
+          "creditAtRelease": 1929,
+          "observedCredit": 1929,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 1
+      },
+      "11/remote-first": {
+        "emitter": 48,
+        "emitterCreditAtCut": 1799,
+        "emitterOpeningCredit": 1799,
+        "outsideBooksSHA256": "afe7872da9de252970cbdf1d6f8d6bbe71c2cd8f77bfc287ca8f5b5dda864130",
+        "outsideEntries": 7254,
+        "receiver18Opcodes": [
+          5,
+          1,
+          3,
+          2,
+          4,
+          0,
+          5,
+          1,
+          3,
+          2,
+          4,
+          0,
+          5,
+          1,
+          3,
+          2
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1928,
+        "receiver18TerminalReporterMarks": [
+          1922,
+          1902
+        ],
+        "release": {
+          "creditAtRelease": 1800,
+          "observedCredit": 1800,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 1
+      }
+    },
+    "outsideHomes": 6418,
+    "priorityReversed": true,
+    "root": "5f02abd718e2ad8aecf4ffdb4e58e5a4ad38babc0087d705f0b276964a893c23",
+    "shell": [
+      1,
+      9,
+      11
+    ]
+  },
+  "receiverOrderControl": {
+    "activeWorkingHomes": 6426,
+    "comparisons": {
+      "0/even": {
+        "firstChangedHome": 18,
+        "outsideDifferent": 1,
+        "receiver18FirstDifference": {
+          "centreOpcode": 5,
+          "creditBefore": 1921,
+          "localSuffixEntry": 3,
+          "shellOpcode": 4
+        },
+        "witness": {
+          "firstDifference": {
+            "centreOpcode": 5,
+            "creditBefore": 1921,
+            "localSuffixEntry": 3,
+            "shellOpcode": 4
+          },
+          "home": 18,
+          "incomingPriority": [
+            7,
+            9,
+            35
+          ],
+          "neighbors": [
+            7,
+            35,
+            9
+          ],
+          "openingCredit": 1920
+        }
+      },
+      "0/first": {
+        "firstChangedHome": null,
+        "outsideDifferent": 0,
+        "receiver18FirstDifference": null,
+        "witness": null
+      },
+      "0/odd": {
+        "firstChangedHome": 18,
+        "outsideDifferent": 1,
+        "receiver18FirstDifference": {
+          "centreOpcode": 4,
+          "creditBefore": 1921,
+          "localSuffixEntry": 3,
+          "shellOpcode": 5
+        },
+        "witness": {
+          "firstDifference": {
+            "centreOpcode": 4,
+            "creditBefore": 1921,
+            "localSuffixEntry": 3,
+            "shellOpcode": 5
+          },
+          "home": 18,
+          "incomingPriority": [
+            7,
+            9,
+            35
+          ],
+          "neighbors": [
+            7,
+            35,
+            9
+          ],
+          "openingCredit": 1920
+        }
+      },
+      "0/remote-first": {
+        "firstChangedHome": null,
+        "outsideDifferent": 0,
+        "receiver18FirstDifference": null,
+        "witness": null
+      },
+      "1/even": {
+        "firstChangedHome": 18,
+        "outsideDifferent": 1,
+        "receiver18FirstDifference": {
+          "centreOpcode": 5,
+          "creditBefore": 1921,
+          "localSuffixEntry": 3,
+          "shellOpcode": 4
+        },
+        "witness": {
+          "firstDifference": {
+            "centreOpcode": 5,
+            "creditBefore": 1921,
+            "localSuffixEntry": 3,
+            "shellOpcode": 4
+          },
+          "home": 18,
+          "incomingPriority": [
+            7,
+            9,
+            35
+          ],
+          "neighbors": [
+            7,
+            35,
+            9
+          ],
+          "openingCredit": 1920
+        }
+      },
+      "1/first": {
+        "firstChangedHome": null,
+        "outsideDifferent": 0,
+        "receiver18FirstDifference": null,
+        "witness": null
+      },
+      "1/odd": {
+        "firstChangedHome": 18,
+        "outsideDifferent": 1,
+        "receiver18FirstDifference": {
+          "centreOpcode": 4,
+          "creditBefore": 1921,
+          "localSuffixEntry": 3,
+          "shellOpcode": 5
+        },
+        "witness": {
+          "firstDifference": {
+            "centreOpcode": 4,
+            "creditBefore": 1921,
+            "localSuffixEntry": 3,
+            "shellOpcode": 5
+          },
+          "home": 18,
+          "incomingPriority": [
+            7,
+            9,
+            35
+          ],
+          "neighbors": [
+            7,
+            35,
+            9
+          ],
+          "openingCredit": 1920
+        }
+      },
+      "1/remote-first": {
+        "firstChangedHome": null,
+        "outsideDifferent": 0,
+        "receiver18FirstDifference": null,
+        "witness": null
+      }
+    },
+    "firstServiceDeltaAtFixedOtherSource": {
+      "credit": {
+        "1": 1,
+        "9": 1,
+        "11": 1
+      },
+      "debit": {
+        "2": 3
+      },
+      "sent": {
+        "2": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "measurements": {
+      "00/even": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1927,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "5af68581b43162eb1083cdb087d061587d964cbcc1749be9a12db1c3344eebf8",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          3,
+          1,
+          4,
+          2,
+          5,
+          0,
+          3,
+          1,
+          5,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1898
+        ],
+        "release": {
+          "creditAtRelease": 1928,
+          "observedCredit": 1928,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 3
+      },
+      "00/first": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1927,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "5af68581b43162eb1083cdb087d061587d964cbcc1749be9a12db1c3344eebf8",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          3,
+          1,
+          4,
+          2,
+          5,
+          0,
+          3,
+          1,
+          5,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1898
+        ],
+        "release": {
+          "creditAtRelease": 1928,
+          "observedCredit": 1928,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 3
+      },
+      "00/odd": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1927,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "2adc895ecf8ad751e63769fe311b32574179553c60d54c842dbf6b5396320226",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          3,
+          1,
+          5,
+          2,
+          4,
+          0,
+          3,
+          1,
+          5,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1898
+        ],
+        "release": {
+          "creditAtRelease": 1930,
+          "observedCredit": 1929,
+          "sinceCut": 2
+        },
+        "rootsOwnFirstOpcode": 3
+      },
+      "00/remote-first": {
+        "emitter": 48,
+        "emitterCreditAtCut": 1799,
+        "emitterOpeningCredit": 1799,
+        "outsideBooksSHA256": "33f3df6a35f91ae3798db651cf31b44ceb08a4acfa23dc3d287783f7df043e4e",
+        "outsideEntries": 7254,
+        "receiver18Opcodes": [
+          3,
+          1,
+          5,
+          2,
+          4,
+          0,
+          3,
+          1,
+          5,
+          2,
+          4,
+          0,
+          3,
+          1,
+          5,
+          2
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1928,
+        "receiver18TerminalReporterMarks": [
+          1922,
+          1901
+        ],
+        "release": {
+          "creditAtRelease": 1800,
+          "observedCredit": 1800,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 3
+      },
+      "01/even": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1928,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "2adc895ecf8ad751e63769fe311b32574179553c60d54c842dbf6b5396320226",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          3,
+          1,
+          5,
+          2,
+          4,
+          0,
+          3,
+          1,
+          5,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1898
+        ],
+        "release": {
+          "creditAtRelease": 1931,
+          "observedCredit": 1930,
+          "sinceCut": 2
+        },
+        "rootsOwnFirstOpcode": 1
+      },
+      "01/first": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1928,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "5af68581b43162eb1083cdb087d061587d964cbcc1749be9a12db1c3344eebf8",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          3,
+          1,
+          4,
+          2,
+          5,
+          0,
+          3,
+          1,
+          5,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1898
+        ],
+        "release": {
+          "creditAtRelease": 1929,
+          "observedCredit": 1929,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 1
+      },
+      "01/odd": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1928,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "5af68581b43162eb1083cdb087d061587d964cbcc1749be9a12db1c3344eebf8",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          3,
+          1,
+          4,
+          2,
+          5,
+          0,
+          3,
+          1,
+          5,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1898
+        ],
+        "release": {
+          "creditAtRelease": 1929,
+          "observedCredit": 1929,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 1
+      },
+      "01/remote-first": {
+        "emitter": 48,
+        "emitterCreditAtCut": 1799,
+        "emitterOpeningCredit": 1799,
+        "outsideBooksSHA256": "33f3df6a35f91ae3798db651cf31b44ceb08a4acfa23dc3d287783f7df043e4e",
+        "outsideEntries": 7254,
+        "receiver18Opcodes": [
+          3,
+          1,
+          5,
+          2,
+          4,
+          0,
+          3,
+          1,
+          5,
+          2,
+          4,
+          0,
+          3,
+          1,
+          5,
+          2
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1928,
+        "receiver18TerminalReporterMarks": [
+          1922,
+          1901
+        ],
+        "release": {
+          "creditAtRelease": 1800,
+          "observedCredit": 1800,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 1
+      },
+      "10/even": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1927,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "5af68581b43162eb1083cdb087d061587d964cbcc1749be9a12db1c3344eebf8",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          3,
+          1,
+          4,
+          2,
+          5,
+          0,
+          3,
+          1,
+          5,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1899
+        ],
+        "release": {
+          "creditAtRelease": 1928,
+          "observedCredit": 1928,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 3
+      },
+      "10/first": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1927,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "5af68581b43162eb1083cdb087d061587d964cbcc1749be9a12db1c3344eebf8",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          3,
+          1,
+          4,
+          2,
+          5,
+          0,
+          3,
+          1,
+          5,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1899
+        ],
+        "release": {
+          "creditAtRelease": 1928,
+          "observedCredit": 1928,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 3
+      },
+      "10/odd": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1927,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "2adc895ecf8ad751e63769fe311b32574179553c60d54c842dbf6b5396320226",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          3,
+          1,
+          5,
+          2,
+          4,
+          0,
+          3,
+          1,
+          5,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1899
+        ],
+        "release": {
+          "creditAtRelease": 1930,
+          "observedCredit": 1929,
+          "sinceCut": 2
+        },
+        "rootsOwnFirstOpcode": 3
+      },
+      "10/remote-first": {
+        "emitter": 48,
+        "emitterCreditAtCut": 1799,
+        "emitterOpeningCredit": 1799,
+        "outsideBooksSHA256": "33f3df6a35f91ae3798db651cf31b44ceb08a4acfa23dc3d287783f7df043e4e",
+        "outsideEntries": 7254,
+        "receiver18Opcodes": [
+          3,
+          1,
+          5,
+          2,
+          4,
+          0,
+          3,
+          1,
+          5,
+          2,
+          4,
+          0,
+          3,
+          1,
+          5,
+          2
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1928,
+        "receiver18TerminalReporterMarks": [
+          1922,
+          1902
+        ],
+        "release": {
+          "creditAtRelease": 1800,
+          "observedCredit": 1800,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 3
+      },
+      "11/even": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1928,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "2adc895ecf8ad751e63769fe311b32574179553c60d54c842dbf6b5396320226",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          3,
+          1,
+          5,
+          2,
+          4,
+          0,
+          3,
+          1,
+          5,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1899
+        ],
+        "release": {
+          "creditAtRelease": 1931,
+          "observedCredit": 1930,
+          "sinceCut": 2
+        },
+        "rootsOwnFirstOpcode": 1
+      },
+      "11/first": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1928,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "5af68581b43162eb1083cdb087d061587d964cbcc1749be9a12db1c3344eebf8",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          3,
+          1,
+          4,
+          2,
+          5,
+          0,
+          3,
+          1,
+          5,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1899
+        ],
+        "release": {
+          "creditAtRelease": 1929,
+          "observedCredit": 1929,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 1
+      },
+      "11/odd": {
+        "emitter": 9,
+        "emitterCreditAtCut": 1928,
+        "emitterOpeningCredit": 1927,
+        "outsideBooksSHA256": "5af68581b43162eb1083cdb087d061587d964cbcc1749be9a12db1c3344eebf8",
+        "outsideEntries": 7233,
+        "receiver18Opcodes": [
+          3,
+          1,
+          4,
+          2,
+          5,
+          0,
+          3,
+          1,
+          5,
+          2,
+          4,
+          0
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1926,
+        "receiver18TerminalReporterMarks": [
+          1919,
+          1899
+        ],
+        "release": {
+          "creditAtRelease": 1929,
+          "observedCredit": 1929,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 1
+      },
+      "11/remote-first": {
+        "emitter": 48,
+        "emitterCreditAtCut": 1799,
+        "emitterOpeningCredit": 1799,
+        "outsideBooksSHA256": "33f3df6a35f91ae3798db651cf31b44ceb08a4acfa23dc3d287783f7df043e4e",
+        "outsideEntries": 7254,
+        "receiver18Opcodes": [
+          3,
+          1,
+          5,
+          2,
+          4,
+          0,
+          3,
+          1,
+          5,
+          2,
+          4,
+          0,
+          3,
+          1,
+          5,
+          2
+        ],
+        "receiver18OpeningCredit": 1920,
+        "receiver18TerminalCredit": 1928,
+        "receiver18TerminalReporterMarks": [
+          1922,
+          1902
+        ],
+        "release": {
+          "creditAtRelease": 1800,
+          "observedCredit": 1800,
+          "sinceCut": 1
+        },
+        "rootsOwnFirstOpcode": 1
+      }
+    },
+    "outsideHomes": 6418,
+    "priorityReversed": false,
+    "root": "48f818cab846d41e850bee5574759315493ca61043b76d069d50b5845b9a0a15",
+    "shell": [
+      1,
+      9,
+      11
+    ]
+  }
+}

@@ -15,6 +15,8 @@ Each date is the issuing station’s own. Every listed payment goes through door
 
 The registered score is +1 for outlet 32, −1 for 36 and zero elsewhere. It applies to the *location* in both comparisons. The 1901 R-minus-L changes are **+2** when withholding and **−1** when adding. An independent opening, 1879, gives **0** and **−1** with the settings held fixed. Thus the proposed equal-and-opposite response fails on the selected preparation, while the unit difference in total collections holds in every arm. The setup establishes which observer paid and how its reading changes. An electric charge, a calibrated physical field and a force on the same moving species would require further measurements.
 
-[Replay the four observer comparisons](https://ldc.floatingpragma.ai/?view=openwave&experiment=signed-source). Verify the cards against the actual books with `python3 -IBS cards.py`.
+The all-donor follow-up tests every fixed scalar recalibration of these six outlets on the same two openings. Five actual comparisons force all scores equal even with a separate positive gain per donor. [Calibration theorem and held predictions](calibration/README.md)
+
+[Replay the observer comparisons](https://ldc.floatingpragma.ai/?view=openwave&experiment=signed-source). Verify the cards against the actual books with `python3 -IBS cards.py`.
 
 Run `python3 -IBS check.py` to read the archived local books with standard Python. Run `python3 -B record.py` to reacquire all twelve native exposures with the candidate dependencies. The latter also verifies all eight previously exposed zero- and one-grant windows against their complete original station books.

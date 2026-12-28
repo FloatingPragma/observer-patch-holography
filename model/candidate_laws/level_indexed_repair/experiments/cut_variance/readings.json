@@ -1,0 +1,1778 @@
+{
+  "0/1499/location": {
+    "summary": {
+      "outsideEdges": 37,
+      "nonlinear": 12,
+      "additiveSeveral": 0,
+      "additiveEqualNonzero": 0,
+      "nonlinearVarianceMatchesMenu0": 0,
+      "nonlinearVarianceMatchesMenu1": 0
+    },
+    "examples": {
+      "interaction": {
+        "edge": [
+          14,
+          29
+        ],
+        "individual": [
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "readings": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "additiveForecast": [
+          1,
+          0,
+          0,
+          -1,
+          1,
+          0,
+          0,
+          -1,
+          1,
+          0,
+          0,
+          -1,
+          1,
+          0,
+          0,
+          -1
+        ],
+        "variance": [
+          [
+            "15/64",
+            "1/2"
+          ],
+          [
+            "56/225",
+            "104/225"
+          ]
+        ],
+        "nextProbePayees": [
+          11,
+          13,
+          29,
+          13,
+          11,
+          13,
+          11,
+          13,
+          11,
+          13,
+          29,
+          13,
+          11,
+          13,
+          11,
+          13
+        ],
+        "sameCurrentDifferentPayee": [
+          2,
+          1
+        ]
+      },
+      "enrolledProbe": {
+        "edge": [
+          14,
+          29
+        ],
+        "individual": [
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "readings": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "additiveForecast": [
+          1,
+          0,
+          0,
+          -1,
+          1,
+          0,
+          0,
+          -1,
+          1,
+          0,
+          0,
+          -1,
+          1,
+          0,
+          0,
+          -1
+        ],
+        "variance": [
+          [
+            "15/64",
+            "1/2"
+          ],
+          [
+            "56/225",
+            "104/225"
+          ]
+        ],
+        "nextProbePayees": [
+          11,
+          13,
+          29,
+          13,
+          11,
+          13,
+          11,
+          13,
+          11,
+          13,
+          29,
+          13,
+          11,
+          13,
+          11,
+          13
+        ],
+        "sameCurrentDifferentPayee": [
+          2,
+          1
+        ]
+      }
+    }
+  },
+  "0/1499/present": {
+    "summary": {
+      "outsideEdges": 37,
+      "nonlinear": 18,
+      "additiveSeveral": 0,
+      "additiveEqualNonzero": 0,
+      "nonlinearVarianceMatchesMenu0": 0,
+      "nonlinearVarianceMatchesMenu1": 0
+    },
+    "examples": {
+      "interaction": {
+        "edge": [
+          5,
+          8
+        ],
+        "individual": [
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "readings": [
+          0,
+          -1,
+          -1,
+          -1,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        "additiveForecast": [
+          0,
+          -1,
+          -1,
+          -2,
+          0,
+          -1,
+          -1,
+          -2,
+          0,
+          -1,
+          -1,
+          -2,
+          0,
+          -1,
+          -1,
+          -2
+        ],
+        "variance": [
+          [
+            "63/256",
+            "1/2"
+          ],
+          [
+            "22379/90000",
+            "104/225"
+          ]
+        ],
+        "nextProbePayees": [
+          0,
+          8,
+          8,
+          8,
+          0,
+          8,
+          8,
+          0,
+          16,
+          8,
+          8,
+          8,
+          16,
+          0,
+          8,
+          16
+        ],
+        "sameCurrentDifferentPayee": [
+          8,
+          0
+        ]
+      },
+      "enrolledProbe": {
+        "edge": [
+          5,
+          8
+        ],
+        "individual": [
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "readings": [
+          0,
+          -1,
+          -1,
+          -1,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        "additiveForecast": [
+          0,
+          -1,
+          -1,
+          -2,
+          0,
+          -1,
+          -1,
+          -2,
+          0,
+          -1,
+          -1,
+          -2,
+          0,
+          -1,
+          -1,
+          -2
+        ],
+        "variance": [
+          [
+            "63/256",
+            "1/2"
+          ],
+          [
+            "22379/90000",
+            "104/225"
+          ]
+        ],
+        "nextProbePayees": [
+          0,
+          8,
+          8,
+          8,
+          0,
+          8,
+          8,
+          0,
+          16,
+          8,
+          8,
+          8,
+          16,
+          0,
+          8,
+          16
+        ],
+        "sameCurrentDifferentPayee": [
+          8,
+          0
+        ]
+      }
+    }
+  },
+  "0/1500/location": {
+    "summary": {
+      "outsideEdges": 37,
+      "nonlinear": 6,
+      "additiveSeveral": 0,
+      "additiveEqualNonzero": 0,
+      "nonlinearVarianceMatchesMenu0": 0,
+      "nonlinearVarianceMatchesMenu1": 0
+    },
+    "examples": {
+      "interaction": {
+        "edge": [
+          5,
+          16
+        ],
+        "individual": [
+          -1,
+          0,
+          -1,
+          -1
+        ],
+        "readings": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "additiveForecast": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          -1,
+          -1,
+          -2,
+          -1,
+          -2
+        ],
+        "variance": [
+          [
+            "63/256",
+            "3/4"
+          ],
+          [
+            "156/625",
+            "2339/3600"
+          ]
+        ],
+        "nextProbePayees": [
+          8,
+          16,
+          8,
+          8,
+          16,
+          0,
+          8,
+          8,
+          16,
+          0,
+          8,
+          8,
+          16,
+          0,
+          8,
+          8
+        ],
+        "sameCurrentDifferentPayee": [
+          5,
+          1
+        ]
+      },
+      "enrolledProbe": {
+        "edge": [
+          5,
+          16
+        ],
+        "individual": [
+          -1,
+          0,
+          -1,
+          -1
+        ],
+        "readings": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "additiveForecast": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          -1,
+          -1,
+          -2,
+          -1,
+          -2
+        ],
+        "variance": [
+          [
+            "63/256",
+            "3/4"
+          ],
+          [
+            "156/625",
+            "2339/3600"
+          ]
+        ],
+        "nextProbePayees": [
+          8,
+          16,
+          8,
+          8,
+          16,
+          0,
+          8,
+          8,
+          16,
+          0,
+          8,
+          8,
+          16,
+          0,
+          8,
+          8
+        ],
+        "sameCurrentDifferentPayee": [
+          5,
+          1
+        ]
+      }
+    }
+  },
+  "0/1500/present": {
+    "summary": {
+      "outsideEdges": 37,
+      "nonlinear": 8,
+      "additiveSeveral": 0,
+      "additiveEqualNonzero": 0,
+      "nonlinearVarianceMatchesMenu0": 0,
+      "nonlinearVarianceMatchesMenu1": 0
+    },
+    "examples": {
+      "interaction": {
+        "edge": [
+          10,
+          19
+        ],
+        "individual": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "readings": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "additiveForecast": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "variance": [
+          [
+            "3/16",
+            "1/2"
+          ],
+          [
+            "99/400",
+            "171/400"
+          ]
+        ],
+        "nextProbePayees": [
+          15,
+          15,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          15,
+          15,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sameCurrentDifferentPayee": null
+      },
+      "enrolledProbe": {
+        "edge": [
+          10,
+          19
+        ],
+        "individual": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "readings": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "additiveForecast": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "variance": [
+          [
+            "3/16",
+            "1/2"
+          ],
+          [
+            "99/400",
+            "171/400"
+          ]
+        ],
+        "nextProbePayees": [
+          15,
+          15,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          15,
+          15,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sameCurrentDifferentPayee": null
+      }
+    }
+  },
+  "3/1499/location": {
+    "summary": {
+      "outsideEdges": 3790,
+      "nonlinear": 34,
+      "additiveSeveral": 0,
+      "additiveEqualNonzero": 0,
+      "nonlinearVarianceMatchesMenu0": 0,
+      "nonlinearVarianceMatchesMenu1": 0
+    },
+    "examples": {
+      "interaction": {
+        "edge": [
+          8,
+          97
+        ],
+        "individual": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "readings": [
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "additiveForecast": [
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          1
+        ],
+        "variance": [
+          [
+            "15/64",
+            "1/2"
+          ],
+          [
+            "99/400",
+            "104/225"
+          ]
+        ],
+        "nextProbePayees": [
+          97,
+          15,
+          97,
+          145,
+          97,
+          97,
+          97,
+          97,
+          97,
+          15,
+          97,
+          145,
+          97,
+          97,
+          97,
+          97
+        ],
+        "sameCurrentDifferentPayee": [
+          2,
+          1
+        ]
+      },
+      "enrolledProbe": {
+        "edge": [
+          8,
+          97
+        ],
+        "individual": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "readings": [
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "additiveForecast": [
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          1
+        ],
+        "variance": [
+          [
+            "15/64",
+            "1/2"
+          ],
+          [
+            "99/400",
+            "104/225"
+          ]
+        ],
+        "nextProbePayees": [
+          97,
+          15,
+          97,
+          145,
+          97,
+          97,
+          97,
+          97,
+          97,
+          15,
+          97,
+          145,
+          97,
+          97,
+          97,
+          97
+        ],
+        "sameCurrentDifferentPayee": [
+          2,
+          1
+        ]
+      }
+    }
+  },
+  "3/1499/present": {
+    "summary": {
+      "outsideEdges": 3790,
+      "nonlinear": 143,
+      "additiveSeveral": 0,
+      "additiveEqualNonzero": 0,
+      "nonlinearVarianceMatchesMenu0": 0,
+      "nonlinearVarianceMatchesMenu1": 0
+    },
+    "examples": {
+      "interaction": {
+        "edge": [
+          131,
+          134
+        ],
+        "individual": [
+          0,
+          -1,
+          -1,
+          0
+        ],
+        "readings": [
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "additiveForecast": [
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -2,
+          -2,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -2,
+          -2
+        ],
+        "variance": [
+          [
+            "3/16",
+            "1/2"
+          ],
+          [
+            "99/400",
+            "171/400"
+          ]
+        ],
+        "nextProbePayees": [
+          388,
+          388,
+          152,
+          152,
+          152,
+          152,
+          152,
+          152,
+          388,
+          388,
+          152,
+          152,
+          152,
+          152,
+          152,
+          152
+        ],
+        "sameCurrentDifferentPayee": null
+      },
+      "enrolledProbe": {
+        "edge": [
+          131,
+          134
+        ],
+        "individual": [
+          0,
+          -1,
+          -1,
+          0
+        ],
+        "readings": [
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "additiveForecast": [
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -2,
+          -2,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -2,
+          -2
+        ],
+        "variance": [
+          [
+            "3/16",
+            "1/2"
+          ],
+          [
+            "99/400",
+            "171/400"
+          ]
+        ],
+        "nextProbePayees": [
+          388,
+          388,
+          152,
+          152,
+          152,
+          152,
+          152,
+          152,
+          388,
+          388,
+          152,
+          152,
+          152,
+          152,
+          152,
+          152
+        ],
+        "sameCurrentDifferentPayee": null
+      }
+    }
+  },
+  "3/1500/location": {
+    "summary": {
+      "outsideEdges": 3790,
+      "nonlinear": 0,
+      "additiveSeveral": 0,
+      "additiveEqualNonzero": 0,
+      "nonlinearVarianceMatchesMenu0": 0,
+      "nonlinearVarianceMatchesMenu1": 0
+    },
+    "examples": {}
+  },
+  "3/1500/present": {
+    "summary": {
+      "outsideEdges": 3790,
+      "nonlinear": 166,
+      "additiveSeveral": 0,
+      "additiveEqualNonzero": 0,
+      "nonlinearVarianceMatchesMenu0": 0,
+      "nonlinearVarianceMatchesMenu1": 0
+    },
+    "examples": {
+      "interaction": {
+        "edge": [
+          32,
+          193
+        ],
+        "individual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "readings": [
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "additiveForecast": [
+          0,
+          -1,
+          -1,
+          -2,
+          -1,
+          -2,
+          -2,
+          -3,
+          -1,
+          -2,
+          -2,
+          -3,
+          -2,
+          -3,
+          -3,
+          -4
+        ],
+        "variance": [
+          [
+            "15/256",
+            "1"
+          ],
+          [
+            "66/625",
+            "3203/3600"
+          ]
+        ],
+        "nextProbePayees": [
+          641,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39
+        ],
+        "sameCurrentDifferentPayee": null
+      },
+      "enrolledProbe": {
+        "edge": [
+          32,
+          193
+        ],
+        "individual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "readings": [
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "additiveForecast": [
+          0,
+          -1,
+          -1,
+          -2,
+          -1,
+          -2,
+          -2,
+          -3,
+          -1,
+          -2,
+          -2,
+          -3,
+          -2,
+          -3,
+          -3,
+          -4
+        ],
+        "variance": [
+          [
+            "15/256",
+            "1"
+          ],
+          [
+            "66/625",
+            "3203/3600"
+          ]
+        ],
+        "nextProbePayees": [
+          641,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39
+        ],
+        "sameCurrentDifferentPayee": null
+      }
+    }
+  },
+  "202/1499/location": {
+    "summary": {
+      "outsideEdges": 9406,
+      "nonlinear": 11,
+      "additiveSeveral": 0,
+      "additiveEqualNonzero": 0,
+      "nonlinearVarianceMatchesMenu0": 0,
+      "nonlinearVarianceMatchesMenu1": 0
+    },
+    "examples": {}
+  },
+  "202/1499/present": {
+    "summary": {
+      "outsideEdges": 9406,
+      "nonlinear": 124,
+      "additiveSeveral": 0,
+      "additiveEqualNonzero": 0,
+      "nonlinearVarianceMatchesMenu0": 1,
+      "nonlinearVarianceMatchesMenu1": 0
+    },
+    "examples": {
+      "interaction": {
+        "edge": [
+          28,
+          49
+        ],
+        "individual": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "readings": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "additiveForecast": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "variance": [
+          [
+            "3/16",
+            "1/2"
+          ],
+          [
+            "21/100",
+            "171/400"
+          ]
+        ],
+        "nextProbePayees": [
+          15,
+          15,
+          49,
+          49,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          49,
+          49,
+          49,
+          49
+        ],
+        "sameCurrentDifferentPayee": [
+          2,
+          0
+        ]
+      },
+      "enrolledProbe": {
+        "edge": [
+          28,
+          49
+        ],
+        "individual": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "readings": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "additiveForecast": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "variance": [
+          [
+            "3/16",
+            "1/2"
+          ],
+          [
+            "21/100",
+            "171/400"
+          ]
+        ],
+        "nextProbePayees": [
+          15,
+          15,
+          49,
+          49,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          49,
+          49,
+          49,
+          49
+        ],
+        "sameCurrentDifferentPayee": [
+          2,
+          0
+        ]
+      },
+      "accidentalVariance": {
+        "edge": [
+          60,
+          89
+        ],
+        "individual": [
+          0,
+          -1,
+          0,
+          0
+        ],
+        "readings": [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "additiveForecast": [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          -1
+        ],
+        "variance": [
+          [
+            "1/4",
+            "1/4"
+          ],
+          [
+            "2451/10000",
+            "6/25"
+          ]
+        ]
+      }
+    }
+  },
+  "202/1500/location": {
+    "summary": {
+      "outsideEdges": 9406,
+      "nonlinear": 35,
+      "additiveSeveral": 0,
+      "additiveEqualNonzero": 0,
+      "nonlinearVarianceMatchesMenu0": 0,
+      "nonlinearVarianceMatchesMenu1": 0
+    },
+    "examples": {
+      "interaction": {
+        "edge": [
+          7,
+          16
+        ],
+        "individual": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "readings": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "additiveForecast": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2
+        ],
+        "variance": [
+          [
+            "3/16",
+            "1/2"
+          ],
+          [
+            "114/625",
+            "12/25"
+          ]
+        ],
+        "nextProbePayees": [
+          0,
+          0,
+          18,
+          18,
+          0,
+          0,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "sameCurrentDifferentPayee": null
+      },
+      "enrolledProbe": {
+        "edge": [
+          7,
+          16
+        ],
+        "individual": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "readings": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "additiveForecast": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2
+        ],
+        "variance": [
+          [
+            "3/16",
+            "1/2"
+          ],
+          [
+            "114/625",
+            "12/25"
+          ]
+        ],
+        "nextProbePayees": [
+          0,
+          0,
+          18,
+          18,
+          0,
+          0,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "sameCurrentDifferentPayee": null
+      }
+    }
+  },
+  "202/1500/present": {
+    "summary": {
+      "outsideEdges": 9406,
+      "nonlinear": 311,
+      "additiveSeveral": 0,
+      "additiveEqualNonzero": 0,
+      "nonlinearVarianceMatchesMenu0": 0,
+      "nonlinearVarianceMatchesMenu1": 0
+    },
+    "examples": {
+      "interaction": {
+        "edge": [
+          15,
+          28
+        ],
+        "individual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "readings": [
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "additiveForecast": [
+          0,
+          -1,
+          -1,
+          -2,
+          -1,
+          -2,
+          -2,
+          -3,
+          -1,
+          -2,
+          -2,
+          -3,
+          -2,
+          -3,
+          -3,
+          -4
+        ],
+        "variance": [
+          [
+            "15/256",
+            "1"
+          ],
+          [
+            "66/625",
+            "3203/3600"
+          ]
+        ],
+        "nextProbePayees": [
+          4,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          30
+        ],
+        "sameCurrentDifferentPayee": [
+          15,
+          1
+        ]
+      },
+      "enrolledProbe": {
+        "edge": [
+          15,
+          28
+        ],
+        "individual": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "readings": [
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "additiveForecast": [
+          0,
+          -1,
+          -1,
+          -2,
+          -1,
+          -2,
+          -2,
+          -3,
+          -1,
+          -2,
+          -2,
+          -3,
+          -2,
+          -3,
+          -3,
+          -4
+        ],
+        "variance": [
+          [
+            "15/256",
+            "1"
+          ],
+          [
+            "66/625",
+            "3203/3600"
+          ]
+        ],
+        "nextProbePayees": [
+          4,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          30
+        ],
+        "sameCurrentDifferentPayee": [
+          15,
+          1
+        ]
+      }
+    }
+  }
+}

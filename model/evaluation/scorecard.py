@@ -6,6 +6,7 @@ import re
 
 LAWS = Path(__file__).resolve().parents[1] / "candidate_laws"
 HEADING = "## Common scorecard"
+REFERENCE_LAW = "level_indexed_repair"
 STATES = ("Open", "Conditional", "Partial", "Closed")
 OPH = ("A1", "A2", "A3") + tuple(f"OPH-{i:02}" for i in range(1, 21))
 OPENWAVE = tuple(f"OW-{i:02}" for i in range(1, 32))
@@ -33,17 +34,19 @@ def requirements():
     return rows
 
 
-def section(assessments=None, *, template=False, archived=False):
+def section(assessments=None, *, template=False, archived=False, reference_law=False):
     """Repeat the canonical rows. An absent assessment never earns credit."""
     assessments = {} if assessments is None else assessments
     unknown = set(assessments).difference(OPH, OPENWAVE)
     if unknown:
         raise ValueError(f"Unknown requirements: {sorted(unknown)}")
-    ready = all(assessments.get(key, ["Open"])[0] == "Closed" for key in OPH)
+    ready = reference_law or all(assessments.get(key, ["Open"])[0] == "Closed" for key in OPH)
     prefix = "" if template else "../"
     guide = "../../candidate_laws/" if archived else prefix
     decision = ("Assess all 31 OpenWave readings on this same law." if ready else
                 "OpenWave is deferred until every OPH row closes on this law.")
+    if reference_law:
+        decision = "Assess all 31 OpenWave readings locally on the official OPH reference law."
     lines = [
         HEADING, "",
         f"[Requirements and evidence guide]({guide}REQUIREMENTS.md) · {decision}",
@@ -61,12 +64,19 @@ def section(assessments=None, *, template=False, archived=False):
     ]
     for key, statement, sources in requirements():
         if key.startswith("*"):
+            if reference_law and key == "**7**":
+                statement = "**OpenWave · local results on the OPH reference law**"
             lines.append(f"| {key} | {statement} | | |")
             continue
         deferred = key in OPENWAVE and not ready
         default = "Deferred" if deferred else "Open"
         status, note = assessments.get(key, (default, ""))
-        if status not in (("Deferred",) if deferred else STATES):
+        allowed = ("Deferred",) if deferred else STATES
+        if reference_law and key in OPENWAVE:
+            # Preserve past evidence when a formerly deferred review becomes active.
+            status = {"Deferred": "Open", "Closed": "Solved"}.get(status, status)
+            allowed = ("Open", "Conditional", "Partial", "Solved")
+        if status not in allowed:
             raise ValueError(f"{key} has an invalid or premature status: {status}")
         if "|" in note or "\n" in note:
             raise ValueError(f"{key} needs a single line of evidence")
@@ -77,7 +87,7 @@ def section(assessments=None, *, template=False, archived=False):
     return "\n".join(lines)
 
 
-def template(name=None):
+def template(name=None, *, reference_law=False):
     title = f"# {name} scorecard" if name else "# Default candidate scorecard"
     root = "../../.." if name else "../.."
     return f"""{title}
@@ -90,7 +100,7 @@ Record one law and version. Link its executable and memory rule. Name the prepar
 
 **First decision.** Which operation supplies the complete A1 current? Which comparison checks A2 under a turn and across an overlap? What selects the A3 minimum? Give the cheapest counterexample test and the observation that would justify a larger run.
 
-{section(template=name is None)}
+{section(template=name is None, reference_law=reference_law)}
 
 ## How to fill in a row
 
@@ -100,7 +110,7 @@ Give the named observer’s prediction, the paper theorem and Lean declaration w
 """
 
 
-def refreshed_card(text, *, archived=False):
+def refreshed_card(text, *, archived=False, reference_law=False):
     """Keep the assessments and supporting material when requirement wording changes."""
     if text.count(HEADING + "\n") != 1:
         raise ValueError("Expected one common scorecard")
@@ -109,13 +119,13 @@ def refreshed_card(text, *, archived=False):
     entries = re.findall(r"^\| (A[123]|(?:OPH|OW)-\d+) \| [^|]+ \| ([^|]+) \| ([^|]*) \|$", block, re.M)
     if tuple(k for k, _, _ in entries) != OPH + OPENWAVE:
         raise ValueError("Review missing, duplicate or changed IDs before syncing")
-    expected = section({k: (s, n) for k, s, n in entries}, archived=archived)
+    expected = section({k: (s, n) for k, s, n in entries}, archived=archived, reference_law=reference_law)
     newline = "\n" if block.endswith("\n") else ""
     return before + expected + newline + sep + after
 
 
-def check_card(text, *, archived=False):
-    if refreshed_card(text, archived=archived) != text:
+def check_card(text, *, archived=False, reference_law=False):
+    if refreshed_card(text, archived=archived, reference_law=reference_law) != text:
         raise ValueError("Stale or missing requirement, order or OpenWave decision")
 
 
@@ -137,7 +147,7 @@ def main():
         law = LAWS / args.new
         if not re.fullmatch(r"[a-z][a-z0-9_]*", args.new) or law.is_symlink() or not law.is_dir():
             parser.error("Expected a law directory in model/candidate_laws")
-        card = template(args.new.replace("_", " ").title())
+        card = template(args.new.replace("_", " ").title(), reference_law=args.new == REFERENCE_LAW)
         with (law / "SCORECARD.md").open("x", encoding="utf-8") as f:
             f.write(card)
         return
@@ -145,7 +155,8 @@ def main():
     for card in cards():
         try:
             updates[card] = refreshed_card(
-                card.read_text(encoding="utf-8"), archived=card.parent.parent != LAWS
+                card.read_text(encoding="utf-8"), archived=card.parent.parent != LAWS,
+                reference_law=card == LAWS / REFERENCE_LAW / "SCORECARD.md",
             )
         except (OSError, ValueError) as exc:
             parser.error(f"{card.parent.name}: {exc}")
