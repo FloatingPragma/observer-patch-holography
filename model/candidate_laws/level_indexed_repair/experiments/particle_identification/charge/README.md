@@ -36,7 +36,7 @@ For a single excess followed through $x_0,\ldots,x_k$, the change in the sum of 
 
 $$\sum_{j<k}(q_{x_j}-q_{x_{j+1}})=q_{x_0}-q_{x_k}.$$
 
-The moving excess has weight **0 after one transfer, −1 after two, then 0 through capture** in all three arms. All launch differences are already present in the hand records after one transfer. This rules out identifying the conserved reading with a charge carried by the bare unit. It leaves a collective response involving the surrounding records open.
+The moving excess has weight **0 after one transfer, −1 after two, then 0 through capture** in all three arms. All launch differences are already present in the hand records after one transfer. This rules out identifying the conserved reading with a charge carried by the bare unit. It leaves a collective response involving the surrounding records open. At the later 33358346–33358363 crossing, [an exhaustive local calculation](neighbourhood/README.md) excludes all grounded three-valued stock weights with support within 45 contacts as a nonzero charge on that bond.
 
 ## Why three values do not count families
 
