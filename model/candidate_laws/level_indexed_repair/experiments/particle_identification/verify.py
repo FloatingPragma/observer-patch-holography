@@ -24,6 +24,7 @@ READERS = (
     "families/flags/aliases.py",
     "outlets/outlets.py",
     "outlets/active/read.py",
+    "outlets/active/one.py",
     "outlets/full/check.py",
     "ordinary/independent/check.py",
     "duration/check.py",

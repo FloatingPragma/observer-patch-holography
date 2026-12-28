@@ -50,4 +50,21 @@ theorem funding (d : Door) (n admitted incoming outgoing : Nat)
   have h := exits d n
   omega
 
+/-- A two-unit challenge reaches the predecessor exactly once unless
+    the initial ready door is the collector. -/
+theorem one_observer (d : Door) :
+    count .before d 2 + hit .collector d = 1 := by
+  cases d <;> decide
+
+/-- Immediately after the opening marker, the collecting door is next.
+    At the chosen stop the witness sees either zero or one extra marker
+    in the closing probe. No opening replica enters this interval. -/
+theorem after_marker (n : Nat) :
+    count .collector .collector n =
+      count .before .collector n + count .before (ready .collector n) 2 := by
+  have e := exits .collector n
+  have p := one_observer (ready .collector n)
+  have h : hit .collector .collector = 1 := rfl
+  omega
+
 end OutletEndpoint
