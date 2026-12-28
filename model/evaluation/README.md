@@ -1,5 +1,7 @@
 # Shared evaluation checks
 
+The [level-indexed repair comparison](level_indexed/README.md) tests when observers can recover the amount released from separate local payment records under version 0.1. The [Janus Normals comparison](../candidate_laws/janus_normals/interval/README.md) tests a separate rule for recording turns. A clock calibration on one law would need independent verification on the other.
+
 The [nine-door precision bound](universes/NINE_DOORS.md) asks how long a pulse in fixed units can give the exact wave on a trivalent network. This test of a proposed bench awards no grade.
 
 The [angular response bound](ANGULAR_RESPONSE.md) tests whether a proposed average of independent packet counts could give the first two lensing bands. It awards no candidate grade.
