@@ -57,7 +57,7 @@ Use the stored runs of the reference law for its readings. From the repository r
 
 Attribute a reading to an observer only when it is computed from packets that named homes received on a sphere the law's own repair settled. A result that needs a twin run with identical noise, a model covariance or the simulator state is a calculation on the law and is labelled as one.
 
-The [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider) is the simulator. Its kernel reproduces an earlier, archived law and has no kernel for the repair law yet. Label any Collider reading with the law that produced it. Distinguish an original detector record from a fresh experiment on a replica at the same booking.
+The [Large Defect Collider](https://ldc.floatingpragma.ai/) ([source](https://github.com/muellerberndt/large-defect-collider)) is the simulator. It runs the repair law and replays the released runs of `20261227-lir-v1`. Label any Collider reading with the law that produced it. Distinguish an original detector record from a fresh experiment on a replica at the same booking.
 
 Double-check an exclusion with an independent derivation, implementation or detector control. State precisely which preparation, symmetry sector, observable and calibration it excludes. Keep hypotheses tied when the observer records cannot distinguish them.
 
@@ -85,7 +85,7 @@ The cell, code, repair law, scheduler, preparation and observer apparatus may be
 
 Find the simplest executable construction that satisfies the full OPH premise chain on one observer interface. Reuse operations, settings and records where the required comparisons permit it. A claim of minimality requires a specified class of alternatives and a lower bound within it.
 
-Level 202 is part of the OPH architecture, and its size belongs to premise A1. That our Universe runs on the level-202 sphere is the hypothesis; OPH shows that the holographic world emerging there would be indistinguishable, to its observers, from ours. Its values (the screen area, the horizon radius, the cosmological constant, the vacuum rate and, with the measured matter fraction, the present expansion rate and age) follow from the cell count and the calibrated cell area. No separate capacity enters. State where they are in tension with current fits. [Cosmology from the size of the screen](docs/EMPIRICAL_STATUS.md)
+Level 202 is part of the OPH architecture, and its size belongs to premise A1. That our Universe runs on the level-202 sphere is the hypothesis; OPH predicts that, wherever its chain of theorems is complete, the holographic world emerging there is indistinguishable, to its observers, from ours. Its values (the screen area, the horizon radius, the cosmological constant, the vacuum rate and, with the measured matter fraction, the present expansion rate and age) follow from the cell count and the calibrated cell area. No separate capacity enters. State where they are in tension with current fits. [Cosmology from the size of the screen](docs/EMPIRICAL_STATUS.md)
 
 ## Tracking progress
 

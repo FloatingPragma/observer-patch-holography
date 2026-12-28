@@ -13,8 +13,9 @@ The papers use level-indexed repair as the repair law. Its settled spheres are
 premises its records discharge: observers agree on one history and one causal order, every
 observer has a clock in its credits, and several geometries fit the tested records. Click odds
 that no supplied piece fixes, a calibrated distance, a particle that keeps its identity and
-gravity are open research on that law. The runnable model in [`../model/`](../model/README.md)
-replays the earlier reference law. This directory contains
+gravity are open research on that law. The law runs from
+[`../model/candidate_laws/level_indexed_repair/`](../model/candidate_laws/level_indexed_repair/README.md),
+and the [model guide](../model/README.md) shows how to replay the earlier reference law. This directory contains
 supporting component calculations; their source-specific hypotheses are stated individually.
 
 The strongest artifacts are small and exact: finite repair checks, the
@@ -28,7 +29,7 @@ the theorem or physical carrier named by that branch.
 
 | Surface | What to inspect |
 | --- | --- |
-| [`../model/candidate_laws/janus/`](../model/candidate_laws/janus/README.md) | The earlier reference law, its settled screens and the books that named cells receive |
+| [`../model/candidate_laws/level_indexed_repair/`](../model/candidate_laws/level_indexed_repair/README.md) | The repair law, its settled spheres, the books that named observers keep, and its scorecard |
 | [`consensus/`](consensus/) | Finite patch-net repair, schedule independence, and reference-architecture benchmarks |
 | [`geometry/`](geometry/) | Screen incidence, modular clocks, event reconstruction, causal cones, and Einstein-branch receipts |
 | [`m1_operational_clocks/`](m1_operational_clocks/) | Massive charged flights, all-band speed bounds, resolved local reads and an observable moving clock |
@@ -57,12 +58,13 @@ python3 code/consensus/reference_architecture_benchmark_suite.py
 python3 -m pytest code/consensus/test_reference_architecture_benchmark_suite.py
 ```
 
-Settle the four stored runs of the repair law again, compare every book, clock and seal with
-the records, and run the tests of the law:
+Settle the smallest sphere under the repair law, replay two of its released runs buffer by
+buffer, and run the tests of the law:
 
 ```bash
-python -m model
-python -m pytest -q model/candidate_laws/janus
+python3 -m model.candidate_laws.level_indexed_repair --level 0
+python3 -B -m model.candidate_laws.level_indexed_repair.verify
+python3 -m pytest -q model/candidate_laws/level_indexed_repair
 ```
 
 The geometry suite is available through:

@@ -8,7 +8,7 @@ La règle qui tranche un désaccord entre deux voisins peut-elle aussi prédire 
 qu’un astronome voit dans le ciel des micro-ondes ?
 
 <p align="center">
-  <img src="assets/oph-schematic.png" alt="Schéma de la holographie des parcelles d’observateur. À gauche : l’écran holographique est la sphère de niveau 202, d’aire A et d’une capacité d’environ 4,86 × 10¹²² bits, avec un observateur natif dans chaque cellule icosaédrique, l’échosaèdre, qui lit, enregistre et agit. La parcelle d’écran autour de l’observateur P est l’histoire de P, que P décrit comme son propre champ quantique en deux dimensions d’espace et une de temps, et l’observateur Q a sa propre parcelle et son propre champ. Là où les parcelles se recouvrent, les observateurs s’accordent sur des registres partagés, qui deviennent des faits partagés. À droite : la boule vue de l’intérieur que P reconstruit au fil des tops de sa propre horloge. La coquille k contient les rapports qui ont atteint P pour la première fois au top k, et deux canaux du champ de la parcelle ajoutent une troisième direction, si bien que les coquilles forment une boule qui croît à partir du référentiel de P. P mesure les distances par des allers-retours chronométrés sur son horloge et les directions par la direction d’arrivée. Le bord de la boule est l’horizon, qui est l’écran, et son aire A donne le terme de vide Λ = 12π/A. Tout ce que contient la boule doit tenir sur l’aire de son horizon : là où de l’entropie entre à volume fixé, le bord paie en aire et les coquilles autour d’une source se contractent, et c’est la gravitation. L’observateur Q garde sa propre horloge, et P et Q s’accordent là où ils peuvent comparer leurs registres. P a deux descriptions effectives subjectives de ce qu’il enregistre : un champ quantique en 2+1 dimensions sur sa parcelle, un par observateur, dont la règle de Born donne les chances des registres de P, et un espace-temps à quatre dimensions avec gravitation reconstruit holographiquement, démontré pour une règle et une horloge données, avec la gravitation issue de la limite de surface et l’équation d’Einstein, démontrée dans dix référentiels." width="100%">
+  <img src="assets/oph-schematic.png" alt="Schéma de la holographie des parcelles d’observateur. À gauche : l’écran holographique est la sphère de niveau 202, d’aire A, avec 20 × 4²⁰² cellules et environ 4,86 × 10¹²² bits. Dans chaque cellule se trouve un observateur natif, une cellule icosaédrique appelée l’échosaèdre, à douze ports dont trois sont des portes vers ses voisines. Elle exécute la loi de réparation : elle reçoit, enregistre et paie, et une cellule qui détient plus d’une unité en paie une par la porte que montre son aiguille et remet chaque registre qu’elle détient. La parcelle d’écran autour de l’observateur P est l’histoire de P, que P décrit comme son propre champ quantique en deux dimensions d’espace et une de temps, et P garde sa propre horloge. L’observateur Q a sa propre parcelle et son propre champ. Là où les parcelles se recouvrent, les observateurs s’accordent sur des registres partagés, qui deviennent des faits partagés. À droite : la boule vue de l’intérieur que P reconstruit au fil des tops de sa propre horloge. La coquille k contient les rapports qui ont atteint P pour la première fois au top k, et deux canaux du champ de la parcelle ajoutent une troisième direction, si bien que les coquilles forment une boule qui croît à partir du référentiel de P. P mesure les distances par des allers-retours chronométrés sur son horloge et les directions par la direction d’arrivée. Le bord de la boule est l’horizon, qu’OPH prend pour l’écran, et son aire A donne le terme de vide Λ = 12π/A ; sans matière à l’intérieur, la boule est un patch statique de de Sitter. Ce qu’une boule enregistre et ce que sa frontière laisse ouvert partagent un seul stock : plus d’entropie à volume fixé signifie moins d’aire de frontière, et l’espace se courbe, c’est la gravitation. Un top est un crédit sur l’horloge propre d’un observateur. Q garde sa propre horloge, et là où P et Q comparent leurs registres, ils s’accordent sur ce qui a causé quoi. P a deux descriptions effectives subjectives de ce qu’il enregistre : un champ quantique en 2+1 dimensions sur sa parcelle, un par observateur, dont la règle de Born donne les chances des registres de P, et un espace-temps courbe en 3+1 dimensions reconstruit holographiquement, un patch statique de de Sitter quand il ne contient pas de matière, et avec des frontières pleines l’équation d’Einstein dans dix référentiels, exacte au centre de P." width="100%">
 </p>
 <p align="center"><b><a href="https://philpapers.org/rec/MUEFOC">Article de synthèse</a> · <a href="https://doi.org/10.5281/zenodo.24191882">Ensemble des articles</a> · <a href="https://oph-book.floatingpragma.ai/">Livre</a> · <a href="https://floatingpragma.ai/faq/">FAQ sur la réalité (en anglais)</a> · <a href="https://notebook.google.com/notebook/d5249760-6ce8-44a0-927b-ccf90402711a">Carnet</a> · <a href="https://ldc.floatingpragma.ai/">Simulateur</a></b></p>
 
@@ -46,8 +46,9 @@ est de démontrer trois choses sur une architecture simple qui exécute une seul
 de réparation fixe.
 
 1. **Aucune contradiction.** Son explication ne recèle aucune contradiction logique.
-   La boucle se referme sur un point fixe construit explicitement et vérifié par
-   machine, et une théorie qui a un modèle ne contient aucune contradiction.
+   La boucle se referme sur un point fixe construit explicitement : un programme
+   fini satisfait ensemble les prémisses, et une théorie qui a un modèle ne
+   contient aucune contradiction.
 2. **Entièrement close.** L’explication n’a besoin de rien hors d’elle-même. Chaque
    partie de la spécification est quelque chose que ses propres observateurs peuvent
    retrouver dans leurs registres, et chaque élément de la réalité physique a un
@@ -55,17 +56,22 @@ de réparation fixe.
    qu’[Einstein, Podolsky et Rosen](https://doi.org/10.1103/PhysRev.47.777) ont
    donné au mot complet en 1935.
 3. **Indiscernable dans chaque détail.** Pour les observateurs qui l’habitent,
-   l’univers qu’elle crée doit être indiscernable du nôtre dans chaque détail. Chaque
-   valeur qu’elle donne doit concorder avec la mesure, et les nouvelles prédictions
-   sont [figées](docs/FROZEN_PREDICTION_LADDER.md) avant d’être testées.
+   l’univers qu’elle crée doit être indiscernable du nôtre dans chaque détail. Une
+   expérience ne fait qu’ajouter des registres : deux descriptions qui donnent les
+   mêmes chances à chaque registre passent donc toutes les expériences de la même
+   façon. Chaque valeur que donne la théorie doit concorder avec la mesure, et les
+   nouvelles prédictions sont [figées](docs/FROZEN_PREDICTION_LADDER.md) avant
+   d’être testées.
 
-Prenons un choix de conception. Divisée 202 fois, la sphère compte
-20 × 4²⁰² ≈ 8,3 × 10¹²² cellules et environ 4,86 × 10¹²² bits. Si l’écran est
-l’horizon de l’observateur, l’aire calibrée d’une cellule donne un rayon
-d’horizon de 17,7 milliards d’années-lumière. Une division de moins le réduit
-de moitié. Une de plus le double. Avec la part de matière mesurée de 0,3153,
-l’ajustement ΛCDM correspondant donne un taux d’expansion de 66,79 km/s/Mpc et
-un âge de 13,92 milliards d’années.
+Deux nombres fixent l’écran, et aucune comparaison avec l’observation ne règle
+l’un ou l’autre. Divisée 202 fois, la sphère compte 20 × 4²⁰² ≈ 8,3 × 10¹²²
+cellules et environ 4,86 × 10¹²² bits, chaque cellule ayant une aire de 1,631
+aire de Planck. Si l’écran est l’horizon d’un observateur tardif, son rayon est
+de 17,7 milliards d’années-lumière et la constante cosmologique sort 1,7 % sous
+l’ajustement de Planck, sans rien ajuster. Une division de moins réduit le rayon
+de moitié. Une de plus le double. Avec la part de matière mesurée de 0,3153, une
+reconstruction ΛCDM attribue alors un taux d’expansion de 66,79 km/s/Mpc et un
+âge de 13,92 milliards d’années.
 [Les comparaisons](docs/EMPIRICAL_STATUS.md#the-cosmos-from-the-size-of-the-screen)
 montrent pourquoi nous étudions le niveau 202 et où il entre en conflit avec
 d’autres mesures.
@@ -73,15 +79,17 @@ d’autres mesures.
 ## Ce que revendique OPH
 
 **Une seule règle locale doit rendre compte de tout ce que les observateurs
-peuvent mesurer.** Lancez une sphère de cellules au hasard. Chaque cellule
-compare ses registres avec ceux de ses voisines et applique la même règle de
-réparation. Des observateurs à l’intérieur de ce processus pourraient-ils
-retrouver la physique de notre Univers ? Trouver cette règle, la loi de
-réparation unificatrice avec laquelle les observateurs reconstruisent exactement
-notre Univers, est le but principal du projet. Son candidat de référence est la
-[réparation indexée par niveau](paper/executable_observer_construction.pdf),
+peuvent mesurer.** Donnez quelques unités à chaque cellule d’une sphère. Chaque
+cellule applique la même règle de réparation avec ses voisines et note ce
+qu’elle paie et reçoit. Des observateurs à l’intérieur de ce processus
+pourraient-ils retrouver la physique de notre Univers ? Trouver cette règle, la
+loi de réparation unificatrice avec laquelle les observateurs reconstruisent
+exactement notre Univers, est le but principal du projet. La loi de référence
+officielle est la
+[réparation indexée par niveau](model/candidate_laws/level_indexed_repair/README.md),
 une seule règle locale qui s’exécute sans changement sur la sphère de toute
-taille.
+taille, et vous pouvez l’exécuter sur votre propre ordinateur. Savoir si elle est
+la loi finale reste ouvert.
 
 Les [huit articles centraux](paper/README.md) retracent comment des
 observateurs peuvent s’accorder sur une histoire, attribuer des probabilités
@@ -94,9 +102,10 @@ dit lesquelles les observateurs simulés peuvent établir et quelles pièces son
 fournies.
 
 **Essayez de briser l’histoire partagée.** Sur des sphères complètes de
-jusqu’à 20 480 cellules, la loi de réparation se stabilise, et avec une priorité
-fixée tout ordre de travail indépendant finit avec les mêmes stocks, le même
-nombre de paiements par chaque passerelle et les mêmes registres. Chaque
+jusqu’à 20 480 cellules, la loi de réparation se stabilise. Tout ordre de
+travail finit avec les mêmes stocks, les mêmes aiguilles et le même nombre de
+paiements par chaque porte, et avec une priorité fixée entre les paiements qui
+arrivent ensemble, tout ordre de travail indépendant écrit les mêmes registres. Chaque
 observateur reconstruit sa part d’un seul ordre des événements à partir de ses
 propres registres, et les observateurs qui comparent leurs registres s’accordent
 sur lui. Un espace-temps courbe à trois dimensions d’espace et une de temps
@@ -131,6 +140,11 @@ mesure quantique et des champs.
 
 | Résultat | Article | Lean |
 | --- | --- | --- |
+| Sous la loi de réparation, quand chaque cellule a un chemin vers un collecteur, les paiements s’arrêtent. Tout ordre de travail finit alors avec les mêmes stocks, les mêmes aiguilles et le même nombre de paiements par chaque porte. | [Article sur le modèle exécutable](paper/executable_observer_construction.pdf), théorèmes 4.1 et 4.2 | [Stop](Lean/ObserverPatchHolography/PayRule/Stop.lean), [Settlement](Lean/ObserverPatchHolography/PayRule/Settlement.lean) |
+| Avec une priorité fixée entre les paiements qui arrivent ensemble, tout ordre de travail indépendant écrit les mêmes registres, et aucune entrée n’est jamais révisée. | Article sur le modèle exécutable, théorème 4.3 | [Lanes](Lean/ObserverPatchHolography/PayRule/Lanes.lean) |
+| Les débits et crédits appariés forment un seul ordre causal, le plus petit qui contient chaque paiement, et chaque observateur trouve le même ordre entre les événements que contient son livre. | Article sur le modèle exécutable, théorème 5.2 ; article sur le consensus, corollaire 8.3 | [Contacts](Lean/ObserverPatchHolography/PayRule/Contacts.lean), [JournalSharedOrder](Lean/Geometry/JournalSharedOrder.lean) |
+| Une unité de plus à l’ouverture voyage comme une seule chaîne de paiements sans branchement jusqu’à un collecteur. Sur chaque tranche de l’histoire qui respecte les causes et les effets, elle se trouve dans une cellule, sur un paiement ou dans un collecteur. | Article sur le modèle exécutable, corollaires 4.4 et 5.3 | [Extra](Lean/ObserverPatchHolography/PayRule/Extra.lean) |
+| Chaque crédit fait tourner l’aiguille de l’horloge du receveur d’un pas de phase modulaire. Un ordre des événements s’accorde avec toute horloge : les durées viennent d’un étalonnage. | Article sur le modèle exécutable, proposition 5.4 ; article sur le consensus, proposition 8.5 | [Clock](Lean/ObserverPatchHolography/PayRule/Clock.lean), [SharedOrder](Lean/ObserverPatchHolography/PayRule/SharedOrder.lean) |
 | Quel que soit l’ordre des réparations, toute exécution complète aboutit au même état convenu. | [Article sur le consensus](paper/reality_as_consensus_protocol.pdf), théorème 4.1 | [AbstractRewriting](Lean/ObserverPatchHolography/AbstractRewriting.lean) |
 | Après *k* tours, un journal contient exactement les cellules situées à *k* contacts au plus. Les nouvelles avancent d’un contact par tour, et ce bord est le cône de lumière. | Article sur le consensus, théorème 7.1 | [ObserverReceiptShells](Lean/Geometry/ObserverReceiptShells.lean) |
 | En *n* étapes, rien de plus éloigné que *n* contacts ne peut changer ce que contient une cellule. Une action locale préserve la marginale des registres sur un sous-système disjoint. | Article sur le consensus, théorème 7.4 et proposition 7.5 | [DependencyCone](Lean/ObserverPatchHolography/Locality/DependencyCone.lean), [NoSignalling](Lean/ObserverPatchHolography/Locality/NoSignalling.lean) |
@@ -141,38 +155,42 @@ mesure quantique et des champs.
 
 | Résultat | Article | Lean |
 | --- | --- | --- |
+| Deux descriptions d’un monde qui donnent les mêmes chances à chaque registre donnent les mêmes chances à chaque expérience. | [Article principal](flagship/from_observer_consensus_to_standard_physics.pdf), proposition 5.2 | [RecordsDecide](Lean/EventAlgebra/RecordsDecide.lean) |
 | Une attribution normalisée de probabilités qui donne le même poids à des effets égaux et s’additionne sur toutes les sommes d’effets permises de l’algèbre d’effets complète de dimension finie a la forme de Born Tr(ρE) pour un état ρ unique. | [Article sur les algèbres d’événements](extra/machine_checked_finite_event_algebras.pdf), théorèmes 2.2 et 2.4 | [FiniteBuschGleason](Lean/EventAlgebra/FiniteBuschGleason.lean), [OperationalBornBridge](Lean/EventAlgebra/OperationalBornBridge.lean) |
 | Parmi les opérations de Kraus d’effet net donné, préserver toute entrée certaine de ce résultat choisit la mise à jour de Lüders. | Article sur les algèbres d’événements, théorème 3.3 | [InstrumentSelectionByCertainStates](Lean/EventAlgebra/InstrumentSelectionByCertainStates.lean) |
-| Les corrélations entre deux pièces atteignent la borne quantique 2√2, des carnets de registres qui commutent s’arrêtent à 2, et aucune opération dans une pièce ne change ce que voit l’autre. | Article sur les algèbres d’événements, théorèmes 6.1 à 6.4 | [Tsirelson](Lean/EventAlgebra/Tsirelson.lean), [TsirelsonSaturation](Lean/EventAlgebra/TsirelsonSaturation.lean), [ProductSplitSeparability](Lean/EventAlgebra/ProductSplitSeparability.lean), [SlotLocalitySurface](Lean/EventAlgebra/SlotLocalitySurface.lean) |
-| Sur un écran calme où chaque contact est inscrit, les lectures d’une parcelle convergent vers celles d’un champ en deux dimensions d’espace et une de temps. | [Article sur l’espace-temps](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf), théorème 4.4 ; [article sur l’écran](paper/screen_microphysics_and_observer_synchronization.pdf), théorème 7.2 | [AreaWeightedFaceStep](Lean/Screen/AreaWeightedFaceStep.lean), [FaceStepCone](Lean/Screen/FaceStepCone.lean) |
+| Les corrélations entre deux pièces atteignent la borne quantique 2√2, des carnets de registres qui commutent s’arrêtent à 2, et aucune opération dans une pièce ne change ce que voit l’autre. | Article sur les algèbres d’événements, théorèmes 6.1 à 6.4 | [Tsirelson](Lean/EventAlgebra/Tsirelson.lean), [TsirelsonSaturation](Lean/EventAlgebra/TsirelsonSaturation.lean), [ProductSplitSeparability](Lean/EventAlgebra/ProductSplitSeparability.lean), [SlotLocalitySurface](Lean/EventAlgebra/SlotLocalitySurface.lean), [ExpectationBound](Lean/EventAlgebra/ExpectationBound.lean) |
+| Avec le pas de face fourni dans son état calme et chaque contact inscrit, les lectures d’une parcelle convergent vers celles d’un champ en deux dimensions d’espace et une de temps, comme ondes et dans l’état fondamental quantique. | [Article sur l’espace-temps](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf), théorème 4.4 ; [article sur l’écran](paper/screen_microphysics_and_observer_synchronization.pdf), théorème 7.2 et corollaire 8.1 | [AreaWeightedFaceStep](Lean/Screen/AreaWeightedFaceStep.lean), [FaceStepCone](Lean/Screen/FaceStepCone.lean) |
 
 ### Forces et matière
 
 | Résultat | Article | Lean |
 | --- | --- | --- |
-| Douze ports qui répondent fidèlement et tournent avec la cellule donnent exactement l’algèbre u(1) ⊕ su(2) ⊕ su(3) des forces électromagnétique, faible et forte. | [Article sur la jauge](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf), théorème 4.2 | [A5OPH](Lean/Screen/A5OPH.lean), [A5Commutant](Lean/Screen/A5Commutant.lean) |
-| Les impulsions aux ports engendrent le groupe S(U(3) × U(2)) = (SU(3) × SU(2) × U(1))/Z₆, et tout motif neutre en couleur porte une charge entière. | Article sur la jauge, proposition 6.1 et théorème 6.2 | [Z6Descent](Lean/Screen/Z6Descent.lean) |
+| Douze ports qui répondent fidèlement et de façon réversible, dont les réponses sont fermées sous les crochets et comprennent chaque rotation de la cellule, donnent exactement l’algèbre u(1) ⊕ su(2) ⊕ su(3) des forces électromagnétique, faible et forte. | [Article sur la jauge](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf), théorème 4.2 | [A5OPH](Lean/Screen/A5OPH.lean), [A5Commutant](Lean/Screen/A5Commutant.lean), [SMStructureAdequacySurface](Lean/Screen/SMStructureAdequacySurface.lean) |
+| Les impulsions aux ports engendrent le groupe S(U(3) × U(2)) = (SU(3) × SU(2) × U(1))/Z₆, et avec les charges déclarées tout motif neutre en couleur porte une charge entière. | Article sur la jauge, proposition 6.1 et théorème 6.2 | [Z6Descent](Lean/Screen/Z6Descent.lean) |
 | L’absence d’anomalie choisit une génération parmi les motifs d’une cellule et fixe ses hypercharges à un facteur commun près. | Article sur la jauge, proposition 8.2 et théorème 8.3 | [ExteriorSelection](Lean/Screen/ExteriorSelection.lean) |
-| Une réparation stricte retire ensemble une cellule vide et une cellule double, de sorte qu’un excès d’une sorte n’est jamais retiré. | Article sur l’écran, proposition 3.4 et corollaire 3.5 | [DirectedSeamRepair](Lean/ObserverPatchHolography/DirectedSeamRepair.lean) |
+| Une réparation stricte et équitable retire ensemble une cellule vide et une cellule double, de sorte qu’un excès d’une sorte n’est jamais retiré. | Article sur l’écran, proposition 3.4 et corollaire 3.5 | [DirectedSeamRepair](Lean/ObserverPatchHolography/DirectedSeamRepair.lean) |
 
 ### Espace et temps
 
 | Résultat | Article | Lean |
 | --- | --- | --- |
 | La réparation sur la cellule à douze ports laisse trois directions lentes, et l’ordre des événements enregistrés demande au moins trois dimensions d’espace. | Article sur l’écran, théorème 9.11 ; article sur l’espace-temps, proposition 3.3 | [PortGramRepairBand](Lean/Screen/PortGramRepairBand.lean) |
-| Un événement en précède un autre exactement quand son journal est contenu dans celui de l’autre. Compter les événements enregistrés mesure le quadrivolume, et les horloges qui comptent les événements lisent le temps propre. | Article sur l’espace-temps, théorèmes 3.4 et 3.9, proposition 3.6 | [SourceNetLayeredOrder](Lean/Geometry/SourceNetLayeredOrder.lean), [FlatDiamondNormalization](Lean/Geometry/FlatDiamondNormalization.lean), [SourceCountClock](Lean/Time/SourceCountClock.lean) |
+| Un événement en précède un autre exactement quand tout ce qu’on peut savoir au premier peut être su au second. Compter les événements enregistrés mesure le quadrivolume, et les horloges qui comptent les événements lisent le temps propre. | Article sur l’espace-temps, théorèmes 3.4 et 3.9, proposition 3.6 | [Diamonds](model/archived_laws/unison/proofs/diamonds/Diamonds.lean), [SourceNetVolumeError](Lean/Geometry/SourceNetVolumeError.lean), [SourceCountClock](Lean/Time/SourceCountClock.lean) |
 | Les soixante rotations de la cellule et les poussées le long d’une direction choisissent le cône de lumière, et les transformations du ciel qui conservent les cercles agissent comme le groupe de Lorentz. | Article sur l’espace-temps, théorème 3.11 et proposition 3.12 | [CelestialSoldering](Lean/Geometry/CelestialSoldering.lean) |
+| Des journaux dont les comptes admettent un code de quatre nombres montrent à chaque observateur une boule dont il occupe le centre, et un changement d’observateur est une translation. Les registres de deux panneaux fixent une seule carte partagée de l’espace, à trois directions au moins. | Article sur l’espace-temps, théorèmes 4.2 et 4.3 | [InsideOutCoordinates](Lean/Geometry/InsideOutCoordinates.lean), [FourReadings](Lean/Geometry/FourReadings.lean), [SurfaceHistoryReconstruction](Lean/ObserverPatchHolography/EinsteinBranch/SurfaceHistoryReconstruction.lean) |
 | Deux descriptions qui s’accordent sur les événements qu’un observateur peut relier et sur l’horloge de chaque observateur ont une seule métrique. | Article sur l’espace-temps, théorème 3.13 | preuve dans l’article |
 | Le champ sur une parcelle et sa pente fournissent une troisième direction, et ensemble ils contiennent tout le champ de la boule autour de l’observateur. L’un des deux seul n’y suffit pas. | Article sur l’espace-temps, théorèmes 4.7 et 4.8 | preuve dans l’article |
-| Dans le cas du vide, une règle et une horloge étant données, la boule de l’observateur est une parcelle statique de l’espace de de Sitter, et trois relevés au repos la fixent parmi toutes les métriques rondes au repos. | Article sur l’espace-temps, théorèmes 5.6 et 5.8 | [ObservedSphere](Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean) |
-| Avec l’écran pour l’horizon que lit un observateur tardif, son aire fixe le terme de vide, Λ = 12π/A, et un écran au nombre fixe de cellules donne w = −1. | [Article sur le vide](cosmology/oph_cosmological_vacuum_and_structure_formation.pdf), théorèmes 6.1 et 6.3 | [ObservedSphere](Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean), [FixedCapacityWLaw](Lean/ObserverPatchHolography/EinsteinBranch/FixedCapacityWLaw.lean) |
+| Une règle qui mesure à quel point des registres voisins se distinguent et une horloge qui bat sur des réponses appariées font de la boule du vide une parcelle statique de l’espace de de Sitter, et trois relevés au repos la fixent parmi toutes les métriques rondes au repos. | Article sur l’espace-temps, propositions 5.4 et 5.5, théorèmes 5.6 et 5.8 | [Interval](model/archived_laws/unison/proofs/common/settled/skytime/Interval.lean), [Overlap](model/archived_laws/unison/proofs/common/settled/scopes/Overlap.lean) |
+| L’écran seul borne le terme de vide par en dessous. Avec l’écran pour l’horizon que lit un observateur tardif, son aire fixe ce terme, Λ = 12π/A, et un écran au nombre fixe de cellules donne w = −1. | [Article sur le vide](cosmology/oph_cosmological_vacuum_and_structure_formation.pdf), proposition 6.2, théorèmes 6.1 et 6.3 | [ObservedSphere](Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean), [FixedCapacityWLaw](Lean/ObserverPatchHolography/EinsteinBranch/FixedCapacityWLaw.lean) |
 
 ### Gravitation
 
 | Résultat | Article | Lean |
 | --- | --- | --- |
+| Ce qu’une boule enregistre et ce que son bord laisse ouvert partagent un seul stock fini, et le bord est plein exactement quand les registres prennent les poids de l’achèvement. | Article sur l’espace-temps, proposition 6.1 | [TileCapacity](Lean/ObserverPatchHolography/EinsteinBranch/TileCapacity.lean) |
 | Quand l’entropie d’une boule et l’aire de son bord remplissent un même budget à volume fixé, leurs premières variations se compensent, de sorte qu’une boule qui gagne de l’entropie a moins d’aire de bord. | Article sur l’espace-temps, théorèmes 7.1 et 7.3 | [Entropy](Lean/ObserverPatchHolography/EinsteinBranch/Entropy.lean), [NestedVolumes](Lean/ObserverPatchHolography/EinsteinBranch/NestedVolumes.lean), [StationarityReadout](Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean) |
-| Dix observateurs en mouvements différents qui passent par un même événement et dont les petites boules sont pleines obtiennent l’équation d’Einstein avec des erreurs énoncées, et le même bilan sur des rayons de lumière dans neuf directions la donne aussi. | Article sur l’espace-temps, théorèmes 8.4, 8.7 et 9.1 | [QuantitativeSmallBall](Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean), [SmallBall](Lean/ObserverPatchHolography/EinsteinBranch/SmallBall.lean), [Tensor](Lean/ObserverPatchHolography/EinsteinBranch/Tensor.lean) |
+| L’accord entre observateurs ne fixe pas à lui seul la courbure. Dix observateurs en mouvements différents qui passent par un même événement et dont les petites boules sont pleines obtiennent l’équation d’Einstein avec des erreurs énoncées, et le même bilan sur des rayons de lumière dans neuf directions la donne aussi. | Article sur l’espace-temps, proposition 8.1, théorème 8.4, corollaire 8.5 et théorème 8.7 | [QuantitativeSmallBall](Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean), [SmallBall](Lean/ObserverPatchHolography/EinsteinBranch/SmallBall.lean), [Tensor](Lean/ObserverPatchHolography/EinsteinBranch/Tensor.lean), [Consensus](Lean/ObserverPatchHolography/EinsteinBranch/Consensus.lean) |
+| Au centre de la boule propre de chaque observateur, lue avec une règle calibrée et une horloge de référence idéale, l’équation d’Einstein vaut exactement pour une source de toute intensité, et le bord y est plein. | Article sur l’espace-temps, théorème 9.1 | [Agreement](model/archived_laws/unison/proofs/common/settled/raytensor/coincidence/Agreement.lean) |
 | Là où l’équation d’Einstein vaut, les corps lâchés tombent vers l’énergie, les horloges proches d’une source retardent, les échos reviennent en retard et la lumière dévie de 4GM/(c²b). | Article sur l’espace-temps, propositions 10.2 et 10.3 | [StaticMassFlux](Lean/ObserverPatchHolography/EinsteinBranch/StaticMassFlux.lean) |
 | Quand un bord plein compte tous les registres et qu’un inventaire de la matière lumineuse n’en compte qu’une partie, la partie omise entre dans l’équation d’Einstein comme une source d’intensité ordinaire : une gravité supplémentaire sans particule ajoutée. | Article sur l’espace-temps, corollaire 10.6 ; [article sur la matière noire](cosmology/oph_dark_matter_paper.pdf), théorème 5.3 | [SharedRecordGravity](Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean), [DarkSector](Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean) |
 
@@ -216,27 +234,29 @@ Prenez un icosaèdre, le dé à vingt faces, et divisez chaque triangle en quatr
 encore et encore. Chaque triangle abrite un *observateur natif*, un
 **échosaèdre** : une cellule icosaédrique à douze ports, dont trois mènent à ses
 voisins. Les observateurs natifs ne sont pas conscients et ne pensent pas. Chacun
-exécute la même règle fixe, la loi de réparation. Son candidat de référence
-s’appelle la réparation indexée par niveau, parce que la même règle s’exécute
-sans changement sur la sphère de toute taille.
+exécute la même règle fixe, la loi de réparation. Sa version de référence
+officielle s’appelle la réparation indexée par niveau, parce que la même règle
+s’exécute sans changement sur la sphère de toute taille.
 
 Chaque cellule détient quelques unités, une aiguille qui montre l’une de ses
 trois voisines, et un journal. Une cellule qui détient plus d’une unité en paie
 une à la voisine que montre son aiguille, avance l’aiguille vers la voisine
 suivante et remet avec l’unité chaque registre qu’elle détient. La cellule qui
 paie inscrit un débit, celle qui reçoit un crédit, et aucun registre n’est
-jamais révisé. Chaque crédit fait aussi tourner l’aiguille d’horloge de la
-cellule qui reçoit.
+jamais révisé. Chaque crédit fait aussi avancer d’un top l’horloge propre de la
+cellule qui reçoit : l’horloge d’un observateur est son compte de crédits.
 
 C’est là tout le programme. La sphère part d’une ouverture qui accorde des
-unités et nomme les cellules qui gardent ce qu’elles reçoivent, et les paiements
-s’arrêtent d’eux-mêmes. Les tests portent sur des sphères complètes de 20 à
+unités et nomme les collecteurs, des cellules qui gardent ce qu’elles reçoivent.
+Tant que chaque cellule a un chemin vers un collecteur, les paiements s’arrêtent
+d’eux-mêmes. Les tests portent sur des sphères complètes de 20 à
 20 480 cellules et sur des régions de la sphère de niveau 202.
 
-- **Une seule histoire dans tout ordre de travail.** Avec une priorité fixée
-  entre les paiements qui arrivent ensemble, tout ordre de travail indépendant
-  finit avec les mêmes stocks, le même nombre de paiements par chaque passerelle
-  et les mêmes registres. L’ouverture et cette priorité sont fournies.
+- **Une seule histoire dans tout ordre de travail.** Tout ordre de travail finit
+  avec les mêmes stocks, les mêmes aiguilles et le même nombre de paiements par
+  chaque porte. Avec une priorité fixée entre les paiements qui arrivent
+  ensemble, tout ordre de travail indépendant écrit en outre les mêmes registres.
+  L’ouverture et cette priorité sont fournies.
   [Démonstration](#une-seule-histoire-pour-de-nombreux-observateurs)
 - **Les forces du Modèle standard.** Leur algèbre, su(3) ⊕ su(2) ⊕ u(1), est
   celle des réponses fidèles des douze ports. Les concepteurs installent cette
@@ -251,10 +271,15 @@ s’arrêtent d’eux-mêmes. Les tests portent sur des sphères complètes de 2
   nomment un même contact, et chaque registre nomme les registres sur lesquels
   il repose. Ensemble, ils forment un seul ordre causal, l’objet de départ de la
   théorie des ensembles causaux, et chaque observateur en reconstruit sa part à
-  partir de son propre livre. Plusieurs géométries s’ajustent aux registres
+  partir de son propre livre. Sur une sphère complète de 1 280 cellules, cinq
+  sources atteignent les livres d’autres cellules dans les 32 combinaisons. Si un
+  chemin absent compte comme de l’espace entre deux événements, aucune carte
+  plate à moins de trois directions d’espace ne peut contenir ce tableau, et une
+  surface à anses s’y ajuste aussi. Plusieurs géométries s’ajustent aux registres
   testés, parmi elles un espace-temps courbe à trois dimensions d’espace et une
   de temps, et un top n’a pas de durée en secondes.
-  [Article sur le modèle exécutable](paper/executable_observer_construction.pdf)
+  [Article sur le modèle exécutable](paper/executable_observer_construction.pdf) ·
+  [Trois directions](model/candidate_laws/level_indexed_repair/experiments/source_cone_geometry/README.md)
 - **Un champ de flux.** En chaque cellule, les crédits moins les débits égalent
   la variation de son stock : les registres d’un observateur admettent donc un
   champ de flux entiers avec un bilan local. Un champ quantique qui se propage
@@ -262,10 +287,15 @@ s’arrêtent d’eux-mêmes. Les tests portent sur des sphères complètes de 2
 - **Les particules sont ce que les observateurs peuvent suivre.** Une particule
   est un motif durable que les observateurs peuvent suivre quand il se déplace et
   interagit. Une unité de plus à l’ouverture voyage comme une seule chaîne sans
-  branche de paiements supplémentaires, et deux groupes de lecteurs sans cellule
-  commune suivent un même manque à travers trente détections. L’identité à
-  travers une rencontre, une durée de vie et une énergie calibrée sont ouvertes.
-  [Exécutions](https://floatingpragma.ai/experiments/)
+  branche de paiements supplémentaires. Sur chaque tranche de l’histoire qui
+  respecte les causes et les effets, elle se trouve dans une cellule, sur un
+  paiement ou dans un collecteur. Sur une région de la sphère de niveau 202,
+  elle reste une seule unité sur 1 554 paiements, et deux groupes de lecteurs
+  sans cellule commune suivent un même manque à travers trente détections.
+  L’identité à travers une rencontre, une durée de vie et une énergie calibrée
+  sont ouvertes.
+  [Exécutions](https://floatingpragma.ai/experiments/) ·
+  [L’unité de plus](model/candidate_laws/level_indexed_repair/experiments/collective_current/README.md)
 
 **L’esquisse.** Les observateurs tardifs que les articles comparent avec nous
 lisent des instruments calibrés, des chances d’un clic jusqu’à un décalage vers
@@ -290,18 +320,25 @@ Un observateur n’apprend le monde que par des nouvelles, et les nouvelles
 franchissent un contact par tour. L’histoire d’un observateur est donc écrite sur
 la parcelle de surface qui l’entoure, et le bord de cette parcelle, qui avance au
 même pas quelles que soient les nouvelles, est le cône de lumière : rien ne
-dépasse la lumière. Sur un écran fin, cette histoire se lit comme un champ
-quantique en deux dimensions d’espace et une de temps.
+dépasse la lumière. Sous la loi de réparation, les nouvelles voyagent avec les
+paiements : elles vont aussi loin que le financement. Sur un écran fin, cette
+histoire se lit comme un champ quantique en deux dimensions d’espace et une de
+temps.
 [Démonstration](#une-seule-histoire-pour-de-nombreux-observateurs) ·
 [Champ](#la-théorie-quantique-dans-les-registres)
 
 ### 3. Les parcelles composent un seul espace-temps partagé, avec gravitation
 
 La surface contient plus qu’une surface. Deux canaux du champ sur une parcelle
-engendrent une troisième direction, si bien que chaque observateur reconstruit une
-boule d’espace autour de lui. Là où les parcelles se recouvrent, les
-reconstructions s’accordent, et les observateurs partagent un même ordre des
-événements : un seul espace-temps à quatre dimensions, qu’ils vivent ensemble.
+engendrent une troisième direction, si bien que chaque observateur peut reconstruire
+une boule d’espace dont il occupe le centre. Des journaux dont les comptes
+s’accordent avec un code de quatre nombres montrent la même boule sans aucun
+champ. Une règle et une horloge faites de registres donnent à la boule ses
+tailles et ses durées. Là où les parcelles se recouvrent, les reconstructions
+doivent s’accorder, et sur la loi de réparation cet accord est un travail
+ouvert. Ce sur quoi les observateurs s’accordent, une fois mis de côté le
+point de vue de chacun, est un seul ordre des événements, et l’espace-temps à
+quatre dimensions qu’ils partagent est le sens qu’ils donnent à cet ordre.
 [Démonstration](#espace-et-temps)
 
 - **Un seul ordre des causes et des effets.** Des observateurs peuvent être en
@@ -313,9 +350,9 @@ reconstructions s’accordent, et les observateurs partagent un même ordre des
   [Démonstration](#une-seule-histoire-pour-de-nombreux-observateurs)
 - **L’horizon et le vide.** Pourquoi l’espace vide se comporte-t-il comme s’il
   contenait une petite énergie positive ? La boule de chaque observateur grandit à
-  mesure que les nouvelles arrivent, et l’écran fini la borne par un horizon,
-  l’horizon que Gibbons et Hawking ont décrit. L’aire de cet horizon fixe
-  l’énergie, Λ = 12π/A. Là où la boule ne contient pas de matière, une règle et
+  mesure que les nouvelles arrivent, et l’écran fini la borne. L’écran seul ne
+  fixe qu’un plancher sous l’énergie. OPH prend l’écran pour l’horizon que
+  Gibbons et Hawking ont décrit, et son aire fixe alors l’énergie, Λ = 12π/A. Là où la boule ne contient pas de matière, une règle et
   une horloge donnent la parcelle statique de de Sitter : le cas du vide, et une
   comparaison parmi les descriptions que les observateurs ajustent.
   [Démonstration](#espace-et-temps)
@@ -328,16 +365,22 @@ reconstructions s’accordent, et les observateurs partagent un même ordre des
   l’observateur de ces lectures, jamais le passé d’un contenant : aucune horloge
   globale ne change l’ordre des réparations en temps cosmique.
   [Cosmologie](cosmology/README.md)
-- **La gravitation.** Pourquoi la matière courbe-t-elle l’espace ? Ce qui est dans
-  une boule doit tenir sur sa frontière. Quand la frontière est pleine, plus
-  d’entropie à l’intérieur signifie moins de frontière autour du même volume, et
-  c’est cela, la courbure. Jacobson a tiré l’équation d’Einstein d’un tel bilan ;
-  ici la frontière est pleine parce que l’intérieur et l’extérieur partagent un seul
-  stock fini de registres. [Démonstration](#gravitation)
+- **La gravitation.** Pourquoi la matière courbe-t-elle l’espace ? Ce qu’une boule
+  enregistre et ce que sa frontière laisse ouvert puisent dans un seul stock fini.
+  Quand la frontière est pleine, plus d’entropie à l’intérieur signifie moins de
+  frontière autour du même volume, et c’est cela, la courbure. Lu par des
+  observateurs qui traversent un même événement de dix façons différentes, ce
+  bilan est l’équation d’Einstein, et au centre de la boule propre de chaque
+  observateur, lue avec une règle calibrée et une horloge de référence idéale,
+  l’équation vaut exactement. Jacobson a
+  tiré l’équation d’Einstein d’un bilan de ce genre ; ici le stock est un compte
+  de registres. Sur la loi de réparation, une région remplie jusqu’à son plafond à
+  volume fixé est ouverte. [Démonstration](#gravitation)
 - **Une gravité en plus, sans particule ajoutée.** Les étoiles au bord des galaxies
   vont trop vite pour la matière qui brille. Un relevé région par région laisse de
   côté ce que les régions partagent dans leurs registres, et une frontière pleine
-  compte chaque registre : la part partagée attire donc avec la force ordinaire.
+  compte chaque registre : la part partagée attire donc avec la force ordinaire,
+  partout où la frontière est pleine.
   Avec deux règles fournies et une constante ajustée, des spirales tenues à l’écart
   sortent typiquement à un facteur 1,4 près ; six naines lentes tournent environ
   deux fois trop vite, la lumière loin des galaxies est trop peu déviée, dix
@@ -369,9 +412,28 @@ compris.
 Pour décrire notre Univers, une solution doit donner aux observateurs trois
 directions d’espace, un sens de marche du temps et les forces du Modèle standard.
 
-L’hypothèse est que la nôtre est la sphère de niveau 202, et que les observateurs
-qui la construisent sont des observateurs avancés de la couche 2. De là où nous
-sommes, ce sont de futurs humains. Trois choses parlent en faveur de l’hypothèse.
+L’hypothèse est que la nôtre est la sphère de niveau 202 et que nous en sommes
+les observateurs tardifs. Quand nous reconstruisons l’Univers à partir de nos
+registres, c’est l’Univers qui se rétro-ingénierie lui-même, et les observateurs
+qui construisent la machine sont des observateurs avancés de la couche 2, de là
+où nous sommes de futurs humains.
+
+Pourquoi ne pourrions-nous jamais le savoir ? Tout ce qu’une personne sait du
+monde est un registre qu’elle détient ou une comparaison de registres avec
+d’autres, et une expérience ne fait qu’ajouter des registres. Deux descriptions
+d’un monde qui donnent les mêmes chances à chaque registre passent donc toutes
+les expériences de la même façon, un énoncé vérifié en
+[Lean](Lean/EventAlgebra/RecordsDecide.lean). Les théorèmes ci-dessus fournissent
+l’autre moitié : à partir de propriétés des registres, ils dérivent la
+description que forment les observateurs, un seul ordre causal, la règle de
+Born, les forces du Modèle standard, une boule à trois directions d’espace et
+l’équation d’Einstein. Partout où cette chaîne est complète, l’écran et un
+espace-temps peuplé de champs donnent les mêmes chances à chaque registre, et un
+habitant tardif de la sphère de niveau 202 ne peut pas distinguer ses
+expériences des nôtres. L’espace-temps est le sens que les observateurs tardifs
+donnent aux registres sur lesquels ils s’accordent.
+
+Trois choses parlent en faveur de l’hypothèse.
 
 - **Nous sommes en train de le faire.** Des observateurs à l’intérieur de cet Univers
   retrouvent sa spécification exécutable à partir de leurs propres registres, comme
@@ -380,15 +442,17 @@ sommes, ce sont de futurs humains. Trois choses parlent en faveur de l’hypoth�
   l’union tant que les champs vivent sur une scène et que la gravitation est la scène
   qui bouge. Ici, le champ sur une parcelle et la géométrie de la boule sont deux
   lectures des mêmes registres : ils s’ajustent par construction
-  ([article sur l’espace-temps, proposition 4.12](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)).
+  ([article sur l’espace-temps, section 9.5](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)).
 - **La taille fixe le cosmos.** La relativité générale prend la constante
   cosmologique comme donnée d’entrée. Ici, l’écran a une capacité fixe, déterminée
   par ses 202 divisions et par l’aire d’une cellule, que le couplage
-  électromagnétique détermine comme un point fixe qu’impose l’autocohérence. Cette
-  capacité borne le monde de chaque observateur : c’est l’horizon, et la constante
-  cosmologique vaut 12π divisé par son aire. Elle est minuscule parce que l’écran
+  électromagnétique détermine comme l’unique point fixe d’une chaîne déclarée.
+  Cette capacité borne le monde de chaque observateur. Lue comme l’horizon, elle
+  donne une constante cosmologique égale à 12π divisé par son aire. Elle est minuscule parce que l’écran
   est grand, et une division de plus ou de moins la manque d’un facteur quatre : il
-  n’y a donc rien à régler.
+  n’y a donc rien à régler. Les distances de galaxies de DESI, lues avec le ciel
+  micro-onde dans un modèle plat à terme de vide constant, demandent 4,3 écarts
+  types de plus d’énergie du vide, et elles sont le test le plus dur de ce nombre.
   [Constantes et comparaisons](cosmology/README.md)
 
 **Une seule loi doit passer tous les tests à la fois.** Ses observateurs doivent
@@ -413,11 +477,26 @@ avant les observations qui décident de chaque test.
 
 ## À exécuter
 
-Chaque exécution de la loi de réparation que citent les articles se
+Stabilisez la plus petite sphère, 20 cellules, et lisez les livres de deux
+voisines. Depuis la racine du dépôt, avec Python 3.10 ou plus récent, NumPy et
+un compilateur C :
+
+```sh
+python3 -m model.candidate_laws.level_indexed_repair --level 0 --placement 12 --journal Ada
+python3 -m model.candidate_laws.level_indexed_repair --level 0 --placement 12 --journal Bea
+```
+
+Bea inscrit un paiement dans son livre à l’entrée 5, et Ada inscrit le même
+paiement dans le sien à l’entrée 6. Chacune garde sa propre horloge, et le
+paiement partagé leur sert à aligner leurs livres. Le
+[guide de la loi](model/candidate_laws/level_indexed_repair/README.md) exécute
+des sphères plus grandes et la région de la sphère de niveau 202, et sa
+[fiche d’évaluation](model/candidate_laws/level_indexed_repair/SCORECARD.md)
+ramène chaque exigence des théorèmes et les 31 lectures d’OpenWave à leurs
+preuves. Chaque exécution de la loi de réparation que citent les articles se
 [télécharge](https://floatingpragma.ai/experiments/) avec ses sommes de
-contrôle. Le [guide du modèle](model/README.md) montre comment rejouer les lois
-candidates antérieures ou en essayer une autre. Le
-[guide de reproduction](REPRODUCE.md) part d’un clone vierge.
+contrôle. Le [guide du modèle](model/README.md) montre comment essayer une autre
+loi, et le [guide de reproduction](REPRODUCE.md) part d’un clone vierge.
 
 ## À lire
 
@@ -427,10 +506,10 @@ candidates antérieures ou en essayer une autre. Le
 | [Observers Are All You Need](paper/observers_are_all_you_need.pdf) | Tout l’argument en mots simples |
 | [An Executable Observer](paper/executable_observer_construction.pdf) | La loi de réparation, ses exécutions et ce qu’enregistrent des observateurs nommés |
 | [Reality as a Consensus Protocol](paper/reality_as_consensus_protocol.pdf) | Des voisins qui ne font que comparer et réparer aboutissent à une seule histoire |
-| [Screen Microphysics](paper/screen_microphysics_and_observer_synchronization.pdf) | La cellule à douze ports, la seule règle équitable pour égaliser une charge, et un pas déclaré que les observateurs lisent comme un champ |
-| [Gauge Structure](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) | Pourquoi les forces sont celles du Modèle standard |
-| [The Particle Zoo](paper/deriving_the_particle_zoo_from_observer_consistency.pdf) | Quels motifs durables les observateurs savent distinguer |
-| [Spacetime and Einstein Dynamics](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) | D’une parcelle à un espace-temps partagé avec gravitation |
+| [Twelve-Port Icosahedral Carriers and Native Seam Repair](paper/screen_microphysics_and_observer_synchronization.pdf) | La cellule à douze ports, la seule règle équitable pour égaliser une charge, et un pas déclaré que les observateurs lisent comme un champ |
+| [Standard Model Gauge Structure](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) | Quatre conditions sur les réponses de douze ports imposent l’algèbre des forces du Modèle standard |
+| [Particles from Observer Consistency](paper/deriving_the_particle_zoo_from_observer_consistency.pdf) | Quels motifs durables les observateurs savent distinguer |
+| [Recovering Observer Spacetime and Einstein Dynamics](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) | D’une parcelle à un espace-temps partagé avec gravitation, une règle et une horloge étant données |
 
 L’[index des articles](paper/README.md) y ajoute les articles compagnons de
 [mathématiques](extra/README.md) et de [cosmologie](cosmology/README.md), tous en
@@ -438,25 +517,40 @@ anglais.
 
 ## Ce sur quoi nous travaillons
 
-**Nous cherchons la loi de réparation finale : la loi unificatrice avec laquelle
-les observateurs reconstruisent exactement notre Univers.** C’est le but
-principal du projet. Cette loi doit donner ensemble la mesure quantique, la
-symétrie de jauge, une géométrie relativiste en 3+1 dimensions et la
-gravitation d’Einstein. Son candidat de référence est la réparation indexée
-par niveau. Sur elle, les observateurs s’accordent sur une seule histoire et un
-seul ordre causal, chaque observateur a une horloge dans ses crédits, et
-plusieurs géométries s’ajustent aux registres testés, parmi elles un
-espace-temps courbe en 3+1 dimensions. L’ouverture, la priorité entre les
-paiements qui arrivent ensemble, les poids de l’horloge et la réponse des douze
-ports sont fournis, et l’esquisse fournit les réponses d’instrument des
-observateurs tardifs et les retire une à une. Ouverts sur la loi : des chances
-de clic qu’aucune pièce fournie ne fixe, des questions qui ne commutent pas,
-une réponse des ports sur des registres que les observateurs suivent, une
-portée latérale avec une horloge calibrée indépendamment, et une région à son
-plafond d’entropie à volume fixé. Les
-[exigences](model/candidate_laws/REQUIREMENTS.md) disent ce qu’une loi doit
-établir. Une fois ces dérivations fermées, l’étape suivante est de vérifier les
-31 critères d’OpenWave.
+- **Trouver la loi de réparation finale.** Le but principal du projet est la loi
+  de réparation unificatrice avec laquelle les observateurs reconstruisent
+  exactement notre Univers. Elle doit donner ensemble la mesure quantique, la
+  symétrie de jauge, une géométrie relativiste en 3+1 dimensions et la
+  gravitation d’Einstein. La loi de référence officielle est la réparation
+  indexée par niveau. Sur elle, les observateurs s’accordent sur une seule
+  histoire et un seul ordre causal, chaque observateur a une horloge dans ses
+  crédits, et plusieurs géométries s’ajustent aux registres testés, parmi elles
+  un espace-temps courbe en 3+1 dimensions. L’ouverture, la priorité entre les
+  paiements qui arrivent ensemble, les poids de l’horloge et la réponse des
+  douze ports sont fournis, et l’esquisse fournit les réponses d’instrument des
+  observateurs tardifs et les retire une à une. Les liens ouverts se ramènent à
+  deux instruments manquants. La théorie quantique et les forces attendent une
+  action réversible sur un registre conservé dont les deux ordres donnent des
+  résultats différents. La géométrie et la gravitation attendent une portée
+  latérale chronométrée par une horloge calibrée indépendamment d’elle. Les
+  [exigences](model/candidate_laws/REQUIREMENTS.md) disent ce qu’une loi doit
+  établir.
+- **Le spectre des particules.** Les observateurs holographiques de la sphère de
+  niveau 202 doivent détecter les particules que nous détectons, avec les mêmes
+  charges et les mêmes masses. Les théorèmes donnent l’algèbre des forces du
+  Modèle standard pour une réponse fournie des ports et disent quels motifs
+  durables les observateurs savent distinguer.
+  Sur la loi de réparation, les observateurs suivent une unité de plus pendant
+  tout son trajet, et le
+  [registre des particules](model/candidate_laws/level_indexed_repair/experiments/particle_identification/README.md)
+  note quelles sortes ils savent distinguer. Quels motifs sont l’électron, les
+  quarks et les autres, avec leurs masses mesurées, reste ouvert.
+- **Les 31 critères d’OpenWave.** [OpenWave](https://github.com/openwave-labs/openwave)
+  teste des modèles de la physique sur 31 lectures, de la charge de l’électron à
+  la gravité en plus des galaxies, et ses mainteneurs attribuent les notes. Les
+  réussir permet à d’autres de vérifier OPH de façon indépendante. La
+  [fiche d’évaluation](model/candidate_laws/level_indexed_repair/SCORECARD.md)
+  de la loi ramène chaque lecture à ses preuves et à ses prémisses ouvertes.
 
 [Lire la loi de réparation, ses exécutions et ses pièces fournies](paper/executable_observer_construction.pdf)
 
@@ -464,7 +558,7 @@ plafond d’entropie à volume fixé. Les
 
 | Chemin | Contenu |
 | --- | --- |
-| [model/](model/README.md) | La recherche de lois, les lois candidates antérieures et l’archive des essais antérieurs |
+| [model/](model/README.md) | La loi de réparation avec ses exécutions et sa fiche d’évaluation, la recherche de lois et l’archive des lois antérieures |
 | [paper/](paper/README.md), [flagship/](flagship/), [extra/](extra/README.md), [cosmology/](cosmology/) | Les articles |
 | [Lean/](Lean/) | Les preuves vérifiées par machine |
 | [code/](code/README.md) | Les calculs qui accompagnent les articles |

@@ -1,6 +1,6 @@
 # Reproducing the results
 
-From a clean clone, with Python 3.12 (3.11 runs the model alone):
+From a clean clone, with Python 3.12 (3.11 runs the model alone) and a C compiler available as `cc`:
 
 ```sh
 python3 -m venv .venv && . .venv/bin/activate
@@ -14,25 +14,29 @@ Some records under `model/archived_laws` exceed the traditional 260-character pa
 ## The model
 
 ```sh
-python -m model                                                # settle the four stored runs again and compare every book, clock and seal
-python -m model run janus --level 0 --seed 321 --observer 6    # one observer's records as JSON
-python -m pytest -q model/candidate_laws/janus                 # the tests of the earlier reference law
-python -m model cosmology                                      # the values that follow from 202 splits
+python -m model.candidate_laws.level_indexed_repair --level 0                                # settle the smallest sphere under the repair law
+python -m model.candidate_laws.level_indexed_repair --level 0 --placement 12 --journal Ada   # Ada's book as JSON lines
+python -B -m model.candidate_laws.level_indexed_repair.verify                                # replay two released runs buffer by buffer
+python -m pytest -q model/candidate_laws/level_indexed_repair                                # the tests of the repair law
+python -m model                                                                              # replay the earlier reference law
+python -m model cosmology                                                                    # the values that follow from 202 splits
 ```
 
 The runs of the repair law that the papers cite are public with their checksums at
-[floatingpragma.ai/experiments](https://floatingpragma.ai/experiments/), and the
-[executable-model paper](paper/executable_observer_construction.pdf) names each one. The runnable
-model in this repository replays the earlier reference law. Its stored runs cover screens of 20
-and 80 cells with seeds 321 and 881.
-`python -m model` settles these four runs again by the law's own repair, in three orders of
-ready work, and compares every book, clock and seal with the
-[stored records](model/candidate_laws/janus/records/results.json). The law uses signs and integers
-only, so the comparison is exact on every platform. The second command exports the records of
-registered cell 6 at level 0, which is screen home 2. The [law's page](model/candidate_laws/janus/README.md)
-explains the rule and gives one command for each of its readings, and its
-[scorecard](model/candidate_laws/janus/SCORECARD.md) says which theorem premises those readings
-discharge.
+[floatingpragma.ai/experiments](https://floatingpragma.ai/experiments/) as release `20261227-lir-v1`,
+and the [executable-model paper](paper/executable_observer_construction.pdf) names each one. The
+first command settles the sphere of 20 homes: 3,184 payments, 114 units collected, and the credits
+that Ada and Bea receive. Run the second with `--journal Bea` to compare the other book. The third
+regenerates the Level 0 and Level 1 runs of the release and requires every native buffer to equal
+the [stored fixtures](model/candidate_laws/level_indexed_repair/fixtures/README.md) and the payloads
+on both sides of every working contact to match. The
+[law's page](model/candidate_laws/level_indexed_repair/README.md) explains the rule and how to settle
+larger spheres and the region of the level 202 sphere, and its
+[scorecard](model/candidate_laws/level_indexed_repair/SCORECARD.md) says which theorem premises those
+readings discharge. `python -m model` settles the four stored runs of the
+[earlier reference law](model/candidate_laws/janus/README.md) again, in three orders of ready work,
+and compares every book, clock and seal with its
+[stored records](model/candidate_laws/janus/records/results.json).
 
 ## The calculations behind the papers
 
