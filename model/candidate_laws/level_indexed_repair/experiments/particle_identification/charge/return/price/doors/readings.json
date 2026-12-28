@@ -1,0 +1,214 @@
+{
+  "banks": 30,
+  "batch_assays": 450,
+  "endpoint_clock_batch_assays": 20,
+  "external_clock_cuts": [
+    0,
+    1,
+    2
+  ],
+  "identical_at_both_priorities": {
+    "0/1/32670725/0/blank": {
+      "batch": [
+        2,
+        3,
+        4
+      ],
+      "serial": [
+        2,
+        3,
+        3
+      ]
+    },
+    "0/1/32670725/0/flight": {
+      "batch": [
+        1,
+        2,
+        3
+      ],
+      "serial": [
+        1,
+        2,
+        3
+      ]
+    },
+    "0/1/32670748/0/blank": {
+      "batch": [
+        2,
+        3,
+        4
+      ],
+      "serial": [
+        2,
+        3,
+        3
+      ]
+    },
+    "0/1/32670748/0/flight": {
+      "batch": [
+        1,
+        2,
+        3
+      ],
+      "serial": [
+        1,
+        2,
+        2
+      ]
+    },
+    "0/1/32670748/1/blank": {
+      "batch": [
+        2,
+        3,
+        4
+      ],
+      "serial": [
+        2,
+        3,
+        3
+      ]
+    },
+    "0/1/32670748/1/flight": {
+      "batch": [
+        2,
+        3,
+        4
+      ],
+      "serial": [
+        2,
+        3,
+        3
+      ]
+    },
+    "1/0/32670748/0/blank": {
+      "batch": [
+        2,
+        3,
+        4
+      ],
+      "serial": [
+        2,
+        3,
+        3
+      ]
+    },
+    "1/0/32670748/0/flight": {
+      "batch": [
+        2,
+        3,
+        4
+      ],
+      "serial": [
+        2,
+        3,
+        3
+      ]
+    },
+    "1/1/32670725/0/blank": {
+      "batch": [
+        2,
+        3,
+        4
+      ],
+      "serial": [
+        2,
+        3,
+        3
+      ]
+    },
+    "1/1/32670725/0/flight": {
+      "batch": [
+        1,
+        2,
+        3
+      ],
+      "serial": [
+        1,
+        2,
+        3
+      ]
+    },
+    "1/1/32670748/0/blank": {
+      "batch": [
+        2,
+        3,
+        4
+      ],
+      "serial": [
+        2,
+        3,
+        3
+      ]
+    },
+    "1/1/32670748/0/directA": {
+      "batch": [
+        1,
+        2,
+        3
+      ],
+      "serial": [
+        1,
+        2,
+        2
+      ]
+    },
+    "1/1/32670748/0/directAB": {
+      "batch": [
+        3,
+        1,
+        2
+      ],
+      "serial": [
+        2,
+        1,
+        1
+      ]
+    },
+    "1/1/32670748/0/directB": {
+      "batch": [
+        1,
+        2,
+        3
+      ],
+      "serial": [
+        1,
+        2,
+        2
+      ]
+    },
+    "1/1/32670748/0/flight": {
+      "batch": [
+        1,
+        2,
+        3
+      ],
+      "serial": [
+        1,
+        2,
+        2
+      ]
+    }
+  },
+  "physical_endpoint_clock": {
+    "0": {
+      "elapsed_B_credits": 1,
+      "extraction_at_B_credit": 2,
+      "local_meter_price": 2,
+      "recovery_at_B_credit": 1,
+      "timing_paid_contacts": 0
+    },
+    "1": {
+      "elapsed_B_credits": 3,
+      "extraction_at_B_credit": 4,
+      "local_meter_price": 2,
+      "recovery_at_B_credit": 1,
+      "timing_paid_contacts": 122
+    }
+  },
+  "serial_assays": 90,
+  "target_order": [
+    32674358,
+    32674400,
+    32676936
+  ]
+}

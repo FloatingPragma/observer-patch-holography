@@ -18,6 +18,10 @@ The result covers all 24 returns and 16 other scientific flights on the intact f
 
 **The absolute assay offset moved.** This part of the original forecast failed. The 85 original hand tables give raw residue 2 on every new blank and 0 on every scientific shot. Subtracting the new matched blank modulo three gives +1 on every scientific shot, including the six cut controls, and zero on all direct standards. The earlier apparatus gave raw blank 0. The new leads redirect the initial hands of seven assay stations that had made no payment during the held setup and scientific paths. Reading their *first actual paid doors* in the complete old and new blank sequences gives changes of **1, 2, 1, 2, 2, 0, 0** in ascending physical station order, totaling 2 modulo three. The original 85 offsets and the fixed reference donor are used throughout. All scientific, recovery and charge comparisons concern one designed source and one apparatus. They supply neither a physical conversion to joules nor the source's electric charge or rest mass.
 
+## Changing the task or its date
+
+[Three-door tests](doors/README.md) give the same one-grant saving on each of the three next-service tasks. A returning payment changes the amount of external funding needed during serial extraction. Adding the meter's receipts up to the issue recovers the independent batch threshold in [270 of 270 comparisons](doors/CLOCK.md).
+
 ## Reproduce
 
 From this directory run `python3 -I -S -B read.py` to verify both ends of every working contact, the published held words, every task and route, and the remeasured opening offset. Run `python3 -I -B price.py` with Python 3.11 or later, NumPy and a C11 compiler to regenerate the 46 preparations with six exposures each and compare the two physical collars of widths five and eight. Working recipients are checked against the physical Level 202 chart. The acquisition rejects any debit to an omitted working station. [Native acquisition](price.py) · [Independent reader](read.py)
