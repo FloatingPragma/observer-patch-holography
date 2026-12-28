@@ -7,7 +7,7 @@
     "OW-15",
     "OW-30"
   ],
-  "preparation": "Compare one extra grant during a finite background with a separate cleared reference. The excess is identified by outgoing door ordinals and matched receipts. A separate Level 202 pulse mixture is scored at receiver 162.",
+  "preparation": "Compare one extra grant during a finite background with a separate cleared reference. The excess is identified by outgoing door ordinals and matched receipts. Separate preparations compare pulse mixtures at 162 on Level 202 and five flights at 4147 on a complete Level 4 sphere.",
   "scope": "Predicts local notebook credits and entries of the moving excess under fixed background grants, cyclic doors and full clearance. The clock measures its station’s receipts. A calibrated phase or energy of the excitation remains open.",
   "frames": [
     {
@@ -521,6 +521,58 @@
         }
       ],
       "evidence": "../../particle_identification/photon/angular_aperture/work/pulse_mixture/README.md"
+    },
+    {
+      "label": "[OW-02] [OW-15] Test five flights at one catcher",
+      "substrate": "On a complete Level 4 sphere, release a unit on four long prepared paths or a two-payment reference. All five finish with 4156 paying 4147.",
+      "observer": "Observer 4147 tries to pay 4684 after capture",
+      "clock": "4147 receives on credit 1. With one follow-up grant, 4684 confirms on its own credit 1.",
+      "reading": "Zero follow-up grants yield no task on any route. One grant yields a task on all five, or none with the source dark. With one marker at the last payer, each detector records identical compact words across routes. Elastic scattering and particle identification remain open.",
+      "values": [
+        {
+          "label": "Recorded interior turns on the four long routes",
+          "value": "1835 / 1834 / 1836 / 1838"
+        },
+        {
+          "label": "Thresholds assuming elastic kinematics and the electron anchor (MeV)",
+          "value": "938.271 / 938.345 / 939.562 / 939.608"
+        },
+        {
+          "label": "Reference turns",
+          "value": "1"
+        },
+        {
+          "label": "One grant after direct placement at the catcher",
+          "value": "1 task"
+        }
+      ],
+      "evidence": "../../../openwave/recoil_comparison/port_tracks/README.md"
+    },
+    {
+      "label": "[OW-02] [OW-15] Which route should deliver softer photons?",
+      "substrate": "One grant sends route A through three different-door turns. Route B makes one same-door return and one different-door turn. Both finish at the same catcher.",
+      "observer": "Catcher 4147 and witness 4684",
+      "clock": "4147 receives on credit 1 on either route. One extra grant pays 4684 on its first credit.",
+      "reading": "A sensitive soft-photon counter could distinguish the two angle choices with matched incident spectra and elastic scattering on resting targets of the same species. The installed work detector ties even with the marker removed. The soft-photon rate remains unmeasured.",
+      "values": [
+        {
+          "label": "Recorded path A",
+          "value": "4129 → 4134 → 4133 → 4156 → 4147"
+        },
+        {
+          "label": "Recorded path B",
+          "value": "4156 → 4159 → 4156 → 4147"
+        },
+        {
+          "label": "Higher predicted soft count · icosahedral bearings",
+          "value": "A"
+        },
+        {
+          "label": "Higher predicted soft count · bearings 120° apart",
+          "value": "B"
+        }
+      ],
+      "evidence": "../../../openwave/recoil_comparison/port_tracks/short_control/README.md"
     }
   ]
 }

@@ -9,7 +9,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from predict import closing_counts, digest
+from predict import closing_counts, digest  # noqa: E402
 
 
 def card(label, substrate, observer, clock, reading, values):
@@ -25,6 +25,51 @@ def card(label, substrate, observer, clock, reading, values):
 
 def stamp(pair):
     return f"entry {pair[0]}, credit {pair[1]}"
+
+
+def port_track_cards():
+    folder = HERE.parents[2] / "openwave/recoil_comparison/port_tracks"
+    result = runpy.run_path(str(folder / "read.py"))["audit"]()
+    assert result == json.loads((folder / "readings.json").read_bytes())
+    tracks = result["tracks"]
+    cases = ("p-low", "p-high", "n-low", "n-high")
+    turns = " / ".join(str(tracks[key]["different"] + tracks[key]["returns"]) for key in cases)
+    thresholds = [f"{float(tracks[key]['idealThresholdMeV']):.3f}" for key in cases]
+    payer, catcher, witness = result["referencePayer"], result["end"], result["witness"]
+    cut = card(
+        "[OW-02] [OW-15] Test five flights at one catcher",
+        f"On a complete Level 4 sphere, release a unit on four long prepared paths or a two-payment reference. All five finish with {payer} paying {catcher}.",
+        f"Observer {catcher} tries to pay {witness} after capture",
+        f"{catcher} receives on credit 1. With one follow-up grant, {witness} confirms on its own credit 1.",
+        "Zero follow-up grants yield no task on any route. One grant yields a task on all five, or none with the source dark. With one marker at the last payer, each detector records identical compact words across routes. Elastic scattering and particle identification remain open.",
+        [
+            ("Recorded interior turns on the four long routes", turns),
+            ("Thresholds assuming elastic kinematics and the electron anchor (MeV)", " / ".join(thresholds)),
+            ("Reference turns", tracks["reference"]["different"] + tracks["reference"]["returns"]),
+            ("One grant after direct placement at the catcher", "1 task"),
+        ],
+    )
+    cut["evidence"] = "../../../openwave/recoil_comparison/port_tracks/README.md"
+    short = folder / "short_control"
+    result = runpy.run_path(str(short / "check.py"))["check"]()
+    assert result == json.loads((short / "readings.json").read_bytes())
+    route_a, route_b = (result["routes"][key] for key in ("A", "B"))
+    assert route_a[-2:] == route_b[-2:] == [payer, catcher]
+    comparison = card(
+        "[OW-02] [OW-15] Which route should deliver softer photons?",
+        "One grant sends route A through three different-door turns. Route B makes one same-door return and one different-door turn. Both finish at the same catcher.",
+        f"Catcher {catcher} and witness {witness}",
+        f"{catcher} receives on credit 1 on either route. One extra grant pays {witness} on its first credit.",
+        "A sensitive soft-photon counter could distinguish the two angle choices with matched incident spectra and elastic scattering on resting targets of the same species. The installed work detector ties even with the marker removed. The soft-photon rate remains unmeasured.",
+        [
+            ("Recorded path A", " → ".join(map(str, route_a))),
+            ("Recorded path B", " → ".join(map(str, route_b))),
+            ("Higher predicted soft count · icosahedral bearings", "A"),
+            ("Higher predicted soft count · bearings 120° apart", "B"),
+        ],
+    )
+    comparison["evidence"] = "../../../openwave/recoil_comparison/port_tracks/short_control/README.md"
+    return [cut, comparison]
 
 
 def storage_clock_card():
@@ -693,11 +738,12 @@ def deck():
     )
     pulse["evidence"] = "../../particle_identification/photon/angular_aperture/work/pulse_mixture/README.md"
     frames.append(pulse)
+    frames.extend(port_track_cards())
     return dict(
         id="flight-clocks",
         title="Can a station forecast when the moving excess leaves?",
         rows=["OW-02", "OW-03", "OW-15", "OW-30"],
-        preparation="Compare one extra grant during a finite background with a separate cleared reference. The excess is identified by outgoing door ordinals and matched receipts. A separate Level 202 pulse mixture is scored at receiver 162.",
+        preparation="Compare one extra grant during a finite background with a separate cleared reference. The excess is identified by outgoing door ordinals and matched receipts. Separate preparations compare pulse mixtures at 162 on Level 202 and five flights at 4147 on a complete Level 4 sphere.",
         scope="Predicts local notebook credits and entries of the moving excess under fixed background grants, cyclic doors and full clearance. The clock measures its station’s receipts. A calibrated phase or energy of the excitation remains open.",
         frames=frames,
     )

@@ -1,0 +1,7 @@
+# Test a surplus and a vacancy with opposite signed readings
+
+Use the independently calibrated modulo-three inventory on the 36-site support. Choose source S and resting target T with the same nonzero stock coefficient q. On a one-resident background independently grant one surplus at S or prepare one vacancy at T. Cross both switches. In the joint preparation the initial differences should be +q at S and −q at T, and the differences in available work should have opposite signs. The missing resident is supplied as a preparation.
+
+Use the two- and four-contact arcs of one physical hexagon to take the surplus to T by ordinary service. The short arc has weights (q,0,q), the other (q,0,−q,0,q). Hold fixed an onward witness at T's third neighbour. Enroll both signs of q, both receiving priorities, and two physical collars. Choose the fixtures from the calibrated graph before running the science bank.
+
+Predict all four arms. The paired flight should remove all holding differences on reaching T, and a source alone should reach the onward witness. The signed reading transfers on a payment to v by q(v). Predict the residuals at every reporter on both routes, including the return of T's initial sign to baseline. Check the stocks by pricing work on separate copies and the ready doors through the 85-reporter comparison. Keep quiet controls through clearance. Test the import for identifying a disappearing conjugate pair and a light quantum using the kinds of measurements actually made.

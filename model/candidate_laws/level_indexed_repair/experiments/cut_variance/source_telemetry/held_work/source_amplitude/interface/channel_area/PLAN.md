@@ -1,0 +1,5 @@
+# A paid word for a privately recorded count
+
+Use the sixteen four-grant preparations on bounded Level 202 opening 1501. Hold the source and all non-root services fixed. At each tree root retain its own count before any 15–30 payment. Observer 30 sends its parity on the shared door. Observer 15 encodes its count in a prefix word chosen using only its received hint and local count. One complete three-door turn issues each digit in one of two windows bracketed by the receiver’s local admissions. Set all funding and the number of available windows before the source is read.
+
+**2a.** Check bilateral tickets, elapsed receipt credits, funding and exact decoding. Compare a code that expects equal parities, a code that expects opposite parities and a constant hint. Work is the number of actual forward payments across 15–30 per reported count. **2b.** Compare its dependence on source exposure with the entropy prediction for the common face. For independent repeated preparations bound the finite coding error from the measured count table. Each native run tests a single preparation.

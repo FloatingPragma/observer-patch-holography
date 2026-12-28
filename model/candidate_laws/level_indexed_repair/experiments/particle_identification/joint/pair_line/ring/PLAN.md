@@ -1,0 +1,9 @@
+# A complete turn at every payer, with the funding held equal
+
+**1, 2a and 2b.** From the previously calibrated Level 202 geometry select a six-cycle with both signs on the ring, six distinct working exterior neighbours and no chords. In cyclic order use 32670721, 33358336, 33363969, 33360896, 32674305, 32676864. At each ring site put its external door third; each exterior neighbour points back to the ring. Put one resident on each ring site, leaving the exterior neighbours vacant. Other working stocks start empty.
+
+Compare six simultaneous one-unit admissions to the ring with six admissions to the exterior neighbours on an identical opening. The latter should fill the six vacancies quietly. Against this quiet reference the former begins with six surpluses and six holes. Predict that ordinary science completes exactly three issues per ring site, paying each of its neighbours once and restoring all stocks and ready doors to the quiet reference. No further source grant enters. Determine local ternary increments at admission and clearance using the signed roster, independently paid door assays and stock challenges. Retain the original positive tickets and local credits.
+
+After clearance interrogate the twelve sites on separate copies. Launch a fresh grant at the first ring site on another copy and compare every new direction and receipt from the new local clock origins. Test what the same future permissions establish if they ignore earlier tickets. Distinguish that claim from comparing absolute clocks or paying to report an earlier receipt.
+
+Controls omit all admissions, put grants on both ring and exterior, omit the grant on 33358336, or turn just that site's initial hand to put the exterior first. Verify the real stopping conditions and remaining differences for each. Run both reception priorities and physical collars of widths five and nine.
