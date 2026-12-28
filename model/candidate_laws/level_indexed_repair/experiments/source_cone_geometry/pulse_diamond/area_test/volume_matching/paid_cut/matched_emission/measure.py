@@ -33,11 +33,25 @@ def ticket_meter():
     # an explicit argument of take so a one-packet tag never arms the sender.
     src = (LAW / "service.c").read_text()
     instrument = """
-static int door=-1;
+static int door=-1, length=1, reversed=0;
 static int64_t ordinal=-1;
 void select_ticket(int side, int64_t number) {door=side; ordinal=number;}
+void select_train(int count, int reverse) {length=count; reversed=reverse;}
+static int second_door=-1, second_length=0;
+static int64_t second_start=-1;
+void second_train(int side, int64_t start, int count) {
+    second_door=side; second_start=start; second_length=count;
+}
 static int packet(Bank *b,int h,int k,int64_t number) {
-    return b->mask[h] | (h==434 && k==door && number==ordinal);
+    int64_t i=number-ordinal;
+    int64_t j=number-second_start;
+    int payload=b->mask[h];
+    if (h!=434) return payload;
+    if (k==door && i>=0 && i<length)
+        payload |= 1 << (reversed ? length-1-i : i);
+    if (k==second_door && j>=0 && j<second_length)
+        payload |= 1 << (length+(reversed ? second_length-1-j : j));
+    return payload;
 }
 """
     substitutions = [
@@ -80,6 +94,10 @@ static int packet(Bank *b,int h,int k,int64_t number) {
         lib = C.CDLL(str(binary))
     lib.select_ticket.argtypes = [C.c_int, C.c_int64]
     lib.select_ticket.restype = None
+    lib.select_train.argtypes = [C.c_int, C.c_int]
+    lib.select_train.restype = None
+    lib.second_train.argtypes = [C.c_int, C.c_int64, C.c_int]
+    lib.second_train.restype = None
     lib.advance.argtypes = [
         C.POINTER(View),
         C.c_int,
