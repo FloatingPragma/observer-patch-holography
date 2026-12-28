@@ -682,6 +682,47 @@ def deck():
             ],
         )
     )
+    range_folder = incidence / "matched_probe" / "range_reading"
+    marks = checked_readings(
+        range_folder, "read_marks.py", "check", "marked-readings.json"
+    )
+    probe, source = pairs["probes"][0], pairs["sources"][0]
+
+    def returns(caller, priority):
+        return [
+            x["callerFirstJointReceipt"]["credit"]
+            for x in marks["settings"]
+            if x["caller"] == caller and x["priority"] == priority
+        ]
+
+    frames.append(
+        card(
+            "Compare the positive probe’s marked echo and work price [OW-20]",
+            "Prepare the same positive source and probe on both guides. On a signal copy give each "
+            "a distinct message bit and fund only the caller. On a separate work copy pay the meter’s task.",
+            f"Probe {probe}, source {source} and work meter {pairs['detector']}",
+            "The caller counts incoming payments between its first question and its first receipt "
+            "carrying both bits. The source answers on the first issue after receiving the question.",
+            "The probe hears the same first return on its own clock, while the price changes when "
+            "the two guides are exchanged. Removing the source’s reply mark erases the answer "
+            "with every paid contact preserved. The reverse caller and the alternate priority can distinguish the guides.",
+            [
+                (
+                    "Probe’s first marked return · straight, exchanged",
+                    returns(probe, 0),
+                ),
+                (
+                    "Price in additional units · straight, exchanged",
+                    [first[0][0], swapped[0][0]],
+                ),
+                ("Source’s first marked return as caller", returns(source, 0)),
+                (
+                    "Probe’s first marked return at alternate priority",
+                    returns(probe, 1),
+                ),
+            ],
+        )
+    )
     return dict(
         id="signed-source",
         title="Do extra and missing grants turn equally far?",

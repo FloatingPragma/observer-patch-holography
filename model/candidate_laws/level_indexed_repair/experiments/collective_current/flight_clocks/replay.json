@@ -448,6 +448,31 @@
           "value": "1"
         }
       ]
+    },
+    {
+      "label": "Change the period after the work report arrives",
+      "substrate": "Station 7 holds one unit from 18 and later pays 16. After the two reports arrive at 5, the detector samples one or three ordinary pulses per reported tick.",
+      "observer": "Observers 5 and 12 each issue a sample payment. Their payees confirm the two doors.",
+      "clock": "0 counts receipts from 3 between its acknowledgment from 7 and its payment back to 7.",
+      "reading": "Five held intervals follow either period. Both settings use the same source, reports and total detector work. Delaying the first report makes both settings read zero at every interval. A source-sensitive phase measurement remains open.",
+      "values": [
+        {
+          "label": "Period · one pulse / three pulses per tick",
+          "value": "9 / 3 ticks"
+        },
+        {
+          "label": "Positions at 9–13 ticks · one pulse",
+          "value": "0, 1, 2, 3, 4"
+        },
+        {
+          "label": "Positions at 9–13 ticks · three pulses",
+          "value": "0, 3, 6, 0, 3"
+        },
+        {
+          "label": "Detector issues at 5 / at 12",
+          "value": "41 / 14"
+        }
+      ]
     }
   ]
 }

@@ -44,3 +44,5 @@ The waiting apparatus selects which eligible stations may pay. Every issued unit
 Run `python3 -IBS read.py` for the cold reader. For fresh acquisition run `python3 -IB acquire.py --seed 1879` and repeat with `--seed 1901`. From the repository’s `Lean/` directory, `lake env lean ../model/candidate_laws/level_indexed_repair/experiments/local_service/screening/TwoGateCount.lean` checks the counting theorem. The [first opening](books-1879.json.gz) and [second opening](books-1901.json.gz) contain the per-contact counts from both endpoints on every exposure, with every compact word for both calibrations and source 2.
 
 On a bounded Level 202 patch, receivers 0 and 5 use the same count bound to identify either of two single funded stations among 6,424 possibilities with the grant size withheld. [Level 202 records and controls](level202/README.md)
+
+Two new grants exchange the donors and the receivers. The predicted changes of −1,480 and +1,480 both occur. [Work at the two held receivers](neutral_field/README.md)

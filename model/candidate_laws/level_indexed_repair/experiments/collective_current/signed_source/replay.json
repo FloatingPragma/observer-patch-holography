@@ -484,6 +484,31 @@
           "value": "2 / 1"
         }
       ]
+    },
+    {
+      "label": "Compare the positive probe’s marked echo and work price [OW-20]",
+      "substrate": "Prepare the same positive source and probe on both guides. On a signal copy give each a distinct message bit and fund only the caller. On a separate work copy pay the meter’s task.",
+      "observer": "Probe 33360896, source 32676884 and work meter 32676891",
+      "clock": "The caller counts incoming payments between its first question and its first receipt carrying both bits. The source answers on the first issue after receiving the question.",
+      "reading": "The probe hears the same first return on its own clock, while the price changes when the two guides are exchanged. Removing the source’s reply mark erases the answer with every paid contact preserved. The reverse caller and the alternate priority can distinguish the guides.",
+      "values": [
+        {
+          "label": "Probe’s first marked return · straight, exchanged",
+          "value": "[62, 62]"
+        },
+        {
+          "label": "Price in additional units · straight, exchanged",
+          "value": "[1, 0]"
+        },
+        {
+          "label": "Source’s first marked return as caller",
+          "value": "[61, 53]"
+        },
+        {
+          "label": "Probe’s first marked return at alternate priority",
+          "value": "[64, 63]"
+        }
+      ]
     }
   ]
 }
