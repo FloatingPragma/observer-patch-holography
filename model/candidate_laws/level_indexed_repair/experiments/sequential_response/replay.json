@@ -1,0 +1,122 @@
+{
+  "id": "sequential-response",
+  "title": "What changes when observer 2 reads the middle sign?",
+  "rows": [
+    "OW-03",
+    "OW-04"
+  ],
+  "preparation": "A whole Level 0 sphere supplies four enrolled donor histories and one isolated probe per exposure. Observer 2 reads its three successive incoming doors.",
+  "scope": "A physically transported sign, an equal-budget disturbance, and an identity control. Material phase, equal modular intervals and a rest-energy frequency remain open.",
+  "frames": [
+    {
+      "label": "Release one unit",
+      "substrate": "Settle the entire Level 0 sphere, clear a grant at 9, then give one unit to 2.",
+      "observer": "Observer 2",
+      "clock": "Credits 99, 100, 101",
+      "reading": "Its incoming doors read −, −, +. The one extra unit funds every ticket until collection.",
+      "values": [
+        {
+          "label": "Paid transfers",
+          "value": "110"
+        },
+        {
+          "label": "First return after midpoint",
+          "value": "From 1, positive"
+        }
+      ]
+    },
+    {
+      "label": "Make a copy at the midpoint",
+      "substrate": "On a fresh fork, 2 sets a reserved label when the second sign is negative. Its next debit carries the mark.",
+      "observer": "Observers 2 and 1",
+      "clock": "2 at credit 100 · 1 at credit 103, entry 208",
+      "reading": "The neighbour can check the mark on an ordinary paid ticket. With the switch disabled this same ticket is clear.",
+      "values": [
+        {
+          "label": "Reported sign",
+          "value": "Negative"
+        }
+      ]
+    },
+    {
+      "label": "Read the mark on return",
+      "substrate": "The original arrives from 1 on the same door in both switch settings.",
+      "observer": "Observer 2",
+      "clock": "Credit 101, entry 205",
+      "reading": "The incoming payload reports the negative middle sign while the arrival door itself says positive.",
+      "values": [
+        {
+          "label": "With the negative-sign switch",
+          "value": "Marked"
+        },
+        {
+          "label": "With the positive-sign switch",
+          "value": "Clear"
+        }
+      ]
+    },
+    {
+      "label": "Ignore the copied sign",
+      "substrate": "Repeat with donors 9, 4, 25 and 12. Only the optional payload annotation changes.",
+      "observer": "Observer 2 and the matched payers",
+      "clock": "First three local receipts of each release",
+      "reading": "The first and last doors agree once in four with either switch setting. The hypothesized sharp stationary rotation would give 5/8 after an intervening read.",
+      "values": [
+        {
+          "label": "First adjacent repeats",
+          "value": "3/4"
+        },
+        {
+          "label": "Next adjacent repeats",
+          "value": "0/4"
+        },
+        {
+          "label": "Endpoint repeats",
+          "value": "1/4"
+        },
+        {
+          "label": "Paid transfers across four flights",
+          "value": "441"
+        }
+      ]
+    },
+    {
+      "label": "Spend another unit after the debit",
+      "substrate": "On the donor-9 opening, 2 pays 1 immediately after the midpoint. Admit a fresh unit at 2.",
+      "observer": "Observers 2, 1 and 20",
+      "clock": "2 after its debit at credit 100; subsequent receipts 101–103",
+      "reading": "The two units meet at 20. The original can first return from 7 or 13, both negative, or go to collection. Its first return cannot be the later positive ticket.",
+      "values": [
+        {
+          "label": "First three arrivals after the cut",
+          "value": "−, −, +"
+        },
+        {
+          "label": "Original first return is positive, deferred",
+          "value": "3/4"
+        },
+        {
+          "label": "Original first return is positive, early",
+          "value": "2/4"
+        }
+      ]
+    },
+    {
+      "label": "Check whose ticket came back",
+      "substrate": "On the held seed 1477, use query 1 and a preparation grant at 9 or 12. Early funding produces a marked arrival from 13.",
+      "observer": "Observer 2",
+      "clock": "Credit 101 in both trials",
+      "reading": "The complete books assign this ticket to the extra unit. The original goes to collection without returning.",
+      "values": [
+        {
+          "label": "Marked reference receipts",
+          "value": "2/2"
+        },
+        {
+          "label": "Third receipts in the isolated controls",
+          "value": "0/2"
+        }
+      ]
+    }
+  ]
+}

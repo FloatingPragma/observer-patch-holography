@@ -1,0 +1,118 @@
+{
+  "id": "third-direction",
+  "title": "Can four lights distinguish a plane from space?",
+  "rows": [
+    "OW-21",
+    "OW-27"
+  ],
+  "preparation": "On settled whole Level 0, stations 17, 20, 31 and 34 offer four different markers during the same 178-unit release at station 0. A separate ordinary Level 3 run tests five installed sources.",
+  "scope": "The receipts exclude two ideal flat 2+1 light-front models if their optical assumptions hold. Relayed marked payments also admit a line with extra possible causal links. Physical light-front calibration remains open.",
+  "frames": [
+    {
+      "label": "Read four switches on the same flight",
+      "substrate": "On opening 1901, enable A, B, C and D on the four source registers. Only an actual received packet can add a tag to another station\u2019s notebook.",
+      "observer": "Thirty-four stations outside the four sources",
+      "clock": "Each station\u2019s own paid receipts after the grant",
+      "reading": "Pooling the receipts gives every possible combination of four previously seen markers.",
+      "values": [
+        {
+          "label": "Positive receipts",
+          "value": "5562"
+        },
+        {
+          "label": "Distinct combinations",
+          "value": "16"
+        }
+      ]
+    },
+    {
+      "label": "Hear D and A before B and C",
+      "substrate": "Station 34 supplied D. Station 17 supplied A. Station 11 now pays 14 on side 0.",
+      "observer": "Station 14",
+      "clock": "D at credit 98, A at credit 99",
+      "reading": "14 records D and A alone once. The incoming payment carries A. Its earlier paid receipt accounts for D.",
+      "values": [
+        {
+          "label": "Local entry",
+          "value": "200"
+        },
+        {
+          "label": "Payer\u2019s ticket ordinal",
+          "value": "38"
+        },
+        {
+          "label": "Occurrences of this combination",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "label": "Remove that one observation",
+      "substrate": "Place four simultaneous point emitters on a plane. Test which groups of emitters can reach an event by direct light.",
+      "observer": "A proposed independent light-front detector",
+      "clock": "Model flight times in a single common rest frame",
+      "reading": "Explicit plane circles reproduce all fifteen other subsets. Direct light from tetrahedral emitters can give all sixteen in three spatial dimensions.",
+      "values": [
+        {
+          "label": "Subsets in the planar control",
+          "value": "15"
+        },
+        {
+          "label": "Subsets in the tetrahedral control",
+          "value": "16"
+        }
+      ]
+    },
+    {
+      "label": "Change the opening or withhold D",
+      "substrate": "Keep the four sources and use opening 1879. Separately return to 1901 and withhold station 34\u2019s mark while leaving every payment funded.",
+      "observer": "The same non-source stations",
+      "clock": "The corresponding positive receipts on each opening",
+      "reading": "Each control yields eight distinct records. With D off every subset of A, B and C occurs.",
+      "values": [
+        {
+          "label": "1879, four switches",
+          "value": "8"
+        },
+        {
+          "label": "1901, three switches",
+          "value": "8"
+        }
+      ]
+    },
+    {
+      "label": "Let addressed signals use relays",
+      "substrate": "Place all working stations at different points on a line. Allow each station to forward what it has learned at a later paid appointment.",
+      "observer": "The same 38 payment books in a model control",
+      "clock": "All local entry orders retained, proper tick rates free",
+      "reading": "Every matched transfer can travel at unit speed along the line. The combined front follows the relay schedule. This control allows unused causal opportunities.",
+      "values": [
+        {
+          "label": "Matched working payments",
+          "value": "6081"
+        },
+        {
+          "label": "Preserved notebook entries",
+          "value": "12340"
+        }
+      ]
+    },
+    {
+      "label": "Check five native sources",
+      "substrate": "Use the ordinary stock-four opening on the complete Level 3 sphere, with its own five installed labels.",
+      "observer": "Non-source receivers on opening 1477",
+      "clock": "Their own successful receipts during cold settlement",
+      "reading": "All 32 groups occur. An ideal three-dimensional front instrument would admit at most 31. Paid tags alone cannot establish physical dimension.",
+      "values": [
+        {
+          "label": "Positive receipts",
+          "value": "4934576"
+        },
+        {
+          "label": "Distinct groups",
+          "value": "32"
+        }
+      ]
+    }
+  ]
+}
