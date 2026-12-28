@@ -1,0 +1,18 @@
+# Does matching the unfinished stock match every ready door?
+
+At 1,094 of 1,111 enrolled first visits it does. The other **17 visits**, all on bounded opening 1501, retain different ready doors despite identical ordinary unit holdings across the whole screen. The [enrolment](PLAN.md) selects home 154 on 1501 by minimum ID for a fresh comparison. This control uses RER release `5b9b5f0e8526e47826f2ba055956e2318506380d` and the two archives named in the [results](readings.json).
+
+| Opening | Common eligible holders | First visits with different doors | Length of each remaining paid flight after first absorption, 4-first / 6-first | Identical final sequence |
+| --- | ---: | ---: | --- | ---: |
+| 1500 | 322 | 0 | 765 / 761 | 761 payments |
+| 1501 | 225 | 17 | 546 / 456 | 456 payments |
+| 1502 | 0 | — | The original source witness had no receipt. | — |
+| 1503 | 564 | 0 | 1,395 / 1,395 | 1,395 payments |
+
+The [reader](read.py) consumes the complete paid source records once in each order. After one absorption, exactly one spendable unit remains. The holder's ready door fixes the first payment. With no new grants, the holder, the ready doors at every working home, the wiring and the ordinary service rule together determine the whole remaining flight. Two runs can agree on the first payment and diverge at a later payer. Conversely, both full settlements show the same final per-home issue counts. Subtract the numbers of issues in identical remaining flights to recover identical issue counts and ready doors at the two gates. With the same ordinary funding and current holdings this also fixes receipt counts. The reader compares exact count vectors, all door residues and the common tails independently. On 1501, 17 holders first occur on the longer approach before the two flights join. Reaching the same holder for the first time need not mean reaching it with the same remaining flight.
+
+**2a and 2b · At holder 154.** Both histories have the same sole spendable unit at 154 and the same earlier absorbing-door ticket (3548, slot 0, ordinal 97). Without a new grant or query, **154 actually pays 197** in the 4-first history, at 154's credit 1780. **It pays 117** in the 6-first history, at its credit 1781. The recipients date those respective payments at their own credits 1708 and 1816. Across the screen, 17 homes have different ready doors and 40 have different credit and debit counts. Held-recipient prices at 154 for 197, 117, 193 are (0, 1, 2) versus (2, 0, 1).
+
+On separate native copies, 45's direct request to 66 and its return use exactly the same tickets and local dates across source orders. **45 waits one receipt tick in both orders**. Observer 66 waits one credit with ordinary reply service and zero with three extra units, in both histories. The local prices and absolute counters already match at 45 and 66. One ordinary local direction changes, while this timed exterior response cannot tell the histories apart. The region's physical volume, gravitational mass and an inward acceleration have no calibration in this comparison. [Raw echo books](echo-books.json.gz) · [Source payment and echo tickets](echo-readings.json)
+
+From this directory, run `python3 -I -S -B read.py` and `python3 -I -S -B read_echo.py` to check the all-holder comparison and the individual tickets using the Python standard library. Run `python3 -I -B echo_gate.py` with NumPy and the [native engine](../../../../../engine.py) to reproduce the saved echo books. The compressed [source books](../../books.json.gz) and [enrolment books](../books.json.gz) have SHA-256 values beginning `fd6bea6438bc` and `16d80d5878f0`.

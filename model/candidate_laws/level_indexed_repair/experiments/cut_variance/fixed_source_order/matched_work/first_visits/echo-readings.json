@@ -1,0 +1,398 @@
+{
+  "boundaryTicket": [
+    3548,
+    0,
+    97
+  ],
+  "differences": {
+    "credit": 40,
+    "debit": 40,
+    "hand": 17,
+    "issued": 40,
+    "prices": 17,
+    "prior": 46,
+    "stock": 0
+  },
+  "differentReadyDoors": [
+    119,
+    154,
+    156,
+    195,
+    197,
+    201,
+    248,
+    350,
+    358,
+    411,
+    421,
+    626,
+    636,
+    796,
+    798,
+    802,
+    889
+  ],
+  "echoes": {
+    "0": [
+      {
+        "direct": [
+          650,
+          3897,
+          1947,
+          3823,
+          1909
+        ],
+        "earliestElapsed": 1,
+        "earliestPeer": 66,
+        "earliestTicket": [
+          650,
+          3897,
+          1947,
+          3823,
+          1909
+        ],
+        "elapsed": 1,
+        "request": [
+          638,
+          3822,
+          1908,
+          3894,
+          1946
+        ],
+        "sourceToIssue": 0,
+        "toResponder": 1,
+        "wait": 1
+      },
+      {
+        "direct": [
+          650,
+          3897,
+          1947,
+          3823,
+          1909
+        ],
+        "earliestElapsed": 1,
+        "earliestPeer": 66,
+        "earliestTicket": [
+          650,
+          3897,
+          1947,
+          3823,
+          1909
+        ],
+        "elapsed": 1,
+        "request": [
+          638,
+          3822,
+          1908,
+          3894,
+          1946
+        ],
+        "sourceToIssue": 0,
+        "toResponder": 1,
+        "wait": 1
+      }
+    ],
+    "3": [
+      {
+        "direct": [
+          650,
+          3896,
+          1946,
+          3823,
+          1909
+        ],
+        "earliestElapsed": 1,
+        "earliestPeer": 66,
+        "earliestTicket": [
+          650,
+          3896,
+          1946,
+          3823,
+          1909
+        ],
+        "elapsed": 1,
+        "request": [
+          638,
+          3822,
+          1908,
+          3894,
+          1946
+        ],
+        "sourceToIssue": 0,
+        "toResponder": 1,
+        "wait": 0
+      },
+      {
+        "direct": [
+          650,
+          3896,
+          1946,
+          3823,
+          1909
+        ],
+        "earliestElapsed": 1,
+        "earliestPeer": 66,
+        "earliestTicket": [
+          650,
+          3896,
+          1946,
+          3823,
+          1909
+        ],
+        "elapsed": 1,
+        "request": [
+          638,
+          3822,
+          1908,
+          3894,
+          1946
+        ],
+        "sourceToIssue": 0,
+        "toResponder": 1,
+        "wait": 0
+      }
+    ]
+  },
+  "firstPayerDifference": {
+    "0": {
+      "45": null,
+      "66": null
+    },
+    "3": {
+      "45": null,
+      "66": null
+    }
+  },
+  "holder": 154,
+  "nextOrdinaryPayment": {
+    "4": {
+      "ticket": [
+        595,
+        3563,
+        1780,
+        3418,
+        1708
+      ],
+      "to": 197
+    },
+    "6": {
+      "ticket": [
+        595,
+        3565,
+        1781,
+        3634,
+        1816
+      ],
+      "to": 117
+    }
+  },
+  "observedHomes": {
+    "1": {
+      "near": [
+        2,
+        4,
+        6
+      ],
+      "readings": [
+        {
+          "credit": 1919,
+          "debit": 1922,
+          "hand": 2,
+          "issued": [
+            641,
+            641,
+            640
+          ],
+          "prices": [
+            2,
+            3,
+            1
+          ],
+          "stock": 1
+        },
+        {
+          "credit": 1919,
+          "debit": 1922,
+          "hand": 2,
+          "issued": [
+            641,
+            641,
+            640
+          ],
+          "prices": [
+            2,
+            3,
+            1
+          ],
+          "stock": 1
+        }
+      ]
+    },
+    "45": {
+      "near": [
+        66,
+        68,
+        26
+      ],
+      "readings": [
+        {
+          "credit": 1908,
+          "debit": 1911,
+          "hand": 1,
+          "issued": [
+            637,
+            637,
+            637
+          ],
+          "prices": [
+            3,
+            1,
+            2
+          ],
+          "stock": 1
+        },
+        {
+          "credit": 1908,
+          "debit": 1911,
+          "hand": 1,
+          "issued": [
+            637,
+            637,
+            637
+          ],
+          "prices": [
+            3,
+            1,
+            2
+          ],
+          "stock": 1
+        }
+      ]
+    },
+    "66": {
+      "near": [
+        43,
+        95,
+        45
+      ],
+      "readings": [
+        {
+          "credit": 1945,
+          "debit": 1948,
+          "hand": 1,
+          "issued": [
+            650,
+            649,
+            649
+          ],
+          "prices": [
+            3,
+            1,
+            2
+          ],
+          "stock": 1
+        },
+        {
+          "credit": 1945,
+          "debit": 1948,
+          "hand": 1,
+          "issued": [
+            650,
+            649,
+            649
+          ],
+          "prices": [
+            3,
+            1,
+            2
+          ],
+          "stock": 1
+        }
+      ]
+    },
+    "119": {
+      "near": [
+        156,
+        86,
+        152
+      ],
+      "readings": [
+        {
+          "credit": 1837,
+          "debit": 1840,
+          "hand": 0,
+          "issued": [
+            613,
+            613,
+            614
+          ],
+          "prices": [
+            1,
+            2,
+            3
+          ],
+          "stock": 1
+        },
+        {
+          "credit": 1838,
+          "debit": 1841,
+          "hand": 1,
+          "issued": [
+            614,
+            613,
+            614
+          ],
+          "prices": [
+            3,
+            1,
+            2
+          ],
+          "stock": 1
+        }
+      ]
+    },
+    "154": {
+      "near": [
+        197,
+        117,
+        193
+      ],
+      "readings": [
+        {
+          "credit": 1780,
+          "debit": 1782,
+          "hand": 0,
+          "issued": [
+            594,
+            594,
+            594
+          ],
+          "prices": [
+            0,
+            1,
+            2
+          ],
+          "stock": 2
+        },
+        {
+          "credit": 1781,
+          "debit": 1783,
+          "hand": 1,
+          "issued": [
+            595,
+            594,
+            594
+          ],
+          "prices": [
+            2,
+            0,
+            1
+          ],
+          "stock": 2
+        }
+      ]
+    }
+  },
+  "seed": "1501"
+}

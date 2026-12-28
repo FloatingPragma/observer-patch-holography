@@ -15,7 +15,7 @@ At each selected holder, the two source histories had already reached the same r
 
 In another copy the laboratory released one unmarked unit at 45 while the ordinary source unit still moved. All subsequent working-home paid journals through clearance agreed exactly across the source orders. With two spendable units, the journals identify the payments of the combined service. The experiment assigns no individual path after their work meets.
 
-These three controls preserve a shared historical distinction while removing the early imbalance in ordinary work. They exclude an order-dependent change of these payments at these matched gates. They leave open how to identify a normalized regional entropy source that would predict excess orbital and optical gravity at the ordinary coupling. The candidate counts describe opportunities to compare. Each opening supplied only one selected exterior exposure per reply budget.
+These three controls preserve a shared historical distinction while removing the early imbalance in ordinary work. They exclude an order-dependent change of these payments at these matched gates. They leave open how to identify a normalized regional entropy source that would predict excess orbital and optical gravity at the ordinary coupling. The candidate counts describe opportunities to compare. Each opening supplied only one selected exterior exposure per reply budget. Across all 1,111 enrolled first visits, 17 on opening 1501 had different ready doors somewhere on the screen at the same remaining stock. At the first contrasting holder, 154 paid 197 or 117, while 45 timed the same one-tick return. [All first visits](first_visits/README.md)
 
 ### Could an observer tell the orders apart by pricing its next payment?
 
