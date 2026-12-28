@@ -1,0 +1,229 @@
+{
+  "nativeBooksSHA256": "0a8bd1fb41ae54ab5a4041a5be75810c2af46cda576e1c18567b1c9a542cb77e",
+  "outlets": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "scoreByOutlet": [
+    1,
+    0,
+    0,
+    0,
+    -1,
+    0
+  ],
+  "primaryPredictedAdded": [
+    32,
+    36
+  ],
+  "cohorts": [
+    {
+      "seed": 1901,
+      "backgrounds": {
+        "L": {
+          "countsByDose": [
+            [
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "missing": {
+            "site": 36,
+            "side": 1,
+            "ordinal": 24,
+            "entry": 137,
+            "credit": 67,
+            "rawWord": 249
+          },
+          "added": {
+            "site": 32,
+            "side": 1,
+            "ordinal": 24,
+            "entry": 137,
+            "credit": 67,
+            "rawWord": 249
+          }
+        },
+        "R": {
+          "countsByDose": [
+            [
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          ],
+          "missing": {
+            "site": 32,
+            "side": 1,
+            "ordinal": 24,
+            "entry": 137,
+            "credit": 67,
+            "rawWord": 249
+          },
+          "added": {
+            "site": 33,
+            "side": 1,
+            "ordinal": 24,
+            "entry": 139,
+            "credit": 68,
+            "rawWord": 249
+          }
+        }
+      },
+      "observedScoreShifts": {
+        "missing": 2,
+        "added": -1
+      },
+      "addedLocations": [
+        32,
+        33
+      ],
+      "equalsPrimaryPrediction": false
+    },
+    {
+      "seed": 1879,
+      "backgrounds": {
+        "L": {
+          "countsByDose": [
+            [
+              0,
+              1,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ]
+          ],
+          "missing": {
+            "site": 35,
+            "side": 1,
+            "ordinal": 23,
+            "entry": 133,
+            "credit": 65,
+            "rawWord": 249
+          },
+          "added": {
+            "site": 32,
+            "side": 1,
+            "ordinal": 23,
+            "entry": 133,
+            "credit": 65,
+            "rawWord": 249
+          }
+        },
+        "R": {
+          "countsByDose": [
+            [
+              1,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ]
+          ],
+          "missing": {
+            "site": 35,
+            "side": 1,
+            "ordinal": 23,
+            "entry": 133,
+            "credit": 65,
+            "rawWord": 249
+          },
+          "added": {
+            "site": 34,
+            "side": 1,
+            "ordinal": 23,
+            "entry": 135,
+            "credit": 66,
+            "rawWord": 249
+          }
+        }
+      },
+      "observedScoreShifts": {
+        "missing": 0,
+        "added": -1
+      },
+      "addedLocations": [
+        32,
+        34
+      ],
+      "equalsPrimaryPrediction": false
+    }
+  ]
+}

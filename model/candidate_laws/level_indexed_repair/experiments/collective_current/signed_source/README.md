@@ -1,0 +1,20 @@
+# Do added and withheld grants move the outlet reading by equal amounts?
+
+**On seed 1901 they shift the reading in opposite directions but by different amounts.** Moving one background grant from station 0 to station 1 changes the missing outlet from 36 to 32. If an additional grant responds equally and oppositely on the fixed detector, its outlet should move from 32 to 36. It moves from **32 to 33**. Observers counted every outlet, including those with zero payments. [Prediction registered before acquisition](PLAN.md) · [All 72 local books](books.json.gz) · [Decoded tickets](readings.json)
+
+Use fresh copies of the same cleared whole Level 0 opening after its preparatory grants and sixteen probes. Background L funds 0, 0 and 1. R funds 0, 1 and 1. Each also funds station 8 with zero, one or two units, in the same simultaneous batch. All subsequent payments occur by ordinary service through clearance. The one-unit grant at 8 defines the common reference in each background.
+
+| Opening and background | Missing ticket when 8’s grant is withheld, read in the one-grant arm | Additional ticket when 8’s grant is doubled, read in the two-grant arm |
+| --- | --- | --- |
+| 1901 L | 36, credit 67, entry 137 | 32, credit 67, entry 137 |
+| 1901 R | 32, credit 67, entry 137 | 33, credit 68, entry 139 |
+| 1879 L | 35, credit 65, entry 133 | 32, credit 65, entry 133 |
+| 1879 R | 35, credit 65, entry 133 | 34, credit 66, entry 135 |
+
+Each date is the issuing station’s own. Every listed payment goes through door 1; its ordinal is 24 on seed 1901 and 23 on seed 1879. The reader matches the issuer, door and ordinal across forks, checks that removing one grant removes exactly one terminal ticket and that adding one adds exactly one. It checks the complete three-, four- and five-ticket terminal sets before scoring.
+
+The registered score is +1 for outlet 32, −1 for 36 and zero elsewhere. It applies to the *location* in both comparisons. The 1901 R-minus-L changes are **+2** when withholding and **−1** when adding. An independent opening, 1879, gives **0** and **−1** with the settings held fixed. Thus the proposed equal-and-opposite response fails on the selected preparation, while the unit difference in total collections holds in every arm. The setup establishes which observer paid and how its reading changes. An electric charge, a calibrated physical field and a force on the same moving species would require further measurements.
+
+[Replay the four observer comparisons](https://ldc.floatingpragma.ai/?view=openwave&experiment=signed-source). Verify the cards against the actual books with `python3 -IBS cards.py`.
+
+Run `python3 -IBS check.py` to read the archived local books with standard Python. Run `python3 -B record.py` to reacquire all twelve native exposures with the candidate dependencies. The latter also verifies all eight previously exposed zero- and one-grant windows against their complete original station books.
