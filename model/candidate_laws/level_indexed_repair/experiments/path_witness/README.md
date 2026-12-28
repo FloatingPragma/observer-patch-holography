@@ -1,6 +1,6 @@
 # Who remembers which door Ada used?
 
-**Bea can read the path from her own earlier payment.** In two runs Ada receives a single released unit from station 3 or from Bea (11). In both she sends Bea the same packet on side 1, ticket 35, at credit 100. Bea receives it at credit 99 in both runs. Her book shows entry **200** if station 3 was the donor and entry **201** if she herself was the donor. In the second run she has already paid Ada since the opening. The other 35 working stations have identical books at the cut. This gives the proposed phase experiment an explicit three-station control requirement. [Five replay frames](replay.json) · [Original tickets and reported pages](tickets.json.gz)
+**Bea can read the path from her own earlier payment.** In two runs Ada receives a single released unit from station 3 or from Bea (11). In both she sends Bea the same packet on side 1, ticket 35, at credit 100. Bea receives it at credit 99 in both runs. Her book shows entry **200** if station 3 was the donor and entry **201** if she herself was the donor. In the second run she has already paid Ada since the opening. The other 35 working stations have identical books at the cut. This gives the proposed phase experiment an explicit three-station control requirement. [Six replay frames](replay.json) · [Original tickets and reported pages](tickets.json.gz)
 
 ## What the observers can establish
 
@@ -28,6 +28,8 @@ Under the **additional** assumptions of a two-branch coherent preparation, ortho
 
 Three controlled station records are sufficient **in that representation, if every other component has the same state in both preparations**. The present interventions use separate sharply addressed grants. A grant controller, source, clock reference or environment retaining an orthogonal record of that choice would also require coherent control. The runs establish the spectator records and the required access for these branches. They provide neither the coherent single-unit source nor the local complementary analyzers. OW-06 and OW-07 still require an operational spin or rotation measurement on an identified excitation.
 
-From this directory run `python3 -I -B check.py` with the public candidate's Python, NumPy and native service requirements. The reader resettles the opening, reproduces its published menus, checks every complete compact flight against the full native acquisition and verifies the archived prefixes, comparisons and replay.
+The final replay frame uses a separate Level 202 guide. Observer 32670746 receives the signal on credit 2, before its shutter on credit 3. A deliberately delayed signal arrives on credit 3, after closure. All six comparisons of different inputs on opposite routes give identical records at the unmarked receiver and its clock observers. Enabling a source mark identifies every input while leaving the route hidden. [Timed receiver and disclosure controls](../particle_identification/photon/gateways/isolated_receiver/README.md)
+
+From this directory run `python3 -I -B check.py` with the public candidate's Python, NumPy and native service requirements. The reader resettles the Level 0 opening, verifies its complete flights and rereads the Level 202 bilateral tickets before checking the six replay frames.
 
 [Replay this comparison in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=path-witness)

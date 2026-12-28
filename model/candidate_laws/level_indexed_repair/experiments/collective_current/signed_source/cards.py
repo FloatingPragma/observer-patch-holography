@@ -520,6 +520,28 @@ def deck():
     frames.append(source_probe_card())
     frames.append(occupied_catches_card())
     frames.append(moving_price_card())
+    query = checked_readings("recovery/moving_price/return_query", "check.py", "verify")
+    left = next(r for r in query["pairs"] if r["priority"] == r["branch"] == 0)
+    frames.append(
+        card(
+            "Break the link between the donor and the capture",
+            "First pay the catcher from 33358363. Next launch the scientific donor along a path that ends at the vacant 33358346. In the intact comparison a payment connects 33358346 to 33358363.",
+            f"Catcher {left['catcher']} and the intermediate payer 33358363",
+            "33358363 pays on credit 1 after an incoming transfer, or credit 0 with its own launch grant.",
+            "The catcher can distinguish the three donor settings. All its later answers and the source assay agree even when a separate unit paid for the capture. The missing transfer is visible in the intermediate payer’s book.",
+            [
+                ("Grants with matching later records", query["matchedFullQueryStages"]),
+                (
+                    "Source imitated with donor withheld",
+                    left["noDonor"]["matchedSources"][0],
+                ),
+                (
+                    "Matching intact / interrupted flights",
+                    f"{query['verifiedFlights']} / {query['interruptedFlights']}",
+                ),
+            ],
+        )
+    )
     return dict(
         id="signed-source",
         title="Do extra and missing grants turn equally far?",

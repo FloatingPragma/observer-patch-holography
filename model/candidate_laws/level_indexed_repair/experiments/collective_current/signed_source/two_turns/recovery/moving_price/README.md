@@ -2,6 +2,8 @@
 
 **Yes, for a task priced immediately.** On each of 12 free flights, receipt of a payment saved one grant on each of three independently witnessed tasks. The advantage moved to the next observer on the very ticket that ended it at the first. After capture, giving neighbouring observers time to return payments changed the price. In that experiment, the price also measured which route the incoming flight had taken. [Matched receipts](books.json.gz) · [Independent readings](readings.json) · [Enrolled forecasts](PLAN.md)
 
+The catcher can recover three donor settings by sending further payments into the launch area. Its work and its answers survive replacing the scientific handoff with a separately financed capture. The intermediate payer distinguishes the two histories. [Interrupted handoff](return_query/README.md)
+
 ### Spending during the flight
 
 Three scientific donors each sent one untagged excess along a 21-payment route. We used both settings of the final junction and two receiving priorities. Nobody funded a second signal. Each original flight reproduced the earlier experiment's entire payment record. At each of two successive stations and the final catcher, we challenged copies stopped at particular matched tickets. We allowed the station to pay in its native door order. Whenever it refused, we added one local grant and retried. Each neighbour recorded its actual receipt. The table gives the **cumulative** grants needed to reach each named neighbour, always in the column order shown.

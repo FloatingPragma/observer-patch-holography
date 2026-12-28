@@ -1,0 +1,13 @@
+# A question to X after the shutter has closed
+
+Use the [six silent prompt preparations](../isolated_receiver/README.md) and six counterparts with no resident at X. Keep both shutter grants, the two choices of outgoing arm and the three-unit launch. At the first credit at X the selected payer has issued once on each of its three doors. In each arm and occupancy setting predict equal subsequent compact payment words across the three input choices, wherever a fresh probe travels. Check the predicted common issuing conditions at the cut and every subsequent payment in the test.
+
+After ordinary clearance grant **three** units at 32670725 and **two** at 32670721 together. The grant sizes cover a full turn at the former and reach X on the latter's second issue. Inspect X's first two new incoming tickets in that order. Predict directed contact ordinals (1,1), (2,1), (1,2) for incident gateways 0, 1, 7 respectively, on either arm, even with X initially vacant. Record both ends and compare the two full readings to the answer obtained with fresh counters. This choice follows inspection of the earlier books and a separate three-sender probe. The two-sender assay and vacant-X control are new.
+
+The vacancy should absorb the burst at X. Require no X issue, no science receipt at Y, and just the opening and closing payments at W before the query. A later arrival during the assay belongs to the assay. Compare the complete clock panel including W, to clearance and through the new probing stage. Use the original ordinary service on the same physical neighbours, two collar widths, no artificial arrival or phase label. Preserve all failures.
+
+Before the five-grant acquisition an independent check reported a four-grant variant on the occupied trials (two grants at each site). The choice of senders and their successful separation in those trials are therefore also informed by that check. The fifth grant covers the different opening at the vacant control.
+
+## Filling one missing report
+
+After the five-grant trials, inspect both stations one contact before Y. On nine trials 32670744 and 32670748 each eventually pay Y. The former never pays on the three vacant-X, second-arm exposures. Predict that adding just one grant at 32670723 to the query in every case supplies both reports in all twelve. On every exposure predict the local credit numbers at the first 32670744→Y and 32670748→Y issues to be (2,1), (1,2), (1,1) for original gateway 0, 1, 7 respectively. Use only these two positive readings, with no arm or X record. Compare the answer with W's original shutter and with Y's full book at fixed arm and occupancy. Retain the first five-grant set as a separate control.

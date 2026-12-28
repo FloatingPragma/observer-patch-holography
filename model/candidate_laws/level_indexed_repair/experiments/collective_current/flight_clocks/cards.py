@@ -186,6 +186,43 @@ def in_flight_probe_card():
     )
 
 
+def donor_readout_card():
+    folder = (
+        HERE.parents[1]
+        / "particle_identification/energy/guide_balance/reactions/in_flight/donor_readout"
+    )
+    result = runpy.run_path(str(folder / "check.py"))["run"]()
+    assert (
+        json.dumps(result, indent=2, sort_keys=True) + "\n"
+        == (folder / "readings.json").read_text()
+    )
+    joint, serial = (result["examples"][f"0,2/00/{mode}"] for mode in ("joint", "ji"))
+    (payer1, both), (payer2, last) = joint["receipts"]
+    (same1, first), (same2, end) = serial["receipts"]
+    assert (payer1, payer2, last) == (same1, same2, end) and both == last != first
+    _, joint_first, joint_second = joint["result"]
+    assert serial["result"][1:] == (joint_second, joint_first)
+    wrong = result["examples"]["disturbance"]["result"][2]
+    return card(
+        "Identify both donors on two receipts",
+        "Give six donor stations fixed provenance marks. Calibrate them on six solo flights. Test paired releases on both guide lengths using the previously measured exchange of destinations on joint release.",
+        "Receiver 1841 reads the payer and mark on each incoming ticket.",
+        f"On credits 1 and 2, {payer1} then {payer2} pay in both trials. Joint release gives marks {both} then {last}. Releasing {joint_second} first gives {first} then {end}.",
+        f"1841 identifies {joint_first} then {joint_second} on joint release and the reverse order on serial release. The passive marks preserve which grants can pay and what the arrivals can buy. When the in-flight probes spend extra grants, the same decoder can name an unfunded donor, {wrong}.",
+        [
+            (
+                "Paired flights with both donors identified in order",
+                result["pairedCorrect"],
+            ),
+            ("Matched work payments after capture", result["workTickets"]),
+            (
+                "Impossible donor orders with the funded probes",
+                f"{result['disturbance']['funding impossible']} of {sum(result['disturbance'].values())}",
+            ),
+        ],
+    )
+
+
 def release_cards():
     records = json.loads((HERE / "release_window/held-readings.json").read_bytes())
     grid = json.loads((HERE / "release_window/grid.json").read_bytes())
@@ -547,6 +584,7 @@ def deck():
     frames.extend(arm_clock_cards())
     frames.append(guide_recoil_card())
     frames.append(in_flight_probe_card())
+    frames.append(donor_readout_card())
     return dict(
         id="flight-clocks",
         title="Can a station forecast when the moving excess leaves?",

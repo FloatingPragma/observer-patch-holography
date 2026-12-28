@@ -363,6 +363,27 @@
           "value": "396"
         }
       ]
+    },
+    {
+      "label": "Break the link between the donor and the capture",
+      "substrate": "First pay the catcher from 33358363. Next launch the scientific donor along a path that ends at the vacant 33358346. In the intact comparison a payment connects 33358346 to 33358363.",
+      "observer": "Catcher 33363981 and the intermediate payer 33358363",
+      "clock": "33358363 pays on credit 1 after an incoming transfer, or credit 0 with its own launch grant.",
+      "reading": "The catcher can distinguish the three donor settings. All its later answers and the source assay agree even when a separate unit paid for the capture. The missing transfer is visible in the intermediate payer’s book.",
+      "values": [
+        {
+          "label": "Grants with matching later records",
+          "value": "1152"
+        },
+        {
+          "label": "Source imitated with donor withheld",
+          "value": "32670748"
+        },
+        {
+          "label": "Matching intact / interrupted flights",
+          "value": "12 / 12"
+        }
+      ]
     }
   ]
 }

@@ -331,6 +331,19 @@ def replay(data):
     five = data["1"]["examples"]["priorWithBalances"]["5"]
     rival = data["indistinguishable"]
     extra = rival["addedExit"]
+    captures = json.loads(
+        (
+            HERE.parent / "particle_identification/outlets/three_captures/readings.json"
+        ).read_text()
+    )["1841/0/0"]
+
+    hidden = json.loads(
+        (
+            HERE.parent
+            / "particle_identification/outlets/three_captures/hidden/readings.json"
+        ).read_bytes()
+    )
+    confirmation = hidden["confirmations"]["1841/0/0"]
 
     def frame(label, substrate, observer, clock, reading, *values):
         return dict(
@@ -349,7 +362,7 @@ def replay(data):
         id="outlet-gates",
         title="Can one neighbour count unseen collection events?",
         rows=["OW-08", "OW-09", "OW-18", "OW-24", "OW-25"],
-        preparation="Use both released Level 0 collection banks. Cover the outlet books. First use one working neighbour’s own incoming tickets, then apply the original exposure cuts with between one and six outlets hidden.",
+        preparation="Use both released Level 0 collection banks. Cover the outlet books. First use one working neighbour’s own incoming tickets, then apply the original exposure cuts with between one and six outlets hidden. The last three frames use a separate three-source experiment on complete Level 202.",
         scope="Counts exits at a covered station between identified payments, or bounds the common-window total. The experiment supplies the reciprocal contact chart and cyclic service. Identifying parent and daughter species and measuring their charge and energy require independent observations.",
         frames=[
             frame(
@@ -411,6 +424,56 @@ def replay(data):
                 ("Working transfers", rival["workingPayments"]),
                 ("Uncovered histories agreeing", rival["unmaskedObservers"]),
                 ("Actual exit counts", listed(rival["counts"])),
+            ),
+            frame(
+                "Follow one original to three traps",
+                "On a separate prepared complete Level 202 sphere, source 335 and two auxiliaries each send one spendable unit. Relay 328 writes an original when two labels meet.",
+                "Task witnesses " + listed(captures["witnesses"]),
+                "Each witness’s first receipt",
+                "All three tasks succeed with the same source original. Removing either auxiliary removes precisely its corresponding deposit, even with the source label muted.",
+                ("Original writer and credit", listed(captures["original"])),
+                ("Traps after source alone", listed(captures["subsets"]["1"])),
+                ("Traps after auxiliaries alone", listed(captures["subsets"]["6"])),
+            ),
+            frame(
+                "Read the hub to distinguish two launches",
+                "Send all three units together, then repeat with the tagged unit alone through clearance before the other two. All three traps and all three task witnesses report the same paid words across these trials.",
+                "Observer 1841",
+                "First debit on local credit "
+                + listed(captures["firstHubPaymentCredit"]),
+                "The first-debit clock separates the exposures. Three detectors authenticate the same original in both. Assigning the parent’s work to a unique deposit is possible on the parent-first exposure.",
+                (
+                    "Possible parent traps together",
+                    listed(captures["possibleParentCapture"]["7"]),
+                ),
+                (
+                    "Possible parent traps with parent first",
+                    listed(captures["possibleParentCapture"]["parentFirst"]),
+                ),
+            ),
+            frame(
+                "Predict the covered third deposit",
+                "Seal 272’s task book. The other two witnesses read the original from 328 on their own first receipts. Independently vary all thirteen release orders.",
+                "Visible witnesses " + listed(confirmation["visibleWitnesses"]),
+                "First work receipt at each witness. Unseal only after the forecast.",
+                "Whenever both carry 328’s original, the covered trap paid its task. If the parent came late the visible journals can match the parent-deleted trial exactly. A second grant at the hidden trap produces a positive payment in either case.",
+                (
+                    "Correct positive forecasts",
+                    hidden["comparisons"]["positiveForecasts"],
+                ),
+                (
+                    "Late-parent trials matching a two-deposit control",
+                    hidden["comparisons"]["indistinguishableLatePairs"],
+                ),
+                (
+                    "Confirmation payee, empty / filled",
+                    listed(
+                        [
+                            confirmation["secondPayeeWhenEmpty"],
+                            confirmation["secondPayeeWhenFilled"],
+                        ]
+                    ),
+                ),
             ),
         ],
     )

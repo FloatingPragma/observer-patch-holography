@@ -2,6 +2,8 @@
 
 Observers 2000 and 1896 can distinguish a joint release from either serial order by comparing which neighbours receive an extra paid task. On **all eight joint releases**, both tasks return to the forks' own inlet gates. On **all sixteen serial releases**, only the first-funded fork returns the task to its gate. The apparatus changes which grants can account for the ensuing arrivals at 1841. That matters for using it as a recoil detector. [Observer readings](readings.json) · [Bilateral books](books.json.gz)
 
+A passive comparison at the same receiver identifies both marked donors in arrival order and measures the total captured work on the same preparation. When either funded probe enters the accounting, the passive decoder can name a donor that never fired. [Passive readout and disturbance control](donor_readout/README.md)
+
 ## 2a · What was paid
 
 The two forks share bridge 1833 on the [original Level 202 guide](../../README.md). Each fork waits for its first receipt from its own inlet gate, then admits one local unit. In an otherwise identical run without that supplement, the fork makes one payment on its next service. With the supplement it makes the same payment and pays a second neighbour. That neighbour identifies the payer and ticket ordinal on its own clock. Both detectors can run in the same exposure.

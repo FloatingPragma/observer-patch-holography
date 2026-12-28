@@ -1,0 +1,535 @@
+{
+  "verifiedFlights": 12,
+  "interruptedFlights": 12,
+  "matchedFullQueryStages": 1152,
+  "pairs": [
+    {
+      "priority": 0,
+      "branch": 0,
+      "catcher": 33363981,
+      "sourceMeterModuloThree": {
+        "32670748": 0,
+        "32676866": 1,
+        "33358336": 2
+      },
+      "unturnedFirstDifferentGrant": {
+        "32670748": 89,
+        "32676866": 89,
+        "33358336": 87
+      },
+      "noDonor": {
+        "twoEntries": [
+          [
+            "issue",
+            33363982,
+            19
+          ],
+          [
+            "issue",
+            33363992,
+            58
+          ]
+        ],
+        "matchedSources": [
+          32670748
+        ],
+        "firstDifferentGrants": [
+          null,
+          43,
+          15
+        ]
+      },
+      "pairs": [
+        {
+          "sources": [
+            32670748,
+            32676866
+          ],
+          "differentGrant": 43,
+          "differentWalkGrant": 11,
+          "firstDifferentTurn": {
+            "payer": 32670748,
+            "recipients": [
+              32670751,
+              32670725
+            ]
+          },
+          "positiveEntries": [
+            {
+              "entry": 159,
+              "credit": 58,
+              "grant": 44,
+              "act": "issue",
+              "peer": 33363992
+            },
+            {
+              "entry": 159,
+              "credit": 59,
+              "grant": 43,
+              "act": "receipt",
+              "peer": 33360914
+            }
+          ]
+        },
+        {
+          "sources": [
+            32670748,
+            33358336
+          ],
+          "differentGrant": 15,
+          "differentWalkGrant": 11,
+          "firstDifferentTurn": {
+            "payer": 33358336,
+            "recipients": [
+              32670721,
+              33363969
+            ]
+          },
+          "positiveEntries": [
+            {
+              "entry": 53,
+              "credit": 19,
+              "grant": 16,
+              "act": "issue",
+              "peer": 33363982
+            },
+            {
+              "entry": 53,
+              "credit": 20,
+              "grant": 15,
+              "act": "receipt",
+              "peer": 33360914
+            }
+          ]
+        },
+        {
+          "sources": [
+            32676866,
+            33358336
+          ],
+          "differentGrant": 15,
+          "differentWalkGrant": 11,
+          "firstDifferentTurn": {
+            "payer": 33358336,
+            "recipients": [
+              32670721,
+              33363969
+            ]
+          },
+          "positiveEntries": [
+            {
+              "entry": 53,
+              "credit": 19,
+              "grant": 16,
+              "act": "issue",
+              "peer": 33363982
+            },
+            {
+              "entry": 53,
+              "credit": 20,
+              "grant": 15,
+              "act": "receipt",
+              "peer": 33360914
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "priority": 0,
+      "branch": 1,
+      "catcher": 33363989,
+      "sourceMeterModuloThree": {
+        "32670748": 0,
+        "32676866": 1,
+        "33358336": 2
+      },
+      "unturnedFirstDifferentGrant": {
+        "32670748": 45,
+        "32676866": 45,
+        "33358336": 45
+      },
+      "noDonor": {
+        "twoEntries": [
+          [
+            "issue",
+            33364082,
+            24
+          ],
+          [
+            "issue",
+            33364082,
+            86
+          ]
+        ],
+        "matchedSources": [
+          32670748
+        ],
+        "firstDifferentGrants": [
+          null,
+          64,
+          21
+        ]
+      },
+      "pairs": [
+        {
+          "sources": [
+            32670748,
+            32676866
+          ],
+          "differentGrant": 64,
+          "differentWalkGrant": 14,
+          "firstDifferentTurn": {
+            "payer": 32670748,
+            "recipients": [
+              32670751,
+              32670725
+            ]
+          },
+          "positiveEntries": [
+            {
+              "entry": 236,
+              "credit": 86,
+              "grant": 65,
+              "act": "issue",
+              "peer": 33364082
+            },
+            {
+              "entry": 236,
+              "credit": 87,
+              "grant": 64,
+              "act": "receipt",
+              "peer": 33363994
+            }
+          ]
+        },
+        {
+          "sources": [
+            32670748,
+            33358336
+          ],
+          "differentGrant": 21,
+          "differentWalkGrant": 14,
+          "firstDifferentTurn": {
+            "payer": 32670725,
+            "recipients": [
+              32670748,
+              32670726
+            ]
+          },
+          "positiveEntries": [
+            {
+              "entry": 69,
+              "credit": 24,
+              "grant": 22,
+              "act": "issue",
+              "peer": 33364082
+            },
+            {
+              "entry": 69,
+              "credit": 25,
+              "grant": 21,
+              "act": "receipt",
+              "peer": 33363994
+            }
+          ]
+        },
+        {
+          "sources": [
+            32676866,
+            33358336
+          ],
+          "differentGrant": 21,
+          "differentWalkGrant": 14,
+          "firstDifferentTurn": {
+            "payer": 32670725,
+            "recipients": [
+              32670748,
+              32670726
+            ]
+          },
+          "positiveEntries": [
+            {
+              "entry": 69,
+              "credit": 24,
+              "grant": 22,
+              "act": "issue",
+              "peer": 33364082
+            },
+            {
+              "entry": 69,
+              "credit": 25,
+              "grant": 21,
+              "act": "receipt",
+              "peer": 33363994
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "priority": 1,
+      "branch": 0,
+      "catcher": 33363981,
+      "sourceMeterModuloThree": {
+        "32670748": 0,
+        "32676866": 1,
+        "33358336": 2
+      },
+      "unturnedFirstDifferentGrant": {
+        "32670748": 89,
+        "32676866": 89,
+        "33358336": 87
+      },
+      "noDonor": {
+        "twoEntries": [
+          [
+            "issue",
+            33363982,
+            19
+          ],
+          [
+            "issue",
+            33363992,
+            58
+          ]
+        ],
+        "matchedSources": [
+          32670748
+        ],
+        "firstDifferentGrants": [
+          null,
+          43,
+          15
+        ]
+      },
+      "pairs": [
+        {
+          "sources": [
+            32670748,
+            32676866
+          ],
+          "differentGrant": 43,
+          "differentWalkGrant": 11,
+          "firstDifferentTurn": {
+            "payer": 32670748,
+            "recipients": [
+              32670751,
+              32670725
+            ]
+          },
+          "positiveEntries": [
+            {
+              "entry": 159,
+              "credit": 58,
+              "grant": 44,
+              "act": "issue",
+              "peer": 33363992
+            },
+            {
+              "entry": 159,
+              "credit": 59,
+              "grant": 43,
+              "act": "receipt",
+              "peer": 33360914
+            }
+          ]
+        },
+        {
+          "sources": [
+            32670748,
+            33358336
+          ],
+          "differentGrant": 15,
+          "differentWalkGrant": 11,
+          "firstDifferentTurn": {
+            "payer": 33358336,
+            "recipients": [
+              32670721,
+              33363969
+            ]
+          },
+          "positiveEntries": [
+            {
+              "entry": 53,
+              "credit": 19,
+              "grant": 16,
+              "act": "issue",
+              "peer": 33363982
+            },
+            {
+              "entry": 53,
+              "credit": 20,
+              "grant": 15,
+              "act": "receipt",
+              "peer": 33360914
+            }
+          ]
+        },
+        {
+          "sources": [
+            32676866,
+            33358336
+          ],
+          "differentGrant": 15,
+          "differentWalkGrant": 11,
+          "firstDifferentTurn": {
+            "payer": 33358336,
+            "recipients": [
+              32670721,
+              33363969
+            ]
+          },
+          "positiveEntries": [
+            {
+              "entry": 53,
+              "credit": 19,
+              "grant": 16,
+              "act": "issue",
+              "peer": 33363982
+            },
+            {
+              "entry": 53,
+              "credit": 20,
+              "grant": 15,
+              "act": "receipt",
+              "peer": 33360914
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "priority": 1,
+      "branch": 1,
+      "catcher": 33363989,
+      "sourceMeterModuloThree": {
+        "32670748": 0,
+        "32676866": 1,
+        "33358336": 2
+      },
+      "unturnedFirstDifferentGrant": {
+        "32670748": 45,
+        "32676866": 45,
+        "33358336": 45
+      },
+      "noDonor": {
+        "twoEntries": [
+          [
+            "issue",
+            33364082,
+            24
+          ],
+          [
+            "issue",
+            33364082,
+            86
+          ]
+        ],
+        "matchedSources": [
+          32670748
+        ],
+        "firstDifferentGrants": [
+          null,
+          64,
+          21
+        ]
+      },
+      "pairs": [
+        {
+          "sources": [
+            32670748,
+            32676866
+          ],
+          "differentGrant": 64,
+          "differentWalkGrant": 14,
+          "firstDifferentTurn": {
+            "payer": 32670748,
+            "recipients": [
+              32670751,
+              32670725
+            ]
+          },
+          "positiveEntries": [
+            {
+              "entry": 236,
+              "credit": 86,
+              "grant": 65,
+              "act": "issue",
+              "peer": 33364082
+            },
+            {
+              "entry": 236,
+              "credit": 87,
+              "grant": 64,
+              "act": "receipt",
+              "peer": 33363994
+            }
+          ]
+        },
+        {
+          "sources": [
+            32670748,
+            33358336
+          ],
+          "differentGrant": 21,
+          "differentWalkGrant": 14,
+          "firstDifferentTurn": {
+            "payer": 32670725,
+            "recipients": [
+              32670748,
+              32670726
+            ]
+          },
+          "positiveEntries": [
+            {
+              "entry": 69,
+              "credit": 24,
+              "grant": 22,
+              "act": "issue",
+              "peer": 33364082
+            },
+            {
+              "entry": 69,
+              "credit": 25,
+              "grant": 21,
+              "act": "receipt",
+              "peer": 33363994
+            }
+          ]
+        },
+        {
+          "sources": [
+            32676866,
+            33358336
+          ],
+          "differentGrant": 21,
+          "differentWalkGrant": 14,
+          "firstDifferentTurn": {
+            "payer": 32670725,
+            "recipients": [
+              32670748,
+              32670726
+            ]
+          },
+          "positiveEntries": [
+            {
+              "entry": 69,
+              "credit": 24,
+              "grant": 22,
+              "act": "issue",
+              "peer": 33364082
+            },
+            {
+              "entry": 69,
+              "credit": 25,
+              "grant": 21,
+              "act": "receipt",
+              "peer": 33363994
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

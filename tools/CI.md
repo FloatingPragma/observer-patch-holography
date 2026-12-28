@@ -1,11 +1,14 @@
 # Continuous integration
 
-The model job allows 40 minutes. CI skips the archived laws, their experiments and the Janus Balance replays.
+Level-indexed repair is the only law under test. The tests of earlier laws and of calculations that no current paper
+cites stay in the tree and run locally.
 
 - **`.github/workflows/ci.yml`** runs on every push to `main`, pull request and release tag.
   - `checks`: prose style, links, the custody of the frozen predictions, and the tests of the tools.
-  - `law` runs the repair law and model tests on one runner with four pytest workers.
-  - `calculations` runs every test under `code/` with the pinned Python dependencies. The job allows 90 minutes.
+  - `law` runs the tests of level-indexed repair, its evaluation checks, the scorecard tools and the law-independent model tests
+    on one runner with four pytest workers. The job allows 20 minutes.
+  - `calculations` runs the tests of the calculations that a current paper cites with `\coderef`, as
+    `tools/paper_calculation_tests.py` lists them, with the pinned Python dependencies. The job allows 45 minutes.
     Each worker runs complete test files so calculations can reuse their module fixtures.
   - `papers`: builds every paper and the book and requires the committed PDFs to match.
 - **`.github/workflows/lean.yml`** runs when a proof changes. It rejects admissions, axioms and compiled evaluation, builds
@@ -18,23 +21,22 @@ Run the same checks before a push.
 python -m pip install -r requirements.txt
 python tools/check_reader_style.py && python tools/check_links.py && python tools/check_custody.py
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 SYMPY_GROUND_TYPES=python
-python -B -m pytest -q -n 4 --dist loadfile code
-python -B -m pytest -q -W error -n 4 --dist loadfile --durations=12 -o consider_namespace_packages=true --ignore=model/archived_laws --ignore=model/experiments --ignore=model/candidate_laws/janus_balance model
+python -B -m pytest -q -n 4 --dist loadfile $(python tools/paper_calculation_tests.py)
+python -B -m pytest -q -W error -n 4 --dist loadfile --durations=12 -o consider_namespace_packages=true model/candidate_laws/level_indexed_repair model/evaluation/level_indexed model/evaluation/test_evaluation.py model/evaluation/test_scorecard.py model/evaluation/test_angular_aperture.py model/test_cosmology.py model/test_conftest_rules.py
 python -m pytest -q tools paper/tools
 python tools/refresh_paper_release.py --preview && python tools/build_book_pdf.py
 python tools/check_lean_library.py && (cd Lean && lake exe cache get && lake build)
 ```
 
-To replay Janus Balance locally, run this optional check from the repository root.
+`python -m model.candidate_laws.level_indexed_repair --level 0` settles the smallest sphere under the
+[repair law](../model/candidate_laws/level_indexed_repair/README.md), and
+`python -B -m model.candidate_laws.level_indexed_repair.verify` replays two released runs buffer by buffer.
+To run the tests of an earlier law, or every calculation under `code/`, name the folder:
 
 ```sh
-python -B -m pytest -q -W error -n 4 --dist loadfile -o consider_namespace_packages=true model/candidate_laws/janus_balance
+python -B -m pytest -q -W error -n 4 --dist loadfile -o consider_namespace_packages=true model/candidate_laws/janus
+python -B -m pytest -q -n 4 --dist loadfile code
 ```
-
-`python -m model` settles the four stored runs of the [repair law](../model/candidate_laws/janus/README.md) (20 and
-80 cells, seeds 321 and 881) again by the law's own repair, in three orders of ready work, and compares every book,
-clock and seal with the [stored records](../model/candidate_laws/janus/records/results.json). The law uses signs and
-integers only, so the comparison is exact on every platform.
 
 ## Adding tests
 
