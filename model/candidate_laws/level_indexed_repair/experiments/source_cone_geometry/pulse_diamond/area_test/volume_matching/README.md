@@ -98,3 +98,5 @@ area. [Fixed-volume stationarity](../../../../../../../../Lean/ObserverPatchHolo
 
 Run `python3 -I -S -B check.py` here with Python 3.10 or later.
 [Reader](check.py) · [Registered comparisons](PLAN.md)
+
+Observers 45 and 66 [receive and exchange the three cut reports](paid_cut/README.md) along with 434’s positive source reading. First-arrival dates and tickets agree across the two placements at 679 jointly informed homes.

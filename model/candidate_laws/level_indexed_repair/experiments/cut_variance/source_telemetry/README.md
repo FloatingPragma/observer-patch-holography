@@ -84,3 +84,5 @@ two apertures measure shear together. [Mass comparison and optical sign](OPTICS.
 Run `python3 -I -S -B read.py` to check the archived records. With NumPy
 and a C compiler, `python3 -I -B measure.py` regenerates the 22 native
 trials. [Native instrument](measure.py)
+
+In a [two-gate work test](held_work/README.md), 0 receives both source answers on every delayed-mount preparation before the gates spend their receipts. On opening 1499 the subsequent price of a payment to 22 also distinguishes one source setting in a separate one-unit test at 11.
