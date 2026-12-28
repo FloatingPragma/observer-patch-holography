@@ -1,0 +1,126 @@
+{
+  "1499": {
+    "cut": "connected",
+    "masks": [
+      4,
+      12
+    ],
+    "measured": [
+      {
+        "credit": 1732,
+        "entry": 3468,
+        "home": 51,
+        "ordinal": 579,
+        "payee": 30,
+        "receipt": [
+          30,
+          1808,
+          3618,
+          251
+        ],
+        "side": 0,
+        "word": 248
+      },
+      {
+        "credit": 1733,
+        "entry": 3470,
+        "home": 51,
+        "ordinal": 579,
+        "payee": 76,
+        "receipt": [
+          76,
+          1646,
+          3294,
+          253
+        ],
+        "side": 1,
+        "word": 249
+      }
+    ],
+    "prediction": {
+      "distanceInContacts": 3,
+      "gross": 17,
+      "readings": [
+        [
+          51,
+          1732,
+          0,
+          579,
+          30,
+          1808
+        ],
+        [
+          51,
+          1733,
+          1,
+          579,
+          76,
+          1646
+        ]
+      ],
+      "responders": 3
+    }
+  },
+  "1500": {
+    "cut": "enclosingBall",
+    "masks": [
+      0,
+      8
+    ],
+    "measured": [
+      {
+        "credit": 1778,
+        "entry": 3560,
+        "home": 105,
+        "ordinal": 594,
+        "payee": 136,
+        "receipt": [
+          136,
+          1695,
+          3392,
+          252
+        ],
+        "side": 2,
+        "word": 250
+      },
+      {
+        "credit": 1777,
+        "entry": 3558,
+        "home": 105,
+        "ordinal": 594,
+        "payee": 74,
+        "receipt": [
+          74,
+          1819,
+          3640,
+          251
+        ],
+        "side": 1,
+        "word": 249
+      }
+    ],
+    "prediction": {
+      "distanceInContacts": 2,
+      "gross": 70,
+      "readings": [
+        [
+          105,
+          1778,
+          2,
+          594,
+          136,
+          1695
+        ],
+        [
+          105,
+          1777,
+          1,
+          594,
+          74,
+          1819
+        ]
+      ],
+      "responders": 5
+    }
+  }
+}

@@ -1,0 +1,605 @@
+{
+  "release": "20261227-lir-v1",
+  "runs": [
+    {
+      "run": "LIR-01-WHOLE-L4",
+      "settings": {
+        "level": 4,
+        "mute_fifth": false,
+        "placement": 1,
+        "reverse_priority": false,
+        "seed": 1477,
+        "stock": 4
+      },
+      "historyFingerprint": "593329dc78781c4b948873abee5b3978971f849a7e719c2d76ef13654a839eab",
+      "payments": 21059970,
+      "workingReceipts": 21029370,
+      "AdaRegister": 0,
+      "AdaAddress": [
+        "0",
+        0
+      ],
+      "BeaRegister": 7,
+      "BeaAddress": [
+        "3",
+        1
+      ],
+      "clearanceCredits": {
+        "ada": 3429,
+        "bea": 3414
+      },
+      "returnedOffers": 10,
+      "jointOriginalsAmongReturned": 9,
+      "differingPairsAmongReturned": [
+        [
+          1,
+          4
+        ]
+      ],
+      "pairs": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "returnedOffer": {
+            "AdaCredit": 79,
+            "AdaEntry": 160,
+            "BeaEntry": 162,
+            "BeaSide": 2,
+            "ticketOrdinal": 27
+          },
+          "AdaRetained": {
+            "writerRegister": 449,
+            "writerAddress": [
+              "224",
+              1
+            ],
+            "writerCredit": 56
+          },
+          "BeaRetained": {
+            "writerRegister": 449,
+            "writerAddress": [
+              "224",
+              1
+            ],
+            "writerCredit": 56
+          },
+          "jointOriginalAtClearance": true
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "returnedOffer": {
+            "AdaCredit": 88,
+            "AdaEntry": 178,
+            "BeaEntry": 180,
+            "BeaSide": 2,
+            "ticketOrdinal": 30
+          },
+          "AdaRetained": {
+            "writerRegister": 1239,
+            "writerAddress": [
+              "619",
+              1
+            ],
+            "writerCredit": 49
+          },
+          "BeaRetained": {
+            "writerRegister": 1239,
+            "writerAddress": [
+              "619",
+              1
+            ],
+            "writerCredit": 49
+          },
+          "jointOriginalAtClearance": true
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "returnedOffer": {
+            "AdaCredit": 106,
+            "AdaEntry": 214,
+            "BeaEntry": 216,
+            "BeaSide": 2,
+            "ticketOrdinal": 36
+          },
+          "AdaRetained": {
+            "writerRegister": 2360,
+            "writerAddress": [
+              "1180",
+              0
+            ],
+            "writerCredit": 71
+          },
+          "BeaRetained": {
+            "writerRegister": 2360,
+            "writerAddress": [
+              "1180",
+              0
+            ],
+            "writerCredit": 71
+          },
+          "jointOriginalAtClearance": true
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "returnedOffer": {
+            "AdaCredit": 82,
+            "AdaEntry": 166,
+            "BeaEntry": 168,
+            "BeaSide": 2,
+            "ticketOrdinal": 28
+          },
+          "AdaRetained": {
+            "writerRegister": 1076,
+            "writerAddress": [
+              "538",
+              0
+            ],
+            "writerCredit": 59
+          },
+          "BeaRetained": {
+            "writerRegister": 1076,
+            "writerAddress": [
+              "538",
+              0
+            ],
+            "writerCredit": 59
+          },
+          "jointOriginalAtClearance": true
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "returnedOffer": {
+            "AdaCredit": 85,
+            "AdaEntry": 172,
+            "BeaEntry": 174,
+            "BeaSide": 2,
+            "ticketOrdinal": 29
+          },
+          "AdaRetained": {
+            "writerRegister": 1097,
+            "writerAddress": [
+              "548",
+              1
+            ],
+            "writerCredit": 70
+          },
+          "BeaRetained": {
+            "writerRegister": 1097,
+            "writerAddress": [
+              "548",
+              1
+            ],
+            "writerCredit": 70
+          },
+          "jointOriginalAtClearance": true
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "returnedOffer": {
+            "AdaCredit": 103,
+            "AdaEntry": 208,
+            "BeaEntry": 210,
+            "BeaSide": 2,
+            "ticketOrdinal": 35
+          },
+          "AdaRetained": {
+            "writerRegister": 1729,
+            "writerAddress": [
+              "864",
+              1
+            ],
+            "writerCredit": 73
+          },
+          "BeaRetained": {
+            "writerRegister": 1729,
+            "writerAddress": [
+              "864",
+              1
+            ],
+            "writerCredit": 73
+          },
+          "jointOriginalAtClearance": true
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "returnedOffer": {
+            "AdaCredit": 58,
+            "AdaEntry": 118,
+            "BeaEntry": 120,
+            "BeaSide": 2,
+            "ticketOrdinal": 20
+          },
+          "AdaRetained": {
+            "writerRegister": 0,
+            "writerAddress": [
+              "0",
+              0
+            ],
+            "writerCredit": 55
+          },
+          "BeaRetained": {
+            "writerRegister": 7,
+            "writerAddress": [
+              "3",
+              1
+            ],
+            "writerCredit": 56
+          },
+          "jointOriginalAtClearance": false
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "returnedOffer": {
+            "AdaCredit": 100,
+            "AdaEntry": 202,
+            "BeaEntry": 204,
+            "BeaSide": 2,
+            "ticketOrdinal": 34
+          },
+          "AdaRetained": {
+            "writerRegister": 6147,
+            "writerAddress": [
+              "3073",
+              1
+            ],
+            "writerCredit": 47
+          },
+          "BeaRetained": {
+            "writerRegister": 6147,
+            "writerAddress": [
+              "3073",
+              1
+            ],
+            "writerCredit": 47
+          },
+          "jointOriginalAtClearance": true
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "returnedOffer": {
+            "AdaCredit": 160,
+            "AdaEntry": 322,
+            "BeaEntry": 324,
+            "BeaSide": 2,
+            "ticketOrdinal": 54
+          },
+          "AdaRetained": {
+            "writerRegister": 7795,
+            "writerAddress": [
+              "3897",
+              1
+            ],
+            "writerCredit": 59
+          },
+          "BeaRetained": {
+            "writerRegister": 7795,
+            "writerAddress": [
+              "3897",
+              1
+            ],
+            "writerCredit": 59
+          },
+          "jointOriginalAtClearance": true
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "returnedOffer": {
+            "AdaCredit": 115,
+            "AdaEntry": 232,
+            "BeaEntry": 234,
+            "BeaSide": 2,
+            "ticketOrdinal": 39
+          },
+          "AdaRetained": {
+            "writerRegister": 2022,
+            "writerAddress": [
+              "1011",
+              0
+            ],
+            "writerCredit": 77
+          },
+          "BeaRetained": {
+            "writerRegister": 2022,
+            "writerAddress": [
+              "1011",
+              0
+            ],
+            "writerCredit": 77
+          },
+          "jointOriginalAtClearance": true
+        }
+      ]
+    },
+    {
+      "run": "LIR-01-PATCH-202",
+      "settings": {
+        "level": 202,
+        "mute_fifth": false,
+        "placement": 1,
+        "reverse_priority": false,
+        "seed": 1477,
+        "stock": 4
+      },
+      "historyFingerprint": "56171ebac86e7a99bd7ad1d63d3214215b310cddb545c73f982a0af6a6a02d3a",
+      "payments": 6643230,
+      "workingReceipts": 6623952,
+      "AdaRegister": 0,
+      "AdaAddress": [
+        "0",
+        0
+      ],
+      "BeaRegister": 5,
+      "BeaAddress": [
+        "3",
+        1
+      ],
+      "clearanceCredits": {
+        "ada": 1913,
+        "bea": 1893
+      },
+      "returnedOffers": 6,
+      "jointOriginalsAmongReturned": 4,
+      "differingPairsAmongReturned": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "pairs": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "returnedOffer": {
+            "AdaCredit": 68,
+            "AdaEntry": 137,
+            "BeaEntry": 136,
+            "BeaSide": 2,
+            "ticketOrdinal": 23
+          },
+          "AdaRetained": {
+            "writerRegister": 23,
+            "writerAddress": [
+              "41315998049390537434494706752048189989275292685267576205290549704650361952269459114074325652482205302974450751563959894017",
+              1
+            ],
+            "writerCredit": 63
+          },
+          "BeaRetained": {
+            "writerRegister": 12,
+            "writerAddress": [
+              "1",
+              0
+            ],
+            "writerCredit": 62
+          },
+          "jointOriginalAtClearance": false
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "returnedOffer": {
+            "AdaCredit": 71,
+            "AdaEntry": 143,
+            "BeaEntry": 142,
+            "BeaSide": 2,
+            "ticketOrdinal": 24
+          },
+          "AdaRetained": {
+            "writerRegister": 48,
+            "writerAddress": [
+              "82631996098781074868989413504096379978550585370535152410581099409300723904538918228148651304964410605948901503127919788044",
+              0
+            ],
+            "writerCredit": 62
+          },
+          "BeaRetained": {
+            "writerRegister": 48,
+            "writerAddress": [
+              "82631996098781074868989413504096379978550585370535152410581099409300723904538918228148651304964410605948901503127919788044",
+              0
+            ],
+            "writerCredit": 62
+          },
+          "jointOriginalAtClearance": true
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "returnedOffer": null,
+          "AdaRetained": null,
+          "BeaRetained": null,
+          "jointOriginalAtClearance": false
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "returnedOffer": {
+            "AdaCredit": 65,
+            "AdaEntry": 131,
+            "BeaEntry": 130,
+            "BeaSide": 2,
+            "ticketOrdinal": 22
+          },
+          "AdaRetained": {
+            "writerRegister": 0,
+            "writerAddress": [
+              "0",
+              0
+            ],
+            "writerCredit": 61
+          },
+          "BeaRetained": {
+            "writerRegister": 5,
+            "writerAddress": [
+              "3",
+              1
+            ],
+            "writerCredit": 64
+          },
+          "jointOriginalAtClearance": false
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "returnedOffer": null,
+          "AdaRetained": null,
+          "BeaRetained": null,
+          "jointOriginalAtClearance": false
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "returnedOffer": null,
+          "AdaRetained": null,
+          "BeaRetained": null,
+          "jointOriginalAtClearance": false
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "returnedOffer": {
+            "AdaCredit": 140,
+            "AdaEntry": 281,
+            "BeaEntry": 280,
+            "BeaSide": 2,
+            "ticketOrdinal": 47
+          },
+          "AdaRetained": {
+            "writerRegister": 2673,
+            "writerAddress": [
+              "165263992197562149737978827008192759957101170741070304821162198818601447809077836456297302609928821211897803006255839576230",
+              1
+            ],
+            "writerCredit": 89
+          },
+          "BeaRetained": {
+            "writerRegister": 2673,
+            "writerAddress": [
+              "165263992197562149737978827008192759957101170741070304821162198818601447809077836456297302609928821211897803006255839576230",
+              1
+            ],
+            "writerCredit": 89
+          },
+          "jointOriginalAtClearance": true
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "returnedOffer": null,
+          "AdaRetained": null,
+          "BeaRetained": null,
+          "jointOriginalAtClearance": false
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "returnedOffer": {
+            "AdaCredit": 134,
+            "AdaEntry": 269,
+            "BeaEntry": 268,
+            "BeaSide": 2,
+            "ticketOrdinal": 45
+          },
+          "AdaRetained": {
+            "writerRegister": 2223,
+            "writerAddress": [
+              "123947994148171612303484120256144569967825878055802728615871649113951085856808377342222976957446615908923352254691879682143",
+              1
+            ],
+            "writerCredit": 86
+          },
+          "BeaRetained": {
+            "writerRegister": 2223,
+            "writerAddress": [
+              "123947994148171612303484120256144569967825878055802728615871649113951085856808377342222976957446615908923352254691879682143",
+              1
+            ],
+            "writerCredit": 86
+          },
+          "jointOriginalAtClearance": true
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "returnedOffer": {
+            "AdaCredit": 80,
+            "AdaEntry": 161,
+            "BeaEntry": 160,
+            "BeaSide": 2,
+            "ticketOrdinal": 27
+          },
+          "AdaRetained": {
+            "writerRegister": 169,
+            "writerAddress": [
+              "51",
+              1
+            ],
+            "writerCredit": 60
+          },
+          "BeaRetained": {
+            "writerRegister": 169,
+            "writerAddress": [
+              "51",
+              1
+            ],
+            "writerCredit": 60
+          },
+          "jointOriginalAtClearance": true
+        }
+      ]
+    }
+  ]
+}

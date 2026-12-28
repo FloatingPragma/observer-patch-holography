@@ -1,0 +1,5 @@
+# Fixed-reader check on a third opening
+
+The two archived bounded-202 openings, 1499 and 1500, were inspected when choosing homes 49, 72 and 103. Across each location menu, the recorded fresh counts 49 → 72 and 72 → 103 both equal 2 − U₁, where switch 1 moves a grant from 2 to 9. The three other switches move grants independently. All sixteen preparations supply four.
+
+Before running seed 1501, hold fixed the law, graph, grant pairs, full setting menu, the two gross transfer counts, their orientations and the exact decoder above. On each exposure compare both endpoints and also the signed totals over cuts seven and eight. Score equality of the two gross counts and agreement with 2 − U₁ separately. No offset change, reselection of an edge or relabeling of a switch on the third opening. If the exact decoder fails, retain its counterexample. This tests sensitivity to opening hands on one bounded graph. A surviving covariance is a statement about records under these interventions. Physical source identity or gravity would require independent evidence.

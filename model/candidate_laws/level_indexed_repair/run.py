@@ -153,7 +153,12 @@ def main():
             f"{name} at {'/'.join(map(str, book['address']))} received {clock['credit']:,} credits "
             f"({clock['laps']} turns, sector {clock['sector']}). Confirmed through credit {book['confirmedCredits']}."
         )
-    print(f"{len(r['witnesses'])} source pairs acknowledged.")
+    same_page = b.page[0] == b.page[b.a.bea]
+    shared = int(((b.ack != 0) & same_page).sum())
+    print(
+        f"{len(r['witnesses'])} source-pair offers acknowledged. "
+        f"Both readers retain the same original for {shared}."
+    )
     for w in r["witnesses"]:
         print(
             f"  {w['sources']}  {'/'.join(map(str, w['writer']))} at credit {w['writerCredit']}  →  Ada at {w['AdaAcknowledgementCredit']}"

@@ -353,6 +353,7 @@ class Settlement:
             )
 
     def witnesses(self):
+        """Return Ada's acknowledged offers. Joint retention requires both readers' pages."""
         rows = []
         for k in np.flatnonzero(self.ack):
             stamp, h = divmod(int(self.page[0, k]), 1 << 32)
