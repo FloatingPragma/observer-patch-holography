@@ -368,8 +368,9 @@ wrote or received, so different registers can hold different originals of one pa
 Each register also carries, for each of the two readers, the highest credit count of
 that reader that has reached it, and two copies merge by taking the larger. The readers, Ada and Bea, sit at the two
 ends of one direct link. On each direct payment to Bea, Ada offers the pages she
-holds. Bea's next direct payment to Ada confirms exactly the offered originals, and
-Ada stamps each acknowledgement with her credit count at that return. At one credit a register seals before it copies, and a seal and an acknowledgement carry the credit count after that credit. \tagModel
+holds. On Bea's direct return Ada stamps each offered original that matches her own copy.
+Bea can retain a different original for the same pair. Agreement on the original requires comparing
+both copies. Seals and acknowledgements carry the receiving register's credit after the payment. \tagModel
 
 \begin{definition}[Opening]\label{def:opening}
 An \emph{opening} supplies the screen, a complete sphere or a bounded region with an
@@ -1012,9 +1013,8 @@ instrument is typed in, the reading belongs to the instrument.
 \paragraph{The register of runs.}\label{sec:archive}
 Table~\ref{tab:archive} is the register of the executable evidence of OPH. A run is
 one form of the law on one screen with one opening or preparation. Its row states what
-was read and every supplied piece, and the field \emph{Records} gives the public
-identifier under which the records of the run are stored at \url{\ophruns} for
-download. A second implementation of the rule alone,
+was read and every supplied piece. \emph{Records} gives the identifier at
+\url{\ophruns} or links directly to the deposited records. A second implementation of the rule alone,
 written in JavaScript for the simulator in the browser, starts from the opening stored
 in each of the ten archives of the runs R1 to R3 and reproduces all \(21\) stored
 arrays of every archive byte for byte, with the fingerprint of the history equal to
@@ -1066,13 +1066,13 @@ work gives the same digest of the full history; for \(98\) of Ada's \(581\) paym
 every assignment of spendable units to later debits spends the unit that she paid on
 one and the same later payment, and for \(54\) of them its payer sits at least two
 contacts from her home. Sphere \(4\): \(21{,}059{,}970\)
-payments, with ten of ten source pairs witnessed and acknowledged. Another
+payments. Ada records ten returned offers. Both readers retain the same original for nine. Another
 placement of the sources on sphere \(0\) gives the same payment total. \rf{Supplied:}
 opening, priority. \rf{Records:} \rid{LIR-01-WHOLE-L0} to \rid{LIR-01-WHOLE-L5},
 \rid{LIR-01-WHOLE-L0-PLACEMENT-12}, \rid{LIR-01-REVERSE-WORK}.\\
 R2 & \textbf{Rule.} Region. \rf{Preparation:} the standard opening of the region.
-\rf{Read:} service ends after \(6{,}643{,}230\) payments, with six of ten source pairs
-witnessed and acknowledged. Muting the fifth source label leaves the payment total as
+\rf{Read:} service ends after \(6{,}643{,}230\) payments. Of six returned offers,
+four have the same retained original at both readers. Muting the fifth source label leaves the payment total as
 it is. \rf{Supplied:} boundary, opening, priority. \rf{Records:}
 \rid{LIR-01-PATCH-202}, \rid{LIR-01-PATCH-202-MUTE-FIFTH}.\\
 R3 & \textbf{Rule.} Sphere \(4\). \rf{Preparation:} the standard opening with every
@@ -1433,6 +1433,14 @@ recover the count from their received pages at their credits \(80\) and \(84\).
 \rf{Supplied:} the grants, the known inlet, the capture boundary and the paid copying
 apparatus. \rf{Records:} \rid{LIR-SKETCH-RETURN-CENSUS}, \rid{LIR-SKETCH-OPEN-SURVEY},
 \rid{LIR-SKETCH-ONE-INLET}.\\
+R47 & \textbf{Rule, prepared probe.} Bounded Level~\(202\), \(6{,}426\) working homes.
+\rf{Supplied:} eight placements of four grants, a source reporter, then eleven grants
+at \(26\) and ten at \(144\). \rf{Read:} in opening \(1500\), payments seven through
+nine from \(45\) to \(66\) are sent three credits apart. On the marked placement
+\(66\) receives them three then one credit apart, and on the other seven, three then
+three. Silencing the reporter preserves the dates. Opening \(1501\) gives three then
+three throughout this comparison. \rf{Records:}
+\href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/cut_variance/entropy_volume/clock_decision/pulse-intervals.json}{tickets and both observers' dates}.\\
 \end{longtable}
 }
 
@@ -1502,11 +1510,16 @@ equality, and the pair state breaks it, \(\frac34>\frac14+\frac14\). \tagPrepare
 A repair of separated homes that yields the correlations of the pair state is open.
 \tagOpen
 
-\paragraph{Clocks, ranges and charts.} A clock is a count that one observer keeps of
-its own credits, which turn its clock hand, or of its own debits, which turn its
-gateway hand, three debits to a turn. A range is a number of such ticks between a
-signed departure and its acknowledged return. The settled screens exclude named
-classes of clocks. For coasting stations and straight light a convexity argument
+\paragraph{Clocks, ranges and charts.} Credits turn the observer's clock hand. Three
+debits turn its gateway hand once. A signed departure and acknowledged return give a
+round-trip count. Range requires a clock calibration, signal speed and turnaround time.
+On a bounded Level~202 preparation register~45 hears the reply after one credit. With a supplied label gate,
+its own book also holds register~66's \href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/cut_variance/echo_clock_marks/README.md}{receipt and departure counts},
+giving a wait of zero, one or two credits on that clock. \tagPrepared\
+Even with independent constant rates and origins, fitting the
+\href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/cut_variance/shared_echo/README.md}{matched transfers}
+in the two-credit turnaround requires a common fractional window of at least half a credit for dating events. \tagLean\
+For coasting stations and straight light a convexity argument
 excludes one regular period per three debits. \tagPrepared[R24] One turn of the
 gateway hand of Cal lies inside a turn of Ada and then a turn of Ada inside a turn of
 Cal, which excludes a constant lapse or gain between the two hands. \tagRecorded[R25]
@@ -1595,9 +1608,9 @@ unknown priority can hide a change at one station from every message outside it.
 \paragraph{Entropy, area and a bench of 58 homes.} The gravity chain of OPH starts
 from a premise: a region at its saturated ceiling at fixed volume, where the first
 changes of entropy and area cancel \cite{ophEinstein}. No record of the repair law
-establishes the premise. \tagOpen\ What exists are implications from the premise to readings, one
-finite identity on the entropy side and one measured source with a forecast. Three
-implications start from the premise, and none ends in it. At fixed volume, with
+establishes the premise. \tagOpen\ Observer \(66\)'s two arrival intervals distinguish
+one source placement even with its reporter silent. \tagPrepared[R47] Their calibration
+against independently measured proper area and volume remains open. At fixed volume, with
 \(S+\eta A\) below a ceiling near \(t=0\) and equal to it at \(t=0\), the first
 changes cancel, \(S'+\eta A'=0\)
 (\lean{saturated\_\allowbreak{}ceiling\_\allowbreak{}on\_\allowbreak{}fixed\_\allowbreak{}volume\_\allowbreak{}path}).

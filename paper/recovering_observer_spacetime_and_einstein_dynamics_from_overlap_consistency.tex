@@ -2532,7 +2532,7 @@ Real readings have errors, and two preparations differ by a finite amount. The s
 \begin{theorem}[More entropy needs less area]
 \label{thm:record-area-response}
 Let two balls have the same volume, and let \(s_j\) and \(a_j\) be the changes of entropy and area of ball \(j=0,1\) against a
-common reference. If \(|s_j+\eta a_j|\le e_j\), then
+common reference. If \(\eta>0\) and \(|s_j+\eta a_j|\le e_j\), then
 \begin{equation}
  s_1-s_0-(e_0+e_1)\;\le\;\eta\,(a_0-a_1)\;\le\;s_1-s_0+(e_0+e_1) .
  \label{eq:area-response}
@@ -2554,8 +2554,11 @@ surveys with \(r_1-r_0=c+\sum_i(w_i/b_i-w_i/a_i)\) satisfy exactly
 \[
  r_1-r_0=c+\sum_i\frac{w_i(s_i-e_i)}{\eta\,a_ib_i},
 \]
-where \(c\) is an independent clock discrepancy. \tagLean\ So the radius that encloses a given volume grows when entropy is
-gained, and at fixed radius the volume shrinks.
+where \(c\) is an independent clock discrepancy. \tagLean\ The enclosing radius grows exactly when the weighted sum exceeds
+\(-c\). If volume increases with proper radius, the sourced ball then encloses less volume at the old radius.
+An independent \href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/transverse_survey/focused_shell/README.md}{shell survey}
+can bound \(A(R)\) from volumes at \(R-h,R,R+h\), even where area decreases outward. It requires the same aperture,
+\(dV=A(r)\,dr\) in proper radius and nonincreasing \(A(r)/r^2\) across the shells. \tagLean
 
 \subsection{The ball of the row shrinks}
 
