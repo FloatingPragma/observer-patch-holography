@@ -38,11 +38,13 @@ def stamps(events):
     )
 
 
-def checked_readings(folder, reader, entry):
+def checked_readings(
+    folder, reader, entry, filename="readings.json", *, sort_keys=False
+):
     source = HERE / "two_turns" / folder
     verified = runpy.run_path(str(source / reader))[entry]()
-    raw = (source / "readings.json").read_text()
-    assert json.dumps(verified, indent=2) + "\n" == raw
+    raw = (source / filename).read_text()
+    assert json.dumps(verified, indent=2, sort_keys=sort_keys) + "\n" == raw
     return json.loads(raw)
 
 
@@ -160,6 +162,49 @@ def source_probe_card():
             (
                 "Equal-funding reverse-order controls",
                 record["checks"]["reverseOrderControls"],
+            ),
+        ],
+    )
+
+
+def occupied_catches_card():
+    result = checked_readings(
+        "recovery/resolution", "check.py", "echoes", "echoes.json", sort_keys=True
+    )
+    direct = {tuple(e["catches"]): e for e in result["examples"] if e["trial"] is None}
+    pair = direct[33363981, 33363989]
+    triple = direct[33360900, 33363981, 33363989]
+    assert pair["count"] == 2 and triple["count"] == 3
+    assert pair["close"] == triple["close"] == ["in", 33363979, 3]
+    left = pair["localBook"]
+    right = triple["localBook"]
+    assert len(left) == len(right) == 7
+    assert [event[:2] for event in left] == [event[:2] for event in right]
+    assert (left[3], right[3]) == (["in", 33364071, 2], ["in", 33364071, 0])
+    assert (
+        [r for r in result["held"] if r["captured"] != r["read"]]
+        == result["failures"]
+        == []
+    )
+    return card(
+        "Count a third capture at the same work price",
+        "Compare two occupied catches with three. Set one outgoing bit at the common meter in every trial and challenge all three catches. A different bit on a payment from 33363979 closes the count.",
+        "Meter 33364068 counts incoming payments that carry no copy of its outgoing bit",
+        "With two or three occupied catches the meter sees the same payers and payees. Its fourth entry, on credit 3, is a payment from 33364071. The closing receipt arrives on credit 5.",
+        "That fourth entry carries the meter’s bit in the pair control and arrives unmarked in the triple. Counting the unmarked receipts resolves all three captures although both preparations already pay the first work task without a top-up.",
+        [
+            (
+                "Unmarked receipts, pair / triple",
+                f"{pair['count']} / {triple['count']}",
+            ),
+            ("Blank, before its closing payment", direct[()]["count"]),
+            (
+                "Held trials correct, including three captures",
+                f"{sum(r['exposures'] for r in result['held'])} of 456",
+            ),
+            (
+                "Trials with all three captures",
+                next(r["exposures"] for r in result["held"] if r["captured"] == 3),
             ),
         ],
     )
@@ -433,6 +478,7 @@ def deck():
     frames.extend(two_turn_cards())
     frames.append(side_contact_card())
     frames.append(source_probe_card())
+    frames.append(occupied_catches_card())
     return dict(
         id="signed-source",
         title="Do extra and missing grants turn equally far?",

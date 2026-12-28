@@ -14,6 +14,8 @@ Across all 216 two-input preparations the units were found at both original witn
 
 Sixteen direct standards deposited a known unit at every subset of the three capture sites, under both receiving priorities. They reproduced the prices for zero, one and two deposits. Three direct deposits also fired the task without further funding. The readout saturates at two. On the flight trials the native receipts and admission ledger bound the input to at most two, which is why the zero-price reading has a definite interpretation there.
 
+A further instrument lets this same observer count up to three occupied catches on one preparation. Its outgoing payments carry a tag, which lets it separate fresh receipts from echoes. The staggered control shows when the count falls short. [One-copy count, counterexample and bound](resolution/README.md)
+
 For OW-02 the experiment establishes a common native work unit before and after a resolved interaction on the tested preparations. Setting that unit equal to an electron rest energy would be an additional calibration. Rest-frame identification, momentum and a phase–energy relation still need independent readings. [Reference scorecard](../../../../../SCORECARD.md#openwave-standing)
 
 Run `python3 -B recover.py` to repeat the three-contact, nine-contact and ten-contact collection leads on both finite collars. Run `python3 -IBS price.py` to check the local accounting and independently decode the task price from both ends of its paid ticket.

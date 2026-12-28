@@ -313,6 +313,31 @@
           "value": "192"
         }
       ]
+    },
+    {
+      "label": "Count a third capture at the same work price",
+      "substrate": "Compare two occupied catches with three. Set one outgoing bit at the common meter in every trial and challenge all three catches. A different bit on a payment from 33363979 closes the count.",
+      "observer": "Meter 33364068 counts incoming payments that carry no copy of its outgoing bit",
+      "clock": "With two or three occupied catches the meter sees the same payers and payees. Its fourth entry, on credit 3, is a payment from 33364071. The closing receipt arrives on credit 5.",
+      "reading": "That fourth entry carries the meter’s bit in the pair control and arrives unmarked in the triple. Counting the unmarked receipts resolves all three captures although both preparations already pay the first work task without a top-up.",
+      "values": [
+        {
+          "label": "Unmarked receipts, pair / triple",
+          "value": "2 / 3"
+        },
+        {
+          "label": "Blank, before its closing payment",
+          "value": "0"
+        },
+        {
+          "label": "Held trials correct, including three captures",
+          "value": "456 of 456"
+        },
+        {
+          "label": "Trials with all three captures",
+          "value": "72"
+        }
+      ]
     }
   ]
 }
