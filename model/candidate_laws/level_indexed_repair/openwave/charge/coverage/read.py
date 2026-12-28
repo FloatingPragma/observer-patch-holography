@@ -1,0 +1,190 @@
+"""Audit acquired windows from both parties' compact payment records."""
+
+from collections import Counter
+from fractions import Fraction
+import gzip
+import json
+from pathlib import Path
+import runpy
+import sys
+
+HERE = Path(__file__).resolve().parent
+MODEL = runpy.run_path(str(HERE / "explore.py"))
+
+
+def expected(near, priority, hands, sources):
+    recordings = [bytearray() for _ in near]
+    for source in sources:
+        payer = source
+        while payer < len(near):
+            door = hands[payer]
+            receiver = near[payer][door]
+            hands[payer] = (door + 1) % 3
+            recordings[payer].append(door)
+            if receiver < len(near):
+                recordings[receiver].append(3 + priority[receiver].index(payer))
+            payer = receiver
+    return list(map(bytes, recordings))
+
+
+def check_window(records, schedule, near, priority, hands):
+    actual = [bytes.fromhex(s) for s in records]
+    planned = expected(near, priority, hands, schedule)
+    assert [bytes(x & 7 for x in tape) for tape in actual] == planned
+    sent, received = Counter(), Counter()
+    for u, tape in enumerate(actual):
+        for x in tape:
+            direction = x & 7
+            if direction < 3:
+                v = near[u][direction]
+                if v < len(near):
+                    sent[u, v, x >> 3] += 1
+            else:
+                received[priority[u][direction - 3], u, x >> 3] += 1
+    assert sent == received
+    return planned
+
+
+def main():
+    design = json.loads((HERE / "readings.json").read_text())
+    records = json.loads(gzip.decompress((HERE / "books.json.gz").read_bytes()))
+    cal = MODEL["MODEL"]["read"]("calibration.json.gz")
+    row = next(r for r in cal["openings"] if (r["seed"], r["reverse"]) == (5007, False))
+    cold = [bytes.fromhex(w) for w in row["books"]]
+    start, near, priority = MODEL["survey"]()
+    consumed = set()
+    for name, (prep, probe) in design["challenges"].items():
+        for k, hub in enumerate(probe):
+            key = f"{name}/{k}"
+            consumed.add(key)
+            run = records[key]
+            hands = list(start)
+            opening = check_window(
+                run["prepTickets"], [*prep, *probe[:k]], near, priority, hands
+            )
+            measured = check_window(run["tickets"], [hub], near, priority, hands)
+            check_window(run["closingTickets"], [hub], near, priority, hands)
+            offset = len(cold[hub]) + len(opening[hub])
+            assert run["ownAdmissionEntries"] == [offset, offset + len(measured[hub])]
+            ticks = sum((x & 7) >= 3 for x in cold[hub] + opening[hub])
+            assert run["ownCredits"] == [
+                ticks,
+                ticks + sum(x >= 3 for x in measured[hub]),
+            ]
+    assert set(records) == consumed
+    for u in range(38):
+        assert [j for j, v in enumerate(near[u]) if v >= 38] == ([1] if u >= 32 else [])
+    vector = {}
+    for name in ("cycle0", "cycle1", "twoStandards1", "mixedCycle"):
+        tapes = records[name + "/0"]["prepTickets"][32:38]
+        counts = [sum((x & 7) == 1 for x in bytes.fromhex(t)) for t in tapes]
+        vector[name] = (sum(counts[::2]), sum(counts[1::2]))
+    assert vector == {
+        "cycle0": (84, 78),
+        "cycle1": (78, 84),
+        "twoStandards1": (156, 168),
+        "mixedCycle": (240, 246),
+    }
+    calibrated = {
+        k: (Fraction(a + b, 162), Fraction(5 * a - 4 * b, 108))
+        for k, (a, b) in vector.items()
+    }
+    assert calibrated["cycle0"] == (1, 1) and calibrated["cycle1"] == (
+        1,
+        Fraction(1, 2),
+    )
+    assert calibrated["twoStandards1"] == (2, 1) and calibrated["mixedCycle"] == (3, 2)
+
+    def credit_gain(name, k):
+        start, end = records[f"{name}/{k}"]["ownCredits"]
+        return end - start
+
+    latest = [credit_gain(name, 4) for name in ("lateA", "lateB")]
+    common = [
+        credit_gain(name, 0) for name in ("separate0", "separate1", "joint0", "blank0")
+    ]
+    assert latest == [0, 1] and common == [4, 0, 1, 1]
+
+    def values(entries):
+        return [{"label": label, "value": str(value)} for label, value in entries]
+
+    print(
+        f"{len(consumed)} marked native intervals matched. Both held outlet readings reproduced."
+    )
+    return {
+        "id": "charge-coverage",
+        "title": "What does one whole charge calibration cover?",
+        "rows": ["OW-01"],
+        "preparation": "Whole Level 0, opening 5007. After each grant at station 0 or 1 the single surplus clears at collector 40.",
+        "scope": "Equal native response classes and calibrated outlet counts. An electric calibration on independently isolatable products remains open.",
+        "frames": [
+            {
+                "label": "Find the last distinguishable pair",
+                "substrate": "Prepare 5 grants at 0 followed by 6 or 72 at 1. On matched copies try successive challenges 0, 0, 0, 1, 1.",
+                "observer": "Observers 0 and 1",
+                "clock": "At the fifth challenge observer 1 reads its own interval between two marked admissions.",
+                "reading": "Only the last challenge separates this pair. On the entire two-source grammar every pair separates within five suitably chosen challenges.",
+                "values": values(
+                    [
+                        ("Preparations distinguished", design["visible"]),
+                        ("Classes after four challenges", design["counts"][3]),
+                        ("Last receipt count, first preparation", latest[0]),
+                        ("Last receipt count, other preparation", latest[1]),
+                    ]
+                ),
+            },
+            {
+                "label": "Apply the two returns separately",
+                "substrate": "Give six grants at one donor, six at the other, or six at each before the same probe.",
+                "observer": "Observer 0",
+                "clock": "Count receipts after observer 0 grants one probe and before it admits its own closing grant.",
+                "reading": "The joint program has the same compact future as the blank. Each source alone changes the reading.",
+                "values": values(
+                    list(
+                        zip(
+                            ("Six at 0", "Six at 1", "Six at each", "Blank"),
+                            common,
+                            strict=True,
+                        )
+                    )
+                ),
+            },
+            {
+                "label": "Compare two calibrated outlet meters",
+                "substrate": "Repeat each source program 162 times and close the ready doors.",
+                "observer": "Outlet observers 32 through 37 and observer 0",
+                "clock": "The outlets count their own collector-directed issues during preparation. The later probe ends at the next admission at 0.",
+                "reading": "Both meters read one for the standard. On the repeated grant at 1 they read one and one half. Two such grants pass the held forecast.",
+                "values": values(
+                    [
+                        (
+                            "Unit at 0, pooled / signed",
+                            " / ".join(map(str, calibrated["cycle0"])),
+                        ),
+                        (
+                            "Unit at 1, pooled / signed",
+                            " / ".join(map(str, calibrated["cycle1"])),
+                        ),
+                        (
+                            "Two units at 1, pooled / signed",
+                            " / ".join(map(str, calibrated["twoStandards1"])),
+                        ),
+                        (
+                            "Mixed program, pooled / signed",
+                            " / ".join(map(str, calibrated["mixedCycle"])),
+                        ),
+                    ]
+                ),
+            },
+        ],
+    }
+
+
+if __name__ == "__main__":
+    if not __debug__:
+        raise SystemExit("Enable assertions.")
+    result = json.dumps(main(), indent=2) + "\n"
+    dest = HERE / "replay.json"
+    if sys.argv[1:] == ["--record"]:
+        dest.write_text(result)
+    assert result == dest.read_text()

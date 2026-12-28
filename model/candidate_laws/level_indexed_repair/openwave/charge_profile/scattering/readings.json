@@ -1,0 +1,2070 @@
+{
+  "additionalHeldTrains": 6,
+  "cases": {
+    "0": {
+      "arms": {
+        "buffered/1": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 25,
+            "ternary": -1
+          },
+          "atEmission": {
+            "holding": 2,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 4,
+          "interactionInHundredths": [
+            197,
+            204
+          ],
+          "payeesFrom8": [
+            25,
+            7,
+            5
+          ],
+          "powersInHundredths": {
+            "both": [
+              399,
+              401
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 1,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 14
+        },
+        "buffered/10": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 25,
+            "ternary": -1
+          },
+          "atEmission": {
+            "holding": 2,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 4,
+          "interactionInHundredths": [
+            -77,
+            -67
+          ],
+          "payeesFrom8": [
+            25,
+            7,
+            5
+          ],
+          "powersInHundredths": {
+            "both": [
+              125,
+              130
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 10,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 14
+        },
+        "buffered/ack": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 25,
+            "ternary": -1
+          },
+          "atEmission": {
+            "holding": 2,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 4,
+          "interactionInHundredths": [
+            148,
+            202
+          ],
+          "payeesFrom8": [
+            25,
+            7,
+            5
+          ],
+          "powersInHundredths": {
+            "both": [
+              350,
+              399
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 14,
+          "reportCreditsAt0": [
+            2,
+            3
+          ],
+          "signalCreditAt5": 13
+        },
+        "burst6/1": {
+          "after": {
+            "holding": 3,
+            "readyPayee": 25,
+            "ternary": 1
+          },
+          "atEmission": {
+            "holding": 4,
+            "readyPayee": 5,
+            "ternary": 1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 6,
+          "interactionInHundredths": [
+            197,
+            204
+          ],
+          "payeesFrom8": [
+            25,
+            7,
+            5
+          ],
+          "powersInHundredths": {
+            "both": [
+              399,
+              401
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 1,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 14
+        },
+        "burst6/10": {
+          "after": {
+            "holding": 3,
+            "readyPayee": 25,
+            "ternary": 1
+          },
+          "atEmission": {
+            "holding": 4,
+            "readyPayee": 5,
+            "ternary": 1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 6,
+          "interactionInHundredths": [
+            -77,
+            -67
+          ],
+          "payeesFrom8": [
+            25,
+            7,
+            5
+          ],
+          "powersInHundredths": {
+            "both": [
+              125,
+              130
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 10,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 14
+        },
+        "burst6/ack": {
+          "after": {
+            "holding": 3,
+            "readyPayee": 25,
+            "ternary": 1
+          },
+          "atEmission": {
+            "holding": 4,
+            "readyPayee": 5,
+            "ternary": 1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 6,
+          "interactionInHundredths": [
+            148,
+            202
+          ],
+          "payeesFrom8": [
+            25,
+            7,
+            5
+          ],
+          "powersInHundredths": {
+            "both": [
+              350,
+              399
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 14,
+          "reportCreditsAt0": [
+            2,
+            3
+          ],
+          "signalCreditAt5": 13
+        }
+      },
+      "before": {
+        "holding": 0,
+        "readyPayee": 25,
+        "ternary": 1
+      }
+    },
+    "1": {
+      "arms": {
+        "buffered/1": {
+          "after": {
+            "holding": 2,
+            "readyPayee": 25,
+            "ternary": 0
+          },
+          "atEmission": {
+            "holding": 3,
+            "readyPayee": 5,
+            "ternary": 0
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 4,
+          "interactionInHundredths": [
+            197,
+            204
+          ],
+          "payeesFrom8": [
+            25,
+            7,
+            5
+          ],
+          "powersInHundredths": {
+            "both": [
+              399,
+              401
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 1,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 14
+        },
+        "buffered/10": {
+          "after": {
+            "holding": 2,
+            "readyPayee": 25,
+            "ternary": 0
+          },
+          "atEmission": {
+            "holding": 3,
+            "readyPayee": 5,
+            "ternary": 0
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 4,
+          "interactionInHundredths": [
+            -77,
+            -67
+          ],
+          "payeesFrom8": [
+            25,
+            7,
+            5
+          ],
+          "powersInHundredths": {
+            "both": [
+              125,
+              130
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 10,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 14
+        },
+        "buffered/ack": {
+          "after": {
+            "holding": 2,
+            "readyPayee": 25,
+            "ternary": 0
+          },
+          "atEmission": {
+            "holding": 3,
+            "readyPayee": 5,
+            "ternary": 0
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 4,
+          "interactionInHundredths": [
+            148,
+            202
+          ],
+          "payeesFrom8": [
+            25,
+            7,
+            5
+          ],
+          "powersInHundredths": {
+            "both": [
+              350,
+              399
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 14,
+          "reportCreditsAt0": [
+            2,
+            3
+          ],
+          "signalCreditAt5": 13
+        },
+        "burst3/1": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 25,
+            "ternary": -1
+          },
+          "atEmission": {
+            "holding": 2,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 3,
+          "interactionInHundredths": [
+            197,
+            204
+          ],
+          "payeesFrom8": [
+            25,
+            7,
+            5
+          ],
+          "powersInHundredths": {
+            "both": [
+              399,
+              401
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 1,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 14
+        },
+        "burst3/10": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 25,
+            "ternary": -1
+          },
+          "atEmission": {
+            "holding": 2,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 3,
+          "interactionInHundredths": [
+            -77,
+            -67
+          ],
+          "payeesFrom8": [
+            25,
+            7,
+            5
+          ],
+          "powersInHundredths": {
+            "both": [
+              125,
+              130
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 10,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 14
+        },
+        "burst3/ack": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 25,
+            "ternary": -1
+          },
+          "atEmission": {
+            "holding": 2,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 3,
+          "interactionInHundredths": [
+            148,
+            202
+          ],
+          "payeesFrom8": [
+            25,
+            7,
+            5
+          ],
+          "powersInHundredths": {
+            "both": [
+              350,
+              399
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 14,
+          "reportCreditsAt0": [
+            2,
+            3
+          ],
+          "signalCreditAt5": 13
+        },
+        "burst6/1": {
+          "after": {
+            "holding": 4,
+            "readyPayee": 25,
+            "ternary": -1
+          },
+          "atEmission": {
+            "holding": 5,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 6,
+          "interactionInHundredths": [
+            197,
+            204
+          ],
+          "payeesFrom8": [
+            25,
+            7,
+            5
+          ],
+          "powersInHundredths": {
+            "both": [
+              399,
+              401
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 1,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 14
+        },
+        "burst6/10": {
+          "after": {
+            "holding": 4,
+            "readyPayee": 25,
+            "ternary": -1
+          },
+          "atEmission": {
+            "holding": 5,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 6,
+          "interactionInHundredths": [
+            -77,
+            -67
+          ],
+          "payeesFrom8": [
+            25,
+            7,
+            5
+          ],
+          "powersInHundredths": {
+            "both": [
+              125,
+              130
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 10,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 14
+        },
+        "burst6/ack": {
+          "after": {
+            "holding": 4,
+            "readyPayee": 25,
+            "ternary": -1
+          },
+          "atEmission": {
+            "holding": 5,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 6,
+          "interactionInHundredths": [
+            148,
+            202
+          ],
+          "payeesFrom8": [
+            25,
+            7,
+            5
+          ],
+          "powersInHundredths": {
+            "both": [
+              350,
+              399
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 14,
+          "reportCreditsAt0": [
+            2,
+            3
+          ],
+          "signalCreditAt5": 13
+        },
+        "return/1": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 25,
+            "ternary": -1
+          },
+          "atEmission": {
+            "holding": 2,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 3,
+          "interactionInHundredths": [
+            197,
+            204
+          ],
+          "payeesFrom8": [
+            25,
+            7,
+            5
+          ],
+          "powersInHundredths": {
+            "both": [
+              399,
+              401
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 1,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 14
+        },
+        "return/10": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 25,
+            "ternary": -1
+          },
+          "atEmission": {
+            "holding": 2,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 3,
+          "interactionInHundredths": [
+            -77,
+            -67
+          ],
+          "payeesFrom8": [
+            25,
+            7,
+            5
+          ],
+          "powersInHundredths": {
+            "both": [
+              125,
+              130
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 10,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 14
+        },
+        "return/ack": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 25,
+            "ternary": -1
+          },
+          "atEmission": {
+            "holding": 2,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 3,
+          "interactionInHundredths": [
+            148,
+            202
+          ],
+          "payeesFrom8": [
+            25,
+            7,
+            5
+          ],
+          "powersInHundredths": {
+            "both": [
+              350,
+              399
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 14,
+          "reportCreditsAt0": [
+            2,
+            3
+          ],
+          "signalCreditAt5": 13
+        }
+      },
+      "before": {
+        "holding": 1,
+        "readyPayee": 25,
+        "ternary": -1
+      },
+      "consecutive": {
+        "after": {
+          "holding": 1,
+          "readyPayee": 25,
+          "ternary": -1
+        },
+        "atEmission": {
+          "holding": 2,
+          "readyPayee": 5,
+          "ternary": -1
+        },
+        "closingCreditAt5": 28,
+        "inferredSign": -1,
+        "openingCreditAt5": 14,
+        "referenceCreditAt5": 24,
+        "signalCreditAt5": 28
+      }
+    },
+    "2": {
+      "arms": {
+        "buffered/1": {
+          "after": {
+            "holding": 2,
+            "readyPayee": 7,
+            "ternary": 1
+          },
+          "atEmission": {
+            "holding": 3,
+            "readyPayee": 5,
+            "ternary": 0
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 4,
+          "interactionInHundredths": [
+            8,
+            53
+          ],
+          "payeesFrom8": [
+            7,
+            5,
+            25
+          ],
+          "powersInHundredths": {
+            "both": [
+              210,
+              250
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 1,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 11
+        },
+        "buffered/10": {
+          "after": {
+            "holding": 2,
+            "readyPayee": 7,
+            "ternary": 1
+          },
+          "atEmission": {
+            "holding": 3,
+            "readyPayee": 5,
+            "ternary": 0
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 4,
+          "interactionInHundredths": [
+            148,
+            202
+          ],
+          "payeesFrom8": [
+            7,
+            5,
+            25
+          ],
+          "powersInHundredths": {
+            "both": [
+              350,
+              399
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 10,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 11
+        },
+        "buffered/ack": {
+          "after": {
+            "holding": 2,
+            "readyPayee": 7,
+            "ternary": 1
+          },
+          "atEmission": {
+            "holding": 3,
+            "readyPayee": 5,
+            "ternary": 0
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 4,
+          "interactionInHundredths": [
+            148,
+            202
+          ],
+          "payeesFrom8": [
+            7,
+            5,
+            25
+          ],
+          "powersInHundredths": {
+            "both": [
+              350,
+              399
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 11,
+          "reportCreditsAt0": [
+            2,
+            3
+          ],
+          "signalCreditAt5": 10
+        },
+        "burst3/1": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 7,
+            "ternary": 0
+          },
+          "atEmission": {
+            "holding": 3,
+            "readyPayee": 5,
+            "ternary": 0
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 3,
+          "interactionInHundredths": [
+            8,
+            53
+          ],
+          "payeesFrom8": [
+            7,
+            5,
+            25
+          ],
+          "powersInHundredths": {
+            "both": [
+              210,
+              250
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 1,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 11
+        },
+        "burst3/10": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 7,
+            "ternary": 0
+          },
+          "atEmission": {
+            "holding": 3,
+            "readyPayee": 5,
+            "ternary": 0
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 3,
+          "interactionInHundredths": [
+            148,
+            202
+          ],
+          "payeesFrom8": [
+            7,
+            5,
+            25
+          ],
+          "powersInHundredths": {
+            "both": [
+              350,
+              399
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 10,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 11
+        },
+        "burst3/ack": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 7,
+            "ternary": 0
+          },
+          "atEmission": {
+            "holding": 3,
+            "readyPayee": 5,
+            "ternary": 0
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 3,
+          "interactionInHundredths": [
+            148,
+            202
+          ],
+          "payeesFrom8": [
+            7,
+            5,
+            25
+          ],
+          "powersInHundredths": {
+            "both": [
+              350,
+              399
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 11,
+          "reportCreditsAt0": [
+            2,
+            3
+          ],
+          "signalCreditAt5": 10
+        },
+        "burst6/1": {
+          "after": {
+            "holding": 4,
+            "readyPayee": 7,
+            "ternary": 0
+          },
+          "atEmission": {
+            "holding": 6,
+            "readyPayee": 5,
+            "ternary": 0
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 6,
+          "interactionInHundredths": [
+            8,
+            53
+          ],
+          "payeesFrom8": [
+            7,
+            5,
+            25
+          ],
+          "powersInHundredths": {
+            "both": [
+              210,
+              250
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 1,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 11
+        },
+        "burst6/10": {
+          "after": {
+            "holding": 4,
+            "readyPayee": 7,
+            "ternary": 0
+          },
+          "atEmission": {
+            "holding": 6,
+            "readyPayee": 5,
+            "ternary": 0
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 6,
+          "interactionInHundredths": [
+            148,
+            202
+          ],
+          "payeesFrom8": [
+            7,
+            5,
+            25
+          ],
+          "powersInHundredths": {
+            "both": [
+              350,
+              399
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 10,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 11
+        },
+        "burst6/ack": {
+          "after": {
+            "holding": 4,
+            "readyPayee": 7,
+            "ternary": 0
+          },
+          "atEmission": {
+            "holding": 6,
+            "readyPayee": 5,
+            "ternary": 0
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 6,
+          "interactionInHundredths": [
+            148,
+            202
+          ],
+          "payeesFrom8": [
+            7,
+            5,
+            25
+          ],
+          "powersInHundredths": {
+            "both": [
+              350,
+              399
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 11,
+          "reportCreditsAt0": [
+            2,
+            3
+          ],
+          "signalCreditAt5": 10
+        },
+        "return/1": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 7,
+            "ternary": 0
+          },
+          "atEmission": {
+            "holding": 2,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 3,
+          "interactionInHundredths": [
+            8,
+            53
+          ],
+          "payeesFrom8": [
+            7,
+            5,
+            25
+          ],
+          "powersInHundredths": {
+            "both": [
+              210,
+              250
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 1,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 11
+        },
+        "return/10": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 7,
+            "ternary": 0
+          },
+          "atEmission": {
+            "holding": 2,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 3,
+          "interactionInHundredths": [
+            148,
+            202
+          ],
+          "payeesFrom8": [
+            7,
+            5,
+            25
+          ],
+          "powersInHundredths": {
+            "both": [
+              350,
+              399
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 10,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 11
+        },
+        "return/ack": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 7,
+            "ternary": 0
+          },
+          "atEmission": {
+            "holding": 2,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 3,
+          "interactionInHundredths": [
+            148,
+            202
+          ],
+          "payeesFrom8": [
+            7,
+            5,
+            25
+          ],
+          "powersInHundredths": {
+            "both": [
+              350,
+              399
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 11,
+          "reportCreditsAt0": [
+            2,
+            3
+          ],
+          "signalCreditAt5": 10
+        }
+      },
+      "before": {
+        "holding": 1,
+        "readyPayee": 7,
+        "ternary": 0
+      },
+      "consecutive": {
+        "after": {
+          "holding": 1,
+          "readyPayee": 7,
+          "ternary": 0
+        },
+        "atEmission": {
+          "holding": 3,
+          "readyPayee": 5,
+          "ternary": 0
+        },
+        "closingCreditAt5": 28,
+        "inferredSign": 0,
+        "openingCreditAt5": 14,
+        "referenceCreditAt5": 24,
+        "signalCreditAt5": 25
+      }
+    },
+    "3": {
+      "arms": {
+        "buffered/1": {
+          "after": {
+            "holding": 2,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "atEmission": {
+            "holding": 3,
+            "readyPayee": 5,
+            "ternary": 0
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 4,
+          "interactionInHundredths": [
+            -201,
+            -187
+          ],
+          "payeesFrom8": [
+            5,
+            25,
+            7
+          ],
+          "powersInHundredths": {
+            "both": [
+              1,
+              10
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 1,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 7
+        },
+        "buffered/10": {
+          "after": {
+            "holding": 2,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "atEmission": {
+            "holding": 3,
+            "readyPayee": 5,
+            "ternary": 0
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 4,
+          "interactionInHundredths": [
+            -77,
+            -67
+          ],
+          "payeesFrom8": [
+            5,
+            25,
+            7
+          ],
+          "powersInHundredths": {
+            "both": [
+              125,
+              130
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 11,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 7
+        },
+        "buffered/ack": {
+          "after": {
+            "holding": 2,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "atEmission": {
+            "holding": 3,
+            "readyPayee": 5,
+            "ternary": 0
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 4,
+          "interactionInHundredths": [
+            148,
+            202
+          ],
+          "payeesFrom8": [
+            5,
+            25,
+            7
+          ],
+          "powersInHundredths": {
+            "both": [
+              350,
+              399
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 7,
+          "reportCreditsAt0": [
+            2,
+            3
+          ],
+          "signalCreditAt5": 6
+        },
+        "burst3/1": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 5,
+            "ternary": 1
+          },
+          "atEmission": {
+            "holding": 4,
+            "readyPayee": 5,
+            "ternary": 1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 3,
+          "interactionInHundredths": [
+            -201,
+            -187
+          ],
+          "payeesFrom8": [
+            5,
+            25,
+            7
+          ],
+          "powersInHundredths": {
+            "both": [
+              1,
+              10
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 1,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 7
+        },
+        "burst3/10": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 5,
+            "ternary": 1
+          },
+          "atEmission": {
+            "holding": 4,
+            "readyPayee": 5,
+            "ternary": 1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 3,
+          "interactionInHundredths": [
+            -77,
+            -67
+          ],
+          "payeesFrom8": [
+            5,
+            25,
+            7
+          ],
+          "powersInHundredths": {
+            "both": [
+              125,
+              130
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 11,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 7
+        },
+        "burst3/ack": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 5,
+            "ternary": 1
+          },
+          "atEmission": {
+            "holding": 4,
+            "readyPayee": 5,
+            "ternary": 1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 3,
+          "interactionInHundredths": [
+            148,
+            202
+          ],
+          "payeesFrom8": [
+            5,
+            25,
+            7
+          ],
+          "powersInHundredths": {
+            "both": [
+              350,
+              399
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 7,
+          "reportCreditsAt0": [
+            2,
+            3
+          ],
+          "signalCreditAt5": 6
+        },
+        "burst6/1": {
+          "after": {
+            "holding": 4,
+            "readyPayee": 5,
+            "ternary": 1
+          },
+          "atEmission": {
+            "holding": 7,
+            "readyPayee": 5,
+            "ternary": 1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 6,
+          "interactionInHundredths": [
+            -201,
+            -187
+          ],
+          "payeesFrom8": [
+            5,
+            25,
+            7
+          ],
+          "powersInHundredths": {
+            "both": [
+              1,
+              10
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 1,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 7
+        },
+        "burst6/10": {
+          "after": {
+            "holding": 4,
+            "readyPayee": 5,
+            "ternary": 1
+          },
+          "atEmission": {
+            "holding": 7,
+            "readyPayee": 5,
+            "ternary": 1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 6,
+          "interactionInHundredths": [
+            -77,
+            -67
+          ],
+          "payeesFrom8": [
+            5,
+            25,
+            7
+          ],
+          "powersInHundredths": {
+            "both": [
+              125,
+              130
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 11,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 7
+        },
+        "burst6/ack": {
+          "after": {
+            "holding": 4,
+            "readyPayee": 5,
+            "ternary": 1
+          },
+          "atEmission": {
+            "holding": 7,
+            "readyPayee": 5,
+            "ternary": 1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 6,
+          "interactionInHundredths": [
+            148,
+            202
+          ],
+          "payeesFrom8": [
+            5,
+            25,
+            7
+          ],
+          "powersInHundredths": {
+            "both": [
+              350,
+              399
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 7,
+          "reportCreditsAt0": [
+            2,
+            3
+          ],
+          "signalCreditAt5": 6
+        },
+        "return/1": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 5,
+            "ternary": 1
+          },
+          "atEmission": {
+            "holding": 2,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 3,
+          "interactionInHundredths": [
+            -201,
+            -187
+          ],
+          "payeesFrom8": [
+            5,
+            25,
+            7
+          ],
+          "powersInHundredths": {
+            "both": [
+              1,
+              10
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 1,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 7
+        },
+        "return/10": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 5,
+            "ternary": 1
+          },
+          "atEmission": {
+            "holding": 2,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 3,
+          "interactionInHundredths": [
+            -77,
+            -67
+          ],
+          "payeesFrom8": [
+            5,
+            25,
+            7
+          ],
+          "powersInHundredths": {
+            "both": [
+              125,
+              130
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 11,
+          "reportCreditsAt0": [
+            1,
+            2
+          ],
+          "signalCreditAt5": 7
+        },
+        "return/ack": {
+          "after": {
+            "holding": 1,
+            "readyPayee": 5,
+            "ternary": 1
+          },
+          "atEmission": {
+            "holding": 2,
+            "readyPayee": 5,
+            "ternary": -1
+          },
+          "closingCreditAt5": 14,
+          "incidentCreditsAt8": 3,
+          "interactionInHundredths": [
+            148,
+            202
+          ],
+          "payeesFrom8": [
+            5,
+            25,
+            7
+          ],
+          "powersInHundredths": {
+            "both": [
+              350,
+              399
+            ],
+            "dark": [
+              0,
+              1
+            ],
+            "reference": [
+              99,
+              101
+            ],
+            "target": [
+              99,
+              101
+            ]
+          },
+          "referenceCreditAt5": 7,
+          "reportCreditsAt0": [
+            2,
+            3
+          ],
+          "signalCreditAt5": 6
+        }
+      },
+      "before": {
+        "holding": 1,
+        "readyPayee": 5,
+        "ternary": 1
+      },
+      "consecutive": {
+        "after": {
+          "holding": 1,
+          "readyPayee": 5,
+          "ternary": 1
+        },
+        "atEmission": {
+          "holding": 4,
+          "readyPayee": 5,
+          "ternary": 1
+        },
+        "closingCreditAt5": 28,
+        "inferredSign": 1,
+        "openingCreditAt5": 14,
+        "referenceCreditAt5": 25,
+        "signalCreditAt5": 21
+      }
+    }
+  },
+  "priorities": 2,
+  "scienceExposures": 84,
+  "terminalReports": 3780,
+  "units": "Power and four-shutter contrasts use hundredths of isolated-pulse power."
+}
