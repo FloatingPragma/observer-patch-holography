@@ -2,6 +2,8 @@
 
 **Observer 32674305 identifies the source on its 22nd receipt in every sequential test. The same answer appears even when the experimenter waits until after capture to choose that source.** The later inquiry reaches back to the launch leads. A correct source reading alone cannot identify what crossed the apparatus. [Forecast and controls](PLAN.md) · [Native records](returns.json.gz) · [Independent reader](check.py)
 
+After [moving the apparatus](depth/README.md), the detector's complete journal still agrees in all 24 sequential tests even where no nonzero conserved weight exists on the same 36 sites.
+
 ## 2a · A reading on one clock
 
 Use the [two circuits](../README.md) from B to A. After the flight clears, give catcher 33360900 one grant at a time, clearing each before the next, for 46 grants. Also try all 46 together on a separate copy. No question is funded at the source. All the following credit numbers count receipts at 32674305 **from opening**, including any earlier receipt. An issue does not advance this clock.
