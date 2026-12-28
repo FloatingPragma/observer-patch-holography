@@ -1,0 +1,685 @@
+{
+  "archiveSourceVersions": {
+    "3": 3944,
+    "7": 3904
+  },
+  "calibratedPrior": {
+    "matchedPriorWorkingTickets": 6639699,
+    "outletPayments": 19300,
+    "outletSides": 430,
+    "smallestWorkingSideExposure": 8
+  },
+  "exposures": [
+    {
+      "dose": 16384,
+      "phases": [
+        {
+          "cumulativeOutlet": 4991,
+          "gateClosingCredits": [
+            11501,
+            3784
+          ],
+          "held": [
+            0,
+            5
+          ],
+          "heldReceiptBounds": {
+            "0": [
+              9526,
+              9565
+            ],
+            "5": [
+              1832,
+              1866
+            ]
+          },
+          "heldReceipts": {
+            "0": 9545,
+            "5": 1848
+          },
+          "issues": 3283375,
+          "unitsAvailable": 16384,
+          "workingSource": 3
+        },
+        {
+          "cumulativeOutlet": 5564,
+          "gateClosingCredits": [
+            12776,
+            5064
+          ],
+          "held": [
+            0
+          ],
+          "heldReceiptBounds": {
+            "0": [
+              1245,
+              1304
+            ]
+          },
+          "heldReceipts": {
+            "0": 1275
+          },
+          "issues": 354813,
+          "preAdmissionForecastExtraAtRemainingGate": [
+            1234,
+            1317
+          ],
+          "unitsAvailable": 1848,
+          "workingSource": 5
+        },
+        {
+          "cumulativeOutlet": 16384,
+          "gateClosingCredits": [
+            34653,
+            27618
+          ],
+          "held": [],
+          "heldReceiptBounds": {},
+          "heldReceipts": {},
+          "issues": 6911366,
+          "unitsAvailable": 10820,
+          "workingSource": 0
+        }
+      ],
+      "release": [
+        5,
+        0
+      ],
+      "source": 3
+    },
+    {
+      "dose": 16384,
+      "phases": [
+        {
+          "cumulativeOutlet": 4991,
+          "gateClosingCredits": [
+            11501,
+            3784
+          ],
+          "held": [
+            0,
+            5
+          ],
+          "heldReceiptBounds": {
+            "0": [
+              9526,
+              9565
+            ],
+            "5": [
+              1832,
+              1866
+            ]
+          },
+          "heldReceipts": {
+            "0": 9545,
+            "5": 1848
+          },
+          "issues": 3283375,
+          "unitsAvailable": 16384,
+          "workingSource": 3
+        },
+        {
+          "cumulativeOutlet": 8180,
+          "gateClosingCredits": [
+            17557,
+            10140
+          ],
+          "held": [
+            5
+          ],
+          "heldReceiptBounds": {
+            "5": [
+              6326,
+              6383
+            ]
+          },
+          "heldReceipts": {
+            "5": 6356
+          },
+          "issues": 2082197,
+          "preAdmissionForecastExtraAtRemainingGate": [
+            6314,
+            6396
+          ],
+          "unitsAvailable": 9545,
+          "workingSource": 0
+        },
+        {
+          "cumulativeOutlet": 16384,
+          "gateClosingCredits": [
+            34653,
+            27618
+          ],
+          "held": [],
+          "heldReceiptBounds": {},
+          "heldReceipts": {},
+          "issues": 5183982,
+          "unitsAvailable": 8204,
+          "workingSource": 5
+        }
+      ],
+      "release": [
+        0,
+        5
+      ],
+      "source": 3
+    },
+    {
+      "dose": 16384,
+      "phases": [
+        {
+          "cumulativeOutlet": 5564,
+          "gateClosingCredits": [
+            12776,
+            5064
+          ],
+          "held": [
+            0
+          ],
+          "heldReceiptBounds": {
+            "0": [
+              10792,
+              10850
+            ]
+          },
+          "heldReceipts": {
+            "0": 10820
+          },
+          "issues": 3638188,
+          "unitsAvailable": 16384,
+          "workingSource": 3
+        },
+        {
+          "cumulativeOutlet": 16384,
+          "gateClosingCredits": [
+            34653,
+            27618
+          ],
+          "held": [],
+          "heldReceiptBounds": {},
+          "heldReceipts": {},
+          "issues": 6911366,
+          "unitsAvailable": 10820,
+          "workingSource": 0
+        }
+      ],
+      "release": [
+        0
+      ],
+      "source": 3
+    },
+    {
+      "dose": 16384,
+      "phases": [
+        {
+          "cumulativeOutlet": 8180,
+          "gateClosingCredits": [
+            17557,
+            10140
+          ],
+          "held": [
+            5
+          ],
+          "heldReceiptBounds": {
+            "5": [
+              8175,
+              8232
+            ]
+          },
+          "heldReceipts": {
+            "5": 8204
+          },
+          "issues": 5365572,
+          "unitsAvailable": 16384,
+          "workingSource": 3
+        },
+        {
+          "cumulativeOutlet": 16384,
+          "gateClosingCredits": [
+            34653,
+            27618
+          ],
+          "held": [],
+          "heldReceiptBounds": {},
+          "heldReceipts": {},
+          "issues": 5183982,
+          "unitsAvailable": 8204,
+          "workingSource": 5
+        }
+      ],
+      "release": [
+        5
+      ],
+      "source": 3
+    },
+    {
+      "dose": 16384,
+      "phases": [
+        {
+          "cumulativeOutlet": 5066,
+          "gateClosingCredits": [
+            11486,
+            3724
+          ],
+          "held": [
+            0,
+            5
+          ],
+          "heldReceiptBounds": {
+            "0": [
+              9512,
+              9551
+            ],
+            "5": [
+              1772,
+              1806
+            ]
+          },
+          "heldReceipts": {
+            "0": 9530,
+            "5": 1788
+          },
+          "issues": 3223984,
+          "unitsAvailable": 16384,
+          "workingSource": 7
+        },
+        {
+          "cumulativeOutlet": 5619,
+          "gateClosingCredits": [
+            12721,
+            4964
+          ],
+          "held": [
+            0
+          ],
+          "heldReceiptBounds": {
+            "0": [
+              1204,
+              1263
+            ]
+          },
+          "heldReceipts": {
+            "0": 1235
+          },
+          "issues": 344562,
+          "preAdmissionForecastExtraAtRemainingGate": [
+            1193,
+            1275
+          ],
+          "unitsAvailable": 1788,
+          "workingSource": 5
+        },
+        {
+          "cumulativeOutlet": 16384,
+          "gateClosingCredits": [
+            34486,
+            27403
+          ],
+          "held": [],
+          "heldReceiptBounds": {},
+          "heldReceipts": {},
+          "issues": 6874622,
+          "unitsAvailable": 10765,
+          "workingSource": 0
+        }
+      ],
+      "release": [
+        5,
+        0
+      ],
+      "source": 7
+    },
+    {
+      "dose": 16384,
+      "phases": [
+        {
+          "cumulativeOutlet": 5066,
+          "gateClosingCredits": [
+            11486,
+            3724
+          ],
+          "held": [
+            0,
+            5
+          ],
+          "heldReceiptBounds": {
+            "0": [
+              9512,
+              9551
+            ],
+            "5": [
+              1772,
+              1806
+            ]
+          },
+          "heldReceipts": {
+            "0": 9530,
+            "5": 1788
+          },
+          "issues": 3223984,
+          "unitsAvailable": 16384,
+          "workingSource": 7
+        },
+        {
+          "cumulativeOutlet": 8250,
+          "gateClosingCredits": [
+            17532,
+            10070
+          ],
+          "held": [
+            5
+          ],
+          "heldReceiptBounds": {
+            "5": [
+              6316,
+              6373
+            ]
+          },
+          "heldReceipts": {
+            "5": 6346
+          },
+          "issues": 2077768,
+          "preAdmissionForecastExtraAtRemainingGate": [
+            6304,
+            6387
+          ],
+          "unitsAvailable": 9530,
+          "workingSource": 0
+        },
+        {
+          "cumulativeOutlet": 16384,
+          "gateClosingCredits": [
+            34486,
+            27403
+          ],
+          "held": [],
+          "heldReceiptBounds": {},
+          "heldReceipts": {},
+          "issues": 5141416,
+          "unitsAvailable": 8134,
+          "workingSource": 5
+        }
+      ],
+      "release": [
+        0,
+        5
+      ],
+      "source": 7
+    },
+    {
+      "dose": 16384,
+      "phases": [
+        {
+          "cumulativeOutlet": 5619,
+          "gateClosingCredits": [
+            12721,
+            4964
+          ],
+          "held": [
+            0
+          ],
+          "heldReceiptBounds": {
+            "0": [
+              10736,
+              10795
+            ]
+          },
+          "heldReceipts": {
+            "0": 10765
+          },
+          "issues": 3568546,
+          "unitsAvailable": 16384,
+          "workingSource": 7
+        },
+        {
+          "cumulativeOutlet": 16384,
+          "gateClosingCredits": [
+            34486,
+            27403
+          ],
+          "held": [],
+          "heldReceiptBounds": {},
+          "heldReceipts": {},
+          "issues": 6874622,
+          "unitsAvailable": 10765,
+          "workingSource": 0
+        }
+      ],
+      "release": [
+        0
+      ],
+      "source": 7
+    },
+    {
+      "dose": 16384,
+      "phases": [
+        {
+          "cumulativeOutlet": 8250,
+          "gateClosingCredits": [
+            17532,
+            10070
+          ],
+          "held": [
+            5
+          ],
+          "heldReceiptBounds": {
+            "5": [
+              8106,
+              8162
+            ]
+          },
+          "heldReceipts": {
+            "5": 8134
+          },
+          "issues": 5301752,
+          "unitsAvailable": 16384,
+          "workingSource": 7
+        },
+        {
+          "cumulativeOutlet": 16384,
+          "gateClosingCredits": [
+            34486,
+            27403
+          ],
+          "held": [],
+          "heldReceiptBounds": {},
+          "heldReceipts": {},
+          "issues": 5141416,
+          "unitsAvailable": 8134,
+          "workingSource": 5
+        }
+      ],
+      "release": [
+        5
+      ],
+      "source": 7
+    },
+    {
+      "dose": 0,
+      "phases": [
+        {
+          "cumulativeOutlet": 0,
+          "gateClosingCredits": [
+            1956,
+            1936
+          ],
+          "held": [
+            0,
+            5
+          ],
+          "heldReceiptBounds": {
+            "0": [
+              0,
+              0
+            ],
+            "5": [
+              0,
+              0
+            ]
+          },
+          "heldReceipts": {
+            "0": 0,
+            "5": 0
+          },
+          "issues": 0,
+          "unitsAvailable": 0,
+          "workingSource": 3
+        },
+        {
+          "cumulativeOutlet": 0,
+          "gateClosingCredits": [
+            1956,
+            1936
+          ],
+          "held": [
+            0
+          ],
+          "heldReceiptBounds": {
+            "0": [
+              0,
+              0
+            ]
+          },
+          "heldReceipts": {
+            "0": 0
+          },
+          "issues": 0,
+          "preAdmissionForecastExtraAtRemainingGate": [
+            0,
+            0
+          ],
+          "unitsAvailable": 0,
+          "workingSource": 5
+        },
+        {
+          "cumulativeOutlet": 0,
+          "gateClosingCredits": [
+            1956,
+            1936
+          ],
+          "held": [],
+          "heldReceiptBounds": {},
+          "heldReceipts": {},
+          "issues": 0,
+          "unitsAvailable": 0,
+          "workingSource": 0
+        }
+      ],
+      "release": [
+        5,
+        0
+      ],
+      "source": 3
+    }
+  ],
+  "fields": {
+    "(0, (0, 5))": {
+      "finiteCountError": "18921366061278092555700083391581572/944733939911662868930639257480837",
+      "maxInteriorLaplacianResidual": "6116952046267/35194082072022530560759655",
+      "maxValueError": "381985027378126317428769/9447339399116628689306392574808370",
+      "shares": {
+        "0": "1",
+        "3": "4101026314379824489598438/7038816414404506112151931",
+        "5": "0",
+        "7": "20474370048946562102427831/35194082072022530560759655"
+      }
+    },
+    "(0, (0,))": {
+      "finiteCountError": "70355044559583014794/2351480217181258075",
+      "maxInteriorLaplacianResidual": "2/35442743560675",
+      "maxValueError": "62446954707/4757044479357685085725",
+      "shares": {
+        "0": "1",
+        "3": "23408555080167/35442743560675",
+        "5": "4889422351366/7088548712135",
+        "7": "23288191756196/35442743560675"
+      }
+    },
+    "(5, (0, 5))": {
+      "finiteCountError": "81643075407040071843188278613156394/4723669699558314344653196287404185",
+      "maxInteriorLaplacianResidual": "11977971063501/70388164144045061121519310",
+      "maxValueError": "747987816484203567849207/18894678798233257378612785149616740",
+      "shares": {
+        "0": "0",
+        "3": "7942409693530586762330969/70388164144045061121519310",
+        "5": "1",
+        "7": "7685053817380961350421977/70388164144045061121519310"
+      }
+    },
+    "(5, (5,))": {
+      "finiteCountError": "1088786008575648262377/37913832511252741736",
+      "maxInteriorLaplacianResidual": "1/18361204352920",
+      "maxValueError": "62446954707/4928798226462856425680",
+      "shares": {
+        "0": "2444711175683/3672240870584",
+        "3": "4596820065089/9180602176460",
+        "5": "1",
+        "7": "9115823152147/18361204352920"
+      }
+    }
+  },
+  "gateOpeningCredits": [
+    1956,
+    1936
+  ],
+  "singleSourcePositiveIntegerDose": {
+    "3": {
+      "allForwardingStations": 6424,
+      "candidatesAnywhereInRectangle": {
+        "3": [
+          16316,
+          16451
+        ]
+      },
+      "candidatesAtObservedCounts": {
+        "3": [
+          16349,
+          16416
+        ]
+      },
+      "counts": [
+        9545,
+        1848
+      ],
+      "forecastRectangle": [
+        [
+          9526,
+          9565
+        ],
+        [
+          1832,
+          1866
+        ]
+      ]
+    },
+    "7": {
+      "allForwardingStations": 6424,
+      "candidatesAnywhereInRectangle": {
+        "7": [
+          16317,
+          16451
+        ]
+      },
+      "candidatesAtObservedCounts": {
+        "7": [
+          16348,
+          16415
+        ]
+      },
+      "counts": [
+        9530,
+        1788
+      ],
+      "forecastRectangle": [
+        [
+          9512,
+          9551
+        ],
+        [
+          1772,
+          1806
+        ]
+      ]
+    }
+  }
+}

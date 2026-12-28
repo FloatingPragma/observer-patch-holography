@@ -126,11 +126,29 @@ def cards(read, books, diag, held):
             ("Extra at 0 · observed", w["laterAt0"]["count"]),
         )
     )
+    patch = HERE.parent / "local_service" / "screening" / "level202"
+    evidence = json.loads((patch / "readings.json").read_text())
+    inverse = evidence["singleSourcePositiveIntegerDose"]
+    first_source, second_source = (inverse[str(s)] for s in (3, 7))
+    frames.append(
+        frame(
+            "Identify a single funded station on Level 202",
+            "On the bounded patch, 0 and 5 hold their arrivals. One forwarding station is funded. Its address, grant size and opening door are withheld from the reader.",
+            "Observers 0 and 5",
+            "Opening receipt credits " + " and ".join(map(str, evidence["gateOpeningCredits"])),
+            "Compare both receipt counts with every forwarding station allowed by the earlier contact books. On these two exposures, each pair leaves one address compatible with any positive integer grant.",
+            ("Eligible single sources", first_source["allForwardingStations"]),
+            ("Receipts at 0 and 5 · first release", first_source["counts"]),
+            ("Compatible station · first release", ", ".join(first_source["candidatesAtObservedCounts"])),
+            ("Receipts at 0 and 5 · second release", second_source["counts"]),
+            ("Compatible station · second release", ", ".join(second_source["candidatesAtObservedCounts"])),
+        )
+    )
     return dict(
         id="three-source",
         title="Can one observer forecast four released units?",
         rows=["OW-04", "OW-07", "OW-20", "OW-30"],
-        preparation="Two whole Level 0 openings, each with 972 equally enrolled preparations. Three independently funded homes and six number-resolving collecting doors. In the last exposure observers 0 and 1 hold their arrivals.",
+        preparation="Two whole Level 0 openings, each with 972 equally enrolled preparations. Three independently funded homes and six number-resolving collecting doors. Observers 0 and 1 hold arrivals on the small sphere. A separate bounded Level 202 experiment uses receivers 0 and 5.",
         scope="Tests how preparing and probing the medium changes particle coincidences. A common two-particle response requires consistent pair inputs and detectors. Exchange sign, mass and dispersion remain unmeasured.",
         frames=frames,
     )

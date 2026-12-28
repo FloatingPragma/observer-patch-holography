@@ -7,7 +7,7 @@
     "OW-20",
     "OW-30"
   ],
-  "preparation": "Two whole Level 0 openings, each with 972 equally enrolled preparations. Three independently funded homes and six number-resolving collecting doors. In the last exposure observers 0 and 1 hold their arrivals.",
+  "preparation": "Two whole Level 0 openings, each with 972 equally enrolled preparations. Three independently funded homes and six number-resolving collecting doors. Observers 0 and 1 hold arrivals on the small sphere. A separate bounded Level 202 experiment uses receivers 0 and 5.",
   "scope": "Tests how preparing and probing the medium changes particle coincidences. A common two-particle response requires consistent pair inputs and detectors. Exchange sign, mass and dispersion remain unmeasured.",
   "frames": [
     {
@@ -158,6 +158,35 @@
         {
           "label": "Extra at 0 · observed",
           "value": "38"
+        }
+      ]
+    },
+    {
+      "label": "Identify a single funded station on Level 202",
+      "substrate": "On the bounded patch, 0 and 5 hold their arrivals. One forwarding station is funded. Its address, grant size and opening door are withheld from the reader.",
+      "observer": "Observers 0 and 5",
+      "clock": "Opening receipt credits 1956 and 1936",
+      "reading": "Compare both receipt counts with every forwarding station allowed by the earlier contact books. On these two exposures, each pair leaves one address compatible with any positive integer grant.",
+      "values": [
+        {
+          "label": "Eligible single sources",
+          "value": "6424"
+        },
+        {
+          "label": "Receipts at 0 and 5 · first release",
+          "value": "[9545, 1848]"
+        },
+        {
+          "label": "Compatible station · first release",
+          "value": "3"
+        },
+        {
+          "label": "Receipts at 0 and 5 · second release",
+          "value": "[9530, 1788]"
+        },
+        {
+          "label": "Compatible station · second release",
+          "value": "7"
         }
       ]
     }
