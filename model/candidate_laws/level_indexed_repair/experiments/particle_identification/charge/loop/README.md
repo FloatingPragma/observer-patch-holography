@@ -60,6 +60,8 @@ The two arms both left tickets. The alternatives within one joint history concer
 
 [A paid return into the incoming lead](readback/README.md) identifies the three original right-hand launches on the first receipt at 32674310. For all 19 launch sites, every answer occurs with every source increment. A bypass and a comparison of the complete local histories locate the information that the receiver uses.
 
+[Two local books](local/README.md) recover both source increments on all 247 releases when the probe interval is closed. [Three local clocks](local/CLOCK.md) suffice without waiting for closure. One change of grant timing can give a false identification at unchanged directed payment totals.
+
 ## Replay
 
 Run `python3 -IBS routes.py` and `python3 -IBS separate.py` for independent scoring. Run `python3 -IB native.py` and `python3 -IB native.py --within` for fresh acquisitions on collars of five and eight contacts. The six single releases and four local controls accompany each set of 27 pairs. The wider menu uses ascending receiving order and no marks, with one matched blank. Every used working contact has its physical neighbour. The exterior is quiet.

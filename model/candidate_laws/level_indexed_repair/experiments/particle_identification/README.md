@@ -42,7 +42,7 @@ Opposite counts on two closed boundaries can arise when the observers compare tw
 
 The same launcher with the same +1 conserved reading can pay any of three final witnesses. One earlier payment off the outward route redirects all 30 returns that reach the changed station. Observer 32670725 can tell which witness was paid in 288 returns. A common detector recovers the same one-grant saving after all three captures. Interrupting one recovery path removes the saving while preserving the launch reading relative to its blank. [Three witnesses](charge/return/README.md) · [One common task](charge/return/price/README.md)
 
-When two inputs meet twice, observers recover both source readings after the two tasks using 18 stations. All 247 pairs of launch sites pass. For arrivals together, four ways of matching incoming to outgoing excesses still fit the tickets. Exchanging the two arms at fixed output pairing would change a scalar propagation phase by the difference of the couplings times the loop phase. The actual hand increments give zero around the loop. [Identities at two meetings](charge/loop/README.md)
+When two inputs meet twice, observers recover both source readings after the two tasks from [two completed books or three local clocks](charge/loop/local/CLOCK.md) on all 247 pairs of launch sites. For arrivals together, four ways of matching incoming to outgoing excesses still fit the tickets. Exchanging the two arms at fixed output pairing would change a scalar propagation phase by the difference of the couplings times the loop phase. The actual hand increments give zero around the loop. [Identities at two meetings](charge/loop/README.md)
 
 ## Electron, muon and tau
 
