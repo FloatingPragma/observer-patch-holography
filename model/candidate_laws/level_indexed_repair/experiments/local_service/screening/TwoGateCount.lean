@@ -117,6 +117,107 @@ theorem gate_bound (home : F → V) (door : F → Fin 3 → V) (issues : F → �
   rw [signed_count _ _ _ _ _ _ _ _ _ _ _ _ hh hA hB hK balance]
   exact (abs_sum_le_sum_abs _ univ).trans (sum_le_sum fun v _ => tail_bound _ _ _ _)
 
+/-- All external admissions may be pooled site by site in one exposure. The
+closing map records retained units at each boundary (zero at cleared forwarders).
+No allocation of an outlet receipt to an individual grant is required. -/
+def DistributedBalance (home : F → V) (door : F → Fin 3 → V) (issues : F → ℕ)
+    (funded retained : V → ℕ) : Prop :=
+  ∀ w, (retained w : ℚ) - funded w =
+    ∑ v, ∑ k ∈ range (issues v), (pile 1 (destination door v k) w - pile 1 (home v) w)
+
+private theorem weighted_balance (home : F → V) (door : F → Fin 3 → V) (issues : F → ℕ)
+    (funded retained : V → ℕ) (h : V → ℚ)
+    (balance : DistributedBalance home door issues funded retained) :
+    (∑ w, (retained w : ℚ) * h w) - (∑ w, (funded w : ℚ) * h w) =
+      ∑ v, ∑ k ∈ range (issues v), (h (destination door v k) - h (home v)) := by
+  calc
+    _ = ∑ w, ((retained w : ℚ) - funded w) * h w := by simp [sub_mul, sum_sub_distrib]
+    _ = ∑ v, ∑ k ∈ range (issues v), ∑ w,
+          (pile 1 (destination door v k) w - pile 1 (home v) w) * h w := by
+      unfold DistributedBalance at balance
+      simp only [balance, sum_mul]
+      rw [sum_comm]
+      exact sum_congr rfl fun v _ => sum_comm
+    _ = _ := by
+      simp only [sub_mul, sum_sub_distrib, weigh, Nat.cast_one, one_mul]
+
+/-- Any harmonic boundary-weighted reading equals the weighted funding plus
+one incomplete-cycle contribution from each forwarding site. -/
+theorem distributed_count (home : F → V) (door : F → Fin 3 → V) (issues : F → ℕ)
+    (funded retained : V → ℕ) (h : V → ℚ) (hh : Harmonic home door h)
+    (balance : DistributedBalance home door issues funded retained) :
+    (∑ w, (retained w : ℚ) * h w) - (∑ w, (funded w : ℚ) * h w) =
+      ∑ v, residual home door h v (issues v) := by
+  rw [weighted_balance _ _ _ _ _ _ balance]
+  simp only [station_sum _ _ _ hh]
+
+/-- One total error bound, independent of the number, sizes and timing of grants. -/
+theorem distributed_bound (home : F → V) (door : F → Fin 3 → V) (issues : F → ℕ)
+    (funded retained : V → ℕ) (h : V → ℚ) (hh : Harmonic home door h)
+    (balance : DistributedBalance home door issues funded retained) :
+    |(∑ w, (retained w : ℚ) * h w) - (∑ w, (funded w : ℚ) * h w)| ≤
+      ∑ v, radius home door h v := by
+  rw [distributed_count _ _ _ _ _ _ hh balance]
+  exact (abs_sum_le_sum_abs _ univ).trans (sum_le_sum fun v _ => tail_bound _ _ _ _)
+
+/-- If the score is nonpositive outside a proposed source set and at most
+`cap` inside, a positive excess reading certifies required funding in that set. -/
+theorem necessary_support (home : F → V) (door : F → Fin 3 → V) (issues : F → ℕ)
+    (funded retained : V → ℕ) (h : V → ℚ) (hh : Harmonic home door h)
+    (balance : DistributedBalance home door issues funded retained)
+    (S : Finset V) (cap : ℚ)
+    (outside : ∀ w, w ∉ S → funded w ≠ 0 → h w ≤ 0)
+    (inside : ∀ w ∈ S, h w ≤ cap) :
+    (∑ w, (retained w : ℚ) * h w) - (∑ v, radius home door h v) ≤
+      (∑ w ∈ S, (funded w : ℚ)) * cap := by
+  have bound := (abs_le.mp (distributed_bound _ _ _ _ _ _ hh balance)).2
+  have site (w : V) : (funded w : ℚ) * h w ≤
+      if w ∈ S then (funded w : ℚ) * cap else 0 := by
+    by_cases hw : w ∈ S
+    · simpa [hw] using mul_le_mul_of_nonneg_left (inside w hw) (Nat.cast_nonneg (funded w) : (0:ℚ) ≤ _)
+    · simp only [hw, if_false]
+      by_cases empty : funded w = 0
+      · simp [empty]
+      · exact mul_nonpos_of_nonneg_of_nonpos (Nat.cast_nonneg _) (outside w hw empty)
+  have source := sum_le_sum (s := univ) (fun w _ => site w)
+  rw [← sum_filter] at source
+  simp only [filter_mem_eq_inter, univ_inter] at source
+  rw [sum_mul]
+  linarith
+
+/-- A passive meter can score an edge each time it is traversed, even when
+its receiver forwards the payment later. A unit reward on arrivals at one site
+counts that observer's receipts. The field is now harmonic with the reward
+included in each door's increment. -/
+theorem passive_meter_bound (home : F → V) (door : F → Fin 3 → V) (issues : F → ℕ)
+    (funded retained : V → ℕ) (h : V → ℚ) (reward : F → Fin 3 → ℚ)
+    (balance : DistributedBalance home door issues funded retained)
+    (zero : ∀ v, (step home door h v 0 + reward v 0) + (step home door h v 1 + reward v 1) +
+      (step home door h v 2 + reward v 2) = 0) :
+    |(∑ w, (retained w : ℚ) * h w) - (∑ w, (funded w : ℚ) * h w) +
+      ∑ v, ∑ k ∈ range (issues v), doorAt (reward v 0) (reward v 1) (reward v 2) k| ≤
+      ∑ v, spread (step home door h v 0 + reward v 0) (step home door h v 1 + reward v 1)
+        (step home door h v 2 + reward v 2) := by
+  rw [weighted_balance _ _ _ _ _ _ balance, ← sum_add_distrib]
+  apply (abs_sum_le_sum_abs _ univ).trans
+  apply sum_le_sum
+  intro v _
+  rw [← sum_add_distrib]
+  let inc (j : Fin 3) := step home door h v j + reward v j
+  have order (k : ℕ) : (h (destination door v k) - h (home v)) +
+      doorAt (reward v 0) (reward v 1) (reward v 2) k =
+      doorAt (inc 0) (inc 1) (inc 2) k := by
+    unfold destination doorAt
+    split_ifs <;> rfl
+  have counted : (∑ k ∈ range (issues v), ((h (destination door v k) - h (home v)) +
+      doorAt (reward v 0) (reward v 1) (reward v 2) k)) =
+      ∑ k ∈ range (issues v), doorAt (inc 0) (inc 1) (inc 2) k :=
+    sum_congr rfl fun k _ => order k
+  rw [counted]
+  have cycle : inc 0 + inc 1 + inc 2 = 0 := zero v
+  rw [prefix_sum (inc 0) (inc 1) (inc 2) cycle (issues v)]
+  exact tail_bound (inc 0) (inc 1) (inc 2) (issues v)
+
 end Accounting
 
 section Interpolation

@@ -41,3 +41,5 @@ The ratio of the two harmonic values is greatest at 7, followed by 3 and 18; its
 The calibrated contact graph, common opening, waiting gates and clearance are hypotheses of this finite comparison. It measures where work had to be admitted on the prepared patch. A force or physical-distance law requires a separate observer comparison.
 
 Run `python3 -IBS check.py` for the cold certificate. Run `python3 -IB direct.py` to repeat the independent sparse solve, `python3 -IBS search.py` for the bounded integer search, and `python3 -IB acquire.py` for the two native mixed-source acquisitions.
+
+Observer 19’s third receipt count gives a lower bound of **14,065 units at station 3** on the original release. This holds for every positive mixture at the forwarding sites with the total unknown. [Three-observer bound and control](passive/README.md)

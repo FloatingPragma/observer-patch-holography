@@ -1,0 +1,119 @@
+{
+  "certificate": {
+    "coefficients": [
+      10,
+      -55,
+      1
+    ],
+    "columnScale": 1099511627776,
+    "eligible": 6424,
+    "largestOtherSite": 6399,
+    "largestOtherUpperBound": "-41313221442923707/147573951490164785152",
+    "maxResidualInRoundedUnits": 132,
+    "station3UpperBound": "23622073955548528475/73786975745082392576",
+    "station7LowerBoundWithPenalty54": "8928686625436911811/147573951490164785152",
+    "totalTailBound": "16328564911942561057715/21081993070023540736"
+  },
+  "observations": {
+    "blank": {
+      "orders": [
+        [
+          5,
+          0
+        ]
+      ],
+      "reading": {
+        "arrivalsAt19From34_8_6": [
+          0,
+          0,
+          0
+        ],
+        "receipts": [
+          0,
+          0,
+          0
+        ],
+        "score": 0,
+        "station3Minimum": 0
+      }
+    },
+    "mixture": {
+      "orders": [
+        [
+          7,
+          18
+        ],
+        [
+          18,
+          7
+        ]
+      ],
+      "reading": {
+        "arrivalsAt19From34_8_6": [
+          746,
+          561,
+          1324
+        ],
+        "receipts": [
+          9545,
+          1848,
+          2631
+        ],
+        "score": -3559,
+        "station3Minimum": 0
+      }
+    },
+    "source3": {
+      "orders": [
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "reading": {
+        "arrivalsAt19From34_8_6": [
+          3093,
+          5838,
+          2536
+        ],
+        "receipts": [
+          9545,
+          1848,
+          11467
+        ],
+        "score": 5277,
+        "station3Minimum": 14065
+      }
+    },
+    "source7": {
+      "orders": [
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "reading": {
+        "arrivalsAt19From34_8_6": [
+          645,
+          488,
+          1138
+        ],
+        "receipts": [
+          9530,
+          1788,
+          2271
+        ],
+        "score": -769,
+        "station3Minimum": 0
+      }
+    }
+  }
+}

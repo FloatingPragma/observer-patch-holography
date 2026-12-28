@@ -1,0 +1,185 @@
+{
+  "unit": "Units of admitted work; one admission may supply many units.",
+  "eligibleFundingSites": 6424,
+  "receiver": 0,
+  "waiting": [
+    0,
+    5
+  ],
+  "payerOrder": [
+    3,
+    7
+  ],
+  "slopes": [
+    {
+      "peak": 3,
+      "runnerUp": 10,
+      "weights": [
+        "1",
+        "-1791723/100000"
+      ]
+    },
+    {
+      "peak": 7,
+      "runnerUp": 16,
+      "weights": [
+        "-1779431/100000",
+        "1"
+      ]
+    }
+  ],
+  "exposures": [
+    {
+      "preparation": "sole3",
+      "payerCounts": [
+        9279,
+        266
+      ],
+      "gateClosingCredit": 11501,
+      "bounds": [
+        {
+          "weights": [
+            "1",
+            "-1791723/100000"
+          ],
+          "sites": [
+            3
+          ],
+          "observedScore": "225650841/50000",
+          "anyHandsUpperError": "387695706592590313060188537/2108199307002354073600000",
+          "calibratedHandsUpperError": "754590408855649545704909719/7378697574508239257600000",
+          "minimumWithAnyHands": 15811,
+          "minimumWithCalibratedHands": 16109
+        },
+        {
+          "weights": [
+            "-1779431/100000",
+            "1"
+          ],
+          "sites": [
+            7
+          ],
+          "observedScore": "-16484740249/100000",
+          "anyHandsUpperError": "1365398662454487347897187751/7378697574508239257600000",
+          "calibratedHandsUpperError": "692457347943241300944249067/7378697574508239257600000",
+          "minimumWithAnyHands": 0,
+          "minimumWithCalibratedHands": 0
+        }
+      ]
+    },
+    {
+      "preparation": "sole7",
+      "payerCounts": [
+        267,
+        9263
+      ],
+      "gateClosingCredit": 11486,
+      "bounds": [
+        {
+          "weights": [
+            "1",
+            "-1791723/100000"
+          ],
+          "sites": [
+            3
+          ],
+          "observedScore": "-16570030149/100000",
+          "anyHandsUpperError": "387695706592590313060188537/2108199307002354073600000",
+          "calibratedHandsUpperError": "754590408855649545704909719/7378697574508239257600000",
+          "minimumWithAnyHands": 0,
+          "minimumWithCalibratedHands": 0
+        },
+        {
+          "weights": [
+            "-1779431/100000",
+            "1"
+          ],
+          "sites": [
+            7
+          ],
+          "observedScore": "451191923/100000",
+          "anyHandsUpperError": "1365398662454487347897187751/7378697574508239257600000",
+          "calibratedHandsUpperError": "692457347943241300944249067/7378697574508239257600000",
+          "minimumWithAnyHands": 15737,
+          "minimumWithCalibratedHands": 16069
+        }
+      ]
+    },
+    {
+      "preparation": "blank",
+      "payerCounts": [
+        0,
+        0
+      ],
+      "gateClosingCredit": 1956,
+      "bounds": [
+        {
+          "weights": [
+            "1",
+            "-1791723/100000"
+          ],
+          "sites": [
+            3
+          ],
+          "observedScore": "0",
+          "anyHandsUpperError": "387695706592590313060188537/2108199307002354073600000",
+          "calibratedHandsUpperError": "754590408855649545704909719/7378697574508239257600000",
+          "minimumWithAnyHands": 0,
+          "minimumWithCalibratedHands": 0
+        },
+        {
+          "weights": [
+            "-1779431/100000",
+            "1"
+          ],
+          "sites": [
+            7
+          ],
+          "observedScore": "0",
+          "anyHandsUpperError": "1365398662454487347897187751/7378697574508239257600000",
+          "calibratedHandsUpperError": "692457347943241300944249067/7378697574508239257600000",
+          "minimumWithAnyHands": 0,
+          "minimumWithCalibratedHands": 0
+        }
+      ]
+    },
+    {
+      "preparation": "mixture",
+      "payerCounts": [
+        303,
+        9242
+      ],
+      "gateClosingCredit": 11501,
+      "bounds": [
+        {
+          "weights": [
+            "1",
+            "-1791723/100000"
+          ],
+          "sites": [
+            3
+          ],
+          "observedScore": "-8264401983/50000",
+          "anyHandsUpperError": "387695706592590313060188537/2108199307002354073600000",
+          "calibratedHandsUpperError": "754590408855649545704909719/7378697574508239257600000",
+          "minimumWithAnyHands": 0,
+          "minimumWithCalibratedHands": 0
+        },
+        {
+          "weights": [
+            "-1779431/100000",
+            "1"
+          ],
+          "sites": [
+            7
+          ],
+          "observedScore": "385032407/100000",
+          "anyHandsUpperError": "1365398662454487347897187751/7378697574508239257600000",
+          "calibratedHandsUpperError": "692457347943241300944249067/7378697574508239257600000",
+          "minimumWithAnyHands": 13331,
+          "minimumWithCalibratedHands": 13663
+        }
+      ]
+    }
+  ]
+}

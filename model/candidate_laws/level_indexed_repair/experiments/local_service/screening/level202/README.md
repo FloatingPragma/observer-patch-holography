@@ -44,3 +44,5 @@ The counts constrain the site of paid funding and redistribution on this finite 
 Run `python3 -IBS read.py` for a cold standard-library check or `python3 -IB acquire.py` for a complete native reacquisition including the previous calibration. [Compact paired records](books.json.gz) · [All measured and forecast counts](readings.json)
 
 A two-donor control reproduces the first pair of counts exactly. For the second pair, a finite bound requires at least 12,355 units to have entered at 7, even with arbitrarily many other donors and unknown dose. [Multiple-donor control and bounds](mixture/README.md)
+
+With the same apparatus, 0 can read its two incoming contacts separately. Its own journal then gives a lower bound on the funding at a specific neighbour for both the original exposure and the imitation. [Local payer counts and control](payer/README.md)

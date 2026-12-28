@@ -165,6 +165,38 @@ def cards(read, books, diag, held):
             ("Minimum units funded at 7 for the other pair", required_at_seven),
         )
     )
+    passive = json.loads((patch / "mixture" / "passive" / "readings.json").read_text())
+    ordinary = passive["observations"]["source3"]["reading"]
+    mixed = passive["observations"]["mixture"]["reading"]
+    frames.append(
+        frame(
+            "Ask a third observer who kept paying",
+            "On the same exposures, observer 19 keeps all its doors open. Its three neighbours can each verify their payments to 19.",
+            "Observers 0, 5 and 19",
+            "Each reads the increase in its own receipt credit between opening and clearance.",
+            "The first two counts are identical. Adding the count at 19 establishes a minimum contribution from station 3 on the first preparation, even if any number of other stations also supplied work.",
+            ("Receipts at 0, 5, 19 · first release", ordinary["receipts"]),
+            ("Receipts at 0, 5, 19 · fitted imitation", mixed["receipts"]),
+            ("Minimum units supplied at 3 · first release", ordinary["station3Minimum"]),
+            ("Minimum certified by this score · imitation", mixed["station3Minimum"]),
+        )
+    )
+    payer_evidence = json.loads((patch / "payer" / "readings.json").read_text())
+    receipts = {e["preparation"]: e for e in payer_evidence["exposures"]}
+    original, control = receipts["sole3"], receipts["mixture"]
+    frames.append(
+        frame(
+            "Read the payer on 0’s own receipts",
+            "Keep 0 and 5 waiting. At 0, count separately the receipts from neighbours 3 and 7. Use the contacts calibrated before the releases.",
+            "Observer 0",
+            f"Both exposures close at 0’s credit {original['gateClosingCredit']:,}",
+            "Both releases reach the same closing credit. Keeping the payer on each receipt lets 0 bound where work entered even with unknown total funding, any number of donors and unknown initial door directions.",
+            ("Received from 3 and 7 · first release", original["payerCounts"]),
+            ("Minimum units admitted at 3", original["bounds"][0]["minimumWithAnyHands"]),
+            ("Received from 3 and 7 · mixed release", control["payerCounts"]),
+            ("Minimum units admitted at 7", control["bounds"][1]["minimumWithAnyHands"]),
+        )
+    )
     return dict(
         id="three-source",
         title="Can one observer forecast four released units?",

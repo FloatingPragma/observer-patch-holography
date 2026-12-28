@@ -218,6 +218,56 @@
           "value": "12355"
         }
       ]
+    },
+    {
+      "label": "Ask a third observer who kept paying",
+      "substrate": "On the same exposures, observer 19 keeps all its doors open. Its three neighbours can each verify their payments to 19.",
+      "observer": "Observers 0, 5 and 19",
+      "clock": "Each reads the increase in its own receipt credit between opening and clearance.",
+      "reading": "The first two counts are identical. Adding the count at 19 establishes a minimum contribution from station 3 on the first preparation, even if any number of other stations also supplied work.",
+      "values": [
+        {
+          "label": "Receipts at 0, 5, 19 · first release",
+          "value": "[9545, 1848, 11467]"
+        },
+        {
+          "label": "Receipts at 0, 5, 19 · fitted imitation",
+          "value": "[9545, 1848, 2631]"
+        },
+        {
+          "label": "Minimum units supplied at 3 · first release",
+          "value": "14065"
+        },
+        {
+          "label": "Minimum certified by this score · imitation",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "label": "Read the payer on 0’s own receipts",
+      "substrate": "Keep 0 and 5 waiting. At 0, count separately the receipts from neighbours 3 and 7. Use the contacts calibrated before the releases.",
+      "observer": "Observer 0",
+      "clock": "Both exposures close at 0’s credit 11,501",
+      "reading": "Both releases reach the same closing credit. Keeping the payer on each receipt lets 0 bound where work entered even with unknown total funding, any number of donors and unknown initial door directions.",
+      "values": [
+        {
+          "label": "Received from 3 and 7 · first release",
+          "value": "[9279, 266]"
+        },
+        {
+          "label": "Minimum units admitted at 3",
+          "value": "15811"
+        },
+        {
+          "label": "Received from 3 and 7 · mixed release",
+          "value": "[303, 9242]"
+        },
+        {
+          "label": "Minimum units admitted at 7",
+          "value": "13331"
+        }
+      ]
     }
   ]
 }
