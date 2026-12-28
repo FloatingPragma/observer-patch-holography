@@ -1,5 +1,9 @@
 # One observer reads both sources while a second operates its clock survey
 
+A [separate Level 0 test](renewal/README.md) measures the written clock
+from the spacetime paper. Three observers agree on the source change.
+The number of readings accepted by the clock changes its inferred rate.
+
 At its credit 1922, observer 18 receives a payment from **9 or 35**, depending on how the nearby source was funded. Independently, a clock mark it receives distinguishes two preparations at the other source. Thus one observer can read the full joint source distribution. During the same experiments, observer 48 powers its own probe and measures a **two-credit interval** between successive payments from 29. Switching the nearby source preserves that interval and every field delivered to 48. [Four concurrent observer books](concurrent.json)
 
 ## Working preparation and controls
