@@ -1,0 +1,1154 @@
+{
+  "sha256": {
+    "chart-events.json.gz": "d91a663f30b366af37c1561322bf0d11e564b9a3ae50f536da516f5437bd78d3",
+    "reserve-trials.json.gz": "fcc4ac8f709052ba7922d7c8988f3850e675265890759c4c974af0ce57df53dc",
+    "metric.json": "855fa5f4c7c337a9424033f069478c3bfd2377719ecde53267012b84e938468b"
+  },
+  "scale": 47,
+  "arms": {
+    "withheld": {
+      "timelikeTransfers": {
+        "events": 4052,
+        "orderedPairs": 8207326,
+        "incomparablePairs": 0,
+        "nullTickets": 0,
+        "stations": 749,
+        "timelikeStationLinks": 3303,
+        "clockPieces": 3303,
+        "straightTimelikeHalves": 6606,
+        "completeReceiptIntervals": 1277,
+        "minHalfHeightSquared": "8835/16",
+        "maxHalfHeightSquared": "145004070435/16",
+        "smallestLocalProperPiece": "1/2",
+        "originalTransfers": 2026,
+        "custodySegments": 2025,
+        "custodyProperTime": "2025/2",
+        "continuousBodyProperTime": "192469/2",
+        "launchReturnChordSquared": "36251017609",
+        "localDeficits": {
+          "2006-2018": {
+            "legs": [
+              2006,
+              2018
+            ],
+            "events": [
+              [
+                65,
+                1,
+                660,
+                1
+              ],
+              [
+                25,
+                2,
+                655,
+                1
+              ]
+            ],
+            "chordSquared": "1272384",
+            "chordApprox": 1128.0,
+            "station": 42,
+            "properTicks": 1,
+            "deficitApprox": 1127.0
+          },
+          "2010-2016": {
+            "legs": [
+              2010,
+              2016
+            ],
+            "events": [
+              [
+                23,
+                1,
+                656,
+                1
+              ],
+              [
+                3,
+                1,
+                658,
+                1
+              ]
+            ],
+            "chordSquared": "318096",
+            "chordApprox": 564.0,
+            "station": 10,
+            "properTicks": 1,
+            "deficitApprox": 563.0
+          },
+          "2016-2024": {
+            "legs": [
+              2016,
+              2024
+            ],
+            "events": [
+              [
+                3,
+                1,
+                658,
+                1
+              ],
+              [
+                25,
+                1,
+                655,
+                1
+              ]
+            ],
+            "chordSquared": "565504",
+            "chordApprox": 752.0,
+            "station": 10,
+            "properTicks": 1,
+            "deficitApprox": 751.0
+          },
+          "2018-2020": {
+            "legs": [
+              2018,
+              2020
+            ],
+            "events": [
+              [
+                25,
+                2,
+                655,
+                1
+              ],
+              [
+                67,
+                0,
+                655,
+                1
+              ]
+            ],
+            "chordSquared": "35344",
+            "chordApprox": 188.0,
+            "station": 42,
+            "properTicks": 1,
+            "deficitApprox": 187.0
+          },
+          "2021-2023": {
+            "legs": [
+              2021,
+              2023
+            ],
+            "events": [
+              [
+                42,
+                0,
+                658,
+                1
+              ],
+              [
+                12,
+                2,
+                647,
+                1
+              ]
+            ],
+            "chordSquared": "35344",
+            "chordApprox": 188.0,
+            "station": 25,
+            "properTicks": 1,
+            "deficitApprox": 187.0
+          },
+          "566-584": {
+            "legs": [
+              566,
+              584
+            ],
+            "events": [
+              [
+                49,
+                0,
+                605,
+                1
+              ],
+              [
+                103,
+                1,
+                556,
+                1
+              ]
+            ],
+            "chordSquared": "2862864",
+            "chordApprox": 1692.0,
+            "station": 72,
+            "properTicks": 1,
+            "deficitApprox": 1691.0
+          },
+          "577-583": {
+            "legs": [
+              577,
+              583
+            ],
+            "events": [
+              [
+                136,
+                1,
+                568,
+                1
+              ],
+              [
+                138,
+                1,
+                514,
+                1
+              ]
+            ],
+            "chordSquared": "318096",
+            "chordApprox": 564.0,
+            "station": 103,
+            "properTicks": 1,
+            "deficitApprox": 563.0
+          },
+          "569-571": {
+            "legs": [
+              569,
+              571
+            ],
+            "events": [
+              [
+                74,
+                0,
+                610,
+                1
+              ],
+              [
+                136,
+                0,
+                567,
+                1
+              ]
+            ],
+            "chordSquared": "35344",
+            "chordApprox": 188.0,
+            "station": 105,
+            "properTicks": 1,
+            "deficitApprox": 187.0
+          },
+          "583-587": {
+            "legs": [
+              583,
+              587
+            ],
+            "events": [
+              [
+                138,
+                1,
+                514,
+                1
+              ],
+              [
+                72,
+                1,
+                582,
+                1
+              ]
+            ],
+            "chordSquared": "141376",
+            "chordApprox": 376.0,
+            "station": 103,
+            "properTicks": 1,
+            "deficitApprox": 375.0
+          },
+          "584-586": {
+            "legs": [
+              584,
+              586
+            ],
+            "events": [
+              [
+                103,
+                1,
+                556,
+                1
+              ],
+              [
+                51,
+                2,
+                581,
+                1
+              ]
+            ],
+            "chordSquared": "35344",
+            "chordApprox": 188.0,
+            "station": 72,
+            "properTicks": 1,
+            "deficitApprox": 187.0
+          }
+        }
+      },
+      "nullTransfers": {
+        "events": 4052,
+        "orderedPairs": 8207326,
+        "incomparablePairs": 0,
+        "nullTickets": 2026,
+        "stations": 749,
+        "timelikeStationLinks": 3303,
+        "clockPieces": 3303,
+        "straightTimelikeHalves": 6606,
+        "completeReceiptIntervals": 1277,
+        "minHalfHeightSquared": "17671/16",
+        "maxHalfHeightSquared": "144968275799/16",
+        "smallestLocalProperPiece": "1/2",
+        "originalTransfers": 2026,
+        "custodySegments": 2025,
+        "custodyProperTime": "2025/2",
+        "continuousBodyProperTime": "2025/2",
+        "launchReturnChordSquared": "36242068950",
+        "localDeficits": {
+          "2006-2018": {
+            "legs": [
+              2006,
+              2018
+            ],
+            "events": [
+              [
+                65,
+                1,
+                660,
+                1
+              ],
+              [
+                25,
+                2,
+                655,
+                1
+              ]
+            ],
+            "chordSquared": "1272384",
+            "chordApprox": 1128.0,
+            "station": 42,
+            "properTicks": 1,
+            "deficitApprox": 1127.0
+          },
+          "2010-2016": {
+            "legs": [
+              2010,
+              2016
+            ],
+            "events": [
+              [
+                23,
+                1,
+                656,
+                1
+              ],
+              [
+                3,
+                1,
+                658,
+                1
+              ]
+            ],
+            "chordSquared": "318096",
+            "chordApprox": 564.0,
+            "station": 10,
+            "properTicks": 1,
+            "deficitApprox": 563.0
+          },
+          "2016-2024": {
+            "legs": [
+              2016,
+              2024
+            ],
+            "events": [
+              [
+                3,
+                1,
+                658,
+                1
+              ],
+              [
+                25,
+                1,
+                655,
+                1
+              ]
+            ],
+            "chordSquared": "565504",
+            "chordApprox": 752.0,
+            "station": 10,
+            "properTicks": 1,
+            "deficitApprox": 751.0
+          },
+          "2018-2020": {
+            "legs": [
+              2018,
+              2020
+            ],
+            "events": [
+              [
+                25,
+                2,
+                655,
+                1
+              ],
+              [
+                67,
+                0,
+                655,
+                1
+              ]
+            ],
+            "chordSquared": "35344",
+            "chordApprox": 188.0,
+            "station": 42,
+            "properTicks": 1,
+            "deficitApprox": 187.0
+          },
+          "2021-2023": {
+            "legs": [
+              2021,
+              2023
+            ],
+            "events": [
+              [
+                42,
+                0,
+                658,
+                1
+              ],
+              [
+                12,
+                2,
+                647,
+                1
+              ]
+            ],
+            "chordSquared": "35344",
+            "chordApprox": 188.0,
+            "station": 25,
+            "properTicks": 1,
+            "deficitApprox": 187.0
+          },
+          "566-584": {
+            "legs": [
+              566,
+              584
+            ],
+            "events": [
+              [
+                49,
+                0,
+                605,
+                1
+              ],
+              [
+                103,
+                1,
+                556,
+                1
+              ]
+            ],
+            "chordSquared": "2862864",
+            "chordApprox": 1692.0,
+            "station": 72,
+            "properTicks": 1,
+            "deficitApprox": 1691.0
+          },
+          "577-583": {
+            "legs": [
+              577,
+              583
+            ],
+            "events": [
+              [
+                136,
+                1,
+                568,
+                1
+              ],
+              [
+                138,
+                1,
+                514,
+                1
+              ]
+            ],
+            "chordSquared": "318096",
+            "chordApprox": 564.0,
+            "station": 103,
+            "properTicks": 1,
+            "deficitApprox": 563.0
+          },
+          "569-571": {
+            "legs": [
+              569,
+              571
+            ],
+            "events": [
+              [
+                74,
+                0,
+                610,
+                1
+              ],
+              [
+                136,
+                0,
+                567,
+                1
+              ]
+            ],
+            "chordSquared": "35344",
+            "chordApprox": 188.0,
+            "station": 105,
+            "properTicks": 1,
+            "deficitApprox": 187.0
+          },
+          "583-587": {
+            "legs": [
+              583,
+              587
+            ],
+            "events": [
+              [
+                138,
+                1,
+                514,
+                1
+              ],
+              [
+                72,
+                1,
+                582,
+                1
+              ]
+            ],
+            "chordSquared": "141376",
+            "chordApprox": 376.0,
+            "station": 103,
+            "properTicks": 1,
+            "deficitApprox": 375.0
+          },
+          "584-586": {
+            "legs": [
+              584,
+              586
+            ],
+            "events": [
+              [
+                103,
+                1,
+                556,
+                1
+              ],
+              [
+                51,
+                2,
+                581,
+                1
+              ]
+            ],
+            "chordSquared": "35344",
+            "chordApprox": 188.0,
+            "station": 72,
+            "properTicks": 1,
+            "deficitApprox": 187.0
+          }
+        }
+      }
+    },
+    "funded": {
+      "timelikeTransfers": {
+        "events": 4143,
+        "orderedPairs": 8571053,
+        "incomparablePairs": 9100,
+        "nullTickets": 45,
+        "stations": 766,
+        "timelikeStationLinks": 3377,
+        "clockPieces": 3377,
+        "straightTimelikeHalves": 6754,
+        "completeReceiptIntervals": 1305,
+        "minHalfHeightSquared": "93/33856",
+        "maxHalfHeightSquared": "143291017443/16",
+        "smallestLocalProperPiece": "1/3",
+        "originalTransfers": 2026,
+        "custodySegments": 2025,
+        "custodyProperTime": "3037/3",
+        "continuousBodyProperTime": "288703/3",
+        "launchReturnChordSquared": "36251017609",
+        "localDeficits": {
+          "2006-2018": {
+            "legs": [
+              2006,
+              2018
+            ],
+            "events": [
+              [
+                65,
+                1,
+                660,
+                1
+              ],
+              [
+                25,
+                2,
+                655,
+                1
+              ]
+            ],
+            "chordSquared": "1272384",
+            "chordApprox": 1128.0,
+            "station": 42,
+            "properTicks": 1,
+            "deficitApprox": 1127.0
+          },
+          "2010-2016": {
+            "legs": [
+              2010,
+              2016
+            ],
+            "events": [
+              [
+                23,
+                1,
+                656,
+                1
+              ],
+              [
+                3,
+                1,
+                658,
+                1
+              ]
+            ],
+            "chordSquared": "318096",
+            "chordApprox": 564.0,
+            "station": 10,
+            "properTicks": 1,
+            "deficitApprox": 563.0
+          },
+          "2016-2024": {
+            "legs": [
+              2016,
+              2024
+            ],
+            "events": [
+              [
+                3,
+                1,
+                658,
+                1
+              ],
+              [
+                25,
+                1,
+                655,
+                1
+              ]
+            ],
+            "chordSquared": "565504",
+            "chordApprox": 752.0,
+            "station": 10,
+            "properTicks": 1,
+            "deficitApprox": 751.0
+          },
+          "2018-2020": {
+            "legs": [
+              2018,
+              2020
+            ],
+            "events": [
+              [
+                25,
+                2,
+                655,
+                1
+              ],
+              [
+                67,
+                0,
+                655,
+                1
+              ]
+            ],
+            "chordSquared": "35344",
+            "chordApprox": 188.0,
+            "station": 42,
+            "properTicks": 1,
+            "deficitApprox": 187.0
+          },
+          "2021-2023": {
+            "legs": [
+              2021,
+              2023
+            ],
+            "events": [
+              [
+                42,
+                0,
+                658,
+                1
+              ],
+              [
+                12,
+                2,
+                647,
+                1
+              ]
+            ],
+            "chordSquared": "35344",
+            "chordApprox": 188.0,
+            "station": 25,
+            "properTicks": 1,
+            "deficitApprox": 187.0
+          },
+          "566-584": {
+            "legs": [
+              566,
+              584
+            ],
+            "events": [
+              [
+                49,
+                0,
+                605,
+                1
+              ],
+              [
+                103,
+                1,
+                556,
+                1
+              ]
+            ],
+            "chordSquared": "2862864",
+            "chordApprox": 1692.0,
+            "station": 72,
+            "properTicks": 1,
+            "deficitApprox": 1691.0
+          },
+          "577-583": {
+            "legs": [
+              577,
+              583
+            ],
+            "events": [
+              [
+                136,
+                1,
+                568,
+                1
+              ],
+              [
+                138,
+                1,
+                514,
+                1
+              ]
+            ],
+            "chordSquared": "318096",
+            "chordApprox": 564.0,
+            "station": 103,
+            "properTicks": 1,
+            "deficitApprox": 563.0
+          },
+          "569-571": {
+            "legs": [
+              569,
+              571
+            ],
+            "events": [
+              [
+                74,
+                0,
+                610,
+                1
+              ],
+              [
+                136,
+                0,
+                567,
+                1
+              ]
+            ],
+            "chordSquared": "35344",
+            "chordApprox": 188.0,
+            "station": 105,
+            "properTicks": 1,
+            "deficitApprox": 187.0
+          },
+          "583-587": {
+            "legs": [
+              583,
+              587
+            ],
+            "events": [
+              [
+                138,
+                1,
+                514,
+                1
+              ],
+              [
+                72,
+                1,
+                582,
+                1
+              ]
+            ],
+            "chordSquared": "141376",
+            "chordApprox": 376.0,
+            "station": 103,
+            "properTicks": 1,
+            "deficitApprox": 375.0
+          },
+          "584-586": {
+            "legs": [
+              584,
+              586
+            ],
+            "events": [
+              [
+                103,
+                1,
+                556,
+                1
+              ],
+              [
+                51,
+                2,
+                581,
+                1
+              ]
+            ],
+            "chordSquared": "35344",
+            "chordApprox": 188.0,
+            "station": 72,
+            "properTicks": 1,
+            "deficitApprox": 187.0
+          }
+        }
+      },
+      "nullTransfers": {
+        "events": 4143,
+        "orderedPairs": 8571053,
+        "incomparablePairs": 9100,
+        "nullTickets": 2071,
+        "stations": 766,
+        "timelikeStationLinks": 3377,
+        "clockPieces": 3377,
+        "straightTimelikeHalves": 6754,
+        "completeReceiptIntervals": 1305,
+        "minHalfHeightSquared": "93/33856",
+        "maxHalfHeightSquared": "143255434871/16",
+        "smallestLocalProperPiece": "1/3",
+        "originalTransfers": 2026,
+        "custodySegments": 2025,
+        "custodyProperTime": "3037/3",
+        "continuousBodyProperTime": "3037/3",
+        "launchReturnChordSquared": "36242068950",
+        "localDeficits": {
+          "2006-2018": {
+            "legs": [
+              2006,
+              2018
+            ],
+            "events": [
+              [
+                65,
+                1,
+                660,
+                1
+              ],
+              [
+                25,
+                2,
+                655,
+                1
+              ]
+            ],
+            "chordSquared": "1272384",
+            "chordApprox": 1128.0,
+            "station": 42,
+            "properTicks": 1,
+            "deficitApprox": 1127.0
+          },
+          "2010-2016": {
+            "legs": [
+              2010,
+              2016
+            ],
+            "events": [
+              [
+                23,
+                1,
+                656,
+                1
+              ],
+              [
+                3,
+                1,
+                658,
+                1
+              ]
+            ],
+            "chordSquared": "318096",
+            "chordApprox": 564.0,
+            "station": 10,
+            "properTicks": 1,
+            "deficitApprox": 563.0
+          },
+          "2016-2024": {
+            "legs": [
+              2016,
+              2024
+            ],
+            "events": [
+              [
+                3,
+                1,
+                658,
+                1
+              ],
+              [
+                25,
+                1,
+                655,
+                1
+              ]
+            ],
+            "chordSquared": "565504",
+            "chordApprox": 752.0,
+            "station": 10,
+            "properTicks": 1,
+            "deficitApprox": 751.0
+          },
+          "2018-2020": {
+            "legs": [
+              2018,
+              2020
+            ],
+            "events": [
+              [
+                25,
+                2,
+                655,
+                1
+              ],
+              [
+                67,
+                0,
+                655,
+                1
+              ]
+            ],
+            "chordSquared": "35344",
+            "chordApprox": 188.0,
+            "station": 42,
+            "properTicks": 1,
+            "deficitApprox": 187.0
+          },
+          "2021-2023": {
+            "legs": [
+              2021,
+              2023
+            ],
+            "events": [
+              [
+                42,
+                0,
+                658,
+                1
+              ],
+              [
+                12,
+                2,
+                647,
+                1
+              ]
+            ],
+            "chordSquared": "35344",
+            "chordApprox": 188.0,
+            "station": 25,
+            "properTicks": 1,
+            "deficitApprox": 187.0
+          },
+          "566-584": {
+            "legs": [
+              566,
+              584
+            ],
+            "events": [
+              [
+                49,
+                0,
+                605,
+                1
+              ],
+              [
+                103,
+                1,
+                556,
+                1
+              ]
+            ],
+            "chordSquared": "2862864",
+            "chordApprox": 1692.0,
+            "station": 72,
+            "properTicks": 1,
+            "deficitApprox": 1691.0
+          },
+          "577-583": {
+            "legs": [
+              577,
+              583
+            ],
+            "events": [
+              [
+                136,
+                1,
+                568,
+                1
+              ],
+              [
+                138,
+                1,
+                514,
+                1
+              ]
+            ],
+            "chordSquared": "318096",
+            "chordApprox": 564.0,
+            "station": 103,
+            "properTicks": 1,
+            "deficitApprox": 563.0
+          },
+          "569-571": {
+            "legs": [
+              569,
+              571
+            ],
+            "events": [
+              [
+                74,
+                0,
+                610,
+                1
+              ],
+              [
+                136,
+                0,
+                567,
+                1
+              ]
+            ],
+            "chordSquared": "35344",
+            "chordApprox": 188.0,
+            "station": 105,
+            "properTicks": 1,
+            "deficitApprox": 187.0
+          },
+          "583-587": {
+            "legs": [
+              583,
+              587
+            ],
+            "events": [
+              [
+                138,
+                1,
+                514,
+                1
+              ],
+              [
+                72,
+                1,
+                582,
+                1
+              ]
+            ],
+            "chordSquared": "141376",
+            "chordApprox": 376.0,
+            "station": 103,
+            "properTicks": 1,
+            "deficitApprox": 375.0
+          },
+          "584-586": {
+            "legs": [
+              584,
+              586
+            ],
+            "events": [
+              [
+                103,
+                1,
+                556,
+                1
+              ],
+              [
+                51,
+                2,
+                581,
+                1
+              ]
+            ],
+            "chordSquared": "35344",
+            "chordApprox": 188.0,
+            "station": 72,
+            "properTicks": 1,
+            "deficitApprox": 187.0
+          }
+        }
+      }
+    }
+  },
+  "wholeAcquisitions": {
+    "withheld": {
+      "events": 5565,
+      "properComparablePairs": 15481830,
+      "incomparablePairs": 0,
+      "chainLengths": [
+        5565,
+        0
+      ],
+      "flatScale": 2,
+      "endpointCoordinateSHA256": "46eea24050f612b5894a33ae519040818e73d451636bc5a9ccea60b7b93570af",
+      "stations": 1088,
+      "clockPieces": 4477,
+      "straightTimelikeHalves": 8954,
+      "completeReceiptIntervals": 1694,
+      "minHalfHeightSquared": "15/16",
+      "maxHalfHeightSquared": "268304399/16",
+      "smallestLocalProperPiece": "1/2"
+    },
+    "funded": {
+      "events": 8758,
+      "properComparablePairs": 33902295,
+      "incomparablePairs": 4444608,
+      "chainLengths": [
+        7287,
+        1471
+      ],
+      "flatScale": 2,
+      "endpointCoordinateSHA256": "c87b00f662b757c02c0f4d094ad50884fad95a5850b54abc55cdbb440eace3d4",
+      "stations": 1599,
+      "clockPieces": 7159,
+      "straightTimelikeHalves": 14318,
+      "completeReceiptIntervals": 2779,
+      "minHalfHeightSquared": "15/16",
+      "maxHalfHeightSquared": "893342655/16",
+      "smallestLocalProperPiece": "1/3"
+    },
+    "mixed": {
+      "events": 8760,
+      "properComparablePairs": 33780556,
+      "incomparablePairs": 4583864,
+      "chainLengths": [
+        5481,
+        3279
+      ],
+      "flatScale": 2,
+      "endpointCoordinateSHA256": "0a25ecded112db72f452ea42d28a8d08fda4af23ffa0218f19ee3e5cc2ce0980",
+      "stations": 1599,
+      "clockPieces": 7161,
+      "straightTimelikeHalves": 14322,
+      "completeReceiptIntervals": 2780,
+      "minHalfHeightSquared": "15/16",
+      "maxHalfHeightSquared": "887528447/16",
+      "smallestLocalProperPiece": "1/3"
+    }
+  }
+}

@@ -19,7 +19,7 @@ def frame(label, substrate, observer, clock, reading, values):
     )
 
 
-def replay(census, trials, reports):
+def replay(census, trials, reports, arms, clocks):
     main, repeat = trials
     left, right = main["routes"]
     pair = main["grants"]
@@ -94,6 +94,54 @@ def replay(census, trials, reports):
             ],
         )
     )
+    direct = next(
+        row["targetWitness"]
+        for row in arms["arms"]
+        if row["targetWitness"] and row["targetWitness"]["kind"] == "direct"
+    )
+    endings = [direct["endpointPayments"][str(u)][-1] for u in pair]
+    lengths = [len(direct["backwardsRoutes"][str(u)]) for u in pair]
+    assert lengths == [20, 12] and not direct["ordinaryPause"]
+    frames.append(
+        frame(
+            "Keep both sources and bring each original home",
+            "Release at 0. After 8 forwards the arriving original on its entry 185, let 8 release its own unit.",
+            "Receiving stations 0 and 8",
+            "0 reads credit 101 · 8 reads credit 93",
+            "Each receiver sees the same final ticket, word and delivered clock marks as in the exchange. Tracing these 32 payments in their joint causal past gives two direct returns. The direct receipt stops occurred at different service pauses.",
+            [
+                (
+                    f"At {u} · {length} payments from home",
+                    f"ticket {r['ticket']} · entry {r['entry']} · reported clocks {r['carried']}",
+                )
+                for u, length, r in zip(pair, lengths, endings)
+            ],
+        )
+    )
+    last = clocks["distinctClockAtJointCut"]
+    assert len(last) == 7 and set(last).isdisjoint(
+        clocks["firstDifferences"]["compact"]
+    )
+    frames.append(
+        frame(
+            "Nine stations can distinguish the routes",
+            "Compare the actual holdings and payment records through the matched receipt stops, including the installed clock reports from stations 0 and 11.",
+            "Station 4 and eight other witnesses",
+            "4 reads credit 96 at entry 195",
+            "Stations 5 and 8 retain different payment orders. Seven others retain different clock reports. If these are sharp quantum records, a readout at this cut that omits even one witness gives the same result for either phase sign.",
+            [
+                (
+                    "4’s stored marks · exchange",
+                    str(last["4"]["exchanged"]["retained"]),
+                ),
+                ("4’s stored marks · direct", str(last["4"]["direct"]["retained"])),
+                (
+                    "Other clock-report witnesses",
+                    ", ".join(k for k in last if k != "4"),
+                ),
+            ],
+        )
+    )
     conflict = census[0]["cases"]["conflict"]["exchange"]["conflict"]
     assert conflict["forcedLater"]["entry"] == 204
     frames.append(
@@ -138,7 +186,7 @@ def replay(census, trials, reports):
         title="Did the two released units exchange places?",
         rows=["OW-04", "OW-07"],
         preparation="Two separately funded homes on a fully settled Level 0 sphere. All 703 source pairs on each of two openings.",
-        scope="Matched receipts certify which original reaches each source. A three-dimensional exchange description fits the displayed paths. Both possible scalar exchange signs fit the payment readings.",
+        scope="Matched receipts certify which original reaches each source. A three-dimensional exchange description fits the displayed paths. Both exchange signs fit. A direct history gives the same endpoint tickets and nine stations retain distinguishing records.",
         frames=frames,
     )
 
@@ -152,7 +200,18 @@ if __name__ == "__main__":
         trials = json.load(src)
     reports = json.loads((HERE / "reports.json").read_text())
     content = (
-        json.dumps(replay(data, trials, reports), ensure_ascii=False, indent=2) + "\n"
+        json.dumps(
+            replay(
+                data,
+                trials,
+                reports,
+                json.loads((HERE / "direct.json").read_text()),
+                json.loads((HERE / "clock-witnesses.json").read_text()),
+            ),
+            ensure_ascii=False,
+            indent=2,
+        )
+        + "\n"
     )
     path = HERE / "replay.json"
     if args.write:

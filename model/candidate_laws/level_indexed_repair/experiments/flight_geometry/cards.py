@@ -12,7 +12,7 @@ def card(label, substrate, observer, clock, reading, values):
     )
 
 
-def replay(report):
+def replay(report, flat):
     main = report["interlaced"]["withheld"]["equalCycleWithExtra"]["selected"]
     assert main["stations"] == [10, 42, 25]
     outer, reverse = main["enclosures"]
@@ -20,6 +20,8 @@ def replay(report):
     af, bf, cf, al = outer["events"]
     tick0, tick1 = main["extra"]
     d = report["completeClockDiamond"]["funded"]
+    witness = flat["arms"]["funded"]["nullTransfers"]
+    deficits = witness["localDeficits"]
     prefix = report["interlaced"]["mixed"]["equalCycleWithExtra"]["selected"]
     assert prefix["stations"] == [72, 103, 105]
     held = report["arms"]["funded"]
@@ -92,6 +94,25 @@ def replay(report):
                     ("Same-station pairs", held["allSameStationPairs"]),
                     ("Required interruptions", held["minInterruptions"]),
                     ("Conditional complete-tick lower bound", d["fullClockEdgeLower"]),
+                ],
+            ),
+            card(
+                "Reconstruct the clocks in flat spacetime",
+                "Use the same paid endpoints. Between consecutive local events each fitted station travels out and back in its own transverse direction, accumulating its calibrated proper time.",
+                "Stations 42, 10 and 25 on the funded return",
+                "42 credits 1968→1969 · 10 credits 1968→1969 · 25 credits 1961→1962",
+                "The explicit flat paths account for the clock inequality while preserving every measured precedence and incomparability. Their large differences from maximal aging are properties of this reconstruction.",
+                [
+                    ("Funded incomparable pairs", witness["incomparablePairs"]),
+                    (
+                        "42 fitted aging deficit",
+                        f"{deficits['2006-2018']['deficitApprox']:g}",
+                    ),
+                    (
+                        "10 fitted aging deficit",
+                        f"{deficits['2016-2024']['deficitApprox']:g}",
+                    ),
+                    ("Intervals following the holder", witness["custodySegments"]),
                 ],
             ),
         ],

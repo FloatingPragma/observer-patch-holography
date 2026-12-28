@@ -1,0 +1,2774 @@
+{
+  "scope": "Whole level 0, seed 1777, placement 1, stock 4; one external grant at each of 0 and 8.",
+  "opening": "41ff2a3bb627d285d7e3d4f51ffbe77756f4926f826523b4f1ec349887f3a54a",
+  "referenceArchiveSHA256": "4e3ef2c6988e220a37dcd959e541b53b2a40163d87ced2416d4cbe9f32c2ced7",
+  "compactBooksWithDifferentPaymentsInMatchedPast": [
+    {
+      "station": 5,
+      "firstDifferentEntry": 196,
+      "exchangeWord": 252,
+      "directWord": 251
+    },
+    {
+      "station": 8,
+      "firstDifferentEntry": 184,
+      "exchangeWord": 248,
+      "directWord": 251
+    }
+  ],
+  "endpointEntriesWithDifferentCarriedClockPair": {
+    "0": [],
+    "8": [
+      184
+    ]
+  },
+  "arms": [
+    {
+      "trigger": null,
+      "outcome": {
+        "direct": [],
+        "exchange": [
+          [
+            {
+              "station": 0,
+              "origin": 8,
+              "legs": 16,
+              "entry": 205,
+              "credit": 101,
+              "ticket": [
+                5,
+                0,
+                34
+              ],
+              "word": 252,
+              "peer": 5,
+              "clockReports": [
+                100,
+                99
+              ],
+              "compactPrefix": "80e2b37fa7ada1942737d167a901b12b0b9054fe49afa0859a7dd0135d259aa8",
+              "publicJournal": "c1189ba43017b8366bcf8ae2dac3b2f1e33ebd88511bd2e542dd9edacacd8571"
+            },
+            {
+              "station": 8,
+              "origin": 0,
+              "legs": 16,
+              "entry": 189,
+              "credit": 93,
+              "ticket": [
+                7,
+                0,
+                32
+              ],
+              "word": 252,
+              "peer": 7,
+              "clockReports": [
+                100,
+                99
+              ],
+              "compactPrefix": "e2a923c328ccdac45a8557db9fc4d918225438dedb76c1caa0c73919e05b5a6f",
+              "publicJournal": "4ee55664efcefcadaf44b52a46d7b5c0f6f4009cc503918f16e73c5aa9ec23ff"
+            }
+          ]
+        ]
+      },
+      "compatibleReceiptEntries": {
+        "direct": [],
+        "exchange": [
+          [
+            205,
+            185
+          ],
+          [
+            205,
+            187
+          ],
+          [
+            205,
+            189
+          ],
+          [
+            207,
+            185
+          ],
+          [
+            207,
+            187
+          ],
+          [
+            207,
+            189
+          ]
+        ]
+      },
+      "identifiedWorkingLegs": {
+        "0": 56,
+        "8": 38
+      },
+      "ends": {
+        "0": "collection",
+        "8": "collection"
+      },
+      "identifiedEndpointReceipts": {
+        "0": [
+          {
+            "station": 0,
+            "origin": 0,
+            "legs": 2,
+            "entry": 203,
+            "credit": 100,
+            "ticket": [
+              11,
+              2,
+              34
+            ],
+            "word": 253,
+            "peer": 11,
+            "clockReports": [
+              99,
+              99
+            ],
+            "compactPrefix": "7557b968a03587603354cfbf06185f21586ceb02d585733133056ac26ef0a0f6",
+            "publicJournal": "9463e5085bced128fcaa86848e2234d804734990d23b0cd30bc4684531003b3c"
+          },
+          {
+            "station": 0,
+            "origin": 8,
+            "legs": 16,
+            "entry": 205,
+            "credit": 101,
+            "ticket": [
+              5,
+              0,
+              34
+            ],
+            "word": 252,
+            "peer": 5,
+            "clockReports": [
+              100,
+              99
+            ],
+            "compactPrefix": "80e2b37fa7ada1942737d167a901b12b0b9054fe49afa0859a7dd0135d259aa8",
+            "publicJournal": "c1189ba43017b8366bcf8ae2dac3b2f1e33ebd88511bd2e542dd9edacacd8571"
+          },
+          {
+            "station": 0,
+            "origin": 8,
+            "legs": 18,
+            "entry": 207,
+            "credit": 102,
+            "ticket": [
+              3,
+              2,
+              34
+            ],
+            "word": 251,
+            "peer": 3,
+            "clockReports": [
+              101,
+              99
+            ],
+            "compactPrefix": "056f5988fb690be6203ea0ee704067b00f330a3ec9131d81bfba9cbb0bf2aec5",
+            "publicJournal": "31d48529740818a04a9ac21ac2b9f668a4824ce5d24a9e305344f14b565b2219"
+          },
+          {
+            "station": 0,
+            "origin": 8,
+            "legs": 32,
+            "entry": 209,
+            "credit": 103,
+            "ticket": [
+              11,
+              2,
+              35
+            ],
+            "word": 253,
+            "peer": 11,
+            "clockReports": [
+              102,
+              102
+            ],
+            "compactPrefix": "cd34e2e3ad431b2eb8bdcdc5401faee0a2f1d91047ae7968167589df0c11c51b",
+            "publicJournal": "f987a0127d5a0723e2fa0ef46076a55d81942ba7ce84392e183bb77a17550095"
+          }
+        ],
+        "8": [
+          {
+            "station": 8,
+            "origin": 0,
+            "legs": 4,
+            "entry": 185,
+            "credit": 91,
+            "ticket": [
+              5,
+              2,
+              34
+            ],
+            "word": 251,
+            "peer": 5,
+            "clockReports": [
+              100,
+              99
+            ],
+            "compactPrefix": "4ea01556a251a80bf04621767635c08dd18d4727453eac78f82fc508c74a23af",
+            "publicJournal": "1952d6ab54398a242b732efff7ea153280544ff8bb81f5370484db59543d1278"
+          },
+          {
+            "station": 8,
+            "origin": 0,
+            "legs": 10,
+            "entry": 187,
+            "credit": 92,
+            "ticket": [
+              25,
+              2,
+              27
+            ],
+            "word": 253,
+            "peer": 25,
+            "clockReports": [
+              100,
+              99
+            ],
+            "compactPrefix": "5d47385d5f2d3f1ebe1fe8474875c00f1c2df22b7ba6f1fff7ab5ee4a043f4fb",
+            "publicJournal": "dc0a0a21e037ccedbb50031e41f8a75a218600cb7335002f860c45fb8359bb97"
+          },
+          {
+            "station": 8,
+            "origin": 0,
+            "legs": 16,
+            "entry": 189,
+            "credit": 93,
+            "ticket": [
+              7,
+              0,
+              32
+            ],
+            "word": 252,
+            "peer": 7,
+            "clockReports": [
+              100,
+              99
+            ],
+            "compactPrefix": "e2a923c328ccdac45a8557db9fc4d918225438dedb76c1caa0c73919e05b5a6f",
+            "publicJournal": "4ee55664efcefcadaf44b52a46d7b5c0f6f4009cc503918f16e73c5aa9ec23ff"
+          },
+          {
+            "station": 8,
+            "origin": 8,
+            "legs": 34,
+            "entry": 191,
+            "credit": 94,
+            "ticket": [
+              5,
+              2,
+              35
+            ],
+            "word": 251,
+            "peer": 5,
+            "clockReports": [
+              103,
+              102
+            ],
+            "compactPrefix": "89a8388ec3fbf9329ddeb5a6705f504448260705473482f4603a23ee8c36a0e1",
+            "publicJournal": "fd3927e9cc466ea69504701c5f3ba822729b07467aa8a0696325f846cd5a3be9"
+          }
+        ]
+      },
+      "wordsDigest": "ee81457cae181fe1efafc03990d61d98e074e94e706e00cf7afb7cfafa2da69c",
+      "targetWitness": {
+        "kind": "exchange",
+        "ordinaryPause": true,
+        "backwardsRoutes": {
+          "0": [
+            {
+              "ticket": [
+                8,
+                0,
+                32
+              ],
+              "issueEntry": 184,
+              "receiver": 5,
+              "receiptEntry": 196,
+              "credit": 97
+            },
+            {
+              "ticket": [
+                5,
+                1,
+                34
+              ],
+              "issueEntry": 197,
+              "receiver": 16,
+              "receiptEntry": 182,
+              "credit": 90
+            },
+            {
+              "ticket": [
+                16,
+                0,
+                31
+              ],
+              "issueEntry": 183,
+              "receiver": 19,
+              "receiptEntry": 182,
+              "credit": 90
+            },
+            {
+              "ticket": [
+                19,
+                2,
+                31
+              ],
+              "issueEntry": 183,
+              "receiver": 16,
+              "receiptEntry": 184,
+              "credit": 91
+            },
+            {
+              "ticket": [
+                16,
+                1,
+                32
+              ],
+              "issueEntry": 185,
+              "receiver": 27,
+              "receiptEntry": 154,
+              "credit": 76
+            },
+            {
+              "ticket": [
+                27,
+                1,
+                27
+              ],
+              "issueEntry": 155,
+              "receiver": 36,
+              "receiptEntry": 110,
+              "credit": 54
+            },
+            {
+              "ticket": [
+                36,
+                2,
+                19
+              ],
+              "issueEntry": 111,
+              "receiver": 27,
+              "receiptEntry": 156,
+              "credit": 77
+            },
+            {
+              "ticket": [
+                27,
+                2,
+                27
+              ],
+              "issueEntry": 157,
+              "receiver": 24,
+              "receiptEntry": 152,
+              "credit": 75
+            },
+            {
+              "ticket": [
+                24,
+                2,
+                26
+              ],
+              "issueEntry": 153,
+              "receiver": 9,
+              "receiptEntry": 178,
+              "credit": 88
+            },
+            {
+              "ticket": [
+                9,
+                0,
+                31
+              ],
+              "issueEntry": 179,
+              "receiver": 4,
+              "receiptEntry": 194,
+              "credit": 96
+            },
+            {
+              "ticket": [
+                4,
+                2,
+                33
+              ],
+              "issueEntry": 195,
+              "receiver": 9,
+              "receiptEntry": 180,
+              "credit": 89
+            },
+            {
+              "ticket": [
+                9,
+                1,
+                31
+              ],
+              "issueEntry": 181,
+              "receiver": 24,
+              "receiptEntry": 154,
+              "credit": 76
+            },
+            {
+              "ticket": [
+                24,
+                0,
+                27
+              ],
+              "issueEntry": 155,
+              "receiver": 27,
+              "receiptEntry": 158,
+              "credit": 78
+            },
+            {
+              "ticket": [
+                27,
+                0,
+                27
+              ],
+              "issueEntry": 159,
+              "receiver": 16,
+              "receiptEntry": 186,
+              "credit": 92
+            },
+            {
+              "ticket": [
+                16,
+                2,
+                32
+              ],
+              "issueEntry": 187,
+              "receiver": 5,
+              "receiptEntry": 200,
+              "credit": 99
+            },
+            {
+              "ticket": [
+                5,
+                0,
+                34
+              ],
+              "issueEntry": 201,
+              "receiver": 0,
+              "receiptEntry": 205,
+              "credit": 101
+            }
+          ],
+          "8": [
+            {
+              "ticket": [
+                0,
+                1,
+                35
+              ],
+              "issueEntry": 202,
+              "receiver": 11,
+              "receiptEntry": 200,
+              "credit": 99
+            },
+            {
+              "ticket": [
+                11,
+                2,
+                34
+              ],
+              "issueEntry": 201,
+              "receiver": 0,
+              "receiptEntry": 203,
+              "credit": 100
+            },
+            {
+              "ticket": [
+                0,
+                2,
+                35
+              ],
+              "issueEntry": 204,
+              "receiver": 5,
+              "receiptEntry": 198,
+              "credit": 98
+            },
+            {
+              "ticket": [
+                5,
+                2,
+                34
+              ],
+              "issueEntry": 199,
+              "receiver": 8,
+              "receiptEntry": 185,
+              "credit": 91
+            },
+            {
+              "ticket": [
+                8,
+                1,
+                32
+              ],
+              "issueEntry": 186,
+              "receiver": 25,
+              "receiptEntry": 152,
+              "credit": 75
+            },
+            {
+              "ticket": [
+                25,
+                0,
+                26
+              ],
+              "issueEntry": 153,
+              "receiver": 26,
+              "receiptEntry": 150,
+              "credit": 74
+            },
+            {
+              "ticket": [
+                26,
+                2,
+                26
+              ],
+              "issueEntry": 151,
+              "receiver": 25,
+              "receiptEntry": 154,
+              "credit": 76
+            },
+            {
+              "ticket": [
+                25,
+                1,
+                27
+              ],
+              "issueEntry": 155,
+              "receiver": 32,
+              "receiptEntry": 110,
+              "credit": 54
+            },
+            {
+              "ticket": [
+                32,
+                0,
+                19
+              ],
+              "issueEntry": 111,
+              "receiver": 25,
+              "receiptEntry": 156,
+              "credit": 77
+            },
+            {
+              "ticket": [
+                25,
+                2,
+                27
+              ],
+              "issueEntry": 157,
+              "receiver": 8,
+              "receiptEntry": 187,
+              "credit": 92
+            },
+            {
+              "ticket": [
+                8,
+                2,
+                32
+              ],
+              "issueEntry": 188,
+              "receiver": 7,
+              "receiptEntry": 182,
+              "credit": 90
+            },
+            {
+              "ticket": [
+                7,
+                2,
+                31
+              ],
+              "issueEntry": 183,
+              "receiver": 2,
+              "receiptEntry": 192,
+              "credit": 95
+            },
+            {
+              "ticket": [
+                2,
+                2,
+                33
+              ],
+              "issueEntry": 193,
+              "receiver": 1,
+              "receiptEntry": 198,
+              "credit": 98
+            },
+            {
+              "ticket": [
+                1,
+                0,
+                34
+              ],
+              "issueEntry": 199,
+              "receiver": 2,
+              "receiptEntry": 194,
+              "credit": 96
+            },
+            {
+              "ticket": [
+                2,
+                0,
+                33
+              ],
+              "issueEntry": 195,
+              "receiver": 7,
+              "receiptEntry": 184,
+              "credit": 91
+            },
+            {
+              "ticket": [
+                7,
+                0,
+                32
+              ],
+              "issueEntry": 185,
+              "receiver": 8,
+              "receiptEntry": 189,
+              "credit": 93
+            }
+          ]
+        },
+        "cut": {
+          "0": {
+            "credit": 99,
+            "debit": 102,
+            "sent": [
+              34,
+              34,
+              34
+            ],
+            "near": [
+              3,
+              11,
+              5
+            ],
+            "priority": [
+              3,
+              5,
+              11
+            ],
+            "words": "f9fdfafc"
+          },
+          "1": {
+            "credit": 97,
+            "debit": 100,
+            "sent": [
+              33,
+              33,
+              34
+            ],
+            "near": [
+              2,
+              10,
+              4
+            ],
+            "priority": [
+              2,
+              4,
+              10
+            ],
+            "words": "fbf8"
+          },
+          "2": {
+            "credit": 94,
+            "debit": 97,
+            "sent": [
+              32,
+              33,
+              32
+            ],
+            "near": [
+              7,
+              13,
+              1
+            ],
+            "priority": [
+              1,
+              7,
+              13
+            ],
+            "words": "fcfafbf8"
+          },
+          "4": {
+            "credit": 95,
+            "debit": 98,
+            "sent": [
+              33,
+              33,
+              32
+            ],
+            "near": [
+              1,
+              17,
+              9
+            ],
+            "priority": [
+              1,
+              9,
+              17
+            ],
+            "words": "fcfa"
+          },
+          "5": {
+            "credit": 96,
+            "debit": 99,
+            "sent": [
+              33,
+              33,
+              33
+            ],
+            "near": [
+              0,
+              16,
+              8
+            ],
+            "priority": [
+              0,
+              8,
+              16
+            ],
+            "words": "fcf9fbfafdf8"
+          },
+          "7": {
+            "credit": 89,
+            "debit": 92,
+            "sent": [
+              31,
+              31,
+              30
+            ],
+            "near": [
+              8,
+              20,
+              2
+            ],
+            "priority": [
+              2,
+              8,
+              20
+            ],
+            "words": "fcfafbf8"
+          },
+          "8": {
+            "credit": 90,
+            "debit": 93,
+            "sent": [
+              31,
+              31,
+              31
+            ],
+            "near": [
+              5,
+              25,
+              7
+            ],
+            "priority": [
+              5,
+              7,
+              25
+            ],
+            "words": "f8fbf9fdfafc"
+          },
+          "9": {
+            "credit": 87,
+            "debit": 90,
+            "sent": [
+              30,
+              30,
+              30
+            ],
+            "near": [
+              4,
+              24,
+              6
+            ],
+            "priority": [
+              4,
+              6,
+              24
+            ],
+            "words": "fdf8fbf9"
+          },
+          "11": {
+            "credit": 98,
+            "debit": 101,
+            "sent": [
+              34,
+              34,
+              33
+            ],
+            "near": [
+              14,
+              18,
+              0
+            ],
+            "priority": [
+              0,
+              14,
+              18
+            ],
+            "words": "fbfa"
+          },
+          "16": {
+            "credit": 89,
+            "debit": 92,
+            "sent": [
+              30,
+              31,
+              31
+            ],
+            "near": [
+              19,
+              27,
+              5
+            ],
+            "priority": [
+              5,
+              19,
+              27
+            ],
+            "words": "fbf8fcf9fdfa"
+          },
+          "19": {
+            "credit": 89,
+            "debit": 92,
+            "sent": [
+              31,
+              31,
+              30
+            ],
+            "near": [
+              10,
+              30,
+              16
+            ],
+            "priority": [
+              10,
+              16,
+              30
+            ],
+            "words": "fcfa"
+          },
+          "24": {
+            "credit": 74,
+            "debit": 77,
+            "sent": [
+              26,
+              26,
+              25
+            ],
+            "near": [
+              27,
+              33,
+              9
+            ],
+            "priority": [
+              9,
+              27,
+              33
+            ],
+            "words": "fcfafbf8"
+          },
+          "25": {
+            "credit": 74,
+            "debit": 77,
+            "sent": [
+              25,
+              26,
+              26
+            ],
+            "near": [
+              26,
+              32,
+              8
+            ],
+            "priority": [
+              8,
+              26,
+              32
+            ],
+            "words": "fbf8fcf9fdfa"
+          },
+          "26": {
+            "credit": 73,
+            "debit": 76,
+            "sent": [
+              25,
+              26,
+              25
+            ],
+            "near": [
+              17,
+              37,
+              25
+            ],
+            "priority": [
+              17,
+              25,
+              37
+            ],
+            "words": "fcfa"
+          },
+          "27": {
+            "credit": 75,
+            "debit": 78,
+            "sent": [
+              26,
+              26,
+              26
+            ],
+            "near": [
+              16,
+              36,
+              24
+            ],
+            "priority": [
+              16,
+              24,
+              36
+            ],
+            "words": "fbf9fdfafcf8"
+          },
+          "32": {
+            "credit": 53,
+            "debit": 56,
+            "sent": [
+              18,
+              19,
+              19
+            ],
+            "near": [
+              25,
+              40,
+              21
+            ],
+            "priority": [
+              21,
+              25,
+              -1
+            ],
+            "words": "fcf8"
+          },
+          "36": {
+            "credit": 53,
+            "debit": 56,
+            "sent": [
+              19,
+              19,
+              18
+            ],
+            "near": [
+              31,
+              40,
+              27
+            ],
+            "priority": [
+              27,
+              31,
+              -1
+            ],
+            "words": "fbfa"
+          }
+        },
+        "admissions": {
+          "8": 183,
+          "0": 201
+        },
+        "endpointPayments": {
+          "0": [
+            {
+              "entry": 202,
+              "credit": 99,
+              "ticket": [
+                0,
+                1,
+                35
+              ],
+              "direction": "issued",
+              "carried": [
+                99,
+                97
+              ]
+            },
+            {
+              "entry": 203,
+              "credit": 100,
+              "ticket": [
+                11,
+                2,
+                34
+              ],
+              "direction": "received",
+              "carried": [
+                99,
+                99
+              ]
+            },
+            {
+              "entry": 204,
+              "credit": 100,
+              "ticket": [
+                0,
+                2,
+                35
+              ],
+              "direction": "issued",
+              "carried": [
+                100,
+                99
+              ]
+            },
+            {
+              "entry": 205,
+              "credit": 101,
+              "ticket": [
+                5,
+                0,
+                34
+              ],
+              "direction": "received",
+              "carried": [
+                100,
+                99
+              ]
+            }
+          ],
+          "8": [
+            {
+              "entry": 184,
+              "credit": 90,
+              "ticket": [
+                8,
+                0,
+                32
+              ],
+              "direction": "issued",
+              "carried": [
+                99,
+                98
+              ]
+            },
+            {
+              "entry": 185,
+              "credit": 91,
+              "ticket": [
+                5,
+                2,
+                34
+              ],
+              "direction": "received",
+              "carried": [
+                100,
+                99
+              ]
+            },
+            {
+              "entry": 186,
+              "credit": 91,
+              "ticket": [
+                8,
+                1,
+                32
+              ],
+              "direction": "issued",
+              "carried": [
+                100,
+                99
+              ]
+            },
+            {
+              "entry": 187,
+              "credit": 92,
+              "ticket": [
+                25,
+                2,
+                27
+              ],
+              "direction": "received",
+              "carried": [
+                100,
+                99
+              ]
+            },
+            {
+              "entry": 188,
+              "credit": 92,
+              "ticket": [
+                8,
+                2,
+                32
+              ],
+              "direction": "issued",
+              "carried": [
+                100,
+                99
+              ]
+            },
+            {
+              "entry": 189,
+              "credit": 93,
+              "ticket": [
+                7,
+                0,
+                32
+              ],
+              "direction": "received",
+              "carried": [
+                100,
+                99
+              ]
+            }
+          ]
+        },
+        "firstNewEntryAt8": {
+          "owner": [
+            "4",
+            0
+          ],
+          "version": 184,
+          "previous": 183,
+          "kind": "debit",
+          "peer": [
+            "2",
+            1
+          ],
+          "gateway": 0,
+          "clock": {
+            "credit": 90,
+            "laps": 30,
+            "sector": 0
+          },
+          "packetLabels": 31,
+          "contact": [
+            [
+              "4",
+              0
+            ],
+            0,
+            32
+          ],
+          "grantsSincePrevious": [
+            1
+          ]
+        }
+      },
+      "first": null,
+      "delayedVisit": 0
+    },
+    {
+      "trigger": {
+        "site": 8,
+        "entry": 185,
+        "credit": 91,
+        "nextPeer": 5,
+        "side": 0,
+        "ordinal": 32
+      },
+      "outcome": {
+        "direct": [],
+        "exchange": []
+      },
+      "compatibleReceiptEntries": {
+        "direct": [
+          [
+            205,
+            187
+          ],
+          [
+            205,
+            189
+          ],
+          [
+            207,
+            187
+          ],
+          [
+            207,
+            189
+          ],
+          [
+            209,
+            189
+          ]
+        ],
+        "exchange": []
+      },
+      "identifiedWorkingLegs": {
+        "0": 42,
+        "8": 21
+      },
+      "ends": {
+        "0": "another receipt before forwarding",
+        "8": "receipt into occupied holding"
+      },
+      "identifiedEndpointReceipts": {
+        "0": [
+          {
+            "station": 0,
+            "origin": 0,
+            "legs": 2,
+            "entry": 203,
+            "credit": 100,
+            "ticket": [
+              11,
+              2,
+              34
+            ],
+            "word": 253,
+            "peer": 11,
+            "clockReports": [
+              99,
+              99
+            ],
+            "compactPrefix": "7557b968a03587603354cfbf06185f21586ceb02d585733133056ac26ef0a0f6",
+            "publicJournal": "9463e5085bced128fcaa86848e2234d804734990d23b0cd30bc4684531003b3c"
+          },
+          {
+            "station": 0,
+            "origin": 0,
+            "legs": 20,
+            "entry": 205,
+            "credit": 101,
+            "ticket": [
+              5,
+              0,
+              34
+            ],
+            "word": 252,
+            "peer": 5,
+            "clockReports": [
+              100,
+              99
+            ],
+            "compactPrefix": "80e2b37fa7ada1942737d167a901b12b0b9054fe49afa0859a7dd0135d259aa8",
+            "publicJournal": "c1189ba43017b8366bcf8ae2dac3b2f1e33ebd88511bd2e542dd9edacacd8571"
+          },
+          {
+            "station": 0,
+            "origin": 0,
+            "legs": 22,
+            "entry": 207,
+            "credit": 102,
+            "ticket": [
+              3,
+              2,
+              34
+            ],
+            "word": 251,
+            "peer": 3,
+            "clockReports": [
+              101,
+              99
+            ],
+            "compactPrefix": "056f5988fb690be6203ea0ee704067b00f330a3ec9131d81bfba9cbb0bf2aec5",
+            "publicJournal": "31d48529740818a04a9ac21ac2b9f668a4824ce5d24a9e305344f14b565b2219"
+          },
+          {
+            "station": 0,
+            "origin": 0,
+            "legs": 38,
+            "entry": 209,
+            "credit": 103,
+            "ticket": [
+              11,
+              2,
+              35
+            ],
+            "word": 253,
+            "peer": 11,
+            "clockReports": [
+              102,
+              102
+            ],
+            "compactPrefix": "cd34e2e3ad431b2eb8bdcdc5401faee0a2f1d91047ae7968167589df0c11c51b",
+            "publicJournal": "f987a0127d5a0723e2fa0ef46076a55d81942ba7ce84392e183bb77a17550095"
+          }
+        ],
+        "8": [
+          {
+            "station": 8,
+            "origin": 0,
+            "legs": 18,
+            "entry": 184,
+            "credit": 91,
+            "ticket": [
+              5,
+              2,
+              34
+            ],
+            "word": 251,
+            "peer": 5,
+            "clockReports": [
+              100,
+              99
+            ],
+            "compactPrefix": "bf72b54869ed7f903df1c9953d24737972da69ec2db6651d2d940eb3a1e04c55",
+            "publicJournal": "98ca5914b7963e5244646ef050aa08eca24df0576e09b7dee2f8f5fe62ca02a8"
+          },
+          {
+            "station": 8,
+            "origin": 0,
+            "legs": 40,
+            "entry": 191,
+            "credit": 94,
+            "ticket": [
+              5,
+              2,
+              35
+            ],
+            "word": 251,
+            "peer": 5,
+            "clockReports": [
+              103,
+              102
+            ],
+            "compactPrefix": "501bcc2356eeb8ae2a6baeb18fa3b5d8c07156722f181f29082874ea624eab0c",
+            "publicJournal": "89b260262abb2223199cfab3a9924700a7df3c031cb617bb495c0409881ce857"
+          },
+          {
+            "station": 8,
+            "origin": 8,
+            "legs": 6,
+            "entry": 187,
+            "credit": 92,
+            "ticket": [
+              25,
+              2,
+              27
+            ],
+            "word": 253,
+            "peer": 25,
+            "clockReports": [
+              100,
+              99
+            ],
+            "compactPrefix": "eb9be12251fea03eeec0fea70edadcc04de137051b3c9cf1676d21d287295132",
+            "publicJournal": "15623786e828b60d8ea5f83fef2f84176d9726c9850ea2d7bad2378ffe1f7392"
+          },
+          {
+            "station": 8,
+            "origin": 8,
+            "legs": 12,
+            "entry": 189,
+            "credit": 93,
+            "ticket": [
+              7,
+              0,
+              32
+            ],
+            "word": 252,
+            "peer": 7,
+            "clockReports": [
+              100,
+              99
+            ],
+            "compactPrefix": "52e73bedb287a3796f24d11f5cc95a1cdf04b44231621793a3b0997b89fb9149",
+            "publicJournal": "9ecfa70ddb04660cc5df9065b08b70c444edddfe805b71b1aaf8b2be628ff291"
+          }
+        ]
+      },
+      "wordsDigest": "00a14fcf8fc5e114a853f1108767e42de72d09921332552847c1b5b01db79a3c",
+      "targetWitness": {
+        "kind": "direct",
+        "ordinaryPause": false,
+        "backwardsRoutes": {
+          "0": [
+            {
+              "ticket": [
+                0,
+                1,
+                35
+              ],
+              "issueEntry": 202,
+              "receiver": 11,
+              "receiptEntry": 200,
+              "credit": 99
+            },
+            {
+              "ticket": [
+                11,
+                2,
+                34
+              ],
+              "issueEntry": 201,
+              "receiver": 0,
+              "receiptEntry": 203,
+              "credit": 100
+            },
+            {
+              "ticket": [
+                0,
+                2,
+                35
+              ],
+              "issueEntry": 204,
+              "receiver": 5,
+              "receiptEntry": 196,
+              "credit": 97
+            },
+            {
+              "ticket": [
+                5,
+                1,
+                34
+              ],
+              "issueEntry": 197,
+              "receiver": 16,
+              "receiptEntry": 182,
+              "credit": 90
+            },
+            {
+              "ticket": [
+                16,
+                0,
+                31
+              ],
+              "issueEntry": 183,
+              "receiver": 19,
+              "receiptEntry": 182,
+              "credit": 90
+            },
+            {
+              "ticket": [
+                19,
+                2,
+                31
+              ],
+              "issueEntry": 183,
+              "receiver": 16,
+              "receiptEntry": 184,
+              "credit": 91
+            },
+            {
+              "ticket": [
+                16,
+                1,
+                32
+              ],
+              "issueEntry": 185,
+              "receiver": 27,
+              "receiptEntry": 154,
+              "credit": 76
+            },
+            {
+              "ticket": [
+                27,
+                1,
+                27
+              ],
+              "issueEntry": 155,
+              "receiver": 36,
+              "receiptEntry": 110,
+              "credit": 54
+            },
+            {
+              "ticket": [
+                36,
+                2,
+                19
+              ],
+              "issueEntry": 111,
+              "receiver": 27,
+              "receiptEntry": 156,
+              "credit": 77
+            },
+            {
+              "ticket": [
+                27,
+                2,
+                27
+              ],
+              "issueEntry": 157,
+              "receiver": 24,
+              "receiptEntry": 152,
+              "credit": 75
+            },
+            {
+              "ticket": [
+                24,
+                2,
+                26
+              ],
+              "issueEntry": 153,
+              "receiver": 9,
+              "receiptEntry": 178,
+              "credit": 88
+            },
+            {
+              "ticket": [
+                9,
+                0,
+                31
+              ],
+              "issueEntry": 179,
+              "receiver": 4,
+              "receiptEntry": 194,
+              "credit": 96
+            },
+            {
+              "ticket": [
+                4,
+                2,
+                33
+              ],
+              "issueEntry": 195,
+              "receiver": 9,
+              "receiptEntry": 180,
+              "credit": 89
+            },
+            {
+              "ticket": [
+                9,
+                1,
+                31
+              ],
+              "issueEntry": 181,
+              "receiver": 24,
+              "receiptEntry": 154,
+              "credit": 76
+            },
+            {
+              "ticket": [
+                24,
+                0,
+                27
+              ],
+              "issueEntry": 155,
+              "receiver": 27,
+              "receiptEntry": 158,
+              "credit": 78
+            },
+            {
+              "ticket": [
+                27,
+                0,
+                27
+              ],
+              "issueEntry": 159,
+              "receiver": 16,
+              "receiptEntry": 186,
+              "credit": 92
+            },
+            {
+              "ticket": [
+                16,
+                2,
+                32
+              ],
+              "issueEntry": 187,
+              "receiver": 5,
+              "receiptEntry": 198,
+              "credit": 98
+            },
+            {
+              "ticket": [
+                5,
+                2,
+                34
+              ],
+              "issueEntry": 199,
+              "receiver": 8,
+              "receiptEntry": 184,
+              "credit": 91
+            },
+            {
+              "ticket": [
+                8,
+                0,
+                32
+              ],
+              "issueEntry": 185,
+              "receiver": 5,
+              "receiptEntry": 200,
+              "credit": 99
+            },
+            {
+              "ticket": [
+                5,
+                0,
+                34
+              ],
+              "issueEntry": 201,
+              "receiver": 0,
+              "receiptEntry": 205,
+              "credit": 101
+            }
+          ],
+          "8": [
+            {
+              "ticket": [
+                8,
+                1,
+                32
+              ],
+              "issueEntry": 186,
+              "receiver": 25,
+              "receiptEntry": 152,
+              "credit": 75
+            },
+            {
+              "ticket": [
+                25,
+                0,
+                26
+              ],
+              "issueEntry": 153,
+              "receiver": 26,
+              "receiptEntry": 150,
+              "credit": 74
+            },
+            {
+              "ticket": [
+                26,
+                2,
+                26
+              ],
+              "issueEntry": 151,
+              "receiver": 25,
+              "receiptEntry": 154,
+              "credit": 76
+            },
+            {
+              "ticket": [
+                25,
+                1,
+                27
+              ],
+              "issueEntry": 155,
+              "receiver": 32,
+              "receiptEntry": 110,
+              "credit": 54
+            },
+            {
+              "ticket": [
+                32,
+                0,
+                19
+              ],
+              "issueEntry": 111,
+              "receiver": 25,
+              "receiptEntry": 156,
+              "credit": 77
+            },
+            {
+              "ticket": [
+                25,
+                2,
+                27
+              ],
+              "issueEntry": 157,
+              "receiver": 8,
+              "receiptEntry": 187,
+              "credit": 92
+            },
+            {
+              "ticket": [
+                8,
+                2,
+                32
+              ],
+              "issueEntry": 188,
+              "receiver": 7,
+              "receiptEntry": 182,
+              "credit": 90
+            },
+            {
+              "ticket": [
+                7,
+                2,
+                31
+              ],
+              "issueEntry": 183,
+              "receiver": 2,
+              "receiptEntry": 192,
+              "credit": 95
+            },
+            {
+              "ticket": [
+                2,
+                2,
+                33
+              ],
+              "issueEntry": 193,
+              "receiver": 1,
+              "receiptEntry": 198,
+              "credit": 98
+            },
+            {
+              "ticket": [
+                1,
+                0,
+                34
+              ],
+              "issueEntry": 199,
+              "receiver": 2,
+              "receiptEntry": 194,
+              "credit": 96
+            },
+            {
+              "ticket": [
+                2,
+                0,
+                33
+              ],
+              "issueEntry": 195,
+              "receiver": 7,
+              "receiptEntry": 184,
+              "credit": 91
+            },
+            {
+              "ticket": [
+                7,
+                0,
+                32
+              ],
+              "issueEntry": 185,
+              "receiver": 8,
+              "receiptEntry": 189,
+              "credit": 93
+            }
+          ]
+        },
+        "cut": {
+          "0": {
+            "credit": 99,
+            "debit": 102,
+            "sent": [
+              34,
+              34,
+              34
+            ],
+            "near": [
+              3,
+              11,
+              5
+            ],
+            "priority": [
+              3,
+              5,
+              11
+            ],
+            "words": "f9fdfafc"
+          },
+          "1": {
+            "credit": 97,
+            "debit": 100,
+            "sent": [
+              33,
+              33,
+              34
+            ],
+            "near": [
+              2,
+              10,
+              4
+            ],
+            "priority": [
+              2,
+              4,
+              10
+            ],
+            "words": "fbf8"
+          },
+          "2": {
+            "credit": 94,
+            "debit": 97,
+            "sent": [
+              32,
+              33,
+              32
+            ],
+            "near": [
+              7,
+              13,
+              1
+            ],
+            "priority": [
+              1,
+              7,
+              13
+            ],
+            "words": "fcfafbf8"
+          },
+          "4": {
+            "credit": 95,
+            "debit": 98,
+            "sent": [
+              33,
+              33,
+              32
+            ],
+            "near": [
+              1,
+              17,
+              9
+            ],
+            "priority": [
+              1,
+              9,
+              17
+            ],
+            "words": "fcfa"
+          },
+          "5": {
+            "credit": 96,
+            "debit": 99,
+            "sent": [
+              33,
+              33,
+              33
+            ],
+            "near": [
+              0,
+              16,
+              8
+            ],
+            "priority": [
+              0,
+              8,
+              16
+            ],
+            "words": "fbf9fdfafcf8"
+          },
+          "7": {
+            "credit": 89,
+            "debit": 92,
+            "sent": [
+              31,
+              31,
+              30
+            ],
+            "near": [
+              8,
+              20,
+              2
+            ],
+            "priority": [
+              2,
+              8,
+              20
+            ],
+            "words": "fcfafbf8"
+          },
+          "8": {
+            "credit": 90,
+            "debit": 93,
+            "sent": [
+              31,
+              31,
+              31
+            ],
+            "near": [
+              5,
+              25,
+              7
+            ],
+            "priority": [
+              5,
+              7,
+              25
+            ],
+            "words": "fbf8f9fdfafc"
+          },
+          "9": {
+            "credit": 87,
+            "debit": 90,
+            "sent": [
+              30,
+              30,
+              30
+            ],
+            "near": [
+              4,
+              24,
+              6
+            ],
+            "priority": [
+              4,
+              6,
+              24
+            ],
+            "words": "fdf8fbf9"
+          },
+          "11": {
+            "credit": 98,
+            "debit": 101,
+            "sent": [
+              34,
+              34,
+              33
+            ],
+            "near": [
+              14,
+              18,
+              0
+            ],
+            "priority": [
+              0,
+              14,
+              18
+            ],
+            "words": "fbfa"
+          },
+          "16": {
+            "credit": 89,
+            "debit": 92,
+            "sent": [
+              30,
+              31,
+              31
+            ],
+            "near": [
+              19,
+              27,
+              5
+            ],
+            "priority": [
+              5,
+              19,
+              27
+            ],
+            "words": "fbf8fcf9fdfa"
+          },
+          "19": {
+            "credit": 89,
+            "debit": 92,
+            "sent": [
+              31,
+              31,
+              30
+            ],
+            "near": [
+              10,
+              30,
+              16
+            ],
+            "priority": [
+              10,
+              16,
+              30
+            ],
+            "words": "fcfa"
+          },
+          "24": {
+            "credit": 74,
+            "debit": 77,
+            "sent": [
+              26,
+              26,
+              25
+            ],
+            "near": [
+              27,
+              33,
+              9
+            ],
+            "priority": [
+              9,
+              27,
+              33
+            ],
+            "words": "fcfafbf8"
+          },
+          "25": {
+            "credit": 74,
+            "debit": 77,
+            "sent": [
+              25,
+              26,
+              26
+            ],
+            "near": [
+              26,
+              32,
+              8
+            ],
+            "priority": [
+              8,
+              26,
+              32
+            ],
+            "words": "fbf8fcf9fdfa"
+          },
+          "26": {
+            "credit": 73,
+            "debit": 76,
+            "sent": [
+              25,
+              26,
+              25
+            ],
+            "near": [
+              17,
+              37,
+              25
+            ],
+            "priority": [
+              17,
+              25,
+              37
+            ],
+            "words": "fcfa"
+          },
+          "27": {
+            "credit": 75,
+            "debit": 78,
+            "sent": [
+              26,
+              26,
+              26
+            ],
+            "near": [
+              16,
+              36,
+              24
+            ],
+            "priority": [
+              16,
+              24,
+              36
+            ],
+            "words": "fbf9fdfafcf8"
+          },
+          "32": {
+            "credit": 53,
+            "debit": 56,
+            "sent": [
+              18,
+              19,
+              19
+            ],
+            "near": [
+              25,
+              40,
+              21
+            ],
+            "priority": [
+              21,
+              25,
+              -1
+            ],
+            "words": "fcf8"
+          },
+          "36": {
+            "credit": 53,
+            "debit": 56,
+            "sent": [
+              19,
+              19,
+              18
+            ],
+            "near": [
+              31,
+              40,
+              27
+            ],
+            "priority": [
+              27,
+              31,
+              -1
+            ],
+            "words": "fbfa"
+          }
+        },
+        "admissions": {
+          "8": 185,
+          "0": 201
+        },
+        "endpointPayments": {
+          "0": [
+            {
+              "entry": 202,
+              "credit": 99,
+              "ticket": [
+                0,
+                1,
+                35
+              ],
+              "direction": "issued",
+              "carried": [
+                99,
+                97
+              ]
+            },
+            {
+              "entry": 203,
+              "credit": 100,
+              "ticket": [
+                11,
+                2,
+                34
+              ],
+              "direction": "received",
+              "carried": [
+                99,
+                99
+              ]
+            },
+            {
+              "entry": 204,
+              "credit": 100,
+              "ticket": [
+                0,
+                2,
+                35
+              ],
+              "direction": "issued",
+              "carried": [
+                100,
+                99
+              ]
+            },
+            {
+              "entry": 205,
+              "credit": 101,
+              "ticket": [
+                5,
+                0,
+                34
+              ],
+              "direction": "received",
+              "carried": [
+                100,
+                99
+              ]
+            }
+          ],
+          "8": [
+            {
+              "entry": 184,
+              "credit": 91,
+              "ticket": [
+                5,
+                2,
+                34
+              ],
+              "direction": "received",
+              "carried": [
+                100,
+                99
+              ]
+            },
+            {
+              "entry": 185,
+              "credit": 91,
+              "ticket": [
+                8,
+                0,
+                32
+              ],
+              "direction": "issued",
+              "carried": [
+                100,
+                99
+              ]
+            },
+            {
+              "entry": 186,
+              "credit": 91,
+              "ticket": [
+                8,
+                1,
+                32
+              ],
+              "direction": "issued",
+              "carried": [
+                100,
+                99
+              ]
+            },
+            {
+              "entry": 187,
+              "credit": 92,
+              "ticket": [
+                25,
+                2,
+                27
+              ],
+              "direction": "received",
+              "carried": [
+                100,
+                99
+              ]
+            },
+            {
+              "entry": 188,
+              "credit": 92,
+              "ticket": [
+                8,
+                2,
+                32
+              ],
+              "direction": "issued",
+              "carried": [
+                100,
+                99
+              ]
+            },
+            {
+              "entry": 189,
+              "credit": 93,
+              "ticket": [
+                7,
+                0,
+                32
+              ],
+              "direction": "received",
+              "carried": [
+                100,
+                99
+              ]
+            }
+          ]
+        },
+        "firstNewEntryAt8": {
+          "owner": [
+            "4",
+            0
+          ],
+          "version": 184,
+          "previous": 183,
+          "kind": "credit",
+          "peer": [
+            "2",
+            1
+          ],
+          "gateway": 0,
+          "clock": {
+            "credit": 91,
+            "laps": 30,
+            "sector": 1
+          },
+          "packetLabels": 31,
+          "contact": [
+            [
+              "2",
+              1
+            ],
+            2,
+            34
+          ]
+        }
+      },
+      "first": 0,
+      "delayedVisit": 1
+    },
+    {
+      "trigger": {
+        "site": 0,
+        "entry": 203,
+        "credit": 100,
+        "nextPeer": 11,
+        "side": 1,
+        "ordinal": 35
+      },
+      "outcome": {
+        "direct": [],
+        "exchange": []
+      },
+      "compatibleReceiptEntries": {
+        "direct": [],
+        "exchange": []
+      },
+      "identifiedWorkingLegs": {
+        "0": 0,
+        "8": 31
+      },
+      "ends": {
+        "0": "another receipt before forwarding",
+        "8": "receipt into occupied holding"
+      },
+      "identifiedEndpointReceipts": {
+        "0": [
+          {
+            "station": 0,
+            "origin": 8,
+            "legs": 30,
+            "entry": 202,
+            "credit": 100,
+            "ticket": [
+              5,
+              0,
+              34
+            ],
+            "word": 252,
+            "peer": 5,
+            "clockReports": [
+              99,
+              98
+            ],
+            "compactPrefix": "d3bb0e49417ae6a5c06083a79252b43b74443b66f19f7598e29bd75ae3c4809d",
+            "publicJournal": "3af8ca379f999ca1d50ab651623e221e9f2c8baba78d0a2c443462afa4e20775"
+          }
+        ],
+        "8": [
+          {
+            "station": 8,
+            "origin": 8,
+            "legs": 16,
+            "entry": 185,
+            "credit": 91,
+            "ticket": [
+              5,
+              2,
+              34
+            ],
+            "word": 251,
+            "peer": 5,
+            "clockReports": [
+              99,
+              98
+            ],
+            "compactPrefix": "4ea01556a251a80bf04621767635c08dd18d4727453eac78f82fc508c74a23af",
+            "publicJournal": "1952d6ab54398a242b732efff7ea153280544ff8bb81f5370484db59543d1278"
+          },
+          {
+            "station": 8,
+            "origin": 8,
+            "legs": 22,
+            "entry": 187,
+            "credit": 92,
+            "ticket": [
+              25,
+              2,
+              27
+            ],
+            "word": 253,
+            "peer": 25,
+            "clockReports": [
+              99,
+              98
+            ],
+            "compactPrefix": "5d47385d5f2d3f1ebe1fe8474875c00f1c2df22b7ba6f1fff7ab5ee4a043f4fb",
+            "publicJournal": "dc0a0a21e037ccedbb50031e41f8a75a218600cb7335002f860c45fb8359bb97"
+          },
+          {
+            "station": 8,
+            "origin": 8,
+            "legs": 28,
+            "entry": 189,
+            "credit": 93,
+            "ticket": [
+              7,
+              0,
+              32
+            ],
+            "word": 252,
+            "peer": 7,
+            "clockReports": [
+              99,
+              98
+            ],
+            "compactPrefix": "e2a923c328ccdac45a8557db9fc4d918225438dedb76c1caa0c73919e05b5a6f",
+            "publicJournal": "4ee55664efcefcadaf44b52a46d7b5c0f6f4009cc503918f16e73c5aa9ec23ff"
+          }
+        ]
+      },
+      "wordsDigest": "a42b15dbf74125c5cabb653c33f52997e69252643cf59926beaadf668685e0fd",
+      "targetWitness": null,
+      "first": 8,
+      "delayedVisit": 1
+    },
+    {
+      "trigger": {
+        "site": 0,
+        "entry": 205,
+        "credit": 101,
+        "nextPeer": 5,
+        "side": 2,
+        "ordinal": 35
+      },
+      "outcome": {
+        "direct": [],
+        "exchange": []
+      },
+      "compatibleReceiptEntries": {
+        "direct": [],
+        "exchange": []
+      },
+      "identifiedWorkingLegs": {
+        "0": 22,
+        "8": 72
+      },
+      "ends": {
+        "0": "collection",
+        "8": "collection"
+      },
+      "identifiedEndpointReceipts": {
+        "0": [
+          {
+            "station": 0,
+            "origin": 0,
+            "legs": 2,
+            "entry": 207,
+            "credit": 102,
+            "ticket": [
+              3,
+              2,
+              34
+            ],
+            "word": 251,
+            "peer": 3,
+            "clockReports": [
+              101,
+              99
+            ],
+            "compactPrefix": "f671354f86b1e5ba79fefe1be7a5450ac9eee932ba829d04094de6097dbebb1c",
+            "publicJournal": "3845bc1e727199e10b2e78a6d1b3b0d2c6ba53701411aaafc6208d6c9c7d9ecc"
+          },
+          {
+            "station": 0,
+            "origin": 0,
+            "legs": 16,
+            "entry": 209,
+            "credit": 103,
+            "ticket": [
+              11,
+              2,
+              35
+            ],
+            "word": 253,
+            "peer": 11,
+            "clockReports": [
+              102,
+              102
+            ],
+            "compactPrefix": "a721042c69518bcef32a58ea82fedf30f31880a5bb540537ad29dd4fd7c09538",
+            "publicJournal": "8e814d24ad77872435d2d3e614fe389436b63087f9a7d443b53f572f38e255fc"
+          },
+          {
+            "station": 0,
+            "origin": 8,
+            "legs": 30,
+            "entry": 202,
+            "credit": 100,
+            "ticket": [
+              5,
+              0,
+              34
+            ],
+            "word": 252,
+            "peer": 5,
+            "clockReports": [
+              99,
+              98
+            ],
+            "compactPrefix": "d3bb0e49417ae6a5c06083a79252b43b74443b66f19f7598e29bd75ae3c4809d",
+            "publicJournal": "3af8ca379f999ca1d50ab651623e221e9f2c8baba78d0a2c443462afa4e20775"
+          },
+          {
+            "station": 0,
+            "origin": 8,
+            "legs": 32,
+            "entry": 204,
+            "credit": 101,
+            "ticket": [
+              11,
+              2,
+              34
+            ],
+            "word": 253,
+            "peer": 11,
+            "clockReports": [
+              100,
+              99
+            ],
+            "compactPrefix": "a19b0c0c3bd88232d713d5b3c2cd95389de112c188919dbc82de77a8eb4719e3",
+            "publicJournal": "44db893e9c7265788e8b9c1bca4c085144ae5dfb3eb0f4e555b2443f1244d2fa"
+          }
+        ],
+        "8": [
+          {
+            "station": 8,
+            "origin": 0,
+            "legs": 18,
+            "entry": 191,
+            "credit": 94,
+            "ticket": [
+              5,
+              2,
+              35
+            ],
+            "word": 251,
+            "peer": 5,
+            "clockReports": [
+              103,
+              102
+            ],
+            "compactPrefix": "89a8388ec3fbf9329ddeb5a6705f504448260705473482f4603a23ee8c36a0e1",
+            "publicJournal": "fd3927e9cc466ea69504701c5f3ba822729b07467aa8a0696325f846cd5a3be9"
+          },
+          {
+            "station": 8,
+            "origin": 8,
+            "legs": 16,
+            "entry": 185,
+            "credit": 91,
+            "ticket": [
+              5,
+              2,
+              34
+            ],
+            "word": 251,
+            "peer": 5,
+            "clockReports": [
+              99,
+              98
+            ],
+            "compactPrefix": "4ea01556a251a80bf04621767635c08dd18d4727453eac78f82fc508c74a23af",
+            "publicJournal": "1952d6ab54398a242b732efff7ea153280544ff8bb81f5370484db59543d1278"
+          },
+          {
+            "station": 8,
+            "origin": 8,
+            "legs": 22,
+            "entry": 187,
+            "credit": 92,
+            "ticket": [
+              25,
+              2,
+              27
+            ],
+            "word": 253,
+            "peer": 25,
+            "clockReports": [
+              99,
+              98
+            ],
+            "compactPrefix": "5d47385d5f2d3f1ebe1fe8474875c00f1c2df22b7ba6f1fff7ab5ee4a043f4fb",
+            "publicJournal": "dc0a0a21e037ccedbb50031e41f8a75a218600cb7335002f860c45fb8359bb97"
+          },
+          {
+            "station": 8,
+            "origin": 8,
+            "legs": 28,
+            "entry": 189,
+            "credit": 93,
+            "ticket": [
+              7,
+              0,
+              32
+            ],
+            "word": 252,
+            "peer": 7,
+            "clockReports": [
+              99,
+              98
+            ],
+            "compactPrefix": "e2a923c328ccdac45a8557db9fc4d918225438dedb76c1caa0c73919e05b5a6f",
+            "publicJournal": "4ee55664efcefcadaf44b52a46d7b5c0f6f4009cc503918f16e73c5aa9ec23ff"
+          }
+        ]
+      },
+      "wordsDigest": "a42b15dbf74125c5cabb653c33f52997e69252643cf59926beaadf668685e0fd",
+      "targetWitness": null,
+      "first": 8,
+      "delayedVisit": 2
+    },
+    {
+      "trigger": {
+        "site": 0,
+        "entry": 207,
+        "credit": 102,
+        "nextPeer": 3,
+        "side": 0,
+        "ordinal": 35
+      },
+      "outcome": {
+        "direct": [],
+        "exchange": []
+      },
+      "compatibleReceiptEntries": {
+        "direct": [],
+        "exchange": []
+      },
+      "identifiedWorkingLegs": {
+        "0": 8,
+        "8": 86
+      },
+      "ends": {
+        "0": "collection",
+        "8": "collection"
+      },
+      "identifiedEndpointReceipts": {
+        "0": [
+          {
+            "station": 0,
+            "origin": 0,
+            "legs": 2,
+            "entry": 209,
+            "credit": 103,
+            "ticket": [
+              11,
+              2,
+              35
+            ],
+            "word": 253,
+            "peer": 11,
+            "clockReports": [
+              102,
+              102
+            ],
+            "compactPrefix": "8994ead80dd9b7386d57f8fceebcb18e94bb57dabc3bf366b1f24fe19f854caf",
+            "publicJournal": "1e073b22a636fe81e8c104695e6d60cdc2ef35186246e1e6bb747b22c776bbee"
+          },
+          {
+            "station": 0,
+            "origin": 8,
+            "legs": 30,
+            "entry": 202,
+            "credit": 100,
+            "ticket": [
+              5,
+              0,
+              34
+            ],
+            "word": 252,
+            "peer": 5,
+            "clockReports": [
+              99,
+              98
+            ],
+            "compactPrefix": "d3bb0e49417ae6a5c06083a79252b43b74443b66f19f7598e29bd75ae3c4809d",
+            "publicJournal": "3af8ca379f999ca1d50ab651623e221e9f2c8baba78d0a2c443462afa4e20775"
+          },
+          {
+            "station": 0,
+            "origin": 8,
+            "legs": 32,
+            "entry": 204,
+            "credit": 101,
+            "ticket": [
+              11,
+              2,
+              34
+            ],
+            "word": 253,
+            "peer": 11,
+            "clockReports": [
+              100,
+              99
+            ],
+            "compactPrefix": "a19b0c0c3bd88232d713d5b3c2cd95389de112c188919dbc82de77a8eb4719e3",
+            "publicJournal": "44db893e9c7265788e8b9c1bca4c085144ae5dfb3eb0f4e555b2443f1244d2fa"
+          },
+          {
+            "station": 0,
+            "origin": 8,
+            "legs": 70,
+            "entry": 206,
+            "credit": 102,
+            "ticket": [
+              3,
+              2,
+              34
+            ],
+            "word": 251,
+            "peer": 3,
+            "clockReports": [
+              101,
+              101
+            ],
+            "compactPrefix": "3b48f30eec0e13320479387c0e790b990270e3200302a9f866b5b6d776f218f2",
+            "publicJournal": "44e58506ffb0aa0da2c3c7a7e5667ddc593275069bcb20864223fd8ab6158c07"
+          }
+        ],
+        "8": [
+          {
+            "station": 8,
+            "origin": 0,
+            "legs": 4,
+            "entry": 191,
+            "credit": 94,
+            "ticket": [
+              5,
+              2,
+              35
+            ],
+            "word": 251,
+            "peer": 5,
+            "clockReports": [
+              103,
+              102
+            ],
+            "compactPrefix": "89a8388ec3fbf9329ddeb5a6705f504448260705473482f4603a23ee8c36a0e1",
+            "publicJournal": "fd3927e9cc466ea69504701c5f3ba822729b07467aa8a0696325f846cd5a3be9"
+          },
+          {
+            "station": 8,
+            "origin": 8,
+            "legs": 16,
+            "entry": 185,
+            "credit": 91,
+            "ticket": [
+              5,
+              2,
+              34
+            ],
+            "word": 251,
+            "peer": 5,
+            "clockReports": [
+              99,
+              98
+            ],
+            "compactPrefix": "4ea01556a251a80bf04621767635c08dd18d4727453eac78f82fc508c74a23af",
+            "publicJournal": "1952d6ab54398a242b732efff7ea153280544ff8bb81f5370484db59543d1278"
+          },
+          {
+            "station": 8,
+            "origin": 8,
+            "legs": 22,
+            "entry": 187,
+            "credit": 92,
+            "ticket": [
+              25,
+              2,
+              27
+            ],
+            "word": 253,
+            "peer": 25,
+            "clockReports": [
+              99,
+              98
+            ],
+            "compactPrefix": "5d47385d5f2d3f1ebe1fe8474875c00f1c2df22b7ba6f1fff7ab5ee4a043f4fb",
+            "publicJournal": "dc0a0a21e037ccedbb50031e41f8a75a218600cb7335002f860c45fb8359bb97"
+          },
+          {
+            "station": 8,
+            "origin": 8,
+            "legs": 28,
+            "entry": 189,
+            "credit": 93,
+            "ticket": [
+              7,
+              0,
+              32
+            ],
+            "word": 252,
+            "peer": 7,
+            "clockReports": [
+              99,
+              98
+            ],
+            "compactPrefix": "e2a923c328ccdac45a8557db9fc4d918225438dedb76c1caa0c73919e05b5a6f",
+            "publicJournal": "4ee55664efcefcadaf44b52a46d7b5c0f6f4009cc503918f16e73c5aa9ec23ff"
+          }
+        ]
+      },
+      "wordsDigest": "94891d065c85639f347d4cc0dcc10555356389f585eca6e61297f1c507071d17",
+      "targetWitness": null,
+      "first": 8,
+      "delayedVisit": 3
+    }
+  ]
+}

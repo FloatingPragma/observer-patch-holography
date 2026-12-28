@@ -1,0 +1,794 @@
+{
+  "scope": "Least joint causal past through entries 205 at 0 and 189 at 8. Two grants, one at each source. Compare each station at the same local entries, beginning with the identical settled opening.",
+  "receivingClockOwners": [
+    0,
+    11
+  ],
+  "entries": 64,
+  "activeStations": 38,
+  "stationsWithNewEntries": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    16,
+    19,
+    24,
+    25,
+    26,
+    27,
+    32,
+    36
+  ],
+  "firstDifferences": {
+    "compact": {
+      "5": {
+        "exchanged": {
+          "entry": 196,
+          "credit": 97,
+          "word": 252,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 196,
+          "credit": 97,
+          "word": 251,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      },
+      "8": {
+        "exchanged": {
+          "entry": 184,
+          "credit": 90,
+          "word": 248,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 184,
+          "credit": 91,
+          "word": 251,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      }
+    },
+    "carriedClock": {
+      "4": {
+        "exchanged": {
+          "entry": 194,
+          "credit": 96,
+          "word": 252,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 194,
+          "credit": 96,
+          "word": 252,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      },
+      "5": {
+        "exchanged": {
+          "entry": 196,
+          "credit": 97,
+          "word": 252,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 196,
+          "credit": 97,
+          "word": 251,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      },
+      "8": {
+        "exchanged": {
+          "entry": 184,
+          "credit": 90,
+          "word": 248,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 184,
+          "credit": 91,
+          "word": 251,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      },
+      "9": {
+        "exchanged": {
+          "entry": 178,
+          "credit": 88,
+          "word": 253,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 178,
+          "credit": 88,
+          "word": 253,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      },
+      "16": {
+        "exchanged": {
+          "entry": 182,
+          "credit": 90,
+          "word": 251,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 182,
+          "credit": 90,
+          "word": 251,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      },
+      "19": {
+        "exchanged": {
+          "entry": 182,
+          "credit": 90,
+          "word": 252,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 182,
+          "credit": 90,
+          "word": 252,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      },
+      "24": {
+        "exchanged": {
+          "entry": 152,
+          "credit": 75,
+          "word": 252,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 152,
+          "credit": 75,
+          "word": 252,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      },
+      "27": {
+        "exchanged": {
+          "entry": 154,
+          "credit": 76,
+          "word": 251,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 154,
+          "credit": 76,
+          "word": 251,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      },
+      "36": {
+        "exchanged": {
+          "entry": 110,
+          "credit": 54,
+          "word": 251,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 110,
+          "credit": 54,
+          "word": 251,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      }
+    },
+    "retainedClock": {
+      "4": {
+        "exchanged": {
+          "entry": 194,
+          "credit": 96,
+          "word": 252,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 194,
+          "credit": 96,
+          "word": 252,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      },
+      "5": {
+        "exchanged": {
+          "entry": 196,
+          "credit": 97,
+          "word": 252,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 196,
+          "credit": 97,
+          "word": 251,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      },
+      "8": {
+        "exchanged": {
+          "entry": 184,
+          "credit": 90,
+          "word": 248,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 184,
+          "credit": 91,
+          "word": 251,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      },
+      "9": {
+        "exchanged": {
+          "entry": 178,
+          "credit": 88,
+          "word": 253,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 178,
+          "credit": 88,
+          "word": 253,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      },
+      "16": {
+        "exchanged": {
+          "entry": 182,
+          "credit": 90,
+          "word": 251,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 182,
+          "credit": 90,
+          "word": 251,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      },
+      "19": {
+        "exchanged": {
+          "entry": 182,
+          "credit": 90,
+          "word": 252,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 182,
+          "credit": 90,
+          "word": 252,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      },
+      "24": {
+        "exchanged": {
+          "entry": 152,
+          "credit": 75,
+          "word": 252,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 152,
+          "credit": 75,
+          "word": 252,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      },
+      "27": {
+        "exchanged": {
+          "entry": 154,
+          "credit": 76,
+          "word": 251,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 154,
+          "credit": 76,
+          "word": 251,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      },
+      "36": {
+        "exchanged": {
+          "entry": 110,
+          "credit": 54,
+          "word": 251,
+          "carried": [
+            99,
+            98
+          ],
+          "retained": [
+            99,
+            98
+          ]
+        },
+        "direct": {
+          "entry": 110,
+          "credit": 54,
+          "word": 251,
+          "carried": [
+            100,
+            99
+          ],
+          "retained": [
+            100,
+            99
+          ]
+        }
+      }
+    }
+  },
+  "distinctClockAtJointCut": {
+    "4": {
+      "exchanged": {
+        "entry": 195,
+        "credit": 96,
+        "word": 250,
+        "carried": [
+          99,
+          98
+        ],
+        "retained": [
+          99,
+          98
+        ]
+      },
+      "direct": {
+        "entry": 195,
+        "credit": 96,
+        "word": 250,
+        "carried": [
+          100,
+          99
+        ],
+        "retained": [
+          100,
+          99
+        ]
+      }
+    },
+    "9": {
+      "exchanged": {
+        "entry": 181,
+        "credit": 89,
+        "word": 249,
+        "carried": [
+          99,
+          98
+        ],
+        "retained": [
+          99,
+          98
+        ]
+      },
+      "direct": {
+        "entry": 181,
+        "credit": 89,
+        "word": 249,
+        "carried": [
+          100,
+          99
+        ],
+        "retained": [
+          100,
+          99
+        ]
+      }
+    },
+    "16": {
+      "exchanged": {
+        "entry": 187,
+        "credit": 92,
+        "word": 250,
+        "carried": [
+          99,
+          98
+        ],
+        "retained": [
+          99,
+          98
+        ]
+      },
+      "direct": {
+        "entry": 187,
+        "credit": 92,
+        "word": 250,
+        "carried": [
+          100,
+          99
+        ],
+        "retained": [
+          100,
+          99
+        ]
+      }
+    },
+    "19": {
+      "exchanged": {
+        "entry": 183,
+        "credit": 90,
+        "word": 250,
+        "carried": [
+          99,
+          98
+        ],
+        "retained": [
+          99,
+          98
+        ]
+      },
+      "direct": {
+        "entry": 183,
+        "credit": 90,
+        "word": 250,
+        "carried": [
+          100,
+          99
+        ],
+        "retained": [
+          100,
+          99
+        ]
+      }
+    },
+    "24": {
+      "exchanged": {
+        "entry": 155,
+        "credit": 76,
+        "word": 248,
+        "carried": [
+          99,
+          98
+        ],
+        "retained": [
+          99,
+          98
+        ]
+      },
+      "direct": {
+        "entry": 155,
+        "credit": 76,
+        "word": 248,
+        "carried": [
+          100,
+          99
+        ],
+        "retained": [
+          100,
+          99
+        ]
+      }
+    },
+    "27": {
+      "exchanged": {
+        "entry": 159,
+        "credit": 78,
+        "word": 248,
+        "carried": [
+          99,
+          98
+        ],
+        "retained": [
+          99,
+          98
+        ]
+      },
+      "direct": {
+        "entry": 159,
+        "credit": 78,
+        "word": 248,
+        "carried": [
+          100,
+          99
+        ],
+        "retained": [
+          100,
+          99
+        ]
+      }
+    },
+    "36": {
+      "exchanged": {
+        "entry": 111,
+        "credit": 54,
+        "word": 250,
+        "carried": [
+          99,
+          98
+        ],
+        "retained": [
+          99,
+          98
+        ]
+      },
+      "direct": {
+        "entry": 111,
+        "credit": 54,
+        "word": 250,
+        "carried": [
+          100,
+          99
+        ],
+        "retained": [
+          100,
+          99
+        ]
+      }
+    }
+  }
+}

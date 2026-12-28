@@ -17,6 +17,7 @@ import geometry  # noqa: E402
 from diamond import all_clock_edges  # noqa: E402
 from interlaced import constraints, equality_slack, indirect_cycle  # noqa: E402
 from cards import replay  # noqa: E402
+from flat import run as flat_witness  # noqa: E402
 
 
 def load_archive(name):
@@ -270,7 +271,13 @@ if __name__ == "__main__":
         )
     else:
         assert json.loads(path.read_bytes()) == value
-    cards = replay(value)
+    flat = flat_witness()
+    fit_file = HERE / "flat.json"
+    if args.record:
+        fit_file.write_text(json.dumps(flat, indent=2) + "\n")
+    else:
+        assert flat == json.loads(fit_file.read_text())
+    cards = replay(value, flat)
     card_path = HERE / "replay.json"
     if args.record:
         card_path.write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n")
