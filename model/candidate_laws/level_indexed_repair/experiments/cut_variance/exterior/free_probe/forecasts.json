@@ -1,0 +1,777 @@
+{
+  "1500": {
+    "addition": {
+      "beforeContactByDepth": {
+        "1": 12,
+        "2": 152,
+        "3": 14,
+        "4": 44,
+        "5": 45,
+        "6": 3,
+        "7": 5,
+        "8": 2,
+        "9": 9,
+        "10": 3,
+        "11": 1,
+        "12": 1,
+        "13": 3,
+        "14": 2,
+        "15": 2,
+        "16": 11,
+        "17": 4,
+        "18": 47,
+        "19": 41,
+        "20": 3,
+        "21": 2,
+        "22": 1,
+        "23": 49,
+        "24": 8,
+        "25": 3,
+        "26": 6,
+        "27": 4,
+        "28": 9,
+        "29": 2,
+        "30": 4,
+        "31": 5,
+        "32": 2,
+        "33": 2,
+        "34": 1,
+        "35": 6,
+        "36": 210,
+        "37": 9,
+        "38": 5,
+        "39": 36,
+        "40": 55,
+        "41": 8,
+        "42": 11,
+        "43": 13,
+        "44": 2,
+        "45": 1,
+        "46": 24,
+        "47": 3,
+        "48": 4
+      },
+      "changedHands": [
+        0,
+        3,
+        8,
+        9,
+        10,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        23,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        38,
+        39,
+        41,
+        43,
+        47,
+        53,
+        55,
+        64,
+        66,
+        78,
+        80,
+        95,
+        99,
+        109,
+        126,
+        128,
+        132,
+        165,
+        167,
+        173,
+        204,
+        208,
+        210,
+        257,
+        259,
+        310,
+        312,
+        369,
+        371,
+        432,
+        501,
+        570,
+        574,
+        649,
+        653,
+        732,
+        752,
+        821,
+        825,
+        827,
+        839,
+        843,
+        914,
+        918,
+        920,
+        932,
+        1013,
+        1019,
+        1025,
+        1037,
+        1116,
+        1120,
+        1124,
+        1128,
+        1136,
+        1233,
+        1235,
+        1346,
+        1360,
+        1465,
+        1588,
+        1604,
+        1719,
+        1735,
+        1850,
+        1852,
+        1989,
+        1991,
+        2001,
+        2132,
+        2283,
+        2291,
+        2295,
+        2434,
+        2436,
+        2593,
+        2595,
+        2597,
+        2756,
+        2758,
+        2925,
+        2929,
+        3098,
+        3102,
+        3279,
+        3460,
+        3462,
+        3649,
+        3653,
+        3846,
+        3848,
+        4045,
+        4049,
+        4248,
+        4256,
+        4264,
+        4459,
+        4475,
+        4666,
+        4670,
+        4672,
+        4680,
+        4885,
+        4887,
+        4889,
+        4891,
+        4897,
+        4901,
+        4909,
+        5108,
+        5110,
+        5112,
+        5120,
+        5337,
+        5341,
+        5570,
+        5809,
+        5811,
+        6054,
+        6301,
+        6303
+      ],
+      "counts": {
+        "beforeContact": 889,
+        "beforeContactTwoWorkingPayees": 889,
+        "differingExitDoors": 952,
+        "differingFlights": 1182,
+        "differingLaunchIssues": 140,
+        "identicalFlights": 5244,
+        "launches": 6426,
+        "sameIsolatedExitAsSource": 952
+      },
+      "forecasts": {
+        "2944": {
+          "fork": {
+            "beforeContact": false,
+            "exits": [
+              [
+                6303,
+                2
+              ],
+              [
+                4685,
+                2
+              ]
+            ],
+            "payees": [
+              2,
+              18
+            ],
+            "payer": 9,
+            "payerDepth": 0,
+            "sides": [
+              2,
+              0
+            ],
+            "step": 197
+          },
+          "initialExit": [
+            6303,
+            2
+          ],
+          "launcherDepth": 34
+        },
+        "45": {
+          "fork": {
+            "beforeContact": true,
+            "exits": [
+              [
+                6303,
+                2
+              ],
+              [
+                6373,
+                2
+              ]
+            ],
+            "payees": [
+              13,
+              45
+            ],
+            "payer": 26,
+            "payerDepth": 1,
+            "sides": [
+              2,
+              0
+            ],
+            "step": 1
+          },
+          "initialExit": [
+            6303,
+            2
+          ],
+          "launcherDepth": 2
+        },
+        "6301": {
+          "fork": {
+            "beforeContact": true,
+            "exits": [
+              [
+                6301,
+                0
+              ],
+              [
+                6301,
+                0
+              ]
+            ],
+            "payees": [
+              6052,
+              6068
+            ],
+            "payer": 6301,
+            "payerDepth": 48,
+            "sides": [
+              1,
+              2
+            ],
+            "step": 0
+          },
+          "initialExit": [
+            6301,
+            0
+          ],
+          "launcherDepth": 48
+        },
+        "6390": {
+          "fork": null,
+          "initialExit": [
+            6398,
+            2
+          ],
+          "launcherDepth": 52
+        },
+        "66": {
+          "fork": {
+            "beforeContact": true,
+            "exits": [
+              [
+                6303,
+                2
+              ],
+              [
+                6373,
+                2
+              ]
+            ],
+            "payees": [
+              95,
+              45
+            ],
+            "payer": 66,
+            "payerDepth": 3,
+            "sides": [
+              1,
+              2
+            ],
+            "step": 0
+          },
+          "initialExit": [
+            6303,
+            2
+          ],
+          "launcherDepth": 3
+        }
+      },
+      "isolatedSourceExit": [
+        6303,
+        2
+      ],
+      "selected": {
+        "afterContact": 2944,
+        "beforeContact": 6301,
+        "identical": 6390,
+        "observer45": 45,
+        "observer66": 66
+      }
+    },
+    "relocation": {
+      "beforeContactByDepth": {},
+      "changedHands": [
+        0
+      ],
+      "counts": {
+        "beforeContact": 0,
+        "beforeContactTwoWorkingPayees": 0,
+        "differingExitDoors": 2,
+        "differingFlights": 7,
+        "differingLaunchIssues": 1,
+        "identicalFlights": 6419,
+        "launches": 6426
+      },
+      "forecasts": {
+        "12": {
+          "fork": {
+            "beforeContact": false,
+            "exits": [
+              [
+                335,
+                0
+              ],
+              [
+                335,
+                0
+              ]
+            ],
+            "payees": [
+              5,
+              3
+            ],
+            "payer": 0,
+            "payerDepth": 0,
+            "sides": [
+              1,
+              0
+            ],
+            "step": 2
+          },
+          "initialExit": [
+            335,
+            0
+          ],
+          "launcherDepth": 2
+        },
+        "45": {
+          "fork": null,
+          "initialExit": [
+            6259,
+            0
+          ],
+          "launcherDepth": 2
+        },
+        "6390": {
+          "fork": null,
+          "initialExit": [
+            6398,
+            2
+          ],
+          "launcherDepth": 52
+        },
+        "66": {
+          "fork": null,
+          "initialExit": [
+            6259,
+            0
+          ],
+          "launcherDepth": 3
+        }
+      },
+      "isolatedSourceExit": null,
+      "selected": {
+        "afterContact": 12,
+        "identical": 6390,
+        "observer45": 45,
+        "observer66": 66
+      }
+    }
+  },
+  "1501": {
+    "addition": {
+      "beforeContactByDepth": {
+        "1": 12,
+        "2": 4,
+        "3": 131,
+        "4": 26,
+        "5": 43,
+        "6": 1,
+        "7": 3,
+        "8": 1,
+        "9": 4,
+        "10": 7,
+        "11": 6,
+        "12": 6,
+        "13": 140,
+        "14": 7,
+        "15": 99,
+        "16": 7,
+        "17": 5,
+        "18": 4,
+        "19": 149
+      },
+      "changedHands": [
+        0,
+        7,
+        9,
+        12,
+        18,
+        20,
+        31,
+        35,
+        37,
+        48,
+        52,
+        54,
+        56,
+        73,
+        75,
+        77,
+        79,
+        81,
+        102,
+        108,
+        137,
+        139,
+        176,
+        221,
+        223,
+        229,
+        268,
+        270,
+        272,
+        323,
+        327,
+        329,
+        335,
+        378,
+        382,
+        386,
+        388,
+        390,
+        394,
+        443,
+        447,
+        449,
+        451,
+        453,
+        457,
+        512,
+        518,
+        520,
+        595,
+        597,
+        672,
+        674,
+        676,
+        757,
+        759,
+        761,
+        846,
+        848,
+        850,
+        941,
+        945
+      ],
+      "counts": {
+        "beforeContact": 655,
+        "beforeContactTwoWorkingPayees": 654,
+        "differingExitDoors": 652,
+        "differingFlights": 672,
+        "differingLaunchIssues": 61,
+        "identicalFlights": 5754,
+        "launches": 6426,
+        "sameIsolatedExitAsSource": 652
+      },
+      "forecasts": {
+        "126": {
+          "fork": {
+            "beforeContact": false,
+            "exits": [
+              [
+                229,
+                1
+              ],
+              [
+                1195,
+                2
+              ]
+            ],
+            "payees": [
+              37,
+              39
+            ],
+            "payer": 20,
+            "payerDepth": 1,
+            "sides": [
+              0,
+              1
+            ],
+            "step": 54
+          },
+          "initialExit": [
+            229,
+            1
+          ],
+          "launcherDepth": 5
+        },
+        "3901": {
+          "fork": {
+            "beforeContact": true,
+            "exits": [
+              [
+                229,
+                1
+              ],
+              [
+                6266,
+                0
+              ]
+            ],
+            "payees": [
+              846,
+              1040
+            ],
+            "payer": 941,
+            "payerDepth": 19,
+            "sides": [
+              1,
+              2
+            ],
+            "step": 430
+          },
+          "initialExit": [
+            229,
+            1
+          ],
+          "launcherDepth": 39
+        },
+        "45": {
+          "fork": null,
+          "initialExit": [
+            3548,
+            0
+          ],
+          "launcherDepth": 2
+        },
+        "6390": {
+          "fork": null,
+          "initialExit": [
+            6390,
+            0
+          ],
+          "launcherDepth": 52
+        },
+        "66": {
+          "fork": {
+            "beforeContact": false,
+            "exits": [
+              [
+                229,
+                1
+              ],
+              [
+                1195,
+                2
+              ]
+            ],
+            "payees": [
+              37,
+              39
+            ],
+            "payer": 20,
+            "payerDepth": 1,
+            "sides": [
+              0,
+              1
+            ],
+            "step": 24
+          },
+          "initialExit": [
+            229,
+            1
+          ],
+          "launcherDepth": 3
+        }
+      },
+      "isolatedSourceExit": [
+        229,
+        1
+      ],
+      "selected": {
+        "afterContact": 126,
+        "beforeContact": 3901,
+        "identical": 6390,
+        "observer45": 45,
+        "observer66": 66
+      }
+    },
+    "relocation": {
+      "beforeContactByDepth": {},
+      "changedHands": [
+        0
+      ],
+      "counts": {
+        "beforeContact": 0,
+        "beforeContactTwoWorkingPayees": 0,
+        "differingExitDoors": 0,
+        "differingFlights": 566,
+        "differingLaunchIssues": 1,
+        "identicalFlights": 5860,
+        "launches": 6426
+      },
+      "forecasts": {
+        "2560": {
+          "fork": {
+            "beforeContact": false,
+            "exits": [
+              [
+                6252,
+                0
+              ],
+              [
+                6252,
+                0
+              ]
+            ],
+            "payees": [
+              5,
+              3
+            ],
+            "payer": 0,
+            "payerDepth": 0,
+            "sides": [
+              1,
+              0
+            ],
+            "step": 310
+          },
+          "initialExit": [
+            6252,
+            0
+          ],
+          "launcherDepth": 31
+        },
+        "45": {
+          "fork": {
+            "beforeContact": false,
+            "exits": [
+              [
+                6252,
+                0
+              ],
+              [
+                6252,
+                0
+              ]
+            ],
+            "payees": [
+              5,
+              3
+            ],
+            "payer": 0,
+            "payerDepth": 0,
+            "sides": [
+              1,
+              0
+            ],
+            "step": 25
+          },
+          "initialExit": [
+            6252,
+            0
+          ],
+          "launcherDepth": 2
+        },
+        "6390": {
+          "fork": null,
+          "initialExit": [
+            6390,
+            0
+          ],
+          "launcherDepth": 52
+        },
+        "66": {
+          "fork": {
+            "beforeContact": false,
+            "exits": [
+              [
+                6252,
+                0
+              ],
+              [
+                6252,
+                0
+              ]
+            ],
+            "payees": [
+              5,
+              3
+            ],
+            "payer": 0,
+            "payerDepth": 0,
+            "sides": [
+              1,
+              0
+            ],
+            "step": 32
+          },
+          "initialExit": [
+            6252,
+            0
+          ],
+          "launcherDepth": 3
+        }
+      },
+      "isolatedSourceExit": null,
+      "selected": {
+        "afterContact": 2560,
+        "identical": 6390,
+        "observer45": 45,
+        "observer66": 66
+      }
+    }
+  }
+}
