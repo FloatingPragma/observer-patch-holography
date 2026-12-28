@@ -123,6 +123,12 @@ export async function setup(root, sharing = null) {
   function write(h, heard, rng, chart, hand, flip, fixed, votes, history) {
     const { contacts, back } = chart;
     const start = 3*h;
+    if (sharing?.compareWord) {
+      // A word service sees the same preceding local pages as the ordinary turn.
+      const send = (i, q, x, y) => service(contacts[start+i], q, x*y, y);
+      return Object.freeze(sharing.compareWord(rng, history.at(-1)?.[0], heard,
+        back.slice(start, start+3), send, history.length, history.at(-1)?.[1]));
+    }
     if (!heard.length) {
       const word = [0];
       for (let i = 0; i < 3; i++) {

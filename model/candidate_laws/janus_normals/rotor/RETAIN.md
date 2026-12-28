@@ -38,7 +38,7 @@ Write $Q,w$ for the last question and verdict. Before the last comparison the ra
 There are three different statements here.
 
 * The turn preserves the full conditional reference **before readout**. It moves every oblique direction.
-* Recording the new signed direction $wQ$ changes the average to $u/9$, since $\mathbb E[QQ^\mathsf T]=I/3$. Repeating a turn followed by this fresh read contracts a mean by a factor three per read. No nonzero mean can persist under this repeated channel without another operation.
+* Recording the new signed direction $wQ$ changes the average to $u/9$, since $\mathbb E[QQ^\mathsf T]=I/3$. Repeating a turn followed by this fresh read contracts a mean by a factor three per read. No nonzero mean can persist under this repeated channel without another operation. The [bound on feedback](FEEDBACK.md) asks what an adaptive question would cost.
 * Waiting between messages can leave every record unchanged. Counting this turn does not measure the duration of a wait, establish proper time or identify a particle.
 
 ## 2b · Inferring the source without the contact map

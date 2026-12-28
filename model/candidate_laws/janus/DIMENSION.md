@@ -67,6 +67,14 @@ Keep **every** home at $m-l,m,m+l$ with the table's original $l$. The same unit 
 
 Neither construction asserts a fit to the intervening layers. The [chamber construction](CAUSAL.md#a-curved-31-realization) already permits curved surfaces for the full order. A three-coordinate description of the deliveries is compatible with a two-dimensional spatial metric. Interpreting it as physical depth still requires independent ranges, clock comparisons and tests of which signals can propagate.
 
+## Can arbitrary motion preserve the full order in a flat frame?
+
+A [test using only the neighbour deliveries](fields/transit/SIMULTANEOUS.md)
+allows arbitrary positions at each collection, in any spatial dimension.
+If collection numbers correspond to common times in a Minkowski frame,
+at least fourteen forward comparisons outside the recorded reach become
+possible on 80 homes. The records alone do not require common times.
+
 ## Can the same directions give a radius at every collection?
 
 **The simple radial interpretation fails on the 80-home chart.** Let each home retain its assigned unit direction $u_h$. Allow an arbitrary time $t_j$ and positive radius $R_j$ for each collection label $j$, common to the homes. Place each event at $(t_j,R_j u_h)$ in Minkowski space. Expansion, contraction and changes of rate are all allowed. The positive same-home links give future causal radial increments.

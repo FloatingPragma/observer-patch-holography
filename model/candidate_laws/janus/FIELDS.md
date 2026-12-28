@@ -105,6 +105,15 @@ sections give positive sectional curvature in their tangent planes.
 The construction allows moving observers. It supplies a metric from the
 order and assigns no duration in seconds to a tick.
 
+## What if listeners conceal the time stamps?
+
+In the [two-route experiment](fields/transit/README.md), each listener
+publishes two sums per addition in scrambled order. Across calibration
+openings the sums reveal the ordered contacts. From the sent signs the
+reader predicts every sum on 32 reserved openings per screen, including
+the arrivals at homes 78 and 79 on 80 homes. The [clock test](fields/transit/CLOCK.md)
+shows how waiting for the last neighbour can hide unequal intervals.
+
 ## Arrival field
 
 The [two-sign detector](PAIR.md) keeps each sign in its requested port
