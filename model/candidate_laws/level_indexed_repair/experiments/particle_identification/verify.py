@@ -9,6 +9,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 READERS = (
     "charge/read.py",
+    "charge/vacancy_motion/read.py",
     "charge/electric_parity.py",
     "joint/scale.py",
     "joint/weak_weights/central.py",
@@ -107,6 +108,7 @@ READERS = (
 )
 ACQUISITIONS = (
     "charge/ternary.py",
+    "charge/vacancy_motion/acquire.py",
     "joint/junction/acquisition.py",
     "joint/junction/probe/acquisition.py",
     "joint/rest_transfer/acquire.py",
