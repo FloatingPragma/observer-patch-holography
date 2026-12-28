@@ -12,6 +12,7 @@ READERS = (
     ("gateways/continuation/check.py",),
     ("gateways/continuation/page/read.py",),
     ("gateways/time_bins/check.py",),
+    ("phase_pairs/check.py",),
     ("gateways/frames.py",),
     ("gateways/return_test/check.py",),
     ("gateways/isolated_receiver/read.py",),
