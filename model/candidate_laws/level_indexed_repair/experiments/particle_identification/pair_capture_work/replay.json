@@ -1,0 +1,67 @@
+{
+  "id": "two-catcher-work",
+  "title": "Where did the apparent binding work go?",
+  "rows": [
+    "OW-16",
+    "OW-22",
+    "OW-31"
+  ],
+  "preparation": "On the complete Level 2 sphere use the standard seed 1477, leave two catchers vacant and release one grant at 416, 387, both or neither. At clearance each catcher must pay all three neighbours on its next issue visit.",
+  "scope": "The witnessed interaction in retained work changes sign between placements. Observer 273 accounts for it as collected work. Physical binding and calibrated separation remain open.",
+  "frames": [
+    {
+      "label": "Put the second catcher at 83",
+      "substrate": "The two vacancies are four working contacts apart. Both single releases stop at 83. On joint release only one unit stays, and 273 pays the other to the collector.",
+      "observer": "Six neighbours witness the same complete-turn job. The blank costs eight grants; either single costs seven, and the pair costs seven.",
+      "clock": "The catchers pay three doors at their first issuing visit. All six receipts are recorded before any return payment.",
+      "reading": "The pair saves one grant, although the two independent single savings sum to two.",
+      "values": [
+        {
+          "label": "Joint work saving",
+          "value": "1 grant"
+        },
+        {
+          "label": "Beyond summed singles",
+          "value": "−1 grant"
+        }
+      ],
+      "evidence": "books.json.gz"
+    },
+    {
+      "label": "Move the second catcher to 417",
+      "substrate": "The vacancies are six working contacts apart. Each isolated release escapes through 273. On joint release one unit stays at 389 and one escapes.",
+      "observer": "The source sites keep their original distances to the moved catcher. Either single now costs eight grants and the pair still costs seven.",
+      "clock": "Observer 273 receives from 416 and sends its first issue into the collector on each escaping arm.",
+      "reading": "The contrast reverses although the pair still supplies exactly one unit of useful work.",
+      "values": [
+        {
+          "label": "Joint work saving",
+          "value": "1 grant"
+        },
+        {
+          "label": "Beyond summed singles",
+          "value": "+1 grant"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Release at different times",
+      "substrate": "Repeat on the same bank after the first unit has already stopped, or admit the second at an intermediate contact. Repeat on seven additional fixed seeds.",
+      "observer": "Full-turn bills and collected totals agree for every admission order at fixed doors. Observer 385 can distinguish the source order from its first receipt.",
+      "clock": "The first flight’s own tickets specify the second admission. The complete-work theorem establishes the final bills for every clearing schedule with the same grants.",
+      "reading": "Subtract the measured loss contrast. The excess vanishes in both placements. This detector alone therefore cannot identify a binding deficit.",
+      "values": [
+        {
+          "label": "Science schedules",
+          "value": "292"
+        },
+        {
+          "label": "Paid assays",
+          "value": "804"
+        }
+      ],
+      "evidence": "CaptureWork.lean"
+    }
+  ]
+}

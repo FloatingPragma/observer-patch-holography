@@ -1,0 +1,7 @@
+# Two paid releases, two catchers and the collector
+
+On complete Level 2 use the shipped ordinary cyclic doors, one resident per working site and two vacancies. Release at 416 or 387, both, or neither. Keep catcher 389. Put the other vacancy at 83 or 417. A design scan on seed 1477 selected these two positions to distinguish supra-additive and sub-additive retained work. The scan used solitary walks on the native geometry and included possible collection. It gives no frequency for either effect. No source door will be set by the laboratory.
+
+After clearance buy one full turn at each catcher on its next issue visit. Verify all six received payments. Compare the least total bill with the blank. Use the separate launches and the two opposite serial orders to predict the simultaneous reading. Require the same predicted result on every delay of the second admission from initial release through the last first-flight payment, and on seeds 1478 through 1484 at the addresses already selected. A connected detector saving without an extra retained unit must be compensated elsewhere. Record every collector loss. Test whether any connected saving survives subtraction of that loss term.
+
+Observer measurements and shared event order (2a, 2b). A distance in ordinary working contacts is a statement about this preparation. Selection of electric signs, conjugate physical distance, a restoring force and a reversible physical energy gap are separate premises of an atomic or nuclear binding interpretation.

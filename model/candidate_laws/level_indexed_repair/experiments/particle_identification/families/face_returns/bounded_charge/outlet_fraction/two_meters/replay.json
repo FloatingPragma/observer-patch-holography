@@ -1,0 +1,67 @@
+{
+  "id": "two-outlet-meters",
+  "title": "Do two outlet meters agree after sharing a unit?",
+  "rows": [
+    "OW-01",
+    "OW-12",
+    "OW-20"
+  ],
+  "preparation": "On the bounded Level 202 patch, supply 163,840 grants to station 639 or to 5929. Let each run settle. Keep the same books for both measurements.",
+  "scope": "These are two conserved readings of ordinary outlet traffic. Their disagreement tests whether a common reference grant selects one electric charge.",
+  "frames": [
+    {
+      "label": "Count the same paid exits twice",
+      "substrate": "Sort the 430 collector doors by paying station and door. Count alternate doors, then count the first 215. The panels share 108 doors.",
+      "observer": "When 639 is funded, both counters increase. When 5929 is funded instead, the alternating count rises while the contiguous count falls.",
+      "clock": "Each working payer supplies its own first and last debit records at each used collector door. Both tallies use the same clearance.",
+      "reading": "Changing which receipts count reverses the order of the two sources.",
+      "values": [
+        {
+          "label": "Alternating, 639 / 5929",
+          "value": "63,933 / 73,247"
+        },
+        {
+          "label": "First half, 639 / 5929",
+          "value": "151,027 / 76,273"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Use the same reference grant",
+      "substrate": "On each meter set its conserved stock coefficient at 639 to one. Its blank has zero excess.",
+      "observer": "Bound the 5929 response from the terminal payments, allowing the maximum work that could remain in every incomplete door turn.",
+      "clock": "The 163,840 grants use a fresh opening with every door advanced twice. Both earlier openings also separate the normalized responses.",
+      "reading": "No single source reading multiplied by a constant gain fits both panels.",
+      "values": [
+        {
+          "label": "Alternating gain ratio",
+          "value": "1.053–1.248"
+        },
+        {
+          "label": "First-half gain ratio",
+          "value": "0.476–0.535"
+        }
+      ],
+      "evidence": "../held.json.gz"
+    },
+    {
+      "label": "Resolve the apparent half",
+      "substrate": "Use only the installed graph and the locations of the counted doors to calculate each calibrated stock coefficient.",
+      "observer": "The first-half counter's 5929 reading lies just above one half. The alternating counter's reading exceeds one on the same standard.",
+      "clock": "This calculation predicts a conserved coefficient independently of the duration or order of the clearance.",
+      "reading": "An independent electric response of the same products would be needed to identify either meter as a charge measurement.",
+      "values": [
+        {
+          "label": "Alternating",
+          "value": "1.145742–1.145745"
+        },
+        {
+          "label": "First half",
+          "value": "0.505045–0.505047"
+        }
+      ],
+      "evidence": "certificate.py"
+    }
+  ]
+}

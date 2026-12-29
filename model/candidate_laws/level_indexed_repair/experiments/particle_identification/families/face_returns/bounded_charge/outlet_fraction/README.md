@@ -22,3 +22,5 @@ At clearance every working station again holds one unit. Every complete turn con
 The alternating outlet labels define the instrument. Interchanging marked and unmarked exits sends $h$ to $1-h$ and reverses every circle charge. No electric force, electromagnetic coupling, permanent particle identity or release of this many units was measured on the earlier natural flights. The calibrated result is nonzero on the stated bounded graph; changing its absorbing boundary changes the equation. [Boundary conventions](../README.md)
 
 Run `python3 -IB acquire.py` to reacquire the six shots, `python3 -IBS read.py` to check both archives, and `python3 -IB separate.py` to reproduce the two rational enclosures. The graph certificate uses SciPy to propose the bounds and exact integer arithmetic to verify them.
+
+Two equally large outlet meters agree on the calibrating source and give incompatible relative readings on the held source. [Paired-meter comparison](two_meters/README.md)

@@ -43,3 +43,5 @@ Run `python3 -IBS read.py` for the independent checks or `python -IB acquire.py`
 A continuously funded bank recovers the response and predicts the extra work on held collectors. Its two-source work contrast changes sign across a pump cycle. [Continuing experiment](continuing/README.md)
 
 With equal total funding at different sources, one observer identifies which of five remote catchers changed. A third comparison exposes two changes invisible to the first two. [Balanced-source measurements and the range ambiguity](balanced_sources/README.md)
+
+With two grants, an outer catcher can sometimes identify their common source. The incoming payment and the price of its next job test the prediction across every source pair. [Common-source detector](paired_releases/README.md)
