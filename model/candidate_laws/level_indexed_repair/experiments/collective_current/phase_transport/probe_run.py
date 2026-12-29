@@ -34,14 +34,15 @@ def rim(level, rotation, radius=3):
     return {xy[h]: disc.sparse(h) for h in sorted(xy) if disc.distance[h] <= radius}
 
 
-def capture(template, design, reverse, stop, *, radius=3, hands=HANDS,
-            counts=(1, 1, 2, 2), changes=SOURCES, tilts=()):
+def prepare(template, design, reverse, *, hands=HANDS,
+            counts=(1, 1, 2, 2), changes=SOURCES, tilts=(), wide=False, radius_limit=None):
     from engine import Settlement, VERSION
 
     assert VERSION == "level_indexed_repair/0.1"
     level, rotation, descending, setting = design
-    disc, xy, offset = lab["chart"](level, rotation)
-    assert disc.radius >= stop + radius
+    disc, xy, offset = lab["chart"](level, rotation, wide)
+    size = disc.radius if radius_limit is None else radius_limit
+    assert 0 < size <= disc.radius
     a, index = template(level, reverse)
     hand, stock = a.hand.copy(), a.stock.copy()
     priority = a.priority.copy()
@@ -50,6 +51,8 @@ def capture(template, design, reverse, stop, *, radius=3, hands=HANDS,
         priority = priority[:, ::-1].copy()
     by_position = {}
     for h, (_, b) in xy.items():
+        if disc.distance[h] > size:
+            continue
         parity = disc.distance[h] % 2
         u = 2 * index[h] + parity
         assert stock[u] == 1 and not a.mask[u]
@@ -69,6 +72,13 @@ def capture(template, design, reverse, stop, *, radius=3, hands=HANDS,
         hand[u] = (hand[u] + direction) % 3
     assert all(1 <= stock[u] <= 4 for u in by_position.values())
     bank = Settlement(replace(a, hand=hand, stock=stock, priority=priority))
+    return bank, by_position, size
+
+
+def capture(template, design, reverse, stop, *, radius=3, **options):
+    level, rotation, _, _ = design
+    bank, by_position, size = prepare(template, design, reverse, **options)
+    assert size >= stop + radius
     bank.advance(limit=stop, reverse=reverse)
     assert not bank.settled
     panel = [by_position[x] for x in rim(level, rotation, radius)]

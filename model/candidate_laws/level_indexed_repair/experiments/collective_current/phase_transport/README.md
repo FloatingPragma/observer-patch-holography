@@ -13,6 +13,10 @@ in different traffic removes the first passing signal.
 On [six stripes](MOVING.md) two changes meet, split and
 meet again at a new reader. An intervention removes one
 branch while either single launch gets through.
+[Reverse a loop](RINGS.md) and two arrivals can look
+exactly like separate launches. [What the later pages
+reveal](PAGES.md) tests their earlier encounter with
+the same readers on two sphere levels.
 
 One unit moved and two first doors turned at launch. Their
 combined effect can travel indefinitely in a repeating

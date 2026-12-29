@@ -15,6 +15,9 @@ and a selective response on this contact chart.
 [When nearby traffic changes](TRAFFIC.md), even
 the complete prefixes at both later readers can
 agree with two different launches.
+[Two paid loops](RINGS.md) separate a pair without
+removing either arrival. [An earlier page](PAGES.md)
+can tell those arrivals from two separate launches.
 [Plan](MOVING_PLAN.md) · [Reader and proof checks](moving.py) ·
 [Native acquisition](moving_run.py) · [Books](moving.json.gz)
 

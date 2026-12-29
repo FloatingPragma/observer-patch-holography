@@ -93,7 +93,7 @@ def check_word_prediction(design, books, stop):
     check_paths(design, books, stop, TABLE, frames)
 
 
-def check_paths(design, books, stop, table, frames):
+def check_paths(design, books, stop, table, frames, hands=None):
     level, rot, desc, _ = design
     _, xy, offset = run["lab"]["chart"](level, rot)
     homes = {x: h for h, x in xy.items()}
@@ -108,6 +108,8 @@ def check_paths(design, books, stop, table, frames):
         for t in range(stop):
             def pays(z):
                 hand, n = table[t % 2][z[1] % len(table[0])]
+                if hands is not None:
+                    hand = hands.get(z, hand)
                 if t % 4 >= 2:
                     hand, n = hand + n, 3 - n
                 old = frames[t].get(z, 0)

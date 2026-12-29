@@ -240,3 +240,52 @@ def test_matched_levels_and_receipt_priority():
     assert levels["comparison"]() == {
         "ordered": 1296, "reordered": 2016, "control": 1656, "different": 504,
     }
+
+
+def test_paid_reversals_and_matching_tickets():
+    rings = run_path(str(ROOT / "rings.py"))
+    assert rings["audit"]() == {
+        "books": 32976, "openings": 288, "equal books": 1260,
+        (1, "blank"): 48, (1, "single"): 96, (1, "late"): 48,
+        (1, "together"): 24, (1, "separated"): 72,
+        (2, "blank"): 24, (2, "single"): 48, (2, "late"): 24,
+        (2, "together"): 6, (2, "separated"): 42,
+        ("date offset", -1): 57, ("date offset", 0): 57,
+    }
+    # Reversals before and after the first encounter, including an untouched guide.
+    from itertools import product
+
+    for bits in product((False, True), repeat=6):
+        frames = list(rings["positions"](3, bits, 57))
+        rings["verify_route"](frames, rings["doors"](bits))
+        delayed = list(rings["positions"](5, bits, 57))
+        for j in range(1, 7):
+            assert (frames[8 * j + 2] == delayed[8 * j + 2]) == any(bits[:j - 1])
+            assert (len(frames[8 * j + 2]) == 1) == (not any(bits[:j]))
+
+
+def test_recover_launch_from_an_earlier_writers_credit():
+    pages = run_path(str(ROOT / "pages.py"))
+    assert pages["audit"]() == {
+        "replayed pages": 864, "identified": 144, "local copies": 72,
+        ("equal tapes", 1): 36, ("equal tapes", 3): 36,
+        "available sites": 545, "common sites": 14,
+    }
+    identify = pages["identify"]
+    assert identify("separated", (65277, 12), 65277) == 3
+    assert identify("separated", (65277, 13), 65277) == 5
+    assert identify("separated", (65183, 12), 65277) is None
+    assert identify("single", None, 65277) is None
+
+
+def test_detector_transfers_to_the_complete_sphere():
+    test = run_path(str(ROOT / "reach.py"))
+    stats = test["audit"]()
+    for key in ((5, 15), (202, 15), (202, 26)):
+        assert stats[key + ("first", "right")] == stats[key + ("second", "right")] == 72
+        assert stats[key + ("equal tails",)] == 48
+        assert stats[key + ("gap", 1)] == stats[key + ("gap", 2)] == 36
+    with pytest.raises(ValueError, match="no local pair"):
+        test["date"](bytes([11, 8, 3]))
+    with pytest.raises(AssertionError):
+        test["date"](bytes([11, 0, 27]))
