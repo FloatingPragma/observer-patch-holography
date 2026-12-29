@@ -8,6 +8,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "photon/static_response/mass_support/read.py",
     "families/chiral_count/check.py",
     "families/chiral_count/running.py",
     "families/chiral_count/support.py",

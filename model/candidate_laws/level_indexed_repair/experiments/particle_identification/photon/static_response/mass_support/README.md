@@ -1,0 +1,35 @@
+# What the static ring measures about a positive mass spectrum
+
+**Two distinct spatial readings suffice.** On the six-station ring the measured scalar gain obeys $xG(x)=1$ at each measured spatial eigenvalue $x$. If one common, nonnegative mass-squared measure describes this channel through $G(x)=\int_0^\infty (x+t)^{-1}\rho(dt)$, the measurements force **all its coupled weight to $t=0$**. The unit amplitude in the observed normalization fixes $\rho=\delta_0$. The result holds separately on the near and far mountings and on both Levels 1 and 202. [Exact extraction and controls](read.py) · [Bilateral static experiment](../README.md)
+
+| Measured loss per exterior branch | Eigenvalues $x$ | Measured gains $G(x)$ |
+| --- | --- | --- |
+| Near, $1$ | $1,2,4,5$ | $1,1/2,1/4,1/5$ |
+| Far, $2/3$ | $2/3,5/3,11/3,14/3$ | $3/2,3/5,3/11,3/14$ |
+
+For each source separately, count actual transfers on each interior bond. The share of outward payments that never return from the attached branch sets its loss. These measurements determine the ring operator $A=L+\operatorname{diag}(\ell)$ independently of inverting the response. The six observed source columns of $G$ are the mean payments per door per launch at each station. Applying $A$ and $G$ to the same cosine contrast of those columns gives each pair in the table. Shifted cosines also check the degenerate modes. These are signed sums of separate source exposures. On the held mounting with one promoted catcher, the reader verifies $AG=I$ directly. Its positive losses and nonzero off-diagonal bonds again give at least two distinct positive eigenvalues. [Level 202 books](../books.json.gz) · [Complete Level 1 books](../small.json.gz)
+
+### Exact support and a finite-resolution test
+
+For $0<x<y$ with $0<G(x)<\infty$, normalize the contribution to the reading at $x$ as $\nu_x(dt)=\rho(dt)/((x+t)G(x))$. Then
+
+$$
+D=\frac{yG(y)}{xG(x)}-1
+=\frac{y-x}{x}\int\frac{t}{y+t}\,\nu_x(dt).
+$$
+
+The integrand is strictly positive at every $t>0$. Equal products give $D=0$, hence zero positive-$t$ weight. If an experiment only bounds $D$ from above, monotonicity of the integrand gives, for any threshold $s>0$,
+
+$$
+\nu_x([s,\infty))\leq \min\!\left(1,\frac{Dx(y+s)}{(y-x)s}\right).
+$$
+
+For example, if the products at $x=1$ and $y=5$ were each known only to lie between $0.99$ and $1.01$, at most $7/396$ of the **response at $x=1$** could come from $t\geq2$. The archived cycle averages are exact. A common two-pole control with weights $3/4$ at each of $t=0$ and $t=2$ matches $G(1)=1$ but gives $5G(5)=9/7$. Its positive-$t$ fraction at $x=1$ is $1/4$, saturating the bound. [Control calculation](read.py)
+
+### What identifies a physical mass?
+
+The observer records establish the static gains, the loss and their common spatial operator. To interpret $t$ as relativistic mass squared requires identifying this reading as the zero-temporal-frequency response of the same physical channel, with calibrated spatial momentum, a common nonnegative spectral weight, and the stated resolvent including the separately measured boundary loss. Mode-dependent residues or additional contact terms can change the inference. For example, a purely massive $t=2$ mode with residue $(x+2)/x$ chosen separately at each setting fits the entire table. Any completely uncoupled massive sectors are invisible to this measurement.
+
+A further distinction survives even when the static support theorem holds. Diffusion with transfer $1/(x+p)$ and a damped wave with transfer $1/(x+p+p^2)$ agree at $p=0$ for every measured mode. At $x=1,p=1$ they predict $1/2$ and $1/3$ under a shared time calibration. The ring's observers have already timed individual excursions with a separate paid clock. The open comparison is the temporal response of the **same spatial contrast** on that clock. Connecting this scalar channel to a transverse electromagnetic excitation would then address photon identity. [Measured return-dependent modes](../return_spectrum/README.md) · [Independent clock and free race](../return_spectrum/independent_clock/README.md)
+
+Run `python3 -IBS read.py` to repeat the exact comparisons from the original books.
