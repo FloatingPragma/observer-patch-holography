@@ -15,7 +15,8 @@ complete Level 202 sphere.
 
 [Predictions](CAPACITY_PLAN.md) · [Block check](capacity.py) ·
 [Two local bounds](forecast.py) · [Native runs](ordinary.py) ·
-[Observer books](ordinary.json.gz)
+[Observer books](ordinary.json.gz) ·
+[One collector at the same spendable stock](ONE.md)
 
 ## 2a · Measured receipt counts
 

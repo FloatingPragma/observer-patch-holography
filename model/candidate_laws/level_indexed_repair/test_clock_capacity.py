@@ -137,3 +137,71 @@ def test_collector_residues(reader):
         7: ((1854, 2018), (695, 758)),
     }
     assert bands[199 % 8][0][1] < min(bands[l % 8][0][0] for l in (198, 200))
+
+
+def test_same_spendable_stock(reader):
+    one = run_path(str(ROOT / "one.py"))
+    raw = gzip.decompress(one["FILE"].read_bytes())
+    assert sha256(raw).hexdigest() == "67f9a68545ee863f9a36b0ca2c1bc98d776a08c86f3a0af467c06a16c9f30f13"
+    results = one["read"](raw)
+    assert results == {87491: ((8859, 3832), (3792, 274)), 87492: ((8858, 3831), (3794, 275))}
+    for _, seed, reverse in one["designs"]():
+        for level in (2, 3):
+            a = reader["opening"](level, seed, reverse)
+            b = one["single"](level, seed, reverse)
+            if level == 2:
+                for key in vars(a):
+                    assert np.array_equal(getattr(a, key), getattr(b, key))
+                assert reader["FC"]["opening_bounds"](b) == CASE[2]
+                continue
+            assert np.array_equal(a.stock - a.active, b.stock - b.active)
+            assert np.array_equal(a.hand, b.hand) and np.array_equal(a.mask, b.mask)
+            assert np.flatnonzero(b.stock[:-1:2] == 1).tolist() == [396, 653, 910, 1167]
+            assert np.flatnonzero(~b.active[:-1]).tolist() == [278, 279]
+            assert reader["witnesses"](a) == reader["witnesses"](b)
+            for group in reader["witnesses"](a):
+                assert np.array_equal(a.near[group], b.near[group])
+                assert np.array_equal(a.priority[group], b.priority[group])
+            bounds = reader["FC"]["opening_bounds"](b)
+            assert bounds == ((8802, 8913), (3810, 3853))
+            for seen, (low, high) in zip(results[seed][0], bounds, strict=True):
+                assert low <= seen <= high
+            assert bounds[0][0] * CASE[3][1][0] > CASE[3][0][1] * bounds[1][1]
+
+
+def test_restored_collector_bound(reader):
+    one = run_path(str(ROOT / "one.py"))
+    assert one["floor_for_all"](1280, 5) == 144
+    n = 20 * 4**7
+    assert one["floor_for_all"](n, (n + 256) // 257) == 40467 > 22650
+    sides, boundary, tag = run_path(str(ROOT / "capacity.py"))["block"](3)
+    labels = dict(zip(boundary, tag, strict=True))
+    for k, block in enumerate(Screen(3).across.reshape(20, 64, 3)):
+        across = block // 64 != k
+        local = np.where(across, 64, block % 64)
+        assert np.array_equal(np.sort(local, axis=1), np.sort(sides, axis=1))
+        for u, j in zip(*np.where(across), strict=True):
+            assert labels[u] == labels[block[u, j] % 64]
+
+
+def test_paths_around_each_collector():
+    screen = Screen(3)
+    for collector, neighbours in enumerate(screen.across):
+        for side, start in enumerate(neighbours):
+            ends, first = set(), set()
+            for corner in screen.homes[collector, [side, (side + 1) % 3]]:
+                path = [collector, start]
+                while True:
+                    u = path[-1]
+                    v, = [v for v in screen.across[u]
+                          if v != path[-2] and corner in screen.homes[v]]
+                    if v == collector:
+                        break
+                    assert v not in path
+                    path.append(v)
+                assert len(path) in (5, 6)
+                assert all(v not in neighbours for v in path[2:-1])
+                first.add(path[2])
+                ends.add(path[-1])
+            assert first == set(screen.across[start]) - {collector}
+            assert ends == set(neighbours) - {start}
