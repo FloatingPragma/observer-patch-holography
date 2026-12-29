@@ -88,6 +88,8 @@ When two inputs meet twice, observers recover both source readings after the two
 
 ## Electron, muon and tau
 
+The same release can test the proposed three-corner mass filter twice. At all three corners a 2:1:1 first-passage ratio matches the balanced Koide construction. The second passage gives 54 returns per 729 launches. The proposed repeated filter requires at least 144. Under the positive cyclic filter and a verified coupling to rest mass, three calibrated return rates would determine both independent mass ratios and predict a fourth rate. [Face returns and reconstruction](families/face_returns/README.md)
+
 [At first capture](families/first_credit/README.md), observer 1841 identifies the funding donor in 48/48 serial releases. With joint releases even a perfect reading of the four supplied bits leaves all six donors connected by ambiguities. A second observer's first receipt restores identification on all 24 joint releases. These reports track funding.
 
 The [three guides of each sign](charge/transfer/second/copies/README.md) have identical transfer responses after matching orientations. Five local probes identify all six locations on an empty apparatus.

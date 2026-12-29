@@ -8,6 +8,8 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "families/face_returns/read.py",
+    "joint/track_load/read.py",
     "families/flags/small/read.py",
     "families/flags/small/optical.py",
     "families/koide_gaps/read.py",
@@ -164,6 +166,8 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "families/face_returns/acquire.py",
+    "joint/track_load/acquire.py",
     "families/flags/small/acquire.py",
     "families/flags/small/parking.py",
     "joint/inertial_work/acquire.py",
