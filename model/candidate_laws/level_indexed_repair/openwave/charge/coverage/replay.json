@@ -469,6 +469,32 @@
           "value": "348"
         }
       ]
+    },
+    {
+      "label": "Can a receiver tell the two origins apart?",
+      "evidence": "signed_exits/arrival/README.md",
+      "substrate": "Release one extra unit at each of 38 workers on separate copies of the same cleared Level 0 sphere. Let it travel without further funding.",
+      "observer": "15\u2019s records match for releases from 0 or 2. On the very same flight from 2, observer 17\u2019s records match those for a release from 1. Every packet and local entry through collection agrees in each comparison.",
+      "clock": "15 marks its own credit 91. 17 marks its own credit 93. No shared time is assumed.",
+      "reading": "Any sharp reading carried unchanged and readable at every single receiver agrees across all 38 sources. A record left with the payer can evade this conclusion. Electrical identification remains open.",
+      "values": [
+        {
+          "label": "Working arrivals checked",
+          "value": "1,841"
+        },
+        {
+          "label": "Source pairs with a matching receiver",
+          "value": "415"
+        },
+        {
+          "label": "Pairs still matching within three contacts",
+          "value": "22"
+        },
+        {
+          "label": "Pairs still matching within four contacts",
+          "value": "2"
+        }
+      ]
     }
   ]
 }

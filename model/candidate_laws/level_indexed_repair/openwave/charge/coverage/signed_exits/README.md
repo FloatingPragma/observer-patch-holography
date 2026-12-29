@@ -50,6 +50,8 @@ $$
 
 Thus any fixed linear price giving zero for **every** probe of the first turn also gives zero for **every** probe of the second. The signed residuals are 0 and +2. The reader verifies the identities component by component. This excludes this particular work test for distinguishing those residuals. Date, phase, context-dependent work and other preparations could still separate them. [Work records](work.json.gz) · [Exact identities](work.py)
 
+**Can a different signed reading travel unchanged?** Across 38 free releases, a sharp reading available at every individual receiver and conserved on that surplus must give all sources the same value. The argument compares the complete local books and packets on overlapping paths. [Arrival proof and larger panels](arrival/README.md)
+
 ## What changes when the instrument moves?
 
 Holding worker 12 at +1 across the three [earlier collector placements](../event_balance/portable_charge/README.md), worker 14 reads **+1, −1, −3** for collector homes 19, 16 and 15. The matched 6,480-grant cycles restore all doors. The response depends on where collection occurs. On [Level 1](refinement/README.md) only 20 of 158 workers have integer readings in source-0 units. On [Level 3](refinement/L3.md) an exact half is possible as a formal sum. These are tests of the same rule for reading exits on different preparations. They leave the [matter representation theorem](../../../ChargeSpectrum.lean) intact.
