@@ -413,6 +413,62 @@
           "value": "9,506"
         }
       ]
+    },
+    {
+      "label": "Which part of a signed reading travels?",
+      "evidence": "signed_exits/README.md",
+      "substrate": "On Level 0, admit one grant at 0 or 1. After each free transfer, test each worker\u2019s next affordable task on a separate copy.",
+      "observer": "Workers 32 to 37 count the two lanes separately. Workers 12 and 17 each retain +2 on this calibrated meter when the excess moves on.",
+      "clock": "15 receives at credit 91. In the other flight 26 receives at credit 76. Each counts its own receipts.",
+      "reading": "A fresh work probe also responds when the meter says zero stayed behind. Its sensitivity to other changes prevents electrical identification.",
+      "values": [
+        {
+          "label": "Payments in 38 restored cycles",
+          "value": "7,102,080"
+        },
+        {
+          "label": "Transfers carrying +1 / \u22121 unchanged",
+          "value": "2 / 10"
+        },
+        {
+          "label": "Next readings at 15 / 26",
+          "value": "-1 / -3"
+        },
+        {
+          "label": "Restored cuts including controls",
+          "value": "115"
+        },
+        {
+          "label": "Work changes for the zero at 3\u219212",
+          "value": "33 of 38"
+        }
+      ]
+    },
+    {
+      "label": "Does the unit survive a larger sphere?",
+      "evidence": "signed_exits/refinement/README.md",
+      "substrate": "Repeat the signed outlet test on a complete Level 1 sphere. Admit 25,703 grants at 0 or 11 on matched copies.",
+      "observer": "The six payers count their own issues to the collector. Changed door contributions sum to zero on both trials.",
+      "clock": "Each payer counts between admission and clearance in its own book. Each source marks its local credit at both cuts.",
+      "reading": "The ratio is fractional. Exact halves remain excluded on this opening. A Level 3 control admits a formal half with enormous multiplicities. Neither test establishes a physical charge split.",
+      "values": [
+        {
+          "label": "Even less odd at 0 / 11",
+          "value": "-167 / -305"
+        },
+        {
+          "label": "Source 11 in source-0 units",
+          "value": "305/167"
+        },
+        {
+          "label": "Whole point responses",
+          "value": "20 of 158"
+        },
+        {
+          "label": "Digits per Level 3 multiplicity",
+          "value": "348"
+        }
+      ]
     }
   ]
 }

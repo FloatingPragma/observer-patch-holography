@@ -136,6 +136,7 @@ def main():
     ternary = runpy.run_path(str(HERE / "event_balance/portable_charge/ternary/read.py"))
     phase = runpy.run_path(str(HERE / "event_balance/portable_charge/phase/read.py"))
     pickup = runpy.run_path(str(HERE / "event_balance/portable_charge/ternary/pickup/read.py"))
+    signed_exits = runpy.run_path(str(HERE / "signed_exits/read.py"))
     release = runpy.run_path(str(HERE / "event_balance/portable_charge/ternary/pickup/release/read.py"))
 
     print(
@@ -240,6 +241,7 @@ def main():
             phase["replay_frame"](),
             pickup["replay_frame"](),
             release["replay_frame"](),
+            *signed_exits["replay_frames"](),
         ],
     }
 

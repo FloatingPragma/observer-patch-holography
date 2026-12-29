@@ -2,6 +2,8 @@
 
 Observers 0 and 1 on one complete Level 0 sphere can distinguish **972 preparations** made by repeatedly funding either of them and letting the bank clear. Throughout this family, two equal changes in their future payment responses cannot add to either single source grant. Six exterior observers can also count what went to collection. If they pool their counts, every sharp, additive real reading determined by that total and the future responses is an integer multiple of one grant’s value. If they retain separate outlet readings, they can build two reproducible meters that agree on the unit standard and disagree on a half-unit. Identifying the physically electric reading remains essential. [Plan](PLAN.md) · [Native payments](books.json.gz) · [Collider replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=charge-coverage)
 
+How much of the reading moves with a single grant? On a signed meter, worker 12 retains +2 when 15 receives −1. Restoring the opening recovers their sum. The same rule gives noninteger source ratios on the next sphere. [Two free flights, a work test and the refinement control](signed_exits/README.md)
+
 At every working site of a finite screen with one resident per site and a reachable collector, short source substitutions force the same unit on this pooled, additive reading. All 37 independent comparisons and their changed-grant controls were tested on the original sphere. [All-site proof, measured precision and controls](all_sites/README.md)
 
 Three preparations can test the physical work of charging a source against these competing outlet readings. The observers’ counts give distinct predictions on one common standard. [Work comparison and calibration](work_null/README.md)
