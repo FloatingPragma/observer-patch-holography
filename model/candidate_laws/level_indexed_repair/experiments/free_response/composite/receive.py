@@ -53,7 +53,7 @@ def transfers(doors, edges, far, priority, inputs, mode, budget):
                 if u % 2 != lane:
                     continue
                 active.remove(u)
-                assert 1 < stock[u] <= 3
+                assert 1 < stock[u] <= 1 + len(inputs)
                 while stock[u] > 1:
                     k = hand[u]
                     v = doors[u][k]

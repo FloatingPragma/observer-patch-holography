@@ -113,3 +113,10 @@ def test_five_contact_reunion():
     assert isolated("composite/spheres.py") == [
         "1 0 0 0 0", "2 4 556 32 0", "3 0 31 3044 0", "4 4300 8739 0 28",
     ]
+
+
+def test_two_signs_at_one_aperture():
+    counts, = isolated("composite/together.py")
+    assert literal_eval(counts) == [
+        ((False, False), 3), ((False, True), 3), ((True, False), 3), ((True, True), 3)
+    ]

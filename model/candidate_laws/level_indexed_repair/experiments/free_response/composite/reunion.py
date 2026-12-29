@@ -101,8 +101,8 @@ def readout(logs, u, roster):
     return [(roster[str(u)][1][k % 8 - 3], k // 8) for k in logs.get(u, ()) if k % 8 >= 3]
 
 
-def past(books, roster, d):
-    """Close D's first three receipts under the local order at both endpoints."""
+def past(books, roster, d, count=3):
+    """Close D's first count receipts under the local order at both endpoints."""
     earlier = defaultdict(set)
     roots = set()
     for u, words in books.items():
@@ -115,10 +115,10 @@ def past(books, roster, d):
             event = edge, counts[edge]
             if previous is not None:
                 earlier[event].add(previous)
-            if d == u and word >= 3 and len(roots) < 3:
+            if d == u and word >= 3 and len(roots) < count:
                 roots.add(event)
             previous = event
-    assert len(roots) == 3
+    assert len(roots) == count
     pending = list(roots)
     while pending:
         event = pending.pop()

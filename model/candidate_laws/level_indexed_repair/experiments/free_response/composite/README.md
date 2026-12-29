@@ -21,6 +21,11 @@ with all signed changes within one contact of their receiver on this
 meter. Four readers identify the intended launch with two marks.
 Changing an opening can defeat that forecast.
 
+[Opposite signs reach the same receiver](APERTURE.md) with one
+fixed opening when the region extends two contacts and separate
+donors are allowed. D can distinguish the launches even when all
+nine other stations in the region leave an opposite sign possible.
+
 ## 1 · What comes together
 
 The [one-unit exclusion](../../particle_identification/charge/transfer/second/extension/MEETING.md)
