@@ -10,6 +10,8 @@ HERE = Path(__file__).resolve().parent
 READERS = (
     "photon/static_response/mass_support/mixed_response/read.py",
     "photon/static_response/mass_support/charged_probe/read.py",
+    "photon/static_response/mass_support/charged_probe/packet/read.py",
+    "photon/static_response/mass_support/charged_probe/packet/single.py",
     "photon/static_response/mass_support/one_grant/solenoidal/face_response/read.py",
     "photon/static_response/mass_support/one_grant/bridge_amplitude/size/read.py",
     "photon/static_response/mass_support/charged_probe/localization.py",
@@ -391,6 +393,7 @@ READERS = (
 ACQUISITIONS = (
     "photon/static_response/mass_support/mixed_response/acquire.py",
     "photon/static_response/mass_support/charged_probe/acquire.py",
+    "photon/static_response/mass_support/charged_probe/packet/acquire.py",
     "photon/static_response/mass_support/one_grant/solenoidal/face_response/acquire.py",
     "photon/static_response/mass_support/one_grant/bridge_amplitude/size/acquire.py",
     "photon/static_response/mass_support/one_grant/three_clocks/interior/acquire.py",

@@ -1,5 +1,7 @@
 # Which way does a signed launch turn on the static field ring?
 
+A [prepaid two-station source](packet/README.md) carries the entire ternary difference and one extra payable unit to a disjoint receiving region. Two separately delivered hits at the new work holder test the recoil.
+
 **A paid pulse reversed the first work transfer for positive, negative and zero ternary source readings. Every source turned in the same direction.** A later receiver can recover both the source’s sign and its available work. Whenever that happens away from the source, at least two other stations retain nonzero signed changes. On these same field preparations the full static response reproduces the previously measured mass-support matrix. [Native measurements](books.json.gz) · [Independent reader](read.py)
 
 ### 2a and 2b · The pulse at the instant of release
