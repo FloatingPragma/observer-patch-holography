@@ -45,6 +45,7 @@ def audit(data, prime):
     assert data["cases"].keys() == expected
     matched, holding, replay = {}, {}, {}
     contrast = {}
+    price_pairs = {}
     for key, row in data["cases"].items():
         side, mode, arm = key.split("/")
         active = arm == "loaded"
@@ -179,6 +180,17 @@ def audit(data, prime):
             )
 
         if active:
+            # Price each physical door independently of the historical
+            # opening, source label, local receipt number or task weighting.
+            pair = []
+            for cut in ("cleared", "free1"):
+                tasks = row["panels"][cut]["prices"][str(b)]
+                by_door = {k: funds for funds, k, *_ in tasks[:3]}
+                pair.append(tuple(by_door[k] for k in range(3)))
+            before, after = pair
+            assert samples["cleared"][b][0] == 1 and samples["free1"][b][0] == 2
+            assert tuple(v - w for v, w in zip(before, after, strict=True)) == (1, 1, 1)
+            assert price_pairs.setdefault(mode, pair) == pair
             raw = [
                 inventory(samples[cut], samples["opening"])
                 for cut in ("loaded", "cleared", "free1")
