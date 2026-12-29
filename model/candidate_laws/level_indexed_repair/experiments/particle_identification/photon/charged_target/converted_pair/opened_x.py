@@ -21,10 +21,12 @@ assert len(SITES) == len(set(SITES)) == 8 and set(LAB["peers"](X)) == {D, L, R}
 DOSE = 822
 
 
-def flight(width, sense, case, payee, *, assay):
+def flight(width, sense, case, payee, *, assay, x_door=None):
     mesh, ids, starts = DRIVE["mount"](width, sense, case, "V-first")
     hand = mesh.hand.copy()
     hand[ids[D]] = LAB["peers"](D).index(payee)
+    if x_door is not None:
+        hand[ids[X]] = x_door
     cold = LAB["SP"]["Settlement"](replace(mesh, hand=hand)).advance()
     assert cold.settled and not LAB["book"](cold) and not cold.mask.any()
     assert (cold.stock[ids[D]], cold.stock[ids[X]], cold.stock[ids[N]]) == (1, 0, 0)
