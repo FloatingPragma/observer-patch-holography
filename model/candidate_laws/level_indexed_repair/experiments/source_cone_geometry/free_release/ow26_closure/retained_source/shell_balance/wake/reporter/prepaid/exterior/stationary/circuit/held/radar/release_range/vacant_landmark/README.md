@@ -42,6 +42,8 @@ Thus \(T^2r''<-0.093689\) on C3 and \(<-0.103812\) on the blank at 96 grants, in
 
 **A separate ordinal check.** At dose 96 the C3-minus-blank differences of the *squared* ranges are \((-2,-1,0)/288\). Both have the same ordinal second difference \((q_0-2q_1+q_2)=-23/288\), where \(q_k=r_k^2\). This equality uses equally spaced entry indices. It does not establish equal elapsed times, equal accelerations, or a gravitational source response. Identifying a released material probe, its initially resting frame, and a calibrated areal radius remains necessary for the exterior gravity comparison.
 
+The two preparations have [identical timing journals on the original flight](clock/README.md). Any common rule that assigns positive durations from these three journals therefore infers matched durations. Observer 25 can distinguish the source using a separate paid echo.
+
 On the same cuts the [384-grant survey and all-dose bound](../dose_limit/README.md) identify which displacements survive on increasing this ruler’s budget.
 
 Run `python3 -ISB read.py` in this directory to check the two signed legs, all three source bids and work surveys per preparation, and the rational bounds.
