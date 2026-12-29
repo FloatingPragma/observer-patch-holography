@@ -33,4 +33,38 @@ The four positive causal links alone admit a concrete rival. In units with $c=1$
 
 The order alone supplies no positive numerical lower bound for elapsed proper time. If an independent instrument establishes that the spacelike interval between U and V has invariant length at least $s$, then $c\tau(P,Q)\ge s$ in this flat reconstruction. In the rest frame of P and Q every point of the causal interval lies within spatial radius $c\tau/2$ of the common endpoint position. Two intermediate spatial positions are at most $c\tau$ apart, which also bounds their invariant spacelike separation. A count of two transverse contacts leaves $s$ uncalibrated.
 
+### What does a direct null segment add on six events?
+
+Reading the joint receipt at 255 alongside the branch books of Level-indexed repair v0.1 identifies four interior events. On a direct null segment in one Minkowski region, **exactly four previously incomparable pairs become comparable**. The cost counts unordered pairs among these six distinct events. Every positive native comparison must retain its direction.
+
+| Event | Bilateral payment | Service visit | Mask |
+|---|---|---:|---:|
+| P, sole issue at 158 | 158 → 155 | 1 | 1 |
+| U, first receipt at 138 | 155 → 138 | 2 | 1 |
+| V, first receipt at 148 | 155 → 148 | 2 | 1 |
+| X, first receipt at 229 | 138 → 229 | 3 | 3 |
+| Y, first receipt at 243 | 148 → 243 | 3 | 5 |
+| Q, credit 1 at 255 | 252 → 255 | 5 | 7 |
+
+In each joint preparation, every payment occurs once in each party’s book, decoded with its local roster. On visit 4, 229 and 243 pay 252 with masks 3 and 5. Reversing priority at 252 reverses these entries. On visit 5, 252 pays 255 and then 243 with mask 7. Y identifies the earlier receipt at 243. Following both inputs to Q gives the chains P < U < X < Q and P < V < Y < Q within each preparation.
+
+The six-event comparison is a retrospective reading of the [archived two-branch witness](https://github.com/FloatingPragma/observer-patch-holography/commit/62d58eb0a002f3be22e61e0acc7e05b9ad07d369). In the joint preparation the acquisition starts each working register with one unit, adds one at 158 and 155, opens 229 and 243 with one each, and leaves 255 vacant. It sets the next outgoing doors along the two routes, placing 138 first at 155 and 255 first at 252. Only 158, 138 and 148 start with marks (1, 2 and 4). Each of the two priorities runs for five visits. Levels 3 and 4 use complete spheres. Level 202 uses the bounded opening with an absorbing boundary. The reader checks all 22 preparations at each of those three levels. Only the two fully marked, open preparations per archive carry the joint witness. [Acquisition](acquire.py)
+
+Let $d$ count the fewest contacts on the physical door graph. A breadth-first search follows all three doors and checks their reciprocals, including paths the prepared stock, collectors or boundary would forbid. The search from 158 reaches 255 in five contacts. The issue at P consumes the first contact on visit 1. Each interior event $i$ has $d(P,i)$ equal to its receipt visit and $d(i,Q)=5-d(P,i)$. The search reaches all required stations within its radius of five. These bounds and the oriented route doors hold at all 200 integer levels from 3 through 202. The three archives supply the recorded visits.
+
+| Cross-branch pair $i,j$ | $d(i,j)$ | Absolute visit gap | Fewest contacts via $i,j$ | Fewest via $j,i$ |
+|---|---:|---:|---:|---:|
+| U, V | 2 | 0 | 7 | 7 |
+| U, Y | 3 | 1 | 7 | 9 |
+| X, V | 3 | 1 | 9 | 7 |
+| X, Y | 2 | 0 | 7 | 7 |
+
+An influence from $i$ to $j$ would carry a causal chain from P through both to Q. It would require at least $d(P,i)+d(i,j)+d(j,Q)$ contacts, the fourth column. The reverse order costs the fifth column. All eight exceed the five available visits. This rules out both directions even for receipts one visit apart. Taking the transitive consequences of the two recorded chains therefore gives the entire strict native order on these six events. Of 15 unordered pairs, 11 are comparable and the four in the table are incomparable.
+
+**Lower bound.** Suppose P and Q map to the endpoints of one future-directed null segment and all six events have distinct images. Preserving the positive chains puts every interior point between P and Q. In aligned null coordinates $(u,v)=(t+x,t-x)$, the endpoints have $v=y=z=0$. The cone inequalities from both ends force $v=0$, then $y=z=0$, at each interior point. Thus the points share one generator. Their distinct $u$ coordinates put them in a strict total order. Each of the four cross-branch pairs acquires a direction. Preserving all four nonrelations would exclude the direct null segment. [The on_null_segment lemma](NullInterval.lean)
+
+**Attainment.** Keep P first and Q last. Place each event of rank $k$ at $(u,v)=(k,0)$ for $k=0,1,2,3,4,5$, with $y=z=0$. Future causality is componentwise order in this plane. The 24 permutations of the interior events exhaust every possible total order between these endpoints. Choose two of the four slots for U then X. V then Y occupy the other two. Exactly six permutations preserve the two chains. Each adds exactly the four pairs in the table. The ranks are coordinates supplied for this construction.
+
+**Faithful flat control.** Take P $(0,0)$, U $(1,3)$, X $(2,4)$, V $(3,1)$, Y $(4,2)$ and Q $(5,5)$ in the same null coordinates. Comparing both components recovers precisely the 11 native strict comparisons. Each cross-branch pair has opposite coordinate orderings. Both coordinates increase from P to Q, so their separation is timelike. Flat spacetime thus admits all the native relations and nonrelations on these six events. The four-pair cost applies specifically to their direct-null localization. A reconstruction on more events, its physical dimension and a calibration in observer time remain separate questions.
+
 Run `python3 -IBS read.py` for the causal bounds and all bilateral books. In the model’s environment `python3 -IB acquire.py` reacquires the 66 native preparations. [Flight clock and single-event energy](../README.md) · [Earlier timelike-relay premise](../../../../../../joint/flight_interval/README.md)
