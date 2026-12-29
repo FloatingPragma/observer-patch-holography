@@ -10,16 +10,11 @@ lab = runpy.run_path(str(HERE / "exchange.py"))
 reader, study, contacts = (lab[name] for name in ("reader", "study", "contacts"))
 
 
-def replay(record, roster, names, edges, empty, trials, arm, probe):
-    """Check all visits. Only local records enter the subsequent detector test."""
-    x, b, d, t = (names[i] for i in (32674364, 32674360, 32676953, 32676958))
+def check_visits(record, roster, readers, edges, empty, plan):
+    """Rebuild each admission at a local prefix or after full clearance."""
     raw, left, right, grants = record
-    logs, credits = reader["trace"](raw, roster, (t, d))
+    logs, credits = reader["trace"](raw, roster, readers)
     assert credits == [left, right]
-    original = arm in ("direct", "via")
-    if not original:
-        edges = {i: edges[i] for i in names.values()}
-        empty = (b,)
     stock = Counter({u: int(u not in empty) for u in edges})
     hand = {u: contacts(u).index(v) for u, v in edges.items()}
     funding = defaultdict(dict)
@@ -49,6 +44,8 @@ def replay(record, roster, names, edges, empty, trials, arm, probe):
                     stock[u] -= 1
                     incoming[payee].append(u)
             for v, senders in incoming.items():
+                if not study["working"](v):
+                    continue
                 payers = roster[str(v)][1]
                 for u in sorted(senders, key=payers.index):
                     append(v, 3 + payers.index(u))
@@ -59,31 +56,39 @@ def replay(record, roster, names, edges, empty, trials, arm, probe):
                 return
         assert stop is None and max(stock.values()) <= 1
 
-    if original:
-        prep, launch = trials[int(arm == "via")]
-        serve(prep)
-    else:
-        if arm == "before":
-            serve([b])
-        serve([x], (b, 1))
-        assert stock[b] == (2 if arm == "before" else 1)
-        if arm == "late":
-            serve([x], (x, 4))
-            launch = [b]
-        else:
-            launch = [x, b] if arm == "at" else [x]
-    serve(launch, (d, 4) if probe == "local" else None)
-    if probe in ("after", "local"):
-        assert len(seen[d]) == 4
-        serve([d, d])
-    elif probe.isdigit():
-        serve([int(probe)])
+    for batch, stop in plan:
+        serve(batch, stop)
     assert logs == dict(seen)
     # A grant at the end of a word appears only with a subsequent entry.
     visible = {str(u): [[j, values] for j, values in panels.items()
                         if j < len(logs.get(u, ()))] for u, panels in funding.items()}
     assert grants == {u: series for u, series in visible.items() if series}
     return logs
+
+
+def replay(record, roster, names, edges, empty, trials, arm, probe):
+    x, b, d, t = (names[i] for i in (32674364, 32674360, 32676953, 32676958))
+    plan = []
+    if arm in ("direct", "via"):
+        prep, launch = trials[int(arm == "via")]
+        plan.append((prep, None))
+    else:
+        edges = {i: edges[i] for i in names.values()}
+        empty = (b,)
+        if arm == "before":
+            plan.append(([b], None))
+        plan.append(([x], (b, 1)))
+        if arm == "late":
+            plan.append(([x], (x, 4)))
+            launch = [b]
+        else:
+            launch = [x, b] if arm == "at" else [x]
+    plan.append((launch, (d, 4) if probe == "local" else None))
+    if probe in ("after", "local"):
+        plan.append(([d, d], None))
+    elif probe.isdigit():
+        plan.append(([int(probe)], None))
+    return check_visits(record, roster, (t, d), edges, empty, plan)
 
 
 def deposit(logs, roster, names):

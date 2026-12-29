@@ -160,3 +160,8 @@ def test_timed_grants_and_two_unit_clock_probe():
         ("after", 1): 18, ("local", 1): 18, ("after", 2): 6, ("local", 2): 6,
         "one": 1260, "same": 18, "miss": 6,
     }
+
+
+def test_three_launch_signs_on_two_door_settings():
+    counts, = isolated("composite/cross_check.py")
+    assert literal_eval(counts) == {"none": 36, "local": 36, "after": 36}
