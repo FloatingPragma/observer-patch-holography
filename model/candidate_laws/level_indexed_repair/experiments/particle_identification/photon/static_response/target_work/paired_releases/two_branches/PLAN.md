@@ -1,0 +1,7 @@
+# Can the two outgoing source payments be identified separately?
+
+Use the published same-source opening 438 and the outer-quiet opening 365 at source 32670721. Both ready doors first pay the near catcher N, then the ring neighbour B. Stop after those two source opportunities. Withhold all fresh funding for the second opportunity. Test N with one known grant and B without one. Require both payments to reach distinct partners, in either test order. Compare with blank, single release, single release into a preoccupied N, solo direct deposits at N/B, and two direct deposits. Test delayed admission at S after the second opportunity. The cost of the diagnostic grant at N belongs to the instrument.
+
+On separate continuing copies, omit the diagnostic grant and read the original terminal books, then compare the together and delayed admissions. Check the two directed source contacts on every positive common-source tag in the earlier six-source archive. The earlier books and classifications are public. This is a retrospective, independently reproducible branch test and an additional intervention on their stated mount.
+
+After the first branch trials, add one zero-grant opportunity at N between the source opportunities. On receiving one payment from S, N should refuse if it was empty and pay immediately if it held one resident. This checks the capacity on the continuing science history before any probe grant enters.

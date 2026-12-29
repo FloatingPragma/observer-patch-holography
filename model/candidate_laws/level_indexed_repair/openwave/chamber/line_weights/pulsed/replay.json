@@ -1,0 +1,62 @@
+{
+  "id": "frequency-selected-orbitals",
+  "title": "Does changing one drive prepare a different orbital?",
+  "rows": [
+    "OW-31"
+  ],
+  "preparation": "Start the mounted chamber with a local p input at radial bin 32. Relax it, apply the same dipole drive at a red-calibrated frequency, then read its radial phases and spatial energy.",
+  "scope": "The radial interaction, coherent pump and sensors are mounted. A freely bound pair and the work delivered by a single absorbed quantum still need independent measurements on ordinary repair.",
+  "frames": [
+    {
+      "label": "Tune the drive",
+      "substrate": "Change only the pump frequency. An unselected radial packet enters the same s and d channels. Phase comparisons use taps at bins 8, 56, 160 and 320.",
+      "observer": "Ada and Bea decode positive, negative, positive, positive on red and positive, negative, positive, negative on the next band.",
+      "clock": "Both observers read signed converter words on their own payment clocks.",
+      "reading": "The same prepared source gives two different spatial patterns without specifying either output eigenmode.",
+      "values": [
+        {
+          "label": "Red transmitted norm squared",
+          "value": "0.13592"
+        },
+        {
+          "label": "Higher transmitted norm squared",
+          "value": "0.01163"
+        }
+      ]
+    },
+    {
+      "label": "Compare four with five",
+      "substrate": "Use spatial gradients and radial populations with the earlier impulse calibration to infer each excitation energy. Read the incoming normalization separately.",
+      "observer": "Four normalized higher-band outputs carry more excitation energy than five red. Red transmits more per applied drive.",
+      "clock": "Each lab dates completion of the spatial and transmission readings on its own book.",
+      "reading": "For four higher-frequency drives versus five red drives, weighting by transmitted norm reverses the ordering.",
+      "values": [
+        {
+          "label": "4 higher minus 5 red, normalized",
+          "value": "+0.02716 to +0.02839"
+        },
+        {
+          "label": "With incident normalization",
+          "value": "-0.04398 to -0.04172"
+        }
+      ]
+    },
+    {
+      "label": "Exchange two apertures",
+      "substrate": "Reverse only the input phase of d at the higher frequency. Then repeat the original frequencies on a chamber with its outer potential raised.",
+      "observer": "The complementary apertures exchange readings at all four radii. The altered chamber yields much less at the original pump settings.",
+      "clock": "The separately funded exposures use the same commissioning and local sampling orders.",
+      "reading": "An incoherent s/d mixture would preserve both aperture readings. The coherent mounted response predicts their exchange.",
+      "values": [
+        {
+          "label": "Bin 320 aperture difference before / after",
+          "value": "+89,793 / -89,793"
+        },
+        {
+          "label": "Altered tail, red / higher codes",
+          "value": "9 / 0"
+        }
+      ]
+    }
+  ]
+}

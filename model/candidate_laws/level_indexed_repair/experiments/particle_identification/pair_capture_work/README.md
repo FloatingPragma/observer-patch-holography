@@ -1,0 +1,30 @@
+# One pair, opposite apparent binding deficits, and an observer who can account for both
+
+On a complete Level 2 sphere, two ordinary releases together save one grant on a witnessed job. Compared with the sum of their separate savings, this is **one grant less** with the two catchers four contacts apart and **one grant more** with them six apart. Observer 273’s first issue to the collector accounts for the entire difference in each case. The corrected change in retained work is exactly zero on this detector. [Paid books](books.json.gz) · [Independent decoder](read.py)
+
+| Second catcher | Distance from catcher 389 | Minimum bill, blank | 416 alone | 387 alone | Joint | Joint saving minus the two single savings |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 83 | 4 | 8 | 7 | 7 | 7 | −1 |
+| 417 | 6 | 8 | 8 | 8 | 7 | +1 |
+
+**What the six witnesses measure (2a).** Initialize the shipped doors at seed 1477 with one resident per working register and two empty catchers. Supply one grant at 416 or 387, both, or neither. Let the sphere clear without changing any door. After clearance require **both catchers to pay all three of their neighbours on their first active issuing visit**. The catchers occupy the same lane, and six distinct neighbours record the payments before any can pay back. On copies, bid two, three or four grants at each catcher. The least successful bid at an occupied catcher is three; an empty one needs four. Fewer than two cannot purchase three payments even at an occupied catcher. The joint reading uses the same six receipts as the blank and singles within each placement. The detector at 389 always pays 138, 390 and 412. [Preparation and bills](acquire.py)
+
+At four-contact separation, either isolated launch leaves one usable deposit at 83. On joint release 83 still has one, and 273 pays one unit to the collector. At six contacts either isolated launch goes to the collector. On joint release 389 has one usable deposit, and only one unit leaves through 273. In each case 273 can report its incoming contact from 416 and its following first issue through the collecting door. Neither the source sites, their doors, nor the individual distances to the moved catcher changed: 416 is five contacts away and 387 is six in both placements. The two source sites are three contacts apart.
+
+**Which histories can be distinguished (2b).** On the original seed we admitted the second grant at every possible contact of the first solitary release, from the opening through its last payment. The 51 admission choices with catcher 83 and 93 with catcher 417 reproduced the same directed counts and work price as simultaneous release. In the serial control the first flight has already stopped when the other starts. Observer 385 distinguishes histories hidden by the bill: its first receipt is from 416 on one ordering and from 390 on the other. The [complete-work theorem](../../../../../../Lean/ObserverPatchHolography/PayRule/Settlement.lean#L506) proves equality of final holdings, ready doors, directed payment counts and collector load for every legal schedule with the same grants once both clear. This theorem covers either placement and every seed; time ordering and ordered notebook words can differ.
+
+The two seed-1477 placements were selected in a design scan for opposite contrasts. Keeping every address fixed, seeds 1478–1484 gave contrasts (four-contact setting, six-contact setting) of (0,0), (0,0), (+1,+1), (0,0), (0,−1), (0,0) and (0,−1). The held schedule prediction passed on all seven seeds. In total the archive contains 292 science schedules and 804 paid assays. The variation across doors rules out a price determined by this pair of contact distances alone on these openings. [Plan and selection scope](PLAN.md)
+
+### The restriction on a binding measurement
+
+Initially only the two catchers have vacancies. Ordinary repair never removes the last unit from an occupied register. Every other working register therefore holds exactly one again at clearance. By conservation, when N units were released and L went to the collector, the two catchers together hold N−L units. Both can buy their six witnessed first-visit payments for exactly P = 8−N+L. Each paid turn leaves one resident at each catcher and one additional unit with each of the same six neighbours. This task measures available work across all the vacancies even when the earlier release changed which door would pay first. Other future tasks can still distinguish the resulting doors. [Stock and collector balance](../../../../../../Lean/ObserverPatchHolography/PayRule/Stop.lean#L299) · [Full-turn work comparison](../energy/rest_pair/README.md)
+
+Consequently the joint saving beyond the sum of separately measured savings is
+
+$$P_1+P_2-P_{12}-P_0=L_1+L_2-L_{12}-L_0.$$
+
+This holds for any ordinary settled opening with just the two enrolled vacancies, one resident everywhere else, and a six-receipt job before any response can return. In particular a lossless release has zero excess on this instrument regardless of trajectories or separation. Any constant conversion from grants to energy preserves the equality. [Checked implication](CaptureWork.lean)
+
+For **OW-16, OW-22 and OW-31**, the result tests a shared premise: whether a change in recoverable work can be attributed to binding of the selected pair. The measured contrast here is fully explained by the recorded collector flux. The experiment supplies no species labels, physical distance calibration or reversible separation protocol. A genuinely discriminating comparison would change the separation of the same identified pair, account for delivered energy in every open channel, and establish reversible work or a transition reading that remains after that correction. [Optical band measurements](../../../openwave/chamber/line_weights/README.md) · [Earlier separation test](../three_deposits/README.md)
+
+Run `python3 -IBS read.py` to check the bilateral books, all collector debits, individual bids, distances and schedule predictions. Run `python -IB acquire.py` using the candidate’s environment to repeat the native work.

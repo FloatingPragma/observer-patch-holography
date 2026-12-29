@@ -19,7 +19,8 @@ else:
 ROOT = Path(__file__).resolve().parents[1]
 LEAN = ROOT / "Lean"
 FORBIDDEN = {
-    "admission": re.compile(r"\b(sorry|admit)\b"),
+    # A constructor or case may be named admit (`| admit …`, `Staged.admit`); the build reports a real admit as sorry.
+    "admission": re.compile(r"\bsorry\b|(?<![.|])(?<!\|\s)\badmit\b"),
     "axiom": re.compile(r"^\s*(?:@\[[^\]]*\]\s*)?(?:(?:private|protected|noncomputable|unsafe)\s+)*axiom\s+\S", re.M),
     "compiled evaluation": re.compile(r"\bnative_decide\b"),
 }

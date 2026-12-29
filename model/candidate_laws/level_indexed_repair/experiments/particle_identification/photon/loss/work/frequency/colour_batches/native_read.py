@@ -50,6 +50,13 @@ def score():
         HERE.parents[4]
         / "propagation/ordinary_front/single_issue/unprepared/concurrent_clock/books.json.gz"
     )
+    # On the earlier clock trial compare the two single-inlet exposures at the
+    # same receiver, before the controlled batch funding below.
+    for trial, payer in (("stop-science", 3251), ("stop-reference", 3249)):
+        single = earlier[f"caught25/{trial}"]["books"][str(RECEIVER)]
+        (word,) = bytes.fromhex(single["words"])
+        assert single["credit"] + 1 == 1380 and word >> 3 == 31
+        assert 3 <= word % 8 < 6 and single["priority"][word % 8 - 3] == payer
     reference = earlier["2410/both"]["books"]
     for u in (1582, 3249, 3251, 3432):
         assert all(
