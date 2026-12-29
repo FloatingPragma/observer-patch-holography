@@ -1,0 +1,65 @@
+{
+  "id": "hydrogen-band-weights",
+  "title": "How much optical signal falls where hydrogen predicts?",
+  "rows": [
+    "OW-31"
+  ],
+  "preparation": "Ada and Bea read the same mounted optical chamber on complete Level 4 and bounded Level 202. Compare the source-present and already-full preparations at the same sample contacts.",
+  "scope": "The records bound the normalized dipole signal inside frequency windows. The radial interaction and optical instrument are supplied.",
+  "frames": [
+    {
+      "label": "Set the scale with red",
+      "substrate": "The original Level 202 run produces 131,072 dated optical samples per observer. Use the first 16,384 to locate only red.",
+      "observer": "Ada selects bin 853 in the commissioned red interval. Hydrogen energy ratios then set three higher-frequency windows without reading their amplitudes.",
+      "clock": "The frequency is in cycles per direct sample contact. Consecutive contacts span three Ada credits and six or nine Bea credits.",
+      "reading": "The higher levels now have fixed test windows.",
+      "values": [
+        {
+          "label": "Red scale",
+          "value": "853 / 16,384"
+        },
+        {
+          "label": "Higher test levels",
+          "value": "4, 5, 6"
+        }
+      ],
+      "evidence": "PLAN.md"
+    },
+    {
+      "label": "Weigh the three higher bands",
+      "substrate": "A nonnegative frequency filter on the first 65,536 contacts bounds leakage from every other frequency and allows one signed count of error per reading.",
+      "observer": "The higher windows contain 4.413–4.790%, 1.317–1.694% and 0.507–0.884% of the signal. Hydrogen predicts 4.601%, 1.505% and 0.695% for the specified input.",
+      "clock": "Both observers obtain the same bounds from their locally dated books. The already-full control allows at most 0.189% per window.",
+      "reading": "All three higher windows need positive weight on this mounted source.",
+      "values": [
+        {
+          "label": "Weakest window, lower bound",
+          "value": "0.507%"
+        },
+        {
+          "label": "Control, upper bound",
+          "value": "0.189%"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Test the angular mixture",
+      "substrate": "Compare the red bound with a new near-zero-frequency bound. Keep the normalized Coulomb radial input and let the relative s and d strengths vary.",
+      "observer": "The red upper bound limits how much d can contribute. The near-zero upper bound limits s. Together they require a 55.30–55.77% s share under the radial model.",
+      "clock": "Each fraction uses the same direct-contact sampling convention and total dipole normalization.",
+      "reading": "The polar dipole value of 5/9 fits. Either pure channel fails. Deriving the binding interaction from ordinary repair remains open.",
+      "values": [
+        {
+          "label": "Allowed s share",
+          "value": "55.30–55.77%"
+        },
+        {
+          "label": "Polar dipole",
+          "value": "55.56%"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

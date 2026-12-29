@@ -1,0 +1,66 @@
+{
+  "id": "radar-clock-optical-return",
+  "title": "Time the weighed-X probe on one receiver’s clock",
+  "rows": [
+    "OW-02",
+    "OW-30"
+  ],
+  "preparation": "After the verified 1940 optical catch at X, receiver 32670726 (W) sends a timer and a pilot on one issue visit. The pilot pays J, starting the same twelve-contact science route back to W.",
+  "scope": "W compares whole radar durations on its own notebook. B encloses the J turnaround on another local clock. The physical rates and the returning projectile’s energy fraction remain open.",
+  "frames": [
+    {
+      "label": "Race the direct and reflected pilot",
+      "substrate": "W’s pilot reaches J in four payments. J either sends it down the science guide immediately or first pays and receives back from the weighed X.",
+      "observer": "With a 16-contact timer, the direct science receipt ties and only the timer has returned on the reflected preparation at the first receipt visit. With an 18-contact timer the direct probe wins and the reflected one ties.",
+      "clock": "Both first issues and both possible first receipts belong to W. Priority swaps the order of the two receipts only at the tie.",
+      "reading": "W separates the two radar durations on an independently routed comparator. Contact counts label its settings.",
+      "values": [
+        {
+          "label": "Direct tie",
+          "value": "16-contact timer"
+        },
+        {
+          "label": "Reflected tie",
+          "value": "18-contact timer"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Move the delay upstream",
+      "substrate": "Allow K to pay a side neighbour and receive the unit back before J ever sees the pilot. Then let J release directly.",
+      "observer": "W gives the same two timing comparisons as after the X reversal. The paid science path after J has the same twelve tickets.",
+      "clock": "B’s issue to J and the following receipt back at B enclose two payments here and four when X returns the probe.",
+      "reading": "K, J and X locate the delay. In a separate blocked-pilot control, even W’s second receipt at the science inlet can be funded by W after the timer returns.",
+      "values": [
+        {
+          "label": "Before-J detour",
+          "value": "2 payments inside B’s interval"
+        },
+        {
+          "label": "X detour",
+          "value": "4 payments inside B’s interval"
+        }
+      ],
+      "evidence": "books.json.gz"
+    },
+    {
+      "label": "Recover the remaining transit difference",
+      "substrate": "Use direct and reflected preparations with the same pilot to B. Measure W's outer durations and B's two enclosed durations.",
+      "observer": "If the clock-rate conversion and common pilot latency are calibrated, subtract the change in B's turnaround from the change in W's radar duration. This gives the difference in transit time from B to W.",
+      "clock": "Each duration is between two events on one local clock. Relative clock zeros cancel.",
+      "reading": "A positive lower bound on the direct transit time turns a calibrated residual into a speed-ratio bound. The measurements here establish the local intervals and timer order.",
+      "values": [
+        {
+          "label": "Outer clock",
+          "value": "W"
+        },
+        {
+          "label": "Turnaround clock",
+          "value": "B"
+        }
+      ],
+      "evidence": "RadarCalibration.lean"
+    }
+  ]
+}
