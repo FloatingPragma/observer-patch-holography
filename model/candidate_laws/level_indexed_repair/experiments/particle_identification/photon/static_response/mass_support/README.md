@@ -9,7 +9,7 @@
 
 For each source separately, count actual transfers on each interior bond. The share of outward payments that never return from the attached branch sets its loss. These measurements determine the ring operator $A=L+\operatorname{diag}(\ell)$ independently of inverting the response. The six observed source columns of $G$ are the mean payments per door per launch at each station. Applying $A$ and $G$ to the same cosine contrast of those columns gives each pair in the table. Shifted cosines also check the degenerate modes. These are signed sums of separate source exposures. On the held mounting with one promoted catcher, the reader verifies $AG=I$ directly. Its positive losses and nonzero off-diagonal bonds again give at least two distinct positive eigenvalues. [Level 202 books](../books.json.gz) · [Complete Level 1 books](../small.json.gz)
 
-Three of the spatial modes have also been measured directly by [one paid receiver using equally funded source pairs](paid_modes/README.md). Both signs of the contrast and a rotated preparation were run on the same mounting.
+Three of the spatial modes have also been measured directly by [one paid receiver using equally funded source pairs](paid_modes/README.md). Both signs of the contrast and a rotated preparation were run on the same mounting. A [single-grant experiment](one_grant/README.md) tests the time dependence and mirror symmetry using exactly one moving science unit in every timed trial.
 
 ### Exact support and a finite-resolution test
 

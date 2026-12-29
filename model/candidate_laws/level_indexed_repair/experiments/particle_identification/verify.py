@@ -8,6 +8,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "photon/static_response/mass_support/one_grant/read.py",
     "photon/static_response/mass_support/timed_modes/read.py",
     "photon/static_response/mass_support/pair.py",
     "photon/static_response/mass_support/paid_modes/read.py",
@@ -347,6 +348,7 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "photon/static_response/mass_support/one_grant/acquire.py",
     "photon/static_response/mass_support/timed_modes/acquire.py",
     "photon/static_response/mass_support/paid_modes/acquire.py",
     "photon/charged_target/winding/acquire.py",
