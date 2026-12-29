@@ -98,6 +98,7 @@ def check():
     fresh = load(HERE / "transfer.json.gz")
     delays = (set(), ALL, set(range(1, 14, 2)), set(range(2, 14, 2)))
     totals = []
+    naive = Counter()
     for i, expected in enumerate(delays):
         b_codes, pairs, decoded = set(), set(), set()
         queries = Counter()
@@ -125,6 +126,13 @@ def check():
             assert answer == (original[0], C["D"]["arrivals"](original[1]))
             if i == 1 and original[3] is not None:
                 assert row == original[3]
+                # Deliberately use the early rule without correcting the late date.
+                try:
+                    old = C["complete"](*pair, C["report"](row[1]))
+                except AssertionError:
+                    naive["rejected"] += 1
+                else:
+                    naive["correct" if old == answer else "wrong"] += 1
             assert len(questions) <= 3
             queries[len(questions)] += 1
             decoded.add(answer)
@@ -134,6 +142,7 @@ def check():
         totals.append((len(b_codes), len(pairs), dict(queries)))
     assert [r[:2] for r in totals] == [(90, 297), (297, 660), (170, 444), (185, 472)]
     assert totals[1][2] == {0: 660}
+    assert naive == {"correct": 6, "wrong": 3, "rejected": 3}
     return totals
 
 

@@ -8,6 +8,8 @@ limits what the same clocks can mean for a flat four-dimensional
 count model. Proper time remains open. The final law has yet to be found.
 
 [Plan](PLAN.md) · [Clock comparison and error proof](METRIC.md) ·
+[A volume test without steady clocks](SPLIT.md) ·
+[Recovering the order of pulses](pulses/README.md) ·
 [Reference weights and hand advances](reference/README.md) ·
 [Law and supplied dial](../../SPEC.md) ·
 [Count clock theorem](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex)
@@ -85,6 +87,12 @@ on Level 4 and the bounded chart.
 
 ### Can these clocks measure four-volume?
 
+On Level 3, 440 receipts are strictly inside each of two successive
+intervals. A flat four-volume clock would require at least 7,040
+inside their union's outer diamond. The books give 3,082.
+The [split test](SPLIT.md) allows changing rates and motion.
+The following complementary test lets the receipt weights vary.
+
 Allow **each individual receipt** any nonnegative weight shared
 wherever it is counted. Use the same order and the actual two tips of
 each interval. Test the hypothesis that these weighted intervals have
@@ -158,6 +166,7 @@ From this directory run
 python3 -IBS survey.py
 python3 -IBS metric.py
 python3 -IBS cover.py
+python3 -IBS split.py
 python3 -IB acquire.py
 ```
 
