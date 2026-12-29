@@ -12,6 +12,10 @@ inserted delays or source tags for the two streams. A collective
 reading of the books supplies a cut for comparison. No inhabitant is
 assumed to know the simultaneous contents of distant books.
 
+* [The first short intake](SHORT.md) lets four observers predict
+  which neighbour will make the first extra payment on a funded
+  copy. [Two outside groups](INPUT.md) can recover the amount from
+  a single settlement when the first response cannot distinguish it.
 * [Doors alone](DOORS.md) recover both locations and all subsequent
   directional counts when at most two units remain. Three can leave
   identical door readings despite different sources.

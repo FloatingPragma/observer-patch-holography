@@ -8,6 +8,13 @@ the split. One pair returned to 67 after three more local receipts.
 The [early clock comparison](two_remaining/CLOCK.md) tests when two
 intervals with the same receipt count have different durations.
 
+In the [first short intake](two_remaining/SHORT.md) comparison,
+one extra unit at 0 changes which neighbour can pay. In 16 of 32
+fresh cases the first neighbour to receive the extra payment
+and the first to pay more are different. [Two outside groups](two_remaining/INPUT.md)
+recover the admitted count separately from a single settlement,
+including when the first response cannot resolve the size.
+
 ## Two detectors on the same history
 
 We fully settle two complete stock-four Level 0 spheres, reproduce their preparatory grants and sixteen probe returns, then start the comparisons. The three-unit reference, simultaneous four-unit exposure and separate serial-release control each run ordinary repair to collection. A ticket is identified by its issuing station, door and absolute issue number through that door. The two ends of each internal ticket agree on its payload within that run. Each collector reading below is the last working station's debit through its collecting door. [Acquisition](record.py) · [Working books](books.json.gz) · [Earlier openings and clocks](../four_body_field/README.md)
