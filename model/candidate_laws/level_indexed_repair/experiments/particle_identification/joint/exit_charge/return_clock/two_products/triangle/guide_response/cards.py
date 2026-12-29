@@ -33,6 +33,9 @@ def build():
     returned_payees = sorted({str(site) for site, _, _ in returned})
     after_capture = "../../order_balance/after_capture"
     route_reports = run_path(str(HERE / after_capture / "stamps.py"))["verify"]()
+    target = (HERE / optical_path).parent
+    arrival_memory = run_path(str(target / "arrival_memory/read.py"))
+    pulse_dates = run_path(str(target / "pulse_dates/read.py"))
     return {
         "id": "guide-recoil",
         "title": "Can three guide probes establish a two-product recoil?",
@@ -104,6 +107,8 @@ def build():
                     value("Comparisons across clock and mark placements", route_reports["comparisons"]),
                 ],
             },
+            arrival_memory["replay_frame"](),
+            pulse_dates["replay_frame"](),
         ],
     }
 

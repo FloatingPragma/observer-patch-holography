@@ -23,3 +23,5 @@ This constrains a particular two-way timing signal with a specified detector, fu
 Run `python3 -ISB read.py` to read the paid tickets in [the journal archive](range-books.json.gz) and recover [the timings](readings.json). Run `python3 -IB acquire.py` with NumPy to remount the native probe. Both commands accept frozen evidence by default.
 
 [Withholding and restoring the marked payment on launch 94](final_issue/README.md) tests which part of the survey is necessary for the seventh timing difference.
+
+[A measured source followed by the same echo](weighed_source/README.md) tests no dose and one unit at either of two sites, with the source observers’ books withheld during the dose reading.

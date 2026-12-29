@@ -1,0 +1,9 @@
+# Can a passive receiver report a pulse spacing after both sources stop?
+
+Use the ordinary native first-pair page. Observer 160 receives a pilot payment from 167 on every slot and one science payment from 417 on slots (6,12,18,40) or (13,26,39,40), after the common capture of the original 1940 flight. Its initial receipt, final receipt, source and pilot counts, input grants, and terminal work and door should match. External pulse permissions set the preparation. At 160 exhaust every spendable unit immediately by its regular rotating door, with no dependence on the measured signal or reference tag.
+
+After pilot slot t (after any science issue at that slot), inject one physically paid tag into each source from a separate, previously quiet branch. Marks are reporting-only. Forecast the native AB page written by 160 is dated 1+n+j, where n is the first subsequent science slot and j its index among the four admitted science payments. The first receipt is the initial optical capture. Independently tag a guarded relay at 1601 so it can forward the original dated page, then use an originally silent receiver at 1606 to read back its delivered page after cutoff on matched physical first payments. Compare both collars, local first-capture replacement, tag removal, probe at various delays including null comparisons and controlled blank. The reporter is a native event-clock strobe. No spectroscopy or time unit for a single excitation is presumed.
+
+## Held scan after the two regular trains
+
+The monotone first-pair forecast predicts a jump at each earlier science slot regardless of regularity. Test a third sequence (8,12,19,40) on all 40 probe offsets and decode its three internal slots from the paid replies alone. The matched terminal slot at 40 is included in the independent closure. This held extension was selected after the first two scans.

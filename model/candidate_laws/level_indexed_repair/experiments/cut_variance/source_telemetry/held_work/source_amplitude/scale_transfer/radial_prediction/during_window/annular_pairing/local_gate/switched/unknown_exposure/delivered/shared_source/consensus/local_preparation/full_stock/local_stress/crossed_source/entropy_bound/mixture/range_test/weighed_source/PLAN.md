@@ -1,0 +1,5 @@
+# Does the independently weighed source change the enrolled echo?
+
+On annular opening 1500 placements 10 and 11 after 229’s full 96 inward launches, compare three matched continuations. Release zero fresh source units, one at 4, or one at 43. Park all pre-existing balances and stop each new source unit at its first exit from the 145-home region. Infer both admissions using the enrolled phase-corrected readout with the compact journals from 4 and 43 withheld. Keep the source exposure distinct from the later probe. On each very same bank, run the same 21-unit range probe without a reply top-up, retaining every participant’s words.
+
+Compare the seventh fresh 45→66 request with 66’s next actual direct return. Retain missing replies, altered ordinals, both named observers’ local dates and numbers of requests. Separately preserve the literal earlier tickets (45,0,659), (66,2,683) and 30’s (15,2,667) anchor. Do the latter two settled receipts still share their historical order, or is the order reversed, incomparable or missing? A changed appointment is recorded as such. No source reading and no placement label are delivered to the echo controls.

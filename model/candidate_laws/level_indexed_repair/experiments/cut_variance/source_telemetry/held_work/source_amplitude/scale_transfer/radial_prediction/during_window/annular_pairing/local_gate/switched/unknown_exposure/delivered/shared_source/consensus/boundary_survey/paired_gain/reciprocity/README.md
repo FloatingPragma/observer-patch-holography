@@ -21,3 +21,5 @@ Dividing each column of that exact kernel by its incident dose N times the inwar
 Run `python3 -IB acquire.py` with the simulator's Python environment, then `python3 -ISB read.py`.
 
 [Can the return intensity serve as a direct range?](DISTANCE.md) tests four observers at a time with arbitrary positive station gains.
+
+[Reading the admitted source amounts](source/README.md) uses the same rim and a finite number of launches from two possible interior homes.

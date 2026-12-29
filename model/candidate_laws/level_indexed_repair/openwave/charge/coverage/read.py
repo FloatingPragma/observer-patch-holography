@@ -135,6 +135,7 @@ def main():
     portable = runpy.run_path(str(HERE / "event_balance/portable_charge/read.py"))
     ternary = runpy.run_path(str(HERE / "event_balance/portable_charge/ternary/read.py"))
     phase = runpy.run_path(str(HERE / "event_balance/portable_charge/phase/read.py"))
+    pickup = runpy.run_path(str(HERE / "event_balance/portable_charge/ternary/pickup/read.py"))
 
     print(
         f"{len(consumed)} marked native intervals matched. Both held outlet readings reproduced."
@@ -236,6 +237,7 @@ def main():
             portable["card"](portable["audit"]()),
             ternary["replay_frame"](),
             phase["replay_frame"](),
+            pickup["replay_frame"](),
         ],
     }
 

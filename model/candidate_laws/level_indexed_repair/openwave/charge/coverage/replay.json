@@ -368,6 +368,28 @@
           "value": "0, \u2153 or \u2154 turn"
         }
       ]
+    },
+    {
+      "label": "Read two compensated turns from one neighbour\u2019s notebook",
+      "evidence": "event_balance/portable_charge/ternary/pickup/README.md",
+      "substrate": "Workers 0 and 8 turn their ready doors at matched holdings. Their common neighbour 5 receives clock marks from 16 and one payment from each source.",
+      "observer": "5 compares which of three locally marked intervals contains each payer. Parking either source leaves the difference unreadable.",
+      "clock": "Four ordinary payments by 16 delimit three slots in 5\u2019s own notebook. Source order is reversed on matched copies.",
+      "reading": "With one funded issue per source per interval, the relative slots predict the localized residue. A zero-residue preparation duplicates the complete receiver journal by changing when one emitter may pay.",
+      "values": [
+        {
+          "label": "Ordinary scans decoded",
+          "value": "96"
+        },
+        {
+          "label": "Slots at 0 / 8, then the two signed readings",
+          "value": "2/2 \u2192 +1 and 0/2 \u2192 \u22121"
+        },
+        {
+          "label": "Zero-residue shams matching a signed receiver journal",
+          "value": "6"
+        }
+      ]
     }
   ]
 }

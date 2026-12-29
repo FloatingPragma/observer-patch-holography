@@ -1,0 +1,7 @@
+# Can observer 5 read the localized door response?
+
+Use the same three complete Level 0 settlements and remotely calibrated ternary meter as the parent experiment. Fund zero through three paid turns at each of A = 0 and B = 8. Directly grant one unit to every neighbour a turn has yet to pay. Stock, total funding and all other ready doors must then match. Predict a residue change of −1 per A turn and +1 per B turn relative to two direct fills.
+
+While 5 is parked, its third neighbour 16 provides four real receipt marks. Between successive marks, let A and B each issue once from a fresh three-unit budget. Each must pay 5 once inside the three slots. Use the difference between the slots of A and B, after subtracting the two-direct-fill standard on the original collector placement. Reverse their order inside each slot. A shutter retaining one emitter's budget and suppressing its issues must leave the relative phase undecided.
+
+For the sham, give both emitters one preparation turn. The total ternary difference is zero. Keep all source and clock funds and all three scientific issues per emitter. Group A's three issues in the slot where an ordinary preparation with zero or two turns at A would have paid 5. Hold B at one preparation turn in all cases. Compare 5's dated book, the delivered stocks and any remaining door contribution. Keep history differences that 5 or its neighbours can still observe.

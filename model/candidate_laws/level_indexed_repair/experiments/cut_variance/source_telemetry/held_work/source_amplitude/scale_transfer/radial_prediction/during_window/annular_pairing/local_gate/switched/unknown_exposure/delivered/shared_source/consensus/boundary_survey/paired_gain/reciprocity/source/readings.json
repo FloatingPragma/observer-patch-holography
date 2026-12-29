@@ -1,0 +1,124 @@
+{
+  "firstDisjointIntegerIntervals": 19,
+  "firstStrictRealSeparation": 21,
+  "heldCounts": {
+    "4": {
+      "21": {
+        "0": 16,
+        "1": 16
+      },
+      "48": {
+        "1": 16,
+        "2": 16
+      },
+      "96": {
+        "3": 32
+      }
+    },
+    "43": {
+      "21": {
+        "4": 32
+      },
+      "48": {
+        "9": 32
+      },
+      "96": {
+        "18": 16,
+        "19": 16
+      }
+    }
+  },
+  "independentMixtures": {
+    "10": {
+      "differentLocalWords": [
+        45,
+        47
+      ],
+      "mixedAlternating": {
+        "admissible43": [
+          39,
+          58
+        ],
+        "count": 11,
+        "total": 96
+      },
+      "mixedBlocked": {
+        "admissible43": [
+          39,
+          58
+        ],
+        "count": 11,
+        "total": 96
+      }
+    },
+    "11": {
+      "differentLocalWords": [
+        45,
+        47
+      ],
+      "mixedAlternating": {
+        "admissible43": [
+          39,
+          58
+        ],
+        "count": 11,
+        "total": 96
+      },
+      "mixedBlocked": {
+        "admissible43": [
+          39,
+          58
+        ],
+        "count": 11,
+        "total": 96
+      }
+    }
+  },
+  "potentialAt4": "7672266163035327551321/235068847682655435418218",
+  "potentialAt43": "11875924173689003651043490345597108484554475/61114377193370834157901227493221930474758284",
+  "pureCountBounds": {
+    "21": {
+      "4": [
+        0,
+        2
+      ],
+      "43": [
+        3,
+        5
+      ]
+    },
+    "48": {
+      "4": [
+        0,
+        3
+      ],
+      "43": [
+        8,
+        10
+      ]
+    },
+    "96": {
+      "4": [
+        2,
+        4
+      ],
+      "43": [
+        18,
+        20
+      ]
+    }
+  },
+  "radialWitnessReceivers": [
+    45,
+    47,
+    91,
+    93,
+    153,
+    155,
+    203
+  ],
+  "residualBound": "596402169431510613704220571438518795544740863/366686263160225004947407364959331582848549704",
+  "siteMapRank": 35,
+  "siteNullity": 110,
+  "uniformShellRank": 7
+}
