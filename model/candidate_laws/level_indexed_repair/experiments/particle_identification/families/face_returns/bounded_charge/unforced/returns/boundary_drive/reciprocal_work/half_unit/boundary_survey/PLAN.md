@@ -1,0 +1,7 @@
+# Compare the price of collection at every boundary payer
+
+Use all 326 payers adjacent to the collector on the installed bounded Level 202 chart. Start with one resident at every working home and keep the seed's ordinary ready doors. Use a fresh stable bank for each enrolled payer. The common funding desk admits one grant only after a failed job bid. Record the price of that payer's three successive issues and the recipient's ticket at each working door.
+
+On this continuing bank ask every working neighbour that received a deposit to pay the original home, using its own ordinary gate sequence. Buy the same jobs on an independently prepared, otherwise identical dark bank with the original turn withheld. Credit a deposit by the difference in actual grants needed. Keep all earlier payments and any one-sided collector debits in the cost. On one single-outlet and one double-outlet home, remove the payer's resident before its turn and predict one extra grant for the same jobs.
+
+At each payer compare the three-job funding minus the sum of credited neighbour discounts with the originating observer's own number of collector debits. If these agree at every boundary payer, apply the finite harmonic stock and outlet equations under the explicit premise that the pooled outlet price at that payer must equal its measured deficit. Check which outlet prices and door terms remain free. Compare with the 72 global surveys and the earlier deposited-work measurement at 6259. Identifying an electric observable is an independent premise.

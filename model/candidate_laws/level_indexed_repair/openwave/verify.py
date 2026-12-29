@@ -32,6 +32,8 @@ def run():
         "../experiments/particle_identification/families/face_returns/bounded_charge/unforced/returns/boundary_drive/reciprocal_work/half_unit/read.py",
         "../experiments/particle_identification/families/face_returns/bounded_charge/unforced/returns/boundary_drive/reciprocal_work/half_unit/lower_bound.py",
         "../experiments/particle_identification/families/face_returns/bounded_charge/unforced/returns/boundary_drive/reciprocal_work/half_unit/working_circuit/certificate.py",
+        "../experiments/particle_identification/families/face_returns/bounded_charge/unforced/returns/boundary_drive/reciprocal_work/half_unit/boundary_survey/read.py",
+        "../experiments/particle_identification/families/face_returns/bounded_charge/unforced/returns/boundary_drive/reciprocal_work/half_unit/boundary_survey/outlet_contrasts.py",
         "chamber/line_weights/read.py",
         "chamber/line_weights/certificate.py",
         "chamber/line_weights/pulsed/read.py",
