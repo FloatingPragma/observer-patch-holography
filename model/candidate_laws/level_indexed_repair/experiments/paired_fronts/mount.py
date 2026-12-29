@@ -33,3 +33,16 @@ def choose(graph, origin, radius=2):
     if not fits:
         raise ValueError((origin, panel, beacons))
     return panel, list(fits[0])
+
+
+def opposite(graph, centre, panel, anchors):
+    ring = distances(graph, centre, 8)
+    remaining = [v for v, d in ring.items() if d == 8 and v not in anchors and
+                 sum(distances(graph, v, 4).get(u) == 4 for u in panel) == 3]
+    answer = []
+    for beacon in anchors:
+        dist = distances(graph, beacon, 16)
+        station, = [v for v in remaining if dist.get(v) == 16]
+        answer.append(station)
+    assert len(set(answer)) == 3
+    return answer

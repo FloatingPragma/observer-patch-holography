@@ -4,7 +4,7 @@ import argparse
 from dataclasses import replace
 import gzip
 from hashlib import sha256
-from itertools import product
+from itertools import combinations_with_replacement, product
 import json
 from pathlib import Path
 import runpy
@@ -16,19 +16,21 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[4]))
 from model.candidate_laws.level_indexed_repair import Settlement, VERSION, prepare
 
-choose = runpy.run_path(str(HERE / "mount.py"))["choose"]
+mount = runpy.run_path(str(HERE / "mount.py"))
 CASES = {"3": (3, 2302, False, 4), "2": (2, 382, False, 4),
          "reverse": (3, 2302, True, 4), "thin": (3, 2302, False, 2),
          "202": (202, 1338, False, 4)}
 
 
-def sample(key):
+def sample(key, blind=False):
     level, origin, reverse, stock = CASES[key]
     options = dict(level=level, seed=1477, placement=1, reverse_priority=reverse, stock=stock)
     a = prepare(**options)
     graph = {int(i): a.near[i].tolist() for i in np.flatnonzero(a.active)}
-    panel, beacons = choose(graph, origin)
+    panel, beacons = mount["choose"](graph, origin)
     roster = panel + beacons
+    if blind:
+        roster += mount["opposite"](graph, origin, panel, beacons)
     digest = sha256()
     for values in (a.near, a.priority, a.stock, a.hand):
         digest.update(values.tobytes())
@@ -56,7 +58,10 @@ def sample(key):
     sequence = main.tape & 7
     del main
     lines = {}
-    if key == "thin":
+    if blind:
+        settings = [[u] if u == v else [u, v]
+                    for u, v in combinations_with_replacement(panel, 2)]
+    elif key == "thin":
         # Fix the enrolled menu before changing the preparation.
         with gzip.open(HERE / "fronts-3.json.gz") as f:
             settings = [row[0] for row in json.load(f)["trials"]]
@@ -78,9 +83,17 @@ def sample(key):
         pages = [int(bank.page[u, 9]) for u in roster]
         trials.append([probes, fp, books, pages])
         del bank
-    return dict(law=VERSION, origin=origin, options=options, panel=panel, beacons=beacons,
+    result = dict(law=VERSION, origin=origin, options=options, panel=panel, beacons=beacons,
                 names=[a.address(i) for i in roster], physical=digest.hexdigest(),
                 contacts=contacts, baseline=signature, books=baseline, trials=trials)
+    if blind:
+        result["opposite"] = roster[-3:]
+        # Reuse the already archived baseline and check it before omitting it.
+        with gzip.open(HERE / f"fronts-{key}.json.gz") as f:
+            original = json.load(f)
+        assert original["baseline"] == signature
+        assert original["books"] == {str(u): row for u, row in result.pop("books").items()}
+    return result
 
 
 if __name__ == "__main__":
@@ -88,12 +101,17 @@ if __name__ == "__main__":
         raise SystemExit("Enable assertions.")
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--case", choices=CASES)
+    p.add_argument("--blind", action="store_true")
     p.add_argument("--record", action="store_true", help="create new trial files only")
     opt = p.parse_args()
-    for key in ([opt.case] if opt.case else CASES):
-        row = sample(key)
+    choices = ("3", "202", "thin") if opt.blind else CASES
+    if opt.case and opt.case not in choices:
+        p.error("No six-receiver exposure for this case.")
+    for key in ([opt.case] if opt.case else choices):
+        row = sample(key, opt.blind)
         raw = json.dumps(row, sort_keys=True, separators=(",", ":")).encode()
-        target = HERE / f"fronts-{key}.json.gz"
+        prefix = "blind" if opt.blind else "fronts"
+        target = HERE / f"{prefix}-{key}.json.gz"
         if opt.record:
             with target.open("xb") as f:
                 f.write(gzip.compress(raw, mtime=0))
