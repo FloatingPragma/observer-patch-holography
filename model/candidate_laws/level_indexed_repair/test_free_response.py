@@ -120,3 +120,11 @@ def test_two_signs_at_one_aperture():
     assert literal_eval(counts) == [
         ((False, False), 3), ((False, True), 3), ((True, False), 3), ((True, True), 3)
     ]
+
+
+def test_positive_alternative_to_waiting_for_silence():
+    counts, = isolated("composite/reply.py")
+    assert dict(literal_eval(counts)) == {
+        ("ask", False): 48, ("ask", True): 24, ("early", True): 72,
+        ("late", False): 48, ("late", True): 24,
+    }

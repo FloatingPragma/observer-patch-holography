@@ -80,7 +80,7 @@ the two possible donors, the only changed book belongs to 32674362.
 It is empty on the double launch and records activity on the alternative.
 Without a deadline, waiting for that activity to be absent cannot
 positively identify the double launch. This statement concerns the
-unmarked payment journals. An additional inquiry could change it.
+unmarked payment journals without an additional inquiry.
 
 | D | Split donors | Double donor |
 | ---: | --- | ---: |
@@ -112,6 +112,40 @@ asks whether one job can distinguish two donors through a common
 approach. Here the last inbound pair is common, while the history
 before it differs. A whole sign at one point and a collective reading
 in the surrounding region are separate tests.
+
+## 2a and 2b · One paid question replaces the wait
+
+The [next prediction](QUESTION_PLAN.md) uses the problem at 32674362.
+Call it W. First V hears 32674364 and Q hears V, each on its first
+receipt. These two positive reports select exactly the three tied
+launches out of 190. Now give W one grant. Read the next payment by W.
+
+| When the controller gives W the grant | Both grants at 32674364 | The two alternatives |
+| --- | --- | --- |
+| Before service | 32674367 | 32674367 |
+| After the two reports | 32674367 | 32674347 |
+| After clearance | 32674367 | 32674347 |
+
+On the double launch W still faces its first payee. On the other
+two launches W has already paid that neighbour and turns to the next.
+The early control shows why the positive reports matter. Across the
+12 mountings and both priorities the question after the two reports
+identified the double launch in all 24 cases and rejected all 48
+alternatives. D's entire unmarked journal was unchanged in all 216
+comparisons, including the early and late controls.
+
+This second identification uses no report from D or the possible
+donors. It needs a supplied controller that sees the two reports
+and funds W. The question changes the apparatus and has its own
+signed price. The localized readings in the table above belong to
+the original unprobed runs. No assumption about how long to wait
+for an absent receipt enters the triggered decision.
+
+Run `python -IBS reply.py` to [check](reply.py) the
+[question books](inquiry.json.gz) or `python -IB inquire.py` to
+[repeat the intervention](inquire.py) at both collar widths.
+
+## Reproduce the original comparison
 
 Run `python -IBS together.py` on the [books](aperture.json.gz).
 Run `python -IB capture.py` to [reacquire](capture.py) both priorities
