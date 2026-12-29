@@ -54,6 +54,7 @@ READERS = (
     ("three_apertures/read.py",),
     ("three_apertures/transverse/read.py",),
     ("three_apertures/transverse/output/read.py",),
+    ("three_apertures/transverse/output/signed/check.py",),
     ("angular_aperture/erasure/read.py",),
     ("angular_aperture/work/read.py",),
 )

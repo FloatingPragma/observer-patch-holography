@@ -8,6 +8,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "levels.py",
     "charge/read.py",
     "charge/vacancy_motion/read.py",
     "charge/vacancy_motion/signed/read.py",
@@ -35,6 +36,7 @@ READERS = (
     "joint/coast_masses/read.py",
     "joint/coast_masses/kicks/read.py",
     "joint/coast_masses/kicks/spectrum.py",
+    "joint/coast_masses/kicks/reset.py",
     "joint/weak_weights/central.py",
     "joint/weak_weights/ladder.py",
     "joint/weak_weights/lepton.py",
@@ -75,6 +77,7 @@ READERS = (
     "charge/neighbourhood/check.py",
     "charge/circulation/check.py",
     "charge/transfer/check.py",
+    "charge/transfer/connected/check.py",
     "charge/transfer/second/score.py",
     "charge/transfer/second/extension/check.py",
     "charge/transfer/second/echo/score_echo.py",

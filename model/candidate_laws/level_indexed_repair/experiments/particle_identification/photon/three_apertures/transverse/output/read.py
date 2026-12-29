@@ -8,6 +8,7 @@ import runpy
 HERE = Path(__file__).resolve().parent
 PHOTON = HERE.parents[2]
 R = runpy.run_path(str(PHOTON / "resonance/inquiry/read.py"))
+TRACE = runpy.run_path(str(HERE.parent / "read.py"))["trail"]
 READS = (7, 47, 51)
 
 
@@ -46,9 +47,7 @@ def run():
             assert first[417, 160] == 1 and last >= first
             if f:
                 # Every station downstream of the selected shutter, up to the shared final payer.
-                track = runpy.run_path(
-                    str(PHOTON / "three_apertures/transverse/read.py")
-                )["trail"](ref["books"][f"{j}/{s}/open"], ref["rosters"])[0]
+                track = TRACE(ref["books"][f"{j}/{s}/open"], ref["rosters"])[0]
                 acceptors.update(track[track.index(ref["shutters"][j]) + 1 : -1])
                 direct[j, s] = before
             tape = bytes.fromhex(after["160"])
@@ -72,7 +71,7 @@ def run():
     # Even using any pair of paid credit positions through 51 with unrestricted
     # decoder, two positions cannot identify all six sectors in both senses.
     two = max(best(identify(select(1, c))) for c in combinations(range(1, 52), 2))
-    assert two < 12
+    assert two == 9
     groups = identify(full[0])
     assert best(groups) == 8 and len(groups) == 7
     assert max(len({j for j, s in g}) for g in groups) == 3

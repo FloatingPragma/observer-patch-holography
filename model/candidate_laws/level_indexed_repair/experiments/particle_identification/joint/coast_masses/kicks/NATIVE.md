@@ -17,6 +17,8 @@ Let \(s\) be the difference in caller credits between the *issues* of the questi
 
 For example, relative to inquiry opening, the zero-dose caller issues on credits 0 and 2 and receives on 2 and 6. Every granted dose uses the same rule. Each spent dose advances 2044’s ready door once. When its first answer reaches 2035, that door has just paid the caller. Its next answer therefore takes three target payouts and four caller receipts, including the answer. At zero dose, turning only the initial target door by one or two places reproduces **all inquiry words** for doses one or two. On a disposable copy the target's first paid door confirms the same rotation. In the storage arm, disposable copies pay exactly \(k\) tasks without funding at dose \(k\), then refuse. One further grant funds exactly one more task. The payees confirm each success. [Independent reader](read.py)
 
+Pilot 2038 independently counts how many target payouts each reply took. Its confirmed payments account for all variation in the caller’s echo ratio. [Pilot and joint reset comparison](RESET.md)
+
 ### What a common impulse would have predicted
 
 The affine line through the measured \(u(0)\) and \(u(1)\) predicts a negative value at every dose from 2 through 7. Every observed value is nonnegative. Even allowing a fresh fit to all eight readings, **the smallest possible worst error is \(1/(4\sqrt2)\)** in these dimensionless units. Write \(A=u(0)=u(3)\). Every affine function satisfies \(f(1)=[2f(0)+f(3)]/3\), while \(u(1)=0\). If each error is at most \(\epsilon\), then \(A\le2\epsilon\). The constant \(f=A/2\) attains the bound on the whole panel. A fixed strictly monotone rescaling preserves the nonconstant repetition and cannot make it affine.
