@@ -1,0 +1,77 @@
+{
+  "id": "paid-contour-reporter",
+  "title": "Can the first returning grant identify a remote witness?",
+  "rows": [
+    "OW-01"
+  ],
+  "preparation": "On complete Levels 1 and 2 use nested contour guides starting at observer 0. Match two unmarked routes on length and the complete first-credit journals in both directions. Add a fixed passive third ink at one remote home without changing the funding or doors.",
+  "scope": "The named witness identifies a contacted home on these prepared routes. Inferring an electric phase requires an independent product and phase comparison.",
+  "frames": [
+    {
+      "label": "Find indistinguishable first-credit journals",
+      "substrate": "The selected Level 1 circuits both make 52 paid contacts. The two Level 2 circuits both make 250. Each pair encloses ten or twelve five-valent corners.",
+      "observer": "At register 0 the opening, first issue, first receipt, prior payer and foreign clock date agree within each pair for each sense.",
+      "clock": "Only the local journal through observer 0’s first credit enters the comparison.",
+      "reading": "Equal local returns can accompany different chart residues.",
+      "values": [
+        {
+          "label": "Level 1 contacts per selected circuit",
+          "value": "52"
+        },
+        {
+          "label": "Level 2 contacts per selected circuit",
+          "value": "250"
+        },
+        {
+          "label": "Forward equal-angle residues",
+          "value": "4 / 0"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Let a remote home mark the payment",
+      "substrate": "Place passive ink 4 at home 17 on Level 1 or home 296 on Level 2. Both source registers retain their original science funding.",
+      "observer": "On the marked path, the returning payment brings ink 5 instead of 1. On Level 2 the later-numbered circuit visits the marker, reversing the order of the readings.",
+      "clock": "The new ink reaches 0 on the same first credit. Both possible readings are funded returns from the same last payer within each pair.",
+      "reading": "One passive witness resolves the selected path ambiguity.",
+      "values": [
+        {
+          "label": "Level 1, contours 22 / 25",
+          "value": "5 / 1"
+        },
+        {
+          "label": "Level 2, contours 76 / 87",
+          "value": "1 / 5"
+        },
+        {
+          "label": "Minimum contour contacts to Level 2 witness",
+          "value": "118"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Keep the witness fixed across the sweep",
+      "substrate": "Test every other nonempty contour with the same marker and repeat in the other direction. Reinterpret the identical paths under the previously proposed alternative reciprocal chart.",
+      "observer": "Every actual visit carries the extra bit, while many different-residue contours still give the same complete first-credit reading. The competing chart gives the selected routes equal residues.",
+      "clock": "Each direction is a separate trial at the observer’s first paid credit. A source-off exposure has no receipt.",
+      "reading": "The mark establishes a visit. An electric-phase reading needs a separate detector.",
+      "values": [
+        {
+          "label": "Marked contours, Level 1 / Level 2",
+          "value": "20 / 49"
+        },
+        {
+          "label": "Remaining unequal-residue pairs with identical readings",
+          "value": "95 / 1739"
+        },
+        {
+          "label": "Alternate residues, selected pair",
+          "value": "0 / 0"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

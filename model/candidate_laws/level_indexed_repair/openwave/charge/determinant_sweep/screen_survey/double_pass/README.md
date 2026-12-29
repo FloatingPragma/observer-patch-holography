@@ -1,0 +1,26 @@
+# A single grant returns to its own register on every contour · OW-01
+
+**On all 62 odd-length contours, the first return reached the other register at triangle 0. That register immediately sent the grant around the contour a second time. The original launcher then received it on its own first credit.** The longest such return took 530 paid transfers. Across 136 even contours the first lap already returned to the launcher, whose next payment used a different door. These conclusions hold in both directions from either register. [Native Level 1 books](level1.json.gz) · [Native Level 2 books](level2.json.gz) · [Collider replay](replay.json)
+
+## 1, 2a, 2b · One freely clearing release
+
+Take the nested boundaries of the [screen survey](../PLAN.md) through triangle 0 on each complete sphere. Both registers of every triangle on the contour start with one resident and their doors pointing forward. Give **only one** register at triangle 0 one additional grant, marking only that origin. Run ordinary service to clearance without supplying another grant, resetting a door, reversing a transfer or triggering another flight. Repeat from each lane with each orientation. The [reader](read.py) consumes the actual outgoing and incoming words at both ends of every successive transfer, including every payment after the first return. The registered count measures transfers, while a receiver dates its own receipts. [Acquisition](acquire.py)
+
+| Complete sphere | Distinct contours | Odd contours | Unassisted two-lap returns | Even contours | Immediate one-lap returns |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Level 1 | 39 | 12 | 48 | 27 | 108 |
+| Level 2 | 159 | 50 | 200 | 109 | 436 |
+
+Every payment changes the lane. A first traversal of a simple odd contour uses exactly one register at each triangle. At the base it reaches the other resident, whose ready door still points forward. Every next register on that second traversal is the unused partner of one visited on the first. The grant closes the second lap at the original launcher. Once it reaches that launcher, its first outgoing door has already advanced. This also explains why the even contours fail to repeat the same oriented lap. The grant may continue along different doors after the measured return.
+
+**Two vacancy controls.** With the first receiving triangle vacant the grant makes one payment and stops in all 792 trials. On each odd contour we then leave the actual first recipient occupied and vacate only its co-located partner. The first lap completes and the waiting base register issues the next payment. That payment stops at the vacancy, so the original launcher receives nothing in **all 248** such controls. On the longest Level 2 guide the stop is payment 266, between the halfway arrival on payment 265 and the genuine endpoint on payment 530.
+
+## What observer 0 reads
+
+At Level 2 the entire local journal of observer 0 through its first credit is identical for a six-contact single lap and the 530-contact double lap. In both it sends its tag 1 to register 33 at credit 0 and receives tag 1 from register 7 on credit 1. The other observer's reported credit and first gateway agree as well. The equivalent Level 1 comparison spans 6 and 106 transfers. Pooling the relays' bilateral records resolves the paths. [Level 1 receiver journals](receivers1.json.gz) · [Level 2 receiver journals](receivers2.json.gz)
+
+**A local observation that resolves them.** On a separately prepared copy give the initially unfunded partner at triangle 0 passive reporting bit 4. Keep the grant and source ink exclusively at the original launcher. On every odd contour the partner receives the origin mark on its own first credit, adds its reporting bit and pays forward. The launcher now reads the additional bit on its own first credit. On every even contour that credit still carries only the source mark. In the Level 2 comparison, observer 0 now receives **1 on the six-contact return and 5 on the 530-contact return**. Across all 792 marked copies every paid direction and every science bit agrees with its unmarked counterpart. This is a path report controlled by a prepared resident. In particular, the source's own clock does not count 530 ticks. [Witness acquisition](marker.py) · [Level 1 witness books](marker1.json.gz) · [Level 2 witness books](marker2.json.gz)
+
+**Scope for a phase scan.** The same physical launcher can now compare a return for every nested contour, including those whose first lap exchanges the base registers. The two traversals enclose the same corners in the same sense. Transferring a single-lap phase from a double pass requires a common coherent channel, matched reference, and the same calibrated action on both traversals and both lanes. The marked copies tell the launcher which path the grant took; their retained report must be included in the coherence analysis. The ordinary second lap establishes the return path. The [phase protocol](../phase_scan/) specifies the additional measurements.
+
+Run `python3 -IBS read.py` here to check both ends of every archived payment and the replay. Run `python3 -IB acquire.py` and `python3 -IB marker.py` in the simulator environment to regenerate all native acquisitions.

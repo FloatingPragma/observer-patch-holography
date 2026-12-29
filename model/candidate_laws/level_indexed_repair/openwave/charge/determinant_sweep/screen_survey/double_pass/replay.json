@@ -1,0 +1,45 @@
+{
+  "id": "single-grant-double-lap",
+  "rows": ["OW-01"],
+  "title": "How does one grant come back from the other lane?",
+  "preparation": "Start both lanes of each nested contour occupied and pointing forward. Give one register of triangle 0 a single extra grant. Follow ordinary service through clearance in both directions and from each origin.",
+  "scope": "The relays measure actual paid contacts and a separate passive path marker. A coherent phase across both laps and the electric response of each lane remain to be tested.",
+  "frames": [
+    {
+      "label": "The funded lane comes home",
+      "substrate": "An odd number of transfers returns the grant to the other lane at triangle 0. Its ready door points forward because this was its first receipt.",
+      "observer": "Every untouched partner along the next traversal pays the next forward register. The original launcher receives the grant after exactly two laps.",
+      "clock": "The original receiver dates the return on its own first credit on both complete levels.",
+      "reading": "Across both orientations and both origins, 248 odd-contour trials gave unassisted double laps. All 544 even-contour launches returned after one lap, then paid a different door.",
+      "values": [{"label":"Odd-contour double returns","value":"248"},{"label":"Even-contour single returns","value":"544"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Stop only the second traversal",
+      "substrate": "Vacate the unused partner of the first relay while leaving its originally visited register occupied.",
+      "observer": "The grant still reaches the other base register after one lap. Its following payment stops at the vacant relay.",
+      "clock": "All 248 odd trials have a first credit at the other base register and no credit at the original launcher.",
+      "reading": "On the longest test the blocked payment is number 266. The unblocked grant reaches its launcher at payment 530 without another release.",
+      "values": [{"label":"Payment into the vacancy","value":"266"},{"label":"Unblocked return transfer","value":"530"}],
+      "evidence": "read.py"
+    },
+    {
+      "label": "Compare observer zero's two books",
+      "substrate": "Compare the forwards six-contact and 530-contact guides at Level 2, launching from register 0.",
+      "observer": "On both guides 0 pays register 33 and receives its own tag from register 7. Its complete local journal through that receipt matches.",
+      "clock": "The return is credit 1. The foreign date and reported first door also agree.",
+      "reading": "Pooling the relay books recovers the two different contact counts. A single local credit does not measure either path length.",
+      "values": [{"label":"Short return","value":"6"},{"label":"Long return","value":"530"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Get a report on the same credit",
+      "substrate": "Give the unfunded co-located resident passive bit 4 on a separate mounting. Keep the single science grant and its own marker at register 0.",
+      "observer": "On the long guide the other resident receives and forwards the tag with bit 4 joined. The short guide comes back before that joint report is made.",
+      "clock": "Observer 0 reads the difference at its first credit, without consulting the intermediate relays.",
+      "reading": "Every paid direction agrees with the unmarked control. This comparison reads a path marker; the electric phase scan needs a coherent reference and an independently qualified charge on both lanes.",
+      "values": [{"label":"Short-guide tag","value":"1"},{"label":"Long-guide tag","value":"5"}],
+      "evidence": "marker.py"
+    }
+  ]
+}
