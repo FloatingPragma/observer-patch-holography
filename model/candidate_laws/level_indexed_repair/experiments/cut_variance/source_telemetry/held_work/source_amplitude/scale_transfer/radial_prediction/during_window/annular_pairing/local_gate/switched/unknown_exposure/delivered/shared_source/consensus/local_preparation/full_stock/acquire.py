@@ -45,8 +45,23 @@ def release(bank, interior):
     return first, h
 
 
-def trial(base, prior, region, gates, wired, early, late, which, arm, raw, ref, bins):
-    active = classify(prior) == which
+def trial(
+    base,
+    prior,
+    region,
+    gates,
+    wired,
+    early,
+    late,
+    which,
+    arm,
+    raw,
+    ref,
+    bins,
+    *,
+    classify_local=classify,
+):
+    active = classify_local(prior) == which
     budget = Counter(
         {h: 3 * (rig["SEAL"] * n + rig["TOTAL"]) for h, n in wired[2].items()}
     )
@@ -140,7 +155,10 @@ def trial(base, prior, region, gates, wired, early, late, which, arm, raw, ref, 
     )
 
 
-def run():
+def run(
+    policies=("twelve", "eleven-other", "eleven-first", "thirteen"),
+    classify_local=classify,
+):
     cold = radial["Settlement"](
         radial["prepare"](202, seed=1500, stock=4, reverse_priority=True)
     ).advance()
@@ -161,7 +179,7 @@ def run():
         prior = bytes(base.words(2)[opening[2] :])
         early, late = (rig["funding"](raw[k]) for k in ("early", "late"))
         wired = rig["wiring"](sites, gates)
-        for gate in ("twelve", "eleven-other", "eleven-first", "thirteen"):
+        for gate in policies:
             books[f"{arm}/{m}/{gate}"] = trial(
                 base,
                 prior,
@@ -175,8 +193,9 @@ def run():
                 raw,
                 refs[key]["before"],
                 bins,
+                classify_local=classify_local,
             )
-    assert len(books) == 128
+    assert len(books) == 32 * len(policies)
     return books
 
 

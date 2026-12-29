@@ -13,6 +13,7 @@ def build():
     reader["weak_doublet"]()
     error, other = reader["fifth_turn"]()
     apertures = run_path(str(HERE / "two_apertures/read.py"))["compare"]()
+    orbit = run_path(str(HERE / "two_apertures/orbit/read.py"))["compare"]()
     destinations, lengths, witnesses = zip(*measurements)
     values = lambda sequence: ", ".join(map(str, sequence))
     return {
@@ -61,6 +62,18 @@ def build():
                 "values": [{"label": "Forwarded per six, five preparations", "value": values(apertures["forwardedOfSix"])},
                            {"label": "Final opposite hits per six", "value": values(apertures["throughOpposite"])},
                            {"label": "Pooled joint counts reproduced", "value": str(apertures["pooledPredictions"])}],
+            },
+            {
+                "label": "Follow repeated turns on one release",
+                "evidence": "two_apertures/orbit/README.md",
+                "substrate": "A single grant launches ten turns on one guide. Use the first arc from each of forty starts as a standard. In separate trials put two apertures between consecutive turns.",
+                "observer": "On the pole-11 then pole-1 trial, 1057 and 673 forward two of six releases. The two next checkpoints receive them and forward neither. Opening the final bank restores both payments.",
+                "clock": "Compare successive paid transfers on the same release, checked at both ends. Their order identifies each arc.",
+                "reading": "Every subsequent arc matches its calibrated first arc. The two fitted qubit frames predict a joint fraction of 2/15 if each filter sharply prepares its selected state. The measured zero tests that prediction on these guides.",
+                "values": [{"label": "First arcs used for calibration", "value": str(orbit["calibrationArcs"])},
+                           {"label": "Held subsequent arcs matched", "value": str(orbit["heldContinuingArcs"])},
+                           {"label": "First then second forwarded, of six",
+                            "value": values(orbit["paidFirstThenSecondOfSix"]["11/1"])}],
             },
         ],
     }

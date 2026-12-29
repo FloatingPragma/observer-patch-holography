@@ -28,6 +28,7 @@ def build():
     delay["compare"]()
     delay["timing_controls"]()
     reader("delay_bracket", "roundtrips.py")["compare"]()
+    reader("delay_bracket/reciprocal")["check"]()
     marks = delay["load"](LAB / "delay_bracket/outer-books.json.gz")
 
     def clock(route):
@@ -138,6 +139,17 @@ def build():
                 "values": [value("Second branch decoded", "36 of 36"),
                            value("Assignments × field settings × orders", "6 × 3 × 2"),
                            value("Reference removed, incident packets", "identical")],
+            },
+            {
+                "label": "Exchange the pilot and receiver clock roles",
+                "evidence": "../delay_bracket/reciprocal/README.md",
+                "substrate": "Keep the original three paid science tickets and signed prices. The pilot encloses the middle’s reply, then the middle encloses the pilot’s return. Move three driver receipts from before that return to after it.",
+                "observer": "On either signed return, one pilot interval encloses two middle intervals. In the reverse inquiry one middle interval encloses three pilot intervals. The diverted science path leaves just one enclosed middle interval.",
+                "clock": "Both initiators read one receipt interval between issue and reply. Each counts the other station’s enclosed intervals from matched tickets.",
+                "reading": "At least one station’s receipt periods must vary on the early-receipt trials. Moving the same driver receipts after the reply permits constant periods. An absolute duration still needs a physical standard.",
+                "values": [value("Minimum longest/shortest period ratio, returned", "√6"),
+                           value("Minimum ratio, diverted", "√3"),
+                           value("Wrong-payer gate, reverse answers", "0")],
             },
         ],
     }

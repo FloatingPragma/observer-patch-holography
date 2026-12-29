@@ -1,0 +1,232 @@
+{
+  "annulus": {
+    "directions": {
+      "compensated": {
+        "entropyLn2Ln3": [
+          4,
+          -4
+        ],
+        "weights": [
+          -1,
+          -1,
+          2,
+          2,
+          -1,
+          -1,
+          0,
+          0,
+          1,
+          1,
+          -2,
+          -2,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "equal_score": {
+        "entropyLn2Ln3": [
+          0,
+          0
+        ],
+        "weights": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1
+        ]
+      },
+      "null": {
+        "entropyLn2Ln3": [
+          0,
+          0
+        ],
+        "weights": [
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "sibling": {
+        "entropyLn2Ln3": [
+          0,
+          0
+        ],
+        "weights": [
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "placementsPerGate": {
+      "eleven-first": 4,
+      "issue/1": 1,
+      "issue/2": 1,
+      "receipt/1": 1,
+      "receipt/2": 1,
+      "thirteen": 4,
+      "twelve": 4
+    },
+    "positivePlacementCounts": [
+      64,
+      48,
+      72,
+      72
+    ]
+  },
+  "baseline": {
+    "directions": {
+      "compensated": {
+        "entropyLn2Ln3": [
+          0,
+          -4
+        ],
+        "weights": [
+          -1,
+          -1,
+          2,
+          2,
+          -1,
+          -1,
+          0,
+          0,
+          1,
+          1,
+          -2,
+          -2,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "equal_score": {
+        "entropyLn2Ln3": [
+          0,
+          0
+        ],
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          -1
+        ]
+      },
+      "null": {
+        "entropyLn2Ln3": [
+          0,
+          0
+        ],
+        "weights": [
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "sibling": {
+        "entropyLn2Ln3": [
+          0,
+          0
+        ],
+        "weights": [
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "placementsPerGate": {
+      "eleven-first": 4,
+      "issue/1": 1,
+      "issue/2": 1,
+      "receipt/1": 1,
+      "receipt/2": 1,
+      "thirteen": 4,
+      "twelve": 4
+    },
+    "positivePlacementCounts": [
+      64,
+      48,
+      72,
+      72
+    ]
+  }
+}

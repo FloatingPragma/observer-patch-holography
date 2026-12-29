@@ -1,0 +1,551 @@
+{
+  "exposures": {
+    "donor 2": {
+      "attempts": 32,
+      "countOnceFull": {
+        "annulus": true,
+        "baseline": true
+      },
+      "measuredCutVariance": [
+        "31/64",
+        "31/64",
+        "1"
+      ],
+      "pairCovariance": [
+        "0",
+        "0",
+        "0",
+        "5/128",
+        "-3/128",
+        "-1/256"
+      ],
+      "pairedCutVariance": [
+        "143/256",
+        "111/256"
+      ],
+      "placementRepeats": [
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        1,
+        1,
+        3,
+        3,
+        2,
+        2
+      ],
+      "sharedWeights": {
+        "annulus": [
+          "1/4",
+          "1/8",
+          "3/8",
+          "1/4"
+        ],
+        "baseline": [
+          "1/4",
+          "3/4"
+        ]
+      },
+      "sourceVariance": [
+        "1/4",
+        "15/64",
+        "63/256",
+        "63/256"
+      ]
+    },
+    "equal placements": {
+      "attempts": 16,
+      "countOnceFull": {
+        "annulus": false,
+        "baseline": true
+      },
+      "measuredCutVariance": [
+        "1/2",
+        "1/2",
+        "1"
+      ],
+      "pairCovariance": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "pairedCutVariance": [
+        "1/2",
+        "1/2"
+      ],
+      "placementRepeats": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sharedWeights": {
+        "annulus": [
+          "1/4",
+          "1/4",
+          "1/4",
+          "1/4"
+        ],
+        "baseline": [
+          "1/4",
+          "3/4"
+        ]
+      },
+      "sourceVariance": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ]
+    },
+    "equal variance at full stock": {
+      "attempts": 960,
+      "countOnceFull": {
+        "annulus": true,
+        "baseline": true
+      },
+      "measuredCutVariance": [
+        "113/240",
+        "15/32",
+        "481/480"
+      ],
+      "pairCovariance": [
+        "0",
+        "0",
+        "0",
+        "1/64",
+        "1/64",
+        "1/960"
+      ],
+      "pairedCutVariance": [
+        "1/2",
+        "1/2"
+      ],
+      "placementRepeats": [
+        60,
+        36,
+        25,
+        15,
+        90,
+        54,
+        50,
+        30,
+        90,
+        54,
+        50,
+        30,
+        135,
+        81,
+        100,
+        60
+      ],
+      "sharedWeights": {
+        "annulus": [
+          "1/4",
+          "1/8",
+          "3/8",
+          "1/4"
+        ],
+        "baseline": [
+          "1/4",
+          "3/4"
+        ]
+      },
+      "sourceVariance": [
+        "15/64",
+        "15/64",
+        "15/64",
+        "15/64"
+      ]
+    },
+    "independent -3/16": {
+      "attempts": 256,
+      "countOnceFull": {
+        "annulus": false,
+        "baseline": false
+      },
+      "measuredCutVariance": [
+        "11/32",
+        "1/2",
+        "27/32"
+      ],
+      "pairCovariance": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "pairedCutVariance": [
+        "31/64",
+        "23/64"
+      ],
+      "placementRepeats": [
+        3,
+        3,
+        3,
+        3,
+        5,
+        5,
+        5,
+        5,
+        21,
+        21,
+        21,
+        21,
+        35,
+        35,
+        35,
+        35
+      ],
+      "sharedWeights": {
+        "annulus": [
+          "1/16",
+          "3/16",
+          "7/16",
+          "5/16"
+        ],
+        "baseline": [
+          "1/16",
+          "15/16"
+        ]
+      },
+      "sourceVariance": [
+        "1/4",
+        "1/4",
+        "15/64",
+        "7/64"
+      ]
+    },
+    "independent 0": {
+      "attempts": 240,
+      "countOnceFull": {
+        "annulus": true,
+        "baseline": true
+      },
+      "measuredCutVariance": [
+        "104/225",
+        "31/64",
+        "13631/14400"
+      ],
+      "pairCovariance": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "pairedCutVariance": [
+        "263/576",
+        "759/1600"
+      ],
+      "placementRepeats": [
+        10,
+        10,
+        6,
+        6,
+        20,
+        20,
+        12,
+        12,
+        15,
+        15,
+        9,
+        9,
+        30,
+        30,
+        18,
+        18
+      ],
+      "sharedWeights": {
+        "annulus": [
+          "1/4",
+          "1/8",
+          "3/8",
+          "1/4"
+        ],
+        "baseline": [
+          "1/4",
+          "3/4"
+        ]
+      },
+      "sourceVariance": [
+        "1/4",
+        "15/64",
+        "2/9",
+        "6/25"
+      ]
+    },
+    "independent 3/16": {
+      "attempts": 384,
+      "countOnceFull": {
+        "annulus": false,
+        "baseline": false
+      },
+      "measuredCutVariance": [
+        "31/72",
+        "7/16",
+        "125/144"
+      ],
+      "pairCovariance": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "pairedCutVariance": [
+        "3/8",
+        "31/72"
+      ],
+      "placementRepeats": [
+        21,
+        21,
+        7,
+        7,
+        63,
+        63,
+        21,
+        21,
+        15,
+        15,
+        5,
+        5,
+        45,
+        45,
+        15,
+        15
+      ],
+      "sharedWeights": {
+        "annulus": [
+          "7/16",
+          "1/16",
+          "5/16",
+          "3/16"
+        ],
+        "baseline": [
+          "7/16",
+          "9/16"
+        ]
+      },
+      "sourceVariance": [
+        "1/4",
+        "3/16",
+        "3/16",
+        "35/144"
+      ]
+    }
+  },
+  "matchedMargins": {
+    "matched donor marginals": {
+      "annularCellSlopes": [
+        -4,
+        0,
+        4,
+        0
+      ],
+      "annularEntropyCoefficientsLn3over2AndLn2": [
+        -4,
+        0
+      ],
+      "baselineEntropyCoefficientLn3": -4,
+      "measuredCutVarianceSlopes": [
+        0,
+        -8
+      ],
+      "programme": "prescribed exposure over the sixteen measured placements",
+      "testedProbabilityStep": "1/256"
+    },
+    "second matched placement programme": {
+      "annularCellSlopes": [
+        0,
+        4,
+        0,
+        -4
+      ],
+      "annularEntropyCoefficientsLn3over2AndLn2": [
+        0,
+        4
+      ],
+      "baselineEntropyCoefficientLn3": 0,
+      "measuredCutVarianceSlopes": [
+        -8,
+        0
+      ],
+      "programme": "prescribed exposure over the sixteen measured placements",
+      "testedProbabilityStep": "1/256"
+    },
+    "within-cell control": {
+      "annularCellSlopes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "annularEntropyCoefficientsLn3over2AndLn2": [
+        0,
+        0
+      ],
+      "baselineEntropyCoefficientLn3": 0,
+      "measuredCutVarianceSlopes": [
+        0,
+        0
+      ],
+      "programme": "prescribed exposure over the sixteen measured placements",
+      "testedProbabilityStep": "1/256"
+    }
+  },
+  "receiptExamples": {
+    "0/4": {
+      "gross": [
+        34,
+        32
+      ],
+      "marks": [
+        [
+          1951,
+          3905
+        ],
+        [
+          1993,
+          3947
+        ],
+        [
+          2033,
+          3987
+        ]
+      ],
+      "reportTickets": 936
+    },
+    "0/6": {
+      "gross": [
+        40,
+        38
+      ],
+      "marks": [
+        [
+          2033,
+          3987
+        ],
+        [
+          2083,
+          4037
+        ],
+        [
+          2131,
+          4085
+        ]
+      ],
+      "reportTickets": 1401
+    },
+    "0/tag": {
+      "gross": [
+        1,
+        0
+      ],
+      "marks": [
+        [
+          2131,
+          4085
+        ],
+        [
+          2135,
+          4089
+        ],
+        [
+          2138,
+          4092
+        ]
+      ],
+      "reportTickets": 45
+    },
+    "blank/4": {
+      "gross": [
+        0,
+        0
+      ],
+      "marks": [
+        [
+          1946,
+          3895
+        ],
+        [
+          1956,
+          3905
+        ],
+        [
+          1966,
+          3915
+        ]
+      ],
+      "reportTickets": 204
+    },
+    "blank/6": {
+      "gross": [
+        0,
+        0
+      ],
+      "marks": [
+        [
+          1966,
+          3915
+        ],
+        [
+          1978,
+          3927
+        ],
+        [
+          1990,
+          3939
+        ]
+      ],
+      "reportTickets": 306
+    },
+    "blank/tag": {
+      "gross": [
+        0,
+        1
+      ],
+      "marks": [
+        [
+          1990,
+          3939
+        ],
+        [
+          1993,
+          3942
+        ],
+        [
+          1997,
+          3946
+        ]
+      ],
+      "reportTickets": 45
+    }
+  }
+}

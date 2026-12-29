@@ -63,3 +63,5 @@ python -IBS roundtrips.py
 ```
 
 To check the three timing bounds, run `lake env lean /absolute/path/to/DelayBracket.lean` from RER’s `Lean/` directory.
+
+The two stations also exchange roles. Each encloses the other’s forwarding wait on its own receipts. [Continuing experiment](reciprocal/README.md)
