@@ -84,6 +84,39 @@ theorem constant_lapse_control (r μ t : ℝ) (hr : 0 < r) :
     field_simp [ne_of_gt hr]
     ring
 
+/-- The average of the two radial null contractions in rest-frame units,
+multiplied by r². The opposite directions cancel the mixed component. -/
+def nullPair (r f df q : ℝ) := rest r f df + radial r f q
+
+theorem null_pair_identity (r f df q : ℝ) :
+    nullPair r f df q = r * (f*q - df) := by
+  unfold nullPair rest radial
+  ring
+
+/-- A one-sided null reading and a spatial survey suffice for a strictly
+inward release. No numerical timelike boost or assumed Newton coupling. -/
+theorem inward_of_null_floor (r f df q d e : ℝ) (hr : 0 < r)
+    (survey : d ≤ df) (reading : -e ≤ nullPair r f df q)
+    (sensitivity : e < r*d) : 0 < inward f q := by
+  rw [null_pair_identity] at reading
+  have hs := mul_le_mul_of_nonneg_left survey hr.le
+  have h : 0 < r * (f*q) := by nlinarith
+  have hp : 0 < f*q := pos_of_mul_pos_right h hr.le
+  unfold inward
+  linarith
+
+/-- Both compared shells can share an unknown spatially constant clock rate
+only if the null-pair response offsets the entire spatial log-ratio. This
+is the endpoint error test after integrating the static annulus identity. -/
+theorem outer_rate_exceeds_inner (logClockRatio logShape integral lower e : ℝ)
+    (transfer : 2*logClockRatio = logShape + integral)
+    (survey : lower ≤ logShape) (reading : -e ≤ integral) (sensitivity : e < lower) :
+    0 < logClockRatio := by linarith
+
+assert_no_sorry null_pair_identity
+assert_no_sorry inward_of_null_floor
+assert_no_sorry outer_rate_exceeds_inner
+
 /-- Choose a moving-observer sensitivity from independently bounded errors.
 Both sides of this equivalence use the same error budget at the selected boost. -/
 theorem required_boost (r t μ em e₀ e₁ : ℝ) (hr : 0 < r) (ht : 0 < t) :
