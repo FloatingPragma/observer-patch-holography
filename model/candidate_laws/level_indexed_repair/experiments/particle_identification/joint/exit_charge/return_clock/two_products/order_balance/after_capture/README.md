@@ -57,6 +57,10 @@ matching is assumed.
 
 ## 2b · What another observer can verify
 
+The [delivered clock comparison](RECEIPT.md) lets two observers
+distinguish the two clean assignments and flag a meeting. With one
+ordinary bit at a relay, the high reference can do this alone.
+
 On the early choice the joined, ordered contact words at **every**
 station reproduce the published A-then-B experiment. B actually
 launched first here. The late choice reproduces B-then-A. This

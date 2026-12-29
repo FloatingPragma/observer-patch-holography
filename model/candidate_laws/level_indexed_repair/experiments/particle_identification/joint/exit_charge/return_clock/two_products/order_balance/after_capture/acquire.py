@@ -14,7 +14,7 @@ LAB = runpy.run_path(str(HERE.parent / "continuation.py"))
 S = LAB["S"]
 
 
-def run(level, width, reverse):
+def mounting(level, width, reverse):
     cold, ids, sites, roster = LAB["mounting"](level, width)
     if reverse:
         priority = cold.priority.copy()
@@ -26,9 +26,19 @@ def run(level, width, reverse):
         for u in sites:
             roster[u][1] = [by_id[j] for j in priority[ids[u]] if j >= 0]
     assert cold.settled and not (cold.credit + cold.debit).any()
+    return cold, ids, sites, roster
+
+
+def run(level, width, reverse):
+    cold, ids, sites, roster = mounting(level, width, reverse)
 
     def panel(bank):
         return LAB["threshold_panel"](bank, ids, sites, roster)
+
+    return forks(cold, ids, sites, roster, panel)
+
+
+def forks(cold, ids, sites, roster, panel):
 
     def pay(bank):
         start = bank.credit + bank.debit

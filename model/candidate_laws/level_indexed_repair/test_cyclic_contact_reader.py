@@ -73,3 +73,11 @@ def test_later_admission_changes_partner_after_the_same_capture():
     assert len({candidate for candidate, partner in pairs}) == 1
     assert len({partner for candidate, partner in pairs}) == 2
     assert sum(pairs.values()) == 8
+
+
+def test_reference_does_not_assign_a_partner_in_a_mixed_arrival():
+    path = ROOT.parents[1] / "return_clock/two_products/order_balance/after_capture/stamps.py"
+    readings = runpy.run_path(str(path))
+    totals = readings["verify"]()
+    assert totals["comparisons"] == 192 and totals["joint"] == 16
+    assert [totals["one receipt", k] for k in ("low", "high", "unresolved")] == [4, 8, 4]
