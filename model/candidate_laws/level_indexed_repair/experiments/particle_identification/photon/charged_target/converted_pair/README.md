@@ -12,6 +12,8 @@ On [two selectable apertures](STAR.md), the same receiver reads (+1,−1) modulo
 
 The [six-door face reading](FACE_DEPOSIT.md) changes from 3 to 4 to 3 on B’s round trip to T. All holdings and all signed bond counts return to their earlier values while T keeps +1.
 
+[A remote clock predicts the B, D and X readings](B_PROBE.md) from two outside standards and distinguishes X from three D grants. [Complete outlet counts](B_RATES.md) bound the rates achievable with any positive mixture of their readings.
+
 [Counting arrivals over a whole interval](CATCH_CURRENT.md) recovers the incoming and outgoing totals at each of X’s three doors, including a return trip with zero net change.
 
 [A thirteen-station survey at X](CATCH_FIELD.md) separates the face changes at arrival from the work its neighbour can buy after capture.
