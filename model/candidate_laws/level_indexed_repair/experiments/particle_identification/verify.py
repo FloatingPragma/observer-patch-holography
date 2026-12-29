@@ -9,6 +9,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 READERS = (
     "energy/recoil/equal_impulse/incoming/shared_clock/bridge.py",
+    "energy/rest_pair/isotope/spatial/differential_recoil/free_coast/two_packets/waves.py",
     "energy/rest_pair/isotope/spatial/differential_recoil/free_coast/two_packets/read.py",
     "energy/recoil/equal_impulse/incoming/shared_clock/read.py",
     "energy/recoil/equal_impulse/incoming/common_ruler/read.py",
