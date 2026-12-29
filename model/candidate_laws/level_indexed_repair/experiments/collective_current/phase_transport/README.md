@@ -17,6 +17,9 @@ branch while either single launch gets through.
 exactly like separate launches. [What the later pages
 reveal](PAGES.md) tests their earlier encounter with
 the same readers on two sphere levels.
+[Opposite arrivals](STORAGE.md) change a persistent
+local reading. Shortening the prepared region breaks
+the late comparison on both levels.
 
 One unit moved and two first doors turned at launch. Their
 combined effect can travel indefinitely in a repeating

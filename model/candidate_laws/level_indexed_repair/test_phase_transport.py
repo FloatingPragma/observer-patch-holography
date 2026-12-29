@@ -293,3 +293,63 @@ def test_detector_transfers_to_the_complete_sphere():
         test["date"](bytes([11, 8, 3]))
     with pytest.raises(AssertionError):
         test["date"](bytes([11, 0, 27]))
+
+
+def test_response_on_both_panels():
+    storage = run_path(str(ROOT / "storage.py"))
+    storage["certification"]()
+    for panel in storage["PANEL"]:
+        keys = storage["calibration"](panel)
+        assert len(keys) == 12
+        assert storage["predict"](panel, keys, dict.fromkeys(panel, ())) == "missing"
+        # A complete but foreign local cycle must not default to the nearest reading.
+        foreign = (3, 0, 4, 1, 5, 2) * 5
+        assert storage["predict"](panel, keys, dict.fromkeys(panel, foreign)) == "unknown"
+    assert storage["setting"](3, 1, 1, 2) == (3, 1, False)
+    assert storage["setting"](4, 0, 1, 2) == (3, 1, False)
+    assert storage["setting"](4, 1, 1, 2) == (3, 1, True)
+
+
+def test_opening_from_independent_tables():
+    native = run_path(str(ROOT / "storage_run.py"))
+    proof = native["proof"]
+    for j in range(5):
+        for bit in (0, 1):
+            supply = native["initial"](3, j, bit)
+            rows = proof["challenge"](j, bit, 0, 0)
+            for x in set(supply).union(proof["PATCH"], *rows[:4]):
+                u = proof["lane"](x)
+                actual = supply.get(x, proof["moving"]["TABLE"][u][x[1] % 6])
+                assert proof["departure"](rows, x, u) == actual
+            assert sum(rows[0].values()) == sum(rows[1].values()) == j + bit
+
+
+def test_paid_storage_on_both_levels():
+    storage = run_path(str(ROOT / "storage.py"))
+    stats = storage["audit"]()
+    for level in (5, 202):
+        assert stats[level, "early"] == 540
+        assert stats[level, "prefixes"] == 7020
+        assert stats[level, "escape"] == 36
+        assert stats[level, 2, "right"] == 540
+        for mode in range(3):
+            assert not stats[level, "removed", mode, "both"]
+    for k in (0, 1, 3):
+        assert stats[202, k, "right"] == 540
+    assert (stats[5, "agree"], stats[202, "agree"]) == (0, 540)
+    assert stats[5, 0, "unknown"] == stats[5, 3, "unknown"] == 540
+    assert (stats[5, 1, "wrong"], stats[5, 1, "right"], stats[5, 1, "unknown"]) == (66, 42, 432)
+
+
+def test_extent_and_matched_ticket():
+    storage = run_path(str(ROOT / "storage.py"))
+    stats = storage["study"]()
+    assert stats["same books"] == 2520
+    assert stats["short"] == 8
+    for level, size, expected in ((5, 15, 0), (202, 15, 0), (202, 21, 172),
+                                  (202, 24, 180), (202, 25, 180)):
+        assert stats[level, size, "both"] == expected
+        assert stats[level, size, "exit", 0] == 180
+        assert stats[level, size, "exit", 1] == (0 if size == 15 else 180)
+        assert stats[level, size, "sender"] == stats[level, size, "prior"] == 180
+        assert stats[level, size, "ticket", 10, 9] == stats[level, size, "ticket", 10, 10] == 6

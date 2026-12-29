@@ -170,6 +170,8 @@ The page distinguishes preparations through prior
 activity. It gives no evidence that the clock rate
 changed. The experiment establishes neither proper time
 nor a stable species, electric charge, spin or mass.
+The [opposed inputs](STORAGE.md) show how the extent
+of the preparation can change a later reading.
 The agreement across sizes concerns this prepared
 signal alone. A larger excitation restricted to Level
 202 remains possible.
