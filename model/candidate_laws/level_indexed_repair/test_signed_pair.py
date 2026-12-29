@@ -37,6 +37,7 @@ def test_outside_agreement_requires_the_measured_order():
     isolated("""
 from runpy import run_path
 p = run_path("pair_bounds.py")
+assert sum(p["polarities"]().values()) == 510
 table = p["chart"]()
 assert p["returns"](table) == 40320
 try:

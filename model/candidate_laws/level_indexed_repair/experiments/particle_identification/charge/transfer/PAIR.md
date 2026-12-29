@@ -40,6 +40,20 @@ Delete the four payments incident to W. In the remaining directed graph of payme
 
 Thus eight payments are necessary and sufficient for the first meeting away from W. At eight the recipient must be on the opposite lane. Nine are necessary and sufficient for a destination of nonzero stock coefficient. These bounds concern the specified meter and release, independently of any particle interpretation.
 
+## 2a · Can both signs travel through the same station?
+
+**No single station on this meter can pass either sign on demand in the next payment.** Fix its cold holding and ready door. In two separate trials require exactly one free task there, the whole signed change there and opposite signs between trials. Allow the station to use different exits. For a transfer in one ordinary payment, the payer must return to zero change and the payee must receive the sign. Assume no other simultaneous payment.
+
+| Stations | Coefficients of the three neighbours | Possible nonzero signs at the station | Of these, how many can the next issue transfer? |
+|---:|---|---:|---:|
+| 36 | 0, 0, 0 | 2 | 0 |
+| 42 | −1, 0, +1 | 1 | 1 |
+| 7 | all +1 or all −1 | 2 | 1 |
+
+These are local upper bounds. They allow every ready door even if the global preparation cannot reach it. At the 36 stations the stock and the door both enter the reading. Every outgoing payment transfers zero. At the other 49, receipts change no local sign. Count the negative sum of the coefficients paid out since the cold opening. Each full turn contributes zero. With three different coefficients the two partial sums are either equal or one is zero. With a repeated coefficient \(r\) they are \(-r\) and \(r\), but only \(r\) can leave. Outside these 85 stations the inventory is identically zero.
+
+[The finite check](pair_bounds.py) independently evaluates the calibrated price offsets before and after each issue for all 85 stations, two cold holdings, three initial doors and three current doors. Thus 43 stations can display either sign in this relaxation and **none** can forward both. A nonzero transfer lands at one of the 36, so the very next single payment cannot carry it onward intact. A measurement of transport across a region can instead include residues at several addresses and several payments. That is a different test, still requiring a response independent of the launch apparatus.
+
 ## 2b · Why passive observation misses a sign
 
 Compare the split release with two grants at C. Allow arbitrary common exterior residents of zero or one and arbitrary exterior ready doors. Require a single continuing surplus, no later grants or marks and the measured cyclic orders. Outside W and C even pooling all compact payment journals cannot distinguish these preparations. The proof includes later visits through the launch sites.

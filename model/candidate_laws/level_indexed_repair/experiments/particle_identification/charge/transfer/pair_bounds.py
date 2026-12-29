@@ -1,5 +1,6 @@
 """Finite checks for the passive ambiguity and transfer of the prepared chart."""
 
+from collections import Counter
 from functools import cache
 from math import factorial
 from pathlib import Path
@@ -68,6 +69,37 @@ def returns(rows):
     return count
 
 
+def polarities():
+    """Relax reachability. Compare every ready door at exactly one free task."""
+    offsets = reader["shifts"]
+    counts = Counter()
+    assert len(offsets) == 85
+    for u, b in offsets.items():
+        recipients = [q.get(v, 0) for v in near(u)]
+        for n in (0, 1):
+            for cold in range(3):
+                shown, moved = set(), set()
+                for ready, paid in enumerate(recipients):
+                    before = ((2 - n) * q.get(u, 0) + b[ready] - b[cold]) % 3
+                    after_issue = ((1 - n) * q.get(u, 0) + b[(ready + 1) % 3] - b[cold]) % 3
+                    # Independently sum the actual sequence of payees. Full
+                    # cycles sum to zero. This also covers arbitrary initial
+                    # holdings at each of the zero-weight relays.
+                    debits = sum(recipients[(cold + i) % 3] for i in range((ready - cold) % 3))
+                    if u not in q:
+                        assert before == -debits % 3
+                    assert (before - after_issue) % 3 == paid
+                    if before:
+                        shown.add(before)
+                        if not after_issue:
+                            moved.add(before)
+                assert len(moved) <= 1
+                counts[tuple(sorted(recipients)), len(shown), len(moved)] += 1
+    assert counts == {((0, 0, 0), 2, 0): 36 * 6, ((0, 1, 2), 1, 1): 42 * 6,
+                      ((1, 1, 1), 2, 1): 3 * 6, ((2, 2, 2), 2, 1): 4 * 6}
+    return counts
+
+
 def chart():
     # A shorter route between two neighbours of W would need a triangle
     # or a square. Check even the contacts that lead to collectors.
@@ -110,4 +142,5 @@ def chart():
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run with assertions enabled.")
+    print(polarities())
     print(returns(chart()), "return orders")
