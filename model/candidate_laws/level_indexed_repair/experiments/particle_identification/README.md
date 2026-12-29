@@ -6,6 +6,8 @@
 
 On the optical guide one neutral admission leaves [opposite local changes](photon/charged_target/converted_pair/README.md) readable together on a later receipt. After the negative reading reaches D, the single surplus cannot move the entire pair to two new stations. A funded detector produces both output signs in the dark. One receiver [distinguishes two launch orders](photon/charged_target/converted_pair/MOTION.md) at fixed directed counts.
 
+Observer 32674317 reads [the two signs on one six-valued calibration](photon/charged_target/converted_pair/STAR.md) using matched copies. A diverted pulse gives only the negative sign in the two surveyed regions. Changing the local holding at D can preserve that regional sign while moving its spendable unit to N.
+
 Three independent nine-channel Compton comparisons can determine target mass ratios on a common reciprocal-energy scale without measuring individual angles. On Level 202, using the target’s next task price gives an equal-mass prediction that misses a held comparison by one grant. [Scattering test on the same counted release](photon/charged_target/recoil_spectrum/README.md)
 
 On a six-station Level 202 ring a released surplus carries the entire measured signed change through two consecutive payments. The forward and reverse tracks work for both signs. At the next contact the traveller and a residue at the departing station share the change. Eighteen separately priced terminal tasks set the electrical-identification question precisely: does this signed work predict how the same released excitation responds to an independently prepared field? [Measured tracks and detector calibration](joint/exit_charge/README.md)

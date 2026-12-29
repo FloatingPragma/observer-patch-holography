@@ -8,6 +8,8 @@
 
 [One receiver measures a 144-slot phase](PHASE.md) on both outputs. Positive, negative and neutral donors give identical receiver words at fixed entry. The two output readings can imitate opposite unit charges at quarter exposure. An independently calibrated sixteenth-turn exposure would distinguish that interpretation.
 
+On [two selectable apertures](STAR.md), the same receiver reads (+1,−1) modulo six after one unpumped release. Bypassing T gives (0,−1). A separate funded relay takes opposite signs to the same hub, where independent local task prices locate their full difference.
+
 ### The free flight and the local measurements (2a, 2b)
 
 Continue the [counted optical flight](../README.md) through B = 32676891 to T = 32676884. T returns the unit to B, B pays D = 32676894, and D pays vacant N = 32676893. No further science grant enters. Each station records its own issues and receipts. The two original circulation senses and physical collars three and four give the same final comparison on this prepared Level 202 guide. The exterior is parked.
