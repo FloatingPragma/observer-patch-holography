@@ -28,4 +28,6 @@ With full turns, even the first science contact overshoots the final signed resp
 
 The static positive-spectrum implication still applies under its [stated representation](../README.md). The individual flight dates exclude the specified common positive diffusion response even with a single moving grant. They also resolve a handed transient associated with the guide's cyclic door order. Identifying electromagnetic propagation or the intrinsic helicity of a photon requires a corresponding field or polarization measurement on the travelling excitation.
 
+The [three-catcher follow-up](three_clocks/README.md) tests whether separate emitter and detector delays explain directional timing. The [mirror-opening control](reflection/README.md) locates where the guide stops mirroring a single flight.
+
 Run `python3 -IBS read.py` here to check every bilateral book. In the scientific environment, `python -IB acquire.py` replays all 11,520 trials.

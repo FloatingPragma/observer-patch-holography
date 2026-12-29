@@ -1,0 +1,78 @@
+{
+  "id": "three-catcher-reciprocity",
+  "rows": [
+    "OW-29",
+    "OW-30"
+  ],
+  "title": "Five routes predict the sixth arrival time",
+  "preparation": "Release one grant per trial from three sources. Each of three catchers opens its book with a payment from its own motor. All sources use the same 320 door openings.",
+  "scope": "A calibration test for signals on this guide. The cyclic door order accounts for the directional timing. Measuring light or matter waves requires a field or phase comparison on the same flight.",
+  "frames": [
+    {
+      "label": "Count every direction",
+      "substrate": "Use three senders and their three exterior catchers on the six-station ring.",
+      "observer": "Each catcher receives the same total from either remote source. The other launches exit elsewhere.",
+      "clock": "Each motor continues to pay its catcher through the end of the trial, even when the science grant misses.",
+      "reading": "Terminal delivery alone passes the reciprocal test.",
+      "values": [
+        {
+          "label": "Launches per source",
+          "value": "320"
+        },
+        {
+          "label": "One direction",
+          "value": "24"
+        },
+        {
+          "label": "Reverse",
+          "value": "24"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Hide one timed route",
+      "substrate": "Allow a different delay at every source and every detector, and a reciprocal delay for each pair.",
+      "observer": "Five means forecast the held delivery from 32670721 to 32674310. This catcher also dates that actual arrival.",
+      "clock": "Calibrate each receiver on direct single-contact trials. Two clock schedules reproduce the comparison.",
+      "reading": "The measured delay is shorter than the reciprocal forecast.",
+      "values": [
+        {
+          "label": "Predicted mean",
+          "value": "8"
+        },
+        {
+          "label": "Measured mean",
+          "value": "7/2"
+        },
+        {
+          "label": "Difference",
+          "value": "9/2"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Compare early arrivals",
+      "substrate": "At each receiver, consider the two incoming directions with equal final delivery counts.",
+      "observer": "Every catcher already has more of the early direction by its third calibrated interval. Each later gate preserves the ordering.",
+      "clock": "Any strictly increasing dating at each catcher preserves the shorter mean on this finite enrollment.",
+      "reading": "When each extra interval halves the weight of a hit, a reciprocal channel with separate source and detector filters predicts a directional product ratio of one.",
+      "values": [
+        {
+          "label": "By interval three",
+          "value": "21 / 8"
+        },
+        {
+          "label": "Terminal product ratio",
+          "value": "1"
+        },
+        {
+          "label": "Time-weighted ratio",
+          "value": "7.38"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}
