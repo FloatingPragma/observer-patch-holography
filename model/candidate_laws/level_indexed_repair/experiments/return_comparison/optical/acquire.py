@@ -47,6 +47,11 @@ def run(width, sense, flip, arm, m, n, empty, reverse):
         hand[ids[u]] = peers(u).index(v)
     if flip:
         priority[ids[T]] = priority[ids[T], ::-1].copy()
+    return release(mesh, ids, starts, stock, hand, priority, roster, sense, arm, caught, reverse)
+
+
+def release(mesh, ids, starts, stock, hand, priority, roster, sense, arm, caught, reverse):
+    """Reproduce every optical entry before starting the downstream instrument."""
 
     cold = LAB["SP"]["Settlement"](
         replace(mesh, stock=stock, hand=hand, priority=priority)

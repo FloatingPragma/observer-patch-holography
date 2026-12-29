@@ -57,6 +57,7 @@ def check(panels, reports):
     assert len(panels) == len(reports) == 2
     expected = {f"{q}/{q-1}/10/{arm}" for q, arm in
                 product((1, 2), ("both", "miss", "no-marker"))}
+    first = None
     for panel, results in zip(panels, reports, strict=True):
         assert set(results) == expected
         assert all(len(rows) == 4 for rows in results.values())
@@ -97,7 +98,7 @@ def check(panels, reports):
                         len(classified[u, v, "pooled"])) for u, v in PAIRS]
             assert [a for a, b, c in summary] == [2, 3, 4, 4]
             assert [c for a, b, c in summary] == [3, 3, 6, 6]
-            if not i and panel is panels[0]:
+            if first is None:
                 first = summary
             assert summary == first
     return first

@@ -17,6 +17,8 @@ The final law remains open.
 [Opening and predictions](PLAN.md) · [Derivation](MECHANISM.md) ·
 [Clock transfer around the ring](listeners/README.md) ·
 [Recover a date with its contact hidden](listeners/GAPS.md) ·
+[Which optical flight did the observer time?](optical/README.md) ·
+[Duration bounds from arrival order](optical/RESOLUTION.md) ·
 [Search without aligned hands](SURVEY.md) · [Bilateral records](books.json.gz)
 
 ## 1 · What goes around the ring?
