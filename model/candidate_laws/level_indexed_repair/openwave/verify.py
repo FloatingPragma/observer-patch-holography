@@ -25,11 +25,14 @@ def run():
         "annihilation/quiet/time_gate.py",
         "annihilation/threshold/replay.py",
         "annihilation/radiation_work/cards.py",
+        "annihilation/radiation_work/assignments/cards.py",
+        "annihilation/radiation_work/late_report/cards.py",
+        "annihilation/radiation_work/late_report/one_rail/read.py",
         "charge_profile/terminal_work/replay.py",
         "meson_comparison/read.py",
     ):
         subprocess.run([sys.executable, "-I", "-B", str(HERE / script)], check=True)
-    print("31 observer comparisons checked, including terminal work, collector losses and vertex controls")
+    print("31 observer comparisons checked, including funding assignments, late observers and vertex controls")
 
 
 if __name__ == "__main__":

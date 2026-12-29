@@ -1,0 +1,102 @@
+{
+  "id": "late-source-report",
+  "title": "What did a late observer hear?",
+  "rows": [
+    "OW-08"
+  ],
+  "preparation": "At opening 2 on the changed analyzer, fund sources A and B. Once both units have been absorbed, give 1281 three fresh units. One payment goes to the previously silent 7296.",
+  "scope": "The native report identifies a source schedule on a calibrated menu. The order of the launches and the positions of the marks affect what the listener can infer.",
+  "frames": [
+    {
+      "label": "Open the listener’s first record",
+      "substrate": "Observer 1281 makes a full paid turn after collection. Each of its three neighbours receives one payment.",
+      "observer": "7296 receives its first ticket from 1281 in all three source preparations.",
+      "clock": "The three alternatives are timed by local mixer and collection events.",
+      "reading": "The direction and combined payload agree. The retained page supplies the independently dated source record.",
+      "values": [
+        {
+          "label": "Earlier entries at 7296",
+          "value": "0, 0, 0"
+        },
+        {
+          "label": "Incoming words",
+          "value": "3b, 3b, 3b"
+        }
+      ]
+    },
+    {
+      "label": "Read the author’s date",
+      "substrate": "The original travels from 1666 through 1671 and 1664 to the reporting payer.",
+      "observer": "The listener reads the author and credit when the original first entered that author’s book.",
+      "clock": "1666 dates the source record. 7296 receives the copy on its own credit 1.",
+      "reading": "The three dates identify joint release, A after B’s first mixer intake, or A after B’s absorption on this opening.",
+      "values": [
+        {
+          "label": "Author 1666’s credits",
+          "value": "1, 2, 3"
+        },
+        {
+          "label": "Relay chain",
+          "value": "1666, 1671, 1664, 1281, 7296"
+        }
+      ]
+    },
+    {
+      "label": "Reverse the first launch",
+      "substrate": "Release A first. Fund B on the first mixer intake or after A clears. Independently move the third label from 1671 to 1281 on the original schedules.",
+      "observer": "7296 reads an identical first page in both A-first cases and the joint launch. Moving the third mark preserves the three payloads but changes the author.",
+      "clock": "All these reports arrive on the listener’s credit 1.",
+      "reading": "The dates distinguish three specified preparations. A single page cannot establish that two source units met.",
+      "values": [
+        {
+          "label": "1666 dates after reversing launch",
+          "value": "1, 1"
+        },
+        {
+          "label": "Authors with the mark at 1281",
+          "value": "1664, 1664, 1664"
+        }
+      ]
+    },
+    {
+      "label": "Compare a source’s first entry",
+      "substrate": "Switch off the funding and marks at both original sources. Fund 1285 and 1666 together. Move a local mark or deliver one unmarked payment to the writer before launch.",
+      "observer": "7296 receives every original date and page again. Observer 1679 distinguishes the families with the direction of its first ticket.",
+      "clock": "The listener receives on credit 1. The real source first pays on credit 0. In all three replacements it first receives on credit 1.",
+      "reading": "The late copy plus one source notebook identifies all six preparations in this comparison. With one starting resident, an ordinary payment before any receipt independently witnesses external funding there.",
+      "values": [
+        {
+          "label": "Matching writer credits",
+          "value": "1, 2, 3"
+        },
+        {
+          "label": "First word at 1679, original / replacement",
+          "value": "09 / 3d"
+        },
+        {
+          "label": "First word at 7296 in all six cases",
+          "value": "3b"
+        }
+      ],
+      "evidence": "substitute/README.md"
+    },
+    {
+      "label": "Measure the four source budgets",
+      "substrate": "At each source use matched copies at both ends of the science interval. One pilot receipt funds two opportunities to pay. A second receipt closes the window.",
+      "observer": "1679, 1689, 1285 and 1666 each count one issue in the basic assay and two with an extra grant.",
+      "clock": "Each site counts issues between two pilot receipts on its own clock. All science payments come from the original unprobed release.",
+      "reading": "With one measured resident at both endpoints each observer’s issues minus receipts gives its external grants. The four sources distinguish the two histories that 7296 alone cannot separate.",
+      "values": [
+        {
+          "label": "Grants in the original",
+          "value": "1, 1, 0, 0"
+        },
+        {
+          "label": "Grants in the replacement",
+          "value": "0, 0, 1, 1"
+        }
+      ],
+      "evidence": "source_work/README.md"
+    }
+  ]
+}

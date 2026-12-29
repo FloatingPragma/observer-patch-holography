@@ -77,6 +77,7 @@ def deck():
                     ),
                 ],
             },
+            json.loads((HERE / "origin/card.json").read_bytes()),
         ],
     }
 
