@@ -2,9 +2,9 @@
 
 **Two emitters each issued twice. Reversing their admission order changed which two catchers recorded a deposit in the same release.** The two emitters' own science books agreed word for word. At the end, all twelve stations had the same task prices, every contact had carried the same number of payments, and every station had received the same number of credits. Only observer **33363969** had a different ordered science book when the two stages were joined. [Native books and price panels](books.json.gz) · [Preparation and controls](PLAN.md)
 
-The [delayed admission](after_capture/README.md) changes the reference
-partner after B's candidate has already arrived. It tests which
-conclusions transfer to a single capture.
+The [whole-sphere transfer](after_capture/README.md) checks the
+delayed reference on Level 1 and bounds the error of an estimate
+made at capture.
 
 ### What the observers recorded (2a, 2b)
 

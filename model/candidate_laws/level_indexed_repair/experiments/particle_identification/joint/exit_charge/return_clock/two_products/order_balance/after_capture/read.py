@@ -79,6 +79,29 @@ def trace(group, row, reference):
     return {i-6: q[0] for i, q in live.items() if q}, tuple(sequence)
 
 
+def compare_direct(data):
+    """Compare the two v0.1 acquisitions at each paid cut, before decoding."""
+    parallel = load(HERE.parent / "late_reference/books.json.gz")
+    for ours, other in zip(data["202"], parallel["groups"], strict=True):
+        assert ours["sites"][:12] == parallel["ring"] + parallel["rim"]
+        # A drain has no issuing book. One roster retains its physical
+        # address while the other records the sink as an empty slot.
+        mapped = {
+            u: [[None if v == 33358365 else v for v in out], inc]
+            for u, (out, inc) in other["roster"].items()
+        }
+        assert ours["roster"] == mapped
+        for key in ("early", "late"):
+            row = ours["runs"][key]
+            cuts = [ours["prefix"], *row["before"], *row["after"]]
+            events = other["cases"]["direct/" + key]["events"]
+            paid = [e for e in events if "words" in e]
+            assert cuts == [e["words"] for e in paid]
+            for prices_here, cut in ((ours["captured"], paid[0]), (row["final"], paid[-1])):
+                for u, tasks in prices_here.items():
+                    assert tasks == [[r[0], r[1], r[4], r[5]] for r in cut["panel"][u]]
+
+
 def verify():
     data = load(HERE / "books.json.gz")
     prior = load(HERE.parent / "continuation.json.gz")
@@ -90,6 +113,7 @@ def verify():
         "meeting": {4: 4, 3: 3, 2: None, 1: None},
     }
     assert set(data) == {"1", "202"}
+    compare_direct(data)
     totals = Counter()
     for level, groups in data.items():
         assert len(groups) == 2

@@ -1,4 +1,4 @@
-# Change the partner after B's direct deposit
+# The delayed partner test on a complete small sphere
 
 **At the first capture every payment in the experiment is already
 identical across the two continuations. Choosing when to fund A
@@ -11,6 +11,16 @@ This is a test of the [two-order measurement](../README.md) under
 level-indexed repair v0.1. It separates a property measurable at
 capture from a later interpretation of a pair. It leaves the physical
 mass measurement and the final law open.
+
+The [independent Level 202 experiment](../late_reference/README.md)
+also includes a paid trigger. For its two direct programmes we
+compare all six early and eight late frames byte for byte, at both
+priorities. The capture and final prices agree for all eighteen
+catcher tasks. One roster names drain 33358365 where the other
+marks a sink. This is a replication of the same preparation.
+Here we transfer the intervention to a complete Level 1 sphere,
+include a simultaneous arrival without a trigger and bound the
+minimum error of any estimate made at capture.
 
 ## 1 and 2a · A single start
 
