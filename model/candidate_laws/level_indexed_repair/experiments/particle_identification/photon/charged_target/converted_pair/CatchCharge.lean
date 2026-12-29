@@ -40,4 +40,28 @@ theorem mixture {d ε f q : ℝ} (hd : 1 ≤ d) (reported : q ≤ -3*d+ε)
 separate charges matching D give the same total at X at every scale. -/
 theorem three_products (d : ℤ) : (-d)+(-d)+(-d) = -3*d := by omega
 
+/-- Conditional integer gains on the two X outlets: one sum from the restored
+turn, and residue zero at the actual first payee. Of all compatible gains
+the pair (−3,−5) uniquely minimizes their largest magnitude. -/
+theorem outlet_bound {a b : ℤ} (turn : a+b= -8) (residue : a % 3=0) :
+    5 ≤ max |a| |b| ∧ (max |a| |b| ≤ 5 ↔ a= -3 ∧ b= -5) := by
+  constructor
+  · by_contra! small
+    have ha := lt_of_le_of_lt (le_max_left |a| |b|) small
+    have hb := lt_of_le_of_lt (le_max_right |a| |b|) small
+    rw [abs_lt] at ha hb
+    omega
+  · constructor
+    · intro h
+      have ha := (abs_le.mp (le_trans (le_max_left |a| |b|) h))
+      have hb := (abs_le.mp (le_trans (le_max_right |a| |b|) h))
+      omega
+    · rintro ⟨rfl,rfl⟩
+      norm_num
+
+/-- Full transport at the first paid outlet is possible exactly at gain −3,
+given a common probe at X on the filled and vacant openings. -/
+theorem whole_handoff {a b : ℤ} (turn : a+b= -8) :
+    -3-a=0 ↔ a= -3 ∧ b= -5 := by omega
+
 end OPH.CatchCharge
