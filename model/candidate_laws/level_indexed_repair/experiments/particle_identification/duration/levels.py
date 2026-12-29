@@ -55,7 +55,7 @@ def compare():
         neighbours = np.where(drains[:, :, None], -1, stations)
         result = []
         for u in (0, 276):
-            links, outside = reader["collar"](rows, u, 192)
+            links, outside, _ = reader["collar"](rows, u, 192)
             result.append(reader["enclose"](links, outside, cap))
         yield r, tuple(result)
 

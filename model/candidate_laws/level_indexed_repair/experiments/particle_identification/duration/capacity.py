@@ -36,20 +36,21 @@ EDGE = (
 CAP = (1510, 2310)
 
 
-def block():
+def block(depth=DEPTH):
     """Interior contacts and boundary segment numbers in subdivision order."""
-    coords = run_path(str(HERE / "intervals.py"))["cell_coordinates"](DEPTH)
+    coords = run_path(str(HERE / "intervals.py"))["cell_coordinates"](depth)
+    width, count = 2**depth, 4**depth
     lookup = {tuple(x): i for i, x in enumerate(coords)}
     orientation = 1 - 2 * (coords.sum(axis=1) % 2)
     steps = orientation[:, None, None] * np.eye(3, dtype=int)[None, :, :]
     adjacent = (coords[:, None, :] + steps).reshape(-1, 3)
-    sides = np.array([lookup.get(tuple(x), N) for x in adjacent]).reshape(N, 3)
-    boundary, side = np.where(sides == N)
-    assert len(boundary) == 3 * 2**DEPTH
+    sides = np.array([lookup.get(tuple(x), count) for x in adjacent]).reshape(count, 3)
+    boundary, side = np.where(sides == count)
+    assert len(boundary) == 3 * width
     assert np.all(coords[boundary, side] == 0)
     segment = coords[boundary, (side + 1) % 3]
-    assert all(sorted(segment[side == i]) == list(range(64)) for i in range(3))
-    return sides, boundary, np.minimum(segment, 63 - segment)
+    assert all(sorted(segment[side == i]) == list(range(width)) for i in range(3))
+    return sides, boundary, np.minimum(segment, width - 1 - segment)
 
 
 def verify(sides, boundary, edges, pins, values, cap):

@@ -48,15 +48,19 @@ def collar(contacts, centre, radius=None):
     n = len(index)
     links = np.array([[index.get(v, n) for v in row] for row in rows])
     outside = np.array([sum(v >= 0 and v not in index for v in row) for row in rows])
-    return links, outside
+    return links, outside, list(index)
 
 
 SCALE = 10**12
 
 
-def enclose(links, outside, issue_cap=0):
+def enclose(links, outside, issue_cap=0, *, surplus=None):
     """Propose a pair of weights, then prove the two inequalities on integers."""
     n = len(links)
+    if surplus is None:
+        surplus = np.full(n, 3, dtype=np.int64)
+    assert surplus.shape == (n,) and surplus.dtype.kind == "i"
+    assert 0 <= surplus.min() <= surplus.max() <= 3
     assert not outside.any() or issue_cap > 0
     i, j = np.where(links < n)
     graph = sparse.csc_matrix((np.ones(len(i)), (i, links[i, j])), shape=(n, n))
@@ -77,11 +81,11 @@ def enclose(links, outside, issue_cap=0):
         assert (sign * (3 * weights - total - target) >= 0).all()
         # All component products fit in int64. Accumulate in Python integers.
         error = np.abs(3 * values - total[:, None]).max(axis=1)
-        limit = 9 * sum(map(int, weights)) + sign * sum(map(int, error))
+        limit = 3 * sum(map(int, weights * surplus)) + sign * sum(map(int, error))
         if sign == 1:
             edge = sum(map(int, weights * outside))
             limit += 3 * ((issue_cap + 2) // 3) * edge
-        bounds.append(sign * ((sign * limit) // SCALE) - 3)
+        bounds.append(sign * ((sign * limit) // SCALE) - int(surplus[0]))
     assert 0 <= bounds[0] <= bounds[1]
     return tuple(bounds)
 
@@ -89,17 +93,20 @@ def enclose(links, outside, issue_cap=0):
 def complete(centre, radius=192):
     assert not physical()["drain"](centre // 2)
     cap = run_path(str(HERE / "capacity.py"))["CAP"][0]
-    return enclose(*collar(neighbours, centre, radius), issue_cap=15 * cap)
+    links, outside, _ = collar(neighbours, centre, radius)
+    return enclose(links, outside, issue_cap=15 * cap)
 
 
 def opening_bounds(a):
     def contacts(u):
         return tuple(int(v) if v != a.sink else -1 for v in a.near[u])
 
-    assert np.all(a.stock[a.active] == 4)
+    def bounds(u):
+        links, outside, sites = collar(contacts, u)
+        return enclose(links, outside, surplus=a.stock[sites] - 1)
     receivers = [2 * a.names.index(h) for h in (0, 138)]
     assert all(a.active[u] for u in receivers)
-    return tuple(enclose(*collar(contacts, u)) for u in receivers)
+    return tuple(bounds(u) for u in receivers)
 
 
 if __name__ == "__main__":
