@@ -29,6 +29,9 @@ def build():
     assert len(mixed) == 18 and sum(mixed) == 0
     patterns, _ = run_path(str(HERE / "balanced_sources" / "read.py"))["audit"]()
     losses, _, checks = run_path(str(HERE / "balanced_sources" / "two_receivers.py"))["audit"]()
+    exterior = run_path(str(HERE / "balanced_sources" / "exterior" / "read.py"))
+    terminal, first, flows, _, max_error = exterior["audit"]()
+    cross = sum(count for (u, v), count in flows.items() if v is not None and u != v)
     pair = means[(0, 3), 1]
     triple = means[(0, 1, 5), 3]
     return {
@@ -107,6 +110,17 @@ def build():
                 "reading": "Any two of the six observers recover the alternating return fractions. After two calibration readings at another receiver, they also predict its other four. The reconstruction requires balanced transfers on the surveyed ring.",
                 "values": [value("Held return fractions", ", ".join(str(1 - v) for v in losses)),
                            value("Held reading checks across ten mountings", checks)],
+            },
+            {
+                "label": "Follow a return through another gate",
+                "evidence": "balanced_sources/exterior/README.md",
+                "substrate": "Use the ordinary settled patch and the gravity team's six observers. On separate copies, hold the ring and send 512 grants from each exterior neighbour. Let the exterior continue to pay.",
+                "observer": "On free release four, observer 13 paid station 24. The payment travelled via 11, 2 and 1, reaching observer 4. With the ring held, 110 of the 512 grants at 24 reached a different ring station.",
+                "clock": "13 issued the free payment at receipt %d. 4 received it at its own receipt %d. Dates at different observers are compared through the intervening bilateral tickets." % (first[3], first[4]),
+                "reading": "The earlier interior work measurements predict population returns across gates. Given the counts leaving each gate, the forecasts at all 96 receiver readings on a different opening were within one payment.",
+                "values": [value("Cross-returns on the original 64 grants", cross),
+                           value("At the six stations, then the patch sink", ", ".join(map(str, terminal["1501/0", "open", 24, 512]))),
+                           value("Maximum discrepancy over 102 readings", f"{float(max_error):.3f} payment")],
             },
         ],
     }

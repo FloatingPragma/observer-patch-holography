@@ -143,6 +143,28 @@
           "value": "4800"
         }
       ]
+    },
+    {
+      "label": "Follow a return through another gate",
+      "evidence": "balanced_sources/exterior/README.md",
+      "substrate": "Use the ordinary settled patch and the gravity team's six observers. On separate copies, hold the ring and send 512 grants from each exterior neighbour. Let the exterior continue to pay.",
+      "observer": "On free release four, observer 13 paid station 24. The payment travelled via 11, 2 and 1, reaching observer 4. With the ring held, 110 of the 512 grants at 24 reached a different ring station.",
+      "clock": "13 issued the free payment at receipt 1915. 4 received it at its own receipt 1904. Dates at different observers are compared through the intervening bilateral tickets.",
+      "reading": "The earlier interior work measurements predict population returns across gates. Given the counts leaving each gate, the forecasts at all 96 receiver readings on a different opening were within one payment.",
+      "values": [
+        {
+          "label": "Cross-returns on the original 64 grants",
+          "value": "80"
+        },
+        {
+          "label": "At the six stations, then the patch sink",
+          "value": "282, 40, 8, 5, 12, 45, 120"
+        },
+        {
+          "label": "Maximum discrepancy over 102 readings",
+          "value": "0.987 payment"
+        }
+      ]
     }
   ]
 }

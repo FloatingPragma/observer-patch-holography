@@ -20,4 +20,6 @@ Two independent equations fix both references. The remaining equations test them
 
 One receiver alone can absorb a change at its own exterior neighbour into its unknown gain even if several other neighbours already forward. The second observer removes that ambiguity on this contact graph. A different internal network with the same effective response can still give the same measurements. The inferred numbers are losses and gains of paid service on the prepared apparatus. Identifying an electric interaction and an independently measured separation in OW-20 remains open. For a gravity survey, this gives a way to check whether changes in collected flux come from the boundary or its instrument gain under the same balance assumptions.
 
+On an ordinary settled patch a grant that left through one gate returned at another. A new six-by-six forecast predicts these cross-returns on separate sources and unrestricted flights. [Same-gate assumption and measured alternative](exterior/README.md)
+
 Run `python3 -IBS two_receivers.py`. The six source contrasts in [the first experiment](README.md) use the same journals.
