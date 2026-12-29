@@ -122,13 +122,54 @@ def compare(row, reports):
     return len(PRIMARY) * 6
 
 
-def verify(rows, reports):
+def relay(row, arm, source, receiver_credit):
+    """Last source receipt certified along the three specified directed links."""
+    route = [source, (source + 1) % 6, (source + 2) % 6, 6 + (source + 2) % 6]
+    books = [bytes.fromhex(w) for w in row["arms"][arm]]
+    incoming = [i for i, w in enumerate(books[route[-1]]) if w >= 3]
+    end = incoming[receiver_credit - 1] + 1
+    for u, v in reversed(list(zip(route, route[1:]))):
+        sent = row["doors"][u].index(row["sites"][v])
+        received = 3 + row["slots"][v].index(row["sites"][u])
+        ordinal = books[v].count(received, 0, end)
+        if not ordinal:
+            return 0
+        issues = [i for i, w in enumerate(books[u]) if w == sent]
+        end = issues[ordinal - 1]
+    return sum(w >= 3 for w in books[source][:end])
+
+
+def sign_and_work(row, data):
+    sites = row["sites"]
+    for measured in data["ledger"]:
+        fwd = [[sites[5], sites[0], -1]]
+        back = [[sites[1], sites[2], 1]]
+        assert measured["changes"] == {
+            "forward": fwd, "backward": back, "both": sorted(fwd + back)
+        }
+    assert data["ledger"][1]["loss"] == data["ledger"][0]["loss"] + 1
+    answers = {}
+    for arm, pair in data["reports"].items():
+        assert len(pair) == 2
+        for seq in pair:
+            assert len(seq) == 32 and seq == sorted(seq)
+        answers[arm] = tuple(seq[2*i-1] for i, seq in enumerate(pair, 3))
+    for arm, value in zip(PRIMARY, (2, 5, 4), strict=True):
+        for i, seq in enumerate(data["reports"][arm], 3):
+            for d in range(0, 19, 6):
+                credit = 2*i + d
+                assert seq[credit - 1] == value + d
+                assert relay(row, arm, i, credit) == value + d
+    return answers
+
+
+def verify(rows, reports, trials):
     assert [(r["level"], r["phase"], r["reverse"]) for r in rows] == [
         (level, phase, rev) for level in LEVELS for phase in range(3)
         for rev in (False, True)
     ]
     limits, count = {}, 0
-    for row, pair in zip(rows, reports, strict=True):
+    for row, pair, trial in zip(rows, reports, trials, strict=True):
         assert set(pair) == set(row["arms"]) == {
             *PRIMARY, "both", "load+", "load-", "hand+", "hand-"
         }
@@ -136,10 +177,11 @@ def verify(rows, reports):
             key = row["level"], row["phase"]
             assert limits.setdefault(key, k) == k
         count += compare(row, pair)
+        sign_and_work(row, trial)
     return limits, count
 
 
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions.")
-    print(verify(load("books"), load("reports")))
+    print(verify(load("books"), load("reports"), load("sign")))
