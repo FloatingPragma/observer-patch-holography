@@ -147,8 +147,17 @@ def check(key):
             location_tests(points, future, stats)
             a, b = (paths[u,] for u in source)
             first = next((t for t in range(7) if a[t]+b[t] != future[t]), None)
-            touch = next((t for t in range(6)
-                          if set().union(*a[:t+1]) & set().union(*b[:t+1])), None)
+            # A completed turn leaves the next visitor's door unchanged.
+            visits_a, visits_b = Counter(), Counter()
+            touch = None
+            for t in range(6):
+                u, = a[t]
+                v, = b[t]
+                if u == v or visits_b[u] % 3 or visits_a[v] % 3:
+                    touch = t
+                    break
+                visits_a[u] += 1
+                visits_b[v] += 1
             assert first == (None if touch is None else touch+1)
             if first is not None:
                 stats["nonlinear"] += 1

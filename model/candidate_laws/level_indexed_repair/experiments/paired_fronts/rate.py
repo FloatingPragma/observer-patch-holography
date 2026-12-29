@@ -3,7 +3,7 @@
 from collections import Counter
 from fractions import Fraction
 import gzip
-from itertools import product
+from itertools import combinations, product
 import json
 from pathlib import Path
 import runpy
@@ -26,6 +26,16 @@ def inverse(t):
     return possible
 
 
+def fractional(t):
+    """Sharp bounds for range units per block with delays anywhere in [0,1]."""
+    assert len(t) == 3 and t[0] < t[1] < t[2]
+    limits = []
+    for i, j in combinations(range(3), 2):
+        gap = t[j]-t[i]
+        limits.append((Fraction(2*(j-i)-1, gap), Fraction(2*(j-i)+1, gap)))
+    return max(a for a, _ in limits), min(b for _, b in limits)
+
+
 def score(raw, axis, point, blocks):
     row = T["five"](raw, blocks)
     choices = inverse(row[:3])
@@ -37,6 +47,14 @@ def score(raw, axis, point, blocks):
     forecast = [{b+a*(d+e) for a, b in choices for e in (0, 1)}
                 for d in displacements]
     stats = Counter(tests=1)
+    if blocks:
+        bounds = fractional(row[:3])
+        assert bounds[0] <= 1 <= bounds[1]
+        stats["fractional"] += bounds == (1, 1)
+        # Check all five received dates against the actual mounted origin,
+        # even when a different intercept would also cover the holdouts.
+        nominal = (4+base, 6+base, 8+base, *(4+base+d for d in displacements))
+        assert all(t-d in (0, 1) for t, d in zip(row, nominal, strict=True))
     stats["missing"] += None in row
     if not choices:
         stats["rejected"] += 1
@@ -70,6 +88,7 @@ def check(key):
             for (sources, records), opening in zip(rows, expected, strict=True):
                 assert sources == opening and len(records) == 3
                 assert len({tape for _, tape, _ in records}) == 1
+                assert all(len(books) == len(data["panel"]) for _, _, books in records)
                 for i, u in enumerate(data["panel"]):
                     estimates = []
                     for axis, (_, _, raw) in enumerate(records):

@@ -83,6 +83,10 @@ def check(key):
     assert len(pairs) == 75
     stats = Counter()
     stats["chart"] = sum(reported[u] == points[u] for u in panel)
+    if key != "thin":
+        for u in panel:
+            baseline = dates(data["books"][str(u)][2])
+            assert group(baseline, 4) == 4-sum(points[u])
     launch = {}
     for trial, expected in zip(data["trials"], pairs, strict=True):
         settings, _, raw, pages = trial
@@ -92,6 +96,14 @@ def check(key):
         guess = predict(origin, beacons, readings, bits)
         stats["located"] += guess == [points[u] for u in settings]
         assert expected == (settings[0], settings[-1])
+        a, b = (points[t] for t in expected)
+        if key != "thin" and a[0] == b[0] == 0 and a[1] == -b[1] and a[1]:
+            credit = max(readings[origin][8], readings[origin][16])
+            assert (credit+2)//3 == abs(a[1])
+            assert pages[panel.index(origin)] == (credit << 32) + origin + 1
+            assert len(pages) == len(panel)+len(beacons)
+            assert sum(v % (1 << 32) == origin+1 for v in pages) == 1
+            stats["page"] += 1
         for p, tag in zip(guess, bits, strict=True):
             stats["beacon"] += group(readings[beacons[2]], tag) == (
                 group(readings[origin], 4)-sum(p))
@@ -105,7 +117,7 @@ def check(key):
         launch[expected] = observed
     if key != "thin":
         assert stats == {"chart": 19, "located": 75, "beacon": 131,
-                         "target": 2489, "completed": 5625}, stats
+                         "target": 2489, "completed": 5625, "page": 4}, stats
     return stats, launch
 
 
