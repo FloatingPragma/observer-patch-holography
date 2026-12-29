@@ -92,6 +92,56 @@ theorem band_survey {ι : Type*} (s : Finset ι) (d m : ι → ℝ) (a b : ℝ)
   intro i hi
   linear_combination (m i) * band_fraction a b (d i) ha hab
 
+/-- If every nonzero signed source lies inside the first band endpoint,
+its enclosed contribution is constant throughout that band. Sources on the
+inner boundary are included. A zero-weight entry may be anywhere. -/
+theorem compact_band {ι : Type*} (s : Finset ι) (d m : ι → ℝ) (a b : ℝ)
+    (ha : 0 < a) (hab : a < b)
+    (support : ∀ i ∈ s, m i ≠ 0 → 0 ≤ d i ∧ d i ≤ a) :
+    meanMass s d m a b = ∑ i ∈ s, m i := by
+  unfold meanMass
+  apply Finset.sum_congr rfl
+  intro i hi
+  by_cases zero : m i = 0
+  · simp [zero]
+  · obtain ⟨hd, inside⟩ := support i hi zero
+    have hsq : (d i)^2 ≤ a^2 := by
+      nlinarith only [mul_nonneg (sub_nonneg.mpr inside) (add_nonneg ha.le hd)]
+    rw [clipped_fraction _ _ _ (sub_pos.mp (sq_gap ha hab)), if_pos hsq, one_mul]
+
+/-- The two exterior bands see the same total even when signed weights have
+both signs and there is no common per-unit mass calibration. -/
+theorem compact_bands {ι : Type*} (s : Finset ι) (d m : ι → ℝ) (a b c : ℝ)
+    (ha : 0 < a) (hab : a < b) (hbc : b < c)
+    (support : ∀ i ∈ s, m i ≠ 0 → 0 ≤ d i ∧ d i ≤ a) :
+    meanMass s d m a b = ∑ i ∈ s, m i ∧ meanMass s d m b c = ∑ i ∈ s, m i := by
+  refine ⟨compact_band s d m a b ha hab support, compact_band s d m b c (ha.trans hab) hbc ?_⟩
+  intro i hi hm
+  obtain ⟨hd, inside⟩ := support i hi hm
+  exact ⟨hd, inside.trans hab.le⟩
+
+theorem compact_conserved {ι : Type*} (s : Finset ι) (d m : ι → ℝ) (a b c : ℝ)
+    (ha : 0 < a) (hab : a < b) (hbc : b < c)
+    (support : ∀ i ∈ s, m i ≠ 0 → 0 ≤ d i ∧ d i ≤ a)
+    (conserved : ∑ i ∈ s, m i = 0) :
+    meanMass s d m a b = 0 ∧ meanMass s d m b c = 0 := by
+  simpa [conserved] using compact_bands s d m a b c ha hab hbc support
+
+/-- Two readings of a common compact source with fixed gain must lie
+within twice the per-band error. Its amount need not be conserved. -/
+theorem compact_error {ι : Type*} (s : Finset ι) (d m : ι → ℝ) (a b c gain I O ε : ℝ)
+    (ha : 0 < a) (hab : a < b) (hbc : b < c)
+    (support : ∀ i ∈ s, m i ≠ 0 → 0 ≤ d i ∧ d i ≤ a)
+    (inner : |I - gain*meanMass s d m a b| ≤ ε)
+    (outer : |O - gain*meanMass s d m b c| ≤ ε) : |I-O|/2 ≤ ε := by
+  obtain ⟨inside, outside⟩ := compact_bands s d m a b c ha hab hbc support
+  rw [inside] at inner
+  rw [outside] at outer
+  have bound : |I-O| ≤ 2*ε := abs_le.mpr
+    ⟨by linarith only [(abs_le.mp inner).1, (abs_le.mp outer).2],
+     by linarith only [(abs_le.mp inner).2, (abs_le.mp outer).1]⟩
+  linarith only [bound]
+
 /-- A slow-motion reading and a light reading are averaged on the same band.
 Their combination measures spatial curvature with scale c_light²/(8π).
 The independently calibrated endpoint entropy densities may differ. -/
@@ -186,6 +236,10 @@ assert_no_sorry two_openings
 assert_no_sorry clipped_fraction
 assert_no_sorry weight_eq
 assert_no_sorry band_fraction
+assert_no_sorry compact_band
+assert_no_sorry compact_bands
+assert_no_sorry compact_conserved
+assert_no_sorry compact_error
 assert_no_sorry band_survey
 assert_no_sorry band_spatial
 assert_no_sorry shell_identity

@@ -22,6 +22,19 @@ def net(word):
     return sum(1 if (w & 7) < 3 else -1 for w in entries)
 
 
+def paired_inventories(arms, smallest):
+    # Compare all stations, including every exterior participant, on each matched mask.
+    for mask in range(8):
+        before, after = (arms[f"{mask}/{d}"] for d in (0, 3))
+        change = {}
+        for h in before.keys() | after.keys():
+            delta = net(after.get(h, "")) - net(before.get(h, ""))
+            if delta:
+                change[int(h)] = delta
+        assert change == {0: -1, 3: 1}
+        assert change.keys() <= smallest and sum(change.values()) == 0
+
+
 def stock(arms, inside, homes):
     # Register the completed fresh histories as pairs of inside and outside books.
     # Identify the preparations from the recorded net transfers before using any labels.
@@ -63,6 +76,8 @@ def read():
     cuts = list(measure["rims"](sites, geo["sink"]))
     banks = load(AREA / "books.json.gz") | load(HERE / "books.json.gz")
     assert set(banks) == {"1500", "1502", "1507", "1508"}
+    for bank in banks.values():
+        paired_inventories(bank["arms"], cuts[3][0])
     result = {seed: {str(k): stock(bank["arms"], cuts[k][0], set(sites)) for k in (3, 4, 5)}
               for seed, bank in sorted(banks.items())}
     assert [row["entropySlopeExp8"] for row in result["1502"].values()] == ["256", "1", "1"]
