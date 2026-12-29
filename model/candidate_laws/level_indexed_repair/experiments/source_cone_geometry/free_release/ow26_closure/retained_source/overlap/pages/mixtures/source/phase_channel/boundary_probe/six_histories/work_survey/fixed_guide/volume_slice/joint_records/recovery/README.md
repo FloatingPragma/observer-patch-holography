@@ -28,4 +28,6 @@ $$
 
 These are dimensionless record-level recovery errors and a reference-dependent modular interaction on the four observed outcomes. The [overlap-source theorem and physical premises](../../README.md) needs a recovery calibration for a specified physical region, its modular remainder and its ordinary gravitational coupling. A positive recovery error in this experiment supplies no lower bound on anomalous stress.
 
+An [earlier common reference](../reference/README.md) gives opposite signed contrasts in two later windows and a held comparison for an independent response.
+
 Run `python3 -ISB read.py`. It decodes both held distributions, verifies the available journal classes and Z’s paid returns, then checks the exact upper and lower certificates.
