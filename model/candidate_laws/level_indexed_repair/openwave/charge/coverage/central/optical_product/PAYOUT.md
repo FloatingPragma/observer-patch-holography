@@ -4,6 +4,8 @@
 
 This is a new paid test of [the optical team's measured handoffs](../../../../../experiments/particle_identification/photon/charged_target/converted_pair/EXTENDED.md). It uses level-indexed repair v0.1. The final law remains open. The price scale is a declared calibration. The interpretation as electric charge remains a separate question. [Plan, failed prediction and correction](PAYOUT_PLAN.md) · [Replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=optical-payout)
 
+[Follow-up with a turned relay](RELAY.md). On 72 cuts the same fixed relay gives 44 correct answers. P recovers all 72 with a reference on each copy.
+
 ## 2a · Two questions for one receiver
 
 Prepare the Level 202 flight from 1940 with D's first door set to B, N or X. The incoming payments through B→D are identical across those three preparations. Pause on D's first receipt or after D's first unrestricted payment. All readings below use fresh copies at these cuts.
