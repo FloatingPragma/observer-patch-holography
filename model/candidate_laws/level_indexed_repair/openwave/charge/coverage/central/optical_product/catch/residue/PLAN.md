@@ -1,0 +1,8 @@
+# Three listening positions · OW-01 and OW-12
+
+**2a, 2b · Before collecting new books.** Start on the release from 1940 after D pays X and clearance ends. On matched copies let B, N, D and X work along with their outer neighbours T, Z and R. Prime empty N and Z and add three grants at D. L listens while X receives repeated test grants, U while B receives them, and V while N receives them. Record two full cycles of forty questions.
+
+* The finite table predicts 18 hits per 40 questions with 15 circular arrangements at each listener. Train by varying just T, Z and R with total at most five. Predict three connected groups from the books alone, labelled by the blank, one T and two T. D should act oppositely to T, and B, N and X preserve the class. Three dated positions should support fifteen joint answers.
+* Compare equal budgets A = five D grants, H = one X, two B and two D, J = one X and four B. Predict agreement of A and H and of neither with J. Check the earlier signed reading on the same cuts. Include 2B versus D, five B versus blank and three D versus X+B and X+2B. At eight B, eight X, eight N and three D predict identical dated follow-ups even though the earlier integer varies. Keep all setup receipts as a control. Test the electric interpretation separately.
+
+**Follow-up before its acquisition.** Checking partial records predicts a sharp resolution threshold. With only 38 dated intervals per listener every common reading collapses. At 39 intervals all 15 positions become available. Test equal doses BBB and DTT on the original clearance. At L the first 38 answers should coincide. The final two should be gap-hit and hit-gap, respectively. Check the other two listeners on separate copies and keep their setup books.

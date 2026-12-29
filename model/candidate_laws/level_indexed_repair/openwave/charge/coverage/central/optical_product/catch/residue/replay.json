@@ -1,0 +1,96 @@
+{
+  "id": "three-listeners",
+  "title": "Which answers survive a change of listener?",
+  "rows": [
+    "OW-01",
+    "OW-12"
+  ],
+  "preparation": "Let D pay X after the Level 202 release from 1940. On separate copies, L, U and V count payments while a different neighbour supplies each listener’s clock.",
+  "scope": "Three observers recover a common count without assigning charges to their inputs. Whether an electric probe reads that count remains open.",
+  "frames": [
+    {
+      "label": "Learn the patterns",
+      "substrate": "With seven stations working, vary the grants at T, Z and R. Ask each listener the same question 40 times on its copy.",
+      "observer": "L listens for X, U for B and V for N. Every listener records 18 hits. The slots of those hits change.",
+      "clock": "A closing payment ends each question. First ignore where the repeating pattern started.",
+      "reading": "Join patterns from the same preparation. The listeners find three groups. Call them 0, 1 and 2 using the blank, one T grant and two T grants.",
+      "values": [
+        {
+          "label": "Training preparations",
+          "value": "56"
+        },
+        {
+          "label": "Patterns per listener",
+          "value": "15"
+        },
+        {
+          "label": "Common answers",
+          "value": "3"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Which two agree?",
+      "substrate": "Use five grants in each test. A puts all five at D. H puts one at X, two at B and two at D. J puts one at X and four at B.",
+      "observer": "If B contributes zero, A should agree with H. If B contributes half as much as D, A should agree with J. Both forecasts value X at three D grants.",
+      "clock": "Read the repeating pattern at each listener, then compare with the earlier two-listener instrument.",
+      "reading": "A and H agree on both instruments. J differs. The three new listeners learned their patterns without any of these three tests.",
+      "values": [
+        {
+          "label": "A, H, J on the earlier instrument",
+          "value": "5, 5, 3"
+        },
+        {
+          "label": "A, H, J on the three patterns",
+          "value": "1, 1, 0"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Watch the 39th answer",
+      "substrate": "Compare three grants at B with one at D and two at T. Keep the starting position of the clock this time.",
+      "observer": "L gets the same first 38 answers. On the next question L hears a gap for three B and a hit for D plus two T.",
+      "clock": "Each count uses L’s own closing receipts.",
+      "reading": "Across all 960 positions, 38 questions leave no distinction all three listeners can recover independently. With 39 they can agree on 15 positions.",
+      "values": [
+        {
+          "label": "39th answer for three B",
+          "value": "Gap"
+        },
+        {
+          "label": "39th answer for D and two T",
+          "value": "Hit"
+        },
+        {
+          "label": "Common answers at 39",
+          "value": "15"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Keep all the dates",
+      "substrate": "Compare the dated readings with the earlier integer detector on the same preparations. Test one X, one B and a single D separately.",
+      "observer": "X and B both move the 15-position reading by six. Only X moves the earlier integer. D advances both by one.",
+      "clock": "The two instruments retain different information on their own clocks.",
+      "reading": "Exactly three answers survive on both instruments. Two B grants cannot copy one D on this count. An independent electric comparison is still needed to interpret that difference.",
+      "values": [
+        {
+          "label": "Shared answers",
+          "value": "3"
+        },
+        {
+          "label": "One D on the circular count",
+          "value": "2"
+        },
+        {
+          "label": "Two B on the circular count",
+          "value": "0"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}
