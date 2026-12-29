@@ -152,3 +152,11 @@ def test_opposite_launch_signs_on_identical_local_clock_books():
         (33360944, 33360993, 33360998): 2,
     }
     assert isolated("composite/neighbours.py") == ["126"]
+
+
+def test_timed_grants_and_two_unit_clock_probe():
+    counts, = isolated("composite/echo_check.py")
+    assert literal_eval(counts) == {
+        ("after", 1): 18, ("local", 1): 18, ("after", 2): 6, ("local", 2): 6,
+        "one": 1260, "same": 18, "miss": 6,
+    }
