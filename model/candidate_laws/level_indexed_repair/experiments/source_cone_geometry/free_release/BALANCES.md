@@ -22,3 +22,5 @@ Compare an ordinary source and a reference on independently matched shells at th
 For example, a static round exterior with $f=1-2m_s/r-\Lambda r^2/3$ and $w$ proportional to $f$ has $a=m_s/r^2-\Lambda r/3$. The common term cancels at matched radius even if both absolute accelerations are outward. An inward source-induced change and absolute inward acceleration are different observations. A change of the background term between preparations or a mismatch of areal radii needs its own bound. Equal screen labels alone leave areal-radius matching open. The calculation uses no adjustment to a screen constant.
 
 [Paper theorem and physical premises](https://github.com/FloatingPragma/observer-patch-holography/blob/185db38c7c/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L3469) · [Lean certificate](ExteriorBalance.lean)
+
+[Two optical readings and a held release on a third shell](HELD.md) describe complementary tests for OW-27 and OW-28 using the same calibrated motions.

@@ -19,3 +19,5 @@ The identity permits arbitrary nonnegative integer doses, starting door position
 These are admitted units of work. A mass interpretation needs an independent energy or inertia calibration. An excess-gravity prediction also needs independently ranged motion and light. [Exact meter](read.py) · [Results](readings.json) · [Preparation](PLAN.md)
 
 Run `python3 -ISB read.py` for the rational reader and `python3 -IB acquire.py` to remount the 22 runs. [Observer records and independent funding](books.json.gz)
+
+[Counting crossings of nested boundaries](shell_flux/README.md) recovers the admitted work in all nine contact shells on these same 22 clearings, including the two cases that tie at the outer rim.
