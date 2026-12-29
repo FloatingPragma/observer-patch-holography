@@ -1,0 +1,7 @@
+# Does ordinary clearance move the calibrated reading? · OW-01, OW-12
+
+Use the [compensated turns](../README.md) at workers 0 and 8 on all three whole Level 0 placements. Enrol every pair of zero through three preparation turns. The cut has the same holdings for every pair. Include copies with zero and three turns as controls for a full turn. The remote calibration predicts a difference of the second turn count minus the first modulo three.
+
+Open all working doors under ordinary repair, with no further source grant, pilot payment or timed service. At clearance ask each worker its first payable door on a separate copy. Without the two emitters’ books, sum the calibrated door changes at the other workers relative to the cleared zero-turn pair. Check the complementary sum at the two emitters, after unblinding, and check the restored stocks. The collector has zero weight. A complete transfer requires the exterior alone to read the prepared difference with zero residual at the emitters. Record any cases where even the two emitters’ ready doors have returned individually. Also withhold all five first payees to test a farther comparison.
+
+First test the timing control on the already recorded matched copies. The payee of one fresh issue from each emitter should identify its prepared side despite retiming. Compare the information in those addressees with the sum of the two individually received stock increments. Neither the addresses nor the modulo-three stock calibration is assumed to be an electric response.
