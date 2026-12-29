@@ -11,6 +11,7 @@ READERS = (
     ("charged_target/read.py",),
     ("path_parity/read.py",),
     ("charged_target/mark_read.py",),
+    ("charged_target/backward_energy/read.py",),
     ("charge_assay/read.py",),
     ("field_release/flight_probe/read.py",),
     ("flight_field_energy/read.py",),
