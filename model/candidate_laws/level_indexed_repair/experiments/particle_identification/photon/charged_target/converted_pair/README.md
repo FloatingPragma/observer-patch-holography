@@ -12,6 +12,8 @@ On [two selectable apertures](STAR.md), the same receiver reads (+1,−1) modulo
 
 The [six-door face reading](FACE_DEPOSIT.md) changes from 3 to 4 to 3 on B’s round trip to T. All holdings and all signed bond counts return to their earlier values while T keeps +1.
 
+[A thirteen-station survey at X](CATCH_FIELD.md) separates the face changes at arrival from the work its neighbour can buy after capture.
+
 ### The free flight and the local measurements (2a, 2b)
 
 The [larger outlet and first-payment comparison](EXTENDED.md) follows the same incident flight with D facing each of its three recipients. Paying X leaves +2 at D and delivers −3 to X.
