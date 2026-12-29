@@ -1,0 +1,5 @@
+# One proven clock interval inside the outward five-payment signal
+
+Freeze W’s 14th narrow-collar query and the ordered W–B–…364123–…364116–…364119–C path already seen with three A grants. The five recorded payments must be the successive working tickets of that route, and every issuer must have only the new W launch among the fresh causal roots. Count W receipts that follow its initial send, have independent pilot issuers, and provably precede C’s acceptance of the fifth payment. A full tick interval requires two consecutive such credits. Check all changes, including the query-off records and both source histories. The checks use local order and signed transfers only.
+
+Apply the same fixed programmes to both histories. For a single emitter at A, C or Z, compare 1 through 6, 9 and 12 grants. For paired emitters at A+C and A+Z, compare each independently paid 1, 3 and 6 grants, including unequal choices. Prepay every declared initial grant together and run unrestricted native service to clearance. No later intervention occurs. Pairwise clock marks may have distinct outside origins; keep the classification from the tapes.

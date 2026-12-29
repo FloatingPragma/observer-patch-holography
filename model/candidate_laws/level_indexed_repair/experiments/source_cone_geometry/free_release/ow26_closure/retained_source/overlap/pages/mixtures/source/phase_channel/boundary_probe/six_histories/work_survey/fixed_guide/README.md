@@ -20,3 +20,5 @@ The determinants $\det(D_0,D_L-D_0)$ lie in $(-1.092,-1.090)\,10^{-7}$ and $(1.1
 Independence alone still allows $q$ to drift between samples. With $u=pq$, the [reader](read.py) constructs two independent narrow-collar mixtures with identical means at $(p,q)$ approximately (.51004925,.47033955) and (.53004925,.52966045), and a second such pair on the wide collar.
 
 The supplied writer grants, paid work ruler and the chosen six-history region define the scope. Identifying the record distribution this way does not establish a proper-area response or an acceleration. Run `python3 -ISB read.py` to audit the [tapes](books.json.gz) and rational enclosures. Run `python3 -IB acquire.py` in the simulator environment for native reacquisition.
+
+With the guide frequency and mean work volume fixed, the two collars give positive area slopes at dose 96 and different required entropy gains. [Held calibration](volume_slice/README.md)

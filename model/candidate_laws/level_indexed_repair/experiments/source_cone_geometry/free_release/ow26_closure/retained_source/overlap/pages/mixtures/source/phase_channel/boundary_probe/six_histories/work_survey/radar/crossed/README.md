@@ -19,3 +19,5 @@ The [reader](read.py) orders local journal entries and pairs every bilateral tic
 All four qualifying marks are unordered with B’s actual query receipt and its first reply issue in the shared causal order. In the six joint runs, no W receipt at all is strictly bracketed by the issue and acceptance of an individual bilateral ticket. The comparisons establish elapsed clock readings during the exchange. They leave the allocation between transmission, service and waiting open. No scheduler index enters the clock reading.
 
 Run `python3 -ISB read.py` for the [bilateral ticket audit](books.json.gz) and `python3 -IB acquire.py` in the simulator environment for native reacquisition.
+
+A [five-payment outward signal](transit/README.md) contains an independent pilot mark. A later delivery contains a whole W clock interval after its payer has received both inputs.
