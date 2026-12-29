@@ -2,6 +2,10 @@
 
 **Two emitters each issued twice. Reversing their admission order changed which two catchers recorded a deposit in the same release.** The two emitters' own science books agreed word for word. At the end, all twelve stations had the same task prices, every contact had carried the same number of payments, and every station had received the same number of credits. Only observer **33363969** had a different ordered science book when the two stages were joined. [Native books and price panels](books.json.gz) · [Preparation and controls](PLAN.md)
 
+The [whole-sphere transfer](after_capture/README.md) checks the
+delayed reference on Level 1 and bounds the error of an estimate
+made at capture.
+
 ### What the observers recorded (2a, 2b)
 
 A is 33360896 and B is 32674305. Start from the same six-resident ring. Supply a pair of ordinary grants to one emitter. Read the separate catcher receipts once the bank has settled, then supply two grants to the other emitter on **that continuing bank**, retaining the earlier deposits and doors. Each emitter makes both its issues at local receipt credit zero. The enrollment supplies the stage boundaries. For the simultaneous-funding control there is one stage with four deposits. A capture count by itself would leave the two cohorts unspecified.
@@ -44,3 +48,5 @@ A later admission switches the companion assigned to an already captured candida
 The direct candidate deposits can each reach two separately monitored exits. Comparing them across recoil choices gives a momentum-ratio test without a flight-time calibration. [Paid deflections and mass-shell test](deflection/README.md)
 
 An independent conserved charge can now be read on the same four releases. All four filled catchers gain work with zero local charge increment in this meter. [Source, guide and catcher comparison](charge_balance/README.md)
+
+A passive guide now sends a payment to a third observer only when both inputs arrive. Independent local prices measure the work lost at the gate and gained outside it. [Reaction at capture](guide_work/README.md)

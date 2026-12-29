@@ -26,6 +26,11 @@ def build():
         ))
         for position in (3, 4, 2)
     ]
+    optical_path = "../../../../../../photon/charged_target/backward_energy"
+    optical = run_path(str(HERE / optical_path / "read.py"))
+    returned = optical["compare"]()
+    ceiling, _, _ = optical["limits"]()
+    returned_payees = sorted({str(site) for site, _, _ in returned})
     return {
         "id": "guide-recoil",
         "title": "Can three guide probes establish a two-product recoil?",
@@ -71,6 +76,17 @@ def build():
                 "clock": "Each witness counts its own receipts over the second batch. Both partner orders, both steering settings and the source-off control preserve these final counts. Initial prices and ordered books can differ.",
                 "reading": "If weaker signals always mean farther from that witness, the three funded stations cannot lie on one line in a stationary Euclidean reconstruction. An independent range calibration and sharp outgoing bearings are still needed to test a recoil impulse.",
                 "values": witnesses,
+            },
+            {
+                "label": "A separate optical test returns to its last payer",
+                "evidence": optical_path + "/README.md",
+                "substrate": "On a separate Level 202 mounting, 1940 funds the optical pulse and the final contact leads to 32676884. Two prepared target settings send it straight back through the incoming door.",
+                "observer": "Each last payer confirms its own returning payment. A local substitute gives the same two target words. The target’s measured ternary sign changes in both cases.",
+                "clock": "32676884 receives its first science credit and issues on that same credit. This establishes the order. A physical reversal of light and a calibrated return energy are separate measurements.",
+                "reading": "If the initial target is a resting electron, forward light is the only input, and no guide supplies the missing energy or momentum, directly backward light can carry at most 255.5 keV. The experiment records a returning payment and leaves its physical energy open.",
+                "values": [value("Confirmed returning payees", " / ".join(returned_payees)),
+                           value("Return cases across the two circulations", len(returned)),
+                           value("Predicted ceiling using the 511 keV anchor", f"{float(ceiling):g} keV")],
             },
         ],
     }

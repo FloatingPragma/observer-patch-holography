@@ -27,3 +27,5 @@ On matched copies, reporting a constant one for both prices preserves the total 
 With both prices, a difference of at most five bits gives **at least 0.00144747195 nats of total entropy increase**. Six bits permit a sign reversal in the extremal construction of the previous proof. These are bounds on richer finite descriptions that carry the indicated records. Applying one to the physical source region still requires identifying the region, establishing readability there and bounding its unresolved entropy difference. The extra reporting apparatus can itself carry the distinction. This test prices specified contact tasks in grants. A length, mass or gravitational strength needs an independent calibration.
 
 Run `python3 -IB acquire.py` for the 32 native price-and-report trials. Run `python3 -ISB read.py` to pair all 128 signal frames, verify the constant control and check the admitted classes and the exact entropy inequalities.
+
+[Spending the reported prices](WORK.md) tests which future payments 103 can predict after the reporters finish.

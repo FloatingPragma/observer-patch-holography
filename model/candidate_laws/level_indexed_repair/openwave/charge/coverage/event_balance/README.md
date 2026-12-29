@@ -17,6 +17,8 @@ On the shared fourteen-grant preparation the final price lists differ at **0, 1,
 
 Four of the nine local electric contrasts suffice if charge is additive in stock and ready doors with stable outlet gains. Two independent four-worker formulas predict the same source difference. Separately, the fourth probe that 35 funds after the deposit has left brings back a date that identifies the prior source. A compensating grant can hide its order from 35 until a second observer reports. [Four-worker comparison](local_calibration/README.md) · [Paid return and local clock records](return_dates/README.md)
 
+A direct experiment at three workers can now perform the local door settings in the four-worker calibration. Two native changes of collector placement also test whether the original comparison travels between installations. Every registered contact can be tested with three working payees, and four homes predict the held home-0 lane difference. [Three paid local turns](local_calibration/turns/README.md) · [Returning payment from a former collector](working_return/README.md) · [Cross-placement test](portable_charge/README.md)
+
 ## Six grants amplify the difference between two charge assignments
 
 Give six consecutive grants at 0 from the original opening, clearing between them. The first three exit through **34, 32, 36**. The next three exit through **35, 33, 37**. On the same continuing bank we independently purchased all 38 three-door price lists before, between and after those two groups. Here is the sum of the costs of paying a specified local door once at every worker.

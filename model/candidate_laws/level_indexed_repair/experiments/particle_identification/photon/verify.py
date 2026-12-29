@@ -9,7 +9,12 @@ import sys
 HERE = Path(__file__).resolve().parent
 READERS = (
     ("charged_target/read.py",),
+    ("path_parity/read.py",),
+    ("charged_target/recoil_spectrum/read.py",),
+    ("charged_target/recoil_spectrum/series_read.py",),
+    ("charged_target/recoil_spectrum/chords.py",),
     ("charged_target/mark_read.py",),
+    ("charged_target/backward_energy/read.py",),
     ("charge_assay/read.py",),
     ("field_release/flight_probe/read.py",),
     ("flight_field_energy/read.py",),
@@ -70,6 +75,9 @@ READERS = (
 )
 ACQUISITIONS = (
     ("charged_target/acquire.py",),
+    ("path_parity/acquire.py",),
+    ("charged_target/recoil_spectrum/acquire.py",),
+    ("charged_target/recoil_spectrum/series.py",),
     ("charged_target/mark_acquire.py",),
     ("charge_assay/acquire.py",),
     ("field_release/flight_probe/acquire.py",),
