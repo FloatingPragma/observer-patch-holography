@@ -8,7 +8,8 @@ the surrounding traffic reversed both directions of travel.
 An incomplete launch also fooled the short detector.
 A [comparison across the panel](LIFT.md) rejects those
 partial launches and tests whether two or three changes
-that meet continue to move together.
+that meet continue to move together. A [stationary pair](PROBE.md)
+in different traffic removes the first passing signal.
 
 One unit moved and two first doors turned at launch. Their
 combined effect can travel indefinitely in a repeating

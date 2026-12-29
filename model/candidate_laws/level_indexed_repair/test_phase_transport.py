@@ -123,3 +123,27 @@ def test_separation_and_hidden_double():
         "predictions": 10896, "changed": 894, "inside": 108, "hidden double": 24,
         "missed edge": 12, "impossible short count": 18,
     }
+
+
+def test_recurrent_routes_and_two_probe_miss():
+    probe = run_path(str(ROOT / "probe.py"))
+    assert probe["routes"]["certify"]() == {(2, False): 128, (4, False): 768, (4, True): 1728}
+    assert probe["audit"]() == {
+        "books": 3648, "openings": 192, "arrivals": 192, "passed": 156,
+        "fixed index misses": 72, ("first", None): 12, ("first", 0): 24, ("first", 1): 12,
+    }
+
+
+def test_one_missing_signature_in_fresh_trains():
+    probe = run_path(str(ROOT / "probe.py"))
+    assert probe["audit"](True) == {
+        "books": 7296, "openings": 384, "arrivals": 768, "passed": 678,
+        ("first", 0): 48, ("first", 1): 24, ("first", 2): 12,
+        ("first", 3): 6, ("first", None): 6,
+    }
+    # With all settings present, the joint event happens only before first contact.
+    paths = probe["route"](63, 24)
+    assert paths[2][2, 1] == 2
+    for t in (4, 8, 12, 16, 20):
+        assert paths[t + 2][2, 1] == 1
+    assert paths[-1] == probe["closed"](63, 23)

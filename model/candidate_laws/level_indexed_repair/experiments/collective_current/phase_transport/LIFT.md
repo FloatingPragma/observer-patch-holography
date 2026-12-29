@@ -254,7 +254,9 @@ dispatch** for the listed isolated meetings. It leaves
 open larger groups, three signs that never meet all
 together, traffic with reserves, other backgrounds and
 modes extending beyond a local region. It identifies
-neither an electron nor a mass.
+neither an electron nor a mass. A [further calculation](ROUTES.md)
+removes the limit on group size for these two stripes.
+[Four stripes](PROBE.md) give a stationary exception.
 
 ## Replay
 
