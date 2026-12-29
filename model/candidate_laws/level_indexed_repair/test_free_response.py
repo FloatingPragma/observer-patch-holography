@@ -71,3 +71,9 @@ def test_paid_questions():
             for row in page.splitlines() if row.startswith("| 3")]
     assert len(rows) == 6
     assert isolated("composite/listen.py") == [row for row in rows for _ in range(2)]
+
+
+def test_distant_arms_and_ink_bound():
+    counts, = isolated("composite/receive.py")
+    assert literal_eval(counts) == dict(pair=2200, blank=2200, serial=4000, misses=440)
+    assert isolated("composite/inks.py") == ["0 1", "1 10", "2 45", "3 120", "4 210", "5 252"]

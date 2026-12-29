@@ -11,6 +11,9 @@ repair v0.1**. The final law remains open.
 Both tasks reach one receiver. The signed change spans two neighbours
 and stays behind when the work moves on. Two neutral preparations give
 both reporters the same records. A third reporter distinguishes them.
+With [four marked residents](composite/FORWARD.md) two distant receipts
+identify the simultaneous launch sign. Separating the grants can erase
+that distinction.
 
 [Two-component test](PAIRS.md) · Launch both registers at one home.
 On the Level 202 fivefold rings the pair changes the amount of traffic,
