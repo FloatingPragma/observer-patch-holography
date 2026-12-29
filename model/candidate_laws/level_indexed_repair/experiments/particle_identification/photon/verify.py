@@ -12,6 +12,7 @@ READERS = (
     ("path_parity/read.py",),
     ("charged_target/recoil_spectrum/read.py",),
     ("charged_target/recoil_spectrum/series_read.py",),
+    ("charged_target/recoil_spectrum/chords.py",),
     ("charged_target/mark_read.py",),
     ("charged_target/backward_energy/read.py",),
     ("charge_assay/read.py",),

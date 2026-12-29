@@ -4,6 +4,8 @@
 
 In a second experiment the first three guide settings give three independent mass comparisons. Treating their work prices as inverse energies would force three equal masses and predict a zero difference around the three ports. The next two settings yield **+1 and −1**, despite giving the same three pair contrasts. No fixed mass triple explains both. [Five settings and held predictions](SERIES.md)
 
+With three physical bearings in a common frame, the terrestrial lepton masses require the muon–tau contrast to be at most **2.045%** of the larger contrast involving the electron. The original table gives all three contrasts equal. A compatible reciprocal-energy instrument would have to differ by over **0.48482 grants** in at least one entry. [Derivation, mass uncertainties and positive control](CHORDS.md)
+
 ### What the target actually pays
 
 Source 1940 launches one unmarked surplus on the original optical mounting. T = 32676884 receives it through A = 32676979, B = 32676891 or C = 32676887. Its three previously calibrated, one-resident openings select its next payee. The table labels rows by T's first payer and columns by its first payee. At the next paid contact, price T's next task on a copy. A zero is an actual payment with no new grant. A one means the task first refuses and succeeds with one new grant.
