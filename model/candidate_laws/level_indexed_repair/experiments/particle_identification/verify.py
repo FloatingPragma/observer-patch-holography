@@ -8,9 +8,16 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "families/face_returns/bounded_charge/outlet_fraction/read.py",
+    "families/face_returns/bounded_charge/outlet_fraction/separate.py",
+    "propagation/ordinary_front/single_issue/absorbers/recombine/circulation/natural/read.py",
+    "families/face_returns/bounded_charge/unforced/read.py",
+    "families/face_returns/bounded_charge/unforced/binary/read.py",
+    "families/face_returns/bounded_charge/reach/check.py",
     "propagation/ordinary_front/single_issue/unprepared/read.py",
     "propagation/ordinary_front/single_issue/unprepared/natural_read.py",
     "propagation/ordinary_front/single_issue/absorbers/recombine/circulation/read.py",
+    "propagation/ordinary_front/single_issue/absorbers/recombine/circulation/reciprocal_work/read.py",
     "families/mass_contrast/check.py",
     "propagation/ordinary_front/single_issue/absorbers/flight_time/fastest_routes/read.py",
     "propagation/ordinary_front/single_issue/absorbers/flight_time/read.py",
@@ -170,6 +177,8 @@ READERS = (
     "joint/pair_line/two_angles.py",
     "joint/pair_line/return_scan/read.py",
     "joint/pair_line/return_scan/speed/read.py",
+    "joint/pair_line/return_scan/speed/radar/read.py",
+    "joint/pair_line/return_scan/speed/radar/continued.py",
     "joint/pair_line/return_scan/natural/read.py",
     "joint/pair_line/return_scan/natural/information/read.py",
     "photon/charged_target/converted_pair/witness_charge/read.py",
@@ -267,9 +276,13 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "families/face_returns/bounded_charge/outlet_fraction/acquire.py",
+    "propagation/ordinary_front/single_issue/absorbers/recombine/circulation/natural/capture.py",
+    "families/face_returns/bounded_charge/unforced/acquire.py",
     "propagation/ordinary_front/single_issue/unprepared/acquire.py",
     "propagation/ordinary_front/single_issue/unprepared/natural.py",
     "propagation/ordinary_front/single_issue/absorbers/recombine/circulation/capture.py",
+    "propagation/ordinary_front/single_issue/absorbers/recombine/circulation/reciprocal_work/acquire.py",
     "propagation/ordinary_front/single_issue/absorbers/flight_time/fastest_routes/acquire.py",
     "propagation/ordinary_front/single_issue/absorbers/flight_time/acquire.py",
     "propagation/ordinary_front/single_issue/absorbers/recombine/faces.py",
@@ -369,6 +382,7 @@ ACQUISITIONS = (
     "joint/pair_line/sign_selection/acquire.py",
     "joint/pair_line/return_scan/acquire.py",
     "joint/pair_line/return_scan/speed/acquire.py",
+    "joint/pair_line/return_scan/speed/radar/acquire.py",
     "joint/pair_line/return_scan/natural/acquire.py",
     "joint/pair_line/return_scan/natural/information/capture.py",
     "photon/charged_target/converted_pair/witness_charge/acquire.py",
@@ -487,6 +501,7 @@ if __name__ == "__main__":
     if native:
         for script in ACQUISITIONS:
             replay(script)
+        replay("families/face_returns/bounded_charge/reach/check.py", "--native")
         replay("propagation/ordinary_front/single_issue/absorbers/levels.py", "--native")
         replay("joint/pair_line/return_scan/guide_work.py", "--native")
         replay("families/capture_clock/acquire.py", "--isolated")

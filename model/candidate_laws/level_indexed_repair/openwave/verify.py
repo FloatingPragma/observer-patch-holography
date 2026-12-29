@@ -26,6 +26,8 @@ def run():
         "charge/coverage/exchanged_sources/cards.py",
         "free_flight/verify.py",
         "chamber/verify.py",
+        "chamber/line_weights/read.py",
+        "chamber/line_weights/certificate.py",
         "collection/verify.py",
         "annihilation/quiet/read.py",
         "annihilation/quiet/time_gate.py",

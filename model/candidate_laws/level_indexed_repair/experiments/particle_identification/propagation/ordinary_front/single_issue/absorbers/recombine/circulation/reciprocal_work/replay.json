@@ -1,0 +1,77 @@
+{
+  "id": "reciprocal-loop-work",
+  "rows": [
+    "OW-05"
+  ],
+  "title": "What survives a reversed circuit?",
+  "preparation": "Give one surplus unit to a six-station circuit starting at observer 1631. Reverse its route, or let it escape directly to the same catcher.",
+  "scope": "Local sellers measure the grants needed to buy jobs at their doors. The experiment tests whether opposite currents leave opposite work readings after they stop.",
+  "frames": [
+    {
+      "label": "Exchange source and pickup",
+      "substrate": "Give a grant to one face. Prepare each station’s first door, then let the unit travel freely for one lap.",
+      "observer": "Six sellers around each pickup compare the grants needed to pay two named neighbours. Swapping which face serves as source gives the same change.",
+      "clock": "Each seller uses its own paid jobs. The source’s first return closes the lap.",
+      "reading": "The change reverses with the current on all seven faces. Disjoint faces give zero.",
+      "values": [
+        {
+          "label": "Ordered comparisons",
+          "value": "49"
+        },
+        {
+          "label": "Central pickup",
+          "value": "-18"
+        },
+        {
+          "label": "Each neighbour",
+          "value": "3"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Skip the shared edge",
+      "substrate": "Send one grant around the outside of two adjoining faces. Its ten payments leave their common edge untouched.",
+      "observer": "The two enclosed faces each record the sum predicted from their separate calibrations. A six-payment outward-and-return flight changes no pickup.",
+      "clock": "The launching station ends the test at its first return.",
+      "reading": "The held flight tests the addition of two measured loop responses.",
+      "values": [
+        {
+          "label": "Enclosed face 1",
+          "value": "-15"
+        },
+        {
+          "label": "Enclosed face 2",
+          "value": "-15"
+        },
+        {
+          "label": "Neighbour shared by both",
+          "value": "6"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Let the unit reach the catcher",
+      "substrate": "Leave a vacancy at 1628. After each first return, allow the same free service to continue until the unit clears.",
+      "observer": "The positive circuit pays 1628 next. The reversed circuit takes a second, opposite lap first. Catcher 1628 receives the same ticket on both trials.",
+      "clock": "Observer 1631 records one return in the first trial and two in the second. Both finish on 1628’s first receipt.",
+      "reading": "Only the positive circuit retains its work signal after direct escape is subtracted. A resting magnetic moment remains unestablished.",
+      "values": [
+        {
+          "label": "Positive central reading",
+          "value": "-18"
+        },
+        {
+          "label": "Reversed central reading",
+          "value": "0"
+        },
+        {
+          "label": "Payments to clearance",
+          "value": "7 / 13"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}
