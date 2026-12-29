@@ -10,6 +10,8 @@ On opening 1503, placement 11, observer 47 received a payment from 30 at credit 
 
 The immediately preceding receipt gap, from 1852 to 1853 on the same grant, also lasts one credit. Its excursion is 47→30→47 and visits neither target. Only the following gap contains the triangle tour.
 
+If 13 and 51 move, the [same recorded trip](moving_face/README.md) still requires at least 11.8584 Planck times when 47 is inertial and the assigned entropy face is evaluated at the midpoint. A new direct 13–51 echo would distinguish two moving faces that agree on every contact of the original trip.
+
 ## Which calibrations are supplied?
 
 * **The clock.** The executable-paper clock proposition gives a three-level probe with reference weights (1,3,9)/13 and a modular increment 2π/(3 ln 3) per credit. A credit advances the phase by a third of a turn. A debit leaves that phase fixed. The paper supplies one Planck time per tick in the *physically calibrated sketch*. The reference law’s receipt rule supplies the local count. Its own specification requires the physical-duration correspondence on the same records. A home can compare two events without synchronizing with another home. [Executable paper, “The clock of a register”](../../../../../../../../../../../../paper/executable_observer_construction.tex) · [Reference-law specification](../../../../../../../../../SPEC.md)
