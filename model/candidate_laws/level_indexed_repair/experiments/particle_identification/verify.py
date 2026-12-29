@@ -8,6 +8,10 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "propagation/ordinary_front/single_issue/absorbers/recombine/circulation/natural/read.py",
+    "families/face_returns/bounded_charge/unforced/read.py",
+    "families/face_returns/bounded_charge/unforced/binary/read.py",
+    "families/face_returns/bounded_charge/reach/check.py",
     "propagation/ordinary_front/single_issue/unprepared/read.py",
     "propagation/ordinary_front/single_issue/unprepared/natural_read.py",
     "propagation/ordinary_front/single_issue/absorbers/recombine/circulation/read.py",
@@ -267,6 +271,8 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "propagation/ordinary_front/single_issue/absorbers/recombine/circulation/natural/capture.py",
+    "families/face_returns/bounded_charge/unforced/acquire.py",
     "propagation/ordinary_front/single_issue/unprepared/acquire.py",
     "propagation/ordinary_front/single_issue/unprepared/natural.py",
     "propagation/ordinary_front/single_issue/absorbers/recombine/circulation/capture.py",
@@ -487,6 +493,7 @@ if __name__ == "__main__":
     if native:
         for script in ACQUISITIONS:
             replay(script)
+        replay("families/face_returns/bounded_charge/reach/check.py", "--native")
         replay("propagation/ordinary_front/single_issue/absorbers/levels.py", "--native")
         replay("joint/pair_line/return_scan/guide_work.py", "--native")
         replay("families/capture_clock/acquire.py", "--isolated")

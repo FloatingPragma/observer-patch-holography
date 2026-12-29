@@ -1,0 +1,7 @@
+# A price measurement on the last unassisted unit
+
+Use the unchanged ordinary stock-four bounded Level 202 openings. Gate on actual recorded local receipts named by the previously archived last walk. For seed 1477 price the central loop and its six neighboring faces immediately before and after the six transfers starting at tail index 10. Check the same readings on the equal-length closed zero-current excursion beginning at 24 and at its three interior clock receipts. Compare each later face with the currents actually crossing its edges. The untouched original proceeds to its collector. No grants, masks, retiming or changes of doors on that original.
+
+On the first separately selected seed with both a straight 12-or-more-contact interval and a simple six-loop (1480), test its first loop at index 8 with the same paid apparatus. On the local receipt cuts at the ends of tickets 331 through 348, offer the two endpoints zero and one grant, separately, to price the next ordinary issue. Check these are the same last surplus and independently verify graph distance. These are selected opportunities, not an incidence estimate. Each paid test consumes a disposable copy, never the continuing specimen.
+
+A separately nominated held ring on seed 1480 starts at index 776. Its six circulating stocks were selected for their vanishing readings in an independently calibrated ternary family. Pay all six first doors before and after the closed trip. This is a held central-face reading. The charge calibration is separate from the present measurements.
