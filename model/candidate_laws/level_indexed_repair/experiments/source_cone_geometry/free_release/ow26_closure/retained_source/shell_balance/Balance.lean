@@ -89,7 +89,7 @@ theorem least_action {s t : V → ℤ} (more : ∀ v, s v ≤ t v)
 grant adds nonnegative stock. A collector may receive and never fire. -/
 inductive Staged (base : V → ℤ) (door : V → ℕ → V) : (V → ℤ) → (V → ℕ) → Prop where
   | start : Staged base door (fun _ => 0) (fun _ => 0)
-  | admit {g n} (past : Staged base door g n) (extra : V → ℤ)
+  | addGrant {g n} (past : Staged base door g n) (extra : V → ℤ)
       (positive : ∀ v, 0 ≤ extra v) : Staged base door (fun v => g v + extra v) n
   | pay {g n} (past : Staged base door g n) (v : V)
       (ready : 2 ≤ balance (fun w => base w + g w) door n v) :
@@ -102,7 +102,7 @@ theorem funded_legal {base : V → ℤ} {door : V → ℕ → V} {g n}
     Legal (fun v => base v + total v) door n := by
   induction run with
   | start => exact .start
-  | admit past extra positive ih =>
+  | addGrant past extra positive ih =>
     apply ih
     intro v
     have h := within v
