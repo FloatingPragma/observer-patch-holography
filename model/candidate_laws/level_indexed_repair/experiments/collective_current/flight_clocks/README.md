@@ -12,8 +12,6 @@ For example, held donor 0 paid station 3 on side 0, ordinal 37. In the concurren
 
 The whole-sphere rows include a separately run serial control for every donor. On bounded Level 202 the ticket routes were previously measured. Their enrollment fixes which clocks to predict, and the reference books give the predicted readings. Four of these five comparisons use a grant admitted only after a named local record. The counting unit is one paid ticket within one comparison. Different flights can traverse the same ticket in their respective preparations. [Comparison data](results.json.gz) · [Bounded flight preparation](../FLIGHT.md)
 
-On ordinary openings, private groups of witnesses predicted both other payers' counts and presence in 44,802 of 49,574 comparisons. On a separate free return, four observers kept identical journals across two different intervals at station 12. [Matched intakes](contact_clocks/README.md) · [Timing stored work](contact_clocks/storage/README.md)
-
 ## Why the departure time is fixed
 
 Take one working station. Let the reference pay out a total of Q units, funded by B ordinary grants or initially spendable units and R ordinary receipts, so Q = B + R. Mark each debit beyond this reference quota. One extra admission moves a single excess from its source to collection. [Path theorem](../../../../../../paper/executable_observer_construction.tex#L710)
@@ -35,8 +33,6 @@ Thus the clock at departure equals the credit after reference clearance plus the
 For OW-02, OW-03 and OW-30, the result gives an observer clock and a local work test on one identified free flight. A rest energy, a phase advancing at an independently measured frequency and a dispersion relation remain open. A clock-sensitive electric detector would also need an independently calibrated response to charge. [Scorecard](../../../SCORECARD.md#openwave-standing)
 
 Changing when the grant at 51 was admitted exposed a limit of the three local notebooks. In two preparations Ada, 51 and 72 kept identical full journals. Pooled tickets forced zero then three intervening ticks on the prompt release. Across the 36 reached retimings, one actual payer seen at station 34 predicted which timing class the comparison belonged to. A local switch let 72 receive that report on ticket 584. The switch encodes one observation at 34. [Release timing and the received report](release_window/README.md) · [Which observers establish the order?](bracketed_ticks/panel/README.md)
-
-**What can neighbours recover without the receiving book?** On 36 held releases the other stations recovered 557 of 576 receipt comparisons. On twelve pairs of releases a bit from 34 distinguished the two orders that the outside books left open. On two further releases every journal agreed, yet the laboratory counted 144 or 146 half-visits from one return at 72 to the next. [Clock comparisons and the limit of passive memory](interval_transfer/README.md)
 
 Observer 2603 tested a different instrument on a bounded Level 202 capture. An out-and-back detour gave the same two receiver-phase readings, while changing the receiver dwell produced a resolved shift. A coherent comparison around a loop would be sensitive to a reversible link phase that cancels on the detour. [Which phase could the detour measure?](../../particle_identification/energy/flight/path_phase/README.md)
 
