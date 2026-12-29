@@ -1,0 +1,67 @@
+{
+  "id": "third-mark-work",
+  "title": "The early third return becomes the late fourth",
+  "rows": [
+    "OW-03",
+    "OW-30",
+    "OW-31"
+  ],
+  "preparation": "One grant leaves 1357. Clock 1712 counts repeated visits of that same unit. Race its third mark to receiver 1719 against a separate pilot and price the next paid job to 1714.",
+  "scope": "This identifies a timed return within a single flight and its measured work. A physical carrier phase, energy conversion and calibrated transfer times remain open.",
+  "frames": [
+    {
+      "label": "Ask 1719 when mark three has arrived",
+      "substrate": "The same two enrolled single-grant routes first reach 1712 together on the earlier pilot comparison. An independent pilot now enters 1719 through 1716.",
+      "observer": "With the 24-contact pilot, 1719 already knows mark 3 on door 0. On door 1 the pilot arrives with report 0. A second pilot at length 40 gives the same answer.",
+      "clock": "At the tie, reversing 1719’s inlet priority swaps the two receipts. The tie occurs at 18 pilot contacts on door 0 and 48 on door 1.",
+      "reading": "Door 0 delivers the third mark first. Every science ticket through the pilot cutoff agrees with the untreated flight.",
+      "values": [
+        {
+          "label": "Door 0 at deadline",
+          "value": "Report 3"
+        },
+        {
+          "label": "Door 1 at deadline",
+          "value": "Report 0"
+        }
+      ],
+      "evidence": "books.json.gz"
+    },
+    {
+      "label": "Price the marked receipt",
+      "substrate": "Before and after 1712 sends its third mark, offer 1719 the same next payment. Repeat on both launches in the presence of a later pilot.",
+      "observer": "After the mark, 1719’s second issue pays 1714 on its second credit with no added grant. Before the mark, that identical task needs one.",
+      "clock": "An early pilot on the alternate inlet can also make exactly this task free, with identical ticket ordinals but report 0.",
+      "reading": "A single arrival has a reproducible work value on this task. Its paid job alone cannot identify its source or frequency.",
+      "values": [
+        {
+          "label": "Before mark",
+          "value": "1 grant"
+        },
+        {
+          "label": "After mark",
+          "value": "0 grants"
+        }
+      ],
+      "evidence": "read.py"
+    },
+    {
+      "label": "Compare the fourth return",
+      "substrate": "On the established fourth-mark trials, both routes reach 1765 through the same last three contacts.",
+      "observer": "A 58-contact reference precedes the fourth mark on door 0 and follows it on door 1. The ordering has reversed since the third mark.",
+      "clock": "A physically aligned first mark and stable transfer delays would force the third and fourth to have the same ordering for any two constant cycle periods.",
+      "reading": "Treating repeated visits as optical cycles fails this held prediction under those calibrations. The native guide and routed pulses account for the observations.",
+      "values": [
+        {
+          "label": "Door 0, third",
+          "value": "Earlier"
+        },
+        {
+          "label": "Door 0, fourth",
+          "value": "Later"
+        }
+      ],
+      "evidence": "UniformMarks.lean"
+    }
+  ]
+}

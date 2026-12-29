@@ -28,6 +28,7 @@ def run():
         "chamber/verify.py",
         "chamber/line_weights/read.py",
         "chamber/line_weights/certificate.py",
+        "chamber/line_weights/pulsed/read.py",
         "collection/verify.py",
         "annihilation/quiet/read.py",
         "annihilation/quiet/time_gate.py",
