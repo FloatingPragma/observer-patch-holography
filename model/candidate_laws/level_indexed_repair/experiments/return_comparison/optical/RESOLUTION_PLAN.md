@@ -36,6 +36,14 @@ traffic, science, X and the final disposal. Direct uses 32674328
 at science position 7 or 33358336 at position 11. Use a diverted
 deposit on the return setting at the two endpoints and the middle.
 
+**Layout correction before scoring.** The first chart failed
+the predecessor-door check at branch 12. Two pending branches
+could select the same first child. Entries 12, 16 and 20 then
+required a second child without the first. No complete panel
+was obtained. The revised chart adds one eligible edge at a time,
+rechecking all doors after each addition. The 25 references,
+trial counts, comparisons and inequalities are unchanged.
+
 ## 2a and 2b · Inference to test
 
 Use just the ties at 0 and 2k and the comparisons
