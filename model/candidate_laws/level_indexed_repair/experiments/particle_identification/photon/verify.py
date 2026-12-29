@@ -140,6 +140,7 @@ ACQUISITIONS = (
     ("charged_target/converted_pair/opened_x.py",),
     ("charged_target/converted_pair/rest_probe/acquire.py",),
     ("charged_target/converted_pair/rest_probe/bearings.py",),
+    ("charged_target/converted_pair/rest_probe/clock_hold.py",),
     ("charged_target/converted_pair/catch_release.py",),
     ("charged_target/converted_pair/catch_origin.py",),
     ("charged_target/converted_pair/catch_bins.py",),

@@ -1,0 +1,78 @@
+{
+  "id": "x-hold-clock",
+  "title": "How long does X keep a catch on B’s clock?",
+  "rows": [
+    "OW-02",
+    "OW-03"
+  ],
+  "preparation": "Launch from 1940 in either direction. D pays X and the traffic clears. On matched trials, prepare X to pay R or L next.",
+  "scope": "B’s receipts give a lower bound on how long X kept the deposit. The response tests the prepared door. A phase frequency and an independent inertial mass remain unmeasured.",
+  "frames": [
+    {
+      "label": "Start B’s clock after the catch",
+      "substrate": "After X receives the optical payment, fund D once. D pays B. Later B pays D, whose next payment reaches X.",
+      "observer": "D records paying X before paying B. X sees its capture and the closing payment from D. X’s book stays quiet in between.",
+      "clock": "The opening payment is B’s third receipt. When B pays D, B can read how many more receipts it has recorded.",
+      "reading": "Every complete B receipt interval between the two marks falls inside X’s residence. The capture happened before the opening mark.",
+      "values": [
+        {
+          "label": "Capture at X",
+          "value": "receipt 1"
+        },
+        {
+          "label": "Opening at B",
+          "value": "receipt 3"
+        },
+        {
+          "label": "Close at X",
+          "value": "receipt 2"
+        }
+      ],
+      "evidence": "CLOCK.md"
+    },
+    {
+      "label": "Hold the funding total fixed",
+      "substrate": "Admit seven grants after B’s opening mark. Give the first zero, one or two grants to B and the rest to T.",
+      "observer": "On the three trials B pays D at credits 8, 7 and 6. The same total funding produces three different readings at B.",
+      "clock": "Subtract the opening credit of 3. B counts 5, 4 and 3 complete receipt intervals, respectively.",
+      "reading": "The six timing programs cover every bound from zero to five intervals. A zero count leaves the gap unresolved on B’s clock.",
+      "values": [
+        {
+          "label": "Early B grants",
+          "value": "0 / 1 / 2"
+        },
+        {
+          "label": "Total grants",
+          "value": "7 in each trial"
+        },
+        {
+          "label": "B intervals",
+          "value": "5 / 4 / 3"
+        }
+      ],
+      "evidence": "CLOCK.md"
+    },
+    {
+      "label": "Predict X’s next payment",
+      "substrate": "Repeat each timing program on both door settings. A separate donor also produces five B intervals, with a different sequence of payers.",
+      "observer": "With the exit fixed, X and its three neighbours have identical payment books through X’s response on all six timing programs. B alone among these five observers can tell all six intervals apart.",
+      "clock": "B can count five intervals even when its sequence of incoming payers changes. X makes no payment during the bracket that could advance its door.",
+      "reading": "X pays R whenever it was set to R and L whenever it was set to L. This predicts the exit on both flights. A recurring phase of the captured work would need a separate readout.",
+      "values": [
+        {
+          "label": "B intervals tested",
+          "value": "0 to 5"
+        },
+        {
+          "label": "X set toward R",
+          "value": "R receives"
+        },
+        {
+          "label": "X set toward L",
+          "value": "L receives"
+        }
+      ],
+      "evidence": "CLOCK.md"
+    }
+  ]
+}
