@@ -48,6 +48,14 @@ def test_lean_admissions_and_axioms_are_found_outside_comments(tmp_path: Path) -
         "A.lean:3: admission", "A.lean:4: axiom", "A.lean:5: compiled evaluation"]
 
 
+def test_a_constructor_named_admit_is_no_admission(tmp_path: Path) -> None:
+    source = tmp_path / "A.lean"
+    source.write_text("inductive S : Prop where\n  | admit (p : True) : S\n"
+                      "theorem t (s : S) : True := by\n  cases s with\n  | admit p => exact S.admit p |>.elim\n"
+                      "theorem u : True := by admit\n", encoding="utf-8")
+    assert check_lean_library.findings([source], tmp_path) == ["A.lean:6: admission"]
+
+
 def test_a_module_outside_every_library_is_reported(tmp_path: Path) -> None:
     (tmp_path / "lakefile.lean").write_text("lean_lib «Part» where\n  globs := #[.submodules `Part]\n", encoding="utf-8")
     for folder in ("Part", "Other"):
