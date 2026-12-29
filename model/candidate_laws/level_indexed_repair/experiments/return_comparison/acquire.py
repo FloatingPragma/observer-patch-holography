@@ -23,8 +23,8 @@ ARMS = {
 }
 
 
-def mount(level, origin, phase, reverse=False):
-    a = prepare(level, seed=1477, stock=1, reverse_priority=reverse)
+def mount(level, origin, phase, reverse=False, *, seed=1477):
+    a = prepare(level, seed=seed, stock=1, reverse_priority=reverse)
     a.mask.fill(0)
     a.stock[::2] = 3 * a.active[::2]
     near = a.near.tolist()
