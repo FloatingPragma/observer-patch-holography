@@ -8,6 +8,7 @@ limits what the same clocks can mean for a flat four-dimensional
 count model. Proper time remains open. The final law has yet to be found.
 
 [Plan](PLAN.md) · [Clock comparison and error proof](METRIC.md) ·
+[Reference weights and hand advances](reference/README.md) ·
 [Law and supplied dial](../../SPEC.md) ·
 [Count clock theorem](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex)
 
