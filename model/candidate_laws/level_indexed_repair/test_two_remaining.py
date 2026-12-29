@@ -183,3 +183,15 @@ def test_exterior_recovers_hidden_intakes_and_counts_actual_returns():
     for i, path in enumerate(([u, 129289, u], [u, 123633, 123592, 123633, u]), 21):
         assert reader["return_path"](rest, u, i, 10) == path
         assert reader["calibrated"](rest, path)
+
+
+def test_identical_local_words_and_delay_freedom():
+    report = run_path(str(HERE / "repeated_words.py"))["report"]
+    rows = list(report())
+    assert [row[:3] for row in rows] == [
+        (86059, 129376, 105), (86065, 123596, 122), (86067, 129376, 73)
+    ]
+    assert all(row[3][0][0] == "forced" for row in rows)
+    assert rows[0][3][1][0] == "forced"
+    assert rows[1][3][1] == ("forced", 73)
+    assert rows[2][3][1] == ("ambiguous", ("2", "33/8"))

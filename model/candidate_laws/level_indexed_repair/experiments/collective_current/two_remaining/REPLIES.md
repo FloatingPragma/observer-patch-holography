@@ -145,6 +145,8 @@ credit 47 by a quarter unit. Every positive transfer remains
 forward, the early readings agree, and the two intervals change
 from 2 and 4 to 2.25 and 3.75. An independent duration standard
 must distinguish these descriptions to infer proper time.
+[Three identical local words](WORDS.md) test how much
+dependence on the surrounding payments a ratio can tolerate.
 
 ## 1 · How many gaps preserve a direct echo?
 
