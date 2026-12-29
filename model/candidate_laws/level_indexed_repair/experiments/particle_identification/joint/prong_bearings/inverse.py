@@ -66,8 +66,12 @@ def stress(recover):
 
 def check(baseline):
     # Both orientations of one observation fit different physical targets.
+    c, rho = Q(1, 2), Q(0)
+    t = 1 / (2 * c)
     for h, share in ((Q(4, 5), Q(1, 3)), (Q(3, 5), Q(2, 3))):
-        assert share * (h - share * (h - h**2 / 2)) == Q(16, 75)
+        assert 0 < h < 1 / t
+        f = rho / (2 * t) + (1 - rho) * (h - t * h**2 / 2)
+        assert share * (h - share * f) == Q(16, 75)
     assert solve((Q(5, 8), Q(5, 8)), (Q(5, 4), Q(35, 36))) == (
         Q(5, 4), Q(1, 9), Q(1, 3), Q(1)
     )

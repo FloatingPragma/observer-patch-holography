@@ -61,7 +61,7 @@ $$
 
 Its quadratic coefficient $f(k)-f(h)$ is positive. Two interior roots would require $P(0)=f(k)-k>0$ and $P(1)=h-f(h)>0$, impossible since $k-f(k)>h-f(h)$. Thus at most one target coefficient survives. Test existence by enumerating the four assignments, retaining only physical solutions of the known shape equation. The target ratio is then $th/(1-th)$.
 
-One event can be ambiguous. With $c=1$ and $\rho=0$, a squared transverse reading of $16/75$ at unordered shares $\{1/3,2/3\}$ fits $h=4/5$ at $1/3$ and $h=3/5$ at $2/3$. Thus two pairs are necessary in the worst case.
+One event can be ambiguous. With $c=1/2$ and $\rho=0$, we have $t=1$ and $f(h)=h-h^2/2$. A squared transverse reading of $16/75$ at unordered shares $\{1/3,2/3\}$ fits $h=4/5$ at $1/3$ and $h=3/5$ at $2/3$. Thus two pairs are necessary in the worst case.
 
 Freeze the unique curve after the first two pairs. For each further measured unordered share pair predict the set $\{V_h(x),V_h(1-x)\}$ before checking the transverse reading. Keep the independent comparison of transverse calibration between settings. Changing that calibration can counterfeit a massless result, as in the original control.
 
