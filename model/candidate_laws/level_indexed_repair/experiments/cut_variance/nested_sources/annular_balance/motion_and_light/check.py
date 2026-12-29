@@ -54,23 +54,45 @@ def check(spatial, temporal, steps):
         start = asin(r/max_r) if limited else 0.
         return 4*r*r*integrate(shear, start, pi/2, steps)
 
-    def difference(reader):
-        def mean(lo, hi):
-            return integrate(lambda r: 2*r*reader(r), lo, hi, steps)/(hi*hi-lo*lo)
-        return mean(a, b) - mean(b, c)
-
-    entropy = source_reading(b) - u*source_reading(a) - v*source_reading(c)
-    motion = difference(lambda r: enclosed(temporal, r))
-    optical = difference(optical_enclosed)
-    truncated = difference(lambda r: optical_enclosed(r, limited=True))
-    max_angle = asin(c/max_r)
+    # Integrate each motion and shear band separately. Their independent
+    # source prediction uses only the B readings at this band's two endpoints.
+    balance = {r: source_reading(r) for r in (a, b, c)}
     mass_bound = abs(optical_point) + sum(abs(m) for m in optical_masses.values())
-    tail = 2*mass_bound*(2*max_angle - sin(2*max_angle))/pi
+    bands = {}
+    for name, lo, hi in (("inner", a, b), ("outer", b, c)):
+        def mean(reader):
+            return integrate(lambda r: 2*r*reader(r), lo, hi, steps)/(hi*hi-lo*lo)
+
+        source_band = 2*(hi*balance[hi] - lo*balance[lo])/(hi*hi-lo*lo)
+        motion_band = mean(lambda r: enclosed(temporal, r))
+        optical_band = mean(optical_enclosed)
+        truncated_band = mean(lambda r: optical_enclosed(r, limited=True))
+        angle = asin(hi/max_r)
+        # The missing angular integral of |shear| is bounded at the largest
+        # radius in this band by the integral of the point-mass envelope.
+        band_tail = mass_bound*(2*angle - sin(2*angle))/pi
+        predicted_optical = (source_band + motion_band)/2
+        assert isclose(optical_band, predicted_optical, rel_tol=0., abs_tol=2.e-7)
+        assert abs(optical_band-truncated_band) <= band_tail + 1.e-9
+        assert abs(2*truncated_band-motion_band-source_band) <= 2*band_tail + 2.e-7
+        bands[name] = dict(sourceFromEndpointBalances=source_band, motion=motion_band,
+                           predictedOptical=predicted_optical, optical=optical_band,
+                           truncatedOptical=truncated_band, opticalTailBound=band_tail)
+
+    def contrast(key):
+        return bands["inner"][key] - bands["outer"][key]
+
+    entropy = balance[b] - u*balance[a] - v*balance[c]
+    motion, optical, truncated = map(contrast, ("motion", "optical", "truncatedOptical"))
+    # Retain the published conservative contrast allowance.
+    tail = 2*bands["outer"]["opticalTailBound"]
     assert abs(optical-truncated) <= tail + 1.e-9
     predicted = entropy / peak
+    assert isclose(predicted, contrast("sourceFromEndpointBalances"), rel_tol=0., abs_tol=2.e-7)
     assert isclose(predicted, 2*optical-motion, abs_tol=2.e-7)
     result = dict(entropy=entropy, predicted=predicted, motion=motion, optical=optical,
-                  truncatedOptical=truncated, opticalTailBound=tail)
+                  truncatedOptical=truncated, opticalTailBound=tail, bands=bands,
+                  endpointBalances={str(int(r)): value for r, value in balance.items()})
     if spatial == temporal:
         assert isclose(motion, optical, abs_tol=2.e-7)
     else:
@@ -90,8 +112,14 @@ def check(spatial, temporal, steps):
 def checked(spatial, temporal):
     coarse = check(spatial, temporal, 128)
     fine = check(spatial, temporal, 256)
-    assert all(abs(coarse[k]-fine[k]) < 2.e-7 for k in fine)
-    return {k: round(value, 8) for k, value in fine.items()}
+    def converged(x, y):
+        if isinstance(y, dict):
+            assert x.keys() == y.keys()
+            return {k: converged(x[k], v) for k, v in y.items()}
+        assert abs(x-y) < 2.e-7
+        return round(y, 8)
+
+    return converged(coarse, fine)
 
 
 def main():
@@ -104,6 +132,13 @@ def main():
     }
     out = {name: checked(profile, profile) for name, profile in inputs.items()}
     assert out["compactMassOnly"]["motion"] == 0
+    # The central source is fully visible in BOTH bands, despite a zero contrast.
+    for band in ("inner", "outer"):
+        for key in ("sourceFromEndpointBalances", "motion", "optical"):
+            assert out["compactMassOnly"]["bands"][band][key] == 1.
+            assert out["extendedGain"]["bands"][band][key] == -out["extendedLoss"]["bands"][band][key]
+            shifted = out["sameRedistributionWithCentralMass"]["bands"][band][key]
+            assert abs(shifted-out["redistribution"]["bands"][band][key]-7.) < 2.e-7
     assert out["extendedGain"]["motion"] < 0 < out["extendedLoss"]["motion"]
     for k in ("entropy", "predicted", "motion", "optical"):
         assert abs(out["redistribution"][k] - out["sameRedistributionWithCentralMass"][k]) < 2.e-7
@@ -119,6 +154,12 @@ def main():
     for observed, swapped in ((first, second), (second, first)):
         assert abs(observed["optical"]-swapped["predictedOptical"]) > .1
         assert abs(observed["heldOptical"]-swapped["heldPredictedOptical"]) > .1
+    for band in ("inner", "outer"):
+        f, s = first["bands"][band], second["bands"][band]
+        assert f["sourceFromEndpointBalances"] == s["sourceFromEndpointBalances"]
+        assert f["optical"] == 0.
+        assert abs(f["predictedOptical"]-s["optical"]) > .01
+        assert abs(s["predictedOptical"]-f["optical"]) > .01
     out["fixedSpatialLossWithSlip"] = slip
     return out
 
@@ -134,4 +175,4 @@ if __name__ == "__main__":
     if args.record:
         path.write_text(json.dumps(out, sort_keys=True, indent=2) + "\n")
     assert out == json.loads(path.read_text())
-    print("Verified the motion, light, central-mass, finite-aperture and two-potential controls.")
+    print("Verified both shell means and their contrast against independent motion, shear and source controls.")

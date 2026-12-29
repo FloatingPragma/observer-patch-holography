@@ -70,6 +70,42 @@ A shell's indicator contributes precisely the fraction proved above. -/
 noncomputable def meanMass {ι : Type*} (s : Finset ι) (d m : ι → ℝ) (lo hi : ℝ) :=
   ∑ i ∈ s, fraction (lo^2) (hi^2) ((d i)^2) * m i
 
+/-- A shell at any radius contributes its fraction of the squared-radius
+band. A shell inside both balls contributes one and a shell outside both zero. -/
+theorem band_fraction (a b d : ℝ) (ha : 0 < a) (hab : a < b) :
+    (b^2-a^2) * fraction (a^2) (b^2) (d^2) = 2*(b*weight b d-a*weight a d) := by
+  have hb := ha.trans hab
+  have gab := sq_gap ha hab
+  unfold fraction weight
+  field_simp [ha.ne', hb.ne', gab.ne']
+
+/-- Signed integrated changes of curvature are allowed at arbitrary radii.
+There is no hypothesis that the inner or the outer ball encloses all sources. -/
+theorem band_survey {ι : Type*} (s : Finset ι) (d m : ι → ℝ) (a b : ℝ)
+    (ha : 0 < a) (hab : a < b) :
+    (b^2-a^2) * meanMass s d m a b =
+      2*(b*volumeSurvey s d m b-a*volumeSurvey s d m a) := by
+  unfold meanMass volumeSurvey
+  rw [Finset.mul_sum, Finset.mul_sum, Finset.mul_sum,
+      ← Finset.sum_sub_distrib, Finset.mul_sum]
+  apply Finset.sum_congr rfl
+  intro i hi
+  linear_combination (m i) * band_fraction a b (d i) ha hab
+
+/-- A slow-motion reading and a light reading are averaged on the same band.
+Their combination measures spatial curvature with scale c_light²/(8π).
+The independently calibrated endpoint entropy densities may differ. -/
+theorem band_spatial {ι : Type*} (s : Finset ι) (d m : ι → ℝ) (a b : ℝ)
+    (ha : 0 < a) (hab : a < b) (ηa ηb : ℝ) (haη : 0 < ηa) (hbη : 0 < ηb)
+    (sa sb ea eb scale lens motion : ℝ)
+    (small : sa = ηa * volumeSurvey s d m a + ea)
+    (large : sb = ηb * volumeSurvey s d m b + eb)
+    (spatial : 2*lens-motion = scale * meanMass s d m a b) :
+    2*lens-motion = 2*scale*(b*((sb-eb)/ηb)-a*((sa-ea)/ηa))/(b^2-a^2) := by
+  rw [small, large, add_sub_cancel_right, add_sub_cancel_right, spatial]
+  field_simp [haη.ne', hbη.ne', (sq_gap ha hab).ne']
+  linear_combination scale * band_survey s d m a b ha hab
+
 theorem finite_shells {ι : Type*} (s : Finset ι) (d m : ι → ℝ) (a b c : ℝ)
     (ha : 0 < a) (hab : a < b) (hbc : b < c) :
     volumeSurvey s d m b - innerGain a b c * volumeSurvey s d m a
@@ -149,6 +185,9 @@ assert_no_sorry two_openings
 
 assert_no_sorry clipped_fraction
 assert_no_sorry weight_eq
+assert_no_sorry band_fraction
+assert_no_sorry band_survey
+assert_no_sorry band_spatial
 assert_no_sorry shell_identity
 assert_no_sorry finite_shells
 assert_no_sorry joint_reading

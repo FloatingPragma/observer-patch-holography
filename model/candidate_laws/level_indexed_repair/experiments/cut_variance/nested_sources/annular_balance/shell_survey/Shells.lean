@@ -1,6 +1,7 @@
 import Mathlib.Data.Real.Basic
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
 import Mathlib.Util.AssertNoSorry
 
@@ -28,6 +29,21 @@ theorem two_shells (a b c H I O : ℝ) (ha : 0 < a) (hab : a < b) (hbc : b < c) 
   unfold u v peak
   field_simp [ha.ne', hb.ne', hc.ne', gab.ne', gbc.ne', gac.ne']
   ring
+
+/-- An individual shell volume removes the swept boundary volumes on the
+round reference. H is the unknown change of volume inside the inner marker. -/
+theorem single_band_moving (a b H I da db : ℝ) (ha : 0 < a) (hab : a < b) :
+    (b*(-db+2*(H+I)/b)-a*(-da+2*H/a))/2 = I-b*db/2+a*da/2 := by
+  field_simp [ha.ne', (ha.trans hab).ne']
+  ring
+
+/-- For slopes (0,h,0), the middle residual and even the middle conversion
+cancel from the sum of swept-volume-corrected shell readings. -/
+theorem spike_sum (a b c h ea eb ec ηa ηb ηc Jab Jbc : ℝ)
+    (inner : 2*Jab = b*((h-eb)/ηb)+a*(ea/ηa))
+    (outer : 2*Jbc = -c*(ec/ηc)-b*((h-eb)/ηb)) :
+    Jab+Jbc = (a*(ea/ηa)-c*(ec/ηc))/2 := by
+  linear_combination inner/2 + outer/2
 
 /-- Equal responses q miss at least half the required contrast when both
 backgrounds share the same calibration and entropy error bound. -/
@@ -69,6 +85,8 @@ theorem census_error (s5 s7 v h e5 e7 m : ℝ) (comp : 5*s7 ≤ 3*s5)
 
 assert_no_sorry census_sign
 assert_no_sorry census_error
+assert_no_sorry single_band_moving
+assert_no_sorry spike_sum
 assert_no_sorry moving_boundaries
 assert_no_sorry two_shells
 assert_no_sorry tied_instrument

@@ -4,6 +4,8 @@ Observers 56 and 37 agree on a payment order. At exposure $p=1/4$ the three shar
 
 ## What the observers measure
 
+There is also a [separate prediction for each radial band](../shell_survey/WINDOWS.md). A change confined to the centre is visible equally in both means and cancels in their difference.
+
 Use the same centre and independently surveyed spherical radii $0<a<b<c$ in both preparations. A difference $\delta$ is a variation in the same preparation parameter as the entropy slope. For an inferred inward acceleration change $g(r)$ define
 
 $$X(g)=\frac{\int_a^b 2r\,r^2 g(r)\,dr}{b^2-a^2}
