@@ -1,4 +1,5 @@
 import Mathlib.Tactic
+import Mathlib.Util.AssertNoSorry
 
 /-! A cut includes all its working contacts, including transfers to a terminal outside.
 Tickets are distinct occurrences. Its signed *inward* reading is receipts minus issues.
@@ -83,6 +84,54 @@ theorem least_action {s t : V → ℤ} (more : ∀ v, s v ≤ t v)
       unfold balance at hs legal
       omega
     · simpa [issue, hw] using old w
+
+/-- Record the cumulative outside funding separately from the firings. Each
+grant adds nonnegative stock. A collector may receive and never fire. -/
+inductive Staged (base : V → ℤ) (door : V → ℕ → V) : (V → ℤ) → (V → ℕ) → Prop where
+  | start : Staged base door (fun _ => 0) (fun _ => 0)
+  | admit {g n} (past : Staged base door g n) (extra : V → ℤ)
+      (positive : ∀ v, 0 ≤ extra v) : Staged base door (fun v => g v + extra v) n
+  | pay {g n} (past : Staged base door g n) (v : V)
+      (ready : 2 ≤ balance (fun w => base w + g w) door n v) :
+      Staged base door g (issue n v)
+
+/-- Putting the common budget aside at the start preserves the legality of
+each payment in any of the staged histories that used at most that budget. -/
+theorem funded_legal {base : V → ℤ} {door : V → ℕ → V} {g n}
+    (run : Staged base door g n) (total : V → ℤ) (within : ∀ v, g v ≤ total v) :
+    Legal (fun v => base v + total v) door n := by
+  induction run with
+  | start => exact .start
+  | admit past extra positive ih =>
+    apply ih
+    intro v
+    have h := within v
+    have p := positive v
+    dsimp at h
+    omega
+  | pay past v ready ih =>
+    apply Legal.pay (ih within)
+    unfold balance at ready ⊢
+    have h := within v
+    dsimp at *
+    omega
+
+/-- A source grant can be paid before or after the common exposure. On
+clearance the counts at every payer coincide. The order and contents of
+individual notebook entries remain free to differ. -/
+theorem same_budget_counts {base budget : V → ℤ} {door : V → ℕ → V} {n m}
+    (early : Staged base door budget n) (late : Staged base door budget m)
+    (stableLate : ∀ v, 0 < n v → balance (fun w => base w + budget w) door m v ≤ 1)
+    (stableEarly : ∀ v, 0 < m v → balance (fun w => base w + budget w) door n v ≤ 1) :
+    n = m := by
+  have en := funded_legal early budget (fun _ => le_rfl)
+  have lm := funded_legal late budget (fun _ => le_rfl)
+  funext v
+  exact le_antisymm (least_action (fun _ => le_rfl) en m stableLate v)
+    (least_action (fun _ => le_rfl) lm n stableEarly v)
+
+assert_no_sorry funded_legal
+assert_no_sorry same_budget_counts
 
 /-- Every home that has issued at least once retains at least one unit. -/
 theorem retained {s : V → ℤ} {door : V → ℕ → V} {n : V → ℕ} (run : Legal s door n) :

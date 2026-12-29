@@ -8,6 +8,11 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "photon/loss/work/frequency/colour_batches/native_read.py",
+    "photon/loss/work/frequency/colour_batches/colours.py",
+    "energy/rest_pair/isotope/read.py",
+    "propagation/ordinary_front/single_issue/unprepared/concurrent_clock/read.py",
+    "families/production/lightest/check.py",
     "families/face_returns/bounded_charge/outlet_fraction/read.py",
     "families/face_returns/bounded_charge/outlet_fraction/separate.py",
     "propagation/ordinary_front/single_issue/absorbers/recombine/circulation/natural/read.py",
@@ -276,6 +281,8 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "photon/loss/work/frequency/colour_batches/acquire.py",
+    "propagation/ordinary_front/single_issue/unprepared/concurrent_clock/acquire.py",
     "families/face_returns/bounded_charge/outlet_fraction/acquire.py",
     "propagation/ordinary_front/single_issue/absorbers/recombine/circulation/natural/capture.py",
     "families/face_returns/bounded_charge/unforced/acquire.py",

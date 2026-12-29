@@ -1,0 +1,7 @@
+# Close J’s clock around the original science arrival
+
+Use the full direct and reflected race records of d55f1199dc. Reacquire both senses, both receiver priorities and all three race lengths on collars 8 and 9. The launch is J's science-guide issue, the arrival is the receiver's receipt from the science neighbour. Preserve every payment through the original cutoff, including the optical capture and J→X→J when enrolled.
+
+First allow the receiver's ordinary disposal to settle with no further funding. Then, on the same continuation, admit one unit at a time only at the receiver, clearing each before the next, until the first J receipt after launch or twelve admissions. The funded response is an instrument. Authenticate a report by a fresh receiver label after both science and reference inlets have paid. Repeat on unmarked copies and runs with one or both inputs withheld. Report the closing issue at J and opening/closing local receipt counters at J and the receiver. Check upper and lower elapsed-time bounds from the original race and this return. Distinguish a receipt on a science inlet from a science release.
+
+On the matched reflected pilot an ordinary disposal missed J and receiver admission five paid back to J. Test that forecast, including its earliest qualifying admission and local closing receipt, on the other race settings. Treat returns at another admission or with a different source as distinct results. Preserve cases missing an opening or closing receipt.

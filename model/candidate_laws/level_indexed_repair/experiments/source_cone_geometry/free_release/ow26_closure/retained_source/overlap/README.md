@@ -1,5 +1,7 @@
 # The same six grants can carry different shared information
 
+With [fixed funding at every relay](pages/README.md), a distant observer reads both source preparations on its first receipt. The authors and timestamps on the retained pages matter for this comparison.
+
 Observer 25 and its rotated counterpart each pay once after a probe. Was the issue on the observer’s **first or second receipt**? Each answer is equally common in every block. Sometimes the answers always match, sometimes they always differ, and in the balanced block they are independent. During the source and probe measurement, the distribution of every individual working station’s complete compact journal stays fixed. Observer 0 can subsequently receive both answers in one journal. The two original sources together save **six grants, or 3,066 keV of equivalent rest work** on the one supplied anchor. Their position and local payable work are the same on every arm. [Original three-site source and work standard](../README.md) · [Native sources and probes](books.json.gz)
 
 ### Work, provenance and delivery
