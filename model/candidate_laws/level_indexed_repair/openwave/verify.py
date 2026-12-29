@@ -57,6 +57,9 @@ def run():
         "../experiments/particle_identification/photon/static_response/target_work/cards.py",
         "../experiments/particle_identification/photon/static_response/target_work/paired_releases/repeated_source/cards.py",
         "../experiments/particle_identification/photon/polarization/herald/read.py",
+        "../experiments/particle_identification/photon/static_response/target_work/paired_releases/two_branches/heralded_work/cards.py",
+        "../experiments/particle_identification/families/face_returns/bounded_charge/unforced/returns/boundary_drive/reciprocal_work/read.py",
+        "../experiments/particle_identification/families/face_returns/bounded_charge/unforced/returns/boundary_drive/reciprocal_work/after_collection/read.py",
         "spin_order/charge_turns/cards.py",
         "spin_order/charge_turns/two_apertures/orbit/enclosed/read.py",
     ):

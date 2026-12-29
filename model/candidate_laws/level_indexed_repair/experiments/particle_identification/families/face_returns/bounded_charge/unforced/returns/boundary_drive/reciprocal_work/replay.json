@@ -1,0 +1,64 @@
+{
+  "id": "reciprocal-bond-charge",
+  "rows": [
+    "OW-01",
+    "OW-12",
+    "OW-20"
+  ],
+  "title": "Reverse the drive on the same moving unit",
+  "preparation": "Use the ordinary seed-1480 Level 202 settlement. E is the working bond 3225→3048 and F is 3046→2875. Each payer and recipient signs the counted transfer.",
+  "scope": "Two working bonds measure reciprocal collective transport. The individual unit's source-work response misses the fixed-charge forecast on the stronger drive. The electrical coupling remains open.",
+  "frames": [
+    {
+      "label": "Swap the driving and receiving bond",
+      "substrate": "At 3048's receipt 769 and again at 771, leave the single payable surplus in place. Give 128 or 512 extra units to one source endpoint or the other on matched copies.",
+      "observer": "3046 and 2875 count forward minus reverse payments at F, then 3225 and 3048 do the same at E with the drive placed at F.",
+      "clock": "Each starting cut is a real receipt at 3048. The final comparison uses the completed account at each working station.",
+      "reading": "At 128 grants, shifting the source between its two ends changes the work at the opposite bond by 14 in both directions. At 512 both contrasts are 58. A single grant gives zero in both directions.",
+      "values": [
+        {
+          "label": "128 grants, E→F / F→E contrasts",
+          "value": "14 / 14"
+        },
+        {
+          "label": "512 grants, E→F / F→E contrasts",
+          "value": "58 / 58"
+        }
+      ]
+    },
+    {
+      "label": "Calibrate the reversed target current",
+      "substrate": "At 3046's receipt 808, park the single mobile surplus in the collector on a reference copy. Fund 2388 and either 3225 or 3048 equally. Let the drive clear.",
+      "observer": "The working observers 3046 and 2875 pool the signed transfers on their own bond F.",
+      "clock": "Repeat at 2875's receipt 846, immediately after the same unit traverses F. The four reference readings agree across these two gates.",
+      "reading": "The target reverses at each strength. The field convention here is the measured net paid work on F.",
+      "values": [
+        {
+          "label": "128 per funded payer",
+          "value": "+7 / −7"
+        },
+        {
+          "label": "512 per funded payer",
+          "value": "+29 / −29"
+        }
+      ]
+    },
+    {
+      "label": "Measure the mobile unit's work at the source",
+      "substrate": "On matched copies retain the original unit and compare the two source settings. In the delayed control follow its 988 freely paid contacts to collection before issuing any drive funds.",
+      "observer": "3225 and 3048 measure the extra net transfers at E when the unit remains present. Subtract the parked-unit comparison for each drive.",
+      "clock": "Both source observers count four successive 128-per-payer drives to clearance. Every worker again has one resident before the next pulse.",
+      "reading": "The extra work at E over four delayed pulses is 0, 0, +1, 0 at the 3225 setting and 0, 0, +1, −1 at the 3048 setting. The difference first appears on pulse four, after the original unit has left.",
+      "values": [
+        {
+          "label": "Extra work at +7 / −7",
+          "value": "0 / 0"
+        },
+        {
+          "label": "Extra work at +29 / −29",
+          "value": "+1 / 0"
+        }
+      ]
+    }
+  ]
+}

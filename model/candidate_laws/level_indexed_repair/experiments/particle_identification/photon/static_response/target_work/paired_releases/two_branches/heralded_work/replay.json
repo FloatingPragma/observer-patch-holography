@@ -1,0 +1,64 @@
+{
+  "id": "heralded-branch-coincidence",
+  "rows": [
+    "OW-08",
+    "OW-29",
+    "OW-31"
+  ],
+  "title": "An early tag and two paid jobs",
+  "preparation": "Fund a two-grant common source. F receives from the near station and a pilot. Two downstream counters bid one grant each on separate jobs.",
+  "scope": "The guides and pilot appointment are prepared. Ordinary routing accounts for the coincidence. Radiation identity and spectral energy remain open.",
+  "frames": [
+    {
+      "label": "Read the two arrivals",
+      "substrate": "The source can pay near then B, or E then near. The pilot pays after the first source opportunity.",
+      "observer": "F reads only its own two signed receipts. Neither counter has received a payment.",
+      "clock": "Order at F. The appointment is supplied and F pays a return after its second receipt.",
+      "reading": "The two orders distinguish the prepared alternatives. An earlier or later pilot can erase the distinction.",
+      "values": [
+        {
+          "label": "Near-first release",
+          "value": "near then pilot"
+        },
+        {
+          "label": "E-first release",
+          "value": "pilot then near"
+        }
+      ]
+    },
+    {
+      "label": "Exchange the guides",
+      "substrate": "F pays back through the near station to the source. After that receipt the source funds both gates. Only the previously funded gate can pay onward.",
+      "observer": "Each counter offers its own job and keeps the payer and payee tickets. Exchange the two gate exits while keeping the counters’ final inlets fixed.",
+      "clock": "The signed chain from F to the selected counter orders the records across observers.",
+      "reading": "The same early tag predicts opposite work discounts after the guide exchange.",
+      "values": [
+        {
+          "label": "Near-first job prices",
+          "value": "1, 2"
+        },
+        {
+          "label": "After exchanging guides",
+          "value": "2, 1"
+        }
+      ]
+    },
+    {
+      "label": "Ask whether both jobs pay",
+      "substrate": "Compare the two possible two-grant releases with an equal mixture of one near-first grant and three E-first grants. Keep the same pilot and counters.",
+      "observer": "The counters compare one-grant bids on the same preparation. Each can pay on half of the settings in either comparison.",
+      "clock": "Each counter bids after free clearance and records its own successful issue or refusal.",
+      "reading": "Equal early-tag frequencies, mean source funding and individual work rates conceal different joint work. Both jobs can genuinely pay on one shot.",
+      "values": [
+        {
+          "label": "Two-grant joint work fraction",
+          "value": "0"
+        },
+        {
+          "label": "One/three joint work fraction",
+          "value": "1/2"
+        }
+      ]
+    }
+  ]
+}
