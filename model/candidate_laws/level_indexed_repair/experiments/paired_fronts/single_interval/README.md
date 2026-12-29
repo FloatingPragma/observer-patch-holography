@@ -7,7 +7,7 @@ On the bounded Level 202 panel, observer 1338 opens its book and observer 2420 c
 | Complete Level 3, either receiving priority | 2302 | 2246 | 2254, 2262, 2266 |
 | Bounded Level 202 | 1338 | 2420 | 1836, 1838, 1842 |
 
-Use the stock-four panel with three beacons. A local date of two means the sixth receipt at that observer. The calibrated terminal address is $(4,-2)$. Follow bilateral issue and receipt tickets and the recorded order within each book. Keep a panel close if it can be reached from the opening and can reach the terminal close. This gives nine events in a **single copy** of the panel. Mario’s 19 paired reports at the projected boundary pool readings from two arms. The stock-two control resolves only 34 addresses and fails the original calibration. [Clock convention, calibrations and records](../MOVING.md)
+Use the stock-four panel with three beacons. A local date of two means the sixth receipt at that observer. The calibrated terminal address is $(4,-2)$. Follow bilateral issue and receipt tickets and the recorded order within each book. Keep a panel close if it can be reached from the opening and can reach the terminal close. This gives nine events in a **single copy** of the panel. Mario’s 19 paired reports at the projected boundary pool readings from two arms. The stock-two control resolves only 34 addresses and fails the original calibration. [Clock convention, calibrations and records](../MOVING.md) · [Three-frame clock comparison on the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=paired-front-clocks)
 
 ## What the order establishes
 
