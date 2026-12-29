@@ -40,6 +40,7 @@ def run():
         "charge/determinant_sweep/screen_survey/pair_counter/cards.py",
         "charge/determinant_sweep/screen_survey/determinant/which_path/cards.py",
         "charge/returned_commands/interference/two_copies/read.py",
+        "../experiments/particle_identification/photon/static_response/mass_support/charged_probe/packet/portable_reading/read.py",
         "charge/determinant_sweep/screen_survey/return_meter/read.py",
         "charge/determinant_sweep/adjoint/read.py",
         "pair_release/read.py",
