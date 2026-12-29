@@ -4,6 +4,8 @@ The [dated emission comparison](first_date/README.md) tests a different readout 
 
 At station **32676884**, two remote donors delivered a surplus, a reference or a shortage to the same target. Its complete signed difference remained there through the same outward payment on the same ready door. In a common calibration the **absolute** target readings were −1, 0 and +1 before and immediately after emission. Receiver **32676887** recorded that pulse on its own first receipt in every arm. Two phase-sensitive comparisons agreed across signs. A later, unfunded pulse distinguished the preparations; a separate intervention changed its occurrence while preserving all 85 signed readings. [Registered programs and controls](PLAN.md) · [Native books](books.json.gz)
 
+After T spends down to one resident, its own neighbour reads the retained sign twice on the same target. A second observer two contacts away agrees on matched copies. Both methods survive direct loading and three or six extra units of work. [Repeated sign measurement](readiness/README.md)
+
 ### Getting both signs to one target
 
 Call the receiver O and the target T. Each neutral donor, A = 32676979 or B = 32676891, began occupied and facing the door after T. An enabled donor received three grants and paid its other two neighbours. It then held two units and faced T. In a disabled arm, those same neighbours each received one direct unit and neutral Z received the third. The donors’ doors were set in the same way in all live openings. T began with three units, its O-facing door and **no receipt**. Each preparation used nine grants.

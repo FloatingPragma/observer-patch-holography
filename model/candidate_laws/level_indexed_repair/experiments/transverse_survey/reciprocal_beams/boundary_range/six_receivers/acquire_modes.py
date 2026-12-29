@@ -27,9 +27,9 @@ GATES = (24, 1, 28, 51, 70, 45)
 SWITCHES = ((0, 3), (2, 9), (4, 13), (6, 1))
 
 
-def move(bank, starts, stop=None):
+def move(bank, starts, stop=None, *, ring=RING):
     """Release one unit at a time from each named home, stopping at first exit."""
-    interior = set(RING) - {stop}
+    interior = set(ring) - {stop}
     active = interior | set(starts)
     contacts = {h: tuple(map(int, bank.near[h])) for h in active}
     hands = {h: int(bank.hand[h]) for h in active}

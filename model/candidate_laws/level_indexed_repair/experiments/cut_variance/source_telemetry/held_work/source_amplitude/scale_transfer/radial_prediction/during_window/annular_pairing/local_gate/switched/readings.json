@@ -1,0 +1,583 @@
+{
+  "1504": {
+    "outerCurrents": {
+      "baseline": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "core": [
+        "2",
+        "1",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "-1",
+        "-1",
+        "-2"
+      ],
+      "annulus": [
+        "-1",
+        "-1",
+        "-1",
+        "-1",
+        "4",
+        "4",
+        "0",
+        "0",
+        "-1",
+        "-1",
+        "-1",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "both": [
+        "1",
+        "0",
+        "0",
+        "-1",
+        "5",
+        "4",
+        "0",
+        "-1",
+        "0",
+        "-1",
+        "-1",
+        "-2",
+        "0",
+        "-1",
+        "-1",
+        "-2"
+      ],
+      "coreReversed": [
+        "1",
+        "0",
+        "0",
+        "-1",
+        "2",
+        "1",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "-1",
+        "-2",
+        "1",
+        "0",
+        "0",
+        "-1"
+      ],
+      "bothReversed": [
+        "0",
+        "-1",
+        "-1",
+        "-2",
+        "6",
+        "5",
+        "1",
+        "0",
+        "-1",
+        "-2",
+        "-2",
+        "-3",
+        "1",
+        "0",
+        "0",
+        "-1"
+      ]
+    },
+    "outerVariances": {
+      "baseline": "0",
+      "core": "1",
+      "annulus": "5/2",
+      "both": "7/2",
+      "coreReversed": "1",
+      "bothReversed": "11/2"
+    },
+    "armComparisons": {
+      "both": {
+        "covariance": "0",
+        "probes": {
+          "13": {
+            "inwardCounts": {
+              "baseline": 10,
+              "core": 5,
+              "annulus": 14,
+              "both": 14
+            },
+            "nonadditivePlacements": [
+              2,
+              3,
+              6,
+              7,
+              10
+            ]
+          },
+          "41": {
+            "inwardCounts": {
+              "baseline": 16,
+              "core": 16,
+              "annulus": 0,
+              "both": 0
+            },
+            "nonadditivePlacements": []
+          },
+          "43": {
+            "inwardCounts": {
+              "baseline": 10,
+              "core": 15,
+              "annulus": 10,
+              "both": 10
+            },
+            "nonadditivePlacements": [
+              2,
+              3,
+              6,
+              7,
+              10
+            ]
+          },
+          "89": {
+            "inwardCounts": {
+              "baseline": 16,
+              "core": 16,
+              "annulus": 15,
+              "both": 14
+            },
+            "nonadditivePlacements": [
+              4,
+              5,
+              15
+            ]
+          }
+        }
+      },
+      "bothReversed": {
+        "covariance": "1",
+        "probes": {
+          "13": {
+            "inwardCounts": {
+              "baseline": 10,
+              "coreReversed": 5,
+              "annulus": 14,
+              "bothReversed": 11
+            },
+            "nonadditivePlacements": [
+              2,
+              3,
+              4,
+              5,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "41": {
+            "inwardCounts": {
+              "baseline": 16,
+              "coreReversed": 16,
+              "annulus": 0,
+              "bothReversed": 0
+            },
+            "nonadditivePlacements": []
+          },
+          "43": {
+            "inwardCounts": {
+              "baseline": 10,
+              "coreReversed": 15,
+              "annulus": 10,
+              "bothReversed": 15
+            },
+            "nonadditivePlacements": [
+              2,
+              3,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          "89": {
+            "inwardCounts": {
+              "baseline": 16,
+              "coreReversed": 16,
+              "annulus": 15,
+              "bothReversed": 14
+            },
+            "nonadditivePlacements": [
+              4,
+              5,
+              15
+            ]
+          }
+        }
+      }
+    },
+    "coreHomes": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "annularHomes": [
+      26,
+      30,
+      62,
+      64
+    ],
+    "placementsByAnnularPrefix": [
+      [
+        0,
+        1,
+        2,
+        3,
+        8,
+        9,
+        10,
+        11
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7,
+        12,
+        13,
+        14,
+        15
+      ]
+    ],
+    "coreSignedSumsByAnnularPrefix": [
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "-1"
+      ],
+      [
+        "4",
+        "-1",
+        "-3"
+      ],
+      [
+        "0",
+        "1",
+        "-1"
+      ]
+    ],
+    "coreAnnularCovariances": [
+      "0",
+      "1/4",
+      "-1/2",
+      "1/4"
+    ]
+  },
+  "1500": {
+    "outerCurrents": {
+      "baseline": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "core": [
+        "2",
+        "1",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "-1",
+        "-1",
+        "-2"
+      ],
+      "annulus": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "both": [
+        "3",
+        "2",
+        "2",
+        "1",
+        "2",
+        "1",
+        "1",
+        "0",
+        "2",
+        "1",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1"
+      ],
+      "coreReversed": [
+        "1",
+        "0",
+        "0",
+        "-1",
+        "2",
+        "1",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "-1",
+        "-2",
+        "1",
+        "0",
+        "0",
+        "-1"
+      ],
+      "bothReversed": [
+        "2",
+        "1",
+        "1",
+        "0",
+        "3",
+        "2",
+        "2",
+        "1",
+        "1",
+        "0",
+        "0",
+        "-1",
+        "2",
+        "1",
+        "1",
+        "0"
+      ]
+    },
+    "outerVariances": {
+      "baseline": "0",
+      "core": "1",
+      "annulus": "0",
+      "both": "1",
+      "coreReversed": "1",
+      "bothReversed": "1"
+    },
+    "armComparisons": {
+      "both": {
+        "covariance": "0",
+        "probes": {
+          "13": {
+            "inwardCounts": {
+              "baseline": 16,
+              "core": 16,
+              "annulus": 16,
+              "both": 16
+            },
+            "nonadditivePlacements": []
+          },
+          "41": {
+            "inwardCounts": {
+              "baseline": 8,
+              "core": 0,
+              "annulus": 12,
+              "both": 8
+            },
+            "nonadditivePlacements": [
+              0,
+              1,
+              4,
+              5
+            ]
+          },
+          "43": {
+            "inwardCounts": {
+              "baseline": 8,
+              "core": 8,
+              "annulus": 12,
+              "both": 8
+            },
+            "nonadditivePlacements": [
+              2,
+              3,
+              10,
+              11
+            ]
+          },
+          "89": {
+            "inwardCounts": {
+              "baseline": 8,
+              "core": 8,
+              "annulus": 0,
+              "both": 0
+            },
+            "nonadditivePlacements": []
+          }
+        }
+      },
+      "bothReversed": {
+        "covariance": "0",
+        "probes": {
+          "13": {
+            "inwardCounts": {
+              "baseline": 16,
+              "coreReversed": 16,
+              "annulus": 16,
+              "bothReversed": 16
+            },
+            "nonadditivePlacements": []
+          },
+          "41": {
+            "inwardCounts": {
+              "baseline": 8,
+              "coreReversed": 0,
+              "annulus": 12,
+              "bothReversed": 8
+            },
+            "nonadditivePlacements": [
+              0,
+              1,
+              4,
+              5
+            ]
+          },
+          "43": {
+            "inwardCounts": {
+              "baseline": 8,
+              "coreReversed": 8,
+              "annulus": 12,
+              "bothReversed": 12
+            },
+            "nonadditivePlacements": []
+          },
+          "89": {
+            "inwardCounts": {
+              "baseline": 8,
+              "coreReversed": 8,
+              "annulus": 0,
+              "bothReversed": 0
+            },
+            "nonadditivePlacements": []
+          }
+        }
+      }
+    },
+    "coreHomes": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "annularHomes": [
+      26,
+      30,
+      62,
+      64
+    ],
+    "placementsByAnnularPrefix": [
+      [
+        0,
+        1,
+        4,
+        5,
+        8,
+        9,
+        12,
+        13
+      ],
+      [
+        2,
+        3,
+        6,
+        7,
+        10,
+        11,
+        14,
+        15
+      ]
+    ],
+    "coreSignedSumsByAnnularPrefix": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "4",
+        "-4"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "coreAnnularCovariances": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  }
+}

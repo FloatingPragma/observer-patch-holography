@@ -197,6 +197,14 @@ def main():
         | set(calibration["reporters"])
         | set(calibration["support"])
     )
+    readiness = load(
+        "joint/target_sign/transport/interference/retained/readiness/books.json.gz"
+    )
+    assert [run["roster"] for run in readiness] == rosters
+    assert all(
+        len(run["cases"]) == 19 and named_sites(run["cases"]) <= named
+        for run in readiness
+    )
     assert max(int(u) // 2 for u in rosters[0]) < min(
         h * 4**13 // 4**202 for h in source_homes
     )

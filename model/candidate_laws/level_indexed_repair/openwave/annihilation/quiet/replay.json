@@ -1,0 +1,79 @@
+{
+  "id": "quiet-photon-count",
+  "rows": [
+    "OW-08"
+  ],
+  "title": "Count two or three from a quiet detector",
+  "preparation": "At Level 0, one to three real payments arrive at one or more of three inlet gates. Observer 0 receives at most one signal from 5 before 3 closes its local window.",
+  "scope": "Under independently calibrated per-photon loss two intensities bound the fraction of wrong multiplicities. These native shutters distinguish occupied gates and reveal the common-gate limitation.",
+  "frames": [
+    {
+      "label": "Compare a pair with a triple",
+      "substrate": "Deliver inputs through separate gates and exhaust all eight shutter settings. Average the OR of two independent half-gate settings for the higher sensitivity.",
+      "observer": "Observer 0 sees either payer 3 alone or payers 5 then 3.",
+      "clock": "One or two local receipts in the readout window.",
+      "reading": "Two and three separate inputs give different pairs of quiet fractions, although every signal arrives from 5.",
+      "values": [
+        {
+          "label": "Two inputs",
+          "value": "1/4, 1/16"
+        },
+        {
+          "label": "Three inputs",
+          "value": "1/8, 1/64"
+        }
+      ]
+    },
+    {
+      "label": "Use the second sensitivity",
+      "substrate": "Enroll one part single and two parts separate triples. Hold the two-input preparation out as the rival.",
+      "observer": "0 still reads the same binary signal, with no number label on any ticket.",
+      "clock": "Close every enrolled window, including silence.",
+      "reading": "The first quiet fraction is identical. The second distinguishes a mixed count from a sharp pair.",
+      "values": [
+        {
+          "label": "First quiet fraction, both samples",
+          "value": "1/4"
+        },
+        {
+          "label": "Second, mixed versus pair",
+          "value": "3/32 versus 1/16"
+        }
+      ]
+    },
+    {
+      "label": "Put three on one inlet",
+      "substrate": "Deliver three paid inputs through the same gate without changing either detector setting.",
+      "observer": "The inlet sees three receipts. Observer 0 has the same quiet fractions as with one input.",
+      "clock": "The three input receipts precede the binary test and closing receipt.",
+      "reading": "The native responses count occupied gates. Applying the optical counting theorem requires a measured loss law for multiple photons in a single mode and an independently identified annihilation event.",
+      "values": [
+        {
+          "label": "Three at one gate",
+          "value": "1/2, 1/4"
+        },
+        {
+          "label": "Paid detector windows",
+          "value": "320"
+        }
+      ]
+    },
+    {
+      "label": "Switch the same inlet three times",
+      "substrate": "25 pays 8 through the same inlet in three preset slots. Before each slot, local paid turns set the output shutter. No grant goes to 8 during its science attempt.",
+      "observer": "At 5 two pilot payments from 16 enclose each observation. The reader reports whether any of the three windows received a payment from 8.",
+      "clock": "Six local pilot receipts, with the signal arriving between each enrolled pair. Tuning payments stay outside the science windows.",
+      "reading": "128 held trials recover the actual number of deposits on one physical rail when they occupy independently gated slots. Counting unresolved shared-mode light still needs a mode-calibrated attenuation test.",
+      "values": [
+        {
+          "label": "Three occupied slots",
+          "value": "1/8, 1/64"
+        },
+        {
+          "label": "Two occupied slots",
+          "value": "1/4, 1/16"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1587 @@
+{
+  "seed": 1503,
+  "summary": {
+    "pairs": [
+      {
+        "even": 0,
+        "odd": 1,
+        "evenIntervals": {
+          "immediate": [
+            6,
+            6
+          ],
+          "wait": [
+            6,
+            9
+          ]
+        },
+        "oddIntervals": {
+          "immediate": [
+            6,
+            6
+          ],
+          "wait": [
+            6,
+            9
+          ]
+        },
+        "ordering": {
+          "immediate": "same",
+          "wait": "same"
+        }
+      },
+      {
+        "even": 3,
+        "odd": 2,
+        "evenIntervals": {
+          "immediate": [
+            7,
+            6
+          ],
+          "wait": [
+            10,
+            9
+          ]
+        },
+        "oddIntervals": {
+          "immediate": [
+            7,
+            6
+          ],
+          "wait": [
+            10,
+            9
+          ]
+        },
+        "ordering": {
+          "immediate": "same",
+          "wait": "same"
+        }
+      },
+      {
+        "even": 5,
+        "odd": 4,
+        "evenIntervals": {
+          "immediate": [
+            6,
+            6
+          ],
+          "wait": [
+            6,
+            9
+          ]
+        },
+        "oddIntervals": {
+          "immediate": [
+            6,
+            6
+          ],
+          "wait": [
+            6,
+            9
+          ]
+        },
+        "ordering": {
+          "immediate": "same",
+          "wait": "same"
+        }
+      },
+      {
+        "even": 6,
+        "odd": 7,
+        "evenIntervals": {
+          "immediate": [
+            7,
+            6
+          ],
+          "wait": [
+            10,
+            9
+          ]
+        },
+        "oddIntervals": {
+          "immediate": [
+            7,
+            6
+          ],
+          "wait": [
+            10,
+            9
+          ]
+        },
+        "ordering": {
+          "immediate": "same",
+          "wait": "same"
+        }
+      },
+      {
+        "even": 9,
+        "odd": 8,
+        "evenIntervals": {
+          "immediate": [
+            4,
+            6
+          ],
+          "wait": [
+            6,
+            9
+          ]
+        },
+        "oddIntervals": {
+          "immediate": [
+            4,
+            6
+          ],
+          "wait": [
+            6,
+            9
+          ]
+        },
+        "ordering": {
+          "immediate": "same",
+          "wait": "same"
+        }
+      },
+      {
+        "even": 10,
+        "odd": 11,
+        "evenIntervals": {
+          "immediate": [
+            4,
+            6
+          ],
+          "wait": [
+            7,
+            9
+          ]
+        },
+        "oddIntervals": {
+          "immediate": [
+            4,
+            6
+          ],
+          "wait": [
+            7,
+            9
+          ]
+        },
+        "ordering": {
+          "immediate": "same",
+          "wait": "same"
+        }
+      },
+      {
+        "even": 12,
+        "odd": 13,
+        "evenIntervals": {
+          "immediate": [
+            4,
+            6
+          ],
+          "wait": [
+            6,
+            9
+          ]
+        },
+        "oddIntervals": {
+          "immediate": [
+            4,
+            6
+          ],
+          "wait": [
+            6,
+            9
+          ]
+        },
+        "ordering": {
+          "immediate": "same",
+          "wait": "same"
+        }
+      },
+      {
+        "even": 15,
+        "odd": 14,
+        "evenIntervals": {
+          "immediate": [
+            4,
+            6
+          ],
+          "wait": [
+            7,
+            9
+          ]
+        },
+        "oddIntervals": {
+          "immediate": [
+            4,
+            6
+          ],
+          "wait": [
+            7,
+            9
+          ]
+        },
+        "ordering": {
+          "immediate": "same",
+          "wait": "same"
+        }
+      }
+    ],
+    "ordering": {
+      "all": {
+        "immediate": {
+          "same": 8
+        },
+        "wait": {
+          "same": 8
+        }
+      },
+      "sevenPriorTies": {
+        "immediate": {
+          "same": 7
+        },
+        "wait": {
+          "same": 7
+        }
+      }
+    },
+    "elapsedDistributions": {
+      "9/immediate": [
+        {
+          "6": 2,
+          "7": 2,
+          "4": 4
+        },
+        {
+          "6": 2,
+          "7": 2,
+          "4": 4
+        }
+      ],
+      "11/immediate": [
+        {
+          "6": 8
+        },
+        {
+          "6": 8
+        }
+      ],
+      "9/wait": [
+        {
+          "6": 4,
+          "10": 2,
+          "7": 2
+        },
+        {
+          "6": 4,
+          "10": 2,
+          "7": 2
+        }
+      ],
+      "11/wait": [
+        {
+          "9": 8
+        },
+        {
+          "9": 8
+        }
+      ]
+    },
+    "equalFourReadingDistributions": true,
+    "commonWeightOfEight": 8
+  },
+  "records": {
+    "0/9": {
+      "detectedAtTarget": 3,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4004,
+            1998
+          ],
+          "grantAtTarget": 3,
+          "targetVersion": 4040,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4004,
+            1998
+          ],
+          "grantAtTarget": 5,
+          "targetVersion": 4046,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "0/11": {
+      "detectedAtTarget": 4,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4064,
+            2028
+          ],
+          "grantAtTarget": 4,
+          "targetVersion": 3984,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 9,
+          "callerCredits": 19,
+          "heardAt": [
+            4080,
+            2035
+          ],
+          "grantAtTarget": 6,
+          "targetVersion": 3992,
+          "changedInterval": [
+            [
+              24
+            ],
+            [
+              2,
+              24
+            ]
+          ]
+        }
+      }
+    },
+    "1/9": {
+      "detectedAtTarget": 3,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4004,
+            1998
+          ],
+          "grantAtTarget": 3,
+          "targetVersion": 4040,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4004,
+            1998
+          ],
+          "grantAtTarget": 5,
+          "targetVersion": 4046,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "1/11": {
+      "detectedAtTarget": 4,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4064,
+            2028
+          ],
+          "grantAtTarget": 4,
+          "targetVersion": 3984,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 9,
+          "callerCredits": 19,
+          "heardAt": [
+            4080,
+            2035
+          ],
+          "grantAtTarget": 6,
+          "targetVersion": 3992,
+          "changedInterval": [
+            [
+              24
+            ],
+            [
+              2,
+              24
+            ]
+          ]
+        }
+      }
+    },
+    "2/9": {
+      "detectedAtTarget": 3,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 7,
+          "callerCredits": 15,
+          "heardAt": [
+            4009,
+            2000
+          ],
+          "grantAtTarget": 3,
+          "targetVersion": 4036,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 10,
+          "callerCredits": 22,
+          "heardAt": [
+            4025,
+            2007
+          ],
+          "grantAtTarget": 5,
+          "targetVersion": 4044,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        }
+      }
+    },
+    "2/11": {
+      "detectedAtTarget": 4,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4060,
+            2026
+          ],
+          "grantAtTarget": 4,
+          "targetVersion": 3983,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 9,
+          "callerCredits": 19,
+          "heardAt": [
+            4076,
+            2033
+          ],
+          "grantAtTarget": 6,
+          "targetVersion": 3991,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "3/9": {
+      "detectedAtTarget": 3,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 7,
+          "callerCredits": 15,
+          "heardAt": [
+            4009,
+            2000
+          ],
+          "grantAtTarget": 3,
+          "targetVersion": 4036,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 10,
+          "callerCredits": 22,
+          "heardAt": [
+            4025,
+            2007
+          ],
+          "grantAtTarget": 5,
+          "targetVersion": 4044,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        }
+      }
+    },
+    "3/11": {
+      "detectedAtTarget": 4,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4060,
+            2026
+          ],
+          "grantAtTarget": 4,
+          "targetVersion": 3983,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 9,
+          "callerCredits": 19,
+          "heardAt": [
+            4076,
+            2033
+          ],
+          "grantAtTarget": 6,
+          "targetVersion": 3991,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "4/9": {
+      "detectedAtTarget": 3,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4004,
+            1998
+          ],
+          "grantAtTarget": 3,
+          "targetVersion": 4040,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4004,
+            1998
+          ],
+          "grantAtTarget": 5,
+          "targetVersion": 4046,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "4/11": {
+      "detectedAtTarget": 4,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 13,
+          "heardAt": [
+            4065,
+            2029
+          ],
+          "grantAtTarget": 4,
+          "targetVersion": 3984,
+          "changedInterval": [
+            [
+              24
+            ],
+            [
+              2,
+              24
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 9,
+          "callerCredits": 19,
+          "heardAt": [
+            4080,
+            2035
+          ],
+          "grantAtTarget": 6,
+          "targetVersion": 3992,
+          "changedInterval": [
+            [
+              24
+            ],
+            [
+              2,
+              24
+            ]
+          ]
+        }
+      }
+    },
+    "5/9": {
+      "detectedAtTarget": 3,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4004,
+            1998
+          ],
+          "grantAtTarget": 3,
+          "targetVersion": 4040,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4004,
+            1998
+          ],
+          "grantAtTarget": 5,
+          "targetVersion": 4046,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "5/11": {
+      "detectedAtTarget": 4,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 13,
+          "heardAt": [
+            4065,
+            2029
+          ],
+          "grantAtTarget": 4,
+          "targetVersion": 3984,
+          "changedInterval": [
+            [
+              24
+            ],
+            [
+              2,
+              24
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 9,
+          "callerCredits": 19,
+          "heardAt": [
+            4080,
+            2035
+          ],
+          "grantAtTarget": 6,
+          "targetVersion": 3992,
+          "changedInterval": [
+            [
+              24
+            ],
+            [
+              2,
+              24
+            ]
+          ]
+        }
+      }
+    },
+    "6/9": {
+      "detectedAtTarget": 3,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 7,
+          "callerCredits": 15,
+          "heardAt": [
+            4009,
+            2000
+          ],
+          "grantAtTarget": 3,
+          "targetVersion": 4036,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 10,
+          "callerCredits": 22,
+          "heardAt": [
+            4025,
+            2007
+          ],
+          "grantAtTarget": 5,
+          "targetVersion": 4044,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        }
+      }
+    },
+    "6/11": {
+      "detectedAtTarget": 4,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 13,
+          "heardAt": [
+            4061,
+            2027
+          ],
+          "grantAtTarget": 4,
+          "targetVersion": 3983,
+          "changedInterval": [
+            [
+              24
+            ],
+            [
+              2,
+              24
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 9,
+          "callerCredits": 19,
+          "heardAt": [
+            4076,
+            2033
+          ],
+          "grantAtTarget": 6,
+          "targetVersion": 3991,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "7/9": {
+      "detectedAtTarget": 3,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 7,
+          "callerCredits": 15,
+          "heardAt": [
+            4009,
+            2000
+          ],
+          "grantAtTarget": 3,
+          "targetVersion": 4036,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 10,
+          "callerCredits": 22,
+          "heardAt": [
+            4025,
+            2007
+          ],
+          "grantAtTarget": 5,
+          "targetVersion": 4044,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        }
+      }
+    },
+    "7/11": {
+      "detectedAtTarget": 4,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 13,
+          "heardAt": [
+            4061,
+            2027
+          ],
+          "grantAtTarget": 4,
+          "targetVersion": 3983,
+          "changedInterval": [
+            [
+              24
+            ],
+            [
+              2,
+              24
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 9,
+          "callerCredits": 19,
+          "heardAt": [
+            4076,
+            2033
+          ],
+          "grantAtTarget": 6,
+          "targetVersion": 3991,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "8/9": {
+      "detectedAtTarget": 3,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 4,
+          "callerCredits": 8,
+          "heardAt": [
+            3994,
+            1994
+          ],
+          "grantAtTarget": 3,
+          "targetVersion": 4040,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4004,
+            1998
+          ],
+          "grantAtTarget": 5,
+          "targetVersion": 4047,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "8/11": {
+      "detectedAtTarget": 4,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4064,
+            2028
+          ],
+          "grantAtTarget": 4,
+          "targetVersion": 3985,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 9,
+          "callerCredits": 19,
+          "heardAt": [
+            4080,
+            2035
+          ],
+          "grantAtTarget": 6,
+          "targetVersion": 3993,
+          "changedInterval": [
+            [
+              24
+            ],
+            [
+              2,
+              24
+            ]
+          ]
+        }
+      }
+    },
+    "9/9": {
+      "detectedAtTarget": 3,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 4,
+          "callerCredits": 8,
+          "heardAt": [
+            3994,
+            1994
+          ],
+          "grantAtTarget": 3,
+          "targetVersion": 4040,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4004,
+            1998
+          ],
+          "grantAtTarget": 5,
+          "targetVersion": 4047,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "9/11": {
+      "detectedAtTarget": 4,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4064,
+            2028
+          ],
+          "grantAtTarget": 4,
+          "targetVersion": 3985,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 9,
+          "callerCredits": 19,
+          "heardAt": [
+            4080,
+            2035
+          ],
+          "grantAtTarget": 6,
+          "targetVersion": 3993,
+          "changedInterval": [
+            [
+              24
+            ],
+            [
+              2,
+              24
+            ]
+          ]
+        }
+      }
+    },
+    "10/9": {
+      "detectedAtTarget": 3,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 4,
+          "callerCredits": 8,
+          "heardAt": [
+            3993,
+            1993
+          ],
+          "grantAtTarget": 3,
+          "targetVersion": 4036,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 7,
+          "callerCredits": 15,
+          "heardAt": [
+            4009,
+            2000
+          ],
+          "grantAtTarget": 5,
+          "targetVersion": 4045,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        }
+      }
+    },
+    "10/11": {
+      "detectedAtTarget": 4,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4060,
+            2026
+          ],
+          "grantAtTarget": 4,
+          "targetVersion": 3984,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 9,
+          "callerCredits": 19,
+          "heardAt": [
+            4076,
+            2033
+          ],
+          "grantAtTarget": 6,
+          "targetVersion": 3992,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "11/9": {
+      "detectedAtTarget": 3,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 4,
+          "callerCredits": 8,
+          "heardAt": [
+            3993,
+            1993
+          ],
+          "grantAtTarget": 3,
+          "targetVersion": 4036,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 7,
+          "callerCredits": 15,
+          "heardAt": [
+            4009,
+            2000
+          ],
+          "grantAtTarget": 5,
+          "targetVersion": 4045,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        }
+      }
+    },
+    "11/11": {
+      "detectedAtTarget": 4,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4060,
+            2026
+          ],
+          "grantAtTarget": 4,
+          "targetVersion": 3984,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 9,
+          "callerCredits": 19,
+          "heardAt": [
+            4076,
+            2033
+          ],
+          "grantAtTarget": 6,
+          "targetVersion": 3992,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "12/9": {
+      "detectedAtTarget": 3,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 4,
+          "callerCredits": 8,
+          "heardAt": [
+            3994,
+            1994
+          ],
+          "grantAtTarget": 3,
+          "targetVersion": 4040,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4004,
+            1998
+          ],
+          "grantAtTarget": 5,
+          "targetVersion": 4047,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "12/11": {
+      "detectedAtTarget": 4,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 13,
+          "heardAt": [
+            4065,
+            2029
+          ],
+          "grantAtTarget": 4,
+          "targetVersion": 3985,
+          "changedInterval": [
+            [
+              24
+            ],
+            [
+              2,
+              24
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 9,
+          "callerCredits": 19,
+          "heardAt": [
+            4080,
+            2035
+          ],
+          "grantAtTarget": 6,
+          "targetVersion": 3993,
+          "changedInterval": [
+            [
+              24
+            ],
+            [
+              2,
+              24
+            ]
+          ]
+        }
+      }
+    },
+    "13/9": {
+      "detectedAtTarget": 3,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 4,
+          "callerCredits": 8,
+          "heardAt": [
+            3994,
+            1994
+          ],
+          "grantAtTarget": 3,
+          "targetVersion": 4040,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 6,
+          "callerCredits": 12,
+          "heardAt": [
+            4004,
+            1998
+          ],
+          "grantAtTarget": 5,
+          "targetVersion": 4047,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "13/11": {
+      "detectedAtTarget": 4,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 13,
+          "heardAt": [
+            4065,
+            2029
+          ],
+          "grantAtTarget": 4,
+          "targetVersion": 3985,
+          "changedInterval": [
+            [
+              24
+            ],
+            [
+              2,
+              24
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 9,
+          "callerCredits": 19,
+          "heardAt": [
+            4080,
+            2035
+          ],
+          "grantAtTarget": 6,
+          "targetVersion": 3993,
+          "changedInterval": [
+            [
+              24
+            ],
+            [
+              2,
+              24
+            ]
+          ]
+        }
+      }
+    },
+    "14/9": {
+      "detectedAtTarget": 3,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 4,
+          "callerCredits": 8,
+          "heardAt": [
+            3993,
+            1993
+          ],
+          "grantAtTarget": 3,
+          "targetVersion": 4036,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 7,
+          "callerCredits": 15,
+          "heardAt": [
+            4009,
+            2000
+          ],
+          "grantAtTarget": 5,
+          "targetVersion": 4045,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        }
+      }
+    },
+    "14/11": {
+      "detectedAtTarget": 4,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 13,
+          "heardAt": [
+            4061,
+            2027
+          ],
+          "grantAtTarget": 4,
+          "targetVersion": 3984,
+          "changedInterval": [
+            [
+              24
+            ],
+            [
+              2,
+              24
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 9,
+          "callerCredits": 19,
+          "heardAt": [
+            4076,
+            2033
+          ],
+          "grantAtTarget": 6,
+          "targetVersion": 3992,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "15/9": {
+      "detectedAtTarget": 3,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 4,
+          "callerCredits": 8,
+          "heardAt": [
+            3993,
+            1993
+          ],
+          "grantAtTarget": 3,
+          "targetVersion": 4036,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 7,
+          "callerCredits": 15,
+          "heardAt": [
+            4009,
+            2000
+          ],
+          "grantAtTarget": 5,
+          "targetVersion": 4045,
+          "changedInterval": [
+            [
+              20
+            ],
+            [
+              2,
+              20
+            ]
+          ]
+        }
+      }
+    },
+    "15/11": {
+      "detectedAtTarget": 4,
+      "answers": {
+        "immediate": {
+          "callerIntervals": 6,
+          "callerCredits": 13,
+          "heardAt": [
+            4061,
+            2027
+          ],
+          "grantAtTarget": 4,
+          "targetVersion": 3984,
+          "changedInterval": [
+            [
+              24
+            ],
+            [
+              2,
+              24
+            ]
+          ]
+        },
+        "wait": {
+          "callerIntervals": 9,
+          "callerCredits": 19,
+          "heardAt": [
+            4076,
+            2033
+          ],
+          "grantAtTarget": 6,
+          "targetVersion": 3992,
+          "changedInterval": [
+            [],
+            [
+              2
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

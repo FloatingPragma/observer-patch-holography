@@ -16,9 +16,9 @@ The [level-indexed repair directory](level_indexed_repair/) contains the [runnab
 
 We are looking for the final repair law: the unifying law with which observers reconstruct exactly our universe. Level-indexed repair v0.1 is the official OPH reference law: one local rule at every size. A home with more than one unit pays one unit through the door its hand points at, moves the hand to the next of its three doors and hands over every record it holds. The payer writes a debit, the receiver writes a credit and advances its own clock, and no record is ever revised. With finite funding and a path from every home to a collector the payments end, and the final stocks, hands and payment counts through every door are the same for every order of work. An observer's clock is its own count of credits. The [executable-model paper](../../paper/executable_observer_construction.pdf) states the rule, its proofs, its supplied pieces and the standing of every requirement row, and its settled spheres are [public with their data](https://floatingpragma.ai/experiments/). The scorecard grades every OpenWave row locally. Stability (OW-04) is solved for one extra unit released on a measured background, which stays one localized unit until a collector takes it.
 
-### Experiment on level-indexed payments
+<a id="experiment-on-level-indexed-payments"></a>
 
-[Signed returns](signed_returns/README.md) adds a balance to each comparison. Two listeners predict when a third receives a pulse. A fourth listener distinguishes one pulse from three with the same first readings. These reports belong to the experimental memory law. Proper time remains open. [Scorecard](signed_returns/SCORECARD.md)
+The [reference-law experiment list](level_indexed_repair/README.md#reproduce-the-measurements) includes studies using additional comparison memory.
 
 ### Earlier reference · Janus
 

@@ -20,4 +20,6 @@ The 420 emitter exposures use 122 calibration rosters on two priority orientatio
 
 With the same openings, grants, authorized issues and probes, the native ground records give the same task prices, first doors, retained signs and counted pulses. The mounted radial phase reference and four-dwell detector are supplied apparatus. Transfer of a report chosen using those same externally supplied values is conditional on retaining that calibration. These records do not transfer a derived spectral frequency or a particle species across levels.
 
+The [repeatable sign measurement at O and W](joint/target_sign/transport/interference/retained/readiness/README.md) uses these same 122 rosters in both priorities. All 38 histories lie inside the already verified contact domain, so its three pulse positions transfer to the same matched levels.
+
 Run `python3 -IBS levels.py` for the standard-library checks against the primary archives and the registered root geometry. Run the linked experiments’ scorers for the underlying payment and inventory measurements.
