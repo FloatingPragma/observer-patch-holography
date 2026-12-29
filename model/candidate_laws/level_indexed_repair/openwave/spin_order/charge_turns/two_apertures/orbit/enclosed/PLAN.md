@@ -1,0 +1,5 @@
+# Can a full turn about the same axis change which observer receives the release?
+
+Use the same proper 72° rotation about an original vertex of the refined icosahedron on two different circular guides. In each case compare the two receivers at the launch triangle after the first five advances. The earlier orbital result predicts a lane change on the narrow guide. A signal depending only on the common proper turn must agree on both guides. The alternative prediction is that the receiving lane changes exactly when the circuit surrounds an odd number of original five-valent vertices. Count the enclosed vertices before reading either return. Reversing the orientation or changing the launching lane gives independent checks.
+
+At a shared launch home change a small section of the guide so it now encloses one additional original vertex, or one additional ordinary refined vertex. Read the first return in both local receiver books. A stopped grant at the next station and an unfunded trial test whether the instrument actually responds to a completed journey. The guide encodes orbital motion. A quantum interference sign requires a separate coherent phase measurement.

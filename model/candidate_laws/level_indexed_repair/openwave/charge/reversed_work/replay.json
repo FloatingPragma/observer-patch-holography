@@ -1,0 +1,75 @@
+{
+  "id": "reversed-work-charge",
+  "title": "Can a change of outlet look like half a unit?",
+  "rows": [
+    "OW-01",
+    "OW-02",
+    "OW-20"
+  ],
+  "preparation": "After the 1940 optical catch, give R a new probe for X. Prepare vacant X controls and select R or L as X’s next outlet before each flight.",
+  "scope": "Measure where work reaches a third observer, then close the work balance. Electric charge requires a separately measured electrical coupling.",
+  "frames": [
+    {
+      "label": "Send the refund to R",
+      "substrate": "X starts occupied or vacant. Give its neighbour R one grant to pay X.",
+      "observer": "With the catch, X pays R back and R pays P without another grant. P gets the same first receipt on the blank after R receives one extra grant.",
+      "clock": "R receives its first refund before its payment to P on the caught arm. P records its first receipt from R.",
+      "reading": "The catch saves one local grant when X points to R.",
+      "values": [
+        {
+          "label": "P’s bid, blank",
+          "value": "1 grant"
+        },
+        {
+          "label": "P’s bid, catch",
+          "value": "0 grants"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Send the same work to L",
+      "substrate": "Turn X’s outlet to the other neighbour before the flight. Keep the optical launch and R’s new probe the same.",
+      "observer": "L receives from the occupied X. On both the blank and the catch, R needs one additional grant for P’s first receipt.",
+      "clock": "Compare P’s first receipt from R on each matched trial. L keeps its first receipt on the catch.",
+      "reading": "The two local savings are 1 and 0. Their half-difference is half a grant. It measures a change of destination.",
+      "values": [
+        {
+          "label": "P’s bid, blank",
+          "value": "1 grant"
+        },
+        {
+          "label": "P’s bid, catch",
+          "value": "1 grant"
+        },
+        {
+          "label": "Odd part of saving",
+          "value": "½ grant"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Ask O to witness completion",
+      "substrate": "Require P and O both to receive from R. X pays its outlet once on both arms. Restore the same working condition at each setting.",
+      "observer": "O and P sign their first receipts. With X pointing to L, all the new paid-contact words now agree between the blank and catch even though the blank needed one extra grant at X.",
+      "clock": "R completes three payments and X makes one. R’s refund changes its position in R’s book when X points to R.",
+      "reading": "The full job saves one grant at both settings. Its odd part is zero. A charge measurement would also need independently calibrated electrical work.",
+      "values": [
+        {
+          "label": "R outlet, blank / caught",
+          "value": "3 / 2 grants"
+        },
+        {
+          "label": "L outlet, blank / caught",
+          "value": "4 / 3 grants"
+        },
+        {
+          "label": "Odd part of full saving",
+          "value": "0"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

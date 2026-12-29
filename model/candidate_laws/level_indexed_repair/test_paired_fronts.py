@@ -1,0 +1,221 @@
+"""Verify the frozen level-indexed pulse, motion and interval comparisons."""
+
+from fractions import Fraction
+from itertools import product
+from pathlib import Path
+import runpy
+
+import pytest
+
+HERE = Path(__file__).resolve().parent / "experiments" / "paired_fronts"
+C = runpy.run_path(str(HERE / "coincidence.py"))
+A = runpy.run_path(str(HERE / "rate.py"))
+S = runpy.run_path(str(HERE / "separation.py"))
+P = runpy.run_path(str(HERE / "paths.py"))
+T = C["T"]
+M = T["M"]
+R = M["R"]
+
+
+@pytest.mark.parametrize("key", R["CASES"])
+def test_openings(key):
+    result = P["check"](key, key in ("3", "202", "thin"))
+    if key == "thin":
+        assert result == {"agree": 10683, "different": 11817}
+        assert R["check"](key)[0] == {
+            "chart": 7, "located": 14, "beacon": 5, "target": 1117, "completed": 2323}
+    else:
+        assert result == {"agree": 22500}
+
+
+def test_blind_control():
+    control = S["B"]["check"]("thin")
+    assert (control["accepted"], control["located"], control["inside"]) == (2, 0, 2)
+
+
+@pytest.mark.parametrize("key", ("3", "202"))
+def test_separation_and_motion(key):
+    S["B"]["check"](key)
+    _, table = S["B"]["measurement_table"](key)
+    assert S["profiles"](table) == {
+        "ball": 28, "column": 12, "diagonal": 7, "aligned": 103, "exact": 5253,
+        "under": 1710, "false_one": 399}
+    counts, paths = M["check"](key)
+    assert counts["predicted"] == 210 and counts["absorbed"] == 35
+    assert (counts["initial"], counts["continuous", 6]) == (12, 0)
+    assert (counts["nonlinear"], counts["simultaneous"], counts["block"], counts["old"]) == (
+        (14, 9, 2046, 1780) if key == "3" else (15, 10, 2044, 1740))
+    aligned = S["moving"](R["calibrate"](R["load"](key)), paths)
+    assert (aligned["aligned", 3], aligned["fixed", 3], aligned["varied"]) == (
+        (3, 1, 3) if key == "3" else (4, 0, 2))
+
+
+@pytest.mark.parametrize("key", ("3", "202"))
+def test_clocks(key):
+    triples, blocks = T["check"](key)
+    assert (triples["wrong"], blocks["wrong"], blocks["corrected"], blocks["held"]) == (
+        (404, 4, 80, 665) if key == "3" else (459, 2, 146, 656))
+    result = A["check"](key)
+    expected = {"3": ((1477, 2, 2051), (2411, 27, 2040)),
+                "202": ((1477, 7, 2051), (2411, 14, 2044))}
+    for seed, unique, old in expected[key]:
+        row = result[seed, True]
+        assert row["intended"] == row["unit"] == row["tests"] == 2052
+        assert row["triple"] == 684 and row["hit"] == 4104
+        assert row["fractional"] == unique
+        assert result[seed, False]["unit"] == old
+
+
+def test_identification():
+    for errors in product((0, 1), repeat=3):
+        dates = [2*i+e for i, e in enumerate(errors)]
+        assert {a for a, _ in A["inverse"]([17+3*t for t in dates])} == {3}
+        lo, hi = A["fractional"](dates)
+        assert lo <= 1 <= hi
+        assert (lo == hi) == (errors[0] == errors[2] != errors[1])
+    assert A["fractional"]((2, 4, 6)) == (Fraction(3, 4), Fraction(5, 4))
+    assert A["inverse"]((1, 2, 9)) == set()
+    assert A["inverse"]((None, 2, 5)) == set()
+    assert C["check"]() == {"separated": 9, (1, 3): 4, (1, 2): 2, (1, 1): 1, (0, 1): 2}
+    with pytest.raises(AssertionError):
+        C["pins"]((1, 2, 2, 3), (3, 4, 7, 7))
+    with pytest.raises(AssertionError):
+        C["pins"]((1, 1, 2, 3), (3, 3, 7, 7))
+
+
+def test_changed_payer_word_is_rejected():
+    roster = {"0": [[], [1]], "1": [[0], []]}
+    assert C["receipts"](0, {0: "1b63", 1: "1860"}, roster) == (1, 1, 2, 2)
+    with pytest.raises(AssertionError):
+        C["receipts"](0, {0: "1b63", 1: "1060"}, roster)
+
+
+def test_silent_intervals():
+    on_site = runpy.run_path(str(HERE / "reported.py"))
+    assert on_site["S"]["check"]() == {
+        (1, 1): 48, (2, 2): 36, (2, 1): 12, "twin": 4, "prediction": 24}
+    assert on_site["check"]() == {
+        ("reading", 3): 36, ("reading", 6): 36, "probes": 24,
+        ("control", 0): 24, ("control", 3): 12, ("control", 5): 12}
+    predict = on_site["forecast"]
+    assert predict([0]*5+[5]) is None
+    with pytest.raises(AssertionError):
+        predict([0]*5+[3, 6])
+
+
+def test_no_reply_no_clock():
+    read = runpy.run_path(str(HERE / "silence.py"))["return_clock"]
+    at_p = [(4, 3, 1, 0), (3, 0, 1, 0), (4, 3, 2, 0), (3, 0, 2, 0)]
+    at_side = [(4, 3, 1, 0), (3, 4, 1, 0), (4, 3, 2, 0)]
+    assert read(0, 3, 4, at_p, at_side) == 1
+    with pytest.raises(AssertionError):
+        read(0, 3, 4, at_p, at_side[::2])
+
+
+def test_joint_calendars():
+    clock = runpy.run_path(str(HERE / "calendars.py"))
+    answers = clock["check"]()
+    expected = {
+        ("discovery", "burst"): (2709, 0, 0, 32, 18, 0),
+        ("held", "burst"): (2783, 3, 1, 32, 11, 2),
+        ("discovery", "metered"): (2709, 0, 0, 32, 0, 0),
+        ("held", "metered"): (2783, 0, 0, 32, 2, 0),
+    }
+    for arm, totals in expected.items():
+        assert tuple(answers[arm][k] for k in (
+            "tickets", "receipts", "blocks", "busy", "outside", "pinned")) == totals
+
+
+def test_calendar_order_constraint():
+    clock = runpy.run_path(str(HERE / "calendars.py"))
+    # Direction 0 forces unit rate and offset one. Direction 1 by
+    # itself admits offset two. The middle two direction-0 tickets are
+    # forced to the very same date at A despite an intervening reply.
+    rows = [(0, 0, 0), (1, 0, 2), (0, 0, 2), (1, 0, 2), (0, 0, 2),
+            (1, 4, 6), (0, 4, 6), (0, 7, 7)]
+    assert clock["solve"](rows) is None
+    assert clock["solve"](rows[:-1]) == (Fraction(5, 7), Fraction(2, 7), Fraction(5, 7))
+    with pytest.raises(AssertionError):
+        clock["verify"](rows, 1, 1, 1)
+
+
+def test_hidden_optical_launches():
+    catch = runpy.run_path(str(HERE / "catch_clock.py"))
+    assert catch["check"]() == (
+        {13: 8356, 12: 1966, 7: 8},
+        {"reports": 194, "trials": 18, ("control", 1): 8, ("control", 0): 8},
+    )
+
+
+def test_optical_return_and_invalid_reports():
+    catch = runpy.run_path(str(HERE / "catch_clock.py"))
+    common = catch["routes"]()[1][-5165:]
+    station = catch["B"]
+    # A grant at B buys the first issue. Only the return adds a receipt.
+    assert catch["interrogate"](common, lambda u: int(u == station)) == 4
+    with pytest.raises(AssertionError):
+        catch["interrogate"](common, lambda u: 0)
+    with pytest.raises(AssertionError):
+        catch["interrogate"](common, lambda u: 2)
+    with pytest.raises(AssertionError):
+        catch["verify_report"]([station, catch["D"], 2, "0402", "00"*32],
+                               station, {station: 1})
+
+
+def test_all_nonnegative_side_weights():
+    side = runpy.run_path(str(HERE / "off_contact.py"))
+    assert side["check"]() == {
+        "1507/3/3": ((113, 113, 121, 113), Fraction(113, 109), (113, 111)),
+        "1507/5/3": ((95, 95, 95, 95), Fraction(95, 93), (95, 95)),
+    }
+    # Cancelling the overall origin alone would mix different travel times.
+    with pytest.raises(AssertionError):
+        side["bound"]({(34, 1): (1, 0, 0, 0), (57, 1): (0, 0, 0, 0)},
+                      {(34, 1): 1, (57, 1): -1}, (1, 0, 0, 1))
+
+
+@pytest.mark.parametrize("key", ("3", "reverse", "thin", "202"))
+def test_joint_intervals(key):
+    moving = runpy.run_path(str(HERE / "moving.py"))
+    stats, counts = moving["check"](key)
+    if key == "thin":
+        assert stats == {"addresses": 34, "third": 25, "fronts": 988}
+        assert counts == {}
+        return
+    assert stats == {"addresses": 61, "third": 61, "fronts": 3721}
+    assert counts == {(4, 4): (269, 111), (8, 2): (146, 0), (8, 0): (19, 19)}
+    axis = runpy.run_path(str(HERE / "axis.py"))
+    tally, observers = axis["check"](key)
+    assert tally == {"arms": 54, "comparisons": 540, "positive": 180}
+    assert len({u for pair in observers for u in pair}) == 6
+
+
+def test_lattice_and_integral():
+    m = runpy.run_path(str(HERE / "moving_limit.py"))
+    count, volume = m["count"], m["volume"]
+    assert [count(4, 4), count(8, 2), count(8, 0)] == [269, 146, 19]
+    for scale in (1, 2, 4, 8, 16, 32):
+        assert count(8*scale, 0) == sum((1+min(j, 4*scale-j))**2 for j in range(4*scale+1))
+    for tip, value in (((4, 4), Fraction(123571, 260)), ((8, 2), Fraction(185441, 360)),
+                       ((2, 8), Fraction(23491, 40))):
+        s, w = tip
+        assert volume(s, w) == value
+        assert volume(3*s, 3*w) == 81*value
+        # A separate integer sum has a common lattice density of one half.
+        n = 32
+        ratio = Fraction(2*count(n*s, n*w), n**4)/value
+        assert abs(ratio-1) < Fraction(1, 16)
+
+
+@pytest.mark.parametrize("key,late", (("3", 36), ("202", 77)))
+def test_first_route_payments(key, late):
+    routes = runpy.run_path(str(HERE / "routes.py"))
+    assert routes["check"](key) == {8: 32, 16: 476, "controls": 6, "late": late}
+    assert routes["shells"](key) == [(0, 0, 0, 0, 0)]*2
+    with pytest.raises(AssertionError):
+        routes["unpack"]({1: [2]}, {2: [0]}, 1, [(0, 3)])
+
+
+def test_routes_on_the_ordinary_front():
+    ordinary = runpy.run_path(str(HERE / "ordinary.py"))
+    assert ordinary["check"]() == ([6, 18, 42, 90, 186, 378], (41, 755, 754))

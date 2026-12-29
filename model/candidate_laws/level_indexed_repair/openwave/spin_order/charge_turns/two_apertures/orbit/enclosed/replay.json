@@ -1,0 +1,77 @@
+{
+  "id": "same-axis-return",
+  "title": "Who receives a full turn about the same axis?",
+  "rows": [
+    "OW-07"
+  ],
+  "preparation": "On each complete sphere from Level 0 to Level 3, send a single extra grant around a prepared circular guide. Two observers share the launch triangle.",
+  "scope": "The two registers measure an orbital return. A quantum rotation sign would require interference with a coherent reference.",
+  "frames": [
+    {
+      "label": "Calibrate five turns",
+      "substrate": "Mount a narrow and a wide circuit about the same original corner. Choose the proper rotation that advances every narrow-guide triangle by one place.",
+      "observer": "On Level 3 the observers follow the same rotation through one paid contact on the narrow guide and sixteen on the wide guide. Each of five successive arcs is the rotated image of its predecessor.",
+      "clock": "Pair each issue to the next station’s receipt and stop at the first receipt back at the launch triangle.",
+      "reading": "Five 72° advances complete one full turn on each guide.",
+      "values": [
+        {
+          "label": "Axis",
+          "value": "pole 0"
+        },
+        {
+          "label": "Narrow arc",
+          "value": "1 contact"
+        },
+        {
+          "label": "Wide arc, Level 3",
+          "value": "16 contacts"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Ask the two receivers",
+      "substrate": "The narrow guide surrounds one five-valent corner and the wide guide surrounds six. Each transfer crosses to the other register.",
+      "observer": "After the narrow circuit, the sender’s partner gets its first receipt. After the wide circuit, the sender gets its first receipt.",
+      "clock": "One first return on each run. Reverse the sense and repeat from the other starting register.",
+      "reading": "The receiving lane distinguishes odd from even enclosure on all four spheres at the same total rotation.",
+      "values": [
+        {
+          "label": "Narrow circuit",
+          "value": "other receiver"
+        },
+        {
+          "label": "Wide circuit",
+          "value": "sender"
+        },
+        {
+          "label": "Levels",
+          "value": "0–3"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Move the guide past one corner",
+      "substrate": "Keep observer 0 as sender and move one section of the narrow guide across a neighbouring corner.",
+      "observer": "On Level 0 the extra original corner switches the return from observer 1 to observer 0. On Levels 1–3 the extra six-valent corner leaves the return with observer 1.",
+      "clock": "The first receiver credits close each trial. An empty first destination stops the flight. The unfunded control produces no receipts.",
+      "reading": "Given the paired tickets and the known trivalent mesh, the observers can infer the enclosed parity. The orbital signal alone leaves a coherent spin phase unresolved.",
+      "values": [
+        {
+          "label": "One corner enclosed",
+          "value": "5 contacts"
+        },
+        {
+          "label": "Add five-valent corner",
+          "value": "8 contacts"
+        },
+        {
+          "label": "Add six-valent corner",
+          "value": "9 contacts"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

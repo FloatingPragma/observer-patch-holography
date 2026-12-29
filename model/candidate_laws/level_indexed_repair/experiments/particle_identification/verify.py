@@ -8,6 +8,12 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "propagation/ordinary_front/single_issue/absorbers/flight_time/fastest_routes/read.py",
+    "propagation/ordinary_front/single_issue/absorbers/flight_time/read.py",
+    "propagation/ordinary_front/single_issue/absorbers/flight_time/levels.py",
+    "propagation/ordinary_front/single_issue/absorbers/recombine/read.py",
+    "propagation/ordinary_front/single_issue/absorbers/recombine/face_read.py",
+    "families/return_survival/read.py",
     "joint/exit_charge/return_clock/two_products/order_balance/charge_balance/read.py",
     "joint/exit_charge/return_clock/two_products/order_balance/guide_work/read.py",
     "joint/exit_charge/return_clock/two_products/order_balance/deflection/landmarks/reciprocal/read.py",
@@ -163,6 +169,7 @@ READERS = (
     "joint/pair_line/return_scan/natural/information/read.py",
     "photon/charged_target/converted_pair/witness_charge/read.py",
     "joint/pair_line/return_scan/inverse.py",
+    "joint/pair_line/return_scan/guide_work.py",
     "families/production/count.py",
     "joint/frequency/read.py",
     "joint/frequency/clocks/check.py",
@@ -236,6 +243,8 @@ READERS = (
     "propagation/ordinary_front/read.py",
     "propagation/ordinary_front/single_issue/read.py",
     "propagation/ordinary_front/single_issue/absorbers/read.py",
+    "propagation/ordinary_front/single_issue/absorbers/common_receiver/read.py",
+    "propagation/ordinary_front/single_issue/absorbers/common_receiver/enclosure.py",
     "propagation/ordinary_front/single_issue/absorbers/levels.py",
     "propagation/ordinary_front/radar/read.py",
     "propagation/ordinary_front/radar/coordinates.py",
@@ -252,6 +261,10 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "propagation/ordinary_front/single_issue/absorbers/flight_time/fastest_routes/acquire.py",
+    "propagation/ordinary_front/single_issue/absorbers/flight_time/acquire.py",
+    "propagation/ordinary_front/single_issue/absorbers/recombine/faces.py",
+    "families/return_survival/acquire.py",
     "joint/exit_charge/return_clock/two_products/order_balance/charge_balance/acquire.py",
     "joint/exit_charge/return_clock/two_products/order_balance/guide_work/acquire.py",
     "joint/exit_charge/return_clock/two_products/order_balance/deflection/landmarks/reciprocal/acquire.py",
@@ -352,6 +365,7 @@ ACQUISITIONS = (
     "propagation/ordinary_front/acquire.py",
     "propagation/ordinary_front/single_issue/capture.py",
     "propagation/ordinary_front/single_issue/absorbers/capture.py",
+    "propagation/ordinary_front/single_issue/absorbers/common_receiver/pilot.py",
     "propagation/ordinary_front/radar/acquire.py",
     "propagation/ordinary_front/work/acquire.py",
     "propagation/ordinary_front/work/reach/capture.py",
@@ -463,6 +477,7 @@ if __name__ == "__main__":
         for script in ACQUISITIONS:
             replay(script)
         replay("propagation/ordinary_front/single_issue/absorbers/levels.py", "--native")
+        replay("joint/pair_line/return_scan/guide_work.py", "--native")
         replay("families/capture_clock/acquire.py", "--isolated")
         replay("joint/rest_transfer/order_page/acquire.py", "--free")
         replay("joint/spectroscopy/native.py", "--quarter")

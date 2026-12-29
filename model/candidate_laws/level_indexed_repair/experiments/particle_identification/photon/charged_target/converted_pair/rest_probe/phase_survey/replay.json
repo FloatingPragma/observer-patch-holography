@@ -1,0 +1,78 @@
+{
+  "id": "x-two-clock-reports",
+  "title": "What can R time from two received reports?",
+  "rows": [
+    "OW-02",
+    "OW-03"
+  ],
+  "preparation": "Send the optical release from 1940. A separate route brings B’s opening mark to R. R waits for its next receipt, which comes from X.",
+  "scope": "R measures elapsed intervals on the chosen reference clock. D’s earlier contact identifies which preparation held work at X during that time.",
+  "frames": [
+    {
+      "label": "Read two dates at R",
+      "substrate": "D pays B after paying X. B’s opening mark travels around X to R. Later, B pays D and the closing mark reaches R through X.",
+      "observer": "R receives the two reports at its own credits 1 and 2. With B as the reference, their dates are 3 and 8 on the longest hold.",
+      "clock": "Six programs give closing dates 3 through 8. R subtracts the opening date of 3 to recover the elapsed B intervals.",
+      "reading": "Seven grants can produce five, four or three intervals at B. R sees the difference locally at its second receipt.",
+      "values": [
+        {
+          "label": "R’s receipt credits",
+          "value": "1 → 2"
+        },
+        {
+          "label": "Longest B bracket",
+          "value": "3 → 8"
+        },
+        {
+          "label": "Resolved intervals",
+          "value": "0–5"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Change which clock reports",
+      "substrate": "Keep the same optical launch, paid paths and target. On a matched copy, enrol X as the clock whose dates are forwarded.",
+      "observer": "R first receives an X mark of zero. X’s second receipt lets it pay R and send its mark of two.",
+      "clock": "The X marks stay at 0 and 2 across all six B intervals. The three-sector reading of the B date repeats after three B receipts.",
+      "reading": "The choice of reference determines which variations R sees. A frequency of the resting excitation would need a separate response to the elapsed hold.",
+      "values": [
+        {
+          "label": "X reference",
+          "value": "0 → 2"
+        },
+        {
+          "label": "B reference",
+          "value": "3 → 3…8"
+        },
+        {
+          "label": "R’s receipt credits",
+          "value": "1 → 2"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Pay for the return after the hold",
+      "substrate": "Let D catch the original release one contact before X. At closure D pays the vacant X. A later payment from L now makes X pay R.",
+      "observer": "Every field in R’s two received reports matches the optical case on either reference. D’s record reveals whether it paid X before the opening mark.",
+      "clock": "On a second control D pays X twice after closure. X’s own ticket sequence then matches the genuine preparation too.",
+      "reading": "R can tell how many B intervals passed. The order recorded by D establishes whether X had stored work during them.",
+      "values": [
+        {
+          "label": "R’s matched reports",
+          "value": "2 of 2"
+        },
+        {
+          "label": "During the control hold",
+          "value": "X vacant"
+        },
+        {
+          "label": "Custody witness",
+          "value": "D"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

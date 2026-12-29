@@ -9,11 +9,11 @@ HERE = Path(__file__).resolve().parent
 PRIOR = runpy.run_path(str(HERE.parent / "read.py"))
 
 
-def refined_rotation(faces, turn):
+def refined_rotation(faces, turn, level=3):
     """Refine triangles and turn their edge midpoints using only incidence."""
     triangles = list(faces)
     vertices = list(turn)
-    for _ in range(3):
+    for _ in range(level):
         edges = sorted(
             {tuple(sorted((f[k], f[(k + 1) % 3]))) for f in triangles for k in range(3)}
         )

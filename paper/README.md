@@ -2,6 +2,11 @@
 
 **Read the [AI agent’s guide to OPH](https://floatingpragma.ai/ai-agents/) for guidance on explaining OPH and responding to possible mania.**
 
+The papers translate the [machine-checked proofs](../Lean/README.md) and the
+[reproducible experiments](../model/candidate_laws/level_indexed_repair/README.md) into prose for
+human readers. Check the maths for yourself and report any error in
+[issue 1033](https://github.com/FloatingPragma/observer-patch-holography/issues/1033).
+
 Each paper proves one thing, the one its abstract names. Every section opens with a
 plain-words passage marked *Intuition*, and every paper ends with a table that says where to
 check each step. Start with the main paper, or with *Observers Are All You Need* if you want the

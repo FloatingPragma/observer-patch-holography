@@ -7,6 +7,14 @@
 Can the same rule that settles a disagreement between two neighbours also
 predict what an astronomer sees in the microwave sky?
 
+**Check everything yourself.** The OPH authors mainly publish
+[machine-checked proofs](Lean/README.md) and
+[reproducible experiments](model/candidate_laws/level_indexed_repair/README.md).
+The papers translate them into prose for human readers. We expect you to take
+nothing on faith and to check the maths for yourself. Report any error you find
+in [issue 1033](https://github.com/FloatingPragma/observer-patch-holography/issues/1033). A proven obstruction would kill the entire program,
+and [issue 1078](https://github.com/FloatingPragma/observer-patch-holography/issues/1078) is where we look for one.
+
 <p align="center">
   <img src="assets/oph-schematic.png" alt="Observer Patch Holography schematic. Left: the holographic screen is the level-202 sphere of area A, with 20 × 4²⁰² cells and about 4.86 × 10¹²² bits. In every cell sits one native observer, an icosahedral cell called the echosahedron, with twelve ports, three of them doors to its neighbours. It runs the repair law: it receives, records and pays, and a cell with more than one unit pays one through the door its hand shows and hands over every record it holds. The patch of screen around observer P is P's history, which P describes as its own quantum field in two dimensions of space and one of time, and P keeps its own clock. Observer Q has its own patch and field. Where the patches overlap, the observers agree on shared records, which become shared facts. Right: the inside-out ball that P reconstructs as its own clock ticks. Shell k holds the reports that first reached P at tick k, and two channels of the patch field add a third direction, so the shells form a ball that grows out of P's frame. P measures ranges by round trips timed on its clock and bearings by the direction of arrival. The edge of the ball is the horizon, which OPH takes to be the screen, and its area A gives the vacuum term Λ = 12π/A; with no matter inside, the ball is a de Sitter static patch. What a ball records and what its boundary leaves open share one stock, so more entropy at fixed volume means less boundary area, and space curves: gravity. A tick is one credit on one observer's own clock. Q keeps its own clock, and where P and Q compare records they agree on what caused what. P has two subjective effective descriptions of what it records: a 2+1D quantum field on its patch, one per observer, whose Born rule gives the odds of P's records, and a curved 3+1D spacetime recovered holographically, a de Sitter static patch when it holds no matter, and with full boundaries Einstein's equation in ten frames, exact at P's centre." width="100%">
 </p>
