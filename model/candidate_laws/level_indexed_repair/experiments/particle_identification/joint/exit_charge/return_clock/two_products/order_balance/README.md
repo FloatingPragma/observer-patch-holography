@@ -44,3 +44,5 @@ A later admission switches the companion assigned to an already captured candida
 The direct candidate deposits can each reach two separately monitored exits. Comparing them across recoil choices gives a momentum-ratio test without a flight-time calibration. [Paid deflections and mass-shell test](deflection/README.md)
 
 An independent conserved charge can now be read on the same four releases. All four filled catchers gain work with zero local charge increment in this meter. [Source, guide and catcher comparison](charge_balance/README.md)
+
+A passive guide now sends a payment to a third observer only when both inputs arrive. Independent local prices measure the work lost at the gate and gained outside it. [Reaction at capture](guide_work/README.md)
