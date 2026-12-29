@@ -1,7 +1,7 @@
 """Test the donor returns against single substitutions and unrestricted pairs."""
 
 from collections import Counter
-from itertools import combinations_with_replacement
+from itertools import combinations_with_replacement, product
 from pathlib import Path
 import runpy
 
@@ -11,6 +11,7 @@ cross = design["cross"]
 check = runpy.run_path(str(HERE / "echo_check.py"))
 study, contacts, stock = check["study"], check["contacts"], cross["stock"]
 trace = check["reader"]["trace"]
+accounts = runpy.run_path(str(HERE / "balance.py"))
 
 
 def decision(first, payers, ports, credits):
@@ -55,12 +56,82 @@ def inspect(paths, names, report, label, roster, earlier, prep):
     assert sum(delta.values()) % 3 == label
 
 
-def survey():
+def compare(value, first, p, x, a, side):
+    """Read at most two further first entries, without receiver times or grants."""
+    if value != 0:
+        return value
+    pays = first(p)
+    if pays is None:
+        return None
+    if pays < 0:
+        other = first(x)
+        return None if other is None else (0 if other < 0 else 2)
+    other = first(a)
+    return None if other is None else int(other == side)
+
+
+def predict(value, books, roster, names, paths):
+    d, p, x = (names[i] for i in (32676953, 32676930, 32674364))
+    a, = set(contacts(p)) - set(names.values())
+    side, = set(contacts(a)) - {p, paths[0][0]}
+    paid = study["past"](books, roster, d, 2)
+
+    def first(i):
+        # Audit that an issue from this observer reached the directed history.
+        if not any(sender == i for sender, _ in paid):
+            return None
+        code = books[i][0]
+        result = -contacts(i)[code] if code < 3 else roster[str(i)][1][code - 3]
+        return result
+
+    return compare(value, first, p, x, a, side)
+
+
+def short_detector(d, paths):
+    near = study["ball"](d, 5)
+    positive, junction, negative = paths[2][-1], paths[2][-2], paths[3][-1]
+    assert junction == paths[3][-2] and all(i not in near for i in (positive, junction, negative))
+    assert positive in study["ball"](d, 7)
+    assert junction in study["ball"](d, 8) - study["ball"](d, 7)
+
+    def read(books, roster, credit):
+        return accounts["short_reading"](books, roster, d, stock, near, positive,
+                                         junction, negative, credit)
+
+    return read
+
+
+def revised(credit, logs, roster, names, paths):
+    """Audit the prefixes required by the second prediction."""
+    d, p, x = (names[i] for i in (32676953, 32676930, 32674364))
+    a, = set(contacts(p)) - set(names.values())
+    side, = set(contacts(a)) - {p, paths[0][0]}
+    paid = study["past"](logs, roster, d, 2)
+    issued = {sender for sender, _ in paid}
+    if not {x, p} <= issued or credit not in (0, 1, 3):
+        return None
+    value = int(logs[x][0] < 3)
+    if logs[p][0] < 3:
+        value -= 1
+    else:
+        if a not in issued:
+            return None
+        code = logs[a][0]
+        value += int(code >= 3 and roster[str(a)][1][code - 3] == side)
+    if credit == 1:
+        value -= 1
+    if credit == 3:
+        value += -1 if min(logs[x][:2]) >= 3 else 1
+    return value % 3
+
+
+def survey(delayed=False):
     """Keep the original decision even when it fails with two unknown donors."""
-    data = study["book"](design["SURVEY"])
-    baseline = study["book"](design["ARCHIVE"])
+    data = study["book"](design["STAGGERED" if delayed else "SURVEY"])
+    baseline = None if delayed else study["book"](design["ARCHIVE"])
     assert len(data["rosters"]) == 2
     counts = Counter()
+    predictions = Counter()
     for pr, roster in enumerate(data["rosters"]):
         for i, (doors, payers) in roster.items():
             assert tuple(doors) == contacts(int(i))
@@ -69,28 +140,43 @@ def survey():
             d, p, q, b, u = (names[i] for i in (32676953, 32676930, 32676940, 32674360, 32674367))
             edges = design["stations"](old, paths)
             targets = sorted(set(edges) - {d})
+            local = short_detector(d, paths)
             pair = design["readers"](names, paths)[0]
             fixed, witness = paths[0][-1], paths[0][-2]
             trials = data["data"].pop(f"{key}/{pr}")
-            known = baseline["data"].pop(f"{key}/{pr}")
+            known = [None, None] if delayed else baseline["data"].pop(f"{key}/{pr}")
             for prep, cases, control in zip((u, b), trials, known, strict=True):
                 caught = {}
-                inputs = combinations_with_replacement(targets, 2)
+                inputs = product(targets, repeat=2) if delayed else combinations_with_replacement(targets, 2)
                 for donors, row in zip(inputs, cases, strict=True):
-                    plan = [([prep], None), (donors, None)]
+                    a, c = donors
+                    if delayed:
+                        offset = int(prep == u and a in (u, b))
+                        plan = [([prep], None), ([a], (a, offset + 1)), ([c], None)]
+                    else:
+                        plan = [([prep], None), (donors, None)]
                     logs = check["check_visits"](row, roster, pair, edges, {b}, plan,
                                                  funding_record=False)
-                    a, c = donors
                     other_site = c if a == fixed else a if c == fixed else None
-                    if other_site is not None:
+                    if not delayed and other_site is not None:
                         raw, _, marks = control.pop(str(other_site))
                         assert row == [raw, *marks[0]]
                     counts["trials"] += 1
                     guess = decision(logs.get(d, b""), roster[str(d)][1], {p, q}, row[2])
                     if guess is None:
                         continue
+                    prediction = predict(guess, logs, roster, names, paths)
+                    result = accounts["balance"](logs, roster, d, stock)
+                    short = local(logs, roster, row[2][1])
+                    assert short == local(result[2], roster, row[2][1])
                     truth = sum(stock.get(i, 0) for i in donors) % 3
+                    assert result[0] == short == truth
+                    accounts["verify"](result, u, b, prep, donors)
+                    assert revised(row[2][1], logs, roster, names, paths) == truth
                     counts[guess, truth] += 1
+                    predictions[prediction, truth] += 1
+                    if delayed:
+                        continue
                     assert guess in (0, truth)
                     # The sign arrives through P, which may be heard second.
                     first = roster[str(d)][1][logs[d][0] - 3]
@@ -104,12 +190,14 @@ def survey():
                     if agrees:
                         assert truth == guess and other_site is not None
                         caught[other_site] = guess
+                if delayed:
+                    continue
                 assert not control
                 assert caught == {paths[1][-1]: 0, paths[1][-2]: 0,
                                   paths[2][-1]: 1, paths[3][-1]: 2}
                 counts["confirmed"] += len(caught)
-    assert not data["data"] and not baseline["data"]
-    return dict(counts)
+    assert not data["data"] and (delayed or not baseline["data"])
+    return dict(counts), dict(predictions)
 
 
 def verify():
@@ -158,4 +246,5 @@ if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions.")
     print(verify())
-    print(survey())
+    print(*survey(), sep="\n")
+    print(*survey(True), sep="\n")

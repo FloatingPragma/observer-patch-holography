@@ -12,6 +12,7 @@ cross = runpy.run_path(str(HERE / "cross.py"))
 contacts = cross["contacts"]
 ARCHIVE = HERE / "relay.json.gz"
 SURVEY = HERE / "unfixed.json.gz"
+STAGGERED = HERE / "staggered.json.gz"
 
 
 def others(u, last):
@@ -46,7 +47,23 @@ def readers(names, paths):
     return [(path[-1], reader) for path in paths[2:] for reader in (d, k, v)] + [(p, paths[2][-2])]
 
 
-def collect(width, survey):
+def staggered(base, ids, targets, echo, roster):
+    """Release the second unit immediately after the first new issue."""
+    rows = []
+    for x in targets:
+        before = base.words(ids[x]).size
+        first = echo["grant"](base, ids, [x])
+        assert echo["through"](first, ids[x], before + 1)
+        words = first.words(ids[x])
+        assert len(words) == before + 1 and words[-1] < 3
+        for y in targets:
+            trial = echo["grant"](first, ids, [y]).advance()
+            assert trial.settled
+            rows.append(echo["engine"]["reports"](trial, ids, roster))
+    return rows
+
+
+def collect(width, survey, delayed=False):
     echo = runpy.run_path(str(HERE / "echo.py"))
     engine = echo["engine"]
     data, rosters = {}, [{}, {}]
@@ -63,6 +80,9 @@ def collect(width, survey):
                     cold, ids = engine["opening"](screen, raw, names, edges, {b}, pair=pair)
                     base = echo["grant"](cold, ids, [prep]).advance()
                     assert base.settled
+                    if delayed:
+                        cases = staggered(base, ids, sorted(set(edges) - {d}), echo, roster)
+                        break
                     if survey:
                         trials = combinations_with_replacement(sorted(set(edges) - {d}), 2)
                         cases = []
@@ -84,12 +104,13 @@ def collect(width, survey):
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"], ["--survey"], ["--survey", "--record"]):
+    args = [arg for arg in sys.argv[1:] if arg != "--record"]
+    if not __debug__ or args not in ([], ["--survey"], ["--staggered"]):
         raise SystemExit("Enable assertions. Use --record only for a new archive.")
-    survey = "--survey" in sys.argv
-    archive = SURVEY if survey else ARCHIVE
-    data = collect(4, survey)
-    assert len(data["data"]) == 6 and data == collect(7, survey)
+    survey, delayed = "--survey" in args, "--staggered" in args
+    archive = STAGGERED if delayed else SURVEY if survey else ARCHIVE
+    data = collect(4, survey, delayed)
+    assert len(data["data"]) == 6 and data == collect(7, survey, delayed)
     raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
     if "--record" in sys.argv:
         with archive.open("xb") as out:

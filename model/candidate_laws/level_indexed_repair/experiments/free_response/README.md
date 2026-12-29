@@ -50,6 +50,14 @@ lets D tell the two signed launches apart. With both sources unknown,
 the other arm restricts the answer to 48 verified cases out of
 23,692 releases.
 
+With [delayed funding](composite/TIMING.md), even opposite signs
+can give the same payment words within seven contacts through
+clearance. Eight suffice here. A [counting argument](composite/BALANCE.md)
+recovers both funding sites from the two receipts and the payers'
+earlier entries when the settled opening and two-unit ceiling are
+known. It works on all 12,274 meetings. It does not pair each
+funding site to one particular exit.
+
 The [release at 626](../particle_identification/families/production/guide_collision/free_exit/charge/after_capture/README.md)
 also separates a moving work deposit from a local signed reading.
 Here three signs give identical exterior payment counts and directions.

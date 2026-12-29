@@ -168,9 +168,27 @@ def test_three_launch_signs_on_two_door_settings():
 
 
 def test_donor_credit_with_and_without_a_known_second_arm():
-    fixed, all_pairs = map(literal_eval, isolated("composite/relay_check.py"))
+    fixed, all_pairs, design, staggered, predicted = map(
+        literal_eval, isolated("composite/relay_check.py")
+    )
     assert fixed == {"trials": 748, "reference": 36, "accepted": 48}
     assert all_pairs == {
         "trials": 23692, (0, 0): 470, (0, 2): 54, (2, 2): 12,
         (1, 1): 12, (0, 1): 32, "confirmed": 48,
+    }
+    assert design == {(0, 0): 470, (2, 2): 66, (1, 1): 44}
+    assert staggered == {
+        "trials": 46636, (0, 0): 908, (0, 1): 134, (1, 2): 6, (0, 2): 98,
+    }
+    assert predicted == {
+        (0, 0): 908, (1, 1): 110, (1, 2): 18, (2, 2): 86, (0, 1): 24,
+    }
+
+
+def test_remaining_launch_gaps_and_seven_contact_obstruction():
+    counts, = isolated("composite/timing.py")
+    assert literal_eval(counts) == {
+        "trials": 446180, (0, 0): 6134, (1, 1): 1364, (2, 2): 1586,
+        (1, 0): 408, (2, 1): 72, (0, 2): 240, (2, 0): 432,
+        (0, 1): 240, (1, 2): 72, "opposite": 12,
     }

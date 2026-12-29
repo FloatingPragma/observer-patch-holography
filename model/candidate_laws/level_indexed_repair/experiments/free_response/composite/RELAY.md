@@ -84,6 +84,9 @@ on a reconstructed copy gives credit 2 exactly for the same 48
 and zero for the other 532. This extra clock and the positive donor
 clock cannot both occupy the one reference slot in a single run.
 
+The [delayed launches](TIMING.md) also defeat the nonzero
+answers. A wider comparison recovers the launch price.
+
 ## What moved?
 
 On either signed launch both donors receive the price of their
