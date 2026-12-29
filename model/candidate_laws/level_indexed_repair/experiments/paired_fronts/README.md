@@ -28,6 +28,8 @@ ratio even in the regular limit. On the same roster, a separate
 early detector positions receives a payment. The relative
 frequencies distinguish the positions up to reflection.
 
+The [single-interval test](single_interval/README.md) follows the nine named closes between one opening and one axial receiver. The [joint preparation test](joint_preparation/README.md) predicts a held detector count under two eight-shell preparation schedules.
+
 ## 2a · Read an interval without fitting a clock rate
 
 Choose four marked stations from the [measured panel](REPORTS.md).
@@ -156,6 +158,8 @@ python3 -IBS moving.py
 python3 -IBS axis.py
 python3 -IBS moving_limit.py
 python3 -IBS routes.py
+python3 -IBS single_interval/read.py
+python3 -IBS joint_preparation/read.py
 python3 -IBS ordinary.py
 ```
 
