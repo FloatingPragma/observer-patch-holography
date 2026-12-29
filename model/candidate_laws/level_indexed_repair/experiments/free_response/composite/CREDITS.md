@@ -110,6 +110,10 @@ are zero. A late release can therefore conceal the original source
 from this detector. The detector describes a joint arrival. A
 credit comparison supplies neither proper duration nor a rest energy.
 
+[Changing the paid preparation](EXCHANGE.md) produces the same catch
+from opposite launch signs. All 21 allowed reader pairs within two
+contacts then give identical journals.
+
 ### Reproduce
 
 Run `python -IB credits.py` for the [native acquisition](credits.py)

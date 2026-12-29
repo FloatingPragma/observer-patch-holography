@@ -18,9 +18,9 @@ def sparse(values):
     return {i: x % 3 for i, x in values.items() if x % 3}
 
 
-def charged_cuts(batches, edges, roster, vacancy=None):
+def charged_cuts(batches, edges, roster, vacancies=()):
     """Continue through serial grants, keeping the cold reference and credit dates."""
-    stock = Counter({u: int(u != vacancy) for u in edges})
+    stock = Counter({u: int(u not in vacancies) for u in edges})
     start = {u: contacts(u).index(v) for u, v in edges.items()}
     hand = start.copy()
     credits, traffic, ledger = Counter(), Counter(), Counter()
@@ -33,7 +33,7 @@ def charged_cuts(batches, edges, roster, vacancy=None):
         for u, (count, k) in readings.items():
             assert (count, k) == (stock[u], hand[u])
             b = offsets.get(u, (0, 0, 0))
-            measured[u] = (count - int(u != vacancy)) * Q.get(u, 0) + b[k] - b[start[u]]
+            measured[u] = (count - int(u not in vacancies)) * Q.get(u, 0) + b[k] - b[start[u]]
         # Beyond the instrument an arrival at an initially vacant station
         # can retain a sign. Do not silently drop it after the reunion.
         assert sparse(measured) == sparse({i: x for i, x in ledger.items() if i in edges})
@@ -102,7 +102,7 @@ def readout(logs, u, roster):
 
 
 def past(books, roster, d, count=3):
-    """Close D's first count receipts under the local order at both endpoints."""
+    """Follow local predecessors and receipt-to-issue links, never the reverse."""
     earlier = defaultdict(set)
     roots = set()
     for u, words in books.items():
@@ -112,10 +112,13 @@ def past(books, roster, d, count=3):
         for word in words:
             edge = (u, doors[word]) if word < 3 else (payers[word - 3], u)
             counts[edge] += 1
-            event = edge, counts[edge]
+            receipt = word >= 3
+            event = edge, counts[edge], receipt
+            if receipt:
+                earlier[event].add((edge, counts[edge], False))
             if previous is not None:
                 earlier[event].add(previous)
-            if d == u and word >= 3 and len(roots) < count:
+            if d == u and receipt and len(roots) < count:
                 roots.add(event)
             previous = event
     assert len(roots) == count
@@ -124,7 +127,7 @@ def past(books, roster, d, count=3):
         event = pending.pop()
         pending.extend(earlier[event] - roots)
         roots.update(earlier[event])
-    return Counter(edge for edge, _ in roots)
+    return Counter(edge for edge, _, receipt in roots if receipt)
 
 
 def reunion(raw, edges, roster, stations):
@@ -136,7 +139,7 @@ def reunion(raw, edges, roster, stations):
     assert sign and {u: Q[u] for u in edges if u in Q} == {
         w: Q[w], list(edges)[4]: sign, p: Q[w], q: Q[w], t: Q[w]}
     cuts, direct = charged_cuts([raw["paired"]], edges, roster)
-    gap, missing = charged_cuts([raw["gap"]], edges, roster, t)
+    gap, missing = charged_cuts([raw["gap"]], edges, roster, (t,))
     serial, separate = charged_cuts([raw["first"], raw["second"]], edges, roster)
     assert all(work != {d: 2} for work, *_ in gap + serial)
     index, = [j for j, (work, *_) in enumerate(cuts) if work == {d: 2}]

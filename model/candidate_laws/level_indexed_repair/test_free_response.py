@@ -142,3 +142,13 @@ def test_two_delivered_credits_identify_a_joint_catch():
     together, delayed = literal_eval(counts)
     assert together == {(True, False): 2400, (False, False): 2136, (True, True): 24}
     assert delayed == {(True, False): 5152, (False, False): 9550, (True, True): 4}
+
+
+def test_opposite_launch_signs_on_identical_local_clock_books():
+    counts, = isolated("composite/exchange.py")
+    assert literal_eval(counts) == {
+        (32674360, 32674364, 32674367): 2,
+        (32676866, 32676876, 32676889): 2,
+        (33360944, 33360993, 33360998): 2,
+    }
+    assert isolated("composite/neighbours.py") == ["126"]

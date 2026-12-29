@@ -11,11 +11,10 @@ lab, study, design = (inquiry[key] for key in ("lab", "study", "design"))
 contacts, working, stock = (lab[key] for key in ("contacts", "working", "stock"))
 
 
-def decode(row, names, roster):
+def trace(raw, roster, pair):
     """Trace a receipt back to its issue. An issue never reads the payee's book."""
-    raw, left, right = row
     logs = {int(i): bytes.fromhex(text) for i, text in raw.items()}
-    p, v = names[design["P"]], names[design["V"]]
+    p, v = pair
 
     @lru_cache(None)
     def marks(u, n):
@@ -32,10 +31,16 @@ def decode(row, names, roster):
         x, y = marks(payer, sent[index])
         return max(a, x) + (u == p), max(b, y) + (u == v)
 
-    for observer, other, expected in ((p, 1, left), (v, 0, right)):
-        assert [marks(observer, j + 1)[other] for j, k in
-                enumerate(logs.get(observer, ())) if k >= 3] == expected
+    result = [[marks(u, j + 1)[other] for j, word in enumerate(logs.get(u, ())) if word >= 3]
+              for u, other in ((p, 1), (v, 0))]
     marks.cache_clear()
+    return logs, result
+
+
+def decode(row, names, roster):
+    pair = names[design["P"]], names[design["V"]]
+    logs, credits = trace(row[0], roster, pair)
+    assert credits == row[1:]
     return logs
 
 

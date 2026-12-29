@@ -16,30 +16,27 @@ design, native, whole = (lab[key] for key in ("design", "native", "whole"))
 AUX = 32674318, 32674315, 32674330
 
 
-def opening(mesh, ids, names, edges, control):
+def opening(mesh, ids, names, edges, vacant=(), *, readers=True, pair=None):
     """Permute complete homes into the two reader slots. Preserve both lanes."""
-    p, v = (ids[names[design[key]]] for key in ("P", "V"))
+    if pair is None:
+        pair = names[design["P"]], names[design["V"]]
+    p, v = (ids[i] for i in pair)
     assert p % 2 == 0 and v % 2 == 1
     order = np.arange(mesh.sink + 1, dtype=np.int32)
-    order[[0, 1, p, p + 1]] = [p, p + 1, 0, 1]
+    if readers:
+        order[[0, 1, p, p + 1]] = [p, p + 1, 0, 1]
     mapping = {u: int(order[i]) for u, i in ids.items()}
     near = order[mesh.near[order]]
     old = mesh.priority[order]
     priority = np.where(old < 0, np.int32(-1), order[old])
     stock = np.zeros_like(mesh.stock)
     hand = np.zeros_like(mesh.hand)
-    preset = edges.copy()
-    vacant = set()
-    if control:
-        a, b, c = AUX
-        preset.update({a: b, b: c})
-        vacant = {b, names[32674367]}
-    for u, payee in preset.items():
+    for u, payee in edges.items():
         stock[mapping[u]] = int(u not in vacant)
         hand[mapping[u]] = whole.chart(u).index(payee)
     homes = [mesh.names[i // 2] for i in order[:-1:2]]
     bank = whole.Settlement(replace(
-        mesh, names=homes, sources=[], bea=mapping[names[design["V"]]], near=near,
+        mesh, names=homes, sources=[], bea=int(order[v]) if readers else mesh.bea, near=near,
         stock=stock, hand=hand, mask=np.zeros_like(mesh.mask), active=mesh.active[order],
         priority=priority,
     )).advance()
@@ -87,8 +84,8 @@ def release(cold, ids, names, pair, roster, delay=0, ask=False):
 
 
 def controls(mesh, raw_ids, names, edges, roster):
-    cold, ids = opening(mesh, raw_ids, names, edges, True)
-    a, b, _ = AUX
+    a, b, c = AUX
+    cold, ids = opening(mesh, raw_ids, names, edges | {a: b, b: c}, {b, names[32674367]})
     cases = []
     for grants in ([names[32674367], a, b], [names[32674362], b, b]):
         prep = [ids[i] for i in grants]
@@ -109,7 +106,7 @@ def run(width):
     for priority, roster in enumerate(rosters):
         mesh, raw_ids, _ = native["assemble"](width, priority, False)
         for key, names, edges in design["mounts"]():
-            cold, ids = opening(mesh, raw_ids, names, edges, False)
+            cold, ids = opening(mesh, raw_ids, names, edges)
             case = data[f"{key}/{priority}"] = {"together": [
                 release(cold, ids, names, pair, roster)[0]
                 for pair in combinations_with_replacement(sources, 2)

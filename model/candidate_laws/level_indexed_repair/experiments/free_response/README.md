@@ -37,7 +37,10 @@ remain near the receiver.
 certify the joint arrival at its neighbour without any inquiry.
 Its first two receipts distinguish launches with the same payment
 sequence. The earlier paid question can be fooled by one change
-of door.
+of door. [Changing the preparation](composite/EXCHANGE.md) gives
+opposite launch signs with identical journals for every possible
+reader pair within two contacts. The missing information is which
+entries came before launch.
 
 The [release at 626](../particle_identification/families/production/guide_collision/free_exit/charge/after_capture/README.md)
 also separates a moving work deposit from a local signed reading.
