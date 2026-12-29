@@ -172,3 +172,45 @@ def test_all_nonnegative_side_weights():
     with pytest.raises(AssertionError):
         side["bound"]({(34, 1): (1, 0, 0, 0), (57, 1): (0, 0, 0, 0)},
                       {(34, 1): 1, (57, 1): -1}, (1, 0, 0, 1))
+
+
+@pytest.mark.parametrize("key", ("3", "reverse", "thin", "202"))
+def test_joint_intervals(key):
+    moving = runpy.run_path(str(HERE / "moving.py"))
+    stats, counts = moving["check"](key)
+    if key == "thin":
+        assert stats == {"addresses": 34, "third": 25, "fronts": 988}
+        assert counts == {}
+        return
+    assert stats == {"addresses": 61, "third": 61, "fronts": 3721}
+    assert counts == {(4, 4): (269, 111), (8, 2): (146, 0), (8, 0): (19, 19)}
+    axis = runpy.run_path(str(HERE / "axis.py"))
+    tally, observers = axis["check"](key)
+    assert tally == {"arms": 54, "comparisons": 540, "positive": 180}
+    assert len({u for pair in observers for u in pair}) == 6
+
+
+def test_lattice_and_integral():
+    m = runpy.run_path(str(HERE / "moving_limit.py"))
+    count, volume = m["count"], m["volume"]
+    assert [count(4, 4), count(8, 2), count(8, 0)] == [269, 146, 19]
+    for scale in (1, 2, 4, 8, 16, 32):
+        assert count(8*scale, 0) == sum((1+min(j, 4*scale-j))**2 for j in range(4*scale+1))
+    for tip, value in (((4, 4), Fraction(123571, 260)), ((8, 2), Fraction(185441, 360)),
+                       ((2, 8), Fraction(23491, 40))):
+        s, w = tip
+        assert volume(s, w) == value
+        assert volume(3*s, 3*w) == 81*value
+        # A separate integer sum has a common lattice density of one half.
+        n = 32
+        ratio = Fraction(2*count(n*s, n*w), n**4)/value
+        assert abs(ratio-1) < Fraction(1, 16)
+
+
+@pytest.mark.parametrize("key,late", (("3", 36), ("202", 77)))
+def test_first_route_payments(key, late):
+    routes = runpy.run_path(str(HERE / "routes.py"))
+    assert routes["check"](key) == {8: 32, 16: 476, "controls": 6, "late": late}
+    assert routes["shells"](key) == [(0, 0, 0, 0, 0)]*2
+    with pytest.raises(AssertionError):
+        routes["unpack"]({1: [2]}, {2: [0]}, 1, [(0, 3)])

@@ -20,6 +20,14 @@ D and X recover the number of transfers before capture with at most
 thirteen binary readings on repeated copies. The catcher records
 one receipt for every tested length.
 
+The [moving comparison](MOVING.md) puts observers at opposite
+ends of a line. Each predicts the other's two return readings.
+The [transverse counts](VOLUME.md) fail to give the same time
+ratio even in the regular limit. On the same roster, a separate
+[one-unit release](ROUTES.md) measures which of five equally
+early detector positions receives a payment. The relative
+frequencies distinguish the positions up to reflection.
+
 ## 2a · Read an interval without fitting a clock rate
 
 Choose four marked stations from the [measured panel](REPORTS.md).
@@ -144,6 +152,10 @@ python3 -IBS reported.py
 python3 -IBS calendars.py
 python3 -IBS off_contact.py
 python3 -IBS catch_clock.py
+python3 -IBS moving.py
+python3 -IBS axis.py
+python3 -IBS moving_limit.py
+python3 -IBS routes.py
 ```
 
 With NumPy and a C11 compiler, repeat the settlements and compare
@@ -161,4 +173,7 @@ python3 -IB coincidence_acquire.py
 python3 -IB silence_acquire.py
 python3 -IB reported_acquire.py
 python3 -IB catch_clock_acquire.py
+python3 -IB moving_acquire.py
+python3 -IB routes_acquire.py
+python3 -IB shells_acquire.py
 ```
