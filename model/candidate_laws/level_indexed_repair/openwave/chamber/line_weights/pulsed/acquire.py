@@ -44,11 +44,11 @@ def pump(diagonal, off, source, centre):
     return y
 
 
-def encode(components, shape):
+def encode(components, shape, tap_gains=1.0, analog=False):
     # Separate meters use spatial differences, radial density, and interference
     # at local apertures. No final energy or frequency is sent to the reader.
     power = sum(np.vdot(y, y).real for y in components.values())
-    power_code = round(GAIN[0] * power)
+    power_code = GAIN[0] * power if analog else round(GAIN[0] * power)
     if power < 1e-6:
         return [power_code] + [0] * 14
     states = {ell: y / np.sqrt(power) for ell, y in components.items()}
@@ -64,18 +64,18 @@ def encode(components, shape):
         for ell, y in states.items()
     )
     radial = sum(np.dot(shape, abs(y) ** 2) for y in states.values())
-    result = [power_code, round(GAIN[1] * gradient), round(GAIN[2] * radial)]
+    result = [power_code, GAIN[1] * gradient, GAIN[2] * radial]
     s = states.get(0, np.zeros(len(j), dtype=complex))[TAPS]
     d = states.get(2, np.zeros(len(j), dtype=complex))[TAPS]
     # A phase comparison to the first s tap and two independent s +/- d apertures.
     for values in (
-        np.real(np.conj(s[0]) * s),
+        np.real(np.conj(s[0]) * s) * tap_gains,
         abs(s + d) ** 2 / 2,
         abs(s - d) ** 2 / 2,
     ):
-        result.extend(np.rint(GAIN[3] * values).astype(int).tolist())
+        result.extend(GAIN[3] * values)
     assert all(-(2**23) <= x < 2**23 for x in result)
-    return result
+    return result if analog else [round(value) for value in result]
 
 
 def lowest_reference(diagonal, off, reference, spread):
@@ -100,7 +100,9 @@ def lowest_reference(diagonal, off, reference, spread):
     assert ((spread + 2e-12) / (cut - reference)) ** 2 < 2e-20
 
 
-def exposures(tail=False, seed=32):
+def exposures(
+    tail=False, seed=32, *, detune=0.0, tap_gains=1.0, analog=False, sensor=None
+):
     r, p, off = original_radial()
     j = np.arange(1, len(r) + 1)
     shape = runpy.run_path(str(HERE.parents[1] / "bands.py"))["unit_potential"](j)
@@ -143,7 +145,9 @@ def exposures(tail=False, seed=32):
         if tail and (sense < 0 or d_sign < 0):
             continue
         ratio = (Fraction(1, 4) - Fraction(1, n**2)) / Fraction(5, 36)
-        centre = reference + sense * float(Fraction(4, 3) * red * ratio)
+        centre = (
+            reference + sense * float(Fraction(4, 3) * red * ratio) + GAMMA * detune
+        )
         output = {}
         for ell, amplitude in weights.items():
             diagonal = p + (ell * (ell + 1) / 2 - 1) / r**2
@@ -153,8 +157,10 @@ def exposures(tail=False, seed=32):
             arms[label] = [
                 round(GAIN[0] * sum(np.vdot(y, y).real for y in output.values()))
             ]
+        elif sensor is not None:
+            arms[label] = sensor(output, shape)
         else:
-            arms[label] = encode(output, shape)
+            arms[label] = encode(output, shape, tap_gains, analog)
     if not tail:
         arms["pump off"] = encode({0: packet * 0}, shape)
     return arms
