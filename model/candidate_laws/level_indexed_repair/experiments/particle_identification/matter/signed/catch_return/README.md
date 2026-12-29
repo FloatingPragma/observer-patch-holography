@@ -2,6 +2,15 @@
 
 The ordinary Level 202 flight from 1940 deposits one payable task at X (32676889) with a calibrated signed reading of −3. One subsequent grant at X released work around a six-station circuit. On X’s **second receipt**, every station had recovered its earlier holding. An independent local job still distinguished the two directions: **R’s signed proceeds changed by −1 in the original direction and +5 in reverse. X read +1 in both.** The original experiment had measured the stock and priced doors, with R held as an outlet of its real-valued meter. This experiment calibrates all six as working stations. [Original negative capture and standards](../../../photon/charged_target/converted_pair/CATCH.md) · [Earlier circuit](../../../photon/charged_target/converted_pair/MOBILE.md)
 
+[How far from the job does a signed change remain?](RADIUS.md)
+On each circuit, a corner three contacts away retains a change
+even if the gains at the four free counters are adjusted.
+On the original return [twelve upstream comparisons](STARTS.md)
+locate the funding station among 5,165 sites that eleven local
+payment books leave tied.
+Each of these starts saves the same one grant in the separate
+[restored-work experiment](STARTS.md#2a-and-2b--does-the-measured-work-change).
+
 | Signed proceeds at the free return, relative to just after admission | X 32676889 | L 32676876 | 32670739 | 32670748 | O 32670725 | R 32676866 |
 |---|---:|---:|---:|---:|---:|---:|
 | Original local direction | +1 | +¾ | +1¼ | +3 | −5 | −1 |
