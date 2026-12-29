@@ -120,6 +120,28 @@ def outside_meter(doors, q, ball, pair):
     return enrolled, unavailable
 
 
+def reported_terms(enrolled, notebooks):
+    """Count each weighted ticket once from the allowed local journals alone."""
+    terms = []
+    for owner in sorted(notebooks):
+        for line in notebooks[owner]:
+            key = line["sender"], line["side"]
+            if enrolled.get(key) == (owner, line["action"]):
+                s = line["after"]
+                terms.append(
+                    (
+                        line["action"],
+                        line["sender"],
+                        line["receiver"],
+                        line["side"],
+                        line["ordinal"],
+                        s["credit"],
+                        s["entry"],
+                    )
+                )
+    return terms
+
+
 def third_party(chosen, rays, cold, doors, q, ball, center):
     _, a, b = chosen
     enrolled, unavailable = outside_meter(doors, q, ball, (a[0], b[0]))
@@ -130,23 +152,7 @@ def third_party(chosen, rays, cold, doors, q, ball, center):
         # The scalar decoder only receives the registered non-donor, exterior
         # station books. All are prior to the matched cut along the paid causal path.
         allowed = {owner for owner, _ in enrolled.values()}
-        terms = []
-        for owner in sorted(allowed):
-            for line in pages[owner]:
-                key = line["sender"], line["side"]
-                if enrolled.get(key) == (owner, line["action"]):
-                    s = line["after"]
-                    terms.append(
-                        (
-                            line["action"],
-                            line["sender"],
-                            line["receiver"],
-                            line["side"],
-                            line["ordinal"],
-                            s["credit"],
-                            s["entry"],
-                        )
-                    )
+        terms = reported_terms(enrolled, {owner: pages[owner] for owner in allowed})
         if not unavailable:
             assert len(terms) % 2 == value["exteriorXor"]
             assert (len(terms) % 2) ^ q[center] == value["sourceParity"]

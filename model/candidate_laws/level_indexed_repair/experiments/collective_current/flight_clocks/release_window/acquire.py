@@ -30,6 +30,7 @@ def acquire(opening, start, gate, reference_gate, allow_missed=False, after_batc
     released = False
     packets = {0: [], 51: [], 72: []}
     release = None
+    skipped = set()
     while True:
         if reference_release is None and version(bank, 72) == reference_gate:
             reference_release = [reference_gate, int(bank.credit[72])]
@@ -50,6 +51,12 @@ def acquire(opening, start, gate, reference_gate, allow_missed=False, after_batc
             if u >= 0
         }
         advance_reserved(bank, limit=1)
+        if allow_missed:
+            for station, requested in ((51, gate), (72, reference_gate)):
+                if isinstance(requested, int) and starts[station] < requested < version(
+                    bank, station
+                ):
+                    skipped.add(station)
         for v, prev in starts.items():
             for entry, word in enumerate(bank.words(v)[prev:], prev + 1):
                 op = int(word) & 7
@@ -74,6 +81,9 @@ def acquire(opening, start, gate, reference_gate, allow_missed=False, after_batc
     if reference_release is None or (gate != "dark" and not released):
         if not allow_missed:
             raise AssertionError("The preselected local release gate was missed")
+        assert (release is None and 51 in skipped) or (
+            reference_release is None and 72 in skipped
+        )
         return dict(
             gate=gate,
             referenceRelease=reference_release,

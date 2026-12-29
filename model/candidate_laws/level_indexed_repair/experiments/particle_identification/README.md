@@ -1,6 +1,6 @@
 # What particles can Level 202 observers identify?
 
-A [prepaid charged packet](photon/static_response/mass_support/charged_probe/packet/README.md) reaches a disjoint receiver on ordinary service. One subsequent hit from either of two neighbours buys the same two outgoing jobs. A [separately calibrated terminal meter](photon/static_response/mass_support/charged_probe/packet/modes/README.md) follows signed work whole through either free exit. Both impact deposits carry the same measured +½.
+A [prepaid charged packet](photon/static_response/mass_support/charged_probe/packet/README.md) reaches a disjoint receiver on ordinary service. One subsequent hit from either of two neighbours buys the same two outgoing jobs. A [separately calibrated terminal meter](photon/static_response/mass_support/charged_probe/packet/modes/README.md) follows signed work whole through either free exit and for seven consecutive payments on one guide. [Separate marks on the two inputs](photon/static_response/mass_support/charged_probe/packet/tagged_hit/README.md) both reach both impact deposits.
 
 On the Level 202 ring, two ordinary work receivers [predict the complete signed circulation and its reversal under a moved collector](photon/static_response/mass_support/mixed_response/README.md). [Seven face receivers](photon/static_response/mass_support/one_grant/solenoidal/face_response/README.md) and [both signs of a charged probe](photon/static_response/mass_support/charged_probe/README.md) test electromagnetic interpretations on this same apparatus.
 
@@ -80,10 +80,10 @@ On the same physical ring, observer 33358336 receives the full +⅓ on both its 
 
 The opposite signs on the two returns are forced within this task meter. When each catcher receives one unit, the six gains sum to zero although the observers can spend six additional units. Among all assignments of signs to the eighteen calibrated tasks, every meter that also follows the whole work on both returns gives opposite thirds, up to sign convention. [Measured null and finite implication](joint/exit_charge/return_clock/METER.md)
 
+
 At one shared 33363969→33360896 payment the nearby stations measure opposite regional signs, while the signed amount transferred is the same on both releases. A paid current reversal steers both along the ring in the same direction. A second observer can bracket the original middle-station receipt and onward issue. [Common contact](joint/exit_charge/return_clock/common_passage/README.md) · [Field reversal and preset control](joint/exit_charge/return_clock/field/README.md) · [Exterior clock](joint/exit_charge/return_clock/interval/README.md)
 
 A single payer can release both signs to distinct catchers. One calibrated work channel gives equal readings on the two returns and another gives a 2-to-1 ratio. The latter leaves a measured remainder on the additional common contact. Two momentum-balanced recoils at different strengths could determine a mass ratio from the stopping energies alone. [Two products and staggered control](joint/exit_charge/return_clock/two_products/README.md) · [Actual work channels](joint/exit_charge/return_clock/inertia/README.md) · [Mass comparison and held lepton predictions](joint/exit_charge/return_clock/inertia/RECOIL.md)
-
 The entire grounded ternary sign follows the spendable unit for 18 transfers on a negative return on complete Level 4. On the bounded Level 202 opening, opposite signs travel on the same five homes on complementary registers. The gravitational ranging experiment also locates work on the actual three visits to 13 and tests which clock interpretation can date that passage. [Level 4](families/face_returns/small_charge/README.md) · [Level 202 and boundary control](families/face_returns/bounded_charge/README.md) · [Shared gravity and particle experiment](joint/motion_clocks/gravity_track/README.md)
 
 Six exterior observers distinguish exactly 320 kinds of first-exit response on a six-station physical Level 202 detector. A launch advances a uniquely normalized five-valued reading by +1 or −1. On the same paid flight the moving work leaves a residue at its first sender, and a direct exterior deposit produces no such source shift. The bounded signed tracks also test how many independent labels actually accompany a moving unit. [Exit readings, proof and boundary control](joint/exit_charge/cyclic/README.md) · [Two-contact label test](families/transported_labels/README.md) · [Optical shutter control](photon/opaque_arm/README.md)
@@ -140,6 +140,7 @@ On [two successive circuits](charge/circulation/README.md), one extra unit gives
 
 ## Photon
 
+
 The counted optical release triggers an independently assayed local pair of opposite ternary changes. The original optical face readings and the target response can be varied independently. [Same flight and measured target](photon/charged_target/README.md)
 
 On the 1940 flight the paid shutter tasks locate the deposit. A conserved charge meter restricted to the tested 48-contact collar and the grounded additive class gives zero for every possible stock weight there. Its silence therefore leaves electric neutrality open. [Charge sensitivity and positive control](photon/charge_assay/README.md)
@@ -151,7 +152,6 @@ On its first receipt, 2011 can use the signal from 1940 to pay a task immediatel
 Moving one exterior catcher predicts the entire six-source static response, including a change of 1/1020 at the opposite station. After accounting for measured returns the scalar static equation has zero excess bulk term. All 7,121 paths match on complete Level 1. A memoryless walker has the same average response and distinguishable local histories. [Boundary experiment and propagation control](photon/static_response/README.md)
 
 After 1940 emits a unit, three settings at 2011 steer it to three different counters. Their joint records identify the setting with certainty on the selected arm. A phase applied once on one of two paths permits at most ⅔ under a common input and measurement. [Gate and compensated control](photon/in_flight_phase/README.md)
-
 [Two neighbouring payers can recover the incident direction](photon/gateways/continuation/README.md) from their clocks even if X absorbs the launch and the later probe causes the arrival. The receiver's own clock distinguishes the late payment. On either fixed arm its ordinary records cannot distinguish the three unmarked inputs.
 
 [A three-aperture prediction](photon/phase_pairs/chamber/README.md) gives a minimum signed contrast for a common coherent source with at most two components and a phase-preserving transfer. [Six detector controls](photon/phase_pairs/chamber/loading/README.md) show how the chamber can imitate the work signal on a neighbouring bond. Two additional population measurements expose the spill. A [phase shift on just one side of a cut](photon/phase_pairs/chamber/loading/step/README.md) removes both imitations and shows a signal even when two links cancel in the original instrument.
@@ -174,8 +174,8 @@ An independent work standard now reads the same emission. After an accepted angu
 
 ## Electron
 
-Two equally signed work surpluses exchange starting stations on either signed arm. The central payer book distinguishes exchange from direct return even when every peripheral book agrees. Measuring an exchange phase still requires a coherent comparison that includes this record. [Same-sign exchange and collision controls](matter/exchange/signed_y/README.md)
 
+Two equally signed work surpluses exchange starting stations on either signed arm. The central payer book distinguishes exchange from direct return even when every peripheral book agrees. Measuring an exchange phase still requires a coherent comparison that includes this record. [Same-sign exchange and collision controls](matter/exchange/signed_y/README.md)
 Three successive receivers on a bounded Level 202 flow detect a one-unit shortage. On prepared complete Level 202, two traps each hold one arrival for equal and distinguishable source marks alike. Another occupied junction can pay the same door twice. A separate two-axis test distinguishes lane parity from a spinor turn. Electron identification requires linking a transported electric response, spin-½, fermionic exchange and rest energy to the same preparation. [Matter and spin controls](matter/README.md) · [Passive deflection and energy readout](energy/README.md)
 
 **Two independent readings.** At an interior aperture, observer 369 receives exactly the same scientific ticket on credit 1 or 2 against an independent standard. A paid primer changes the length of the flight while the outlet’s entire book agrees. In a different preparation, six donors feed the same receiver, 1841. After one fixed preload each captured unit performs one independently witnessed payment. The three-inlet comparison forces equal inertias if guide reactions add over local compact books, incident momenta transfer between schedules, and momentum is mass times a common exit proper velocity with a resolved direction difference. Absolute mass and emission energy still require calibration. [Aperture clock](matter/aperture_clock/README.md) · [Three-inlet work and recoil](energy/guide_balance/README.md)
@@ -206,7 +206,7 @@ The same release can test the proposed three-corner mass filter twice. At all th
 
 [At first capture](families/first_credit/README.md), observer 1841 identifies the funding donor in 48/48 serial releases. With joint releases even a perfect reading of the four supplied bits leaves all six donors connected by ambiguities. A second observer's first receipt restores identification on all 24 joint releases. These reports track funding.
 
-The [three guides of each sign](charge/transfer/second/copies/README.md) have identical transfer responses after matching orientations. Five local probes identify all six locations on an empty apparatus. After the second transfer [no later recipient alone can recover the whole sign](charge/transfer/second/extension/MEETING.md) with one surplus and no further grants. A [two-contact detector](charge/transfer/second/extension/REGION.md) recovers it on all six guides. Distinguishing the neutral control still takes an outside reading.
+The [three guides of each sign](charge/transfer/second/copies/README.md) have identical transfer responses after matching orientations. Five local probes identify all six locations on an empty apparatus.
 
 The twelve-port family calculation has one lowest positive frequency with three independent response directions. A mass operator invariant under proper turns would assign all three the same mass. The [fixed-charge comparison](families/TURNS.md#how-to-test-three-rest-rates-at-fixed-charge) gives a held prediction for a different possibility, three independent rest rates that survive spatial rotation.
 

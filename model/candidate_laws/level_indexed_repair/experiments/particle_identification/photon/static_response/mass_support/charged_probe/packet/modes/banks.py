@@ -81,6 +81,13 @@ def main():
                     rim: gain[rim],
                 }
             if i == 5 and field == 2:
+                far_a = sites[6 + (i + 1) % 6]
+                assert path[1:] == [a, x, y, x, rim, x, a, far_a, 32670725]
+                assert all(
+                    values == {u: F(1, 2)}
+                    for u, values in zip(path[1:9], trail[1:9], strict=True)
+                )
+                assert trail[9] == {far_a: F(-1, 2), 32670725: F(1)}
                 impacts = LAB["impact"](row, quiet, chart, gain, offset, x, y, rim)
                 assert impacts["off"] == ({x: F(1, 2)}, {y: F(1, 2)})
                 for k in ("ring", "rim", "local"):
