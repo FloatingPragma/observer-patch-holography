@@ -45,3 +45,5 @@ If all three optional homes are publicly funded, the 1500 donor slopes for depth
 Replay with `python3 -ISB read.py /path/to/annular_balance`. In a subdirectory of annular_balance, omit the path. The reader prints all partitions and probability counts. Setting 2m labels donor 0 and 2m+1 labels donor 3 at background mask m. A pooled setting on 1502 adds 16. For each class with donor counts a,b, its probability at p=1/4 is (3a+b)/(4n), where n is the number of equally weighted opening/background pairs. The output gives its exact contribution through those counts and the entropy slope as the logarithm of a rational divided by n. [Native records](../books.json.gz) · [Acquisition](../acquire.py)
 
 A [positive witness in the retained interior](INTERIOR.md) identifies the donor without a deadline and gives a sign test that distinguishes the proposed regional entropies.
+
+Counting complete inside and outside records fixes the [saturating reference and its nonzero entropy exchange](stock/README.md) on the finite menu. Observers 0 and 3 can [share the donor verdict on an identified payment](report/README.md).
