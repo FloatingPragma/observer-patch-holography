@@ -6,6 +6,8 @@ A physical survey can test one combination of motion and light using only the tw
 
 The same identity fixes the mean response of [each shell separately](WINDOWS.md). The prepared boundary and interior entropy readings predict opposite outer-shell changes on the same background.
 
+A central observer could recover a transverse length using the [changing bearings of a free body](radar_tracers/README.md). A [two-speed time-of-flight bound](optical_volume/README.md) combines independently measured optical area with round trips to constrain the volume between markers. [Direct tickets at the shell](../shell_transits/clock_trains/README.md) check the receipt clocks that would supply these times.
+
 Take the weak static spherical comparison and the independently surveyed radii $a<b<c$ on its flat reference. Let $A_R=4\pi R^2$ be the reference area, $\delta A_R$ its measured change and $\delta V_{ab}$ the change of the proper volume **between** the first and second markers. Set $J_{ab}=\delta V_{ab}-b\,\delta A_b/2+a\,\delta A_a/2$ and likewise for $J_{bc}$. The two endpoint terms subtract the first-order volume swept out when a round marker moves. For $Q=2X(g_{\rm lens})-X(g_{\rm motion})$ from the [motion and light comparison](../motion_and_light/README.md),
 
 $$ Q=2c_{\rm light}^2\left[\frac{J_{ab}}{A_b-A_a}-\frac{J_{bc}}{A_c-A_b}\right]. $$

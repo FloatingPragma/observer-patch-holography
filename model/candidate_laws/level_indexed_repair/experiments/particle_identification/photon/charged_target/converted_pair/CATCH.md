@@ -31,9 +31,13 @@ Suppose the signed readings at D and X measure physical electric charge on one c
 
 The field assignment is also finite. To reach −3 thirds the colour occupation is zero and the charged weak level is occupied. On the committed exterior table the only such components are the lower member of the colourless lepton doublet and the negative charged weak singlet. The optional neutral weak occupation distinguishes the two. This selects charged-lepton **gauge quantum numbers** conditional on the matter and electric calibrations. The electron, muon and tau all satisfy them. Their masses are absent from the inference. [Kernel-checked ratio and field rows](CatchCharge.lean) · [Existing matter dictionary](../../../../../../../../Lean/Screen/MatterGrammarIndexBridge.lean)
 
+[Three paid counters at X](SPLIT.md) now resolve all ten known three-deposit patterns. Two calibrated regional electric turns would detect a split of three equal thirds within their coverage.
+
 The live alternatives make the next experiment concrete. Three products each carrying D’s putative $-e/3$ give exactly the same total as one $-e$ product. One work receipt cannot count them, and a uniform electric phase acting only on the total cannot separate them. A selective comparison on the products or independent single-product coverage is needed. The +1 at T and +2 at D balance the catch on this meter. Their sum identifies no positron. Calling D itself an electron would instead put $-3e$ at X. A signed response of the apparatus is compatible with the measured outlet counts. [Independent coverage test](../../../../../openwave/charge/coverage/central/optical_product/README.md) · [What other grants force on this detector](EXTENDED.md)
 
 The joint physical target is a response to the same counted mode on independently identified left and right weak channels at the catch, with a calibrated energy transfer or recoil on the same target. The [four-rate theorem](../../../joint/weak_weights/LEPTON.md) specifies readings that can select the electromagnetic field and the charged-lepton gauge assignment together. To distinguish the electron from its heavier copies requires a rest-energy or equivalent mass-ordering measurement on that excitation. A first-task cost gives the same work unit at N and X in the controls. It does not perform either calibration.
+
+[A six-contact control](ORIGIN.md) matches the long flight on all eleven surveyed books. A clock-matched local grant also reproduces the later challenge; its balancing issue remains visible at X.
 
 ### Release the settled catch with one common challenge
 
