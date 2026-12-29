@@ -29,6 +29,8 @@ These are absolute dates on 57's receipt clock. Both tickets have payload 31. In
 
 A [controlled pause at 34](reopening/README.md) checks what happens when another identified payment arrives at 57 before the held return.
 
+On the same four counted openings, [trains of direct payments](clock_trains/README.md) test a constant rate conversion and fixed travel delays without a turnaround assumption.
+
 ## Does this distinguish the historical entropy change?
 
 Comparing backgrounds 5 and 7 at fixed donor and opening gives the same complete observations along admitted paths in every survey. This includes both endpoint dates, ordered bilateral tickets, every inlet's shell exposures, every gate's relative dates and all gate sums. The [earlier entropy comparison](../README.md) moves the historical distinction from cut 5 to cut 4 on opening 1500. Independent positive gate-clock rates, held fixed between those backgrounds, preserve this equality. Home 4, which received the extra historical grant, can distinguish them by the order of payments in its full turn. Its book is the only differing compact book in the outer and combined surveys. Even the complete fresh books match on the inner survey.
