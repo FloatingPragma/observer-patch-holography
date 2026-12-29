@@ -1,0 +1,62 @@
+{
+  "id": "local-work-optical-lines",
+  "title": "Can local work predict the next two optical lines?",
+  "rows": [
+    "OW-31"
+  ],
+  "preparation": "Survey every radial bin and adjacent pair in two finite chambers. Ada and Bea receive the work readings separately from the optical scans.",
+  "scope": "The reader infers every local potential and bond from work. The radial architecture, dipole and frequency standard are mounted instruments. Binding by ordinary repair remains open.",
+  "frames": [
+    {
+      "label": "Measure every local term",
+      "substrate": "On each of 4,095 bins in the s and p sectors, prepare a local packet. On each neighbouring pair, prepare packets with equal and opposite relative signs.",
+      "observer": "Ada reads the site energies and takes half the difference of the two pair energies to measure each bond. Bea repeats the reconstruction.",
+      "clock": "The signed work meter uses two commissioned dwells. Each observer receives its own dated report.",
+      "reading": "Finite matrix bounds now enclose the allowed levels without an optical fit or a radial force formula.",
+      "values": [
+        {
+          "label": "Independent site energies",
+          "value": "8190"
+        },
+        {
+          "label": "Independent bonds",
+          "value": "8188"
+        }
+      ]
+    },
+    {
+      "label": "Open the first spectrum",
+      "substrate": "Relax one localized s input. Pass its normalized dipole output through the same absorber at 615 frequencies.",
+      "observer": "Using only earlier work readings, Ada brackets the two lowest transitions. She then opens the spectrum and reads its first two peaks.",
+      "clock": "The optical frequencies use the chamber dwell standard. The reports arrive on local receipt clocks.",
+      "reading": "Both held peaks fall in their predicted intervals. The work reader uses neither peak to set its scale.",
+      "values": [
+        {
+          "label": "Predicted first / second",
+          "value": "0.3600–0.3882 / 0.4295–0.4576"
+        },
+        {
+          "label": "Observed peaks",
+          "value": "0.37402 / 0.44434"
+        }
+      ]
+    },
+    {
+      "label": "Change the radial source",
+      "substrate": "Raise the outer radial energy and repeat the local survey. The reader receives no description of the change.",
+      "observer": "The new survey predicts two different gaps. The measured optical power requires a positive weight on each identified level.",
+      "clock": "The same dwell and spatial instruments are used on the two preparations.",
+      "reading": "The second chamber agrees with its own forecast. Swapping the two spectra fails both ordered-line comparisons.",
+      "values": [
+        {
+          "label": "New first / second forecast",
+          "value": "0.4403–0.4685 / 0.6139–0.6421"
+        },
+        {
+          "label": "Observed peaks",
+          "value": "0.45508 / 0.62891"
+        }
+      ]
+    }
+  ]
+}
