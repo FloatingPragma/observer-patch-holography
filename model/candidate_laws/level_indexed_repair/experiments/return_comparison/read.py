@@ -1,6 +1,5 @@
 """Reconstruct local periods, matched contacts and remote clock reports."""
 
-from collections import Counter
 import gzip
 from itertools import groupby
 import json
@@ -78,6 +77,10 @@ def circuits(row):
         signs = [classify(v, 1) for v in rings]
         if label in PRIMARY:
             assert starts == (6 if label == "blank" else 5)
+            if label != "blank":
+                assert [i for i, v in enumerate(rings) if classify(v, 0) != label] == [
+                    4 if label == "forward" else 0
+                ]
             assert signs == [label] * 6
             assert all(a[:80] == b[:80] for a, b in zip(books[6:], blank[6:]))
             first_failure = min(
@@ -141,6 +144,9 @@ def relay(row, arm, source, receiver_credit):
 
 def sign_and_work(row, data):
     sites = row["sites"]
+    assert len(data["ledger"]) == 2
+    expected_loss = {3: 2550, 4: 10200, 202: 6426}
+    assert data["ledger"][0]["loss"] == expected_loss[row["level"]]
     for measured in data["ledger"]:
         fwd = [[sites[5], sites[0], -1]]
         back = [[sites[1], sites[2], 1]]
@@ -149,6 +155,7 @@ def sign_and_work(row, data):
         }
     assert data["ledger"][1]["loss"] == data["ledger"][0]["loss"] + 1
     answers = {}
+    assert set(data["reports"]) == set(row["arms"])
     for arm, pair in data["reports"].items():
         assert len(pair) == 2
         for seq in pair:
@@ -160,16 +167,35 @@ def sign_and_work(row, data):
                 credit = 2*i + d
                 assert seq[credit - 1] == value + d
                 assert relay(row, arm, i, credit) == value + d
-    return answers
+    assert answers == {
+        "blank": (2, 2), "forward": (5, 5), "backward": (4, 4),
+        "both": (4, 4), "load+": (5, 2), "hand+": (2, 3),
+        "load-": (4, 4), "hand-": (5, 5),
+    }
 
 
-def verify(rows, reports, trials):
+def encounter(row, measured):
+    expected = {
+        "blank": (0, 6, 12), "forward": (3, 9, 15),
+        "backward": (2, 8, 14), "both": (3, 8, 14),
+        "load+": (3, 9, 15), "hand+": (0, 7, 14),
+        "load-": (2, 8, 14), "hand-": (2, 7, 13),
+    }
+    assert set(measured) == set(expected)
+    for arm, seq in measured.items():
+        assert len(seq) == 32 and seq == sorted(seq)
+        assert tuple(seq[i-1] for i in (4, 10, 16)) == expected[arm]
+        if arm in PRIMARY or arm == "both":
+            assert relay(row, arm, 1, 4) == seq[3]
+
+
+def verify(rows, reports, trials, joint):
     assert [(r["level"], r["phase"], r["reverse"]) for r in rows] == [
         (level, phase, rev) for level in LEVELS for phase in range(3)
         for rev in (False, True)
     ]
     limits, count = {}, 0
-    for row, pair, trial in zip(rows, reports, trials, strict=True):
+    for row, pair, trial, together in zip(rows, reports, trials, joint, strict=True):
         assert set(pair) == set(row["arms"]) == {
             *PRIMARY, "both", "load+", "load-", "hand+", "hand-"
         }
@@ -178,10 +204,11 @@ def verify(rows, reports, trials):
             assert limits.setdefault(key, k) == k
         count += compare(row, pair)
         sign_and_work(row, trial)
+        encounter(row, together)
     return limits, count
 
 
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions.")
-    print(verify(load("books"), load("reports"), load("sign")))
+    print(verify(load("books"), load("reports"), load("sign"), load("joint")))

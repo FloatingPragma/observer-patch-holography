@@ -83,6 +83,6 @@ if __name__ == "__main__":
     rows = [survey(lvl, mixed) for lvl in (3, 4, 202) for mixed in (False, True)]
     file = HERE / "survey.json"
     if sys.argv[1:] == ["--write"]:
-        file.write_text(json.dumps(rows, indent=2) + "\n", encoding="utf-8")
+        file.write_text("[\n" + ",\n".join(map(json.dumps, rows)) + "\n]\n", encoding="utf-8")
     else:
         assert rows == json.loads(file.read_text(encoding="utf-8"))
