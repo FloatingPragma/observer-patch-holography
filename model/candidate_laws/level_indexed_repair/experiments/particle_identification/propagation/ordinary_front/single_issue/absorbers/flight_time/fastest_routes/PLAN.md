@@ -1,0 +1,5 @@
+# Can two distinct records lie inside the fastest arrival?
+
+Use the first source issue 158→155 from the flight clock. Give 155 one spare unit. Its next doors go to 138 and 148. They feed 229 and 243 respectively, and both pairs feed 252. Let 252 deliver one common report to the vacant 255. Test whether one source bit reaches 255 at its earliest allowed depth while the report from each of two distinct branch observers contributes to that same receipt. Reverse the incoming priority at 252. Gate either or both branches at 229 and 243. Withdraw the source grant, erase its bit, erase either branch mark, and run each arm by itself without the reserve.
+
+Check the physical lower bounds independently of all grant choices. Can either branch receipt at 138 or 148 have influenced the other's reception of the source? If both are causally between the one issue and one receipt, compare the resulting order to the interval between null-separated events in Minkowski spacetime. Name what must hold for the contact order to represent spacetime causal order. The native visit index bounds the spread of a fresh bit. It has no conversion to observer seconds.

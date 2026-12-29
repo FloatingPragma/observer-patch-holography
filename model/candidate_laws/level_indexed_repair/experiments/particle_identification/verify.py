@@ -8,6 +8,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "propagation/ordinary_front/single_issue/absorbers/flight_time/fastest_routes/read.py",
     "propagation/ordinary_front/single_issue/absorbers/flight_time/read.py",
     "propagation/ordinary_front/single_issue/absorbers/flight_time/levels.py",
     "propagation/ordinary_front/single_issue/absorbers/recombine/read.py",
@@ -260,6 +261,7 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "propagation/ordinary_front/single_issue/absorbers/flight_time/fastest_routes/acquire.py",
     "propagation/ordinary_front/single_issue/absorbers/flight_time/acquire.py",
     "propagation/ordinary_front/single_issue/absorbers/recombine/faces.py",
     "families/return_survival/acquire.py",
