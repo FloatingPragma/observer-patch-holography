@@ -44,6 +44,7 @@ def test_opposite_lane_reach():
 def test_joint_signed_transfer():
     assert isolated("composite/verify.py") == ["12 paired transfers and their controls verified"]
     assert isolated("composite/sources.py") == ["660 [((3, 15), 6), ((16, 15), 6)]"]
+    assert isolated("composite/continuation.py") == ["12 checks of the fourfold relation"]
 
 
 def test_two_task_bound():

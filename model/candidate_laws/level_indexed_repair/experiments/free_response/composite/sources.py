@@ -90,6 +90,37 @@ def smallest(samples, x, w, simplify):
     return set()
 
 
+def after_capture(slate, group):
+    """Whole clearance books in balls about the two outgoing catches."""
+    w, u, v, z, x, a, b, c, n, y = group
+    k, = set(contacts(x)) - {u, y}
+    ell, = set(contacts(c)) - {u, b}
+    panel = {k, ell}
+    for radius in range(4):
+        labels = {}
+        pair = None
+        for launch, (books, sign) in slate.items():
+            response = tuple(books.get(i, ()) for i in sorted(panel))
+            if launch == (w, w):
+                pair = response
+            labels.setdefault(response, []).append(sign * Q[x] % 3)
+        if not radius:
+            assert Counter(labels[pair]) == {0: 28, 1: 7, 2: 5}
+        else:
+            assert labels[pair] == [1]
+        conflicts = sorted(tuple(sorted(set(g))) for g in labels.values() if len(set(g)) > 1)
+        assert conflicts == [
+            [(0, 1, 2)] * 2,
+            [(0, 1)] + [(0, 2)] * 4,
+            [(0, 2)],
+            [],
+        ][radius]
+        if radius == 1:
+            for left, right in (((w, u), (u, v)), ((w, x), (v, x))):
+                assert all(slate[left][0].get(i) == slate[right][0].get(i) for i in panel)
+        panel |= {j for i in panel for j in contacts(i) if working(j)}
+
+
 def verify():
     data = book(HERE / "sources.json.gz")
     original = book(HERE / "books.json.gz")
@@ -140,6 +171,7 @@ def verify():
             assert all(one[0].get(i) == two[0].get(i) for i in neighbourhood - {w})
             assert smallest(slate.values(), x, w, tuple) == {frozenset({u, z})}
             assert smallest(slate.values(), x, w, totals) == {frozenset({u, v, z})}
+            after_capture(slate, group)
     print(count, sorted(controls.items()))
 
 

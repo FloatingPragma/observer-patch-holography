@@ -60,6 +60,12 @@ matched tickets and separately from prices against the cold opening.
   zero price on this meter. X and Y keep their changes through clearance.
   The sign therefore fails a test of continued transport with the pair.
 
+[Changing the meter](CONTINUATION.md) puts a sharper limit on this
+test. The two final catchers have identical records for 40 of the 55
+launches, including all three signs. Even allowing both lanes to carry
+ternary prices, a reading that follows the pair to both exits can only
+count the units at a common price on these paths.
+
 ## 2b · Who can tell what was launched?
 
 Turning W to Z and funding U and V reproduces the joint launch's
