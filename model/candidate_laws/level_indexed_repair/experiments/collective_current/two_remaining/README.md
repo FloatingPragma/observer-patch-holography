@@ -12,6 +12,11 @@ inserted delays or source tags for the two streams. A collective
 reading of the books supplies a cut for comparison. No inhabitant is
 assumed to know the simultaneous contents of distant books.
 
+* [Six readers](CADENCE.md) locate 3,281 deliveries with one
+  contact hidden. Four payments exclude a fixed positive clock
+  increment per payer. [Changing one branch](CROSSING.md)
+  changes a later reply to an outside reader even when the
+  first response matches the control.
 * [Two branches](JOINT.md) predict the ticket numbers that meet
   in a withheld book, including eight fresh cases on physical
   Level 202 windows. A wider signed detector can count earlier

@@ -25,7 +25,7 @@ class Intake(NamedTuple):
 class Book:
     """Index numbered directed contacts. Intake indices start at zero."""
 
-    def __init__(self, site):
+    def __init__(self, site, *, after_intake=None):
         near, priority, words = site
         self.near = tuple(near)
         self.intakes = []
@@ -59,6 +59,8 @@ class Book:
                 self.intakes.append(Intake(tuple(tickets), reserve, door, credit))
                 self.dispatch.append([])
                 reserve += len(slots)
+                if after_intake is not None and credit == after_intake[0]:
+                    reserve += after_intake[1]
 
 
 def openings(fresh=False):
