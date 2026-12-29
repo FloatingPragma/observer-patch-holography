@@ -1,0 +1,15 @@
+# Put an independent pair of marks around the first forwarding wait
+
+On the already measured signed returns at 33358336 and 32674305, select each original source-to-middle ticket and the immediately following middle-to-tip ticket. Repeat on the matched diversion where only the tip's initial door changes. We ask whether a different clock can bracket the time between the middle station receiving the first ticket and issuing the second.
+
+Use its neighbouring exterior catcher as the clock payer. Each marker round gives that payer one receipt from its exterior neighbour followed by one full three-door turn. Its last payment goes to the middle station. On matched copies put four of these receipts in order: mark 1, source arrival, marks 2 and 3, middle issue, mark 4. Compare all marks after the issue, no marks, source omitted with marks, and neither source nor marks. Independently price how many further tasks the middle station can pay immediately after its attempted issue. Match both science tickets in the two original and two instrumented paths, including their ordinal and payload, and report separately all changes to local dates or funding. Apply the funded clock to the original return only when its transfer of calibration is established.
+
+Check the dated causal paths and any proposed physical bound for a fixed propagation delay, a bounded variation in that delay, and an uncalibrated emitter. Try two order-preserving schedules that keep the marks identical and move the receipt or onward issue between them. No elapsed seconds, stationary geometry or momentum are established by the local credit counters.
+
+## Follow-up after the source-off control
+
+To keep the markers from funding the passage, start with an empty middle station and aim the exterior payer at it. Let its first mark restore the missing resident. After clearance, release one source increment or omit it. Use the ordinary scheduler until the third science ticket, with no pilot grants during this segment. Read the old twelve-station task prices on copies after the opening mark, after release and at every science ticket. Then have the same pilot pay a closing mark. Check whether the first three ticket identities and signed differences survive and whether the source-off copy stays quiet. Give the bracket in terms of the emission separation and same-link delay variation.
+
+## Two receipt-triggered round trips on the same station
+
+Can the original middle send the payer an early acknowledgment of its first mark and still make its original first outward issue? Check its actual ready door and first ordinal. For a delayed alternative, hold all acknowledgment work until the three science tickets have finished (or the source-off bank clears). In each case trigger the response only on the actual marked receipt in the middle book. Cross the source and pilot switches, using equal priced stocks and ready doors at release. Close each round when the pilot receives the middle's actual payment. Audit every science price panel against the outer run.

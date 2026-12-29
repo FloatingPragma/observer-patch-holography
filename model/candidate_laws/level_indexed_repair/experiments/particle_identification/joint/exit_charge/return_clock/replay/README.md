@@ -1,0 +1,14 @@
+# Can two opposite launch signs be distinguished at the receiver?
+
+On a bounded Level 202 ring, station 33358336 receives a payment on credit 1, forwards it, then receives the return on credit 2. Changing the sign at the source leaves those readings and the station’s signed job prices identical. The four-frame replay follows the checks needed to interpret those records as measurements.
+
+| Comparison | Observer reading |
+| --- | --- |
+| [Change the launch sign](../sign_preparation/README.md) | Both sources deliver +⅓ of signed work at 33358336. Both deliver −⅓ at the middle station of the reflected guide. |
+| [Calibrate on a continuing ring](../continuing_calibration/README.md) | Retaining the doors from earlier payments predicts all 24 held first catchers before launch. Resetting the doors predicts eight. Given the inward tickets and door changes, all 24 weighted outward counts are recovered. |
+| [Bracket the first forwarding wait](../delay_bracket/README.md) | The middle sees the first science receipt and onward issue on one credit. The neighbouring pilot encloses both events between its opening mark on credit 1 and the acknowledgment on credit 2. A physical upper bound needs a calibrated pilot interval and a common stationary rate. |
+| [Reverse a current after launch](../field_reversal/README.md) | Changing the current at the turnaround changes both signed preparations’ returns equally. With a fixed guide, changing a remote current leaves both returns unchanged even though the monitored face readings match the local drive. |
+
+These comparisons address charge, its sign and force (OW-01/12/20), and the timing premises for recoil and range (OW-02/26). Electric coupling, an inertial mass and a gravitational range change remain open on these releases. The continuing calibration is a separate run on the six-station apparatus.
+
+Run `python3 -IBS cards.py` here to check all four comparisons against the archived records and compare the replay byte for byte. Add `--write` to rebuild the [player data](replay.json). Each evidence page links the acquisition, records and independent reader for its run.

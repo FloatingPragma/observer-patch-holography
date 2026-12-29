@@ -26,3 +26,5 @@ In each return, the middle station first receives from the source, pays the turn
 This establishes free signed-work transport through a locally dated return on the chosen guide and detector. Electric charge, the response to an independently applied field, momentum transfer, and inertial mass require further comparisons on the same excitation.
 
 From this directory, run `python3 -IBS read.py` for the standard-library check or `python3 -IB acquire.py` with the native law dependencies to reproduce the acquisitions. [Protocol](PLAN.md) · [Science tickets and twelve-station price panels](books.json.gz)
+
+The [continuing ring](continuing_calibration/README.md) measures the six entry gains on one bank. The [common receiver](sign_preparation/README.md) locates the signed remainder of an opposite launch. [Reversed currents](field_reversal/README.md) and [independent pilot marks](delay_bracket/README.md) test which features of that passage its observers can attribute to the release.

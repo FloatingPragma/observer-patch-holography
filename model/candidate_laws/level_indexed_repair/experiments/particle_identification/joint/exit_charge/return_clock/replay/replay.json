@@ -1,0 +1,95 @@
+{
+  "id": "signed-release",
+  "title": "Can two opposite launch signs be distinguished at the receiver?",
+  "rows": [
+    "OW-01",
+    "OW-02",
+    "OW-12",
+    "OW-20",
+    "OW-26"
+  ],
+  "preparation": "Fund one of two sources on a six-station ring. Compare the dated payments and the cost of the same test jobs on copies of each release.",
+  "scope": "The signs are measured in units of the prepared task meter. The clock bracket and current reversal test premises for an electric response, a recoil measurement and a range measurement.",
+  "frames": [
+    {
+      "label": "Change the launch sign",
+      "evidence": "../sign_preparation/README.md",
+      "substrate": "Fund the near positive source or the distant negative source with the same guide and initially empty catchers. Repeat on the reflected guide.",
+      "observer": "33358336 records the same two receipts and two payments in both trials. The distant launch leaves −⅔ at its earlier payer.",
+      "clock": "The middle observer receives the first payment on credit 1 and the return on credit 2.",
+      "reading": "The two launch signs give the same signed reading when they reach the same station.",
+      "values": [
+        {
+          "label": "At 33358336, near / distant",
+          "value": "+⅓ / +⅓"
+        },
+        {
+          "label": "At 32674305, near / distant",
+          "value": "−⅓ / −⅓"
+        }
+      ]
+    },
+    {
+      "label": "Predict the crossings on a continuing run",
+      "evidence": "../continuing_calibration/README.md",
+      "substrate": "Keep the ring running. Fit the six entry gains and ready-door offsets on 48 grants. Allow payments back from the catchers.",
+      "observer": "Before each launch, use the known source and doors inferred from earlier payments to predict its first catcher. Add the observed inward tickets and door changes to predict the weighted outward count.",
+      "clock": "Match each outward or returning issue to the receiving station’s entry before the next grant.",
+      "reading": "The first catcher is predictable before the launch. Each later weighted outward total is recovered, while the change in the catchers’ signed job prices agrees on none of the held grants.",
+      "values": [
+        {
+          "label": "First catcher, retained / reset doors",
+          "value": "24 of 24 / 8 of 24"
+        },
+        {
+          "label": "Held outward totals, given inward records",
+          "value": "24 of 24"
+        }
+      ]
+    },
+    {
+      "label": "Put clock marks around the forwarding event",
+      "evidence": "../delay_bracket/README.md",
+      "substrate": "A neighbouring pilot pays two marks. After the first three science tickets, the middle sends a paid acknowledgment. Compare both routes and the source-off controls.",
+      "observer": "The three science tickets and their signed prices match without the pilot. Even with the source off, both acknowledgments arrive.",
+      "clock": "At the middle, read opening mark, science receipt, science issue and closing mark. The pilot dates its own mark and acknowledgment separately.",
+      "reading": "The science receipt and issue lie inside the first pilot round trip. With a common stationary clock rate, its duration bounds the forwarding wait from above. The physical duration of that round trip remains uncalibrated.",
+      "values": [
+        {
+          "label": "Return, four local readings",
+          "value": "1 → 2 → 2 → 4"
+        },
+        {
+          "label": "Diversion, four local readings",
+          "value": "1 → 2 → 2 → 3"
+        },
+        {
+          "label": "Pilot credits, mark → acknowledgment",
+          "value": "1 → 2 and 3 → 4"
+        }
+      ]
+    },
+    {
+      "label": "Reverse a paid current after launch",
+      "evidence": "../field_reversal/README.md",
+      "substrate": "Use the launcher’s next payment to enable two choice gates. Reverse the paid contact at the turnaround. Compare a remote drive with the same two measured face readings.",
+      "observer": "Each middle observer counts returns with each orientation. With the source marker withheld, neither gate acts. A marker by itself gives no science return.",
+      "clock": "The paid relay tickets order the launcher’s issue, the gate’s receipt and the later turnaround payment.",
+      "reading": "At fixed guidance the local reversal changes both signs’ returns equally. Correlating the guide with the remote drive can imitate opposite deflections. An independent electric response remains open.",
+      "values": [
+        {
+          "label": "Tip reversal, return changes for the two signs",
+          "value": "+1, +1"
+        },
+        {
+          "label": "Remote reversal, same guide",
+          "value": "0, 0"
+        },
+        {
+          "label": "Remote reversal, correlated guides",
+          "value": "+1, -1"
+        }
+      ]
+    }
+  ]
+}
