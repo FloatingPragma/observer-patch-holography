@@ -70,6 +70,8 @@ On [two successive circuits](charge/circulation/README.md), one extra unit gives
 
 ## Photon
 
+Moving one exterior catcher predicts the entire six-source static response, including a change of 1/1020 at the opposite station. After accounting for measured returns the scalar static equation has zero excess bulk term. All 7,121 paths match on complete Level 1. A memoryless walker has the same average response and distinguishable local histories. [Boundary experiment and propagation control](photon/static_response/README.md)
+
 After 1940 emits a unit, three settings at 2011 steer it to three different counters. Their joint records identify the setting with certainty on the selected arm. A phase applied once on one of two paths permits at most ⅔ under a common input and measurement. [Gate and compensated control](photon/in_flight_phase/README.md)
 
 [Two neighbouring payers can recover the incident direction](photon/gateways/continuation/README.md) from their clocks even if X absorbs the launch and the later probe causes the arrival. The receiver's own clock distinguishes the late payment. On either fixed arm its ordinary records cannot distinguish the three unmarked inputs.
@@ -93,6 +95,8 @@ An independent work standard now reads the same emission. After an accepted angu
 **A direct comparison with four other sources.** Observer 160 receives exactly the same ticket at the same reference interval from the optical source and four independently tested donors. Witness 162 records the same completed task. A return distinguishes the earlier routes at observer 320. A common timing and work response therefore leaves the identity of the incoming excitation open. [Five launches on one apparatus](photon/crossover/README.md)
 
 ## Electron
+
+Two equally signed work surpluses exchange starting stations on either signed arm. The central payer book distinguishes exchange from direct return even when every peripheral book agrees. Measuring an exchange phase still requires a coherent comparison that includes this record. [Same-sign exchange and collision controls](matter/exchange/signed_y/README.md)
 
 Three successive receivers on a bounded Level 202 flow detect a one-unit shortage. On prepared complete Level 202, two traps each hold one arrival for equal and distinguishable source marks alike. Another occupied junction can pay the same door twice. A separate two-axis test distinguishes lane parity from a spinor turn. Electron identification requires linking a transported electric response, spin-½, fermionic exchange and rest energy to the same preparation. [Matter and spin controls](matter/README.md) · [Passive deflection and energy readout](energy/README.md)
 

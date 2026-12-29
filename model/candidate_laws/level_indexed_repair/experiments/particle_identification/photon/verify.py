@@ -8,6 +8,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    ("static_response/read.py",),
     ("loss/work/read.py",),
     ("opaque_arm/read.py",),
     ("in_flight_phase/read.py",),
@@ -63,6 +64,8 @@ READERS = (
     ("angular_aperture/work/read.py",),
 )
 ACQUISITIONS = (
+    ("static_response/acquire.py",),
+    ("static_response/small.py",),
     ("loss/work/acquire.py",),
     ("opaque_arm/acquire.py",),
     ("in_flight_phase/acquire.py",),
