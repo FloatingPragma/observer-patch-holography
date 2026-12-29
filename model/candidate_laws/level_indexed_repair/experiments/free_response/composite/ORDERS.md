@@ -53,7 +53,7 @@ the second arrives. Every other used exterior relay receives just once.
 The [fresh relay reduction](FORWARD.md) therefore applies. All lists
 yielding a given one of the 39 reports have the same sign.
 
-Keep these arms, require a first exit at K at some point, allow every
+Keep these arms, require at least one exit through K, allow every
 interior order above and mark at most five individual residents with
 distinct inks. Among the original opening and all 20 ways to change
 one interior first door, 11 settings can miss K and ten admit a tie
