@@ -11,7 +11,7 @@ OLD = runpy.run_path(str(LAB / "forecast.py"))
 load = OLD["load"]
 
 
-def advance(doors, hand, source, outside, ring, rim, roster, collectors):
+def advance(doors, hand, source, outside, ring, roster, collectors):
     """Match one extra unit. No inside record or final hand enters the filter."""
     cursor = {u: 0 for u in outside}
     ready = list(hand)
@@ -77,12 +77,13 @@ def readout(data, collectors):
     ]
 
     def match(j, hand, source):
-        return advance(doors, hand, source, outside[j], ring, rim, roster, collectors)
+        return advance(doors, hand, source, outside[j], ring, roster, collectors)
 
     hands = set(product(range(3), repeat=6))
     sizes, forecast, complete = [], [], []
     for j, s in enumerate(data["sources"]):
-        if len(hands) == 1:
+        if j >= 7:
+            assert len(hands) == 1
             forecast.append((j, first(doors, next(iter(hands)), s, ring)))
         readings = [m for h in hands if (m := match(j, h, s)) is not None]
         assert readings

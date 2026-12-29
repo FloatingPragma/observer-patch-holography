@@ -5,7 +5,6 @@ import gzip
 import json
 from pathlib import Path
 import runpy
-import sys
 
 import numpy as np
 

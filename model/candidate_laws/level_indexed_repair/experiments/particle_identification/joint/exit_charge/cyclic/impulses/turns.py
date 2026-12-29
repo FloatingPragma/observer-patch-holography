@@ -1,7 +1,6 @@
 """Calorimetry tests at the same funding, with and without exterior returns debited."""
 
 from collections import Counter
-from itertools import product
 from pathlib import Path
 import runpy
 

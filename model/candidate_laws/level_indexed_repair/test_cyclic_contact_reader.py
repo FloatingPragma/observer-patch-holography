@@ -1,0 +1,38 @@
+"""On the paid books check the hidden-source and clock premises separately."""
+
+from pathlib import Path
+import runpy
+
+ROOT = (Path(__file__).parent / "experiments/particle_identification/joint"
+        / "exit_charge/cyclic/impulses")
+
+
+def test_continuing_contact_reader_and_failed_clock_transfer():
+    cycle = runpy.run_path(str(ROOT / "verify.py"))["verify"]()
+    assert cycle
+
+
+def test_reversible_detector_and_prediction_digest():
+    forecast = runpy.run_path(str(ROOT / "challenge.py"))
+    table = forecast["F"]["Response"]()
+    assert forecast["F"]["T"]["orbit"](table.shifts, table.signature) == [
+        0, 3124, 2656, 3124, 3208, 3124, 2656, 3124, 0
+    ]
+    total = forecast["check"](table)
+    assert total["measurements"] == 3840 and total["launch feedback"] == 887
+    assert (total["ties", 0], total["ties", 1]) == (127, 114)
+
+
+def test_energy_counterexamples_and_interior_clock_counts():
+    inverse = runpy.run_path(str(ROOT / "inverse.py"))
+    table = inverse["F"]["Response"]()
+    load = inverse["F"]["OLD"]["load"]
+    meter = inverse["RESOLVE"]["Meter"](table)
+    expected = {"books": (7680, 143878), "second": (3840, 58393), "turns": (7040, 129718)}
+    for name, pair in expected.items():
+        data = load(ROOT / f"{name}.json.gz")
+        totals = inverse["check"](table, meter, data, name)
+        assert (totals["trials"], totals["credits"]) == pair
+    counts = runpy.run_path(str(ROOT / "turns.py"))["check"](table, load(ROOT / "turns.json.gz"))
+    assert [counts["probe", k] for k in ("short", "half", "three")] == [81, 150, 0]
+    assert counts["with preparation", "short"] == 0

@@ -85,10 +85,13 @@ if __name__ == "__main__":
     for j, (a, b) in enumerate(zip(replay["frames"], data["small"]["frames"], strict=True)):
         changed = {u for u in a.keys() | b.keys() if a.get(u) != b.get(u)}
         assert changed == ({2, 13, 14} if j in (59, 60) else set())
-    raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
-    archive = HERE / "serial.json.gz"
-    if sys.argv[1:] and not archive.exists():
-        with archive.open("xb") as target:
-            target.write(gzip.compress(raw, mtime=0))
-    assert gzip.decompress(archive.read_bytes()) == raw
+    extended = small(BIG["SOURCES"] + [1, 4, 0, 3, 5, 2] * 12)
+    assert extended["frames"][:72] == data["small"]["frames"]
+    for name, result in (("serial", data), ("long", extended)):
+        raw = json.dumps(result, sort_keys=True, separators=(",", ":")).encode()
+        archive = HERE / f"{name}.json.gz"
+        if sys.argv[1:] and not archive.exists():
+            with archive.open("xb") as target:
+                target.write(gzip.compress(raw, mtime=0))
+        assert gzip.decompress(archive.read_bytes()) == raw
     print("Both orders, on collars 10 and 14, and the complete Level 1 series agree.")

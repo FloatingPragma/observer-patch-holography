@@ -79,13 +79,11 @@ def check(table):
                 totals["ties", p] += int(len(choices) > 1)
         observed.append((turn, actual))
     assert digest(observed) == target
+    print("Verified forecast", target)
     return totals
 
 
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions.")
-    table = F["Response"]()
-    print(digest(predictions(table)))
-    if (HERE / "second.json.gz").exists():
-        print(check(table))
+    print(check(F["Response"]()))

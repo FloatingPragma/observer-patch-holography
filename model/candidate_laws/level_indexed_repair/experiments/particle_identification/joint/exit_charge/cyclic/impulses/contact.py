@@ -6,7 +6,6 @@ import runpy
 
 HERE = Path(__file__).resolve().parent
 C = runpy.run_path(str(HERE / "continuing.py"))
-ZERO = (0,) * 6
 
 
 def observations(frame, ring, rim, roster):

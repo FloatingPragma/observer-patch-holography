@@ -30,8 +30,7 @@ def instrument():
         for h in rooted
     }
     assert len(set(signature.values())) == 320
-    # Moving one grant from a door to its three neighbours after a
-    # full turn of three paid issues gives exactly this relation.
+    # A full turn pays each neighbour once and sends one grant to the rim.
     for i, d in enumerate(increments):
         assert scale(3, d) == add(increments[i - 1], increments[(i + 1) % 6])
     return books, increments, signature, coordinates

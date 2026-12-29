@@ -4,6 +4,13 @@
 
 The complete 80-home Level 1 sphere reproduces every single-launch payment of this local chamber. Three Level 202 catchers, with separate closing payments, distinguish all 320 responses. A calibrated order-four change of the chamber tests whether a fixed catcher shows the predicted fourth fringe reading. [Matched levels](levels/README.md) · [Three-catcher experiment](serial/README.md) · [Four-step test](quarter/README.md)
 
+On a continuing ring, two boundary contacts and the outside receipts
+distinguish which half received a single grant. Three alternating contacts
+and six clock phases recover the source and local tick counts. An extended
+Level 1 run excludes the short time conversion that fit the first 72
+flights. [Contact and clock test](impulses/README.md) ·
+[Equal-cost reversible inputs](impulses/BATCHES.md)
+
 ## The external measurement
 
 Keep one resident at each of the six ring stations and six initially empty exterior catchers. Number the ring in its published cyclic order, starting at 32670721. Catcher 0 is 32670726. Use the same hidden preparation on matched copies. On one copy, give station 0 a single grant twice, allowing the first flight to clear before the second. Each catcher counts actual receipts from its ring neighbour on its own clock. Repeat on fresh copies at stations 1 through 5. For each source, the no-probe, one-probe and two-probe counts identify the first and second extra exits. The decoder needs twelve positive exits and their enrolled probe settings. The source's own history and the ready doors are withheld. Duplicating the opening and controlling the funding windows are part of the apparatus. [Independent reader](read.py)
