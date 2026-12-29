@@ -4,6 +4,8 @@
 
 A local grant at X also reads 3. Three D grants give 3 as well. Whether the common reading measures electric charge on every independently isolatable product is open. [Replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=catch-halves) · [Order of predictions and tests](PLAN.md) · [Finite proof](Common.lean)
 
+**Changing the first door.** On the optical team’s 32 deliveries the fixed procedure detects four. A [matched vacant reference](DOORS.md) recovers all 32 and rejects all four dark or diverted controls.
+
 ## 2a · The same flight with and without the catch
 
 Use the [optical team's release at 1940](../../../../../../experiments/particle_identification/photon/charged_target/converted_pair/CATCH.md), through B to T, back to B and on to D. Give D its next payment toward X. In the stopped control D begins vacant and keeps what it receives. Select D’s unused door to match its next door after paying X on the original. The paid path through B→D is identical. At settlement the task prices and doors of the three workers and both clock neighbours differ only in X’s holding. X's original receipt and D's issue remain in the flight history. Use fresh inquiries on copies.

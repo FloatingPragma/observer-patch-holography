@@ -263,6 +263,7 @@ if __name__ == "__main__":
         raise SystemExit("Enable assertions")
     calibrate(*assay(load(HERE / "books.json.gz")))
     run_path(str(HERE / "bridge.py"))["verify"]()
+    run_path(str(HERE / "doors.py"))["verify"]()
     replay = json.loads((HERE / "replay.json").read_text())
     assert replay["id"] == "catch-halves" and replay["rows"] == ["OW-01", "OW-12"]
     assert [[v["value"] for v in frame["values"]] for frame in replay["frames"]] == [
@@ -271,5 +272,6 @@ if __name__ == "__main__":
         ["0", "0", "1", "3"],
         ["3/8", "1/8", "0", "1/16"],
         ["0", "3", "3", "1"],
+        ["4/32", "32/32", "4/4", "27"],
     ]
     print("200 assays, 8 and 21 dated positions, all recurring starts verified.")

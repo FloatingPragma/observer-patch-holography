@@ -129,6 +129,32 @@
           "value": "1"
         }
       ]
+    },
+    {
+      "label": "Turn X toward R",
+      "evidence": "DOORS.md",
+      "substrate": "Repeat the two-clock test on 32 recorded deliveries and four dark or diverted trials. On 28 deliveries X now pays R first.",
+      "observer": "L and T hear the old vacancy pattern whenever the first payment goes to R. A reference with the same three ready doors restores the distinction.",
+      "clock": "Start both copies with one grant at X and one at D. Compare five answers with B working or seven with B held.",
+      "reading": "Subtracting the matched vacant reading gives 3 for every catch and 0 for all four controls. Swapping two references can make a vacancy read 3.",
+      "values": [
+        {
+          "label": "Catches with fixed reference",
+          "value": "4/32"
+        },
+        {
+          "label": "Catches with matched reference",
+          "value": "32/32"
+        },
+        {
+          "label": "Correct negatives",
+          "value": "4/4"
+        },
+        {
+          "label": "Door settings checked",
+          "value": "27"
+        }
+      ]
     }
   ]
 }
