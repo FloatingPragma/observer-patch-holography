@@ -162,6 +162,18 @@ def verify(rows):
             assert row["final"] == final_prices(end)
             assert row["startCredits"] == {str(u): credits[u] for u in PILOT}
             reconstruct(words, trials)
+    # Read direction per incident receipt before pooling. Each of two triples
+    # contains one whole return. All three pointings are enrolled separately.
+    for sense, source, direction in product((-1, 1), ("optical", "short"), range(3)):
+        words = rows[f"{sense}/{source}/{direction}"]["words"]
+        xbook = bytes.fromhex(words[str(X)])
+        incoming = 3 + inbound(X).index(R)
+        assert len(xbook) == 14 and xbook[::2] == bytes([incoming]) * 7
+        returns = [int(peers(X)[door] == R) for door in xbook[1::2]]
+        assert sum(returns[:3]) == sum(returns[3:6]) == 1
+        assert returns[:3] == returns[3:6]
+        rbook = bytes.fromhex(words[str(R)])
+        assert rbook.count(3 + inbound(R).index(X)) == sum(returns)
     assert rows.keys() == expected
     indistinguishable(rows)
 

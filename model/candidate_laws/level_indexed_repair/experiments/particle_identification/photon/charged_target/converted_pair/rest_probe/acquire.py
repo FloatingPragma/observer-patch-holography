@@ -201,6 +201,8 @@ def matched(width, sense, real, ids):
             )
         )
         assert equivalent == ((name, u) in (("blank", X), ("flight", R)))
+        if equivalent:
+            assert target.progress[0] % 2 == b.progress[0] % 2
     # A cleared single incoming grant has one possible ordinary paid path,
     # regardless of which of the two lanes gets the first opportunity.
     return rows

@@ -19,6 +19,10 @@ Use the short and dark controls for calibration. L and D withhold the actual sou
 
 The three vacant alternatives agree through probe three. All six pairs differ at four. In the actual optical and diverted trials, use the inferred preparation to propagate the ordinary ready doors for thirteen further doses, including empty probes and double inputs. All of P’s held readings and the final task prices at X and R follow. For example, an occupied X facing R gives P five later hits, and an occupied X facing D gives four. Both openings contain the same one-grant deposit. This comparison holds for both source senses and collar widths.
 
+### One third by counting returns
+
+On every occupied run, X's seven science receipts each have a matching issue. For the first three receipts the three payees are L, D and R in cyclic order. The next three reproduce the same sequence. R signs one whole return in each triple. Thus counting only work returned to R and dividing by incident probes gives exactly one third of a grant per incidence over either triple. At the 511 keV calibration that quotient is **511/3 keV**. It happens to equal the energy predicted for one photon under the isolated recoil assumptions. The side receipts and the individual work test distinguish the two readings. Here two probes exited to other observers and the one that returned bought a whole task. A spectrum measured only on the returning events would test the photon prediction.
+
 ### How a real difference can stay hidden
 
 P counts one of R's outgoing doors. Suppose X starts occupied and pointed at L. On the first R probe X pays L and advances to D. A vacant X initially pointed at D instead retains that probe. From then on X and R have identical holdings and next doors. P and D saw the same first question and receive identical later science words for any common series of doses under this aperture. The extra payment went to L, which stays passive. An occupied X pointing to D and a vacant X pointing to R give another ambiguity for P and L. Starting credits can be matched using a diverted launch. R’s refund count alone cannot resolve all six preparations, even with a longer run.
