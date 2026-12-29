@@ -70,6 +70,8 @@ On [two successive circuits](charge/circulation/README.md), one extra unit gives
 
 ## Photon
 
+After a counted flight, a second independent release lands at a different catcher, even when delayed until the first capture. Changing a single guide door reproduces its path. Equal readings of both measured face circulations also admit opposite destinations. [Two releases and three catchers](photon/field_release/flight_probe/README.md)
+
 On its first receipt, 2011 can use the signal from 1940 to pay a task immediately. A nearby substitute buys the same task. Independent changes to two face circulations exclude a nonzero quadratic contribution of those two readings to this work under additive source and background offsets. [In-flight work and field controls](photon/flight_field_energy/README.md)
 
 Moving one exterior catcher predicts the entire six-source static response, including a change of 1/1020 at the opposite station. After accounting for measured returns the scalar static equation has zero excess bulk term. All 7,121 paths match on complete Level 1. A memoryless walker has the same average response and distinguishable local histories. [Boundary experiment and propagation control](photon/static_response/README.md)
@@ -113,6 +115,8 @@ The same launcher with the same +1 conserved reading can pay any of three final 
 When two inputs meet twice, observers recover both source readings after the two tasks from [two completed books or three local clocks](charge/loop/local/CLOCK.md) on all 247 pairs of launch sites. For arrivals together, four ways of matching incoming to outgoing excesses still fit the tickets. Exchanging the two arms at fixed output pairing would change a scalar propagation phase by the difference of the couplings times the loop phase. The actual hand increments give zero around the loop. [Identities at two meetings](charge/loop/README.md)
 
 ## Electron, muon and tau
+
+Reversing the order of two emitters changes the pairings of four fixed deposits. Only one guide station distinguishes the orders from its complete science book. Reading the two equal and two crossed work pairs as momentum-balanced recoils would force three candidate masses with adjacent gaps in ratio 3/2. The terrestrial ratio is about 15.895. The complete Level 1 sphere reproduces the matched local histories. [Records, missing-energy prediction and calibration boundary](joint/exit_charge/return_clock/two_products/order_balance/README.md) · [One fixed emitter with crossed outlets](joint/exit_charge/return_clock/two_products/crossover/README.md) · [Independent bound on guide recoil](families/common_capture/MISSING.md)
 
 One common receiver gets the same +⅓ from three sources. Sending the work back through its guide decodes the source in 80/81 trials, and one donor with preset doors reproduces all later reports. The complete Level 1 books predict the same decoding. In a separate common-payer test the proposed positive-task stopping energies would require a negative reference mass, while unsigned task savings allow any common mass. Independent two-body stopping measurements can determine mass ratios without an external reference mass or a conversion of receipt ticks into seconds. [Source test](families/common_capture/README.md) · [Measured energy assignments](families/common_capture/PARENT_PRICES.md) · [Mass-ratio prediction](families/common_capture/MASSES.md)
 
