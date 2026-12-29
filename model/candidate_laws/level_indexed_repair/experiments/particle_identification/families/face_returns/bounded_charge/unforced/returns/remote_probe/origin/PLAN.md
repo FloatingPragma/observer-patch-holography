@@ -1,0 +1,5 @@
+# Does a remote detector identify the original mobile work at 3048?
+
+On seed 1480 stop at station 3048’s receipts 769 and 771. Cross two controls. Either retain the sole original work unit, or park it at the inactive collector and admit one fresh grant to the same working register. Either leave 3227 occupied, or move its resident to the collector before release. Permit ordinary repair to clear without further science funding. Record every new working-station word with its incoming marks, door and local debit and receipt ordinals. On separate copies before release and after clearance, measure the extra grants needed at 3227 for its next paid job.
+
+The parked-source trials were published previously. Their forecast for the retained source with an open vacancy is one payment into 3227 at the early cut and 990 payments ending at the 6259 collecting door at the late cut. Within each date and vacancy setting the working books must be identical across the two origins. Opening the vacancy and changing the date must remain detectable. Record the certified scope of any instrument reading only those exposures.

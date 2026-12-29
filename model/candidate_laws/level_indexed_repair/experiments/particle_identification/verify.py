@@ -8,6 +8,8 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "photon/loss/work/frequency/colour_batches/blind_tag/centroid/read.py",
+    "families/face_returns/bounded_charge/unforced/returns/remote_probe/origin/read.py",
     "photon/loss/work/frequency/colour_batches/blind_tag/read.py",
     "energy/rest_pair/isotope/spatial/read.py",
     "families/face_returns/bounded_charge/unforced/returns/remote_probe/read.py",
@@ -296,6 +298,8 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "photon/loss/work/frequency/colour_batches/blind_tag/centroid/acquire.py",
+    "families/face_returns/bounded_charge/unforced/returns/remote_probe/origin/acquire.py",
     "photon/loss/work/frequency/colour_batches/blind_tag/acquire.py",
     "energy/rest_pair/isotope/spatial/acquire.py",
     "families/face_returns/bounded_charge/unforced/returns/remote_probe/acquire.py",
