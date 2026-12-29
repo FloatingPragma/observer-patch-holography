@@ -1,0 +1,3 @@
+# Equal deposits at the six exit detectors
+
+Use the return guide and its original six exterior catchers. Compare a dark opening, simultaneous funding of one unit at every catcher, a single positive or negative exterior deposit, and equal-count arms omitting either of those two from the uniform batch. On three separately aimed copies, let every catcher attempt its selected task and fund only after refusal. Check the actual receiver and payer entries. Then ask all six catchers to issue their priced tasks from a single common copy for each aim. Score exactly the original task differences and the unsigned total. All science grants are admitted together before any test operation; use the physical Level 202 geometry and both earlier collar widths.

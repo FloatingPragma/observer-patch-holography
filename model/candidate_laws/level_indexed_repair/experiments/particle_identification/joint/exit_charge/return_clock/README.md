@@ -2,6 +2,8 @@
 
 On the prepared complete Level 202 ring, station **33358336** receives a single released increment of **+⅓** on both its first and second receipts. Station **32674305** records the corresponding **−⅓** on a release from the other side of the same apparatus. At both visits, all of the signed difference and the sole extra holding are at the receiving station. The middle station then pays its exterior catcher, where both readings remain together. No further funding enters either scientific run after release.
 
+The two returns and a measured six-catcher null force equal and opposite gains in the calibrated task instrument. In its eighteen binary tasks each returning magnitude is exactly one third of the corresponding diverted catcher's full-unit response. [Proof and competing meters](METER.md) · [Simultaneous deposits](common/README.md)
+
 | Reading at release | Source | Middle station, credits 1 and 2 | Turnaround payer | Catcher after return | Catcher if diverted |
 |---|---:|---:|---:|---:|---:|
 | +⅓ | 32670721 | 33358336 | 33363969 | 33358343 | 33363974 |
