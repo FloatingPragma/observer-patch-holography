@@ -2,6 +2,8 @@
 
 At B’s third receipt the signal arrives from 30. Four sites' paid distances allow the supplied screen angle of 114.64537° in a round space. Bringing in all twelve buyers on the **same** ordinary 96-grant release rules it out: the greatest intrinsic angle on any round sphere lies between **94.0664° and 94.0668°**. A round fit to all 66 lengths requires at least ten spatial dimensions. This counts dimensions of a model of work prices. The observers’ physical space could have varying curvature or a different range calibration.
 
+Allowing curvature to vary gives an explicit [smooth three-dimensional reconstruction of exactly the same ranges](compatible_bulk/README.md), with a separate test for what a probe released at B would do.
+
 ### What was measured
 
 Observer 20 releases one job on a bounded Level 202 opening. The initial next-job bids are one grant at B and two at C. The experiment uses all eleven buyers from the [original survey](../../../ow26_closure/retained_source/shell_balance/wake/reporter/prepaid/exterior/stationary/circuit/held/radar/release_range/README.md) and the separate station 2. Each buys 24 or 96 grants on a matched copy of the post-admission cut. The control lets the same job finish without the extra purchase. Both ends record each surveyed payment. The [native replay](acquire.py) recovers every earlier column and collects the missing peers. The [reader](records.py) recovers all 66 bilateral work lengths and checks the response to funding 2 again when the signal reaches B and C. The 14- and 18-wide patches reproduce all five preparations. The reversed source and blank give distance tables on which the 20 launch misses both detectors.
