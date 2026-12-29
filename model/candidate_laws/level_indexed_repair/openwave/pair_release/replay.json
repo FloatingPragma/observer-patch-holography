@@ -1,0 +1,78 @@
+{
+  "id": "pair-release-return",
+  "title": "Can two separated deposits trigger a return that either alone misses?",
+  "rows": [
+    "OW-16",
+    "OW-31"
+  ],
+  "preparation": "Use the two donor-paid deposits from the restored source-389 separation. Release them freely on complete Level 2, with the earlier exterior work also present. Compare against either single, the matched background and both serial orders.",
+  "scope": "A timed, threshold-dependent backscatter on the measured apparatus. No binding energy or particle species is inferred.",
+  "frames": [
+    {
+      "label": "Prepay two reference receipts",
+      "substrate": "Leave one deposit at 389 and the other one contact away at 390. Observer 138 can pay its next job at 389. Give 412 one extra grant so its second job also reaches 389.",
+      "observer": "389 opens its comparison when 138 pays and closes it when 412 pays. Between these two signed local receipts it records one payer from 390 only on the joint direct trial.",
+      "clock": "These are three distinct local entries during one receiving visit in the surveyed port order. The comparison detects a coincidence.",
+      "reading": "The adjacent joint release adds a return beyond the isolated inputs.",
+      "values": [
+        {
+          "label": "Background / near only / far only",
+          "value": "0 / 0 / 0"
+        },
+        {
+          "label": "Joint release",
+          "value": "1"
+        },
+        {
+          "label": "Either full serial order",
+          "value": "0"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Move the funding by a single job",
+      "substrate": "On a held trial leave 390’s grant out of the initial release. Admit it either on 390’s actual arrival from 389 or after 390 has issued its first payment.",
+      "observer": "The early addition reproduces the entire original paid-contact trace. The later addition loses the prepaid return while preserving every working and terminal count after clearance.",
+      "clock": "The two admission dates are one local entry apart at 390. The received-and-issued job is the timing control.",
+      "reading": "A return requires the second spendable unit on the relevant opportunity at 390. Its presence at the initial release is unnecessary.",
+      "values": [
+        {
+          "label": "Difference between 390’s admission dates",
+          "value": "1 entry"
+        },
+        {
+          "label": "Prepaid reading, early / late",
+          "value": "1 / 0"
+        },
+        {
+          "label": "Cumulative count differences",
+          "value": "0"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Test the closing door",
+      "substrate": "Repeat on the original setting without the extra 412 grant. After the opening receipt from 138 count 390 returns up to each of two fixed outgoing jobs at 389.",
+      "observer": "When 389 closes at its next job to 390, both admission dates give one return. When it closes at its next job to 412, the late return misses the window.",
+      "clock": "Both named closing jobs occur on all tested arms. The separately prepaid window confirms which actual return passed between its two marks.",
+      "reading": "The choice of closing job determines whether the receipt clock resolves the delayed payment.",
+      "values": [
+        {
+          "label": "390 closing door, early / late",
+          "value": "1 / 1"
+        },
+        {
+          "label": "412 closing door, early / late",
+          "value": "1 / 0"
+        },
+        {
+          "label": "Homes whose paid order changed",
+          "value": "6"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}
