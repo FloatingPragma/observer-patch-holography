@@ -108,6 +108,11 @@ def measurements(rows, names, edges, roster, priority):
         pair for pair, (_, inside) in expected.items() if inside
     )
     ref = reports[DOUBLE]
+    witness = names[32676955]
+    intro = reports[SPLIT][witness][:2]
+    assert set(intro) == {3 + roster[str(witness)][1].index(names[u])
+                          for u in (32676938, 32676948)}
+    assert [pair for pair, log in reports.items() if log.get(witness, b"")[:2] == intro] == [SPLIT]
     tied = {pair for pair, log in reports.items()
             if all(log.get(i) == ref.get(i) for i in near - {d})}
     assert tied == {DOUBLE, (32674360, 32674364), (32674364, 32674367)}
@@ -115,6 +120,11 @@ def measurements(rows, names, edges, roster, priority):
         if d in POSITIVE or 32674367 in pair:
             assert sum(stock.get(names[u], 0) for u in pair) % 3 == sign
         assert reports[pair][d][1] < 3 <= ref[d][1]
+    alternative = reports[32674364, 32674367]
+    assert {u for u in ref.keys() | alternative.keys() if ref.get(u) != alternative.get(u)} == {
+        d, names[32674364], names[32674367], names[32674362]
+    }
+    assert names[32674362] not in ref and alternative[names[32674362]]
     return tuple(expected[pair][1] for pair in (SPLIT, DOUBLE))
 
 

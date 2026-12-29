@@ -64,12 +64,23 @@ the calibrated opening.
 
 Q's first payer alone can give a false match. A receipt from 32676943
 followed immediately in Q's book by its own payment to D identifies
-the split launch. For the double launch, even comparing the **complete
+the split launch. A second witness, 32676955, can independently pick
+it out by hearing 32676938 and 32676948 before its first issue.
+We found these extra comparisons by inspecting the recorded trials.
+
+For the double launch, even comparing the **complete
 books of all nine other registers** within two contacts leaves two
 alternatives. A grant at 32674364 paired with one at either 32674360
 or 32674367 gives exactly those books. Each alternative has total
 sign +1. D pays between the receipts on both alternatives. That one
 distinction is missing from the nine other records.
+
+The second alternative gives an even stronger control. Outside D and
+the two possible donors, the only changed book belongs to 32674362.
+It is empty on the double launch and records activity on the alternative.
+Without a deadline, waiting for that activity to be absent cannot
+positively identify the double launch. This statement concerns the
+unmarked payment journals. An additional inquiry could change it.
 
 | D | Split donors | Double donor |
 | ---: | --- | ---: |
