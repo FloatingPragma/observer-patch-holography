@@ -1,5 +1,7 @@
 # One target reverses along its own route and returns to its launch clock
 
+A [three-probe reflection](balance/README.md) measures the component of the target reversal that the other two measured impulse directions cannot balance.
+
 On a prepared Level 202 flight, observer **2027** paid 2004 to launch one unit. It received that unit back from 2004 after the unit visited **2011** or, on the longer route, **1994**. Every intervening station paid the same target on the way out and back. A separate clock payment left 2027 before the target and returned to 2027 after it. Both journeys ran by ordinary service after the release. This extends the [two-ended collision timing](../incoming/README.md) to a turnaround whose velocity sign is independent of the bearing between different guides. [Bilateral records](books.json.gz)
 
 ### 2a, 2b · What the receiver and guide actually read

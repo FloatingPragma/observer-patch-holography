@@ -1,5 +1,7 @@
 # Three paid settings on each of the six captured products
 
+A [controlled change in when the catcher replies](shutter/README.md) keeps all six pulse orders indistinguishable to the entire exterior even after free clearance. The catcher retains its own receipt order.
+
 **Two exterior observers can tell exactly which of three settings was applied to a captured unit, even after all three settings pay the same directed contacts and restore the catcher's initial job price and next payee.** The readings agree for the jointly produced deposit, its single-parent reference, a single payment over the final link and one grant placed directly at the catcher. This tests a candidate command on the six independently prepared products. [Source preparations and paid controls](../../../../../../openwave/charge/single_parent_preparation/README.md) · [Colour comparison requiring a common phase](../colour_turn/README.md)
 
 ### 2a, 2b · One clocked command and two exterior witnesses

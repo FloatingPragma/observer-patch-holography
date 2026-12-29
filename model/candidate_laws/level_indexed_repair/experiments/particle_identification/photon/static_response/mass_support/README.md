@@ -1,5 +1,7 @@
 # What the static ring measures about a positive mass spectrum
 
+A [remote, twice-weighted source comparison](remote_probe/README.md) rejects a positive massive contribution to the original channel even with a prompt local response. Changing the measured boundary loss gives a positive control with effective squared-mass shift 1/3.
+
 **Two distinct spatial readings suffice.** On the six-station ring the measured scalar gain obeys $xG(x)=1$ at each measured spatial eigenvalue $x$. If one common, nonnegative mass-squared measure describes this channel through $G(x)=\int_0^\infty (x+t)^{-1}\rho(dt)$, the measurements force **all its coupled weight to $t=0$**. The unit amplitude in the observed normalization fixes $\rho=\delta_0$. The result holds separately on the near and far mountings and on both Levels 1 and 202. [Exact extraction and controls](read.py) · [Bilateral static experiment](../README.md)
 
 | Measured loss per exterior branch | Eigenvalues $x$ | Measured gains $G(x)$ |

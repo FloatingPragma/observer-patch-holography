@@ -1,5 +1,7 @@
 # One grant gives the six axial polarization statistics
 
+The [passive two-station experiment](passive/README.md) follows one freely released unit through both settings and measures which polarization distinctions reach the catcher.
+
 **A late two-mark reference and a one-receipt detector reproduce all 36 single-shot preparation–filter probabilities of the three Pauli axes.** On Level 202 flight 22, observer 33360921 counts the distinct source marks on its first incoming ticket from 33360898. Two marks answer yes and three answer no. The same procedure works on flight 152 at witness 33358338, and on both corresponding flights of complete Level 1. The percentages below are exact frequencies for the stated source enrollments. [Paid books](books.json.gz) · [Independent reader](read.py)
 
 | Offered preparation | Z+ | Z− | X+ | X− | Y+ | Y− |

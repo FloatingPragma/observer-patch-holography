@@ -9,6 +9,11 @@ import sys
 HERE = Path(__file__).resolve().parent
 READERS = (
     "photon/polarization/flight_analyser/read.py",
+    "photon/polarization/flight_analyser/complementary/passive/read.py",
+    "photon/polarization/flight_analyser/complementary/passive/source_swap.py",
+    "photon/static_response/mass_support/remote_probe/read.py",
+    "energy/recoil/equal_impulse/round_trip/balance/read.py",
+    "families/chiral_count/flavour/product_command/shutter/read.py",
     "photon/polarization/flight_analyser/complementary/oblique/read.py",
     "photon/polarization/flight_analyser/complementary/read.py",
     "photon/polarization/flight_analyser/complementary/midangle.py",
@@ -363,6 +368,10 @@ READERS = (
 )
 ACQUISITIONS = (
     "photon/polarization/flight_analyser/acquire.py",
+    "photon/polarization/flight_analyser/complementary/passive/acquire.py",
+    "photon/static_response/mass_support/remote_probe/acquire.py",
+    "energy/recoil/equal_impulse/round_trip/balance/acquire.py",
+    "families/chiral_count/flavour/product_command/shutter/acquire.py",
     "photon/polarization/flight_analyser/complementary/oblique/acquire.py",
     "photon/polarization/flight_analyser/complementary/acquire.py",
     "families/chiral_count/flavour/product_command/acquire.py",
@@ -649,6 +658,7 @@ if __name__ == "__main__":
     if native:
         for script in ACQUISITIONS:
             replay(script)
+        replay("photon/polarization/flight_analyser/complementary/passive/source_swap.py", "--acquire")
         replay("matter/signed/catch_return/acquire.py", "--reverse")
         replay("energy/recoil/equal_impulse/support/during/acquire.py", "--load")
         replay("energy/recoil/equal_impulse/coast/acquire.py", "--ready")
