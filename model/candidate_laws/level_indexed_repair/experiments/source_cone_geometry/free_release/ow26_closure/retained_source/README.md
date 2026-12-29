@@ -32,3 +32,5 @@ Run `python3 -IB rest_work.py` to reproduce the late bids and the challenge at t
 The [exterior source survey](shell_balance/README.md) recovers both the total and the three-site work profile without opening the unknown specimen.
 
 Run `python3 -B acquire.py` and `python3 -ISB check.py`. The archive retains both collars, five source histories per collar, five launches and one idle control per history, and all 360 successful local price readings. Some boundary payees encode the same payer in a different incoming slot on the wider collar. Both raw books are retained. Resolving those slots to the registered physical peers gives identical bilateral paths, payloads and prices.
+
+[Two exit directions and an independent work bid](returned_directions/README.md) distinguish a source payment from its effect on the next outgoing port.
