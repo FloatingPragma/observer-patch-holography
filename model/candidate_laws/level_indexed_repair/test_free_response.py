@@ -39,3 +39,14 @@ def test_opposite_lane_reach():
     ).splitlines()
     assert lines[:4] == ["2 320 1 0", "3 1280 2 0", "4 5120 5 240", "5 20480 10 1200"]
     assert lines[4] == f"202 2919456000 of {20 * 4**202}"
+
+
+def test_joint_signed_transfer():
+    assert isolated("composite/verify.py") == ["12 paired transfers and their controls verified"]
+    assert isolated("composite/sources.py") == ["660 [((3, 15), 6), ((16, 15), 6)]"]
+
+
+def test_two_task_bound():
+    limits, controls = isolated("composite/bound.py")
+    assert literal_eval(limits) == [(0, 3), (6, 6), (12, 9), (18, 6), (24, 9), (30, 3)]
+    assert controls == "12 two-register controls"

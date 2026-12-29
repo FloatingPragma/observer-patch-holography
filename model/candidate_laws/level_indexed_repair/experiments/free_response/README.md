@@ -7,6 +7,11 @@ report. An independent pulse reveals some delays. It cannot reveal an
 immediate replacement. These are prepared experiments on **level-indexed
 repair v0.1**. The final law remains open.
 
+[Two payments meet again](composite/README.md) on six Level 202 guides.
+Both tasks reach one receiver. The signed change spans two neighbours
+and stays behind when the work moves on. Two neutral preparations give
+both reporters the same records. A third reporter distinguishes them.
+
 [Two-component test](PAIRS.md) · Launch both registers at one home.
 On the Level 202 fivefold rings the pair changes the amount of traffic,
 but a serial launch does the same and a one-sided change splits the catches.
