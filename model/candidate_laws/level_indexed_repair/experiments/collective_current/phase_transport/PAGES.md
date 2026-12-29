@@ -139,6 +139,33 @@ was already on the counter **before A arrived**.
 From A to the joint reading W counts one or two further
 receipts, 36 cases each in every row.
 
+### An apparent factor of two reverses with receipt order
+
+Looking back at the writer's books explains all the
+one and two counts. Here the priority orders payers by
+register number. Each entry below holds in all 36
+settings with that priority. The two work orders agree.
+
+| Domain | Increasing | Decreasing |
+| --- | ---: | ---: |
+| Complete Level 5 | 2 | 1 |
+| Level 202 windows, radius 15 prepared | 1 | 2 |
+| Level 202 windows, radius 26 prepared | 1 | 2 |
+
+W gets one unmarked receipt and one carrying A in the
+same group. It pays twice carrying A. Its next receipt
+brings A and B together, and another issue closes that
+group. Count from the receipt carrying A. If A came first,
+the unmarked receipt and the joint one both count.
+If A came second, only the joint one counts. Starting
+at the end of the first group gives one further receipt
+and two intervening issues throughout.
+
+Thus the local order of two receipts alone explains
+the apparent change with sphere level. The launch
+detector uses the credit at the **second** group,
+which survives this exchange.
+
 The page distinguishes preparations through prior
 activity. It gives no evidence that the clock rate
 changed. The experiment establishes neither proper time

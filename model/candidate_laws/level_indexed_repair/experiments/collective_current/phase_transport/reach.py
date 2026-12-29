@@ -3,6 +3,7 @@
 from collections import Counter
 import gzip
 from hashlib import sha256
+from itertools import groupby
 import json
 from pathlib import Path
 from runpy import run_path
@@ -34,6 +35,18 @@ def date(word):
     raise ValueError("no local pair")
 
 
+def priority_control(word):
+    """Count from the group containing A, without access to the launch or sphere."""
+    blocks = [(outgoing, [x // 8 for x in block])
+              for outgoing, block in groupby(word, key=lambda x: x % 8 < 3)]
+    i = next(i for i, (outgoing, marks) in enumerate(blocks) if not outgoing and any(marks))
+    opening = blocks[i][1]
+    assert opening in ([1, 0], [0, 1])
+    assert blocks[i + 1:i + 3] == [(True, [1, 1]), (False, [3])]
+    assert blocks[i + 3][0]  # An issue closes the last receipt group.
+    return 2 - opening.index(1)
+
+
 def audit():
     raw = gzip.decompress(run["FILE"].read_bytes())
     assert sha256(raw).hexdigest() == DIGEST
@@ -60,7 +73,7 @@ def audit():
                 words.append(tuple(pages["read"]["decode"](h, offset[h], desc, sides.hex())))
             credit, gap, tail = date(bytes.fromhex(full[3]))
             assert marks[3] == [writer, credit]
-            assert gap in (1, 2)
+            assert gap == priority_control(bytes.fromhex(full[3]))
             assert marks[0] == marks[1] == marks[3]
             if target in (1, 3):
                 witnesses[promise[:-1], work, target] = full[:3], credit, tail
@@ -74,6 +87,7 @@ def audit():
             b = pages["identify"](pages["rings"]["receiver"](words[1], 1), marks[1], writer)
             if work == 0:
                 stats[level, radius, "gap", gap] += 1
+                stats[level, radius, "priority", desc, gap] += 1
                 for name, result in zip(("first", "second"), (a, b), strict=True):
                     outcome = "right" if result == target else "missing" if result is None else "wrong"
                     stats[level, radius, name, outcome] += 1

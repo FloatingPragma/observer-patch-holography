@@ -285,6 +285,10 @@ def test_detector_transfers_to_the_complete_sphere():
         assert stats[key + ("first", "right")] == stats[key + ("second", "right")] == 72
         assert stats[key + ("equal tails",)] == 48
         assert stats[key + ("gap", 1)] == stats[key + ("gap", 2)] == 36
+        # The apparent factor of two reverses with the order of the first receipts.
+        increasing = 2 if key[0] == 5 else 1
+        assert stats[key + ("priority", False, increasing)] == 36
+        assert stats[key + ("priority", True, 3 - increasing)] == 36
     with pytest.raises(ValueError, match="no local pair"):
         test["date"](bytes([11, 8, 3]))
     with pytest.raises(AssertionError):
