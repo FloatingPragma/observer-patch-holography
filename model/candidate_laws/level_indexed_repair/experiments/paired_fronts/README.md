@@ -7,6 +7,13 @@ own interval without assuming a steady clock. Two other preparations
 show why that calibration cannot give positive time to every receipt.
 The final law and a calibration of physical proper time remain open.
 
+The [independent return test](SILENCE.md) finds an interval that
+the compact book misses entirely. A credit delivered to the same
+receiver by its sixth receipt predicts which later block carries a
+distant signal. The [clock comparison at 57 and 34](CALENDARS.md)
+tests whether these counts can serve as steady clocks in a
+different experiment.
+
 ## 2a · Read an interval without fitting a clock rate
 
 Choose four marked stations from the [measured panel](REPORTS.md).
@@ -126,6 +133,9 @@ python3 -IBS separation.py
 python3 -IBS timing.py
 python3 -IBS rate.py
 python3 -IBS coincidence.py
+python3 -IBS silence.py
+python3 -IBS reported.py
+python3 -IBS calendars.py
 ```
 
 With NumPy and a C11 compiler, repeat the settlements and compare
@@ -140,4 +150,6 @@ python3 -IB motion_acquire.py
 python3 -IB timing_acquire.py
 python3 -IB rate_acquire.py
 python3 -IB coincidence_acquire.py
+python3 -IB silence_acquire.py
+python3 -IB reported_acquire.py
 ```

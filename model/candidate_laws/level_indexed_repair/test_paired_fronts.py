@@ -42,7 +42,7 @@ def test_separation_and_motion(key):
         "under": 1710, "false_one": 399}
     counts, paths = M["check"](key)
     assert counts["predicted"] == 210 and counts["absorbed"] == 35
-    assert (counts["initial"], counts["continuous", 3*2]) == (12, 0)
+    assert (counts["initial"], counts["continuous", 6]) == (12, 0)
     assert (counts["nonlinear"], counts["simultaneous"], counts["block"], counts["old"]) == (
         (14, 9, 2046, 1780) if key == "3" else (15, 10, 2044, 1740))
     aligned = S["moving"](R["calibrate"](R["load"](key)), paths)
@@ -56,8 +56,9 @@ def test_clocks(key):
     assert (triples["wrong"], blocks["wrong"], blocks["corrected"], blocks["held"]) == (
         (404, 4, 80, 665) if key == "3" else (459, 2, 146, 656))
     result = A["check"](key)
-    for seed, unique, old in ((1477, 2, 2051), (2411, 27, 2040)) if key == "3" else (
-            (1477, 7, 2051), (2411, 14, 2044)):
+    expected = {"3": ((1477, 2, 2051), (2411, 27, 2040)),
+                "202": ((1477, 7, 2051), (2411, 14, 2044))}
+    for seed, unique, old in expected[key]:
         row = result[seed, True]
         assert row["intended"] == row["unit"] == row["tests"] == 2052
         assert row["triple"] == 684 and row["hit"] == 4104
@@ -87,3 +88,52 @@ def test_changed_payer_word_is_rejected():
     assert C["receipts"](0, {0: "1b63", 1: "1860"}, roster) == (1, 1, 2, 2)
     with pytest.raises(AssertionError):
         C["receipts"](0, {0: "1b63", 1: "1060"}, roster)
+
+
+def test_silent_intervals():
+    on_site = runpy.run_path(str(HERE / "reported.py"))
+    assert on_site["S"]["check"]() == {
+        (1, 1): 48, (2, 2): 36, (2, 1): 12, "twin": 4, "prediction": 24}
+    assert on_site["check"]() == {
+        ("reading", 3): 36, ("reading", 6): 36, "probes": 24,
+        ("control", 0): 24, ("control", 3): 12, ("control", 5): 12}
+    predict = on_site["forecast"]
+    assert predict([0]*5+[5]) is None
+    with pytest.raises(AssertionError):
+        predict([0]*5+[3, 6])
+
+
+def test_no_reply_no_clock():
+    read = runpy.run_path(str(HERE / "silence.py"))["return_clock"]
+    at_p = [(4, 3, 1, 0), (3, 0, 1, 0), (4, 3, 2, 0), (3, 0, 2, 0)]
+    at_side = [(4, 3, 1, 0), (3, 4, 1, 0), (4, 3, 2, 0)]
+    assert read(0, 3, 4, at_p, at_side) == 1
+    with pytest.raises(AssertionError):
+        read(0, 3, 4, at_p, at_side[::2])
+
+
+def test_joint_calendars():
+    clock = runpy.run_path(str(HERE / "calendars.py"))
+    answers = clock["check"]()
+    expected = {
+        ("discovery", "burst"): (2709, 0, 0, 32, 18, 0),
+        ("held", "burst"): (2783, 3, 1, 32, 11, 2),
+        ("discovery", "metered"): (2709, 0, 0, 32, 0, 0),
+        ("held", "metered"): (2783, 0, 0, 32, 2, 0),
+    }
+    for arm, totals in expected.items():
+        assert tuple(answers[arm][k] for k in (
+            "tickets", "receipts", "blocks", "busy", "outside", "pinned")) == totals
+
+
+def test_calendar_order_constraint():
+    clock = runpy.run_path(str(HERE / "calendars.py"))
+    # Direction 0 forces unit rate and offset one. Direction 1 by
+    # itself admits offset two. The middle two direction-0 tickets are
+    # forced to the very same date at A despite an intervening reply.
+    rows = [(0, 0, 0), (1, 0, 2), (0, 0, 2), (1, 0, 2), (0, 0, 2),
+            (1, 4, 6), (0, 4, 6), (0, 7, 7)]
+    assert clock["solve"](rows) is None
+    assert clock["solve"](rows[:-1]) == (Fraction(5, 7), Fraction(2, 7), Fraction(5, 7))
+    with pytest.raises(AssertionError):
+        clock["verify"](rows, 1, 1, 1)
