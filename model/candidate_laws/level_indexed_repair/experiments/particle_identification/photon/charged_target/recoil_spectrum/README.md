@@ -8,6 +8,8 @@ With three physical bearings in a common frame, the terrestrial lepton masses re
 
 ### What the target actually pays
 
+T and its three neighbours can reconstruct every directed payment between two cuts from stock and next-door prices if the boundary inputs are known. On this star they can also infer the inlet of one or two admissions when only their total is given. Three concentrated at different inlets can leave the same four mechanical readings. [Traffic reconstruction and recoil calibration](traffic/README.md)
+
 Source 1940 launches one unmarked surplus on the original optical mounting. T = 32676884 receives it through A = 32676979, B = 32676891 or C = 32676887. Its three previously calibrated, one-resident openings select its next payee. The table labels rows by T's first payer and columns by its first payee. At the next paid contact, price T's next task on a copy. A zero is an actual payment with no new grant. A one means the task first refuses and succeeds with one new grant.
 
 | T's incident payer | Pay A (target sign +1) | Pay B (sign 0) | Pay C (sign −1) |
