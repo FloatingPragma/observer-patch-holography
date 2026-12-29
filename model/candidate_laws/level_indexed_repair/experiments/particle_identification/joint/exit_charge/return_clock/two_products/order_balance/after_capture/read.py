@@ -34,11 +34,18 @@ def prices(group, panel):
     return result
 
 
-def trace(group, row):
+def trace(group, row, reference):
     """Mark the origin of each unique surplus. Keep mixed exits unresolved."""
     live = defaultdict(list)
     live[4] = [4, 4]
     names = group["sites"]
+    # Transport the published Level 202 opening by the local rim direction.
+    cursor = []
+    for i, start in enumerate((0, 0, 1, 1, 0, 0)):
+        base = reference["sites"]
+        rim = group["roster"][str(names[i])][0].index(names[i+6])
+        old = reference["roster"][str(base[i])][0].index(base[i+6])
+        cursor.append((start + rim - old) % 3)
     sequence = []
     for stage, cuts in enumerate(([group["prefix"]], row["before"], row["after"])):
         if stage == 2 and cuts:
@@ -58,6 +65,8 @@ def trace(group, row):
                     assert len(targets) == len(live[i]) <= 3
                     owner = live[i][0] if len(set(live[i])) == 1 else None
                     for v in targets:
+                        assert group["roster"][str(names[i])][0][cursor[i]] == names[v]
+                        cursor[i] = (cursor[i] + 1) % 3
                         incoming[v].append(owner)
                     live[i].clear()
             for v, origins in incoming.items():
@@ -112,7 +121,7 @@ def verify():
             assert set(g["runs"]) == set(expected)
             for key, row in g["runs"].items():
                 assert len(row["before"]) == {"early": 0, "late": 4, "off": 4, "meeting": 1}[key]
-                owners, choices = trace(g, row)
+                owners, choices = trace(g, row, prior["202"])
                 assert owners == expected[key]
                 final = saved(row["final"])
                 assert final == ({4: low, 2: high} if key == "off" else

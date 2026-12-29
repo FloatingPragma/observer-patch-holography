@@ -10,6 +10,7 @@ HERE = Path(__file__).resolve().parent
 READERS = (
     "joint/exit_charge/return_clock/two_products/order_balance/read.py",
     "joint/exit_charge/return_clock/two_products/order_balance/speeds.py",
+    "joint/exit_charge/return_clock/two_products/order_balance/after_capture/read.py",
     "joint/exit_charge/return_clock/two_products/order_balance/echo/read.py",
     "joint/exit_charge/return_clock/two_products/crossover/read.py",
     "families/common_capture/missing.py",
@@ -31,6 +32,16 @@ READERS = (
     "joint/exit_charge/cyclic/levels/read.py",
     "joint/exit_charge/cyclic/serial/read.py",
     "joint/exit_charge/cyclic/quarter/read.py",
+    "joint/exit_charge/cyclic/impulses/verify.py",
+    "joint/exit_charge/cyclic/impulses/translations.py",
+    "joint/exit_charge/cyclic/impulses/read.py",
+    "joint/exit_charge/cyclic/impulses/feedback.py",
+    "joint/exit_charge/cyclic/impulses/resolve.py",
+    "joint/exit_charge/cyclic/impulses/challenge.py",
+    "joint/exit_charge/cyclic/impulses/turns.py",
+    "joint/exit_charge/cyclic/impulses/inverse.py",
+    "joint/exit_charge/cyclic/impulses/pilots/read.py",
+    "joint/exit_charge/cyclic/impulses/pilots/transfer.py",
     "joint/flight_interval/read.py",
     "joint/flight_interval/signed.py",
     "joint/exit_charge/read.py",
@@ -207,6 +218,7 @@ READERS = (
 ACQUISITIONS = (
     "joint/exit_charge/return_clock/two_products/order_balance/acquire.py",
     "joint/exit_charge/return_clock/two_products/order_balance/continuation.py",
+    "joint/exit_charge/return_clock/two_products/order_balance/after_capture/acquire.py",
     "joint/exit_charge/return_clock/two_products/order_balance/echo/acquire.py",
     "joint/exit_charge/return_clock/two_products/crossover/acquire.py",
     "families/common_capture/acquire.py",
@@ -223,6 +235,10 @@ ACQUISITIONS = (
     "joint/exit_charge/cyclic/levels/acquire.py",
     "joint/exit_charge/cyclic/serial/acquire.py",
     "joint/exit_charge/cyclic/quarter/acquire.py",
+    "joint/exit_charge/cyclic/impulses/replay.py",
+    "joint/exit_charge/cyclic/impulses/acquire.py",
+    "joint/exit_charge/cyclic/impulses/pilots/acquire.py",
+    "joint/exit_charge/cyclic/impulses/pilots/whole.py",
     "joint/exit_charge/acquire.py",
     "joint/exit_charge/return_clock/acquire.py",
     "joint/exit_charge/return_clock/common/acquire.py",
@@ -388,6 +404,8 @@ if __name__ == "__main__":
         replay("families/capture_clock/echo.py", "--switch")
         replay("charge/return/run.py", "--held")
         replay("charge/loop/native.py", "--within")
+        replay("joint/exit_charge/cyclic/impulses/acquire.py", "--holdout")
+        replay("joint/exit_charge/cyclic/impulses/acquire.py", "--turns")
     for suite in ("energy/verify.py", "photon/verify.py"):
         replay(suite, *(["--native"] if native else []))
     print("Verified the particle identification experiments.")

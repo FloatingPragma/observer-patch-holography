@@ -36,3 +36,24 @@ def test_energy_counterexamples_and_interior_clock_counts():
     counts = runpy.run_path(str(ROOT / "turns.py"))["check"](table, load(ROOT / "turns.json.gz"))
     assert [counts["probe", k] for k in ("short", "half", "three")] == [81, 150, 0]
     assert counts["with preparation", "short"] == 0
+
+
+def test_clock_gate_and_independent_bounds():
+    pilots = ROOT / "pilots"
+    local = runpy.run_path(str(pilots / "read.py"))
+    counts = local["verify"]()
+    assert counts["both", "dark", "dark"] == 42
+    assert counts["S", "dark", "return"] == 12
+    assert local["gate"]([(False, 19), (True, 45)], 7) == "silent"
+    transfer = runpy.run_path(str(pilots / "transfer.py"))
+    total = transfer["check"]()
+    for level, n in [(1, 492), (2, 3336)]:
+        assert total[level, "correct"] == total[level, "forced"] == n
+
+
+def test_later_admission_changes_partner_after_the_same_capture():
+    path = ROOT.parents[1] / "return_clock/two_products/order_balance/after_capture/read.py"
+    pairs = runpy.run_path(str(path))["verify"]()
+    assert len({candidate for candidate, partner in pairs}) == 1
+    assert len({partner for candidate, partner in pairs}) == 2
+    assert sum(pairs.values()) == 8
