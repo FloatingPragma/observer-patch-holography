@@ -144,6 +144,7 @@ def main():
         "max fractional separation",
         show((0, joint[1] / joint[0] - 1)),
     )
+    return K, joint
 
 
 if __name__ == "__main__":
