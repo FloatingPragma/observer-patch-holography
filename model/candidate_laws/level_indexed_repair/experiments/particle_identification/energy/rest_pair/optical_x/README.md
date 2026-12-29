@@ -24,6 +24,8 @@ All winning arms for a given launch sense and source finish with identical holdi
 
 The singly occupied A saves one grant against the double vacancy (9−8). Adding the optical catch to occupied A saves another grant (8−7). That transfers the chosen A work scale to X on this common instrument. A direct local deposit at X has exactly the same price. Admissions and flight work prepare what is weighed and are excluded from the post-rest bill in every arm. This establishes the work value of the caught preparation. Its inertial mass would require a motion or recoil comparison, and the energy and frequency of an individual emitted photon require an independent link to the incident excitation.
 
+A [two-grant test at X](PHASE.md) distinguishes the first later payment after optical capture and direct preparation. One paid transfer elsewhere makes the direct preparation reproduce the optical order, with the same work in both.
+
 The [charged-lepton spectrum comparison](../SPECTRUM.md) gives the measured muon-to-electron ratio and a pooled-work prediction for a detector able to retain fractional rest energy.
 
 Run `python3 -IBS read.py` for the standard-library check against the original optical and A restoration records. Run `python3 -IB capture.py` with the law’s dependencies to reacquire both 1940 flights and both last-link controls on both collars. [Independent reader](read.py) · [Native acquisition](capture.py)
