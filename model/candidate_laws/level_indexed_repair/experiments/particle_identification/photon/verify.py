@@ -10,6 +10,7 @@ HERE = Path(__file__).resolve().parent
 READERS = (
     ("loss/work/read.py",),
     ("opaque_arm/read.py",),
+    ("in_flight_phase/read.py",),
     ("loss/work/frequency/read.py",),
     ("loss/read.py",),
     ("gateways/check.py",),
@@ -64,6 +65,7 @@ READERS = (
 ACQUISITIONS = (
     ("loss/work/acquire.py",),
     ("opaque_arm/acquire.py",),
+    ("in_flight_phase/acquire.py",),
     ("loss/acquire.py",),
     ("gateways/check.py", "--installed"),
     ("gateways/actuation/replay.py",),

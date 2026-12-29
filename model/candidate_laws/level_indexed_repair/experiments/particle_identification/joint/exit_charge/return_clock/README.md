@@ -4,6 +4,8 @@ On the prepared complete Level 202 ring, station **33358336** receives a single 
 
 The two returns and a measured six-catcher null force equal and opposite gains in the calibrated task instrument. In its eighteen binary tasks each returning magnitude is exactly one third of the corresponding diverted catcher's full-unit response. [Proof and competing meters](METER.md) · [Simultaneous deposits](common/README.md)
 
+Two further releases carry opposite signed totals within one contact of the same moving unit on a common payment. Each sends the same signed amount through that bond. This also tests which work could be weighed on both paths. [Common receiver and held work ratios](common_passage/README.md)
+
 | Reading at release | Source | Middle station, credits 1 and 2 | Turnaround payer | Catcher after return | Catcher if diverted |
 |---|---:|---:|---:|---:|---:|
 | +⅓ | 32670721 | 33358336 | 33363969 | 33358343 | 33363974 |
