@@ -1,7 +1,8 @@
 """Eliminate the separate clock rates and endpoint delays on the measured 18 links."""
 
 from fractions import Fraction as F
-from itertools import permutations
+from itertools import permutations, product
+from collections import Counter
 from pathlib import Path
 import runpy
 
@@ -84,6 +85,66 @@ def eliminate(mount, observed):
     return len(basis)
 
 
+def windows(widths):
+    """Coefficients of a product of normalised box averages."""
+    counts = Counter(map(sum, product(*(range(d) for d in widths))))
+    return [F(counts[i], counts.total()) for i in range(len(counts))]
+
+
+def transfer():
+    """One weighted mean duration works for every return length.
+
+    The coefficients act on the 15 intervals of an arbitrary increasing
+    clock. An average of noisy round trips keeps the same absolute error.
+    """
+    lengths = (1, 3, 5, 9)
+    weights = windows(lengths)
+    assert len(weights) == 15 and min(weights) > 0 and sum(weights) == 1
+    for d in lengths:
+        starts = windows([m for m in lengths if m != d])
+        assert len(starts) == 16-d and min(starts) > 0 and sum(starts) == 1
+        # Match coefficients separately, without assuming any rate.
+        for i, weight in enumerate(weights):
+            assert sum(p for j, p in enumerate(starts) if j <= i < j+d) == d*weight
+    return weights
+
+
+def trains(data):
+    """After the three planned launches, use all complete windows.
+
+    Equal round-trip durations over adjacent starts imply equality of
+    the first interval in each window and the interval just beyond it.
+    """
+    q, edges = Counter(), {}
+    links = SURVEY["WIRE"]["links"](data["mounting"])
+    for (a, b, x, y), (i, j, d) in zip(data["echoes"], links, strict=True):
+        assert (a, b) == (i, j)
+        for u, own, peer in ((a, x, y), (b, y, x)):
+            gaps = [SURVEY["trip"](own, peer, k) for k in range(1, 17-d)]
+            for gap in gaps:
+                q["missing" if gap is None else "hit" if gap == d else "miss"] += 1
+            if gaps == [d]*(16-d):
+                edges.setdefault(u, set()).update((k, k+d) for k in range(1, 16-d))
+    if q["hit"] == 408:
+        assert len(edges) == 10
+        for joins in edges.values():
+            component = {1}
+            for _ in range(14):
+                for i, j in joins:
+                    if i in component or j in component:
+                        component.update((i, j))
+            assert component == set(range(1, 16))
+    return q
+
+
+def merged_returns(data):
+    """Two distinct start marks have the same observed threshold return."""
+    own, peer = next((x, y) for a, b, x, y in data["echoes"] if (a, b) == (2190, 2187))
+    assert peer[2:6:3] == [3, 7]
+    assert own[2:9:3] == [1, 1, 7]
+    assert [SURVEY["trip"](own, peer, k)+k for k in (1, 2)] == [3, 3]
+
+
 def error_bound():
     # Normalise the mean duration at the three A stations to one.
     err = F(1, 20)
@@ -96,14 +157,18 @@ def error_bound():
 
 
 def check():
+    transfer()
     ranks = {}
     for key in SURVEY["CASES"]:
         data = SURVEY["BOOKS"]["load"](key)
         book = SURVEY["BOOKS"]["Books"](data)
         total, outcomes, matrix = SURVEY["echoes"](data, book)
         if key == "thin":
+            assert trains(data) == Counter(hit=163, miss=233, missing=12)
+            merged_returns(data)
             assert any(len(set(gaps)) > 1 for gaps in matrix.values())
             continue
+        assert trains(data) == Counter(hit=408)
         assert total["matched"] == 108
         ranks[key] = eliminate(data["mounting"], matrix)
     return ranks, error_bound()
