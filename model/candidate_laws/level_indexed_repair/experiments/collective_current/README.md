@@ -1,5 +1,11 @@
 # Which particle paid the extra count?
 
+A [change in the order of payments](phase_transport/README.md)
+can move across several observers with zero change in total
+stock. Two first doors and one transfer of funding prepare it.
+The [ordinary stock-four test](phase_transport/STOCK.md)
+asks when the change gets past the initial three stations.
+
 Station 8 releases a unit. The observers can follow that unit all the way to collector 37. Against the same preparation with no grant at 8, **collector 36 gains one count**. Every complete assignment of incoming to outgoing funds agrees that somebody else paid 36. One instrument follows who could pay each ticket. The other follows which tickets appear when 8 adds its unit. [Replay the experiment · OW-04, OW-30](https://ldc.floatingpragma.ai/?view=openwave&experiment=collective-current)
 
 On complete Levels 1 and 2, the [last two units](two_remaining/README.md)

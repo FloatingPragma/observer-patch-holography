@@ -1,0 +1,83 @@
+"""Travelling changes of order in prepared full-law records."""
+
+import gzip
+from pathlib import Path
+from runpy import run_path
+
+import pytest
+
+
+ROOT = Path(__file__).parent / "experiments" / "collective_current" / "phase_transport"
+reader = run_path(str(ROOT / "local.py"))
+read = reader["read"]
+theory = read["theory"]
+
+
+def test_transfer_of_whole_launch_and_control():
+    assert theory["catalogue"]() == {"opposite": 8, "one_bounded": 16, "other": 8}
+    for mode, direction in [("A", 1), ("B", -1), ("C", 1)]:
+        for sign, value in [("+", 1), ("-", -1)]:
+            p = theory["frames"](mode, sign, 10)
+            if mode == "C" and sign == "-":
+                assert p[3:7] == p[7:11]
+                assert p[4] == {(1, -1): -1}
+                continue
+            shift = read["line"](direction * value)
+            for before, after in zip(p, p[4:]):
+                assert {read["add"](x, shift): k for x, k in before.items()} == after
+    for mode in ("A", "B"):
+        for n in (1, 2):
+            steps = theory["frames"](mode, f"meet{n}", 12)
+            assert all(len(s) == 2 for s in steps[:4 * n + 2])
+            assert not any(steps[4 * n + 2:])
+
+
+def test_native_contacts_and_meeting():
+    assert read["audit"]() == {
+        "books": 22932, "openings": 252, "matched": 220350,
+        "receipts": 201786, "issues": 201498, "meetings": 48, "followed": 36,
+    }
+
+
+def test_local_recognition_and_false_alarms():
+    assert reader["inspect"]() == {
+        "A recognized": 84, "A short": 60, "B recognized": 120, "B short": 24,
+        "C recognized": 24, "C short": 12, "bounded": 12, "same centre": 48,
+        "blank": 180, "approach": 48, "changed centre": 48, "return intervals": 1176,
+        "passage confirmed": 60, "passage short": 24, "controls": 96, "false +": 36,
+        "control different": 30, "control short": 6,
+    }
+
+
+def test_missing_closure_and_corruption():
+    change = reader["first_change"]
+    word = (0, 3, 5, 1, 2, 4, 5, 0, 1, 3)
+    assert change("A", word) is None
+    assert change("A", word + (2,)) == ("+", 1)
+    assert change("A", word + (4, 2)) == ("-", 1)
+    design, records = next(read["trials"]())
+    books = read["local_books"](design, records)
+    obs = read["cut"](design, records, books)
+    obs[0][(0, 0)] = (2,)
+    with pytest.raises(AssertionError):
+        read["compare"](design, obs)
+    records[0][0] = "08"
+    with pytest.raises(AssertionError):
+        read["local_books"](design, records)
+
+
+def test_ordinary_local_reading():
+    stock = run_path(str(ROOT / "stock.py"))
+    raw = gzip.decompress(stock["FILE"].read_bytes())
+    assert stock["verify"](raw) == {
+        "census": 20199, "escape": 12037, "changed outside": 26, "different payload": 2,
+        "checked stop": 13, "checked back": 9, "checked onward": 13, "checked sink": 4,
+        "new reader changed": 13, "preset stop": 9, "preset back": 2, "preset onward": 10,
+    }
+    # The same incomplete group can include one contact and exclude another.
+    x = bytes([0, 1, 2, 3, 5, 0, 1, 2])
+    assert stock["report"](x, 0) == (1, 2)
+    assert stock["report"](x, 1) is None
+    assert stock["report"](bytes([0, 1, 2, 0]), 0) is None
+    with pytest.raises(AssertionError):
+        stock["report"](x[:-1], 0)
