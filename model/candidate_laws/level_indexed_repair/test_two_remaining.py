@@ -198,3 +198,64 @@ def test_identical_local_words_and_delay_freedom():
     extra = run_path(str(HERE / "repeated_words.py"))["transfer"]
     seed, (status, size) = next(extra())
     assert seed == 86057 and status == "forced" and size > 0
+
+
+def test_six_sums_recover_all_bounded_patterns():
+    from itertools import product
+
+    reader = run_path(str(HERE / "moments.py"))
+    sites = ((0, 0), (2, 1), (-1, 1), (-1, -2), (1, -1), (-2, -1), (1, 2))
+    names = {z: i for i, z in enumerate(sites)}
+    weights = [reader["weight"](*z) for z in sites]
+    short = set()
+    for readings in product(range(4), repeat=7):
+        truth = tuple(i for i, d in enumerate(readings) for _ in range(d))
+        key = reader["total"](weights[i] for i in truth)
+        short.add(key[:5])
+        assert reader["complete"](key, names) == truth
+    assert len(short) == 11470
+    # The two alternating triples and three at the centre.
+    for sign, ids in ((3, (1, 2, 3)), (-3, (4, 5, 6)), (0, (0, 0, 0))):
+        assert reader["total"](weights[i] for i in ids) == (3, 0, 0, 0, 0, sign)
+    # Six at the centre and one at each ring site cannot be separated.
+    assert reader["total"](weights[1:]) == reader["total"]([weights[0]] * 6)
+
+
+def test_full_plates_clean_transfers_and_later_tickets():
+    reader = run_path(str(HERE / "moment_paths.py"))
+    totals, _ = reader["report"]()
+    for level, measurements, moves, visits in (
+        (2, (33948, 6455, 33266, 1190, 336, 1), (112, 19, 21, 0, 3, 1, 0),
+         (231, 223, 41, 23, 22, 84, 3, 0)),
+        (202, (36432, 22365, 32963, 2675, 919, 15), (236, 62, 48, 6, 4, 2, 0),
+         (537, 518, 116, 78, 54, 227, 6, 1)),
+    ):
+        result = totals[level]
+        assert result["full"] == result["panels"]
+        assert tuple(result[k] for k in (
+            "full", "units", "decoded", "pairs", "first_tie", "triple_tie"
+        )) == measurements
+        assert tuple(result["survived_" + str(i)] for i in range(7)) == moves
+        assert result["eligible"] == result["off_front"]
+        assert result["met"] == result["split_again"]
+        assert tuple(result[k] for k in (
+            "tested", "from_launch", "eligible", "tight", "between", "verified", "censored", "met"
+        )) == visits
+        assert result["distinct"] == sum(moves)
+
+
+def test_reunion_response_and_unguided_outside_ticket():
+    reader = run_path(str(HERE / "reunion.py"))
+    raw = read_book("reunion.json.gz")
+    totals, table = reader["score"](raw)
+    assert totals == {"words": 3096, "cuts": 1296}
+    assert [key for key, row in table.items() if row[2] == 120] == [
+        "earlyR", "earlyLR", "nextLR", "lateLR"
+    ]
+    assert table["earlyLR"][0] == ("201", "20", "12")
+    assert table["lateLR"][0] == ("120", "120", "120")
+    assert table["nextLR"][0] == ("120", "12", "012")
+    # Keep the number of receipts but change the outside payer.
+    raw["copies"]["earlyR"][4]["129330"] = "0405"
+    with pytest.raises(AssertionError):
+        reader["score"](raw)

@@ -12,6 +12,10 @@ inserted delays or source tags for the two streams. A collective
 reading of the books supplies a cut for comparison. No inhabitant is
 assumed to know the simultaneous contents of distant books.
 
+* [Seven stations](MOMENTS.md) give the location of every
+  shortfall without revealing their own counts. One pair
+  [meets again](REUNION.md). A receiver outside both routes
+  distinguishes where the right gap was filled.
 * [The neighbours' return clock](REPLIES.md) recovers 204
   withheld intake histories on ordinary traffic. All 84
   predicted silences have a four-payment return.
