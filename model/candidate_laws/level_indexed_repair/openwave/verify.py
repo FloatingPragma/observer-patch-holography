@@ -26,6 +26,7 @@ def run():
         "charge/coverage/exchanged_sources/cards.py",
         "free_flight/verify.py",
         "chamber/verify.py",
+        "../experiments/energy_closure/free_modes/cards.py",
         "chamber/line_weights/read.py",
         "chamber/line_weights/certificate.py",
         "chamber/line_weights/pulsed/read.py",
