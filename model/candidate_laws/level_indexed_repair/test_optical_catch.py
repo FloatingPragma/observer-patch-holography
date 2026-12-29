@@ -14,6 +14,7 @@ HERE = Path(__file__).parent / "experiments/particle_identification/matter/signe
 
 @pytest.mark.parametrize("reader", [
     "radius.py", "starts.py", "work.py", "size_chart.py", "credits.py", "fifth.py", "floor.py",
+    "inputs.py",
 ])
 def test_optical_books(reader):
     subprocess.run([sys.executable, "-IBS", str(HERE / reader)], check=True)
@@ -75,3 +76,23 @@ def test_independent_level_reports_must_agree():
     named[c] += named[c]
     with pytest.raises(AssertionError):
         chart["reports"](202, named)
+
+
+def test_unchanged_w_and_outlets_do_not_authorize_an_altered_job():
+    reader = run_path(str(HERE / "inputs.py"))
+    ref = reader["work"]["data"]["1/flight"]
+    control = json.loads(reader["FILE"].read_text(encoding="utf-8"))["control"]
+    reader["verify_empty"](control, ref)
+    control["stages"][1]["32676884"] = "0401"
+    with pytest.raises(AssertionError):
+        reader["verify_empty"](control, ref)
+
+
+def test_unexplained_second_issue_is_not_a_source():
+    reader = run_path(str(HERE / "inputs.py"))
+    _, _, _, front = reader["witnesses"](1)
+    probes = list(front.values())
+    assert reader["decode"](front, probes) == ()
+    probes[1] = (probes[1] + 2) % 3
+    with pytest.raises(ValueError):
+        reader["decode"](front, probes)
