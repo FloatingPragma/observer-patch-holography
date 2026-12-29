@@ -59,6 +59,7 @@ def trial(
     reference_count,
     *,
     admit=None,
+    observe_report=None,
 ):
     budget = Counter(
         {h: 3 * (rig["SEAL"] * n + rig["TOTAL"]) for h, n in wired[2].items()}
@@ -125,6 +126,8 @@ def trial(
         )
         bucket = symbols[h]
         saved.append(bucket.setdefault((entries, funds), len(bucket)))
+    if observe_report is not None:
+        observe_report(bank, report)
     before = point(bank)
     take(bank, rig["callers"], limit=0)
     for h in rig["callers"]:

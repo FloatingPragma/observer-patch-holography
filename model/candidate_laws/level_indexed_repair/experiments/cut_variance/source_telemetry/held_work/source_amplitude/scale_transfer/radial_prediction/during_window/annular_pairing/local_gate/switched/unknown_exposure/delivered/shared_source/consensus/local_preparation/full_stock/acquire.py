@@ -60,6 +60,7 @@ def trial(
     bins,
     *,
     classify_local=classify,
+    observe_report=None,
 ):
     active = classify_local(prior) == which
     budget = Counter(
@@ -114,6 +115,8 @@ def trial(
         )
         table = bins[h]
         prefix.append(table.setdefault((book, funds), len(table)))
+    if observe_report is not None:
+        observe_report(bank, report)
     probe = point(bank)
     take(bank, rig["callers"], limit=0)
     for h in rig["callers"]:

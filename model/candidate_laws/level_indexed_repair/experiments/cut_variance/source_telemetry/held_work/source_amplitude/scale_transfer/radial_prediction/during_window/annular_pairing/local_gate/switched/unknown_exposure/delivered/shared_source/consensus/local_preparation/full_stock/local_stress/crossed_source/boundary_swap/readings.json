@@ -1,0 +1,301 @@
+{
+  "counts": {
+    "deferred0VsEarlyDifferentBoundaryBook": 32,
+    "deferred2VsEarlyDifferentBoundaryBook": 32,
+    "deferredPairsWithDifferentBoundaryBook": 24,
+    "deferredSwapChanges207At48": 16,
+    "deferredSwapChanges207At96": 32,
+    "deferredSwapChanges91At48": 32,
+    "deferredSwapChanges91At96": 32,
+    "matchedBoundaryPrefixes": 1280,
+    "matchedEarlyPulseWindowsPerDonor": 512
+  },
+  "deferredPulseExamples": {
+    "annulus": {
+      "differences": [
+        [
+          91,
+          48,
+          [
+            [
+              47,
+              -1
+            ],
+            [
+              205,
+              1
+            ]
+          ]
+        ],
+        [
+          91,
+          96,
+          [
+            [
+              153,
+              1
+            ],
+            [
+              157,
+              -1
+            ]
+          ]
+        ],
+        [
+          207,
+          48,
+          [
+            [
+              201,
+              1
+            ],
+            [
+              231,
+              -1
+            ]
+          ]
+        ],
+        [
+          207,
+          96,
+          [
+            [
+              93,
+              -1
+            ],
+            [
+              211,
+              1
+            ]
+          ]
+        ]
+      ],
+      "placement": 0
+    },
+    "baseline": {
+      "differences": [
+        [
+          91,
+          48,
+          [
+            [
+              51,
+              -1
+            ],
+            [
+              205,
+              1
+            ]
+          ]
+        ],
+        [
+          91,
+          96,
+          [
+            [
+              93,
+              -1
+            ],
+            [
+              153,
+              1
+            ]
+          ]
+        ],
+        [
+          207,
+          48,
+          [
+            [
+              201,
+              1
+            ],
+            [
+              231,
+              -1
+            ]
+          ]
+        ],
+        [
+          207,
+          96,
+          [
+            [
+              91,
+              -1
+            ],
+            [
+              211,
+              1
+            ]
+          ]
+        ]
+      ],
+      "placement": 0
+    }
+  },
+  "deferredSwapChangesAt": {
+    "1500/0/annulus": [],
+    "1500/0/baseline": [],
+    "1500/1/annulus": [],
+    "1500/1/baseline": [],
+    "1500/10/annulus": [
+      93,
+      231
+    ],
+    "1500/10/baseline": [
+      93,
+      231
+    ],
+    "1500/11/annulus": [
+      93,
+      231
+    ],
+    "1500/11/baseline": [
+      93,
+      231
+    ],
+    "1500/12/annulus": [
+      93,
+      231
+    ],
+    "1500/12/baseline": [
+      91,
+      93,
+      231
+    ],
+    "1500/13/annulus": [
+      93,
+      231
+    ],
+    "1500/13/baseline": [
+      91,
+      93,
+      231
+    ],
+    "1500/14/annulus": [
+      93,
+      231
+    ],
+    "1500/14/baseline": [
+      93,
+      231
+    ],
+    "1500/15/annulus": [
+      93,
+      231
+    ],
+    "1500/15/baseline": [
+      93,
+      231
+    ],
+    "1500/2/annulus": [
+      93,
+      231
+    ],
+    "1500/2/baseline": [
+      93,
+      231
+    ],
+    "1500/3/annulus": [
+      93,
+      231
+    ],
+    "1500/3/baseline": [
+      93,
+      231
+    ],
+    "1500/4/annulus": [],
+    "1500/4/baseline": [],
+    "1500/5/annulus": [],
+    "1500/5/baseline": [],
+    "1500/6/annulus": [
+      93,
+      231
+    ],
+    "1500/6/baseline": [
+      93,
+      231
+    ],
+    "1500/7/annulus": [
+      93,
+      231
+    ],
+    "1500/7/baseline": [
+      93,
+      231
+    ],
+    "1500/8/annulus": [
+      93,
+      231
+    ],
+    "1500/8/baseline": [
+      91,
+      93,
+      231
+    ],
+    "1500/9/annulus": [
+      93,
+      231
+    ],
+    "1500/9/baseline": [
+      91,
+      93,
+      231
+    ]
+  },
+  "detectorAreaAndVolumeSlopes": {
+    "48": {
+      "annularToBaselineAreaSlope": [
+        -4.612878224025,
+        -4.612878224024
+      ],
+      "annulus": [
+        [
+          0.403565617934,
+          0.403565617935
+        ],
+        [
+          0.032899640073,
+          0.032899640074
+        ]
+      ],
+      "baseline": [
+        [
+          -0.087486727015,
+          -0.087486727014
+        ],
+        [
+          -0.007931345905,
+          -0.007931345904
+        ]
+      ]
+    },
+    "96": {
+      "annularToBaselineAreaSlope": [
+        1.150842525265,
+        1.150842525266
+      ],
+      "annulus": [
+        [
+          0.116599760535,
+          0.116599760536
+        ],
+        [
+          0.009923335865,
+          0.009923335866
+        ]
+      ],
+      "baseline": [
+        [
+          0.101316868273,
+          0.101316868274
+        ],
+        [
+          0.008496176419,
+          0.00849617642
+        ]
+      ]
+    }
+  }
+}

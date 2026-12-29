@@ -1,0 +1,284 @@
+{
+  "annulus": {
+    "covers": 175500,
+    "elementaryAdmissions": [
+      [
+        0,
+        "twelve"
+      ],
+      [
+        1,
+        "twelve"
+      ],
+      [
+        2,
+        "issue/1"
+      ],
+      [
+        3,
+        "issue/2"
+      ],
+      [
+        4,
+        "twelve"
+      ],
+      [
+        5,
+        "twelve"
+      ],
+      [
+        6,
+        "eleven-first"
+      ],
+      [
+        7,
+        "eleven-first"
+      ],
+      [
+        8,
+        "thirteen"
+      ],
+      [
+        8,
+        "peer-stamp"
+      ],
+      [
+        9,
+        "thirteen"
+      ],
+      [
+        10,
+        "receipt/1"
+      ],
+      [
+        11,
+        "receipt/2"
+      ],
+      [
+        12,
+        "thirteen"
+      ],
+      [
+        13,
+        "thirteen"
+      ],
+      [
+        14,
+        "eleven-first"
+      ],
+      [
+        15,
+        "eleven-first"
+      ]
+    ],
+    "lowerChangeNats": [
+      0.000139407,
+      0.0001394071
+    ],
+    "minimizingPartition": [
+      [
+        [
+          [
+            0,
+            "twelve"
+          ],
+          [
+            1,
+            "twelve"
+          ],
+          [
+            4,
+            "twelve"
+          ],
+          [
+            5,
+            "twelve"
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            2,
+            "issue/1"
+          ],
+          [
+            3,
+            "issue/2"
+          ],
+          [
+            10,
+            "receipt/1"
+          ],
+          [
+            11,
+            "receipt/2"
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            6,
+            "eleven-first"
+          ]
+        ],
+        [
+          [
+            7,
+            "eleven-first"
+          ]
+        ],
+        [
+          [
+            14,
+            "eleven-first"
+          ]
+        ],
+        [
+          [
+            15,
+            "eleven-first"
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            8,
+            "thirteen"
+          ]
+        ],
+        [
+          [
+            8,
+            "peer-stamp"
+          ]
+        ],
+        [
+          [
+            9,
+            "thirteen"
+          ]
+        ],
+        [
+          [
+            12,
+            "thirteen"
+          ]
+        ],
+        [
+          [
+            13,
+            "thirteen"
+          ]
+        ]
+      ]
+    ],
+    "paidBoundaryVariances": [
+      [
+        "405119/589824",
+        "402047/589824"
+      ],
+      [
+        "6047/16384",
+        "18653/49152"
+      ]
+    ],
+    "paidLocationCounts": [
+      479,
+      576,
+      578,
+      780
+    ],
+    "placementCountChanges": [
+      2,
+      2,
+      -2,
+      -4,
+      2,
+      2,
+      -1,
+      -1,
+      -8,
+      0,
+      8,
+      2,
+      0,
+      0,
+      -1,
+      -1
+    ],
+    "sameContinuation": {
+      "covers": 50625,
+      "lowerChangeNats": [
+        0.0001485686,
+        0.0001485687
+      ]
+    },
+    "sharedCounts": [
+      [
+        384,
+        192,
+        384,
+        576
+      ],
+      [
+        392,
+        196,
+        380,
+        568
+      ]
+    ],
+    "threeAnswerTests": {
+      "0+1": {
+        "allIncrease": false,
+        "positiveLowerChangeNats": null
+      },
+      "0+2": {
+        "allIncrease": true,
+        "positiveLowerChangeNats": [
+          4.92255e-05,
+          4.92256e-05
+        ]
+      },
+      "0+3": {
+        "allIncrease": false,
+        "positiveLowerChangeNats": null
+      },
+      "1+2": {
+        "allIncrease": false,
+        "positiveLowerChangeNats": null
+      },
+      "1+3": {
+        "allIncrease": false,
+        "positiveLowerChangeNats": null
+      },
+      "2+3": {
+        "allIncrease": true,
+        "positiveLowerChangeNats": [
+          0.000139407,
+          0.0001394071
+        ]
+      }
+    }
+  },
+  "baseline": {
+    "paidLocationCounts": [
+      479,
+      576,
+      578,
+      780
+    ],
+    "sharedCounts": [
+      [
+        384,
+        1152
+      ],
+      [
+        392,
+        1144
+      ]
+    ]
+  }
+}

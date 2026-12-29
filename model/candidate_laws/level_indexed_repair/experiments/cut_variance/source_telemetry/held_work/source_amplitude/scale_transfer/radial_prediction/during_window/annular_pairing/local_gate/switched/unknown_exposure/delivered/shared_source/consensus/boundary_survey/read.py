@@ -34,7 +34,7 @@ def choose(sites, region, gates):
     return selected
 
 
-def window(sites, region, gates, caller, shutter, encoded, counters):
+def window(sites, region, gates, caller, shutter, encoded, counters, *, observe=None):
     words = {int(h): deque(bytes.fromhex(w)) for h, w in encoded.items()}
     credits, sends, versions = counters
     from_inside = Counter()
@@ -44,7 +44,7 @@ def window(sites, region, gates, caller, shutter, encoded, counters):
     last = None
     first_inward = None
     first_exit = None
-    for _ in range(DOSE * (1 if caller in region else 3)):
+    for issue in range(DOSE * (1 if caller in region else 3)):
         h = caller
         while True:
             debit = words[h].popleft()
@@ -67,6 +67,8 @@ def window(sites, region, gates, caller, shutter, encoded, counters):
             versions[h] += 1
             versions[v] += 1
             ticket = [h, slot, sends[h][slot], v, credits[v]]
+            if observe is not None:
+                observe(issue, tuple(ticket), credits[h])
             if first is None:
                 first = ticket
             last = ticket
