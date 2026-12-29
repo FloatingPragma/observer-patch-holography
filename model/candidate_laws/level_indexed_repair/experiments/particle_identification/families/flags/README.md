@@ -1,5 +1,7 @@
 # Three copies of a spatial response in sixty measured landings
 
+Complete Levels 1 and 4 now reproduce all 60 two-step flag maps at Level 202. On the common corner a paid launch, two calibrated catchers and direct stationary deposits locate one freely moving unit of work. The same starting observer dates a complete circuit. [Complete small spheres, frozen Level 202 and the spectral comparison](small/README.md)
+
 The twelve original vertices of the Level 202 sphere each touch five finest triangles. A detector near each vertex distinguishes which of its five triangles received a freely released unit. An unmarked instrument independently locates the arrival from actual payouts. The resulting sixty readings carry exactly three copies of the ordinary spatial vector under the sixty proper turns. Keeping only the twelve vertex names leaves one copy. This gives an operational example of a multiplicity of three. Its measured quantity is position. [Observer scores](readings.json) · [Rotation check](spectrum.json) · [Registered test](PLAN.md)
 
 ## What the observers measured
