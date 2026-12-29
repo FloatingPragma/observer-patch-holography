@@ -1,4 +1,7 @@
-import Mathlib
+import Mathlib.Data.Fintype.Fin
+import Mathlib.Data.Real.Basic
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.Linarith
 
 /-! A fixed six-outlet reader gives one real value to each double count
 vector. The experiments identify the five equal-count pairs. Repeated-pulse
@@ -35,7 +38,8 @@ theorem all_singles (q : Fin 6 → ℝ) (d : Fin 5 → ℝ) {a : ℝ} (ha : 0 �
   rcases e2 with ⟨h21,h22⟩
   rcases e3 with ⟨h31,h32⟩
   rcases e4 with ⟨h41,h42⟩
-  apply abs_le.mpr
-  fin_cases j <;> constructor <;> norm_num at * <;> linarith
+  have values : j = 0 ∨ j = 1 ∨ j = 2 ∨ j = 3 ∨ j = 4 ∨ j = 5 := by
+    fin_cases j <;> decide
+  rcases values with hj | hj | hj | hj | hj | hj <;> rw [hj, abs_le] <;> constructor <;> linarith
 
 end OPH.ExchangedSources
