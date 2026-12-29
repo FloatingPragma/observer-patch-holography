@@ -106,10 +106,9 @@ def calibration(cold, ids, roster, p, x, y):
     return trials
 
 
-def calibration_region(width):
+def region_openings(width, rosters):
     from acquire import SITES
 
-    data = {"rosters": [{}, {}], "edges": {}, "triples": {}}
     cover = set(SITES)
     for _ in range(width):
         cover.update({v for u in cover for v in physical.chart(u)})
@@ -121,16 +120,21 @@ def calibration_region(width):
     for u in SITES:
         stock[ids[u]] = 1
         hand[ids[u]] = (u // 8 + u) % 3
-    for rev, roster in enumerate(data["rosters"]):
+    for rev, roster in enumerate(rosters):
         priority = base.priority.copy() if rev else np.sort(base.near, axis=1)
         priority[priority == base.sink] = -1
+        yield rev, roster, ids, replace(base, hand=hand, stock=stock, priority=priority)
 
+
+def calibration_region(width):
+    from acquire import SITES
+
+    data = {"rosters": [{}, {}], "edges": {}, "triples": {}}
+    for rev, roster, ids, base in region_openings(width, data["rosters"]):
         def trial(w, k, grants, opening):
-            directions = hand.copy()
+            directions = base.hand.copy()
             directions[ids[w]] = k
-            cold = physical.Settlement(
-                replace(base, hand=directions, stock=stock, priority=priority)
-            ).advance()
+            cold = physical.Settlement(replace(base, hand=directions)).advance()
             assert cold.settled and not cold.credit.any()
             end, issue = measure(cold, ids, grants, roster)
             close = measure(end, ids, sorted(SITES), roster)[1]

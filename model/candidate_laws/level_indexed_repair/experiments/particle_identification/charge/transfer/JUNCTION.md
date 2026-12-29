@@ -4,6 +4,8 @@
 
 These are unmarked preparations of **level-indexed repair v0.1** on the physical Level 202 chart. The final law remains open. The sign is the [inventory modulo three](../CLASSIFICATION.md). Neither electric charge nor a particle species is assumed. The [plan](JUNCTION_PLAN.md) records which predictions followed inspection of the first books.
 
+[Two groups reading a shift](PAIRED_STOCK.md) compares the original books of 36 observers with those of 49 others. On a busy background a shortage appears before the extra unit becomes distinguishable.
+
 ## 2a · What travels to the junction
 
 Join two [two-grant guides](PAIR.md) at a single register P. Each arm has two launch stations W and C. W starts with one resident, C with none. A and B are W's other neighbours. T is the arm's last station before P. P starts ready to pay the T on arm X, then the T on arm Y. For example, P = **33360903** receives from 33360896 on X and 33360898 on Y. Their stock coefficients have opposite signs. The two W stations are 33358336 and 32674332 respectively.

@@ -130,3 +130,120 @@ Leave all other registers vacant. Use both receiving priorities.
   admission suffices, together with the closing challenge, to
   reconstruct each amount added modulo three. Test each prediction
   against the withheld address list of grants.
+
+## Disjoint reporters in ordinary traffic
+
+Next use all 85 residents at once and give each three grants.
+This prepares four units at each of those sites. Keep the
+exterior vacant. Shift one unit between distinct signed sites
+with three working doors each. Test every ordered choice among
+the 33 such sites, one blank and both receiving priorities.
+Fix the starting doors across the shifts. Set each door to the
+address plus its integer quotient by eight, modulo three.
+Neither reader gets these directions.
+
+* Split the compact books before decoding. Use the 36 signed
+  stations in one group and the 49 relays in the other. Expect
+  both to name the donor before reading the rest of the run.
+  For the first group stop at each first receipt and predict
+  the missing payment at the other group. For the other stop
+  at each first issue. Expect neither prefix to distinguish
+  different recipients for the same donor.
+* At clearance predict that both can also name the recipient,
+  even for a shift whose total sign is zero. Compare with a
+  counter that sees only the net deposit.
+* At the three sites with a collecting door, prepare either
+  three or four units independently. Start each short site
+  just after that door and the others at it. Expect every
+  book outside the three to agree across the eight settings,
+  and the 49 reporters alone to miss all three signs.
+* Independently check the relay formula on the earlier edge
+  and triple releases. Give the relays only the size of the
+  admitted batch modulo three in addition to their own books.
+  This last check reuses the data that suggested the formula.
+
+## Recognizing the extra unit before clearance
+
+The 180-entry limit and choice of a second centre follow
+inspection of the mixed-patch results. Test a new background
+with four units at every working register throughout the
+observation region. Take the normal doors for seeds 83601 and
+83602. Include a blank. Move one unit between 33358336 and
+32674326, and between 32674318 and 32674404, in both directions
+for each pair. The first pair changes the net sign. The second
+preserves it. Neither decoder receives the door settings or
+the pair menu.
+
+Use 84 half-services for acquisition only, on two larger
+neighbourhoods of radii 100 and 106. Keep only the 85 books.
+Predict the missing payment from the first reports as above.
+For each of the 33 possible recipients, use the first 180
+entries available from its three neighbours. Try to exclude
+the ordinary opening, allowing every possible starting door
+and every possible silent visit. If necessary include the
+smallest other eligible centre sharing a neighbour, allowing
+two, three or four surplus units there. Accept a unique
+identification only if the other 32 are excluded from being
+the single recipient by this positive result. Report a tie
+when the records do not force an identification. Check the
+positive result against what each centre could pay from its
+own credits. Never supply the number of silent visits.
+
+## Longer comparison after the obscured shifts
+
+At the first cutoff six of the eight shifts still admit
+alternative placements. Keep the donor and reverse the sign
+of the recipient's coefficient. For donor 33358336 switch
+the recipient to 32674318. For donors 32674318 and 32674404
+switch to 32674326. Predict identical payment words at all
+85 readers through the original 84 half-services, on the
+same two seeds. Include the same blank and the previously
+detected shift. Extend the record to 156 half-services in
+regions of radii 176 and 182. Retain the original 180-entry
+test and separately try all available entries. Check whether
+an observer who has spent four more units than it received
+can now be located by its neighbours. Keep any ties.
+
+## An instrument to bring the reserve into use
+
+The six ties suggest changing the return traffic. Do not
+change any of the 36 signed stations' initial directions.
+Assign each eligible centre a different neighbouring relay
+with two signed neighbours. Start that relay empty. Aim it
+first at the other signed neighbour, second at its outside
+neighbour and last at its assigned centre. Select only matches
+in this cyclic order. At each outside neighbour put all
+matched relays among the first two doors. Leave the other
+sixteen relays at four.
+
+Predict that each centre receives two returns, so ordinary
+centres can pay twice more while the one with an extra unit
+can pay three times. Predict that every relay can locate its
+second intake or certify it was empty. Count signed payers
+on that intake. The three receipts from a common payer should
+locate the reserve independently of the signed panel's books.
+
+Retain the stock-four surroundings. Test every ordered shift
+and one blank on each of seeds 83601, 83602 and 83603.
+Compare the original and alternative pairs from the longer
+test. Include the same openings without the apparatus. Keep
+the first five half-services inside radii 21 and 26, with
+reversed traversal at the larger radius. Carry every run to
+clearance. Test both ends without supplying the pair, opening
+directions of the signed sites, seed or any service dates.
+
+## Predict an independent exterior record
+
+On fresh seeds 83604 and 83605 use the same instrument. Test
+each possible recipient. Use the smallest eligible donor and
+the next one when the smallest is the recipient. Add a blank.
+Keep the 19 outside neighbours W that have just one matched
+relay V and whose other two neighbours have no collecting door.
+
+Predict W's receipts from V in its first two intakes, using
+only reports from the signed stations. A missing first payment
+to V predicts absence then presence at W. Otherwise predict
+a first receipt and a second exactly when both signed sites
+pay V on their second opportunity. As a control, suppress the
+extra issue of the station with the reserve in the prediction.
+Check how often this changes the reading at W.

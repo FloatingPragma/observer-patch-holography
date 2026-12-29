@@ -88,3 +88,31 @@ for rows in data["edges"].values():
     assert r["local_count"](partial) == r["local_count"](other["books"]) == 0
     assert r["local_count"](issue["books"]) != 0
 """)
+
+
+def test_disjoint_panels_and_unknown_turns():
+    isolated("""
+from runpy import run_path
+p = run_path("paired_prefix.py")
+lab = p["lab"]
+assert lab["audit"]() == {0: 1032, 1: 540, 2: 540}
+assert len(p["adjacent"]) == 33
+for u, v in p["adjacent"].items():
+    assert u != v and len(set(p["near"](u)) | set(p["near"](v))) == 5
+# A truncated report must never count as a missed receipt.
+u = 33358336
+roster = {v: (b"", (p["near"](v), p["near"](v))) for v in p["near"](u)}
+assert p["fits"](roster, (u,), (3,))
+assert p["fits"](roster, (u,), (4,))
+assert p["whole"]()[42, 180, True, True] == 2
+""")
+
+
+def test_return_limited_reserve_and_exterior_prediction():
+    isolated("""
+from runpy import run_path
+r = run_path("reserve.py")
+assert sum(r["audit"]().values()) == 3168
+readings, matched = r["confirm"]()
+assert sum(readings.values()) == 1292 and matched == 12
+""")
