@@ -76,7 +76,7 @@ def expose(width, door, origin, turns, lag=(), tagged=False, wait=False, timer=N
     if tagged:
         extra[ids[H]] = 1
     if timer:
-        assert not tagged and timer in ("before", "after")
+        assert not tagged and timer in ("before", "after", "odd", "even")
         extra[ids[H]] = 26
     bank = LAB["reserve"](base, extra)
     LAB["admit"](bank, extra, limit=0)
@@ -108,15 +108,16 @@ def expose(width, door, origin, turns, lag=(), tagged=False, wait=False, timer=N
     for tick in range(1, 14):
         if tagged and tick == 3:
             pay(H)
+        late = timer == "after" or timer == ("odd" if tick % 2 else "even")
         if timer:
             pay(B)
-            if timer == "before":
+            if not late:
                 pay(H, 3)
             pay(B, 2)
         else:
             pay(B, 3)
         reply()
-        if timer == "after":
+        if late:
             pay(H, 3)
         if tick in turns:
             pay(A, 3)
@@ -136,10 +137,14 @@ def expose(width, door, origin, turns, lag=(), tagged=False, wait=False, timer=N
     return [words, reports]
 
 
-def clocks(width):
+def clocks(width, transfer=False):
     result = []
     for d in range(3):
         for bins in combinations(range(1, 13), 3):
+            if transfer:
+                result.append([expose(width, d, "flight", bins, timer=mode)
+                               for mode in ("after", "odd", "even")])
+                continue
             trial = expose(width, d, "flight", bins, timer="before")
             late = (expose(width, d, "flight", bins, timer="after")
                     if bins in TRAINS.values() else None)
@@ -169,13 +174,20 @@ if __name__ == "__main__":
         raise SystemExit("Enable assertions.")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true")
-    parser.add_argument("--clocks", action="store_true")
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--clocks", action="store_true")
+    group.add_argument("--transfer", action="store_true")
     opt = parser.parse_args()
     build = clocks if opt.clocks else collect
-    sample = build(2)
-    assert sample == build(3)
+    if opt.transfer:
+        sample = clocks(2, True)
+        assert sample == clocks(3, True)
+    else:
+        sample = build(2)
+        assert sample == build(3)
     raw = json.dumps(sample, sort_keys=True, separators=(",", ":")).encode()
-    file = HERE / ("timed.json.gz" if opt.clocks else "books.json.gz")
+    label = "transfer" if opt.transfer else "timed" if opt.clocks else "books"
+    file = HERE / f"{label}.json.gz"
     if opt.record:
         with file.open("xb") as out:
             out.write(gzip.compress(raw, mtime=0))

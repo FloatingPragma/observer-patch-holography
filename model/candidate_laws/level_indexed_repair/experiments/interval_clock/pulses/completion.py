@@ -104,8 +104,13 @@ def verify(row, late=False):
     assert path[h] == ([("<", b)] + [(">", near(h)[(near(h).index(b)+k) % 3])
                                      for k in range(3)])*13
     timing = [msg for msg in path[b] if msg[1] == h or msg == (">", t)]
-    assert timing == ([(">", h), (">", t), ("<", h)] if late else
-                      [(">", h), ("<", h), (">", t)])*13
+    lag = set(range(1, 14)) if late is True else set(late or ())
+    assert lag <= set(range(1, 14))
+    expected_order = []
+    for k in range(1, 14):
+        expected_order.extend([(">", h), (">", t), ("<", h)] if k in lag else
+                              [(">", h), ("<", h), (">", t)])
+    assert timing == expected_order
     assert path[w] == [("<", t)]*len(row[1])
     assert len(path[t]) == 33 and path[t][0][0] == ">"
     incoming = "A"+"".join({a: "A", b: "B"}[u] for arrow, u in path[t] if arrow == "<")
@@ -117,8 +122,9 @@ def verify(row, late=False):
                for j, (arrow, v) in enumerate(path[t]))
     assert [v for arrow, v in path[t] if arrow == ">"] == [
         near(t)[(idx+k) % 3] for k in range(17)]
-    expected = [max(0, incoming[:n].count("B")-int(late)) for n in range(1, 18)
-                if D["destination"](idx, n) == "W"]
+    references = (incoming[:n].count("B") for n in range(1, 18)
+                  if D["destination"](idx, n) == "W")
+    expected = [k-int(k in lag) for k in references]
     assert row[1] == expected
     return idx, incoming
 

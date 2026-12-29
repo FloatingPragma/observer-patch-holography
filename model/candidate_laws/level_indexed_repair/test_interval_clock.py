@@ -69,3 +69,55 @@ def test_controlled_turns_and_reference_limit():
     assert payments == 12672
     cases, sharp = runpy.run_path(str(HERE / "reference/bound.py"))["check"]()
     assert cases == 729 and sharp == Fraction(3, 13)
+
+
+@pytest.mark.parametrize("key, expected", [
+    ("3", (3082, 440, 440)),
+    ("reverse", (3190, 494, 494)),
+    ("2", (3816, 457, 457)),
+    ("4", (3131, 464, 464)),
+    ("202", (3144, 470, 470)),
+    ("thin", (5837, 777, 569)),
+])
+def test_splitting_a_single_clock_interval(key, expected):
+    from fractions import Fraction
+
+    split = runpy.run_path(str(HERE / "split.py"))
+    readings, errors = split["check"](key)
+    assert readings == expected
+    for (lo, hi), threshold in zip(errors, (29, 59, 90), strict=True):
+        assert 100*lo > threshold and hi < 1
+    whole, left, right = readings
+    if left == right:
+        exact = Fraction(16*left-whole, 16*left+whole)
+        assert errors[0][0] <= exact <= errors[0][1]
+    # A true fourth-power clock must fit the same partition test.
+    known = {(a, b): (b-a)**4 for b in range(2, 14) for a in range(1, b)}
+    assert split["error_bound"](known, 1, 0, False) == 0
+
+
+def test_pulse_forecasts_and_single_page():
+    read = runpy.run_path(str(HERE / "pulses/read.py"))
+    assert read["check"]() == {"forecast": 24, "causal": 18, "recovered": 6}
+
+
+def test_unknown_train_and_changed_report():
+    comparison = runpy.run_path(str(HERE / "pulses/completion.py"))
+    assert comparison["check"]() == (660, {"unchanged": 6, "changed": 6})
+    load = comparison["R"]["BASE"]["OLD"]["load"]
+    row = load(HERE / "pulses/timed.json.gz")[0][2]
+    row[1][-1] += 1
+    with pytest.raises(AssertionError):
+        comparison["verify"](row)
+
+
+def test_single_and_mixed_reference_delays():
+    transfer = runpy.run_path(str(HERE / "pulses/transfer.py"))
+    results = transfer["check"]()
+    assert [r[1] for r in results] == [297, 660, 444, 472]
+    assert results[1][2] == {0: 660}
+    assert [r[2].get(3, 0) for r in results] == [192, 0, 48, 48]
+    with pytest.raises(AssertionError):
+        transfer["timing"]("HTh"*12)
+    with pytest.raises(AssertionError):
+        transfer["correct"](None, (0, 0, 0), {1})
