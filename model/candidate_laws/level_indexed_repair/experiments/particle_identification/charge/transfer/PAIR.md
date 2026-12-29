@@ -4,6 +4,8 @@ On the Level 202 chart of **level-indexed repair v0.1**, two grants at one stati
 
 The sign is a [calibrated inventory modulo three](../CLASSIFICATION.md). These are prepared experiments. They establish neither an electric coupling nor a particle species. [Questions and predictions in order](PAIR_PLAN.md)
 
+[Two signs at one receiver](JUNCTION.md) puts both signs through a common junction. An independent reference distinguishes the launch settings. The same comparison changes when a grant waits for the first return.
+
 ## 2a · Where the sign meets the work
 
 Let W have stock coefficient \(q\) and T have coefficient \(s=-q=2q\) modulo three. On the first guide, W is 32674326, A is 32674325 and T is 32674330. Each of the two six-contact rings below starts with one resident per station except C, which starts empty. Letters denote register addresses. Their initial payment directions are given by the arrows, with W starting at A and A starting at W.

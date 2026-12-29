@@ -47,3 +47,27 @@ except AssertionError:
 else:
     raise AssertionError("The reversed turn at C passed the comparison")
 """)
+
+
+def test_two_arm_comparison_and_unequal_launch_lanes():
+    isolated("""
+from runpy import run_path
+j = run_path("junction_read.py")
+assert j["audit"]() == 12
+p, x, y = next(j["geom"]["places"](j["q"]))
+data = j["archive"]("junction")
+rows = data["trials"][f"{p}/0"]
+test = rows["WW/CC"]["flight"]
+assert x.w % 2 == 0 and y.c % 2 == 1
+assert set(map(int, test["cuts"][0]["entries"])) == {x.w, x.a, x.b}
+assert str(y.c) in test["cuts"][1]["entries"]
+# The common observer sees the same tie when both arms switch to neutral.
+assert rows["WW/WW"]["first"][str(p)] == rows["CC/CC"]["first"][str(p)]
+test["cuts"][0], test["cuts"][1] = test["cuts"][1], test["cuts"][0]
+try:
+    j["flight"](test, j["prepared"](p, x, y), (x.t, p, y.t), data["rosters"][0])
+except AssertionError:
+    pass
+else:
+    raise AssertionError("Reversing the paid visits should fail")
+""")
