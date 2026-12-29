@@ -35,3 +35,5 @@ The bound is sharp for these threshold readings. In units with $Q=1$, take a thr
 Thus a common monotone threshold and even four different fixed gains cannot reconcile the measurements with the terrestrial hierarchy **on this calibration**. The native controls measure a grant's ability to fund a payment. Establishing equal incident energy for the standard grants and the same energy response for a moving product requires an independent physical calibration. Work drawn from the occupied guides, energy left at capture, and a response dependent on the type of incident excitation could change the comparison. A [late intervention on B's companion](../late_reference/README.md) separately tests the momentum-balanced pairing itself.
 
 Run `python3 -IBS read.py` for the archived comparison and `python3 -IB acquire.py` in the simulator environment for the native replay.
+
+[Testing the same pooling paths on the complete Level 1 sphere](LEVELS.md) separates the shared initial prices from a later difference in which observer can pay.

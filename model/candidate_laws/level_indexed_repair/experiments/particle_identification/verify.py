@@ -9,7 +9,9 @@ import sys
 HERE = Path(__file__).resolve().parent
 READERS = (
     "joint/exit_charge/return_clock/two_products/order_balance/late_reference/read.py",
+    "joint/exit_charge/return_clock/two_products/order_balance/beyond_ring/read.py",
     "joint/exit_charge/return_clock/two_products/order_balance/pooled_threshold/read.py",
+    "joint/exit_charge/return_clock/two_products/order_balance/pooled_threshold/read_levels.py",
     "joint/exit_charge/return_clock/two_products/order_balance/nominal_coasts/check.py",
     "joint/exit_charge/return_clock/two_products/order_balance/read.py",
     "joint/exit_charge/return_clock/two_products/order_balance/speeds.py",
@@ -209,7 +211,9 @@ READERS = (
 )
 ACQUISITIONS = (
     "joint/exit_charge/return_clock/two_products/order_balance/late_reference/acquire.py",
+    "joint/exit_charge/return_clock/two_products/order_balance/beyond_ring/acquire.py",
     "joint/exit_charge/return_clock/two_products/order_balance/pooled_threshold/acquire.py",
+    "joint/exit_charge/return_clock/two_products/order_balance/pooled_threshold/levels.py",
     "joint/exit_charge/return_clock/two_products/order_balance/acquire.py",
     "joint/exit_charge/return_clock/two_products/order_balance/continuation.py",
     "joint/exit_charge/return_clock/two_products/order_balance/echo/acquire.py",
