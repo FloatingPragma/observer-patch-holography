@@ -12,6 +12,14 @@ inserted delays or source tags for the two streams. A collective
 reading of the books supplies a cut for comparison. No inhabitant is
 assumed to know the simultaneous contents of distant books.
 
+* [Two branches](JOINT.md) predict the ticket numbers that meet
+  in a withheld book, including eight fresh cases on physical
+  Level 202 windows. A wider signed detector can count earlier
+  traces at the meeting.
+* [A gap and the following payments](GAPS.md) can be recognized in
+  a single ordinary settlement. [A five-contact passage](PASSAGE.md)
+  gives identical readings on matched openings from Level 7
+  through 202. Two returns put a limit on clock calibration.
 * [The first short intake](SHORT.md) lets four observers predict
   which neighbour will make the first extra payment on a funded
   copy. [Two outside groups](INPUT.md) can recover the amount from
