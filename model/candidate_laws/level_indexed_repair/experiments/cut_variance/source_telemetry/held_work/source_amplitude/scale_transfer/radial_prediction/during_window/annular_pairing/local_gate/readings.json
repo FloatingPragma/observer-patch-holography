@@ -1,0 +1,166 @@
+{
+  "1500": {
+    "nativeArms": {
+      "local": {
+        "innerVariance": "1",
+        "annularVariance": "0",
+        "covariance": "0",
+        "outerVariance": "1",
+        "annularCounts": {
+          "1": 16
+        },
+        "inwardAt43": 8
+      },
+      "coreReversed": {
+        "innerVariance": "1",
+        "annularVariance": "0",
+        "covariance": "0",
+        "outerVariance": "1",
+        "annularCounts": {
+          "1": 16
+        },
+        "inwardAt43": 12
+      },
+      "orderErased": {
+        "innerVariance": "1",
+        "annularVariance": "0",
+        "covariance": "0",
+        "outerVariance": "1",
+        "annularCounts": {
+          "1": 16
+        },
+        "inwardAt43": 8
+      }
+    },
+    "localClasses": [
+      {
+        "placements": [
+          0,
+          1,
+          4,
+          5,
+          8,
+          9,
+          12,
+          13
+        ],
+        "sumOfInnerMarks": "4",
+        "earlierPaidWords": {
+          "26": "fbfafdf8fcf9fbfafdf8fcf9",
+          "30": "fdf9fcfafbf8fdf9",
+          "62": "fdfafdf8fcf9fbfa",
+          "64": "fcf9fdfafdf8fcf9fbfa"
+        }
+      },
+      {
+        "placements": [
+          2,
+          3,
+          6,
+          7,
+          10,
+          11,
+          14,
+          15
+        ],
+        "sumOfInnerMarks": "-4",
+        "earlierPaidWords": {
+          "26": "fbfafdf8fcf9fbfafdf8fcf9",
+          "30": "fdf9fcfafbf8fdf9",
+          "62": "fdfa",
+          "64": "fcf9fdfa"
+        }
+      }
+    ]
+  },
+  "1504": {
+    "nativeArms": {
+      "local": {
+        "innerVariance": "1",
+        "annularVariance": "5/2",
+        "covariance": "0",
+        "outerVariance": "7/2",
+        "annularCounts": {
+          "-1": 8,
+          "0": 6,
+          "4": 2
+        },
+        "inwardAt43": 10
+      },
+      "coreReversed": {
+        "innerVariance": "1",
+        "annularVariance": "5/2",
+        "covariance": "1",
+        "outerVariance": "11/2",
+        "annularCounts": {
+          "-1": 8,
+          "0": 6,
+          "4": 2
+        },
+        "inwardAt43": 15
+      },
+      "orderErased": {
+        "innerVariance": "1",
+        "annularVariance": "1",
+        "covariance": "-1/2",
+        "outerVariance": "1",
+        "annularCounts": {
+          "-1": 8,
+          "1": 8
+        },
+        "inwardAt43": 15
+      }
+    },
+    "localClasses": [
+      {
+        "placements": [
+          0,
+          1,
+          2,
+          3,
+          8,
+          9,
+          10,
+          11
+        ],
+        "sumOfInnerMarks": "4",
+        "earlierPaidWords": {
+          "26": "fdfafcf8fdf9fbfa",
+          "30": "fdf9fcfafbf8fdf9fcfa",
+          "62": "fdf9fbfafcf8fdf9fbfa",
+          "64": "fdf8fbf9fcfafdf8"
+        }
+      },
+      {
+        "placements": [
+          4,
+          5
+        ],
+        "sumOfInnerMarks": "1",
+        "earlierPaidWords": {
+          "26": "fdfafcf8fdf9fbfafcf8fdf9fbfa",
+          "30": "fdf9fcfafbf8fcf9fdfa",
+          "62": "fdf9fbfafcf8fdf9fbfa",
+          "64": "fdf8fbf9fcfafdf8"
+        }
+      },
+      {
+        "placements": [
+          6,
+          7,
+          12,
+          13,
+          14,
+          15
+        ],
+        "sumOfInnerMarks": "-5",
+        "earlierPaidWords": {
+          "26": "fdfafcf8fdf9fbfafcf8fdf9fbfa",
+          "30": "fcf9fdfafbf8fcf9fdfa",
+          "62": "fdf9fbfafcf8fdf9fbfa",
+          "64": "fdf8fbf9fcfafdf8"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "1499": {
+    "outcomes": {
+      "no double circuit": 16
+    },
+    "readable": [],
+    "identicalVertexAndRelayRecords": []
+  },
+  "1500": {
+    "outcomes": {
+      "no double circuit": 16
+    },
+    "readable": [],
+    "identicalVertexAndRelayRecords": []
+  },
+  "1501": {
+    "outcomes": {
+      "no double circuit": 16
+    },
+    "readable": [],
+    "identicalVertexAndRelayRecords": []
+  },
+  "1502": {
+    "outcomes": {
+      "no double circuit": 14,
+      "correct": 1,
+      "wrong": 1
+    },
+    "readable": [
+      {
+        "placement": 8,
+        "firstWindow": {
+          "start": [
+            [
+              47,
+              1,
+              655
+            ],
+            [
+              47,
+              3884,
+              1919
+            ],
+            [
+              30,
+              3802,
+              1900
+            ]
+          ],
+          "finish": [
+            [
+              30,
+              1,
+              635
+            ],
+            [
+              30,
+              3807,
+              1902
+            ],
+            [
+              47,
+              3887,
+              1921
+            ]
+          ],
+          "traversals": [
+            2,
+            2,
+            2
+          ],
+          "spent": 452,
+          "creditBins": 3,
+          "contact": {
+            "previous": 2,
+            "next": 18,
+            "incoming": [
+              [
+                2,
+                0,
+                660
+              ],
+              [
+                2,
+                3956,
+                1976
+              ],
+              [
+                9,
+                3926,
+                1962
+              ]
+            ],
+            "outgoing": [
+              [
+                9,
+                0,
+                655
+              ],
+              [
+                9,
+                3927,
+                1962
+              ],
+              [
+                18,
+                3892,
+                1945
+              ]
+            ]
+          }
+        },
+        "actual": 1,
+        "prediction": 1
+      },
+      {
+        "placement": 9,
+        "firstWindow": {
+          "start": [
+            [
+              47,
+              1,
+              655
+            ],
+            [
+              47,
+              3884,
+              1919
+            ],
+            [
+              30,
+              3802,
+              1900
+            ]
+          ],
+          "finish": [
+            [
+              30,
+              1,
+              635
+            ],
+            [
+              30,
+              3807,
+              1902
+            ],
+            [
+              47,
+              3887,
+              1921
+            ]
+          ],
+          "traversals": [
+            2,
+            2,
+            2
+          ],
+          "spent": 450,
+          "creditBins": 3,
+          "contact": {
+            "previous": 2,
+            "next": 18,
+            "incoming": [
+              [
+                2,
+                0,
+                660
+              ],
+              [
+                2,
+                3956,
+                1976
+              ],
+              [
+                9,
+                3926,
+                1962
+              ]
+            ],
+            "outgoing": [
+              [
+                9,
+                0,
+                655
+              ],
+              [
+                9,
+                3927,
+                1962
+              ],
+              [
+                18,
+                3892,
+                1945
+              ]
+            ]
+          }
+        },
+        "actual": 0,
+        "prediction": 1
+      }
+    ],
+    "identicalVertexAndRelayRecords": [
+      8,
+      9
+    ]
+  }
+}
