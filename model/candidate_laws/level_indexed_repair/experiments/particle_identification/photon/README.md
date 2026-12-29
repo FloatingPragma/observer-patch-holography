@@ -2,6 +2,8 @@
 
 **Observers can follow a single paid disturbance, recover its route and resolve genuine pairs at one absorbing output. Which of these preparations, if any, represents an electromagnetic photon remains open.** The strongest count comparison uses two independently releasable sources and two number-resolving stations facing a physical collector. Each source alone goes left or right with equal frequency. Making the inputs reach the mixer together leaves the split rate at **½**. An ideal Hong–Ou–Mandel comparison on otherwise matched single photons changes that rate from ½ to zero. [Two-source experiment and finite count theorem](exchange/README.md) · [Optical comparison](https://doi.org/10.1140/epjd/s10053-022-00525-0)
 
+With a single available unit at 158, [two independently priced absorbers](../propagation/ordinary_front/single_issue/absorbers/README.md) give exclusive hits after twelve contacts at the native propagation limit. Adding a reserve at the shared relay fills both with a marked deposit.
+
 Near source 158 the [unforced information front](../propagation/ordinary_front/README.md) reaches every receiver through twelve contacts at the earliest possible step. A separate local pilot times the arrivals. Identifying this copied source information with electromagnetic radiation requires a field measurement on the same propagation.
 
 One counted release from 1940 can reach a separately signed target across more than 5,000 verified contacts. On arrival it produces +1 at the target and −1 at its last payer. A local payment reproduces this separation with the optical faces quiet. [Two incident directions, shutter and local controls](charged_target/README.md)

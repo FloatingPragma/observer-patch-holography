@@ -27,4 +27,6 @@ The contact chart predicted the identity of each receiver on the two held settin
 
 In a single-photon anticorrelation experiment, an independently prepared one-photon input encounters alternative absorbers. A single quantum cannot be wholly absorbed at both. Here one original paid issue leads to both marked receipts, and work is available at both locations even when that issue is withheld. Counting each first mark as a destructive absorption of the one emitted quantum fails this comparison. The observations establish that a report spreads through previously funded traffic. A different absorber could still identify a quantum of an electromagnetic field on the same law. [Single-photon anticorrelation experiment](https://doi.org/10.1209/0295-5075/1/4/004) · [Number-resolving tests on the reference law](../../../photon/exchange/README.md)
 
+With the same source, fork and two distant receivers, a [prepared pair of absorbers](absorbers/README.md) measures a different property. One available unit reaches one target on a shortest route. Giving the fork a second unit fills both targets with marked deposits.
+
 Run `python3 -IBS read.py` for the independent reconstruction and `python3 -IB capture.py` with the model dependencies for the six native preparations. [Reader](read.py) · [Acquisition](capture.py)

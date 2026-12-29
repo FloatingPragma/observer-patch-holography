@@ -235,6 +235,8 @@ READERS = (
     "propagation/read.py",
     "propagation/ordinary_front/read.py",
     "propagation/ordinary_front/single_issue/read.py",
+    "propagation/ordinary_front/single_issue/absorbers/read.py",
+    "propagation/ordinary_front/single_issue/absorbers/levels.py",
     "propagation/ordinary_front/radar/read.py",
     "propagation/ordinary_front/radar/coordinates.py",
     "propagation/ordinary_front/radar/motion.py",
@@ -349,6 +351,7 @@ ACQUISITIONS = (
     "photon/charged_target/converted_pair/witness_charge/acquire.py",
     "propagation/ordinary_front/acquire.py",
     "propagation/ordinary_front/single_issue/capture.py",
+    "propagation/ordinary_front/single_issue/absorbers/capture.py",
     "propagation/ordinary_front/radar/acquire.py",
     "propagation/ordinary_front/work/acquire.py",
     "propagation/ordinary_front/work/reach/capture.py",
@@ -459,6 +462,7 @@ if __name__ == "__main__":
     if native:
         for script in ACQUISITIONS:
             replay(script)
+        replay("propagation/ordinary_front/single_issue/absorbers/levels.py", "--native")
         replay("families/capture_clock/acquire.py", "--isolated")
         replay("joint/rest_transfer/order_page/acquire.py", "--free")
         replay("joint/spectroscopy/native.py", "--quarter")
