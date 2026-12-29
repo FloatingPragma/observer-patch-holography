@@ -47,6 +47,8 @@ This holds on every pair. Any function of the two readings unchanged by this tur
 
 **After D pays.** Two [short inquiries](PAYOUT.md) separate a retained +2 from −1 on the signed instrument. The [ten-worker comparison](LIFT.md) also tightens the bound on K and J if their signed readings reduce to the independently calibrated residues. [Payout replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=optical-payout)
 
+**When D pays X.** L and T recover [one integer in two settings](catch/README.md). X reads 3, D reads 1 and B reads 0. A single listener can mistake two equal responses for X. The two listeners exclude that equality on the measured instrument.
+
 ## Which physical premise is still needed?
 
 The [Lean check](OpticalTurn.lean) concerns any additive turn with grounded outlets satisfying the seven complete-turn balances. A blank W and a blank T,D pair force $3d=0$, $t=z=-d$, $m=2d$ and $c=n=0$. The trivial turn also satisfies these equations. P establishes a nontrivial solution **for the count**. Its M and T steps coincide, even though the [signed exit instrument](../../../../../experiments/particle_identification/photon/charged_target/converted_pair/JOINED.md) separates −2 from +1.

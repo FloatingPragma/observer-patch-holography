@@ -1,0 +1,160 @@
+{
+  "id": "catch-halves",
+  "title": "Can two equal readings copy one deposit?",
+  "rows": [
+    "OW-01",
+    "OW-12"
+  ],
+  "preparation": "Release a signal at 1940 and let D pay X. On copies of the settled catch, let D and X work. A second trial also lets B pay.",
+  "scope": "L and T recover the same integer with B held or active. X reads 3. Two equal readings cannot sum to 3. Electric charge and independent product isolation remain open.",
+  "frames": [
+    {
+      "label": "A catch or a local grant?",
+      "substrate": "Give X one grant at a time. In a control, fill X directly and leave the other doors as they were before the flight.",
+      "observer": "L records each hit from X. X pays the same price on both copies.",
+      "clock": "A separate neighbour closes each test with a receipt at L.",
+      "reading": "The second hit tells the two apart. Setting the doors at D and B to their later positions copies all later tests. X still has its original receipt only on the flight arm of this comparison.",
+      "values": [
+        {
+          "label": "Flight hit slots",
+          "value": "1, 4, 7"
+        },
+        {
+          "label": "Direct hit slots",
+          "value": "1, 3, 6"
+        },
+        {
+          "label": "Preset hit slots",
+          "value": "1, 4, 7"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Let B pay",
+      "substrate": "Fund one station at a time until all working doors and prices return. Keep L and its clock unchanged.",
+      "observer": "L counts hits. With B held, L gets three times as many from funding X as from funding D.",
+      "clock": "L counts eight closures with B held and 21 with B working.",
+      "reading": "Once B works, funding D and B together gives half as many hits as funding X. The numbers below count hits per restored batch.",
+      "values": [
+        {
+          "label": "With B held, D and X",
+          "value": "1 and 3"
+        },
+        {
+          "label": "With B working, D and X",
+          "value": "3 and 8"
+        },
+        {
+          "label": "With B working, B",
+          "value": "1"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Try to fool L",
+      "substrate": "On one copy add one grant at X. On another add two at D and two at B. Leave this setup unmarked at L. Then repeat the same X tests.",
+      "observer": "L gets one hit during each setup. T hears an extra payment on the second copy.",
+      "clock": "Compare the next 42 closures at L, then use the repeating cycle.",
+      "reading": "Every later X test agrees at L. Eight grants at B alone also copy X at L, but T hears three extra payments.",
+      "values": [
+        {
+          "label": "Later differences at L",
+          "value": "0"
+        },
+        {
+          "label": "T hits for X",
+          "value": "0"
+        },
+        {
+          "label": "T hits for two D+B batches",
+          "value": "1"
+        },
+        {
+          "label": "T hits for eight B grants",
+          "value": "3"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Check the calibration at B",
+      "substrate": "Require the same response per X grant as before B could pay. First allow only T to correct L. Then also allow N.",
+      "observer": "With T alone, subtract one eighth of each T hit from L’s count. A second calibration adds one sixteenth at T and subtracts one sixteenth at N.",
+      "clock": "Compare totals over complete cycles per grant.",
+      "reading": "Both calibrations agree at X and D. Only the second gives a half at D+B. B alone distinguishes the two predictions if a separate physical meter is available.",
+      "values": [
+        {
+          "label": "X on both",
+          "value": "3/8"
+        },
+        {
+          "label": "D on both",
+          "value": "1/8"
+        },
+        {
+          "label": "B with T alone",
+          "value": "0"
+        },
+        {
+          "label": "B with T and N",
+          "value": "1/16"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Compare two local clocks",
+      "evidence": "README.md",
+      "substrate": "Stop the same flight at D by starting D empty. Match its next door to the one left after D pays X. Give both copies one grant at X.",
+      "observer": "L and T close setup, then listen during five grants at D. With X vacant, L hears a hit on test three and T on four. With X occupied, only T hears a hit, on test three.",
+      "clock": "Each receiver has its own closing neighbour. Compare the same five questions.",
+      "reading": "Their shared integer is 3 for the catch and 0 for the stopped flight. It stays the same if B is held and they use seven tests. Local funding copies the catch.",
+      "values": [
+        {
+          "label": "Vacant X",
+          "value": "0"
+        },
+        {
+          "label": "Caught at X",
+          "value": "3"
+        },
+        {
+          "label": "Local grant at X",
+          "value": "3"
+        },
+        {
+          "label": "One D grant",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "label": "Turn X toward R",
+      "evidence": "DOORS.md",
+      "substrate": "Repeat the two-clock test on 32 recorded deliveries and four dark or diverted trials. On 28 deliveries X now pays R first.",
+      "observer": "L and T hear the old vacancy pattern whenever the first payment goes to R. A reference with the same three ready doors restores the distinction.",
+      "clock": "Start both copies with one grant at X and one at D. Compare five answers with B working or seven with B held.",
+      "reading": "Subtracting the matched vacant reading gives 3 for every catch and 0 for all four controls. Swapping two references can make a vacancy read 3.",
+      "values": [
+        {
+          "label": "Catches with fixed reference",
+          "value": "4/32"
+        },
+        {
+          "label": "Catches with matched reference",
+          "value": "32/32"
+        },
+        {
+          "label": "Correct negatives",
+          "value": "4/4"
+        },
+        {
+          "label": "Door settings checked",
+          "value": "27"
+        }
+      ]
+    }
+  ]
+}

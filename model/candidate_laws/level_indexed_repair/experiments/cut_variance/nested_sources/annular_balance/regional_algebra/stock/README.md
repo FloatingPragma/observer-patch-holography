@@ -28,6 +28,12 @@ At cut 3 there are two interior records after donor 0, each leaving four distinc
 
 A separately funded one-unit test at 5 reads that distinction. After donor 3, if 6 was funded, 5 pays 12 and 12 receives from 5. If 6 was unfunded, 5 pays 14 and 12 receives from 27. After donor 0, 5 pays 14 and 12 receives from 27 in all eight backgrounds. The first payment from 5 stays inside cut 3 in both cases. The longer route to 12 crosses the cut. The follow-up verifies the bit in the original partition. The completion count uses the original books. [Two positive readings](visibility.py) · [Archived paid probes](../../exit_aperture/README.md)
 
+On this same opening, [home 0 can read the complete interior distinction](inside/README.md) and [home 4 can read all the remaining exterior alternatives](exterior/README.md). Two locally dated reports distinguish all sixteen original preparations. Across four original and sixteen fresh openings, [the smallest fixed interior panels](WITNESSES.md) contain seven, six and four observers for the three cuts. Adding one interior payment to the exterior procedure reveals one extra bit inside while leaving 4's answers unchanged.
+
+## Can a correlation change the entropy without changing average funding?
+
+Change the relative frequency of the sixteen preparations so that every group of three funding choices keeps exactly its original distribution. The [four-choice test](parity/README.md) changes the smallest interior's entropy on opening 1508. Of [sixteen fresh openings](parity/fresh/README.md), two also show a change. On 1524 it equals the change from switching donors. On 1525 it has the opposite sign. These two comparisons predict an independently testable ratio of shell responses under the entropy–area hypothesis.
+
 ## What would an area instrument see?
 
 A [compact-source control](COMPACT.md) compares all 32 historical grant relocations with the inner and outer band predictions. The net change at every exterior station is zero. Grant amount alone predicts equal band means for the spherical exterior response.
