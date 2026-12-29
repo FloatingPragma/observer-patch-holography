@@ -1,0 +1,78 @@
+{
+  "id": "pair-return-job-price",
+  "title": "Who can spend the extra return at 389?",
+  "rows": [
+    "OW-16",
+    "OW-31"
+  ],
+  "preparation": "Release the restored pair one contact apart on complete Level 2. 389 receives the prepaid marks from 138 and 412. Buy named jobs on the same apparatus at the second mark, with the earlier exterior proceeds present in all arms.",
+  "scope": "Local spendable work on this timed trial and its restored 54-payment demand. An effective particle binding energy remains open.",
+  "frames": [
+    {
+      "label": "Buy the same jobs after the second mark",
+      "substrate": "Buy one three-door turn each at 389 and 387. They are non-neighbours. At 390 the first job pays 387 and the next pays 389.",
+      "observer": "Either science deposit alone funds the first job at 390. Both together fund its second job too. 389 can then pay all three neighbours without buying another grant.",
+      "clock": "389 closes at its receipt from 412. Both buyers hold their other contacts until called. Prices are ordered blank, near only, far only, paid pair.",
+      "reading": "The early connected prices at the two buyers have opposite signs.",
+      "values": [
+        {
+          "label": "Price at 389",
+          "value": "1 / 1 / 1 / 0"
+        },
+        {
+          "label": "Price at 387",
+          "value": "3 / 2 / 2 / 2"
+        },
+        {
+          "label": "Connected prices at 389 / 387",
+          "value": "−1 / +1"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Delay the second grant by one entry",
+      "substrate": "Hold the far input until 390 either receives from 389 or pays its first job. After buying the two earlier turns, buy a full three-door turn at 390 itself.",
+      "observer": "A later admission misses the return to 389. The missing grant of buying power is available at 390 instead.",
+      "clock": "The delayed admissions use the actual receiving and issuing marks one entry apart on 390’s local book.",
+      "reading": "The timing moves the buying power between observers and preserves the total price of the three turns.",
+      "values": [
+        {
+          "label": "Early prices at 389 / 387 / 390",
+          "value": "0 / 2 / 1"
+        },
+        {
+          "label": "Late prices at 389 / 387 / 390",
+          "value": "1 / 2 / 0"
+        },
+        {
+          "label": "Total price, early / late",
+          "value": "3 / 3"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Restore the buyers and price the exterior",
+      "substrate": "Complete the prescribed 54 payments among 11 senders and their neighbours, restoring the working balances and doors. Then buy the same 60 exterior jobs as on a copy of the common opening.",
+      "observer": "The exterior buyers save 17 grants. On the pair arm, withholding one restoration grant still clears all prescribed payments but raises 138’s next-turn price by one.",
+      "clock": "The completion and redemption cuts are defined by each buyer’s counted contacts. Science inputs and common preparation are excluded from fresh job funding.",
+      "reading": "The fully restored apparatus credits one unit for each science input, including both units in the paid pair.",
+      "values": [
+        {
+          "label": "Restored funding, blank / near / far / pair",
+          "value": "17 / 16 / 16 / 15"
+        },
+        {
+          "label": "Exterior price, before / after",
+          "value": "58 / 41"
+        },
+        {
+          "label": "Net yield, blank / near / far / pair",
+          "value": "0 / 1 / 1 / 2"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

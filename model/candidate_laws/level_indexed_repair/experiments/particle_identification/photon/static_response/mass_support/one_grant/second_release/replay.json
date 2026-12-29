@@ -1,0 +1,96 @@
+{
+  "id": "continuing-catcher-pulses",
+  "rows": [
+    "OW-30",
+    "OW-31"
+  ],
+  "title": "Does a catcher remember its first arrival?",
+  "preparation": "Admit two single grants at 32670721 on the same six-station ring. A separate motor keeps paying catcher 32670726 through both releases.",
+  "scope": "The earlier paid route predicts the next capture. The alternating arrival bins depend on the guide and the motor setting. A bound transition frequency remains open.",
+  "frames": [
+    {
+      "label": "Compare two releases on one guide",
+      "substrate": "The first deposit stays in its catcher. The source then admits a second grant with the working doors as the first release left them.",
+      "observer": "Catcher 32670726 records the payer on every receipt across 320 openings.",
+      "clock": "The second grant is admitted at the catcher's fifteenth motor mark.",
+      "reading": "Each pulse reaches this catcher equally often. The first hit makes a second hit less likely on these same openings.",
+      "values": [
+        {
+          "label": "First catches",
+          "value": "144"
+        },
+        {
+          "label": "Second catches",
+          "value": "144"
+        },
+        {
+          "label": "Both caught",
+          "value": "22"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Withhold the second flight",
+      "substrate": "Advance each surveyed door by the issues on the first flight. Use the matching solo preparation to predict the later path.",
+      "observer": "The same catcher classifies every second hit as early or late using its own receipts.",
+      "clock": "Two fresh copies postpone the second grant to motor marks 16 and 17. Every predicted path survives both waits.",
+      "reading": "Every early second hit follows a first miss. Every late one follows a first catch.",
+      "values": [
+        {
+          "label": "Early after first miss",
+          "value": "122"
+        },
+        {
+          "label": "Late after first hit",
+          "value": "22"
+        },
+        {
+          "label": "Matched openings",
+          "value": "320"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Change the clock at the same catcher",
+      "substrate": "On the six-station ring every return to the source takes an even number of ring steps before the final outward payment.",
+      "observer": "The isolated releases reach the source's own catcher in seven populated bins, all odd on the faster schedule.",
+      "clock": "Giving the motor one job per science issue instead of a full three-job turn dates precisely the same routes differently.",
+      "reading": "The alternating pattern changes on the catcher clock. Each flight makes one terminal payment.",
+      "values": [
+        {
+          "label": "Fast odd-even contrast",
+          "value": "1"
+        },
+        {
+          "label": "Slower contrast",
+          "value": "11/36"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Follow the longest free flight",
+      "substrate": "Use the same six initial ring doors. Allow their exterior neighbours to forward by giving each one resident before launch.",
+      "observer": "The source receives two returns with the near collectors and five with the farther collectors. Both ends sign every transfer.",
+      "clock": "The source counts incoming receipts. Flight lengths here count contacts along the path.",
+      "reading": "Both unrestricted releases attain the exact ceilings for their respective outlet arrangements.",
+      "values": [
+        {
+          "label": "Near contacts",
+          "value": "13"
+        },
+        {
+          "label": "Far contacts",
+          "value": "38"
+        },
+        {
+          "label": "Far source returns",
+          "value": "5"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

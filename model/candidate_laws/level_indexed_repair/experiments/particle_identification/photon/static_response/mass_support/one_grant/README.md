@@ -30,4 +30,6 @@ The static positive-spectrum implication still applies under its [stated represe
 
 The [three-catcher follow-up](three_clocks/README.md) tests whether separate emitter and detector delays explain directional timing. The [mirror-opening control](reflection/README.md) locates where the guide stops mirroring a single flight.
 
+A [second release on the continuing guide](second_release/README.md) tests what an extra clock interval changes about the next catch.
+
 Run `python3 -IBS read.py` here to check every bilateral book. In the scientific environment, `python -IB acquire.py` replays all 11,520 trials.
