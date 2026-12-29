@@ -70,6 +70,8 @@ On [two successive circuits](charge/circulation/README.md), one extra unit gives
 
 ## Photon
 
+On its first receipt, 2011 can use the signal from 1940 to pay a task immediately. A nearby substitute buys the same task. Independent changes to two face circulations exclude a nonzero quadratic contribution of those two readings to this work under additive source and background offsets. [In-flight work and field controls](photon/flight_field_energy/README.md)
+
 Moving one exterior catcher predicts the entire six-source static response, including a change of 1/1020 at the opposite station. After accounting for measured returns the scalar static equation has zero excess bulk term. All 7,121 paths match on complete Level 1. A memoryless walker has the same average response and distinguishable local histories. [Boundary experiment and propagation control](photon/static_response/README.md)
 
 After 1940 emits a unit, three settings at 2011 steer it to three different counters. Their joint records identify the setting with certainty on the selected arm. A phase applied once on one of two paths permits at most ⅔ under a common input and measurement. [Gate and compensated control](photon/in_flight_phase/README.md)
@@ -111,6 +113,8 @@ The same launcher with the same +1 conserved reading can pay any of three final 
 When two inputs meet twice, observers recover both source readings after the two tasks from [two completed books or three local clocks](charge/loop/local/CLOCK.md) on all 247 pairs of launch sites. For arrivals together, four ways of matching incoming to outgoing excesses still fit the tickets. Exchanging the two arms at fixed output pairing would change a scalar propagation phase by the difference of the couplings times the loop phase. The actual hand increments give zero around the loop. [Identities at two meetings](charge/loop/README.md)
 
 ## Electron, muon and tau
+
+One common receiver gets the same +⅓ from three sources. Sending the work back through its guide decodes the source in 80/81 trials, and one donor with preset doors reproduces all later reports. The complete Level 1 books predict the same decoding. In a separate common-payer test the proposed positive-task stopping energies would require a negative reference mass, while unsigned task savings allow any common mass. Independent two-body stopping measurements can determine mass ratios without an external reference mass or a conversion of receipt ticks into seconds. [Source test](families/common_capture/README.md) · [Measured energy assignments](families/common_capture/PARENT_PRICES.md) · [Mass-ratio prediction](families/common_capture/MASSES.md)
 
 The same release can test the proposed three-corner mass filter twice. At all three corners a 2:1:1 first-passage ratio matches the balanced Koide construction. The second passage gives 54 returns per 729 launches. The proposed repeated filter requires at least 144. Under the positive cyclic filter and a verified coupling to rest mass, three calibrated return rates would determine both independent mass ratios and predict a fourth rate. [Face returns and reconstruction](families/face_returns/README.md)
 
