@@ -7,6 +7,12 @@ report. An independent pulse reveals some delays. It cannot reveal an
 immediate replacement. These are prepared experiments on **level-indexed
 repair v0.1**. The final law remains open.
 
+[Two-component test](PAIRS.md) · Launch both registers at one home.
+On the Level 202 fivefold rings the pair changes the amount of traffic,
+but a serial launch does the same and a one-sided change splits the catches.
+The [size bound](PAIRS.md#how-size-constrains-a-common-response) counts
+where two such paths can reach the same working register.
+
 ## 1, 2a · Six assignments from the same three donors
 
 Extend the [three-catcher experiment](../particle_identification/energy/rest_pair/isotope/spatial/recoil/README.md)

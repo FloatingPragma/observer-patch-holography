@@ -25,3 +25,17 @@ def test_books_collisions_and_clock():
 
 def test_minimum_and_counterexamples():
     assert isolated("limits.py") == ["Successful five-mark placements: 81"]
+
+
+def test_pair_response_and_split():
+    rows = [tuple(map(int, row.split())) for row in isolated("pair_read.py")]
+    assert rows == [(2, 11, 28, 446, 390), (3, 12, 29, 468, 410),
+                    (4, 12, 28, 456, 400), (202, 11, 30, 470, 410)]
+
+
+def test_opposite_lane_reach():
+    lines = subprocess.check_output(
+        [sys.executable, "-IB", str(HERE / "reach.py")], text=True
+    ).splitlines()
+    assert lines[:4] == ["2 320 1 0", "3 1280 2 0", "4 5120 5 240", "5 20480 10 1200"]
+    assert lines[4] == f"202 2919456000 of {20 * 4**202}"
