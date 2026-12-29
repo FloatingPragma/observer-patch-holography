@@ -1,0 +1,5 @@
+# Three paired outlets at the same emitter
+
+Retain the original two-product layout and all holdings. At physical source 33363969 alone set the first door to 0, 1 or 2. Supply exactly two grants before free release, and compare a one-grant and a source-off copy at each setting. Source and both payees must agree on the first two actual tickets through consecutive distinct ports. Independently price all twelve holdings and doors after admission, after the two issues and through capture. In particular, distinguish a first deposit at a vacant exterior catcher from a second holding at an interior recipient.
+
+The three calibrated recipient coefficients, in slot order, predict −⅓, +1 and +⅓. For starting doors 0, 1 and 2, the emitter should retain signed changes 0, −⅔ and +⅔ after issuing two units. Its ordinary stock should return to one in all cases. Treat one fixed full-space momentum direction per port in a common inertial parent rest frame as a separate hypothesis. Test the three-pair consequence without choosing bearings from these prices. No physical opening other than the emitter door is changed.

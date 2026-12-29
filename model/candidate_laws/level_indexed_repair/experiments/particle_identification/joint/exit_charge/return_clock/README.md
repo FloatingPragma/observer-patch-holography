@@ -8,6 +8,10 @@ Two further releases carry opposite signed totals within one contact of the same
 
 A paid current reversal changes the length of both free routes in the same direction. A control that prepares the outgoing doors reproduces the signed capture contrast. Two positive work measurements on the returns also give different ratios. A mass comparison using two momentum-balanced recoils could instead use stopping energies alone. [Reversed current](field/README.md) · [Two measured work channels](inertia/README.md) · [Stopping-energy comparison](inertia/RECOIL.md)
 
+One payer can also release both signs. Its two first recipients each hold a separately payable unit, and their signed changes add to zero. A second grant delayed until the first capture gives identical combined science books and final prices. [Common emitter and staggered control](two_products/README.md)
+
+On the positive return and diversion, a second observer can bracket the middle receipt and issue without changing either scientific ticket. An exterior bypass reproduces the second observer’s entire book. [Clock, funding and bypass](interval/README.md)
+
 | Reading at release | Source | Middle station, credits 1 and 2 | Turnaround payer | Catcher after return | Catcher if diverted |
 |---|---:|---:|---:|---:|---:|
 | +⅓ | 32670721 | 33358336 | 33363969 | 33358343 | 33363974 |

@@ -1,0 +1,5 @@
+# Can an independent paid clock enclose the middle station’s first receipt and issue?
+
+Start from the positive return and tip diversion at 33358336. First inspect the untouched bilateral books and the physical order of its three potential payers. Test a prearmed direct clock payment from its outer neighbor during the source release. Record its actual place in the local book and any change of work.
+
+For an outer bracket, prepare an exterior observer 33358361 with one trigger route to the original source and a common reporting neighbor beyond both possible catchers. Release a single grant at 33358348 and stop on the observer’s second receipt. Verify the middle station’s original source receipt, first issue and local payment ordinals, comparing both scientific variants. On copies of the observed cuts, purchase work panels at the ring and catchers. Keep an interrupted report and a one-door bypass giving the same report with no middle passage as controls. These operations can establish causal inclusion on the exterior clock. Its proper duration, rate relative to the middle station and the interior delay require separate calibration.
