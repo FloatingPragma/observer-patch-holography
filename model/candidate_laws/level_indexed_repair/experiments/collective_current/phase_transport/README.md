@@ -10,6 +10,9 @@ A [comparison across the panel](LIFT.md) rejects those
 partial launches and tests whether two or three changes
 that meet continue to move together. A [stationary pair](PROBE.md)
 in different traffic removes the first passing signal.
+On [six stripes](MOVING.md) two changes meet, split and
+meet again at a new reader. An intervention removes one
+branch while either single launch gets through.
 
 One unit moved and two first doors turned at launch. Their
 combined effect can travel indefinitely in a repeating

@@ -147,3 +147,19 @@ def test_one_missing_signature_in_fresh_trains():
     for t in (4, 8, 12, 16, 20):
         assert paths[t + 2][2, 1] == 1
     assert paths[-1] == probe["closed"](63, 23)
+
+
+def test_six_stripe_joint_orbit_and_two_challenges():
+    moving = run_path(str(ROOT / "moving.py"))
+    table = moving["TABLE"]
+    core, first = moving["routes"]["cycles"](table, 1)
+    _, second = moving["routes"]["cycles"](table, 1, core)
+    assert first & second == {(18, 0)}
+    assert moving["certificate"]()[10] == {(0, 0): 2}
+    for launch, meetings in [(1, (1, 1)), (2, (1, 1)), (3, (2, 2)), (7, (1, 1)), (11, (2, 1))]:
+        frames = moving["route"](launch, 18)
+        assert (frames[10][0, 0], frames[18][3, 0]) == meetings
+    assert moving["audit"]() == {
+        "books": 9432, "openings": 144, (1, 0): 36, (1, 1): 84, (1, 2): 24,
+        (2, 0): 18, (2, 1): 48, (2, 2): 6,
+    }

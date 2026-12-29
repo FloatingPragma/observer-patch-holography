@@ -29,18 +29,19 @@ def trials(train=False):
     yield from product(levels, range(3), (False, True), range(64 if train else 16))
 
 
-def rim(level, rotation):
+def rim(level, rotation, radius=3):
     disc, xy, _ = lab["chart"](level, rotation)
-    return {xy[h]: disc.sparse(h) for h in sorted(xy) if disc.distance[h] <= 3}
+    return {xy[h]: disc.sparse(h) for h in sorted(xy) if disc.distance[h] <= radius}
 
 
-def capture(template, design, reverse, stop):
+def capture(template, design, reverse, stop, *, radius=3, hands=HANDS,
+            counts=(1, 1, 2, 2), changes=SOURCES):
     from engine import Settlement, VERSION
 
     assert VERSION == "level_indexed_repair/0.1"
     level, rotation, descending, setting = design
     disc, xy, offset = lab["chart"](level, rotation)
-    assert disc.radius >= stop + 3
+    assert disc.radius >= stop + radius
     a, index = template(level, reverse)
     hand, stock = a.hand.copy(), a.stock.copy()
     priority = a.priority.copy()
@@ -53,10 +54,10 @@ def capture(template, design, reverse, stop):
         u = 2 * index[h] + parity
         assert stock[u] == 1 and not a.mask[u]
         by_position[xy[h]] = u
-        hand[u] = (HANDS[parity][b % 4] - offset[h]) % 3
+        hand[u] = (hands[parity][b % len(counts)] - offset[h]) % 3
         if not parity:
-            stock[u] += (1, 1, 2, 2)[b % 4]
-    for i, (r, y, x, sign) in enumerate(SOURCES):
+            stock[u] += counts[b % len(counts)]
+    for i, (r, y, x, sign) in enumerate(changes):
         if setting & (1 << i):
             for point in (r, y):
                 u = by_position[point]
@@ -67,7 +68,7 @@ def capture(template, design, reverse, stop):
     bank = Settlement(replace(a, hand=hand, stock=stock, priority=priority))
     bank.advance(limit=stop, reverse=reverse)
     assert not bank.settled
-    panel = [by_position[x] for x in rim(level, rotation)]
+    panel = [by_position[x] for x in rim(level, rotation, radius)]
     words = [bank.words(u).tobytes() for u in panel]
     bank.advance(reverse=reverse)
     assert bank.settled

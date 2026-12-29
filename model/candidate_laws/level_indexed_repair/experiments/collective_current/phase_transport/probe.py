@@ -87,12 +87,17 @@ def closed(setting, t):
 
 def check_word_prediction(design, books, stop):
     """Use the predicted signed paths to reconstruct every word in the panel."""
-    level, rot, desc, setting = design
+    setting = design[3]
+    frames = [closed(setting, t) for t in range(-2, stop)]
+    assert route(setting, stop) == frames
+    check_paths(design, books, stop, TABLE, frames)
+
+
+def check_paths(design, books, stop, table, frames):
+    level, rot, desc, _ = design
     _, xy, offset = run["lab"]["chart"](level, rot)
     homes = {x: h for h, x in xy.items()}
     sides = routes["calc"]["lift"]["neighbours"]
-    frames = [closed(setting, t) for t in range(-2, stop)]
-    assert route(setting, stop) == frames
     for x, word in books.items():
         h = homes[x]
         lane = sum(x) % 3
@@ -102,7 +107,7 @@ def check_word_prediction(design, books, stop):
             read["near"](h), reverse=desc)
         for t in range(stop):
             def pays(z):
-                hand, n = TABLE[t % 2][z[1] % 4]
+                hand, n = table[t % 2][z[1] % len(table[0])]
                 if t % 4 >= 2:
                     hand, n = hand + n, 3 - n
                 old = frames[t].get(z, 0)

@@ -7,6 +7,7 @@ travels without joint dispatch. Changing to four stripes
 allows a [stationary pair](PROBE.md) with repeated joint
 dispatch. A moving pattern with an exact nonzero translation
 period still cannot have such a meeting on either family.
+[Six stripes](MOVING.md) allow it.
 
 This is a calculation on [level-indexed repair v0.1](../../../SPEC.md).
 The final law remains open. Use the regular chart, no
