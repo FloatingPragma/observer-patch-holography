@@ -8,6 +8,10 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "energy/rest_pair/isotope/spatial/differential_recoil/read.py",
+    "energy/rest_pair/isotope/spatial/differential_recoil/calibration/read.py",
+    "energy/recoil/equal_impulse/read.py",
+    "energy/rest_pair/isotope/spatial/recoil/balance/read.py",
     "propagation/ordinary_front/single_issue/unprepared/concurrent_clock/segment/range/calibration.py",
     "propagation/ordinary_front/single_issue/unprepared/concurrent_clock/segment/range/read.py",
     "families/face_returns/bounded_charge/unforced/returns/in_flight_response/read.py",
@@ -307,6 +311,10 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "energy/rest_pair/isotope/spatial/differential_recoil/acquire.py",
+    "energy/rest_pair/isotope/spatial/differential_recoil/calibration/acquire.py",
+    "energy/recoil/equal_impulse/acquire.py",
+    "energy/rest_pair/isotope/spatial/recoil/balance/acquire.py",
     "propagation/ordinary_front/single_issue/unprepared/concurrent_clock/segment/range/held.py",
     "propagation/ordinary_front/single_issue/unprepared/concurrent_clock/segment/range/acquire.py",
     "families/face_returns/bounded_charge/unforced/returns/in_flight_response/acquire.py",

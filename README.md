@@ -502,7 +502,7 @@ The [paper index](paper/README.md) adds the companion papers on
   theorems give the algebra of the Standard Model forces for a supplied
   response of the ports and say which lasting patterns observers can tell
   apart. Observers follow one free work unit from issue to capture. In a
-  mounted chamber they measure the inertia of three orbital preparations.
+  mounted chamber they resolve unequal recoil of two frequency-selected packets.
   Identifying individual photons and determining rest-mass ratios of different
   charged leptons remain open. The
   [particle register](model/candidate_laws/level_indexed_repair/experiments/particle_identification/README.md)
