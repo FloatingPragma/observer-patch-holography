@@ -31,6 +31,8 @@ The zero-transverse test has a wider geometric domain. On any regular sphericall
 
 Chords and trajectory tangents can differ. For example, three strict triangle lengths can also be the shortest arcs between three points on one great circle whose circumference is their perimeter. All three shortest arcs lie on one curve despite a positive Euclidean chord-triangle determinant. An independent tangent or angular measurement would decide whether the paid chord convention describes the physical incidence. [Previously derived spherical optical comparison](../../ow26_closure/retained_source/shell_balance/marker_flights/bearings/README.md)
 
+If the stations are allowed to occupy different great circles, their [six ranges admit either an acute or an obtuse arrival](tangent/README.md) in round three-space.
+
 At four visited stations the six work prices rule out one common great-circle fit even allowing a 24% error on each length. On the part of the flight after B, the surveyed stations 29, 18 and C also fail the radial-axis test for a free flight from B on one common spherically symmetric slice with the work prices as intrinsic ranges. [Four-station distance comparison](RADIAL.md)
 
 Run `python3 -ISB read.py` to check the [survey books](books.json.gz), independent source bids, actual incoming doors and exact determinants. Run `python3 -IB acquire.py` in the simulator environment to reproduce both collars. [Registered comparisons](PLAN.md)
