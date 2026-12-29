@@ -30,3 +30,5 @@ There is a separate test specific to *first-order* entropy stationarity. Form mi
 A [different eight-admission source selection](MIDPOINT.md) produces a full bit in 4's annular journal and in a matched independently paid 13-door net-count reading at 43. This provides a way to repeat the test before installing the long flight survey. These comparisons give measurable controls on a proposed gravity source. Connecting that source to proper ranges, freely released probes and lensing remains open.
 
 Run `python3 -ISB flights.py`, `reports.py`, `midpoint.py` and `weighted.py` with the same flags. The NumPy-enabled simulator runs `python3 -IB relay.py` to repeat the sixteen ordinary source preparations, 64 round trips and their witness reports. Run `lake env lean <path to MixtureCapacity.lean>` from the repository's Lean environment.
+
+[One echo on the actual surveyed histories](range_test/README.md) compares the same request and response on the two preparations whose distinctive payees were 153 and 105.

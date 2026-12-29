@@ -1,0 +1,80 @@
+{
+  "curveFrequencies": {
+    "classes": 6,
+    "entropyGainNats": [
+      0.00635618824,
+      0.00635618825
+    ],
+    "totalFreshGrantsForFourteenthPaymentAt6": [
+      8424,
+      8414
+    ]
+  },
+  "finalFundingReceivedSpentAvailable": {
+    "3": [
+      24,
+      4,
+      12,
+      16
+    ],
+    "6": [
+      48,
+      12,
+      24,
+      36
+    ]
+  },
+  "gatesByPlacement": {
+    "constant": {
+      "tenAt3": 16,
+      "thirtyAt6": 16
+    },
+    "paid": {
+      "tenAt3": 8,
+      "thirtyAt6": 4
+    }
+  },
+  "heldBudgets": 128,
+  "heldOneGrantRescues": 64,
+  "initiallyPositiveCases": {
+    "10/constant": [
+      10,
+      30
+    ],
+    "10/paid": [
+      8,
+      30
+    ],
+    "11/constant": [
+      10,
+      30
+    ],
+    "11/paid": [
+      10,
+      30
+    ],
+    "2/constant": [
+      10,
+      30
+    ],
+    "2/paid": [
+      8,
+      26
+    ],
+    "3/constant": [
+      10,
+      30
+    ],
+    "3/paid": [
+      10,
+      26
+    ]
+  },
+  "isolatedWorkers": 2,
+  "localRefusals": 256,
+  "modes": 2,
+  "nativePaidContacts": 4768,
+  "placements": 16,
+  "rechargedContacts": 768,
+  "surveys": 4
+}
