@@ -44,6 +44,12 @@ The eighteenth probe of the second caller gives three inward payments for the bl
 
 This comparison ties the optical response to the independently weighed source and identifies a joint routing effect on the same preparation. A proposed direct, linearly calibrated measurement of a weak-field acceleration component would have to pass superposition in its linear regime. A thresholded detector, an acceleration magnitude, or a field-dependent trajectory can itself respond nonlinearly. The observed crossing count therefore needs its own transfer to calibrated acceleration or bending before it can test the gravitational field equations.
 
+## Can we weigh each deposit by its pull?
+
+An exterior observer sent a grant through all three source sites and received both B's and C's marks on its next receipt. [One measured interval bounds three local clock intervals and two distances](CLOCK_RANGE.md). This return occurred after the probes filled the source vacancies.
+
+The same exterior meters identify A alone, A+B and A+C. A [three-preparation comparison](SOURCE_SWAP.md) shows how a local observer could use two calibrated ranges to weigh B relative to C by their effects on a released probe. A second observer at a different measured angle supplies a test of the inverse-square law. Both observers can keep their own clock units.
+
 ## Replay
 
 Run `python3 -ISB read.py` here for the independent ticket checks, measured blank calibration, forecasts and decoding. Native replays use NumPy, a C compiler and the reference-law dependencies. Run `python3 -IB acquire.py`, `python3 -IB profile.py`, `python3 -IB address.py forecast`, `python3 -IB address.py observe`, `python3 -IB crossing.py forecast`, `python3 -IB crossing.py observe` and `python3 -IB sealed.py`. For the finite balance and monotonicity implications run `lake env lean /path/to/Balance.lean` in the RER Lean project.
