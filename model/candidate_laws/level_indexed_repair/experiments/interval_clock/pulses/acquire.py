@@ -5,13 +5,18 @@ from dataclasses import replace
 from functools import lru_cache
 import gzip
 from hashlib import sha256
+from itertools import combinations
 import json
 from pathlib import Path
 import runpy
+import sys
 
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parents[5]))
+from model.candidate_laws.level_indexed_repair.experiments.paired_ticks.acquire import registration
+
 LAB_DIR = HERE.parents[1] / "particle_identification/photon/charged_target/pulse_dates"
 BASE = runpy.run_path(str(LAB_DIR / "acquire.py"))
 LAB, RIG, NEAR = (BASE[s] for s in ("LAB", "RIG", "NEAR"))
@@ -25,17 +30,25 @@ AMBIGUOUS = (
 
 
 @lru_cache(maxsize=3)
-def opening(width, door, origin, tagged):
+def opening(width, door, origin, tagged, instrument=False):
     sign = (1, -1, 0)[door]
     a, ids = LAB["setup"](width, 1, sign, "flight", A)
     hand, mask, stock = a.hand.copy(), a.mask.copy(), a.stock.copy()
     assert not mask.any() and int(hand[ids[T]]) == door
     for u, v in ((B, T), (H, B)):
         hand[ids[u]] = NEAR(u).index(v)
+    if instrument:
+        hand[ids[B]] = NEAR(B).index(H)
     if tagged:
         mask[ids[T]], mask[ids[W]], mask[ids[H]] = 1, 4, 2
     stock[ids[1940 if origin == "flight" else A]] += 1
-    bank = LAB["SP"]["Settlement"](replace(a, stock=stock, hand=hand, mask=mask))
+    a = replace(a, stock=stock, hand=hand, mask=mask)
+    if instrument:
+        a, f = registration(a, ids[H], ids[W])
+        ids = {site: int(f[i]) for site, i in ids.items()}
+        assert ids[H] == 0 and ids[W] == a.bea
+        assert all(a.address(i) == [str(s//2), s % 2] for s, i in ids.items())
+    bank = LAB["SP"]["Settlement"](a)
     if origin == "flight":
         original = RIG["ARCHIVE"][str(A)]["trials"][f"1/{sign}/flight"]["science"]
         path = BASE["READ"]["path_of"](original, 1940)
@@ -57,11 +70,14 @@ def opening(width, door, origin, tagged):
     return bank, ids
 
 
-def expose(width, door, origin, turns, lag=(), tagged=False, wait=False):
-    base, ids = opening(width, door, origin, tagged)
+def expose(width, door, origin, turns, lag=(), tagged=False, wait=False, timer=None):
+    base, ids = opening(width, door, origin, tagged, timer is not None)
     extra = {ids[A]: 9, ids[B]: 39}
     if tagged:
         extra[ids[H]] = 1
+    if timer:
+        assert not tagged and timer in ("before", "after")
+        extra[ids[H]] = 26
     bank = LAB["reserve"](base, extra)
     LAB["admit"](bank, extra, limit=0)
     active = {A, B, H, T, W}
@@ -92,8 +108,16 @@ def expose(width, door, origin, turns, lag=(), tagged=False, wait=False):
     for tick in range(1, 14):
         if tagged and tick == 3:
             pay(H)
-        pay(B, 3)
+        if timer:
+            pay(B)
+            if timer == "before":
+                pay(H, 3)
+            pay(B, 2)
+        else:
+            pay(B, 3)
         reply()
+        if timer == "after":
+            pay(H, 3)
         if tick in turns:
             pay(A, 3)
             reply()
@@ -101,13 +125,27 @@ def expose(width, door, origin, turns, lag=(), tagged=False, wait=False):
     changed = np.flatnonzero(bank.credit + bank.debit != before)
     words = {names[u]: bank.words(u)[before[u]:].tobytes().hex() for u in changed}
     assert int(bank.credit[ids[W]]) == len(reports)
-    assert sum(map(len, words.values())) == 4*(39+9+17+int(tagged))
+    assert sum(map(len, words.values())) == 4*(39+9+17+int(tagged)+39*bool(timer))
+    if timer:
+        reports = bank.front[1, :len(reports)].tolist()
     # Keep the readout cut fixed and allow all outstanding traffic to clear.
     bank.advance()
     assert bank.settled and not (bank.stock[:-1] > 1).any()
     assert all(bank.words(ids[v])[before[ids[v]]:].tobytes().startswith(bytes.fromhex(w))
                for v, w in words.items())
     return [words, reports]
+
+
+def clocks(width):
+    result = []
+    for d in range(3):
+        for bins in combinations(range(1, 13), 3):
+            trial = expose(width, d, "flight", bins, timer="before")
+            late = (expose(width, d, "flight", bins, timer="after")
+                    if bins in TRAINS.values() else None)
+            result.append([d, bins, trial, late])
+        print("Replayed timing", width, d, flush=True)
+    return result
 
 
 def collect(width):
@@ -131,15 +169,13 @@ if __name__ == "__main__":
         raise SystemExit("Enable assertions.")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true")
-    parser.add_argument("--first", action="store_true")
+    parser.add_argument("--clocks", action="store_true")
     opt = parser.parse_args()
-    if opt.first:
-        print(expose(2, 0, "flight", TRAINS["two"]))
-        raise SystemExit
-    sample = collect(2)
-    assert sample == collect(3)
+    build = clocks if opt.clocks else collect
+    sample = build(2)
+    assert sample == build(3)
     raw = json.dumps(sample, sort_keys=True, separators=(",", ":")).encode()
-    file = HERE / "books.json.gz"
+    file = HERE / ("timed.json.gz" if opt.clocks else "books.json.gz")
     if opt.record:
         with file.open("xb") as out:
             out.write(gzip.compress(raw, mtime=0))
