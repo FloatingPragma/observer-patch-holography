@@ -513,10 +513,10 @@ The [paper index](paper/README.md) adds the companion papers on
   [gauge and anomaly calculation](model/candidate_laws/level_indexed_repair/experiments/particle_identification/families/chiral_count/flavour/README.md) gives exactly three ordinary left lepton doublets
   given a three-state flavour measurement and three bounds on the coupling slopes.
   A conjugate-colour measurement then selects the full three-generation charged roster.
-  Observers trace one work unit through a collision. In a mounted chamber they distinguish
-  two free packets and predict their unequal recoil from their shapes.
-  Identifying individual photons requires a quantum electromagnetic response.
-  Distinguishing the electron from heavier leptons requires rest masses. The
+  A [timed release](model/candidate_laws/level_indexed_repair/experiments/particle_identification/photon/polarization/flight_analyser/complementary/README.md) reproduces three axial polarization tables on paired source mixtures.
+  The four-mark preparation and an ideal photon predict different readings at an oblique angle.
+  In a mounted chamber, two packet shapes predict their unequal recoil. Identifying
+  the electron requires an independently measured rest-mass ordering. The
   [particle register](model/candidate_laws/level_indexed_repair/experiments/particle_identification/README.md)
   gives the measurements and controls.
 - **The 31 OpenWave criteria.** [OpenWave](https://github.com/openwave-labs/openwave)
