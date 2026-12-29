@@ -1,0 +1,29 @@
+# What remains after the work returns to X?
+
+**Six consecutive payments brought the released work back to X. Every one of the fourteen surveyed stations recovered its holding. Two stations retained opposite changes on a previously calibrated three-valued meter.** R = 32676866 recorded +1 and its payer O = 32670725 recorded −1. X recorded zero change over the circuit. Each station's next payable tasks test its predicted signed reading. [Native acquisition](moving_charge.py) · [Bilateral tickets and price panels](moving_charge.json.gz) · [Independent reader](moving_charge_read.py)
+
+### Preparation and clocks (2a, 2b)
+
+Send the [counted optical release from 1940](CATCH.md) to the vacant catch at X = 32676889. After it settles, give X one further grant and leave every station free to serve. Compare with the short B substitute, a flight diverted to N, and a dark trial. Each receiving station dates the next payment on its own incoming-receipt clock. Challenge the next tasks at all fourteen stations on separate copies before the grant, immediately after it, after each paid contact, and after clearance. This measures the holdings and next payable doors without changing the observed path. “Contact 6” means the sixth matched pair of tickets on this path. Its duration and geometric length are uncalibrated.
+
+The two captured preparations have the same first eight contacts. Both pass through
+
+$$ X \to L \to 32670739 \to 32670748 \to O \to R \to X \to D \to B.$$
+
+Here L = 32676876, D = 32676894 and B = 32676891. X records the return on its second incoming receipt, and D then records its own second receipt. The two preparations later take different routes. The dark and diverted preparations stay silent after the same grant at X. Both optical circulations and both physical collars reproduce the comparisons. There are 46 paid contacts per collar across twelve trials. The challenge adds a unit after capture. The tickets leave the identity of the stored and admitted units unresolved.
+
+### A signed reading survives the circuit
+
+Use the [independent three-valued calibration](../../../charge/README.md) with R positive. A payment from a station of weight $q_u$ to its neighbour of weight $q_v$ lowers the payer’s local account by $q_v$ and raises the receiver’s by $q_v$. Both the holding and next door enter each local account. On the six-station circuit only R has nonzero holding weight, $q_R=+1$ modulo three. The moving excess therefore gives zero at L, +1 at R, and zero upon returning to X. The next landing gives −1 at D.
+
+Immediately after the grant and after the return, every holding agrees across the two panels. Each of the six payers has advanced one door. Including the calibrated door term, O retains −1, R retains +1, and every other surveyed account has zero change. One payment later, X gains +1 and D gains −1 while the O and R readings persist. Each local difference can be checked with its own prices. Combining the readings compares corresponding tickets across the four stations. These signs are exact in the protected three-valued account. Identifying a physical electric current requires an independent interaction on this excitation.
+
+### Where a signed response could follow the moving work
+
+The separate [restored-turn detector](INLET_SOURCES.md) sets the holding responses at D and X to $d=1$ and $x=3$. Let $l,r$ denote its gains at the two other neighbours of X. X’s measured full turn requires $l+r=3x-d=8$. The same free path first enters L and R before either of them makes a payment. At those arrivals their doors stay fixed and their accounts increase by $l$ or $r$. At least one of these first landings differs from $x$ by one D unit or more. If one landing measures exactly 3, the other measures 5. The first landing at D measures 1. These conclusions hold for every gain split that preserves the turn and for a source-independent gain at each receiving station.
+
+On either of the two published wirings, $l=8$ and $r=0$. At the seventh contact, when the extra holding is at D, its entire one-contact neighbourhood consists of D, X, B and N. Compare with the parked copy **before the grant**. B and N have unchanged doors and holdings. X has its old holding after paying L and D and receiving back from R. Its door term has changed by $(x-l)+(x-d)$. D has gained $d$. The neighbourhood’s total change is **$2x-l=-2$**. At admission the neighbourhood around X registered **+3** from that same grant. These measurements price a region moving with the work. Conservation of the initial +3 on this meter would require another +5 outside D’s neighbourhood. A wider charge distribution and a different electric observable remain compatible with the experiment.
+
+There is a further conditional comparison for any extension of the signed gains that obeys the same local conservation rule at R while it works. When the work returns to X, the increments since admission at X and R are $x-l$ and $r-x$. Their difference, R minus X, is $l+r-2x=x-d$, exactly **two D units**, independent of all intervening gains. The two signed wirings calibrated R as a held counter. Applying their gains to R’s subsequent issue requires checking that extension. The three-valued comparison above already prices R’s issue independently. [Finite relations](CatchMotion.lean)
+
+The work transfer, the retained signs and the provisional signed charge at the catch give different predictions on one tracked path. Testing whether a larger moving region contains the same physical charge calls for a calibrated electric interaction whose reach is known and whose reading survives a change of route. Distinguishing charged leptons then requires an independent energy or recoil reading on the charged target. [Joint photon and charged-lepton field test](../../../joint/weak_weights/LEPTON.md) · [Two-angle mass test](../../../joint/pair_line/TWO_ANGLES.md)

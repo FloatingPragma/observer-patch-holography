@@ -20,4 +20,10 @@ theorem crossed_sources {b l r : ℝ} (turn : l+r=8) :
   linarith [le_abs_self (l-b), le_abs_self (r-b),
             le_max_left |l-b| |r-b|, le_max_right |l-b| |r-b|]
 
+/-- A signed local account at R must obey the same balance on issue as at X. -/
+theorem loop_difference {d x l r : ℝ} (turn : 3*x=d+l+r) :
+    (r-x)-(x-l)=x-d := by linarith
+
+theorem near_D (d x l : ℝ) : (x-l)+(x-d)+d=2*x-l := by linarith
+
 end OPH.CatchMotion

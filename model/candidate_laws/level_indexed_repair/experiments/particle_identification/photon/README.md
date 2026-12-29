@@ -4,6 +4,8 @@
 
 One counted release from 1940 can reach a separately signed target across more than 5,000 verified contacts. On arrival it produces +1 at the target and −1 at its last payer. A local payment reproduces this separation with the optical faces quiet. [Two incident directions, shutter and local controls](charged_target/README.md)
 
+When one new grant releases the caught work at X, six payments bring it back. The fourteen surveyed stations recover their holdings, while two retain opposed readings on a calibrated three-valued meter. [Following the circuit and measuring its signed traces](charged_target/converted_pair/MOBILE.md)
+
 A single grant reached observer 1765 after four returns even when every installed port generator was set to zero. The complete tickets agreed across all three actuator settings. An explicit command at the instrument distinguished the settings. A single-contact measurement on an independently prepared probe would test whether the tracked excitation experiences that action. [Actuator intervention and forecast](gateways/actuation/README.md) · [Two-path comparison](gateways/README.md)
 
 At 1285 an incident seed triggered two payments on the emitter’s first receipt credit. At the absorbing counters the additional payment went to the output opposite the seed’s own output on all four settings. [Seeded release, counted outputs and timing control](seeded_emission/README.md)
