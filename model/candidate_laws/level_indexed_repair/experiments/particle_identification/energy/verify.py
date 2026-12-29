@@ -7,6 +7,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "rest_pair/verify.py",
     "recoil/read.py",
     "recoil/controls.py",
     "guide_balance/check.py",
@@ -57,6 +58,10 @@ if __name__ == "__main__":
     for name in READERS:
         subprocess.run([sys.executable, "-I", "-S", "-B", str(HERE / name)], check=True)
     if args.native:
+        subprocess.run(
+            [sys.executable, "-IB", str(HERE / "rest_pair/verify.py"), "--native-only"],
+            check=True,
+        )
         subprocess.run(
             [sys.executable, "-B", str(HERE / "flight/returns/acquire.py"), "--fine"],
             check=True,
