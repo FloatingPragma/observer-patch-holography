@@ -98,4 +98,23 @@ theorem feedback_reachable (a n k : ℕ) (R : ℕ → ℕ) (ha : 1 ≤ a) (ha' :
     have h := oneRefund k
     omega
 
+
+/-- Seven pooled inputs force both staged counters to issue at least once.
+    Their starting holdings are arbitrary natural numbers. -/
+theorem seven_exposes_doors {n a p r : ℕ} (enough : 7 ≤ n)
+    (ha : 1 ≤ a) (ha' : a ≤ 3) :
+    1 ≤ p+n-1 ∧ 1 ≤ r+hits a (p+n-1)-1 := by
+  have sent : 2 ≤ hits a (p+n-1) := (at_least a (p+n-1) 1 ha ha').2 (by omega)
+  omega
+
+/-- A paid issue followed by exhaustion leaves one resident. The measured
+    incoming and outgoing totals then determine the unknown initial holding. -/
+theorem infer_holding {initial received issued : ℕ} (paid : 0 < issued)
+    (cleared : issued = initial+received-1) :
+    initial = issued+1-received := by omega
+
+/-- At six inputs the most delayed upstream door and an empty resident at each
+    counter give only one onward payment. No downstream door is exposed. -/
+theorem six_hides_door : hits 3 (6-1) = 1 ∧ hits 3 (6-1)-1 = 0 := by decide
+
 end OPH.ThresholdMultiplicity

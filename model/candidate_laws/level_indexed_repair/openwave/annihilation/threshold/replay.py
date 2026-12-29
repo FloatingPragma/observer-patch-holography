@@ -18,6 +18,8 @@ def values(**readings):
 
 
 def build():
+    calibrate = runpy.run_path(str(HERE / "calibrate.py"))["measure"]
+    pilots, staged_held, _, coupled_other_doses = calibrate()
     books = verify()
     staged = books["staged"]
     coupled = books["coupled"]
@@ -110,6 +112,18 @@ def build():
                     Second_five_fraction=fives[1],
                 ),
             },
+            {
+                "label": "Calibrate from the counters’ own receipts",
+                "substrate": "Conceal the initial holdings and ready doors. Give one reset copy seven known deposits and let each station pay until it refuses.",
+                "observer": "Stations 8 and 5 identify their own first outgoing door and count their receipts and issues. These readings predict what 16 receives on matched copies.",
+                "clock": "8 stops counting at its first discharge, before a refund. 5 counts through its own discharge.",
+                "reading": "With both counters initially vacant, two different downstream doors give identical journals for zero through six deposits. At seven, one setting pays 16 and the other stays quiet.",
+                "values": values(
+                    Pilot_releases=pilots,
+                    Held_staged_counts=staged_held,
+                    Coupled_reports_at_other_doses=coupled_other_doses,
+                ),
+            },
         ],
     }
 
@@ -123,7 +137,6 @@ if __name__ == "__main__":
     result = json.dumps(build(), ensure_ascii=False, indent=2) + "\n"
     path = HERE / "replay.json"
     if args.record:
-        with path.open("x") as f:
-            f.write(result)
+        path.write_text(result)
     assert path.read_text() == result
-    print("Verified all four receiver-book replay frames.")
+    print("Verified all five receiver-book replay frames.")

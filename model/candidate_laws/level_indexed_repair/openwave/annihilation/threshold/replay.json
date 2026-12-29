@@ -78,6 +78,27 @@
           "value": "21/85"
         }
       ]
+    },
+    {
+      "label": "Calibrate from the counters’ own receipts",
+      "substrate": "Conceal the initial holdings and ready doors. Give one reset copy seven known deposits and let each station pay until it refuses.",
+      "observer": "Stations 8 and 5 identify their own first outgoing door and count their receipts and issues. These readings predict what 16 receives on matched copies.",
+      "clock": "8 stops counting at its first discharge, before a refund. 5 counts through its own discharge.",
+      "reading": "With both counters initially vacant, two different downstream doors give identical journals for zero through six deposits. At seven, one setting pays 16 and the other stays quiet.",
+      "values": [
+        {
+          "label": "Pilot releases",
+          "value": "72"
+        },
+        {
+          "label": "Held staged counts",
+          "value": "720"
+        },
+        {
+          "label": "Coupled reports at other doses",
+          "value": "360"
+        }
+      ]
     }
   ]
 }
