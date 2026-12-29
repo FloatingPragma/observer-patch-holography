@@ -17,3 +17,7 @@ Independently, release the same 21 fresh units (11 at 26, ten at 144) as in the 
 The intervention changes how subsequent units are serviced. Its timing effect depends on the initial preparation. Interpreting this as gravitational attraction would require, among other things, a physically calibrated source energy, proper range, free motion and an independently determined coupling. No such calibration is included in these measurements.
 
 Run `python3 -ISB read.py` for both independent readouts and `python3 -IB acquire.py` to reproduce all six continuing-bank measurements from the enrolled cut. [Native journals](books.json.gz)
+
+[An independent timing test at equal dose](order_tag/README.md) tests which of the two sources supplied a unit while the seventh elapsed count ties.
+
+The [parked-source control](parked/README.md) holds the same spendable unit at the catcher throughout the later probe. The entire probe then matches the blank. The earlier timing change depends on the payment’s passage.

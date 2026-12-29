@@ -1,0 +1,141 @@
+{
+  "displacementError": "3/50",
+  "inward": [
+    "1/100",
+    "7/100"
+  ],
+  "shellControls": {
+    "constantInward": {
+      "centreToShellRodLengths": [
+        "2",
+        "3",
+        "5"
+      ],
+      "circumferencesOverTwoPi": [
+        "2",
+        "3",
+        "5"
+      ],
+      "initialInwardRadarAccelerations": [
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "radarRadii": [
+        "2",
+        "3",
+        "5"
+      ],
+      "radiusSquaredTimesAcceleration": [
+        "1",
+        "9/4",
+        "25/4"
+      ],
+      "stationClockRates": [
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    "inverseSquare": {
+      "centreToShellRodLengths": [
+        "2",
+        "3",
+        "5"
+      ],
+      "circumferencesOverTwoPi": [
+        "2",
+        "3",
+        "5"
+      ],
+      "initialInwardRadarAccelerations": [
+        "1/4",
+        "1/9",
+        "1/25"
+      ],
+      "radarRadii": [
+        "2",
+        "3",
+        "5"
+      ],
+      "radiusSquaredTimesAcceleration": [
+        "1",
+        "1",
+        "1"
+      ],
+      "stationClockRates": [
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    "noFall": {
+      "centreToShellRodLengths": [
+        "2",
+        "3",
+        "5"
+      ],
+      "circumferencesOverTwoPi": [
+        "2",
+        "3",
+        "5"
+      ],
+      "initialInwardRadarAccelerations": [
+        "0",
+        "0",
+        "0"
+      ],
+      "radarRadii": [
+        "2",
+        "3",
+        "5"
+      ],
+      "radiusSquaredTimesAcceleration": [
+        "0",
+        "0",
+        "0"
+      ],
+      "stationClockRates": [
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    "outward": {
+      "centreToShellRodLengths": [
+        "2",
+        "3",
+        "5"
+      ],
+      "circumferencesOverTwoPi": [
+        "2",
+        "3",
+        "5"
+      ],
+      "initialInwardRadarAccelerations": [
+        "-1/4",
+        "-1/9",
+        "-1/25"
+      ],
+      "radarRadii": [
+        "2",
+        "3",
+        "5"
+      ],
+      "radiusSquaredTimesAcceleration": [
+        "-1",
+        "-1",
+        "-1"
+      ],
+      "stationClockRates": [
+        "1",
+        "1",
+        "1"
+      ]
+    }
+  },
+  "unresolved": [
+    "0",
+    "3/50"
+  ]
+}

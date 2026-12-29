@@ -29,3 +29,5 @@ Prepare both emitters with one turn, so $d=0$. Let B issue once per interval as 
 On collector 19, the positive scan and its zero-difference control put the A payment on 5’s credit **103**. The negative scan and its control put it on **101**. B pays on credit **104** and the final clock mark arrives at **105** in all four. Thus a single nearby observer can read the three-valued difference under a specified source drive. Its records alone cannot decide whether the emitter began in the signed preparation or whether the drive retimed a preparation with zero difference. No electric unit or sign-dependent transfer to an independently isolatable product follows from this pickup.
 
 Run `python3 -IBS read.py` for the independent check and `python -IB acquire.py` in the reference environment for native reacquisition.
+
+A follow-up removed the pilot and released all workers. On two placements a one-door difference at 8 reappears only at 5. A third placement leaves it at 8. [Free clearance and the no-equal-halves proof](release/README.md)

@@ -136,6 +136,7 @@ def main():
     ternary = runpy.run_path(str(HERE / "event_balance/portable_charge/ternary/read.py"))
     phase = runpy.run_path(str(HERE / "event_balance/portable_charge/phase/read.py"))
     pickup = runpy.run_path(str(HERE / "event_balance/portable_charge/ternary/pickup/read.py"))
+    release = runpy.run_path(str(HERE / "event_balance/portable_charge/ternary/pickup/release/read.py"))
 
     print(
         f"{len(consumed)} marked native intervals matched. Both held outlet readings reproduced."
@@ -143,7 +144,7 @@ def main():
     return {
         "id": "charge-coverage",
         "title": "What does one whole charge calibration cover?",
-        "rows": ["OW-01"],
+        "rows": ["OW-01", "OW-12"],
         "preparation": "On the whole Level 0 sphere, compare two sources and then all sites using opening 5007 and collector 40. On the separate Level 202 preparations, price the returned work and compare each relay’s three ready doors.",
         "scope": "Equal native response classes and calibrated outlet counts. An electric calibration on independently isolatable products remains open.",
         "frames": [
@@ -238,6 +239,7 @@ def main():
             ternary["replay_frame"](),
             phase["replay_frame"](),
             pickup["replay_frame"](),
+            release["replay_frame"](),
         ],
     }
 

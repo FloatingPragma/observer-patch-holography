@@ -41,6 +41,8 @@ A further premise really can exclude these particular rivals. Suppose every comp
 
 **A clock that distinguishes the two accounts.** Place a stationary clock at the centre after the ramp, emit two pulses one of its proper-time units apart and date both at a stationary outside receiver. The received period divided by the emitted proper period would be **4/3 or 4/5**. A finite source-to-gravity theorem predicting that comparison, or a corresponding change of probe range, could supply information absent from the incidence table. To identify excess attraction on this law, it must apply to the same measured source and predict the dated probe or light response. No attraction measurement follows merely from the dimensional lower bound.
 
+[A released probe after a finite shell survey](free_release/README.md) gives four descriptions with identical stationary clock, rod and light readings and different free-probe accelerations.
+
 ## Replay
 
 From this directory run
