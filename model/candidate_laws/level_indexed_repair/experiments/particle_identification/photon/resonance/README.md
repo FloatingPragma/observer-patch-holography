@@ -13,6 +13,8 @@ Each cell lists every signed component above threshold. Each component has its o
 
 ## A held receiver can distinguish two input periods
 
+In a separate experiment a later observer recovers four pulse dates from the native first-pair page after the drive stops. An irregular train tests the same prediction. [Receipt timing with no radial pickup](strobe/README.md)
+
 The first drive is the flight. Three subsequent paid pulses from 417 arrive after gaps of 6 or 13 credits of 160. Both programmes end at credit 40 with exactly four drive receipts and 36 pilot receipts. Observer 1601 receives the following threshold orders. Resetting the relative phase between impulses retains their four separate unit powers. A local 417→160 replacement for the initial flight reproduces every reported bit.
 
 | Drive spacing at 160 | Four-dwell power predicted from separate calibration | Above ½? | Above 8? | Reset above ½ / above 8? |
