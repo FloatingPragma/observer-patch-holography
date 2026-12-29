@@ -36,7 +36,7 @@ def answer(a, books, u, j, use):
     start = j
     while start < len(op) and op[start] >= 3:
         start += 1
-    available = 3 + 2 * int((op[:start] >= 3).sum()) - start
+    available = int(a.stock[u]) - 1 + 2 * int((op[:start] >= 3).sum()) - start
     end = start + min(3, available)
     assert start < end <= len(op)
     doors = op[start:end]
@@ -46,41 +46,47 @@ def answer(a, books, u, j, use):
     return start, end, [int(v) for v in a.near[u, doors]]
 
 
+def volley(a, books, u, cut, use):
+    """Offer to all three. Match each reply against the respondent's ledger."""
+    op = np.frombuffer(books[u], dtype=np.uint8) & 7
+    assert op[cut - 4] >= 3 and sorted(op[cut-3:cut]) == [0, 1, 2]
+    returned, witnesses = {}, {}
+    for k in range(cut - 3, cut):
+        v, j = contact(a, books, u, k, use)
+        begin, end, jobs = answer(a, books, v, j, use)
+        witnesses[v] = begin, end
+        if u in jobs:
+            peer, r = contact(a, books, v, begin + jobs.index(u), use)
+            assert peer == u
+            returned[v] = r
+    # The next issue closes the positive block. Silence cannot qualify.
+    boundary = cut
+    while boundary < len(op) and op[boundary] >= 3:
+        boundary += 1
+    assert 2 <= boundary - cut <= 3
+    assert sorted(returned.values()) == list(range(cut, boundary))
+    payers = [int(x) for x in a.priority[u, op[cut:boundary] - 3]]
+    assert payers == sorted(returned, key=returned.get)
+    start, stop, jobs = answer(a, books, u, cut, use)
+    assert start == boundary
+    assert np.array_equal(op[start:stop], op[cut-3:cut-3+len(jobs)])
+    return payers, jobs, witnesses
+
+
 def measure(a, books, path, credits):
     """No seed, source direction, trial label or service counter enters."""
     use = dict.fromkeys(books, 0)
     reports = []
-    preceding = None
+    previous = {}
     for i, (u, credit) in enumerate(zip(path, credits, strict=True)):
         # After spending down to one retained unit, issues = credit + 3.
         cut = 2 * credit + 3
-        op = np.frombuffer(books[u], dtype=np.uint8) & 7
-        assert np.count_nonzero(op[:cut] >= 3) == credit
-        assert op[cut - 4] >= 3 and sorted(op[cut-3:cut]) == [0, 1, 2]
+        assert sum((x & 7) >= 3 for x in books[u][:cut]) == credit
         if i:
             # This offer was itself a return to the preceding observer.
-            assert preceding == (cut - 3, cut)
-        returned = {}
-        for k in range(cut - 3, cut):
-            v, j = contact(a, books, u, k, use)
-            begin, end, jobs = answer(a, books, v, j, use)
-            if i + 1 < len(path) and v == path[i + 1]:
-                preceding = begin, end
-            if u in jobs:
-                peer, r = contact(a, books, v, begin + jobs.index(u), use)
-                assert peer == u
-                returned[v] = r
-        # The next issue closes the positive block. Silence cannot qualify.
-        boundary = cut
-        while boundary < len(op) and op[boundary] >= 3:
-            boundary += 1
-        assert 2 <= boundary - cut <= 3
-        assert sorted(returned.values()) == list(range(cut, boundary))
-        payers = [int(x) for x in a.priority[u, op[cut:boundary] - 3]]
-        assert payers == sorted(returned, key=returned.get)
-        start, stop, jobs = answer(a, books, u, cut, use)
-        assert start == boundary and stop - start == len(payers)
-        assert np.array_equal(op[start:stop], op[cut-3:cut-3+len(jobs)])
+            assert previous[u] == (cut - 3, cut)
+        payers, jobs, previous = volley(a, books, u, cut, use)
+        assert len(jobs) == len(payers)
         reports.append((payers, jobs))
     return reports, use
 
