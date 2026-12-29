@@ -1,5 +1,7 @@
 # A signed reading transferred two contacts by one collective release
 
+With a different guide, [two grants at one station suffice](PAIR.md). An outside receiver distinguishes a signed launch from its neutral control after one further grant, even when every earlier outside record agrees.
+
 **On its second receipt, the target holds the entire signed change from the cold opening and the only unit available for an immediate task.** This happened for both signs on separate three-station Level 202 preparations. A grant at the signed source and four simultaneous grants at the neutral relay suffice. The next ordinary payment uses the available unit and leaves the signed reading at the target. [Preparation and controls](PLAN.md) · [Paid records](books.json.gz)
 
 ## What the observers measured
