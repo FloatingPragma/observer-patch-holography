@@ -2,6 +2,8 @@
 
 The two mean work measurements identify the date-11 fraction when the observer also knows how often writer 25 was paid early. This holds even when the observers choose their guide timing according to the date. It resolves the ambiguity in the [one-writer experiment](../README.md) for this more tightly controlled family.
 
+[The large-dose comparison](limit/README.md) proves that increasing the survey budget sends all dates and guide settings on a fixed collar to the same tetrahedron.
+
 Use the same four W landmarks, fifth landmark Z, six source histories, 32 reporting grants and dose 96. After Z decodes the ordinary date, pay one grant at each of the original source writers (25 and …576089) in every trial. The three preselected settings place both grants after the survey, the left grant early, or the right grant early. Each setting ends with the same balances, door counts and hands for a given funded landmark. Moving the right grant early changes all five signed survey columns on both collars, although every one of the six W tetrahedron distances stays exactly the same. On the wide collar at date 11 it also reduces the squared distance from W’s third neighbour (…364114) to Z by $1/288$. The other nine squared distances agree.
 
 | Collar | Both late, 11 minus 12 $(\Delta A,\Delta V)$ | Left early | Right early |
