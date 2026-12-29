@@ -1,0 +1,348 @@
+{
+  "fullTurnsPerMouthForExactKernel": "733372526320450009894814729918663165697099408",
+  "native": {
+    "annulus/10/open": {
+      "arrivals": 57,
+      "internalIssues": 435,
+      "missingMouthContacts": [],
+      "parked": 0
+    },
+    "annulus/10/reverse": {
+      "arrivals": 57,
+      "internalIssues": 435,
+      "missingMouthContacts": [],
+      "parked": 0
+    },
+    "annulus/10/shutter": {
+      "arrivals": 54,
+      "internalIssues": 420,
+      "missingMouthContacts": [
+        [
+          91,
+          62
+        ],
+        [
+          93,
+          64
+        ],
+        [
+          157,
+          120
+        ]
+      ],
+      "parked": 3
+    },
+    "annulus/11/open": {
+      "arrivals": 57,
+      "internalIssues": 435,
+      "missingMouthContacts": [],
+      "parked": 0
+    },
+    "annulus/11/reverse": {
+      "arrivals": 57,
+      "internalIssues": 435,
+      "missingMouthContacts": [],
+      "parked": 0
+    },
+    "annulus/11/shutter": {
+      "arrivals": 54,
+      "internalIssues": 420,
+      "missingMouthContacts": [
+        [
+          91,
+          62
+        ],
+        [
+          93,
+          64
+        ],
+        [
+          157,
+          120
+        ]
+      ],
+      "parked": 3
+    },
+    "baseline/0/open": {
+      "arrivals": 57,
+      "internalIssues": 435,
+      "missingMouthContacts": [],
+      "parked": 0
+    },
+    "baseline/0/reverse": {
+      "arrivals": 57,
+      "internalIssues": 435,
+      "missingMouthContacts": [],
+      "parked": 0
+    },
+    "baseline/0/shutter": {
+      "arrivals": 54,
+      "internalIssues": 380,
+      "missingMouthContacts": [
+        [
+          91,
+          62
+        ],
+        [
+          157,
+          120
+        ],
+        [
+          231,
+          184
+        ]
+      ],
+      "parked": 3
+    }
+  },
+  "paidCycle": {
+    "annulus/10/(1, 2)": [
+      [
+        10,
+        3,
+        10
+      ],
+      [
+        10,
+        2,
+        11
+      ],
+      "15/11"
+    ],
+    "annulus/10/(1,)": [
+      [
+        5,
+        2,
+        5
+      ],
+      [
+        5,
+        1,
+        5
+      ],
+      "2"
+    ],
+    "annulus/10/(2,)": [
+      [
+        5,
+        1,
+        5
+      ],
+      [
+        5,
+        1,
+        6
+      ],
+      "5/6"
+    ],
+    "annulus/11/(1, 2)": [
+      [
+        10,
+        3,
+        10
+      ],
+      [
+        10,
+        2,
+        11
+      ],
+      "15/11"
+    ],
+    "annulus/11/(1,)": [
+      [
+        5,
+        2,
+        5
+      ],
+      [
+        5,
+        1,
+        5
+      ],
+      "2"
+    ],
+    "annulus/11/(2,)": [
+      [
+        5,
+        1,
+        5
+      ],
+      [
+        5,
+        1,
+        6
+      ],
+      "5/6"
+    ],
+    "baseline/0/(1, 2)": [
+      [
+        10,
+        3,
+        10
+      ],
+      [
+        10,
+        2,
+        11
+      ],
+      "15/11"
+    ],
+    "baseline/0/(1,)": [
+      [
+        5,
+        2,
+        5
+      ],
+      [
+        5,
+        1,
+        5
+      ],
+      "2"
+    ],
+    "baseline/0/(2,)": [
+      [
+        5,
+        1,
+        5
+      ],
+      [
+        5,
+        1,
+        6
+      ],
+      "5/6"
+    ]
+  },
+  "singleMouthCycle": {
+    "(1, 2)": {
+      "backward": [
+        10,
+        2,
+        11
+      ],
+      "forward": [
+        10,
+        3,
+        10
+      ],
+      "oneWayPairs": 43,
+      "ratio": "15/11"
+    },
+    "(1,)": {
+      "backward": [
+        5,
+        1,
+        5
+      ],
+      "forward": [
+        5,
+        2,
+        5
+      ],
+      "oneWayPairs": 31,
+      "ratio": "2"
+    },
+    "(2,)": {
+      "backward": [
+        5,
+        1,
+        6
+      ],
+      "forward": [
+        5,
+        1,
+        5
+      ],
+      "oneWayPairs": 23,
+      "ratio": "5/6"
+    }
+  },
+  "taggedChanges": {
+    "annulus/10/open to annulus/10/reverse": {
+      "changedCatcherHomes": 51,
+      "changedExitContacts": 53,
+      "first": [
+        [
+          [
+            45,
+            26
+          ],
+          [
+            26,
+            47
+          ],
+          [
+            26,
+            45
+          ]
+        ]
+      ]
+    },
+    "annulus/10/open to annulus/11/open": {
+      "changedCatcherHomes": 0,
+      "changedExitContacts": 0,
+      "first": []
+    },
+    "annulus/10/reverse to annulus/11/reverse": {
+      "changedCatcherHomes": 4,
+      "changedExitContacts": 4,
+      "first": [
+        [
+          [
+            205,
+            164
+          ],
+          [
+            166,
+            209
+          ],
+          [
+            184,
+            231
+          ]
+        ]
+      ]
+    },
+    "annulus/11/open to annulus/11/reverse": {
+      "changedCatcherHomes": 52,
+      "changedExitContacts": 53,
+      "first": [
+        [
+          [
+            45,
+            26
+          ],
+          [
+            26,
+            47
+          ],
+          [
+            26,
+            45
+          ]
+        ]
+      ]
+    },
+    "baseline/0/open to baseline/0/reverse": {
+      "changedCatcherHomes": 52,
+      "changedExitContacts": 54,
+      "first": [
+        [
+          [
+            45,
+            26
+          ],
+          [
+            26,
+            47
+          ],
+          [
+            26,
+            45
+          ]
+        ]
+      ]
+    }
+  }
+}
