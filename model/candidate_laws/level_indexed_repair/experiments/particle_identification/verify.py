@@ -8,6 +8,9 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "families/production/current_scan/read.py",
+    "families/production/guide_collision/read.py",
+    "families/chiral_count/flavour/product_command/shutter/second_pass/read.py",
     "families/production/two_photons/contacts.py",
     "families/production/two_photons/spectrum.py",
     "photon/polarization/flight_analyser/read.py",
@@ -372,6 +375,9 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "families/production/current_scan/acquire.py",
+    "families/production/guide_collision/acquire.py",
+    "families/chiral_count/flavour/product_command/shutter/second_pass/acquire.py",
     "photon/polarization/flight_analyser/acquire.py",
     "photon/polarization/flight_analyser/complementary/passive/acquire.py",
     "photon/static_response/mass_support/remote_probe/acquire.py",

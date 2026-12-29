@@ -6,6 +6,8 @@ A [six-setting extension](angular_scan/README.md) measures the masses as well as
 
 A [two-photon angular measurement](two_photons/README.md) can distinguish unequal rest masses from one energy setting. Its common-source control on the native ring finds 71 of 88 opposite-catcher coincidences on disjoint paid routes.
 
+On a [two-sided release with independent central pricing](guide_collision/README.md), receivers 551 and 431 resolved one job per intercepted grant as source spacing changed. On a [free two-feeder comparison](current_scan/README.md), putting all three inputs on either feeder funded two catchers, while either split funded one. This rules out a deterministic invariant-threshold reading with a common target and fixed input four-momenta.
+
 ### Two energies, one mass cutoff
 
 Compare the inclusive rate into the independently identified charged-lepton sector at centre-of-mass energies \(E\) and \(2E\). Use a timelike electromagnetic vector current and divide each rate by the calibrated strength for one massless, pointlike, unit-charge Dirac pair at that energy. In natural units and the Born approximation a species of mass \(m\) contributes

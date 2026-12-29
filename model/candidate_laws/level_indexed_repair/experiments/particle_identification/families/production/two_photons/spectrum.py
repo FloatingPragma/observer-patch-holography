@@ -92,6 +92,9 @@ def main():
         resolved_polynomial(cuts[:3], angular_readings(cuts[:3], [planted[0], near]))
         is None
     )
+    # A single mass of one at W=10 or 5 matches two masses of one and two at W=10.
+    mixed_energies = [(1 - F(4, W**2), a) for W, a in ((10, 3), (5, 4))]
+    assert angular_readings(cuts, mixed_energies) == angular_readings(cuts, planted[:2])
     W = 250.0
     speeds = [1 - (2 * m / W) ** 2 for m in (0.51099895, 105.6583755)]
     born = [(x, sqrt(x) * (1 - x * x)) for x in speeds]
