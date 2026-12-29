@@ -128,6 +128,23 @@ theorem two_openings (A Q₁ Q₂ h u v E₁ E₂ : ℝ)
     A * (Q₂ - (1-u-v)*Q₁) = (1-u-v)*E₁ - E₂ := by
   linear_combination second - (1-u-v) * first
 
+/-- Within one opening, the three backgrounds have fixed calibrated responses.
+The signed residual tests the addition without dividing by a small signal. -/
+theorem background_sum (A q₁ q₅ q₇ h v e₁ e₅ e₇ : ℝ)
+    (one : A*q₁ = (1-v)*h - e₁) (five : A*q₅ = -v*h - e₅)
+    (seven : A*q₇ = h - e₇) : A*(q₁-q₅-q₇) = -e₁+e₅+e₇ := by
+  linear_combination one - five - seven
+
+/-- On the second opening every background has the same entropy contrast H.
+The residual of the prediction D = -q₇ compares only the first two rows. -/
+theorem background_equal (A q₁ q₅ q₇ H e₁ e₅ : ℝ)
+    (one : A*q₁ = H - e₁) (five : A*q₅ = H - e₅) :
+    A*((q₁-q₅-q₇)+q₇) = e₅-e₁ := by
+  linear_combination one - five
+
+assert_no_sorry background_sum
+assert_no_sorry background_equal
+
 assert_no_sorry two_openings
 
 assert_no_sorry clipped_fraction
