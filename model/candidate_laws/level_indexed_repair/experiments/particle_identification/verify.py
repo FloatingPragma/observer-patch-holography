@@ -8,6 +8,8 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "photon/exchange/added_signal/read.py",
+    "matter/spin/charged_catch/read.py",
     "energy/rest_pair/isotope/spatial/differential_recoil/read.py",
     "energy/rest_pair/isotope/spatial/differential_recoil/calibration/read.py",
     "energy/recoil/equal_impulse/read.py",
@@ -311,6 +313,8 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "photon/exchange/added_signal/acquire.py",
+    "matter/spin/charged_catch/acquire.py",
     "energy/rest_pair/isotope/spatial/differential_recoil/acquire.py",
     "energy/rest_pair/isotope/spatial/differential_recoil/calibration/acquire.py",
     "energy/recoil/equal_impulse/acquire.py",
