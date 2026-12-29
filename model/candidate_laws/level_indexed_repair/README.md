@@ -24,6 +24,7 @@ From this candidate directory, run `python3 -B verify.py` for the core checks. U
 
 | Experiment | Reading to reproduce |
 | --- | --- |
+| <a id="signed-returns-experiment"></a>[Signed returns](../signed_returns/README.md) | A memory experiment on level-indexed payments. Two listeners predict a third signed reading. A fourth distinguishes one source pulse from three. The additional comparison memory supplies the wave. [Experiment scorecard](../signed_returns/SCORECARD.md) · [Reference-law control](openwave/mario_wave/README.md) |
 | [Two observers and one original](experiments/order/ack_readout/README.md) | Identify the payment that lets Ada acknowledge a page Bea received, and check which clock reading changes when a sender’s priority changes. |
 | [Bounded Level 202 observer trials](observer_trials/README.md) | Observer 0 receives the separate signal at credit 1954 and the original probe at 1955. In later continuations the two endpoints distinguish the source by the direction of 76 or 51 of 128 payments. |
 | [Particle identification on Level 202](experiments/particle_identification/README.md) | Follow a moving shortage, distinguish occupation from exchange, and test whether three measured spatial responses can explain the charged-lepton masses. The outlet audit traces station 21’s three exits to their exposures. |

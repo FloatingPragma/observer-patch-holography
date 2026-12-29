@@ -120,8 +120,10 @@ def main():
     target_reader = runpy.run_path(str(target_dir / "read.py"))
     target = target_reader["card"](target_reader["analyze"]())
     assert target == json.loads((target_dir / "card.json").read_text())
-
-
+    door_dir = HERE / "door_cycle"
+    door_reader = runpy.run_path(str(door_dir / "read.py"))
+    door_cycle = door_reader["replay_card"](door_reader["audit"]())
+    assert door_cycle == json.loads((door_dir / "card.json").read_text())
 
     print(
         f"{len(consumed)} marked native intervals matched. Both held outlet readings reproduced."
@@ -130,7 +132,7 @@ def main():
         "id": "charge-coverage",
         "title": "What does one whole charge calibration cover?",
         "rows": ["OW-01"],
-        "preparation": "Whole Level 0, opening 5007. Each grant clears at collector 40. First compare two source sites, then compare local substitutions across the whole sphere.",
+        "preparation": "On the whole Level 0 sphere, compare two sources and then all sites using opening 5007 and collector 40. On the separate Level 202 preparations, price the returned work and compare each relay’s three ready doors.",
         "scope": "Equal native response classes and calibrated outlet counts. An electric calibration on independently isolatable products remains open.",
         "frames": [
             {
@@ -214,6 +216,7 @@ def main():
             },
             work_null,
             target,
+            door_cycle,
         ],
     }
 
