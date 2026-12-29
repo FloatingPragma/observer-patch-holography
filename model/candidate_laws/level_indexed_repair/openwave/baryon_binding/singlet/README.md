@@ -23,7 +23,9 @@ Here $e_P,e_Q$ are upper bounds on collision probabilities including sampling an
 
 There is a classical alternative for *any two* common bases on this test. Draw a uniform first permutation. Independently choose a relabelling of its three values whose one-value transition probabilities are $|U_{ij}|^2$; such a mixture exists for every doubly stochastic matrix. The two same-setting answers fix the missing value. The relabelling gives precisely the required conditional distribution of the other answer. The inverse relabelling gives the corresponding reverse comparison, since the second permutation is uniform independently of the relabelling. Calibration on the three first-basis standards alone leaves this alternative.
 
-### A held comparison using two proper turns
+### A held comparison using two proper turns in the spatial triplet
+
+**Chart correction.** The installed cell acts on the Cartesian triplet through its weak adjoint. The action on a proposed fundamental colour triplet conjugates the coefficients of the same port turns. Below, 2.309 refers to the spatial matrices. For the original settings the colour prediction is 1.191. Changing the herald and analyzer programs restores a 2.309 test in the colour chart. [Representation proof](representation/README.md) · [Corrected settings and the recorded comparison](successive_axes/README.md#which-cell-turn-would-test-colour)
 
 In Cartesian coordinates for the installed icosahedron, put $\phi=(1+\sqrt5)/2$ and use
 $$
