@@ -1,0 +1,7 @@
+# Can an exterior observer read every exterior alternative?
+
+Keep the counted source preparations, all three contact cuts about 0, all eight hidden bystander settings and both donors. Observer 4 is outside all three cuts. Test whether 4 can distinguish every exterior completion of a given interior journal while preserving which interior histories are distinguishable. The comparison was fixed before running this reporter on 1500, 1502, 1507 or 1508.
+
+Use locally recorded positive funding witnesses at 4 and 6. Prime 6 through its issue to 19 and 4 through its issue to 1. Their next ordinary payments go to 1 and 13 respectively. Use two funded three-door turns from 2 to mark the answer window at 1 and two from 13 at 4. Observer 1 reports the answer it actually receives from 6 by making a full turn. Observer 4 reads this ticket and its own issue to 13 between the two receipts from 13. Other stations hold received units. The interrogation sequence and its equal budgets across trials are supplied.
+
+Require each group of identical full interior journals to stay identical after the inquiry. Count distinct reports at 4 within each group and compare with its original outside completions. Freeze the procedure for the two previously held openings. Always-on and always-off controls test the decoder. A further control sends the same answer from 6 via a full turn, also paying interior home 19 when the bit is set. Report all failures. Interpreting this information capacity as geometrical area requires independent calibration.
