@@ -1,0 +1,3 @@
+# Are the six source sites still matched at the distant reading?
+
+At the cut just after the distant receiver's first receipt, and again after its twenty-four free releases, admit one grant separately at each of the original six sites on spare copies. A first marked or unmarked paid issue and the reciprocal inward word at the registered neighbour establish that site could still do a one-grant job. Compare the normal reporter and guarded preparations at both collar widths. This checks the local energy inventory in the present experiment. It does not compare these late jobs with the unloaded blank.

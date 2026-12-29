@@ -1,5 +1,7 @@
 # Time a release before and after its return from the weighed contact
 
+The [reply to J](caller_clock/README.md) brackets the arrivals in the same direct and reflected preparations and tests which conversions between the two receipt clocks can hold.
+
 Can a local receiver tell whether a prior return from X slowed a probe? On matched copies of the settled optical preparation, J sends a probe down the same guide in two ways. In the first J issues directly. In the second J pays the optically weighed X, X pays J back, and J's next door starts the guide. One extra grant at J starts a reference beside the science release. Observer 32670726 reads which inlet delivered its first receipt. The clock for that comparison is its own ordered book. [Optical weighing of X](../../../../energy/rest_pair/optical_x/README.md) · [Previously verified J→X→J return](../README.md)
 
 | Reference guide | Direct probe, first receipt | Previously reflected probe, first receipt | Swap receiver inlet priority |

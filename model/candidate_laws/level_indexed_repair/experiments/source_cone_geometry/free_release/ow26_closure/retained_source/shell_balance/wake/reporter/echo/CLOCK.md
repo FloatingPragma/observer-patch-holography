@@ -1,0 +1,3 @@
+# Can the caller read its own first receipt without a tagged sixth shot?
+
+Concatenating the six science shots predicts a donor-independent observation in 16's own words. Its first new receipt should arrive after two local issues for B or five for C. The caller can count those issues even if the experimenter hides pulse boundaries and every mark. Test unlabelled continuations on all preparations and entrance controls. Also prepay all six grants at 16 at once after the truthful or replacement report has cleared. This removes the staged admissions from the science readout. Check what changes in the clock word; one common grant budget fixes endpoint payment totals but does not force event order. Verify the source costs and hold every outcome.

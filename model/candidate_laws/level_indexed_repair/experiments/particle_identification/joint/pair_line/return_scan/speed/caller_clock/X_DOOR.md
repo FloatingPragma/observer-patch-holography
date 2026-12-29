@@ -1,0 +1,5 @@
+# Match the idle door at the optical contact
+
+The first short and matched continuations returned to J on receiver admissions 2 for the direct arm and 5 for the reflected arm. On the reflected race X pays J once before the common science launch. On the direct race X receives the same optical preparation and stays idle through detection. It can therefore keep a different first door for the acknowledgement.
+
+Change only X's initial ready door by one forward turn on fresh direct copies. Predict all original optical and race words still match direct. Predict the complete sequence of the receiver-funded payments up to J's first return matches the reflected continuation, including its fifth-admission cost and final incoming port. Test on the short, matched and long references at the original priority; test one further turn as a distinct setting. Use local paid jobs after detection to identify X's initial outgoing door independently at each setting. Compare directions and marked receipts rather than a source name.

@@ -52,4 +52,6 @@ The same exterior meters identify A alone, A+B and A+C. A [three-preparation com
 
 ## Replay
 
+The [late-grant experiment](residual/README.md) locates the extra unit at every measured cut of the echo. A [source that sends its own report](wake/reporter/prepaid/README.md) preserves the original work contrast through a separate exterior probe. The [report-route controls](wake/reporter/echo/README.md) distinguish the source location from the origin of that probe's response.
+
 Run `python3 -ISB read.py` here for the independent ticket checks, measured blank calibration, forecasts and decoding. Native replays use NumPy, a C compiler and the reference-law dependencies. Run `python3 -IB acquire.py`, `python3 -IB profile.py`, `python3 -IB address.py forecast`, `python3 -IB address.py observe`, `python3 -IB crossing.py forecast`, `python3 -IB crossing.py observe` and `python3 -IB sealed.py`. For the finite balance and monotonicity implications run `lake env lean /path/to/Balance.lean` in the RER Lean project.
