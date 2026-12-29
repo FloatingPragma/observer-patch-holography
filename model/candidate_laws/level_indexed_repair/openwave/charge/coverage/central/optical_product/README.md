@@ -45,6 +45,8 @@ This holds on every pair. Any function of the two readings unchanged by this tur
 
 **Control at X.** Prime vacant X (32676889) once. Its full turn delivers to 32676876, D and 32676866. X restores its own price and door, yet the W reading falls by one. The independent 36-site contact solution assigns +1 to 32676866 and zero to 32676876. It assigns zero to B's outside recipient. The lost step at X is accounted for at the omitted receiver. The same solution reproduces the W reading on all seven-worker settings, including the door offsets and the two steps added in total by priming. P reads the seven workers' contribution. The [protection theorem](../../../../../experiments/particle_identification/charge/neighbourhood/panels/README.md#1--why-three-answers-exhaust-the-class) applies to the **complete** account, with its own exterior-grant and settled-record hypotheses.
 
+**After D pays.** Two [short inquiries](PAYOUT.md) separate a retained +2 from −1 on the signed instrument. The [ten-worker comparison](LIFT.md) also tightens the bound on K and J if their signed readings reduce to the independently calibrated residues. [Payout replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=optical-payout)
+
 ## Which physical premise is still needed?
 
 The [Lean check](OpticalTurn.lean) concerns any additive turn with grounded outlets satisfying the seven complete-turn balances. A blank W and a blank T,D pair force $3d=0$, $t=z=-d$, $m=2d$ and $c=n=0$. The trivial turn also satisfies these equations. P establishes a nontrivial solution **for the count**. Its M and T steps coincide, even though the [signed exit instrument](../../../../../experiments/particle_identification/photon/charged_target/converted_pair/JOINED.md) separates −2 from +1.
