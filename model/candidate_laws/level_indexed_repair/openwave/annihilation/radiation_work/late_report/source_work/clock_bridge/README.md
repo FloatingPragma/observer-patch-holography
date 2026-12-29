@@ -36,3 +36,5 @@ Run `python3 -IBS read.py` and `python3 -IBS clock_query.py` for the archived ch
 ## A locally prompt reply on this crossing
 
 With two local auxiliary units the question from 26 makes 13 answer on credit 1974. In the free run 13 answers on credit 1976. Both yield exactly the same 3,936 compact entries at 26 and one elapsed caller credit. The independently measured difference concerns the response delay on 13’s own clock. [Prompt echo and local substitute](PROMPT.md) · [Collider replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=clocked-work)
+
+Two comparisons now follow earlier and later tickets at these same two observers. Reciprocal echoes put opposite bounds on fixed receipt durations when both callers coast. Successive same-door payments predict the sender’s elapsed receipts on free release. Supplied work changes this prediction while the receiver’s full compact book agrees. [Crossed clocks](crossed_clocks/README.md) · [Held releases and priced funding controls](peer_period/README.md)

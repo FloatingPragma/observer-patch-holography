@@ -1,0 +1,129 @@
+"""Build the exchanged-source replay from the checked Level 0 outlet records."""
+import argparse
+import gzip
+import json
+from pathlib import Path
+from runpy import run_path
+
+HERE = Path(__file__).resolve().parent
+
+
+def collector_debits(trial):
+    return [sum((word & 7) == 1 for word in bytes.fromhex(page))
+            for page in trial["words"][32:38]]
+
+
+def dated_frame():
+    directory = HERE / "mixed/dated"
+    tables, observations = run_path(str(directory / "read.py"))["measure"]()
+    panel = next(row for row in tables if len(row["panel"]) == 3)
+    packets = run_path(str(directory / "packets.py"))
+    with gzip.open(directory.parent / "books.json.gz", "rt") as stream:
+        rows = json.load(stream)
+    with gzip.open(packets["ARCHIVE"], "rt") as stream:
+        n, dim, classes, _, _, entries = packets["check"](rows, json.load(stream))
+    assert dim == panel["dimension"] == 7 and list(range(32)) in classes
+    assert entries[(1,)] != entries[(4,)] or entries[(4, 0)] != entries[(4, 4)]
+    dates = [observations[word][1][2] for word in [(0, 0, 0), (3, 11, 5)]]
+    return {
+        "label": "Keep the dates delivered to the outlets",
+        "substrate": "Collect the clock marks at 33, 35 and 37 on matched copies. Separately check how much a hypothetical reader could learn from every incident packet’s ten original pages and two clock marks.",
+        "observer": "37 reads two dates from observer 0 on a held triple. Replacing the three sources preserves the compact outlet entries and changes the second date.",
+        "clock": "Keep each date in its position on the receiving outlet’s own clock.",
+        "reading": "The extra information separates more histories and breaks a tie in the earlier proof. Other matching programs still force one additive value for all 32 interior sources. Each outlet-local deposit can carry its own value.",
+        "values": [{"label": "37’s dates on the two triples", "value": " versus ".join(", ".join(map(str, pair)) for pair in dates)},
+                   {"label": "Distinct records with the three clock mounts", "value": str(panel["observations"])},
+                   {"label": "Distinct full-packet records", "value": str(n)},
+                   {"label": "Independent additive values on this menu", "value": str(dim)}],
+        "evidence": "mixed/dated/README.md",
+    }
+
+
+def build():
+    run_path(str(HERE / "check.py"))["analyze"]()
+    mixed = run_path(str(HERE / "mixed/check.py"))["analyze"]()
+    assert mixed == json.loads((HERE / "mixed/readings.json").read_text())
+    detailed = mixed["readings"]["compact words and local grants"]
+    with gzip.open(HERE / "books.json.gz", "rt") as stream:
+        data = json.load(stream)
+    trials = {tuple(row["grants"]): row for row in data["common"]["probes"]}
+    singles = [32 + collector_debits(trials[(u,)]).index(1) for u in (0, 1)]
+    doubles = [collector_debits(trials[(u, u)]) for u in (0, 1)]
+    assert doubles[0] == doubles[1]
+    cycles = [collector_debits(trials[(u,) * 162]) for u in (0, 1)]
+    pairs = [(0, 1), (20, 33), (21, 32), (26, 37), (27, 36)]
+    links = []
+    for left, right in pairs:
+        a, b = [32 + collector_debits(trials[(u,)]).index(1) for u in (left, right)]
+        assert collector_debits(trials[(left, left)]) == collector_debits(trials[(right, right)])
+        links.append(f"{a}–{b}")
+    return {
+        "id": "exchanged-sources",
+        "title": "What can the outlets tell when two sources are exchanged?",
+        "rows": ["OW-01", "OW-12"],
+        "preparation": "On whole Level 0 opening 5007, start each trial from the same seven-grant preparation. Swap the source of the next grant between paired working stations.",
+        "scope": "These observations test how outlet readings compose on a specified population and detector. Assigning them electric charges requires a separate physical assay.",
+        "frames": [
+            {
+                "label": "Exchange the sources after seven grants",
+                "substrate": "Clear the sphere after each of seven preparation grants. Then test one grant at each of the 38 working stations on separate copies.",
+                "observer": "At every paired station, exchanging the source exchanges the new issue and receipt records. The two source stations retain their distinct earlier books.",
+                "clock": "At either 0 or 1, its single-grant challenge spans local credits 109 to 112.",
+                "reading": "Each source reaches a different outlet in 117 payments. Omitting the last preparation grant makes both reach 32, in 99 and 92 payments.",
+                "values": [{"label": "Least grants to achieve paired ready doors", "value": str(len(data["common"]["grants"]))},
+                           {"label": "Collection sites for sources 0 and 1", "value": ", ".join(map(str, singles))}],
+            },
+            {
+                "label": "Give the same source two pulses",
+                "substrate": "Admit two grants at 0 or two at 1, clearing between grants. Read the six outlets on the same prepared cut.",
+                "observer": "Each outlet sees the same ordered debit doors and receipt positions across the two trials. At 34 the first payer enters through different inlets.",
+                "clock": "Keep the ordinal of each receipt in each outlet’s own book.",
+                "reading": "A meter assigning one unit to a debit at 34 and half at 35 gives 1 and ½ on the single pulses, then 1½ on both doubles. Measuring the payer distinguishes the doubles.",
+                "values": [{"label": "Double-pulse debits at 32 through 37", "value": ", ".join(map(str, doubles[0]))},
+                           {"label": "First inlet at 34 for the doubles", "value": "0 versus 1"}],
+            },
+            {
+                "label": "Compare the doubles across all six outlets",
+                "substrate": "Repeat each of ten source programs from the common cut. On each of five pairs the singles hit different outlets and the two repeated-source programs give identical counts.",
+                "observer": "The six outlets count their own collection debits. Compare all six counts together at the end of each program.",
+                "clock": "Keep both grants in each enrolled double and wait for collection before comparing.",
+                "reading": "If one fixed real-valued meter reads only these counts and adds on repetition, each equal double forces equal readings on its two singles. The five links then force the same single-pulse reading on all 38 sources.",
+                "values": [{"label": "Outlet pairs linked by equal doubles", "value": ", ".join(links)},
+                           {"label": "Sources tested with a single grant", "value": str(sum(len(key) == 1 for key in trials))}],
+            },
+            {
+                "label": "Restore the doors after a full cycle",
+                "substrate": "Give 162 individually cleared grants at the same source and check the ready doors after the last issue.",
+                "observer": "All six outlets count their own collection debits. Exchanging the source exchanges their alternating totals.",
+                "clock": "Count the full enrolled cycle before comparing the two trials.",
+                "reading": "The earlier meter again gives 1 and ½ per restored cycle. A physical charge measurement must establish which preparation gives its unit.",
+                "values": [{"label": "Outlet counts after 162 grants at 0", "value": ", ".join(map(str, cycles[0]))},
+                           {"label": "Outlet counts after 162 grants at 1", "value": ", ".join(map(str, cycles[1]))}],
+            },
+            {
+                "label": "Keep each payer and the local grants",
+                "substrate": "Enroll every empty, single and ordered two-grant program on the same cut. After a first grant at 4, a second at 0 or 4 gives the six outlets identical books. A single at 4 also matches a single at 1.",
+                "observer": "All six outlets retain their payer identities, payloads and local grants. On a held triple, station 32 can tell when it received a local grant even though the collection totals agree.",
+                "clock": "Compare each outlet’s complete ordered entries through its local closing mark.",
+                "reading": "Any additive reading from these six records gives one common value for all 32 interior sources. The six outlets can independently distinguish deposits made at their own stations. A physical charge reading still needs an independent calibration.",
+                "values": [{"label": "Programs through two grants", "value": str(mixed["programs"])},
+                           {"label": "Distinct six-outlet records", "value": str(detailed["observations"])},
+                           {"label": "Independent equalities", "value": str(detailed["rank"])}],
+                "evidence": "mixed/README.md",
+            },
+            dated_frame(),
+        ],
+    }
+
+
+if __name__ == "__main__":
+    if not __debug__:
+        raise SystemExit("Enable assertions to verify the source records.")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--write", action="store_true", help="Regenerate the archived viewer data.")
+    body = json.dumps(build(), ensure_ascii=False, indent=2) + "\n"
+    path = HERE / "replay.json"
+    if parser.parse_args().write:
+        path.write_text(body)
+    elif path.read_text() != body:
+        raise SystemExit(f"{path.name} differs from the verified evidence.")

@@ -1,0 +1,5 @@
+# Three exterior catchers on one serial source program
+
+The 4,374 existing one-launch records were used to search for a discriminating program. The following source orders and observer choices were fixed **after** that search and before acquiring the paid closing trials. With sites indexed as in the parent experiment, use the three orders 024135, 153042, 450321 and listen at catchers 0, 2 and 4.
+
+Enroll all 320 rooted openings. Start each ring station with one unit and every other station vacant. Aim each catcher's first two outgoing doors away from the ring. Run the 18 releases consecutively to clearance. At prefixes zero through eighteen, fork a disposable copy and grant two units to an external neighbor at each monitored catcher. Aim its first door at the catcher and stop the copy on the half-visit that writes the three closing receipts. Compare earlier payments from its own ring neighbor on that catcher's book. Carry the unqueried parent into the next grant. Check boundary feedback, all distinct readings, unmarked bare catchers and equal results at two collar widths. The source order and matching of copies are supplied laboratory operations.

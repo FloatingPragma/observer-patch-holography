@@ -30,3 +30,7 @@ The aligned optical target violates the sum rule by ½. If all three measured ra
 For a fixed, lossless, balanced two-arm source and analyzer, use the measured excess $I=D_{AB}-D_A-D_B$. At two independently calibrated relative phases a quarter-turn apart, the two excesses are projections of the same coherence in orthogonal directions. The fringe visibility is $2\sqrt{I_0^2+I_{\pi/2}^2}$. This comparison would resolve the unknown launch phase using output counts. It still requires verifying the phase step and the isolated-arm gains on the same excitation.
 
 Run `python3 -IBS read.py` for the standard-library replay. With the law’s dependencies `python3 -IB acquire.py` reproduces 32 funded cases and eight blanks on physical collars of radii 15 and 16. All source and detector settings, absorptions and misses are retained.
+
+A separate six-station chamber tests a physically enrolled four-step change before emission and compares the predicted fourth count to a held measurement. [Calibrated chamber and source control](../../joint/exit_charge/cyclic/quarter/README.md)
+
+On an already emitted unit, a paid gate on one arm let three counters read all three settings. [Post-emission gate, direct-loading control and phase bound](../in_flight_phase/README.md)

@@ -1,0 +1,368 @@
+{
+  "apertureWindows": 66,
+  "arms": {
+    "annulus": {
+      "early": {
+        "anchorMisses": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            2,
+            15
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            3,
+            15
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            4,
+            12
+          ],
+          [
+            4,
+            13
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            5,
+            13
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            11,
+            15
+          ]
+        ],
+        "independent": [],
+        "minimalPooledReporters": [
+          93,
+          103
+        ],
+        "questionsKnownToEveryAnchor": [
+          0,
+          15
+        ],
+        "questionsKnownToEveryCatcher": [
+          0,
+          15
+        ],
+        "wholeShellMisses": []
+      },
+      "framed": {
+        "anchorMisses": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            2,
+            15
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            3,
+            15
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            4,
+            12
+          ],
+          [
+            4,
+            13
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            5,
+            13
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            11,
+            15
+          ]
+        ],
+        "independent": [],
+        "minimalPooledReporters": [
+          93,
+          103
+        ],
+        "questionsKnownToEveryAnchor": [
+          0,
+          15
+        ],
+        "questionsKnownToEveryCatcher": [
+          0,
+          15
+        ],
+        "wholeShellMisses": []
+      },
+      "missingBranch": [
+        91,
+        157,
+        159
+      ]
+    },
+    "baseline": {
+      "early": {
+        "anchorMisses": [],
+        "independent": [
+          91,
+          105,
+          113,
+          185,
+          189
+        ],
+        "minimalPooledReporters": [
+          91
+        ],
+        "questionsKnownToEveryAnchor": [
+          0,
+          3
+        ],
+        "questionsKnownToEveryCatcher": [
+          0,
+          3
+        ],
+        "wholeShellMisses": []
+      },
+      "framed": {
+        "anchorMisses": [],
+        "independent": [
+          91,
+          93,
+          105,
+          113,
+          185,
+          189
+        ],
+        "minimalPooledReporters": [
+          91
+        ],
+        "questionsKnownToEveryAnchor": [
+          0,
+          3
+        ],
+        "questionsKnownToEveryCatcher": [
+          0,
+          3
+        ],
+        "wholeShellMisses": []
+      },
+      "missingBranch": [
+        91,
+        157,
+        159
+      ]
+    }
+  },
+  "cases": {
+    "constant": 32,
+    "missing62": 2,
+    "source": 32
+  },
+  "shortConstantMisses": [
+    2,
+    3,
+    10,
+    11
+  ],
+  "transfersPerCase": 2175
+}

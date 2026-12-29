@@ -1,0 +1,128 @@
+{
+  "id": "exchanged-sources",
+  "title": "What can the outlets tell when two sources are exchanged?",
+  "rows": [
+    "OW-01",
+    "OW-12"
+  ],
+  "preparation": "On whole Level 0 opening 5007, start each trial from the same seven-grant preparation. Swap the source of the next grant between paired working stations.",
+  "scope": "These observations test how outlet readings compose on a specified population and detector. Assigning them electric charges requires a separate physical assay.",
+  "frames": [
+    {
+      "label": "Exchange the sources after seven grants",
+      "substrate": "Clear the sphere after each of seven preparation grants. Then test one grant at each of the 38 working stations on separate copies.",
+      "observer": "At every paired station, exchanging the source exchanges the new issue and receipt records. The two source stations retain their distinct earlier books.",
+      "clock": "At either 0 or 1, its single-grant challenge spans local credits 109 to 112.",
+      "reading": "Each source reaches a different outlet in 117 payments. Omitting the last preparation grant makes both reach 32, in 99 and 92 payments.",
+      "values": [
+        {
+          "label": "Least grants to achieve paired ready doors",
+          "value": "7"
+        },
+        {
+          "label": "Collection sites for sources 0 and 1",
+          "value": "34, 35"
+        }
+      ]
+    },
+    {
+      "label": "Give the same source two pulses",
+      "substrate": "Admit two grants at 0 or two at 1, clearing between grants. Read the six outlets on the same prepared cut.",
+      "observer": "Each outlet sees the same ordered debit doors and receipt positions across the two trials. At 34 the first payer enters through different inlets.",
+      "clock": "Keep the ordinal of each receipt in each outlet’s own book.",
+      "reading": "A meter assigning one unit to a debit at 34 and half at 35 gives 1 and ½ on the single pulses, then 1½ on both doubles. Measuring the payer distinguishes the doubles.",
+      "values": [
+        {
+          "label": "Double-pulse debits at 32 through 37",
+          "value": "0, 0, 1, 1, 0, 0"
+        },
+        {
+          "label": "First inlet at 34 for the doubles",
+          "value": "0 versus 1"
+        }
+      ]
+    },
+    {
+      "label": "Compare the doubles across all six outlets",
+      "substrate": "Repeat each of ten source programs from the common cut. On each of five pairs the singles hit different outlets and the two repeated-source programs give identical counts.",
+      "observer": "The six outlets count their own collection debits. Compare all six counts together at the end of each program.",
+      "clock": "Keep both grants in each enrolled double and wait for collection before comparing.",
+      "reading": "If one fixed real-valued meter reads only these counts and adds on repetition, each equal double forces equal readings on its two singles. The five links then force the same single-pulse reading on all 38 sources.",
+      "values": [
+        {
+          "label": "Outlet pairs linked by equal doubles",
+          "value": "34–35, 35–33, 34–32, 35–37, 34–36"
+        },
+        {
+          "label": "Sources tested with a single grant",
+          "value": "38"
+        }
+      ]
+    },
+    {
+      "label": "Restore the doors after a full cycle",
+      "substrate": "Give 162 individually cleared grants at the same source and check the ready doors after the last issue.",
+      "observer": "All six outlets count their own collection debits. Exchanging the source exchanges their alternating totals.",
+      "clock": "Count the full enrolled cycle before comparing the two trials.",
+      "reading": "The earlier meter again gives 1 and ½ per restored cycle. A physical charge measurement must establish which preparation gives its unit.",
+      "values": [
+        {
+          "label": "Outlet counts after 162 grants at 0",
+          "value": "28, 26, 28, 26, 28, 26"
+        },
+        {
+          "label": "Outlet counts after 162 grants at 1",
+          "value": "26, 28, 26, 28, 26, 28"
+        }
+      ]
+    },
+    {
+      "label": "Keep each payer and the local grants",
+      "substrate": "Enroll every empty, single and ordered two-grant program on the same cut. After a first grant at 4, a second at 0 or 4 gives the six outlets identical books. A single at 4 also matches a single at 1.",
+      "observer": "All six outlets retain their payer identities, payloads and local grants. On a held triple, station 32 can tell when it received a local grant even though the collection totals agree.",
+      "clock": "Compare each outlet’s complete ordered entries through its local closing mark.",
+      "reading": "Any additive reading from these six records gives one common value for all 32 interior sources. The six outlets can independently distinguish deposits made at their own stations. A physical charge reading still needs an independent calibration.",
+      "values": [
+        {
+          "label": "Programs through two grants",
+          "value": "1483"
+        },
+        {
+          "label": "Distinct six-outlet records",
+          "value": "191"
+        },
+        {
+          "label": "Independent equalities",
+          "value": "31"
+        }
+      ],
+      "evidence": "mixed/README.md"
+    },
+    {
+      "label": "Keep the dates delivered to the outlets",
+      "substrate": "Collect the clock marks at 33, 35 and 37 on matched copies. Separately check how much a hypothetical reader could learn from every incident packet’s ten original pages and two clock marks.",
+      "observer": "37 reads two dates from observer 0 on a held triple. Replacing the three sources preserves the compact outlet entries and changes the second date.",
+      "clock": "Keep each date in its position on the receiving outlet’s own clock.",
+      "reading": "The extra information separates more histories and breaks a tie in the earlier proof. Other matching programs still force one additive value for all 32 interior sources. Each outlet-local deposit can carry its own value.",
+      "values": [
+        {
+          "label": "37’s dates on the two triples",
+          "value": "109, 111 versus 109, 112"
+        },
+        {
+          "label": "Distinct records with the three clock mounts",
+          "value": "273"
+        },
+        {
+          "label": "Distinct full-packet records",
+          "value": "335"
+        },
+        {
+          "label": "Independent additive values on this menu",
+          "value": "7"
+        }
+      ],
+      "evidence": "mixed/dated/README.md"
+    }
+  ]
+}

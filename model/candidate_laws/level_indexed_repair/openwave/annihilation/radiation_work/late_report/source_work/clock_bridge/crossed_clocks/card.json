@@ -1,0 +1,22 @@
+{
+  "label": "Compare the two receivers’ clocks",
+  "substrate": "Use the six mutual payments between 13 and 26 on release 36. Match the numbered ticket at both ends.",
+  "observer": "26 counts one receipt interval while 13 counts two. The next exchange gives 13 one interval while 26 counts two.",
+  "clock": "Each observer dates actual receipts from its neighbour. Their clock origins are independent.",
+  "reading": "If both callers maximize proper time on their round trips, no constant positive duration per receipt at each station can fit both comparisons. The books still allow both steady and stretched return periods.",
+  "values": [
+    {
+      "label": "Receipts from 26 on 13’s clock",
+      "value": "1968, 1971, 1974"
+    },
+    {
+      "label": "Receipts from 13 on 26’s clock",
+      "value": "1961, 1964, 1967"
+    },
+    {
+      "label": "Periods in the two fitted controls",
+      "value": "2, 2 versus 2, 4"
+    }
+  ],
+  "evidence": "../crossed_clocks/README.md"
+}

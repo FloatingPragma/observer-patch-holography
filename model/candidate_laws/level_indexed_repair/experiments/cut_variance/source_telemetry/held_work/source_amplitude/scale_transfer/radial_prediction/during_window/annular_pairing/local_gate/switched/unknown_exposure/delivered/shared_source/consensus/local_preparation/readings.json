@@ -1,0 +1,202 @@
+{
+  "annulus": {
+    "earlyRareAndOrdinaryByLocalGate": {
+      "all": [
+        4,
+        12
+      ],
+      "four": [
+        4,
+        0
+      ],
+      "none": [
+        0,
+        0
+      ],
+      "seven": [
+        0,
+        12
+      ]
+    },
+    "matchedSevenSweepExample": {
+      "high": {
+        "deferredDeparturesAt0": 48,
+        "earlyCommonClassCounts": [
+          28,
+          12,
+          12,
+          12
+        ],
+        "earlyDeparturesAt0": 64,
+        "rareAmongAll": "1/4",
+        "rareAmongEarly": "7/16",
+        "totalOpenings": 112,
+        "unconditionalCommonClassCountsBeforeHerald": [
+          28,
+          28,
+          28,
+          28
+        ],
+        "wholeSweeps": 7
+      },
+      "low": {
+        "deferredDeparturesAt0": 48,
+        "earlyCommonClassCounts": [
+          4,
+          20,
+          20,
+          20
+        ],
+        "earlyDeparturesAt0": 64,
+        "rareAmongAll": "1/4",
+        "rareAmongEarly": "1/16",
+        "totalOpenings": 112,
+        "unconditionalCommonClassCountsBeforeHerald": [
+          28,
+          28,
+          28,
+          28
+        ],
+        "wholeSweeps": 7
+      },
+      "reference": {
+        "deferredDeparturesAt0": 48,
+        "earlyCommonClassCounts": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "earlyDeparturesAt0": 64,
+        "rareAmongAll": "1/4",
+        "rareAmongEarly": "1/4",
+        "totalOpenings": 112,
+        "unconditionalCommonClassCountsBeforeHerald": [
+          28,
+          28,
+          28,
+          28
+        ],
+        "wholeSweeps": 7
+      }
+    },
+    "originalSharedCellsOnEarlyReleases": [
+      [
+        0,
+        1,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        10,
+        11
+      ],
+      [
+        6,
+        7,
+        14,
+        15
+      ],
+      [
+        8,
+        9,
+        12,
+        13
+      ]
+    ]
+  },
+  "baseline": {
+    "earlyRareAndOrdinaryByLocalGate": {
+      "all": [
+        4,
+        12
+      ],
+      "four": [
+        4,
+        0
+      ],
+      "none": [
+        0,
+        0
+      ],
+      "seven": [
+        0,
+        12
+      ]
+    },
+    "matchedSevenSweepExample": {
+      "high": {
+        "deferredDeparturesAt0": 48,
+        "earlyCommonClassCounts": [
+          28,
+          36
+        ],
+        "earlyDeparturesAt0": 64,
+        "rareAmongAll": "1/4",
+        "rareAmongEarly": "7/16",
+        "totalOpenings": 112,
+        "unconditionalCommonClassCountsBeforeHerald": [
+          28,
+          84
+        ],
+        "wholeSweeps": 7
+      },
+      "low": {
+        "deferredDeparturesAt0": 48,
+        "earlyCommonClassCounts": [
+          4,
+          60
+        ],
+        "earlyDeparturesAt0": 64,
+        "rareAmongAll": "1/4",
+        "rareAmongEarly": "1/16",
+        "totalOpenings": 112,
+        "unconditionalCommonClassCountsBeforeHerald": [
+          28,
+          84
+        ],
+        "wholeSweeps": 7
+      },
+      "reference": {
+        "deferredDeparturesAt0": 48,
+        "earlyCommonClassCounts": [
+          16,
+          48
+        ],
+        "earlyDeparturesAt0": 64,
+        "rareAmongAll": "1/4",
+        "rareAmongEarly": "1/4",
+        "totalOpenings": 112,
+        "unconditionalCommonClassCountsBeforeHerald": [
+          28,
+          84
+        ],
+        "wholeSweeps": 7
+      }
+    },
+    "originalSharedCellsOnEarlyReleases": [
+      [
+        0,
+        1,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    ]
+  }
+}
