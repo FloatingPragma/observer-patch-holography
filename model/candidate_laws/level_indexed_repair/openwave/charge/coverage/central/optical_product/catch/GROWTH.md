@@ -1,0 +1,27 @@
+# How large must a signed reading become around the catch?
+
+**2a, 2b · On the parked Level 202 catch, observers can test whether one signed electrical scale agrees everywhere with the protected three-valued count.** If it does, and the eight optical worker gains retain their calibrations, at least one of 46 stations within five working contacts of X must read **−21 or lower** per grant. Keeping the old individual exterior gains wherever they were specified, apart from X’s two newly separated outlets, gives **−22 or lower** and forces at least one reading of **magnitude 27 or greater**. These are sharp predictions for a common additive meter in the stated apertures. The electrical identification remains open. [Optical standards and the parked catch](../../../../../../experiments/particle_identification/photon/charged_target/converted_pair/CATCH.md) · [Protected count and its orientation](../../../../../../experiments/particle_identification/charge/README.md)
+
+## The readings
+
+Use the positive-circulation flight from 1940 ending with D paying X. On fresh copies of this same settled catch, hold the recipients and allow one working payer to issue. Give it a warming grant and clear it. Compare three new grants there with a blank. Its ticket sequence visits all three doors, each named recipient gets one receipt, and the payer's own opening price and ready door return. Repeat at all 31 payers within four contacts of X. The two independently acquired physical collars, six and seven, agree on all 31 turns and 31 blanks. Together the payers and payees cover 46 working stations. The observations use local ticket orders. The radii below count working contacts. [Paid comparisons](growth_turns.json) · [Native acquisition](growth_acquire.py)
+
+Give each named station the same additive gain on every copy. If its holding and ready door account for its local balance, the three restored payments impose $3h_u=h_v+h_w+h_z$ for every tested payer. A signed gain that reduces exactly to the protected count in the same orientation must have $h_u=q_u+3n_u$, with each $n_u$ an integer. The protected instrument retains its original assignment of zero outside its selected 36 stations. We leave all new real outlet gains free under these two conditions.
+
+At X, the eight-worker calibration gives $h_X=-3$ and $h_D=-1$. Its two outer payees L (32676876) and R (32676866) must sum to −8. Their respective protected readings are 0 and +1. Consequently L and R can take exactly the pair $(3n,-8-3n)$ on this turn. The earlier pooled pair (−4,−4) fails both residue checks. At least one outlet reads −5 or lower. Equality occurs only with **L = −3, R = −5**. This is the unique compatible calibration in which one X payment can deliver the entire −3 deposit, and its payee must be L. The other two payees have different residues from X. [Finite proof](Growth.lean)
+
+## Widen the aperture
+
+| Working contacts from X | Stations, including X | Keep original worker gains within the aperture | Also keep previously specified exterior gains there, except L and R |
+|---:|---:|---:|---:|
+| 1 | 4 | −5 | −5 |
+| 2 | 10 | −6 | −9 |
+| 3 | 19 | −12 | −12 |
+| 4 | 31 | −15 | −15 |
+| 5 | 46 | −21 | −22 |
+
+Each column gives the **largest possible value of the lowest station reading**. At five contacts an observer can test the prediction by applying one independently calibrated signed probe to each of the 46 single-station preparations. With D identified electrically as $-e/3$, the last column would require a reading of at most $-22e/3$. A sum of sharp one-cell products each of magnitude at most $e$ would require at least eight products at that preparation. The same 46 preparations give a stronger bound when both signs count. Requiring every gain to lie between −26 and +26 contradicts the paid turns and the retained outlet standards. An explicit compatible assignment reaches both −27 and +27. The least possible peak magnitude is therefore 27, which on that electric scale would require at least **nine** one-cell products in some preparation. The work receipts establish no such multiplicity.
+
+The proof uses the measured contacts twice. First, whenever an integer gain falls along a contact, the next full turn has one incoming neighbour of greater gain. At least one of the two other neighbours must then have a still lower gain. Each further entirely working layer forces a decrease of at least one. The Lean lemma applies at any finite depth satisfying those hypotheses. Second, for each actual aperture the [reader](growth.py) tests a proposed floor one unit above the table entry. It propagates the turn equalities and rounds each resulting upper or lower bound inward to that station's residue. This yields contradictory bounds. Ten [explicit assignments](growth_examples.json) attain the tabulated floors, one for each column and radius. The reader checks every assignment with integer arithmetic. The one-sided bounds allow arbitrarily large positive gains a priori. No common choice of extremizing assignments across aperture sizes is assumed. The reader also verifies the eleventh assignment for the two-sided bound.
+
+The conclusion concerns an additive lift of this particular protected reading on the same grants. A force response involving other degrees of freedom or a different relation to the ternary count has its own predictions. Run `python3 -IBS growth.py` for the archived proof and `python3 -IB growth_acquire.py` to repeat the native surveys.
