@@ -247,3 +247,27 @@ a first receipt and a second exactly when both signed sites
 pay V on their second opportunity. As a control, suppress the
 extra issue of the station with the reserve in the prediction.
 Check how often this changes the reading at W.
+
+## Many simultaneous inputs
+
+Now calibrate the signed opening directions too. Start each
+eligible site just after its own matched relay. Leave the
+relay and guard settings alone. Independently allow three,
+four or five units at each of the 33 sites. Predict the two
+intakes at its assigned relay show the site absent then
+present, present then absent, or present twice, respectively.
+Confirm with each site's own issues and receipts.
+
+Use seed 83606 elsewhere. Across 243 settings vary five ternary
+digits. The first is a common offset. Add the dot product of
+the remaining four with the four base-three digits of the
+site index in increasing address order. Reduce modulo three
+and add three. This covers all ordered pairs of values on all
+pairs of sites. Include the three uniform settings and
+check that every register takes part in balanced settings.
+
+For each site turn just that site to start at its matched
+relay. Compare four and five units there with all other sites
+at four. Expect identical compact entries at the assigned
+relay through its second reply. Use the same two radii and
+retain four half-services before finishing both settlements.

@@ -45,6 +45,28 @@ All **1,292 pairs of readings** match. Of these, 593 include V twice, 635 only a
 
 For example, with donor 32670726, W = **33360998** sees relay 33360993 twice for recipient **33360944** and only once in the two intakes for each other tested recipient. This works on both new openings. It predicts one outward response to the reserve. It does not say which individual unit funded it.
 
+## Many changes in the same run
+
+With one more calibration the single-shift restriction can be dropped. **Each of the 33 sites can start independently at three, four or five. Its own assigned relay reads which one.** Set every eligible centre to start at the door just after its own V. Keep the 33 empty relays, their directions and the 26 guard settings. This is a separate instrument setting.
+
+| Units at the centre | Does V hear it in the first intake? | In the second? |
+|---|---|---|
+| 3 | No | Yes |
+| 4 | Yes | No |
+| 5 | Yes | Yes |
+
+Here is why simultaneous shortages cannot invalidate the table.
+
+* Any missing first payment is to that centre's own V. The other signed neighbour pays V even if also short. W pays all three first. So V receives two or three and always pays the other signed neighbour. Each unselected relay gets three and pays three. Every eligible centre gets its two returns.
+* The centre that started at three now faces V and pays it. The one that started at four pays only its two other doors again. The one that started at five pays all three. Every centre can independently read its own value by identifying a shortage from only two issues before its first receipt, a reserve from net expenditure of four and the ordinary opening by elimination.
+* Every V has a positive second intake. If it missed the first payment it gets the second directly. Otherwise it has already paid W. At most one other chosen relay can then miss W, so W has at least two returns and pays V again. An issue after each intake separates the reports. Nine local entries at V suffice.
+
+This proves the table for all \(3^{33}\) inputs on the calibrated preparation. [Native runs](patterns.json.gz) check 243 patterns, including 187 with unchanged total. Each pair of sites takes each pair of input values 27 times. These are simultaneous deposits. The outcome specifies no pairing between shortages and reserves.
+
+Turn one centre to face V first. Now both four and five produce identical entries at V through its second reply. The ordinary centre spends two on the second visit and the centre with a reserve spends three, but both pay V. All 33 such controls agree at V and differ at the centre. This is why the direction calibration matters when relying on a single neighbour.
+
+Run `python3 -IBS patterns.py` for both readings and `python3 -IB patterns.py --native` to repeat both regions. These comparisons retain four half-services and use seed 83606 outside the calibrated setting. The SHA-256 of the uncompressed records is `6de4ffb254ab0edb1a3806c4bc068b93ba8a718e6bcb725eb2caa935e9b258b0`.
+
 ## Reproduce
 
 Run `python3 -IBS reserve.py` here. With NumPy and a C compiler, `python3 -IB reserve_run.py` and `python3 -IB reserve_run.py --outside` repeat the two acquisitions. Both use the [locality check](paired_window.py) with radii 21 and 26 and opposite traversal orders. The retained addresses are at most 15 contacts from the centre. The first five half-services agree and both regions continue to clearance. The local argument applies from Levels 12 through 202 with matching openings. The collectors, working contacts and exemption checks are those of the same chart. No full Level 202 simulation is claimed.

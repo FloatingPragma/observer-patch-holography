@@ -116,3 +116,11 @@ assert sum(r["audit"]().values()) == 3168
 readings, matched = r["confirm"]()
 assert sum(readings.values()) == 1292 and matched == 12
 """)
+
+
+def test_simultaneous_reserves_and_the_turned_centre():
+    isolated("""
+from runpy import run_path
+p = run_path("patterns.py")
+assert p["audit"]() == (243, 187, 33)
+""")
