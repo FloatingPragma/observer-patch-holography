@@ -8,6 +8,11 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "propagation/ordinary_front/single_issue/absorbers/flight_time/read.py",
+    "propagation/ordinary_front/single_issue/absorbers/flight_time/levels.py",
+    "propagation/ordinary_front/single_issue/absorbers/recombine/read.py",
+    "propagation/ordinary_front/single_issue/absorbers/recombine/face_read.py",
+    "families/return_survival/read.py",
     "joint/exit_charge/return_clock/two_products/order_balance/charge_balance/read.py",
     "joint/exit_charge/return_clock/two_products/order_balance/guide_work/read.py",
     "joint/exit_charge/return_clock/two_products/order_balance/deflection/landmarks/reciprocal/read.py",
@@ -255,6 +260,9 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "propagation/ordinary_front/single_issue/absorbers/flight_time/acquire.py",
+    "propagation/ordinary_front/single_issue/absorbers/recombine/faces.py",
+    "families/return_survival/acquire.py",
     "joint/exit_charge/return_clock/two_products/order_balance/charge_balance/acquire.py",
     "joint/exit_charge/return_clock/two_products/order_balance/guide_work/acquire.py",
     "joint/exit_charge/return_clock/two_products/order_balance/deflection/landmarks/reciprocal/acquire.py",
