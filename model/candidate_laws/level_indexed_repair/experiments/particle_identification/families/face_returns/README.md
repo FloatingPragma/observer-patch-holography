@@ -39,3 +39,7 @@ Put xᵢ = λᵢ/Σλ and bₙ = 3¹⁻ⁿ √(pₙ p₀ⁿ⁻¹ / p₁ⁿ), wit
 The measured laboratory masses would give b₂ = 0.6666645, b₃ = 0.5061864 and b₄ = 0.3971381 at their quoted central values. These forecast the readings of that specific calibrated filter. None of those numbers was an input to the native releases. The source and detector preparations used here establish routing around a face. They have yet to supply a filter whose eigenvalues weigh the same freely propagating charged excitations. [Laboratory mass inputs](https://pdg.lbl.gov/2025/tables/rpp2025-sum-leptons.pdf) · [Exact calibration example](read.py) · [Independent mass comparison on moving targets](../../joint/inertial_work/README.md)
 
 Use `python3 -IBS read.py` to check all bilateral records and the calibration example, and `python3 -IB acquire.py` with the native dependencies to reproduce the releases. From the Lean project use `lake env lean <path-to-Returns.lean>`.
+
+On a complete Level 4 sphere the signed reading can follow one released unit for 18 transfers. Exact registered turns and task prices test that identification up to its return. [Whole-sphere charged tracks](small_charge/README.md)
+
+On the frozen Level 202 chart both signs follow the same five homes on different register lanes. Enforcing the full physical exterior on the same set of homes tests which parts of that result transfer. [Bounded and physical comparison](bounded_charge/README.md)

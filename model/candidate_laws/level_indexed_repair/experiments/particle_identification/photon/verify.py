@@ -9,6 +9,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 READERS = (
     ("loss/work/read.py",),
+    ("loss/work/frequency/read.py",),
     ("loss/read.py",),
     ("gateways/check.py",),
     ("gateways/actuation/check.py",),
