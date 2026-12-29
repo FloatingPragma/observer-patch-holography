@@ -37,6 +37,8 @@ A second 417→160 payment adds one payable unit at either of two spacings. At s
 
 Receiver 160 can ask about a capture after the oscillator has given identical readings. Five fresh grants at 160 give a different payer on its third credit for the distant flight and a one-link replacement. A two-link release reproduces its full notebook on this inquiry. [Unmarked return and source controls](resonance/inquiry/README.md)
 
+The same capture at 160 funds one subsequent task at 1601. On two regular trains this work arrives every 18 or 39 locally counted pilot receipts, with one payable task per event. An irregular drive copies the faster record. The measured frequency belongs to the train. [Paid work on two drives](resonance/spectral_work/README.md)
+
 Two drive pulses each nearly cancel a common reference. Their joint power then has to exceed 3.75287 at an additive phase-sensitive receiver. The held measurement exceeded 3.999, for either the distant flight or its final-contact replacement as the reference. [Measured relative signs](resonance/sign/README.md)
 
 The two oriented faces on the 1940 flight retain a signed circulation readable independently after capture. On the two subsequent pilot receipts the shared edge stays quiet, despite a nonzero change in the difference between face readings relative to the blank. This excludes a particular source-free field interpretation at the measured edge. [Source and field comparison](field_release/README.md)
