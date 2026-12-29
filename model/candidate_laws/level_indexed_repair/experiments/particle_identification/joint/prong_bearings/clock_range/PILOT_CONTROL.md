@@ -1,0 +1,5 @@
+# Transfer the pilot calibration through a change of turnaround
+
+After the first 96 native branches, preserve their archive. On fresh copies of the original twelve oriented preparations, retain the nine-round pilot protocol and both collar checks. In the seventh round add four primary-mirror receipts from its other side neighbor Z, placing the same Z turns before the echo or after the echo. Give the same local grants to both alternatives. Z cannot pay the caller in any of its three turns. The caller and mirror remain free to receive their usual primary pilots.
+
+Predict the full alternating order, count and rate interval of the primary pilot marks will persist. In the designated round compare the caller's local issue-to-return credit and the mirror's receipt-to-reply credit on both copies. The added handling marks should affect only the latter of those readings. Use the first five rounds for a calibration bracket and leave four later rounds for a count/order check. This tests observer-clock transfer on the gated apparatus. A physical flight length requires a separate duration/handling calibration.

@@ -2,6 +2,8 @@
 
 **Four pairs of directions can establish that one participant has zero mass and weigh a resting target relative to the incident energy. The observers need neither a calorimeter nor a label identifying which exit was the target.** This is a finite implication for isolated elastic encounters in one inertial frame. At the Level 202 target that gave the signed work reading, a new two-exit comparison rules out assigning the first contacts those momentum directions, for every choice of chart. [Native experiment](#what-32676884-and-its-three-neighbours-measured) · [Exact four-event control](bearings.py)
 
+The [joint clock, distance and recoil measurement](recoil_ruler/README.md) follows a marked signal through U in all six spoke-to-spoke directions and gives a two-shot mass-ratio test for independently labeled coasts.
+
 ## The two tracks after a free collision
 
 With two different targets and the same beam, the observers can also recover a common unknown transverse scale and test zero projectile mass together. [Two-target comparison and finite-error bound](TWO_TARGETS.md)
