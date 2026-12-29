@@ -14,6 +14,12 @@ closed intervals under the repeatability hypothesis below. A reading
 depends on both travel and handling. Relating that interval to a physical
 proper time and finding the final law remain open.
 
+The [individual payment comparison](wire/README.md) dates repeated
+tickets on a directed contact. It tests a different repeatability
+condition when the other payers change. With the reporting neighbour
+at 3 or 5, station 0 can read a spacing that its journal with 11
+misses.
+
 ## 1 · What is timed
 
 The [two-arm detector](echo/README.md) applies this calibration to a
