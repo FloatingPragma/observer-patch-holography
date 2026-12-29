@@ -4,6 +4,10 @@ from __future__ import annotations
 import re
 from collections.abc import Iterator
 
+# Proofs outside the library that CI checks: those of the reference repair law and of the calculations under code/.
+# Proofs kept beside archived laws and earlier experiments stay in the tree and are not checked.
+CURRENT_PROOF_AREAS = ("model/candidate_laws", "code", "openwave")
+
 
 # Match a quote character literal before treating its payload as a string.
 # Lean identifiers can end in a prime, so a lone prime does not start a literal.

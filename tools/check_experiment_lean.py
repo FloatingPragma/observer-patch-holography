@@ -4,6 +4,9 @@ Such a proof may import another one by its file name. The check compiles the imp
 search path first. A dotted import such as ``capacity.Sandwich`` resolves to that path below the importing
 file's folder when the file exists. Copies of one module must be byte-identical, and a file name that the
 library uses never resolves to a file beside a reading.
+
+Only the proofs of the reference repair law and of the calculations under code/ are checked, and imports resolve
+among them. The proofs kept beside archived laws and earlier experiments stay in the tree and are not checked.
 """
 from __future__ import annotations
 
@@ -17,15 +20,17 @@ from pathlib import Path
 
 if __package__:
     from .historical_replay_checks import historical_checks, is_frozen
+    from .lean_source import CURRENT_PROOF_AREAS
 else:
     from historical_replay_checks import historical_checks, is_frozen
+    from lean_source import CURRENT_PROOF_AREAS
 
 ROOT = Path(__file__).resolve().parents[1]
 LEAN = ROOT / "Lean"
 
 
 def sources() -> list[Path]:
-    return sorted(p for area in ("model", "code", "openwave") for p in (ROOT / area).rglob("*.lean") if ".lake" not in p.parts)
+    return sorted(p for area in CURRENT_PROOF_AREAS for p in (ROOT / area).rglob("*.lean") if ".lake" not in p.parts)
 
 
 def imports(path: Path) -> list[str]:

@@ -12,6 +12,8 @@
 
 Each row follows one entire standard settlement with stock four per working register, placement 1, seed 1477, the specified five source labels, default collectors and receiver priority. A window can overlap another window on the same walk. For example, the 22 Level 2 matches in the final column all belong to the one remaining surplus. On Level 0 there were no starts with four working contacts still available once funding had fallen to one movable unit. Levels 4 and 5 and the complete Level 202 sphere were outside this census.
 
+In thirteen of the 10,994 locally isolated Level 202 passages, a recipient first learned a remote source bit and immediately returned it. One such bit crossed 95 contacts in 95 services. [Matched source-off trials and receiver clocks](information/README.md)
+
 ### Four receipts on the complete Level 2 sphere (1, 2a, 2b)
 
 Use register number twice the triangle name plus its lane. Registers 67, 70 and 4 began this interval with holdings 2, 1 and 1. From their original local books and the four-unit opening, each can reconstruct its holding as four plus receipts minus issues. Each sender and recipient recorded the same payload, all five labels. Their matching dates were as follows.
