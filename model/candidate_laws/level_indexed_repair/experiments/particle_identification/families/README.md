@@ -1,5 +1,7 @@
 # Can three gateway directions distinguish three charged-lepton families?
 
+[Two isolated charged decays](decay_endpoints/README.md) could establish three ordered masses. At the tested outlet the second and third captures each depended on an auxiliary input.
+
 **The same freely released unit produces all three kinds of turn at one observer.** On grant 1 of the bounded Level 202 run, station 43 can match three incoming payments to its next three issues. At its own credits 1947, 1948 and 1949 it recorded incoming/outgoing sides (0,0), (2,1) and (1,2). The three changes of side modulo three are 0, 2 and 1. Each pair belongs to the same individually funded flight. This is a local measurement of turning sense and a control on interpreting that sense as an unchanging species. [Paid tickets and equality witnesses](readings.json)
 
 ## What the flight records allow

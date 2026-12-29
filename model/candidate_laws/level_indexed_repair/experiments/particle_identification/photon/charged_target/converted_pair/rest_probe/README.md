@@ -2,6 +2,8 @@
 
 **The optical capture at X replaces one grant of work at rest.** On the long launch from 1940, a new probe reaches X, returns to its sender R and pays a third observer P. The blank requires one extra grant to buy the same job and restore every working holding and ready door. With the existing OW-02 anchor the saving is **511 keV of equivalent work**. This transfers the calibration to the specific optical catch that observer 32670725 can identify independently. [Rest-work standard](../../../../energy/rest_pair/README.md) · [Independent identification at X](../witness_charge/README.md) · [Four-frame replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=x-return-work)
 
+On a single receiver, [three individually witnessed returns](pool/README.md) save three grants on one early job. When every arm is brought to the same lossless final state, each consumes 26 external grants.
+
 ## 1 and 2a · Follow the second payment
 
 The optical source prepares X (32676889) by a transfer from D. After the launch clears, X has one incoming receipt and has issued nothing. In the two senses of the long launch the source network made 5,167 or 5,169 payments. The remote witness gives the two readings 21 and 55/3 on matched copies, identifying a single grant-equivalent deposit among the enrolled six-site inputs. The reader checks the optical path and receipt histories against the witness experiment for both tested outgoing doors. A short launch can produce the same deposit. These records identify the preparation to weigh. Its particle species is open.

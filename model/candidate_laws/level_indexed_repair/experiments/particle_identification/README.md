@@ -1,5 +1,7 @@
 # What particles can Level 202 observers identify?
 
+One [early source payment](propagation/ordinary_front/single_issue/README.md) reaches 17 observers through distinct marked contacts. At the independently prepared X, [three returns to one receiver](photon/charged_target/converted_pair/rest_probe/pool/README.md) buy three tasks. A [fresh probe](energy/rest_pair/optical_x/secondary/README.md) tells four later observers when X received its earlier payment.
+
 [Two calibrated counts at observer 32670725](photon/charged_target/converted_pair/witness_charge/README.md) identify exactly one effective work deposit at X among arbitrary nonnegative funding at six sites. In a separate [nine-pair collision test](families/pairs/work/collision/README.md), three apparent family matches move with the labels while every pairing releases the same work.
 
 **A localized unit of work moves through the ordinary unforced runs.** Observers record it leaving, returning, leaving in another direction and returning again on complete Levels 0–3 and the bounded Level 202 opening. In the Level 202 patch this also happens when only one transferable unit remains. This supplies a natural excitation to test for particle properties. [Matched tickets, observer clocks and natural returns](joint/pair_line/return_scan/natural/README.md)

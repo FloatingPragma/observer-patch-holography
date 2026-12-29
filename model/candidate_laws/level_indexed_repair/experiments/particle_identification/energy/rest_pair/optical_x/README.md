@@ -28,6 +28,8 @@ A [two-grant test at X](PHASE.md) distinguishes the first later payment after op
 
 The [charged-lepton spectrum comparison](../SPECTRUM.md) gives the measured muon-to-electron ratio and a pooled-work prediction for a detector able to retain fractional rest energy.
 
+An independent probe made the same ten payments after the long optical catch, a direct deposit and a one-link loading. [Four later observers](secondary/README.md) distinguished the first two by the receipt date X put on a fresh record. The one-link loading reproduced the optical date.
+
 ### One catch can test two mass hypotheses
 
 On fresh copies of the same free X at rest, send one projectile at each of two independently calibrated incident energies, 511 and 255.5 keV. For exact backward elastic scattering in one inertial frame, the joint hypothesis of a massless projectile and a target of rest energy 511 keV predicts **170⅓ and 127.75 keV per returned projectile**, respectively. The [two-return mass formula](../../../joint/pair_line/return_scan/MASSES.md) also runs backwards. At these exact readings it forces both proposed masses within that kinematics. For a rival projectile of rest energy 127.75 keV, a different target mass fits the first return exactly and gives **511 × 17/58 ≈ 149.78 keV** on the second. The [exact check](../../../joint/pair_line/return_scan/inverse.py) uses the same target for the two energies in each hypothesis.
