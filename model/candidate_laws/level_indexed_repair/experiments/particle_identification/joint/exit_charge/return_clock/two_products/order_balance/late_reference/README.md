@@ -1,0 +1,27 @@
+# Changing the reference after the candidate's capture
+
+**B's candidate is already in its catcher when a later operation determines whether its companion reaches a collector reading 1 or ⅔.** The candidate has the same first receipt, the same saving of one grant at each of its three physical doors, and the same enrolled candidate reading ⅔. All four terminal holdings and every final paid panel agree between early and late trials. Junction **33363969** is the only station whose complete scientific book distinguishes the schedules on each mounting. [Bilateral books and paid work challenges](books.json.gz)
+
+B is 32674305. Its two ordinary issues go to its direct catcher **32674310** and relay **32676864**. At that cut, the candidate catcher has just one receipt and the companion relay has one immediately spendable unit above its quiet holding. We keep that entire prefix on matched copies. Both receive the same remaining funding. A is 33360896 and its direct catcher is 33360903. [Original detector calibration and four releases](../README.md)
+
+| Operation after B's capture | At the junction | B's companion catcher | A's companion catcher |
+|---|---|---|---|
+| Admit two grants to A immediately | A's shorter route arrives first | 33358343 · ⅔ | 33363974 · 1 |
+| Let B's companion settle, then admit the two grants to A | B arrives first | 33363974 · 1 | 33358343 · ⅔ |
+| B's catcher sends a paid trigger to A while the companion is held at its first relay | A arrives first | 33358343 · ⅔ | 33363974 · 1 |
+| Send the same trigger after B's companion settles | B arrives first | 33363974 · 1 | 33358343 · ⅔ |
+| Send the trigger immediately and let the companion advance during its transmission | Both arrive before either issue | Either assignment | The other catcher |
+
+**Which observer sees the change?** At the first receiving priority the junction's early book is `04 01 05 02` and its late book is `05 01 04 02`. Incoming slot 04 identifies A and 05 identifies 33358336 on B's guide. The junction spends each newly available unit before the next one arrives. Door 01 pays 33363974 directly. Door 02 pays 33358336, whose next issue reaches 33358343. The rest of the paid route identifies which companion reached each ingress. With the freely advancing trigger the junction writes `04 05 01 02`. At its two-issue cut its two excess units are co-located. Both assignments reproduce the same receipts and all the same independent prices. The reader permits both. These assignments concern propagation of excess payable work on a resident background.
+
+**An explicit causal trigger.** On the second mounting B's catcher is aimed back at B before release, as in the [echo experiment](../echo/README.md). Give it one fresh grant after capture. Its acknowledgment pays B, whose next door pays A. A receives one fresh grant to complete its two-issue budget. The chain B → catcher → B → A places the first capture causally before A's issues. Early and late use the same three source and trigger stations and the same four grants overall. The two direct grants to A in the first mounting are instead an enrolled laboratory intervention after the measured cut. Each late schedule waits for B's companion to settle. No calibration of elapsed time between these operations is required.
+
+In the early paid-trigger trial the experiment grants those two acknowledgments priority and holds B's companion during them. Giving the companion ordinary service during the trigger produces the last row. With B's original release withheld, the very same two permissions both fail. The lone grant now sitting in B's catcher produces no return ticket. A's one grant pays only its direct candidate catcher and nothing reaches the junction. In the intact triggered arms B's catcher retains its captured holding after its reply, while its ready door rotates. Its first-capture task savings are measured before that rotation. In the direct-admission arms its original ready door and terminal task savings persist to settlement.
+
+**Consequence for a mass inferred from the partner.** Let $X$ be the fixed positive stopping energy assigned to B's candidate and $R$ one fixed reference rest energy. Under an isolated momentum-balanced pair interpretation in one frame, changing the assigned partner's stopping energy from $L$ to $H>L$ changes the inferred candidate rest energy by
+
+$$\Delta M=\frac{(H-L)(2R+H+L)}{2X}>0.$$
+
+At the nominal readings $X=L=2/3$, $H=1$, the difference is $R/2+5/12$. Any common calibration keeping two distinct positive energy levels retains a positive difference. A mass already fixed at B's capture cannot equal both outputs. The two trials differ by an actual later interaction with the reference guide, and the freely advancing control shows precisely where even the assignment becomes ambiguous. Measuring the companion's momentum or kinetic energy **before** this switch, or independently accounting for the later exchange, is necessary to use these terminal readings in that inference. [Two-body mass implication](../README.md#which-masses-would-this-pattern-imply)
+
+The stdlib reader checks all twelve funded door panels at every cut, both ends of every ticket, the original solo controls and the unmodified B-then-A history. Both receiving priorities give the same conclusions. Raw words and panels reproduce independently on physical Level 202 collars three and six. Run `python3 -IBS read.py` and `python3 -IB acquire.py` here. [Plan](PLAN.md) · [Reader](read.py) · [Acquisition](acquire.py)
