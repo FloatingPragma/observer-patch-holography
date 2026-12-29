@@ -40,6 +40,8 @@ A [fixed remote reporter](reporter/README.md) let observer 0 distinguish two oth
 
 A [two-lane determinant test](phase_scan/DETERMINANT.md) also admits unequal phases on the two lanes. On Level 1 [one paid grant traversed the opposite lane and returned](determinant/README.md) on 21 of 27 even contours. The science path and its bypass use different starting door settings.
 
+[Two counters closing their windows with paid receipts](pair_counter/README.md) distinguish two returns in one lane from one in each. A second calibrated counting basis would identify an antisymmetric pair that measures the determinant in one lap.
+
 **OW-01 remains Conditional.** The survey establishes the paid routes, their shared transfer records and the native lane response across a whole screen. The global gauge theorem also needs an independently closed *physical gauge operation*, a qualified electric command in a primitive electron unit, and its action on the isolatable product domain. A closed prepared route supplies a place to test these premises. [Half-turn control](../adjoint/README.md) · [Scorecard](../../../../SCORECARD.md#which-microscopic-rows-are-closest)
 
 Run `python3 -IBS cards.py` for the receipt and replay checks and `python3 -IBS pair_phase.py` for the six-pair bounds. With the candidate’s NumPy environment, `python -IB acquire.py` and `python -IB based.py` reproduce the four archived surveys.

@@ -35,4 +35,6 @@ At one prefilled page the two doubletons have total enrollment $2/3$. If the ins
 
 **Electric interpretation.** Moving one paid message changes exactly how much order evidence would have to be coherently controlled. It supplies neither a coherent source nor an electric phase on the retained product. A measured improvement over the six-singleton limit at fixed order populations would require accounting for the source, the retained order record and the herald on the same preparation. Identifying the interaction as electric would additionally require an independent common electron reference. [Electric half-turn test](../../determinant_sweep/README.md)
 
+[A two-copy comparison](two_copies/README.md) gives a test for coherence after the order preparation. On a verified binary mode a common basis-calibrated detector suffices when two independent balanced copies give a hit rate below ¼.
+
 Run `python3 -IBS read.py` here to recover the native order readings and the conditional ceilings. Run `python3 -IB acquire.py` in the simulator environment to reacquire both collars. [Collider frames](replay.json)

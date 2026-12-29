@@ -25,4 +25,6 @@ For example, on contour 2 the grant from register 0 reaches register 1 on that r
 
 The successful triples, their connector references and their direct same-launcher tours require *different initial doors on shared registers*, even if all are admitted on fresh copies. The reader checks this incompatibility for every successful comparison. A common coherent action for H and K across these preparations would let the phase protocol compare the two lanes on one receiving apparatus. The native records here establish the transport and its endpoint. They do not establish coherent scalar phases for these preparations or an electric charge reading for OW-01.
 
+A [later pilot query](which_path/README.md) distinguishes every completed tour from its bypass even after removing the source marks.
+
 Run `python3 -IBS read.py` for the local-door certificates, exhaustive short-exit comparison, [receipt archive](books.json.gz) and [replay](replay.json). Run `python3 -IB acquire.py` with the candidate’s NumPy environment to repeat the native releases.

@@ -1,0 +1,45 @@
+{
+  "id": "two-copy-phase-control",
+  "rows": ["OW-01","OW-12"],
+  "title": "Can two copies reveal a phase?",
+  "preparation": "Two sources pay one marked grant each to 1676. Observer 1301 counts its own marked collector debits and closes on two consecutive receipts from 1394. Four equally weighted openings are used throughout each basis panel.",
+  "scope": "The first three frames use native books. The last gives the conditional reading required on independently prepared copies of a verified two-mode product.",
+  "frames": [
+    {
+      "label":"Close on a paid signal",
+      "substrate":"Each source pays the mixer once. At science clearance, 1394 receives six fresh grants and pays all three neighbours twice.",
+      "observer":"On primary opening 15, observer 1301 pays its collector once on credit 1. With unlike marks the ticket carries both. Its final two consecutive receipts from 1394 close the window.",
+      "clock":"The final two local credits are 3 and 4. Repeating on a second physical collar reproduces every book.",
+      "reading":"A negative trial also has a positive close. Every trial stays in the denominator.",
+      "values":[{"label":"Source grants","value":"2"},{"label":"Closing credit","value":"4"}],
+      "evidence":"books.json.gz"
+    },
+    {
+      "label":"Four classical basis checks",
+      "substrate":"Load the two funded sources with like or unlike marks. Repeat each pair at all four openings.",
+      "observer":"1301 reports one collector debit carrying both marks in two of four unlike pairs per ordering and zero like pairs on the original mounting.",
+      "clock":"Advance one ready door at 1285 on fresh copies. Use the same paid close.",
+      "reading":"The changed mounting gives three of four hits for each unlike ordering and zero for like marks.",
+      "values":[{"label":"Unlike, original","value":"1/2"},{"label":"Unlike, changed","value":"3/4"}],
+      "evidence":"read.py"
+    },
+    {
+      "label":"Independent or copied?",
+      "substrate":"Give all four source pairs equal weight, then compare with copying one fair source choice into both inputs or complementing one.",
+      "observer":"The same local meter gives one hit in four for independent fair marks and zero for a copied fair mark. Complementing one source instead gives one in two.",
+      "clock":"The same four openings close on the same pair of local receipts in each basis cell.",
+      "reading":"Equal, opposite, equal loading mimics a dip and return even though both marginals remain fair. This reweights native trials; it applies no phase command.",
+      "values":[{"label":"Independent","value":"1/4"},{"label":"Copied","value":"0"}],
+      "evidence":"README.md"
+    },
+    {
+      "label":"What would certify coherence?",
+      "substrate":"A future detector on a qualified two-dimensional mode gives the original four basis rates. Both live sources must prepare the same state independently on the same ports.",
+      "observer":"With balanced populations, an inclusive rate below one quarter at the stated error budget would certify between-order coherence. Equality at zero would identify the antisymmetric detector effect.",
+      "clock":"A later phase test would average which of the two ports undergoes one or two uses of the same reversible command.",
+      "reading":"The native mark runs supply the classical baseline. A coherent carrier, qualified copy preparation, and its electric reference remain open.",
+      "values":[{"label":"Ideal diagonal floor","value":"1/4"},{"label":"Exact self-calibrating rate","value":"0"}],
+      "evidence":"README.md"
+    }
+  ]
+}

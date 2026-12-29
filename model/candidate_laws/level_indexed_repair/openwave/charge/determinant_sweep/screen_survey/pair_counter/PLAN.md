@@ -1,0 +1,5 @@
+# A joint count at the end of one lap
+
+Enroll every nonempty based contour on the complete Level 1 and Level 2 spheres. On each fresh mounting give zero or one unmarked surplus to each launcher. Allow a single pass and hold the returned deposits until two independent neighbours each pay a closing receipt. Count the science receipts at both base registers before their own closing payments. Retain singles, doubles and misses. Give the last payer two full turns on calibration copies so either register demonstrably resolves two hits. With both sources on, make one first relay vacant on a control copy.
+
+Choose the first odd and first even contour at each level as a preassigned equal mixture. Check whether both single inputs then look balanced while paired counts stay split. Compare the raw pairs with the sharp prediction for a calibrated common two-mode rotation and its antisymmetric subspace. A setting chosen between routing permutations is a control for inferring such a rotation. A calibrated phase of a physically identified pair relative to bypass is still required for the determinant sweep.
