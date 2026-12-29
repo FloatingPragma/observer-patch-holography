@@ -1,0 +1,45 @@
+{
+  "id": "pair-return-work",
+  "rows": ["OW-01"],
+  "title": "Can three local jobs identify the route a grant took?",
+  "preparation": "Release one grant on each of six paired-pentagon guides. Try both directions and both starting registers at complete Levels 1 and 2. An independent third neighbour pays before the three local work bids.",
+  "scope": "The funds, jobs and foreign dates were measured with ordinary service. The proposed six-phase interference reading still needs a separate calibrated detector.",
+  "frames": [
+    {
+      "label": "Price a complete circuit",
+      "substrate": "Stop service at the first return. On a matched copy leave the first relay vacant so the launch stops there.",
+      "observer": "The buyer attempts a job through each of its three ready doors, adding a grant only on refusal.",
+      "clock": "With a return, the clock neighbour pays on the buyer's second credit. Without a return, it pays on the first.",
+      "reading": "The full circuit requires one fresh grant for the three jobs. The stopped launch requires two.",
+      "values": [{"label":"Paid circuit, three prices","value":"0, 0, 1"},{"label":"Stopped launch, three prices","value":"0, 1, 1"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Substitute the final payer",
+      "substrate": "Stop the launch at the first relay. Separately fund the real final payer, keeping the clock and the bid protocol as before.",
+      "observer": "Every compact payment word is identical at the buyer. The first relay independently knows whether it had paid forward before the clock.",
+      "clock": "In the genuine and substituted arms the buyer receives the same two payers on its first and second credits.",
+      "reading": "All 48 prices match. In 44 cases the entire expanded receiver journal also matches, including funding dates.",
+      "values": [{"label":"Matching price triples","value":"48"},{"label":"Matching full buyer journals","value":"44"}],
+      "evidence": "read.py"
+    },
+    {
+      "label": "Inspect Bea's foreign date",
+      "substrate": "Run the pair (0,1) from lane 1 in both directions on both levels.",
+      "observer": "Bea, register 7, sees the same last payer in either arm, but only the full circuit carries Ada's updated clock.",
+      "clock": "On her first credit Bea reads Ada's date 1 or 0. She retains that distinction when the clock neighbour pays.",
+      "reading": "The four exceptions show that a resolved difference can survive identical local prices and compact tickets.",
+      "values": [{"label":"Ada's date on the circuit","value":"1"},{"label":"Ada's date on the basic substitute","value":"0"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Deliver the date by another path",
+      "substrate": "Fund a message through Ada in the forward comparison. In reverse, use a separately purchased route from Ada through the same final payer.",
+      "observer": "Bea now reads exactly the same full journal. Other stations verify that the substitute omitted original contour edges.",
+      "clock": "The separate report reaches Bea with Ada's date 1 before neighbour 4 supplies the bid gate.",
+      "reading": "A single paid saving resolves the extra local deposit. The six enclosed signs still require an independent phase measurement.",
+      "values": [{"label":"Additional complete journal matches","value":"4"},{"label":"Pair contours tested per level","value":"6"}],
+      "evidence": "README.md"
+    }
+  ]
+}

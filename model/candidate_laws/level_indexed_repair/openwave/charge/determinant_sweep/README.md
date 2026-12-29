@@ -39,3 +39,5 @@ X and L reported either author with the same five positive ring payments, two ne
 Run `python3 -IBS check.py` here. From the repository's `Lean/` directory run `lake env lean ../model/candidate_laws/level_indexed_repair/openwave/charge/determinant_sweep/Sweep.lean`. The formal file checks the matrix lemma, residue and grid arithmetic, split characters and phase-alias bound. The group lift and representation arguments are given above.
 
 A [weak-component reversal](adjoint/README.md) supplies an alternative qualification at the electric half-turn. [Following weak and colour frames](weak_frame/README.md) can establish the global identification on a physically closed sweep without following the electron along that sweep.
+
+[The complete-screen survey](screen_survey/README.md) now supplies a family of paid returning paths based at observer 0. Its native lane readings admit both an odd and an even lift.
