@@ -40,8 +40,8 @@ def normalize(data):
     return json.loads(json.dumps(data))
 
 
-def small():
-    chart, ring, rim, shifts, _ = SMALL["check"]["mounting"]()
+def small(sources):
+    chart, ring, rim, _, _ = SMALL["check"]["mounting"]()
     mesh = SMALL["prepare"](1, placement=1, stock=1)
     stock = np.zeros_like(mesh.stock)
     stock[list(ring)] = 1
@@ -54,7 +54,7 @@ def small():
     assert start.settled and not (start.credit + start.debit).any()
     # Use the same input word, never reset a chamber or its catchers.
     service = BIG["S"]
-    funds = [ring[i] for i in BIG["SOURCES"]]
+    funds = [ring[i] for i in sources]
     bank = service.reserve(start, funds)
     roster = {}
     frames = []
@@ -70,14 +70,21 @@ def small():
             assert roster.setdefault(u, [doors, slots]) == [doors, slots]
             frame[u] = bank.words(j)[before[j]:].tobytes().hex()
         frames.append(frame)
-    return dict(ring=ring, rim=rim, sources=BIG["SOURCES"], roster=roster,
+    return dict(ring=ring, rim=rim, sources=sources, roster=roster,
                 frames=frames, collectors=[int(mesh.sink)])
 
 
 if __name__ == "__main__":
     if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
         raise SystemExit("Enable assertions. --record creates a missing archive.")
-    data = {"swapped": swap_check(), "small": small()}
+    data = {"swapped": swap_check(), "small": small(BIG["SOURCES"])}
+    alternate = BIG["SOURCES"].copy()
+    alternate[59], alternate[60] = alternate[60], alternate[59]
+    replay = small(alternate)
+    assert replay["roster"] == data["small"]["roster"]
+    for j, (a, b) in enumerate(zip(replay["frames"], data["small"]["frames"], strict=True)):
+        changed = {u for u in a.keys() | b.keys() if a.get(u) != b.get(u)}
+        assert changed == ({2, 13, 14} if j in (59, 60) else set())
     raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
     archive = HERE / "serial.json.gz"
     if sys.argv[1:] and not archive.exists():
