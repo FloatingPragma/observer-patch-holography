@@ -3,7 +3,7 @@
 **On complete Level 1, three local entries and a phase fit 72 releases.
 Five intervals exclude every such fit on the continuation.** This is a
 comparison of the six [ring observers](README.md) under level-indexed
-repair v0.1. The final law remains open.
+repair v0.1, the OPH reference law.
 
 ## 2b · One flight already excludes steady rates
 

@@ -17,6 +17,8 @@ $$D_{\mu\tau}\le \rho\max(D_{e\mu},D_{e\tau}),\qquad
 
 Three distinct unit bearings give a strict triangle inequality. A line meets the unit sphere in at most two points. The ceiling is approached when the muon and tau directions lie on opposite sides of the electron direction along one great circle, with both angular distances shrinking in the ratio $\sqrt{\mu_{e\mu}}:\sqrt{\mu_{e\tau}}$. If the measured directions or gain are known, further constraints apply. Pairwise reciprocal responses alone need not realize three unit bearings in one frame.
 
+The [Lean proof](LeptonChords.lean) takes the measured recoil relation on a common scale and derives the chord identity for two unit bearings, the three-bearing ceiling and the entrywise correction below. From RER's `Lean/` directory run `lake env lean -DwarningAsError=true` with the full path to that file.
+
 ### How large a price correction would be needed?
 
 The central measured masses give $\rho=0.02044332725$ to the precision shown. Allowing each mass to range independently over its quoted uncertainty gives $0.02044326886<\rho<0.02044338565$. This is an interval calculation. For example, $\mu_{e\mu}/\mu_{\mu\tau}=e(m+t)/[t(e+m)]$ for masses $e<m<t$. This expression and its counterpart with $m,t$ exchanged increase with $e$ and decrease with either heavier mass on the quoted interval.

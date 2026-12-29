@@ -6,7 +6,7 @@ clock of 33363969 and one ordinary source bit placed at relay 33358336.
 Without that bit, two observers can make the same distinction together.
 The payments agree with the [original experiment](README.md) at every
 cut. These are additional readings of level-indexed repair v0.1.
-The final law and an independent rest-energy measurement remain open.
+An independent rest-energy measurement on the reference law remains open.
 
 ## 2a · One observer
 

@@ -62,7 +62,7 @@ def events(bank, start, h):
     return records
 
 
-def run_probe(start, funded, amount, tools):
+def run_probe(start, funded, amount, tools, *, rank=8):
     _, _, setup, rig, fields, view_class, native = tools
     grants = {26: 11, 144: 10} if amount else {}
     extras = Counter(grants)
@@ -70,7 +70,7 @@ def run_probe(start, funded, amount, tools):
         extras[66] += 3
     bank = setup["radial"]["reserve"](start, extras)
     own = int(start.near[45].tolist().index(66))
-    enrollment = [45, own, int(start.sent[45, own]) + 8]
+    enrollment = [45, own, int(start.sent[45, own]) + rank]
     # All original standing funds are parked. The mobile account exposes the resident
     # one plus only fresh probe units to the same ordinary native half-service.
     # Each service changes the original clock, door and paid journal in place.

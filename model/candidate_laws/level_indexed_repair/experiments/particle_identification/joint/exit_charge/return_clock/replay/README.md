@@ -1,6 +1,6 @@
 # Can two opposite launch signs be distinguished at the receiver?
 
-On a bounded Level 202 ring, station 33358336 receives a payment on credit 1, forwards it, then receives the return on credit 2. Changing the sign at the source leaves those readings and the station’s signed job prices identical. The seven-frame replay follows the checks needed to interpret those records as measurements.
+On a bounded Level 202 ring, station 33358336 receives a payment on credit 1, forwards it, then receives the return on credit 2. Changing the sign at the source leaves those readings and the station’s signed job prices identical. The nine-frame replay follows the checks needed to interpret those records as measurements.
 
 | Comparison | Observer reading |
 | --- | --- |
@@ -11,7 +11,9 @@ On a bounded Level 202 ring, station 33358336 receives a payment on credit 1, fo
 | [Pass both releases through the same receiver](../field_reversal/common_receiver/README.md) | The two-station totals stay at +⅓ and −⅓ relative to their own openings. At the shared 33363969→33360896 crossing the receiver gains −⅓ in both histories. Reversing the exterior current changes its next payee identically. |
 | [Read the branch from a delivered page](../field_reversal/common_receiver/packet/README.md) | Three prepared marks and its own earlier receipt let 33360896 identify the branch that supplied the common payment in 36 of 36 releases. Removing the reference mark makes both orders indistinguishable. |
 | [Exchange clock roles](../delay_bracket/reciprocal/README.md) | One pilot interval encloses two middle intervals; one middle interval encloses three pilot intervals. Moving the same three driver receipts later restores a constant-period dating. |
+| [Date both turnaround waits on one watch](../delay_bracket/reciprocal/turnaround/README.md) | The outside watch distinguishes four settings with identical endpoint door sequences. Moving the final issue within its receipt interval changes the inferred transit time. |
+| [Identify the first exchange (OW-03)](../../cyclic/impulses/pilots/README.md) | On a separate two-clock preparation, the catcher's own payment order distinguishes all 1,276 direct flights, 1,276 returns and 1,276 blanks. The pump-fed clock alone can power a return with the launch off. Proper time per mark remains open. |
 
 These comparisons address charge, its sign and force (OW-01/12/20), and the timing premises for recoil and range (OW-02/26). Electric coupling, an inertial mass and a gravitational range change remain open on these releases. The continuing calibration is a separate run on the six-station apparatus.
 
-Run `python3 -IBS cards.py` here to check all seven comparisons against the archived records and compare the replay byte for byte. Add `--write` to rebuild the [player data](replay.json). Each evidence page links the acquisition, records and independent reader for its run.
+Run `python3 -IBS cards.py` here to check all nine comparisons against the archived records and compare the replay byte for byte. Add `--write` to rebuild the [player data](replay.json). Each evidence page links the acquisition, records and independent reader for its run.

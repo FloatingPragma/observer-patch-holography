@@ -5,7 +5,7 @@ themselves assign those inputs distinct fixed momentum changes under
 the energy test below.** These Level 202 comparisons use prepared
 support and matched copies under level-indexed repair v0.1. The
 [continuing test](README.md) removes the copies for single launches.
-The final law remains open.
+The physical momentum calibration remains open.
 
 ## 1 · What the grants change
 

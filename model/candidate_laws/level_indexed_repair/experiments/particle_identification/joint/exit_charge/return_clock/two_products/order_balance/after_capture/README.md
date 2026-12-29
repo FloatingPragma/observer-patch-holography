@@ -9,8 +9,8 @@ two work levels.
 
 This is a test of the [two-order measurement](../README.md) under
 level-indexed repair v0.1. It separates a property measurable at
-capture from a later interpretation of a pair. It leaves the physical
-mass measurement and the final law open.
+capture from a later interpretation of a pair. Measuring that mass
+on the reference law remains open.
 
 The [independent Level 202 experiment](../late_reference/README.md)
 also includes a paid trigger. For its two direct programmes we
