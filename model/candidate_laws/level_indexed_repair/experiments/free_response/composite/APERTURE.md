@@ -104,12 +104,12 @@ jobs and each signed change are accounted for. The two forecast
 launches also have price measurements at each active cut, including
 the next door on copies. The count from the tickets agrees with the
 measurement. The history sizes count payments, with no conversion
-to proper time. A catch at one comparison leaves open whether the
-whole sign stays with a moving excitation.
+to proper time. A [counting argument](RESIDUE.md) shows that the
+two jobs cannot carry every signed change away from the receiver.
 
-The [same-port question](../../particle_identification/photon/static_response/mass_support/charged_probe/packet/same_port/PLAN.md)
-asks whether one job can distinguish two donors through a common
-approach. Here the last inbound pair is common, while the history
+In the [same-port experiment](../../particle_identification/photon/static_response/mass_support/charged_probe/packet/same_port/README.md)
+one earlier payment at an upstream door changed the answer to an
+inquiry about a single job. Here the last inbound pair is common, while the history
 before it differs. A whole sign at one point and a collective reading
 in the surrounding region are separate tests.
 

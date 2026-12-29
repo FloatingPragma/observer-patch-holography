@@ -128,3 +128,10 @@ def test_positive_alternative_to_waiting_for_silence():
         ("ask", False): 48, ("ask", True): 24, ("early", True): 72,
         ("late", False): 48, ("late", True): 24,
     }
+
+
+def test_two_live_jobs_cannot_clear_the_aperture():
+    counts, = isolated("composite/residue.py")
+    assert literal_eval(counts) == {
+        ("SPLIT", 3): 6, ("DOUBLE", 4): 6, ("DOUBLE", 6): 6, "controls": 78,
+    }

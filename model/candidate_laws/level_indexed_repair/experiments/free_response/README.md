@@ -28,7 +28,10 @@ A neutral launch fools every unmarked reporter within three contacts.
 three fixed mountings collect both signs on different launches.
 The order of D's own receipts and payments distinguishes preparations
 that every other local journal leaves tied. Local grants reproduce
-the different exits.
+the different exits. [Counting payments](composite/RESIDUE.md)
+also limits every continuation with no further funding. If both jobs
+stay payable and leave the region, at least one signed change must
+remain near the receiver.
 
 The [release at 626](../particle_identification/families/production/guide_collision/free_exit/charge/after_capture/README.md)
 also separates a moving work deposit from a local signed reading.
