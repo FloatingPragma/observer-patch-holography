@@ -1,0 +1,62 @@
+{
+  "id": "polarization-herald",
+  "title": "Does deciding before the analyzer change the answer?",
+  "rows": [
+    "OW-29"
+  ],
+  "preparation": "Each of four source settings offers one of two physical donors. Observer 12 can admit the run before either of the two oblique-polarization queries begins.",
+  "scope": "These are finite scores for the installed donor source and the specified local records. Its optical axes are assigned. A freely propagating transverse electromagnetic field remains open.",
+  "frames": [
+    {
+      "label": "Listen before funding",
+      "substrate": "A source grant runs first. Only a first receipt at 12 from 25 or 27 opens the four-grant analyzer. A final payment from 5 closes every run.",
+      "observer": "12 admits half of the offers at each source setting on each query. Observer 0 answers the requested bit from its first analyzer receipt.",
+      "clock": "At 12 the qualifying source receipt has local credit 1904. A silent source still gets its closing receipt at 1904.",
+      "reading": "The upstream gate preserves the unrestricted fraction of correct answers. Each donor fixes one bit and leaves the other equally likely.",
+      "values": [
+        {
+          "label": "Unrestricted, correct / accepted",
+          "value": "12 / 16"
+        },
+        {
+          "label": "Upstream gate, correct / accepted",
+          "value": "6 / 8"
+        }
+      ]
+    },
+    {
+      "label": "Select after the answer",
+      "substrate": "Return to all 16 unrestricted offers. Select among observer 0’s first receipts using a rule specific to the query.",
+      "observer": "The two rules retain the same total number of offers. The later rule loses every trial at two source settings on the first query.",
+      "clock": "0 dates the receipt used to select the event after the chosen analyzer has run.",
+      "reading": "The higher fraction comes from changing which answers enter the denominator.",
+      "values": [
+        {
+          "label": "Early, correct / accepted",
+          "value": "6 / 8"
+        },
+        {
+          "label": "Late, correct / accepted",
+          "value": "7 / 8"
+        }
+      ]
+    },
+    {
+      "label": "Count every offered setting",
+      "substrate": "Weight the late rule 15 times and keep all outcomes on a sixteenth copy of the same enrolled cases.",
+      "observer": "0 now has accepted records at every source setting on both queries. Their efficiencies still differ.",
+      "clock": "The weighted replay reuses the same recorded source and detector cuts.",
+      "reading": "The pooled score exceeds the ideal oblique-polarization fraction. If each of the four poles has equal acceptance within each query, these tickets allow at most 75%.",
+      "values": [
+        {
+          "label": "Correct / accepted",
+          "value": "117 / 136"
+        },
+        {
+          "label": "Accepted / offered",
+          "value": "136 / 256"
+        }
+      ]
+    }
+  ]
+}
