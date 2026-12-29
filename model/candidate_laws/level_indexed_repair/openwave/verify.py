@@ -29,6 +29,8 @@ def run():
         "../experiments/particle_identification/pair_capture_work/central_source/recurring/work_balance/cards.py",
         "charge/three_arm/relative_setting/read.py",
         "charge/determinant_sweep/check.py",
+        "charge/determinant_sweep/weak_frame/check.py",
+        "charge/determinant_sweep/adjoint/read.py",
         "pair_release/read.py",
         "pair_release/transient_work/read.py",
         "../experiments/particle_identification/photon/static_response/mass_support/one_grant/second_release/cards.py",

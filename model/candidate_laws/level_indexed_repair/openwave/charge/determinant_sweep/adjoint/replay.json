@@ -1,0 +1,41 @@
+{
+  "id": "weak-flip-repeat",
+  "rows": ["OW-01"],
+  "title": "Which sign flip survives a second turn?",
+  "preparation": "On flights 22 and 152, prepare eight single- or triple-origin marks. Each signed filter enrolls four marks. The catcher reads a late reference and the science payment on consecutive credits.",
+  "scope": "The first two comparisons read paid chains on complete Level 1 and bounded Level 202. The third predicts a reset sequence from measured command tables. The last gives a conditional electric test.",
+  "frames": [
+    {
+      "label": "A single reversal",
+      "substrate": "The halfway command uses the incoming mark to select a new launch on the other flight.",
+      "observer": "Both matching Y filters reject all four enrolled marks after one command.",
+      "clock": "The catcher reads its reference on credit 1 and its science mark on credit 2.",
+      "reading": "Both signs reverse. The mark is a calibrated filter input. Its identification as a weak direction is still to be tested.",
+      "values": [{"label": "Stayed on each Y pole", "value": "0/4"}, {"label": "Tested Y poles", "value": "2"}]
+    },
+    {
+      "label": "Repeat on the paid chain",
+      "substrate": "Use the identical halfway command a second time, triggered by the other catcher. Read the return on the first flight.",
+      "observer": "Two marks in each four-mark linear pool change sign. An exact unitary reversal of one weak direction would restore all directions after two applications.",
+      "clock": "On each leg the receiving catcher's own second credit authorizes the next launch.",
+      "reading": "The halfway command fails the held return on all four linear poles under the proposed two-mode rotation.",
+      "values": [{"label": "Changed after two", "value": "2/4"}, {"label": "Tested linear poles", "value": "4"}]
+    },
+    {
+      "label": "A passing sequence from the tables",
+      "substrate": "Join two separately measured full commands at matching marks, using the fresh-mount reset rule.",
+      "observer": "This composition predicts reversal of Z and X for every input and preservation of Y. Repeating it predicts restoration of every starting mark.",
+      "clock": "Each table starts its own fresh catcher at the first reference receipt.",
+      "reading": "The positive control passes the axial tests through classical mark reassignment. The full sequence is a table forecast.",
+      "values": [{"label": "Marks restored by the forecast", "value": "8"}, {"label": "Starting panels", "value": "4"}]
+    },
+    {
+      "label": "What the electric comparison requires",
+      "substrate": "Apply the same candidate electric command to a qualified weak vector and a determinant electron.",
+      "observer": "Exact weak reversal and electron phase minus one force opposite unit eigenvalues. The archived halfway rates differ from every common sharp-pole unitary account by at least 10.96 percentage points at one of the two readings.",
+      "clock": "Match the commanded and bypass electron phase at the same endpoint, controlling timing and reference offsets.",
+      "reading": "The no-half proof also requires common electric action and physical gauge closure on the products. The flights measured detector marks.",
+      "values": [{"label": "Conditional eigenvalues", "value": "+1, −1"}, {"label": "Minimum common rate tolerance", "value": "10.96%"}]
+    }
+  ]
+}
