@@ -21,6 +21,8 @@ On the first release, 20 issues while it has one receipt. The middle event is 23
 
 For any increasing dating of the three events, let $u,v>0$ be the two leg durations, with $u+v\leq P$. Write $r_0,r_1,r_0$ for the measured radii. The second divided difference, multiplied by two, is $-2(r_1-r_0)/(uv)$. Since $uv\leq P^2/4$, every twice differentiable interpolation of the first flight's measured radius has **$P_{20}^2 r''<-0.237206$ survey units** somewhere in the interval. The reversed release gives **$P_{23}^2 r''>+0.275248$** somewhere in its own interval. Even without a smooth interpolation, the signs of the changes between the two measured mean radial velocities hold for every such dating.
 
+A [comparison against vacant C](vacant_landmark/README.md) measures how forming the source changes both leg displacements at two survey budgets.
+
 ### How far this goes toward the Newton reading
 
 This is a direct radial reversal of transferred work on a ruler that resolves the guide control. Its geometric interpretation can be checked on the same records. Take B, 20, 23, 115 and 124. The four-by-four Gram matrix of their measured squared distances, anchored at B, has four positive pivots at **both** doses. Five fixed points in Euclidean three-space cannot realize those ten readings as straight chord lengths. Curved effective distances and other range procedures remain possible. The release dates also leave $P$ in seconds unmeasured.
