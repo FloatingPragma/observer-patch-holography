@@ -82,7 +82,7 @@ def calibrate(books):
     return readings, background
 
 
-def reconstruct(books):
+def differences(books):
     """No other opening, source, service counter or launch design."""
     readings, background = calibrate(books)
     q, residual = Counter(), Counter()
@@ -94,7 +94,11 @@ def reconstruct(books):
             q[x] = sign
             y = neighbours(x)[h if sign > 0 else door]
             residual[y] -= sign
-    residual = reduced(residual)
+    return q, reduced(residual)
+
+
+def reconstruct(books):
+    q, residual = differences(books)
     k = turns(residual)
     if k is None:
         return None

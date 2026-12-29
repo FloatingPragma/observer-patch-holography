@@ -174,6 +174,8 @@ of every such conserved reading** in the regular region.
 This does not decide the response to an independently
 reversed field, a charge measured with a surrounding field
 outside the region or a reading of the retained history.
+A [finite extent test](ENCLOSURE.md) removes the
+requirement that the moving pattern repeat its shape.
 
 ### A finite integer test
 

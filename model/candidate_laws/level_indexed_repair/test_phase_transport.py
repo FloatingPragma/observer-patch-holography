@@ -203,3 +203,32 @@ def test_adjacent_changes_after_detector_selection():
     adjacent = {(x, xy[h]) for x, u in panel.items() if not u % 2 and x != (0, 0)
                 for h in lab["discs"]["near"](u // 2) if xy[h] in panel}
     assert {edge for edge, _, _ in traffic["run"]["trials"](True)} == adjacent
+
+
+def test_finite_support_under_deformation():
+    from collections import Counter
+
+    test = run_path(str(ROOT / "enclosure.py"))
+    project, witness = test["project"], test["witness"]
+    lift = test["lift"]
+    assert test["audit"]() == {"zero": 408, "enclosed": 24}
+    # One sample can vanish even on a nonzero class.
+    assert witness(project({(0, 0): 5, (1, -1): 2})) == 4
+    # A nonzero raw residual can project to zero.
+    assert project({(1, 0): -3, (0, 0): 1, (1, -1): 1, (2, 1): 1}) == {}
+    # Add arbitrary full turns on both lanes, with and without a dipole.
+    for a in range(-2, 3):
+        for b in range(-2, 3):
+            turns = {(1, 0): a, (-1, 1): b, (0, -2): a - b}
+            rhs = Counter()
+            for x, k in turns.items():
+                rhs[x] -= 3 * k
+                for y in lift["neighbours"](x):
+                    rhs[y] += k
+            assert witness(project(rhs)) is None
+            rhs.update({(0, 0): 1, (-2, -1): -1})
+            h = project(rhs)
+            assert test["evaluate"](h, 3) == 21
+            assert lift["turns"](lift["reduced"](rhs)) is None
+            assert all(lo <= left and hi >= right for (lo, hi), (left, right)
+                       in zip(test["bounds"](h), [(0, 0), (-1, 0), (-1, 0)], strict=True))
