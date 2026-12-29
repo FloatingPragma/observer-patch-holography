@@ -88,14 +88,15 @@ def support(here, there):
     return allowed
 
 
-def solve(weights, sign, targets, region, bound):
+def compare(weights, sign, targets, region, bound, sources):
+    """Keep local candidates separate from realizable walks."""
     index = {v: i for i, v in enumerate(region)}
 
     def options(u):
         roles = [0]
         if u in targets:
             roles.append(-1)
-        if weights.get(u) == sign:
+        if u in sources:
             roles.append(1)
         q = tuple(weights.get(v, 0) if working(v) else -1 for v in contacts(u))
         return table(bound, sign, weights.get(u, 0), q, tuple(roles))
@@ -133,12 +134,12 @@ def solve(weights, sign, targets, region, bound):
         return domains if prune(domains, pending) else None
 
     def feasible(domains):
-        # Split exhaustively at the smallest ambiguous book. With one row
-        # left everywhere the local test admits a solution. Fail the proof.
-        choices = [(d.bit_count(), i) for i, d in enumerate(domains) if d.bit_count() > 1]
+        # Split on weighted books first, then on the smallest remaining domain.
+        choices = [(region[i] not in weights, d.bit_count(), i)
+                   for i, d in enumerate(domains) if d.bit_count() > 1]
         if not choices:
             return True
-        _, i = min(choices)
+        _, _, i = min(choices)
         rest = domains[i]
         while rest:
             trial = domains.copy()
@@ -151,9 +152,8 @@ def solve(weights, sign, targets, region, bound):
     initial = [sum(row.values()) for row in roles]
     assert prune(initial, list(range(len(region))))
     counts = Counter()
-    for s in sorted(weights):
-        if weights[s] != sign:
-            continue
+    possible, complete_turn = set(), set()
+    for s in sorted(sources):
         start = assign(initial, 1, index[s])
         for w in targets:
             if w == s:
@@ -166,8 +166,22 @@ def solve(weights, sign, targets, region, bound):
                 counts["destination"] += 1
                 continue
             if feasible(both):
-                raise AssertionError(f"Local counts still allow {s} to {w}")
+                possible.add((s, w))
+                # Did the source use all three doors in ANY compatible table?
+                trial = both.copy()
+                for door in doors[index[s]]:
+                    trial[index[s]] &= sum(rows for (sent, _), rows in door.items() if sent)
+                if prune(trial, [index[s]]) and feasible(trial):
+                    complete_turn.add((s, w))
+                continue
             counts["split"] += 1
+    return counts, possible, complete_turn
+
+
+def solve(weights, sign, targets, region, bound):
+    sources = {s for s in weights if weights[s] == sign}
+    counts, possible, _ = compare(weights, sign, targets, region, bound, sources)
+    assert not possible, possible
     return counts
 
 
