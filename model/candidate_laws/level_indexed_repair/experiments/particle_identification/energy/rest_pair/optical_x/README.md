@@ -28,4 +28,10 @@ A [two-grant test at X](PHASE.md) distinguishes the first later payment after op
 
 The [charged-lepton spectrum comparison](../SPECTRUM.md) gives the measured muon-to-electron ratio and a pooled-work prediction for a detector able to retain fractional rest energy.
 
+### One catch can test two mass hypotheses
+
+On fresh copies of the same free X at rest, send one projectile at each of two independently calibrated incident energies, 511 and 255.5 keV. For exact backward elastic scattering in one inertial frame, the joint hypothesis of a massless projectile and a target of rest energy 511 keV predicts **170⅓ and 127.75 keV per returned projectile**, respectively. The [two-return mass formula](../../../joint/pair_line/return_scan/MASSES.md) also runs backwards. At these exact readings it forces both proposed masses within that kinematics. For a rival projectile of rest energy 127.75 keV, a different target mass fits the first return exactly and gives **511 × 17/58 ≈ 149.78 keV** on the second. The [exact check](../../../joint/pair_line/return_scan/inverse.py) uses the same target for the two energies in each hypothesis.
+
+The local probe at X produces [one whole returned payment in three incidences](../../../photon/charged_target/converted_pair/rest_probe/BEARINGS.md). All three incidences enter that average. The mass test measures energy on each returning event. It also requires independently calibrated beam energies, a backward bearing, the same freely recoiling target preparation and a measured bound on the guide’s exchange of energy and momentum. The current one-grant work standard does not resolve these two outgoing energies. Finite energy and angular errors give mass bounds. Electromagnetic coupling, polarization and the target’s electric charge and spin require their own comparisons.
+
 Run `python3 -IBS read.py` for the standard-library check against the original optical and A restoration records. Run `python3 -IB capture.py` with the law’s dependencies to reacquire both 1940 flights and both last-link controls on both collars. [Independent reader](read.py) · [Native acquisition](capture.py)
