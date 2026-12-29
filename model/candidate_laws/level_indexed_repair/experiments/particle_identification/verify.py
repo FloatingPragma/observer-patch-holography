@@ -8,6 +8,10 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "energy/recoil/equal_impulse/coast/read.py",
+    "energy/recoil/equal_impulse/bearings/read.py",
+    "energy/recoil/equal_impulse/bearings/impulse.py",
+    "energy/recoil/equal_impulse/support/read.py",
     "photon/exchange/added_signal/read.py",
     "matter/spin/charged_catch/read.py",
     "energy/rest_pair/isotope/spatial/differential_recoil/read.py",
@@ -313,6 +317,9 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "energy/recoil/equal_impulse/coast/acquire.py",
+    "energy/recoil/equal_impulse/bearings/acquire.py",
+    "energy/recoil/equal_impulse/support/acquire.py",
     "photon/exchange/added_signal/acquire.py",
     "matter/spin/charged_catch/acquire.py",
     "energy/rest_pair/isotope/spatial/differential_recoil/acquire.py",
@@ -568,6 +575,7 @@ if __name__ == "__main__":
     if native:
         for script in ACQUISITIONS:
             replay(script)
+        replay("energy/recoil/equal_impulse/coast/acquire.py", "--ready")
         replay("families/face_returns/bounded_charge/unforced/returns/in_flight_response/acquire.py", "--onward")
         replay("families/face_returns/bounded_charge/reach/check.py", "--native")
         replay("propagation/ordinary_front/single_issue/absorbers/levels.py", "--native")

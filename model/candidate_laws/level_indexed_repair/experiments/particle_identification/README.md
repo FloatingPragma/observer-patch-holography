@@ -1,5 +1,7 @@
 # What particles can Level 202 observers identify?
 
+On the prepared complete Level 202 sphere, [two timing stations](energy/recoil/equal_impulse/coast/README.md) race an intact target against a separately funded pulse after its deflection. A preturned guide gives the same race results without the driver. The [independent work ruler](energy/recoil/equal_impulse/bearings/IMPULSE.md) resolves a turn and predicts a nonzero guide impulse if momenta follow those bearings. Two [movable probes](energy/recoil/equal_impulse/support/README.md) read the same stopped guide after a hit or sequential passages.
+
 A [single extra release](photon/exchange/added_signal/README.md) reaches a third collecting door that stayed dark on each single-source calibration. The delayed trial explains it by a guide changed by the earlier payments. At the [negative optical catch](matter/spin/charged_catch/README.md), three receiver choices can be written and erased by paid turns while the −3 reading is fixed.
 
 On the original eighteen-contact flight, [an independent return-work ruler](propagation/ordinary_front/single_issue/unprepared/concurrent_clock/segment/range/README.md) initially registers an increasing range to 3432. The two clocks bound the resolved mean-speed ratio of the original to the pilot above 0.6933126 on this ruler. In a separate [in-flight current test](families/face_returns/bounded_charge/unforced/returns/in_flight_response/README.md), one competing payment switches the next catcher even with the current polarity fixed.

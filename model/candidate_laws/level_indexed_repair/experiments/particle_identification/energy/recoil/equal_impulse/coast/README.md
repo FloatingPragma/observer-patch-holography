@@ -1,0 +1,21 @@
+# Timing one free target after the driver turns it
+
+**The one-unit target from 2027 passes two timing stations after its encounter.** With either driver, a separately funded reference taking the six-contact path reaches the finish in the same receiver window as the target on its eight-contact path. Lengthening the target’s path to twelve moves that coincidence to the ten-contact reference. Turning the two guide doors in advance, with the driver absent, gives the same timing responses on the same outgoing track. [Original encounter and funding identities](../README.md) · [Acquisition](acquire.py)
+
+### Who starts and stops the measurement?
+
+On prepared complete Level 202 extend the former capture station with an occupied guide and a timing station H. Use the same 2027 target with no driver, with 1835 or with 1875. Each struck target follows its original sequence all the way to its former catcher, then continues through H to F. The independently admitted clock pulse follows a separate path between H and F. Only those two stations are common to the branches. The reader matches every issue to a receipt, dates admissions on each payer’s book, and verifies that the target never shares a choice of funding origin on its approach to F. [Physical station selection](geometry.py) · [Method and controls](PLAN.md)
+
+| Incident preparation | H pays for the outbound coast | F compares the arrivals | Late reference coincident with target on 8 / 12 contacts |
+| --- | ---: | ---: | ---: |
+| Target alone | 2013 | 1605 | 6 / 10 contacts |
+| Driver 1835 | 1915 | 1813 | 6 / 10 contacts |
+| Driver 1875 | 1979 | 1709 | 6 / 10 contacts |
+
+For a late start H first pays the target, then receives an external grant and pays the reference on its next issue. For an early start H pays the reference and sends a clearing payment back along its inlet. That payment goes to a separate empty station whose receipt opens the target and driver funding. The two starts put the scientific payment on the same branch. The shorter local substitute at the former trap changes the early-start results, which also time the approach. [Empty-receiver records](books.json.gz)
+
+F receives the two payments from different neighbours. On occupied copies F can spend one job at a spare outlet between two separated arrivals. At coincidence it receives both before it pays, and changing the priority at F swaps their recorded order. On the ordinary eight-contact path the late four-contact reference wins, the six is coincident and the ten arrives after the target. On the longer science path the six wins, the ten is coincident and the twelve arrives after the target. These readings resolve a change of transit at fixed endpoints. The win on four holds on either priority. A twenty-four-contact reference leaving H *before* the eight-contact target arrives at F *after* it, on all three arms. Thus the scientific transit strictly encloses the late four-contact reference transit, and is itself enclosed by the early twenty-four-contact reference transit, on the respective preparations. [Occupied-receiver records](ready.json.gz) · [Independent decoder, both priorities and source controls](read.py)
+
+The durations here are reported against identified journeys and the finish station’s resolving window. Contact counts identify the routes. An eight-contact route need not be eight units of physical length or time. The target moves through preset doors under free service. Treating either track as inertial coasting requires an independent bound on the force those doors exert. The reference pulse shares the target’s ordinary repair law. Equating its speed to light, transporting its rate between different guides, and interpreting the work ruler as inertial space each needs independent physical evidence. The guided and struck shots have the same race readings at every enrolled setting. The measured directional deflection and the budget for momentum exchanged with the guide give separate information about a free-particle mass. [Bearing survey and impulse bounds](../bearings/IMPULSE.md) · [Guide-recoil controls](../support/README.md)
+
+Run `python3 -IBS read.py` to check all 912 exposures. Run `python3 -IB acquire.py` and `python3 -IB acquire.py --ready` in the reference-law environment to repeat both sets.
