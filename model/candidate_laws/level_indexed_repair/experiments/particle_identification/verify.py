@@ -11,6 +11,8 @@ READERS = (
     "photon/polarization/flight_analyser/read.py",
     "photon/polarization/flight_analyser/complementary/read.py",
     "photon/polarization/flight_analyser/complementary/midangle.py",
+    "families/chiral_count/flavour/hypercharge_turn/count.py",
+    "families/chiral_count/flavour/product_command/read.py",
     "families/chiral_count/flavour/port_sector/read.py",
     "families/chiral_count/flavour/colour_turn/centre.py",
     "families/chiral_count/flavour/colour_turn/orders.py",
@@ -360,6 +362,7 @@ READERS = (
 ACQUISITIONS = (
     "photon/polarization/flight_analyser/acquire.py",
     "photon/polarization/flight_analyser/complementary/acquire.py",
+    "families/chiral_count/flavour/product_command/acquire.py",
     "families/chiral_count/flavour/port_sector/installed.py",
     "families/chiral_count/flavour/colour_turn/acquire.py",
     "photon/static_response/mass_support/one_grant/flux/acquire.py",

@@ -10,6 +10,8 @@ Three colourless weak doublets with $Y=-1/2$ follow from the premises below, **w
 
 **The additional observation that selects the ordinary roster.** In the active left Weyl sector, identify a colour fundamental conjugate to the coloured flavour block selected in step 2. One route is a nonzero colour-preserving elementary mass bilinear on that block, with independently qualified chiral endpoints. Colour singlet contraction then requires the conjugate representation. A colourless hadron's measured mass does not identify these elementary endpoints.
 
+A separate [hypercharge test on an inclusive colour current](hypercharge_turn/README.md) can select the full roster without the three-state flavour premise. Its physical normalization and chiral preparation remain open.
+
 ### Measuring multiplicity
 
 A source prepares three alternatives in the same irreducible gauge sector at fixed external preparation. One common detector assigns outcomes 1, 2 and 3, with misses retained. Suppose its correct-assignment score obeys $\sum_i p(i|i)>2$, with uncertainty included. On a carrier $R\otimes M$ with the group acting irreducibly on $R$, a gauge-invariant detector effect is $I_R\otimes E_i$ by Schur's lemma. With $\sum_i E_i\le I_M$, each reduced flavour density operator is at most $I_M$, hence the score is at most $\sum_i\mathrm{Tr}\,E_i\le\dim M$. This forces at least three copies. Verify one common irrep, gauge invariance of the effects and the absence of independently readable source, spin, path, momentum or apparatus labels. Finite imperfections can be carried as upper bounds on the excess score contributed by those other channels.
