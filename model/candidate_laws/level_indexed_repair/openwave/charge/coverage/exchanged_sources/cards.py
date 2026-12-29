@@ -13,8 +13,37 @@ def collector_debits(trial):
             for page in trial["words"][32:38]]
 
 
+def dated_frame():
+    directory = HERE / "mixed/dated"
+    tables, observations = run_path(str(directory / "read.py"))["measure"]()
+    panel = next(row for row in tables if len(row["panel"]) == 3)
+    packets = run_path(str(directory / "packets.py"))
+    with gzip.open(directory.parent / "books.json.gz", "rt") as stream:
+        rows = json.load(stream)
+    with gzip.open(packets["ARCHIVE"], "rt") as stream:
+        n, dim, classes, _, _, entries = packets["check"](rows, json.load(stream))
+    assert dim == panel["dimension"] == 7 and list(range(32)) in classes
+    assert entries[(1,)] != entries[(4,)] or entries[(4, 0)] != entries[(4, 4)]
+    dates = [observations[word][1][2] for word in [(0, 0, 0), (3, 11, 5)]]
+    return {
+        "label": "Keep the dates delivered to the outlets",
+        "substrate": "Collect the clock marks at 33, 35 and 37 on matched copies. Separately check how much a hypothetical reader could learn from every incident packet’s ten original pages and two clock marks.",
+        "observer": "37 reads two dates from observer 0 on a held triple. Replacing the three sources preserves the compact outlet entries and changes the second date.",
+        "clock": "Keep each date in its position on the receiving outlet’s own clock.",
+        "reading": "The extra information separates more histories and breaks a tie in the earlier proof. Other matching programs still force one additive value for all 32 interior sources. Each outlet-local deposit can carry its own value.",
+        "values": [{"label": "37’s dates on the two triples", "value": " versus ".join(", ".join(map(str, pair)) for pair in dates)},
+                   {"label": "Distinct records with the three clock mounts", "value": str(panel["observations"])},
+                   {"label": "Distinct full-packet records", "value": str(n)},
+                   {"label": "Independent additive values on this menu", "value": str(dim)}],
+        "evidence": "mixed/dated/README.md",
+    }
+
+
 def build():
     run_path(str(HERE / "check.py"))["analyze"]()
+    mixed = run_path(str(HERE / "mixed/check.py"))["analyze"]()
+    assert mixed == json.loads((HERE / "mixed/readings.json").read_text())
+    detailed = mixed["readings"]["compact words and local grants"]
     with gzip.open(HERE / "books.json.gz", "rt") as stream:
         data = json.load(stream)
     trials = {tuple(row["grants"]): row for row in data["common"]["probes"]}
@@ -71,6 +100,18 @@ def build():
                 "values": [{"label": "Outlet counts after 162 grants at 0", "value": ", ".join(map(str, cycles[0]))},
                            {"label": "Outlet counts after 162 grants at 1", "value": ", ".join(map(str, cycles[1]))}],
             },
+            {
+                "label": "Keep each payer and the local grants",
+                "substrate": "Enroll every empty, single and ordered two-grant program on the same cut. After a first grant at 4, a second at 0 or 4 gives the six outlets identical books. A single at 4 also matches a single at 1.",
+                "observer": "All six outlets retain their payer identities, payloads and local grants. On a held triple, station 32 can tell when it received a local grant even though the collection totals agree.",
+                "clock": "Compare each outlet’s complete ordered entries through its local closing mark.",
+                "reading": "Any additive reading from these six records gives one common value for all 32 interior sources. The six outlets can independently distinguish deposits made at their own stations. A physical charge reading still needs an independent calibration.",
+                "values": [{"label": "Programs through two grants", "value": str(mixed["programs"])},
+                           {"label": "Distinct six-outlet records", "value": str(detailed["observations"])},
+                           {"label": "Independent equalities", "value": str(detailed["rank"])}],
+                "evidence": "mixed/README.md",
+            },
+            dated_frame(),
         ],
     }
 

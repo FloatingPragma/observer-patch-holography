@@ -75,6 +75,54 @@
           "value": "26, 28, 26, 28, 26, 28"
         }
       ]
+    },
+    {
+      "label": "Keep each payer and the local grants",
+      "substrate": "Enroll every empty, single and ordered two-grant program on the same cut. After a first grant at 4, a second at 0 or 4 gives the six outlets identical books. A single at 4 also matches a single at 1.",
+      "observer": "All six outlets retain their payer identities, payloads and local grants. On a held triple, station 32 can tell when it received a local grant even though the collection totals agree.",
+      "clock": "Compare each outlet’s complete ordered entries through its local closing mark.",
+      "reading": "Any additive reading from these six records gives one common value for all 32 interior sources. The six outlets can independently distinguish deposits made at their own stations. A physical charge reading still needs an independent calibration.",
+      "values": [
+        {
+          "label": "Programs through two grants",
+          "value": "1483"
+        },
+        {
+          "label": "Distinct six-outlet records",
+          "value": "191"
+        },
+        {
+          "label": "Independent equalities",
+          "value": "31"
+        }
+      ],
+      "evidence": "mixed/README.md"
+    },
+    {
+      "label": "Keep the dates delivered to the outlets",
+      "substrate": "Collect the clock marks at 33, 35 and 37 on matched copies. Separately check how much a hypothetical reader could learn from every incident packet’s ten original pages and two clock marks.",
+      "observer": "37 reads two dates from observer 0 on a held triple. Replacing the three sources preserves the compact outlet entries and changes the second date.",
+      "clock": "Keep each date in its position on the receiving outlet’s own clock.",
+      "reading": "The extra information separates more histories and breaks a tie in the earlier proof. Other matching programs still force one additive value for all 32 interior sources. Each outlet-local deposit can carry its own value.",
+      "values": [
+        {
+          "label": "37’s dates on the two triples",
+          "value": "109, 111 versus 109, 112"
+        },
+        {
+          "label": "Distinct records with the three clock mounts",
+          "value": "273"
+        },
+        {
+          "label": "Distinct full-packet records",
+          "value": "335"
+        },
+        {
+          "label": "Independent additive values on this menu",
+          "value": "7"
+        }
+      ],
+      "evidence": "mixed/dated/README.md"
     }
   ]
 }
