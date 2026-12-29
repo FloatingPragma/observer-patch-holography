@@ -13,7 +13,7 @@ R = runpy.run_path(str(HERE / "read.py"))
 
 
 class Paths:
-    def __init__(self, base):
+    def __init__(self, base, groups=4):
         self.panel = base["panel"]
         self.origins = self.panel+base["beacons"]
         self.index = {u: 1 << i for i, u in enumerate(self.origins)}
@@ -34,7 +34,7 @@ class Paths:
                     count[payer] += 1
                     self.receipts[u].append(i)
                     n = len(self.receipts[u])
-                    if u in self.panel and n % 3 == 0 and n <= 12:
+                    if u in self.panel and n % 3 == 0 and n <= 3*groups:
                         self.close[u, i] = self.index[u] << (n//3*len(self.origins))
 
         @lru_cache(None)
