@@ -35,6 +35,8 @@ def run():
         "charge/determinant_sweep/screen_survey/reporter/read.py",
         "charge/determinant_sweep/screen_survey/double_pass/read.py",
         "charge/determinant_sweep/screen_survey/phase_scan/check.py",
+        "charge/determinant_sweep/screen_survey/phase_scan/detector.py",
+        "charge/determinant_sweep/screen_survey/determinant/read.py",
         "charge/determinant_sweep/screen_survey/return_meter/read.py",
         "charge/determinant_sweep/adjoint/read.py",
         "pair_release/read.py",

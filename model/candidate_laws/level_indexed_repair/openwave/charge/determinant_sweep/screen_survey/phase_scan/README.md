@@ -34,4 +34,6 @@ preserves every unwrapping choice for the doubled phase and hence the winding of
 
 The [checker](check.py) first extracts the paid directions and source returns from the two complete spheres. It then generates **synthetic fringe targets**, using the two chart models and a third model with an extra 1/48 turn on one link between two previously flat hexagons. The three winding magnitudes recovered are 2, 1 and 1 on both screens. The test also perturbs the two real detectors by 0.02. The three constructed paths have step sizes at most 3/16 turn and satisfy the sufficient error bound. These are feasibility and alias controls. The native archives have measured transfer books, clock dates and source marks. The coherent visibilities, common physical gauge closure and identification of the measured phase with the charge theorem still need independent evidence.
 
+If the two lanes have unequal phases, an [odd double return can supply one common reference on both lanes](DETERMINANT.md). This gives a separate test of the two-mode determinant and a lower bound on the change of the full operation at every measured lane switch.
+
 Run `python3 -IBS check.py` here.

@@ -1,0 +1,77 @@
+{
+  "id": "odd-connector-return",
+  "title": "Can the opposite-lane tour return on one grant?",
+  "rows": [
+    "OW-01"
+  ],
+  "preparation": "One native grant starts at home 0 on a complete prepared sphere. Five paid contacts switch its lane before the even tour. Each register uses its real next cyclic door, with no new funding or steering after launch.",
+  "scope": "Paid transport through both lanes, including a conditional path to a future phase comparison. Coherence across the separately prepared guides remains open.",
+  "frames": [
+    {
+      "label": "Try the same five-contact connector twice",
+      "substrate": "Enter the other lane by H, run the even tour T, then ask for the same directed H to close. The independent reference goes around H twice.",
+      "observer": "Every proposed full triple meets a register whose next door differs from the required one. On Level 2 contour 81 the partner receives the grant after 273 contacts and then pays register 6 instead of 32.",
+      "clock": "The partner at home 0 records its second local credit after H and T. These contact counts do not set an elapsed clock.",
+      "reading": "H and T can complete even when their intended exit cannot.",
+      "values": [
+        {
+          "label": "Complete H–T–H, Level 1",
+          "value": "0 / 216"
+        },
+        {
+          "label": "Complete H–T–H, Level 2",
+          "value": "0 / 872"
+        },
+        {
+          "label": "Contacts before the held Level 2 conflict",
+          "value": "273"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Choose a different nine-contact exit",
+      "substrate": "Test the fixed entrance against every simple odd exit through home 0 of up to nine contacts. Require the short connector-only reference and the complete triple to work.",
+      "observer": "On Level 1 a distinct nine-contact K brings the grant back from 21 even contours in either initial lane. On contour 2 the original launcher receives its grant after 26 paid contacts.",
+      "clock": "The other lane at home 0 receives after 5 and 17 contacts. The original launcher receives on its first credit after 26.",
+      "reading": "A single unassisted grant completes the opposite-lane tour and returns to its launcher.",
+      "values": [
+        {
+          "label": "Matched H–K / direct T / H–T–K contacts",
+          "value": "14 / 12 / 26"
+        },
+        {
+          "label": "Successful Level 1 contours",
+          "value": "21"
+        },
+        {
+          "label": "Successful launch-lane trials",
+          "value": "42"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Stop the return after the even tour",
+      "substrate": "On that same Level 1 program leave an unused relay on K vacant. Repeat separately with the first launch door advanced.",
+      "observer": "The vacancy still lets the partner receive twice, but stops the grant before the closing return. Turning the first door changes the first payment.",
+      "clock": "The vacant relay receives payment 19. The intact return reaches the original launcher on payment 26.",
+      "reading": "Completing the middle tour is insufficient for a closed comparison. Its phase would also have to be qualified across the different preparations.",
+      "values": [
+        {
+          "label": "Contacts before the controlled stop",
+          "value": "19"
+        },
+        {
+          "label": "Intact return",
+          "value": "26"
+        },
+        {
+          "label": "Working short exits on Level 2",
+          "value": "0"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

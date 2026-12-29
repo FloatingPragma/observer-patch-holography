@@ -14,6 +14,7 @@ R = run_path(str(HERE.parent / "based_read.py"))
 
 
 def curves(level):
+    """Return scalar-control curves and phases for the two distinct input lanes."""
     with gzip.open(HERE.parent / f"based{level}.json.gz", "rt") as handle:
         data = json.load(handle)
     survey = R["S"]["layout"]["Survey"](level, data["drain"])
@@ -30,6 +31,7 @@ def curves(level):
     )
     offgrid = (survey.sides[a, b][0], survey.sides[b, a][0])
     records = [(False, (F(0),) * 3)]
+    split = [(False, (F(0), F(0)))]
     for (group, ring), panel in zip(survey.based(), data["rows"], strict=True):
         assert panel["added"] == group
         sides = {}
@@ -44,6 +46,15 @@ def curves(level):
         nominal = sum(F(3 + 2 * (sides[u, v] - sides[v, u]), 6) for u, v in edges)
         alternate = nominal + sum(F(third[e], 6) for e in edges)
         offset = (int(offgrid in edges) - int(offgrid[::-1] in edges)) * F(1, 48)
+        # Only one of the two physical copies of the directed link is
+        # changed here: (u, lane 0) -> (v, lane 1), and its reciprocal.
+        by_lane = [alternate, alternate]
+        for i, edge in enumerate(edges):
+            if edge == offgrid:
+                by_lane[i % 2] += F(1, 48)
+            elif edge == offgrid[::-1]:
+                by_lane[1 - i % 2] -= F(1, 48)
+        split.append((bool(len(ring) % 2), tuple(x % 1 for x in by_lane)))
         records.append(
             (
                 bool(len(ring) % 2),
@@ -53,7 +64,8 @@ def curves(level):
     assert any(
         (48 * x[2]).denominator == 1 and (6 * x[2]).denominator != 1 for _, x in records
     )
-    return records
+    assert any(x != y for _, (x, y) in split)
+    return records, split
 
 
 def principal(t):
@@ -112,7 +124,7 @@ def measure(odd, turns, tolerance):
 
 def audit():
     for level in (1, 2):
-        data = curves(level)
+        data, _ = curves(level)
         lanes = [o for o, _ in data]
         forecast = []
         for i in range(3):
