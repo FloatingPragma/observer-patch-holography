@@ -1,0 +1,112 @@
+{
+  "id": "colour-phase",
+  "rows": [
+    "OW-12",
+    "OW-13"
+  ],
+  "title": "Can one receiver measure the sign of a projected colour axis?",
+  "preparation": "On bounded Level 202 an independently assayed target funds one actual signal. A separate neighbour supplies timed reference pulses to the same receiver.",
+  "scope": "Two optical projections predict a third reading. The detector resolves both proposed relative signs and sizes in supplied trains. Coupling those turns to retained colour remains open.",
+  "frames": [
+    {
+      "label": "Finance and check the two incoming leads",
+      "substrate": "U pays P, which can then forward one signal to receiver R. A second neighbour W pays the reference. Blocking U removes the forwarded signal.",
+      "observer": "R is 32676893. W is 32676868. On each threshold test W reads one payment from R and one from a marker. Their order reports the result.",
+      "clock": "R receives one payment per credit over 34 credits. The signal enters on credit 7. First test a single reference on credit 8 or 11 on the same target.",
+      "reading": "The two timings give opposite interference signs, as predicted by the earlier phase calibration at observer 2603. At fixed signal timing the three original target signs give identical receiver words.",
+      "values": [
+        {
+          "label": "One-credit reference contrast",
+          "value": "1.755 to 1.7851"
+        },
+        {
+          "label": "Four-credit reference contrast",
+          "value": "−0.735 to −0.7049"
+        },
+        {
+          "label": "Shutter exposures",
+          "value": "336"
+        },
+        {
+          "label": "Paid threshold reports",
+          "value": "8752"
+        }
+      ]
+    },
+    {
+      "label": "Measure the projected spatial axes",
+      "substrate": "Send six equal reference payments on the registered times for each setting. On independent copies open the target and reference leads separately, together or neither.",
+      "observer": "W reads the target-only, reference-only, blank and combined thresholds. The contrast is combined plus blank power minus both single powers.",
+      "clock": "Compare the contrasts with the actual target-financed arrival at R credit 7 or 10, using the earlier clock rotation to extract both components.",
+      "reading": "The real ratios admit +φ and −φ for the two six-pulse trains. Both trains retain a small, resolved imaginary component. These are supplied reference settings.",
+      "values": [
+        {
+          "label": "Positive train, real ratio",
+          "value": "1.6128 to 1.6474"
+        },
+        {
+          "label": "Positive train, imaginary ratio",
+          "value": "−0.0369 to −0.0157"
+        },
+        {
+          "label": "Negative train, real ratio",
+          "value": "−1.6474 to −1.6128"
+        },
+        {
+          "label": "Negative train, imaginary ratio",
+          "value": "0.0157 to 0.0369"
+        }
+      ]
+    },
+    {
+      "label": "Resolve the smaller candidate colour axes",
+      "substrate": "Send six equal reference payments on the registered times for each setting. On independent copies open the target and reference leads separately, together or neither.",
+      "observer": "W reads the target-only, reference-only, blank and combined thresholds. The contrast is combined plus blank power minus both single powers.",
+      "clock": "Compare the contrasts with the actual target-financed arrival at R credit 7 or 10, using the earlier clock rotation to extract both components.",
+      "reading": "The receiver separates the two signs and the smaller amplitude scale. The negative train misses the exact target −0.618034. The port turn acting on a physical product remains to be measured.",
+      "values": [
+        {
+          "label": "Positive train, real ratio",
+          "value": "0.6088 to 0.6313"
+        },
+        {
+          "label": "Positive train, imaginary ratio",
+          "value": "−0.007 to 0.0117"
+        },
+        {
+          "label": "Negative train, real ratio",
+          "value": "−0.6414 to −0.6187"
+        },
+        {
+          "label": "Negative train, imaginary ratio",
+          "value": "−0.0055 to 0.0132"
+        }
+      ]
+    },
+    {
+      "label": "Predict the held signal and split the leads",
+      "substrate": "Move P’s actual payment to credit 9. Apply two pickup configurations to the same incoming history. The second keeps interference within W’s train and adds P’s power separately.",
+      "observer": "W’s single-lead threshold reports agree in both configurations for every train. With both leads open the common-mode contrasts follow the two-projection forecasts.",
+      "clock": "Use only R credits 7 and 10 to predict the contrast at credit 9. Compare the held results across both orderings and enclosing collars.",
+      "reading": "Both candidate colour-axis programs have a held signal well above the separate-mode resolution. The single-mode response and timings were supplied. No joint colour probability has been measured.",
+      "values": [
+        {
+          "label": "Positive small train, forecast",
+          "value": "0.6864 to 0.7255"
+        },
+        {
+          "label": "Positive small train, held",
+          "value": "0.695 to 0.7251"
+        },
+        {
+          "label": "Negative small train, held",
+          "value": "−0.725 to −0.6949"
+        },
+        {
+          "label": "Split-lead control on all four trains",
+          "value": "−0.015 to 0.0151"
+        }
+      ]
+    }
+  ]
+}

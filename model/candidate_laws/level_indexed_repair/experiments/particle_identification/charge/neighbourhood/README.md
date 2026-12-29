@@ -2,6 +2,8 @@
 
 **Every grounded ternary stock weight supported within 45 working contacts of the bond 33358346 ↔ 33358363 is zero at both endpoints.** The neighbourhood does admit one nonzero mode. Its 36 charged registers coincide exactly with the independently calibrated source meter. The opposite register lanes give a second, disjoint copy, also zero on the corresponding bond. [Work measurements on this bond](../../../collective_current/signed_source/two_turns/recovery/moving_price/README.md) · [Source calibration](../README.md#why-the-source-reading-survives)
 
+**[Two panels extend this result](panels/README.md).** They read the same residue from disjoint books even with vacancies. Up to 94 working contacts, every function of the settled stocks and doors that survives each exterior grant and clearance is a function of that residue.
+
 ## The measured quantity and the finite comparison
 
 **1 and 2a.** The additive stock-and-ready-door classification assigns each extra stock unit at register $u$ a weight $q_u$. The conserved total includes the hand’s change $q_u-q_v$ when $u$ pays $v$. We subtract the common collector weight and work in the group of integers modulo three. Thus the stock weights must satisfy $\sum_{v\sim u} q_v=0$ at every working register. A first-door assay measures the known nonzero mode. The exhaustive weight count below is a finite calculation on those physical contacts. [Classification and hypotheses](../CLASSIFICATION.md) · [Independent certificate](check.py)

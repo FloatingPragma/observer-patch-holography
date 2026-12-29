@@ -1,6 +1,6 @@
 # How far can the single payable unit carry the signed reading after W?
 
-**The seven-resident search below now has a [proof for any number of residents](MEETING.md).** With a single surplus and no further grants, the next working recipient can never hold the whole signed change at that register alone, even after a return to W.
+The [all-length comparison](../../../../joint/junction/transport/reach/README.md) excludes a fourth distinct destination for any number of extra passive residents. W's stock coefficient already equals the entire signed increment. The [return proof](MEETING.md) extends the seven-resident search below to arbitrary detours, including returns to W. With one surplus and no further grants, no later working recipient holds the whole signed change at that register alone.
 
 **1, 2a, 2b.** On each of six Level 202 guides, W's first receipt leaves W with one payable task and the entire signed change from the cold opening. With one extra resident, a fourth signed station can read that same strength and immediately pay a task just two receipts later. The original sign still registers at W. Comparing both stations with their intervening payer resolves the apparent transfer. [Recorded guides and preparations](../PLAN.md) · [Ternary calibration](../../../README.md)
 

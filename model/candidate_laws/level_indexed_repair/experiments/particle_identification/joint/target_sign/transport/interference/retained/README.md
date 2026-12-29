@@ -1,5 +1,7 @@
 # A transported sign survives the first payout; a later pulse distinguishes the preparations
 
+The [dated emission comparison](first_date/README.md) tests a different readout at the same target. Two receivers can read the original donor preparation on a retained page. A comparison of three neighbours' payment totals also resolves the directly funded controls.
+
 At station **32676884**, two remote donors delivered a surplus, a reference or a shortage to the same target. Its complete signed difference remained there through the same outward payment on the same ready door. In a common calibration the **absolute** target readings were −1, 0 and +1 before and immediately after emission. Receiver **32676887** recorded that pulse on its own first receipt in every arm. Two phase-sensitive comparisons agreed across signs. A later, unfunded pulse distinguished the preparations; a separate intervention changed its occurrence while preserving all 85 signed readings. [Registered programs and controls](PLAN.md) · [Native books](books.json.gz)
 
 ### Getting both signs to one target

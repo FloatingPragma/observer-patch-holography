@@ -1,0 +1,134 @@
+{
+  "frames": [
+    {
+      "clock": "First 75 closed questions to 4",
+      "label": "Listen at 1",
+      "observer": "1",
+      "reading": "After an issue towards 4, does 4 pay 1 next? The answer sequence identifies a branch length in this family and its local phase.",
+      "substrate": "Alternate or group the turns of emitters 6 and 9.",
+      "values": [
+        {
+          "label": "Uninterrupted preparations",
+          "value": "48"
+        },
+        {
+          "label": "Later paths predicted",
+          "value": "3840"
+        }
+      ]
+    },
+    {
+      "clock": "All local receipts count.",
+      "label": "Ask the receiving clocks",
+      "observer": "4, 15, 30 and 47 where active",
+      "reading": "On opening 1505 with three relays and placement 0, arrivals 82 and 83 from 1 are two credits apart at 4. A payment from 15 intervenes.",
+      "substrate": "Match each transfer at its two ends.",
+      "values": [
+        {
+          "label": "One-credit gaps",
+          "value": "4918"
+        },
+        {
+          "label": "Two-credit gaps",
+          "value": "666"
+        }
+      ]
+    },
+    {
+      "clock": "Questions 77 to 156",
+      "label": "Introduce a new input",
+      "observer": "1",
+      "reading": "Every control breaks the original forecast. One additional payment into the branch changes the phase.",
+      "substrate": "Give 13 a full turn between halves.",
+      "values": [
+        {
+          "label": "Controls",
+          "value": "8"
+        },
+        {
+          "label": "Wrong per control",
+          "value": "54 to 56"
+        }
+      ]
+    },
+    {
+      "clock": "Count the issues separating the windows.",
+      "label": "Compare four local phases",
+      "observer": "1, 4, 15 and 30",
+      "reading": "One input at 30 and three at 47 give the same four shifts. Only the first case includes a payment from 51 to 30.",
+      "substrate": "Introduce work between two quiet windows.",
+      "values": [
+        {
+          "label": "Trials",
+          "value": "45"
+        },
+        {
+          "label": "Tied shifts",
+          "value": "3, 3, 3, 0"
+        }
+      ]
+    },
+    {
+      "clock": "48 calibration clearances, then 24 joint releases",
+      "label": "Remove the mounted service",
+      "observer": "0 and a middle witness",
+      "reading": "Exterior issues in each new clearance determine hidden credit increments. The same clearance can include feedback.",
+      "substrate": "Use ordinary releases at Levels 0 through 4.",
+      "values": [
+        {
+          "label": "Determined with 0 alone on transfer",
+          "value": "584"
+        },
+        {
+          "label": "With middle witness",
+          "value": "720"
+        }
+      ]
+    },
+    {
+      "clock": "Before any joint grant",
+      "label": "Predict before release",
+      "observer": "Exterior readers",
+      "reading": "Use only earlier reports, known wiring and planned releases. A wrong last issue at 0 spoils the forecast on every opening.",
+      "substrate": "Collect the last exterior issues on six fresh runs.",
+      "values": [
+        {
+          "label": "Determined increments",
+          "value": "432"
+        },
+        {
+          "label": "Panel on Level 4",
+          "value": "7799"
+        },
+        {
+          "label": "Releases missed with wrong report",
+          "value": "92"
+        }
+      ]
+    },
+    {
+      "clock": "Independent clock origins and one-credit windows",
+      "label": "Try a finer clock",
+      "observer": "16 participating homes",
+      "reading": "A rule using two earlier payers admits a common transfer time. The source guess from a fixed-delay test fails on new openings.",
+      "substrate": "Revisit the alternating three-relay surveys.",
+      "values": [
+        {
+          "label": "Additional compatible histories",
+          "value": "64"
+        },
+        {
+          "label": "Wrong source guesses",
+          "value": "22"
+        }
+      ]
+    }
+  ],
+  "id": "return-clocks",
+  "preparation": "Level Indexed Repair v0.1. Serial pulses on bounded Level 202 and ordinary releases on whole Levels 0 to 4 and a bounded Level 202 patch.",
+  "rows": [
+    "OW-27"
+  ],
+  "scope": "Measured receipt intervals on supplied branches. Physical proper time, geometry and a gravitational source remain open. The final law remains open.",
+  "title": "Can one observer predict another clock from returns?"
+}

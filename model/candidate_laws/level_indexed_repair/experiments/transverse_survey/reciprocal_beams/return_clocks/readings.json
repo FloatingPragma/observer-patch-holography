@@ -1,0 +1,338 @@
+{
+  "forecast": {
+    "arms": 48,
+    "parentGaps": {
+      "1": 4918,
+      "2": 666
+    },
+    "paths": 3840,
+    "phases": {
+      "2": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "3": [
+        0,
+        5,
+        8,
+        9,
+        11,
+        17,
+        19
+      ],
+      "4": [
+        2,
+        13,
+        21,
+        24,
+        29,
+        45,
+        50
+      ]
+    },
+    "receipts": {
+      "4": 4368,
+      "13": 1456,
+      "15": 1582,
+      "26": 16,
+      "28": 528,
+      "30": 556,
+      "47": 130,
+      "51": 138,
+      "70": 22
+    },
+    "wrongWithExtra": [
+      54,
+      55,
+      55,
+      55,
+      55,
+      56,
+      56,
+      56
+    ]
+  },
+  "prior": {
+    "0": {
+      "controlErrors": 17,
+      "increments": 72,
+      "phases": 1,
+      "returns": 24,
+      "witnesses": 35
+    },
+    "1": {
+      "controlErrors": 11,
+      "increments": 72,
+      "phases": 1,
+      "returns": 24,
+      "witnesses": 155
+    },
+    "2": {
+      "controlErrors": 10,
+      "increments": 72,
+      "phases": 1,
+      "returns": 24,
+      "witnesses": 635
+    },
+    "202": {
+      "controlErrors": 21,
+      "increments": 72,
+      "phases": 1,
+      "returns": 24,
+      "witnesses": 4701
+    },
+    "3": {
+      "controlErrors": 11,
+      "increments": 72,
+      "phases": 1,
+      "returns": 24,
+      "witnesses": 2547
+    },
+    "4": {
+      "controlErrors": 22,
+      "increments": 72,
+      "phases": 1,
+      "returns": 24,
+      "witnesses": 7799
+    }
+  },
+  "sources": {
+    "shifts": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        8,
+        0,
+        0
+      ],
+      [
+        3,
+        3,
+        3,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        20,
+        20,
+        4,
+        1
+      ],
+      [
+        20,
+        20,
+        4,
+        1
+      ],
+      [
+        3,
+        3,
+        3,
+        0
+      ],
+      [
+        8,
+        8,
+        0,
+        2
+      ],
+      [
+        21,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        13,
+        7,
+        1
+      ],
+      [
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "trials": 45
+  },
+  "timing": {
+    "compatible": {
+      "additional": 64,
+      "design": 32
+    },
+    "sourceTest": {
+      "additional": {
+        "correct": 42,
+        "wrong": 22
+      },
+      "design": {
+        "correct": 32
+      }
+    },
+    "threePaths": [
+      [
+        129,
+        22,
+        3,
+        [
+          0,
+          1,
+          0,
+          2,
+          0,
+          0
+        ]
+      ],
+      [
+        168,
+        27,
+        2,
+        [
+          2,
+          1,
+          0,
+          2,
+          0,
+          0
+        ]
+      ],
+      [
+        186,
+        31,
+        1,
+        [
+          0,
+          1,
+          0,
+          2,
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  "whole": {
+    "design": {
+      "both": {
+        "clocks": 720,
+        "phases": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "returns": 240
+      },
+      "first": {
+        "clocks": 629,
+        "phases": [
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          6,
+          1,
+          1
+        ],
+        "returns": 230
+      },
+      "none": {
+        "clocks": 96,
+        "phases": [
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21
+        ],
+        "returns": 32
+      }
+    },
+    "transfer": {
+      "both": {
+        "clocks": 720,
+        "phases": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "returns": 240
+      },
+      "first": {
+        "clocks": 584,
+        "phases": [
+          2,
+          1,
+          4,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "returns": 224
+      },
+      "none": {
+        "clocks": 69,
+        "phases": [
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21
+        ],
+        "returns": 23
+      }
+    }
+  }
+}

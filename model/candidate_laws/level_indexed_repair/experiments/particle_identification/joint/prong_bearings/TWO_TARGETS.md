@@ -1,5 +1,7 @@
 # One beam and two targets can determine whether the projectile is massless
 
+The [two-target inverse](INVERSE.md) also determines a massive projectile's rest energy as a fraction of its beam energy on these premises. The [remote catcher comparison](catchers/incidence/BEARINGS.md) tests whether its measured paths can supply the needed free bearings.
+
 The common angular scale can be inferred along with the projectile mass. This removes one calibration premise from the [two-prong test](README.md). There must still be one inertial frame, a common beam energy and mass, a rest preparation for each target, isolated elastic scattering and the same detector geometry throughout. No global clock, absolute energy standard or previously identified target species enters the comparison.
 
 Measure four distinct unordered angular pairs on each target. Suppose the instrument reads both transverse slopes in each scattering plane with a common unknown multiplier \(\lambda>0\). Their ratio gives the longitudinal share \(t\) exactly, while the observed squared transverse component is multiplied by \(c=\lambda^2\). Here \(c\) denotes this dimensionless scale only. The four-pair proof recovers the raw coefficients \(h_i=cH_i,\ f_i=cF_i\) without knowing \(c\). Define the measured combination \(w_i=(f_i-h_i)/h_i^2\). Then
