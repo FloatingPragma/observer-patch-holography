@@ -14,7 +14,7 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 LAW = HERE.parents[2]
 sys.path.insert(0, str(LAW))
-import engine
+import engine  # noqa: E402
 
 CYCLES = 72
 ARCHIVE = HERE / "tickets.json.gz"
@@ -46,7 +46,7 @@ def case(level, kind, seed=1477):
     return result
 
 
-def contact(opening, target, kind, cycles):
+def contact(opening, target, kind, cycles, *, question_credits=(9, 15), include_relays=False):
     degree = np.count_nonzero(opening.priority >= 0, axis=1)
     paths = distances(opening)
     if kind == "two-payer":
@@ -71,7 +71,7 @@ def contact(opening, target, kind, cycles):
         error = engine.native().advance(ctypes.byref(view), opening.sink, opening.bea, 3 * cycles, False, 1)
         if error:
             raise RuntimeError(f"Native service failed with code {error}")
-        for bit, threshold in ((2, 9), (4, 15)):
+        for bit, threshold in zip((2, 4), question_credits, strict=True):
             if bit not in gates and bank.credit[0] >= threshold:
                 gates[bit] = int(bank.credit[0])
                 bank.mask[0] |= bit
@@ -120,12 +120,25 @@ def contact(opening, target, kind, cycles):
             station = sender
         return list(reversed(chain))
 
-    endpoints = {}
-    for name, station in (("caller", 0), ("responder", target)):
-        endpoints[name] = dict(station=station, degree=int(degree[station]), near=opening.near[station].tolist(),
-                               priority=opening.priority[station].tolist(), words=bank.words(station).tobytes().hex())
-    return dict(level=opening.level, condition=kind, distance=paths[target], **endpoints,
-                chains={str(bit): ancestry(bit, 0 if bit < 8 else target, target if bit < 8 else 0) for bit in (2, 4, 8, 16)})
+    def local_book(station):
+        return dict(station=station, degree=int(degree[station]), near=opening.near[station].tolist(),
+                    priority=opening.priority[station].tolist(), words=bank.words(station).tobytes().hex())
+
+    chains = {str(bit): ancestry(bit, 0 if bit < 8 else target, target if bit < 8 else 0)
+              for bit in (2, 4, 8, 16)}
+    row = dict(level=opening.level, condition=kind, distance=paths[target],
+               caller=local_book(0), responder=local_book(target), chains=chains)
+    if include_relays:
+        # The observer at each relay dates the TWO questions, even if the
+        # second reply has yet to reach 0 at the end of the acquisition.
+        measured = {station for chain in chains.values() for hop in chain for station in hop[:2]}
+        enrolled = measured.copy()
+        for station in measured - {0}:
+            for bit in (2, 4):
+                for hop in ancestry(bit, 0, station):
+                    enrolled.update(hop[:2])
+        row["relayBooks"] = {str(station): local_book(station) for station in sorted(enrolled)}
+    return row
 
 
 def acquire():
