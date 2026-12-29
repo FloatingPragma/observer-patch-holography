@@ -1,0 +1,104 @@
+{
+  "applications": {
+    "after": 35,
+    "before": 224,
+    "fixed": 4,
+    "missing45": 4
+  },
+  "bySeed": {
+    "1500": {
+      "cases": 96,
+      "distinctReports": 12,
+      "forcedNextPayeeErrors": 28
+    },
+    "1504": {
+      "cases": 96,
+      "distinctReports": 19,
+      "forcedNextPayeeErrors": 5
+    },
+    "1505": {
+      "cases": 32,
+      "distinctReports": 17,
+      "forcedNextPayeeErrors": 5
+    }
+  },
+  "catcherHops": 458,
+  "controls": {
+    "sameCurrentOppositeProbe": {
+      "keys": [
+        "1500/11/bothReversed",
+        "1505/7/balanced"
+      ],
+      "readings": [
+        {
+          "credits": [
+            1948,
+            2473
+          ],
+          "current": -1,
+          "firstPayee": 24,
+          "paidBeyondBaseline": 5,
+          "probeCredit": 2473
+        },
+        {
+          "credits": [
+            1950,
+            2475
+          ],
+          "current": -1,
+          "firstPayee": 66,
+          "paidBeyondBaseline": 5,
+          "probeCredit": 2475
+        }
+      ],
+      "sameWholeReport": true
+    },
+    "sameProbeDifferentCurrent": {
+      "keys": [
+        "1504/4/baseline",
+        "1504/4/coreReversed"
+      ],
+      "readings": [
+        {
+          "credits": [
+            1951,
+            2477
+          ],
+          "current": 0,
+          "firstPayee": 24,
+          "paidBeyondBaseline": 6,
+          "probeCredit": 2477
+        },
+        {
+          "credits": [
+            1951,
+            2479
+          ],
+          "current": 2,
+          "firstPayee": 24,
+          "paidBeyondBaseline": 8,
+          "probeCredit": 2479
+        }
+      ],
+      "sameWholeReport": false
+    }
+  },
+  "example": {
+    "credits": [
+      1948,
+      2474
+    ],
+    "current": 0,
+    "firstPayee": 24,
+    "paidBeyondBaseline": 6,
+    "probeCredit": 2474
+  },
+  "payments": {
+    "after": 628746,
+    "before": 4024482,
+    "fixed": 71448,
+    "missing45": 71484
+  },
+  "reporterGrant": 24511,
+  "treeTransmitters": 184
+}

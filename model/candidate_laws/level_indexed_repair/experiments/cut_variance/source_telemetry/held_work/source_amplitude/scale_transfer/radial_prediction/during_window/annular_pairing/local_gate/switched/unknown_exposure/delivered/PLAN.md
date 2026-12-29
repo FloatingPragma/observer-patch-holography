@@ -1,0 +1,7 @@
+# Can observer 43 receive the complete aperture report?
+
+Use the same bounded Level 202 preparations and 40 catchers as the marked-count assay. Keep the aperture, tree rooted at 43, report funding and encoder fixed across all 224 histories, including the 32 held ones. Use only native payments. A catcher's two local marks delimit its early receipts. Add thirteen seals per catcher to distinguish an omitted entire report from a valid exposure. A relay accepts receipts on specified child contacts and forwards complete three-door turns. Each turn pays its parent once irrespective of the ready door. Read only 43's local clock between its reporting marks. Test a missing catcher at fixed power. Compare the probes and later science record when the report precedes their launch. On a matched copy deliver after the original experiment, preserving the prior source and probe history.
+
+The communication apparatus has a prescribed wiring, funding, local feedback and order of service. This experiment tests availability of a previously pooled observation and its relation to the response of a released unit at 43. It does not assign energy to the reported current.
+
+**Follow-up after first delivery.** Use a fixed local debit challenge after all original science transfers. Test whether the received count becomes spendable work at 43 with a unit gain. The aperture and exposure are the same. This comparison was added after observing the first 526-receipt report.
