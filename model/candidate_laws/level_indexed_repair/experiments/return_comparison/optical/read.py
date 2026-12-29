@@ -19,7 +19,7 @@ def load():
     return json.loads(gzip.decompress((HERE / "races.json.gz").read_bytes()))
 
 
-def decode(raw, slots, flip):
+def decode(raw, slots, flip, flip_b=False, sink_ticket=None):
     """Match directed physical contacts. A site may be both relay and listener."""
     sent, received = Counter(), Counter()
     pages = {}
@@ -27,7 +27,7 @@ def decode(raw, slots, flip):
         u = int(key)
         doors = peers(u)
         incoming = slots[key]
-        if u == T and flip:
+        if (u == T and flip) or (u == S[1] and flip_b):
             incoming = incoming[::-1]
         page = []
         for op in bytes.fromhex(words):
@@ -42,6 +42,10 @@ def decode(raw, slots, flip):
                 received[v, u] += 1
                 page.append((v, u))
         pages[u] = page
+    if sink_ticket is not None:
+        u, v = sink_ticket
+        assert v not in slots[str(u)] and None in slots[str(u)]
+        assert sent.pop(sink_ticket) == 1
     assert sent == received
     return pages
 
