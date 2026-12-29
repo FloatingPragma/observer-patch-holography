@@ -8,6 +8,12 @@ Use the original physical ring, its six catchers, and the two original grant ord
 
 The stock coefficient of A (33360896) is +1 and that of B (32674305) is zero. Two grants at A therefore add −1, and two at B add zero. Both releases gave −⅔ on the separately [priced task meter](../first_recoil/README.md). When A goes first, its entire ternary increment remains at A through capture. When B goes first, four interior observers register changes whose sum is zero. After both releases the six observers, in ring order beginning with 32670721, measure changes (+1,+1,+1,−1,+1,−1) in either order. The four active catchers measure zero. Every value is relative to the same opening. These are two different reproducible measurements of the same events.
 
+### Can this charge correct the mass-gap ratio?
+
+Consider a stopping-energy calibration of the form $E=aX+f(\Delta Q)$, where $a>0$ is a common gain on the original task reading $X$, and an empty deposition has $f(0)=0$. The four measured charge increments at capture are all zero. Consequently the two candidate stopping energies remain $a$ and $2a/3$ for **any** choice of $f$. Under the balanced-recoil and common-reference premises, their [mass-gap ratio](../README.md#which-masses-would-this-pattern-imply) is still **3/2**. No conversion of clock ticks to seconds enters. This excludes an additive correction using this measured local charge increment. Energy stored in the guide, a response depending on its prior state, and a nonlinear work calibration are different hypotheses.
+
+Even when the two farther payments give nonzero charge increments, converting a conserved ternary sum *additively* to a real energy would require $3f(1)=f(0)=0$. Hence $f(1)=0$. A physical interaction energy could depend on charge, field and geometry together. That dependence needs an independent measurement. [Lean proof of the gap and the additive conversion](ChargeCorrection.lean)
+
 ## Change the source and keep the capture
 
 On one prepared bank, let any one of three donors supply the first grant. Pay it through four contacts. The last two are always 32674310 → B → A. Give A one further grant on its first receipt and let ordinary service clear. A pays two branches. Catchers 33360903 and 33363974 each receive one deposit and save one grant. All three preparations give the same complete new science books and the same work-price records at A and both catchers, including the cut between the two captures.
