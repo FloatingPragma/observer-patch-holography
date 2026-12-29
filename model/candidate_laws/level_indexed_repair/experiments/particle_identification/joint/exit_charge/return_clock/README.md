@@ -6,6 +6,12 @@ The two returns and a measured six-catcher null force equal and opposite gains i
 
 Two further releases carry opposite signed totals within one contact of the same moving unit on a common payment. Each sends the same signed amount through that bond. This also tests which work could be weighed on both paths. [Common receiver and held work ratios](common_passage/README.md)
 
+A paid current reversal changes the length of both free routes in the same direction. A control that prepares the outgoing doors reproduces the signed capture contrast. Two positive work measurements on the returns also give different ratios. A mass comparison using two momentum-balanced recoils could instead use stopping energies alone. [Reversed current](field/README.md) · [Two measured work channels](inertia/README.md) · [Stopping-energy comparison](inertia/RECOIL.md)
+
+One payer can also release both signs. Its two first recipients each hold a separately payable unit, and their signed changes add to zero. A second grant delayed until the first capture gives identical combined science books and final prices. [Common emitter and staggered control](two_products/README.md)
+
+On the positive return and diversion, a second observer can bracket the middle receipt and issue without changing either scientific ticket. An exterior bypass reproduces the second observer’s entire book. [Clock, funding and bypass](interval/README.md)
+
 | Reading at release | Source | Middle station, credits 1 and 2 | Turnaround payer | Catcher after return | Catcher if diverted |
 |---|---:|---:|---:|---:|---:|
 | +⅓ | 32670721 | 33358336 | 33363969 | 33358343 | 33363974 |
@@ -20,3 +26,5 @@ In each return, the middle station first receives from the source, pays the turn
 This establishes free signed-work transport through a locally dated return on the chosen guide and detector. Electric charge, the response to an independently applied field, momentum transfer, and inertial mass require further comparisons on the same excitation.
 
 From this directory, run `python3 -IBS read.py` for the standard-library check or `python3 -IB acquire.py` with the native law dependencies to reproduce the acquisitions. [Protocol](PLAN.md) · [Science tickets and twelve-station price panels](books.json.gz)
+
+The [continuing ring](continuing_calibration/README.md) measures the six entry gains on one bank. The [common receiver](sign_preparation/README.md) locates the signed remainder of an opposite launch. [Reversed currents](field_reversal/README.md) and [independent pilot marks](delay_bracket/README.md) test which features of that passage its observers can attribute to the release.

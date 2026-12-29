@@ -9,6 +9,9 @@ import sys
 HERE = Path(__file__).resolve().parent
 
 
+SIGNED_RETURN = "../experiments/particle_identification/joint/exit_charge/return_clock"
+
+
 def run():
     rows = re.findall(r"^\| (\d{2}) ·", (HERE / "README.md").read_text(), re.M)
     assert rows == [f"{n:02}" for n in range(1, 32)]
@@ -33,6 +36,15 @@ def run():
         "annihilation/radiation_work/late_report/source_work/clock_bridge/peer_period/cards.py",
         "charge_profile/terminal_work/replay.py",
         "meson_comparison/read.py",
+        f"{SIGNED_RETURN}/continuing_calibration/read.py",
+        f"{SIGNED_RETURN}/continuing_calibration/forecast.py",
+        f"{SIGNED_RETURN}/sign_preparation/read.py",
+        f"{SIGNED_RETURN}/field_reversal/read.py",
+        f"{SIGNED_RETURN}/field_reversal/read_trigger.py",
+        f"{SIGNED_RETURN}/delay_bracket/read.py",
+        f"{SIGNED_RETURN}/delay_bracket/outer_read.py",
+        f"{SIGNED_RETURN}/delay_bracket/roundtrips.py",
+        f"{SIGNED_RETURN}/replay/cards.py",
     ):
         subprocess.run([sys.executable, "-I", "-B", str(HERE / script)], check=True)
     print("31 observer comparisons checked, including funding assignments, late observers and vertex controls")

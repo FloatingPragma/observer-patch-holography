@@ -1,0 +1,9 @@
+# Can the signed source be identified from one shared passage?
+
+On the calibrated six-station Level 202 return ring, keep the 18 signed tasks, initial stocks and priority fixed. Compare an ordinary grant at ring index 0 against a grant at index 3 and a source-off trial. Each scientific release has one surplus, and each arm uses the same starting doors within each block.
+
+1. Keep the original guide at indices 0, 1 and 2. Change only the turnaround at 5 to send the negative launch towards 0. In a second block keep the original guide at 3, 4 and 5 and send the positive launch through 2 towards 3. Test whether both grants reach the same middle receiver twice with equal incoming and outgoing tickets on its own credits. Compare the complete local science words there, at its catcher, and the measured final task saving.
+2. Read all twelve stations' held work panels at each science cut. At a centre with the same gain on all three neighbours, its inventory difference is its holding difference times that centre's calibrated gain for every choice of ready door. On a remote-source trial determine where the rest of the launch reading went.
+3. Audit the full menu of six possible launches and all 729 initial ring-door settings in the existing archive. Check the source, full signed location on every cut and the recipient gain on every recorded ticket. Count whether each middle station can ever receive the entire opposite source sign. A changing detector assignment, multiple pulses or a deficit against an occupied reference requires a separate comparison.
+
+After surveying the previously archived 729 guide settings, reacquire a pair with the same source-0 scientific entries, the same catcher and one changed door. Door tuples (0,0,1,2,0,0) and (0,0,0,2,0,0) predict zero and two crossings of the sign boundary. Test the inference again from separately purchased work panels on the two terminal cuts.

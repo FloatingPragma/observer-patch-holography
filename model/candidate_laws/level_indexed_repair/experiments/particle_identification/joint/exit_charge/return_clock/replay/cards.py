@@ -1,0 +1,127 @@
+"""Verify the signed-release comparisons and rebuild their Collider replay."""
+import argparse
+import json
+from pathlib import Path
+from runpy import run_path
+
+HERE = Path(__file__).resolve().parent
+LAB = HERE.parent
+
+
+def reader(folder, script="read.py"):
+    return run_path(str(LAB / folder / script))
+
+
+def value(label, reading):
+    return {"label": label, "value": str(reading)}
+
+
+def build():
+    signed = reader("sign_preparation")
+    suffix, _ = signed["measure_ring"]()
+    positive, negative = (suffix[i][2][0][3] for i in (0, 3))
+    calibration = reader("continuing_calibration")
+    rows, _, _ = calibration["main"]()
+    reader("continuing_calibration", "forecast.py")["main"]()
+
+    delay = reader("delay_bracket")
+    delay["compare"]()
+    delay["timing_controls"]()
+    reader("delay_bracket", "roundtrips.py")["compare"]()
+    marks = delay["load"](LAB / "delay_bracket/outer-books.json.gz")
+
+    def clock(route):
+        books = delay["Books"](marks["roster"])
+        arm = marks["rows"][f"0/{route}/1"]
+        opening = [books.take(raw) for raw in arm["opening"]][-1]
+        arrival, issue, _ = [books.take(cut["entries"]) for cut in arm["cuts"]]
+        closing = [books.take(raw) for raw in arm["closing"]][-1]
+        return [books.events[ticket][index] for ticket, index in
+                ((opening, 3), (arrival, 3), (issue, 2), (closing, 3))]
+
+    returned, diverted = (clock(route) for route in ("return", "divert"))
+    field = reader("field_reversal")
+    load = field["RETURN"]["load"]
+    settings = load(LAB / "field_reversal/books.json.gz")
+    field["audit"](settings)
+    triggered = reader("field_reversal", "read_trigger.py")
+    triggered["audit"](load(LAB / "field_reversal/triggered.json.gz"))
+
+    def return_count(guide, setting, source):
+        arm = settings["cases"][f"{guide}/{setting}/{source}"]
+        hit = field["tickets"](arm["steps"][-1]["books"], settings["roster"])
+        return hit[settings["ring"][source + 2], settings["ring"][source + 1]]
+
+    def contrasts(positive_guide, negative_guide, setting):
+        readings = []
+        for i in (0, 3):
+            change = (return_count(positive_guide, setting + "+", i)
+                      - return_count(negative_guide, setting + "-", i))
+            readings.append(f"+{change}" if change > 0 else str(change))
+        return ", ".join(readings)
+
+    return {
+        "id": "signed-release",
+        "title": "Can two opposite launch signs be distinguished at the receiver?",
+        "rows": ["OW-01", "OW-02", "OW-12", "OW-20", "OW-26"],
+        "preparation": "Fund one of two sources on a six-station ring. Compare the dated payments and the cost of the same test jobs on copies of each release.",
+        "scope": "The signs are measured in units of the prepared task meter. The clock bracket and current reversal test premises for an electric response, a recoil measurement and a range measurement.",
+        "frames": [
+            {
+                "label": "Change the launch sign",
+                "evidence": "../sign_preparation/README.md",
+                "substrate": "Fund the near positive source or the distant negative source with the same guide and initially empty catchers. Repeat on the reflected guide.",
+                "observer": f"{positive} records the same two receipts and two payments in both trials. The distant launch leaves −⅔ at its earlier payer.",
+                "clock": "The middle observer receives the first payment on credit 1 and the return on credit 2.",
+                "reading": "The two launch signs give the same signed reading when they reach the same station.",
+                "values": [value(f"At {positive}, near / distant", "+⅓ / +⅓"),
+                           value(f"At {negative}, near / distant", "−⅓ / −⅓")],
+            },
+            {
+                "label": "Predict the crossings on a continuing run",
+                "evidence": "../continuing_calibration/README.md",
+                "substrate": "Keep the ring running. Fit the six entry gains and ready-door offsets on 48 grants. Allow payments back from the catchers.",
+                "observer": "Before each launch, use the known source and doors inferred from earlier payments to predict its first catcher. Add the observed inward tickets and door changes to predict the weighted outward count.",
+                "clock": "Match each outward or returning issue to the receiving station’s entry before the next grant.",
+                "reading": "The first catcher is predictable before the launch. Each later weighted outward total is recovered, while the change in the catchers’ signed job prices agrees on none of the held grants.",
+                "values": [value("First catcher, retained / reset doors", "24 of 24 / 8 of 24"),
+                           value("Held outward totals, given inward records", f"{len(rows[48:])} of 24")],
+            },
+            {
+                "label": "Put clock marks around the forwarding event",
+                "evidence": "../delay_bracket/README.md",
+                "substrate": "A neighbouring pilot pays two marks. After the first three science tickets, the middle sends a paid acknowledgment. Compare both routes and the source-off controls.",
+                "observer": "The three science tickets and their signed prices match without the pilot. Even with the source off, both acknowledgments arrive.",
+                "clock": "At the middle, read opening mark, science receipt, science issue and closing mark. The pilot dates its own mark and acknowledgment separately.",
+                "reading": "The science receipt and issue lie inside the first pilot round trip. With a common stationary clock rate, its duration bounds the forwarding wait from above. The physical duration of that round trip remains uncalibrated.",
+                "values": [value("Return, four local readings", " → ".join(map(str, returned))),
+                           value("Diversion, four local readings", " → ".join(map(str, diverted))),
+                           value("Pilot credits, mark → acknowledgment", "1 → 2 and 3 → 4")],
+            },
+            {
+                "label": "Reverse a paid current after launch",
+                "evidence": "../field_reversal/README.md",
+                "substrate": "Use the launcher’s next payment to enable two choice gates. Reverse the paid contact at the turnaround. Compare a remote drive with the same two measured face readings.",
+                "observer": "Each middle observer counts returns with each orientation. With the source marker withheld, neither gate acts. A marker by itself gives no science return.",
+                "clock": "The paid relay tickets order the launcher’s issue, the gate’s receipt and the later turnaround payment.",
+                "reading": "At fixed guidance the local reversal changes both signs’ returns equally. Correlating the guide with the remote drive can imitate opposite deflections. An independent electric response remains open.",
+                "values": [value("Tip reversal, return changes for the two signs", contrasts("out", "out", "seam")),
+                           value("Remote reversal, same guide", contrasts("out", "out", "remote")),
+                           value("Remote reversal, correlated guides", contrasts("turn2", "turn5", "remote"))],
+            },
+        ],
+    }
+
+
+if __name__ == "__main__":
+    if not __debug__:
+        raise SystemExit("Enable assertions to verify the source records.")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--write", action="store_true", help="Regenerate replay.json.")
+    args = parser.parse_args()
+    body = json.dumps(build(), ensure_ascii=False, indent=2) + "\n"
+    archive = HERE / "replay.json"
+    if args.write:
+        archive.write_text(body)
+    elif body != archive.read_text():
+        raise SystemExit("The replay differs from the evidence.")
