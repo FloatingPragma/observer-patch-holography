@@ -17,6 +17,8 @@ On separate copies of that cut, place a single new grant at 153 or 148. Allow th
 
 In the [continuing 512-probe exposure](work_balance/README.md), 148's initial three-receipt excess disappears by the eighth probe. The two source settings yield 920 receipts each after 512. Two independently observed corrective flights account for every cumulative difference in directed payments.
 
+[Separate the two deposits](separation_work/README.md) and price both endpoints while apart. With all corridor doors restored at the split, the gross bill grows from two to four grants over the three distances. The exterior neighbours can already spend all of it.
+
 ### Set, restore and silence the source (1, 2a)
 
 389 begins with one resident. Its neighbours 138, 390 and 412 start vacant. Catcher 83 also starts vacant. On a separate calibration copy, give the 638 working homes sufficient funds and one opportunity each to record their next ordinary outlet. On the experiment bank, fill each neighbouring vacancy once in 389’s surveyed cyclic order. For setting 0 all three deposits come from direct admissions. For settings 1, 2 and 3 the first one, two or three arrive as actual newly funded payments from 389. The remaining deposits come from direct admissions. This costs exactly three grants at every setting. The source keeps its resident, no exterior home issues, and every exterior ready door agrees. Three paid issues restore the source’s original next door.

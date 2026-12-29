@@ -1,0 +1,70 @@
+{
+  "id": "measured-separation-price",
+  "rows": [
+    "OW-31"
+  ],
+  "title": "What does it cost to move the packet outside?",
+  "preparation": "Exchange one compact packet with a distant packet, measure each one's work and then reverse the exchange. Compare two mounted binding sources and an energy-matched free control.",
+  "scope": "The aperture, work meter and energy-conserving dynamics are mounted. Ordinary repair delivers each reading to Ada and Bea. Separation means at least 99% of normalized power at radius 32 or greater in the two enrolled sectors.",
+  "frames": [
+    {
+      "label": "Price the separated preparation",
+      "substrate": "Both sources start with the same 63-bin packet. A reversible pulse puts it wholly inside the outer detector; a second pulse returns it.",
+      "observer": "Ada and Bea combine the individual and paired-bin work measurements. Any preparation with 99% outside must meet the predicted lower price, whatever its phases.",
+      "clock": "Each observer decodes both short-dwell work readings on its own paid contacts.",
+      "reading": "The price intervals are disjoint. Both round trips recover the original work reading.",
+      "values": [
+        {
+          "label": "Original minimum price",
+          "value": "0.41691–0.43827"
+        },
+        {
+          "label": "Raised exterior minimum price",
+          "value": "0.60824–0.63976"
+        }
+      ]
+    },
+    {
+      "label": "Release the same compact packet",
+      "substrate": "Keep each source fixed and let the starting packet evolve for 64 chamber dwells. On a control arm remove the source and match its starting energy with one common offset.",
+      "observer": "The outer detector measures normalized power after release. On the two binding arms energy conservation limits that power at every dwell.",
+      "clock": "The chamber sets the dwell scale. Ada and Bea date the delivered detector words independently.",
+      "reading": "The control crosses both predicted ceilings even though its starting work and spatial profile agree with the binding arms.",
+      "values": [
+        {
+          "label": "Original at 64 dwells",
+          "value": "2.92%"
+        },
+        {
+          "label": "Raised exterior",
+          "value": "1.12%"
+        },
+        {
+          "label": "Matched free control",
+          "value": "89.97%"
+        }
+      ]
+    },
+    {
+      "label": "Test the two observed lines",
+      "substrate": "Reproduce each earlier frequency and transmitted power. Measure the work and exterior population of the same normalized optical output.",
+      "observer": "Both filtered outputs on each source have measured energies below the minimum energy compatible with 99% outer occupation.",
+      "clock": "Frequency uses the commissioned chamber standard; the new energy and aperture reports arrive on each observer’s receipt clock.",
+      "reading": "Even the higher line on each source needs additional work to reach the specified separating detector.",
+      "values": [
+        {
+          "label": "Lower bound · original higher line",
+          "value": "> 0.0220"
+        },
+        {
+          "label": "Lower bound · raised higher line",
+          "value": "> 0.0281"
+        },
+        {
+          "label": "Optical outputs checked",
+          "value": "4"
+        }
+      ]
+    }
+  ]
+}
