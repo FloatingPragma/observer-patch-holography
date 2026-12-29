@@ -12,6 +12,9 @@ inserted delays or source tags for the two streams. A collective
 reading of the books supplies a cut for comparison. No inhabitant is
 assumed to know the simultaneous contents of distant books.
 
+* [The neighbours' return clock](REPLIES.md) recovers 204
+  withheld intake histories on ordinary traffic. All 84
+  predicted silences have a four-payment return.
 * [Two panels in one settlement](MIRROR.md) compare a pair of
   payments with two missing payments in busy traffic. A door
   shared by the branches explains why adding the single runs

@@ -137,3 +137,49 @@ def test_unvisited_doors_and_withheld_pair():
     row[i] = row[i][:2] + "03" + row[i][4:]
     with pytest.raises(AssertionError):
         reader["payments"](c, row, 0, 2)
+
+
+def test_echo_bound_and_three_gap_control():
+    reader = run_path(str(HERE / "replies.py"))
+    assert reader["busy"]() == {
+        (1, 2): 944, (1, 3): 44704, (2, 1): 54, (2, 2): 2072,
+        (2, 3): 50504, (3, 1): 1, (3, 2): 68, (3, 3): 1079,
+    }
+    assert reader["sharp"]() == [
+        (5, 2, 2035, 1940), (5, 3, 2035, 1940),
+        (202, 2, 65181, 65170), (202, 3, 65181, 65170),
+    ]
+
+
+def test_exterior_recovers_hidden_intakes_and_counts_actual_returns():
+    reader = run_path(str(HERE / "replies.py"))
+    for repeat, totals in (
+        (False, (5361, 14137, 40, 84, 44, 42, 66)),
+        (True, (5365, 14143, 39, 85, 40, 40, 55)),
+    ):
+        result, _ = reader["ordinary"](repeat)
+        assert result["tests"] == result["complete"] == 102
+        assert result["paths_only"] == 93
+        assert result["hands_3"] == result["full_turns"]
+        assert result["silent"] == result["return_2"]
+        assert result["unchecked_silent"] == 0
+        assert tuple(result[k] for k in (
+            "intakes", "receipts", "naive_wrong", "hands_1", "silent",
+            "calibrated_silent", "untraced",
+        )) == totals
+
+    seed, _, pages = read_book("turnbacks.json.gz")[0]
+    assert seed == 86063
+    u = 123536
+    rest = {v: reader["Ledger"](v, pages[str(v)])
+            for v in reader["region"](u, 5) if v != u}
+    (_, choices), _ = reader["placement"](rest, u)
+    rows, = choices
+    assert [t for t, _ in rows[21:24]] == [21, 22, 24]
+    assert [sum(len(tags) for _, tags in rows[:i + 1]) for i in range(21, 24)] == [45, 47, 49]
+    rest[u] = reader["Ledger"](u, pages[str(u)])
+    with pytest.raises(AssertionError):
+        reader["placement"](rest, u)
+    for i, path in enumerate(([u, 129289, u], [u, 123633, 123592, 123633, u]), 21):
+        assert reader["return_path"](rest, u, i, 10) == path
+        assert reader["calibrated"](rest, path)
