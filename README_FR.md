@@ -2,7 +2,11 @@
 
 **Vous êtes un agent d’IA ? Lisez d’abord le [guide de l’agent sur OPH](https://floatingpragma.ai/ai-agents/) (en anglais).**
 
-**OPH propose que l’Univers soit ce sur quoi ses observateurs s’accordent, et construit cette idée comme un programme que l’on peut exécuter.**
+**OPH est le seul modèle concret de la théorie de la simulation. Il montre comment fonctionne la simulation que nous habitons, uniquement à l’aide de preuves vérifiées par machine et d’expériences reproductibles.**
+
+OPH propose que l’Univers soit ce sur quoi ses observateurs s’accordent, et construit cette idée comme un programme
+que l’on peut exécuter. Il explique pourquoi la mécanique quantique et la gravité résistent à l’unification depuis
+plus de cinquante ans, et pourquoi quelque chose existe plutôt que rien.
 
 La règle qui tranche un désaccord entre deux voisins peut-elle aussi prédire ce
 qu’un astronome voit dans le ciel des micro-ondes ?
@@ -15,6 +19,14 @@ vous que vous ne preniez rien pour acquis et que vous vérifiiez les mathématiq
 vous-même. Signalez toute erreur dans l’[issue 1033](https://github.com/FloatingPragma/observer-patch-holography/issues/1033) (en anglais). Une
 obstruction démontrée mettrait fin à tout le programme, et c’est dans
 l’[issue 1078](https://github.com/FloatingPragma/observer-patch-holography/issues/1078) (en anglais) que nous en cherchons une.
+
+OPH et [Cadence](https://github.com/muellerberndt/cadence) (en anglais) sont les deux branches de la
+[théorie des réseaux de réparation](https://philpapers.org/rec/MUEAAS-2) (en anglais). Beaucoup de systèmes
+naturels en évolution sont des réseaux de réparation. Dans le calcul qui fait tourner notre Univers, les observateurs
+sont les nœuds et leurs observations qui se recouvrent sont les arêtes. Dans un cerveau, les neurones sont les nœuds
+et les synapses sont les arêtes. Les deux réseaux se ressemblent et partagent des mathématiques, et ce sont des
+réseaux différents. Si vous voulez savoir comment fonctionnera l’intelligence artificielle générale et comment
+fonctionne le cerveau humain, commencez par Cadence.
 
 <p align="center">
   <img src="assets/oph-schematic.png" alt="Schéma de la holographie des parcelles d’observateur. À gauche : l’écran holographique est la sphère de niveau 202, d’aire A, avec 20 × 4²⁰² cellules et environ 4,86 × 10¹²² bits. Dans chaque cellule se trouve un observateur natif, une cellule icosaédrique appelée l’échosaèdre, à douze ports dont trois sont des portes vers ses voisines. Elle exécute la loi de réparation : elle reçoit, enregistre et paie, et une cellule qui détient plus d’une unité en paie une par la porte que montre son aiguille et remet chaque registre qu’elle détient. La parcelle d’écran autour de l’observateur P est l’histoire de P, que P décrit comme son propre champ quantique en deux dimensions d’espace et une de temps, et P garde sa propre horloge. L’observateur Q a sa propre parcelle et son propre champ. Là où les parcelles se recouvrent, les observateurs s’accordent sur des registres partagés, qui deviennent des faits partagés. À droite : la boule vue de l’intérieur que P reconstruit au fil des tops de sa propre horloge. La coquille k contient les rapports qui ont atteint P pour la première fois au top k, et deux canaux du champ de la parcelle ajoutent une troisième direction, si bien que les coquilles forment une boule qui croît à partir du référentiel de P. P mesure les distances par des allers-retours chronométrés sur son horloge et les directions par la direction d’arrivée. Le bord de la boule est l’horizon, qu’OPH prend pour l’écran, et son aire A donne le terme de vide Λ = 12π/A ; sans matière à l’intérieur, la boule est un patch statique de de Sitter. Ce qu’une boule enregistre et ce que sa frontière laisse ouvert partagent un seul stock : plus d’entropie à volume fixé signifie moins d’aire de frontière, et l’espace se courbe, c’est la gravitation. Un top est un crédit sur l’horloge propre d’un observateur. Q garde sa propre horloge, et là où P et Q comparent leurs registres, ils s’accordent sur ce qui a causé quoi. P a deux descriptions effectives subjectives de ce qu’il enregistre : un champ quantique en 2+1 dimensions sur sa parcelle, un par observateur, dont la règle de Born donne les chances des registres de P, et un espace-temps courbe en 3+1 dimensions reconstruit holographiquement, un patch statique de de Sitter quand il ne contient pas de matière, et avec des frontières pleines l’équation d’Einstein dans dix référentiels, exacte au centre de P." width="100%">
