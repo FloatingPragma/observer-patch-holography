@@ -37,7 +37,7 @@ before the turn paying n is
 The ready door at opening plus \(n-1\) modulo three gives the exit.
 For a working door its directed ticket number is
 \(1+\lfloor(n-1)/3\rfloor\). These predictions need only the local
-prefix ending at the receipt. [Lean](Balance.lean) checks uniqueness
+prefix ending at the receipt. [Lean](SettlementAccounts.lean) checks uniqueness
 of the count under this service recurrence. This is a threshold of
 the payment budget. The law never assigns a named unit to the issue.
 

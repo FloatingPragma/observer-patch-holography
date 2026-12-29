@@ -8,6 +8,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    ("loss/work/read.py",),
     ("loss/read.py",),
     ("gateways/check.py",),
     ("gateways/actuation/check.py",),
@@ -59,6 +60,7 @@ READERS = (
     ("angular_aperture/work/read.py",),
 )
 ACQUISITIONS = (
+    ("loss/work/acquire.py",),
     ("loss/acquire.py",),
     ("gateways/check.py", "--installed"),
     ("gateways/actuation/replay.py",),

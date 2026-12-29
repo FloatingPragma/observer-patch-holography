@@ -77,7 +77,7 @@ station can pay at the end. The final two empty service checks write
 nothing. This criterion distinguishes completed records, irrespective
 of when the program sets its flag.
 
-[Balance.lean](Balance.lean) checks the prefix argument, the gap
+[SettlementAccounts.lean](SettlementAccounts.lean) checks the prefix argument, the gap
 identity, agreement on all sides and the logical equivalence given the
 remaining-event condition. The application to rotor service and the
 earliest omitted entry argument above supply its premises. It does
@@ -148,5 +148,5 @@ Run `python3 -IBS accounts.py`, `python3 -IBS rank.py` and
 
 On Linux with NumPy and a C11 compiler, `python3 -IB acquire.py`
 compares new settlements against the archives, reversed traversal
-and the scalar implementation. Run `lean Balance.lean` with the
+and the scalar implementation. Run `lean SettlementAccounts.lean` with the
 repository toolchain for the finite lemmas.

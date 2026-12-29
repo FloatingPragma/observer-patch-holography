@@ -58,5 +58,5 @@ On the ordinary whole Level 0 opening the [checker](rank.py) follows
 6,254 entries and finds a drop from 76,746 to 4,166. On Level 1 it
 follows 154,510 entries from 247,663,920 to 3,446,206. Reversing the
 independent traversal within the issue and receipt groups preserves
-both endpoints. The [Lean inequalities](Balance.lean) check the
+both endpoints. The [Lean inequalities](SettlementAccounts.lean) check the
 working issue and receipt drops given the local weight equations.
