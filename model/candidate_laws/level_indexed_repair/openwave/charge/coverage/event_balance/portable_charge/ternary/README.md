@@ -24,3 +24,5 @@ A second grounded meter agrees on the bright standards and every home-0 test, an
 For **OW-01 and OW-12**, a portable additive real stock-and-door response on this graph obeys the [real harmonicity theorem](../README.md). Any additive map from the three residues alone into real electric charge assigns zero to each residue, since three copies give zero. A real charge with further information could reduce to this residue. The electric unit, its coupling to independently isolatable products and confined fractional constituents remain open. The [Level 202 ternary meter](../../../../../../experiments/particle_identification/charge/README.md) uses different contacts and calibrations.
 
 Run `python3 -IBS read.py` to verify every dated trial and `python -IB acquire.py` in the reference simulator environment to repeat the native acquisition.
+
+Observer 5 receives the three-valued difference under a regular drive. Changing when the emitters pay lets a preparation with zero difference reproduce either signed journal. A second check finds 64 binary calibrations on the same working contacts. [Timed pickup](pickup/README.md) · [Parity on the same sources](parity/README.md)

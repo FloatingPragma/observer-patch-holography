@@ -140,6 +140,50 @@
           "value": "192"
         }
       ]
+    },
+    {
+      "label": "Which arrival changed the target's memory?",
+      "evidence": "../../../../../../photon/charged_target/arrival_memory/README.md",
+      "substrate": "1940 launches its marked pulse and a separate neighbour pays a pilot. The target starts vacant, receives both and makes one ordinary payment to a witness.",
+      "observer": "32676887 receives the same ticket in both orders. It reads which two marks met first at 32676884 from that target's delivered page.",
+      "clock": "Both pages originate on the target’s first credit and reach the witness on its first credit. A separate payer closes the reading on the witness’s second credit.",
+      "reading": "Swapping the two arrivals changes the retained target record. A local substitute reproduces it. The result resolves contact order; the incoming carrier frequency and uptake of a physical transition energy remain open.",
+      "values": [
+        {
+          "label": "Optical arrival first",
+          "value": "{1, 2} at target credit 1"
+        },
+        {
+          "label": "Pilot arrival first",
+          "value": "{2, 4} at target credit 1"
+        },
+        {
+          "label": "Same witness ticket with the target preset",
+          "value": "No target page"
+        }
+      ]
+    },
+    {
+      "label": "Read two target dates after a four-pulse train",
+      "evidence": "../../../../../../photon/charged_target/pulse_dates/README.md",
+      "substrate": "Time a reference marker on the sixth or eighth reference payment. Hold the target's service until all four signal pulses and thirteen references have arrived, then let it pay the witness.",
+      "observer": "32676887 reads one payment and the original date recorded by 32676884. Two separately repeated settings distinguish four arrival patterns; no single setting identifies all four.",
+      "clock": "Target dates count receipts there. The witness reads the target’s original on its own first credit. The train spacing counts reference payments, independently of elapsed time.",
+      "reading": "The witness recovers when the drive arrived. Each train funds the same sixteen later tasks. A four-unit endowment funds those tasks too. The incident carrier frequency and energy uptake remain open.",
+      "values": [
+        {
+          "label": "Pulse spacing 2, dates at markers 6 and 8",
+          "value": "9, 12"
+        },
+        {
+          "label": "Spacing 3 / spacing 4",
+          "value": "8, 11 / 8, 10"
+        },
+        {
+          "label": "Irregular spacing",
+          "value": "9, 11"
+        }
+      ]
     }
   ]
 }
