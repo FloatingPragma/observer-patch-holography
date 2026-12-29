@@ -33,6 +33,8 @@ Chords and trajectory tangents can differ. For example, three strict triangle le
 
 If the stations are allowed to occupy different great circles, their [six ranges admit either an acute or an obtuse arrival](tangent/README.md) in round three-space.
 
+A [dated comparison at the relay](aperture/README.md) reaches B on its third receipt and distinguishes the two earlier approach directions even when the final two contacts agree.
+
 At four visited stations the six work prices rule out one common great-circle fit even allowing a 24% error on each length. On the part of the flight after B, the surveyed stations 29, 18 and C also fail the radial-axis test for a free flight from B on one common spherically symmetric slice with the work prices as intrinsic ranges. [Four-station distance comparison](RADIAL.md)
 
 Run `python3 -ISB read.py` to check the [survey books](books.json.gz), independent source bids, actual incoming doors and exact determinants. Run `python3 -IB acquire.py` in the simulator environment to reproduce both collars. [Registered comparisons](PLAN.md)

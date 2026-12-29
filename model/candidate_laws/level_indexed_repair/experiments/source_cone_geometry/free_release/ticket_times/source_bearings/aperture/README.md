@@ -1,0 +1,22 @@
+# Which side did the relay see first?
+
+B can read which of two outer stations sent the first signal into relay 30. The answer reaches B on its own third receipt, even though both test signals make the same final approach, 29 → 30 → B. A second detector at C records the same approach for both signals and changes its answer for an independently launched opposite-side signal.
+
+| Retained B3, one grant at | B’s page at B[3] | C’s page at C[1] |
+|---|---|---|
+| 20, original release | 27 paid relay 30 at 30[3] | B paid relay 2 at 2[2] |
+| 29, held release | 29 paid relay 30 at 30[3] | B paid relay 2 at 2[2] |
+| Each flank separately, B calibration | Grant at 27 gives the 27 page. Grant at 29 gives the 29 page. | |
+| Each flank separately, C calibration | | Grant at B gives the B page. Grant at 7 gives the 7 page. |
+
+B is observer 25. C’s address ends in 788037. Brackets count the named observer’s own receipts. Each row reproduces under the ordinary opening, the held guide at 115 and the changed guide at 23 on bounded Level 202 collars of widths 14 and 18. [Original retained source and work bearings](../README.md)
+
+**How the page reaches the detector.** Each relay’s two flank stations separately buy a four-grant calibration to establish which local receiving door each one uses. All 20 calibrations across the five preparations give the expected first signed receipt. On fresh copies each flank carries a different ink, the relay a third and the detector a fourth. On receiving a flank ink for the first time the relay writes a dated page under the law’s ordinary two-ink rule. The page can travel with subsequent payments. On first reception the detector reads the page’s ink pair, author and local date. Reversing the flank ink assignment reverses the pair identifying that flank. The independent reader checks all intervening writes and copies because another observer can also author a page. Ink, placement, opening and release are supplied. The writer, date, delivered page and contact order are measured. Every science copy has the original unmarked sequence of signed issues and receipts. There is one moving excess and no reporting grant.
+
+**What the first prediction got wrong.** We predicted that *the immediately preceding flank* would differ between the releases. Relay 30 actually sends its first incoming payment on to 29 in both cases. At 30[4] it receives from 29 and pays B. The earlier entry at 30[3] differs. Relay 2 first receives from B at 2[2], pays 7, then receives from 7 at 2[3] and pays C. These two local comparisons suggested the dated-page follow-up above. Using only its own stock and ready door before its next payment, each relay correctly anticipates the 14 detector-bound and 12 other payments across the two science launches, both relays and all five preparations. At B the simpler two-ink apparatus without a relay stamp also distinguishes the two releases by a visit to 27. At C both inks arrive in both runs. [Original and follow-up predictions](PLAN.md)
+
+**Controls and limits.** On C3 and the blank opening the 20 release reaches neither detector. The 29 release reaches B on B[1] with a 29-side page from 30[1]. Among all 70 ink-swapped or ordinary page exposures, 46 deliver a first receipt and its positive dated page, and 24 never reach the chosen detector during settlement. These are deterministic repetitions and controls. A copied page identifies the direction of incidence at its author’s calibrated door. Multiple full routes share that reading. The experiment measures no transverse angle in a common sky, proper time between stations or angular deflection caused by a weighed source.
+
+**Reversing the launch.** Fourteen terminal observations share eight distinct detector/preparation pairs. At each detector on a fresh copy we reverse the launch at one grant and at its independently measured one-job bid where that differs. Across all fourteen comparisons no reversed flight begins with the reversed two terminal transfers or contains that two-transfer segment later. For instance B3 sends B → 2 → 7. On the blank and C3 openings B needs two grants and sends B → 30 → B. Door state and turnaround affect this acceptance comparison.
+
+Run `python3 -ISB read.py` for the standard-library receipt and page replay. Run `python3 -IB acquire.py` and `python3 -IB cards.py` in the candidate’s simulator environment to reproduce the two compressed archives byte for byte.
