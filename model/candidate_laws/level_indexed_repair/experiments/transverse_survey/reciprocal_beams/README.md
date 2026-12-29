@@ -28,6 +28,8 @@ The block readings therefore force **at least 107/3 credits** of duration change
 
 On every alternating history a common reciprocal duration actually **fits**. An integer construction assigns comparison dates to all 2,976 local events, respects every local and send-before-receipt edge with positive separation, and places every 6 and 9 date in its own clock window. The 32 direct flights in each history all admit duration 1/3 credit at relative gain 11/10. The verifier checks every inequality and ticket on a grid of 1/300 of a 6 credit. This fitting witness was found after the registered first/last test. It is one compatible assignment of finer dates. It supplies neither a unique duration nor an independently measured clock conversion. The [registered clock test](CLOCK_PLAN.md), [reader](read_clocks.py), [integer verifier](clock_witness.py) and [two-ended readings](clock-readings.json) give the full comparison.
 
+In a [follow-up with hidden clocks](return_clocks/README.md), 1 predicts what 4 will receive. On complete spheres a wider panel predicts three receipt counts before the test releases.
+
 ## What the seven receivers agree on
 
 First run each emitter separately on a fresh copy of its source-cleared bank. The following entries count landings in 144 inward shots. The row specifies the emitter and the column the receiver. All 32 preparations return this table.
