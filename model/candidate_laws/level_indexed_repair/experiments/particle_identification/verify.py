@@ -9,6 +9,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 READERS = (
     "joint/exit_charge/return_clock/two_products/order_balance/read.py",
+    "joint/exit_charge/return_clock/two_products/order_balance/speeds.py",
     "joint/exit_charge/return_clock/two_products/crossover/read.py",
     "families/common_capture/missing.py",
     "families/common_capture/read.py",

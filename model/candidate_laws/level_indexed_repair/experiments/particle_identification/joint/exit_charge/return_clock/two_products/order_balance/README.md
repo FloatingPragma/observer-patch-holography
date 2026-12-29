@@ -29,6 +29,8 @@ Physical nonnegative masses require $R\ge5/12$. On these assumptions all four ev
 
 More generally, a common increasing calibration of the two readings gives physical levels $H>L>0$. The gaps then obey $(M_{\rm high}-R)/(R-M_{\rm low})=H/L$. The lepton interpretation predicts an independently measured work ratio $H/L\simeq15.895$. If each aligned task has value $a$ and each other task value $b$ with $a>b\ge0$, then $H=a$, $L=(2a+b)/3$ and $H/L\le1.5$. This bound belongs to the common **sign-aligned** response on the two sides. A different nonlinear energy observable, or distinct response laws on the two sides, needs its own calibration.
 
+The terrestrial hypothesis also predicts different free speeds at the very same candidate catcher in the two source orders. These numerical predictions need no externally assigned mass or time unit on the sphere. [Which speeds the four pairs require](SPEED.md)
+
 ### Where would the energy difference go?
 
 Now assume the same **total available energy over both emissions** in either order. The two emitters can have different rest energies. Sum all visible energies, counting rest and translational energy. The total reference rest energy is $2R$ in both programmes and the four stopping readings are the same multiset. The crossed programme therefore has visible energy higher by
