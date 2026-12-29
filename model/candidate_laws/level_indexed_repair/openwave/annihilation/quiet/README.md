@@ -17,6 +17,8 @@ We tested all twenty placements of zero to three inputs, all eight shutters and 
 
 The mixture exactly imitates a pair at the first setting. The second distinguishes them. The last row agrees with a single deposit at *both* settings, even though the input gate has three authenticated receipts. This gate measures the number of occupied entrances. A single-particle calibration alone cannot transfer that result to shared-mode light.
 
+A [two-station threshold experiment](../threshold/README.md) subsequently distinguished unsplit packets delivered through a single inlet before either station paid. It uses adjacent threshold settings to recover the two- and three-deposit fractions.
+
 ### A held test on one physical inlet
 
 Three consecutive deposits from **the same payer 25** enter register 8. Before each slot, 8 uses ordinary funded turns to aim at 5 or at 7 according to the preselected shutter. Two actual pilot receipts from 16 delimit each science window in 5’s journal. Any payments used to set the shutter remain in that journal outside the marked windows. Register 8 receives no grant during its science attempt. A late reader reports only whether any of the three windows contained a payment from 8. Blanks yield three empty windows.

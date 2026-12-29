@@ -4,6 +4,8 @@
 
 A second binary measurement now resolves the multiplicity ambiguity under a physical loss calibration. In 320 funded readouts a mixture imitated two separate deposits at the first sensitivity and failed at the second. Three deposits behind one shared gate imitated a single at both sensitivities. In 128 further releases, observer 5 resolved deposits on one inlet when a pair of pilot receipts bracketed each independently shuttered slot. [Two quiet fractions, proof and controls](quiet/README.md)
 
+Observer 16 can also count the fractions of **two and three deposits delivered through one inlet before readout**. In 1,188 marked windows, two ordinary three-door stations gave the predicted threshold even when an actual refund changed it. This route requires a calibrated radiation-to-deposit response on the identified annihilation sample. [Single-inlet threshold detector](threshold/README.md)
+
 ## What would establish disappearance?
 
 **2a · Observer measurement.** Ada tags both inputs, measures their charges and energies on a common calibration, and associates their encounter with the outgoing tickets in the viewing windows of Bea's receivers. Include stored energy, any external work, detector and target recoil, uninstrumented ports and accidental events. Independent radiation tests must identify which outgoing deposits light can account for. Compare with each input alone and neither present; an already excited source can light the detectors in every arm. A measured opposite charge sum alone also permits two surviving charges.

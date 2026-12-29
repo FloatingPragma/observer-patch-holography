@@ -1,4 +1,4 @@
-"""Check the evidence files and run the five local notebook readers."""
+"""Check the evidence files and run the microscopic notebook readers."""
 
 from hashlib import sha256
 from pathlib import Path
@@ -21,9 +21,12 @@ def run():
         "free_flight/verify.py",
         "chamber/verify.py",
         "collection/verify.py",
+        "annihilation/quiet/read.py",
+        "annihilation/quiet/time_gate.py",
+        "annihilation/threshold/replay.py",
     ):
         subprocess.run([sys.executable, "-I", "-B", str(HERE / script)], check=True)
-    print("31 observer comparisons with five detailed microscopic readings and a collection control")
+    print("31 observer comparisons checked, including marked quiet windows and single-inlet thresholds")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,314 @@
+{
+  "designTrials": 192,
+  "heldTrials": 32,
+  "outsideCatchers": [
+    45,
+    47,
+    51,
+    91,
+    93,
+    95,
+    103,
+    105,
+    113,
+    153,
+    155,
+    157,
+    159,
+    185,
+    187,
+    189,
+    193,
+    195,
+    197,
+    199,
+    201,
+    203,
+    205,
+    207,
+    209,
+    211,
+    213,
+    215,
+    217,
+    219,
+    221,
+    223,
+    225,
+    227,
+    229,
+    231,
+    233,
+    235,
+    237,
+    239
+  ],
+  "necessaryCatchers": {
+    "45": [
+      "1504/10/both",
+      "1504/10/bothReversed"
+    ],
+    "47": [
+      "1504/0/baseline",
+      "1504/0/annulus"
+    ],
+    "51": [
+      "1504/0/baseline",
+      "1504/0/core"
+    ],
+    "91": [
+      "1500/0/baseline",
+      "1500/0/annulus"
+    ],
+    "93": [
+      "1500/0/core",
+      "1500/0/both"
+    ],
+    "95": [
+      "1504/0/annulus",
+      "1504/15/both"
+    ],
+    "103": [
+      "1504/0/annulus",
+      "1504/7/bothReversed"
+    ],
+    "105": [
+      "1500/2/core",
+      "1500/10/core"
+    ],
+    "157": [
+      "1504/0/annulus",
+      "1504/0/bothReversed"
+    ],
+    "159": [
+      "1504/4/annulus",
+      "1504/4/both"
+    ],
+    "189": [
+      "1500/0/core",
+      "1500/8/core"
+    ],
+    "203": [
+      "1504/2/core",
+      "1504/3/core"
+    ],
+    "231": [
+      "1500/0/core",
+      "1500/1/core"
+    ],
+    "233": [
+      "1504/0/baseline",
+      "1504/9/coreReversed"
+    ]
+  },
+  "minimumNumberForArbitraryDesignExposure": 14,
+  "countWordsInMinimumDesignTable": 77,
+  "activeDesignCatchers": [
+    45,
+    47,
+    51,
+    91,
+    93,
+    95,
+    103,
+    105,
+    157,
+    159,
+    189,
+    195,
+    203,
+    231,
+    233
+  ],
+  "frozenMinimumTableOn1505": {
+    "correct": 2,
+    "wrong": 0,
+    "ambiguous": 0,
+    "unseen": 30
+  },
+  "frozenActiveSumOn1505": {
+    "correct": 8,
+    "missedBy": {
+      "1505/0/balanced": 1,
+      "1505/0/opposed": 1,
+      "1505/1/balanced": 1,
+      "1505/1/opposed": 1,
+      "1505/2/balanced": 1,
+      "1505/2/opposed": 1,
+      "1505/3/balanced": 1,
+      "1505/3/opposed": 1,
+      "1505/4/balanced": 1,
+      "1505/4/opposed": 1,
+      "1505/5/balanced": 1,
+      "1505/5/opposed": 1,
+      "1505/6/balanced": 0,
+      "1505/6/opposed": 0,
+      "1505/7/balanced": 0,
+      "1505/7/opposed": 0,
+      "1505/8/balanced": 1,
+      "1505/8/opposed": 1,
+      "1505/9/balanced": 1,
+      "1505/9/opposed": 1,
+      "1505/10/balanced": 1,
+      "1505/10/opposed": 1,
+      "1505/11/balanced": 1,
+      "1505/11/opposed": 1,
+      "1505/12/balanced": 1,
+      "1505/12/opposed": 2,
+      "1505/13/balanced": 1,
+      "1505/13/opposed": 1,
+      "1505/14/balanced": 0,
+      "1505/14/opposed": 0,
+      "1505/15/balanced": 0,
+      "1505/15/opposed": 0
+    }
+  },
+  "heldFullBoundaryCorrect": 32,
+  "fourProbeTicketWords": 39,
+  "fixedPlacementAmbiguity": {
+    "opening": 1504,
+    "mask": 4,
+    "arms": [
+      "baseline",
+      "coreReversed"
+    ],
+    "currents": [
+      0,
+      2
+    ],
+    "mixtureVariance": 1,
+    "tickets": [
+      [
+        [
+          13,
+          0,
+          639
+        ],
+        [
+          13,
+          3829,
+          1912
+        ],
+        [
+          26,
+          3777,
+          1887
+        ],
+        31
+      ],
+      [
+        [
+          41,
+          2,
+          650
+        ],
+        [
+          41,
+          3896,
+          1946
+        ],
+        [
+          22,
+          3886,
+          1942
+        ],
+        31
+      ],
+      [
+        [
+          43,
+          0,
+          652
+        ],
+        [
+          43,
+          3906,
+          1951
+        ],
+        [
+          24,
+          3880,
+          1939
+        ],
+        31
+      ],
+      [
+        [
+          89,
+          0,
+          636
+        ],
+        [
+          89,
+          3812,
+          1904
+        ],
+        [
+          60,
+          3814,
+          1906
+        ],
+        31
+      ]
+    ]
+  },
+  "maximumTicketOnlyAmbiguity": {
+    "trials": [
+      "1504/15/bothReversed",
+      "1504/4/annulus"
+    ],
+    "currents": [
+      -1,
+      4
+    ],
+    "mixtureVariance": "25/4"
+  },
+  "probeAt43": {
+    "heldContradiction": {
+      "trials": [
+        "1500/11/bothReversed",
+        "1505/7/balanced"
+      ],
+      "earlyReceipts": {
+        "45": 1,
+        "51": 1,
+        "91": 1,
+        "103": 1,
+        "157": 1
+      },
+      "landings": [
+        24,
+        66
+      ]
+    },
+    "sameAmountSamePlacement": {
+      "arms": [
+        "1504/2/baseline",
+        "1504/2/both"
+      ],
+      "landings": [
+        66,
+        24
+      ],
+      "z": 0
+    },
+    "designUsingTotal": {
+      "correct": 9,
+      "wrong": 0,
+      "ambiguous": 183,
+      "unseen": 0
+    },
+    "designUsingAllCounts": {
+      "correct": 172,
+      "wrong": 0,
+      "ambiguous": 20,
+      "unseen": 0
+    },
+    "heldUsingAllCounts": {
+      "correct": 1,
+      "wrong": 1,
+      "ambiguous": 0,
+      "unseen": 30
+    }
+  }
+}

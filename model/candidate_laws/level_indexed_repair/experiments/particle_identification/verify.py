@@ -8,6 +8,12 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "families/flags/small/read.py",
+    "families/flags/small/optical.py",
+    "families/koide_gaps/read.py",
+    "joint/inertial_work/read.py",
+    "joint/collective_field/read.py",
+    "joint/compton_poles/check.py",
     "levels.py",
     "charge/read.py",
     "charge/neighbourhood/panels/books.py",
@@ -156,6 +162,10 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "families/flags/small/acquire.py",
+    "families/flags/small/parking.py",
+    "joint/inertial_work/acquire.py",
+    "joint/collective_field/acquire.py",
     "charge/ternary.py",
     "charge/vacancy_motion/acquire.py",
     "charge/vacancy_motion/signed/acquire.py",

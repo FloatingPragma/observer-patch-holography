@@ -1,0 +1,2096 @@
+[
+  {
+    "level": 4,
+    "mount": "near",
+    "condition": "prompt",
+    "beacon": 2,
+    "callerPeriod": 96,
+    "beaconPeriod": 96,
+    "firstEcho": 4,
+    "responderWait": 2,
+    "relayVisits": 2,
+    "visitsWithAtLeastTwoWaitingCredits": 1,
+    "relayPeriods": {
+      "2": 96,
+      "7": 96
+    },
+    "relayWaitsOnOutwardThenReturn": [
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        1
+      ]
+    ],
+    "relayWaitAtNominalDates": "3",
+    "transferAtNominalDates": "-1",
+    "relayWaitLowerWithClockWindows": "95/97",
+    "transferUpperWithClockWindows": "295/97",
+    "directEndpointLowerWithIndependentRates": "-6/95",
+    "separatedIntervalsWithIndependentRates": false,
+    "secondAnswerRecorded": true,
+    "directTransitLower": 0,
+    "directLapseLower": "95/97",
+    "radiusInCallerCreditUnitsSquaredLower": "0",
+    "radiusInCallerCreditUnitsLower": 0.0,
+    "uniformProperTimePerCreditUpperInPlanckTimes": null,
+    "positiveDatingWitness": {
+      "checkedLocalEntries": 1296,
+      "checkedTransfers": 288,
+      "directedLinks": 4,
+      "checkedQuestionSpacings": 2,
+      "commonQuestionSpacingInCallerCredits": "96",
+      "minimumTravelInCallerCredits": "7/50",
+      "callerElapsed": "118/25",
+      "targetWait": "33/25",
+      "intermediateWait": "243/100",
+      "transferTime": "97/100"
+    },
+    "nominalOneWayTimeFromEndpointsOnly": "1",
+    "responderClockOriginInCallerCredits": "0"
+  },
+  {
+    "level": 4,
+    "mount": "near",
+    "condition": "wait",
+    "beacon": 2,
+    "callerPeriod": 96,
+    "beaconPeriod": 96,
+    "firstEcho": 7,
+    "responderWait": 5,
+    "relayVisits": 2,
+    "visitsWithAtLeastTwoWaitingCredits": 1,
+    "relayPeriods": {
+      "2": 96,
+      "7": 96
+    },
+    "relayWaitsOnOutwardThenReturn": [
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        1
+      ]
+    ],
+    "relayWaitAtNominalDates": "3",
+    "transferAtNominalDates": "-1",
+    "relayWaitLowerWithClockWindows": "95/97",
+    "transferUpperWithClockWindows": "301/97",
+    "directEndpointLowerWithIndependentRates": "-12/95",
+    "separatedIntervalsWithIndependentRates": false,
+    "secondAnswerRecorded": true,
+    "directTransitLower": 0,
+    "directLapseLower": "95/97",
+    "radiusInCallerCreditUnitsSquaredLower": "0",
+    "radiusInCallerCreditUnitsLower": 0.0,
+    "uniformProperTimePerCreditUpperInPlanckTimes": null,
+    "positiveDatingWitness": {
+      "checkedLocalEntries": 1296,
+      "checkedTransfers": 288,
+      "directedLinks": 4,
+      "checkedQuestionSpacings": 2,
+      "commonQuestionSpacingInCallerCredits": "96",
+      "minimumTravelInCallerCredits": "7/50",
+      "callerElapsed": "193/25",
+      "targetWait": "108/25",
+      "intermediateWait": "243/100",
+      "transferTime": "97/100"
+    },
+    "nominalOneWayTimeFromEndpointsOnly": "1",
+    "responderClockOriginInCallerCredits": "0"
+  },
+  {
+    "level": 4,
+    "mount": "corner",
+    "condition": "prompt",
+    "beacon": 128,
+    "callerPeriod": 96,
+    "beaconPeriod": 96,
+    "firstEcho": 88,
+    "responderWait": 2,
+    "relayVisits": 58,
+    "visitsWithAtLeastTwoWaitingCredits": 29,
+    "relayPeriods": {
+      "2": 96,
+      "7": 96,
+      "8": 96,
+      "12": 96,
+      "15": 96,
+      "25": 96,
+      "32": 96,
+      "36": 96,
+      "39": 96,
+      "48": 96,
+      "50": 96,
+      "55": 96,
+      "61": 96,
+      "97": 96,
+      "128": 96,
+      "132": 96,
+      "135": 96,
+      "144": 96,
+      "146": 96,
+      "151": 96,
+      "157": 96,
+      "192": 96,
+      "194": 96,
+      "199": 96,
+      "200": 96,
+      "204": 96,
+      "207": 96,
+      "217": 96,
+      "241": 96,
+      "385": 96
+    },
+    "relayWaitsOnOutwardThenReturn": [
+      [
+        7,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        25,
+        2
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        97,
+        2
+      ],
+      [
+        48,
+        1
+      ],
+      [
+        55,
+        2
+      ],
+      [
+        50,
+        2
+      ],
+      [
+        61,
+        1
+      ],
+      [
+        36,
+        1
+      ],
+      [
+        39,
+        0
+      ],
+      [
+        32,
+        2
+      ],
+      [
+        385,
+        2
+      ],
+      [
+        192,
+        1
+      ],
+      [
+        199,
+        2
+      ],
+      [
+        194,
+        2
+      ],
+      [
+        217,
+        2
+      ],
+      [
+        204,
+        1
+      ],
+      [
+        207,
+        0
+      ],
+      [
+        200,
+        2
+      ],
+      [
+        241,
+        1
+      ],
+      [
+        144,
+        1
+      ],
+      [
+        151,
+        2
+      ],
+      [
+        146,
+        2
+      ],
+      [
+        157,
+        1
+      ],
+      [
+        132,
+        1
+      ],
+      [
+        135,
+        0
+      ],
+      [
+        135,
+        2
+      ],
+      [
+        132,
+        2
+      ],
+      [
+        157,
+        2
+      ],
+      [
+        146,
+        1
+      ],
+      [
+        151,
+        1
+      ],
+      [
+        144,
+        2
+      ],
+      [
+        241,
+        2
+      ],
+      [
+        200,
+        1
+      ],
+      [
+        207,
+        2
+      ],
+      [
+        204,
+        2
+      ],
+      [
+        217,
+        1
+      ],
+      [
+        194,
+        1
+      ],
+      [
+        199,
+        1
+      ],
+      [
+        192,
+        2
+      ],
+      [
+        385,
+        1
+      ],
+      [
+        32,
+        1
+      ],
+      [
+        39,
+        2
+      ],
+      [
+        36,
+        2
+      ],
+      [
+        61,
+        2
+      ],
+      [
+        50,
+        1
+      ],
+      [
+        55,
+        1
+      ],
+      [
+        48,
+        2
+      ],
+      [
+        97,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        25,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        7,
+        1
+      ]
+    ],
+    "relayWaitAtNominalDates": "83",
+    "transferAtNominalDates": "3",
+    "relayWaitLowerWithClockWindows": "2755/97",
+    "transferUpperWithClockWindows": "5783/97",
+    "directEndpointLowerWithIndependentRates": "7974/95",
+    "separatedIntervalsWithIndependentRates": true,
+    "secondAnswerRecorded": true,
+    "directTransitLower": 84,
+    "directLapseLower": "95/97",
+    "radiusInCallerCreditUnitsSquaredLower": "41895",
+    "radiusInCallerCreditUnitsLower": 204.682681,
+    "uniformProperTimePerCreditUpperInPlanckTimes": 0.1259436,
+    "positiveDatingWitness": {
+      "checkedLocalEntries": 13392,
+      "checkedTransfers": 4320,
+      "directedLinks": 60,
+      "checkedQuestionSpacings": 30,
+      "commonQuestionSpacingInCallerCredits": "96",
+      "minimumTravelInCallerCredits": "7/50",
+      "callerElapsed": "2218/25",
+      "targetWait": "34/25",
+      "intermediateWait": "6659/100",
+      "transferTime": "2077/100"
+    },
+    "nominalOneWayTimeFromEndpointsOnly": "43",
+    "responderClockOriginInCallerCredits": "0"
+  },
+  {
+    "level": 4,
+    "mount": "corner",
+    "condition": "wait",
+    "beacon": 128,
+    "callerPeriod": 96,
+    "beaconPeriod": 96,
+    "firstEcho": 91,
+    "responderWait": 5,
+    "relayVisits": 58,
+    "visitsWithAtLeastTwoWaitingCredits": 29,
+    "relayPeriods": {
+      "2": 96,
+      "7": 96,
+      "8": 96,
+      "12": 96,
+      "15": 96,
+      "25": 96,
+      "32": 96,
+      "36": 96,
+      "39": 96,
+      "48": 96,
+      "50": 96,
+      "55": 96,
+      "61": 96,
+      "97": 96,
+      "128": 96,
+      "132": 96,
+      "135": 96,
+      "144": 96,
+      "146": 96,
+      "151": 96,
+      "157": 96,
+      "192": 96,
+      "194": 96,
+      "199": 96,
+      "200": 96,
+      "204": 96,
+      "207": 96,
+      "217": 96,
+      "241": 96,
+      "385": 96
+    },
+    "relayWaitsOnOutwardThenReturn": [
+      [
+        7,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        25,
+        2
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        97,
+        2
+      ],
+      [
+        48,
+        1
+      ],
+      [
+        55,
+        2
+      ],
+      [
+        50,
+        2
+      ],
+      [
+        61,
+        1
+      ],
+      [
+        36,
+        1
+      ],
+      [
+        39,
+        0
+      ],
+      [
+        32,
+        2
+      ],
+      [
+        385,
+        2
+      ],
+      [
+        192,
+        1
+      ],
+      [
+        199,
+        2
+      ],
+      [
+        194,
+        2
+      ],
+      [
+        217,
+        2
+      ],
+      [
+        204,
+        1
+      ],
+      [
+        207,
+        0
+      ],
+      [
+        200,
+        2
+      ],
+      [
+        241,
+        1
+      ],
+      [
+        144,
+        1
+      ],
+      [
+        151,
+        2
+      ],
+      [
+        146,
+        2
+      ],
+      [
+        157,
+        1
+      ],
+      [
+        132,
+        1
+      ],
+      [
+        135,
+        0
+      ],
+      [
+        135,
+        2
+      ],
+      [
+        132,
+        2
+      ],
+      [
+        157,
+        2
+      ],
+      [
+        146,
+        1
+      ],
+      [
+        151,
+        1
+      ],
+      [
+        144,
+        2
+      ],
+      [
+        241,
+        2
+      ],
+      [
+        200,
+        1
+      ],
+      [
+        207,
+        2
+      ],
+      [
+        204,
+        2
+      ],
+      [
+        217,
+        1
+      ],
+      [
+        194,
+        1
+      ],
+      [
+        199,
+        1
+      ],
+      [
+        192,
+        2
+      ],
+      [
+        385,
+        1
+      ],
+      [
+        32,
+        1
+      ],
+      [
+        39,
+        2
+      ],
+      [
+        36,
+        2
+      ],
+      [
+        61,
+        2
+      ],
+      [
+        50,
+        1
+      ],
+      [
+        55,
+        1
+      ],
+      [
+        48,
+        2
+      ],
+      [
+        97,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        25,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        7,
+        1
+      ]
+    ],
+    "relayWaitAtNominalDates": "83",
+    "transferAtNominalDates": "3",
+    "relayWaitLowerWithClockWindows": "2755/97",
+    "transferUpperWithClockWindows": "5789/97",
+    "directEndpointLowerWithIndependentRates": "7968/95",
+    "separatedIntervalsWithIndependentRates": true,
+    "secondAnswerRecorded": true,
+    "directTransitLower": 84,
+    "directLapseLower": "95/97",
+    "radiusInCallerCreditUnitsSquaredLower": "41895",
+    "radiusInCallerCreditUnitsLower": 204.682681,
+    "uniformProperTimePerCreditUpperInPlanckTimes": 0.1259436,
+    "positiveDatingWitness": {
+      "checkedLocalEntries": 13392,
+      "checkedTransfers": 4320,
+      "directedLinks": 60,
+      "checkedQuestionSpacings": 30,
+      "commonQuestionSpacingInCallerCredits": "96",
+      "minimumTravelInCallerCredits": "7/50",
+      "callerElapsed": "2293/25",
+      "targetWait": "109/25",
+      "intermediateWait": "6659/100",
+      "transferTime": "2077/100"
+    },
+    "nominalOneWayTimeFromEndpointsOnly": "43",
+    "responderClockOriginInCallerCredits": "0"
+  },
+  {
+    "level": 5,
+    "mount": "near",
+    "condition": "prompt",
+    "beacon": 2,
+    "callerPeriod": 96,
+    "beaconPeriod": 96,
+    "firstEcho": 4,
+    "responderWait": 2,
+    "relayVisits": 2,
+    "visitsWithAtLeastTwoWaitingCredits": 1,
+    "relayPeriods": {
+      "2": 96,
+      "7": 96
+    },
+    "relayWaitsOnOutwardThenReturn": [
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        1
+      ]
+    ],
+    "relayWaitAtNominalDates": "3",
+    "transferAtNominalDates": "-1",
+    "relayWaitLowerWithClockWindows": "95/97",
+    "transferUpperWithClockWindows": "295/97",
+    "directEndpointLowerWithIndependentRates": "-6/95",
+    "separatedIntervalsWithIndependentRates": false,
+    "secondAnswerRecorded": true,
+    "directTransitLower": 0,
+    "directLapseLower": "95/97",
+    "radiusInCallerCreditUnitsSquaredLower": "0",
+    "radiusInCallerCreditUnitsLower": 0.0,
+    "uniformProperTimePerCreditUpperInPlanckTimes": null,
+    "positiveDatingWitness": {
+      "checkedLocalEntries": 1296,
+      "checkedTransfers": 288,
+      "directedLinks": 4,
+      "checkedQuestionSpacings": 2,
+      "commonQuestionSpacingInCallerCredits": "96",
+      "minimumTravelInCallerCredits": "7/50",
+      "callerElapsed": "118/25",
+      "targetWait": "33/25",
+      "intermediateWait": "243/100",
+      "transferTime": "97/100"
+    },
+    "nominalOneWayTimeFromEndpointsOnly": "1",
+    "responderClockOriginInCallerCredits": "0"
+  },
+  {
+    "level": 5,
+    "mount": "near",
+    "condition": "wait",
+    "beacon": 2,
+    "callerPeriod": 96,
+    "beaconPeriod": 96,
+    "firstEcho": 7,
+    "responderWait": 5,
+    "relayVisits": 2,
+    "visitsWithAtLeastTwoWaitingCredits": 1,
+    "relayPeriods": {
+      "2": 96,
+      "7": 96
+    },
+    "relayWaitsOnOutwardThenReturn": [
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        1
+      ]
+    ],
+    "relayWaitAtNominalDates": "3",
+    "transferAtNominalDates": "-1",
+    "relayWaitLowerWithClockWindows": "95/97",
+    "transferUpperWithClockWindows": "301/97",
+    "directEndpointLowerWithIndependentRates": "-12/95",
+    "separatedIntervalsWithIndependentRates": false,
+    "secondAnswerRecorded": true,
+    "directTransitLower": 0,
+    "directLapseLower": "95/97",
+    "radiusInCallerCreditUnitsSquaredLower": "0",
+    "radiusInCallerCreditUnitsLower": 0.0,
+    "uniformProperTimePerCreditUpperInPlanckTimes": null,
+    "positiveDatingWitness": {
+      "checkedLocalEntries": 1296,
+      "checkedTransfers": 288,
+      "directedLinks": 4,
+      "checkedQuestionSpacings": 2,
+      "commonQuestionSpacingInCallerCredits": "96",
+      "minimumTravelInCallerCredits": "7/50",
+      "callerElapsed": "193/25",
+      "targetWait": "108/25",
+      "intermediateWait": "243/100",
+      "transferTime": "97/100"
+    },
+    "nominalOneWayTimeFromEndpointsOnly": "1",
+    "responderClockOriginInCallerCredits": "0"
+  },
+  {
+    "level": 5,
+    "mount": "corner",
+    "condition": "prompt",
+    "beacon": 512,
+    "callerPeriod": 96,
+    "beaconPeriod": 96,
+    "firstEcho": 190,
+    "responderWait": 2,
+    "relayVisits": 126,
+    "visitsWithAtLeastTwoWaitingCredits": 54,
+    "relayPeriods": {
+      "2": 96,
+      "7": 96,
+      "8": 96,
+      "12": 96,
+      "15": 96,
+      "25": 96,
+      "32": 96,
+      "36": 96,
+      "39": 96,
+      "48": 96,
+      "50": 96,
+      "55": 96,
+      "61": 96,
+      "97": 96,
+      "128": 96,
+      "132": 96,
+      "135": 96,
+      "144": 96,
+      "146": 96,
+      "151": 96,
+      "157": 96,
+      "192": 96,
+      "194": 96,
+      "199": 96,
+      "200": 96,
+      "204": 96,
+      "207": 96,
+      "217": 96,
+      "241": 96,
+      "385": 96,
+      "512": 96,
+      "514": 96,
+      "516": 96,
+      "519": 96,
+      "528": 96,
+      "530": 96,
+      "532": 96,
+      "535": 96,
+      "537": 96,
+      "539": 96,
+      "541": 96,
+      "542": 96,
+      "576": 96,
+      "578": 96,
+      "580": 96,
+      "583": 96,
+      "584": 96,
+      "586": 96,
+      "588": 96,
+      "591": 96,
+      "601": 96,
+      "603": 96,
+      "605": 96,
+      "606": 96,
+      "625": 96,
+      "627": 96,
+      "629": 96,
+      "630": 96,
+      "768": 96,
+      "770": 64,
+      "772": 96,
+      "775": 96,
+      "776": 96,
+      "778": 96,
+      "780": 64,
+      "783": 96,
+      "795": 96,
+      "797": 96,
+      "798": 64,
+      "800": 96,
+      "802": 96,
+      "804": 96,
+      "807": 96,
+      "816": 96,
+      "818": 96,
+      "820": 96,
+      "823": 96,
+      "825": 96,
+      "827": 96,
+      "829": 96,
+      "830": 96,
+      "865": 96,
+      "867": 96,
+      "869": 96,
+      "870": 96,
+      "961": 96,
+      "963": 96,
+      "965": 96,
+      "966": 96,
+      "1537": 96,
+      "3205": 96,
+      "3219": 96,
+      "3228": 96
+    },
+    "relayWaitsOnOutwardThenReturn": [
+      [
+        7,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        25,
+        2
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        97,
+        2
+      ],
+      [
+        48,
+        1
+      ],
+      [
+        55,
+        2
+      ],
+      [
+        50,
+        2
+      ],
+      [
+        61,
+        1
+      ],
+      [
+        36,
+        1
+      ],
+      [
+        39,
+        0
+      ],
+      [
+        32,
+        2
+      ],
+      [
+        385,
+        2
+      ],
+      [
+        192,
+        1
+      ],
+      [
+        199,
+        2
+      ],
+      [
+        194,
+        2
+      ],
+      [
+        217,
+        2
+      ],
+      [
+        204,
+        1
+      ],
+      [
+        207,
+        0
+      ],
+      [
+        200,
+        2
+      ],
+      [
+        241,
+        1
+      ],
+      [
+        144,
+        1
+      ],
+      [
+        151,
+        2
+      ],
+      [
+        146,
+        2
+      ],
+      [
+        157,
+        1
+      ],
+      [
+        132,
+        1
+      ],
+      [
+        135,
+        0
+      ],
+      [
+        128,
+        2
+      ],
+      [
+        1537,
+        2
+      ],
+      [
+        768,
+        1
+      ],
+      [
+        775,
+        2
+      ],
+      [
+        772,
+        2
+      ],
+      [
+        797,
+        2
+      ],
+      [
+        798,
+        0
+      ],
+      [
+        795,
+        0
+      ],
+      [
+        778,
+        1
+      ],
+      [
+        869,
+        2
+      ],
+      [
+        870,
+        0
+      ],
+      [
+        867,
+        1
+      ],
+      [
+        820,
+        0
+      ],
+      [
+        827,
+        1
+      ],
+      [
+        830,
+        1
+      ],
+      [
+        825,
+        0
+      ],
+      [
+        802,
+        1
+      ],
+      [
+        965,
+        2
+      ],
+      [
+        966,
+        0
+      ],
+      [
+        963,
+        1
+      ],
+      [
+        580,
+        0
+      ],
+      [
+        605,
+        2
+      ],
+      [
+        606,
+        0
+      ],
+      [
+        603,
+        0
+      ],
+      [
+        586,
+        1
+      ],
+      [
+        629,
+        2
+      ],
+      [
+        630,
+        0
+      ],
+      [
+        627,
+        1
+      ],
+      [
+        532,
+        0
+      ],
+      [
+        539,
+        1
+      ],
+      [
+        542,
+        1
+      ],
+      [
+        537,
+        0
+      ],
+      [
+        514,
+        1
+      ],
+      [
+        519,
+        1
+      ],
+      [
+        519,
+        2
+      ],
+      [
+        516,
+        2
+      ],
+      [
+        541,
+        2
+      ],
+      [
+        530,
+        1
+      ],
+      [
+        535,
+        1
+      ],
+      [
+        528,
+        2
+      ],
+      [
+        625,
+        2
+      ],
+      [
+        584,
+        1
+      ],
+      [
+        591,
+        2
+      ],
+      [
+        588,
+        2
+      ],
+      [
+        601,
+        1
+      ],
+      [
+        578,
+        1
+      ],
+      [
+        583,
+        1
+      ],
+      [
+        576,
+        2
+      ],
+      [
+        961,
+        2
+      ],
+      [
+        800,
+        1
+      ],
+      [
+        807,
+        2
+      ],
+      [
+        804,
+        2
+      ],
+      [
+        829,
+        2
+      ],
+      [
+        818,
+        1
+      ],
+      [
+        823,
+        1
+      ],
+      [
+        816,
+        2
+      ],
+      [
+        865,
+        1
+      ],
+      [
+        776,
+        1
+      ],
+      [
+        783,
+        2
+      ],
+      [
+        780,
+        1
+      ],
+      [
+        3219,
+        2
+      ],
+      [
+        3228,
+        1
+      ],
+      [
+        3205,
+        0
+      ],
+      [
+        770,
+        0
+      ],
+      [
+        775,
+        1
+      ],
+      [
+        768,
+        2
+      ],
+      [
+        1537,
+        1
+      ],
+      [
+        128,
+        1
+      ],
+      [
+        135,
+        2
+      ],
+      [
+        132,
+        2
+      ],
+      [
+        157,
+        2
+      ],
+      [
+        146,
+        1
+      ],
+      [
+        151,
+        1
+      ],
+      [
+        144,
+        2
+      ],
+      [
+        241,
+        2
+      ],
+      [
+        200,
+        1
+      ],
+      [
+        207,
+        2
+      ],
+      [
+        204,
+        2
+      ],
+      [
+        217,
+        1
+      ],
+      [
+        194,
+        1
+      ],
+      [
+        199,
+        1
+      ],
+      [
+        192,
+        2
+      ],
+      [
+        385,
+        1
+      ],
+      [
+        32,
+        1
+      ],
+      [
+        39,
+        2
+      ],
+      [
+        36,
+        2
+      ],
+      [
+        61,
+        2
+      ],
+      [
+        50,
+        1
+      ],
+      [
+        55,
+        1
+      ],
+      [
+        48,
+        2
+      ],
+      [
+        97,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        25,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        7,
+        1
+      ]
+    ],
+    "relayWaitAtNominalDates": "325/2",
+    "transferAtNominalDates": "51/2",
+    "relayWaitLowerWithClockWindows": "5130/97",
+    "transferUpperWithClockWindows": "13302/97",
+    "directEndpointLowerWithIndependentRates": "17664/95",
+    "separatedIntervalsWithIndependentRates": true,
+    "secondAnswerRecorded": false,
+    "directTransitLower": 186,
+    "directLapseLower": "95/97",
+    "radiusInCallerCreditUnitsSquaredLower": "821655/4",
+    "radiusInCallerCreditUnitsLower": 453.225937,
+    "uniformProperTimePerCreditUpperInPlanckTimes": 0.1137555,
+    "positiveDatingWitness": {
+      "checkedLocalEntries": 40392,
+      "checkedTransfers": 15264,
+      "directedLinks": 212,
+      "checkedQuestionSpacings": 93,
+      "commonQuestionSpacingInCallerCredits": "96",
+      "minimumTravelInCallerCredits": "7/50",
+      "callerElapsed": "4768/25",
+      "targetWait": "33/25",
+      "intermediateWait": "13337/100",
+      "transferTime": "5603/100"
+    },
+    "nominalOneWayTimeFromEndpointsOnly": "94",
+    "responderClockOriginInCallerCredits": "0"
+  },
+  {
+    "level": 5,
+    "mount": "corner",
+    "condition": "wait",
+    "beacon": 512,
+    "callerPeriod": 96,
+    "beaconPeriod": 96,
+    "firstEcho": 193,
+    "responderWait": 5,
+    "relayVisits": 126,
+    "visitsWithAtLeastTwoWaitingCredits": 54,
+    "relayPeriods": {
+      "2": 96,
+      "7": 96,
+      "8": 96,
+      "12": 96,
+      "15": 96,
+      "25": 96,
+      "32": 96,
+      "36": 96,
+      "39": 96,
+      "48": 96,
+      "50": 96,
+      "55": 96,
+      "61": 96,
+      "97": 96,
+      "128": 96,
+      "132": 96,
+      "135": 96,
+      "144": 96,
+      "146": 96,
+      "151": 96,
+      "157": 96,
+      "192": 96,
+      "194": 96,
+      "199": 96,
+      "200": 96,
+      "204": 96,
+      "207": 96,
+      "217": 96,
+      "241": 96,
+      "385": 96,
+      "512": 96,
+      "514": 96,
+      "516": 96,
+      "519": 96,
+      "528": 96,
+      "530": 96,
+      "532": 96,
+      "535": 96,
+      "537": 96,
+      "539": 96,
+      "541": 96,
+      "542": 96,
+      "576": 96,
+      "578": 96,
+      "580": 96,
+      "583": 96,
+      "584": 96,
+      "586": 96,
+      "588": 96,
+      "591": 96,
+      "601": 96,
+      "603": 96,
+      "605": 96,
+      "606": 96,
+      "625": 96,
+      "627": 96,
+      "629": 96,
+      "630": 96,
+      "768": 96,
+      "770": 64,
+      "772": 96,
+      "775": 96,
+      "776": 96,
+      "778": 96,
+      "780": 64,
+      "783": 96,
+      "795": 96,
+      "797": 96,
+      "798": 64,
+      "800": 96,
+      "802": 96,
+      "804": 96,
+      "807": 96,
+      "816": 96,
+      "818": 96,
+      "820": 96,
+      "823": 96,
+      "825": 96,
+      "827": 96,
+      "829": 96,
+      "830": 96,
+      "865": 96,
+      "867": 96,
+      "869": 96,
+      "870": 96,
+      "961": 96,
+      "963": 96,
+      "965": 96,
+      "966": 96,
+      "1537": 96,
+      "3205": 96,
+      "3219": 96,
+      "3228": 96
+    },
+    "relayWaitsOnOutwardThenReturn": [
+      [
+        7,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        25,
+        2
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        97,
+        2
+      ],
+      [
+        48,
+        1
+      ],
+      [
+        55,
+        2
+      ],
+      [
+        50,
+        2
+      ],
+      [
+        61,
+        1
+      ],
+      [
+        36,
+        1
+      ],
+      [
+        39,
+        0
+      ],
+      [
+        32,
+        2
+      ],
+      [
+        385,
+        2
+      ],
+      [
+        192,
+        1
+      ],
+      [
+        199,
+        2
+      ],
+      [
+        194,
+        2
+      ],
+      [
+        217,
+        2
+      ],
+      [
+        204,
+        1
+      ],
+      [
+        207,
+        0
+      ],
+      [
+        200,
+        2
+      ],
+      [
+        241,
+        1
+      ],
+      [
+        144,
+        1
+      ],
+      [
+        151,
+        2
+      ],
+      [
+        146,
+        2
+      ],
+      [
+        157,
+        1
+      ],
+      [
+        132,
+        1
+      ],
+      [
+        135,
+        0
+      ],
+      [
+        128,
+        2
+      ],
+      [
+        1537,
+        2
+      ],
+      [
+        768,
+        1
+      ],
+      [
+        775,
+        2
+      ],
+      [
+        772,
+        2
+      ],
+      [
+        797,
+        2
+      ],
+      [
+        798,
+        0
+      ],
+      [
+        795,
+        0
+      ],
+      [
+        778,
+        1
+      ],
+      [
+        869,
+        2
+      ],
+      [
+        870,
+        0
+      ],
+      [
+        867,
+        1
+      ],
+      [
+        820,
+        0
+      ],
+      [
+        827,
+        1
+      ],
+      [
+        830,
+        1
+      ],
+      [
+        825,
+        0
+      ],
+      [
+        802,
+        1
+      ],
+      [
+        965,
+        2
+      ],
+      [
+        966,
+        0
+      ],
+      [
+        963,
+        1
+      ],
+      [
+        580,
+        0
+      ],
+      [
+        605,
+        2
+      ],
+      [
+        606,
+        0
+      ],
+      [
+        603,
+        0
+      ],
+      [
+        586,
+        1
+      ],
+      [
+        629,
+        2
+      ],
+      [
+        630,
+        0
+      ],
+      [
+        627,
+        1
+      ],
+      [
+        532,
+        0
+      ],
+      [
+        539,
+        1
+      ],
+      [
+        542,
+        1
+      ],
+      [
+        537,
+        0
+      ],
+      [
+        514,
+        1
+      ],
+      [
+        519,
+        1
+      ],
+      [
+        519,
+        2
+      ],
+      [
+        516,
+        2
+      ],
+      [
+        541,
+        2
+      ],
+      [
+        530,
+        1
+      ],
+      [
+        535,
+        1
+      ],
+      [
+        528,
+        2
+      ],
+      [
+        625,
+        2
+      ],
+      [
+        584,
+        1
+      ],
+      [
+        591,
+        2
+      ],
+      [
+        588,
+        2
+      ],
+      [
+        601,
+        1
+      ],
+      [
+        578,
+        1
+      ],
+      [
+        583,
+        1
+      ],
+      [
+        576,
+        2
+      ],
+      [
+        961,
+        2
+      ],
+      [
+        800,
+        1
+      ],
+      [
+        807,
+        2
+      ],
+      [
+        804,
+        2
+      ],
+      [
+        829,
+        2
+      ],
+      [
+        818,
+        1
+      ],
+      [
+        823,
+        1
+      ],
+      [
+        816,
+        2
+      ],
+      [
+        865,
+        1
+      ],
+      [
+        776,
+        1
+      ],
+      [
+        783,
+        2
+      ],
+      [
+        780,
+        1
+      ],
+      [
+        3219,
+        2
+      ],
+      [
+        3228,
+        1
+      ],
+      [
+        3205,
+        0
+      ],
+      [
+        770,
+        0
+      ],
+      [
+        775,
+        1
+      ],
+      [
+        768,
+        2
+      ],
+      [
+        1537,
+        1
+      ],
+      [
+        128,
+        1
+      ],
+      [
+        135,
+        2
+      ],
+      [
+        132,
+        2
+      ],
+      [
+        157,
+        2
+      ],
+      [
+        146,
+        1
+      ],
+      [
+        151,
+        1
+      ],
+      [
+        144,
+        2
+      ],
+      [
+        241,
+        2
+      ],
+      [
+        200,
+        1
+      ],
+      [
+        207,
+        2
+      ],
+      [
+        204,
+        2
+      ],
+      [
+        217,
+        1
+      ],
+      [
+        194,
+        1
+      ],
+      [
+        199,
+        1
+      ],
+      [
+        192,
+        2
+      ],
+      [
+        385,
+        1
+      ],
+      [
+        32,
+        1
+      ],
+      [
+        39,
+        2
+      ],
+      [
+        36,
+        2
+      ],
+      [
+        61,
+        2
+      ],
+      [
+        50,
+        1
+      ],
+      [
+        55,
+        1
+      ],
+      [
+        48,
+        2
+      ],
+      [
+        97,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        25,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        7,
+        1
+      ]
+    ],
+    "relayWaitAtNominalDates": "325/2",
+    "transferAtNominalDates": "51/2",
+    "relayWaitLowerWithClockWindows": "5130/97",
+    "transferUpperWithClockWindows": "13308/97",
+    "directEndpointLowerWithIndependentRates": "17658/95",
+    "separatedIntervalsWithIndependentRates": true,
+    "secondAnswerRecorded": false,
+    "directTransitLower": 186,
+    "directLapseLower": "95/97",
+    "radiusInCallerCreditUnitsSquaredLower": "821655/4",
+    "radiusInCallerCreditUnitsLower": 453.225937,
+    "uniformProperTimePerCreditUpperInPlanckTimes": 0.1137555,
+    "positiveDatingWitness": {
+      "checkedLocalEntries": 40392,
+      "checkedTransfers": 15264,
+      "directedLinks": 212,
+      "checkedQuestionSpacings": 93,
+      "commonQuestionSpacingInCallerCredits": "96",
+      "minimumTravelInCallerCredits": "7/50",
+      "callerElapsed": "4843/25",
+      "targetWait": "108/25",
+      "intermediateWait": "13337/100",
+      "transferTime": "5603/100"
+    },
+    "nominalOneWayTimeFromEndpointsOnly": "94",
+    "responderClockOriginInCallerCredits": "0"
+  }
+]
