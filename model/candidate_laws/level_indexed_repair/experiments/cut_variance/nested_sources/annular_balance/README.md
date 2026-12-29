@@ -41,3 +41,5 @@ $$P\sum_{a<d_j<c}\max(0,-m_j)\ \ge\ \ln 3-(1+u+v)\epsilon.$$
 On the fresh opening 1502 all three slopes equal $h$. Its contrast is $h(1-u-v)=h(b-a)(c-b)/(b(a+c))>0$. That sign holds at any distinct radii. Its size may approach zero when the radii are close, so this opening alone supplies no positive spacing-independent precision target.
 
 Run the independent reader with `python3 -ISB read.py` and the native reacquisition with `python3 -IB acquire.py`. [Native comparison records](books.json.gz)
+
+An independent motion measurement can turn these three regional entropy readings into a [held prediction for lensing](motion_and_light/README.md) on a weak static spherical reference. Surveying area and volume gives a separate check of the same prediction even before the physical entropy conversion is known.

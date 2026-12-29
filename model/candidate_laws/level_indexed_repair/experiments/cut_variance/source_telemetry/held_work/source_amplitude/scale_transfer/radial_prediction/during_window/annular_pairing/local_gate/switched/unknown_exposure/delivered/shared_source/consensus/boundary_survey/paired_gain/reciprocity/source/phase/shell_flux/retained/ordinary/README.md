@@ -19,3 +19,5 @@ Immediately before the first differing payment, 24’s neighbours could receive 
 This is a finite response to accessible work on the normal reference rule. It establishes a period during which a remote witness can exchange signals even though its paid records cannot distinguish the two amounts. Claims about a stationary physical mass, a shorter light path or acceleration require an independent link to these work and contact measurements.
 
 Run `python3 -ISB read.py` for [the tickets, dates and two paths](readings.json). Run `python3 -IB acquire.py` with NumPy to regenerate [the archived observations](books.json.gz), verify every common paid prefix and replay all eight arms. Outside the experiment tree, pass `--phase` pointing to the existing `reciprocity/source/phase` folder.
+
+A [direct grant at the recipient](direct_recipient/README.md) lets 11 pay exactly as much as the transferred unit. Its dated receipt at credit 19012 identifies whether 24 actually sent that unit.
