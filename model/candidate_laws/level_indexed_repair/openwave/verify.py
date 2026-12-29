@@ -49,6 +49,7 @@ def run():
         "charge/returned_commands/controls.py",
         "../experiments/outer_binding/guide_modes/cards.py",
         "../experiments/outer_binding/guide_modes/timed/read.py",
+        "../experiments/outer_binding/local_work/read.py",
         "../experiments/particle_identification/photon/static_response/mass_support/one_grant/three_clocks/return_query/cards.py",
         "../experiments/particle_identification/photon/static_response/mass_support/one_grant/reflection/cards.py",
         "../experiments/particle_identification/photon/static_response/mass_support/one_grant/three_clocks/cards.py",

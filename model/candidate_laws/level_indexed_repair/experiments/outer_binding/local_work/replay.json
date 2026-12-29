@@ -1,0 +1,55 @@
+{
+  "id": "localized-turn-work",
+  "title": "Does a local return lower the price at a distance?",
+  "rows": [
+    "OW-31"
+  ],
+  "preparation": "On the ordinary 31-station guide keep the side return at −4 and switch the branch at +4. The baseline buys nine complete turns at each guide station. Add six further turns at a specified location and restore the working balances and doors.",
+  "scope": "A measured local price reduction, its finite range and its exterior reimbursement. The task is a profile of service turns and has no independently measured particle energy.",
+  "frames": [
+    {
+      "label": "Buy six turns near and far",
+      "substrate": "One complete turn pays all three neighbours. The branch beside station +4 returns one of its three receipts to the guide when occupied.",
+      "observer": "The same six additional turns cost four grants at that station and six at any of the three distinct tested distances. Holding the branch removes the contrast.",
+      "clock": "Each buyer uses its own sequence of paid jobs. No common elapsed time is required.",
+      "reading": "The source changes the price at the station whose neighbour can repay.",
+      "values": [
+        {
+          "label": "Returning, at source / one / two / four contacts away",
+          "value": "4 / 6 / 6 / 6"
+        },
+        {
+          "label": "Held branch, same four positions",
+          "value": "6 / 6 / 6 / 6"
+        },
+        {
+          "label": "Split equally between source and far station",
+          "value": "5"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Redeem the exterior proceeds",
+      "substrate": "On one continuation, each exterior owner buys 36 outgoing jobs. Each bids again after a real unfunded refusal; any incoming grants from earlier buyers count toward the later purchase.",
+      "observer": "On Level 202 the farther task leaves the exterior with two additional spendable grants. The independent Level 3 purchase confirms the same difference.",
+      "clock": "Compare at each trial’s final funded working turn and at completion of the same exterior purchase.",
+      "reading": "The cost of moving the work demand is accounted for by credits at the exterior.",
+      "values": [
+        {
+          "label": "Level 202 price, baseline / near / far",
+          "value": "920 / 916 / 914"
+        },
+        {
+          "label": "Level 3 price, baseline / near / far",
+          "value": "858 / 854 / 852"
+        },
+        {
+          "label": "Separation premium / extra exterior credit",
+          "value": "2 / 2"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}
