@@ -29,6 +29,7 @@ def run():
         "../experiments/energy_closure/free_modes/cards.py",
         "../experiments/particle_identification/pair_capture_work/central_source/read.py",
         "../experiments/particle_identification/propagation/ordinary_front/single_issue/unprepared/concurrent_clock/spatial_response/cards.py",
+        "../experiments/particle_identification/families/face_returns/bounded_charge/unforced/returns/boundary_drive/reciprocal_work/half_unit/read.py",
         "chamber/line_weights/read.py",
         "chamber/line_weights/certificate.py",
         "chamber/line_weights/pulsed/read.py",
