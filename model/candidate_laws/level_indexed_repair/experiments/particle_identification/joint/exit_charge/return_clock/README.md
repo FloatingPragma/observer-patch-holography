@@ -6,6 +6,8 @@ The two returns and a measured six-catcher null force equal and opposite gains i
 
 Two further releases carry opposite signed totals within one contact of the same moving unit on a common payment. Each sends the same signed amount through that bond. This also tests which work could be weighed on both paths. [Common receiver and held work ratios](common_passage/README.md)
 
+A paid current reversal changes the length of both free routes in the same direction. A control that prepares the outgoing doors reproduces the signed capture contrast. Two positive work measurements on the returns also give different ratios. A mass comparison using two momentum-balanced recoils could instead use stopping energies alone. [Reversed current](field/README.md) · [Two measured work channels](inertia/README.md) · [Stopping-energy comparison](inertia/RECOIL.md)
+
 | Reading at release | Source | Middle station, credits 1 and 2 | Turnaround payer | Catcher after return | Catcher if diverted |
 |---|---:|---:|---:|---:|---:|
 | +⅓ | 32670721 | 33358336 | 33363969 | 33358343 | 33363974 |

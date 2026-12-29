@@ -2,6 +2,8 @@
 
 Two particles can be weighed against each other while both are moving. Follow each one between the same two coasting speeds and measure its gain in translational energy on a shared scale. The ratio of those gains gives their rest-mass ratio. A separate method starts from rest and predicts the energy on a third push. The Level 202 experiments below test which existing readings could supply those measurements.
 
+A second route needs no clock or speed standard. If two bodies carry equal and opposite momenta, their separate stopping energies at two recoil strengths determine their mass ratio when the two work pairs are nonproportional. A single nonzero equal-work pair establishes equality. The return detector has tested its two work channels and their failure to distinguish stopping energy from task capacity. [Two-body derivation, held lepton predictions and actual work readings](../exit_charge/return_clock/inertia/RECOIL.md)
+
 ## What can be measured now?
 
 At target T = 32676884, use the three separately verified signed preparations with one remaining resident. Hold its outgoing services. A packet at either neighbour, A = 32676979 or B = 32676891, buys nine ordinary issues. Three arrive at T and the others are held at its neighbours. Each trial has two slots and the same eighteen units of outside funding. An idle slot parks nine grants elsewhere. The direct-loading control gives T three grants and parks six per slot. On sacrificial copies measure the target's remaining work, next door and sign after each slot. Finally let T spend until refusal and match every issue to its payee. T counts received payments on its own clock. [Preparation](PLAN.md) · [Local sign and work calibration](../target_sign/transport/interference/retained/readiness/README.md)
