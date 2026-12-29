@@ -1,0 +1,23 @@
+# How much can one observer learn about the source preparation?
+
+On the bounded Level 202 opening 1500, use two eight-sweep programmes. Each spends four sweeps at each donor, tries all 16 placements per sweep and admits eight early science records. A uses donor 0’s fifth-receipt gate four times and donor 2’s four single-placement gates once each. B uses donor 0’s peer-stamp gate four times and donor 2’s eleven-first gate once, with three defer sweeps. Compare two A blocks, one of each, and two B blocks. Each comparison has **256 attempts, 16 early admissions, eight sweeps at each donor and counts (4, 8, 8, 12) for the second home in each grant pair among admissions**. These are integer repetitions of individually acquired trials. The gates, repetitions, equal resets and restriction to early admissions are preparation choices. [Source and gate assays](../../README.md) · [Native reading and replay](midpoint.py)
+
+| Observer and instrument | A block (eight admissions) | B block (eight admissions) | Information about A versus B with equal exposure |
+|---|---|---|---|
+| 4, complete annular science-endpoint journal and funding | Four each of two records | Four, two and two of three different records | 1 bit |
+| 43, net payments across a 13-door boundary, on matched copies | Eight readings of 1 | Four readings of 0 and four of 2 | 1 bit |
+| 4 and 43, shared annular outcome | Four common and four A-only | Four common and four B-only | ½ bit |
+| 103, complete journal and local funding through its early science mark | Four common and four A-only | Four common and four B-only | ½ bit |
+| 103, arrivals *within* the marked source window | Four with one receipt | All without receipts | 0.3113 bits |
+
+43’s individual annular science-endpoint journal also gives half a bit. Its complete baseline endpoint gives zero. The 15-door collector at 43 reads two zeros and six ones in each block. The 13-door and 15-door collectors report to the same continuing book at 43, on source copies matched to the endpoint assay. Neither collector reads the programme label. The former’s *mean* is one in both blocks, though its variance changes from zero to one in squared payment units. At 103 the full earlier history and the short window are different instruments. [Early local records](../../../../../../boundary_record/README.md) · [Two paid collectors](../../../../source_quadrature/README.md)
+
+**What has been proved about a richer region?** Let its endpoint states be arbitrary finite density operators ρ and σ. Use the same regional algebra and reader across all three schedules. The mixed cohort must represent the fair preparation mixture ω=(ρ+σ)/2, with any unobserved programme-selection record treated consistently. In nats the contrast
+
+$$
+J=S(\omega)-\tfrac12[S(\rho)+S(\sigma)]
+$$
+
+is the mutual information between the fair programme label and this region. Reading an observer’s journal cannot increase this information (data processing), and the binary label has entropy ln 2. Thus a regional description from which 4’s annular endpoint is perfectly readable has **J = ln 2**. A description carrying the 13-door reading on its own mounting also has J = ln 2. A region carrying the shared annular answer or 103’s complete early prefix has **J ≥ (ln 2)/2**. For the short binary window alone the lower bound is ¾ ln(4/3) nats. Unresolved conditional entropies can be arbitrarily large. Inside a readable sector, constituent states may fail to commute. Perfectly distinguishable programme endpoints themselves have orthogonal supports. They concern the excess at the mixed preparation over the mean of the two endpoint entropies. Either endpoint can have the greater entropy. [Finite information calculation](midpoint.json) · [Watrous, The Theory of Quantum Information, Thm. 5.49](https://cs.uwaterloo.ca/~watrous/TQI/TQI.5.pdf#page=50)
+
+**A constraint on an area interpretation.** Every average of a fixed per-trial range or area reading on these independent resets obeys 2⟨R⟩ₘ=⟨R⟩ₐ+⟨R⟩ᵦ. This holds for any functions of the elementary records, including nonlinear functions evaluated *before* averaging. If one claims a balance ηA+S=C on the three cohorts, with η positive and constant, it requires η(Aₘ−(Aₐ+Aᵦ)/2)=Cₘ−(Cₐ+Cᵦ)/2−J. A fixed mean area and an affine capacity cannot satisfy that balance for this regional entropy. A nonlinear geometry inferred *after pooling*, changing capacity or unused capacity, or a response to entropy conditioned on the known preparation can change the comparison. No observed range contraction or within-preparation production of entropy follows from mixing reports. Run `python3 -ISB midpoint.py` to recover the exact labelled counts.

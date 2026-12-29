@@ -1,0 +1,186 @@
+{
+  "admissionsPerProgramme": 18,
+  "attemptsPerProgramme": 320,
+  "common96Counts": {
+    "205": 1,
+    "211": 1,
+    "213": 1,
+    "215": 2,
+    "219": 8,
+    "221": 2,
+    "223": 1,
+    "225": 41,
+    "229": 38
+  },
+  "enrolledGrantCounts": [
+    4,
+    10,
+    4,
+    10
+  ],
+  "first48OrderedPathClassCounts": [
+    4,
+    14
+  ],
+  "firstDisjointPrefix": {
+    "namedCounts": 94,
+    "orderedPayees": 94,
+    "orderedTickets": 94
+  },
+  "marksByPlacement": {
+    "0": {
+      "catcher": 93,
+      "inwardLaunch": 49
+    },
+    "1": {
+      "catcher": 93,
+      "inwardLaunch": 94
+    },
+    "2": {
+      "catcher": 105,
+      "inwardLaunch": 49
+    },
+    "3": {
+      "catcher": 105,
+      "inwardLaunch": 94
+    },
+    "4": {
+      "catcher": 93,
+      "inwardLaunch": 49
+    },
+    "5": {
+      "catcher": 93,
+      "inwardLaunch": 94
+    },
+    "6": {
+      "catcher": 103,
+      "inwardLaunch": 49
+    },
+    "7": {
+      "catcher": 103,
+      "inwardLaunch": 94
+    },
+    "8": {
+      "catcher": 51,
+      "inwardLaunch": 49
+    },
+    "9": {
+      "catcher": 51,
+      "inwardLaunch": 94
+    },
+    "10": {
+      "catcher": 153,
+      "inwardLaunch": 94
+    },
+    "11": {
+      "catcher": 105,
+      "inwardLaunch": 94
+    },
+    "12": {
+      "catcher": 51,
+      "inwardLaunch": 49
+    },
+    "13": {
+      "catcher": 51,
+      "inwardLaunch": 94
+    },
+    "14": {
+      "catcher": 103,
+      "inwardLaunch": 49
+    },
+    "15": {
+      "catcher": 103,
+      "inwardLaunch": 94
+    }
+  },
+  "mixedProgrammeInformationBits": 1,
+  "original1536EntropyChangeLowerNats": "0.017767650360",
+  "original1536MarkerCounts": [
+    {
+      "51": 576,
+      "93": 384,
+      "103": 384,
+      "105": 183,
+      "153": 9
+    },
+    {
+      "51": 568,
+      "93": 392,
+      "103": 380,
+      "105": 179,
+      "153": 17
+    }
+  ],
+  "own229At92": [
+    {
+      "36": 14,
+      "37": 4
+    },
+    {
+      "36": 4,
+      "37": 14
+    }
+  ],
+  "programmeCatcherCounts": [
+    {
+      "51": 8,
+      "103": 4,
+      "105": 6
+    },
+    {
+      "93": 8,
+      "153": 10
+    }
+  ],
+  "sweeps": [
+    {
+      "eleven-first": 1,
+      "issue/1": 4,
+      "issue/2": 2,
+      "peer-stamp": 8,
+      "two-defer": 5
+    },
+    {
+      "receipt/1": 10,
+      "twelve": 2,
+      "zero-defer": 8
+    }
+  ],
+  "terminalTickets": {
+    "51": [
+      72,
+      0,
+      593,
+      51,
+      1760
+    ],
+    "93": [
+      64,
+      0,
+      709,
+      93,
+      2024
+    ],
+    "103": [
+      72,
+      1,
+      592,
+      103,
+      1668
+    ],
+    "105": [
+      74,
+      0,
+      621,
+      105,
+      1791
+    ],
+    "153": [
+      116,
+      0,
+      620,
+      153,
+      1822
+    ]
+  }
+}

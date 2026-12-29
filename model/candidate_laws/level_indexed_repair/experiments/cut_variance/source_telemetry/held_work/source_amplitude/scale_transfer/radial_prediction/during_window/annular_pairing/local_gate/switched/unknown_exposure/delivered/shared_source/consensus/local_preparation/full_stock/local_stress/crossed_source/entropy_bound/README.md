@@ -41,3 +41,5 @@ A positive right side forces a smaller proper boundary area. This needs one timi
 Run `python3 -ISB read.py` for the source and extremal checks and `python3 -IB acquire.py` with the simulator dependencies to remount the deferred controls.
 
 A [separate five-sweep transfer](MIXED.md) lets two early boundary observers test a single binary question. Its entropy bound tolerates a one-bit difference between two conditional quantum entropies under a common regional reconstruction.
+
+[Two local prices received at 103](named_prices/README.md) strengthen the directional test. [Two observers agreeing on a release](mixture/README.md) give an independent, budget-free test of entropy across mixed preparations and a limit on interpreting their averaged ranges.

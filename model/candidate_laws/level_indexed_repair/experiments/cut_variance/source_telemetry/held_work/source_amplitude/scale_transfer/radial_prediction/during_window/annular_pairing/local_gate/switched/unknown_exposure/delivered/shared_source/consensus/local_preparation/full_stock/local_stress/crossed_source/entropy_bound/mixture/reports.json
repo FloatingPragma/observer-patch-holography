@@ -1,0 +1,33 @@
+{
+  "admittedEach": 18,
+  "contactsOneWay": {
+    "long": 10,
+    "short": 8
+  },
+  "creditIntervalAt153OnPlacement10": {
+    "constant": [
+      1822,
+      1826
+    ],
+    "report": [
+      1822,
+      1827
+    ]
+  },
+  "pairedIssuesAt60": [
+    18,
+    0
+  ],
+  "positiveVerdictsAtBothEnds": {
+    "constant": [
+      0,
+      8
+    ],
+    "report": [
+      0,
+      18
+    ]
+  },
+  "routePairsIdentifiedBy153AfterWitness": 32,
+  "routePairsWithIdenticalEndpointWords": 32
+}

@@ -1,0 +1,158 @@
+{
+  "bilateralFrames": 128,
+  "classes": [
+    {
+      "after": 96,
+      "before": 96,
+      "placements": [
+        15
+      ],
+      "price3": 1,
+      "price6": 1,
+      "receipt": 0
+    },
+    {
+      "after": 192,
+      "before": 192,
+      "placements": [
+        1,
+        5
+      ],
+      "price3": 1,
+      "price6": 2,
+      "receipt": 0
+    },
+    {
+      "after": 98,
+      "before": 98,
+      "placements": [
+        7,
+        9,
+        13
+      ],
+      "price3": 1,
+      "price6": 3,
+      "receipt": 0
+    },
+    {
+      "after": 96,
+      "before": 96,
+      "placements": [
+        14
+      ],
+      "price3": 2,
+      "price6": 1,
+      "receipt": 0
+    },
+    {
+      "after": 192,
+      "before": 192,
+      "placements": [
+        0,
+        4
+      ],
+      "price3": 2,
+      "price6": 2,
+      "receipt": 0
+    },
+    {
+      "after": 665,
+      "before": 670,
+      "placements": [
+        6,
+        8,
+        12
+      ],
+      "price3": 2,
+      "price6": 3,
+      "receipt": 0
+    },
+    {
+      "after": 3,
+      "before": 3,
+      "placements": [
+        11
+      ],
+      "price3": 1,
+      "price6": 1,
+      "receipt": 1
+    },
+    {
+      "after": 90,
+      "before": 90,
+      "placements": [
+        3
+      ],
+      "price3": 1,
+      "price6": 3,
+      "receipt": 1
+    },
+    {
+      "after": 14,
+      "before": 9,
+      "placements": [
+        10
+      ],
+      "price3": 2,
+      "price6": 1,
+      "receipt": 1
+    },
+    {
+      "after": 90,
+      "before": 90,
+      "placements": [
+        2
+      ],
+      "price3": 2,
+      "price6": 3,
+      "receipt": 1
+    }
+  ],
+  "fiveBitLowerGainNats": [
+    0.00144747195,
+    0.00144747196
+  ],
+  "namedTaskPrograms": 32,
+  "observing": {
+    "all": {
+      "placements": [
+        10
+      ],
+      "post": 14,
+      "pre": 9,
+      "thresholdBits": "5.6415136598"
+    },
+    "bit": {
+      "placements": [
+        2,
+        3,
+        10,
+        11
+      ],
+      "post": 197,
+      "pre": 192,
+      "thresholdBits": "1.5499607801"
+    },
+    "with3": {
+      "placements": [
+        2,
+        10
+      ],
+      "post": 104,
+      "pre": 99,
+      "thresholdBits": "2.4883573792"
+    },
+    "with6": {
+      "placements": [
+        10,
+        11
+      ],
+      "post": 17,
+      "pre": 12,
+      "thresholdBits": "5.3027787805"
+    }
+  },
+  "pooledArrivals": 7,
+  "sourceWindows": 16,
+  "threeGrantTasks": 64
+}
