@@ -4,6 +4,8 @@
 
 A [six-setting extension](angular_scan/README.md) measures the masses as well as their count when one species enters at a time. It includes finite-error forecasts and a test on the Level 202 opposed-source detector.
 
+A [two-photon angular measurement](two_photons/README.md) can distinguish unequal rest masses from one energy setting. Its common-source control on the native ring finds 71 of 88 opposite-catcher coincidences on disjoint paid routes.
+
 ### Two energies, one mass cutoff
 
 Compare the inclusive rate into the independently identified charged-lepton sector at centre-of-mass energies \(E\) and \(2E\). Use a timelike electromagnetic vector current and divide each rate by the calibrated strength for one massless, pointlike, unit-charge Dirac pair at that energy. In natural units and the Born approximation a species of mass \(m\) contributes

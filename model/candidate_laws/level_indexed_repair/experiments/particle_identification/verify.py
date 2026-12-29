@@ -8,6 +8,8 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "families/production/two_photons/contacts.py",
+    "families/production/two_photons/spectrum.py",
     "photon/polarization/flight_analyser/read.py",
     "photon/polarization/flight_analyser/complementary/passive/read.py",
     "photon/polarization/flight_analyser/complementary/passive/source_swap.py",
