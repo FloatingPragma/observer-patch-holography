@@ -1,0 +1,5 @@
+# A held range on the same register
+
+Use the published order W, its three outgoing contacts, Z. Before looking at new work prices, enroll the first outgoing contact of Z in port order that is absent from those five. At dose 96, with both writers' ordinary reports delivered, give each of these six observers the same endowment on a fresh copy of the settled cut. Repeat all six histories, both patch widths and the preparation before either report. Both ends of each exchange must identify the same payment. Recover the original ten distances as a control.
+
+Calibrate constant spatial curvature on the first five landmarks alone, allowing either sign. With four independent anchors the corresponding inner products to the sixth landmark predict its distance to Z. Reserve the Z-to-sixth work distance for that comparison. Check the length predictions of each tested branch, its curvature domain, the resolution of the ruler and any limits on extrapolation. The clocked radar experiment uses the same four W landmarks on separate copies.
