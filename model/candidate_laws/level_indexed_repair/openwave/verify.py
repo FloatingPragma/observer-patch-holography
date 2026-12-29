@@ -27,6 +27,7 @@ def run():
         "free_flight/verify.py",
         "chamber/verify.py",
         "../experiments/energy_closure/free_modes/cards.py",
+        "../experiments/energy_closure/free_modes/phase_drift/cards.py",
         "../experiments/particle_identification/pair_capture_work/central_source/read.py",
         "../experiments/particle_identification/propagation/ordinary_front/single_issue/unprepared/concurrent_clock/spatial_response/cards.py",
         "../experiments/particle_identification/families/face_returns/bounded_charge/unforced/returns/boundary_drive/reciprocal_work/half_unit/read.py",

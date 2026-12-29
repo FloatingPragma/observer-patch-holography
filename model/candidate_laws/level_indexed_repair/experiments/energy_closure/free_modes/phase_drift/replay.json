@@ -1,0 +1,67 @@
+{
+  "id": "long-wave-motion",
+  "rows": [
+    "OW-30",
+    "OW-02"
+  ],
+  "title": "Predict a moving packet from two standing waves",
+  "preparation": "Remove binding and the drive in the mounted chamber. Time the four longest enrolled waves. On an independent moving packet open two complementary phase ports one bin apart.",
+  "scope": "The dynamics and meters are mounted apparatus. Ordinary repair carries the readings on the observers’ own books.",
+  "frames": [
+    {
+      "label": "Wait for a slow phase difference",
+      "substrate": "One localized pump prepares each packet. The 4,095 spatial gratings identify its standing component.",
+      "observer": "Ada and Bea compare the surviving field with a nearby frequency reference. Half-wave numbers 32, 64 and 96 calibrate the massive fit. Mode 128 is withheld.",
+      "clock": "The short reading sets the phase branch. Then wait 64 and 256 chamber dwells. Each observer records the reports on a separate receipt clock.",
+      "reading": "The longer dwell resolves a small, reproducible failure of the massive fit at a wavelength of 64 bins. A known massive reference passes.",
+      "values": [
+        {
+          "label": "Predicted fourth frequency",
+          "value": "1.232710344 to 1.232710379"
+        },
+        {
+          "label": "Read fourth frequency",
+          "value": "1.232709971 to 1.232709973"
+        }
+      ]
+    },
+    {
+      "label": "Use the first and third waves",
+      "substrate": "The nearest-neighbour hopping shape has an unknown scale and frequency zero.",
+      "observer": "Use only two frequency readings to determine its scale. Predict the fourth frequency before reading that packet.",
+      "clock": "Keep the earlier spatial and dwell standards for the held observation.",
+      "reading": "The hopping prediction covers the held reading. Its independently measured scale also predicts travelling motion.",
+      "values": [
+        {
+          "label": "Hopping scale",
+          "value": "255.999999 to 256.000001"
+        },
+        {
+          "label": "Held frequency prediction",
+          "value": "1.232709968 to 1.232709976"
+        }
+      ]
+    },
+    {
+      "label": "Reverse a freely coasting packet",
+      "substrate": "Apply a closed, half or full phase grating to the independently timed 63-bin packet between two free coasts.",
+      "observer": "Two complementary phase outputs compare one-bin-shifted copies. Combine their difference with the hopping scale and then open the earlier centroid books.",
+      "clock": "The four predictions cover the initial and three post-grating unit dwells. The interior wall bound applies over the whole flight.",
+      "reading": "The closed grating allows the packet to continue, the half grating stops it to resolution and the full grating reverses it.",
+      "values": [
+        {
+          "label": "Before grating, predicted",
+          "value": "-3.117688 to -3.117683"
+        },
+        {
+          "label": "After full grating, predicted",
+          "value": "3.117683 to 3.117688"
+        },
+        {
+          "label": "After full grating, observed",
+          "value": "3.117679 to 3.117688"
+        }
+      ]
+    }
+  ]
+}
