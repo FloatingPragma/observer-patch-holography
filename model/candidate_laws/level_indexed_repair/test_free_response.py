@@ -165,3 +165,12 @@ def test_timed_grants_and_two_unit_clock_probe():
 def test_three_launch_signs_on_two_door_settings():
     counts, = isolated("composite/cross_check.py")
     assert literal_eval(counts) == {"none": 36, "local": 36, "after": 36}
+
+
+def test_donor_credit_with_and_without_a_known_second_arm():
+    fixed, all_pairs = map(literal_eval, isolated("composite/relay_check.py"))
+    assert fixed == {"trials": 748, "reference": 36, "accepted": 48}
+    assert all_pairs == {
+        "trials": 23692, (0, 0): 470, (0, 2): 54, (2, 2): 12,
+        (1, 1): 12, (0, 1): 32, "confirmed": 48,
+    }

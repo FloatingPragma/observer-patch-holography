@@ -10,9 +10,10 @@ lab = runpy.run_path(str(HERE / "exchange.py"))
 reader, study, contacts = (lab[name] for name in ("reader", "study", "contacts"))
 
 
-def check_visits(record, roster, readers, edges, empty, plan):
+def check_visits(record, roster, readers, edges, empty, plan, *, funding_record=True):
     """Rebuild each admission at a local prefix or after full clearance."""
-    raw, left, right, grants = record
+    assert len(record) == (4 if funding_record else 3)
+    raw, left, right = record[:3]
     logs, credits = reader["trace"](raw, roster, readers)
     assert credits == [left, right]
     stock = Counter({u: int(u not in empty) for u in edges})
@@ -62,7 +63,9 @@ def check_visits(record, roster, readers, edges, empty, plan):
     # A grant at the end of a word appears only with a subsequent entry.
     visible = {str(u): [[j, values] for j, values in panels.items()
                         if j < len(logs.get(u, ()))] for u, panels in funding.items()}
-    assert grants == {u: series for u, series in visible.items() if series}
+    # The all-pairs survey retains payments and both credit series only.
+    if funding_record:
+        assert record[3] == {u: series for u, series in visible.items() if series}
     return logs
 
 

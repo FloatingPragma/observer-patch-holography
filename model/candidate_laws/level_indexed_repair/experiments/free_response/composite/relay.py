@@ -1,6 +1,7 @@
 """Two paid returns at an ordinary junction, with native reader credits."""
 
 import gzip
+from itertools import combinations_with_replacement
 import json
 from pathlib import Path
 import runpy
@@ -10,6 +11,7 @@ HERE = Path(__file__).resolve().parent
 cross = runpy.run_path(str(HERE / "cross.py"))
 contacts = cross["contacts"]
 ARCHIVE = HERE / "relay.json.gz"
+SURVEY = HERE / "unfixed.json.gz"
 
 
 def others(u, last):
@@ -44,7 +46,7 @@ def readers(names, paths):
     return [(path[-1], reader) for path in paths[2:] for reader in (d, k, v)] + [(p, paths[2][-2])]
 
 
-def collect(width):
+def collect(width, survey):
     echo = runpy.run_path(str(HERE / "echo.py"))
     engine = echo["engine"]
     data, rosters = {}, [{}, {}]
@@ -61,6 +63,14 @@ def collect(width):
                     cold, ids = engine["opening"](screen, raw, names, edges, {b}, pair=pair)
                     base = echo["grant"](cold, ids, [prep]).advance()
                     assert base.settled
+                    if survey:
+                        trials = combinations_with_replacement(sorted(set(edges) - {d}), 2)
+                        cases = []
+                        for pair_grants in trials:
+                            launch = echo["grant"](base, ids, pair_grants).advance()
+                            assert launch.settled
+                            cases.append(engine["reports"](launch, ids, roster))
+                        break
                     donors = sorted(set(edges) - {d}) if i == 0 else [path[-1] for path in paths[1:]]
                     for y in donors:
                         launch = echo["grant"](base, ids, [paths[0][-1], y]).advance()
@@ -74,13 +84,15 @@ def collect(width):
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
+    if not __debug__ or sys.argv[1:] not in ([], ["--record"], ["--survey"], ["--survey", "--record"]):
         raise SystemExit("Enable assertions. Use --record only for a new archive.")
-    data = collect(4)
-    assert len(data["data"]) == 6 and data == collect(7)
+    survey = "--survey" in sys.argv
+    archive = SURVEY if survey else ARCHIVE
+    data = collect(4, survey)
+    assert len(data["data"]) == 6 and data == collect(7, survey)
     raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
-    if sys.argv[1:]:
-        with ARCHIVE.open("xb") as out:
+    if "--record" in sys.argv:
+        with archive.open("xb") as out:
             out.write(gzip.compress(raw, mtime=0))
-    assert gzip.decompress(ARCHIVE.read_bytes()) == raw
+    assert gzip.decompress(archive.read_bytes()) == raw
     print("Ordinary returns and their controls reproduced at both collar widths.")

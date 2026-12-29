@@ -89,6 +89,9 @@ the launch sign just from the two-contact journals. It leaves open
 a different detector, a larger region and a different particle
 observable.
 
+The [paid return](ECHO.md) tests whether the nearby observers
+can recover the distinction with additional grants.
+
 ## Reproduce
 
 Run `python -IBS exchange.py` for the [payment and price

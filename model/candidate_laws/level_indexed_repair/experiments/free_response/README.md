@@ -42,6 +42,14 @@ opposite launch signs with identical journals for every possible
 reader pair within two contacts. The missing information is which
 entries came before launch.
 
+[Two further units at D](composite/ECHO.md) reveal which door
+turned. The response follows the door even when the launch sign
+changes independently. [Returning through both donors](composite/RELAY.md)
+lets D tell the two signed launches apart. With both sources unknown,
+86 signed launches imitate a neutral reading. One receipt from
+the other arm restricts the answer to 48 verified cases out of
+23,692 releases.
+
 The [release at 626](../particle_identification/families/production/guide_collision/free_exit/charge/after_capture/README.md)
 also separates a moving work deposit from a local signed reading.
 Here three signs give identical exterior payment counts and directions.
