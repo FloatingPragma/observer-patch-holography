@@ -1,0 +1,9 @@
+# One missing column for a measured incidence angle
+
+Fix the 20-funded release on ordinary B3 at 96 grants. Hold the 115-guide comparison and the alternate 23 guide; retain equal-work C3 and blank source controls. Repeat at 24 grants on collars 14 and 18. The registered local channels read the previous payer of a signal upon its acceptance at B and C. Expect 30→B and 2→C on the three B3 preparations. C3 and blank should miss both.
+
+The earlier post-launch B-, C- and 30-funded survey columns contain observations at 2. Reacquire their missing bilateral endpoint at 7 and instrument the single missing donor, 2. Subtract the matching freely finishing signal in each branch. Compare the 2-funded marginal counts at the launch with the counts on the actual B and C arrival cuts. Require the same signed primary path as both the arrived-source and detector archives.
+
+Using squared work lengths $X=d^2(B,30)$, $Y=d^2(B,2)$ and $Z=d^2(30,2)$, test $4XY-(X+Y-Z)^2>0$ and $d^2(C,2)>0$. The reference direction at B is 2→B and the incoming direction is 30→B. The directed bearing at C is radial under the same straight-chord convention. Calculate the cosine and squared transverse sine. The data provide no signed left/right angle. The registered common landmark 2 need not be the centre of a spherically symmetric physical field.
+
+Additional comparison specified after acquisition programming and before reading the work outcomes. Use B itself as a candidate effective centre and the exact same four funded columns. On B3 identify B→2 at 2's first post-B receipt and 2→C at C's later receipt. Require that B is never visited between them and that d(B,2) and d(B,C) are positive. The first incidence is radial under the chosen chord convention. Test the determinant of (2,C,B) for a nonradial second incidence, using B→C as the outward direction. Match the held guide and the independent B/C bids.
