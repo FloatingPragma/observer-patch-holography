@@ -31,6 +31,8 @@ def build():
     returned = optical["compare"]()
     ceiling, _, _ = optical["limits"]()
     returned_payees = sorted({str(site) for site, _, _ in returned})
+    after_capture = "../../order_balance/after_capture"
+    route_reports = run_path(str(HERE / after_capture / "stamps.py"))["verify"]()
     return {
         "id": "guide-recoil",
         "title": "Can three guide probes establish a two-product recoil?",
@@ -87,6 +89,20 @@ def build():
                 "values": [value("Confirmed returning payees", " / ".join(returned_payees)),
                            value("Return cases across the two circulations", len(returned)),
                            value("Predicted ceiling using the 511 keV anchor", f"{float(ceiling):g} keV")],
+            },
+            {
+                "label": "Identify the reference partner on its first receipt",
+                "evidence": after_capture + "/RECEIPT.md",
+                "substrate": "After the same first capture of B, admit A early, late, as the two routes meet, or leave A off. Place one ordinary mark on B’s relay and let the junction report its receipt count.",
+                "observer": "At its only receipt from the junction, reference catcher 33363974 reads the route mark and the junction’s delivered credit. Observer 41 reads the corresponding report on complete Level 1.",
+                "clock": "At junction credit one, an absent mark identifies B’s low reference and a present mark identifies its high reference. At junction credit two both routes arrived before either payment and both funding assignments fit.",
+                "reading": "A later grant can change the reference even after the candidate is captured. The catcher identifies both clean outcomes and flags every ambiguous one. The inferred partner changes with the apparatus; a pre-capture rest energy still needs an independent recoil measurement.",
+                "values": [
+                    value("Low reference identified", route_reports["one receipt", "low"]),
+                    value("High reference identified", route_reports["one receipt", "high"]),
+                    value("Ambiguous meetings flagged", route_reports["one receipt", "unresolved"]),
+                    value("Comparisons across clock and mark placements", route_reports["comparisons"]),
+                ],
             },
         ],
     }

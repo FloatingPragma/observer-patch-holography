@@ -5,8 +5,7 @@ tell a direct arrival from a round trip and from a blank.** The
 same rule worked in all 3,828 eligible trials on complete Levels 1
 and 2. Two differently powered clocks agreed on the extra mark.
 Both use the service rhythm of level-indexed repair v0.1. The
-duration of a mark in proper time remains open. The final law has
-yet to be found.
+duration of a mark in proper time remains open on the reference law.
 
 ## 2a · What the catcher needed
 

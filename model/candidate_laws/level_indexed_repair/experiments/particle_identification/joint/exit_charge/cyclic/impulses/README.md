@@ -9,8 +9,7 @@ the earlier observations failed on that same continuation.
 
 These are experiments on **level-indexed repair v0.1**. The calibrated
 entry sign names a source group. Its electric interpretation, a proper
-time standard and a mass measurement remain open. The final law has
-yet to be found.
+time standard and a mass measurement remain open on the reference law.
 
 On a separate preparation, [two clocks](pilots/README.md) give the
 same extra mark for a turnaround. A [delayed launch](../../return_clock/two_products/order_balance/after_capture/README.md)

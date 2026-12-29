@@ -114,6 +114,32 @@
           "value": "255.5 keV"
         }
       ]
+    },
+    {
+      "label": "Identify the reference partner on its first receipt",
+      "evidence": "../../order_balance/after_capture/RECEIPT.md",
+      "substrate": "After the same first capture of B, admit A early, late, as the two routes meet, or leave A off. Place one ordinary mark on B’s relay and let the junction report its receipt count.",
+      "observer": "At its only receipt from the junction, reference catcher 33363974 reads the route mark and the junction’s delivered credit. Observer 41 reads the corresponding report on complete Level 1.",
+      "clock": "At junction credit one, an absent mark identifies B’s low reference and a present mark identifies its high reference. At junction credit two both routes arrived before either payment and both funding assignments fit.",
+      "reading": "A later grant can change the reference even after the candidate is captured. The catcher identifies both clean outcomes and flags every ambiguous one. The inferred partner changes with the apparatus; a pre-capture rest energy still needs an independent recoil measurement.",
+      "values": [
+        {
+          "label": "Low reference identified",
+          "value": "4"
+        },
+        {
+          "label": "High reference identified",
+          "value": "8"
+        },
+        {
+          "label": "Ambiguous meetings flagged",
+          "value": "4"
+        },
+        {
+          "label": "Comparisons across clock and mark placements",
+          "value": "192"
+        }
+      ]
     }
   ]
 }
