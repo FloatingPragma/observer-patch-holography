@@ -1,0 +1,5 @@
+# Will a faster echo turn up?
+
+Freeze the source, sender, clock, and rule for identifying a return in the 24-launch radar comparison. On three of the four reported cuts, at least one of the twelve directed pairs of W's four landmarks has a minimum above one, although the reverse direction and all four legs to and from W have a minimum of one. If each station has its own tick unit, and arbitrary stationary additive issuing and receiving delays, a reciprocal travel distance still requires one on the missing direction. A longer search might find it.
+
+Continue each of the five source trains through launch 192, with each grant admitted only after the preceding chain settles. Keep all six historical preparations on both collars. In advance, predict one receipt for every tetrahedron pair whose first 24 shots returned a longer minimum. Test Z's further pairs separately. Record the first qualifying shot, any unresolved pair and its best observed tick count. Compare the cumulative minima with the frequencies of longer echoes. One receipt is the exact lower limit for a return to its sender in this isolated-chain experiment.
