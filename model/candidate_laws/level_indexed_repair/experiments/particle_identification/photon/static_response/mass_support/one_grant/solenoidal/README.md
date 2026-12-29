@@ -1,5 +1,7 @@
 # A closed signed current that a separate buyer can detect
 
+[Seven paid face measurements](face_response/README.md) resolve the response during these eight releases. One interval on a seam with zero current excludes positive weights for the tested Ampère update.
+
 **Four single-grant launches from 32670721 produced the same net work flow on every bond and the same four catches as a second set of four. Their calibrated signed currents differed by one unit all the way around the ring.** A separately funded job at 33363969 then saved its exterior neighbour 33363974 a grant on the first set. The two sets had the same opening response to this probe. All science currents and follow-ups were reproduced on two Level 202 physical collars.
 
 ### Four launches per setting (2a, 2b)

@@ -29,6 +29,10 @@ def path_from_books(shot, src, hands, active, sites, incoming, outgoing):
 
 def read_archive(filename):
     archive = json.loads(gzip.decompress((HERE / filename).read_bytes()))
+    return read_records(archive, MOUNTS)
+
+
+def read_records(archive, mounts):
     sites = archive["sites"]
     assert len(set(sites)) == len(sites) == 24
     incoming = [archive["chart"][str(u)][1] for u in sites]
@@ -41,8 +45,8 @@ def read_archive(filename):
         assert set(outgoing[6 + i]) == {i, 12 + 2 * i, 13 + 2 * i}
 
     paths, response, periods = {}, {}, {}
-    assert set(archive["groups"]) == {f"{m}/{s}" for m in MOUNTS for s in range(6)}
-    for mount, promoted in MOUNTS.items():
+    assert set(archive["groups"]) == {f"{m}/{s}" for m in mounts for s in range(6)}
+    for mount, promoted in mounts.items():
         active = sorted([*range(6), *(6 + i for i in promoted)])
         G = [[None] * 6 for _ in range(6)]
         periods[mount] = []

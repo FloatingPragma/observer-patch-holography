@@ -1,5 +1,7 @@
 # Earliest hits across a single open bond test a coherent scalar amplitude
 
+[Doubling the loop perimeter at fixed sphere level](size/README.md) reduces the probability-product difference from $1/320^2$ to $1/103680^2$. Counting the recurrent openings predicts both results.
+
 **The first detected counts at two outlets of the blocked ring give cross products 64 and 63.** A common stationary scalar amplitude followed by direct square-law detection requires equality, whatever the unmeasured phases on the paths. The result holds over the 320 recurrent openings used for the original static response. Giving all 729 independent door openings equal weight instead admits a scalar amplitude matching the *entire* arrival histogram. The selection of recurrent openings changes the comparison. [Level 202 bilateral books](level202.json.gz) · [Complete Level 1 books](level1.json.gz)
 
 ### 2a, 2b · Two paid clocks behind one bridge

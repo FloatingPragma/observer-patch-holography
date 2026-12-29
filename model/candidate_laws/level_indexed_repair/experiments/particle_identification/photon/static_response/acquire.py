@@ -15,7 +15,7 @@ S, RING, RIM = (LAB[k] for k in ("sphere", "RING", "RIM"))
 MOUNTS = {"near": (), "far": tuple(range(6)), "one": (0,)}
 
 
-def acquire(width):
+def acquire(width, mounts=MOUNTS):
     mesh, ids, _ = LAB["apparatus"](width)
     # All twelve farther exits really are separate working neighbours.
     outer = [v for a, b in zip(RING, RIM, strict=True) for v in S.chart(b) if v != a]
@@ -36,12 +36,12 @@ def acquire(width):
         initial.append((S.chart(a).index(b) + 1) % 3)
     for b, v in zip(RIM, outer[::2], strict=True):
         initial.append((S.chart(b).index(v) + 1) % 3)
-    return run_campaign(S.Settlement, mesh, ids, sites, chart, initial)
+    return run_campaign(S.Settlement, mesh, ids, sites, chart, initial, mounts)
 
 
-def run_campaign(settlement, mesh, ids, sites, chart, initial):
+def run_campaign(settlement, mesh, ids, sites, chart, initial, mounts=MOUNTS):
     groups = {}
-    for mount, selected in MOUNTS.items():
+    for mount, selected in mounts.items():
         active = [*sites[:6], *(sites[6 + i] for i in selected)]
         for src in range(6):
             hands = np.zeros_like(mesh.hand)

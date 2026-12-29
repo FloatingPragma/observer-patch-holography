@@ -1,5 +1,7 @@
 # What particles can Level 202 observers identify?
 
+On the Level 202 ring, two ordinary work receivers [predict the complete signed circulation and its reversal under a moved collector](photon/static_response/mass_support/mixed_response/README.md). [Seven face receivers](photon/static_response/mass_support/one_grant/solenoidal/face_response/README.md) and [both signs of a charged probe](photon/static_response/mass_support/charged_probe/README.md) test electromagnetic interpretations on this same apparatus.
+
 On the static field ring, [four matched releases](photon/static_response/mass_support/one_grant/solenoidal/README.md) give a circulating signed response with equal net work on every bond. Three adjacent receivers [date the same guide’s output](photon/static_response/mass_support/one_grant/three_clocks/interior/README.md) and isolate the effect of the central station's first payable door. [Matched loop paths](photon/static_response/mass_support/ward/README.md) · [Single-bond amplitude test](photon/static_response/mass_support/one_grant/bridge_amplitude/README.md)
 
 Source 891 [releases one unit that observers follow through the guide](families/production/guide_collision/free_exit/charge/README.md). On two routes 626 reads +1 and a different station retains −1. A third route reads zero throughout in the full calibrated class. When [626 pays the captured work onward](families/production/guide_collision/free_exit/charge/after_capture/README.md), the +1 stays at 626 while 796 receives the work.
