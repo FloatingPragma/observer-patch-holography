@@ -156,6 +156,54 @@ The matched extent and sender tests use fresh runs.
 The full sphere follow-up repeats 180 initial settings
 and checks the original books and settlement digests.
 
+### When the late report loses the distinction
+
+At prepared radius 15, could a different calibration of
+issues 13 to 15 recover the prediction? Combine **all
+eleven** reports. Give each level, rotation and priority
+its own answer table. In every set of 90 openings there
+are 24 different joint reports. Two are ambiguous, one
+for each value of the bit. In each, seven settings call
+for zero and two call for −1. Any single answer for
+each report must therefore miss at least four of the
+90 settings. This bound concerns those three issues.
+The earlier entries remain in the books.
+
+Look back at issues 8 to 10 for the five observers and
+6 to 8 for the other six. These intervals were chosen
+after examining the original reports. Keep the same
+payer sets by outgoing door. Calculate the reports for
+the 90 launches on the repeating preparation. The five
+give 32 distinct reports, each specifying one predicted
+pair of readings. The six give 40, each specifying both
+the pair and whether to expect escape. The tables use
+no level, radius or laboratory cutoff.
+
+Both groups recovered the prediction on every original
+opening with the complete apparatus. Removing the inner
+loop left a recognised report for the five on 36 of 108
+controls. The six rejected all 108. On the other two
+reduced preparations neither group recognised a report.
+
+Keep these tables for [four fresh tests](timing.json.gz)
+at rotation zero. Each row repeats the same 90 settings
+in both priorities. The nearer exit belongs to neither
+group.
+
+| Domain | Prepared radius | Both recover the pair | Six agree with nearer exit |
+| --- | ---: | ---: | ---: |
+| Level 202 windows | 16 | 180/180 | 180/180 |
+| Level 202 windows | 18 | 180/180 | 180/180 |
+| Level 202 windows | 14 | 180/180 | 180/180 |
+| Whole Level 5 | 14 | 180/180 | 180/180 |
+
+There were no missing or wrong answers. The comparison
+predicts a separate detector reading without using it.
+It assumes no time ordering between the panels and that
+detector. Both groups can recover the forecast even
+when the later cyclic reading fails. This gives no
+evidence of continued storage beyond those observations.
+
 ## 1 · What is stored
 
 Start with the [six stripes](MOVING_PLAN.md). Replace nine
@@ -267,7 +315,8 @@ time, spin or rest energy.
 ## Replay
 
 Run `python storage.py` here. In the native environment
-run `python storage_run.py` and `python storage_run.py --extent`.
+run `python storage_run.py`, `python storage_run.py --extent`
+and `python storage_run.py --timing`.
 The original runs checked both work orders on Level 5
 and the two absorbing windows of radii 28 and 32 on
 Level 202. The first 7,020 protected book prefixes on
@@ -281,5 +330,8 @@ radius 15 extend past the guarantee.
 
 The SHA-256 values of the uncompressed records are
 `5aa4a34828fec8caec7aa2f61ffc9d029cbf5171b405a35b26c9ba1bea4d890d`
-and
-`4ecc81623e9b8947c8232633ccdb019490546b46728cf70ef7f5c00a82fff265`.
+for the main test,
+`4ecc81623e9b8947c8232633ccdb019490546b46728cf70ef7f5c00a82fff265`
+for the change of radius and
+`493f7d81356c62643e25b6b9c4d091600ecd658f3f735ec8fc9fba4cb9028950`
+for the earlier forecast.

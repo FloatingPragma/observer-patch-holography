@@ -11,6 +11,7 @@ from runpy import run_path
 
 HERE = Path(__file__).resolve().parent
 DIGEST = "5aa4a34828fec8caec7aa2f61ffc9d029cbf5171b405a35b26c9ba1bea4d890d"
+EXTENT = "4ecc81623e9b8947c8232633ccdb019490546b46728cf70ef7f5c00a82fff265"
 moving = run_path(str(HERE / "moving.py"))
 near = moving["routes"]["calc"]["lift"]["neighbours"]
 # First door and count at the first departure on each lane.
@@ -275,7 +276,7 @@ def ticket(word, value, ordinal):
 def study():
     run = run_path(str(HERE / "storage_run.py"))
     raw = gzip.decompress((HERE / "extent.json.gz").read_bytes())
-    assert sha256(raw).hexdigest() == "4ecc81623e9b8947c8232633ccdb019490546b46728cf70ef7f5c00a82fff265"
+    assert sha256(raw).hexdigest() == EXTENT
     source = gzip.decompress(run["FILE"].read_bytes())
     assert sha256(source).hexdigest() == DIGEST
     original = json.loads(source)
@@ -326,7 +327,94 @@ def study():
     return stats
 
 
+def panel_reports(books, skips):
+    return tuple(tuple(dial(books[x], skip) for x in panel)
+                 for panel, skip in zip(PANEL, skips, strict=True))
+
+
+def advance_tables():
+    """Enumerate the two earlier readings on the repeating preparation."""
+    tables = {}, {}
+    for test in product(range(5), range(2), range(3), range(3)):
+        rows = challenge(*test, stop=18)
+        books = {x: predicted_word(rows, x, 18) for panel in PANEL for x in panel}
+        result = setting(*test)
+        for i, key in enumerate(panel_reports(books, (7, 5))):
+            assert None not in key
+            target = result[:2 + i]
+            previous = tables[i].setdefault(key, target)
+            assert previous == target
+    return tables
+
+
+def forecast(tables, books):
+    five, six = panel_reports(books, (7, 5))
+    return tables[0].get(five), tables[1].get(six)
+
+
+def retrospective():
+    """Group late reports separately for each level, orientation and priority."""
+    run = run_path(str(HERE / "storage_run.py"))
+    tables = advance_tables()
+    groups, stats = {}, Counter()
+    for name in ("storage", "extent"):
+        raw = gzip.decompress((HERE / f"{name}.json.gz").read_bytes())
+        assert sha256(raw).hexdigest() == (DIGEST if name == "storage" else EXTENT)
+        for entry in json.loads(raw):
+            test, first, _ = entry[-3:]
+            level, rot, desc, mode = test[:4]
+            size = entry[0] if name == "extent" else (15 if level == 5 else 26)
+            if name == "extent" and level == 5:
+                continue  # The same 180 settings already occur in storage.
+            books, _ = local(run, test, *first[:2])
+            five, six = forecast(tables, books)
+            if mode != 3:
+                stats["control", mode, five is not None, six is not None] += 1
+                continue
+            target = setting(*test[4:])
+            stats[level, size, "both"] += five == target[:2] and six == target
+            if size == 15:
+                counts = groups.setdefault((level, rot, desc), {})
+                key = panel_reports(books, (12, 12))
+                counts.setdefault(key, Counter())[target[:2]] += 1
+    return stats, groups
+
+
+def timing():
+    """Compare the fixed early predictions with fresh local books."""
+    run = run_path(str(HERE / "storage_run.py"))
+    raw = gzip.decompress((HERE / "timing.json.gz").read_bytes())
+    assert sha256(raw).hexdigest() == "493f7d81356c62643e25b6b9c4d091600ecd658f3f735ec8fc9fba4cb9028950"
+    tables = advance_tables()
+    stats = Counter()
+    for entry, (radius, test) in zip(json.loads(raw), run["comparisons"](True), strict=True):
+        size, design, first, checks = entry
+        assert tuple(design) == test and size == radius
+        level = test[0]
+        if level == 5:
+            assert checks == first[2:]
+        books, _ = local(run, test, *first[:2])
+        five, six = forecast(tables, books)
+        target = setting(*test[4:])
+        near_exit = exit_reading(books[3, 3], False)
+        for name, result, expected in (("five", five, target[:2]), ("six", six, target),
+                                       ("exit", near_exit, target[2])):
+            if result in (None, "missing", "unknown"):
+                outcome = "unknown"
+            else:
+                outcome = "right" if result == expected else "wrong"
+            stats[level, size, name, outcome] += 1
+        stats[level, size, "both"] += five == target[:2] and six == target
+        stats[level, size, "exit agreement"] += six is not None and six[2] == near_exit
+    return stats
+
+
 if __name__ == "__main__":
     certification()
     print(audit())
     print(study())
+    counts, ties = retrospective()
+    print(counts)
+    for k, cases in ties.items():
+        print(k, len(cases), [c for c in cases.values() if len(c) > 1])
+    print(timing())

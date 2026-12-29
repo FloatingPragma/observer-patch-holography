@@ -353,3 +353,40 @@ def test_extent_and_matched_ticket():
         assert stats[level, size, "exit", 1] == (0 if size == 15 else 180)
         assert stats[level, size, "sender"] == stats[level, size, "prior"] == 180
         assert stats[level, size, "ticket", 10, 9] == stats[level, size, "ticket", 10, 10] == 6
+
+
+def test_earlier_reports_and_joint_late_ties():
+    storage = run_path(str(ROOT / "storage.py"))
+    tables = storage["advance_tables"]()
+    assert tuple(map(len, tables)) == (32, 40)
+    empty = {x: () for panel in storage["PANEL"] for x in panel}
+    assert storage["forecast"](tables, empty) == (None, None)
+    stats, groups = storage["retrospective"]()
+    assert stats[5, 15, "both"] == stats[202, 26, "both"] == 540
+    for radius in (15, 21, 24, 25):
+        assert stats[202, radius, "both"] == 180
+    for mode in range(3):
+        singles = 36 if mode == 2 else 0
+        assert stats["control", mode, True, False] == singles
+        assert stats["control", mode, False, False] == 108 - singles
+        assert not stats["control", mode, True, True]
+        assert not stats["control", mode, False, True]
+    assert len(groups) == 8
+    for cases in groups.values():
+        assert len(cases) == 24
+        assert sum(sum(c.values()) for c in cases.values()) == 90
+        mixed = [c for c in cases.values() if len(c) > 1]
+        assert len(mixed) == 2
+        for bit in (0, 1):
+            assert {(0, bit): 7, (-1, bit): 2} in mixed
+        assert sum(sum(c.values()) - max(c.values()) for c in cases.values()) == 4
+
+
+def test_forecast_on_new_radii():
+    stats = run_path(str(ROOT / "storage.py"))["timing"]()
+    for level, size in ((202, 16), (202, 18), (202, 14), (5, 14)):
+        assert stats[level, size, "both"] == stats[level, size, "exit agreement"] == 180
+        for name in ("five", "six", "exit"):
+            assert stats[level, size, name, "right"] == 180
+            assert not stats[level, size, name, "wrong"]
+            assert not stats[level, size, name, "unknown"]
