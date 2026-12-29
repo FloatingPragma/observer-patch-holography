@@ -12,7 +12,10 @@ the compact book misses entirely. A credit delivered to the same
 receiver by its sixth receipt predicts which later block carries a
 distant signal. The [clock comparison at 57 and 34](CALENDARS.md)
 tests whether these counts can serve as steady clocks in a
-different experiment.
+different experiment. On a separate [optical guide](CATCH.md),
+D and X recover the number of transfers before capture with at most
+thirteen binary readings on repeated copies. The catcher records
+one receipt for every tested length.
 
 ## 2a · Read an interval without fitting a clock rate
 
@@ -136,6 +139,7 @@ python3 -IBS coincidence.py
 python3 -IBS silence.py
 python3 -IBS reported.py
 python3 -IBS calendars.py
+python3 -IBS catch_clock.py
 ```
 
 With NumPy and a C11 compiler, repeat the settlements and compare
@@ -152,4 +156,5 @@ python3 -IB rate_acquire.py
 python3 -IB coincidence_acquire.py
 python3 -IB silence_acquire.py
 python3 -IB reported_acquire.py
+python3 -IB catch_clock_acquire.py
 ```

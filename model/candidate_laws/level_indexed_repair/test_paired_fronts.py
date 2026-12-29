@@ -137,3 +137,26 @@ def test_calendar_order_constraint():
     assert clock["solve"](rows[:-1]) == (Fraction(5, 7), Fraction(2, 7), Fraction(5, 7))
     with pytest.raises(AssertionError):
         clock["verify"](rows, 1, 1, 1)
+
+
+def test_hidden_optical_launches():
+    catch = runpy.run_path(str(HERE / "catch_clock.py"))
+    assert catch["check"]() == (
+        {13: 8356, 12: 1966, 7: 8},
+        {"reports": 194, "trials": 18, ("control", 1): 8, ("control", 0): 8},
+    )
+
+
+def test_optical_return_and_invalid_reports():
+    catch = runpy.run_path(str(HERE / "catch_clock.py"))
+    common = catch["routes"]()[1][-5165:]
+    station = catch["B"]
+    # A grant at B buys the first issue. Only the return adds a receipt.
+    assert catch["interrogate"](common, lambda u: int(u == station)) == 4
+    with pytest.raises(AssertionError):
+        catch["interrogate"](common, lambda u: 0)
+    with pytest.raises(AssertionError):
+        catch["interrogate"](common, lambda u: 2)
+    with pytest.raises(AssertionError):
+        catch["verify_report"]([station, catch["D"], 2, "0402", "00"*32],
+                               station, {station: 1})
