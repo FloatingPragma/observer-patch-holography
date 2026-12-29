@@ -2,6 +2,8 @@
 
 Five named sources on the complete Level 3 screen appear in all 32 possible combinations in paid journals. Observer 7 received an explicit yes or no for each source at each of 32 remote cuts. **Any flat Minkowski description that exactly represents these source-to-receipt comparisons needs at least three spatial coordinates, even with a separate emission time for every source.** A flat 3+1 chart fits the incidence table. Whether the inside of the surveyed region grows or has curvature remains a separate, testable question.
 
+The [first-arrival comparison](arrivals/README.md) asks for the five dates as well as the subsets. On the same opening, the direct flat 3+1 model with stationary receivers, one clock rate and arbitrary origins fails on both individual credits and complete return intervals. The actual order of payments predicts the first and fifth marked receipts with all labels hidden.
+
 ## The experiment
 
 The [ordinary Level 3 preparation](../third_direction/five-readings.json) uses seed 1477, stock four and native starting marks at homes 1078, 104, 1716, 2374 and 898. Every paid packet carries its sender's retained marks. The receiver takes their union on arrival. Induction on local journal order and paid transfers gives an exact equivalence: a source appears at a receipt precisely when there is a path from that source to the receipt along these edges. In a single complete settlement, 25 non-source stations between them exhibit all 32 subsets, selected retrospectively from 4,934,576 non-source receipts. No relationship between source clock readings enters the dimensional inference.

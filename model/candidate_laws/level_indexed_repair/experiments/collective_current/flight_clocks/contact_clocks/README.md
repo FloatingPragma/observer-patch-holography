@@ -15,6 +15,10 @@ The [free storage test](storage/README.md) applies the comparison to
 a unit that can pay for a task. Independent calibration of proper time
 and the final repair law remain open.
 
+The [traffic comparison](widths/README.md) lets the interval depend
+on the number of receipts at each end. Three disjoint groups recover
+the same return unit on the complete Level 0 sphere.
+
 ## 2a · What the listeners predict
 
 A sender pays two listeners L and R in the first three issues after

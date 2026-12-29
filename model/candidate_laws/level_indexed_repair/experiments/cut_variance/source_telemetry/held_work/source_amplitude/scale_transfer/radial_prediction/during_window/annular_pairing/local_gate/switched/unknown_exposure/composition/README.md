@@ -10,7 +10,7 @@ Write C and A for the two independently measured single-source currents. On each
 
 **[(ΔP)² + (ΔM)²]/4 = [(ΔC)² + (ΔA)²]/2.**
 
-Averaging this positive reading gives Var(C) + Var(A). Averaging [(ΔP)² − (ΔM)²]/8 gives their covariance, including its sign. A shared constant current and unequal placement weights are allowed. A single pair yields an estimate; more draws determine its uncertainty. Performing a second copy in the original sign gives Var(P), which can differ from the desired sum. Pooling the two signs before differencing also mixes their means. [Finite identities](Composition.lean) · [Independent-draw variance identity](../Exposure.lean)
+Averaging this positive reading gives Var(C) + Var(A). Averaging [(ΔP)² − (ΔM)²]/8 gives their covariance, including its sign. A shared constant current and unequal placement weights are allowed. A single pair yields an estimate; more draws determine its uncertainty. Performing a second copy in the original sign gives Var(P), which can differ from the desired sum. Pooling the two signs before differencing also mixes their means. [Finite identities](Composition.lean) · [Independent-draw variance identity](../GateExposure.lean)
 
 | Equal-weight diagnostic on each opening | Var(C) | Var(A) | Var(P) | Var(M) |
 |---|---:|---:|---:|---:|

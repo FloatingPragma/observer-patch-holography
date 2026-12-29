@@ -106,7 +106,7 @@ The same release can test the proposed three-corner mass filter twice. At all th
 
 [At first capture](families/first_credit/README.md), observer 1841 identifies the funding donor in 48/48 serial releases. With joint releases even a perfect reading of the four supplied bits leaves all six donors connected by ambiguities. A second observer's first receipt restores identification on all 24 joint releases. These reports track funding.
 
-The [three guides of each sign](charge/transfer/second/copies/README.md) have identical transfer responses after matching orientations. Five local probes identify all six locations on an empty apparatus.
+The [three guides of each sign](charge/transfer/second/copies/README.md) have identical transfer responses after matching orientations. Five local probes identify all six locations on an empty apparatus. After the second transfer [no later recipient alone can recover the whole sign](charge/transfer/second/extension/MEETING.md) with one surplus and no further grants. A [two-contact detector](charge/transfer/second/extension/REGION.md) recovers it on all six guides. Distinguishing the neutral control still takes an outside reading.
 
 The twelve-port family calculation has one lowest positive frequency with three independent response directions. A mass operator invariant under proper turns would assign all three the same mass. The [fixed-charge comparison](families/TURNS.md#how-to-test-three-rest-rates-at-fixed-charge) gives a held prediction for a different possibility, three independent rest rates that survive spatial rotation.
 
