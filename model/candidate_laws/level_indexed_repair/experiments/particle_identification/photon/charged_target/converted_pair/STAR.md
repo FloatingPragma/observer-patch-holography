@@ -2,6 +2,8 @@
 
 **One unmarked release at 1940 gives +1 and −1 on two separately calibrated six-valued readings.** Observer 32674317 reads each from its own sequence of receipts on a matched copy. The first sign appears when B pays T. The second appears when B pays D. Diverting the flight around T leaves only the negative reading in the two surveyed regions. A shuttered launch and a blank give zero on both. The science flight receives no further grants. [Native records](paired_star.json.gz) · [Independent reader](joint_star_read.py)
 
+[Counting the exported payments](JOINED.md) gives a real-valued signed current. Four standards predict the previously withheld responses at D, M and W. This comparison locates the full negative deposit at D even after D pays N.
+
 ### What the receiver can distinguish (2a, 2b)
 
 Select one of two sets of four workers for the readout. The first contains hub C = 32676887 and its three neighbours T, M, Z. The second contains hub N = 32676893 and its three neighbours Z, D, W. They share Z and use the same receiver P = 32674317 outside both. On separate copies prime each selected worker with one grant, let it pay to refusal, then fund a sequence of test grants on that set alone. After each test three separately funded pilot payments give exactly one closing receipt at P. A payment from Z before the close records a hit. The two controls at P are native, unmarked incoming words. [Protocol](STAR_PLAN.md) · [Native acquisition](paired_star.py)
