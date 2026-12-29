@@ -13,14 +13,14 @@ HERE = Path(__file__).resolve().parent
 lab = run_path(str(HERE / "opening_chart.py"))
 
 
-def capture(template, design, reverse):
+def capture(template, design, reverse, setup=lab["setup"], wide=False):
     from engine import Settlement, VERSION
 
     assert VERSION == "level_indexed_repair/0.1"
     level, rotation, descending, mode, setting = design
-    disc, _, _ = lab["chart"](level, rotation)
+    disc, _, _ = lab["chart"](level, rotation, wide)
     a, index = template(level, reverse)
-    sides, excess = lab["setup"](level, rotation, mode, setting)
+    sides, excess = setup(level, rotation, mode, setting, wide)
     stock = a.stock.copy()
     hand = a.hand.copy()
     priority = a.priority.copy()
@@ -28,11 +28,16 @@ def capture(template, design, reverse):
         priority.sort(axis=1)
         priority = priority[:, ::-1].copy()
     keep, stop = lab["span"](level)
+    if wide:
+        keep += 1
+        stop = 8 if level == 5 else 16
     assert keep + stop <= disc.radius
     panel = []
     for h in sorted(sides):
         u = 2 * index[h] + disc.distance[h] % 2
         assert stock[u] == 1 and not a.mask[u]
+        if wide and disc.distance[h] < disc.radius:
+            assert [a.names[v // 2] for v in a.near[u]] == list(lab["discs"]["near"](h))
         stock[u] += excess[h]
         hand[u] = sides[h]
         if disc.distance[h] <= keep:

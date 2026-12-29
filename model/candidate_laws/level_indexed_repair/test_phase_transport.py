@@ -81,3 +81,45 @@ def test_ordinary_local_reading():
     assert stock["report"](bytes([0, 1, 2, 0]), 0) is None
     with pytest.raises(AssertionError):
         stock["report"](x[:-1], 0)
+
+
+def test_sign_from_payment_books():
+    lift = run_path(str(ROOT / "lift.py"))
+    assert lift["audit"]() == {
+        "positive": 120, "negative": 120, "blank": 72, "separate": 72, "cancelled": 24,
+        "rejected": 24,
+    }
+    with pytest.raises(ValueError, match="unreadable"):
+        lift["last"]([4, 3])
+    with pytest.raises(ValueError, match="tied"):
+        lift["reconstruct"]({(0, 0): [1], (1, 2): [2]})
+
+
+def test_integral_turns_and_obstruction():
+    from collections import Counter
+
+    lift = run_path(str(ROOT / "lift.py"))
+    # Whole turns of either sign on both sublattices, including overlapping edges.
+    for a in range(-2, 3):
+        for b in range(-2, 3):
+            turns = {(3, 0): a, (3, 1): b, (-1, 1): a - b}
+            rhs = Counter()
+            for x, k in turns.items():
+                rhs[x] -= 3 * k
+                for y in lift["neighbours"](x):
+                    rhs[y] += k
+            assert lift["turns"](lift["reduced"](rhs)) == lift["reduced"](turns)
+    # Zero total and dipole are insufficient. The second harmonic moment is nonzero.
+    assert lift["turns"]({(0, 0): -2, (1, 2): 1, (-1, -2): 1}) is None
+
+
+def test_separation_and_hidden_double():
+    test = run_path(str(ROOT / "coincidence.py"))
+    assert test["classify"]() == {
+        2: {0: 464, 2: 40, 3: 8},
+        3: {0: 336, 2: 64, 3: 48, 4: 16, 5: 8, 6: 16, 7: 8, 8: 8, 9: 8},
+    }
+    assert test["audit"]() == {
+        "predictions": 10896, "changed": 894, "inside": 108, "hidden double": 24,
+        "missed edge": 12, "impossible short count": 18,
+    }

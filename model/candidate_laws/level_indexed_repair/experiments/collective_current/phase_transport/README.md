@@ -6,6 +6,9 @@ The next group identified the sign. From one direction only
 side 0 paid. From the other, sides 0 and 1 paid. Changing
 the surrounding traffic reversed both directions of travel.
 An incomplete launch also fooled the short detector.
+A [comparison across the panel](LIFT.md) rejects those
+partial launches and tests whether two or three changes
+that meet continue to move together.
 
 One unit moved and two first doors turned at launch. Their
 combined effect can travel indefinitely in a repeating

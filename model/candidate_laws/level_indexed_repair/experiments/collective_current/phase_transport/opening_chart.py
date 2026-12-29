@@ -3,6 +3,7 @@
 from functools import cache
 from pathlib import Path
 from runpy import run_path
+from types import SimpleNamespace
 
 
 HERE = Path(__file__).resolve().parent
@@ -55,8 +56,14 @@ def trials():
 
 
 @cache
-def chart(level, rotation):
+def chart(level, rotation, wide=False):
     disc = discs["chart"](level)
+    if wide and level == 202:
+        radius = disc.radius + 1
+        distance = discs["region"]["region"](disc.home, radius)
+        assert not any(h % 257 == 139 for h in distance)
+        assert not discs["region"]["grid"]["protected"](level).intersection(distance)
+        disc = SimpleNamespace(home=disc.home, radius=radius, distance=distance)
     xy = {disc.home: (0, 0)}
     offset = {disc.home: rotation}
     for h, distance in sorted(disc.distance.items(), key=lambda row: row[1]):
@@ -76,8 +83,8 @@ def span(level):
     return (5, 10) if level == 5 else (9, 16)
 
 
-def setup(level, rotation, mode, setting):
-    disc, xy, offset = chart(level, rotation)
+def setup(level, rotation, mode, setting, wide=False):
+    disc, xy, offset = chart(level, rotation, wide)
     homes = {z: h for h, z in xy.items()}
     sides, excess = {}, {}
     for h, (a, b) in xy.items():

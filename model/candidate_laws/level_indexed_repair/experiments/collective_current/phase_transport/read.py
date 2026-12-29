@@ -31,10 +31,10 @@ def trials():
 
 
 @cache
-def panel(level, rotation):
+def panel(level, rotation, wide=False):
     disc, xy, _ = lab["chart"](level, rotation)
     keep, _ = lab["span"](level)
-    return {xy[h]: disc.sparse(h) for h in sorted(xy) if disc.distance[h] <= keep}
+    return {xy[h]: disc.sparse(h) for h in sorted(xy) if disc.distance[h] <= keep + int(wide)}
 
 
 def decode(h, offset, descending, word):
@@ -61,11 +61,11 @@ def groups(word):
             current = None
 
 
-def local_books(design, records):
+def local_books(design, records, wide=False):
     level, rotation, descending = design[:3]
     _, _, offset = lab["chart"](level, rotation)
     return {x: tuple(decode(u // 2, offset[u // 2], descending, word))
-            for (x, u), (word, _) in zip(panel(level, rotation).items(), records, strict=True)}
+            for (x, u), (word, _) in zip(panel(level, rotation, wide).items(), records, strict=True)}
 
 
 def cut(design, records, books):
