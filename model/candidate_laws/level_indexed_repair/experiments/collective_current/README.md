@@ -2,6 +2,12 @@
 
 Station 8 releases a unit. The observers can follow that unit all the way to collector 37. Against the same preparation with no grant at 8, **collector 36 gains one count**. Every complete assignment of incoming to outgoing funds agrees that somebody else paid 36. One instrument follows who could pay each ticket. The other follows which tickets appear when 8 adds its unit. [Replay the experiment · OW-04, OW-30](https://ldc.floatingpragma.ai/?view=openwave&experiment=collective-current)
 
+On complete Levels 1 and 2, the [last two units](two_remaining/README.md)
+met in 43 of 128 ordinary settlements. In nine they met again after
+the split. One pair returned to 67 after three more local receipts.
+The [early clock comparison](two_remaining/CLOCK.md) tests when two
+intervals with the same receipt count have different durations.
+
 ## Two detectors on the same history
 
 We fully settle two complete stock-four Level 0 spheres, reproduce their preparatory grants and sixteen probe returns, then start the comparisons. The three-unit reference, simultaneous four-unit exposure and separate serial-release control each run ordinary repair to collection. A ticket is identified by its issuing station, door and absolute issue number through that door. The two ends of each internal ticket agree on its payload within that run. Each collector reading below is the last working station's debit through its collecting door. [Acquisition](record.py) · [Working books](books.json.gz) · [Earlier openings and clocks](../four_body_field/README.md)
