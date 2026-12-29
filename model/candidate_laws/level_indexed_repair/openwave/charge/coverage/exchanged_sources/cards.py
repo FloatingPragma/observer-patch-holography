@@ -84,6 +84,35 @@ def addressed_pair_frame():
     }
 
 
+def origin_probe_frame():
+    directory = HERE.parent / "central/addressed_pair/origin_probe"
+    openings, runs = run_path(str(directory / "check.py"))["measure"]()
+    # The second catcher is 33363974. Each verified suffix starts with the
+    # funded probe, then the catcher's reply, and ends with the closing mark.
+    def suffix(arm, coding):
+        return runs[0, arm, coding, 1][3]
+
+    reporter = [suffix(arm, "clear")[-1][5] for arm in ("AB", "BA", "directAB")]
+    assert reporter[0] == reporter[1]
+    codes = [
+        " / ".join(str(suffix(arm, coding)[1][-1]) for arm in ("AB", "BA"))
+        for coding in ("marked", "swapped")
+    ]
+    return {
+        "label": "Exchange which branch reaches one catcher",
+        "substrate": "On one physical Level 202 opening, 33363969 pays both children before either spends. Serving the separated deposits in opposite orders exchanges their final catchers with all initial doors fixed.",
+        "observer": "The parent knows which child returned first. At either catcher the same fresh unmarked probe gives identical dated records across the two origins. A separate observer, 32670726, distinguishes emission from direct deposits.",
+        "clock": "After emission, 32670726 receives the probe at credit one and the closing marker at two. After direct filling it receives only the marker at one.",
+        "reading": "One addressed catcher can report the original branch when it is marked. Swapping the marks reverses its answer, and matching marks on direct deposits reproduce the immediate reply. The comparison identifies production history and reporter bits.",
+        "values": [
+            {"label": "Fixed openings permitting exchanged origins (of 243)", "value": str(sum(openings.values()))},
+            {"label": "Closing credit after emission / direct deposits", "value": f"{reporter[0]} / {reporter[2]}"},
+            {"label": "Payload at 33363974 for A first / B first", "value": f"{codes[0]} initially, {codes[1]} after swap"},
+        ],
+        "evidence": "../central/addressed_pair/origin_probe/README.md",
+    }
+
+
 def build():
     run_path(str(HERE / "check.py"))["analyze"]()
     mixed = run_path(str(HERE / "mixed/check.py"))["analyze"]()
@@ -159,6 +188,7 @@ def build():
             dated_frame(),
             central_frame(cycles),
             addressed_pair_frame(),
+            origin_probe_frame(),
         ],
     }
 

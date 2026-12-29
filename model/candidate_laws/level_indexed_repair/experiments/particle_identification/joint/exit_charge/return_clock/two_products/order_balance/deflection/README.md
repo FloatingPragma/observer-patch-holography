@@ -36,4 +36,6 @@ There is a second test that needs only the **two outgoing axes** to be calibrate
 
 The paid steering shows a reproducible choice of recipient on the same paired releases. Native detector identity alone gives neither a sharp inertial bearing nor a common mechanical impulse. The source-off, preset-door and late-payment controls display the work-funded explanation that an independent bend or stopping experiment must distinguish. OW-02 remains Conditional. The stopping-energy and mechanical-impulse calibrations are open.
 
+Three further observers each identify a different one of the catcher and its two exit monitors as the weakest source of receipts. If weaker signals mean greater range for each witness, this excludes collinear positions in a stationary Euclidean reconstruction. With a common range calibration and sharp directions the terrestrial mass assignment predicts an order-dependent apparatus impulse greater than 30.36% of the two budgeted momenta combined. [Third-party range comparisons and impulse bound](landmarks/README.md)
+
 Run `python3 -IBS read.py` for the archive and inference, and `python -IB acquire.py` in the simulator environment for both collar widths. From RER's `Lean/` directory run `lake env lean /absolute/path/to/AngularMomentum.lean`.

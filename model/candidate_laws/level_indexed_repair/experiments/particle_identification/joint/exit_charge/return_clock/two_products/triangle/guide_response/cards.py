@@ -16,6 +16,16 @@ def build():
     deflection = run_path(str(HERE.parents[1] / "order_balance/deflection/read.py"))
     deflection["compare"]()
     deflection["bound"]()
+    landmarks = run_path(str(HERE.parents[1] / "order_balance/deflection/landmarks/read.py"))
+    rings, counts = landmarks["measured"]()
+    landmarks["metric"]()
+    a = ("202", "3")
+    witnesses = [
+        value(f"Observer {rings[a][position]}", ", ".join(
+            str(counts[a + (position, donor)]) for donor in (0, 1, 5)
+        ))
+        for position in (3, 4, 2)
+    ]
     return {
         "id": "guide-recoil",
         "title": "Can three guide probes establish a two-product recoil?",
@@ -52,6 +62,15 @@ def build():
                 "values": [value("A’s outside payee, early / late", "33360900 / 33360898"),
                            value("B’s outside payee, early / late", "32674309 / 32674307"),
                            value("Tasks cheaper at the current monitor", "3 of 3")],
+            },
+            {
+                "label": "Ask three other observers to range the steering exits",
+                "evidence": "../../order_balance/deflection/landmarks/README.md",
+                "substrate": "After the steering trial, separately give 40 grants to catcher 33360903 and each of its two actual outside payees. Keep the six surveyed stations working and hold service beyond them. Repeat on the continuing doors.",
+                "observer": "The three witnesses count arrivals. The columns follow the funded station: catcher, initial exit, then pre-turned exit. Each witness singles out a different station as the weakest.",
+                "clock": "Each witness counts its own receipts over the second batch. Both partner orders, both steering settings and the source-off control preserve these final counts. Initial prices and ordered books can differ.",
+                "reading": "If weaker signals always mean farther from that witness, the three funded stations cannot lie on one line in a stationary Euclidean reconstruction. An independent range calibration and sharp outgoing bearings are still needed to test a recoil impulse.",
+                "values": witnesses,
             },
         ],
     }

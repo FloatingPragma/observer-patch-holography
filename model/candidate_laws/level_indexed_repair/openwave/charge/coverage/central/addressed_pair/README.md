@@ -28,3 +28,5 @@ On that span, each setting's density operator is bounded above by the identity. 
 This closes the practical question of addressing the two captures separately on this apparatus. The measured nine outcomes exclude identifying these particular settings with two scalar electric phases alone. Measuring the electric charge of either product still requires calibrated transport around a flux and a phase-sensitive comparison of the same product. [Electric standard and held readout](../README.md)
 
 Run `python3 -IBS check.py` for the archived records and `python -IB acquire.py` in the reference simulator environment to reacquire both collars.
+
+A fixed-opening service-order comparison exchanges which birth branch reaches the same payer. A fresh probe distinguishes the original production from direct fills on that preparation. [Attributing the branch at one catcher](origin_probe/README.md)

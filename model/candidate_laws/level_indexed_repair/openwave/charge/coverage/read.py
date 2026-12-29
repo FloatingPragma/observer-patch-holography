@@ -127,6 +127,8 @@ def main():
 
     balance = runpy.run_path(str(HERE / "event_balance" / "read.py"))
     balance_frame = balance["card"](balance["audit"]())
+    calibration = runpy.run_path(str(HERE / "event_balance/local_calibration/check.py"))
+    returns = runpy.run_path(str(HERE / "event_balance/return_dates/read.py"))
 
     print(
         f"{len(consumed)} marked native intervals matched. Both held outlet readings reproduced."
@@ -221,6 +223,8 @@ def main():
             target,
             door_cycle,
             balance_frame,
+            calibration["card"](calibration["audit"]()),
+            returns["card"](returns["audit"]()),
         ],
     }
 

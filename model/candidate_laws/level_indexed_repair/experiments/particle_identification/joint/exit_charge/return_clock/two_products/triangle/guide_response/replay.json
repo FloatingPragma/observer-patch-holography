@@ -70,6 +70,28 @@
           "value": "3 of 3"
         }
       ]
+    },
+    {
+      "label": "Ask three other observers to range the steering exits",
+      "evidence": "../../order_balance/deflection/landmarks/README.md",
+      "substrate": "After the steering trial, separately give 40 grants to catcher 33360903 and each of its two actual outside payees. Keep the six surveyed stations working and hold service beyond them. Repeat on the continuing doors.",
+      "observer": "The three witnesses count arrivals. The columns follow the funded station: catcher, initial exit, then pre-turned exit. Each witness singles out a different station as the weakest.",
+      "clock": "Each witness counts its own receipts over the second batch. Both partner orders, both steering settings and the source-off control preserve these final counts. Initial prices and ordered books can differ.",
+      "reading": "If weaker signals always mean farther from that witness, the three funded stations cannot lie on one line in a stationary Euclidean reconstruction. An independent range calibration and sharp outgoing bearings are still needed to test a recoil impulse.",
+      "values": [
+        {
+          "label": "Observer 33360926",
+          "value": "6, 9, 9"
+        },
+        {
+          "label": "Observer 33360925",
+          "value": "9, 6, 21"
+        },
+        {
+          "label": "Observer 33360921",
+          "value": "9, 21, 6"
+        }
+      ]
     }
   ]
 }

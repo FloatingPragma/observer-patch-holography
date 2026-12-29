@@ -15,6 +15,8 @@ Thus *any* fixed detector using just 35's compact word and those two pooled pric
 
 On the shared fourteen-grant preparation the final price lists differ at **0, 1, 5, 10, 15, 16, 27, 31 and 36**. For example, after release a payment at door 0 costs observer 0 one grant in the first arm and two in the second. If charge comprises the stable outlet reading and the sum of local stock-and-door contributions, a common start cancels, and only these nine final differences can contribute. An independent electrical bound on their total absolute contribution below half a common unit would exclude the unit-versus-half assignment here. This reduction allows different calibrations at different workers. A meter sensitive to other retained records needs its own bound. [Finite implication](Balance.lean)
 
+Four of the nine local electric contrasts suffice if charge is additive in stock and ready doors with stable outlet gains. Two independent four-worker formulas predict the same source difference. Separately, the fourth probe that 35 funds after the deposit has left brings back a date that identifies the prior source. A compensating grant can hide its order from 35 until a second observer reports. [Four-worker comparison](local_calibration/README.md) · [Paid return and local clock records](return_dates/README.md)
+
 ## Six grants amplify the difference between two charge assignments
 
 Give six consecutive grants at 0 from the original opening, clearing between them. The first three exit through **34, 32, 36**. The next three exit through **35, 33, 37**. On the same continuing bank we independently purchased all 38 three-door price lists before, between and after those two groups. Here is the sum of the costs of paying a specified local door once at every worker.

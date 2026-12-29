@@ -1,0 +1,3 @@
+# Can outlet 35 recover which source paid?
+
+Repeat the common fourteen-grant preparation. Check the original payment at 35 before testing any late signal. Compare the receiver's own directions and the dates on its returning probes. On separate arms, allow one further grant at any working station before 35 starts. Count source assignments consistent with the actual local report. Include both orders of the same two grants. Audit whether a late reader at 35 sees every distinction still available to a second observer. Use a common funded question at 3, an actual receipt at 12 and a separate closing receipt at 35. Preserve the declared funding policy and distinguish identifying a source from assigning it an electrical charge.

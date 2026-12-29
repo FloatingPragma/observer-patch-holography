@@ -198,6 +198,58 @@
           "value": "9"
         }
       ]
+    },
+    {
+      "label": "Test every common calibration of local task prices",
+      "evidence": "event_balance/local_calibration/README.md",
+      "substrate": "On the matched source releases at outlet 35, count which of the three doors each worker can pay first. On the original opening, give source 0 six more grants, clearing after each.",
+      "observer": "All 38 workers buy each of their three tasks on separate copies. Outlets 32 to 37 mark which of them pays collector 40.",
+      "clock": "Workers count their own funded issues. On the six-grant bank, compare their paid prices before release, after the third clearance and after the sixth.",
+      "reading": "Both sources give the same final price distribution at the common catcher. Two changes on the six-grant bank then force every transferable local price calibration to give one constant if it is to conserve charge. Worker-specific electric responses could differ. Four separately calibrated workers would suffice to test the half-unit assignment on this source pair.",
+      "values": [
+        {
+          "label": "First three grants, change in door populations",
+          "value": "-9 / 16 / -7"
+        },
+        {
+          "label": "Next three grants, change in door populations",
+          "value": "3 / -10 / 7"
+        },
+        {
+          "label": "Common local functions consistent with conservation",
+          "value": "constant"
+        },
+        {
+          "label": "Four-worker sets determining the source difference",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "label": "Ask for the date on a returning probe",
+      "evidence": "event_balance/return_dates/README.md",
+      "substrate": "Clear the same fourteen grants, then admit the source at 0 or 1. After the mobile grant has exited, observer 35 funds its own probes.",
+      "observer": "Observer 35 and the date written by observer 0",
+      "clock": "35 reads the carried dates in its public watch journal on its 63rd and 64th receipts. Both initial captures had raised its clock from 60 to 62.",
+      "reading": "The fourth probe distinguishes the two histories by the returning dates. The first difference using only directions comes on the tenth probe. An intervening grant can hide the order until observer 12 sends an explicit report.",
+      "values": [
+        {
+          "label": "Dates after source 0",
+          "value": "116 / 117"
+        },
+        {
+          "label": "Dates after source 1",
+          "value": "115 / 115"
+        },
+        {
+          "label": "Source and background assignments",
+          "value": "78"
+        },
+        {
+          "label": "Assignments unresolved after 30 direction probes",
+          "value": "2"
+        }
+      ]
     }
   ]
 }
