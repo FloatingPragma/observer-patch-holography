@@ -1,0 +1,25 @@
+# D reports which neighbour acted first
+
+**P receives D’s dated order report after the negative deposit forms.** On the optical flight, P = 32674317 receives the same compact word `fd` in either order. Its accompanying page gives D’s second receipt in field 3 when N acts first and in field 5 when X acts first. D’s page survives delivery on both optical circulations and both physical collars. The experiment establishes a readable order record on the deposit. A test of its colour charge needs an independently calibrated relative phase. [Plan](ORDER_PLAN.md) · [Native acquisition](order_probe.py) · [80 runs](order_probe.json.gz) · [Independent ticket and page reconstruction](order_probe_read.py)
+
+### What was preserved during the inquiry? (2a, 2b)
+
+Stop the ordinary release from 1940 just after B pays D. T has gained +1 and D −1 on the [joined signed-current calibration](JOINED.md). D holds two, can spend once, and faces N. Prime the two donors and relays on matched copies. N = 32676893 and X = 32676889 each take one turn paying all three neighbours. D answers each donor with a three-door turn of its own. D receives two grants per answer, and each donor contributes a third unit by paying D. An identical W guard operates between the first donor’s turn and D’s answer.
+
+After **each complete command** D has recovered its initial holding, next door and signed reading. Within each command the two direct grants and one receipt reduce its signed reading by three. D's payment to X restores it. T retains its positive change. The final reporting turn by N also pays D once, reducing D’s local reading by one in both orders. The independent reader checks each of these changes separately from the comparison to the dark opening.
+
+This gives a bound on an inquiry that requires the exact D reading to persist **at every local event**. A direct admission or incoming payment changes it by −1. Paying B or N changes it by zero; paying X changes it by +3. Starting with the unassisted two-unit holding, D can make just the one zero-change payment to N before the next issue would require funding. A longer inquiry that touches D must either allow intermediate changes or use a different physical interaction. This bound concerns the specified stock-and-door reading.
+
+### Where was the order recorded?
+
+Bits 2 and 4 distinguish the donors. On the marked optical trial bit 1 arrives on D’s first receipt from the science source. D’s next receipt writes the field for the first donor. The W guard and a final N-to-Z-to-P delivery expose the original author and date. Removing the guard on N-first delivery leaves P with *N’s* second receipt in field 3; its date agrees numerically with D’s. A B launch reproduces the optical result. Giving D the local mark on a blank also records the order, at D’s first receipt. With no source mark, neither requested field carries D’s order to P. The plain receiver word is `05` in both orders. D itself can still distinguish the two incoming neighbours in its local book.
+
+These are two separately run orders. In an effective interferometer, if a surviving record distinguished the orders perfectly, tracing over that record would remove their interference: the two record vectors have zero overlap. Suppressing the page at P alone leaves D’s own payer record. These observations locate the order memory and provide controls for any proposed coherent version of the inquiry.
+
+### A colour comparison that does not require knowing the electron’s charge
+
+Use a clock matrix with entries $1,\omega,\omega^2$, where $\omega$ is a primitive cube root of unity, and a cyclic shift of three colours. Calibrate both commands independently by their actions on traceless colour probes, on the same physical frame. In SU(3) each lift of an adjoint command differs only by a central scalar, which cancels when comparing the two command orders. The orders therefore differ by exactly one centre turn on a fundamental. Apply them coherently to **D alone** and recombine. An independent check must establish that the physical D probes transform under these commands, with T excluded.
+
+For a sharp colour-centre sector, swapped order and a two-quadrature fringe can distinguish the three possible phases at nonzero common visibility. For a mixture, add a matched identity-arm experiment. With balanced arms and unit visibility, the dark probability is zero for a centre-neutral product and 3/4 for a pure nonzero-triality product. A centre-neutral outcome includes the colour octet; an elementary colour singlet requires the appropriate representation coverage. The [exact phase calculation](centre_order_math.py) includes unequal sector populations, a counterexample with a common unknown phase and error bounds. The [installed colour actuators](../../../../../openwave/baryon_binding/singlet/representation/README.md) specify the proposed calibration. The paid N/X gates give order and timing readings and have yet to supply that physical action.
+
+Run `python3 -IBS centre_order_math.py` and `python3 -IBS order_probe_read.py`. With the native dependencies, `python3 -IB order_probe.py` repeats both collars.

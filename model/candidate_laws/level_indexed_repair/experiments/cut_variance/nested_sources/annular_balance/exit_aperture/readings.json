@@ -1,0 +1,3394 @@
+{
+  "activeTurns": {
+    "3": {
+      "catchers": 15,
+      "doors": 18,
+      "inner": 10
+    },
+    "4": {
+      "catchers": 20,
+      "doors": 27,
+      "inner": 15
+    },
+    "5": {
+      "catchers": 25,
+      "doors": 33,
+      "inner": 20
+    }
+  },
+  "alphabet20": [
+    0,
+    3,
+    5,
+    7,
+    8,
+    9,
+    10,
+    12,
+    14,
+    16,
+    18,
+    19,
+    21,
+    23,
+    25,
+    27,
+    29,
+    31,
+    33,
+    35
+  ],
+  "ensembles": {
+    "1500/0": {
+      "3": {
+        "catchers20": {
+          "differingInputs": 1,
+          "distinct": [
+            8,
+            8
+          ],
+          "logDerivative": {
+            "13/80": "-1/20",
+            "3": "-1/20",
+            "31/80": "1/20"
+          },
+          "mutualInformationSlope": -0.011478722082225015,
+          "robustCode": [
+            9,
+            8,
+            23,
+            10,
+            27,
+            0,
+            14,
+            35
+          ],
+          "robustMessages": 8
+        },
+        "offDonorPorts": {
+          "differingInputs": 0,
+          "distinct": [
+            7,
+            7
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            8,
+            23,
+            10,
+            27,
+            5,
+            14,
+            35
+          ],
+          "robustMessages": 7
+        },
+        "ports20": {
+          "differingInputs": 1,
+          "distinct": [
+            8,
+            8
+          ],
+          "logDerivative": {
+            "13/80": "-1/20",
+            "3": "-1/20",
+            "31/80": "1/20"
+          },
+          "mutualInformationSlope": -0.011478722082225015,
+          "robustCode": [
+            9,
+            8,
+            23,
+            10,
+            27,
+            0,
+            14,
+            35
+          ],
+          "robustMessages": 8
+        }
+      },
+      "4": {
+        "catchers20": {
+          "differingInputs": 1,
+          "distinct": [
+            5,
+            5
+          ],
+          "logDerivative": {
+            "13/80": "-1/20",
+            "3": "-1/20",
+            "7/16": "1/20"
+          },
+          "mutualInformationSlope": -0.005410679232011641,
+          "robustCode": [
+            9,
+            8,
+            10,
+            0,
+            14
+          ],
+          "robustMessages": 5
+        },
+        "offDonorPorts": {
+          "differingInputs": 0,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            8,
+            10,
+            5,
+            14
+          ],
+          "robustMessages": 4
+        },
+        "ports20": {
+          "differingInputs": 1,
+          "distinct": [
+            5,
+            5
+          ],
+          "logDerivative": {
+            "13/80": "-1/20",
+            "3": "-1/20",
+            "7/16": "1/20"
+          },
+          "mutualInformationSlope": -0.005410679232011641,
+          "robustCode": [
+            9,
+            8,
+            10,
+            0,
+            14
+          ],
+          "robustMessages": 5
+        }
+      },
+      "5": {
+        "catchers20": {
+          "differingInputs": 1,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {
+            "17/80": "-1/20",
+            "3": "-1/20",
+            "7/16": "1/20"
+          },
+          "mutualInformationSlope": -0.018823878561745618,
+          "robustCode": [
+            8,
+            10,
+            14,
+            0
+          ],
+          "robustMessages": 4
+        },
+        "offDonorPorts": {
+          "differingInputs": 0,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            8,
+            10,
+            14,
+            5
+          ],
+          "robustMessages": 4
+        },
+        "ports20": {
+          "differingInputs": 1,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {
+            "17/80": "-1/20",
+            "3": "-1/20",
+            "7/16": "1/20"
+          },
+          "mutualInformationSlope": -0.018823878561745618,
+          "robustCode": [
+            8,
+            10,
+            14,
+            0
+          ],
+          "robustMessages": 4
+        }
+      }
+    },
+    "1500/1": {
+      "3": {
+        "catchers20": {
+          "differingInputs": 4,
+          "distinct": [
+            6,
+            6
+          ],
+          "logDerivative": {
+            "3": "-1/5",
+            "3/40": "-1/5",
+            "7/10": "1/5"
+          },
+          "mutualInformationSlope": 0.22699598656779693,
+          "robustCode": [
+            19,
+            23,
+            27,
+            31,
+            0,
+            35
+          ],
+          "robustMessages": 6
+        },
+        "offDonorPorts": {
+          "differingInputs": 4,
+          "distinct": [
+            6,
+            6
+          ],
+          "logDerivative": {
+            "11/17": "4/17",
+            "3": "-4/17",
+            "3/34": "-4/17"
+          },
+          "mutualInformationSlope": 0.21031008847578733,
+          "robustCode": [
+            19,
+            23,
+            27,
+            5,
+            31,
+            35
+          ],
+          "robustMessages": 6
+        },
+        "ports20": {
+          "differingInputs": 4,
+          "distinct": [
+            6,
+            6
+          ],
+          "logDerivative": {
+            "3": "-1/5",
+            "3/40": "-1/5",
+            "7/10": "1/5"
+          },
+          "mutualInformationSlope": 0.22699598656779693,
+          "robustCode": [
+            19,
+            23,
+            27,
+            0,
+            31,
+            35
+          ],
+          "robustMessages": 6
+        }
+      },
+      "4": {
+        "catchers20": {
+          "differingInputs": 1,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {
+            "27/80": "1/20",
+            "29/80": "-1/20",
+            "3": "-1/20"
+          },
+          "mutualInformationSlope": -0.058503562632512746,
+          "robustCode": [
+            8,
+            14,
+            0,
+            9
+          ],
+          "robustMessages": 4
+        },
+        "offDonorPorts": {
+          "differingInputs": 0,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            8,
+            14,
+            5,
+            18
+          ],
+          "robustMessages": 4
+        },
+        "ports20": {
+          "differingInputs": 1,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {
+            "27/80": "1/20",
+            "29/80": "-1/20",
+            "3": "-1/20"
+          },
+          "mutualInformationSlope": -0.058503562632512746,
+          "robustCode": [
+            8,
+            14,
+            0,
+            9
+          ],
+          "robustMessages": 4
+        }
+      },
+      "5": {
+        "catchers20": {
+          "differingInputs": 0,
+          "distinct": [
+            1,
+            1
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            0
+          ],
+          "robustMessages": 1
+        },
+        "offDonorPorts": {
+          "differingInputs": 0,
+          "distinct": [
+            1,
+            1
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            5
+          ],
+          "robustMessages": 1
+        },
+        "ports20": {
+          "differingInputs": 0,
+          "distinct": [
+            1,
+            1
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            0
+          ],
+          "robustMessages": 1
+        }
+      }
+    },
+    "1500/2": {
+      "3": {
+        "catchers20": {
+          "differingInputs": 4,
+          "distinct": [
+            7,
+            7
+          ],
+          "logDerivative": {
+            "3": "-1/5",
+            "3/40": "-1/5",
+            "3/5": "1/5"
+          },
+          "mutualInformationSlope": 0.19616585060234526,
+          "robustCode": [
+            9,
+            19,
+            23,
+            27,
+            31,
+            0,
+            35
+          ],
+          "robustMessages": 7
+        },
+        "offDonorPorts": {
+          "differingInputs": 4,
+          "distinct": [
+            7,
+            7
+          ],
+          "logDerivative": {
+            "10/17": "4/17",
+            "3": "-4/17",
+            "3/34": "-4/17"
+          },
+          "mutualInformationSlope": 0.1878841638159462,
+          "robustCode": [
+            18,
+            19,
+            23,
+            27,
+            5,
+            31,
+            35
+          ],
+          "robustMessages": 7
+        },
+        "ports20": {
+          "differingInputs": 4,
+          "distinct": [
+            7,
+            7
+          ],
+          "logDerivative": {
+            "3": "-1/5",
+            "3/40": "-1/5",
+            "3/5": "1/5"
+          },
+          "mutualInformationSlope": 0.19616585060234526,
+          "robustCode": [
+            9,
+            19,
+            23,
+            27,
+            0,
+            31,
+            35
+          ],
+          "robustMessages": 7
+        }
+      },
+      "4": {
+        "catchers20": {
+          "differingInputs": 1,
+          "distinct": [
+            5,
+            5
+          ],
+          "logDerivative": {
+            "27/80": "1/20",
+            "29/80": "-1/20",
+            "3": "-1/20"
+          },
+          "mutualInformationSlope": -0.058503562632512746,
+          "robustCode": [
+            8,
+            9,
+            14,
+            0,
+            18
+          ],
+          "robustMessages": 5
+        },
+        "offDonorPorts": {
+          "differingInputs": 0,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            8,
+            14,
+            5,
+            18
+          ],
+          "robustMessages": 4
+        },
+        "ports20": {
+          "differingInputs": 1,
+          "distinct": [
+            5,
+            5
+          ],
+          "logDerivative": {
+            "27/80": "1/20",
+            "29/80": "-1/20",
+            "3": "-1/20"
+          },
+          "mutualInformationSlope": -0.058503562632512746,
+          "robustCode": [
+            8,
+            9,
+            14,
+            0,
+            18
+          ],
+          "robustMessages": 5
+        }
+      },
+      "5": {
+        "catchers20": {
+          "differingInputs": 0,
+          "distinct": [
+            2,
+            2
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            0,
+            9
+          ],
+          "robustMessages": 2
+        },
+        "offDonorPorts": {
+          "differingInputs": 0,
+          "distinct": [
+            2,
+            2
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            5,
+            18
+          ],
+          "robustMessages": 2
+        },
+        "ports20": {
+          "differingInputs": 0,
+          "distinct": [
+            2,
+            2
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            0,
+            9
+          ],
+          "robustMessages": 2
+        }
+      }
+    },
+    "1500/3": {
+      "3": {
+        "catchers20": {
+          "differingInputs": 1,
+          "distinct": [
+            6,
+            6
+          ],
+          "logDerivative": {
+            "13/80": "-1/20",
+            "3": "-1/20",
+            "7/16": "1/20"
+          },
+          "mutualInformationSlope": -0.005410679232011641,
+          "robustCode": [
+            8,
+            10,
+            27,
+            14,
+            0,
+            35
+          ],
+          "robustMessages": 6
+        },
+        "offDonorPorts": {
+          "differingInputs": 0,
+          "distinct": [
+            6,
+            6
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            8,
+            10,
+            27,
+            5,
+            14,
+            35
+          ],
+          "robustMessages": 6
+        },
+        "ports20": {
+          "differingInputs": 1,
+          "distinct": [
+            6,
+            6
+          ],
+          "logDerivative": {
+            "13/80": "-1/20",
+            "3": "-1/20",
+            "7/16": "1/20"
+          },
+          "mutualInformationSlope": -0.005410679232011641,
+          "robustCode": [
+            8,
+            10,
+            27,
+            0,
+            14,
+            35
+          ],
+          "robustMessages": 6
+        }
+      },
+      "4": {
+        "catchers20": {
+          "differingInputs": 1,
+          "distinct": [
+            3,
+            3
+          ],
+          "logDerivative": {
+            "29/80": "-1/20",
+            "3": "-1/20",
+            "39/80": "1/20"
+          },
+          "mutualInformationSlope": -0.04011732362624688,
+          "robustCode": [
+            8,
+            14,
+            0
+          ],
+          "robustMessages": 3
+        },
+        "offDonorPorts": {
+          "differingInputs": 0,
+          "distinct": [
+            3,
+            3
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            8,
+            14,
+            5
+          ],
+          "robustMessages": 3
+        },
+        "ports20": {
+          "differingInputs": 1,
+          "distinct": [
+            3,
+            3
+          ],
+          "logDerivative": {
+            "29/80": "-1/20",
+            "3": "-1/20",
+            "39/80": "1/20"
+          },
+          "mutualInformationSlope": -0.04011732362624688,
+          "robustCode": [
+            8,
+            14,
+            0
+          ],
+          "robustMessages": 3
+        }
+      },
+      "5": {
+        "catchers20": {
+          "differingInputs": 0,
+          "distinct": [
+            1,
+            1
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            0
+          ],
+          "robustMessages": 1
+        },
+        "offDonorPorts": {
+          "differingInputs": 0,
+          "distinct": [
+            1,
+            1
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            5
+          ],
+          "robustMessages": 1
+        },
+        "ports20": {
+          "differingInputs": 0,
+          "distinct": [
+            1,
+            1
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            0
+          ],
+          "robustMessages": 1
+        }
+      }
+    },
+    "1500/4": {
+      "3": {
+        "catchers20": {
+          "differingInputs": 4,
+          "distinct": [
+            7,
+            7
+          ],
+          "logDerivative": {
+            "3": "-1/5",
+            "3/40": "-1/5",
+            "3/5": "1/5"
+          },
+          "mutualInformationSlope": 0.19616585060234526,
+          "robustCode": [
+            9,
+            19,
+            23,
+            27,
+            31,
+            0,
+            35
+          ],
+          "robustMessages": 7
+        },
+        "offDonorPorts": {
+          "differingInputs": 4,
+          "distinct": [
+            7,
+            7
+          ],
+          "logDerivative": {
+            "10/17": "4/17",
+            "3": "-4/17",
+            "3/34": "-4/17"
+          },
+          "mutualInformationSlope": 0.1878841638159462,
+          "robustCode": [
+            18,
+            19,
+            23,
+            27,
+            5,
+            31,
+            35
+          ],
+          "robustMessages": 7
+        },
+        "ports20": {
+          "differingInputs": 4,
+          "distinct": [
+            7,
+            7
+          ],
+          "logDerivative": {
+            "3": "-1/5",
+            "3/40": "-1/5",
+            "3/5": "1/5"
+          },
+          "mutualInformationSlope": 0.19616585060234526,
+          "robustCode": [
+            9,
+            19,
+            23,
+            27,
+            0,
+            31,
+            35
+          ],
+          "robustMessages": 7
+        }
+      },
+      "4": {
+        "catchers20": {
+          "differingInputs": 0,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            0,
+            27,
+            16,
+            35
+          ],
+          "robustMessages": 4
+        },
+        "offDonorPorts": {
+          "differingInputs": 5,
+          "distinct": [
+            5,
+            5
+          ],
+          "logDerivative": {
+            "3": "-5/17",
+            "35/68": "5/17",
+            "9/68": "-5/17"
+          },
+          "mutualInformationSlope": 0.07632682220149542,
+          "robustCode": [
+            5,
+            19,
+            27,
+            16,
+            35
+          ],
+          "robustMessages": 5
+        },
+        "ports20": {
+          "differingInputs": 5,
+          "distinct": [
+            5,
+            5
+          ],
+          "logDerivative": {
+            "3": "-1/4",
+            "47/80": "1/4",
+            "9/80": "-1/4"
+          },
+          "mutualInformationSlope": 0.13857768392643233,
+          "robustCode": [
+            0,
+            19,
+            27,
+            16,
+            35
+          ],
+          "robustMessages": 5
+        }
+      },
+      "5": {
+        "catchers20": {
+          "differingInputs": 0,
+          "distinct": [
+            2,
+            2
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            0,
+            18
+          ],
+          "robustMessages": 2
+        },
+        "offDonorPorts": {
+          "differingInputs": 0,
+          "distinct": [
+            2,
+            2
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            5,
+            18
+          ],
+          "robustMessages": 2
+        },
+        "ports20": {
+          "differingInputs": 0,
+          "distinct": [
+            2,
+            2
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            0,
+            18
+          ],
+          "robustMessages": 2
+        }
+      }
+    },
+    "1500/5": {
+      "3": {
+        "catchers20": {
+          "differingInputs": 3,
+          "distinct": [
+            8,
+            8
+          ],
+          "logDerivative": {
+            "13/80": "-1/20",
+            "3": "-3/20",
+            "3/40": "-1/10",
+            "37/80": "3/20"
+          },
+          "mutualInformationSlope": 0.06942242880053494,
+          "robustCode": [
+            19,
+            9,
+            23,
+            10,
+            27,
+            14,
+            0,
+            33
+          ],
+          "robustMessages": 8
+        },
+        "offDonorPorts": {
+          "differingInputs": 2,
+          "distinct": [
+            7,
+            7
+          ],
+          "logDerivative": {
+            "15/34": "2/17",
+            "3": "-2/17",
+            "3/34": "-2/17"
+          },
+          "mutualInformationSlope": 0.060097132207763554,
+          "robustCode": [
+            19,
+            23,
+            10,
+            27,
+            14,
+            33,
+            5
+          ],
+          "robustMessages": 7
+        },
+        "ports20": {
+          "differingInputs": 3,
+          "distinct": [
+            8,
+            8
+          ],
+          "logDerivative": {
+            "13/80": "-1/20",
+            "3": "-3/20",
+            "3/40": "-1/10",
+            "37/80": "3/20"
+          },
+          "mutualInformationSlope": 0.06942242880053494,
+          "robustCode": [
+            9,
+            19,
+            23,
+            10,
+            27,
+            14,
+            33,
+            0
+          ],
+          "robustMessages": 8
+        }
+      },
+      "4": {
+        "catchers20": {
+          "differingInputs": 3,
+          "distinct": [
+            6,
+            6
+          ],
+          "logDerivative": {
+            "17/80": "-1/20",
+            "3": "-3/20",
+            "3/40": "-1/10",
+            "41/80": "3/20"
+          },
+          "mutualInformationSlope": 0.07140735257981344,
+          "robustCode": [
+            19,
+            9,
+            10,
+            27,
+            0,
+            14
+          ],
+          "robustMessages": 6
+        },
+        "offDonorPorts": {
+          "differingInputs": 2,
+          "distinct": [
+            5,
+            5
+          ],
+          "logDerivative": {
+            "1/2": "2/17",
+            "3": "-2/17",
+            "3/34": "-2/17"
+          },
+          "mutualInformationSlope": 0.07482220784941133,
+          "robustCode": [
+            19,
+            10,
+            27,
+            14,
+            5
+          ],
+          "robustMessages": 5
+        },
+        "ports20": {
+          "differingInputs": 3,
+          "distinct": [
+            6,
+            6
+          ],
+          "logDerivative": {
+            "17/80": "-1/20",
+            "3": "-3/20",
+            "3/40": "-1/10",
+            "41/80": "3/20"
+          },
+          "mutualInformationSlope": 0.07140735257981344,
+          "robustCode": [
+            19,
+            9,
+            10,
+            27,
+            14,
+            0
+          ],
+          "robustMessages": 6
+        }
+      },
+      "5": {
+        "catchers20": {
+          "differingInputs": 3,
+          "distinct": [
+            6,
+            6
+          ],
+          "logDerivative": {
+            "17/80": "-1/20",
+            "3": "-3/20",
+            "3/40": "-1/10",
+            "41/80": "3/20"
+          },
+          "mutualInformationSlope": 0.07140735257981344,
+          "robustCode": [
+            19,
+            9,
+            10,
+            27,
+            14,
+            0
+          ],
+          "robustMessages": 6
+        },
+        "offDonorPorts": {
+          "differingInputs": 2,
+          "distinct": [
+            5,
+            5
+          ],
+          "logDerivative": {
+            "1/2": "2/17",
+            "3": "-2/17",
+            "3/34": "-2/17"
+          },
+          "mutualInformationSlope": 0.07482220784941133,
+          "robustCode": [
+            19,
+            10,
+            27,
+            5,
+            14
+          ],
+          "robustMessages": 5
+        },
+        "ports20": {
+          "differingInputs": 3,
+          "distinct": [
+            6,
+            6
+          ],
+          "logDerivative": {
+            "17/80": "-1/20",
+            "3": "-3/20",
+            "3/40": "-1/10",
+            "41/80": "3/20"
+          },
+          "mutualInformationSlope": 0.07140735257981344,
+          "robustCode": [
+            19,
+            9,
+            10,
+            27,
+            0,
+            14
+          ],
+          "robustMessages": 6
+        }
+      }
+    },
+    "1500/6": {
+      "3": {
+        "catchers20": {
+          "differingInputs": 4,
+          "distinct": [
+            7,
+            7
+          ],
+          "logDerivative": {
+            "13/20": "1/5",
+            "3": "-1/5",
+            "3/40": "-1/5"
+          },
+          "mutualInformationSlope": 0.21217439213705258,
+          "robustCode": [
+            19,
+            9,
+            23,
+            27,
+            31,
+            0,
+            35
+          ],
+          "robustMessages": 7
+        },
+        "offDonorPorts": {
+          "differingInputs": 4,
+          "distinct": [
+            6,
+            6
+          ],
+          "logDerivative": {
+            "11/17": "4/17",
+            "3": "-4/17",
+            "3/34": "-4/17"
+          },
+          "mutualInformationSlope": 0.21031008847578733,
+          "robustCode": [
+            19,
+            23,
+            27,
+            5,
+            31,
+            35
+          ],
+          "robustMessages": 6
+        },
+        "ports20": {
+          "differingInputs": 4,
+          "distinct": [
+            7,
+            7
+          ],
+          "logDerivative": {
+            "13/20": "1/5",
+            "3": "-1/5",
+            "3/40": "-1/5"
+          },
+          "mutualInformationSlope": 0.21217439213705258,
+          "robustCode": [
+            9,
+            19,
+            23,
+            27,
+            0,
+            31,
+            35
+          ],
+          "robustMessages": 7
+        }
+      },
+      "4": {
+        "catchers20": {
+          "differingInputs": 1,
+          "distinct": [
+            5,
+            5
+          ],
+          "logDerivative": {
+            "27/80": "1/20",
+            "29/80": "-1/20",
+            "3": "-1/20"
+          },
+          "mutualInformationSlope": -0.058503562632512746,
+          "robustCode": [
+            8,
+            9,
+            14,
+            0,
+            18
+          ],
+          "robustMessages": 5
+        },
+        "offDonorPorts": {
+          "differingInputs": 0,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            8,
+            14,
+            5,
+            18
+          ],
+          "robustMessages": 4
+        },
+        "ports20": {
+          "differingInputs": 1,
+          "distinct": [
+            5,
+            5
+          ],
+          "logDerivative": {
+            "27/80": "1/20",
+            "29/80": "-1/20",
+            "3": "-1/20"
+          },
+          "mutualInformationSlope": -0.058503562632512746,
+          "robustCode": [
+            8,
+            9,
+            14,
+            0,
+            18
+          ],
+          "robustMessages": 5
+        }
+      },
+      "5": {
+        "catchers20": {
+          "differingInputs": 0,
+          "distinct": [
+            2,
+            2
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            0,
+            9
+          ],
+          "robustMessages": 2
+        },
+        "offDonorPorts": {
+          "differingInputs": 0,
+          "distinct": [
+            2,
+            2
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            5,
+            18
+          ],
+          "robustMessages": 2
+        },
+        "ports20": {
+          "differingInputs": 0,
+          "distinct": [
+            2,
+            2
+          ],
+          "logDerivative": {},
+          "mutualInformationSlope": 0,
+          "robustCode": [
+            0,
+            9
+          ],
+          "robustMessages": 2
+        }
+      }
+    },
+    "1500/7": {
+      "3": {
+        "catchers20": {
+          "differingInputs": 3,
+          "distinct": [
+            8,
+            8
+          ],
+          "logDerivative": {
+            "13/80": "-1/20",
+            "3": "-3/20",
+            "3/40": "-1/10",
+            "37/80": "3/20"
+          },
+          "mutualInformationSlope": 0.06942242880053494,
+          "robustCode": [
+            19,
+            9,
+            23,
+            10,
+            27,
+            14,
+            0,
+            33
+          ],
+          "robustMessages": 8
+        },
+        "offDonorPorts": {
+          "differingInputs": 2,
+          "distinct": [
+            7,
+            7
+          ],
+          "logDerivative": {
+            "15/34": "2/17",
+            "3": "-2/17",
+            "3/34": "-2/17"
+          },
+          "mutualInformationSlope": 0.060097132207763554,
+          "robustCode": [
+            19,
+            23,
+            10,
+            27,
+            14,
+            33,
+            5
+          ],
+          "robustMessages": 7
+        },
+        "ports20": {
+          "differingInputs": 3,
+          "distinct": [
+            8,
+            8
+          ],
+          "logDerivative": {
+            "13/80": "-1/20",
+            "3": "-3/20",
+            "3/40": "-1/10",
+            "37/80": "3/20"
+          },
+          "mutualInformationSlope": 0.06942242880053494,
+          "robustCode": [
+            9,
+            19,
+            23,
+            10,
+            27,
+            14,
+            33,
+            0
+          ],
+          "robustMessages": 8
+        }
+      },
+      "4": {
+        "catchers20": {
+          "differingInputs": 3,
+          "distinct": [
+            6,
+            6
+          ],
+          "logDerivative": {
+            "17/80": "-1/20",
+            "3": "-3/20",
+            "3/40": "-1/10",
+            "41/80": "3/20"
+          },
+          "mutualInformationSlope": 0.07140735257981344,
+          "robustCode": [
+            19,
+            9,
+            10,
+            27,
+            0,
+            14
+          ],
+          "robustMessages": 6
+        },
+        "offDonorPorts": {
+          "differingInputs": 2,
+          "distinct": [
+            5,
+            5
+          ],
+          "logDerivative": {
+            "1/2": "2/17",
+            "3": "-2/17",
+            "3/34": "-2/17"
+          },
+          "mutualInformationSlope": 0.07482220784941133,
+          "robustCode": [
+            19,
+            10,
+            27,
+            14,
+            5
+          ],
+          "robustMessages": 5
+        },
+        "ports20": {
+          "differingInputs": 3,
+          "distinct": [
+            6,
+            6
+          ],
+          "logDerivative": {
+            "17/80": "-1/20",
+            "3": "-3/20",
+            "3/40": "-1/10",
+            "41/80": "3/20"
+          },
+          "mutualInformationSlope": 0.07140735257981344,
+          "robustCode": [
+            19,
+            9,
+            10,
+            27,
+            14,
+            0
+          ],
+          "robustMessages": 6
+        }
+      },
+      "5": {
+        "catchers20": {
+          "differingInputs": 3,
+          "distinct": [
+            6,
+            6
+          ],
+          "logDerivative": {
+            "17/80": "-1/20",
+            "3": "-3/20",
+            "3/40": "-1/10",
+            "41/80": "3/20"
+          },
+          "mutualInformationSlope": 0.07140735257981344,
+          "robustCode": [
+            19,
+            9,
+            10,
+            27,
+            14,
+            0
+          ],
+          "robustMessages": 6
+        },
+        "offDonorPorts": {
+          "differingInputs": 2,
+          "distinct": [
+            5,
+            5
+          ],
+          "logDerivative": {
+            "1/2": "2/17",
+            "3": "-2/17",
+            "3/34": "-2/17"
+          },
+          "mutualInformationSlope": 0.07482220784941133,
+          "robustCode": [
+            19,
+            10,
+            27,
+            5,
+            14
+          ],
+          "robustMessages": 5
+        },
+        "ports20": {
+          "differingInputs": 3,
+          "distinct": [
+            6,
+            6
+          ],
+          "logDerivative": {
+            "17/80": "-1/20",
+            "3": "-3/20",
+            "3/40": "-1/10",
+            "41/80": "3/20"
+          },
+          "mutualInformationSlope": 0.07140735257981344,
+          "robustCode": [
+            19,
+            9,
+            10,
+            27,
+            0,
+            14
+          ],
+          "robustMessages": 6
+        }
+      }
+    },
+    "1502/0": {
+      "3": {
+        "catchers20": {
+          "differingInputs": 8,
+          "distinct": [
+            6,
+            5
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "1/20": "-1/5",
+            "3": "-2/5",
+            "3/16": "1/4",
+            "3/80": "1/20",
+            "31/80": "-3/20",
+            "9/40": "1/10"
+          },
+          "mutualInformationSlope": -0.2912934234871246,
+          "robustCode": [
+            9,
+            23,
+            27,
+            5,
+            0
+          ],
+          "robustMessages": 5
+        },
+        "offDonorPorts": {
+          "differingInputs": 6,
+          "distinct": [
+            6,
+            6
+          ],
+          "logDerivative": {
+            "1/68": "-1/17",
+            "15/34": "-2/17",
+            "3": "-6/17",
+            "3/68": "-2/17",
+            "7/34": "2/17",
+            "9/68": "3/17"
+          },
+          "mutualInformationSlope": -0.2189120400841185,
+          "robustCode": [
+            18,
+            23,
+            27,
+            5,
+            21,
+            33
+          ],
+          "robustMessages": 6
+        },
+        "ports20": {
+          "differingInputs": 8,
+          "distinct": [
+            6,
+            6
+          ],
+          "logDerivative": {
+            "1/20": "-1/5",
+            "1/80": "-1/20",
+            "3": "-2/5",
+            "3/16": "1/4",
+            "3/80": "1/20",
+            "31/80": "-3/20",
+            "9/40": "1/10"
+          },
+          "mutualInformationSlope": -0.2108215278654196,
+          "robustCode": [
+            9,
+            23,
+            27,
+            5,
+            21,
+            33
+          ],
+          "robustMessages": 6
+        }
+      },
+      "4": {
+        "catchers20": {
+          "differingInputs": 8,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "1/20": "-1/5",
+            "21/80": "3/20",
+            "3": "-2/5",
+            "3/16": "1/4",
+            "7/16": "-3/20"
+          },
+          "mutualInformationSlope": -0.19678697660227323,
+          "robustCode": [
+            9,
+            23,
+            5,
+            0
+          ],
+          "robustMessages": 4
+        },
+        "offDonorPorts": {
+          "differingInputs": 6,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {
+            "1/2": "-2/17",
+            "1/4": "3/17",
+            "3": "-6/17",
+            "3/68": "-3/17",
+            "5/68": "-1/17",
+            "9/68": "3/17"
+          },
+          "mutualInformationSlope": -0.203432693853065,
+          "robustCode": [
+            18,
+            23,
+            5
+          ],
+          "robustMessages": 3
+        },
+        "ports20": {
+          "differingInputs": 8,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "1/20": "-1/5",
+            "21/80": "3/20",
+            "3": "-2/5",
+            "3/16": "1/4",
+            "7/16": "-3/20"
+          },
+          "mutualInformationSlope": -0.19678697660227323,
+          "robustCode": [
+            9,
+            23,
+            5,
+            0
+          ],
+          "robustMessages": 4
+        }
+      },
+      "5": {
+        "catchers20": {
+          "differingInputs": 8,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "1/20": "-1/5",
+            "21/80": "3/20",
+            "3": "-2/5",
+            "3/16": "1/4",
+            "7/16": "-3/20"
+          },
+          "mutualInformationSlope": -0.19678697660227323,
+          "robustCode": [
+            9,
+            23,
+            5,
+            0
+          ],
+          "robustMessages": 4
+        },
+        "offDonorPorts": {
+          "differingInputs": 6,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {
+            "1/2": "-2/17",
+            "1/4": "3/17",
+            "3": "-6/17",
+            "3/68": "-3/17",
+            "5/68": "-1/17",
+            "9/68": "3/17"
+          },
+          "mutualInformationSlope": -0.203432693853065,
+          "robustCode": [
+            18,
+            23,
+            5
+          ],
+          "robustMessages": 3
+        },
+        "ports20": {
+          "differingInputs": 8,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "1/20": "-1/5",
+            "21/80": "3/20",
+            "3": "-2/5",
+            "3/16": "1/4",
+            "7/16": "-3/20"
+          },
+          "mutualInformationSlope": -0.19678697660227323,
+          "robustCode": [
+            9,
+            23,
+            5,
+            0
+          ],
+          "robustMessages": 4
+        }
+      }
+    },
+    "1502/1": {
+      "3": {
+        "catchers20": {
+          "differingInputs": 10,
+          "distinct": [
+            6,
+            5
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "21/80": "7/20",
+            "3": "-1/2",
+            "3/40": "-1/5",
+            "31/80": "-3/20",
+            "7/80": "1/20"
+          },
+          "mutualInformationSlope": -0.340349653818179,
+          "robustCode": [
+            9,
+            23,
+            27,
+            5,
+            0
+          ],
+          "robustMessages": 5
+        },
+        "offDonorPorts": {
+          "differingInputs": 8,
+          "distinct": [
+            7,
+            5
+          ],
+          "logDerivative": {
+            "1/68": "-1/17",
+            "15/34": "-2/17",
+            "15/68": "5/17",
+            "3": "-8/17",
+            "3/68": "3/17",
+            "5/68": "-5/17"
+          },
+          "mutualInformationSlope": -0.40014086843084173,
+          "robustCode": [
+            23,
+            27,
+            5,
+            18,
+            21
+          ],
+          "robustMessages": 5
+        },
+        "ports20": {
+          "differingInputs": 10,
+          "distinct": [
+            7,
+            6
+          ],
+          "logDerivative": {
+            "1/80": "-1/20",
+            "21/80": "7/20",
+            "3": "-1/2",
+            "3/40": "-3/10",
+            "3/80": "1/10",
+            "31/80": "-3/20",
+            "7/80": "1/20"
+          },
+          "mutualInformationSlope": -0.3291924762524687,
+          "robustCode": [
+            9,
+            23,
+            27,
+            5,
+            21,
+            33
+          ],
+          "robustMessages": 6
+        }
+      },
+      "4": {
+        "catchers20": {
+          "differingInputs": 10,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "3": "-1/2",
+            "3/10": "2/5",
+            "3/40": "-3/10",
+            "3/80": "1/20",
+            "7/16": "-3/20",
+            "7/80": "1/20"
+          },
+          "mutualInformationSlope": -0.27716043592223927,
+          "robustCode": [
+            9,
+            23,
+            5,
+            0
+          ],
+          "robustMessages": 4
+        },
+        "offDonorPorts": {
+          "differingInputs": 8,
+          "distinct": [
+            5,
+            3
+          ],
+          "logDerivative": {
+            "1/2": "-2/17",
+            "3": "-8/17",
+            "3/68": "2/17",
+            "5/68": "-6/17",
+            "9/34": "6/17"
+          },
+          "mutualInformationSlope": -0.35051715932168187,
+          "robustCode": [
+            23,
+            5,
+            18
+          ],
+          "robustMessages": 3
+        },
+        "ports20": {
+          "differingInputs": 10,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "3": "-1/2",
+            "3/10": "2/5",
+            "3/40": "-3/10",
+            "3/80": "1/20",
+            "7/16": "-3/20",
+            "7/80": "1/20"
+          },
+          "mutualInformationSlope": -0.27716043592223927,
+          "robustCode": [
+            9,
+            23,
+            5,
+            0
+          ],
+          "robustMessages": 4
+        }
+      },
+      "5": {
+        "catchers20": {
+          "differingInputs": 10,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "3": "-1/2",
+            "3/10": "2/5",
+            "3/40": "-3/10",
+            "3/80": "1/20",
+            "7/16": "-3/20",
+            "7/80": "1/20"
+          },
+          "mutualInformationSlope": -0.27716043592223927,
+          "robustCode": [
+            9,
+            23,
+            5,
+            0
+          ],
+          "robustMessages": 4
+        },
+        "offDonorPorts": {
+          "differingInputs": 8,
+          "distinct": [
+            5,
+            3
+          ],
+          "logDerivative": {
+            "1/2": "-2/17",
+            "3": "-8/17",
+            "3/68": "2/17",
+            "5/68": "-6/17",
+            "9/34": "6/17"
+          },
+          "mutualInformationSlope": -0.35051715932168187,
+          "robustCode": [
+            23,
+            5,
+            18
+          ],
+          "robustMessages": 3
+        },
+        "ports20": {
+          "differingInputs": 10,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "3": "-1/2",
+            "3/10": "2/5",
+            "3/40": "-3/10",
+            "3/80": "1/20",
+            "7/16": "-3/20",
+            "7/80": "1/20"
+          },
+          "mutualInformationSlope": -0.27716043592223927,
+          "robustCode": [
+            9,
+            23,
+            5,
+            0
+          ],
+          "robustMessages": 4
+        }
+      }
+    },
+    "1502/2": {
+      "3": {
+        "catchers20": {
+          "differingInputs": 8,
+          "distinct": [
+            6,
+            5
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "1/20": "-1/5",
+            "3": "-2/5",
+            "3/16": "1/4",
+            "3/80": "1/20",
+            "31/80": "-3/20",
+            "9/40": "1/10"
+          },
+          "mutualInformationSlope": -0.2912934234871246,
+          "robustCode": [
+            9,
+            23,
+            27,
+            5,
+            0
+          ],
+          "robustMessages": 5
+        },
+        "offDonorPorts": {
+          "differingInputs": 6,
+          "distinct": [
+            6,
+            6
+          ],
+          "logDerivative": {
+            "1/68": "-1/17",
+            "15/34": "-2/17",
+            "3": "-6/17",
+            "3/68": "-2/17",
+            "7/34": "2/17",
+            "9/68": "3/17"
+          },
+          "mutualInformationSlope": -0.2189120400841185,
+          "robustCode": [
+            18,
+            23,
+            27,
+            5,
+            21,
+            33
+          ],
+          "robustMessages": 6
+        },
+        "ports20": {
+          "differingInputs": 8,
+          "distinct": [
+            6,
+            6
+          ],
+          "logDerivative": {
+            "1/20": "-1/5",
+            "1/80": "-1/20",
+            "3": "-2/5",
+            "3/16": "1/4",
+            "3/80": "1/20",
+            "31/80": "-3/20",
+            "9/40": "1/10"
+          },
+          "mutualInformationSlope": -0.2108215278654196,
+          "robustCode": [
+            9,
+            23,
+            27,
+            5,
+            21,
+            33
+          ],
+          "robustMessages": 6
+        }
+      },
+      "4": {
+        "catchers20": {
+          "differingInputs": 8,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "1/20": "-1/5",
+            "21/80": "3/20",
+            "3": "-2/5",
+            "3/16": "1/4",
+            "7/16": "-3/20"
+          },
+          "mutualInformationSlope": -0.19678697660227323,
+          "robustCode": [
+            9,
+            23,
+            5,
+            0
+          ],
+          "robustMessages": 4
+        },
+        "offDonorPorts": {
+          "differingInputs": 6,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {
+            "1/2": "-2/17",
+            "1/4": "3/17",
+            "3": "-6/17",
+            "3/68": "-3/17",
+            "5/68": "-1/17",
+            "9/68": "3/17"
+          },
+          "mutualInformationSlope": -0.203432693853065,
+          "robustCode": [
+            18,
+            23,
+            5
+          ],
+          "robustMessages": 3
+        },
+        "ports20": {
+          "differingInputs": 8,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "1/20": "-1/5",
+            "21/80": "3/20",
+            "3": "-2/5",
+            "3/16": "1/4",
+            "7/16": "-3/20"
+          },
+          "mutualInformationSlope": -0.19678697660227323,
+          "robustCode": [
+            9,
+            23,
+            5,
+            0
+          ],
+          "robustMessages": 4
+        }
+      },
+      "5": {
+        "catchers20": {
+          "differingInputs": 8,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "1/20": "-1/5",
+            "21/80": "3/20",
+            "3": "-2/5",
+            "3/16": "1/4",
+            "7/16": "-3/20"
+          },
+          "mutualInformationSlope": -0.19678697660227323,
+          "robustCode": [
+            9,
+            23,
+            5,
+            0
+          ],
+          "robustMessages": 4
+        },
+        "offDonorPorts": {
+          "differingInputs": 6,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {
+            "1/2": "-2/17",
+            "1/4": "3/17",
+            "3": "-6/17",
+            "3/68": "-3/17",
+            "5/68": "-1/17",
+            "9/68": "3/17"
+          },
+          "mutualInformationSlope": -0.203432693853065,
+          "robustCode": [
+            18,
+            23,
+            5
+          ],
+          "robustMessages": 3
+        },
+        "ports20": {
+          "differingInputs": 8,
+          "distinct": [
+            4,
+            4
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "1/20": "-1/5",
+            "21/80": "3/20",
+            "3": "-2/5",
+            "3/16": "1/4",
+            "7/16": "-3/20"
+          },
+          "mutualInformationSlope": -0.19678697660227323,
+          "robustCode": [
+            9,
+            23,
+            5,
+            0
+          ],
+          "robustMessages": 4
+        }
+      }
+    },
+    "1502/3": {
+      "3": {
+        "catchers20": {
+          "differingInputs": 10,
+          "distinct": [
+            6,
+            5
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "21/80": "7/20",
+            "3": "-1/2",
+            "3/40": "-1/5",
+            "31/80": "-3/20",
+            "7/80": "1/20"
+          },
+          "mutualInformationSlope": -0.340349653818179,
+          "robustCode": [
+            9,
+            23,
+            27,
+            5,
+            0
+          ],
+          "robustMessages": 5
+        },
+        "offDonorPorts": {
+          "differingInputs": 8,
+          "distinct": [
+            7,
+            5
+          ],
+          "logDerivative": {
+            "1/68": "-1/17",
+            "15/34": "-2/17",
+            "15/68": "5/17",
+            "3": "-8/17",
+            "3/68": "3/17",
+            "5/68": "-5/17"
+          },
+          "mutualInformationSlope": -0.40014086843084173,
+          "robustCode": [
+            23,
+            27,
+            5,
+            18,
+            21
+          ],
+          "robustMessages": 5
+        },
+        "ports20": {
+          "differingInputs": 10,
+          "distinct": [
+            7,
+            6
+          ],
+          "logDerivative": {
+            "1/80": "-1/20",
+            "21/80": "7/20",
+            "3": "-1/2",
+            "3/40": "-3/10",
+            "3/80": "1/10",
+            "31/80": "-3/20",
+            "7/80": "1/20"
+          },
+          "mutualInformationSlope": -0.3291924762524687,
+          "robustCode": [
+            9,
+            23,
+            27,
+            5,
+            21,
+            33
+          ],
+          "robustMessages": 6
+        }
+      },
+      "4": {
+        "catchers20": {
+          "differingInputs": 10,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "3": "-1/2",
+            "3/10": "2/5",
+            "3/40": "-3/10",
+            "3/80": "1/20",
+            "7/16": "-3/20",
+            "7/80": "1/20"
+          },
+          "mutualInformationSlope": -0.27716043592223927,
+          "robustCode": [
+            9,
+            23,
+            5,
+            0
+          ],
+          "robustMessages": 4
+        },
+        "offDonorPorts": {
+          "differingInputs": 8,
+          "distinct": [
+            5,
+            3
+          ],
+          "logDerivative": {
+            "1/2": "-2/17",
+            "3": "-8/17",
+            "3/68": "2/17",
+            "5/68": "-6/17",
+            "9/34": "6/17"
+          },
+          "mutualInformationSlope": -0.35051715932168187,
+          "robustCode": [
+            23,
+            5,
+            18
+          ],
+          "robustMessages": 3
+        },
+        "ports20": {
+          "differingInputs": 10,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "3": "-1/2",
+            "3/10": "2/5",
+            "3/40": "-3/10",
+            "3/80": "1/20",
+            "7/16": "-3/20",
+            "7/80": "1/20"
+          },
+          "mutualInformationSlope": -0.27716043592223927,
+          "robustCode": [
+            9,
+            23,
+            5,
+            0
+          ],
+          "robustMessages": 4
+        }
+      },
+      "5": {
+        "catchers20": {
+          "differingInputs": 10,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "3": "-1/2",
+            "3/10": "2/5",
+            "3/40": "-3/10",
+            "3/80": "1/20",
+            "7/16": "-3/20",
+            "7/80": "1/20"
+          },
+          "mutualInformationSlope": -0.27716043592223927,
+          "robustCode": [
+            9,
+            23,
+            5,
+            0
+          ],
+          "robustMessages": 4
+        },
+        "offDonorPorts": {
+          "differingInputs": 8,
+          "distinct": [
+            5,
+            3
+          ],
+          "logDerivative": {
+            "1/2": "-2/17",
+            "3": "-8/17",
+            "3/68": "2/17",
+            "5/68": "-6/17",
+            "9/34": "6/17"
+          },
+          "mutualInformationSlope": -0.35051715932168187,
+          "robustCode": [
+            23,
+            5,
+            18
+          ],
+          "robustMessages": 3
+        },
+        "ports20": {
+          "differingInputs": 10,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "1/16": "-1/20",
+            "3": "-1/2",
+            "3/10": "2/5",
+            "3/40": "-3/10",
+            "3/80": "1/20",
+            "7/16": "-3/20",
+            "7/80": "1/20"
+          },
+          "mutualInformationSlope": -0.27716043592223927,
+          "robustCode": [
+            9,
+            23,
+            5,
+            0
+          ],
+          "robustMessages": 4
+        }
+      }
+    },
+    "1502/4": {
+      "3": {
+        "catchers20": {
+          "differingInputs": 10,
+          "distinct": [
+            6,
+            7
+          ],
+          "logDerivative": {
+            "1/16": "-1/4",
+            "1/5": "1/5",
+            "1/80": "-1/20",
+            "21/80": "-1/20",
+            "23/80": "1/4",
+            "3": "-1/2",
+            "3/80": "1/20",
+            "7/80": "-3/20"
+          },
+          "mutualInformationSlope": -0.002456353823399121,
+          "robustCode": [
+            7,
+            21,
+            23,
+            14,
+            33,
+            27
+          ],
+          "robustMessages": 6
+        },
+        "offDonorPorts": {
+          "differingInputs": 8,
+          "distinct": [
+            6,
+            7
+          ],
+          "logDerivative": {
+            "1/17": "-4/17",
+            "1/4": "-1/17",
+            "1/68": "-1/17",
+            "23/68": "5/17",
+            "3": "-8/17",
+            "3/34": "-2/17",
+            "3/68": "1/17",
+            "5/34": "2/17"
+          },
+          "mutualInformationSlope": 0.037085030468540295,
+          "robustCode": [
+            7,
+            21,
+            23,
+            14,
+            33,
+            27
+          ],
+          "robustMessages": 6
+        },
+        "ports20": {
+          "differingInputs": 10,
+          "distinct": [
+            6,
+            7
+          ],
+          "logDerivative": {
+            "1/16": "-1/4",
+            "1/5": "1/5",
+            "1/80": "-1/20",
+            "21/80": "-1/20",
+            "23/80": "1/4",
+            "3": "-1/2",
+            "3/80": "1/20",
+            "7/80": "-3/20"
+          },
+          "mutualInformationSlope": -0.002456353823399121,
+          "robustCode": [
+            7,
+            21,
+            23,
+            14,
+            33,
+            27
+          ],
+          "robustMessages": 6
+        }
+      },
+      "4": {
+        "catchers20": {
+          "differingInputs": 14,
+          "distinct": [
+            4,
+            3
+          ],
+          "logDerivative": {
+            "1/40": "-1/10",
+            "11/80": "-11/20",
+            "3": "-7/10",
+            "3/10": "2/5",
+            "3/16": "1/4",
+            "3/80": "1/20",
+            "5/16": "-1/20"
+          },
+          "mutualInformationSlope": -0.3149648145580489,
+          "robustCode": [
+            7,
+            21,
+            5
+          ],
+          "robustMessages": 3
+        },
+        "offDonorPorts": {
+          "differingInputs": 12,
+          "distinct": [
+            4,
+            3
+          ],
+          "logDerivative": {
+            "1/34": "-2/17",
+            "21/68": "-1/17",
+            "3": "-12/17",
+            "3/68": "1/17",
+            "6/17": "8/17",
+            "9/68": "-6/17"
+          },
+          "mutualInformationSlope": -0.25143934090742776,
+          "robustCode": [
+            7,
+            21,
+            5
+          ],
+          "robustMessages": 3
+        },
+        "ports20": {
+          "differingInputs": 14,
+          "distinct": [
+            4,
+            3
+          ],
+          "logDerivative": {
+            "1/40": "-1/10",
+            "11/80": "-11/20",
+            "3": "-7/10",
+            "3/10": "2/5",
+            "3/16": "1/4",
+            "3/80": "1/20",
+            "5/16": "-1/20"
+          },
+          "mutualInformationSlope": -0.3149648145580489,
+          "robustCode": [
+            7,
+            21,
+            5
+          ],
+          "robustMessages": 3
+        }
+      },
+      "5": {
+        "catchers20": {
+          "differingInputs": 13,
+          "distinct": [
+            4,
+            3
+          ],
+          "logDerivative": {
+            "11/80": "-11/20",
+            "17/80": "3/20",
+            "3": "-13/20",
+            "3/10": "2/5",
+            "3/80": "1/20",
+            "5/16": "-1/20"
+          },
+          "mutualInformationSlope": -0.442750030735769,
+          "robustCode": [
+            7,
+            21,
+            5
+          ],
+          "robustMessages": 3
+        },
+        "offDonorPorts": {
+          "differingInputs": 11,
+          "distinct": [
+            4,
+            3
+          ],
+          "logDerivative": {
+            "11/68": "1/17",
+            "21/68": "-1/17",
+            "3": "-11/17",
+            "3/68": "1/17",
+            "6/17": "8/17",
+            "9/68": "-9/17"
+          },
+          "mutualInformationSlope": -0.35196121204991515,
+          "robustCode": [
+            7,
+            21,
+            5
+          ],
+          "robustMessages": 3
+        },
+        "ports20": {
+          "differingInputs": 13,
+          "distinct": [
+            4,
+            3
+          ],
+          "logDerivative": {
+            "11/80": "-11/20",
+            "17/80": "3/20",
+            "3": "-13/20",
+            "3/10": "2/5",
+            "3/80": "1/20",
+            "5/16": "-1/20"
+          },
+          "mutualInformationSlope": -0.442750030735769,
+          "robustCode": [
+            7,
+            21,
+            5
+          ],
+          "robustMessages": 3
+        }
+      }
+    },
+    "1502/5": {
+      "3": {
+        "catchers20": {
+          "differingInputs": 12,
+          "distinct": [
+            6,
+            7
+          ],
+          "logDerivative": {
+            "1/10": "-2/5",
+            "1/80": "-1/20",
+            "11/40": "3/10",
+            "23/80": "1/4",
+            "3": "-3/5",
+            "3/80": "1/20",
+            "7/80": "-3/20"
+          },
+          "mutualInformationSlope": -0.01671360780790962,
+          "robustCode": [
+            9,
+            21,
+            23,
+            14,
+            33,
+            27
+          ],
+          "robustMessages": 6
+        },
+        "offDonorPorts": {
+          "differingInputs": 10,
+          "distinct": [
+            7,
+            8
+          ],
+          "logDerivative": {
+            "1/68": "-1/17",
+            "23/68": "5/17",
+            "3": "-10/17",
+            "3/34": "-2/17",
+            "3/68": "1/17",
+            "4/17": "4/17",
+            "7/68": "-7/17"
+          },
+          "mutualInformationSlope": -0.019092624191259844,
+          "robustCode": [
+            18,
+            21,
+            23,
+            14,
+            33,
+            35,
+            27
+          ],
+          "robustMessages": 7
+        },
+        "ports20": {
+          "differingInputs": 12,
+          "distinct": [
+            7,
+            8
+          ],
+          "logDerivative": {
+            "1/10": "-2/5",
+            "1/80": "-1/20",
+            "11/40": "3/10",
+            "23/80": "1/4",
+            "3": "-3/5",
+            "3/80": "1/20",
+            "7/80": "-3/20"
+          },
+          "mutualInformationSlope": -0.01671360780790962,
+          "robustCode": [
+            9,
+            21,
+            23,
+            14,
+            33,
+            35,
+            27
+          ],
+          "robustMessages": 7
+        }
+      },
+      "4": {
+        "catchers20": {
+          "differingInputs": 17,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "1/40": "-1/10",
+            "3": "-17/20",
+            "3/10": "4/5",
+            "3/16": "-3/4",
+            "3/80": "1/20"
+          },
+          "mutualInformationSlope": -0.4367991355387836,
+          "robustCode": [
+            9,
+            35,
+            21,
+            5
+          ],
+          "robustMessages": 4
+        },
+        "offDonorPorts": {
+          "differingInputs": 15,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "1/34": "-2/17",
+            "13/68": "-13/17",
+            "3": "-15/17",
+            "3/68": "1/17",
+            "6/17": "8/17",
+            "9/34": "6/17"
+          },
+          "mutualInformationSlope": -0.43203216819487344,
+          "robustCode": [
+            18,
+            35,
+            21,
+            5
+          ],
+          "robustMessages": 4
+        },
+        "ports20": {
+          "differingInputs": 17,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "1/40": "-1/10",
+            "3": "-17/20",
+            "3/10": "4/5",
+            "3/16": "-3/4",
+            "3/80": "1/20"
+          },
+          "mutualInformationSlope": -0.4367991355387836,
+          "robustCode": [
+            9,
+            35,
+            21,
+            5
+          ],
+          "robustMessages": 4
+        }
+      },
+      "5": {
+        "catchers20": {
+          "differingInputs": 16,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "13/40": "3/10",
+            "3": "-4/5",
+            "3/10": "2/5",
+            "3/16": "-3/4",
+            "3/80": "1/20"
+          },
+          "mutualInformationSlope": -0.6063463737821172,
+          "robustCode": [
+            9,
+            21,
+            35,
+            5
+          ],
+          "robustMessages": 4
+        },
+        "offDonorPorts": {
+          "differingInputs": 14,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "13/68": "-13/17",
+            "3": "-14/17",
+            "3/68": "1/17",
+            "5/17": "4/17",
+            "6/17": "8/17"
+          },
+          "mutualInformationSlope": -0.6011142154521102,
+          "robustCode": [
+            18,
+            21,
+            35,
+            5
+          ],
+          "robustMessages": 4
+        },
+        "ports20": {
+          "differingInputs": 16,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "13/40": "3/10",
+            "3": "-4/5",
+            "3/10": "2/5",
+            "3/16": "-3/4",
+            "3/80": "1/20"
+          },
+          "mutualInformationSlope": -0.6063463737821172,
+          "robustCode": [
+            9,
+            21,
+            35,
+            5
+          ],
+          "robustMessages": 4
+        }
+      }
+    },
+    "1502/6": {
+      "3": {
+        "catchers20": {
+          "differingInputs": 10,
+          "distinct": [
+            6,
+            7
+          ],
+          "logDerivative": {
+            "1/16": "-1/4",
+            "1/5": "1/5",
+            "1/80": "-1/20",
+            "21/80": "-1/20",
+            "23/80": "1/4",
+            "3": "-1/2",
+            "3/80": "1/20",
+            "7/80": "-3/20"
+          },
+          "mutualInformationSlope": -0.002456353823399121,
+          "robustCode": [
+            7,
+            21,
+            23,
+            14,
+            33,
+            27
+          ],
+          "robustMessages": 6
+        },
+        "offDonorPorts": {
+          "differingInputs": 8,
+          "distinct": [
+            6,
+            7
+          ],
+          "logDerivative": {
+            "1/17": "-4/17",
+            "1/4": "-1/17",
+            "1/68": "-1/17",
+            "23/68": "5/17",
+            "3": "-8/17",
+            "3/34": "-2/17",
+            "3/68": "1/17",
+            "5/34": "2/17"
+          },
+          "mutualInformationSlope": 0.037085030468540295,
+          "robustCode": [
+            7,
+            21,
+            23,
+            14,
+            33,
+            27
+          ],
+          "robustMessages": 6
+        },
+        "ports20": {
+          "differingInputs": 10,
+          "distinct": [
+            6,
+            7
+          ],
+          "logDerivative": {
+            "1/16": "-1/4",
+            "1/5": "1/5",
+            "1/80": "-1/20",
+            "21/80": "-1/20",
+            "23/80": "1/4",
+            "3": "-1/2",
+            "3/80": "1/20",
+            "7/80": "-3/20"
+          },
+          "mutualInformationSlope": -0.002456353823399121,
+          "robustCode": [
+            7,
+            21,
+            23,
+            14,
+            33,
+            27
+          ],
+          "robustMessages": 6
+        }
+      },
+      "4": {
+        "catchers20": {
+          "differingInputs": 14,
+          "distinct": [
+            4,
+            3
+          ],
+          "logDerivative": {
+            "1/40": "-1/10",
+            "11/80": "-11/20",
+            "3": "-7/10",
+            "3/10": "2/5",
+            "3/16": "1/4",
+            "3/80": "1/20",
+            "5/16": "-1/20"
+          },
+          "mutualInformationSlope": -0.3149648145580489,
+          "robustCode": [
+            7,
+            21,
+            5
+          ],
+          "robustMessages": 3
+        },
+        "offDonorPorts": {
+          "differingInputs": 12,
+          "distinct": [
+            4,
+            3
+          ],
+          "logDerivative": {
+            "1/34": "-2/17",
+            "21/68": "-1/17",
+            "3": "-12/17",
+            "3/68": "1/17",
+            "6/17": "8/17",
+            "9/68": "-6/17"
+          },
+          "mutualInformationSlope": -0.25143934090742776,
+          "robustCode": [
+            7,
+            21,
+            5
+          ],
+          "robustMessages": 3
+        },
+        "ports20": {
+          "differingInputs": 14,
+          "distinct": [
+            4,
+            3
+          ],
+          "logDerivative": {
+            "1/40": "-1/10",
+            "11/80": "-11/20",
+            "3": "-7/10",
+            "3/10": "2/5",
+            "3/16": "1/4",
+            "3/80": "1/20",
+            "5/16": "-1/20"
+          },
+          "mutualInformationSlope": -0.3149648145580489,
+          "robustCode": [
+            7,
+            21,
+            5
+          ],
+          "robustMessages": 3
+        }
+      },
+      "5": {
+        "catchers20": {
+          "differingInputs": 13,
+          "distinct": [
+            4,
+            3
+          ],
+          "logDerivative": {
+            "11/80": "-11/20",
+            "17/80": "3/20",
+            "3": "-13/20",
+            "3/10": "2/5",
+            "3/80": "1/20",
+            "5/16": "-1/20"
+          },
+          "mutualInformationSlope": -0.442750030735769,
+          "robustCode": [
+            7,
+            21,
+            5
+          ],
+          "robustMessages": 3
+        },
+        "offDonorPorts": {
+          "differingInputs": 11,
+          "distinct": [
+            4,
+            3
+          ],
+          "logDerivative": {
+            "11/68": "1/17",
+            "21/68": "-1/17",
+            "3": "-11/17",
+            "3/68": "1/17",
+            "6/17": "8/17",
+            "9/68": "-9/17"
+          },
+          "mutualInformationSlope": -0.35196121204991515,
+          "robustCode": [
+            7,
+            21,
+            5
+          ],
+          "robustMessages": 3
+        },
+        "ports20": {
+          "differingInputs": 13,
+          "distinct": [
+            4,
+            3
+          ],
+          "logDerivative": {
+            "11/80": "-11/20",
+            "17/80": "3/20",
+            "3": "-13/20",
+            "3/10": "2/5",
+            "3/80": "1/20",
+            "5/16": "-1/20"
+          },
+          "mutualInformationSlope": -0.442750030735769,
+          "robustCode": [
+            7,
+            21,
+            5
+          ],
+          "robustMessages": 3
+        }
+      }
+    },
+    "1502/7": {
+      "3": {
+        "catchers20": {
+          "differingInputs": 12,
+          "distinct": [
+            6,
+            7
+          ],
+          "logDerivative": {
+            "1/10": "-2/5",
+            "1/80": "-1/20",
+            "11/40": "3/10",
+            "23/80": "1/4",
+            "3": "-3/5",
+            "3/80": "1/20",
+            "7/80": "-3/20"
+          },
+          "mutualInformationSlope": -0.01671360780790962,
+          "robustCode": [
+            9,
+            21,
+            23,
+            14,
+            33,
+            27
+          ],
+          "robustMessages": 6
+        },
+        "offDonorPorts": {
+          "differingInputs": 10,
+          "distinct": [
+            7,
+            8
+          ],
+          "logDerivative": {
+            "1/68": "-1/17",
+            "23/68": "5/17",
+            "3": "-10/17",
+            "3/34": "-2/17",
+            "3/68": "1/17",
+            "4/17": "4/17",
+            "7/68": "-7/17"
+          },
+          "mutualInformationSlope": -0.019092624191259844,
+          "robustCode": [
+            18,
+            21,
+            23,
+            14,
+            33,
+            35,
+            27
+          ],
+          "robustMessages": 7
+        },
+        "ports20": {
+          "differingInputs": 12,
+          "distinct": [
+            7,
+            8
+          ],
+          "logDerivative": {
+            "1/10": "-2/5",
+            "1/80": "-1/20",
+            "11/40": "3/10",
+            "23/80": "1/4",
+            "3": "-3/5",
+            "3/80": "1/20",
+            "7/80": "-3/20"
+          },
+          "mutualInformationSlope": -0.01671360780790962,
+          "robustCode": [
+            9,
+            21,
+            23,
+            14,
+            33,
+            35,
+            27
+          ],
+          "robustMessages": 7
+        }
+      },
+      "4": {
+        "catchers20": {
+          "differingInputs": 17,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "1/40": "-1/10",
+            "3": "-17/20",
+            "3/10": "4/5",
+            "3/16": "-3/4",
+            "3/80": "1/20"
+          },
+          "mutualInformationSlope": -0.4367991355387836,
+          "robustCode": [
+            9,
+            35,
+            21,
+            5
+          ],
+          "robustMessages": 4
+        },
+        "offDonorPorts": {
+          "differingInputs": 15,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "1/34": "-2/17",
+            "13/68": "-13/17",
+            "3": "-15/17",
+            "3/68": "1/17",
+            "6/17": "8/17",
+            "9/34": "6/17"
+          },
+          "mutualInformationSlope": -0.43203216819487344,
+          "robustCode": [
+            18,
+            35,
+            21,
+            5
+          ],
+          "robustMessages": 4
+        },
+        "ports20": {
+          "differingInputs": 17,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "1/40": "-1/10",
+            "3": "-17/20",
+            "3/10": "4/5",
+            "3/16": "-3/4",
+            "3/80": "1/20"
+          },
+          "mutualInformationSlope": -0.4367991355387836,
+          "robustCode": [
+            9,
+            35,
+            21,
+            5
+          ],
+          "robustMessages": 4
+        }
+      },
+      "5": {
+        "catchers20": {
+          "differingInputs": 16,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "13/40": "3/10",
+            "3": "-4/5",
+            "3/10": "2/5",
+            "3/16": "-3/4",
+            "3/80": "1/20"
+          },
+          "mutualInformationSlope": -0.6063463737821172,
+          "robustCode": [
+            9,
+            21,
+            35,
+            5
+          ],
+          "robustMessages": 4
+        },
+        "offDonorPorts": {
+          "differingInputs": 14,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "13/68": "-13/17",
+            "3": "-14/17",
+            "3/68": "1/17",
+            "5/17": "4/17",
+            "6/17": "8/17"
+          },
+          "mutualInformationSlope": -0.6011142154521102,
+          "robustCode": [
+            18,
+            21,
+            35,
+            5
+          ],
+          "robustMessages": 4
+        },
+        "ports20": {
+          "differingInputs": 16,
+          "distinct": [
+            5,
+            4
+          ],
+          "logDerivative": {
+            "13/40": "3/10",
+            "3": "-4/5",
+            "3/10": "2/5",
+            "3/16": "-3/4",
+            "3/80": "1/20"
+          },
+          "mutualInformationSlope": -0.6063463737821172,
+          "robustCode": [
+            9,
+            21,
+            35,
+            5
+          ],
+          "robustMessages": 4
+        }
+      }
+    }
+  },
+  "exampleLaunch21": {
+    "1500/3": [
+      [
+        35,
+        52
+      ],
+      [
+        19,
+        6
+      ]
+    ],
+    "1500/4": [
+      [
+        54,
+        75
+      ],
+      [
+        6,
+        17
+      ]
+    ],
+    "1500/5": [
+      [
+        75,
+        104
+      ],
+      [
+        17,
+        28
+      ]
+    ],
+    "1502/3": [
+      [
+        21,
+        36
+      ],
+      [
+        21,
+        36
+      ]
+    ],
+    "1502/4": [
+      [
+        36,
+        59
+      ],
+      [
+        36,
+        57
+      ]
+    ],
+    "1502/5": [
+      [
+        59,
+        84
+      ],
+      [
+        59,
+        84
+      ]
+    ]
+  },
+  "offDonorAlphabet": [
+    5,
+    7,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    19,
+    21,
+    23,
+    25,
+    27,
+    29,
+    31,
+    33,
+    35
+  ],
+  "originalJournalBits": {
+    "1500/5": [
+      0,
+      0,
+      1
+    ],
+    "1500/7": [
+      0,
+      1,
+      0
+    ],
+    "1502/5": [
+      1,
+      1,
+      1
+    ],
+    "1502/7": [
+      1,
+      1,
+      1
+    ]
+  }
+}

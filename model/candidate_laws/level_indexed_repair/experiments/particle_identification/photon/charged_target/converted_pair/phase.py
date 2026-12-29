@@ -26,20 +26,21 @@ def clear(bank, workers):
             return
 
 
-def readout(cut, ids, extra=()):
-    workers = [ids[u] for u in PATH]
+def readout(cut, ids, extra=(), *, path=PATH, pattern=(Y,), warm=WARM, period=PERIOD):
+    workers = [ids[u] for u in path]
     pilot, receiver = ids[K], ids[P]
-    shots = WARM + 2 * PERIOD
+    shots = warm + 2 * period
     extra = [ids[u] for u in extra]
     budget = Counter(workers + extra)
-    budget[workers[0]] += shots
+    schedule = [ids[pattern[i % len(pattern)]] for i in range(shots)]
+    budget.update(schedule)
     budget[pilot] += 3 * shots + 1
     bank = LAB["reserve"](cut, budget)
     LAB["admit"](bank, workers + extra + [pilot], limit=0)
     clear(bank, workers)
     start = len(bank.words(receiver))
-    for _ in range(shots):
-        LAB["admit"](bank, [workers[0]], limit=0)
+    for source in schedule:
+        LAB["admit"](bank, [source], limit=0)
         clear(bank, workers)
         LAB["admit"](bank, [pilot] * 3, limit=0)
         for _ in range(3):

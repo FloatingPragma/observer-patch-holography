@@ -1,0 +1,78 @@
+{
+  "id": "optical-payout",
+  "title": "Can P tell what D kept?",
+  "rows": [
+    "OW-01",
+    "OW-12"
+  ],
+  "preparation": "On a Level 202 optical flight, D receives work and pays B, N or X. Listener P tests each case just before and just after that payment on matched copies.",
+  "scope": "P distinguishes the six cases on the calibrated instrument. The upstream funder and the electric unit remain undetermined.",
+  "frames": [
+    {
+      "label": "Find a relay that can answer",
+      "evidence": "PAYOUT.md",
+      "substrate": "Let N pass a signal to Z, then let Z pay P. Give three grants to N and one to Z.",
+      "observer": "P hears only the closing payment from K.",
+      "clock": "A hit would be a Z receipt before K closes the question.",
+      "reading": "Z must pay C first. Move one grant from N to Z. Now N reaches Z only after a receipt from D, and that extra payment lets Z reach P.",
+      "values": [
+        {
+          "label": "Silent controls",
+          "value": "192"
+        },
+        {
+          "label": "Grants at N and Z",
+          "value": "2 each"
+        },
+        {
+          "label": "Total grants per question",
+          "value": "10"
+        }
+      ]
+    },
+    {
+      "label": "Test the sign with two questions",
+      "evidence": "PAYOUT.md",
+      "substrate": "On two copies give D two chances to pay. Fund two grants on the first and one on the second.",
+      "observer": "Only after D pays X does P hear a hit and then a gap.",
+      "clock": "P compares two separate closing receipts. D keeps its earlier page dated at credit one.",
+      "reading": "D retains +2 when X gets −3 on the signed instrument. The original −1 and the new +2 look identical when counted modulo three.",
+      "values": [
+        {
+          "label": "After D pays B",
+          "value": "11"
+        },
+        {
+          "label": "After D pays N",
+          "value": "11"
+        },
+        {
+          "label": "After D pays X",
+          "value": "10"
+        }
+      ]
+    },
+    {
+      "label": "Identify all six cases",
+      "evidence": "PAYOUT.md",
+      "substrate": "Test five funding and payment settings. Keep the incoming path fixed across the three possible first doors.",
+      "observer": "P needs only a hit or a gap at each closing receipt.",
+      "clock": "The five positions name matched copies. They do not measure flight duration.",
+      "reading": "A local release from B produces the same answers as a distant launch from 1940. P identifies the payment and the door. The launch point remains ambiguous.",
+      "values": [
+        {
+          "label": "B before / after",
+          "value": "00110 / 01110"
+        },
+        {
+          "label": "N before / after",
+          "value": "01111 / 11111"
+        },
+        {
+          "label": "X before / after",
+          "value": "00000 / 00100"
+        }
+      ]
+    }
+  ]
+}

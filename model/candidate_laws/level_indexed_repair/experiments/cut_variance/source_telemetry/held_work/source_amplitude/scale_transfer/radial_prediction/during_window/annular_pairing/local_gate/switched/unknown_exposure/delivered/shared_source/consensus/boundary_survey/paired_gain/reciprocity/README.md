@@ -23,3 +23,5 @@ Run `python3 -IB acquire.py` with the simulator's Python environment, then `pyth
 [Can the return intensity serve as a direct range?](DISTANCE.md) tests four observers at a time with arbitrary positive station gains.
 
 [Reading the admitted source amounts](source/README.md) uses the same rim and a finite number of launches from two possible interior homes.
+
+The 57 paired traversals also give an [origin-independent timing comparison](residence/README.md). Reversing caller order tests whether the local clock readings can be turned into positive times of flight with a fixed calibration.

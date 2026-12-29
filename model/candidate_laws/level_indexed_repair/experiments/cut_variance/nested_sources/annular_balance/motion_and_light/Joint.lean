@@ -70,6 +70,92 @@ A shell's indicator contributes precisely the fraction proved above. -/
 noncomputable def meanMass {ι : Type*} (s : Finset ι) (d m : ι → ℝ) (lo hi : ℝ) :=
   ∑ i ∈ s, fraction (lo^2) (hi^2) ((d i)^2) * m i
 
+/-- A shell at any radius contributes its fraction of the squared-radius
+band. A shell inside both balls contributes one and a shell outside both zero. -/
+theorem band_fraction (a b d : ℝ) (ha : 0 < a) (hab : a < b) :
+    (b^2-a^2) * fraction (a^2) (b^2) (d^2) = 2*(b*weight b d-a*weight a d) := by
+  have hb := ha.trans hab
+  have gab := sq_gap ha hab
+  unfold fraction weight
+  field_simp [ha.ne', hb.ne', gab.ne']
+
+/-- Signed integrated changes of curvature are allowed at arbitrary radii.
+There is no hypothesis that the inner or the outer ball encloses all sources. -/
+theorem band_survey {ι : Type*} (s : Finset ι) (d m : ι → ℝ) (a b : ℝ)
+    (ha : 0 < a) (hab : a < b) :
+    (b^2-a^2) * meanMass s d m a b =
+      2*(b*volumeSurvey s d m b-a*volumeSurvey s d m a) := by
+  unfold meanMass volumeSurvey
+  rw [Finset.mul_sum, Finset.mul_sum, Finset.mul_sum,
+      ← Finset.sum_sub_distrib, Finset.mul_sum]
+  apply Finset.sum_congr rfl
+  intro i hi
+  linear_combination (m i) * band_fraction a b (d i) ha hab
+
+/-- If every nonzero signed source lies inside the first band endpoint,
+its enclosed contribution is constant throughout that band. Sources on the
+inner boundary are included. A zero-weight entry may be anywhere. -/
+theorem compact_band {ι : Type*} (s : Finset ι) (d m : ι → ℝ) (a b : ℝ)
+    (ha : 0 < a) (hab : a < b)
+    (support : ∀ i ∈ s, m i ≠ 0 → 0 ≤ d i ∧ d i ≤ a) :
+    meanMass s d m a b = ∑ i ∈ s, m i := by
+  unfold meanMass
+  apply Finset.sum_congr rfl
+  intro i hi
+  by_cases zero : m i = 0
+  · simp [zero]
+  · obtain ⟨hd, inside⟩ := support i hi zero
+    have hsq : (d i)^2 ≤ a^2 := by
+      nlinarith only [mul_nonneg (sub_nonneg.mpr inside) (add_nonneg ha.le hd)]
+    rw [clipped_fraction _ _ _ (sub_pos.mp (sq_gap ha hab)), if_pos hsq, one_mul]
+
+/-- The two exterior bands see the same total even when signed weights have
+both signs and there is no common per-unit mass calibration. -/
+theorem compact_bands {ι : Type*} (s : Finset ι) (d m : ι → ℝ) (a b c : ℝ)
+    (ha : 0 < a) (hab : a < b) (hbc : b < c)
+    (support : ∀ i ∈ s, m i ≠ 0 → 0 ≤ d i ∧ d i ≤ a) :
+    meanMass s d m a b = ∑ i ∈ s, m i ∧ meanMass s d m b c = ∑ i ∈ s, m i := by
+  refine ⟨compact_band s d m a b ha hab support, compact_band s d m b c (ha.trans hab) hbc ?_⟩
+  intro i hi hm
+  obtain ⟨hd, inside⟩ := support i hi hm
+  exact ⟨hd, inside.trans hab.le⟩
+
+theorem compact_conserved {ι : Type*} (s : Finset ι) (d m : ι → ℝ) (a b c : ℝ)
+    (ha : 0 < a) (hab : a < b) (hbc : b < c)
+    (support : ∀ i ∈ s, m i ≠ 0 → 0 ≤ d i ∧ d i ≤ a)
+    (conserved : ∑ i ∈ s, m i = 0) :
+    meanMass s d m a b = 0 ∧ meanMass s d m b c = 0 := by
+  simpa [conserved] using compact_bands s d m a b c ha hab hbc support
+
+/-- Two readings of a common compact source with fixed gain must lie
+within twice the per-band error. Its amount need not be conserved. -/
+theorem compact_error {ι : Type*} (s : Finset ι) (d m : ι → ℝ) (a b c gain I O ε : ℝ)
+    (ha : 0 < a) (hab : a < b) (hbc : b < c)
+    (support : ∀ i ∈ s, m i ≠ 0 → 0 ≤ d i ∧ d i ≤ a)
+    (inner : |I - gain*meanMass s d m a b| ≤ ε)
+    (outer : |O - gain*meanMass s d m b c| ≤ ε) : |I-O|/2 ≤ ε := by
+  obtain ⟨inside, outside⟩ := compact_bands s d m a b c ha hab hbc support
+  rw [inside] at inner
+  rw [outside] at outer
+  have bound : |I-O| ≤ 2*ε := abs_le.mpr
+    ⟨by linarith only [(abs_le.mp inner).1, (abs_le.mp outer).2],
+     by linarith only [(abs_le.mp inner).2, (abs_le.mp outer).1]⟩
+  linarith only [bound]
+
+/-- A slow-motion reading and a light reading are averaged on the same band.
+Their combination measures spatial curvature with scale c_light²/(8π).
+The independently calibrated endpoint entropy densities may differ. -/
+theorem band_spatial {ι : Type*} (s : Finset ι) (d m : ι → ℝ) (a b : ℝ)
+    (ha : 0 < a) (hab : a < b) (ηa ηb : ℝ) (haη : 0 < ηa) (hbη : 0 < ηb)
+    (sa sb ea eb scale lens motion : ℝ)
+    (small : sa = ηa * volumeSurvey s d m a + ea)
+    (large : sb = ηb * volumeSurvey s d m b + eb)
+    (spatial : 2*lens-motion = scale * meanMass s d m a b) :
+    2*lens-motion = 2*scale*(b*((sb-eb)/ηb)-a*((sa-ea)/ηa))/(b^2-a^2) := by
+  rw [small, large, add_sub_cancel_right, add_sub_cancel_right, spatial]
+  field_simp [haη.ne', hbη.ne', (sq_gap ha hab).ne']
+  linear_combination scale * band_survey s d m a b ha hab
+
 theorem finite_shells {ι : Type*} (s : Finset ι) (d m : ι → ℝ) (a b c : ℝ)
     (ha : 0 < a) (hab : a < b) (hbc : b < c) :
     volumeSurvey s d m b - innerGain a b c * volumeSurvey s d m a
@@ -128,10 +214,34 @@ theorem two_openings (A Q₁ Q₂ h u v E₁ E₂ : ℝ)
     A * (Q₂ - (1-u-v)*Q₁) = (1-u-v)*E₁ - E₂ := by
   linear_combination second - (1-u-v) * first
 
+/-- Within one opening, the three backgrounds have fixed calibrated responses.
+The signed residual tests the addition without dividing by a small signal. -/
+theorem background_sum (A q₁ q₅ q₇ h v e₁ e₅ e₇ : ℝ)
+    (one : A*q₁ = (1-v)*h - e₁) (five : A*q₅ = -v*h - e₅)
+    (seven : A*q₇ = h - e₇) : A*(q₁-q₅-q₇) = -e₁+e₅+e₇ := by
+  linear_combination one - five - seven
+
+/-- On the second opening every background has the same entropy contrast H.
+The residual of the prediction D = -q₇ compares only the first two rows. -/
+theorem background_equal (A q₁ q₅ q₇ H e₁ e₅ : ℝ)
+    (one : A*q₁ = H - e₁) (five : A*q₅ = H - e₅) :
+    A*((q₁-q₅-q₇)+q₇) = e₅-e₁ := by
+  linear_combination one - five
+
+assert_no_sorry background_sum
+assert_no_sorry background_equal
+
 assert_no_sorry two_openings
 
 assert_no_sorry clipped_fraction
 assert_no_sorry weight_eq
+assert_no_sorry band_fraction
+assert_no_sorry compact_band
+assert_no_sorry compact_bands
+assert_no_sorry compact_conserved
+assert_no_sorry compact_error
+assert_no_sorry band_survey
+assert_no_sorry band_spatial
 assert_no_sorry shell_identity
 assert_no_sorry finite_shells
 assert_no_sorry joint_reading

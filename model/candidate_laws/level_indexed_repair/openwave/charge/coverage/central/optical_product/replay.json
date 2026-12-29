@@ -1,0 +1,108 @@
+{
+  "id": "optical-product",
+  "title": "Can P detect D separately from its partner?",
+  "rows": [
+    "OW-01",
+    "OW-12"
+  ],
+  "preparation": "On a Level 202 optical release, T receives the first deposit and D the next. On matched copies, P counts hits while one worker receives repeated grants.",
+  "scope": "P can isolate the change at D. Including B selects one of the two readings when its outside payment has zero weight. An independent electric turn remains open.",
+  "frames": [
+    {
+      "label": "Learn the rhythm at P",
+      "evidence": "README.md",
+      "substrate": "Give T and M different numbers of grants. Use W to probe the seven workers together.",
+      "observer": "P records a hit from Z or a gap before each closing payment.",
+      "clock": "P hears seven hits in 105 closures. The pattern repeats.",
+      "reading": "Ignore the starting slot. Six patterns remain. Some identical patterns lead to different patterns after one more T grant. Grouping those outcomes leaves three readings with a predictable next step.",
+      "values": [
+        {
+          "label": "T and M preparations",
+          "value": "12"
+        },
+        {
+          "label": "Patterns",
+          "value": "6"
+        },
+        {
+          "label": "Readings",
+          "value": "3"
+        },
+        {
+          "label": "Ready-door settings checked",
+          "value": "2187"
+        }
+      ]
+    },
+    {
+      "label": "Catch D before it pays",
+      "evidence": "README.md",
+      "substrate": "Release once at 1940. T receives and returns work. B then pays D. Compare the cuts just before and after that payment.",
+      "observer": "With the probe funded at W, P reads one step up at T and one down at D.",
+      "clock": "P counts forward from the first closing receipt in each copy.",
+      "reading": "Before D receives, hits fall at 3, 13, 31, 49, 62, 80, 98. After D receives, they fall at 3, 13, 31, 49, 59, 77, 95. The last three move earlier. The change persists when D pays N.",
+      "values": [
+        {
+          "label": "Opening",
+          "value": "0"
+        },
+        {
+          "label": "After T returns work",
+          "value": "1"
+        },
+        {
+          "label": "After B pays D",
+          "value": "0"
+        },
+        {
+          "label": "After D pays",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "label": "Fund the probe at D",
+      "evidence": "README.md",
+      "substrate": "Keep the same flight. Change only the worker receiving the repeated probe grants. Learn the patterns by the same rule.",
+      "observer": "P still sees the extra receipt at D if the starting slot is marked.",
+      "clock": "Every hit moves one slot earlier. The circular pattern stays the same.",
+      "reading": "The pair now leaves a reading of one. Varying D and W independently gives all nine pairs of readings. Directly funding T and D reproduces both full books without a flight.",
+      "values": [
+        {
+          "label": "Before D receives",
+          "value": "1"
+        },
+        {
+          "label": "After D receives",
+          "value": "1"
+        },
+        {
+          "label": "Pairs of readings",
+          "value": "9"
+        }
+      ]
+    },
+    {
+      "label": "Include the worker that paid both",
+      "evidence": "README.md",
+      "substrate": "Hold the seven workers. Give B three grants so it pays T, D and one outside receiver, then returns to its opening price and door.",
+      "observer": "P repeats both probes on nine different preparations.",
+      "clock": "Each of B’s three recipients records its first credit.",
+      "reading": "A count modulo three that includes B and ignores its outside payment must return to its start. Only the W probe does so. At a different payer, X, a third receiver outside the seven carries the missing step.",
+      "values": [
+        {
+          "label": "Preparations",
+          "value": "9"
+        },
+        {
+          "label": "W readings restored",
+          "value": "9"
+        },
+        {
+          "label": "D readings restored",
+          "value": "0"
+        }
+      ]
+    }
+  ]
+}

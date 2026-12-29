@@ -1,0 +1,11 @@
+# Can interaction alone recover the two groups?
+
+**2a · Follow-up design after the 48 programmes.** A pair of releases either gives the sum of its separate directed issue counts or at least one payee records a departure from that sum. Classify the 16 single sources using only such departures on the unrestricted bank. Hide funding addresses, their relative placement and all lane assignments from the classification, retaining anonymous source handles to match the three trials. Then open the source names and compare the groups with the 21 boundary predictions.
+
+The 28 comparisons between a central source and one at another home already cover 12 departures. In the single flights, 45 unordered pairs share at least one worker at which both leave an unfinished turn. The other 75 have disjoint working payer sets. Thus we forecast exactly 45 departures, in two connected groups of eight. Test the remaining 91 pairs, and repeat the complete matrix with reversed priority of independent service. Include the two central releases as a known zero contrast. A positive test counts a mismatch of directed work, including any collecting issues, independent of the sign of that mismatch.
+
+**Control outside the calibration.** Repeat both central drives with 3, 9, 27 and 81 surplus units per admitted source. Compare the two separate and one joint exposure at each dose and test the unfinished-turn implication before interpreting the joint result. The unrestricted bank contains an odd circuit. If a distant return connects the two channels, their single-dose separation need not persist. Record the first dose on the menu that breaks it, if any.
+
+**After the dose scan.** The central pair superposed at three each and departed at nine, with returns in both channels. Fill in every dose from one through nine, including a hold at cut 21 and a release of that hold. Compare all directed totals between held, reopened and free trials, checking whether the first positive interaction coincides with contacts shared after leaving the interior. Keep the threshold conditional on matched integer doses at these two sources.
+
+The final table counts a pair only if a working receiver could detect it. At least 66 directed working contacts changed on every positive pair, so the set is unchanged by excluding the collecting issues.

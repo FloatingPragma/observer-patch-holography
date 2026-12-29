@@ -1,5 +1,28 @@
 {
   "compactMassOnly": {
+    "bands": {
+      "inner": {
+        "motion": 1.0,
+        "optical": 1.0,
+        "opticalTailBound": 0.0019815,
+        "predictedOptical": 1.0,
+        "sourceFromEndpointBalances": 1.0,
+        "truncatedOptical": 0.99897855
+      },
+      "outer": {
+        "motion": 1.0,
+        "optical": 1.0,
+        "opticalTailBound": 0.0162766,
+        "predictedOptical": 1.0,
+        "sourceFromEndpointBalances": 1.0,
+        "truncatedOptical": 0.99167066
+      }
+    },
+    "endpointBalances": {
+      "1": 0.5,
+      "2": 1.0,
+      "4": 2.0
+    },
     "entropy": 0.0,
     "motion": 0.0,
     "optical": 0.0,
@@ -8,6 +31,29 @@
     "truncatedOptical": 0.00730789
   },
   "extendedGain": {
+    "bands": {
+      "inner": {
+        "motion": 0.23266354,
+        "optical": 0.23266354,
+        "opticalTailBound": 0.0019815,
+        "predictedOptical": 0.23266354,
+        "sourceFromEndpointBalances": 0.23266354,
+        "truncatedOptical": 0.23167519
+      },
+      "outer": {
+        "motion": 0.58192585,
+        "optical": 0.58192585,
+        "opticalTailBound": 0.0162766,
+        "predictedOptical": 0.58192585,
+        "sourceFromEndpointBalances": 0.58192585,
+        "truncatedOptical": 0.57386742
+      }
+    },
+    "endpointBalances": {
+      "1": 0.01961742,
+      "2": 0.18430636,
+      "4": 0.96504196
+    },
     "entropy": -0.20955739,
     "motion": -0.34926231,
     "optical": -0.34926231,
@@ -16,6 +62,29 @@
     "truncatedOptical": -0.34219222
   },
   "extendedLoss": {
+    "bands": {
+      "inner": {
+        "motion": -0.23266354,
+        "optical": -0.23266354,
+        "opticalTailBound": 0.0019815,
+        "predictedOptical": -0.23266354,
+        "sourceFromEndpointBalances": -0.23266354,
+        "truncatedOptical": -0.23167519
+      },
+      "outer": {
+        "motion": -0.58192585,
+        "optical": -0.58192585,
+        "opticalTailBound": 0.0162766,
+        "predictedOptical": -0.58192585,
+        "sourceFromEndpointBalances": -0.58192585,
+        "truncatedOptical": -0.57386742
+      }
+    },
+    "endpointBalances": {
+      "1": -0.01961742,
+      "2": -0.18430636,
+      "4": -0.96504196
+    },
     "entropy": 0.20955739,
     "motion": 0.34926231,
     "optical": 0.34926231,
@@ -25,6 +94,29 @@
   },
   "fixedSpatialLossWithSlip": {
     "extendedGain": {
+      "bands": {
+        "inner": {
+          "motion": 0.23266354,
+          "optical": 0.0,
+          "opticalTailBound": 0.0,
+          "predictedOptical": -0.0,
+          "sourceFromEndpointBalances": -0.23266354,
+          "truncatedOptical": 0.0
+        },
+        "outer": {
+          "motion": 0.58192585,
+          "optical": 0.0,
+          "opticalTailBound": 0.0,
+          "predictedOptical": 0.0,
+          "sourceFromEndpointBalances": -0.58192585,
+          "truncatedOptical": 0.0
+        }
+      },
+      "endpointBalances": {
+        "1": -0.01961742,
+        "2": -0.18430636,
+        "4": -0.96504196
+      },
       "entropy": 0.20955739,
       "heldOptical": 0.0,
       "heldPredictedOptical": 0.0,
@@ -37,6 +129,29 @@
       "truncatedOptical": 0.0
     },
     "redistribution": {
+      "bands": {
+        "inner": {
+          "motion": 0.48073767,
+          "optical": 0.12403707,
+          "opticalTailBound": 0.00297225,
+          "predictedOptical": 0.12403707,
+          "sourceFromEndpointBalances": -0.23266354,
+          "truncatedOptical": 0.12449953
+        },
+        "outer": {
+          "motion": 0.48315047,
+          "optical": -0.04938769,
+          "opticalTailBound": 0.02441491,
+          "predictedOptical": -0.04938769,
+          "sourceFromEndpointBalances": -0.58192585,
+          "truncatedOptical": -0.04561794
+        }
+      },
+      "endpointBalances": {
+        "1": -0.01961742,
+        "2": -0.18430636,
+        "4": -0.96504196
+      },
       "entropy": 0.20955739,
       "heldOptical": 0.13529605,
       "heldPredictedOptical": 0.13529605,
@@ -50,6 +165,29 @@
     }
   },
   "redistribution": {
+    "bands": {
+      "inner": {
+        "motion": 0.48073767,
+        "optical": 0.48073767,
+        "opticalTailBound": 0.003963,
+        "predictedOptical": 0.48073767,
+        "sourceFromEndpointBalances": 0.48073767,
+        "truncatedOptical": 0.48067426
+      },
+      "outer": {
+        "motion": 0.48315047,
+        "optical": 0.48315047,
+        "opticalTailBound": 0.03255321,
+        "predictedOptical": 0.48315047,
+        "sourceFromEndpointBalances": 0.48315047,
+        "truncatedOptical": 0.48263153
+      }
+    },
+    "endpointBalances": {
+      "1": 0.08554149,
+      "2": 0.403324,
+      "4": 0.92638771
+    },
     "entropy": -0.00144768,
     "motion": -0.0024128,
     "optical": -0.0024128,
@@ -58,6 +196,29 @@
     "truncatedOptical": -0.00195727
   },
   "sameRedistributionWithCentralMass": {
+    "bands": {
+      "inner": {
+        "motion": 7.48073767,
+        "optical": 7.48073767,
+        "opticalTailBound": 0.01783348,
+        "predictedOptical": 7.48073767,
+        "sourceFromEndpointBalances": 7.48073767,
+        "truncatedOptical": 7.47352413
+      },
+      "outer": {
+        "motion": 7.48315047,
+        "optical": 7.48315047,
+        "opticalTailBound": 0.14648943,
+        "predictedOptical": 7.48315047,
+        "sourceFromEndpointBalances": 7.48315047,
+        "truncatedOptical": 7.42432615
+      }
+    },
+    "endpointBalances": {
+      "1": 3.58554149,
+      "2": 7.403324,
+      "4": 14.92638771
+    },
     "entropy": -0.00144768,
     "motion": -0.0024128,
     "optical": -0.0024128,
