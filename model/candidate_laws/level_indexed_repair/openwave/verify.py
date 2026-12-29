@@ -46,6 +46,9 @@ def run():
         f"{SIGNED_RETURN}/delay_bracket/outer_read.py",
         f"{SIGNED_RETURN}/delay_bracket/roundtrips.py",
         f"{SIGNED_RETURN}/replay/cards.py",
+        f"{SIGNED_RETURN}/two_products/triangle/guide_response/cards.py",
+        "../experiments/particle_identification/photon/static_response/target_work/cards.py",
+        "spin_order/charge_turns/cards.py",
     ):
         subprocess.run([sys.executable, "-I", "-B", str(HERE / script)], check=True)
     print("31 observer comparisons checked, including funding assignments, late observers and vertex controls")

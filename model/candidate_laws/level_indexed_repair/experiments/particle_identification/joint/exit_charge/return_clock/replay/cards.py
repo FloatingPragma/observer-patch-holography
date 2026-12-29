@@ -51,6 +51,7 @@ def build():
     carriage = load(common_dir / "carriage.json.gz")
     common["audit"](carriage, False)
     common["audit"](load(common_dir / "books.json.gz"), True)
+    reader("field_reversal/common_receiver/packet")["main"]()
     sender, receiver, ring_exit = carriage["ring"][2:5]
     outside = carriage["field"][0]
 
@@ -126,6 +127,17 @@ def build():
                 "values": [value("Next payee, inward current, either sign", ring_exit),
                            value("Next payee, outward current, either sign", outside),
                            value("Signed change at the shared receiver", "−⅓ / −⅓")],
+            },
+            {
+                "label": "Read the branch from a paid packet",
+                "evidence": "../field_reversal/common_receiver/packet/README.md",
+                "substrate": "Fund both branches in either order. Their first arrival fills a vacancy at 33363969. The second pays for the common crossing to 33360896. Put a distinct mark at the vacancy and on each incoming path.",
+                "observer": "33360896 compares its earlier receipt with the newly delivered page recording which two marks first met. This identifies the second branch with every assignment of the three marks.",
+                "clock": "The common payment reaches 33360896 on its credit 2, or on credit 3 when the field pilot visits it first.",
+                "reading": "The page distinguishes the branch while the receiver gains −⅓ on both orders. Funding a fresh turn repeats the page after the original payment has left.",
+                "values": [value("Second branch decoded", "36 of 36"),
+                           value("Assignments × field settings × orders", "6 × 3 × 2"),
+                           value("Reference removed, incident packets", "identical")],
             },
         ],
     }

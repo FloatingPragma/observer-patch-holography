@@ -32,3 +32,5 @@ There is also a limit that applies to every single receipt on the calibrated cha
 The historical donor, B's older receipt counts or a controller that queries those records can distinguish the preparations and choose a different later operation. Electric charge and an electromagnetic impulse remain uncalibrated on this apparatus.
 
 Run `python3 -IBS read.py` to check the bilateral tickets, both face surveys, paid task panels and controls. Run `python3 -IB acquire.py` with the native dependencies to reacquire both archives on collars three and six. [Reader](read.py) · [Acquisition](acquire.py)
+
+A delivered page now identifies the last funded branch at the same receiver. [Experiment and controls](packet/README.md)

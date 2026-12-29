@@ -67,6 +67,28 @@
           "value": "7.869%"
         }
       ]
+    },
+    {
+      "label": "Place a second aperture after the first",
+      "evidence": "two_apertures/README.md",
+      "substrate": "Send six funded paths toward pole 0. Keep the preparation and first aperture fixed while testing a complementary final aperture and a different final pole.",
+      "observer": "For preparation 1, four paths pass the first aperture. Observer 2181 gets none at final pole 10 and three at pole 3. Preparing directly at 0 gives two at pole 10.",
+      "clock": "A science payment reaches 2181 before its closing clock mark on each hit. The mark also closes every window without a hit.",
+      "reading": "The zero repeats on all five neighbour preparations. Both qubit frames fitted to the single-aperture data predict 1/5 under sharp intermediate preparation. A path-selection account predicts the joint counts.",
+      "values": [
+        {
+          "label": "Forwarded per six, five preparations",
+          "value": "4, 4, 4, 4, 4"
+        },
+        {
+          "label": "Final opposite hits per six",
+          "value": "0, 0, 0, 0, 0"
+        },
+        {
+          "label": "Pooled joint counts reproduced",
+          "value": "576"
+        }
+      ]
     }
   ]
 }

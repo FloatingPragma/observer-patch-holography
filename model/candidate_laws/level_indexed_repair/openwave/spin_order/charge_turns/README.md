@@ -30,3 +30,5 @@ Set $g_j=p_0-(p_j+p_{5-j})/2$. Opposite powers cancel the sine term, leaving $g_
 OW-05, OW-06 and OW-07 retain their conditional grades. The three-turn charge measurement would distinguish an internal weak rotation from a spatial action on a charged target even at the level of populations. Resolving spin ½ and a full-turn phase would still require their own generator or phase-sensitive comparisons.
 
 Run `python3 -IB check.py` with SymPy to verify the identities, the 2181 archive and all twelve terminal measurements. Run `python3 -IB acquire.py` with the candidate's native dependencies to reproduce the complete-sphere books.
+
+Two successive paid apertures on one free flight test the transported orientation on complete Level 3. [Experiment and controls](two_apertures/README.md)
