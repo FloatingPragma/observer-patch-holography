@@ -31,6 +31,8 @@ For the nearest-neighbour chamber, the position commutator gives $d\langle x\ran
 | Half grating | −0.0000039 to +0.0000001 | −0.0000039 to +0.0000039 |
 | Full grating | +3.117683 to +3.117688 | +3.117679 to +3.117688 |
 
+The recoil team used these standing-wave readings with its own one-bin launch and grating measurements to [predict two packets’ finite-impulse inertias](../../../particle_identification/energy/rest_pair/isotope/spatial/differential_recoil/free_coast/two_packets/README.md#a-wave-clock-predicts-both-inertias-independently). Both predictions fit their respective measurements using one kinetic coefficient.
+
 **Scope for OW-30.** The time and phase measurements predict spatial motion of a localized packet on the same mounted kinetic operator. The finite-spaced operator also gives a measurable correction to massive dispersion. The reference repair transmits the observations. Showing which freely repaired excitation carries a comparable phase, and on which independently measured clock and range, remains open. These comparisons also calibrate the chamber interpretation of the OW-02 recoil experiment.
 
 Run `python3 -IBS read.py` to check the exact notebook intervals. Run `python -IB acquire.py` with the reference dependencies to reacquire both levels. [Protocol](PLAN.md) · [Native acquisition and instruments](acquire.py)

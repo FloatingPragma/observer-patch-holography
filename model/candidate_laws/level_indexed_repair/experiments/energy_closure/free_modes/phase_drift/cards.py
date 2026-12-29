@@ -23,7 +23,7 @@ def build():
 
     return {
         "id": "long-wave-motion",
-        "rows": ["OW-30", "OW-02"],
+        "rows": ["OW-02", "OW-30"],
         "title": "Predict a moving packet from two standing waves",
         "preparation": "Remove binding and the drive in the mounted chamber. Time the four longest enrolled waves. On an independent moving packet open two complementary phase ports one bin apart.",
         "scope": "The dynamics and meters are mounted apparatus. Ordinary repair carries the readings on the observers’ own books.",
