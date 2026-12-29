@@ -1,0 +1,32 @@
+# Can a timelike vector current explain the ring's opposed catches?
+
+**On each of three source orientations, the six Level 202 catchers registered 68 antipodal pairs along the source diameter and ten on each other diameter in 320 releases.** Even an arbitrary fixed angular acceptance and unequal source intensities cannot reproduce this contrast with the spin-summed Born angular distribution of a Dirac pair from a transverse timelike vector current. At least one coincidence rate would have to change by five percentage points. The calculation tests a proposed physical interpretation of these prepared work releases. [Bilateral pair records](../../../photon/static_response/target_work/paired_releases/README.md) · [Exact comparison](ring.py)
+
+### What the six catchers received (2a, 2b)
+
+Launch one work unit from each of two opposite ring sites. Each initially empty outer catcher records deliveries on its own credit clock. For the first orientation the sources are 32670721 and 33360896. The aligned receiver pair is 32670726 and 33360903. The other two diameters join 33358343 to 32674310 and 33363974 to 32676871. After clearance, compare which two catchers received a payment. Rotate both sources around the six stations and repeat on the same finite list of openings. Opposite means three places apart in the recorded ring ordering. The regular hexagon and its spatial angles are a proposed geometry. The records give no incident centre-of-mass energy.
+
+| Equal-weight openings per rotation | Aligned pair | Next diameter | Previous diameter | All other catches |
+| --- | ---: | ---: | ---: | ---: |
+| 320 recurrent openings | 68 | 10 | 10 | 232 |
+| All 729 ready-door openings | 189 | 37 | 13 | 490 |
+
+Every joint trial leaves two deposits at distinct near catchers. The last column keeps all other outcomes in the exposure. Each row repeats after either rotation of the source axis. The 320 recurrent openings are those of the earlier [single-grant clock experiment](../../../photon/static_response/mass_support/one_grant/README.md). Each enrolled opening has laboratory-supplied equal weight. These are exact finite counts.
+
+**Two controls locate the contrast.** With both initial doors aimed directly at their respective catchers, every pair of distinct sources deposited at those two catchers in all 81 settings of the other four doors. The checker confirms exactly two payments in each of these 1,215 standards. At the same opening, preparing the two singles on separate restored copies gives 64, 10, 10 on the recurrent diameters and 185, 37, 13 over all openings. Carry forward the six door positions read on the first single, then use the independently recorded second single on that opening. This predicts the actual two catchers in **all 2,187** simultaneous opposed-source releases, in either order. Thus the final contacts are sensitive to all terminal pairs, and the common guide accounts for these yields. Assigning the six terminals to angular bins of one pair-creation process needs its own source, angular and efficiency calibrations.
+
+### A test that permits unknown angles and losses
+
+Consider unpolarized ultrarelativistic annihilating beams, a transverse timelike vector current and inclusive detection of the final spins of pointlike Dirac particles. In the centre-of-mass frame, normalized to its forward value, the Born angular law at a given energy and mass is $1-(\beta^2/2)\sin^2\theta$. It lies between ½ and 1 for every angle, mass and rotation. A positive mixture obeys the same bounds. Changes of kinematics beyond the isolated vector channel, an unqualified beam polarization or a boost into a different detector frame change the comparison. [Geant4 angular distribution, eq. 147](https://geant4.web.cern.ch/documentation/dev/prm_html/PhysicsReferenceManual/electromagnetic/electron_incident/AnnihiToMuPair.html#sampling-of-energies-and-angles)
+
+Let $Y_{ij}$ be the coincidence yield at diameter $j$ from source axis $i$. For a common energy and species mixture across rotated sources and a nonnegative source-independent detector response on final directions and channels, there are positive source intensities $L_i$ and bin integrals $B_j$ such that
+$$
+qL_iB_j\leq Y_{ij}\leq L_i B_j,\qquad q=1/2 .
+$$
+Integrating the pointwise bound against the actual kernel gives this statement even for unequal angular coverage, static migration between bins or arbitrary fixed losses. It requires all other source information accessible to the detector to have identical effects after matching the specimen kinematics. Multiply the three side/forward ratios around either cycle. The unknown bin integrals and source strengths cancel, leaving a minimum product $q^3$. In the more specific regular-hexagon comparison, suppose each narrow bin samples the nominated direction with a fixed gain. At $60^\circ$ the minimum side/forward ratio before that gain is $q=5/8$, so the sharper product bound applies. Finite angular width needs its own integral in that case.
+
+If every cell of a row and its two rotated copies is within $e$ of its measured count, a necessary condition is $S+e\geq q(F-e)$ with $F$ the observed aligned count and $S$ the smaller side count. The 320-opening record needs at least **16/320** raw probability error at arbitrary angles or **20/320** at the proposed 60° setting. At 60° the massless profile with a common normalization gives 48, 30, 30, attaining that latter worst error. On the 729 openings the respective minimum errors are at least $163/2187$ and $841/9477$ per trial. Independently of the numerical angle, the differing 37 and 13 side counts there also rule out agreement of the two cyclic products under an equal-side law with fixed gains.
+
+If additional mechanisms contribute nonnegative counts to each cell, let $a_i$ be the fraction of measured aligned pairs from this vector channel on rotation $i$. The same product gives $(\prod_i a_i)^{1/3}\leq S/(qF)$. On the recurrent openings **at least one** aligned pair can receive at most **5/17** of its counts from this component under the general angular assumptions, or **4/17** at 60°. These are conditional yield fractions. The experiment has no independently identified electromagnetic current, lepton pair or continuum angular detector. A preparation-dependent guide is an observed alternative and precisely violates the requirement that the detector depend only on the emitted pair's kinematics.
+
+Run `python3 -IBS ring.py` here to verify the counts, controls and bounds.

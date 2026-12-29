@@ -2,6 +2,8 @@
 
 **Two inclusive pair yields can determine how many unit-charge lepton species lie below a chosen mass.** They count orthogonal production channels, so two copies with exactly the same mass still contribute twice. On the prepared complete Level 202 sphere, observer 7 and 130 paid stations distinguish three histories of an already funded pair. All **24/24** paired preparations leave exactly two extra deposits. This calibrates recovery of the injected units. The books contain no independently normalized rate for creating pairs from the incident current. [Existing flight and work records](../pairs/work/README.md) · [Replay on their native books](count.py)
 
+A [six-setting extension](angular_scan/README.md) measures the masses as well as their count when one species enters at a time. It includes finite-error forecasts and a test on the Level 202 opposed-source detector.
+
 ### Two energies, one mass cutoff
 
 Compare the inclusive rate into the independently identified charged-lepton sector at centre-of-mass energies \(E\) and \(2E\). Use a timelike electromagnetic vector current and divide each rate by the calibrated strength for one massless, pointlike, unit-charge Dirac pair at that energy. In natural units and the Born approximation a species of mass \(m\) contributes
