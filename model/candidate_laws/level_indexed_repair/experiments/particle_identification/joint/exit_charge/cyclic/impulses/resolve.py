@@ -36,19 +36,43 @@ def tables(signature, shifts):
     return outputs, next_q
 
 
+def dictionary(outputs, step, slots):
+    result = {}
+    for q in range(len(outputs)):
+        word = b"".join(probe(outputs, step, q, slots, i) for i in range(6))
+        assert word not in result, (slots, result.get(word), q)
+        result[word] = q
+    return result
+
+
 def census(signature, shifts):
     out, step = tables(signature, shifts)
-    sizes, cases = Counter(), []
+    sizes = Counter()
     # 0 means no refund on either of the first two hits.
     for slots in product((0, 1, 2), repeat=6):
-        result = {}
-        for q in range(len(out)):
-            word = b"".join(probe(out, step, q, slots, i) for i in range(6))
-            if word in result and len(cases) < 3:
-                cases.append((slots, list(signature)[result[word]], list(signature)[q]))
-            result[word] = q
-        sizes[len(result)] += 1
-    return sizes, cases
+        sizes[len(dictionary(out, step, slots))] += 1
+    return sizes
+
+
+class Meter:
+    """A fresh detector uses only the rim settings and arrivals at the rim."""
+
+    def __init__(self, table):
+        self.out, self.step = tables(table.signature, table.shifts)
+        self.classes = list(table.signature)
+        self.decoders = {}
+
+    def read(self, counts, door, reports):
+        def slot(n):
+            # A rim pays inward at cumulative intake d+1, d+4, ...
+            next_hit = door + 1 + 3 * max(0, (n + 2 - door) // 3) - n
+            assert next_hit >= 1
+            return next_hit if next_hit <= 2 else 0
+
+        slots = tuple(map(slot, counts))
+        if slots not in self.decoders:
+            self.decoders[slots] = dictionary(self.out, self.step, slots)
+        return self.classes[self.decoders[slots][b"".join(map(bytes, reports))]]
 
 
 if __name__ == "__main__":

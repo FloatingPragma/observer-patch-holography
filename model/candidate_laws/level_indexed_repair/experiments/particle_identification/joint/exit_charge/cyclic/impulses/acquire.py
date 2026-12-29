@@ -15,9 +15,13 @@ OLD = runpy.run_path(str(HERE.parent / "acquire.py"))
 LAB, RING, RIM = (OLD[k] for k in ("LAB", "RING", "RIM"))
 MENU = ("", "A", "B", "AA", "BB", "AB", "BA", "AAA", "BBB", "C", "AC", "CA")
 BATCH = {"A": (0, 0, 1, 3), "B": (0, 1, 1, 4), "C": (1, 1, 2, 4)}
+TURN = dict(BATCH, D=(3, 3, 4, 0), E=(3, 4, 4, 1),
+            X=(0, 0, 3, 3), Y=(1, 1, 4, 4), U=(0, 0, 1, 1))
+PAIRS = ("AA", "DD", "BE", "BB", "EE", "AD", "XU", "YU", "AB", "XX", "YY", "UU", "XY")
+TRIPLES = ("AAA", "DBB", "BBB", "EAA", "DDD", "AEE", "EEE", "BDD")
 
 
-def run(width, *, holdout=False):
+def run(width, *, holdout=False, turns=False):
     mesh, ids, stock = OLD["PARENT"]["apparatus"](width)
     address = {i: u for u, i in ids.items()}
     active = [ids[u] for u in RING]
@@ -50,7 +54,8 @@ def run(width, *, holdout=False):
     rows = []
     for serial, h in enumerate(enrolled):
         rotation = (1 + serial % 5) if holdout else 0
-        for offset in ((2,) if holdout else (1, 0)):
+        gates = (1,) if turns else (2,) if holdout else (1, 0)
+        for offset in gates:
             hands = mesh.hand.copy()
             hands[active] = h
             for u, v in zip(RING, RIM, strict=True):
@@ -59,10 +64,12 @@ def run(width, *, holdout=False):
             assert cold.settled and not (cold.debit + cold.credit).any()
             # A common prefix is a single preparation. No probe continues another arm.
             states, science, trials = {"": cold}, {}, {}
-            for arm in MENU:
-                if arm:
-                    ports = [(i + rotation) % 6 for i in BATCH[arm[-1]]]
-                    states[arm], science[arm] = pulse(states[arm[:-1]], ports)
+            for arm in (("", *PAIRS, *TRIPLES) if turns else MENU):
+                for n in range(1, len(arm) + 1):
+                    part = arm[:n]
+                    if part not in states:
+                        ports = [(i + rotation) % 6 for i in TURN[part[-1]]]
+                        states[part], science[part] = pulse(states[part[:-1]], ports)
                 trials[arm] = []
                 for i in range(6):
                     first, one = pulse(states[arm], [i])
@@ -73,14 +80,23 @@ def run(width, *, holdout=False):
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"], ["--holdout"], ["--holdout", "--record"]):
-        raise SystemExit("Use --holdout for the second enrollment, --record to create a missing archive.")
-    followup = "--holdout" in sys.argv
-    data = run(5, holdout=followup)
-    assert data == run(8, holdout=followup)
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--holdout", action="store_true")
+    group.add_argument("--turns", action="store_true")
+    parser.add_argument("--record", action="store_true", help="create a missing archive")
+    args = parser.parse_args()
+    if not __debug__:
+        raise SystemExit("Enable assertions.")
+    data = run(5, holdout=args.holdout, turns=args.turns)
+    assert data == run(8, holdout=args.holdout, turns=args.turns)
     raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
-    archive = HERE / ("second.json.gz" if followup else "books.json.gz")
-    if "--record" in sys.argv and not archive.exists():
-        archive.write_bytes(gzip.compress(raw, mtime=0))
+    name = "turns" if args.turns else "second" if args.holdout else "books"
+    archive = HERE / f"{name}.json.gz"
+    if args.record and not archive.exists():
+        with archive.open("xb") as target:
+            target.write(gzip.compress(raw, mtime=0))
     assert gzip.decompress(archive.read_bytes()) == raw
     print(len(data["rows"]), "openings with rim choice.", len(data["frames"]), "distinct frames.")
