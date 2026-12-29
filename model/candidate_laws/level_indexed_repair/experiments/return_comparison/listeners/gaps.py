@@ -11,8 +11,8 @@ WAITS = runpy.run_path(str(HERE / "waits.py"))
 Contacts = WAITS["Contacts"]
 
 
-def load(radius=0):
-    rows = json.loads(gzip.decompress((HERE / "unaligned.json.gz").read_bytes()))
+def load(radius=0, name="unaligned"):
+    rows = json.loads(gzip.decompress((HERE / f"{name}.json.gz").read_bytes()))
     for row in rows:
         n = row["sizes"][radius]
         for field in ("sites", "names", "doors", "slots"):
@@ -62,16 +62,30 @@ def chart(payments):
     return seen
 
 
+def bracket(times):
+    """Interpolate only between original marks. A full local turn takes at least two steps."""
+    filled = times.copy()
+    for (i, k), (root, t) in times.items():
+        if times.get((i, k+2)) == (root, t+4):
+            point = (root, t+2)
+            if filled.setdefault((i, k+1), point) != point:
+                raise ValueError("Inconsistent bracket")
+    return filled
+
+
 def predict(times, i, j):
     by_date = {point: k for (u, k), point in times.items() if u == j}
+    if len(by_date) != sum(u == j for u, k in times):
+        raise ValueError("Ambiguous mark")
     return {k: by_date.get((root, t+1)) for (u, k), (root, t) in times.items() if u == i}
 
 
-def compare(c):
+def compare(c, interpolate=False):
     for i, j in WAITS["TREE"] + [(5, 0)]:
         times = chart(visible(c, {i, j}))
+        dates = bracket(times) if interpolate else times
         for src, dst in ((i, j), (j, i)):
-            guesses = predict(times, src, dst)
+            guesses = predict(dates, src, dst)
             for k, ticket in c.sent[src, dst]:
                 if 3 <= k <= 15:
                     guess = guesses.get(k)
@@ -81,9 +95,9 @@ def compare(c):
                     yield src, dst, k, guess, actual, local, isolated
 
 
-def score(c):
+def score(c, interpolate=False):
     result = Counter()
-    for i, j, k, guess, actual, local, isolated in compare(c):
+    for i, j, k, guess, actual, local, isolated in compare(c, interpolate):
         result["tested"] += 1
         result["isolated"] += int(isolated)
         result["local_misses"] += int(not local)
@@ -107,3 +121,8 @@ if __name__ == "__main__":
         for row in load(radius):
             counts.update(score(Contacts(row, "fresh")))
         print("radius", radius, dict(counts))
+    for name in ("unaligned", "bracket"):
+        counts = Counter()
+        for row in load(1, name):
+            counts.update(score(Contacts(row, "fresh"), True))
+        print("interpolated", name, dict(counts))

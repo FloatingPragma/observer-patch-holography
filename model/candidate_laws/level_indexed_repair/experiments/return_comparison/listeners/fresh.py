@@ -10,11 +10,11 @@ sys.path.insert(0, str(HERE.parent))
 from acquire import ROOTS, Settlement, mount, prepare  # noqa: E402
 
 
-def collect():
+def collect(reverse=False):
     records = []
     for level, origin in ROOTS.items():
-        for seed in range(1479, 1482):
-            a = prepare(level, seed=seed, stock=1)
+        for seed in (range(1482, 1485) if reverse else range(1479, 1482)):
+            a = prepare(level, seed=seed, stock=1, reverse_priority=reverse)
             a.stock[::2] = 3*a.active[::2]
             a.mask.fill(0)
             bank = Settlement(a).advance()
@@ -25,7 +25,7 @@ def collect():
                 _, ring, pilots, _ = mount(level, origin, phase)
                 sites = ring + pilots
                 sizes = [len(sites)]
-                for _ in range(4):
+                for _ in range(1 if reverse else 4):
                     extra = {int(v) for u in sites for v in a.near[u]
                              if v != a.sink and a.active[v]}
                     sites.extend(sorted(extra.difference(sites)))
@@ -42,16 +42,10 @@ def collect():
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions.")
-    data = collect()
-    file = HERE / "unaligned.json.gz"
-    if sys.argv[1:] == ["--write"]:
-        if file.exists():
-            saved = json.loads(gzip.decompress(file.read_bytes()))
-            for old, new in zip(saved, data, strict=True):
-                for field in ("sites", "names", "doors", "slots"):
-                    assert old[field][:12] == new[field][:12]
-                assert old["arms"]["fresh"]["pages"][:12] == new["arms"]["fresh"]["pages"][:12]
-        file.write_bytes(gzip.compress(json.dumps(data).encode(), mtime=0))
-    else:
+    for reverse, name in enumerate(("unaligned", "bracket")):
+        data = collect(bool(reverse))
+        file = HERE / f"{name}.json.gz"
+        if sys.argv[1:] == ["--write"] and not file.exists():
+            file.write_bytes(gzip.compress(json.dumps(data).encode(), mtime=0))
         assert data == json.loads(gzip.decompress(file.read_bytes()))
-        print("All unaligned notebooks match.")
+        print(name, "notebooks match.")
