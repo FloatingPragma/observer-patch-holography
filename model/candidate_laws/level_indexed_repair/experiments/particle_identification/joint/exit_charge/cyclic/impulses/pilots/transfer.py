@@ -122,6 +122,9 @@ def score(graph, mount, frame, reverse):
         words.append((v, word))
     books = dict(words)
     answer = READER["gate"](books[c], m)
+    if answer in TRIALS:
+        stock, fixed = opening(graph, mount, answer)
+        READER["check_opening"](books, stock, {u: graph[u][d] for u, d in fixed.items()})
     issues, receipts = Counter(), Counter()
     for u, word in books.items():
         for issue, v in word:

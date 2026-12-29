@@ -3,6 +3,8 @@
 from pathlib import Path
 import runpy
 
+import pytest
+
 ROOT = (Path(__file__).parent / "experiments/particle_identification/joint"
         / "exit_charge/cyclic/impulses")
 
@@ -49,6 +51,20 @@ def test_clock_gate_and_independent_bounds():
     total = transfer["check"]()
     for level, n in [(1, 492), (2, 3336)]:
         assert total[level, "correct"] == total[level, "forced"] == n
+
+
+def test_zero_pilot_dates_do_not_certify_the_powered_apparatus():
+    pilots = ROOT / "pilots"
+    local = runpy.run_path(str(pilots / "read.py"))
+    data = local["load"](pilots / "books.json.gz")["1"]
+    # M has first priority. Either direct record puts zero marks before M.
+    cases = {row[5]: row for row in data["rows"]
+             if row[:5] == [0, 19, 45, [7, 19, 45], "direct"]}
+    bare, both = cases["bare"], cases["both"]
+    assert bare[-1] != both[-1]
+    bare[-1], both[-1] = both[-1], bare[-1]
+    with pytest.raises(AssertionError):
+        local["check"](data)
 
 
 def test_later_admission_changes_partner_after_the_same_capture():

@@ -32,6 +32,28 @@ def decode(frame, doors, drains):
     return books
 
 
+def check_opening(books, stock, first):
+    """Audit the apparatus separately from the decision using both books."""
+    for u in books.keys() | stock.keys():
+        word = books.get(u, [])
+        n = stock.get(u, 0)
+        if not word:
+            assert n <= 1
+            continue
+        lead = first.get(u)
+        for issue, v in word:
+            if issue:
+                assert n >= 2
+                if lead is not None:
+                    assert v == lead
+                    lead = None
+                n -= 1
+            else:
+                n += 1
+        # A touched station keeps its last unit. Settlement leaves no surplus.
+        assert n == 1
+
+
 def gate(word, middle):
     """The catcher alone. Require a positive closing contact to report dark."""
     spent = False
@@ -89,6 +111,19 @@ def check(data):
         books = cases[index]
         word = books.get(c, [])
         decision = gate(word, m)
+        stock = dict.fromkeys(ring, 1)
+        stock[a] += int(arm != "dark")
+        if device not in ("bare", "S"):
+            stock[p] = 10
+        if device not in ("bare", "P"):
+            stock[s] = 1
+            stock.update(dict.fromkeys(set(doors[str(s)]) - {c}, 7))
+        cd, sd = doors[str(c)], doors.get(str(s))
+        first = {a: m, m: c if arm == "direct" else tip, tip: m,
+                 c: cd[(cd.index(m) + (device != "early")) % 3]}
+        if s in stock:
+            first[s] = sd[(sd.index(c) + (device == "skip")) % 3]
+        check_opening(books, stock, first)
         totals[device, arm, decision] += 1
         if arm == "dark":
             if device == "both":
