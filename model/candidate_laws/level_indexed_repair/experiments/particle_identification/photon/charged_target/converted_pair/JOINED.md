@@ -36,6 +36,8 @@ Conversely, identifying D with a charge −e electron on this common scale assig
 
 The [two-command comparison at D](ORDER.md) records which order actually occurred. Its independently calibrated coherent counterpart would distinguish the sharp colour-centre sectors.
 
+[Opening P and pricing the next free payment](EXTENDED.md) forces a four-unit response at one further source. It also shows which of three possible recipients can change the sign left at D.
+
 ### Follow the two deposits through the actual flight
 
 For a worker of weight q, the signed reading is q times its priced holding plus an offset for its next door. A payment to a neighbour with weight r advances this offset by q−r. The three increments sum to zero at each worker, using the calibrated gains at exterior exits. The payment subtracts r from its payer and adds r at its recipient. The three ready-door offsets at shared Z are 0, 1 and 2 in this one calibration. For an exterior payment the recipient’s paid count supplies the outgoing term. This fixes the single-event implication to be checked on the original optical cuts. [Single-release tickets and cut-by-cut task prices](paired_star.json.gz)

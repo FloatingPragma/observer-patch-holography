@@ -1,0 +1,7 @@
+# What charge range survives opening the common outlet?
+
+Extend the joined optical detector by P = 32674317 and its two other neighbours K = 32674318 and J = 32674328. Keep the same standards T and Z at +1, C and N at zero. For a portable additive current determined by external paid totals and the interior's future, the two complete turns at Z and P predict P = 3 and K + J = 8. At least one new single-grant response must reach four in magnitude. This is a held test of the interpretation of a source grant as one elementary electric charge.
+
+Warm all ten workers and fund 84 grants at a single worker on otherwise identical copies. Price all ten openings and endings; pair every issue to an actual receiving slot, including the shared exterior recipients. Preserve the old exterior groups A, X, and the pair E,V. The fourth adjustable gain now belongs jointly to K’s private outlet L and J’s private outlet R. The other exterior gains remain zero. Solve the four gains using *only* the original four sources. On this wiring the cost at E is negative and at the W/J outlet it is zero. The predictions are K = 7/2 and J = 9/2. Run the shorter three-grant K and J comparison as well. Repeat on blank, true-flight and last-payer openings.
+
+Check which conclusions survive separating the two new gains. In particular compare the symmetric wiring with another calibrated reading giving K and J four each. Distinguish a source-response range larger than the one-cell charge roster from any assertion about the charge of a freely isolated particle.

@@ -14,6 +14,8 @@ The [six-door face reading](FACE_DEPOSIT.md) changes from 3 to 4 to 3 on B’s r
 
 ### The free flight and the local measurements (2a, 2b)
 
+The [larger outlet and first-payment comparison](EXTENDED.md) follows the same incident flight with D facing each of its three recipients. Paying X leaves +2 at D and delivers −3 to X.
+
 Continue the [counted optical flight](../README.md) through B = 32676891 to T = 32676884. T returns the unit to B, B pays D = 32676894, and D pays vacant N = 32676893. No further science grant enters. Each station records its own issues and receipts. The two original circulation senses and physical collars three and four give the same final comparison on this prepared Level 202 guide. The exterior is parked.
 
 | Last payment | Positive change | Negative change | Only extra holding |
