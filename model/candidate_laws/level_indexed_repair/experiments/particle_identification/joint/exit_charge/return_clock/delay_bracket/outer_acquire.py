@@ -16,7 +16,8 @@ PRIOR, RING, RIM, S, SERVICE = (
 )
 
 
-def acquire(width, roundtrips=False):
+def acquire(width, roundtrips=False, *, after_trial=None):
+    """Replay the original banks and optionally visit a completed trial."""
     mesh, ids, stock = PRIOR["apparatus"](width)
     roster, rows = {}, {}
     names = {i: u for u, i in ids.items()}
@@ -151,6 +152,8 @@ def acquire(width, roundtrips=False):
                         key += f"/{pilot_on}"
                         row.update(ack1=ack1, ack2=ack2)
                     rows[key] = row
+                    if after_trial is not None:
+                        after_trial(key, b, ids, pilot, mount)
     return json.dumps(
         dict(roster=roster, rows=rows), sort_keys=True, separators=(",", ":")
     ).encode()

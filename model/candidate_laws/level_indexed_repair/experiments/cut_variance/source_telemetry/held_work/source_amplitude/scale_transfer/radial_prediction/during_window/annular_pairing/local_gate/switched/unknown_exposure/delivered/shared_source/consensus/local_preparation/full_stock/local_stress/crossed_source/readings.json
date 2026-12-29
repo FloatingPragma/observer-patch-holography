@@ -1,0 +1,288 @@
+{
+  "annulus": {
+    "combinedProgramme": {
+      "attemptsAtK29": 12064,
+      "earlyAtK29": 2784,
+      "perUnitT": {
+        "annulusOrBaselineEntropyLn2Ln3": [
+          76,
+          -48
+        ],
+        "regionalVarianceChanges": [
+          -56,
+          -96
+        ]
+      }
+    },
+    "donorAdmissions": {
+      "eleven-first": [
+        6,
+        7,
+        14,
+        15
+      ],
+      "eleven-other": [
+        2,
+        3,
+        10,
+        11
+      ],
+      "fifth-receipt": [
+        12
+      ],
+      "peer-stamp": [
+        8
+      ],
+      "remainder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15
+      ],
+      "thirteen": [
+        8,
+        9,
+        12,
+        13
+      ],
+      "twelve": [
+        0,
+        1,
+        4,
+        5
+      ]
+    },
+    "recordsAtSharedEndpoints": [
+      [
+        0,
+        1,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        10,
+        11
+      ],
+      [
+        8,
+        9,
+        12,
+        13
+      ],
+      [
+        6,
+        7,
+        14,
+        15
+      ]
+    ],
+    "secondProgramme": {
+      "attemptsAtK5": 1200,
+      "countsByCommonCellAtK5": {
+        "minus": [
+          80,
+          36,
+          120,
+          84
+        ],
+        "plus": [
+          80,
+          44,
+          120,
+          76
+        ],
+        "reference": [
+          80,
+          40,
+          120,
+          80
+        ]
+      },
+      "earlyAtK5": 320,
+      "perUnitT": {
+        "annulusOrBaselineEntropyLn2Ln3": [
+          4,
+          0
+        ],
+        "originalPlacementCountChanges": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -4,
+          0,
+          1,
+          1,
+          4,
+          0,
+          -1,
+          -1
+        ],
+        "regionalVarianceChanges": [
+          -8,
+          0
+        ]
+      },
+      "singleGrantCountsAtK5": [
+        160,
+        120,
+        180,
+        180
+      ]
+    }
+  },
+  "baseline": {
+    "combinedProgramme": {
+      "attemptsAtK29": 12064,
+      "earlyAtK29": 2784,
+      "perUnitT": {
+        "annulusOrBaselineEntropyLn2Ln3": [
+          0,
+          -48
+        ],
+        "regionalVarianceChanges": [
+          -56,
+          -96
+        ]
+      }
+    },
+    "donorAdmissions": {
+      "eleven-first": [
+        6,
+        7,
+        14,
+        15
+      ],
+      "eleven-other": [
+        2,
+        3,
+        10,
+        11
+      ],
+      "fifth-receipt": [
+        12
+      ],
+      "peer-stamp": [
+        8
+      ],
+      "remainder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15
+      ],
+      "thirteen": [
+        8,
+        9,
+        12,
+        13
+      ],
+      "twelve": [
+        0,
+        1,
+        4,
+        5
+      ]
+    },
+    "recordsAtSharedEndpoints": [
+      [
+        0,
+        1,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    ],
+    "secondProgramme": {
+      "attemptsAtK5": 1200,
+      "countsByCommonCellAtK5": {
+        "minus": [
+          80,
+          240
+        ],
+        "plus": [
+          80,
+          240
+        ],
+        "reference": [
+          80,
+          240
+        ]
+      },
+      "earlyAtK5": 320,
+      "perUnitT": {
+        "annulusOrBaselineEntropyLn2Ln3": [
+          0,
+          0
+        ],
+        "originalPlacementCountChanges": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          -1,
+          -1,
+          -4,
+          0,
+          1,
+          1,
+          4,
+          0,
+          -1,
+          -1
+        ],
+        "regionalVarianceChanges": [
+          -8,
+          0
+        ]
+      },
+      "singleGrantCountsAtK5": [
+        160,
+        120,
+        180,
+        180
+      ]
+    }
+  }
+}

@@ -57,6 +57,8 @@ def trial(
     raw,
     symbols,
     reference_count,
+    *,
+    admit=None,
 ):
     budget = Counter(
         {h: 3 * (rig["SEAL"] * n + rig["TOTAL"]) for h, n in wired[2].items()}
@@ -69,7 +71,11 @@ def trial(
     heard = sum((w & 7) >= 3 for w in local)
     assert heard == int(bank.credit[0]) - cold_credit and heard in (4, 7)
     # At this point the controller has observed only 0's completed placement.
-    immediate = heard in POLICIES[policy]
+    if admit is None:
+        immediate = heard in POLICIES[policy]
+    else:
+        sixth = next(islice(bank.journal(0), cut0 + 6, None))
+        immediate = admit(policy, local, sixth)
     take(bank, {h: 2 for h in gates}, limit=0)
     origin = point(bank)
     assert early[0] == 0 and 0 not in early[1:] + late
@@ -171,10 +177,11 @@ def trial(
         frame=report["receiverCredits"],
         paid=paid,
         prefixClasses=saved,
+        **({"sixthForeignCredit": sixth.get("latestForeignCredit")} if admit is not None else {}),
     )
 
 
-def run():
+def run(policies=POLICIES, admit=None):
     archive = json.loads(gzip.decompress((DELIVERED / "reports.json.gz").read_bytes()))
     cold = radial["Settlement"](
         radial["prepare"](202, seed=1500, stock=4, reverse_priority=True)
@@ -194,7 +201,7 @@ def run():
         assert since(base, opening) == previous
         wired = rig["wiring"](sites, gates)
         early, late = (rig["funding"](raw[k]) for k in ("early", "late"))
-        for policy in POLICIES:
+        for policy in policies:
             results[f"{arm}/{mask}/{policy}"] = trial(
                 base,
                 int(opening[0]),
@@ -209,8 +216,9 @@ def run():
                 raw,
                 symbols,
                 {"baseline": 526, "annulus": 527}[arm],
+                admit=admit,
             )
-    assert len(results) == 128
+    assert len(results) == 32 * len(policies)
     return results
 
 

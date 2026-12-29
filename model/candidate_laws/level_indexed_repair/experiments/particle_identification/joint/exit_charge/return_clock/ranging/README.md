@@ -16,3 +16,5 @@ Every row satisfies $2d/c=T-w-T/8$, where $w$ is the middle observer’s wait fr
 A follow-up brackets the two science events using the pilot’s opening mark and its paid acknowledgment. An inertial pilot can bound the proper wait even when the middle observer moves. [One-pilot bound and acceleration control](PILOT.md)
 
 Run `python3 -ISB read.py` here. The reader checks the paid science words against both endpoint books, reads their signs with the existing price calibration, and constructs both timing witnesses and the diverted prefixes using rational arithmetic. [Reader](read.py)
+
+A [third paid timing mark](doppler/README.md) lets the pilot and middle observer compare ratios of local receipt intervals. The intact and dark controls put different bounds on clock regularity under a stationary direct-light interpretation.
