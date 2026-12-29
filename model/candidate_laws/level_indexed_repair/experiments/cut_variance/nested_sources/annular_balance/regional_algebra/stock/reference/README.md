@@ -44,4 +44,4 @@ A [prospective full-support experiment](blocks/README.md) supplied three differe
 
 The [full counted reference was also physically mounted](blocks/FULL.md). All 304 baseline and control slots settled. In three exposure directions the source measurements predict a positive inner-band ratio of 3.819 to 1 to 1 and a zero outer response on the calibrated weak spherical branch. The paid-echo survey has yet to measure those physical means.
 
-Run `python3 -ISB read.py` and `python3 -ISB split.py`. The original shell transfer prediction uses the full sixteen-setting reference.
+Run `python3 -ISB read.py` and `python3 -ISB split.py`. A [three-choice preparation selected on an observer’s clock](sector/README.md) closes one directional entropy balance without imposing equal weights on all sixteen settings. It also gives a [two-band gravity test and a competing ordinary-source prediction](sector/SHELLS.md).
