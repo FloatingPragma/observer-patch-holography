@@ -8,6 +8,10 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "families/chiral_count/flavour/count.py",
+    "families/chiral_count/flavour/mixing.py",
+    "joint/weak_weights/determinant_pair/read.py",
+    "photon/static_response/mass_support/one_grant/flux/read.py",
     "photon/static_response/mass_support/one_grant/read.py",
     "photon/static_response/mass_support/timed_modes/read.py",
     "photon/static_response/mass_support/pair.py",
@@ -348,6 +352,7 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "photon/static_response/mass_support/one_grant/flux/acquire.py",
     "photon/static_response/mass_support/one_grant/acquire.py",
     "photon/static_response/mass_support/timed_modes/acquire.py",
     "photon/static_response/mass_support/paid_modes/acquire.py",

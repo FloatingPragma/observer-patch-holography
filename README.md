@@ -510,9 +510,9 @@ The [paper index](paper/README.md) adds the companion papers on
   list what a law has to establish.
 - **The particle spectrum.** The holographic observers on the level 202 sphere
   have to detect the particles we detect, with the same charges and masses. The
-  gauge and anomaly equations [require three ordinary lepton assignments](model/candidate_laws/level_indexed_repair/experiments/particle_identification/families/chiral_count/RUNNING.md)
-  given three quark families and two bounds on how the weak and hypercharge
-  couplings run. Testing those premises requires common-scale measurements.
+  [gauge and anomaly calculation](model/candidate_laws/level_indexed_repair/experiments/particle_identification/families/chiral_count/flavour/README.md) gives exactly three ordinary left lepton doublets
+  given a three-state flavour measurement and three bounds on the coupling slopes.
+  A conjugate-colour measurement then selects the full three-generation charged roster.
   Observers trace one work unit through a collision. In a mounted chamber they distinguish
   two free packets and predict their unequal recoil from their shapes.
   Identifying individual photons requires a quantum electromagnetic response.

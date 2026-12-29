@@ -4,6 +4,8 @@ Three ordinary quark families can force a **net three colourless weak doublets o
 
 A [second counting theorem](RUNNING.md) replaces the charge ceiling and the colour running with two quantitative bounds on electroweak coupling slopes. Those bounds fix the exact charged content of the integer-charge sector, including possible conjugate pairs. An [absolute-charge test](SUPPORT.md) instead targets the ceiling directly and replays every enrolled three-arm science word.
 
+A [calculation without a quark-family input](flavour/README.md) replaces that input with a three-state multiplicity measurement and bounds on all three gauge couplings. It enumerates every allowed charged roster and identifies the colour observation that selects the ordinary one.
+
 ### Premises at one common scale
 
 Use finite-dimensional unitary representations of the effective group $S(U(3)\times U(2))$, with $Q=T_3+Y$ in units of the elementary charge. Count active left Weyl fields above the symmetry-breaking and relevant mass thresholds in a four-dimensional gauge theory. The matter census saturates the indicated anomaly sums; uncounted sectors or anomaly inflow are outside this implication.
