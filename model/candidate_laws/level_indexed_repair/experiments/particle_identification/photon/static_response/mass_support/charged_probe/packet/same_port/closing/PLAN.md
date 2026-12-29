@@ -1,0 +1,7 @@
+# An exterior count for the two proposed integer readings
+
+On the original unpulsed positive flight, take copies at X's first receipt, Y's first receipt and X's return receipt. Close X alone, Y alone and the pair together. Buy each station's remaining issues through its exterior door, ending with one resident and the same next door on each copy and its quiet bypass. Register the external issues and the supplied grants separately. Repeat with the last issue on a different outside door.
+
+Use the far-ring collector response as the work standard. Count the two terminals beyond ring station 3 positively and beyond 5 negatively, with all others zero. The reflection fixing Y (station 4) predicts zero work gain there. A separate single-source calibration at X sets the common unit. A held comparison of positive flight and quiet bypass predicts local readings (1,0), (1,0), (2,−1) and a regional total of one throughout. On the same bills count a second arrangement with branch weights (2,−2,−2,1,0,1). The existing source calibration selects this arrangement to give the same normalized unit at X and three units at Y. Its middle reading should be (−2,3) and its last (−1,2). Both readings must be computed from actual receipts by the external observers. The electrically relevant choice of unit or meter remains open.
+
+Measure the full same-field comparison on the two translated negative flights, bypass and local-X substitution. Test two orders of service and two collar widths. The dated source books through each sampled cut must reproduce the old experiment.
