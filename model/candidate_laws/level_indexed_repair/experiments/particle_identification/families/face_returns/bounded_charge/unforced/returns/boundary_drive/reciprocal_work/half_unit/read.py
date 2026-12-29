@@ -125,7 +125,8 @@ if __name__ == "__main__":
     deck = json.loads((HERE / "replay.json").read_text())
     assert deck["id"] == "calibrated-circuit-caught-unit" and deck["rows"] == ["OW-01"]
     assert [[v["value"] for v in frame["values"]] for frame in deck["frames"]] == [
-        ["258 / 86", "90 / 256"], ["2 / 3", "1"], ["1 / 1/2", "1 / 3/4", "72 / 72"]]
+        ["258 / 86", "90 / 256"], ["2 / 3", "1"], ["1 / 1/2", "1 / 3/4", "72 / 72"],
+        ["0.52683", "25 / 34"]]
     print("Two conserved, strictly positive stock/collector calibrations pass all three doors.")
     print("A caught unit saves one grant. Its inferred coefficients are 1, 1/2 and 3/4.")
     print("The 3/4 meter also matches all 72 aggregate outlet readings exactly.")
