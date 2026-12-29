@@ -18,6 +18,7 @@ def run():
     for script in (
         "charge/check_halves.py",
         "charge/donors.py",
+        "charge/coverage/exchanged_sources/cards.py",
         "free_flight/verify.py",
         "chamber/verify.py",
         "collection/verify.py",
@@ -29,6 +30,7 @@ def run():
         "annihilation/radiation_work/late_report/cards.py",
         "annihilation/radiation_work/late_report/one_rail/read.py",
         "annihilation/radiation_work/late_report/source_work/clock_bridge/cards.py",
+        "annihilation/radiation_work/late_report/source_work/clock_bridge/peer_period/cards.py",
         "charge_profile/terminal_work/replay.py",
         "meson_comparison/read.py",
     ):

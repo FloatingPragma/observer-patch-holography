@@ -1,0 +1,280 @@
+{
+  "cohorts": [
+    {
+      "group": "discovery",
+      "sender": 13,
+      "receiver": 26,
+      "grants": 1,
+      "grantsWithPeriods": 1,
+      "arrivalGaps": {
+        "3": 2
+      },
+      "marksPerGrant": {
+        "3": 1
+      },
+      "firstException": null
+    },
+    {
+      "group": "discovery",
+      "sender": 26,
+      "receiver": 13,
+      "grants": 1,
+      "grantsWithPeriods": 1,
+      "arrivalGaps": {
+        "3": 2
+      },
+      "marksPerGrant": {
+        "3": 1
+      },
+      "firstException": null
+    },
+    {
+      "group": "later grants",
+      "sender": 13,
+      "receiver": 26,
+      "grants": 28,
+      "grantsWithPeriods": 1,
+      "arrivalGaps": {
+        "3": 1
+      },
+      "marksPerGrant": {
+        "0": 15,
+        "1": 12,
+        "2": 1
+      },
+      "firstException": null
+    },
+    {
+      "group": "later grants",
+      "sender": 26,
+      "receiver": 13,
+      "grants": 28,
+      "grantsWithPeriods": 4,
+      "arrivalGaps": {
+        "1": 2,
+        "2": 1,
+        "3": 1
+      },
+      "marksPerGrant": {
+        "0": 12,
+        "1": 12,
+        "2": 4
+      },
+      "firstException": {
+        "opening": "1503/11",
+        "grant": 41,
+        "first": [
+          [
+            26,
+            2,
+            660
+          ],
+          1975,
+          1982
+        ],
+        "second": [
+          [
+            26,
+            2,
+            661
+          ],
+          1978,
+          1983
+        ]
+      }
+    },
+    {
+      "group": "other openings",
+      "sender": 13,
+      "receiver": 26,
+      "grants": 4096,
+      "grantsWithPeriods": 383,
+      "arrivalGaps": {
+        "2": 4,
+        "3": 403
+      },
+      "marksPerGrant": {
+        "0": 2197,
+        "1": 1516,
+        "2": 367,
+        "3": 8,
+        "4": 8
+      },
+      "firstException": {
+        "opening": "1501/14",
+        "grant": 7,
+        "first": [
+          [
+            13,
+            0,
+            642
+          ],
+          1921,
+          1900
+        ],
+        "second": [
+          [
+            13,
+            0,
+            643
+          ],
+          1924,
+          1902
+        ]
+      }
+    },
+    {
+      "group": "other openings",
+      "sender": 26,
+      "receiver": 13,
+      "grants": 4096,
+      "grantsWithPeriods": 638,
+      "arrivalGaps": {
+        "1": 74,
+        "2": 120,
+        "3": 489
+      },
+      "marksPerGrant": {
+        "0": 1757,
+        "1": 1701,
+        "2": 609,
+        "3": 13,
+        "4": 16
+      },
+      "firstException": {
+        "opening": "1499/0",
+        "grant": 20,
+        "first": [
+          [
+            26,
+            2,
+            643
+          ],
+          1925,
+          1940
+        ],
+        "second": [
+          [
+            26,
+            2,
+            644
+          ],
+          1928,
+          1942
+        ]
+      }
+    },
+    {
+      "group": "other placements",
+      "sender": 13,
+      "receiver": 26,
+      "grants": 960,
+      "grantsWithPeriods": 86,
+      "arrivalGaps": {
+        "3": 104
+      },
+      "marksPerGrant": {
+        "0": 512,
+        "1": 362,
+        "2": 68,
+        "3": 18
+      },
+      "firstException": null
+    },
+    {
+      "group": "other placements",
+      "sender": 26,
+      "receiver": 13,
+      "grants": 960,
+      "grantsWithPeriods": 152,
+      "arrivalGaps": {
+        "1": 33,
+        "2": 17,
+        "3": 131
+      },
+      "marksPerGrant": {
+        "0": 432,
+        "1": 376,
+        "2": 130,
+        "3": 15,
+        "4": 7
+      },
+      "firstException": {
+        "opening": "1503/0",
+        "grant": 5,
+        "first": [
+          [
+            26,
+            2,
+            632
+          ],
+          1891,
+          1916
+        ],
+        "second": [
+          [
+            26,
+            2,
+            633
+          ],
+          1894,
+          1917
+        ]
+      }
+    }
+  ],
+  "grant36Brackets": {
+    "0": [
+      [
+        1928,
+        1932
+      ],
+      [
+        1928,
+        1932
+      ],
+      [
+        1930,
+        1932
+      ],
+      [
+        1930,
+        1932
+      ],
+      [
+        1933,
+        1934
+      ],
+      [
+        1933,
+        1934
+      ]
+    ],
+    "47": [
+      [
+        1902,
+        1903
+      ],
+      [
+        1902,
+        1903
+      ],
+      [
+        1905,
+        1906
+      ],
+      [
+        1905,
+        1906
+      ],
+      [
+        1908,
+        1909
+      ],
+      [
+        1908,
+        1909
+      ]
+    ]
+  }
+}
