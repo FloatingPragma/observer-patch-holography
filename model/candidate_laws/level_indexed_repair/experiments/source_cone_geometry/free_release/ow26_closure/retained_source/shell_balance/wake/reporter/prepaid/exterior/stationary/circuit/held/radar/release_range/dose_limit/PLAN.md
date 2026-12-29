@@ -1,0 +1,3 @@
+# Held dose and limiting sign
+
+Use exactly the existing C3/0/20 and blank/0/20 columns and their identified route 20 → 115 → 124, with C as the reference. Before inspecting larger doses, register 384 grants per payer and both finite collars (widths 14 and 18). Compare both signed changes in squared reciprocal work range to C; full-dose variation may be small. Solve for the grounded large-dose limits on each actual contact graph, with an independently verifiable residual or exact bound. A fixed finite graph and absorbing boundary are part of the test. The source and its vacancy control retain their own independent work prices.
