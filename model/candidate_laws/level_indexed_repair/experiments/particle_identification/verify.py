@@ -8,6 +8,8 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "photon/polarization/flight_analyser/complementary/passive/qubit_fraction/read.py",
+    "families/face_returns/signed/double_interval/read.py",
     "photon/static_response/mass_support/mixed_response/read.py",
     "photon/static_response/mass_support/charged_probe/read.py",
     "photon/static_response/mass_support/charged_probe/packet/read.py",

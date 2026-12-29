@@ -25,3 +25,5 @@ For the complete set of visits, three reporters, 33363969, 33360896 and 32674305
 The minimum-panel search used the complete ensemble. As a coverage check, a lookup calibrated on the 331 visits for which the sum of initial door indices is nonzero modulo three predicts the sign on 166 of the other 168 visits. It abstains on the two previously unseen readings. Those counts refer to visits and can include several visits during one release. The construction identifies a workable signed-source comparison for the stated detector, without an electromagnetic or mass calibration.
 
 Run `python3 -IBS read.py` to reproduce the complete finite survey and `python3 -IB acquire.py` to repeat all releases with the native dependencies.
+
+Two sources each return in two payments and move to another station in four. An independent equal-duration reading would test stationary pure-flavour evolution on this opening. [Comparison and replay](double_interval/README.md)
