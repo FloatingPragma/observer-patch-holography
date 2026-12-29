@@ -8,6 +8,9 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "propagation/ordinary_front/single_issue/unprepared/concurrent_clock/segment/range/calibration.py",
+    "propagation/ordinary_front/single_issue/unprepared/concurrent_clock/segment/range/read.py",
+    "families/face_returns/bounded_charge/unforced/returns/in_flight_response/read.py",
     "photon/loss/work/frequency/colour_batches/arrival_train/read.py",
     "energy/rest_pair/isotope/spatial/recoil/read.py",
     "families/face_returns/bounded_charge/unforced/returns/remote_probe/origin/adaptive/read.py",
@@ -304,6 +307,9 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "propagation/ordinary_front/single_issue/unprepared/concurrent_clock/segment/range/held.py",
+    "propagation/ordinary_front/single_issue/unprepared/concurrent_clock/segment/range/acquire.py",
+    "families/face_returns/bounded_charge/unforced/returns/in_flight_response/acquire.py",
     "photon/loss/work/frequency/colour_batches/arrival_train/acquire.py",
     "energy/rest_pair/isotope/spatial/recoil/acquire.py",
     "families/face_returns/bounded_charge/unforced/returns/remote_probe/origin/adaptive/acquire.py",
@@ -550,6 +556,7 @@ if __name__ == "__main__":
     if native:
         for script in ACQUISITIONS:
             replay(script)
+        replay("families/face_returns/bounded_charge/unforced/returns/in_flight_response/acquire.py", "--onward")
         replay("families/face_returns/bounded_charge/reach/check.py", "--native")
         replay("propagation/ordinary_front/single_issue/absorbers/levels.py", "--native")
         replay("joint/pair_line/return_scan/guide_work.py", "--native")

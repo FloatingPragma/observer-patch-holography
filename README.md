@@ -501,11 +501,12 @@ The [paper index](paper/README.md) adds the companion papers on
   have to detect the particles we detect, with the same charges and masses. The
   theorems give the algebra of the Standard Model forces for a supplied
   response of the ports and say which lasting patterns observers can tell
-  apart. On the repair law, observers follow one extra unit
-  through its whole trip, and the
+  apart. Observers follow one free work unit from issue to capture. In a
+  mounted chamber they measure the inertia of three orbital preparations.
+  Identifying individual photons and determining rest-mass ratios of different
+  charged leptons remain open. The
   [particle register](model/candidate_laws/level_indexed_repair/experiments/particle_identification/README.md)
-  records which kinds they can tell apart. Which patterns are the electron,
-  the quarks and the rest, with their measured masses, is open.
+  gives the measurements and controls.
 - **The 31 OpenWave criteria.** [OpenWave](https://github.com/openwave-labs/openwave)
   tests models of physics on 31 readings, from the charge of the electron to
   the extra gravity of galaxies, and its maintainers award the marks. Passing
