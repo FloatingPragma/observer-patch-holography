@@ -83,3 +83,10 @@ def test_unknown_launch_gap():
     excluded, counts = isolated("composite/gaps.py")
     assert literal_eval(excluded) == {"no first arm": 11, "ambiguous": 10}
     assert literal_eval(counts) == (36000, 37, 739, 39)
+
+
+def test_common_reference_includes_the_changed_hand():
+    counts, = isolated("composite/donors.py")
+    assert literal_eval(counts) == {
+        "prepared": 160, ("V", False): 638, ("Z", False): 382, ("Z", True): 256,
+    }

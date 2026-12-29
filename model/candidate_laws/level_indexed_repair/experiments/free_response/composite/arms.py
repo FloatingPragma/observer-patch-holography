@@ -1,7 +1,7 @@
 """Two outgoing arms selected on the working contacts before release."""
 
 from collections import deque
-from itertools import combinations_with_replacement, product
+from itertools import combinations, combinations_with_replacement, product
 from pathlib import Path
 import runpy
 
@@ -38,6 +38,16 @@ def trials(gaps=False):
 
 def radii(level):
     return {1: (5, 8), 2: (8, 20)}.get(level, (8, 24))
+
+
+def donor_cases(level, radius, priority):
+    for arm in "WVZ":
+        yield arm, "WUXCY", [(0, "WW")] if arm == "W" else [(0, "W" + arm), (2, arm + "W")]
+    if (level, radius, priority) == (1, 5, 0):
+        for n in range(6):
+            for pattern in combinations(ROLES, n):
+                for arm in "WVZ":
+                    yield arm, "".join(pattern), [(0, "W" + arm)]
 
 
 def explore(starts, neighbours, depth, blocked=()):

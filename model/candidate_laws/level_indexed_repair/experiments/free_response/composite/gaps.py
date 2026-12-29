@@ -105,6 +105,10 @@ def verify():
             assert ((9, ("C", 1)) in record[1][1]) == (site == "WW")
             if gap == 0 and site in controls:
                 assert project(*record) == controls[site]
+            if gap == 0 and site == "XZ":
+                # V never acts. A different first door at V cannot change
+                # either outward flight, even if it carries a different price.
+                assert trace == (("X", "K"), ("Z", "L"))
             counts[gap] += 1
             observed[project(*record)].add((site, gap))
     assert counts == Counter({j: 4000 for j in (*range(8), "serial")})

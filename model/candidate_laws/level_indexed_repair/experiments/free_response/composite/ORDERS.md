@@ -8,6 +8,9 @@ three-valued sign for every input. Two further receivers repeat that
 comparison downstream. These are prepared flights on level-indexed
 repair v0.1. The final law remains open.
 
+[Changing a neighbour's first door](DONORS.md) makes another preparation
+give the same report. The opening is essential to identifying the donor.
+
 ## 2a · What the receivers need
 
 The [earlier guide](FORWARD.md) lost the sign on some staggered launches.
