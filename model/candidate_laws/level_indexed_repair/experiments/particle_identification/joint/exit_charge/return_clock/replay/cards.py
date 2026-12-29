@@ -60,6 +60,16 @@ def build():
     reader("field_reversal/common_receiver/packet")["main"]()
     sender, receiver, ring_exit = carriage["ring"][2:5]
     outside = carriage["field"][0]
+    pilot_lab = "../cyclic/impulses/pilots"
+    pilot_controls = reader(pilot_lab)["verify"]()
+    pilot_transfer = reader(pilot_lab, "transfer.py")
+    pilot_counts = pilot_transfer["check"]()
+    trials = sum(pilot_counts[level, "correct"] for level in (1, 2))
+    arms = pilot_transfer["TRIALS"]
+    assert arms == ("direct", "return", "dark") and trials % len(arms) == 0
+    per_arm = trials // len(arms)
+    pump_blanks = sum(pilot_controls["S", "dark", decision]
+                      for decision in ("direct", "return", "dark", "silent"))
 
     def return_count(guide, setting, source):
         arm = settings["cases"][f"{guide}/{setting}/{source}"]
@@ -167,6 +177,18 @@ def build():
                                  ", ".join(f"{first}/{second}" for first, second in watch_settings)),
                            value("Initiator gaps, first / reverse", f"{gaps[0]} / {gaps[1]}"),
                            value("Answering trials checked", sum(timings.values()))],
+            },
+            {
+                "label": "[OW-03] Identify a return on the catcher's first exchange",
+                "evidence": "../../cyclic/impulses/pilots/README.md",
+                "substrate": "Separate preparation on complete Levels 1 and 2. Start the catcher empty. Two funded neighbours send clock marks. Compare a direct flight, one extra round trip and a source-off blank.",
+                "observer": "If the catcher pays the middle station first, it records a blank. If the middle pays first, an earlier payment by the catcher identifies a return. With no earlier payment it records a direct flight. Silence leaves the window open.",
+                "clock": "On active flights both clocks give zero corrected marks for direct and one for return. Both follow the repair service rhythm. The proper time per mark remains unmeasured.",
+                "reading": "The catcher identifies the extra trip from its own payment order. In a separate control with only the pump-fed clock, the pumps can power the entire return while the launch grant is off.",
+                "values": [value("Correct direct / return / blank", " / ".join([f"{per_arm:,}"] * len(arms))),
+                           value("Correct first exchanges, complete spheres", f"{trials:,} of {trials:,}"),
+                           value("Pump-only control, blanks read as returns",
+                                 f"{pilot_controls['S', 'dark', 'return']} of {pump_blanks}")],
             },
         ],
     }
