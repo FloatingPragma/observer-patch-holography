@@ -8,6 +8,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    ("charged_target/read.py",),
     ("charge_assay/read.py",),
     ("field_release/flight_probe/read.py",),
     ("flight_field_energy/read.py",),
@@ -67,6 +68,7 @@ READERS = (
     ("angular_aperture/work/read.py",),
 )
 ACQUISITIONS = (
+    ("charged_target/acquire.py",),
     ("charge_assay/acquire.py",),
     ("field_release/flight_probe/acquire.py",),
     ("flight_field_energy/acquire.py",),

@@ -70,6 +70,8 @@ On [two successive circuits](charge/circulation/README.md), one extra unit gives
 
 ## Photon
 
+The counted optical release triggers an independently assayed local pair of opposite ternary changes. The original optical face readings and the target response can be varied independently. [Same flight and measured target](photon/charged_target/README.md)
+
 On the 1940 flight the paid shutter tasks locate the deposit. A conserved charge meter restricted to the tested 48-contact collar and the grounded additive class gives zero for every possible stock weight there. Its silence therefore leaves electric neutrality open. [Charge sensitivity and positive control](photon/charge_assay/README.md)
 
 After a counted flight, a second independent release lands at a different catcher, even when delayed until the first capture. Changing a single guide door reproduces its path. Equal readings of both measured face circulations also admit opposite destinations. [Two releases and three catchers](photon/field_release/flight_probe/README.md)
@@ -117,6 +119,8 @@ The same launcher with the same +1 conserved reading can pay any of three final 
 When two inputs meet twice, observers recover both source readings after the two tasks from [two completed books or three local clocks](charge/loop/local/CLOCK.md) on all 247 pairs of launch sites. For arrivals together, four ways of matching incoming to outgoing excesses still fit the tickets. Exchanging the two arms at fixed output pairing would change a scalar propagation phase by the difference of the couplings times the loop phase. The actual hand increments give zero around the loop. [Identities at two meetings](charge/loop/README.md)
 
 ## Electron, muon and tau
+
+Both newly emitted branches save a grant on a witnessed payment back to their common source. Distinct prices before emission explain the difference in return cost. A three-source transfer response has finite memory on every enrolled receiver’s receipt clock. [First-contact recoil test](joint/exit_charge/return_clock/two_products/order_balance/first_recoil/README.md) · [Measured response and frequency control](families/transfer_memory/README.md)
 
 On a retained candidate capture, a later payment switches its assigned recoil partner. At a common receiver two low deposits pay a task that either high alone cannot. Equal-energy standards on four stable additive channels would bound their stopping-energy ratio below four. [Switch after capture](joint/exit_charge/return_clock/two_products/order_balance/late_reference/README.md) · [Common receiver and standards](joint/exit_charge/return_clock/two_products/order_balance/pooled_threshold/README.md)
 
