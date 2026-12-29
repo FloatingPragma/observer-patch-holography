@@ -106,7 +106,58 @@ def calibration(cold, ids, roster, p, x, y):
     return trials
 
 
+def calibration_region(width):
+    from acquire import SITES
+
+    data = {"rosters": [{}, {}], "edges": {}, "triples": {}}
+    cover = set(SITES)
+    for _ in range(width):
+        cover.update({v for u in cover for v in physical.chart(u)})
+    base = physical.native_map(cover)
+    ids = {2 * h + lane: 2 * n + lane for n, h in enumerate(base.names)
+           for lane in (0, 1)}
+    stock = np.zeros_like(base.stock)
+    hand = base.hand.copy()
+    for u in SITES:
+        stock[ids[u]] = 1
+        hand[ids[u]] = (u // 8 + u) % 3
+    for rev, roster in enumerate(data["rosters"]):
+        priority = base.priority.copy() if rev else np.sort(base.near, axis=1)
+        priority[priority == base.sink] = -1
+
+        def trial(w, k, grants, opening):
+            directions = hand.copy()
+            directions[ids[w]] = k
+            cold = physical.Settlement(
+                replace(base, hand=directions, stock=stock, priority=priority)
+            ).advance()
+            assert cold.settled and not cold.credit.any()
+            end, issue = measure(cold, ids, grants, roster)
+            close = measure(end, ids, sorted(SITES), roster)[1]
+            row = dict(issue=issue, close=close["books"])
+            if opening:
+                row["opening"] = measure(cold, ids, sorted(SITES), roster)[1]["books"]
+            return row
+
+        for w in sorted(Q):
+            doors = physical.chart(w)
+            for k, u in enumerate(doors):
+                if u in SITES:
+                    data["edges"][f"{rev}/{w}/{k}"] = [
+                        trial(w, k, [w], False), trial(w, (k + 1) % 3, [u], False)
+                    ]
+            if set(doors) <= SITES:
+                a, b, c = doors
+                data["triples"][f"{rev}/{w}"] = [
+                    trial(w, 0, [w, b, c], True), trial(w, 2, [w, w, b], True),
+                    trial(w, 1, [w, w, w], True),
+                ]
+    return json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
+
+
 def make(width, extra):
+    if extra is calibration_region:
+        return calibration_region(width)
     data = {"rosters": [{}, {}], "trials": {}}
     for p, x, y in geom["places"](Q):
         cover = set(x + y + (p,))
@@ -143,7 +194,8 @@ def make(width, extra):
 if __name__ == "__main__":
     if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
         raise SystemExit("Enable assertions. Use --record to create the missing archive.")
-    for extra, name in ((calibration, "junction_price"), (followup, "junction_return"),
+    for extra, name in ((calibration_region, "junction_region"),
+                        (calibration, "junction_price"), (followup, "junction_return"),
                         (None, "junction")):
         raw = make(4, extra)
         assert make(7, extra) == raw

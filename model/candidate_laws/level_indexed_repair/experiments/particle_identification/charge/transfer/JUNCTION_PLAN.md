@@ -108,3 +108,25 @@ immediately after the first issue batch. Measure W's cold
 prices independently and compare both the full encounter
 and the subsequent S then B inquiries. Use both arms in turn
 and the same WC reference.
+
+## A connected region with uncertain initial directions
+
+The three-grant examples suggest an exclusion for any external
+payment experiment with unknown initial hands. As a check put
+one resident at each of the 85 stations in the calibrated region.
+Leave all other registers vacant. Use both receiving priorities.
+
+* On each internal edge compare one grant at the even payer,
+  ready to pay the odd neighbour, with a direct grant at the
+  neighbour and the payer already facing the following door.
+  Predict identical compact entries outside the two stations
+  and identical subsequent payments.
+* At every even station with three working neighbours, designate
+  A, B and C by physical order. Repeat the three-grant table with
+  B and C now occupied. Predict the same outside agreement and
+  identical new books from a closing challenge at all 85 stations.
+* Retain a separate opening challenge on a disposable copy.
+  Predict that just the aggregate ternary door offset before
+  admission suffices, together with the closing challenge, to
+  reconstruct each amount added modulo three. Test each prediction
+  against the withheld address list of grants.

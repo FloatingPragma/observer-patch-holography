@@ -91,12 +91,12 @@ def prepared(p, x, y, turned=None, empty=None):
 def segment(roster, start, *steps, later=None):
     """Check unmarked payment words independently. No scheduling data enter a reader."""
     stock, last = (part.copy() for part in start)
+    # Full mixed-lane trials begin on zero. Retain the next lane at
+    # clearance, since the two final silent visits preserve the phase.
+    lane = 0
     for step in steps:
         logs = defaultdict(bytearray)
         stock.update(step["grants"])
-        lane = 0
-        # A fresh opening starts on zero. Every post-clearance query funds
-        # only one lane, so an initial silent visit gives identical words.
         remaining = sum(len(raw) // 2 for raw in step["books"].values())
         while any(n > 1 for n in stock.values()):
             incoming = defaultdict(list)
@@ -323,7 +323,61 @@ def recalibrate(p, x, y, arm, ref, early, extra, price, ends, order2, order3):
     assert increments == {0, 1, 2} and replies[0] == replies[1] == replies[2]
 
 
+def region():
+    """Compare single grants across every edge and restore the sign on triples."""
+    raw = gzip.decompress((HERE / "junction_region.json.gz").read_bytes())
+    assert sha256(raw).hexdigest() == "91b5447118b6e831e2334611b08a09702fc473a7c1d166e0488b070f5e98912d"
+    data = json.loads(raw)
+    offsets = launch["shifts"]
+    sites = set(offsets)
+    connected = {min(sites)}
+    for _ in sites:
+        connected.update(v for u in tuple(connected) for v in near(u) if v in sites)
+    assert connected == sites
+    assert len(data["edges"]) == 210 and len(data["triples"]) == 66
+    assert len(data["rosters"]) == 2
+
+    def meter(books):
+        return sum(table[next(op for op in bytes.fromhex(books[str(u)]) if op < 3)]
+                   for u, table in offsets.items()) % 3
+
+    def match(rows, w, variants, hidden, full):
+        assert len({outside(r["issue"]["books"], hidden) for r in rows}) == 1
+        assert all(r["close"] == rows[0]["close"] for r in rows)
+        final, readings = [], set()
+        for row, (k, grants) in zip(rows, variants, strict=True):
+            last = {u: (u // 8 + u - 1) % 3 for u in sites}
+            last[w] = (k - 1) % 3
+            start = Counter(sites), last
+            closing = dict(grants=sorted(sites), books=row["close"])
+            assert row["issue"]["grants"] == grants
+            final.append(segment(roster, start, row["issue"]))
+            segment(roster, start, row["issue"], closing)
+            if full:
+                segment(roster, start, dict(grants=sorted(sites), books=row["opening"]))
+                prediction = (meter(row["close"]) - meter(row["opening"])) % 3
+                readings.add(prediction)
+                assert prediction == sum(q.get(u, 0) for u in grants) % 3
+        assert all(end == final[0] for end in final)
+        if full:
+            assert readings == {0, 1, 2}
+
+    for rev, roster in enumerate(data["rosters"]):
+        launch["check_roster"](roster, rev)
+        for w in q:
+            for k, u in enumerate(near(w)):
+                if u in sites:
+                    rows = data["edges"][f"{rev}/{w}/{k}"]
+                    match(rows, w, [(k, [w]), ((k + 1) % 3, [u])], {w, u}, False)
+            if set(near(w)) <= sites:
+                _, b, c = near(w)
+                variants = [(0, [w, b, c]), (2, [w, w, b]), (1, [w, w, w])]
+                match(data["triples"][f"{rev}/{w}"], w, variants, {w, b, c}, True)
+    return len(sites)
+
+
 def audit():
+    assert region() == 85
     data, controls, prices = map(archive, HASHES)
     sites, signs = set(), Counter()
     for p, x, y in geom["places"](q):

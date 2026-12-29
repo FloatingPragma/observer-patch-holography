@@ -64,14 +64,43 @@ This works on all 72 solo trials. Reversing the grants or combining them leaves 
 
 Even an adaptive choice of one outside grant cannot always do this. WW/WC, WW/CC and WC/CC give the same initial exterior books, with X named first. At every outside grant site at least two of these three possibilities still agree in all new outside books. The [reader](junction_read.py) checks 27 sites for each of the 180 nonempty releases, covering every occupied outside site. A grant anywhere else outside fills a vacancy silently. Two is therefore the exact worst-case cost for identifying the joint settings in this protocol. The bound concerns additional grants, with the original books available. It says nothing about a clock period or an energy in physical units.
 
+## 1 and 2a · What the opening must retain
+
+**One three-valued opening record is necessary in the worst case and sufficient for this meter**, provided the closing assay is available. The lower bound allows any response to additional grants decided from outside compact books. The reader lacks the old private books inside the release region. A station that remembers and reports its own earlier direction can of course supply that information. The upper bound counts the size of the aggregate retained from calibration. It makes no claim that collecting the reports costs one payment.
+
+### A bound for any connected set of possible launch sites
+
+Take a connected set of working registers, each starting with one resident. Outside it allow a common empty or singly occupied background. Assume ordinary unmarked service, a lane-zero start and fixed priorities. Allow the initial directions inside to vary without telling the outside reader. Fix the total number of grants in one batch to one, two or three. Suppose a reader must determine a function of their locations for **every** permitted choice of initial directions from the outside compact histories and any common subsequent payment inquiries.
+
+That function must be constant. To see why, move a single grant across any inside contact. Name its even end U and its odd end V. Keep the remaining grants the same. Suppose \(m\) others are at U. In the case with the extra grant at U, point U at V. In the case with it at V, point U at the door just after V. Keep the other hands fixed. The first even visit has room for \(m+1\le3\) issues. U in the first case pays V and then the very same \(m\) doors as in the second. V gets the extra unit either way before its first issue. All resulting hands and holdings agree. The two old books that can differ are inside. Even if one first visit was silent, V is now funded, so the first odd visit pays and resets the clearance counter in both runs. The induction above applies.
+
+Move grants one contact at a time to relate any two distributions of that total. The initial directions used for one comparison may differ from those in the next. The conclusion follows by equality of the required **answer** across each edge. It does not assert one common history for every distribution. The proof uses the three-issue limit and makes no assumption that the reader or the desired function is additive. A fixed calibrated apparatus, marked reports and access to the private launch notebooks change the question.
+
+The same conclusion holds for any finite total if each even register receives at most three grants at admission. Consider two allowed distributions. Take a simple path from a location with excess grants relative to the second distribution to one with a deficit. Choose the last occupied vertex before the deficit, move one of its grants through the intervening empty vertices to the deficit, and repeat towards the start to fill the vacancy just created. This leaves the intermediate amounts unchanged and never exceeds an even register's capacity. Each edge comparison still has \(m\le2\). These moves compare alternative openings. They say nothing about moving the grants after release.
+
+### Sharp cost on the measured region
+
+Use the 36 nonzero stock coefficients and their 49 working neighbours. They form one connected region with 105 internal contacts. At 33 of the even stations the three neighbours all work. Use the three-grant table there but now start **each** of B and C with one resident too. Each gets one more unit either directly or in the first visit. The common continuation still follows. The closing observations agree for all three possible increments, so fewer than three possible calibration messages cannot distinguish them.
+
+For the converse, at a cleared comparison every one of the 85 residents is still present. No station can pay its last unit. On a disposable copy grant one unit to each. Even if a station receives before its first issue, the door on that issue is the one it had at the comparison. Using the [calibrated door offsets](../CLASSIFICATION.md), retain only
+
+\[
+D=\sum_{u} b_u(\text{first paid door at }u)\pmod 3 .
+\]
+
+Subtract the opening \(D\) from the closing \(D\). The weighted stocks agree at both ends, every payment cancels between its two accounts and exterior weights vanish. The difference therefore equals the added sign for **any** intervening grants that reach clearance under this calibration. The two assays run on separate copies. An individual observer needs access to the pooled reports to form this aggregate.
+
+At both receiving priorities, all 210 paired single-grant comparisons agreed outside the two endpoints and on the subsequent challenge. All 66 groups of three gave identical closing challenge books within each group. The two assay readings recovered all 198 added signs. These tests use all 85 residents, separately from the two-arm experiments with vacant stations.
+
 ## Reproduction and limits
 
-Run `python3 -IBS junction_read.py` here for the independent payment replay, price checks, single-grant exclusions and both decoders. Run `python3 -IB junction_acquire.py` with NumPy and a C compiler for the [native acquisition](junction_acquire.py). Empty exteriors with four and seven extra layers give identical data. SHA-256 values refer to uncompressed archives.
+Run `python3 -IBS junction_read.py` here for the independent payment replay, price checks, single-grant exclusions, both decoders and the connected-region check. Run `python3 -IB junction_acquire.py` with NumPy and a C compiler for the [native acquisition](junction_acquire.py). Empty exteriors with four and seven extra layers give identical data. SHA-256 values refer to uncompressed archives.
 
 | Records | SHA-256 |
 |---|---|
 | [Original comparisons](junction.json.gz) | `835f540bbb49bedf336885a40d15ff1f8fc2c31ec6ac7743185be25356818db7` |
 | [Two-grant decision and rotated sources](junction_return.json.gz) | `06b07a521142ab4653c7087fe10626b36c13427dab813a213689690726a8d48a` |
 | [Calibration and credit-triggered controls](junction_price.json.gz) | `29fdbc755d20046aa46c272ceb2b6fb68bf53c076ee1f446228e64a0e7da29e6` |
+| [All 85 calibration stations](junction_region.json.gz) | `91b5447118b6e831e2334611b08a09702fc473a7c1d166e0488b070f5e98912d` |
 
 The counts are exact comparisons of related preparations. They give no error rate for a new population. The reference establishes relative arrival order on a supplied apparatus. A physical clock still needs independent duration calibration. The two probes identify how a source was funded. A species measurement would have to survive changes of that apparatus and predict the behaviour of the excitation away from the source.
