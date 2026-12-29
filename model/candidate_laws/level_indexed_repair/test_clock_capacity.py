@@ -121,3 +121,19 @@ def test_physical_corners(reader):
         else:
             assert CASE[202][index][0] > expected[1]
     assert 3205 > 4 * 744
+
+
+def test_collector_residues(reader):
+    controls = run_path(str(ROOT / "levels.py"))
+    bands = dict(controls["compare"]())
+    assert bands == {
+        0: ((3325, 3585), (785, 853)),
+        1: ((3223, 3478), (778, 846)),
+        2: ((3205, 3456), (683, 744)),
+        3: ((2016, 2188), (713, 775)),
+        4: ((3099, 3348), (683, 746)),
+        5: ((2532, 2752), (698, 762)),
+        6: ((2589, 2811), (667, 730)),
+        7: ((1854, 2018), (695, 758)),
+    }
+    assert bands[199 % 8][0][1] < min(bands[l % 8][0][0] for l in (198, 200))

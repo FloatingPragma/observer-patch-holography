@@ -238,11 +238,79 @@ by solving for a point source and adding or subtracting
 a small multiple of the solution for a uniform source.
 The final checks and sums use integers.
 
+## A dip that repeats every eight levels
+
+At observer 0 the count **must fall from Level 198 to
+199 and rise from 199 to 200**, for every choice of
+initial directions. At fixed Level 202, changing the
+collector addresses alone forces the same ordering
+of counts. The following intervals are predictions
+for complete spheres, using placement one with the
+same five source fractions as the Level 202 construction.
+They cover every level from 7 to 202.
+
+| Level modulo 8 | Example | Home 0 | Home 138 |
+| ---: | ---: | ---: | ---: |
+| 0 | 200 | 3325–3585 | 785–853 |
+| 1 | 201 | 3223–3478 | 778–846 |
+| 2 | 202 | 3205–3456 | 683–744 |
+| 3 | 195 | 2016–2188 | 713–775 |
+| 4 | 196 | 3099–3348 | 683–746 |
+| 5 | 197 | 2532–2752 | 698–762 |
+| 6 | 198 | 2589–2811 | 667–730 |
+| 7 | 199 | 1854–2018 | 695–758 |
+
+### Which part repeats?
+
+A home on original face $f$ at level $l$ has number
+$f4^l+j$. Only its residue modulo 257 enters the
+collector rule. Since $4^4\equiv-1$ and $4^8\equiv1$,
+the contribution from the face repeats after eight
+levels. The [calculation](levels.py) checks that the
+seven protected names remove no collector at any
+of these levels.
+
+The five original faces incident at corner zero all
+list it first. Taking child zero repeatedly gives a
+smaller triangle at that corner in each face. Across
+the five triangles the joins are the same, since
+subdivision uses the same midpoint on each
+shared side. Use the last
+seven subdivisions inside each triangle. Every home
+there has the same local number $j$ at all the levels
+considered. Its earlier subdivision digits are zeros.
+
+The calculation checks every required contact in
+the two regions, including the neighbours just
+outside the 192-step cut. None crosses the side
+opposite the original corner. Thus these contact
+tables and their exterior contact counts transfer to
+each larger level in the same residue class. As a
+separate check, at Level 202 the physical address
+recursion gives the same contacts. The unknown
+outside payments are bounded afresh in each case.
+
+For the control, keep the full Level 202 graph.
+Within each face use the collector test
+$(af+j)\bmod257=139$ for each of the eight
+values $a=4^r\bmod257$. No protected site interferes.
+Every six-subdivision block retains one progression of
+collectors, so the same issue limit applies outside.
+The two regions consequently give the row for $r$.
+This changes which homes collect, including the amount
+and location of funding implied by the working set.
+
+The intervals repeat. Individual books need not repeat.
+The comparison follows two fixed addresses. It gives
+no identification of equal physical lengths, durations
+or preparations of a species across different levels.
+
 ## Replay
 
 From this directory with the model dependencies installed,
-run `python capacity.py` and `python forecast.py` for the
-bounds. Run `python ordinary.py --read` for the saved
+run `python capacity.py`, `python forecast.py` and
+`python levels.py` for the bounds. Run
+`python ordinary.py --read` for the saved
 books and `python ordinary.py` in the native environment
 to settle the openings and compare the uncompressed
 records byte for byte. Their SHA-256 is
