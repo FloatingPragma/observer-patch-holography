@@ -107,6 +107,64 @@
           "value": "0"
         }
       ]
+    },
+    {
+      "label": "Locate a changed catcher",
+      "evidence": "balanced_sources/README.md",
+      "substrate": "On a bounded Level 202 ring, grant once at site 1 and four times at 3, then compare five at site 2. Repeat with the sources reflected. The same observer counts its payments through one exterior door.",
+      "observer": "Both mixtures initially give 15 payments. After a remote catcher begins forwarding, the signs and ratio of the two differences identify which of five remote sites changed.",
+      "clock": "The six mixtures occupy successive intervals of the observer's journal. All stocks, doors and previous entries carry forward between batches.",
+      "reading": "When both neighbouring catchers change, the two remote comparisons still balance. Including a grant at the observer breaks the tie by 49 actual payments. A physical distance and an electric probe require independent measurements.",
+      "values": [
+        {
+          "label": "Differences when site 1 changes",
+          "value": "-7, 7"
+        },
+        {
+          "label": "Both neighbours, three differences",
+          "value": "0, 0, -49"
+        }
+      ]
+    },
+    {
+      "label": "Recover every boundary return",
+      "evidence": "balanced_sources/TWO_RECEIVERS.md",
+      "substrate": "Prepare a fresh Level 202 ring. Allow all six exterior neighbours and one additional station at every other branch to forward. Run six equal-cost source mixtures without emptying the bank.",
+      "observer": "Two observers infer every return fraction from their six payment counts apiece. Their instruments can have separate gains and references. The exterior workers then open their own journals to check the inferred fractions.",
+      "clock": "Each source mixture defines a window in the continuing local journals. Its real issue and receipt counts complete full turns at every forwarding site.",
+      "reading": "Any two of the six observers recover the alternating return fractions. After two calibration readings at another receiver, they also predict its other four. The reconstruction requires balanced transfers on the surveyed ring.",
+      "values": [
+        {
+          "label": "Held return fractions",
+          "value": "1/3, 3/8, 1/3, 3/8, 1/3, 3/8"
+        },
+        {
+          "label": "Held reading checks across ten mountings",
+          "value": "4800"
+        }
+      ]
+    },
+    {
+      "label": "Follow a return through another gate",
+      "evidence": "balanced_sources/exterior/README.md",
+      "substrate": "Use the ordinary settled patch and the gravity team's six observers. On separate copies, hold the ring and send 512 grants from each exterior neighbour. Let the exterior continue to pay.",
+      "observer": "On free release four, observer 13 paid station 24. The payment travelled via 11, 2 and 1, reaching observer 4. With the ring held, 110 of the 512 grants at 24 reached a different ring station.",
+      "clock": "13 issued the free payment at receipt 1915. 4 received it at its own receipt 1904. Dates at different observers are compared through the intervening bilateral tickets.",
+      "reading": "The earlier interior work measurements predict population returns across gates. Given the counts leaving each gate, the forecasts at all 96 receiver readings on a different opening were within one payment.",
+      "values": [
+        {
+          "label": "Cross-returns on the original 64 grants",
+          "value": "80"
+        },
+        {
+          "label": "At the six stations, then the patch sink",
+          "value": "282, 40, 8, 5, 12, 45, 120"
+        },
+        {
+          "label": "Maximum discrepancy over 102 readings",
+          "value": "0.987 payment"
+        }
+      ]
     }
   ]
 }

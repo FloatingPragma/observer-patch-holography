@@ -4,6 +4,7 @@
   "rows": [
     "OW-01",
     "OW-02",
+    "OW-03",
     "OW-12",
     "OW-20",
     "OW-26"
@@ -154,6 +155,28 @@
         {
           "label": "Wrong-payer gate, reverse answers",
           "value": "0"
+        }
+      ]
+    },
+    {
+      "label": "Read both turnaround waits on one watch",
+      "evidence": "../delay_bracket/reciprocal/turnaround/README.md",
+      "substrate": "After the three priced science payments, each responder asks the same outside station for a mark. Move two donor pulses inside each wait or after the final receipt.",
+      "observer": "Watch 33363974 on the positive guide, or 32676871 on the negative guide, decodes all four settings from its own notebook. The two endpoints record identical door sequences across the settings.",
+      "clock": "The watch counts complete receipt intervals from each inquiry to its returned mark. Each initiator receives its reply one credit after sending.",
+      "reading": "Timing the work inside the reply can bound the time spent in transit. Even with exact watch dates and total trip times, the final issue can move within its receipt interval and change the inferred transit time.",
+      "values": [
+        {
+          "label": "Watch intervals, first / reverse",
+          "value": "0/0, 0/2, 2/0, 2/2"
+        },
+        {
+          "label": "Initiator gaps, first / reverse",
+          "value": "1 / 1"
+        },
+        {
+          "label": "Answering trials checked",
+          "value": "32"
         }
       ]
     }

@@ -27,6 +27,11 @@ def build():
         mixed.append(len(responses["34"][1]) - len(responses["3"][1])
                      - len(responses["4"][1]) + len(shot["dark"]))
     assert len(mixed) == 18 and sum(mixed) == 0
+    patterns, _ = run_path(str(HERE / "balanced_sources" / "read.py"))["audit"]()
+    losses, _, checks = run_path(str(HERE / "balanced_sources" / "two_receivers.py"))["audit"]()
+    exterior = run_path(str(HERE / "balanced_sources" / "exterior" / "read.py"))
+    terminal, first, flows, _, max_error = exterior["audit"]()
+    cross = sum(count for (u, v), count in flows.items() if v is not None and u != v)
     pair = means[(0, 3), 1]
     triple = means[(0, 1, 5), 3]
     return {
@@ -85,6 +90,37 @@ def build():
                 "values": [value("Openings with −1, 0, +1 extra jobs",
                                  ", ".join(str(mixed.count(k)) for k in (-1, 0, 1))),
                            value("Net extra jobs over the cycle", sum(mixed))],
+            },
+            {
+                "label": "Locate a changed catcher",
+                "evidence": "balanced_sources/README.md",
+                "substrate": "On a bounded Level 202 ring, grant once at site 1 and four times at 3, then compare five at site 2. Repeat with the sources reflected. The same observer counts its payments through one exterior door.",
+                "observer": "Both mixtures initially give 15 payments. After a remote catcher begins forwarding, the signs and ratio of the two differences identify which of five remote sites changed.",
+                "clock": "The six mixtures occupy successive intervals of the observer's journal. All stocks, doors and previous entries carry forward between batches.",
+                "reading": "When both neighbouring catchers change, the two remote comparisons still balance. Including a grant at the observer breaks the tie by 49 actual payments. A physical distance and an electric probe require independent measurements.",
+                "values": [value("Differences when site 1 changes", ", ".join(map(str, patterns["1"][:2]))),
+                           value("Both neighbours, three differences", ", ".join(map(str, patterns["1+5"])))],
+            },
+            {
+                "label": "Recover every boundary return",
+                "evidence": "balanced_sources/TWO_RECEIVERS.md",
+                "substrate": "Prepare a fresh Level 202 ring. Allow all six exterior neighbours and one additional station at every other branch to forward. Run six equal-cost source mixtures without emptying the bank.",
+                "observer": "Two observers infer every return fraction from their six payment counts apiece. Their instruments can have separate gains and references. The exterior workers then open their own journals to check the inferred fractions.",
+                "clock": "Each source mixture defines a window in the continuing local journals. Its real issue and receipt counts complete full turns at every forwarding site.",
+                "reading": "Any two of the six observers recover the alternating return fractions. After two calibration readings at another receiver, they also predict its other four. The reconstruction requires balanced transfers on the surveyed ring.",
+                "values": [value("Held return fractions", ", ".join(str(1 - v) for v in losses)),
+                           value("Held reading checks across ten mountings", checks)],
+            },
+            {
+                "label": "Follow a return through another gate",
+                "evidence": "balanced_sources/exterior/README.md",
+                "substrate": "Use the ordinary settled patch and the gravity team's six observers. On separate copies, hold the ring and send 512 grants from each exterior neighbour. Let the exterior continue to pay.",
+                "observer": "On free release four, observer 13 paid station 24. The payment travelled via 11, 2 and 1, reaching observer 4. With the ring held, 110 of the 512 grants at 24 reached a different ring station.",
+                "clock": "13 issued the free payment at receipt %d. 4 received it at its own receipt %d. Dates at different observers are compared through the intervening bilateral tickets." % (first[3], first[4]),
+                "reading": "The earlier interior work measurements predict population returns across gates. Given the counts leaving each gate, the forecasts at all 96 receiver readings on a different opening were within one payment.",
+                "values": [value("Cross-returns on the original 64 grants", cross),
+                           value("At the six stations, then the patch sink", ", ".join(map(str, terminal["1501/0", "open", 24, 512]))),
+                           value("Maximum discrepancy over 102 readings", f"{float(max_error):.3f} payment")],
             },
         ],
     }

@@ -20,6 +20,7 @@ def run():
         assert sha256((HERE / filename).read_bytes()).hexdigest() == digest, filename
     for script in (
         "charge/check_halves.py",
+        "charge/coverage/central/check.py",
         "charge/donors.py",
         "charge/coverage/exchanged_sources/cards.py",
         "free_flight/verify.py",
