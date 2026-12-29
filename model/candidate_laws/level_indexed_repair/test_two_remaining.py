@@ -195,3 +195,6 @@ def test_identical_local_words_and_delay_freedom():
     assert rows[0][3][1][0] == "forced"
     assert rows[1][3][1] == ("forced", 73)
     assert rows[2][3][1] == ("ambiguous", ("2", "33/8"))
+    extra = run_path(str(HERE / "repeated_words.py"))["transfer"]
+    seed, (status, size) = next(extra())
+    assert seed == 86057 and status == "forced" and size > 0

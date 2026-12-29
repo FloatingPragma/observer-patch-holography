@@ -41,8 +41,8 @@ def matches(pages):
                 yield books, u, i, paths
 
 
-def repetitions(pages, books, centre, detailed):
-    """Two immediate payments with equal delay give one four-term equation."""
+def contacts(pages, books, centre, detailed):
+    """Match immediate payments on the same panel in each opening."""
     panel = sorted(reader["region"](centre, 3))
     kind = {}
     for u in panel:
@@ -55,6 +55,11 @@ def repetitions(pages, books, centre, detailed):
                 if v in panel:
                     j = books[v].arrivals[u, n]
                     pairs[kind[u, i], kind[v, j]].append(((u, i), (v, j)))
+    return pairs
+
+
+def repetitions(pairs):
+    """Two immediate payments with equal delay give one four-term equation."""
     for events in pairs.values():
         for (a, b), (c, d) in zip(events, events[1:]):
             # The two contacts have the same endpoints in the same direction.
@@ -135,9 +140,27 @@ def report():
             for books, u, i, paths in matches(pages):
                 assert [len(p) for p in paths] == [3, 5]
                 credit = sum(map(len, books[u].blocks[:i + 1]))
-                results = [certify(repetitions(pages, books, u, switch), u, i)
+                results = [certify(repetitions(contacts(pages, books, u, switch)), u, i)
                            for switch in (False, True)]
                 yield seed, u, credit, results
+
+
+def transfer():
+    """Give each run distinct events. Share only the prices of identical types."""
+    centre, index = 129376, 27
+    by_seed = {}
+    for path in (reader["sample"]["FILE"], reader["sample"]["EXTRA"]):
+        for seed, _, pages in json.loads(gzip.decompress(path.read_bytes())):
+            books = {u: reader["Ledger"](u, pages[str(u)]) for u in reader["region"](centre, 3)}
+            by_seed[seed] = contacts(pages, books, centre, True)
+    main = by_seed.pop(86067)
+    for seed, control in by_seed.items():
+        joint = defaultdict(list)
+        for run, sample in enumerate((main, control)):
+            for key, events in sample.items():
+                joint[key].extend((((run, u), i), ((run, v), j))
+                                  for (u, i), (v, j) in events)
+        yield seed, certify(repetitions(joint), (0, centre), index)
 
 
 if __name__ == "__main__":
@@ -145,3 +168,5 @@ if __name__ == "__main__":
         raise SystemExit("Run with assertions enabled.")
     for row in report():
         print(row)
+    for seed, result in transfer():
+        print("86067 with", seed, result)

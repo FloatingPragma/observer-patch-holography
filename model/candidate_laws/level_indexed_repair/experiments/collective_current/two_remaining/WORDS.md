@@ -89,6 +89,21 @@ preserved. The checker verifies the shift on each repeated
 type. The two intervals on 86067 can be 2 and 4 or 2 and
 33/8 under the whole-word assumption.
 
+### What one more calibration buys
+
+Keep seed 86067 as the target. Add just one of the other eleven
+ordinary openings on the same panel. Allow separate origins and
+a separate overall choice of time unit in each opening. Require
+that after that choice the delay for a given directed contact
+and the two whole words repeats across the two openings too.
+
+Each of the eleven comparisons forces the ratio two. The
+calculation gives every intake a separate identifier in its
+own run. It equates only repeated delays. Thus the extra
+constraint concerns the apparatus across preparations. The
+additional book alone cannot justify that constraint. The
+single-run counterexample remains valid without it.
+
 Run `python -IBS repeated_words.py` in this directory. The
 calculation uses the complete selected windows. This tests
 the implications of repeatability. A physical time standard
