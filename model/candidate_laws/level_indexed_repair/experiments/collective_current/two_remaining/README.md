@@ -12,6 +12,10 @@ inserted delays or source tags for the two streams. A collective
 reading of the books supplies a cut for comparison. No inhabitant is
 assumed to know the simultaneous contents of distant books.
 
+* [Two panels in one settlement](MIRROR.md) compare a pair of
+  payments with two missing payments in busy traffic. A door
+  shared by the branches explains why adding the single runs
+  fails, even when the branches visit at different times.
 * [Six readers](CADENCE.md) locate 3,281 deliveries with one
   contact hidden. Four payments exclude a fixed positive clock
   increment per payer. [Changing one branch](CROSSING.md)

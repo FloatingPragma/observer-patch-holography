@@ -91,3 +91,49 @@ def test_notebook_payload_and_return_interval():
     words["67"] = changed.hex()
     with pytest.raises(AssertionError):
         reader["calibrate"](near, True, words)
+
+
+def test_mirror_signs_and_missing_clock_group():
+    reader = run_path(str(HERE / "mirror.py"))
+    for offset in range(3):
+        for start in range(3):
+            mirrored = (offset + 1 - start) % 3
+            for sent in range(4):
+                taken = {(offset - start - i) % 3 for i in range(sent)}
+                complement = {(mirrored + j) % 3 for j in range(3 - sent)}
+                assert taken.isdisjoint(complement)
+                assert taken | complement == {0, 1, 2}
+                assert (mirrored + 3 - sent) % 3 == (offset + 1 - start - sent) % 3
+    totals, details = reader["report"]()
+    for level, issues, shift, same, late, complete, further in (
+        (5, 312, 84, 4, 3, 8, 7),
+        (202, 1104, 283, 7, 7, 12, 28),
+    ):
+        result = totals[level]
+        assert result["transfers"] == issues
+        assert result["shift_differences"] == shift
+        assert result["meetings"] == result["together"] == same
+        assert result["apart"] == late and result["repeated"] == 0
+        assert result["complete"] == complete and result["further"] == further
+    assert details[86038]["two"] == [[1, 2, 3, 3, 3, 3], [64131, 65175]]
+    assert details[86038]["three"] == [[3, 3, 2, 3, 3], [64131, 65175]]
+
+
+def test_unvisited_doors_and_withheld_pair():
+    reader = run_path(str(HERE / "mirror.py"))
+    turns, scores = reader["additional"]()
+    assert len(turns) == 16 and sum(map(len, turns.values())) == 45
+    assert turns[86034] == [32588, 32577]
+    assert scores == {"held": 18, "issues": 372, "after_two": 300}
+    level, _, group = next(row for row in read_book("mirror.json.gz") if row[1] == 86034)
+    c = reader["chart"](level)
+    sides = reader["first_issues"](c, group["first"][2]["high"])
+    forecast = reader["from_issues"](c, sides, True)
+    assert (32588, 32577) in forecast[10]
+    del sides[32588]
+    assert reader["from_issues"](c, sides, True) == forecast[:10]
+    row = group["pair"][2]["low"]
+    i = c.inside.index(c.home)
+    row[i] = row[i][:2] + "03" + row[i][4:]
+    with pytest.raises(AssertionError):
+        reader["payments"](c, row, 0, 2)
