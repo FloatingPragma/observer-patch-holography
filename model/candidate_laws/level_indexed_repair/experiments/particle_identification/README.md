@@ -70,6 +70,8 @@ On [two successive circuits](charge/circulation/README.md), one extra unit gives
 
 ## Photon
 
+On the 1940 flight the paid shutter tasks locate the deposit. A conserved charge meter restricted to the tested 48-contact collar and the grounded additive class gives zero for every possible stock weight there. Its silence therefore leaves electric neutrality open. [Charge sensitivity and positive control](photon/charge_assay/README.md)
+
 After a counted flight, a second independent release lands at a different catcher, even when delayed until the first capture. Changing a single guide door reproduces its path. Equal readings of both measured face circulations also admit opposite destinations. [Two releases and three catchers](photon/field_release/flight_probe/README.md)
 
 On its first receipt, 2011 can use the signal from 1940 to pay a task immediately. A nearby substitute buys the same task. Independent changes to two face circulations exclude a nonzero quadratic contribution of those two readings to this work under additive source and background offsets. [In-flight work and field controls](photon/flight_field_energy/README.md)
@@ -115,6 +117,8 @@ The same launcher with the same +1 conserved reading can pay any of three final 
 When two inputs meet twice, observers recover both source readings after the two tasks from [two completed books or three local clocks](charge/loop/local/CLOCK.md) on all 247 pairs of launch sites. For arrivals together, four ways of matching incoming to outgoing excesses still fit the tickets. Exchanging the two arms at fixed output pairing would change a scalar propagation phase by the difference of the couplings times the loop phase. The actual hand increments give zero around the loop. [Identities at two meetings](charge/loop/README.md)
 
 ## Electron, muon and tau
+
+On a retained candidate capture, a later payment switches its assigned recoil partner. At a common receiver two low deposits pay a task that either high alone cannot. Equal-energy standards on four stable additive channels would bound their stopping-energy ratio below four. [Switch after capture](joint/exit_charge/return_clock/two_products/order_balance/late_reference/README.md) · [Common receiver and standards](joint/exit_charge/return_clock/two_products/order_balance/pooled_threshold/README.md)
 
 Reversing the order of two emitters changes the pairings of four fixed deposits. Only one guide station distinguishes the orders from its complete science book. Reading the two equal and two crossed work pairs as momentum-balanced recoils would force three candidate masses with adjacent gaps in ratio 3/2. The terrestrial ratio is about 15.895. The complete Level 1 sphere reproduces the matched local histories. [Records, missing-energy prediction and calibration boundary](joint/exit_charge/return_clock/two_products/order_balance/README.md) · [One fixed emitter with crossed outlets](joint/exit_charge/return_clock/two_products/crossover/README.md) · [Independent bound on guide recoil](families/common_capture/MISSING.md)
 
