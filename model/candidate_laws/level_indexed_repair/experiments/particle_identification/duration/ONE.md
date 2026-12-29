@@ -57,6 +57,27 @@ the ordinary counts to this control. Each count covers
 a local book. The two endpoints have no independent
 synchronisation as a shared physical interval.
 
+### Can a group tell early which opening it received?
+
+In a further comparison after the runs, take the
+first 671 words at **each of the seven registers**
+in the two groups. For each fixed seed and priority
+these seven sequences agree byte for byte between
+the two openings. This covers at least 334 receipts
+per register. At register 276 with seed 87491 and
+reversed priority, word 672 distinguishes the two.
+
+All five source marks are already present on every
+word after position 104 in both sets of books. Even
+the complete sequence of changes of the five marks,
+discarding repetitions, is identical for each reader.
+Thus pooling these early books or tracking changes
+in marks alone cannot determine which of the two
+disjoint final count ranges will apply. A reader
+given the roster separately has extra information.
+These local prefixes imply no simultaneous cut.
+[Comparison of the saved words](../../../test_clock_capacity.py)
+
 ## 1 · A lower bound for every working register
 
 Take the complete sphere of $H=20\cdot4^\ell$ homes,

@@ -169,6 +169,31 @@ def test_same_spendable_stock(reader):
             assert bounds[0][0] * CASE[3][1][0] > CASE[3][0][1] * bounds[1][1]
 
 
+def test_two_panels_receive_identical_early_words(reader):
+    one = run_path(str(ROOT / "one.py"))
+
+    def books(file):
+        data = json.loads(gzip.decompress(file.read_bytes()))
+        return {(seed, reverse): words for (level, seed, reverse), (_, words, *_) in data
+                if level == 3}
+
+    ordinary = books(reader["BOOKS"])
+    single = books(one["FILE"])
+    assert ordinary.keys() == single.keys() and len(single) == 4
+    first, last_partial = [], []
+    for key, panel in ordinary.items():
+        assert panel.keys() == single[key].keys() and len(panel) == 7
+        for u, encoded in panel.items():
+            a = bytes.fromhex(encoded)
+            b = bytes.fromhex(single[key][u])
+            i = next(i for i, (x, y) in enumerate(zip(a, b)) if x != y)
+            first.append(i)
+            assert sum((v & 7) >= 3 for v in a[:i]) >= 334
+            for book in (a, b):
+                last_partial.append(max(j for j, v in enumerate(book, 1) if v >> 3 != 31))
+    assert min(first) == 671 and max(last_partial) == 104
+
+
 def test_restored_collector_bound(reader):
     one = run_path(str(ROOT / "one.py"))
     assert one["floor_for_all"](1280, 5) == 144
