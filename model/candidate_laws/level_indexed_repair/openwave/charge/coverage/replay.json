@@ -172,6 +172,32 @@
         }
       ],
       "evidence": "door_cycle/README.md"
+    },
+    {
+      "label": "Compare two grants at the same outlet",
+      "evidence": "event_balance/README.md",
+      "substrate": "Fund source 1 fourteen times. From that one cleared bank, release one grant at either 0 or 1. Buy each worker's three tasks on separate copies.",
+      "observer": "Sources 0 and 1, outlet 35 and all 38 working observers",
+      "clock": "Each source dates the release on its own notebook. Each worker counts its funded issues to each neighbour.",
+      "reading": "Both grants reach 35. The starting and ending distributions of prices match between arms. A detector using these records assigns equal values even when its calibration is nonlinear. Named stations can still distinguish the arms.",
+      "values": [
+        {
+          "label": "Common outlet",
+          "value": "35"
+        },
+        {
+          "label": "Starting ready-door counts",
+          "value": "17 / 6 / 15"
+        },
+        {
+          "label": "Ending ready-door counts",
+          "value": "9 / 12 / 17"
+        },
+        {
+          "label": "Different final stations",
+          "value": "9"
+        }
+      ]
     }
   ]
 }

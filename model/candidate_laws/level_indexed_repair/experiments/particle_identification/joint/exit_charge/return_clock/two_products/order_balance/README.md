@@ -40,3 +40,5 @@ The matched programme must transfer **at least 5/24 more energy outside its visi
 Run `python3 -IBS read.py` to check the tickets, physical price panels, complete small-sphere comparison and exact inference. With the native dependencies, `python3 -IB acquire.py` and `python3 -IB continuation.py` repeat the acquisitions. [Science acquisition](acquire.py) · [Late probes and complete Level 1](continuation.py)
 
 A later admission switches the companion assigned to an already captured candidate. At a common receiver two low deposits can pay a fixed task that either high alone cannot. Direct deposit standards give a sharp calibration bound even with different gains on each path. [Late switch](late_reference/README.md) · [Pooled task](pooled_threshold/README.md) · [Independent timing prediction from the nominal works](nominal_coasts/README.md)
+
+The direct candidate deposits can each reach two separately monitored exits. Comparing them across recoil choices gives a momentum-ratio test without a flight-time calibration. [Paid deflections and mass-shell test](deflection/README.md)

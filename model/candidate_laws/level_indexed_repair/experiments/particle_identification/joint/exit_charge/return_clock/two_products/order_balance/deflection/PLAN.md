@@ -1,0 +1,5 @@
+# Can the same candidate catcher distinguish the momentum demanded by the paired reference?
+
+Use the original two emission orders on continuing copies, keeping the earlier emission and its deposits. At the direct candidate catcher, a resident allows the current surplus to pay one of two exterior observers. Compare a funded turn before the release with the same turn afterward, an initially aimed door, and the current release withheld. Keep the measured reference partner and its stopping-task prices in the same stage. Count the current release at the two exterior monitors and independently price their savings.
+
+Test a specific interpretation: if a fixed candidate-local momentum reading agrees across partner changes and the two reference works have one calibrated increasing translational scale, what minimum unaccounted impulse is forced in one pair? Derive the finite bound without assigning a bearing, a flight time or an atom. A signed angle and common physical impulse need separate evidence if the deflector is to yield an actual momentum ratio.

@@ -66,6 +66,24 @@ def central_frame(cycles):
     }
 
 
+def addressed_pair_frame():
+    evidence = HERE.parent / "central/addressed_pair"
+    answers, _ = run_path(str(evidence / "check.py"))["measure"]()
+    return {
+        "label": "Address the two captures independently",
+        "substrate": "On a physical Level 202 ring, payer 33363969 releases two deposits. At each catcher, independently apply one of three paid gate settings after capture.",
+        "observer": "Six fixed payees each check for their own gate’s payment between two local markers. An occupied catcher can pay the second task that reaches its gate.",
+        "clock": "At settings (0,0), 33358361 and 32674328 each record a marker at credit one, the gate at two and the closer at three.",
+        "reading": "The two occupied catchers distinguish all nine settings. Two direct deposits and preset doors reproduce every later word. The finite phase bound assumes one scalar two-path phase on each sharp product, used once with fixed preparation and detector.",
+        "values": [
+            {"label": "Measured distinct answers with both captures", "value": str(answers["pair"])},
+            {"label": "With one / neither catcher filled", "value": f"{answers['left']} / {answers['blank']}"},
+            {"label": "Ideal setting identification under the scalar-phase hypothesis", "value": "at most 4/9"},
+        ],
+        "evidence": "../central/addressed_pair/README.md",
+    }
+
+
 def build():
     run_path(str(HERE / "check.py"))["analyze"]()
     mixed = run_path(str(HERE / "mixed/check.py"))["analyze"]()
@@ -140,6 +158,7 @@ def build():
             },
             dated_frame(),
             central_frame(cycles),
+            addressed_pair_frame(),
         ],
     }
 

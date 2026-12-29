@@ -13,6 +13,9 @@ def value(label, entry):
 
 def build():
     run_path(str(HERE / "read.py"))["check"]()
+    deflection = run_path(str(HERE.parents[1] / "order_balance/deflection/read.py"))
+    deflection["compare"]()
+    deflection["bound"]()
     return {
         "id": "guide-recoil",
         "title": "Can three guide probes establish a two-product recoil?",
@@ -38,6 +41,17 @@ def build():
                 "values": [value("Price savings after branches 0 and 1", "−1, −1, +2"),
                            value("Savings on the missing-door single", "+1, +1, −2"),
                            value("Payee of the late third grant", "33358336")],
+            },
+            {
+                "label": "Steer the arriving product before or after the current grant",
+                "evidence": "../../order_balance/deflection/README.md",
+                "substrate": "At each direct catcher put one resident on the incoming route. Move one additional paid turn from before emission to after capture. Retain any earlier paired deposits.",
+                "observer": "33360903 and 32674310 each identify the first outside payee after their own emitter’s receipt. Paying early sends the current surplus to the next door. Paying late sends it to the initial door.",
+                "clock": "Both outside monitors finish with one receipt on the early and late trials. The catcher’s local issue order identifies which monitor received the current surplus.",
+                "reading": "The steering response agrees when the distant recoil partner changes. The charged-lepton interpretation requires a momentum ratio of about 4.094 across those two orders. Testing it needs independently calibrated outgoing bearings and mechanical impulse.",
+                "values": [value("A’s outside payee, early / late", "33360900 / 33360898"),
+                           value("B’s outside payee, early / late", "32674309 / 32674307"),
+                           value("Tasks cheaper at the current monitor", "3 of 3")],
             },
         ],
     }

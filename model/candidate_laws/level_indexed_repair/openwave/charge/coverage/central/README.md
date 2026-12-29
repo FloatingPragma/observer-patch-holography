@@ -4,6 +4,8 @@ On a whole Level 0 sphere, outlet observers 32–37 counted payments to collecto
 
 **A comparison that separates the calibrations.** Suppose Ada could enclose one such product on one arm of an interferometer. Three full electric turns in an independently unwrapped electron standard give phase $e^{6\pi iQ}$. For the single source-1 product, the two sharp assignments predict bright and dark respectively. The source-0 standard and doubled source-1 totals are bright on both assignments. A population mixing whole charges with mean ½ also stays bright. This comparison needs a measured coupling on the travelling product, arm selectivity, phase alignment and visibility. The funding books contain no such fringe. [Calibration and coverage conditions](../TURN.md)
 
+The [separately addressed pair](addressed_pair/README.md) tests one practical premise on a physical Level 202 release. Six observers resolve all nine pairs of independent gate settings. Their readings persist when the two catchers are filled directly or the doors are preset. A single scalar two-path phase on each sharp product could identify the setting pair with probability at most 4/9.
+
 ## What the finite gauge theorem gives
 
 Write $y=6Y$, $n=2T_3$, $d=n\bmod 2$ and let $t$ be colour triality. The proposed electric charge in electron units is $Q=(3n+y)/6$. A full electric turn combined with one colour-centre turn gives the diagonal generator $H$. Its phase is $e^{2\pi i r/6}$, where $r=2t+3d+y\bmod 6$. The following equivalences cover **all integer weights** in this representation. [Lean proof](CentralPowers.lean) · [Underlying central action](../../../../../../../Lean/Screen/Z6Descent.lean)

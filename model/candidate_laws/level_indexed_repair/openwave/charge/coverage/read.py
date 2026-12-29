@@ -125,6 +125,9 @@ def main():
     door_cycle = door_reader["replay_card"](door_reader["audit"]())
     assert door_cycle == json.loads((door_dir / "card.json").read_text())
 
+    balance = runpy.run_path(str(HERE / "event_balance" / "read.py"))
+    balance_frame = balance["card"](balance["audit"]())
+
     print(
         f"{len(consumed)} marked native intervals matched. Both held outlet readings reproduced."
     )
@@ -217,6 +220,7 @@ def main():
             work_null,
             target,
             door_cycle,
+            balance_frame,
         ],
     }
 
