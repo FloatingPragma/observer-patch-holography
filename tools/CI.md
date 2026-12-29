@@ -1,7 +1,7 @@
 # Continuous integration
 
-Level-indexed repair is the only law under test. The tests of earlier laws and of calculations that no current paper
-cites stay in the tree and run locally.
+Level-indexed repair, the OPH reference repair law, is the only law under test. The tests and proofs of earlier laws
+and the tests of calculations that no current paper cites stay in the tree and run locally.
 
 - **`.github/workflows/ci.yml`** runs on every push to `main`, pull request and release tag.
   - `checks`: prose style, links, the custody of the frozen predictions, and the tests of the tools.
@@ -11,9 +11,11 @@ cites stay in the tree and run locally.
     `tools/paper_calculation_tests.py` lists them, with the pinned Python dependencies. The job allows 45 minutes.
     Each worker runs complete test files so calculations can reuse their module fixtures.
   - `papers`: builds every paper and the book and requires the committed PDFs to match.
-- **`.github/workflows/lean.yml`** runs when a proof changes. It rejects admissions, axioms and compiled evaluation, builds
-  the whole library and checks the proofs kept beside the experiments, one Lean process per core. The experiment
-  proof check allows 35 minutes within the 65-minute job budget.
+- **`.github/workflows/lean.yml`** runs when a proof of the library, of level-indexed repair or of a calculation under
+  `code/` changes. It rejects admissions, axioms and compiled evaluation, builds the whole library and checks the
+  proofs kept beside the experiments of level-indexed repair and the calculations, one Lean process per core. The
+  proofs beside archived laws and earlier experiments stay in the tree and are not checked. The experiment proof check
+  allows 35 minutes within the 65-minute job budget.
 
 Run the same checks before a push.
 

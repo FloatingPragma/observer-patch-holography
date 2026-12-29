@@ -1,13 +1,14 @@
 name: Lean
 
-# Builds the whole proof library and the proofs kept beside the experiments, and rejects any admission or axiom.
+# Builds the whole proof library and the proofs of the reference repair law and of the calculations under code/,
+# and rejects any admission or axiom. Proofs beside archived laws and earlier experiments are not checked.
 
 on:
   push:
     branches: [main]
-    paths: ['Lean/**', '**.lean', 'tools/check_lean_library.py', 'tools/check_experiment_lean.py', 'tools/historical_replay_checks.*', '.github/workflows/lean.yml']
+    paths: ['Lean/**', 'model/candidate_laws/**.lean', 'code/**.lean', 'openwave/**.lean', 'tools/check_lean_library.py', 'tools/check_experiment_lean.py', 'tools/lean_source.py', 'tools/historical_replay_checks.*', '.github/workflows/lean.yml']
   pull_request:
-    paths: ['Lean/**', '**.lean', 'tools/check_lean_library.py', 'tools/check_experiment_lean.py', 'tools/historical_replay_checks.*', '.github/workflows/lean.yml']
+    paths: ['Lean/**', 'model/candidate_laws/**.lean', 'code/**.lean', 'openwave/**.lean', 'tools/check_lean_library.py', 'tools/check_experiment_lean.py', 'tools/lean_source.py', 'tools/historical_replay_checks.*', '.github/workflows/lean.yml']
   workflow_dispatch:
 
 permissions:
