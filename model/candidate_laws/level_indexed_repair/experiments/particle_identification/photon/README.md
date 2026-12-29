@@ -4,6 +4,8 @@
 
 One counted release from 1940 can reach a separately signed target across more than 5,000 verified contacts. On arrival it produces +1 at the target and −1 at its last payer. A local payment reproduces this separation with the optical faces quiet. [Two incident directions, shutter and local controls](charged_target/README.md)
 
+When one new grant releases the caught work at X, six payments bring it back. The fourteen surveyed stations recover their holdings, while two retain opposed readings on a calibrated three-valued meter. [Following the circuit and measuring its signed traces](charged_target/converted_pair/MOBILE.md)
+
 A single grant reached observer 1765 after four returns even when every installed port generator was set to zero. The complete tickets agreed across all three actuator settings. An explicit command at the instrument distinguished the settings. A single-contact measurement on an independently prepared probe would test whether the tracked excitation experiences that action. [Actuator intervention and forecast](gateways/actuation/README.md) · [Two-path comparison](gateways/README.md)
 
 At 1285 an incident seed triggered two payments on the emitter’s first receipt credit. At the absorbing counters the additional payment went to the output opposite the seed’s own output on all four settings. [Seeded release, counted outputs and timing control](seeded_emission/README.md)
@@ -34,6 +36,8 @@ At 160 the last 417→160 payment of the free flight triggers a calibrated mount
 A second 417→160 payment adds one payable unit at either of two spacings. At six receiver credits the mode power falls from one to about 0.055. At thirteen it rises from one to nearly four. Receiver and outlet observers witness both comparisons. [Second-impulse measurements and replacement controls](resonance/second/README.md)
 
 Receiver 160 can ask about a capture after the oscillator has given identical readings. Five fresh grants at 160 give a different payer on its third credit for the distant flight and a one-link replacement. A two-link release reproduces its full notebook on this inquiry. [Unmarked return and source controls](resonance/inquiry/README.md)
+
+The same capture at 160 funds one subsequent task at 1601. On two regular trains this work arrives every 18 or 39 locally counted pilot receipts, with one payable task per event. An irregular drive copies the faster record. The measured frequency belongs to the train. [Paid work on two drives](resonance/spectral_work/README.md)
 
 Two drive pulses each nearly cancel a common reference. Their joint power then has to exceed 3.75287 at an additive phase-sensitive receiver. The held measurement exceeded 3.999, for either the distant flight or its final-contact replacement as the reference. [Measured relative signs](resonance/sign/README.md)
 

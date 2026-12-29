@@ -34,6 +34,8 @@ On this same opening, [home 0 can read the complete interior distinction](inside
 
 Change the relative frequency of the sixteen preparations so that every group of three funding choices keeps exactly its original distribution. The [four-choice test](parity/README.md) changes the smallest interior's entropy on opening 1508. Of [sixteen fresh openings](parity/fresh/README.md), two also show a change. On 1524 it equals the change from switching donors. On 1525 it has the opposite sign. These two comparisons predict an independently testable ratio of shell responses under the entropy–area hypothesis.
 
+A [reference comparison on the same histories](reference/README.md) tests which entropy could enter a physical first law. On opening 1525 observer 0 learns all three original completion counts from the paid clock reports of two interior observers. Restricting the counted settings after the fact can yield mutually incompatible geometric forecasts.
+
 ## What would an area instrument see?
 
 A [compact-source control](COMPACT.md) compares all 32 historical grant relocations with the inner and outer band predictions. The net change at every exterior station is zero. Grant amount alone predicts equal band means for the spherical exterior response.

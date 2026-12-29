@@ -1,0 +1,9 @@
+# The fourth listener · OW-01 and OW-12
+
+**2a, 2b · Before the measurement.** After the same release from 1940, use [O’s two settings](../../../../../../../experiments/particle_identification/photon/charged_target/converted_pair/B_PROBE.md) relative to the undosed catch. The 144-slot shift should give the same residue as L, U and V when reduced modulo three. Opening N changes the period to 368. Even nonadditive recodings of that shift should lose every nonconstant function of the earlier integer.
+
+Test the stronger statement about O’s entire receipt book, including any setup hits and the first 21 slots. Compare 3D with 8B on each setting. Compare 3X with 5D + 5B, 3X + 3B with 8D, 15X + 31B with 46D, and 3N with D. Predict matches on the 368 setting for all pairs, including the equal-budget pair costing 46 grants. On 144 expect only 3D and 8B to match among these pairs. A transient difference before the periodic probe starts would invalidate the full-book inference. Include a copy with an extra 21 grants at T in the opening to control this possibility.
+
+Recheck the earlier integer on the X, D and B batches. Count the common answers over unrestricted nonnegative batches. Establish which equalities persist under further admissions before inferring anything about unexplored batches. The relevant comparison is the result O alone can recover, with source labels and cost hidden.
+
+**Follow-up before the seven-worker acquisition.** Keep O, its clock and the original optical opening. Add Z to the active branch and prime as for L, U and V. Compare inquiries at T with inquiries at R. With T, X + 2D and 2X + B should give identical books despite the different three-valued readings. With R, O should recover all 15 positions of L, U and V in 119 questions. Check D + 5B versus 2D + 2B. Both give O the same first 118 answers. The next two should be hit-gap and gap-hit respectively. Keep the 46-grant control and both smaller ties.

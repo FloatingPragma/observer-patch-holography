@@ -1,0 +1,7 @@
+# Counted work at two calibrated input spacings
+
+On the settled 1940→417→160 flight, change only the unused first door at 160 to face 1601. Match the complete original science book through capture. Give 160 one common grant in all arms. A local replacement on the same last bond, a direct deposit, a blank and the single optical flight are controls.
+
+On separate runs add six more ordinary 417→160 contacts. Independently a three-door turn at 1606 pays 1601 once per reference slot. The worker 160 receives exactly one issue opportunity in every slot, whether any pulse arrived or not. Register slots 0–78, with drive periods six and thirteen, and compare a deliberately irregular drive with the same first, fourth and seventh dates as the fast standard. Use one common physical receiver registration throughout. The expected science-to-meter transfers occur at 0,18,36 and 0,39,78 respectively. Look for a one-unit increment in the receiver's independently payable tasks for each, with local known inputs as price standards. Test whether the single flight enables one such transfer at either apparent repetition frequency, and state the unresolved temporal phase of an individual incoming unit.
+
+The emitter and permission calendars, the ready door, the pilot and the common one-grant interrogation are supplied. No resonance phase or frequency label is inserted into the native work. Probe on disposable copies so task spending cannot drive the next pulse.

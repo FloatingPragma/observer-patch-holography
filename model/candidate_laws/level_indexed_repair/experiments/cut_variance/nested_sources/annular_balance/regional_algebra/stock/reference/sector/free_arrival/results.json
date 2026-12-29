@@ -1,0 +1,260 @@
+{
+  "comparisons": {
+    "4-6": {
+      "bothChangedSameCallerAndTargetPrior": 0,
+      "bothChangedWithControls": 0,
+      "bothHeard": 102,
+      "bothReturned": 36,
+      "changedBoth": 2,
+      "changedDelayOnReturns": 9,
+      "changedDoorOnReturns": 6,
+      "changedFirstDoor": 13,
+      "enrolled": 432
+    },
+    "9-4": {
+      "bothChangedSameCallerAndTargetPrior": 0,
+      "bothChangedWithControls": 0,
+      "bothHeard": 97,
+      "bothReturned": 38,
+      "changedBoth": 0,
+      "changedDelayOnReturns": 7,
+      "changedDoorOnReturns": 1,
+      "changedFirstDoor": 5,
+      "enrolled": 432
+    },
+    "9-6": {
+      "bothChangedSameCallerAndTargetPrior": 1,
+      "bothChangedWithControls": 1,
+      "bothHeard": 92,
+      "bothReturned": 32,
+      "changedBoth": 3,
+      "changedDelayOnReturns": 12,
+      "changedDoorOnReturns": 5,
+      "changedFirstDoor": 13,
+      "enrolled": 432
+    }
+  },
+  "controlledFork": {
+    "commonTransfers": 28,
+    "nextPayees": [
+      18,
+      20
+    ],
+    "payer": 9,
+    "previousDoors": [
+      2,
+      0
+    ]
+  },
+  "examples": {
+    "4-6": {
+      "bothChanged": {
+        "4": [
+          2,
+          1,
+          [
+            48,
+            2,
+            623,
+            31
+          ],
+          1844
+        ],
+        "6": [
+          0,
+          4,
+          [
+            48,
+            2,
+            623,
+            31
+          ],
+          1844
+        ],
+        "callerTargetRelease": [
+          48,
+          6,
+          20
+        ],
+        "sameCallerPrior": false,
+        "sameTargetPrior": false
+      },
+      "pairedReturn": {
+        "4": [
+          2,
+          3,
+          [
+            6,
+            0,
+            645,
+            31
+          ],
+          1924
+        ],
+        "6": [
+          2,
+          3,
+          [
+            6,
+            0,
+            645,
+            31
+          ],
+          1923
+        ],
+        "callerTargetRelease": [
+          6,
+          42,
+          8
+        ],
+        "sameCallerPrior": false,
+        "sameTargetPrior": true
+      }
+    },
+    "9-4": {
+      "pairedReturn": {
+        "4": [
+          1,
+          7,
+          [
+            6,
+            2,
+            648,
+            31
+          ],
+          1928
+        ],
+        "9": [
+          1,
+          5,
+          [
+            6,
+            1,
+            649,
+            31
+          ],
+          1930
+        ],
+        "callerTargetRelease": [
+          6,
+          42,
+          12
+        ],
+        "sameCallerPrior": false,
+        "sameTargetPrior": true
+      }
+    },
+    "9-6": {
+      "bothChanged": {
+        "6": [
+          0,
+          1,
+          [
+            25,
+            0,
+            653,
+            31
+          ],
+          1948
+        ],
+        "9": [
+          2,
+          2,
+          [
+            25,
+            0,
+            653,
+            31
+          ],
+          1948
+        ],
+        "callerTargetRelease": [
+          25,
+          19,
+          7
+        ],
+        "sameCallerPrior": true,
+        "sameTargetPrior": true
+      },
+      "pairedReturn": {
+        "6": [
+          1,
+          2,
+          [
+            6,
+            1,
+            650,
+            31
+          ],
+          1932
+        ],
+        "9": [
+          1,
+          5,
+          [
+            6,
+            1,
+            649,
+            31
+          ],
+          1930
+        ],
+        "callerTargetRelease": [
+          6,
+          42,
+          12
+        ],
+        "sameCallerPrior": false,
+        "sameTargetPrior": true
+      },
+      "strict": {
+        "6": [
+          0,
+          1,
+          [
+            25,
+            0,
+            653,
+            31
+          ],
+          1948
+        ],
+        "9": [
+          2,
+          2,
+          [
+            25,
+            0,
+            653,
+            31
+          ],
+          1948
+        ],
+        "callerTargetRelease": [
+          25,
+          19,
+          7
+        ],
+        "sameCallerPrior": true,
+        "sameTargetPrior": true
+      }
+    }
+  },
+  "totals": {
+    "4": {
+      "enrolled": 432,
+      "heard": 133,
+      "returned": 59
+    },
+    "6": {
+      "enrolled": 432,
+      "heard": 141,
+      "returned": 58
+    },
+    "9": {
+      "enrolled": 432,
+      "heard": 134,
+      "returned": 55
+    }
+  }
+}
