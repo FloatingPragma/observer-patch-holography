@@ -43,7 +43,7 @@ def receiver(spent, slots, closing, roster):
             assert payer == T and frames
             frames[-1] += 1
     assert len(frames) == 7 and frames.pop() == 0
-    return frames
+    return first, frames
 
 
 def farther(surveys, roster):
@@ -106,11 +106,16 @@ def run():
             ]
             shots = [energy_sign(panel, roster, q, offsets) for panel in row["cuts"]]
             assert shots == [(1, (first + n - 1) % 3, measured)] * 3
-            near = receiver(row["spent"], row["slots"], row["closing"], roster)
+            count_before_frame, near = receiver(row["spent"], row["slots"], row["closing"], roster)
             remote = farther(row["surveys"], roster)
             assert near == remote
             assert len(near) == 6
             if funded:
+                # O counts its pre-frame T receipts, then reads the slot. Score
+                # the resulting absolute holding against the withheld task price.
+                first_slot = 1 + near[:3].index(1)
+                holding = 3 * count_before_frame + 2 - first_slot
+                assert holding == n
                 for first_half in (near[:3], near[3:]):
                     assert sorted(first_half) == [0, 0, 1]
                     assert signed(-(first_half.index(1) + 1)) == measured

@@ -26,6 +26,14 @@ theorem pulse_iff_sign (w : ℕ) (slot : Fin 3) :
   have bound := slot.isLt
   omega
 
+/-- Of w consecutive issues starting at O, (w+2)/3 land at O. Its pre-frame
+    count and the subsequent pulse determine the initial work without an upper bound. -/
+theorem recover_paid_work (w : ℕ) (slot : Fin 3) (hit : reachesReceiver w slot) :
+    w + slot.val = 3 * ((w + 2) / 3) := by
+  unfold reachesReceiver at hit
+  have bound := slot.isLt
+  omega
+
 theorem one_pulse (w : ℕ) : ∃! slot : Fin 3, reachesReceiver w slot := by
   refine ⟨⟨2 - initialSign w, by unfold initialSign; omega⟩, ?_, ?_⟩
   · apply (pulse_iff_sign ..).2
