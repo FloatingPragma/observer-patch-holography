@@ -9,6 +9,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 READERS = (
     "photon/polarization/flight_analyser/read.py",
+    "photon/polarization/flight_analyser/complementary/oblique/read.py",
     "photon/polarization/flight_analyser/complementary/read.py",
     "photon/polarization/flight_analyser/complementary/midangle.py",
     "families/chiral_count/flavour/hypercharge_turn/count.py",
@@ -362,6 +363,7 @@ READERS = (
 )
 ACQUISITIONS = (
     "photon/polarization/flight_analyser/acquire.py",
+    "photon/polarization/flight_analyser/complementary/oblique/acquire.py",
     "photon/polarization/flight_analyser/complementary/acquire.py",
     "families/chiral_count/flavour/product_command/acquire.py",
     "families/chiral_count/flavour/port_sector/installed.py",
