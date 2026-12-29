@@ -149,6 +149,47 @@ motion in three physical dimensions or electric charge.
 The [compact-translation constraint](LIFT.md) still
 applies. Spin, proper time and rest mass remain open.
 
+### Which results depend on level?
+
+Compare every Level 5 book with its counterpart at the
+same chart position in the Level 202 window, matching
+the launch, challenge, rotation and priority setting.
+Read as many closed receipt groups as the Level 5 book
+supplies. **All 3,312 sequences agree**, also when the
+larger chart reverses its receiving priority. When we
+swap blank and double launches on the larger chart,
+504 of the 1,656 comparisons in that control disagree.
+Many positions therefore have no power to detect the
+swap with this reading. These are comparisons of existing
+records selected for the same regular traffic.
+
+Order within a group matters for a different question.
+Read the entire Level 5 word and the equally long
+Level 202 prefix in local side numbers. With the same
+priority setting 1,296 pairs agree and 2,016 differ.
+The same numerical address ordering can give a different
+order of local sides. Sorting receipts within each
+consecutive intake while preserving all issue order
+removes every difference. The source masks are empty
+here. This comparison need not survive a change of
+priority in an experiment with labelled arrivals.
+
+The chart around home 32590 also admits a narrower
+statement about whole spheres. The [level check](levels.py)
+verifies all 527,085 directed interior contact lookups,
+including the returning sides, on Levels 8 through 202.
+The same 976 homes out to radius 25 avoid the collectors
+and the designated sources of placement one on each
+level. Supply identical local stocks, hands, labels and
+priorities there. Each transfer can carry a difference
+at most one contact. Induction therefore gives the same
+prefix through transfer 18 at radius seven. This is a
+prediction for matching local openings. It uses no
+whole Level 202 settlement. Neither comparison constrains
+a mode extending beyond this region or assigns physical
+units to the contacts. Run `python levels.py` to check
+both comparisons.
+
 ## Reproduction
 
 Use the [regular preparations](README.md) through radius

@@ -232,3 +232,11 @@ def test_finite_support_under_deformation():
             assert lift["turns"](lift["reduced"](rhs)) is None
             assert all(lo <= left and hi >= right for (lo, hi), (left, right)
                        in zip(test["bounds"](h), [(0, 0), (-1, 0), (-1, 0)], strict=True))
+
+
+def test_matched_levels_and_receipt_priority():
+    levels = run_path(str(ROOT / "levels.py"))
+    assert levels["check_region"]() == 527085
+    assert levels["comparison"]() == {
+        "ordered": 1296, "reordered": 2016, "control": 1656, "different": 504,
+    }
