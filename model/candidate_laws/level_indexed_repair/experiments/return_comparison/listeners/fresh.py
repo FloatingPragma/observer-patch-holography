@@ -24,8 +24,15 @@ def collect():
                 # Only addresses from the old openings. The hands stay random.
                 _, ring, pilots, _ = mount(level, origin, phase)
                 sites = ring + pilots
+                sizes = [len(sites)]
+                for _ in range(4):
+                    extra = {int(v) for u in sites for v in a.near[u]
+                             if v != a.sink and a.active[v]}
+                    sites.extend(sorted(extra.difference(sites)))
+                    sizes.append(len(sites))
                 pages = [bank.words(u)[:192].tobytes().hex() for u in sites]
                 records.append(dict(level=level, seed=seed, phase=phase, sites=sites,
+                                    sizes=sizes,
                                     names=[a.address(u) for u in sites],
                                     doors=a.near[sites].tolist(), slots=a.priority[sites].tolist(),
                                     arms={"fresh": dict(pages=pages)}))
@@ -38,6 +45,12 @@ if __name__ == "__main__":
     data = collect()
     file = HERE / "unaligned.json.gz"
     if sys.argv[1:] == ["--write"]:
+        if file.exists():
+            saved = json.loads(gzip.decompress(file.read_bytes()))
+            for old, new in zip(saved, data, strict=True):
+                for field in ("sites", "names", "doors", "slots"):
+                    assert old[field][:12] == new[field][:12]
+                assert old["arms"]["fresh"]["pages"][:12] == new["arms"]["fresh"]["pages"][:12]
         file.write_bytes(gzip.compress(json.dumps(data).encode(), mtime=0))
     else:
         assert data == json.loads(gzip.decompress(file.read_bytes()))

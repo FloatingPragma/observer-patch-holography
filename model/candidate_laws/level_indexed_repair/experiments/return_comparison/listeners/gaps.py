@@ -11,8 +11,14 @@ WAITS = runpy.run_path(str(HERE / "waits.py"))
 Contacts = WAITS["Contacts"]
 
 
-def load():
-    return json.loads(gzip.decompress((HERE / "unaligned.json.gz").read_bytes()))
+def load(radius=0):
+    rows = json.loads(gzip.decompress((HERE / "unaligned.json.gz").read_bytes()))
+    for row in rows:
+        n = row["sizes"][radius]
+        for field in ("sites", "names", "doors", "slots"):
+            row[field] = row[field][:n]
+        row["arms"]["fresh"]["pages"] = row["arms"]["fresh"]["pages"][:n]
+    return rows
 
 
 def visible(c, hidden):
@@ -71,13 +77,15 @@ def compare(c):
                     guess = guesses.get(k)
                     actual = c.arrival[ticket][0]
                     local = c.cost(src, dst, k, actual) == 1
-                    yield src, dst, k, guess, actual, local
+                    isolated = (src, k) not in times or (dst, actual) not in times
+                    yield src, dst, k, guess, actual, local, isolated
 
 
 def score(c):
     result = Counter()
-    for i, j, k, guess, actual, local in compare(c):
+    for i, j, k, guess, actual, local, isolated in compare(c):
         result["tested"] += 1
+        result["isolated"] += int(isolated)
         result["local_misses"] += int(not local)
         if guess is not None:
             result["answered"] += 1
@@ -94,3 +102,8 @@ if __name__ == "__main__":
             for row in sample:
                 total.update(score(Contacts(row, arm)))
             print(arm, dict(total))
+    for radius in (1, 2, 4):
+        counts = Counter()
+        for row in load(radius):
+            counts.update(score(Contacts(row, "fresh")))
+        print("radius", radius, dict(counts))
