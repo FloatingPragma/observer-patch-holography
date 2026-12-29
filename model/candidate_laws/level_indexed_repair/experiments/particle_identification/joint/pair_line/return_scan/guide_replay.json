@@ -1,0 +1,66 @@
+{
+  "id": "x-guide-grant",
+  "title": "Which grant paid for the return?",
+  "rows": [
+    "OW-02",
+    "OW-30"
+  ],
+  "preparation": "Deposit the optical release from 1940 at X. On matched copies set X to pay R or D first. Give R one grant, let the traffic clear, then give X one grant.",
+  "scope": "The observers can identify when a return required new guide funding. The energy of the outgoing ray and the impulse taken by the guide remain unmeasured.",
+  "frames": [
+    {
+      "label": "Withhold the guide grant",
+      "substrate": "After the optical capture, R pays X. In the R-facing trial X sends the unit back. In the D-facing trial it goes to D and the traffic stops elsewhere.",
+      "observer": "R and P both see the return on the first arm. P receives nothing on the D-facing arm until a fresh grant at X starts a second release.",
+      "clock": "In either successful return, R receives from X on credit 1 and P receives from R on credit 1.",
+      "reading": "The D-facing arm costs exactly one additional grant to recover this payment at P.",
+      "values": [
+        {
+          "label": "X facing R",
+          "value": "0 extra grants"
+        },
+        {
+          "label": "X facing D",
+          "value": "1 extra grant"
+        }
+      ],
+      "evidence": "GUIDE.md"
+    },
+    {
+      "label": "Compare all outside notebooks",
+      "substrate": "Give both arms the same second grant at X. Both branches now run on both preparations. Only X belongs to both branches.",
+      "observer": "R, P, D and every other observer outside X have identical paid books at clearance. X records the order in which it paid the branches.",
+      "clock": "R has the same seven entries in both cases. P has one receipt followed by one issue.",
+      "reading": "Even knowing both funding totals, an outside observer reading these finished books cannot decide whether the detected return required guide funding.",
+      "values": [
+        {
+          "label": "Funding",
+          "value": "1 at R + 1 at X"
+        },
+        {
+          "label": "Distinct paid books",
+          "value": "X only"
+        }
+      ],
+      "evidence": "GUIDE.md"
+    },
+    {
+      "label": "Let P test the hidden order",
+      "substrate": "Give X a third grant on each preparation. Let all science payments clear. A funded pilot then sends P a closing receipt.",
+      "observer": "A second science receipt arrives at P only on the R-first preparation. P identifies the earlier order among the two enrolled optical openings.",
+      "clock": "P records its pilot on credit 3 for the R-first preparation and credit 2 for D-first.",
+      "reading": "A dark R-facing target also gives credit 3, although its return now needed the guide grant. An independent optical witness identifies the preparation.",
+      "values": [
+        {
+          "label": "R first",
+          "value": "P credit 3"
+        },
+        {
+          "label": "D first",
+          "value": "P credit 2"
+        }
+      ],
+      "evidence": "GUIDE.md"
+    }
+  ]
+}

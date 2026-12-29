@@ -163,6 +163,7 @@ READERS = (
     "joint/pair_line/return_scan/natural/information/read.py",
     "photon/charged_target/converted_pair/witness_charge/read.py",
     "joint/pair_line/return_scan/inverse.py",
+    "joint/pair_line/return_scan/guide_work.py",
     "families/production/count.py",
     "joint/frequency/read.py",
     "joint/frequency/clocks/check.py",
@@ -463,6 +464,7 @@ if __name__ == "__main__":
         for script in ACQUISITIONS:
             replay(script)
         replay("propagation/ordinary_front/single_issue/absorbers/levels.py", "--native")
+        replay("joint/pair_line/return_scan/guide_work.py", "--native")
         replay("families/capture_clock/acquire.py", "--isolated")
         replay("joint/rest_transfer/order_page/acquire.py", "--free")
         replay("joint/spectroscopy/native.py", "--quarter")

@@ -35,3 +35,5 @@ Monotonicity alone cannot suffice, even with every possible sequence of perfect 
 ### A held test for the charged leptons
 
 Once the radiation and charged target assignments have been tested, tune the common line until the candidate muon returns half the incident energy. Under the massless elastic law this sets $2E=M_\mu$ in the target frame. On the terrestrial spectrum the same input should return energy fractions **0.004813, 0.500000 and 0.943876** on the candidate electron, muon and tau respectively. These forecasts use the measured terrestrial masses as external design inputs. The Level 202 records do not yet yield those fractions. Charge, spin and the electromagnetic field assignment are independent parts of identifying these species. [Measured lepton masses](https://pdg.lbl.gov/2025/tables/rpp2025-sum-leptons.pdf) · [Joint field and lepton test](../../weak_weights/LEPTON.md)
+
+The [guide-work control on the weighed optical catch](GUIDE.md) identifies a return paid by a later grant even when every exterior paid book agrees after two grants.

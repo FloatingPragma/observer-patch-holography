@@ -20,6 +20,7 @@ def run():
         assert sha256((HERE / filename).read_bytes()).hexdigest() == digest, filename
     for script in (
         "charge/check_halves.py",
+        "charge/reversed_work/read.py",
         "charge/coverage/central/check.py",
         "charge/donors.py",
         "charge/coverage/exchanged_sources/cards.py",
@@ -50,6 +51,7 @@ def run():
         f"{SIGNED_RETURN}/two_products/triangle/guide_response/cards.py",
         "../experiments/particle_identification/photon/static_response/target_work/cards.py",
         "spin_order/charge_turns/cards.py",
+        "spin_order/charge_turns/two_apertures/orbit/enclosed/read.py",
     ):
         subprocess.run([sys.executable, "-I", "-B", str(HERE / script)], check=True)
     print("31 observer comparisons checked, including funding assignments, late observers and vertex controls")

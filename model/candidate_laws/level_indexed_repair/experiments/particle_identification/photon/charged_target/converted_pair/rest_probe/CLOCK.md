@@ -44,3 +44,5 @@ This establishes a timed persistence measurement for the same optically prepared
 ## Reproduce
 
 From this directory run `python3 -IB clock_hold.py` with the reference-law environment. It reacquires the optical launch, checks matching bytes at both ends of every working contact, compares both widths, and verifies all 28 archived rows. Each row lists launch sense, exit, funding program (initial B grants, later donor), grant count after the mark, B's opening and closing credits, intervening payers at B, and the chain of final contacts. The photon suite also runs this acquisition with `verify.py --native`. [Native acquisition](clock_hold.py) · [Per-shot readings](clock_readings.txt)
+
+[R can receive both of B’s time marks locally](phase_survey/README.md). A second paid route delivers the opening mark. Late deposits reproduce the two reports when X stays vacant during the interval.
