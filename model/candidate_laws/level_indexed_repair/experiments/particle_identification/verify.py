@@ -14,6 +14,7 @@ READERS = (
     "joint/inertial_work/read.py",
     "joint/inertial_work/matched_speeds.py",
     "joint/motion_clocks/read.py",
+    "joint/motion_clocks/planck_tick.py",
     "joint/collective_field/read.py",
     "joint/compton_poles/check.py",
     "levels.py",
