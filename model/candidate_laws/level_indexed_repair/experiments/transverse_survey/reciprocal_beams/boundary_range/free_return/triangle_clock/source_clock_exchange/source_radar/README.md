@@ -11,6 +11,8 @@ Observer 0 counts one tick while a unit goes to 7 and comes straight back. On th
 
 On these two trips the single surplus and its paid tickets establish transport from contact to contact. They do not by themselves give the separations or speeds in light-ticks. In particular, halving each return time would assign both tours the same elapsed-range proxy. Counting transfers instead gives 2 and 674. An observer can falsify either interpretation once another measurement fixes the relevant separations or bounds the delays.
 
+On that 674-transfer trip, 47 sends the unit through 26 to 13 and receives it back one credit later. A [matched particle and gravity measurement](passage_work/README.md) follows those same tickets, prices the task at 13, and tests which observers can distinguish the original departure from a locally funded replacement.
+
 ## A distance prediction without any pause for new funding
 
 Let **a** be the stationary distance from 47 to 13, and **b** from 47 to 51, in observer 0's proposed reconstruction. Let **D** be the duration of 0's 1933→1934 gap. The visits 47→13→47 require path length at least 2a. The complementary portion goes from 47 back to 0, and from 0 to 51 and 47. Its length is at least 2b by the spatial triangle inequality at the same stationary position of 0. This last step joins distances at the two endpoints of the history. It requires no signal to propagate backwards. Waiting at a relay consumes part of D.
