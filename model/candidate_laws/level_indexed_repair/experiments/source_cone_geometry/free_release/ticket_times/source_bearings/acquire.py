@@ -19,7 +19,7 @@ load = run_path(str(RANGE / "read.py"))["load"]
 ARMS = (("B3", 0), ("B3", 115), ("B3", 23), ("C3", 0), ("blank", 0))
 
 
-def capture(width):
+def capture(width, *, entire_panel=False):
     from engine import Settlement
     from continuation import reserve, advance_reserved
 
@@ -42,7 +42,8 @@ def capture(width):
     chart = dict(older["roster"])
     assert "2" in chart and "7" not in chart and 2 not in older["members"]
     chart["7"] = radar["ROSTER"](mesh, 7)
-    needed = {2, b, c, 30}
+    payers = older["members"] if entire_panel else (b, c, 30)
+    needed = {2, *payers}
     watched = sorted(
         needed | {v for h in needed for v in chart[str(h)]["doors"] if v is not None}
     )
@@ -145,7 +146,7 @@ def capture(width):
                 observed["centre"][amount] = extract(funded, bought, watched)
                 if step == 0:
                     extra = {}
-                    for payer in (b, c, 30):
+                    for payer in payers:
                         repeated = pay(funded, payer, amount)
                         assert repeated.settled
                         assert (

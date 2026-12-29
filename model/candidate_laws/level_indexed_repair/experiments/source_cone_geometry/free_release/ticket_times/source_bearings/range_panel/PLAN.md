@@ -1,0 +1,5 @@
+# Measure the other ranges before interpreting the angle
+
+Four sites on the B3 flight allow both acute and obtuse intrinsic angles in round geometries. The eleven previously surveyed sites put an independent upper limit on round curvature: the sum of every entry of a spherical distance Gram matrix must be nonnegative. The four- and eleven-site results prompted this extension.
+
+Complete the missing pairs with station 2 on the same release and post-admission cuts. Retain the controls and check the two bounded collars. On the completed twelve-site readings test the full range of spherical curvature and the minimum dimension of any round fit. Test whether opposite incidence signs or the supplied screen angle still fit all prices. Use the lowest five original funded station labels for a separate three-dimensional flat, positive and negative curvature test, with the next label held out. Dimensions and bounds discussed here apply to intrinsic distances between the registered observers on a common spatial slice.

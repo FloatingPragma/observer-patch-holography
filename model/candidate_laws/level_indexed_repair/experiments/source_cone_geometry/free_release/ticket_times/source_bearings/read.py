@@ -21,8 +21,8 @@ def directions(tape):
     return {k: tuple(x % 8 for x in bytes.fromhex(v)) for k, v in tape.items() if v}
 
 
-def responses(data, view, earlier, funds, dose):
-    sites = data["sources"] + [30, 2]
+def responses(data, view, earlier, funds, dose, *, payers=None):
+    sites = [*(data["sources"] + [30] if payers is None else payers), 2]
     roster = data["roster"]
     local = view["local"]
     observed = set(roster)

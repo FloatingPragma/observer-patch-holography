@@ -31,7 +31,7 @@ The zero-transverse test has a wider geometric domain. On any regular sphericall
 
 Chords and trajectory tangents can differ. For example, three strict triangle lengths can also be the shortest arcs between three points on one great circle whose circumference is their perimeter. All three shortest arcs lie on one curve despite a positive Euclidean chord-triangle determinant. An independent tangent or angular measurement would decide whether the paid chord convention describes the physical incidence. [Previously derived spherical optical comparison](../../ow26_closure/retained_source/shell_balance/marker_flights/bearings/README.md)
 
-If the stations are allowed to occupy different great circles, their [six ranges admit either an acute or an obtuse arrival](tangent/README.md) in round three-space.
+If the stations are allowed to occupy different great circles, their [six ranges admit either an acute or an obtuse arrival](tangent/README.md) in round three-space. On the full twelve-station panel the [greatest round angle is 94.0664°–94.0668°](range_panel/README.md) for the ordinary 96-grant release.
 
 A [dated comparison at the relay](aperture/README.md) reaches B on its third receipt and distinguishes the two earlier approach directions even when the final two contacts agree.
 
