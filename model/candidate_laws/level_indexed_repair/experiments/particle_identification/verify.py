@@ -231,6 +231,7 @@ READERS = (
     "propagation/read.py",
     "propagation/ordinary_front/read.py",
     "propagation/ordinary_front/radar/read.py",
+    "propagation/ordinary_front/radar/coordinates.py",
     "propagation/ordinary_front/work/read.py",
     "matter/spin/check.py",
     "matter/spin/extra_turn/read.py",

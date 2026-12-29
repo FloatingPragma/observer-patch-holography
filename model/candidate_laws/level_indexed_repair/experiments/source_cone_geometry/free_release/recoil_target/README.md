@@ -23,4 +23,6 @@ Two explicit assignments of the counted units replay every primary ticket. The s
 
 The [two-energy mass inference](../../../particle_identification/joint/pair_line/return_scan/MASSES.md) requires an isolated elastic encounter and calibrated projectile energies. An independent interaction that responds to the target at its destination, with a control that carries only the copied page, could instead test its recoil directly. Here the target-identifying record, local times, two-contact range and task costs are measured together. They leave the rest mass undetermined.
 
+A [target-resident control](resident_control/README.md) moves one stored unit with identical paid journals up to launch. It measures which downstream payment depends on the target.
+
 Run `python3 -ISB read.py` to check the bilateral payments, local clocks, original copies, measured task prices and both possible unit assignments. Run `python3 -IB acquire.py` with the simulator’s NumPy environment to reproduce both physical collars and compare the complete output byte for byte.
