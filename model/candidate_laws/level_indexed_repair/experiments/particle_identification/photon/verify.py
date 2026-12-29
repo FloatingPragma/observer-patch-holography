@@ -54,7 +54,6 @@ READERS = (
     ("three_apertures/read.py",),
     ("three_apertures/transverse/read.py",),
     ("three_apertures/transverse/output/read.py",),
-    ("three_apertures/transverse/output/signed/check.py",),
     ("angular_aperture/erasure/read.py",),
     ("angular_aperture/work/read.py",),
 )
@@ -107,6 +106,7 @@ ACQUISITIONS = (
     ("three_apertures/measure.py",),
     ("three_apertures/transverse/acquire.py",),
     ("three_apertures/transverse/output/acquire.py",),
+    ("three_apertures/transverse/output/signed/late/acquire.py",),
     ("three_apertures/measure.py", "--radius", "16"),
     ("angular_aperture/erasure/native.py",),
     ("angular_aperture/work/acquire.py",),
@@ -133,6 +133,14 @@ if __name__ == "__main__":
         if sha256((HERE / filename).read_bytes()).hexdigest() != digest:
             raise ValueError(f"Changed registered record: {filename}")
     run(READERS, ["-I", "-S", "-B"])
+    # The published signed-return solver uses NumPy to match the bilateral books.
+    run(
+        (
+            ("three_apertures/transverse/output/signed/check.py",),
+            ("three_apertures/transverse/output/signed/late/read.py",),
+        ),
+        ["-I", "-B"],
+    )
     if args.native:
         run(ACQUISITIONS, ["-B"])
     print("Registered photon records verified.")
