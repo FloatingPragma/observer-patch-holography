@@ -1,0 +1,18 @@
+# Can whole restored grants give the charged-lepton mass spectrum?
+
+**If one electron rest energy equals the value of one restored grant, no integer number of these grants gives the measured muon rest energy.** The nearest choice is 207 grants. Even across the quoted mass uncertainties, it misses by more than 118.4 keV in electron-calibrated units. This tests a particular physical identification of the work scale. It applies without any conversion of receipt ticks to seconds.
+
+**Measured premise (2a).** At the common witness W, a blank needs seven external grants to do the task and restore the apparatus. The two isolated captures A and B need six each, and A+B need five. The same holdings and ready doors at the endpoint give the same future capacity for work. One grant’s value at rest is anchored at 511 keV by convention. Calling A an electron and equating the exact restored work saving with its inertial rest energy are further hypotheses. [Rest-work calibration and restoration](README.md)
+
+**Whole-unit test.** Use the ratios of the laboratory masses, so the rounding of “511 keV” does not affect the answer. Taking the 2026 electron, muon and tau masses anywhere within their respective quoted one-uncertainty intervals gives 206.76827 < mμ/mₑ < 206.76829 and 3477.1891 < mτ/mₑ < 3477.5414. Neither interval contains an integer. A common change of units preserves both bounds. For a hypothetical finer exact integer energy scale, with a common vacuum zero and electron value n units, n must be at least **889** to fit all three intervals. Intersect the intervals for the unit from n electron counts and k muon counts, then check whether an integer tau count fits the same unit. The first allowed n gives a resolution bound under this discrete interpretation. The original one-grant measurement supplies no such subunit. The rectangles propagate quoted uncertainties without assigning them a joint confidence level. [PDG lepton summary, pp. 1–2](https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf) · [Exact comparison and original reset replay](spectrum.py)
+
+**A held experiment with whole-unit outputs.** A calorimeter could still detect fractional energy by pooling several arrivals before spending any of them. Independently identify the charged class, prepare identical copies at rest, calibrate one repeatable task to exactly one electron rest energy and account for missing energy, guide work, probe costs and restoration. If the full rest energies convert additively and the apparatus can retain and combine the unspent remainder, the maximum number of complete tasks is the floor of the total energy in these units.
+
+| Preparation under the laboratory spectrum | Tasks from one copy | Tasks from the pooled copies | Tasks from independently spending each copy down to refusal |
+|---|---:|---:|---:|
+| Two muons | 206 | **413** | 412 |
+| Six taus | 3,477 | **20,863–20,865** | 20,862 |
+
+Two and six are the smallest copy numbers that guarantee an extra task throughout the corresponding quoted ratio intervals. The additional task would distinguish a retained fractional rest-energy contribution from an exact integer saving on the grant instrument. Using the floor assumes a monotone, lossless, calibrated threshold and a measured disposition of any remainder. Separate single-copy readings or averages over unlike events cannot establish it. The native A, B and A+B readings establish one, one and two restored grant savings. The muon and tau rows remain predictions.
+
+Run `python3 -IBS spectrum.py` here to check both intake priorities, the shared-scale bound and the pooled predictions.

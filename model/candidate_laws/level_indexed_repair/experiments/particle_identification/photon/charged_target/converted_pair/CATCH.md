@@ -4,6 +4,8 @@ Observer 32670725 can now locate and count [one effective X deposit](witness_cha
 
 **The counted release from 1940 can end at a previously vacant receiver X = 32676889. X gains one payable task and a signed reading of −3. T retains +1 and D retains +2.** No further payment occurs under unrestricted service on this preparation. A second experiment opens X as a working station, removes its old detector gain, and predicts its −3 response from four other standards. This makes X a specific place to test for charged-lepton properties. [Native flight and calibration](opened_x.py) · [Paid books](opened_x.json.gz) · [Independent reconstruction](opened_x_read.py)
 
+On matched flights in both directions the [rest-work meter](../../../energy/rest_pair/optical_x/README.md) also weighs this catch. With the other trap occupied, X reduces the cost of a witnessed task and full restoration from eight grants to seven. One grant has a 511 keV work value on the scale set at the other trap.
+
 ### What X and the other stations measure (2a, 2b)
 
 The original B→T→B→D flight is identical up to first capture at D. Before launch select D’s next door towards one of two initially vacant stations, X or N. Compare both optical circulations, a short B substitute and a dark opening. Challenge the next payable tasks at X and N on copies. On the free copy compare the two-ended tickets at D’s first receipt, immediately after its payout, and at settlement.
