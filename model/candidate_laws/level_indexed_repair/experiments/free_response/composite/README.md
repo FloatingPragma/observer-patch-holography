@@ -12,6 +12,10 @@ level-indexed repair v0.1. The final law remains open. The sign is a
 [conserved three-valued reading](../../particle_identification/charge/README.md).
 Its identification with electric charge remains open.
 
+[Complete small spheres](LEVELS.md) give the same meeting but sharply
+different freedom to assign its sign. The Level 3 guide admits competing
+readings at fixed W. A Level 4 guide forces the pattern in the tested class.
+
 ## 1 · What comes together
 
 The [one-unit exclusion](../../particle_identification/charge/transfer/second/extension/MEETING.md)

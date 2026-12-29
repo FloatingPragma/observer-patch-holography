@@ -50,3 +50,15 @@ def test_two_task_bound():
     limits, controls = isolated("composite/bound.py")
     assert literal_eval(limits) == [(0, 3), (6, 6), (12, 9), (18, 6), (24, 9), (30, 3)]
     assert controls == "12 two-register controls"
+
+
+def test_whole_sphere_price_freedom():
+    lines = isolated("composite/levels.py")
+    assert [row for row in lines if not row.startswith(" ")] == [
+        "0 4 0 []",
+        "1 4 0 [('choice', 1, 33), ('choice', 3, 3), ('excluded', 0, 66)]",
+        "2 4 5 [('choice', 1, 325), ('choice', 3, 153), ('choice', 9, 4), ('excluded', 0, 311)]",
+        "3 10 0 [('choice', 729, 3441), ('excluded', 0, 13)]",
+        "4 1 4642 [('excluded', 0, 9190), ('forced', 1, 332)]",
+    ]
+    assert any("forced fit 12 540 " in row for row in lines)
