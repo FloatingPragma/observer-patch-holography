@@ -85,3 +85,26 @@ ticket and check the same forecast with (1,3) reading
 12 on the fifth group for escape. This last location
 belongs to the odd panel. Its use is a secondary analysis
 of existing words. The reader at (2,2) is new.
+
+## Can earlier reports settle a late ambiguity?
+
+Looking back at the 15 to 26 comparisons, two different
+expected readings sometimes give the same eleven reports
+on issues 13 to 15. Use the same payer sets at issues
+8 to 10 on the five readers and 6 to 8 on the other six.
+These ranges were selected on the existing books. Form
+two tables solely by calculating the first payments on
+the 90 ideal preparations. Require each report to give
+one predicted pair of readings and the six to determine
+escape as well. Count matches on the reduced controls.
+
+For a fresh test on Level 202 use prepared radii 16 and
+18, rotation zero and both priorities. Predict agreement
+on the pair, with the six also predicting the nearer
+exit, for all 90 settings on each order. Stress the same
+prediction below the smallest preparation so far, at
+radius 14 on Level 202 and the complete Level 5 sphere.
+Keep every missing or wrong answer and score separately
+at each radius. Use the same two settlement checks.
+Do not infer the persistence of a later reading from
+agreement on an earlier forecast.

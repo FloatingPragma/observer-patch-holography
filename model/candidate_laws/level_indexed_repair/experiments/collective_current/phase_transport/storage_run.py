@@ -1,6 +1,7 @@
 """Native openings of the two opposed arrivals, with no supplied page or cut."""
 
 from dataclasses import replace
+from functools import partial
 import gzip
 from hashlib import sha256
 from itertools import product
@@ -104,16 +105,19 @@ def replay():
         yield test, first, second[2:]
 
 
-def comparisons():
-    for level, size in ((5, 15), (202, 15), (202, 21), (202, 24), (202, 25)):
+def comparisons(timing=False):
+    sizes = ((5, 15), (202, 15), (202, 21), (202, 24), (202, 25))
+    if timing:
+        sizes = ((202, 16), (202, 18), (202, 14), (5, 14))
+    for level, size in sizes:
         for t in product((level,), (0,), (False, True), (3,), range(5), range(2),
                          range(3), range(3)):
             yield size, t
 
 
-def follow():
+def follow(timing=False):
     template = run_path(str(model["lab"]["legacy"] / "mirror_run.py"))["template"]
-    for size, test in comparisons():
+    for size, test in comparisons(timing):
         first = acquire(template, test, False, size)
         second = acquire(template, test, True, size)
         if test[0] == 5:
@@ -128,6 +132,10 @@ if __name__ == "__main__":
         sys.argv.remove("--extent")
         FILE = HERE / "extent.json.gz"
         replay = follow
+    elif "--timing" in sys.argv:
+        sys.argv.remove("--timing")
+        FILE = HERE / "timing.json.gz"
+        replay = partial(follow, timing=True)
     if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
         raise SystemExit("Run with assertions. Use --record only on first acquisition.")
     sys.path.insert(0, str(HERE.parents[2]))
