@@ -67,6 +67,46 @@
           "value": "3 of 20"
         }
       ]
+    },
+    {
+      "label": "Keep one detector bank running",
+      "evidence": "continuing/README.md",
+      "substrate": "Use 107 grants to calibrate the circulating payments. Without resetting a door or emptying a catcher, hold station 0, then also 1, then also 5. Admit 18, 55 and 7 further grants.",
+      "observer": "On copies of each opening and closing cut, the collectors spend until refusal. Their additional paid jobs match all three forecasts. In the last phase station 0 still buys ten jobs, although it catches no new payment.",
+      "clock": "Match each grant and each paid task on the continuing payer and payee books. Each station dates its own receipts.",
+      "reading": "The intact calibration predicts gains on this same running bank even when work accumulated on an earlier phase is still present.",
+      "values": [
+        {
+          "label": "Extra jobs at 0",
+          "value": "2"
+        },
+        {
+          "label": "Extra jobs at 0 and 1",
+          "value": "8, 3"
+        },
+        {
+          "label": "Extra jobs at 0, 1 and 5",
+          "value": "0, 1, 1"
+        }
+      ]
+    },
+    {
+      "label": "Test the effect of a second source",
+      "evidence": "continuing/README.md",
+      "substrate": "At each of 18 successive openings, grant at 33360896 alone, at 32674305 alone, at both in each order, or at neither. Use a separate copy for each trial.",
+      "observer": "32670721 spends its receipts on real jobs. Compare the combined increment with the sum of the two single-source increments, all relative to the blank on the same opening.",
+      "clock": "Retain each launch’s place in the complete 18-launch cycle; count its matched paid tasks through the first refusal.",
+      "reading": "The extra joint work can have either sign on an individual opening. Both grant orders give the same purchasable work and the whole-cycle mean is zero.",
+      "values": [
+        {
+          "label": "Openings with −1, 0, +1 extra jobs",
+          "value": "2, 14, 2"
+        },
+        {
+          "label": "Net extra jobs over the cycle",
+          "value": "0"
+        }
+      ]
     }
   ]
 }

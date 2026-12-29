@@ -1,5 +1,6 @@
 """Rebuild the saved-work replay from paid receiver assays."""
 import argparse
+import gzip
 import json
 from pathlib import Path
 from runpy import run_path
@@ -13,6 +14,19 @@ def value(label, entry):
 
 def build():
     means, samples = run_path(str(HERE / "read.py"))["audit"]()
+    continuing = HERE / "continuing"
+    _, bank = run_path(str(continuing / "read.py"))["audit"]()
+    gains = []
+    for stage, targets in enumerate(((0,), (0, 1), (0, 1, 5)), 6):
+        gains.append(", ".join(str(bank[stage + 1][t] - bank[stage][t]) for t in targets))
+    probes = json.loads(gzip.decompress((continuing / "probes.json.gz").read_bytes()))
+    mixed = []
+    for shot in probes[:-1]:
+        responses = shot["trials"]
+        # Each list consists of its paid tasks and one final refusal.
+        mixed.append(len(responses["34"][1]) - len(responses["3"][1])
+                     - len(responses["4"][1]) + len(shot["dark"]))
+    assert len(mixed) == 18 and sum(mixed) == 0
     pair = means[(0, 3), 1]
     triple = means[(0, 1, 5), 3]
     return {
@@ -50,6 +64,27 @@ def build():
                 "reading": "A fixed correction per source or receiver cannot turn passive readings into reciprocal work prices. The directed product around a triangle cancels all such corrections.",
                 "values": [value("Reciprocal triangle checks, work", "20 of 20"),
                            value("Reciprocal triangle checks, passive visits", "3 of 20")],
+            },
+            {
+                "label": "Keep one detector bank running",
+                "evidence": "continuing/README.md",
+                "substrate": "Use 107 grants to calibrate the circulating payments. Without resetting a door or emptying a catcher, hold station 0, then also 1, then also 5. Admit 18, 55 and 7 further grants.",
+                "observer": "On copies of each opening and closing cut, the collectors spend until refusal. Their additional paid jobs match all three forecasts. In the last phase station 0 still buys ten jobs, although it catches no new payment.",
+                "clock": "Match each grant and each paid task on the continuing payer and payee books. Each station dates its own receipts.",
+                "reading": "The intact calibration predicts gains on this same running bank even when work accumulated on an earlier phase is still present.",
+                "values": [value("Extra jobs at 0", gains[0]), value("Extra jobs at 0 and 1", gains[1]),
+                           value("Extra jobs at 0, 1 and 5", gains[2])],
+            },
+            {
+                "label": "Test the effect of a second source",
+                "evidence": "continuing/README.md",
+                "substrate": "At each of 18 successive openings, grant at 33360896 alone, at 32674305 alone, at both in each order, or at neither. Use a separate copy for each trial.",
+                "observer": "32670721 spends its receipts on real jobs. Compare the combined increment with the sum of the two single-source increments, all relative to the blank on the same opening.",
+                "clock": "Retain each launch’s place in the complete 18-launch cycle; count its matched paid tasks through the first refusal.",
+                "reading": "The extra joint work can have either sign on an individual opening. Both grant orders give the same purchasable work and the whole-cycle mean is zero.",
+                "values": [value("Openings with −1, 0, +1 extra jobs",
+                                 ", ".join(str(mixed.count(k)) for k in (-1, 0, 1))),
+                           value("Net extra jobs over the cycle", sum(mixed))],
             },
         ],
     }
