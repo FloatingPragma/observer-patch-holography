@@ -1,0 +1,83 @@
+{
+  "id": "packet-threshold",
+  "rows": [
+    "OW-08"
+  ],
+  "title": "How many deposits reached one inlet?",
+  "preparation": "On whole Level 0, payer 25 deposits the entire packet at 8 before either counting station pays. Change the two ready doors. Observer 16 listens for 5 between two receipts from 19.",
+  "scope": "Two or three deposits can be counted without resolving their input times or supplying a loss probability. Converting the radiation of an identified pair into counted deposits remains open.",
+  "frames": [
+    {
+      "label": "Load the whole packet before counting",
+      "substrate": "The successive doors at 8 and 5 set the minimum input for a signal. Each gate begins with one resident. No funding enters either during loading or reading.",
+      "observer": "Observer 16 answers just one question in each exposure. Did 5 pay me after the first marker and before the second?",
+      "clock": "Both markers are receipts from 19 in 16’s own book. The markers also delimit empty exposures.",
+      "reading": "The four-deposit setting stays quiet on three deposits. Removing the resident at the second gate moves the onset three deposits later.",
+      "values": [
+        {
+          "label": "First hit",
+          "value": "4"
+        },
+        {
+          "label": "First hit with empty second gate",
+          "value": "7"
+        }
+      ]
+    },
+    {
+      "label": "Allow an ordinary return payment",
+      "substrate": "The downstream counter can pay the upstream one back. Allow both to drain, changing which station gets the first opportunity.",
+      "observer": "The same outlet at 16 reports the response. The matching debit and credit at 5 and 8 identify the returned unit.",
+      "clock": "Match the payer and receiver tickets in the same pilot-marked exposure.",
+      "reading": "The returned unit lowers the seven-deposit threshold by exactly one. Both service orders give the predicted onset.",
+      "values": [
+        {
+          "label": "Upstream gate closed",
+          "value": "7"
+        },
+        {
+          "label": "Both gates open",
+          "value": "6"
+        }
+      ]
+    },
+    {
+      "label": "Distinguish sources with the same average",
+      "substrate": "Enroll triples alone, or equal numbers of doubles and quadruples. Both source ensembles average three deposits. Repeat with thresholds three and four.",
+      "observer": "On each matched enrollment, 16 records the fraction of windows with a payment from 5. Subtract the two hit fractions.",
+      "clock": "One binary answer per locally bracketed exposure.",
+      "reading": "The difference counts triples exactly, including for a source that sometimes emits more than four deposits.",
+      "values": [
+        {
+          "label": "Triple fraction in pure source",
+          "value": "1"
+        },
+        {
+          "label": "Triple fraction in mixed source",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "label": "Resolve an ambiguity in two sensitivities",
+      "substrate": "Prepare doses 3 or 7 with weights 1 and 84. Compare doses 5 or 9 with weights 21 and 64. These are specified enrollments of the measured releases.",
+      "observer": "At 16, subtract the coupled-gate hit fraction at threshold six from the fraction at threshold five.",
+      "clock": "Keep every marked release, including silence, with the same weights at each threshold.",
+      "reading": "Both mixtures predict the same two quiet fractions under ideal attenuation. The outlet’s threshold comparison gives different five-deposit fractions.",
+      "values": [
+        {
+          "label": "Ideal quiet fractions",
+          "value": "5/544, 1/4096"
+        },
+        {
+          "label": "First five fraction",
+          "value": "0"
+        },
+        {
+          "label": "Second five fraction",
+          "value": "21/85"
+        }
+      ]
+    }
+  ]
+}

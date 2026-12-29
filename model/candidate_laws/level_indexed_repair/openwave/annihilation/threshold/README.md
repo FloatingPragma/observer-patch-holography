@@ -1,0 +1,28 @@
+# How many deposits reached one inlet? [OW-08]
+
+Observer 16 can measure the fraction of releases containing exactly two or exactly three deposits, even when payer 25 delivers the whole packet to 8 before the detector starts. At each setting 16 records one bit. The two counting stations use ordinary level-indexed repair with no grants during readout. The comparison uses no loss probabilities and assumes no upper bound on the source count. [Plan](PLAN.md) · [Matched notebooks](books.json.gz) · [Replay](https://ldc.floatingpragma.ai/?view=openwave&experiment=packet-threshold)
+
+## What 16 records
+
+**2a · Observer measurement.** On the whole Level 0 sphere, 25 makes one three-door turn per input unit. One payment from each turn reaches 8. Once the dose is in, 19 pays its first marker to 16. The counting stations 8 and 5 then pay while they can, and a second marker from 19 closes the readout. Observer 16 records whether **5 paid it between those two markers**, including a quiet answer when the markers are adjacent. The source funds, initial door settings, residents and service permissions are part of the preparation. Separate funded copies calibrate each starting door by three actual issues. [Native acquisition](acquire.py) · [Independent notebook reader](read.py)
+
+Set the first door from 8 to 5 at position $a$ and the first door from 5 to 16 at position $b$, each counted from one. With one resident at each station, let 8 finish first and then let 5 finish. Station 8 pays 5 on issues $a,a+3,a+6,\ldots$. The first signal to 16 requires the $b$-th of those payments. Thus the threshold is $q=a+3(b-1)$. The next signal costs nine additional deposits. A vacancy at 8 consumes one input. A vacancy at 5 consumes one onward payment and moves the threshold up by three. These are forecasts from the payment rule. [Lean proof for arbitrary counts](Threshold.lean)
+
+| Setting and control | First input count that gives 16 a signal |
+|---|---:|
+| $a=1,b=2$, both stations initially occupied | 4 |
+| Same setting, 5 initially vacant | 7 |
+| $a=1,b=3$, 8 finishes first | 7 |
+| Same setting, both stations stay open | 6 |
+
+The last two rows test ordinary two-way repair. When both stations can pay, each return from 5 to 8 can buy one more issue. If $r$ refunds occur among the first $b-1$ issues at 5, the threshold becomes $a+3(b-1)-r$. Every earlier issue is affordable at that dose because each new onward payment costs three issues and can yield at most one refund. The calibrated order at 5 puts one refund before the first signal when $b=3$. Across all nine door settings, inputs zero through ten, both intake priorities and the stated vacancy controls, all **792 staged** and **396 coupled** windows matched their predictions. Both fair service orders of the two exposed counters gave the same threshold. The other outlets remain passive during the readout.
+
+## Recovering a multiplicity from one-bit answers
+
+Let $H_j$ be the fraction of windows with a hit when the threshold is $j$. Enroll the same source distribution at each calibrated setting, retaining the quiet windows. The fraction with exactly $j$ deposits is $H_j-H_{j+1}$, even if there are much larger packets. This gives $H_2-H_3$ for pairs and $H_3-H_4$ for triples. It compares distributions over repeated preparations. A single click at a single setting gives only a lower bound on that packet. [Finite matched-enrollment theorem](Threshold.lean)
+
+Two comparisons reweight the archived releases and use only the binary reports from the coupled counters. Pure triples and an equal mixture of doubles and quadruples both average three deposits. Their measured triple fractions are one and zero. A second comparison enrolls doses 3 and 7 with weights 1 and 84, then doses 5 and 9 with weights 21 and 64. Both mixtures predict exactly the same probabilities of silence at two ideal attenuation settings, $5/544$ and $1/4096$. At 16 the two measured five-deposit fractions are **0 and 21/85**. The enrollment weights are supplied. Each counted signal is a payment in a marked window. [Exact comparisons](replay.py) · [Two-sensitivity method](../quiet/README.md)
+
+**What this settles for OW-08.** A binary outlet on the reference law can measure the two- and three-deposit fractions on one inlet without resolving arrival times. The nine staged settings distinguish thresholds one through nine. All larger packets saturate that binary comparison. Applying it to radiation requires an independent calibration from the outgoing modes to the detector deposits, including misses, extra deposits and shared-mode response. More generally, if the recorded hit disagrees with the true photon threshold on at most a fraction $\epsilon_j$ of enrolled preparations, the inferred $j$-photon fraction is accurate to $\epsilon_j+\epsilon_{j+1}$, in addition to sampling uncertainty. A single-photon efficiency measurement alone does not establish either bound. In another experiment two units on one rail split in three of four equally enrolled openings. A passive single-mode splitter predicts a split fraction of at most one half for a two-photon input, so an identification of each paid unit with a photon would require further evidence. The parent encounter, bound spin tags and closed collision energy account also remain open. [Single-inlet optical control](../../../experiments/particle_identification/photon/exchange/number/README.md) · [Disappearance implication](../README.md)
+
+From this directory run `python3 -IBS read.py` and `python3 -IBS replay.py` for the independent checks. In the simulator environment, `python3 -IB acquire.py` verifies the native acquisition against the archived bytes.
