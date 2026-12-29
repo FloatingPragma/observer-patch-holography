@@ -1,0 +1,7 @@
+# Does the 95-contact source receive an affirmative return?
+
+Use the original bit-2 source and the recipient of its first positive reading at credit 45 in passage 8 of the ordinary return census. Retain the entire stock-four, placement-1, seed-1477 bounded opening. Move only the two native credit-report listeners to those endpoints. Preserve physical home names, lanes, doors, incoming priorities, working sites, collector positions, sources, hands and stock. Compare every issue and incoming word to the original run. Erase just bit 2 on a matched copy and compare both clock reports through clearance.
+
+Measure the source mark known by the target immediately before and on its first positive receipt. On the source clock find the first report of target credit 45 or later (or verify that none arrives). Decode its exact value and whether it skipped 45. For each positive source receipt i, ask when the target first knows at least i on its own receipt j, and when a report of at least j returns to the source. Retain shared and missing returns.
+
+As a short control use the default first source, 158, and the lowest physical register at shortest working distance five. Apply the same two report readers with its bit present and erased. All dates are local receipts. Service ordinals are checks on causal depth; the archive contains no supplied metres, common distant clock or instantaneous reflection.
