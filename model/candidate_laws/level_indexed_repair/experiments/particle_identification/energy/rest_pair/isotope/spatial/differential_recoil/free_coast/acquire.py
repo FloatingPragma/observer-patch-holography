@@ -23,7 +23,7 @@ WRAP = 2**35
 OUT = 2**44
 
 
-def instruments():
+def instruments(mode=1, launch_meter=None):
     x, _, off = PULSE["original_radial"]()
     n = len(x)
     h = x[1] - x[0]
@@ -63,10 +63,12 @@ def instruments():
         codes[f"standard/{k}"] = encode(apply(standard, k)[:2])
     for label, start in (("interior", 2016), ("wall", 0)):
         # Same real envelope translated as a whole, then a moving carrier.
-        shape = np.sqrt(2 / 64) * np.sin(np.pi * np.arange(1, 64) / 64)
+        shape = np.sqrt(2 / 64) * np.sin(mode * np.pi * np.arange(1, 64) / 64)
         y = np.zeros(n, complex)
         y[start : start + 63] = shape
         initial = apply(y, -KICK // 2)
+        if launch_meter is not None and label == "interior":
+            codes["launch"] = launch_meter(initial, start, apply)
         middle = evolve(initial)
         pre = evolve(middle)
         outside = np.ones(n, bool)
@@ -91,8 +93,9 @@ def instruments():
     return codes
 
 
-def record():
-    codes = instruments()
+def record(codes=None):
+    if codes is None:
+        codes = instruments()
     earlier = json.loads((FREE["CH"] / "books.json").read_bytes())["arms"]
     result = {}
     for level in (4, 202):

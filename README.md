@@ -512,8 +512,9 @@ The [paper index](paper/README.md) adds the companion papers on
   have to detect the particles we detect, with the same charges and masses. The
   theorems give the algebra of the Standard Model forces for a supplied
   response of the ports and say which lasting patterns observers can tell
-  apart. Observers follow one free work unit from issue to capture. In a
-  mounted chamber they resolve unequal recoil of two frequency-selected packets.
+  apart. Observers trace one work unit through a collision and measure its bent
+  path. In a mounted chamber they distinguish two freely moving packets before
+  release and predict their unequal recoil from their shapes.
   Identifying individual photons and determining rest-mass ratios of different
   charged leptons remain open. The
   [particle register](model/candidate_laws/level_indexed_repair/experiments/particle_identification/README.md)

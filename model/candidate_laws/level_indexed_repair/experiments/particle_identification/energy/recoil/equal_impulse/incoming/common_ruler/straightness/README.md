@@ -1,0 +1,24 @@
+# Does the target coast in a straight line on the measured ruler?
+
+**The middle of each timed flight lies well off its endpoint line.** Across three target preparations and two survey apertures, its perpendicular distance from the line is **0.83677 to 0.88729 times the entire endpoint separation** on the 384-grant ruler. This tests the incoming and outgoing legs individually. Their bends persist with the driver off. [Flight and independent pilot records](../../README.md) · [Ruler and boundary conditions](../README.md)
+
+On copies of the same full flight, the original four stations and two intermediate stations each fund a 384-grant return survey. Observer 1571 recorded the target halfway from 1922 to 2038 on all three preparations. The outgoing midpoint was 1825 with the driver off, 1865 with driver 1835, and 2017 with driver 1875. The reader follows the unique target through each station, checks both sides of every survey payment, and uses the three-door calibration and blank of the original apparatus. [Additional paid notebooks](books.json.gz) · [Test specified before reading](PLAN.md)
+
+| Timed leg | Midpoint height / chord, compact aperture | Midpoint height / chord, wider aperture |
+| --- | ---: | ---: |
+| Incoming, all three arms | 0.887288 | 0.836805 |
+| Outgoing, driver off | 0.875046 | 0.836778 |
+| Outgoing, driver 1835 | 0.876039 | 0.837576 |
+| Outgoing, driver 1875 | 0.876039 | 0.846204 |
+
+**2a, 2b · Straight-line prediction.** Call the endpoint stations A and B, and the intermediate station M. Use the three measured squared distances. The projection fraction of AM along AB is `u = (AM² + AB² − MB²)/(2 AB²)`. The squared perpendicular height in chord units is `AM²/AB² − u²`. Straight motion in this stationary Euclidean chart requires zero height for every intermediate date. Every projection is inside the segment, and every squared height is strictly greater than one quarter in exact rational arithmetic. The independently reconstructed large-dose response gives heights of 0.83690 to 0.88692 chord lengths over the same comparisons. [Calculation](read.py)
+
+**Why a straight guide can also look bent.** In the exact large-dose limit the grounded graph Laplacian $L$ is positive definite. Its work ruler places station $i$ at the vector $L^{-1/2}e_i$, because the squared separation of two such vectors equals their reciprocal return-work distance. The map is invertible, so three distinct basis vectors stay affinely independent. No three different interior stations are exactly collinear on this ruler. The reader includes an analytic straight chain A–M–B with unit bonds and a grounded end. Its work distances add as $1+1=2$. Taking the square roots as Euclidean lengths gives $1,1,\sqrt2$, placing M half an endpoint separation off the line. This is a calibration of the reconstruction itself. A bend on this ruler alone therefore cannot detect a physical force. The finite records above quantify the bend on the actual flights.
+
+**Six landmarks test three-dimensional Euclidean space.** The original four endpoints fit a three-dimensional chord chart. Adding the two independent midpoint deposits makes a held test. Across all twelve finite and limiting surveys, any single three-dimensional Euclidean chart must miss **at least one measured length by more than 7.7%**. This bound applies to Euclidean chords. A curved metric or a different observer ruler would have to make its own predictions for the six stations.
+
+To check the tolerance, let $D$ be the six-by-six squared-distance table and $M$ its largest entry. On the subspace of vectors whose entries sum to zero, the reader checks $-D/2>(2M/5)I$ as a quadratic form by five exact positive pivots. Six points in three dimensions have a zero-sum unit vector $v$ giving zero in their squared-distance form. A perturbation of size at most $\epsilon$ per off-diagonal entry changes the form on $v$ by at most $5\epsilon/2$, since $(\sum |v_i|)^2\le6$ and $\sum v_i^2=1$. Thus some squared-distance error exceeds $4M/25$. Relative length errors of at most 7.7% on every pair would give squared-distance errors below that threshold.
+
+The paid records still fix the earlier change between the two **mean displacement directions** on this ruler. They also reject constant velocity within either leg under that same stationary Euclidean interpretation. Timing calibration alone cannot straighten these tracks. An independent spatial calibration, or a tested account of free motion in a curved frame, could distinguish a different interpretation. The experiment compares a finite guided preparation, and does not establish a force on an elementary particle.
+
+Run `python3 -IBS read.py` to verify the distances and target paths. Run `python3 -IB acquire.py` in the project environment to replay the two added surveys on each aperture.

@@ -8,6 +8,12 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "energy/recoil/equal_impulse/incoming/shared_clock/bridge.py",
+    "energy/rest_pair/isotope/spatial/differential_recoil/free_coast/two_packets/read.py",
+    "energy/recoil/equal_impulse/incoming/shared_clock/read.py",
+    "energy/recoil/equal_impulse/incoming/common_ruler/read.py",
+    "energy/recoil/equal_impulse/incoming/common_ruler/straightness/read.py",
+    "energy/recoil/equal_impulse/support/during/split.py",
     "energy/recoil/equal_impulse/incoming/read.py",
     "energy/recoil/equal_impulse/support/during/read.py",
     "energy/rest_pair/isotope/spatial/differential_recoil/free_coast/read.py",
@@ -320,6 +326,10 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "energy/rest_pair/isotope/spatial/differential_recoil/free_coast/two_packets/acquire.py",
+    "energy/recoil/equal_impulse/incoming/shared_clock/acquire.py",
+    "energy/recoil/equal_impulse/incoming/common_ruler/acquire.py",
+    "energy/recoil/equal_impulse/incoming/common_ruler/straightness/acquire.py",
     "energy/recoil/equal_impulse/incoming/acquire.py",
     "energy/recoil/equal_impulse/support/during/acquire.py",
     "energy/rest_pair/isotope/spatial/differential_recoil/free_coast/acquire.py",

@@ -1,0 +1,5 @@
+# Can either leg be a straight free coast on the return-work ruler?
+
+Use the three timed flights with later eight- and four-contact pilots. On both previously commissioned apertures price the seventh station after departure on the 14-contact incoming track, and the fourth station after departure on the eight-contact outgoing track. Buy the same 384-grant survey per midpoint and retain every paid door. Verify the science history and funding first. Keep the four endpoint columns, dose, commissioning, receivers and blank fixed. Include the driver-free guide.
+
+A constant velocity in a stationary Euclidean reconstruction predicts zero perpendicular distance from the midpoint station to the endpoint line, with its projection between the endpoints. Its local time along that line is free. Test collinearity exactly from the three squared distances and compare the finite-price result to the grounded Green limit. A positive height excludes this straight-line interpretation even if the intermediate clock is changed. A curved trajectory can still represent force-free motion in a different geometry or frame.

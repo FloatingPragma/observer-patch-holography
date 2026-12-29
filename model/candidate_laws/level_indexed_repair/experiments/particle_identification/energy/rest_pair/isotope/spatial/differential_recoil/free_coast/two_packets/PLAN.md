@@ -1,0 +1,5 @@
+# Compare two launch preparations in one free chamber
+
+Use successive sine envelopes on the same 63 interior bins with a common moving carrier. On repeated copies of each launch, cancel the carrier and compare the two mirror recombination ports and both quadratures of a one-bin displacement. The first and second envelopes should exit opposite mirror ports. The independently measured one-bin coherences should predict the larger full-kick velocity change for the first envelope under the same hopping coefficient.
+
+Use the existing five position appointments and six Fourier readings on the full, half and closed grating. The half dose should stop each launch and the closed grating should preserve its velocity. Check the impulse of each packet against its own branch-crossing population. Compare measured finite impulse divided by measured velocity change, including rounding. The preparation, chamber evolution and meters are supplied. Follow the same two named observers on the complete Level 4 and bounded Level 202 mounts. [Commissioning and wall control](../README.md)

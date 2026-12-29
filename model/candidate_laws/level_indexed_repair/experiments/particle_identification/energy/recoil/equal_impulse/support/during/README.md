@@ -25,4 +25,6 @@ The return has a simple finite calibration. If the support holds one resident pl
 
 This is a signed, independently triggered **work-return measurement** on the struck flight. Even its live value and undisturbed target route leave the mechanical impulse unresolved. The opposition between returning and forwarding has no independently calibrated momentum gain, and a separate local work source reproduces the same readout and outgoing paths. It therefore supplies neither a complete support momentum budget nor unequal elementary masses. [Protocol and controls](PLAN.md)
 
+The uniquely funded probe reverses on its own contact. This gives a dimensionless momentum change for that probe. Two explicit accounts keep every paid reading and even the same scalar mechanical work while assigning different impulse contributions to the target. [Probe reversal and impulse attribution](SPLIT.md)
+
 Run `python3 -IBS read.py` for the independent receiver and funding checks, and `python3 -IB acquire.py` and `python3 -IB acquire.py --load` for the two native acquisitions.
