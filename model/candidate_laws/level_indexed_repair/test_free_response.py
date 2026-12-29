@@ -63,3 +63,11 @@ def test_whole_sphere_price_freedom():
         "4 1 4642 [('excluded', 0, 9190), ('forced', 1, 332)]",
     ]
     assert any("forced fit 12 540 " in row for row in lines)
+
+
+def test_paid_questions():
+    page = (HERE / "composite/ANSWERS.md").read_text(encoding="utf-8")
+    rows = [" ".join(row.replace("|", " ").split())
+            for row in page.splitlines() if row.startswith("| 3")]
+    assert len(rows) == 6
+    assert isolated("composite/listen.py") == [row for row in rows for _ in range(2)]

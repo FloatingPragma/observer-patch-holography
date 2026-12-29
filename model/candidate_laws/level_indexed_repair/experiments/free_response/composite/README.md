@@ -60,6 +60,11 @@ matched tickets and separately from prices against the cold opening.
   zero price on this meter. X and Y keep their changes through clearance.
   The sign therefore fails a test of continued transport with the pair.
 
+[Asking after capture](ANSWERS.md) lets the two catchers recover
+the launch sign on all six guides with 29 alternating grants and
+no clock markers. A control traces the distinguishing response to
+an earlier relay.
+
 [Changing the meter](CONTINUATION.md) puts a sharper limit on this
 test. The two final catchers have identical records for 40 of the 55
 launches, including all three signs. Even allowing both lanes to carry
