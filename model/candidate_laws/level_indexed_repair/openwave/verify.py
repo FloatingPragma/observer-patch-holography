@@ -26,6 +26,7 @@ def run():
         "../experiments/outer_binding/source_rank/one_turn/cards.py",
         "../experiments/particle_identification/photon/recurrence/mutual_dates/cards.py",
         "../experiments/particle_identification/pair_capture_work/central_source/recurring/read.py",
+        "../experiments/particle_identification/pair_capture_work/central_source/recurring/work_balance/cards.py",
         "charge/three_arm/relative_setting/read.py",
         "charge/coverage/central/check.py",
         "charge/donors.py",
