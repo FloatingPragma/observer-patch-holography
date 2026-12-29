@@ -2,6 +2,8 @@
 
 **On its first receipt, observer 32674335 obtains two original pages identifying opposite local changes at 32676884 and 32676894.** These changes are +1 and −1 on the [independently calibrated charge meter](../../../charge/README.md), which adds modulo three. One unmarked release from 1940 paid for the encounter. A third station ended with the extra stock. The two signs reside in records that can affect later payments. Following two independently moving, electrically charged particles would require further evidence.
 
+**[Can both signs leave?](MOTION.md)** After D's first receipt, a single surplus cannot clear both signs and leave the complete pair at two new stations. Extra grants produce both output signs even in the dark. At fixed final payment counts, 32676880 distinguishes an early launch from a late one by the order of its first two receipts.
+
 ### The free flight and the local measurements (2a, 2b)
 
 Continue the [counted optical flight](../README.md) through B = 32676891 to T = 32676884. T returns the unit to B, B pays D = 32676894, and D pays vacant N = 32676893. No further science grant enters. Each station records its own issues and receipts. The two original circulation senses and physical collars three and four give the same final comparison on this prepared Level 202 guide. The exterior is parked.
