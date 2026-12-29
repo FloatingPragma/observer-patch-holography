@@ -1,0 +1,16 @@
+# The same collision matrix on two complete smaller spheres
+
+**Complete Levels 3 and 4 reproduce all 168 Level 202 collision and control histories.** Each replay matched 3,912 bilateral payments, including both endpoint words on the initial flights and both detector outputs after collision. The witness received exactly one source bit on the diagonal with the original labels. Rotating the probe labels shifted those matches cyclically. Erasing the labels removed every one-bit match. The tag-independent detector counted one outgoing payment on every one of the nine active pairings in all three settings. Direct deposits at the three wells, single-input and dark exposures, and both receiving priorities gave the same controls. [Original measurements and detector definitions](README.md) · [Native replay](levels.py)
+
+| Complete sphere | Triangle homes | Last deposit payer | Last probe payer | Common receiver | Witness |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Level 3 | 1,280 | 541 | 397 | 530 | 535 |
+| Level 4 | 5,120 | 2,077 | 1,549 | 2,066 | 2,071 |
+
+In each active collision the common receiver dates the deposit on its own receipt 1, the probe on receipt 2, and the outgoing payment on issue 1. Its witness receives the union of the two input labels on its first receipt. Two equal one-bit labels therefore give one bit and two different labels give two bits. This accounts for the diagonal response on every tested sphere with the original input code.
+
+**Why the preparation transfers.** The stocks, sources, wells, guides and endpoints of all the paid contacts occupy 36 triangle homes. Including every adjacent home gives 56. For a Level 202 home written as \(a4^{201}+b\), send it to \(a4^{L-1}+b\) and preserve its lane. The finite check finds 56 distinct images and preserves the three ordered doors at every one of the 36 homes at **every integer level from 3 through 210**, including 201 and 203. At Levels 4–210, every suffix fits in its corresponding coarse child. At Level 3 three collar suffixes cross that child's boundary; the actual adjacency and receiving slots still match. At Level 2 this map gives only 55 collar homes and changes three of the 36 ordered triples.
+
+The native small runs use the actual complete [reference opening](../../../../../../opening.py) at placement 1. All collar homes are working on both complete openings. For Levels 4 and above none of the 56 images has the unprotected collector residue 139 modulo 257: the eight possible residues of the depth multiplier recur. The collision apparatus supplies all initial stocks, doors and tags used in the flight and its one adjustable receiving priority. Every other station starts empty; the replay checks the entire small sphere for additional payments. Under that preparation the matched contacts and first doors force the same readings until clearance by induction over the three funding stages. This explains the prepared collision matrix at Level 202. Its frequency in ordinary stock-four openings and a sign- and rest-energy-resolved lepton spectrum require their own observer records.
+
+Run `python3 -IB levels.py` with the reference-law dependencies to repeat both complete native replays and the finite depth check.

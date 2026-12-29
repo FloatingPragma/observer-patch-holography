@@ -6,6 +6,8 @@ The [joint clock, distance and recoil measurement](recoil_ruler/README.md) follo
 
 ## The two tracks after a free collision
 
+[A second pulse at C](target_at_c/README.md) reads occupancy in both the struck-target and copying controls. A listener beside the original target distinguishes them by a fresh paid response.
+
 With two different targets and the same beam, the observers can also recover a common unknown transverse scale and test zero projectile mass together. [Two-target comparison and finite-error bound](TWO_TARGETS.md)
 
 Prepare a common incident momentum magnitude \(p>0\), projectile mass \(\mu\ge0\), and target mass \(M>0\) at rest. Work in units \(c=1\). Both bodies retain their masses. Measure two freely coasting tracks from the same vertex in a calibrated spatial frame. Use events with both tracks strictly forward and on opposite sides of the beam in its plane. Check angular acceptance, losses, deflections and momentum absorbed by the supports. Control target motion, beam spread and class selection across events. The event may turn through a different azimuth each time. [Relativistic kinematics](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-kinematics.pdf)
