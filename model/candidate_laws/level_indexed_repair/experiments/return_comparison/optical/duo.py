@@ -18,9 +18,11 @@ G = run_path(str(BASE["SCAN"] / "speed/radar/guides.py"))
 W, V, K, B, J = G["PILOT"]
 H, M, U, C = 32670723, 32670721, 32670742, 32676879
 MARK = (W, H, 32670744, 32670751, 32670746, 32670741, U, B)
+RADAR = BASE["SCAN"].parents[2] / "propagation/ordinary_front/radar/acquire.py"
+listen_at = run_path(str(RADAR))["listen_at"]
 
 
-def exposure(width, sense, q, z, length, control, flip_b, flip_w):
+def exposure(width, sense, q, z, length, control, flip_b, flip_w, readers=None):
     mesh, ids, starts = mount(width, sense, "flight", "V-first")
     assert not mesh.active[ids[33358365]]
     assert mesh.near[ids[33358354], peers(33358354).index(33358365)] == mesh.sink
@@ -60,9 +62,11 @@ def exposure(width, sense, q, z, length, control, flip_b, flip_w):
             priority[ids[site]] = priority[ids[site], ::-1].copy()
 
     rev = width == 9
-    cold = LAB["SP"]["Settlement"](
-        replace(mesh, stock=stock, hand=hand, priority=priority)
-    ).advance(reverse=rev)
+    opening = replace(mesh, stock=stock, hand=hand, priority=priority)
+    if readers:
+        opening, relabel = listen_at(opening, *(ids[u] for u in readers))
+        ids = {u: int(relabel[i]) for u, i in ids.items()}
+    cold = LAB["SP"]["Settlement"](opening).advance(reverse=rev)
     assert cold.settled and not cold.mask.any() and not LAB["book"](cold)
     source, grants = [ids[u] for u in starts], [ids[W]]*2
     bank = LAB["reserve"](cold, source + grants)
@@ -77,6 +81,9 @@ def exposure(width, sense, q, z, length, control, flip_b, flip_w):
     assert all(final[u].startswith(words) for u, words in before.items())
     suffix = {str(u): words[len(before.get(u, "")):] for u, words in final.items()
               if words != before.get(u, "")}
+    if readers:
+        return suffix, [bank.front[side, :int(bank.credit[ids[u]])].tolist()
+                        for side, u in enumerate(readers)]
     names = {i: u for u, i in ids.items()}
     names[-1] = names[mesh.sink] = None
     slots = {u: [names[i] for i in mesh.priority[ids[int(u)]]] for u in suffix}
