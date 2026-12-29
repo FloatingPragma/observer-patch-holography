@@ -39,4 +39,6 @@ Even the weaker assumption that only the *lane difference* at a home is portable
 
 These are finite conclusions for the stated real charge meter. The signed calibration in the table shows explicitly why cross-placement portability needs independent evidence. A physical electrical response may depend on other retained records or on correlations. Identifying an electron unit and covering every independently isolatable product remain open for OW-01. An identified bound constituent with its own measured fractional response is still needed for OW-12. On a separate transferred preparation a former collector sends an actual payment back, exposing the distinction between local source records and the subsequent guide. [Working collector comparison](../working_return/README.md)
 
+Short pulses on the same three installations also give a portable three-valued reading. Remote standards predict opposite residues at home 0. A phase meter with an independently tested subdivision law yields a separate half-turn test. [Measured residues](ternary/README.md) · [Divided phase exposure](phase/README.md)
+
 Run `python3 -IBS read.py` to verify the receipt archive and all counter-calibrations. Run `python -IB acquire.py` in the reference environment to regenerate it.

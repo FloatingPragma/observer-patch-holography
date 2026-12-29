@@ -6,7 +6,7 @@
 
 Source 1940 pays for an incoming signal through either of two final stations. Target 32676884 receives the grant and makes its next ordinary payment. For each sense of the source circulation the following two paths really occur. The door words give the target's first science receipt followed by its issue, at the same local receipt credit.
 
-| Last station before the target | Next payee after the target | Target's science words | Target's ternary reading before / after issue |
+| Last station before the target | Next payee after the target | Target's science words | Target's ternary reading before arrival / after issue |
 |---:|---:|---|---|
 | 32676979 | 32676979 | 05 00 | +1 / −1 |
 | 32676891 | 32676891 | 04 02 | 0 / +1 |

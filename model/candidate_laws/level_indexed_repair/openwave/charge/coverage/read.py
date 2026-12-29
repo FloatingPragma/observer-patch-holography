@@ -133,6 +133,8 @@ def main():
     turns = runpy.run_path(str(HERE / "event_balance/local_calibration/turns/check.py"))
     working = runpy.run_path(str(HERE / "event_balance/working_return/read.py"))
     portable = runpy.run_path(str(HERE / "event_balance/portable_charge/read.py"))
+    ternary = runpy.run_path(str(HERE / "event_balance/portable_charge/ternary/read.py"))
+    phase = runpy.run_path(str(HERE / "event_balance/portable_charge/phase/read.py"))
 
     print(
         f"{len(consumed)} marked native intervals matched. Both held outlet readings reproduced."
@@ -232,6 +234,8 @@ def main():
             turns["replay_frame"](),
             working["card"](working["audit"]()),
             portable["card"](portable["audit"]()),
+            ternary["replay_frame"](),
+            phase["replay_frame"](),
         ],
     }
 

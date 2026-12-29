@@ -1,0 +1,5 @@
+# A portable three-valued reading on the complete Level 0 sphere
+
+Use the three collector placements from the parent survey. Recover the full working contacts from its forty paid turns. Set each collector's response to zero on every placement. Solve the full three-door conservation equations modulo three for preferential funding of either register at the same home. Use only homes 14 and 7 to select a calibration. A single grant at workers 28 and 29 has orientation +1 and −1 respectively. Grants at 14 and 15 have zero response.
+
+Give workers 0 and 1 single, doubled, tripled and paired releases, clearing after each grant. Include both orders for the paired release and a blank for each placement. Withhold the source identity when reading the final local prices. On separate copies, each working register first tries to pay without funds, receives one grant, then attempts a single issue. Use that issue's physical side in the price measurement. Keep the native source and bilateral payment histories for an independent audit. Test restoration of holdings and compare the selected character with the second grounded mode and with total collector work.
