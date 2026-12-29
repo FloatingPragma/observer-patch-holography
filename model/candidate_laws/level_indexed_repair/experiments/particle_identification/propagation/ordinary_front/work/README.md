@@ -1,5 +1,7 @@
 # Whose work reaches the 95-contact receiver?
 
+A separate receiver 92 working contacts from the same source [detects a delayed change of work](reach/README.md) on its receipt 658. The [uniform stock-four solution](BULK.md) explains how the first bit can arrive through already funded contacts.
+
 **On its 45th receipt, A can read a distant source choice and immediately pay J one unit. Changing the source’s initial funding changes the news on that receipt. A can pay the same task even when the source started with zero.** Withholding the immediate transfer from J leaves A unable to pay.
 
 The enrolled event is passage 8 in the ordinary bounded Level 202 opening, with stock four, seed 1477, the five original marked sources and 3,226 triangle homes. S is the original source of bit 2. On the unmodified run its signal reaches A in 95 contacts, saturating the shortest-path bound even on the complete geometry. The modified settlements here use the bounded opening. J, A and B are identified by physical register in the earlier passage and in this archive. [Original observers and chronology](../../../joint/pair_line/return_scan/natural/information/README.md) · [Intervention plan](PLAN.md) · [Native records](books.json.gz)
