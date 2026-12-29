@@ -2,6 +2,8 @@
 
 **On the bounded Level 202 guide, one freely released grant at 891 gave receiver 626 a +1 reading on a previously calibrated additive meter.** With the center door aimed straight at 626, observer 551 retained −1. With that door aimed at 478, the grant visited 478, returned and reached the same 626. This time 478 retained −1. On a third opening the same source reached 796 in eleven transfers and every station read zero throughout on **every** bounded meter in this class. The original source gave zero on all three openings. [Free-flight records](../README.md) · [Calibration, positive and negative standards, and chart boundary](../../../../face_returns/bounded_charge/README.md)
 
+When [626 releases work after capture](after_capture/README.md), observer 796 gains the work while the original +1 remains measurable in 626’s next door. Separately challenging each negative site locates the contact that can change its reading.
+
 ### What the observers measured (2a, 2b)
 
 The sign comes from the grounded additive stock-and-next-door meter calibrated before these flights. It reads modulo three. At the current service cut, challenge each visited station on a disposable copy to do its next job. Every refusal costs one further grant. Stock can only be zero, one or two here, so the price gives its exact value and the completed payment reveals the ready door. The payee confirms the transfer. Repeat against the same door preparation with the source withheld. In controls, one extra grant at remote standard 2536 reads +1 and the same extra grant at 2537 reads −1 with the ready door held fixed. These signs use the remote instrument's established calibration.
