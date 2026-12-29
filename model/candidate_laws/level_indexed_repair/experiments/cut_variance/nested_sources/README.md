@@ -50,3 +50,5 @@ Run these commands in this directory. The first uses only the Python standard li
 python3 -I -S -B read.py
 python3 -I -B acquire_control.py
 ~~~
+
+[Which source could account for the order of two payments?](annular_balance/README.md)

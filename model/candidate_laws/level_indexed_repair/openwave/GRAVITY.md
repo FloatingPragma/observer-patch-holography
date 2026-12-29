@@ -14,6 +14,8 @@ The [parked-source control](../experiments/cut_variance/source_telemetry/held_wo
 
 The same calibrated releases have [two independent checks](../experiments/source_cone_geometry/free_release/HELD.md). OW-27 compares a measured ray bearing and resting clock ratio on the surveyed annulus. OW-28 retains absolute signed releases to test a value of Λ predicted on an independently identified horizon.
 
+The [three-boundary experiment](../experiments/cut_variance/nested_sources/annular_balance/README.md) gives one joint test of OPH-17 and OW-19. Observers 56 and 37 agree on the order of two payments. The 35 annular stations record the same paid-word counts on both arms. A calibrated identification with physical entropy implies a lower bound on loss in some annular source contributions. The [unrestricted-service comparison](../experiments/cut_variance/source_telemetry/held_work/source_amplitude/scale_transfer/radial_prediction/during_window/annular_pairing/local_gate/switched/unknown_exposure/delivered/shared_source/consensus/boundary_survey/paired_gain/reciprocity/source/phase/shell_flux/retained/ordinary/README.md) for OW-26 holds the source one unit apart across an independently witnessed event on 70’s own clock. A [separate work standard](../experiments/particle_identification/families/flags/small/source_energy/README.md) counts payable tasks and permits different energy assignments to them.
+
 The local scorecard credits the full reading once every premise of its finite implication is discharged in the same domain. A counted unit, a finite chart or an uncalibrated echo answers a narrower question. [Current standings](../SCORECARD.md)
 
 ## What are distance and motion to an observer?

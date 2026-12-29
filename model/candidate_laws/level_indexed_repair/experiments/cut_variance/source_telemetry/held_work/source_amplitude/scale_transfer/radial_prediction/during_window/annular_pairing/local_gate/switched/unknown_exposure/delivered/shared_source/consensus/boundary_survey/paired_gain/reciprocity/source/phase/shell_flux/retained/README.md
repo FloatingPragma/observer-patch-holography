@@ -18,3 +18,5 @@ For any set of homes, every internal payment reduces the payer's balance and inc
 **What could still be hidden.** Leaving an extra unit at 43 changed neither the visible transport journals nor the spending records at 4 and 24. Its neighbours' extra receipt on the independent spending test distinguishes the two preparations. If the apparatus cannot release and weigh work at a silent home, unmeasured storage there can remain ambiguous. These shells count contacts. Interpreting the measured work as a static gravitational source would require its own physical calibration and implication to ranges, motion or light.
 
 Run `python3 -ISB read.py` to verify the [stored readings](readings.json) against [the raw journals](books.json.gz). Run `python3 -IB acquire.py` with NumPy to recreate the preparations, the stopped routes and all spending tests. For a copy outside the experiment tree, supply `--phase` pointing to the enclosing `reciprocity/source/phase` directory.
+
+[A payable source while every balance is released](ordinary/README.md)
