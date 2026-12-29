@@ -9,6 +9,10 @@ import sys
 HERE = Path(__file__).resolve().parent
 READERS = (
     ("charged_target/read.py",),
+    ("charged_target/converted_pair/read.py",),
+    ("charged_target/converted_pair/joint_read.py",),
+    ("charged_target/converted_pair/location_read.py",),
+    ("charged_target/converted_pair/both_read.py",),
     ("charged_target/arrival_memory/read.py",),
     ("charged_target/pulse_dates/read.py",),
     ("path_parity/read.py",),
@@ -79,6 +83,11 @@ READERS = (
 )
 ACQUISITIONS = (
     ("charged_target/acquire.py",),
+    ("charged_target/converted_pair/acquire.py",),
+    ("charged_target/converted_pair/joint.py",),
+    ("charged_target/converted_pair/location.py",),
+    ("charged_target/converted_pair/target_report.py",),
+    ("charged_target/converted_pair/both.py",),
     ("charged_target/arrival_memory/acquire.py",),
     ("charged_target/pulse_dates/acquire.py",),
     ("path_parity/acquire.py",),
