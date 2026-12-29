@@ -34,6 +34,8 @@ The payer's change is relative to its pre-deposit price. The recipient's change 
 
 Across the whole calibrated family L = $a$, R = $21-a$, at least one of K and J retains a reading of magnitude **at least one** on every first door. For $a\ge12$ use K with reading $a/3$ and possible payee gains $3,-3,a$. For $a\le12$ use J with reading $8-a/3$ and gains $3,0,21-a$. Equality is attained on both P doors at $a=12$. There are also actual contacts where the *entire* signed deposit moves. At $a=9$ K delivers all +3 to vacant P. At $a=15$ J does the same. Including every door, K permits a complete nonzero transfer only for $a=9,-9$, and J only for $a=15,39/2$. D and M retain a signed change at every setting in this family. [Exact check on the paid contacts](first_handoff_read.py)
 
+The [expanded measurement at X](CATCH.md) calibrates the recipient of the −3 payment separately and tests whether one elementary catch would have the charged-lepton assignment.
+
 ## Consequence for the electron interpretation
 
 The one-cell OPH matter code permits sharp charge magnitudes 0, 1, 2 or 3 in units of $e/3$. If D and M each measure one such charge on a common electrical gain, their factor of two assigns $-e/3$ to D and $-2e/3$ to M. At least one of K and J would then read $+4e/3$ or higher. **A common electrical gain and one elementary charge from that roster per grant cannot explain all four preparations.** Assigning the electron charge $-e$ at D instead requires $-2e$ at M and at least $+4e$ at K or J. Several products, an extended excitation or a response of the detector itself remain compatible. The first paid contact supplies no rest-energy measurement. [Charge construction](ChargeScale.lean) · [Checked inference](OutreachScale.lean)
