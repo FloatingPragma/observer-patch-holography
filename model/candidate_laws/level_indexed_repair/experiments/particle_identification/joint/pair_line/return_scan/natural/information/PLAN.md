@@ -1,0 +1,5 @@
+# Can the return deliver a new source bit?
+
+Use the unchanged stock-four settlement on the bounded Level 202 opening. Enroll every four-contact J→A→J→B→J passage with (2,1,1) initial holdings and no other simultaneous work involving these three stations, using the published census. Count when A or B first learns an initially remote source bit on this passage and immediately issues it back. Repeat the count for a quiet surrounding ring and for the last global spendable unit. For each of the five originally labelled sources run its single-bit removal with the same working contacts, holdings, doors and receiving priorities. Compare whole ordered notebooks to isolate the effect of that source label. Take controls on complete levels 0 and 1.
+
+Independently trace a first-arrival source label across successive genuinely new receivers, matching both ends of each contact on their own clocks. Rank chains by number of distinct first-time recipients, with physical register order and increasing bit as tie-breakers. Long chains and returns ask different questions. Distinct bit values are a supplied source alphabet. Local receipt and issue dates establish causal order.
