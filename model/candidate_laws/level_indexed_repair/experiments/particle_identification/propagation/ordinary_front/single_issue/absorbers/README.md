@@ -33,3 +33,5 @@ The law, chart, collectors, receiving priorities, source placement and off-guide
 The [complete Level 5 replay](LEVELS.md) reproduces all twelve capture histories and all 36 joint bids by physical payer, recipient and local clock. On Level 4 the same turn at observer 136 reaches a different receiver.
 
 Run `python3 -IBS read.py` for the independent contact-geometry, ticket and witness checks. Run `python3 -IB capture.py` to repeat the native experiment. [Reader](read.py) · [Acquisition](capture.py)
+
+[Two extensions reach 237 through the same final inlet](common_receiver/README.md). Both save the same work on its first local receipt. The inlet at 170 preserves the route.
