@@ -1,0 +1,5 @@
+# Which reference fills the joint record stock?
+
+On the existing 32 paid source preparations at 4 and 43, count each distinct pair of their original recorded prefixes once. Project this menu onto the previously registered common questions. Compare the projected count-once weights with the original uniform placement exposure. The stock identity predicts that they coincide exactly when the reference fills this menu, and it determines the full residual along the rare-versus-common exposure variation when they differ. A finer menu with every placement independently recorded supplies a distinct control.
+
+A separate proper-volume survey must decide whether the candidate volume has the same distribution in the four rare and twelve ordinary placements. Mean equality decides an affine mean-volume path. It does not decide equality of the distributions. Check this distinction with independently readable common labels on the real preparations and a synthetic ruler control. Keep all proposed physical volume values and identifications explicit.

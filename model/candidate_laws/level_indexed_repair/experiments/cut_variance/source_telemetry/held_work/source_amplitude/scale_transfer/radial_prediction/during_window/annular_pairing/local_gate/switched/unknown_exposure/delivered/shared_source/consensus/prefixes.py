@@ -28,13 +28,11 @@ def local_prefix(bank, h, stop):
     return tape, grants
 
 
-def prefix_frames():
-    archive = common["source"]["reader"]["load"](HERE.parents[1] / "reports.json.gz")
+def marked_frames():
+    """Yield after the catchers' three-unit mark, before any source report."""
     cold = radial["Settlement"](
         radial["prepare"](202, seed=1500, stock=4, reverse_priority=True)
     ).advance()
-    out = {}
-    examples = {4: {}, 43: {}}
     for key, sites, cuts, gates, prior, _, raw in rig["cases"]():
         seed, idx, arm = key.split("/")
         if seed != "1500" or arm not in ("baseline", "annulus"):
@@ -61,8 +59,32 @@ def prefix_frames():
         rig["take"](bank, {h: 3 for h in gates}, limit=0)
         opened = rig["point"](bank)
         positions = {h: (int(origin[h]), int(opened[h])) for h in gates}
+        yield key, arm, mask, bank, opened, positions, tuple(gates), wiring, sites
+
+
+def prepared_frames():
+    """Yield matched banks at 43's closing mark, before the four probe issues."""
+    archive = common["source"]["reader"]["load"](HERE.parents[1] / "reports.json.gz")
+    for (
+        key,
+        arm,
+        mask,
+        bank,
+        opened,
+        positions,
+        gates,
+        wiring,
+        sites,
+    ) in marked_frames():
         report = rig["deliver"](bank, wiring, positions, "before")
         assert all(archive[key]["before"][k] == v for k, v in report.items())
+        yield arm, mask, bank, opened, report, tuple(gates), wiring, sites
+
+
+def prefix_frames():
+    out = {}
+    examples = {4: {}, 43: {}}
+    for arm, mask, bank, opened, report, _, _, _ in prepared_frames():
         contact = bytes.fromhex(report["words"]["4"])
         count = sum(1 for _ in takewhile(lambda w: w & 7 == 5, contact))
         assert count in (182, 183) and contact[count] & 7 == 3
