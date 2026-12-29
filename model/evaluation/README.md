@@ -1,6 +1,6 @@
 # Shared evaluation checks
 
-The [level-indexed repair comparison](level_indexed/README.md) tests when observers can recover the amount released from separate local payment records under version 0.1. The [Janus Normals comparison](../candidate_laws/janus_normals/interval/README.md) tests a separate rule for recording turns. A clock calibration on one law would need independent verification on the other.
+The [level-indexed repair comparison](level_indexed/README.md) tests when observers can recover the amount released from separate local payment records under version 0.1. The [Janus Normals comparison](../archived_laws/janus_normals/interval/README.md) tests a separate rule for recording turns. A clock calibration on one law would need independent verification on the other.
 
 The [nine-door precision bound](universes/NINE_DOORS.md) asks how long a pulse in fixed units can give the exact wave on a trivalent network. This test of a proposed bench awards no grade.
 
@@ -31,7 +31,7 @@ On expanded cards the checker compares the common wording and order with the req
 [Duet's evaluator](../archived_laws/duet/evaluate_law.py) uses the [shared checks](evaluate.py)
 to verify its evidence and generate `EVALUATION.json` and [the scorecard](../archived_laws/duet/SCORECARD.md).
 Edit the `oph` section of [its assessment](../archived_laws/duet/assessment.json) for assessments by checklist ID. Run `python -m model.candidate_laws.duet.evaluate_law --write` to regenerate both files.
-For [Janus v1](../candidate_laws/janus/README.md), `python -m model janus` settles its stored runs again
+For the archived [Janus v1](../archived_laws/janus/README.md), `python -m model.archived_laws.janus.replay` settles its stored runs again
 and compares them with the records.
 
 ```sh

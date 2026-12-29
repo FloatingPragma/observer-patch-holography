@@ -9,8 +9,8 @@ entropy variations, angular moments and the geometry of the
 Both use exact arithmetic. These are tests of specified ensembles and
 geometry. An application to a repair law needs the corresponding
 probabilities, variations and responses in its observer records. The
-load ensembles below are no records of the
-[repair law](../../model/candidate_laws/janus/README.md), whose cells
+load ensembles below are no records of the archived
+[Janus law](../../model/archived_laws/janus/README.md), whose cells
 exchange directions and signs.
 
 ## A finite stationarity test (#1078)

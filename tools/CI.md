@@ -34,7 +34,7 @@ python tools/check_lean_library.py && (cd Lean && lake exe cache get && lake bui
 To run the tests of an earlier law, or every calculation under `code/`, name the folder:
 
 ```sh
-python -B -m pytest -q -W error -n 4 --dist loadfile -o consider_namespace_packages=true model/candidate_laws/janus
+python -B -m pytest -q -W error -n 4 --dist loadfile -o consider_namespace_packages=true model/archived_laws/janus
 python -B -m pytest -q -n 4 --dist loadfile code
 ```
 

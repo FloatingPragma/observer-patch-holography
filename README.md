@@ -78,7 +78,7 @@ Hand a sphere of cells a few units each. Every cell applies the same repair
 rule with its neighbours and writes down what it pays and receives. Could
 observers inside that process recover the physics of our Universe? Finding that
 rule, the unifying repair law with which observers reconstruct exactly our
-Universe, is the main goal of the project. The official reference law is
+Universe, is the main goal of the project. The OPH reference repair law is
 [level-indexed repair](model/candidate_laws/level_indexed_repair/README.md),
 one local rule that runs unchanged on the sphere of every size, and you can run
 it on your own computer. Whether it is the final law is open.
@@ -215,8 +215,8 @@ Take an icosahedron, the twenty-sided die, and split each triangle into four,
 again and again. Every triangle holds one *native observer*, an
 **echosahedron**: an icosahedral cell with twelve ports, three of which lead to
 its neighbours. Native observers are not conscious and do not think. Each one
-executes the same fixed rule, the repair law. Its official reference version
-is called level-indexed repair, because the same rule runs unchanged on the
+executes the same fixed rule, the repair law. The OPH reference repair law is
+called level-indexed repair, because the same rule runs unchanged on the
 sphere of every size.
 
 Each cell holds a few units, a hand that points at one of its three
@@ -475,7 +475,7 @@ The [paper index](paper/README.md) adds the companion papers on
 - **Finding the final repair law.** The main goal of the project is the
   unifying repair law with which observers reconstruct exactly our Universe. It
   has to give quantum measurement, gauge symmetry, relativistic 3+1D geometry
-  and Einstein gravity together. The official reference law is level-indexed
+  and Einstein gravity together. The OPH reference repair law is level-indexed
   repair. On it, observers agree on one history and one causal order, every
   observer has a clock in its credits, and several geometries fit the tested
   records, a curved 3+1D spacetime among them. The opening, the priority among

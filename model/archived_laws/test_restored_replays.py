@@ -13,8 +13,8 @@ def test_archived_packages_replay_without_entering_discovery():
     archive = Path(__file__).resolve().parent
     earlier = {"duet", "folio", "interval_echo", "mamenas_visser", "unison"}
     assert earlier.isdisjoint(laws.names())
-    assert earlier.isdisjoint(experiment.candidates())
-    assert "janus" in experiment.candidates()
+    assert (earlier | {"janus"}).isdisjoint(experiment.candidates())
+    assert "janus" not in laws.names() and callable(experiment.custom("janus"))
     for name in earlier:
         assert Path(laws.load(name).__file__).resolve() == archive / name / "candidate.py"
     assert laws.load("n4_register") is mamenas_visser

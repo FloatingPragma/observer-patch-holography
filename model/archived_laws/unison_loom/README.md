@@ -2,7 +2,7 @@
 
 [OPH scorecard](SCORECARD.md) · [Requirements](../../candidate_laws/REQUIREMENTS.md)
 
-**Archived on 24 December 2026.** [Janus](../../candidate_laws/janus/README.md) is now the reference repair law. The results below belong to this law and its stored spheres. See [the archive](../README.md#unison-spindle-and-unison-loom).
+**Archived on 24 December 2026.** [Janus](../janus/README.md) then became the reference repair law and was archived in turn on 29 December 2026. [Level-indexed repair](../../candidate_laws/level_indexed_repair/README.md) is the OPH reference repair law. The results below belong to this law and its stored spheres. See [the archive](../README.md#unison-spindle-and-unison-loom).
 
 **A transfer changes what a nearby loop will report. The same link
 changes the probability of the next hand measurement.** In eight

@@ -1,6 +1,6 @@
 # Level-indexed repair
 
-Level-indexed repair v0.1 is the official OPH reference law. A station with more than one unit pays a neighbour through its next door and passes along the records it holds. The payer records the issue. The neighbour records the receipt, advances its own clock and can pass the information on. Their two entries identify the same payment. The local rule applies at every sphere level. [Specification and worked exchange](SPEC.md) · [Pseudocode, memory layout and concrete examples](DETAILS.md)
+Level-indexed repair v0.1 is the OPH reference repair law. A station with more than one unit pays a neighbour through its next door and passes along the records it holds. The payer records the issue. The neighbour records the receipt, advances its own clock and can pass the information on. Their two entries identify the same payment. The local rule applies at every sphere level. [Specification and worked exchange](SPEC.md) · [Pseudocode, memory layout and concrete examples](DETAILS.md)
 
 The [executable-observer paper](../../../paper/executable_observer_construction.tex) studies the reference law’s repair, settlement and observer records. The [particle register](experiments/particle_identification/README.md) records which species its observers can distinguish. [Repair laws in RER](../README.md)
 

@@ -2,7 +2,7 @@
 
 [OPH scorecard](SCORECARD.md) · [Requirements](../../candidate_laws/REQUIREMENTS.md)
 
-**Archived on 24 December 2026.** [Janus](../../candidate_laws/janus/README.md) is now the reference repair law. The results below belong to this law and its stored spheres. See [the archive](../README.md#unison-spindle-and-unison-loom).
+**Archived on 24 December 2026.** [Janus](../janus/README.md) then became the reference repair law and was archived in turn on 29 December 2026. [Level-indexed repair](../../candidate_laws/level_indexed_repair/README.md) is the OPH reference repair law. The results below belong to this law and its stored spheres. See [the archive](../README.md#unison-spindle-and-unison-loom).
 
 **Spindle was the experimental reference.** Its [theorem and evidence table](CHAIN.md) distinguishes the Born probabilities supplied for the hand from the field predictions tested on settled histories. The [complete law we seek](../../candidate_laws/README.md#criteria-for-one-law) must explain how quantum mechanics and curved 3+1D spacetime both emerge from the same exchanges.
 

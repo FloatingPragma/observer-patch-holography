@@ -6,8 +6,8 @@
 
 [Stig Norland’s audit](https://github.com/StigNorland/OPH-investigations/blob/1b4acede33b34527b2a3ab08bbf78f1b4af7749d/docs/OPH-AUDIT.md)
 asks what a reduced record can miss. Its tests ran on an earlier law, which the [archive](archived_laws/README.md) keeps.
-On Janus the [signed pages](candidate_laws/janus/DIRECT.md) keep both reported signs, because the final
-directions alone lose facts.
+On the archived Janus law the [signed pages](archived_laws/janus/DIRECT.md) keep both reported signs, because the
+final directions alone lose facts.
 
 ## Replay precision
 
@@ -16,7 +16,7 @@ It compares every native buffer with the [released records](candidate_laws/level
 including Ada’s and Bea’s clocks, and matches the labels in order at both ends of every working contact.
 Use `python -m model --all` to check the history fingerprints of all eleven ordinary runs.
 
-`python -m model janus` replays the four earlier [Janus runs](candidate_laws/janus/records/results.json)
+`python -m model.archived_laws.janus.replay` replays the four [runs of the archived Janus law](archived_laws/janus/records/results.json)
 in exact integer and sign arithmetic and compares every book, clock and received seal.
 
 ## The level 202 sphere
@@ -38,9 +38,9 @@ observer's calibrated clock. In [level-indexed repair](candidate_laws/level_inde
 count their own receipts. The opening supplies the stocks, source positions, starting hands and local priorities.
 The [scorecard](candidate_laws/level_indexed_repair/SCORECARD.md) identifies the open premises.
 
-In Janus a home's version count is its own clock. Neither law assigns an SI second or a cosmic epoch.
+In the archived Janus law a home's version count is its own clock. Neither law assigns an SI second or a cosmic epoch.
 For Janus the makers supply the screen of 20 or 80 homes with its twelve directions and charts, the
 two-column actuator of the twelve-direction response, the weighting of the private reference draw, the random streams
 of the opening, the requests and the reference draws, and the hand of the modular clock, which changes no reply.
 Readers add charts, clock conversions, areas and angular conventions, and each is named where it is used. The
-[rule](candidate_laws/janus/SPEC.md) and the [scorecard](candidate_laws/janus/SCORECARD.md) name the open link of every reading.
+[rule](archived_laws/janus/SPEC.md) and the [scorecard](archived_laws/janus/SCORECARD.md) name the open link of every reading.

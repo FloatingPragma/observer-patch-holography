@@ -2,7 +2,7 @@
 
 Five labelled flashes produce ten reports. Each writer could have heard exactly the two flashes named in its report. Can a two-dimensional space explain this? An ordinary plane cannot. A torus can. **With transparent light propagation, a surface explanation also predicts repeated images of at least two different flashes.** This gives a test on one receiver's clock.
 
-This is a conditional prediction for an effective spacetime. It uses no conversion to seconds. The [published Universes readings](https://github.com/muellerberndt/universes/blob/21729d15d00cf973709c41dec8effdd68db150be/data/five-source-records.json) give pair labels and local counts. They leave the optical test open. A [separate memory experiment](../../candidate_laws/janus/signed_delivery/README.md) uses actual signed contacts after Janus v1. The final law remains open.
+This is a conditional prediction for an effective spacetime. It uses no conversion to seconds. The [published Universes readings](https://github.com/muellerberndt/universes/blob/21729d15d00cf973709c41dec8effdd68db150be/data/five-source-records.json) give pair labels and local counts. They leave the optical test open. A [separate memory experiment](../../archived_laws/janus/signed_delivery/README.md) uses actual signed contacts after Janus v1. The final law remains open.
 
 ## 2b · From common events to a surface bound
 
@@ -34,7 +34,7 @@ Indeed [every causal curve between these endpoints must follow a null geodesic](
 
 If the preceding reading on the listener's timelike worldline lies outside the causal future, first geometric contact falls **strictly between those two readings**. This prediction needs neither the length of a tick nor a model of expansion. It gives no lower bound on the delay in seconds. A later null ray may still reach $q$. If the records omit possible influences, the chart may order the branches and the inference need no longer hold.
 
-[Janus v1 test](../../candidate_laws/janus/test_five_sources.py) on the original settlements, before adding any memory. Mark the event of sealing a collection at each home. Take every other home's first collection containing that seal. In this part of v1 each shortest contact path gives a chain to first receipt. If the number of paths exceeds the number of distinct first hops or last hops, two share an interior segment and diverge or rejoin. Conversely an interior fork or join gives such a pair of paths. Home 0 reconstructs this test from the signed prefixes. A second calculation checks every interior layer against the senders' and listeners' actual collections.
+[Janus v1 test](../../archived_laws/janus/test_five_sources.py) on the original settlements, before adding any memory. Mark the event of sealing a collection at each home. Take every other home's first collection containing that seal. In this part of v1 each shortest contact path gives a chain to first receipt. If the number of paths exceeds the number of distinct first hops or last hops, two share an interior segment and diverge or rejoin. Conversely an interior fork or join gives such a pair of paths. Home 0 reconstructs this test from the signed prefixes. A second calculation checks every interior layer against the senders' and listeners' actual collections.
 
 | Homes | Seed | Ordered deliveries | Multiple shortest paths | Forced timelike | Forced timelike to home 0 |
 | ---: | ---: | ---: | ---: | ---: | ---: |

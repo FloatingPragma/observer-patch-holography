@@ -1,4 +1,4 @@
-"""Select the current reference by default and keep Janus replays explicit."""
+"""Select the reference repair law by default."""
 
 import pytest
 
@@ -19,15 +19,3 @@ def test_reference_selection_and_options(monkeypatch):
         cli.main(['--unknown'])
     assert err.value.code == 2
 
-
-def test_explicit_janus_replay(capsys):
-    assert cli.main(['janus']) == 0
-    assert 'Janus: 4 stored runs' in capsys.readouterr().out
-
-
-def test_a_changed_janus_record_is_reported():
-    janus = laws.load('janus')
-    row = dict(janus.stored()[0])
-    row['seed'] += 1
-    same, _ = janus.replay(row)
-    assert not same

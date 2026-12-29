@@ -18,7 +18,6 @@ python -m model.candidate_laws.level_indexed_repair --level 0                   
 python -m model.candidate_laws.level_indexed_repair --level 0 --placement 12 --journal Ada   # Ada's book as JSON lines
 python -m model                                                                              # replay the Level 0 and Level 1 records
 python -m pytest -q model/candidate_laws/level_indexed_repair                                # the tests of the repair law
-python -m model janus                                                                        # replay the four earlier Janus runs
 python -m model cosmology                                                                    # the values that follow from 202 splits
 ```
 
@@ -35,10 +34,10 @@ larger spheres and the region of the level 202 sphere, and its
 [scorecard](model/candidate_laws/level_indexed_repair/SCORECARD.md) says which theorem premises those
 readings discharge. Use `python -m model --all` to check all eleven ordinary release histories.
 
-`python -m model janus` settles the four stored runs of the
-[earlier reference law](model/candidate_laws/janus/README.md) again, in three orders of ready work,
-and compares every book, clock and seal with its
-[stored records](model/candidate_laws/janus/records/results.json).
+`python -m model.archived_laws.janus.replay` settles the four stored runs of
+[Janus](model/archived_laws/janus/README.md), the archived earlier reference law, again in three orders
+of ready work and compares every book, clock and seal with its
+[stored records](model/archived_laws/janus/records/results.json).
 
 ## The calculations behind the papers
 

@@ -28,8 +28,8 @@ the rules it keeps, its three premises, its numbers and what would refute it.
 triangle holds one native observer: an icosahedral cell with twelve ports, the
 echosahedron. Native observers are not conscious and do not think. Each one
 executes a single fixed rule. The main goal of the project is the unifying
-repair law, the one with which observers reconstruct exactly our Universe. Its
-reference candidate is level-indexed repair, one local rule that runs unchanged
+repair law, the one with which observers reconstruct exactly our Universe. The
+OPH reference repair law is level-indexed repair, one local rule that runs unchanged
 on the sphere of every size
 ([executable-model paper](../paper/executable_observer_construction.pdf)). A
 cell holds a stock of units, a hand that points at one of its three gateways,

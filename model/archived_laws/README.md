@@ -6,7 +6,7 @@ The 38 laws and one comparison audit in the inventory preserve the experiments b
 
 ## Earlier experiments retained for reproduction
 
-The five packages in the table, [Rays](#rays-marked-laps), [Return Vote](#return-vote), [Double Check](#double-check), [Spindle Projection](#spindle-projection) and [Spindle Contest](#spindle-contest) include source, tests, measurements and scorecards. Their original Python imports work through [the compatibility path](../candidate_laws/__init__.py). The [earlier layout of the five](https://github.com/FloatingPragma/observer-patch-holography/tree/e3639d14469daeb1801a6cff83923950168ae26f/model/candidate_laws) preserves the original file paths and bytes for historical receipts. The 38-law source inventory below covers a separate collection.
+The five packages in the table, [Janus and its experiments](#janus-and-its-experiments), [Rays](#rays-marked-laps), [Return Vote](#return-vote), [Double Check](#double-check), [Spindle Projection](#spindle-projection) and [Spindle Contest](#spindle-contest) include source, tests, measurements and scorecards. Their original Python imports work through [the compatibility path](../candidate_laws/__init__.py). The [earlier layout of the five](https://github.com/FloatingPragma/observer-patch-holography/tree/e3639d14469daeb1801a6cff83923950168ae26f/model/candidate_laws) preserves the original file paths and bytes for historical receipts. The 38-law source inventory below covers a separate collection.
 
 | Law | What the observers compared | What remains open |
 |---|---|---|
@@ -16,11 +16,48 @@ The five packages in the table, [Rays](#rays-marked-laps), [Return Vote](#return
 | [Interval Echo](interval_echo/README.md) · [Scorecard](interval_echo/SCORECARD.md) | A memory on each seam changes when loads are repaired. The [union experiment](../experiments/interval_echo_consensus/inventory_effects/README.md#L32) compared combined outcomes. | The test supplies trace weights. The existing OpenWave baseline keeps its original scope. |
 | [Mamenas–Visser](mamenas_visser/README.md) · [Scorecard](mamenas_visser/SCORECARD.md) | A port records a sector while a phase turns within it. The [port experiment](../experiments/mamenas_visser_family_measurements/gauge_symmetry/README.md#L13) resolved twelve response directions. | That resolution required an extra reference. |
 
+### Janus and its experiments
+
+[Janus](janus/README.md) · [Scorecard](janus/SCORECARD.md) · [Rule](janus/SPEC.md) · [Stored runs](janus/records/results.json) · [Layout before the move](https://github.com/FloatingPragma/observer-patch-holography/tree/f2babf681c9bb79dfd5910b22fa8709bda09195b/model/candidate_laws)
+
+Archived on 29 December 2026, when level-indexed repair became the OPH reference repair law. The Janus package and the fourteen experiments built on it moved here from `model/candidate_laws` with their source, tests, records and scorecards. Their original Python imports work through [the compatibility path](../candidate_laws/__init__.py). The tests of these packages run locally and are outside continuous integration.
+
+Janus was the reference candidate before level-indexed repair. One neighbour asks for a direction. The other checks its previous direction and the request against one private reference direction and sends both signs, and the questioner confirms or reverses the request. A qubit predicts the full new page on the twelve directions. A [direct calculation](janus/DIRECT.md) recovers the same signed journals as local repair. The [order and field tests](janus/FIELDS.md) give a curved 3+1D realization of the finite order and a classical field of arriving records. Early neighbour memory, the full quantum measurement rule and an excitation that moves after release remain open. [Scorecard](janus/SCORECARD.md)
+
+To settle the four stored runs again in three orders of ready work and compare every book, clock and received seal, or to export one home's records, run from the repository root:
+
+```sh
+python -m model.archived_laws.janus.replay
+python -m model run janus --level 0 --seed 321 --observer 6
+```
+
+#### Experiments on Janus
+
+[Janus Exchange](janus_exchange/README.md) tests whether the next answer can move to another home after release. [Janus Pair](janus_pair/README.md) preserves one comparison through changes of question. [The price of protection](janus_pair/MIXTURE.md) is that a joint detector distinguishes preparations that give identical single replies. The protected sign has a classical transport law. Particle identity and proper duration remain open.
+
+[The winding test](janus/WINDING.md) asks what the earlier reference law itself predicts. Eight observers identify the contact where two windings change. Their records admit different numbers of zeros between the two readings. The [four-author comparison](janus/BLOCK.md) tests what a complete journal can reveal about a joint preparation.
+
+Three experimental rules change the answer or the memory it leaves. [Janus Balance](janus_balance/README.md) implements a joint question that the sharp rule cannot ask. [Janus Retain](janus_retain/README.md) tests how much of an input survives a partial answer. [Janus Transport](janus_transport/README.md) keeps a second response on every branch and gives exactly ten return orientations on native questions. Each has its own scorecard. No combination of their results establishes a clock or a particle on the earlier reference law.
+
+[Janus Echo](janus_echo/README.md) uses local disagreement to orient three replies. Disjoint patches recover a hidden sign and compare [field phases](janus_echo/CLOCK.md). These periods have no calibration as proper time. [Scorecard](janus_echo/SCORECARD.md)
+
+[Janus Carry](janus_carry/README.md) tests how an earlier disagreement changes a later signal. On a prepared screen four observers each receive a response earlier after a release at the preceding sender than after a separate release at the following one. For this detector the order excludes a reciprocal travel law with fixed endpoint delays. A relay with memory explains the records. [Scorecard](janus_carry/SCORECARD.md)
+
+[Janus Interval](janus_interval/README.md) asks whether a disagreement can change two readings of duration together. A local change of questions gives the exact response of two short intervals in one long one. [Disjoint patches](janus_interval/PATCHES.md) can locate two releases from their turns. The settings explain the rate change. Proper time remains open. [Scorecard](janus_interval/SCORECARD.md)
+
+[Janus Recall](janus_recall/README.md) tests how much one missing observer leaves in other books. [Janus Crossing](janus_crossing/README.md) changes the response by comparing two channels. A decoder fixed on single launches reads both launch signs from the books of [two receivers](janus_crossing/REGION.md) taken together. Each book alone is blind to both. If the share of sorted records is read as a relative area, the entropy of that joint reading scales like the leading statistical area term at three sorting depths by construction. The next term breaks the common calibration for sufficiently small balls. A physical area remains open. [Recall scorecard](janus_recall/SCORECARD.md) · [Crossing scorecard](janus_crossing/SCORECARD.md)
+
+[Janus Cadence](janus_cadence/README.md) tests whether two field readings can slow together. They can on a prepared patch. Repeating the same samples at different rates fails on [overlapping patches](janus_cadence/OVERLAP.md) for a general launch. Three controlled comparisons let a sender separate a contact response from a detector wait. The extra count occurs after the packet arrives. Proper duration is open. [Scorecard](janus_cadence/SCORECARD.md)
+
+The [Janus directional comparison](janus/split_reader/README.md) tests which answers an observer can predict from deliveries. [Janus Turn](janus_turn/README.md) tests what survives to a later reply. [Janus Scatter](janus_scatter/README.md) keeps a reversible sign record. In its [alternating control](janus_scatter/alternating/README.md) two groups predict six more arrivals from the first six. The signal travels over contacts. Physical distance, duration and particle identity remain open. [Turn scorecard](janus_turn/SCORECARD.md) · [Scatter scorecard](janus_scatter/SCORECARD.md)
+
+[Janus Normals](janus_normals/README.md) tests whether home 8 can distinguish a reversal at home 0 from a measurement halfway through the exchange. The returned pages show a loss of contrast after the measurement. The orientation is supplied and elapsed time remains open. [Scorecard](janus_normals/SCORECARD.md)
+
 ### Unison Spindle and Unison Loom
 
 [Spindle](unison_spindle/README.md) · [Spindle scorecard](unison_spindle/SCORECARD.md) · [Loom](unison_loom/README.md) · [Loom scorecard](unison_loom/SCORECARD.md) · [Theorem and evidence table](unison_spindle/CHAIN.md)
 
-Archived on 24 December 2026, when [Janus](../candidate_laws/janus/README.md) became the reference repair law. Spindle samples the probabilities of its five-level hand from a supplied quantum readout, and the load it repairs ignores the field it records. Its scorecard leaves free matter motion and its relation to the gauge and gravitational readings open. Every result on the two pages belongs to these laws and their stored spheres. None of them is a result of the repair law.
+Archived on 24 December 2026, when [Janus](janus/README.md) became the reference repair law. Spindle samples the probabilities of its five-level hand from a supplied quantum readout, and the load it repairs ignores the field it records. Its scorecard leaves free matter motion and its relation to the gauge and gravitational readings open. Every result on the two pages belongs to these laws and their stored spheres. None of them is a result of the repair law.
 
 Neighbours balance loads of zero, one or two units across each seam. On Spindle a fair coin made of two noisy readings of one field component settles an odd unit, and every home carries a five-level hand that it reads when its load changes. Loom differs only in the free turn of that hand and serves as its control. Eight settled spheres of 80 and 320 homes are stored with their [manifest](unison_spindle/manifest.json), and `python -m pytest model/archived_laws/unison_spindle` settles them again. The pages record a vacancy that observers follow over three active writes, field readings that distinguish a transfer from its removal, and a closed route that restores every load while the recorded field can draw unbounded work. The Collider's kernel and the Universes runs reproduce Spindle.
 

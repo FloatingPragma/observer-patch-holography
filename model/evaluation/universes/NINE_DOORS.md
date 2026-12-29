@@ -40,7 +40,7 @@ $$
 
 Thus $P_t\equiv 2^tA^te_j\pmod3$. For an $n$ by $n$ matrix the kernels of consecutive powers over the field of three elements stabilize by $n$. Therefore one nonzero entry in column $j$ of $A^n$ modulo three proves that the reduced common denominator of the totals is **exactly** $3^t$ for every $t$. This argument works for every incoming side and door.
 
-The [check](test_nine_doors.py) computes every column twice, by walk counts and repeated squaring on the complete [contact graphs](../../candidate_laws/janus/network.py). It borrows only the adjacency from the public atlas.
+The [check](test_nine_doors.py) computes every column twice, by walk counts and repeated squaring on the complete [contact graphs](../../archived_laws/janus/network.py). It borrows only the adjacency from the public atlas.
 
 | Homes | Nonzero entries per column of $A^n$ modulo 3 | Number of origins |
 | ---: | ---: | ---: |
