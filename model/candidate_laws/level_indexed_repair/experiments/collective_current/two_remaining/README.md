@@ -18,6 +18,13 @@ assumed to know the simultaneous contents of distant books.
 * [Timing the return](CLOCK.md) compares two intervals of three
   receipts at 67. If directed contact delays repeat, the later
   interval lasts 82 times as long as the first.
+* [Which ticket was it?](TICKETS.md) lets the delay depend on the
+  payers at both ends. The interval at 67 can then change. Three
+  neighbours still read 82 units under separate calibration.
+* [Can the dial run by itself?](DIAL.md) tests the three sectors
+  against measured return counts. Under repeatable delays the two
+  new bounded Level 202 openings require hundreds of phases of a
+  freely running unitary clock.
 * [Search on completed records](SURVEY.md) explains how we found
   returning pairs and why the first survey needed a prospective test.
 
