@@ -71,3 +71,20 @@ except AssertionError:
 else:
     raise AssertionError("Reversing the paid visits should fail")
 """)
+
+
+def test_single_run_sign_and_missing_report():
+    isolated("""
+from runpy import run_path
+r = run_path("launch_panel.py")
+assert r["audit"]() == {0: 1244, 1: 100, 2: 100}
+data = r["read"]("transfer/junction_region")
+for rows in data["edges"].values():
+    issue, other = (row["issue"] for row in rows)
+    u, = issue["grants"]
+    # Strike just one charged reporter from the otherwise sufficient panel.
+    assert u in r["q"]
+    partial = {str(v): issue["books"].get(str(v), "") for v in r["q"] if v != u}
+    assert r["local_count"](partial) == r["local_count"](other["books"]) == 0
+    assert r["local_count"](issue["books"]) != 0
+""")

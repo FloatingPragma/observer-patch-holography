@@ -92,7 +92,21 @@ Subtract the opening \(D\) from the closing \(D\). The weighted stocks agree at 
 
 At both receiving priorities, all 210 paired single-grant comparisons agreed outside the two endpoints and on the subsequent challenge. All 66 groups of three gave identical closing challenge books within each group. The two assay readings recovered all 198 added signs. These tests use all 85 residents, separately from the two-arm experiments with vacant stations.
 
+## 2b · Reading a single release without a challenge
+
+**Exactly 36 reporters suffice when they retain their original journals.** Choose the panel before the release. Anyone in the region can receive a grant, including a reporter. Each reporter supplies its own compact payment history for the complete interval from admission to clearance, including a certified empty answer if idle. The observer pooling the reports gets no list of grants. This is a different information budget from retaining a calibration and discarding the private histories.
+
+Use the 36 stations with nonzero \(q_u\). Each starts and ends with one resident. Its number of issues minus its number of receipts therefore counts grants directly to that station. Multiply by \(q_u\), sum and reduce modulo three. No counterparty names or initial directions enter. This reads the **deposit**. It does not track it through the network.
+
+To see why fewer reporters cannot guarantee the answer, allow the unknown directions above. Every internal contact needs a reporter at one end. Otherwise the two single-grant openings on that contact give identical reports but different signs. The [single-run reader](launch_panel.py) constructs 36 disjoint contacts, so at least 36 stations must report. Moreover, for each of the 49 zero-weight relays it constructs such a set avoiding that relay. Including that relay would require a 37th slot. Hence the 36 nonzero stations are the unique smallest fixed panel.
+
+There is a second way to read the same deposit. Ask all 85 stations for their first and last **paid** doors. For each active station subtract the offset at its first door from the offset one step beyond its last. Sum modulo three. This is the change in \(D\), since an idle station never turned. Keeping just the last doors and the identities of the active issuers fails in all 66 three-way comparisons.
+
+Both readings match the grant lists on all 618 releases here. On reusing 1,444 stages of the five earlier [charge archives](../README.md), they agree with the lists on 1,244 zero and 100 of each nonzero sign. These include blanks and related controls. They are retrospective checks.
+
 ## Reproduction and limits
+
+Run `python3 -IBS launch_panel.py` for the two single-run readings and the disjoint contacts.
 
 Run `python3 -IBS junction_read.py` here for the independent payment replay, price checks, single-grant exclusions, both decoders and the connected-region check. Run `python3 -IB junction_acquire.py` with NumPy and a C compiler for the [native acquisition](junction_acquire.py). Empty exteriors with four and seven extra layers give identical data. SHA-256 values refer to uncompressed archives.
 
