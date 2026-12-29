@@ -39,6 +39,33 @@ def dated_frame():
     }
 
 
+def central_frame(cycles):
+    central = run_path(str(HERE.parent / "central/check.py"))
+    meters = central["native_meters"]()
+    for counts, label in zip(cycles, ("cycle0", "cycle1"), strict=True):
+        assert (sum(counts[::2]), sum(counts[1::2])) == meters[label][0]
+    outlets, charges = meters["cycle1"]
+    bright = []
+    for charge in charges:
+        sixths = 6 * charge
+        assert sixths.denominator == 1
+        bright.append(central["bright"]([int(sixths)], 3))
+    assert bright == [1, 0]
+    return {
+        "label": "Distinguish a sharp half from a whole charge",
+        "substrate": "Give 162 cleared grants at source 1. Compare its restored cycle to the source-0 standard on the seven-grant cut and on the original opening.",
+        "observer": "Outlets 32–37 count debits to collector 40. In the proposed phase test Ada addresses one separately prepared product on one arm.",
+        "clock": "Compare debit totals at the marked end of each cycle. Count the proposed three electric turns against a separately calibrated electron standard.",
+        "reading": "Both outlet calibrations agree at source 0. If their source-1 assignments are sharp electric charges, three turns give opposite predictions. A mixture of whole charges with mean ½ stays bright. No electric fringe was acquired.",
+        "values": [
+            {"label": "Measured alternating outlet totals at source 1", "value": ", ".join(map(str, outlets))},
+            {"label": "Candidate charges in the source-0 unit", "value": " and ".join(map(str, charges))},
+            {"label": "Predicted bright probabilities after three turns", "value": " and ".join(map(str, bright))},
+        ],
+        "evidence": "../central/README.md",
+    }
+
+
 def build():
     run_path(str(HERE / "check.py"))["analyze"]()
     mixed = run_path(str(HERE / "mixed/check.py"))["analyze"]()
@@ -112,6 +139,7 @@ def build():
                 "evidence": "mixed/README.md",
             },
             dated_frame(),
+            central_frame(cycles),
         ],
     }
 

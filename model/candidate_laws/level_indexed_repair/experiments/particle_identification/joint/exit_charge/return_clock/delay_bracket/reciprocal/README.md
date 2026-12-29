@@ -23,3 +23,5 @@ The reader also compares **every causally ordered pair of receipts** at the two 
 The gravity team measured another reciprocal pair at 43 and 91 on bounded Level 202 opening 1500. Their enclosing counts 2 and 1 and inner counts 8 and 8 give a factor of at least 8/√2. Here the advantage is the preserved, separately priced signed-work passage and its source-off control. Neither result calibrates a rate at the other pair. OW-03 frequency rigidity and a clock for OW-02 recoil remain open on these readings.
 
 Run `python -IB acquire.py` with the simulator environment and `python3 -IBS read.py` with the standard library. From RER's `Lean/` directory, run `lake env lean /absolute/path/to/ReciprocalRate.lean`.
+
+The [receiver-side timing experiment](turnaround/README.md) places the same third observer inside both paid turnarounds. Its notebook distinguishes all four early/late settings while both endpoints' door sequences agree.

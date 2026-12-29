@@ -41,3 +41,5 @@ This distinction survives separate fixed source and detector gains. In a recipro
 Run `python3 -IBS read.py` for the independent checks or `python -IB acquire.py` with the simulator dependencies to reproduce the native measurements.
 
 A continuously funded bank recovers the response and predicts the extra work on held collectors. Its two-source work contrast changes sign across a pump cycle. [Continuing experiment](continuing/README.md)
+
+With equal total funding at different sources, one observer identifies which of five remote catchers changed. A third comparison exposes two changes invisible to the first two. [Balanced-source measurements and the range ambiguity](balanced_sources/README.md)

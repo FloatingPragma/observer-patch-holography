@@ -29,6 +29,11 @@ def build():
     delay["timing_controls"]()
     reader("delay_bracket", "roundtrips.py")["compare"]()
     reader("delay_bracket/reciprocal")["check"]()
+    timings = reader("delay_bracket/reciprocal/turnaround")["check"]()
+    clock_gaps = {gaps for gaps, decoded in timings}
+    assert len(clock_gaps) == 1 and set(timings.values()) == {8}
+    [gaps] = clock_gaps
+    watch_settings = sorted(decoded for gaps, decoded in timings)
     marks = delay["load"](LAB / "delay_bracket/outer-books.json.gz")
 
     def clock(route):
@@ -72,7 +77,7 @@ def build():
     return {
         "id": "signed-release",
         "title": "Can two opposite launch signs be distinguished at the receiver?",
-        "rows": ["OW-01", "OW-02", "OW-12", "OW-20", "OW-26"],
+        "rows": ["OW-01", "OW-02", "OW-03", "OW-12", "OW-20", "OW-26"],
         "preparation": "Fund one of two sources on a six-station ring. Compare the dated payments and the cost of the same test jobs on copies of each release.",
         "scope": "The signs are measured in units of the prepared task meter. The clock bracket and current reversal test premises for an electric response, a recoil measurement and a range measurement.",
         "frames": [
@@ -150,6 +155,18 @@ def build():
                 "values": [value("Minimum longest/shortest period ratio, returned", "√6"),
                            value("Minimum ratio, diverted", "√3"),
                            value("Wrong-payer gate, reverse answers", "0")],
+            },
+            {
+                "label": "Read both turnaround waits on one watch",
+                "evidence": "../delay_bracket/reciprocal/turnaround/README.md",
+                "substrate": "After the three priced science payments, each responder asks the same outside station for a mark. Move two donor pulses inside each wait or after the final receipt.",
+                "observer": "Watch 33363974 on the positive guide, or 32676871 on the negative guide, decodes all four settings from its own notebook. The two endpoints record identical door sequences across the settings.",
+                "clock": "The watch counts complete receipt intervals from each inquiry to its returned mark. Each initiator receives its reply one credit after sending.",
+                "reading": "Timing the work inside the reply can bound the time spent in transit. Even with exact watch dates and total trip times, the final issue can move within its receipt interval and change the inferred transit time.",
+                "values": [value("Watch intervals, first / reverse",
+                                 ", ".join(f"{first}/{second}" for first, second in watch_settings)),
+                           value("Initiator gaps, first / reverse", f"{gaps[0]} / {gaps[1]}"),
+                           value("Answering trials checked", sum(timings.values()))],
             },
         ],
     }
