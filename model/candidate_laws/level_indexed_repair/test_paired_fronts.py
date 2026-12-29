@@ -214,3 +214,8 @@ def test_first_route_payments(key, late):
     assert routes["shells"](key) == [(0, 0, 0, 0, 0)]*2
     with pytest.raises(AssertionError):
         routes["unpack"]({1: [2]}, {2: [0]}, 1, [(0, 3)])
+
+
+def test_routes_on_the_ordinary_front():
+    ordinary = runpy.run_path(str(HERE / "ordinary.py"))
+    assert ordinary["check"]() == ([6, 18, 42, 90, 186, 378], (41, 755, 754))

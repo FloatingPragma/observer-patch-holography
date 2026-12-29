@@ -75,6 +75,53 @@ shell are unchanged. Independence across shells matters.
 
 [Level 3 enumeration](shells-3.json.gz) · [Bounded Level 202 enumeration](shells-202.json.gz)
 
+## 2b · Do the routes also carry information in ordinary traffic?
+
+The [ordinary source at 158](../particle_identification/propagation/ordinary_front/README.md)
+gives an independent check on the bounded Level 202 chart. Keep
+the four-unit opening, five original sources, placement 1 and
+seed 1477. We examined these books after the paid-route study.
+Here a bit can spread along many paths at once. There is no
+single-surplus selection or new distribution of hands.
+
+At each station mark the first receipt carrying the bit through
+the entry just before its next issue. Follow shortest paths out
+from 158. Count a path if at every step the next station receives
+the marked payment in that window. Except at the source, require
+the sender to have completed its own window before or at the issue.
+Match both ends by ordinal and payload and verify the source-off
+control. Count each station sequence once, even if a link repeats
+the bit. The [reader](ordinary.py) uses no service dates.
+
+At distance 2n a regular ring has six rows of n+1 outlets with
+shared corners. Count each corner once. The expected multiset
+therefore has six copies of C(n,k) for k from zero to n−1. Every
+entry agrees at distances 2, 4, 6, 8, 10 and 12. The totals are
+6, 18, 42, 90, 186 and 378 marked paths to 126 distinct receivers.
+
+The same run tests a possible conversion into delay. Stations 238
+and 212 first learn the mark on entry 23 and receipt 11. Both
+have the same compact bytes through that entry. Their pilots 233
+and 215 each paid four times beforehand. Yet six paths qualify
+at 238 and four at 212. Stations 1614 and 1662 also learn on
+entry 23 and receipt 11. They have identical incoming slot and
+payload sequences through that receipt. Their pilots 1611 and
+1657 each paid three times, while six paths qualify at 1614 and
+one at 1662. The outgoing doors differ in this second comparison.
+Physical addresses distinguish the stations in both cases.
+These clock readings alone cannot recover the relative path
+counts, even at the same contact distance.
+
+At distance fourteen there are 41 receivers in place of 42.
+The working contacts give 755 shortest paths, of which 754
+carry the mark in the required windows. Station 888 gets the
+mark from 895 at entry 40 and issues at entry 43. The first
+marked payment from 867 reaches it at entry 47. Six paths
+through 895 qualify and the seventh through 867 arrives too
+late. These counts distinguish routes available in the contact
+chart from routes in the actual comparison. They give no estimate
+of independently sampled hits in this ordinary opening.
+
 ## What would a much longer row measure?
 
 On a regular extension of this front, moving one step sideways
@@ -131,7 +178,8 @@ none of these conversions. In particular these counts cannot
 supply the incident and returned energies for the
 [one-link mass test](../particle_identification/joint/pair_line/return_scan/MASSES.md).
 
-Run `python3 -IBS routes.py` for the recorded evidence.
+Run `python3 -IBS routes.py` and `python3 -IBS ordinary.py` for
+the recorded evidence.
 With NumPy and a C11 compiler run `python3 -IB routes_acquire.py`
 and `python3 -IB shells_acquire.py`. Both check the reversed
 traversal before comparing the uncompressed records.

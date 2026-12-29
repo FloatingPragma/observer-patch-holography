@@ -156,6 +156,7 @@ python3 -IBS moving.py
 python3 -IBS axis.py
 python3 -IBS moving_limit.py
 python3 -IBS routes.py
+python3 -IBS ordinary.py
 ```
 
 With NumPy and a C11 compiler, repeat the settlements and compare
