@@ -12,6 +12,10 @@ inserted delays or source tags for the two streams. A collective
 reading of the books supplies a cut for comparison. No inhabitant is
 assumed to know the simultaneous contents of distant books.
 
+* [Ten closed books](HIDDEN.md) test forecasts from outside.
+  On six fresh openings 35 neighbours predicted 120 of
+  132 departures uniquely. Five extra first issues resolve
+  the remaining choices across both groups.
 * [Seven stations](MOMENTS.md) give the location of every
   shortfall without revealing their own counts. One pair
   [meets again](REUNION.md). A receiver outside both routes

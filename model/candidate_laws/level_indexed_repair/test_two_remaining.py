@@ -290,3 +290,48 @@ def test_a_shared_ticket_requires_the_same_label():
     assert dates == {0: [1, 1, 1, 2], 1: [1, 2, 2, 2]}
     with pytest.raises(AssertionError):
         reader["align"](near, {**words, 1: bytes([11, 0, 1, 2])})
+
+
+def test_hidden_arrivals_exhaust_all_directions_and_preserve_ties():
+    reader = run_path(str(HERE / "hidden.py"))
+    full = (123597, 123608, 123612, 123615, 129330)
+    for fresh, counts, required in (
+        (False, (103, 17, 29, 102, 34, 6), full),
+        (True, (120, 24, 12, 100, 42, 10), (123597, 123608, 123615, 129330)),
+    ):
+        result, table, needed = reader["report"](fresh)
+        assert not result["unplaced"]
+        assert result["tests"] == 132 and result["future_intakes"] == 48
+        assert tuple(result[k] for k in (
+            "unique", "short", "ties", "all_three", "fixed_intakes", "short_intakes"
+        )) == counts
+        assert needed == required
+        if not fresh:
+            assert table[86103, 76] == (81, 11, 2, 0)
+            assert table[86103, 80] == (81, 11, 4, 0)
+            assert all(table[s, 100] == (27, 0, 0, 0) for s in range(86101, 86107))
+        else:
+            assert table[86107, 76] == (594, 6, 0, 8)
+
+
+def test_same_exterior_different_next_contacts():
+    reader = run_path(str(HERE / "hidden.py"))
+    _, hidden, _, panel = reader["chart"]()
+    seed, _, _, pages = read_book("hidden.json.gz")[0]
+    assert seed == 86107 and hidden.isdisjoint(panel)
+    # Physically omit all inside records and discard every future entry.
+    public = reader["public_prefix"]({str(u): pages[str(u)] for u in panel}, panel, 76)
+    candidates, scores = reader["solve"](public, 76)
+    assert scores["excluded"] + scores["kept"] == 3**10
+    assert {h[76][123598] for _, h in candidates} == {
+        (123593, 123595), (123593, 123597), (123593,)
+    }
+    # Even disclosure of the other nine initial reports leaves the
+    # centre choice undecided. Opening side 1 selects the observed response.
+    first = {u: next(k for k in bytes.fromhex(pages[str(u)][0]) if k < 3) for u in hidden}
+    assert first.pop(123608) == 1
+    with pytest.raises(AssertionError):
+        reader["with_reports"](first, 76, candidates)
+    for turn, contact in ((1, 123597), (2, 123595)):
+        result = reader["with_reports"](first | {123608: turn}, 76, candidates)
+        assert result[0][123598] == (123593, contact)
