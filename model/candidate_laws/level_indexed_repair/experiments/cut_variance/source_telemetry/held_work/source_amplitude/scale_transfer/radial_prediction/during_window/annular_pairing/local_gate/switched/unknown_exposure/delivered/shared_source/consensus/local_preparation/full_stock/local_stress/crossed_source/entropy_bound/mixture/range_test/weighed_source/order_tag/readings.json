@@ -1,0 +1,1960 @@
+{
+  "correct": {
+    "complete": 12,
+    "sourceRegistersWithheld": 8
+  },
+  "results": {
+    "10/93/4": {
+      "complete": {
+        "chain": [
+          {
+            "fromHome": 45,
+            "payerCredit": 1976,
+            "payerPage": 3956,
+            "recipientCredit": 1994,
+            "recipientPage": 3961,
+            "ticket": [
+              45,
+              2,
+              660
+            ],
+            "toHome": 26
+          },
+          {
+            "fromHome": 26,
+            "payerCredit": 1995,
+            "payerPage": 3964,
+            "recipientCredit": 2440,
+            "recipientPage": 4545,
+            "ticket": [
+              26,
+              2,
+              657
+            ],
+            "toHome": 13
+          },
+          {
+            "fromHome": 13,
+            "payerCredit": 2441,
+            "payerPage": 4548,
+            "recipientCredit": 2405,
+            "recipientPage": 5702,
+            "ticket": [
+              13,
+              2,
+              703
+            ],
+            "toHome": 24
+          },
+          {
+            "fromHome": 24,
+            "payerCredit": 2406,
+            "payerPage": 5705,
+            "recipientCredit": 2496,
+            "recipientPage": 4467,
+            "ticket": [
+              24,
+              2,
+              1100
+            ],
+            "toHome": 43
+          },
+          {
+            "fromHome": 43,
+            "payerCredit": 2496,
+            "payerPage": 4468,
+            "recipientCredit": 1992,
+            "recipientPage": 4040,
+            "ticket": [
+              43,
+              2,
+              658
+            ],
+            "toHome": 66
+          }
+        ],
+        "correct": true,
+        "order": "A before B"
+      },
+      "events": [
+        {
+          "payerCredit": 1993,
+          "payerPage": 3960,
+          "payload": 31,
+          "recipient": 45,
+          "recipientCredit": 1976,
+          "recipientPage": 3955,
+          "status": "matched",
+          "ticket": [
+            26,
+            0,
+            656
+          ]
+        },
+        {
+          "payerCredit": 2496,
+          "payerPage": 4468,
+          "payload": 31,
+          "recipient": 66,
+          "recipientCredit": 1992,
+          "recipientPage": 4040,
+          "status": "matched",
+          "ticket": [
+            43,
+            2,
+            658
+          ]
+        }
+      ],
+      "sourceRegistersWithheld": {
+        "chain": [],
+        "correct": false,
+        "order": "incomparable"
+      },
+      "uncorrectedWeightedExits": "172237323163437958335383951552030867247559/2389048511939985891812141758992436157792",
+      "weighedSource": 4
+    },
+    "10/93/43": {
+      "complete": {
+        "chain": [
+          {
+            "fromHome": 66,
+            "payerCredit": 1993,
+            "payerPage": 4043,
+            "recipientCredit": 1976,
+            "recipientPage": 3955,
+            "ticket": [
+              66,
+              2,
+              684
+            ],
+            "toHome": 45
+          }
+        ],
+        "correct": true,
+        "order": "B before A"
+      },
+      "events": [
+        {
+          "payerCredit": 1993,
+          "payerPage": 3960,
+          "payload": 31,
+          "recipient": 45,
+          "recipientCredit": 1977,
+          "recipientPage": 3957,
+          "status": "matched",
+          "ticket": [
+            26,
+            0,
+            656
+          ]
+        },
+        {
+          "payerCredit": 2495,
+          "payerPage": 4467,
+          "payload": 31,
+          "recipient": 66,
+          "recipientCredit": 1992,
+          "recipientPage": 4040,
+          "status": "matched",
+          "ticket": [
+            43,
+            2,
+            658
+          ]
+        }
+      ],
+      "sourceRegistersWithheld": {
+        "chain": [
+          {
+            "fromHome": 66,
+            "payerCredit": 1993,
+            "payerPage": 4043,
+            "recipientCredit": 1976,
+            "recipientPage": 3955,
+            "ticket": [
+              66,
+              2,
+              684
+            ],
+            "toHome": 45
+          }
+        ],
+        "correct": true,
+        "order": "B before A"
+      },
+      "uncorrectedWeightedExits": "69494822062831251951715988557879505860583/2389048511939985891812141758992436157792",
+      "weighedSource": 43
+    },
+    "10/94/4": {
+      "complete": {
+        "chain": [
+          {
+            "fromHome": 45,
+            "payerCredit": 1976,
+            "payerPage": 3956,
+            "recipientCredit": 1994,
+            "recipientPage": 3961,
+            "ticket": [
+              45,
+              2,
+              660
+            ],
+            "toHome": 26
+          },
+          {
+            "fromHome": 26,
+            "payerCredit": 1995,
+            "payerPage": 3964,
+            "recipientCredit": 2440,
+            "recipientPage": 4545,
+            "ticket": [
+              26,
+              2,
+              657
+            ],
+            "toHome": 13
+          },
+          {
+            "fromHome": 13,
+            "payerCredit": 2441,
+            "payerPage": 4548,
+            "recipientCredit": 2405,
+            "recipientPage": 5702,
+            "ticket": [
+              13,
+              2,
+              703
+            ],
+            "toHome": 24
+          },
+          {
+            "fromHome": 24,
+            "payerCredit": 2406,
+            "payerPage": 5705,
+            "recipientCredit": 2496,
+            "recipientPage": 4467,
+            "ticket": [
+              24,
+              2,
+              1100
+            ],
+            "toHome": 43
+          },
+          {
+            "fromHome": 43,
+            "payerCredit": 2496,
+            "payerPage": 4468,
+            "recipientCredit": 1992,
+            "recipientPage": 4040,
+            "ticket": [
+              43,
+              2,
+              658
+            ],
+            "toHome": 66
+          }
+        ],
+        "correct": true,
+        "order": "A before B"
+      },
+      "events": [
+        {
+          "payerCredit": 1993,
+          "payerPage": 3960,
+          "payload": 31,
+          "recipient": 45,
+          "recipientCredit": 1976,
+          "recipientPage": 3955,
+          "status": "matched",
+          "ticket": [
+            26,
+            0,
+            656
+          ]
+        },
+        {
+          "payerCredit": 2496,
+          "payerPage": 4468,
+          "payload": 31,
+          "recipient": 66,
+          "recipientCredit": 1992,
+          "recipientPage": 4040,
+          "status": "matched",
+          "ticket": [
+            43,
+            2,
+            658
+          ]
+        }
+      ],
+      "sourceRegistersWithheld": {
+        "chain": [],
+        "correct": false,
+        "order": "incomparable"
+      },
+      "uncorrectedWeightedExits": "172237323163437958335383951552030867247559/2389048511939985891812141758992436157792",
+      "weighedSource": 4
+    },
+    "10/94/43": {
+      "complete": {
+        "chain": [
+          {
+            "fromHome": 66,
+            "payerCredit": 1992,
+            "payerPage": 4041,
+            "recipientCredit": 2006,
+            "recipientPage": 4026,
+            "ticket": [
+              66,
+              1,
+              683
+            ],
+            "toHome": 95
+          },
+          {
+            "fromHome": 95,
+            "payerCredit": 2007,
+            "payerPage": 4029,
+            "recipientCredit": 1989,
+            "recipientPage": 3967,
+            "ticket": [
+              95,
+              2,
+              674
+            ],
+            "toHome": 128
+          },
+          {
+            "fromHome": 128,
+            "payerCredit": 1989,
+            "payerPage": 3968,
+            "recipientCredit": 2001,
+            "recipientPage": 4004,
+            "ticket": [
+              128,
+              2,
+              660
+            ],
+            "toHome": 167
+          },
+          {
+            "fromHome": 167,
+            "payerCredit": 2002,
+            "payerPage": 4007,
+            "recipientCredit": 2003,
+            "recipientPage": 4008,
+            "ticket": [
+              167,
+              2,
+              669
+            ],
+            "toHome": 210
+          },
+          {
+            "fromHome": 210,
+            "payerCredit": 2004,
+            "payerPage": 4011,
+            "recipientCredit": 1967,
+            "recipientPage": 3936,
+            "ticket": [
+              210,
+              2,
+              669
+            ],
+            "toHome": 173
+          },
+          {
+            "fromHome": 173,
+            "payerCredit": 1968,
+            "payerPage": 3939,
+            "recipientCredit": 1927,
+            "recipientPage": 3856,
+            "ticket": [
+              173,
+              2,
+              657
+            ],
+            "toHome": 132
+          },
+          {
+            "fromHome": 132,
+            "payerCredit": 1927,
+            "payerPage": 3857,
+            "recipientCredit": 1864,
+            "recipientPage": 3730,
+            "ticket": [
+              132,
+              1,
+              644
+            ],
+            "toHome": 169
+          },
+          {
+            "fromHome": 169,
+            "payerCredit": 1864,
+            "payerPage": 3731,
+            "recipientCredit": 1851,
+            "recipientPage": 3704,
+            "ticket": [
+              169,
+              0,
+              623
+            ],
+            "toHome": 212
+          },
+          {
+            "fromHome": 212,
+            "payerCredit": 1852,
+            "payerPage": 3707,
+            "recipientCredit": 1768,
+            "recipientPage": 3538,
+            "ticket": [
+              212,
+              0,
+              619
+            ],
+            "toHome": 261
+          },
+          {
+            "fromHome": 261,
+            "payerCredit": 1769,
+            "payerPage": 3541,
+            "recipientCredit": 1670,
+            "recipientPage": 3342,
+            "ticket": [
+              261,
+              1,
+              591
+            ],
+            "toHome": 214
+          },
+          {
+            "fromHome": 214,
+            "payerCredit": 1671,
+            "payerPage": 3345,
+            "recipientCredit": 1702,
+            "recipientPage": 3406,
+            "ticket": [
+              214,
+              1,
+              558
+            ],
+            "toHome": 171
+          },
+          {
+            "fromHome": 171,
+            "payerCredit": 1702,
+            "payerPage": 3407,
+            "recipientCredit": 1621,
+            "recipientPage": 3244,
+            "ticket": [
+              171,
+              2,
+              569
+            ],
+            "toHome": 134
+          },
+          {
+            "fromHome": 134,
+            "payerCredit": 1621,
+            "payerPage": 3245,
+            "recipientCredit": 1697,
+            "recipientPage": 3396,
+            "ticket": [
+              134,
+              2,
+              542
+            ],
+            "toHome": 101
+          },
+          {
+            "fromHome": 101,
+            "payerCredit": 1698,
+            "payerPage": 3399,
+            "recipientCredit": 1675,
+            "recipientPage": 3338,
+            "ticket": [
+              101,
+              1,
+              567
+            ],
+            "toHome": 76
+          },
+          {
+            "fromHome": 76,
+            "payerCredit": 1675,
+            "payerPage": 3339,
+            "recipientCredit": 1778,
+            "recipientPage": 3571,
+            "ticket": [
+              76,
+              0,
+              555
+            ],
+            "toHome": 51
+          },
+          {
+            "fromHome": 51,
+            "payerCredit": 1778,
+            "payerPage": 3572,
+            "recipientCredit": 1897,
+            "recipientPage": 3771,
+            "ticket": [
+              51,
+              0,
+              598
+            ],
+            "toHome": 30
+          },
+          {
+            "fromHome": 30,
+            "payerCredit": 1898,
+            "payerPage": 3774,
+            "recipientCredit": 1882,
+            "recipientPage": 3778,
+            "ticket": [
+              30,
+              1,
+              626
+            ],
+            "toHome": 47
+          },
+          {
+            "fromHome": 47,
+            "payerCredit": 1882,
+            "payerPage": 3779,
+            "recipientCredit": 1993,
+            "recipientPage": 3959,
+            "ticket": [
+              47,
+              2,
+              633
+            ],
+            "toHome": 26
+          },
+          {
+            "fromHome": 26,
+            "payerCredit": 1993,
+            "payerPage": 3960,
+            "recipientCredit": 1976,
+            "recipientPage": 3955,
+            "ticket": [
+              26,
+              0,
+              656
+            ],
+            "toHome": 45
+          }
+        ],
+        "correct": true,
+        "order": "B before A"
+      },
+      "events": [
+        {
+          "payerCredit": 1993,
+          "payerPage": 3960,
+          "payload": 31,
+          "recipient": 45,
+          "recipientCredit": 1976,
+          "recipientPage": 3955,
+          "status": "matched",
+          "ticket": [
+            26,
+            0,
+            656
+          ]
+        },
+        {
+          "payerCredit": 2495,
+          "payerPage": 4467,
+          "payload": 31,
+          "recipient": 66,
+          "recipientCredit": 1992,
+          "recipientPage": 4040,
+          "status": "matched",
+          "ticket": [
+            43,
+            2,
+            658
+          ]
+        }
+      ],
+      "sourceRegistersWithheld": {
+        "chain": [
+          {
+            "fromHome": 66,
+            "payerCredit": 1992,
+            "payerPage": 4041,
+            "recipientCredit": 2006,
+            "recipientPage": 4026,
+            "ticket": [
+              66,
+              1,
+              683
+            ],
+            "toHome": 95
+          },
+          {
+            "fromHome": 95,
+            "payerCredit": 2007,
+            "payerPage": 4029,
+            "recipientCredit": 1989,
+            "recipientPage": 3967,
+            "ticket": [
+              95,
+              2,
+              674
+            ],
+            "toHome": 128
+          },
+          {
+            "fromHome": 128,
+            "payerCredit": 1989,
+            "payerPage": 3968,
+            "recipientCredit": 2001,
+            "recipientPage": 4004,
+            "ticket": [
+              128,
+              2,
+              660
+            ],
+            "toHome": 167
+          },
+          {
+            "fromHome": 167,
+            "payerCredit": 2002,
+            "payerPage": 4007,
+            "recipientCredit": 2003,
+            "recipientPage": 4008,
+            "ticket": [
+              167,
+              2,
+              669
+            ],
+            "toHome": 210
+          },
+          {
+            "fromHome": 210,
+            "payerCredit": 2004,
+            "payerPage": 4011,
+            "recipientCredit": 1967,
+            "recipientPage": 3936,
+            "ticket": [
+              210,
+              2,
+              669
+            ],
+            "toHome": 173
+          },
+          {
+            "fromHome": 173,
+            "payerCredit": 1968,
+            "payerPage": 3939,
+            "recipientCredit": 1927,
+            "recipientPage": 3856,
+            "ticket": [
+              173,
+              2,
+              657
+            ],
+            "toHome": 132
+          },
+          {
+            "fromHome": 132,
+            "payerCredit": 1927,
+            "payerPage": 3857,
+            "recipientCredit": 1864,
+            "recipientPage": 3730,
+            "ticket": [
+              132,
+              1,
+              644
+            ],
+            "toHome": 169
+          },
+          {
+            "fromHome": 169,
+            "payerCredit": 1864,
+            "payerPage": 3731,
+            "recipientCredit": 1851,
+            "recipientPage": 3704,
+            "ticket": [
+              169,
+              0,
+              623
+            ],
+            "toHome": 212
+          },
+          {
+            "fromHome": 212,
+            "payerCredit": 1852,
+            "payerPage": 3707,
+            "recipientCredit": 1768,
+            "recipientPage": 3538,
+            "ticket": [
+              212,
+              0,
+              619
+            ],
+            "toHome": 261
+          },
+          {
+            "fromHome": 261,
+            "payerCredit": 1769,
+            "payerPage": 3541,
+            "recipientCredit": 1670,
+            "recipientPage": 3342,
+            "ticket": [
+              261,
+              1,
+              591
+            ],
+            "toHome": 214
+          },
+          {
+            "fromHome": 214,
+            "payerCredit": 1671,
+            "payerPage": 3345,
+            "recipientCredit": 1702,
+            "recipientPage": 3406,
+            "ticket": [
+              214,
+              1,
+              558
+            ],
+            "toHome": 171
+          },
+          {
+            "fromHome": 171,
+            "payerCredit": 1702,
+            "payerPage": 3407,
+            "recipientCredit": 1621,
+            "recipientPage": 3244,
+            "ticket": [
+              171,
+              2,
+              569
+            ],
+            "toHome": 134
+          },
+          {
+            "fromHome": 134,
+            "payerCredit": 1621,
+            "payerPage": 3245,
+            "recipientCredit": 1697,
+            "recipientPage": 3396,
+            "ticket": [
+              134,
+              2,
+              542
+            ],
+            "toHome": 101
+          },
+          {
+            "fromHome": 101,
+            "payerCredit": 1698,
+            "payerPage": 3399,
+            "recipientCredit": 1675,
+            "recipientPage": 3338,
+            "ticket": [
+              101,
+              1,
+              567
+            ],
+            "toHome": 76
+          },
+          {
+            "fromHome": 76,
+            "payerCredit": 1675,
+            "payerPage": 3339,
+            "recipientCredit": 1778,
+            "recipientPage": 3571,
+            "ticket": [
+              76,
+              0,
+              555
+            ],
+            "toHome": 51
+          },
+          {
+            "fromHome": 51,
+            "payerCredit": 1778,
+            "payerPage": 3572,
+            "recipientCredit": 1897,
+            "recipientPage": 3771,
+            "ticket": [
+              51,
+              0,
+              598
+            ],
+            "toHome": 30
+          },
+          {
+            "fromHome": 30,
+            "payerCredit": 1898,
+            "payerPage": 3774,
+            "recipientCredit": 1882,
+            "recipientPage": 3778,
+            "ticket": [
+              30,
+              1,
+              626
+            ],
+            "toHome": 47
+          },
+          {
+            "fromHome": 47,
+            "payerCredit": 1882,
+            "payerPage": 3779,
+            "recipientCredit": 1993,
+            "recipientPage": 3959,
+            "ticket": [
+              47,
+              2,
+              633
+            ],
+            "toHome": 26
+          },
+          {
+            "fromHome": 26,
+            "payerCredit": 1993,
+            "payerPage": 3960,
+            "recipientCredit": 1976,
+            "recipientPage": 3955,
+            "ticket": [
+              26,
+              0,
+              656
+            ],
+            "toHome": 45
+          }
+        ],
+        "correct": true,
+        "order": "B before A"
+      },
+      "uncorrectedWeightedExits": "69494822062831251951715988557879505860583/2389048511939985891812141758992436157792",
+      "weighedSource": 43
+    },
+    "10/hold/4": {
+      "complete": {
+        "chain": [
+          {
+            "fromHome": 45,
+            "payerCredit": 1976,
+            "payerPage": 3956,
+            "recipientCredit": 1994,
+            "recipientPage": 3961,
+            "ticket": [
+              45,
+              2,
+              660
+            ],
+            "toHome": 26
+          },
+          {
+            "fromHome": 26,
+            "payerCredit": 1995,
+            "payerPage": 3964,
+            "recipientCredit": 2440,
+            "recipientPage": 4545,
+            "ticket": [
+              26,
+              2,
+              657
+            ],
+            "toHome": 13
+          },
+          {
+            "fromHome": 13,
+            "payerCredit": 2441,
+            "payerPage": 4548,
+            "recipientCredit": 2405,
+            "recipientPage": 5702,
+            "ticket": [
+              13,
+              2,
+              703
+            ],
+            "toHome": 24
+          },
+          {
+            "fromHome": 24,
+            "payerCredit": 2406,
+            "payerPage": 5705,
+            "recipientCredit": 2496,
+            "recipientPage": 4467,
+            "ticket": [
+              24,
+              2,
+              1100
+            ],
+            "toHome": 43
+          },
+          {
+            "fromHome": 43,
+            "payerCredit": 2496,
+            "payerPage": 4468,
+            "recipientCredit": 1992,
+            "recipientPage": 4040,
+            "ticket": [
+              43,
+              2,
+              658
+            ],
+            "toHome": 66
+          }
+        ],
+        "correct": true,
+        "order": "A before B"
+      },
+      "events": [
+        {
+          "payerCredit": 1993,
+          "payerPage": 3960,
+          "payload": 31,
+          "recipient": 45,
+          "recipientCredit": 1976,
+          "recipientPage": 3955,
+          "status": "matched",
+          "ticket": [
+            26,
+            0,
+            656
+          ]
+        },
+        {
+          "payerCredit": 2496,
+          "payerPage": 4468,
+          "payload": 31,
+          "recipient": 66,
+          "recipientCredit": 1992,
+          "recipientPage": 4040,
+          "status": "matched",
+          "ticket": [
+            43,
+            2,
+            658
+          ]
+        }
+      ],
+      "sourceRegistersWithheld": {
+        "chain": [],
+        "correct": false,
+        "order": "incomparable"
+      },
+      "uncorrectedWeightedExits": "172237323163437958335383951552030867247559/2389048511939985891812141758992436157792",
+      "weighedSource": 4
+    },
+    "10/hold/43": {
+      "complete": {
+        "chain": [
+          {
+            "fromHome": 66,
+            "payerCredit": 1992,
+            "payerPage": 4041,
+            "recipientCredit": 2006,
+            "recipientPage": 4026,
+            "ticket": [
+              66,
+              1,
+              683
+            ],
+            "toHome": 95
+          },
+          {
+            "fromHome": 95,
+            "payerCredit": 2007,
+            "payerPage": 4029,
+            "recipientCredit": 1989,
+            "recipientPage": 3967,
+            "ticket": [
+              95,
+              2,
+              674
+            ],
+            "toHome": 128
+          },
+          {
+            "fromHome": 128,
+            "payerCredit": 1989,
+            "payerPage": 3968,
+            "recipientCredit": 2001,
+            "recipientPage": 4004,
+            "ticket": [
+              128,
+              2,
+              660
+            ],
+            "toHome": 167
+          },
+          {
+            "fromHome": 167,
+            "payerCredit": 2002,
+            "payerPage": 4007,
+            "recipientCredit": 2003,
+            "recipientPage": 4008,
+            "ticket": [
+              167,
+              2,
+              669
+            ],
+            "toHome": 210
+          },
+          {
+            "fromHome": 210,
+            "payerCredit": 2004,
+            "payerPage": 4011,
+            "recipientCredit": 1967,
+            "recipientPage": 3936,
+            "ticket": [
+              210,
+              2,
+              669
+            ],
+            "toHome": 173
+          },
+          {
+            "fromHome": 173,
+            "payerCredit": 1968,
+            "payerPage": 3939,
+            "recipientCredit": 1927,
+            "recipientPage": 3856,
+            "ticket": [
+              173,
+              2,
+              657
+            ],
+            "toHome": 132
+          },
+          {
+            "fromHome": 132,
+            "payerCredit": 1927,
+            "payerPage": 3857,
+            "recipientCredit": 1864,
+            "recipientPage": 3730,
+            "ticket": [
+              132,
+              1,
+              644
+            ],
+            "toHome": 169
+          },
+          {
+            "fromHome": 169,
+            "payerCredit": 1864,
+            "payerPage": 3731,
+            "recipientCredit": 1851,
+            "recipientPage": 3704,
+            "ticket": [
+              169,
+              0,
+              623
+            ],
+            "toHome": 212
+          },
+          {
+            "fromHome": 212,
+            "payerCredit": 1852,
+            "payerPage": 3707,
+            "recipientCredit": 1768,
+            "recipientPage": 3538,
+            "ticket": [
+              212,
+              0,
+              619
+            ],
+            "toHome": 261
+          },
+          {
+            "fromHome": 261,
+            "payerCredit": 1769,
+            "payerPage": 3541,
+            "recipientCredit": 1670,
+            "recipientPage": 3342,
+            "ticket": [
+              261,
+              1,
+              591
+            ],
+            "toHome": 214
+          },
+          {
+            "fromHome": 214,
+            "payerCredit": 1671,
+            "payerPage": 3345,
+            "recipientCredit": 1702,
+            "recipientPage": 3406,
+            "ticket": [
+              214,
+              1,
+              558
+            ],
+            "toHome": 171
+          },
+          {
+            "fromHome": 171,
+            "payerCredit": 1702,
+            "payerPage": 3407,
+            "recipientCredit": 1621,
+            "recipientPage": 3244,
+            "ticket": [
+              171,
+              2,
+              569
+            ],
+            "toHome": 134
+          },
+          {
+            "fromHome": 134,
+            "payerCredit": 1621,
+            "payerPage": 3245,
+            "recipientCredit": 1697,
+            "recipientPage": 3396,
+            "ticket": [
+              134,
+              2,
+              542
+            ],
+            "toHome": 101
+          },
+          {
+            "fromHome": 101,
+            "payerCredit": 1698,
+            "payerPage": 3399,
+            "recipientCredit": 1675,
+            "recipientPage": 3338,
+            "ticket": [
+              101,
+              1,
+              567
+            ],
+            "toHome": 76
+          },
+          {
+            "fromHome": 76,
+            "payerCredit": 1675,
+            "payerPage": 3339,
+            "recipientCredit": 1778,
+            "recipientPage": 3571,
+            "ticket": [
+              76,
+              0,
+              555
+            ],
+            "toHome": 51
+          },
+          {
+            "fromHome": 51,
+            "payerCredit": 1778,
+            "payerPage": 3572,
+            "recipientCredit": 1897,
+            "recipientPage": 3771,
+            "ticket": [
+              51,
+              0,
+              598
+            ],
+            "toHome": 30
+          },
+          {
+            "fromHome": 30,
+            "payerCredit": 1898,
+            "payerPage": 3774,
+            "recipientCredit": 1882,
+            "recipientPage": 3778,
+            "ticket": [
+              30,
+              1,
+              626
+            ],
+            "toHome": 47
+          },
+          {
+            "fromHome": 47,
+            "payerCredit": 1882,
+            "payerPage": 3779,
+            "recipientCredit": 1993,
+            "recipientPage": 3959,
+            "ticket": [
+              47,
+              2,
+              633
+            ],
+            "toHome": 26
+          },
+          {
+            "fromHome": 26,
+            "payerCredit": 1993,
+            "payerPage": 3960,
+            "recipientCredit": 1976,
+            "recipientPage": 3955,
+            "ticket": [
+              26,
+              0,
+              656
+            ],
+            "toHome": 45
+          }
+        ],
+        "correct": true,
+        "order": "B before A"
+      },
+      "events": [
+        {
+          "payerCredit": 1993,
+          "payerPage": 3960,
+          "payload": 31,
+          "recipient": 45,
+          "recipientCredit": 1976,
+          "recipientPage": 3955,
+          "status": "matched",
+          "ticket": [
+            26,
+            0,
+            656
+          ]
+        },
+        {
+          "payerCredit": 2495,
+          "payerPage": 4467,
+          "payload": 31,
+          "recipient": 66,
+          "recipientCredit": 1992,
+          "recipientPage": 4040,
+          "status": "matched",
+          "ticket": [
+            43,
+            2,
+            658
+          ]
+        }
+      ],
+      "sourceRegistersWithheld": {
+        "chain": [
+          {
+            "fromHome": 66,
+            "payerCredit": 1992,
+            "payerPage": 4041,
+            "recipientCredit": 2006,
+            "recipientPage": 4026,
+            "ticket": [
+              66,
+              1,
+              683
+            ],
+            "toHome": 95
+          },
+          {
+            "fromHome": 95,
+            "payerCredit": 2007,
+            "payerPage": 4029,
+            "recipientCredit": 1989,
+            "recipientPage": 3967,
+            "ticket": [
+              95,
+              2,
+              674
+            ],
+            "toHome": 128
+          },
+          {
+            "fromHome": 128,
+            "payerCredit": 1989,
+            "payerPage": 3968,
+            "recipientCredit": 2001,
+            "recipientPage": 4004,
+            "ticket": [
+              128,
+              2,
+              660
+            ],
+            "toHome": 167
+          },
+          {
+            "fromHome": 167,
+            "payerCredit": 2002,
+            "payerPage": 4007,
+            "recipientCredit": 2003,
+            "recipientPage": 4008,
+            "ticket": [
+              167,
+              2,
+              669
+            ],
+            "toHome": 210
+          },
+          {
+            "fromHome": 210,
+            "payerCredit": 2004,
+            "payerPage": 4011,
+            "recipientCredit": 1967,
+            "recipientPage": 3936,
+            "ticket": [
+              210,
+              2,
+              669
+            ],
+            "toHome": 173
+          },
+          {
+            "fromHome": 173,
+            "payerCredit": 1968,
+            "payerPage": 3939,
+            "recipientCredit": 1927,
+            "recipientPage": 3856,
+            "ticket": [
+              173,
+              2,
+              657
+            ],
+            "toHome": 132
+          },
+          {
+            "fromHome": 132,
+            "payerCredit": 1927,
+            "payerPage": 3857,
+            "recipientCredit": 1864,
+            "recipientPage": 3730,
+            "ticket": [
+              132,
+              1,
+              644
+            ],
+            "toHome": 169
+          },
+          {
+            "fromHome": 169,
+            "payerCredit": 1864,
+            "payerPage": 3731,
+            "recipientCredit": 1851,
+            "recipientPage": 3704,
+            "ticket": [
+              169,
+              0,
+              623
+            ],
+            "toHome": 212
+          },
+          {
+            "fromHome": 212,
+            "payerCredit": 1852,
+            "payerPage": 3707,
+            "recipientCredit": 1768,
+            "recipientPage": 3538,
+            "ticket": [
+              212,
+              0,
+              619
+            ],
+            "toHome": 261
+          },
+          {
+            "fromHome": 261,
+            "payerCredit": 1769,
+            "payerPage": 3541,
+            "recipientCredit": 1670,
+            "recipientPage": 3342,
+            "ticket": [
+              261,
+              1,
+              591
+            ],
+            "toHome": 214
+          },
+          {
+            "fromHome": 214,
+            "payerCredit": 1671,
+            "payerPage": 3345,
+            "recipientCredit": 1702,
+            "recipientPage": 3406,
+            "ticket": [
+              214,
+              1,
+              558
+            ],
+            "toHome": 171
+          },
+          {
+            "fromHome": 171,
+            "payerCredit": 1702,
+            "payerPage": 3407,
+            "recipientCredit": 1621,
+            "recipientPage": 3244,
+            "ticket": [
+              171,
+              2,
+              569
+            ],
+            "toHome": 134
+          },
+          {
+            "fromHome": 134,
+            "payerCredit": 1621,
+            "payerPage": 3245,
+            "recipientCredit": 1697,
+            "recipientPage": 3396,
+            "ticket": [
+              134,
+              2,
+              542
+            ],
+            "toHome": 101
+          },
+          {
+            "fromHome": 101,
+            "payerCredit": 1698,
+            "payerPage": 3399,
+            "recipientCredit": 1675,
+            "recipientPage": 3338,
+            "ticket": [
+              101,
+              1,
+              567
+            ],
+            "toHome": 76
+          },
+          {
+            "fromHome": 76,
+            "payerCredit": 1675,
+            "payerPage": 3339,
+            "recipientCredit": 1778,
+            "recipientPage": 3571,
+            "ticket": [
+              76,
+              0,
+              555
+            ],
+            "toHome": 51
+          },
+          {
+            "fromHome": 51,
+            "payerCredit": 1778,
+            "payerPage": 3572,
+            "recipientCredit": 1897,
+            "recipientPage": 3771,
+            "ticket": [
+              51,
+              0,
+              598
+            ],
+            "toHome": 30
+          },
+          {
+            "fromHome": 30,
+            "payerCredit": 1898,
+            "payerPage": 3774,
+            "recipientCredit": 1882,
+            "recipientPage": 3778,
+            "ticket": [
+              30,
+              1,
+              626
+            ],
+            "toHome": 47
+          },
+          {
+            "fromHome": 47,
+            "payerCredit": 1882,
+            "payerPage": 3779,
+            "recipientCredit": 1993,
+            "recipientPage": 3959,
+            "ticket": [
+              47,
+              2,
+              633
+            ],
+            "toHome": 26
+          },
+          {
+            "fromHome": 26,
+            "payerCredit": 1993,
+            "payerPage": 3960,
+            "recipientCredit": 1976,
+            "recipientPage": 3955,
+            "ticket": [
+              26,
+              0,
+              656
+            ],
+            "toHome": 45
+          }
+        ],
+        "correct": true,
+        "order": "B before A"
+      },
+      "uncorrectedWeightedExits": "69494822062831251951715988557879505860583/2389048511939985891812141758992436157792",
+      "weighedSource": 43
+    },
+    "11/93/4": {
+      "complete": {
+        "chain": [
+          {
+            "fromHome": 45,
+            "payerCredit": 1976,
+            "payerPage": 3956,
+            "recipientCredit": 1994,
+            "recipientPage": 3961,
+            "ticket": [
+              45,
+              2,
+              660
+            ],
+            "toHome": 26
+          },
+          {
+            "fromHome": 26,
+            "payerCredit": 1995,
+            "payerPage": 3964,
+            "recipientCredit": 2440,
+            "recipientPage": 4545,
+            "ticket": [
+              26,
+              2,
+              657
+            ],
+            "toHome": 13
+          },
+          {
+            "fromHome": 13,
+            "payerCredit": 2441,
+            "payerPage": 4548,
+            "recipientCredit": 2405,
+            "recipientPage": 5702,
+            "ticket": [
+              13,
+              2,
+              703
+            ],
+            "toHome": 24
+          },
+          {
+            "fromHome": 24,
+            "payerCredit": 2406,
+            "payerPage": 5705,
+            "recipientCredit": 2496,
+            "recipientPage": 4467,
+            "ticket": [
+              24,
+              2,
+              1100
+            ],
+            "toHome": 43
+          },
+          {
+            "fromHome": 43,
+            "payerCredit": 2496,
+            "payerPage": 4468,
+            "recipientCredit": 1992,
+            "recipientPage": 4040,
+            "ticket": [
+              43,
+              2,
+              658
+            ],
+            "toHome": 66
+          }
+        ],
+        "correct": true,
+        "order": "A before B"
+      },
+      "events": [
+        {
+          "payerCredit": 1993,
+          "payerPage": 3960,
+          "payload": 31,
+          "recipient": 45,
+          "recipientCredit": 1976,
+          "recipientPage": 3955,
+          "status": "matched",
+          "ticket": [
+            26,
+            0,
+            656
+          ]
+        },
+        {
+          "payerCredit": 2496,
+          "payerPage": 4468,
+          "payload": 31,
+          "recipient": 66,
+          "recipientCredit": 1992,
+          "recipientPage": 4040,
+          "status": "matched",
+          "ticket": [
+            43,
+            2,
+            658
+          ]
+        }
+      ],
+      "sourceRegistersWithheld": {
+        "chain": [],
+        "correct": false,
+        "order": "incomparable"
+      },
+      "uncorrectedWeightedExits": "172237323163437958335383951552030867247559/2389048511939985891812141758992436157792",
+      "weighedSource": 4
+    },
+    "11/93/43": {
+      "complete": {
+        "chain": [
+          {
+            "fromHome": 66,
+            "payerCredit": 1993,
+            "payerPage": 4043,
+            "recipientCredit": 1976,
+            "recipientPage": 3955,
+            "ticket": [
+              66,
+              2,
+              684
+            ],
+            "toHome": 45
+          }
+        ],
+        "correct": true,
+        "order": "B before A"
+      },
+      "events": [
+        {
+          "payerCredit": 1993,
+          "payerPage": 3960,
+          "payload": 31,
+          "recipient": 45,
+          "recipientCredit": 1977,
+          "recipientPage": 3957,
+          "status": "matched",
+          "ticket": [
+            26,
+            0,
+            656
+          ]
+        },
+        {
+          "payerCredit": 2495,
+          "payerPage": 4467,
+          "payload": 31,
+          "recipient": 66,
+          "recipientCredit": 1992,
+          "recipientPage": 4040,
+          "status": "matched",
+          "ticket": [
+            43,
+            2,
+            658
+          ]
+        }
+      ],
+      "sourceRegistersWithheld": {
+        "chain": [
+          {
+            "fromHome": 66,
+            "payerCredit": 1993,
+            "payerPage": 4043,
+            "recipientCredit": 1976,
+            "recipientPage": 3955,
+            "ticket": [
+              66,
+              2,
+              684
+            ],
+            "toHome": 45
+          }
+        ],
+        "correct": true,
+        "order": "B before A"
+      },
+      "uncorrectedWeightedExits": "69494822062831251951715988557879505860583/2389048511939985891812141758992436157792",
+      "weighedSource": 43
+    },
+    "11/94/4": {
+      "complete": {
+        "chain": [
+          {
+            "fromHome": 45,
+            "payerCredit": 1977,
+            "payerPage": 3958,
+            "recipientCredit": 1992,
+            "recipientPage": 4040,
+            "ticket": [
+              45,
+              0,
+              661
+            ],
+            "toHome": 66
+          }
+        ],
+        "correct": true,
+        "order": "A before B"
+      },
+      "events": [
+        {
+          "payerCredit": 1993,
+          "payerPage": 3960,
+          "payload": 31,
+          "recipient": 45,
+          "recipientCredit": 1977,
+          "recipientPage": 3957,
+          "status": "matched",
+          "ticket": [
+            26,
+            0,
+            656
+          ]
+        },
+        {
+          "payerCredit": 2496,
+          "payerPage": 4468,
+          "payload": 31,
+          "recipient": 66,
+          "recipientCredit": 1994,
+          "recipientPage": 4044,
+          "status": "matched",
+          "ticket": [
+            43,
+            2,
+            658
+          ]
+        }
+      ],
+      "sourceRegistersWithheld": {
+        "chain": [
+          {
+            "fromHome": 45,
+            "payerCredit": 1977,
+            "payerPage": 3958,
+            "recipientCredit": 1992,
+            "recipientPage": 4040,
+            "ticket": [
+              45,
+              0,
+              661
+            ],
+            "toHome": 66
+          }
+        ],
+        "correct": true,
+        "order": "A before B"
+      },
+      "uncorrectedWeightedExits": "172237323163437958335383951552030867247559/2389048511939985891812141758992436157792",
+      "weighedSource": 4
+    },
+    "11/94/43": {
+      "complete": {
+        "chain": [
+          {
+            "fromHome": 66,
+            "payerCredit": 1993,
+            "payerPage": 4043,
+            "recipientCredit": 1976,
+            "recipientPage": 3955,
+            "ticket": [
+              66,
+              2,
+              684
+            ],
+            "toHome": 45
+          }
+        ],
+        "correct": true,
+        "order": "B before A"
+      },
+      "events": [
+        {
+          "payerCredit": 1993,
+          "payerPage": 3960,
+          "payload": 31,
+          "recipient": 45,
+          "recipientCredit": 1977,
+          "recipientPage": 3957,
+          "status": "matched",
+          "ticket": [
+            26,
+            0,
+            656
+          ]
+        },
+        {
+          "payerCredit": 2495,
+          "payerPage": 4467,
+          "payload": 31,
+          "recipient": 66,
+          "recipientCredit": 1992,
+          "recipientPage": 4040,
+          "status": "matched",
+          "ticket": [
+            43,
+            2,
+            658
+          ]
+        }
+      ],
+      "sourceRegistersWithheld": {
+        "chain": [
+          {
+            "fromHome": 66,
+            "payerCredit": 1993,
+            "payerPage": 4043,
+            "recipientCredit": 1976,
+            "recipientPage": 3955,
+            "ticket": [
+              66,
+              2,
+              684
+            ],
+            "toHome": 45
+          }
+        ],
+        "correct": true,
+        "order": "B before A"
+      },
+      "uncorrectedWeightedExits": "69494822062831251951715988557879505860583/2389048511939985891812141758992436157792",
+      "weighedSource": 43
+    },
+    "11/hold/4": {
+      "complete": {
+        "chain": [
+          {
+            "fromHome": 45,
+            "payerCredit": 1977,
+            "payerPage": 3958,
+            "recipientCredit": 1992,
+            "recipientPage": 4040,
+            "ticket": [
+              45,
+              0,
+              661
+            ],
+            "toHome": 66
+          }
+        ],
+        "correct": true,
+        "order": "A before B"
+      },
+      "events": [
+        {
+          "payerCredit": 1993,
+          "payerPage": 3960,
+          "payload": 31,
+          "recipient": 45,
+          "recipientCredit": 1977,
+          "recipientPage": 3957,
+          "status": "matched",
+          "ticket": [
+            26,
+            0,
+            656
+          ]
+        },
+        {
+          "payerCredit": 2496,
+          "payerPage": 4468,
+          "payload": 31,
+          "recipient": 66,
+          "recipientCredit": 1994,
+          "recipientPage": 4044,
+          "status": "matched",
+          "ticket": [
+            43,
+            2,
+            658
+          ]
+        }
+      ],
+      "sourceRegistersWithheld": {
+        "chain": [
+          {
+            "fromHome": 45,
+            "payerCredit": 1977,
+            "payerPage": 3958,
+            "recipientCredit": 1992,
+            "recipientPage": 4040,
+            "ticket": [
+              45,
+              0,
+              661
+            ],
+            "toHome": 66
+          }
+        ],
+        "correct": true,
+        "order": "A before B"
+      },
+      "uncorrectedWeightedExits": "172237323163437958335383951552030867247559/2389048511939985891812141758992436157792",
+      "weighedSource": 4
+    },
+    "11/hold/43": {
+      "complete": {
+        "chain": [
+          {
+            "fromHome": 66,
+            "payerCredit": 1993,
+            "payerPage": 4043,
+            "recipientCredit": 1976,
+            "recipientPage": 3955,
+            "ticket": [
+              66,
+              2,
+              684
+            ],
+            "toHome": 45
+          }
+        ],
+        "correct": true,
+        "order": "B before A"
+      },
+      "events": [
+        {
+          "payerCredit": 1993,
+          "payerPage": 3960,
+          "payload": 31,
+          "recipient": 45,
+          "recipientCredit": 1977,
+          "recipientPage": 3957,
+          "status": "matched",
+          "ticket": [
+            26,
+            0,
+            656
+          ]
+        },
+        {
+          "payerCredit": 2495,
+          "payerPage": 4467,
+          "payload": 31,
+          "recipient": 66,
+          "recipientCredit": 1992,
+          "recipientPage": 4040,
+          "status": "matched",
+          "ticket": [
+            43,
+            2,
+            658
+          ]
+        }
+      ],
+      "sourceRegistersWithheld": {
+        "chain": [
+          {
+            "fromHome": 66,
+            "payerCredit": 1993,
+            "payerPage": 4043,
+            "recipientCredit": 1976,
+            "recipientPage": 3955,
+            "ticket": [
+              66,
+              2,
+              684
+            ],
+            "toHome": 45
+          }
+        ],
+        "correct": true,
+        "order": "B before A"
+      },
+      "uncorrectedWeightedExits": "69494822062831251951715988557879505860583/2389048511939985891812141758992436157792",
+      "weighedSource": 43
+    }
+  }
+}

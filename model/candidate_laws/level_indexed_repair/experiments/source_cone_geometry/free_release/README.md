@@ -1,0 +1,30 @@
+# What would establish an inward pull?
+
+Start with an observer who can identify the same released probe twice, date the returns on its own calibrated clock, and distinguish a returning signal from time spent waiting at its reflector. A range at rest and a range after release can then test inward motion. A repeated comparison at independently surveyed areal radii can test the inverse-square dependence. The strength must be predicted from the source and entropy–area calibration before reading the fall.
+
+### Why test a release even after surveying the stationary shells?
+
+Observer 7's complete Level 3 books contain all 32 source-incidence patterns. A flat 3+1 chart realizes that table. A positive conformal change preserves the incidence comparisons. The following stronger control also keeps *all* the stationary readings listed below. It is a construction of candidate descriptions and additional ideal readings. The three shell radii are choices for this control. The native experiment measured the incidence table. [Level 3 observer records](../README.md)
+
+| Data available before release | Agreement of four example descriptions |
+|---|---|
+| Periods of stationary clocks at the centre and at radii 2, 3 and 5 | All run at the same rate in this comparison |
+| All light travel times between those stationary observers, with prompt reflection | Identical |
+| Circumferences and integrated proper radial lengths between the surveyed shells | Identical |
+| Initial inward **radar** acceleration after release from rest | Zero in one description, (1/4, 1/9, 1/25) in another, constant 1/4 in a third, outward in the fourth |
+
+These are deliberately competing descriptions *before* the Einstein balance or an independent free-motion reading is established. A proved exterior field equation restricts them. A physical null-focusing condition can also constrain conformal freedom. [Folkestad and Hernández-Cuenca](https://arxiv.org/abs/2106.09037)
+
+**Construction.** Use units with signal speed one. A central observer's clock supplies t in this chart. Write the alternative line element as Ω(r)² times the flat line element. At every enrolled radius rᵢ put Ω(rᵢ)=1. Light paths and their coordinate travel times agree with the flat chart. The central observer measures the reflecting event at radar radius r by half the round trip. A stationary circumference at rᵢ is 2πrᵢ. The proper radial length between two shells is the integral of Ω along that radius.
+
+Choose any finite list of distinct positive survey radii and desired inward release accelerations aᵢ. Around each rᵢ take a disjoint narrow interval of half-width wᵢ excluding the centre. Set H(x)=x²(1−x²)⁴/2 for |x|≤1 and zero outside. Add aᵢwᵢ H′((r−rᵢ)/wᵢ) to the baseline Ω=1. The factor remains positive for sufficiently small widths. H and its first three derivatives match at the outer endpoints, H vanishes at each endpoint and at zero, and H″(0)=1. Each half of each bump has zero integral, so every surveyed rod length is preserved exactly. At rᵢ the value of Ω is one and its derivative is aᵢ. The radial timelike geodesic equation in central radar coordinates is r″=−(1−r′²)Ω′/Ω. At release from rest the inward radar acceleration is therefore aᵢ. Even *exact* readings of these stationary instruments at any finite list of radii leave the release accelerations free. The result concerns those finite readings. A continuum lapse or a moving-observer balance adds information.
+
+### A finite reading on one observer’s clock
+
+Let d be the measured inward change in a tagged probe’s radar range in a duration T>0 on one observer's clock. Suppose each range has absolute error at most δ, the initial radial speed uncertainty is v, and the magnitude of the rate of change of radial acceleration in that radar description is at most J throughout the observation. The two position errors, initial drift and integrated change of acceleration give an error bound E = 2δ + vT + JT³/6 in displacement. Thus the initial inward radar acceleration lies between 2(d−E)/T² and 2(d+E)/T². A strictly positive lower bound distinguishes inward acceleration from a coasting or stationary control. The reader gives exact examples at and above the resolution threshold. If T also has an uncertainty, envelope the bounds over its entire calibrated interval. If comparing source-on and source-off readings, difference the two acceleration intervals including both error budgets. No synchronized remote clock occurs in this test.
+
+For the row comparison, radar acceleration must itself be related to the areal-radius free-probe observable of the static theorem, with calibration and error carried through. Independently establish the source's active energy, including pressure and support corrections, and use the entropy–area coefficient in the same units to predict the strength. A prediction from a complete theorem chain can count below instrument resolution. A flat chart, a counted stored unit, or an independently observed change of relay order alone leaves multiple release readings possible. [Independent source meter](../../cut_variance/source_telemetry/held_work/source_amplitude/scale_transfer/radial_prediction/during_window/annular_pairing/local_gate/switched/unknown_exposure/delivered/shared_source/consensus/boundary_survey/paired_gain/reciprocity/source/phase/README.md) · [Two-shell spatial and clock comparison](../../transverse_survey/focused_shell/annulus_clocks/README.md)
+
+[From the two measured balances to inward fall](BALANCES.md) gives the finite-error theorem. At zero residual and independently established mass length μ it gives a = μ/r². At nonzero residual it gives a strict, checkable margin for an inward reading. Applying it at a family of radii with the *same* independently measured μ tests the inverse-square law without fitting the pull. Run `lake env lean <path to ExteriorBalance.lean>` from the repository Lean environment.
+
+Run `python3 -ISB check.py` to replay observer 7's paid answers and chart checks, then the exact polynomial and finite-resolution controls. [Control values](controls.json)
