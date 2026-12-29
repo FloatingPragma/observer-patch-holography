@@ -90,9 +90,8 @@ There are finitely many strictly positive gaps, so a small enough
 change preserves the full order. This changes the ratio to any other
 unchanged class.
 
-A new measurement must constrain rates independently. One test would
-enrol a second periodic process, compare its returns at identified
-contacts and predict its accumulated cycles under changed traffic.
-The comparison would need to distinguish changes in transmission and
-changes in the instrument itself. Merely increasing the suffix until
-the order fits cannot supply that calibration.
+The [two-clock test](pilots/README.md) compares a reserve and a
+pumped sender at identified contacts. Both predict the extra mark
+on a return, even when the pumped sender counts an extra credit.
+They share one service rhythm. The duration of that rhythm still
+needs an independent calibration.

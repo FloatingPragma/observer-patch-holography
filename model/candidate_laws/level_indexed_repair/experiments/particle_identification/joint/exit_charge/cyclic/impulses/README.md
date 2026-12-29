@@ -12,6 +12,11 @@ entry sign names a source group. Its electric interpretation, a proper
 time standard and a mass measurement remain open. The final law has
 yet to be found.
 
+On a separate preparation, [two clocks](pilots/README.md) give the
+same extra mark for a turnaround. A [delayed launch](../../return_clock/two_products/order_balance/after_capture/README.md)
+changes which reference pairs with an already captured deposit.
+That limits what the pairing can say about the incoming mass.
+
 ## 2a · What the clocks distinguish
 
 Keep the [continuing chamber](../../return_clock/continuing_calibration/README.md)

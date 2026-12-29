@@ -93,6 +93,13 @@ def check(data):
         if arm == "dark":
             if device == "both":
                 assert decision == "dark"
+            if device == "S" and decision == "return":
+                # With P off the S drive can fund A through a side path.
+                pump, link = {(0, 19): (22, 17), (13, 50): (55, 48)}[a, s]
+                assert [v for issue, v in books[pump] if issue][:6].count(link) == 2
+                assert books[link][:3] == [(False, pump), (False, pump), (True, a)]
+                assert books[a][:2] == [(False, link), (True, m)]
+                assert books[m][:4] == [(False, a), (True, tip), (False, tip), (True, c)]
             continue
 
         late = int(arm == "return")
@@ -158,6 +165,10 @@ def verify():
     totals = check(big) + check(data["1"])
     assert [totals["both", r, r] for r in ("direct", "return", "dark")] == [42] * 3
     assert totals["S", "dark", "return"] == 12
+    assert totals["P", "return", "direct"] == 24
+    assert totals["early", "return", "dark"] == 42
+    assert totals["skip", "return", "direct"] == 24
+    assert sum(count for key, count in totals.items() if len(key) == 3) == 756
     assert (totals["extra", 0], totals["extra", 1]) == (12, 30)
     return totals
 
