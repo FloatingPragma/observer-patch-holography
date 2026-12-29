@@ -34,6 +34,20 @@ def mount(base):
     raise ValueError("No separated mounting")
 
 
+def extend_arms(base):
+    """Keep the original routes and pick the first outward two-contact extension."""
+    graph = {int(u): row[0] for u, row in base["books"].items()}
+    d = M["M"]["distances"](graph, base["origin"], 8)
+    arms = mount(base)
+    used = set()
+    for _, path in arms:
+        v, w = min((v, w) for v in graph[path[-1]] if d.get(v) == 7
+                   for w in graph[v] if d.get(w) == 8 and {v, w}.isdisjoint(used))
+        path.extend([v, w])
+        used.update((v, w))
+    return arms
+
+
 def settings():
     for key in ("3", "202"):
         for seed in (1477, 2411):
