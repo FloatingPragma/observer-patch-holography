@@ -90,3 +90,26 @@ def test_common_reference_includes_the_changed_hand():
     assert literal_eval(counts) == {
         "prepared": 160, ("V", False): 638, ("Z", False): 382, ("Z", True): 256,
     }
+
+
+def test_five_contact_upper_bound():
+    exclusions, = isolated("composite/maximum.py")
+    bounds, pairs, centres = literal_eval(exclusions)
+    assert bounds == [(0, 297), (6, 552), (12, 762), (18, 510), (24, 726), (30, 225)]
+    assert pairs == [(2, 24), (3, 24), (4, 3), (5, 12)]
+    assert centres == 45
+
+
+def test_five_contact_reunion():
+    rows = [tuple(map(int, row.split())) for row in isolated("composite/reunion.py")]
+    assert rows == [
+        (32674362, 32676953, 32676930, 32676940, 32676958, 1),
+        (32674394, 32674425, 32674412, 32674430, 32674402, 2),
+        (32676894, 32670721, 32670726, 32676864, 33358336, 1),
+        (32676938, 32676887, 32676884, 32676880, 32676882, 2),
+        (33360896, 32674323, 33360908, 32674332, 32674326, 2),
+        (33360904, 32674381, 33360946, 32674382, 32674392, 1),
+    ] * 2
+    assert isolated("composite/spheres.py") == [
+        "1 0 0 0 0", "2 4 556 32 0", "3 0 31 3044 0", "4 4300 8739 0 28",
+    ]

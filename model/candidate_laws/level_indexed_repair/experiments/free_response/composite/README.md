@@ -16,6 +16,11 @@ Its identification with electric charge remains open.
 different freedom to assign its sign. The Level 3 guide admits competing
 readings at fixed W. A Level 4 guide forces the pattern in the tested class.
 
+[Five contacts](RANGE.md) is the farthest the two tasks can meet
+with all signed changes within one contact of their receiver on this
+meter. Four readers identify the intended launch with two marks.
+Changing an opening can defeat that forecast.
+
 ## 1 · What comes together
 
 The [one-unit exclusion](../../particle_identification/charge/transfer/second/extension/MEETING.md)

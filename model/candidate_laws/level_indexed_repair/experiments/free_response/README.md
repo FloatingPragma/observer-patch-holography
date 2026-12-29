@@ -18,6 +18,12 @@ recovers the sign across every tested gap. A [neighbour can supply one
 grant](composite/DONORS.md) and give the same distant report. The change
 of its first door pays the difference on the common meter.
 
+On the [longer guide](composite/RANGE.md) the two tasks meet five
+contacts away with the full sign in the receiver and its neighbours.
+This is the maximum on the tested meter. The same receiver cannot
+collect both signs this way from sources at least two contacts away.
+A neutral launch fools every unmarked reporter within three contacts.
+
 The [release at 626](../particle_identification/families/production/guide_collision/free_exit/charge/after_capture/README.md)
 also separates a moving work deposit from a local signed reading.
 Here three signs give identical exterior payment counts and directions.
