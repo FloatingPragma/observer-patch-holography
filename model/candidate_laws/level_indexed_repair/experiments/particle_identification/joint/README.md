@@ -2,6 +2,8 @@
 
 **Start with what the inhabitants measure.** In the effective fields, the photon is one quantum of the surviving electromagnetic field. The electron is the lightest observed charged lepton with charge \(-e\), spin \(1/2\) and the electron rest energy. Take those laboratory identifications as the target. If Level 202 generates our history, its observers must be able to recover them. The preparation, the two tracks and the comparison below specify one way of testing that premise. [Standard Model](https://home.cern/science/physics/standard-model/) · [Electroweak fields](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-standard-model.pdf) · [Particle conditions](../../../../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex#L1357)
 
+On the gravity team’s source-removal flight, a [tracked release and three independently priced stations](source_removal_probe/README.md) distinguish capture at a vacancy from immediate re-emission at an occupied target on its first receipt.
+
 ## A prediction on one clock
 
 Let Ada prepare identical, narrowly tuned pulses and a freely recoiling target at rest in her measured frame. Bea reports the outgoing bearing and measured spectrum of the scattered light. A charged-track detector reports the recoil direction, kinetic work and charge sign. Associate the appropriate records by coincidence, with accidental matches measured by shifting the time windows. Compare the incoming and outgoing spectral line centres using the **same frequency reference** on Ada’s clock. A period here is the reciprocal of a measured frequency. Two isolated arrival dates cannot supply it.
