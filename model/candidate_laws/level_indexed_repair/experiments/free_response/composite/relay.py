@@ -1,0 +1,86 @@
+"""Two paid returns at an ordinary junction, with native reader credits."""
+
+import gzip
+import json
+from pathlib import Path
+import runpy
+import sys
+
+HERE = Path(__file__).resolve().parent
+cross = runpy.run_path(str(HERE / "cross.py"))
+contacts = cross["contacts"]
+ARCHIVE = HERE / "relay.json.gz"
+
+
+def others(u, last):
+    doors = contacts(u)
+    at = doors.index(last)
+    return doors[(at + 1) % 3], doors[(at + 2) % 3]
+
+
+def stations(old, paths):
+    edges = old.copy()
+    # Make the common arm and the neutral arm each spend eight extra tickets.
+    for path in paths[:2]:
+        home = path[-1]
+        a, b = others(home, edges[home])
+        first, second = others(a, home)
+        assert not {a, b, first, second}.intersection(edges)
+        edges.update({home: a, a: first, first: a, second: a, b: home})
+    junction = paths[2][-2]
+    one, two = others(junction, edges[junction])
+    assert {one, two} == {paths[2][-1], paths[3][-1]}
+    edges[junction] = one
+    for donor in (one, two):
+        for leaf in others(donor, junction):
+            edges[leaf] = donor
+    assert all(cross["lab"]["study"]["working"](u) and v in contacts(u)
+               for u, v in edges.items())
+    return edges
+
+
+def readers(names, paths):
+    p, d, k, v = (names[i] for i in (32676930, 32676953, 32674341, 32674355))
+    return [(path[-1], reader) for path in paths[2:] for reader in (d, k, v)] + [(p, paths[2][-2])]
+
+
+def collect(width):
+    echo = runpy.run_path(str(HERE / "echo.py"))
+    engine = echo["engine"]
+    data, rosters = {}, [{}, {}]
+    for key, names, old, paths in cross["mounts"]():
+        b, u, d = (names[i] for i in (32674360, 32674367, 32676953))
+        edges = stations(old, paths)
+        raw, layouts = cross["screens"](echo["law"], edges, width)
+        for priority, roster in enumerate(rosters):
+            screen = layouts[priority]
+            rows = data[f"{key}/{priority}"] = []
+            for prep in (u, b):
+                cases = {}
+                for i, pair in enumerate(readers(names, paths)):
+                    cold, ids = engine["opening"](screen, raw, names, edges, {b}, pair=pair)
+                    base = echo["grant"](cold, ids, [prep]).advance()
+                    assert base.settled
+                    donors = sorted(set(edges) - {d}) if i == 0 else [path[-1] for path in paths[1:]]
+                    for y in donors:
+                        launch = echo["grant"](base, ids, [paths[0][-1], y]).advance()
+                        assert launch.settled
+                        books, a, other, grants = echo["report"](launch, ids, roster)
+                        row = cases.setdefault(y, [books, grants, []])
+                        assert row[:2] == [books, grants]
+                        row[2].append((a, other))
+                rows.append(cases)
+    return dict(rosters=rosters, data=data)
+
+
+if __name__ == "__main__":
+    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
+        raise SystemExit("Enable assertions. Use --record only for a new archive.")
+    data = collect(4)
+    assert len(data["data"]) == 6 and data == collect(7)
+    raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
+    if sys.argv[1:]:
+        with ARCHIVE.open("xb") as out:
+            out.write(gzip.compress(raw, mtime=0))
+    assert gzip.decompress(ARCHIVE.read_bytes()) == raw
+    print("Ordinary returns and their controls reproduced at both collar widths.")

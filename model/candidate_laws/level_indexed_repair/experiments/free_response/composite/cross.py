@@ -54,23 +54,29 @@ def mounts():
         yield key, names, edges, paths
 
 
-def collect(width):
+def screens(law, edges, width):
     from dataclasses import replace
     import numpy as np
+
+    cover = set(edges)
+    for _ in range(width):
+        cover.update({j for i in cover for j in contacts(i)})
+    mesh = law.native_map(cover)
+    ids = {2 * h + lane: 2 * i + lane for i, h in enumerate(mesh.names) for lane in (0, 1)}
+    ordered = np.sort(mesh.near, axis=1)
+    ordered[ordered == mesh.sink] = -1
+    return ids, (replace(mesh, priority=ordered), mesh)
+
+
+def collect(width):
     echo = runpy.run_path(str(HERE / "echo.py"))
     engine, law = echo["engine"], echo["law"]
     data, rosters = {}, [{}, {}]
     for key, names, edges, paths in mounts():
         b, u, t, d = (names[i] for i in (32674360, 32674367, 32676958, 32676953))
-        cover = set(edges)
-        for _ in range(width):
-            cover.update({j for i in cover for j in contacts(i)})
-        mesh = law.native_map(cover)
-        raw_ids = {2 * h + lane: 2 * i + lane for i, h in enumerate(mesh.names) for lane in (0, 1)}
-        ordered = np.sort(mesh.near, axis=1)
-        ordered[ordered == mesh.sink] = -1
+        raw_ids, layouts = screens(law, edges, width)
         for priority, roster in enumerate(rosters):
-            screen = mesh if priority else replace(mesh, priority=ordered)
+            screen = layouts[priority]
             cold, ids = engine["opening"](screen, raw_ids, names, edges, {b}, pair=(t, d))
             rows = data[f"{key}/{priority}"] = []
             for prep in (u, b):
