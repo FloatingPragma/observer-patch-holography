@@ -43,3 +43,5 @@ On the fresh opening 1502 all three slopes equal $h$. Its contrast is $h(1-u-v)=
 Run the independent reader with `python3 -ISB read.py` and the native reacquisition with `python3 -IB acquire.py`. [Native comparison records](books.json.gz)
 
 An independent motion measurement can turn these three regional entropy readings into a [held prediction for lensing](motion_and_light/README.md) on a weak static spherical reference. Surveying area and volume gives a separate check of the same prediction even before the physical entropy conversion is known.
+
+The [full interior and boundary detectors](regional_algebra/INTERIOR.md) give opposite sign predictions on one preparation. A [shell-volume survey](shell_survey/README.md) eliminates the unobserved core from the geometrical test. Two fresh [first-exit and boundary-turn measurements](exit_aperture/README.md) cannot reconstruct the historical entropy on these preparations.

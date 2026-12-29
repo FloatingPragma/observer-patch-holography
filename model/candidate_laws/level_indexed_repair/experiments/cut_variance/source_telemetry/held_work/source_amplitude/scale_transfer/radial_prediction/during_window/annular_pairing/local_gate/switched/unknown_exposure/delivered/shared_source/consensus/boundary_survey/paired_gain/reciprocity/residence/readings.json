@@ -1,0 +1,1528 @@
+{
+  "arms": {
+    "annulus/10/open": {
+      "endpointCreditSum": 36,
+      "equalGainNegativePairs": 73,
+      "originCoefficients": {},
+      "pathLengths": {
+        "1": 29,
+        "3": 9,
+        "5": 4,
+        "7": 2,
+        "9": 1,
+        "11": 3,
+        "13": 3,
+        "15": 1,
+        "27": 1,
+        "31": 1,
+        "35": 1,
+        "45": 1,
+        "111": 1
+      },
+      "secondFactorial": 18310,
+      "visits": 435
+    },
+    "annulus/10/reverse": {
+      "endpointCreditSum": 41,
+      "equalGainNegativePairs": 68,
+      "originCoefficients": {},
+      "pathLengths": {
+        "1": 29,
+        "3": 8,
+        "5": 7,
+        "7": 2,
+        "9": 3,
+        "11": 2,
+        "15": 1,
+        "17": 1,
+        "49": 1,
+        "53": 1,
+        "69": 1,
+        "81": 1
+      },
+      "secondFactorial": 17470,
+      "visits": 435
+    },
+    "annulus/10/shutter": {
+      "originCoefficients": {
+        "62": 3,
+        "91": -1,
+        "93": -1,
+        "157": -1
+      },
+      "pathLengths": {
+        "0": 1,
+        "1": 28,
+        "2": 1,
+        "3": 9,
+        "5": 4,
+        "7": 2,
+        "9": 1,
+        "11": 3,
+        "13": 2,
+        "15": 1,
+        "27": 1,
+        "28": 1,
+        "35": 1,
+        "45": 1,
+        "111": 1
+      },
+      "secondFactorial": 17982,
+      "visits": 420
+    },
+    "annulus/11/open": {
+      "endpointCreditSum": 36,
+      "equalGainNegativePairs": 73,
+      "originCoefficients": {},
+      "pathLengths": {
+        "1": 29,
+        "3": 9,
+        "5": 4,
+        "7": 2,
+        "9": 1,
+        "11": 3,
+        "13": 3,
+        "15": 1,
+        "27": 1,
+        "31": 1,
+        "35": 1,
+        "45": 1,
+        "111": 1
+      },
+      "secondFactorial": 18310,
+      "visits": 435
+    },
+    "annulus/11/reverse": {
+      "endpointCreditSum": 41,
+      "equalGainNegativePairs": 67,
+      "originCoefficients": {},
+      "pathLengths": {
+        "1": 29,
+        "3": 8,
+        "5": 7,
+        "7": 2,
+        "9": 2,
+        "11": 3,
+        "17": 2,
+        "33": 1,
+        "49": 1,
+        "59": 1,
+        "107": 1
+      },
+      "secondFactorial": 19462,
+      "visits": 435
+    },
+    "annulus/11/shutter": {
+      "originCoefficients": {
+        "62": 3,
+        "91": -1,
+        "93": -1,
+        "157": -1
+      },
+      "pathLengths": {
+        "0": 1,
+        "1": 28,
+        "2": 1,
+        "3": 9,
+        "5": 4,
+        "7": 2,
+        "9": 1,
+        "11": 3,
+        "13": 2,
+        "15": 1,
+        "27": 1,
+        "28": 1,
+        "35": 1,
+        "45": 1,
+        "111": 1
+      },
+      "secondFactorial": 17982,
+      "visits": 420
+    },
+    "baseline/0/open": {
+      "endpointCreditSum": 31,
+      "equalGainNegativePairs": 75,
+      "originCoefficients": {},
+      "pathLengths": {
+        "1": 27,
+        "3": 10,
+        "5": 3,
+        "7": 2,
+        "9": 1,
+        "11": 3,
+        "13": 2,
+        "15": 2,
+        "17": 2,
+        "19": 1,
+        "27": 1,
+        "35": 1,
+        "49": 1,
+        "87": 1
+      },
+      "secondFactorial": 13950,
+      "visits": 435
+    },
+    "baseline/0/reverse": {
+      "endpointCreditSum": 42,
+      "equalGainNegativePairs": 64,
+      "originCoefficients": {},
+      "pathLengths": {
+        "1": 29,
+        "3": 9,
+        "5": 7,
+        "7": 1,
+        "9": 3,
+        "11": 2,
+        "15": 1,
+        "23": 2,
+        "37": 1,
+        "43": 1,
+        "147": 1
+      },
+      "secondFactorial": 26494,
+      "visits": 435
+    },
+    "baseline/0/shutter": {
+      "originCoefficients": {
+        "62": 3,
+        "91": -1,
+        "157": -1,
+        "231": -1
+      },
+      "pathLengths": {
+        "0": 1,
+        "1": 28,
+        "2": 1,
+        "3": 8,
+        "5": 3,
+        "7": 3,
+        "9": 2,
+        "11": 2,
+        "13": 1,
+        "15": 3,
+        "18": 1,
+        "25": 1,
+        "27": 1,
+        "35": 1,
+        "87": 1
+      },
+      "secondFactorial": 11666,
+      "visits": 380
+    }
+  },
+  "perEdgeChanges": {
+    "open": [
+      [
+        0,
+        3,
+        0,
+        -2
+      ],
+      [
+        3,
+        10,
+        2,
+        -1
+      ],
+      [
+        10,
+        25,
+        1,
+        0
+      ]
+    ],
+    "reverse": [
+      [
+        0,
+        3,
+        0,
+        -2
+      ],
+      [
+        0,
+        5,
+        0,
+        2
+      ],
+      [
+        0,
+        7,
+        0,
+        1
+      ],
+      [
+        3,
+        10,
+        2,
+        -2
+      ],
+      [
+        5,
+        14,
+        -2,
+        1
+      ],
+      [
+        7,
+        16,
+        -1,
+        1
+      ],
+      [
+        10,
+        23,
+        2,
+        0
+      ],
+      [
+        14,
+        29,
+        -1,
+        0
+      ],
+      [
+        14,
+        31,
+        0,
+        1
+      ],
+      [
+        16,
+        29,
+        -2,
+        1
+      ],
+      [
+        16,
+        33,
+        1,
+        0
+      ],
+      [
+        29,
+        48,
+        -1,
+        -1
+      ],
+      [
+        31,
+        46,
+        -2,
+        0
+      ],
+      [
+        31,
+        50,
+        1,
+        0
+      ],
+      [
+        40,
+        63,
+        2,
+        -2
+      ],
+      [
+        40,
+        65,
+        -2,
+        0
+      ],
+      [
+        46,
+        71,
+        0,
+        -1
+      ],
+      [
+        48,
+        73,
+        -1,
+        0
+      ],
+      [
+        48,
+        75,
+        2,
+        0
+      ],
+      [
+        63,
+        88,
+        1,
+        0
+      ],
+      [
+        63,
+        90,
+        1,
+        -1
+      ],
+      [
+        65,
+        92,
+        0,
+        -1
+      ],
+      [
+        71,
+        96,
+        -1,
+        1
+      ],
+      [
+        71,
+        100,
+        2,
+        -1
+      ],
+      [
+        77,
+        100,
+        0,
+        1
+      ],
+      [
+        90,
+        123,
+        1,
+        0
+      ],
+      [
+        92,
+        123,
+        1,
+        -1
+      ],
+      [
+        92,
+        127,
+        0,
+        -2
+      ],
+      [
+        94,
+        127,
+        0,
+        1
+      ],
+      [
+        96,
+        131,
+        -1,
+        0
+      ],
+      [
+        123,
+        160,
+        1,
+        0
+      ],
+      [
+        127,
+        164,
+        1,
+        0
+      ],
+      [
+        135,
+        170,
+        0,
+        2
+      ],
+      [
+        166,
+        209,
+        0,
+        -1
+      ],
+      [
+        170,
+        215,
+        -2,
+        1
+      ]
+    ]
+  },
+  "postprocessedMark": {
+    "0.9": -0.001481870159,
+    "0.99": 0.000813405672
+  },
+  "rateCycleReceipts": {
+    "fixed10": {
+      "edges": [
+        {
+          "issueAndReceiptCredits": [
+            [
+              2413,
+              2178
+            ],
+            [
+              2177,
+              2411
+            ]
+          ],
+          "issueAndReceiptEntries": [
+            [
+              4492,
+              4205
+            ],
+            [
+              4204,
+              4487
+            ]
+          ],
+          "localDifferences": [
+            -2,
+            1
+          ],
+          "programme": "annulus/10/open",
+          "stations": [
+            13,
+            4
+          ],
+          "tickets": [
+            [
+              13,
+              1,
+              693
+            ],
+            [
+              4,
+              0,
+              676
+            ]
+          ]
+        },
+        {
+          "issueAndReceiptCredits": [
+            [
+              2178,
+              1939
+            ],
+            [
+              1938,
+              2176
+            ]
+          ],
+          "issueAndReceiptEntries": [
+            [
+              4206,
+              3921
+            ],
+            [
+              3920,
+              4201
+            ]
+          ],
+          "localDifferences": [
+            -2,
+            1
+          ],
+          "programme": "annulus/10/open",
+          "stations": [
+            4,
+            15
+          ],
+          "tickets": [
+            [
+              4,
+              1,
+              676
+            ],
+            [
+              15,
+              1,
+              661
+            ]
+          ]
+        },
+        {
+          "issueAndReceiptCredits": [
+            [
+              1939,
+              1877
+            ],
+            [
+              1876,
+              1938
+            ]
+          ],
+          "issueAndReceiptEntries": [
+            [
+              3922,
+              3731
+            ],
+            [
+              3730,
+              3919
+            ]
+          ],
+          "localDifferences": [
+            -1,
+            1
+          ],
+          "programme": "annulus/10/open",
+          "stations": [
+            15,
+            30
+          ],
+          "tickets": [
+            [
+              15,
+              2,
+              661
+            ],
+            [
+              30,
+              0,
+              618
+            ]
+          ]
+        },
+        {
+          "issueAndReceiptCredits": [
+            [
+              1877,
+              1858
+            ],
+            [
+              1857,
+              1876
+            ]
+          ],
+          "issueAndReceiptEntries": [
+            [
+              3732,
+              3730
+            ],
+            [
+              3729,
+              3729
+            ]
+          ],
+          "localDifferences": [
+            -1,
+            1
+          ],
+          "programme": "annulus/10/open",
+          "stations": [
+            30,
+            47
+          ],
+          "tickets": [
+            [
+              30,
+              1,
+              619
+            ],
+            [
+              47,
+              1,
+              624
+            ]
+          ]
+        },
+        {
+          "issueAndReceiptCredits": [
+            [
+              1858,
+              1970
+            ],
+            [
+              1969,
+              1857
+            ]
+          ],
+          "issueAndReceiptEntries": [
+            [
+              3731,
+              3902
+            ],
+            [
+              3901,
+              3728
+            ]
+          ],
+          "localDifferences": [
+            -1,
+            1
+          ],
+          "programme": "annulus/10/reverse",
+          "stations": [
+            47,
+            26
+          ],
+          "tickets": [
+            [
+              47,
+              2,
+              625
+            ],
+            [
+              26,
+              1,
+              644
+            ]
+          ]
+        },
+        {
+          "issueAndReceiptCredits": [
+            [
+              1970,
+              2413
+            ],
+            [
+              2412,
+              1969
+            ]
+          ],
+          "issueAndReceiptEntries": [
+            [
+              3903,
+              4491
+            ],
+            [
+              4490,
+              3900
+            ]
+          ],
+          "localDifferences": [
+            -1,
+            1
+          ],
+          "programme": "annulus/10/reverse",
+          "stations": [
+            26,
+            13
+          ],
+          "tickets": [
+            [
+              26,
+              2,
+              645
+            ],
+            [
+              13,
+              0,
+              693
+            ]
+          ]
+        }
+      ],
+      "entryIntervals": {
+        "4": [
+          [
+            4204,
+            4205
+          ],
+          [
+            4201,
+            4206
+          ]
+        ],
+        "13": [
+          [
+            4490,
+            4491
+          ],
+          [
+            4487,
+            4492
+          ]
+        ],
+        "15": [
+          [
+            3920,
+            3921
+          ],
+          [
+            3919,
+            3922
+          ]
+        ],
+        "26": [
+          [
+            3901,
+            3902
+          ],
+          [
+            3900,
+            3903
+          ]
+        ],
+        "30": [
+          [
+            3730,
+            3731
+          ],
+          [
+            3729,
+            3732
+          ]
+        ],
+        "47": [
+          [
+            3729,
+            3730
+          ],
+          [
+            3728,
+            3731
+          ]
+        ]
+      },
+      "uncancelledLocalIntervals": [
+        [
+          4,
+          2176,
+          2177
+        ],
+        [
+          13,
+          2411,
+          2412
+        ]
+      ]
+    },
+    "fixed11": {
+      "edges": [
+        {
+          "issueAndReceiptCredits": [
+            [
+              2413,
+              2178
+            ],
+            [
+              2177,
+              2411
+            ]
+          ],
+          "issueAndReceiptEntries": [
+            [
+              4492,
+              4205
+            ],
+            [
+              4204,
+              4487
+            ]
+          ],
+          "localDifferences": [
+            -2,
+            1
+          ],
+          "programme": "annulus/11/open",
+          "stations": [
+            13,
+            4
+          ],
+          "tickets": [
+            [
+              13,
+              1,
+              693
+            ],
+            [
+              4,
+              0,
+              676
+            ]
+          ]
+        },
+        {
+          "issueAndReceiptCredits": [
+            [
+              2178,
+              1939
+            ],
+            [
+              1938,
+              2176
+            ]
+          ],
+          "issueAndReceiptEntries": [
+            [
+              4206,
+              3921
+            ],
+            [
+              3920,
+              4201
+            ]
+          ],
+          "localDifferences": [
+            -2,
+            1
+          ],
+          "programme": "annulus/11/open",
+          "stations": [
+            4,
+            15
+          ],
+          "tickets": [
+            [
+              4,
+              1,
+              676
+            ],
+            [
+              15,
+              1,
+              661
+            ]
+          ]
+        },
+        {
+          "issueAndReceiptCredits": [
+            [
+              1939,
+              1877
+            ],
+            [
+              1876,
+              1938
+            ]
+          ],
+          "issueAndReceiptEntries": [
+            [
+              3922,
+              3731
+            ],
+            [
+              3730,
+              3919
+            ]
+          ],
+          "localDifferences": [
+            -1,
+            1
+          ],
+          "programme": "annulus/11/open",
+          "stations": [
+            15,
+            30
+          ],
+          "tickets": [
+            [
+              15,
+              2,
+              661
+            ],
+            [
+              30,
+              0,
+              618
+            ]
+          ]
+        },
+        {
+          "issueAndReceiptCredits": [
+            [
+              1877,
+              1858
+            ],
+            [
+              1857,
+              1876
+            ]
+          ],
+          "issueAndReceiptEntries": [
+            [
+              3732,
+              3730
+            ],
+            [
+              3729,
+              3729
+            ]
+          ],
+          "localDifferences": [
+            -1,
+            1
+          ],
+          "programme": "annulus/11/open",
+          "stations": [
+            30,
+            47
+          ],
+          "tickets": [
+            [
+              30,
+              1,
+              619
+            ],
+            [
+              47,
+              1,
+              624
+            ]
+          ]
+        },
+        {
+          "issueAndReceiptCredits": [
+            [
+              1858,
+              1970
+            ],
+            [
+              1969,
+              1857
+            ]
+          ],
+          "issueAndReceiptEntries": [
+            [
+              3731,
+              3902
+            ],
+            [
+              3901,
+              3728
+            ]
+          ],
+          "localDifferences": [
+            -1,
+            1
+          ],
+          "programme": "annulus/11/reverse",
+          "stations": [
+            47,
+            26
+          ],
+          "tickets": [
+            [
+              47,
+              2,
+              625
+            ],
+            [
+              26,
+              1,
+              644
+            ]
+          ]
+        },
+        {
+          "issueAndReceiptCredits": [
+            [
+              1970,
+              2413
+            ],
+            [
+              2412,
+              1969
+            ]
+          ],
+          "issueAndReceiptEntries": [
+            [
+              3903,
+              4491
+            ],
+            [
+              4490,
+              3900
+            ]
+          ],
+          "localDifferences": [
+            -1,
+            1
+          ],
+          "programme": "annulus/11/reverse",
+          "stations": [
+            26,
+            13
+          ],
+          "tickets": [
+            [
+              26,
+              2,
+              645
+            ],
+            [
+              13,
+              0,
+              693
+            ]
+          ]
+        }
+      ],
+      "entryIntervals": {
+        "4": [
+          [
+            4204,
+            4205
+          ],
+          [
+            4201,
+            4206
+          ]
+        ],
+        "13": [
+          [
+            4490,
+            4491
+          ],
+          [
+            4487,
+            4492
+          ]
+        ],
+        "15": [
+          [
+            3920,
+            3921
+          ],
+          [
+            3919,
+            3922
+          ]
+        ],
+        "26": [
+          [
+            3901,
+            3902
+          ],
+          [
+            3900,
+            3903
+          ]
+        ],
+        "30": [
+          [
+            3730,
+            3731
+          ],
+          [
+            3729,
+            3732
+          ]
+        ],
+        "47": [
+          [
+            3729,
+            3730
+          ],
+          [
+            3728,
+            3731
+          ]
+        ]
+      },
+      "uncancelledLocalIntervals": [
+        [
+          4,
+          2176,
+          2177
+        ],
+        [
+          13,
+          2411,
+          2412
+        ]
+      ]
+    },
+    "pairedReverse": {
+      "edges": [
+        {
+          "issueAndReceiptCredits": [
+            [
+              1991,
+              1988
+            ],
+            [
+              1987,
+              1989
+            ]
+          ],
+          "issueAndReceiptEntries": [
+            [
+              3894,
+              4004
+            ],
+            [
+              4003,
+              3889
+            ]
+          ],
+          "localDifferences": [
+            -2,
+            1
+          ],
+          "programme": "annulus/11/reverse",
+          "stations": [
+            14,
+            29
+          ],
+          "tickets": [
+            [
+              14,
+              0,
+              635
+            ],
+            [
+              29,
+              2,
+              672
+            ]
+          ]
+        },
+        {
+          "issueAndReceiptCredits": [
+            [
+              1988,
+              1914
+            ],
+            [
+              1913,
+              1986
+            ]
+          ],
+          "issueAndReceiptEntries": [
+            [
+              4005,
+              3882
+            ],
+            [
+              3881,
+              4000
+            ]
+          ],
+          "localDifferences": [
+            -2,
+            1
+          ],
+          "programme": "annulus/11/reverse",
+          "stations": [
+            29,
+            48
+          ],
+          "tickets": [
+            [
+              29,
+              0,
+              673
+            ],
+            [
+              48,
+              2,
+              656
+            ]
+          ]
+        },
+        {
+          "issueAndReceiptCredits": [
+            [
+              1914,
+              1844
+            ],
+            [
+              1843,
+              1913
+            ]
+          ],
+          "issueAndReceiptEntries": [
+            [
+              3883,
+              3703
+            ],
+            [
+              3702,
+              3880
+            ]
+          ],
+          "localDifferences": [
+            -1,
+            1
+          ],
+          "programme": "annulus/11/reverse",
+          "stations": [
+            48,
+            73
+          ],
+          "tickets": [
+            [
+              48,
+              0,
+              657
+            ],
+            [
+              73,
+              2,
+              620
+            ]
+          ]
+        },
+        {
+          "issueAndReceiptCredits": [
+            [
+              1844,
+              1803
+            ],
+            [
+              1802,
+              1842
+            ]
+          ],
+          "issueAndReceiptEntries": [
+            [
+              3704,
+              3582
+            ],
+            [
+              3581,
+              3699
+            ]
+          ],
+          "localDifferences": [
+            -2,
+            1
+          ],
+          "programme": "annulus/10/reverse",
+          "stations": [
+            73,
+            50
+          ],
+          "tickets": [
+            [
+              73,
+              0,
+              620
+            ],
+            [
+              50,
+              2,
+              593
+            ]
+          ]
+        },
+        {
+          "issueAndReceiptCredits": [
+            [
+              1803,
+              1852
+            ],
+            [
+              1851,
+              1801
+            ]
+          ],
+          "issueAndReceiptEntries": [
+            [
+              3583,
+              3706
+            ],
+            [
+              3705,
+              3578
+            ]
+          ],
+          "localDifferences": [
+            -2,
+            1
+          ],
+          "programme": "annulus/10/reverse",
+          "stations": [
+            50,
+            31
+          ],
+          "tickets": [
+            [
+              50,
+              0,
+              594
+            ],
+            [
+              31,
+              2,
+              618
+            ]
+          ]
+        },
+        {
+          "issueAndReceiptCredits": [
+            [
+              1852,
+              1991
+            ],
+            [
+              1990,
+              1851
+            ]
+          ],
+          "issueAndReceiptEntries": [
+            [
+              3707,
+              3893
+            ],
+            [
+              3892,
+              3704
+            ]
+          ],
+          "localDifferences": [
+            -1,
+            1
+          ],
+          "programme": "annulus/10/reverse",
+          "stations": [
+            31,
+            14
+          ],
+          "tickets": [
+            [
+              31,
+              0,
+              619
+            ],
+            [
+              14,
+              2,
+              634
+            ]
+          ]
+        }
+      ],
+      "entryIntervals": {
+        "14": [
+          [
+            3892,
+            3893
+          ],
+          [
+            3889,
+            3894
+          ]
+        ],
+        "29": [
+          [
+            4003,
+            4004
+          ],
+          [
+            4000,
+            4005
+          ]
+        ],
+        "31": [
+          [
+            3705,
+            3706
+          ],
+          [
+            3704,
+            3707
+          ]
+        ],
+        "48": [
+          [
+            3881,
+            3882
+          ],
+          [
+            3880,
+            3883
+          ]
+        ],
+        "50": [
+          [
+            3581,
+            3582
+          ],
+          [
+            3578,
+            3583
+          ]
+        ],
+        "73": [
+          [
+            3702,
+            3703
+          ],
+          [
+            3699,
+            3704
+          ]
+        ]
+      },
+      "uncancelledLocalIntervals": [
+        [
+          14,
+          1989,
+          1990
+        ],
+        [
+          29,
+          1986,
+          1987
+        ],
+        [
+          50,
+          1801,
+          1802
+        ],
+        [
+          73,
+          1842,
+          1843
+        ]
+      ]
+    }
+  },
+  "sourceDifferences": {
+    "open": {
+      "credit": [],
+      "entry": []
+    },
+    "reverse": {
+      "credit": [
+        [
+          209,
+          2034,
+          1
+        ],
+        [
+          209,
+          2035,
+          -1
+        ],
+        [
+          215,
+          1672,
+          -1
+        ],
+        [
+          215,
+          1673,
+          1
+        ]
+      ],
+      "entry": [
+        [
+          209,
+          4087,
+          2
+        ],
+        [
+          209,
+          4088,
+          -2
+        ],
+        [
+          215,
+          3374,
+          -1
+        ],
+        [
+          215,
+          3376,
+          -1
+        ],
+        [
+          215,
+          3377,
+          2
+        ]
+      ]
+    }
+  }
+}
