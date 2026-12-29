@@ -8,6 +8,10 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "families/chiral_count/check.py",
+    "families/chiral_count/running.py",
+    "families/chiral_count/support.py",
+    "energy/recoil/equal_impulse/locality/read.py",
     "photon/charged_target/winding/read.py",
     "photon/charged_target/winding/visibility.py",
     "photon/charged_target/winding/consensus/read.py",

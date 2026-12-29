@@ -1,0 +1,25 @@
+# Two coupling slopes can count the charged fields
+
+There is a second way to distinguish the ordinary lepton sector from the charged-octet competitor. Two **one-sided bounds** on inclusive gauge response suffice. They do not require an absolute electric-charge ceiling or a measurement of the strong running. If both hold at a common scale, the active integer-charge Weyl spectrum has **exactly three** $(1,2)_{-1/2}$ and **exactly three** $(1,1)_{+1}$. Its other fields can only be electrically neutral weak singlets. Both the masses and the basis of the three copies remain free.
+
+### What two measurements would force
+
+Use the [global group, anomaly saturation and three-quark-family premises](README.md) at a common unbroken scale. Subtract the known scalar and quark contributions. Let $I$ be the residual Weyl weak Dynkin index including colour multiplicities, and $S=\mathrm{Tr}\,Y^2$ its summed squared hypercharge including both weak and colour multiplicities. It is sufficient to establish
+$$
+ I < 5/2,\qquad S < 13/2 .
+$$
+The three ordinary lepton assignments give $I=3/2$ and $S=9/2$. Unknown vectorlike fractional pairs in addition to the three quark families spend positive budget and cancel from the anomaly equations. Bounds on the total residual therefore bound the remaining integer-charge sector as well.
+
+In an ordinary four-dimensional one-loop response with exactly one complex Higgs doublet, the three quark families give weak index $9/2$ and squared hypercharge $11/2$. Define the signs by $\beta(g_W)=-b_2g_W^3/(16\pi^2)$ and $\beta(g_Y)=c_Yg_Y^3/(16\pi^2)$ at this order. The conditions become **$b_2>5/2$ and $c_Y<49/6$**. The ordinary spectrum gives $19/6$ and $41/6$ respectively. Thus the detector need not reproduce either ordinary value exactly. With additional positive scalar contributions, bounds in these same directions after subtracting only the known scalar give conservative Weyl bounds.
+
+An observer comparison would measure independently normalized weak and hypercharge interactions at several calibrated momentum transfers, in the same threshold window. The inferred slopes of $1/g_W^2$ and $1/g_Y^2$ against $\log\mu$ are $b_2/(8\pi^2)$ and $-c_Y/(8\pi^2)$, respectively, at one loop. Match the charge units to $Q=T_3+Y$, use independent reference currents, and propagate uncertainties from thresholds, higher orders and the measurement of momentum. The allowed intervals must stay on the required side of *both* limits. A one-loop fit that inserts the unknown lepton content in calibrating either coupling would use the conclusion as a premise. Above-threshold anomaly saturation by the active four-dimensional fields is a separate condition. No such common-scale pair of slopes has been extracted from the Level 202 books. In particular, two separately prepared weak probes yielded identical downstream records at all 48 matched settings, including the source and pilot controls. Their common total-admission response supplies no independent weak versus hypercharge normalization. [Native response of the two probes](../../joint/weak_weights/colour_blind/README.md)
+
+### Why the bounds suffice
+
+The integer-charge sector has zero colour triality. Its smallest possible nonsinglet colour dimension is eight. A coloured weak doublet would already contribute at least four units to $I$. Every weak multiplet of isospin $3/2$ or greater contributes at least five. Only colourless doublets and triplets can therefore contribute to the mixed weak–hypercharge anomaly.
+
+A triplet has index two and would exhaust the budget for nonsinglets. Its hypercharge is integral, so its anomaly $2Y$ cannot cancel the quarks' $+3/4$. For doublets alone, their half-integral hypercharges must sum to $-3/2$. The number of doublets is odd and at most four, hence **one or three**. If there is one, $Y=-3/2$ and the doublet costs $9/2$ in $S$. If there are three, their cost $2\sum Y_i^2$ is at least $3/2$, attained by three $-1/2$ assignments. The next possibility costs at least $11/2$.
+
+In either case the gravitational anomaly requires the weak singlets to supply total hypercharge $+3$. Each such component has integer charge $q=Y$ and $q^2-q\ge0$. Its first nonzero value is two. Thus the singlets cost at least three in $S$. This excludes the one-doublet case and every three-doublet assignment except the minimum. The remaining singlet budget is strictly less than five, so $\sum(q^2-q)<2$. Every component has $q=0$ or $+1$, and exactly three have $+1$. An eight-dimensional or larger charged colour multiplet cannot fit in those three components. This gives the stated spectrum including signs and multiplicities.
+
+Both cutoffs matter. Adding a pair of oppositely charged weak singlets to the ordinary solution reaches $S=13/2$ while $I=3/2$. Adding conjugate weak doublets of $Y=\pm1/2$ reaches $I=5/2$ while $S=11/2$. Both additions preserve the anomaly sums. Three different positive Yukawa couplings, three identical ones and zero couplings share these indices. Inferring the mass eigenstates requires a separate measurement. [Exact spectra and boundary cases](running.py)

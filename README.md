@@ -510,13 +510,13 @@ The [paper index](paper/README.md) adds the companion papers on
   list what a law has to establish.
 - **The particle spectrum.** The holographic observers on the level 202 sphere
   have to detect the particles we detect, with the same charges and masses. The
-  theorems give the algebra of the Standard Model forces for a supplied
-  response of the ports and say which lasting patterns observers can tell
-  apart. Observers trace one work unit through a collision and measure its bent
-  path. In a mounted chamber they distinguish two freely moving packets before
-  release and predict their unequal recoil from their shapes.
-  Identifying individual photons and determining rest-mass ratios of different
-  charged leptons remain open. The
+  gauge and anomaly equations [require three ordinary lepton assignments](model/candidate_laws/level_indexed_repair/experiments/particle_identification/families/chiral_count/RUNNING.md)
+  given three quark families and two bounds on how the weak and hypercharge
+  couplings run. Testing those premises requires common-scale measurements.
+  Observers trace one work unit through a collision. In a mounted chamber they distinguish
+  two free packets and predict their unequal recoil from their shapes.
+  Identifying individual photons requires a quantum electromagnetic response.
+  Distinguishing the electron from heavier leptons requires rest masses. The
   [particle register](model/candidate_laws/level_indexed_repair/experiments/particle_identification/README.md)
   gives the measurements and controls.
 - **The 31 OpenWave criteria.** [OpenWave](https://github.com/openwave-labs/openwave)
