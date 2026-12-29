@@ -1,5 +1,7 @@
 # What particles can Level 202 observers identify?
 
+[Two calibrated counts at observer 32670725](photon/charged_target/converted_pair/witness_charge/README.md) identify exactly one effective work deposit at X among arbitrary nonnegative funding at six sites. In a separate [nine-pair collision test](families/pairs/work/collision/README.md), three apparent family matches move with the labels while every pairing releases the same work.
+
 **A localized unit of work moves through the ordinary unforced runs.** Observers record it leaving, returning, leaving in another direction and returning again on complete Levels 0–3 and the bounded Level 202 opening. In the Level 202 patch this also happens when only one transferable unit remains. This supplies a natural excitation to test for particle properties. [Matched tickets, observer clocks and natural returns](joint/pair_line/return_scan/natural/README.md)
 
 On the known contact chart, an [unforced information front](propagation/ordinary_front/README.md) reached 234 receivers as early as the law permits. Local pilot payments date the arrivals. An [isolated return](joint/pair_line/return_scan/natural/information/README.md) carried previously unknown source information to a receiver 95 contacts away in 95 services, the minimum even on the complete contact chart. This is a direct resemblance to propagation at a limiting speed, with physical clock rates and distances still to be established.

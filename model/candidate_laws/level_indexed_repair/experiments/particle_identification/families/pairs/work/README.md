@@ -17,6 +17,8 @@ Both physical collars reproduce all 80 settings, including the original 40 overl
 
 ## A task at one common receiver
 
+[Crossing each deposit with each of three probe donors](collision/README.md) yields an outgoing payment on all nine settings. A single-bit readout selects three matches, which move when the probe alphabet is changed.
+
 The distinguishing deposits can be compared without assigning different work weights to different arrival sites.
 
 Can the distinguishing deposit perform the same task after capture, even when the work is read at the very same address? Physical guides were parked beyond the three measured capture sites. Every earlier flight word through clearance agreed with the inventory experiment. Each run then queried a chosen subset of the three sites by depositing one unit at each selected site. The three routes use 6, 3 and 7 transfers. They share the last physical payer, register \(8F+29\), and receiver, register \(8F+18\). The receiver starts empty. A final fixed grant there tests whether it can perform one task for the independent payee at \(8F+23\).
