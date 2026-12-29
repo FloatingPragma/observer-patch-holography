@@ -27,4 +27,15 @@ theorem linearWork (M K s : ℝ) (positive : 0 < K)
   have h : M*K = 0 := by nlinarith [one,two]
   exact (mul_eq_zero.mp h).resolve_right (ne_of_gt positive)
 
+/-- Two unchanged masses traversing the same speed interval can be compared
+using work alone. d is their common change in Lorentz factor. -/
+theorem matchedCoastRatio (M N d W V : ℝ) (other : N ≠ 0) (change : d ≠ 0)
+    (first : W = M * d) (second : V = N * d) : W / V = M / N := by
+  rw [first, second]
+  field_simp
+
+/-- A measurement on a second interval can check the first mass ratio. -/
+theorem secondCoastInterval (M N d e : ℝ) :
+    (M*d)*(N*e) = (N*d)*(M*e) := by ring
+
 end ObserverInertia
