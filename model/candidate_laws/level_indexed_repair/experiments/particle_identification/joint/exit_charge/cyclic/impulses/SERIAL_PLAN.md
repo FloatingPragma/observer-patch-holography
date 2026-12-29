@@ -27,3 +27,14 @@ Laboratory clearance separates the releases. It supplies no duration.
    constant rates along locally maximizing paths for the enclosed ticks on
    a single flight or across this series. Name the hypotheses separately.
    A credit count needs an independent duration test.
+
+## Transfer after reading the Level 202 results
+
+The three stations at positions 0, 3, 5 resolve every entry sign and
+adding position 4 resolves all 24 sources on this one recording, even
+with only credit parities. Freeze those two panels on the complete
+Level 1 mounting with the same grants. Allow its ordinary exterior to
+change the returns. Check all 729 initial hands against the first 48
+known grants. Report any remaining ties without choosing a new panel.
+On the original collars, interchange entries 68 and 69 to test the
+predicted equality of the exterior and change of the interior clocks.
