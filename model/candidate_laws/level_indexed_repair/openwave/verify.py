@@ -41,6 +41,7 @@ def run():
         f"{SIGNED_RETURN}/sign_preparation/read.py",
         f"{SIGNED_RETURN}/field_reversal/read.py",
         f"{SIGNED_RETURN}/field_reversal/read_trigger.py",
+        f"{SIGNED_RETURN}/field_reversal/common_receiver/read.py",
         f"{SIGNED_RETURN}/delay_bracket/read.py",
         f"{SIGNED_RETURN}/delay_bracket/outer_read.py",
         f"{SIGNED_RETURN}/delay_bracket/roundtrips.py",

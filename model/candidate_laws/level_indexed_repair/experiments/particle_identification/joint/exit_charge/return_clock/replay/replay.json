@@ -90,6 +90,28 @@
           "value": "+1, -1"
         }
       ]
+    },
+    {
+      "label": "Send both releases through the same receiver",
+      "evidence": "../field_reversal/common_receiver/README.md",
+      "substrate": "Match the paid task prices after both launches. Reverse the exterior current, let a pilot clear, then release station 33363969 to pay 33360896.",
+      "observer": "Across the two stations the signed totals stay +⅓ and −⅓ relative to their own openings. On both launches 33360896 receives −⅓ at the shared crossing.",
+      "clock": "Match the science issue and receipt after the pilot clears. The receiver’s earlier entries still distinguish the two launches.",
+      "reading": "Reversing the current changes the receiver’s next payee identically for both regional signs. Quiet controls with preset doors reproduce each route. The sign of the regional total does not distinguish the response.",
+      "values": [
+        {
+          "label": "Next payee, inward current, either sign",
+          "value": "32674305"
+        },
+        {
+          "label": "Next payee, outward current, either sign",
+          "value": "33360903"
+        },
+        {
+          "label": "Signed change at the shared receiver",
+          "value": "−⅓ / −⅓"
+        }
+      ]
     }
   ]
 }

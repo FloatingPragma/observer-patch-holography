@@ -1,0 +1,30 @@
+# Reversing a neighbouring current at the same receiver
+
+**At the same 33363969→33360896 crossing, a field reversal switches the next payment of 33360896 from a ring neighbour to an exterior neighbour. It does so for both regional signs.** The regional readings stay at +⅓ and −⅓ through the crossing in this mounting. The signed amount arriving at 33360896 is −⅓ in both cases. The observed change of direction can therefore be attributed to the apparatus on these preparations. [Earlier common passage](../../common_passage/README.md) · [Field and signed-release controls](../README.md)
+
+### 2a and 2b · Which two histories can the observers compare?
+
+Let A be 33363969 and B be 33360896. One source pays 33358336, which pays A. The other source pays 32674305, which pays B, which pays A. Each actual launch prefix agrees word for word with the earlier common-passage records. In the original installation B's earlier payment on the negative release changes its ready door. Here the positive preparation advances B's initial door by one, and both preparations set the other **previously idle** doors so the entire purchased panel matches once A receives. On a separate copy, a task at each of the three doors measures the holding and which door would pay first. All reported sites give the same holdings and ready doors across signs at this cut. Other chart sites have the same untouched preparation. B's historical notebooks distinguish the launches.
+
+The regional reading is the sum at A and B measured relative to **that launch's own independently priced opening**. At the loaded cut A reads +⅓ relative to either opening. B reads zero on the positive launch and −⅔ on the negative launch. The only extra spendable unit is at A. A's later payment to B changes their signed readings by +⅓ and −⅓, respectively. This accounts for the same directed transfer on both releases. The difference between the regional sums was already present before A paid. [Task calibration](../../METER.md) · [Raw prices, unprimed experiment](carriage.json.gz)
+
+While A is held, a pair of exterior observers, Y (33360903, adjacent to B) and X (33360900), take two grants. Two to Y produce Y→X, two to X give X→Y. In both cases each ends with one holding. The two sides log the payment and a six-observer survey on **each** adjacent face verifies the reversed orientation. Give Y the same additional pilot grant each time. Depending on the preceding current it either pays B or sends the pilot past B. In both arms the pilot clears at the same empty catcher before A resumes. At this cut, every reported holding agrees across all field settings. The paid task at B already predicts its next payee. Let the native law run freely for its next two payments.
+
+| Mounting | Actual field ticket | Raw regional sums at the common crossing, positive / negative preparation | Next payee of B on both preparations | Returns to A, positive / negative |
+|---|---|---|---|---|
+| Original loaded B, no priming grant | X→Y | +⅓ / −⅓ | Ring neighbour 32674305 | 0 / 0 |
+| Same | Y→X | +⅓ / −⅓ | Exterior Y | 0 / 0 |
+| One common priming grant at B | X→Y | +⅓ / −⅓ | Exterior Y | 0 / 0 |
+| Same | Y→X | +1 / +⅓ | A | 1 / 1 |
+
+In the unprimed mounting, B's two ready doors have equal offsets on the calibrated regional meter. Its change of next payee preserves both launch signs without subtracting a pilot signal. In the primed mounting, B initially sends that extra grant along the same four-contact route into vacant 32670726. The field pilot now advances B to its return door on Y→X, contributing **+⅔ to both regional sums before A pays**. An independent control starting A with one fewer holding keeps the launch and pilot tickets, measures that same +⅔ and gives no later free payout. Subtracting this measured pilot contribution recovers the two launch signs. The raw regional sums in the last row have the same sign. [Primed returns and controls](books.json.gz)
+
+Quietly placing one grant at X and one at Y, with the actual outward or inward payer's door preset to its post-payment setting, reproduces the respective pilot and both later payment destinations. Each control's six-observer surveys show zero field change before the pilot. A third quiet setting keeps both original doors. In every mode the vacant-A control stops after the pilot. Thus the pilot can turn B, but the science release supplies the common A→B payment. The sign-by-field difference in B's **unsigned** routing response is zero on both mountings. The forty runs include these controls and repeat on two physical collars.
+
+### What the matched panels imply
+
+On each fixed field mounting, the positive and negative histories reach A with equal holdings and ready doors. Under common subsequent grants and mounted payment requests, the [finite mechanical response argument](../../../../../matter/signed/repeated_incidence/closed_leads/README.md) then gives the same future payment destinations, success or refusal, and funding prices for these two preparations. This covers the return detector at B, including an adaptive choice based on its fresh mechanical outputs alone. For the measured unrestricted continuation only one surplus can pay next. The acquired tickets verify its destination directly. Where several payers compete, extend the argument only under matched service choices. [Common-route continuation and limits](../../../../../photon/direction/README.md)
+
+The historical donor, B's older receipt counts or a controller that queries those records can distinguish the preparations and choose a different later operation. The experiment leaves open a preparation with opposite *transported* gains on one contact, or a detector coupling to another independently measured degree of freedom. Electric charge and an electromagnetic impulse remain uncalibrated on this apparatus.
+
+Run `python3 -IBS read.py` to check the bilateral tickets, both face surveys, paid task panels and controls. Run `python3 -IB acquire.py` with the native dependencies to reacquire both archives on collars three and six. [Reader](read.py) · [Acquisition](acquire.py)
