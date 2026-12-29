@@ -8,6 +8,10 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "propagation/ordinary_front/single_issue/unprepared/read.py",
+    "propagation/ordinary_front/single_issue/unprepared/natural_read.py",
+    "propagation/ordinary_front/single_issue/absorbers/recombine/circulation/read.py",
+    "families/mass_contrast/check.py",
     "propagation/ordinary_front/single_issue/absorbers/flight_time/fastest_routes/read.py",
     "propagation/ordinary_front/single_issue/absorbers/flight_time/read.py",
     "propagation/ordinary_front/single_issue/absorbers/flight_time/levels.py",
@@ -165,6 +169,7 @@ READERS = (
     "joint/pair_line/kinematics.py",
     "joint/pair_line/two_angles.py",
     "joint/pair_line/return_scan/read.py",
+    "joint/pair_line/return_scan/speed/read.py",
     "joint/pair_line/return_scan/natural/read.py",
     "joint/pair_line/return_scan/natural/information/read.py",
     "photon/charged_target/converted_pair/witness_charge/read.py",
@@ -244,6 +249,7 @@ READERS = (
     "propagation/ordinary_front/single_issue/read.py",
     "propagation/ordinary_front/single_issue/absorbers/read.py",
     "propagation/ordinary_front/single_issue/absorbers/common_receiver/read.py",
+    "propagation/ordinary_front/single_issue/absorbers/common_receiver/signed_face/read.py",
     "propagation/ordinary_front/single_issue/absorbers/common_receiver/enclosure.py",
     "propagation/ordinary_front/single_issue/absorbers/levels.py",
     "propagation/ordinary_front/radar/read.py",
@@ -261,6 +267,9 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "propagation/ordinary_front/single_issue/unprepared/acquire.py",
+    "propagation/ordinary_front/single_issue/unprepared/natural.py",
+    "propagation/ordinary_front/single_issue/absorbers/recombine/circulation/capture.py",
     "propagation/ordinary_front/single_issue/absorbers/flight_time/fastest_routes/acquire.py",
     "propagation/ordinary_front/single_issue/absorbers/flight_time/acquire.py",
     "propagation/ordinary_front/single_issue/absorbers/recombine/faces.py",
@@ -359,12 +368,14 @@ ACQUISITIONS = (
     "joint/pair_line/ring/acquire.py",
     "joint/pair_line/sign_selection/acquire.py",
     "joint/pair_line/return_scan/acquire.py",
+    "joint/pair_line/return_scan/speed/acquire.py",
     "joint/pair_line/return_scan/natural/acquire.py",
     "joint/pair_line/return_scan/natural/information/capture.py",
     "photon/charged_target/converted_pair/witness_charge/acquire.py",
     "propagation/ordinary_front/acquire.py",
     "propagation/ordinary_front/single_issue/capture.py",
     "propagation/ordinary_front/single_issue/absorbers/capture.py",
+    "propagation/ordinary_front/single_issue/absorbers/common_receiver/signed_face/acquire.py",
     "propagation/ordinary_front/single_issue/absorbers/common_receiver/pilot.py",
     "propagation/ordinary_front/radar/acquire.py",
     "propagation/ordinary_front/work/acquire.py",

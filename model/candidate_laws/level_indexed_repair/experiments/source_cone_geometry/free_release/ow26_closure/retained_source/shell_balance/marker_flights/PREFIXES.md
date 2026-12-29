@@ -1,0 +1,3 @@
+# Test the same reporters at the address-reading cuts
+
+Repeat the frozen A/B/C single-grant test at checkpoints 0, 9, 12, 18, 23 of the first original exterior caller and 17, 18 of the second. Compare every forming pulse with its published exterior words before stopping. Test all three launch locations on A, AB, AC and the blank, with and without a source mark. Count both reporters on each shot. At each single reporter count which different sources it can hear on separate siblings of the identical preparation and checkpoint, especially B and C. One reporter observing B on one such copy and C on another does not require a shared clock, a broadcast or a return signal.

@@ -1,0 +1,5 @@
+# Does the returning mark require a resident at each landmark?
+
+**Frozen comparison.** Reconstruct the near AC opening immediately before admission 16, including the previous four exterior sweeps and fifteen ordinary grants at W. Test four independent copies, with B and C occupied, only B vacant, only C vacant, or both vacant. Keep every observer's earlier notebook, local credit, ready door and the next service lane. Make a vacancy by withholding one resident on the copy, parking it at the inert collector to preserve the total budget. This is a supplied preparation intervention. No ordinary ticket announces this removal.
+
+Admit just one fresh grant at W, then allow unrestricted ordinary settlement. Forecast the measured route up to its first divergence. B vacant should terminate at its first receipt at edge 27. With B occupied and C vacant the first 55 edges should repeat and C should retain the last payment. With both occupied W should receive the combined mark at edge 76 on its own receipt 27. Repeat unmarked, with the usual B/C labels and with those two labels exchanged. Compare both physical collars.

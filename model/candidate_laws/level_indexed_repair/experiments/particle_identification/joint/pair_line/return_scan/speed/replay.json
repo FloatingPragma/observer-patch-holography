@@ -1,0 +1,66 @@
+{
+  "id": "reflected-flight-race",
+  "title": "Did the return from X slow the probe?",
+  "rows": [
+    "OW-02",
+    "OW-30"
+  ],
+  "preparation": "Park the verified optical catch at X. On matched copies, have J release a direct probe or receive its probe back from X first. Fund one additional reference at J.",
+  "scope": "Native receipt order after contact with the weighed X. Rest masses need calibrated physical energies, free propagation and elapsed times.",
+  "frames": [
+    {
+      "label": "Withhold the reference",
+      "substrate": "The probe may leave J directly or first reverse on J→X→J.",
+      "observer": "Both preparations pay the science inlet of 32670726. Diverting the optical deposit stops the reversal at X.",
+      "clock": "The receiver records one receipt in each successful one-probe control and zero in the missed return.",
+      "reading": "A separate clock grant after a miss can itself pay the science inlet. One receipt cannot identify the funding.",
+      "values": [
+        {
+          "label": "Successful probe",
+          "value": "1 receipt"
+        },
+        {
+          "label": "Miss without clock",
+          "value": "0 receipts"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Race three reference paths",
+      "substrate": "Keep the same 12-contact science guide. Give J a second grant and set the reference to 10, 12 or 14 contacts.",
+      "observer": "32670726 receives from the reference first at 10 and the science inlet first at 14. With equal lengths, priority selects its first receipt.",
+      "clock": "Receiver credits 1 and 2 order the arrivals. Reversing inlet priority changes their order only for the 12-contact reference.",
+      "reading": "The direct and previously reflected preparations give the same three-way timing comparison.",
+      "values": [
+        {
+          "label": "First at 10",
+          "value": "Reference"
+        },
+        {
+          "label": "First at 14",
+          "value": "Science"
+        }
+      ],
+      "evidence": "books.json.gz"
+    },
+    {
+      "label": "Calibrate the mass comparison",
+      "substrate": "An elastic backward return would reduce projectile total energy from E to fE. The race would compare the transit time ratio R on a shared free flight distance.",
+      "observer": "If a separate measurement gives f=1/3, massless and E/4 projectile-rest-energy accounts predict R=1 and R=√(15/7).",
+      "clock": "The numerical ratio needs calibrated travel times and release and detector delays.",
+      "reading": "If both transit times lie between 10 and 14 common units, the E/4 account fails. The archive supplies paid-contact counts and inlet order. The physical bracket and energy fraction remain open.",
+      "values": [
+        {
+          "label": "Conditional upper R",
+          "value": "7/5"
+        },
+        {
+          "label": "E/4 rival",
+          "value": "1.464"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}
