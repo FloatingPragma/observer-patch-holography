@@ -64,4 +64,25 @@ given a common probe at X on the filled and vacant openings. -/
 theorem whole_handoff {a b : ℤ} (turn : a+b= -8) :
     -3-a=0 ↔ a= -3 ∧ b= -5 := by omega
 
+/-- Absolute *sharp total* charges measured in integer thirds. The
+smaller nonzero B charge fixes a lower bound on D without any one-cell
+assumption on B or D. Each product can contribute at most three thirds. -/
+theorem smaller_standard {b d x n : ℤ}
+    (hb : 0 < b) (small : b < d) (ratio : 3*d < 2*x)
+    (bounded : x ≤ 3*n) : 2 ≤ n := by omega
+
+/-- Bezout coefficients for the reduced magnitude ratio p/q force q to
+divide D's total charge in thirds. -/
+theorem denominator_standard {p q u v b d : ℤ}
+    (reduced : u*p+v*q=1) (ratio : q*b=p*d) : q ∣ d := by
+  refine ⟨u*b+v*d, ?_⟩
+  calc
+    d = (u*p+v*q)*d := by rw [reduced, one_mul]
+    _ = u*(p*d) + q*(v*d) := by ring
+    _ = q*(u*b+v*d) := by rw [← ratio]; ring
+
+theorem half_standard {b d x n : ℤ}
+    (hd : 0 < d) (half : d=2*b) (ratio : x=3*d)
+    (bounded : x ≤ 3*n) : 6 ≤ x ∧ 2 ≤ n := by omega
+
 end OPH.CatchCharge

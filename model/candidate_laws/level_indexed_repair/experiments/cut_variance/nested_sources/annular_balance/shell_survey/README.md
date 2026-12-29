@@ -35,4 +35,6 @@ $$F_5=-15x-16y+15z+24w,\qquad F_7=-11x-11y+9z+12w.$$
 
 The counts force $5F_7-3F_5=-10x-7y-12w\le0$. A negative first reading forces a negative second reading. The physical interpretation of this entropy asks for a negative first and a positive second. At least one aggregate mismatch in entropy-contrast units therefore has magnitude at least $(5+3v)\ln(3)/8$, greater than $5\ln(3)/8$. Independently weighting the first launch adds zero here. This excludes the stated four-gain calibration. Observer-specific sampling efficiency, source-dependent visibility and measured boundary motion need their own tests. [Machine-checked bound](Shells.lean)
 
+A [transverse light survey](radar_area/README.md) bounds a round shell's area with a prompt return and two angles. On opening 1525, [288 tagged radial returns](../regional_algebra/stock/parity/ranging/README.md) reach identified markers; changing the relays’ service pace erases all measured contrasts on 0's receipt clock.
+
 Run `python3 -ISB read.py` to verify the [receipt comparison](read.py) and `python3 -IB acquire.py` with NumPy to repeat the [settlements](acquire.py).

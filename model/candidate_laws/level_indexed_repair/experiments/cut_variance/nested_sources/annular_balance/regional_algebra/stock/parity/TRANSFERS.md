@@ -26,4 +26,6 @@ Nine settings have $d=1$, four have $d=2$ and three have $d=3$. The additive con
 
 The source slopes follow from the archived journals and their exposure weights. Testing gravity also requires a reproducible physical preparation change, an independent shell measurement, the physical entropy identification and a common independently calibrated conversion on this opening. Reweighting an archive alone leaves every recorded range unchanged. If the shell reconstruction itself depends nonlinearly on the ensemble, measure its derivative directly before using the per-setting prediction. Equal grant counts control total historical funding. Grant locations and active stresses can differ.
 
+[Observer 0’s tagged echo survey](ranging/README.md) tests three directions on these same sixteen preparations. A [transverse area bound](../../../shell_survey/radar_area/README.md) gives an independent route using a prompt light return and two calibrated angles.
+
 Run `python3 -ISB transfers.py` to check the funding transfers and observer 0's affirmative reading.
