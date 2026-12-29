@@ -163,3 +163,43 @@ def test_six_stripe_joint_orbit_and_two_challenges():
         "books": 9432, "openings": 144, (1, 0): 36, (1, 1): 84, (1, 2): 24,
         (2, 0): 18, (2, 1): 48, (2, 2): 6,
     }
+
+
+def test_directional_changes_and_ambiguous_returns():
+    traffic = run_path(str(ROOT / "traffic.py"))
+    stats, ties = traffic["audit"]()
+    assert stats == {
+        (1, "correct"): 86, (1, "wrong"): 29, (1, "unknown"): 29,
+        (2, "correct"): 59, (2, "wrong"): 66, (2, "unknown"): 19,
+        "all four": 2, ("double", True): 36, ("other", False): 108,
+    }
+    assert ties["returns", False] == (8, 76, 12, 12)
+    assert ties["returns", True] == (12, 41, 12, 12)
+    assert ties["forward", True] == (12, 39, 12, 12)
+    assert ties["earlier", False] == (0, 0, 0, 0)
+    # A missing closing issue cannot certify the third receipt group.
+    assert traffic["detect"]([3, 0, 3, 4, 1, 5], []) is None
+    assert traffic["detect"]([3, 0, 3, 4, 1, 5, 2], []) is True
+
+
+def test_adjacent_changes_after_detector_selection():
+    traffic = run_path(str(ROOT / "traffic.py"))
+    stats, ties = traffic["audit"](True)
+    assert stats == {
+        (1, "correct"): 117, (1, "wrong"): 43, (1, "unknown"): 128,
+        (2, "correct"): 91, (2, "wrong"): 129, (2, "unknown"): 68,
+        "all four": 0, ("double", True): 71, ("double", None): 1,
+        ("other", False): 208, ("other", True): 6, ("other", None): 2,
+    }
+    assert ties["returns", False] == (18, 136, 27, 27)
+    assert ties["returns", True] == (26, 89, 26, 26)
+    assert ties["forward", True] == (25, 82, 25, 25)
+    assert ties["earlier", False] == (0, 0, 0, 0)
+
+    # Check the contacts with the chart addresses, independently of chart steps.
+    lab = traffic["run"]["moving"]["lab"]
+    _, xy, _ = lab["chart"](202, 0)
+    panel = traffic["run"]["probe"]["rim"](202, 0)
+    adjacent = {(x, xy[h]) for x, u in panel.items() if not u % 2 and x != (0, 0)
+                for h in lab["discs"]["near"](u // 2) if xy[h] in panel}
+    assert {edge for edge, _, _ in traffic["run"]["trials"](True)} == adjacent

@@ -12,6 +12,9 @@ These are readings of [level-indexed repair v0.1](../../../SPEC.md).
 The final law remains open. The experiment changes the
 preparation alone. It establishes recurring joint motion
 and a selective response on this contact chart.
+[When nearby traffic changes](TRAFFIC.md), even
+the complete prefixes at both later readers can
+agree with two different launches.
 [Plan](MOVING_PLAN.md) · [Reader and proof checks](moving.py) ·
 [Native acquisition](moving_run.py) · [Books](moving.json.gz)
 

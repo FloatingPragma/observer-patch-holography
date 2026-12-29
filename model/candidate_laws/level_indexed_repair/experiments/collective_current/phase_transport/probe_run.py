@@ -35,7 +35,7 @@ def rim(level, rotation, radius=3):
 
 
 def capture(template, design, reverse, stop, *, radius=3, hands=HANDS,
-            counts=(1, 1, 2, 2), changes=SOURCES):
+            counts=(1, 1, 2, 2), changes=SOURCES, tilts=()):
     from engine import Settlement, VERSION
 
     assert VERSION == "level_indexed_repair/0.1"
@@ -64,6 +64,9 @@ def capture(template, design, reverse, stop, *, radius=3, hands=HANDS,
                 hand[u] = (hand[u] + sign) % 3
             stock[by_position[r]] -= sign
             stock[by_position[x]] += sign
+    for point, direction in tilts:
+        u = by_position[point]
+        hand[u] = (hand[u] + direction) % 3
     assert all(1 <= stock[u] <= 4 for u in by_position.values())
     bank = Settlement(replace(a, hand=hand, stock=stock, priority=priority))
     bank.advance(limit=stop, reverse=reverse)
