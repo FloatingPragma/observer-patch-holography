@@ -8,6 +8,9 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "joint/exit_charge/return_clock/two_products/order_balance/read.py",
+    "joint/exit_charge/return_clock/two_products/crossover/read.py",
+    "families/common_capture/missing.py",
     "families/common_capture/read.py",
     "families/common_capture/masses.py",
     "families/common_capture/parent_prices.py",
@@ -200,6 +203,9 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "joint/exit_charge/return_clock/two_products/order_balance/acquire.py",
+    "joint/exit_charge/return_clock/two_products/order_balance/continuation.py",
+    "joint/exit_charge/return_clock/two_products/crossover/acquire.py",
     "families/common_capture/acquire.py",
     "matter/exchange/signed_y/acquire.py",
     "families/face_returns/acquire.py",
