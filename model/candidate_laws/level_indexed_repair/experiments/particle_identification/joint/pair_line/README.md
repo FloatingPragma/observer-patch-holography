@@ -4,6 +4,8 @@ Level 202 observers can independently prepare two localized changes with opposit
 
 An independent [two-angle recoil measurement](TWO_ANGLES.md) could establish whether the incident radiation is massless and weigh the target on the same energy scale. It requires the measured outgoing energies and a free elastic target.
 
+[Two backward returns](return_scan/README.md) use one link to test the pulse and target masses. Complete Levels 0 and 1 reproduce the paid detector responses. The three directed prices at the junction form a cycle that excludes every instantaneous energy assignment which decreases on all three returns.
+
 ### The individual preparations
 
 Start each of six sites on a hexagon with one resident. Its onward catcher starts empty. Let S and T have the same previously measured stock coefficient \(q\), equal to +1 or −1 in the native inventory modulo three. Independently supply one additional unit at S, and prepare T with one fewer resident. Before the first payment, S's cheapest task costs zero additional grants and T's costs two. Each cost one on the quiet opening. With either switch alone only its own price and signed reading change. With both switches the signed differences are \(+q\) at S and \(-q\) at T. The vacancy is a prepared missing resident. Its ability to move as a free antiparticle has no support in this measurement. [Charge calibration](../../charge/README.md) · [Independent price calibration](../../charge/circulation/repetition/README.md)
