@@ -1,5 +1,7 @@
 # A prepaid signed packet reaches a disjoint receiving region
 
+With [two distant work counters per branch](modes/README.md), the same signed work reading can now be followed whole through either downstream exit. An extra payment leaves two equally signed deposits.
+
 **A positive or negative ternary reading and one immediately payable job move together to a different region of the Level 202 static ring.** After the second transfer, every station has its reference holding and ready door except X, which can spend one extra unit. X alone holds the full signed difference. Observer records in the launch region still identify its history. [Native trials and paid task offers](books.json.gz) · [Independent reader](read.py)
 
 ### 1, 2a and 2b · What moves

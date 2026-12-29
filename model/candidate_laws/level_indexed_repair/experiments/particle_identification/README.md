@@ -1,6 +1,6 @@
 # What particles can Level 202 observers identify?
 
-A [prepaid charged packet](photon/static_response/mass_support/charged_probe/packet/README.md) reaches a disjoint receiver on ordinary service. One subsequent hit from either of two neighbours buys the same two outgoing jobs. The receiver can account for the work and for the signed change left at the incident payer.
+A [prepaid charged packet](photon/static_response/mass_support/charged_probe/packet/README.md) reaches a disjoint receiver on ordinary service. One subsequent hit from either of two neighbours buys the same two outgoing jobs. A [separately calibrated terminal meter](photon/static_response/mass_support/charged_probe/packet/modes/README.md) follows signed work whole through either free exit. Both impact deposits carry the same measured +½.
 
 On the Level 202 ring, two ordinary work receivers [predict the complete signed circulation and its reversal under a moved collector](photon/static_response/mass_support/mixed_response/README.md). [Seven face receivers](photon/static_response/mass_support/one_grant/solenoidal/face_response/README.md) and [both signs of a charged probe](photon/static_response/mass_support/charged_probe/README.md) test electromagnetic interpretations on this same apparatus.
 
