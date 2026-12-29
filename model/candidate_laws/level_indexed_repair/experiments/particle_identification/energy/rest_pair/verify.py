@@ -64,6 +64,7 @@ if __name__ == "__main__":
             "optical_x/phase.py",
             "optical_x/secondary/read.py",
             "optical_x/coast/read.py",
+            "optical_x/impulse/read.py",
         ):
             run_path(str(HERE / script), run_name="__main__")
         controls()
@@ -92,5 +93,9 @@ if __name__ == "__main__":
         )
         subprocess.run(
             [sys.executable, "-IB", str(HERE / "optical_x/coast/acquire.py")],
+            check=True,
+        )
+        subprocess.run(
+            [sys.executable, "-IB", str(HERE / "optical_x/impulse/acquire.py")],
             check=True,
         )

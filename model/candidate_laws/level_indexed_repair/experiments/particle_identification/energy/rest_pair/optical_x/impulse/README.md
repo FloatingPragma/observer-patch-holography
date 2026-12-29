@@ -1,0 +1,29 @@
+# Three inlet directions give X the same final work and different impulse requirements
+
+On the occupied 1940 capture, X received three payments from one physical neighbour and paid once through each of its three doors. We changed the inlet across matched copies of the same catch while keeping X's opening door fixed. After all three impacts X could do the same work, with the same next payee, as before. Exterior observers could still tell which inlet had been used. This distinguishes an exchange of payable work with the guide from a measurement of momentum acquired by the original optical target. [Single return and four calibrated jobs](../../../../../source_cone_geometry/free_release/recoil_target/optical_return/README.md) · [Earlier single-inlet series](../../../../photon/charged_target/converted_pair/rest_probe/BEARINGS.md)
+
+### What observers measured (1, 2a, 2b)
+
+X is 32676889, R is 32676866, L is 32676876 and D is 32676894. On each challenge the laboratory gives the enrolled feeder one grant and one release opportunity. X can answer once. The other stations retain their receipts. Nine challenges send three payments to X and three to each of the feeder's two exterior neighbours. Named peers sign every working contact. The first R→X→R matches the gravity team's actual return, including the original 1940 local dates. Later challenges use the mounted restrictions on which stations may issue. Nine source grants are recorded in each arm. [Plan](PLAN.md) · [Native records](books.json.gz)
+
+| Sole feeder to X | Actual turn at occupied X | Three-grant saving at each of these exterior observers |
+|---|---|---|
+| R | R, L, D | 32676871 and 32670725 |
+| L | R, L, D | 32670739 and 32676879 |
+| D | R, L, D | 32676891 and 32676893 |
+
+On separately retained copies, each observer bids to pay all three of its neighbours. At X the price starts and finishes at three grants. Each feeder station can now buy its own full turn for two grants against three originally. At X the matched vacant control catches the first probe, pays only R and L, and finishes facing D. Direct loading reproduces the occupied three-exit sequence. Both source senses and both physical collars agree on every bid and ticket in these measurements.
+
+**A held guide control.** Three direct grants at each of the four exterior sites that had received nothing balance the three arms. Each uses 21 grants in total. Every working holding and ready door then agrees across inlet choices. When everyone is allowed to release freely, every new notebook agrees across those choices on the same collar; the earlier receipts still distinguish the feeders. For the optical target, collar three gives 409 further issues recorded by 97 working registers, collar four 669 by 172. Respectively 12 or 11 units go to the mounted sink. The common central measurement transfers between collars; these later clearance counts depend on the surveyed boundary. [Independent replay](read.py)
+
+### Two tests of a momentum interpretation
+
+1. **A fixed momentum vector per port.** In a common lab frame let the outward port directions be unit vectors uᵢ. Suppose the three incoming probes in run i carry total momentum −Pᵢuᵢ and each outgoing port j carries the same positive impulse magnitude qⱼ across runs. The required momentum gain outside the emitted probes is Iᵢ = −Pᵢuᵢ − S, where S = Σqⱼuⱼ. At least one run needs an inward component **at least Pᵢ**, the full incident momentum in that run. Indeed Σqᵢ(S·uᵢ) = |S|² ≥ 0. This holds for unknown relative gains and port angles. The paired difference Iᵢ−Iⱼ also cancels S. The observed closure of X's full work and next door gives no corresponding change in a momentum inferred from those two readings alone.
+
+2. **A measured total beam energy allows unequal output energies.** Suppose the three incoming probes are collinear with identical positive momentum p, energy E and rest mass m. All three outputs have that same rest mass. Let their total energy be at most 3E+δ. Let one returned probe have independently measured momentum q and lie within a backward cone of cosine at least C. Then in units c=1 the missing forward momentum obeys **I ≥ (1+C)q − (E/p)δ**, regardless of the other two bearings. When the outputs carry at most the input energy and the return is exactly reversed, I ≥ 2q. For each output with energy e and momentum magnitude k, the mass shell gives pk + m² ≤ Ee. Summing over the three outputs bounds their total scalar momentum. A backward output contributes at most −Cq to the forward component. [Machine-checked finite implication](Train.lean)
+
+An independently bounded guide impulse g would leave target momentum of at least K = max(0, I_min − g) on a target initially at rest in a closed accounting of the train and guide, with all other products either measured or excluded. If its kinetic energy is at most a measured positive T_max, the target mass shell then gives M ≥ (K² − T_max²)/(2T_max) in the same units. This is a mass test when K exceeds T_max. No energy or impulse value for X is inserted into this bound.
+
+The three observed trains discharge the contact-count premise, including one physical reciprocal contact in each. The numerical work bill measures purchasing power. Beam energies or momenta, physical collimation in one lab frame, and a bound on the guide's momentum exchange remain open. A subsequent free-target reading that distinguishes retained momentum would let these tests constrain the target's recoil. The present evidence does not assign an inertial mass or electric charge to X.
+
+Run `python3 -IBS read.py` to verify both collar archives. Run `python3 -IB acquire.py` for native reacquisition. From the repository's Lean directory run `lake env lean -DwarningAsError=true ../model/candidate_laws/level_indexed_repair/experiments/particle_identification/energy/rest_pair/optical_x/impulse/Train.lean`.

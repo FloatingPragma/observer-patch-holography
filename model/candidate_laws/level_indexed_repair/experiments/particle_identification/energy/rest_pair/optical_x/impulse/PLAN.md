@@ -1,0 +1,5 @@
+# Three incidences through one fixed inlet at the caught X
+
+**Substrate, observer work and order (1, 2a, 2b).** Mount the original 1940 capture with X facing R in both senses. Select just one of R, L and D after capture. Make nine one-grant challenges at that neighbour. It can issue once each time and X can answer once after each challenge. Other stations observe. Verify both ends of every payment. The R arm should start with the previously recorded R→X→R encounter. Compare with directly loaded and vacant X.
+
+At each inlet, predict three incidences and one optical exit on each of three ports. Price the complete three-payee job at X, all neighbours and all six exterior catchers before and after. The four central jobs and next doors should match across the three source choices. The two exterior sites actually reached by each source should price three grants less. As a control, compensate the other four exterior sites by three direct grants apiece. Test whether the whole apparatus can then release freely to the same subsequent payment records, with the old histories preserved. No advance assignment of length, beam energy, momentum or electric charge.
