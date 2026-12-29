@@ -9,6 +9,9 @@ import sys
 HERE = Path(__file__).resolve().parent
 READERS = (
     "families/face_returns/read.py",
+    "families/face_returns/signed/read.py",
+    "families/face_returns/signed_assay/read.py",
+    "joint/exit_charge/read.py",
     "joint/track_load/read.py",
     "families/flags/small/read.py",
     "families/flags/small/optical.py",
@@ -167,6 +170,9 @@ READERS = (
 )
 ACQUISITIONS = (
     "families/face_returns/acquire.py",
+    "families/face_returns/signed/acquire.py",
+    "families/face_returns/signed_assay/acquire.py",
+    "joint/exit_charge/acquire.py",
     "joint/track_load/acquire.py",
     "families/flags/small/acquire.py",
     "families/flags/small/parking.py",

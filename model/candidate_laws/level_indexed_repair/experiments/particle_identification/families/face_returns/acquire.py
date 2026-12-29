@@ -15,7 +15,7 @@ lab = runpy.run_path(str(HERE.parents[1] / "joint/pair_line/ring/acquire.py"))
 ring, rim, sphere = (lab[k] for k in ("RING", "RIM", "sphere"))
 
 
-def survey(width, priority):
+def survey(width, priority, first_lane=0):
     sites = (*ring, *rim)
     collar = set(sites)
     for _ in range(width):
@@ -45,7 +45,7 @@ def survey(width, priority):
     for opening in product(range(3), repeat=6):
         hand[src_ids] = opening
         row = []
-        for start in src_ids[::2]:
+        for start in src_ids[first_lane::2]:
             stock[start] += 1
             bank = sphere.Settlement(replace(mesh, hand=hand)).advance()
             assert bank.settled

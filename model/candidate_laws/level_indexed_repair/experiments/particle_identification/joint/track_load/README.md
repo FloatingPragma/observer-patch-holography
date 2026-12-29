@@ -2,6 +2,8 @@
 
 **One unit of work could be taken from the guide and replaced at a known price.** Between two signed arrivals, a released surplus could also execute four extra, independently priced tasks and still deliver exactly the original spendable unit. Capturing the surplus in an empty cell saved one grant there, stopped the flight and left the signed increment elsewhere. [Registered protocol](PLAN.md) · [Native receipts](books.json.gz) · [Original signed transfer](../../charge/transfer/second/README.md)
 
+On a separate prepared ring, a signed difference in the work of six exits travels with a single surplus through two consecutive contacts. Changing the exit meter changes how long this co-motion lasts. [Signed work on one flight](../exit_charge/README.md)
+
 ## The load on the same track
 
 On six prepared Level 202 guides, one grant at S and four at U give a signed change relative to the opening. The independently calibrated ternary sign is positive on three guides and negative on three. At T's second receipt, T holds both the entire signed change and the only unit that can immediately pay a task. Ordinary repair thereafter needs no new grants. On the first guide T is 33360898, B is 33360921 and W is 33360908. The original shortcut reproduces **every local scientific journal** in the earlier archive. [Ternary calibration](../../charge/CLASSIFICATION.md)
