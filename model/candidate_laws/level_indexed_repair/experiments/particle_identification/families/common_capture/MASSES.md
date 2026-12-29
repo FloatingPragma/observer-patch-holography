@@ -1,0 +1,31 @@
+# How many different masses do the stopping works require?
+
+One reference species of unknown rest energy $R>0$ can bound mass multiplicity without assigning species labels to the events. Independently identify the same stable reference species every time, identify which product is the candidate, and stop both separately with calibrated calorimeters. Two bodies alone in their centre-of-momentum frame have equal momentum magnitudes. Call their *translational* stopping energies $X>0$ for the candidate and $Y>0$ for the reference. Use a common energy scale and account for source recoil, binding, internal excitation and escaping radiation that could spoil the balance or the calibration. Momentum may vary between trials. [Two-body recoil identity](../../joint/exit_charge/return_clock/inertia/RECOIL.md)
+
+The mass shells give $X(X+2M)=Y(Y+2R)$ in rest-energy units. Each event implies
+
+$$M(R)=\frac{Y}{X}R+\frac{Y^2-X^2}{2X}.$$
+
+**An ordinal test.** For every $R>0$ this expression strictly increases with $Y$ and strictly decreases with $X$. If three candidate works increase across the trials while the three reference works decrease, the paired ordering forces three distinct rest masses. This survives finite errors when both orderings survive throughout the work intervals. For example, the hypothetical $(X,Y)$ pairs $(1,4),(2,3),(3,2)$ with uncertainty ±0.1 in both works require three. With ±0.5 they allow two. Variation of both works alone is insufficient. The pairs $(5/4,7/4),(8/3,10/3),(33/8,39/8)$ all fit $R=1,M=2$.
+
+**Sharp bound for arbitrary work boxes.** For each event take the two endpoint lines $L_j=M(R;X_{\max},Y_{\min})$ and $U_j=M(R;X_{\min},Y_{\max})$. Continuity and monotonicity fill the interval between them. For any $R>0$, discard that reference if some $U_j\le0$. Sort the remaining intervals by increasing upper endpoint. Select the first upper endpoint, skip all intervals it meets and repeat. Each choice begins an interval disjoint from all those that required earlier choices. This proves the minimum number of distinct positive masses needed at that reference.
+
+Minimize the count over all positive intersections between endpoint lines or zero, and over one point in each intervening open range. The ordering and count stay constant inside each range. The bound is sharp for independent work boxes and unconstrained event momenta. Given any compatible mass selection, choose works in each box giving that mass, then take $p^2c^2=Y(Y+2R)$ for its event. Correlated errors can further restrict the fit. [Exact rational checker](masses.py)
+
+## An unknown common parent can calibrate mass ratios
+
+Suppose an independent preparation also certifies complete conversion of the same parent at rest, with the same rest energy $P$, into only the candidate and the reference in every event. Energy conservation gives $P=M+R+X+Y$ and hence a second observable relation
+
+$$P=(1+Y/X)R+\frac{(X+Y)^2}{2X}.$$
+
+**A held hierarchy prediction needs even less.** Put $S_i=X_i+Y_i$. Common available energy gives $M_i-M_j=S_j-S_i$ directly. Three distinct total stopping works force three masses. For the terrestrial electron, muon and tau, the first two totals predict $S_\tau=S_\mu-15.89456(S_e-S_\mu)$ before any momentum calibration. Taking each reported mass within its quoted ± error gives the conservative coefficient range [15.89370, 15.89542], apart from calorimeter errors. This is a *mass-gap* ratio. More generally a positive Koide triplet requires its ratio of upper to lower gaps to exceed $6+4\sqrt{3}$; exceeding that limit still leaves a common offset to measure. [PDG 2026 lepton masses, pp. 1–2](https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf) · [Offset criterion](../koide_gaps/README.md)
+
+Two nonparallel lines meeting at a physically admissible point fix $P$ and $R$ in the common work unit. For each held event, its reference work $Y$ predicts the positive mass $M=\sqrt{(P-R)^2-2PY}$ and **predicts the independently measured candidate work** $X=P-R-Y-M$. A successful held comparison gives mass ratios with no externally supplied mass, equal momentum across trials or conversion from receipt credits to seconds. Small slope differences are poorly conditioned. With work errors propagate both calibration boxes to a joint admissible $(P,R)$ region and require distinct mass-ratio intervals across that region.
+
+Equivalently the measured asymmetry $A=(X-Y)/(X+Y)$ obeys $A=(R-M)/P$ and $S=P A+(P-2R)$. Thus two different $A$ determine the straight line and a third point must lie on it. Differences of $A$ alone give the ratio of mass gaps even when an unknown common gain changes between events, provided the *relative* gain of the two calorimeters is calibrated within every event. Calibrating the slope and intercept from $S$ requires a work unit shared across events.
+
+In an exact illustrative control $(3,3)$ and $(8/5,12/5)$ determine $P=10,R=2$. The held reference reading $Y=7/5$ predicts $X=3/5$. Accepting that independent reading gives masses $2,4,6$ and ratios $1:2:3$. Changing that held $Y$ by $1/10$ while preserving $X$ fails. The calibration pairs $(3,3),(3,6)$ would require a negative reference mass.
+
+**Comparison on the ordinary law.** The [three outlet pairs](../../joint/exit_charge/return_clock/two_products/triangle/README.md) each deliver one holding to each payee. The recipients' immediate ability to pay differs. Reading these holdings as $X=Y=1$ would give identical lines $P=2R+2$ in every setting and the conditional equality $M=R$. Those grants establish neither isolated parent conversion nor matched translational calorimetry. On the positive-labelled terminal tasks the two measured pairs instead force a negative reference energy under the common-parent interpretation. [Actual catcher test](PARENT_PRICES.md) In the [common capture](README.md), one donor plus preset doors reproduces a three-way return response, and there is no separately recoiling reference at all.
+
+The lower bound counts distinct *observed invariant masses*. Assigning lepton generations also requires compatible charged-lepton quantum numbers and stable mass identity. Degenerate, unproduced or detector-dark classes can leave this count unchanged. Both the count and the ratios survive uniform rescaling of the work unit.

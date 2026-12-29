@@ -46,6 +46,14 @@ def build():
     field["audit"](settings)
     triggered = reader("field_reversal", "read_trigger.py")
     triggered["audit"](load(LAB / "field_reversal/triggered.json.gz"))
+    common = reader("field_reversal/common_receiver")
+    common_dir = LAB / "field_reversal/common_receiver"
+    carriage = load(common_dir / "carriage.json.gz")
+    common["audit"](carriage, False)
+    common["audit"](load(common_dir / "books.json.gz"), True)
+    reader("field_reversal/common_receiver/packet")["main"]()
+    sender, receiver, ring_exit = carriage["ring"][2:5]
+    outside = carriage["field"][0]
 
     def return_count(guide, setting, source):
         arm = settings["cases"][f"{guide}/{setting}/{source}"]
@@ -108,6 +116,28 @@ def build():
                 "values": [value("Tip reversal, return changes for the two signs", contrasts("out", "out", "seam")),
                            value("Remote reversal, same guide", contrasts("out", "out", "remote")),
                            value("Remote reversal, correlated guides", contrasts("turn2", "turn5", "remote"))],
+            },
+            {
+                "label": "Send both releases through the same receiver",
+                "evidence": "../field_reversal/common_receiver/README.md",
+                "substrate": f"Match the paid task prices after both launches. Reverse the exterior current, let a pilot clear, then release station {sender} to pay {receiver}.",
+                "observer": f"Across the two stations the signed totals stay +⅓ and −⅓ relative to their own openings. On both launches {receiver} receives −⅓ at the shared crossing.",
+                "clock": "Match the science issue and receipt after the pilot clears. The receiver’s earlier entries still distinguish the two launches.",
+                "reading": "Reversing the current changes the receiver’s next payee identically for both regional signs. Quiet controls with preset doors reproduce each route. The sign of the regional total does not distinguish the response.",
+                "values": [value("Next payee, inward current, either sign", ring_exit),
+                           value("Next payee, outward current, either sign", outside),
+                           value("Signed change at the shared receiver", "−⅓ / −⅓")],
+            },
+            {
+                "label": "Read the branch from a paid packet",
+                "evidence": "../field_reversal/common_receiver/packet/README.md",
+                "substrate": "Fund both branches in either order. Their first arrival fills a vacancy at 33363969. The second pays for the common crossing to 33360896. Put a distinct mark at the vacancy and on each incoming path.",
+                "observer": "33360896 compares its earlier receipt with the newly delivered page recording which two marks first met. This identifies the second branch with every assignment of the three marks.",
+                "clock": "The common payment reaches 33360896 on its credit 2, or on credit 3 when the field pilot visits it first.",
+                "reading": "The page distinguishes the branch while the receiver gains −⅓ on both orders. Funding a fresh turn repeats the page after the original payment has left.",
+                "values": [value("Second branch decoded", "36 of 36"),
+                           value("Assignments × field settings × orders", "6 × 3 × 2"),
+                           value("Reference removed, incident packets", "identical")],
             },
         ],
     }

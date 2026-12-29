@@ -13,4 +13,6 @@ Every row satisfies $2d/c=T-w-T/8$, where $w$ is the middle observer’s wait fr
 
 **A discriminating comparison at the middle station.** Have an independently calibrated local period standard mark $T/4$ after its first receipt and record whether the identified onward issue has already occurred. The earlier-issue description predicts **yes** and the later-issue description predicts **no**. A calibrated phase read at the issue would give a quantitative bound on $w$. Compare the first two scientific tickets and their local receipt counts against the intact return and diversion to check that mounting the standard preserved the release. This is a proposed measurement at 33358336 or 32674305. The price panels used for the signs do not time that wait.
 
+A follow-up brackets the two science events using the pilot’s opening mark and its paid acknowledgment. An inertial pilot can bound the proper wait even when the middle observer moves. [One-pilot bound and acceleration control](PILOT.md)
+
 Run `python3 -ISB read.py` here. The reader checks the paid science words against both endpoint books, reads their signs with the existing price calibration, and constructs both timing witnesses and the diverted prefixes using rational arithmetic. [Reader](read.py)

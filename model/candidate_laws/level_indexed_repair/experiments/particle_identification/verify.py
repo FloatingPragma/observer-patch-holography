@@ -8,6 +8,11 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "families/common_capture/read.py",
+    "families/common_capture/masses.py",
+    "families/common_capture/parent_prices.py",
+    "families/common_capture/levels.py",
+    "matter/exchange/signed_y/read.py",
     "families/face_returns/read.py",
     "families/face_returns/signed/read.py",
     "families/face_returns/signed_assay/read.py",
@@ -195,6 +200,8 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "families/common_capture/acquire.py",
+    "matter/exchange/signed_y/acquire.py",
     "families/face_returns/acquire.py",
     "families/face_returns/signed/acquire.py",
     "families/face_returns/signed_assay/acquire.py",

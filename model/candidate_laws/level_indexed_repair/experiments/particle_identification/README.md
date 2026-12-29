@@ -70,6 +70,10 @@ On [two successive circuits](charge/circulation/README.md), one extra unit gives
 
 ## Photon
 
+On its first receipt, 2011 can use the signal from 1940 to pay a task immediately. A nearby substitute buys the same task. Independent changes to two face circulations exclude a nonzero quadratic contribution of those two readings to this work under additive source and background offsets. [In-flight work and field controls](photon/flight_field_energy/README.md)
+
+Moving one exterior catcher predicts the entire six-source static response, including a change of 1/1020 at the opposite station. After accounting for measured returns the scalar static equation has zero excess bulk term. All 7,121 paths match on complete Level 1. A memoryless walker has the same average response and distinguishable local histories. [Boundary experiment and propagation control](photon/static_response/README.md)
+
 After 1940 emits a unit, three settings at 2011 steer it to three different counters. Their joint records identify the setting with certainty on the selected arm. A phase applied once on one of two paths permits at most ⅔ under a common input and measurement. [Gate and compensated control](photon/in_flight_phase/README.md)
 
 [Two neighbouring payers can recover the incident direction](photon/gateways/continuation/README.md) from their clocks even if X absorbs the launch and the later probe causes the arrival. The receiver's own clock distinguishes the late payment. On either fixed arm its ordinary records cannot distinguish the three unmarked inputs.
@@ -94,6 +98,8 @@ An independent work standard now reads the same emission. After an accepted angu
 
 ## Electron
 
+Two equally signed work surpluses exchange starting stations on either signed arm. The central payer book distinguishes exchange from direct return even when every peripheral book agrees. Measuring an exchange phase still requires a coherent comparison that includes this record. [Same-sign exchange and collision controls](matter/exchange/signed_y/README.md)
+
 Three successive receivers on a bounded Level 202 flow detect a one-unit shortage. On prepared complete Level 202, two traps each hold one arrival for equal and distinguishable source marks alike. Another occupied junction can pay the same door twice. A separate two-axis test distinguishes lane parity from a spinor turn. Electron identification requires linking a transported electric response, spin-½, fermionic exchange and rest energy to the same preparation. [Matter and spin controls](matter/README.md) · [Passive deflection and energy readout](energy/README.md)
 
 **Two independent readings.** At an interior aperture, observer 369 receives exactly the same scientific ticket on credit 1 or 2 against an independent standard. A paid primer changes the length of the flight while the outlet’s entire book agrees. In a different preparation, six donors feed the same receiver, 1841. After one fixed preload each captured unit performs one independently witnessed payment. The three-inlet comparison forces equal inertias if guide reactions add over local compact books, incident momenta transfer between schedules, and momentum is mass times a common exit proper velocity with a resolved direction difference. Absolute mass and emission energy still require calibration. [Aperture clock](matter/aperture_clock/README.md) · [Three-inlet work and recoil](energy/guide_balance/README.md)
@@ -107,6 +113,8 @@ The same launcher with the same +1 conserved reading can pay any of three final 
 When two inputs meet twice, observers recover both source readings after the two tasks from [two completed books or three local clocks](charge/loop/local/CLOCK.md) on all 247 pairs of launch sites. For arrivals together, four ways of matching incoming to outgoing excesses still fit the tickets. Exchanging the two arms at fixed output pairing would change a scalar propagation phase by the difference of the couplings times the loop phase. The actual hand increments give zero around the loop. [Identities at two meetings](charge/loop/README.md)
 
 ## Electron, muon and tau
+
+One common receiver gets the same +⅓ from three sources. Sending the work back through its guide decodes the source in 80/81 trials, and one donor with preset doors reproduces all later reports. The complete Level 1 books predict the same decoding. In a separate common-payer test the proposed positive-task stopping energies would require a negative reference mass, while unsigned task savings allow any common mass. Independent two-body stopping measurements can determine mass ratios without an external reference mass or a conversion of receipt ticks into seconds. [Source test](families/common_capture/README.md) · [Measured energy assignments](families/common_capture/PARENT_PRICES.md) · [Mass-ratio prediction](families/common_capture/MASSES.md)
 
 The same release can test the proposed three-corner mass filter twice. At all three corners a 2:1:1 first-passage ratio matches the balanced Koide construction. The second passage gives 54 returns per 729 launches. The proposed repeated filter requires at least 144. Under the positive cyclic filter and a verified coupling to rest mass, three calibrated return rates would determine both independent mass ratios and predict a fourth rate. [Face returns and reconstruction](families/face_returns/README.md)
 

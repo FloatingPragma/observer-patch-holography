@@ -1,0 +1,57 @@
+"""Rebuild the two-product guide and source-price controls from the paid books."""
+import argparse
+import json
+from pathlib import Path
+from runpy import run_path
+
+HERE = Path(__file__).resolve().parent
+
+
+def value(label, entry):
+    return {"label": label, "value": str(entry)}
+
+
+def build():
+    run_path(str(HERE / "read.py"))["check"]()
+    return {
+        "id": "guide-recoil",
+        "title": "Can three guide probes establish a two-product recoil?",
+        "rows": ["OW-02"],
+        "preparation": "Observer 33363969 emits along two of its three doors. After both payments clear, interrogate the branches and independently price the parent’s next three jobs on copies.",
+        "scope": "The readings distinguish branch coverage and changes in paid job prices. Testing momentum balance also needs independent measurements of product momentum, parent recoil and impulse absorbed or supplied by the guide.",
+        "frames": [
+            {
+                "label": "Ask three quiet payers",
+                "substrate": "After clearance send one funded inquiry to each of the three targets. On control copies keep the parent quiet and let neighbours independently mark those targets.",
+                "observer": "The three payees’ receipt credits distinguish all eight subsets of branches. The independent markers give the same three dated probe tickets for every subset.",
+                "clock": "Each probe leaves its payer on local receipt credit zero. Each payee counts its own earlier receipts.",
+                "reading": "The three probes identify which targets got paid. A source-off preparation can duplicate that information without either emitted product.",
+                "values": [value("Two branches 0 and 1", "2, 2, 1"), value("1 and 2", "1, 2, 2"),
+                           value("2 and 0", "2, 1, 2")],
+            },
+            {
+                "label": "Pulse the omitted outlet after clearance",
+                "substrate": "Offer a third grant to the parent. Compare with an independent single launch through the missing outlet and with a quiet parent preset to the same final door.",
+                "observer": "The third grant pays the predicted missing neighbour and restores all three job prices. A clean single through that door exchanges the same two price lists in reverse.",
+                "clock": "Match the parent’s third issue to the new payee’s receipt after the original two captures.",
+                "reading": "Every fixed function of the price list gives opposite changes on the pair and its complementary single. A measured single momentum could reject a balanced pair once other guide impulses and parent recoil missed by these prices are independently bounded.",
+                "values": [value("Price savings after branches 0 and 1", "−1, −1, +2"),
+                           value("Savings on the missing-door single", "+1, +1, −2"),
+                           value("Payee of the late third grant", "33358336")],
+            },
+        ],
+    }
+
+
+if __name__ == "__main__":
+    if not __debug__:
+        raise SystemExit("Enable assertions to verify the source records.")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--write", action="store_true", help="Regenerate replay.json.")
+    args = parser.parse_args()
+    result = json.dumps(build(), ensure_ascii=False, indent=2) + "\n"
+    path = HERE / "replay.json"
+    if args.write:
+        path.write_text(result)
+    elif path.read_text() != result:
+        raise SystemExit("The archived replay differs from the verified result.")

@@ -21,3 +21,5 @@ If separate momentum measurements closed both control pairs (0,1) and (1,2), dir
 The native records establish all three outlet pairs and work readings. They supply no inertial bearings, momentum magnitudes or independent balance for the guide. Any one pair by itself, including the original opposite-sign pair, can still have equal and opposite momenta consistent with these records. A zero signed task remnant in the first row does not establish zero recoil. [Stopping-work mass criterion](../../inertia/RECOIL.md)
 
 Run `python3 -IBS read.py` for the archive-only replay and `python3 -IB acquire.py` for native reacquisition. All 18 exposures share both receiving priorities and reproduce on physical collars three and six. [Scorer](read.py) · [Acquisition](acquire.py)
+
+Three separately funded probes read branch coverage and the complementary single reverses the measured source menu. [Experiment and controls](guide_response/README.md)

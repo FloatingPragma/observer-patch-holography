@@ -34,3 +34,5 @@ At either polarity the source, relays, selected gate and actuator can order thei
 The middle is deliberately held while the apparatus acts. The causal claim concerns the launcher's first ticket, the actuator's later ticket and the turnout witnessed locally. A shared elapsed time, autonomous field choice, a sign reversal at the same station and a momentum response each need another measurement. The immediately discriminating measurement is an unsigned trajectory change under sign reversal with the same incident station, source, guide and measured field.
 
 Run `python3 -IBS read.py` and `python3 -IBS read_trigger.py` for independent record checks. Run `python3 -IB acquire.py` and `python3 -IB triggered.py` with the native acquisition dependencies for both collars. [Current acquisition](acquire.py) · [Current reader](read.py) · [Triggered acquisition](triggered.py) · [Triggered reader](read_trigger.py)
+
+The [shared-contact comparison](common_receiver/README.md) applies the field at a single receiver under both launch histories. It compares the regional sign with the signed amount that payment actually transfers.

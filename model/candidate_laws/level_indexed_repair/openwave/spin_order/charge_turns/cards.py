@@ -12,6 +12,7 @@ def build():
     measurements = reader["local_work"]()
     reader["weak_doublet"]()
     error, other = reader["fifth_turn"]()
+    apertures = run_path(str(HERE / "two_apertures/read.py"))["compare"]()
     destinations, lengths, witnesses = zip(*measurements)
     values = lambda sequence: ", ".join(map(str, sequence))
     return {
@@ -49,6 +50,17 @@ def build():
                 "values": [{"label": "Hit fractions in turn order", "value": "1, 2/3, 1/3, 1/3, 2/3"},
                            {"label": "Minimum worst error in a fitted probability", "value": f"{error:.5f}"},
                            {"label": "Minimum other response in a mixture", "value": f"{100*other:.3f}%"}],
+            },
+            {
+                "label": "Place a second aperture after the first",
+                "evidence": "two_apertures/README.md",
+                "substrate": "Send six funded paths toward pole 0. Keep the preparation and first aperture fixed while testing a complementary final aperture and a different final pole.",
+                "observer": "For preparation 1, four paths pass the first aperture. Observer 2181 gets none at final pole 10 and three at pole 3. Preparing directly at 0 gives two at pole 10.",
+                "clock": "A science payment reaches 2181 before its closing clock mark on each hit. The mark also closes every window without a hit.",
+                "reading": "The zero repeats on all five neighbour preparations. Both qubit frames fitted to the single-aperture data predict 1/5 under sharp intermediate preparation. A path-selection account predicts the joint counts.",
+                "values": [{"label": "Forwarded per six, five preparations", "value": values(apertures["forwardedOfSix"])},
+                           {"label": "Final opposite hits per six", "value": values(apertures["throughOpposite"])},
+                           {"label": "Pooled joint counts reproduced", "value": str(apertures["pooledPredictions"])}],
             },
         ],
     }
