@@ -1,0 +1,5 @@
+# Can the two receivers acknowledge the original winding report?
+
+Make L the native Ada and X the native Bea before launching. Aim the vacant L at X. Require the original optical capture and every subsequent probe-stage ticket to match the earlier winding books. Enroll both optical senses, both probe senses, a shorter source, no probe, quiet and prejoined marks, and a vacant optical target.
+
+After the scientific X→L contact, L offers its retained page to X. Hold other payers while X uses its next three ordinary doors. Test whether the final return to L acknowledges the same writer and receipt and both sites retain it. Give all trials the same additional funding, including vacant and off controls. On disposable copies before these later grants, cash out X and L independently. Use the existing signed exit and full-turn standards to test a −3 optical increment before the probe and to locate it after the paid encounter. No charge response or optical handedness is assigned to a page in advance.

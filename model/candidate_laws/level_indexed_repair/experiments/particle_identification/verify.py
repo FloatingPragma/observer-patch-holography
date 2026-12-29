@@ -8,6 +8,14 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "photon/charged_target/winding/read.py",
+    "photon/charged_target/winding/visibility.py",
+    "photon/charged_target/winding/consensus/read.py",
+    "photon/charged_target/winding/fixed_route/read.py",
+    "photon/static_response/return_spectrum/read.py",
+    "photon/static_response/return_spectrum/independent_clock/read.py",
+    "photon/static_response/return_spectrum/independent_clock/check_race.py",
+    "matter/exchange/three_arm/read.py",
     "joint/weak_weights/colour_blind/check.py",
     "joint/weak_weights/colour_blind/floor.py",
     "photon/polarization/clock_carrier/read.py",
@@ -331,6 +339,13 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "photon/charged_target/winding/acquire.py",
+    "photon/charged_target/winding/consensus/acquire.py",
+    "photon/charged_target/winding/fixed_route/acquire.py",
+    "photon/static_response/return_spectrum/acquire.py",
+    "photon/static_response/return_spectrum/independent_clock/acquire.py",
+    "photon/static_response/return_spectrum/independent_clock/race.py",
+    "matter/exchange/three_arm/acquire.py",
     "photon/polarization/clock_carrier/acquire.py",
     "matter/signed/catch_return/acquire.py",
     "energy/rest_pair/isotope/spatial/differential_recoil/free_coast/two_packets/acquire.py",

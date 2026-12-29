@@ -1,0 +1,16 @@
+# X and L acknowledge which direction the probe took
+
+**Ada at L (32676876) and Bea at the negative catch X (32676889) retained and acknowledged the same writer’s page.** The two senses of the independently released probe delivered identical three-bit payloads through the same last contact into X. They named different writers, each at its own first receipt. The paid acknowledgement at L distinguishes the two senses. [Winding preparation](../PLAN.md) · [Observer books](books.json.gz)
+
+| Probe winding | Page held by L and X after X pays L | L offers it on X’s receipt | L acknowledges it on L’s receipt |
+|---|---|---:|---:|
+| Negative | 32670721, credit 1 | 3 | 2 |
+| Positive | 32674305, credit 1 | 3 | 2 |
+
+**Shared records (2a, 2b).** Before the optical launch put L and X at the two native reader addresses and aim the vacant L at X. Every ticket of the optical capture still agrees with the original. After the separate probe reaches X and X pays L, both readers already hold the page. Give L two follow-up grants and X three, equal across all trials. Hold other payers. L’s payment to X offers its copy. X pays D, R and finally L. On this last contact Ada’s journal records the acknowledgement, the two source marks and the original writer’s date. Both physical collars reproduce all forty comparisons. Both optical launch senses and the shorter marked probe give the table. This report identifies the enrolled sense of the probe even when its launch distance changes. [Native acquisition](acquire.py) · [Independent reader](read.py)
+
+A vacant X also receives the winding page. It has no work to pay L in the science exposure. Later funding can make the two readers retain the same page, but L’s earlier offer was empty and its journal has no acknowledgement. A quiet probe, a probe launched with all three marks prejoined, and the off control also give no acknowledgement. Thus the shared writer identifies the order in which the probe acquired marks. Its date and the readers’ receipt counts do not supply an elapsed transit time.
+
+**Work and signed response on the same banks.** Before the five follow-up grants, price the two stations on separate copies. Each pays its neighbours until its next door is zero and it has one resident. Count the paid receipts in the independently calibrated signed units, subtract the grants consumed and compare against the optically vacant control at the same probe setting. The matched optical contribution at **(X,L)** changes from **(−3,0)** before the probe to **(+1,−4)** after X pays L. The corresponding holding differences change from **(1,0)** to **(0,1)**. With the probe off they stay at their initial values. The opposite senses, quiet marks and prejoined marks agree on the signed bills despite different page outcomes. These are the symmetric outlet meter’s units. They establish separately that the paid work moved and that the receivers agreed on a report. An independently measured electric response would be needed to attach an elementary charge to that moving work. [Signed job calibration](../../../../matter/signed/catch_return/README.md) · [Protocol](PLAN.md)
+
+Run `python3 -IBS read.py` here for the independent replay. In the scientific environment, `python -IB acquire.py` repeats the native comparison on both collars.
