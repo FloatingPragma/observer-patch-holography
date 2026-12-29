@@ -1,0 +1,77 @@
+{
+  "id": "two-source-spatial-modes",
+  "rows": [
+    "OW-31"
+  ],
+  "title": "Move two returners and measure a standing work pattern",
+  "preparation": "On a 31-station guide a resident at either source's side neighbour can pay work back into the line. Launch one grant at a time and retain the working doors reached at clearance. Use a complete Level 3 sphere and a bounded Level 202 patch.",
+  "scope": "Native static work per admitted grant. Identifying the same modes by their free frequencies and spectroscopic energies remains open.",
+  "frames": [
+    {
+      "label": "Try eight ways to move the same input work",
+      "substrate": "Compare a flat demand with a demand that rises on the right and falls on the left. Try moving more input from the left tip to the right.",
+      "observer": "All 31 stations report the work on each door. The two side residents must also complete their turns.",
+      "clock": "Each station closes on its counted local receipts and issues. All working doors recover their openings on a winning bid.",
+      "reading": "Both mounts give the same unique winning bids. A zero bid means the signed work and source profiles coincide.",
+      "values": [
+        {
+          "label": "Returners at ±3",
+          "value": "+3 extra grants moved"
+        },
+        {
+          "label": "Returners at ±4",
+          "value": "+0 extra grants moved"
+        },
+        {
+          "label": "Returners at ±6",
+          "value": "-2 extra grants moved"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Launch at only one source",
+      "substrate": "On independent copies, send all 4,096 grants to the left source or all to the right. Keep the other source available to return work.",
+      "observer": "Weight each station's paid jobs divided by three by the odd spatial profile oriented towards the launch, then subtract the input of 4,096.",
+      "clock": "The stations tally their own jobs as the launches clear. A partial last turn contributes a bounded residue.",
+      "reading": "On the complete sphere the two outside spacings give opposite signs even without a standing pattern in the input.",
+      "values": [
+        {
+          "label": "±3 · left / right launch",
+          "value": "-164.44 / -164.62"
+        },
+        {
+          "label": "±4 · left / right launch",
+          "value": "+0.47 / +2.03"
+        },
+        {
+          "label": "±6 · left / right launch",
+          "value": "+145.54 / +146.02"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Repeat on a Level 202 patch",
+      "substrate": "Place the same contact layout in a bounded Level 202 opening and repeat the single-source launches.",
+      "observer": "The local transfer books again distinguish the two sides of the threshold. At the threshold the point launch is within its finite-turn error.",
+      "clock": "All values are sums of local job counts. The ±4 equality is resolved by the restored-door trial.",
+      "reading": "Ordinary repair supports one sub-unit spatial cost at ±3 and two at ±6 under these boundary conditions.",
+      "values": [
+        {
+          "label": "±3 · left / right launch",
+          "value": "-163.62 / -164.60"
+        },
+        {
+          "label": "±4 · left / right launch",
+          "value": "+0.78 / +2.97"
+        },
+        {
+          "label": "±6 · left / right launch",
+          "value": "+145.43 / +146.16"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

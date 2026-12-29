@@ -25,3 +25,5 @@ Bin 320 is at radius 20 and the enrolled rival applies its step **at and beyond*
 From this directory, run `python3 -I -B acquire.py` with the public candidate's NumPy and native C-compiler requirements to reacquire the ten preparations and check the archived books, decoded readings and player frames. Run `python3 -I -B check.py` for an independent reading of the saved books using the Python standard library.
 
 [Replay the outer readings in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=outer-binding)
+
+In a separate ordinary-repair experiment, two movable returners on a 31-station guide predict when a second low-cost spatial pattern appears. Single-source launches test it without a shaped drive. [Native spatial modes](guide_modes/README.md)
