@@ -1,0 +1,123 @@
+"""Audit the register limits and separate names from compact storage indices."""
+
+from collections import deque
+import gzip
+from hashlib import sha256
+import json
+from pathlib import Path
+from runpy import run_path
+import sys
+
+import numpy as np
+import pytest
+
+from .screen import Screen
+
+
+ROOT = Path(__file__).parent / "experiments" / "particle_identification" / "duration"
+CASE = {
+    2: ((2454, 2554), (954, 984)),
+    3: ((1595, 1712), (751, 805)),
+    4: ((3311, 3552), (742, 806)),
+    5: ((2545, 2763), (706, 770)),
+    202: ((1823, 2003), (1209, 1346)),
+    "physical patch": ((2581, 2809), (454, 506)),
+}
+
+
+@pytest.fixture(scope="module")
+def reader():
+    # The standalone replay imports the native scripts by filename.
+    before = sys.path.copy()
+    try:
+        yield run_path(str(ROOT / "ordinary.py"))
+    finally:
+        sys.path[:] = before
+
+
+def test_block_and_joins():
+    capacity = run_path(str(ROOT / "capacity.py"))
+    n = 4096
+    sides, boundary, segment = capacity["block"]()
+    tags = dict(zip(boundary, segment, strict=True))
+    assert all(tags[u] == tag for u, tag in zip(boundary, segment, strict=True))
+    for k, block in enumerate(Screen(6).across.reshape(20, n, 3)):
+        across = block // n != k
+        local = np.where(across, n, block % n)
+        assert np.array_equal(np.sort(local, axis=1), np.sort(sides, axis=1))
+        for u, j in zip(*np.where(across), strict=True):
+            assert tags[u] == tags[block[u, j] % n]
+    assert capacity["bounds"]() == [257, n]
+    assert capacity["CAP"] == (1510, 2310)
+    # A single bad inequality at a worker invalidates the block.
+    with pytest.raises(AssertionError):
+        capacity["verify"](sides, boundary, np.zeros_like(boundary, dtype=np.int64),
+                           np.arange(0, n, 257), np.zeros((n, 1), dtype=np.int64), 1510)
+
+
+def test_all_observed_receipts(reader):
+    raw = gzip.decompress(reader["BOOKS"].read_bytes())
+    assert sha256(raw).hexdigest() == "e5dfd7da1147c7e46a3fe5957069df30173ad0fb0e94779bd25e41a1b8e87e9f"
+    observed = reader["read"](raw)
+    assert len(observed) == 12
+    for domain, bounds in CASE.items():
+        a = reader["opening"](domain, 87491, False)
+        assert reader["FC"]["opening_bounds"](a) == bounds
+        for seed in reader["SEEDS"]:
+            for seen, (low, high) in zip(observed[domain, seed], bounds, strict=True):
+                assert low <= seen <= high
+    a = reader["opening"](202, 87491, False)
+    b = reader["opening"]("physical patch", 87491, False)
+    assert a.names == b.names and a.names[1005] == 138 and a.names[1077] == 139
+    assert np.array_equal(a.hand, b.hand) and np.array_equal(a.mask, b.mask)
+    assert not np.any(~a.active[:-1] & ~b.active[:-1])
+    assert (sum(~a.active[:-1]), sum(~b.active[:-1])) == (26, 24)
+    assert a.sink not in a.near[2010] and b.sink in b.near[2010]
+    assert CASE[202][0][1] < 2 * CASE[202][1][0]
+    assert CASE["physical patch"][0][0] > 5 * CASE["physical patch"][1][1]
+
+
+def test_sender_payload_is_checked(reader):
+    design, (_, words) = json.loads(gzip.decompress(reader["BOOKS"].read_bytes()))[0]
+    a = reader["opening"](*design)
+    group = reader["witnesses"](a)[0]
+    book = bytearray.fromhex(words["0"])
+    book[next(i for i, v in enumerate(book) if v & 7 >= 3)] ^= 8
+    words["0"] = book.hex()
+    with pytest.raises(AssertionError):
+        reader["count"](a, words, group)
+
+
+def test_physical_corners(reader):
+    # The first seven subdivisions from the corner fit on a small screen.
+    # Lift the fine triangles inside each incident face to their physical names.
+    fc = reader["FC"]
+    screen = Screen(7)
+    width = 4**7
+
+    def lift(u):
+        face, h = divmod(u // 2, width)
+        assert face < 5
+        return 2 * (face * 4**202 + h) + u % 2
+
+    for source, size, expected in ((0, 91302, (3205, 3456)), (276, 81285, (683, 744))):
+        seen = {source: 0}
+        queue = deque([source])
+        while queue:
+            u = queue.popleft()
+            row = tuple(2 * int(v) + 1 - u % 2 for v in screen.across[u // 2])
+            assert tuple(map(lift, row)) == fc["physical"]()["chart"](lift(u))
+            if seen[u] < 192:
+                for v in row:
+                    if v not in seen and (lift(v) // 2) % 257 != 139:
+                        queue.append(v)
+                        seen[v] = seen[u] + 1
+        assert len(seen) == size
+        assert fc["complete"](source) == expected
+        index = 0 if source == 0 else 1
+        assert CASE["physical patch"][index][1] < expected[0]
+        if source == 0:
+            assert CASE[202][index][1] < expected[0]
+        else:
+            assert CASE[202][index][0] > expected[1]
+    assert 3205 > 4 * 744

@@ -107,7 +107,8 @@ def read(raw):
         groups = witnesses(a)
         assert set(words) == {str(u) for group in groups for u in group}
         pair = tuple(count(a, words, group) for group in groups)
-        assert readings.setdefault(expected[:2], pair) == pair
+        original = readings.setdefault(expected[:2], pair)
+        assert original == pair
     return readings
 
 
