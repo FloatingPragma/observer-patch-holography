@@ -1,6 +1,8 @@
 # What particles can Level 202 observers identify?
 
-On the opposed Level 202 mounting, 71 of 88 opposite-catcher coincidences per orientation replay as two disjoint single releases. The 17 with a shared payment history resolve a directional bias. A calibrated two-photon collision could distinguish two charged mass values with three angular cuts at one energy. [Common-source test and mass measurement](families/production/two_photons/README.md)
+Source 891 [releases one unit that observers follow through the guide](families/production/guide_collision/free_exit/charge/README.md). On two routes 626 reads +1 and a different station retains −1. A third route reads zero throughout in the full calibrated class.
+
+On the opposed Level 202 mounting, 71 of 88 opposite-catcher coincidences per orientation replay as two disjoint single releases. The 17 with a shared payment history resolve a directional bias. Three angular cuts at one calibrated collision energy could establish a [charged mass span above 194 to one](families/production/two_photons/HIERARCHY.md) at 1% yield precision for the stated electron–muon target. [Common-source test and mass measurement](families/production/two_photons/README.md)
 
 Observer 551 [priced two intercepted arrivals](families/production/guide_collision/README.md) at one job each across all nine source and guide spacings. A [three-payment split](families/production/current_scan/README.md) at observer 32676887 changes the number of catchers reached and rules out a deterministic invariant-energy threshold for that detector. Observer 33363974 [localized a pulse-order distinction](families/chiral_count/flavour/product_command/shutter/second_pass/README.md) to two adjacent receipts after a second exposure.
 

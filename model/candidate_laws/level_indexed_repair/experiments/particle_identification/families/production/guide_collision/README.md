@@ -16,6 +16,8 @@ The center now offers each of its next three jobs in turn. Whenever the offer fa
 
 The two levels agree in every cell. Each cell has 1,024 incident source grants and the same 1,536 witnessed central jobs. At ±4 returners and ±3 sources the left and right arms contributed 29 and 30 on Level 202, and 30 and 29 on Level 3.
 
+The [unheld single-unit comparison](free_exit/README.md) follows both enrolled source routes through unrestricted ordinary service. The released unit immediately returned on its arrival bond in all four settings that sent it into the far half, and the terminal job alone could conceal the reversal.
+
 ### A forecast from the guide's three paid doors
 
 Let $h$ equal one at the center and zero at the held exterior contacts. At every other working observer assign the mean of its three recipients' values. A side returner attached at position $s$ has value $h_s/3$. Thus each half-strip satisfies

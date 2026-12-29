@@ -8,6 +8,9 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "families/production/guide_collision/free_exit/charge/read.py",
+    "families/production/two_photons/hierarchy.py",
+    "families/production/guide_collision/free_exit/read.py",
     "families/production/current_scan/read.py",
     "families/production/guide_collision/read.py",
     "families/chiral_count/flavour/product_command/shutter/second_pass/read.py",
@@ -375,6 +378,8 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "families/production/guide_collision/free_exit/charge/acquire.py",
+    "families/production/guide_collision/free_exit/acquire.py",
     "families/production/current_scan/acquire.py",
     "families/production/guide_collision/acquire.py",
     "families/chiral_count/flavour/product_command/shutter/second_pass/acquire.py",
