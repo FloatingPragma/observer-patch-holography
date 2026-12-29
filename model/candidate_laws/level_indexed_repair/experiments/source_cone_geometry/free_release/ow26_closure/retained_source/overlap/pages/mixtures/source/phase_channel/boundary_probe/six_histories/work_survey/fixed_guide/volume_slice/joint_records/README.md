@@ -37,6 +37,8 @@ Use late as the reference. The four early-to-late likelihood ratios are exactly 
 
 **OW-19.** The held data establish a signed interaction between the two reports at fixed surveyed work geometry. In the separate equal-marginal comparison, each individual journal has exactly zero statistical contrast. Assigning a physical reference, identifying the proper region and its ordinary stress, and converting the modular remainder at the ordinary gravitational coupling into excess motion and lensing remain open. [Fixed-volume theorem requirements](../README.md)
 
+The [prepaid two-writer experiment](paid_marks/README.md) removes the inter-exposure marker. Two ordinary donor payments before the first exposure suffice.
+
 Z’s two reports also establish the [exact recovery errors from either observer alone](recovery/README.md) on the wide held comparison.
 
 Run `python3 -ISB read.py` for the independent replay, including checks at both ends of every working transfer up to the date and through all 48 pooled comparisons. Run `python -IB acquire.py` in the simulator environment for byte-for-byte reacquisition. [Native books](books.json.gz)
