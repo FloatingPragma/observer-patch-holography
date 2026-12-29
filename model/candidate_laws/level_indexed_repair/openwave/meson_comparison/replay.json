@@ -1,0 +1,103 @@
+{
+  "id": "meson-echoes",
+  "rows": [
+    "OW-18"
+  ],
+  "title": "Can three echo ratios identify two decay products?",
+  "preparation": "On two bounded Level 202 runs, each of four named callers exchanges labelled replies with three ordinary answering stations. Choose two consecutive calls before a cut and the earliest two complete calls to each other peer after it.",
+  "scope": "The native test compares real ordered replies. A two-body interpretation requires coasting physical tracks, common longitudinal radar calibration and a closed vertex. Pion, kaon and hyperon identification remain open.",
+  "frames": [
+    {
+      "label": "Identify the three echo pairs on one clock",
+      "substrate": "Rotate each of three answering peers through the earlier role. Use exactly the first two complete later calls to each remaining peer on the same native history.",
+      "observer": "The caller dates its own issues and matched returns. In the worked example 312 hears first from 444 and later tests 564 and 724.",
+      "clock": "For each peer, divide the credit gap between the two replies by the gap between their issues.",
+      "reading": "Most panels already fail the requirement that the two proposed post-cut coasts bracket the earlier coast.",
+      "values": [
+        {
+          "label": "Complete exchanges per placement",
+          "value": "188"
+        },
+        {
+          "label": "Eligible clock panels",
+          "value": "147"
+        },
+        {
+          "label": "Strictly bracketed",
+          "value": "22"
+        }
+      ]
+    },
+    {
+      "label": "Hold out the next pair of readings",
+      "substrate": "Within each ordered trio of peer addresses, freeze the value inferred on the first bracketed panel. Check the later panels for the same roles.",
+      "observer": "At 312 the earlier peer is 444; the two later peers are 564 and 724 in both comparisons.",
+      "clock": "Use the same caller-credit scale for the six intervals in each comparison.",
+      "reading": "The two-body reading does not transfer to these answering stations. Across five held panels it even reverses which later track would be heavier.",
+      "values": [
+        {
+          "label": "First inferred squared ratio at 312",
+          "value": "8/3"
+        },
+        {
+          "label": "Later inferred squared ratio",
+          "value": "15/8"
+        },
+        {
+          "label": "Exact held agreements",
+          "value": "1 / 11"
+        },
+        {
+          "label": "Held mass-order reversals",
+          "value": "5"
+        }
+      ]
+    },
+    {
+      "label": "Measure both remaining energy budgets",
+      "substrate": "Exact kinematic control in declared mass units. Measure the incoming energy and longitudinal momentum independently, and subtract only the two tagged lower masses.",
+      "observer": "Ada measures the parent; Bea measures the two tracks. These illustrative budgets are not native energies on 312.",
+      "clock": "Associate each track measurement to the same vertex. Correct the Doppler readings on the same affine clock calibration.",
+      "reading": "Zero in both budgets excludes a positive-energy remainder. Zero only in the first permits an unseen backward photon. With finite errors a separate gap test can still identify both lowest masses.",
+      "values": [
+        {
+          "label": "Budgets permitting a backward photon",
+          "value": "0, 1"
+        },
+        {
+          "label": "Two upper limits on excess mass",
+          "value": "5/199, 51/1000"
+        },
+        {
+          "label": "Independently supplied next-mass gap",
+          "value": "1/16"
+        },
+        {
+          "label": "Maximum remaining energy in the interval example",
+          "value": "3/40"
+        }
+      ]
+    },
+    {
+      "label": "Match the parent and both arrivals",
+      "substrate": "On a separate emitter experiment, enroll each release once. Read the emitter\u2019s prior sign, its actual payees, and the work each terminal can spend.",
+      "observer": "Two cohorts each have eight releases where the earlier sign and both receiver identities agree. Pairing source tags from one cohort with receiver tags from the other gives zero matching releases.",
+      "clock": "Use the earlier sign assay and the later paired debit and credit on the same source release. Terminal work is checked on copies after release.",
+      "reading": "Counting two receivers alone also accepts three-payee releases. The physical meson comparison requires a positive event surplus for each channel after accidental matches, extra products and species ambiguities are bounded.",
+      "values": [
+        {
+          "label": "Source windows",
+          "value": "192"
+        },
+        {
+          "label": "Two-payee releases",
+          "value": "24"
+        },
+        {
+          "label": "Three-payee controls",
+          "value": "24"
+        }
+      ]
+    }
+  ]
+}
