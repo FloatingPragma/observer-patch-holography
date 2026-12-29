@@ -1,0 +1,24 @@
+# Two successive echoes test a stationary reconstruction
+
+On the bounded Level 202 preparation with a retained deposit at B, observer 16 sends six prepaid grants into the existing apparatus. Its first return comes from 23. Its second comes from 113. In the first window an actual chain goes through 23, and in the second an actual chain goes through 113. Four other messages miss their deadlines. Individually marking the senders, at cuts of their own books, checks where each message really goes. [Native marks and controls](NATIVE.md)
+
+Here an entry counts either an issue or a receipt in the local science book. Write $a_0,a_1,a_2$ for entries 4, 6 and 8 of 16. The latter two are its first and second receipts. The table follows causal links through all stations before projecting onto these three.
+
+| Window at 16 | Events joined by paid paths | Two missing directions |
+|---|---|---|
+| $a_0$ to $a_1$ | $a_0$ reaches entry 3 at 23. Entry 4 at 23 reaches $a_1$. | $a_0$ cannot reach entry 1 at 113 along these payments. That entry cannot reach $a_1$ along them either. |
+| $a_1$ to $a_2$ | $a_1$ reaches entry 2 at 113. Entry 3 at 113 reaches $a_2$. | $a_1$ cannot reach entry 7 at 23 along these payments. That entry cannot reach $a_2$ along them either. |
+
+**What would the missing paths mean in a geometry?** Suppose the stations are at rest in a stationary description, with attainable fixed earliest travel times in each direction. A station can wait after an early arrival. Let $D_{23}$ and $D_{113}$ be the sums of the fastest outward and return times. The two directions can have different speeds. No equal receipt periods or synchronization of the three notebooks is required.
+
+The first window lasts long enough for $D_{23}$. If the first pair of missing paths were physically impossible, the time from $a_0$ to 113's entry would be less than the outward minimum, and the time from that entry to $a_1$ less than the return minimum. Adding gives a window shorter than $D_{113}$. The second window gives the reverse ranking by the same argument. Hence **no such stationary account makes all four missing paths impossible**. This holds even if successive entries within one service take zero proper time.
+
+A finite resolution version keeps the time spent at 23 between its entries 3 and 4, and at 113 between entries 2 and 3. In the stationary dating let their sum be $H$. On each missing direction let the slack be the positive part of the time available before the recipient's deadline minus the earliest transit time. Adding both window bounds gives total slack at least $H$. At least one of the four slacks is at least $H/4$. An independent positive duration bound is required for a numerical margin. The two incoming receipts at 23 occur within one native service. [Checked inequalities](EchoOrder.lean)
+
+**A direct intervention.** Observer 113 can use one additional grant immediately after its first receipt. Its mark then reaches 16 before the identified first payment from 23. That same 23→16 payment carries the mark back to 16. Delaying the extra grant until 113's second receipt leaves the mark too late. Local entry numbers change under the intervention, so the comparison follows the original 23→16 ticket. This distinguishes a funding limit from physical impossibility on the two tested preparations. [Funding, source checks and matched tickets](priority/README.md)
+
+**Which geometries still fit?** For the blank and the three-grant C control, three resting stations at the corners of a 5–12–13 triangle reproduce every ordered and unordered pair among their entries. The B3 history fails the stationary test above. The same three straight, coasting worldlines in flat spacetime realize the complete projected order on *all* ten preparations, including B3. Observer 16 can keep the same assigned dates for all its entries throughout. In its frame the other two stations move at $3c/5$. A boost at $c/3$ gives them speed $c/3$ in one direction and gives 16 the same speed in the other. These are exact examples of compatible geometry. The velocities and lengths are freely chosen witness values. Additional measured ranges or a material trajectory could distinguish them.
+
+For B3 the [integer light-cone check](read.py) tests both directions for all 190 pairs among the twenty entries at 16, 23 and 113. It also checks the other funding budgets and the simultaneous-admission controls with the same worldlines. This establishes a restriction on the effective account of these three observers. A gravitational source still needs independent area or freely moving matter measurements at the same calibrated sites. The chosen three worldlines place no constraints on the other stations' physical positions.
+
+Run `python3 -ISB read.py` here. Use `lake env lean /path/to/EchoOrder.lean` from the RER Lean project for the finite inequalities.
