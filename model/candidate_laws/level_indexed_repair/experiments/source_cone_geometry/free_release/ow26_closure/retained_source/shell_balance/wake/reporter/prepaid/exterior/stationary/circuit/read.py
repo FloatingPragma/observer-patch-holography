@@ -9,7 +9,7 @@ STATIONARY = run_path(str(HERE.parent / "read.py"))
 FOCUS = (16, 23, 113)
 
 
-def ancestry(words, roster):
+def ancestry(words, roster, focus=FOCUS):
     journals, _, _ = STATIONARY["READER"]["ordered_tickets"](words, roster)
     direct = {}
     issues = {}
@@ -32,7 +32,7 @@ def ancestry(words, roster):
         for predecessor in direct[entry]:
             prior.update(ancestors[predecessor])
         ancestors[entry] = prior
-    survey = {event for event in ancestors if event[0] in FOCUS}
+    survey = {event for event in ancestors if event[0] in focus}
     return {event: ancestors[event] & survey for event in survey}
 
 
