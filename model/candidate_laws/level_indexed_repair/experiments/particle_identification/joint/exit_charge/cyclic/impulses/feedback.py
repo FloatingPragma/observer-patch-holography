@@ -28,7 +28,8 @@ def refunds(counts, door):
 
 class Response:
     def __init__(self):
-        self.archive, self.shifts, self.signature, _ = T["instrument"]()
+        self.archive, self.shifts, self.signature, coordinates = T["instrument"]()
+        self.hands = {q: h for h, q in coordinates.items()}
         self.blank = {v: k for k, v in R["expected"](self.signature).items()}
 
     def displacement(self, grants):
@@ -81,20 +82,25 @@ class Response:
         return candidates
 
 
+def exterior(frame, ring, rim, roster):
+    """Project onto the six catcher books. Detect any additional source."""
+    hits, returns = [], []
+    for u, v in zip(ring, rim, strict=True):
+        doors, slots = roster[str(v)]
+        book = bytes.fromhex(frame.get(str(v), ""))
+        assert all(w < 3 or (w < 6 and slots[w - 3] == u) for w in book)
+        hits.append(book.count(3 + slots.index(u)))
+        returns.append(book.count(doors.index(u)))
+    return tuple(hits), tuple(returns)
+
+
 def read_frames(data, table):
-    """Use bilateral frames for the audit. Restrict the input to rim words below."""
     raw = R["decode_frames"](data, table.archive)
     result = []
     for frame, (issued, paid_back) in zip(data["frames"], raw, strict=True):
-        hits, returns = [], []
-        for u, v in zip(data["ring"], data["rim"], strict=True):
-            doors, slots = data["roster"][str(v)]
-            book = bytes.fromhex(frame.get(str(v), ""))
-            assert all(word < 3 or slots[word - 3] == u for word in book)
-            hits.append(book.count(3 + slots.index(u)))
-            returns.append(book.count(doors.index(u)))
-        assert (hits, returns) == (issued, paid_back)
-        result.append((tuple(hits), tuple(returns)))
+        pair = exterior(frame, data["ring"], data["rim"], data["roster"])
+        assert pair == (tuple(issued), tuple(paid_back))
+        result.append(pair)
     return result
 
 
