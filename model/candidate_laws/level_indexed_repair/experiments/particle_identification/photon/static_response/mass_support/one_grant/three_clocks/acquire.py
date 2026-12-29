@@ -1,6 +1,7 @@
 """Time three ring outlets on their own separately funded motors."""
 
 from dataclasses import replace
+from itertools import product
 import gzip
 import json
 from pathlib import Path
@@ -17,7 +18,7 @@ PROTOCOLS = {"equal": (1, 1, 1), "unequal": (3, 1, 2)}
 SPAN = 15
 
 
-def acquire(level, width=4):
+def apparatus(level, width, stations):
     if level == 1:
         mesh = BENCH["SMALL"]["prepare"](1, placement=1, stock=1)
         ids = {u: u for u in range(mesh.sink)}
@@ -28,13 +29,21 @@ def acquire(level, width=4):
     with gzip.open(BENCH["STATIC"] / filename) as f:
         survey = json.load(f)
     names = survey["sites"][:12]
-    rim = [ids[names[6 + i]] for i in STATIONS]
+    rim = [ids[names[6 + i]] for i in stations]
     ring = [ids[u] for u in names[:6]]
-    motor_names = [
-        min(inverse[int(j)] for j in mesh.near[c] if inverse[int(j)] not in names)
+    candidates = [
+        sorted(inverse[int(j)] for j in mesh.near[c] if inverse[int(j)] not in names)
         for c in rim
     ]
-    motors = [ids[u] for u in motor_names]
+    for motor_names in product(*candidates):
+        motors = [ids[u] for u in motor_names]
+        if len(set(motors)) == len(rim) and all(
+            set(mesh.near[m]).intersection(ring + rim + motors) == {c}
+            for m, c in zip(motors, rim, strict=True)
+        ):
+            break
+    else:
+        raise ValueError("The requested receivers have no independent motor placement.")
     names.extend(motor_names)
     for m, c in zip(motors, rim, strict=True):
         assert set(mesh.near[m]).intersection(ring + rim + motors) == {c}
@@ -64,6 +73,13 @@ def acquire(level, width=4):
     for m, c in zip(motors, rim, strict=True):
         hands[m] = list(mesh.near[m]).index(c)
     mesh = replace(mesh, stock=stock, mask=np.zeros_like(mesh.mask))
+    return mesh, names, loc, chart, offsets, hands, ring, rim, motors
+
+
+def acquire(level, width=4):
+    mesh, names, loc, chart, offsets, hands, ring, rim, motors = apparatus(
+        level, width, STATIONS
+    )
     openings = SINGLE["product"](range(3), repeat=6)
     openings = [h for h in openings if SINGLE["rooted"](h)]
     assert len(openings) == 320

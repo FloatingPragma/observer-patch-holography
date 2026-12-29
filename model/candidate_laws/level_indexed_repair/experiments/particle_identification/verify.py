@@ -8,6 +8,10 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "photon/static_response/mass_support/one_grant/three_clocks/interior/read.py",
+    "photon/static_response/mass_support/one_grant/bridge_amplitude/read.py",
+    "photon/static_response/mass_support/one_grant/solenoidal/read.py",
+    "photon/static_response/mass_support/ward/read.py",
     "families/production/guide_collision/free_exit/charge/after_capture/read.py",
     "joint/source_removal_probe/read.py",
     "families/production/guide_collision/free_exit/charge/read.py",
@@ -380,6 +384,9 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "photon/static_response/mass_support/one_grant/three_clocks/interior/acquire.py",
+    "photon/static_response/mass_support/one_grant/bridge_amplitude/acquire.py",
+    "photon/static_response/mass_support/one_grant/solenoidal/acquire.py",
     "families/production/guide_collision/free_exit/charge/after_capture/acquire.py",
     "joint/source_removal_probe/acquire.py",
     "families/production/guide_collision/free_exit/charge/acquire.py",

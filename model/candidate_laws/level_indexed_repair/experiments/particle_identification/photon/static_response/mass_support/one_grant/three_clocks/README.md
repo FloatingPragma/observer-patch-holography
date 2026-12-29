@@ -1,5 +1,7 @@
 # Three catchers test a reciprocal flight time
 
+A [continuing eight-release train](interior/README.md) compares three adjacent registered receivers. The total arrivals obey the central scalar equation; their local dates resolve the otherwise hidden contribution of the central station’s first payable door.
+
 **Five timed routes predict eight ticks for the sixth if the guide is reciprocal and each source and detector adds its own delay. The sixth catcher reading was 3½ ticks.** Each directional trial released a single grant. Both directions of each pair delivered 24 grants in 320 launches. Which catch arrived early goes around the triangle in the same sense at all three observers. [Plan](PLAN.md) · [Independent reader](read.py) · [Replay](replay.json)
 
 ### What was timed

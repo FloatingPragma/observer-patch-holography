@@ -1,0 +1,3 @@
+# Time single-grant arrivals across one open bond
+
+Start with an empty held station 5 on the six-station ring. Pay one source at 0 or 1 and date the hit at the separately clocked outlets of stations 2 and 3. Keep all arrivals, losses and blank clocks. Every survivor must pay the bridge from 1 to 2. Read the first available bins and the complete support. Use the 320 recurrent full-ring openings as the primary ensemble and all 729 independent initial doors as a control. These targets were chosen after inspecting ordinary single-grant paths; the blocked, jointly clocked apparatus is a follow-up. Require a one-contact clock calibration at both outlets on each cadence. Compare a common scalar causal amplitude with local direct square-law detection on restored preparations.

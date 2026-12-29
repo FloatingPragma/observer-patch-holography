@@ -1,5 +1,7 @@
 # A single grant reaches the same outlet at different dates from its two neighbours
 
+Four releases produce a [signed circulating difference](solenoidal/README.md) on this guide while matching ordinary net work on every ring bond. A [single open bond](bridge_amplitude/README.md) also tests an amplitude prediction independently of the unknown path phases.
+
 On Level 202, observer **32670726** eventually recorded **56 of 320** releases from either mirror source. Its own independently paid clock distinguished the two. On the earliest possible two-contact flight, **55** arrived from source **33358336**, compared with **21** from **32676864**. The difference recurred on complete Level 1 at observer **17**, with sources **7 and 9**. Every trial released exactly one science grant. [Level 202 tickets](level202.json.gz) · [Level 1 tickets](level1.json.gz)
 
 For equally likely sources, guess 33358336 on an early arrival and 32676864 on a later arrival. That correctly identifies **90 of the 112 delivered grants (45/56)**. Including all launches, the equal number of misses for either source leaves **177/320** correct. No rule using the catcher's entire 16-tick book does better on this ensemble. The odds refer to equally weighted preparations; the final catch count alone gives even odds.
