@@ -1,0 +1,72 @@
+{
+  "id": "clocked-work",
+  "title": "Which work travelled on this clocked return?",
+  "rows": [
+    "OW-02",
+    "OW-26"
+  ],
+  "preparation": "On bounded Level 202, placement 1503/11, follow grant 36 through two consecutive returns to observer 0. Price its next payment at six matched arrivals on separate copies.",
+  "scope": "This measures a moving work unit on the same history as two radar-clock intervals. Physical distances, an inertial mass and acceleration require independent measurements.",
+  "frames": [
+    {
+      "label": "Price the work at the recorded crossing",
+      "substrate": "One free surplus makes successive excursions from observer 0. The longer one includes the sequence 47 to 26 to 13 to 4.",
+      "observer": "0 dates both returns. Each crossing station tries to pay its next neighbour before arrival, immediately after receipt, and after forwarding.",
+      "clock": "0 counts credits 1932 to 1933, then 1933 to 1934. Station 26 dates its own incoming payment on credit 1966.",
+      "reading": "Both excursions take one tick at 0. The ability to pay once moves through the intervening stations.",
+      "values": [
+        {
+          "label": "Matched transfers in the two intervals",
+          "value": "2, 674"
+        },
+        {
+          "label": "Payments available at 26 before / on / after arrival",
+          "value": "0, 1, 0"
+        }
+      ]
+    },
+    {
+      "label": "Hold the traveller and substitute a payment",
+      "substrate": "Leave the surplus at 47 and independently fund 13. The direct substitution pays the same task to 4.",
+      "observer": "4 gets the same word on credit 1954 after the same 3,910 earlier journal words. Work assays at 47 and 13 distinguish the alternatives.",
+      "clock": "47’s receipt is at credit 1908 and 13’s at 1974. The identification uses matched transfers on both clocks.",
+      "reading": "The receiver's identical payment can accompany different locations of the original work.",
+      "values": [
+        {
+          "label": "Task capacity at 47, 13 on ordinary arrival",
+          "value": "0, 1"
+        },
+        {
+          "label": "With original parked and 13 independently funded",
+          "value": "1, 1"
+        },
+        {
+          "label": "Word received by 4 in both trials",
+          "value": "fc"
+        },
+        {
+          "label": "47 mark delivered to 0 on its inquiry, travelling / parked",
+          "value": "1908, 1907"
+        }
+      ]
+    },
+    {
+      "label": "Ask for a prompt echo",
+      "substrate": "On a matched copy supply two auxiliary units at 13. Give it three opportunities to pay immediately after 26 sends the original question.",
+      "observer": "26 records the same incoming and returning tickets on credits 1966 and 1967 in the funded and ordinary experiments.",
+      "clock": "13 receives on credit 1974. It answers on 1974 in the prompt arm and on 1976 in the free run.",
+      "reading": "The caller's whole compact record through its answer agrees. Comparing 13’s clock exposes the delay. The physical propagation time still needs calibration.",
+      "values": [
+        {
+          "label": "Replies with question / held / local replacement",
+          "value": "1, 0, 1"
+        },
+        {
+          "label": "Intervening responder receipts, prompt / ordinary",
+          "value": "0, 2"
+        }
+      ],
+      "evidence": "PROMPT.md"
+    }
+  ]
+}

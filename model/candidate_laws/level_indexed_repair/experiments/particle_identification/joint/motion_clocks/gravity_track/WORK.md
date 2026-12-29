@@ -25,3 +25,5 @@ Two controls determine what that price can identify.
 Thus the paid detector identifies an immediately transferable work unit at a specific crossing. Tagging that crossing preserves the chronology for the [clock-chain comparison](README.md). Measuring its speed also needs a distance and a clock calibration. Identifying the saved grant with translational energy requires an additional calibration on this moving branch.
 
 From this directory run `python3 -IBS prices.py` for independent scoring or `python3 -IB acquire.py` to reacquire with NumPy and the native compiler. [Native acquisition](acquire.py)
+
+On the same first crossing, a paid inquiry from 4 to 0 distinguishes work delivered from 47 from a local replacement at 13. Two auxiliary units also make 13 return 26’s question on its arrival credit. Comparing 13’s record with the ordinary response reveals a two-credit delay invisible in 26’s notebook. [Paid clock inquiry](../../../../../openwave/annihilation/radiation_work/late_report/source_work/clock_bridge/README.md) · [Prompt return](../../../../../openwave/annihilation/radiation_work/late_report/source_work/clock_bridge/PROMPT.md)

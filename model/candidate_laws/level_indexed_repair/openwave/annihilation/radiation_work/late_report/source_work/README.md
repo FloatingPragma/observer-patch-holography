@@ -20,3 +20,5 @@ There is also an earlier lower bound. With one starting resident and one require
 Together the four comparisons establish the amount supplied at each named site, including zero, on these preparations. They do not assign an individual disposal after a meeting of two surpluses. The [two-rail test](../../assignments/README.md) determines which such assignments the books admit. To convert this work budget into a physical radiation or missing-energy measurement, the observers still need a common energy calibration and independent identification of the in- and outgoing excitations.
 
 Run `python3 -IBS read.py` to infer the grants from the deposited records and `python3 -IB acquire.py` with the simulator dependencies to repeat the measurements.
+
+The same work comparison has now been made at six timed arrivals of grant 36 on the gravity team’s bounded 1503/11 preparation. The emitter and receiver can test the work and source history on the same ticket that dates the crossing. [Clock, work and prompt return](clock_bridge/README.md)

@@ -28,6 +28,7 @@ def run():
         "annihilation/radiation_work/assignments/cards.py",
         "annihilation/radiation_work/late_report/cards.py",
         "annihilation/radiation_work/late_report/one_rail/read.py",
+        "annihilation/radiation_work/late_report/source_work/clock_bridge/cards.py",
         "charge_profile/terminal_work/replay.py",
         "meson_comparison/read.py",
     ):

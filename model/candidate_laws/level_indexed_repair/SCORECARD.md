@@ -50,6 +50,8 @@ On Level 202 a one-grant flight carries the entire calibrated signed work of +鈪
 
 At three physical corners, a single passage gives the 2:1:1 balance of the proposed lepton filter. The continuing flight yields 54 returns per 729 against its lower bound of 144. On other enrolled flights two independently stopped emissions still save two grants, and recapturing work during a signed transfer leaves its sign at a different observer. [Three-corner test](experiments/particle_identification/families/face_returns/README.md) 路 [Signed starts and assays](experiments/particle_identification/families/face_returns/signed/README.md) 路 [Two-emission work measurement](experiments/particle_identification/photon/loss/work/README.md) 路 [Signed flight under load](experiments/particle_identification/joint/track_load/README.md)
 
+**Shared timing and motion measurement (OW-02, OW-26).** The gravity and particle experiments now use the same grant-36 ticket. At 13 a received unit can fund one onward payment. An independent local grant can reproduce that payment, and an upstream work measurement and a paid clock report distinguish the two preparations. Observer 26 records the same one-credit round trip whether 13 answers on arrival or two of its own credits later. Physical range and inertial energy still require independent calibration. [Matched measurements](openwave/annihilation/radiation_work/late_report/source_work/clock_bridge/README.md) 路 [Prompt-return control](openwave/annihilation/radiation_work/late_report/source_work/clock_bridge/PROMPT.md)
+
 ### OpenWave standing
 
 The [microscopic measurement chain](openwave/MICROSCOPIC_CHAIN.md) connects the shared premises for charge, clocks, radiation and colour to the observations that could settle them.
