@@ -1,0 +1,199 @@
+{
+  "accounts": [
+    "equalLegs",
+    "equalTurnaround"
+  ],
+  "chains": {
+    "10": [
+      {
+        "fromHome": 30,
+        "payerCredit": 1895,
+        "payerProbeEntry": 40,
+        "payload": 31,
+        "recipientCredit": 1879,
+        "recipientProbeEntry": 45,
+        "ticket": [
+          30,
+          1,
+          625
+        ],
+        "toHome": 47
+      },
+      {
+        "fromHome": 47,
+        "payerCredit": 1879,
+        "payerProbeEntry": 46,
+        "payload": 31,
+        "recipientCredit": 1990,
+        "recipientProbeEntry": 54,
+        "ticket": [
+          47,
+          2,
+          632
+        ],
+        "toHome": 26
+      },
+      {
+        "fromHome": 26,
+        "payerCredit": 1990,
+        "payerProbeEntry": 55,
+        "payload": 31,
+        "recipientCredit": 1973,
+        "recipientProbeEntry": 41,
+        "ticket": [
+          26,
+          0,
+          655
+        ],
+        "toHome": 45
+      }
+    ],
+    "11": [
+      {
+        "fromHome": 45,
+        "payerCredit": 1973,
+        "payerProbeEntry": 42,
+        "payload": 31,
+        "recipientCredit": 1989,
+        "recipientProbeEntry": 52,
+        "ticket": [
+          45,
+          2,
+          659
+        ],
+        "toHome": 26
+      },
+      {
+        "fromHome": 26,
+        "payerCredit": 1989,
+        "payerProbeEntry": 53,
+        "payload": 31,
+        "recipientCredit": 2433,
+        "recipientProbeEntry": 45,
+        "ticket": [
+          26,
+          2,
+          655
+        ],
+        "toHome": 13
+      },
+      {
+        "fromHome": 13,
+        "payerCredit": 2434,
+        "payerProbeEntry": 48,
+        "payload": 31,
+        "recipientCredit": 2195,
+        "recipientProbeEntry": 37,
+        "ticket": [
+          13,
+          1,
+          700
+        ],
+        "toHome": 4
+      },
+      {
+        "fromHome": 4,
+        "payerCredit": 2196,
+        "payerProbeEntry": 40,
+        "payload": 31,
+        "recipientCredit": 1957,
+        "recipientProbeEntry": 39,
+        "ticket": [
+          4,
+          1,
+          682
+        ],
+        "toHome": 15
+      },
+      {
+        "fromHome": 15,
+        "payerCredit": 1957,
+        "payerProbeEntry": 40,
+        "payload": 31,
+        "recipientCredit": 1895,
+        "recipientProbeEntry": 39,
+        "ticket": [
+          15,
+          2,
+          667
+        ],
+        "toHome": 30
+      }
+    ]
+  },
+  "clock103": {
+    "1669": "31313/16",
+    "1670": "31361/16",
+    "1671": "31365/16",
+    "1672": "31409/16",
+    "1673": "31413/16",
+    "1674": "31417/16",
+    "1675": "15721/8",
+    "1676": "15745/8",
+    "1677": "15747/8",
+    "1678": "31501/16",
+    "1679": "31549/16",
+    "1680": "31553/16",
+    "1681": "31589/16",
+    "1682": "31593/16",
+    "1683": "15801/8",
+    "1684": "15825/8",
+    "1685": "15827/8",
+    "1686": "15829/8"
+  },
+  "home30At1895": {
+    "10": {
+      "payerCredit": 1957,
+      "payload": 31,
+      "recipientCredit": 1895,
+      "ticket": [
+        15,
+        2,
+        667
+      ]
+    },
+    "11": {
+      "payerCredit": 1957,
+      "payload": 31,
+      "recipientCredit": 1895,
+      "ticket": [
+        15,
+        2,
+        667
+      ]
+    }
+  },
+  "matchingNewReceiptsAt30": 22,
+  "orderOfTwoMatchedReceipts": {
+    "10": {
+      "clock30ReceiptBeforeReturnedTicket": true,
+      "receiverCredit": 1974,
+      "receiverProbeEntry": 43,
+      "senderCredit": 1990,
+      "ticket": [
+        66,
+        2,
+        683
+      ]
+    },
+    "11": {
+      "clock30ReceiptBeforeReturnedTicket": false,
+      "receiverCredit": 1973,
+      "receiverProbeEntry": 41,
+      "senderCredit": 1990,
+      "ticket": [
+        66,
+        2,
+        683
+      ]
+    }
+  },
+  "payersAt103Credit1670": [
+    136,
+    138
+  ],
+  "payersAt45Credit1973": [
+    26,
+    66
+  ]
+}
