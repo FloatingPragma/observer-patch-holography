@@ -1,0 +1,100 @@
+{
+  "id": "nucleon-work-resolution",
+  "title": "Can the work meter distinguish the two nucleon masses?",
+  "rows": [
+    "OW-14",
+    "OW-15"
+  ],
+  "preparation": "Use the 511 keV work grant calibrated on one resting capture. Compare its resolution with the masses printed in OW-15.",
+  "scope": "W measures the costs of native capture jobs. The nucleon entries test a proposed use of that work scale.",
+  "frames": [
+    {
+      "label": "Count work",
+      "substrate": "Use the four independent preparations from the resting-pair test.",
+      "observer": "W records the least bid for a payment. A third observer signs the job.",
+      "clock": "K closes the trial on W’s receipt clock.",
+      "reading": "The sharp difference between two grant counts is a whole number.",
+      "values": [
+        {
+          "label": "One grant",
+          "value": "511 keV"
+        },
+        {
+          "label": "Single saving",
+          "value": "1 grant"
+        },
+        {
+          "label": "Pair saving",
+          "value": "2 grants"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Try the printed precision",
+      "substrate": "Interpret each displayed decimal as a rounding bin.",
+      "observer": "A grant counter places both nearest readings outside their respective bins.",
+      "clock": "The energy difference is independent of any common clock or energy zero.",
+      "reading": "Neither adjacent integer difference fits the required gap.",
+      "values": [
+        {
+          "label": "Required gap",
+          "value": "1.2–1.4 MeV"
+        },
+        {
+          "label": "Two grants",
+          "value": "1.022 MeV"
+        },
+        {
+          "label": "Three grants",
+          "value": "1.533 MeV"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Read four trials",
+      "substrate": "Group four archived trials as four singles or as a blank, a pair and two singles.",
+      "observer": "W and the payee distinguish the individual bids.",
+      "clock": "Keep the receipt at the end of each trial.",
+      "reading": "The restoration bills add to the same total. A pooled mean can conceal different individual readings.",
+      "values": [
+        {
+          "label": "Both totals",
+          "value": "24 grants"
+        },
+        {
+          "label": "First savings",
+          "value": "1, 1, 1, 1"
+        },
+        {
+          "label": "Other savings",
+          "value": "0, 2, 1, 1"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Resolve a smaller difference",
+      "substrate": "Consider an independent energy comparator on nine identical targets.",
+      "observer": "To pass, observers must bracket each pool strictly between two thresholds and control interaction costs.",
+      "clock": "The thresholds specify a future experiment.",
+      "reading": "Nine is the smallest common pool admitting adjacent thresholds strictly inside both bins.",
+      "values": [
+        {
+          "label": "Copies",
+          "value": "9"
+        },
+        {
+          "label": "Proton thresholds",
+          "value": "16,525–16,526"
+        },
+        {
+          "label": "Neutron thresholds",
+          "value": "16,548–16,549"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

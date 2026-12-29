@@ -8,6 +8,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 READERS = (
     "rest_pair/verify.py",
+    "rest_pair/resolution/check.py",
     "recoil/read.py",
     "recoil/controls.py",
     "guide_balance/check.py",
