@@ -12,7 +12,10 @@ the compact book misses entirely. A credit delivered to the same
 receiver by its sixth receipt predicts which later block carries a
 distant signal. The [clock comparison at 57 and 34](CALENDARS.md)
 tests whether these counts can serve as steady clocks in a
-different experiment. On a separate [optical guide](CATCH.md),
+different experiment. Four of those payments exclude every fixed
+nonnegative weighting of receipts from the other doors under the
+stated clock windows and constant travel time.
+On a separate [optical guide](CATCH.md),
 D and X recover the number of transfers before capture with at most
 thirteen binary readings on repeated copies. The catcher records
 one receipt for every tested length.
@@ -139,6 +142,7 @@ python3 -IBS coincidence.py
 python3 -IBS silence.py
 python3 -IBS reported.py
 python3 -IBS calendars.py
+python3 -IBS off_contact.py
 python3 -IBS catch_clock.py
 ```
 

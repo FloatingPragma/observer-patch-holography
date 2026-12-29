@@ -90,3 +90,60 @@ origins. The block clock permits 1507/7/3.
 Run `python3 -IBS calendars.py`. Counts refer only to these books.
 The [earlier silent interval](SILENCE.md) and this drive use
 different preparations. Neither supplies a rate for the other.
+
+## Can different weights on the other doors fix a steady clock?
+
+Four tickets suffice to exclude a whole class of clocks. Use the
+[metered books](../cut_variance/nested_sources/annular_balance/shell_transits/clock_trains/README.md)
+of 1507/3/3 on the bounded Level 202 chart. These are examples
+selected after reading the records. The test on the two examples
+below makes no claim about prevalence.
+
+At 57 pay a clock increment a per receipt from 36 and b from 82.
+At 34 use c for 19 and d for 53. Ignore all receipts on the
+contact under test. Allow any fixed nonnegative weights in a common
+unit, including a different conversion on each side. Put W = a+b+c+d
+and require W positive. For each direct ticket form the reading at
+57 minus that at 34. Call it f. The zeros are arbitrary but fixed.
+
+Even allow the true event at 57 to lie anywhere in a window of width
+a+b starting at its reading, and at 34 in a window of width c+d.
+In a given direction, constant travel time requires all f values to
+lie in one interval of width W. Indeed, the time difference has one
+fixed value and the unknown phase difference ranges from −(c+d)
+to a+b. This argument also allows fixed shifts of either window.
+
+| Ticket from 34 | 36 to 57 | 82 to 57 | 19 to 34 | 53 to 34 |
+| --- | ---: | ---: | ---: | ---: |
+| 646 | 6 | 4 | 6 | 6 |
+| 662 | 16 | 17 | 17 | 18 |
+| 676 | 28 | 28 | 26 | 27 |
+| 682 | 31 | 31 | 31 | 32 |
+
+The columns count receipts since the opening of the train.
+Subtract the last two columns with their weights. The entries give
+
+    8 (f676 − f646) + 16 (f676 − f662) + 85 (f676 − f682)
+        = 113 W + 8 c.
+
+If every difference were at most W, the left side could reach at
+most 109 W. Hence even one direction requires a spread of at least
+113 W / 109. If the windows stand, travel times in that direction
+must vary by at least 4 W / 109. Alternatively either the clocks
+or the window model must change.
+
+The [integer check](off_contact.py) matches the payer, ordinal and
+payload in both books. It verifies the bound and a second example
+where each direction has its own offset. Here Δ is the largest
+difference within either direction. The weights in the last column
+attain that spread on all 88 tickets for the specified opening.
+
+| Opening | Minimum Δ / W | Weights a, b, c, d |
+| --- | ---: | --- |
+| 1507/3/3 | 113/109 | 14, 40, 0, 55 |
+| 1507/5/3 | 95/93 | 14, 32, 8, 39 |
+
+Sharpness here concerns the necessary spread test alone. The bound
+uses no assumption about order within a clock window. It leaves
+open clocks with memory, other signal paths and variable delays.
+Run `python3 -IBS off_contact.py` to check the arithmetic.

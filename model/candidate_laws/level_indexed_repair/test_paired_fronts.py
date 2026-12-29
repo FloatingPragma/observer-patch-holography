@@ -160,3 +160,15 @@ def test_optical_return_and_invalid_reports():
     with pytest.raises(AssertionError):
         catch["verify_report"]([station, catch["D"], 2, "0402", "00"*32],
                                station, {station: 1})
+
+
+def test_all_nonnegative_side_weights():
+    side = runpy.run_path(str(HERE / "off_contact.py"))
+    assert side["check"]() == {
+        "1507/3/3": ((113, 113, 121, 113), Fraction(113, 109), (113, 111)),
+        "1507/5/3": ((95, 95, 95, 95), Fraction(95, 93), (95, 95)),
+    }
+    # Cancelling the overall origin alone would mix different travel times.
+    with pytest.raises(AssertionError):
+        side["bound"]({(34, 1): (1, 0, 0, 0), (57, 1): (0, 0, 0, 0)},
+                      {(34, 1): 1, (57, 1): -1}, (1, 0, 0, 1))
