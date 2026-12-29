@@ -12,6 +12,12 @@ $$ X \to L \to 32670739 \to 32670748 \to O \to R \to X \to D \to B.$$
 
 Here L = 32676876, D = 32676894 and B = 32676891. X records the return on its second incoming receipt, and D then records its own second receipt. The two preparations later take different routes. The dark and diverted preparations stay silent after the same grant at X. Both optical circulations and both physical collars reproduce the comparisons. There are 46 paid contacts per collar across twelve trials. The challenge adds a unit after capture. The tickets leave the identity of the stored and admitted units unresolved.
 
+### Does the catch report the direction selected at the source?
+
+On the very same long flights, observer **2037** can read the selected optical route from its first payer, 2038 for one sense and 2042 for the other. Counting net payments on the two independently surveyed launch faces gives $(+2,-2)$ and $(-4,-1)$ respectively. At the catch, the complete records of all fourteen stations coincide between those two source settings. This includes every enrolled station’s earlier tickets, every price panel, both local clocks, every challenge payment and the records at clearance. The equality holds for the X and N destinations separately. Hence a reader restricted to these records and given either source direction equally often can identify the direction only half the time. This is an exact equality of records on the enrolled preparations. [Launch-face survey](../../field_release/README.md) · [Catch comparison](moving_charge_read.py)
+
+The controls answer two different photon questions. The launch observers can read which way the disturbance circulated. The post-capture sign pair has the same values and locations for either launch. A test of transported photon polarization needs a calibrated analyzer at the receiving end with sensitivity to a change in the transverse excitation at fixed incidence. Optical circulation at the source alone supplies no such calibration.
+
 ### A signed reading survives the circuit
 
 Use the [independent three-valued calibration](../../../charge/README.md) with R positive. A payment from a station of weight $q_u$ to its neighbour of weight $q_v$ lowers the payer’s local account by $q_v$ and raises the receiver’s by $q_v$. Both the holding and next door enter each local account. On the six-station circuit only R has nonzero holding weight, $q_R=+1$ modulo three. The moving excess therefore gives zero at L, +1 at R, and zero upon returning to X. The next landing gives −1 at D.

@@ -5,6 +5,7 @@ stock gains apply on reception with a fixed door. Unmeasured outlet turn
 terms are not needed for the radius-one comparison at D.
 """
 
+from collections import Counter
 from pathlib import Path
 from runpy import run_path
 
@@ -110,6 +111,19 @@ def signed(path, panels, wires, meter):
     assert all(sum(residue(p).values()) % 3 == 0 for p in times)
 
 
+def source_sense(history, faces, sense):
+    """Read the launch near 1940 independently of the remote catch."""
+    assert history[:2] == [1940, 2035]
+    visit = history.index(2037)
+    assert history[visit - 1] == (2038 if sense == 1 else 2042)
+    counts = Counter(zip(history, history[1:]))
+    circulation = tuple(
+        sum(counts[u, v] - counts[v, u] for u, v in zip(face, face[1:] + face[:1]))
+        for face in faces
+    )
+    assert circulation == ((2, -2) if sense == 1 else (-4, -1))
+
+
 def verify(data):
     assert data["ring"] == RING and all(
         v in peers(u) for u, v in zip(RING, RING[1:] + RING[:1])
@@ -124,6 +138,12 @@ def verify(data):
         *set().union(*(set(REL["walk"](r["suffix"])) for r in ref.values())),
     }
     assert set(data["rows"]) == set(ref) and len(ref) == 12
+    faces = load(HERE.parents[1] / "field_release/books.json.gz")["faces"]
+    for case in ("flight", "last", "blank"):
+        for destination in (X, N):
+            assert data["rows"][f"-1/{case}/{destination}"] == data["rows"][
+                f"1/{case}/{destination}"
+            ]
     count = 0
     for key, row in data["rows"].items():
         prior = ref[key]
@@ -133,6 +153,8 @@ def verify(data):
         if case != "blank":
             raw += bytes(OPEN["ticket"](D, int(destination))[2:]).hex()
         history = OPEN["J"]["COLD"]["BASE"]["BASE"]["decode_prefix"](raw, old["start"])
+        if case == "flight":
+            source_sense(history, faces, int(sense))
         words = OLD["bilateral"](history)
         assert row["past"] == {str(u): words.get(u, "") for u in sites}
         before, c0 = read(row["opening"], sites)
