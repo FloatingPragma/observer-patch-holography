@@ -29,4 +29,6 @@ The complete paired receipts account for every internal transfer, with no paymen
 
 Run `python3 -IB rest_work.py` to reproduce the late bids and the challenge at the third home. Run `python3 -IBS read_rest_work.py` to reconstruct their cost and ready-door changes from the paid records.
 
+The [exterior source survey](shell_balance/README.md) recovers both the total and the three-site work profile without opening the unknown specimen.
+
 Run `python3 -B acquire.py` and `python3 -ISB check.py`. The archive retains both collars, five source histories per collar, five launches and one idle control per history, and all 360 successful local price readings. Some boundary payees encode the same payer in a different incoming slot on the wider collar. Both raw books are retained. Resolving those slots to the registered physical peers gives identical bilateral paths, payloads and prices.

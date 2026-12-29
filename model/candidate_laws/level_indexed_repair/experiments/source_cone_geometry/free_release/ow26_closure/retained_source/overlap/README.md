@@ -40,4 +40,6 @@ The remainder also gives a lower bound on any larger finite regional description
 
 **Scope for OW-19.** This gives a signed pair contribution at measured fixed ordinary replacement work on the same reference-law sources. Positive mutual information alone does not pick its sign: the *joint* entropy rises when the correlation weakens from $3/4$ to $1/2$. Identifying the full entropy and independently weighed ordinary stress of the same proper ball, testing its fixed-volume area response, and carrying that source to held motion and lensing remain physical premises. A classical record score in nats has no measured conversion to gravitating mass here. [Shared-record theorem and its hypotheses](https://github.com/FloatingPragma/observer-patch-holography/blob/f10abbbf65/Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean)
 
+An [independent aperture survey](aperture/README.md) measures the ordinary exterior response at both illumination levels across these same source correlations.
+
 Run `python3 -IBS read.py` to check both archives. With the law’s dependencies installed, run `python3 -IB acquire.py` and `python3 -IB deliver.py` for native replay. From RER’s Lean project run `lake env lean /path/to/overlap/Pair.lean`.
