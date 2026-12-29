@@ -30,6 +30,8 @@ def run():
         "charge/three_arm/relative_setting/read.py",
         "charge/determinant_sweep/check.py",
         "pair_release/read.py",
+        "charge/single_parent_preparation/cards.py",
+        "../experiments/particle_identification/photon/static_response/mass_support/one_grant/three_clocks/return_query/cards.py",
         "../experiments/particle_identification/photon/static_response/mass_support/one_grant/reflection/cards.py",
         "../experiments/particle_identification/photon/static_response/mass_support/one_grant/three_clocks/cards.py",
         "../experiments/energy_closure/work_spectrum/separation/cards.py",

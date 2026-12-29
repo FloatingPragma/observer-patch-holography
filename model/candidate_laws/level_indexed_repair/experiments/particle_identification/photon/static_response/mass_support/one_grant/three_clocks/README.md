@@ -29,4 +29,6 @@ At $z=1$ the three-against-three product test passes exactly. At $z=1/2$ the mea
 
 **OW-29 and OW-30.** The test gives the observers a way to reject an instrument-delay explanation before assigning a speed or dispersion to a travelling signal. A transverse response on the same flight and an independently identified matter phase and wavelength still require separate evidence. The experiment measures funded contact and delivery times on this guide. No displacement, vacuum wave speed or intrinsic particle helicity is inferred from them.
 
+A [paid follow-up after matched arrivals](return_query/README.md) recovers the launch direction from the next job of a previously visited relay. Two shortened inputs reproduce the prices even though neither started at the remote source.
+
 Run `python3 -IBS read.py` for both receipt archives. Run `python -IB acquire.py` in the scientific environment to reacquire the complete Level 1 and both physical Level 202 collar widths. Each level has 1,920 science trials and two blanks.
