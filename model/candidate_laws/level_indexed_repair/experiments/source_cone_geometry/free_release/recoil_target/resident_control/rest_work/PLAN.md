@@ -1,0 +1,5 @@
+# Replace one captured resident at its own pending detector job
+
+Rebuild B-first on the same marked two-target bench. Give the otherwise identical blank only A's 1940 optical loading grant at the rest cut. On the capture arm give F its usual grant as well. Bid zero or one further grant at F, release the usual J grant, then give C one grant. The enrolled listener is Z, the agreed first payee of C. Read all contacts, balances, detector pages, grant dates and prospective gate settings on the first-success results. Include the two common grants and every outside loss in the price. Check both code assignments, both source senses and both collar widths.
+
+A timing control changes the single replacement on the winning blank: admit F and J together, after the rest cut, so there is no separate completed repair preparing B before J issues its probe. Compare the physical payer order actually read at B, the output and the full endpoint with the original. A differing receipt order or original page is a possible failure of strong restoration. This trial is registered before examining the simultaneous reading.
