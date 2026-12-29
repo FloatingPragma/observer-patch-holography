@@ -2,7 +2,7 @@
 
 from collections import Counter, defaultdict
 import gzip
-from itertools import product
+from itertools import permutations, product
 import json
 from pathlib import Path
 import sys
@@ -20,7 +20,7 @@ def load(name):
 
 def atlas(run):
     inverse = {v: int(k) for k, v in run["chart"].items()}
-    assert len(inverse) == len(run["chart"]) == 57
+    assert len(inverse) == len(run["chart"])
     ports = {inverse[int(u)]: tuple(tuple(inverse.get(v) for v in group)
                                   for group in pairs)
              for u, pairs in run["ports"].items()}
@@ -49,14 +49,14 @@ def normalize(row, inverse, ports):
     return books, tickets[0]
 
 
-def verify(books, tickets, mode, end):
+def verify(books, tickets, mode, end, *, pilot=False):
     """Reconstruct causal transfers in any ready order and branch at every pool."""
     opening = {"station": (2004, 1900, 1964, 2000, 1850),
                "source": (*DONORS, 2000, 1900), "blank": ()}[mode]
     tags = defaultdict(int, {u: 1 << k for k, u in enumerate(opening)})
     originals, dates = defaultdict(dict), Counter()
     # Each entry is one possible position per donor of its payable excess.
-    states = {DONORS}
+    states = {DONORS + (DONORS[:1] if pilot else ())}
     pending = {u: list(reversed(events)) for u, (events, _) in books.items()}
     for _ in tickets:
         t = next((q[-1] for u, q in pending.items() if q and q[-1][0] == u
@@ -76,6 +76,11 @@ def verify(books, tickets, mode, end):
             originals[v].setdefault(pair, stamp)
     assert not any(pending.values())
     assert all(originals[u] == pages for u, (_, pages) in books.items())
+    if pilot:
+        # Two separately issued payments from 2014 terminate together.
+        # The two issues need no intrinsic serial number on a work unit.
+        assert all({s[0], s[3]} == {1837, 1838} and s[1:3] == FAR[1:] for s in states)
+        return
     assert all(set(s) == set(end) for s in states)
     return frozenset(tuple(s.index(v) for v in end) for s in states)
 
@@ -111,8 +116,10 @@ def clean_runs():
     counts = Counter()
     for name, run in data.items():
         inverse, ports = atlas(run)
+        assert len(inverse) == 57
         rows = run["experiments"]
         assert len(rows) == 12
+        sources = defaultdict(set)
         for key, batch in rows.items():
             mode, switch, forward = key.split("/")
             turn, relay = int(switch), int(forward)
@@ -150,6 +157,7 @@ def clean_runs():
                 assert "X" not in word and len(true) == 1
                 seen.add(word)
                 counts["full"] += 1
+                sources[mode, relay].update(true)
                 if mode == "blank":
                     continue
                 source = next(iter(true))
@@ -159,12 +167,14 @@ def clean_runs():
                     if mode == "station":
                         assert answer == tuple((k + turn) % 3 for k in source)
                         twin = rows[f"station/{1-turn}/{relay}"][label]
-                        for u in readers:
-                            assert books[u] == normalize(twin, inverse, ports)[0][u]
+                        twin_books = normalize(twin, inverse, ports)[0]
+                        assert all(books[u] == twin_books[u] for u in readers)
                     else:
                         assert answer == source
                     counts[mode] += 3
             assert seen == {w for w in WORDS if "X" not in w}
+        assert len(sources) == 6
+        assert all(v == set(permutations(range(3))) for v in sources.values())
     return dict(counts)
 
 
@@ -196,16 +206,101 @@ def challenge():
                 panel = normalize(opposite, *atlas(other))[0]
                 assert set(tickets) == {t for events, _ in panel.values() for t in events}
                 assert order(panel) == word
+                results = []
                 for readers, table in decoders.items():
                     evidence = table[reception(row, inverse, readers)]
+                    results.append(evidence)
                     assert (turn, word, truth) in evidence
                     if switch:
                         assert len(evidence) == 1
                     elif len(evidence) > 1:
                         assert {"".join(q) for _, q, _ in evidence} == {"IPI", "IPX"}
-                counts[switch, len(evidence)] += 1
+                assert results[0] == results[1]
+                counts[switch, len(results[0])] += 1
             assert seen == set(WORDS)
     return dict(counts)
+
+
+def path(books, departure):
+    """Follow a named contact until the two routes meet."""
+    route = [2014, departure]
+    while route[-1] != 1837:
+        u, v = route[-2:]
+        events = books[v][0]
+        k = events.index((u, v))
+        assert k % 2 == 0 and events[k + 1][0] == v
+        route.append(events[k + 1][1])
+        assert len(route) <= 26
+    return route
+
+
+def races():
+    data = load("races")
+    local = compile_tables("source")[0]
+    base = load("books")["202/0/0"]
+    ref = normalize(base["experiments"]["source/0/1"]["0/12"], *atlas(base))
+    counts = Counter()
+    for rev in (0, 1):
+        run = data[str(rev)]
+        inverse, ports = atlas(run)
+        assert ports[1837][1] == ((1848, 2002, 1838) if rev else (2002, 1848, 1838))
+        exp = run["experiments"]
+        assert len(exp) == 54
+        assert normalize(exp["19/0/free"], inverse, ports) == ref
+        for n, m in product((19, 21, 23), (0, 17, 19, 21, 23, 25)):
+            free, immediate, delayed = (exp[f"{n}/{m}/{k}"]
+                                        for k in ("free", "receipt", "clear"))
+            assert free == immediate
+            counts["identical"] += 1
+            if not m:
+                assert free == delayed
+            for row, pause in ((free, False), (delayed, True)):
+                books, tickets = normalize(row, inverse, ports)
+                # Check that even a reader assuming uninterrupted funding could
+                # pay for these books. The controller knows which history it bought.
+                verify(books, tickets, "source", FAR, pilot=bool(m))
+                incoming = reception(row, inverse, TRAPS)
+                assert tuple(local[u][x] for u, x in zip(TRAPS, incoming)) == (0, 1, 2)
+                signal = path(books, 2009)
+                assert len(signal) == n + 1 and signal[-2] == 2002
+                if m:
+                    assert books[2014][0] == [(2014, 2013), (2014, 2009)]
+                    pilot = path(books, 2013)
+                    assert len(pilot) == m + 1 and pilot[-2] == 1848
+                    assert set(pilot) & set(signal) == {2014, 1837}
+                    earlier = books[1837][0][0][0] == 2002
+                    assert earlier == (not pause and (n < m or n == m and not rev))
+                    assert books[1837][1] == {9: (1837, 1 if earlier else 2)}
+                    assert books[1838][1] == {9: (1838, 1)}
+                    if not pause:
+                        counts["shifted"] += int(free != delayed)
+                        assert (free != delayed) == earlier
+    return dict(counts)
+
+
+def exclusions():
+    """Negative controls on the archives. The timed response alone loses identity."""
+    data = load("collisions")
+    for switch in ("0", "1"):
+        run = data[switch]
+        inverse, ports = atlas(run)
+        short = run["experiments"]["0"]["020"]
+        pooled = run["experiments"]["0"]["022"]
+        for row, w in [(short, "IPI"), (pooled, "IPX")]:
+            assert order(normalize(row, inverse, ports)[0]) == tuple(w)
+        for readers in (TRAPS, FAR):
+            x, y = [reception(row, inverse, readers) for row in (short, pooled)]
+            assert (x == y) == (switch == "0")
+            assert tuple(t[0] for t in x) == tuple(t[0] for t in y)
+    # A spurious original can keep a matching payment graph. The original
+    # must also be recoverable from the causal order of earlier receipts.
+    books, tags = normalize(pooled, inverse, ports)
+    books[1962][1][9] = (1873, 1)
+    try:
+        verify(books, tags, "source", FAR)
+    except AssertionError:
+        return
+    raise AssertionError("accepted a substituted writer")
 
 
 if __name__ == "__main__":
@@ -213,3 +308,5 @@ if __name__ == "__main__":
         raise SystemExit("Run with assertions enabled.")
     print(clean_runs())
     print(challenge())
+    print(races())
+    exclusions()

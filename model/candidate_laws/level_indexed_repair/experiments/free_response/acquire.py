@@ -114,6 +114,26 @@ def schedules():
         yield "/".join(map(str, s)), [(i,) for i in s]
 
 
+def notebook(b, loc):
+    mesh = b.a
+
+    def physical(i):
+        return 2 * int(mesh.names[int(i) // 2]) + int(i) % 2
+
+    assert b.settled and not b.stock[mesh.sink]
+    used = set(map(int, np.flatnonzero(b.credit + b.debit)))
+    assert used.issubset(loc.values())
+    out = {}
+    for i in sorted(used):
+        originals = []
+        for code, stamp in zip(PAIR_CODES, b.page[i], strict=True):
+            if stamp:
+                date, name = divmod(int(stamp), 1 << 32)
+                originals.append([code, physical(name - 1), date])
+        out[physical(i)] = [b.words(i).tobytes().hex(), originals]
+    return out
+
+
 def run(mesh, loc, paint, turn, relay, reverse, challenge=False, stagger=False):
     """Flip both priority and traversal on the repeat. Names are physical registers."""
     def physical(i):
@@ -143,18 +163,7 @@ def run(mesh, loc, paint, turn, relay, reverse, challenge=False, stagger=False):
     assert cold.settled and not cold.tape.size
 
     def snapshot(b):
-        assert b.settled and not b.stock[mesh.sink]
-        used = set(map(int, np.flatnonzero(b.credit + b.debit)))
-        assert used.issubset(loc.values())
-        out = {}
-        for i in sorted(used):
-            originals = []
-            for code, stamp in zip(PAIR_CODES, b.page[i], strict=True):
-                if stamp:
-                    date, name = divmod(int(stamp), 1 << 32)
-                    originals.append([code, physical(name - 1), date])
-            out[physical(i)] = [b.words(i).tobytes().hex(), originals]
-        return out
+        return notebook(b, loc)
 
     def purchase(b, price):
         sale = whole.reserve(b, traps * price)
@@ -224,6 +233,85 @@ def collisions():
     return cases
 
 
+def races():
+    # Keep one contact chart for all detours and controls. The receiver has
+    # an independent empty neighbour for the job both receipts enable.
+    prefix = [2014, 2013, 1988, 1827, 1830, 1829, 322, 345]
+    suffix = [328, 1841, 1846, 1843, 1852, 1855, 1848, 1837]
+    pilots = {17: [332, 335], 19: [350, 347, 330, 335],
+              21: [332, 335, 330, 373, 374, 369],
+              23: [332, 335, 330, 373, 374, 369, 272, 1801, 1888],
+              25: [332, 335, 330, 347, 340, 363, 378, 373, 374, 369]}
+    pilots = {k: prefix + middle + suffix for k, middle in pilots.items()}
+    # The longest detour reaches 1841 via 1888 instead of 328.
+    pilots[23].remove(328)
+    paths = {19: [1994, 2037], 21: [1992, 2033, 2038, 2037],
+             23: [1994, 2037, 2038, 2035, 2044, 2047]}
+    paths = {k: [2014, 2009, 1996, 1999] + middle + [2042] for k, middle in paths.items()}
+    support = set(TEMPLATE) | {1838}
+    for path in [*pilots.values(), *paths.values()]:
+        support.update(path)
+    mesh = whole.native_map(support)
+    loc = {u: 2 * mesh.names.index(u // 2) + u % 2 for u in support}
+    assert all(mesh.active[i] for i in loc.values())
+    mask = np.zeros_like(mesh.mask)
+    sources = [loc[u] for u in PAINT["source"]]
+    mask[sources] = [1, 2, 4, 8, 16]
+    donor, stop, finish = (loc[u] for u in (2014, 2002, 1837))
+    cases = {}
+    for reverse in (0, 1):
+        order = mesh.priority.copy()
+        assert order[finish].tolist() == [loc[u] for u in (2002, 1848, 1838)]
+        if reverse:
+            order[finish, :2] = order[finish, 1::-1]
+        evidence = {}
+        for n, m in product(paths, [0, *pilots]):
+            aim = wiring(0)
+            path = paths[n]
+            aim.update(zip(path, path[1:]))
+            if m:
+                way = pilots[m]
+                assert len(way) == m + 1 and set(way) & set(path) == {2014}
+                aim.update(zip(way, way[1:]))
+            aim[1837] = 1838
+            hand = mesh.hand.copy()
+            for u, v in aim.items():
+                hand[loc[u]] = mesh.near[loc[u]].tolist().index(loc[v])
+            if m:
+                assert mesh.near[donor, (int(hand[donor]) + 1) % 3] == loc[2009]
+            for control in ("free", "receipt", "clear"):
+                stock = mesh.stock.copy()
+                stock[[loc[u] for u in (1837, 1877, 2029, 1838)]] = 0
+                stock[stop] = int(control == "free")
+                opening = replace(mesh, mask=mask, hand=hand, stock=stock,
+                                  sources=sources, priority=order)
+                cold = Settlement(opening).advance()
+                first = [donor] * (2 if m else 1)
+                rest = [loc[u] for u in DONORS[1:]]
+                extra = [] if control == "free" else [stop]
+                b = whole.reserve(cold, first + rest + extra)
+                if control == "receipt":
+                    whole.advance_reserved(b, first, limit=0)
+                    while not b.credit[stop]:
+                        assert not b.settled
+                        whole.advance_reserved(b, limit=1)
+                else:
+                    whole.advance_reserved(b, first)
+                if extra:
+                    assert b.credit[stop] == 1 and not b.debit[stop]
+                    whole.advance_reserved(b, extra)
+                    assert b.funding_log[stop, 1] == (1,)
+                whole.advance_reserved(b, rest)
+                evidence[f"{n}/{m}/{control}"] = notebook(b, loc)
+        priority = {u: list(whole.priorities(u)) for u in support}
+        if reverse:
+            priority[1837][:2] = [1848, 2002]
+        ports = {u: [whole.chart(u), priority[u]] for u in support}
+        cases[str(reverse)] = dict(chart={u: u for u in support}, ports=ports,
+                                   experiments=evidence)
+    return cases
+
+
 def acquire():
     cases = {}
     for level, shift in [(202, 0), (202, 8192 * 257), (1, 0), (2, 0), (3, 0), (4, 0)]:
@@ -250,7 +338,7 @@ def acquire():
 if __name__ == "__main__":
     if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
         raise SystemExit("Enable assertions. Use --record only for a new archive.")
-    for name, experiment in [("books", acquire), ("collisions", collisions)]:
+    for name, experiment in [("books", acquire), ("collisions", collisions), ("races", races)]:
         raw = json.dumps(experiment(), sort_keys=True, separators=(",", ":")).encode()
         file = HERE / (name + ".json.gz")
         if sys.argv[1:] and not file.exists():
