@@ -36,6 +36,8 @@ def run():
         "../experiments/particle_identification/photon/static_response/mass_support/one_grant/second_release/cards.py",
         "charge/single_parent_preparation/cards.py",
         "charge/returned_commands/cards.py",
+        "charge/returned_commands/interference/read.py",
+        "../experiments/energy_closure/source_ratio/read.py",
         "charge/returned_commands/controls.py",
         "../experiments/outer_binding/guide_modes/cards.py",
         "../experiments/outer_binding/guide_modes/timed/read.py",

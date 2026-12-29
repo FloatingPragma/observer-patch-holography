@@ -1,0 +1,45 @@
+{
+  "id": "courier-order-phase",
+  "rows": ["OW-01", "OW-12"],
+  "title": "What can the neighbours remember during a phase test?",
+  "preparation": "At 33363974 one unmarked parent grant precedes three marked courier payments. Eight settings move selected paid exterior messages before the three replies. The source and shutter choices are supplied.",
+  "scope": "Frames 1 and 2 replay native observer records. Frames 3 and 4 predict limits for a proposed coherent six-phase experiment, with the indicated records still readable.",
+  "frames": [
+    {
+      "label": "The catcher's four receipts",
+      "substrate": "Parent 33363969 pays the catcher first. Its three couriers then arrive in one of six orders, always carrying the same three marks.",
+      "observer": "Observer 33363974 identifies the full order from its three incoming payers and retains the original entries through settlement.",
+      "clock": "The catcher's local credits 2 through 4 date the three courier receipts.",
+      "reading": "All 96 trials on each collar finish with 635 payments and 51 admissions. The two priorities and the two collar widths give the same conclusions.",
+      "values": [{"label": "Credit of third courier", "value": "4"}, {"label": "Total payments", "value": "635"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Protect one page or two",
+      "substrate": "Let one courier receive its missing page before the catcher replies. Repeat with two such pages protected.",
+      "observer": "After one protected page the exterior histories split into groups of one, one, two and two orders. Protecting two pages gives two groups of three.",
+      "clock": "The originals carry the writers' own dates. For orders 012 and 021, observer 33363971 reads writer 33363996 at credit 1 or writer 33360896 at credit 2.",
+      "reading": "On equally frequent orders the best exact guesses from all exterior records are 2/3 and 1/3. The distinguishable groups survive free clearance.",
+      "values": [{"label": "Order accuracy, one page", "value": "2/3"}, {"label": "Order accuracy, two pages", "value": "1/3"}],
+      "evidence": "read.py"
+    },
+    {
+      "label": "Held phase comparison",
+      "substrate": "A proposed coherent source uses six equally likely Fourier phases of the same six order amplitudes. All phase choices have identical order probabilities.",
+      "observer": "An analyzer controlling the catcher but leaving the one-page exterior reports intact could identify at most 5/18 of the phase labels overall.",
+      "clock": "Preserve the same mounted timing and all exterior reports. An arm-dependent reference or clock would change the experiment.",
+      "reading": "Even arbitrary selection on analyzer outputs cannot raise the one-page phase-label accuracy above 1/3. These are ideal ceilings for future phase measurements.",
+      "values": [{"label": "All-enrollment ceiling", "value": "5/18"}, {"label": "Ceiling after selection", "value": "1/3"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Test the announced acceptance",
+      "substrate": "Keep the same one-page shutter, announce a five-sixths acceptance rate and count every missing event.",
+      "observer": "The two doubleton groups contain only four of the six input orders. Accepting extra events from singleton groups tightens the ceiling.",
+      "clock": "A herald must be dated on the enrolled trials with no extra information about the hidden phase.",
+      "reading": "At this acceptance, at most three in ten accepted phase guesses can be right. If the catcher's six-way order prefix also remains readable, every selection instead gives chance accuracy 1/6. Electric calibration remains open.",
+      "values": [{"label": "Acceptance", "value": "5/6"}, {"label": "Conditional ceiling", "value": "3/10"}],
+      "evidence": "README.md"
+    }
+  ]
+}
