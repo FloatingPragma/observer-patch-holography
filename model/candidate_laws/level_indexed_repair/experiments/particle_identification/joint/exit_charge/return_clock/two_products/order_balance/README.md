@@ -42,3 +42,5 @@ Run `python3 -IBS read.py` to check the tickets, physical price panels, complete
 A later admission switches the companion assigned to an already captured candidate. At a common receiver two low deposits can pay a fixed task that either high alone cannot. Direct deposit standards give a sharp calibration bound even with different gains on each path. [Late switch](late_reference/README.md) · [Pooled task](pooled_threshold/README.md) · [Independent timing prediction from the nominal works](nominal_coasts/README.md)
 
 The direct candidate deposits can each reach two separately monitored exits. Comparing them across recoil choices gives a momentum-ratio test without a flight-time calibration. [Paid deflections and mass-shell test](deflection/README.md)
+
+An independent conserved charge can now be read on the same four releases. All four filled catchers gain work with zero local charge increment in this meter. [Source, guide and catcher comparison](charge_balance/README.md)

@@ -8,6 +8,10 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "joint/exit_charge/return_clock/two_products/order_balance/charge_balance/read.py",
+    "joint/exit_charge/return_clock/two_products/order_balance/charge_balance/compact.py",
+    "joint/exit_charge/return_clock/two_products/order_balance/charge_balance/small_level.py",
+    "joint/exit_charge/return_clock/two_products/order_balance/charge_balance/read_inquiry.py",
     "joint/exit_charge/return_clock/two_products/order_balance/first_recoil/read.py",
     "families/transfer_memory/read.py",
     "joint/exit_charge/return_clock/two_products/order_balance/late_reference/read.py",
@@ -212,6 +216,9 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "joint/exit_charge/return_clock/two_products/order_balance/charge_balance/acquire.py",
+    "joint/exit_charge/return_clock/two_products/order_balance/charge_balance/small_acquire.py",
+    "joint/exit_charge/return_clock/two_products/order_balance/charge_balance/inquiry.py",
     "joint/exit_charge/return_clock/two_products/order_balance/first_recoil/acquire.py",
     "families/transfer_memory/control.py",
     "joint/exit_charge/return_clock/two_products/order_balance/late_reference/acquire.py",

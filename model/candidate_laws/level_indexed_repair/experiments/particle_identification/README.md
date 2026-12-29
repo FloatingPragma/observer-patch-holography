@@ -120,6 +120,8 @@ When two inputs meet twice, observers recover both source readings after the two
 
 ## Electron, muon and tau
 
+On the original two-emitter release, all four deposits save work while the measured conserved ternary charge remains in the ring. Three ways of funding the same two captures give three different total charges. Beyond the matched captures, the same signed calibration gives +1,+1 on complete Level 1 and −1,0 on Level 202 at two paid contacts. [Source and catcher inventories](joint/exit_charge/return_clock/two_products/order_balance/charge_balance/README.md)
+
 Both newly emitted branches save a grant on a witnessed payment back to their common source. Distinct prices before emission explain the difference in return cost. A three-source transfer response has finite memory on every enrolled receiver’s receipt clock. [First-contact recoil test](joint/exit_charge/return_clock/two_products/order_balance/first_recoil/README.md) · [Measured response and frequency control](families/transfer_memory/README.md)
 
 On a retained candidate capture, a later payment switches its assigned recoil partner. At a common receiver two low deposits pay a task that either high alone cannot. Equal-energy standards on four stable additive channels would bound their stopping-energy ratio below four. [Switch after capture](joint/exit_charge/return_clock/two_products/order_balance/late_reference/README.md) · [Common receiver and standards](joint/exit_charge/return_clock/two_products/order_balance/pooled_threshold/README.md)
