@@ -1,5 +1,6 @@
 """Audit the optical capture from observer words, without a native simulation."""
 
+import json
 from pathlib import Path
 from runpy import run_path
 import subprocess
@@ -11,7 +12,9 @@ import pytest
 HERE = Path(__file__).parent / "experiments/particle_identification/matter/signed/catch_return"
 
 
-@pytest.mark.parametrize("reader", ["radius.py", "starts.py", "work.py"])
+@pytest.mark.parametrize("reader", [
+    "radius.py", "starts.py", "work.py", "size_chart.py", "credits.py", "fifth.py", "floor.py",
+])
 def test_optical_books(reader):
     subprocess.run([sys.executable, "-IBS", str(HERE / reader)], check=True)
 
@@ -49,3 +52,26 @@ def test_meter_overlap_breaks_transfer():
     meter["roster"]["1940"] = meter["roster"].pop("32676874")
     with pytest.raises(AssertionError):
         work["check"](-1)
+
+
+def test_inlet_slot_does_not_authorize_a_changed_payload():
+    reader = run_path(str(HERE / "credits.py"))
+    raw = json.loads(reader["FILE"].read_text(encoding="utf-8"))["4/1477/0/ordinary"]
+    reader["read"](4, False, raw)
+    entries = bytearray.fromhex(raw["watch"]["1301"])
+    i = next(i for i, word in enumerate(entries) if word & 7 >= 3)
+    entries[i] ^= 8
+    raw["watch"]["1301"] = entries.hex()
+    with pytest.raises(AssertionError):
+        reader["read"](4, False, raw)
+
+
+def test_independent_level_reports_must_agree():
+    chart = run_path(str(HERE / "size_chart.py"))
+    raw = json.loads((HERE / "size_words.json").read_text(encoding="utf-8"))["202"]
+    named = {int(u): bytes.fromhex(w) for u, w in raw.items()}
+    assert chart["reports"](202, named) == 2
+    _, _, _, c, _, _ = chart["gates"](202)[2]
+    named[c] += named[c]
+    with pytest.raises(AssertionError):
+        chart["reports"](202, named)

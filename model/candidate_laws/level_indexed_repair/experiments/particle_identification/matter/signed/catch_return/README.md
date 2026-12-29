@@ -10,6 +10,10 @@ locate the funding station among 5,165 sites that eleven local
 payment books leave tied.
 Each of these starts saves the same one grant in the separate
 [restored-work experiment](STARTS.md#2a-and-2b--does-the-measured-work-change).
+The [level comparison](SIZE.md) shows where this cost stays fixed.
+Two groups can [read a difference in five receipts](CREDITS.md)
+on complete spheres, even with two opening units missing.
+These experiments use level-indexed repair v0.1. The final law remains open.
 
 | Signed proceeds at the free return, relative to just after admission | X 32676889 | L 32676876 | 32670739 | 32670748 | O 32670725 | R 32676866 |
 |---|---:|---:|---:|---:|---:|---:|
