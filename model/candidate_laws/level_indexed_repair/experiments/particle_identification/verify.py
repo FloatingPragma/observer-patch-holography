@@ -8,10 +8,13 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "propagation/ordinary_front/single_issue/unprepared/concurrent_clock/segment/read.py",
+    "propagation/ordinary_front/single_issue/unprepared/concurrent_clock/ancestry/read.py",
     "photon/loss/work/frequency/colour_batches/blind_tag/centroid/read.py",
     "families/face_returns/bounded_charge/unforced/returns/remote_probe/origin/read.py",
     "photon/loss/work/frequency/colour_batches/blind_tag/read.py",
     "energy/rest_pair/isotope/spatial/read.py",
+    "energy/rest_pair/isotope/spatial/constituents.py",
     "families/face_returns/bounded_charge/unforced/returns/remote_probe/read.py",
     "families/face_returns/bounded_charge/unforced/returns/boundary_drive/native_read.py",
     "families/face_returns/bounded_charge/unforced/returns/boundary_drive/certificate.py",
@@ -298,6 +301,8 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "propagation/ordinary_front/single_issue/unprepared/concurrent_clock/segment/acquire.py",
+    "propagation/ordinary_front/single_issue/unprepared/concurrent_clock/ancestry/acquire.py",
     "photon/loss/work/frequency/colour_batches/blind_tag/centroid/acquire.py",
     "families/face_returns/bounded_charge/unforced/returns/remote_probe/origin/acquire.py",
     "photon/loss/work/frequency/colour_batches/blind_tag/acquire.py",

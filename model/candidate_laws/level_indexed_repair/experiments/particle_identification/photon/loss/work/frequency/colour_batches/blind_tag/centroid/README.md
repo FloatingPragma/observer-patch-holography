@@ -1,10 +1,10 @@
 # Which frequency belongs to the outgoing field?
 
-On one balanced mixture, Ada and Bea measure a higher-to-red **outgoing frequency ratio of 1.3499492411–1.3499493827**. The independently calibrated spatial energy ratio on those same accepted fields is **1.3499349381–1.3499605531**. The two ratios agree within −10.70 to +8.38 parts per million when the energy ratio is divided by the frequency ratio. Both measurements exclude the nominal **1.350000** ratio of the two drive centres. [Original two-port exposure](../README.md) · [Observer records](books.json.gz)
+On one balanced mixture, Ada and Bea measure a higher-to-red **outgoing excitation frequency ratio of 1.3499492411–1.3499493827**. The independently calibrated spatial energy ratio on those same accepted fields is **1.3499349381–1.3499605531**. The two ratios agree within −10.70 to +8.38 parts per million when the energy ratio is divided by the frequency ratio. Both measurements exclude the nominal **1.350000** ratio of the two drive centres. [Original two-port exposure](../README.md) · [Observer records](books.json.gz)
 
 ### 2a, 2b · The measured detunings
 
-Pass the original mixture through the same two fixed filters. Retain the actual s and d components offered to each spatial energy meter, verify all eight earlier words, and send normalized copies of each accepted field through a phase comparator. Its two arms use opposite quadratures. Neither response is computed from the spatial energy codes. The following signed differences are in converter counts, with gain 8,388,607. The dwells use the mounted instrument's time unit.
+Pass the original mixture through the same two fixed filters. Retain the actual s and d components offered to each spatial energy meter, verify all eight earlier words, and send normalized copies of each accepted field through a phase comparator. Its two output ports read opposite signs of the same quadrature. Neither response is computed from the spatial energy codes. The following signed differences are in converter counts, with gain 8,388,607. The dwells use the mounted instrument's time unit.
 
 | Accepted port | Positive dwell 32 | Positive dwell 64 | Spectral mean above the port centre |
 |---|---:|---:|---:|
