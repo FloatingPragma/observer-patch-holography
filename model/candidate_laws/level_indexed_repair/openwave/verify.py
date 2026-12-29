@@ -29,6 +29,8 @@ def run():
         "chamber/line_weights/read.py",
         "chamber/line_weights/certificate.py",
         "chamber/line_weights/pulsed/read.py",
+        "chamber/line_weights/pulsed/spatial_tag/read.py",
+        "chamber/line_weights/pulsed/spatial_tag/mixture_bounds.py",
         "collection/verify.py",
         "annihilation/quiet/read.py",
         "annihilation/quiet/time_gate.py",

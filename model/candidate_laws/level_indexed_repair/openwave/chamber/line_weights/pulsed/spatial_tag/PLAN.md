@@ -1,0 +1,5 @@
+# Identifying the prepared band before opening its energy readings
+
+Commission each of the four positive drive bands with only the s-channel reference tap at bin 8 and its coherent comparison to bin 320. Use the signed ratio of the second reading to the first. Its scale cancels a common positive gain. Freeze the decision edges halfway between adjacent calibration ratios. Allow one converter count in either direction and abstain if the reference is unresolved or the interval crosses an edge. A dark preparation should give no tag.
+
+Withhold the drive address, energy, transmitted power and gain. Try the classifier at offsets of ±γ/2 and ±γ/4 in chamber gap units with a different common tap gain for each trial. Then open the drive key and the two independent spatial-energy words. Compare the inferred excitation to the range calibrated for the tagged band before examining the key. Test a deliberate 10% error in only the far-tap gain on the sixth-level drive. This challenges the premise that both taps share their calibration. These are tags for a coherent prepared output on this chamber. One native absorption or its delivered work is a different experiment.

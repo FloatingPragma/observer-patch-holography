@@ -29,3 +29,5 @@ R_2=\frac{P_B}{P_A}\frac{N_{\rm out}}{N_{\rm in}}.$$
 Thus $R_1R_2$ is the squared clock-rate ratio. After allowing for endpoint counting, transport drift and path delays, a product interval wholly above or below one would rule out equal rates. Repeat with the source moved and the report entrance fixed to test attribution to the source. In the archived B/C run, 16 and 20 count local payments. Their pages supply no transported period standard. The [independent shell test](../../../../../../../../BALANCES.md#how-much-evidence-would-rule-out-equal-clock-rates) gives a second way to exclude equal rates from a spatial survey and two opposed light-direction balances.
 
 Run `python3 -ISB read.py` here to replay the source and price checks and verify both optical descriptions through their common null flights.
+
+[Two consecutive echoes](circuit/README.md) test whether every missing paid path can be a geometric impossibility. [Two-way pulse intervals](exchange/README.md) provide an independent transmission in each direction while the source difference survives.
