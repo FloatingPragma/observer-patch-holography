@@ -37,3 +37,5 @@ On matched unpulsed guides, turn X’s exterior neighbour toward X. The packet s
 Run `python3 -IBS read.py` and `python3 -IBS single.py` for the two independent checks. Run `python3 -IB acquire.py` to repeat the 54 free flights and 12 impact comparisons at Level 202 collar widths four and six. [Acquisition](acquire.py)
 
 On these same three paid cuts a [portable additive meter](portable_reading/README.md) built from ternary sign and extra work alone must give opposite packets equal values. Two history-dependent integer balances make different predictions on X’s second credit.
+
+With [opposite donors on one receiving port](same_port/README.md), X’s first three unmarked records agree for both source signs. A return inquiry separates the two preparations by reaching back to a door that one donor used, and a prepaid guide removes that reading for the same donor.
