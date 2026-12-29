@@ -1,6 +1,6 @@
 # Timing one free target after the driver turns it
 
-**The one-unit target from 2027 passes two timing stations after its encounter.** With either driver, a separately funded reference taking the six-contact path reaches the finish in the same receiver window as the target on its eight-contact path. Lengthening the target’s path to twelve moves that coincidence to the ten-contact reference. Turning the two guide doors in advance, with the driver absent, gives the same timing responses on the same outgoing track. [Original encounter and funding identities](../README.md) · [Acquisition](acquire.py)
+**The one-unit target from 2027 passes two timing stations after its encounter.** With either driver, a separately funded reference taking the six-contact path reaches the finish in the same receiver window as the target on its eight-contact path. Lengthening the target’s path to twelve moves that coincidence to the ten-contact reference. Turning the two guide doors in advance, with the driver absent, gives the same timing responses on the same outgoing track. [Incoming and outgoing clocks on one continuous shot](../incoming/README.md) · [Original encounter and funding identities](../README.md) · [Acquisition](acquire.py)
 
 ### Who starts and stops the measurement?
 

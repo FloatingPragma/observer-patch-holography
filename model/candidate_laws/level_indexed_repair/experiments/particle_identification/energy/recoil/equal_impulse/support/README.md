@@ -15,4 +15,6 @@ The opposite-register probe distinguishes the two target loads directly. Its pat
 
 The collision still has a historical signature. The earlier two-receipt mark at the fork, pooled with a page on its companion register, also occurs on both double-target serial runs. A stronger order-sensitive witness does distinguish a double hit from both controls. Read the first incoming partners at 2000 and at the fork, and require an entry on the opposite register. Only the simultaneous double hit passes the three-part test for each driver. This gives an explicit alternative if mechanical momentum is assigned a term depending on past paid order or is transferred out during passage. The known probe responses supply no gain or impulse unit for that term. An absolute free mass still needs an independent momentum calibration for the enrolled driver and all support exchanges, together with a change in the target's coasting velocity.
 
+During passage an independent side payer also measures a change from transmission to return; a local support grant reproduces the response. [Live probe and substitution](during/README.md)
+
 Run `python3 -IBS read.py` for the independent check and `python3 -IB acquire.py` in the project environment to replay the native acquisition.

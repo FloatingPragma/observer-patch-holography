@@ -1,0 +1,3 @@
+# One grating between two free coasts
+
+**2a · Mounted chamber.** Use the free 4,095-bin chamber and its supplied length and dwell standards. Launch one compact, moving packet; wait one dwell, apply one grating, then wait another dwell. Read five positions from spatial populations, directional Fourier momentum on both sides of the grating and at both endpoints, and population wrapping across the momentum branch. Calibrate the grating separately on two equal adjacent ports. Compare an interior launch with the same shape translated beside an end wall and with a closed grating. Hold the half grating as a stopping test. A source aperture and the finite hopping range provide an independent bound on support momentum throughout the interior flight.
