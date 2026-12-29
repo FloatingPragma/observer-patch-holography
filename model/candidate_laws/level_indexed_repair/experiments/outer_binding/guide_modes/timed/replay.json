@@ -1,0 +1,99 @@
+{
+  "id": "guide-capture-clock",
+  "title": "Can a center catcher time an odd spatial drive?",
+  "rows": [
+    "OW-31"
+  ],
+  "preparation": "On the 31-station guide with side returners at ±4, compare the flat drive to the same drive plus an odd tent. Each makes 776 individual launches, carrying forward the working doors.",
+  "scope": "Local paid capture times on the supplied guide and motor schedule. A transition frequency and binding energy remain open.",
+  "frames": [
+    {
+      "label": "Pay a clock beside the center catcher",
+      "substrate": "A separate motor spends 75 grants on three neighbours. Its first receipt at the catcher triggers one science grant. The motor completes 25 turns even on a science blank.",
+      "observer": "The catcher distinguishes receipts from the motor and from the central guide station. The two drives deliver equal total science work but different first-bin counts.",
+      "clock": "Every shot starts on the first received motor payment. The fine program permits one science job before the next received tick.",
+      "reading": "The catcher's timing separates two drives with equal static central totals.",
+      "values": [
+        {
+          "label": "Total center captures, flat / plus odd",
+          "value": "24 / 24"
+        },
+        {
+          "label": "Level 3, first bin",
+          "value": "6 / 7"
+        },
+        {
+          "label": "Level 202, first bin",
+          "value": "6 / 7"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Admit the center's grants first",
+      "substrate": "Keep every source dose fixed. Move the 24 launches at the central station to the front of each campaign, starting from the same working doors.",
+      "observer": "Only a launch at the center with its door pointing directly to the catcher can arrive before the second tick. With the reordered openings, both drives give the same first-bin count.",
+      "clock": "The first 24 entire science and motor records now match between drives. Their later capture histograms differ.",
+      "reading": "Even the flat drive changes when reordered. Prior payments turning the guide doors matter to the timer.",
+      "values": [
+        {
+          "label": "Level 3, reordered first bin",
+          "value": "7 / 7"
+        },
+        {
+          "label": "Level 202, reordered first bin",
+          "value": "7 / 7"
+        },
+        {
+          "label": "Identical opening shots",
+          "value": "24"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Slow the motor and predict the bins",
+      "substrate": "Repeat the original campaigns, allowing one motor job per science opportunity instead of a complete motor turn. Its three-door cycle now places three early science opportunities in the first bin.",
+      "observer": "The slower counts are obtained by grouping three adjacent fine bins. Every science word agrees with the original freely cleared launches on that mounting.",
+      "clock": "These are actual incoming ticks under two supplied permission schedules. Their period in seconds is uncalibrated.",
+      "reading": "The observed temporal contrast is sensitive to the launch history and clock cadence.",
+      "values": [
+        {
+          "label": "Level 3, slower first bin",
+          "value": "14 / 12"
+        },
+        {
+          "label": "Level 202, slower first bin",
+          "value": "17 / 18"
+        },
+        {
+          "label": "Total center captures, flat / plus odd",
+          "value": "24 / 24"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Predict which return pays the catcher",
+      "substrate": "Select a center launch that makes two contacts and comes straight back. The center now pays the cyclic successor of its first door. The surveyed contact order reverses between mountings.",
+      "observer": "On Level 3 a return from the right pays the catcher next. On Level 202 a return from the left does. The opposite returns miss on the third contact.",
+      "clock": "The held center-first campaigns share their central launches. Count them once per mounting. A successful catch on contact three is between the third and fourth motor ticks on the fine schedule.",
+      "reading": "The returning neighbour predicts which paid receiver reading occurs next.",
+      "values": [
+        {
+          "label": "Level 3, after left and right returns",
+          "value": "0/5 and 1/1"
+        },
+        {
+          "label": "Level 202, after left and right returns",
+          "value": "1/1 and 0/5"
+        },
+        {
+          "label": "Ticks before a successful capture",
+          "value": "3"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}
