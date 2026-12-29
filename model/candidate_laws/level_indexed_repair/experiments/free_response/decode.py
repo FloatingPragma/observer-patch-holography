@@ -1,6 +1,6 @@
 """Compile finite receiver tables without access to the acquisitions."""
 
-from itertools import permutations, product
+from itertools import product
 
 # Physical register names on the calibration stencil. Other sites use a bijection.
 ARMS = ((2027, 2004, 2007, 2000, 1833, 2002),
@@ -81,15 +81,18 @@ def assignments(word, turn):
     return frozenset(out)
 
 
-def compile_tables(mode):
+def compile_tables(mode, prefer_ring=None, far=False):
     """One local decoder per named reader plus a joint set-valued decoder."""
     local = {u: {} for u in TRAPS + FAR}
     pooled = {}
     for turn, word in product(range(2), WORDS):
         target = assignments(word, turn if mode == "source" else 0)
         for prior in product(*[(True, False) if c == "X" else (False,) for c in word]):
+            if word[2] == "X" and prefer_ring is not None and prior[2] != prefer_ring:
+                continue
             obs = reading(word, marks(mode, turn), prior)
-            pooled.setdefault(obs, set()).add(target)
+            distant = tuple(write((0, ()), x, u) for u, x in zip(FAR, obs))
+            pooled.setdefault(distant if far else obs, set()).add((turn, word, target))
             if "X" not in word:
                 for i, item in enumerate(obs):
                     for u, key in [(TRAPS[i], item), (FAR[i], write((0, ()), item, FAR[i]))]:

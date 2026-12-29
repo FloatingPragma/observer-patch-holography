@@ -3,7 +3,7 @@
 from collections import deque
 from dataclasses import replace
 import gzip
-from itertools import combinations, permutations
+from itertools import combinations, permutations, product
 import json
 from pathlib import Path
 import sys
@@ -114,7 +114,7 @@ def schedules():
         yield "/".join(map(str, s)), [(i,) for i in s]
 
 
-def run(mesh, loc, paint, turn, relay, reverse, challenge=False):
+def run(mesh, loc, paint, turn, relay, reverse, challenge=False, stagger=False):
     """Flip both priority and traversal on the repeat. Names are physical registers."""
     def physical(i):
         return 2 * int(mesh.names[int(i) // 2]) + int(i) % 2
@@ -167,16 +167,20 @@ def run(mesh, loc, paint, turn, relay, reverse, challenge=False):
         return snapshot(sale)
 
     evidence = {}
-    if not relay:
+    if not relay and not stagger:
         evidence["empty"] = purchase(cold, 2)
     donors = [loc[DONORS[(i - turn) % 3]] for i in range(3)]
-    for label, groups in schedules():
-        b = whole.reserve(cold, donors)
-        for group in groups:
-            whole.advance_reserved(b, [donors[i] for i in group], reverse=reverse)
-        evidence[label] = snapshot(b)
-        if not relay:
-            evidence[label + "+"] = purchase(b, 1)
+    if stagger:
+        for starts in product(range(4), repeat=3):
+            if min(starts):
+                continue
+            b = whole.reserve(cold, donors)
+            for j in range(max(starts) + 1):
+                batch = [d for d, s in zip(donors, starts, strict=True) if s == j]
+                whole.advance_reserved(b, batch, limit=2 if j < max(starts) else -1)
+            evidence["".join(map(str, starts))] = snapshot(b)
+    else:
+        evidence.update(regular(cold, donors, reverse, snapshot, purchase, relay))
     if challenge:
         for i in range(3):
             b = whole.reserve(cold, donors)
@@ -188,6 +192,36 @@ def run(mesh, loc, paint, turn, relay, reverse, challenge=False):
                             for j in row[i]] for row in (mesh.near, priority)]
              for i in loc.values()}
     return chart, ports, evidence
+
+
+def regular(cold, donors, reverse, snapshot, purchase, relay):
+    evidence = {}
+    for label, groups in schedules():
+        b = whole.reserve(cold, donors)
+        for group in groups:
+            whole.advance_reserved(b, [donors[i] for i in group], reverse=reverse)
+        evidence[label] = snapshot(b)
+        if not relay:
+            evidence[label + "+"] = purchase(b, 1)
+    return evidence
+
+
+def collisions():
+    mesh, loc = layout(202)
+    cases = {}
+    for switch in (0, 1):
+        order = mesh.priority.copy()
+        if switch:
+            row = order[loc[1960]]
+            assert row.tolist() == [loc[u] for u in (2025, 1967, 1873)]
+            row[1:] = row[1:][::-1]
+        experiments = {}
+        for turn in (0, 1):
+            chart, ports, books = run(replace(mesh, priority=order), loc, "source",
+                                      turn, True, False, stagger=True)
+            experiments[str(turn)] = books
+        cases[str(switch)] = dict(chart=chart, ports=ports, experiments=experiments)
+    return cases
 
 
 def acquire():
@@ -216,9 +250,11 @@ def acquire():
 if __name__ == "__main__":
     if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
         raise SystemExit("Enable assertions. Use --record only for a new archive.")
-    raw = json.dumps(acquire(), sort_keys=True, separators=(",", ":")).encode()
-    file = HERE / "books.json.gz"
-    if sys.argv[1:] and not file.exists():
-        file.write_bytes(gzip.compress(raw, mtime=0))
-    assert gzip.decompress(file.read_bytes()) == raw
+    for name, experiment in [("books", acquire), ("collisions", collisions)]:
+        raw = json.dumps(experiment(), sort_keys=True, separators=(",", ":")).encode()
+        file = HERE / (name + ".json.gz")
+        if sys.argv[1:] and not file.exists():
+            with file.open("xb") as stream:
+                stream.write(gzip.compress(raw, mtime=0))
+        assert gzip.decompress(file.read_bytes()) == raw
     print("All books reproduced.")
