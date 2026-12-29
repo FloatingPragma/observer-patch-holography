@@ -1,0 +1,5 @@
+# Signed return on the middle station’s clock
+
+Use the original six Level 202 ring stations, six empty catchers and fixed differential of eighteen paid tasks. Enroll one resident per ring station and no resident elsewhere. Aim 0→1→2→1 on the positive half of the ring and 3→4→5→4 on the negative half. Grant a single unit to 0 or 3. Acquire both ends of every ordinary payment through first exterior capture, with independent paid assays of all twelve stations on copies of every cut.
+
+Test whether the full signed change and a single excess unit arrive together at the middle station's first and second receipts, and then park together at its own catcher. For each source separately redirect only the tip's initial ready door to its own exterior. The first two scientific payments must agree. At the third payment predict one unit at the tip's catcher, three times the incident signed reading there, and minus twice the incident signed reading left at the tip. Include a grant-free dark control for each physical mounting and compare two collar widths. The inlet, guides and absolute signs come from the earlier calibration.
