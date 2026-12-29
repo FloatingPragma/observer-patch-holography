@@ -135,3 +135,10 @@ def test_two_live_jobs_cannot_clear_the_aperture():
     assert literal_eval(counts) == {
         ("SPLIT", 3): 6, ("DOUBLE", 4): 6, ("DOUBLE", 6): 6, "controls": 78,
     }
+
+
+def test_two_delivered_credits_identify_a_joint_catch():
+    counts, = isolated("composite/clocks.py")
+    together, delayed = literal_eval(counts)
+    assert together == {(True, False): 2400, (False, False): 2136, (True, True): 24}
+    assert delayed == {(True, False): 5152, (False, False): 9550, (True, True): 4}

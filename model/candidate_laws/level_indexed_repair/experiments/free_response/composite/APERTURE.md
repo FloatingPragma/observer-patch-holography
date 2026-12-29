@@ -70,7 +70,7 @@ We found these extra comparisons by inspecting the recorded trials.
 
 For the double launch, even comparing the **complete
 books of all nine other registers** within two contacts leaves two
-alternatives. A grant at 32674364 paired with one at either 32674360
+alternatives in the unmarked payment words. A grant at 32674364 paired with one at either 32674360
 or 32674367 gives exactly those books. Each alternative has total
 sign +1. D pays between the receipts on both alternatives. That one
 distinction is missing from the nine other records.
@@ -112,6 +112,10 @@ one earlier payment at an upstream door changed the answer to an
 inquiry about a single job. Here the last inbound pair is common, while the history
 before it differs. A whole sign at one point and a collective reading
 in the surrounding region are separate tests.
+
+The [credit comparison](CREDITS.md) removes this ambiguity without
+a grant. Designate P and V as the readers. The reports already
+carried on ordinary payments then expose a joint arrival at D.
 
 ## 2a and 2b · One paid question replaces the wait
 
