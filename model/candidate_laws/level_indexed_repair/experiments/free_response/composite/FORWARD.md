@@ -58,6 +58,9 @@ on both arms with the U,V page by U at credit one. The signs are zero
 and −1. A better formula using both masks and all retained pair pages
 still cannot distinguish those two preparations.
 
+A [change of two initial doors](ORDERS.md) recovers the sign across
+all the tested gaps.
+
 ## 1 · What is necessary on these openings
 
 Consider at most five distinct individual inks, each on one of the ten

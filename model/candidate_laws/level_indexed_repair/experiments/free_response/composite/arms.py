@@ -23,7 +23,12 @@ def layouts():
         yield 202, tuple(group), lab["Q"], lab["contacts"], lab["working"]
 
 
-def trials():
+def trials(gaps=False):
+    if gaps:
+        for a, b in product(ROLES, repeat=2):
+            for gap in (*range(8), "serial"):
+                yield gap, a + b
+        return
     for a, b in combinations_with_replacement(ROLES, 2):
         yield "pair", a + b
         yield "blank", a + b
@@ -50,7 +55,7 @@ def explore(starts, neighbours, depth, blocked=()):
     return tree
 
 
-def wiring(group, contacts, working, radius):
+def wiring(group, contacts, working, radius, gaps=False):
     w, u, v, z, x, a, b, c, n, y = group
     k, = set(contacts(x)) - {u, y}
     h, bridge = (contacts(k)[(contacts(k).index(x) + t) % 3] for t in (1, 2))
@@ -84,6 +89,10 @@ def wiring(group, contacts, working, radius):
             if not feeds <= tree.keys():
                 continue
             edges = {w: u, u: w, v: a, z: n, a: b, b: c, c: u, n: y, y: x, x: k}
+            if gaps:
+                edges[u] = x
+                edges[z], = set(contacts(z)) - {w, n}
+                assert working(edges[z])
             for p in (left, right, *(tree[f][::-1] for f in feeds)):
                 for i, j in zip(p, p[1:]):
                     assert edges.setdefault(i, j) == j

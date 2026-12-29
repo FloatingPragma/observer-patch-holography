@@ -16,7 +16,7 @@ import sphere as whole
 from engine import PAIRS, Settlement, prepare
 
 
-def prepare_arms(level, group, edges, far, priority, collar):
+def prepare_arms(level, group, edges, far, priority, collar, gaps):
     sites = set(edges) | set(far)
     if level == 202:
         cover = sites.copy()
@@ -40,7 +40,7 @@ def prepare_arms(level, group, edges, far, priority, collar):
         order = np.sort(order, axis=1)[:, ::-1].copy()
     mask = np.zeros_like(mesh.mask)
     ink = []
-    for k, label in enumerate("WUVY"):
+    for k, label in enumerate("WUXCY" if gaps else "WUVY"):
         i = ids[group[plan["ROLES"].index(label)]]
         ink.append(i)
         mask[i] = 1 << k
@@ -48,20 +48,23 @@ def prepare_arms(level, group, edges, far, priority, collar):
     return ids, live
 
 
-def exposure(ids, live, group, near, far, reverse):
+def exposure(ids, live, group, near, far, reverse, gaps):
     cold = Settlement(live).advance()
     blank = Settlement(replace(live, mask=np.zeros_like(live.mask), sources=[])).advance()
     assert not cold.tape.size and not blank.tape.size
     names = {i: u for u, i in ids.items()}
     donors = dict(zip(plan["ROLES"], group))
     result = []
-    for mode, launch in plan["trials"]():
+    for mode, launch in plan["trials"](gaps):
         inputs = [ids[donors[j]] for j in launch]
         bank = whole.reserve(blank if mode == "blank" else cold, inputs)
         if mode == "serial":
             for j in inputs:
                 whole.advance_reserved(bank, [j], reverse=reverse)
                 assert bank.settled
+        elif gaps and mode:
+            whole.advance_reserved(bank, inputs[:1], limit=mode, reverse=reverse)
+            whole.advance_reserved(bank, inputs[1:], reverse=reverse)
         else:
             whole.advance_reserved(bank, inputs, reverse=reverse)
         assert bank.settled and not bank.stock[live.sink]
@@ -79,14 +82,14 @@ def exposure(ids, live, group, near, far, reverse):
     return result
 
 
-def run():
+def run(gaps):
     for level, group, _, contacts, working in plan["layouts"]():
         for radius in plan["radii"](level):
-            edges, near, far = plan["wiring"](group, contacts, working, radius)
+            edges, near, far = plan["wiring"](group, contacts, working, radius, gaps)
             for p in (0, 1):
                 def execute(collar):
-                    ids, mesh = prepare_arms(level, group, edges, far, p, collar)
-                    return exposure(ids, mesh, group, near, far, bool(p))
+                    ids, mesh = prepare_arms(level, group, edges, far, p, collar, gaps)
+                    return exposure(ids, mesh, group, near, far, bool(p), gaps)
 
                 data = execute(2)
                 if level == 202:
@@ -96,11 +99,16 @@ def run():
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
-        raise SystemExit("Enable assertions. Use --record only for a new file.")
-    path = HERE / "forward.json.gz"
-    raw = json.dumps(dict(run()), sort_keys=True, separators=(",", ":")).encode()
-    if sys.argv[1:]:
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--gaps", action="store_true")
+    parser.add_argument("--record", action="store_true")
+    args = parser.parse_args()
+    if not __debug__:
+        raise SystemExit("Enable assertions.")
+    path = HERE / ("gaps.json.gz" if args.gaps else "forward.json.gz")
+    raw = json.dumps(dict(run(args.gaps)), sort_keys=True, separators=(",", ":")).encode()
+    if args.record:
         with path.open("xb") as out:
             out.write(gzip.compress(raw, mtime=0))
     assert gzip.decompress(path.read_bytes()) == raw

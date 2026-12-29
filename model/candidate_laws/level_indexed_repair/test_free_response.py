@@ -77,3 +77,9 @@ def test_distant_arms_and_ink_bound():
     counts, = isolated("composite/receive.py")
     assert literal_eval(counts) == dict(pair=2200, blank=2200, serial=4000, misses=440)
     assert isolated("composite/inks.py") == ["0 1", "1 10", "2 45", "3 120", "4 210", "5 252"]
+
+
+def test_unknown_launch_gap():
+    excluded, counts = isolated("composite/gaps.py")
+    assert literal_eval(excluded) == {"no first arm": 11, "ambiguous": 10}
+    assert literal_eval(counts) == (36000, 37, 739, 39)
