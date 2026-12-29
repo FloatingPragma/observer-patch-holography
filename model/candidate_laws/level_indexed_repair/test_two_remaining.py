@@ -259,3 +259,34 @@ def test_reunion_response_and_unguided_outside_ticket():
     raw["copies"]["earlyR"][4]["129330"] = "0405"
     with pytest.raises(AssertionError):
         reader["score"](raw)
+
+
+def test_ordinary_books_fix_the_comparison_without_lab_cuts():
+    reader = run_path(str(HERE / "align.py"))
+    totals, (rank, path, credits) = reader["report"]()
+    for level, direct, all_groups, mistakes, entries in (
+        (2, 191321, 191321, 640, 494906), (202, 272740, 272894, 3834, 678512)
+    ):
+        result = totals[level]
+        assert result["direct"] == direct
+        assert result["intakes"] == result["identified"] == all_groups
+        assert result["books"] == result["known"]
+        assert result["events"] == result["matched"] == entries
+        assert result["wrong"] == mistakes
+    assert totals[202]["unplaced"] == 13
+    assert totals[202]["original"] == totals[202]["extra_2"] == 22
+    assert totals[202]["extra_1"] == 20
+    assert rank == 76 and credits == [108, 110, 113, 114]
+    assert len(path) == 5
+    assert path[0] == [(123598, 123595), (123598, 123597)]
+    assert path[-1] == [(123598, 123597), (123608, 123597)]
+
+
+def test_a_shared_ticket_requires_the_same_label():
+    reader = run_path(str(HERE / "align.py"))
+    near = {0: (1, -1, -1), 1: (0, -1, -1)}
+    words = {0: bytes([0, 1, 2, 3]), 1: bytes([3, 0, 1, 2])}
+    dates, _, _ = reader["align"](near, words)
+    assert dates == {0: [1, 1, 1, 2], 1: [1, 2, 2, 2]}
+    with pytest.raises(AssertionError):
+        reader["align"](near, {**words, 1: bytes([11, 0, 1, 2])})

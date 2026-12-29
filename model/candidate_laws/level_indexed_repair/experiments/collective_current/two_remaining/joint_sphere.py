@@ -14,14 +14,14 @@ FILE = HERE / "joint_sphere.jsonl.gz"
 SEEDS = range(83401, 83406)
 
 
-def certificate():
+def certificate(radius=144):
     grid = region["grid"]
-    dist = region["region"](65535, 150)
+    dist = region["region"](65535, radius + 6)
     assert 3 < min(dist) and max(dist) < 4**8
     for level in range(9, 203):
         assert not grid["protected"](level).intersection(dist)
     for h, d in dist.items():
-        if d < 144:
+        if d < radius:
             for k, v in enumerate(region["neighbours"](h)):
                 assert v in dist
                 w, back = grid["peer"]({}, 8, h, k)

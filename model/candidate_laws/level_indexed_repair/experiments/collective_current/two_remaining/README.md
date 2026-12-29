@@ -16,6 +16,8 @@ assumed to know the simultaneous contents of distant books.
   shortfall without revealing their own counts. One pair
   [meets again](REUNION.md). A receiver outside both routes
   distinguishes where the right gap was filled.
+  [Matching the original books](ALIGN.md) recovers the
+  occasion of the reunion without laboratory timing marks.
 * [The neighbours' return clock](REPLIES.md) recovers 204
   withheld intake histories on ordinary traffic. All 84
   predicted silences have a four-payment return.
