@@ -8,6 +8,10 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "joint/weak_weights/colour_blind/check.py",
+    "joint/weak_weights/colour_blind/floor.py",
+    "photon/polarization/clock_carrier/read.py",
+    "matter/signed/catch_return/read.py",
     "energy/recoil/equal_impulse/incoming/shared_clock/bridge.py",
     "energy/rest_pair/isotope/spatial/differential_recoil/free_coast/two_packets/waves.py",
     "energy/rest_pair/isotope/spatial/differential_recoil/free_coast/two_packets/read.py",
@@ -327,6 +331,8 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "photon/polarization/clock_carrier/acquire.py",
+    "matter/signed/catch_return/acquire.py",
     "energy/rest_pair/isotope/spatial/differential_recoil/free_coast/two_packets/acquire.py",
     "energy/recoil/equal_impulse/incoming/shared_clock/acquire.py",
     "energy/recoil/equal_impulse/incoming/common_ruler/acquire.py",
@@ -592,6 +598,7 @@ if __name__ == "__main__":
     if native:
         for script in ACQUISITIONS:
             replay(script)
+        replay("matter/signed/catch_return/acquire.py", "--reverse")
         replay("energy/recoil/equal_impulse/support/during/acquire.py", "--load")
         replay("energy/recoil/equal_impulse/coast/acquire.py", "--ready")
         replay("families/face_returns/bounded_charge/unforced/returns/in_flight_response/acquire.py", "--onward")
