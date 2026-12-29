@@ -8,6 +8,8 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "families/face_returns/bounded_charge/outlet_fraction/read.py",
+    "families/face_returns/bounded_charge/outlet_fraction/separate.py",
     "propagation/ordinary_front/single_issue/absorbers/recombine/circulation/natural/read.py",
     "families/face_returns/bounded_charge/unforced/read.py",
     "families/face_returns/bounded_charge/unforced/binary/read.py",
@@ -271,6 +273,7 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "families/face_returns/bounded_charge/outlet_fraction/acquire.py",
     "propagation/ordinary_front/single_issue/absorbers/recombine/circulation/natural/capture.py",
     "families/face_returns/bounded_charge/unforced/acquire.py",
     "propagation/ordinary_front/single_issue/unprepared/acquire.py",
