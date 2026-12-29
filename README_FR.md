@@ -285,8 +285,10 @@ d’eux-mêmes. Les tests portent sur des sphères complètes de 20 à
   sa passerelle et n’applique aucune réponse. [Démonstration](#forces-et-matière)
 - **Les clics et leurs chances.** Un détecteur monté sur une cellule inscrit
   ses propres arrivées, et deux lecteurs retrouvent une même coïncidence une fois
-  la sphère stabilisée. Les chances d’un clic et la mise à jour après une mesure
-  sont fournies : la règle quantique complète est donc ouverte sur la loi.
+  la sphère stabilisée. Sur des lectures qui commutent, des issues séparées
+  s’additionnent et une sélection garde toute distinction à l’intérieur de son
+  issue ; les poids des préparations et les questions dont les deux ordres
+  diffèrent sont ouverts.
   [Démonstration](#la-théorie-quantique-dans-les-registres)
 - **Un ensemble causal et un espace-temps courbe.** Un débit et son crédit
   nomment un même contact, et chaque registre nomme les registres sur lesquels
@@ -295,10 +297,12 @@ d’eux-mêmes. Les tests portent sur des sphères complètes de 20 à
   partir de son propre livre. Sur une sphère complète de 1 280 cellules, cinq
   sources atteignent les livres d’autres cellules dans les 32 combinaisons. Si un
   chemin absent compte comme de l’espace entre deux événements, aucune carte
-  plate à moins de trois directions d’espace ne peut contenir ce tableau, et une
-  surface à anses s’y ajuste aussi. Plusieurs géométries s’ajustent aux registres
-  testés, parmi elles un espace-temps courbe à trois dimensions d’espace et une
-  de temps, et un top n’a pas de durée en secondes.
+  plate à moins de trois directions d’espace ne peut contenir ce tableau, tandis
+  que des cartes à moins de directions s’ajustent à d’autres livres. Les
+  distances lues sur le travail renvoyé ne s’ajustent à aucun espace plat ou de
+  courbure uniforme à trois directions ; les portées propres sont ouvertes.
+  Plusieurs géométries s’ajustent à l’ordre testé, parmi elles un espace-temps
+  courbe en 3+1 dimensions, et un top n’a pas de durée en secondes.
   [Article sur le modèle exécutable](paper/executable_observer_construction.pdf) ·
   [Trois directions](model/candidate_laws/level_indexed_repair/experiments/source_cone_geometry/README.md)
 - **Un champ de flux.** En chaque cellule, les crédits moins les débits égalent
@@ -311,10 +315,14 @@ d’eux-mêmes. Les tests portent sur des sphères complètes de 20 à
   branche de paiements supplémentaires. Sur chaque tranche de l’histoire qui
   respecte les causes et les effets, elle se trouve dans une cellule, sur un
   paiement ou dans un collecteur. Sur une région de la sphère de niveau 202,
-  elle reste une seule unité sur 1 554 paiements, et deux groupes de lecteurs
-  sans cellule commune suivent un même manque à travers trente détections.
-  L’identité à travers une rencontre, une durée de vie et une énergie calibrée
-  sont ouvertes.
+  elle reste une seule unité sur 1 554 paiements, et sur une sphère complète de
+  5 120 cellules un lâcher parcourt
+  [1 835 à 1 839 contacts](model/candidate_laws/level_indexed_repair/openwave/recoil_comparison/port_tracks/README.md)
+  jusqu’à ce qu’un capteur l’absorbe. [Deux captures au repos](model/candidate_laws/level_indexed_repair/experiments/particle_identification/energy/rest_pair/README.md)
+  remplacent deux fois le travail extérieur d’une seule : avec l’une fixée à
+  l’ancre fournie de 511 keV, la paire lit 1 022 keV. L’identité à travers une
+  rencontre, l’espèce, l’inertie d’un corps en mouvement, une fréquence et la
+  réponse d’un détecteur électrique ou gravitationnel sont ouvertes.
   [Exécutions](https://floatingpragma.ai/experiments/) ·
   [L’unité de plus](model/candidate_laws/level_indexed_repair/experiments/collective_current/README.md)
 
@@ -356,8 +364,9 @@ une boule d’espace dont il occupe le centre. Des journaux dont les comptes
 s’accordent avec un code de quatre nombres montrent la même boule sans aucun
 champ. Une règle et une horloge faites de registres donnent à la boule ses
 tailles et ses durées. Là où les parcelles se recouvrent, les reconstructions
-doivent s’accorder, et sur la loi de réparation cet accord est un travail
-ouvert. Ce sur quoi les observateurs s’accordent, une fois mis de côté le
+doivent s’accorder. Sur la loi de réparation, des comptes voisins s’accordent
+exactement au registre complet ([règlement](model/candidate_laws/level_indexed_repair/experiments/settlement_accounts/README.md)),
+et l’accord sous raffinement est ouvert. Ce sur quoi les observateurs s’accordent, une fois mis de côté le
 point de vue de chacun, est un seul ordre des événements, et l’espace-temps à
 quatre dimensions qu’ils partagent est le sens qu’ils donnent à cet ordre.
 [Démonstration](#espace-et-temps)
@@ -395,8 +404,11 @@ quatre dimensions qu’ils partagent est le sens qu’ils donnent à cet ordre.
   observateur, lue avec une règle calibrée et une horloge de référence idéale,
   l’équation vaut exactement. Jacobson a
   tiré l’équation d’Einstein d’un bilan de ce genre ; ici le stock est un compte
-  de registres. Sur la loi de réparation, une région remplie jusqu’à son plafond à
-  volume fixé est ouverte. [Démonstration](#gravitation)
+  de registres. Sur la loi de réparation, un registre tenu atteint un plafond
+  d’entropie fini et un gain d’aire se lit en unités de travail à volume moyen
+  de travail fixé ; le plafond pour l’aire propre à volume propre fixé, une
+  source normalisée et une chute libre calibrée sont ouverts.
+  [Démonstration](#gravitation)
 - **Une gravité en plus, sans particule ajoutée.** Les étoiles au bord des galaxies
   vont trop vite pour la matière qui brille. Un relevé région par région laisse de
   côté ce que les régions partagent dans leurs registres, et une frontière pleine
@@ -544,16 +556,17 @@ anglais.
   symétrie de jauge, une géométrie relativiste en 3+1 dimensions et la
   gravitation d’Einstein. La loi de référence officielle est la réparation
   indexée par niveau. Sur elle, les observateurs s’accordent sur une seule
-  histoire et un seul ordre causal, chaque observateur a une horloge dans ses
-  crédits, et plusieurs géométries s’ajustent aux registres testés, parmi elles
-  un espace-temps courbe en 3+1 dimensions. L’ouverture, la priorité entre les
+  histoire et un seul ordre causal, trois voisines prévoient exactement combien
+  de crédits reçoit un observateur, et plusieurs géométries s’ajustent à
+  l’ordre testé, parmi elles un espace-temps courbe en 3+1 dimensions. L’ouverture, la priorité entre les
   paiements qui arrivent ensemble, les poids de l’horloge et la réponse des
   douze ports sont fournis, et l’esquisse fournit les réponses d’instrument des
   observateurs tardifs et les retire une à une. Les liens ouverts se ramènent à
-  deux instruments manquants. La théorie quantique et les forces attendent une
+  des instruments manquants. La théorie quantique et les forces attendent une
   action réversible sur un registre conservé dont les deux ordres donnent des
-  résultats différents. La géométrie et la gravitation attendent une portée
-  latérale chronométrée par une horloge calibrée indépendamment d’elle. Les
+  résultats différents, la géométrie des portées propres et une unité d’horloge
+  calibrée indépendamment, et la gravitation une source pesée indépendamment et
+  une chute libre calibrée. Les
   [exigences](model/candidate_laws/REQUIREMENTS.md) disent ce qu’une loi doit
   établir.
 - **Le spectre des particules.** Les observateurs holographiques de la sphère de

@@ -105,10 +105,14 @@ In part, and the line is sharp.
 ## 6. Where is the electron?
 
 Unidentified. On the repair law one unit more at the opening travels as one
-unbranched chain of extra payments, and two sets of readers with no common cell
-follow one shortage through thirty detections. Its identity through a meeting, a
-lifetime, a calibrated energy and a detector response are open research (OPH-18), and
-no pattern is identified with the electron, a quark or the photon. Calling a pattern
+unbranched chain of extra payments until a catcher absorbs it, and
+[one release](../model/candidate_laws/level_indexed_repair/openwave/recoil_comparison/port_tracks/README.md)
+is followed over 1,835 to 1,839 paid contacts on a complete sphere of 5,120 cells.
+[Two resting captures](../model/candidate_laws/level_indexed_repair/experiments/particle_identification/energy/rest_pair/README.md)
+replace exactly twice the outside work of one, so with one set to the supplied anchor
+of 511 keV the pair reads 1,022 keV. Its identity through a meeting, the species, the
+inertia of a moving body, a frequency and a detector response are open research
+(OPH-18), and no pattern is identified with the electron, a quark or the photon. Calling a pattern
 the electron takes its spin, its motion and its response to light, read by observers
 in the reconstructed space. Tracking a released excitation and detecting its motion
 independently is the open research step on this law, and the measured particle spectrum
@@ -151,10 +155,12 @@ The implication is derived. If the information in a small ball fills its boundar
 entropy and area balance at fixed volume, then more entropy means less boundary. Read
 in ten frames, that balance is the linearized Einstein equation.
 
-Its inputs are ongoing research on the repair law (OPH-12 to OPH-17 Open). Its records
-hold no area at fixed volume, no independent clock and no measured source, so the
-balance of entropy and area is unread there. They fix neither a ruler nor a physical
-clock: several geometries fit their causal order. The unit of area is set by
+Its inputs are ongoing research on the repair law (OPH-12 to OPH-17). One held register
+of six histories reaches a finite entropy ceiling, and a gain between entropy and area
+is read in units of returned work at a fixed mean work volume. The ceiling for a proper
+area at a fixed proper volume, an independent clock and a normalized source are open, so
+the physical balance of entropy and area is unread there. The records fix neither a
+proper ruler nor a physical clock: several geometries fit their causal order. The unit of area is set by
 Newton's constant, so a reading of the balance would test the form of the law and give
 no value for Newton's constant. [Executable-model paper](../paper/executable_observer_construction.pdf)
 

@@ -265,18 +265,20 @@ sphere.
   gateway and applies no response. [Proof](#forces-and-matter)
 - **Clicks and their odds.** A detector mounted on a cell writes its own
   arrivals, and two readers recover one coincidence after the sphere settles.
-  The odds of a click and the update after a measurement are supplied, so the
-  full quantum rule is open on the law. [Proof](#quantum-theory-in-the-records)
+  On readings that commute separate outcomes add and a selection keeps every
+  distinction inside its outcome; preparation weights and questions whose two
+  orders differ are open. [Proof](#quantum-theory-in-the-records)
 - **A causal set and a curved spacetime.** A debit and its credit name one
   contact, and every record names the records it rests on. Together they form
   one causal order, the starting object of causal set theory, and every
   observer reconstructs its part of it from its own book. On a complete sphere
   of 1,280 cells, five sources reach the books of other cells in all 32
   combinations. If a missing path counts as space between two events, no flat
-  map with fewer than three directions of space can hold that table, and a
-  surface with handles fits it as well. Several geometries fit the tested
-  records, a curved spacetime with three space dimensions and one time
-  dimension among them, and a tick has no duration in seconds.
+  map with fewer than three directions of space can hold that table, while
+  maps with fewer directions fit other books. Distances read from returned work
+  fit no flat or evenly curved space of three directions; proper ranges are
+  open. Several geometries fit the tested order, a curved 3+1D spacetime among
+  them, and a tick has no duration in seconds.
   [Executable-model paper](paper/executable_observer_construction.pdf) ·
   [Three directions](model/candidate_laws/level_indexed_repair/experiments/source_cone_geometry/README.md)
 - **A field of flows.** At every cell the credits less the debits equal the
@@ -288,9 +290,13 @@ sphere.
   opening travels as one unbranched chain of extra payments. On every slice of
   the history that respects cause and effect, it sits at one cell, on one
   payment or in a collector. On a region of the level 202 sphere it stays one unit through
-  1,554 payments, and two sets of readers with no common cell follow one
-  shortage through thirty detections. Identity through a meeting, a lifetime
-  and a calibrated energy are open.
+  1,554 payments, and on a complete sphere of 5,120 cells one release travels
+  [1,835 to 1,839 contacts](model/candidate_laws/level_indexed_repair/openwave/recoil_comparison/port_tracks/README.md)
+  until a catcher absorbs it. [Two resting captures](model/candidate_laws/level_indexed_repair/experiments/particle_identification/energy/rest_pair/README.md)
+  replace twice the outside work of one: with one set to the supplied anchor of
+  511 keV, the pair reads 1,022 keV. Identity through a meeting, the species, the inertia of a
+  moving body, a frequency and an electric or a gravitational detector
+  response are open.
   [Runs](https://floatingpragma.ai/experiments/) ·
   [The extra unit](model/candidate_laws/level_indexed_repair/experiments/collective_current/README.md)
 
@@ -328,7 +334,9 @@ generate a third direction, so each observer can reconstruct a ball of space
 with itself at the centre. Journals whose counts fit a code of four numbers show
 the same ball without any field. A ruler and a clock made of records give the
 ball its sizes and durations. Where patches overlap the reconstructions have to
-agree, and on the repair law that agreement is open work. What
+agree. On the repair law neighbouring accounts agree exactly at the complete
+record ([settlement](model/candidate_laws/level_indexed_repair/experiments/settlement_accounts/README.md)),
+and agreement under refinement is open. What
 the observers agree on, once each one's own point of view is set aside, is one
 order of events, and the four-dimensional spacetime they share is the meaning
 they give to that order. [Proof](#space-and-time)
@@ -362,8 +370,10 @@ they give to that order. [Proof](#space-and-time)
   own ball, read with a calibrated ruler and an ideal reference clock, the
   equation holds exactly. Jacobson
   derived Einstein's equation from a balance of this kind; here the stock is a
-  count of records. On the repair law, a region filled to its ceiling at fixed
-  volume is open. [Proof](#gravity)
+  count of records. On the repair law one held register reaches a finite
+  entropy ceiling and an area gain is read in work units at a fixed mean work
+  volume; the ceiling for proper area at a fixed proper volume, a normalized
+  source and a calibrated free fall are open. [Proof](#gravity)
 - **Extra gravity with no added particle.** Stars at the edges of galaxies move
   too fast for the matter that shines. A survey region by region leaves out what
   the regions share in their records, and a full boundary counts every record, so
@@ -497,16 +507,17 @@ The [paper index](paper/README.md) adds the companion papers on
   unifying repair law with which observers reconstruct exactly our Universe. It
   has to give quantum measurement, gauge symmetry, relativistic 3+1D geometry
   and Einstein gravity together. The OPH reference repair law is level-indexed
-  repair. On it, observers agree on one history and one causal order, every
-  observer has a clock in its credits, and several geometries fit the tested
-  records, a curved 3+1D spacetime among them. The opening, the priority among
-  payments that arrive together, the clock weights and the twelve-port
-  response are supplied, and the sketch supplies the instrument responses of
-  late observers and removes them one at a time. The open links come down to
-  two missing instruments. Quantum theory and the forces wait for a reversible
-  action on a kept record whose two orders give different results. Geometry and
-  gravity wait for a sideways range timed by a clock that is calibrated
-  independently of it. The [requirements](model/candidate_laws/REQUIREMENTS.md)
+  repair. On it, observers agree on one history and one causal order, three
+  neighbours forecast exactly how many credits an observer receives, and several
+  geometries fit the tested order, a curved 3+1D spacetime among them. The
+  opening, the priority among payments that arrive together, the clock weights
+  and the twelve-port response are supplied, and the sketch supplies the
+  instrument responses of late observers and removes them one at a time. The
+  open links come down to missing instruments. Quantum theory and the forces
+  wait for a reversible action on a kept record whose two orders give
+  different results, geometry for proper ranges and an independently
+  calibrated clock unit, and gravity for an independently weighed source and a
+  calibrated free release. The [requirements](model/candidate_laws/REQUIREMENTS.md)
   list what a law has to establish.
 - **The particle spectrum.** The holographic observers on the level 202 sphere
   have to detect the particles we detect, with the same charges and masses. The

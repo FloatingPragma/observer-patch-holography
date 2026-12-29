@@ -32,6 +32,7 @@ The Fixed-Point Computation That Implements Physics}
 \setlength{\emergencystretch}{3em}
 \input{tex_fragments/figures/FIGURE_STYLE.tex}
 \input{tex_fragments/LEAN_STYLE.tex}
+\providecommand{\lean}[1]{\textup{\texttt{#1}}} % a Lean declaration named beside a link
 
 \begin{document}
 \maketitle
@@ -175,7 +176,10 @@ with a finite stock and a path from every home to a collector, and every order o
 gives the same final stocks, hands and gateway counts (Theorem~\ref{thm:settlement}).
 \tagProved\ In the rule alone on the complete sphere of \(20\) homes, in the standard
 opening of Section~\ref{sec:repair-law}, all \(3{,}070\) debits match their
-credits~\cite{ophExecutable}. \tagRecorded[R1]\ The opening and the priority among payments
+credits~\cite{ophExecutable}. \tagRecorded[R1]\ On the spheres of sizes \(0\) and \(1\) a payer's
+budget and the recipient's count agree on every working contact exactly at the complete record,
+so (R3) holds for this page with no stopping message (Section~\ref{sec:repair-law}).
+\tagRecorded[R48]\ The opening and the priority among payments
 that arrive together are supplied. \tagSupplied\ Agreement on all overlaps of patches and under
 refinement is open, and Section~\ref{sec:robust} names the comparison that would decide
 it. \tagOpen
@@ -300,7 +304,10 @@ follow from (R3) and from (R4) applied along the run.
 
 This is Newman's lemma~\cite{newman42}. Real orders of work also contain idle
 attempts, which find nothing to correct. Theorem~\ref{thm:fair-work} below shows
-that they do no harm: every fair order reaches \(N(x)\).
+that they do no harm: every fair order reaches \(N(x)\). Property (R3) depends on the page
+that neighbours compare. On the repair law it fails for every page made of the records that
+working registers exchange, and it holds for a page of two accounts that counts the payments
+to collectors (Section~\ref{sec:repair-law}). \tagLean\ \tagRecorded[R48]
 
 Property (R2) has a simple sufficient condition. Say which patches and seams a
 repair \(a\) \emph{reads} (the set \(R_a\), including everything that decides
@@ -802,6 +809,38 @@ over~\cite{ophExecutable}. \tagRecorded[R1]\ By Theorem~\ref{thm:settlement}(c) 
 theorem of one history under the lane rule~\cite{ophExecutable}, reversing the order of
 independent work on the complete sphere of size \(L=1\) gives the same journals and
 books. \tagProved
+
+\paragraph{A page that tells when the work is done.}
+Property (R3) asks for a page on which neighbours agree exactly at the settled states. The
+records that working registers exchange are no such page. When every register opens with
+a unit, the last payment of every complete sequence goes to a collector and leaves those
+records as they were, so no verdict on them holds exactly at the settled states
+(\leanref{ObserverPatchHolography/PayRule/LastPayment}{last\_\allowbreak{}payment\_\allowbreak{}collected},
+\leanref{ObserverPatchHolography/PayRule/LastPayment}{no\_\allowbreak{}shared\_\allowbreak{}reading}).
+\tagLean\ Agreement on them can also come early: in the standard opening on the sphere of size
+\(0\) the \(54\) tickets of the first half-service match at both ends while \(19\) registers can
+pay. \tagRecorded[R48]\ A page of two accounts counts the payments to collectors. On each
+working contact the payer reports its budget, its opening stock and receipts less one resident
+and less its payments to collectors, dealt in turn over its working doors, and the recipient
+reports what arrived. On every causal cut the total gap is the unspent surplus plus the working
+payments in flight, so all contacts agree exactly at the complete record, and nobody needs a
+stopping message
+(\lirref{experiments/settlement_accounts/SettlementAccounts.lean}{\lean{agreement\_\allowbreak{}iff}},
+\lean{finalCut}). \tagLean\ The two accounts close a gap of \(114\) units on the sphere of size
+\(0\) under both priorities and of \(474\) on the sphere of size \(1\), and an integer of the
+contact map falls on every issue and every receipt, from \(76{,}746\) to \(4{,}166\) over
+\(6{,}254\) entries on the sphere of size \(0\), which gives (R1) on the same records.
+\tagRecorded[R48]\ The page is a
+chosen shared question. Why the interface of an observer counts the payments to collectors,
+agreement under refinement and agreement on arbitrary overlaps are open. \tagOpen
+
+\begin{intuition}
+Each payer notes what it has left to send through each door, and each recipient counts what has
+arrived. The two numbers differ by exactly the coins that sit in a pocket or travel on the road.
+When every pair of neighbours finds its two numbers equal, nothing is left to happen, and nobody
+had to announce the end. The tickets alone cannot tell this, since the last coin always drops
+into a collector that no neighbour watches.
+\end{intuition}
 
 \paragraph{The supplied priority does real work.}
 In the rule alone on the complete sphere of size \(L=4\) two runs of the standard opening
@@ -1491,11 +1530,24 @@ the records are exact, since an original is written once and never revised, a de
 its credit name one contact, and two homes that hold one original hold identical copies
 \tagModel. The law has no projector and no reset. A detector mounted on a home writes an
 arrival as its click, and the odds of a click are those of its supplied
-instrument~\cite{ophExecutable}. \tagSupplied\ Weights that no supplied piece fixes, a
-memory that keeps what a measurement told apart and questions that do not commute are open
-on the law (scorecard rows OPH-02, events and Born probabilities, and OPH-03,
-conditioning), and the instrument that would show them is a reversible action on a
-retained record whose two orders differ. \tagOpen\ No derivation of the trace rule from the
+instrument~\cite{ophExecutable}. \tagSupplied\ On readings that commute, the law gives
+additivity of disjoint outcomes and a sharp selection that keeps what it told apart. On the
+sphere of size \(0\) disjoint outcomes add exactly across \(75\) preparations, observer \(0\)
+selects every set of the three signs of a resident, both signs of an accepted pair leave its
+book the same, and observer \(5\) names the sign afterwards. For every enrolled mixture the
+accepted branch is the restriction of the mixture
+(\lirref{openwave/charge_profile/scattering/conditioning/Instrument.lean}{\lean{branch}},
+\lean{disjoint\_\allowbreak{}add}). \tagLean\ \tagPrepared[R49, R50]\ The rule's own counts
+refute an interference reading: two pairs of sources that are silent at one receiver would, as
+cancelling amplitudes, make the third pair click four times in four
+(\lirref{openwave/charge_profile/sign/Sign.lean}{\lean{held\_\allowbreak{}pair}}), and it clicks
+none. \tagLean\ \tagPrepared[R51]\ The preparations and a mounted controller are supplied, and stored
+clock readings explain these finite tables classically. \tagSupplied\ Preparation weights that
+no supplied piece fixes, questions whose two orders differ, coherence inside a degenerate
+outcome and a coherent operation on a retained record are open on the law (scorecard rows
+OPH-02, events and Born probabilities, OPH-03, conditioning, and OPH-04, coherent dynamics),
+and the instrument that would show them is a reversible action on a retained record whose two
+orders differ. \tagOpen\ No derivation of the trace rule from the
 frequencies of the runs
 alone is given here.
 
@@ -1664,9 +1716,13 @@ outcomes have one limit~\cite{observableNormalForms}. The sphere of size \(L+1\)
 each home of the sphere of size \(L\) into four, so every home of the finer screen lies in
 exactly one home of the coarser one \tagModel. No rule is given here that carries the work
 of the repair law from a screen to its subdivision and so makes this map a repair
-morphism. Agreement between independently settled parent and child books is open
-(scorecard row A2, agreement on meaning), and the reading that would establish it compares
-the two books at a deadline that the observers of both screens can reach. \tagOpen
+morphism. On one screen, the sphere of size \(0\), two observers that each hold several
+candidates for the station of one extra unit exchange their alternatives, return a unique site
+and acknowledge it, and a substituted report is rejected~\cite{ophExecutable}.
+\tagPrepared[R53]\ Agreement on arbitrary overlaps and under refinement is open, among it
+agreement between independently settled parent and child books (scorecard row A2, agreement
+on meaning), and the reading that would establish the latter compares the two books at a
+deadline that the observers of both screens can reach. \tagOpen
 
 \section{Relation to established work}
 \label{sec:prior}
@@ -1801,7 +1857,8 @@ when repairs lower the disagreement and can be joined. A loop that does not clos
 is the one obstruction that repair cannot remove, and it is exactly what private
 names cannot hide. On the repair law the final stocks, hands and gateway counts are the
 same for every order of work, and the journals and books for every order of independent
-work under a supplied priority. Under the sharing rule of the sketch the books are balls
+work under a supplied priority, and a page of two accounts agrees on every contact exactly
+at the complete record. Under the sharing rule of the sketch the books are balls
 of contacts, and nothing beyond an observer's ball can change what it holds. It is not
 shown that paid delivery alone fills a ball of first readings, or that books agree on all
 overlaps of patches and under refinement. The earliest first reading that a book misses
@@ -1827,7 +1884,8 @@ One history & Theorems~\ref{thm:confluence} and~\ref{thm:settlement} &
 Payments that end; a unit that arrives takes away no reason to pay; lanes with fixed
 priorities &
 The final stocks, hands and gateway counts are the same for every order of work, and the
-books for every order of independent work. & Proved, and recorded in the rule alone on
+books for every order of independent work. Two accounts agree on every contact exactly at
+the complete record (R48). & Proved, and recorded in the rule alone on
 complete spheres. Opening and priority supplied\\
 Light cone & Theorems~\ref{thm:journal-ball}, \ref{thm:journals} and~\ref{thm:support},
 Proposition~\ref{prop:nosignal} &
@@ -1843,9 +1901,10 @@ Every dependency leads to a later line. On the complete sphere of \(20\) homes t
 recorded for the sketch. No elapsed time\\
 Records & Propositions \ref{prop:records} and~\ref{prop:relative} &
 Exact records; complete families of comparisons &
-A record is written once, and copies are identical. The odds of a detector click are those
-of its supplied instrument. & Exact by the law. The odds are supplied, and other weights
-are open\\
+A record is written once, and copies are identical. On commuting readings disjoint outcomes
+add and a sharp selection keeps what it told apart (R49, R50); the rule's counts refute an
+interference reading (R51). & Exact by the law. Odds of a click supplied; preparation
+weights, two orders and coherence in a degenerate outcome open\\
 \bottomrule
 \end{tabular}
 \caption{The theorems of this paper and the proofs and records of the repair
@@ -1860,9 +1919,12 @@ in which their readings are matched. On the repair law the conversion of a tick 
 seconds and the rules of light are supplied. \tagSupplied\ A sideways range and an
 independently calibrated clock unit are open. \tagOpen\ In the spacetime
 paper~\cite{ophSpacetime} curvature and Einstein's equation follow from premises on entropy
-and area at fixed volume with calibrated clocks and ranges. No record of the repair law
-establishes the entropy premise, and a region at its entropy ceiling, with volume and area
-read by independent instruments, would establish it. \tagOpen
+and area at fixed volume with calibrated clocks and ranges. On a register of six histories
+on bounded Level~\(202\) one of eight held windows reaches a finite entropy ceiling, with the
+area read in work units and the other seven windows missing it~\cite{ophExecutable}.
+\tagPrepared[R57]\ No record of the repair law establishes the entropy premise for a proper
+area at a fixed proper volume, and a region at its entropy ceiling, with volume and area read
+by independent instruments, would establish it. \tagOpen
 
 \section*{Where to check each step}
 
@@ -1919,7 +1981,16 @@ Settlement, Theorem~\ref{thm:settlement} & \tagLean &
 Competing orders and labels, the registers \(X\), \(Y\), \(Z\) of Section~\ref{sec:repair-law} & \tagLean &
 \leanref{ObserverPatchHolography/PayRule/Labels}{trio\_\allowbreak{}two\_\allowbreak{}orders},
 \leanref{ObserverPatchHolography/PayRule/Labels}{trio\_\allowbreak{}settled\_\allowbreak{}orders}\\
-Records of the rule and of the sketch, Sections~\ref{sec:repair-law} to~\ref{sec:consensus-universe}, each with its run & \tagRecorded & \cite{ophExecutable}\\
+A page that tells when the work is done, Section~\ref{sec:repair-law} & \tagLean &
+\leanref{ObserverPatchHolography/PayRule/LastPayment}{last\_\allowbreak{}payment\_\allowbreak{}collected},
+\leanref{ObserverPatchHolography/PayRule/LastPayment}{no\_\allowbreak{}shared\_\allowbreak{}reading},
+\lirref{experiments/settlement_accounts/SettlementAccounts.lean}{\lean{agreement\_\allowbreak{}iff}},
+\lirref{experiments/settlement_accounts/SettlementAccounts.lean}{\lean{finalCut}}\\
+Selection on commuting readings of the rule, Section~\ref{sec:records} & \tagLean &
+\lirref{openwave/charge_profile/scattering/conditioning/Instrument.lean}{\lean{branch}},
+\lirref{openwave/charge_profile/scattering/conditioning/Instrument.lean}{\lean{disjoint\_\allowbreak{}add}},
+\lirref{openwave/charge_profile/sign/Sign.lean}{\lean{held\_\allowbreak{}pair}}\\
+Records and prepared probes of the rule and of the sketch, Sections~\ref{sec:repair-law} to~\ref{sec:robust}, each with its run & \tagRecorded\ \tagPrepared & \cite{ophExecutable}\\
 A journal is a ball, Theorem~\ref{thm:journal-ball} & \tagLean &
 \archiveref{Consensus.lean}{\texttt{Journal.known\_iff}},
 \leanref{Geometry/ObserverReceiptShells}{holds\_\allowbreak{}iff\_\allowbreak{}graph\_\allowbreak{}ball},

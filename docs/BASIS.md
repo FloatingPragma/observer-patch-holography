@@ -45,9 +45,11 @@ arrive together, the clock weights and the twelve-port response are supplied.
 The rule is settled on complete spheres of up to 20,480 cells and on regions of
 the level 202 sphere, and every run is
 [public with its data](https://floatingpragma.ai/experiments/). Its records
-give one shared history, one causal order and a clock in every observer's
-credits. Click odds that no supplied piece fixes, a calibrated distance, a
-particle that keeps its identity and gravity are open research on the same law.
+give one shared history, one causal order, a clock in every observer's
+credits and one released unit that persists until it is absorbed. Click odds
+that no supplied piece fixes, a proper distance, the species of a particle and
+its identity through a meeting, and a normalized source of gravity are open
+research on the same law.
 What the repairs leave standing are the laws of physics.
 
 **2. A patch of the surface is a history.** Every observer keeps a journal and
@@ -89,10 +91,10 @@ with the runs behind it.
 
 | Part | Proved | Recorded on the repair law | Open link |
 | --- | --- | --- | --- |
-| 1 · Layer 1 | Repairs that end and join locally give one shared history whatever their order, for every finite network ([Lean](../Lean/ObserverPatchHolography/AbstractRewriting.lean)). Four plain requirements leave one fair repair rule ([paper](../paper/screen_microphysics_and_observer_synchronization.pdf)). Twelve faithful, closed port answers that turn with the cell form the algebra su(3) ⊕ su(2) ⊕ u(1) and no other ([paper](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf)). Records are local and probabilities add over disjoint events ([event algebras](../extra/machine_checked_finite_event_algebras.pdf)). | The payments end for every opening with a finite stock and a path to a collector. For every order of work with the same grants the final stocks, hands and gateway counts agree, the lane rule writes one history, and no record is revised (OPH-01). On a definite opening every ordinary reading is certain or impossible, and odds enter through a supplied ensemble (OPH-02). The installed twelve-port response meets the hypotheses of the gauge theorem for that apparatus, and an ordinary payment applies no response (OPH-06). | The priority among payments that arrive together changes which record comes first. Click odds that no supplied piece fixes, and a sharp instrument of the rule (OPH-02, OPH-03). The port response on a content that observers follow, the global form of the group, and which lasting excitation is which known particle (OPH-07, OPH-08, OPH-18) |
+| 1 · Layer 1 | Repairs that end and join locally give one shared history whatever their order, for every finite network ([Lean](../Lean/ObserverPatchHolography/AbstractRewriting.lean)). Four plain requirements leave one fair repair rule ([paper](../paper/screen_microphysics_and_observer_synchronization.pdf)). Twelve faithful, closed port answers that turn with the cell form the algebra su(3) ⊕ su(2) ⊕ u(1) and no other ([paper](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf)). Records are local and probabilities add over disjoint events ([event algebras](../extra/machine_checked_finite_event_algebras.pdf)). | The payments end for every opening with a finite stock and a path to a collector. For every order of work with the same grants the final stocks, hands and gateway counts agree, the lane rule writes one history, and no record is revised; a payer's budget and its neighbour's count agree on every contact exactly at the complete record (OPH-01). On a definite opening every ordinary reading is certain or impossible, and odds enter through a supplied ensemble; on commuting readings disjoint outcomes add, and a selection keeps every distinction inside its outcome (OPH-02, OPH-03). The installed twelve-port response meets the hypotheses of the gauge theorem for that apparatus, and an ordinary payment applies no response (OPH-06). | The priority among payments that arrive together changes which record comes first. Preparation weights that no supplied piece fixes, questions whose two orders differ and coherence inside a degenerate outcome (OPH-02, OPH-03). The port response on a content that observers follow, the global form of the group, and which lasting excitation is which known particle (OPH-07, OPH-08, OPH-18) |
 | 2 · Patch is history | The journal after *k* rounds is the contact ball of radius *k* ([Lean](../Lean/Geometry/ObserverReceiptShells.lean)). With a declared wave step that counts as a time step, observers describe the readings of a patch as a free quantum field in 2+1 dimensions ([paper](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)). | A record travels one contact per exchange. In the rule alone a record travels only with a unit, so news ends where the funding ends, and the sketch also publishes at every service, so a book grows as a ball around its observer. At every cell the credits less the debits equal the change of stock, so the books admit a field of whole-number flows with a local balance (OPH-11). | A quantum field on the law's records (OPH-11) |
-| 3 · Shared spacetime | Two surface channels of the free field rebuild the 3+1 dimensional field in the ball. Who read whose record is one causal order. In the vacuum case, given a ruler and a clock, the ball is a static de Sitter patch. Balances of entropy and area, read on small balls in ten frames, give Einstein's equation, and the balance holds wherever a ball's records fill its boundary ([paper](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)). | A debit and its credit name one contact, and every record names the records it rests on. Together they generate one causal order, and every observer reconstructs its part from its own book. Charts with one, two and three directions fit the tested books, nine events admit no chart with one direction, and a credit has no measured duration (OPH-09, OPH-10). | A sideways range with an independently calibrated clock that fixes one metric (OPH-09, OPH-10). A measured source, an area response and the ten frames that turn the budget of entropy and area into the balance (OPH-12 to OPH-17) |
-| 4 · Layer 2 | The pooled journal of a patch is the ball around the patch: a patch of observers is an observer ([Lean](../Lean/Geometry/PatchObserver.lean)). | Recorded: one unit more at the opening travels as one unbranched chain of extra payments, and two sets of readers with no common cell follow one shortage through thirty detections (OPH-18). | Identity through a meeting, a lifetime, a calibrated energy and a detector response (OPH-18). Hypothesis: stars, life and minds form on this sphere. A sphere of that size is beyond simulation. |
+| 3 · Shared spacetime | Two surface channels of the free field rebuild the 3+1 dimensional field in the ball. Who read whose record is one causal order. In the vacuum case, given a ruler and a clock, the ball is a static de Sitter patch. Balances of entropy and area, read on small balls in ten frames, give Einstein's equation, and the balance holds wherever a ball's records fill its boundary ([paper](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)). | A debit and its credit name one contact, and every record names the records it rests on. Together they generate one causal order, and every observer reconstructs its part from its own book. Charts with one and two directions fit some tested books; on one survey ten label-free pairs fit no flat chart with two directions when an absent paid path counts as spacelike, and nine events admit no chart with one. Distances read from returned work fit no flat or evenly curved space of three directions. Three neighbours forecast an observer's receipt count exactly, and a credit has no measured duration (OPH-09, OPH-10). One held register reaches a finite entropy ceiling, and an area gain is read in work units at a fixed mean work volume (OPH-15). | Proper ranges and a proper-time unit that fix one metric (OPH-09, OPH-10). The ceiling for proper area at a fixed proper volume, a normalized source, a calibrated free release and the ten frames that turn the budget of entropy and area into the balance (OPH-12 to OPH-17) |
+| 4 · Layer 2 | The pooled journal of a patch is the ball around the patch: a patch of observers is an observer ([Lean](../Lean/Geometry/PatchObserver.lean)). | Recorded: one unit more at the opening travels as one unbranched chain of extra payments until it is absorbed, and two captures at rest replace exactly twice the work of one on a standard anchored at a supplied 511 keV (OPH-18). | Identity through a meeting, the species, the inertia of a moving body, a frequency and the response of an electric or a gravitational detector (OPH-18). Hypothesis: stars, life and minds form on this sphere. A sphere of that size is beyond simulation. |
 | 5 · Self-reference | The premises have a model that runs, so they hold together without contradiction, and one specification gives one history. | Calculated: the size of the level 202 sphere gives values for the cosmological constant, the expansion rate and the age. | Experiment: predictions that differ from the classical theories, fixed before the data are read |
 
 ## Where the repair law meets established fields
@@ -105,9 +107,10 @@ theory ([Bombelli, Lee, Meyer and Sorkin](https://doi.org/10.1103/PhysRevLett.59
 much of a spacetime's geometry (Malament). OPH takes the causal order as the
 observers' shared fact. The order arises from local repair and recorded reads
 on a finite screen, every observer reconstructs it from its own book, and no
-points are sprinkled at random into a given manifold. Charts with one, two and
-three directions fit the tested books, and nine events admit no chart with one
-direction. Volume from counting, the causal-set link
+points are sprinkled at random into a given manifold. Charts with one and two
+directions fit some tested books, ten label-free pairs of one survey fit no flat
+chart with two directions when an absent paid path counts as spacelike, and
+nine events admit no chart with one direction. Volume from counting, the causal-set link
 between number and volume, and a metric fixed by independent ranges and clocks
 are open.
 
@@ -133,17 +136,20 @@ the records, a static de Sitter patch among them. A separate prediction is that 
 region at fixed volume shrinks as the entropy inside grows.
 
 Two observers on the repair law can predict their receipt counts per grant from
-the contacts. Their [count ratio changes when the donor changes](../model/candidate_laws/level_indexed_repair/experiments/transverse_survey/reciprocal_beams/boundary_range/free_return/triangle_clock/README.md).
-The physical duration of a credit remains open. Every observer
+the contacts. Their [count ratio changes when the donor changes](../model/candidate_laws/level_indexed_repair/experiments/transverse_survey/reciprocal_beams/boundary_range/free_return/triangle_clock/README.md),
+and [three neighbours forecast](../model/candidate_laws/level_indexed_repair/experiments/transverse_survey/reciprocal_beams/boundary_range/free_return/triangle_clock/traffic_control/README.md)
+an observer's receipt count exactly. The physical duration of a credit is open. Every observer
 reconstructs its part of one causal order of events from its own book, and
-charts with one, two and three directions fit the tested books. A ruler
-and the clock rate of a resting reflector would tell them apart, and in the
+charts with one, two and three directions fit different tested books. Distances
+read from returned work fit no flat or evenly curved space of three directions. A proper ruler
+and the clock rate of a resting reflector would decide, and in the
 vacuum case the readings then make the static de Sitter patch, which is proved.
 For the second half the step from the balance of entropy and area to
 Einstein's equation is a theorem, and so is the balance wherever a ball's
-records fill its boundary. Turning this into the balance on the law's records
-needs a measured source, areas, clocks and ten frames, which are ongoing
-research (OPH-12 to OPH-17 Open). Two steps have no proof: that the ruler and
+records fill its boundary. On the law's records one held register reaches a
+finite entropy ceiling, and an area gain is read in work units at a fixed mean
+work volume. The ceiling for proper area at a fixed proper volume, a normalized
+source, calibrated clocks and ten frames are open (OPH-12 to OPH-17). Two steps have no proof: that the ruler and
 clock are those of independent instruments, and the same balance away from the
 centre of a ball in ten frames.
 
@@ -263,7 +269,8 @@ group and an element that commutes with it, with U_a D(v) U_a⁻¹ = D(a·v).
 A2 alone gives no global state and no unique end of the repairs.
 
 On the repair law every debit matches its credit by contact and payload, and
-every turn relabels the installed generators. Agreement on all overlaps and
+every turn relabels the installed generators. Two observers holding several
+candidate sites agree on one and acknowledge it. Agreement on all overlaps and
 under refinement is the open step.
 
 ### A3 · Maximum randomness
@@ -299,7 +306,7 @@ One split more or fewer changes the cosmological constant by a factor of four.
 
 ## Open premises
 
-**The same repair must explain why an observer can use both quantum mechanics and curved 3+1D spacetime to predict new measurements.** The unitary structure in A1 and A2 constrains the port response. It does not by itself choose the probabilities of records or the update after a measurement. On the repair law every ordinary reading of a definite opening is certain or impossible, and the odds of a click enter through a supplied ensemble. The [criteria for one law](../model/candidate_laws/README.md#criteria-for-one-law) ask what forces those rules and how the same exchanges produce a measurable gravitational response.
+**The same repair must explain why an observer can use both quantum mechanics and curved 3+1D spacetime to predict new measurements.** The unitary structure in A1 and A2 constrains the port response. It does not by itself choose the probabilities of records or the update after a measurement. On the repair law every ordinary reading of a definite opening is certain or impossible, and the odds of a click enter through a supplied ensemble. On commuting readings disjoint outcomes add and a sharp selection keeps every distinction inside its outcome; whether it keeps coherence there is open. The [criteria for one law](../model/candidate_laws/README.md#criteria-for-one-law) ask what forces those rules and how the same exchanges produce a measurable gravitational response.
 
 Each theorem chain states its premises. The ones below are put in by hand or wait on a measurement. Every result that
 uses one says so where it is stated. The [executable-model paper](../paper/executable_observer_construction.pdf)
@@ -312,7 +319,7 @@ research on the same law.
 | --- | --- | --- |
 | Twelve ports | Each cell answers through twelve ports; they belong to the architecture of the cell. On the repair law the twelve ports sit at the corners of an oriented icosahedron, three of them gateways, and the installed response meets the hypotheses of the gauge theorem for that apparatus (OPH-06). An ordinary payment records its gateway and applies no response. | [Gauge](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) |
 | Opening and instrument | The opening with its grants, hands and collectors, the priority among payments that arrive together, the reference weights of the clock hand and the twelve-port response are supplied. The clock hand changes no payment. Readers add charts, clock conversions and areas, each named where it is used. | [Model](../paper/executable_observer_construction.pdf) |
-| Unit of time | None is declared. A credit turns the clock hand by a fixed modular phase, the work steps of a simulator carry no clock meaning, and elapsed time needs a calibration (OPH-09 Open). | [Model](../paper/executable_observer_construction.pdf) |
+| Unit of time | None is declared. A credit turns the clock hand by a fixed modular phase, the work steps of a simulator carry no clock meaning, and elapsed time needs a calibration. Three neighbours forecast a hidden clock's receipts exactly, and a proper-time calibration is open (OPH-09). | [Model](../paper/executable_observer_construction.pdf) |
 | Map to the fine-structure constant | The map from the coupling read inside one cell to the measured constant, with its running and matching, is declared. For each declared map the fixed point that self-consistency forces is unique. It sets the area of one cell, P l_P² with P = 1.6309682414, and the same P sets the vacuum and the spectral slope. The coupling is no input from observation. | [Fine structure](../extra/fine_structure_constant_derivation.pdf), [vacuum](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf) |
 
 **Inputs from observation.** They are calibrations; agreement with them tests nothing.
@@ -328,12 +335,12 @@ research on the same law.
 
 | Premise | What it assumes | Used in |
 | --- | --- | --- |
-| Additive weights | Observers' frequencies of answers add over effects. On the repair law every ordinary reading of a definite opening is certain or impossible, and odds enter through a supplied ensemble (OPH-02). Odds that no supplied piece fixes and questions that do not commute are the open step. | [Event algebras](../extra/machine_checked_finite_event_algebras.pdf) |
-| Stationarity at fixed volume | For balls at their record bound, record entropy plus area over 4G_N is stationary at fixed volume. Open on the repair law: an entropy and area ceiling at fixed volume for physical cuts (OPH-15). | [Spacetime](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) |
+| Additive weights | Observers' frequencies of answers add over effects. On the repair law every ordinary reading of a definite opening is certain or impossible, and odds enter through a supplied ensemble; disjoint outcomes add exactly (OPH-02). Odds that no supplied piece fixes and questions that do not commute are the open step. | [Event algebras](../extra/machine_checked_finite_event_algebras.pdf) |
+| Stationarity at fixed volume | For balls at their record bound, record entropy plus area over 4G_N is stationary at fixed volume. On the repair law one held register reaches a finite entropy ceiling, and an area gain is read in work units at a fixed mean work volume; the ceiling for proper area at a fixed proper volume is open (OPH-15). | [Spacetime](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) |
 | Conserved stress | The stress in the ten frames is the conserved energy and momentum of the source whose records the counter reads. Open on the repair law: a conserved measured stress and its regional first law (OPH-14). | [Spacetime](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) |
 | Ten frames | One area survey and one independent clock read the same events as the source counter, in ten moving frames on the same small balls. | [Spacetime](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) |
 | Global form of the gauge group | Carrying the code round closed routes at many sizes selects one of the four groups with the algebra su(3) ⊕ su(2) ⊕ u(1). Open on the repair law (OPH-08). | [Gauge](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) |
-| Spin and chirality | Matter of the law carries spin 1/2 and a chirality that observers read in the reconstructed 3+1 field. Open on the repair law: identity through a meeting, a lifetime and a detector response for the extra unit that travels as one chain, and its identification with a known particle (OPH-18). | [Particles](../paper/deriving_the_particle_zoo_from_observer_consistency.pdf) |
+| Spin and chirality | Matter of the law carries spin 1/2 and a chirality that observers read in the reconstructed 3+1 field. On the repair law the extra unit travels as one chain until it is absorbed. Open: identity through a meeting, the inertia of a moving body, a frequency, an electric or a gravitational detector response, and its identification with a known particle (OPH-18). | [Particles](../paper/deriving_the_particle_zoo_from_observer_consistency.pdf) |
 | Fixed screen count | The number of screen states stays fixed while distances grow, and the vacuum density is inversely proportional to it. | [Vacuum](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf), [de Sitter](../extra/de_sitter_time_advance_sign_from_fixed_screen_capacity.pdf) |
 | Screen as horizon | The whole screen is the horizon that a late observer reads, its area 12π/Λ as that observer measures it with its own ruler and clock. | [Vacuum](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf) |
 | Flat history with matter | The late observer's readings are reconstructed as a flat expansion of pressureless matter and vacuum, the ΛCDM fit. That reconstruction turns the vacuum term into the present expansion rate and an age. | [Vacuum](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf), [data contracts](../cosmology/oph_cosmology_data_likelihood_contracts.pdf) |

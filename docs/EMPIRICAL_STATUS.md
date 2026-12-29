@@ -73,9 +73,10 @@ Two composition rules and one fitted acceleration scale give flat rotation curve
 and the baryonic Tully–Fisher relation. On 115 held-out galaxies of the SPARC
 sample the total accelerations fit to 0.151 dex. The law overshoots six diffuse
 dwarf galaxies, underpredicts six of seven lensing bins of bright galaxies, and
-ten galaxies admit no common scale. No record of the repair law supplies the
-source or the composition rules, so this step is open research there (OPH-14,
-OPH-17).
+ten galaxies admit no common scale. On the repair law two writers read a joint
+source term of +ln 6 in their own receipts, and two disjoint regions add their
+variances; a normalized source and the composition rules for galaxies are open
+research there (OPH-14, OPH-17).
 [Dark-sector paper](../cosmology/oph_dark_matter_paper.pdf)
 
 ## The electromagnetic coupling
