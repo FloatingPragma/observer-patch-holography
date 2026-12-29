@@ -12,4 +12,6 @@ The two replacement arms have identical pre-launch paid books and original pages
 
 These 48 preparations cover both target sites, source senses, label assignments and Level 202 collar widths. The funding switch acts before the first target deposit. Once a vacant station has received its first unit, ordinary issues always leave at least one there. The experiment measures the work that enables C's response. Both assignments of which unit leaves the target remain compatible with these records, so its material recoil is unresolved. [Original encounter](../README.md) · [Registered control](PLAN.md) · [Paid observations](books.json.gz)
 
+The [restored detector job](rest_work/README.md) weighs the struck resident on the same anchored work standard.
+
 Run `python3 -B acquire.py` for the native replay and `python3 -ISB check.py` for the independent reading.

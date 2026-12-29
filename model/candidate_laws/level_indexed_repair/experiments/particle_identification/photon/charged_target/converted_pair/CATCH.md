@@ -1,8 +1,12 @@
 # A negative charged-lepton candidate at the first free catch
 
+On this optical capture a [new probe from R](rest_probe/README.md) pays for a third observer’s task. Matching the full terminal work capacity gives one saved grant at X, including restoration. Two side observers identify the deposit and initial direction from four probes on one mounting.
+
 Observer 32670725 can now locate and count [one effective X deposit](witness_charge/README.md) among all nonnegative admissions at six sites, by counting setup receipts on two mountings.
 
 **The counted release from 1940 can end at a previously vacant receiver X = 32676889. X gains one payable task and a signed reading of −3. T retains +1 and D retains +2.** No further payment occurs under unrestricted service on this preparation. A second experiment opens X as a working station, removes its old detector gain, and predicts its −3 response from four other standards. This makes X a specific place to test for charged-lepton properties. [Native flight and calibration](opened_x.py) · [Paid books](opened_x.json.gz) · [Independent reconstruction](opened_x_read.py)
+
+On matched flights in both directions the [rest-work meter](../../../energy/rest_pair/optical_x/README.md) also weighs this catch. With the other trap occupied, X reduces the cost of a witnessed task and full restoration from eight grants to seven. One grant has a 511 keV work value on the scale set at the other trap.
 
 ### What X and the other stations measure (2a, 2b)
 

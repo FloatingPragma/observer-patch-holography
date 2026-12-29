@@ -1,5 +1,7 @@
 # What do three matched collisions establish about family?
 
+[Complete Levels 3 and 4](LEVELS.md) reproduce all 168 settings. The prepared contact pattern also agrees at every tested depth from 3 through 210.
+
 At the **same** Level 202 receiver, three deposits crossed with three incoming probes give an exactly diagonal response when the outgoing witness asks “did I receive a single source bit?” Changing only the input labels moves the three positive answers to different pairings. Counting the actual outgoing payments at that same witness gives **one on every pairing**. Both incoming transfers are required for that payment. [Registered comparisons](PLAN.md) · [Receiver and witness books](books.json.gz)
 
 **2a · The collision.** In the established [paired releases](../README.md), the source offsets 0, 2 and 4 leave one distinguishing deposit at three different collection wells. All three wells receive the same query. Whichever well holds the deposit pays it along its guide to the common receiver. Three independently funded probe donors are one, two and three contacts away on the other inlet. They all enter through the same last payer. The receiver starts vacant. On receipt 1 it takes the deposit, on receipt 2 it takes the probe, and on issue 1 it pays a fresh witness. With F = 4²⁰², the receiver is 8F+18, the deposit arrives from 8F+29, the probe from 6F+13 and the witness is 8F+23.

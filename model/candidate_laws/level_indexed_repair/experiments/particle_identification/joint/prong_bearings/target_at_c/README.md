@@ -1,0 +1,25 @@
+# A second encounter at C distinguishes occupancy
+
+**An independently funded pulse returned from C on all 16 preparations in which the first probe struck the target. It returned with exactly the same two-ended tickets on all 16 preparations in which the target supplied a copy of its page without being struck. On the original vacant-C control the same incident payment stopped, 16 times out of 16.** C's response detects a deposit capable of returning a pulse. The source of that deposit remains ambiguous. These are eight distinct preparations on each of two physical collars. [First target and original custody records](../../../../source_cone_geometry/free_release/recoil_target/README.md)
+
+### Prepare the same original by two routes
+
+The flight from 1940 first deposits work at A = 32676889. A neighbouring donor independently deposits at B = 32670739. The selected target G has authored a page on its first receipt. In the original strike a grant at J = 32676876 pays G, and G immediately replies to J. On the copying control the same one grant enters directly at G. G pays J without an incoming payment from J. Set J to the next door it would have after striking G. All previous preparation books, including G's original, agree. The subsequent payments from J follow the same route to C = 32676879. With an A-first strike the probe also visits B before it pays C. Giving the control grant at G while keeping J's original door changed C's own notebook in every trial.
+
+After the matched routes C has the same entire pretest notebook, one receipt, the same original author and credit, and the same price of one grant for its next task. All holdings and ready doors in the mounted domain agree. There is a direct accounting reason. Immediately after the original J→G transfer, J has spent the newly supplied unit and its ready door has advanced once. The copying arm starts G with that additional unit and J with that advanced door. Every subsequent ordinary payment uses equal holdings and doors. G's incoming beam label and the history at J still differ between the arms.
+
+### Challenge the catch with an independent pulse
+
+Z = 32676874 has one resident and is ready to pay C. Give Z one grant. This makes one ordinary payment to C and permits a reciprocal payment only if C can spend. No grant enters C. In both filled cases C received the new pulse on its second credit, paid Z on its first issue, and Z read the original page. Z's whole local book and page readings through the return agree. A direct one-grant challenge at C, independently continued to clearance, also gives the same **entire suffix of paid words at every participating station** on the matched routes.
+
+For example, on the positive circulation with label 1 at A and an A-first encounter, C's earlier receipt is `7d` on both arms. Z's new issue `09` is C's receipt `0c`. C replies with `78` and Z receives `7b`. C's original vacancy accepts the identical `09` / `0c` pair and sends no reply. These dates are local receipt and issue counts.
+
+### Where an interaction distinguishes the earlier strike
+
+G's own record already distinguishes an arriving J payment from a locally supplied grant. One extra grant at G now tests the effect at a **fresh listener**. A pays D = 32676894; B pays F = 32670748. In the original strike, the listener receives the target code, reference 8, and beam label 4. It inherits G's original at G credit 1. In the copying preparation it receives just the target code and reference. Their union makes the listener author its **own** original on D credit 2 or F credit 1. The ordinary rule writes that local page before copying any missing pages from the payer. Both listener payments cost the same.
+
+The listener can use that difference to make a further paid decision. Permit one issue if its newly read page names itself as author. On all copying arms D paid 32676891 or F paid 32670725. On every struck arm the corresponding listener withheld payment. Forcing the permission open paid the same recipient on both arms. Closing it suppressed both. Page creation in the second encounter is native. The conversion of that reading into a payment is the stated observer protocol. [Native update rule](../../../../../service.c)
+
+More generally, equal holdings and ready doors give identical new payment directions, work prices and clock **increments** under common future grants and permissions. This also holds for a controller starting in the same condition and using only those new mechanical readings. Prior absolute clocks at J and G already differ. A controller using those prior books, or the differing beam or page records, can distinguish the histories, as this listener does. The second pulse establishes physically usable work at C. Inferring that the original material target recoiled there would require an independently identified response that follows it on the same transfer.
+
+Run `python3 -IBS read.py` for the primary and control word checks. Run `python3 -B acquire.py` with NumPy to reproduce both collars. [Plan](PLAN.md) · [Books](books.json.gz)

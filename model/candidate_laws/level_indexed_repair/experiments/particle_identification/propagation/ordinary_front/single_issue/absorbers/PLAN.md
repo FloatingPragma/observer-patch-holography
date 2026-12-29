@@ -1,0 +1,5 @@
+# Two fixed absorbers after one physical source issue
+
+Use 158→155 and the two independently specified shortest guides to 390 and 1640 on the ordinary bounded Level 202 chart. Place one resident at each working register except the two vacant targets and their two vacant witnesses (385, 1577). Their separate closing pilots are 192 and 1582. The nearer guide doors and both assays remain fixed during every launch.
+
+Try a single 158 grant or no grant, with source bit 1 present or erased. With no reserve at 155, start its door toward 148 or 138. At fixed first door 138 compare zero versus one additional unit preloaded at 155. Require all science transfers to be unrestricted, bilateral, and lossless to complete clearance. On fresh copies give both targets the same bid (zero, one or two), grant each one payment opportunity, then deliver one positive closing payment to each witness. The outcome is the witness's actual payer sequence. Predict exclusive absorption by the selected target with a single surplus and joint marked deposits with an extra relay surplus. A lone relay surplus should travel toward 1640 without the source bit.

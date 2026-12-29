@@ -78,6 +78,8 @@ READERS = (
     "joint/inertial_work/read.py",
     "joint/inertial_work/matched_speeds.py",
     "joint/motion_clocks/read.py",
+    "joint/motion_clocks/mass_ratio/check.py",
+    "joint/motion_clocks/mass_ratio/relay_price/read.py",
     "joint/motion_clocks/planck_tick.py",
     "joint/collective_field/read.py",
     "joint/compton_poles/check.py",
@@ -109,6 +111,7 @@ READERS = (
     "joint/prong_bearings/read.py",
     "joint/prong_bearings/clock_range/read.py",
     "joint/prong_bearings/recoil_ruler/read.py",
+    "joint/prong_bearings/target_at_c/read.py",
     "joint/prong_bearings/catchers/read.py",
     "joint/prong_bearings/catchers/detector_coordinate.py",
     "joint/prong_bearings/catchers/incidence/read.py",
@@ -217,6 +220,7 @@ READERS = (
     "families/pairs/work/read.py",
     "families/pairs/work/read_transfer.py",
     "families/pairs/work/collision/read.py",
+    "families/decay_endpoints/check.py",
     "families/capture_clock/check.py",
     "families/flags/aliases.py",
     "outlets/outlets.py",
@@ -230,8 +234,13 @@ READERS = (
     "duration/intervals.py",
     "propagation/read.py",
     "propagation/ordinary_front/read.py",
+    "propagation/ordinary_front/single_issue/read.py",
+    "propagation/ordinary_front/single_issue/absorbers/read.py",
+    "propagation/ordinary_front/single_issue/absorbers/levels.py",
     "propagation/ordinary_front/radar/read.py",
     "propagation/ordinary_front/radar/coordinates.py",
+    "propagation/ordinary_front/radar/motion.py",
+    "propagation/ordinary_front/radar/stationary_range.py",
     "propagation/ordinary_front/work/read.py",
     "propagation/ordinary_front/work/bulk.py",
     "propagation/ordinary_front/work/reach/read.py",
@@ -314,6 +323,7 @@ ACQUISITIONS = (
     "joint/prong_bearings/acquire.py",
     "joint/prong_bearings/clock_range/acquire.py",
     "joint/prong_bearings/recoil_ruler/transmit.py",
+    "joint/prong_bearings/target_at_c/acquire.py",
     "joint/prong_bearings/catchers/acquire.py",
     "joint/prong_bearings/catchers/incidence/acquire.py",
     "joint/prong_bearings/catchers/incidence/order.py",
@@ -340,6 +350,8 @@ ACQUISITIONS = (
     "joint/pair_line/return_scan/natural/information/capture.py",
     "photon/charged_target/converted_pair/witness_charge/acquire.py",
     "propagation/ordinary_front/acquire.py",
+    "propagation/ordinary_front/single_issue/capture.py",
+    "propagation/ordinary_front/single_issue/absorbers/capture.py",
     "propagation/ordinary_front/radar/acquire.py",
     "propagation/ordinary_front/work/acquire.py",
     "propagation/ordinary_front/work/reach/capture.py",
@@ -404,6 +416,7 @@ ACQUISITIONS = (
     "families/pairs/work/inventory.py",
     "families/pairs/work/transfer.py",
     "families/pairs/work/collision/acquire.py",
+    "families/pairs/work/collision/levels.py",
     "families/capture_clock/acquire.py",
     "families/cyclotron/native.py",
     "families/capture_clock/echo.py",
@@ -449,6 +462,7 @@ if __name__ == "__main__":
     if native:
         for script in ACQUISITIONS:
             replay(script)
+        replay("propagation/ordinary_front/single_issue/absorbers/levels.py", "--native")
         replay("families/capture_clock/acquire.py", "--isolated")
         replay("joint/rest_transfer/order_page/acquire.py", "--free")
         replay("joint/spectroscopy/native.py", "--quarter")

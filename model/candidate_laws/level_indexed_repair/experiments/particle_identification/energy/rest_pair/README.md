@@ -65,6 +65,10 @@ On the same joint preparation the [17 local tests](standard.py) include both pro
 
 The common unit thus prices both occupied catches at one saved grant. The measured inputs are exact integers. No fitted pair correction, interpolated threshold, timing conversion or assumed kinetic law enters the result. A distinct calorimetric channel, a meter pricing the history of specific collection outlets or an energy defined by recoil would need a measured link to this standard. The result establishes recoverable rest work for these preparations. Transferring that scale to the [moving target](../recoil/README.md) remains open.
 
+The [optical capture at X](optical_x/README.md) saves one grant on this same calibrated task after restoration. Interpreting whole-grant savings as exact rest energies for all three charged leptons [misses the muon mass by over 118.4 keV](SPECTRUM.md).
+
+[Mass resolution at the nucleon targets](resolution/README.md) gives the exact gap that this work standard can distinguish.
+
 ## Reproduce
 
 Run `python3 -IBS verify.py` here for the independent receipt reconstruction, the altered-record checks and the [replay values](replay.json). Run `python3 -IB verify.py --native` with the model dependencies to repeat all acquisitions at both intake priorities and both collar widths (three and five). Each archive stores the matching local books once per priority. The native run checks equality on the wider region. Check `RestWork.lean` with `lake env lean` from the repository's Lean environment.

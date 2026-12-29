@@ -1,5 +1,7 @@
 # An unforced information front reaches 234 observers at the earliest contact depth
 
+On the same opening with a single initial issue at 158, [seventeen receivers](single_issue/README.md) read the mark at distance twelve. Their fifty-one following payments also occur when the first source issue is withheld.
+
 On the separate 95-contact first arrival, the source receives [the target’s own arrival date](radar/README.md) on source receipt 245. [A local work test](work/README.md) shows who funds the task the target can perform on that arrival.
 
 In the standard stock-four Level 202 opening, **every working receiver one through twelve contacts from source 158 received its original bit as early as the repair law permits**. The front spread from all three original doors, to 155, 157 and 153. These are distinct chart contacts. Observers have yet to measure physical angles between them. A control erasing only that source bit preserved every local issue, receipt, payer, date and other source bit in the saved books. The source alphabet is supplied. Ordinary unrestricted payments carried it. [Observer books and source-off control](books.json.gz) · [Preparation](PLAN.md)

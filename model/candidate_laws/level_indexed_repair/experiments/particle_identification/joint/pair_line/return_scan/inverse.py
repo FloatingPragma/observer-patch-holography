@@ -94,6 +94,21 @@ def check():
             v = (projectile + y) / 2
             assert two_returns(x, z, v, returned(v, projectile, b)) == (mass_squared, k)
 
+    # Held forecast for the weighed X: same target at 511 and 255.5 keV input.
+    anchor = F(511)
+    high, low = anchor, anchor / 2
+    assert [returned(energy, F(0), anchor) for energy in (high, low)] == [
+        anchor / 3, anchor / 4
+    ]
+    squared, k = two_returns(high, anchor / 3, low, anchor / 4)
+    assert (squared, target_mass(squared, k)) == (0, anchor)
+    # A massive rival shares the first line. Its second return fixes a
+    # physical backward branch (k > projectile mass and outgoing energy > mass).
+    rival_mass = anchor / 4
+    rival_second = anchor * F(17, 58)
+    squared, k = two_returns(high, anchor / 3, low, rival_second)
+    assert squared == rival_mass**2 and k == anchor * F(13, 32) > rival_mass
+    assert rival_second > rival_mass
     assert two_returns(x, F(1, 2), F(1, 3), F(1, 4)) == (0, 1)
     assert two_returns(x, F(1, 2), F(1, 3), F(17, 58)) == (F(1, 16), F(7, 8))
     for projectile in (F(0), F(1, 3)):

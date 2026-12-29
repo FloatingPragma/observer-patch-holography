@@ -54,7 +54,16 @@ if __name__ == "__main__":
     )
     options = parser.parse_args()
     if not options.native_only:
-        for script in ("read.py", "endpoint.py", "reset.py", "standard.py"):
+        for script in (
+            "read.py",
+            "endpoint.py",
+            "reset.py",
+            "standard.py",
+            "spectrum.py",
+            "optical_x/read.py",
+            "optical_x/phase.py",
+            "optical_x/secondary/read.py",
+        ):
             run_path(str(HERE / script), run_name="__main__")
         controls()
     if options.native_only or options.native:
@@ -71,3 +80,12 @@ if __name__ == "__main__":
                 [sys.executable, "-IB", str(HERE / "acquire.py"), *setting.split()],
                 check=True,
             )
+        subprocess.run([sys.executable, "-IB", str(HERE / "optical_x/capture.py")], check=True)
+        subprocess.run(
+            [sys.executable, "-IB", str(HERE / "optical_x/phase.py"), "--native"],
+            check=True,
+        )
+        subprocess.run(
+            [sys.executable, "-IB", str(HERE / "optical_x/secondary/acquire.py")],
+            check=True,
+        )
