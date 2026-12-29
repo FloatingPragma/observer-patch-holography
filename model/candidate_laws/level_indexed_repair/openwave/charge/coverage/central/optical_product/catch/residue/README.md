@@ -51,6 +51,8 @@ $$w=d+6(x+b+n)+2(t+r+z)\pmod{15},\qquad \text{circular group}=-w\pmod3.$$
 
 As a separate check, recover the [85-site calibration](../../../../../../../experiments/particle_identification/charge/README.md) from its archived rosters. All exits from the seven workers have zero weight in that calibration. With the same door order and the opening subtracted, its offset sum equals the learned circular group at **all 960 positions**. The 960 comparisons use enumeration. The 56 calibration trials, 24 withheld batches and two timing controls use actual payment books.
 
+**Can a remote listener recover this reading?** [Observer 32670725](REMOTE.md) loses every common distinction when N opens on a five-worker path. On seven workers, changing which end receives the inquiry restores the three-valued reading.
+
 ## What survives changing the apparatus?
 
 Restrict to grants at X, D and B. The earlier apparatus, with B either held or working, has common integer $s=3x+d$. The three new listeners can independently recover $w=6x+d+6b$ modulo 15. Even with all dates retained, **exactly three answers are common to both procedures**.

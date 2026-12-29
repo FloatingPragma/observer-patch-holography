@@ -1,0 +1,96 @@
+{
+  "id": "remote-listener",
+  "title": "When does O lose the shared reading?",
+  "rows": [
+    "OW-01",
+    "OW-12"
+  ],
+  "preparation": "After the optical flight from 1940 reaches X, compare copies with five, six and seven workers. Receiver O listens for R. Each receipt from 32670726 closes one question.",
+  "scope": "O can lose and recover a three-valued distinction on the same optical opening. Its interpretation as electric charge is open.",
+  "frames": [
+    {
+      "label": "Five workers",
+      "substrate": "Let T, B, D, X and R pay. Hold N. Give T one grant per question.",
+      "observer": "O records one hit per 144 questions. The shift for D is eight slots. B shifts three slots and X shifts 21.",
+      "clock": "O measures shifts against a matched opening on its own closing receipts.",
+      "reading": "Counting the shift modulo three gives exactly the earlier circular reading. Three D and eight B give identical books at O.",
+      "values": [
+        {
+          "label": "One D",
+          "value": "2"
+        },
+        {
+          "label": "Two B",
+          "value": "0"
+        },
+        {
+          "label": "Shared answers",
+          "value": "3"
+        }
+      ],
+      "evidence": "REMOTE.md"
+    },
+    {
+      "label": "Let N pay",
+      "substrate": "Keep T asking. Open the sixth worker N. Compare three X plus three B with eight D.",
+      "observer": "O sees identical setup and all the same answers. The earlier detector distinguishes nine from eight.",
+      "clock": "The new pattern has three hits in 368 questions. The previous tie between three D and eight B persists.",
+      "reading": "The first tie makes every shared answer repeat after three. The second forces adjacent values to agree. No difference survives without extra information.",
+      "values": [
+        {
+          "label": "First score",
+          "value": "9"
+        },
+        {
+          "label": "Second score",
+          "value": "8"
+        },
+        {
+          "label": "Shared answers",
+          "value": "1"
+        }
+      ],
+      "evidence": "REMOTE.md"
+    },
+    {
+      "label": "Even if O knows the budget",
+      "substrate": "Give O the total funding too. Compare fifteen X plus thirty-one B with forty-six D.",
+      "observer": "The earlier scores differ by one. O’s entire record agrees, including the first 21 questions.",
+      "clock": "Compare every local receipt and two full repeats.",
+      "reading": "Forty-six grants per arm is the smallest equal cost that can hide distinct batches on this mounting. Telling O the cost recovers the earlier scores below 45.",
+      "values": [
+        {
+          "label": "Grants per arm",
+          "value": "46"
+        },
+        {
+          "label": "Earlier scores",
+          "value": "45, 46"
+        }
+      ],
+      "evidence": "REMOTE.md"
+    },
+    {
+      "label": "Ask from the other end",
+      "substrate": "Open Z as the seventh worker. Keep these seven fixed. Compare asking T with asking R.",
+      "observer": "With T, O cannot tell X plus two D from two X plus B. With R, O recovers all 15 positions of the three other listeners.",
+      "clock": "Compare D plus five B with two D plus two B. O hears the same first 118 answers. Question 119 gives a hit on the first and a gap on the second.",
+      "reading": "O and the earlier detector now agree on exactly three answers again. The probe route matters.",
+      "values": [
+        {
+          "label": "First difference",
+          "value": "119"
+        },
+        {
+          "label": "Positions",
+          "value": "15"
+        },
+        {
+          "label": "Shared answers",
+          "value": "3"
+        }
+      ],
+      "evidence": "REMOTE.md"
+    }
+  ]
+}
