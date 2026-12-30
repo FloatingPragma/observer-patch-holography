@@ -28,3 +28,5 @@ Three observers can identify all 20 encounters feeding these catchers with the i
 This closes the selection of a shared production event by two remote buyers on this preparation. It bears on OW-08 and the electric-identification premise of OW-01. The routes, label apparatus, inward drive and capture work standard are supplied. Opposite signed work at the original catchers and spendable deposits at the two remote buyers establish a comparison to test with an independent electric or radiation probe. Physical conjugacy and annihilation to photons remain open.
 
 Run `python3 -IBS read.py`. With the reference law’s NumPy environment run `python -IB acquire.py` with no arguments, then separately with `--held`, `--all` and `--bids`. Each acquisition compares widths 8 and 10. [Prospective tests and controls](PLAN.md)
+
+[Independent work probes on the same 20 source histories and the common detector control](JOIN.md)
