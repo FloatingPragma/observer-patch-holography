@@ -1,4 +1,4 @@
-"""Keep the long pilot and change only the admission of the second release."""
+"""Keep each pilot and change only the admission of the second release."""
 
 from copy import deepcopy
 from dataclasses import replace
@@ -21,12 +21,12 @@ F = WORK["F"]
 words = WORK["words"]
 basket = WORK["basket"]
 TRIGGERS = ("early", "together", "late")
-OUT = HERE / "books.json.gz"
+ARCHIVES = {"long": "books.json.gz", "outer": "pilot.json.gz"}
 
 
 def scene(key):
-    lane, length, _, _, order = key.split("/")
-    return F["shoot"](int(lane), int(length), "hit", "long", int(order), survey_cuts=True)
+    lane, length, _, clock, order = key.split("/")
+    return F["shoot"](int(lane), int(length), "hit", clock, int(order), survey_cuts=True)
 
 
 def charts(bank, pos, pages):
@@ -84,10 +84,10 @@ def audit(left, right):
         assert np.array_equal(getattr(left, field), getattr(right, field)), field
 
 
-def acquire():
+def acquire(clock):
     old = json.loads(gzip.decompress((ROUND / "books.json.gz").read_bytes()))
     for lane, length, priority in product(range(2), (2, 3), range(2)):
-        key = f"{lane}/{length}/hit/long/{priority}"
+        key = f"{lane}/{length}/hit/{clock}/{priority}"
         rows = {}
         for trigger in TRIGGERS:
             row, bank = run(key, old[key], trigger, False)
@@ -105,9 +105,11 @@ def acquire():
 if __name__ == "__main__":
     if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
         raise SystemExit("Use assertions. Omit --record to verify.")
-    raw = json.dumps(dict(acquire()), sort_keys=True, separators=(",", ":")).encode()
-    if sys.argv[1:]:
-        with OUT.open("xb") as f:
-            f.write(gzip.compress(raw, mtime=0))
-    assert gzip.decompress(OUT.read_bytes()) == raw
-    print(sha256(raw).hexdigest(), len(raw), OUT.stat().st_size)
+    for clock, name in ARCHIVES.items():
+        raw = json.dumps(dict(acquire(clock)), sort_keys=True, separators=(",", ":")).encode()
+        dst = HERE / name
+        if sys.argv[1:] and not dst.exists():
+            with dst.open("xb") as f:
+                f.write(gzip.compress(raw, mtime=0))
+        assert gzip.decompress(dst.read_bytes()) == raw
+        print(clock, sha256(raw).hexdigest(), len(raw), dst.stat().st_size)
