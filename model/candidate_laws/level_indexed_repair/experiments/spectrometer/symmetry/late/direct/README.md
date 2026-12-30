@@ -96,8 +96,21 @@ third station active, Bea's tickets 420, 430 and 629 to Ada
 start such exchanges. Her starting credits are 1195, 1219 and
 1765. Ada receives at 1253, 1280 and 1877 respectively. The
 pairs of elapsed credits (Bea, Ada) are (1, 1), (3, 1) and (2, 1).
-A fixed travel delay in this direction and a positive constant
-period for each reader's credits would require the same ratio.
+With uniform credit periods, treating Bea's reported credit as the
+exact time of each issue would require a common ratio under a fixed
+travel delay.
+
+The same contacts also test a weaker assumption. Let the credit events
+of each observer be uniformly spaced throughout this run, with period
+ratio $R=P_{\rm Ada}/P_{\rm Bea}$. Let Bea issue at any phase between
+her reported credit and her next credit, allowing ties at either end.
+Ada's receipt itself is a credit event. A common Bea-to-Ada travel delay
+cancels between two contacts. If their reported counts advance by $b$
+at Bea and $a$ at Ada, then $b-1\le aR\le b+1$. The starts of tickets
+420 and 430 give $23/27\le R\le25/27$. Ticket 430 and its return give
+$2\le R\le4$. The bands are disjoint even with independent issue phases.
+This tests the fixed-delay and uniform-credit-period assumptions together
+on this run. [Exact comparison](../../../../../test_direct_clocks.py)
 
 If each uninterrupted group of receipts, an intake, costs time
 \(f_X(k)\) depending only on the reader X and group size \(k\),

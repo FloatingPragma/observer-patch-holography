@@ -1,6 +1,7 @@
 """Audit one-ended forecasts and the reconstruction of a withheld contact book."""
 
 from collections import Counter
+from fractions import Fraction
 import gzip
 from hashlib import sha256
 import json
@@ -37,6 +38,37 @@ def test_prepared_returns_at_both_ends(reader):
     fields[0][1][-1] += 1
     with pytest.raises(AssertionError):
         direct["scores"](trial, books, fields, truth, digest)
+
+
+def test_direct_period_bounds_allow_independent_issue_phases(reader):
+    direct = reader["cold"]["reader"]
+    raw = gzip.decompress(direct["capture"]["ARCHIVE"].read_bytes())
+    row, = (r for r in json.loads(raw) if r[0] == [1, False, True])
+    _, books, fields, _, _ = row
+    a = direct["prepare"](1)
+    ada, bea = 0, a.bea
+    tape = dict(zip(direct["capture"]["sites"](a), map(bytes.fromhex, books), strict=True))
+    entries = direct["read"](ada, bea, list(a.near[ada]).index(bea),
+                             3 + list(a.priority[ada]).index(bea),
+                             list(a.near[bea]).index(ada), tape[ada], fields[0])
+    contacts = {item.contact.ordinal: item for item in entries if item.contact.sender == bea}
+    first, other, returned = (contacts[i] for i in (420, 430, 431))
+    assert first.predict_return and other.predict_return
+    assert returned.index == other.index + 2
+    assert [(e.contact.date, e.local_credit) for e in (first, other, returned)] == [
+        (1195, 1253), (1219, 1280), (1222, 1281)]
+
+    def ratios(start, end):
+        # The receiver's arrivals are exact credit events. Each sender issue
+        # can lie anywhere between its reported credit and its next credit.
+        b = end.contact.date - start.contact.date
+        a = end.local_credit - start.local_credit
+        return Fraction(b-1, a), Fraction(b+1, a)
+
+    starts = ratios(first, other)
+    echo = ratios(other, returned)
+    assert starts == (Fraction(23, 27), Fraction(25, 27))
+    assert echo == (2, 4) and starts[1] < echo[0]
 
 
 def test_cold_transfer_is_restricted(reader):
