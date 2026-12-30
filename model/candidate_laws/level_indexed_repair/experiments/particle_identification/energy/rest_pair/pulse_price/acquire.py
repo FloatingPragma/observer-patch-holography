@@ -1,6 +1,7 @@
 """Settle new clock purchases and separate bids from the original paid opening."""
 
 from dataclasses import replace
+from itertools import permutations
 import gzip
 import json
 from pathlib import Path
@@ -25,10 +26,10 @@ def brackets(rest, buy, ids, probes, diagnostic):
     return entries
 
 
-def panel(width, rev, reverse, family, mark=None):
+def panel(width, rev, reverse, family, mark=None, priority=None):
     roster = {}
     cuts = family != "books"
-    transfer = family in ("transfer", "inlet")
+    transfer = family in ("transfer", "inlet", "priority")
 
     def record(bank, ids, u):
         if str(u) in roster:
@@ -63,6 +64,10 @@ def panel(width, rev, reverse, family, mark=None):
             assert hand[ids[SIDE]] == 0
             hand[ids[SIDE]] = door
             base = P.Settlement(replace(base.a, hand=hand)).advance()
+        if priority is not None:
+            incoming = base.a.priority.copy()
+            incoming[ids[M]] = [ids[u] for u in priority]
+            base = P.Settlement(replace(base.a, priority=incoming)).advance()
         if mark is not None:
             mask = base.a.mask.copy()
             sources = list(base.a.sources)
@@ -99,6 +104,8 @@ def panel(width, rev, reverse, family, mark=None):
                     paid, bid = buy(loaded, ids, [M]*n)
                     tests.append([bid, buy(paid, ids, [K])[1]])
                 doses = (14, 17) if transfer else (13, 16, 19)
+                if priority is not None:
+                    doses = (12, 16)
                 clocks = {str(n): buy(rest, ids, probes + [K]*n)[1] for n in doses}
                 row[setting] = data = {"probe": probe, "tests": tests, "clocks": clocks}
                 if cuts:
@@ -120,6 +127,9 @@ def main(record, name):
         if name == "inlet":
             return {str(mark): panel(width, rev, reverse, name, mark)
                     for mark in (None, BASE["PROBES"][1], SIDE)}
+        if name == "priority":
+            return {"/".join(map(str, order)): panel(width, rev, reverse, name, priority=order)
+                    for order in permutations(P.chart(M))}
         return panel(width, rev, reverse, name)
 
     data = {}
@@ -143,7 +153,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true")
     choices = parser.add_mutually_exclusive_group()
-    for family in ("cuts", "transfer", "inlet"):
+    for family in ("cuts", "transfer", "inlet", "priority"):
         choices.add_argument("--"+family, action="store_const", const=family, dest="family")
     args = parser.parse_args()
     main(args.record, args.family or "books")
