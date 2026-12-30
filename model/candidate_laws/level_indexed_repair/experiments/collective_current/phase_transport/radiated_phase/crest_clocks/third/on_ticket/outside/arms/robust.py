@@ -18,14 +18,16 @@ def load():
     return {int(h): row for h, row in chart.items()}, trials
 
 
-def enclose(chart, start, pins):
+def enclose(chart, start, pins, stock=None):
     """Enclose the first four payments at both readers without choosing free doors."""
     fixed = {8: start, **pins}
-    sources = (3, 5, 23)
+    population = {3: 13, 5: 13, 23: 13}
+    if stock is not None:
+        population.update(stock)
     active = {}
     for h in chart:
         hands = [chart[h].index(fixed[h])] if h in fixed else range(3)
-        active[h] = {(13 if h in sources else 1, k, {3: 1, 8: 16}.get(h, 0)) for k in hands}
+        active[h] = {(population.get(h, 1), k, {3: 1, 8: 16}.get(h, 0)) for k in hands}
     arrivals = {0: [], 10: []}
     for half in range(8):
         incoming = {}
@@ -35,7 +37,7 @@ def enclose(chart, start, pins):
             new = set()
             triples = set()
             for n, k, mark in active[h]:
-                issues = min(3, n - 1)
+                issues = min(3, max(0, n - 1))
                 triples.add(tuple(mark if (j - k) % 3 < issues else None for j in range(3)))
                 new.add((n - issues, (k + issues) % 3, mark))
             active[h] = new
