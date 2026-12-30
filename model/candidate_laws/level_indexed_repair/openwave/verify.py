@@ -28,6 +28,8 @@ def run():
         "../experiments/collective_current/phase_transport/radiated_phase/chronology/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/ordinary/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/ordinary/independent_region/read.py",
+        "../experiments/collective_current/phase_transport/radiated_phase/ordinary/independent_region/totals.py",
+        "../experiments/collective_current/phase_transport/radiated_phase/ordinary/independent_region/tick_work/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/ordinary/independent_region/collars/read.py",
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/common_turn/read.py",
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/departure_residue/read.py",
