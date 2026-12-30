@@ -1,0 +1,48 @@
+{
+  "id": "two-receiver-optical-answers",
+  "title": "What can two neighbours read from one optical catch?",
+  "rows": ["OW-29"],
+  "preparation": "On the Level 202 guide, a marked payment from observer 1940 reaches X. After capture, two neighbours receive records from X. Each can then ask its own question about the marks.",
+  "scope": "Paid measurements of a retained optical record on two matched collars. Identifying an electromagnetic mode or a photon’s helicity requires further measurements.",
+  "frames": [
+    {
+      "label": "Ask two neighbours after capture",
+      "substrate": "Give X three interrogation grants. It pays L, then the former inlet, then R. L is 32676876 and R is 32676866. Each receives X’s marks before the questions are chosen.",
+      "observer": "Each neighbour first hears from X. Two nearby donors send their chosen marks to a relay whose payment makes the second receipt. The neighbour’s next payee confirms its answer. Two marks mean positive, four mean negative, and every other count is kept as unresolved.",
+      "clock": "L and R each answer after their own second receipt. Neither needs the other’s clock.",
+      "reading": "Parking the captured deposit before giving the same three grants leaves X able to reach L and the former inlet. R then receives nothing from X.",
+      "values": [
+        {"label": "Grants at X", "value": "3"},
+        {"label": "Payments after capture", "value": "3"},
+        {"label": "Payments after parking", "value": "2"}
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Compare two different axes",
+      "substrate": "Use the six earlier polarization preparations. Each question has two complementary settings. Choose these separately for L and R, and count every unresolved answer.",
+      "observer": "Each neighbour resolves half the trials. On its preparation axis every resolved sign is correct. On a different axis the signs split equally. When the neighbours ask about different axes, both resolve the same trial 4 times in 16 for every tested combination.",
+      "clock": "Pair the two answers by their common preparation and their paid questions.",
+      "reading": "Routing one qubit at random to L or R matches each neighbour’s individual calibration but gives zero joint detections. A source sharing three random signs with both receivers can reproduce every pooled table using a one-bit message.",
+      "values": [
+        {"label": "Each resolves", "value": "1/2"},
+        {"label": "Both resolve", "value": "4 / 16"},
+        {"label": "Random routing control", "value": "0 / 16"}
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Keep the two questions fixed",
+      "substrate": "Keep the original source labels. L always asks AB and R asks AC. The source labels list which of the four marked branches A, B, C and D were enrolled before launch.",
+      "observer": "In L,R order, sources A, B, C and D give (+,+), (+,0), (0,+) and (0,0). BCD, ACD and ABD give (−,−), (−,0) and (0,−). Here 0 means unresolved. An eighth source, ABC, ties D.",
+      "clock": "The two receivers’ answers identify each of the seven selected preparations in one run. The settings stay fixed across all seven.",
+      "reading": "For seven equally likely inputs, sending a single qubit to an independent apparatus can identify at most 2/7 on average. With prior shared entanglement the ceiling is 4/7. The paid apparatus carries enough information for seven distinct answers.",
+      "values": [
+        {"label": "Correct identifications", "value": "7 / 7"},
+        {"label": "Single-qubit ceiling", "value": "2 / 7"},
+        {"label": "Entanglement-assisted ceiling", "value": "4 / 7"}
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

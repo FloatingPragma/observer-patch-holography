@@ -12,7 +12,7 @@ SOLO = P["STATIC"] / "mass_support/one_grant"
 ONE = run_path(str(SOLO / "read.py"))
 ROOTS = ONE["roots"]()
 INDEX = {h: i for i, h in enumerate(ROOTS)}
-I = tuple(range(len(ROOTS)))
+IDENTITY = tuple(range(len(ROOTS)))
 DONORS = list(combinations(range(6), 2))
 WORD = (0, 1, 3, 4)
 
@@ -34,10 +34,10 @@ def then(g, t):
 
 
 def group(gens):
-    assert all(set(t) == set(I) for t in gens)
+    assert all(set(t) == set(IDENTITY) for t in gens)
     assert all(then(a, b) == then(b, a) for a, b in combinations(gens, 2))
-    queue = deque([I])
-    words = {I: ()}
+    queue = deque([IDENTITY])
+    words = {IDENTITY: ()}
     while queue:
         g = queue.popleft()
         for s, t in enumerate(gens):
@@ -50,25 +50,25 @@ def group(gens):
     for g in words:
         # The action is transitive and abelian. Every starting point has
         # the period of index zero; still check the full permutation power.
-        h = I
+        h = IDENTITY
         for k in range(1, 41):
             h = then(h, g)
-            if h == I:
+            if h == IDENTITY:
                 break
-        assert h == I
+        assert h == IDENTITY
         periods[k] += 1
     assert periods == {1: 1, 2: 3, 4: 12, 5: 4, 8: 48, 10: 12, 20: 48, 40: 192}
     def cyclic(g):
-        subgroup = {I}
+        subgroup = {IDENTITY}
         h = g
         while h not in subgroup:
             subgroup.add(h)
             h = then(h, g)
-        assert h == I
+        assert h == IDENTITY
         return subgroup
 
     forty, eight = cyclic(gens[0]), cyclic(then(gens[0], gens[1]))
-    assert len(forty) == 40 and len(eight) == 8 and forty & eight == {I}
+    assert len(forty) == 40 and len(eight) == 8 and forty & eight == {IDENTITY}
     assert {then(a, b) for a in forty for b in eight} == set(words)
     return words
 
@@ -149,7 +149,7 @@ def main():
     weights = [{1: 1, 2: 0, 3: 9}[min(b-a, 6+a-b)] for a,b in DONORS]
     scores = {}
     for g, word in words.items():
-        scores[word] = sum(w for i in I for w,x,y in zip(weights, labels[g[i]], target[i], strict=True)
+        scores[word] = sum(w for i in IDENTITY for w,x,y in zip(weights, labels[g[i]], target[i], strict=True)
                            if x == y)
     best = max(scores.values())
     assert F(best, 320 * sum(weights)) == F(547, 1760)
