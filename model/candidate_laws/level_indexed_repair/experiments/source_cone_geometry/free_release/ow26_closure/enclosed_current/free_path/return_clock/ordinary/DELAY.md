@@ -1,0 +1,11 @@
+# Predict the late return without knowing the stop setting
+
+## 2a and 2b · Independent delayed treatments
+
+In the [first control](PASSAGE.md) at buyer 77, letting the motor complete all 48 turns changed observer 2's return count from 39 to 53. Our registered reader at 35 still gave 34. It counted only payments from 52 without the launch label. The actual book contained fifteen consecutive labelled receipts from 52, compared with one on the stopping copy. On this evidence we designed a new test before varying the dose.
+
+Keep the reference law, opening, apparatus, labels, 317 cases and two service enumerations. Release at direct mark seven. Assign one intervention per case by the ordinal in the registered [passage list](paired_plan.py), starting at zero. Cycle through 1, 3, 7, 17 and 29. At the first receipt at 52 let exactly that many more paid turns finish. Continue collecting these outputs. The ordinary payment is released by ending the purchases. The limit of 48 still holds when no receipt reaches 52. This is a local intervention, with no feedback from the launcher. Independently repeat all five settings at buyer 77.
+
+Read only the new local words after mounting the clocks. For the marked returns through 16 → 33 → 54, let 33 and 79 each count receipts from 52 carrying the launch label and subtract one. At 35 count the labelled receipts from 52 and subtract one only if a labelled receipt from 56 is present. For the other returns expect zero at all three detectors. Do not give the readers the treatment, path or buyer. The forecasts use the ordinary books in which 33 and 79 each hear one marked payment from 52 on those passages, while 35 gets one precisely when 56 pays it. Predict that all three estimates agree with the **extra** direct marks counted at 2 against the matched stopping copy.
+
+Test the control with the same reader. Keep the two original counts at 33 and 35 alongside the new ones. Remove the reported paid turns and compare both sides of the entire ordinary route and the pages at 2. A change in the release time of a payment is an instrument effect. Extra turns do not establish which individual grant pays an exit after mixing or how the delay converts to proper time. The final law remains open.

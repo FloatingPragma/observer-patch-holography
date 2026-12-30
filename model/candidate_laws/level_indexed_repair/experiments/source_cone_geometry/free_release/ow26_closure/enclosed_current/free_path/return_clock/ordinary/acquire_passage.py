@@ -1,0 +1,109 @@
+"""Two local clocks, one stopped by its own first receipt."""
+
+from pathlib import Path
+from runpy import run_path
+import sys
+
+import numpy as np
+
+HERE = Path(__file__).resolve().parent
+PAIR = run_path(str(HERE / "acquire_pair.py"))
+LAB = PAIR["LAB"]
+PLAN = PAIR["PLAN"]
+A = LAB["A"]
+
+
+def release(start, after, reverse, keep=False):
+    """Only 2 sees 'after'. Only the local book at 52 can stop its refills."""
+    assert all(start.stock[h] == 1 for h in (1, 2, 52))
+    bank = A["reserve"](start, {1: 270, 2: 2, 52: 144})
+    A["advance_reserved"](bank, {1: 270, 52: 3}, limit=0)
+    turns = refund = 0
+    launch = False
+    snapshot = None
+    while not bank.settled:
+        cuts = {h: len(bank.words(h)) for h in (1, 2, 52)}
+        bank.advance(limit=1, reverse=reverse)
+        for h in (1, 52):
+            if h == 52 and (turns == 48 or (not keep and bank.credit[h] > start.credit[h])):
+                continue
+            paid = [int(x) % 8 for x in bank.words(h)[cuts[h]:] if int(x) % 8 < 3]
+            if not paid:
+                continue
+            assert sorted(paid) == [0, 1, 2]
+            for door in paid:
+                v = int(bank.a.near[h, door])
+                assert v != bank.a.sink and bank.stock[v] > 0
+                bank.stock[v] -= 1
+                bank.stock[bank.a.sink] += 1
+            if h == 52:
+                turns += 1
+        # A refill was advanced on the preceding issue. Cancel exactly
+        # that unused turn on the first new receipt, before the next issue.
+        if not keep and turns < 48 and not refund and bank.credit[52] > start.credit[52]:
+            assert 144 - bank.remaining[52] == 3*turns + 3
+            assert bank.stock[52] >= 5
+            refund = 3
+            bank.stock[52] -= refund
+            bank.stock[bank.a.sink] += refund
+        for op in bank.words(2)[cuts[2]:]:
+            if int(op) % 8 == 4:
+                assert launch and snapshot is None
+                snapshot = PAIR["local"](bank)
+        if after and not launch and bank.credit[2] - start.credit[2] == after:
+            A["advance_reserved"](bank, {2: 1}, limit=0)
+            launch = True
+        if turns < 48 and (keep or bank.credit[52] == start.credit[52]):
+            # Only renew after a complete new local turn. Unused escrow stays out.
+            if any(int(x) % 8 < 3 for x in bank.words(52)[cuts[52]:]):
+                A["advance_reserved"](bank, {52: 3}, limit=0)
+    assert launch == bool(after) and (snapshot is not None) == launch
+    assert 144 - bank.remaining[52] == 3*turns + refund
+    expected = start.stock.copy()
+    expected[bank.a.sink] += 270 + 3*turns + refund
+    if launch:
+        expected[43] += 1
+    assert np.array_equal(bank.stock, expected)
+    return {"words": PAIR["additions"](start, bank), "answer": snapshot,
+            "turns": turns, "refund": refund}
+
+
+def capture(source, order, reverse):
+    start = A["reserve"](source, {order[0]: 1})
+    for i, h in enumerate(PLAN["LABELS"]):
+        start.mask[h] = 1 << i
+    A["advance_reserved"](start, {order[0]: 1}, reverse=reverse)
+    prep = [PAIR["additions"](source, start)]
+    for h in order[1:]:
+        start, entries = LAB["shot"](start, h, 1, reverse=reverse)
+        prep.append(entries)
+    result = {"prep": prep}
+    for after in (0, 7, 13):
+        result[str(after)] = release(start, after, reverse)
+    if order == (77,):
+        result["continue"] = release(start, 7, reverse, keep=True)
+    return result
+
+
+def main(record):
+    base = LAB["opening"](PLAN["PRE"]["KEY"])
+    books, trials = PLAN["passages"]()
+    starts = []
+    for reverse in (False, True):
+        start, entries = LAB["shot"](base, 3, 96, reverse=reverse)
+        assert books == entries
+        starts.append(start)
+    raw = {}
+    for i, order in enumerate(trials, 1):
+        row = capture(starts[0], order, False)
+        assert row == capture(starts[1], order, True)
+        raw["/".join(map(str, order))] = row
+        if i % 50 == 0:
+            print(i, "matched preparations", flush=True)
+    LAB["save"](HERE / "passage.json.gz", raw, record)
+
+
+if __name__ == "__main__":
+    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
+        raise SystemExit("Enable assertions and run without arguments.")
+    main(bool(sys.argv[1:]))
