@@ -20,3 +20,5 @@ The first transfer from launcher 7 and the sixteenth from launcher 52 identify t
 These records establish a change of direction on an independently priced reference. Crediting gravitational light bending requires an independent identification of the signal as light and a physical angular calibration predicting a held bearing around the same measured mass.
 
 Run `python3 -IBS forecast.py`, `python3 -IBS read.py` and `python3 -IBS charts.py`. The model environment can reacquire both service orders with `python -IB acquire.py`.
+
+The three bid sizes give a sharp finite limit on their common calibration. [Ruler agreement on both branches](RULER.md)
