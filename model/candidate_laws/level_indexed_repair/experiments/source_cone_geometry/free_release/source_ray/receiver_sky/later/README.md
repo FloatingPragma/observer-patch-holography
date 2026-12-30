@@ -1,0 +1,32 @@
+# A different arrival door and a longer echo on the same pulse
+
+Two passive receivers recorded a change of direction after the donor formed C. Each observer identified the same emitter and recorded its pulse through a different physical door on its first science credit. The receiving observer then sent the same unit directly back. A separately driven clock at the emitter recorded a longer round trip on the donor-formed preparation. Both predictions transferred to new guide radii and to the two Level 202 collar widths, 14 and 18. [Held protocols](PLAN.md) · [Earlier two-beacon control](../matched_sky/README.md)
+
+| Held emitter → receiver | Formed C: last payer before reception | Vacant C and direct C: last payer | Outward + return contacts, formed vs control | Emitter motor marks before arrival of reply, formed vs control |
+|---|---|---|---|---|
+| …788043 → …788132, radius 5 | …788043 | …788157 | 11 + 1 vs 5 + 1 | 9 vs 6 |
+| …788132 → …788157, radius 8 | …788132 | …788146 | 23 + 1 vs 5 + 1 | 15 vs 6 |
+
+The short names are the last six digits of the registered Level 202 triangle-and-lane addresses. Both emitters and receivers started with empty payment journals on every arm. One grant at the emitter launched the only freely spendable science unit. Every science transfer has a matching issue and receipt, signed with its own local door, contact ordinal and payload. The first two held bearing tests repeated with another tag and with no tag. Withholding the grant removed the science flight. B and C stayed silent. The independently paid opening and closing bids at B cost two in all three arms. At C the price was one on formed and direct, and two on vacant. [Cut books](gates.json.gz) · [Clock and return books](echo.json.gz)
+
+### What changed the direction?
+
+The earlier 35 transparent launches had 162 common first arrivals and 23 common later arrivals at unchanged receiving sites other than the emitter. Every one used the same door across preparations before B or C participated. Adding identical resting grants in disks of four and seven contacts around the two previously measured forks also gave no directional change at a common receiver. Two controls stopped at …788146. That home and …364114 each retained stock after C formation.
+
+The new guide fills each non-B/C vacancy within the disk on a quiet copy. Vacant and direct need two additional resting grants, at those two named homes. No payment occurs during loading, and no native next door turns. Now all non-source stations in the disk hold exactly one unit. The earlier formation traffic left different next doors. This gives the new common receiver an actual direction change while the present source stock alone gives the same direction as vacancy. Both flights agree through …788058 and take different next exits on formed C and the controls. The different arrival directions follow from that local routing history. An identification of this one-unit signal with light and a calibrated gravitational bending angle remain open. [Common grants](books.json.gz) · [Matched current occupancy](equal.json.gz)
+
+### What the clocks measured
+
+On each held arm the receiver set a reply mark at its first science credit. Its very next journal entry was its ordinary issue straight back to the emitter. The receiver needed no new funding. In the bare setup, the emitter's actual return from the receiver was its third science credit on formed C and its first on vacant and direct. The initial issue is on the emitter's own journal. These are genuine local counts and depend on how many times the route revisits the emitter.
+
+For a clock funded independently of the pulse, the emitter records one incoming mark per complete motor turn. The motors are …788041 and …788128, two contacts from their respective emitters and outside all tested science routes. The intervening neighbour receives a motor payment and buys a complete three-door turn. The three products are retired before the recipients can spend them. This leaves the relay's ordinary holdings and next door exactly as they were. Continuously powering the relay itself changes the transit. When the intermediate neighbour itself ran as a continuously funded motor, the formed-C unit waited there until its thirtieth and final motor turn. The transduced clock retained the complete original flight through its reply in every arm. Withheld releases still produced the clock marks and no science payments.
+
+Each emitter issued its pulse between its third and fourth marks. On the first flight the reply lay between marks 9 and 10 on formed C and between 6 and 7 on both controls. With one period as unit, the round trip therefore lies strictly between **5 and 7 periods** versus **2 and 4**. The second flight gives **11 to 13 periods** versus **2 to 4**. The intervals account for uncertainty within each turn. They require repeatable period graduation within the compared copies of the same emitter. No observer-independent clock or synchronization between the two emitters enters the comparison.
+
+**A constant transit still fits.** On each relayed trial assign the emitter's actual motor receipts integer dates in its own chart, and put the first science issue at 13/4. Allow 7/16 period to each science transfer and 1/16 at every intermediate forwarding station. This gives all three recorded echo intervals through the different route lengths. The independent reader extends those event dates to every signed science and clock entry while preserving strict local and bilateral order. This one example accounts for the measured direction and total transit without any extra propagation delay on comparable paths. A physical Shapiro residual, angular calibration and comparison to a gravitational clock-rate law require an independent optical geometry and timing prediction. [Exact time and receipt check](clock_read.py)
+
+The same emitter can reset its stopwatch on every unacknowledged reissue. The formed flight then has a shorter final excursion in both held experiments. Only the earlier loops lengthen the time counted from the first launch. [Last-departure readings](last_departure/README.md)
+
+### Reproduce
+
+Run `python -IBS read.py` and `python -IBS clock_read.py` for the independent checks. In the NumPy simulator environment run `python -IB acquire.py`, `python -IB acquire.py --equal`, `python -IB gates.py` and `python -IB echo.py` to replay each native archive. The two collar widths give identical complete trial books.

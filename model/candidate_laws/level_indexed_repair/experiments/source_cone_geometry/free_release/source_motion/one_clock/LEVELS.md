@@ -1,0 +1,5 @@
+# Which observations survive on smaller complete screens?
+
+Use the physical three-door neighbour rule to map the 18-contact laboratory from its named register 0, preserving the door numbers. Compare Levels 3 to 8 and Level 202. Enrol the same compact settled preparation on each screen that admits this map. Leave other working registers empty. The different preparations of C, X’s motor, retired deposits and exact buyers retain the same definitions.
+
+At Level 7 the actual science traffic and source bids avoid the sites that become collectors. At survey doses 48/96 one visited site becomes a collector and at 192 a second does. The full-support check identifies this before calculating the Level 7 ranges. Predict the same ordered science books on this preparation and independently compute how the complete working-door totals affect the held geometric and acceleration readings at 192. Cross-check the counting method against every gross outgoing column at Level 202 and repeat the Level 7 totals with a different legal service ordering. Report any rates or ranges that cannot be transported, and distinguish the quiet prepared opening from a natural history.
