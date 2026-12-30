@@ -73,3 +73,5 @@ Before entry, compare three P grants against one at 33363974 and one at Y. Both 
 The result identifies an input on a restricted menu. A granted replacement still reproduces the signal. No measurement here couples the moving surplus to an electric field, establishes its species or times it in proper units.
 
 Run `python3 -IBS vacancies.py` to check the eight additional exposures. Use the law’s NumPy environment with `python -IB vacancies.py --acquire` to repeat the native acquisition.
+
+A [third local listener](third_listener/README.md) separates three P deposits from one each at B and Y. An [eleven-admission comparison](electric_comparison/README.md) isolates the two outlet readings that would distinguish a whole charge from a half under an independent electric calibration. [Four-frame replay](replay.json)

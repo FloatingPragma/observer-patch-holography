@@ -1,0 +1,66 @@
+{
+  "id": "eleven-admission-charge-test",
+  "rows": [
+    "OW-01",
+    "OW-12"
+  ],
+  "title": "Which outlet measurements would distinguish a whole charge from a half?",
+  "preparation": "On matched Level 202 runs, stop the 1940 flight at P. Two observers keep continuous paid books while the ten-worker detector takes eleven inputs in either preparation.",
+  "scope": "Measured work on two mountings and a conditional electric prediction for the same stopped transfer. The prediction requires independent electric standards.",
+  "frames": [
+    {
+      "label": "Count eleven admissions in two ways",
+      "substrate": "Redeem the arrival at P, add seven more P inputs and three at the far mate. In the other run park the arrival, then admit three at Y and eight at the other far site.",
+      "observer": "Observer 33360898 records the same complete book. Observer 33363999 receives one extra payment during the second intake.",
+      "clock": "Each receiver keeps its own 386 opening questions, intake closing mark and 384 follow-up questions.",
+      "reading": "At both receivers every follow-up word agrees across preparations. The extra intake receipt contributes 495 on the second receiver’s work scale.",
+      "values": [
+        {
+          "label": "Admitted units",
+          "value": "11 / 11"
+        },
+        {
+          "label": "Extra intake at 33363999",
+          "value": "1 receipt"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Read the difference at four named outlets",
+      "substrate": "Keep the same two preparations. At each of the eight exterior outlets, compare the first intake with the second.",
+      "observer": "N (33358336) receives three extra payments and T (33363973) one. L (33363982) receives three fewer and B (33363999) one fewer. Each payer confirms the difference.",
+      "clock": "Both collar sizes and circulation senses tested have the same signed intake differences.",
+      "reading": "A finite check on all 59,049 starting door settings with full worker reserves gives these same differences and equal final doors. The other four outlets have zero difference.",
+      "values": [
+        {
+          "label": "N, T, L, B receipt differences",
+          "value": "+3, +1, −3, −1"
+        },
+        {
+          "label": "Initial door settings checked",
+          "value": "59,049"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Make an electric prediction at L and B",
+      "substrate": "Assume an independent electric probe assigns P and Y the same sharp q, both far sources +1, and N and T respectively 0 and +1.",
+      "observer": "For an additive, conserved reading whose retained worker contribution depends on the door and reserve, the measured full-turn contacts imply 3L + B = 6 − 5q.",
+      "clock": "L and B are the electric readings to obtain on the named outlets. The two work notebooks and their paid clocks are already measured.",
+      "reading": "The two q values give different predictions for that future electric measurement. Both assignments preserve all the observed work receipts.",
+      "values": [
+        {
+          "label": "If q = +1, predicted 3L + B",
+          "value": "1"
+        },
+        {
+          "label": "If q = +½, predicted 3L + B",
+          "value": "3½"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

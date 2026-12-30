@@ -1,0 +1,84 @@
+{
+  "id": "two-continuous-inlet-counters",
+  "rows": [
+    "OW-01",
+    "OW-12"
+  ],
+  "title": "Can two receivers count what entered at P and Y?",
+  "preparation": "Two exterior receivers keep their books open around the prepared 1940 optical flight. At each end they use paid questions to measure the door correction on a ten-worker detector.",
+  "scope": "The net inputs at two specified sites on each prepared run. A third-input control tests the restriction; electrical coupling remains open.",
+  "frames": [
+    {
+      "label": "Follow a single admission through two stops",
+      "substrate": "Release the prepared input from 1940 on separate trials. Stop at P, after it pays Y, or withdraw the surplus at Y.",
+      "observer": "Receivers 33360898 and 33363999 keep their books open. Each uses its own paid questions to correct the observed receipts for the opening and closing doors.",
+      "clock": "The opening has 386 paid questions. Each receiver keeps its intake and final 384 questions in the same notebook.",
+      "reading": "Both stops give the same net input. Removing the surplus at Y leaves one admission at P and one withdrawal at Y.",
+      "values": [
+        {
+          "label": "P / Y net after the handoff",
+          "value": "1 / 0"
+        },
+        {
+          "label": "P / Y net after withdrawal at Y",
+          "value": "1 / −1"
+        }
+      ],
+      "evidence": "CONTINUOUS.md"
+    },
+    {
+      "label": "Read the intake before the final words repeat",
+      "substrate": "On one trial add 216 units at P after the first admission. On the other add 576 at Y.",
+      "observer": "The receivers have identical final 384-mark words on the two trials. Their complete books distinguish the input, using the signal receipts during intake as well.",
+      "clock": "Each receiver counts its own arrivals between its paid opening and closing marks. Both circulation senses and all three tested widths give the same counts.",
+      "reading": "The two records recover the number admitted at each site. A separate mixed trial returns 23 at P and 17 at Y.",
+      "values": [
+        {
+          "label": "P / Y net on the first trial",
+          "value": "217 / 0"
+        },
+        {
+          "label": "P / Y net on the other trial",
+          "value": "1 / 576"
+        }
+      ],
+      "evidence": "CONTINUOUS.md"
+    },
+    {
+      "label": "Withdraw two actual residents",
+      "substrate": "Stop the incoming surplus before it enters. Withdraw the starting resident from P, Y, both or neither. Add one known grant to each of the ten workers before the final window.",
+      "observer": "Each receiver removes the known refill from its reading. When both residents were withdrawn, the corrected readings are −132 and −33.",
+      "clock": "Both paid clocks continue through withdrawal and refill. Eight trials cover the four choices on two mountings.",
+      "reading": "The same two fixed response columns identify both missing residents. The known refill lets the final word decoder operate with every working reserve restored.",
+      "values": [
+        {
+          "label": "Corrected receiver readings",
+          "value": "−132 / −33"
+        },
+        {
+          "label": "Inferred net inputs at P / Y",
+          "value": "−1 / −1"
+        }
+      ],
+      "evidence": "CONTINUOUS.md"
+    },
+    {
+      "label": "Open a third inlet",
+      "substrate": "Compare three grants at P with one grant at 33363974 and one at Y. All use the same paid question schedule.",
+      "observer": "Both receivers record identical complete books. A third receiver, 33358336, records one extra payment from P on the three-grant trial.",
+      "clock": "The difference is one additional signed entry on the third receiver’s own notebook.",
+      "reading": "The two-input decoder returns three at P on either history. Its conclusion requires an independently restricted inlet menu. Electric charge on the moving input remains open.",
+      "values": [
+        {
+          "label": "Actual grants on the two trials",
+          "value": "3 / 2"
+        },
+        {
+          "label": "P / Y inferred on both",
+          "value": "3 / 0"
+        }
+      ],
+      "evidence": "CONTINUOUS.md"
+    }
+  ]
+}
