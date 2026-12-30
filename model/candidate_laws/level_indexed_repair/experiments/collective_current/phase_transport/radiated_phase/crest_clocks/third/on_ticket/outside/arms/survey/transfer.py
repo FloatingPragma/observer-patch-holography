@@ -26,7 +26,7 @@ def correction(first, second, pilot):
 
 
 def score(rows):
-    counts, examples = Counter(), {}
+    counts, examples, by_position = Counter(), {}, {}
     for h, (u, direction) in LAB["enrolled"]().items():
         word = rows[h]
         first, second = pair(h)
@@ -38,11 +38,15 @@ def score(rows):
         if n == 0:
             assert word[2] == word[-1] == mark
         counts[direction, n] += 1
+        issues = [v for a, v, _ in word if a == "out"]
+        position = (issues.index(first[1]), issues.index(second[1]))
+        by_position.setdefault(position, set()).add(n)
         examples.setdefault((direction, n), h)
         order = sorted((first[1], second[1], u))
         assert n == 1+correction(*(order.index(v) for v in (first[1], second[1], u)))
     assert counts == {(1, 0): 60, (1, 1): 79, (1, 2): 39,
                       (2, 0): 19, (2, 1): 142, (2, 2): 20}
+    assert len(by_position) == 6 and all({0, 2} <= hits for hits in by_position.values())
     return counts, examples
 
 

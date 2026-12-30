@@ -34,7 +34,7 @@ def listen(word, ranks):
             ticks += 1
         elif value >= 3:
             events.append((value-3, ticks))
-    assert len(events) >= 4 and len(events) % 2 == 0
+    assert ticks == 320 and len(events) >= 4 and len(events) % 2 == 0
     assert [v for v, _ in events] == [b, a]*(len(events)//2)
     incoming = [t for _, t in events[::2]]
     outgoing = [t for _, t in events[1::2]]
@@ -88,6 +88,7 @@ def check():
     for case, rows in data.items():
         assert rows.keys() == keys | {"off"}
         counts = {h: [] for h in ENROLLED}
+        dates_at = {h: [] for h in ENROLLED}
         dates = set()
         for order in ORDERS:
             raw = rows["".join(map(str, order))]
@@ -96,7 +97,10 @@ def check():
             received = compare(raw, order, rows["off"])
             dates.add(received)
             gaps = tuple(t-s for s, t in pairwise(received))
-            for h, (decoded, marks, _, _) in readings.items():
+            for h, (decoded, marks, before, after) in readings.items():
+                a, b, k = channels(h, order)
+                dates_at[h].append([(c, c+int(v < k)) for pair in zip(before, after, strict=True)
+                                    for c, v in zip(pair, (b, a), strict=True)])
                 assert decoded == gaps
                 counts[h].append(marks)
                 scores[case] += len(decoded)
@@ -106,7 +110,18 @@ def check():
         expected = ((3, 4, 7, 9, 16, 20, 21, 26, 32, 34, 41) if case == "a"
                     else (3, 10, 12, 18, 23, 24, 28, 35, 37, 40, 41))
         assert actual == expected
-        for tests in counts.values():
+        for h, tests in counts.items():
+            # Compare the same received events under all six chart permutations.
+            # Intersect the six closed bins without consulting the forecast.
+            ticks = []
+            for group in zip(*dates_at[h], strict=True):
+                raw, corrected = zip(*group, strict=True)
+                lower, upper = max(raw), min(raw)+1
+                assert lower == upper and set(corrected) == {lower}
+                assert 1 <= lower < 320
+                ticks.append(lower)
+            assert all(y-x == 1 for x, y in zip(ticks[::2], ticks[1::2], strict=True))
+            assert [v-u for u, v in pairwise(ticks[::2])] == [2*(v-u) for u, v in pairwise(actual)]
             for (s, t), observed in zip(pairwise(actual), zip(*tests, strict=True), strict=True):
                 d = 2*(t-s)
                 assert Counter(observed) == {d-2: 1, d-1: 4, d: 1}

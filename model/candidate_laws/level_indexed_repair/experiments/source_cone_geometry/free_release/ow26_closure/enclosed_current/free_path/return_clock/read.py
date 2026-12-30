@@ -67,6 +67,9 @@ def check():
                 stats[level, raw-ticks] += 1
                 assert ticks == expected, (key, case, h, raw, ticks, expected)
     print("Raw minus corrected by level", stats)
+    assert stats == {(2, -1): 16, (2, 0): 73, (2, 1): 24,
+                     (3, -1): 13, (3, 0): 96, (3, 1): 17,
+                     (202, -1): 7, (202, 0): 83, (202, 1): 36}
     return stats
 
 

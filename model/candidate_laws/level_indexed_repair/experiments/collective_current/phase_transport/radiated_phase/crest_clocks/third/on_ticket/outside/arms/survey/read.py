@@ -55,7 +55,9 @@ def block(raw, old, drives, n):
         remaining = bytes(x for x, e in zip(tape, word, strict=True) if side(e, u) not in drives)
         if remaining:
             baseline[str(u)] = remaining.hex()
-        if u not in {1945, 1947, 1949, 1950}:
+        if u in {1945, 1947, 1949, 1950}:
+            assert remaining == tape
+        else:
             row = word[:len(word)//150]
             assert word == row*150
             recurring[u] = row
@@ -79,7 +81,7 @@ def decode(raw, turns):
     """Match all delivered entries. Preserve the two drain issues on senders only."""
     active = dict(raw)
     drains = {}
-    if "56724" in raw or "56828" in raw:
+    if any(door in bytes.fromhex(raw.get(str(u), "")) for u, door in ((56724, 0), (56828, 2))):
         for u, door in ((56724, 0), (56828, 2)):
             word = bytes.fromhex(raw[str(u)])
             assert word.count(door) == turns
