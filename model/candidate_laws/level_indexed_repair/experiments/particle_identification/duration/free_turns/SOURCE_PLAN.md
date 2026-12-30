@@ -1,0 +1,13 @@
+# Can a freely running standard compare the weighed ten-leg interval at 12?
+
+**2a and 2b.** Use the [weighed q97 source](../../../source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/turnaround/interval_clocks/carried_source/README.md) on bounded Level 202, with five prior grants at 5 and six at 12. This is level-indexed repair v0.1. The final law remains open. Keep the same science purchase at 27. Buy one companion grant there on the same cut. No funding, holds, service calls by a controller or conditional actions follow that joint admission.
+
+The registered science route starts 27 → 12 → 5 → 0 → 7 → 0 → 3 → 10 → 3 → 0 → 5 → 12 and continues to 207. Pay for the following reference orientations at the quiet cut, parking the setup deliveries. The other ready doors come from the original history.
+
+- Short. Aim 69 at 44. From 27 the other issue should travel 44 → 69 → 44 → 27 → 46 → 31 → 46 → 27 → 12.
+- Match. Aim 69 at 96 and 96 at 69. This adds 69 → 96 → 69 before 69 repays 44.
+- Long. Keep the match and aim 46 at 71. This adds 46 → 71 → 46 before 46 pays 31.
+
+At 12 count the first receipt from 27, then the arrival from 5 and the second from 27. For the short reference predict a second payment from 27 before the return from 5, with a payment by 12 between them. For the match predict both in one intake with 5 first. For the long reference predict the return from 5 first, with one issue by 12 before the next receipt from 27. Check 27’s own launch and both reference excursions. The test compares return classes on the original moving source, not a velocity in a supplied spacetime.
+
+**Disturbance and work.** Run each purchased preparation with just the original unit. Require all 32 original tickets including the terminal deposit at 207. On every joint release test whether all those issues and receipts can be kept in the same local order, matching each ticket at both ends. Report any failure. Preserve the unprotected result. On separate copies withdraw the resident at 67 before admission. This should stop the follow-up through 12 → 27 → 44 → 67. Predict all 32 original tickets then survive. A projection does not settle which grant funded the issue at 12. Retain the measured difference between the one- and two-grant controls, test whether the opening without an extra purchase gives the predicted clock reading and include both native service enumerations. Do not equate handling with transit or a paid delay with proper time.
