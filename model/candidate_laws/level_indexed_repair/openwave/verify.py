@@ -384,6 +384,10 @@ def run():
         "../experiments/outer_binding/guide_modes/opposite_attachment/last_job/phase_source/finer_clock/drift.py",
         "../experiments/outer_binding/guide_modes/opposite_attachment/last_job/reference/deadline_sale/read.py",
         "../experiments/outer_binding/guide_modes/opposite_attachment/last_job/winding_work/read.py",
+        "../experiments/outer_binding/guide_modes/opposite_attachment/last_job/phase_source/finer_clock/third_train/read.py",
+        "../experiments/outer_binding/guide_modes/opposite_attachment/last_job/carried_page/read.py",
+        "../experiments/outer_binding/guide_modes/opposite_attachment/last_job/winding_work/source_reversal/read.py",
+        "../experiments/particle_identification/families/chiral_count/flavour/product_command/shutter/second_pass/paid_report/read.py",
         "../experiments/outer_binding/guide_modes/paired_buyers/read.py",
         "../experiments/outer_binding/guide_modes/timed/read.py",
         "../experiments/outer_binding/local_work/read.py",
@@ -466,6 +470,7 @@ def run():
     ):
         subprocess.run([sys.executable, "-I", "-B", str(HERE / script)], check=True)
     subprocess.run([sys.executable, "-I", "-B", str(HERE / "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/admission.py"), "--all"], check=True)
+    subprocess.run([sys.executable, "-I", "-B", str(HERE / "../experiments/outer_binding/guide_modes/opposite_attachment/last_job/carried_page/late.py"), "--read"], check=True)
     print("31 observer comparisons checked, including funding assignments, late observers and vertex controls")
 
 

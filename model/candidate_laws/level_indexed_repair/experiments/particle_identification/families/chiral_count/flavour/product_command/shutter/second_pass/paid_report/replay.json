@@ -1,0 +1,83 @@
+{
+  "id": "paid-catcher-order",
+  "rows": [
+    "OW-01"
+  ],
+  "title": "Can three neighbours read the catcher’s order?",
+  "preparation": "At 33363974, a second triple of paid receipts records one of six orders. The three buyers receive three grants each, at the same local entries on every preparation. The catcher already has three payable replies.",
+  "scope": "Native records on two bounded Level 202 collars with two receipt priorities. A supplied local reporter reads the catcher’s own book and controls when it issues each ordinary reply. The preparation selects definite orders.",
+  "frames": [
+    {
+      "label": "Read one order on three local clocks",
+      "substrate": "Each buyer makes a complete three-door turn. Its third purchase pays the catcher. The reporter lets the catcher reply before or after that purchase according to the previously recorded courier order.",
+      "observer": "Buyer 0 asks whether 1 preceded 2, buyer 1 whether 2 preceded 0, and buyer 2 whether 0 preceded 1. Receive then pay means 1. Pay then receive means 0.",
+      "clock": "Each buyer compares only its own matched payment and its receipt from 33363974.",
+      "reading": "The order 012 gives 101. Swapping the last two arrivals gives 001 at the same cost.",
+      "values": [
+        {
+          "label": "012 reports",
+          "value": "101"
+        },
+        {
+          "label": "021 reports",
+          "value": "001"
+        }
+      ],
+      "evidence": "books.json.gz"
+    },
+    {
+      "label": "Test all six answers",
+      "substrate": "Prepare each possible order. Repeat with the reporter blinded and with its answers inverted. The nine extra grants are admitted before reporting begins.",
+      "observer": "Pooling the three notebooks identifies all six ordinary orders. Blinding the reporter gives 101 every time. Inverting its rule complements every answer on the same input.",
+      "clock": "All settings buy twelve directed payments through the report. The 393 later free payments have identical local words.",
+      "reading": "The timing of ordinary acknowledgements can reliably carry information recorded in the catcher’s earlier receipts.",
+      "values": [
+        {
+          "label": "Distinguished orders",
+          "value": "6/6"
+        },
+        {
+          "label": "Report payments",
+          "value": "12"
+        },
+        {
+          "label": "Later free payments",
+          "value": "393"
+        }
+      ],
+      "evidence": "read.py"
+    },
+    {
+      "label": "Compare two populations",
+      "substrate": "Enroll 012 or 210 with equal frequency in the first menu, and 021 or 120 in the second.",
+      "observer": "Each outside observer has the same individual notebook distribution on both menus. Pair the reports of buyers 33363971 and 33363973 on the same trial. Their bits disagree on the first menu and agree on the second.",
+      "clock": "The pooled comparison uses two native oppositely directed exchanges at each buyer, on its own journal.",
+      "reading": "Two buyers identify the menu in every enrolled case despite matching one-observer histories.",
+      "values": [
+        {
+          "label": "Indistinguishable single observers",
+          "value": "49"
+        },
+        {
+          "label": "Correct paired outcomes",
+          "value": "4/4"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "What would an electric phase add?",
+      "substrate": "The purchased readout identifies the complete prepared order on each trial. Any ordinary later programme on these fixed histories acts on those six possible inputs.",
+      "observer": "The greatest probability difference that any readout can obtain between two such populations equals their total variation distance. The pooled reports attain it.",
+      "clock": "Conditioning further purchases on the old receipts or on the new paid reports is included.",
+      "reading": "A phase test still needs an independently driven effect at fixed order populations. The inversion control shows that changing the reporter alone can reverse all three signs.",
+      "values": [
+        {
+          "label": "Ordinary gap at equal populations",
+          "value": "0"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

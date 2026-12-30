@@ -49,6 +49,19 @@
         }
       ],
       "evidence": "finer_clock/README.md"
+    },
+    {
+      "label": "Bracket each mark with a third source",
+      "substrate": "293 receives one deposit. Its payments to 240 release a three-job relay, including a payment to 195. The two older pilots and the science and reference keep their funding.",
+      "observer": "240 can bracket 26 marks and all three arrivals at 195 between its own consecutive receipts from 293. Each bracket uses a paid relay to 195 and a signed payment back.",
+      "clock": "Count 240’s receipts from 293. Bin zero contains 195’s first science return on each release.",
+      "reading": "Each of 25 successive periods at 195 spans 31 or 32 bins. Delaying one motor group changes two gaps to 16 and 47 despite identical endpoint counts and identical older books. Dating the returns in another clock’s units requires a calibration. A moving product’s own age remains unmeasured.",
+      "values": [
+        {"label": "356 · science / reference", "value": "674 / 768 bins"},
+        {"label": "358 · science / reference", "value": "580 / 768 bins"},
+        {"label": "Delayed group · two gaps", "value": "16 then 47"}
+      ],
+      "evidence": "finer_clock/third_train/README.md"
     }
   ]
 }
