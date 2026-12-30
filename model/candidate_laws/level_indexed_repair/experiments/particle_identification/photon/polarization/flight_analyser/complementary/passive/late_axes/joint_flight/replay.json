@@ -1,0 +1,73 @@
+{
+  "id": "polarization-on-one-flight",
+  "title": "Can two observers read different polarization signs on one flight?",
+  "rows": [
+    "OW-29"
+  ],
+  "preparation": "Release one marked unit. After the first relay receives it, fund two physical plates. The last receiver signs the transmitted payment. Compare the same marked source at both observers on complete Level 1 and a bounded Level 202 chart.",
+  "scope": "This compares the source information available to two detectors on one prepared flight. The optical axis names are assigned to enrolled marks. The instruments have yet to identify two transverse electromagnetic currents or their limiting speed.",
+  "frames": [
+    {
+      "label": "Read the flight before choosing the plate",
+      "substrate": "The source sends one marked payment to the early relay. Only after this receipt does the experimenter commission the distant plates.",
+      "observer": "32676864 on Level 202; 9 on Level 1",
+      "clock": "First incoming payment from the launch station, local credit 1",
+      "reading": "The relay answers yes when A and B form a majority of the arriving marks. AB and CD calibrate the two definite answers. AC and BD give the same yes rate.",
+      "values": [
+        {
+          "label": "AB / CD",
+          "value": "4/4 / 0/4 yes"
+        },
+        {
+          "label": "AC / BD",
+          "value": "2/4 / 2/4 yes"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Hold the far plate fixed",
+      "substrate": "Both plates pass the original surplus to the same catcher. A separate reference arrives first. The catcher reads the number of marks on the science payment.",
+      "observer": "33360898 on Level 202; 55 on Level 1",
+      "clock": "Science receipt on local credit 2",
+      "reading": "On the AC plate, two marks mean plus and four mean minus. AC and BD now give different answers. Six individual donor preparations give six distinct pairs of early and late answers at this one setting.",
+      "values": [
+        {
+          "label": "Far on AC preparation",
+          "value": "2 plus, 0 minus, 2 unresolved"
+        },
+        {
+          "label": "Far on BD preparation",
+          "value": "0 plus, 2 minus, 2 unresolved"
+        },
+        {
+          "label": "Distinct paired readings",
+          "value": "6 in one setting"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Turn or blank the late detector",
+      "substrate": "Commission the complementary BD plate, leave both plates blank, or withhold the first commissioning purchase.",
+      "observer": "The early relay and the far catcher on the same flight",
+      "clock": "Early credit 1; far science credit 2 when the flight passes",
+      "reading": "Turning the plate exchanges the two far sign rates. Blanking it preserves the flight and erases every far sign. A fixed lone qubit fitting the early calibration predicts equal far rates; a shared prior mark pair and one transmitted bit reproduce all pooled readings.",
+      "values": [
+        {
+          "label": "Blank donors",
+          "value": "8 of 8 flights pass unresolved"
+        },
+        {
+          "label": "First plate unfunded",
+          "value": "8 early readings, 0 far flights"
+        },
+        {
+          "label": "Lone-qubit minimum error",
+          "value": "¼ on one far plus probability"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

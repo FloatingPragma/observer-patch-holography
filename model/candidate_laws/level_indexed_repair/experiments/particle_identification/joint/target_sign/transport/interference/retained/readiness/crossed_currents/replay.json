@@ -1,0 +1,56 @@
+{
+  "id": "retained-target-current-reversal",
+  "rows": [
+    "OW-01",
+    "OW-20"
+  ],
+  "title": "Does reversing a measured current steer the signed target?",
+  "preparation": "Two adjacent donors pay a one-resident target at 32676884. An independent work price and 85 door reports identify its starting sign. A third outlet, O, receives a paid pilot mark before each interrogation.",
+  "scope": "This tests an electric measurement premise. The orders of actual payments identify a retained ternary sign. Its identification with electric charge and the calibration of the input as an electric field remain open.",
+  "frames": [
+    {
+      "label": "Reverse the current while watching the target",
+      "substrate": "Send six payments to T, choosing donor A or B at each step. T counts receipts from A minus receipts from B. All 64 choices cost the same. The current ranges from −6 to +6, and T retains its original sign after six payouts.",
+      "observer": "Between seven pilot marks, O (32676887) receives two payments from T. Their slots identify each of the three target signs. At a fixed sign, the whole O notebook agrees for every incident current.",
+      "clock": "Payments from D (32676880) to O open each of six slots and close the final slot. Each arrival and each mark has a bilateral receipt.",
+      "reading": "O resolves the target even with the input reversed. A payout response that changes with this current has zero measured contrast at O.",
+      "values": [
+        {
+          "label": "Negative target",
+          "value": "Slots 1 and 4"
+        },
+        {
+          "label": "Zero target",
+          "value": "Slots 3 and 6"
+        },
+        {
+          "label": "Positive target",
+          "value": "Slots 2 and 5"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Check a tempting quarter-ticket signal",
+      "substrate": "On a separate copy vary one donor's dose through one, two and three payments. Use two as the reference and subtract the zero-target background.",
+      "observer": "At O the centered measurements are 0, −1, −1 and −1 for the sign pairs (−,−), (−,+), (+,−) and (+,+). Their signed average is +¼ despite disagreement with the four predictions of a product of signs.",
+      "clock": "Each admitted payment lets T pay its next door. All three outlets count their own receipts from T. Every sign and dose setting ends with one priced resident at T.",
+      "reading": "No fixed weighting of these three outlet counts gives a nonzero response proportional to target sign times drive. When three, six and nine inputs preserve the target sign, all three outlets count one, two and three payments respectively.",
+      "values": [
+        {
+          "label": "O’s signed average",
+          "value": "+¼ ticket"
+        },
+        {
+          "label": "O at (+,+)",
+          "value": "−1 ticket"
+        },
+        {
+          "label": "Balanced study",
+          "value": "144 exposures"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

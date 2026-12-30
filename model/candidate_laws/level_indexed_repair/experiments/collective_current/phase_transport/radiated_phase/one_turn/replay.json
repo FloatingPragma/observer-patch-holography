@@ -1,0 +1,36 @@
+{
+  "id": "one-turn-pulse-source",
+  "title": "Can a single payment send a pulse past five observers?",
+  "rows": ["OW-03", "OW-29"],
+  "preparation": "Fund 65171 once. Let it pay 65180, collect one unit on arrival, and release the entire four-stripe preparation.",
+  "scope": "A paid local source predicts a signed pulse at five receivers. The registered waveform passes each station together only once. A free clock frequency and independent transverse currents remain open.",
+  "frames": [
+    {
+      "label": "Pay through one door",
+      "substrate": "65171 pays 65180 once. Collecting one unit restores all working holdings to the blank, while 65171 now faces its next door.",
+      "observer": "64157 counts receipts from 64132. At its fifth tick all three neighbours pay. At the sixth tick only its clock payer does.",
+      "clock": "A local issue closes each intake. Everyone runs freely after the one launch contact.",
+      "reading": "Keeping that same payment at 65180 gives +1, 0. Collecting the grant before 65171 pays gives 0, 0.",
+      "values": [{"label": "Source payments", "value": "1"}, {"label": "Collected arm", "value": "+1, −1"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Open the two held receivers",
+      "substrate": "Prepare the same four stripes through 68 contacts. Each receiver uses its own clock payer and both companion doors.",
+      "observer": "The first three receivers read a positive crest on ticks 5, 7 and 9. The two held receivers 63159 and 63161 confirm the next dates.",
+      "clock": "63159 counts payments from 63156. 63161 counts payments from 63148.",
+      "reading": "At both held receivers a trough follows on the next tick. With stripes to radius 44 the same appointments give 0, 0 on both receivers.",
+      "values": [{"label": "63159 crest and trough", "value": "11, 12"}, {"label": "63161 crest and trough", "value": "13, 14"}],
+      "evidence": "PLAN.md"
+    },
+    {
+      "label": "Look for another passage",
+      "substrate": "Let all twelve bounded exposures run to settlement. Enrol a new passage only if each original receiver signs a fresh positive crest and the following trough.",
+      "observer": "On the wider stripe 62751 records this pair just once, on either outer window. Other receivers still record late pairs.",
+      "clock": "This count uses the order of each observer's own readings and permits unequal rates and changing travel delays.",
+      "reading": "Only one complete signed pulse can be matched across the three stations on these free releases.",
+      "values": [{"label": "Wider stripe, first window", "value": "2, 1, 3 pairs"}, {"label": "Second window", "value": "4, 1, 4 pairs"}],
+      "evidence": "README.md"
+    }
+  ]
+}

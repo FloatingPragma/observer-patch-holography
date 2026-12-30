@@ -49,6 +49,24 @@
       "reading": "On the short train, the intervening trough and the second crest both read six on the outgoing counter. The pulse detector distinguishes them. A timed round trip is still needed to compare with the radar standard.",
       "values": [{"label":"Incoming gaps at 64157","value":"2 or 4"},{"label":"Predicted outgoing dates at 62737","value":"6 or 8"}],
       "evidence": "crest_clocks/README.md"
+    },
+    {
+      "label": "Predict a third crest at the far receiver",
+      "substrate": "Three finite source paths release into ordinary repair. Moving only the third path changes the last gap.",
+      "observer": "64157 measures the gap between the second and third arrivals. At 62737 that gap predicts the third outgoing-clock date if the crest reaches the detector.",
+      "clock": "On immediate releases the far station receives its third crest on incoming count 9 or 11 and outgoing count 8 or 10. On 62725’s separate clock these events lie between counts 7–10 or 9–12.",
+      "reading": "Six of eight original forecasts return a crest. Both late wide-gap trials at preparation radius 44 miss. Extending the prepared traffic to radius 52 or 60 restores the third crest in all four follow-ups. Its work and polarization remain open.",
+      "values": [
+        {
+          "label": "Original far forecasts with a crest",
+          "value": "6/8"
+        },
+        {
+          "label": "Widened follow-ups",
+          "value": "4/4"
+        }
+      ],
+      "evidence": "crest_clocks/third/README.md"
     }
   ]
 }
