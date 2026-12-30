@@ -4,6 +4,8 @@
 
 This is a retrospective compatibility calculation on level-indexed repair v0.1. The final law remains open. Run `python -IBS conversion.py` to [check the construction](conversion.py).
 
+In a [later joint preparation](link/README.md), the guide pilot counts two payments between reports carrying the four matching passage types. Two local books distinguish that count from three and four. The conversion of those counts to a duration still needs a stable pilot and equal reporting delays.
+
 ## 2a · Which periods?
 
 On the [returning guides](../../../../../../../../particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/README.md), 1950 counts one pilot period G per two prompt transfers. On the [train](FLIGHT.md), P and R each count four signed passages for one opening interval T. Test the hypothesis that one prompt transfer on the guide costs one train passage in time. That gives **T = 2G**. The hypothesis supplies a common unit. The records do not force that unit across laboratories.

@@ -5,6 +5,7 @@ from dataclasses import replace
 from functools import lru_cache
 import gzip
 import json
+import lzma
 from pathlib import Path
 from runpy import run_path
 import sys
@@ -74,6 +75,12 @@ def lines(double):
     return first, second
 
 
+def bend():
+    left, right = lines(True)
+    assert left[9:12] == (62789, 62882, 62905)
+    return (*left[:10], 62812, 62803, 62892, *left[11:]), right
+
+
 def source(route):
     opening = SOURCE.copy()
     if route != "direct":
@@ -85,13 +92,13 @@ def source(route):
     return opening
 
 
-def prepare(width, target, settings, relays):
+def prepare(width, target, settings, relays, sector, swap):
     cells = guide_sites() | set(SOURCE) | relays
     for _ in range(width):
         cells |= {v for u in cells for v in chart(u)}
     mesh = MODEL["native_map"](cells)
     loc = {2*h + k: 2*i + k for i, h in enumerate(mesh.names) for k in (0, 1)}
-    base = TURN["prepare"](mesh, loc, TURN["design"]["base"][4, 1], "vacant")
+    base = TURN["prepare"](mesh, loc, TURN["design"]["base"][sector, 1], "vacant")
     stock, hand = base.stock.copy(), base.hand.copy()
     # Set the same store and pointing as the corresponding returning guide.
     stock[loc[189]] = int(target == 189)
@@ -107,6 +114,9 @@ def prepare(width, target, settings, relays):
     priority = np.sort(np.where(base.priority < 0, mesh.sink, base.priority), axis=1)
     priority[priority == mesh.sink] = -1
     priority[loc[160]] = base.priority[loc[160]]
+    if swap:
+        for u in (63154, 62815):
+            priority[loc[u]] = priority[loc[u]][::-1].copy()
     opening = replace(base.a, stock=stock, hand=hand, priority=priority)
     bank = MODEL["Settlement"](opening).advance()
     if target == 189:
@@ -116,11 +126,11 @@ def prepare(width, target, settings, relays):
     return bank, loc
 
 
-def acquire(width, target, controls, reverse, name):
+def acquire(width, target, controls, reverse, name, *, sector=4, swap=False):
     settings = source(name)
-    arms = lines(len(controls) == 2)
+    arms = bend() if sector == 2 else lines(len(controls) == 2)
     relays = {63201}.union(*arms)
-    base, loc = prepare(width, target, settings, relays)
+    base, loc = prepare(width, target, settings, relays, sector, swap)
     advance = GUIDE["advance"]
     repeat = {loc[h] for h in relays}
     # A grant at a motor funds complete turns. Keep the two auxiliary
@@ -220,27 +230,35 @@ def acquire(width, target, controls, reverse, name):
     return TURN["increments"](GUIDE["pages"](base, loc), GUIDE["pages"](bank, loc))
 
 
-def replay(double, create):
+def replay(layout, create):
     runs = {}
-    choices = PAIRS if double else [(x,) for x in SINGLE]
+    choices = [(x,) for x in SINGLE] if layout == "single" else PAIRS
+    sector = 2 if layout == "bend" else 4
     for target in (1603, 189):
         for name in ("direct", "one", "two"):
             for controls in choices:
-                books = acquire(2, target, controls, False, name)
-                assert books == acquire(3, target, controls, True, name)
-                runs["/".join((str(target), name, *controls))] = books
-    wiring = {"lines": lines(True)} if double else {"line": (63201, *lines(False)[0])}
+                for swap in range(1 + int(layout == "bend" and controls == ("plain", "plain"))):
+                    options = dict(sector=sector, swap=bool(swap))
+                    books = acquire(2, target, controls, False, name, **options)
+                    assert books == acquire(3, target, controls, True, name, **options)
+                    key = "/".join((str(target), name, *controls))
+                    runs[key + ("/swap" if swap else "")] = books
+    wiring = {"single": {"line": (63201, *lines(False)[0])},
+              "double": {"lines": lines(True)}, "bend": {"lines": bend()}}[layout]
     raw = json.dumps(dict(runs=runs, **wiring), sort_keys=True, separators=(",", ":")).encode()
-    file = HERE / ("second.json.gz" if double else "books.json.gz")
+    file = HERE / {"single": "books.json.gz", "double": "second.json.gz",
+                   "bend": "order.json.xz"}[layout]
     if create:
         with file.open("xb") as out:
-            out.write(gzip.compress(raw, mtime=0))
-    assert gzip.decompress(file.read_bytes()) == raw
+            out.write(lzma.compress(raw) if layout == "bend" else gzip.compress(raw, mtime=0))
+    decoder = lzma if layout == "bend" else gzip
+    assert decoder.decompress(file.read_bytes()) == raw
     print(len(runs), "joined runs match at both collars with reversed enumeration")
 
 
 if __name__ == "__main__":
     args = sys.argv[1:]
-    if not __debug__ or set(args) - {"--double", "--record"}:
-        raise SystemExit("Enable assertions. Use --double for both lines, --record to create.")
-    replay("--double" in args, "--record" in args)
+    if not __debug__ or set(args) - {"--double", "--bend", "--record"}:
+        raise SystemExit("Enable assertions. Use --double or --bend, --record to create.")
+    replay("bend" if "--bend" in args else "double" if "--double" in args else "single",
+           "--record" in args)

@@ -1,6 +1,8 @@
 """Recover the two readings without the source setting, gate settings or service dates."""
 
 from itertools import pairwise, product
+import json
+import lzma
 from pathlib import Path
 from runpy import run_path
 import sys
@@ -78,6 +80,7 @@ def source(raw, detours, originals):
 
 def relays(log, branches, controls):
     assert len({63201, *sum(branches, [])}) == 1 + sum(map(len, branches))
+    assert {1945, P, F, B, R}.isdisjoint(sum(branches, []))
     assert len(positions(log[P], "out", 63201)) == 2
 
     def inspect(previous, u, count):
@@ -102,10 +105,41 @@ def relays(log, branches, controls):
         assert len(positions(log[1945], "in", branch[-1])) == count
 
 
-def check(double):
-    data = load(HERE / ("second.json.gz" if double else "books.json.gz"))
+def local_bit(u, book, prior, spill, swap=False):
+    """Use one station's ink and its own registered receipt priority."""
+    order = MAP["inputs"](u, False)
+    if swap:
+        order = order[::-1]
+    incoming = [order[x-3] for x in bytes.fromhex(book) if x >= 3]
+    assert incoming.count(prior) == incoming.count(spill) == 2
+    return incoming.index(spill) < incoming.index(prior, incoming.index(prior)+1)
+
+
+def two_readers(first, second, swap=False):
+    return (local_bit(63154, first, 63159, 63165, swap),
+            local_bit(62815, second, 62808, 62812, swap))
+
+
+def normalize(raw, swap):
+    # Preserve the sequence, translating two reversed input slot charts
+    # to the ordinary one for the independent signed-contact verifier.
+    if not swap:
+        return raw
+    raw = raw.copy()
+    for u in ("63154", "62815"):
+        raw[u] = bytes(8-v if v >= 3 else v for v in bytes.fromhex(raw[u])).hex()
+    return raw
+
+
+def check(layout):
+    bend, double = layout == "bend", layout != "single"
+    if bend:
+        data = json.loads(lzma.decompress((HERE / "order.json.xz").read_bytes()))
+    else:
+        data = load(HERE / ("second.json.gz" if double else "books.json.gz"))
     branches = data["lines"] if double else [data["line"][1:]]
-    assert list(map(len, branches)) == ([363, 395] if double else [363])
+    sizes = {"single": [363], "double": [363, 395], "bend": [365, 395]}
+    assert list(map(len, branches)) == sizes[layout]
     assert [b[-1] for b in branches] == list(ENDS[:len(branches)])
     runs = {tuple(key.split("/")): v for key, v in data["runs"].items()}
     reference = load(COMMON / "clocks.json.gz")
@@ -117,22 +151,45 @@ def check(double):
             cases.update(((x, "plain"), ("plain", x)))
         pilot = GUIDE["signed"](runs["1603", "direct", "plain", "plain"], False)[0][1945]
         offset = dates(pilot, 1922)[0] - dates(pilot, 1932)[0]
-        assert offset == 16
+        assert offset == (15 if bend else 16)
+    if bend:
+        cases.add(("plain", "plain", "swap"))
+        left, right = branches
+        assert (left[5], left[10], right[2], right[5]) == (63165, 62812, 63154, 62815)
 
     assert set(runs) == {(t, r, *c) for t, r, c in product(("1603", "189"), ROUTES, cases)}
+    ordinary = {}
+    sector = 2 if bend else 4
+    for target, route in product(("1603", "189"), ROUTES):
+        prompt = runs[target, route, *(["plain"]*len(branches))]
+        ordinary[target, route] = GUIDE["signed"](prompt, False)[0][1945]
     for (target, route, *settings), raw in runs.items():
-        log, _ = GUIDE["signed"](raw, False)
+        swap = settings[-1] == "swap"
+        if swap:
+            settings.pop()
+        if bend:
+            bits = two_readers(raw["63154"], raw["62815"], swap)
+        ordered = normalize(raw, swap)
+        if swap:
+            plain = runs[target, route, "plain", "plain"]
+            assert ordered.keys() == plain.keys()
+            assert all(ordered[u] == plain[u] for u in ordered if u not in ("63154", "62815"))
+        log, _ = GUIDE["signed"](ordered, False)
         pilot = log[1945]
-        observed = interval(pilot, offset) if double else dates(pilot, 1932)
-        assert guide(log) == (23 if target == "1603" else 24)
+        if double:
+            observed = interval(pilot, offset)
+        assert guide(log) == (19 if bend else 23) + (target == "189")
         mask = 1 if target == "1603" else 2
-        old = reference[f"4/{mask}/{target}"]["shots"]["2"]
+        old = reference[f"{sector}/{mask}/{target}"]["shots"]["2"]
         assert all(raw[u].startswith(book) for u, book in old.items())
         relays(log, branches, settings)
         n = source(raw, ROUTES[route], originals)
         assert n % 2 == 0
-        prompt = runs[target, route, *(["plain"]*len(branches))]
-        original = GUIDE["signed"](prompt, False)[0][1945]
+        if bend:
+            assert bits == tuple(n >= cut if swap else n > cut for cut in (4, 6))
+            if not swap:
+                assert 2 + sum(bits) == n//2
+        original = ordinary[target, route]
         for branch, setting in zip(branches, settings, strict=True):
             first, last = dates(original, branch[-1])
             assert last - first == n//2
@@ -152,12 +209,15 @@ def check(double):
             changed = {int(u) for u in short.keys() | long.keys() if short.get(u) != long.get(u)}
             assert changed.isdisjoint((F, 1945, 1950, 63201))
             overlap = changed.intersection(sum(branches, []))
-            assert overlap == ({63154} if double and before == "direct" else set())
-    print(len(runs), "joined trials on", len(branches), "line(s). Guide returns 23 and 24.")
+            if bend:
+                assert (63154 if before == "direct" else 62815) in overlap
+            else:
+                assert overlap == ({63154} if double and before == "direct" else set())
+    print(len(runs), "joined trials on", layout, "guide sector", sector)
 
 
 if __name__ == "__main__":
     if not __debug__ or sys.argv[1:]:
         raise SystemExit("Enable assertions. No arguments.")
-    check(False)
-    check(True)
+    for name in ("single", "double", "bend"):
+        check(name)

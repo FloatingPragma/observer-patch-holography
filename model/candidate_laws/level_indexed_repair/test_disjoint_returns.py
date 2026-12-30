@@ -46,6 +46,29 @@ def test_ratio_needs_circuit_closure():
     assert LAB["Circuits"]([{1: 2, 2: -1, 3: -1}]).reduce({1: 1, 3: -1})
 
 
+def test_three_live_transfer_layouts():
+    check = run_path(str(HERE / "link/read.py"))["check"]
+    for layout in ("single", "double", "bend"):
+        check(layout)
+
+
+def test_two_books_alone_and_priority_control():
+    reader = run_path(str(HERE / "link/read.py"))
+    bits = reader["two_readers"]
+    raw = reader["json"].loads(reader["lzma"].decompress(
+        (HERE / "link/order.json.xz").read_bytes()
+    ))["runs"]
+    for name, ordinary, swapped in (("direct", (0, 0), (1, 0)),
+                                    ("one", (1, 0), (1, 1)),
+                                    ("two", (1, 1), (1, 1))):
+        lost = raw[f"189/{name}/cut/cut"]
+        changed = raw[f"189/{name}/plain/plain/swap"]
+        assert bits(lost["63154"], lost["62815"]) == ordinary
+        assert bits(changed["63154"], changed["62815"], True) == swapped
+        with pytest.raises(AssertionError):
+            bits("", lost["62815"])
+
+
 def test_signed_steps_need_consistent_paths():
     # A direct passage and a two-step route to the same ticket disagree.
     graph = {1: [(2, "a", 1), (3, "b", 1)],
