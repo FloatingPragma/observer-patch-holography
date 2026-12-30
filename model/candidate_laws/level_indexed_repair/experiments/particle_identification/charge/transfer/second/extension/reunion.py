@@ -19,10 +19,9 @@ def expand(sites):
     return sites | {v for u in sites for v in contacts(u) if working(v)}
 
 
-def limit(w):
-    # Three returns to W end one excursion. No directed edge can repeat
-    # within it. At a reunion W has paid each door n times, so every
-    # directed count is <= n. A path to collection bounds n from above.
+def limit(w, units=1):
+    # Up to 'units' imbalance across a contact, one more in a turn.
+    # The last door on a path to collection has zero traffic.
     region = {w}
     distance = 1
     while all(working(v) for u in region for v in contacts(u)):
@@ -30,10 +29,10 @@ def limit(w):
         assert larger != region
         distance += 1
         region = larger
-    return 2 * (distance - 1)
+    return (units + 1) * (distance - 1)
 
 
-def rows(initial, target, sign, weight, neighbours, cap, first, regional):
+def rows(initial, target, sign, weight, neighbours, cap, first, regional, units=1):
     """All local triples of (sent, received), in physical door order."""
     for count in range(initial, 3 * cap + 1):
         for start in range(3 if count % 3 else 1):
@@ -47,9 +46,9 @@ def rows(initial, target, sign, weight, neighbours, cap, first, regional):
             exact = (sign * initial + delta - sign * target) % 3 == 0
             if not (exact or regional):
                 continue
-            # Consecutive uses of u -> v enclose a v -> u, and conversely.
+            # Each walk in the stack decomposition contributes at most one.
             ranges = [
-                range(max(0, a - 1), min(cap, a + 1) + 1) if x is not None else (0,)
+                range(max(0, a - units), min(cap, a + units) + 1) if x is not None else (0,)
                 for x, a in zip(neighbours, sent)
             ]
             for got in product(*ranges):
@@ -58,11 +57,11 @@ def rows(initial, target, sign, weight, neighbours, cap, first, regional):
 
 
 @cache
-def table(initial, sign, weight, neighbours, cap, first, regional):
+def table(initial, sign, weight, neighbours, cap, first, regional, units=1):
     """Encode local options as bits, grouped by role, limit and contact."""
-    args = sign, weight, neighbours, cap, first, regional
+    args = sign, weight, neighbours, cap, first, regional, units
     plain = list(rows(initial, 0, *args))
-    opts = plain + list(rows(initial, 1, *args))
+    opts = plain + list(rows(initial, units, *args))
     ordinary = (1 << len(plain)) - 1
     terminal = ((1 << len(opts)) - 1) ^ ordinary
     exact = 0
@@ -98,12 +97,15 @@ def matching(pairs):
 
 
 class Counts:
-    def __init__(self, w, q, sign, ready=None):
+    def __init__(self, w, q, sign, ready=None, *, units=1):
+        # 'sign' is per initial unit. See free_response/composite for the
+        # proof when two tasks must arrive together from a single source.
+        assert units == 1 or (units == 2 and sign == q[w])
         self.targets = expand(set(q))
         self.sites = sorted(expand(expand(self.targets)))
         self.root = self.sites.index(w)
         self.normal, self.final, self.exact = [], [], []
-        self.cap = limit(w) + int(sign != q[w])
+        self.cap = limit(w, units) + int(sign != q[w])
         self.by_cap = [[] for _ in range(self.cap + 1)]
         index = {u: i for i, u in enumerate(self.sites)}
         slots = {}
@@ -113,7 +115,8 @@ class Counts:
             near = tuple(q.get(v, 0) if working(v) else None for v in contacts(u))
             first = None if ready is None else ready.get(u)
             plain, target, exact, limits, buckets = table(
-                u == w, sign, q.get(u, 0), near, self.cap, first, ready is not None
+                units * (u == w), sign, q.get(u, 0), near, self.cap,
+                first, ready is not None, units
             )
             self.normal.append(plain)
             self.final.append(target)
@@ -205,9 +208,9 @@ class Counts:
                 centres.append(y)
         return len(candidates - excluded), centres
 
-    def accepts(self, target, tickets):
+    def accepts(self, target, tickets, region=()):
         """Pin the measured counts on every contact for the positive control."""
-        domains = self.domains(target)
+        domains = self.domains(target, region)
         for i, u in enumerate(self.sites):
             for j, _ in self.links[i]:
                 v = self.sites[j]

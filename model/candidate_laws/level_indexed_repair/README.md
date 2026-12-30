@@ -124,6 +124,7 @@ Which excitations can observers follow, and which readings identify them?
 | [Which particle paid the extra count?](experiments/collective_current/README.md) | Follow two distinct routes in one exposure. At 8, a switch set after the original leaves reaches the extra collector. A bounded Level 202 flight separates the routes across 1,554 additional payments. |
 | [Forecasting four released units](experiments/three_source/README.md) | Sixteen single probes tell observer 0 which of 1,944 preparations it inhabits. A calibration made from single releases then forecasts the counts at all six outlets after a four-unit release, exactly in all 3,888 cases. |
 | [What Ada and Bea can follow](experiments/particle_readings/README.md) | On complete Levels 1 and 4, Ada and Bea follow one unit of excess across four consecutive transfers. An earlier encounter admits two assignments to the exits. |
+| [Can a catcher name the donor and detect a stop?](experiments/free_response/README.md) | Two payments meet again with their whole signed change across two neighbouring registers, and a [count bound](experiments/free_response/composite/BOUND.md) excludes one register holding both. From the two receipts and their payers’ earlier entries, observers [recover both funding sites](experiments/free_response/composite/BALANCE.md) in all 12,274 meetings. An immediate local replacement of a payment leaves no remote trace. |
 
 ### Benchmark comparisons
 
