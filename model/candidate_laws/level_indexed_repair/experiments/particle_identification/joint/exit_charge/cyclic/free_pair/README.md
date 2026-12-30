@@ -4,6 +4,8 @@
 
 This is level-indexed repair v0.1. The final law remains open. The apparatus supplies the guides, opening and routing convention. We measure the order of payments. A difference in arrival separation explains the entire binary response. The experiment establishes neither an electric charge nor a proper time.
 
+Can more than two units carry the rest of the setting? [Two panels read all 320 openings](FAN.md). A [test on five reports](SIGN.md) distinguishes two kinds of sign.
+
 [Predictions](PLAN.md) · [Layout](layout.py) · [Trials](panel.py) · [Native acquisition](acquire.py) · [Books](books.json.gz) · [Scalar replay](read.py) · [Limit of any fixed two-input guide](BOUND.md)
 
 ## 2a · What the detector sees

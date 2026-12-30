@@ -202,6 +202,44 @@ def test_only_one_counter_setting_transfers_to_every_opening():
         reader["LAB"]["audit"](mount, data["offsets"]["00"]["ABBB"], "ABBB", False, (0, 1))
 
 
+def test_unmarked_pair_loses_the_payer_later_than_the_binary_report():
+    import gzip
+    import json
+
+    folder = ROOT.parent / "free_pair"
+    reader = runpy.run_path(str(folder / "read.py"))
+    data = json.loads(gzip.decompress((folder / "books.json.gz").read_bytes()))
+    block = data["2"]
+    result, detectors = reader["audit"](2, block)
+    assert result["comparisons"] == 64
+    key = str(detectors[1])
+    a, b = [block["cases"][f"TII/{d}/11"][0] for d in ("10", "01")]
+    assert a[key] != b[key]
+    # Substituting the other book preserves both prefix bits and every count.
+    a[key] = b[key]
+    with pytest.raises(AssertionError):
+        reader["audit"](2, block)
+
+
+def test_two_panels_recover_the_held_settings_despite_identical_counts():
+    folder = ROOT.parent / "free_pair"
+    survey = runpy.run_path(str(folder / "fan_read.py"))
+    readings = survey["check"]()
+    assert readings["001002"] == "001010"
+    assert readings["002001"] == "010000"
+    assert readings["002002"] == readings["012012"]
+
+
+def test_central_reversal_alone_misses_the_odd_harmonic():
+    folder = ROOT.parent / "free_pair"
+    local, joint = runpy.run_path(str(folder / "shared.py"))["check"]()
+    assert local != joint and sum(joint) == sum(local) == 0
+
+
+def test_fifth_turn_comparisons_cancel_the_weak_pair_on_every_face():
+    runpy.run_path(str(ROOT.parent / "free_pair/colour.py"))["check"]()
+
+
 def test_isolated_answer_does_not_replace_the_shifted_survey():
     reader = runpy.run_path(str(ROOT.parent / "turns/single.py"))
     data = reader["FLIGHT"]["load"](ROOT.parent / "turns/single.json.gz")
