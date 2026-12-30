@@ -1,0 +1,5 @@
+# Transfer the whole surviving range to two independently timed routes
+
+On the two original positive-sense guides the optical contrast and the first eight complete 1950 loops, each read within half a pilot mark, leave a common scale between about 0.601875716 and 0.610783918 periods per work unit after imposing the tagged crest bound. The exact optical central value 0.613979194 is outside.
+
+Keep the entire interval. Do the same unrestricted 96-grant work purchases at every station on the already timed negative-sense loops. Use collars 12 and 13 and require identical books and no payment to a collector. The earlier 1950 phase test has already recorded their durations. The prediction is that **at least one** common conversion in the original interval still fits all eight additional loop totals to within half a mark. Check whether the whole interval survives, and report the most restrictive measured contrast. These purchases are held out of the interval calculation. The test concerns timing of known paths. No assumption of a gravitational time shift enters.
