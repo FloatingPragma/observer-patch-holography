@@ -1,0 +1,28 @@
+# The travelling crest drives a ring with a measured zero-mass static response
+
+**The extra work carried by the crest itself drives the same four spatial gains as independent local work.** The gains are $1,1/2,1/4,1/5$ on the six-station ring at 62832. Moving the opposite absorber changes the source-facing gain from $9/20$ to $23/51$, exactly as predicted before opening the new books. This identifies which static response the travelling signal excites. The mass of the signal in flight remains an independent question. [Incident pulse and original directional shutter](../payable_work/README.md) · [Earlier static mass theorem](../../../../particle_identification/photon/static_response/mass_support/README.md)
+
+### The actual source payment (2a, 2b)
+
+The joint launch at 65180 sends a crest to 62737 on its sixth receipt from 63112. Delaying launch by one source tick changes that date to seven. Its third outgoing payment reaches 62832. Compare both launch paths together, their reversed order, each path alone, and neither. The two other incoming payments at 62832 are held fixed by the comparison. On a separate copy, withholding a unit at 62737 before it pays removes the third receipt at 62832. Restoring it brings the original tickets back. The blank withdrawal changes a different outlet. All five launch preparations were measured with and without the source delay at both outer windows.
+
+The six stations in ring order are 62832, 62839, 62836, 62795, 62798 and 62793. Immediately after the incoming payment, allow only those six to issue until their available balances are spent. Each outside neighbour signs the payments it receives. On a matched copy, buy one extra unit at 62832. On the genuine crest the extra unit reaches the outlet at 62737. On the blank it reaches 62834. The catches can therefore give different one-unit responses even though their 40-unit linear calibration agrees. [Native face books](books.json.gz) · [Ring and local-clock protocol](PLAN.md)
+
+### Which part of the static response does the crest excite?
+
+On separate copies, add $k=0,\ldots,39$ conditioning grants to 62832 on both the joint and blank cuts. For each $k$ take the difference between the six outward counts. Every pair differs by exactly one net outward payment. At all 40 settings the genuine crest gives the entire subsequent ring and outlet book of the blank with one additional grant. The resulting totals below therefore count the response to the actual incident payment across the stated ensemble. Removing that receipt upstream removes the source contrast on the sampled shutter controls. The trough gives the blank response. [Matched doses, source withdrawal and restoration](pulses.json.gz) · [Registered forecast](CARRIER_PLAN.md)
+
+| Receiver condition | Crest minus blank, in ring order, summed over settings | Source-facing gain |
+| --- | --- | --- |
+| All six exterior neighbours collect, 40 settings | 18, 7, 3, 2, 3, 7 | $18/40$ |
+| Opposite neighbour 62810 can pay onward, 51 settings | 23, 9, 4, 3, 4, 9 | $23/51$ |
+
+On the second mounting 62810 returns one of its three additional arrivals to the ring and pays the other two to its exterior neighbours. The ring therefore has 52 additional outward receipts from 51 net admissions. Counting just one side of each bond avoids crediting the return twice. The independently measured first mounting and the one-in-three return give the observed gain shift $1/1020$. All seven working holdings and next doors are restored relative to the zero-conditioning controls at 51 additional grants. [Held boundary prediction](BOUNDARY_PLAN.md) · [Receipts on the moved boundary](boundary.json.gz)
+
+On the first mounting, each completed turn pays both ring neighbours and one exterior collector. Its calibrated spatial operator is $3I$ minus the two ring neighbours. The six independent 40-grant source columns and the actual crest column have the same normalized gains at its four distinct eigenvalues $x=1,2,4,5$. One input at 62832 samples the even combination in each degenerate eigenspace. For a common nonnegative distribution of squared masses $t$, the scaled response $xG(x)$ is a weighted sum or integral of $x/(x+t)$. Any positive weight at $t>0$ makes it increase strictly with $x$. The observed $xG(x)=1$ thus forces all coupled static weight onto $t=0$ in this representation. The calibrated outward loss is included in $x$. An incoming object of positive rest mass could still deliver a unit of work to this same static instrument. [Exact marginal and static tests](spectrum.py) · [Finite implications](SourceAndField.lean)
+
+### What the freely running readers see
+
+The seven enrolled observers can select the shortest prefixes of their books containing both ends of every internal payment and 62737's issue confirming the chosen clock intake. On these cuts the joint and blank loop currents agree. With 62832 dating the cut by its own sixth receipt from 62737, the joint launch changes the sum of oriented edge currents from −1 to 0. On its next such receipt the contrast is gone. Delaying release shifts it by one tick. Each complete three-door turn pays the two face directions equally. The unfinished turns in the six local books reproduce the measured circulation exactly. This establishes a transient work current at the flank. Identifying a transverse electromagnetic field would require an independently calibrated field observable or its coupling to matter. [Independent dated-current reader](read.py)
+
+Run `python3 -IBS read.py` and `python3 -IBS spectrum.py` to verify the records. In the native environment, `acquire.py`, `pulse.py` and `boundary.py` reproduce the three respective archives.

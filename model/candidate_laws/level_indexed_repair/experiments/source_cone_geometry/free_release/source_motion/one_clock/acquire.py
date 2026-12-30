@@ -13,7 +13,7 @@ load = BASE["M"]["load"]
 TURNS = 10
 
 
-def capture(width, doses):
+def capture(width, doses, *, add_source_neighbours=False):
     old = load(HERE.parent / "leg_times/books.json.gz")[str(width)]
     sources = old["sources"]
     donor = BASE["LAB"]["ORIGINAL"]["rows"]["C3"]["donor"]
@@ -32,6 +32,12 @@ def capture(width, doses):
             motor_grant = 3 * TURNS + 1 - int(opening.stock[loc(motor)])
             ports = register(motor)["doors"]
             members = [sources[1], x, y, o, f]
+            buyers = members.copy()
+            if add_source_neighbours:
+                for home in register(sources[1])["doors"]:
+                    assert home is not None
+                    if home not in buyers:
+                        buyers.append(home)
             assert x in ports and motor not in members and None not in ports
 
             def step(bank, log):
@@ -149,11 +155,9 @@ def capture(width, doses):
                 finish(survey, ledger)
                 return {"book": words(bank, survey), "retired": ledger[len(log) :]}
 
-            watched = sorted(
-                set(members).union(*(register(s)["doors"] for s in members))
-            )
+            watched = sorted(set(buyers).union(*(register(s)["doors"] for s in buyers)))
             zero = purchase(None, 0)
-            cols = {str(n): {str(b): purchase(b, n) for b in members} for n in doses}
+            cols = {str(n): {str(b): purchase(b, n) for b in buyers} for n in doses}
             visited = set(watched) | set(map(int, zero["book"]))
             for group in cols.values():
                 for item in group.values():
