@@ -35,11 +35,13 @@ def charts(bank, pos, pages):
                 for group in (bank.near, bank.priority)] for u in pages}
 
 
-def run(key, old, when, reverse, meter=None):
+def run(key, old, when, reverse, meter=None, *, remount=None):
     opening, _, pos = scene(key)
     extra = None
     if meter is not None:
         opening, pos, extra = meter(opening, pos)
+    if remount is not None:
+        opening, pos = remount(opening, pos)
     a, d = old["donors"]
     x, y = old["inner"][3], old["trap"]
     witness = old["path"][-2]

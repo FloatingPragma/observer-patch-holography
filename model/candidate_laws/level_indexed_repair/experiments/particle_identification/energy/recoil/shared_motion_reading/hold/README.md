@@ -54,6 +54,16 @@ These totals count exact finite comparisons, including both lanes and both prior
 
 [The weak pair as a probe](WEAK.md) compares a single phase with a composite detector on the same four fork orders. It gives an exact input bound for the paper's supplied commands. [Transfer plan](LEVEL_PLAN.md).
 
+## How much of the sphere does the experiment use?
+
+The [complete Level 4 replay](full.py) constructs all 5,120 homes and both registers per home. Give each working register one unit, match the prepared holdings and ready doors on the guides, and set the trial's receiving order. The exterior has no surplus. On this independent geometry all 48 original releases and the 12 selected long-pilot, three-contact marker releases reproduce every science ticket and every purchased job in their Level 202 counterparts. The inferred choices of payer and the marker readings agree.
+
+A [separate contact check](depth.py) covers all 206 archived trials, including the two callers in the echo comparisons. Their 70 reporting addresses and all their neighbours occupy 108 registers. Hold the register numbers fixed. At each level from 4 through 202 every side has the same neighbour, reciprocal side and rank among possible senders for the prescribed priority. None of those sites is a collector, a source of labels or a protected reader. Even a silent neighbour matters because it can change an incoming slot.
+
+For these matched preparations the same initial issues give the same ordered receipts. The laboratory triggers use only those matched events. Copying each prescribed intervention therefore preserves the next issues and the next receipts. Induction carries this through clearance and through the independent job and echo purchases. This is a finite transfer argument for the other levels. It does not count them as extra runs. At Level 3, side zero of 2000 goes to 2313 instead of 1833, breaking the named long pilot. Other placements remain possible. Neither the prevalence of this pattern in ordinary traffic nor a physical scaling of mass or time follows.
+
 ## Reproduce
 
 Run `python -IBS read.py`, `python -IBS orders.py` and `python -IBS answer.py` here for the ticket, assignment and price checks. Run `python -IB acquire.py`, `python -IB side.py` and `python -IB echoes.py` in the native scientific environment to regenerate and compare every archive. The [tests](../../../../../../test_clocked_target.py) pin the uncompressed records and check the original echo acquisition too.
+
+Run `python -IBS weak.py` and `python -IBS depth.py` for the code and contact checks. Run `python -IB full.py` in the same native environment for the complete small sphere.

@@ -20,6 +20,11 @@ READERS = (
     "energy/rest_pair/optical_x/common_radar/work/read.py",
     "photon/static_response/six_ranges/work/echo_clock/read.py",
     "energy/recoil/shared_motion_reading/echo_clocks/read.py",
+    "energy/recoil/shared_motion_reading/hold/read.py",
+    "energy/recoil/shared_motion_reading/hold/orders.py",
+    "energy/recoil/shared_motion_reading/hold/answer.py",
+    "energy/recoil/shared_motion_reading/hold/weak.py",
+    "energy/recoil/shared_motion_reading/hold/depth.py",
     "energy/recoil/shared_motion_reading/echo_clocks/third_port/read.py",
     "energy/recoil/shared_motion_reading/echo_clocks/third_port/transfer/read.py",
     "photon/static_response/mass_support/charged_probe/packet/portable_reading/bank_test/reciprocal/read.py",
@@ -420,6 +425,10 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "energy/recoil/shared_motion_reading/hold/acquire.py",
+    "energy/recoil/shared_motion_reading/hold/side.py",
+    "energy/recoil/shared_motion_reading/hold/echoes.py",
+    "energy/recoil/shared_motion_reading/hold/full.py",
     "photon/polarization/flight_analyser/complementary/passive/late_axes/incidence/acquire.py",
     "photon/polarization/flight_analyser/complementary/passive/late_axes/incidence/wide.py",
     "energy/rest_pair/optical_x/incident_burst/acquire.py",

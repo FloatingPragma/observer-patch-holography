@@ -27,6 +27,8 @@ def test_readings():
         "short classification": 24, "long separated": 16,
     }
     answers = run_path(str(HERE / "answer.py"))["check"]()
+    depth = run_path(str(HERE / "depth.py"))
+    assert depth["check"]() == (206, 70, 108)
     assert len(answers) == 14
     assert answers["through/0/late"] == (["driver"], [1, 1], [3, 3])
     assert answers["through/0/early"] == (["target"], [1, 1], [3, 3])
@@ -60,7 +62,9 @@ def test_books():
 
 
 @pytest.mark.skipif(sys.platform != "linux", reason="Native Linux replay")
-@pytest.mark.parametrize("file", ["acquire.py", "side.py", "echoes.py", "../echo_clocks/acquire.py"])
+@pytest.mark.parametrize("file", [
+    "acquire.py", "side.py", "full.py", "echoes.py", "../echo_clocks/acquire.py",
+])
 def test_clearance_and_replay(file):
     subprocess.run([sys.executable, "-IB", str(HERE / file)], check=True)
 
