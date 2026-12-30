@@ -1,0 +1,3 @@
+# Date the last detector intake without changing priority
+
+Use the marked clock unchanged and give its last science payer P a third, distinguishable mark. After W receives S tick 12 let W buy one ordinary job from its next door, which points to S. Retire that payment at S. Predict that S reads this W ticket before the science from P, then W receives P's mark on S tick 13. Sending the question a tick early could itself copy W's earlier J/X marks onto S tick 12; P's independent mark should still arrive at 13. Withhold V's actual release to challenge that identification. Repeat on the direct and X-returned coasts without changing either W's or S's inlet order.
