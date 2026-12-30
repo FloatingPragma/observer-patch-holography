@@ -13,7 +13,7 @@ HERE = Path(__file__).resolve().parent
 LAB = run_path(str(HERE.parent / "acquire.py"))["LAB"]
 
 
-def measure(seed, reverse, panel):
+def make_opening(seed, reverse, panel):
     mesh = LAB["prepare"](2, seed=seed, reverse_priority=reverse)
     sites, sink = panel["sites"], panel["sink"]
     assert mesh.sink == sink and sites == [0, *sorted(map(int, mesh.near[0]))]
@@ -28,7 +28,7 @@ def measure(seed, reverse, panel):
         priority[u, : len(peers)] = peers
         assert near[u].tolist() == panel["doors"][str(u)]
         assert priority[u].tolist() == panel["incoming"][str(u)]
-    bank = LAB["Settlement"](
+    return LAB["Settlement"](
         replace(
             mesh,
             active=active,
@@ -39,38 +39,39 @@ def measure(seed, reverse, panel):
         )
     ).advance()
 
-    def pay(bank, u):
-        assert bank.settled and not bank.mask.any()
-        child = LAB["reserve"](bank, {u: 1})
-        version = int(bank.credit[u] + bank.debit[u])
-        prev = child.funding_log.get((u, version), ())
-        LAB["advance_reserved"](child, {u: 1})
-        assert child.funding_log[u, version] == prev + (1,)
-        assert child.settled and not child.remaining
-        assert not any(
-            getattr(child, a).any() for a in ("mask", "page", "offer", "ack")
-        )
-        words = {
-            str(h): child.words(h)[int(bank.credit[h] + bank.debit[h]) :]
-            .tobytes()
-            .hex()
-            for h in sites
-        }
-        return child, dict(
-            payer=u,
-            units=1,
-            words=words,
-            loss=int(child.stock[sink] - bank.stock[sink]),
-            credit=bank.credit[sites].tolist(),
-            debit=bank.debit[sites].tolist(),
-        )
 
+def pay(bank, u, sites):
+    assert bank.settled and not bank.mask.any()
+    child = LAB["reserve"](bank, {u: 1})
+    version = int(bank.credit[u] + bank.debit[u])
+    prev = child.funding_log.get((u, version), ())
+    LAB["advance_reserved"](child, {u: 1})
+    assert child.funding_log[u, version] == prev + (1,)
+    assert child.settled and not child.remaining
+    assert not any(getattr(child, a).any() for a in ("mask", "page", "offer", "ack"))
+    words = {
+        str(h): child.words(h)[int(bank.credit[h] + bank.debit[h]) :].tobytes().hex()
+        for h in sites
+    }
+    return child, dict(
+        payer=u,
+        units=1,
+        words=words,
+        loss=int(child.stock[bank.a.sink] - bank.stock[bank.a.sink]),
+        credit=bank.credit[sites].tolist(),
+        debit=bank.debit[sites].tolist(),
+    )
+
+
+def measure(seed, reverse, panel):
+    bank = make_opening(seed, reverse, panel)
+    sites = panel["sites"]
     out = []
     for i, original in enumerate(panel["sequence"]):
         shots, ends = {}, []
         for name, first, last in (("late", 7, 0), ("early", 0, 7)):
-            midpoint, a = pay(bank, first)
-            end, b = pay(midpoint, last)
+            midpoint, a = pay(bank, first, sites)
+            end, b = pay(midpoint, last, sites)
             ends.append(end)
             shots[name] = [a, b]
         for field in ("stock", "hand", "sent", "credit", "debit", "mask", "start"):
@@ -79,7 +80,7 @@ def measure(seed, reverse, panel):
         assert shots["late"][0] == panel["cases"][i]["blank"]["probes"]["7"]
         assert shots["early"][1] == panel["cases"][i]["one"]["probes"]["7"]
         out.append(shots)
-        bank, step = pay(bank, 0)
+        bank, step = pay(bank, 0, sites)
         assert step == original
     return out
 
