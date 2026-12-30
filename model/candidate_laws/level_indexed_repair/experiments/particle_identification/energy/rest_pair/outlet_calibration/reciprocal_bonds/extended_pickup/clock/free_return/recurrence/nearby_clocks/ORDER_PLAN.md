@@ -1,0 +1,5 @@
+# Can an early clock comparison predict a later order?
+
+Keep the registered two-contact instruments and k = 6/5. For each eight-receipt trial in the original gravity flights, the max-six funding experiment, the genuine B experiment and the one-grant complete spheres, reveal the chronological prefix through the second receipt at both homes. Use just the order of the named events available by that cut to constrain the relative origin. Never fit the origin from a later order. If the prefix rules out the conversion, count it as an early rejection.
+
+For each pair of later events, one at each home, give the decoder their two accumulated neighbourhood readings and the earlier constraint. Predict the order only if every allowed origin gives the same order. Compare with the withheld order from the signed flight. Report correct, incorrect and undecided pairs, including traces with no remaining cross-home pair. The inputs are group readings reconstructed at identified events from the paid flight. This tests deductions from those readings once supplied; measuring them with a separate time source is an additional experiment.
