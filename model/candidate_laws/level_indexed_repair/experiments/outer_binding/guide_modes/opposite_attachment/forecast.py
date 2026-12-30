@@ -59,4 +59,13 @@ if __name__ == "__main__":
     for level in (3, 202):
         for source in (9, 21):
             windows = forecast(books(level), source)
-            print(level, source - 15, "first", windows[0], "twelfth", windows[-1], "count", 12)
+            print(
+                level,
+                source - 15,
+                "first",
+                windows[0],
+                "twelfth",
+                windows[-1],
+                "count",
+                12,
+            )
