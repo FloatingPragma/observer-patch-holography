@@ -2,6 +2,8 @@
 
 **Yes. On Level 202 register 3752559 has exactly the same four entries in both runs. Twelve later observers can each tell the runs apart.** Only two unmarked payments cross the boundary, both from 3752556 to 3752559. The inlet has no local record of the difference in separation. The two paths it pays turn that difference into a receipt order that later detectors can read.
 
+A [second capture probes the first](PAGES.md). Two late readers recover the date of the same original page even when all new payment bytes agree.
+
 This is level-indexed repair v0.1. The final law remains open. The [earlier single-payment flight](../turns/controller_crossover/joined_flight/README.md) lost the source distinction after a junction. Here the source and guide are new. The transmitted bit identifies a choice between two preparations. It establishes no spin, electric charge or rest energy.
 
 [Plan](INLET_PLAN.md) · [Layout](inlet.py) · [Native releases](inlet_acquire.py) · [Books](inlet.json.gz) · [Independent replay](inlet_read.py)

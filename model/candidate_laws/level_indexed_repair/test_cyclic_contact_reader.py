@@ -202,6 +202,18 @@ def test_only_one_counter_setting_transfers_to_every_opening():
         reader["LAB"]["audit"](mount, data["offsets"]["00"]["ABBB"], "ABBB", False, (0, 1))
 
 
+def test_fresh_copies_agree_on_the_catcher_credit_even_with_identical_words():
+    reader = runpy.run_path(str(ROOT.parent / "free_pair/page_read.py"))
+    reader["check"]()
+    data = reader["load"]("pages.json.gz")["202"]
+    a, b = [data["cases"][f"30/11/{x}/V"][0]["W"][1]["4080859"] for x in "AB"]
+    assert a == ["3d38", {"3": [4178739, 1]}]
+    assert b == ["3d38", {"3": [4178739, 2]}]
+    b[1] = a[1]
+    with pytest.raises(AssertionError):
+        reader["audit"](202, data, reader["load"]("inlet.json.gz")["202"])
+
+
 def test_two_payments_through_one_inlet_and_no_second_channel():
     import gzip
     import json

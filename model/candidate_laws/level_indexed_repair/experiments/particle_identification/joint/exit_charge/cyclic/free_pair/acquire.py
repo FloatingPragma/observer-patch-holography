@@ -59,7 +59,7 @@ def pair_runs(level, labels):
         yield key, hands, src, ends, present
 
 
-def collect(level, width=1, *, chart=pair_mount, menu=pair_runs):
+def prepare_chart(level, width, chart):
     if level == 202:
         labels = chart(level, contacts)
         base, loc = collar(labels, width)
@@ -87,6 +87,12 @@ def collect(level, width=1, *, chart=pair_mount, menu=pair_runs):
             physical = near(u)
         roster[str(u)] = physical
     reverse = np.sort(base.priority, axis=1)[:, ::-1].copy()
+    return base, labels, loc, roster, reverse
+
+
+def collect(level, width=1, *, chart=pair_mount, menu=pair_runs):
+    base, labels, loc, roster, reverse = prepare_chart(level, width, chart)
+    inverse = {loc(u): u for u in labels.values()}
     cases = {}
     for key, hands, src, ends, present in menu(level, labels):
         stock = base.stock.copy()
