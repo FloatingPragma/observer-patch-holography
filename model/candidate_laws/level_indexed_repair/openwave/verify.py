@@ -20,6 +20,17 @@ def run():
         assert sha256((HERE / filename).read_bytes()).hexdigest() == digest, filename
     for script in (
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/retained_grant/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/work_range/bundles/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/illumination/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/ray_map/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/ray_map/geometry/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/ray_map/continuous/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/continuous/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/entropy.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/retained_source/overlap/pages/mixtures/source/phase_channel/boundary_probe/six_histories/work_survey/fixed_guide/volume_slice/joint_records/paid_marks/two_jobs/intervals/held_reference/product/regional_cut/optical_area/active_radar/markers/sky_survey/solid_angle/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/retained_source/overlap/pages/mixtures/source/phase_channel/boundary_probe/six_histories/work_survey/fixed_guide/volume_slice/joint_records/paid_marks/two_jobs/intervals/held_reference/product/regional_cut/optical_area/active_radar/markers/sky_survey/solid_angle/radar.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/read.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/read.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/exterior/read.py",

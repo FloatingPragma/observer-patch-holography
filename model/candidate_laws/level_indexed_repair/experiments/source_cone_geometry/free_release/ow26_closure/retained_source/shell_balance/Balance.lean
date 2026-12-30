@@ -133,6 +133,40 @@ theorem same_budget_counts {base budget : V → ℤ} {door : V → ℕ → V} {n
 assert_no_sorry funded_legal
 assert_no_sorry same_budget_counts
 
+/-- Count first fills of selected working homes and numbered terminal issues. -/
+def terminalTally (base budget : V → ℤ) (door : V → ℕ → V)
+    (n : V → ℕ) (homes : Finset V) (outlet : V → ℕ → Bool) : ℤ :=
+  (∑ v ∈ homes, (balance (fun w => base w + budget w) door n v - base v)) +
+  ∑ u, (((Finset.range (n u)).filter (fun k => outlet u k = true)).card : ℤ)
+
+/-- Each source grant has one measured terminal record. -/
+def sourceHits {q : ℕ} (selected : Fin q → Bool) : ℤ :=
+  ((Finset.univ.filter (fun i => selected i = true)).card : ℤ)
+
+/-- Subtract the source's own bins from the total in each funding order. -/
+theorem terminal_probe_contrast {base budget : V → ℤ} {door : V → ℕ → V} {n m}
+    (early : Staged base door budget n) (late : Staged base door budget m)
+    (stableLate : ∀ v, 0 < n v → balance (fun w => base w + budget w) door m v ≤ 1)
+    (stableEarly : ∀ v, 0 < m v → balance (fun w => base w + budget w) door n v ≤ 1)
+    (homes : Finset V) (outlet : V → ℕ → Bool) {q : ℕ}
+    (before after : Fin q → Bool) :
+    let delta := (terminalTally base budget door n homes outlet - sourceHits before) -
+                 (terminalTally base budget door m homes outlet - sourceHits after)
+    delta = sourceHits after - sourceHits before ∧ |delta| ≤ (q : ℤ) := by
+  obtain rfl := same_budget_counts early late stableLate stableEarly
+  dsimp only
+  have count (f : Fin q → Bool) : 0 ≤ sourceHits f ∧ sourceHits f ≤ (q : ℤ) := by
+    have h := Finset.card_le_card (Finset.filter_subset (fun i => f i = true) Finset.univ)
+    simp only [Finset.card_univ, Fintype.card_fin] at h
+    unfold sourceHits
+    omega
+  obtain ⟨_, _⟩ := count before
+  obtain ⟨_, _⟩ := count after
+  rw [abs_le]
+  omega
+
+assert_no_sorry terminal_probe_contrast
+
 /-- Every home that has issued at least once retains at least one unit. -/
 theorem retained {s : V → ℤ} {door : V → ℕ → V} {n : V → ℕ} (run : Legal s door n) :
     ∀ w, 0 < n w → 1 ≤ balance s door n w := by
