@@ -43,6 +43,7 @@ def run():
         "../experiments/collective_current/phase_transport/radiated_phase/capture_work/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/capture_work/support.py",
         "../experiments/collective_current/phase_transport/radiated_phase/chronology/read.py",
+        "../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/ordinary/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/ordinary/symbol_range/read.py",
         "../experiments/particle_identification/photon/static_response/mass_support/ordinary/read.py",

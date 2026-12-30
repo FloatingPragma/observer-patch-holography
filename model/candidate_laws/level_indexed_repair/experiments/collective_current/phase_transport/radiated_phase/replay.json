@@ -40,6 +40,15 @@
       "reading": "Both wide windows reproduce the discrepancy with linear addition for this observable.",
       "values": [{"label":"Joint minus singles plus blank","value":"+2, −1"}],
       "evidence": "README.md"
+    },
+    {
+      "label": "Date the second crest on another clock",
+      "substrate": "The short and long trains each launch two prepared pulses. The receivers pay neighbours as both pulses pass.",
+      "observer": "64157 measures the interval between its two crests. At 62737, count payments out of a fixed door from the first crest. Adding the interval from 64157 predicts the counter at the second crest.",
+      "clock": "For immediate releases the first crest at 62737 reads four outgoing payments. The next crest reads six or eight. A delayed release moves each reading one payment later.",
+      "reading": "On the short train, the intervening trough and the second crest both read six on the outgoing counter. The pulse detector distinguishes them. A timed round trip is still needed to compare with the radar standard.",
+      "values": [{"label":"Incoming gaps at 64157","value":"2 or 4"},{"label":"Predicted outgoing dates at 62737","value":"6 or 8"}],
+      "evidence": "crest_clocks/README.md"
     }
   ]
 }
