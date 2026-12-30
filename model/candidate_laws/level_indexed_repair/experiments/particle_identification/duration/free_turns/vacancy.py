@@ -25,7 +25,7 @@ def opening(level, seed, detour, first, spare):
     a.stock[7] += spare
     a.stock[4] = 5
     assert a.bea == 7
-    return a, sorted({*doors, 0, 4, t+1, 2*t+3, 2*t+24})
+    return a, sorted({*doors, 0, 4, t+1, 2*t+1, 2*t+6, 2*t+3, 2*t+24})
 
 
 def capture(a, sites, reverse):
