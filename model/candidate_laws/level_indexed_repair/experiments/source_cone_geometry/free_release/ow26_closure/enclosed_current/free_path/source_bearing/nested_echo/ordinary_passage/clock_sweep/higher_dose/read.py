@@ -34,6 +34,18 @@ def main():
     sample = BASE["records"](HERE.parent / "books.json.gz")["35/2"]
     ports = [op-3 for op in bytes.fromhex(sample["books"]["35"]) if op >= 3]
     assert [roster[35][1][rank] for rank in ports] == [18, 52, 56, 18]
+    prep = BASE["PASSAGE"]["PREP"]
+    free = prep["FREE"]
+    law = next(p for p in HERE.parents if (p / "three_phase.py").exists())
+    bright = run_path(str(law / "three_phase.py"))["bright"]
+    prior = prep["BASE"]["source_pages"](
+        prep["BASE"]["load_file"](free.parent / "books.json.gz")["202/1477"],
+        prep["BASE"]["load_file"](free.parent / "projected/neighbours.json.gz")["202/1477"], 5, 96)
+    previous = sum(op >= 3 for op in bytes.fromhex(prior["35"]))
+    assert previous == 31
+    for credit, position in zip(range(previous+2, previous+5), (0, 1, 2)):
+        assert [k for k in range(3) if bright(0, credit, 1, k)] == [position]
+        assert credit // 3 == 11
     ratios = [Fraction(at35[ports[3]], at35[ports[2]]) for at35, _ in CLOCKS]
     assert ratios == [3, 4]
     print("35's last two local gaps on the preserved flight have competing ratios 3 and 4.")
