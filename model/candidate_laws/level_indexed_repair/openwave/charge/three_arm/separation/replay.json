@@ -1,0 +1,36 @@
+{
+  "id": "three-catches-common-receiver",
+  "title": "Does the signed reading follow the removable catch?",
+  "rows": ["OW-01", "OW-12"],
+  "preparation": "After 57 working payments, three separate catchers each offer a one-grant saving. Their independently calibrated local stock readings are negative, zero and positive.",
+  "scope": "One common work detector and the earlier 85-station ternary meter on two prepared Level 202 collars. Electrical charge still requires a separately identified interaction.",
+  "frames": [
+    {
+      "label": "Choose one of three priced deposits",
+      "substrate": "Three sources pay at 32670726. Two junctions distribute the work to three vacant stops.",
+      "observer": "At each stop a named payee confirms the first affordable job. Direct placement at the same stops gives the same three local prices.",
+      "clock": "Each catcher already signed its first receipt before its price was tested.",
+      "reading": "One additional grant makes a caught stop pay. A vacancy requires two.",
+      "values": [{"label":"Original working payments","value":"57"},{"label":"Each stop, catch / blank","value":"1 / 2"},{"label":"Three local residues","value":"−1, 0, +1"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Send the work to a common receiver",
+      "substrate": "Three guide paths end with 32676882 paying 32676893. Let the selected release clear without further funding.",
+      "observer": "The junction saves one grant on two jobs for each release. The common receiver signs the same first ticket on each unmarked preparation. Withdrawing the chosen deposit before launch leaves it silent.",
+      "clock": "The common receiver compares its first receipt from the same junction. Three independently attached marks give three distinguishable answers.",
+      "reading": "The receiver's work and local stock residue agree on all three transported preparations.",
+      "values": [{"label":"Path lengths","value":"5, 3, 3"},{"label":"Residue at junction","value":"+1 for all"},{"label":"Residue at receiver","value":"0 for all"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Include the guide's receipts",
+      "substrate": "Price the working holdings and first ready door independently on each of the nine guide stations.",
+      "observer": "Adding the observed door changes to the final stock reading recovers the initial signed increment on each entire guide.",
+      "clock": "The first paid challenge on a copy reveals its station's ready door at the selected cut.",
+      "reading": "The conserved measurement belongs to the whole measured preparation. A new test must identify the electrical response of the separately addressed product.",
+      "values": [{"label":"Guide stations","value":"9"},{"label":"Boundary checks per release","value":"512"},{"label":"Full-route residues","value":"−1, 0, +1"}],
+      "evidence": "README.md"
+    }
+  ]
+}

@@ -19,10 +19,14 @@ def run():
         digest, filename = entry.split("  ", 1)
         assert sha256((HERE / filename).read_bytes()).hexdigest() == digest, filename
     for script in (
+        "../experiments/collective_current/phase_transport/half_rate/read.py",
+        "../experiments/collective_current/phase_transport/orbit_work/read.py",
         "charge/check_halves.py",
         "charge/reversed_work/read.py",
         "charge/reversed_work/source_donors/read.py",
+        "charge/reversed_work/crossed_catch/read.py",
         "charge/three_arm/read.py",
+        "charge/three_arm/separation/read.py",
         "../experiments/outer_binding/source_rank/one_turn/cards.py",
         "../experiments/particle_identification/photon/recurrence/mutual_dates/cards.py",
         "../experiments/particle_identification/pair_capture_work/central_source/recurring/read.py",
@@ -50,6 +54,7 @@ def run():
         "pair_release/transient_work/read.py",
         "../experiments/particle_identification/photon/static_response/mass_support/one_grant/second_release/cards.py",
         "charge/single_parent_preparation/cards.py",
+        "charge/single_parent_preparation/pair_totals/read.py",
         "charge/returned_commands/cards.py",
         "charge/returned_commands/interference/read.py",
         "../experiments/energy_closure/source_ratio/read.py",

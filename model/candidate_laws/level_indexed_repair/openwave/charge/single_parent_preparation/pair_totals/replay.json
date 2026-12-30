@@ -1,0 +1,36 @@
+{
+  "id": "six-catchers-pair-totals",
+  "title": "What can six pair measurements tell six catchers?",
+  "rows": ["OW-01", "OW-12"],
+  "preparation": "Two grants from observer 33363969 fill two outer catchers. At each selected opening their local payment histories also match separate single launches on disjoint wings.",
+  "scope": "Two Level 202 collars and two receipt priorities. Each funded job has a locally witnessed payer and payee. Electrical and colour readings require their own calibration on the products.",
+  "frames": [
+    {
+      "label": "Choose two catchers from six",
+      "substrate": "Select a two-grant flight for each pair, with two separately acquired solo controls. Offer one grant toward a first job at every catcher.",
+      "observer": "Every pair of destinations occurs among the openings that match the two solo books away from the parent. Two deposits pay two jobs, a single deposit pays one, and a blank pays none.",
+      "clock": "The catcher records a first science credit before attempting the job. Its payee confirms the transfer.",
+      "reading": "The six within-triangle pair totals will calibrate a reader for the remaining nine.",
+      "values": [{"label":"Distinct pairs","value":"15"},{"label":"Training pairs","value":"6"},{"label":"Held pairs","value":"9"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Predict nine new job totals",
+      "substrate": "Make the grant offers only at catchers 0, 2 and 4. Train on the two triangles and predict all nine crossed pairs.",
+      "observer": "Two held pairs paid no job, five paid one and two paid two. Reversing the set of offers changed four held readings.",
+      "clock": "Each job counts only when the named payee records the catcher's issue.",
+      "reading": "All nine predictions matched at both receipt priorities and both collar widths.",
+      "values": [{"label":"Correct forecasts","value":"9 / 9"},{"label":"Held counts at 0, 1, 2 jobs","value":"2, 5, 2"},{"label":"Changed by reversing offers","value":"4"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Check what a common pair total can hide",
+      "substrate": "For each pair, pool the two verified solo preparations in equal numbers. Offer all six first jobs on both shots.",
+      "observer": "Every pair pays one job, yet each addressed endpoint alternates between paying zero and paying one. No half-job was delivered.",
+      "clock": "The work probes retain each individual issue and its payee's receipt on fresh copies.",
+      "reading": "Sharp, transferable charges on two triangles could be inferred from six electric totals. An equal pair total and matching individual averages alone permit correlations. The native jobs measure work.",
+      "values": [{"label":"Common total per solo","value":"1"},{"label":"Endpoint mean","value":"1/2"},{"label":"Measured half-jobs","value":"0"}],
+      "evidence": "README.md"
+    }
+  ]
+}

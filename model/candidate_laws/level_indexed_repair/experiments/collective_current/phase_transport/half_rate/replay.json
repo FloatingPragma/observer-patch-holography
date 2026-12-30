@@ -1,0 +1,36 @@
+{
+  "id": "half-rate-orbit",
+  "title": "Which clock ticks carry the returning signal?",
+  "rows": ["OW-03", "OW-30"],
+  "preparation": "Two real payments made early on prepared four-stripe traffic. Release every hold and let ordinary repair settle without a further grant.",
+  "scope": "A recurring phase on local receipt clocks. The physical rest energy, frequency in physical units and dispersion relation remain open.",
+  "frames": [
+    {
+      "label": "Listen on alternating ticks",
+      "substrate": "Pay 65178 → 65183 → 65180 using stock already on the guide. Observer 65180 counts receipts from a separate neighbour, 65157.",
+      "observer": "65180 records whether a second neighbour paid in the same intake. Its own next issue closes the reading.",
+      "clock": "Each local tick is one actual receipt from 65157.",
+      "reading": "The first four ticks read 0, 1, 0, 1. Making the two early payments on the opposite part of the circuit reverses those answers.",
+      "values": [{"label":"First release","value":"0101"},{"label":"Opposite release","value":"1010"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Predict three other observers",
+      "substrate": "Reveal the first bit from 65180 on a single-release trial. Three separated stations each watch their own clock payer and a specified second inlet.",
+      "observer": "65176 and 65166 start opposite to 65180. Observer 65178 starts the same. Every later bit flips while the calibrated traffic persists.",
+      "clock": "The station books are compared by their local tick ordinals from release.",
+      "reading": "The first bit predicts every enrolled later reading on complete Level 5 and both Level 202 collars, including rotated guides and changed receiving priorities.",
+      "values": [{"label":"Level 5","value":"168 / 168"},{"label":"Level 202","value":"360 / 360"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Apply both preparations",
+      "substrate": "Repeat with neither pair of early payments and with both pairs. The input holdings are the same. No new funding follows release.",
+      "observer": "65180 hears a constant sequence in each control. Its off-circuit clock payer retains the same prefix across all four arms.",
+      "clock": "The single release takes two clock receipts per recurrence. On the finite guide the predicted alternation eventually fails.",
+      "reading": "All four openings buy the same total jobs on each directed contact of a mounting. Their order carries the phase distinction.",
+      "values": [{"label":"Neither","value":"1111"},{"label":"Both pairs","value":"0000"},{"label":"Correct consecutive ticks, single release on 202","value":"15–18"}],
+      "evidence": "README.md"
+    }
+  ]
+}
