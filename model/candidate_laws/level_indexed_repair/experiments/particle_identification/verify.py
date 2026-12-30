@@ -51,6 +51,11 @@ READERS = (
     "joint/free_probe/two_catches/calibration/relaunch/read.py",
     "photon/static_response/carried_circulation/read.py",
     "families/production/two_photons/common_vertex/read.py",
+    "energy/rest_pair/outlet_calibration/reciprocal_bonds/two_sources/read.py",
+    "energy/rest_pair/outlet_calibration/reciprocal_bonds/extended_pickup/clock/free_return/recurrence/read.py",
+    "energy/rest_pair/electric_bridge/read.py",
+    "energy/rest_pair/electric_bridge/redeem.py",
+    "families/production/two_photons/common_vertex/interior_receipts/read.py",
     "families/production/two_photons/common_vertex/source_pages/read.py",
     "families/production/two_photons/common_vertex/source_pages/pair_current/active_probe/read.py",
     "families/production/two_photons/common_vertex/source_pages/pair_current/both_returns/read.py",
@@ -940,6 +945,11 @@ ACQUISITIONS = (
     "joint/free_probe/two_catches/calibration/relaunch/acquire.py",
     "photon/static_response/carried_circulation/acquire.py",
     "families/production/two_photons/common_vertex/acquire.py",
+    "energy/rest_pair/outlet_calibration/reciprocal_bonds/two_sources/acquire.py",
+    "energy/rest_pair/outlet_calibration/reciprocal_bonds/extended_pickup/clock/free_return/recurrence/acquire.py",
+    "energy/rest_pair/outlet_calibration/reciprocal_bonds/extended_pickup/clock/free_return/recurrence/spheres.py",
+    "energy/rest_pair/electric_bridge/acquire.py",
+    "families/production/two_photons/common_vertex/interior_receipts/acquire.py",
     "families/production/two_photons/common_vertex/source_pages/acquire.py",
     "families/production/two_photons/common_vertex/source_pages/pair_current/active_probe/acquire.py",
     "families/production/two_photons/common_vertex/source_pages/pair_current/both_returns/acquire.py",
@@ -1087,6 +1097,7 @@ if __name__ == "__main__":
     if native:
         for script in ACQUISITIONS:
             replay(script)
+        replay("energy/rest_pair/electric_bridge/redeem.py", "--native")
         replay("families/production/two_photons/common_vertex/source_pages/acquire.py", "--reverse-priority")
         replay("joint/field_probe_x/reversible_command/acquire.py", "--current")
         replay("joint/field_probe_x/reversible_command/acquire.py", "--isolated")
