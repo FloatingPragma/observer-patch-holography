@@ -357,6 +357,8 @@ def run():
         "../experiments/outer_binding/guide_modes/opposite_attachment/spectrum.py",
         "../experiments/outer_binding/guide_modes/opposite_attachment/pilot/read.py",
         "../experiments/outer_binding/guide_modes/opposite_attachment/pilot/long/read.py",
+        "../experiments/outer_binding/guide_modes/opposite_attachment/last_job/read.py",
+        "../experiments/outer_binding/guide_modes/opposite_attachment/last_job/reference/read.py",
         "../experiments/outer_binding/guide_modes/paired_buyers/read.py",
         "../experiments/outer_binding/guide_modes/timed/read.py",
         "../experiments/outer_binding/local_work/read.py",

@@ -1,0 +1,88 @@
+{
+  "id": "one-job-returns",
+  "title": "When one paid job returns to its buyer",
+  "rows": [
+    "OW-02",
+    "OW-03",
+    "OW-04",
+    "OW-31"
+  ],
+  "preparation": "Give the far source one deposit. Hold the buyer while the rest clears and leave it exactly one payable job.",
+  "scope": "These are free returns of priced work following preparation. A physical frequency requires a calibrated phase reference.",
+  "frames": [
+    {
+      "label": "Price the release before opening the buyer",
+      "substrate": "The buyer retains two units. Every other working site has at most one.",
+      "observer": "195 on bounded Level 202 and 1323 on complete Level 3",
+      "clock": "The buyer counts signed jobs in its own notebook.",
+      "reading": "The first job needs zero fresh grants and the second needs one. The predicted catcher needs two grants for its next job.",
+      "values": [
+        {
+          "label": "Immediately spendable jobs",
+          "value": "1"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Read seven returns from a single release",
+      "substrate": "Open 1323 after the other working stations have cleared. Follow the single payable excess through ordinary service.",
+      "observer": "1323 records the returns. Observer 580 holds the terminal job on the 535 opening.",
+      "clock": "Each issued payment is matched to the next observer’s receipt.",
+      "reading": "The one release returns at all seven predicted positions before reaching 580 on payment 113. At 580 the same job now costs one fresh grant.",
+      "values": [
+        {
+          "label": "Return ordinals",
+          "value": "2, 14, 16, 22, 54, 78, 96"
+        }
+      ],
+      "evidence": "README.md#five-held-releases"
+    },
+    {
+      "label": "Change one source grant and compare both notebooks",
+      "substrate": "Use 354 or 355 initial grants on the 1091 to 195 guide. Each preparation again leaves one payable job at 195.",
+      "observer": "195 records four returns, 547 receives the terminal payment and 628 listens along the route.",
+      "clock": "195 compares its full local words. The other observers pool their signed tickets.",
+      "reading": "Every word at 195 agrees between the two preparations. The interval between its first two returns contains 60 or 44 transfers. Observer 628 hears only the longer path.",
+      "values": [
+        {
+          "label": "Total transfers",
+          "value": "82 or 66"
+        }
+      ],
+      "evidence": "README.md#a-remote-observer-can-stop-one-of-two-identical-looking-return-trains"
+    },
+    {
+      "label": "Let 628 intercept its first receipt",
+      "substrate": "Hold 628's outgoing job after its first receipt. Reopen the same bank after the price checks.",
+      "observer": "195 counts returns and 547 buys its usual job.",
+      "clock": "The trigger is the first post-release receipt at 628.",
+      "reading": "On the 354 opening the job stays spendable at 628, 195 sees one return and 547 needs two fresh grants. On the 355 opening 195 sees all four returns and 547 needs just one fresh grant.",
+      "values": [
+        {
+          "label": "195’s returns with the gate in place",
+          "value": "1 or 4"
+        }
+      ],
+      "evidence": "README.md#a-remote-observer-can-stop-one-of-two-identical-looking-return-trains"
+    },
+    {
+      "label": "Start a reference with the first science payment",
+      "substrate": "The receipt of 195’s payment opens one reference grant at 240. Its 51-payment route ends through a different inlet at 195.",
+      "observer": "195 reads its three incoming payers after the trigger.",
+      "clock": "Arrival order in 195’s own notebook, starting from the same paid event at 240.",
+      "reading": "The reference reaches 195 before the second science return on the 354 preparation and after it on the 355 preparation. Holding a branch reverses the reading, even with the same funding and route.",
+      "values": [
+        {
+          "label": "354-grant opening",
+          "value": "240, 152, 242"
+        },
+        {
+          "label": "355-grant opening",
+          "value": "240, 242, 152"
+        }
+      ],
+      "evidence": "reference/README.md#both-signals-have-a-witnessed-start"
+    }
+  ]
+}
