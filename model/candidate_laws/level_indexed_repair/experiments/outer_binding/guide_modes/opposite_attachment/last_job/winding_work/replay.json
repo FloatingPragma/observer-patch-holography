@@ -1,0 +1,70 @@
+{
+  "id": "free-job-circulation",
+  "title": "Can six buyers price a circuit made by a freely moving job?",
+  "rows": [
+    "OW-04",
+    "OW-05"
+  ],
+  "preparation": "Capture one payable job at observer 195 on the bounded Level 202 guide. Open the buyer and let the rest of the science proceed without fresh funding. Price the same six-transfer assay on separate copies.",
+  "scope": "The local bills track the released job’s signed circulation through a six-station circuit. A magnetic moment and intrinsic spin still require independent coupling and rotation measurements.",
+  "frames": [
+    {
+      "label": "Price both directions at the same six stations",
+      "substrate": "On the held 653-grant opening, let each central seller buy six ordinary transfers. A fresh grant is supplied only after a refusal.",
+      "observer": "419, 482, 555, 632, 559 and 486 each match their sales to their payees.",
+      "clock": "The first free receipt at 419, from 356. The individual sellers can also start on their own local entry counts.",
+      "reading": "Sum the cumulative price of reaching each previous neighbour twice, then the price of reaching each next neighbour twice. At this first receipt the previous-neighbour basket costs six grants more.",
+      "values": [
+        {
+          "label": "Previous neighbours",
+          "value": "33 grants"
+        },
+        {
+          "label": "Next neighbours",
+          "value": "27 grants"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Follow the same job around and back",
+      "substrate": "Complete the original release, measuring on a fresh copy at each cut. Reopening the source is unnecessary.",
+      "observer": "419 hears 486 on its second receipt, then 482 on its third.",
+      "clock": "The six sellers count their own signed entries. All eighteen locally started assays give the same sale books as the three 419 cuts.",
+      "reading": "The basket difference changes from +6 to −12 and back to +6. Each neighbouring face changes by +3 and then −3 over the same two intervals.",
+      "values": [
+        {
+          "label": "Second receipt, previous versus next",
+          "value": "23 versus 35 grants"
+        },
+        {
+          "label": "Third receipt, previous versus next",
+          "value": "35 versus 29 grants"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Check the held price after clearance",
+      "substrate": "Repeat with three different source deposits and let every science payment clear before the sales.",
+      "observer": "The same six buyers compare their final prices against their own opening.",
+      "clock": "Use the signed sales after clearance on each enrolled release.",
+      "reading": "The central difference stays fixed after one release and shifts in opposite directions after the other two. In those last two trials the job reached the passive collector, so a price difference can outlast the moving job.",
+      "values": [
+        {
+          "label": "584-grant opening",
+          "value": "0 change"
+        },
+        {
+          "label": "650-grant opening",
+          "value": "−12 grants"
+        },
+        {
+          "label": "664-grant opening",
+          "value": "+9 grants"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}
