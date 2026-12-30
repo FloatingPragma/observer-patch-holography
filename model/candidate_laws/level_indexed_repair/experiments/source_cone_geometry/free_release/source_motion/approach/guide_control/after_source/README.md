@@ -40,3 +40,5 @@ For a localized incremental inward acceleration GM/r² at Y, its projection on t
 [Registered protocol](PLAN.md) · [Source, observer and geometry checks](read.py). Run `python3 -ISB read.py` for both doses. With the project environment, run `python -IB acquire.py` with no options, then with `--held`, `--matched` and `--held --matched` to reproduce all four archives.
 
 C and observer 2 have since [timed this source circuit](timed_circuit/README.md). Two complete launch-and-return books at observer 2 agree before three later probes take different exits. One further report from C predicts the exits.
+
+Later measurements test the gravity interpretation on this guide. [Repeated releases and live source prices](repeated_release/README.md) test whether the first turn persists. [Controlled radial releases](radial_control/README.md) measure its direction and time the same probe at two ranges. [Two exterior receivers](exterior_signal/README.md) measure both an arrival door and an elapsed count for a pulse that avoids the source.

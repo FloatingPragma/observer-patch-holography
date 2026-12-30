@@ -29,7 +29,11 @@ The work-ruler survey on the actual arrival cuts gives negative forward projecti
 
 The premises matter. In units with $m=1$, three arrivals with $(E,p)=(5/4,3/4)$ can yield one backward product of the same mass with $(13/12,-5/12)$ and two forward photons with $(4/3,4/3)$ each. They conserve both energy and momentum with the target unchanged. The mass bound needs the same outgoing species. If all of its physical premises could be established for arbitrarily many cycles with the same masses, every positive ratio would be excluded. The finite door recurrence proves that the contact counts recur under the funding protocol. Physical isolation, species identity and common incident velocity remain independent premises. [Checked kinematic implications](RecoilCycle.lean)
 
+[Requiring the same target to survive the middle cut](CUT.md) raises the 32-cycle lower bound on $M/m$ from 96 to 115.882 if the three signs transfer. The argument allows arbitrary transverse recoil. One backward product alone need not give the required total momentum sign.
+
 The [variable-energy test](VARIABLE_BEAM.md) permits an arbitrary incident energy at each event. It uses the measured side bearings and the stronger premise of separate elastic encounters. After 4,096 reversals it bounds the very first target recoil speed.
+
+[Comparing D and R to each other](CONE.md) gives a stronger test if the bearings maintain a common orientation across encounters. All 12,288 contacts then constrain the first recoil. Rotating a chart can preserve every local angle and break this inference.
 
 ### If the projectiles are light
 

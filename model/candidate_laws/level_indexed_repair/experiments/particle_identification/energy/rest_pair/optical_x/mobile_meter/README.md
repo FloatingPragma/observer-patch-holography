@@ -1,5 +1,7 @@
 # The same moving unit reads −1 and then −3 at a second signed detector
 
+[What two independent receivers can follow through the handoff](centre/README.md)
+
 **After the original optical catcher X was emptied, a single surplus travelled to a second laboratory and paid for a further job there.** Eight payments brought it to P (33363969). The ninth took it from P to Y (33360896). On the tenth, Y paid observer 33360903. The second laboratory measures **−1 at P and −3 at Y** on one calibrated instrument. The −3 at Y matches X's original signed response. At the crossing P retains a measurable +2 change in its ready door. [Optical catch and signed standard](../../../../photon/charged_target/converted_pair/CATCH.md) · [Science and controls](books.json.gz)
 
 The source is the actual 1940 flight in each circulation sense. After the catch, four ordinary paid turns prepare the guide and its final outlet. Each priming deposit is collected at its physical payee. One further grant lets X pay its first neighbour. The laboratory then removes the one resident left at X. Every other working pocket starts at or below its reserve of one. Only the receiver of the preceding payment can fund the next one. Each of the ten transfers appears on both participants' local books with its own ordinal. Removing X's resident *before* supplying the release grant leaves the guide silent. Replacing that resident with a local grant before the release reproduces every science ticket. The stored optical and release units are interchangeable for these transactions.
