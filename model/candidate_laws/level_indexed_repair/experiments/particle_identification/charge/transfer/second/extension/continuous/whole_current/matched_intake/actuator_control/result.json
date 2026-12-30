@@ -1,0 +1,45 @@
+{
+  "archive_sha256": {
+    "books": "a0277cf47b24bd521d999e304ff3b6cd558d6a0dfc1ed2c565644c1536c65ea0",
+    "anchors": "803ff784865d51ec3656ae03db8e8665634974954ec7e5a8173c5b842685cee4"
+  },
+  "modes": {
+    "installed": {
+      "matching_native_trials": 64,
+      "implicit_port_commands": 0,
+      "explicit_gateway_zero_response": [
+        1.0,
+        -1.0
+      ]
+    },
+    "muted": {
+      "matching_native_trials": 64,
+      "implicit_port_commands": 0,
+      "explicit_gateway_zero_response": [
+        0.0,
+        0.0
+      ]
+    },
+    "tripwire": {
+      "matching_native_trials": 64,
+      "implicit_port_commands": 0,
+      "explicit_gateway_zero_response": "raised"
+    }
+  },
+  "C_first_receipt": {
+    "unmarked_direct_restored_mixed": [
+      0,
+      0
+    ],
+    "marked_direct_restored_mixed": [
+      0,
+      3
+    ],
+    "marked_AA_AB_BA_BB": [
+      1,
+      3,
+      3,
+      2
+    ]
+  }
+}

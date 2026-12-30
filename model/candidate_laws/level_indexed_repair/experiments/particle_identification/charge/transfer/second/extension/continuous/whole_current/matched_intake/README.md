@@ -52,3 +52,7 @@ Calibrate a binary indication of magnitude three versus zero in source units. Bo
 The first reading realizes the recipient-only account and the second realizes the directional integer account on this finite menu. Both can be reconstructed from C’s identical raw notebook. Consequently one independent magnitude measurement on **either** repeated inlet suffices to choose between these two calibrated predictions if its response is qualified and the assumed current transfers to this preparation. A second origin label or more readings of the same two calibration preparations cannot make that choice. The independently input labels identify the sources of the work; calling either binary indication electric requires a separate coupling measurement.
 
 Run `python3 -IBS anchors.py` and, for native replay, `python3 -IB acquire.py --anchors`.
+
+### What happens after a real replacement?
+
+At C’s second credit a [physical exchange](product_exchange/README.md) preserves every native record while changing which payment the laboratory releases. A [five-observer instrument](working_phase/README.md) distinguishes equal-work inputs at different positions and the same catch under opposite reference settings. A replacement at C restores the entire signed response. The [port-actuator control](actuator_control/README.md) independently detects an explicit command and tests whether that command participated in the matched intake.

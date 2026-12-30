@@ -139,6 +139,72 @@
         }
       ],
       "evidence": "../whole_current/matched_intake/README.md"
+    },
+    {
+      "label": "Give C a real blank replacement",
+      "substrate": "On the repeated-A intake, park V’s marked arrival at C. Empty payer X buys an unmarked transfer to C. Spend the replacement, restore the original, or park both. An independent blank marker can still reach W.",
+      "observer": "On its first credit W hears word 1 from C for either the original or the replacement. Spend the same replacement before C hears from V and W hears word 0 from C.",
+      "clock": "When both units stay parked, W’s first credit comes from the independent marker and W needs one additional grant for its second issue. The two matched spending arms need none.",
+      "reading": "W detects funded work. A later blank payment repeats the mark C saw earlier, even after the original arrival was removed.",
+      "values": [
+        {
+          "label": "Original / late replacement",
+          "value": "C sends 1 / 1"
+        },
+        {
+          "label": "Earlier replacement",
+          "value": "C sends 0"
+        },
+        {
+          "label": "Both held",
+          "value": "marker sends 0"
+        }
+      ],
+      "evidence": "../whole_current/matched_intake/product_exchange/README.md"
+    },
+    {
+      "label": "Test what C’s book can detect",
+      "substrate": "Repeat the matched intakes with the twelve port generators installed, set to zero, and set to stop on any actuator command. Keep the paid tickets and inlet marks fixed.",
+      "observer": "On C’s first credit, unmarked direct and restored-mixed trials both give 0. Marking the two inlets separates the four two-payer preparations in every actuator condition.",
+      "clock": "Outside the payment trial, drive the installed gateway with opposite signs on the same reference. The measured component reverses from +1 to −1. With the generators muted it stays zero.",
+      "reading": "All 192 intake trials match the original reports. The direct calibration detects the installed actuator, but none of the intake payments calls it. An electric response of the received product needs its own measurement.",
+      "values": [
+        {
+          "label": "C’s four marked readings",
+          "value": "1 / 3 / 3 / 2"
+        },
+        {
+          "label": "Installed control",
+          "value": "+1 / −1"
+        },
+        {
+          "label": "Muted control",
+          "value": "0 / 0"
+        }
+      ],
+      "evidence": "../whole_current/matched_intake/actuator_control/README.md"
+    },
+    {
+      "label": "Read a 144-position pointer from five paid doors",
+      "substrate": "Five neighbouring observers report their latest paid directions. Repeated single admissions at C take the pointer through 144 distinct positions. Give it the captured payment, a fresh replacement, or an equal payment at the middle observer.",
+      "observer": "On every one of the six unmarked source preparations, the catch advances the pointer one position. A replacement at C also advances it one, an equal payment at the middle advances it eight, and holding the catch leaves it at zero.",
+      "clock": "After two six-payment reference programs of equal cost, W’s last issue pays C for the positive setting and neighbour 32674377 for the negative. With the catch parked W pays 32674377 in both. Restoring work with a blank replacement restores both answers.",
+      "reading": "The full pointer shifts by +1 or −1 under the two programs. Four supplied payments make a 72-position half-turn, twice returning to zero. The raw readings follow where work enters the pointer, with no measured electric phase.",
+      "values": [
+        {
+          "label": "Distinct positions",
+          "value": "144"
+        },
+        {
+          "label": "Catch / replacement / held",
+          "value": "1 / 1 / 0"
+        },
+        {
+          "label": "Two further inputs (repeat / mixed / repeat)",
+          "value": "7 / 12 / 17"
+        }
+      ],
+      "evidence": "../whole_current/matched_intake/working_phase/README.md"
     }
   ]
 }
