@@ -1,0 +1,36 @@
+{
+  "id": "three-catcher-tag-memory",
+  "title": "Does the middle tag tell the next catcher what to expect?",
+  "rows": ["OW-10"],
+  "preparation": "Six occupied ring homes each face an empty catcher on a bounded Level 202 guide. Opposite entrances or catchers share a tag. Each source tag has two equally used entrances, tested at all 729 door settings.",
+  "scope": "The receivers distinguish three routed-work tags. The test assesses completeness and memory in this apparatus. A neutrino-flavour identification and PMNS measurements remain open.",
+  "frames": [
+    {
+      "label": "Withhold all catches from tag 2",
+      "substrate": "Launch one grant at an entrance. Follow its payments until it first reaches a near catcher.",
+      "observer": "Each ring sender and its catcher sign the same delivery. The six catcher stations sort outcomes into three opposite pairs.",
+      "clock": "Take the first signed ring-to-catcher receipt on each release, using local page order.",
+      "reading": "Column normalization of the first two rows predicts all three held counts. The complete table passes the exact three-mode unitary probability test.",
+      "values": [{"label":"Held tag 2 forecast","value":"392, 280, 786"},{"label":"Measured in 1,458 releases","value":"392, 280, 786"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Launch again through the measured tag",
+      "substrate": "Let the first unit settle. On two separate copies of that bank, launch the next unit from each entrance named by its catcher tag.",
+      "observer": "Read where the second grant enters its first near catcher. Compare the recorded joint counts with two independently prepared stages.",
+      "clock": "The new admission follows clearance of the first release. Each observer keeps all earlier turns and signed pages.",
+      "reading": "From tag 0, the sequence 1 then 0 occurred three times as often as the independent-stage prediction. Every joint count differed from that prediction.",
+      "values": [{"label":"Independent-stage probability","value":"5.16%"},{"label":"Continuing guide","value":"15.57%"},{"label":"Entries differing","value":"27 of 27"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Check what the middle tag forgot",
+      "substrate": "Keep intermediate tag 2 and both possible second entrances. Compare the same final catcher tag after two different original inputs.",
+      "observer": "Compare the fraction of tag-1 catches in the two groups. A matched copy without the earlier door turns tests the guide's contribution.",
+      "clock": "Both histories are read up to their second ring-to-catcher delivery.",
+      "reading": "Even an independently refitted probability for the second stage cannot match both results using only the middle tag. The complete first-flight table also has an exact classical random-shift explanation.",
+      "values": [{"label":"Initial 1, through 2, final 1","value":"227 of 392"},{"label":"Initial 2, through 2, final 1","value":"301 of 786"},{"label":"Second tags changed by the first passage","value":"4,434 of 8,748"}],
+      "evidence": "README.md"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "third-receipt-common-source",
+  "title": "Can a third catcher recognize the same encounter?",
+  "rows": ["OW-08", "OW-09", "OW-24"],
+  "preparation": "Two marked grants meet at observer 33358336. Its side neighbour C has its own separate grant. C buys one job, then ordinary repair runs to settlement.",
+  "scope": "The experiment follows spendable work and a page written where the two sources met. The outside grant is included in the account.",
+  "frames": [
+    {
+      "label": "Compare the same three sales",
+      "substrate": "On one opening C pays the meeting worker. On a matched copy C pays 33358338 directly.",
+      "observer": "32670726, 32676871 and 33358338 each collect one deposit on both copies. 33358338 receives from C each time.",
+      "clock": "33358338 opens its own book at its first receipt and then buys its next job.",
+      "reading": "The payer and price agree. These exterior sales alone leave both routes possible.",
+      "values": [{"label": "Deposits on either preparation", "value": "3"}, {"label": "New grants for the next sale at 33358338", "value": "1"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Read the page carried through the encounter",
+      "substrate": "The original sources carry two different labels. The native repair copies the meeting page along subsequent payments.",
+      "observer": "33358338 receives 33358336’s second receipt page only when C has paid the meeting worker.",
+      "clock": "The page names its author and local receipt 2. The third catcher compares it with the signed record of its first receipt from C.",
+      "reading": "All 63 eligible encounters give the predicted page distinction. Removing one original label preserves the sales and clears that page.",
+      "values": [{"label": "Third catchers holding the meeting page after routing", "value": "63 of 63"}, {"label": "After bypass", "value": "0 of 63"}],
+      "evidence": "README.md#controls-and-domain"
+    },
+    {
+      "label": "Account for the third grant",
+      "substrate": "Withhold only C’s extra grant and release the same two sources again.",
+      "observer": "The original two deposits survive. The third catcher now needs two new grants for the same job.",
+      "clock": "Match the worker’s issues after receipt 2 to the local receipts of its neighbours. Count direct receipts with no paid causal path between them.",
+      "reading": "Three grants emerged at the meeting only when C contributed its own. The third payment can carry information from the meeting even though the two original sources furnished only two units.",
+      "values": [{"label": "Outgoing branches with C’s contribution at the meeting", "value": "3"}, {"label": "After withholding that contribution", "value": "2"}],
+      "evidence": "README.md#what-the-observers-do"
+    }
+  ]
+}
