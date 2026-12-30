@@ -1,5 +1,7 @@
 # One local clock dates a returning unit and reads two stores
 
+The [closing report and independent clock test](witness/README.md) extend this calibration to two more route lengths and recover delays even when both receivers miss marks.
+
 Observer 1950 issues a unit and listens for it through a different door. A separately paid neighbour, 1945, supplies the timing marks. After a local calibration on a two-transfer trip, **one period per pair of transfers predicts every completed trip**. On an independently restored copy a work survey gives the same return date to the nearest mark if the survey boundary stays fixed. [Plan](PLAN.md) · [Aperture control](APERTURE.md)
 
 | Guide and selected store | Paid transfers to first return | Periods at 1950 | Predicted from the wide work survey | Same conversion on a narrower survey |

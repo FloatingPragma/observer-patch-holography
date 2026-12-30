@@ -1,0 +1,92 @@
+{
+  "id": "probe-arrival-order",
+  "title": "Can a moving probe identify which product arrived?",
+  "rows": [
+    "OW-01",
+    "OW-08"
+  ],
+  "preparation": "At the same two-source event, release one caught product and send a separate probe to analyzer 32670734. Read its next two incoming and two outgoing payments.",
+  "scope": "Tests charge identification and pair production. The reporter distinguishes routes under one launch condition. Fresh local funding duplicates every unmarked result.",
+  "frames": [
+    {
+      "label": "Compare opposite readings",
+      "substrate": "The selected paths run 22 and 17 contacts to the same inlet. The probe uses a second inlet.",
+      "observer": "32670734",
+      "clock": "Order of arrivals and payments after the inward drive",
+      "reading": "With 19 probe contacts, the probe enables the first payment B on one route and the second payment C on the other.",
+      "values": [
+        {
+          "label": "22 contacts",
+          "value": "B"
+        },
+        {
+          "label": "17 contacts",
+          "value": "C"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Insert four contacts",
+      "substrate": "Replace a common link by five contacts. Keep the probe source fixed.",
+      "observer": "32670734",
+      "clock": "Two intakes through the same doors",
+      "reading": "Both probes now enable payment B. The earlier writer pages still identify two different products.",
+      "values": [
+        {
+          "label": "26 contacts",
+          "value": "B"
+        },
+        {
+          "label": "21 contacts",
+          "value": "B"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Remove the marks",
+      "substrate": "Repeat on fresh copies with probes of 21 and 22 contacts. T means both inputs arrive before either payout.",
+      "observer": "32670734",
+      "clock": "Two local histories per route",
+      "reading": "The two middle routes look identical. A pair of intake positions alone cannot separate the two preparations here.",
+      "values": [
+        {
+          "label": "17 contacts",
+          "value": "CC"
+        },
+        {
+          "label": "21 or 22",
+          "value": "TT"
+        },
+        {
+          "label": "26 contacts",
+          "value": "BB"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Reverse a prior payment",
+      "substrate": "Reverse one separate payment before the joint release. No payment reaches the guide from that contact.",
+      "observer": "32670734",
+      "clock": "Same two challenge lengths",
+      "reading": "Starting on the other service lane separates all four routes. Suppressing production and paying the selected catcher locally preserves every answer.",
+      "values": [
+        {
+          "label": "17 or 21",
+          "value": "CC or TC"
+        },
+        {
+          "label": "22 or 26",
+          "value": "BT or BB"
+        },
+        {
+          "label": "Replacements",
+          "value": "All agree"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

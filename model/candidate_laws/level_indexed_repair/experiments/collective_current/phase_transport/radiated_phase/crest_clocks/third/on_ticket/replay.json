@@ -58,7 +58,7 @@
       "substrate": "Test nine choices of a single payer at each end against every ordered exchange among 17 stations.",
       "observer": "62737 and 62742",
       "clock": "One constant period per observer with a free offset",
-      "reading": "One pair fits the full calibration record and eleven further records. Two different leg durations still fit every tagged payment.",
+      "reading": "One pair fits the calibration run and eleven other runs. R tick 9 separates two requests. The first reply reaches F before tick 10, so the two travel times together must be under one F period.",
       "values": [
         {
           "label": "F payer",
@@ -69,8 +69,8 @@
           "value": "62737"
         },
         {
-          "label": "Possible leg times",
-          "value": "⅛ or ¼ tick"
+          "label": "Reciprocal leg",
+          "value": "Any time in (0, ½) tick"
         }
       ],
       "evidence": "README.md"
