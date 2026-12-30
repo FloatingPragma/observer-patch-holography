@@ -1,5 +1,7 @@
 # Two groups time the same releases
 
+[Two separately funded clocks](COUNTERS.md) agree on one, two or three pilot payments for every choice of starting doors on their Level 202 preparation. The proof uses the first intake carrying each message and allows a second copy in that intake.
+
 Two waves of fresh messages give [twelve observers a common return interval](CYCLE.md) if delivery times survive order changes and repetition. The [first three messages at observer 0](THREE_DATES.md) and [36 complete-sphere circuits](REVERSALS.md) test the competing claim that each new receipt measures a positive time step.
 
 On seven complete Level 0 openings, [paired returns](CIRCUITS.md) rule out converting reciprocal work length to travel time at one speed with a fixed delay per station. The exclusion holds at every positive integer dose.

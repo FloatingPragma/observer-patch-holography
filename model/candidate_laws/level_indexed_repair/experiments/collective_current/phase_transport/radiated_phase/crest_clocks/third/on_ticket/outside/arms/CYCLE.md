@@ -42,6 +42,8 @@ Express both orders in the proposed comparable units. Let d bound each contact's
 
 As a consistency witness only, date issues in half-service n at 2n and their receipts at 2n + 1. This gives an interval of four at every station. In both orders move the entire second intake at 0 later by one quarter. Its receipts still precede the next issue. Every entry, matched payment and reversal equality survives. Now 0 reads four and a quarter while 10 reads four. Repetition fails on the two incoming contacts at 0. The dates merely exhibit alternatives. An observer never reads the service index. Distinguishing a change of delivery time from a change of clock rate requires a comparison independent of these same transmissions.
 
+The [pilot comparison](COUNTERS.md) tests what two other payers can establish without those duration assumptions.
+
 ## Replay
 
 Run `python -IBS double.py`. With native dependencies run `python -IB double_runs.py`. The [eighteen participating books per run and complete tape digests](double.json.xz) have SHA-256 `e6e6233b0347b0ba25227b959d1aa3aa410c379c09feaf909c6af112743dbcfe` as stored.

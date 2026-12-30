@@ -173,6 +173,26 @@ def test_twelve_local_intervals_need_both_waves():
         reader["comparison"](group, False)
 
 
+def test_competing_copy_and_all_intake_cases():
+    reader = run_path(str(HERE / "intakes.py"))
+    lab, proof = reader["LAB"], reader["PROOF"]
+    lab["check"]()
+    proof["check"]()
+    reader["check"]()
+    chart, trials = proof["load"]()
+    books, _ = trials["19/38/23/36"]
+    assert lab["count"](books["10"], 23) is None
+    assert reader["read"](books["10"], 23) == 3
+    assert reader["read"](books["10"], 25) != 3
+
+    # A copy in the same intake is allowed. A copy one intake earlier is fatal.
+    offers = proof["enclose"](proof["local"](chart), 19, {19: 34, 21: 36, 38: 61})
+    assert proof["valid"](offers, 3, unique=False)
+    assert not proof["valid"](offers, 3)
+    offers[10][2][23].add(16)
+    assert not proof["valid"](offers, 3, unique=False)
+
+
 def test_live_clocks_and_changed_hands():
     run_path(str(HERE / "beat_read.py"))["check"]()
 
