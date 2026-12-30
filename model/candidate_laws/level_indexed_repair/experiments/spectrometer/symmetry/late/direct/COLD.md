@@ -97,3 +97,5 @@ Run `python -IB cold.py` here with NumPy and the native build
 dependencies. [Reader and acquisition](cold.py) · [Books](cold.json.gz).
 Use `--read` for the books alone. The uncompressed JSON has SHA-256
 `08ac19b6e3a134ecdec2a65f15a6c7204810e13fd5f43d571a9494f208fa6598`.
+
+[Replay the selected forecasts, wider control and withheld books in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=next-direct-receipt).

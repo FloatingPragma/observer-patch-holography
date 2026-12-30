@@ -1,0 +1,48 @@
+{
+  "id": "next-direct-receipt",
+  "title": "Can Bea predict Ada’s next payment?",
+  "rows": ["OW-03"],
+  "preparation": "Ada and Bea are neighbours on complete spheres at Levels 0 through 3. They start with four units each. After the opening, ordinary repair pays every job in this experiment.",
+  "scope": "An observer-clock prerequisite. Consecutive groups of receipts give local dates. A frequency carried by matter and a conversion to physical duration remain open.",
+  "frames": [
+    {
+      "label": "Predict the next direct payment",
+      "substrate": "From her own records, Bea checks that Ada has received before, previously spent all her spares, and has two left just after paying Bea. Bea has already paid once and can afford to reach Ada again in her own door order.",
+      "observer": "Bea can now predict another payment from Ada one intake later on each clock. On Level 0, Ada’s tickets 11, 12 and 13 have dates 10, 11 and 12 in Ada’s book and 11, 12 and 13 in Bea’s.",
+      "clock": "Each observer counts a run of consecutive receipts as one intake. The next issue separates it from the next run.",
+      "reading": "Across 64 ordinary settlements, all 3,922 forecasts selected by the receiving observer’s existing records succeeded.",
+      "values": [
+        {"label": "Selected forecasts", "value": "3,922"},
+        {"label": "Correct", "value": "3,922"},
+        {"label": "Advance at each end", "value": "1 intake"}
+      ],
+      "evidence": "COLD.md"
+    },
+    {
+      "label": "Remove the selection rule",
+      "substrate": "Use every consecutive pair of payments in one direction with positive starting credit at the payer. This gives 51,542 comparisons on the same openings.",
+      "observer": "On another Level 0 opening, Ada’s tickets 25 and 26 go from intake 24 to 25 in her book. Bea receives the same tickets at intakes 25 and 27.",
+      "clock": "The two local counts advance by one and two between these matched payments. Both observers can agree which payments they are comparing.",
+      "reading": "The two clocks advance by unequal numbers of intakes in 7,000 comparisons. Success on the selected exchanges leaves their relative rates elsewhere undetermined.",
+      "values": [
+        {"label": "Ada’s elapsed intakes", "value": "1"},
+        {"label": "Bea’s elapsed intakes", "value": "2"},
+        {"label": "Unequal intervals", "value": "7,000 / 51,542"}
+      ],
+      "evidence": "COLD.md"
+    },
+    {
+      "label": "Hide one observer’s book",
+      "substrate": "After settlement, withhold Ada’s book and then Bea’s. The remaining workers compare their own exchanges, including the replies they received from the missing observer.",
+      "observer": "Using the known opening and service rule, the group recovers all 7,000 unequal intervals. On eight fresh openings it also reconstructs each hidden observer’s ordered contact bytes, including the payment labels.",
+      "clock": "The group uses paid records on the surrounding observers’ clocks to place the intakes in order. This reconstruction uses later replies.",
+      "reading": "All 16 withheld contact books match byte for byte. This tests what the observers can recover after the fact about their clock records.",
+      "values": [
+        {"label": "Fresh openings", "value": "8"},
+        {"label": "Exact contact books", "value": "16 / 16"},
+        {"label": "Matching fresh bytes", "value": "38,760"}
+      ],
+      "evidence": "EXTERIOR.md"
+    }
+  ]
+}
