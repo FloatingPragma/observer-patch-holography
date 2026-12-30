@@ -1,0 +1,7 @@
+# Can the clock at 12 be set with an ordinary purchase?
+
+**2a and 2b.** The [reference arms](SOURCE_PLAN.md) gave all three arrival orders. The early reference changed the science history, even on the apparatus with a vacancy at 67. Test removal of the mounted adjustments on the same q97 opening of level-indexed repair v0.1. The final law remains open.
+
+On the quiet preparation, register all 146 stations outside the original 32-transfer path whose books have at least one entry. Buy one new grant at each on a separate copy. Let the law settle freely. Withhold every purchase that changed any original path book. On the remaining copies predict that the original single-unit flight from 27 still matches every signed transfer. Independently launch two at 27. Classify 12's first receipts from 5 and the second from 27 by their order and any intervening issue. Score an exact comparison only if the arms certify independent times to the junction. Check whether each projection preserves the original 32 transfers, and whether both arms give the same reading at 207. Keep failures even when a shorter code at 12 would accept the trial.
+
+One such purchase is the first test. If it gives no independent match, try multiple purchases with a bound on what histories they could possibly change. Preserve zero purchases as the control. Price the inputs, compare both service orders and keep all the later contacts.
