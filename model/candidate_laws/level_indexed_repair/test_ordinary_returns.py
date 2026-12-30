@@ -58,6 +58,36 @@ def test_only_the_six_letters_and_future_ordinals_enter_the_order_call():
         order["calibrate"]("ABBAAA")
 
 
+def test_free_two_arm_comparison_and_ordinary_transfer():
+    directory = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(directory / "coincidence.py"))
+    reader["main"]()
+    # Same payers and order. The intervening issue separates the intakes.
+    assert reader["compare"]([-1, -2, 1, 2, -3], 1, 2) == 0
+    assert reader["compare"]([-1, -2, 1, -3, 2], 1, 2) == -1
+    assert reader["compare"]([-1, -2, 2, -3, 1], 1, 2) == 1
+    scores = run_path(str(directory / "natural.py"))["main"]()
+    assert sum(c["clear"] for c in scores) == 895
+    assert sum(c["paired"] for c in scores) == 84
+    assert sum(c["wrong if included"] for c in scores) == 75
+    assert sum(c["outside with reply"] for c in scores) == 19
+
+
+def test_overlapping_arms_and_two_intervals_with_the_same_receipts():
+    path = Path(__file__).parent / "experiments/particle_identification/duration/free_turns/overlap.py"
+    reader = run_path(str(path))
+    reader["main"]()
+    # A single common mark must survive both copies of the signed ticket.
+    row = {"near": [[1, 2, 2], [0, 2, 2]], "priority": [[1], [0]], "sink": 2, "dose": 1}
+    pair = {"u": 0, "books": {"0": "00", "1": "0301"}}
+    assert reader["signed"](row, pair)[1] == {(0, 0): 0, (1, 0): 1}
+    pair["books"]["1"] = "0b01"
+    with pytest.raises(AssertionError):
+        reader["signed"](row, pair)
+    with pytest.raises(AssertionError):
+        reader["forecast"]([], 2, {}, 0, 4, [])
+
+
 def test_period_witness_and_a_nested_cycle_that_cannot_fit():
     clocks = run_path(str(Path(__file__).parent / "experiments/particle_identification/duration/free_turns/read.py"))
     # Four arrivals at 2 between the first and fourth at 1 are forbidden.

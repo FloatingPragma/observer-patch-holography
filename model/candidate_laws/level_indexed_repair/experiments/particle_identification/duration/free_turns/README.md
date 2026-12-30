@@ -12,6 +12,8 @@ For **completed replies on one bond**, the [two-ended bound](BOND.md) gives the 
 
 **Held prediction.** On an isolated flight, [six early receipts](ORDER.md) suffice to order every later cross-observer comparison given the two requested ordinals. Nineteen pair trials on 434 fresh launches gave 108 comparisons. All were correct.
 
+**Two free arms.** On the [Level 202 comparison](FORK.md) Z identifies twelve return classes. On a complete Level 2 sphere [four identical turns](OVERLAP.md) at 163 pass an affine clock test with 184 and have unequal durations under any positive repeatable directed delays.
+
 ## 1 and 2a · What a receiver can predict
 
 Start with at most one resident per working register. Release one additional unit at an occupied register and let the law clear. At most one unit can move. A visit ends the flight on reaching a vacancy or collector. Match working payments by sender, side and ordinal, using the two local books. For this single flight the matching and local order give one causal chain. A complete chain is a comparison of the books. An individual home sees just its entries.
