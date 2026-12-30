@@ -50,3 +50,5 @@ The [Level 202 area calibration](../../../../../../paper/tex_fragments/DISCRETE_
 One direct clock check uses tickets 645–647 on [opening 1500, placement 11](../../cut_variance/entropy_volume/clock_decision/README.md#two-clocks-time-the-same-payments). Observer 45 issued them three credits apart twice. Observer 66 received them three credits apart and then one. The other fifteen preparations give two gaps of three at each end. Assigning every tick the same number of seconds preserves those ratios. A flight time, a local proper time and the period of a radiation mode need separate comparisons.
 
 These are separate preparations. No measured Compton shift is claimed. Run `lake env lean ../model/candidate_laws/level_indexed_repair/experiments/particle_identification/joint/Recoil.lean` from the repository's Lean directory.
+
+[Following a free probe](free_probe/README.md) on the fractional-charge preparation finds the same first stop for U and B from each of 73 origins, with four distinct paths.

@@ -45,3 +45,7 @@ Consequently a probe with $2Q(T)=Q(L)+Q(R)$ and $Q(W)-Q(T)=e$ must give $u=2e/3$
 ## Replay
 
 [Plan](PLAN.md) · [Frozen programs](program.py) · [Books](books.json.gz). Run `python3 -IBS read.py` for the 104 comparisons and `python -IB acquire.py` in the project environment to recreate the two widths. Acquisition uses the last hundred guide sites. The shared eight programs per opening reproduce the corresponding full-guide preparation and probe words after launch. The reader starts from the complete archived launch and rejects any later contact with the omitted source or distant guide. It checks both the survey of the signed panel plus the five workers and the separate local probe.
+
+[Turning the source](dipole/README.md) changes the first preparation from +2 to −1 in each other orientation. The signed first moment of ordinary work also reproduces the original fractional pair.
+
+[An independent inquiry at X](optical/README.md) distinguishes the three seven-input recipes on a receiver’s 29th new credit. The same receiver then merges W with T.
