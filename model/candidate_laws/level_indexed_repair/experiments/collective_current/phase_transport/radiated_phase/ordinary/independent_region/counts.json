@@ -1,0 +1,1953 @@
+{
+  "collector_gaps": [
+    23,
+    25,
+    25
+  ],
+  "distinct": {
+    "conditioned/blank": 1,
+    "conditioned/both": 1,
+    "conditioned/left": 1,
+    "conditioned/local": 1,
+    "conditioned/right": 1,
+    "conditioned/swapped": 1,
+    "conditioned/twoIn": 1,
+    "conditioned/twoLeft": 1,
+    "conditioned/twoRight": 1,
+    "primary/blank": 8,
+    "primary/local": 8,
+    "primary/twoIn": 1,
+    "primary/twoLeft": 1,
+    "primary/twoRight": 1
+  },
+  "geometry": {
+    "clocks": [
+      195204,
+      193820,
+      194184
+    ],
+    "collectors": [
+      [
+        29437,
+        30979,
+        31236,
+        31493,
+        32007,
+        32264,
+        32521
+      ],
+      [
+        91631,
+        94972,
+        95743,
+        96514,
+        96771,
+        97028,
+        97542,
+        97799,
+        98056
+      ]
+    ],
+    "homes": 2971,
+    "new": 98126,
+    "old": 32590,
+    "radius": 44,
+    "sensors": [
+      195229,
+      193823,
+      193809
+    ],
+    "shift": 65536
+  },
+  "looks": {
+    "conditioned/blank": {
+      "0": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "2048": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "256": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "8192": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "even": [
+        {
+          "hit": 5,
+          "miss": 463,
+          "short": 556
+        },
+        {
+          "hit": 2,
+          "miss": 456,
+          "short": 566
+        },
+        {
+          "hit": 3,
+          "miss": 437,
+          "short": 584
+        },
+        {
+          "miss": 440,
+          "short": 584
+        }
+      ],
+      "scan": [
+        {
+          "hit": 9,
+          "miss": 927,
+          "short": 1112
+        },
+        {
+          "hit": 5,
+          "miss": 910,
+          "short": 1133
+        },
+        {
+          "hit": 5,
+          "miss": 875,
+          "short": 1168
+        },
+        {
+          "miss": 880,
+          "short": 1168
+        }
+      ]
+    },
+    "conditioned/both": {
+      "0": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "2048": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "256": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "8192": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "even": [
+        {
+          "hit": 5,
+          "miss": 463,
+          "short": 556
+        },
+        {
+          "hit": 2,
+          "miss": 456,
+          "short": 566
+        },
+        {
+          "hit": 3,
+          "miss": 437,
+          "short": 584
+        },
+        {
+          "miss": 440,
+          "short": 584
+        }
+      ],
+      "scan": [
+        {
+          "hit": 9,
+          "miss": 927,
+          "short": 1112
+        },
+        {
+          "hit": 5,
+          "miss": 910,
+          "short": 1133
+        },
+        {
+          "hit": 5,
+          "miss": 875,
+          "short": 1168
+        },
+        {
+          "miss": 880,
+          "short": 1168
+        }
+      ]
+    },
+    "conditioned/left": {
+      "0": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "2048": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "256": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "8192": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "even": [
+        {
+          "hit": 5,
+          "miss": 463,
+          "short": 556
+        },
+        {
+          "hit": 2,
+          "miss": 456,
+          "short": 566
+        },
+        {
+          "hit": 3,
+          "miss": 437,
+          "short": 584
+        },
+        {
+          "miss": 440,
+          "short": 584
+        }
+      ],
+      "scan": [
+        {
+          "hit": 9,
+          "miss": 927,
+          "short": 1112
+        },
+        {
+          "hit": 5,
+          "miss": 910,
+          "short": 1133
+        },
+        {
+          "hit": 5,
+          "miss": 875,
+          "short": 1168
+        },
+        {
+          "miss": 880,
+          "short": 1168
+        }
+      ]
+    },
+    "conditioned/local": {
+      "0": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "2048": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "256": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "8192": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "even": [
+        {
+          "hit": 5,
+          "miss": 463,
+          "short": 556
+        },
+        {
+          "hit": 2,
+          "miss": 456,
+          "short": 566
+        },
+        {
+          "hit": 3,
+          "miss": 437,
+          "short": 584
+        },
+        {
+          "miss": 440,
+          "short": 584
+        }
+      ],
+      "scan": [
+        {
+          "hit": 9,
+          "miss": 927,
+          "short": 1112
+        },
+        {
+          "hit": 6,
+          "miss": 909,
+          "short": 1133
+        },
+        {
+          "hit": 5,
+          "miss": 875,
+          "short": 1168
+        },
+        {
+          "miss": 880,
+          "short": 1168
+        }
+      ]
+    },
+    "conditioned/right": {
+      "0": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "2048": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "256": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "8192": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "even": [
+        {
+          "hit": 5,
+          "miss": 463,
+          "short": 556
+        },
+        {
+          "hit": 2,
+          "miss": 456,
+          "short": 566
+        },
+        {
+          "hit": 3,
+          "miss": 437,
+          "short": 584
+        },
+        {
+          "miss": 440,
+          "short": 584
+        }
+      ],
+      "scan": [
+        {
+          "hit": 9,
+          "miss": 927,
+          "short": 1112
+        },
+        {
+          "hit": 5,
+          "miss": 910,
+          "short": 1133
+        },
+        {
+          "hit": 5,
+          "miss": 875,
+          "short": 1168
+        },
+        {
+          "miss": 880,
+          "short": 1168
+        }
+      ]
+    },
+    "conditioned/swapped": {
+      "0": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "2048": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "256": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "8192": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "even": [
+        {
+          "hit": 5,
+          "miss": 463,
+          "short": 556
+        },
+        {
+          "hit": 2,
+          "miss": 456,
+          "short": 566
+        },
+        {
+          "hit": 3,
+          "miss": 437,
+          "short": 584
+        },
+        {
+          "miss": 440,
+          "short": 584
+        }
+      ],
+      "scan": [
+        {
+          "hit": 9,
+          "miss": 927,
+          "short": 1112
+        },
+        {
+          "hit": 5,
+          "miss": 910,
+          "short": 1133
+        },
+        {
+          "hit": 5,
+          "miss": 875,
+          "short": 1168
+        },
+        {
+          "miss": 880,
+          "short": 1168
+        }
+      ]
+    },
+    "conditioned/twoIn": {
+      "0": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "2048": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "256": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "8192": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "even": [
+        {
+          "hit": 5,
+          "miss": 463,
+          "short": 556
+        },
+        {
+          "hit": 2,
+          "miss": 456,
+          "short": 566
+        },
+        {
+          "hit": 3,
+          "miss": 437,
+          "short": 584
+        },
+        {
+          "miss": 440,
+          "short": 584
+        }
+      ],
+      "scan": [
+        {
+          "hit": 9,
+          "miss": 927,
+          "short": 1112
+        },
+        {
+          "hit": 5,
+          "miss": 910,
+          "short": 1133
+        },
+        {
+          "hit": 5,
+          "miss": 875,
+          "short": 1168
+        },
+        {
+          "miss": 880,
+          "short": 1168
+        }
+      ]
+    },
+    "conditioned/twoLeft": {
+      "0": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "2048": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "256": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "8192": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "even": [
+        {
+          "hit": 5,
+          "miss": 463,
+          "short": 556
+        },
+        {
+          "hit": 2,
+          "miss": 456,
+          "short": 566
+        },
+        {
+          "hit": 3,
+          "miss": 437,
+          "short": 584
+        },
+        {
+          "miss": 440,
+          "short": 584
+        }
+      ],
+      "scan": [
+        {
+          "hit": 9,
+          "miss": 927,
+          "short": 1112
+        },
+        {
+          "hit": 5,
+          "miss": 910,
+          "short": 1133
+        },
+        {
+          "hit": 5,
+          "miss": 875,
+          "short": 1168
+        },
+        {
+          "miss": 880,
+          "short": 1168
+        }
+      ]
+    },
+    "conditioned/twoRight": {
+      "0": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "2048": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "256": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "8192": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "even": [
+        {
+          "hit": 5,
+          "miss": 463,
+          "short": 556
+        },
+        {
+          "hit": 2,
+          "miss": 456,
+          "short": 566
+        },
+        {
+          "hit": 3,
+          "miss": 437,
+          "short": 584
+        },
+        {
+          "miss": 440,
+          "short": 584
+        }
+      ],
+      "scan": [
+        {
+          "hit": 9,
+          "miss": 927,
+          "short": 1112
+        },
+        {
+          "hit": 5,
+          "miss": 910,
+          "short": 1133
+        },
+        {
+          "hit": 5,
+          "miss": 875,
+          "short": 1168
+        },
+        {
+          "miss": 880,
+          "short": 1168
+        }
+      ]
+    },
+    "primary/blank": {
+      "0": [
+        {
+          "miss": 8
+        },
+        {
+          "miss": 8
+        },
+        {
+          "miss": 8
+        },
+        {
+          "miss": 8
+        }
+      ],
+      "2048": [
+        {
+          "short": 8
+        },
+        {
+          "short": 8
+        },
+        {
+          "short": 8
+        },
+        {
+          "short": 8
+        }
+      ],
+      "256": [
+        {
+          "miss": 8
+        },
+        {
+          "miss": 8
+        },
+        {
+          "miss": 8
+        },
+        {
+          "miss": 8
+        }
+      ],
+      "8192": [
+        {
+          "short": 8
+        },
+        {
+          "short": 8
+        },
+        {
+          "short": 8
+        },
+        {
+          "short": 8
+        }
+      ],
+      "even": [
+        {
+          "hit": 24,
+          "miss": 3728,
+          "short": 4440
+        },
+        {
+          "hit": 19,
+          "miss": 3651,
+          "short": 4522
+        },
+        {
+          "hit": 24,
+          "miss": 3499,
+          "short": 4669
+        },
+        {
+          "miss": 3523,
+          "short": 4669
+        }
+      ],
+      "scan": [
+        {
+          "hit": 40,
+          "miss": 7459,
+          "short": 8885
+        },
+        {
+          "hit": 34,
+          "miss": 7301,
+          "short": 9049
+        },
+        {
+          "hit": 50,
+          "miss": 6994,
+          "short": 9340
+        },
+        {
+          "miss": 7044,
+          "short": 9340
+        }
+      ]
+    },
+    "primary/local": {
+      "0": [
+        {
+          "miss": 8
+        },
+        {
+          "miss": 8
+        },
+        {
+          "miss": 8
+        },
+        {
+          "miss": 8
+        }
+      ],
+      "2048": [
+        {
+          "short": 8
+        },
+        {
+          "short": 8
+        },
+        {
+          "short": 8
+        },
+        {
+          "short": 8
+        }
+      ],
+      "256": [
+        {
+          "miss": 8
+        },
+        {
+          "miss": 8
+        },
+        {
+          "miss": 8
+        },
+        {
+          "miss": 8
+        }
+      ],
+      "8192": [
+        {
+          "short": 8
+        },
+        {
+          "short": 8
+        },
+        {
+          "short": 8
+        },
+        {
+          "short": 8
+        }
+      ],
+      "even": [
+        {
+          "hit": 26,
+          "miss": 3726,
+          "short": 4440
+        },
+        {
+          "hit": 22,
+          "miss": 3648,
+          "short": 4522
+        },
+        {
+          "hit": 23,
+          "miss": 3500,
+          "short": 4669
+        },
+        {
+          "miss": 3523,
+          "short": 4669
+        }
+      ],
+      "scan": [
+        {
+          "hit": 42,
+          "miss": 7457,
+          "short": 8885
+        },
+        {
+          "hit": 38,
+          "miss": 7297,
+          "short": 9049
+        },
+        {
+          "hit": 48,
+          "miss": 6996,
+          "short": 9340
+        },
+        {
+          "miss": 7044,
+          "short": 9340
+        }
+      ]
+    },
+    "primary/twoIn": {
+      "0": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "2048": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "256": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "8192": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "even": [
+        {
+          "hit": 1,
+          "miss": 468,
+          "short": 555
+        },
+        {
+          "hit": 5,
+          "miss": 454,
+          "short": 565
+        },
+        {
+          "hit": 5,
+          "miss": 435,
+          "short": 584
+        },
+        {
+          "miss": 440,
+          "short": 584
+        }
+      ],
+      "scan": [
+        {
+          "hit": 2,
+          "miss": 935,
+          "short": 1111
+        },
+        {
+          "hit": 6,
+          "miss": 911,
+          "short": 1131
+        },
+        {
+          "hit": 8,
+          "miss": 872,
+          "short": 1168
+        },
+        {
+          "miss": 880,
+          "short": 1168
+        }
+      ]
+    },
+    "primary/twoLeft": {
+      "0": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "2048": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "256": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "8192": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "even": [
+        {
+          "hit": 1,
+          "miss": 468,
+          "short": 555
+        },
+        {
+          "hit": 5,
+          "miss": 454,
+          "short": 565
+        },
+        {
+          "hit": 5,
+          "miss": 435,
+          "short": 584
+        },
+        {
+          "miss": 440,
+          "short": 584
+        }
+      ],
+      "scan": [
+        {
+          "hit": 2,
+          "miss": 935,
+          "short": 1111
+        },
+        {
+          "hit": 6,
+          "miss": 911,
+          "short": 1131
+        },
+        {
+          "hit": 8,
+          "miss": 872,
+          "short": 1168
+        },
+        {
+          "miss": 880,
+          "short": 1168
+        }
+      ]
+    },
+    "primary/twoRight": {
+      "0": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "2048": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "256": [
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        },
+        {
+          "miss": 1
+        }
+      ],
+      "8192": [
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        },
+        {
+          "short": 1
+        }
+      ],
+      "even": [
+        {
+          "hit": 1,
+          "miss": 468,
+          "short": 555
+        },
+        {
+          "hit": 5,
+          "miss": 454,
+          "short": 565
+        },
+        {
+          "hit": 5,
+          "miss": 435,
+          "short": 584
+        },
+        {
+          "miss": 440,
+          "short": 584
+        }
+      ],
+      "scan": [
+        {
+          "hit": 2,
+          "miss": 935,
+          "short": 1111
+        },
+        {
+          "hit": 6,
+          "miss": 911,
+          "short": 1131
+        },
+        {
+          "hit": 8,
+          "miss": 872,
+          "short": 1168
+        },
+        {
+          "miss": 880,
+          "short": 1168
+        }
+      ]
+    }
+  },
+  "paired_with_blank": {
+    "conditioned/blank": {
+      "miss/miss": 880
+    },
+    "conditioned/both": {
+      "miss/miss": 880
+    },
+    "conditioned/left": {
+      "miss/miss": 880
+    },
+    "conditioned/local": {
+      "miss/miss": 880
+    },
+    "conditioned/right": {
+      "miss/miss": 880
+    },
+    "conditioned/swapped": {
+      "miss/miss": 880
+    },
+    "conditioned/twoIn": {
+      "miss/miss": 880
+    },
+    "conditioned/twoLeft": {
+      "miss/miss": 880
+    },
+    "conditioned/twoRight": {
+      "miss/miss": 880
+    },
+    "primary/blank": {
+      "miss/miss": 7044
+    },
+    "primary/local": {
+      "miss/miss": 7044
+    },
+    "primary/twoIn": {
+      "miss/miss": 880
+    },
+    "primary/twoLeft": {
+      "miss/miss": 880
+    },
+    "primary/twoRight": {
+      "miss/miss": 880
+    }
+  },
+  "per_seed": {
+    "1477": {
+      "blank": {
+        "clocks": [
+          938,
+          920,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      },
+      "local": {
+        "clocks": [
+          938,
+          920,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      }
+    },
+    "1478": {
+      "blank": {
+        "clocks": [
+          939,
+          921,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      },
+      "local": {
+        "clocks": [
+          939,
+          921,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      },
+      "twoIn": {
+        "clocks": [
+          939,
+          921,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      },
+      "twoLeft": {
+        "clocks": [
+          939,
+          921,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      },
+      "twoRight": {
+        "clocks": [
+          939,
+          921,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      }
+    },
+    "1479": {
+      "blank": {
+        "clocks": [
+          939,
+          921,
+          888
+        ],
+        "complete": 882,
+        "hits": []
+      },
+      "local": {
+        "clocks": [
+          939,
+          921,
+          888
+        ],
+        "complete": 882,
+        "hits": []
+      }
+    },
+    "1480": {
+      "blank": {
+        "clocks": [
+          942,
+          921,
+          887
+        ],
+        "complete": 881,
+        "hits": []
+      },
+      "local": {
+        "clocks": [
+          942,
+          921,
+          887
+        ],
+        "complete": 881,
+        "hits": []
+      }
+    },
+    "1481": {
+      "blank": {
+        "clocks": [
+          941,
+          922,
+          888
+        ],
+        "complete": 882,
+        "hits": []
+      },
+      "local": {
+        "clocks": [
+          941,
+          922,
+          888
+        ],
+        "complete": 882,
+        "hits": []
+      }
+    },
+    "1482": {
+      "blank": {
+        "clocks": [
+          938,
+          920,
+          885
+        ],
+        "complete": 879,
+        "hits": []
+      },
+      "local": {
+        "clocks": [
+          938,
+          920,
+          885
+        ],
+        "complete": 879,
+        "hits": []
+      }
+    },
+    "1483": {
+      "blank": {
+        "clocks": [
+          939,
+          921,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      },
+      "local": {
+        "clocks": [
+          939,
+          921,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      }
+    },
+    "1484": {
+      "blank": {
+        "clocks": [
+          939,
+          921,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      },
+      "local": {
+        "clocks": [
+          939,
+          921,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      }
+    },
+    "1490": {
+      "blank": {
+        "clocks": [
+          938,
+          919,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      },
+      "both": {
+        "clocks": [
+          938,
+          919,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      },
+      "left": {
+        "clocks": [
+          938,
+          919,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      },
+      "local": {
+        "clocks": [
+          938,
+          919,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      },
+      "right": {
+        "clocks": [
+          938,
+          919,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      },
+      "swapped": {
+        "clocks": [
+          938,
+          919,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      },
+      "twoIn": {
+        "clocks": [
+          938,
+          919,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      },
+      "twoLeft": {
+        "clocks": [
+          938,
+          919,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      },
+      "twoRight": {
+        "clocks": [
+          938,
+          919,
+          886
+        ],
+        "complete": 880,
+        "hits": []
+      }
+    }
+  },
+  "source_screen": 6,
+  "transfer": {
+    "0/blank": {
+      "matched": [
+        true,
+        true,
+        true
+      ],
+      "offset_zero": [
+        "miss",
+        "miss",
+        "miss"
+      ],
+      "outcomes": [
+        "miss",
+        "miss",
+        "miss"
+      ]
+    },
+    "0/both": {
+      "matched": [
+        true,
+        true,
+        true
+      ],
+      "offset_zero": [
+        "hit",
+        "hit",
+        "hit"
+      ],
+      "outcomes": [
+        "hit",
+        "hit",
+        "hit"
+      ]
+    },
+    "0/left": {
+      "matched": [
+        true,
+        true,
+        true
+      ],
+      "offset_zero": [
+        "miss",
+        "miss",
+        "miss"
+      ],
+      "outcomes": [
+        "miss",
+        "miss",
+        "miss"
+      ]
+    },
+    "0/right": {
+      "matched": [
+        true,
+        true,
+        true
+      ],
+      "offset_zero": [
+        "miss",
+        "miss",
+        "miss"
+      ],
+      "outcomes": [
+        "miss",
+        "miss",
+        "miss"
+      ]
+    },
+    "0/swapped": {
+      "matched": [
+        true,
+        true,
+        true
+      ],
+      "offset_zero": [
+        "hit",
+        "hit",
+        "hit"
+      ],
+      "outcomes": [
+        "hit",
+        "hit",
+        "hit"
+      ]
+    },
+    "1/blank": {
+      "matched": [
+        true,
+        true,
+        true
+      ],
+      "offset_zero": [
+        "miss",
+        "miss",
+        "miss"
+      ],
+      "outcomes": [
+        "miss",
+        "miss",
+        "miss"
+      ]
+    },
+    "1/both": {
+      "matched": [
+        true,
+        true,
+        true
+      ],
+      "offset_zero": [
+        "miss",
+        "miss",
+        "miss"
+      ],
+      "outcomes": [
+        "hit",
+        "hit",
+        "hit"
+      ]
+    },
+    "1/left": {
+      "matched": [
+        true,
+        true,
+        true
+      ],
+      "offset_zero": [
+        "miss",
+        "miss",
+        "miss"
+      ],
+      "outcomes": [
+        "miss",
+        "miss",
+        "miss"
+      ]
+    },
+    "1/right": {
+      "matched": [
+        true,
+        true,
+        true
+      ],
+      "offset_zero": [
+        "miss",
+        "miss",
+        "miss"
+      ],
+      "outcomes": [
+        "miss",
+        "miss",
+        "miss"
+      ]
+    },
+    "1/swapped": {
+      "matched": [
+        true,
+        true,
+        true
+      ],
+      "offset_zero": [
+        "miss",
+        "miss",
+        "miss"
+      ],
+      "outcomes": [
+        "hit",
+        "hit",
+        "hit"
+      ]
+    }
+  }
+}

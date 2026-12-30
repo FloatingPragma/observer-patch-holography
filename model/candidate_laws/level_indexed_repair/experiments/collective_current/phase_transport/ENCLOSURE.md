@@ -25,7 +25,7 @@ They supply no physical distance or proper time.
 
 ## 1 · What is conserved
 
-Use the [finite differences](LIFT.md#a-necessary-condition-for-compact-motion)
+Use the [finite differences](LIFT.md)
 of two histories. During the comparison, require the
 differences of payments and their affected contacts to
 lie inside the regular chart, with no outside injection

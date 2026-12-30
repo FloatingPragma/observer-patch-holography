@@ -1,5 +1,7 @@
 # Frozen pulse detector on ordinary traffic
 
+In a second, disjoint ordinary region, the three receivers’ entire joint-launch books agree with the response to one terminal payment. The transferred stripe still requires both source paths. [Ordinary source at 196252](independent_region/README.md)
+
 **All 16 ordinary openings missed the frozen three-observer signature.** At the prescribed dates every instrument gave +1 on both the proposed positive and negative intakes. In a separate scan the individual observers recorded +1,−1 later without a prepared source. The conjunction never occurred in 13,988 complete looks.
 
 The unlabelled window extends 44 physical contacts around 65180 with absorbing exits and the actual collector holes. It contains no protected source home. Four units fund every working register in both lanes. Seeds 1477–1492 determine the ordinary first doors in canonical physical-register order with the reference opening’s NumPy generator. A payload label changes the high bits of a receipt. Service selects the number of issues from holdings, the doors from the cyclic hand, and the intake order from receiver priority. This detector reads only which neighbours paid. Labels do not drive its counts.

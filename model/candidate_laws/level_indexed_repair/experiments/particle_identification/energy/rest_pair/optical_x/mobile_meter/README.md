@@ -32,3 +32,5 @@ Both Level 202 collars (3 and 4) and both optical circulation senses pass. Run `
 Two [restored routes](departure_residue/README.md) separate the moving contribution from the signed change at its departed stations. A [common-drive comparison](common_turn/README.md) gives a held bright-versus-dark prediction for a qualified electric phase at P and Y.
 
 The [same mobile deposit advances a receiver clock](receipt_phase/README.md) by eight inquiries at P and 21 at Y on a five-worker mounting. [Two clocked receivers](receipt_phase/panel/README.md) give its signed response on an enrolled four-source domain. A separate positive standard can remain invisible to both.
+
+Nine receivers can [recover the full signed outlet response after redeeming one captured deposit just once](single_redemption/README.md). Their own paid clock receipts replace the earlier ensemble of separately set detector doors. On the actual P, Y and Z flights the result is −1, −3 and +1 on both tested widths.
