@@ -36,7 +36,7 @@ The successive squared heights are $13/21,51/91,9/17,4/9$. The first three fix a
 
 Join the exterior receivers to one ground for the corrected response. Every interior component must reach ground. A unit purchase at $i$ and withdrawal at X gives a potential $G(e_i-e_X)$. Its value at $j$ relative to X is exactly the outward dot product above. Set the potential at X to zero, retaining the old ground as a vertex. The minimum principle gives nonnegative potential everywhere. Away from the source and withdrawal the potential is a neighbour average, and the positive source cannot be a minimum.
 
-Consequently any incoming chord to X has **nonpositive** dot product with any outgoing chord, even on a different reciprocal aperture of this type. This is the triangle inequality for resistance distance. [Devriendt, Linear Algebra and its Applications (2022)](https://arxiv.org/abs/2010.04521) The [recoil test](../../CONE.md) therefore needs an independent reason for these chords to give physical bearings and retain their relative orientation. The sign alone says little about a moving particle.
+Within any one corrected reciprocal aperture of this type, every incoming chord to X has **nonpositive** dot product with every outgoing chord. The proof compares both chords in the same chart. This is the triangle inequality for resistance distance. [Devriendt, Linear Algebra and its Applications (2022)](https://arxiv.org/abs/2010.04521) The [recoil test](../../CONE.md) therefore needs an independent reason for these chords to give physical bearings and retain their relative orientation. The sign alone says little about a moving particle.
 
 ### A bound before seeing B's purchases
 
