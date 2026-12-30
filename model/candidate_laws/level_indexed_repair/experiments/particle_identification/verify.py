@@ -17,6 +17,7 @@ READERS = (
     "photon/static_response/six_ranges/work/echo_clock/read.py",
     "energy/recoil/shared_motion_reading/echo_clocks/read.py",
     "energy/recoil/shared_motion_reading/echo_clocks/third_port/read.py",
+    "energy/recoil/shared_motion_reading/echo_clocks/third_port/transfer/read.py",
     "photon/static_response/mass_support/charged_probe/packet/portable_reading/bank_test/reciprocal/read.py",
     "families/chiral_count/flavour/hypercharge_turn/unsigned/count.py",
     "photon/static_response/six_ranges/work/read.py",
