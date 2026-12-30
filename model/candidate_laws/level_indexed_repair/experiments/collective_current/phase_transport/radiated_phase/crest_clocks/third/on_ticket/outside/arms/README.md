@@ -1,5 +1,7 @@
 # Two groups time the same releases
 
+On seven complete Level 0 openings, [paired returns](CIRCUITS.md) rule out converting reciprocal work length to travel time at one speed with a fixed delay per station. The exclusion holds at every positive integer dose.
+
 [Four independent switches](FOUR.md) test the optical price on first deliveries alone. The bound on a common price needs no repeated passage delays.
 
 [Three clocks date new messages](MESSAGES.md). Five contacts around the writers suffice for the tested first arrivals. A delayed departure can change the reading by two beats along the same route.

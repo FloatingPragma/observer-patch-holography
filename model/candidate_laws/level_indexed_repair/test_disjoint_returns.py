@@ -124,6 +124,20 @@ def test_price_changes_with_the_apparatus():
     run_path(str(HERE / "link/reprice.py"))["check"]()
 
 
+def test_complete_sphere_work_and_all_doses():
+    reader = run_path(str(HERE / "loops.py"))
+    reader["check"]()
+    run_path(str(HERE / "doses.py"))["check"]()
+    case, sites = next(reader["openings"]())
+    books = reader["purchases"]()[case, 96]
+    # Damage a mark without affecting any station's balance.
+    tape = bytearray.fromhex(books[0][0])
+    tape[0] ^= 8
+    books[0][0] = tape.hex()
+    with pytest.raises(AssertionError):
+        reader["counts"](sites, books, 96)
+
+
 def test_live_clocks_and_changed_hands():
     run_path(str(HERE / "beat_read.py"))["check"]()
 
