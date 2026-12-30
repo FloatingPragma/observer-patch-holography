@@ -8,6 +8,8 @@ This is level-indexed repair v0.1. The final law remains open. The apparatus sup
 
 [Through one common inlet](INLET.md), the entire inlet book agrees between settings, yet twelve later observers distinguish them. Rebalancing the paths reverses the reading at the same price.
 
+[Two fresh readers can recover one capture date](PAGES.md) even when every new compact entry agrees. [Command order](ORDER.md) can disappear from all local histories. [Three grants](THREE.md) suffice for neighbours to recover every order. A [bound on fixed grants](FIXED.md) explains why that distinction matters for a later probe.
+
 Can more than two units carry the rest of the setting? [Two panels read all 320 openings](FAN.md). A [test on five reports](SIGN.md) distinguishes two kinds of sign.
 
 [Predictions](PLAN.md) · [Layout](layout.py) · [Trials](panel.py) · [Native acquisition](acquire.py) · [Books](books.json.gz) · [Scalar replay](read.py) · [Limit of any fixed two-input guide](BOUND.md)

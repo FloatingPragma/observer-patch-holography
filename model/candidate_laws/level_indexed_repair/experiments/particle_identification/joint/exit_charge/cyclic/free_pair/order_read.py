@@ -22,6 +22,7 @@ def targets():
 
         for i in range(len(a)):
             assert apply(BLOCK, i) == i
+            assert apply('AB', i) != apply('BA', i)
             assert len({apply(w, i) for w in ORDERS}) == 3
         # Possible endpoints after each number of As and Bs. Count the
         # smallest number of distinguishable answers over all starting rows.
@@ -52,6 +53,8 @@ class Sphere:
         self.rev = rev
         self.lane = 0
         self.credit = [0]*(self.sink+1)
+        self.versions = [0]*(self.sink+1)
+        self.grants = []
         self.pages = [[0]*10 for _ in self.credit]
         self.latest = [[0, 0] for _ in self.credit]
         self.direct = [0]*6
@@ -63,6 +66,7 @@ class Sphere:
         self.words[v].append(8*self.tags[u] + 3 + slot)
         self.stock[v] += 1
         self.credit[v] += 1
+        self.versions[v] += 1
         combined = self.tags[v] | self.tags[u]
         if combined != self.tags[v] and combined in PAIRS:
             self.pages[v][PAIRS.index(combined)] = (self.credit[v] << 32) + v + 1
@@ -92,6 +96,7 @@ class Sphere:
 
     def settle(self, donors):
         for u in donors:
+            self.grants.append([u, self.versions[u], [1]])
             self.stock[u] += 1
         live = {u for u in self.routes if self.stock[u] > 1}
         while live:
@@ -104,6 +109,7 @@ class Sphere:
                     v = self.routes[u][side]
                     self.hands[u] = (side+1) % 3
                     self.stock[u] -= 1
+                    self.versions[u] += 1
                     self.words[u].append(8*self.tags[u] + side)
                     if v != self.sink:
                         incoming[v].append(u)
@@ -134,7 +140,7 @@ class Sphere:
         return covered
 
 
-def audit(level, reverse, block):
+def audit(level, reverse, block, swaps):
     start = Sphere(level, reverse, block["setup"])
     start.stage(".", block["opening"])
     start.stage(BLOCK, block["prefix"])
@@ -160,16 +166,60 @@ def audit(level, reverse, block):
         assert all(len(set(column)) == 3 for column in zip(*prefixes))
     for key in ("suffix", "probe"):
         assert block["ABB"][key] == block["BAB"][key] == block["BBA"][key]
+    check_swaps(start, level, swaps)
     print(level, reverse, "three command readings, one fresh reading", covered)
+
+
+def path(bank, worker):
+    hands = bank.hands.copy()
+    route = []
+    while worker != bank.sink:
+        route.append(worker)
+        assert len(route) < 1000
+        k = hands[worker]
+        hands[worker] = (k+1) % 3
+        worker = bank.routes[worker][k]
+    return route
+
+
+def check_swaps(start, level, swaps):
+    assert set(swaps) == {"", "AABB" if level == 0 else "A"+"B"*35}
+    for prefix, cases in swaps.items():
+        parent = deepcopy(start)
+        if prefix:
+            parent.stage(prefix, cases["before"])
+        a, b = [path(parent, u) for u in parent.readers]
+        common = set(a).intersection(b)
+        if prefix:
+            assert not common
+            assert (len(a), len(b)) == ((20, 12), (20, 37))[level]
+        else:
+            assert len(common) == (9, 73)[level]
+        for order in ("AB", "BA"):
+            bank = deepcopy(parent)
+            case = cases[order]
+            for key, word in (("pair", order), ("after", "A"), ("probe", "***")):
+                bank.stage(word, case[key])
+                assert bank.lane == case[key+"_lane"]
+                if key == "after" and prefix:
+                    assert sum(byte % 8 < 3 for w in bank.words.values()
+                               for byte in w) == (41, 597)[level]
+            assert sorted(bank.grants) == case["funding"]
+        left, right = cases["AB"], cases["BA"]
+        if prefix:
+            assert {k for k in left if left[k] != right[k]} == (set() if level else {"pair_lane"})
+        else:
+            assert left["pair"]["books"] != right["pair"]["books"]
 
 
 def check():
     targets()
     data = json.loads(gzip.decompress((HERE / "order.json.gz").read_bytes()))
-    assert set(data) == {"0/0", "0/1", "1/0", "1/1"}
+    swaps = json.loads(gzip.decompress((HERE / "swap.json.gz").read_bytes()))
+    assert set(data) == set(swaps) == {"0/0", "0/1", "1/0", "1/1"}
     for label, block in data.items():
         level, rev = map(int, label.split("/"))
-        audit(level, bool(rev), block)
+        audit(level, bool(rev), block, swaps[label])
 
 
 if __name__ == "__main__":

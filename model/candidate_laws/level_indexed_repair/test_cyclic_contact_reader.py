@@ -214,6 +214,18 @@ def test_fresh_copies_agree_on_the_catcher_credit_even_with_identical_words():
         reader["audit"](202, data, reader["load"]("inlet.json.gz")["202"])
 
 
+def test_single_grant_order_and_common_continuation():
+    runpy.run_path(str(ROOT.parent / "free_pair/order_read.py"))["check"]()
+
+
+def test_neighbour_block_decoder_and_minimum_block_size():
+    reader = runpy.run_path(str(ROOT.parent / "free_pair/three_read.py"))
+    reader["check"]()
+    # With one resident, a receipt must be paid out before a second arrives.
+    with pytest.raises(AssertionError):
+        reader["starts"]("0303", 1, 4)
+
+
 def test_two_payments_through_one_inlet_and_no_second_channel():
     import gzip
     import json
