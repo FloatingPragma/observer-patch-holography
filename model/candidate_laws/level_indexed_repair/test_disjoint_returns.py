@@ -76,6 +76,29 @@ def test_two_books_alone_and_priority_control():
             bits("", lost["62815"])
 
 
+def test_live_clocks_and_changed_hands():
+    run_path(str(HERE / "beat_read.py"))["check"]()
+
+
+def test_clock_needs_the_reply_and_the_immediate_route():
+    reader = run_path(str(HERE / "beat_read.py"))
+    lab = reader["LAB"]
+    row = lab["load"]()["68/3/0"]
+    panel = lab["arm"](row, 0)
+    forecast = lab["forecast"](lab["book"](row, lab["F"]), lab["arm"](row, 1), lab["arm"](row, 2))
+    mark = next(m for m, (clock, _, _) in forecast.items() if clock == lab["RIGHT"])
+    route = reader["ROUTES"][1]
+    receiver = reader["Receiver"](panel)
+    assert receiver.read(route, mark) == (2, False)
+    start = receiver.follow(route, mark)
+    key = route[-1], start
+    receiver.issue.pop(key)
+    assert receiver.read(route, mark) == (None, False)
+    receiver = reader["Receiver"](panel)
+    receiver.issue[route[0], receiver.arrival[lab["F"], route[0], mark]].pop(route[1])
+    assert receiver.read(route, mark) == (None, False)
+
+
 def test_signed_steps_need_consistent_paths():
     # A direct passage and a two-step route to the same ticket disagree.
     graph = {1: [(2, "a", 1), (3, "b", 1)],

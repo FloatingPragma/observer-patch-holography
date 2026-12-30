@@ -95,6 +95,7 @@ def run():
         "../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/third/on_ticket/outside/arms/conversion.py",
         "../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/third/on_ticket/outside/arms/link/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/third/on_ticket/outside/arms/link/threshold.py",
+        "../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/third/on_ticket/outside/arms/beat_read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/third/on_ticket/waits/read.py",
         "../experiments/particle_identification/families/production/two_photons/common_vertex/shared_analyzer/source_reports/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/third/buyer/rate/read.py",

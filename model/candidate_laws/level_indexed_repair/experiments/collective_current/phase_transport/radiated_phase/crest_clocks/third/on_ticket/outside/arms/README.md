@@ -1,5 +1,7 @@
 # Two groups time the same releases
 
+[Two local observers](RETURN.md) alternate witnesses to count uninterrupted returns on ordinary traffic. Changing one starting hand breaks the prediction of which clock will run.
+
 [Applying the clocks to five first deliveries](FLIGHT.md) recovers a limit on the cost in time per unit of work without treating successive receipts as equally spaced.
 
 **One gap takes twice as many return steps as another, even though the source writes exactly the same six new entries.** Two groups of 25 observers recover that difference separately. Under a repeatability assumption on individual passages, both groups also force a duration ratio of two. Allowing a different response on each visit removes the duration inference.
