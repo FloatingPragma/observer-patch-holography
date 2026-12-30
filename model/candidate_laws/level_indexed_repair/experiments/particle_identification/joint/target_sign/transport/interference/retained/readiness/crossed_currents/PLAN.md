@@ -1,0 +1,9 @@
+# Cross a signed retained target with two paid drives
+
+Use the one-resident cuts at the fixed T = 32676884 after the two remote donors have prepared the three measured ternary signs. Freeze the sign, work-price reference and three physical outlets before testing. Standard settings send 1, 2 or 3 payments to T. A companion drive sends 3, 6 or 9. Both use ordinary funded full turns of one named neighbour. Repeat with the other incoming contact and with direct target preparation. Use the same total of 27 new grants on every arm, parking those unused by the selected donor.
+
+The source sign to test is the measured initial inventory at T. The drive sign is the increase or decrease in the number of incoming payments relative to the middle setting. For each receiver count only its receipts from T. Subtract the zero-target and middle-drive readings from the crossed response, restoring their common reference once. A simple electric impulse predicts opposite centered responses on reversing either sign if the drive is a calibrated field and fixed weighted outlet counts read that impulse. Check whether the drive preserves the previously measured sign. Price and survey T again at the end.
+
+A null on these records excludes the proposed additive outlet-current coupling over this apparatus. Test the tempting alternative of reporting only an average signed correlation. A nonzero average can survive when the four individual corner predictions disagree.
+
+For an independent current reversal at fixed energy, take all 64 six-contact source words made from A and B. The signed incident current is A→T receipts minus B→T receipts. Deposit the same total work and retain the same sign after six payouts. Give the third outlet O a separately funded pilot payment from D before each of the six trials and a seventh positive closing mark. Check whether O can still identify its target from its own uninterrupted book, and whether any change of current also changes that book.

@@ -48,6 +48,7 @@ READERS = (
     "joint/free_probe/two_catches/calibration/relaunch/read.py",
     "photon/static_response/carried_circulation/read.py",
     "families/production/two_photons/common_vertex/read.py",
+    "families/production/two_photons/common_vertex/source_pages/read.py",
     "photon/three_flights/pilot/read.py",
     "photon/three_flights/comparator/read.py",
     "photon/three_flights/read.py",
@@ -179,6 +180,7 @@ READERS = (
     "photon/polarization/flight_analyser/complementary/passive/late_axes/absorption/read.py",
     "photon/polarization/flight_analyser/complementary/passive/late_axes/compatibility.py",
     "photon/polarization/flight_analyser/complementary/passive/late_axes/read.py",
+    "photon/polarization/flight_analyser/complementary/passive/late_axes/joint_flight/read.py",
     "families/face_returns/signed/double_interval/clock/read.py",
     "photon/static_response/mass_support/charged_probe/packet/same_port/read.py",
     "photon/static_response/mass_support/charged_probe/packet/same_port/closing/read.py",
@@ -438,6 +440,7 @@ READERS = (
     "joint/target_sign/transport/interference/read.py",
     "joint/target_sign/transport/interference/retained/read.py",
     "joint/target_sign/transport/interference/retained/readiness/read.py",
+    "joint/target_sign/transport/interference/retained/readiness/crossed_currents/read.py",
     "joint/target_sign/transport/interference/retained/readiness/ingress/read.py",
     "joint/target_sign/transport/interference/retained/first_date/read.py",
     "joint/prong_bearings/read.py",
@@ -845,6 +848,7 @@ ACQUISITIONS = (
     "joint/target_sign/transport/interference/acquire.py",
     "joint/target_sign/transport/interference/retained/acquire.py",
     "joint/target_sign/transport/interference/retained/readiness/acquire.py",
+    "joint/target_sign/transport/interference/retained/readiness/crossed_currents/acquire.py",
     "joint/target_sign/transport/interference/retained/readiness/ingress/acquire.py",
     "joint/target_sign/transport/interference/retained/first_date/acquire.py",
     "joint/target_sign/transport/interference/retained/first_date/outside.py",
@@ -902,6 +906,7 @@ ACQUISITIONS = (
     "joint/free_probe/two_catches/calibration/relaunch/acquire.py",
     "photon/static_response/carried_circulation/acquire.py",
     "families/production/two_photons/common_vertex/acquire.py",
+    "families/production/two_photons/common_vertex/source_pages/acquire.py",
     "photon/three_flights/pilot/acquire.py",
     "photon/three_flights/pilot/clock.py",
     "photon/three_flights/comparator/acquire.py",
@@ -1045,6 +1050,7 @@ if __name__ == "__main__":
     if native:
         for script in ACQUISITIONS:
             replay(script)
+        replay("families/production/two_photons/common_vertex/source_pages/acquire.py", "--reverse-priority")
         replay("joint/field_probe_x/reversible_command/acquire.py", "--current")
         replay("joint/field_probe_x/reversible_command/acquire.py", "--isolated")
         replay("energy/rest_pair/optical_x/mobile_meter/centre/vacancies.py", "--acquire")
