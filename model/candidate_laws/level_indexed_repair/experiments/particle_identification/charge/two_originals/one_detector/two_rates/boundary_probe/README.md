@@ -39,4 +39,6 @@ This establishes an observer reading of the conserved source on the specified op
 
 A [separate calibration](CALIBRATION.md) uses four signed standards and five equalities in Bea’s unsigned counts to select the source meter. Its predictions pass an independently acquired 38-source assay.
 
+The [single-purchase follow-up](schedule/README.md) removes the need for a signal between grants. With 33 units bought at once Bea can read every enrolled sign at her 98th journal entry, with product custody and priority hidden.
+
 Run `python3 -IBS read.py` for the complete finite search, ticket checks and five-count prediction. With NumPy, `python3 -IB acquire.py` and `python3 -IB buyer.py` reproduce the native archives.

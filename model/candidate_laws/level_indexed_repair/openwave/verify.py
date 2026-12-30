@@ -58,6 +58,7 @@ def run():
         "../experiments/particle_identification/charge/two_originals/one_detector/phases.py",
         "../experiments/particle_identification/charge/two_originals/one_detector/two_rates/read.py",
         "../experiments/particle_identification/charge/two_originals/one_detector/two_rates/boundary_probe/read.py",
+        "../experiments/particle_identification/charge/two_originals/one_detector/two_rates/boundary_probe/schedule/read.py",
         "../experiments/particle_identification/charge/two_originals/one_detector/two_rates/boundary_probe/calibrate.py",
         "../experiments/particle_identification/charge/two_originals/one_detector/two_rates/closed_lab/read.py",
         "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/relative_doors/one_probe/check.py",
