@@ -1,34 +1,46 @@
-# How much flight time do the two clocks determine?
+# Can the reply policy tell an observer when the answer left?
 
-**2a and 2b.** Keep F (62737) counting receipts from 63112 and R (62742) counting receipts from F. In F periods, keep the [example clock dates](README.md) $F_k=k$ and $R_j=j+1/2$. Suppose R sends the marked reply one eighth of a period after its most recent tick. If all marked flights take the same time $D$, the exact range is
+**No. One bit of the local record can supply the missing distinction.** At R (62742), after a receipt from F (62737), ask whether R has already paid F since that receipt. The two answers suffice to assign compatible reply phases across the whole panel. They do not determine their values. This calculation on level-indexed repair v0.1 concerns the [two receipt clocks](README.md). The final law remains open.
 
-$$0<D<3/8.$$
+## 2a · Why even four separate policy phases fail
 
-Every interior value fits every tested book. This uses level-indexed repair v0.1. The final law remains open. The clock rates, offset, reply phase and common duration are choices of description. The bound concerns the order among the 17 enrolled histories, with no delay condition on unmarked payments.
+Use one dating for all choices of marks on the same direction books. Each R tick is a receipt from F. A reply phase measures time since the most recent R tick. Suppose each wait policy always sends its marked reply at one fixed phase. Compare these entries, numbered from one in R's own book, on the full [transfer trains](transfer.json.gz).
 
-## What the entries force
+| Traffic radius and gap | R tick | R entries used by the writers | Consequence |
+| --- | ---: | --- | --- |
+| 48 and 2 | 9 | 52 for prompt, 57 for period | Prompt phase below period |
+| 48 and 2 | 11 | 64 for both prompt and third | Prompt phase equals third |
+| 60 and 6 | 16 | 94 for period, 99 for third | Period phase below third |
 
-For each marked request, write $k$ for the tick on which R receives it and $j$ for R's latest tick before sending the marked answer. Use the first directed payment bearing each mark, as in the [original reader](common.py). The [bracket check](delay.py) uses the 16 nonblank marked [survey histories](survey.json.gz) through clearance and the 144 nonblank [transfer histories](transfer.json.gz) through their recorded cut. They contain 24 and 208 replies. The waits reuse launches. These are checks on the archived records.
+The three conditions contradict one another. Both windows give the same witness. Two policies can mark the same payment in different exchanges. Ignoring that match would miss the equality. The exclusion assumes unchanged dates under relabelling and phases common across preparations.
 
-Let $a$ be outward travel, $b$ return travel and $w$ the time from tick $j$ to the reply issue. The earlier whole ticks spent waiting are already counted in $j-k$.
+## 2b · The exact range with a local distinction
 
-| Event | Date | Local evidence |
-| --- | --- | --- |
-| F sends | $k+1/2-a$ | After F tick $k$ and before tick $k+1$ |
-| R receives | $k+1/2$ | R tick $k$ |
-| R sends | $j+1/2+w$ | After R tick $j$ and before tick $j+1$ |
-| F receives | $j+1/2+w+b$ | After F tick $j$ and before tick $j+1$ |
+Keep F receipts from 63112 at the integers and R ticks at the integers plus an offset $c$ between zero and one. Give the first R payment to F since the latest R tick phase $e_0$ and each later **marked** payment phase $e_1$, applying these dates only to the union of the tagged exchanges. Use outward duration $x$ and return duration $y$ on those exchanges. Other payments have no prescribed delay.
 
-The direct payments take positive time and records at one station are strictly ordered. Hence
+The compatible region is exactly
 
-$$0<a<1/2,\qquad w>0,\qquad b>0,\qquad w+b<1/2.$$
+$$0<x<c,\qquad 0<e_0<e_1,\qquad y>0,\qquad c+e_1+y<1.$$
 
-## Why the whole region works
+**Necessity.** F issues after its tick $k$ and R receives at its tick $k$. R sends after its tick $j$ and F hears the reply before its tick $j+1$. The ordered pair at entries 52 and 57 needs strictly increasing phases. The [reader](delay.py) checks the brackets at both ends and matches the reply by payment number.
 
-Start with $a=b=1/4$ and $w=1/8$. The [precedence check](chronology.py) finds positive slack between pinned events on every record. Thus a strictly ordered dating exists. Within each F period the three possible interior dates for F sending, R sending and F receiving have phases $1/4,5/8,7/8$. R ticks have phase $1/2$.
+**Sufficiency.** The 16 marked [survey histories](survey.json.gz) share eight underlying records through settlement. The 144 marked transfer histories share 36 through the recorded cut. For each group the reader checks equality of all 17 direction books, then pins the union of the marked exchanges, giving any shared event just one date. Of the 24 survey replies, 22 are first and two later. Of 208 transfer replies, 186 are first and 22 later. These totals count replies under each policy.
 
-Keep phases $0,1/2,1$ fixed. Map the other three phases respectively to $1/2-a,1/2+w,1/2+w+b$ and interpolate linearly between successive points. The inequalities above make this map strictly increasing. Apply it in every period to the dates of **all** events. It keeps both clocks and every ordering, including those through other stations, while giving the new delays exactly. Setting $a=b=D$ and $w=1/8$ gives the stated interval. No extrapolation to a constant delay on all ordinary payments is used.
+The [precedence check](chronology.py) finds strictly positive slack along every pinned path for each of the two assignments below. All times in the table are phases within an F period, in sixteenths.
 
-## A comparison that would distinguish the two examples
+| F tick | F sends | R tick | First reply leaves | Later reply leaves | First arrives | Later arrives |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 4 | 8 | 10 | 11 | 12 | 13 |
+| 0 | 4 | 8 | 10 | 13 | 12 | 15 |
 
-Let F measure the elapsed interval between its own marked issue and receipt. Subtract the whole $j-k$ periods reported by R. With equal clock rates any constant relative offset cancels. The remainder is $a+b+w$. It is $3/8$ for $D=1/8$ and $5/8$ for $D=1/4$ with the stated wait. A local comparison against a half-period after those whole periods, with total error strictly below $1/8$ period, would separate the two. The comparison needs an independent fractional clock at F and the assumed wait needs calibration. The books do not supply them. Without a calibrated wait even an exact remainder leaves the split between flight and reply open.
+Compare $e_1-e_0$ with $y$. For a smaller difference use the first row, for a larger one the second. Map the seven columns to
+
+$$0,\ c-x,\ c,\ c+e_0,\ c+e_1,\ c+e_0+y,\ c+e_1+y.$$
+
+Their time order agrees with the chosen row. Interpolate strictly increasingly in **time order** between the listed phases, fixing the end of the period. Apply this same map to every date in every period. It preserves all book orders and all matched precedences. At equality average two valid datings with the same parameters except for equal and opposite small changes to $e_1$. All strict precedences remain strict. This proves sufficiency without putting a duration on an issue count.
+
+With $c=1/2$ and both phases free, any reciprocal duration strictly between zero and half a period still works. If only one policy is dated at a time, a single reply phase of $1/8$ permits exactly $0<D<3/8$ for reciprocal travel. A joint dating cannot impose that single phase across policies.
+
+## What extra reading could separate the examples?
+
+Let F time the interval from its own marked issue to its own receipt. Subtract the whole $j-k$ periods counted at R. With equal rates the unknown constant offset cancels. The remainder is $x+y+e_i$. For a first reply independently calibrated to $e_0=1/8$, reciprocal durations of $1/8$ and $1/4$ give remainders of $3/8$ and $5/8$. A local comparison against a half-period after those whole periods, with total error strictly below $1/8$ period, would separate them. The books supply neither this fractional comparison nor the phase calibration. Without the latter even an exact remainder leaves the split between flight and reply open.
