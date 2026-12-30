@@ -1,0 +1,3 @@
+# Following the actual catch
+
+Compare U with B at the four launch homes where the first paths differ. Track each single grant to its stop. If it stops at a working home, fund that catcher with one new grant and let the next flight clear. Continue through the first physical collector or 32 releases. As a positive control, admit each successive grant at the original home instead, for 18 releases. Preserve both ordinary compact payment records and stop identity. This is a sequence of newly paid flights. Identity between the captured job and the new surplus would need a separate mark or proof. The homes and 18-release control were selected by following the first scan with the finite routing rule. Verify on both collar widths and the three alternative openings.
