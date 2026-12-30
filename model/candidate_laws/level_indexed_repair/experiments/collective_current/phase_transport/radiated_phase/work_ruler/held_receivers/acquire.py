@@ -11,8 +11,7 @@ HERE = Path(__file__).resolve().parent
 LAB = run_path(str(HERE.parent / "acquire.py"))
 RIG = LAB["RIG"]
 POINTS = tuple((x, -3) for x in (1, 4, 7, 10, 13))
-from engine import Settlement
-from continuation import reserve, advance_reserved
+Settlement = LAB["Settlement"]
 
 
 def name(a, i):
@@ -62,6 +61,8 @@ def expose(radius, shift=0):
 
 
 def purchases(wide=False):
+    from continuation import reserve, advance_reserved
+
     a, ix_on_mesh, coord, _, rim, _ = LAB["setup"](220 if wide else 150)
     if wide:
         striped, locations = LAB["WIDE"]["opening"](64, False)
