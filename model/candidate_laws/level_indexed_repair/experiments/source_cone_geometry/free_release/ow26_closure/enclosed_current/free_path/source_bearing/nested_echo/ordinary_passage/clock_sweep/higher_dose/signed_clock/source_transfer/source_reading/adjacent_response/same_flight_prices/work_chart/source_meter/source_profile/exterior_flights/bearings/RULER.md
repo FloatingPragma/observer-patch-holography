@@ -1,0 +1,11 @@
+# How accurately can three purchases agree on a common length?
+
+On identical matched copies of a signal’s incoming receipt, observers bid 3, 6 and 12 units to price the same six links. A common scale for each instrument can bring all three readings within a factor **1.08652** of one assigned length per link on both source preparations and both incoming cuts. That is the best possible multiplicative agreement on this finite data set. The assigned lengths are fitted work measurements. Independent echoes or free motion must establish their physical interpretation. [Signed observations](books.json.gz) · [Exact finite replay](ruler_agreement.py)
+
+Even giving each instrument an arbitrary strictly increasing calibration cannot make all three agree exactly. At the first arrival at 16 on the (3,3,0) source, the three-unit squared readings for 5–7 and 5–16 were 10/9 and 1. The six-unit readings were 17/18 and 19/18. The ordering reverses. On these identical incoming cuts, buying a ruler changes the response it measures.
+
+Write W for a reported squared range. Let each bid have a fixed positive gain multiplying length, and allow a separate common length for each link, incoming cut and source. If every calibrated length lies between 1/f and f times its assigned length, then each pair of calibrated squared readings differs by a factor at most f⁴. On 5–9 the measured W₃/W₁₂ is 76/45 on the second source. On 16–29 the measured W₁₂/W₃ is 23/20 on the first. Multiplication cancels the gains, so f⁸ ≥ 437/225. The fourth powers of gains (1, 5/4, 304/207), in bid order, attain equality for the whole set. The reader checks every link with rational arithmetic. The assigned length on each link is the geometric mean of the largest and smallest corrected readings. No Euclidean or constant-curvature embedding is assumed.
+
+Using the first source alone gives an optimum of (46/25)^(1/8), about 1.07920. Keeping that calibration fixed on the second source gives a factor (8303/4050)^(1/8), about 1.09389. This transfer is a retrospective check on archived observations. None of these numbers gives a distance in metres or a physical measurement uncertainty.
+
+Multiplying all ranges by a common length unit preserves the reversed order and the optimal factor. A conversion at Level 202 from work units to metres therefore leaves this test unchanged.

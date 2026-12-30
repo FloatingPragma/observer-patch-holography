@@ -1,0 +1,68 @@
+{
+  "opening_12_credit": 160,
+  "opening_16_credit": 86,
+  "source_transfers": 32,
+  "source_endpoint": 207,
+  "early_cut": [
+    0,
+    7,
+    4
+  ],
+  "late_cut": [
+    5,
+    12,
+    11
+  ],
+  "arms": {
+    "source-only": [
+      32,
+      []
+    ],
+    "early/1": [
+      249,
+      []
+    ],
+    "early/2": [
+      299,
+      []
+    ],
+    "early/3": [
+      321,
+      [
+        33,
+        7,
+        29
+      ]
+    ],
+    "early/6": [
+      359,
+      [
+        33,
+        7,
+        29
+      ]
+    ],
+    "late/3": [
+      321,
+      []
+    ],
+    "motor-only": [
+      304,
+      null
+    ]
+  },
+  "independent_arc_discrepancies": 47,
+  "early3_reference_word": [
+    [
+      7,
+      29,
+      33
+    ],
+    [
+      33,
+      7,
+      29
+    ]
+  ],
+  "reference_turn_credit": 89
+}
