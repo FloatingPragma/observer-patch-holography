@@ -61,6 +61,28 @@
         }
       ],
       "evidence": "README.md"
+    },
+    {
+      "label": "Release every home to ordinary repair",
+      "substrate": "Repeat the single B, local refill, matched blank and withheld-receipt preparations. After the two optional setup payments, permit every home in the original bounded patch to act, including B.",
+      "observer": "On the aligned release N pays K on entry 2 and receives its reply on entry 3. K receives on entry 3 and pays N on entry 4. Both endpoints sign the two transfers.",
+      "clock": "Read each partner’s issue and receipt in its own book. Follow all subsequent ordinary transfers until quiescence.",
+      "reading": "The aligned genuine single and the refill each make seven free transfers, including the return through N and a later payment by B, before filling a vacancy. With the original doors they make two transfers and settle elsewhere. Both blank and withheld controls stay quiet.",
+      "values": [
+        {
+          "label": "Aligned single",
+          "value": "7 transfers · 1 return to N"
+        },
+        {
+          "label": "Original doors",
+          "value": "2 transfers · 0 returns to N"
+        },
+        {
+          "label": "Aligned terminal home",
+          "value": "32676882"
+        }
+      ],
+      "evidence": "free_return/README.md"
     }
   ]
 }
