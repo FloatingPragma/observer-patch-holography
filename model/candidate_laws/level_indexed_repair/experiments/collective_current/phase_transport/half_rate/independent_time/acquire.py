@@ -13,8 +13,8 @@ SP = PRICE["SP"]
 TRIALS = ("fff", "ofo")
 
 
-def run(level, reverse, chart, sites, readers, circuits, setting):
-    table = SP["RIG"]["TABLE"]
+def run(level, reverse, chart, sites, readers, circuits, setting, *,
+        table=SP["RIG"]["TABLE"], counts=LAB["COUNT"]):
     bank, coords, _ = SP["PROBE"]["prepare"](
         SP["ACQ"]["TEMPLATE"], (level, 0, True, 0), reverse, changes=(),
         hands=tuple(tuple(h for h, _ in lane) for lane in table),
@@ -32,7 +32,7 @@ def run(level, reverse, chart, sites, readers, circuits, setting):
     cut = bank.credit + bank.debit
     purchases = {}
     if level == 202 and setting in TRIALS:
-        end = 2*LAB["COUNT"][level]
+        end = 2*counts[level]
         lengths = {u: int(cut[nodes[u]]) for u, *_ in readers}
         purchases = {str(u): [] for u in lengths}
         while min(map(len, purchases.values())) < end:

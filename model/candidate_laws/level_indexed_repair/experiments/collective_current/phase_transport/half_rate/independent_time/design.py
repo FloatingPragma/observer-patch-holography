@@ -58,6 +58,26 @@ def designs(width):
     yield from extend([])
 
 
+def layout(level):
+    _, readers, circuits, original, _ = LAB["layout"](level)
+    disc, xy, _ = LAB["SITE"]["LAB"]["chart"](level, 0)
+    ref, points, _ = LAB["SITE"]["LAB"]["chart"](202, 0)
+    at = {z: h for h, z in xy.items()}
+    codes = {ref.sparse(h): disc.sparse(at[z]) for h, z in points.items() if z in at}
+    loop = tuple((codes[u], codes[v]) for u, v in LOOP)
+    chart, sites = {}, {}
+    for h, z in xy.items():
+        if disc.distance[h] > 10:
+            continue
+        u = disc.sparse(h)
+        sites[u] = z
+        neighbours = LAB["NEAR"](h)
+        chart[u] = (tuple(map(disc.sparse, neighbours)),
+                    tuple(map(disc.sparse, sorted(neighbours, reverse=True))))
+    assert all(chart[u] == original[u] for u in original)
+    return loop, readers, circuits, chart, sites
+
+
 def check():
     assert not any(list(designs(w)) for w in range(1, 6))
     result = list(designs(6))
