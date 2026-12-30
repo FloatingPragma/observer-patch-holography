@@ -38,6 +38,43 @@ def pins(ev, words):
     return pending
 
 
+def buyer_loops(words, shared):
+    """Match the two ordinary buyer payments in each double-reply period."""
+    buyer = 62832
+    f, b = words[F], words[buyer]
+    marks, replies = {}, defaultdict(list)
+    for event, (n, phase, flag) in shared.items():
+        # Reference dates in fortieths of an F period, converted to eighths.
+        offset = {2: 15, 4: 20, 5: 21, 7: 26}[phase] + 13*flag
+        marks[event] = 8*n + LAB["Q"](offset, 5)
+        if phase == 7:
+            replies[n].append(event[1])
+
+    def match(i):
+        ordinal = f[:i+1].count(f[i])
+        return [j for j, v in enumerate(b) if v == (-F if f[i] == buyer else F)][ordinal-1]
+
+    loops = Counter()
+    for n, events in replies.items():
+        if len(events) == 1:
+            continue
+        first, second = sorted(events)
+        send = f.index(buyer, first)
+        hear = f.index(-buyer, send)
+        receive, reply = match(send), match(hear)
+        assert first < send < second and receive < reply
+        assert hear < f.index(-P, second)
+        inside = hear < second
+        loops[inside] += 1
+        back = 33 if inside else LAB["Q"](69, 2)
+        for event, offset in (((F, send), 27), ((buyer, receive), 32),
+                              ((buyer, reply), back), ((F, hear), back+5)):
+            assert event not in marks
+            marks[event] = 8*n + LAB["Q"](offset, 5)
+    assert LAB["C"]["precedences"](words, {F: P, R: F}, marks)[1] > 0
+    return loops
+
+
 def joint(records):
     shared, owners = {}, defaultdict(set)
     words = None
@@ -63,7 +100,8 @@ def joint(records):
             marks[key] = 8*n + LAB["Q"](offset, 2)
         slack = LAB["C"]["precedences"](words, {F: P, R: F}, marks)[1]
         assert slack > 0
-    return counts, {i: (shared[R, i-1][0], waits) for i, waits in owners.items()}
+    reports = {i: (shared[R, i-1][0], waits) for i, waits in owners.items()}
+    return counts, reports, buyer_loops(words, shared)
 
 
 def check():
@@ -82,12 +120,15 @@ def check():
             assert set(map(int, books)) == stations
             groups[base][wait] = row, books
         assert len(groups) == size
-        seen, tally = {}, Counter()
+        seen, tally, loops = {}, Counter(), Counter()
         for base, group in groups.items():
             assert len(group) == (2 if name == "survey" else 4)
-            counts, seen[base] = joint(group)
+            counts, seen[base], found = joint(group)
+            loops.update(found)
             tally.update(counts)
         assert (tally[0], tally[1]) == expected
+        assert (loops[True], loops[False]) == ((0, 2) if name == "survey" else (10, 12))
+        print(name, "buyer returns before and after the second reply", loops[True], loops[False])
         print(name, size, "underlying records, first and later replies", expected)
         if name == "transfer":
             for rev in (0, 1):
