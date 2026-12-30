@@ -36,8 +36,15 @@ def main():
     # Of the three preparations with a retained unit, both directions occur.
     occupied = [x for name, x in zip(arms, a) if name != "blank"]
     assert sorted(occupied) == [-1, 1, 1]
+    holdings = tuple(int(name != "blank") for name in arms)
+    joint = list(zip(holdings, a))
+    holding_information = entropy(holdings) + entropy(a) - entropy(joint)
+    assert abs(holding_information - (1 - 0.75 * entropy(occupied))) < 1e-12
     print("First radial changes at 258 and 440:", dict(zip(arms, outcomes)))
     print("Equal four-arm menu: H(258) = H(440) = H(258,440) = 1 bit")
+    print(
+        "Information about occupancy in the measured sign:", holding_information, "bits"
+    )
     print("Equal occupied arms only: H(258) =", entropy(occupied), "bits")
 
 
