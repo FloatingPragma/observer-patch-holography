@@ -26,6 +26,8 @@ On the three-station travelling pulse, the full passage restores the payment cou
 
 Two equal-work optical preparations retain different signed source records after the original catch is emptied. The same incident payment and paid guide settings give the same motion on 96 arms. For these source marks, the native mechanical transition forces equal outcomes under all common work- and receipt-controlled interventions. [Equal coasts, complete returns and held work bearings](experiments/particle_identification/energy/rest_pair/optical_x/impulse/marked_fork/README.md)
 
+Two independently calibrated switches at the same pulse contacts measure opposite crest and trough contrasts, and an equally funded neutral setting reads zero. Independent local suppliers reproduce the contrasts through exchanged inlets. The measured sign is the response of the detector to available work. [Charge-probe control and support on the complete prepared sphere](experiments/collective_current/phase_transport/radiated_phase/probe_pair/README.md)
+
 [Full criteria and theorem references](../REQUIREMENTS.md)
 
 ### OPH premises and predictions
