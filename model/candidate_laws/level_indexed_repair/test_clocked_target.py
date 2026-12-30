@@ -190,6 +190,38 @@ def test_common_reading_at_both_stops():
         reader["campaign"](row, anchor, 6, c["quotient"]())
 
 
+def test_two_clock_coincidences_on_the_actual_flight():
+    root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/centre"
+    for filename, digest in {
+        "clocks": "4df94c2dfdab277f26a3688f05e9ce5eacb39591f95edfc4403b8becc958fbcd",
+        "combined": "434534a65b8cd6c5cc2d377281dd1248cd7938280eeb2a9c5bd6e9f6fbcb9324",
+    }.items():
+        raw = gzip.decompress((root / f"{filename}.json.gz").read_bytes())
+        assert sha256(raw).hexdigest() == digest
+    replay = run_path(str(root / "clock_read.py"))
+    answers = replay["check"]()
+    assert len(answers) == 25
+    assert answers[33363969, 216] == answers[33360896, 576] == (0, 256, 6)
+    assert replay["combined"](0, 0, 144) == 0
+    assert replay["combined"](0, 0, 1) != 0
+    assert replay["combined"](0, 0, 0) == 0
+    with pytest.raises(AssertionError):
+        replay["period_word"]("03" * 309, 144)
+
+    # The signal orders after warm-up match directly, even without the decoder.
+    import json
+    stop = json.loads(raw)["-1/6"]["cuts"]
+    a, b = stop["8"]["217"], stop["9"]["577"]
+    for v in ("33360898", "33363999"):
+        assert a[0][1][v] == b[0][1][v] != stop["9"]["576"][0][1][v]
+    for column in (1, 2):
+        def repeating(slot):
+            word = bytes.fromhex(slot[column][2]["32676864"])
+            mark = bytes([replay["slot"](replay["K"], replay["O"])])
+            return word.split(mark, 21)[-1]
+        assert repeating(a) == repeating(b) != repeating(stop["9"]["576"])
+
+
 def test_six_parallel_weak_inputs():
     """Construct the input in 64 dimensions and apply the paper's matrices directly."""
     import numpy as np

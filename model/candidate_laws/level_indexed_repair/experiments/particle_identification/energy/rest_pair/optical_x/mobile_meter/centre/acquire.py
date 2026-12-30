@@ -47,7 +47,11 @@ def assay(parent, mode, u, k):
     return [warm, lab.pages(before)]
 
 
-def campaign(width, sense):
+def expose(lab, n):
+    return {tag: assay(lab, tag, v, k) for tag, v, k in R["menu"](n)}
+
+
+def campaign(width, sense, measure=expose):
     b, ids, source = A["TRAP"]["mounted"](width, sense, "flight", A["X"])
     assert R["SITES"] <= set(ids)
     lab = A["Lab"](A["clone"](b, ids), ids)
@@ -80,7 +84,7 @@ def campaign(width, sense):
                 lab.park(u)
             n = len(path)
             if n >= 7:
-                cuts[str(n)] = {tag: assay(lab, tag, v, k) for tag, v, k in R["menu"](n)}
+                cuts[str(n)] = measure(lab, n)
             if u == A["Y"]:
                 lab.park(A["END"])
         if b.settled:

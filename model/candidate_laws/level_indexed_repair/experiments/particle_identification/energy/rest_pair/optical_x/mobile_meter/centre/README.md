@@ -4,6 +4,8 @@
 
 This is a calibrated counter on level-indexed repair v0.1. The final law remains open. Ordinary local grants reproduce the detection. We have no measurement coupling this sign to an electric field.
 
+[Cross-check with two receipt clocks](CLOCKS.md) · The common count reaches 360 positions when either receiver also compares with the line clock. Three P deposits and eight Y deposits have the same advances on both clocks alone.
+
 [Initial question](PLAN.md) · [Predictions before flight](PREDICTIONS.md) · [Physical contacts](rig.py) · [Native acquisition](acquire.py) · [Records](books.json.gz) · [Cycle calculation](cycle.py) · [Independent replay](read.py)
 
 ## 2a · What the first detector cannot do
