@@ -155,20 +155,39 @@ def check(frames):
         assert x % 12 == y % 12 == 0
         return x // 12, y // 12
 
-    # 2 cos(2 pi k/5), again as pairs of integers.
-    cosine = ((2, 0), (-1, 1), (0, -1), (0, -1), (-1, 1))
-    powers = {p: [ONE, p, mul(p, p), inverse(mul(p, p)), inverse(p)] for p in ports}
-    for p, xs in powers.items():
-        for q, ys in powers.items():
-            a = b = 0
-            for i, x in enumerate(xs):
-                for j, y in enumerate(ys):
-                    u, v = character(mul(x, y))
-                    c, d = cosine[(i+j) % 5]
-                    a += u*c + v*d
-                    b += u*d + v*c + v*d
-            # Twice 25 times the trace of the product of the two answers.
-            assert b == 0 and a == (100 if p == q else 0 if mul(p, q) == ONE else 40)
+    # Each term in 10 H_p is (group element, exponent of zeta, sign).
+    # In the odd sector it is the negative frequency that selects Q_p.
+    def pulse(p, weak=-1):
+        powers = [ONE, p, mul(p, p), inverse(mul(p, p)), inverse(p)]
+        for j, g in enumerate(powers):
+            zg = mul(Z, g)
+            yield g, -j, 1
+            yield zg, -j, 1
+            yield g, -weak*j, -1
+            yield zg, -weak*j, 1
+
+    # Compare in Z[zeta] using phi = -zeta^2-zeta^3 and sum(zeta^i)=0.
+    chars = {g: character(g) for g in frames}
+
+    def pairing(xs, ys):
+        coeff = [0]*5
+        for g, j, s in xs:
+            for h, k, t in ys:
+                a, b = chars[mul(g, h)]
+                coeff[(j+k) % 5] += s*t*a
+                coeff[(j+k+2) % 5] -= s*t*b
+                coeff[(j+k+3) % 5] -= s*t*b
+        return tuple(v-coeff[4] for v in coeff[:4])
+
+    table = {p: list(pulse(p)) for p in ports}
+    for p, xs in table.items():
+        # Tr(H_p R_p) = zeta - zeta^-1. Overlaps miss a reversed weak line.
+        turn = [(p, 0, 1)]
+        assert pairing(xs, turn) == (10, 20, 10, 10)
+        assert pairing(pulse(p, weak=1), turn) == (0, 0, 0, 0)
+        for q, ys in table.items():
+            value = 200 if p == q else 0 if mul(p, q) == ONE else 80
+            assert pairing(xs, ys) == (value, 0, 0, 0)
 
 
 def main():
@@ -177,7 +196,7 @@ def main():
     assert frames == enrol(data["4"]) == enrol(data["5"])
     check(frames)
     print("Both panels recover 120 formal frames. First harmonic gives 3 + 2.")
-    print("Last survey only: constants. All 144 pulse overlaps checked.")
+    print("Last survey only: constants. All 12 orientations and 144 pulse overlaps checked.")
 
 
 if __name__ == "__main__":

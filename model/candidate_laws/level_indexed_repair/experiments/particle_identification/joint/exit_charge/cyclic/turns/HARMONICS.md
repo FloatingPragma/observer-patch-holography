@@ -44,9 +44,11 @@ For $g=1,z,A,zA$, the traces of $K R_g$ are respectively $14,6,-1+5\varphi,3+\va
 
 ## The pulse and the charge test
 
-On the selected space let $E_p$ project onto the $\zeta$ eigenspace of $R_p$. Use the same signed Fourier coefficient at every port,
+On the selected space let $\Pi_\pm=(I\pm R_z)/2$ and let $E_p(k)$ project onto the $\zeta^k$ eigenspace of $R_p$. The paper's convention selects **opposite frequencies** on the two blocks,
 
-$$H_p=R_z E_p,\qquad E_p=\tfrac15\sum_{j=0}^4\zeta^{-j}R_p^j.$$
+$$H_p=\Pi_+ E_p(1)-\Pi_- E_p(-1),\qquad E_p(k)=\tfrac15\sum_{j=0}^4\zeta^{-kj}R_p^j.$$
+
+Indeed $E_{\bar p}(k)=E_p(-k)$ at the opposite port. Thus $H_p-H_{\bar p}=E_p(1)-E_p(-1)$ and the forward pulse combined with the opposite backward pulse at $2\pi/5$ gives $R_p$ on both blocks.
 
 The relative minus sign also follows if the answer is scalar on each of the two selected lines, has trace zero and has unit strength on the triplet line. Those conditions are choices of apparatus.
 
@@ -55,6 +57,8 @@ Each block has one copy of each nonzero surviving frequency. Otherwise all conju
 The triplet factors through the sixty rotations and has trace $\varphi$ on a port. It is the ordinary rotation representation. To see the identification, a fifth turn has eigenvalues $1,\zeta,\bar\zeta$. Nonidentity turns of orders two and three have traces $-1$ and $0$ since the rotation group is simple, the determinant is one and no nonidentity turn can act by a scalar. The doublet has determinant one by the same generator argument. Conjugation on its three traceless Hermitian matrices gives the twisted rotation, with frequencies $0,2,-2$ on the ports. Thus its axis is the twisted axis of the paper. Choosing the axis conventions of the paper gives $R_p=\exp((2\pi i/5)(L_{n_p}\oplus(-m_p\cdot\sigma)))$. Hence $H_p=P_p\oplus(-Q_p)$. Reversing the frequency exchanges antipodes.
 
 As an independent check, the regular action contains each irreducible with multiplicity its dimension. The kernel consists of the constant, three triplets and two doublets by the dimensions above. Writing $t(g)=\mathrm{Tr}(K R_g)$, the character of one triplet plus one doublet is $(5t(g)-t(zg)-4)/12$. Applying the two Fourier sums to that character gives all 144 traces $\mathrm{Tr}(H_pH_q)$ exactly. They are 2 at equal ports, 0 at opposite ports and $4/5$ elsewhere.
+
+**Orientation control.** The checker also evaluates $\mathrm{Tr}(H_p R_p)=\zeta-\zeta^{-1}$ at every port. On the weak block $R_p$ has generator $-m_p\cdot\sigma$, so the line of $Q_p$ has eigenvalue $\zeta^{-1}$. Using $E_p(1)$ on both blocks instead selects the opposite weak line and gives zero for this trace. That error leaves all 144 pair overlaps unchanged because it reverses every weak axis together. The checker uses integer coefficients of powers of $\zeta$ for both comparisons.
 
 ## Why the sign memory alone is too small
 
