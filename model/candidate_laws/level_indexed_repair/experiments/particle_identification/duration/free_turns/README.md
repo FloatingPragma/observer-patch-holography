@@ -1,0 +1,69 @@
+# What time can a single free payment keep?
+
+**A turn of three receipts works as a common period on every isolated flight.** The claim concerns compatibility with causal order. The three parts of a turn may have different durations at different observers. Even allowing individual rates, neither one nor two receipt intervals per period works in general. The first example below uses only records from three homes on a complete Level 1 sphere.
+
+**One weighed capture ran nine full turns at N.** K predicted that count from its own ten receipts from N. No service gate or later funding intervened. This required a larger, paid instrument. Its nine turns attain the upper bound for one surplus at this location. The [source experiment](../../energy/rest_pair/outlet_calibration/reciprocal_bonds/extended_pickup/clock/free_return/README.md) with its original nineteen residents bought one return.
+
+The law is level-indexed repair v0.1. The final law remains open. These are exact finite counts on supplied openings. A proper time calibration against an independent instrument remains open.
+
+## 1 and 2a · What a receiver can predict
+
+Start with at most one resident per working register. Release one additional unit at an occupied register and let the law clear. At most one unit can move. A visit ends the flight on reaching a vacancy or collector. Match working payments by sender, side and ordinal, using the two local books. For this single flight the matching and local order give one causal chain. A complete chain is a comparison of the books. An individual home sees just its entries.
+
+Start at any arrival at u. Until and including its third subsequent return no directed edge can repeat. The first repeated edge would require four issues at its sender and hence an earlier repeated incoming edge, unless that sender is u. At u the fourth issue would already follow three returns. The argument includes a truncated last turn. See the [excursion proof](../README.md#why-three-returns-expose-the-next-layer).
+
+Consequently every three consecutive payers **after the first receipt** are distinct. Overlapping triples imply that the payer at credit j repeats at j + 3 whenever j ≥ 2 and that later receipt exists. At the launch register the argument starts at release and covers j = 1 as well. Each repeat on the same outgoing door also takes three credits at its sender. Both books therefore advance by three between consecutive payments on a directed contact once the first receiving credit in that comparison is at least two.
+
+The [prospective test](PLAN.md) used complete Levels 0–4 with opening seeds 1477 and 2026. Both Level 0 openings had zero qualifying repeats. The other eight openings gave **2,941 agreements in 2,941 eligible intervals**. A further 3,749 directed contacts occurred only once. Starting instead at the very first receiving credit gave gaps of one, two and three on 143, 351 and 755 comparisons respectively. Starting twelve units at once broke the three-at-both-ends prediction in 6,221 of 43,682 eligible comparisons. Intervals within a flight share contacts. These counts describe the finite menu.
+
+## 2b · The smallest period compatible with every isolated flight
+
+Write t(u,j) for a possible date of receipt j at u. Require strict increase along the matched chain. For a period spanning k intervals require t(u,j+k) − t(u,j) = P(u) > 0 whenever both receipts occur. The zero and the gaps inside a period are free. The dates are a mathematical test of the order, never an input to repair.
+
+**Lower bound.** At Level 1, seed 1477, the payment records give the strict chains below. A label u.j means receipt j at u. Intervening receipts are omitted.
+
+| k | First bracket | Reverse bracket |
+| --- | --- | --- |
+| 1 | 7.4 < 41.2 < 41.3 < 7.5 | 41.4 < 7.5 < 7.6 < 41.5 |
+| 2 | 7.5 < 22.3 < 22.5 < 7.7 | 22.5 < 7.7 < 7.9 < 22.7 |
+
+The first bracket makes the outside period strictly longer than the inside period. The reverse requires the opposite. Both contradictions survive discarding each first receipt.
+
+**Construction for k = 3.** Mark a receipt by its receiver and its local credit modulo three. Between two successive occurrences of a mark there cannot be two occurrences of another mark. That would require at least four arrivals at that other register in a single excursion, repeating an incoming edge.
+
+Assign the first date zero. At a repeat assign the previous date of that mark plus one. For a new mark choose any date strictly between the last assigned date and the earliest still future date of the form “assigned date plus one”. The last assigned date plus one is always available as an upper bound.
+
+To see why the rule works, consider a mark seen at date a which will recur. Before that recurrence no other mark can recur twice inside this interval. A repeated mark strictly inside must have its previous occurrence before a, so its due date is strictly before a + 1. Each new mark also fits before a + 1 by the insertion rule. Induction therefore keeps every date strictly increasing. All receivers can use period one. The reader constructs exact rational witnesses online. Halving or trisecting the available gap gives different dates on the same Level 1 flight.
+
+This is a smallest uniform **number of receipt intervals** in the stated class across single flights. It leaves the spacings within a turn and the physical duration of a turn undetermined. On a given finite chain even the equality of the fitted periods is a choice. Small perturbations preserving the strict inequalities can change the rates.
+
+## 2a and 2b · A clock powered by one capture
+
+The [turn forecast](SHELL_PLAN.md) and [collector forecast](LIMIT_PLAN.md) start with N (32674335) and K (32674328) on the bounded Level 202 B apparatus. Keep the original capture and sale and the two paid K issues. Set a resident at each additional working station through the selected radius. Arrange each noncentral station to pay all neighbours closer to N first, as measured in native contacts. Supply the unused outer doors at opening. Pay for every extra interior turn, parking its delivery. At release only N has a spendable surplus. The law chooses every subsequent payment.
+
+Let D be the first contact depth at which the surplus could reach a vacancy or collector. Every completed turn of N visits all neighbours of every previously visited site by the last-exit argument. Thus D full turns are impossible. The inward preparation attains **D − 1**. On turn j < D the frontier can receive at most once from each parent until its first outward payment. All its parent doors come first, so that outward payment cannot happen. Contacts switch lanes, excluding same-layer edges. No stop can yet be reached and the finite service must finish this turn. Each older site sends on every door. Each frontier site therefore receives from every parent and sends back to all of them. The turn uses exactly once each directed edge in the ball of radius j. The same frontier argument prevents the unfinished turn from entering layer D + 1.
+
+| Filled through | Extra residents | Additional paid turns of one door | Receipts at N | Receipts from N at K | Free transfers | N receipts with original inner doors |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 7 | 66 | 90 | 21 | 8 | 644 | 4 |
+| 8 | 90 | 90 | 24 | 9 | 933 | 7 |
+| 9 | 117 | 90 | 27 | 10 | 1,300 | 10 |
+| 10 | 146 | 90 | 27 | 10 | 1,314 | untested |
+
+The first nine turns end after 6, 24, 66, 138, 252, 414, 636, 924 and 1,290 transfers. These are causal positions, with no scheduler dates. At radius ten the final payment reaches the native collector 33358365. The patch contains every relevant contact including that collector. No choice outside the tested ball can change this continuation provided the same opening inside is maintained and no other unit enters.
+
+The withdrawal leaves the same equipment and no motion. The blank is also quiet. A local replacement at B reproduces the free records. The flight and deposit have the same work value for this job. The source of a grant cannot be recovered from these later contacts.
+
+**Withhold N.** Every complete turn starts with N paying K, and so does the unfinished turn. Subtract one from K's count from N to get the complete turns. In 24 further genuine releases, leave just one of the layer-eight stations vacant in turn. K always received eight payments from N. N counted 21, 22 and 23 receipts in 11, eight and five runs. All thirteen runs with 22 or 23 gave K the same entire release book. K cannot recover the remainder alone. The three neighbours K, B (32674330) and 32674332 together can. Sum their counts from N and subtract one, since N starts with one surplus and ends with none. This exact second check uses conservation and does not require the inward preparation. The predictions use a common start cut and closed books at settlement.
+
+**A separate ordinary probe.** With the [first opening](PLAN.md), a grant at 32674325 after capture gave N and K a repeated N-to-K payment in eight of nine preparations. Both ends read credits one and four. Radius eight with seed 1477 had only one such payment. Leaving B empty stopped the probe at B. A direct deposit without restoring the launch doors gave the same N and K books as the flight in all nine cases. Their complete paths differed first at 32674315 or 32674318. This comparison uses different funding from the weighed release above.
+
+## Reproduce
+
+Run `python -IBS read.py` and `python -IBS compare.py` for the two record audits. Run `python -IB acquire.py`, `python -IB shells.py` and `python -IB shells.py --limit` with the native model to reacquire the data. The latter two repeat the capture, check the original books and replay both service orders and both priorities at collar widths 11 and 13. Repetitions check implementation and boundary effects. They do not supply independent samples.
+
+| Record | SHA-256 |
+| --- | --- |
+| [One and twelve admissions, ordinary B probe](books.json.gz) | `af97617e8e2e76d4f699e6a703757a44e5da69c69674e0e4e36a13d1ef95daeb` |
+| [Seven through nine layers](shells.json.gz) | `3d5f884579cae56fc75bde86cc523745f79ff9d762ca9c5a6d59b11e86ed3d6c` |
+| [Native collector and one vacancy](edge.json.gz) | `cff2f3179f302868bcdf9b24dbd27b422aabef6dcfdd74cf6d39ce6312c0e9b3` |

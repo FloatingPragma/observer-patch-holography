@@ -76,6 +76,8 @@ def run():
         "../experiments/particle_identification/energy/rest_pair/pulse_price/verify.py",
         "../experiments/particle_identification/energy/rest_pair/pulse_price/inlet.py",
         "../experiments/particle_identification/energy/rest_pair/pulse_price/four.py",
+        "../experiments/particle_identification/duration/free_turns/read.py",
+        "../experiments/particle_identification/duration/free_turns/compare.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/third_read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/stops.py",

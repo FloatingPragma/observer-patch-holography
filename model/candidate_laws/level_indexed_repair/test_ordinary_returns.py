@@ -17,6 +17,38 @@ PRICE = run_path(str(Path(__file__).parent / "experiments/particle_identificatio
                       / "rest_pair/pulse_price/verify.py"))
 
 
+def test_earned_single_flight_and_terminal_collector():
+    directory = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    run_path(str(directory / "read.py"))["main"]()
+    run_path(str(directory / "compare.py"))["main"]()
+
+
+def test_period_witness_and_a_nested_cycle_that_cannot_fit():
+    clocks = run_path(str(Path(__file__).parent / "experiments/particle_identification/duration/free_turns/read.py"))
+    # Four arrivals at 2 between the first and fourth at 1 are forbidden.
+    with pytest.raises(AssertionError):
+        clocks["periods"]([1, 2, 2, 2, 2, 1, 1, 1])
+    path = [1, 2, 2, 2, 1, 1, 1, 2, 2, 2]
+    for split in (2, 3):
+        dates = clocks["periods"](path, split)
+        for row in dates.values():
+            assert all(y-x == 1 for x, y in zip(row, row[3:]))
+        streams = {u: iter(row) for u, row in dates.items()}
+        order = [next(streams[u]) for u in path]
+        assert all(x < y for x, y in zip(order, order[1:]))
+
+
+def test_a_reversed_pair_of_signed_arrivals_fails_even_at_fixed_totals():
+    clocks = run_path(str(Path(__file__).parent / "experiments/particle_identification/duration/free_turns/read.py"))
+    chart = {0: [[1, 2, -1], [1, 2, -1]], 1: [[0], [0]], 2: [[0], [0]]}
+    words = {"0": "0003010402", "1": "0300", "2": "0300"}
+    assert clocks["follow"](chart, words, 0) == [0, 1, 0, 2, 0, -1]
+    words["0"] = "0004010302"
+    clocks["local_clocks"](chart, words)
+    with pytest.raises(AssertionError):
+        clocks["follow"](chart, words, 0)
+
+
 def test_equal_cost_delay_and_unmarked_prices():
     assert GATE["check"]() == (318, 321)
     assert run_path(str(HERE / "capture.py"))["check"]()[0].total() == 1568

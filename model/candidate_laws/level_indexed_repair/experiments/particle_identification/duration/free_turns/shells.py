@@ -18,12 +18,13 @@ P, METER = LAB["P"], LAB["METER"]
 
 def layers():
     dist = {N: 0}
-    for r in range(1, 11):
+    for r in range(1, 12):
         for u in list(dist):
             if dist[u] == r-1:
                 for v in P.chart(u):
                     dist.setdefault(v, r)
-    assert [(u, r) for u, r in dist.items() if P.drain(u//2)] == [(33358365, 10)]
+    assert [u for u, r in dist.items() if r <= 10 and P.drain(u//2)] == [33358365]
+    assert dist[33358365] == 10
     return dist
 
 
@@ -56,12 +57,12 @@ def prepare(lab, reference, hold):
     return bank
 
 
-def commission(bank, dist, radius, aligned, reverse):
+def commission(bank, dist, radius, aligned, reverse, vacancy):
     buyer = clone(bank)
     jobs = []
     cut = LAB["current"](buyer)
     for u, r in sorted(dist.items()):
-        if not 0 < r <= radius:
+        if not 0 < r <= radius or u == vacancy or P.drain(u//2):
             continue
         if aligned:
             buyer.face(u, P.chart(u)[first(u, dist)], jobs)
@@ -70,27 +71,29 @@ def commission(bank, dist, radius, aligned, reverse):
             jobs.append(["fill", u])
     setup = buyer.pages(cut)
     trial = FREE["release"](buyer, False, False, reverse)
-    assert set(map(int, trial["residents"])) == {u for u, r in dist.items() if r <= radius}
+    assert set(map(int, trial["residents"])) == {
+        u for u, r in dist.items() if r <= radius and u != vacancy and not P.drain(u//2)
+    }
     assert not trial.pop("setup")
     return dict(jobs=jobs, setup=setup, **trial)
 
 
-def panel(width, priority, reverse, previous, captures):
+def panel(width, priority, reverse, previous, captures, limit):
     dist = layers()
     base, ids = LAB["REST"]["opening"](width, priority, "normal", True)
     hand = base.a.hand.copy()
     # These stations did not participate in the original experiment. Set
     # their doors at opening, before any admission, including near the sink.
     for u, r in dist.items():
-        if 8 <= r <= 9:
+        if 8 <= r <= (10 if limit else 9) and not P.drain(u//2):
             hand[ids[u]] = first(u, dist)
     base = P.Settlement(replace(base.a, hand=hand)).advance()
     assert base.settled
     names = {i: u for u, i in ids.items()}
     chart = {str(u): [list(P.chart(u)), [names.get(int(v)) for v in base.priority[ids[u]]]]
-             for u in dist}
+             for u, r in dist.items() if r <= (11 if limit else 10)}
     for u, r in dist.items():
-        if r < 10:
+        if r < (11 if limit else 10) and not P.drain(u//2):
             assert [names.get(int(v)) for v in base.near[ids[u]]] == [
                 None if P.drain(v//2) else v for v in P.chart(u)]
     runs = {}
@@ -106,14 +109,21 @@ def panel(width, priority, reverse, previous, captures):
         for hold in ((0, N) if arm == "flight" else (0,)):
             before = previous["runs"][f"{arm}/{hold}/1"]
             bank = prepare(lab, before, hold)
-            for r in (7, 8, 9):
-                for mode in ("original", "inward"):
-                    runs[f"{arm}/{hold}/{r}/{mode}"] = commission(
-                        bank, dist, r, mode == "inward", reverse)
+            if limit:
+                runs[f"{arm}/{hold}/10/inward"] = commission(bank, dist, 10, True, reverse, None)
+                if arm == "flight" and not hold:
+                    for v, r in sorted(dist.items()):
+                        if r == 8:
+                            runs[f"omit/{v}"] = commission(bank, dist, 10, True, reverse, v)
+            else:
+                for r in (7, 8, 9):
+                    for mode in ("original", "inward"):
+                        runs[f"{arm}/{hold}/{r}/{mode}"] = commission(
+                            bank, dist, r, mode == "inward", reverse, None)
     return dict(chart=chart, runs=runs)
 
 
-def main(record):
+def main(record, limit):
     load = SOURCE["READ"]["load"]
     previous = load(OLD / "books.json.gz")
     captures = load(OLD.parents[1] / "books.json.gz")
@@ -122,9 +132,9 @@ def main(record):
         for width, earlier in ((11, 3), (13, 5)):
             for reverse in (0, 1):
                 key = f"{earlier}/{priority}/{reverse}"
-                p = panel(width, priority, reverse, previous[key], captures[key])
+                p = panel(width, priority, reverse, previous[key], captures[key], limit)
                 assert data.setdefault(str(priority), p) == p
-    path = HERE / "shells.json.gz"
+    path = HERE / ("edge.json.gz" if limit else "shells.json.gz")
     if record:
         with path.open("xb") as writer:
             text = json.dumps(data, sort_keys=True, separators=(",", ":"))
@@ -134,6 +144,11 @@ def main(record):
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
-        raise SystemExit("Enable assertions. Use --record only on first acquisition.")
-    main(bool(sys.argv[1:]))
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--limit", action="store_true")
+    parser.add_argument("--record", action="store_true")
+    args = parser.parse_args()
+    if not __debug__:
+        raise SystemExit("Enable assertions.")
+    main(args.record, args.limit)

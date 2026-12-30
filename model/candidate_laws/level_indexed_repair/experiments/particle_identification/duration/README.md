@@ -1,5 +1,7 @@
 # A single-release clock bound that applies to the complete Level 202 sphere
 
+The [three-receipt comparison](free_turns/README.md) attains the full-turn bound at 32674335. A second observer predicts nine full turns from one weighed capture on a prepared instrument. Every isolated flight admits a common period of three local receipt intervals. Equal duration for individual receipts can fail.
+
 For many units together, the [opening-to-settlement bounds](CAPACITY.md)
 give **3,205 to 3,456 receipts at observer 0** on the full
 Level 202 opening with stock four and placement one. The
