@@ -39,3 +39,5 @@ On equal enrollment, a proper full 45° turn would map the signed responses (Z,X
 Run `python3 -IBS read.py` and `python3 -IBS source_swap.py` for the receipt and calibration comparisons. With the simulator dependencies, `python3 -IB acquire.py` and `python3 -IB source_swap.py --acquire` reacquire the two archives.
 
 At most half of the full original Level 202 catcher response fits a common polarization-only qubit model on the six enrolled inputs. A donor-mark swap takes the bound to zero. [Comparison and replay](qubit_fraction/README.md)
+
+On [three settings selected after the same launch](late_axes/README.md), one catcher reads the sign on half the enrolled preparations. A witness confirms transmission of the single science unit even on each unresolved outcome.
