@@ -1,0 +1,48 @@
+{
+  "id": "original-after-optical-capture",
+  "title": "Which optical record reaches the next receiver?",
+  "rows": ["OW-03", "OW-30"],
+  "preparation": "Three optical inputs reach the same weighed X on a bounded Level 202 opening. Both analyzer settings are fixed. Separate copies pay for a restored job or release one payment to a previously unused neighbour.",
+  "scope": "The records identify a retained source distinction and its writer. The ACD and BCD inputs remain indistinguishable at the new receiver. A coherent material phase still needs its own test.",
+  "frames": [
+    {
+      "label": "Compare the arrivals at X",
+      "substrate": "Launch A, ACD or BCD at 1940, keeping the upstream analyzer at AB and the downstream analyzer at CD.",
+      "observer": "The first observer reports positive for A and negative for ACD and BCD. X receives all four marks in every case and buys the same restored job.",
+      "clock": "X reads its first receipt. All six stages of the later job contain identical paid words across these three preparations.",
+      "reading": "Across the broader menu, equality of the arrival marks predicts equality of the full paid job transcript in both directions.",
+      "values": [
+        {"label": "Work purchases", "value": "80"},
+        {"label": "Arrival masks", "value": "10"},
+        {"label": "Distinct job transcripts", "value": "10"}
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Identify who wrote the original",
+      "substrate": "The original records the first occasion on which its author holds just the two named marks.",
+      "observer": "For A, observer 32677792 receives from 32677799 and writes AB. For ACD or BCD, observer 1943 receives from 1936 and writes CD. X retains that signed page.",
+      "clock": "Both writers date their page at their own first receipt. Their local books and the payers' issues confirm each contact.",
+      "reading": "After the full job W and its payee also hold the matching page. Another worker already knew that page before the purchase.",
+      "values": [
+        {"label": "AB writer", "value": "32677792"},
+        {"label": "CD writer", "value": "1943"},
+        {"label": "Writer credit", "value": "1"}
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Let X pay one unused neighbour",
+      "substrate": "Leave L vacant from before launch. After the optical arrival, fund X once and let the release clear.",
+      "observer": "L receives the same four-mark word in every case. It now holds AB after source A or CD after ACD or BCD. Putting the grant straight at L fills it without delivering any page.",
+      "clock": "L had no prior receipts or issues. Its first receipt follows X's first issue on the only paid contact.",
+      "reading": "L can distinguish the writer of a transported classical record at equal work. Distinguishing an independently varied phase at the caught target would require a different comparison.",
+      "values": [
+        {"label": "Free transfers", "value": "1"},
+        {"label": "Pages after X pays", "value": "1"},
+        {"label": "Pages after local funding", "value": "0"}
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

@@ -2,6 +2,7 @@
 
 import ctypes
 from dataclasses import replace
+from functools import cache
 import gzip
 import json
 from pathlib import Path
@@ -60,8 +61,10 @@ def meter(bank, ids, names, bids):
     return bill
 
 
-def campaign(width, sense, source):
+def prepare_source(width, sense, source, instrument=None):
     mesh, ids, src, gates, trigger, first = BOARD["board"](width, sense)
+    if instrument is not None:
+        mesh = instrument(mesh, ids)
     names = {i: u for u, i in ids.items()}
     path = BOARD["flight"](sense)
     cut = path.index(trigger)
@@ -107,6 +110,37 @@ def campaign(width, sense, source):
         record(u, v, source)
     assert set(expected) == {names[i] for i in np.flatnonzero(prefix)}
     assert all(parent.words(ids[u]).tobytes() == words for u, words in expected.items())
+    return parent, ids, names, src, gates, trigger, first
+
+
+def select(gates, p, q):
+    return [
+        branches[BOARD["PALETTES"][j % 2].index(ink)][0]
+        for j, (ink, branches) in enumerate(zip(colours(p) + colours(q), gates, strict=True))
+    ]
+
+
+@cache
+def reference_books():
+    return json.loads(gzip.decompress((HERE / "books.json.gz").read_bytes()))
+
+
+def caught(width, sense, source, p, q, instrument=None):
+    """Replay a physical deposit and verify the full original science and selector books."""
+    parent, ids, names, _, gates, _, _ = prepare_source(width, sense, source, instrument)
+    prefix = parent.credit + parent.debit
+    bank = NATIVE["fork"](parent)
+    service(bank, ids, select(gates, p, q))
+    expected = reference_books()[f"{sense}/{source}"]["rows"][f"{p}/{q}"]["books"]
+    assert delta(bank, prefix, names) == expected
+    assert bank.stock[ids[X]] == 1 and bank.hand[ids[X]] == 0
+    return bank, ids, names
+
+
+def campaign(width, sense, source):
+    parent, ids, names, src, gates, trigger, first = prepare_source(width, sense, source)
+    mesh = parent.a
+    prefix = parent.credit + parent.debit
     template = NATIVE["fork"](parent)
     # Reuse the reserved journal; the original prefix precedes every new index.
     from copy import copy
@@ -141,13 +175,7 @@ def campaign(width, sense, source):
         for q in SETTINGS:
             for k in mutable:
                 np.copyto(getattr(bank, k), getattr(template, k))
-            chosen = [
-                g[BOARD["PALETTES"][j % 2].index(ink)][0]
-                for j, (ink, g) in enumerate(
-                    zip(colours(p) + colours(q), gates, strict=True)
-                )
-            ]
-            service(bank, ids, chosen)
+            service(bank, ids, select(gates, p, q))
             books = delta(bank, prefix, names)
             assert (
                 not bank.stock[mesh.sink]
