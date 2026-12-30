@@ -8,6 +8,14 @@ We grade what follows for observers on the specified law and preparation. The si
 
 [Earlier assessments](https://github.com/FloatingPragma/observer-patch-holography/blob/13d72470bccaf452463bdc3d49bafbf734ababb6/model/candidate_laws/level_indexed_repair/SCORECARD.md) · [Experiment comparisons](openwave/README.md) · [Specification](SPEC.md)
 
+## Calibrations demonstrated on the reference law
+
+| Quantity the observers can transfer | Held result | Domain |
+|---|---|---|
+| Microscopic work per source exposure | Eight observers restored all 144 changed readings with one reference source across three single-contact changes. Two independent standards also restored all 24 readings on a connected two-contact exterior. [Work calibration](experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/three/pointer/zero/reciprocal/TRANSFER.md) | Sources funded inside the aperture, counts per repeated recipe on closed cycles. |
+| Three work distances | The direct W–C, T–C and W–T measurements agree with the independent B/U/D source substitutions. All three transfer across every tested single-contact change. [Work ruler](experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/three/pointer/zero/reciprocal/RULER.md) | Resistance distance in port payments per grant. A light-travel distance requires an independent optical timing measurement. |
+| Y's report date on O's clock | Six calibrated marks predicted all 144 held receipt dates. A constant-rate conversion predicts only six of 32 intermediate dates exactly. [Paid clock transfer](experiments/source_cone_geometry/free_release/source_motion/approach/guide_control/after_source/radial_control/two_job_clocks/local_probe/clock_transfer/flight_pair/fork_echo/gate_controls/virtual_frame/pilot_transfer/paid_report/README.md) | The specified reporting protocol, guide, source holding and funding. The initiating mark has a measured timing interval. |
+
 ## Common scorecard
 
 On complete Level 5 the [same receiver book](experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/README.md) accompanies nine distinct conserved readings. An elementary electric phase at common exposure has at most seven values. Given a calibrated cube and scalar colour action, the [five-level code](experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/PHASES.md) requires equal weak phases to cover all nine. The physical transfer and weak reference remain open. [Observer 1574](experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/after_intake/README.md) distinguishes the three 106-payment launches during a paid inquiry. Two guide jobs preserving all nine calibrations imitate every answer. The post-catch conserved sum at clearance is fixed by the held weight and later grants and withdrawals.

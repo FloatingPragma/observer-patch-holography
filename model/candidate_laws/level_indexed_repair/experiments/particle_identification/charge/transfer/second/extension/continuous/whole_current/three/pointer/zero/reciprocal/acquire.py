@@ -30,7 +30,7 @@ held = {
 
 
 class Mount:
-    def __init__(self, wide, mode, prior, *, attachment=("R", 33360993), second=None):
+    def __init__(self, wide, mode, prior, *, attachment=("R", 33360993), second=None, bridge=None):
         occupied, hand, _ = old["r"]["past"]["start"](mode, prior[mode]["launch"])
         self.sites = dict(site)
         if wide:
@@ -42,6 +42,12 @@ class Mount:
                 assert other != anchor
                 assert set(P.chart(extra)) & set(self.sites.values()) == {site[other]}
                 self.sites["E"] = extra
+        if bridge is not None:
+            assert wide and second is not None
+            assert set(P.chart(bridge)) & set(self.sites.values()) == {
+                self.sites["A"], self.sites["E"]
+            }
+            self.sites["H"] = bridge
         self.workers = list(self.sites.values())
         catch = sorted(
             {v for u in self.workers for v in P.chart(u)} - set(self.workers)
@@ -69,7 +75,7 @@ class Mount:
             for u, i in self.all.items()
         }
 
-    def trial(self, doors, recipe, *, commission=False):
+    def trial(self, doors, recipe, *, commission=False, max_cycles=20000):
         mesh = self.mesh
         hand = np.zeros_like(mesh.hand)
         hand[self.working] = doors
@@ -82,7 +88,7 @@ class Mount:
         run = native().advance
         sources = [self.all[self.sites[k]] for k in recipe]
         pockets = self.pockets
-        for cycle in range(1, 20001):
+        for cycle in range(1, max_cycles + 1):
             for i in sources:
                 bank.stock[i] += 1
                 bank.progress[1] = 0
@@ -95,7 +101,7 @@ class Mount:
             if commission or doors == final:
                 break
         else:
-            raise RuntimeError("No return within 20,000 repetitions")
+            raise RuntimeError(f"No return within {max_cycles} repetitions")
         assert np.array_equal(bank.stock, mesh.stock)
         counts = {
             k: Fraction(int(bank.sent[self.all[u], 0]), cycle)

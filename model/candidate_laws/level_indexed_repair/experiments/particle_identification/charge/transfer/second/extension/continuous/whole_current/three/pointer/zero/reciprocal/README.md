@@ -38,6 +38,8 @@ The matrix of these balance equations is symmetric. Its quadratic form is the su
 
 For a drive supported away from C and J, their balance equations also yield U−B = W−C and D−B = T−C in its port readings. Thus the difference of the component responses is W−T, and their sum with multiplicities one U and two D is 2T−L−R. The measured zero on the latter and a nonzero unit on the former force the fractions in the table. Swapping the two roles tests the prediction using the recorded purchases at the component sites.
 
+[Three independently measured work distances](RULER.md) transfer with the same W standard. [Two reference sources](TRANSFER.md#when-two-boundary-contacts-communicate) also calibrate a passive extension joining two contacts.
+
 ## Scope for OW-01, OW-12 and OW-20
 
 The closed premise is a reciprocal, additive work measurement on these specified sources and on this class of boundary extensions. The work scale comes from two reference sites. Relating it to an electron requires an independent measurement of how a separately prepared product responds to an electric probe. On the connected free guide a twelve-grant receipt counter passes both side standards and fails the additive component tests. Rotating the physical inputs also changes the projection on a fixed reader. A force measurement on a released, independently identifiable product must distinguish that alternative. [Free-guide receipts](../paid_target/README.md) · [Rotated preparations](../dipole/rotations/README.md)
