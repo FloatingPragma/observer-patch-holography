@@ -38,3 +38,5 @@ The initial Level 202 preparation extended 25 contacts around the source. The fi
 At radius 44 the two outer windows extend 47 and 51 contacts. They agree byte for byte on the 90 paired detector prefixes through their respective ninth or eleventh paid tick and its closing issue. These are repeated checks of prepared traffic. Prevalence on ordinary openings and extension to later records remain open.
 
 Run `python3 -IBS read.py` here for the archive and finite checks. To repeat the 110 native exposures to settlement, run `python3 -B acquire.py` and repeat with `--wide`, `--train` and `--long`. Each command checks its complete acquired bytes against the corresponding archive.
+
+The [finite support proof](support/README.md) now establishes the held pulse on every complete Level 202 sphere with the enrolled local opening. On those same receiver records, [a single clock brackets the two outer crests](chronology/README.md). The receivers also [buy work at the crest and hold one payment at the middle station](capture_work/README.md), then [price the distance between their stations](work_ruler/README.md).

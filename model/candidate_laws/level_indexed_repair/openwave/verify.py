@@ -21,6 +21,11 @@ def run():
     for script in (
         "../experiments/collective_current/phase_transport/half_rate/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/read.py",
+        "../experiments/collective_current/phase_transport/radiated_phase/support/read.py",
+        "../experiments/collective_current/phase_transport/radiated_phase/work_ruler/read.py",
+        "../experiments/collective_current/phase_transport/radiated_phase/capture_work/read.py",
+        "../experiments/collective_current/phase_transport/radiated_phase/capture_work/support.py",
+        "../experiments/collective_current/phase_transport/radiated_phase/chronology/read.py",
         "../experiments/collective_current/phase_transport/orbit_work/read.py",
         "../experiments/collective_current/phase_transport/half_rate/subclock/read.py",
         "../experiments/collective_current/phase_transport/half_rate/spatial/read.py",

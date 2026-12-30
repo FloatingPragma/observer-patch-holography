@@ -1,0 +1,11 @@
+{
+  "id": "dating-one-pulse",
+  "title": "Can one clock date both ends of a flight?",
+  "rows": ["OW-03", "OW-30"],
+  "preparation": "Let two paid paths meet at 65180. Three receivers on the prepared stripe record the same crest, then pool matched local tickets with their neighbours.",
+  "scope": "The immediate and delayed releases give bounds on the middle observer's clock. Physical tick duration and a free matter frequency remain open.",
+  "frames": [
+    {"label":"Date the first and last crest","substrate":"After the local collision no additional grant drives the flight. Each receiver closes its intake by making a payment.","observer":"62751 finds a chain from the first crest to its own record and a second chain to the held detector. Ten of its consecutive ledger entries lie between the outer confirmations.","clock":"62751 dates the first after its tick 1 and before tick 4. It dates the last after tick 4 and before tick 7.","reading":"One named clock brackets the two detections. The three receiver clocks need no shared origin or rate for this comparison.","values":[{"label":"Middle ledger words between outer crests","value":"17 through 26"},{"label":"Middle crest confirmed at word","value":"22"}],"evidence":"README.md"},
+    {"label":"Delay the launch and withhold the source","substrate":"Wait one source payment before releasing both paths, then repeat the matched blank.","observer":"The delayed crest moves all the bounds one middle tick. The blank keeps the same tick brackets but all three detectors read zero.","clock":"In the delayed run the middle station writes words 23 through 32 between the two outer crests.","reading":"The matched tickets establish an order. The signed readings and source controls identify the pulse.","values":[{"label":"Remote crest readings, joint launch","value":"+1, +1, +1"},{"label":"Matched blank","value":"0, 0, 0"}],"evidence":"README.md"}
+  ]
+}
