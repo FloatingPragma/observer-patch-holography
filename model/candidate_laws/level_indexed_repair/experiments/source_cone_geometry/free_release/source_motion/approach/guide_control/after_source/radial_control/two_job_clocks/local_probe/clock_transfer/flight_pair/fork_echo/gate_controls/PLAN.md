@@ -1,0 +1,5 @@
+# Do repeated signed payments measure the same travel time?
+
+In the ordinary Level 202 ring and bypass, use every direct payment between O and Y after the first optical gate, including the later payments made independently of the first echo. O counts receipts from K, and Y counts receipts from F. Compare the vacant and occupied sources, both funding patterns, direct and detoured science launches, and withdrawal of the second launch. The previous time bound matched the first marked request and reply at two gates.
+
+Test a stationary travel time across those extra contacts, allowing separate outward and return values. Report whether the whole histories admit the same time with the source on and off. Use the signed tickets and chronologies to constrain the difference which an observer could attribute to signal propagation when the source changes. State separately any rate, phase, reciprocity or stability assumption, and test how a result changes when that assumption is removed. Price the echo wait against the same source's measured round trip before interpreting a large shift in the return.
