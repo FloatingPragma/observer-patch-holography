@@ -25,3 +25,5 @@ The five stations 415, 419, 486, 559 and 628 were chosen from the two earlier ca
 This tests the persistence of one released job (question 1), the timing attributed to it (2a), and the records and brackets the two observers compare (2b). Measured settings in the surroundings can set the observed recurrence time at equal starting work. An identification of a material phase with frequency set by independently measured rest energy remains open for OW-03. The timing comparison used the stated guide, collection rules, clock purchases and service opportunities.
 
 Run `python3 -IBS read.py` for the independent reader. Run `python -IB acquire.py` and `python -IB clocked.py` with the reference law’s NumPy environment for native reproduction.
+
+A [finer clock at 195](finer_clock/README.md) separated the two short flights by a positive margin. For the original clock, [complete calendars of all receipts](joint_bounds/README.md) show that the margin could approach zero even when the reference intervals and both clock calibrations matched exactly.
