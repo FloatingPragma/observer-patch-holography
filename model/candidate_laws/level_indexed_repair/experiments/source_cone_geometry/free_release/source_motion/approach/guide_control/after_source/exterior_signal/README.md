@@ -31,3 +31,5 @@ Run `python -IBS read.py` and `python -IBS angle.py` here. In the reference simu
 A [third receiver](held_receiver/README.md) subsequently returned the door and 9-to-11 mark change predicted from separate guide purchases. The [five-station survey](source_plane/README.md) tests the radial reading at the first two receivers against each emitter's own work distances.
 
 The receivers also compare the [source flash and science signal](flash_reference/README.md) with their native incoming doors. They hear the same source on several doors as the guide evolves.
+
+A [timed exterior echo](closed_flash/README.md) returns to 12 through the same door in four versus one of 12's marks after the source flash. Three intervening probes remove the timing difference while its source bit remains visible. A [two-receiver test](flash_reference/parallax/README.md) identifies a shared emitting event and compares it with release at the relay.
