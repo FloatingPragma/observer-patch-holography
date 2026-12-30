@@ -113,6 +113,33 @@ def origin_probe_frame():
     }
 
 
+def product_circuit_frame():
+    origin = HERE.parent / "central/addressed_pair/origin_probe"
+    reader = run_path(str(origin / "product_circuit/read.py"))
+    bills = reader["read"](origin, verbose=False)
+    forward, reverse = bills["matched"]
+    extra, held = bills["extra"]
+    assert extra == held
+    return {
+        "label": "Reverse the current through both separated catches",
+        "substrate": "On the intact two-branch opening, pay for a six-contact circuit through the same two catchers. Reverse its signed payments on every measured edge. Each catcher then buys one job on each of its three doors.",
+        "observer": "33358343 and 33363974",
+        "clock": "Each catcher counts its own next three paid issues. The drive buyers account separately for all work before the assay.",
+        "reading": "Both catchers’ bills change with drive direction. Withhold both original products and the same change survives. One extra complete turn at each station preserves every net edge current and removes the directional bill difference. Each retained product saves one grant of the drive in either direction.",
+        "values": [
+            {
+                "label": "Two bills, forward and reversed",
+                "value": f"{forward} and {reverse} grants"
+            },
+            {
+                "label": "With extra turns at the same two currents",
+                "value": f"{extra} both ways"
+            }
+        ],
+        "evidence": "../central/addressed_pair/origin_probe/product_circuit/README.md"
+    }
+
+
 def build():
     run_path(str(HERE / "check.py"))["analyze"]()
     mixed = run_path(str(HERE / "mixed/check.py"))["analyze"]()
@@ -189,6 +216,7 @@ def build():
             central_frame(cycles),
             addressed_pair_frame(),
             origin_probe_frame(),
+            product_circuit_frame(),
         ],
     }
 

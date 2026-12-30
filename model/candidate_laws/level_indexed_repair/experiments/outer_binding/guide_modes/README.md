@@ -54,3 +54,7 @@ The spacing predicts an additional low-cost spatial response on ordinary repair 
 Run `python3 -IBS read.py` to independently match the paid books and check all 34 settings per level. In the reference-law scientific environment, `python -IB acquire.py` re-executes every free release and compares both archives byte for byte after decompression.
 
 A separate flat purchase predicts the ratio of even and odd excess work from either point source. Removing the side residents reverses both excesses at the unchanged detector settings. [Prediction, four readings and source-removal controls](work_ratio/README.md)
+
+Two exterior receivers buy jobs in pairs. Switching which side station is occupied changes the predicted number of paid pairs on held releases. Different odd-mode readings can still produce identical sale receipts. [Paired purchases and controls](paired_buyers/README.md)
+
+The work response predicts which source launches first reach the opposite attachment. A separate local buyer resolves a one-grant disagreement with fixed cadence at receipt 2,256. [Distant purchase forecast](opposite_attachment/README.md)

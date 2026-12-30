@@ -1,0 +1,3 @@
+# Continue the short-turn disturbance control
+
+The registered short-turn arm delivered just two marks within six driver turns. It captured the first return before a further clock mark arrived, but stopped before the third excursion. Repeat the same short-turn opening with eighteen independently funded driver turns so that all three original science returns have an opportunity to occur. Retire each loaned receipt exactly as before, stop at a measured changed science contact or report the observed exposure. Compare the changed or preserved full prefix to the unmounted shot and the six-turn pilot variant. This is a follow-up to the initially recorded short window.

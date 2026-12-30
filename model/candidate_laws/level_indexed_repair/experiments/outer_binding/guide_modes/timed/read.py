@@ -15,7 +15,7 @@ def load(path):
         return json.load(f)
 
 
-def decode(raw, d):
+def decode(raw, d, science_inlet=15):
     motor, watch = d["motor"], d["watch"]
     chart = d["chart"]
     active = set(d["active"])
@@ -48,7 +48,7 @@ def decode(raw, d):
             else:
                 w.append(a)
                 if u == watch:
-                    assert a >= 3 and chart[u][1][a - 3] == 15
+                    assert a >= 3 and chart[u][1][a - 3] == science_inlet
                     hit.append(date)
         if w:
             science[u] = w.hex()
