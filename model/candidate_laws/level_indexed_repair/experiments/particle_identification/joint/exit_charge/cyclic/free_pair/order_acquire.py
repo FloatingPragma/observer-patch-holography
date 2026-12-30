@@ -42,7 +42,7 @@ def stage(bank, word):
     return records(bank, start, stamps), covered
 
 
-def collect(level, rev):
+def prepare_prefix(level, rev):
     mesh = prepare(level, reverse_priority=rev)
     active = np.flatnonzero(mesh.active)
     setup = {str(u): [mesh.near[u].tolist(), int(mesh.hand[u]), int(mesh.mask[u])]
@@ -53,6 +53,12 @@ def collect(level, rev):
     parent = reserve(opening, {0: 120, mesh.bea: 120})
     data["prefix"], _ = stage(parent, BLOCK)
     assert not parent.remaining
+    return parent, data
+
+
+def collect(level, rev):
+    parent, data = prepare_prefix(level, rev)
+    mesh = parent.a
     for order in ("ABB", "BAB", "BBA"):
         trial = reserve(parent, {0: 124, mesh.bea: 125})
         commands, _ = stage(trial, order)
