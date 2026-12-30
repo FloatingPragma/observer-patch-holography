@@ -13,6 +13,7 @@ READERS = (
     "energy/rest_pair/optical_x/incident_burst/read.py",
     "energy/rest_pair/optical_x/incident_burst/levels.py",
     "energy/rest_pair/optical_x/common_radar/read.py",
+    "energy/rest_pair/optical_x/common_radar/work/read.py",
     "photon/static_response/six_ranges/work/echo_clock/read.py",
     "energy/recoil/shared_motion_reading/echo_clocks/read.py",
     "energy/recoil/shared_motion_reading/echo_clocks/third_port/read.py",
