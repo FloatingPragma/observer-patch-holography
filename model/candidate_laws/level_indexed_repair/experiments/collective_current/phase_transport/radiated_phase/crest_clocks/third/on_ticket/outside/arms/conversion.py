@@ -12,7 +12,7 @@ HERE = Path(__file__).resolve().parent
 LAB = run_path(str(HERE / "flight.py"))
 ORIGINAL = run_path(str(LAB["FIRST"] / "read.py"))
 M = ORIGINAL["m"]
-F, R = LAB["F"], LAB["R"]
+F, R, B = LAB["F"], LAB["R"], LAB["B"]
 LOW, HIGH = Q(601876, 10**6), Q(6092, 10000)
 
 
@@ -83,7 +83,21 @@ def assign(sent, received, order):
     return date
 
 
+def opening(panel, prices):
+    """The first two R releases enclose four ordinary priced transfers."""
+    length = Q(0)
+    for u, i, v, j in ((F, 4, R, 2), (R, 4, F, 5), (F, 6, B, 6), (B, 7, F, 7)):
+        out, inc = panel[u][0].index(v), 3 + panel[v][1].index(u)
+        a, b = panel[u][2][:i], panel[v][2][:j]
+        assert a[-1] == out and b[-1] == inc and a.count(out) == b.count(inc)
+        length += M["root"](prices[u, v])[0]
+    word = panel[F][2]
+    assert word[9] == panel[F][0].index(R) and word[:10].count(word[9]) == 2
+    return length
+
+
 def trains():
+    dt, (_, longest) = M["anchors"]()
     old, full = (json.loads(gzip.decompress(path.read_bytes())) for path in
                  (HERE.parent / "books.json.gz", HERE / "flights.json.gz"))
     surveys = M["load"](HERE.parents[1] / "survey.json.gz")
@@ -105,6 +119,7 @@ def trains():
             assert list(panel[u][:2]) == chart[u] == record["chart"][str(u)]
             assert panel[u][2].hex() == record["cuts"]["zero"][str(u)]
         ds = ORIGINAL["far"]["WORK"]["table"](copy, names, chart, -1, 96)
+        assert opening(panel, ds)*dt/longest > Q(200785, 100000)
         sent, received, order = batches(panel)
         date = assign(sent, received, order)
         marks = [date(sent[F, R, j][0]) for j in (1, 2, 8, 10)]
@@ -143,8 +158,17 @@ def totals():
     assert len(table) == 19
     for t, a, b in table.values():
         assert t-Q(1, 2) < LOW*a <= HIGH*b < t+Q(1, 2)
-    assert HIGH**2 < Q(36, 97) < (dt/lengths[1])**2
-    print("All 19 half-period tests pass over", LOW, "to", HIGH, "but the exact optical slope fails")
+    gmin, gmax = dt/lengths[1], dt/lengths[0]
+    assert HIGH**2 < Q(36, 97) < gmin**2
+    # Increase the train dates alone by 0.8%. Even the strict-order
+    # witness at HIGH then covers the exact optical price.
+    assert gmax < Q(1008, 1000)*HIGH
+    assert 4*M["root"](Q(193, 288))[0]*gmin > Q(201046, 100000)
+    assert Q(201566, 100000) < 4*M["root"](Q(194, 288))[0]*gmin
+    assert 4*M["root"](Q(194, 288))[1]*gmax < Q(201567, 100000)
+    assert max(max(t-gmin*a, gmax*b-t) for t, a, b in table.values()) < Q(34, 1000)
+    print("Half-period comparisons pass at T/G = 2 over", LOW, "to", HIGH)
+    print("Exact optical price excludes 2 and admits 2.016 with the other totals rounded.")
 
 
 if __name__ == "__main__":

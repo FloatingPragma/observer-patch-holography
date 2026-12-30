@@ -23,3 +23,26 @@ The largest squared work length on those contacts is 194/288. Thus g up to $6/\s
 **Strict order control.** The coarse assignment leaves entries in one group tied. In millionths of G add 0, 1, 2 by receipt position and 3, 4, 5 by issue position. This preserves the order of every book and shortens any priced interval by at most five millionths. At g = 0.609200 even that loss fits. The two measured R spans retain their lengths because their endpoint slots match. The fine dates witness the order and lower bounds only. They need no repeatability at that finer resolution.
 
 A uniform price for every leg, a zero handling time and the proposed change of unit are separate questions. The train test imposes lower bounds on individual payments. The guide comparison tests totals. A fit at the chosen resolution cannot calibrate proper time or remove the discrepancy with the exact optical reading.
+
+## A test with the optical reading fixed
+
+Take the measured optical difference as exact. This sets g between 0.613979193518 and 0.613979193523. All 18 other totals miss by less than 0.034 guide periods at this price. What can F say about T/G without adopting the group dates above?
+
+**Four payments alone exclude T/G = 2 if each ordinary payment costs at least its price.** Between F's first and second issues to R, the two stations and 62832 record these contacts in order. Entry numbers begin at one.
+
+| Issue | Receipt | Squared work length |
+| --- | --- | ---: |
+| F at 4 | R at 2 | 193/288 |
+| R at 4 | F at 5 | 193/288 |
+| F at 6 | 62832 at 6 | 192/288 |
+| 62832 at 7 | F at 7 | 192/288 |
+
+F issues again to R at entry 10. Even allowing zero handling time, on all twelve trains
+
+$$T/G \geq 2g\big(\sqrt{193/288}+\sqrt{192/288}\big) > 2.00785.$$
+
+This test uses no timing repeatability. It needs the lower bound on **ordinary** payments. Pricing only first deliveries does not justify this step. With the [two directed responses held fixed](FLIGHT.md), the five first deliveries instead require T/G above 2.01046.
+
+**A feasible comparison at T/G = 2.016.** Stretch only the train dates above by 1.008. The optical price is below 1.008 times 0.609200. All the previous strict lower bounds therefore hold at that price. Within the coarse assignment giving every payment one common interval, the longest purchased contact puts the threshold between 2.01566 and 2.01567. More general assignments can give other thresholds.
+
+This brackets the **minimum feasible ratio** for the ordinary-payment test between 2.00785 and 2.016. It gives no upper limit on the physical ratio. The 0.8% stretch was chosen using the comparison data. An independent experiment would need to distinguish the two rates on the same pair of clocks.
