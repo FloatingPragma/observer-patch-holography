@@ -1,15 +1,7 @@
-# Which reply reaches 7 before the third label?
+# Test the surviving calibration on independent links
 
-A follow-up on the [two reporting stations](SEAL_PLAN.md) of level-indexed repair v0.1. The final law remains open.
+On the standard Level 1 opening with only intake priorities reversed, the direct book comparison survived the [traffic test](TRANSFER_PLAN.md). Ada is slot 0, Bea slot 7. Let the ratio be Bea’s duration per three receipt intervals divided by Ada’s, with both durations stationary. The direct brackets require it strictly between 117/118 and one. The value 192/193 works on those two books.
 
-## 2a · What the first test missed
+**2b · Held comparison.** Freeze that value. Match every signed transfer at all working homes on the *same* settlement using the contact and its ordinal. Order events by local precedence and each issue before its receipt. Do not supply delays, missing contacts or lane dates. Test whether the assignment can survive every additional causal constraint on these two receivers. Check the two limiting ratios separately with weak inequalities. Keep a failure and test whether a smaller interval survives. Also test whether all stations could share the same type of stationary reading at independent rates by looking for a single adjacent pair whose direct comparisons exclude it. A two-observer success need not describe the rest of the sphere.
 
-Both clocks gave the predicted counts. The call by author 0 worked on 15 of 24 three-label cases. In increasing order, 7 processed the payment from 0 before 4's and could write its own pair. Even on a late return it got bit 1 from 2 just before it saw bit 4. In the first panel, a page by 7 at credit 13 can mean either duration.
-
-Change only the site of bit 1. Use 274 on Level 2 and 2t+114 on Levels 3 and 4. Keep Y, Q and both distant bits fixed. On the contact graph the new X can reach 2 in eight steps only through 7. If the step from 4 to 7 fails, 2 cannot give 7 the missing bit before its payment from 4. The intended comparison at W uses the presence of a page. Either 0 or 7 can now supply it. The Level 2 graph also has a shorter path between the labels away from the receivers. Keep all its trials.
-
-## 2b · Predictions for the new opening
-
-Read only W's retained page for bits 1 and 2 at credit 18. Predict **three** returns if a page exists and **four** if empty. Predict authorship by 7 in increasing priority and by 0 in decreasing priority for the short returns. For double inward loss expect an empty page in both orders. Keep the two-nearby-label control. Compare both clocks against the original releases and test for any disturbance to ordinary payments.
-
-Use all four hand choices in both priorities on each level. Check the original seed 1477, then test on a second seed 613 and its reversed enumeration. No label placement or decision changes after reading the new outcomes.
+**Control.** Repeat on the ordinary priority at the same seed. Verify the raw two-reader tapes and the complete tape digest against the first experiment. Reacquire with both independent work orders. Any fitted comparison is conditional on the stationary clock model. The same contact data may also support nonstationary clocks.
