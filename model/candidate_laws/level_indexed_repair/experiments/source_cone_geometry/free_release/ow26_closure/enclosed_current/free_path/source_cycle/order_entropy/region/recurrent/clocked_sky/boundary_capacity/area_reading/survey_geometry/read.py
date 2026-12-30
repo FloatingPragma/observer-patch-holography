@@ -84,18 +84,104 @@ def principal_minors(bonds):
     return singles, pairs, p(7), difference**2 - 4*prod(cov)
 
 
+def rooted_path(target, parents, sink):
+    path = [target]
+    while path[-1] != sink:
+        nxt = parents[path[-1]]
+        assert nxt not in path
+        path.append(nxt)
+    return path
+
+
+def signed_spokes(panel, data, target=33):
+    """Measure signed crossings on paths of the recorded last-door tree."""
+    sums, counts = Counter(), Counter()
+    for route, mark, last in data:
+        parents = {u:panel["doors"][str(u)][d] for u,d in zip(SITES,last,strict=True)}
+        paths = {u: rooted_path(u,parents,panel["sink"]) for u in SITES}
+        payer = route[0]
+        terminal = paths[payer][-2]
+        assert (terminal,last[SITES.index(terminal)]) == mark
+        if terminal != target:
+            continue
+        side = mark[1]
+        counts[side,payer] += 1
+        # The fixed directed path to this numbered outlet carries a constant
+        # inclusion reading on each of its spokes. Contract it for the other
+        # path measurements. The remaining spokes keep orientation 0 -> leaf.
+        compulsory = {v for v in LEAVES if 0 in paths[payer] and v in paths[payer][:-1]}
+        for i in LEAVES:
+            if i in compulsory:
+                sums[side,payer,i,i] += 1
+                continue
+            common = next(v for v in paths[0] if v in paths[i])
+            path = paths[0][:paths[0].index(common)+1] + paths[i][:paths[i].index(common)][::-1]
+            for u,v in zip(path,path[1:]):
+                if u == 0 and v in LEAVES and v not in compulsory:
+                    sums[side,payer,i,v] += 1
+                if v == 0 and u in LEAVES and u not in compulsory:
+                    sums[side,payer,i,u] -= 1
+    return {key: tuple(tuple(Q(sums[key[0],key[1],i,j],counts[key]) for j in LEAVES) for i in LEAVES)
+            for key in counts}
+
+
+def terminal_transfer():
+    """Exact electrical work prediction after fixing the numbered 33-to-sink exit."""
+    laplacian = ((3,-1,-1), (-1,3,0), (-1,0,3))
+    green = ((9,3,3), (3,8,1), (3,1,8))  # 21 times the grounded inverse
+    for i in range(3):
+        for j in range(3):
+            assert sum(laplacian[i][k]*green[k][j] for k in range(3)) == 21*(i==j)
+    spokes = ((1,-1,0), (1,0,0), (1,0,-1))
+    return tuple(tuple(Q(sum(a[i]*green[i][j]*b[j] for i in range(3) for j in range(3)),21)
+                       for b in spokes) for a in spokes)
+
+
+def source_resolved(census, signs):
+    # Direct spokes are ordered (7,33,65). Each matrix is an existence
+    # witness. Squared off-diagonals and the signed product are tested.
+    forms = {0: ((Q(1,3),1,Q(1,3)), (0,0,0)),
+             7: ((1,1,Q(1,3)), (0,0,0)),
+             33: ((Q(11,21),Q(3,7),Q(11,21)), (Q(2,7),Q(4,21),Q(2,7))),
+             65: ((Q(1,3),1,1), (0,0,0))}
+    cuts = {0: {Q(1,36)}, 7: {Q(1,12)}, 33: {Q(1,84), Q(1,28)}, 65: {Q(1,24)}}
+    for buyer, (diagonal, off) in forms.items():
+        a,b,c = map(Q, diagonal)
+        d,e,f = map(Q, off)
+        gram = ((a,d,e),(d,b,f),(e,f,c))
+        assert all(signs[side,buyer] == gram for side in (0,1))
+        if buyer == 33:
+            assert gram == terminal_transfer()
+        det = a*b*c - a*f*f - b*e*e - c*d*d + 2*d*e*f
+        minors = (1,a,b,a*b-d*d,c,a*c-e*e,b*c-f*f,det)
+        assert min(minors) > 0
+        total = sum(n for (u,_),n in census.items() if u == buyer)
+        for mask, minor in enumerate(minors):
+            included = sum(n for (u,m),n in census.items() if u == buyer and m & mask == mask)
+            assert Q(included,total) == minor
+        # Flipping a radial vector preserves every principal minor. The
+        # sign of the 33/65 cross term determines the two possible sections.
+        possible = {(a*(b+c-2*sign*f)-(e-sign*d)**2)/16 for sign in (-1,1)}
+        assert possible == cuts[buyer]
+        signed_area = (a*(b+c-2*f)-(e-d)**2)/16
+        assert signed_area == min(possible)
+
+
 def marked_mixture(data, opening, panel, weights):
-    funding = Counter()
+    funding, closings = Counter(), Counter()
     censuses = {0: Counter(), 1: Counter()}
     for route, mark, closing in data:
         buyer = route[0]
         funding[opening, buyer] += 1
+        closings[closing, buyer] += 1
         if mark[0] == 33:
             censuses[mark[1]][buyer,bond_mask(closing,panel)] += 1
         opening = closing
+    assert closings == funding
     assert len(funding) == 54*4
     assert all(n == weights[SITES.index(u)] for (_,u),n in funding.items())
     assert censuses[0] == censuses[1]
+    source_resolved(censuses[0],signed_spokes(panel,data))
     base, slope = Counter(), Counter()
     for (buyer, mask), total in censuses[0].items():
         i = SITES.index(buyer)
