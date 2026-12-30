@@ -48,3 +48,5 @@ For charge quantization the distinction matters. A cyclic group of order three a
 ## Replay
 
 [Plan](PLAN.md) · [Compact books](books.json.gz) · [Acquisition](acquire.py). Run `python3 -IBS read.py` here for the independent chart, payment and counter checks. Run `python -IB acquire.py` in the project environment for native acquisition at both collar widths, compared with the archived books. The checks reject any paid truncation at an artificial boundary. The preparation is a finite controlled region of Level 202.
+
+[Charge calibration with live exits](pointer/README.md) uses 55 and 144 positions to resolve full turns. Seven exterior observers can reconstruct all five inlet counts without the interior books.
