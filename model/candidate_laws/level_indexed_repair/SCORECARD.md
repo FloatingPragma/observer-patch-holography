@@ -28,6 +28,8 @@ Two equal-work optical preparations retain different signed source records after
 
 Two independently calibrated switches at the same pulse contacts measure opposite crest and trough contrasts, and an equally funded neutral setting reads zero. Independent local suppliers reproduce the contrasts through exchanged inlets. The measured sign is the response of the detector to available work. [Charge-probe control and support on the complete prepared sphere](experiments/collective_current/phase_transport/radiated_phase/probe_pair/README.md)
 
+The same optical X receives two distinguishable probe histories on its second intake. Both cost one recoverable grant and read −3 at X even though their upstream regional prices have opposite signs. With the original capture present either buys a return. Each deposit alone gives zero. [Probe records, signed standards and work at one target](experiments/particle_identification/joint/field_probe_x/README.md)
+
 [Full criteria and theorem references](../REQUIREMENTS.md)
 
 ### OPH premises and predictions
