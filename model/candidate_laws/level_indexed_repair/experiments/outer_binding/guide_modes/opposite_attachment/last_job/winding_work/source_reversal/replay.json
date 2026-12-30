@@ -1,0 +1,36 @@
+{
+  "id": "reverse-the-free-probe",
+  "title": "A probe reads the route after the job stops",
+  "rows": ["OW-04", "OW-05"],
+  "preparation": "Release a single surplus at 195 on two bounded Level 202 openings. Buy four setup jobs and change which station buys the fourth.",
+  "scope": "Six sellers, a probe and a distant catcher distinguish a persistent change along a route from work redeemable at its end.",
+  "frames": [
+    {
+      "label": "Catch the same job after different routes",
+      "substrate": "The distant source finishes. Release one job at 195. Three or four local setup purchases select its starting door.",
+      "observer": "3598 receives one deposit in both launch settings. On the second opening 2232 receives it in both.",
+      "clock": "Read the final incoming receipt and the next sale in each catcher's own notebook.",
+      "reading": "Six observers along the route measure opposite changes in the price of reaching the two circuit neighbours. The endpoint gains one spendable unit either way.",
+      "values": [{"label":"Initial difference","value":"−3 grants"},{"label":"Original launch, change","value":"−6"},{"label":"Advanced launch, change","value":"+6"}],
+      "evidence": "README.md#what-a-buyer-can-measure"
+    },
+    {
+      "label": "Ask 559 with a fresh job",
+      "substrate": "After clearance fund one probe at 421. Hold its first 559 receipt, if present. The laboratory opens a closing purchase at 636 when the probe is held or the route clears.",
+      "observer": "559 compares the jobs it can buy immediately on the closing receipt.",
+      "clock": "The local incoming payment from 636 closes both trials.",
+      "reading": "On the original launch 559 received the probe. On the advanced launch it missed. The extra receipt lets 559 make a second payment without funding.",
+      "values": [{"label":"Probe arrivals","value":"1 or 0"},{"label":"Unaided sales","value":"2 or 1"},{"label":"Fresh grants for three neighbours","value":"1 or 2"}],
+      "evidence": "README.md#can-another-observer-read-the-difference"
+    },
+    {
+      "label": "Move the deposit and check the forecast",
+      "substrate": "Move an idle resident to the original catcher before release. The free job travels one more transfer.",
+      "observer": "3415 or 2093 gains the work. Every probe ticket at 559 stays the same. On opening 878 the original-launch probe later reaches 44.",
+      "clock": "Each endpoint prices its next sale before and after its receipt.",
+      "reading": "The stored route response survives moving the final deposit. One longer-range forecast failed even though the early detection succeeded.",
+      "values": [{"label":"Extra science transfers","value":"1"},{"label":"Forecast probe endpoint","value":"575 after 42"},{"label":"Observed endpoint","value":"44 after 91"}],
+      "evidence": "README.md#can-another-observer-read-the-difference"
+    }
+  ]
+}

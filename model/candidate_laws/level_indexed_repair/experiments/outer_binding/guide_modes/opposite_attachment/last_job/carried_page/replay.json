@@ -1,0 +1,36 @@
+{
+  "id": "first-time-page",
+  "title": "An original reaches a first-time observer",
+  "rows": ["OW-03", "OW-04"],
+  "preparation": "Start one job at 195 after the distant source finishes. Put one resident at 547 and 474 before loading. Place five source marks at the reported stations.",
+  "scope": "The moving payment can deliver a newly formed journal page. The result tests whether first-copy supplies a material phase that advances in flight.",
+  "frames": [
+    {
+      "label": "Follow a page created in free flight",
+      "substrate": "Begin with A at 1091, B at station 354 and C at 484. Observer 417 creates its A/B original on a receipt from 354 after the original source has stopped.",
+      "observer": "547, 474 and 409 each retain 417's original on their first receipt of any kind.",
+      "clock": "The author records its fifth receipt. Each new observer records its first.",
+      "reading": "One unfunded flight carries the new page through three previously silent observers. Moving only the starting position of C changes which original they retain, although all three incoming tickets still carry A, B and C.",
+      "values": [{"label":"C at 484","value":"417 · receipt 5"},{"label":"C at 417","value":"354 · receipt 1"},{"label":"C at 1196","value":"No A/B original"}],
+      "evidence":"README.md#what-409-received"
+    },
+    {
+      "label": "Distinguish a copy from a local original",
+      "substrate": "Park C at station 2, outside the flight. The same three new observers now receive precisely A and B.",
+      "observer": "547, 474 and 409 compare who authored the A/B page each retained.",
+      "clock": "Each observer dates the original by its own local credit at authorship.",
+      "reading": "All three read their own name at credit one. With a third incoming mark, a fresh observer copies the earlier page unchanged. Neither outcome supplies a repeating material phase.",
+      "values": [{"label":"Through the clean segment","value":"Three local authors"},{"label":"Credit at authorship","value":"1 at each"}],
+      "evidence":"README.md#can-the-page-itself-be-a-clock"
+    },
+    {
+      "label":"Replace the job before and after delivery",
+      "substrate":"Use a fresh grant at 484 before the science reaches it, or park the original spendable unit after the genuine receipt from 417 and make the same purchase.",
+      "observer":"409 compares its incoming marks and its retained A/B original against the uninterrupted flight.",
+      "clock":"The actual 417→484 receipt identifies the late replacement point.",
+      "reading":"An early replacement brings A and C on the three ABC preparations and only A when C is outside the flight. A late replacement reproduces every downstream ticket and original, even the page created during flight. Stopping at 484 leaves 409 silent.",
+      "values":[{"label":"Early replacement","value":"No A/B page"},{"label":"Late replacement","value":"All 8 match uninterrupted flight"}],
+      "evidence":"README.md#what-survived-replacement"
+    }
+  ]
+}
