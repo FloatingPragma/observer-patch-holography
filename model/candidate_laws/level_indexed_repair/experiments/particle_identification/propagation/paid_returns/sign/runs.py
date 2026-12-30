@@ -65,6 +65,17 @@ def early_opening(trial):
     return a
 
 
+def exit_designs():
+    return product((108161, 108162), range(3), ("neither", "both", "early", "reserve"))
+
+
+def exit_opening(trial):
+    seed, first, name = trial
+    a = early_opening((seed, False, name))
+    a.hand[R] = first
+    return a
+
+
 def acquire(trials=designs, prepare=opening):
     assert runs["VERSION"] == "level_indexed_repair/0.1"
     for design in trials():
@@ -92,6 +103,10 @@ if __name__ == "__main__":
         mode = mode[1:]
         ARCHIVE = HERE / "early.json.gz"
         options = early_designs, early_opening
+    elif mode and mode[0] == "--exit":
+        mode = mode[1:]
+        ARCHIVE = HERE / "exit.json.gz"
+        options = exit_designs, exit_opening
     if not __debug__ or mode not in ([], ["--record"], ["--read"]):
         raise SystemExit("Use assertions and --read, no arguments to replay or --record once.")
     if "--read" not in sys.argv:
