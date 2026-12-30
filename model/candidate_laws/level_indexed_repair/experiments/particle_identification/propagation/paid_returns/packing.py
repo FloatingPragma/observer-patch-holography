@@ -26,10 +26,13 @@ def geometry():
 
 
 def predict(a, need, fixed=FRAME):
-    """Check all allowed hands together. Use only stock-four openings."""
+    """Bracket each contact on a tile with four units per first-lane worker."""
     neighbours, back = geometry()
     n = len(neighbours)
-    assert a.sink == 2 * n and np.all(a.stock[a.active] == 4)
+    assert a.sink == 2 * n
+    assert np.all(a.stock[:-1:2][a.active[:-1:2]] == 4)
+    assert np.all((1 <= a.stock[a.active]) & (a.stock[a.active] <= 4))
+    reserve = (0, a.stock[1:a.sink:2] - 1)
     known = np.zeros(2 * n + 1, bool)
     known[list(fixed)] = True
     known[SOURCE] = True
@@ -57,7 +60,7 @@ def predict(a, need, fixed=FRAME):
     for t in range(320):
         lane = t % 2
         incoming = (missed[:, 1-lane, feeds] + bias[:, lane]) // 3
-        spent = np.maximum(0, incoming.sum(axis=2) - 3 * lane)
+        spent = np.maximum(0, incoming.sum(axis=2) - reserve[lane])
         missed[:, lane, :n] = spent
         missed[1, lane, n] += 3
         missed[:, lane, n+1] += 3

@@ -186,3 +186,64 @@ def test_reduced_conditions_and_opportunities(whole):
     use = {u: 855 for u in branch["sites"](a) if u != 7122}
     with pytest.raises(AssertionError):
         check["predict"](a, use, fixed=list(use))
+
+
+def test_agreement_can_be_wrong(whole):
+    late = run_path(str(ROOT / "late.py"))
+    routes = late["routes"]
+    original = gzip.decompress(routes["ARCHIVE"].read_bytes())
+    all_books = {case: books for case, _, books in routes["unpack"](original)}
+    for reverse in (False, True):
+        x = all_books["original", 7122, reverse]
+        y = all_books["turn", 7134, reverse]
+        assert x[7133][0:6] != y[7133][0:6]
+        for u, c in zip(routes["PATH"], routes["CREDITS"], strict=True):
+            end = 2 * c + 3 + 12
+            assert x[u][:end] == y[u][:end]
+            assert whole["proof"]["test"]["local"](x[u][:end], c) == "33"
+    data = raw(late, "75a57cf8b475dcc7885915f017ef4c00cb96401ab6905900dfe1cee9ba3e848a")
+    assert late["compare"](data) == [
+        (((0, 1, 1), 7134, reverse), u, 0, 2)
+        for reverse in (False, True) for u in (6945, 2752, 2759)
+    ]
+
+
+def test_all_opening_settings(whole):
+    study = run_path(str(ROOT / "witness.py"))
+    counts, misses = study["certify"]()
+    assert counts == {0: 36, 1: 36, 2: 36}
+    assert misses == [((0, 1, 1), 7134, 2, (0, 0, 0), (2, 2, 2))]
+
+
+def test_disjoint_reports_and_local_ties(whole):
+    study = run_path(str(ROOT / "witness.py"))
+    data = raw(study, "a8bc5274951f9f366ec3c03955c3875588dd58698c7de871b6bc02ac738ffc10")
+    results, books = study["compare"](data)
+    assert results == {
+        (seed, skip): (actual, (actual,) * 3)
+        for seed in (92178, 92179)
+        for skip, actual in ((7108, 1), (7122, 0), (7134, 2))
+    }
+    # Even access to every earlier stored word cannot separate these pairs.
+    one, zero, two = (books[92178, v] for v in (7108, 7122, 7134))
+    assert zero[2752] == two[2752]
+    assert zero[2759][:858] == two[2759][:858]
+    assert one[7106][:899] == zero[7106][:899]
+    assert one[7106][899] != zero[7106][899]
+    assert zero[2759][858] != two[2759][858]
+    assert zero[6945][:844] == two[6945][:844]
+    assert zero[6945][844] != two[6945][844]
+    for skip in (7108, 7122, 7134):
+        assert books[92179, skip][7106] == books[92179, 7108][7106]
+    for b in (zero, two):
+        assert study["late"]["decode"](b[2752], 415) == 0
+    assert study["report"](zero[6945], 420) == {0, 2}
+    assert study["report"](two[6945], 420) == {0, 1}
+    # Give the reader the wrong witness, keeping its entire own book.
+    assert study["paired"](two[2752], 415, zero[7106]) == 0
+    assert study["paired"](zero[2752], 415, two[7106]) == 2
+    # The paired contact audit catches a false fourth payer.
+    wrong = dict(two)
+    wrong[6945] = zero[6945]
+    with pytest.raises(AssertionError):
+        study["confirm"](study["prepare"](92178, 7134), wrong)

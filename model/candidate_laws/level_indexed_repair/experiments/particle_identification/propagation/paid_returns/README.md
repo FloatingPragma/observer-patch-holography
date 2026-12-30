@@ -29,6 +29,11 @@ the sufficient conditions to 202 surrounding first doors.
 Six observers each recovered the source's actual choice
 on three further complete Level 6 openings.
 
+[Changing the reflector](LATE.md) can make three
+observers agree on the wrong door even after four
+groups of replies. A separate observer can then
+supply the missing distinction.
+
 ## 2a · What each observer reads
 
 Start with four units per worker on both lanes, placement
