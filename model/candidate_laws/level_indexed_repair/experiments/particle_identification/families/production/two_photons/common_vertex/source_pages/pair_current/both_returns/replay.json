@@ -1,0 +1,88 @@
+{
+  "id": "two-remote-buyers",
+  "title": "Can two remote buyers identify both products of a single encounter?",
+  "rows": [
+    "OW-01",
+    "OW-08"
+  ],
+  "preparation": "On a bounded Level 202 ring, release two caught products into converging guides. Reconstruct the first receipt at each of two remote buyers.",
+  "scope": "Tests selection of one shared encounter and separately spendable output deposits. The source labels, relay guides and signed-work instrument are supplied. Physical charge and conversion to photons remain open.",
+  "frames": [
+    {
+      "label": "Release the two captured products",
+      "substrate": "Prepay one resident at each catcher, drive the analyzer at the original encounter, then let both outputs move.",
+      "observer": "33363974 and 33360903",
+      "clock": "Receipts at the two catchers",
+      "reading": "The work instrument assigns the two catches opposite signs. Their guides join at 33360898.",
+      "values": [
+        {
+          "label": "Long guide",
+          "value": "+1 catch"
+        },
+        {
+          "label": "Short guide",
+          "value": "−1 catch"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Compare the two remote originals",
+      "substrate": "The first payment at the junction proceeds to the analyzer. The next returns along part of the long guide.",
+      "observer": "33360908 and 33358352",
+      "clock": "First receipt at each remote buyer",
+      "reading": "In the simultaneous trial each buyer inherits a different feeder’s second receipt. Sending the longer branch first makes both buyers retain its writer.",
+      "values": [
+        {
+          "label": "Side buyer",
+          "value": "33363969, receipt 2"
+        },
+        {
+          "label": "Far buyer",
+          "value": "33360896, receipt 2"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Buy two jobs",
+      "substrate": "After the free passage buy one job at each remote buyer, then reverse the purchase order on another copy.",
+      "observer": "33360908 and 33358352",
+      "clock": "First successful outward issue",
+      "reading": "Both buyers can spend the deposits. Funding the shorter catcher twice gives the same pair of discounts and changes the side writer.",
+      "values": [
+        {
+          "label": "With both deposits",
+          "value": "1 grant per job"
+        },
+        {
+          "label": "With neither",
+          "value": "2 grants per job"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Check the meeting across openings",
+      "substrate": "Keep the two catcher choices fixed. Admit the original sources jointly and in both successive orders.",
+      "observer": "33360908 and 33358352",
+      "clock": "Both local first receipts carry their writers’ local dates",
+      "reading": "Reading the two designated feeder pages selects ten genuine meetings for each ring priority. The pages certify production on this finite menu. The source of an electric or radiation response is open.",
+      "values": [
+        {
+          "label": "Meetings detected",
+          "value": "10 of 20 at these stops"
+        },
+        {
+          "label": "All meetings",
+          "value": "210 per priority"
+        },
+        {
+          "label": "False reports",
+          "value": "0 of 6,351"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}
