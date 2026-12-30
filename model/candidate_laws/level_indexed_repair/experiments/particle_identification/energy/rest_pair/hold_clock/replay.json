@@ -1,0 +1,36 @@
+{
+  "id": "anchored-hold-clock",
+  "rows": ["OW-02", "OW-03"],
+  "title": "Can the weighed capture tell how long it rested?",
+  "preparation": "The original four-payment flight reaches A. A pays a three-door acknowledgement. D receives it, counts independent T payments and sends the original release payment back to A.",
+  "scope": "A timed one-grant rest-work saving on a bounded Level 202 patch. Funding the acknowledgement permits replacement of the individual grant. Frequency and the conversion of D’s marks to proper time remain open.",
+  "frames": [
+    {
+      "label": "Bracket the quiet holding",
+      "substrate": "A’s last acknowledgement reaches D. One unit remains at A. The next A contact is D’s release.",
+      "observer": "D counts the receipts from T between hearing A’s acknowledgement and sending the release back to A.",
+      "clock": "Six T marks reach D overall. Moving the initial flight and acknowledgement changes the number inside the bracket from zero to six.",
+      "reading": "A remains occupied throughout the acknowledged bracket. Six marks contain five complete intervals between adjacent marks.",
+      "values": [{"label":"Holds","value":"0–6 marks"},{"label":"Held work","value":"1 grant"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Price the original task",
+      "substrate": "Run the original two probes, bid, closing task and restoration at every hold.",
+      "observer": "At the first successful bid W hears M then K and pays its usual neighbour. Both restoration outlets receive their original payments.",
+      "clock": "All seven D holds give the same thresholds on the occupied and blank preparations.",
+      "reading": "One anchored grant of work remains recoverable at every hold.",
+      "values": [{"label":"Occupied bid","value":"1"},{"label":"Vacancy bid","value":"2"},{"label":"Anchored saving","value":"511 keV"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Ask D to report its memory",
+      "substrate": "Only D’s earlier ticket order distinguishes the seven holds of one preparation at release.",
+      "observer": "When D buys an extra report on odd counts, 32676874 hears D once at one, three and five marks. Disabling the reporter leaves it silent at all seven.",
+      "clock": "The alternating outcome reads D’s stored count between two paid events.",
+      "reading": "Fresh paid probes with no access to D’s earlier order give identical responses. The alternating report measures exposure history.",
+      "values": [{"label":"Reporting holds","value":"1, 3, 5"},{"label":"Silent-control reports","value":"0"}],
+      "evidence": "README.md"
+    }
+  ]
+}

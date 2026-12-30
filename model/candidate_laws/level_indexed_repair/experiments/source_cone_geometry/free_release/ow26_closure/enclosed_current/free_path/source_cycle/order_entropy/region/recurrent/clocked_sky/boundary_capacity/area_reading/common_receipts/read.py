@@ -47,6 +47,7 @@ def slices(bank):
 
 def check_settings(panel, data, expected):
     tick_words, transient, sends = Counter(), Counter(), Counter()
+    prefixes = [Counter() for _ in range(3)]
     assert len(data) == 81
     for setting, (payments, next_doors) in data.items():
         opening = tuple(map(int, setting))
@@ -74,10 +75,15 @@ def check_settings(panel, data, expected):
             third = max(i for i, op in enumerate(word) if op >= 3)
             sends[sum(op < 3 for op in word[:third])] += 1
             tick_words[ticks] += 1
+            for table, stop in zip(prefixes, (i for i, op in enumerate(word) if op >= 3),
+                                   strict=True):
+                table[word[:stop+1]] += 1
     assert sends.total() == expected["decoded"] == 54
     assert sends == {int(k): v for k,v in expected["sends_to_third_receipt"].items()}
     assert transient == {int(k): v for k,v in expected["transient_receipts"].items()}
     assert sorted(tick_words.values()) == expected["receipt_only_class_sizes"]
+    assert [len(table) for table in prefixes] == [18, 42, 54]
+    assert Counter(prefixes[1].values()) == {1: 30, 2: 12}
 
 
 def check_drives(panel, data, warm):

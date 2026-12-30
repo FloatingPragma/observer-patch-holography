@@ -18,6 +18,21 @@ R=64t^2(1+t)^2/6561.
 $$
 This is positive everywhere except the balanced reference on the allowed interval $-1/9<t<1/7$. On the two held drives it is precisely 1/5184 and 4/50625. Even allowing complex Hermitian inner products would require $R\le0$. The invariant volume count alone would miss this failure. The criterion tests these specific journal questions as simultaneous minor readings. The [earlier joint entropy measure](../README.md) remains available.
 
+**Which histories can still use a tetrahedron?** The observers can compare the first paid issue of each purchase and identify who funded it. Conditioning on this recorded fact restores the simultaneous interpretation on both marked clocks. Each donor's seven frequencies agree with the principal minors of a single positive matrix on every source mixture above. Every recurrent setting enters the per-donor calibration with the same multiplicity. The resulting volumes and midpoint areas, in the statistical geometry defined by these measurements, are:
+
+| Donor | Squared volume | Squared midpoint area from signed paths |
+|---|---:|---:|
+| 0 | 1/324 | 1/36 |
+| 7 | 1/108 | 1/12 |
+| 33 | 1/756 | 1/84 |
+| 65 | 1/108 | 1/24 |
+
+**Why the source matters.** Each donor visits every closing tree equally often. There are $3·2·3^2=54$ possible trees: once 0 chooses its leaf, that leaf must choose one of its two collector outlets. Following the donor's last outgoing edges always reaches the numbered outlet where its paid flight ended. The last departure from each visited home advances along the flight to a later departure. On this star, marking a particular terminal edge therefore fixes the unique internal path from the donor to 33, then the numbered exit of 33. All trees containing this path occur equally often. Forced spokes give a deterministic inclusion and a unit diagonal in the bond matrix. Contracting the compulsory path gives the uniform tree problem for the other spokes.
+
+**An orientation test on those same books.** For each remaining spoke $0\to i$, follow the unique tree path from 0 to $i$ after contraction. Count its signed traversals of every remaining spoke oriented $0\to j$. The averages measured in both runs give all the entries of the matrix whose minors predict the bond frequencies. For donors 0, 7 and 65 the matrix is diagonal. For donor 33 the numbered 33-to-collector exit is the only compulsory edge. After identifying 33 with the collector, the grounded Laplacian on (0,7,65) has diagonal (3,3,3) and off-diagonals (−1,−1,0) in pair order 12,13,23. Its transfer matrix for the three oriented spokes has diagonal $(11,9,11)/21$ and off-diagonals $(6,4,6)/21$, precisely the signed book averages. Reversing radial signs could give area squared 1/28 with the same *unsigned* seven probabilities. The positive measured cross terms select **1/84**. This contraction conditions a statistical ensemble on the observed funding and outlet. It supplies no measurement that two physical homes moved closer. The work prices on the four-home bank still need a physical length calibration.
+
+At fixed mean volume and fixed marked frequency, transferring share from 65 to 7 raises the measured area while lowering the inner entropy. At fixed mean volume alone another transfer changes the entropy while leaving area unchanged. [Held comparison and finite control](BALANCE.md)
+
 ### Which distances did the signals cross?
 
 Every transfer in the 3,888 paid flights has a matching receive entry. Their only working links join 0 to a leaf. The table counts complete immediate returns 0→leaf→0 within one funded flight. Columns follow leaf order 7, 33, 65.
@@ -28,7 +43,7 @@ Every transfer in the 3,888 paid flights has a matching receive entry. Their onl
 | Door 0 of 33 | 14, 5, 59 | 22, 13, 67 |
 | Door 1 of 33 | 5, 0, 32 | 13, 0, 40 |
 
-Each whole drive also contains returns visiting another leaf through 0 in both directions. In start/other-leaf order (7,33), (33,65), (65,7) their counts were (34,18,2) and (2,18,34). On the door-1 sample there were none. These are actual issued and received tickets. Their durations still depend on turnaround and clock calibration. Even with known radial light times and symmetric propagation, a leaf-to-leaf journey via 0 measures the sum of two radii. It gives no straight chord or angle between the rays. With equal work radii the squared work chord divided by that squared path length is 3/10.
+Each whole drive also contains returns visiting another leaf through 0 in both directions. In start/other-leaf order (7,33), (33,65), (65,7) their counts were (34,18,2) and (2,18,34). On the door-1 sample there were none. These are actual issued and received tickets. The numbered doors distinguish the three directions at 0. Assigning a physical angle to a pair requires an angular calibration. Each return duration still depends on turnaround and clock calibration. Even with known radial light times and symmetric propagation, a leaf-to-leaf journey via 0 measures the sum of two radii. It gives no straight chord or angle between the rays. With equal work radii the squared work chord divided by that squared path length is 3/10.
 
 ### A sharp area bound even if the radial and volume calibrations are granted
 
