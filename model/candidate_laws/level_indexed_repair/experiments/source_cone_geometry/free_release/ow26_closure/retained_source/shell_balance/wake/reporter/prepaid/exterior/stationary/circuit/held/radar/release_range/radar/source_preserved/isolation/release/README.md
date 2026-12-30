@@ -1,0 +1,23 @@
+# Does a second released job reach the source?
+
+All clocks, hands and holdings outside C initially agree. Load one or two units at C and run the [four-station source comparison](../README.md). After 7 receives the same ticket on both arms, an independent launcher S buys one job. **Its first payment goes to R in both preparations. Its second contact reaches C after the one-unit source preparation and reaches a different catcher Y after the two-unit preparation.** Both payments ran under ordinary service with no further funding or dispatch. The [forecast was recorded before acquisition](PLAN.md).
+
+| Reading on the two-contact flight | One initial unit at C | Two initial units at C |
+|---|---|---|
+| C’s job price at launch | 1 grant | 0 grants |
+| S’s first job, priced independently | 1 grant, aimed at R | 1 grant, aimed at R |
+| Tagged receipts on the stations’ own clocks | R[1], then C[2] | R[2], then Y[1] |
+| Squared work ranges to C at launch, first arrival and second arrival | 143/144 → 191/288 → 0 | 71/72 → 21/32 → 281/288 |
+| Second displacement on that ruler | Inward | Outward |
+
+**How the job is identified.** The supplied starting hand at S points to R. Both source preparations leave S’s journal empty. One new grant activates S’s previously priced resident, and S issues at credit 0. R starts with one resident, receives only S’s new ticket and makes one payment at that same local credit. In each service, deleting the probe grant removes precisely the tagged transfer and leaves the other transfers with their original payloads. Omitting the mark leaves all issues, receipts, doors and earlier marks unchanged. Both ends of every transfer agree. This identifies the work enabled by the new grant through the second handoff. On the lower arm C also receives another ticket in the same visit. The books need a new funding comparison before assigning the probe beyond that catch.
+
+**What causes the change.** In the original source exposure only the upper arm paid R and received its payment back. R therefore faces the next door after C on that arm. A purchased test job at R before launch independently predicts the second destination in both cases. If the other stations are held while S and R each make one payment, the same two signed transfers occur. Leaving S’s original hand in place bypasses R and gives identical destinations through both contacts (…88056, …88045). The prior state of C caused the contrast in these matched preparations. R’s prior issue suffices to explain it, including when C stays parked during the probe.
+
+**Which gravity premise this establishes.** On each of the three flight cuts four buyers independently purchased the 96-grant reciprocal work ruler on copies, subtracting the unassisted completion. All six measured distances agree across the three cuts of each arm. On the second leg the signs in the table hold for *any positive duration on each arm*, even with different clock calibrations. The source landmark records the tagged hit on one arm only, independently of a distance model. Both collars give identical books. The squared length of the common S→R leg at this dose is 95/144 on the lower arm and 21/32 on the upper. [Work distance and signed survey definition](../../../../README.md)
+
+The [large-dose theorem on these two grounded collars](../../../../dose_limit/README.md) gives one limiting squared work distance, \(d_{ij}^2=(e_i-e_j)^T G(e_i-e_j)\) with positive-definite \(G=(3I-A)^{-1}\), independent of the opening holdings and hands. In that limit both arms have exactly equal initial ranges to C and exactly equal ranges at R. At the second contact the lower arm still reads zero while the upper arm has strictly positive range to C because Y and C are distinct. This is a prediction from the measured paths and the finite-graph ruler theorem. The endpoint difference survives on a common limiting ruler.
+
+C’s bids after the first contact are 1 on both arms. After the second they are 0 on both. B’s bid stays at 2 throughout. Thus the second probe measures a controlled response to source preparation on an independently priced range. C’s initial price difference has disappeared by the first contact. The calibrated rest mass, a maintained gravitating source, a freely falling material standard and an inverse-square strength remain open.
+
+Run `python3 -ISB read.py` to check the source exposure against its archived pair, the flight and controls, the bids and all 48 work purchases across both collars. In the reference environment, `python -IB acquire.py` reproduces all [native books](books.json.gz). The two widths are a boundary check on the same local preparation.
