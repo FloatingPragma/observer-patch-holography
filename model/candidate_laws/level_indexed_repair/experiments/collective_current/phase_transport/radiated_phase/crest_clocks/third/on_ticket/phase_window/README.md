@@ -2,7 +2,7 @@
 
 **Observer 62737 can identify two neighbouring events around every tagged departure without adding any payments.** On the chosen pilot clocks, every common tagged travel time strictly between zero and half a period fits all the observed orders. The two neighbouring events can even have identical exact dates in the 1/8 and 1/4 accounts. The comparison gives a specific target for a separate instrument.
 
-Use the [unchanged train and its labels](../README.md) on the bounded Level 202 preparation. F is 62737, R is 62742. Fix F's receipts from 63112 at integers and R's receipts from F at integers plus 1/2. This is one compatible rate and offset choice. Look only at each local order and the matched payments among the 17 recorded stations. A common positive duration D for the tagged legs is the hypothesis under test. Other payments can have different durations. [Test design](PLAN.md) · [Settled books without a purchase](../survey.json.gz)
+Use the [unchanged train and its labels](../README.md) on the bounded Level 202 preparation. F is 62737, R is 62742. Fix F's receipts from 63112 at integers and R's receipts from F at integers plus 1/2. This is one compatible rate and offset choice. Look only at each local order and the matched payments among the 17 recorded stations. A common positive duration D for the tagged legs is the hypothesis under test. Other payments can have different durations. The [additional exchange with 62832](FOUR.md) tests the stronger rule that ordinary payments and tagged ones take the same time per measured work length. [Test design](PLAN.md) · [Settled books without a purchase](../survey.json.gz)
 
 ## A local reading within the period
 
