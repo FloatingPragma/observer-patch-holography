@@ -12,9 +12,29 @@ OPT = MOUNT["OPT"]
 N = 40
 
 
-def train(base, active, quiet, ring, drive, layers, loc, reg, words, clock, bids, send):
+def train(
+    base,
+    active,
+    quiet,
+    ring,
+    drive,
+    layers,
+    loc,
+    reg,
+    words,
+    clock,
+    bids,
+    send,
+    *,
+    pause=None,
+):
     from continuation import reserve, advance_reserved
 
+    after, extra = (0, 0) if pause is None else pause
+    if pause is not None and not (1 <= after < N and extra > 0):
+        raise ValueError(
+            "A pause needs a release inside the train and a positive pilot count."
+        )
     if sum(map(len, drive.values())) == 8:
         return {}
     assert sum(map(len, drive.values())) == 4 * (len(ring) - 1)
@@ -33,7 +53,7 @@ def train(base, active, quiet, ring, drive, layers, loc, reg, words, clock, bids
         for step in (12, 16):
             for phase in (3, 7):
                 for enabled in (True, False) if phase == 3 and step == 12 else (True,):
-                    turns = phase + (N - 1) * step + 12
+                    turns = phase + (N - 1) * step + 12 + extra
                     motors = (de, dv)
                     pool = {
                         loc(d): 3 * turns + 1 - int(opening.stock[loc(d)])
@@ -66,6 +86,8 @@ def train(base, active, quiet, ring, drive, layers, loc, reg, words, clock, bids
                                                 pending = True
                                                 advance_reserved(run, [loc(e)], limit=0)
                                             due += step
+                                            if len(admissions) == after:
+                                                due += extra
                                     if p == v:
                                         assert who == dv
                                         counts[v] += 1
