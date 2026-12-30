@@ -1,0 +1,3 @@
+# Two receivers eleven working contacts apart
+
+On one opening of the Level 202 guide, ask whether Y and a second receiver X can accept independently chosen positive, negative or neutral preparations while two fixed pairs of task prices report the two signs. Include either buyer alone, the blank, and vacancies at both final payers. Check each side against its single-source control and retain both notebooks when the summed ternary residue is ambiguous. Compare the change of the calibrated ternary inventory in each region with signed bilateral payment accounting over the same cuts. Record any remainder at the sources. Prices are challenged on prepared copies.

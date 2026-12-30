@@ -49,6 +49,12 @@ READERS = (
     "charge/ordinary_source/phase_subdivision/common_catch/geodesic/read.py",
     "charge/transfer/second/extension/continuous/read.py",
     "charge/transfer/second/extension/continuous/bounds.py",
+    "charge/transfer/second/extension/continuous/custody/read.py",
+    "charge/transfer/second/extension/continuous/composition/read.py",
+    "charge/transfer/second/extension/continuous/whole_current/read.py",
+    "charge/transfer/second/extension/continuous/whole_current/admission.py",
+    "charge/transfer/second/extension/continuous/whole_current/directions.py",
+    "charge/ordinary_source/phase_subdivision/common_catch/paid_carry/read.py",
     "joint/field_probe_x/reversible_command/read.py",
     "joint/field_probe_x/reversible_command/continuation/sector.py",
     "joint/field_probe_x/reversible_command/continuation/read.py",
@@ -830,6 +836,11 @@ ACQUISITIONS = (
     "charge/ordinary_source/phase_subdivision/common_catch/geodesic/acquire.py",
     "charge/ordinary_source/phase_subdivision/common_catch/geodesic/folds.py",
     "charge/transfer/second/extension/continuous/acquire.py",
+    "charge/transfer/second/extension/continuous/custody/acquire.py",
+    "charge/transfer/second/extension/continuous/composition/acquire.py",
+    "charge/transfer/second/extension/continuous/composition/report.py",
+    "charge/transfer/second/extension/continuous/whole_current/acquire.py",
+    "charge/ordinary_source/phase_subdivision/common_catch/paid_carry/acquire.py",
     "charge/transfer/second/echo/run_echo.py",
     "charge/transfer/second/reversal/run_reversal.py",
     "charge/transfer/second/copies/probe.py",
@@ -926,6 +937,7 @@ if __name__ == "__main__":
     replay("families/flags/repeat.py")
     for job in OPTIONAL_ACQUISITIONS:
         replay(*job, *(["--acquire"] if native else []))
+    replay("charge/transfer/second/extension/continuous/whole_current/admission.py", "--all")
     if native:
         for script in ACQUISITIONS:
             replay(script)
