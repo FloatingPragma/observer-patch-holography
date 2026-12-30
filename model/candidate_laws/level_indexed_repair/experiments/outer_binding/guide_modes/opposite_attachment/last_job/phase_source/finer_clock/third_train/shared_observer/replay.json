@@ -105,6 +105,28 @@
         }
       ],
       "evidence": "sale/README.md"
+    },
+    {
+      "label": "Deliver the marked passage to observer 35",
+      "substrate": "After 33 receives from 16 and 52, then pays 54 and 52, it buys two turns. Two successive receipts from 33 let 52 buy three turns of its own.",
+      "observer": "35 reads its own book for three successive payments from 52. Both links have separate escrows.",
+      "clock": "On the instrumented gravity 14/2 trial, the qualifying payment at 33 is between 35’s first and third receipts. On the particle trials it precedes 35’s second receipt.",
+      "reading": "With four grants and the later trigger, 35 detects the report in all three preparations. The earlier four-grant purchase, or closing either reporting escrow, leaves its detector silent.",
+      "values": [
+        {
+          "label": "Paid turns at 33 / 52",
+          "value": "2 / 3"
+        },
+        {
+          "label": "Particle books at 35, early / late",
+          "value": "1 / 4 receipts"
+        },
+        {
+          "label": "Original books and grant cuts recovered",
+          "value": "33 of 33 trials"
+        }
+      ],
+      "evidence": "witness35/README.md"
     }
   ]
 }

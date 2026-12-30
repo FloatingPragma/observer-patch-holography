@@ -25,3 +25,5 @@ The incoming 31→14→29→16→33 portion remains unambiguous on all exposures
 Run `python3 -IBS read.py` to reconstruct every bank balance and match both ends of every local transfer, check both prior dark records, and enumerate the funded continuations at 33. Run `python3 -IB acquire.py` to reproduce the three archives with the native simulator. The comparison establishes a common count on an intermediate observer. Neither endpoint of the entire five-transfer passage has been bracketed by these payments from 52. [Independent reader](read.py)
 
 **What the mark buys at 33.** With four grants at 52 on all three preparations, the extra receipt pays one more immediate job at 33 and lowers the price of the same three-neighbour basket from two fresh grants to one. A fresh deposit at 33 reproduces all the sale words. [Native purchases and withdrawal controls](sale/README.md) · [Which grant could have funded the issue to 54?](LEMMA.md)
+
+Observer 35 independently recognized the order at 33 from a three-receipt message relayed through 52. Two receipts alone would give four false positives. [Paid report and detector controls](witness35/README.md)
