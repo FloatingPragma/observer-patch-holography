@@ -1,0 +1,18 @@
+# Can a shared five-payment route transfer a clock unit?
+
+**Observers in the two experiments recognize the same route. Its duration still admits different conversions.** On the [gravity purchase at 14’s second entry](https://github.com/FloatingPragma/observer-patch-holography/tree/3141e9e757bc466bac5dd1ad8ec0c083469e847f/model/candidate_laws/level_indexed_repair/experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep), the uniquely followed pilot pays **31 → 14 → 29 → 16 → 33 → 54**. The independently purchased [particle reference](../../../reference/common.json) pays through precisely these five doors on both short releases. Across the 63 gravity interventions and either particle release, eleven participating homes share the same surveyed door charts and seven directed bonds carry payments in both experiments.
+
+The releases have different histories. Gravity starts with 96 grants at 5 and a release at 9. The particle experiment starts with 356 or 358 grants at 1091 and a release at 195. On the gravity 14/2 purchase, 14 → 29 is the second payment in that direction. On the dated particle flight it is the first. The five consecutive doors identify a repeated passage that the teams can instrument.
+
+| From 31’s issue to 54’s receipt | Earlier and later marks enclosing **both** endpoints |
+| --- | --- |
+| Particle reference, either dose | At 240, X₁₁₄₃ and X₁₉₁₂, numbering X from zero |
+| Gravity pilot, 14/2 | At 35, receipts 1 and 2. At 18, receipts 3 and 4. Receipts start at one. |
+
+**Even assigning the same positive duration to the five contacts leaves the clock conversion open.** Give successive X receipts unit spacing and both copies of the five-contact passage a duration of 0.01 X period. Place the three particle returns at their observed bin midpoints. In one dating of all the gravity books the first receipt interval at 35 on the 14/2 purchase takes **2 X periods**. A second dating gives that very interval **200 X periods**. In each dating all 63 gravity preparations use the same period bounds at 18 and 35, from 1 through 3 X periods in the first construction and 100 through 300 in the second. The verifier assigns or interpolates dates to every endpoint and enforces strictly increasing local entries and delivery after issue. The assumed 0.01 and the two dates exhibit compatible descriptions. None is a measured duration.
+
+The two experiments also put different conditions on their clocks. Pooling the 63 gravity preparations rules out the frozen 1.5-fold variation of ordinary receipt periods for **any** fixed ratio of the minimum periods at 18 and 35. At spread 2 the non-strict inequalities allow only equal minimum periods. Eight interventions exclude that assignment when all signed causal steps must take positive time. The [1.510005 bound](README.md#which-duration-statements-follow) concerns a different signal, the separately funded 293 → 240 receipts in the particle experiment. It is a sufficient condition for ordering the two science fractions. The positive order in those bin counts and the gravity timing exclusions are compatible.
+
+A transfer test can now use these five named contacts. Have 31 date its departure and 54 date its receipt with independent paid return notices to each timing team, while checking the original flight under those purchases. Bounding the duration away from zero and comparing it on both clocks would test the assumption that this passage can serve as a common timing standard.
+
+Run `python3 -IBS transfer.py` here. The [cross-check](transfer.py) reads both particle trials and all 63 gravity arms and tests the two complete dating assignments.
