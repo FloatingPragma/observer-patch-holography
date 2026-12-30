@@ -1,0 +1,21 @@
+# Which finite record intervals could end at first light?
+
+Let P be one identified issue and Q a later identified receipt. Take a **finite interval of distinct events** containing P, Q and specified interior events between them. Assume the partial order specifies which pairs can influence one another, including the pairs known to be incomparable. Ask whether these data, in isolation, admit an injective realization in a smooth time-oriented causal 3+1-dimensional spacetime in which Q lies on the future light front of P. Here that means P can influence Q and no future-timelike curve goes from P to Q. A faithful realization preserves and reflects the order on the specified events. Other points of the spacetime may lie between them.
+
+**Exact test.** Such a realization exists if and only if the interior events split into disjoint chains with every pair on different chains incomparable. Empty interiors and one-event chains are allowed. Every passing interval also has a faithful realization with timelike-separated endpoints. On this class of data one can rule out a first-light interpretation, while establishing one requires additional measurements or hypotheses.
+
+**Necessity.** At any interior event A choose causal paths from P to A and from A to Q. When no timelike curve joins P to Q, every such concatenation must follow an achronal null geodesic. Keep the same nontrivial suffix through A while varying the prefix. Uniqueness of the geodesic at A fixes the prefix. Keeping the prefix fixes the suffix in the same way. Thus each interior event belongs to exactly one generator between the endpoints. Two comparable interior events must share a generator, since their connecting path extends to a causal P–Q curve. Points on the same generator are ordered. [Causal-geodesic theorem and the measured example](README.md#why-a-common-final-segment-decides-it)
+
+**Sufficiency.** Use the effective metric \(-dt^2+d\Omega_3^2\) on time times the unit spatial three-sphere. Place P at the north pole at time 0 and Q at the south pole at time \(\pi\). Their spatial distance is \(\pi\), so Q is at the earliest light arrival. Give each chain a different unit meridian direction \(n\). Put its events in increasing order at times \(0<t<\pi\) and spatial points \((\cos t,\sin t\,n)\). Along a meridian the spatial distance equals the elapsed time. For different meridians the spatial dot product
+
+\[
+\cos t\cos s+\sin t\sin s\,(n\cdot m)<\cos(t-s)
+\]
+
+makes the spatial distance strictly greater than \(|t-s|\). All cross-chain pairs are therefore spacelike. For the timelike control, put each chain at a different fixed spatial location in flat spacetime. Put all interior events in a time window shorter than the minimum separation between locations, in units with light speed one. Place P early enough and Q late enough at the same spatial origin. This gives exactly the same finite order.
+
+**If a fit keeps only the positive comparisons.** Link two interior events whenever they are comparable, ignoring the direction for this step. Every connected component must lie on a single generator in any first-light realization. For a component of size \(k\), subtract its original number of comparable unordered pairs from \(\binom{k}{2}\). Summing gives the **exact minimum number of spurious comparisons**. To attain the bound, extend each component separately to a total order respecting its recorded order, then use the meridian construction.
+
+The seven-event joint report has 17 measured comparisons. Its five interior events form one connected component with six comparable pairs. A first-light fit adds four. Removing the measured common join splits the interior into two separate chains and drops the minimum to zero. Outside events, calibrated clocks, measured ranges, a fixed topology, or a specified source can constrain these realizations further. The spherical construction establishes existence on the isolated interval. It gives no curvature estimate for the physical preparation.
+
+Run `python3 -ISB first_light.py` for both archive order patterns and independent checks on all 408 naturally labelled interior partial orders with at most five events. The [reader](first_light.py) verifies the minimum against all chain decompositions and all orderings within chains, and checks the two constructive controls using exact arithmetic.

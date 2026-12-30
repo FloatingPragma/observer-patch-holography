@@ -1,0 +1,62 @@
+{
+  "id": "clocked-target-work",
+  "rows": [
+    "OW-03",
+    "OW-30"
+  ],
+  "title": "Does the moving target carry the work later priced at rest?",
+  "preparation": "Observer 2027 sends an independent pilot around a loop, then releases a target. Disposable copies price three specific outgoing jobs before and after each target handoff. The science continues without those bids.",
+  "scope": "One receipt-resolved work contribution and a conditional bound on proper phase. No transported phase, physical limiting speed or inertial rest energy has been identified on this target.",
+  "frames": [
+    {
+      "label": "Set a work standard at rest",
+      "substrate": "Let the reflected target enter the vacancy at 2042 and allow every remaining pilot and science payment to clear. On copies add zero, one or two local grants.",
+      "observer": "The resting observer buys the same three jobs in all three settings. The payees confirm every ticket.",
+      "clock": "The science credit and the final fully cleared catcher belong to the same target history.",
+      "reading": "One added grant saves one bid unit without changing the purchased jobs.",
+      "values": [
+        {
+          "label": "Resting price with zero / one / two additional grants",
+          "value": "3 / 2 / 1"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Predict the price along the held flight",
+      "substrate": "Use the control at rest to predict the saving from the travelling target at each receiving station. Turning the driver off with the original fork diverts the target to 2037.",
+      "observer": "Each working receiver saves one bid when the target arrives. The empty catcher also saves one. The pilot returns independently to 2027.",
+      "clock": "On the reflected arms 2027 first pays the pilot, pays the target, receives the target, sends it to its final catcher, then receives the pilot.",
+      "reading": "This recoverable work accompanies each paid handoff, including the change of direction.",
+      "values": [
+        {
+          "label": "Working bid before / after",
+          "value": "3 / 2"
+        },
+        {
+          "label": "Empty catcher before / after",
+          "value": "4 / 3"
+        },
+        {
+          "label": "Handoffs / tested flights",
+          "value": "86 / 16"
+        }
+      ],
+      "evidence": "read.py"
+    },
+    {
+      "label": "Enclose a proposed matter-clock phase",
+      "substrate": "On the matched driver and local-turn copies, the measured outward chord has squared work length 39/55 or 7/9. The target makes both trips inside one pilot interval.",
+      "observer": "If the ruler is inertial distance and P is the elapsed lab time for the pilot loop, the target’s proper duration is less than P times the square root of 1 minus 4L²/(cP)².",
+      "clock": "The inequality allows any allocation of time to the outward trip, turn and return.",
+      "reading": "A target rest beat would turn this into a prediction for its unwrapped moving phase. The beat and the physical speed calibration remain to be measured.",
+      "values": [
+        {
+          "label": "Four times squared outward chord, short / long",
+          "value": "156/55 / 28/9"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}
