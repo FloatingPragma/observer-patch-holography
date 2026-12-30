@@ -15,7 +15,7 @@ The recorded sign is positive for two marks, negative for four, and unresolved o
 | Left | + | + | 0 | 0 | − | − | 0 | 0 |
 | Right | + | 0 | + | 0 | − | 0 | − | 0 |
 
-Here 0 is a recorded but unresolved reply. D and ABC coincide. Repeating the entire purchase on two collar widths gave the same local words in both circulation senses. Silencing either question leaves the other receiver’s full answer intact. Withhold X’s funding and both receivers answer from their question marks alone. Remove X’s resident and fund the same burst: only the left receiver gets the preparation. [Prospective test](PLAN.md)
+Here 0 is a recorded but unresolved reply. D and ABC coincide. Repeating the entire purchase on two collar widths gave the same local words in both circulation senses. Silencing either question leaves the other receiver’s full answer intact. Withhold X’s funding and both receivers answer from their question marks alone. When X’s resident is removed before funding the same burst, only the left receiver gets the preparation. [Prospective test](PLAN.md)
 
 ## What one transmitted qubit would permit
 

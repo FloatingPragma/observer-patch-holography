@@ -22,3 +22,5 @@ Entries are X’s own motor receipts between its outgoing science issue to the c
 The caller, the physical contact and the two science payments per direct round trip are unchanged across the tested waits. Moving the hold from L to R exchanges which return is later. Moving a clock ticket within X’s intake shifts the absolute reading while preserving the held increment. The records therefore separate a known change of turnaround from a difference of endpoints. They supply a local calibration for the delay and leave the physical transit time, speed, endpoint distance and the frequency of a released excitation open.
 
 Run `python3 -IBS read.py` to verify every science ticket, motor issue, retirement, gate cut, prediction and work comparison. Run `python3 -IB acquire.py` with NumPy to repeat the 46 exposures on the two bounded Level 202 collars.
+
+The [outer-reflector experiment](extension/README.md) compares that calibrated wait to the extra return time when a prompt signal actually travels one contact farther.

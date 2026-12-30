@@ -1,0 +1,36 @@
+{
+  "id": "caught-extended-reflectors",
+  "title": "Can X resolve a reflector one contact farther?",
+  "rows": ["OW-03", "OW-20", "OW-30"],
+  "preparation": "Reproduce the source-1 optical catch, commission two return routes, then launch one three-grant inquiry from X on its first paid clock receipt.",
+  "scope": "Two optical circulation senses and two bounded Level 202 collars. This measures a mounted signal's added travel time in local clock receipts. An independent turnaround measurement is needed to read it as distance.",
+  "frames": [
+    {
+      "label": "Predict the held right-hand echo",
+      "substrate": "Have the right neighbour send its return through a separately reached outer reflector. Keep the left neighbour's prompt route.",
+      "observer": "X records the prompt left return in the same tick interval as its inquiry. The right return crosses one clock receipt. Extending the left wing instead exchanges these readings.",
+      "clock": "X counts payments from its separately funded neighbour A.",
+      "reading": "The right echo grows from two paid contacts to four. Clock-first changes the baseline and preserves the increment.",
+      "values": [{"label":"Held extra ticks","value":"1"},{"label":"Other wing, extra ticks","value":"0"},{"label":"Clock-first, direct → extended","value":"1 → 2"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Remove the outer reflector's resident grant",
+      "substrate": "Open a vacancy at the just-commissioned outer home while leaving the inner relay, other wing and three clocks in place.",
+      "observer": "The outer home records the incoming payment. Its wing sends nothing back to X during the exposure. The opposite prompt reply still arrives.",
+      "clock": "X counts eight incoming payments from A before closing the control.",
+      "reading": "With the inquiry withheld at X, neither wing answers while the clocks run.",
+      "values": [{"label":"X clock receipts","value":"8"},{"label":"Outer-wing replies","value":"0"},{"label":"Opposite-wing replies","value":"1"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Compare the complete X notebook",
+      "substrate": "Replace the extended prompt route by its direct neighbour, held for one independently calibrated reflector tick.",
+      "observer": "At X every local entry matches between these preparations, from the end of commissioning through closure. The outer observer's two tickets distinguish the longer route. For the left extension, X also has the same ordinary commissioning record. For the right extension, X received a preparation payment from R.",
+      "clock": "Both the predicted extra travel and the imposed wait cross one extra X receipt.",
+      "reading": "With equal priors and only this X page, either account has probability one half. A separate turnaround or outer-station record resolves this ambiguity.",
+      "values": [{"label":"Identical X pages","value":"12 / 12"},{"label":"X-only success, equal priors","value":"1/2"}],
+      "evidence": "README.md"
+    }
+  ]
+}
