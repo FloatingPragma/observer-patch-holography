@@ -1,0 +1,7 @@
+# Does the same price apply on the long line?
+
+**2a and 2b.** Level-indexed repair v0.1. The final law remains open. On the [long comparison](TRANSFER.md) the two central contact prices came from a [different apparatus](../FOUR.md). Challenge this transfer directly.
+
+Use 512 intervals and both original guide settings without delays. Take copies just before the run after guide preparation, and after the run has settled. On each, turn the controllers off for the purchase. Buy 96 additional units separately at 62737, 62742 or 62832. Count new ordinary issues at these stations until settlement. Form the same two reciprocal differences of response counts as for the four first deliveries. The hypothesis to test is 193 and 192 respectively, in units of 1/288 of squared work length. Check whether using the measured pair in place of that hypothesis still requires more than 2.0078125 guide periods at the earlier exact optical slope.
+
+The original collar stops some traffic at artificial collectors. Check both collars. Extend the working region around the buyers for the purchase until no issued contact is cut, or state the remaining dependence explicitly. Preserve any changed readings. Check the original signed prefixes in the larger preparation. No timing inference transfers through a changed contact price without a separate argument. The measurements before and after the controlled operation do not supply a concurrent work measurement.
