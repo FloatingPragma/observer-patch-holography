@@ -19,6 +19,13 @@ def run():
         digest, filename = entry.split("  ", 1)
         assert sha256((HERE / filename).read_bytes()).hexdigest() == digest, filename
     for script in (
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/work_range/whole_turns/forecast.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/work_range/whole_turns/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/work_range/whole_turns/signals.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/limiting.py",
+        "../experiments/outer_binding/guide_modes/opposite_attachment/last_job/reference/clock_transfer/read.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/read.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/retained_grant/read.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/work_range/bundles/read.py",

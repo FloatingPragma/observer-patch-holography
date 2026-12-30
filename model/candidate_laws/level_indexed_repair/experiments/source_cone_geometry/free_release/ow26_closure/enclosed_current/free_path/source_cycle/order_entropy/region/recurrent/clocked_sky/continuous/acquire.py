@@ -13,14 +13,15 @@ F = run_path(str(HERE / "forecast.py"))
 BASE = run_path(str(F["REC"].parents[1] / "acquire.py"))
 
 
-def acquire():
-    plan = json.loads((HERE / "forecast.json").read_text())
-    program = [
-        *F["WARM"],
-        *plan["equal"]["payers"],
-        *([0] * 5),
-        *plan["centre"]["payers"],
-    ]
+def acquire(program=None):
+    if program is None:
+        plan = json.loads((HERE / "forecast.json").read_text())
+        program = [
+            *F["WARM"],
+            *plan["equal"]["payers"],
+            *([0] * 5),
+            *plan["centre"]["payers"],
+        ]
     panel = F["R"]["load"](F["REC"].parents[2] / "books.json.gz")["2026/1"]
     sites = panel["sites"]
     engine = BASE["LAB"]

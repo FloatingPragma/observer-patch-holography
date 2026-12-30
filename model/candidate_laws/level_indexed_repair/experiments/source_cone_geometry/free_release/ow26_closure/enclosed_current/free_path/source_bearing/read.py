@@ -25,6 +25,12 @@ def positive_definite(matrix):
     return True
 
 
+def gram_gap(dot, names, gap):
+    return positive_definite(
+        [[dot(x, y) - gap * (1 + int(x == y)) for y in names] for x in names]
+    )
+
+
 def bearings(price, sources, points):
     s, t = sources
     a, j, u, v = points
@@ -39,8 +45,7 @@ def bearings(price, sources, points):
     # excludes any flat 3D chart with all squared distances within .11.
     gap = Fraction(22, 100)
     for four in combinations(names, 4):
-        relative = [[dot(x, y) - gap * (1 + int(x == y)) for y in four] for x in four]
-        if positive_definite(relative):
+        if gram_gap(dot, four, gap):
             break
     else:
         raise AssertionError("No certified four-dimensional gap through this origin")
@@ -51,9 +56,7 @@ def bearings(price, sources, points):
     for source, dest in ((s, u), (t, v)):
         three = (source, a, dest)
         radial_gap = Fraction(24, 100)
-        assert positive_definite(
-            [[dot(x, y) - radial_gap * (1 + int(x == y)) for y in three] for x in three]
-        )
+        assert gram_gap(dot, three, radial_gap)
         aa, ad, dd = dot(a, a), dot(a, dest), dot(dest, dest)
         sa, sd = dot(source, a), dot(source, dest)
         determinant = aa * dd - ad**2
@@ -103,6 +106,14 @@ def compare():
                     3 * FORK["BUDGET"],
                 )
 
+            if case == ("202/1477", 96, 9, 0, 5):
+                # On the source-5 release all four named sites are actual
+                # visits. The probe never reaches 5; this check uses only
+                # inter-probe ranges, so the proposed force centre is free.
+                def dot_from_9(a, b):
+                    return (price(9, a) + price(9, b) - price(a, b)) / 2
+
+                assert gram_gap(dot_from_9, (18, 35, 7), Fraction(24, 100))
             x, y = bearings(price, (s, t), points)
             signed = tuple((z > 0) - (z < 0) for z in (x, y))
             successes += sum(

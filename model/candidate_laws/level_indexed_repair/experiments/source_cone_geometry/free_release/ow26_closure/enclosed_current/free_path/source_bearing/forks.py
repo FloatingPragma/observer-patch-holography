@@ -83,6 +83,8 @@ def first_forks():
     assert len(forks) + omitted.total() == 288
     for case, (points, _) in CASES.items():
         assert forks[case] == points
+    light = paths["202/1477", 96, 9, 5]
+    assert light[:3] == [9, 18, 35] and light[14] == 7 and 5 not in light
     assert paths["3/2026", 24, 12, 7][-1] == paths["3/2026", 24, 12, 257][-1] == 267
     return forks, omitted, panels
 
