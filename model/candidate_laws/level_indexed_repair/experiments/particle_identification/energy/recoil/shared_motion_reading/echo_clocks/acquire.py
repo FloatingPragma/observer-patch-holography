@@ -37,9 +37,9 @@ def setup(mode, flipped, rings):
     return replace(mesh, stock=stock, hand=hand, priority=priority), pos
 
 
-def collect(mode, flipped, rings):
+def release(mode, flipped, rings, driver_on=None):
+    """Optionally admit the donor on a named station's first receipt."""
     mesh, pos = setup(mode, flipped, rings)
-    back = {i: u for u, i in pos.items()}
     stock = mesh.stock.copy()
     stock[pos[2027]] += 1
     science = W.Settlement(replace(mesh, stock=stock))
@@ -65,7 +65,18 @@ def collect(mode, flipped, rings):
             for u in (1996, 1619)
         }
     science = W.reserve(science, positions)
-    W.advance_reserved(science, positions, limit=0)
+    if driver_on is None:
+        W.advance_reserved(science, positions, limit=0)
+    else:
+        donor, = donors
+        assert mode in ("through", "hit") and not science.credit[pos[driver_on]]
+        W.advance_reserved(science, [pos[2027]], limit=0)
+        while not science.credit[pos[driver_on]]:
+            assert not science.settled
+            science.advance(limit=1)
+        assert not science.credit[pos[donor]] and not science.debit[pos[donor]]
+        W.advance_reserved(science, {pos[donor]: donors[donor]}, limit=0)
+    assert not science.remaining
     while not science.sent[pos[2030], W.chart(2030).index(2027)]:
         assert not science.settled
         science.advance(limit=1)
@@ -74,7 +85,16 @@ def collect(mode, flipped, rings):
     science.advance()
     tail = TRACK["words"](science, pos, start)
     assert not science.stock[mesh.sink]
-    touched = set(pilot) | set(tail)
+    return science, pos, dict(
+        funding=funding, admissions=admissions, pilot=pilot, clearance=tail, bids=bids
+    )
+
+
+def interrogate(science, pos, flight, *, catcher_bids=False):
+    mesh = science.a
+    back = {i: u for u, i in pos.items()}
+    bids = dict(flight["bids"])
+    touched = set(flight["pilot"]) | set(flight["clearance"])
     echoes = {}
     for caller, reflector in ((2004, 2027), (2027, 2004)):
         edge = [caller, reflector]
@@ -115,22 +135,19 @@ def collect(mode, flipped, rings):
             "incoming": [back.get(int(k)) for k in mesh.priority[i]],
         }
 
-    if bids:
+    if bids or catcher_bids:
         bids["closed"] = {u: [TRACK["basket"](science, pos, u)] for u in (2037, 2042)}
         for cut in bids.values():
             for assays in cut.values():
                 for _, pages in assays:
                     touched.update(pages)
     charts = {u: roster(u) for u in sorted(touched)}
-    result = dict(
-        funding=funding,
-        admissions=admissions,
-        pilot=pilot,
-        clearance=tail,
-        charts=charts,
-        echoes=echoes,
-        bids=bids,
-    )
+    return dict(flight, charts=charts, echoes=echoes, bids=bids)
+
+
+def collect(mode, flipped, rings):
+    science, pos, flight = release(mode, flipped, rings)
+    result = interrogate(science, pos, flight)
     if mode in ("through", "divert") and not flipped:
         inner = set(STATIONS) | {1999}
         watched = inner | {v for u in inner for v in W.chart(u)}

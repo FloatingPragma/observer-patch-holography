@@ -90,10 +90,14 @@ def run(key, old, when, reverse, meter=None):
 
 
 def audit(left, right):
+    assert left.settled and right.settled
+    assert not left.remaining and not right.remaining
     assert left.funding_log == right.funding_log
+    assert left.a.bea == right.a.bea and left.a.sink == right.a.sink
     assert left.progress[0] % 2 == right.progress[0] % 2
     for field in ("opening_stock", "stock", "hand", "sent", "credit", "debit", "mask",
-                  "page", "near", "priority", "direct", "front", "known", "offer", "ack"):
+                  "page", "near", "priority", "direct", "front", "known", "offer", "ack",
+                  "first", "start"):
         assert np.array_equal(getattr(left, field), getattr(right, field)), field
 
 
