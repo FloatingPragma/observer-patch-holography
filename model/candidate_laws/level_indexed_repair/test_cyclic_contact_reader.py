@@ -121,6 +121,29 @@ def test_order_on_equal_bills_and_central_sign():
     assert reader["lift"]("VUUVUVV") == (1, 4, 3, 3)
 
 
+def test_mark_timing_and_two_observer_frame_recovery():
+    turns = ROOT.parent / "turns"
+    reader = runpy.run_path(str(turns / "ticket_read.py"))
+    blocks = reader["main"]()
+    # No relabelling can restore a contrast erased by the shifted pilot.
+    for name in ("UVVU", "VUUV"):
+        for tag, expected in (("six", {"UVVU": "5", "VUUV": "7"}[name]), ("shift", "1")):
+            stream = b"".join(blocks[tag, 1, b] for b in name)
+            assert reader["action"](reader["CHARTS"][1], stream)[4] == expected
+    frames = runpy.run_path(str(turns / "harmonics.py"))
+    frames["main"]()
+    mount = reader["GROUP"]["FLIGHT"]["load"](turns / "books.json.gz")["0"]
+    books = mount["cases"]["tour"]["books"]
+    # Remove a worker receipt in the ambiguous 0 to 1 transition.
+    word = bytes.fromhex(books["17"])
+    marks = [i for i, t in enumerate(word) if t == 4]
+    assert word[marks[6]+1] == 3
+    books["17"] = (word[:marks[6]+1] + word[marks[6]+2:]).hex()
+    assert frames["recover"](mount, 1)[0] == (frames["LAB"]["TOUR"] + "A") * 5
+    with pytest.raises(ValueError):
+        frames["recover"](mount, 0)
+
+
 def test_isolated_answer_does_not_replace_the_shifted_survey():
     reader = runpy.run_path(str(ROOT.parent / "turns/single.py"))
     data = reader["FLIGHT"]["load"](ROOT.parent / "turns/single.json.gz")

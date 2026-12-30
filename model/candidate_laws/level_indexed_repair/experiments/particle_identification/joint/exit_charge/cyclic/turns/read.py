@@ -42,7 +42,7 @@ def detect(data, books, panel):
     return [PREDICTED[panel].index(pair) for pair in zip(*readings, strict=True)]
 
 
-def audit(data, case, script, absorb=True, *, extended=False):
+def audit(data, case, script, absorb=True, *, extended=False, cadence=None):
     """Follow one funded flight at a time, consuming both ends of every payment."""
     ring, rim, pilots = (data[key] for key in ("ring", "rim", "pilots"))
     roster = {int(k): row for k, row in data["roster"].items()}
@@ -89,19 +89,20 @@ def audit(data, case, script, absorb=True, *, extended=False):
                 return tuple(hits)
             u = v
 
-    def mark():
+    def mark(index):
         if absorb:
-            for u in pilots:
-                for _ in range(3):
+            for j, u in enumerate(pilots):
+                repeats = cadence[j][index] if cadence else 1
+                for _ in range(3 * repeats):
                     # A marker can pay another pilot. Withdraw each such job.
                     assert pay(u) not in ring
 
     def survey(order=range(6)):
-        mark()
+        mark(0)
         response = []
-        for i in order:
+        for k, i in enumerate(order, start=1):
             response.append(ask(i))
-            mark()
+            mark(k)
         return tuple(response)
 
     costs = []
@@ -134,6 +135,8 @@ def audit(data, case, script, absorb=True, *, extended=False):
     assert all(len(set(s)) == 6 for s in surveys)
     if extended:
         return surveys, exits
+    if cadence is not None:
+        return surveys
     answers = [detect(data, case["books"], i) for i in (0, 1)]
     assert answers[0] == answers[1] and len(answers[0]) == len(surveys)
     for x, row in zip(answers[0], surveys, strict=True):

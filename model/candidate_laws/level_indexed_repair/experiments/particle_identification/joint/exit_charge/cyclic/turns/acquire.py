@@ -43,7 +43,7 @@ def mount(width):
     return mesh, names, ring, rim, pilots
 
 
-def record(width):
+def record(width, challenges=None):
     mesh, names, ring, rim, pilots = mount(width)
     roster = {}
     outside = {int(v) for u in pilots for v in mesh.near[u]}
@@ -51,7 +51,7 @@ def record(width):
     passive = sorted(outside.union(rim))
     assert set(passive).isdisjoint(ring + pilots)
 
-    def series(script, absorb=True):
+    def series(script, absorb=True, cadence=((1,) * 4,) * 7):
         # Extend only the storage for later tickets. Charge each question at its cut.
         bank = Settlement(mesh).advance()
         assert bank.settled and not (bank.debit + bank.credit).any()
@@ -80,16 +80,17 @@ def record(width):
                 bank.stock[passive] = 0
                 stored += amount
 
-        def mark():
+        def mark(index):
             if absorb:
-                for u in pilots:
-                    ask(u, 3)
+                for u, count in zip(pilots, cadence[index], strict=True):
+                    for _ in range(count):
+                        ask(u, 3)
 
         def survey():
-            mark()
-            for u in ring:
+            mark(0)
+            for index, u in enumerate(ring, start=1):
                 ask(u)
-                mark()
+                mark(index)
 
         def last_out(i):
             u = ring[i]
@@ -125,11 +126,17 @@ def record(width):
             books[label] = bank.words(u).tobytes().hex()
         return dict(costs=marks, books=books, collected=collected)
 
-    cases = {"tour": series((TOUR + "A") * 5)}
-    for seq, u, v in (("AB", 2, 5), ("BA", 5, 2)):
-        cases[seq] = series(seq)
-        cases[seq + "-fixed"] = series([[v] + [u] * 10])
-        cases[seq + "-free"] = series([[u] * 10 + [v]], absorb=False)
+    if challenges is not None:
+        cases = {
+            label: series(script, cadence=marks)
+            for label, (script, marks) in challenges.items()
+        }
+    else:
+        cases = {"tour": series((TOUR + "A") * 5)}
+        for seq, u, v in (("AB", 2, 5), ("BA", 5, 2)):
+            cases[seq] = series(seq)
+            cases[seq + "-fixed"] = series([[v] + [u] * 10])
+            cases[seq + "-free"] = series([[u] * 10 + [v]], absorb=False)
     return dict(
         ring=[names[i] for i in ring], rim=[names[i] for i in rim],
         pilots=[names[i] for i in pilots], roster=roster, cases=cases,
