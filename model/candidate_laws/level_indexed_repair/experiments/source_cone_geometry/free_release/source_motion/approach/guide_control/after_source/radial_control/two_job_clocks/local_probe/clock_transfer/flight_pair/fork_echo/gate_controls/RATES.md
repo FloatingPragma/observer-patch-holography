@@ -1,0 +1,17 @@
+# Can O and Y compare the rates of their local clocks?
+
+O counts receipts from K and Y counts receipts from F. Use the registered Level 202 ring and bypass comparisons. Represent Y’s jth receipt by a + jf in units in which O counts one per K interval. Leave the origin a and positive period f unknown. Permit arbitrary positive, direction-dependent and variable signal travel and response times. Project all admissible periods from the signed event order. Compare the vacant and funded runs separately before asking whether a single calibration transfers.
+
+For a held forecast, use only the first 76 F marks on one source preparation and K marks up to number 80. Predict where F149 can land on O's scale on the opposite source preparation with the same guide, funding and launch. This forecast assumes both period and origin transfer. Report the independent signed interval for F149 on the second run, and whether the intervals overlap. Stronger reservation of the actual detector outcome requires its observer clock and signature.
+
+### Comparing 128 periods without assuming that Y runs uniformly
+
+On the ordinary Level 202 ring with 222 funding, use actual signed causal comparisons at F21 and F149. With the source vacant, O places those marks between K19 and K21, and between K146 and K149. With the source occupied, its brackets are K19 to K22 and K148 to K150. Thus 128 of Y’s successive periods span **between 125 and 130 K periods** on the vacant preparation and **between 126 and 131** on the occupied one. This comparison allows every individual F interval to be different. Subtracting K dates in one unit assumes a stable K interval at O. The ratio of the two mean periods, expressed on their respective O scales, lies between 126/130 and 131/125.
+
+### How accurately can the observers transfer a steady clock?
+
+For each F mark j collect its bounding K readings L and U from signed order. An allowed origin lies above every L−jf and below every U−jf. Comparing every lower bound with every upper one eliminates the origin and gives the exact open interval for f. Missing one side of a bracket simply removes that inequality. These constraints suffice because they preserve order between every pair of dated events. On the finite remaining causal set one can place all intervening events strictly in the gaps in topological order. One common assignment on all preparations puts each F mark half a K period before the correspondingly numbered K mark.
+
+With independent clock origins, the fixed ring gives **71/72 < f < 74/73** vacant and **139/141 < f < 149/147** occupied. The occupied-to-vacant period ratio can take any value from **10147/10434 to 3576/3479**, endpoints excluded, about **0.9725 to 1.0279**. The signed data admit equal rates as well as changes of either sign. Here only the K and F marks are assigned constant periods. Every other receipt and each signal journey may take its own duration.
+
+Using the first 76 F marks on the vacant arm gives an extrapolated F149 date between 9703/67 and 1543/10 on O’s scale, about 144.82 to 154.30. The signed held interval on the occupied arm is K148 to K150. Across all 32 tests exchanging the two source preparations, the forecast contains the entire independently read bracket. This is a reserved comparison within previously recorded books. The early interval alone allows several K marks for the answer. [Independent exact reader](rates.py)
