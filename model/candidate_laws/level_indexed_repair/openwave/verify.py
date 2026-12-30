@@ -57,6 +57,7 @@ def run():
         "../experiments/particle_identification/charge/two_originals/one_detector/read.py",
         "../experiments/particle_identification/charge/two_originals/one_detector/phases.py",
         "../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/return_phase/coast/read.py",
+        "../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/return_phase/coast/coincidence/read.py",
         "../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/return_phase/coast/bracket.py",
         "../experiments/particle_identification/energy/rest_pair/partition/read.py",
         "../experiments/particle_identification/charge/ordinary_source/moving_region/read.py",

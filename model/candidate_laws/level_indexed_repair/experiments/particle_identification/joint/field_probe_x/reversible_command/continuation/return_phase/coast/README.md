@@ -35,3 +35,5 @@ A table calibrated on width 5, with the two service orders pooled, predicts the 
 Run `python3 -IBS read.py` for the blinded lookup and ledger checks. In the native NumPy environment, `python3 -IB acquire.py` and `python3 -IB held.py` regenerate and compare all 128 exposures byte for byte. [Initial plan](PLAN.md) · [Replay](replay.json)
 
 On the W outlet the intact and withdrawn detection fall on opposite sides of H’s eighth receipt on one service order. Reversing service makes one ordering indeterminate. [Paid clock comparison](BRACKET.md)
+
+[One uninterrupted change of pace](coincidence/README.md) lets N and Z compare two intervals in the same inquiry. The same 27 receipts at N take between 71 and 73 credits at Z in one interval and between 134 and 136 in the other.
