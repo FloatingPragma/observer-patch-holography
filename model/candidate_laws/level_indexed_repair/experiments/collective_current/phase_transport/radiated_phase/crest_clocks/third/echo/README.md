@@ -22,3 +22,5 @@ The external controller funds full three-door turns so that the payer recovers i
 Deleting the third source path preserves the second tag and reply and removes the third. The blank yields no tag or reply at either wait setting. Disabling the funded reply on the full train leaves both tags detectable at the reflector and no answer at the far observer. A natural reciprocal payment alone cannot pass the burst-and-delimiter test. The result gives an active two-way report of two identified science events. Physical round-trip length, a universal tick and photon energy require additional calibrations.
 
 Run `python3 -IBS read.py` to check all 14 exposures. Run `python3 -IB acquire.py` in the law’s NumPy environment to compare the whole-window science journals and reproduce the archive.
+
+A [work survey at each reply](aperture/README.md) predicts the change when 24 stations can spend instead of two. After removing the funded bursts, ordinary reverse payments 12 and 13 remain distinguishable despite the common pilot date 12.

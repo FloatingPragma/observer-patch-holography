@@ -32,7 +32,7 @@ def enrolled(reverse, arm):
     return b
 
 
-def run(base, plain, reverse, wait, enabled):
+def run(base, plain, reverse, wait, enabled, at_reply=None):
     ix = {int(h): i for i, h in enumerate(base.a.names)}
 
     def idx(u):
@@ -137,6 +137,8 @@ def run(base, plain, reverse, wait, enabled):
                         )
                         ft = int(np.count_nonzero(b.words(far) == fcode))
                         dates.append(["received", decoded, ft, rt])
+                        if at_reply is not None:
+                            at_reply(b, decoded)
                     pending.remove((decoded, at))
     assert not pending
     digest = sha256()

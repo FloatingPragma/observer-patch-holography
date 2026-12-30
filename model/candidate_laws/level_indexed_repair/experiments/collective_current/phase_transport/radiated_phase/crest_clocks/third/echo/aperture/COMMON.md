@@ -1,0 +1,5 @@
+# Match the complete purchase procedure before changing a clock rate
+
+The first comparison gave all eight 1950 durations to the nearest pilot mark using observer 160's conversion. All predictions were early by 0.32 to 0.43 mark, even with directly measured broad distances. The broad purchase restricted which neighbours could pay. Observer 160 used a dose of 96 and ran ordinary service to clearance without that restriction.
+
+Keep the same eight 1950 releases, routes and absolute conversion from 160. Repeat only the independent work purchases. At dose 96 let every station reached by the purchase spend normally. Require no additional payment into the collector and identical purchases at collars 12 and 13. Check the enrolled histories against the original releases. Use the wider window if needed to avoid clipping a purchase. Predict a smaller absolute timing error than the restricted broad survey on every route. Compare against the two original restricted doses and the exact paid contact count. Treat this as a follow-up to the directional bias, with all elapsed dates already known.
