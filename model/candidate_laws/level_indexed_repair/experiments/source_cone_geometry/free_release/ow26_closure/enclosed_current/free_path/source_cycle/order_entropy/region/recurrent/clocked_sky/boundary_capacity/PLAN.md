@@ -1,0 +1,9 @@
+# Can the outside observers predict a change in the inside journals?
+
+**2a, 2b.** On the four-home Level 2 aperture, 33 and 65 will use their own paid words and observer 33's numbered outlet marks to forecast the joint last doors at 0 and 7. The collector can count its receipts separately. The reference uses only the earlier 1477 ordinary-priority single-purchase census. The held bank will use seed 2026 and reversed priority.
+
+Use the existing Euler schedule and six opening purchases. Give donors (0,7,33,65) weights (1,4,1,1). One uninterrupted bank makes 2,646 adjacent-pair exposures plus the opening and wrap. Each outlet clock at 33 should mark 315 of these exposures. In the earlier (2,1,1,1) program it marked 225 of 1,350. The normalized joint distribution of the two exterior issue/receipt words and 65's last door **on outlet 1** should agree exactly across these two drives. Nevertheless, the interior pair (0,2) should occur on 133 of 315 marks, up from 65 of 225. On outlet 0, 33's word 03020300 should occur seven times and give the outsiders the missing source distinction.
+
+On either mark, enumerate the support of the outside records consistent with each inner pair. A single bit from 7’s funding book should distinguish histories that would otherwise coincide. With the bit we predict counts (7,7,10,3,3,0,2,2,2) in inner door order (00,01,02,10,11,12,20,21,22). Remove the bit and the third count should fall to eight on door 0 or seven on door 1. Verify the complete histograms, each funding date, the two exterior-only probability decoders and the cost of dropping that bit. All volume statements use the separately purchased four-home work ruler.
+
+[Single-purchase and prior-door survey](../../README.md) · [Existing continuous control](../continuous/README.md) · [Fixed work ranges](../../work_area/README.md)
