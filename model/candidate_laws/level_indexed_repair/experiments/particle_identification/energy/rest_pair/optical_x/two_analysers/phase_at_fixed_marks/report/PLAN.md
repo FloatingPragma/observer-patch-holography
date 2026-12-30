@@ -1,0 +1,5 @@
+# Send the two answers as ordinary payments
+
+Forward L's new deposit to U without another grant after the original 1940 flight reaches X. At U, inspect only the local AB and AC records. Ask (1) whether AB is present while AC has neither of the two enrolled flight authors, and (2) whether either pair came from the later enrolled author. The reporter receives no source or filter setting. Each answer chooses whether U pays a third observer Z before or after a separately funded reference V. Both pay once through each of their three doors regardless of the answer.
+
+Predict four distinct pairs of paid answers with both slots open, three with either slot occupied, one with both occupied and four with the unrelated BC slot occupied. The counts refer to distinctions within a fixed filter. Hold L's outgoing job on a separate copy; with no arriving page at U predict the two late reports. Use constant answers on a second copy to test whether the choice of order or the incoming work supplies the distinction.
