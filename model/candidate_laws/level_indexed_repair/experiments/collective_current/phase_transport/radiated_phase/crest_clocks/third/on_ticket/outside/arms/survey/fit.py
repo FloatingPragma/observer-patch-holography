@@ -65,9 +65,10 @@ def dates(rows, full, period, flight, rest, other, first, gap, short, triple):
         assert j == len(LOG.get(u, []))
         result[u] = events
     assert set(uses.values()) == {2}
-    assert {(u, v) for (u, v), side in uses if side == "out"} == {
-        (u, v) for (u, v), side in uses if side == "in"
-    }
+    issued = {lane for lane, side in uses if side == "out"}
+    received = {lane for lane, side in uses if side == "in"}
+    drains = {(56724, 56819), (56828, 56819)} if full else set()
+    assert received <= issued and issued - received == drains
     # Reserve both pilot replies, including the preceding odd reply across
     # the cut. Erasing optional replies preserves strict order.
     p = ordinary[1945]

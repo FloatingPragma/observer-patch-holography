@@ -14,11 +14,12 @@ LAB = run_path(str(HERE / "acquire.py"))
 A = LAB["A"]
 
 
-def release(start, motor, after, reverse):
+def release(start, motor, after, reverse, funds, phase):
     assert start.stock[1] == start.stock[2] == start.stock[motor] == 1
-    bank = A["reserve"](start, {motor: 300, 2: 2})
-    A["advance_reserved"](bank, {motor: 300}, limit=0)
+    bank = A["reserve"](start, {motor: funds, 2: 2})
+    A["advance_reserved"](bank, {motor: funds}, limit=0)
     trigger = after
+    target = None
     while not bank.settled:
         previous = bank.debit.copy()
         bank.advance(limit=1, reverse=reverse)
@@ -35,18 +36,23 @@ def release(start, motor, after, reverse):
                 bank.stock[v] -= 1
                 bank.stock[bank.a.sink] += 1
         if trigger and bank.credit[2]-start.credit[2] == trigger:
-            assert bank.debit[2] == start.debit[2]
+            if target is None:
+                target = int(bank.debit[1])+phase
+            if bank.debit[1] < target:
+                continue
+            assert bank.debit[1] == target and bank.debit[2] == start.debit[2]
             A["advance_reserved"](bank, {2: 1}, limit=0)
             trigger = 0
     assert not trigger
-    assert int(bank.stock.sum()-start.stock.sum()) == 300+int(bool(after))
+    assert int(bank.stock.sum()-start.stock.sum()) == funds+int(bool(after))
     assert np.all(bank.stock >= 0) and np.all(bank.stock[:-1] <= 1)
     cuts = start.credit+start.debit
     return {str(u): bank.words(u)[cuts[u]:].tobytes().hex()
             for u in map(int, np.flatnonzero(bank.credit+bank.debit != cuts))}
 
 
-def capture(record):
+def capture(record, sweep):
+    funds = 270 if sweep else 300
     mesh = A["prepare"](202, seed=2026)
     stock = np.zeros_like(mesh.stock)
     stock[list(A["layers"](mesh))] = 1
@@ -61,13 +67,16 @@ def capture(record):
             assert paid == LAB["PRE"]["LAB"]["source_pages"](old[key], extra[key], source, 96)
             for motor in (1, 4, 6):
                 for after in (0, 2, 7, 13):
-                    name = f"{source}/{motor}/{after}"
-                    pages = release(start, motor, after, reverse)
-                    if reverse:
-                        assert result[name] == pages
-                    else:
-                        result[name] = pages
-    file = HERE / "divider.json.gz"
+                    for phase in range(3 if sweep and motor != 1 and after else 1):
+                        name = f"{source}/{motor}/{after}"
+                        if sweep:
+                            name += f"/{phase}"
+                        pages = release(start, motor, after, reverse, funds, phase)
+                        if reverse:
+                            assert result[name] == pages
+                        else:
+                            result[name] = pages
+    file = HERE / ("phase.json.gz" if sweep else "divider.json.gz")
     if record:
         data = json.dumps(result, sort_keys=True, separators=(",", ":")).encode()
         with file.open("xb") as out:
@@ -77,6 +86,11 @@ def capture(record):
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
-        raise SystemExit("Enable assertions. Use --record only on first capture.")
-    capture(bool(sys.argv[1:]))
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--record", action="store_true", help="First capture only")
+    parser.add_argument("--sweep", action="store_true", help="Equal budgets and three phases")
+    options = parser.parse_args()
+    if not __debug__:
+        raise SystemExit("Enable assertions.")
+    capture(options.record, options.sweep)

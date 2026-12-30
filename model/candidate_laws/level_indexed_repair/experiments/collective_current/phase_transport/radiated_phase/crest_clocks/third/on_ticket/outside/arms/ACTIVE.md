@@ -84,6 +84,8 @@ The two successive gaps have a ratio between 125/12 and 135/12. An independent c
 
 Give fraction p of the two periods to first receipts after an issue, divided equally, and the rest equally to all receipts. At homes without starts use equal shares. With common transit this fails A since x₀ = 1 − p. With individual transits at least t, **every** 0 < p < 1 and 0 < t < p/2 fits. At 62737 the interval from hearing 63112 to next hearing 62742 is (2+p)/3. Inside it fit two flights and the interval at 62742 from hearing 62737 to hearing 62739, of length 2(1−p)/3. Strict order gives 2t < p. Zero bonus fails, and p = 1 ties adjacent receipts. The [floor reader](intake.py) verifies the three closed triangle vertices allowing ties and a strict interior point. Mixing a small positive share of the latter with the vertices supplies every interior point.
 
+The [larger clock survey](survey/README.md) adds paid marks at the passive receivers and changes the order of the incoming payments. It tests a different timing class.
+
 ### Replay
 
 Run `python -IBS count_clock.py`, `python -IBS intake.py` and `python -IBS active.py` here. With native dependencies run `python -IB active_runs.py`. Archive SHA-256 `68d7259756fb68ec9c26c8dfcc062677dad51c25a11439e98a8dd15bf2017175`. The [ordinary train](RECEIPTS.md) tests a different timing premise without the pilot funding.

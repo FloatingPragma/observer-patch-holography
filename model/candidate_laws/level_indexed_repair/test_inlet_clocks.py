@@ -61,3 +61,7 @@ def test_rate_and_trigger_controls():
         # Equalise the total lengths without changing the first return.
         assert read(data[:30]) == answer
         assert read(data[:data.index(4)+1]) == answer
+
+
+def test_equal_length_phase_sums():
+    assert sum(run_path(str(FREE / "phase.py"))["check"]().values()) == 12
