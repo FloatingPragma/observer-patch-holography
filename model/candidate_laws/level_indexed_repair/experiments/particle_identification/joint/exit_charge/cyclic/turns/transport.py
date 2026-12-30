@@ -95,6 +95,65 @@ def matches_cover(edges, words, group, sign):
     )
 
 
+def periods(h):
+    """Enumerate all tables directly by the three first-return tests."""
+    elements = list(h)
+    ids = range(len(elements))
+    mult = [[elements.index(then(p, q)) for q in elements] for p in elements]
+    identity = elements.index(I)
+    order = []
+    for i in ids:
+        x = i
+        n = 1
+        while x != identity:
+            x = mult[x][i]
+            n += 1
+        order.append(n)
+
+    def loops(w):
+        unused = set(range(5))
+        while unused:
+            first = i = min(unused)
+            factors, k = [], 0
+            while i in unused:
+                unused.remove(i)
+                for c in w:
+                    if c == "B":
+                        factors.append(i)
+                    i = AFTER[c][i]
+                k += 1
+            assert i == first
+            yield k, factors
+
+    def equal(rule, cycles):
+        periods = set()
+        for k, factors in cycles:
+            x = identity
+            for i in factors:
+                x = mult[x][rule[i]]
+            periods.add(k*order[x])
+        return len(periods) == 1
+
+    # BAB has two fixed first readings and one three-cycle. Eliminate
+    # incompatible first entries before visiting the other two slots.
+    assert list(loops("BAB")) == [(1, [0, 2]), (1, [1, 0]), (3, [2, 1, 3, 3, 4, 4])]
+    squares = [mult[i][i] for i in ids]
+    rest = [(i, j, mult[squares[i]][squares[j]]) for i, j in product(ids, repeat=2)]
+    rows = []
+    for a, b, c in product(ids, repeat=3):
+        t = order[mult[a][c]]
+        if t != order[mult[b][a]] or t % 3:
+            continue
+        left = mult[c][b]
+        rows.extend((a, b, c, d, f) for d, f, r in rest if 3*order[mult[left][r]] == t)
+    assert len(rows) == 73728
+    for word, count in (("BAAAB", 1536), ("AAABAB", 48)):
+        cycles = list(loops(word))
+        rows = [r for r in rows if equal(r, cycles)]
+        assert len(rows) == count
+    return {tuple(elements[i] for i in r) for r in rows}
+
+
 def counters(pairs):
     # Derive positions from the older isolated launches. No new books here.
     five, answers, after = run_path(str(HERE / "selection.py"))["verify"]()
@@ -135,6 +194,7 @@ def main():
         sign, = [s for s in (False, True) if matches_cover(edges, paths, LAB["LAB"]["GROUP"], s)]
         signs[sign] += 1
     assert len(accepted) == 48 and signs == {False: 24, True: 24}
+    assert accepted == periods(h)
     assert all(len(set(r)) == 5 for r in accepted)
     prices = [sum(len(h[x]) for x in r) for r in accepted]
     assert min(prices) == 10

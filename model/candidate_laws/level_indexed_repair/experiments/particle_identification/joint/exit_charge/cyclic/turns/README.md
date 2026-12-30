@@ -10,6 +10,8 @@ Four [individual memories](TICKETS.md) can follow the same lift. Changing the ti
 
 A different stop on the same ring leaves a sign [visible in two late payments](RELEASE.md) without a dial. With three coupled rings on one complete Level 2 sphere, [two panels read all 120 lifted frames](THREE.md). The controller decides which payments to buy. A response of moving matter independent of that controller remains open.
 
+[Three short return comparisons](OPPOSITE.md) select exactly the 48 ways of coupling these rings that preserve the readings under every change of opening. Both new panels on Level 3 reproduce all 193 predictions from the Level 2 measurements.
+
 ## 2a · Who measures the response?
 
 Each of six workers has one resident. Its next payment goes to its predecessor, then to its successor, then to its outside catcher. Grant one unit at one worker and let the ordinary service clear. Set aside the payment when it reaches an outside catcher. This is one question. The laboratory supplies the grants, compares the reports and keeps the exterior from paying back.

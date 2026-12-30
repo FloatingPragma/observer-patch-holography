@@ -61,4 +61,29 @@ The [isolated launch records](selection.py) let us test all 720 survey orders an
 
 The apparatus was designed using the earlier lift. The classification explains which constraints suffice inside it. The [five-level frequency choice](HARMONICS.md) still needs an independent physical reason. The records do not show that a freely moving excitation carries these transformations, or give its electric response, spin or rest energy.
 
-Run `python -IBS transport.py` for the classification, `python -IBS opposite_read.py` for the receipt checks and `python -IB opposite.py` for the native comparison.
+## Three return comparisons suffice
+
+**Repeat BAB, BAAAB and AAABAB.** For each word separately ask whether its first return takes the same number of repetitions from all five openings. Obtain the openings with zero through four A commands. Require the complete terminal triple to return. The numbers may differ between words. This test needs neither a prescribed period nor a label for any intermediate reading.
+
+Within the class above, these three comparisons select **exactly the same 48 tables** as the full change-of-opening test. Necessity follows because a bijection that respects both commands preserves the first return. Here is an independent finite proof of sufficiency.
+
+For one word follow a cycle of length $k$ on the first ring. List the first answers immediately before every B along those $k$ repetitions. Multiply the corresponding table entries in order to get $h$ in $H$. Starting the other rings anywhere in their orbit, a return requires a multiple of $k$ repetitions and the first return takes $k$ times the order of $h$. Changing the starting point on this cycle only conjugates the product.
+
+For example, write $d_i$ for the five drive entries. BAB has fixed first answers 0 and 1 and a cycle through 2, 3 and 4. Thus its three periods must satisfy
+
+$$
+\operatorname{ord}(d_0 d_2)=\operatorname{ord}(d_1 d_0)
+=3\operatorname{ord}(d_2 d_1 d_3^2 d_4^2).
+$$
+
+The [independent enumeration](transport.py) checks this equation over the full $24^5$ choices, skipping the last two entries when the first two orders disagree or are indivisible by three. It leaves 73,728 tables. Repeating the cycle test for BAAAB leaves 1,536. AAABAB leaves 48. The checker compares the surviving tables entry for entry with the set obtained from the stabilizer. The three words were chosen by searching this family. No minimality among word tests is claimed.
+
+### A second sphere
+
+[Predictions and station numbers](RETURN_PLAN.md) · [Native runs](returns.py) · [Books](returns.json.gz) · [Independent replay](return_read.py)
+
+At setting 00 each of the two new panels on the complete Level 3 sphere measured first returns **6, 3, 4**, in that order, from all five openings. At each of the other eight settings, BAB alone distinguished the opening with no preparation command from the opening after two A commands. In order 01 through 22 the pairs were (12,2), (12,3), (3,6), (12,4), (12,3), (6,3), (12,4), (12,3).
+
+Both panels agreed with every intermediate Level 2 prediction across 193 separately prepared trials. Each trial ends with one survey on each ring. The counts come from comparing trials of increasing length. No observer uses a simulator step as a clock. The same chosen apparatus works at two sizes. Its periods alone give no physical conversion between levels.
+
+Run `python -IBS transport.py` for the classification, `python -IBS opposite_read.py` for the receipt checks and `python -IB opposite.py` for the native comparison. Run `python -IBS return_read.py` and `python -IB returns.py` for the Level 3 checks.

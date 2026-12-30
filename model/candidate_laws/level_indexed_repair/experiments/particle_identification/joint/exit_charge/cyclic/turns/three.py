@@ -25,15 +25,15 @@ LAYOUT = (
 CONTROLS = (38, 97, 92)
 
 
-def build(opposite=False):
-    mesh = prepare(2, placement=1, stock=1)
+def build(opposite=False, *, level=2, layout=LAYOUT, counters=(38, 77)):
+    mesh = prepare(level, placement=1, stock=1)
     near = mesh.near.tolist()
     hand, stock = np.zeros_like(mesh.hand), np.zeros_like(mesh.stock)
-    controls = (38, 77) if opposite else CONTROLS
+    controls = counters if opposite else CONTROLS
     indices = (0, 3) if opposite else (0, 1, 2)
     pilots = list(controls)
     rims, workers = [], []
-    for ring, paths in LAYOUT:
+    for ring, paths in layout:
         workers.extend(ring)
         rim = []
         for i, u in enumerate(ring):
@@ -58,7 +58,7 @@ def build(opposite=False):
     assert len(occupied) == len(used)+3*len(pilots)-len(controls)
     assert mesh.sink not in occupied
     roster = {u: [near[u], mesh.priority[u].tolist(), int(hand[u])] for u in occupied}
-    data = dict(layout=LAYOUT, rims=rims, pilots=controls, roster=roster)
+    data = dict(layout=layout, rims=rims, pilots=controls, roster=roster)
     return mesh, data
 
 
@@ -86,10 +86,10 @@ def run(mesh, data, word, swap, offsets=None):
 
     def grant(j, digits):
         for d in digits:
-            pay(LAYOUT[j][0][int(d)], data["rims"][j])
+            pay(data["layout"][j][0][int(d)], data["rims"][j])
 
     def stop(j, digits):
-        ring, rim = LAYOUT[j][0], data["rims"][j]
+        ring, rim = data["layout"][j][0], data["rims"][j]
 
         def out(i):
             last = next(x for x in reversed(bank.words(ring[i])) if x < 3)
@@ -107,7 +107,7 @@ def run(mesh, data, word, swap, offsets=None):
             pay(u, mesh.near[u], 3)
 
     def pulses():
-        ring, rim = LAYOUT[0][0], data["rims"][0]
+        ring, rim = data["layout"][0][0], data["rims"][0]
         indices = (0, 1, 2) if offsets is None else (0, 3)
         start = {i: len(bank.words(rim[i])) for i in indices}
         mark(data["pilots"])
@@ -140,7 +140,7 @@ def run(mesh, data, word, swap, offsets=None):
                     for digits in LAB["GROUPS"][c]:
                         stop(j, digits)
 
-    for j, (ring, paths) in enumerate(LAYOUT):
+    for j, (ring, paths) in enumerate(data["layout"]):
         rim = data["rims"][j]
         assert all(not len(bank.words(v)) for _, v, _ in paths)
         active = [rim[i] for i, _, _ in paths]
