@@ -1,0 +1,3 @@
+# Direct survey of the matched launch-edge controls
+
+The pair analysis identified 13 neighbouring matched pairs whose two launchers each kept their first outgoing edge across the original source and blank flights. Buy any missing 24- and 96-grant survey columns for their detector positions on both cleared arms, for the depth-five and depth-six comparisons. Select sites solely by this rule on the earlier forecast and blank paths. Reuse unchanged purchased columns and return the full issue/receipt counts of each additional purchase. Check every column independently and compare the observed pair widths against the previously computed signs, including disagreements.
