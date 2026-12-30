@@ -79,6 +79,7 @@ def run():
         "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/read.py",
         "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/after_intake/read.py",
         "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/code.py",
+        "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/joint_calibration/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/third/echo/read.py",
         "../experiments/particle_identification/families/production/two_photons/common_vertex/shared_analyzer/source_reports/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/third/buyer/rate/read.py",
