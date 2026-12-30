@@ -119,6 +119,28 @@
         }
       ],
       "evidence": "README.md#can-the-route-select-a-detector-without-using-b"
+    },
+    {
+      "label": "Predict all twelve outlet counts",
+      "substrate": "On separate copies N and K each receive 4,032 grants. Each of the thirteen surveyed working doors returns to its opening setting.",
+      "observer": "Each exterior receiver counts its signed receipts in the two new calibrations. One of N’s three outgoing doors pays Z directly.",
+      "clock": "Each observer reads its notebook between the opening and closing surveys. The comparison measures an amount.",
+      "reading": "Three times the N count minus the K count, with the direct 4,032 payments subtracted at Z, reconstructs all twelve previously measured B counts. The electric identification remains open.",
+      "values": [
+        {
+          "label": "Matched outlet counts",
+          "value": "12 / 12"
+        },
+        {
+          "label": "At Z with its direct term",
+          "value": "591"
+        },
+        {
+          "label": "At Z without it",
+          "value": "4,623"
+        }
+      ],
+      "evidence": "README.md"
     }
   ]
 }
