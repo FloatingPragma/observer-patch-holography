@@ -1,0 +1,5 @@
+# A measured loop between hearing the answer and closing the interval
+
+The independent rate calibrated at 160 predicts a total of about 1.00523 periods for two tagged legs. The half-mark test on 1950 returns still admits rates below the one-period threshold. In the existing short prompt books we identified an additional ordered pair of payments between 62737 and 62832 within that same budget. The next test asks if those ordinary legs can use the same work conversion as the tagged legs.
+
+On both original windows replay the short prompt exposure with no new timing funds. On independent copies after the replies buy the same 96-grant ruler at 62737, 62742 and 62832. Repeat with the ink suppressed. Require all original zero-purchase entries to match. Read both ends of the additional loop. Sum the four leg times separately from waits. Check whether *any* rate agreeing with the old 1950 durations to the nearest mark can meet the strict timing budget. Test a small positive duration on the loop to check the detector can accept a short comparison. This is a test of assigning a common travel time per work length to those particular events.
