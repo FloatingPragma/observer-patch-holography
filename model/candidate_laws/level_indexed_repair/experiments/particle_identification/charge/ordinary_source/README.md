@@ -1,5 +1,7 @@
 # A conserved source label and a moving surplus on the complete Level 5 sphere
 
+On both Levels 5 and 202, [six consecutive grants at a neighbouring donor](eight/README.md) force a single flight on which every conserved additive stock reading with a common zero at collectors fails to carry a constant nonzero value. Five can miss.
+
 Observer 0's one-grant release has a **nonzero conserved ternary reading**. Its only spendable unit reaches observer 8192 on its second payment. **Every grounded ternary stock reading at 8192 is zero.** After 357 payments and absorption, the observers' changed ready doors recover the original source reading. The opposite and neutral controls reach the same terminal contact. [Registration](PLAN.md) · [Native books](books.json.gz)
 
 **1 · Which labels are available?** Under the [additive stock-and-door classification](../CLASSIFICATION.md), the coefficients at the three payees of each worker must sum to zero modulo three. The two register lanes satisfy separate copies of the same equation on the 20,400 working homes. Exact elimination gives rank 20,399 and one independent solution on homes. Set its coefficient at home 0 to +1. Its support contains 13,517 homes. Thus there are precisely two independent grounded ternary readings on registers, one per lane. Every nonzero linear combination has at least 13,517 nonzero stock coefficients. This lower bound is for the support of the conserved sum. On known preparations an observer can infer its value from fewer records. [Complete calculation](meter.py)

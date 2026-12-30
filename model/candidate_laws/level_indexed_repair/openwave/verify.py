@@ -40,6 +40,7 @@ def run():
         "../experiments/particle_identification/charge/ordinary_source/read.py",
         "../experiments/particle_identification/charge/ordinary_source/far_flight.py",
         "../experiments/particle_identification/charge/ordinary_source/binary.py",
+        "../experiments/particle_identification/charge/ordinary_source/eight/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/ordinary/independent_region/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/ordinary/independent_region/totals.py",
         "../experiments/collective_current/phase_transport/radiated_phase/ordinary/independent_region/tick_work/read.py",
