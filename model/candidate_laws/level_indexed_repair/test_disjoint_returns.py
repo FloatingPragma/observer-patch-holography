@@ -110,6 +110,16 @@ def test_price_floor_on_four_first_deliveries():
         reader["first"](row, 15)
 
 
+def test_extending_the_pilot_constrains_mean_interval_only():
+    reader = run_path(str(HERE / "link/mean.py"))
+    reader["check"]()
+    upper, q = reader["upper"], reader["Q"]
+    floor = q(200785, 100000)
+    assert upper(512, 1024, 3) < floor < upper(512, 1024, 4)
+    assert upper(256, 512, 1) < floor < upper(256, 512, 2)
+    assert upper(8, 16, 0) > floor
+
+
 def test_live_clocks_and_changed_hands():
     run_path(str(HERE / "beat_read.py"))["check"]()
 
