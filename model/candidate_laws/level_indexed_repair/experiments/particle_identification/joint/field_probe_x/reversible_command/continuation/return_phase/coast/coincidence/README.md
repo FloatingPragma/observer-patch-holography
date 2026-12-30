@@ -38,4 +38,6 @@ At $(a,r)=(0,1/3)$ every offset gap is positive. This endpoint alone gives coinc
 
 This constrains a calibration of paid records on this apparatus. A changing relative rate also remains possible. The test supplies neither proper seconds nor a particle period. To time a free recoil, first fix the clock weights on independent marks, then check the same contacts around release and landing without adjusting those weights.
 
+[Transfer to the gravity fork](FORK.md) fails on each of 48 histories even with separate weights for every payer. Dating only selected pilot marks remains consistent.
+
 Run `python3 -IBS read.py` for all 44 earlier inquiries and eight new ones. Run `python3 -IB acquire.py` in the native environment for byte comparison of the new records. From the repository's Lean directory run `lake env lean -DwarningAsError=true` with the path to [Clock.lean](Clock.lean).

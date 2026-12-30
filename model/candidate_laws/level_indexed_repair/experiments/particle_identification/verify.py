@@ -20,6 +20,7 @@ READERS = (
     "charge/two_originals/one_detector/phases.py",
     "joint/field_probe_x/reversible_command/continuation/return_phase/coast/read.py",
     "joint/field_probe_x/reversible_command/continuation/return_phase/coast/coincidence/read.py",
+    "joint/field_probe_x/reversible_command/continuation/return_phase/coast/coincidence/fork.py",
     "joint/field_probe_x/reversible_command/continuation/return_phase/coast/bracket.py",
     "charge/ordinary_source/phase_subdivision/packets/read.py",
     "charge/ordinary_source/moving_region/read.py",

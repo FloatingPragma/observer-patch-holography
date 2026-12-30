@@ -24,3 +24,13 @@ theorem with_control (a r : ℝ) (lo : 163 * a + 11 < 34 * r)
   linarith
 
 end OPH.OpticalReceiptClock
+
+namespace OPH.OpticalReceiptClock
+
+/-- Three matched comparisons in the vacant 233 ring. Separate units at both ends. -/
+theorem fork_payers (f o k y : ℝ) (ho : 0 ≤ o) (hy : 0 ≤ y)
+    (early : 18 * k + 2 * y < 18 * f + 16 * o)
+    (late : 70 * f + 63 * o < 70 * k + y) : False := by
+  linarith
+
+end OPH.OpticalReceiptClock
