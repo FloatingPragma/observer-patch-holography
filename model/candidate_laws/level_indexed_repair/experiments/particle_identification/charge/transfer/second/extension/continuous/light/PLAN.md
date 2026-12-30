@@ -1,0 +1,7 @@
+# A counted pulse incident on three matched catches
+
+**2a and 2b.** Use the [original optical experiment](../../../../../../photon/charged_target/README.md) and [the three catches](../README.md) on one prepared complete Level 202 guide. Extend the approach after 32676874 by either of two equal-length rails to Y. Aim Y's unused door toward 32674310. Put the missing resident of 32674310 in place by one grant before launching the donor. After Y's first receipt, release one extra unit from 1940. No pilot or source grants during the flight.
+
+The equal-length rails replace an exploratory unequal pair. They should deposit opposite changes at 32676889 while keeping the same arrival and outgoing readings. These are search predictions from the paid preparations and cyclic door rule. The first detector to hear a payment after the pulse reaches Y should be 32674328 for +, 33360900 for − and 33360898 for zero, after five, seven and seven further payments. Count only those three detectors. Test both circulation senses, a missing shutter resident, direct funding and a run with no catch.
+
+**1 and 2a.** Distinguish a response fixed by the ternary inventory from a response to the guide's ready doors. Supply the same initial resident by an ordinary neutral payment from 32674309 or by three payments starting at 32674335. The negative and neutral donor arms do not use those changed doors during capture. Predict a common zero outlet in the first control and the positive route in the second. Test full books and costs. No alteration of an in-flight door.
