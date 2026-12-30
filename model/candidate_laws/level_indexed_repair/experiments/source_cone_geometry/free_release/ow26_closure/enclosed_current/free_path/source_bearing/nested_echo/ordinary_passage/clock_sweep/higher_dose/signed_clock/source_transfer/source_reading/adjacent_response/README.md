@@ -1,0 +1,16 @@
+# What can neighbouring purchases tell observers about a free flight?
+
+On the Level 202 slice, one extra turn of source 5 predicted which single freely routed grant would reach observers 18 and 35. At source work 97, observer 18 received from 7 and paid 35, who then paid 52. This occurred on the flight funded by 12 in either launch order. The grant funded by 14 and both grants at source work 95 missed that passage. All eight individual itineraries, including their stopping homes, matched the public forecast on both service orders. [Forecast registered before acquisition](https://github.com/FloatingPragma/observer-patch-holography/commit/439188920c) · [Signed observer books](books.json.gz)
+
+| Work previously measured at 5 | Both flights across cut 3, out / in | Both flights across cut 5, out / in | Sum of changes in radial step at depth 3, donor 12 first / second |
+|---:|---:|---:|---:|
+| 95 | 2 / 0 | 4 / 2 | +2 / 0 |
+| 97 | 8 / 6 | 7 / 5 | −4 / 0 |
+
+Each cut encloses stations fewer than that many surveyed contacts from 5. The net outward count is two in all four cut readings. Separate counts of inward and outward crossings distinguish the two source preparations. On a single identified flight a station compares the contact depth of the previous station, its own and the next station. The last column sums outgoing minus incoming depth increments over the through events at depth three. Changing launch order changes this reading while preserving every total directed count.
+
+The calibration uses separate, archived preparations with three more grants at 5. Three consecutive legal issues from occupied station 5 send one unit each to 0, 12 and 14 and restore its ready door. Staged funding, complete clearance and fixed door sequences give equal terminal issue counts for the same total grants by [the finite funding theorem](../../../../../../../../../../../retained_source/shell_balance/Balance.lean) (`funded_legal` and `same_budget_counts`). Subtracting the three direct issues, both lower-budget preparation histories and the independently recorded flight from 0 gives the two new flights’ exact joint edge counts. Subtracting either measured individual book gives the other. Local door records order these counts and terminal balances identify both new stopping homes. This transfers the particle pickup’s neighbouring-source work calibration to the early, unreset doors of a free flight. [Derivation and controls](PLAN.md) · [Prior source assay](../README.md)
+
+Source work here counts payments from 5 minus the repayments it received on its source preparation. It measures a total previously issued by a named observer. The two-radius readout tests its consequences for later ordinary travel. Deducing physical acceleration would additionally require the duration and spatial interpretation of those displacements. OW-19 would also need a conserved source strength independently measurable as matter and its prediction for motion and light in galaxies. OW-26 still needs its force-strength implication.
+
+Run `python3 -IBS forecast.py` and `python3 -IBS read.py` for the archived checks. In the reference-law NumPy environment, `python -IB acquire.py` clears each native preparation twice and compares the full observer books.
