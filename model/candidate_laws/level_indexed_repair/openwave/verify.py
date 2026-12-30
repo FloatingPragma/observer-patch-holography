@@ -58,6 +58,7 @@ def run():
         "../experiments/outer_binding/guide_modes/timed/read.py",
         "../experiments/outer_binding/local_work/read.py",
         "../experiments/outer_binding/local_work/remote_counts/read.py",
+        "../experiments/particle_identification/photon/static_response/six_ranges/geometry.py",
         "../experiments/particle_identification/photon/static_response/mass_support/one_grant/three_clocks/return_query/cards.py",
         "../experiments/particle_identification/photon/static_response/mass_support/one_grant/reflection/cards.py",
         "../experiments/particle_identification/photon/static_response/mass_support/one_grant/three_clocks/cards.py",

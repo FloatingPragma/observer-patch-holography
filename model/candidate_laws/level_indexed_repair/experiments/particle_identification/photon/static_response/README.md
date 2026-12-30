@@ -43,3 +43,5 @@ A walker that chooses each of the three doors independently with probability 1/3
 Run `python3 -IBS read.py` for the archive-only comparison, including every paid path at both levels. With the native dependencies, `python3 -IB acquire.py` and `python3 -IB small.py` reacquire the two archives.
 
 A second survey reconstructs the same static response from work that competing receivers can buy. [Experiment and controls](target_work/README.md)
+
+Six observers used these same counts to fit a three-dimensional inverse-distance law. Two arrangements admit a fit. On the asymmetric arrangement neither predicted placement of the sixth station reproduces its withheld reading. [Observer ranges and exact test](six_ranges/README.md)
