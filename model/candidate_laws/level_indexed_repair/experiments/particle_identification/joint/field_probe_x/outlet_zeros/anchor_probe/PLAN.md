@@ -1,0 +1,9 @@
+# Price one ordinary job at every collecting office
+
+In the physical eight-worker optical laboratory, every exterior receiver attempts one ordinary payment on each inquiry. It receives a fresh unit only if that payment failed. The priced job always goes to a named payee who parks the deposit. Two separately funded ordinary jobs then restore the starting door. A payment to the absorbing collector is already in custody. Each issuer keeps its own clock of actual purchases. The complete 2,466-cut course must retain earlier receipts and prices from loading.
+
+Enroll each buyer with scalar sign −1, 0 or +1, and allow one overall choice of units. Select the sparsest enrolment that matches the four published reference readings T = Z = 1 and C = N = 0. Break the tie by sorting the signed nine-vectors in physical address order. The selection uses earlier purchased counts. The previous P and Y outlet records are public. The new measurement uses actual payable jobs on the full course.
+
+At each of the eighth (P) and ninth (Y) optical contacts compare holding against spending the arriving unit once. Also test four separate reference deposits and three direct exterior deposits. From the enrollment rule, all qualifying settings predict whole readings of zero at P and Y. The shared P/T exterior deposit should also give zero; the two W exits together should give −3 in T units. A comparison after exchanging which side pays at an individual active outlet tests how the four independent standards constrain the assignment. Record both sides of every paid contact and reproduce on the two collars with opposite launch senses.
+
+A held extension catches the same original flight earlier, at W on its sixth payment and N on its seventh. Compare parking that unit to spending it once on the same calibrated course. Before those measurements the qualifying enrolments predict −1 at W and zero at N.

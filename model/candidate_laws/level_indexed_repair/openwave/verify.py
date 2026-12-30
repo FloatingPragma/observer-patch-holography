@@ -19,6 +19,8 @@ def run():
         digest, filename = entry.split("  ", 1)
         assert sha256((HERE / filename).read_bytes()).hexdigest() == digest, filename
     for script in (
+        "../experiments/particle_identification/joint/field_probe_x/outlet_zeros/anchor_probe/read.py",
+        "../experiments/particle_identification/joint/field_probe_x/outlet_zeros/task_panel/read.py",
         "../experiments/collective_current/phase_transport/half_rate/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/support/read.py",
