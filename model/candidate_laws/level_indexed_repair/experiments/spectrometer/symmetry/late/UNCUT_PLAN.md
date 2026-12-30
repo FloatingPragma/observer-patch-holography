@@ -30,3 +30,10 @@ failure of this full forecast under the two-unit control. Report
 whether the decoder itself detects the change. These comparisons
 use the observers' retained books and a supplied funding protocol.
 Neither an autonomous pulse nor a proper time scale is assumed.
+
+A stronger control keeps every donor's total fixed. Within the
+visits to each donor alternate two and four units. Keep a last
+unpaired visit at three. Here the divisibility test must pass.
+Require the three record highs in a proposed group to be
+consecutive local entries using all three doors. Check whether
+this detects any discrepancy and retain any silent failures.
