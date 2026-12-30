@@ -144,7 +144,12 @@ largest Bell correlation.}
 \end{figure}
 
 A state may also be a mixture of arrows. Matrices treat both cases at once, so the
-text uses matrices and the boxes use arrows. The chain is:
+text uses matrices and the boxes use arrows. Each step carries a tag for its kind of evidence:
+\tagProved\ a complete written proof, \tagLean\ one also checked by machine~\cite{lean4,mathlib2020} in our
+library~\cite{observerPatchHolographyRepo}. On the repair law below, \tagModel\ marks
+what holds by its definition, \tagPrepared\ a reading on a run with a named preparation, with the run's label in
+the register of the executable-model paper~\cite{ophExecutable}, \tagSupplied\ a piece put in by hand, \tagOpen\ an
+unresolved link. The chain is:
 \begin{enumerate}[leftmargin=2em,itemsep=2pt]
 \item Weights of answers add up, lie between \(0\) and \(1\), and are traces
 \(\Tr(\rho E)\) against one fixed matrix \(\rho\). No other rule adds up
@@ -181,9 +186,7 @@ the update~\cite{lueders1950,buschlahti2009}, conditional
 expectations~\cite{umegaki1954,tomiyama1957,bhatia2000}, superselection~\cite{wick1952}
 and the Bell bounds~\cite{bell1964,chsh1969,tsirelson1980}. This paper tells them as one
 argument with complete short proofs, and Section~\ref{sec:related} says what is taken
-from whom and what is new. A statement tagged \emph{Lean} also has a machine-checked
-proof~\cite{lean4,mathlib2020} in our library~\cite{observerPatchHolographyRepo}. The
-table at the end names it.
+from whom and what is new.
 
 \paragraph{Why Observer Patch Holography uses these rules.}
 In that theory an observer's history is a journal whose stored pages never change,
@@ -191,19 +194,18 @@ so the statements ``page \(m\) says \(x\)'' are commuting events, every journal 
 notebook in the sense of Section~\ref{sec:average}, and Section~\ref{sec:chsh}
 bounds what two observers can find when they compare. Theorem~\ref{thm:no-signal} is the
 reason that what one observer does to its own registers leaves the statistics of a
-distant one as they were. Whether two observers of the executable model reach a score
-above \(2\) depends on the shared state and the questions, which every theorem here
+distant one as they were. Whether two observers of its executable model, a program that runs a candidate law on a
+finite screen of cells, reach a score above \(2\) depends on the shared state and the questions, which every theorem here
 takes as inputs.
 
 \paragraph{Where the executable model enters.}
-Its repair law is the reference candidate in the search for the unifying repair law,
-and the final law has not been found~\cite{ophExecutable}. The law has to discharge the
-conditions of items~1 and~3. On it preparation weights and the joint source of
+Its law is the repair law of Section~\ref{sec:events}, the reference candidate in the
+search for the unifying repair law, and the final law has not been found~\cite{ophExecutable}.
+The law has to discharge the conditions of items~1 and~3. On it preparation weights and the joint source of
 separated pairs are supplied. \tagSupplied\ On commuting readings of the rule observers
 record additivity and a sharp selection that keeps what it told apart. \tagPrepared[R49, R50]\
 Weights that no supplied piece fixes, questions whose two orders differ and coherence
-inside a degenerate outcome are open. \tagOpen\ Section~\ref{sec:events} gives the
-readings and the test that a reversible action on a retained record would allow.
+inside a degenerate outcome are open. \tagOpen
 
 \paragraph{What becomes natural.}
 Three puzzles of quantum theory come from one picture: the state is a thing that
@@ -233,8 +235,8 @@ paper~\cite{ophConsensus} proves for the records of its model.
 Bob sees (Theorem~\ref{thm:no-signal}), and their score stays at or below \(2\sqrt2\)
 (Theorem~\ref{thm:tsirelson}). Answers written down in advance reach at most \(2\)
 (Theorem~\ref{thm:records-two}). The stronger agreement is a property of their two
-lists of records laid side by side. It shows only when the records are compared, and
-it carries no message.
+lists of records laid side by side, shows only when they are compared, and carries no
+message.
 \end{itemize}
 
 \section{Weighing answers}
@@ -386,9 +388,11 @@ as a device with a continuous setting does. A finite list of experiments realize
 finitely many effects and lies outside its hypotheses.
 
 \paragraph{The premise on the repair law.}
-The repair law of Observer Patch Holography runs on a holographic screen, a sphere of
-\(20\cdot4^L\) triangular homes at size \(L\), each of which meets three neighbours at
-contacts, from an opening that names its funding and hands~\cite{ophExecutable}. On a
+The repair law runs on a holographic screen, a sphere of \(20\cdot4^L\) triangular homes
+at size \(L\), each meeting three neighbours at contacts~\cite{ophExecutable}. A home with
+more than one unit pays one through the contact its hand points at, then turns the hand on; the
+receiver's credit, or receipt, ticks its own clock. An opening sets the funding
+and the hands. On a
 definite opening every ordinary reading is certain or impossible, so all effects are
 diagonal in one basis. \tagModel\ By Proposition~\ref{prop:diag-obstruction} such
 readings on an ensemble of openings do not meet (O2), and three parts of the premise need
@@ -405,9 +409,9 @@ make four clicks fair for two observers who keep their earlier bits and the mark
 their receipts, or three for observers who keep their entire ordered journals, and no
 choice among seven
 source programmes that is independent of the opening makes a click fair for every
-opening. \tagPrepared[R19]\ The mounting, the detectors, the funding and the relay schedule of
-the rings are supplied, and so are the weights of the openings and the fresh choice among
-the programmes, which fix the odds of every click. \tagSupplied\ Weights that the repair
+opening. \tagPrepared[R19]\ The mounting, detectors, funding and relay schedule of the rings, the
+opening weights and the fresh choice of programme are supplied and fix the odds of every
+click. \tagSupplied\ Weights that the repair
 selects against an independent reference would replace them.
 
 The second part is a memory that keeps what a measurement told apart. Balanced counts of

@@ -78,7 +78,7 @@ same value. Both features come from treating the three numbers as separate quant
 Read them instead as the three characteristic numbers of one response that respects a cyclic turn of three corners. The
 quotient then measures a single ratio of that response, and \(2/3\) is the point at which its even and its uneven part are
 equally large. The identity says this and no more. It fixes neither the ratio nor the turning angle, and it says nothing
-about where a particular triple comes from. The steps below prove the identity and then ask what could produce the balance.
+about where a particular triple comes from.
 
 \begin{intuition}
 Different triples with the same quotient look like chance as long as each number counts on its own. Count them instead as
@@ -90,6 +90,8 @@ picture exact, and the step that removes the angle is the Lean declaration
 \leanref{ObserverPatchHolography/KoideCirculant}{koide\_quotient\_phase\_independent}: proved.
 \end{intuition}
 
+Each step carries a tag for its kind of evidence: \tagProved\ and \tagLean\ mark a written or a machine-checked proof,
+\tagConditional\ a result that holds under the premises it names.
 \begin{enumerate}
 \item A response of three corners that respects the cyclic turn is a circulant matrix. It has one real number \(a\) and one
 complex number \(b=\rho e^{i\delta}\), and every triple of real numbers is the spectrum of such a matrix
@@ -118,16 +120,20 @@ value \(Q=2/3\) says that the two parts are equally long.}
 \end{figure}
 
 \paragraph{Why Observer Patch Holography cares.} In this theory the world is what observers record and agree on. Its
-executable model runs the repair law on a holographic screen, a sphere of triangular cells. Each cell is an observer, an
-echosahedron with a port at each of its twelve corners, and the three ports of one face are its gateways to the
+executable model runs one local rule, the repair law, on a holographic screen, a sphere of triangular cells on which all
+records are written. Each cell is an observer, an echosahedron: an icosahedron with a port, a direction in which it can
+be pushed and can answer, at each of its twelve corners. The three ports of one face are its gateways to the
 neighbouring cells~\cite{ophExecutable}. The rotations of the echosahedron that keep one face in place cycle the three
 corners of that face. Whatever an observer reads at these three corners with an instrument that respects the cell's
 rotations is therefore a response of the kind studied here. The identity tells the observer which part of the reading
 depends on the turning angle and which part does not.
 
 \paragraph{Where the executable model enters.} The repair law is the reference candidate in the search for the unifying
-repair law, and the final law has not been found~\cite{ophExecutable}. On it a paying cell moves its hand to the next of
-its three gateways, a step that is by calculation the third of a turn about the axis through the gateway face. \tagModel\
+repair law, and the final law has not been found~\cite{ophExecutable}. Three more tags appear: \tagModel\ marks what
+holds by the definition of the law, \tagSupplied\ a piece put in by hand, \tagOpen\ an unresolved link. A cell holds
+whole units and a hand that points at one of its gateways. A cell with more than one unit pays one through that gateway
+and moves its hand to the next of its three gateways, a step that is by calculation the third of a turn about the axis
+through the gateway face. \tagModel\
 The step applies no response, and the response on which the turns act is supplied, with the cyclic form of a reading at
 the three corners. \tagSupplied\ Three numbers read there on the law's records, with weights that no supplied piece
 fixes, would replace it and test Theorem~\ref{thm:gns}. \tagOpen

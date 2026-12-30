@@ -46,8 +46,8 @@ written down cannot change continuously at all; it leaves out how the
 recorded alternatives belong together, and its entropy exceeds that of the complete state by exactly the relative entropy
 between the two. When a hole gives up its contents piece by piece, the recorded entropy grows, as in Hawking's calculation,
 while the complete entropy returns to zero, as in Page's; we compute both exactly for random dynamics. The list with its hidden
-continuations obeys a finite second law of Bekenstein's kind, and the reads that cross a surface grow with its area, also on
-an explicit finite population of sites. Lossless evolution of a real horizon is assumed.
+continuations obeys a finite second law of Bekenstein's kind, and the number of records read across a surface grows with its
+area, also on an explicit finite population of sites. Lossless evolution of a real horizon is assumed.
 \end{abstract}
 
 \section{The argument in one page}
@@ -57,7 +57,7 @@ A black hole seems to force a choice. Its radiation looks thermal to the end, as
 evolution loses nothing. The puzzle arises from treating spacetime as a background container: the inside is taken to be one
 objective state in that container, the hole swallows it, and that state must either come back out or be lost. In Observer
 Patch Holography (OPH) the records of observers come first, and the world they agree on is read from a finite holographic
-screen. Observers then hold two exact accounts: what evolves, which nobody holds in full, and what has been written down. Picture a
+screen, a sphere of cells that keep the records. Observers then hold two exact accounts: what evolves, which nobody holds in full, and what has been written down. Picture a
 jigsaw puzzle handed over one piece at a time while you list what is printed on each piece. Your list only grows. The puzzle
 on the table ends complete. The two agree, because the list never says how the pieces fit.
 \end{intuition}
@@ -90,7 +90,8 @@ Proposition~\ref{prop:random}.}
 \label{fig:two}
 \end{figure}
 
-\paragraph{What becomes natural.}
+\paragraph{What becomes natural.} A tag gives each statement's support: \tagProved\ and \tagLean\ a written or a
+machine-checked proof, \tagModel\ the definition of the model's rule, \tagSupplied\ an input put in by hand.
 \begin{itemize}[leftmargin=1.5em,itemsep=1pt,topsep=2pt]
 \item \emph{Information is kept.} The complete state evolves without loss (Lemma~\ref{lem:stone}), a written record cannot
 drift (Lemma~\ref{lem:drift}), and what the list leaves out has an exact size, a relative entropy, and an exact place, the
@@ -99,21 +100,23 @@ relations between the alternatives (Theorems~\ref{thm:record} and~\ref{thm:gap})
 piece by piece only grows, its complete state returns to zero (Theorem~\ref{thm:pieces}), and for random dynamics both curves
 are exact (Proposition~\ref{prop:random}, Figure~\ref{fig:two}). \tagProved
 \item \emph{Bekenstein's second law has a finite form}: the list plus its hidden continuations never loses entropy under a
-repair that favours no complete history, as the mean of an exact identity (Theorem~\ref{thm:gsl}). \tagLean
+random update that favours no complete history, as the mean of an exact identity (Theorem~\ref{thm:gsl}). \tagLean
 \item \emph{Entropy goes with area}: the reads that cross a surface grow with its area (Proposition~\ref{prop:crossing}), also
-on the golden-section population whose order counts flat four-volume in the spacetime paper (Corollary~\ref{cor:golden}). \tagProved
+on sites at golden-section positions, whose order counts flat four-volume in the spacetime paper (Corollary~\ref{cor:golden}). \tagProved
 \item On a horizon of area \(A\), given lossless evolution and \(e^{A/4}\) states, the emitted quanta hold at least the
 recorded entropy minus \(A/4\) in their relations. \tagSupplied
 \end{itemize}
 
-In OPH the observers who compare records on a screen of \(20\cdot4^{202}\) cells agree on one order of events. Each of
-them describes that order from its own records as a four-dimensional spacetime with gravity, an effective description, and
-two descriptions agree wherever their records can be compared. With the premise that the sphere is the horizon that a late
-observer reads, its area \(A\) gives the vacuum term \(\Lambda=12\pi/A\) of that observer's description~\cite{ophVacuum}. The theorems below hold for every finite quantum system and need no gravity.
+In OPH the screen is an icosahedron whose twenty triangles are each divided into four, \(202\) times over, a sphere of
+\(20\cdot4^{202}\) cells. The observers who compare records on it agree on one order of events. Each describes that order
+from its own records as a four-dimensional spacetime with gravity, an effective description, and two descriptions agree
+wherever their records can be compared. With the premise that the sphere is the horizon read by a late observer, one made of
+very many cells long after the first records, as we are, its area \(A\) gives the vacuum term \(\Lambda=12\pi/A\) of that observer's description~\cite{ophVacuum}. The theorems below hold for every finite quantum system and need no gravity.
 
-\paragraph{Where the executable model enters.} The theorems need nothing from the repair law of the executable
-model~\cite{ophExecutable}. Their application to a horizon needs three things of it: records that are never revised,
-which the rule has \tagModel; a reversible description of which those records are the written version; and a
+\paragraph{Where the executable model enters.} The executable model~\cite{ophExecutable} computes the screen with one local
+rule, the repair law: a cell with more than one unit pays one to a neighbour, and both cells write the payment into their
+journals. The theorems need nothing from it. Their application to a horizon needs three things of it: records that are never
+revised, which the rule has \tagModel; a reversible description of which those records are the written version; and a
 region whose outgoing records admit a thermal description with a number of states that follows the area of its edge.
 The last two are open. The first reading that bears on them is a reversible action on a retained record whose two
 orders give different later readings.
@@ -326,7 +329,7 @@ states~\cite{zhang}. Figure~\ref{fig:two} shows both curves for twenty two-state
 
 \begin{intuition}
 Each line of the list allows some number of hidden continuations, ways the unseen part could have gone. If a line with
-twice as many continuations is twice as likely, no complete story is favoured and the uncertainty is largest. A repair that
+twice as many continuations is twice as likely, no complete story is favoured and the uncertainty is largest. A random update that
 treats complete stories alike moves the list towards this weighting, so the uncertainty can only grow.
 \end{intuition}
 
@@ -377,8 +380,8 @@ chain. \tagLean
 
 \paragraph{Three outcomes.} With three outcomes of \(2\), \(1\) and \(1\) hidden continuations, part (a) reads
 \(S(P)+q\ln2=\ln4-D(P\,\|\,(\frac12,\frac14,\frac14))\), with \(q\) the weight of the first outcome. The weights
-\((\frac12,\frac14,\frac14)\) sit at the ceiling, so the first change of the counted entropy vanishes there: this is the full
-boundary of the spacetime paper~\cite{ophSpacetime}. \tagProved
+\((\frac12,\frac14,\frac14)\) sit at the ceiling, so the first change of the counted entropy vanishes there: this is a full boundary, an entropy at its
+ceiling, in the sense of the spacetime paper~\cite{ophSpacetime}. \tagProved
 
 \section{What crosses a surface}
 \label{sec:crossing}
@@ -498,8 +501,7 @@ law~\cite{bkls,srednicki}, and Corollary~\ref{cor:golden} counts it on an explic
 
 \section{What is proved, and what is open}
 
-On the repair law~\cite{ophExecutable} a cell with more than one unit pays one to a
-neighbour, both journals record the payment, and a record is never revised \tagModel. The payments end, and each cell
+On the repair law~\cite{ophExecutable} a record is never revised \tagModel. The payments end, and each cell
 ends with the same number of units in every order of work, under the conditions of
 \cite[\emph{The payments end}, \emph{The same counts for every order of work}]{ophExecutable} \tagProved. Such a
 journal is a list in the sense of this paper, as entries are added and none changes. Neither account is read on those

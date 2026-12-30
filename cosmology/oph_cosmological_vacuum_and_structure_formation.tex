@@ -43,12 +43,12 @@
 In Planck units the cosmological constant is about \(3\times10^{-122}\), and the size of this number has no accepted
 explanation. Local physics cannot fix it: light rays, from which Einstein's equation can be read, do not feel a vacuum
 energy, so the equation keeps \(\Lambda\) as a free constant. A finite holographic screen fixes it. The screen of Observer
-Patch Holography, a sphere whose twenty triangles are each divided into four smaller ones \(202\) times over, has \(20\cdot4^{202}\) cells of \(1.63097\) Planck areas each, the value that comes from the
-electromagnetic coupling. No observation adjusts either number. A late observer, such as an
+Patch Holography, a sphere whose twenty triangles are each divided into four smaller ones \(202\) times over, has \(20\cdot4^{202}\) cells of \(1.63097\) Planck areas each. The cell area comes from the
+electromagnetic coupling, and the number of divisions is the one number chosen to match observation. A late observer, such as an
 astronomer today, describes its readings with an effective spacetime. With the
 premise that the screen is the horizon this observer reads, the vacuum term of its description is \(\Lambda=12\pi/A=1.0708\times
 10^{-52}\,\mathrm{m^{-2}}\), and the horizon entropy of Gibbons and Hawking is a quarter of the screen's area. One
-division more or fewer changes \(\Lambda\) fourfold, and at the neighbouring levels no matter content fits the
+division more or fewer changes \(\Lambda\) fourfold, and then no matter content fits the
 microwave sky. The value lies \(1.7\) percent below Planck's fit, and with galaxy distances the vacuum density lies \(4.3\)
 standard deviations below the joint fit. We compare the result with the bounds of Banks and Bousso,
 with holographic dark energy and with the everpresent \(\Lambda\) of causal sets.
@@ -65,15 +65,14 @@ size. So its area is fixed, and with it the distance to the edge, and with that 
 Whoever counts the tiles knows how fast empty space would expand in it.
 \end{intuition}
 
-In Observer Patch Holography the cells of the screen are \emph{native observers}. They compare and repair, and those who
-compare records agree on one order of events \cite{ophConsensus,ophExecutable}. Larger patches of them each describe that
+In Observer Patch Holography the cells of the screen are \emph{native observers}. They compare records and repair
+disagreements, and those who compare records agree on one order of events \cite{ophConsensus,ophExecutable}. Larger patches of them each describe that
 order as a four-dimensional world, an effective description of their own records that agrees with the others wherever
-records can be compared. This paper is about the size of the screen, the
-level-\(202\) sphere, and what it fixes in the description that a late observer gives of its readings. Astronomers infer a
+records can be compared. This paper is about the size of the screen, its \emph{level}
+\(202\) of division, and what it fixes in the description that a late observer gives of its readings. Astronomers infer a
 cosmological constant \(\Lambda\) from distant supernovae \cite{riess1998,perlmutter1999}, from the spacing of galaxies and
-from the microwave sky. Here it is computed from a count (Figure~\ref{fig:argument}). The level and the area of a cell are
-part of the solution, as the repair law is: they are what observers recover, the comparison with the sky is their support,
-and we claim no uniqueness.
+from the microwave sky. Here it is computed from a count (Figure~\ref{fig:argument}). The level is fitted to the sky as one discrete
+choice, the area of a cell is part of the solution, as the cells' rule of repair is, and we claim no uniqueness.
 
 \paragraph{Three histories.} OPH has no global clock, so three histories are kept apart. The \emph{repair history} is the
 order of repairs on the screen, some of them before a given observer emerged. The \emph{observer's history} is what a named
@@ -91,9 +90,10 @@ geometry. Here observers and their records come first, and spacetime is what the
 comparison of balls weighs what a ball holds against the vacuum and never the vacuum itself, so the local equation leaves
 \(\Lambda\) free (Proposition~\ref{prop:null}). The screen bounds every observer's world. With the premise that it is the
 horizon a late observer reads, \(\Lambda=12\pi/A\) is tiny because the screen holds some \(10^{123}\) cells
-(Theorem~\ref{thm:count}). One refinement more or fewer changes \(\Lambda\) fourfold, so there is nothing to tune
-(Proposition~\ref{prop:ladder}). In the vacuum case a ruler and a clock turn an observer's ball of news into the static patch
-of de Sitter space, and the records of the executable model select neither that patch nor an expanding chart
+(Theorem~\ref{thm:count}). One division more or fewer changes \(\Lambda\) fourfold, so the level is one discrete
+choice (Proposition~\ref{prop:ladder}). In the vacuum case a ruler and a clock turn the ball of cells an observer has heard
+from into the static patch of de Sitter space, and the records of the executable model, the program that runs the rule,
+select neither that patch nor an expanding chart
 (Section~\ref{sec:records}). Beside this stand the mismatches: the value lies \(1.7\) percent below Planck's fit, \(4.3\)
 standard deviations below the joint fit of galaxy distances and the microwave sky, and its flat-model rate lies \(5.8\)
 standard errors below the distance ladder (Section~\ref{sec:sky}).
@@ -103,7 +103,7 @@ standard errors below the distance ladder (Section~\ref{sec:sky}).
 \begin{tikzpicture}[node distance=1.8mm,
   step/.style={oph box=#1, text width=0.84\textwidth, align=left, inner sep=3pt, font=\small},
   step/.default=ophnative]
-\node[step] (a) {\textbf{1.\ The screen has \(N=20\cdot4^{202}\) cells} (Section~\ref{sec:the-model}). \tagModel};
+\node[step] (a) {\textbf{1.\ The screen has \(N=20\cdot4^{202}\) cells}, the level fitted to the sky (Section~\ref{sec:ladder}). \tagModel};
 \node[step, below=of a] (b) {\textbf{2.\ One cell has the area \(1.63097\,\ell_P^2\), from the electromagnetic coupling}
   (Section~\ref{sec:area}). \tagModel};
 \node[step=ophchecked, below=of b] (c) {\textbf{3.\ Local balance gives Einstein's equation with a free \(\Lambda\)}
@@ -122,23 +122,23 @@ standard errors below the distance ladder (Section~\ref{sec:sky}).
   model's records fix neither a static nor an expanding chart (Section~\ref{sec:records}). \tagOpen};
 \foreach \u/\v in {a/b,b/c,c/d,d/e,e/f,f/g,g/h,h/i} {\draw[oph arrow] (\u)--(\v);}
 \end{tikzpicture}
-\caption{The chain from a count of cells to the vacuum term of a late observer's description.}
+\caption{The chain from a count of cells to the vacuum term of a late observer's description. Tags: part of the model, proved
+(on paper or in Lean), supplied by hand, open.}
 \label{fig:argument}
 \end{figure}
 
 \input{tex_fragments/THE_MODEL.tex}
 
-\paragraph{Where the executable model enters.} The chain of Figure~\ref{fig:argument} takes the two fixed inputs of the
-hypothesis, the level \(202\) and the cell area \(P_\star\). With them and the premise that the screen is a late
-observer's horizon, \(\Lambda\) follows with nothing fitted (Theorem~\ref{thm:count}) \tagLean, and the neighbouring
+\paragraph{Where the executable model enters.} The chain of Figure~\ref{fig:argument} takes two inputs, the level
+\(202\), a discrete fit, and the cell area \(P_\star\). With them and the premise
+that the screen is a late observer's horizon, \(\Lambda\) follows (Theorem~\ref{thm:count}) \tagLean, and the neighbouring
 levels miss it by a factor of four (Section~\ref{sec:ladder}). The entropy premise behind the local equation is open on
 the repair law. The rule's records supply one causal order and a clock for every observer, and a stationary and a moving
 chart fit the sketch's books of Section~\ref{sec:records} \tagPrepared[R27]. Every other cosmological reading of the sketch rests on its supplied growth
-history, hot sky or matter meters. Four echo returns exclude one fixed optical return on a projective modular clock
-with any rate, origin and interval
+history, hot sky or density meters. Four echo times in credits exclude one fixed light-travel delay
+on every clock that is a projective function of the credits, of any rate, origin and interval
 (\lirref{experiments/horizon_inference/ow28_closure/return_drift/modular/FourReturns.lean}{\lean{no\_four}})
-\tagRecorded[R56]. The horizon identification stays a premise, which a horizon survey of the whole screen with an
-independently maintained local ruler would establish.
+\tagRecorded[R56].
 
 \section{From a count to an area}
 \label{sec:area}
@@ -214,8 +214,9 @@ small ball, its area change and the energy they weigh, and the ten readings boun
 (\emph{Ten full balls give Einstein's equation}). Small balls give Einstein's equation with \(G_N=1/(4\eta)\), and conservation makes \(\Lambda\) the same
 everywhere (\emph{Einstein's equation}, part~(c)). That a ball of records is at its entropy ceiling at fixed volume is a
 premise of these implications. With the rule alone of the repair law, on the complete sphere of \(80\) homes and on a
-bounded region of the sphere of size \(202\), each from the standard opening with four units at every working register, a finite stock
-identity is an equality for one projected report within one book, and the count over the whole settlement breaks it
+bounded region of the sphere of size \(202\), each from the standard opening with four units at every working register (a home keeps its units in two registers), a
+finite stock identity is an equality for one projected report within one book, and the count over the whole settled screen
+breaks it
 \tagRecorded[R32]. No record of the law establishes the ceiling premise, and the first reading it lacks is an
 area at fixed volume read with an instrument that is independent of the entropy count~\cite{ophExecutable}. In the equation \(\Lambda\) is the curvature of the vacuum with which observers compare their balls. As with the light rays, the comparison
 weighs what a ball holds against that vacuum and never the vacuum itself. The zero-point energy of quantum fields has the form
@@ -317,7 +318,7 @@ where \(S_{202}=NP_\star/4\) is the entropy of Gibbons and Hawking for the whole
 \begin{intuition}
 The cosmological constant is one over an area. In the smallest natural unit of area the screen is about \(10^{123}\) units
 large, so the constant is a few times \(10^{-122}\). Nothing is balanced against anything else to make it that small: it is
-small because the screen is large. Nor can it be nudged. One split more of every cell, or one fewer, changes the count by
+small because the screen is large. It can be chosen only in steps. One split more of every cell, or one fewer, changes the count by
 four and \(\Lambda\) with it, and no screen lies in between. Even the units drop out: in the vacuum case, measured in the
 time that light needs to cross one cell, a separation grows by the fraction
 \(\sqrt{4\pi/N}=\sqrt{\pi/5}\,2^{-202}\approx1.2\times10^{-61}\) per crossing. Banks proposed in 2000 that the entropy of de Sitter space counts all the states of such a universe, and Bousso's
@@ -329,12 +330,12 @@ Insert~\eqref{eq:area} into~\eqref{eq:horizon} and use \(\HL^2=c^2\Lambda/3\). W
 \(12\pi/(NP_\star)=3\pi/S_{202}\), which is~\eqref{eq:gh}.
 \end{proof}
 
-\paragraph{Where the value stands.} The formula is proved and machine-checked. It has two fixed inputs. The cell area is
+\paragraph{Where the value stands.} The formula is proved and machine-checked. It has two inputs. The cell area is
 the root of a declared self-consistency chain for the electromagnetic coupling, which uses no astronomical data
-(Section~\ref{sec:area}). The level is a whole number. One coarse comparison with the sky, good to a factor of two in the
-vacuum rate, located it, and nothing continuous was fitted (Section~\ref{sec:ladder}). The premise that the screen is the
-horizon a late observer reads is part of the model. Given the inputs and the premise, \(\Lambda\) follows with nothing
-fitted (Theorem~\ref{thm:count}), and every later comparison is a test. The value lies \(1.7\) percent below Planck's fit and \(4.3\) standard deviations below the joint fit of DESI
+(Section~\ref{sec:area}). The level is a whole number, fitted as one discrete choice: one coarse comparison with the sky, good to a
+factor of two in the vacuum rate, chose it, and nothing continuous was fitted (Section~\ref{sec:ladder}). The premise that the screen is the
+horizon a late observer reads is part of the model. Given the inputs and the premise, \(\Lambda\) follows
+(Theorem~\ref{thm:count}), and every later comparison is a test. The value lies \(1.7\) percent below Planck's fit and \(4.3\) standard deviations below the joint fit of DESI
 distances and the microwave sky, and its flat-model rate lies \(5.8\) standard errors below the distance ladder
 (Section~\ref{sec:sky}).
 
@@ -414,7 +415,7 @@ The constant \(\kappa\) is the vacuum energy density times the number of cells. 
 Screens come in steps. Each refinement cuts every cell into four, so the next screen has four times the area and its
 horizon is twice as far. The vacuum rate then halves. The possible rates form a ladder on which each rung is half the one
 before. To find out on which rung we live, a measurement only has to be better than a factor of two. A second,
-sharper measurement can then miss the rung, and there is nothing to adjust.
+sharper measurement can then miss the rung, and the next rungs lie a factor of two away.
 \end{intuition}
 
 \begin{proposition}[Rungs]
@@ -433,8 +434,8 @@ The three rungs around us are \(110.53\), \(55.27\) and \(27.63\kmsMpc\). Observ
 comparison with the sky. Two distances along the line of sight, read in units of the same acoustic scale at two redshifts \cite{desi}, give
 the ratio of matter to vacuum. The ages of galaxies at three redshifts \cite{loubser} give the scale. In a flat effective
 description of matter and constant vacuum the two together put \(\HL\) between \(39.03\) and \(90.97\kmsMpc\) at \(95\) percent confidence
-\cite{level202}. Only level \(202\) lies in this band. The band is good to a factor of two, nothing continuous was fitted,
-and no later comparison adjusts the level. The
+\cite{level202}. Only level \(202\) lies in this band, so the level is fitted as one discrete choice, and nothing continuous was
+fitted. The
 tests are the sharper intervals in Figure~\ref{fig:ladder}, which were not used for it. The last of them is not independent:
 it contains the same galaxy distances, together with the microwave sky.
 
@@ -748,9 +749,9 @@ stored on its boundary \cite{thooft1993,susskind1995}, Bousso gave the covariant
 Susskind carried the idea to cosmology \cite{fischlerSusskind1998}. Banks argued that the entropy of de Sitter space is the
 logarithm of the total number of states of such a universe, so that \(\Lambda\) is an input of the theory \cite{banks2001}, and
 Bousso proved that an observer can see at most the entropy \(3\pi/(\Lambda\ell_P^2)\) \cite{bousso2000}.
-Theorem~\ref{thm:count} is Banks's relation with the number of states given. In OPH that number is not chosen freely: it is
+Theorem~\ref{thm:count} is Banks's relation with the number of states given. In OPH that number is restricted: it is
 \(20\cdot4^{L}\) cells of an area fixed by a chain for the electromagnetic coupling, the level is a whole number that one
-coarse comparison located, and neighbouring levels lie a factor of four apart, so nothing can be adjusted.
+coarse comparison chose, and neighbouring levels lie a factor of four apart, so the fit is one discrete choice.
 
 \paragraph{Holographic dark energy.} Cohen, Kaplan and Nelson required that the energy of an effective field theory in a box of
 size \(L\) not form a black hole, which gives a vacuum density of order \(1/(GL^2)\) \cite{cohenKaplanNelson1999}. Li took \(L\)
@@ -789,10 +790,10 @@ the local distances, place it three and nine percent higher, outside their error
 \emph{Recorded.} In the sketch of the repair law a record reaches a home as many services after it was written as the two
 homes are contacts apart, on the complete spheres of size \(4\) to \(8\) \tagRecorded[R9]. Observers who compare books
 agree on one order, and several geometries fit the tested books (Section~\ref{sec:records}).
-\emph{What goes in by hand.} The level \(202\) and the cell area are fixed inputs that no comparison adjusts. The horizon
+\emph{What goes in by hand.} The cell area is a fixed input, and the level \(202\) is fitted to the sky as one discrete choice. The horizon
 identification is a premise, which one shell or two diamonds read on one clock would replace. The sketch's growth history
-and light fix its distances and redshifts, its hot sky the sky pattern and its matter meters the density readback, so these
-readings agree with ours by construction; paid echoes that change with no entered curve, a sky pattern from the repairs of
+and light fix its distances and redshifts, its hot sky the sky pattern and its density meters the density readings, so these
+readings agree with ours by construction; echoes carried by payments that change with no supplied curve, a sky pattern from the repairs of
 a whole screen and the timed drift of two free probes would replace them \cite{ophExecutable}. \tagSupplied\
 \emph{Open.} An independently calibrated unit for the observers' clocks, the proof that ruler and clock are the
 instruments' own, and the measurement of the horizon area with them. Holographic decoding into three dimensions is open.
