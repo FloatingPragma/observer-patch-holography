@@ -1,0 +1,9 @@
+# Which clock calibrations survive the complete books?
+
+Use the [five first deliveries and the 16 marked guides](../README.md). Let one F period be the time unit and r be one 1950 period in these units. The published four-wait example tests aggregate lengths and counts at r = 1. Check which of the five specific omissions permits a strictly ordered date for every issue and receipt. Restore all five and test r = 1/2 and 3/4 with one work conversion g = 1/200 and candidate common mean waits of 1/4 and 3/8 respectively. Keep each mismatch and identify which receiver can distinguish the assignments.
+
+For 1950, fit only a starting phase of the science issue within its local tick. Give each intermediate guide observer the same wait after its first reception. Price its subsequent transfer by g times the independently measured work distance. First require the pilot at 1950 to tick uniformly. Next require each pilot receiver to admit that period on all its own receipts as well. Check all matched issues and receipts and show whether the phases needed to do this are independently measured. An observable that differs between two assignments is needed to select one physically.
+
+On the train test all five first-receipt-to-first-issue intervals. Keep the exact F marks around them. Try the clock dates against the available wider observer books and retain a failure on either window. Compare the original four-wait aggregate example with the actual ordered transfers.
+
+The R/B comparison, the eight alternate-payer panels and the next-request bound were checked retrospectively after the wider books became available. F's original dates and the R/B timing convention are separate tests. The rate r is in units of the clock selected for its particular test. For the guide phase comparison keep the identity of the payer with each receiver and allow a separate launch date in each preparation.
