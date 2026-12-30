@@ -1,5 +1,10 @@
 # A single-release clock bound that applies to the complete Level 202 sphere
 
+For many units together, the [opening-to-settlement bounds](CAPACITY.md)
+give **3,205 to 3,456 receipts at observer 0** on the full
+Level 202 opening with stock four and placement one. The
+ordinary bounded simulation gives a disjoint interval.
+
 On the complete sphere, **one released surplus can advance any one resident's receipt clock at most 282 times** on the preparation below. The same conservative bound holds at every full level from six upwards. This is a finite implication for every site and every initial choice of paying doors. Testing a particular particle resonance still requires identifying the observable that oscillates.
 
 **Preparation.** Each working register holds one parked unit. Admit one additional unit somewhere and give no further funding. Use the whole-sphere convention in the [repair rule](../../../RULE.md#1--substrate-and-local-transition): both lanes collect at every unprotected physical home numbered 139 modulo 257. At most seven homes are protected by two readers and five sources. Door service visits all three contacts in cyclic order. A receipt exclusively attributable to this isolated release advances the receiving station's clock by one.
