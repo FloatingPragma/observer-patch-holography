@@ -18,3 +18,7 @@ The exact source-ordinal windows from [the independent work calculation](forecas
 | Bounded Level 202, +6 | 30,142 | 1,000,628 |
 
 The receiver is prepared vacant so its first receipt stops the shot and can later be redeemed. It occupies the attachment of the independently surveyed intact guide. To check that this substitution preserves the approach, compare the original point-release books until that receiver is first reached.
+
+### A withheld one-grant phase slip
+
+The first twelve receipts on each panel were exactly 88,226 launches apart. Extending that cadence would place the 2,256th receipt exactly 2255 × 88,226 launches after the first. The work ratio instead has an exact inverse of **88,226 + 1/2255**. Increasing the source dose by 198,949,631 therefore shifts the entire predicted count interval by exactly 2,255. On Level 3 from −6 and on Level 202 from +6, both first-arrival windows are singletons. Those receivers must first see arrival 2,256 on source grants **198,971,824** and **198,979,773**, respectively, exactly one later than the repeated cadence predicts. These two late forecasts precede acquisition. Use the commuting full-turn count to settle the prefix just before the distinguishing pair of grants, then resolve both grants separately with the native signed-payment engine. Stop on any mismatch. The comparison concerns an observer counting launches of a supplied source.
