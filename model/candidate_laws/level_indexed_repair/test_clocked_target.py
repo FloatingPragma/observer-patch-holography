@@ -100,6 +100,33 @@ def test_optical_originals_and_hidden_setting():
     assert blind["identify"](13, ac, False) == 4
 
 
+def test_two_masked_paths_and_local_dates():
+    root = HERE.parents[2] / "rest_pair/optical_x/two_analysers/fork"
+    for filename, digest in {
+        "books": "f6ca32375a16843a00bcabf2bf05bfc8ca7cdb9c8b9bd3d68b1cfa96a63922cf",
+        "clock": "7b66e2aa6437e0728f2bef96432d99672825856c84cf09f91d6879826152a65d",
+    }.items():
+        assert sha256(gzip.decompress((root / f"{filename}.json.gz").read_bytes())).hexdigest() == digest
+    replay = run_path(str(root / "read.py"))
+    assert replay["check"]() == {
+        "common": 576, "complementary": 96, "dark": 96,
+        "separate": 12, "distinct origins": 2, "unique words": 240,
+        "unique pages": 424, ("errors", 0): 0, ("errors", 1): 192, ("errors", 2): 72,
+    }
+    assert replay["clock_check"]() == {(6, 7): 18, (6, 8): 2}
+    assert replay["matched_levels"]() == 202
+    assert replay["candidates"](3, 13) == {1}
+    assert replay["candidates"](3, 3) == {1, 2}
+    # A missing clock word changes the date even if the recovered marks agree.
+    raw = "0303030303031d036c78037b79"
+    assert replay["date"](raw) == [(6, 3), (7, 13)]
+    with pytest.raises(AssertionError):
+        replay["date"](raw[2:])
+    # A coincident slot in a forged receipt cannot replace the signed inlet.
+    with pytest.raises(AssertionError):
+        replay["incoming"]("1d6d787b79")
+
+
 def test_six_parallel_weak_inputs():
     """Construct the input in 64 dimensions and apply the paper's matrices directly."""
     import numpy as np

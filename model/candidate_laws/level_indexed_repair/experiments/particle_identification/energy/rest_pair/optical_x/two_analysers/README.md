@@ -30,6 +30,8 @@ There is a direct account in the repair law. The pulse carries the union of the 
 
 [Recovering the source](PAGES.md) uses the paid originals on both routes. The first plate's one-bit answer together with X's own blank downstream record identifies all eight sources even with the first setting withheld. The terminal table with pages included takes 24 states, or 32 with reversible retention.
 
+[Two paths into X](fork/README.md) let X identify all eight preparations using two complementary receipts. A separate donor reproduces the same local dates, pages and work on one setting. A signed return at 32673420 distinguishes those origins.
+
 ### The same deposit under two independent standards
 
 On matched copies of the arrivals, W (32674310) and its payee certify the original restored job. Parking the captured unit at X raises the successful bid there from one grant to two, with the other funding held fixed. Separate underbids fail; the qualifying purchases reproduce the original paid doors and restoration. A second comparison starts from the measured holdings and ready doors at the eight workers of the signed meter. Four standard columns calibrate its gains independently of X. For 822 admissions at X the four outlet totals are 3, 21, 6 and 630, giving −2,466 signed units and hence −3 per admission. A native colored cut also matches the recorded payment channels during warm-up and all six reference and held batches. The assigned 511 keV work unit and the signed outlet scale still need independent conversion to inertial mass and electric charge. [Work standard](../README.md) · [Signed standard and native check](charge.py)

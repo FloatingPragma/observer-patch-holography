@@ -29,7 +29,7 @@ def trace(u, doors):
 
 POWER = trace(FUEL, "222122112")
 ARM = trace(FORK, "00112211001021200010001021000011011000102100001101100010210000122112")
-DECOY = 32673460
+DECOY, DELAY = 32673460, 32673470
 PLATES = (32677844, 32677036)
 
 
@@ -52,6 +52,7 @@ def layout(width, sense, separate):
         hand[index] = BOARD["peers"](u).index(v)
 
     aim(DECOY, 32673467)
+    aim(DELAY, 32673467)
     aim(32673467, FUEL)
     mask[ids[DECOY]] = 1
     for u, v in zip(POWER, POWER[1:]):
@@ -86,21 +87,21 @@ def prepare(width, sense, source, separate=False):
     return parent, ids, names, gates, controls, DECOY if separate else FUEL
 
 
-def shot(opening, p, q, power=True):
+def shot(opening, p, q, power=True, launch=LAB["service"]):
     parent, ids, names, gates, controls, donor = opening
     bank = LAB["NATIVE"]["fork"](parent)
     stages = []
 
-    def pay(grants):
+    def pay(grants, drive=LAB["service"]):
         before = bank.credit + bank.debit
-        LAB["service"](bank, ids, grants)
+        drive(bank, ids, grants)
         assert not bank.stock[bank.a.sink]
         stages.append(LAB["delta"](bank, before, names))
 
     grants = LAB["select"](gates, p, 0)
     for tree, palette, mark in zip(controls, BOARD["PALETTES"], LAB["colours"](q), strict=True):
         grants.append(tree[palette.index(mark)][0])
-    pay(grants + ([donor] if power else []))
+    pay(grants + ([donor] if power else []), launch)
     if power:
         for funds in ([R["A"]], [R["PILOT"]], [R["M"]], [R["K"]], [R["B"], R["M"]]):
             pay(funds)
@@ -110,7 +111,7 @@ def shot(opening, p, q, power=True):
 
 def campaign(width, sense, source):
     opening = prepare(width, sense, source)
-    parent, ids, names, gates, trees, _ = opening
+    parent, ids, names, _, trees, _ = opening
     archived = LAB["BOARD"]["LEVELS"]["load"](HERE.parent / "pages.json.gz")[f"{sense}/{source}"]
     assert LAB["delta"](parent, np.zeros_like(parent.credit), names) == archived["head"]
     marks = {str(names[i]): int(parent.a.mask[i]) for i in np.flatnonzero(parent.a.mask)}
