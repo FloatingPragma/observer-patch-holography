@@ -38,4 +38,6 @@ For the first window, call A₁ the sum of the two forward thresholds from 16 to
 
 There are four direction-matched leg differences in this sum. At least one effective threshold must change by more than **τ/4** between the indicated comparisons. Equivalently, an approximation by four fixed leg values must incur an error greater than **τ/8** somewhere. These are bounds on the thresholds required to represent the recorded order and its incomparable pairs. No clock-to-seconds conversion or physical optical speed is used.
 
+The [direct relay comparison](RELAY.md) dates the reversal on 5’s own receipt clock, independently of the cone interpretation. The [joint spatial and optical construction](LAPSE.md) realizes the positive symmetric fits with the separately priced spatial lengths.
+
 Run `python3 -IBS optical.py` to verify all three rational witnesses, their work-price distortions, the eleven signed comparisons and the nine receipt-only comparisons with their native page numbers. [Independent integer checks](optical.py)

@@ -27,3 +27,5 @@ One extra remote observer resolves both groups. At 42, assign the same reply to 
 Searching all 172 nonpayer homes with a source-window record gives two smaller choices of instrument. The complete ordered journals at **14 and 27** distinguish all 58 cases; every single nonpayer journal has a collision. For a detector recording only the three incoming counts per home, **3, 14, 27 and 42** suffice. Every set of at most three leaves a collision. Homes silent throughout add no distinctions. These are exact minimum panel sizes on this archive. Transfer to a different opening or budget range requires a separate test. [Retrospective verifier](extended.py)
 
 Run `python3 -IBS forecast.py`, `python3 -IBS read.py` and `python3 -IBS extended.py` to reproduce the forecast and both readings. The native Python environment can reacquire the books with `python -IB acquire.py`.
+
+The four-home numbered-receipt comparison was subsequently registered on higher amounts. [All eighteen new purchases and later flights](transfer/README.md)

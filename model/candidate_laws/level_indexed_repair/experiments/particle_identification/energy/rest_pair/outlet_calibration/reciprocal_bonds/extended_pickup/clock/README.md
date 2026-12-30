@@ -26,3 +26,5 @@ This is a relative, work-funded clock on a specified adjacent exchange. The entr
 Run `python3 -IBS read.py` here to recover each mark from receiver records, pair the signed operations, and check the withholding controls. Run `python3 -IB acquire.py` to regenerate the sources and all 112 native timing trials at both widths, priorities and service orders. The [clock archive](books.json.gz) has SHA-256 `ad943a908b93b08ba91cb5799d9ff250b131b145496170a8a49e81fad29f5001`.
 
 [Replay the three controls in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=earned-work-return-clocks).
+
+When [every home resumed ordinary repair](free_return/README.md), the aligned single still powered the first return. Seven free transfers brought the patch to rest. The matched blank and a withheld single produced no transfers.
