@@ -42,3 +42,5 @@ At radius three each of the 42 destinations fixes a single donor among qualifyin
 This establishes finite localization of one measured change alongside moving work. The [single-station obstruction](../MEETING.md) still applies. The price control leaves a guide record explanation intact. Electric coupling, free coasting, particle identity and any conversion to physical length or time remain open.
 
 Run `python3 -IBS read.py` and `python3 -IBS bounds.py` here. With the native dependencies, `python3 -IB acquire.py` checks all 24 exposures against the archive.
+
+[Y's own paid test](purchase/README.md) separates the three catches at entries 8 and 36. An equally funded replacement preserves every subsequent ticket. Emptying a neutral station five contacts away makes a negative and a zero record coincide.
