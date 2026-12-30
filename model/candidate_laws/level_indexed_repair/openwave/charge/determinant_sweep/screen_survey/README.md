@@ -45,3 +45,5 @@ A [two-lane determinant test](phase_scan/DETERMINANT.md) also admits unequal pha
 **OW-01 remains Conditional.** The survey establishes the paid routes, their shared transfer records and the native lane response across a whole screen. The global gauge theorem also needs an independently closed *physical gauge operation*, a qualified electric command in a primitive electron unit, and its action on the isolatable product domain. A closed prepared route supplies a place to test these premises. [Half-turn control](../adjoint/README.md) · [Scorecard](../../../../SCORECARD.md#which-microscopic-rows-are-closest)
 
 Run `python3 -IBS cards.py` for the receipt and replay checks and `python3 -IBS pair_phase.py` for the six-pair bounds. With the candidate’s NumPy environment, `python -IB acquire.py` and `python -IB based.py` reproduce the four archived surveys.
+
+[Which paths could determine every reciprocal phase?](loop_coverage/README.md) uses the same final payer and buys a common job on two complete spheres.

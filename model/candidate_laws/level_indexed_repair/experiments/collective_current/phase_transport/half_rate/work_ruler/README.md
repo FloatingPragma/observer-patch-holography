@@ -36,3 +36,5 @@ For equal sides that direction is the outer chord, giving $d^2=c/4$. On the larg
 Run `python3 -IBS read.py` to audit all charts and projections. With the reference Python environment, `python3 -IB acquire.py` and `python3 -IB acquire.py --complement` reproduce the original and complementary purchases. [Native acquisition](acquire.py)
 
 [Widening the same preparation](collars/README.md) gives enough room for the full 96- and 192-grant surveys to clear without a payment reaching an artificial edge.
+
+[A finite full-screen forecast](full_screen/README.md) puts the two sides in disjoint limiting intervals and predicts a reversal at high budget.

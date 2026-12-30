@@ -1,0 +1,70 @@
+{
+  "id": "retained-loop-phase-coverage",
+  "rows": [
+    "OW-01",
+    "OW-12"
+  ],
+  "title": "Can two routes leave the same priced catch?",
+  "preparation": "One marked grant travels on a prepared odd circuit from register 0 to a vacant register 1. After clearance the catcher buys its next job.",
+  "scope": "Native paid routes and matching endpoint records. Complete phase coverage and the bright/dark forecast assume a common, coherent, reciprocal product phase.",
+  "frames": [
+    {
+      "label": "Pay for the same job after two different flights",
+      "substrate": "Reverse the odd circuits; give the vacant catcher the same ready door on every opening. A vacant first relay stops the matching control.",
+      "observer": "Register 1 receives from the same neighbour at its first credit and later pays that neighbour back. It needs an extra grant when the flight was stopped.",
+      "clock": "The first incoming receipt and the next issue are both recorded at credit 1. In the blocked control the issue is at credit 0.",
+      "reading": "Every caught grant saved one actual grant on the same paid job.",
+      "values": [
+        {
+          "label": "Caught circuits at Levels 1 / 2",
+          "value": "12 / 50"
+        },
+        {
+          "label": "Price after arrival / blocked",
+          "value": "1 / 2"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Ask the relay to distinguish the flights",
+      "substrate": "Compare the nine- and thirteen-contact guides on the complete Level 2 sphere. Register 0 launches once on each.",
+      "observer": "The launcher and catcher record identical complete notebooks through the paid job. Register 4 names the recipients of its first issue.",
+      "clock": "The relay’s own first outgoing payment identifies the branch. The catcher’s clock records one receipt in both cases.",
+      "reading": "A coherent phase comparison must account for this accessible record of the path.",
+      "values": [
+        {
+          "label": "Contacts on the two flights",
+          "value": "9 / 13"
+        },
+        {
+          "label": "Register 4 paid",
+          "value": "67 / 29"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Predict a held phase comparison",
+      "substrate": "Allow a reciprocal scalar phase on each physical two-lane link. Compare every closed individual return with the additional paths ending at the same catcher.",
+      "observer": "If observers qualify a common phase channel, 49 additional relative phases on Level 2 determine all remaining loop phases. One proposed link assignment reverses just the nine-versus-thirteen comparison in this basis.",
+      "clock": "Each phase comparison uses two separately mounted paths between the same endpoint registers.",
+      "reading": "A calibrated coherent comparison of the selected pair would distinguish relative phases +1 and −1. The present native price is identical.",
+      "values": [
+        {
+          "label": "Independent closed returns",
+          "value": "268"
+        },
+        {
+          "label": "Additional comparisons",
+          "value": "49"
+        },
+        {
+          "label": "Total independent phases",
+          "value": "317"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}
