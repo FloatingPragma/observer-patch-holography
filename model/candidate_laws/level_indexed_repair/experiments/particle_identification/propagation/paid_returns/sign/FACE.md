@@ -186,7 +186,124 @@ Thus the second row has exact entries
 [The check](face.py) also constructs all 32 exterior basis
 patterns by minors and diagonalizes the sum of failures directly.
 
-### What the law still owes
+## 2a · What if the excitation is a composite?
+
+**The exact test also has a meaning beyond one cell.** Assume
+the same three calibrated operations act together on all parts
+through one continuous finite-dimensional unitary representation
+of \(G=S(U(3)\times U(2))\). This includes tensor products of
+the paper's codes, with no bound here on their finite number.
+Require the same preparation for all comparisons. Then
+
+\[
+ p_0=p_1=p_2=1
+ \quad\Longleftrightarrow\quad
+ \text{support on colour and weak singlets with }q\equiv-1\pmod3.
+\]
+
+Here \(p_i\) is the spectral weight at \(\omega^{-1}\) and
+\(q\) is the electric charge in the paper's units. For this
+statement take the actual pulses above **before** the exterior
+lift and apply the chosen representation instead. No claim
+of a uniform error bound over all representations is made.
+
+This catches a real ambiguity. Two copies of the fully occupied
+colour triple together have \(q=+2\). They pass all three tests.
+On the admitted singlets a single extra port click of \(\pi/6\)
+gives \(e^{i\pi/3}\) for that preparation and \(e^{-i\pi/6}\)
+for D. Agreement with D at that click fixes \(q=-1\) modulo
+12. Adding \(2\pi/5\) fixes it modulo 60. Any finite such
+grid needs a charge range to pick a unique integer. Even the
+exact character on all of G would still allow distinct copies
+of the same representation.
+
+### Proof using just this face
+
+Write \(g_i=B_i^\dagger U_i(2\pi/3)B_i\).
+We adapt the [finite pulse argument](../../../../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L840)
+to these three specific words. Their closed group is
+
+\[
+ K=\{A\oplus B\in G:(\det A)^3=1\}.
+\]
+
+**The two blocks.** The rays after the two half turns span
+each block by the positive eigenvalues above. Within each
+block their pairwise squared overlaps are constant by cyclic
+symmetry. In the colour and weak blocks respectively they are
+
+\[
+ h_C=(2183-507\sqrt5)/6250,\qquad
+ h_W=(21+19/\sqrt5)/50.
+\]
+
+Here is one arithmetic check. Before the half turns let
+\(c=|x|^2\) and \(s=x^3+\bar x^3\). The three-ray Gram
+determinant is \(1-3c+s\). For colour take \(c=(1+d)^2/4\)
+and determinant \((1-d)^3/4\), and for weak take \(c=(1-d)/2\)
+and determinant zero. From the reflected ray above and its
+cyclic shift, the new overlap is \(a x+b\bar x^2\) where
+\(a=-3+8c+16c^2-8s,\ b=4-8c\). Thus
+\(h=a^2c+b^2c^2+a b s\), with the last term the product
+of \(a,b,s\). Both overlaps lie strictly between zero and one.
+
+The imaginary multiples of the three reflected ray projectors
+generate the full unitary algebra in each block separately.
+For two independent nonorthogonal rays, choose the first as
+a basis axis. Commuting its projector once and twice with
+the second gives both off-diagonal directions on their plane.
+Their bracket gives the traceless diagonal, and the first
+projector supplies the trace. In three dimensions split the
+third ray into its nonzero projection on this plane and its
+nonzero perpendicular part. The same argument couples this
+projection to the third axis. Bracketing with the plane
+rotations supplies the remaining entries.
+
+**From words to continuous turns.** The determinant condition
+holds on the generated group. Its Lie algebra is therefore
+contained in \(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\).
+On block-diagonal matrices the two eigenvalues within each
+pulse generator differ by one. Consequently
+\((\operatorname{Ad}g_i-\operatorname{Ad}g_i^{-1})/
+(2\sin(2\pi/3))\) is the bracket with the corresponding
+skew generator, including the minus sign on W. The Lie
+algebra of the closed group is stable under all these
+brackets.
+
+Both block projections are infinite. For \(i\ne j\) the
+trace of \(g_i g_j^{-1}\) on a block of size \(n\) is
+\(n-3+3h\), by multiplying the two rank-one pulses.
+The sums with their \(\sqrt5\)-conjugates are \(6549/3125\)
+and \(13/25\). Neither is integral, so neither block trace
+is an algebraic integer. A finite-order unitary would have
+a sum of roots of unity for its trace.
+
+A compact Lie group has finitely many components. Its Lie
+algebra thus projects nontrivially to each block here.
+By bracket stability and the preceding plane argument,
+each projection is an ideal of the corresponding simple
+traceless algebra, hence the whole algebra. The two
+projections cannot be locked together. The kernel of
+projection onto the smaller algebra has dimension at least
+five and projects to a nonzero ideal in the larger one.
+This gives the entire larger factor on its own, then the
+smaller one by subtraction. The group contains both special
+unitary factors and each generator supplies colour
+determinant \(\omega\). This proves the claimed closure.
+
+**What a common eigenvalue fixes.** Unit success puts the
+support in the \(\omega^{-1}\) eigenspace of each word.
+On that support all products and inverses act by the inverse
+colour determinant. Continuity extends this to K. In
+particular both special unitary factors act trivially.
+On this invariant subspace the remaining action of G
+factors through \(\det A\), a circle. Its integer powers
+are the electric charges because the colour determinant
+of the paper's electric turn through \(t\) is \(e^{it}\).
+At \(\omega\) exactly the powers \(q=-1\bmod 3\) agree.
+This also proves the converse.
+
+## What the law still owes
 
 The [ordinary service](../../../../../SPEC.md) pays through a
 cyclic door. Its books supply the orders and omissions. The

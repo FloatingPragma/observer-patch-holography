@@ -70,7 +70,62 @@ def spectrum(values):
                   for j, v in enumerate(values))
 
 
+def composite():
+    """Check all three relative words, their traces and a two-copy false positive."""
+    d = D
+    for sign in (+1, -1):
+        ps = list(map(colour, axes(sign*d)))
+        qs = list(map(weak, axes(-sign*d)))
+        controls = [pulse(p, q, -1) for p, q in zip(ps, qs, strict=True)]
+        words = []
+        for i in range(3):
+            prefix = controls[(i-1) % 3] @ controls[(i+1) % 3]
+            g = prefix.conj().T @ pulse(ps[i], qs[i], Z) @ prefix
+            assert abs(np.linalg.det(g[:3, :3])**2 - Z.conjugate()) < 1e-12
+            assert abs(np.linalg.det(g[3:, 3:]) - Z.conjugate()) < 1e-12
+            words.append(g)
+        for u, v in combinations(words, 2):
+            product = u @ v.conj().T
+            hc = (2183 - sign*507*sqrt(5))/6250
+            hw = (21 + sign*19*d)/50
+            assert abs(np.trace(product[:3, :3]) - 3*hc) < 1e-12
+            assert abs(np.trace(product[3:, 3:]) - (3*hw - 1)) < 1e-12
+        z = np.exp(1j*pi/6)
+        g = pulse(ps[0], qs[0], z)
+        assert abs(np.linalg.det(g[:3, :3])**2 - z**2) < 1e-12
+        assert abs(np.linalg.det(g[3:, 3:]) - z.conjugate()) < 1e-12
+        assert abs(z**2 - z.conjugate()) > 1
+
+
+def trace_sums():
+    """Exact arithmetic in Q[d] with d squared equal to 1/5."""
+    from fractions import Fraction as F
+
+    def times(*args):
+        a, b = 1, 0
+        for c, e in args:
+            a, b = a*c + b*e*F(1, 5), a*e + b*c
+        return a, b
+
+    def add(*args):
+        return tuple(map(sum, zip(*args, strict=True)))
+
+    def overlap(c, det):
+        s = add(det, (-1, 0), times((3, 0), c))
+        a = add((-3, 0), times((8, 0), c), times((16, 0), c, c), times((-8, 0), s))
+        b = add((4, 0), times((-8, 0), c))
+        return add(times(a, a, c), times(b, b, c, c), times(a, b, s))
+
+    hc = overlap((F(3, 10), F(1, 2)), times((F(1, 4), 0), *[(1, -1)]*3))
+    hw = overlap((F(1, 2), F(-1, 2)), (0, 0))
+    assert hc == (F(2183, 6250), F(-507, 1250))
+    assert hw == (F(21, 50), F(19, 50))
+    return 6*hc[0], 6*hw[0] - 2
+
+
 def check():
+    composite()
+    assert all(v.denominator != 1 for v in trace_sums())
     assert GATE == (0, 1, 7)
     assert all(GATE[(i+1) % 3] in PORTS["RINGS"][u] for i, u in enumerate(GATE))
     turns = [np.eye(2) - 2*weak(v) for v in axes(-D)]
