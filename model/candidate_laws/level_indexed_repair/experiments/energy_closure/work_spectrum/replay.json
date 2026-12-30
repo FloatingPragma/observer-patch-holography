@@ -57,6 +57,27 @@
           "value": "0.45508 / 0.62891"
         }
       ]
+    },
+    {
+      "label": "Keep the four peaks in order",
+      "substrate": "Use the original and raised-source optical scans at the same frequency resolution.",
+      "observer": "Ada and Bea independently find the first four consecutive maxima.",
+      "clock": "Frequencies are in steps of the mounted scan. One step is 1/1024 of its frequency unit.",
+      "reading": "Hydrogenic spacing fits the original four within half a step. On the changed source, the peak nearest the predicted third line is the seventh maximum.",
+      "values": [
+        {
+          "label": "Original maxima",
+          "value": "383, 455, 479, 491"
+        },
+        {
+          "label": "Changed-source maxima",
+          "value": "466, 644, 677, 691"
+        },
+        {
+          "label": "Smallest worst-case discrepancies",
+          "value": "4/9 and 613/42 steps"
+        }
+      ]
     }
   ]
 }
