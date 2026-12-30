@@ -1,0 +1,7 @@
+# Reflect the single shared arrival
+
+Questions 1, 2a and 2b. Use the single early launch and every late launch from station 0 in the earlier 320-opening survey that gave the same receipt on all six exterior clocks. Keep the 28-tick prefix and its motor funding. Test all three published mountings. The output is a sequence of local receiver tickets, with no conversion to elapsed time.
+
+Recover the one arriving science surplus without numerically removing the clock deposits. Permit every ring worker and catcher to issue 42 times. Fourteen full turns take 28 motor grants per rim worker out of the active region while restoring all ready doors. Verify every paid contact and the absence of residual science work on an empty launch.
+
+Point every catcher's ready door into the ring. After cleanup, allow the caught surplus to reflect from each subsequent rim station for up to five returns, with no new grants. The early preparation should give rims 5, 4, 3, 2, 1. Of the late preparations, 33, 12, 4, 1 and then zero should have the same respective prefixes. The classifier uses outlet identities only. For an independent setting, start the first catcher one ready door earlier. Its first payment after cleanup should take the original to a receiving station outside the ring. Try the same invitation without a replacement and then with one newly purchased grant at the catcher. The latter should recover the entire return word. This control distinguishes a loaded guide from a distinction that has to travel with the original payment.

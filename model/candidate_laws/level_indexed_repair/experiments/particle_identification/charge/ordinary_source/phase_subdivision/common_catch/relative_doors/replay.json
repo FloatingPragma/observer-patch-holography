@@ -1,0 +1,36 @@
+{
+  "id": "caught-relative-doors",
+  "rows": ["OW-01", "OW-12"],
+  "title": "Can one caught unit turn a relative reading?",
+  "preparation": "On the complete Level 5 sphere, 1571 pays 1574 on issue 2322. At its receipt 2320 the capture is kept, parked or locally replaced. Two neighbouring registers receive independent calibration purchases.",
+  "scope": "The captured work controls an actual cyclic reading. The full three-setting records exceed what a bare weak doublet can carry, and the electric identity of the response remains open.",
+  "frames": [
+    {
+      "label": "Listen to two positive inquiries",
+      "substrate": "Keep the deposit. Its next paid issue at 1574 sends one unit to 1573. Buy an independent issue at reference 1569. Register each door with one, two or three prior paid jobs.",
+      "observer": "After the exposure, both observers purchase a final inquiry. They compare their final directions with the two directions measured in calibration.",
+      "clock": "On donor 1838 and the first pair of settings, 1573 pays 834 on issue 2293 and 1596 on issue 2295. The held reference pays 832 on issue 2346 and 1574 on issue 2348.",
+      "reading": "Every starting relative direction returns to itself, including when the two inquiries are reversed.",
+      "values": [{"label":"Initial relative direction","value":"0, 1, 2"},{"label":"Final direction","value":"0, 1, 2"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Park only the captured unit",
+      "substrate": "Keep the same contact appointment, paid preparations and final inquiries. The independent reference can still buy its turn. Restore the parked unit with a fresh local grant on a separate control.",
+      "observer": "On the first setting 1573 now pays 1574 on issue 2294. The reference makes exactly the same two measured payments.",
+      "clock": "Each final setting has a positive bilateral issue and receipt. The direction comparison needs no duration between the stations.",
+      "reading": "Parking the incoming unit advances only the reference and gives minus a third of a turn. Locally refilling restores every fresh ticket.",
+      "values": [{"label":"Parked, final directions","value":"2, 0, 1"},{"label":"Locally refilled","value":"0, 1, 2"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Try every calibrated source phase",
+      "substrate": "Repeat the source controls with nine distant donors spanning every ninth-turn residue. For each donor independently vary both register settings, the service order and retention.",
+      "observer": "At fixed mode and reference the final receiver directions identify all three earlier settings. The cyclic change still carries no donor-phase contrast.",
+      "clock": "All 18 donors reach the same 1574 receipt. The paid preparation and readout are repeated only after that local event.",
+      "reading": "A three-state cycle can imitate a 120° rotation. Three equally enrolled inputs perfectly distinguishable in one read exclude a bare weak doublet as their only information channel.",
+      "values": [{"label":"Full native trials","value":"972"},{"label":"Direction identification","value":"1"},{"label":"Bare-doublet upper bound","value":"⅔"}],
+      "evidence": "README.md"
+    }
+  ]
+}

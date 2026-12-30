@@ -29,3 +29,5 @@ python3 -IB acquire.py
 ```
 
 The [exact phase classification](PHASE.md) tests every conserved additive stock-and-door phase with a common grounded collector against these two indistinguishable pairs.
+
+A caught unit can advance the phase of an emitter relative to an independent reference. A two-rate measurement removes a delivery delay and predicts a third rate. [Measurement and controls](two_rates/README.md)

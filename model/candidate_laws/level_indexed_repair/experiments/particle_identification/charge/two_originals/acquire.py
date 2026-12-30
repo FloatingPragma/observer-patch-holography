@@ -10,9 +10,6 @@ import sys
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-cli = argparse.ArgumentParser(description=__doc__)
-cli.add_argument("--record", action="store_true")
-args = cli.parse_args()
 sys.path.insert(0, str(HERE.parents[3]))
 from continuation import advance_reserved, reserve  # noqa: E402
 from engine import Settlement  # noqa: E402
@@ -173,6 +170,9 @@ def collect():
 
 
 if __name__ == "__main__":
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--record", action="store_true")
+    args = cli.parse_args()
     assert __debug__
     data = collect()
     raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()

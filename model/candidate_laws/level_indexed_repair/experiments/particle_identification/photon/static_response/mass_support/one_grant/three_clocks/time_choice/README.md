@@ -31,3 +31,5 @@ At full efficiency the two vectors in the shared cell must themselves be orthogo
 Let $K_t$ be the six-by-six arrival count matrix at delay $t$ after admission, divided by 320. A further hypothesis is one time-independent recurrence $K_t=CA^{t-1}B$ for all six inputs. The early records give $K_{13}=I/320$ and zero matrices from 14 through 25. Thus the block matrix $(K_{i+j+1})_{0\le i,j<13}$ has rank 78 by reversing the block columns. Its factorization through the stacked $CA^i$ and concatenated $A^jB$ requires at least 78 state coordinates. A shift register holding 13 consecutive six-component outputs realizes the count kernel with exactly 78. This measures the memory cost of this linear description including its delays. Neither 78 particle states nor an invariant speed follows.
 
 Run `python3 -IBS read.py` for the archive-only checks. Run `python3 -IB acquire.py` with the native dependencies for all three mountings.
+
+Five further reflections distinguish all enrolled early and late common arrivals. Exporting the traveller and restoring one unit reproduces the comparison. [Measurement and controls](returned_arrival/README.md)

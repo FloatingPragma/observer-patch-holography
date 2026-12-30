@@ -1,0 +1,36 @@
+{
+  "id": "two-rate-phase-comparison",
+  "rows": ["OW-01", "OW-03", "OW-12"],
+  "title": "Can Bea distinguish a third turn from an earlier payment?",
+  "preparation": "On complete Level 0, four individually funded flights enter the same guide. Deliver the surplus to Ada, hold it one contact earlier, or supply Ada locally. Motor 18 and a separate three-door beacon at 14 send actual payments to Bea at 11.",
+  "scope": "The capture can turn an emitter and change its measured phase at fixed periodic funding. The same response on positive, negative, zero and refill preparations leaves the electric identification open.",
+  "frames": [
+    {
+      "label": "Compare one paid pulse at two reference rates",
+      "substrate": "After capture, give Ada one grant at each of two appointments one motor mark apart. Motor and beacon operate independently of whether she can pay the first bill.",
+      "observer": "Bea checks which scan offset puts Ada’s payment and the beacon in the same local motor interval.",
+      "clock": "Each receipt from 18 gives Bea a mark. The three-door beacon reaches her every three marks, then every six in a separate exposure.",
+      "reading": "The caught unit advances one job by a single motor mark. Its phase shift scales with the reference frequency.",
+      "values": [{"label": "Three-mark phase", "value": "−⅓ turn"}, {"label": "Six-mark phase", "value": "−⅙ turn"}, {"label": "Residual after removing delay", "value": "0"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Let the capture turn Ada’s emitter",
+      "substrate": "Offer one paid job before the clock starts. With the deposit present Ada can pay it. Her emitter advances a door. Every arm now holds one unit. Fund nine subsequent jobs at the same cadence.",
+      "observer": "Bea receives three periodic payments from Ada and compares their slots with the independent beacon.",
+      "clock": "On the three-mark period her held signal arrives at motor marks 1, 4, 7. With capture it arrives at 3, 6, 9.",
+      "reading": "The periodic signal moves by one third of a cycle at each frequency. Delaying the drive by one tick cancels the shift at the fastest setting.",
+      "values": [{"label": "With delay, periods 3 / 6 / 9", "value": "0 / −⅙ / −2⁄9"}, {"label": "Two-rate residual", "value": "−⅓ turn"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Reset the emitter and change the original source",
+      "substrate": "Run paid jobs until Ada actually pays Bea again. Test the four donors through the same final intake. Repeat with a local replacement while the original remains upstream.",
+      "observer": "The refill reproduces the caught signal. The paid reset restores a common phase even with the original flight in the books.",
+      "clock": "Separate slow beacons repeat every 36, 72 and 108 of Bea’s own motor receipts.",
+      "reading": "A slower test resolves a third turn from zero even after allowing sub-tick uncertainty on a uniformly graduated pilot. The sign of the source inventory gives no contrast.",
+      "values": [{"label": "Equal-work donor signs", "value": "+, −, 0, 0"}, {"label": "Post-reset phase residual", "value": "0"}, {"label": "Slow two-rate bin bound", "value": "≤⅑ turn"}],
+      "evidence": "README.md"
+    }
+  ]
+}
