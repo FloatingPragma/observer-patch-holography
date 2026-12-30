@@ -26,6 +26,7 @@ def run():
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/extended_pickup/clock/free_return/recurrence/read.py",
         "../experiments/particle_identification/energy/rest_pair/electric_bridge/read.py",
         "../experiments/particle_identification/energy/rest_pair/electric_bridge/redeem.py",
+        "../experiments/particle_identification/energy/rest_pair/electric_bridge/secondary_meter.py",
         "../experiments/particle_identification/families/production/two_photons/common_vertex/interior_receipts/read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/extended_pickup/read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/extended_pickup/redeem.py",

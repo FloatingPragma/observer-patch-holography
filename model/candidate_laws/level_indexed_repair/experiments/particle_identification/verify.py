@@ -55,6 +55,7 @@ READERS = (
     "energy/rest_pair/outlet_calibration/reciprocal_bonds/extended_pickup/clock/free_return/recurrence/read.py",
     "energy/rest_pair/electric_bridge/read.py",
     "energy/rest_pair/electric_bridge/redeem.py",
+    "energy/rest_pair/electric_bridge/secondary_meter.py",
     "families/production/two_photons/common_vertex/interior_receipts/read.py",
     "families/production/two_photons/common_vertex/source_pages/read.py",
     "families/production/two_photons/common_vertex/source_pages/pair_current/active_probe/read.py",
