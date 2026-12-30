@@ -66,4 +66,24 @@ theorem sharp_for_nesting {K : ℝ} (hK : 2 < K) :
   repeat' apply And.intro
   all_goals linarith
 
+/-- On the reference exposure h₁ contains the g₁ gap and a certified travel
+or waiting margin T. On challenge, h₂ is the interval between receipts of
+the two matched sends, Δs is their sending interval and g₂ contains it.
+The two one-sided calibration errors permit the corresponding local gaps
+to change between exposures. All durations are in the proposed common units. -/
+theorem delay_change_bound {h₁ g₁ h₂ g₂ T Δs D₁ D₂ e_h e_g : ℝ}
+    (reference : g₁ + T ≤ h₁) (arrival : h₂ = Δs + (D₂ - D₁))
+    (sends : Δs ≤ g₂) (receiverError : h₁ - h₂ ≤ e_h)
+    (senderError : g₂ - g₁ ≤ e_g) :
+    T - e_h - e_g ≤ D₂ - D₁ := by
+  linarith
+
+/-- A positive interior wait in either containment makes the bound strict. -/
+theorem delay_change_strict {h₁ g₁ h₂ g₂ T Δs D₁ D₂ e_h e_g : ℝ}
+    (reference : g₁ + T ≤ h₁) (arrival : h₂ = Δs + (D₂ - D₁))
+    (sends : Δs ≤ g₂) (interior : g₁ + T < h₁ ∨ Δs < g₂)
+    (receiverError : h₁ - h₂ ≤ e_h) (senderError : g₂ - g₁ ≤ e_g) :
+    T - e_h - e_g < D₂ - D₁ := by
+  rcases interior with h | h <;> linarith
+
 end OPH.LevelIndexedRepair.NestedCreditPeriods
