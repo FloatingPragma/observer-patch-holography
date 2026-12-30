@@ -1,0 +1,5 @@
+# Can the two counters name a hidden emitter before either source is revealed?
+
+The uniform count bounds first give disjoint intervals for the two buyers at 6,144 grants on Level 1 and 768 on Level 2, among the budgets 384, 768, 1,536 and successive doublings. For the catcher and the least depth-two launcher, the forecasts for their receipt ratio are 0.84097–0.85558 vs 0.82676–0.83883 on Level 1 and 0.42065–0.46760 vs 0.48830–0.58431 on Level 2 (endpoints rounded outward). These intervals follow from the roster and the one admissible vacancy irrespective of opening ready doors. No long-train books have been opened.
+
+Use four source preparations at each level: the vacant catcher, the directly filled catcher, the first donor's one-unit formation, and the second donor's three-unit formation. Admit 384 per pulse from one buyer, allow each pulse to clear, then repeat without restoring any station. Use the two receipt counts alone to identify the buyer. Reveal the paying home afterward. A receipt rate that followed the persistent source alone under all pump locations would have to fit both intervals on the same preparation.

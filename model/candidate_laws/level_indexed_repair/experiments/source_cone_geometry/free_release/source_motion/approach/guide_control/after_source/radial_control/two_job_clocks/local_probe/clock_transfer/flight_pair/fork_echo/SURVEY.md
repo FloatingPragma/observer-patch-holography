@@ -1,0 +1,5 @@
+# Purchase the range at O’s actual late return
+
+At the first marked Y-to-O receipt on the K39 experiment make matched copies. Before the laboratory intervenes again, stop future clock admissions on each copy. Let the working stock clear with the standard background used by the earlier fork survey. Compare a zero column with purchases by O, Y and F. Recover the three pair distances and the angle between Y’s two responding doors. Do the comparison on the same contacts and source bids as the pilot experiment. Include every guide, source, flight schedule and both O programs. Compare 96 versus 192 grants and change collar width. Check whether the independently purchased Y–O length and the clock bound permit one common work-length-to-pilot conversion. Quote the open interval of admissible conversions and any variation of purchased length with funding or source.
+
+Follow-up after the late cuts: repeat the identical purchases at the first K1 echo. This tests whether assuming a stationary purchased range across the two epochs is warranted and allows the signed-leg bound to compare a separate measurement at each epoch.

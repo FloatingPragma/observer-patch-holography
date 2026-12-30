@@ -29,3 +29,5 @@ python3 -IBS read.py
 ```
 
 The result distinguishes a response to the source's repair history from a universal inward turn determined by its retained amount. OW-26 still needs a measured source that implies the relative free-fall readings of calibrated observers. [Independent source assay](../README.md) · [Source-memory theorem and journals](../../README.md)
+
+A [live range survey on these very flights](live_ruler/README.md) locates the retained source at launch and at the first two landings. A held sixth station tests the round three-dimensional interpretation of five stations.

@@ -30,3 +30,5 @@ On the four nominal formations, withhold *both* purchased directions at the actu
 Run `python3 -IBS read.py` and `python3 -IBS amounts.py`. The simulator commands `python3 -IB controls.py` and `python3 -IB controls.py --amounts` regenerate the two held archives. With python-flint in the RER environment, `python3 -IB calibrate.py` reproduces the rational scores from the door roster. From the RER Lean project run `lake env lean /path/to/Moment.lean`.
 
 The [held free-probe experiment](held_motion/README.md) uses these same source specimens. Each of the six launchers records its own first return when the flight comes back. Signed reports distinguish travel toward the retained unit from travel away from it.
+
+One [local receipt count and two direction surveys](clock_response/README.md) also recover the payer and the size of eight single-payer purchases with the totals withheld. The [maintained capture](clock_response/retained/README.md) uses the same clock calibration to predict the response at distant homes.
