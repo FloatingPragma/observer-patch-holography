@@ -1,0 +1,9 @@
+# Clock across the late missed shot
+
+On bounded Level 202, resume the source-1091 hand immediately before launches 198,979,772 and 198,979,773 from the signed late archive. The original first shot stops elsewhere after two payments; the second reaches 195 on its fourteenth payment. A separately funded exterior neighbour will keep paying through all 36 marks at 195 on one uninterrupted bank. No jobs at the receiver are allowed until the sale.
+
+Grant the first shot on the first motor receipt at 195. Grant the second on mark 7 or 12. In the fine-service setting offer one science step just after each motor issue. The receiver should place the science arrival just after mark 11 or 16. For the mark-7 admission, admitting one science step just after each motor receipt at 195 should instead give mark 20. The permitted issue cadence and the source admission are preparation settings. Each result is a bin on 195's own paid pilot.
+
+Withhold the second grant, withhold the first grant while keeping the second admission, or withhold both. None should give a science receipt. Compare the shop price for 36 actual outgoing jobs on copies at matched pilot counts. Check every pilot ticket, every projected original science entry in each shot, the distinct refused/funded bids and all sales receipts. The previous true arrival before this late pair was at 198,891,547, a gap of 88,226. The unique gap of 88,227 was from 1,794,662 to 1,882,889. The two late shots alone cannot time either complete interval.
+
+At pilot marks 12, 17 and 21, before another science or source operation, branch the running bank and try that many jobs from 195. Predict zero fresh grant once the science arrival is in the book and exactly one otherwise. This follow-up was selected after reading the end-of-run books; its receipts test whether the predicted earlier saving is already spendable.

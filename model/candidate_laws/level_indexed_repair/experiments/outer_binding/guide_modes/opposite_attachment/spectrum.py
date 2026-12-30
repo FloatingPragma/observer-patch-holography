@@ -43,9 +43,8 @@ def one_cycle(d, source):
 def check(d, source):
     hits, period = one_cycle(d, source)
     marks = len(hits)
-    gaps = Counter(
-        b - a for a, b in zip(hits, hits[1:] + [hits[0] + period], strict=True)
-    )
+    pairs = list(zip(hits, hits[1:] + [hits[0] + period], strict=True))
+    gaps = Counter(b - a for a, b in pairs)
     # The mean and the period alone do not fix this gap histogram.
     assert gaps == {88226: 2254, 88227: 1}
     gain, lower, upper = F["work_bounds"](d, source)
@@ -82,6 +81,8 @@ def check(d, source):
         marks,
         "cyclic gaps",
         dict(sorted(gaps.items())),
+        "long gap",
+        next((a, b) for a, b in pairs if b - a == 88227),
     )
 
 
