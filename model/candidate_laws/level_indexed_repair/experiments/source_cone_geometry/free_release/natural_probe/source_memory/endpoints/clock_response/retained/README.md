@@ -24,3 +24,5 @@ The remote clock response tracks the amount withheld and its location. Changing 
 Run `python3 -IBS read.py`. In the simulator environment, `python3 -IB acquire.py` and `python3 -IB acquire.py --held` reproduce both native acquisitions.
 
 A [held comparison with two source locations and two remote clocks](PROFILE.md) tests the spatial form of this response, allowing independent source strengths and receiver gains. On Level 2 the four measured deficits exclude any positive inverse power of the measured ranges.
+
+In the [equal-capture test](four_station/README.md), each source closes its exposure on its own 512th receipt. Four surveyed work ranges then forecast the sign of a difference between distant clocks. Five clock readings also test the inverse-distance interpretation with independent source strengths and arbitrary additive zero points.

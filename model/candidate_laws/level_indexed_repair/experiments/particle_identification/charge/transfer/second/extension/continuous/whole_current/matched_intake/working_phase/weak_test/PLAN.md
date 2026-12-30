@@ -1,0 +1,5 @@
+# What should changing the order of paid commands do?
+
+**1, 2a and 2b.** Reuse the [144-position calibration](../README.md) after V pays C. Compare parked, spent and replaced intakes on all six openings, both collars and both priority orders. Only the latest payee on observer 32674418's own issue clock selects the feedback. All seven-input blocks were selected using the archived calibration. The new acquisition checks these compositions in the native service.
+
+Compare TTHT and HTTT in chronological order. H advances 72. A fixed T advances 48. The feedback T advances 0, 36 or 72 when that observer last paid 32674325, 32674423 or 32674429 respectively. Test whether the two orders predict the same final payee in the fixed trials and different payees with feedback. The feedback is an external controller. Preserve its earlier records and the exact controls on spending. Check what a tetrahedral action would require of H on the observed cyclic positions, and which measurements a classical controller can duplicate.

@@ -33,3 +33,9 @@ Five is the smallest possible connected, triangle-free, three-door apparatus of 
 A reversible sign reference and a product-sensitive, direction-dependent reading are available on the same mounting. All six native source preparations and the blank replacement have the same signed response. A possible electron-phase assay must establish a coupling that distinguishes the enrolled products from an equal ordinary supply whenever their independently calibrated electric readings differ. The [direct swap](../product_exchange/README.md) explains which distinctions remain after intake. The [explicit actuator control](../actuator_control/README.md) tests whether the port response reached the older matched-intake readout. The parity measured here counts the independently specified entrances to a work meter. Its calibration supplies no electron unit or electromagnetic phase.
 
 [Prospective comparisons](PLAN.md) · [Bilateral records](books.json.gz) · [Reader](read.py) · [Acquisition](acquire.py). Run `python3 -IBS read.py` for the cold check. With the native dependencies, `python3 -IB acquire.py` repeats the complete runs on both collar widths and both incoming priorities.
+
+[Changing the order of four commands](weak_test/README.md) leaves the fixed pointer response unchanged. Feedback from one local payee reproduces all twelve tetrahedral turns even with the arrival parked.
+
+[Which signal can two equal readings reproduce?](EQUAL_PARTS.md) On this pointer one true payment has no equal additive parts, while another permits both measured pairs 4 + 4 and 76 + 76. Two whole composite readings fix a fractional class in the reference unit; a held two-component reading distinguishes the three signed assignments.
+
+[Recovering the pointer on C’s own clock](LOCAL_READOUT.md). With an unknown starting position on the calibrated cycle, 182 successive paid issue/receipt bits suffice. Two fresh equal-cost preparations agree through entry 181 and differ on entry 182.
