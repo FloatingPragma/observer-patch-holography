@@ -16,6 +16,8 @@ Across 4,096 native cycles on the same optical catch, each actual backward payme
 
 R reads six marked intervals of zero to five ticks on the stopped catch. If a tick takes one Planck time, ideal interrogation through free relative mass phase alone requires at least $2.60\times10^{20}$ ticks of coherent exposure for 95% electron–muon discrimination with equal priors. Proper-time calibration and a coherent reference on the catch are open. [Measured dates, bound and three-species design](experiments/particle_identification/photon/charged_target/converted_pair/rest_probe/phase_survey/mass_resolution/README.md)
 
+On the released optical catch, a disjoint eight-station meter follows one payable surplus through P and Y. It measures −1 at P and −3 at Y, with the balancing +2 retained in P’s next paid direction. [Transport and calibrated outlet controls](experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/README.md)
+
 [Full criteria and theorem references](../REQUIREMENTS.md)
 
 ### OPH premises and predictions
