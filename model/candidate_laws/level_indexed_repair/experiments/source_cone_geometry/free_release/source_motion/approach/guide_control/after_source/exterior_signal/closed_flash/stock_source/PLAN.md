@@ -1,0 +1,13 @@
+# Weigh a silent source before predicting a receiving-door count
+
+Enroll C alone, the three homes C/H/B (ring positions 0/3/6), and the held two-home profile R/V (1/4). The first branch of each comparison removes one stocked unit from each enrolled home on a settled copy. Prove each vacancy separately with the zero/one/two-grant bid and signed first job on sacrificial copies. Silently refill those same homes with one independently budgeted unit each on the early branch and repeat the bids. Retain the door registration and the issue that it buys.
+
+Freeze the emitters before opening the early readings. Repeat the six-source word A K A K A A (ring positions 2 and 5). Stop at the first receipt on the complete near or far absorbing layer. Read prefixes N=0,1,4,16,48 and 96. Run the entire blank train and read separate copies of each prefix with one late unit at each registered home in the enrolled order. Preserve the signed books of each late aliquot. Then run the early-filled train with the identical emitters. Retain successive payer-receiver words until a capture or internal clearance, including an absorbed local grant with no entries.
+
+For each prefix, screen station and incoming port, predict early total = blank total + late captures. Hence every port difference is nonnegative and the total is at most the independently bid number M, for any train length in the fixed finite routing domain. The identity concerns accumulated receipt counts. Compare ordered sequences independently; compare the surviving source bids after exposure. Primary preparations use the closed C drive and its matched stopped drive, on the existing ring and bypass collars of widths 14 and 18. If early and blank diverge despite the bounded cumulative excess, report both readings.
+
+For the held R/V profile mark the two loaded homes with a fresh optional bit when their unit is admitted, early or late. Use the same unmarked runs and compare matched transfers with that bit erased. Count marked arrivals separately. Test whether the work bound also bounds the tagged excess. Mark recording is a distinct operation. The source test uses the ordinary unmarked admissions.
+
+## Equal-work location control
+
+The R/V pair gave two excess catches at 96 releases. Enroll H/B (ring positions 3/6) instead on fresh copies. Keep the two independently bid units, complete train and screens unchanged. Test whether the same count also singles out the same individual excess doors. Predict the full new vector by repeating the two late aliquots before the H/B early run. Compare the prospective surplus with the R/V result irrespective of whether a chosen screen resolves the position change.
