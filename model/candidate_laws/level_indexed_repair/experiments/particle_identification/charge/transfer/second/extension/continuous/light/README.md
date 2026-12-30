@@ -35,3 +35,9 @@ A separate [native test](direct.py) gives each opening only the last incident pa
 The proved prediction is a three-way detector response on the calibrated guides. The controls show how the same observations arise from the guide's paid history. Assigning electric charge to the caught work or identifying the incident pulse as a photon requires an independent interaction test.
 
 Run `python3 -IBS read.py`, `python3 -IBS triples.py` and `python3 -IBS held.py` here. With native dependencies `python3 -IB acquire.py` checks both long collars and `python3 -IB direct.py` checks the short apparatus at widths four and seven.
+
+[A second issue on the same visit](comparison/README.md) lets a distant receiver distinguish the two circulation settings by the order of its own first two entries. Adding two contacts to the shorter path erases this distinction while all three detectors still identify the earlier catch.
+
+[A question at Y](rails/README.md) separates the two approaches and the three catches on one release. A short substitute reproduces the decision records.
+
+[The cost of a late question](causality/README.md) bounds what Y could learn about the original source after an unmarked shot clears.

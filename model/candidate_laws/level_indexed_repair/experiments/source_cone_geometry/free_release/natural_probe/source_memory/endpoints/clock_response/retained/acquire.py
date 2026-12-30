@@ -15,7 +15,7 @@ def transfer_to_escrow(bank, q, amount):
     assert bank.stock[q] >= 0 and bank.stock[bank.a.sink] >= 0
 
 
-def run(level, dose):
+def run(level, dose, profile=False):
     row, chart, sites = LAB["panel"](level)
     a, b, d, near = sites[:4]
     base = N["Settlement"](N["prepare"](level)).advance()
@@ -33,7 +33,11 @@ def run(level, dose):
     def cut(bank):
         return {h: int(bank.credit[h] + bank.debit[h]) for h in sites}
 
-    for p in (a, b):
+    emitters = (a, b)
+    if profile:
+        distance = run_path(str(LAB["SOURCE"] / "read.py"))["distances"](chart, [d])
+        emitters = (min(h for h in chart if distance[h] == 3 and h not in sites),)
+    for p in emitters:
         ordinary = N["reserve"](base, {p: dose + 1})
         for _ in range(dose):
             N["advance_reserved"](ordinary, {p: 1})
@@ -55,6 +59,19 @@ def run(level, dose):
             watch = cut(bank)
             held = take(cut(base), bank)
             held_survey = A["directions"](bank, chart)
+            purchases = {}
+            if profile:
+                landmarks = (q, sites[4], sites[5])
+                for arm, cut_bank in (("occupied", ordinary), ("vacant", bank)):
+                    purchases[arm] = {
+                        price: {
+                            h: A["fresh"](
+                                cut_bank, A["release"](cut_bank, h, price), landmarks
+                            )
+                            for h in landmarks
+                        }
+                        for price in (96, 192)
+                    }
             # Reopen the existing local account. The laboratory returns exactly
             # the cash it removed, with no new native ticket ascribed to it.
             transfer_to_escrow(bank, q, -(1 + len(triggers)))
@@ -72,16 +89,28 @@ def run(level, dose):
                 refund=take(watch, bank),
                 surveys=[full_survey, held_survey],
             )
+            if profile:
+                result[f"{p}/{q}"]["purchases"] = purchases
     return result
 
 
 if __name__ == "__main__":
     flags = set(sys.argv[1:])
-    if not __debug__ or flags - {"--held", "--record"}:
+    if (
+        not __debug__
+        or flags - {"--held", "--record", "--profile"}
+        or {"--held", "--profile"} <= flags
+    ):
         raise SystemExit("Enable assertions.")
     held = "--held" in flags
+    profile = "--profile" in flags
+    dose, file = (
+        (768, "profile.json.gz")
+        if profile
+        else ((384, "held.json.gz") if held else (24, "books.json.gz"))
+    )
     LAB["archive"](
-        HERE / ("held.json.gz" if held else "books.json.gz"),
-        {level: run(level, 384 if held else 24) for level in (1, 2)},
+        HERE / file,
+        {level: run(level, dose, profile) for level in (1, 2)},
         "--record" in flags,
     )

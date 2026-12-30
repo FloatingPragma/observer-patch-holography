@@ -22,3 +22,5 @@ For each outside home y the measured deficit is W U_y(q) plus the direction rema
 The remote clock response tracks the amount withheld and its location. Changing the emitter changes the capture fraction. The refund control is stronger than comparing total budgets: the deficits on all six local issue and receipt channels at every enrolled station equal the subsequent counts from reopening the escrow. Integrated counts after refund agree even though the clocks experienced different histories. The observations calibrate a source of **withheld work** and a response of payment-counting clocks. Gravitational time dilation would require an implication for independently calibrated clocks around a weighed source under free propagation.
 
 Run `python3 -IBS read.py`. In the simulator environment, `python3 -IB acquire.py` and `python3 -IB acquire.py --held` reproduce both native acquisitions.
+
+A [held comparison with two source locations and two remote clocks](PROFILE.md) tests the spatial form of this response, allowing independent source strengths and receiver gains. On Level 2 the four measured deficits exclude any positive inverse power of the measured ranges.
