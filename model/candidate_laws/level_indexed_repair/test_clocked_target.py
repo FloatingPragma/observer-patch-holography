@@ -85,6 +85,21 @@ def test_optical_memory():
         model["count"](table)
 
 
+def test_optical_originals_and_hidden_setting():
+    optical = HERE.parents[2] / "rest_pair/optical_x/two_analysers"
+    raw = gzip.decompress((optical / "pages.json.gz").read_bytes())
+    assert sha256(raw).hexdigest() == "4d2af370b31cbfc6d251e0c99ade65d5336961fb4d9deeb5aecd9f2c35a11c24"
+    pairs, limits = run_path(str(optical / "read_pages.py"))["check"]()
+    assert sum(count for (_, resolved), count in pairs.items() if resolved) == 16
+    assert limits == (24, 32)
+    assert run_path(str(optical / "bit.py"))["check"]() == 96
+    blind = run_path(str(optical / "blind.py"))
+    assert blind["check"]() == 112
+    ac = {"5": [32677859, 1]}
+    assert blind["identify"](13, ac, True) == 1
+    assert blind["identify"](13, ac, False) == 4
+
+
 def test_six_parallel_weak_inputs():
     """Construct the input in 64 dimensions and apply the paper's matrices directly."""
     import numpy as np

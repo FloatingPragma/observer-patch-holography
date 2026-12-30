@@ -62,6 +62,8 @@ A [separate contact check](depth.py) covers all 206 archived trials, including t
 
 For these matched preparations the same initial issues give the same ordered receipts. The laboratory triggers use only those matched events. Copying each prescribed intervention therefore preserves the next issues and the next receipts. Induction carries this through clearance and through the independent job and echo purchases. This is a finite transfer argument for the other levels. It does not count them as extra runs. At Level 3, side zero of 2000 goes to 2313 instead of 1833, breaking the named long pilot. Other placements remain possible. Neither the prevalence of this pattern in ordinary traffic nor a physical scaling of mass or time follows.
 
+In a [different optical preparation](../../../rest_pair/optical_x/two_analysers/PAGES.md), the first plate and the final reader can recover the source using a single additional bit. The two experiments share a question about retained identity. They have separate preparations and clocks.
+
 ## Reproduce
 
 Run `python -IBS read.py`, `python -IBS orders.py` and `python -IBS answer.py` here for the ticket, assignment and price checks. Run `python -IB acquire.py`, `python -IB side.py` and `python -IB echoes.py` in the native scientific environment to regenerate and compare every archive. The [tests](../../../../../../test_clocked_target.py) pin the uncompressed records and check the original echo acquisition too.

@@ -2,6 +2,8 @@
 
 **Fifteen orthogonal states suffice when the first analyzer can keep a bit. The exact minimum rises to 26 if the travelling system must preserve the information itself.** Both counts reproduce the same pairs of ternary answers in the [two-analyzer experiment](README.md) on level-indexed repair v0.1. The distinction concerns the detector's access to records. The final law remains open.
 
+The [comparison with signed pages](PAGES.md) tests the missing source information on the same releases. Expanding the readout changes the exact bounds to 24 and 32.
+
 ## 2a · What the two observers read
 
 Use all eight sources, six physical settings and the blank at each position. On each flight, the first reader and X each report positive, negative or unresolved from their single receipt. Keep the two mountings separate. For fixed source $s$ and first setting $p$, list X's seven answers in order of its own setting $q$. Call that list a signature. The first answer is independent of $q$ and agrees with the blank entry of the signature.
