@@ -65,8 +65,9 @@ def check_graph(links, repeat):
 def check(extended=False):
     original = run_path(str(FLIGHT["FIRST"] / "read.py"))
     original["train"]()
-    original["long_return"]()
-    upper, guide = Q(305392, 1000000), Q(39045, 1000)
+    ticks, waits, _, guide = original["guides"]()["1/4/2/189"]
+    assert (ticks, waits) == (24, 47) and guide < Q(39045, 1000)
+    upper = Q(305392, 1000000)
     assert Q(23)/(upper*guide) > Q(1928, 1000)
     assert 23-upper*guide > Q(11075, 1000)
     data = json.loads(gzip.decompress((HERE.parent / "books.json.gz").read_bytes()))
