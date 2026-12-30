@@ -32,6 +32,8 @@ The [reader](listen.py) decodes all 135 answers before comparing with the indepe
 
 [Two simultaneous clocks and a first payer at 83](INTERVALS.md) let observers compare the count on 317 preparations. The clock swap narrows the possible duration. A separate reader using first-pair pages gives two false route identifications on the larger menu.
 
+[Three readers at 33, 35 and 79](RELAY.md) each predicted the extra marks at 2 across 321 controlled delays. The test keeps the first reading that missed a delay of fourteen marks.
+
 ## Reproduce the comparison
 
 [Ordinary plan](PLAN.md) · [Report controls](MARKS.md) · [Joint prediction](JOINT.md)

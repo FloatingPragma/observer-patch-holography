@@ -13,10 +13,17 @@ PLAN = PAIR["PLAN"]
 A = LAB["A"]
 
 
-def release(start, after, reverse, keep=False):
+DOSES = (1, 3, 7, 17, 29)
+
+
+def release(start, after, reverse, *, keep=False, extra=0):
     """Only 2 sees 'after'. Only the local book at 52 can stop its refills."""
     assert all(start.stock[h] == 1 for h in (1, 2, 52))
-    bank = A["reserve"](start, {1: 270, 2: 2, 52: 144})
+    assert not (keep and extra)
+    limit = 48
+    triggered = False
+    budget = 3*(limit + extra)
+    bank = A["reserve"](start, {1: 270, 2: 2, 52: budget})
     A["advance_reserved"](bank, {1: 270, 52: 3}, limit=0)
     turns = refund = 0
     launch = False
@@ -25,7 +32,7 @@ def release(start, after, reverse, keep=False):
         cuts = {h: len(bank.words(h)) for h in (1, 2, 52)}
         bank.advance(limit=1, reverse=reverse)
         for h in (1, 52):
-            if h == 52 and (turns == 48 or (not keep and bank.credit[h] > start.credit[h])):
+            if h == 52 and turns == limit:
                 continue
             paid = [int(x) % 8 for x in bank.words(h)[cuts[h]:] if int(x) % 8 < 3]
             if not paid:
@@ -38,14 +45,16 @@ def release(start, after, reverse, keep=False):
                 bank.stock[bank.a.sink] += 1
             if h == 52:
                 turns += 1
-        # A refill was advanced on the preceding issue. Cancel exactly
-        # that unused turn on the first new receipt, before the next issue.
-        if not keep and turns < 48 and not refund and bank.credit[52] > start.credit[52]:
-            assert 144 - bank.remaining[52] == 3*turns + 3
-            assert bank.stock[52] >= 5
-            refund = 3
-            bank.stock[52] -= refund
-            bank.stock[bank.a.sink] += refund
+        if not keep and not triggered and turns < limit and bank.credit[52] > start.credit[52]:
+            triggered = True
+            limit = turns + extra
+            assert budget - bank.remaining[52] == 3*turns + 3
+            if not extra:
+                # The last refill has not paid yet. Cancel that unused turn.
+                assert bank.stock[52] >= 5
+                refund = 3
+                bank.stock[52] -= refund
+                bank.stock[bank.a.sink] += refund
         for op in bank.words(2)[cuts[2]:]:
             if int(op) % 8 == 4:
                 assert launch and snapshot is None
@@ -53,12 +62,12 @@ def release(start, after, reverse, keep=False):
         if after and not launch and bank.credit[2] - start.credit[2] == after:
             A["advance_reserved"](bank, {2: 1}, limit=0)
             launch = True
-        if turns < 48 and (keep or bank.credit[52] == start.credit[52]):
+        if turns < limit:
             # Only renew after a complete new local turn. Unused escrow stays out.
             if any(int(x) % 8 < 3 for x in bank.words(52)[cuts[52]:]):
                 A["advance_reserved"](bank, {52: 3}, limit=0)
     assert launch == bool(after) and (snapshot is not None) == launch
-    assert 144 - bank.remaining[52] == 3*turns + refund
+    assert turns == limit and budget - bank.remaining[52] == 3*turns + refund
     expected = start.stock.copy()
     expected[bank.a.sink] += 270 + 3*turns + refund
     if launch:
@@ -68,7 +77,7 @@ def release(start, after, reverse, keep=False):
             "turns": turns, "refund": refund}
 
 
-def capture(source, order, reverse):
+def capture(source, order, reverse, dose):
     start = A["reserve"](source, {order[0]: 1})
     for i, h in enumerate(PLAN["LABELS"]):
         start.mask[h] = 1 << i
@@ -78,6 +87,10 @@ def capture(source, order, reverse):
         start, entries = LAB["shot"](start, h, 1, reverse=reverse)
         prep.append(entries)
     result = {"prep": prep}
+    if dose:
+        for extra in DOSES if order == (77,) else (dose,):
+            result[str(extra)] = release(start, 7, reverse, extra=extra)
+        return result
     for after in (0, 7, 13):
         result[str(after)] = release(start, after, reverse)
     if order == (77,):
@@ -85,7 +98,7 @@ def capture(source, order, reverse):
     return result
 
 
-def main(record):
+def main(record, delays):
     base = LAB["opening"](PLAN["PRE"]["KEY"])
     books, trials = PLAN["passages"]()
     starts = []
@@ -95,15 +108,22 @@ def main(record):
         starts.append(start)
     raw = {}
     for i, order in enumerate(trials, 1):
-        row = capture(starts[0], order, False)
-        assert row == capture(starts[1], order, True)
+        dose = DOSES[(i-1) % len(DOSES)] if delays else 0
+        row = capture(starts[0], order, False, dose)
+        assert row == capture(starts[1], order, True, dose)
         raw["/".join(map(str, order))] = row
         if i % 50 == 0:
             print(i, "matched preparations", flush=True)
-    LAB["save"](HERE / "passage.json.gz", raw, record)
+    name = "delay.json.gz" if delays else "passage.json.gz"
+    LAB["save"](HERE / name, raw, record)
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
-        raise SystemExit("Enable assertions and run without arguments.")
-    main(bool(sys.argv[1:]))
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--delays", action="store_true")
+    parser.add_argument("--record", action="store_true")
+    options = parser.parse_args()
+    if not __debug__:
+        raise SystemExit("Enable assertions.")
+    main(options.record, options.delays)
