@@ -88,6 +88,29 @@ def test_overlapping_arms_and_two_intervals_with_the_same_receipts():
         reader["forecast"]([], 2, {}, 0, 4, [])
 
 
+def test_weighed_source_and_an_independent_free_return():
+    directory = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(directory / "source_time.py"))
+    reader["C"]["main"]()
+    reader["main"]()
+    # The same ticket counts can violate local order at the middle station.
+    index = {(1, 2): [(0, 0), (1, 2)], (2, 3): [(1, 0)]}
+    project = reader["C"]["preserve"]
+    assert project(index, [1, 2, 3]) == 2
+    index[1, 2].pop(0)
+    assert project(index, [1, 2, 3]) == 1
+
+
+def test_delay_equations_preserve_unmeasured_burst_slots():
+    reader = run_path(str(Path(__file__).parent / "experiments/particle_identification/duration/free_turns/source_time.py"))
+    a, b = (1, 1), (2, 1)
+    single = reader["unit"](1, 2)
+    terms = [((1, 2, 2, 2, i), ()) for i in range(2)]
+    base = reader["eliminate"]([(a, b, single, ()), (a, b, *terms[0])])
+    assert not reader["residual"]({single: 1, terms[0][0]: -1}, base)
+    assert reader["residual"]({single: 1, terms[1][0]: -1}, base)
+
+
 def test_period_witness_and_a_nested_cycle_that_cannot_fit():
     clocks = run_path(str(Path(__file__).parent / "experiments/particle_identification/duration/free_turns/read.py"))
     # Four arrivals at 2 between the first and fourth at 1 are forbidden.

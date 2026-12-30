@@ -14,6 +14,8 @@ For **completed replies on one bond**, the [two-ended bound](BOND.md) gives the 
 
 **Two free arms.** On the [Level 202 comparison](FORK.md) Z identifies twelve return classes. On a complete Level 2 sphere [four identical turns](OVERLAP.md) at 163 pass an affine clock test with 184 and have unequal durations under any positive repeatable directed delays.
 
+**A clock on the weighed source.** [At observer 12](SOURCE.md), two free returns arrive in one intake. All 32 original tickets survive in order. The [earlier calibration](SOURCE_TIME.md) puts the source interval at five round trips even with delays that depend on batch size and issue position. Dependence on the previous payer leaves two calibration gaps.
+
 ## 1 and 2a · What a receiver can predict
 
 Start with at most one resident per working register. Release one additional unit at an occupied register and let the law clear. At most one unit can move. A visit ends the flight on reaching a vacancy or collector. Match working payments by sender, side and ordinal, using the two local books. For this single flight the matching and local order give one causal chain. A complete chain is a comparison of the books. An individual home sees just its entries.

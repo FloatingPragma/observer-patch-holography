@@ -142,6 +142,8 @@ def run():
         "../experiments/particle_identification/duration/free_turns/coincidence.py",
         "../experiments/particle_identification/duration/free_turns/natural.py",
         "../experiments/particle_identification/duration/free_turns/overlap.py",
+        "../experiments/particle_identification/duration/free_turns/source_check.py",
+        "../experiments/particle_identification/duration/free_turns/source_time.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/third_read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/stops.py",
