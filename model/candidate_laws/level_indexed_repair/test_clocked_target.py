@@ -104,6 +104,8 @@ def test_recoil_at_intermediate_cut():
     joint = HERE.parents[3] / "joint/pair_line/return_scan/speed/radar/coast_gate"
     cut = run_path(str(joint / "marked_clock/repeated_return/cut.py"))
     assert cut["check"]() == (58, 961)
+    cone = run_path(str(joint / "marked_clock/repeated_return/cone.py"))
+    assert cone["check"]() == 336
 
 
 def test_two_masked_paths_and_local_dates():

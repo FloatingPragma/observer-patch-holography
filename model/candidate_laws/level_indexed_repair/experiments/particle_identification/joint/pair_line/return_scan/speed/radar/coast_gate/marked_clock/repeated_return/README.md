@@ -33,6 +33,8 @@ The premises matter. In units with $m=1$, three arrivals with $(E,p)=(5/4,3/4)$ 
 
 The [variable-energy test](VARIABLE_BEAM.md) permits an arbitrary incident energy at each event. It uses the measured side bearings and the stronger premise of separate elastic encounters. After 4,096 reversals it bounds the very first target recoil speed.
 
+[Comparing D and R to each other](CONE.md) gives a stronger test if the bearings maintain a common orientation across encounters. All 12,288 contacts then constrain the first recoil. Rotating a chart can preserve every local angle and break this inference.
+
 ### If the projectiles are light
 
 For collinear massless incoming pulses the sum of energy minus forward momentum is zero. A photon returning directly backward contributes $2e$ to that sum if its energy is $e$. Every other future-directed product contributes a nonnegative amount. The surviving massive target has a strictly positive remainder. Thus $2\sum e_i<M$ for an isolated target initially at rest, regardless of changes in its recoil or in the incident energies. For 32 returns the **mean** return energy must be below $M/64$. If one adopts the earlier 511 keV work calibration as the target’s physical rest energy, the ceiling on the mean is **7.984375 keV**. The job B purchases with each return calibrates work in this apparatus. Its conversion to a positive lower bound on photon energy is open. A guide supplying total four-momentum $(W,\mathbf J)$ adds $W-J_\parallel$ to the budget. [Return-energy controls](../returned_energy/README.md) · [Earlier incident impulse experiment](../../../../../../../../energy/rest_pair/optical_x/impulse/README.md)
