@@ -1,5 +1,6 @@
 """Regression tests for the free returns, clock swap and paid relay controls."""
 
+from collections import Counter
 from fractions import Fraction
 from pathlib import Path
 from runpy import run_path
@@ -10,6 +11,67 @@ HERE = Path(__file__).parent / "experiments/source_cone_geometry/free_release/ow
 DATES = run_path(str(HERE / "dates.py"))
 PAIR = DATES["PAIR"]
 DELAY = run_path(str(HERE / "delay.py"))
+GATE = run_path(str(HERE / "gate.py"))
+SURVEY = run_path(str(HERE / "spheres.py"))
+PRICE = run_path(str(Path(__file__).parent / "experiments/particle_identification/energy"
+                      / "rest_pair/pulse_price/verify.py"))
+
+
+def test_equal_cost_delay_and_unmarked_prices():
+    assert GATE["check"]() == (318, 321)
+    assert run_path(str(HERE / "capture.py"))["check"]()[0].total() == 1568
+    assert SURVEY["check"]()["prefix"] == 634
+
+
+def test_reversed_phase_witness_changes_both_prices():
+    data = SURVEY["LAB"]["load"](HERE / "orders.json.gz")["0/1477"]
+    panel = SURVEY["LAB"]["load"](HERE / "spheres.json.gz")["0/1477"]
+    name = min(data)
+    sites = tuple(map(int, name.split("/")))
+    roster = SURVEY["survey"](panel)[1]
+    first, second = (data[name]["00"][k] for k in ("rs", "sr"))
+    observe = SURVEY["observe"]
+    assert observe(first, sites, roster, panel["sink"])[-1] == (2, 2)
+    w = str(sites[6])
+    assert Counter(bytes.fromhex(first["clock"][w])) == Counter(bytes.fromhex(second["clock"][w]))
+    first["clock"][w] = second["clock"][w]
+    with pytest.raises(AssertionError):
+        observe(first, sites, roster, panel["sink"])
+
+
+def test_pulse_price_and_three_held_readings():
+    assert PRICE["check"]()["transfer"] == 864
+
+
+def test_false_single_requires_both_reports():
+    data = PRICE["load"](PRICE["HERE"] / "cuts.json.gz")["5"][0]
+    chart = {int(h): row for h, row in data["roster"].items()}
+    reader = PRICE["METER"]
+    arms = data["panels"]["normal/1"]
+    reports = []
+    prefixes = []
+    for key in ("", "A", "B"):
+        words = arms[key]["AB"]["clocks"]["13"]
+        w, m, right = (list(reader["contacts"](chart, h, words))
+                       for h in (PRICE["W"], PRICE["M"], PRICE["RIGHT"]))
+        cut = w.index(("in", PRICE["M"])) + 1
+        prefixes.append(w[:cut])
+        assert reader["stop"](iter(w[:cut])) == 1
+        assert reader["stop"](iter(w[:cut-1])) is None
+        reports.append(reader["reports"](m, right))
+    assert prefixes[0] == prefixes[1] == prefixes[2]
+    assert reports == [(0, 0), (1, 0), (0, 1)]
+
+
+def test_phantom_receipt_and_missing_closure_fail():
+    data = PRICE["load"](PRICE["HERE"] / "transfer.json.gz")["3"][0]
+    old = PRICE["load"](PRICE["HERE"].parent / "paid.json.gz")[0]
+    words = data["panels"]["normal/0"]["--"]["AB"]["clocks"]["14"]
+    words[str(PRICE["M"])] += "03"
+    with pytest.raises(AssertionError):
+        PRICE["check_panel"](data, "transfer", old, Counter())
+    with pytest.raises(ValueError, match="Unclosed"):
+        PRICE["METER"]["bracket"]([("in", PRICE["K"]), ("in", PRICE["M"])])
 
 
 def test_flights_and_minimum_visit_flags():

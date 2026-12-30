@@ -16,7 +16,16 @@ P, M, K = LAB["P"], LAB["M"], LAB["K"]
 SIDE = 32674332
 
 
-def panel(width, rev, reverse, cuts):
+def brackets(rest, buy, ids, probes, diagnostic):
+    stage = rest
+    entries = []
+    for order in ([probes[0]], [K], [diagnostic], [K]*3, [probes[1]]):
+        stage, words = buy(stage, ids, order)
+        entries.append(words)
+    return entries
+
+
+def panel(width, rev, reverse, cuts, transfer):
     roster = {}
 
     def record(bank, ids, u):
@@ -55,20 +64,32 @@ def panel(width, rev, reverse, cuts):
         for u in (*LAB["MAIN"], *BASE["PROBES"]):
             record(base, ids, u)
         result[f"{mode}/{door}" if cuts else mode] = cases = {}
-        for label in (("",) if mode == "side" else ("", "A", "B", "AB", "substitute")):
-            rest, capture = buy(base, ids, BASE["INPUT"][label])
+        menu = ("",) if mode == "side" else ("", "A", "B", "AB", "substitute")
+        inputs = {label: BASE["INPUT"][label] for label in menu}
+        if transfer:
+            inputs = {a+b: [v for v in (x, y) if v is not None]
+                      for a, x in zip("-df", (None, BASE["A"], BASE["DONORS"]["A"]))
+                      for b, y in zip("-df", (None, BASE["B"], BASE["DONORS"]["B"]))}
+        for label, inputs_at_rest in inputs.items():
+            rest, capture = buy(base, ids, inputs_at_rest)
             row = {"capture": capture}
-            for setting in ("", "A", "B", "AB"):
+            for setting in (("AB",) if transfer else ("", "A", "B", "AB")):
                 probes = [u for k, u in zip("AB", BASE["PROBES"]) if k in setting]
                 loaded, probe = buy(rest, ids, probes)
                 tests = []
                 for n in range(3):
                     paid, bid = buy(loaded, ids, [M]*n)
                     tests.append([bid, buy(paid, ids, [K])[1]])
-                clocks = {str(n): buy(rest, ids, probes + [K]*n)[1] for n in (13, 16, 19)}
+                doses = (14, 17) if transfer else (13, 16, 19)
+                clocks = {str(n): buy(rest, ids, probes + [K]*n)[1] for n in doses}
                 row[setting] = data = {"probe": probe, "tests": tests, "clocks": clocks}
                 if cuts:
-                    data["later"] = {str(n): buy(loaded, ids, [K]*n)[1] for n in (13, 16, 19)}
+                    data["later"] = {str(n): buy(loaded, ids, [K]*n)[1] for n in doses}
+                    if transfer:
+                        data["brackets"] = {
+                            str(site): [brackets(rest, buy, ids, order, site)
+                                        for order in (probes, probes[::-1])]
+                            for site in (M, 32676884)}
                     if mode == "normal" and not door and label == "" and setting == "AB":
                         data["sweep"] = {str(n): buy(rest, ids, probes + [K]*n)[1]
                                          for n in range(11)}
@@ -76,12 +97,13 @@ def panel(width, rev, reverse, cuts):
     return {"roster": roster, "panels": result}
 
 
-def main(record, cuts):
+def main(record, cuts, transfer):
     data = {}
     for width in (3, 5):
-        data[str(width)] = [panel(width, rev, False, cuts) for rev in (False, True)]
-        assert data[str(width)] == [panel(width, rev, True, cuts) for rev in (False, True)]
-    archive = HERE / ("cuts.json.gz" if cuts else "books.json.gz")
+        data[str(width)] = [panel(width, rev, False, cuts, transfer) for rev in (False, True)]
+        assert data[str(width)] == [panel(width, rev, True, cuts, transfer) for rev in (False, True)]
+    name = "transfer" if transfer else "cuts" if cuts else "books"
+    archive = HERE / f"{name}.json.gz"
     if record:
         with archive.open("xb") as out:
             out.write(gzip.compress(json.dumps(data, sort_keys=True,
@@ -91,6 +113,7 @@ def main(record, cuts):
 
 
 if __name__ == "__main__":
-    if not __debug__ or set(sys.argv[1:]) - {"--record", "--cuts"}:
-        raise SystemExit("Enable assertions. Run once with --cuts and once without.")
-    main("--record" in sys.argv, "--cuts" in sys.argv)
+    if not __debug__ or set(sys.argv[1:]) - {"--record", "--cuts", "--transfer"}:
+        raise SystemExit("Enable assertions. Run separately with --cuts and --transfer.")
+    main("--record" in sys.argv, "--cuts" in sys.argv or "--transfer" in sys.argv,
+         "--transfer" in sys.argv)

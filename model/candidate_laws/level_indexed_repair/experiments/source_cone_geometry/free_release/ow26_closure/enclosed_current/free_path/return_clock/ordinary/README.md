@@ -34,6 +34,8 @@ The [reader](listen.py) decodes all 135 answers before comparing with the indepe
 
 [Three readers at 33, 35 and 79](RELAY.md) each predicted the extra marks at 2 across 321 controlled delays. The test keeps the first reading that missed a delay of fourteen marks.
 
+A [change of delay site](RELAY.md#2a-and-2b--equal-costs-can-hide-a-delay) defeats all three readers at fixed cost. Station 9 can see the difference. In [separate ordinary purchases](PRICES.md), two receivers recover both work prices without any withdrawals. A full donor turn can hide the route from the later detector.
+
 ## Reproduce the comparison
 
 [Ordinary plan](PLAN.md) · [Report controls](MARKS.md) · [Joint prediction](JOINT.md)

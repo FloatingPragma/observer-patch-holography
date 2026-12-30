@@ -46,7 +46,17 @@ For buyer 77 the counts were 39, 40, 42, 46, 53, 56 and 68 including the origina
 
 The endpoint settings n = 0 and n = 29 give **28/29 < Q < 30/29**. Every intermediate setting lies between the same endpoints, so the bound is sharp for this local comparison. This ratio describes added delay under the stated assumptions. Measuring a freely moving clock and relating its period to this instrument remain separate questions.
 
+## 2a and 2b · Equal costs can hide a delay
+
+The [next test](GATE.md) keeps the purchases at 52 and buys 21 more grants when 20 first receives. On 318 of 321 exposures there is such a receipt. Keep the first, fourth or eighth payment back to 9, collecting the other seven and all fourteen side payments. The change at 2 is zero, three or seven more marks. On the other three exposures, with buyers 37, 60 and 89, the release misses 20 and the laboratory spends nothing there.
+
+Between the three choices, **every contact word outside 2 and 9 agrees**. Even the combined books of 33, 35 and 79 and their retained pages miss the difference. At 2 and 9 the totals by door and payload still agree. Order matters. At 9 count arrivals from 20 before the first payment to 2, discard the first and add the remainder to any one of the three older predictions. This resolves the total change on every exposure. Moving the purchase to 24 after the return adds zero.
+
+Without the paid clocks or withdrawals, give 20 the same extra grants at its first receipt if it has one. On all 317 preparations the prefixes through the return at 9 and 2 agree with the original release. The first door at 20 already pays 9. Paying more neighbours leaves that issue in place. The [work comparison](PRICES.md) uses ordinary settlement throughout.
+
 ## Replay
+
+Run `python -IBS gate.py` on the [matched records](gate.json.gz), SHA-256 `85bffd987ecf0f19259b2d7d1fcd711ab000faffc553d37732d30c5da7337b15`. Run `python -IB acquire_gate.py` to repeat both enumerations.
 
 Run `python -IBS delay.py` here for both comparisons. Run `python -IB acquire_passage.py` and `python -IB acquire_passage.py --delays` for fresh settlements in both service enumerations.
 
