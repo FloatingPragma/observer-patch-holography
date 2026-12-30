@@ -29,6 +29,8 @@ On the calibration record the R period t lies strictly between 271/272 and 272/2
 
 **Why timing the replies still leaves a distance ambiguity.** Keep t = 1 and b = 1/2. Set a tagged F dispatch exactly D before R's receipt. Place a tagged reply 1/8 after R's latest tick and its receipt D later. The reader pins those events and checks positive slack along every path between pins, for both D = 1/8 and D = 1/4, on all 16 nonblank marked histories. Each choice works for both directions and waits with all other transfers free. The unmeasured part of the wait within a tick matters. An independent date inside that tick could distinguish the choices.
 
+[The exact range](DELAY.md) for a common marked flight at these clock settings and reply phase is the open interval from 0 to 3/8 period. All 232 recorded replies in the marked survey and transfer tests admit every value in that interval. One additional local comparison at F would distinguish the two example durations.
+
 In contrast, giving **every** F→R payment a common transit time fails even with the offset and rate free. In window 55, dispatches 91, 92 and 93 follow respectively 91, 91 and 93 pilot receipts. Subtract the dispatch ordinal from each possible dispatch time. The signs must be positive, negative, positive. Constant transit to R's numbered receipt would make this difference affine in the ordinal, which forbids those three signs. Window 59 repeats the test at 107–109. This excludes a uniform delay for this service, leaving other signal definitions available.
 
 ## Work distance, information and a gravity test

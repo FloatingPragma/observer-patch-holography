@@ -83,6 +83,7 @@ def run():
         "../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/third/echo/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/third/on_ticket/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/third/on_ticket/common.py",
+        "../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/third/on_ticket/delay.py",
         "../experiments/particle_identification/families/production/two_photons/common_vertex/shared_analyzer/source_reports/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/third/buyer/rate/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/third/buyer/read.py",
