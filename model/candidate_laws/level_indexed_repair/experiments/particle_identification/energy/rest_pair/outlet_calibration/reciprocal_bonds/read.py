@@ -31,9 +31,9 @@ def orientation(u, v, bond):
     return int((u, v) == bond) - int((v, u) == bond)
 
 
-def calibration(data, roster, warm, outlets):
-    """Construct fields solely from the four independently purchased drives."""
-    assert {int(k) for k in data["drives"]} == {u for bond in BONDS for u in bond}
+def drive_fields(data, roster, warm, outlets, bonds):
+    """Construct fields solely from the independently purchased endpoint drives."""
+    assert {int(k) for k in data["drives"]} == {u for bond in bonds for u in bond}
     turns = {}
     for key, trial in data["drives"].items():
         source = int(key)
@@ -48,7 +48,7 @@ def calibration(data, roster, warm, outlets):
             turns[source][u] = triple[0]
             assert sum(triple) - sum(sent[v, u] for v in doors) == DOSE * (u == source)
     fields = []
-    for left, right in BONDS:
+    for left, right in bonds:
         h = dict.fromkeys(outlets, F(0))
         for u in CREW:
             h[u] = F(turns[left][u] - turns[right][u], DOSE)
@@ -57,6 +57,11 @@ def calibration(data, roster, warm, outlets):
                 u == right
             )
         fields.append(h)
+    return fields
+
+
+def calibration(data, roster, warm, outlets):
+    fields = drive_fields(data, roster, warm, outlets, BONDS)
     assert [[DOSE * h[u] for u in (A, B)] for h in fields] == [[84, 70], [-324, 30]]
     return fields
 

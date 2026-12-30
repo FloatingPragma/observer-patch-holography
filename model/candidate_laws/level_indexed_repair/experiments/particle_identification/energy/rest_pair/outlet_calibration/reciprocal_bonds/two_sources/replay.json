@@ -1,0 +1,67 @@
+{
+  "id": "two-unlabelled-work-sources",
+  "title": "Can three receivers weigh both original catches?",
+  "rows": [
+    "OW-01",
+    "OW-02",
+    "OW-12"
+  ],
+  "preparation": "Redeem the original A and B catches in the thirteen-worker Level 202 pickup. Buy separate responses at the working homes and withhold the new test purchases from the reader.",
+  "scope": "All measured strengths are in calibrated work units on this bounded pickup. Identifying an electric response requires an independently qualified detector.",
+  "frames": [
+    {
+      "label": "Redeem both moving captures",
+      "substrate": "Open the original joint redemption and let all thirteen workers finish paying.",
+      "observer": "Three collectors count their own receipts. The worker door surveys correct their final partial turns.",
+      "clock": "Use the locally signed payments between the opening and closing door surveys.",
+      "reading": "Only the two original catches can produce these three readings with nonnegative work anywhere in the pickup. The inferred amount is one at each.",
+      "values": [
+        {
+          "label": "U, V, Z (scaled)",
+          "value": "56, 1547, 1610"
+        },
+        {
+          "label": "Work at A and B",
+          "value": "1 and 1"
+        }
+      ],
+      "evidence": "README.md#reading-the-joint-capture"
+    },
+    {
+      "label": "Pollute the closest alternative",
+      "substrate": "Add one grant at 32674335 on a matched redemption.",
+      "observer": "The same receivers combine their three corrected counts.",
+      "clock": "Use the locally signed payments between the opening and closing door surveys.",
+      "reading": "The new source gives the smallest possible positive contribution of any outside unit on this pickup. The unpolluted joint flight gave zero.",
+      "values": [
+        {
+          "label": "Before",
+          "value": "0"
+        },
+        {
+          "label": "After",
+          "value": "290,304"
+        }
+      ],
+      "evidence": "README.md#reading-the-joint-capture"
+    },
+    {
+      "label": "Open the held source purchases",
+      "substrate": "Fund two sites with independently recorded doses for each of 78 placements. Repeat the equal-total controls.",
+      "observer": "Two new signed bond observers supplement two earlier bonds, three collectors and the pooled receipt count.",
+      "clock": "Use the locally signed payments between the opening and closing door surveys.",
+      "reading": "All locations and amounts were recovered. A four-grant control switched only the first new meter and a five-grant control switched only the second.",
+      "values": [
+        {
+          "label": "Held pairs identified",
+          "value": "78 of 78"
+        },
+        {
+          "label": "Independent four-site sets",
+          "value": "715 of 715"
+        }
+      ],
+      "evidence": "README.md#locating-two-unknown-sources"
+    }
+  ]
+}
