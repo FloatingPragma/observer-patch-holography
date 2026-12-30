@@ -1,0 +1,66 @@
+{
+  "id": "departed-charge-account",
+  "rows": [
+    "OW-01",
+    "OW-12"
+  ],
+  "title": "Can the departed stations account for a change of sign?",
+  "preparation": "X releases the original optical catch toward P. The original continuation reaches Y. A held route returns through N and ends at the positive standard Z.",
+  "scope": "Paid transport, door restoration and exterior counts on the calibrated signed detector. Independent electric coupling and constituent identification remain open.",
+  "frames": [
+    {
+      "label": "Release the same surplus on two routes",
+      "substrate": "After eight transfers to P, the same free surplus pays either Y or N. N’s next payment takes the held route to Z. Removing the resident at X before release silences both routes.",
+      "observer": "The final deposit is assayed alongside a separate positive standard T. The entering pair has signed mean zero. The two continuations give opposite mean readings.",
+      "clock": "The guide names each payment by the issue and receipt ordinals in the two local notebooks.",
+      "reading": "The isolated deposit alone changes its signed response as it moves through the apparatus.",
+      "values": [
+        {
+          "label": "Entering P + T",
+          "value": "0"
+        },
+        {
+          "label": "Y + T / Z + T",
+          "value": "−2 / +2"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Restore the departed doors and count the results",
+      "substrate": "Buy two jobs at every departed station and save every actual exterior or interior receipt. Compare the funded P-side basket with the final product and these receipts.",
+      "observer": "All nine exterior payees and all eight final working doors match on each registered setting. On the held route each departed station retains a signed change of −1.",
+      "clock": "Each worker’s next two paid issues restore its door present at the P arrival.",
+      "reading": "The mobile product and its physically priced trail together pass a stricter test than equality of signed averages.",
+      "values": [
+        {
+          "label": "Matched settings per route",
+          "value": "2,466 / 2,466"
+        },
+        {
+          "label": "Trail on original / held route",
+          "value": "+2 / −2"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Change a reference while preserving its signed value",
+      "substrate": "Replace the T standard by the independently priced Z standard in the recovered basket. Both have the same +1 signed reading.",
+      "observer": "Separate standard purchases predict 990 additional payments at 33358340 and 798 fewer at 33363996. The new pooled exposure gives both numbers on both routes.",
+      "clock": "The nine receivers sum their own incoming paid jobs across the full matched set of openings.",
+      "reading": "A constant signed total can conceal a large receiver-level change.",
+      "values": [
+        {
+          "label": "Receipt difference at the two receivers",
+          "value": "+990 / −798"
+        },
+        {
+          "label": "Settings with changed exterior counts",
+          "value": "1,696 / 2,466"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

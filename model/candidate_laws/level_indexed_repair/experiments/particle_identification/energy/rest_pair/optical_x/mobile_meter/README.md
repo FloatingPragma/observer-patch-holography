@@ -26,3 +26,5 @@ Before the pulse, P has one resident and its next payment points to Y. After rec
 This establishes transport of a uniquely payable surplus and a predictive signed detector beyond a mechanically emptied catch. Local restocking reproduces both, and the intermediate signed response changes under the same calibration. Establishing electric charge would require independent coupling of the moving input to an electric probe. Inferring inertia would also require calibrated motion and a measured impulse.
 
 Both Level 202 collars (3 and 4) and both optical circulation senses pass. Run `python3 -IBS read.py` for the independent bilateral and signed checks, and `python3 -IB acquire.py` and `python3 -IB ensemble.py` to reacquire the records. [Registration](PLAN.md) · [Physical chart](chart.py) · [Acquisition](acquire.py) · [Phase survey](ensemble.py) · [Reader](read.py)
+
+Two [restored routes](departure_residue/README.md) separate the moving contribution from the signed change at its departed stations. A [common-drive comparison](common_turn/README.md) gives a held bright-versus-dark prediction for a qualified electric phase at P and Y.
