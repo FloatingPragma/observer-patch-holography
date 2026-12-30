@@ -167,6 +167,7 @@ def test_two_panels_recover_the_lift_after_the_last_turn():
     turns = ROOT.parent / "turns"
     reader = runpy.run_path(str(turns / "three_read.py"))
     frames = reader["main"]()
+    runpy.run_path(str(turns / "coincidence.py"))["main"]()
     assert frames[reader["GROUP"]["MINUS"]] == (4, 4, 7)
     load = runpy.run_path(str(turns / "flight_read.py"))["load"]
     mount = load(turns / "three.json.gz")

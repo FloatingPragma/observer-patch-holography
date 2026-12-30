@@ -44,4 +44,28 @@ For the control, use V before U with precisely the same rule for their exponents
 
 The [frequency calculation](HARMONICS.md) can now use a set of independently read final answers instead of reconstructing the frame from the full command sequence. The replay repeats its exact checks on these labels. Keeping the slowest nonconstant modes separately in both sign sectors and taking the first harmonic of a reference turn gives the triplet and pair. This operation is still a choice of reader. The experiment establishes neither a transported gauge current nor a freely propagating spinor. An independent matter detector would have to select that response without the controller telling the other rings which questions to buy.
 
-Run `python -IBS three_read.py` for the receipt check and `python -IB three.py` for the native comparison.
+## Which local readings can see the doublet component?
+
+**Every function of any two rings misses it.** A coincidence of three clock readings can see it. This is a calculation on the [recorded trials](three.json.gz) after the experiment. It concerns a component of a response across preparations. A single coincidence is just one yes or no answer.
+
+The [independent calculation](coincidence.py) works separately on each panel's six clocks. Label a vertex by the six positions themselves. Match each preparation to the trials with one more command. This gives two observed permutations A and B on 120 vertices without using matrix labels. Conjugate A by both permutations until the set closes. Summing these twelve changes gives the symmetric neighbour sum $T$. Five B commands give the central permutation $Z$. Both panels give the same graph under their shared preparation labels.
+
+For a real reading $f$ on these vertices use the unnormalised filter
+
+$$Wf=(T+6\varphi I)(T+3I)(T-2I)(I-Z)f.$$
+
+The measured graph fixes the operator once this spectral question has been chosen. For all 120 input indicators the checker verifies $ZWf=-Wf$ and $TWf=6(\varphi-1)Wf$ with integer pairs in the basis $1,\varphi$. On that joint eigenspace the multiplier is $1080\varphi-1440$. The trace is four times this value. Hence this is precisely the four-dimensional odd space in the [frequency calculation](HARMONICS.md) before choosing a reference harmonic.
+
+Drop the first, second or third ring. The remaining four clocks distinguish 24, 40 or 40 classes respectively. The checker applies W to the indicator of each class. All give zero. This also excludes sums of readings of different pairs, even nonlinear readings within each pair.
+
+Now choose one of the two clocks on each ring, in the order of the station table. Record whether all three report the same position. There are eight choices of this test. For each choice apply W to its 120 yes or no values. Count how many vertices can be distinguished by the resulting values, trying all subsets of a given size.
+
+| Coincidence tests | Best count on panel one | Best count on panel two |
+| --- | ---: | ---: |
+| One | 21 | 37 |
+| Two | 112 | 116 |
+| Three | 120 | 120 |
+
+The same three choices work on both panels. Take the first clock everywhere, then the second clock on ring one only, then the second on rings one and three. Their three raw bits distinguish just **four** classes on each panel. The 120 distinct signatures require the measured graph and the responses across preparations. The filter uses information beyond a single triple of bits. Nothing here determines that a travelling excitation selects this component.
+
+Run `python -IBS three_read.py` for the receipt check, `python -IBS coincidence.py` for the clock comparison and `python -IB three.py` for the native comparison.

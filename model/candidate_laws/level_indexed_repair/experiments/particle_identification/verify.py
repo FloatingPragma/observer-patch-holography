@@ -305,6 +305,7 @@ READERS = (
     "joint/exit_charge/cyclic/turns/choose.py",
     "joint/exit_charge/cyclic/turns/release_read.py",
     "joint/exit_charge/cyclic/turns/three_read.py",
+    "joint/exit_charge/cyclic/turns/coincidence.py",
     "joint/exit_charge/cyclic/quarter/read.py",
     "joint/exit_charge/cyclic/impulses/verify.py",
     "joint/exit_charge/cyclic/impulses/translations.py",
