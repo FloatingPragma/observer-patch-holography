@@ -30,6 +30,7 @@ READERS = (
     "energy/rest_pair/optical_x/mobile_meter/read.py",
     "energy/rest_pair/optical_x/impulse/marked_fork/read.py",
     "joint/field_probe_x/read.py",
+    "joint/field_probe_x/exchange_identity/read.py",
     "energy/rest_pair/optical_x/two_analysers/read.py",
     "energy/rest_pair/optical_x/two_analysers/phase_at_fixed_marks/read.py",
     "energy/rest_pair/optical_x/two_analysers/phase_at_fixed_marks/reconstruct.py",
