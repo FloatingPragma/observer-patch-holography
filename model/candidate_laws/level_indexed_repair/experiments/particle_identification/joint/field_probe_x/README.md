@@ -1,5 +1,7 @@
 # Can optical X distinguish two independently priced probe preparations?
 
+[A paid inverse command on the stopped flight](reversible_command/README.md) changes one buyer’s response at N alone. Equal-cost currents with restored doors do not give the contrast.
+
 **X can distinguish their histories, but assigns the same signed reading and work to both.** On the original flight from 1940, X = 32676889 records its first receipt from 32676894. A separately funded probe reaches X from 32676876 on its second receipt. Its two preparations have opposite regional readings on the source’s own instrument. With the original optical deposit still present, either probe enables one immediate payment back to 32676876. Each deposit alone enables zero. [Signed records](books.json.gz) · [Original optical catch and work standard](../../energy/rest_pair/optical_x/README.md)
 
 ### What reaches the same catcher (2a, 2b)
