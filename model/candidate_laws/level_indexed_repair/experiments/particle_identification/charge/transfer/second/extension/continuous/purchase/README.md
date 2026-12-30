@@ -25,3 +25,5 @@ On separate copies at capture the laboratory removes one resident, preserving ev
 For a check on possible feedback, count only nonempty service cuts after the purchase. These index the acquisition, with no use as elapsed time. Entry 36 occurs at cuts 21, 20, 21 respectively. The positive donor gets no further receipt. The negative donor first receives again at cut 33 and the zero donor at cut 21. In the last case Y issues **before** receipts are taken in that same cut. Other donors can be reached earlier. On the negative trial 33360900 receives at cut 7. The local record therefore supports an active test of the prepared guide. It does not establish a universal charge detector or identify a particle.
 
 Run `python3 -IBS read.py` here. It verifies the catch against the earlier price panels, then predicts both ends of every payment. With native dependencies `python3 -IB acquire.py` checks 138 trials under the two receiver priorities at collars four and seven on the Level 202 chart.
+
+A [split purchase](split/README.md) reduces the budget to 14. Local entries 9 and 26 distinguish the three catches even with the fourth ring vacant and no inquiry reaching a donor.
