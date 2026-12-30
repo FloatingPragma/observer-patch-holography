@@ -19,6 +19,12 @@ def test_price_limit_and_each_one_direction_control():
     run_path(str(HERE / "price.py"))["check"]()
 
 
+def test_price_assignment_and_exact_optical_limit():
+    witness = run_path(str(HERE / "conversion.py"))
+    witness["totals"]()
+    witness["trains"]()
+
+
 def test_prediction_without_second_group():
     row = PREDICT["load"]()["62/1"]
     # Remove the other books, even the membership list. P only gets F's

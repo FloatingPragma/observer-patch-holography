@@ -41,6 +41,8 @@ Drop either direction's extra condition. Call the two priced passage variables x
 
 ### Comparing the guide
 
+[One proposed conversion](CONVERSION.md) passes the earlier half-period comparisons on every train, while the exact optical slope exceeds its ceiling.
+
 The [48-leg guide](../../../../../../../../particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/README.md) takes more than 23 guide periods G for a length below 39.045. If all of that time is travel at the same conversion k, the stronger ceiling requires **T/G > 1.928**. At equal units over 11.075 guide periods need a different explanation. The two instruments have no measured conversion between them. The calculation does not establish a universal speed, proper time or rest energy.
 
 Run `python -IBS flight.py`, `python -IBS price.py` and `python -IBS price.py --extended`. With native dependencies run `python -IB acquire.py --flight`. The archive SHA-256 is `821cfd1fddd72f6bf472c297f7a40c8da6f7ae74c81960a255b284075e40da86`.
