@@ -14,6 +14,7 @@ READERS = (
     "energy/rest_pair/optical_x/incident_burst/levels.py",
     "energy/rest_pair/optical_x/common_radar/read.py",
     "energy/rest_pair/optical_x/two_analysers/read.py",
+    "energy/rest_pair/optical_x/two_analysers/dimension.py",
     "energy/rest_pair/optical_x/incident_burst/recoil_bearing/read.py",
     "families/chiral_count/flavour/hypercharge_turn/unsigned/pair_source/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/read.py",

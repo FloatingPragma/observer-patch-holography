@@ -69,6 +69,22 @@ def test_clearance_and_replay(file):
     subprocess.run([sys.executable, "-IB", str(HERE / file)], check=True)
 
 
+def test_optical_memory():
+    optical = HERE.parents[2] / "rest_pair/optical_x/two_analysers"
+    model = run_path(str(optical / "dimension.py"))
+    assert model["check"]() == (16, 15, 26)
+    records = model["READER"]["load"](optical / "books.json.gz")
+    table = model["answers"](records, 1)
+    # A and B give the same AB output, but AC separates their blank inputs.
+    for q in model["SETTINGS"]:
+        assert table[1, 3, q] == table[2, 3, q]
+    assert (table[1, 0, 5][1], table[2, 0, 5][1]) == (1, 0)
+    # A later choice may not change the first observer's earlier answer.
+    table[1, 3, 5] = (-1, table[1, 3, 5][1])
+    with pytest.raises((AssertionError, ValueError)):
+        model["count"](table)
+
+
 def test_six_parallel_weak_inputs():
     """Construct the input in 64 dimensions and apply the paper's matrices directly."""
     import numpy as np
