@@ -13,6 +13,8 @@ Send A from 1940. Admit B then C, or C then B, using named donors on the route. 
 | AC only | 3 | 3/4 | 1½ bits |
 | Both | 1 | 1/4 | 0 bits |
 
+A third observer, Z (32670748), can recover these same distinctions using only the order of four incoming payments. A supplied instrument at U chooses the reporting order from U's own pages. [Observer report and shutter control](report/README.md)
+
 The figures follow from counting equal local records. In either middle setting one pair of inputs gives identical observations and each of the other two gives a unique observation. Each new pair has a place for its first signature. On receipt, the native rule fills empty slots from the payer. It keeps an earlier signature if the slot is occupied. The station's first and second receipts verify this explanation on the very flight reaching X. Removing the source payment at the trigger leaves the reference donor working and X dark. [Reference rule](../../../../../../../RULE.md) · [Preparation and controls](PLAN.md)
 
 The empty reference can be prepared with all three marks on one donor. A held comparison instead sends three independently marked leaves and one blank, joining B and C first. That writes an unrelated BC receipt while leaving both slots of interest free. The four source histories are again distinguishable on this preparation. [Singleton donor records](singleton.json.gz)

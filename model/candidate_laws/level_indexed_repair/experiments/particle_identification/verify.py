@@ -17,6 +17,7 @@ READERS = (
     "energy/rest_pair/optical_x/two_analysers/read.py",
     "energy/rest_pair/optical_x/two_analysers/phase_at_fixed_marks/read.py",
     "energy/rest_pair/optical_x/two_analysers/phase_at_fixed_marks/reconstruct.py",
+    "energy/rest_pair/optical_x/two_analysers/phase_at_fixed_marks/report/read.py",
     "energy/rest_pair/optical_x/two_analysers/phase_at_fixed_marks/clock/read.py",
     "energy/rest_pair/optical_x/incident_burst/recoil_bearing/read.py",
     "families/chiral_count/flavour/hypercharge_turn/unsigned/pair_source/commands/read.py",
