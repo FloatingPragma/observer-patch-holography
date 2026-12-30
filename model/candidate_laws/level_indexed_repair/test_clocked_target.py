@@ -139,6 +139,57 @@ def test_two_masked_paths_and_local_dates():
         replay["incoming"]("1d6d787b79")
 
 
+def test_common_reading_at_both_stops():
+    root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/centre"
+    raw = gzip.decompress((root / "books.json.gz").read_bytes())
+    assert sha256(raw).hexdigest() == "efe4efcc4cb05a87ccb1d068160434915923d0639ebc24f884564622af1f9eed"
+    reader = run_path(str(root / "read.py"))
+    outcomes = reader["check"]()
+    assert len(outcomes) == 30
+    assert [outcomes[n, "stop"] for n in range(7, 11)] == [14745, 14776, 14776, 14776]
+    assert outcomes[9, "remove"] == 14746
+
+    # Count the recurrent configurations independently by the previous-door test.
+    c = reader["C"]
+    workers, edges = c["WORK"], c["EDGES"]
+    remaining = set()
+    for x in range(c["COUNT"]):
+        previous = {u: edges[u][x // c["UNITS"][u] % 3 - 1] for u in workers}
+        for u in workers:
+            seen = set()
+            while u in previous and u not in seen:
+                seen.add(u)
+                u = previous[u]
+            if u in seen:
+                break
+        else:
+            remaining.add(x)
+    assert len(remaining) == 11880
+    for table in c["decoder"]():
+        assert set(table.values()) == remaining
+
+    # Two equal totals need not be the same word. Check both receivers directly.
+    import json
+    trials = json.loads(raw)["1/6"]["cuts"]
+    for i, (v, source, tag) in enumerate(c["READERS"]):
+        signal, marker = (bytes([c["R"]["SLOT"](u, v)]) for u in (source, tag))
+        base = bytes.fromhex(trials["7"]["stop"][1][str(v)])
+        cleared = bytes.fromhex(trials["9"]["remove"][1][str(v)])
+        assert base.count(signal) == cleared.count(signal)
+        assert base.count(marker) == cleared.count(marker) == 384
+        assert base != cleared
+        with pytest.raises(AssertionError):
+            reader["read"](i, base[:-1].hex())
+        with pytest.raises(AssertionError):
+            reader["read"](i, (signal * 2 + base).hex())
+    # Corrupt the full book at an unobserved payer, leaving the two readings alone.
+    row = json.loads(raw)["1/6"]
+    row["cuts"]["7"]["stop"][1]["33363969"] += "00"
+    anchor = reader["M"]["load"](root.parent / "books.json.gz")["1/4"]
+    with pytest.raises(AssertionError):
+        reader["campaign"](row, anchor, 6, c["quotient"]())
+
+
 def test_six_parallel_weak_inputs():
     """Construct the input in 64 dimensions and apply the paper's matrices directly."""
     import numpy as np
