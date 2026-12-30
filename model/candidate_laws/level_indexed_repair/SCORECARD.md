@@ -10,6 +10,8 @@ We grade what follows for observers on the specified law and preparation. The si
 
 ## Calibrations demonstrated on the reference law
 
+The [worked observer comparison](experiments/common_readings/README.md) applies the clock, work ruler, tracer and shared-entropy readings to the same flight and tests the source interpretation.
+
 | Quantity the observers can transfer | Held result | Domain |
 |---|---|---|
 | Microscopic work per source exposure | Eight observers restored all 144 changed readings with one reference source across three single-contact changes. Two independent standards also restored all 24 readings on a connected two-contact exterior. [Work calibration](experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/three/pointer/zero/reciprocal/TRANSFER.md) | Sources funded inside the aperture, counts per repeated recipe on closed cycles. |

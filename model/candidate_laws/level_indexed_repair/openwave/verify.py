@@ -102,6 +102,7 @@ def run():
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/three/pointer/zero/reciprocal/transfer.py",
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/three/pointer/zero/reciprocal/multi.py",
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/three/pointer/zero/reciprocal/ruler.py",
+        "../experiments/common_readings/read.py",
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/three/pointer/zero/reciprocal/retained_pair/read.py",
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/three/pointer/zero/reciprocal/catch_flux/read.py",
         "../experiments/energy_closure/free_modes/refined_ruler/read.py",
