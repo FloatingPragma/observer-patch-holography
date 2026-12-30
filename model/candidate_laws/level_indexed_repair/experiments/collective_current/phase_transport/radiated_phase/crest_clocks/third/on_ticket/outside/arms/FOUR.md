@@ -1,5 +1,7 @@
 # A new bit on each of four payments
 
+[Repeating the purchases in the long apparatus](link/WORK.md) changes the prices. The inequality here applies to the striped opening.
+
 **Pricing only new information still excludes two guide periods for this opening at the exact optical price.** That conclusion assumes a common price floor from the optical comparison. It does not measure the conversion between the two clocks.
 
 This is level-indexed repair v0.1 in bounded Level 202 windows. The final law remains open. [Plan](NEWS.md) · [Local writers](news_runs.py) · [Receipt and price checks](news.py)

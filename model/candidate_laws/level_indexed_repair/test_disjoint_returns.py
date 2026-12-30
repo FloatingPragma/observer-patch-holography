@@ -120,6 +120,10 @@ def test_extending_the_pilot_constrains_mean_interval_only():
     assert upper(8, 16, 0) > floor
 
 
+def test_price_changes_with_the_apparatus():
+    run_path(str(HERE / "link/reprice.py"))["check"]()
+
+
 def test_live_clocks_and_changed_hands():
     run_path(str(HERE / "beat_read.py"))["check"]()
 

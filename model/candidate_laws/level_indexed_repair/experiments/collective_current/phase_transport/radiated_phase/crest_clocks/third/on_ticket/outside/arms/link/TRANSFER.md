@@ -1,5 +1,7 @@
 # Two reports 512 openings apart
 
+**Calibration check.** [Purchases on the actual long apparatus](WORK.md) change the two contact prices. With those readings the count leaves the optical comparison open.
+
 **1945 counts 1,024 pilot marks between the reports.** With a uniform pilot and up to three periods of relative reporting delay this puts the mean source interval at most 2.0078125 pilot periods, including endpoint uncertainty. The [four fresh messages](../FOUR.md) require more than 2.00785 periods at the exact optical price. Those assumptions cannot all hold if the two installations share the same calibration.
 
 This is level-indexed repair v0.1 in a bounded Level 202 apparatus. The final law remains open. [Plan](MEAN.md) · [Native runs](long_run.py) · [Independent count](mean.py)

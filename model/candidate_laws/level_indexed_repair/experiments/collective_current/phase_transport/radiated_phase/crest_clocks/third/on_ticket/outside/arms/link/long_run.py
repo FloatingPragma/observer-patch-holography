@@ -17,8 +17,8 @@ MIRRORS = {62741: R, 62739: R, 62839: B, 62793: B, 63119: P}
 AUX = {m: chart(m)[(chart(m).index(h) + 1) % 3] for m, h in MIRRORS.items()}
 
 
-def acquire(n, width, target, control="plain"):
-    reverse = width == 3
+def acquire(n, width, target, control="plain", *, residents=(), survey=None):
+    reverse = width in (3, 13)
     settings = LAB["source"]("direct")
     for m, h in MIRRORS.items():
         settings[m] = (1, AUX[m]) if m in (62741, 63119) else (2, h)
@@ -29,7 +29,8 @@ def acquire(n, width, target, control="plain"):
     # Include the auxiliary stations before growing the collar. With only
     # the old source set, 62731 can lack a lower-numbered incoming door.
     assert all(n >= 1 for n, _ in settings.values())
-    base, loc = LAB["prepare"](width, target, settings, relays | set(settings), 4, False)
+    filled = relays | set(settings) | set(residents)
+    base, loc = LAB["prepare"](width, target, settings, filled, 4, False)
     advance = GUIDE["advance"]
     periods = {1945: 216 + 2*n, 1930: 36, 422: 36}
     grants = {loc[h]: 1 + 3*k - int(base.stock[loc[h]]) for h, k in periods.items()}
@@ -139,7 +140,10 @@ def acquire(n, width, target, control="plain"):
     assert max(bank.stock[:-1]) <= 1
     for h, ticks in periods.items():
         assert bank.debit[loc[h]] == 3*ticks
-    return TURN["increments"](GUIDE["pages"](base, loc), GUIDE["pages"](bank, loc))
+    readings = TURN["increments"](GUIDE["pages"](base, loc), GUIDE["pages"](bank, loc))
+    if survey is not None:
+        return readings, survey(base, bank, loc, reverse)
+    return readings
 
 
 def check(record):
