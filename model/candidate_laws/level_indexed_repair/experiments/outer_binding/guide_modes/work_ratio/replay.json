@@ -1,0 +1,45 @@
+{
+  "id": "point-drive-work-ratio",
+  "title": "How strongly does one source excite two spatial work modes?",
+  "rows": ["OW-31"],
+  "preparation": "Place a resident at each of 31 line stations and at two side neighbours six positions from the centre. Give one attachment 4,096 single launches, keeping each worker’s door between launches.",
+  "scope": "The two measurements weight paid turns on the line. The row still needs a separation energy and a transition frequency for the same freely bound preparation.",
+  "frames": [
+    {
+      "label": "Calibrate the returners",
+      "substrate": "On a separate run each line station completes 51 full turns. Each occupied side station sends 17 payments back to the line.",
+      "observer": "The two attachments and their side neighbours",
+      "clock": "Each station counts three local issues per full turn",
+      "reading": "The attachments each need 34 fresh grants. This rebate predicts that the even work excess will be between 2.3 and 3 times the odd excess.",
+      "values": [{"label": "Turns per attachment", "value": "51"}, {"label": "Payments returned", "value": "17"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Read the bounded Level 202 guide",
+      "substrate": "Run 4,096 launches from 195 and, on a separate copy, 4,096 from 1091. Let each flight reach a vacant collector.",
+      "observer": "All 31 line stations",
+      "clock": "Each worker counts its witnessed issues through the last capture",
+      "reading": "After a launch campaign from 195 the even and odd excesses are 141.05 and 56.49 weighted turns. Both launch positions meet the predicted ratio.",
+      "values": [{"label": "From 195", "value": "2.497"}, {"label": "From 1091", "value": "2.456"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Repeat on the complete sphere",
+      "substrate": "Use the same two filters at the two attachment sites on the complete Level 3 sphere.",
+      "observer": "The 31 line stations around launchers 485 and 1323",
+      "clock": "Compare the same 4,096 fully collected releases per source",
+      "reading": "Both sources give a larger even excess. The same independently calibrated range contains both ratios.",
+      "values": [{"label": "From 485", "value": "2.492"}, {"label": "From 1323", "value": "2.462"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Empty the two side stations",
+      "substrate": "Repeat all four point campaigns with the same openings, grants and filters. Leave only the two side stations vacant.",
+      "observer": "The line stations and the first collector on each run",
+      "clock": "Read the point campaign through settlement, then buy the collector’s next witnessed job on a copy",
+      "reading": "Both excesses reverse sign on both mountings. From 195 they fall to −492.72 and −562.69. The first collector still needs one more grant to pay its next job.",
+      "values": [{"label": "From 195, even", "value": "−492.72"}, {"label": "From 195, odd", "value": "−562.69"}],
+      "evidence": "README.md"
+    }
+  ]
+}
