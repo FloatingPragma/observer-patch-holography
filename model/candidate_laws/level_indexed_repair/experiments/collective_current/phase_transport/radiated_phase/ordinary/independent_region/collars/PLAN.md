@@ -1,0 +1,7 @@
+# Does the ordinary one-payer response survive a wider region?
+
+**2a and 2b.** Use only the enrolled four-unit opening at home 98126, seed 1490. Widen the absorbing radius from 44 to 48, then 52. Replay the untouched opening, the original four paid contacts, the single 196229→196252 and the full right path. Hold every common stock, ready door, mark, collector and ordering of shared physical payers fixed. Reintroduce each newly available exterior contact in its ordinary physical priority order. Document any change in compact inlet slot at a previously truncated perimeter.
+
+Preserve the same absolute source and release order, true collector holes and detectors 195229, 193823, 193809. Record complete detector, source and bilateral neighbour journals. Compare all three widths to clearance, including equality of every entry for joint versus left terminal payer and right versus untouched. Record the earliest entry a receiver can distinguish, its own clock count, tested source-relative dates and all 2048 original candidate offsets, including clock-short looks. Distinguish the same preparation across widths from matching support for a shared prefix. Count actual payments across each enrolled geometric edge and to genuine collectors and distinguish deliveries to newly admitted payees from those parked at the outer boundary.
+
+The two wider sizes are the complete scope. A stable decision here concerns these bounded openings. This assay of funding and source-dependent work does not itself establish a species.
