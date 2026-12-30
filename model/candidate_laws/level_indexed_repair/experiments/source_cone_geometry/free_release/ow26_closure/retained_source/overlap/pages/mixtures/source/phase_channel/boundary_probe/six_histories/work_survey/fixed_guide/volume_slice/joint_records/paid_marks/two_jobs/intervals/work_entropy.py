@@ -45,6 +45,12 @@ def main():
                 "ordinary 49-72": ((1, 3, 4, 8), Fraction(3)),
                 "early 49-72": ((2, 5, 3, 9), Fraction(1, 2)),
             }[name]
+            # If the common four-state reference is diagonal, this ratio
+            # sets the modular frequency on the 00 <- 10 matrix element.
+            assert Fraction(a, c) == {
+                "ordinary 49-72": Fraction(1, 3),
+                "early 49-72": Fraction(2),
+            }[name]
             entropy = -sum(k / n * log(k / n) for k in inferred)
             print(
                 width,
