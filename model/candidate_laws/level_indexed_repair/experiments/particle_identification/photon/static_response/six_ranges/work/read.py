@@ -99,11 +99,17 @@ def main():
         for mount in MOUNTS:
             blank = cases[f"{mount}/0/0"]
             assert blank["books"] == [""] * 12 and bought_issues(blank, original) == [0] * 6
+            # In a full restored cycle each working door is used equally often,
+            # so one third of all issues per launch is the original exterior rate.
+            restored = squared_ranges(static[mount])
+            rates = [static[mount][j][0] for j in (1, 2, 3)]
+            assert above_massless(restored, rates)[0]
             for n in DOSES:
                 issues = [bought_issues(cases[f"{mount}/{n}/{j}"], original) for j in range(6)]
                 squared = squared_ranges(issues)
                 certify_dimension(squared)
-                rates = [static[mount][j][0] for j in (1, 2, 3)]
+                assert any(squared[0][j] * restored[0][1] != squared[0][1] * restored[0][j]
+                           for j in (2, 3))
                 excluded, upper = above_massless(squared, rates)
                 assert excluded == ((level, mount, n) != ("1", "one", 24))
                 if n == 96:

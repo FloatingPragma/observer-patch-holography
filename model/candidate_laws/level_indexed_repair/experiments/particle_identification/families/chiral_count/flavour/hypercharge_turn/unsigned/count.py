@@ -151,6 +151,14 @@ def main():
     assert Fraction(sum(signed[i] == signed[j] for i, j in pairs), len(pairs)) == 1
     assert same_phase(2, True) == Fraction(5, 9)
 
+    # Independent family draws and fair marginal conjugations can still share
+    # an identity-dependent relative conjugation that forces agreement.
+    shared = (-1, 1)
+    for first, second in product(signed, repeat=2):
+        choices = [(first * bit, second * bit) for bit in shared]
+        assert all(sum(pair[j] for pair in choices) == 0 for j in (0, 1))
+        assert all(first * left == second * right for left, right in choices)
+
     def fringe(p):
         return (1 + 3 * p) / 4
 

@@ -11,6 +11,7 @@ READERS = (
     "photon/polarization/flight_analyser/complementary/passive/late_axes/incidence/levels.py",
     "photon/polarization/flight_analyser/complementary/passive/late_axes/incidence/read.py",
     "energy/rest_pair/optical_x/incident_burst/read.py",
+    "energy/rest_pair/optical_x/incident_burst/levels.py",
     "photon/static_response/mass_support/charged_probe/packet/portable_reading/bank_test/reciprocal/read.py",
     "families/chiral_count/flavour/hypercharge_turn/unsigned/count.py",
     "photon/static_response/six_ranges/work/read.py",
