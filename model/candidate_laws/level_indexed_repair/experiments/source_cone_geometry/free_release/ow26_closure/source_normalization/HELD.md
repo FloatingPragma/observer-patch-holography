@@ -1,0 +1,5 @@
+# Forecast from the width-ten direct-deposit pilot
+
+Keep the three named exterior cashiers and make all three complete one new paid job. Start at the home ending 788146. If its first new grant buys the job, visit 124 then …364114. If two grants are needed, visit …364114 then 124. At each visit supply the minimum grants needed for that cashier’s next actual issue, letting each grant settle fully. On every direct-deposit subset and the fully donor-paid source, predict a bill of six minus the original source count, across both widths. Always visiting 124 second is a control. The rule is selected on the smaller collar and checked on the larger one.
+
+Also test new source formations. Give 2 one or two of the three preparation grants as an ordinary donor, then supply any subset of the other initially vacant source homes directly. Donor 2’s changed door is a possible source of disagreement. Keep and report every held reading with the same cashier identities and ordering rule. Test identical normalized readings even if the working doors fail to reset.
