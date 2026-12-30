@@ -193,6 +193,48 @@ def test_competing_copy_and_all_intake_cases():
     assert not proof["valid"](offers, 3, unique=False)
 
 
+def test_input_count_without_first_door_or_writer():
+    reader = run_path(str(HERE / "fan.py"))
+    base = reader["BASE"]
+    base["check"]()
+    reader["check"]()
+    # The book at 8, including its initial payment, stays hidden.
+    data = reader["load"]()
+    books, _ = data["19/2/0/0"]
+    alone = {str(v): books[str(v)] for v in (3, 19, 21)}
+    reports = reader["panel"](alone)
+    assert sum(r[0] for r in reports.values()) == 3
+    assert reports[19][1] == 1
+    assert reader["combine"](reports) == 2
+    for v in reports:
+        incomplete = dict(reports)
+        incomplete[v] = None
+        assert reader["combine"](incomplete) is None
+
+    # A missing end mark cannot count as a zero.
+    edited = list(alone["21"])
+    edited[3] = bytes(t & ~(6 << 3) for t in bytes.fromhex(edited[3])).hex()
+    alone["21"] = edited
+    assert reader["combine"](reader["panel"](alone)) is None
+
+
+def test_reject_delayed_return_and_disambiguate_false_pilot_count():
+    reader = run_path(str(HERE / "fan.py"))
+    base = reader["BASE"]
+    data = base["load"]()
+    blank = data["31000/changed"][0]
+    genuine = data["31000/0/34/0"][0]
+    for b in (blank, genuine):
+        assert base["readings"](b) == (1, 1)
+    assert reader["combine"](reader["panel"](blank)) == 0
+    assert reader["combine"](reader["panel"](genuine)) == 1
+
+    late, _ = reader["load"]()["3/late"]
+    reports = reader["panel"](late)
+    assert sum(r[0] for r in reports.values()) > 0
+    assert reader["combine"](reports) is None
+
+
 def test_live_clocks_and_changed_hands():
     run_path(str(HERE / "beat_read.py"))["check"]()
 

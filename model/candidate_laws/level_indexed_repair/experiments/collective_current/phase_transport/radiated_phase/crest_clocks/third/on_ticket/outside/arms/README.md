@@ -1,5 +1,7 @@
 # Two groups time the same releases
 
+[Three neighbours count up to four units](INPUTS.md) after changing the first door at 8 defeats both remote pilot counters. The new comparison needs no label on the input.
+
 [Two separately funded clocks](COUNTERS.md) agree on one, two or three pilot payments for every choice of starting doors on their Level 202 preparation. The proof uses the first intake carrying each message and allows a second copy in that intake.
 
 Two waves of fresh messages give [twelve observers a common return interval](CYCLE.md) if delivery times survive order changes and repetition. The [first three messages at observer 0](THREE_DATES.md) and [36 complete-sphere circuits](REVERSALS.md) test the competing claim that each new receipt measures a positive time step.
