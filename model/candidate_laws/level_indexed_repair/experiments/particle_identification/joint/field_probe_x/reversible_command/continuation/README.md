@@ -1,5 +1,7 @@
 # Recovering the incident contribution after the flight has gone
 
+[Two local clocks](return_phase/README.md) recover the same incident reading under a different drive. A calibration restricted to 54 recurring settings gets one of the physical withdrawals wrong. Paid tests on all 81 starting settings resolve the ambiguity.
+
 **On the 1940 preparation, three different exits give the same reading for what entered W.** The later buyers recover the pair **(1, 1)** after subtracting a matched trial in which W parks the surplus. Their two counters use arithmetic modulo 18 and modulo 3. A second instrument reads the same pair using only subsequent entries at N. Both work on the two measured Level 202 collars.
 
 ## 2a and 2b · Follow the same arrival, then change its route
