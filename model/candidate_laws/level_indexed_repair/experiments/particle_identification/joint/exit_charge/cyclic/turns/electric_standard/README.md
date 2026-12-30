@@ -1,6 +1,6 @@
 # Which turn can calibrate electric charge?
 
-**Two different programmes give the same reversible switch on both Level 3 panels.** Repeat BAB three times, or AAABAB twice. From opening 401 both give 447. Repeating either programme twice restores 401. The two panels also agree at the four other initial openings. These readings calibrate the central switch of the operated three-ring instrument. Its proposed use as an electric half-turn gives a different prediction on the two weak lines. [Raw Level 3 records](../returns.json.gz) · [Three-return calibration](../OPPOSITE.md)
+**Two different programmes give the same reversible switch on both Level 3 panels.** Repeat BAB three times, or AAABAB twice. From opening 401 both give 447. Repeating either programme twice restores 401. The two panels also agree at the four other initial openings. These readings calibrate the central switch of the operated three-ring instrument. Its proposed use as an electric half-turn gives a different prediction on the two weak lines. [Raw Level 3 records](../returns.json.gz) · [Three-return calibration](../OPPOSITE.md) · [The same receiver under exchanged drives](../controller_crossover/README.md)
 
 ### What would distinguish the commands? (2a)
 
