@@ -26,8 +26,8 @@ def collect():
                 doors = a.near[12].tolist()
                 a.hand[12] = next(j for j in range(3)
                                   if set((doors+doors)[j:j+3-len(missing)]) == set(doors)-missing)
-                data = LAB["capture"](a, sites, False)
-                assert data == LAB["capture"](a, sites, True)
+                data = LAB["capture"](a, sites, False, keep_endpoints=True)
+                assert data == LAB["capture"](a, sites, True, keep_endpoints=True)
                 if len(missing) < 2:
                     first = next(iter(missing), 0)
                     known = controls[str(level)]["rows"][f"1477/{detour}/{first}/0"]

@@ -138,7 +138,35 @@ def test_work_legs_and_clock_on_the_weighed_cut():
     assert relative[0] <= Fraction(1, 3) <= relative[1]
 
 
-@pytest.mark.parametrize("name", ["remote_check", "clock_read", "page_read", "positive_read"])
+def test_loss_must_leave_the_reported_step_short_and_later_marks_one_behind():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(folder / "vacancy_read.py"))
+    intakes = [[(7, 0), (33, 0), (65, 0)]] * 6
+    marks = [m for m in (3, 5, 8, 11, 14, 17) for _ in range(3)]
+    assert reader["zero"](intakes, marks) == 2
+    marks[6] = 9
+    with pytest.raises(AssertionError):
+        reader["zero"](intakes, marks)
+
+
+def test_quiet_path_requires_both_originals_even_when_the_credits_agree():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(folder / "vacancy_read.py"))
+    sample = reader["load"]()["4"]
+    chart = {int(h): row for h, row in sample["chart"].items()}
+    words = sample["rows"]["1477/0/25/0"]["words"]
+    assert reader["compare"](512, chart, words)
+    # The receipt at 0 from 1025 carries a different label on every turn.
+    tape = bytes.fromhex(words["0"])
+    words["0"] = bytes(x ^ 8 if (x & 7) == 5 else x for x in tape).hex()
+    with pytest.raises(AssertionError):
+        reader["compare"](512, chart, words)
+
+
+@pytest.mark.parametrize("name", [
+    "remote_check", "clock_read", "page_read", "positive_read",
+    "vacancy_read", "dose_read", "dose_extent",
+])
 def test_witness_books(name):
     folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
     run_path(str(folder / f"{name}.py"))["main"]()

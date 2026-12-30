@@ -28,16 +28,24 @@ def opening(level, seed, detour, first, spare):
     return a, sorted({*doors, 0, 4, t+1, 2*t+1, 2*t+6, 2*t+3, 2*t+24})
 
 
-def capture(a, sites, reverse):
+def capture(a, sites, reverse, *, keep_endpoints=False):
     b = P.Settlement(a).advance(reverse=reverse)
     assert b.settled and (b.stock[a.active] == 1).all()
     digest = sha256()
     for array in (b.start, b.tape, b.page, b.front, b.known, b.direct, b.first,
                   b.offer, b.ack):
         digest.update(memoryview(array).cast("B"))
-    return dict(words={str(u): b.words(u)[:48].tobytes().hex() for u in sites},
-                peer=b.front[0, :min(24, int(b.credit[0]))].tolist(),
-                events=len(b.tape), sha256=digest.hexdigest())
+    row = dict(words={str(u): b.words(u)[:48].tobytes().hex() for u in sites},
+               peer=b.front[0, :min(24, int(b.credit[0]))].tolist(),
+               events=len(b.tape), sha256=digest.hexdigest())
+    if keep_endpoints:
+        row["ends"] = {str(u): dict(tape=b.words(u).tobytes().hex(),
+                                    pages=b.page[u].tolist(), marks=b.known[u].tolist())
+                       for u in (0, 7, 4)}
+        for side, u in enumerate((0, 7)):
+            row["ends"][str(u)]["peer"] = b.front[side, :int(b.credit[u])].tolist()
+        row["paired"] = {s: getattr(b, s).tolist() for s in ("direct", "first", "offer", "ack")}
+    return row
 
 
 def collect():
