@@ -1,0 +1,9 @@
+# What a later reading can recover about a stopped input
+
+Follow-up to the reversible command, designed after the singleton responses were known. Use the same two Level 202 mountings on the 1940 flight after N receives its seventh transfer along the route. Park the input, commission the four workers N,W,P,Z to the same ready doors and hold the six buyers passive. All workers have one resident. Use either of the two inverse commands or the untouched comparison. Keep the work bills and restore every commissioning payout.
+
+**1.** Test a local conserved reading modulo three. Give the centre and all six exterior arrivals weight one and a leaf zero. Start the centre pointing at W, leaves pointing inward. With k the number of subsequent issues modulo three, test whether H = k(N) − k(W) − k(P) − k(Z) records the difference between N funding and total admissions. Keep the guide's own contribution separate.
+
+**2a and 2b.** Withhold the prelude from the decoder. Compute the ordered list of exterior buyers of successive unit inquiries at N after clearance. Test whether four suffice to measure H. Exhaust fixed shorter choices of donor and compare total counts alone. On the same exposures ask when N's own unsegmented inquiry word distinguishes H, allowing no inference from a silent interval. Compare a separately purchased batch with serial clearances. Every active address and its six passive recipients are fixed before reading.
+
+The small enumeration predicts that W+P+2Z and 2N+2Z have identical raw exterior intake books for all three command choices but a different retained reading. Test these loads directly as ordinary additions to the fixed mounting. Include each singleton, no load, and one of each. The loads use the physical pockets on a stopped apparatus. They do not assert that the one original travelling unit split into four. Classify the exact measurement, the preparation cost, and the assumption needed to call it electric charge.

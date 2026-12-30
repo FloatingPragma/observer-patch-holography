@@ -25,6 +25,7 @@ def capture(
     emitter_suffixes=None,
     clock_path=None,
     allow_censored=False,
+    after_shot=None,
 ):
     from continuation import reserve, advance_reserved
 
@@ -273,6 +274,10 @@ def capture(
                         "retired": retired,
                         "closing_bids": bids(bank),
                     }
+                    if after_shot is not None:
+                        rows[f"{e}/{launch}"]["after_shot"] = after_shot(
+                            initial, fire, bank, c, v, reg, loc, words, clock, bids
+                        )
                     if survey:
                         rows[f"{e}/{launch}"]["survey"] = survey_data
             trials[arm] = {

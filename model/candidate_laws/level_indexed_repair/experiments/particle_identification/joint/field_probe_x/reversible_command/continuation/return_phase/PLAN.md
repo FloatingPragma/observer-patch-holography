@@ -1,0 +1,7 @@
+# Can two named observers read a repeated phase from their own records?
+
+**1, 2a and 2b.** Take the same four-worker detector after the seventh contact of the 1940 preparation, aligned by paid turns. Give it the shortest nonnegative admission string for each of its 54 reachable responses. Clear each input separately. Then drive Z alone with 36 identical grants, clearing each time. Compare results on both physical Level 202 mountings. No signal labels, crossing order between observers, or individual inquiry delimiters may enter a decoder. Compare the first 24 entries at Z and first 18 at N against the next equal-length words. A supplied common starting cut is allowed.
+
+The finite star predicts that Z reads 36 different local words and loses the distinction between W and P. N should resolve that distinction but miss W+P versus 2N. Their paired books should recover all 54 responses. The Z cycle should shift by two admissions both for N against Z and for W+P against 2N. Compare the local shifts when both latter preparations also include two extra Z grants. Repeat the test at the real W entry with three choices of N exit, leaving the hands untouched and controlling by withdrawal at W. Compare how many local issues and receipts actually accompany a common phase increment.
+
+The drive is supplied. Any periodicity on this test is a recurrence under those purchases. A free electromagnetic oscillation or a proper-time particle clock would require further evidence.

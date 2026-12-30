@@ -2,6 +2,8 @@
 
 Observer 160 recorded **2 arrivals in 12 launches** with apertures A and C open. A single fixed complex amplitude from each mouth into one detected mode, calibrated on the three singles and the other two pairs, predicts **0 or 4**. The detector resolved both predictions in separate controls. Each fraction is the exact rate over the twelve equally enrolled, deterministic preparations. This tests whether one phase-stable output can reproduce those rates. [Held comparison](PLAN.md) · [Bilateral books](books.json.gz) · [Independent readings](readings.json)
 
+[Delayed shutters](late_choice/README.md) reproduce every paid word when the choice follows the source payment. The same records show how 13 earlier hit bits can imitate a phase contrast if the test holds the shutter setting fixed between launches.
+
 ## 2a · The held reading
 
 On the [six-entrance Level 202 guide](../angular_aperture/README.md), fund the same source 1940 once for each of six sector settings and two circulation senses. The first payment is always 1940→2035. The three tested mouths A, B and C are stations 2011, 2030 and 2019. The other three mouths stay closed. An independent vacancy at 2038 absorbs one approach to each tested mouth. Each open mouth forwards a single arrival. A closed mouth retains it. These are separate sharp route preparations with equal enrollment.

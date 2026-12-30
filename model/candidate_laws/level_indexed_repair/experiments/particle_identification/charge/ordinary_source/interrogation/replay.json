@@ -1,0 +1,88 @@
+{
+  "id": "question-the-arrived-source",
+  "rows": [
+    "OW-01",
+    "OW-12"
+  ],
+  "title": "Can an observer identify the source after the flight has ended?",
+  "preparation": "On matched copies of the same settled Level 5 sphere, release one grant at donor 0, 4, 2 or 10. Follow the paid contacts until observer 2330 pays the collector.",
+  "scope": "Passive records during the original flight and fresh, paid inquiries after absorption. The source signs are separately calibrated residues modulo three.",
+  "frames": [
+    {
+      "label": "Pool the records during flight",
+      "substrate": "Follow one paid surplus on each preparation. Stop when 1574 receives the shared payment on its own credit 2320.",
+      "observer": "Every observer within 41 working contacts pools its paid words, holding, ready door and own admission. The positive, opposite and zero sources 0, 4 and 2 give identical records.",
+      "clock": "A witness 45 working contacts away, observer 4097, reads its own change in door. Its readings for the three sources are +1, −1 and 0.",
+      "reading": "The other positive donor, 10, gives zero at 4097. This particular distant witness distinguishes three histories but misses the second positive source.",
+      "values": [
+        {
+          "label": "Indistinguishable neighbourhood",
+          "value": "41 contacts"
+        },
+        {
+          "label": "4097 on positive donors 0 / 10",
+          "value": "+1 / 0"
+        }
+      ],
+      "evidence": "../moving_region/README.md"
+    },
+    {
+      "label": "Give the final payer a new question",
+      "substrate": "The four original flights have the same last 323 payments. After absorption, give observer 2330 one fresh grant per inquiry and let it clear.",
+      "observer": "Donors 0 and 4 give 2330 identical words on its first 320 inquiries. On inquiry 321 it receives one payment for donor 0 and two for donor 4.",
+      "clock": "Entry 770 after the original flight is a signed issue for donor 0 and a signed receipt for donor 4. Both outcomes are positive events on 2330’s own book.",
+      "reading": "The other positive donor and the zero donor also give two returns on this inquiry. The number distinguishes two preparations without serving as a portable sign meter.",
+      "values": [
+        {
+          "label": "Original / opposite source",
+          "value": "1 / 2 returns"
+        },
+        {
+          "label": "Other positive / zero source",
+          "value": "2 / 2 returns"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Reverse the order of the purchases",
+      "substrate": "On matched openings, give 2330 its 320 or 321 inquiry grants first. Then launch the original source. Also purchase the two batches without any source.",
+      "observer": "The reverse-order source brings 2330 one return after 320 prior grants for either donor. After 321 grants it brings two for donor 0 and three for donor 4.",
+      "clock": "Complete each batch before funding the next. The counted events are intake payments at 2330.",
+      "reading": "Subtracting the 320-grant return from the 321-grant return and adding the blank inquiry’s zero predicts the held counts one and two. This probes the trace left after absorption.",
+      "values": [
+        {
+          "label": "Reverse order, 320 grants",
+          "value": "1 / 1"
+        },
+        {
+          "label": "Reverse order, 321 grants",
+          "value": "2 / 3"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Reverse a paid current while the catch is still present",
+      "substrate": "Pause each of the four original releases on observer 1574’s receipt 2320. Keep the deposited unit there or park it. On matched copies, fund a 1573→834 payment, the reverse payment, or the idle control.",
+      "observer": "With the unit present, 1574 completes its next three jobs for one fresh grant in the forward setting and two in reverse. Parking the unit raises those bills to two and three.",
+      "clock": "The signed source payment precedes the three priced jobs in 1574’s stopped-flight trial. All four donors give the same bills over 24 trials.",
+      "reading": "Both the paid current and the caught unit change a bill by one. The forward–reverse difference is identical with the unit parked, so this measurement gives zero source-dependent response for either sign and for the zero donor.",
+      "values": [
+        {
+          "label": "Forward / reverse, catch present",
+          "value": "1 / 2 grants"
+        },
+        {
+          "label": "Forward / reverse, catch parked",
+          "value": "2 / 3 grants"
+        },
+        {
+          "label": "Change in reversal contrast",
+          "value": "0 on all four"
+        }
+      ],
+      "evidence": "../caught_response/README.md"
+    }
+  ]
+}

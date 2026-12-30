@@ -29,3 +29,5 @@ One common timing account fits every signed dependency. Give a receiver’s moto
 Run `python -IBS read.py` and `python -IBS angle.py` here. In the reference simulator environment replay `python -IB acquire.py` once for each choice of receiver (default or `--second`) and one more time for each with `--survey` to reproduce the angle acquisitions. [Forecast and change of emitter after a failed return](PLAN.md)
 
 A [third receiver](held_receiver/README.md) subsequently returned the door and 9-to-11 mark change predicted from separate guide purchases. The [five-station survey](source_plane/README.md) tests the radial reading at the first two receivers against each emitter's own work distances.
+
+The receivers also compare the [source flash and science signal](flash_reference/README.md) with their native incoming doors. They hear the same source on several doors as the guide evolves.
