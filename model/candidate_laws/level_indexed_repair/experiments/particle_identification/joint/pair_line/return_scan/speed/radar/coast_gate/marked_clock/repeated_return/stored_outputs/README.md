@@ -25,4 +25,14 @@ Let each directly illuminated side receiver certify net incident radiative energ
 
 The empty banks and the shutdown control account for every native unit exported. A detector that uses incoming signals to release physical energy from the mounting could still give the same bills. B additionally needs an energy balance across J. A positive net radiative lower bound, or a finite theorem forcing it from the calibrated work on this same preparation, would make the thresholds usable for particle identification. The measured work alone leaves the photon energy and X’s mass open.
 
+### A recoil test without an absolute unit or a perfectly free target
+
+Use one lab frame. Let $U$ be an independently measured **upper** bound on the energy minus forward momentum (in energy units, $E-cp_\parallel$) supplied by the incident beam and the guide together over the entire exposure. A collinear photon beam supplies zero of this component. Each side bank must separately certify at least $4095w$ of radiant energy from X. With a surviving massive target initially at rest, the budget then requires
+
+$$Mc^2 > 10{,}710w-U.$$
+
+An independent upper bound on $Mc^2/w$ and an upper bound on $U/w$ can therefore test the interpretation using dimensionless ratios alone. If B also certifies $4095w$ from actual backward photons, the coefficient becomes 18,900. These comparisons require the same physical frame, bearing calibration and bounded detector contributions specified above. [Finite budget and material-support control](GuideBudget.lean)
+
+Measuring zero work supplied by the guide would leave its impulse open. For example, let an incoming photon of energy $e$ along $\hat z$ leave with the same energy along $\hat d$, with the target still at rest. A support delivering momentum $\mathbf K=(e/c)(\hat d-\hat z)$ supplies exactly the missing momentum. A finite material support starting with momentum $+\mathbf K/2$ and ending at $-\mathbf K/2$ has exactly the same kinetic energy at both endpoints. Its momentum transfer still supplies the required component of the budget. This is a kinematic alternative on the measured directions. It specifies the independent guide measurement that would distinguish it.
+
 Run `python3 -IBS read.py` to read the signed records and `python3 -IB acquire.py` in the native environment to repeat both collar comparisons. [Acquisition](acquire.py)

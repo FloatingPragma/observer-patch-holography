@@ -1,0 +1,11 @@
+{
+  "id": "ordinary-pulse-survey",
+  "title": "Do ordinary openings imitate the travelling pulse?",
+  "rows": ["OW-03", "OW-30"],
+  "preparation": "Keep the same three physical receivers, payers and decision rule. Replace the four prepared stripes with four units at every working register. Test 16 fixed first-door seeds in one region.",
+  "scope": "The first seven untreated clock readings have a local proof on matching complete spheres. The later search uses a bounded region with absorbing exits. Its overlapping windows do not give independent events or a sphere-wide occurrence rate.",
+  "frames": [
+    {"label":"Keep the detector fixed","substrate":"On prepared traffic a source within two contacts sends a pulse. On ordinary initial traffic every nearby worker has enough to pay all three doors on each early visit.","observer":"The three receivers detect the prepared pulse at local ticks 2/3, 4/5 and 6/7. Each untreated ordinary receiver reads +1 throughout its first seven ticks.","clock":"The clock is a receipt from the same named neighbour in both preparations.","reading":"The fixed arrival reading distinguishes the preparations. All sixteen ordinary openings have enough clock marks to test the early prediction.","values":[{"label":"Ordinary early matches","value":"0 of 16"},{"label":"Positive prepared control","value":"All three receivers"}],"evidence":"README.md"},
+    {"label":"Search later clock records","substrate":"Scan local tick offsets 0 through 2047, retaining only offsets that all three receivers can resolve.","observer":"Each receiver has individual crest–trough matches. No offset gives all three matches at the prescribed relative dates.","clock":"Among 32,768 enrolled offsets, 13,988 have the three complete readings. The remaining 18,780 lack sufficient clock records.","reading":"A single local match occurs on untreated ordinary traffic. This experiment leaves the abundance of a causally transported excitation in other regions open.","values":[{"label":"Individual matches by receiver","value":"89, 102, 133"},{"label":"Three-receiver matches","value":"0 in 13,988 complete looks"}],"evidence":"README.md"}
+  ]
+}

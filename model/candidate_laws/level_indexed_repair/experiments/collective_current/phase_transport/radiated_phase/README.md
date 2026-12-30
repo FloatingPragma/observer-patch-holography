@@ -40,3 +40,7 @@ At radius 44 the two outer windows extend 47 and 51 contacts. They agree byte fo
 Run `python3 -IBS read.py` here for the archive and finite checks. To repeat the 110 native exposures to settlement, run `python3 -B acquire.py` and repeat with `--wide`, `--train` and `--long`. Each command checks its complete acquired bytes against the corresponding archive.
 
 The [finite support proof](support/README.md) now establishes the held pulse on every complete Level 202 sphere with the enrolled local opening. On those same receiver records, [a single clock brackets the two outer crests](chronology/README.md). The receivers also [buy work at the crest and hold one payment at the middle station](capture_work/README.md), then [price the distance between their stations](work_ruler/README.md).
+
+On [ordinary traffic with four units per working register](ordinary/README.md), a single receiver can imitate a crest and trough. None of 13,988 complete comparisons in one bounded region gave the predicted three-receiver sequence.
+
+At 62737 the pulse temporarily changes which neighbour receives the next payment. Over the full passage every contact carries the same number of payments as the blank. At the crest, 62832 can spend the third incoming payment on a return job to 62737. [Redemption and directional withdrawal](payable_work/README.md) [Directional payments, six exterior observers and single-source controls](paired_traffic/README.md)
