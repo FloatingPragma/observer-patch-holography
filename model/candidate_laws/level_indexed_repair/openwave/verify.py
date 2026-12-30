@@ -9,6 +9,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 
 
+WORK_CHART = "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart"
 SIGNED_RETURN = "../experiments/particle_identification/joint/exit_charge/return_clock"
 
 
@@ -21,6 +22,12 @@ def run():
     for script in (
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/single_source/read.py",
+        "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/two_sources/read.py",
+        "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/extended_pickup/clock/free_return/recurrence/read.py",
+        "../experiments/particle_identification/energy/rest_pair/electric_bridge/read.py",
+        "../experiments/particle_identification/energy/rest_pair/electric_bridge/redeem.py",
+        "../experiments/particle_identification/energy/rest_pair/electric_bridge/secondary_meter.py",
+        "../experiments/particle_identification/families/production/two_photons/common_vertex/interior_receipts/read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/extended_pickup/read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/extended_pickup/redeem.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/extended_pickup/clock/read.py",
@@ -56,6 +63,22 @@ def run():
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/relay.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/source_meter/transfer/forecast.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/source_meter/transfer/read.py",
+        f"{WORK_CHART}/displaced_input/forecast.py",
+        f"{WORK_CHART}/displaced_input/read.py",
+        f"{WORK_CHART}/displaced_input/treated_ruler/forecast.py",
+        f"{WORK_CHART}/displaced_input/treated_ruler/read.py",
+        f"{WORK_CHART}/displaced_input/treated_ruler/passage/forecast.py",
+        f"{WORK_CHART}/displaced_input/treated_ruler/passage/read.py",
+        f"{WORK_CHART}/turnaround/forecast.py",
+        f"{WORK_CHART}/turnaround/read.py",
+        f"{WORK_CHART}/turnaround/nested_clocks.py",
+        f"{WORK_CHART}/source_meter/source_profile/forecast.py",
+        f"{WORK_CHART}/source_meter/source_profile/read.py",
+        f"{WORK_CHART}/source_meter/source_profile/exterior_flights/forecast.py",
+        f"{WORK_CHART}/source_meter/source_profile/exterior_flights/read.py",
+        f"{WORK_CHART}/source_meter/source_profile/continuing/forecast.py",
+        f"{WORK_CHART}/source_meter/source_profile/continuing/read.py",
+        f"{WORK_CHART}/source_meter/source_profile/continuing/survey.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/independent_clock/window_ratio/read.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/independent_clock/window_ratio/passage_speeds.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/independent_clock/window_ratio/reversal/read.py",

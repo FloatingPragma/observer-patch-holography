@@ -1,0 +1,45 @@
+{
+  "id": "two-interior-receipts",
+  "title": "Can two receivers interrupt different outgoing paths?",
+  "rows": ["OW-08", "OW-09"],
+  "preparation": "Two grants meet at observer 33358336 on a bounded Level 202 ring. All other workers have only their resident reserve. The verification includes all 210 meetings in the earlier opposed-source experiment.",
+  "scope": "The experiment resolves carried work and the effect of holding it at each receiver. Identifying photons or electric charge and measuring an energy threshold remain open.",
+  "frames": [
+    {
+      "label": "Read the first two outgoing receipts",
+      "substrate": "Keep the actual meeting and all working doors on opening 216, axis 2. Ordinary service takes two grants to neighbours.",
+      "observer": "The meeting worker records both issues. Receivers 32670721 and 33363969 each see a first receipt from it. All participating books are available for matching paid contacts.",
+      "clock": "The two grants are available on the meeting worker's page 2. The first receiver records the payment on its page 3 and the second on its page 2.",
+      "reading": "Neither receipt can lead to the other through paid contacts and local page order. One available grant cannot cause both in this closed preparation.",
+      "values": [
+        {"label": "Meetings with two such receipts", "value": "63 of 210"},
+        {"label": "Same test, one grant at the vertex", "value": "0 of 210"}
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Hold each branch in turn",
+      "substrate": "Hold the incoming grant at either receiver, both or neither, before the receiver's next issue. Clear the remaining service and measure all six catchers on independent copies.",
+      "observer": "A catcher with a deposit sells its next paid contact for one additional grant. An empty catcher needs two.",
+      "clock": "The hold follows the receipt on page 3 at observer 32670721 or receipt on page 2 at observer 33363969. Each catcher checks the two parties' entries for its sale.",
+      "reading": "Holding 32670721 removes only the sale at 32670726. Holding 33363969 removes only the sale at 32676871. Holding both removes both sales.",
+      "values": [
+        {"label": "Sales at the one-grant price with neither, first, second or both held", "value": "2, 1, 1, 0"},
+        {"label": "After the held grants are restored", "value": "2 in every case"}
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Delay the second release at the source",
+      "substrate": "Repeat every meeting with one grant held at the source until the other has settled. Restore that grant and clear the ring again.",
+      "observer": "At each station, concatenate the signed paid pages before and after the restoration and compare the entire book with immediate release.",
+      "clock": "Only the apparatus logs the intervening hold and restoration. Each working station retains the order of its own paid entries.",
+      "reading": "Every paid word agrees in all 210 meetings. The ordinary books alone cannot establish that both grants were moving at once.",
+      "values": [
+        {"label": "All paid books identical", "value": "210 of 210"},
+        {"label": "Identical among meetings with the interior witness", "value": "63 of 63"}
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}
