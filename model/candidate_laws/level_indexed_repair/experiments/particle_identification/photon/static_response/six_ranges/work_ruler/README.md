@@ -28,3 +28,5 @@ This follows by multiplying on the zero-sum subspace. At distinct non-neighbours
 On the new two-catcher opening the two hit fractions $p$ solve $G_{TT}p=G_{Tj}$, with $T$ the two vacant targets and $j$ the source. Harmonic balance away from the targets and the two unit boundary readings give this equation; a whole turn at each working door removes any sampling correction. [Paid first-hit derivation](../../target_work/README.md)
 
 This closes the connection between the bilateral range survey and a separately bought microscopic job on these guides. Both budgets and the contact calibration are explicit. For OW-20 and OW-26, an electric test charge, a physical radius and a prediction for free acceleration still require measurements on their respective preparations.
+
+A [cross-check on the range team’s batched purchases](batch_control/README.md) shows how the restored single-grant calibration changes when an initially vacant neighbour accumulates receipts and pays back during a batch.
