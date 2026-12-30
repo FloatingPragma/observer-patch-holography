@@ -35,3 +35,7 @@ A reversible sign reference and a product-sensitive, direction-dependent reading
 [Prospective comparisons](PLAN.md) · [Bilateral records](books.json.gz) · [Reader](read.py) · [Acquisition](acquire.py). Run `python3 -IBS read.py` for the cold check. With the native dependencies, `python3 -IB acquire.py` repeats the complete runs on both collar widths and both incoming priorities.
 
 [Changing the order of four commands](weak_test/README.md) leaves the fixed pointer response unchanged. Feedback from one local payee reproduces all twelve tetrahedral turns even with the arrival parked.
+
+[Which signal can two equal readings reproduce?](EQUAL_PARTS.md) On this pointer one true payment has no equal additive parts, while another permits both measured pairs 4 + 4 and 76 + 76. Two whole composite readings fix a fractional class in the reference unit; a held two-component reading distinguishes the three signed assignments.
+
+[Recovering the pointer on C’s own clock](LOCAL_READOUT.md). With an unknown starting position on the calibrated cycle, 182 successive paid issue/receipt bits suffice. Two fresh equal-cost preparations agree through entry 181 and differ on entry 182.

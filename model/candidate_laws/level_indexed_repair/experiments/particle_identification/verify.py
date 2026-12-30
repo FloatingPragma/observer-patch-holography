@@ -41,6 +41,11 @@ READERS = (
     "charge/ordinary_source/phase_subdivision/common_catch/after_intake/read.py",
     "charge/ordinary_source/phase_subdivision/common_catch/code.py",
     "charge/transfer/second/extension/continuous/whole_current/matched_intake/working_phase/weak_test/read.py",
+    "charge/transfer/second/extension/continuous/composition/boundary_work/read.py",
+    "charge/transfer/second/extension/continuous/whole_current/matched_intake/working_phase/read.py",
+    "charge/transfer/second/extension/continuous/whole_current/matched_intake/working_phase/parts.py",
+    "charge/transfer/second/extension/continuous/whole_current/matched_intake/working_phase/local_phase.py",
+    "charge/transfer/second/extension/continuous/whole_current/matched_intake/product_exchange/read.py",
     "charge/transfer/second/extension/continuous/whole_current/returns/read.py",
     "charge/transfer/second/extension/continuous/whole_current/returns/paired.py",
     "charge/transfer/second/extension/continuous/light/causality/check.py",
@@ -838,6 +843,10 @@ ACQUISITIONS = (
     "charge/transfer/second/run.py",
     "charge/transfer/second/extension/region.py",
     "charge/transfer/second/extension/continuous/whole_current/matched_intake/working_phase/weak_test/acquire.py",
+    "charge/transfer/second/extension/continuous/whole_current/matched_intake/working_phase/acquire.py",
+    "charge/transfer/second/extension/continuous/whole_current/matched_intake/working_phase/local_acquire.py",
+    "charge/transfer/second/extension/continuous/whole_current/matched_intake/product_exchange/acquire.py",
+    "charge/transfer/second/extension/continuous/whole_current/matched_intake/actuator_control/audit.py",
     "charge/transfer/second/extension/continuous/whole_current/returns/acquire.py",
     "charge/transfer/second/extension/continuous/light/causality/native.py",
     "charge/transfer/second/extension/continuous/light/rails/acquire.py",
@@ -975,6 +984,7 @@ if __name__ == "__main__":
         replay("charge/return/run.py", "--held")
         replay("charge/loop/native.py", "--within")
         replay("charge/transfer/second/extension/continuous/whole_current/matched_intake/acquire.py", "--anchors")
+        replay("charge/transfer/second/extension/continuous/whole_current/matched_intake/working_phase/acquire.py", "--equal-parts")
         replay("charge/two_originals/one_detector/two_rates/acquire.py", "--periodic")
         replay("charge/two_originals/one_detector/two_rates/acquire.py", "--slow")
         replay("charge/two_originals/one_detector/two_rates/acquire.py", "--held")

@@ -39,7 +39,10 @@ PROBES = {
 }
 
 
-def collect(width, reverse):
+def collect(width, reverse, programs=None):
+    standard = programs is None
+    if standard:
+        programs = PROBES
     base, ids, _ = PREP["FLIGHTS"]["apparatus"](width, reverse, None)
     from engine import FIELDS, View, native
 
@@ -57,7 +60,11 @@ def collect(width, reverse):
 
     def replay(name, program):
         card = cards[name]
-        size = 540 if program == "cycle" else 50
+        size = (
+            540
+            if program == "cycle"
+            else max(50, 3 * len(programs.get(program, ())) + 9)
+        )
         b = P.reserve(base, {ids[u]: size for u in (V, A, B, *STRIP, *SOURCES)})
         view = View(*(getattr(b, f).ctypes.data for f in FIELDS))
 
@@ -165,7 +172,7 @@ def collect(width, reverse):
             emitter_setup=emitter_setup,
             pulses=[],
         )
-        for pulse in [None] * 144 if program == "cycle" else PROBES.get(program, ()):
+        for pulse in [None] * 144 if program == "cycle" else programs.get(program, ()):
             if pulse is None:
                 grant(C)
                 entries, start = [], C
@@ -190,27 +197,44 @@ def collect(width, reverse):
         priority={
             u: [names.get(int(k)) for k in base.a.priority[ids[u]]] for u in roster
         },
-        calibration={s: replay("direct", s) for s in ("cycle", "other-sites")},
-        cases={k: {s: replay(k, s) for s in PROBES} for k in MENU},
+        calibration={}
+        if not standard
+        else {s: replay("direct", s) for s in ("cycle", "other-sites")},
+        cases={
+            k: {s: replay(k, s) for s in programs}
+            for k in (MENU if standard else ("AA",))
+        },
     )
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true")
+    parser.add_argument(
+        "--equal-parts",
+        action="store_true",
+        help="test equal halves and three-component sums",
+    )
     args = parser.parse_args()
     assert __debug__
+    programs = (
+        run_path(str(HERE / "parts_program.py"))["programs"]()
+        if args.equal_parts
+        else None
+    )
     result = {}
     for reverse in (False, True):
-        first = collect(4, reverse)
-        assert first == collect(7, reverse)
+        first = collect(4, reverse, programs)
+        assert first == collect(7, reverse, programs)
         result[int(reverse)] = first
     raw = json.dumps(result, sort_keys=True, separators=(",", ":")).encode()
-    path = HERE / "books.json.gz"
+    path = HERE / ("parts.json.gz" if args.equal_parts else "books.json.gz")
     if args.record:
         with path.open("xb") as f:
             f.write(gzip.compress(raw, mtime=0))
     assert gzip.decompress(path.read_bytes()) == raw
     print(
-        "All six intakes, calibrated cycle and real external pulses agree at both widths."
+        "Equal-part preparations and their combined payments agree at both widths."
+        if args.equal_parts
+        else "All six intakes, calibrated cycle and real external pulses agree at both widths."
     )

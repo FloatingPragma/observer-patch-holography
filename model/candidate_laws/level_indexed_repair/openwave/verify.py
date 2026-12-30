@@ -103,6 +103,8 @@ def run():
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/composition/boundary_work/read.py",
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/matched_intake/product_exchange/read.py",
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/matched_intake/working_phase/read.py",
+        "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/matched_intake/working_phase/parts.py",
+        "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/matched_intake/working_phase/local_phase.py",
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/admission.py",
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/directions.py",
         "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/paid_carry/read.py",
