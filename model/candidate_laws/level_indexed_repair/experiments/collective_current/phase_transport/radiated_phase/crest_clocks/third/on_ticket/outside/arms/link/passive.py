@@ -32,10 +32,8 @@ def detour(start, end, used):
     return ()
 
 
-def lines(length):
-    short, first = LAB["lines"](True)
+def extend(short, length, used):
     second = [short[0]]
-    used = {*short, *first, *LAB["SOURCE"], *LAB["guide_sites"](), 63201}
     i, remaining = 0, length - len(short)
     while i + 1 < len(short):
         if remaining and 30 <= i < len(short)-4:
@@ -48,10 +46,19 @@ def lines(length):
         i += 1
         second.append(short[i])
     assert not remaining
-    return first, tuple(second)
+    return tuple(second)
 
 
-def acquire(branches, name, swap, width, reverse):
+def lines(length, resident):
+    short, first = LAB["lines"](True)
+    used = {*short, *first, *LAB["SOURCE"], *LAB["guide_sites"](), 63201}
+    second = extend(short, length, used)
+    if resident:
+        first = extend(first, length + 6, used)
+    return first, second
+
+
+def acquire(branches, name, swap, width, reverse, resident):
     stations = {1945, 1950, 63201, *LAB["SOURCE"]}.union(*branches)
     for _ in range(width):
         stations |= {v for u in stations for v in chart(u)}
@@ -67,7 +74,7 @@ def acquire(branches, name, swap, width, reverse):
             stock[loc[u]] = 1
             hand[loc[u]] = chart(u).index(v)
     # First 63206 pays the junction back. It then faces the long route.
-    settings = LAB["source"](name) | {63201: (2, 63206), 63206: (1, 63201), 1945: (0, 1950)}
+    settings = LAB["source"](name) | {63201: (2, 63206), 63206: (1, 63201), 1945: (int(resident), 1950)}
     for u, (n, v) in settings.items():
         stock[loc[u]] = n
         hand[loc[u]] = chart(u).index(v)
@@ -77,16 +84,17 @@ def acquire(branches, name, swap, width, reverse):
     return LAB["GUIDE"]["pages"](bank, loc)
 
 
-def replay(create):
+def replay(create, resident):
     runs = {}
-    paths = {str(n): lines(n) for n in LENGTHS}
+    lengths = (389, 391, 393) if resident else LENGTHS
+    paths = {str(n): lines(n, resident) for n in lengths}
     for length, name, swap in product(paths, ("direct", "one", "two"), (0, 1)):
         args = paths[length], name, swap
-        books = acquire(*args, 2, False)
-        assert books == acquire(*args, 3, True)
+        books = acquire(*args, 2, False, resident)
+        assert books == acquire(*args, 3, True, resident)
         runs[f"{length}/{name}/{swap}"] = books
     raw = json.dumps(dict(paths=paths, runs=runs), sort_keys=True, separators=(",", ":")).encode()
-    file = HERE / "passive.json.xz"
+    file = HERE / ("resident.json.xz" if resident else "passive.json.xz")
     if create:
         with file.open("xb") as out:
             out.write(lzma.compress(raw))
@@ -95,6 +103,6 @@ def replay(create):
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
+    if not __debug__ or set(sys.argv[1:]) - {"--record", "--resident"}:
         raise SystemExit("Enable assertions. Use --record only for initial acquisition.")
-    replay(bool(sys.argv[1:]))
+    replay("--record" in sys.argv, "--resident" in sys.argv)

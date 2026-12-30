@@ -46,6 +46,13 @@ def test_ratio_needs_circuit_closure():
     assert LAB["Circuits"]([{1: 2, 2: -1, 3: -1}]).reduce({1: 1, 3: -1})
 
 
+def test_passive_race_and_an_incomplete_record():
+    reader = run_path(str(HERE / "link/threshold.py"))
+    reader["check"]()
+    with pytest.raises(AssertionError):
+        reader["read"]("040103", False)
+
+
 def test_three_live_transfer_layouts():
     check = run_path(str(HERE / "link/read.py"))["check"]
     for layout in ("single", "double", "bend"):

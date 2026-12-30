@@ -4,6 +4,26 @@
 
 These are bounded Level 202 preparations of level-indexed repair v0.1. The final law remains open. [First plan](PLAN.md) · [Three routes](ROUTES.md) · [Two lines](SECOND.md) · [Two order comparisons](ORDER.md)
 
+## One receiver without a pilot
+
+**One resident unit lets 1945 predict the guide count from a single book.** In a new set of 36 preparations, the native law settles the entire bounded patch without further grants, collection, holds or a pilot. The prepared routes and initial holdings are still supplied. [Empty receiver plan](PASSIVE.md) · [Resident plan](RESIDENT.md) · [Native run](passive.py) · [Reader](threshold.py)
+
+A rotating junction at 63201 sends an opening payment to 63206 and gets it back. Together with the first report from 63112 this funds a payment back to 63112 and a first signal through 63152. The next report goes through 63206. Each intermediate station on both routes starts with a resident and points along the route, except for the first turn at 63206. The reader checks every forward payment. The first path ends at 1922 and the second at 1932. Both pay 1945.
+
+With 395 stations on each path and an empty receiver, all three cases give the same book. Shortening the second path by six and then eight stations makes the **two** orders together distinguish the three cases across preparations.
+
+With a resident, keep the difference at six. The second report reaches 1945 two transfers early, in the same intake or two transfers late. If only one arrives, the next opportunity forces an issue to 1950. If both arrive together, both receipts precede that issue. This follows from the one-unit reserve and ordinary service. Only the following entries are needed.
+
+| First two receipts at 1945 | Position of the issue to 1950 | Predicted marks in the powered comparison |
+| --- | --- | ---: |
+| 1932 then 1922 | Between them | 2 |
+| Either order | After both | 3 |
+| 1922 then 1932 | Between them | 4 |
+
+The prediction holds on all 18 resident trials, with lengths (395, 389), (397, 391) and (399, 393), either priority and all three source routes. Each is compared with both guides. The books at 62737, 62742 and 62832 agree with the corresponding powered trials and 63112 agrees through the two reports. The passive observer reads a threshold in a prepared race. Its own receipt count is two in all three cases. No conversion to proper time follows.
+
+Run `python -IBS threshold.py`, then with native dependencies run `python -IB passive.py` and `python -IB passive.py --resident`. Both collars and opposite service enumeration must agree.
+
 ## 2a · What the clock reads
 
 In a single run, 1950 launches a unit on a [returning guide](../../../../../../../../../particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/README.md). Observer 1945 pays the pilot marks that 1950 counts. It also receives two reports about another exchange. Count how often 1945 pays 1950 between those reports. No service dates, work prices or optical data enter the count.
@@ -47,3 +67,5 @@ Run `python -IBS read.py` for the [record checks](read.py). With native dependen
 | [One line](books.json.gz) | `400dcd2515c1aeb802b0924e5e976e45ae09d6e633247b9af6fae537ef161fe2` |
 | [Two lines](second.json.gz) | `7590a7e558bc6613f7b585e2614379cdf1cbf6f95b2d7559c2284ab8a7a6fc6e` |
 | [Order comparison](order.json.xz) | `bdbbaef7e7e39a7f1eacd1d527f25eef6976d2aa5039ae0b6bb01cb97bc32dc8` |
+| [Empty receiver](passive.json.xz) | `92274bca002b5bc0d8132829d29706724034891e270fd9b0f163c8a8baee52e7` |
+| [One resident](resident.json.xz) | `93282058758880577acc822c66e2fbd941b6689b2a95962169752fe918fdfa0c` |
