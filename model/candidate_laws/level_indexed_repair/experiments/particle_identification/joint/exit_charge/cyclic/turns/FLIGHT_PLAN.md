@@ -1,0 +1,7 @@
+# Which turn does the incoming payment buy?
+
+**2a and 2b.** On [the earlier optical preparation](../../../../energy/rest_pair/optical_x/mobile_meter/README.md), prepare a switch at 32676876, one transfer after X. Keep X facing its original payee. Use the same six stations as in [the command test](PLAN.md) rotated so W and Y are now donors 2 and 5. Their earlier ring numbers are 0 and 3. Equip both paths on both settings.
+
+On each of the two switch settings, use a cleared survey, one calibrated A or B drive, then another survey. Each drive should cost ten admissions and leave reading 1. Both next commands should cost exactly one. Predict that a release from X supplies that question without a further purchase at the ring. A return from W should leave reading **2**, a return from Y **3**. The late decoder receives only the final survey between paid markers. Check the two pairs separately.
+
+Intercept the incoming unit one payment before its admission at the ring. Withhold it and predict **1**. Supply an ordinary grant at either input independently of the switch and predict the result of that admission alone. In particular a replacement at the original input should give identical late books. Keep the upstream witness of interception. Also remove the catch at X before funding release and predict silence and **1**. Repeat both circulations on Level 202 collars 5 and 6. This is a prepared comparison on level-indexed repair v0.1. The final law remains open.
