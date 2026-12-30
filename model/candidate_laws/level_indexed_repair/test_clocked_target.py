@@ -100,6 +100,12 @@ def test_optical_originals_and_hidden_setting():
     assert blind["identify"](13, ac, False) == 4
 
 
+def test_recoil_at_intermediate_cut():
+    joint = HERE.parents[3] / "joint/pair_line/return_scan/speed/radar/coast_gate"
+    cut = run_path(str(joint / "marked_clock/repeated_return/cut.py"))
+    assert cut["check"]() == (58, 961)
+
+
 def test_two_masked_paths_and_local_dates():
     root = HERE.parents[2] / "rest_pair/optical_x/two_analysers/fork"
     for filename, digest in {
