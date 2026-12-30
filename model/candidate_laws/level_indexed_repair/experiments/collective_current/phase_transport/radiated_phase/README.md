@@ -46,3 +46,5 @@ On [ordinary traffic with four units per working register](ordinary/README.md), 
 At 62737 the pulse temporarily changes which neighbour receives the next payment. Over the full passage every contact carries the same number of payments as the blank. At the crest, 62832 can spend the third incoming payment on a return job to 62737. [Redemption and directional withdrawal](payable_work/README.md) [Directional payments, six exterior observers and single-source controls](paired_traffic/README.md)
 
 [Two independent work probes](paired_probe/README.md) exchange which buyer can afford a job on the pulse. A source-free local substitution also reproduces both probes’ complete records.
+
+At its receiving flank the actual crest drives the [independently calibrated static ring response](loop_response/README.md), including a held change of absorber.
