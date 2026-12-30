@@ -26,6 +26,18 @@ The final payment reaches 0 at receipt five. On all three releases that packet f
 
 The [reader](exchange_read.py) checks the issue and receipt words, clock marks and pair pages before the receiver merges them. At 0 even the direct contact reports and final confirmation fields agree. A reader confined to these local records must give the same answer on the three releases. It cannot always be right. Comparing the native books supplies the missing relation.
 
+### Can a different choice of five labels fix it?
+
+Placement two uses 10, 2, 26, 8 and 16. In the three examples, 0 can now tell locally. At its fifth receipt it checks the pair for 26 and 8. The two changed releases carry a page from 25 at credit three. The original has no such page. We [fixed this prediction](PLACEMENT_PLAN.md) and varied any one or two of the other 36 working hands, keeping the directions of 0 and 11 fixed.
+
+Of the 2,593 settings, 734 match the original signed prefix and peer marks through receipt five. The page gave **717 correct calls, six errors and eleven abstentions** on those settings, including the three discovery examples. The other 1,859 settings lie outside the detector rule. Even comparing every incoming packet, two of the 38 distinct matching packet histories each admit both counts.
+
+**No fixed placement among the 19 working lane-zero sites resolves the entire panel at receipt five.** Keep collector 19 fixed. Choose any five different sites. There is a pair of settings in this panel with the same observations at 0 through that receipt and different counts there. The pair may depend on the placement. This does not exclude using later records, a different collector or extra signalling.
+
+The [finite check](placement_read.py) gives ten pairs covering all 11,628 choices. In the order listed they cover 9,169, 2,255, 120, 33, 19, 15, 6, 6, 3 and 2 previously uncovered placements. The payment rule never consults a label. Follow every possible origin through the actual signed transfers. Restrict its union to the five selected origins. When that union grows to exactly two, seal the page before copying the remaining pages. This reproduces the label and page rule by induction. Naming each bit by its origin accounts for every permutation of the five names. The receiving word, marks, direct reports, incoming labels and offered pages agree on each witness pair. In particular no local rule can recover the count there by changing the interpretation of the original pages.
+
+We also [ran both openings of every witness](placement_native.py) with their actual five labels in both worker orders. All 11,628 comparisons gave identical inputs at 0 and counts two and three on the two books. For the original panel run `python -IB placement.py` and `python -IBS placement_read.py`. The [panel archive](placement.json.gz) has SHA-256 `0031a42e17193f5f5de7d9f34634540096f44b2abd34bac803eb90893172e82b`. The further native check runs with `python -IB placement_native.py`.
+
 ## 2b · A clock built from the two reports
 
 Call 0 A and its partner B. Count reports from B that reach A, requiring news of the intervening receipt at A to get back to B before its next counted report. The first report establishes the first mark. A reading of four therefore includes three further returns. Counting the first mark separately matters when comparing to a clock started on that receipt.

@@ -154,6 +154,7 @@ def run():
         "../experiments/particle_identification/duration/free_turns/dose_read.py",
         "../experiments/particle_identification/duration/free_turns/dose_extent.py",
         "../experiments/particle_identification/duration/free_turns/exchange_read.py",
+        "../experiments/particle_identification/duration/free_turns/placement_read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/third_read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/stops.py",

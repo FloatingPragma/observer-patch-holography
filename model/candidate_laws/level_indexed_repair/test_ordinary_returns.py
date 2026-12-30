@@ -207,7 +207,7 @@ def test_quiet_path_requires_both_originals_even_when_the_credits_agree():
 
 @pytest.mark.parametrize("name", [
     "remote_check", "clock_read", "page_read", "positive_read",
-    "vacancy_read", "dose_read", "dose_extent", "exchange_read",
+    "vacancy_read", "dose_read", "dose_extent", "exchange_read", "placement_read",
 ])
 def test_witness_books(name):
     folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
