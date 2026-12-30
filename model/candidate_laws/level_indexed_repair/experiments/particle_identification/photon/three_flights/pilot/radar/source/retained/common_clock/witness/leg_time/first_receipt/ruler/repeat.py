@@ -28,6 +28,7 @@ def trial(
     pairs=False,
     sector=4,
     target=1603,
+    extra_drives=None,
 ):
     settings, arm, base, loc = opening(width, sector, target)
     net = set(arm) | {63201}
@@ -39,6 +40,11 @@ def trial(
     # The paid conditions and collections all use local entry ordinals.
     guide = lab["GUIDE"]
     durations = {1945: 207 + 2 * n + 7, 1930: 36, 422: 36}
+    for u, count in (extra_drives or {}).items():
+        # An independently driven receiver collects every outgoing deposit.
+        assert u not in durations and u not in settings and u not in net and u != 1950
+        assert isinstance(count, int) and count > 0
+        durations[u] = count
     grants = {u: 1 + 3 * q - int(base.stock[loc[u]]) for u, q in durations.items()}
     init = {u: q - 1 for u, (q, _) in settings.items() if q > 1}
     install = grants | init | {1950: 1}

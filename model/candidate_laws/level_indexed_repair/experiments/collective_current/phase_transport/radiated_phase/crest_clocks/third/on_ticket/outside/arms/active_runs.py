@@ -16,7 +16,7 @@ CAMPAIGNS = {
 }
 
 
-def sample(marks, width, reverse):
+def sample(marks, width, reverse, *, extra_drives=None):
     # The same two complete book cuts as work_clock/acquire.py. No clock
     # inference uses the service cuts or number of visits to a station.
     cuts = {}
@@ -29,7 +29,8 @@ def sample(marks, width, reverse):
             assert bank.sent[loc[1945], pilot] == 2*n - 1
             cuts[n] = {u: int(bank.credit[i] + bank.debit[i]) for u, i in loc.items()}
 
-    result = RIG["trial"](640, width, reverse, reply_mark=marks, checkpoint=cut)
+    result = RIG["trial"](640, width, reverse, reply_mark=marks, checkpoint=cut,
+                          extra_drives=extra_drives)
     return {
         str(u): result[str(u)][2*cuts[200][u]:2*n]
         for u, n in cuts[350].items() if n > cuts[200][u]
