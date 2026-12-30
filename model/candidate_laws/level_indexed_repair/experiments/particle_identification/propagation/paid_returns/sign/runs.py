@@ -50,20 +50,35 @@ def capture(a, reverse):
             {str(u): bank.words(u)[:144].tobytes().hex() for u in sites(a)})
 
 
-def acquire():
+def early_designs():
+    return product((108151, 108152), (False, True), ("neither", "both", "early", "reserve"))
+
+
+def early_opening(trial):
+    seed, reverse, name = trial
+    bit = int(name == "both")
+    a = opening((seed, reverse, 1, 1, bit, bit))
+    if name in ("early", "reserve"):
+        a.stock[X] = 3
+    if name == "reserve":
+        a.stock[Y] = 5
+    return a
+
+
+def acquire(trials=designs, prepare=opening):
     assert runs["VERSION"] == "level_indexed_repair/0.1"
-    for design in designs():
-        a = opening(design)
+    for design in trials():
+        a = prepare(design)
         live = capture(a, False)
         assert capture(a, True) == live
         yield design, live
 
 
-def unpack(raw):
-    for (design, (digest, size, payload)), trial in zip(json.loads(raw), designs(), strict=True):
+def unpack(raw, trials=designs, prepare=opening):
+    for (design, (digest, size, payload)), trial in zip(json.loads(raw), trials(), strict=True):
         assert tuple(design) == trial and len(bytes.fromhex(digest)) == 32
         assert 0 < size <= 1_000_000_000
-        a = opening(trial)
+        a = prepare(trial)
         books = {int(k): bytes.fromhex(b) for k, b in payload.items()}
         assert sorted(books) == sites(a)
         assert all(len(b) == 144 for b in books.values())
@@ -71,13 +86,19 @@ def unpack(raw):
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"], ["--read"]):
+    mode = sys.argv[1:]
+    options = ()
+    if mode and mode[0] == "--early":
+        mode = mode[1:]
+        ARCHIVE = HERE / "early.json.gz"
+        options = early_designs, early_opening
+    if not __debug__ or mode not in ([], ["--record"], ["--read"]):
         raise SystemExit("Use assertions and --read, no arguments to replay or --record once.")
     if "--read" not in sys.argv:
-        raw = json.dumps(list(acquire()), separators=(",", ":")).encode()
+        raw = json.dumps(list(acquire(*options)), separators=(",", ":")).encode()
         if "--record" in sys.argv:
             with ARCHIVE.open("xb") as f:
                 f.write(gzip.compress(raw, mtime=0))
         assert gzip.decompress(ARCHIVE.read_bytes()) == raw
     raw = gzip.decompress(ARCHIVE.read_bytes())
-    print(sha256(raw).hexdigest(), len(list(unpack(raw))))
+    print(sha256(raw).hexdigest(), len(list(unpack(raw, *options))))
