@@ -1,0 +1,7 @@
+# Halve the bin spacing and hold the physical modes fixed
+
+Use the existing frequency books at 256, 768 and 1280 half-waves on the original 4,095-bin apparatus. Keep the distance between walls and the dwell standard fixed. For measured frequencies at k, 3k and 5k form R = (ω₅−ω₃)/(ω₃−ω₁). The previous ratio is 1.847394–1.848108 on the hopping arm and 1.819343–1.820062 on the massive control.
+
+Refine to 8,191 interior bins. A common positive-frequency massive dispersion at fixed physical mass and speed predicts the same ratio at both resolutions. A nearest-neighbour scalar hopping operator predicts √(2+R) after halving the spacing, or 1.961477–1.961660 from the original hopping records. Its hopping strength, time conversion and additive frequency offset do not enter the prediction. The known massive reference should keep its old ratio and reject the hopping forecast from its own records.
+
+Prepare the three spatial sine gratings directly on the refined instrument without a frequency-selective pump. Use the same local kinetic coefficient per squared physical length, and free evolution with both walls in place. The temporal phase analyzer records the survival sine after two short dwells, together with the independent grating index and purity. Send the readings through the commissioned paid channels to Ada and Bea on complete Level 4 and bounded Level 202. Require the two receivers, two mountings and both exposed times to be compatible. This is a refinement of the mounted radial instrument, separate from holographic sphere level.
