@@ -34,6 +34,13 @@ observers agree on the wrong door even after four
 groups of replies. A separate observer can then
 supply the missing distinction.
 
+In a [two-input test](JOINT.md), the loss of two
+payments together gives a response that neither loss
+alone produces. A change to the junction turns the
+same detector into a reader of either loss. The first
+locations failed on a whole sphere. Two replacements
+work around collectors already present in the law.
+
 ## 2a · What each observer reads
 
 Start with four units per worker on both lanes, placement

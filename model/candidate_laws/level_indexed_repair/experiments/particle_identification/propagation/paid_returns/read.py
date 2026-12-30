@@ -46,7 +46,7 @@ def answer(a, books, u, j, use):
     return start, end, [int(v) for v in a.near[u, doors]]
 
 
-def volley(a, books, u, cut, use):
+def volley(a, books, u, cut, use, *, minimum=2):
     """Offer to all three. Match each reply against the respondent's ledger."""
     op = np.frombuffer(books[u], dtype=np.uint8) & 7
     assert op[cut - 4] >= 3 and sorted(op[cut-3:cut]) == [0, 1, 2]
@@ -63,7 +63,7 @@ def volley(a, books, u, cut, use):
     boundary = cut
     while boundary < len(op) and op[boundary] >= 3:
         boundary += 1
-    assert 2 <= boundary - cut <= 3
+    assert 1 <= minimum <= boundary - cut <= 3
     assert sorted(returned.values()) == list(range(cut, boundary))
     payers = [int(x) for x in a.priority[u, op[cut:boundary] - 3]]
     assert payers == sorted(returned, key=returned.get)

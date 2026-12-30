@@ -247,3 +247,42 @@ def test_disjoint_reports_and_local_ties(whole):
     wrong[6945] = zero[6945]
     with pytest.raises(AssertionError):
         study["confirm"](study["prepare"](92178, 7134), wrong)
+
+
+def test_the_cut_can_supply_both_inputs(whole):
+    study = run_path(str(ROOT / "joint.py"))
+    data = raw(study, "1a65f7e09a184f3197d99511566e9973c45e433a02cb8d8c2b3b04f0b4dcaae5")
+    counts, misses, unresolved = study["compare"](data)
+    assert counts == {(False, (2, 2)): 324, (True, (3, 3)): 5}
+    assert unresolved == {5374: 81, 1070: 81}
+    assert misses == [
+        ((5374, x, y, 1, stock, False, True), (3, 3, 3))
+        for x, y, stock in ((0, 2, 1), (2, 0, 1), (2, 2, 1), (2, 2, 4))
+    ]
+
+
+def test_two_inputs_at_real_collectors(whole):
+    study = run_path(str(ROOT / "hexagon.py"))
+    data = raw(study, "16849785eba3a24681481d81a7d2f7f7a5fcdb758aeb490f748dda4a93f9ee1b")
+    results = study["compare"](data)
+    assert len(results) == 7
+    assert all(result == study["forecast"](d) for d, result in results.items())
+    assert list(results.values()) == [
+        ({5497, 5429}, 2, 2), ({5497}, 3, 3), ({5429}, 3, 3), (set(), 3, 3),
+        ({5497, 5429}, 2, 3), ({6921, 2801}, 2, 2), ({6921, 2801}, 2, 3),
+    ]
+    counts, misses = study["certify"]()
+    assert not misses
+    assert counts == {
+        (v, w, f): n for v in (5474, 2704)
+        for w, f, n in ((3, 3, 1350), (2, 2, 54), (2, 3, 54))
+    }
+
+
+def test_ordinary_opening_without_direction_overrides(whole):
+    study = run_path(str(ROOT / "ordinary.py"))
+    data = raw(study, "3387d9465e8c0275152ba7f3ade94896f81a7d0e64010f96c5979992d7f65654")
+    assert study["compare"](data) == (100354, 701162982, ({5497, 5429}, 2, 3))
+    blocks = study["hexagon"]["proof"]["opportunities"]
+    assert blocks(12) < 3**6 <= blocks(13)
+    assert blocks(202) // 3**6 > 10**114

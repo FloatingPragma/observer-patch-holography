@@ -15,6 +15,10 @@ FRAME = trial["FRAME"]
 SOURCE = trial["SOURCE"]
 
 
+class Unresolved(AssertionError):
+    """The allowed outside inputs leave two different contact bounds."""
+
+
 @cache
 def geometry():
     sphere = run_path(str(HERE.parents[1] / "sphere202.py"))
@@ -25,8 +29,8 @@ def geometry():
     return neighbours, back
 
 
-def predict(a, need, fixed=FRAME):
-    """Bracket each contact on a tile with four units per first-lane worker."""
+def predict(a, need, fixed=FRAME + (SOURCE,), *, next_response=False):
+    """Enclose each prefix, optionally through the response to its last offers."""
     neighbours, back = geometry()
     n = len(neighbours)
     assert a.sink == 2 * n
@@ -35,7 +39,6 @@ def predict(a, need, fixed=FRAME):
     reserve = (0, a.stock[1:a.sink:2] - 1)
     known = np.zeros(2 * n + 1, bool)
     known[list(fixed)] = True
-    known[SOURCE] = True
     assert known[a.sink] == 0 and not known[~a.active].any()
     assert known[list(need)].all()
     # Reserve two distinct indices for external inputs and true collectors.
@@ -68,11 +71,13 @@ def predict(a, need, fixed=FRAME):
             if u % 2 != lane:
                 continue
             h = u // 2
-            assert np.array_equal(incoming[0, h], incoming[1, h])
+            if not np.array_equal(incoming[0, h], incoming[1, h]):
+                raise Unresolved(u, len(books[u]))
             gap = incoming[0, h] - absent[u]
             assert ((gap == 0) | (gap == 1)).all()
             absent[u] = incoming[0, h]
             book = books[u]
+            start = len(book)
             if t:
                 senders = [int(a.near[u, d]) for d in range(3) if gap[d] == 0]
                 book.extend(3 + r for r, v in enumerate(a.priority[u]) if v in senders)
@@ -80,9 +85,16 @@ def predict(a, need, fixed=FRAME):
             assert 0 <= total - paid[u] <= 3
             book.extend((int(a.hand[u]) + i) % 3 for i in range(paid[u], total))
             paid[u] = total
-            if len(book) >= need[u]:
+            if next_response:
+                assert start <= need[u]
+                if start == need[u]:
+                    assert len(book) > start
+                    pending.remove(u)
+            elif len(book) >= need[u]:
                 pending.remove(u)
         if not pending:
+            if next_response:
+                return {u: bytes(b) for u, b in books.items()}
             return {u: bytes(b[:need[u]]) for u, b in books.items()}
     raise AssertionError("Insufficient replies for the registered test")
 
