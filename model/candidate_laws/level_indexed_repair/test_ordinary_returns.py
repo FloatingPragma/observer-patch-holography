@@ -46,6 +46,18 @@ def test_two_ended_clock_minimum_and_missing_layer():
     assert bound["minimum"](chart, 0, 1, 2) == {0: 4, 1: 4, 2: 1, 3: 1, 4: 1, 5: 1}
 
 
+def test_only_the_six_letters_and_future_ordinals_enter_the_order_call():
+    order = run_path(str(Path(__file__).parent / "experiments/particle_identification/duration/free_turns/order.py"))
+    order["main"]()
+    pattern = order["calibrate"]("ABBAAAB")
+    assert pattern == "BBAAAB"
+    assert not order["earlier"](pattern, 1, 2)
+    assert order["earlier"](pattern, 3, 3)
+    assert not order["earlier"](pattern, 4, 4)
+    with pytest.raises(AssertionError):
+        order["calibrate"]("ABBAAA")
+
+
 def test_period_witness_and_a_nested_cycle_that_cannot_fit():
     clocks = run_path(str(Path(__file__).parent / "experiments/particle_identification/duration/free_turns/read.py"))
     # Four arrivals at 2 between the first and fourth at 1 are forbidden.
