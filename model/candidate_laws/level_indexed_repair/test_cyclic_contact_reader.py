@@ -226,6 +226,10 @@ def test_neighbour_block_decoder_and_minimum_block_size():
         reader["starts"]("0303", 1, 4)
 
 
+def test_two_stops_generate_all_permutations_and_compare_paired_answers():
+    runpy.run_path(str(ROOT.parent / "free_pair/chamber_read.py"))["check"]()
+
+
 def test_two_payments_through_one_inlet_and_no_second_channel():
     import gzip
     import json

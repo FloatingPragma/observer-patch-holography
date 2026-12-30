@@ -93,6 +93,7 @@ def main():
         assert tuple(chosen.index(p[i]) for i in chosen) == moves["MOVES"][c]
     assert (chosen, tuple(sorted(moves["MOVES"].values()))) in results
     print("Selected from 64 pairs on three eight-answer sets. No single-group pair.")
+    return pairs
 
 
 if __name__ == "__main__":
