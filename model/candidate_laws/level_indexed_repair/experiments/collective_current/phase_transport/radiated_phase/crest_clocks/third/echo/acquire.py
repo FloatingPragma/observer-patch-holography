@@ -2,6 +2,7 @@
 
 from collections import defaultdict
 from hashlib import sha256
+from importlib import import_module
 import gzip
 import json
 from pathlib import Path
@@ -14,7 +15,8 @@ HERE = Path(__file__).resolve().parent
 THREE = run_path(str(HERE.parent / "acquire.py"))
 LAB, RIG = THREE["LAB"], THREE["RIG"]
 PAY = LAB["BASE"]["PAY"]
-from continuation import reserve, advance_reserved
+# Loading the train apparatus above makes its native continuation module available.
+continuation = import_module("continuation")
 
 F, R, F_CLOCK, R_CLOCK, SEND_END, REPLY_END = 62737, 62742, 63112, 62739, 62741, 62832
 CODE = {2: 3, 3: 6}
@@ -39,7 +41,9 @@ def run(base, plain, reverse, wait, enabled):
     def name(i):
         return 2 * int(base.a.names[i // 2]) + int(i) % 2
 
-    b = reserve(base, {idx(F): 28, idx(R): 27, idx(SEND_END): 6, idx(REPLY_END): 6})
+    b = continuation.reserve(
+        base, {idx(F): 28, idx(R): 27, idx(SEND_END): 6, idx(REPLY_END): 6}
+    )
     tax = defaultdict(list)
     chart = {}
     extra = []
@@ -58,7 +62,7 @@ def run(base, plain, reverse, wait, enabled):
 
     def turns(u, number):
         i = idx(u)
-        advance_reserved(b, {i: 3 * number}, limit=0)
+        continuation.advance_reserved(b, {i: 3 * number}, limit=0)
         paid = []
         for _ in range(3 * number):
             t = PAY(b, i)
