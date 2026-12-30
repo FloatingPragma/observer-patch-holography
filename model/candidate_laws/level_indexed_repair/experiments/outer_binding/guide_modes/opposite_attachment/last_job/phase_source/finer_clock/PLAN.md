@@ -1,0 +1,12 @@
+# Does buying more frequent clock marks separate the two short releases?
+
+On the published [short preparation](../README.md), observer 195 receives the same reference from 152, and times the second science return from 242 after its first receipt from 240. With the [earlier two-clock programme](../../reference/clock_transfer/README.md) the two 195 ratio intervals touch at 13/16. Before running new acquisitions, change only the clock at 195 to one paid three-job turn every two science-service opportunities. Keep 240 at every four, with 195 first on a tie. Allow enough bookkeeping room for the additional purchased turns. Each clock purchase supplies and collects its own three deposits. The source, five paid short settings, ordinary science and reference routes, initial 195→240 trigger, six-job return notices and collecting receiver stay as published.
+
+**Freeze the local reader.** Run the pre-release clock programme on permissions 0 through 72 inclusive. This gives 37 local turns at 195 and 19 at 240. After release, complete an ordinary service before buying the clock turn for that opportunity, including on ties. A first native half-visit on an empty lane dates no event and buys no mark. The first reply at 195 sets its own zero bin. A return after L successful service opportunities is preceded by floor((L−1)/p) further marks at period p. The 356-short, 358-short and reference lengths in the published enrolment are 44, 38 and 50. Opportunities set the intervention; physical readings use the actual signed clock tickets.
+
+| Original dose, short setting | Second science return on (195, 240) | Reference arrival on (195, 240) | Science/reference interval on 195 |
+| --- | --- | --- | --- |
+| 356 | (21, 10) | (24, 12) | (20/24, 22/24) |
+| 358 | (18, 9) | (24, 12) | (17/24, 19/24) |
+
+Both ratios use the same unknown start phase within each trial. If 195's marks are uniform within each run, the 356 ratio must exceed the 358 ratio by strictly more than 1/24; comparing dimensionless ratios permits different clock rates in the two runs. The marks themselves need no such premise. Keep the 240 brackets as an independent detector and retain the old 3/4 clock for a verified control. Match every clock issue with its reciprocal receipt and strip every clock purchase and return notice. Require every remaining science and reference notebook to equal its published unclocked short preparation. Repeat with reversed native enumeration. Retain any discrepancy; it fails the forecast. [Earlier enrolment and its two returned paths](../CLOCK_PLAN.md)

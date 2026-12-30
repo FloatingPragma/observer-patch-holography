@@ -1,0 +1,7 @@
+# An exterior buyer tests the missing source fraction on its own return
+
+Before acquiring a third, separately initialized 2026 reversed-priority bank, use the unchanged six warm-up grants and Euler schedule of the earlier registrations with weights (1,5,2,2). The 5,401 payer bytes, including the wrap, have SHA-256 `3897a59a692af00782058edcd97a4b978666db9bde8678009858eac4dd2b2281`. There will be 5,400 successive pairs and 720 marks at each numbered outlet of 33.
+
+At 33's door 1 the normalized passive exterior book and 65's last-door table should coincide with the equal-drive reference. Now select the purchases **made by 33 immediately after one of these marks**. Its own subsequent issue through door 0 should occur **38 times in 144 probes** (19/72), compared with ten in 36 (5/18) on the equal drive. The four donor-conditional return fractions are (1/9,0,3/7,0) in the original paid two-purchase census. The return frequency and the exterior funding fractions should therefore recover the interior eight-bin histogram (110,110,260,60,60,40,40,40), in row order with the forbidden pair (1,2) omitted. No reading from 0 or 7 enters this prediction. Their matched comparison tests it.
+
+The total number of purchases, when used for the separate receipt-count calibration, can be collected by summing the six issuing outlet tickets at 7, 33 and 65. The native sink keeps a stock counter. The active comparison uses the named payers' signed books.

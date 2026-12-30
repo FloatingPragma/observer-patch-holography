@@ -1,0 +1,54 @@
+{
+  "id": "five-doors-two-clocks",
+  "title": "Five remote doors and two clocks",
+  "rows": ["OW-03"],
+  "preparation": "On bounded Level 202, give 1091 one initial deposit. Leave 195 with one payable job when the other stations have finished. Buy the five door settings before the release.",
+  "scope": "These clocks date a free return and its separately purchased reference. Identifying a material frequency from rest energy remains open.",
+  "frames": [
+    {
+      "label": "Exchange two complete free flights",
+      "substrate": "Buy full turns at six stations. Use further payments to set five ready doors. Each tested setting costs 28 grants, with spare payments collected at 203.",
+      "observer": "195 issues one job. The stations match every payment through four returns and the final delivery to 547.",
+      "clock": "Count payments along the moving job's route. These counts identify events.",
+      "reading": "On a fresh 356-grant opening, the five settings measured on 354 produce the complete 82-payment flight. The settings measured on 355 give all 66 payments of the shorter flight. Changing only the first differing door at 415 fails to exchange them.",
+      "values": [{"label":"Second return on the long setting","value":"payment 62"},{"label":"Second return on the short setting","value":"payment 46"}],
+      "evidence": "README.md#what-the-six-stations-measured"
+    },
+    {
+      "label": "Date the return on both clocks",
+      "substrate": "The first 195→240 payment opens one reference grant at 240. Its signal reaches 195 from 152. Paid notices bracket the science and reference arrivals at 240.",
+      "observer": "195 and 240 compare their actual clock purchases on the same release.",
+      "clock": "Bin zero contains the first science return. The two numbers give the last completed marks at 195 and 240.",
+      "reading": "On 356 the five settings shift the second science return by five marks at 195 and four at 240. The reference arrives in the same bins on every setting.",
+      "values": [{"label":"Long setting · 195 / 240","value":"19 / 14"},{"label":"Short setting · 195 / 240","value":"14 / 10"},{"label":"Reference · 195 / 240","value":"16 / 12"}],
+      "evidence":"README.md"
+    },
+    {
+      "label": "Withhold a flight that bypasses the five doors",
+      "substrate": "On a fresh 358-grant opening, station 352's survey pays 299. Science bypasses all five changed doors. The reference and clock programmes stay in place.",
+      "observer": "195 receives payments from 240, 242, 152 in that order on the short setting on both fresh preparations.",
+      "clock": "Within each run, divide the interval to the second science return by the interval to the reference. Both start with the same first science return.",
+      "reading": "On 358 both settings give the same four returns, and both clocks put the second one earlier than on 356. With uniform marks within each run, 195 distinguishes two disjoint duration ranges even though the payer order agrees.",
+      "values": [{"label":"358 · 195 / 240","value":"12 / 9"},{"label":"356 · science / reference","value":"13/16 < ratio < 15/16"},{"label":"358 · science / reference","value":"11/16 < ratio < 13/16"}],
+      "evidence":"README.md#where-two-records-of-arrival-order-agree"
+    },
+    {
+      "label": "Resolve the timing gap with a finer clock",
+      "substrate": "Keep both held short releases, the pilot at 240 and all science and reference payments. At 195 buy a mark every two service opportunities instead of every three.",
+      "observer": "195 reads both arrivals and 240 brackets them independently.",
+      "clock": "At each station, bin zero contains the first science return. Divide the interval to the second science return by the interval to the reference.",
+      "reading": "The reference stays in bin 24 at 195. The science returns fall in bins 21 and 18. If its marks are uniform within each run, the ratios differ by more than 1/24 even with separate tick units.",
+      "values": [
+        {
+          "label": "356 · science / reference",
+          "value": "20/24 < ratio < 22/24"
+        },
+        {
+          "label": "358 · science / reference",
+          "value": "17/24 < ratio < 19/24"
+        }
+      ],
+      "evidence": "finer_clock/README.md"
+    }
+  ]
+}
