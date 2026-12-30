@@ -1,6 +1,6 @@
 # Can a message from the collision arrive before its travelling crest?
 
-**Yes. Observer 63159 read a choice made at 65180 on its own 35th entry. Its first mechanical evidence distinguishing the joint launch from either single launch or the blank came on entry 43.** The source made this choice after the two launch payments met and after it had paid its next three jobs. The original travelling disturbance, its funding and all four detectors' work records were preserved. This pulse therefore travels more slowly than independently readable information on part of this preparation. [Bilateral records](books.json.gz) · [Original pulse](../README.md)
+**Yes. Observer 63159 read a choice made at 65180 on its own 35th entry. Its first mechanical evidence distinguishing the joint launch from either single launch or the blank came on entry 43.** The source made this choice after the two launch payments met and after it had paid its next three jobs. The original travelling disturbance, its funding and all four detectors' work records were preserved. This pulse therefore travels more slowly than independently readable information on part of this preparation. Delaying one selected payment changes the message date at fixed crest. Delaying another removes the crest at fixed message dates. [Crossed interventions and restored purchases](shutter/README.md) [Bilateral records](books.json.gz) · [Original pulse](../README.md)
 
 ### Comparing two arrivals on the receiver’s own book (2a, 2b)
 
