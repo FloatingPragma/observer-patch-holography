@@ -15,6 +15,8 @@ Take the [four purchased columns](bearings/README.md) at each cut. For two payee
 
 Thus each corrected ruler separately admits a single rigid chart for all cuts, with J, D and R kept in correspondence. The two radii give different charts. Transporting a frame between events is an extra physical premise. The reported work prices by themselves permit a rotation on each cut.
 
+[A fifth buyer](bearings/fifth/README.md) shows why the sign alone is insufficient. The corrected ruler forces nonnegative outward dot products, even though its ten ranges fail a joint flat three-dimensional fit.
+
 ## 2b · From the directions to a recoil limit
 
 Use the incident axis $z$ and units $c=1$. Suppose the outgoing spatial momenta have nonpositive longitudinal projections and each has nonnegative dot product with every earlier outgoing momentum. A rigid assignment to either corrected chart suffices. At an encounter write the target momentum as $(E,\mathbf P)$ and the incoming and outgoing projectiles as $(e,p\hat z)$ and $(f,\mathbf q)$, with $p>0$ and $|\mathbf q|>0$. The projectiles have mass $m>0$ and the target has mass $M>0$.

@@ -106,6 +106,10 @@ def test_recoil_at_intermediate_cut():
     assert cut["check"]() == (58, 961)
     cone = run_path(str(joint / "marked_clock/repeated_return/cone.py"))
     assert cone["check"]() == 336
+    fifth = joint / "marked_clock/repeated_return/bearings/fifth"
+    raw = gzip.decompress((fifth / "books.json.gz").read_bytes())
+    assert sha256(raw).hexdigest() == "ceb91c6f2d28604e720a720692e8b39df131518f394fd5bfe6871580c772f873"
+    assert run_path(str(fifth / "read.py"))["check"]() == (56, 13)
 
 
 def test_two_masked_paths_and_local_dates():
