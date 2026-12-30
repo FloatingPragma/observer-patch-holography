@@ -44,3 +44,5 @@ These records do not identify a photon or a gravitational delay. The final repai
 Run `python3 -IBS read.py` to check the [ordinal comparisons](read.py), pilot controls and rational bounds. Replay the guide exposures in the simulation environment with `python -IB acquire.py`.
 
 [Follow-up with complete dates, different payers and a bound using only R’s clock](joint_dates/README.md)
+
+The [two-way source clock](ruler/README.md) now places the repeated source intervals between paid receipts on 1950’s own clock and tests the travel price on the same apparatus.

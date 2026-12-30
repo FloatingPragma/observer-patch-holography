@@ -1,0 +1,3 @@
+# Can two stationary modular clocks have different constant rates?
+
+Read the original bilateral journals at 62737 and 62742. Seek a single incoming credit interval at 62742 strictly contained in one incoming credit interval at 62737. Then seek two consecutive intervals at 62737 strictly contained in two at 62742. If both nestings occur, even two *independently chosen* constant time-per-credit calibrations fail. This test uses just order. The cost or duration of a transfer, repetition of dates, the phase of either clock, and any receipt at 1950 are free. Verify on actual finite exposures and the occupied-source control.
