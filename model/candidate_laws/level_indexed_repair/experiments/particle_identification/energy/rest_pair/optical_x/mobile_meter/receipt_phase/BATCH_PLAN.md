@@ -1,0 +1,5 @@
+# Can both phase clocks together be recalibrated as charge?
+
+From the pre-enrolled shifts (8,8) at P and (21,141) at Y, modulo (144,368), predict identical recurring receiver words after **three P deposits and eight Y deposits**, each measured from one and the same parked P cut. The pair of clocks should also return to the blank position after 414 P deposits. Keep the optical surplus in custody and use separately supplied, counted standards for these comparisons. Record O's setup as well: a match on the subsequent phase counter does not imply a match during loading.
+
+If a sharp, multiplicative response recoverable from these two cyclic shifts assigns complex units p and y to the two inputs, these ties require p³=y⁸ and p⁴¹⁴=1. Portability would require p=y. The four-standard signed values −1 and −3 would require y=p³ at a common coupling. Calculate the permitted y in both cases, including all phase branches. Add one Y after the balanced three-P arm as a positive control on the same instrument.

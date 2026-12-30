@@ -20,11 +20,13 @@ for u in list(SCOPE):
     SCOPE.update(G["PEERS"](u))
 
 
-def clone(b, ids, space=6500):
+def clone(b, ids, space=6500, *, roster=None):
     cp = DRV["fork"](b)
     used = cp.credit + cp.debit
     cap = used.copy()
-    cap[[ids[u] for u in SCOPE if u in ids]] += space
+    if roster is None:
+        roster = SCOPE
+    cap[[ids[u] for u in roster if u in ids]] += space
     cp.start = np.r_[np.int64(0), np.cumsum(cap)]
     cp.tape = np.zeros(int(cp.start[-1]), dtype=np.uint8)
     owners = np.repeat(np.arange(len(used)), used)

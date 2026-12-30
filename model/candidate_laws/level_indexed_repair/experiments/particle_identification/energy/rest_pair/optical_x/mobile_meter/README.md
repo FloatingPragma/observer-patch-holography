@@ -28,3 +28,5 @@ This establishes transport of a uniquely payable surplus and a predictive signed
 Both Level 202 collars (3 and 4) and both optical circulation senses pass. Run `python3 -IBS read.py` for the independent bilateral and signed checks, and `python3 -IB acquire.py` and `python3 -IB ensemble.py` to reacquire the records. [Registration](PLAN.md) · [Physical chart](chart.py) · [Acquisition](acquire.py) · [Phase survey](ensemble.py) · [Reader](read.py)
 
 Two [restored routes](departure_residue/README.md) separate the moving contribution from the signed change at its departed stations. A [common-drive comparison](common_turn/README.md) gives a held bright-versus-dark prediction for a qualified electric phase at P and Y.
+
+The [same mobile deposit advances a receiver clock](receipt_phase/README.md) by eight inquiries at P and 21 at Y on a five-worker mounting. [Two clocked receivers](receipt_phase/panel/README.md) give its signed response on an enrolled four-source domain. A separate positive standard can remain invisible to both.
