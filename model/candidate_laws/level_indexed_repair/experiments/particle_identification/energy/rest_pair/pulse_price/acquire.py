@@ -16,7 +16,7 @@ P, M, K = LAB["P"], LAB["M"], LAB["K"]
 SIDE = 32674332
 
 
-def panel(width, rev, reverse):
+def panel(width, rev, reverse, cuts):
     roster = {}
 
     def record(bank, ids, u):
@@ -42,16 +42,19 @@ def panel(width, rev, reverse):
         return shot, words
 
     result = {}
-    for mode in ("normal", "resident", "side"):
+    settings = [(m, j) for m in ("normal", "resident") for j in range(3)]
+    if not cuts:
+        settings = [("normal", 0), ("resident", 0), ("side", 2)]
+    for mode, door in settings:
         base, ids = LAB["opening"](width, rev, mode, True)
-        if mode == "side":
+        if door:
             hand = base.a.hand.copy()
             assert hand[ids[SIDE]] == 0
-            hand[ids[SIDE]] = 2
+            hand[ids[SIDE]] = door
             base = P.Settlement(replace(base.a, hand=hand)).advance()
         for u in (*LAB["MAIN"], *BASE["PROBES"]):
             record(base, ids, u)
-        result[mode] = {}
+        result[f"{mode}/{door}" if cuts else mode] = cases = {}
         for label in (("",) if mode == "side" else ("", "A", "B", "AB", "substitute")):
             rest, capture = buy(base, ids, BASE["INPUT"][label])
             row = {"capture": capture}
@@ -63,17 +66,22 @@ def panel(width, rev, reverse):
                     paid, bid = buy(loaded, ids, [M]*n)
                     tests.append([bid, buy(paid, ids, [K])[1]])
                 clocks = {str(n): buy(rest, ids, probes + [K]*n)[1] for n in (13, 16, 19)}
-                row[setting] = {"probe": probe, "tests": tests, "clocks": clocks}
-            result[mode][label] = row
+                row[setting] = data = {"probe": probe, "tests": tests, "clocks": clocks}
+                if cuts:
+                    data["later"] = {str(n): buy(loaded, ids, [K]*n)[1] for n in (13, 16, 19)}
+                    if mode == "normal" and not door and label == "" and setting == "AB":
+                        data["sweep"] = {str(n): buy(rest, ids, probes + [K]*n)[1]
+                                         for n in range(11)}
+            cases[label] = row
     return {"roster": roster, "panels": result}
 
 
-def main(record):
+def main(record, cuts):
     data = {}
     for width in (3, 5):
-        data[str(width)] = [panel(width, rev, False) for rev in (False, True)]
-        assert data[str(width)] == [panel(width, rev, True) for rev in (False, True)]
-    archive = HERE / "books.json.gz"
+        data[str(width)] = [panel(width, rev, False, cuts) for rev in (False, True)]
+        assert data[str(width)] == [panel(width, rev, True, cuts) for rev in (False, True)]
+    archive = HERE / ("cuts.json.gz" if cuts else "books.json.gz")
     if record:
         with archive.open("xb") as out:
             out.write(gzip.compress(json.dumps(data, sort_keys=True,
@@ -83,6 +91,6 @@ def main(record):
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
-        raise SystemExit("Enable assertions and run without arguments.")
-    main(bool(sys.argv[1:]))
+    if not __debug__ or set(sys.argv[1:]) - {"--record", "--cuts"}:
+        raise SystemExit("Enable assertions. Run once with --cuts and once without.")
+    main("--record" in sys.argv, "--cuts" in sys.argv)
