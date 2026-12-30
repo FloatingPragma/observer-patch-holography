@@ -19,6 +19,14 @@ def run():
         digest, filename = entry.split("  ", 1)
         assert sha256((HERE / filename).read_bytes()).hexdigest() == digest, filename
     for script in (
+        "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/read.py",
+        "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/single_source/read.py",
+        "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/extended_pickup/read.py",
+        "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/extended_pickup/redeem.py",
+        "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/susceptibility/read.py",
+        "../experiments/collective_current/phase_transport/radiated_phase/work_ruler/held_receivers/returned_mark/read.py",
+        "../experiments/particle_identification/energy/rest_pair/oriented_capture/read.py",
+        "../experiments/particle_identification/energy/rest_pair/conjugate_probe/read.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/forecast.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/read.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/transfer.py",

@@ -1,0 +1,118 @@
+{
+  "id": "five-readings-one-source",
+  "title": "Can the receivers locate and weigh an unknown source?",
+  "rows": [
+    "OW-01",
+    "OW-12"
+  ],
+  "preparation": "Thirteen active homes include both weighed resting captures and three actual stops on the A route. Two signed bonds and three collectors count payments. Thirteen paid door surveys correct the finite payout.",
+  "scope": "These readings identify positive, additively coupled work inside this pickup. Applying the result to electric charge requires a measured coupling on independently isolated products.",
+  "frames": [
+    {
+      "label": "Calibrate the five readings",
+      "substrate": "Drive the ends of two internal bonds and the working neighbours of three collectors with restored batches of 4,032 grants. Count complete turns and survey every closing door.",
+      "observer": "Two named bond observers count payments in each direction. Three collecting neighbours count only their own receipts. Opening and closing door surveys supply the partial-turn correction.",
+      "clock": "Each observer keeps the local issue or receipt numbers between its two surveys.",
+      "reading": "Both donor positions and their strengths can be ambiguous on the two bonds. Of all ordinary outlet additions of size zero to three, two triples suffice to distinguish every single positive load.",
+      "values": [
+        {
+          "label": "Working homes",
+          "value": "13"
+        },
+        {
+          "label": "Successful outlet triples",
+          "value": "2 of 220"
+        },
+        {
+          "label": "Successful pairs",
+          "value": "0 of 66"
+        }
+      ],
+      "evidence": "README.md#what-the-observers-read"
+    },
+    {
+      "label": "Open the thirteen held trials",
+      "substrate": "Admit a single unknown dose at each of the thirteen working homes on separate copies. Compare the genuine weighed captures and three actual diverted stops with their fresh replacements.",
+      "observer": "The classifier receives five corrected readings. The funding record is opened separately for scoring.",
+      "clock": "Use a complete local discharge and the measured closing door at every home.",
+      "reading": "The inferred location and dose match every held purchase. Genuine and replaced singles give the same inferred load at each original site and diverted stop, even when the raw payouts differ.",
+      "values": [
+        {
+          "label": "Held site and dose pairs identified",
+          "value": "13 / 13"
+        },
+        {
+          "label": "Assigned held doses",
+          "value": "1 to 7"
+        }
+      ],
+      "evidence": "README.md#original-captures-and-held-predictions"
+    },
+    {
+      "label": "Buy the nearest two-load imitations",
+      "substrate": "Double the planned half-load comparison to make every dose an integer. Compare two at A with one at each of its closest two-site alternatives. Do the analogous comparison at B.",
+      "observer": "Compare the largest difference between the five corrected readings. For B both preparations give the same five raw counts.",
+      "clock": "The two measured final-door surveys distinguish the B preparations.",
+      "reading": "The funded differences match twice the minimum predicted differences among all 90 nontrivial half-pair placements per target.",
+      "values": [
+        {
+          "label": "Double-A versus nearest split",
+          "value": "560 / 4,032"
+        },
+        {
+          "label": "Double-B versus nearest split",
+          "value": "950 / 4,032"
+        }
+      ],
+      "evidence": "README.md#the-closest-two-half-alternatives"
+    },
+    {
+      "label": "Use two collectors to test any positive split",
+      "substrate": "Take the calibrated responses of collectors V and Z. Every single working home has a positive reading at Z.",
+      "observer": "For a positive mixture, V/Z is a weighted mean of the individual home ratios. The two weighed sources occupy the unique extremes.",
+      "clock": "The ratio uses corrected payments from the same discharge and door surveys.",
+      "reading": "The A ratio requires all contributing work at A. The B ratio requires all at B, even with unknown total dose. This finite implication covers positive additive work across the thirteen homes. Coincident parts and electrical coupling require different tests.",
+      "values": [
+        {
+          "label": "A · V/Z",
+          "value": "1 / 266"
+        },
+        {
+          "label": "Other homes exceed A",
+          "value": "at least 1 / 238"
+        },
+        {
+          "label": "B · V/Z",
+          "value": "1,541 / 14"
+        },
+        {
+          "label": "Other homes below B",
+          "value": "at most 197 / 14"
+        }
+      ],
+      "evidence": "README.md#what-two-collectors-prove-at-a-and-b"
+    },
+    {
+      "label": "Count the second receiver’s 147 payments",
+      "substrate": "Open B and eight neighbours around the original weighed capture. Admit 5,421 grants on a warmed copy and survey all nine doors before and after.",
+      "observer": "N (32674335) receives 2,584 payments and K (32674328) receives 147. On the original single flight N hears one and the changed door at B supplies the calibration.",
+      "clock": "N and K count their own signed receipts through clearance. Each closing survey is on a spare copy.",
+      "reading": "With unit gains at N and K and nonnegative gains elsewhere, B exceeds half. N and K each spent their counted receipts; their last jobs paid one another on separate copies. A withheld grant removed each last job and a fresh grant restored it. The electric coupling remains open.",
+      "values": [
+        {
+          "label": "N alone",
+          "value": "2,584 / 5,421"
+        },
+        {
+          "label": "N plus K",
+          "value": "2,731 / 5,421"
+        },
+        {
+          "label": "Margin above one half",
+          "value": "41 / 10,842"
+        }
+      ],
+      "evidence": "../extended_pickup/README.md"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "label": "Power both bonds before either can pay",
+  "substrate": "On four copies fund one end of P and one end of Q with 4,032 grants each. Every worker regains its ready door.",
+  "observer": "The endpoints count payments in both directions on P and Q. Every directional count on the thirteen-worker pickup matches the sum from independently powered sources.",
+  "clock": "Each endpoint numbers payments on its own book through clearance. The reading is an integrated count.",
+  "reading": "Reversing both drives gives (2,744, 2,832) on P and Q. Reversing oppositely oriented drives gives (1,904, −1,992). Squared current differences across all bonds recover the same two signed sums after normalization.",
+  "values": [
+    {"label": "Sum drive", "value": "5,576"},
+    {"label": "Difference drive", "value": "3,896"},
+    {"label": "Grants paid out per trial", "value": "8,064"}
+  ],
+  "evidence": "susceptibility/README.md"
+}
