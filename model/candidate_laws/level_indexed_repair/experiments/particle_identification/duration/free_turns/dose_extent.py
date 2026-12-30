@@ -38,7 +38,7 @@ def lift(u):
     return face * (2 * 4**202) + local
 
 
-def collar(stations):
+def collar(stations, *, size=661):
     """Only address arithmetic. Never allocate a full sphere."""
     reached = set(stations)
     for _ in range(14):
@@ -48,7 +48,7 @@ def collar(stations):
             assert tuple(map(lift, sides)) == contacts(202, lift(u))
             extra.update(sides)
         reached.update(extra)
-    assert len(reached) == 661
+    assert len(reached) == size
     assert sorted(map(lift, reached)) == list(map(lift, sorted(reached)))
     assert len(set(map(lift, reached))) == len(reached)
     assert all(v//2 % 257 != 139 for u in reached for v in (u, lift(u)))

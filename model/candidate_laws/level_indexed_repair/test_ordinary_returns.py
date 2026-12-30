@@ -208,10 +208,60 @@ def test_quiet_path_requires_both_originals_even_when_the_credits_agree():
 @pytest.mark.parametrize("name", [
     "remote_check", "clock_read", "page_read", "positive_read",
     "vacancy_read", "dose_read", "dose_extent", "exchange_read", "placement_read",
+    "radar_read", "seal_read", "guard_read", "page_count_read",
 ])
 def test_witness_books(name):
     folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
     run_path(str(folder / f"{name}.py"))["main"]()
+
+
+def test_clock_report_uses_only_the_page_available_at_the_deadline():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(folder / "seal_read.py"))
+    pages = [[3*i, [0]] for i in range(1, 8)]
+    pages[6][1][0] = (11 << 32) + 1
+    assert reader["call"](pages, True) == 4  # News at credit 21 is too late.
+    pages[5][1][0] = (13 << 32) + 8
+    assert reader["call"](pages, False) == 4
+    assert reader["call"](pages, True) == 3
+    pages[5][0] = 17
+    with pytest.raises(AssertionError):
+        reader["call"](pages, True)
+
+
+def test_echo_order_can_create_a_spurious_page_and_a_guard_can_prevent_it():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    writes = run_path(str(folder / "guard_read.py"))["writes"]
+    assert writes(0, [2, 1, 5])
+    assert not writes(0, [2, 5, 1])
+    assert not writes(0, [2, 9, 5])
+    assert not writes(3, [0, 0])
+
+
+def test_radar_marks_and_quiet_passages_must_survive_independent_checks():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(folder / "radar_read.py"))
+    panel = reader["load"]("radar.json.gz", "54c627cdec2553b204a59e9dde8b82f962c36c025ec0326a1f77287aa44b626f")
+    trial = panel["2/0"]
+    chart = {int(k): v for k, v in trial["chart"].items()}
+    row = trial["rows"]["4/4"]
+    _, _, _, books = reader["check"](32, 0, chart, row, 4, 4)
+    books[33][1][2].pop()
+    with pytest.raises(AssertionError):
+        reader["calibration"](32, books)
+    row["marks"][0][9] = 9  # Invent the very reply that both routes missed.
+    with pytest.raises(AssertionError):
+        reader["check"](32, 0, chart, row, 4, 4)
+
+
+def test_inverse_page_rule_must_check_partial_intakes():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    solve = run_path(str(folder / "page_count_read.py"))["solutions"]
+    # A full mask of seven blocks the pair only if no earlier prefix
+    # already contains the two target bits by themselves.
+    assert list(solve(7, [{3, 7}], {7})) == [(0, 2, 4)]
+    assert not list(solve(7, [{3, 7}], {3, 7}))
+    assert not list(solve(7, [{3, 7}, {7}], {7}))
 
 
 def test_reader_uses_the_receipt_within_its_intake_and_preserves_ambiguity():

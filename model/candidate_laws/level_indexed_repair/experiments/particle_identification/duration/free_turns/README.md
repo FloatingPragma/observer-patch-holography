@@ -26,6 +26,8 @@ For **completed replies on one bond**, the [two-ended bound](BOND.md) gives the 
 
 **How many reports made a round trip?** Two [compared books](EXCHANGE.md) identify a return through sixteen payments that the receiver alone cannot recognise. A one-bit addition to each clock mark lets a local reader recover the count. The comparison includes waiting.
 
+**An alarm for a late reply.** A [missing payment on each route](RADAR.md) adds one return at fixed endpoints. Even when all the endpoint payments continue, [one ordinary page](SEAL.md) distinguishes three returns from four. The calculation gives every three-label placement for this reader under independent local orders. On fresh releases all 132 calls for a late page matched the two clocks.
+
 ## 1 and 2a · What a receiver can predict
 
 Start with at most one resident per working register. Release one additional unit at an occupied register and let the law clear. At most one unit can move. A visit ends the flight on reaching a vacancy or collector. Match working payments by sender, side and ordinal, using the two local books. For this single flight the matching and local order give one causal chain. A complete chain is a comparison of the books. An individual home sees just its entries.
