@@ -32,3 +32,5 @@ OW-05, OW-06 and OW-07 retain their conditional grades. The three-turn charge me
 Run `python3 -IB check.py` with SymPy to verify the identities, the 2181 archive and all twelve terminal measurements. Run `python3 -IB acquire.py` with the candidate's native dependencies to reproduce the complete-sphere books.
 
 Two successive paid apertures on one free flight test the transported orientation on complete Level 3. [Experiment and controls](two_apertures/README.md)
+
+A [common guide for both orders](ordered_guides/README.md) carries one free release through both perpendicular half-turns and lets a downstream observer audit the route.

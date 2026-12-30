@@ -1,0 +1,65 @@
+{
+  "id": "ordered-half-turn-guides",
+  "rows": [
+    "OW-07"
+  ],
+  "title": "Which register receives the grant when two half-turns are reversed?",
+  "preparation": "Both orders of two perpendicular icosahedral half-turns are installed on a common guide. The inlet, launch register, endpoint and two output observers stay fixed when the pilot changes its first outgoing door.",
+  "scope": "A single free release tests spatial destinations, paid paths and retained order information. Relative spin phase still needs a coherent reference with the path records controlled.",
+  "frames": [
+    {
+      "label": "Exchange the two spatial turns",
+      "substrate": "After launch, the second arc is an exact rotated copy of the other order’s first arc. Each payment changes register lane.",
+      "observer": "On complete Levels 1, 2 and 3 the same grant reaches the same endpoint register under either order and pays the same downstream detector.",
+      "clock": "Each output observer receives an independent closing payment. It closes on credit 2 after a science hit and credit 1 after a miss.",
+      "reading": "Equal contact totals and equal output tickets hold in both starting lanes.",
+      "values": [
+        {
+          "label": "Contacts on either order, Levels 1 / 2 / 3",
+          "value": "13 / 36 / 76"
+        },
+        {
+          "label": "Destination lane from lane 0",
+          "value": "1 / 0 / 0"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Change the path around one corner",
+      "substrate": "In both orders, replace the same side of one half-turn arc by the four other sides around an original fivefold corner, transporting the detour along with the arc.",
+      "observer": "Each of the two orders now arrives at the opposite register on the same destination triangle. Both orders still agree with each other.",
+      "clock": "The altered guide pays three more contacts in either order. This counts transfers along the guide.",
+      "reading": "The switch is an observable change in the route parity at fixed spatial rotations.",
+      "values": [
+        {
+          "label": "Contacts on either deformed route",
+          "value": "16 / 39 / 79"
+        },
+        {
+          "label": "Destination lane from lane 0",
+          "value": "0 / 1 / 1"
+        }
+      ],
+      "evidence": "read.py"
+    },
+    {
+      "label": "Make order readable at the output",
+      "substrate": "On fresh copies mark the A-first waypoint on both arms. The local pilot also records different payees when the two orders leave.",
+      "observer": "The science receipt carries 4 after A first and 0 after B first. Without the mark the two downstream notebooks agree. The no-launch and stopped-grant controls still close.",
+      "clock": "The output observer reads the mark on its first local receipt and the close on its next.",
+      "reading": "The output can report a path choice. A relative minus sign needs an interference measurement with all distinguishing order records controlled.",
+      "values": [
+        {
+          "label": "Delivered mark, A first / B first",
+          "value": "4 / 0"
+        },
+        {
+          "label": "Exposures across three complete spheres",
+          "value": "96"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

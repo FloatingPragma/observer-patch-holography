@@ -118,6 +118,7 @@ def run():
         "../experiments/particle_identification/families/face_returns/bounded_charge/unforced/returns/boundary_drive/reciprocal_work/read.py",
         "../experiments/particle_identification/families/face_returns/bounded_charge/unforced/returns/boundary_drive/reciprocal_work/after_collection/read.py",
         "spin_order/charge_turns/cards.py",
+        "spin_order/charge_turns/ordered_guides/read.py",
         "spin_order/charge_turns/two_apertures/orbit/enclosed/read.py",
     ):
         subprocess.run([sys.executable, "-I", "-B", str(HERE / script)], check=True)
