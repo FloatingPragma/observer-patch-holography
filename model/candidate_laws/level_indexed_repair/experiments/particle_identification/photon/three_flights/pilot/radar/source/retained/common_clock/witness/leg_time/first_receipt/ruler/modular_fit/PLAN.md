@@ -1,0 +1,5 @@
+# Which observers can use uniformly spaced incoming credits?
+
+Take the 752 signed books from the steady block, its matched payments and the period of two incoming pilot receipts at 1950. Require dates assigned to the corresponding events one block later to advance by two. At each selected home with c incoming credits in the block, place consecutive receipts 2/c apart with a free time origin. Keep local order strict, including across the block boundary. These duration and stationarity conventions are physical hypotheses to test.
+
+Use all payments and books in each test. First give all paid transfers the same positive duration. Fit first 1950 and 62737, then include 62742 and 62832, then every home with incoming credits. Seek the full feasible range and test whether its endpoints admit distinct dates for consecutive local entries. For any exclusion seek a finite set of named payments and receipts proving it. As a control allow individual payments to have different positive transit times with all local credit clocks uniform. State how much of the physical clock and ruler remains identifiable.
