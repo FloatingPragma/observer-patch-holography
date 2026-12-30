@@ -93,4 +93,6 @@ if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run with assertions enabled.")
     for key, opening, use in cases():
-        print(key[:2], len(use), max(use.values()), enclose(opening, use))
+        result = enclose(opening, use)
+        assert result is not None, key
+        print(key[:2], len(use), max(use.values()), result)

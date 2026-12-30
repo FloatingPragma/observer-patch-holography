@@ -1,6 +1,7 @@
 """Ordinary paid-return experiments. The reader needs no native library."""
 
 from dataclasses import replace
+from functools import cache
 import gzip
 from hashlib import sha256
 import json
@@ -29,10 +30,15 @@ ROUTES = {
 }
 
 
+@cache
+def across_tile():
+    return Screen(6).across[:4**6].copy()
+
+
 def window(reverse, seed=SEED):
     """First 4**6 homes of original face zero. Cut sides absorb."""
     n = 4**6
-    across = Screen(6).across[:n]
+    across = across_tile()
     active = np.r_[np.repeat(np.arange(n) % 257 != 139, 2), False]
     near = np.full((2 * n + 1, 3), 2 * n, np.int32)
     for lane in (0, 1):
