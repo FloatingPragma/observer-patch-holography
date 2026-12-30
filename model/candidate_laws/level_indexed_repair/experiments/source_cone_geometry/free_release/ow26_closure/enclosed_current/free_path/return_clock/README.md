@@ -30,6 +30,19 @@ Zero means the return preceded the next mark. The 300-grant motor controls alone
 
 All twelve triples agree. For a direct count d the forecast at offset j was the integer part of (d + j)/3. For d = 3q + r each of the three readings contributes q and exactly r contribute one more. The sum recovers d even without the offset labels. The [reader](phase.py) checks the sum and each separate forecast. Each triple uses three preparations. Both devices share the repair service and the output door. The comparison establishes count transfer on these trials. An independent proper-time standard would have to survive changes of instrument and motion.
 
+## How well do these marks calibrate a clock?
+
+Consider only the order of entries at 2 in the 42 live equal-length records. Assume strictly ordered dates, uniform marks of period P on the direct clock and Q on both slower clocks, with a free phase per exposure. Assume that for each source the time from the issue to 9 until the receipt from 9 stays fixed across instruments and triggers. These are additional hypotheses. The observed directions and counts alone do not supply them.
+
+With n marks between issue and return, the duration lies strictly between (n − 1) and (n + 1) periods and must be positive. The mark before launch and the one after return are present in every book. For the long return the direct and slower bounds give
+
+    42P < duration < 44P
+    14Q < duration < 15Q.
+
+The second line intersects the bounds from 14 and 15 marks. A common duration exists exactly when **14/5 < Q/P < 22/7**. The short return only needs a positive duration below both 2P and Q. If Q = 3P the long return therefore lasts more than 21 times the short one. The two counts alone do not give a ratio of 43.
+
+The bounds are sharp for these local records. Put launch at zero and return at D. For period R choose the first mark after launch strictly between max(0, D − nR) and min(R, D − (n − 1)R). The interval is nonempty under the bounds above. Extend the marks in both directions and place the last issue to 11 between return and the next mark. The [exact check](phase.py) dates every entry this way at period ratios 2.9, 3 and 3.1. Dropping the requirement of a common duration across instruments allows any positive period ratio. This calculation concerns the local books at 2. It does not impose transit times or match dates elsewhere.
+
 ## 2a and 2b · Transfer off the guide
 
 The [inlet test](../../../../../../collective_current/phase_transport/radiated_phase/crest_clocks/third/on_ticket/outside/arms/survey/README.md) predicted how to date an ordinary receipt relative to a local mark. In the [free test](PLAN.md) a station H that appears twice on a known route hears clock payments from its spare neighbour K outside the route. Count the marks already received. Add one if the arriving payer ranks before K. Subtract the corrected counts at the two visits. For a launch triggered by the second mark use two as the start.

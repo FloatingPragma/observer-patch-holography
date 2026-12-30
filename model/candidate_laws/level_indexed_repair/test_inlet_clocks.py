@@ -64,4 +64,11 @@ def test_rate_and_trigger_controls():
 
 
 def test_equal_length_phase_sums():
-    assert sum(run_path(str(FREE / "phase.py"))["check"]().values()) == 12
+    lab = run_path(str(FREE / "phase.py"))
+    assert sum(lab["check"]().values()) == 12
+    raw = lab["load"](FREE / "phase.json.gz")
+    for a, b, step in ((14, 5, 1), (22, 7, -1)):
+        edge = lab["Q"](a, b)
+        with pytest.raises(ValueError, match="Incompatible clock periods"):
+            lab["calibration"](raw, edge)
+        lab["calibration"](raw, edge + lab["Q"](step, 1000000))
