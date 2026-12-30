@@ -1,5 +1,7 @@
 # Can the work between two receipts help date them?
 
+The [repeated acknowledgement test](load_test/README.md) now excludes a fixed positive issue weight on the busier instrument. The registered pilot readout survives ten acknowledgements with every original date fixed.
+
 **Yes, on these preparations.** Observer 1950 receives two pilot payments per ordinary source circuit. Under the calibration below, it assigns one pilot period to a gap with one receipt and no issues. If it sends three payments to acknowledge the pilot in that gap, it assigns **2½ periods**. The same rates, origins and issue placements give a strictly ordered dating of every payment on the original recurring books and on four changed preparations.
 
 | Preparation | Matched payments checked | Recurring origins refitted in the check |
