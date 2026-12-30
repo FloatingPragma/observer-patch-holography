@@ -11,7 +11,7 @@ LAB = run_path(str(HERE.parent / "acquire.py"))
 TEST = run_path(str(HERE / "order.py"))
 
 
-def acquire(radius, rev, gap, arm):
+def acquire(radius, rev, gap, arm, extra=None):
     def collect(bank, ix, roster, reverse, wait):
         from continuation import reserve, advance_reserved
         settled = reserve(bank, {})
@@ -35,9 +35,10 @@ def acquire(radius, rev, gap, arm):
             near, order, word = record(u)
             books[u] = [near, order, word.hex()]
         result = dict(books=books)
-        if arm == "three" and (radius, gap) in ((52, 2), (60, 6)):
+        working_window = (radius, gap) in ((52, 2), (60, 6)) or (extra is not None and gap == 6)
+        if arm == "three" and working_window:
             full = {u: record(u) for u in names.values()}
-            bounds = TEST["projection"](full)
+            bounds = TEST["projection"](full, extra)
             result["full"] = dict(stations=len(full), entries=sum(len(t[2]) for t in full.values()),
                                   bounds=bounds)
         return result

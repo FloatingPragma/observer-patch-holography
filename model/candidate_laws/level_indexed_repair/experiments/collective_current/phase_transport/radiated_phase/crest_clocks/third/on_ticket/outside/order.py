@@ -42,30 +42,32 @@ def dates(panel):
     return models, failures
 
 
-def projection(panel):
+def projection(panel, extra=None):
     """Match FIFO lanes. Propagate the latest strict ancestor on each clock."""
-    # The working set consists of one cursor and three counts per book,
-    # plus messages issued and still to be heard. No scheduler inputs.
+    # Retain up to four counts per book plus messages in transit. No dates.
+    clocks = CLOCKS if extra is None else {**CLOCKS, extra[0]: extra[1]}
+    assert len(clocks) == 3 + (extra is not None)
+    fourth = extra[0] if extra else None
     lanes = {(u, v): deque() for u, (near, _, _) in panel.items()
              for v in near if v in panel}
     cursor = dict.fromkeys(panel, 0)
-    latest = dict.fromkeys(panel, (0, 0, 0))
+    latest = dict.fromkeys(panel, (0, 0, 0, 0))
     waiting = {}
     ready = list(panel)
-    result = {u: [] for u in CLOCKS}
+    result = {u: [] for u in clocks}
     while ready:
         u = ready.pop()
         near, order, book = panel[u]
-        tick = 3 + order.index(CLOCKS[u]) if u in CLOCKS else None
+        tick = 3 + order.index(clocks[u]) if u in clocks else None
         i = cursor[u]
-        f, r, b = latest[u]
+        f, r, b, j = latest[u]
         while i < len(book):
             op = book[i]
             if op < 3:
                 v = near[op]
                 if v in panel:
                     lane = lanes[u, v]
-                    lane.append((f, r, b))
+                    lane.append((f, r, b, j))
                     if waiting.get(v) is lane:
                         del waiting[v]
                         ready.append(v)
@@ -75,21 +77,23 @@ def projection(panel):
                     if not lane:
                         waiting[u] = lane
                         break
-                    x, y, z = lane.popleft()
+                    x, y, z, k = lane.popleft()
+                    j = max(j, k)
                     f, r, b = max(f, x), max(r, y), max(b, z)
                 if op == tick:
-                    result[u].append((f, r, b))
+                    result[u].append((f, r, b, j)[:len(clocks)])
+                    j += u == fourth
                     f, r, b = f + (u == F), r + (u == R), b + (u == B)
             i += 1
-        latest[u] = f, r, b
+        latest[u] = f, r, b, j
         cursor[u] = i
     assert not waiting and not any(lanes.values())
     assert all(cursor[u] == len(row[2]) for u, row in panel.items())
     return result
 
 
-def violations(bounds, model):
+def violations(bounds, model, clocks=CLOCKS):
     return [(u, n, v, k) for u, seq in model.items()
             for n, (date, past) in enumerate(zip(seq, bounds[u], strict=True), 1)
-            for v, k in zip(CLOCKS, past, strict=True)
+            for v, k in zip(clocks, past, strict=True)
             if k and v in model and model[v][k-1] >= date]

@@ -1,5 +1,7 @@
 # Can another observer overturn the clock comparison?
 
+[Two clocks with different senders](PAIR.md) bound a relative period on one blank train. The same calculation shows where the three-clock comparison fails.
+
 **Two more books rule out the original pair of uniform clocks in window 55.** They establish an order reversal missed by the 17 observers. A different pair of clocks works even with every working book in each of four complete windows. The order fixes useful intervals. It still allows different elapsed times within them.
 
 This is level-indexed repair v0.1. The final law remains open. The [plan](PLAN.md) separates the discovery on the radius 52 preparation from the held tests on three other radii. [Settled continuations](books.json.gz) · [Reader](read.py) · [Order calculation](order.py) · [Native acquisition](acquire.py)
