@@ -87,6 +87,7 @@ def main():
             )
             limit = bound(table)
             largest = max(max(row) for row in table)
+            assert limit > Q(8, 100) * largest
             print(
                 arm,
                 k,

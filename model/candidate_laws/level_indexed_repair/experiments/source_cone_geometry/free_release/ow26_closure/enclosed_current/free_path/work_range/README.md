@@ -30,3 +30,5 @@ On seed 1477, pulse source 0 with 96 grants. Use the 96-grant **blank** work rul
 The work comparison provides a common operational ruler for a specified preparation, a named source and the measured flight. It excludes the claim that this source pulse always redirects the first paid step inward on that ruler. It leaves proper distance, release from rest, elapsed flight time and the inverse-square acceleration with unfitted strength open. A change of settled source traffic can affect both the future route and the instrument used to describe it.
 
 Run `python3 -IBS read.py` for all comparisons or `python3 -IBS read.py --case 202/1477 0/96/1` to inspect the exact prices at one launch. In the simulation environment, `python -IB acquire.py` repeats the ruler purchases from just the forecast and training archives. [Station selection](selection.py) · [Native acquisition](acquire.py)
+
+[Five of these stations test the flat three-dimensional interpretation of their measured ruler.](SPATIAL.md)
