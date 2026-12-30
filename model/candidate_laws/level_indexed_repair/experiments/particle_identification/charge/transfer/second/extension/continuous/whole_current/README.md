@@ -35,3 +35,5 @@ A [matched intake at the positive donor](matched_intake/README.md) tests the sha
 Run `python3 -IBS read.py`, `python3 -IBS admission.py` and `python3 -IBS directions.py`. To repeat the full receiver-only classification use `python3 -IBS admission.py --all`. With the native dependencies, `python3 -IB acquire.py` reproduces the archive.
 
 [Three returns at the same prices](returns/README.md) force a nonzero signed change under localization even with arbitrary real transfers. Two donors distinguish the predicted half-turn readings.
+
+[Which readings survive clearance?](three/README.md) On one Level 202 preparation the new payment words distinguish exactly three classes of signed totals. Sixteen neutral observers can recover the integer by retaining earlier entries.

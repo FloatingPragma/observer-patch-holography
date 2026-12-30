@@ -81,3 +81,138 @@ def test_reference_does_not_assign_a_partner_in_a_mixed_arrival():
     totals = readings["verify"]()
     assert totals["comparisons"] == 192 and totals["joint"] == 16
     assert [totals["one receipt", k] for k in ("low", "high", "unresolved")] == [4, 8, 4]
+
+
+def test_stopped_commands_reproduce_the_cell_turns():
+    folder = ROOT.parent / "turns"
+    reader = runpy.run_path(str(folder / "read.py"))
+    frames = runpy.run_path(str(folder / "frames.py"))
+    assert len(frames["verify"](reader["main"]())) == 12
+    runpy.run_path(str(folder / "selection.py"))["verify"]()
+
+
+def test_detector_is_blind_to_command_cost_and_checks_both_panels():
+    reader = runpy.run_path(str(ROOT.parent / "turns/read.py"))
+    data = reader["json"].loads(reader["gzip"].decompress(
+        (ROOT.parent / "turns/books.json.gz").read_bytes()
+    ))["0"]
+    case = data["cases"]["AB"]
+    for panel, sites in enumerate(((17, 4), (41, 24))):
+        books = {str(u): case["books"][str(u)] for u in sites}
+        assert reader["detect"](data, books, panel) == [0, 1, 3]
+        books[str(sites[0])] = books[str(sites[0])][2:]
+        with pytest.raises(AssertionError):
+            reader["detect"](data, books, panel)
+    case["costs"][0] -= 1
+    with pytest.raises(AssertionError):
+        reader["audit"](data, case, "AB")
+
+
+def test_optical_release_on_all_five_openings():
+    for name in ("flight_read.py", "single.py"):
+        runpy.run_path(str(ROOT.parent / "turns" / name))["main"]()
+
+
+def test_order_on_equal_bills_and_central_sign():
+    reader = runpy.run_path(str(ROOT.parent / "turns/cover.py"))
+    reader["main"]()
+    # Independent products for the two opposite lifts on equal budgets.
+    assert reader["lift"]("UVVUUVV") == (4, 1, 2, 2)
+    assert reader["lift"]("VUUVUVV") == (1, 4, 3, 3)
+
+
+def test_mark_timing_and_two_observer_frame_recovery():
+    turns = ROOT.parent / "turns"
+    reader = runpy.run_path(str(turns / "ticket_read.py"))
+    blocks = reader["main"]()
+    # No relabelling can restore a contrast erased by the shifted pilot.
+    for name in ("UVVU", "VUUV"):
+        for tag, expected in (("six", {"UVVU": "5", "VUUV": "7"}[name]), ("shift", "1")):
+            stream = b"".join(blocks[tag, 1, b] for b in name)
+            assert reader["action"](reader["CHARTS"][1], stream)[4] == expected
+    frames = runpy.run_path(str(turns / "harmonics.py"))
+    frames["main"]()
+    mount = reader["GROUP"]["FLIGHT"]["load"](turns / "books.json.gz")["0"]
+    books = mount["cases"]["tour"]["books"]
+    # Remove a worker receipt in the ambiguous 0 to 1 transition.
+    word = bytes.fromhex(books["17"])
+    marks = [i for i, t in enumerate(word) if t == 4]
+    assert word[marks[6]+1] == 3
+    books["17"] = (word[:marks[6]+1] + word[marks[6]+2:]).hex()
+    assert frames["recover"](mount, 1)[0] == (frames["LAB"]["TOUR"] + "A") * 5
+    with pytest.raises(ValueError):
+        frames["recover"](mount, 0)
+
+
+def test_unmarked_end_receivers_and_equal_work():
+    turns = ROOT.parent / "turns"
+    reader = runpy.run_path(str(turns / "release_read.py"))
+    reader["main"]()
+    load = runpy.run_path(str(turns / "flight_read.py"))["load"]
+    mount = load(turns / "release.json.gz")["0/3"]
+    shot = mount["cases"]["0/VUUVUUV/bare"]
+    # On a complete sphere both panels can identify the paid arm from
+    # their own positive receipt alone. Erasing a relay breaks the audit.
+    for site, pair, expected in ((26, (1, 4), "4"), (1, (2, 5), "5")):
+        single = {str(site): shot["books"][str(site)]}
+        assert reader["hear"](mount, single, pair, False) == expected
+        with pytest.raises(AssertionError):
+            reader["hear"](mount, {str(site): single[str(site)]*2}, pair, False)
+    del shot["books"]["31"]
+    with pytest.raises(KeyError):
+        reader["audit"](mount, shot, "02234", "VUUVUUV", "bare")
+
+
+def test_two_panels_recover_the_lift_after_the_last_turn():
+    turns = ROOT.parent / "turns"
+    reader = runpy.run_path(str(turns / "three_read.py"))
+    frames = reader["main"]()
+    runpy.run_path(str(turns / "coincidence.py"))["main"]()
+    assert frames[reader["GROUP"]["MINUS"]] == (4, 4, 7)
+    load = runpy.run_path(str(turns / "flight_read.py"))["load"]
+    mount = load(turns / "three.json.gz")
+    # Discard every preparation, controller and worker ticket.
+    for side, observers in enumerate(((96, 135, 55, 50, 150, 147), (130, 25, 21, 185, 116, 346))):
+        for word, answer in (("ABBABAAB", (4, 1, 4)), ("BAABABBA", (4, 7, 0))):
+            case = mount["forward"][word]
+            books = {str(i): case["books"][str(i)] for i in observers}
+            assert reader["panel"](mount, books, side) == answer
+            books[str(observers[0])] = books[str(observers[0])][2:]
+            with pytest.raises(AssertionError):
+                reader["panel"](mount, books, side)
+    with pytest.raises(AssertionError):
+        reader["audit"](mount, mount["forward"]["AABAB"], "AABAB", True)
+
+
+def test_only_one_counter_setting_transfers_to_every_opening():
+    turns = ROOT.parent / "turns"
+    runpy.run_path(str(turns / "transport.py"))["main"]()
+    runpy.run_path(str(turns / "return_read.py"))["main"]()
+    runpy.run_path(str(turns / "binary.py"))["main"]()
+    reader = runpy.run_path(str(turns / "opposite_read.py"))
+    reader["main"]()
+    load = runpy.run_path(str(turns / "flight_read.py"))["load"]
+    data = load(turns / "opposite.json.gz")
+    # The same final reading can mask a different controller setting.
+    mount = data["mount"]
+    for tag in ("01", "00"):
+        shot = data["offsets"][tag]["ABBB"]
+        assert reader["LAB"]["panel"](mount, shot["books"], 0) == (0, 7, 3)
+    with pytest.raises(AssertionError):
+        reader["LAB"]["audit"](mount, data["offsets"]["00"]["ABBB"], "ABBB", False, (0, 1))
+
+
+def test_isolated_answer_does_not_replace_the_shifted_survey():
+    reader = runpy.run_path(str(ROOT.parent / "turns/single.py"))
+    data = reader["FLIGHT"]["load"](ROOT.parent / "turns/single.json.gz")
+    shots = data["data"]["5/1"]["shots"]
+    original = shots["B//catch"]
+    passed = shots["B//pass"]
+    for j in (0, 1, 2, 5):
+        u = str(data["rim"][j])
+        assert passed["final"][u] == original["final"][u]
+    for pair in ((0, 2), (1, 5)):
+        assert reader["resolve"](data, original, pair) == 0
+        assert reader["resolve"](data, passed, pair) == 6
+        with pytest.raises(KeyError):
+            reader["resolve"](data, {**passed, "shifted": {}}, pair)

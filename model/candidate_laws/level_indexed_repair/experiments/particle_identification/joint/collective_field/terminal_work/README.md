@@ -1,0 +1,27 @@
+# Two zero-circulation preparations give different work at the same receiver
+
+**Catcher 33360904 needed one new grant to pay its next job on one preparation and two on the other.** On both, the independently surveyed circulation on each of two faces was zero relative to the undriven control, before launch and at the arriving signed deposit. The registrations resolve the cause. The field source had made opposite payments across the shared W–E contact. Both preparations placed the same six grants and left the same holdings. [Registered comparisons](PLAN.md) · [Held receipts](joint.json.gz) · [Replay the two comparisons in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=terminal-field-work)
+
+## What the observers measured
+
+**2a and 2b.** Launch the same freely clearing collective release on each of the [six original Level 202 guides](../README.md). A paid survey of ready doors and witnessed holdings places the full ternary increment $q$ at W when W hears from B. W then has the one immediately payable job. Three guides carry $q=+1$ and three carry $q=-1$ in the previously calibrated inventory. The change of sign compares different physical guides. Each comparison between field sources uses one fixed guide and incident sign.
+
+Let $a$ count the source payments W→E minus E→W, and $b$ count the oriented source payment on each of the two other driven contacts. Each source may be reversed or left idle. The first face's oriented ticket count is $c=a+b$, and the second's is $-c$. The independent paid-door surveys change by $(-c,c)$. Catcher F starts vacant. Its first-job price falls from two grants to one if it receives the work. Write $H$ for this saving in grants. F also takes a signed inventory reading in the same centered units as the incoming $q$.
+
+| W–E setting $a$ | $H$ at remote $b=-1$ | $H$ at $b=0$ | $H$ at $b=+1$ | First payee of W |
+|---:|---:|---:|---:|---|
+| −1 | **1** | 1 | **1** | E |
+| 0 | 0 | 0 | 1 | E |
+| +1 | **0** | 0 | **1** | B |
+
+Bold entries are the four jointly driven preparations. The earlier experiment covered the middle row and column. On those 60 earlier records, $H=\max(c,0)-a$. Before acquiring the joint cases we wrote down three forecasts in the local plan: that extrapolation, its version clipped to zero or one grant, and the full payment sequence after W's receipt from the measured ready doors. The plan and results are published together. The raw formula predicted a negative saving at $(+1,-1)$ and passed **36 of 48** held trials. Clipping it passed **48 of 48**. Following the payable unit through the measured door at each holder predicted the first W issue and the complete sequence through clearance on **all 108 histories**. Both physical collars reproduced the same records. These counts enumerate exact preparations and do not estimate frequencies in a population. [Acquisition](acquire.py) · [Independent receipt calculation](read.py)
+
+On the positive guide launched at 32674332, observer W is 33360908 and E is 33360911. With $a=-1,b=+1$, W receives the scientific payment from B on local credit 2 and pays E. E then pays F = 33360904. With $a=+1,b=-1$, W receives from the same B on credit 1 and pays B. The last receiver is 33360916. The earlier field payment accounts for the one-credit difference at W. The recorded local clock and the shared-contact current distinguish these two zero-circulation preparations.
+
+## Which sign is responding?
+
+Across all nine preparations **F's measured terminal increment is $-qH$**. Changing the guide sign changes F's independently measured stock coefficient. The work saving itself has the same values for both source signs. On the original five settings the positive-minus-negative difference in work is −1 grant for a W–E drive and +1 for the other drive, for either incident sign. The signed differences are respectively $q$ and $-q$. Any single prediction $\lambda q$ for that signed difference based solely on the two face readings therefore misses at least one actuator by one centered inventory unit. This comparison addresses the tested field descriptor. Two additional directed source counts can distinguish the actuators.
+
+The [independent fixed-probe control](../../target_sign/README.md) checks that a native work detector can genuinely resolve polarity. At one physical target the same incoming probe on credit 4 gave marginal F-minus-W payouts of 0, +1 and −1 for the three independently surveyed target increments. All 42 preparations and 84 probe or control branches were checked. With the original captured cohort withheld, direct grants reproduced both signed responses. On that instrument the occupancy and the ready door predict the reading. On the present terminal instrument routing and F's own coefficient predict it. A distinguishing electric calibration for OW-01, OW-12 and OW-20 would use the same excitation as a source and as a responding target, with matched funding and a separately measured force or impulse. A finite implication from independently established premises on that excitation would also identify the current.
+
+Run `python3 -IBS read.py` here to score the 60 archived and 48 held histories. Run `python3 -IBS ../../target_sign/read.py` for the independent signed control. In the law environment, `python -IB acquire.py` repeats the held experiment at collar widths five and nine and compares the compact books byte for byte.
