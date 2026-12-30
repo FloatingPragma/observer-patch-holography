@@ -43,6 +43,14 @@ Each team recovered every branch in **48 of 48 settings**. The 24 new settings c
 
 **How long does the ambiguity last?** Compare S, S with L, and the triple on Level 4. With the short selector, the three signed books at 0 agree through 4,395 entries, including payloads. The peer marks there agree through credit 2,124. The contact books at 7 and 4 agree through 4,247 and 4,311 entries respectively. With the long selector the corresponding counts are 4,401 entries, 2,151 marks, 4,301 entries and 4,323 entries. These lengths come from a later inspection. At settlement each of 0, 7 and 4 has 16 distinct contact books on each level. A lookup on those books would require testing on fresh openings.
 
+## 2b · A sharp clock bound from order alone
+
+Even **without** an assumption about handling, at least one of 0 and 7 must have a longest receipt interval **more than twice** its shortest. Consider their first six intakes. Both pay each other after each group and hear from each other first. The matched payments therefore order the entire receipt groups alternately, beginning at 7. A full group of three receipts at 0 lies strictly between two consecutive receipts at 7. Another full group at 7 lies strictly between two consecutive receipts at 0.
+
+Write m and M for the smallest and largest gaps in each book in any strictly increasing dating respecting these payments. Then M₇ > 2m₀ and M₀ > 2m₇. Multiplying gives the claim, even allowing different rates at the two stations.
+
+The factor two is sharp for this projection. Start the successive groups 2 + ε apart for any positive ε. Use offsets 0, 1, 2 in a full group and 0, 2 when 7 misses its middle receipt. All group boundaries allow strictly ordered issues between them. The largest gap is 2 + 2ε and the smallest is one. This construction witnesses an infimum for the two books. It supplies no physical clock.
+
 ## 2b · A clock comparison that leaves out both disturbed stations
 
 Follow the [reference path](BYPASS_PLAN.md) in the signed books.

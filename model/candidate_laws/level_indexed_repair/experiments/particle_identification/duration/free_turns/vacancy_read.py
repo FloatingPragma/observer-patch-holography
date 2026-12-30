@@ -89,6 +89,20 @@ def audit(chart, books, route, spare):
                     assert dict(books[v][0][i])[u] == bits
 
 
+def brackets(books):
+    """The first six receipt groups alternate strictly between 7 and 0."""
+    for u, v in ((7, 0), (0, 7)):
+        out, inc = books[u]
+        assert all(block[0][0] == v for block in inc)
+        assert all(v in dict(block) for block in out)
+        assert len(inc[0]) == len(inc[-1]) == 3
+        assert all(len(block) == 3 or (u == 7 and list(dict(block)) == [0, 4])
+                   for block in inc)
+    # Each direction has an interior full group strictly enclosed by the
+    # last receipt of the previous peer group and the first of the next.
+    assert any(len(row) == 3 for row in books[7][1][1:-1])
+
+
 def compare(t, chart, words):
     """Check the six references and propagate equal gaps along the quiet path.
 
@@ -161,6 +175,7 @@ def main():
                 route = path(t, detour, first)
                 assert guess == len(route)//2
                 audit(chart, books, route, spare)
+                brackets(books)
                 assert compare(t, chart, words) == (level != "2")
                 original.add(bytes.fromhex(words["0"])[:36])
                 scores[guess, seen] += 1

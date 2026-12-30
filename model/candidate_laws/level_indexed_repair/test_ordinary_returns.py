@@ -138,6 +138,48 @@ def test_work_legs_and_clock_on_the_weighed_cut():
     assert relative[0] <= Fraction(1, 3) <= relative[1]
 
 
+def test_one_bit_for_all_monotone_pairs_through_five_credits():
+    from itertools import combinations_with_replacement, product
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(folder / "exchange_read.py"))
+    valid = invalid = 0
+    for n, m in product(range(6), repeat=2):
+        for f, g in product(combinations_with_replacement(range(m+1), n),
+                            combinations_with_replacement(range(n+1), m)):
+            cycle = any(i <= g[j-1] for i, j in enumerate(f, 1) if j)
+            try:
+                a, b = reader["joined"]((list(f), list(g)))
+            except ValueError:
+                assert cycle
+                invalid += 1
+                continue
+            assert not cycle
+            for side, (own, peer, marks) in enumerate(((a, b, f), (b, a, g))):
+                bits = [peer[j] % 2 for j in marks]
+                assert own == reader["local"](side, marks, bits)
+                assert own == [0] + [max([0] + [v+1-side for v in peer[1:j+1]]) for j in marks]
+            valid += 1
+    assert (valid, invalid) == (36099, 74934)
+
+
+def test_exchange_clock_rejects_cycles_and_distinguishes_a_missing_acknowledgement():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(folder / "exchange_read.py"))
+    with pytest.raises(ValueError):
+        reader["joined"](([1], [1]))
+    assert reader["joined"](([0, 0, 1], [2])) == ([0, 0, 0, 1], [0, 0])
+    # A report with the right credit and the wrong parity misses a return.
+    data = reader["load"]()
+    packet, wire, clock, _ = reader["replay"](data["0"])
+    alternative, other, slower, _ = reader["replay"](data["26"])
+    assert packet == alternative and clock[0][5] == 3 and slower[0][5] == 2
+    marks = data["0"]["fronts"][0]
+    assert reader["local"](0, marks, wire) == clock[0]
+    assert reader["local"](0, marks, other) == slower[0]
+    wire[4] ^= 1
+    assert reader["local"](0, marks, wire)[5] != clock[0][5]
+
+
 def test_loss_must_leave_the_reported_step_short_and_later_marks_one_behind():
     folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
     reader = run_path(str(folder / "vacancy_read.py"))
@@ -165,7 +207,7 @@ def test_quiet_path_requires_both_originals_even_when_the_credits_agree():
 
 @pytest.mark.parametrize("name", [
     "remote_check", "clock_read", "page_read", "positive_read",
-    "vacancy_read", "dose_read", "dose_extent",
+    "vacancy_read", "dose_read", "dose_extent", "exchange_read",
 ])
 def test_witness_books(name):
     folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"

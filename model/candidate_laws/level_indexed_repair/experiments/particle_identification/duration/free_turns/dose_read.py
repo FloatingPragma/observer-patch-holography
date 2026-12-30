@@ -98,6 +98,7 @@ def check_run(t, chart, row, detour, expected):
             for v, bits in sent[i]:
                 if v in books:
                     assert dict(books[v][1][i])[h] == bits
+    V["brackets"](books)
     assert V["compare"](t, chart, words) == (t != 32)
     return when
 
