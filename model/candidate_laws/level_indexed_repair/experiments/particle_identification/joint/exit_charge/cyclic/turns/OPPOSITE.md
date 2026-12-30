@@ -86,4 +86,17 @@ At setting 00 each of the two new panels on the complete Level 3 sphere measured
 
 Both panels agreed with every intermediate Level 2 prediction across 193 separately prepared trials. Each trial ends with one survey on each ring. The counts come from comparing trials of increasing length. No observer uses a simulator step as a clock. The same chosen apparatus works at two sizes. Its periods alone give no physical conversion between levels.
 
+### Do the two local counts agree on interval lengths?
+
+**The same pair of intervals comes in opposite orders.** This further check uses the [Level 3 books](returns.json.gz) for three repetitions of BAB, opening with no A preparation, setting 00. At 257 mark the receipts from 512 and count those from 0. At 156 mark those from 159 and count those from 133. Each has 42 marks. Use the first mark of each seven-mark survey as its start. Compare successive starts, including the left endpoint only. The matching of the six surveys comes from the common controller. It does not impose simultaneity.
+
+| Receiver | Pilot marks per interval | Worker receipts in the five intervals |
+| --- | ---: | --- |
+| 257 | 7 | 5, 4, 2, 1, 4 |
+| 156 | 7 | 5, 2, 3, 1, 4 |
+
+Suppose the two clocks are to assign the same lengths to these intervals after a fixed positive rate conversion. Absorb the conversion into the weights. Let $u,v$ be the nonnegative values of a worker receipt at 257 and 156. Allow separate constant values per pilot receipt. Subtract interval three from interval two. The pilot contributions cancel, leaving $2u=-v$. Only zero worker weights work. If the two readings may differ by at most $\epsilon$ per interval in the common unit, $2u+v\le 2\epsilon$. The remaining common count comes from the supplied pilots. The test leaves variable rates and readers sensitive to order open.
+
+Even the **complete books at those two catchers** are identical across all nine offsets for this word. At 00 the two terminal panels read 447. At 10 they read 401, the opening answer. The first is the central partner of the second in the calibrated frame table. No function of those two catcher books alone distinguishes the different terminal readings. This explains why calibrating by returns needs the later panels.
+
 Run `python -IBS transport.py` for the classification, `python -IBS opposite_read.py` for the receipt checks and `python -IB opposite.py` for the native comparison. Run `python -IBS return_read.py` and `python -IB returns.py` for the Level 3 checks.
