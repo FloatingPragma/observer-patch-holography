@@ -48,3 +48,5 @@ Run `python3 -IBS read.py` and `python3 -IBS bounds.py` here. With the native de
 [Y's own paid test](purchase/README.md) separates the three catches at entries 8 and 36. An equally funded replacement preserves every subsequent ticket. Emptying a neutral station five contacts away makes a negative and a zero record coincide.
 
 [One counted optical pulse](light/README.md) after each catch reaches a different detector. All 18 compatible guides predict the same detector identities with Y's exit fixed. An earlier neutral payment can erase the distinction between two catches if the third calibration is lost.
+
+[A second grant](half_turn/README.md) reverses the signed sum for both charged launches on all 18 short guides. Every subsequent short probe still follows the original route. A finite bound separates a ternary response from an odd electric unit on each grant under an independent phase calibration.
