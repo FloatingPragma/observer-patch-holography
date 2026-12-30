@@ -1,0 +1,67 @@
+{
+  "id": "capturing-the-passing-crest",
+  "rows": [
+    "OW-03",
+    "OW-04",
+    "OW-30"
+  ],
+  "title": "Can the middle observer spend a passing crest?",
+  "preparation": "Two pairs of ordinary paid paths meet at 65180. Three stations in the striped region date the outward pulse on receipts from their own clock neighbours.",
+  "scope": "Observed work available at a local date, paid interception and a continuous two-lobe work account on two Level 202 windows. Invariant particle energy is open.",
+  "frames": [
+    {
+      "label": "Buy the same twelve jobs at each station",
+      "substrate": "On independent copies try twelve consecutive payments, four to each neighbour. Add one grant after a refusal and retry.",
+      "observer": "The crest pays for three jobs before any new funding. The trough pays for one. The blank pays for two.",
+      "clock": "At 64157, 62751 and 62737 the respective crest arrives on local tick 2, 4 and 6. The trough follows one tick later.",
+      "reading": "The moving surplus buys a real job earlier.",
+      "values": [
+        {
+          "label": "Price at crest / blank / trough",
+          "value": "9 / 10 / 11"
+        },
+        {
+          "label": "Bilateral job payments checked",
+          "value": "864"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Hold one local payment until the next clock receipt",
+      "substrate": "62751 pays two neighbours at the crest. It holds one further grant until its next receipt from clock payer 62748, then pays 62746.",
+      "observer": "62737 still reads the normal pulse if the appointment is one tick early. At the crest the hold instead suppresses both lobes. The same gate leaves the blank unchanged.",
+      "clock": "Its own clock dates the middle release at tick 5 or 6. The downstream observer independently dates its two signal readings.",
+      "reading": "When the third payment waits, 62737’s first 278 words agree with the untreated blank. The next one differs.",
+      "values": [
+        {
+          "label": "Downstream pass / hold",
+          "value": "+1, −1 / 0, 0"
+        },
+        {
+          "label": "Matching local words",
+          "value": "278"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Account for both lobes on one continuous history",
+      "substrate": "Count every receipt and payment from the beginning of the crest intake through the jobs following the trough. Include the clock-free intake between them.",
+      "observer": "At each receiver source and blank agree on every directed-door count across this window. One fresh grant supplied on the blank reproduces the downstream crest alone.",
+      "clock": "The full account spans two identified intakes at the same station. A later source launch shifts both dates by one local tick.",
+      "reading": "The measured advantage is a change in when the funds are available. The assay finds no net extra grant in the completed two-lobe window.",
+      "values": [
+        {
+          "label": "Received / paid",
+          "value": "5 / 5"
+        },
+        {
+          "label": "Downstream after funding the blank",
+          "value": "+1, 0"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

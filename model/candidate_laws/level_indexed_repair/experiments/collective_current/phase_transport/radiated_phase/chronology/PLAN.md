@@ -1,0 +1,3 @@
+# Can one observer date a crest recorded at another station?
+
+On the same collision and its two dates, compare the closed crest and trough records at 64157, 62751 and 62737. Retain the actual local books near the route. Use only the local order of words and a payer's issue followed by its matched receipt. For every closed lobe, ask which clock receipts at the *same reference station* precede and follow it by these relations. Take differences on that one clock, allowing the entire interval. Compare the same clock dates in the blank. An overlapping bracket or a missing chain is a possible result. The number of scheduler visits and the distance between site names are unavailable to the reader.
