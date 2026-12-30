@@ -1,0 +1,145 @@
+{
+  "id": "crest-contact-clock",
+  "title": "Which clock keeps time across a travelling crest?",
+  "rows": [
+    "OW-03",
+    "OW-26",
+    "OW-29"
+  ],
+  "preparation": "On a bounded Level 202 region, move only the final launch path. Observer 62737 labels two complete intakes. Neighbour 62742 answers on ordinary payments.",
+  "scope": "Tests time transfer, the work price of the same crest, shared information and one proposed gravity calibration. The labels and preparation are supplied. Physical light speed, matter frequency and gravity remain open.",
+  "frames": [
+    {
+      "label": "Hear the same two requests",
+      "substrate": "The writer labels the first two complete intakes after tick seven. It has no gap setting.",
+      "observer": "62737 and 62742",
+      "clock": "Receipts from 63112 at 62737 and from 62737 at 62742",
+      "reading": "Both counters give the same dates on the two requests. Removing the last path removes the last request.",
+      "values": [
+        {
+          "label": "Short",
+          "value": "8, 10"
+        },
+        {
+          "label": "Long",
+          "value": "8, 12"
+        },
+        {
+          "label": "Last path absent",
+          "value": "8 only"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Give the reflector a longer wait",
+      "substrate": "62742 hears two new payments from 62741 before marking each answer.",
+      "observer": "62737",
+      "clock": "Pilot receipts compared with the incoming payment number",
+      "reading": "The short gap grows to three on the pilot clock. Counting the answering neighbour’s payments recovers two. A frozen rule predicts all 208 detected replies across four waits.",
+      "values": [
+        {
+          "label": "Short, pilot",
+          "value": "9, 12"
+        },
+        {
+          "label": "Short, neighbour",
+          "value": "10, 12"
+        },
+        {
+          "label": "Long, neighbour",
+          "value": "10, 14"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Check the whole record",
+      "substrate": "Test nine choices of a single payer at each end against every ordered exchange among 17 stations.",
+      "observer": "62737 and 62742",
+      "clock": "One constant period per observer with a free offset",
+      "reading": "One pair fits the full calibration record and eleven further records. Two different leg durations still fit every tagged payment.",
+      "values": [
+        {
+          "label": "F payer",
+          "value": "63112"
+        },
+        {
+          "label": "R payer",
+          "value": "62737"
+        },
+        {
+          "label": "Possible leg times",
+          "value": "⅛ or ¼ tick"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Spend the final crest",
+      "substrate": "On matched copies withhold the last payment from 62737 or replace it by a grant at 62832.",
+      "observer": "62832",
+      "clock": "Issuing turn after pilot receipt 10 or 12 at 62737",
+      "reading": "Both spacings save one grant for the same return job. The job measures local work. An energy calibration would require another comparison.",
+      "values": [
+        {
+          "label": "Received",
+          "value": "0 grants"
+        },
+        {
+          "label": "Withheld",
+          "value": "1 grant"
+        },
+        {
+          "label": "Replaced",
+          "value": "0 more grants"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Change who can spend",
+      "substrate": "After the same replies repeat the survey with 96 grants at each endpoint separately.",
+      "observer": "62737 and 62742",
+      "clock": "Same signed prefix before each purchase",
+      "reading": "The squared work distance increases as neighbours participate. This is a direct test of the ruler boundary.",
+      "values": [
+        {
+          "label": "Pair",
+          "value": "1/2"
+        },
+        {
+          "label": "With neighbours",
+          "value": "19/32"
+        },
+        {
+          "label": "Full window",
+          "value": "193/288"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Compare information and area",
+      "substrate": "Read the two spacings on untouched copies with the label writers off.",
+      "observer": "62737 and 62742",
+      "clock": "First difference at local entries 55 and 54",
+      "reading": "An equally mixed source supplies one shared bit. Varying the weights changes the information while all six work distances stay fixed. A physical entropy and area still need identification.",
+      "values": [
+        {
+          "label": "Full paths",
+          "value": "1 shared bit"
+        },
+        {
+          "label": "Third path absent",
+          "value": "0 bits"
+        },
+        {
+          "label": "Changed ranges",
+          "value": "0 of 6"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

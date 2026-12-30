@@ -1,5 +1,7 @@
 # A source the optical pulse never visits
 
+[One clock dates a returning unit](common_clock/README.md) on trajectories that reach a priced store. [The local reversal](impulse_cycle/README.md) measures how an earlier guide payment changes the turn. [The regional survey](regional_work/README.md) tests the same source bids against a four-observer work geometry.
+
 Observer 160 reads the **incoming door and return date of the same tagged question**. At 1603 another observer independently prices its stored unit before launch and after detection on separate copies. Its book has no new entry during the optical trial. The question never reaches 1603. These are preparations on a bounded Level 202 patch. [Registered three preparations](PLAN.md) · [Fourth source control](CROSS.md)
 
 | Source preparation | Grants needed for 1603's next payment, before and after | Earlier payment through the optical guide | New reading at 160 on the long arm |
@@ -20,3 +22,5 @@ Observer 160 reads the **incoming door and return date of the same tagged questi
 **Gravity interpretation.** The experiment holds an independently priced, off-path deposit through detection. It establishes that an earlier delivery can leave a measurable influence on subsequent light-like traffic outside that deposit. On this apparatus a separately measured change of local guide direction fully predicts the return; the matched standards resolve no additional effect of the retained unit. Its work price does not establish active gravitational mass. An identification of stress along the preparation route could make different gravity predictions for the two formation histories. That hypothesis requires independently measuring the proposed stress and testing it against new exterior motion and physically calibrated light bearings or delays. The two incoming doors identify distinct directions in 160's detector; the angle in a reconstructed spacetime is still open.
 
 Run `python3 -IBS read.py` to check every transfer and each before/after assay on 48 primary and 16 intercepted trials plus 16 independent guide bids. The native replays are `python -IB acquire.py`, `python -IB acquire.py --intercept` `python -IB acquire.py --survey` and `python -IB acquire.py --free`. Each tests both patch collars. [Primary books](off_path.json.gz) · [Shutoff controls](intercept.json.gz) · [Guide assays](guide.json.gz)
+
+A [clocked probe and two work surveys](joint_calibration/README.md) transfer the optical return interval to the separate release. A local receipt at 1930 predicts which of two dates 160 records at fixed guide and holding. Removing the pilot purchases preserves every original flight word.

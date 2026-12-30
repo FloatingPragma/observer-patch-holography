@@ -40,6 +40,7 @@ READERS = (
     "charge/ordinary_source/phase_subdivision/common_catch/read.py",
     "charge/ordinary_source/phase_subdivision/common_catch/after_intake/read.py",
     "charge/ordinary_source/phase_subdivision/common_catch/code.py",
+    "photon/three_flights/pilot/radar/source/retained/joint_calibration/read.py",
     "families/production/two_photons/common_vertex/shared_analyzer/source_reports/read.py",
     "families/production/two_photons/common_vertex/shared_analyzer/read.py",
     "energy/guide_balance/reactions/contrasts/spread/read.py",
@@ -924,6 +925,7 @@ ACQUISITIONS = (
     "charge/transfer/acquire.py",
     "charge/transfer/second/run.py",
     "charge/transfer/second/extension/region.py",
+    "photon/three_flights/pilot/radar/source/retained/joint_calibration/acquire.py",
     "families/production/two_photons/common_vertex/shared_analyzer/source_reports/acquire.py",
     "families/production/two_photons/common_vertex/shared_analyzer/acquire.py",
     "energy/guide_balance/reactions/contrasts/spread/acquire.py",
@@ -1090,6 +1092,7 @@ if __name__ == "__main__":
         replay("joint/pair_line/return_scan/guide_work.py", "--native")
         replay("families/capture_clock/acquire.py", "--isolated")
         replay("joint/rest_transfer/order_page/acquire.py", "--free")
+        replay("photon/three_flights/pilot/radar/source/retained/joint_calibration/acquire.py", "--phase")
         replay("joint/spectroscopy/native.py", "--quarter")
         replay("families/capture_clock/echo.py", "--switch")
         replay("charge/return/run.py", "--held")

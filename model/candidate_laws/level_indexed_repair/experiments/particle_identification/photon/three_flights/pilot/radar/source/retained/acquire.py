@@ -57,17 +57,7 @@ def assay(bank, loc, home=SOURCE):
     return result
 
 
-def run(
-    mesh,
-    loc,
-    science,
-    formation,
-    launch,
-    muted,
-    intercept=False,
-    survey=False,
-    free=False,
-):
+def prepare(mesh, loc, science, formation):
     ref, _, closing = design["find"]()
     hand = np.zeros_like(mesh.hand)
     stock = np.zeros_like(mesh.stock)
@@ -102,6 +92,22 @@ def run(
     if formation == "diverted":
         expected[loc[189]] = 1
     assert np.array_equal(bank.stock, expected)
+    return bank
+
+
+def run(
+    mesh,
+    loc,
+    science,
+    formation,
+    launch,
+    muted,
+    intercept=False,
+    survey=False,
+    free=False,
+):
+    bank = prepare(mesh, loc, science, formation)
+    expected, order = bank.stock, bank.a.priority
     prefix = P["pages"](bank, loc)
     if free:
         result = {"formation": prefix}
@@ -166,7 +172,7 @@ def run(
     return {"bids": bids, "formation": prefix, "books": paid}
 
 
-def acquire(width, intercept=False, survey=False, free=False):
+def apparatus(width):
     ref, _, closing = design["find"]()
     bases = design["base"]
     nodes = set(ref + closing) | {164, SOURCE}
@@ -176,6 +182,12 @@ def acquire(width, intercept=False, survey=False, free=False):
         nodes |= {v for u in nodes for v in physics["chart"](u)}
     mesh = physics["native_map"](nodes)
     loc = {2 * h + k: 2 * i + k for i, h in enumerate(mesh.names) for k in (0, 1)}
+    return mesh, loc
+
+
+def acquire(width, intercept=False, survey=False, free=False):
+    mesh, loc = apparatus(width)
+    bases = design["base"]
     results = {}
     for (sector, sense), guide in bases.items():
         for formation in ("vacant", "direct", "routed", "diverted"):

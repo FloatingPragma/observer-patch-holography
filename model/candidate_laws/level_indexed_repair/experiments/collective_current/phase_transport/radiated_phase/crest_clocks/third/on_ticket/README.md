@@ -1,0 +1,52 @@
+# Can two observers keep time on the same travelling signal?
+
+**One of nine clock pairs fits the complete calibration record.** It also fits eleven further uninterrupted records. Holding the selected clocks fixed still allows **two different travel times for every tagged payment**. Counting ordinary payments between the observers predicts which one carries the reply. This separates a successful clock transfer from the remaining distance calibration. [Replay on the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=crest-contact-clock) · [Plan and successive tests](PLAN.md) · [Checks](common.py)
+
+## 2a · Time a report and price the same arrival
+
+On a bounded Level 202 [three-crest train](../README.md), F (62737) counts receipts from 63112. A complete intake has one receipt from each of its three neighbours before its next issue. After tick 7 F labels the first two complete intakes. Its neighbour R (62742) reads the request on the next directed payment from F. R labels its answer immediately or after two subsequent receipts from 62741. The latter wait includes one full pilot interval. The writer has no source-setting input. The launch is delayed as in the [independent purchase](../buyer/README.md), with traffic radius 52 and outer windows 55 and 59 under opposite service orders.
+
+| Last source spacing | F intake ticks | R receipts from F, by ordinal | Prompt returns on F's 63112 clock | Longer wait on that clock | Longer wait by ordinal from R |
+|---|---|---|---|---|---|
+| Short | 8, 10 | 8, 10 | 9, 11 | 9, 12 | 10, 12 |
+| Long | 8, 12 | 8, 12 | 9, 13 | 10, 14 | 10, 14 |
+
+These are two different questions. Counting receipts from 63112 gives the tick on which F hears an answer. Counting payments from R identifies the answer itself. The short train's two answers after the longer wait arrive **three** pilot ticks apart, on payments **two** apart. Removing the last path removes the last answer. The blank gives neither answer.
+
+The [writer](acquire.py) uses four supplied label bits. It adds no payment. We match the first directed payment bearing each label at both ends, even if that bit later spreads. Removing the labels restores the complete unmarked direction books at all 17 enrolled stations through settlement. This is a different apparatus from the [paid bursts](../echo/README.md). An earlier [commissioning series](books.json.gz) used specified appointments. Its [reader](read.py) predicted all 178 replies from unmarked journals in 120 trials, including a muted request, a trough and a lost crest.
+
+The [blinded transfer](transfer.json.gz) tested a prediction from those first runs. For request number **k** from F to R, the answer rides payment **k+1** from R to F if prompt, or **k+n** when R requires n later pilot receipts for n = 2, 3, 4. In 216 histories at radii 48, 56 and 60, this predicted **208 of 208** replies, 52 per setting. Of 18 distinct full launches, 16 gave both expected crests. Spacing six at radius 48 missed the last crest on both windows. All first-two controls gave just one answer and all blanks gave none. The waits reuse launches, so these are exact finite checks, with no sampling error estimate for other launches.
+
+At either spacing, the unmarked prefix also matches the independent buyer through F's issuing turn at the final crest. **62832 saves one grant** for a specified return to F. Withholding the F→62832 payment removes the saving. A replacement grant restores it. This prices a local job. Identifying that price with photon energy, or the prepared train with a self-starting matter clock, needs further evidence.
+
+## 2b · Which clocks can the observers use together?
+
+Require each observer to count receipts from one fixed neighbour. On the complete short launch in window 55, only **63112 at F and F at R** admit positive constant periods respecting every recorded order and internal message among the 17 stations. The latter clock includes the science requests. The separate 62741 pilot still controls the wait. The first 88 half-visits define the laboratory cut for follow-ups. They supply no duration.
+
+[The finite test](chronology.py) dates F tick i by i and R tick j by b + jt. For each tick keep the latest tick of the other clock in its causal past. An F tick i preceding R tick j gives i − jt < b. An R tick k preceding F tick h gives b < h − kt. Compare every lower bound with every upper bound. These inequalities suffice because on a finite acyclic order, strictly ordered anchors extend to all remaining events. Propagate the latest anchored predecessor forward, adding a sufficiently small positive increment on every edge. Unanchored initial events can start arbitrarily early. The order contains local sequences and matched issues before receipts within the panel. Adding unseen witnesses could tighten it.
+
+On the calibration record the R period t lies strictly between 271/272 and 272/271 in F units. Requiring a common offset and rate on **all twelve** settings gives **272/273 < t < 282/281**. The choice t = 1, b = 1/2 works even allowing a minimum crossing time of 1/8 on the F–R link. These are possible clock descriptions of the same partial orders. The orders leave the phase and rate underdetermined. An invasive purchase of 48 grants at F after the reports makes this pair incompatible with *any* constant periods on that continuation. Time the original run and price the copies separately.
+
+**Why timing the replies still leaves a distance ambiguity.** Keep t = 1 and b = 1/2. Set a tagged F dispatch exactly D before R's receipt. Place a tagged reply 1/8 after R's latest tick and its receipt D later. The reader pins those events and checks positive slack along every path between pins, for both D = 1/8 and D = 1/4, on all 16 nonblank marked histories. Each choice works for both directions and waits with all other transfers free. The unmeasured part of the wait within a tick matters. An independent date inside that tick could distinguish the choices.
+
+In contrast, giving **every** F→R payment a common transit time fails even with the offset and rate free. In window 55, dispatches 91, 92 and 93 follow respectively 91, 91 and 93 pilot receipts. Subtract the dispatch ordinal from each possible dispatch time. The signs must be positive, negative, positive. Constant transit to R's numbered receipt would make this difference affine in the ordinal, which forbids those three signs. Window 59 repeats the test at 107–109. This excludes a uniform delay for this service, leaving other signal definitions available.
+
+## Work distance, information and a gravity test
+
+After both answers, fork identical copies. Give one station N grants and count extra issues at another through settlement relative to the zero purchase. With C(i,j) the extra issues at j after buying at i, use the [work ruler](../../../../../../source_cone_geometry/free_release/natural_probe/source_memory/endpoints/held_motion/live_ruler/read.py) with squared separation (C(i,i)+C(j,j)−C(i,j)−C(j,i))/(3N). For the same F–R leg at N = 96, change only who can spend during the survey.
+
+| Spending boundary | Squared work distance |
+|---|---:|
+| F and R only | 1/2 |
+| Both and their direct neighbours | 19/32 |
+| Full window | 193/288 |
+
+Both windows agree. The first two purchases repeat at N = 384 with 1/2 and 77/128. The [restricted surveys](aperture.json.gz) preserve the prompt or delayed reply prefix. The full-window purchases use the delayed replies. Transferring the full-window conversion to the pair alone would multiply an inferred duration by √(144/193), about 0.864. A rounded single period could hide that error. This tests the boundary dependence seen at [1950](../../../../../../particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/README.md).
+
+In the [unmarked books](survey.json.gz), the spacings first differ at **F entry 55 and R entry 54**, before the final request would be sent. Each observer can distinguish the choice without ink. With equal source weights they share **one bit total**. Without the last path the same books carry zero information about that choice. Yet all six squared work distances among 64157, 62751, F and R agree exactly across the preparations at fixed window and dose, both 48 and 96. Their Gram matrices are positive definite. The instrument resolves a different shape when the window changes.
+
+Consequently any fixed area and volume computed solely from those six lengths are constant on this menu. Change the short fraction p around 1/4. The shared information derivative is log(3) nats per unit p, while the area derivative is zero. **No finite area coefficient cancels that change.** At equal weights the derivative vanishes and gives no such test. This excludes using that source information and that work area together in an exact stationary balance for this variation. The [gravity implication](../../../../../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean) needs the entropy and proper area of the same physical ball at fixed volume on an admissible variation. The mixing weights are supplied, and neither equilibrium nor that identification follows here. No gravitational acceleration or coupling is inferred.
+
+### Reproduce
+
+Run `python3 -IBS read.py` and `python3 -IBS common.py`. In the law's NumPy environment run `python -IB` on each of [acquire.py](acquire.py), [survey.py](survey.py), [transfer.py](transfer.py), [aperture.py](aperture.py) and [the buyer](../buyer/acquire.py) to compare native output with the stored records. The paired trials establish clock and detector prerequisites for OW-03 and OW-29 and test one proposed premise for OW-26.
