@@ -23,6 +23,35 @@ def point_of_divergence(left,right):
     return i-1,left[i-2:i+1],right[i-2:i+1]
 
 
+def outside_source_reading(science, journals, routes):
+    """After a completed free probe, how many exterior stations must compare notes?"""
+    groups = defaultdict(list)
+    for case, tape in science.items():
+        exterior = tuple(sorted((u, word) for u, word in tape.items() if int(u) not in DONORS))
+        groups[exterior].append(case)
+    assert Counter(map(len, groups.values())) == {1:211, 2:1, 3:1}
+    singles = [(int(u==5), int(u==12), int(u==25), 0, 0) for u in DONORS]
+    aliases = {frozenset(group) for group in groups.values() if len(group)>1}
+    control = ((1,1,1,0,0), (1,0,2,0,0))
+    assert aliases == {frozenset(singles), frozenset(control)}
+    for launch in (7,52):
+        shots = [journals[k][str(launch)] for k in singles]
+        walks = [routes[k][launch] for k in singles]
+        approach = [w[:next(i for i,v in enumerate(w) if v in DONORS)+1] for w in walks]
+        assert approach[0]==approach[1]==approach[2] and approach[0][-1]==25
+        assert all(w[-1]==237 for w in walks)
+        observers = set().union(*(map(int, shot) for shot in shots)) - set(DONORS)
+        counts = {}
+        for u in observers:
+            local = [bytes.fromhex(shot.get(str(u), "")) for shot in shots]
+            assert len(set(local)) < 3
+            counts[u] = [sum(op >= 3 for op in tape) for tape in local]
+        assert list(zip(counts[27], counts[42])) == [(0,0),(2,0),(2,1)]
+        first, second = (journals[k][str(launch)] for k in control)
+        assert first == second
+    print("Observers 27 and 42 distinguish all three single funders on each exterior probe. A mixed pair stays indistinguishable.")
+
+
 def main():
     if not __debug__:
         raise SystemExit("Enable assertions.")
@@ -47,6 +76,7 @@ def main():
             assert u not in roster or roster[u]==doors
             roster[u]=doors
     routes,journals,sources={},{},{}
+    regional_science = {}
     groups=defaultdict(list)
     assert observed["flights"].keys()==earlier["cases"].keys()|{"replacement-at-27"}
     for key,probes in observed["flights"].items():
@@ -72,8 +102,10 @@ def main():
                 assert blind[key][:3]==case[:3]
             routes[case][u]=path
         if not any(case[3:]):
+            regional_science[case] = source
             groups[sum(case),case[2]-case[0]].append(case)
     assert len(routes)==218 and len(predicted)==218
+    outside_source_reading(regional_science, journals, routes)
     a,b=F["POSITIVE"]
     assert all(not set(route)&set(DONORS) for k in (a,b) for route in routes[k].values())
     for launcher,expected in ((7,(1,[7,16,7],[7,16,29])),(52,(16,[35,18,9],[35,18,35]))):

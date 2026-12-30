@@ -61,6 +61,8 @@ def run():
         f"{WORK_CHART}/displaced_input/read.py",
         f"{WORK_CHART}/displaced_input/treated_ruler/forecast.py",
         f"{WORK_CHART}/displaced_input/treated_ruler/read.py",
+        f"{WORK_CHART}/displaced_input/treated_ruler/passage/forecast.py",
+        f"{WORK_CHART}/displaced_input/treated_ruler/passage/read.py",
         f"{WORK_CHART}/turnaround/forecast.py",
         f"{WORK_CHART}/turnaround/read.py",
         f"{WORK_CHART}/turnaround/nested_clocks.py",
