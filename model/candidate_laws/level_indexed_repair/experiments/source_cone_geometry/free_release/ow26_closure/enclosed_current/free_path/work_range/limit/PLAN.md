@@ -1,0 +1,5 @@
+# Compare paid first steps on a ruler with no choice of purchase size
+
+Use all 192 launches in the frozen free-path forecast and blank-book selection. On each exact purchase opening, retain every working door and every absorbing outlet. Compare the source's squared range to the treated first recipient with its range to the blank first recipient. Count closer, equal, farther and unresolved comparisons separately. Inspect the previously published pair at Level 202, seed 1477, source 0, source dose 96, launchers 1 and 2 whether or not their finite-dose signs survive.
+
+Apply the [grounded Green work-ruler limit](../../../../retained_source/shell_balance/wake/reporter/prepaid/exterior/stationary/circuit/held/radar/release_range/dose_limit/README.md) only after checking the actual purchase graph, its boundary, reciprocity and absorption. Certify signs with integer residuals and a checked positive barrier. Resolve exact ties by identical first recipients or independently verified graph symmetry, or leave them unresolved. Preserve the ordinary and treated openings' shared large-purchase limit. No physical length, clock or gravity calibration is presupposed.
