@@ -249,6 +249,8 @@ The criterion names and simplest tests below reproduce OpenWave’s wording at r
 
 **Microscopic timing controls.** For OW-01 and OW-08, [two unmarked probes](experiments/particle_identification/families/production/two_photons/common_vertex/source_pages/pair_current/active_probe/README.md) identify four routes after a controlled prepayment. In the original setting two routes agree. Fresh local funding reproduces every answer, leaving the electrical identification open. For OW-31, on the ±6 guide [two releases](experiments/outer_binding/guide_modes/first_capture/two_releases/README.md) make at most 43 payments across all line launches and opening doors, even allowing the first catcher to pay again. This bounds continued motion on that preparation. A spectral series remains open.
 
+**Two remote readings of one production event (OW-01, OW-08).** On bounded Level 202, two buyers receive both dated feeder reports and each saves one grant. Requiring both reported writers and dates selects 10 of 210 genuine meetings and zero of 6,351 nonmeetings at each priority. Double redemption at one catcher reproduces both discounts but changes a writer. The result establishes a source-event selection and two spendable outputs on this menu. Identifying their electric signs and outgoing radiation requires an independent response. [Books, controls and finite coverage](experiments/particle_identification/families/production/two_photons/common_vertex/source_pages/pair_current/both_returns/README.md)
+
 ## Which microscopic rows are closest?
 
 | Row | What is established | What would close it |
