@@ -10,6 +10,10 @@ HERE = Path(__file__).resolve().parent
 READERS = (
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/levels.py",
+    "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/bearings/read.py",
+    "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/lepton_comparison/read.py",
+    "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/return_price/read.py",
+    "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/returned_energy/spectral_overlap/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/range/dwell/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/range/dwell/continuous/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/returned_energy/read.py",
@@ -444,6 +448,9 @@ READERS = (
 )
 ACQUISITIONS = (
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/acquire.py",
+    "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/bearings/acquire.py",
+    "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/lepton_comparison/acquire.py",
+    "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/return_price/acquire.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/range/dwell/acquire.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/range/dwell/continuous/acquire.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/returned_energy/acquire.py",
