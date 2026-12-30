@@ -234,6 +234,7 @@ def test_central_reversal_alone_misses_the_odd_harmonic():
     folder = ROOT.parent / "free_pair"
     local, joint = runpy.run_path(str(folder / "shared.py"))["check"]()
     assert local != joint and sum(joint) == sum(local) == 0
+    runpy.run_path(str(folder / "orientation.py"))["check"]()
 
 
 def test_fixed_receivers_read_the_intermediate_drive_and_lose_the_full_history():

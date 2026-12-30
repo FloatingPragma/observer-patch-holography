@@ -4,6 +4,8 @@
 
 This is a calculation on level-indexed repair v0.1. The final law remains open. The sign rule was selected after reading the books. It uses the [earlier drive calibration](../turns/THREE.md). Neither spin nor a weak charge is measured here.
 
+[Changing the source orientation](ORIENTATION.md) defeats any single binary comparison of the same reports. One additional copy with a known relative shift resolves the lane-preserving case.
+
 ## 2a · Five reports on one panel
 
 A bit is one for two successive receipts and zero for a receipt followed by an issue. Take the first detector at source one, detectors two, four and five at source two, and the last detector at source three, in the [panel order](fan.py). Write the five reports as $a,i,j,k,d$. On the Level 202 mount the registers are

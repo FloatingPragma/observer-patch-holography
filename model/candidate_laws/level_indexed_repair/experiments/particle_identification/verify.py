@@ -363,6 +363,7 @@ READERS = (
     "joint/exit_charge/cyclic/free_pair/shared.py",
     "joint/exit_charge/cyclic/free_pair/colour.py",
     "joint/exit_charge/cyclic/free_pair/cuts.py",
+    "joint/exit_charge/cyclic/free_pair/orientation.py",
     "joint/exit_charge/cyclic/quarter/read.py",
     "joint/exit_charge/cyclic/impulses/verify.py",
     "joint/exit_charge/cyclic/impulses/translations.py",
