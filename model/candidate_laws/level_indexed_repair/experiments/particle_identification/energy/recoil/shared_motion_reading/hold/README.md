@@ -52,6 +52,8 @@ Instead send a marker to Y along the [separate guide](SIDE_PLAN.md), starting at
 
 These totals count exact finite comparisons, including both lanes and both priorities. The 144 side trials include 48 dark, 48 selected and 48 other-length controls. The comparisons recover order using supplied preparations. An independent phase on the moving target, a rate for proper time, a particle identity and a rest energy remain open.
 
+[The weak pair as a probe](WEAK.md) compares a single phase with a composite detector on the same four fork orders. It gives an exact input bound for the paper's supplied commands. [Transfer plan](LEVEL_PLAN.md).
+
 ## Reproduce
 
 Run `python -IBS read.py`, `python -IBS orders.py` and `python -IBS answer.py` here for the ticket, assignment and price checks. Run `python -IB acquire.py`, `python -IB side.py` and `python -IB echoes.py` in the native scientific environment to regenerate and compare every archive. The [tests](../../../../../../test_clocked_target.py) pin the uncompressed records and check the original echo acquisition too.

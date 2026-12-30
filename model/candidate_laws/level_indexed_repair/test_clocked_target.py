@@ -63,3 +63,58 @@ def test_books():
 @pytest.mark.parametrize("file", ["acquire.py", "side.py", "echoes.py", "../echo_clocks/acquire.py"])
 def test_clearance_and_replay(file):
     subprocess.run([sys.executable, "-IB", str(HERE / file)], check=True)
+
+
+def test_six_parallel_weak_inputs():
+    """Construct the input in 64 dimensions and apply the paper's matrices directly."""
+    import numpy as np
+
+    weak = run_path(str(HERE / "weak.py"))
+    assert weak["check"]() == {"bcaa": 68, "acba": 68, "baca": 34, "abca": 34}
+    faces = run_path(str(Path(__file__).parent / "screen.py"))["FACES"]
+    graph = np.zeros((12, 12))
+    for a, b, c in faces:
+        graph[a, b] = graph[b, c] = graph[c, a] = 1
+    values, basis = np.linalg.eigh(graph)
+    axes = basis[:, np.isclose(values, -np.sqrt(5))]
+    axes = axes / np.linalg.norm(axes, axis=1, keepdims=True)
+    identity = np.eye(2)
+    pulses = []
+    for x, y, z in axes:
+        projector = (identity + [[z, x-1j*y], [x+1j*y, -z]]) / 2
+        click = identity + (np.exp(-1j*np.pi/6) - 1) * projector
+        pulses.append(np.linalg.matrix_power(click, 6))
+
+    # Column labels are orthogonal passive reference states. The exposed
+    # state is fixed once, before choosing a chart or a word.
+    singlet = np.array([0, 1, -1, 0]) / np.sqrt(2)
+    columns = []
+    for j, weight in enumerate(weak["WEIGHTS"]):
+        k = 2*j
+        for ones in range(k+1):
+            v = np.array([i.bit_count() == ones for i in range(2**k)], dtype=float)
+            v /= np.linalg.norm(v)
+            for _ in range((6-k)//2):
+                v = np.kron(v, singlet)
+            columns.append(v * np.sqrt(weight / (sum(weak["WEIGHTS"]) * (k+1))))
+    state = np.array(columns).T
+    assert state.shape == (64, 16)
+    turns = [f[s:] + f[:s] for f in faces for s in range(3)]
+    assert len(set(turns)) == 60
+    for face in turns:
+        motors = dict(zip("abc", (pulses[u] for u in face)))
+        outputs = []
+        products = []
+        for word in ("bcaa", "acba", "abca", "baca"):
+            unitary = identity
+            for door in word:
+                unitary = motors[door] @ unitary
+            products.append(unitary)
+            pair = np.kron(unitary, unitary)
+            triple = np.kron(pair, unitary)
+            outputs.append((np.kron(triple, triple) @ state).ravel())
+        frame = np.array(outputs)
+        np.testing.assert_allclose(frame @ frame.conj().T, np.eye(4), atol=1e-11, rtol=0)
+        chances = [abs(singlet @ np.kron(u, products[0]) @ singlet)**2 for u in products]
+        np.testing.assert_allclose(chances, [1, .31110835056, .02489164944, .36],
+                                   atol=1e-10, rtol=0)
