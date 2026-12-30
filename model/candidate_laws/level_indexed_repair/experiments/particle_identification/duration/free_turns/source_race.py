@@ -19,11 +19,7 @@ SETTINGS = {"plain": (), "short": ((69, 44),), "match": ((69, 96), (96, 69)),
             "long": ((69, 96), (96, 69), (46, 71))}
 
 
-def experiment(bank, settings, guard, dose, backwards):
-    # Reserve enough pages for every apparatus payment even when parked.
-    # The last reservation stays unused. The prepass on the original bank
-    # cannot anticipate withdrawn instruments. Check the actual release below.
-    b = Q["reserve"](bank, {27: dose+1} | {u: 2 for u, _ in settings})
+def turn(b, settings):
     begin = b.credit+b.debit
     view = Q["View"](*(getattr(b, field).ctypes.data for field in Q["FIELDS"]))
     actions = []
@@ -39,11 +35,19 @@ def experiment(bank, settings, guard, dose, backwards):
             b.stock[target] -= 1
             b.stock[b.a.sink] += 1
             actions.append([grant, target])
+    return Q["words"](b, begin), actions
+
+
+def experiment(bank, settings, guard, dose, backwards):
+    # Reserve enough pages for every apparatus payment even when parked.
+    # The last reservation stays unused. The prepass on the original bank
+    # cannot anticipate withdrawn instruments. Check the actual release below.
+    b = Q["reserve"](bank, {27: dose+1} | {u: 2 for u, _ in settings})
+    paid, actions = turn(b, settings)
     if guard:
         assert b.stock[67] == 1
         b.stock[67] -= 1
         b.stock[b.a.sink] += 1
-    paid = Q["words"](b, begin)
     cut = b.credit + b.debit
     before = b.credit.copy()
     sale = Q["admit"](b, 27, dose)

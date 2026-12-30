@@ -65,14 +65,14 @@ def residual(row, basis):
     return row
 
 
-def eliminate(edges, fixed=False):
+def circuits(edges, fixed=False):
     """Express dates relative to each component root. Extra edges give exact equations."""
     graph = defaultdict(list)
     for a, b, delay, _ in edges:
         term = delay[:2] if fixed else delay
         graph[a].append((b, term, 1))
         graph[b].append((a, term, -1))
-    dates, basis = {}, {}
+    dates = {}
     for root in graph:
         if root in dates:
             continue
@@ -85,12 +85,18 @@ def eliminate(edges, fixed=False):
                     dates[v] = row
                     queue.append(v)
                     continue
-                add(row, dates[v], -1)
-                # Equal positive delays witness consistency of the loop equations.
-                assert sum(row.values()) == 0
-                if residual(row, basis):
-                    k = max(row)
-                    basis[k] = {e: Fraction(x, row[k]) for e, x in row.items()}
+                if sign == 1 and add(row, dates[v], -1):
+                    # Equal positive delays witness consistency of the loop equations.
+                    assert sum(row.values()) == 0
+                    yield row
+
+
+def eliminate(edges, fixed=False):
+    basis = {}
+    for row in circuits(edges, fixed):
+        if residual(row, basis):
+            k = max(row)
+            basis[k] = {e: Fraction(x, row[k]) for e, x in row.items()}
     return basis
 
 
