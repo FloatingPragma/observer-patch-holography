@@ -25,8 +25,10 @@ def brackets(rest, buy, ids, probes, diagnostic):
     return entries
 
 
-def panel(width, rev, reverse, cuts, transfer):
+def panel(width, rev, reverse, family, mark=None):
     roster = {}
+    cuts = family != "books"
+    transfer = family in ("transfer", "inlet")
 
     def record(bank, ids, u):
         if str(u) in roster:
@@ -61,6 +63,14 @@ def panel(width, rev, reverse, cuts, transfer):
             assert hand[ids[SIDE]] == 0
             hand[ids[SIDE]] = door
             base = P.Settlement(replace(base.a, hand=hand)).advance()
+        if mark is not None:
+            mask = base.a.mask.copy()
+            sources = list(base.a.sources)
+            assert mask[sources[0]] == 1 and not mask[ids[mark]]
+            mask[sources[0]] = 0
+            sources[0] = ids[mark]
+            mask[sources[0]] = 1
+            base = P.Settlement(replace(base.a, mask=mask, sources=sources)).advance()
         for u in (*LAB["MAIN"], *BASE["PROBES"]):
             record(base, ids, u)
         result[f"{mode}/{door}" if cuts else mode] = cases = {}
@@ -76,6 +86,14 @@ def panel(width, rev, reverse, cuts, transfer):
             for setting in (("AB",) if transfer else ("", "A", "B", "AB")):
                 probes = [u for k, u in zip("AB", BASE["PROBES"]) if k in setting]
                 loaded, probe = buy(rest, ids, probes)
+                if family == "inlet":
+                    row[setting] = {
+                        "probe": probe,
+                        "clocks": {str(n): buy(rest, ids, probes + [K]*n)[1]
+                                   for n in (14, 15, 17)},
+                        "later": {str(n): buy(loaded, ids, [K]*n)[1] for n in (14, 15, 17)},
+                    }
+                    continue
                 tests = []
                 for n in range(3):
                     paid, bid = buy(loaded, ids, [M]*n)
@@ -97,12 +115,17 @@ def panel(width, rev, reverse, cuts, transfer):
     return {"roster": roster, "panels": result}
 
 
-def main(record, cuts, transfer):
+def main(record, name):
+    def run(width, rev, reverse):
+        if name == "inlet":
+            return {str(mark): panel(width, rev, reverse, name, mark)
+                    for mark in (None, BASE["PROBES"][1], SIDE)}
+        return panel(width, rev, reverse, name)
+
     data = {}
     for width in (3, 5):
-        data[str(width)] = [panel(width, rev, False, cuts, transfer) for rev in (False, True)]
-        assert data[str(width)] == [panel(width, rev, True, cuts, transfer) for rev in (False, True)]
-    name = "transfer" if transfer else "cuts" if cuts else "books"
+        data[str(width)] = [run(width, rev, False) for rev in (False, True)]
+        assert data[str(width)] == [run(width, rev, True) for rev in (False, True)]
     archive = HERE / f"{name}.json.gz"
     if record:
         with archive.open("xb") as out:
@@ -113,7 +136,14 @@ def main(record, cuts, transfer):
 
 
 if __name__ == "__main__":
-    if not __debug__ or set(sys.argv[1:]) - {"--record", "--cuts", "--transfer"}:
-        raise SystemExit("Enable assertions. Run separately with --cuts and --transfer.")
-    main("--record" in sys.argv, "--cuts" in sys.argv or "--transfer" in sys.argv,
-         "--transfer" in sys.argv)
+    import argparse
+
+    if not __debug__:
+        raise SystemExit("Enable assertions.")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--record", action="store_true")
+    choices = parser.add_mutually_exclusive_group()
+    for family in ("cuts", "transfer", "inlet"):
+        choices.add_argument("--"+family, action="store_const", const=family, dest="family")
+    args = parser.parse_args()
+    main(args.record, args.family or "books")
