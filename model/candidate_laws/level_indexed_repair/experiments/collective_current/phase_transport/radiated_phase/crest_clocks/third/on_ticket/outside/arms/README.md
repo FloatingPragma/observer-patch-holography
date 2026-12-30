@@ -1,5 +1,25 @@
 # Two groups time the same releases
 
+[Two receipt clocks](ACTIVE.md) put all 298 consecutive answers in the predicted slots at 1945. A four-value counter permits equal flight time on that apparatus. On the [ordinary train](RECEIPTS.md), a proposed receipt ratio failed in all six transfer trials.
+
+[Seventeen first deliveries](CEILING.md) fit between two pilot receipts at 62737. A single change of clock units can reconcile the selected work and waiting constraints only below a calculable limit.
+
+[Two ordinary pilot clocks](TOGETHER.md) stay within one tick for 485 ticks on the six-unit Level 202 patch. The comparison works in both directions without constant travel times.
+
+[Three neighbours count up to four units](INPUTS.md) after changing the first door at 8 defeats both remote pilot counters. The new comparison needs no label on the input.
+
+[Two separately funded clocks](COUNTERS.md) agree on one, two or three pilot payments for every choice of starting doors on their Level 202 preparation. The proof uses the first intake carrying each message and allows a second copy in that intake.
+
+Two waves of fresh messages give [twelve observers a common return interval](CYCLE.md) if delivery times survive order changes and repetition. The [first three messages at observer 0](THREE_DATES.md) and [36 complete-sphere circuits](REVERSALS.md) test the competing claim that each new receipt measures a positive time step.
+
+On seven complete Level 0 openings, [paired returns](CIRCUITS.md) rule out converting reciprocal work length to travel time at one speed with a fixed delay per station. The exclusion holds at every positive integer dose.
+
+[Four independent switches](FOUR.md) test the optical price on first deliveries alone. The bound on a common price needs no repeated passage delays.
+
+[Three clocks date new messages](MESSAGES.md). Five contacts around the writers suffice for the tested first arrivals. A delayed departure can change the reading by two beats along the same route.
+
+[Two local observers](RETURN.md) alternate witnesses to count uninterrupted returns on ordinary traffic. Changing one starting hand breaks the prediction of which clock will run.
+
 [Applying the clocks to five first deliveries](FLIGHT.md) recovers a limit on the cost in time per unit of work without treating successive receipts as equally spaced.
 
 **One gap takes twice as many return steps as another, even though the source writes exactly the same six new entries.** Two groups of 25 observers recover that difference separately. Under a repeatability assumption on individual passages, both groups also force a duration ratio of two. Allowing a different response on each visit removes the duration inference.

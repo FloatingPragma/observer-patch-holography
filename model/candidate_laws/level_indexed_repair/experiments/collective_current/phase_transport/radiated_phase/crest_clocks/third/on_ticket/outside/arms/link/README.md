@@ -1,5 +1,7 @@
 # Two local readers predict a distant clock
 
+[Two reports separated by 512 intervals](TRANSFER.md) reduce the uncertainty from unknown pilot phases. The calibration across preparations remains open.
+
 **The same ten entries at 62737 can span two, three or four marks at 1945.** Observers 63154 and 62815 tell the three cases apart using one comparison each. They also tell them apart when both lines lose the second report. This measures a count on an installed clock. Its rate in proper time remains open.
 
 These are bounded Level 202 preparations of level-indexed repair v0.1. The final law remains open. [First plan](PLAN.md) · [Three routes](ROUTES.md) · [Two lines](SECOND.md) · [Two order comparisons](ORDER.md)
