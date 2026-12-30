@@ -184,6 +184,22 @@ def test_two_panels_recover_the_lift_after_the_last_turn():
         reader["audit"](mount, mount["forward"]["AABAB"], "AABAB", True)
 
 
+def test_only_one_counter_setting_transfers_to_every_opening():
+    turns = ROOT.parent / "turns"
+    runpy.run_path(str(turns / "transport.py"))["main"]()
+    reader = runpy.run_path(str(turns / "opposite_read.py"))
+    reader["main"]()
+    load = runpy.run_path(str(turns / "flight_read.py"))["load"]
+    data = load(turns / "opposite.json.gz")
+    # The same final reading can mask a different controller setting.
+    mount = data["mount"]
+    for tag in ("01", "00"):
+        shot = data["offsets"][tag]["ABBB"]
+        assert reader["LAB"]["panel"](mount, shot["books"], 0) == (0, 7, 3)
+    with pytest.raises(AssertionError):
+        reader["LAB"]["audit"](mount, data["offsets"]["00"]["ABBB"], "ABBB", False, (0, 1))
+
+
 def test_isolated_answer_does_not_replace_the_shifted_survey():
     reader = runpy.run_path(str(ROOT.parent / "turns/single.py"))
     data = reader["FLIGHT"]["load"](ROOT.parent / "turns/single.json.gz")

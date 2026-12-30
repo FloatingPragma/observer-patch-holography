@@ -25,11 +25,13 @@ LAYOUT = (
 CONTROLS = (38, 97, 92)
 
 
-def build():
+def build(opposite=False):
     mesh = prepare(2, placement=1, stock=1)
     near = mesh.near.tolist()
     hand, stock = np.zeros_like(mesh.hand), np.zeros_like(mesh.stock)
-    pilots = list(CONTROLS)
+    controls = (38, 77) if opposite else CONTROLS
+    indices = (0, 3) if opposite else (0, 1, 2)
+    pilots = list(controls)
     rims, workers = [], []
     for ring, paths in LAYOUT:
         workers.extend(ring)
@@ -44,21 +46,24 @@ def build():
             hand[rim[i]] = near[rim[i]].index(v)
             assert v in near[p]
             pilots.append(p)
-    assert all(rims[0][i] in near[u] for i, u in enumerate(CONTROLS))
+    targets = {rims[0][i] for i in indices}
+    assert all(rims[0][i] in near[u] for i, u in zip(indices, controls, strict=True))
     stock[workers+pilots] = 1
     mesh = replace(mesh, hand=hand, stock=stock, mask=np.zeros_like(mesh.mask))
     used = workers + sum(rims, []) + pilots
     occupied = set(used)
     for p in pilots:
-        assert set(near[p]) & occupied == set(near[p]) & set(rims[0][:3])
+        assert set(near[p]) & occupied == set(near[p]) & targets
         occupied.update(near[p])
-    assert len(occupied) == len(used)+3*len(pilots)-3 and mesh.sink not in occupied
+    assert len(occupied) == len(used)+3*len(pilots)-len(controls)
+    assert mesh.sink not in occupied
     roster = {u: [near[u], mesh.priority[u].tolist(), int(hand[u])] for u in occupied}
-    data = dict(layout=LAYOUT, rims=rims, pilots=CONTROLS, roster=roster)
+    data = dict(layout=LAYOUT, rims=rims, pilots=controls, roster=roster)
     return mesh, data
 
 
-def run(mesh, data, word, swap):
+def run(mesh, data, word, swap, offsets=None):
+    assert (offsets is None) == (len(data["pilots"]) == 3)
     bank = Settlement(mesh).advance()
     assert bank.settled and not (bank.debit + bank.credit).any()
     capacity = np.full(mesh.sink+1, 2048, dtype=np.int64)
@@ -103,17 +108,21 @@ def run(mesh, data, word, swap):
 
     def pulses():
         ring, rim = LAYOUT[0][0], data["rims"][0]
-        start = [len(bank.words(u)) for u in rim[:3]]
-        mark(CONTROLS)
-        for u in ring:
-            pay(u, rim)
-            mark(CONTROLS)
-        q = []
-        for i in range(3):
+        indices = (0, 1, 2) if offsets is None else (0, 3)
+        start = {i: len(bank.words(rim[i])) for i in indices}
+        mark(data["pilots"])
+        for d in ("012345" if offsets is None else "301542"):
+            pay(ring[int(d)], rim)
+            mark(data["pilots"])
+        q = {}
+        for i in indices:
             page = bank.words(rim[i])[start[i]:].tolist()
             worker = 3 + mesh.priority[rim[i]].tolist().index(ring[i])
             assert len(page) == 8 and page.count(worker) == 1
-            q.append(page.index(worker))
+            q[i] = page.index(worker)
+        if offsets is not None:
+            s, t = q[0]+offsets[0], q[3]-1+offsets[1]
+            return "U"*((s+t) % 3) + "V"*((s-t) % 3)
         return "U"*((2-q[2]) % 3) + "V"*((2-q[0]-q[1]) % 3)
 
     for _ in range(3):

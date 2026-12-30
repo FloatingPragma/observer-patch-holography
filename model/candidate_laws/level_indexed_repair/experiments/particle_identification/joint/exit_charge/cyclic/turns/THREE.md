@@ -4,7 +4,7 @@
 
 This is a feedback experiment on level-indexed repair v0.1. The final law remains open. The laboratory supplies three separate rings, pilot payments, stopping rules, the coupling between the rings and the opening. The rings exchange no payments with one another. A controller reads three local reports at the first ring and buys the indicated questions at the other two.
 
-[Predictions and test words](THREE_PLAN.md) · [Native acquisition](three.py) · [All books](three.json.gz) · [Independent replay](three_read.py)
+[Predictions and test words](THREE_PLAN.md) · [Native acquisition](three.py) · [All books](three.json.gz) · [Independent replay](three_read.py) · [Two counters and a test at every opening](OPPOSITE.md)
 
 ## 2a · What do the receivers know?
 
@@ -46,7 +46,7 @@ The [frequency calculation](HARMONICS.md) can now use a set of independently rea
 
 ## Which local readings can see the doublet component?
 
-**Every function of any two rings misses it.** A coincidence of three clock readings can see it. This is a calculation on the [recorded trials](three.json.gz) after the experiment. It concerns a component of a response across preparations. A single coincidence is just one yes or no answer.
+**Every function of either panel's final readings on any two rings misses it.** A coincidence of three clock readings can see it. This is a calculation on the [recorded trials](three.json.gz) after the experiment. It concerns a component of a response across preparations. A single coincidence is just one yes or no answer.
 
 The [independent calculation](coincidence.py) works separately on each panel's six clocks. Label a vertex by the six positions themselves. Match each preparation to the trials with one more command. This gives two observed permutations A and B on 120 vertices without using matrix labels. Conjugate A by both permutations until the set closes. Summing these twelve changes gives the symmetric neighbour sum $T$. Five B commands give the central permutation $Z$. Both panels give the same graph under their shared preparation labels.
 

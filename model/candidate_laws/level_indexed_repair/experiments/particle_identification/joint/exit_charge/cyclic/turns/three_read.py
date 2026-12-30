@@ -41,7 +41,7 @@ def product(word):
     return value
 
 
-def audit(data, case, word, reverse):
+def audit(data, case, word, reverse, offsets=None):
     book = LAB["Ledger"](data, case)
     rings = [LAB["Ring"](book, ring, rim) for (ring, _), rim in
              zip(data["layout"], data["rims"], strict=True)]
@@ -59,13 +59,19 @@ def audit(data, case, word, reverse):
             continue
         book.mark(data["pilots"])
         exits = []
-        for i in range(6):
+        order = range(6) if offsets is None else (3, 0, 1, 5, 4, 2)
+        for i in order:
             exits.append(first.flight(i))
             book.mark(data["pilots"])
         assert sorted(exits) == list(range(6))
         # Count marks by the independently reconstructed exits.
-        u = (1 - exits.index(2)) % 3
-        v = (-exits.index(0) - exits.index(1)) % 3
+        if offsets is None:
+            u = (1 - exits.index(2)) % 3
+            v = (-exits.index(0) - exits.index(1)) % 3
+        else:
+            a, b = offsets
+            u = (1 + exits.index(0) + exits.index(3) + a + b) % 3
+            v = (1 + exits.index(0) - exits.index(3) + a - b) % 3
         first.stop("5")
         sequence = "V"*v+"U"*u if reverse else "U"*u+"V"*v
         for c in sequence:

@@ -101,6 +101,8 @@ def verify():
         first, other = (answers(enlarged[k], order) for k in (0, 8))
         assert all(first.index(i) == other.index(i) for i in (0, 1))
     print("12 of 300 choices. Two orders and crossed pairs cover ten openings.")
+    return five, answers, {k: tuple(five.index(m[h]) for h in five)
+                           for k, m in (("A", a), ("B", b))}
 
 
 if __name__ == "__main__":
