@@ -17,6 +17,12 @@ matching each payer's spending to Ada's incoming receipts.
 That comparison works even after stripping the laboratory's
 timing marks from their books.
 
+[Two direct readers](direct/README.md) can also recognize the
+commands and predict the next exchange. On ordinary openings
+the [other working observers](direct/EXTERIOR.md) can reconstruct
+either reader's ordered contact book. That comparison distinguishes
+missed arrivals from changes in the number of receipts per intake.
+
 [Plan](PLAN.md) · [Proof and doublet prediction](BOUND.md) ·
 [Extra memory test](FRAMES.md) · [Equal frames and the seven-value control](MATCHES.md) ·
 [Earlier three-port test](../../../particle_identification/propagation/paid_returns/sign/FACE.md)
