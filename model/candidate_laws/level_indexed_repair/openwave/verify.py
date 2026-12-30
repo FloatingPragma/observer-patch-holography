@@ -20,6 +20,7 @@ def run():
         assert sha256((HERE / filename).read_bytes()).hexdigest() == digest, filename
     for script in (
         "../experiments/collective_current/phase_transport/half_rate/read.py",
+        "../experiments/collective_current/phase_transport/radiated_phase/read.py",
         "../experiments/collective_current/phase_transport/orbit_work/read.py",
         "../experiments/collective_current/phase_transport/half_rate/subclock/read.py",
         "../experiments/collective_current/phase_transport/half_rate/spatial/read.py",

@@ -235,3 +235,5 @@ region. The sign labels a relative advance. Electric
 response, spin, a rest clock and mass remain unmeasured.
 
 On a four-stripe guide, [four observers time a returning disturbance](half_rate/README.md) from actual payments on independently witnessed clocks. Two launch payments suffice for a signal at half the local clock frequency.
+
+A [source within two contacts](radiated_phase/README.md) sends a signed pulse past three receivers. Waiting one source payment delays both lobes at every station. Changing the background preparation from 25 to 44 contacts determines whether the third receiver detects the pulse.
