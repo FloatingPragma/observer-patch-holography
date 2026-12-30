@@ -22,6 +22,8 @@ def run():
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/fork_balance/read.py",
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/fork_balance/periods.py",
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/fork_balance/receipt_clock/read.py",
+        "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/fork_balance/receipt_clock/equal_units/read.py",
+        "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/fork_balance/receipt_clock/equal_units/two_buyers/read.py",
         "../experiments/particle_identification/joint/field_probe_x/outlet_zeros/anchor_probe/read.py",
         "../experiments/particle_identification/joint/field_probe_x/outlet_zeros/task_panel/read.py",
         "../experiments/collective_current/phase_transport/half_rate/read.py",
