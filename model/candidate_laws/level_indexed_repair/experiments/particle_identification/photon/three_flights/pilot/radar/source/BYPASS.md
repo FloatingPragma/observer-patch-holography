@@ -1,0 +1,3 @@
+# Send the same question around the prepared source
+
+Retain the two earlier source treatments at 1940. At 1950 divert the outgoing optical question down the registered path 1945, 1932, 1935, 1930, 2021, 2044, 2047, 2042, 2037, 1994, 2011, 2014, 2013, 1988, 1991, 1984, 1601, 160. It avoids 1940 and 1947. Use the same added residents and directions on both source preparations. Predict identical incoming ports, prompt times and new 160 journals across both histories. Send from terminal pilot marks 2 and 5, retain the muted and no-stimulus controls, and check both patch collars. This tests whether the first return needs direct contact with the station whose ready door the source stimulus changed.

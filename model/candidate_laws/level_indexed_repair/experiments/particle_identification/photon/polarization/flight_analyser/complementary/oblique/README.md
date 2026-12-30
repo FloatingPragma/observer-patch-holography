@@ -34,3 +34,5 @@ A fixed decoder on the original credit-2 ticket reaches the same six X+ rates. L
 For any common binary detector on these equally pooled sources let q be the pass probability on each mark. The sum of its positive-minus-negative Z and X contrasts is half the sum of q on the two Z+X+ marks minus half the sum on the two Z−X− marks. Its magnitude is at most one. The ideal 22.5° polarizer has contrast √2. At least one of the four linear probabilities must differ by **(√2−1)/4**, or **10.36 percentage points**. Both measured decisions saturate the bound. An independently oriented electric analyzer on an intact freely propagating signal remains open. [Original angular prediction](../MIDANGLE.md)
 
 Run `python3 -IBS read.py` to verify the records and `python3 -IB acquire.py` in the model environment for native reacquisition.
+
+[Two halfway settings and a blinded source comparison](basis_choice/README.md) test whether changing the preparation weights can recover the angular readings without announcing the unpolarized source basis.
