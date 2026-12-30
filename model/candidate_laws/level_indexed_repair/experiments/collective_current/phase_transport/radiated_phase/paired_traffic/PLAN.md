@@ -1,0 +1,7 @@
+# Timing of work on either side of the travelling pulse
+
+The existing wide Level 202 books suggest that the crest, its following intake, the trough and the next intake together move the same two payments in each direction on each of the three contacts in the blank and joint preparations. Read all five source controls at both source-clock dates and both window/schedule settings. Bind each inbound and outbound event to the opposite book by its ordinal on the directed contact.
+
+On side 1 of each detector, index the first receipt from the detector in this four-intake period. In the existing flank books it occurs among three incoming payments for a joint launch and alone for the blank. Predict that the two *other* recipients at the last flank will confirm its resulting outward issues. At the early launch, on the occasion of 62832's **sixth** receipt from 62737, register physical payees 62839, 62793, 62737 in that order for the joint launch and 62737 alone for the blank and single paths. The subsequent receipt on that directed edge should lead to 62737 alone on every arm. For the delayed launch use its seventh receipt. These two exterior payee books are new to this protocol. Collect them through settlement on all three mounts without changing an input or payment. The previously retained books and source cuts must agree in full.
+
+The charge or force of any hypothetical probe remains unassigned. Door differences here refer to actual successive physical payees of the existing workers under ongoing repair.
