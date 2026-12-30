@@ -16,7 +16,7 @@ PILOTS = {1950: 1945, 1947: 1930, 417: 422}
 PERIODS = 36
 
 
-def openings(width):
+def openings(width, sense=1):
     reference, _, closing = TURN["design"]["find"]()
     guides = TURN["design"]["base"]
     aperture = set(reference + closing) | {164, *STORES}
@@ -30,7 +30,7 @@ def openings(width):
     mesh = P["native_map"](nodes)
     loc = {2 * h + k: 2 * i + k for i, h in enumerate(mesh.names) for k in (0, 1)}
     for sector in (4, 2):
-        original = TURN["prepare"](mesh, loc, guides[sector, 1], "vacant")
+        original = TURN["prepare"](mesh, loc, guides[sector, sense], "vacant")
         stock = original.a.stock.copy()
         assert stock[loc[189]] == 1
         stock[loc[189]] -= 1
@@ -106,9 +106,9 @@ def acquire(width):
     return data
 
 
-def archive(name, data):
+def archive(name, data, directory=HERE):
     raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
-    path = HERE / (name + ".json.gz")
+    path = directory / (name + ".json.gz")
     if sys.argv[1:] == ["--record"]:
         with path.open("xb") as out:
             out.write(gzip.compress(raw, mtime=0))
