@@ -33,3 +33,5 @@ Let $K_t$ be the six-by-six arrival count matrix at delay $t$ after admission, d
 Run `python3 -IBS read.py` for the archive-only checks. Run `python3 -IB acquire.py` with the native dependencies for all three mountings.
 
 Five further reflections distinguish all enrolled early and late common arrivals. Exporting the traveller and restoring one unit reproduces the comparison. [Measurement and controls](returned_arrival/README.md)
+
+[Three actual readings on one returned grant](joint_readout/README.md) distinguish all eight prepared marks. A change of guide separately selects the return outlet.
