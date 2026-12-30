@@ -1,5 +1,7 @@
 # A source the optical pulse never visits
 
+[One clock dates a returning unit](common_clock/README.md) on trajectories that reach a priced store. [The local reversal](impulse_cycle/README.md) measures how an earlier guide payment changes the turn. [The regional survey](regional_work/README.md) tests the same source bids against a four-observer work geometry.
+
 Observer 160 reads the **incoming door and return date of the same tagged question**. At 1603 another observer independently prices its stored unit before launch and after detection on separate copies. Its book has no new entry during the optical trial. The question never reaches 1603. These are preparations on a bounded Level 202 patch. [Registered three preparations](PLAN.md) · [Fourth source control](CROSS.md)
 
 | Source preparation | Grants needed for 1603's next payment, before and after | Earlier payment through the optical guide | New reading at 160 on the long arm |

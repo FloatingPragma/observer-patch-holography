@@ -1,5 +1,7 @@
 # Reading time, distance, particles, entropy and gravity
 
+**A joint Level 202 test.** Observer 1950 can read a store through the return of a single unit and measure its travel time on the same record. The [clock and route experiment](experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/README.md) checks this reading against independently purchased work lengths, the local bid and the [entropy and area comparison](experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/regional_work/README.md). A change of survey boundary alters the work length enough to miss the recorded date with the original scale. A portable physical ruler and the coupling of measured work to gravity remain open.
+
 Start with one preparation and the issue and receipt that identify the same event in two observers’ journals. Name the observers, clock marks, source, controls and any operation that adds work. Keep a separate record for each repeated preparation. Two calibrations transfer when they describe the same identified events and successfully predict a further reading. The table is the proposed common measurement protocol for the reference law. Its examples state which identifications have passed.
 
 | Quantity | What the observers compare | Calibration and test |
