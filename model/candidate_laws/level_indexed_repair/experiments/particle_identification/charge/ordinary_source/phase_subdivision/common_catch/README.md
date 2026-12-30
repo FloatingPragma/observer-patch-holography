@@ -38,3 +38,5 @@ Run `python3 -IBS read.py` for all three archives. Run `python3 -IB acquire.py`,
 At the common catch a paid relative turn is visible, and a local replacement reproduces it. Two independently qualified weak directions could discriminate an electric from a scalar command. [Measurement and controls](relative_doors/README.md)
 
 [A six-grant inquiry](after_intake/README.md) separates three original launches at 1574. Two phase-balanced guide payments can imitate every answer. Splitting the conserved sum at the catch locates the difference in the earlier payments.
+
+[How far each reading travels](geodesic/README.md) depends on which changes the panel must retain. With ordinary grants on this chart, two contacts around each arrival suffice for a displacement of six with every change included. Exact exterior cancellations extend this to seven or eight.
