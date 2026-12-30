@@ -40,6 +40,8 @@ READERS = (
     "charge/ordinary_source/phase_subdivision/common_catch/read.py",
     "charge/ordinary_source/phase_subdivision/common_catch/after_intake/read.py",
     "charge/ordinary_source/phase_subdivision/common_catch/code.py",
+    "charge/transfer/second/extension/continuous/whole_current/returns/read.py",
+    "charge/transfer/second/extension/continuous/whole_current/returns/paired.py",
     "charge/transfer/second/extension/continuous/light/causality/check.py",
     "charge/transfer/second/extension/continuous/light/rails/read.py",
     "charge/transfer/second/extension/continuous/half_turn/read.py",
@@ -834,6 +836,7 @@ ACQUISITIONS = (
     "charge/transfer/acquire.py",
     "charge/transfer/second/run.py",
     "charge/transfer/second/extension/region.py",
+    "charge/transfer/second/extension/continuous/whole_current/returns/acquire.py",
     "charge/transfer/second/extension/continuous/light/causality/native.py",
     "charge/transfer/second/extension/continuous/light/rails/acquire.py",
     "charge/transfer/second/extension/continuous/half_turn/acquire.py",
@@ -976,6 +979,7 @@ if __name__ == "__main__":
         replay("charge/ordinary_source/phase_subdivision/common_catch/relative_doors/acquire.py", "--distant")
         replay("joint/exit_charge/cyclic/impulses/acquire.py", "--holdout")
         replay("joint/exit_charge/cyclic/impulses/acquire.py", "--turns")
+        replay("charge/transfer/second/extension/continuous/whole_current/returns/acquire.py", "--controls")
     for suite in ("energy/verify.py", "photon/verify.py"):
         replay(suite, *(["--native"] if native else []))
     print("Verified the particle identification experiments.")

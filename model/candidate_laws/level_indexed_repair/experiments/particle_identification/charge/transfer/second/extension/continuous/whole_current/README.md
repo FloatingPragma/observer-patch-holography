@@ -33,3 +33,5 @@ The two-sign comparison supplies a target shared by OW-01 and OW-12. On the same
 A [matched intake at the positive donor](matched_intake/README.md) tests the shared forecast of a zero local increment for a grant plus both returns, against +3 for three direct grants. The two predicted amounts produce the same 21 paid directions after the guides are restored. A separate mark gives the common receiver a provenance reading on the very same credit.
 
 Run `python3 -IBS read.py`, `python3 -IBS admission.py` and `python3 -IBS directions.py`. To repeat the full receiver-only classification use `python3 -IBS admission.py --all`. With the native dependencies, `python3 -IB acquire.py` reproduces the archive.
+
+[Three returns at the same prices](returns/README.md) force a nonzero signed change under localization even with arbitrary real transfers. Two donors distinguish the predicted half-turn readings.
