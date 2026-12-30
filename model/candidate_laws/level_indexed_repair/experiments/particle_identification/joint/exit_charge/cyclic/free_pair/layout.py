@@ -52,7 +52,10 @@ def pattern(n):
 
 def mount(n, near, home, turn):
     points, source, cells, ends = pattern(n)
-    start = source[2]
+    return embed(points, source[2], near, home, turn)
+
+
+def embed(points, start, near, home, turn):
     assert home % 2 == 0
     labels = {start: home}
     turns = {start: turn}
