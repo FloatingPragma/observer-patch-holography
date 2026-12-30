@@ -48,6 +48,17 @@ def returns():
         yield str(u), placed
 
 
+def boundary():
+    sites = sorted(u for u in collar(10) if not P.drain(u // 2))
+    for seed in range(215, 223):
+        rng = Random(seed)
+        yield str(seed), {u: (1 + int(3*rng.random()), rng.randrange(3)) for u in sites}
+    # The middle register pays the two working neighbours together.
+    p, x, u = 33358340, 32670723, 33358343
+    assert P.chart(p)[:2] == (x, u)
+    yield "pair", {p: (1, 0), x: (4, P.chart(x).index(p)), u: (4, P.chart(u).index(p))}
+
+
 def releases(radius, reverse, settings):
     base = P.native_map(collar(radius))
     names = {2*j+i: 2*h+i for j, h in enumerate(base.names) for i in (0, 1)}
@@ -84,9 +95,9 @@ def collect(settings):
     return dict(chart=chart, pulses=pulses)
 
 
-def main(record, repeat):
-    data = collect(returns if repeat else probes)
-    path = HERE / ("weighed_repeats.json.gz" if repeat else "weighed_pulses.json.gz")
+def main(record, name, settings):
+    data = collect(settings)
+    path = HERE / name
     if record:
         with path.open("xb") as writer:
             text = json.dumps(data, sort_keys=True, separators=(",", ":"))
@@ -100,6 +111,13 @@ if __name__ == "__main__":
         raise SystemExit("Enable assertions.")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true")
-    parser.add_argument("--repeat", action="store_true")
+    variant = parser.add_mutually_exclusive_group()
+    variant.add_argument("--repeat", action="store_true")
+    variant.add_argument("--network", action="store_true")
     args = parser.parse_args()
-    main(args.record, args.repeat)
+    if args.network:
+        main(args.record, "weighed_network.json.gz", boundary)
+    elif args.repeat:
+        main(args.record, "weighed_repeats.json.gz", returns)
+    else:
+        main(args.record, "weighed_pulses.json.gz", probes)

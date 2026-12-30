@@ -2,7 +2,7 @@
 
 N (32674335) hears from K (32674328) every three local credits. On the [weighed B release](BOND.md), the last gap spans **32.6 times the first** under a repeatable local response. The unit comes from two receipts at N in a separate experiment. It includes the time spent handling each payment.
 
-These are finite comparisons on bounded Level 202 under level-indexed repair v0.1. The final law remains open. The stations, supplies and starting doors are prepared. The same timing result holds when each station may respond differently after the same payer repeats alone. A [three-intake alternative](#what-can-change-the-answer) changes the third span. An independently calibrated proper clock remains open.
+These are finite comparisons on bounded Level 202 under level-indexed repair v0.1. The final law remains open. The stations, supplies and starting doors are prepared. The same timing result holds when each station may respond differently after the same payer repeats alone. A [four-intake alternative](#what-can-change-the-answer) changes the third span. An independently calibrated proper clock remains open.
 
 ## 2a · What N reads
 
@@ -41,6 +41,22 @@ R is the sum of the two measured delays through N's intervening payment to K. To
 
 The [planned local check](WEIGHED_PERIOD_PLAN.md) has an exception. Of 818 cycles on the final gap, three involve a rebound from 33358340 through 33358343 back to 33358340. Its coefficient vanishes in every calibration circuit. Those equations leave it free. Small changes preserve strict order by continuity on these finite books. The flight never uses that rebound. The direct eight reductions avoid it.
 
+## 2b · A clock test at every station on the flight
+
+**Every contact with two comparable return spans shows a longer second span.** For the following result use the original delay model without the repeat bit. Consider every receipt up to and including the ninth answer at N. Compare consecutive receipts from the same payer at the same receiver. This gives 756 intervals at 96 stations. Of these stations, 74 can compare successive intervals from one payer. On all 190 eligible directed contacts, every later interval exceeds the previous one by a factor of at least **161/124**. Observer 32676891 attains this bound on receipts from 32676874. At K the eight intervals between payments from N are 3, 9, 22, 38, 59, 85, 114 and 150 returns.
+
+A fixed number of identical periods per such return cannot describe this flight under the stated delay hypothesis. The comparison leaves open a different internal phase or a changing number of cycles between detections.
+
+**Why the result extends beyond eight gaps.** In the [network test](WEIGHED_NETWORK_PLAN.md) each directed contact is one vertex. Each permitted single-intake passage from a vertex e to f is a directed step. The 326 vertices admit 926 such steps. The [calculation](weighed_network.py) establishes
+
+    delay(e → f) = R/2 + offset(f) − offset(e).
+
+For a proof, omit the unresolved rebound. Starting at the K payment to N, sum delay minus R/2 along a spanning tree, reversing signs on steps taken backwards. This defines an offset at each vertex. For each of the 600 remaining steps, the two tree paths and that step give a signed sum. Every one reduces to zero against the 18 calibration purchases. Thus the offsets cancel on any return to the same directed contact. A path of 2m steps between such receipts takes mR. The result applies whenever these passages occur. It requires no assumption that every possible path occurs.
+
+**A separate return.** In purchase 215, observer 33363999 hears 33363992 at credits 9 and 10. Its intervening payment goes back to 33363992. The two delays sum to R by the original calibration alone. N uses three credit intervals for R and this station uses one. The two readings include handling.
+
+**The last step.** The eight wider purchases 215 to 222 include the missing rebound six times. Its coefficient is zero in every circuit. Instead give 33358340 one unit and face it towards 32670723. Give 32670723 and 33358343 four units each, facing 33358340. Leave the other sites empty. Station 33358340 pays both neighbours, receives both replies and pays the collector followed by 32670723. Trace two paths from the first payment by 33358343 to 33358340 through to the second payment from 33358340 to 32670723. Their difference contains the missing rebound once. Subtract this zero difference from the proposed round trip minus R. The remainder follows from the original calibration. The reverse step lies in the tree comparison, so the formula extends to the last step. The original flight avoids it.
+
 ## 1 · Does one more intake change a delay?
 
 Allow a separate delay for each passage when the last two recorded intakes since release are the same single payer. The original purchases miss K hearing N twice alone and paying 32674307 on the second receipt. The flight uses it in the first gap. That delay could grow freely on the single chain.
@@ -51,21 +67,26 @@ Refit the equations with separate delay variables for repeats, using the origina
 
 ### What can change the answer
 
-Station 32674323 hears single payments from 32674332, 32674326 and 32674332, in that order. On the third it pays 33360908. This occurs once after transfer 58 on the flight and never on any of the 53 other releases. Add a positive wait before that issue whenever this pattern occurs. Shift the subsequent single chain by the same amount. Every book and calibration survives, and the 27R span increases. A comparison that repeats this history on one of two branches meeting at the same payment could test that extra wait.
+Station 32674323 hears single payments from 32674332, 32674326 and 32674332, in that order. On the third it pays 33360908. This occurs once after transfer 58 on the flight and never on the first 53 comparison releases. A wait there would escape those controls. The wider purchase 217 also has this pattern at intake 35.
+
+Extend the test by one intake. The flight next hears from 33360908 and pays 32674332 after transfer 60. That four-intake pattern followed by this issue occurs once on the flight and never in any of the 62 comparison releases. Add a positive wait before that issue whenever this pattern occurs. Shift the subsequent single chain by the same amount. Every book and calibration survives, and the 27R span increases. A comparison that repeats this history on one of two branches meeting at the same payment could test that extra wait.
 
 The original capture and a local replacement produce identical free books. The instrument times a supplied flight and includes handling. Identifying the excitation and measuring its inertia require independent readings.
 
 ## Replay
 
-Run the following scripts here. The first two commands use only the books. The last two use the native environment and compare radius 24 with radius 26 and reversed enumeration. Every used station retains its physical doors and priorities. Only a native collector can absorb an exit.
+Run the following scripts here. The first two commands use only the books. The last three use the native environment and compare radius 24 with radius 26 and reversed enumeration. Every used station retains its physical doors and priorities. Only a native collector can absorb an exit.
 
 ```sh
 python -IBS weighed_time.py
 python -IBS weighed_repeats.py
 python -IB weighed_pulses.py
 python -IB weighed_pulses.py --repeat
+python -IB weighed_pulses.py --network
 ```
 
 [Pulse archive](weighed_pulses.json.gz) SHA-256 `708816b97c62e8e0a53eb1ac44fb21cbf788133f9a8c572663eeae3e2dd0a74c`.
 
 [Three-branch archive](weighed_repeats.json.gz) SHA-256 `18a389d8826d1e2801c0b02f25c753e8cb5525079017aec1628907fbb09e15f3`.
+
+[Network archive](weighed_network.json.gz) SHA-256 `71df163ca8e17ed84244000d9ae17abe1171c9ae8af8b3e62a0bedcf44b0cecc`.

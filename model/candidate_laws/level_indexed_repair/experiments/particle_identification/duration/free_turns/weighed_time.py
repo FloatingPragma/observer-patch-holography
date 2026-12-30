@@ -329,6 +329,8 @@ def main():
         2, 1, 1, 1, 2, 2, 2, 3]
     assert not any(list(special(chart, pulse)) for pulse in pulses.values())
     assert hist == {-3: 53, -2: 49, -1: 59, 0: 56, 1: 52, 2: 56, 3: 50}
+    network = run_path(str(HERE / "weighed_network.py"))["network"]
+    network(cal, unit, chart, path, marks, FREE, witness)
     print("Gaps in measured returns", PERIODS)
     print("Ordered", sum(hist.values()), "pairs across three withheld books.")
 

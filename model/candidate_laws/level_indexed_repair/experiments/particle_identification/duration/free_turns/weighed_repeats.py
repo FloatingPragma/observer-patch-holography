@@ -56,17 +56,20 @@ def extra(chart, books, p, u, v):
     return marked
 
 
-def longer_memory(chart, books):
-    """Report each matching issue after three specified single intakes."""
+def longer_memory(chart, books, fourth=False):
+    """Report a matching issue after three or four specified single intakes."""
     u = 32674323
     out, inc = chart[u]
+    test = [(32674332,), (32674326,), (32674332,)]
+    if fourth:
+        test.append((33360908,))
     history = []
     for credit, group in groupby(bytes.fromhex(books.get(str(u), "")), lambda i: i >= 3):
         ops = list(group)
         if credit:
             history.append(tuple(inc[i-3] for i in ops))
-        elif history[-3:] == [(32674332,), (32674326,), (32674332,)]:
-            if len(ops) == 1 and out[ops[0]] == 33360908:
+        elif history[-len(test):] == test:
+            if len(ops) == 1 and out[ops[0]] == (32674332 if fourth else 33360908):
                 yield len(history)
 
 
@@ -77,6 +80,14 @@ def extended(chart, pulses, targets):
         assert chart.setdefault(int(k), pair) == pair
     for book in [*pulses.values(), *data["pulses"].values()]:
         assert not list(longer_memory(chart, book))
+        assert not list(longer_memory(chart, book, fourth=True))
+    boundary = R["load"]("weighed_network.json.gz",
+                         "71df163ca8e17ed84244000d9ae17abe1171c9ae8af8b3e62a0bedcf44b0cecc")
+    for k, pair in boundary["chart"].items():
+        assert chart.setdefault(int(k), pair) == pair
+    for name, book in boundary["pulses"].items():
+        assert list(longer_memory(chart, book)) == ([35] if name == "217" else [])
+        assert not list(longer_memory(chart, book, fourth=True))
     assert len(targets) == 32
     assert set(data["pulses"]) == {str(u) for _, u, _ in targets}
     purchases = []
@@ -105,8 +116,9 @@ def main():
     path = R["follow"](chart, books, N)
     marks = [i for i, edge in enumerate(pairwise(path), 1) if edge == (K, N)]
     assert list(longer_memory(chart, books)) == [3]
-    assert [i for i in range(1, marks[3]) if path[i] == 32674323][:3] == [20, 52, 58]
-    assert marks[2] < 58 < marks[3]
+    assert list(longer_memory(chart, books, fourth=True)) == [4]
+    assert [i for i in range(1, marks[3]) if path[i] == 32674323] == [20, 52, 58, 60]
+    assert marks[2] < 58 < 60 < marks[3]
     visits = Counter()
     for n, (i, j), duration in zip(range(1, 9), pairwise(marks), W["PERIODS"], strict=True):
         end, terms = A["trace"](marked, (K, N, n), path[i:j+1])
