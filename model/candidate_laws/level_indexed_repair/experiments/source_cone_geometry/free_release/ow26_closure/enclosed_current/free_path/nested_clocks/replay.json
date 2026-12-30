@@ -1,0 +1,73 @@
+{
+  "id": "first-payer-interval-order",
+  "title": "Can one payer report tell which interval encloses the other?",
+  "rows": [
+    "OW-03"
+  ],
+  "preparation": "On a bounded Level 202 patch, observer 3 spends a 96-grant pulse and waits for settlement. On separate copies, launch one grant from each of 151 filled sites and let it move without further funding.",
+  "scope": "This tests the order of four identified receipts on the qualifying releases. The individual durations and the moving grant’s proper time remain open.",
+  "frames": [
+    {
+      "label": "Enroll matching clock books",
+      "substrate": "Use the first-to-third receipt at each of 3 and 23. Keep only releases with the two complete local books specified before acquisition.",
+      "observer": "3 and 23 compare their three incoming payers and three outgoing payees.",
+      "clock": "Each observer counts receipts in its own book.",
+      "reading": "Both the launch from 8 and the launch from 9 give the same complete local book to each observer. On the first launch 23’s interval encloses 3’s. On the second launch 3’s encloses 23’s.",
+      "values": [
+        {
+          "label": "Local receipts at each clock",
+          "value": "3"
+        },
+        {
+          "label": "Launch at 8",
+          "value": "23 outside"
+        },
+        {
+          "label": "Launch at 9",
+          "value": "3 outside"
+        }
+      ],
+      "evidence": "README.md#2a--what-the-two-observers-receive"
+    },
+    {
+      "label": "Call the order from the first payer",
+      "substrate": "Before opening 147 fresh release books, freeze both the enrollment and the prediction. Ask 10 which of two payers it first heard.",
+      "observer": "The comparison uses the identity of the first payer recorded at 10, alongside the books of 3 and 23.",
+      "clock": "Use the first incoming payment at 10 and the endpoints of the two enrolled intervals.",
+      "reading": "If 10 first hears 23, predict that 23’s interval encloses 3’s. If 10 first hears 25, predict that 3’s interval encloses 23’s. All 26 new qualifying releases agree. The other 121 fresh launches enter only the route check.",
+      "values": [
+        {
+          "label": "23 outside",
+          "value": "3 of 26"
+        },
+        {
+          "label": "3 outside",
+          "value": "23 of 26"
+        },
+        {
+          "label": "Swapped meanings of the bit",
+          "value": "0 of 26 correct"
+        }
+      ],
+      "evidence": "README.md#transfer-and-replay"
+    },
+    {
+      "label": "Prove the order from matched payments",
+      "substrate": "Withhold the launcher and the forecast route. Match each issue to its receipt and retain local entry order. Try every subset of the four additional witnesses.",
+      "observer": "3 and 23 share books with witnesses from 8, 10, 21 and 38.",
+      "clock": "Follow the causal links between the first and third receipt at each endpoint.",
+      "reading": "Across the two discovery cases and 26 new matches, observer 10 alone supplies both comparisons when 23 encloses 3. When 3 encloses 23, the smallest tested panel adds 8, 21 and 38. One reported bit predicts the outcome on this menu; the proof uses the matching witness books.",
+      "values": [
+        {
+          "label": "23 encloses 3",
+          "value": "4 of 28"
+        },
+        {
+          "label": "3 encloses 23",
+          "value": "24 of 28"
+        }
+      ],
+      "evidence": "README.md#the-shared-report-and-an-independent-check"
+    }
+  ]
+}

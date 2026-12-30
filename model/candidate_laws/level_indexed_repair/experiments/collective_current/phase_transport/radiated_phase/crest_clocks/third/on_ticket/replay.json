@@ -140,6 +140,50 @@
         }
       ],
       "evidence": "README.md"
+    },
+    {
+      "label": "Predict the position of 298 pilot replies",
+      "substrate": "On a bounded Level 202 copy, enable an answer at 1950 on every pilot mark from 400 through 697. Preserve the earlier calibration and compare both collar settings.",
+      "observer": "1945 receives the answers from 1950.",
+      "clock": "At 1950 count receipts from 1945. At 1945 locate each returned payment among the ordinary entries in its own book.",
+      "reading": "1945 heard each even-mark answer after entry four of its block and each odd-mark answer after entry one of the next block. Moving one answer past the next issue preserves the counts and breaks the slot prediction.",
+      "values": [
+        {
+          "label": "Even marks, after entry four",
+          "value": "149 of 149"
+        },
+        {
+          "label": "Odd marks, after entry one",
+          "value": "149 of 149"
+        },
+        {
+          "label": "Irregular control train",
+          "value": "10 of 10 slots"
+        }
+      ],
+      "evidence": "outside/arms/ACTIVE.md#2a--how-the-observers-tell"
+    },
+    {
+      "label": "Compare two clocks on the same gap",
+      "substrate": "Use the same original and answering books. In each dating, use one transit time for every payment and select local receipt increments by the number of issues since the last receipt.",
+      "observer": "62737 hears first from 62742 and then from 62832, with one issue between the two arrivals.",
+      "clock": "The unit is one ordinary pilot period. Both reconstructions use 24 subdivisions per period.",
+      "reading": "Both settings account for every held reply and agree on the slots. They assign different durations to this one named interval. An independently timed return within the gap could distinguish them.",
+      "values": [
+        {
+          "label": "First dating",
+          "value": "32/24 pilot periods"
+        },
+        {
+          "label": "Second dating",
+          "value": "33/24 pilot periods"
+        },
+        {
+          "label": "Payments checked per clock on the 298-reply train",
+          "value": "171,894"
+        }
+      ],
+      "evidence": "outside/arms/ACTIVE.md#2b--a-clock-with-four-increments"
     }
   ]
 }
