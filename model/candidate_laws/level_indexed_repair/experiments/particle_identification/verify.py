@@ -8,6 +8,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "photon/charged_target/converted_pair/rest_probe/phase_survey/mass_resolution/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/levels.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/bearings/read.py",
