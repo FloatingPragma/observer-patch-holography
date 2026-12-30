@@ -8,6 +8,9 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    ("three_flights/read.py",),
+    ("three_flights/comparator/read.py",),
+    ("three_flights/pilot/read.py",),
     ("charged_target/read.py",),
     ("charged_target/converted_pair/read.py",),
     ("charged_target/converted_pair/joint_read.py",),
@@ -119,6 +122,18 @@ READERS = (
     ("angular_aperture/work/read.py",),
 )
 ACQUISITIONS = (
+    ("three_flights/acquire.py",),
+    ("three_flights/acquire.py", "--window"),
+    ("three_flights/acquire.py", "--guide"),
+    ("three_flights/acquire.py", "--guard"),
+    ("three_flights/acquire.py", "--guard", "--window"),
+    ("three_flights/acquire.py", "--guard", "--guide"),
+    ("three_flights/comparator/acquire.py",),
+    ("three_flights/comparator/acquire.py", "--sparse"),
+    ("three_flights/pilot/acquire.py", "--original"),
+    ("three_flights/pilot/acquire.py", "--guard"),
+    ("three_flights/pilot/acquire.py",),
+    ("three_flights/pilot/clock.py",),
     ("charged_target/acquire.py",),
     ("charged_target/converted_pair/acquire.py",),
     ("charged_target/converted_pair/joint.py",),

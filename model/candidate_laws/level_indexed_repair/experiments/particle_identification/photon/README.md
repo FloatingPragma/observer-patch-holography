@@ -59,3 +59,5 @@ python3 -B verify.py --native
 The linked books, local ticket tables, frozen layouts and results retain the bytes of the original simulations. Where an archive contains decoded local frames, the acquisition reruns the native service and reconstructs those frames from its notebooks. The same registered payers and physical exit doors enter the independent count checks. The selected openings and the calibration weights are disclosed in each report. All results concern simulated observers of the candidate. The laboratory comparisons are external measurements or predictions with their own preparations. [Record digests](records.sha256)
 
 A single release reads whether two independently prepared switches agree. Its success goes from one half on separate paths to certainty when it visits both in sequence. [Two-path test and controls](path_parity/README.md)
+
+[A clock on the 1940 optical guides](three_flights/pilot/README.md). The four preparations arrive at delays of 0, 1, 3 and 4 separately paid motor intervals relative to the fastest, at observer 160.

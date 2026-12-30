@@ -1,0 +1,5 @@
+# Two grant releases on one occupied chart
+
+On the same B, U, D, W, T, 2T, L+R and composite preparations, give the first single grant to C = 32674321, wait for it to stop, and give the second to 32674326. Record the actual stop of each. The launch pair was selected by exploring the principal preparation, including its proposed component labels. Treat the other openings as transfer comparisons. Use the stop of flight one to locate a matched direct deposit on a second copy and repeat the second flight. This checks whether the stopping stock can explain the response. A third, unprimed copy is the [first-flight archive](../books.json.gz).
+
+A local catcher can demonstrate its new work by requiring one fewer grant to issue. Record that check on each selected final catcher on independent copies before and after the second flight. Only the marked start of each exposure, local compact payments and the instrument admissions enter. Predict the held two-width work checks and direct controls from the difference between occupied and vacant catches.
