@@ -32,3 +32,5 @@ Two [restored routes](departure_residue/README.md) separate the moving contribut
 The [same mobile deposit advances a receiver clock](receipt_phase/README.md) by eight inquiries at P and 21 at Y on a five-worker mounting. [Two clocked receivers](receipt_phase/panel/README.md) give its signed response on an enrolled four-source domain. A separate positive standard can remain invisible to both.
 
 Nine receivers can [recover the full signed outlet response after redeeming one captured deposit just once](single_redemption/README.md). Their own paid clock receipts replace the earlier ensemble of separately set detector doors. On the actual P, Y and Z flights the result is −1, −3 and +1 on both tested widths.
+
+At the earlier N fork, the observers’ three paid routes [force a change in the stock reading](fork_balance/README.md) on one of two consecutive transfers for every linear work meter that distinguishes N and Z.
