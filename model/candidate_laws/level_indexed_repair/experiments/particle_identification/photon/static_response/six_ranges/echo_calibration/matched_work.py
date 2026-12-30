@@ -206,6 +206,16 @@ def verify(level, evidence):
     )
     assert short_book[:20] == long_book[:20]
     assert short_book[20] >= 3 and long_book[20] < 3
+    # For a common launch phase f in a uniform tick, an elapsed count n
+    # allows [n-f, n+1-f]. Retain endpoints, including an ambiguous tie.
+    adjacent = results["near/0/1"]
+    assert (adjacent[2:], two[2:], three[2:]) == ((0, 1), (2, 3), (2, 3))
+    for other in (two, three):
+        for index in (2, 3):
+            # The far/near lower bound is minimal at f=0 on these panels.
+            far_count, near_upper = other[index], adjacent[index] + 1
+            assert far_count > near_upper
+            assert other[1] * near_upper**2 < adjacent[1] * far_count**2
     print(
         "On her own purchase, Ada's entry 21 is a receipt on the four-contact route"
         " and an issue on the six-contact route."
