@@ -56,6 +56,7 @@ READERS = (
     "families/production/two_photons/common_vertex/source_pages/pair_current/both_returns/third.py",
     "families/production/two_photons/common_vertex/source_pages/pair_current/both_returns/join.py",
     "families/production/two_photons/common_vertex/source_pages/pair_current/both_returns/local_drive/read.py",
+    "families/production/two_photons/common_vertex/source_pages/pair_current/both_returns/live_probe/read.py",
     "families/production/two_photons/common_vertex/source_pages/pair_current/read.py",
     "families/production/two_photons/common_vertex/source_pages/pair_current/all_meetings.py",
     "photon/three_flights/pilot/read.py",
