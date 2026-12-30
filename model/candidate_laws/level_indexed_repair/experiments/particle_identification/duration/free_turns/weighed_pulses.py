@@ -59,6 +59,16 @@ def boundary():
     yield "pair", {p: (1, 0), x: (4, P.chart(x).index(p)), u: (4, P.chart(u).index(p))}
 
 
+def bursts():
+    reader = run_path(str(HERE / "weighed_burst.py"))
+    for stem, (s, a, b, t, d, c) in reader["routes"]():
+        outside, = set(P.chart(t)) - {b, d}
+        placed = {x: (1, P.chart(x).index(y)) for x, y in ((a, b), (b, t), (c, d), (d, t))}
+        placed[t] = 0, P.chart(t).index(outside)
+        for hand in range(3):
+            yield f"{stem}/{hand}", {**placed, s: (4, hand)}
+
+
 def releases(radius, reverse, settings):
     base = P.native_map(collar(radius))
     names = {2*j+i: 2*h+i for j, h in enumerate(base.names) for i in (0, 1)}
@@ -92,6 +102,7 @@ def collect(settings):
             for u, pair in local.items():
                 assert chart.setdefault(u, pair) == pair
             assert pulses.setdefault(key, books) == books
+    assert not {str(0), str(P.BEA)}.intersection(chart)
     return dict(chart=chart, pulses=pulses)
 
 
@@ -114,9 +125,12 @@ if __name__ == "__main__":
     variant = parser.add_mutually_exclusive_group()
     variant.add_argument("--repeat", action="store_true")
     variant.add_argument("--network", action="store_true")
+    variant.add_argument("--burst", action="store_true")
     args = parser.parse_args()
     if args.network:
         main(args.record, "weighed_network.json.gz", boundary)
+    elif args.burst:
+        main(args.record, "weighed_burst.json.gz", bursts)
     elif args.repeat:
         main(args.record, "weighed_repeats.json.gz", returns)
     else:

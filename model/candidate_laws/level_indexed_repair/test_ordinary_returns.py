@@ -209,7 +209,7 @@ def test_quiet_path_requires_both_originals_even_when_the_credits_agree():
     "remote_check", "clock_read", "page_read", "positive_read",
     "vacancy_read", "dose_read", "dose_extent", "exchange_read", "placement_read",
     "radar_read", "seal_read", "guard_read", "page_count_read",
-    "weighed_time", "weighed_repeats", "weighed_ruler_read",
+    "weighed_time", "weighed_repeats", "weighed_ruler_read", "weighed_burst",
 ])
 def test_witness_books(name):
     folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
@@ -256,6 +256,16 @@ def test_return_ruler_needs_both_error_certificates():
     edges[next(iter(edges))] = 100
     with pytest.raises(AssertionError):
         ruler["check_error"](edges, 6)
+
+
+def test_rotations_need_every_order_and_the_full_change_of_three_slots():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    check = run_path(str(folder / "weighed_burst.py"))["reversal"]
+    check([(0, 2), (2, 1), (1, 0)])
+    with pytest.raises(AssertionError):
+        check([(0, 2), (2, 1), (2, 1)])
+    with pytest.raises(AssertionError):
+        check([(0, 2), (1, 1), (2, 0)])
 
 
 def test_clock_report_uses_only_the_page_available_at_the_deadline():
