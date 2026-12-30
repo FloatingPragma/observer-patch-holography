@@ -134,6 +134,7 @@ def bracket_motor_marks(edges):
 
     for j, k, m, n in ((0, 3, 1, 3), (1, 3, 0, 4), (0, 5, 1, 5), (1, 5, 0, 6)):
         assert precedes(("mark", j, k), ("mark", m, n))
+    return precedes
 
 
 def limiting_system(edges, q, travel):
