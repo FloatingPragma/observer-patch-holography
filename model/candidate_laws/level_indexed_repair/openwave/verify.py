@@ -21,6 +21,7 @@ def run():
     for script in (
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/read.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/read.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/work_range/read.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/work_range/dimensions.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/work_range/limit/read.py",

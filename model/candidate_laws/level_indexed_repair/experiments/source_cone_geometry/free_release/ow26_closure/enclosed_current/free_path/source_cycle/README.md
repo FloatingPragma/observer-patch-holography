@@ -26,3 +26,5 @@ Shift-invariant phase weights suffice for zero contrast. Other distributions can
 This excludes a persistent bias in fresh routes from these spent pulses on the measured stationary phase ensemble. A retained source that changes the stores, a different phase law, or a probe that consults the source’s lasting journal can give a different comparison. The release here tracks a unit of payable work; material free fall, proper durations and spatial ranges still require independent measurements.
 
 Run `python3 -ISB read.py` to reconstruct the routes, source bids and information comparisons from [the records](books.json.gz). Run `python3 -IB acquire.py` in the usual simulator environment for a byte-for-byte native replay.
+
+[Equal total funding in each exposure gives a signed two-observer entropy contrast.](order_entropy/README.md)
