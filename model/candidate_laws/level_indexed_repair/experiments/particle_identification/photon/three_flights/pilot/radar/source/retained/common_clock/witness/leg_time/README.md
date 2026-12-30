@@ -48,6 +48,8 @@ For example, from mark 14 to 15 on the first window, gap two, full train, the ma
 
 The [reader](causal.py) orders the signed entries by local order and matched issue before receipt. It propagates the latest required lower bound from any fixed F date. At a violation it extracts the chain and lowers g to its elapsed marks divided by its total length. A pass with no violation proves feasibility for weak inequalities, since all remaining finite events can be placed before or after the fixed dates as needed. Every smaller positive g leaves room for strict ordering. Integer square root enclosures at 12 decimals bound the two limiting answers within 10⁻¹¹. These are bounds for the stated F dates alone. [Plan](CAUSAL.md) · [Full purchases](contacts.json.gz)
 
+The [first-delivery test](first_receipt/README.md) gives a separate bound using only five payments on which the receiver learns a new bit. It assigns no travel cost to clock payments.
+
 ### Could the same handling time fix it?
 
 Extend the [four-leg comparison](../../../../../../../../../../collective_current/phase_transport/radiated_phase/crest_clocks/third/on_ticket/waits/README.md). Let r be the duration of one 1950 pilot period in F units. Let h be the mean time between receipt and the next selected issue on the five intervening stops in the early six-leg chain. Then 4.8g + 5h < 1. If every guide leg takes exactly its g price and its 47 intermediate waits have that same mean, the 24-mark trip through 189 has duration below 39.045g + 47h. Its measured endpoint phases give a lower bound of 23r even without rounding. Thus **r < 47/115**. With the full first window, 20 legs costing more than 16 units fit between 269 and 270. Repeating the comparison for those 19 intervals gives **r < 47/437**.

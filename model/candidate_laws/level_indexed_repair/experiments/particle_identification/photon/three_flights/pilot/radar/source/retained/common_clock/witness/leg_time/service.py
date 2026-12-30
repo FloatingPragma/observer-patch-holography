@@ -15,7 +15,7 @@ advance = A["advance"]
 PERIODS = A["PERIODS"]
 
 
-def arrange(bank, loc, path, order):
+def arrange(bank, loc, path, order, ink=0):
     motors = {}
     priority = bank.priority.copy()
     for u in path[:-1]:
@@ -34,7 +34,10 @@ def arrange(bank, loc, path, order):
     assert n in (0, 2) and bank.debit.sum() == n
     stock[bank.a.sink] -= n
     assert stock.min() >= 0
-    opening = replace(bank.a, priority=priority, stock=stock)
+    labels = bank.a.mask.copy()
+    labels[loc[1950]] = ink & 1
+    labels[loc[1947]] = ink & 2
+    opening = replace(bank.a, priority=priority, stock=stock, mask=labels)
     base = A["P"]["Settlement"](opening).advance()
     for _ in range(n):
         base = A["TURN"]["discharge"](base, loc, 164)
@@ -46,12 +49,12 @@ def arrange(bank, loc, path, order):
     return base, motors
 
 
-def expose(bank, loc, pilots, launch, waits, reverse=False):
+def expose(bank, loc, pilots, launch, waits, reverse=False, live=True):
     start = loc[1950]
     motors = set(pilots.values())
     grants = {loc[m]: 1 + 3 * PERIODS - int(bank.stock[loc[m]]) for m in motors}
     trial = A["reserve"](bank, {**grants, start: 2})
-    grants[start] = 1
+    grants[start] = int(live)
     advance(trial, grants, limit=0)
     counts = {m: 0 for m in motors}
     arrivals = {}
