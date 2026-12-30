@@ -14,6 +14,8 @@ Each of the middle observer’s words **17 through 26**, numbered from one, foll
 
 The matched blank gives the same clock brackets for the three enrolled appointments, yet all read zero. In these books five middle entries can be placed between the outer appointments. This control shows why agreement on event order alone cannot identify the signal. For the two negative lobes at the ends, the outer confirmations also have a paid path between them. The archived panel supplies no path through the *middle trough confirmation* linking all three troughs in order. Its closure need not accompany the part of the disturbance that a subsequent station records. An independent [one-payment intervention](../capture_work/README.md) tests which job at the middle station the onward signal depends on.
 
+The [paired trough comparison](troughs/README.md) rules out hidden detours for these early cuts. Delaying the source by one of its own marks gives the same two clock-payer receipts a signed path between them.
+
 ## Reproduction
 
 The [acquisition](acquire.py) records 460 working registers within 17 contacts of the source, on four openings with the same 44-contact material preparation. The reader checks the source and detector records against the parent archive. On each retained internal door it pairs *every* issue with the destination receipt in ordinal order and checks the payload. It follows directed paths in this finite set of records. A path certifies precedence on the enrolled execution. Missing paths in this archive leave open additional comparisons via other observers.
