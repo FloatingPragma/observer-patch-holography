@@ -1,0 +1,110 @@
+{
+  "id": "same-observer-passage",
+  "title": "One local clock on the particle and gravity passages",
+  "rows": [
+    "OW-03",
+    "OW-26"
+  ],
+  "preparation": "On the gravity 14/2 purchase and the two short particle references (356 and 358), follow the same 31→14→29→16→33 bonds. Give 52 one ordinary deposit at a specified earlier contact. Count 52's signed payments at 33.",
+  "scope": "This measures a local contact count. A laboratory intervention selects the remote funding cut. The ordinary incoming grants may change which job can pay the exit at 33.",
+  "frames": [
+    {
+      "label": "Find the same two events",
+      "substrate": "With the purchase at 52 withheld, the particle and gravity books reproduce the existing unclocked passages. The first 31→14 issue can be followed through 29 and 16 to 33.",
+      "observer": "In each preparation 33 records 16's arriving payment and then pays 54. Its 52 counter does not advance between those events.",
+      "clock": "The clock event is a receipt from 52 in 33's own notebook.",
+      "reading": "The ordinary unmatched return from 52 later in the dark gravity trial lies outside this pair of events.",
+      "values": [
+        {
+          "label": "Marks inside the dark interval",
+          "value": "0"
+        },
+        {
+          "label": "Next payee",
+          "value": "54"
+        }
+      ],
+      "evidence": "books.json.gz"
+    },
+    {
+      "label": "Fund the signal from 52",
+      "substrate": "For the early setting, the laboratory releases the deposit on the 31→14 issue. Give 52 three grants when it has a resident, four when it is empty, so its first three jobs are payable.",
+      "observer": "On all three preparations 33 now receives from 52, pays 54, receives from 16 and pays 52.",
+      "clock": "There are zero intervening ticks after the 16 receipt and before its next payment.",
+      "reading": "The grant from 16 reaches a different next payee. Adding this clock has changed the measured passage.",
+      "values": [
+        {
+          "label": "Intervening marks",
+          "value": "0"
+        },
+        {
+          "label": "Next payee",
+          "value": "52"
+        }
+      ],
+      "evidence": "read.py"
+    },
+    {
+      "label": "Move the purchase one contact later",
+      "substrate": "Release four grants at 52 on the subsequent 14→29 issue in all three trials. 52 makes ordinary payments without a collector at 33.",
+      "observer": "33 receives from 16, receives from 52, pays 54 and pays 52. Its own entries establish a common reading on both preparations.",
+      "clock": "Exactly one mark lies inside the interval. No complete period of successive 52 arrivals has been measured.",
+      "reading": "The first two receipts leave two spendable units at 33. Either may fund the payment to 54, as both assignments fit the same signed books.",
+      "values": [
+        {
+          "label": "Common external grants",
+          "value": "4"
+        },
+        {
+          "label": "Common intervening marks",
+          "value": "1"
+        },
+        {
+          "label": "Possible first-payment funders",
+          "value": "2"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Reduce the common budget",
+      "substrate": "Repeat the later purchase with three grants on each preparation. Station 52 has one starting resident in gravity and starts vacant in both particle trials.",
+      "observer": "Gravity still has one 52 receipt before the payment to 54. Both particle runs return to zero with 54 still the next payee.",
+      "clock": "The change is visible in the same 33 notebook and under the same tick definition.",
+      "reading": "Both the local readiness of 52 and the trigger determine the reading. A conversion to elapsed time across the whole passage remains open.",
+      "values": [
+        {
+          "label": "Gravity marks",
+          "value": "1"
+        },
+        {
+          "label": "Particle marks",
+          "value": "0"
+        }
+      ],
+      "evidence": "same_funding.json.gz"
+    },
+    {
+      "label": "Price the same clock receipt",
+      "substrate": "On all three preparations give 52 four grants. Stop a copy on the local receipt from 52 and price one job to each neighbour.",
+      "observer": "33 pays 54, 52 and 16. Each neighbour signs for the same job on each preparation.",
+      "clock": "The dark comparison starts at the incoming payment from 16. The marked comparison starts one receipt later, after 52 pays 33.",
+      "reading": "The extra clock receipt buys one more immediate job and saves one fresh grant on the same basket. Replacing it with a fresh grant reproduces the sale. The measured value of this mark transfers across both laboratories.",
+      "values": [
+        {
+          "label": "Immediate jobs, dark / marked",
+          "value": "1 / 2"
+        },
+        {
+          "label": "Fresh price, dark / marked",
+          "value": "2 / 1"
+        },
+        {
+          "label": "Fresh price after two withdrawals",
+          "value": "3"
+        }
+      ],
+      "evidence": "sale/README.md"
+    }
+  ]
+}

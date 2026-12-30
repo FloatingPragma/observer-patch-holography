@@ -81,7 +81,7 @@ def check_particle(books, pairs, start, end, boundaries, returns):
     assert count == len(deg)
 
 
-def bracket(books, pairs, event, marks):
+def causal_cones(books, pairs, event):
     forward, backward = {}, {}
     for a, b in order(books, pairs):
         forward.setdefault(a, []).append(b)
@@ -94,10 +94,49 @@ def bracket(books, pairs, event, marks):
             if a not in seen:
                 seen.add(a)
                 pending.extend(edges.get(a, ()))
-        return seen
+        return seen - {event}
 
-    past, future = reachable(backward), reachable(forward)
-    return max(i for i, x in enumerate(marks) if x in past), min(i for i, x in enumerate(marks) if x in future)
+    return reachable(backward), reachable(forward)
+
+
+def limits(cones, marks):
+    past, future = cones
+    return (
+        max((i for i, x in enumerate(marks) if x in past), default=None),
+        min((i for i, x in enumerate(marks) if x in future), default=None),
+    )
+
+
+def bracket(books, pairs, event, marks):
+    return limits(causal_cones(books, pairs, event), marks)
+
+
+def ordinary_dates(books, pairs, chain, gravity):
+    """Find every single observer with two strict brackets and an intervening mark."""
+    for (_, received), (sent, _) in zip(chain, chain[1:]):
+        home, i = received
+        assert sent == (home, i + 1)
+        tags = {14: (5, 0), 29: (3, 1), 16: (4, 1), 33: (3, 2)}
+        assert tuple(books[home][i:i + 2]) == tags[home]
+    start, end = chain[0][0], chain[-1][1]
+    opening = causal_cones(books, pairs, start)
+    closing = causal_cones(books, pairs, end)
+    for credit_only in (True, False):
+        separating = {}
+        for home, tape in books.items():
+            marks = [(home, i) for i, w in enumerate(tape) if not credit_only or w >= 3]
+            a, b = limits(opening, marks)
+            c, d = limits(closing, marks)
+            if None not in (a, b, c, d) and b <= c:
+                separating[home] = (a + 1, b + 1, c + 1, d + 1)
+            if gravity and not credit_only and home == 14:
+                assert (a, b) == (4, 5) and tape[a:b + 1] == bytes((2, 5))
+            if gravity and not credit_only and home == 33:
+                assert (c, d) == (1, 2) and tape[c:d + 1] == bytes((2, 5))
+        if gravity:
+            assert separating == {16: (1, 2, 2, 3) if credit_only else (2, 3, 4, 5)}
+        else:
+            assert not separating
 
 
 def run(law):
@@ -133,6 +172,11 @@ def run(law):
             first, last = paths[14][j], paths[14][j + len(SEGMENT) - 2]
             start = first[0], sent[first][0] - 1
             end = last[1], received[last][0] - 1
+            chain = [
+                ((e[0], sent[e][0] - 1), (e[1], received[e][0] - 1))
+                for e in paths[14][j:j + len(SEGMENT) - 1]
+            ]
+            ordinary_dates(books, pairs, chain, gravity=True)
             for point in (start, end):
                 assert bracket(books, pairs, point, marks[18]) == (2, 3)
                 assert bracket(books, pairs, point, marks[35]) == (0, 1)
@@ -167,8 +211,7 @@ def run(law):
         for u, v in zip(SEGMENT, SEGMENT[1:]):
             contact, = [(a, b) for a, b in pairs.items() if (a[0], b[0]) == (u, v)]
             chain.append(contact)
-        for (_, first), (second, _) in zip(chain, chain[1:]):
-            assert first[0] == second[0] and first[1] < second[1]
+        ordinary_dates(books, pairs, chain, gravity=False)
         start, end = chain[0][0], chain[-1][1]
         x = sorted(b for a, b in pairs.items() if (a[0], b[0]) == (293, 240))
         bounds = bracket(books, pairs, start, x)
@@ -177,6 +220,7 @@ def run(law):
         assert len(returns) == 3
         check_particle(books, pairs, start, end, bounds, returns)
     print("Eleven shared station charts, seven shared bonds and the five-contact reference segment verified.")
+    print("Only 16 separates the gravity endpoints between its own receipts; neither particle book has such a home.")
     print("Gravity cuts excluding 1:1 minimum units at spread 2 on strict books:", sorted(strict_failures))
     print("Both 2 and 200 X periods per first 35 interval fit all records with the segment fixed at 1/100 X period.")
 
