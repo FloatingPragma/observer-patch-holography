@@ -13,7 +13,8 @@ choose which sign to ask for at that point. All readings here are local
 counts or agreed contacts. No visit duration or proper time is supplied.
 
 [Plan](PLAN.md) · [Proof and doublet prediction](BOUND.md) ·
-[Extra memory test](FRAMES.md) · [Earlier three-port test](../../../particle_identification/propagation/paid_returns/sign/FACE.md)
+[Extra memory test](FRAMES.md) · [Equal frames and the seven-value control](MATCHES.md) ·
+[Earlier three-port test](../../../particle_identification/propagation/paid_returns/sign/FACE.md)
 
 ## 1 · Substrate
 

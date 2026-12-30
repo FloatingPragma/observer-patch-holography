@@ -89,6 +89,73 @@ def test_all_covariant_updates_at_both_readers(panel):
             assert Counter(row[2][3] for row in cases.values()) == {0: 1, 1: 13, 2: 10, 3: 1}
 
 
+def test_equal_frames_from_the_same_preparation():
+    """Use actual vertex permutations and the two real 2-by-2 matrices."""
+    from math import sqrt
+
+    check = run_path(str(ROOT / "matches.py"))
+    raw = gzip.decompress(check["ARCHIVE"].read_bytes())
+    assert sha256(raw).hexdigest() == "a7d904785282c79eeea6a1b732341ce802732d7d8d8619bf584eab52e6280fd7"
+    assert len(set(check["WORDS"])) == 924
+    expected = [((0, 109031), 8, 1, 34), ((1, 109032), 3, 1, 33)]
+    for report, info in zip(check["report"](raw), expected, strict=True):
+        assert report[:-1] == info
+        assert report[-1] == [Fraction(576, 625)] * 25
+
+    ports = check["frame"]["ports"]
+    opposite = ports["OPPOSITE"]
+
+    def action(a, u, site, rows, i, o):
+        vertices = list(range(12))
+        for row in rows:
+            for x in bytes.fromhex(row[site]):
+                side, step = x % 8, o
+                if side >= 3:
+                    payer = a.priority[u, side-3]
+                    side, step = list(a.near[u]).index(payer), i
+                ring = ports["RINGS"][ports["gateway"](side)]
+                rotation = list(range(12))
+                for j, v in enumerate(ring):
+                    target = ring[(j+step) % 5]
+                    rotation[v] = target
+                    rotation[opposite[v]] = opposite[target]
+                vertices = [rotation[v] for v in vertices]
+        return vertices
+
+    def probability(word):
+        x, y = 1., 0.
+        for letter in word + "AABB":
+            if letter == "A":
+                x = -x
+            else:
+                x, y = (x-2*y)/sqrt(5), (-2*x-y)/sqrt(5)
+        return x*x
+
+    for (level, seed), _, _, pairs, arms, _ in json.loads(raw):
+        a = check["books"]["prepare"](level, seed=seed)
+        workers = [u for u in range(a.sink) if a.active[u]]
+        for number, (left, right) in enumerate(pairs):
+            i, o = divmod(number, 5)
+            for u in (0, a.bea):
+                idx = workers.index(u)
+                assert action(a, u, idx, arms[left], i, o) == action(a, u, idx, arms[right], i, o)
+            assert abs(probability(left) - 0.0784) < 1e-13
+            assert abs(probability(right) - 1.) < 1e-13
+
+
+def test_marked_intervals_allow_a_seven_value_reader():
+    from itertools import combinations
+
+    check = run_path(str(ROOT / "matches.py"))
+    outputs = check["codebook"]()
+    assert set(outputs) == set(range(7))
+    assert min(max(abs(p-r), abs(q-s)) for (p, q), (r, s) in
+               combinations(outputs.values(), 2)) == Fraction(176, 625)
+    raw = gzip.decompress(check["ARCHIVE"].read_bytes())
+    assert list(check["compare_readers"](raw)) == [(0, 34, 32, 2), (1, 33, 33, 0)]
+    assert check["register"](["B", None, "A"]) is None
+
+
 def test_pulse_reader_runs_without_site_imports_from_other_tests():
     face = ROOT.parents[2] / "particle_identification" / "propagation" / "paid_returns" / "sign"
     subprocess.run([sys.executable, "-IB", str(face / "face.py")], check=True)

@@ -8,6 +8,10 @@ earlier books. It never changes a payment. The final law remains open.
 
 [Plan](FRAME_PLAN.md) · [Enumeration](frames.py) · [Tests](../../../../test_late_pulses.py)
 
+[One starting orientation](MATCHES.md) suffices for a separate
+test on two fresh spheres. Each rule gives equal frames on words
+whose predicted return probabilities differ by 576/625.
+
 ## 1 · Substrate
 
 Each reader starts with the identity orientation at the beginning

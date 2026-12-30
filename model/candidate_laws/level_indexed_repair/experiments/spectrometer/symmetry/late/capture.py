@@ -91,7 +91,7 @@ def extend(reader, bank, text, rows):
     return copy
 
 
-def record(trial, reverse):
+def enrol(trial, reverse):
     prepare, settlement, reserve, advance = library()
     level, seed, priority = trial
     a = prepare(level, seed=seed, reverse_priority=priority)
@@ -122,6 +122,13 @@ def record(trial, reverse):
         raise AssertionError("Preparation limit")
     base = reserve(cold, donors(a, BLOCK*(duration+1)))
     grant(base, BLOCK*(duration+1), warm)
+    return cold, base, warm, grant
+
+
+def record(trial, reverse):
+    cold, base, warm, grant = enrol(trial, reverse)
+    a = cold.a
+    _, _, reserve, _ = library()
     if not reverse:
         read = run_path(str(HERE / "read.py"))
         opened = read["opening"](a, warm)
