@@ -8,6 +8,11 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "photon/polarization/flight_analyser/complementary/passive/late_axes/incidence/levels.py",
+    "photon/polarization/flight_analyser/complementary/passive/late_axes/incidence/read.py",
+    "energy/rest_pair/optical_x/incident_burst/read.py",
+    "photon/static_response/mass_support/charged_probe/packet/portable_reading/bank_test/reciprocal/read.py",
+    "families/chiral_count/flavour/hypercharge_turn/unsigned/count.py",
     "photon/static_response/six_ranges/work/read.py",
     "matter/signed/order_probe/read.py",
     "photon/polarization/flight_analyser/complementary/passive/late_axes/absorption/read.py",
@@ -404,6 +409,10 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "photon/polarization/flight_analyser/complementary/passive/late_axes/incidence/acquire.py",
+    "photon/polarization/flight_analyser/complementary/passive/late_axes/incidence/wide.py",
+    "energy/rest_pair/optical_x/incident_burst/acquire.py",
+    "photon/static_response/mass_support/charged_probe/packet/portable_reading/bank_test/reciprocal/acquire.py",
     "photon/static_response/six_ranges/work/acquire.py",
     "matter/signed/order_probe/acquire.py",
     "photon/polarization/flight_analyser/complementary/passive/late_axes/absorption/acquire.py",

@@ -1,0 +1,95 @@
+{
+  "id": "optical-x-two-incidences",
+  "rows": [
+    "OW-02"
+  ],
+  "title": "Can one backward work payment weigh the optical catch?",
+  "preparation": "The 1940 optical catch at X followed by one or two payments through the same physical link.",
+  "scope": "Measured deposited work and side-exit control. The incident energies per projectile remain uncalibrated.",
+  "frames": [
+    {
+      "label": "One input on occupied X",
+      "observer": "X, R and L on the positive-circulation preparation",
+      "clock": "X counts its admissions. R and L sign the actual payments.",
+      "reading": "The returning deposit buys R's next job.",
+      "values": [
+        {
+          "label": "R inputs at X",
+          "value": "1"
+        },
+        {
+          "label": "Returns at R",
+          "value": "1"
+        },
+        {
+          "label": "Side payments at L",
+          "value": "0"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Two inputs on occupied X",
+      "observer": "X, R and L on the positive-circulation preparation",
+      "clock": "X counts its admissions. R and L sign the actual payments.",
+      "reading": "X can now pay twice. One payment returns and the other reaches L.",
+      "values": [
+        {
+          "label": "R inputs at X",
+          "value": "2"
+        },
+        {
+          "label": "Returns at R",
+          "value": "1"
+        },
+        {
+          "label": "Side payments at L",
+          "value": "1"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Two inputs on vacant X",
+      "observer": "X, R and L on the positive-circulation preparation",
+      "clock": "X counts its admissions. R and L sign the actual payments.",
+      "reading": "R still gets the backward payment; L receives nothing.",
+      "values": [
+        {
+          "label": "R inputs at X",
+          "value": "2"
+        },
+        {
+          "label": "Returns at R",
+          "value": "1"
+        },
+        {
+          "label": "Side payments at L",
+          "value": "0"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Replace the second incidence",
+      "observer": "X, R and L on the positive-circulation preparation",
+      "clock": "X counts its admissions. R and L sign the actual payments.",
+      "reading": "The local replacement reproduces the return, side payment and later free work.",
+      "values": [
+        {
+          "label": "R inputs at X",
+          "value": "1"
+        },
+        {
+          "label": "Returns at R",
+          "value": "1"
+        },
+        {
+          "label": "Side payments at L",
+          "value": "1"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

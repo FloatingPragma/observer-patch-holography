@@ -18,8 +18,8 @@ PAIRS = (3, 12, 5, 10, 9, 6)
 FLIGHT = (6, 0, 5, 4, 3, 4, 5, 0, 1, 2, 3, 9, 18)
 
 
-def record(level, layout):
-    mesh, ids, names, start, ring, _ = OLD["BASE"]["mounting"](level, 22, layout).args
+def record(level, layout, *, width=8):
+    mesh, ids, names, start, ring, _ = OLD["BASE"]["mounting"](level, 22, layout, width=width).args
     paths = [[ids[u] for u in p] for p, _ in layout["routes"]]
     tree = OLD["BASE"]["tree"](paths)
     roots = [p[0] for p in paths]

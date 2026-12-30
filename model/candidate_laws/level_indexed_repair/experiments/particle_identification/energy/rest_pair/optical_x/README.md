@@ -39,3 +39,5 @@ The local probe at X produces [one whole returned payment in three incidences](.
 Run `python3 -IBS read.py` for the standard-library check against the original optical and A restoration records. Run `python3 -IB capture.py` with the law’s dependencies to reacquire both 1940 flights and both last-link controls on both collars. [Independent reader](read.py) · [Native acquisition](capture.py)
 
 The [alternative optical catch](neutral_catch/README.md) pays the same restored job as X. Independently selectable signed responses agree on six source standards and still differ at that catcher.
+
+[One or two arrivals at X](incident_burst/README.md) give one full backward payment in either case. A separately purchased lateral job identifies the second deposit.

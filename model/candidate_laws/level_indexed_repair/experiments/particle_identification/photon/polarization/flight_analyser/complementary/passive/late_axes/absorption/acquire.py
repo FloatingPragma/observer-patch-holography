@@ -13,8 +13,8 @@ PARENT = run_path(str(HERE.parent / "acquire.py"))
 S, PAY, MASKS, PAIRS = (PARENT[k] for k in ("S", "PAY", "MASKS", "PAIRS"))
 
 
-def campaign(level, layout, original):
-    mesh, ids, names, start, ring, _ = PARENT["OLD"]["BASE"]["mounting"](level, 22, layout).args
+def campaign(level, layout, original, *, width=8):
+    mesh, ids, names, start, ring, _ = PARENT["OLD"]["BASE"]["mounting"](level, 22, layout, width=width).args
     guide = [ids[u] for u in original["science"]]
     ref, catch = map(ids.get, layout["routes"][0][1][-2:])
     w = guide[-1]

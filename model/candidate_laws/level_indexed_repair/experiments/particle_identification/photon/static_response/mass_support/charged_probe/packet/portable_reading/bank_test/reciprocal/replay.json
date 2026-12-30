@@ -1,0 +1,45 @@
+{
+  "id": "outer-catcher-reciprocal-work",
+  "rows": ["OW-01"],
+  "title": "A signed return and its closed work price",
+  "preparation": "Send a grant from X, Z or Y into the same catcher through 32674310. On separate copies add a reference grant, hold it at the neighboring buyer and then open their reciprocal doors.",
+  "scope": "Two physical catcher stations on a bounded Level 202 ring, with four choices of neighbor. The signed calibration is modulo three and the work unit is a granted job.",
+  "frames": [
+    {
+      "label": "A common input",
+      "substrate": "A grant at X, Z or Y reaches the chosen catcher by ordinary jobs. No mark is used.",
+      "observer": "The catcher sees the same payer and same incoming word for all three source signs.",
+      "clock": "Each catcher dates this arrival on its first receipt.",
+      "reading": "All three routes enter sites with zero stock coefficient on the calibrated meter.",
+      "values": [{"label": "Source remainders", "value": "+1, −1, 0"}],
+      "evidence": "books.json.gz"
+    },
+    {
+      "label": "Challenge a signed neighbor",
+      "substrate": "The catcher pays its selected neighbor and the neighbor pays back on its first available issue.",
+      "observer": "At the right catcher the first transfer sends either sign. The return carries zero on each mounting. At the left catcher both transfers carry zero with either neighbor.",
+      "clock": "The return is the catcher's second receipt on the three arriving preparations.",
+      "reading": "The chosen neighbor retains the signed change in its ready door after returning the work.",
+      "values": [{"label": "Right outgoing currents", "value": "−1, +1"}, {"label": "Returning current", "value": "0"}],
+      "evidence": "read.py"
+    },
+    {
+      "label": "Close both purchases",
+      "substrate": "Finish all three issues at each station and fund an issue only after refusal. Four external receipts complete the purchase.",
+      "observer": "With neither deposit, only one deposit, or both deposits, the pair pays four, three or two added grants respectively. The source and reference signs leave those prices fixed.",
+      "clock": "Each participant has issued three jobs and checked its next door on a separate copy.",
+      "reading": "The bill has zero interaction between the two deposits in this work unit.",
+      "values": [{"label": "Closing prices", "value": "4, 3, 3, 2"}, {"label": "Interaction", "value": "0"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Test the four reference gains",
+      "substrate": "Transfer the same integer terminal meter from the held experiment to both opened catchers. Assume the signed ring inputs have calibrated real gains +1 and −1.",
+      "observer": "The four outer neighbors must then have gains summing to 54k. Their turn-compatible residues are 0, 0, −1 and +1.",
+      "clock": "Both catchers have completed their measured three-issue turns.",
+      "reading": "Four independent gain bounds of magnitude at most 14 would select k = 0. At 15 the tested contacts admit either neighboring value. The actual gains remain unmeasured.",
+      "values": [{"label": "Sum spacing", "value": "54"}, {"label": "First ambiguous peak", "value": "15"}],
+      "evidence": "read.py"
+    }
+  ]
+}

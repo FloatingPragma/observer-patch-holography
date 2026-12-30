@@ -148,14 +148,14 @@ def trial(mesh, ids, names, initial, ring, layout, signal, ref, lit):
     return dict(before=before, ready=ready, books=books(), retired=retired)
 
 
-def mounting(level, shot, layout):
+def mounting(level, shot, layout, *, width=8):
     filename = "small.json.gz" if level == 1 else "books.json.gz"
     raw = json.loads(gzip.decompress((OLD["STATIC"] / filename).read_bytes()))
     if level == 1:
         mesh = OLD["SMALL"]["prepare"](1, placement=1, stock=1)
         ids = {u: u for u in range(mesh.sink)}
     else:
-        mesh, ids, _ = OLD["API"]["LAB"]["apparatus"](8)
+        mesh, ids, _ = OLD["API"]["LAB"]["apparatus"](width)
     names = {int(v): int(k) for k, v in ids.items()}
     ring = [ids[k] for k in raw["sites"]]
     hands = np.zeros_like(mesh.hand)
