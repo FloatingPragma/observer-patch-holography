@@ -1,0 +1,7 @@
+# Does the work purchase transfer to the clock comparison?
+
+The earlier optical difference uses 96 grants at each buyer and the original guide boundary. The bound for the four-payment opening uses separate purchases on the original train. A small discrepancy in those two prices has physical significance only if the price transfers across preparations, purchase sizes and the clock comparison.
+
+Measure the reciprocal work lengths of the two contacts from 62737 to 62742 and 62832 on the opening used to repeat the four-payment interval and deliver its reports to 1945. Include the two returning guides through 1603 from sectors 2 and 4 and price their actual paths in that apparatus. Compare 96 and 384 grants, and the original 96-grant results. Retain both collars, including any change in price. Use the measured difference in two prompt return dates as a calibration, then predict the nearest date on the other returning guide through 189. Test the same optical difference on larger purchases on the original preparations. Compare the fixed-boundary and boundary-independent limits from the finite work theorem.
+
+The forecast through 1603 is 19 and 23 pilot marks on the two sectors. At 189 expect one more mark in each. A controlled change to the reporting line should move the report date while preserving the science return. Equal physical pilot periods, repeated passage durations and equal report delay are hypotheses to test.
