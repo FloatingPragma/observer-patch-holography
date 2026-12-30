@@ -59,7 +59,11 @@ def main():
             finals[name] for name in ("one-original", "one-middle", "one-second")
         )
         assert (zero, odd, even, unit) == (0, 1, 8, 3)
-        assert [k for k in dial.values() if 2 * k % 144 == odd] == []
+        for parent in (odd, unit):
+            assert not any(2 * k % 144 == parent for k in dial.values())
+            # Accounting for two equal daughters leaves an odd residual
+            # for either single-payment standard, including after winding.
+            assert {(parent - 2 * k) % 2 for k in dial.values()} == {1}
         assert sorted(k for k in dial.values() if 2 * k % 144 == even) == [4, 76]
         for offset in (0, 72):
             a, b = (finals[f"{name}-{offset}"] for name in ("first", "second"))
@@ -80,6 +84,8 @@ def main():
             assert plans[f"uud{i}"] == 2 * first + second
             assert plans[f"udd{i}"] == first + 2 * second
             assert finals[f"uud{i}"] == unit and finals[f"udd{i}"] == zero
+            assert finals[f"d{i}"] == (unit - 2 * finals[f"u{i}"]) % 144
+            assert finals[f"d{i}"] % 2 == 1
         assert [finals[f"ud{i}"] for i in range(3)] == [1, 97, 49]
         assert {(u - d) % 144 for u, d in measured} == {3}
         assert {(u % unit, d % unit) for u, d in measured} == {(2, 2)}
