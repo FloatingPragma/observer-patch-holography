@@ -286,3 +286,12 @@ def test_ordinary_opening_without_direction_overrides(whole):
     blocks = study["hexagon"]["proof"]["opportunities"]
     assert blocks(12) < 3**6 <= blocks(13)
     assert blocks(202) // 3**6 > 10**114
+
+
+def test_absorbing_edge_with_all_inner_settings_matched(whole):
+    study = run_path(str(ROOT / "edge.py"))
+    data = raw(study, "021954d7ed7e5940a17ee7509c57b2c5ac6175113b58c04ce2f9a65bb556ad70")
+    expected = [(3, 3, 3), (2, 3, 3), (2, 3, 3), (1, 2, 2), (1, 2, 3)]
+    assert study["compare"](data) == [
+        (((3, 3, 3), (3, 3)), (report, (2, 2))) for report in expected
+    ]

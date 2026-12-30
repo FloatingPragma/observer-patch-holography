@@ -169,11 +169,21 @@ three jobs in place of the two seen on the cut. In
 all five trials the junction and both readers got
 three replies. Four of the five joint forecasts failed.
 We keep the [original trials](joint.py) separately.
+The [matched cut](EDGE_PLAN.md) isolates the edge.
+We copied all 4096 inner homes from each complete run,
+including the first doors, stocks and initial marks.
+Only outside contacts now absorbed payments. Both inputs
+returned to two jobs in all five cases, restoring all
+five earlier cut forecasts. In the case with both
+inputs missing and no spare the three reply counts
+changed from three, three, three to one, two, two.
+An artificial edge can supply the entire joint effect.
 The replacement test starts from real collectors and
 checks the outside bounds again.
 
 Run `python joint.py --read`, `python hexagon.py --read`
-and `python ordinary.py --read` with assertions enabled.
+`python edge.py --read` and `python ordinary.py --read`
+with assertions enabled.
 Omit `--read` to repeat each native settlement in both
 work orders. The [tests](../../../../test_paid_returns.py)
 pin each archive by the SHA-256 of its uncompressed
