@@ -33,3 +33,5 @@ $$
 The numerator has the endpoints' sign for both proposed frequencies. The denominator switches sign for $3\pi/T$. The comparison assumes one pure mode measured with the same zero and positive gain between marks. A detector offset, other harmonics, or an uncalibrated fraction permits other answers. This gives a discriminating test for the frequency alias in the [three-station comparison](../spatial/PLAN.md); it does not yet supply that physical calibration or a wavelength.
 
 Run `python3 -IBS read.py` for the receipt comparison, four-way discrimination and exact half-tick counterexample. Run `python3 -IB acquire.py` with native dependencies to reproduce the three neighbours' full books against the archive.
+
+Counting issues as well as receipts gives [four paid marks per cycle of the primary clock](work_ticks/README.md). Those marks date an independently priced work comparison.
