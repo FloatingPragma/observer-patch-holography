@@ -128,6 +128,16 @@ def test_same_payer_duration_with_distinct_dates_inside_an_intake():
     assert not fit.implies({"a": 1, "unknown": -1})
 
 
+def test_work_legs_and_clock_on_the_weighed_cut():
+    reader = run_path(str(Path(__file__).parent / "experiments/particle_identification/duration/free_turns/range_check.py"))
+    reader["main"]()
+    bounds = reader["bounds"]
+    assert bounds([1, 4, 9, 1, 4, 9], 6) == ((0, 0), (0, 0))
+    error, relative = bounds([4, 1, 4, 1, 4, 1], 3)
+    assert error[0] <= 1 <= error[1]
+    assert relative[0] <= Fraction(1, 3) <= relative[1]
+
+
 def test_period_witness_and_a_nested_cycle_that_cannot_fit():
     clocks = run_path(str(Path(__file__).parent / "experiments/particle_identification/duration/free_turns/read.py"))
     # Four arrivals at 2 between the first and fourth at 1 are forbidden.

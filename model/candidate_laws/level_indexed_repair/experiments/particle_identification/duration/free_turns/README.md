@@ -18,6 +18,8 @@ For **completed replies on one bond**, the [two-ended bound](BOND.md) gives the 
 
 **One continuous history.** [The same two endpoints](PAYER.md) give 12 a return standard and later spans of four, five and six returns. The new comparison allows every incoming payer to affect the delay. It assigns a date to each payment and tests which calibrations suffice.
 
+**Can we separate travel from handling?** [Two loops on the weighed account](RANGE.md) test the work ruler at six and twelve grants. One loop contradicts a common speed with fixed station handling at both bids. Allowing the response to vary with the intake changes which comparisons decide the test.
+
 ## 1 and 2a · What a receiver can predict
 
 Start with at most one resident per working register. Release one additional unit at an occupied register and let the law clear. At most one unit can move. A visit ends the flight on reaching a vacancy or collector. Match working payments by sender, side and ordinal, using the two local books. For this single flight the matching and local order give one causal chain. A complete chain is a comparison of the books. An individual home sees just its entries.
