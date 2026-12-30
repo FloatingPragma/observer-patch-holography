@@ -21,3 +21,5 @@ A’s ordered science entries distinguish three drive settings and carry zero in
 Run `python3 -IBS read.py` here to read the receipts. In the reference-law simulator environment, `python -IB acquire.py` replays both collar widths against the saved archive.
 
 [Which source report reaches the shared analyzer?](source_reports/README.md) compares paired certificates against staggered and single-grant controls with the receiving drive fixed.
+
+A fresh grant after clearance distinguishes both work arms via the junction’s old approach. Funding the empty catchers locally reproduces every probe ticket. [Post-clearance experiment](cleared_junction/README.md)

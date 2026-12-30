@@ -9,3 +9,5 @@
 For a discriminating force test, hold the incoming contact, detector doors and funding fixed for independently identified products. Reserve the reversed drive and fresh grants as controls. A change of exit or recoil that distinguishes the products, reverses with the drive and survives matching the inlet and door histories would go beyond the present work-sign calibration. Run `python3 -IBS join.py` to reproduce the join.
 
 [Paid reversal while both products are still held, including a same-inlet successive-source control](local_drive/README.md)
+
+[Crossed probe at the live two-input meeting, including a fresh payment through each original inlet](live_probe/README.md)
