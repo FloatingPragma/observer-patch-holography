@@ -50,3 +50,5 @@ Consequently any fixed area and volume computed solely from those six lengths ar
 ### Reproduce
 
 Run `python3 -IBS read.py` and `python3 -IBS common.py`. In the law's NumPy environment run `python -IB` on each of [acquire.py](acquire.py), [survey.py](survey.py), [transfer.py](transfer.py), [aperture.py](aperture.py) and [the buyer](../buyer/acquire.py) to compare native output with the stored records. The paired trials establish clock and detector prerequisites for OW-03 and OW-29 and test one proposed premise for OW-26.
+
+[Departure between two ordinary payments](phase_window/README.md) gives the sharp open interval (0, 1/2) for a common tagged duration on the equal-rate clocks with half-period offset. The 1/8 and 1/4 accounts can keep every other date fixed outside the tagged endpoints at F.

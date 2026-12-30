@@ -1,0 +1,5 @@
+# Can the unmodified train time the issuing event more closely?
+
+Use the settled zero-purchase books of [the two tagged settings](../README.md) from both windows, both gaps, full trains and last-path deletions. The candidate clocks and the individual 1/8 and 1/4 examples are known. In the unmodified direction words the request at 62737 is bracketed by the payment to 63112 and the one to 62832. Both are in the original issuing turn.
+
+Test a stronger control. Keep the same dates for every other entry across the two accounts, including both bracketing issues, all 62742 events and every third observer's complete book. Move only the two tagged endpoints at 62737 per round trip. Check strict order for every local step and matched internal payment in both accounts. Try pinning the brackets to 1/8 and 7/16 past 62737's corresponding tick as well. Those numbers are trial assignments to assess identifiability. They have no measured status. Check a crossing bracket as a failure control. Bound what the records alone allow on the chosen clock convention.
