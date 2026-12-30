@@ -71,6 +71,14 @@ def compare(key, labels, reports):
         assert labels[slot] == (sign if left == 31 else None)
         controls[left, sign, rephased] = reports[slot][2]
     assert len(controls) == 8
+    # Test the separation of all three full-exposure reference vectors. The
+    # chord is invariant under a common rotation of the two meter channels.
+    vectors = {labels[k]: reports[k][:2] for k in key if labels[k] is not None}
+    for a, b in ((1, -1), (1, 0), (-1, 0)):
+        distance_squared = sum(
+            (x - y) ** 2 for x, y in zip(vectors[a], vectors[b], strict=True)
+        )
+        assert distance_squared > F(44339, 100) ** 2
     for sign in (-1, 0, 1):
         assert controls[31, sign, 0] == controls[31, sign, 1]
     for key in ((30, 1, 0), (32, -1, 1)):
@@ -103,6 +111,12 @@ def common_receipt():
         set(trials) == {"idle", "forward", "backward"} for trials in base.values()
     )
     assert all(arm["trials"] == base for arm in caught.values())
+    full = METER["read_archive"](source / "caught_response/full_books/books.json.gz")[
+        "arms"
+    ]
+    for left, right in (("original", "opposite"), ("same", "zero")):
+        assert full[left]["local"]["1574"] == full[right]["local"]["1574"]
+    assert full["same"]["couriers"] == full["zero"]["couriers"]
     print(
         "Same local input at 1574 for four grants: payer, opening hand/issues/credits, new words",
         signatures[0],

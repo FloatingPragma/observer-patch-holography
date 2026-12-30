@@ -83,6 +83,24 @@
         }
       ],
       "evidence": "../caught_response/README.md"
+    },
+    {
+      "label": "Send the catcher’s clock mark to Ada",
+      "substrate": "At the matched 1574 catch, let 1574 pay relay 1569. On a control copy, grant one unit directly to 1569 instead. In both cases buy the same 101-link route from 1569 to Ada.",
+      "observer": "For donors 0 and 4, Ada reads Bea’s carried credit 2671 on the courier receipt and 2670 after local refill. For donors 10 and 2 she reads 2668 and 2667.",
+      "clock": "Ada confirms both receipts on credit 2659 for donor 0 or 4, and credit 2656 for donor 10 or 2. Each comparison uses her own clock.",
+      "reading": "One extra carried mark is observable in all four preparations. Donor 10 has positive calibrated residue and donor 2 has zero, yet they give identical enrolled courier actions, relay books and final receipts in both settings.",
+      "values": [
+        {
+          "label": "Carried / refill · donors 0 and 4",
+          "value": "2671 / 2670"
+        },
+        {
+          "label": "Carried / refill · donors 10 and 2",
+          "value": "2668 / 2667"
+        }
+      ],
+      "evidence": "../caught_response/full_books/README.md"
     }
   ]
 }

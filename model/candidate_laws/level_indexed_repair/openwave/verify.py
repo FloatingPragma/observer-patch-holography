@@ -50,6 +50,7 @@ def run():
         "../experiments/particle_identification/charge/ordinary_source/binary.py",
         "../experiments/particle_identification/charge/ordinary_source/eight/read.py",
         "../experiments/particle_identification/charge/ordinary_source/caught_response/read.py",
+        "../experiments/particle_identification/charge/ordinary_source/caught_response/full_books/read.py",
         "../experiments/particle_identification/charge/ordinary_source/moving_region/read.py",
         "../experiments/particle_identification/charge/ordinary_source/interrogation/read.py",
         "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/read.py",
