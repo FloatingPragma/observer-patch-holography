@@ -37,3 +37,5 @@ As a separate calibration check, the reader attempts to date every credit at a s
 Run `python3 -IBS read.py` to check the tickets, the enclosures, the calibration exclusions and all rational chart witnesses using the standard library.
 
 The chart file stores a common denominator and the integer numerators of the selected event dates, in (home, local entry) order for each caller. To reproduce a certificate, give each distinct selected event one variable, fix all caller ticks, require a positive gap for every comparable pair, and impose the stated linear propagation sum for each completed shot. Maximizing the smallest gap on these rational constraints yields an interior witness at each endpoint. The [Lean lemmas](Range.lean) check the delayed-reply inequality and equal-volume and area identities. From the RER Lean project run `lake env lean /path/to/Range.lean`.
+
+The [test with all six measured work lengths](work_ruler/README.md) fixes the conversions across both survey doses and replays the readings at the measured volume.
