@@ -22,7 +22,7 @@ On the ordinary seed-1477 opening, retiring one received unit in turn at each of
 
 On the same X preparation, D and R each start empty, bank 4,096 direct receipts and pay out 4,095 jobs after beam shutdown. A real payout from each reduces the restored job at X from eight grants to seven. The corresponding net radiative energy at those banks remains uncalibrated. [Terminal work, substitutions and electron thresholds](experiments/particle_identification/joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/stored_outputs/README.md)
 
-On the three-station travelling pulse, the full passage restores the payment count on every contact. The flank at 62832 still identifies the crest by three outgoing jobs in one intake. [Directional control and six held exterior books](experiments/collective_current/phase_transport/radiated_phase/paired_traffic/README.md)
+On the three-station travelling pulse, the full passage restores the payment count on every contact. At 62832 the crest pays for one more job after its other two input payments are matched. Reserving this unit before departure at 62737 removes that job and changes a different outlet on the blank. [Recipient work and shutters](experiments/collective_current/phase_transport/radiated_phase/payable_work/README.md). [Directional control and six held exterior books](experiments/collective_current/phase_transport/radiated_phase/paired_traffic/README.md)
 
 [Full criteria and theorem references](../REQUIREMENTS.md)
 

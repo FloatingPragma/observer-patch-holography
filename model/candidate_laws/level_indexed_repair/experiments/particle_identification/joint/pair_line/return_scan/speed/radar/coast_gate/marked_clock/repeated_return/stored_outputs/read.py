@@ -272,12 +272,12 @@ def check(row, sense, original, reference, chart):
     exports = sum(
         ordinary["after"][str(u)][2] - ordinary["before"][str(u)][2] for u in (D, R)
     )
-    assert exports == 8190
+    assert exports == 8190 and exports * Fraction(17, 13) == 10710
     assert Fraction(511_000) / (exports * Fraction(17, 13)) == Fraction(7300, 153)
     # The B extension also needs the selected work at B attributed to the
     # exact backward X→J photons. The shifted B gate has the same payout.
     b_exports = ordinary["after"][str(B)][2] - ordinary["before"][str(B)][2]
-    assert b_exports == 4095
+    assert b_exports == 4095 and 10710 + 2 * b_exports == 18900
     assert Fraction(511_000) / (2 * b_exports + exports * Fraction(17, 13)) == Fraction(
         730, 27
     )
