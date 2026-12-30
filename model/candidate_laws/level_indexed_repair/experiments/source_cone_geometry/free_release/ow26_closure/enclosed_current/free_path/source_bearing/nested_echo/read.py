@@ -111,9 +111,17 @@ def measure(trial, roster, original):
     return [i - p_dates[0] for i in p_dates], [i - q_dates[0] for i in q_dates], bounds
 
 
-def ratio_bounds(dates):
+def ratio_bounds(dates, variability=Fraction(1)):
     a, b, c, d = dates
-    return Fraction(d - a - 1, c - b + 1), Fraction(d - a + 1, c - b - 1)
+    assert a < b < c - 1 < d - 1 and variability >= 1
+    # Outer duration = inner duration + the two flanks. Bound these disjoint
+    # spans in units of one shortest or longest local period, allowing
+    # arbitrary positions of all four events inside their recorded bins.
+    flank = (b - a) + (d - c)
+    inner = c - b
+    low = 1 + Fraction(flank - 2, inner + 1) / variability
+    high = 1 + Fraction(flank + 2, inner - 1) * variability
+    return low, high
 
 
 def main():
@@ -139,6 +147,12 @@ def main():
             assert high > 1 and (high - 1) ** 2 < a / b
         else:
             assert low > 1 and (low - 1) ** 2 > a / b
+        variability = Fraction(117 if name == "ordinary" else 111, 100)
+        slow, fast = ratio_bounds(p, variability)
+        if name == "inner":
+            assert (fast - 1) ** 2 < a / b
+        else:
+            assert (slow - 1) ** 2 > a / b
         # A send and its receipt may have different dates. On an affine clock
         # calibration outer time less the entire residence at Q bounds transit.
         upper = p[-1] + 1 - (q[-1] - 1) * rates[0]
