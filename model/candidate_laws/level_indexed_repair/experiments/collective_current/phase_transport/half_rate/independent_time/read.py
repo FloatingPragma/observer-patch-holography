@@ -23,7 +23,7 @@ def load():
 
 def bill(u, chart, offer):
     codes, books = offer
-    assert len(codes) == 12 and set(codes) == {0, 8} and codes == sorted(codes)
+    assert len(codes) == 12 and 8 in codes and set(codes) <= {0, 8} and codes == sorted(codes)
     words = {int(k): bytes.fromhex(v) for k, v in books.items()}
     assert set(words) == {u, *chart[u][0]}
     jobs = words[u]

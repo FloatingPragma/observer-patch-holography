@@ -13,8 +13,7 @@ SP = PRICE["SP"]
 TRIALS = ("fff", "ofo")
 
 
-def run(level, reverse, chart, sites, readers, circuits, setting, *,
-        table=SP["RIG"]["TABLE"], counts=LAB["COUNT"]):
+def prepare(level, reverse, chart, sites, circuits, setting, table):
     bank, coords, _ = SP["PROBE"]["prepare"](
         SP["ACQ"]["TEMPLATE"], (level, 0, True, 0), reverse, changes=(),
         hands=tuple(tuple(h for h, _ in lane) for lane in table),
@@ -29,6 +28,12 @@ def run(level, reverse, chart, sites, readers, circuits, setting, *,
         result = SP["ACQ"]["PAY"](bank, nodes[p])
         assert result and tuple(map(int, result[:2])) == (p, q)
         early.append(list(map(int, result)))
+    return bank, nodes, early
+
+
+def run(level, reverse, chart, sites, readers, circuits, setting, *,
+        table=SP["RIG"]["TABLE"], counts=LAB["COUNT"]):
+    bank, nodes, early = prepare(level, reverse, chart, sites, circuits, setting, table)
     cut = bank.credit + bank.debit
     purchases = {}
     if level == 202 and setting in TRIALS:

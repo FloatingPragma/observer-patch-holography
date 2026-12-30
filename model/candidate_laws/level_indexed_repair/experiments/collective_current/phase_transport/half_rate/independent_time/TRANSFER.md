@@ -4,6 +4,8 @@
 
 The [four-stripe experiment](README.md) needed cross-launch controls and a memory restriction at the signal reader to time its second clock. The reader can remember its entire previous history in the new comparison. Level-indexed repair v0.1 is unchanged. The final law remains open. [First plan](SIX_PLAN.md) · [Revised plan](TRANSFER_PLAN.md) · [Native releases](six_run.py) · [Independent comparison](transfer.py)
 
+[Two local payments](LOAN.md) reproduce the later records of the signal with no excess on any of seven work meters.
+
 ## 1 · Designing the preparation
 
 The second clock payer used to hear from the reader alone and immediately pay it back. To connect that echo to a comparison outside the circuit, require a second issue alongside each clock payment. Keep the eight-step route, the reader's initial primary issue and a periodic stripe table. On each lane a stripe supplies one starting door and a first dispatch of one or two payments. On the next visit it uses the remaining doors. Require that each neighbouring stripe supply the necessary intake count, and test which door advances the change on each of the eight steps.

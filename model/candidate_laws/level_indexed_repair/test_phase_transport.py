@@ -392,7 +392,16 @@ def test_forecast_on_new_radii():
             assert not stats[level, size, name, "unknown"]
 
 
-@pytest.mark.parametrize("file", ["read.py", "transfer.py"])
+def test_work_rates_require_every_later_receipt():
+    lab = run_path(str(ROOT / "half_rate/independent_time/loan.py"))
+    pages = {"65180": ["0001", "", "040302"]}
+    lab["same_future"](pages, {"65180": ["", "03", "040302"]})
+    for damaged in ({"65180": ["", "03", "0403"]}, {}):
+        with pytest.raises(AssertionError):
+            lab["same_future"](pages, damaged)
+
+
+@pytest.mark.parametrize("file", ["read.py", "transfer.py", "loan.py"])
 def test_work_rates_on_settled_books(file):
     run_path(str(ROOT / "half_rate/independent_time" / file))["check"]()
 
