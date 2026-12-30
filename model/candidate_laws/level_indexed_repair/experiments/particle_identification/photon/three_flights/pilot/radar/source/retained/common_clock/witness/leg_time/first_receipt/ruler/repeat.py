@@ -1,6 +1,7 @@
 """Acquire repeated direct passages and reports timed at observers 1945 and 1950."""
 
 from collections import Counter
+from dataclasses import replace
 import json
 import gzip
 from pathlib import Path
@@ -29,11 +30,26 @@ def trial(
     sector=4,
     target=1603,
     extra_drives=None,
+    report_selection=None,
+    inlet_orders=None,
 ):
     settings, arm, base, loc = opening(width, sector, target)
     net = set(arm) | {63201}
     selected = (1, 2, n + 1, n + 2) if pairs else (1, n + 1)
     assert not (pairs and dense)
+    if report_selection is not None:
+        assert not (dense or pairs or late)
+        selected = tuple(report_selection)
+        assert selected and tuple(sorted(set(selected))) == selected
+        assert selected[0] >= 1 and selected[-1] <= n+2
+    if inlet_orders:
+        assert not base.credit.any() and not base.debit.any()
+        priority = base.a.priority.copy()
+        for u, order in inlet_orders.items():
+            assert sorted(order) == [0, 1, 2] and min(priority[loc[u]]) >= 0
+            priority[loc[u]] = priority[loc[u], list(order)]
+        base = type(base)(replace(base.a, priority=priority)).advance()
+        assert not base.credit.any() and not base.debit.any()
     names = {i: k for k, i in loc.items()}
     next_hop = {63201: arm[0], **dict(zip(arm, (*arm[1:], 1945), strict=True))}
     previous = {63201: P, **dict(zip(arm, (63201, *arm[:-1]), strict=True))}
