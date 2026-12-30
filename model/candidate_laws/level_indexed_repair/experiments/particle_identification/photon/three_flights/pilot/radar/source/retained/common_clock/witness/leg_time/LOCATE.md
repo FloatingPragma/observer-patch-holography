@@ -1,0 +1,5 @@
+# Locate unseen waits without a prompt reference
+
+Use an independent uniform choice of one, two or three relays on each returning loop in each priority order. Hold the single relay for four extra marks, the pair for one and three, or the triple for one, one and two. Include a prompt control. Keep the allocation and the 1950 endpoint duration out of the reader. Let each relay supply its pilot contact and the order of its incoming doors. Recover the locations and counts from the intervening pilot receipts minus one if the incoming science slot precedes the pilot slot. Predict the closing date from the number of forwarding books, the launch date and those corrected counts. Require the bare science route after removing pilot payments. The same total added wait should give identical complete new books at 1950, so the closing observer alone should learn nothing about which allocation of four marks was made. Test the reverse window of independent service too. Both collars must agree.
+
+This is a held comparison of a laboratory clock rule, with known pilot supplies, no congestion and one science unit. No value for a mass, metric or absolute time is at issue.

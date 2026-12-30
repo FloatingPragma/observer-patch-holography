@@ -1,0 +1,7 @@
+# Can the single-contact standard time a travelling crest?
+
+Compare the two-transfer local reference at 1950 with the ordinary tagged crest at 62737 (F) and 62742 (R). The earlier crest analysis supplies two possible equal leg durations. Use its order of issue and receipt and leave the order of unrelated events free. Ask which equal durations are allowed by **all** the enrolled partial orders, permitting affine clock origins and rates. No value from a scheduler enters.
+
+In the short prompt books the first two requests follow F ticks 8 and 10 and become R ticks 8 and 10. The first reply follows R tick 9 and precedes F tick 10. The midpoint comparison should bound the total of a common outward leg and a return leg strictly below one F period, irrespective of relative phase. Determine whether the bound is sharp, including the other books and both service orders. Test the limiting assignments against all causal precedences. A bound from the known ordering is a deduction on an inspected archive.
+
+On newly purchased copies of the 1950 local reference, independently measure its reciprocal two-station work length at dose 96 and compare with the crest laboratory's published two-station length. Expect squared length 1/2. If equal, test the interpretation of a single pilot period for the local round trip as two equal propagation legs, with equal clock units, zero handling and the same length-to-time conversion at F. State which measurable equality would resolve any remaining ambiguity. Hold the physical interpretation of the work length open.
