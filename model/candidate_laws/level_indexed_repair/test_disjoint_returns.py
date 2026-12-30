@@ -265,6 +265,19 @@ def test_priority_independent_ticks_and_delayed_clock_failure():
         list(ticks([issued, received], 7))
 
 
+def test_late_news_and_all_returning_guide_periods():
+    reader = run_path(str(HERE / "feasible.py"))
+    q = reader["Q"]
+    first, second = reader["clock_bounds"]()
+    assert q("0.12230175626") < first[0] < first[1] < q("0.12230175627")
+    assert q("0.14850897275") < second[0] < second[1] < q("0.14850897276")
+    cap = reader["TRAIN"]["ceiling"]
+    # A different contact does not refresh the bit on revisiting a station.
+    assert cap((1, 2, 1, 3, 1), 1) == 2
+    assert cap((1, 2, 1, 3, 1), 2) == 3
+    assert cap((1, 2, 1, 3, 1), 3) == 4
+
+
 def test_live_clocks_and_changed_hands():
     run_path(str(HERE / "beat_read.py"))["check"]()
 

@@ -1,5 +1,7 @@
 # Two groups time the same releases
 
+[Seventeen first deliveries](CEILING.md) fit between two pilot receipts at 62737. A single change of clock units can reconcile the selected work and waiting constraints only below a calculable limit.
+
 [Two ordinary pilot clocks](TOGETHER.md) stay within one tick for 485 ticks on the six-unit Level 202 patch. The comparison works in both directions without constant travel times.
 
 [Three neighbours count up to four units](INPUTS.md) after changing the first door at 8 defeats both remote pilot counters. The new comparison needs no label on the input.
