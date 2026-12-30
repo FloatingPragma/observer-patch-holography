@@ -36,3 +36,5 @@ The [earlier K–O comparison](prior_meter/README.md) identifies the individual 
 Run `python3 -IBS read.py` to verify the two archives. In the reference simulator environment, `python3 -IB acquire.py` and `python3 -IB acquire.py --late` reproduce them.
 
 [One deposit at 15](beat/README.md) produces a finite signal even with the meter motors off. [Independent F and K pilot readings](weights/README.md) admit a common one-to-one transfer under both funding patterns.
+
+[Two successive releases](flight_pair/README.md) are separated by 38 source marks. The landing separation changes from 34 to 42 marks when the second release takes the detour instead of the first. Paid calibrations suffice to determine the sign of the duration change with a bound on clock drift.
