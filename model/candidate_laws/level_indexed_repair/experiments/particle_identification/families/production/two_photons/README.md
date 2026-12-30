@@ -40,3 +40,5 @@ The same collision energy across events matters even for an exact result. One ma
 This counts distinct **visible mass values**. Equal masses share a root, an exactly massless spinor has zero weight in this helicity channel away from the forward endpoint, and species at or above threshold leave no pair signal. With finite errors an arbitrarily weak extra species can remain hidden. Exact support recovery is a theorem about calibrated readings. No such seven weighted angular readings have been recorded on this mounting. The present detector samples only two distinct nominal absolute angles and no independently identified incoming photons or charge-resolved pair from a common source.
 
 Run `python3 -IBS contacts.py` and `python3 -IBS spectrum.py` in this directory for the native comparison and exact finite inverse.
+
+[Live two-unit vertex](common_vertex/README.md). On 2,187 opposed releases, two units meet at one worker 210 times. Opposite whole-unit work readings occur both with and without a meeting.
