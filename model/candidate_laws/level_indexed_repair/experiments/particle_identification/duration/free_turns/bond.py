@@ -24,7 +24,7 @@ def depths():
     return dist
 
 
-def panel(width, priority, reverse, previous, captures):
+def base_at(width, priority):
     dist = depths()
     base, ids = LAB["REST"]["opening"](width, priority, "normal", True)
     hand = base.a.hand.copy()
@@ -33,15 +33,30 @@ def panel(width, priority, reverse, previous, captures):
             hand[ids[u]] = S["first"](u, dist)
     base = P.Settlement(replace(base.a, hand=hand)).advance()
     assert base.settled
+    return base, ids, dist
+
+
+def paid_source(base, ids, captures, arm, kind, load, reverse):
+    bought, cap = LAB["restored"](base, ids, kind, load)
+    assert cap == captures["singles"][arm]["capture"]
+    source = SOURCE["copy"](bought)
+    for u in captures["fill"]:
+        source.funds(u, 1)
+    assert SOURCE["settle"](source, reverse) == captures["singles"][arm]["paid"]
+    return source
+
+
+def extend(bank, jobs, dist, r):
+    for u in sorted(v for v in dist if dist[v] == r):
+        bank.face(u, P.chart(u)[S["first"](u, dist)], jobs)
+
+
+def panel(width, priority, reverse, previous, captures):
+    base, ids, dist = base_at(width, priority)
     runs, missing = {}, {}
     for arm, kind, load in (("flight", "flight", "B"), ("local", "local", "B"),
                             ("blank", "flight", "")):
-        bought, cap = LAB["restored"](base, ids, kind, load)
-        assert cap == captures["singles"][arm]["capture"]
-        source = SOURCE["copy"](bought)
-        for u in captures["fill"]:
-            source.funds(u, 1)
-        assert SOURCE["settle"](source, reverse) == captures["singles"][arm]["paid"]
+        source = paid_source(base, ids, captures, arm, kind, load, reverse)
         for hold in ((0, N) if arm == "flight" else (0,)):
             before = previous["runs"][f"{arm}/{hold}/1"]
             bank = S["prepare"](source, before, hold)
@@ -49,8 +64,7 @@ def panel(width, priority, reverse, previous, captures):
             jobs = []
             for r in range(9):
                 if r:
-                    for u in sorted(v for v in dist if dist[v] == r):
-                        bank.face(u, P.chart(u)[S["first"](u, dist)], jobs)
+                    extend(bank, jobs, dist, r)
                 if (arm == "flight" and not hold) or r == 8:
                     case = FREE["release"](bank, False, False, reverse)
                     assert not case.pop("setup")

@@ -209,7 +209,7 @@ def test_quiet_path_requires_both_originals_even_when_the_credits_agree():
     "remote_check", "clock_read", "page_read", "positive_read",
     "vacancy_read", "dose_read", "dose_extent", "exchange_read", "placement_read",
     "radar_read", "seal_read", "guard_read", "page_count_read",
-    "weighed_time", "weighed_repeats",
+    "weighed_time", "weighed_repeats", "weighed_ruler_read",
 ])
 def test_witness_books(name):
     folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
@@ -241,6 +241,21 @@ def test_marked_passage_requires_the_same_two_single_intakes():
     assert next(mark(chart, {"3": "03000300"}, panel))[2] == key + (1,)
     assert next(mark(chart, {"3": "030400010300"}, panel))[2] == key
     assert next(mark(chart, {"3": "030003040001"}, panel))[2] == key
+
+
+def test_return_ruler_needs_both_error_certificates():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    ruler = run_path(str(folder / "weighed_ruler_read.py"))
+    # On a regular six-ring all lengths agree. No positive lower bound holds.
+    ring = ruler["EXTREME"][6][1]
+    edges = {tuple(sorted((u, v))): 12 for u, v in zip(ring, ring[1:]+ring[:1])}
+    assert len(list(ruler["hexagons"](edges))) == 1
+    with pytest.raises(AssertionError):
+        ruler["check_error"](edges, 6)
+    # A single long edge makes the advertised upper bound fail instead.
+    edges[next(iter(edges))] = 100
+    with pytest.raises(AssertionError):
+        ruler["check_error"](edges, 6)
 
 
 def test_clock_report_uses_only_the_page_available_at_the_deadline():

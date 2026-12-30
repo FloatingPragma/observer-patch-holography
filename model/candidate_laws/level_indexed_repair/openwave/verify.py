@@ -161,6 +161,7 @@ def run():
         "../experiments/particle_identification/duration/free_turns/page_count_read.py",
         "../experiments/particle_identification/duration/free_turns/weighed_time.py",
         "../experiments/particle_identification/duration/free_turns/weighed_repeats.py",
+        "../experiments/particle_identification/duration/free_turns/weighed_ruler_read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/third_read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/stops.py",
