@@ -73,6 +73,11 @@ def spectrum(values):
 def check():
     assert GATE == (0, 1, 7)
     assert all(GATE[(i+1) % 3] in PORTS["RINGS"][u] for i, u in enumerate(GATE))
+    turns = [np.eye(2) - 2*weak(v) for v in axes(-D)]
+    for a, b in combinations(turns, 2):
+        dark = (a @ b - b @ a) / 2
+        assert np.allclose(dark.conj().T @ dark, 0.8*np.eye(2), atol=1e-12, rtol=0)
+        assert abs(np.linalg.det(a @ b) - np.linalg.det(b @ a)) < 1e-12
     s = sqrt(3 + 6*D)
     t = sqrt(3 - 6*D)
     c = [1-D, (2+D-s)/2, (2+D+s)/2]

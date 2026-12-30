@@ -9,7 +9,7 @@ A counter of lost jobs gives that sum too.
 
 [Observer records](README.md) · [Code calculation](face.py) ·
 [Installed instrument](../../../../../PORTS.md) ·
-[Five-level code](../../../../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L527)
+[Five-level code](../../../../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L532)
 
 ## 2b · Test the sign at the receiver first
 
@@ -27,12 +27,12 @@ controls. The three starting sides give all cyclic rotations
 of the gateways \(0,1,7\). The register and the three neighbours
 agree on which payment was lost.
 
-The [paper's charge turn](../../../../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L777)
+The [paper's charge turn](../../../../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L782)
 uses both the uniform port setting and the twisted tilt.
 A full electric turn equals a colour centre operation.
 Colour singlets therefore have integral charge spectrum.
 An integer reading alone allows other sectors of zero colour
-residue. The [group on the code](../../../../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L740)
+residue. The [group on the code](../../../../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L745)
 also leaves open which representations occur in the traffic.
 
 Consider the specific line \(D=\Lambda^2 W\) of the weak pair
@@ -71,13 +71,39 @@ does not depend on level. It excludes a nonzero, everywhere
 mobile **excess over the collector** of this kind. Local paths,
 a distributed pattern and a different memory reading remain possible.
 
+## 2a · Does a change of order already show the response?
+
+There is a second comparison on the original books. At 4972
+choose seed 108142, Neither, one unit at 4985 and 4917.
+We located all three pairs retrospectively. Each row gives
+the credit just before two receipts. Reversing priority
+reverses those same two payments, checked against their
+issuers. The next two purchases at 4972 and their masks
+agree in both runs. Their payees confirm receipt.
+
+| Credit | Ordinary payers | Local incoming ports | Next outgoing ports |
+| ---: | --- | --- | --- |
+| 33 | 4907, 4985 | 0, 7 | 1, 7 |
+| 35 | 4975, 4985 | 1, 7 | 0, 1 |
+| 60 | 4907, 4975 | 0, 1 | 1, 7 |
+
+A retained weak doublet would make a sharp prediction in a
+balanced coherent comparison of the two orders. Each half
+turn on W is \(-m_i\cdot\sigma\). The squared norm of half
+the difference of the two products on any unit input is
+\(\lvert m_i\times m_j\rvert^2=4/5\). On D the two products
+agree exactly. Reading the same two outgoing purchases
+cannot measure this probability. The book is append-only,
+the priority control applies throughout the sphere and no
+pulse acts on a retained content in the ordinary service.
+
 ## 2a · A selective comparison on the declared code
 
 Here is a test of D that needs only the three face ports.
 It assumes one copy of the
-[32-pattern exterior code](../../../../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1479)
+[32-pattern exterior code](../../../../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1486)
 and a repeatable preparation. The paper's
-[central pointer](../../../../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1631)
+[central pointer](../../../../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L1639)
 could also select this line if the five occupations were available.
 This test instead calls for controlled port pulses and a relative
 phase measurement.

@@ -63,6 +63,11 @@ def test_signed_joint_response(checks):
     y = audit["Y"]
     result = audit["joint"](read("sign"))
     assert len(result) == 16
+    assert audit["swaps"](read("sign")) == {
+        33: ([(4907, 68, 0), (4985, 69, 0)], bytes([1, 2])),
+        35: ([(4975, 70, 0), (4985, 75, 1)], bytes([8, 9])),
+        60: ([(4907, 117, 15), (4975, 116, 15)], bytes([121, 122])),
+    }
     for (_, _, sw, st), row in result.items():
         assert row == {
             j: {w: -1, y: 1}, y: {j: 1},

@@ -135,6 +135,39 @@ def early(raw):
     return shared
 
 
+def swaps(raw):
+    """Retrospective order check at J. Read the actual paired originals."""
+    cases = {}
+    for trial, a, books in runs["unpack"](raw):
+        seed, reverse, *settings = trial
+        if seed != 108142 or settings != [1, 1, 0, 0]:
+            continue
+        book = books[J]
+        use = dict.fromkeys(books, 0)
+        for i in (69, 73, 123):
+            assert book[i - 1] & 7 < 3 and book[i + 2] & 7 < 3
+            credit = sum(w & 7 >= 3 for w in book[:i])
+            receipts = []
+            for j in (i, i + 1):
+                slot = (book[j] & 7) - 3
+                assert 0 <= slot < 3
+                u = int(a.priority[J, slot])
+                door = list(a.near[u]).index(J)
+                k = sum(w & 7 == slot + 3 for w in book[:j])
+                original = [n for n, w in enumerate(books[u]) if w & 7 == door][k]
+                assert reader["contact"](a, books, u, original, use) == (J, j)
+                receipts.append((u, original, book[j] >> 3))
+            begin, end, _ = reader["answer"](a, books, J, i, use)
+            assert begin == i + 2
+            for n in range(begin, end):
+                reader["contact"](a, books, J, n, use)
+            if reverse:
+                receipts.reverse()
+            row = receipts, book[begin:end]
+            assert cases.setdefault(credit, row) == row
+    return cases
+
+
 def prefix(x, y):
     return next((i for i in range(min(len(x), len(y))) if x[i] != y[i]), min(len(x), len(y)))
 
