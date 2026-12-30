@@ -2,6 +2,8 @@
 
 **A fixed passive guide can preserve a gap or reflect it. On a finite set of gaps it cannot permute them in a cycle of length greater than two.** This limits an interpretation of the [two-payment signal](README.md) on level-indexed repair v0.1. The final law remains open.
 
+The [general timing bound](TIMING.md) covers more arrivals. Preserving all eight stopped answers through passive commands takes at least eight slots.
+
 ## 1 · A bound for any fixed guide
 
 Use the alternating lanes of the service rule, any fixed cyclic hands and fixed opening balances of at most one. Two unmarked units enter at fixed ports. Only their arrival times vary, by whole lane periods. Use the same contacts, hands and balances at each new copy of the guide. Allow loops. Require the runs to finish. Match an output by address and receipt number, with that receipt present throughout. Compare two such outputs by their signed separation, or take its magnitude.

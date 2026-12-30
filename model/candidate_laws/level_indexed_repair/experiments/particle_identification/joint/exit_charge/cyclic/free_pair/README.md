@@ -2,6 +2,8 @@
 
 **Yes on a prepared guide.** At Level 202 each of twelve successive observers can tell which end of a source took a detour. The first two entries of their own books suffice. With equal routes between detectors all twelve report the same answer. With unequal routes chosen to reverse the answer, all twelve report alternating answers. Both releases cost 380 payments. Even the counts broken down by payer and payee agree everywhere outside the source.
 
+The [reversible timing bound](TIMING.md) requires at least eight arrivals for the eight stopped answers and 24 for the full frame. It also limits which colour operations timing alone can support.
+
 This is level-indexed repair v0.1. The final law remains open. The apparatus supplies the guides, opening and routing convention. We measure the order of payments. A difference in arrival separation explains the entire binary response. The experiment establishes neither an electric charge nor a proper time.
 
 [Through one common inlet](INLET.md), the entire inlet book agrees between settings, yet twelve later observers distinguish them. Rebalancing the paths reverses the reading at the same price.

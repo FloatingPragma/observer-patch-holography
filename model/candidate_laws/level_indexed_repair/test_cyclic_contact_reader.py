@@ -258,6 +258,10 @@ def test_fixed_receivers_read_the_intermediate_drive_and_lose_the_full_history()
     runpy.run_path(str(folder / "cuts.py"))["check"]()
 
 
+def test_arrival_slots_needed_to_preserve_the_measured_permutations():
+    runpy.run_path(str(ROOT.parent / "free_pair/timing.py"))["check"]()
+
+
 def test_fifth_turn_comparisons_cancel_the_weak_pair_on_every_face():
     runpy.run_path(str(ROOT.parent / "free_pair/colour.py"))["check"]()
 

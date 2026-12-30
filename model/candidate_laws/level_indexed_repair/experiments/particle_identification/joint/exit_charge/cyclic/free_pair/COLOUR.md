@@ -2,6 +2,8 @@
 
 **Two exact dark readings suffice, conditional on the paper's port action.** The two words use fifths of a turn, their inverses and the six ports of three opposite pairs. Each word cancels the entire weak response and the common phase. The two remaining colour operations generate a dense subgroup of $SU(3)$. A single fixed colour word cannot give the same guarantee over all representations.
 
+A [timing bound](TIMING.md) rules out realizing both words and their inverses faithfully by relative delays alone through fixed passive guides, for any fixed finite number of arrivals.
+
 This is a calculation on the [five-level code](../../../../../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L532). The [passive receivers](FAN.md) on level-indexed repair v0.1 distinguish preparations. They have yet to demonstrate this action on retained matter. The final law remains open.
 
 ## 2a · What Ada prepares and Bea compares
