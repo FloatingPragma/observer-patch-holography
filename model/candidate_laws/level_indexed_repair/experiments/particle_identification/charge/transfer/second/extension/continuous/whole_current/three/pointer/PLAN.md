@@ -1,0 +1,5 @@
+# Before opening the five reports
+
+Use exactly the four preparations and eleven batches of the [signed experiment](../PLAN.md) on the ordinary Level 202 law. No parked exterior stations. Add one direct grant at each of the five calibrated pointer workers in turn, two at C or W and a mixed C and W purchase. Also try every single signed grant. Clear each batch, then make a fresh two-grant survey of the five workers alone. Record the first door each pays. Match every earlier compact payment to the existing archive wherever the programs coincide.
+
+Tests 1, 2a and 2b. Predict the change in the [calibrated pointer](../../matched_intake/working_phase/README.md) from the books of the **outside payers** and direct grants, counting returns too. Hold the measured cycle and gains fixed. Check whether fresh positions even lie on that cycle. Compare the prediction using direct grants alone. Check whether a signed unit determines the response, and whether changing its sign always changes the pointer. Compare with the blank, the opposite priority and the local substitute. Preserve all earlier records and the external charge counter separately.

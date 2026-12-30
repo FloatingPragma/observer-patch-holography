@@ -1,4 +1,4 @@
-"""Purchase the four-station survey when Y first issues its marked answer."""
+"""Purchase the surveyed ranges when Y first issues its marked answer."""
 
 from pathlib import Path
 from runpy import run_path
@@ -12,7 +12,7 @@ EQUIPMENT = run_path(str(HERE.parent / "acquire.py"))
 FLIGHT = EQUIPMENT["FLIGHT"]
 
 
-def acquire(gate):
+def acquire(gate, *, include_pilot=False, extra_home=None):
     ordinary_measure = FLIGHT["measure"]
     surveys = []
 
@@ -21,6 +21,12 @@ def acquire(gate):
 
         c, p, y, f, o = landmarks
         homes = [y, f, o, p]
+        if include_pilot:
+            (payer,) = [h for h in reg(o)["incoming"] if h % 10**6 == 788063]
+            homes.append(payer)
+        if extra_home is not None:
+            assert extra_home not in homes
+            homes.append(extra_home)
         watched = sorted(set(homes).union(*(reg(h)["doors"] for h in homes)))
         background = [loc(h) for h in paths if h != 15]
         if not int(stage.stock[loc(c)]):

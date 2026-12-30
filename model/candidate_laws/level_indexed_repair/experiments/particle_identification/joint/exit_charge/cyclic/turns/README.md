@@ -10,7 +10,7 @@ Four [individual memories](TICKETS.md) can follow the same lift. Changing the ti
 
 A different stop on the same ring leaves a sign [visible in two late payments](RELEASE.md) without a dial. With three coupled rings on one complete Level 2 sphere, [two panels read all 120 lifted frames](THREE.md). The controller decides which payments to buy. A response of moving matter independent of that controller remains open.
 
-[Three short return comparisons](OPPOSITE.md) select exactly the 48 ways of coupling these rings that preserve the readings under every change of opening. Both new panels on Level 3 reproduce all 193 predictions from the Level 2 measurements.
+[Three short return comparisons](OPPOSITE.md) select exactly the 48 ways of coupling these rings that preserve the readings under every change of opening. Both new panels on Level 3 reproduce all 193 predictions from the Level 2 measurements. [Replay the measured returns](https://ldc.floatingpragma.ai/?view=openwave&experiment=three-return-calibration) · [Calibrating the switch against an electric half-turn](electric_standard/README.md)
 
 ## 2a · Who measures the response?
 

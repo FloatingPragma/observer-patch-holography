@@ -40,3 +40,5 @@ At the same two openings Y also changes the direction of its first answer by abo
 **Replay.** Run `python3 -IBS read.py` here. In the simulator environment run `python3 -IB acquire.py 10`, repeat with 16 and 21, and run 21 with `--mute` and with `--held`. From the RER Lean project use `lake env lean /absolute/path/to/Wait.lean`.
 
 O and Y also compared 128 of Y’s periods without assigning a constant rate to Y. Across 32 transfers between source preparations, a clock calibrated on the first 76 marks forecast an interval containing the held 149th mark’s signed bracket. [Rate calibration and its resolution](RATES.md)
+
+A [funded prompt reply](matched/README.md) isolates the reflector’s response price. A [five-station survey and a held sixth buyer](virtual_frame/README.md) compare the work ruler with two spatial realizations of the same 28 contacts.

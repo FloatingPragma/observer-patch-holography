@@ -17,11 +17,15 @@ guide = light["GUIDE"]
 assert guide[-1] == X and menu["residents"].isdisjoint(guide)
 
 
-def apparatus(width):
+def apparatus(width, tail=None):
     core = panel | menu["residents"]
     for _ in range(12):
         core |= {v for u in core for v in P.chart(u)}
-    sites = set(guide) | set(map(int, light["OLD"]["rosters"])) | core
+    sites = (
+        set(guide) | set(map(int, light["OLD"]["rosters"]))
+        if tail is None
+        else set(guide[-tail:])
+    ) | core
     for _ in range(width - 1):
         sites |= {v for u in sites for v in P.chart(u)}
     mesh = P.native_map(sites)
@@ -29,10 +33,11 @@ def apparatus(width):
     return mesh, ids
 
 
-def acquire(width, programs=None, survey_sites=panel):
+def acquire(width, programs=None, survey_sites=panel, inquiry=None, tail=None):
     if programs is None:
         programs = menu["menus"]()
-    mesh, ids = apparatus(width)
+    mesh, ids = apparatus(width, tail)
+    route = guide if tail is None else guide[-tail:]
     cases = {}
 
     def pay(base, funds, limit=-1):
@@ -64,13 +69,14 @@ def acquire(width, programs=None, survey_sites=panel):
     ):
         stock = np.zeros_like(mesh.stock)
         hand = np.zeros_like(mesh.hand)
-        _, loc, _, old = light["bench"]["base"](15, 2, turn)
-        for u in map(int, light["OLD"]["rosters"]):
-            stock[ids[u]] = 1
-            hand[ids[u]] = old[loc(u)]
-        for j, u in enumerate(light["bench"]["SHUTTERS"]):
-            stock[ids[u]] = int(j % 3 == 2)
-        for u, v in zip(guide, guide[1:]):
+        if tail is None:
+            _, loc, _, old = light["bench"]["base"](15, 2, turn)
+            for u in map(int, light["OLD"]["rosters"]):
+                stock[ids[u]] = 1
+                hand[ids[u]] = old[loc(u)]
+            for j, u in enumerate(light["bench"]["SHUTTERS"]):
+                stock[ids[u]] = int(j % 3 == 2)
+        for u, v in zip(route, route[1:]):
             stock[ids[u]] = 1
             hand[ids[u]] = P.chart(u).index(v)
         for u, h in menu["opening"]().items():
@@ -87,12 +93,17 @@ def acquire(width, programs=None, survey_sites=panel):
                 mask=np.zeros_like(mesh.mask),
             )
         ).advance()
-        shot = {"empty": {}, "local": {guide[-2]: 1}}.get(mode, {1940: 1})
+        shot = {"empty": {}, "local": {guide[-2]: 1}}.get(
+            mode, {(1940 if tail is None else route[0]): 1}
+        )
         ready, launch = pay(start, shot)
         assert ready.credit[ids[X]] == int(mode != "empty")
         rows = {}
         for name, funds in programs.items():
             after, issued = pay(ready, funds)
+            if inquiry is not None:
+                rows[name] = [issued, inquiry(after, pay)]
+                continue
             _, fresh = pay(after, survey, limit=2)
             _, probe = pay(after, {X: 1})
             rows[name] = [issued, fresh, probe]

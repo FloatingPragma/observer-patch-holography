@@ -27,6 +27,15 @@ theorem live_order {b₀ b₁ f₀ f₁ : ℝ}
     2 < (5-b₁) - (2-b₀) ∧ (1-f₁) - (2-f₀) < 0 := by
   constructor <;> linarith
 
+/-- A later return keeps its order after deducting any wait strictly
+    shorter than its own last tick, for arbitrary increasing tick dates. -/
+theorem arbitrary_redating {earlier finalPrevious later earlyWait lateWait : ℝ}
+    (h : earlier ≤ finalPrevious) (hw : 0 ≤ earlyWait)
+    (hgap : lateWait < later-finalPrevious) :
+    earlier-earlyWait < later-lateWait := by
+  linarith
+
+assert_no_sorry arbitrary_redating
 assert_no_sorry live_order
 assert_no_sorry outward_then_return
 assert_no_sorry reflector_delays

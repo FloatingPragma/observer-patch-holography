@@ -1,0 +1,48 @@
+{
+  "id": "three-return-calibration",
+  "rows": ["OW-03", "OW-07"],
+  "title": "Can two panels recognize a return from five openings?",
+  "preparation": "Three rings on a complete Level 3 sphere receive paid commands A and B. The controller reads two catchers on the first ring to fund the other two. Each run ends with a survey. Two independent panels of six receivers each report where their arrivals fell between seven pilot marks.",
+  "scope": "The panels calibrate a controlled instrument for comparing sequences and opposite frame labels. OW-03 needs a frequency-rigid internal signal and OW-07 needs a measured sign on rotated or exchanged matter. The command counts and frame labels establish neither reading.",
+  "frames": [
+    {
+      "label": "Read the two terminal panels",
+      "substrate": "Start with no opening commands at controller setting 00. On fresh copies repeat BAB, where each letter is one paid command. Survey only after the chosen number of repetitions.",
+      "observer": "After three repetitions the first panel counts 1, 3, 2, 3, 2, 1 pilot marks before its six arrivals. The second counts 2, 4, 1, 6, 4, 6. Their separately calibrated pairs both decode the three ring readings as 4, 4, 7.",
+      "clock": "Each receiver records seven pilot receipts and one arrival. Its own receipt order dates the arrival. The number of BAB repetitions counts commands bought by the laboratory.",
+      "reading": "Both panels report 4, 0, 1 at the opening. The first ring already reads 4 again after three repetitions, while the complete triple first returns after six.",
+      "values": [
+        {"label": "Opening", "value": "4, 0, 1"},
+        {"label": "After 3 × BAB", "value": "4, 4, 7"},
+        {"label": "After 6 × BAB", "value": "4, 0, 1"}
+      ],
+      "evidence": "OPPOSITE.md"
+    },
+    {
+      "label": "Change the opening and the setting",
+      "substrate": "Choose each of five openings by buying zero through four A commands. At setting 00 measure the first full return after repeated BAB, BAAAB or AAABAB. Then change only the controller offset to 10 and test BAB again.",
+      "observer": "Both panels read first returns after 6, 3 and 4 repetitions respectively from every opening at 00. At 10, BAB returns after three repetitions from the original opening and six from the opening reached by two A commands.",
+      "clock": "Earlier Level 2 readings predict the full Level 3 survey triples at each tested prefix. The panels compare separate trials of increasing length on the same command protocol.",
+      "reading": "The change of offset breaks agreement across openings. Across all nine settings and 193 Level 3 preparations, both panels confirmed their registered predictions.",
+      "values": [
+        {"label": "00 across 5 openings", "value": "6, 3, 4"},
+        {"label": "10, two BAB tests", "value": "3 versus 6"},
+        {"label": "Level 3 trials", "value": "193"}
+      ],
+      "evidence": "RETURN_PLAN.md"
+    },
+    {
+      "label": "Check what the local clocks can distinguish",
+      "substrate": "Compare three repetitions of BAB from the original opening at 00 and 10. Inspect only the complete books at the two controller catchers, stations 257 and 156.",
+      "observer": "Each catcher's own 65 entries are identical at both offsets. Yet the terminal panels read 4, 4, 7 at 00 and 4, 0, 1 at 10. These are central partners in the calibrated frame table.",
+      "clock": "Each catcher receives seven pilot marks per interval. At 257, successive intervals two and three contain four and two worker receipts. At 156 they contain two and three. Positive constant values per worker receipt cannot make both intervals agree after one fixed rate conversion.",
+      "reading": "The later panels resolve the controlled frame change that these two clocks miss. A physical spin sign would require the corresponding reading from transported matter.",
+      "values": [
+        {"label": "257, worker receipts", "value": "4 then 2"},
+        {"label": "156, worker receipts", "value": "2 then 3"},
+        {"label": "Terminal triples", "value": "447 / 401"}
+      ],
+      "evidence": "OPPOSITE.md"
+    }
+  ]
+}
