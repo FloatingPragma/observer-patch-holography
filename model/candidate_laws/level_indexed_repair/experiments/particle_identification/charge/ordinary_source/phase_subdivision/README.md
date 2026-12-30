@@ -30,6 +30,8 @@ The test assumes sharp additive phases, the same working products at each settin
 
 On [eight masked chamber standards](chamber/README.md), two independently decoded books already resolve the third turn at fixed gain. A connection to the arrested product is still required.
 
+[Two nine-donor comparisons](common_catch/README.md) recover every ninth from the surrounding observers. The nine answers exclude an elementary electric phase as the universal source reading. A [finite hypercharge action](common_catch/PHASES.md) admits them under a stated coarse calibration.
+
 Run `python3 -IBS read.py` for the exact certificate, physical book readings and both obstruction tests. Run `python3 -IBS build.py` to reconstruct every compressed digit from the complete contact chart by finite elimination.
 
 **Can a nonlinear detector on future records recover the missing subexposure?** Two prepared packets read opposite thirds on every eligible fine calibration. Observer 2330’s query buys 81 payments versus one. After tripling the two inputs, their fresh compact answers agree for every such interrogation. Their genuine relative one-third contrast therefore cannot survive another subdivision with both exposure and preparation composition on that domain. An independent reading of earlier clock and collection counts reproduces all four original angles and gives a different answer at one-third scale. [Four native comparisons and the sharp 27,034-worker bound](packets/README.md)
