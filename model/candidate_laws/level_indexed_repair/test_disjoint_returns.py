@@ -76,6 +76,27 @@ def test_two_books_alone_and_priority_control():
             bits("", lost["62815"])
 
 
+def test_arrival_dates_and_falsified_wait_conversion():
+    run_path(str(HERE / "dates.py"))["check"]()
+    run_path(str(HERE / "arrivals.py"))["check"]()
+
+
+def test_a_missing_branch_hides_the_early_reply():
+    nearby = run_path(str(HERE / "nearby.py"))
+    row = nearby["load"]()["64/0/2"]
+    for depth, station, intake in ((3, 63201, 20), (5, 63205, 18)):
+        keep = nearby["neighbourhood"](row, depth)
+        limited = dict(row, books={str(u): row["books"][str(u)] for u in keep})
+        pred = nearby["forecast"](limited, depth)
+        v, _, payer, date, *_ = pred["prompt/0"][2][3]
+        assert (v, payer, date) == (63206, station, intake)
+    # The unmarked reader must reject any payload in its input.
+    near, order, word = keep[62737]
+    keep[62737] = near, order, bytes([word[0] + 8]) + word[1:]
+    with pytest.raises(AssertionError):
+        nearby["Copies"](keep)
+
+
 def test_live_clocks_and_changed_hands():
     run_path(str(HERE / "beat_read.py"))["check"]()
 

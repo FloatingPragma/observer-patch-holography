@@ -62,6 +62,11 @@ def verify_routes(row):
             assert local.follow(route, n) == i + 1 + side
         assert all(list(local.replies(clock, i))
                    for i in range(side + 2, 26 if clock == WEST else 25))
+    # Price the starts of the same intakes with the raw receipt counter.
+    w = plain[WEST][2]
+    credits = [sum(t >= 3 for t in w[:j + 1]) for j, t in enumerate(w)
+               if t >= 3 and (not j or w[j - 1] < 3)]
+    assert [credits[i-1] for i in (2, 4, 16, 17, 20)] == [2, 5, 23, 25, 29]
     assert all(list(central.replies(F, i)) for i in range(1, 24))
     return plain
 

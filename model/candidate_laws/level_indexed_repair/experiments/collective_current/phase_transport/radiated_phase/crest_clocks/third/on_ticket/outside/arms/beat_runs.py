@@ -30,7 +30,7 @@ def collect(radius, collar, turn):
     groups = [LAB["groups"](near)[P], wide[R], wide[B]]
     enrolled = {F}.union(*groups)
     assert len(enrolled) == 1 + sum(map(len, groups))
-    assert all(opening.stock[ix[u]] >= 1 for u in enrolled)
+    assert all(1 <= opening.stock[ix[u]] <= 4 for u in enrolled)
 
     def settle(reverse):
         bank = Settlement(opening)

@@ -1,5 +1,7 @@
 # Two groups time the same releases
 
+[Three clocks date new messages](MESSAGES.md). Five contacts around the writers suffice for the tested first arrivals. A delayed departure can change the reading by two beats along the same route.
+
 [Two local observers](RETURN.md) alternate witnesses to count uninterrupted returns on ordinary traffic. Changing one starting hand breaks the prediction of which clock will run.
 
 [Applying the clocks to five first deliveries](FLIGHT.md) recovers a limit on the cost in time per unit of work without treating successive receipts as equally spaced.
