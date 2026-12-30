@@ -1,0 +1,331 @@
+"""Audit who paid for the clocked return and the two independent measurements."""
+
+from copy import deepcopy
+from hashlib import sha256
+import gzip
+from pathlib import Path
+from runpy import run_path
+import subprocess
+import sys
+
+import pytest
+
+
+HERE = (Path(__file__).parent / "experiments/particle_identification/energy"
+        / "recoil/shared_motion_reading/hold")
+
+
+def test_readings():
+    read = run_path(str(HERE / "read.py"))
+    rows = read["check"]()
+    assert sum(rows.values()) == 48
+    assert rows["outer", 3, "together", "joint", 4] == 4
+    assert rows["long", 3, "late", "return", 1] == 4
+    side = run_path(str(HERE / "orders.py"))
+    assert side["check"]() == {
+        "full ticket comparisons": 144, "dark": 48, "selected": 48, "control": 48,
+        "short classification": 24, "long separated": 16,
+    }
+    answers = run_path(str(HERE / "answer.py"))["check"]()
+    depth = run_path(str(HERE / "depth.py"))
+    assert depth["check"]() == (206, 70, 108)
+    assert len(answers) == 14
+    assert answers["through/0/late"] == (["driver"], [1, 1], [3, 3])
+    assert answers["through/0/early"] == (["target"], [1, 1], [3, 3])
+    assert answers["through/1/together"] == (["driver", "target"], [1, 3], [3, 3])
+
+
+def test_lost_confirmation_and_wrong_bid():
+    read = run_path(str(HERE / "read.py"))
+    key = "0/3/hit/long/0"
+    old = read["load"](read["ROUND"] / "books.json.gz")[key]
+    good = read["load"](HERE / "books.json.gz")[key]["early"]
+    row = deepcopy(good)
+    del row["pages"]["2042"]
+    with pytest.raises(AssertionError):
+        read["read"](old, row, "long")
+    row = deepcopy(good)
+    row["tests"]["2037"][0][0][0] -= 1
+    with pytest.raises(AssertionError):
+        read["read"](old, row, "long")
+
+
+def test_books():
+    for name, digest in {
+        "books": "9d4ce29ddb80db860cd9a086d2bf57aab76374d7e2de0a6b4aa9cf27e873a91f",
+        "pilot": "47bd8a1a1ff2dc2ed08da6541c1b4d9ee3ac55038dfaaab8c56a2b73a99faa1e",
+        "side": "f1b380ecf7b69aba3f9d3305e8bac8a4edbcd3db7b5d1addc51882366e5a8a44",
+        "echoes": "71f4f776935e8a5a0abc45e0cb15ddd81bc02f60f7a04291b4ef77d58540c237",
+    }.items():
+        raw = gzip.decompress((HERE / f"{name}.json.gz").read_bytes())
+        assert sha256(raw).hexdigest() == digest
+
+
+@pytest.mark.skipif(sys.platform != "linux", reason="Native Linux replay")
+@pytest.mark.parametrize("file", [
+    "acquire.py", "side.py", "full.py", "echoes.py", "../echo_clocks/acquire.py",
+])
+def test_clearance_and_replay(file):
+    subprocess.run([sys.executable, "-IB", str(HERE / file)], check=True)
+
+
+def test_optical_memory():
+    optical = HERE.parents[2] / "rest_pair/optical_x/two_analysers"
+    model = run_path(str(optical / "dimension.py"))
+    assert model["check"]() == (16, 15, 26)
+    records = model["READER"]["load"](optical / "books.json.gz")
+    table = model["answers"](records, 1)
+    # A and B give the same AB output, but AC separates their blank inputs.
+    for q in model["SETTINGS"]:
+        assert table[1, 3, q] == table[2, 3, q]
+    assert (table[1, 0, 5][1], table[2, 0, 5][1]) == (1, 0)
+    # A later choice may not change the first observer's earlier answer.
+    table[1, 3, 5] = (-1, table[1, 3, 5][1])
+    with pytest.raises((AssertionError, ValueError)):
+        model["count"](table)
+
+
+def test_optical_originals_and_hidden_setting():
+    optical = HERE.parents[2] / "rest_pair/optical_x/two_analysers"
+    raw = gzip.decompress((optical / "pages.json.gz").read_bytes())
+    assert sha256(raw).hexdigest() == "4d2af370b31cbfc6d251e0c99ade65d5336961fb4d9deeb5aecd9f2c35a11c24"
+    pairs, limits = run_path(str(optical / "read_pages.py"))["check"]()
+    assert sum(count for (_, resolved), count in pairs.items() if resolved) == 16
+    assert limits == (24, 32)
+    assert run_path(str(optical / "bit.py"))["check"]() == 96
+    blind = run_path(str(optical / "blind.py"))
+    assert blind["check"]() == 112
+    ac = {"5": [32677859, 1]}
+    assert blind["identify"](13, ac, True) == 1
+    assert blind["identify"](13, ac, False) == 4
+
+
+def test_recoil_at_intermediate_cut():
+    joint = HERE.parents[3] / "joint/pair_line/return_scan/speed/radar/coast_gate"
+    cut = run_path(str(joint / "marked_clock/repeated_return/cut.py"))
+    assert cut["check"]() == (58, 961)
+    cone = run_path(str(joint / "marked_clock/repeated_return/cone.py"))
+    assert cone["check"]() == 336
+    fifth = joint / "marked_clock/repeated_return/bearings/fifth"
+    raw = gzip.decompress((fifth / "books.json.gz").read_bytes())
+    assert sha256(raw).hexdigest() == "ceb91c6f2d28604e720a720692e8b39df131518f394fd5bfe6871580c772f873"
+    assert run_path(str(fifth / "read.py"))["check"]() == (56, 13)
+
+
+def test_two_masked_paths_and_local_dates():
+    root = HERE.parents[2] / "rest_pair/optical_x/two_analysers/fork"
+    for filename, digest in {
+        "books": "f6ca32375a16843a00bcabf2bf05bfc8ca7cdb9c8b9bd3d68b1cfa96a63922cf",
+        "clock": "7b66e2aa6437e0728f2bef96432d99672825856c84cf09f91d6879826152a65d",
+    }.items():
+        assert sha256(gzip.decompress((root / f"{filename}.json.gz").read_bytes())).hexdigest() == digest
+    replay = run_path(str(root / "read.py"))
+    assert replay["check"]() == {
+        "common": 576, "complementary": 96, "dark": 96,
+        "separate": 12, "distinct origins": 2, "unique words": 240,
+        "unique pages": 424, ("errors", 0): 0, ("errors", 1): 192, ("errors", 2): 72,
+    }
+    assert replay["clock_check"]() == {(6, 7): 18, (6, 8): 2}
+    assert replay["matched_levels"]() == 202
+    assert replay["candidates"](3, 13) == {1}
+    assert replay["candidates"](3, 3) == {1, 2}
+    # A missing clock word changes the date even if the recovered marks agree.
+    raw = "0303030303031d036c78037b79"
+    assert replay["date"](raw) == [(6, 3), (7, 13)]
+    with pytest.raises(AssertionError):
+        replay["date"](raw[2:])
+    # A coincident slot in a forged receipt cannot replace the signed inlet.
+    with pytest.raises(AssertionError):
+        replay["incoming"]("1d6d787b79")
+
+
+def test_common_reading_at_both_stops():
+    root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/centre"
+    raw = gzip.decompress((root / "books.json.gz").read_bytes())
+    assert sha256(raw).hexdigest() == "efe4efcc4cb05a87ccb1d068160434915923d0639ebc24f884564622af1f9eed"
+    reader = run_path(str(root / "read.py"))
+    outcomes = reader["check"]()
+    assert len(outcomes) == 30
+    assert [outcomes[n, "stop"] for n in range(7, 11)] == [14745, 14776, 14776, 14776]
+    assert outcomes[9, "remove"] == 14746
+
+    # Count the recurrent configurations independently by the previous-door test.
+    c = reader["C"]
+    workers, edges = c["WORK"], c["EDGES"]
+    remaining = set()
+    for x in range(c["COUNT"]):
+        previous = {u: edges[u][x // c["UNITS"][u] % 3 - 1] for u in workers}
+        for u in workers:
+            seen = set()
+            while u in previous and u not in seen:
+                seen.add(u)
+                u = previous[u]
+            if u in seen:
+                break
+        else:
+            remaining.add(x)
+    assert len(remaining) == 11880
+    for table in c["decoder"]():
+        assert set(table.values()) == remaining
+
+    # Two equal totals need not be the same word. Check both receivers directly.
+    import json
+    trials = json.loads(raw)["1/6"]["cuts"]
+    for i, (v, source, tag) in enumerate(c["READERS"]):
+        signal, marker = (bytes([c["R"]["SLOT"](u, v)]) for u in (source, tag))
+        base = bytes.fromhex(trials["7"]["stop"][1][str(v)])
+        cleared = bytes.fromhex(trials["9"]["remove"][1][str(v)])
+        assert base.count(signal) == cleared.count(signal)
+        assert base.count(marker) == cleared.count(marker) == 384
+        assert base != cleared
+        with pytest.raises(AssertionError):
+            reader["read"](i, base[:-1].hex())
+        with pytest.raises(AssertionError):
+            reader["read"](i, (signal * 2 + base).hex())
+    # Corrupt the full book at an unobserved payer, leaving the two readings alone.
+    row = json.loads(raw)["1/6"]
+    row["cuts"]["7"]["stop"][1]["33363969"] += "00"
+    anchor = reader["M"]["load"](root.parent / "books.json.gz")["1/4"]
+    with pytest.raises(AssertionError):
+        reader["campaign"](row, anchor, 6, c["quotient"]())
+
+
+def test_two_clock_coincidences_on_the_actual_flight():
+    root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/centre"
+    for filename, digest in {
+        "clocks": "4df94c2dfdab277f26a3688f05e9ce5eacb39591f95edfc4403b8becc958fbcd",
+        "combined": "434534a65b8cd6c5cc2d377281dd1248cd7938280eeb2a9c5bd6e9f6fbcb9324",
+    }.items():
+        raw = gzip.decompress((root / f"{filename}.json.gz").read_bytes())
+        assert sha256(raw).hexdigest() == digest
+    replay = run_path(str(root / "clock_read.py"))
+    answers = replay["check"]()
+    assert len(answers) == 25
+    assert answers[33363969, 216] == answers[33360896, 576] == (0, 256, 6)
+    assert replay["combined"](0, 0, 144) == 0
+    assert replay["combined"](0, 0, 1) != 0
+    assert replay["combined"](0, 0, 0) == 0
+    with pytest.raises(AssertionError):
+        replay["period_word"]("03" * 309, 144)
+
+    # The signal orders after warm-up match directly, even without the decoder.
+    import json
+    stop = json.loads(raw)["-1/6"]["cuts"]
+    a, b = stop["8"]["217"], stop["9"]["577"]
+    for v in ("33360898", "33363999"):
+        assert a[0][1][v] == b[0][1][v] != stop["9"]["576"][0][1][v]
+    for column in (1, 2):
+        def repeating(slot):
+            word = bytes.fromhex(slot[column][2]["32676864"])
+            mark = bytes([replay["slot"](replay["K"], replay["O"])])
+            return word.split(mark, 21)[-1]
+        assert repeating(a) == repeating(b) != repeating(stop["9"]["576"])
+
+
+def test_continuous_income_and_aperture_control():
+    import json
+    root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/centre"
+    raw = gzip.decompress((root / "continuous.json.gz").read_bytes())
+    assert sha256(raw).hexdigest() == "9524fb0054bded8fa8429e783bcd2dc74ff3bb1b9e9826bf4e9a0073e14dbb3f"
+    replay = run_path(str(root / "continuous_read.py"))
+    assert replay["check"]() == 72
+    trial = json.loads(raw)["1/6"]["trials"]
+    for i, (v, s, _) in enumerate(replay["READERS"]):
+        def incoming(name):
+            return bytes.fromhex(trial[name]["pages"][str(v)])
+        signal = bytes([replay["R"]["SLOT"](s, v)])
+        assert incoming("577").count(signal) - incoming("217").count(signal) == (88, 8)[i]
+        assert incoming("empty").count(signal) == incoming("at Y").count(signal)
+        assert incoming("empty") != incoming("at Y")
+        assert incoming("three") == incoming("other")
+        with pytest.raises(AssertionError):
+            replay["income"](i, incoming("at Y")[:-1].hex())
+    with pytest.raises(AssertionError):
+        replay["solve"](41, 20)
+
+
+def test_continuous_resident_withdrawals_and_missing_word():
+    centre = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/centre"
+    check = run_path(str(centre / "vacancies.py"))
+    assert check["check"]() == 8
+
+    # Exercise a distinct opening and do not refill the removed P resident.
+    r = check["READER"]
+    cycle = r["BASE"]["C"]
+    far = r["R"]["FAR"]
+    units = cycle["UNITS"]
+    state = 479
+    for _ in range(386):
+        state = cycle["pay"](state, far)[0]
+    assert state == 30389
+    vacancy = r["P"]
+    words = [0, 0]
+    for _ in range(384):
+        u = far
+        while u in units and u != vacancy:
+            place = units[u]
+            side = state // place % 3
+            state += place if side < 2 else -2 * place
+            u = r["EDGES"][u][side]
+        if u == vacancy:
+            vacancy = None
+        for i, (v, _, _) in enumerate(r["READERS"]):
+            words[i] = 4 * words[i] + int(u == v)
+    tables = cycle["decoder"]()
+    assert vacancy is None and state == tables[0][words[0]] == 13202
+    assert words[1] not in tables[1]
+
+
+def test_six_parallel_weak_inputs():
+    """Construct the input in 64 dimensions and apply the paper's matrices directly."""
+    import numpy as np
+
+    weak = run_path(str(HERE / "weak.py"))
+    assert weak["check"]() == {"bcaa": 68, "acba": 68, "baca": 34, "abca": 34}
+    faces = run_path(str(Path(__file__).parent / "screen.py"))["FACES"]
+    graph = np.zeros((12, 12))
+    for a, b, c in faces:
+        graph[a, b] = graph[b, c] = graph[c, a] = 1
+    values, basis = np.linalg.eigh(graph)
+    axes = basis[:, np.isclose(values, -np.sqrt(5))]
+    axes = axes / np.linalg.norm(axes, axis=1, keepdims=True)
+    identity = np.eye(2)
+    pulses = []
+    for x, y, z in axes:
+        projector = (identity + [[z, x-1j*y], [x+1j*y, -z]]) / 2
+        click = identity + (np.exp(-1j*np.pi/6) - 1) * projector
+        pulses.append(np.linalg.matrix_power(click, 6))
+
+    # Column labels are orthogonal passive reference states. The exposed
+    # state is fixed once, before choosing a chart or a word.
+    singlet = np.array([0, 1, -1, 0]) / np.sqrt(2)
+    columns = []
+    for j, weight in enumerate(weak["WEIGHTS"]):
+        k = 2*j
+        for ones in range(k+1):
+            v = np.array([i.bit_count() == ones for i in range(2**k)], dtype=float)
+            v /= np.linalg.norm(v)
+            for _ in range((6-k)//2):
+                v = np.kron(v, singlet)
+            columns.append(v * np.sqrt(weight / (sum(weak["WEIGHTS"]) * (k+1))))
+    state = np.array(columns).T
+    assert state.shape == (64, 16)
+    turns = [f[s:] + f[:s] for f in faces for s in range(3)]
+    assert len(set(turns)) == 60
+    for face in turns:
+        motors = dict(zip("abc", (pulses[u] for u in face)))
+        outputs = []
+        products = []
+        for word in ("bcaa", "acba", "abca", "baca"):
+            unitary = identity
+            for door in word:
+                unitary = motors[door] @ unitary
+            products.append(unitary)
+            pair = np.kron(unitary, unitary)
+            triple = np.kron(pair, unitary)
+            outputs.append((np.kron(triple, triple) @ state).ravel())
+        frame = np.array(outputs)
+        np.testing.assert_allclose(frame @ frame.conj().T, np.eye(4), atol=1e-11, rtol=0)
+        chances = [abs(singlet @ np.kron(u, products[0]) @ singlet)**2 for u in products]
+        np.testing.assert_allclose(chances, [1, .31110835056, .02489164944, .36],
+                                   atol=1e-10, rtol=0)

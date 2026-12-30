@@ -1,0 +1,7 @@
+# Cross-check against the two receipt clocks
+
+Use the [line and branch proposal](../receipt_phase/PLAN.md) and the two-face reader on separate copies at the eighth and ninth tickets. Keep the P door change. Subtract the withheld response at that same cut for each instrument. If the proposed advances hold, in the two clock cycles the deposit shifts are $p=(8,8)$ and $y=(21,141)$ with periods 144 and 368. The prediction is **three P deposits and eight Y deposits give the same advances (24,24)**. A purchase of 414 P deposits gives (0,0). On the two faces the predicted advances are respectively 3, 28 and 24 modulo 30.
+
+Prepare a batch at the stop using the actual payable deposit as the first input. Supply all additional units locally. Include a withheld control, one deposit and the counts just below and above the predicted coincidences. Keep the same two-face calibration throughout. Compare the repeating parts of O's words after 21 warm-up questions and check a second repeat. These are observer receipts on supplied circuits. No relative clock rate or coherent phase is assumed.
+
+If a fixed function of the two repeating clock positions gains the same amount $a$ per deposit at either site throughout its domain of translations, the identities imply $5a=414a=0$, so $a=0$. This applies to joint nonlinear functions as well. A distinct two-face response would therefore measure information lost in the two clocks. Full local words outside the repeating portions and other settings remain available.

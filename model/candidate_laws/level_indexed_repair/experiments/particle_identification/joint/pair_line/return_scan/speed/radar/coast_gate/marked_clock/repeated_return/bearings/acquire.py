@@ -67,7 +67,7 @@ def purchase_copies(ids):
         meter["whole"] = old
 
 
-def campaign(mount, width, sense):
+def campaign(mount, width, sense, extra_buyer=None):
     if mount == "work":
         original, ids, launch = P["TRAP"]["mounted"](width, sense, "flight", X)
     else:
@@ -83,6 +83,14 @@ def campaign(mount, width, sense):
     def survey(name, ticket):
         with purchase_copies(ids):
             measures = {r: METER["survey"](ex.b, ids, r) for r in (1, 2)}
+            if extra_buyer is not None:
+                wide = measures[2]
+                core, watched = set(wide["near"]), set(wide["stock"])
+                assert extra_buyer in core and extra_buyer not in wide["ends"]
+                wide["ends"] = (*wide["ends"], extra_buyer)
+                wide["rows"][str(extra_buyer)] = METER["RULER"]["survey"](
+                    ex.b, core, watched, ids, extra_buyer, wide["dose"]
+                )
         panels[name] = dict(
             cut=ex.local(),
             incident=ticket,

@@ -12,6 +12,9 @@ READERS = (
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/levels.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/bearings/read.py",
+    "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/bearings/fifth/read.py",
+    "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/cut.py",
+    "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/cone.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/variable_beam.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/return_price/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/stored_outputs/read.py",
@@ -28,11 +31,20 @@ READERS = (
     "energy/rest_pair/optical_x/incident_burst/levels.py",
     "energy/rest_pair/optical_x/common_radar/read.py",
     "energy/rest_pair/optical_x/mobile_meter/read.py",
+    "energy/rest_pair/optical_x/mobile_meter/centre/read.py",
+    "energy/rest_pair/optical_x/mobile_meter/centre/clock_read.py",
+    "energy/rest_pair/optical_x/mobile_meter/centre/continuous_read.py",
+    "energy/rest_pair/optical_x/mobile_meter/centre/vacancies.py",
     "energy/rest_pair/optical_x/impulse/marked_fork/read.py",
     "joint/field_probe_x/read.py",
     "joint/field_probe_x/exchange_identity/read.py",
     "joint/field_probe_x/outlet_zeros/read.py",
     "energy/rest_pair/optical_x/two_analysers/read.py",
+    "energy/rest_pair/optical_x/two_analysers/dimension.py",
+    "energy/rest_pair/optical_x/two_analysers/read_pages.py",
+    "energy/rest_pair/optical_x/two_analysers/bit.py",
+    "energy/rest_pair/optical_x/two_analysers/blind.py",
+    "energy/rest_pair/optical_x/two_analysers/fork/read.py",
     "energy/rest_pair/optical_x/two_analysers/phase_at_fixed_marks/read.py",
     "energy/rest_pair/optical_x/two_analysers/phase_at_fixed_marks/reconstruct.py",
     "energy/rest_pair/optical_x/two_analysers/phase_at_fixed_marks/report/read.py",
@@ -55,6 +67,11 @@ READERS = (
     "energy/rest_pair/optical_x/common_radar/work/read.py",
     "photon/static_response/six_ranges/work/echo_clock/read.py",
     "energy/recoil/shared_motion_reading/echo_clocks/read.py",
+    "energy/recoil/shared_motion_reading/hold/read.py",
+    "energy/recoil/shared_motion_reading/hold/orders.py",
+    "energy/recoil/shared_motion_reading/hold/answer.py",
+    "energy/recoil/shared_motion_reading/hold/weak.py",
+    "energy/recoil/shared_motion_reading/hold/depth.py",
     "energy/recoil/shared_motion_reading/echo_clocks/third_port/read.py",
     "energy/recoil/shared_motion_reading/echo_clocks/third_port/transfer/read.py",
     "photon/static_response/mass_support/charged_probe/packet/portable_reading/bank_test/reciprocal/read.py",
@@ -456,8 +473,16 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "energy/recoil/shared_motion_reading/hold/acquire.py",
+    "energy/recoil/shared_motion_reading/hold/side.py",
+    "energy/recoil/shared_motion_reading/hold/echoes.py",
+    "energy/recoil/shared_motion_reading/hold/full.py",
+    "energy/rest_pair/optical_x/two_analysers/pages.py",
+    "energy/rest_pair/optical_x/two_analysers/fork/acquire.py",
+    "energy/rest_pair/optical_x/two_analysers/fork/clock.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/acquire.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/bearings/acquire.py",
+    "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/bearings/fifth/acquire.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/lepton_comparison/acquire.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/return_price/acquire.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/stored_outputs/acquire.py",
@@ -471,6 +496,9 @@ ACQUISITIONS = (
     "photon/polarization/flight_analyser/complementary/passive/late_axes/incidence/wide.py",
     "energy/rest_pair/optical_x/incident_burst/acquire.py",
     "energy/rest_pair/optical_x/mobile_meter/acquire.py",
+    "energy/rest_pair/optical_x/mobile_meter/centre/acquire.py",
+    "energy/rest_pair/optical_x/mobile_meter/centre/clock_acquire.py",
+    "energy/rest_pair/optical_x/mobile_meter/centre/continuous.py",
     "energy/rest_pair/optical_x/impulse/marked_fork/acquire.py",
     "joint/field_probe_x/acquire.py",
     "energy/rest_pair/optical_x/mobile_meter/ensemble.py",
@@ -797,6 +825,7 @@ if __name__ == "__main__":
     if native:
         for script in ACQUISITIONS:
             replay(script)
+        replay("energy/rest_pair/optical_x/mobile_meter/centre/vacancies.py", "--acquire")
         replay("photon/polarization/flight_analyser/complementary/passive/source_swap.py", "--acquire")
         replay("matter/signed/catch_return/acquire.py", "--reverse")
         replay("energy/recoil/equal_impulse/support/during/acquire.py", "--load")

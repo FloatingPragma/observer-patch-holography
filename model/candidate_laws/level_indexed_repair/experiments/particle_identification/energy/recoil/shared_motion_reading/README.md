@@ -2,6 +2,8 @@
 
 **One original grant saved one unit of work at each handoff and at its final resting place.** On the longest reflected flight, observer 2027 launched the target, received it back from 2004, and sent it to 2042. A separately funded pilot left 2027 before the target and returned after it. The same target visits the turnaround, reverses, and pays into the final vacancy. The grant remains in that vacancy after all other free activity clears. [Original clocked return](../equal_impulse/round_trip/README.md) · [Local bids](books.json.gz) · [Paired doors](doors.json.gz)
 
+[Which payment came back?](hold/README.md) Changing when the driver pays can exchange the two funding histories while preserving both catcher prices and both later echo books. A detector at the other exit distinguishes the separated cases during the flight.
+
 ### Follow the numbered payments
 
 On the complete Level 202 preparation, replay both the two- and three-contact outward routes from 2027, both receiving priorities, and four alternatives at the fork. They are a driver arriving there, one grant provided locally, a preset return door with no driver, and the unchanged fork with no driver. After release all science motion is free on the mounted guides. On each of the **16** exposures the archive’s bilateral ticket-order reader admits exactly one assignment of the target. The new run must match the entire original science book, including the independent clock and the grants that start the trial.
