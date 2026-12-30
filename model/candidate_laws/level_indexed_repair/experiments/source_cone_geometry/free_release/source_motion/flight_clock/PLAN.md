@@ -1,0 +1,7 @@
+# Date the natural return of the two source-sensitive releases
+
+Use both known launchers, …788043 and 12, on quiet donor-formed, vacant and directly funded C preparations at widths 14 and 18. Release the same one-grant surplus used in the archived motion experiment. Use the launcher as the clock station. Choose its sole adjacent motor that is absent from all three complete archived science paths. Leave all science doors as prepared.
+
+Repeat the independently powered common-radar instrument: fund the motor to thirty consumable grants above its one-grant reserve; each three-door turn delivers one local receipt to the launcher. Retire the deposits at the three receiving sites after that turn. On separate copies keep the motor off, withhold the science grant, and reverse the incoming priority of the motor relative to the science return. Check every bilateral science transfer against the uninstrumented release through its first return and next departure or clearance. Count motor receipts in the launcher's own journal from its first science issue to the natural return receipt and to its next science issue, separately. Keep nonreturns.
+
+The previous common-radar calibration of two transfers per motor tick to the next departure predicts four ticks at …788043 and two at 12 for the known eight- and four-transfer returns on formed C. The quiet blank and direct preparations predict no return at either launcher. Timing of the arrival itself remains a separate reading. No inverse-square coefficient or duration is fitted.
