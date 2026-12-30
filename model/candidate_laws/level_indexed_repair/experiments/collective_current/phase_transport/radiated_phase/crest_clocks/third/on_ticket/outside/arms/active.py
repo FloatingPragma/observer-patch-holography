@@ -22,7 +22,8 @@ def predict(dates, marks):
             rows[1950].append((pilot+wait, "out", v))
             rows.setdefault(v, []).append((pilot+wait+1, "in", 1950))
     for u in (1945, 1950, 1947, 1949):
-        rows[u].sort()
+        if u in rows:
+            rows[u].sort()
     return rows
 
 

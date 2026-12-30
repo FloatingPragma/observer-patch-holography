@@ -24,7 +24,9 @@ def test_two_local_gaps_at_the_extremes():
         first, _, second, third, *_ = dates[62737]
         assert 12*(second-first) == value*(third-second)
         # No integer rounding when expanding the block for the comparison.
-        row = ACTIVE["predict"](dates, ())[62737]
+        ordinary = ACTIVE["predict"](dates, ())
+        assert ordinary.keys() == ACTIVE["LOG"].keys()
+        row = ordinary[62737]
         assert 4*(row[2][0]-row[0][0]) == value
 
 
