@@ -21,14 +21,18 @@ def trains(
     *,
     count=48,
     modes=("on_reply", "on_clearance"),
+    budgets=None,
+    edge=None,
 ):
     from continuation import advance_reserved, reserve
 
-    (edge,) = [
-        (h, v)
-        for h, v in pairs
-        if str(h).endswith("788046") and str(v).endswith("788043")
-    ]
+    if edge is None:
+        (edge,) = [
+            (h, v)
+            for h, v in pairs
+            if str(h).endswith("788046") and str(v).endswith("788043")
+        ]
+    assert edge in pairs
     caller, target = edge
     ci, ti = loc(caller), loc(target)
     incoming = 3 + register(target)["incoming"].index(caller)
@@ -37,8 +41,8 @@ def trains(
     for programme in modes:
         stage = opening
         rounds = []
-        for _ in range(count):
-            funds = [ci] * 6
+        for budget in budgets if budgets is not None else (6,) * count:
+            funds = [ci] * budget
             bank = reserve(stage, funds)
             advance_reserved(bank, funds, limit=0)
             heard = False

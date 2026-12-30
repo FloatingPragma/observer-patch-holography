@@ -102,7 +102,13 @@ def eliminate(forms, index):
     return reduce_forms(rest)
 
 
-def joint(rows, chart, edge, include_start):
+def dated_constraints(rows, chart, edge, include_start=True, tickets=None):
+    """Dates on all H/T receipts and the issues of the specified direct tickets.
+
+    A ticket is (frame, sender, recipient, directional ordinal). With no selection
+    every direct ticket is eligible. Bracketed mode omits issues without a
+    preceding and a subsequent receipt at that sender inside the observation.
+    """
     order = R["clock_order"](rows, chart, edge)
     _, totals, topo, parents, stamps = order
     site, pairs, anchors = streams(rows, chart, edge)
@@ -111,8 +117,13 @@ def joint(rows, chart, edge, include_start):
     for t, (side, i) in anchors.items():
         node = pairs[t]["receive"][0]
         forms[node] = (i, 0, 0, 0, 0) if side == 0 else (0, i, 1, 0, 0)
-    for (_, u, v, _), halves in pairs.items():
-        if (u, v) not in (edge, edge[::-1]):
+    if tickets is not None:
+        assert all(t in pairs and t[1:3] in (edge, edge[::-1]) for t in tickets)
+    for t, halves in pairs.items():
+        u, v = t[1:3]
+        if (u, v) not in (edge, edge[::-1]) or (
+            tickets is not None and t not in tickets
+        ):
             continue
         send = halves["send"][0]
         recv = halves["receive"][0]
@@ -136,7 +147,13 @@ def joint(rows, chart, edge, include_start):
                 tuple(x - y for x, y in zip(forms[node], forms[k], strict=True))
                 for k in known
             )
-    constraints = reduce_forms(constraints)
+    return reduce_forms(constraints), (topo, parents, forms)
+
+
+def joint(rows, chart, edge, include_start):
+    constraints, (topo, parents, forms) = dated_constraints(
+        rows, chart, edge, include_start
+    )
     steps = []
     remaining = [2, 3, 4]
     while remaining:
