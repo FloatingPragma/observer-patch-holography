@@ -1,0 +1,11 @@
+# Forecast at the receiver
+
+At local mark 7 use the three already registered emitter–receiver pairs, both mounts (widths 14 and 18) and both survey purchases (96 and 192 grants). The four-station survey has already revealed the receiving ports. Before opening the emitter's fifth purchase we register a prediction for each port separately.
+
+If a stationary, spherically symmetric spatial account puts C at its centre, a ray between nonaligned stationary E and V lies in their meridional plane. To test the proposed *instrument* identifying those bearings with work chords, take V as origin, VC as the polar axis and VE as the other direction defining the plane. Predict zero component normal to that plane for the final paid port on each arrival. The stock-held and history-held controls and the blank are the same as in the original capture. A scheduler index never enters this prediction.
+
+Buy the four missing distances from the same five stations at the actual capture cut. Check that the original four-station purchases agree on their common records. Test alignment of VC and VE, the signs of the Gram minors for each port separately, and the rank and positivity of the four-vector Gram matrix for a *single* Euclidean three-dimensional chart. Report failure at the first unmet condition. Where each tetrahedron exists, separately report the unsigned angle by which its incoming port misses the C–E meridian at V. Keep these per-port tests even if the full chart fails. Compare the large mount and two purchase sizes, and report any boundary loss.
+
+This test asks about the receivers' direction standards. The observer still needs an independently calibrated optical bearing to an emitter and a physical radial standard before this instrument can test a spherical gravitational lens. A difference here also cannot establish an inverse-square force.
+
+For a direct held-range check, open VE and CE first. They determine the angle θE between VE and VC. The original survey gives θi between VC and the port i. A planar chart predicts exactly two possible squared E–i distances, VE² + Vi² − 2 VE Vi cos(θE ± θi). Compare the new E–i purchase against both, allowing either image parity. Use exact rational Gram minors to decide equality.

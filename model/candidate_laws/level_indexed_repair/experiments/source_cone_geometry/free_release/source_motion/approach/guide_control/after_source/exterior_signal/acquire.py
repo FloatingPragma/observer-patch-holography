@@ -15,7 +15,17 @@ RET = TIMED["retire"]
 TURNS = 29
 
 
-def capture(width, second=False, survey=False):
+def capture(
+    width,
+    second=False,
+    survey=False,
+    *,
+    include_emitter=False,
+    receiver_suffix=None,
+    emitter_suffixes=None,
+    clock_path=None,
+    allow_censored=False,
+):
     from continuation import reserve, advance_reserved
 
     def expose(start, ring, loc, reg, words, clock, bids):
@@ -31,8 +41,16 @@ def capture(width, second=False, survey=False):
                 v for h in list(sites) for v in reg(h)["doors"] if v is not None
             )
         names = {h % 1000000: h for h in sites}
-        v = names[788063 if second else 788053]
-        emitters = [names[788045]] if second else [names[788043], names[788046]]
+        if receiver_suffix is None:
+            receiver_suffix_used = 788063 if second else 788053
+        else:
+            receiver_suffix_used = receiver_suffix
+        v = names[receiver_suffix_used]
+        selected = (788045,) if second else (788043, 788046)
+        emitters = [
+            names[h]
+            for h in (selected if emitter_suffixes is None else emitter_suffixes)
+        ]
         extra = sorted(
             h for h in sites if h not in (25, c) and start.stock[loc(h)] == 0
         )
@@ -63,16 +81,25 @@ def capture(width, second=False, survey=False):
         query = {e: route(e) for e in emitters}
         # Keep the continuously funded payer off the registered free routes.
         # Its neighbour buys complete turns and delivers the marks to V.
-        relay = next(h for h in reg(v)["doors"] if h not in ring)
-        payer = min(
-            h
-            for h in reg(relay)["doors"]
-            if h != v
-            and h not in ring
-            and h not in emitters
-            and None not in reg(h)["doors"]
+        if clock_path is None:
+            relay = next(h for h in reg(v)["doors"] if h not in ring)
+            payer = min(
+                h
+                for h in reg(relay)["doors"]
+                if h != v
+                and h not in ring
+                and h not in emitters
+                and None not in reg(h)["doors"]
+            )
+            chain = [payer, relay, v]
+        else:
+            chain = [names[h] for h in clock_path]
+            assert chain[-1] == v and len(chain) >= 3 and len(set(chain)) == len(chain)
+            assert all(b in reg(a)["doors"] for a, b in zip(chain, chain[1:]))
+            payer, relay = chain[0], chain[-2]
+        assert payer not in reg(v)["doors"] and all(
+            c not in reg(h)["doors"] for h in chain[:-1]
         )
-        assert payer not in reg(v)["doors"] and c not in reg(relay)["doors"]
         trials = {}
         for arm in ("on", "off", "refill", "quiet", "silent", "drop", "fill"):
             initial = reserve(base, [loc(c)] if arm == "refill" else [])
@@ -95,7 +122,8 @@ def capture(width, second=False, survey=False):
                 for launch in (3, 7):
                     ij = loc(payer)
                     power = 3 * TURNS + 1 - int(fire.stock[ij])
-                    budget = {ij: power, loc(relay): 4 * TURNS}
+                    budget = {loc(h): 4 * TURNS for h in chain[1:-1]}
+                    budget[ij] = power
                     for n, h in enumerate(path[:-1]):
                         # Four grants at V, three at each relay with one received deposit.
                         budget[loc(h)] = budget.get(loc(h), 0) + (4 if n == 0 else 3)
@@ -157,10 +185,12 @@ def capture(width, second=False, survey=False):
                             cut.stock[cut.a.sink] += remaining
                             assert (cut.stock[: cut.a.sink] <= 1).all()
                             sky = reg(v)["incoming"][:2]
-                            sites4 = [v, *sky, c]
-                            assert len(set(sites4)) == 4
-                            watch = set(sites4).union(
-                                *(reg(h)["doors"] for h in sites4)
+                            landmarks = [v, *sky, c]
+                            if include_emitter:
+                                landmarks.append(e)
+                            assert len(set(landmarks)) == len(landmarks)
+                            watch = set(landmarks).union(
+                                *(reg(h)["doors"] for h in landmarks)
                             )
                             local = {
                                 str(h): [int(cut.hand[loc(h)]), *clock(cut, h)]
@@ -175,11 +205,11 @@ def capture(width, second=False, survey=False):
                                 return words(cut, shot)
 
                             survey_data = dict(
-                                members=sites4,
+                                members=landmarks,
                                 local=local,
                                 blank=buy(None, 0),
                                 columns={
-                                    str(N): {str(h): buy(h, N) for h in sites4}
+                                    str(N): {str(h): buy(h, N) for h in landmarks}
                                     for N in (96, 192)
                                 },
                                 fuel=remaining,
@@ -190,8 +220,10 @@ def capture(width, second=False, survey=False):
                             continue
                         # A paid turn delivers a mark to V and restores relay readiness.
                         # Four grants work even if the relay began vacant. Remove the surplus.
-                        turn(relay, 4, v, "motor relay", False)
-                        RET(bank, loc(relay))
+                        for driver, target in zip(chain[1:-1], chain[2:], strict=True):
+                            label = "motor relay" if target == v else "clock link"
+                            turn(driver, 4, target, label, False)
+                            RET(bank, loc(driver))
                         n += 1
                         if n == 2 and arm in ("fill", "drop"):
                             v_entry = sum(clock(bank, v))
@@ -219,7 +251,8 @@ def capture(width, second=False, survey=False):
                                 RET(bank, loc(e))
                             else:
                                 bank.mask[loc(e)] |= 8
-                    assert n == TURNS and heard == (arm != "silent"), (
+                    expected = not heard if arm == "silent" else allow_censored or heard
+                    assert n == TURNS and expected, (
                         n,
                         heard,
                         arm,

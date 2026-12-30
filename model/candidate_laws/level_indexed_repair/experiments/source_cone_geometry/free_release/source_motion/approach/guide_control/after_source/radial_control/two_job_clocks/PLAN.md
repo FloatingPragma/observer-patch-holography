@@ -1,0 +1,5 @@
+# Can the probe's two leg times rescue a displaced centre?
+
+Use the previously enrolled ring and two paid fork jobs, with both C preparations. Read the P issue, Y receipt, Y reply and final receipt on these actual probe paths. Compare the clocks between the two near-fork preparations. The held 192-grant angular comparison requires the occupied-to-vacant ratio of v(u+v) to exceed 687.5 for one relocated centre to give strictly inward transverse projections at all three service phases. Here u counts from P issue to Y receipt and v from Y receipt to detection, including the time Y takes to forward the probe.
+
+Attempt the same four motors and release condition as the previous one-job pilot. Verify that the clocks preserve both unclocked paths, and use only the local tick order, measured contacts and declared clock calibration in the timing test. If a clock interferes, register what changes and repair the instrument. If within-tick uncertainty reaches zero, give an explicit admissible account or a bound before drawing a conclusion about the ratio.

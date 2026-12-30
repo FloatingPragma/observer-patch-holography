@@ -1,0 +1,5 @@
+# Measure the other fork on the same release
+
+At the two-job hit, fork the actual post-detection bank and buy ranges between C, the two incoming senders and the two receiving forks. Give the vacant C one supplementary unit and complete all emitter admissions exactly as on the existing matched zero and each buyer copy. The local C–P, C–Y and P–Y ranges must reproduce the original independent hit survey. The four cross-fork ranges are new observations. Check all issues and receipts, both source holdings, the bypass, both collars and the two doses.
+
+The earlier local charts permit rotation about C. At 8.8% relative length allowance one explicit embedding admits near/far Y–Y between 0.112585 and 2.264994 work lengths while its two C–Y lengths are fixed. The independent Y–Y purchase should cut down that interval. Retain separate answers at the near and far hits if the measurements differ across preparations. Where the three lengths determine a triangle, report its opening angle at C. Test all ten measured lengths against a common flat 3D chart and state the required calibration error. Neither a time nor a mass is supplied by this ruler.

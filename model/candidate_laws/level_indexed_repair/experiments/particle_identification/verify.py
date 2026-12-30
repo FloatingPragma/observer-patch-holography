@@ -13,6 +13,7 @@ READERS = (
     "charge/ordinary_source/far_flight.py",
     "charge/ordinary_source/binary.py",
     "charge/ordinary_source/eight/read.py",
+    "joint/field_probe_x/reversible_command/read.py",
     "photon/charged_target/converted_pair/rest_probe/phase_survey/mass_resolution/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/levels.py",
@@ -496,6 +497,7 @@ ACQUISITIONS = (
     "photon/static_response/mass_support/ordinary/acquire.py",
     "charge/ordinary_source/acquire.py",
     "charge/ordinary_source/eight/acquire.py",
+    "joint/field_probe_x/reversible_command/acquire.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/acquire.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/bearings/acquire.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/bearings/fifth/acquire.py",
@@ -846,6 +848,8 @@ if __name__ == "__main__":
     if native:
         for script in ACQUISITIONS:
             replay(script)
+        replay("joint/field_probe_x/reversible_command/acquire.py", "--current")
+        replay("joint/field_probe_x/reversible_command/acquire.py", "--isolated")
         replay("energy/rest_pair/optical_x/mobile_meter/centre/vacancies.py", "--acquire")
         replay("photon/polarization/flight_analyser/complementary/passive/source_swap.py", "--acquire")
         replay("matter/signed/catch_return/acquire.py", "--reverse")
