@@ -1,0 +1,66 @@
+{
+  "id": "work-ruler-catcher-prices",
+  "rows": [
+    "OW-20",
+    "OW-26"
+  ],
+  "title": "Can fifteen range readings price a job at another station?",
+  "preparation": "Six stations measure pairwise work ranges on a guide. Two previously occupied stations then become vacant catchers and bid for a local job after each release.",
+  "scope": "Shared work-ruler calibration for microscopic and gravity measurements. The readings predict grant prices on these guides; electric force, radar distance and gravity require further calibration.",
+  "frames": [
+    {
+      "label": "Measure the fifteen ranges",
+      "substrate": "Hold the internal ring fixed and let each exterior branch either hold or return grants.",
+      "observer": "Each pair compares four funding responses. The decoder receives only the resulting fifteen differences, and separately infers the common ruler gain.",
+      "clock": "Each source counts its grants until all the working doors return to their opening settings.",
+      "reading": "The inferred loss fractions predict absolute payments on this ring.",
+      "values": [
+        {
+          "label": "Distinct station pairs",
+          "value": "15"
+        },
+        {
+          "label": "Recovered branch losses",
+          "value": "2/3, 2/3, 1, 2/3, 1, 1"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Try a screened purchase",
+      "substrate": "Place two vacant catchers at stations 0 and 3. Release at 5.",
+      "observer": "Against a blank bid of two grants, they save three and one over the complete cycle. These catchers block the path to every changed branch.",
+      "clock": "The source counts eight free releases.",
+      "reading": "This first purchase alone cannot identify a boundary change.",
+      "values": [
+        {
+          "label": "Savings at 0 and 3",
+          "value": "3 / 1"
+        },
+        {
+          "label": "Source grants",
+          "value": "8"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Open the two held prices",
+      "substrate": "Leave 4 and 5 vacant and release at 1. The forecast was published before opening either pair of bids.",
+      "observer": "With the full cycle completed, 4 saved 24 grants and 5 saved 63 on their paid jobs.",
+      "clock": "The source counts 321 releases. Each catcher's recipient confirms the job on its own receipt.",
+      "reading": "Both savings match the range forecast. Removing any one of the three returns changes what was predicted.",
+      "values": [
+        {
+          "label": "Savings at 4 and 5",
+          "value": "24 / 63"
+        },
+        {
+          "label": "Source grants",
+          "value": "321"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

@@ -35,3 +35,5 @@ These six observers can distinguish a simple point-source potential from the res
 Run `python -IB geometry.py` in the reference-law environment with SymPy to verify the source and receiver records on both mountings of the screen and all three experiments.
 
 A [separate work-range survey](work/README.md) at these six stations tests the Coulomb fit and its extension to positive massive components.
+
+Fifteen bilateral work ranges predicted two independently purchased jobs in a new mounting. The two-catcher forecast was public before the experiment. [Range survey and prices](work_ruler/README.md)
