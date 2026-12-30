@@ -1,0 +1,3 @@
+# A held 192-grant route comparison on wider collars
+
+Freeze the same ten physical buyers, fixed timing aperture, clock purchases and original direct and X-reflected source on Level 202. Use positive optical circulation and collars 10 and 12. Predict that the blank reproduces the enrolled optical books, a withheld release makes no marked S payment, and the 192-grant length on each of the nine links agrees between arms within each collar. The total route length and boundary payments may change with width. Keep the individual bilateral books and classify every drained payment as a physical collector or a truncated edge.

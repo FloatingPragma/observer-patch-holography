@@ -8,6 +8,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "photon/charged_target/converted_pair/rest_probe/phase_survey/mass_resolution/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/levels.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/bearings/read.py",
@@ -17,6 +18,7 @@ READERS = (
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/variable_beam.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/return_price/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/returned_energy/spectral_overlap/read.py",
+    "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/range/wider/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/range/dwell/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/range/dwell/continuous/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/returned_energy/read.py",
@@ -27,6 +29,7 @@ READERS = (
     "energy/rest_pair/optical_x/incident_burst/phase_transfer/read.py",
     "energy/rest_pair/optical_x/incident_burst/levels.py",
     "energy/rest_pair/optical_x/common_radar/read.py",
+    "energy/rest_pair/optical_x/mobile_meter/read.py",
     "energy/rest_pair/optical_x/two_analysers/read.py",
     "energy/rest_pair/optical_x/two_analysers/dimension.py",
     "energy/rest_pair/optical_x/two_analysers/read_pages.py",
@@ -472,6 +475,7 @@ ACQUISITIONS = (
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/bearings/fifth/acquire.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/lepton_comparison/acquire.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/return_price/acquire.py",
+    "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/range/wider/acquire.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/range/dwell/acquire.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/range/dwell/continuous/acquire.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/returned_energy/acquire.py",
@@ -480,6 +484,8 @@ ACQUISITIONS = (
     "photon/polarization/flight_analyser/complementary/passive/late_axes/incidence/acquire.py",
     "photon/polarization/flight_analyser/complementary/passive/late_axes/incidence/wide.py",
     "energy/rest_pair/optical_x/incident_burst/acquire.py",
+    "energy/rest_pair/optical_x/mobile_meter/acquire.py",
+    "energy/rest_pair/optical_x/mobile_meter/ensemble.py",
     "energy/rest_pair/optical_x/two_analysers/acquire.py",
     "energy/rest_pair/optical_x/two_analysers/retained/acquire.py",
     "energy/rest_pair/optical_x/two_analysers/originals/acquire.py",
