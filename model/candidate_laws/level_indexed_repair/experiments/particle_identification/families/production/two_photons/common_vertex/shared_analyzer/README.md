@@ -19,3 +19,5 @@ On opening 15, axis 1, worker 33360896 reaches the live meeting at its second en
 A’s ordered science entries distinguish three drive settings and carry zero information about which of the equally likely +1 and −1 outputs was released, conditional on each setting. The earlier approach paths have different lengths and can identify the original catcher. Where a prepaid resident meets a delivered unit, the receipt records one outgoing payment without distinguishing the two units. Here the current operates the analyzer’s next door. Identifying electron versus positron would require a calibrated electric interaction whose **sign-dependent** response follows the output to the common instrument under controls for guide and detector work.
 
 Run `python3 -IBS read.py` here to read the receipts. In the reference-law simulator environment, `python -IB acquire.py` replays both collar widths against the saved archive.
+
+[Which source report reaches the shared analyzer?](source_reports/README.md) compares paired certificates against staggered and single-grant controls with the receiving drive fixed.
