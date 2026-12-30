@@ -155,3 +155,34 @@ def test_complete_level_six_words(whole):
         ("through", 7134): ("33 32 32 32 32 32", 0),
         ("spare", 7134): ("33 33 33 33 33 33", 0),
     }
+
+
+def test_free_source_on_fresh_complete_spheres(whole):
+    trial = run_path(str(ROOT / "blind.py"))
+    data = raw(trial, "cc0e6a018caf748fb2e8f8b6dd971abad3247ceba4e71172ce7c5cf15abc9e49")
+    assert trial["compare"](data) == {71107: ("32", 2), 71108: ("33", 0), 71109: ("32", 2)}
+    free = np.ones(2 * 20 * 4**6 + 1, bool)
+    free[list(trial["FRAME"])] = False
+    assert free[7133] and sum(~free) == 202
+    for seed in trial["SEEDS"]:
+        a = trial["opening"](seed)
+        assert np.array_equal(a.hand[free], np.random.default_rng(seed).integers(
+            3, size=len(free), dtype=np.int32)[free])
+
+
+def test_reduced_conditions_and_opportunities(whole):
+    check = run_path(str(ROOT / "packing.py"))
+    assert check["verify"]() == {
+        (skip, reverse): (code,) * 6
+        for skip, code in ((7108, "2"), (7122, "33"), (7134, "32"))
+        for reverse in (False, True)
+    }
+    assert check["groups"](168) == 0 and check["groups"](169) >= 1
+    assert check["groups"](202) == 109456224671761589430
+    assert check["groups"](202, 7, 25) == 46551
+    assert check["groups"](202) == check["opportunities"](202) // 3**203
+    branch = check["routes"]
+    a = branch["opening"]("original", 7134, False)
+    use = {u: 855 for u in branch["sites"](a) if u != 7122}
+    with pytest.raises(AssertionError):
+        check["predict"](a, use, fixed=list(use))

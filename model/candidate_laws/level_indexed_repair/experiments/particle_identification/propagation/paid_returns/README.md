@@ -24,6 +24,11 @@ open.
 [First predictions](PLAN.md) · [Changed routes](ROUTES_PLAN.md) ·
 [Whole-sphere predictions](WHOLE_PLAN.md) · [Read the books](detour.py)
 
+A [separate test with a free source](PACKING.md) reduces
+the sufficient conditions to 202 surrounding first doors.
+Six observers each recovered the source's actual choice
+on three further complete Level 6 openings.
+
 ## 2a · What each observer reads
 
 Start with four units per worker on both lanes, placement
