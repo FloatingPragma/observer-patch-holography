@@ -81,3 +81,49 @@ def test_reference_does_not_assign_a_partner_in_a_mixed_arrival():
     totals = readings["verify"]()
     assert totals["comparisons"] == 192 and totals["joint"] == 16
     assert [totals["one receipt", k] for k in ("low", "high", "unresolved")] == [4, 8, 4]
+
+
+def test_stopped_commands_reproduce_the_cell_turns():
+    folder = ROOT.parent / "turns"
+    reader = runpy.run_path(str(folder / "read.py"))
+    frames = runpy.run_path(str(folder / "frames.py"))
+    assert len(frames["verify"](reader["main"]())) == 12
+    runpy.run_path(str(folder / "selection.py"))["verify"]()
+
+
+def test_detector_is_blind_to_command_cost_and_checks_both_panels():
+    reader = runpy.run_path(str(ROOT.parent / "turns/read.py"))
+    data = reader["json"].loads(reader["gzip"].decompress(
+        (ROOT.parent / "turns/books.json.gz").read_bytes()
+    ))["0"]
+    case = data["cases"]["AB"]
+    for panel, sites in enumerate(((17, 4), (41, 24))):
+        books = {str(u): case["books"][str(u)] for u in sites}
+        assert reader["detect"](data, books, panel) == [0, 1, 3]
+        books[str(sites[0])] = books[str(sites[0])][2:]
+        with pytest.raises(AssertionError):
+            reader["detect"](data, books, panel)
+    case["costs"][0] -= 1
+    with pytest.raises(AssertionError):
+        reader["audit"](data, case, "AB")
+
+
+def test_optical_release_on_all_five_openings():
+    for name in ("flight_read.py", "single.py"):
+        runpy.run_path(str(ROOT.parent / "turns" / name))["main"]()
+
+
+def test_isolated_answer_does_not_replace_the_shifted_survey():
+    reader = runpy.run_path(str(ROOT.parent / "turns/single.py"))
+    data = reader["FLIGHT"]["load"](ROOT.parent / "turns/single.json.gz")
+    shots = data["data"]["5/1"]["shots"]
+    original = shots["B//catch"]
+    passed = shots["B//pass"]
+    for j in (0, 1, 2, 5):
+        u = str(data["rim"][j])
+        assert passed["final"][u] == original["final"][u]
+    for pair in ((0, 2), (1, 5)):
+        assert reader["resolve"](data, original, pair) == 0
+        assert reader["resolve"](data, passed, pair) == 6
+        with pytest.raises(KeyError):
+            reader["resolve"](data, {**passed, "shifted": {}}, pair)

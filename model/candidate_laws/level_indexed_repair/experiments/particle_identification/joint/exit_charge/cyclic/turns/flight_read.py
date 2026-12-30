@@ -56,8 +56,12 @@ def check_shot(data, key, shot):
     elif mode != "pass":
         expected.pop()
     if admitted:
-        entrance, worker = data["routes"][admitted][-2:]
-        expected.append((worker, entrance))
+        payer = data["routes"][admitted][-1]
+        for t in shot["tickets"][len(expected):]:
+            assert payer in data["ring"]
+            expected.append((payer, t[1]))
+            payer = t[1]
+        assert payer in data["rim"]
 
     graph = shot["roster"]
     apparatus = {**data, "roster": graph}
@@ -80,9 +84,27 @@ def check_shot(data, key, shot):
     # Remove only the already verified approach. At the ring the intercepted
     # replacement and the direct admission each fund exactly one question.
     books = defaultdict(str)
-    for stage in (shot["first"], shot["command"], shot["ready"], last, shot["final"]):
+    expanded = "drives" in shot
+    drives = shot["drives"] if expanded else [[shot["cost"], shot["command"], shot["ready"]]]
+    stages = [shot["first"]]
+    for cost, command, ready in drives:
+        stages.extend((command, ready))
+    stages.extend((last, shot["final"]))
+    if expanded:
+        stages.extend((shot["shifted"], shot["extra"]))
+    for stage in stages:
         for u, word in stage.items():
             books[u] += word
+    if expanded:
+        costs = [row[0] for row in drives]
+        assert costs == [10, 1, 16, 12][:len(drive)]
+        case = dict(books=books, costs=costs, collected=0)
+        script = [*drive, [] if not admitted else [data["ring"].index(data["routes"][admitted][-1])]]
+        surveys, exits = LAB["audit"](apparatus, case, script, extended=True)
+        for i, stage in enumerate([shot["first"]] + [row[2] for row in drives]):
+            for panel in (0, 1):
+                assert LAB["detect"](apparatus, stage, panel) == [[0, 1, 2, 4, 3][i]]
+        return surveys[-2:], exits
     assert shot["cost"] == 10
     case = dict(books=books, costs=[10, 1] if admitted else [10], collected=0)
     script = [drive, admitted or []]

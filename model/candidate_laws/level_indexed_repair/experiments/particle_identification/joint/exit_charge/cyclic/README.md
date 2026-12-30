@@ -1,5 +1,7 @@
 # What can six exit observers learn about the charge of a launch?
 
+With the same donors and a [stop decided by three workers](turns/README.md), two pairs of catchers read all sixty rotations of the cell. On [two optical approaches](turns/FLIGHT.md) a replacement produces the same later readings.
+
 **The six catchers can recover a five-valued signed reading after the moving work has left the ring.** Relative to the same opening, a grant at alternating corners advances or retards that reading by one. In 400 prepared Level 202 comparisons, the catchers recovered it using only the exits of later probes. On the original paid flight the first handoff already leaves part of the signed change at the sender. The experiment identifies a measurable memory of a launch and tests where it resides. [Native records](books.json.gz) · [Preparation and selection](PLAN.md)
 
 The complete 80-home Level 1 sphere reproduces every single-launch payment of this local chamber. Three Level 202 catchers, with separate closing payments, distinguish all 320 responses. A calibrated order-four change of the chamber tests whether a fixed catcher shows the predicted fourth fringe reading. [Matched levels](levels/README.md) · [Three-catcher experiment](serial/README.md) · [Four-step test](quarter/README.md)

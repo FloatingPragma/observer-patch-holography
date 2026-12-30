@@ -25,7 +25,7 @@ CREW = set(RING + PILOTS + ROUTES["A"] + ROUTES["B"])
 SCOPE = CREW | {v for u in CREW for v in LAB["G"]["PEERS"](u)}
 
 
-def run(parent, ids, switch, drive, mode):
+def run(parent, ids, switch, drive, mode, *, expanded=False):
     b = LAB["clone"](parent, ids, space=2048, roster=SCOPE)
     lab = LAB["Lab"](b, ids)
     assert not b.mask.any()
@@ -71,10 +71,10 @@ def run(parent, ids, switch, drive, mode):
             for _ in range(3):
                 lab.park(pay(u))
 
-    def survey():
+    def survey(order=range(6)):
         old = b.credit + b.debit
         mark()
-        for i in range(6):
+        for i in order:
             question(i)
             mark()
         return lab.pages(old)
@@ -85,15 +85,16 @@ def run(parent, ids, switch, drive, mode):
         return b.near[u, last] == ids[RIM[i]]
 
     first = survey()
-    old = b.credit + b.debit
-    for cost in range(1, 41):
-        question(2 if drive == "A" else 5)
-        if all(outward(i) for i in (0, 1, 3)):
-            break
-    else:
-        raise AssertionError("Missing drive stop")
-    command = lab.pages(old)
-    ready = survey()
+    drives = []
+    for c in drive:
+        old = b.credit + b.debit
+        for cost in range(1, 41):
+            question(2 if c == "A" else 5)
+            if all(outward(i) for i in (0, 1, 3)):
+                break
+        else:
+            raise AssertionError("Missing drive stop")
+        drives.append([cost, lab.pages(old), survey()])
     assert b.stock[:b.a.sink].max() == 1
     starts = {str(u): [int(b.debit[ids[u]]), int(b.credit[ids[u]])] for u in CREW}
     old = b.credit + b.debit
@@ -130,15 +131,23 @@ def run(parent, ids, switch, drive, mode):
             lab.park(v)
     assert b.settled and b.stock[:b.a.sink].max() == 1
     flight = lab.pages(old)
-    final = survey()
-    return dict(
+    result = dict(
         initial=initial, setup=setup, prep=prep, roster=graph, first=first,
-        cost=cost, command=command, ready=ready, starts=starts, tickets=tickets,
-        flight=flight, final=final,
+        starts=starts, tickets=tickets, flight=flight, final=survey(),
     )
+    if expanded:
+        result.update(drives=drives, shifted=survey((1, 2, 3, 4, 5, 0)))
+        old = b.credit + b.debit
+        question(3)
+        question(5)
+        result["extra"] = lab.pages(old)
+    else:
+        ((cost, command, ready),) = drives
+        result.update(cost=cost, command=command, ready=ready)
+    return result
 
 
-def experiment():
+def experiment(expanded):
     data = {}
     for w in (5, 6):
         for sense in (1, -1):
@@ -146,10 +155,12 @@ def experiment():
             bank, ids, source = LAB["TRAP"]["mounted"](w, sense, "flight", X)
             shots = {}
             for switch in "AB":
-                for drive in "AB":
-                    for mode in ("pass", "catch", "A", "B", "vacant"):
+                drives = ["A"*i for i in range(5)] if expanded else "AB"
+                modes = ("pass", "catch", switch) if expanded else ("pass", "catch", "A", "B", "vacant")
+                for drive in drives:
+                    for mode in modes:
                         key = f"{switch}/{drive}/{mode}"
-                        shots[key] = run(bank, ids, switch, drive, mode)
+                        shots[key] = run(bank, ids, switch, drive, mode, expanded=expanded)
             data[f"{w}/{sense}"] = dict(source=source, shots=shots)
     return dict(ring=RING, rim=RIM, pilots=PILOTS, routes=ROUTES, data=data)
 
@@ -157,9 +168,10 @@ def experiment():
 if __name__ == "__main__":
     if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
         raise SystemExit("Enable assertions. --record creates a missing archive.")
-    raw = json.dumps(experiment(), sort_keys=True, separators=(",", ":")).encode()
-    file = HERE / "flights.json.gz"
-    if sys.argv[1:] and not file.exists():
-        file.write_bytes(gzip.compress(raw, mtime=0))
-    assert gzip.decompress(file.read_bytes()) == raw
-    print("All 80 flight experiments reproduced.")
+    for expanded, name in ((False, "flights"), (True, "single")):
+        raw = json.dumps(experiment(expanded), sort_keys=True, separators=(",", ":")).encode()
+        file = HERE / (name + ".json.gz")
+        if sys.argv[1:] and not file.exists():
+            file.write_bytes(gzip.compress(raw, mtime=0))
+        assert gzip.decompress(file.read_bytes()) == raw
+        print(name, "reproduced.")
