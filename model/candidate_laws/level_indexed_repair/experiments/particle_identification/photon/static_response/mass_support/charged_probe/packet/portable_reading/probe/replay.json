@@ -1,0 +1,77 @@
+{
+  "id": "two-shop-packet",
+  "title": "What does the same delivery cost after a return?",
+  "rows": [
+    "OW-01"
+  ],
+  "preparation": "One grant brings a prepared packet to X. It pays Y, which pays X back. Buyers on separate copies can test each stage without disturbing the original flight.",
+  "scope": "Local paid work, tested against two proposed integer readings. Identifying an electric charge in electron units requires a separate calibration.",
+  "frames": [
+    {
+      "label": "Price two deliveries on one copy",
+      "substrate": "Give Y a grant for its next job. X can spend anything that reaches it. Buy two deliveries from X to its exterior neighbour, paying only when X refuses a job.",
+      "observer": "On the positive packet the buyer pays four grants at each of the three cuts. The two negative packet preparations have the same bills.",
+      "clock": "The cuts are X and Y's receipt counts (1,0), (1,1) and (2,1).",
+      "reading": "The combined purchase saves one grant throughout the exchange.",
+      "values": [
+        {
+          "label": "Blank",
+          "value": "5"
+        },
+        {
+          "label": "Three bills",
+          "value": "4 / 4 / 4"
+        },
+        {
+          "label": "Joint purchases",
+          "value": "216"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "See where the saving is held",
+      "substrate": "On separate copies buy X's first delivery to the exterior and see whether Y's first paid job reaches X.",
+      "observer": "After the real return, X saves two grants. The buyer loses the receipt from Y, giving the same one-grant total. Asking for delivery to Y changes the combined bill.",
+      "clock": "The changed contract is tested at the same three receipt cuts in the original flight.",
+      "reading": "The exterior purchase realizes one proposed integer assignment on the positive flight. The destination matters.",
+      "values": [
+        {
+          "label": "X saving",
+          "value": "2"
+        },
+        {
+          "label": "Y receipt change",
+          "value": "-1"
+        },
+        {
+          "label": "Bills for the other destination",
+          "value": "3 / 6 / 6"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Match every holding and change the payer",
+      "substrate": "From the middle cut give one grant directly to X, or give it to Y and let Y pay X once. The holdings at all stations agree afterward.",
+      "observer": "Every named X job has the same price on the two copies. Y can pay X immediately on the direct copy and needs two grants on the genuine return copy.",
+      "clock": "X can also distinguish its second receipt from the directly funded copy on its own clock.",
+      "reading": "The exterior bill detects the used Y door even with matched funding and holdings. The probe measures a work response.",
+      "values": [
+        {
+          "label": "Y to X direct",
+          "value": "0"
+        },
+        {
+          "label": "Y to X after return",
+          "value": "2"
+        },
+        {
+          "label": "Joint bills",
+          "value": "3 / 4"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

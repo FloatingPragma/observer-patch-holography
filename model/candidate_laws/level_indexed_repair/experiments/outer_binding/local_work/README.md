@@ -27,3 +27,5 @@ For extra turns away from the guide ends and the fixed −4 pocket, switching on
 Run `python3 -IBS read.py` to verify the [paired books](books.json.gz), the work budgets and the [replay](replay.json). With the candidate’s NumPy environment, `python3 -IB acquire.py` reproduces both physical mountings.
 
 [Play the observer records in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=localized-turn-work)
+
+A matched return changes arrival counts up to six contacts away. With the fourth counter withheld, the first three distinguish the guide prediction from an inverse-distance profile on an equally spaced ruler. [Receiver measurements](remote_counts/README.md)

@@ -1,0 +1,25 @@
+# Two distant work counters read the split at X and Y
+
+**Two physical choices of exterior counter gave opposite answers about where the signed work was after the same return.** When both counters were calibrated to one unit for a grant at X, the first gave \((2,-1)\) at X and Y and the second gave \((-1,2)\). Each measured one unit for the whole pair. The outward transfer tells the readings apart. Only the first counter measured the independently specified zero crossing at that earlier event. [Original two assignments](../../portable_reading/README.md) · [Closing and conversion books](books.json.gz)
+
+### 2a and 2b · What was counted
+
+On the original positive flight from 33358336, X is 33360896 and Y is 32674305. Take fresh copies when X first receives the travelling grant, when Y receives it from X, and when X receives it back. At each cut close X alone, Y alone and both together. Pay through a prescribed final door, buying the grants necessary to end with one resident and the same next door as a separately closed quiet bypass. Count every payment leaving the chosen region and subtract the grants supplied there. The receiver confirms each issued ticket. A fresh one-grant bid confirms the final stock and next door at each closed site. Both choices of final exterior door, either order for paying the pair, and a direct replacement grant at X give the same net bills. The original unmarked flight prefixes match the [earlier receipts](../../README.md) exactly.
+
+A second mounting converts each difference between bills into actual receipts at twelve distant catchers. Cancel identical admissions and deliveries, fund the positive and negative parts on separate copies at the indicated stations, and let the twelve interior workers spend until their ready doors are restored. Each converted science bill uses 770 grants per unit of its source recipe. A separate calibration of the six exterior forwarders uses 2,310 per unit. The far catchers keep their receipts throughout each program. The six ring calibrations also agree with the *original* one-at-a-time launches, which allowed each grant to clear individually. [Acquisition](acquire.py) · [Independent book reader](read.py)
+
+The first meter counts both catchers beyond branch 3 positively and those beyond branch 5 negatively. The second weights the six catcher pairs by \((2,-2,-2,1,0,1)\), selected using the earlier calibration to give Y three times X’s gain. Separate calibration at X gave 224 and 56 signed counts per 770 grants. These set the units in the table.
+
+| X and Y receipt credits | Net local bills in units of grants at X and Y | First meter, X and Y | Second meter, X and Y |
+| --- | --- | --- | --- |
+| 1, 0 | \(e_X,\ 0\) | \(1,0\) | \(1,0\) |
+| 1, 1 | \(e_X-e_Y,\ e_Y\) | \(1,0\) | \(-2,3\) |
+| 2, 1 | \(2e_X-e_Y,\ e_Y-e_X\) | \(2,-1\) | \(-1,2\) |
+
+### What follows for an electric interpretation?
+
+For *any* stationary additive exterior work meter with unit gain at X, call its gain at Y \(t\). The measured bills give successive enclosed readings of one. At Y the individual readings are \(0,t,t-1\). A zero outward reading therefore forces the final split \((2,-1)\) throughout this class. A proposed zero outward crossing followed by a \(-2\) return misses at least one of the two local Y readings by **1½ units**, since \(\max(|t|,|t-3|)\ge 3/2\). An equal mixture of the two calibrated meters attains the bound. This argument applies to the measured bills at this port. A history-sensitive electric probe could assign different currents to the two arrivals at X. [Finite bound](ReturnReading.lean)
+
+The two other launchers gave different readings in these fixed meters. After rotating the six branches to put each receiving X at the same position, however, both *arms* of each converter have identical twelve individual terminal counts across all three launchers, for all three cuts and all closing choices. Each terminal receives only from its own forwarder. A reader that uses just these payer roles and their receipt counts, even nonlinearly, cannot distinguish the translated signs. The registered charts supply another option. Of the twelve terminals only 33358340 has two possible incoming payers, and only one of these is another terminal, 32670723. At that second observer the original positive source produces 27 receipts and each negative source produces 69 on the first-arrival X bill. This identifies the mounting without assigning an absolute compass direction. Retaining the incoming port numbers changes the result. At the first arrival the 770-grant X payouts contain respectively \((36,358,376)\), \((36,386,348)\) and \((148,246,376)\) receipts in slots 0, 1 and 2 across the terminal panel. The local replacement at X gives the same pattern. This distinction measures where the deposit is read. Choosing a physical electric response that follows the excitation through a common port remains open.
+
+Run `python3 -IBS read.py` to verify the 21 cut panels and 16 conversion programs. Run `python3 -IB acquire.py` to reproduce the record on the two Level 202 collars.

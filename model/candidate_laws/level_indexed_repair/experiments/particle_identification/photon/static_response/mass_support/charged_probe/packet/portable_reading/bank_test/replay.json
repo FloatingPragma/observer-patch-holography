@@ -1,0 +1,36 @@
+{
+  "id": "packet-two-catcher-calibration",
+  "rows": ["OW-01"],
+  "title": "Which charge reading returns with the packet?",
+  "preparation": "On the six-station Level 202 ring, launch 770 single grants at each source. Use the unpulsed packet that starts at 33358336 for the local work and sign comparison.",
+  "scope": "The raw catcher counts and packet clocks are measured. The signed readings compare calibrated terminal weights. An independent electrical response is still needed.",
+  "frames": [
+    {
+      "label": "Predict a held source",
+      "substrate": "For each catcher use the paid totals from the two neighbouring sources and the two restored forwarding turns.",
+      "observer": "For source 32674305 the prediction gives 148 receipts at each of 32674307 and 32674309. Their actual books agree, as do the other ten totals.",
+      "clock": "Each source supplies 770 separately cleared launches. Each flight ends on its own catcher's receipt.",
+      "reading": "The retrospective holdout predicts all twelve counts without an electrical gain.",
+      "values": [{"label":"Launches at held source","value":"770"},{"label":"Each outer catcher's receipts","value":"148"}],
+      "evidence":"read.py"
+    },
+    {
+      "label": "One grant returns",
+      "substrate": "A single released surplus arrives at X, pays Y and returns to X. Work bids locate the spendable unit.",
+      "observer": "Both X and Y read a negative remainder on the return. Two static signed meters agree on the initial +1 at X and on five full calibration totals.",
+      "clock": "At X and Y the three local credit pairs are (1,0), (1,1) and (2,1).",
+      "reading": "One calibration gives final totals (2, −1), the other (−1, 2). Both fit the physical tickets and all local remainders.",
+      "values": [{"label":"Final X,Y on first meter","value":"2, −1"},{"label":"Final X,Y on second meter","value":"−1, 2"}],
+      "evidence":"README.md"
+    },
+    {
+      "label": "Test the outer pair",
+      "substrate": "Use a common signed probe to measure each outer catcher's gain on matched single arrivals. Carry both neighbouring references in the same unit.",
+      "observer": "With the neighbouring references +1 and −1, two absolute terminal gains strictly below 12 would force the first reading.",
+      "clock": "The prediction applies to the same return on X's second and Y's first credits.",
+      "reading": "Moving to an adjacent allowed calibration changes the total outer gain by 24. The boundary case with both gains equal to 12 is realized by an explicit terminal meter. The physical electric probe is open.",
+      "values": [{"label":"Strict per-catcher cutoff","value":"12"},{"label":"Spacing of paired totals","value":"24"}],
+      "evidence":"README.md"
+    }
+  ]
+}

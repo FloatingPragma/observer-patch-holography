@@ -41,6 +41,9 @@ def run():
         "charge/determinant_sweep/screen_survey/determinant/which_path/cards.py",
         "charge/returned_commands/interference/two_copies/read.py",
         "../experiments/particle_identification/photon/static_response/mass_support/charged_probe/packet/portable_reading/read.py",
+        "../experiments/particle_identification/photon/static_response/mass_support/charged_probe/packet/portable_reading/bank_test/read.py",
+        "../experiments/particle_identification/photon/static_response/mass_support/charged_probe/packet/portable_reading/probe/read.py",
+        "../experiments/particle_identification/photon/static_response/mass_support/charged_probe/packet/portable_reading/probe/cards.py",
         "charge/determinant_sweep/screen_survey/return_meter/read.py",
         "charge/determinant_sweep/adjoint/read.py",
         "pair_release/read.py",
@@ -54,6 +57,7 @@ def run():
         "../experiments/outer_binding/guide_modes/cards.py",
         "../experiments/outer_binding/guide_modes/timed/read.py",
         "../experiments/outer_binding/local_work/read.py",
+        "../experiments/outer_binding/local_work/remote_counts/read.py",
         "../experiments/particle_identification/photon/static_response/mass_support/one_grant/three_clocks/return_query/cards.py",
         "../experiments/particle_identification/photon/static_response/mass_support/one_grant/reflection/cards.py",
         "../experiments/particle_identification/photon/static_response/mass_support/one_grant/three_clocks/cards.py",
@@ -114,6 +118,7 @@ def run():
         "../experiments/particle_identification/families/face_returns/bounded_charge/unforced/returns/boundary_drive/reciprocal_work/read.py",
         "../experiments/particle_identification/families/face_returns/bounded_charge/unforced/returns/boundary_drive/reciprocal_work/after_collection/read.py",
         "spin_order/charge_turns/cards.py",
+        "spin_order/charge_turns/ordered_guides/read.py",
         "spin_order/charge_turns/two_apertures/orbit/enclosed/read.py",
     ):
         subprocess.run([sys.executable, "-I", "-B", str(HERE / script)], check=True)

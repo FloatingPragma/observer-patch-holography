@@ -31,3 +31,7 @@ On this preparation, compare a sign-sensitive exterior probe of the combined X,Y
 Run `python3 -IBS read.py` to reproduce the three observer panels and [replay](replay.json) from the previously deposited flights.
 
 [Play the three observer comparisons in the Collider](https://ldc.floatingpragma.ai/?view=openwave&experiment=portable-packet-charge)
+
+The [two-station purchase](probe/README.md) measures one proposed allocation in grant units. The [outer-catcher test](bank_test/README.md) gives the separate electrical calibration that could select an integer allocation.
+
+[Two exterior counter settings](../same_port/closing/README.md) now give both proposed final partitions. Only one also measures the zero outward crossing on this preparation.
