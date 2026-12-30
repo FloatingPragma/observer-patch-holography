@@ -1,0 +1,48 @@
+{
+  "id": "reciprocal-component-work",
+  "rows": ["OW-01", "OW-12", "OW-20"],
+  "title": "Do the five work readings survive a change of detector?",
+  "preparation": "Eight neighbouring Level 202 workers receive one deposit at a time. Exterior catchers collect the outgoing payments and are emptied between deposits. Each worker keeps its door setting and its own issue and receipt records.",
+  "scope": "Two passive work detectors give the same five component readings in one independently calibrated unit. An electric response of the transported products, an electron unit, and a force measurement remain open.",
+  "frames": [
+    {
+      "label": "Calibrate before trying the components",
+      "substrate": "Start with W versus T as a unit candidate. Compare deposits at L and R with two at T to measure the side imbalance. Exchange the roles of the source and receiver in these comparisons.",
+      "observer": "The two reciprocal side readings both give 3/4. On this eight-worker detector, a compensating side exposure with weight 20/53 makes the imbalance zero while W minus T still gives a positive unit.",
+      "clock": "Repeat each deposit recipe to the first return of all working doors at a recipe boundary. Every worker counts its issues on one chosen port per recipe. All three ports give exactly the same count.",
+      "reading": "The components were held out of the calibration. Without the compensating exposure their individual differences from the seven-deposit reference B are 5/14 and −9/14 on this detector.",
+      "values": [
+        {"label": "Reciprocal side readings", "value": "3/4 both ways"},
+        {"label": "Compensating weight", "value": "20/53"},
+        {"label": "Uncompensated components", "value": "5/14, −9/14"}
+      ],
+      "evidence": "PLAN.md"
+    },
+    {
+      "label": "Move one boundary and test the zero",
+      "substrate": "Turn one exterior catcher, A (33360993), into a ninth working station next to R. Apply the first detector's compensation without changing it. Compare UDD with three reference recipes B.",
+      "observer": "UDD reads zero on eight workers but 310/9397 of the local unit on nine. The added station changed the result. Use R as an additional monitor and determine a new setting entirely on the eight-worker detector.",
+      "clock": "The guarded drives make the side imbalance zero and make R issue equally often on both arms. The calibration compares paid local turns on the complete cycles before inspecting the held component readings.",
+      "reading": "Relative to a common positive deposit programme, add 569 at W and remove 475 at L, 10 at R and 84 at T. Each actual programme buys 5,424 deposits. The same two programmes can now be run on either detector.",
+      "values": [
+        {"label": "Old UDD on eight", "value": "0"},
+        {"label": "Old UDD on nine", "value": "310/9397"},
+        {"label": "Deposits per guarded arm", "value": "5,424"}
+      ],
+      "evidence": "GUARD_PLAN.md"
+    },
+    {
+      "label": "Reverse the comparison for all five preparations",
+      "substrate": "On both detector sizes, deliver the guarded reference drive and combine the resulting station readings with the component deposit counts. Then deliver each component recipe itself and read with the same reference weights.",
+      "observer": "The W-minus-T unit is 309 in both detectors. Relative to equal numbers of B recipes, U and D read +2/3 and −1/3. UD reads +1/3, UUD reads +1, and UDD reads 0. Interchanging source and receiver gives the same five values.",
+      "clock": "Each payer's issues match the recipient's tickets. Both guarded arms return their doors after one full recipe. All eight shared stations give the same work differences across the two mounts; the ninth station reads zero.",
+      "reading": "A single setting transfers these particular signed work readings to the changed boundary. The fractions describe the response to paid preparations. Independent coupling to electric probes is still needed to interpret them as charges.",
+      "values": [
+        {"label": "Working reference unit", "value": "309"},
+        {"label": "U, D, UD", "value": "+2/3, −1/3, +1/3"},
+        {"label": "UUD, UDD", "value": "+1, 0"}
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

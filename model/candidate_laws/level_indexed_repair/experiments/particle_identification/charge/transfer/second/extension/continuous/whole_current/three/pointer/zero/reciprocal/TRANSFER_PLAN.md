@@ -1,0 +1,5 @@
+# Calibrate the whole work response with a reference at W
+
+Use eight local port counts for the same reference source W before and after a boundary change. Obtain each count from a complete paid cycle. Withhold the changed attachment, its other neighbours, the source labels of the science trials and their baseline readings from the calibration function. Use the original eight shared contact rosters. Under a boundary change communicating with the interior at one worker, applying the original balance equations to the difference of the reference readings locates that worker. Subtract the measured reference change scaled by the unknown source's work at that worker.
+
+Predict all eight baseline readings on B, U, D, UD, UUD and UDD from their altered-mount readings. Test the R, K and W extensions, including the extension that spoils the six-grant standard. Check a physical two-attachment control at R and W. A calibration claiming one attachment must reject it from the reference alone. The cycle average, domain of possible sources and initial eight-station aperture are part of the calibration.

@@ -1,0 +1,5 @@
+# Carrying the setting across the right boundary
+
+The first experiment exposed a nonzero residual when the mount extends through R. This follow-up uses that known perturbation to choose R as a guard counter. Calibrate its setting using the original eight-worker aperture only. Add one reference deposit at R and two receiving requirements. The side contrast must vanish, and R must see equal work on the two drives. Keep W−T as the independent nonzero unit. Determine the three integer drive coefficients from these measurements before using the nine-worker component records. Apply the same source programmes and receiver weights at both apertures. Predict the unnormalized guarded response at every shared station, zero at the added station, and the five normalized component readings on both.
+
+A common background of deposits makes the signed drive executable locally. Its size may use the known periods of the two fixtures to shorten the run. It cancels in the linear port comparison. Reconstruct each arm independently from the paid receipts. A boundary attached anywhere else, a different detector, or a rotated source requires its own transfer test.
