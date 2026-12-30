@@ -70,6 +70,7 @@ def run():
         "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/read.py",
         "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/chamber/read.py",
         "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/read.py",
+        "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/after_intake/read.py",
         "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/code.py",
         "../experiments/particle_identification/photon/three_apertures/late_choice/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/flank_response/read.py",
