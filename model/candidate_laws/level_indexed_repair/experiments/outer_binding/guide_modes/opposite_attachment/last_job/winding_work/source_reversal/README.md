@@ -23,6 +23,8 @@ After clearance, issue one new grant at 421. In the original setting it pays 486
 
 Install one resident at the predicted science catcher instead of unused 6400. The job travels one extra transfer, to 3415 or 2093. The extra unit of redeemable work moves there. The circuit prices and every probe and detector receipt stay the same. Withhold the original job instead, retaining the four setup purchases. Both launch settings leave the price difference at −3 and allow two payments at 559. [Native acquisition](acquire.py) · [Independent receipt reader](read.py)
 
+**Testing the missed endpoint.** Moving the spectator purchase to 3035 preserved every earlier science and local detector reading. The new probe at 203 paid the forecast neighbour 160 and then finished at 575 after 42 transfers. Only that next payment at 203 was registered on the changed setup. [Held control and complete probe receipts](spare_buyer/README.md)
+
 ## What the final catcher can distinguish
 
 The two launches share their last 105 transfers on 874 and 157 on 878 before capture. Join each working station's four-purchase setup and free-flight records. Exactly 39 stations on 874 and 67 on 878 have different compact payment books. These sets include 195, 203 and 559. The catcher lies outside them, including on the forwarded trials. Closing working balances agree everywhere between launch settings.

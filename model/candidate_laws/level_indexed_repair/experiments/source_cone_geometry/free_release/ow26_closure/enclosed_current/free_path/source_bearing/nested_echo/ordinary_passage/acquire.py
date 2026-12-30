@@ -13,10 +13,12 @@ ARMS = run_path(str(HERE / "forecast.py"))["ARMS"]
 A = LAB["A"]
 
 
-def acquire(opening, trigger, reverse):
+def acquire(opening, trigger, reverse, amount=1):
+    if not isinstance(amount, int) or amount < 1:
+        raise ValueError("The second purchase must admit a positive number of units.")
     funding = Counter([9])
     if trigger:
-        funding[trigger[0]] += 1
+        funding[trigger[0]] += amount
     bank = A["reserve"](opening, funding)
     old_entries = bank.credit + bank.debit
     old_grants = {key: len(seq) for key, seq in bank.funding_log.items()}
@@ -29,7 +31,7 @@ def acquire(opening, trigger, reverse):
                 break
             assert local == signature[:len(local)] and not bank.settled
             bank.advance(limit=1, reverse=reverse)
-        A["advance_reserved"](bank, [home], limit=0)
+        A["advance_reserved"](bank, {home: amount}, limit=0)
     bank.advance(reverse=reverse)
     assert bank.settled and not bank.remaining
     grants = {}

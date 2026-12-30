@@ -11,16 +11,15 @@ PARENT = run_path(str(HERE.parent / "acquire.py"))
 cases = run_path(str(HERE / "protocol.py"))["cases"]
 
 
-def main():
+def run(path, amount):
     if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
         raise SystemExit("Enable assertions. --record stores a new acquisition.")
     opening = PARENT["LAB"]["opening"]()
     arms = {}
     for name, trigger in cases().items():
-        record = PARENT["acquire"](opening, trigger, reverse=False)
-        assert record == PARENT["acquire"](opening, trigger, reverse=True)
+        record = PARENT["acquire"](opening, trigger, reverse=False, amount=amount)
+        assert record == PARENT["acquire"](opening, trigger, reverse=True, amount=amount)
         arms[name] = record
-    path = HERE / "books.json.gz"
     raw = json.dumps(arms, sort_keys=True, separators=(",", ":")).encode()
     if sys.argv[1:] and not path.exists():
         with path.open("xb") as f:
@@ -31,4 +30,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    run(HERE / "books.json.gz", amount=1)

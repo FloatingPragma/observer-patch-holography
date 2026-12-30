@@ -1,0 +1,7 @@
+# Price a mark at 33 on both the gravity and the particle passage
+
+Before opening any sale, use the recorded incoming door from 16 and then the first ordinary clock payment from 52 on the late trigger. The prior local books show the same two receipts before 33's next issue on the 14/2 gravity run and on the 356 and 358 particle references. Make separate copies at this exact cut. Also make a dark copy on 33's first receipt from 16 with no clock admission. The work measurement asks what the mark can buy.
+
+On each of the three preparations predict that the dark copy can buy one immediate job at 54, while the marked copy can buy two, at 54 and then 52. For the same three neighbours in order 54, 52, 16, predict fresh-grant costs of two after the dark receipt and one after the clock receipt. Withdrawing one or both spendable grants after the two receipts should raise this cost to two or three. Admitting one fresh grant at 33 after the dark receipt should reproduce the marked sales and every payee's local sale word, while preserving a different incoming book. Record refusals and the new grants separately.
+
+The preparations and their trigger are supplied. The registered claim concerns a common observer clock mark with an independently measured purchasing value on the same two incident doors, across all three preparations. Its physical period and the identity of the grant used to forward any particular job require additional readings.
