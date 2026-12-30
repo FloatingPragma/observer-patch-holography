@@ -19,6 +19,8 @@ Station names in the table show the last six digits of their common Level 202 ad
 
 The six independent range purchases also test whether these turns fit a single flat-space orbit about C at any speed. Both launchers fail that test on this work ruler. [Orbit-plane test](PLANE.md)
 
+[Two launchers now date the free return](flight_clock/README.md) on their own motors. On [the three-station measurement](leg_times/README.md) the first released transfer at …788043 has the same local issue and arrival histories as the independently funded outward radar transfer. The unit has a calibrated travel-time ratio on that leg under repeatable local phase. Its identification as a massive body released from rest would require independent evidence about both the body and the speed of the radar signal.
+
 [Prospective protocol](PLAN.md) · [Signed local books](books.json.gz) · [Receipt reader](read.py) · [Native acquisition](acquire.py)
 
 From this directory run `python3 -ISB read.py` for the standard-library check. With the reference simulator’s NumPy environment run `python -IB acquire.py` to reproduce the uncompressed archive exactly. The archive SHA-256 is `910eb292bd2f294192673d9409bf99f9462b0823a74e097f70fe1b5d932195b0`.
