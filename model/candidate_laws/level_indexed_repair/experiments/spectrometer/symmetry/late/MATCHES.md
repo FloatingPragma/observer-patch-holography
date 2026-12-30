@@ -71,7 +71,9 @@ the final blocks. Bea misses two, in different words. On Level 1
 both read all 528 letters. They agree wherever both have an entry.
 These are selected examples, with shared prefixes. The laboratory
 supplies the boundaries. No observer clock for finding them has
-been established.
+been established. The [three-book comparison](UNCUT.md) removes the
+boundaries with one additional observer and recovers both
+previously incomplete words.
 
 For this **finite** test a deterministic memory of seven values
 is necessary and sufficient to calculate the two proposed return

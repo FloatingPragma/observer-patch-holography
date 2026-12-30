@@ -156,6 +156,53 @@ def test_marked_intervals_allow_a_seven_value_reader():
     assert check["register"](["B", None, "A"]) is None
 
 
+def test_no_grant_clock_or_boundaries_needed():
+    """Cross-check withheld receipts and the previous witnesses without cuts."""
+    uncut = run_path(str(ROOT / "uncut.py"))
+    raw = gzip.decompress(uncut["ARCHIVE"].read_bytes())
+    assert sha256(raw).hexdigest() == "61e778d29cf08cdbddc81dd1435db80853aef1da0c97f70773aaa89abd33168b"
+    for (level, _, mode), count, errors, exact in uncut["verify"](raw):
+        assert exact == (mode == "three")
+        if exact:
+            assert (count, errors) == (32, {})
+        elif mode == "matched":
+            assert errors == {"broken": (25, 27, 25)[level]}
+            assert count + errors["broken"] == 32
+        else:
+            assert errors["partial"] > 0
+
+    # The matched control has identical traffic totals on every observed slot.
+    totals = {}
+    for (level, priority, mode), links, books, truth, _ in json.loads(raw):
+        if mode == "two":
+            continue
+        row = [Counter(x & 7 for x in bytes.fromhex(b)) for b in books]
+        assert totals.setdefault((level, priority), row) == row
+        if mode == "three":
+            changed = bytearray.fromhex(books[0])
+            idx = next(j for j, x in enumerate(changed) if (x & 7) == links[0][1])
+            changed[idx] ^= 8
+            with pytest.raises(AssertionError):
+                uncut["read"](links, [changed.hex(), *books[1:]])
+
+    previous = run_path(str(ROOT / "matches.py"))
+    recovered = 0
+    for (level, seed), warm, blocks, _, arms, _ in json.loads(gzip.decompress(previous["ARCHIVE"].read_bytes())):
+        a = previous["books"]["prepare"](level, seed=seed)
+        workers = [u for u in range(a.sink) if a.active[u]]
+        keep = [workers.index(u) for u in (0, *a.near[0, :2])]
+        links = uncut["chart"](a)
+        for word, sections in arms.items():
+            logs = ["".join(row[j] for row in warm + sections) for j in keep]
+            contacts, errors = uncut["read"](links, logs)
+            assert not errors
+            letters = "".join(x for _, x, _ in contacts)
+            assert letters == "AABB" * ((len(warm)-1)//4) + word + "AABB" * blocks
+            assert previous["register"](letters) == previous["power"](word) % 7
+            recovered += 1
+    assert recovered == 67
+
+
 def test_pulse_reader_runs_without_site_imports_from_other_tests():
     face = ROOT.parents[2] / "particle_identification" / "propagation" / "paid_returns" / "sign"
     subprocess.run([sys.executable, "-IB", str(face / "face.py")], check=True)

@@ -12,6 +12,11 @@ We asked for a sign **after** the commands ended. We let the experimenter
 choose which sign to ask for at that point. All readings here are local
 counts or agreed contacts. No visit duration or proper time is supplied.
 
+[Three observers can recover the full order](UNCUT.md) by
+matching each payer's spending to Ada's incoming receipts.
+That comparison works even after stripping the laboratory's
+timing marks from their books.
+
 [Plan](PLAN.md) · [Proof and doublet prediction](BOUND.md) ·
 [Extra memory test](FRAMES.md) · [Equal frames and the seven-value control](MATCHES.md) ·
 [Earlier three-port test](../../../particle_identification/propagation/paid_returns/sign/FACE.md)
