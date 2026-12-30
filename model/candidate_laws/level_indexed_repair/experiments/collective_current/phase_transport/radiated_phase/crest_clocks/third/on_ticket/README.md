@@ -27,6 +27,8 @@ Require each observer to count receipts from one fixed neighbour. On the complet
 
 On the calibration record the R period t lies strictly between 271/272 and 272/271 in F units. Requiring a common offset and rate on **all twelve** settings gives **272/273 < t < 282/281**. The choice t = 1, b = 1/2 works even allowing a minimum crossing time of 1/8 on the F–R link. These are possible clock descriptions of the same partial orders. The orders leave the phase and rate underdetermined. An invasive purchase of 48 grants at F after the reports makes this pair incompatible with *any* constant periods on that continuation. Time the original run and price the copies separately.
 
+**Scope of the 17 books.** [Adding 63116 and 63119](outside/README.md) reverses the order twice on the short train in window 55. Uniform clocks at F and R cannot fit that wider record. The following timing bounds use the original panel. R and the buyer can still compare uniform clocks across the wider records.
+
 ### Exactly which travel times fit?
 
 **In F periods, the possible positive durations x outward and y back are exactly x + y < 1.** Assume each direction takes a fixed time on tagged transmissions, including both waits and spacings. Leave the wait between receipt and reply free within the observed order. Other payments can have different durations. This result concerns the 17 enrolled books and affine pilot times.
