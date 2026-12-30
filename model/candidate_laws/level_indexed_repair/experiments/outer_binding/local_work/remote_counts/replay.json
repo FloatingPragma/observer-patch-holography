@@ -1,0 +1,70 @@
+{
+  "id": "remote-return-counts",
+  "rows": [
+    "OW-20",
+    "OW-31"
+  ],
+  "title": "How far does a local return change the arrival count?",
+  "preparation": "Supply the same grants to station +4 on the ordinary 31-station guide. Switch only its side neighbour between returning payments and holding them. Each exterior receiver counts tickets from its own guide station.",
+  "scope": "A source-sensitive arrival profile on complete Level 3 and a bounded Level 202 patch. Guide-contact count supplies the separation coordinate. Physical radial distance, electric force and binding energy remain independent measurements.",
+  "frames": [
+    {
+      "label": "Count the same source dose",
+      "substrate": "Fund each arm in 512 batches of 128. Keep the working doors reached at clearance for the next batch.",
+      "observer": "The first three exterior receivers compare payments from their own adjacent guide stations. Both mountings give the same three excess counts at full dose.",
+      "clock": "Each cut follows 512 locally funded source batches and working clearance. Each receiver reads its own successive credits.",
+      "reading": "These three receivers supply the inputs to the fourth-receiver comparison.",
+      "values": [
+        {
+          "label": "Grants per arm",
+          "value": "65,536"
+        },
+        {
+          "label": "Excess at one / two / three contacts",
+          "value": "1,961 / 749 / 287"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Withhold the fourth receiver",
+      "substrate": "Three neighbouring contacts per worker and the open end of the guide determine a finite recurrence. Incomplete turns allow eight tickets per measured difference.",
+      "observer": "The guide predicts 99–120 more fourth-receiver tickets. Fitting an offset and inverse distance to the first three equally spaced guide positions allows 14–72.",
+      "clock": "Use the same source admission cut on each arm. No clock rate converts a guide step into a radial distance.",
+      "reading": "The fourth catcher records 109 extra payments from its adjacent guide station.",
+      "values": [
+        {
+          "label": "Finite guide / inverse contact distance",
+          "value": "99–120 / 14–72"
+        },
+        {
+          "label": "Side return open / held",
+          "value": "733 / 624"
+        },
+        {
+          "label": "Additional receipts",
+          "value": "109"
+        }
+      ],
+      "evidence": "read.py"
+    },
+    {
+      "label": "Compare near and distant responses",
+      "substrate": "The exterior stations at guide distances five to eight retain their own receipts on the same trains.",
+      "observer": "At six contacts, the receiver counts 107 with the return open and 91 with it held. The contact-six excess exceeds the eight-ticket allowance.",
+      "clock": "All counts close after the same cumulative funding, with the working door settings carried across batches.",
+      "reading": "The count response reaches beyond the local work discount. A charge-sensitive work measurement at independently ranged separations would test a Coulomb potential.",
+      "values": [
+        {
+          "label": "Excess at five / six / seven / eight contacts",
+          "value": "41 / 16 / 6 / 2"
+        },
+        {
+          "label": "Fourth-receiver cross ratio",
+          "value": "0.20137"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}
