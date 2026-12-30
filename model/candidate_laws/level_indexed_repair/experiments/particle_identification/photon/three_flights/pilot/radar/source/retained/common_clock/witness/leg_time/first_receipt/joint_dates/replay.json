@@ -53,6 +53,28 @@
         {"label": "Entries checked", "value": "137,024"}
       ],
       "evidence": "GUIDE_OFFSETS.md"
+    },
+    {
+      "label": "Compare two received clocks on one joined apparatus",
+      "substrate": "At its 437th mark, 1950 pays for an acknowledgement. Its ticket chain reaches R’s 493rd mark, and the reply arrives before 1950’s 1,170th.",
+      "observer": "1950 and R (62742)",
+      "clock": "1950 counts receipts from 1945. R counts receipts from 62737.",
+      "reading": "The archive checks 420 repeating blocks. Finite recurrence bounds the number of 1950 marks between two R endpoints. An exact uniform pattern of two 1950 periods per R period fits the joined records. Individual travel and handling times remain unresolved.",
+      "values": [
+        {
+          "label": "1950’s marks around R’s 493rd",
+          "value": "437 < R493 < 1,170"
+        },
+        {
+          "label": "R intervals in the proved extension",
+          "value": "2,097,152"
+        },
+        {
+          "label": "1950 marks between endpoints",
+          "value": "4,193,572–4,195,036"
+        }
+      ],
+      "evidence": "RECEIVED.md"
     }
   ]
 }
