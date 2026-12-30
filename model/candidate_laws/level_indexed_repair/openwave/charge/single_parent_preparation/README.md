@@ -23,3 +23,5 @@ In four openings a single paid setup contact also sufficed with its recipient he
 This gives singly prepared references for each of the six catchers on this finite experiment, with explicit apparatus changes where necessary. An electric comparison established on such a reference would transfer to the matched catcher under the same local measurement conditions. No run prepares the five gauge modes as physical charged generators or establishes their closure under every admissible separation. A pair of financed deposits is also distinct from a one-electron splitting event.
 
 Run `python3 -IBS read.py` and `python3 -IBS cards.py` for the two archives and replay. With the reference simulator dependencies, `python3 -B acquire.py` and `python3 -B setup.py` reacquire both collars.
+
+The [six-catcher work experiment](pair_totals/README.md) uses six pair totals to predict nine held pairs and tests whether a half-sized mean requires a sharp half.

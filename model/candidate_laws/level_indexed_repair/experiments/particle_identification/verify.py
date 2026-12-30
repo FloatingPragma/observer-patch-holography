@@ -22,6 +22,7 @@ READERS = (
     "energy/rest_pair/optical_x/two_analysers/retained/read.py",
     "energy/rest_pair/optical_x/two_analysers/originals/read.py",
     "energy/rest_pair/optical_x/two_analysers/two_receivers/read.py",
+    "energy/rest_pair/optical_x/two_analysers/two_receivers/site_response/check.py",
     "energy/rest_pair/optical_x/two_analysers/two_receivers/ranging/read.py",
     "energy/rest_pair/optical_x/two_analysers/two_receivers/ranging/extension/read.py",
     "energy/rest_pair/optical_x/incident_burst/recoil_bearing/read.py",

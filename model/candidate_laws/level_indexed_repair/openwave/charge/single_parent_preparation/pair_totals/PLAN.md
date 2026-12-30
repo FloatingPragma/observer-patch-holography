@@ -1,0 +1,7 @@
+# Six pair totals predict nine held readings
+
+Use the earlier two-grant parent at 33363969 and its six numbered outer catchers. Select the lexicographically first opening for each endpoint pair whose journals on disjoint nonsource laboratories match two separately run single-grant launches. Use catcher index triangles (0,1,2) and (3,4,5) to reconstruct six additive readings from the six within-triangle totals. Reserve all nine cross-triangle pairs.
+
+On a separate ordinary copy after each release, offer every catcher exactly one grant toward its first door job and count the jobs actually delivered. Repeat with the offer made only to even-numbered catchers. This second physical intake should give nonconstant totals 0, 1 or 2. Use its six within-triangle totals to predict the nine crossed totals before reading those outputs. Reverse the intake to odd indices as a change of detector. Withhold one parent grant, or both, on matched preparations and repeat the purchases. Repeat both original receiver priorities and both collar widths. Calculate when an electric total or a centre-neutral enclosing measurement on the same products would suffice.
+
+After verifying the held job totals, add one mixed-preparation control using the independently run solo direction reaching each of the two targets for that selected opening. Repeat the all-open job offer after each single grant. Pool the two trials equally and compare their individual readings and total.
