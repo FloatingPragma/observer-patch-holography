@@ -73,13 +73,26 @@ their cards while nobody writes it down, do the notes ever show that nobody wrot
 \end{intuition}
 
 In Observer Patch Holography (OPH) \cite{ophConsensus} the cells of the holographic screen are \emph{native observers}.
-They execute one fixed repair rule and do not think, and the laws are what their repairs leave. This paper asks which
+They execute one fixed repair rule that moves whole units between neighbouring cells. They do not think, and the laws
+are what their repairs leave. This paper asks which
 particles the observers of such a screen can name. A particle is an excitation in the effective field description that
 observers reconstruct from their records, and a unit, a surplus or a shortage of the rule is hardware and no particle. A
 particle physicist would list what exists.
 Observers who hold only records have to ask a smaller question: which differences do their comparisons keep finding? We
 follow that question in eight steps (Figure~\ref{fig:argument}) and then relate the answer to the
-particles of quantum field theory and to earlier models of emergent matter (Section~\ref{sec:qft}). The central step is Section~\ref{sec:pair}. Two neighbouring singles with unlike charges
+particles of quantum field theory and to earlier models of emergent matter (Section~\ref{sec:qft}).
+
+\paragraph{Words used below.} A cell holds a whole number of units, its \emph{load}. A cell with load \(0\) is
+\emph{empty}, also called a \emph{vacancy}, a cell with load \(1\) is a \emph{single} and one with load \(2\) a
+\emph{double}. Two neighbouring cells meet across a \emph{seam}. Most theorems concern the \emph{labelled code}, a
+declared repair in which the unit of a single sits at one of five \emph{levels}, three of \emph{colour} and two
+\emph{weak}, each with a declared charge, and every seam notes the charge that crossed it (Section~\ref{sec:carry}). A
+tag says how we know a statement (Section~\ref{sec:the-model}): \tagProved\ marks a proof, \tagRecorded\ a reading of
+the law's own records, \tagPrepared\ one on a prepared history, \tagSupplied\ a piece put in by hand and \tagOpen\ an
+open link. A label such as R29 names a run in the register of runs of the executable-model paper \cite{ophExecutable}.
+Records of prepared experiments outside that register are linked from their tags.
+
+The central step is Section~\ref{sec:pair}. Two neighbouring singles with unlike charges
 evolve without being read. The two histories \emph{never traded} and \emph{traded and traded back} then combine as
 amplitudes, and the pair keeps a rhythm that a single unread copy of the order destroys. The rhythm slips a little at each
 visit because the two charges differ, and this slip lets the second neighbour read off how many visits have passed.
@@ -117,7 +130,7 @@ every later visit (Theorem~\ref{thm:pair}), and the rhythm tells how long the pa
   (Theorem~\ref{thm:birth}). Conservation leaves no other pair. \tagProved};
 \node[step, below=of c] (d) {\textbf{4.\ Under a fair rule a single that cannot be evened out moves} by a coin and takes
   its card along (Proposition~\ref{prop:move}). \tagProved};
-\node[step, below=of d] (d2) {\textbf{5.\ On loads alone a strict pair removes a vacancy and a double together, and an
+\node[step, below=of d] (d2) {\textbf{5.\ On loads alone a vacancy and a double even out into two singles, and an
   excess of one kind lasts} (Proposition~\ref{prop:loads}). \tagProved};
 \node[step, below=of d2] (e) {\textbf{6.\ Two unlike charges that trade unread never look like a pair whose order was copied
   once, and the partner dates the signal} (Theorems~\ref{thm:pair} and~\ref{thm:date}). \tagProved};
@@ -127,9 +140,9 @@ every later visit (Theorem~\ref{thm:pair}), and the rhythm tells how long the pa
   whole} (Theorem~\ref{thm:classes}, Proposition~\ref{prop:colour}). With a supplied spin, every pattern is a fermion
   (Proposition~\ref{prop:statistics}). \tagProved};
 \node[step=ophfail, below=of f2] (g) {\textbf{On the repair law} (Sections~\ref{sec:repairlaw} and~\ref{sec:open}).
-  On the rule alone one unit more at the standard opening travels as a conserved count with a forecast stamp that a
-  neighbour reads in its own book, and within one settlement two sets of readers with no common home follow one
-  shortage. \tagRecorded[R29, R30]\ The count persists until it is absorbed, and two separated captures replace twice
+  On the rule alone one unit more at the start travels as a conserved count, and a neighbour reads in its own records
+  the clock reading forecast for it. Within one run two groups of observers with no home in common follow one moving
+  shortage of units. \tagRecorded[R29, R30]\ The count persists until it is absorbed, and two separated captures replace twice
   the work of one. \tagPrepared[R59, R60]\ Identity through a meeting, the species, the inertia of a moving body, a
   frequency, a detector response, an electric charge, a spin, a family and light are open. \tagOpen};
 \foreach \u/\v in {a/b,b/c,c/d,d/d2,d2/e,e/f,f/f2,f2/g} {\draw[oph arrow] (\u)--(\v);}
@@ -140,14 +153,6 @@ Steps 4 and 5 concern a fair repair of loads alone.}
 \end{figure}
 
 \input{tex_fragments/THE_MODEL.tex}
-
-\paragraph{Where the executable model enters.} The theorems ask of the repair law a localized difference that observers
-keep recognizing, with a calibrated energy and a detector response. On the rule alone one unit more at the standard
-opening travels as one unbranched chain of extra payments with a forecast stamp, and within one settlement two sets of
-readers with no common home follow one shortage through thirty neighbourhoods \cite{ophExecutable}
-\tagRecorded[R29, R30]. The extra count persists until it is absorbed, and rest work on one anchored standard is
-additive \tagPrepared[R59, R60]. The response of particle detectors is supplied, and Section~\ref{sec:repairlaw} names
-the readings that are open.
 
 \section{An excitation is a difference that comparisons keep finding}
 \label{sec:excitation}
@@ -586,7 +591,7 @@ repair changes, so no sequence of repairs turns a sphere with \(n_2\neq n_0\) in
 In the repair law the homes hold counters that are all alike. A home with more than one pays one through the gateway its
 hand shows, and both homes write the payment in their notebooks. Nothing is printed on a counter, and swapping which
 counter leaves a home changes no notebook. What the notebooks can follow is a difference. Settle the same sphere twice,
-the second time with one counter more at Ada's home. The second set of notebooks holds one chain of extra payments, each
+the second time with one counter more at the home of one observer, Ada. The second set of notebooks holds one chain of extra payments, each
 with a clock reading that was forecast before the run. The extra counter is hardware and no particle. A particle would
 be an excitation in the field description that observers build from such records, with a species, an inertia and a
 detector response of its own, and those readings are open.
@@ -598,11 +603,13 @@ detector response of its own, and those readings are open.
 \paragraph{The law.} The project looks for the unifying repair law, with which observers reconstruct exactly our Universe.
 The repair law of OPH (Section~\ref{sec:the-model}) is the reference candidate in that search \cite{ophExecutable}. The
 records of this section are those of the rule alone unless a sentence names the sketch. In the executable form of the
-law a home runs the rule in two registers, and the \emph{standard opening} gives every working register four units and
-fixes the hands, the collectors and the priority among payments that arrive together \tagSupplied. The screens are
-complete spheres and one bounded region of the sphere of size \(202\), the \(3{,}226\) homes within \(50\) contacts of
-Ada's home, with an edge that keeps every unit that reaches it. The runs on other bounded preparations of that sphere
-are marked bounded Level~\(202\).
+law a home runs the rule in two \emph{registers}, each with its own stock, hand and journal, and the registers of a
+home that is no collector are \emph{working}. The \emph{standard opening} gives every working register four units and
+fixes the hands, the collectors and the priority among payments that arrive together \tagSupplied. Its observer
+\emph{Ada} sits at home \(0\), and \emph{Bea} is her neighbour. A \emph{settlement} is one run from its opening until
+the payments end. The screens are complete spheres and the \emph{bounded region} of the sphere of size \(202\), the
+\(3{,}226\) homes within \(50\) contacts of Ada's home, with \(6{,}426\) working registers and an edge that keeps every
+unit that reaches it. Other preparations of that sphere are named where they occur.
 
 \paragraph{Which premises the records bear on.} The theorems of this paper read totals on rims and rates at counted
 visits, so they need journals that every observer shares and nobody revises. On the repair law a record is never
@@ -611,13 +618,13 @@ stocks, hands and gateway counts are the same for every order of work (the theor
 counts for every order of work'' of the executable-model paper \cite{ophExecutable}) \tagProved. With the standard
 opening on the complete sphere of size \(0\), which has \(20\) homes, all \(3{,}070\) debits between working registers
 match their credits \cite{ophExecutable} \tagRecorded[R1]. Row OPH-01 of the scorecard asks for such a shared history, and
-agreement on all overlaps of patches and under refinement (row A2) is open. Theorem~\ref{thm:gauss} needs every transfer
+agreement on all overlaps of patches and under refinement is open. Theorem~\ref{thm:gauss} needs every transfer
 written on the seam it crosses. A payment is written at both ends of its contact, so on any region the change of stock
 is what entered less what left
 (\leanref{ObserverPatchHolography/PayRule/RegionBalance}{balance\_\allowbreak{}run\_\allowbreak{}books}) \tagLean. In \(88\) settlements that open with one unit at every working register and
 one more at each of two registers, on the complete spheres of sizes \(1\) and \(2\) and on the bounded region, a
 conserved signed amount read from the common content of a payment is a multiple of the count of payments, by the balance
-at one relay and an induction along the payments \cite{ophExecutable} \tagRecorded[R31]\ \tagProved. This balance counts payments. Its electric calibration remains open \tagOpen. The group of Section~\ref{sec:classes} needs a faithful
+at one relay and an induction along the payments \cite{ophExecutable} \tagRecorded[R31]\ \tagProved. This balance counts payments. Its electric calibration is open \tagOpen. The group of Section~\ref{sec:classes} needs a faithful
 response of the twelve ports. The installed response is supplied, and the theorem ``Twelve answers are the Standard
 Model algebra'' of the gauge paper gives \(\mathfrak u(1)\oplus\mathfrak{su}(2)\oplus\mathfrak{su}(3)\) for that
 instrument \cite{ophGauge} \tagProved. No record of a running law shows it acting on a content that observers follow, so
@@ -631,19 +638,19 @@ exceed those of the first by one unbranched chain from Ada's home to a collector
 the executable-model paper \cite{ophExecutable}) \tagProved. With the standard opening on the complete spheres of sizes
 \(0\), \(1\), \(2\) and \(4\) and on the bounded region, every payment of the chain shows the contact and the payer's
 clock reading that were forecast from the first settlement \cite{ophExecutable} \tagRecorded[R29]. On the bounded region the
-chain has \(145\) payments by \(71\) payers, and Bea, a neighbour of Ada, reads at her own credit \(1{,}892\) the
-forecast stamp, Ada's credit \(1{,}914\) \tagRecorded[R29]. With Ada's opening hand turned by one the chain stays and the
+chain has \(145\) payments by \(71\) payers, and Bea reads at her own credit \(1{,}892\) the forecast clock reading,
+Ada's credit \(1{,}914\) \tagRecorded[R29]. With Ada's opening hand turned by one the chain stays and the
 forecasts miss on all five screens \tagRecorded[R29]. On the complete sphere of size \(1\), in \(96\) of \(108\) openings
 that vary the hands, the priority and the funding of Ada's home, Bea certifies from two direct messages and with no
 reference run how many units Ada's home opened with above the supplied background \cite{ophExecutable} \tagRecorded[R29].
-From a common settled cut, the extra payments of a run with one admission more form one causal path that carries
+From a common settled cut, the extra payments of a run with one unit admitted more form one causal path that carries
 exactly one count on every causal cut, at one register, on one payment or collected (the corollary ``The path of one
 additional payment count'' \cite{ophExecutable}) \tagProved. Every extra payment has to be funded by the one extra
-unit, so the count cannot spread out. On bounded Level~\(202\) one unit more beside a flight in progress gives
-\(1{,}554\) extra tickets in one chain. On the complete sphere of size \(4\) one released grant travels \(1{,}835\) to
-\(1{,}839\) paid contacts to one catcher, where one grant then buys a task that it does not buy with the source off.
-A vacancy on the path stops the flight after \(920\) payments, and one grant there resumes the other \(919\)
-\tagPrepared[R59]. This persistence follows from the matched ledger in every preparation, and the species, a
+unit, so the count cannot spread out. On the bounded region one unit more beside a released unit in transit gives
+\(1{,}554\) extra payments in one chain. On the complete sphere of size \(4\) one released grant travels \(1{,}835\) to
+\(1{,}839\) paid contacts to one \emph{catcher}, the register where it comes to rest, where one grant then pays for a
+\emph{task}, a specified payment at a witness home, that it does not pay for with the source off. A vacancy on the path
+stops the travelling unit after \(920\) payments, and one grant there resumes the other \(919\) \tagPrepared[R59]. This persistence follows from the matched ledger in every preparation, and the species, a
 phase and a free dispersion of the count are open \tagOpen.
 
 \paragraph{Within one settlement.} With the standard opening on the bounded region and on the complete sphere of size
@@ -655,27 +662,30 @@ relay of alike units fits all of these records, and a plain interruption of the 
 particular unit has to travel: every book stays the same if a unit that arrives stays at its home and another unit pays
 on \tagModel.
 
-\paragraph{Where does a conserved reading stay?} A payment \(u\to v\) changes stock weight by \(q_v-q_u\).
-Add \(q_u-q_v\) to the hand reading at \(u\). Its return after three payments requires
-\(3q_u=\sum_{u\to v}q_v\). Over the reals both extrema propagate to the common collector, so all weights
-agree (\lirref{experiments/particle_identification/charge/Charge.lean}{\lean{real\_charge\_uniform}}) \tagLean. By the
-same full turn every additive real reading fixed by the pooled collection and the later response gives a grant the same
-value at every site: matched substitutions at every site of the complete sphere of size \(0\) give the same response,
-an unequal one changes it in \(37\) of \(37\) controls, and the \(326\) boundary payers of bounded Level~\(202\) fix
-coefficient one at all \(6{,}426\) working registers \tagPrepared[R61]. On the matter code of the gauge paper no charge is
-an odd half of the unit, and a charge is whole exactly at zero colour residue, as in Corollary~\ref{cor:units}(b)
+\paragraph{Where does a conserved reading stay?} Give every register \(u\) a weight \(q_u\). A payment \(u\to v\)
+changes the weighted stock by \(q_v-q_u\). Add \(q_u-q_v\) to a reading kept at the hand of \(u\). Its return after
+three payments, one through each gateway, requires \(3q_u=\sum_{u\to v}q_v\). Over the reals the largest and the
+smallest weight both reach the common collector, so all weights agree (\lirref{experiments/particle_identification/charge/Charge.lean}{\lean{real\_charge\_uniform}}) \tagLean. By the
+same full turn every additive real reading fixed by the units the collectors receive together and by the later payments
+gives a grant the same value at every site. Three grants at a site and one at each of its three neighbours give the same
+response at every site of the complete sphere of size \(0\), an unequal substitution changes it in \(37\) of \(37\)
+controls, and the \(326\) paying registers at the edge of the bounded region fix coefficient one at all \(6{,}426\)
+working registers \tagPrepared[R61]. On the matter code of the gauge paper no charge is
+an odd half of the unit, and a charge is whole exactly when its colour number is a multiple of three, as in Corollary~\ref{cor:units}(b)
 (\lirref{openwave/ChargeSpectrum.lean}{\lean{no\_odd\_half}, \lean{whole\_iff\_zero\_residue}}) \tagLean. Its
-electric calibration is open, as is a transported current, where a tested clock-stepped Amp\`ere update fails (OPH-07)
-\tagOpen. At size \(202\), weights on \(36\) registers give a conserved sum modulo three.
-The next payments of \(85\) registers distinguish \(0,1,-1\) after settlement. Changing which neighbours pay two
-collectors gives all three readings with the flight fixed \tagPrepared[85 doors].
-In another test, a later inquiry names the donor by the payer on a detector's \(22\)nd credit,
-even when the donor is chosen after capture. Moving the apparatus preserves that detector's entire
-journal where no nonzero conserved sum of this form is supported on the translated \(36\) sites \tagPrepared[donor].
-On \href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/joint/rest_transfer/README.md}{six guides},
-compare one resting resident at the source with a vacancy and fund both preparations alike. At the relay's second receipt
-the extra payable task and the whole signed difference are both there, and both are back at the source when the
-relay first pays a specified third station \tagPrepared.
+electric calibration is open, as is a transported current, where a tested update of Amp\`ere's law stepped on the
+observer's clock fails (OPH-07) \tagOpen. On a prepared sphere of size \(202\), weights on \(36\) registers give a sum
+that is conserved modulo three, and after settlement the next payments of \(85\) registers distinguish the values
+\(0\), \(1\) and \(-1\). Changing which neighbours pay two collectors gives all three values with the path of the
+released unit fixed \lirref{experiments/particle_identification/charge/README.md}{\tagPrepared}. In another test a
+later inquiry names the \emph{donor}, the home that released the unit, from the payer of a detector's \(22\)nd credit,
+even when the donor is chosen after capture. Moving the apparatus elsewhere on the sphere keeps that detector's entire
+journal, also where the moved \(36\) sites support no nonzero conserved sum of this form
+\lirref{experiments/particle_identification/charge/circulation/late/depth/README.md}{\tagPrepared}. On
+\href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/joint/rest_transfer/README.md}{six guides},
+prepared paths, compare one unit resting at the source with none there and fund both preparations alike. At the second
+receipt of a relay home the extra payable task and the whole signed difference are both there, and both are back at the
+source when the relay first pays a specified third home \tagPrepared.
 
 \paragraph{What is supplied.} Funding, hands, contacts, collectors and receipt priority fix the experiment.
 A reference settlement defines a difference. Choosing a track after settlement calls for an independent check by
@@ -1139,7 +1149,7 @@ with \(N\) the number of quanta. \tagConditional[S1--S2]
 \item Under \textup{(S3)} the assignments of a parity to patterns, registers, flux classes and links that every vertex
 respects form a space of \(16\). On states that obey Gauss's law four remain, generated by \((-1)^N\) and the parity of
 the number of coloured quanta, and exactly one of the four is the rotation by \(2\pi\). Under it every pattern is a
-fermion, registers, flux classes and links are bosons, and three quanta on one carrier are odd.
+fermion, registers, flux classes and links are bosons, and three quanta on the five levels of one cell are odd.
 \tagConditional[S1--S4]
 \end{enumerate}
 \end{proposition}
@@ -1458,8 +1468,10 @@ is present and the label is kept, then \(N=0\) for a whole-number label.
 
 \paragraph{Light.} A record travels one contact per payment \tagModel. This bounds causal order. Timing it in
 seconds needs a calibration \tagOpen. On a prepared sphere of size \(202\), one signal through an open shutter
-reduces the local funding needed for a witnessed payment from two units to one. Four other sources give the
-same timing and work readings \tagPrepared[shutter]. A joint test uses two fixed-charge probes from the one-cell
+reduces the local funding needed for a witnessed payment from two units to one
+\lirref{experiments/particle_identification/photon/angular_aperture/work/README.md}{\tagPrepared}. Four other sources
+give the same timing and work readings at one receiver
+\lirref{experiments/particle_identification/photon/crossover/README.md}{\tagPrepared}. A joint test uses two fixed-charge probes from the one-cell
 exterior roster, each linking a left doublet member to a right singlet through the neutral scalar or its conjugate.
 For one common real beam \(aW^3+bB\) in the minimal neutral current, the reduced left-minus-right rate on probe \(i\)
 is \(d^2+2r_i d\), where \(d=(g_Wa-g_Yb)/2\) and \(r_i\) is the right amplitude signed by the weak orientation.
@@ -1468,9 +1480,9 @@ direction \(d=0\). The allowed nonzero \(\lvert6Y_R\rvert\) are \(2,4,6\), so th
 lower doublet member on the left, has \(6Y_R=-6\) and carries the colourless charged-lepton assignment \tagProved.
 The field direction can also be found with \href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/joint/counterforce/Curvature.lean}{one probe}. If the same calibrated mechanical impulse cancels the field
 impulse on both chiral selections, their signed couplings are equal. Their difference is \(\pm d\), hence \(d=0\)
-\tagProved. At one target a ternary sign, calibrated on the paid inventory, survives emission. Opposite signs give
-identical first-pulse interference at matched arrival times \href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/joint/target_sign/transport/interference/retained/README.md}{\tagPrepared[target]}.
-On a ring of six stations the static gain obeys \(xG(x)=1\) at every measured spatial eigenvalue \(x\), which puts all
+\tagProved. At one target home a three-valued sign, calibrated on the paid inventory, survives emission. Opposite signs give
+identical first-pulse interference at matched arrival times \href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/joint/target_sign/transport/interference/retained/README.md}{\tagPrepared}.
+On a ring of six homes the static gain obeys \(xG(x)=1\) at every measured spatial eigenvalue \(x\), which puts all
 coupled weight at zero squared mass if one nonnegative measure of squared mass describes the channel \tagPrepared[R62]. A
 three-valued sign and one payable job reach a disjoint region together, and on a detector with designed gains a
 signed reading and its unit of work stay together through seven payments \tagPrepared[R62]. The static reading is a
@@ -1491,8 +1503,8 @@ two exits fit every record, as two continuations fit where two shortages meet. A
 through the meeting and forecasts one exit would decide between them \tagOpen.
 
 \paragraph{Rest energy.} A rest-phase measurement needs a calibrated clock \tagOpen. Rest work is read without one,
-by the outside grants that a state replaces for one fixed job with the apparatus put back. On bounded
-Level~\(202\) a capture that ordinary service selects and holds replaces one grant at a common receiver, and two
+by the outside grants that a state replaces for one fixed job with the apparatus put back. On another bounded region
+of the sphere of size \(202\) a capture that ordinary service selects and holds replaces one grant at a common receiver, and two
 captures six contacts apart replace two (least grants \(2,1,1,0\) for none, the first, the second and both, and costs
 \(7,6,6,5\) with probes, clock and full restoration), so with the first set to \(511\)~keV the second reads \(511\)~keV and the pair \(1{,}022\)~keV with
 zero excess \tagPrepared[R60]. The four bills give \(E_{AB}-E_A-E_B+E_0=0\) with no composition law assumed
@@ -1500,17 +1512,17 @@ zero excess \tagPrepared[R60]. The four bills give \(E_{AB}-E_A-E_B+E_0=0\) with
 \(511\)~keV is a supplied anchor \tagSupplied, and the species and the inertia of a moving body
 are open \tagOpen. Read as rest energies, whole grants give no lepton spectrum
 \lirref{experiments/particle_identification/energy/rest_pair/SPECTRUM.md}{\tagProved}.
-On prepared rings at levels \(1\) and \(202\), two release orders pair the same four task savings
+On prepared rings on the spheres of sizes \(1\) and \(202\), two release orders pair the same four task savings
 \(1,1,2/3,2/3\) by equal or unequal values
-\href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/joint/exit_charge/return_clock/two_products/order_balance/README.md}{\tagPrepared[ring]}.
+\href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/joint/exit_charge/return_clock/two_products/order_balance/README.md}{\tagPrepared}.
 As stopping energies for balanced recoil against one reference, these give a mass-gap ratio of \(3/2\) \tagProved.
-A later payment can switch the companion's catcher
-\href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/joint/exit_charge/return_clock/two_products/order_balance/late_reference/README.md}{\tagPrepared[ring]}.
+A later payment can switch where the companion unit is caught
+\href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/joint/exit_charge/return_clock/two_products/order_balance/late_reference/README.md}{\tagPrepared}.
 For a photon on free resting targets, three independent comparisons of outgoing reciprocal energies across three incident
 and three outgoing directions determine target mass ratios without numerical angles
 \href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/photon/charged_target/recoil_spectrum/Triangle.lean}{\tagProved}.
-At level \(202\), interpreting three work-price tables as reciprocal energies predicts zero cycle difference on a fourth setting. The target reads one grant
-\href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/photon/charged_target/recoil_spectrum/SERIES.md}{\tagPrepared[target]}.
+At size \(202\), interpreting three tables of task prices as reciprocal energies predicts zero cycle difference on a fourth setting. The target reads one grant
+\href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/photon/charged_target/recoil_spectrum/SERIES.md}{\tagPrepared}.
 Physical scattered energies and guide recoil are open \tagOpen.
 
 \section{What is shown}
@@ -1565,14 +1577,14 @@ observer how often the charge will turn up there.
 and~\ref{sec:third} are declared, and a complete group of cells has to enter such an evolution by a law's own process for
 these patterns to be excitations of a running law. On the repair law every order of independent work under a fixed
 priority delivers the same books (``One history under the lane rule'' \cite{ophExecutable}). One unit more at
-the standard opening travels as a conserved count with a forecast stamp that a neighbour reads in its own book
-\tagRecorded[R29], and within one settlement two sets of readers with no common home follow one shortage
+the standard opening travels as a conserved count, and a neighbour reads in its own book the clock reading forecast for
+it \tagRecorded[R29]. Within one settlement two sets of observers with no common home follow one shortage
 \tagRecorded[R30]. A relay of alike units fits both records (Section~\ref{sec:repairlaw}), and no unit, surplus or
 shortage is a particle. The count persists until it is absorbed, and rest work on one anchored standard is additive
 \tagPrepared[R59, R60]. Identity through a meeting, the species, the inertia of a moving body, a frequency and the
 response of an electric or a gravitational detector are open on the same records, as are a current (OPH-07), matter weights (OPH-08) and an identified particle (OPH-18) \tagOpen. A
 second, independent reading of one difference on both sides of a meeting would show the first. To complete the theory
-the repair law must produce exactly the measured particle spectrum and meet all 31 criteria of the OpenWave comparison.
+the repair law must produce exactly the measured particle spectrum.
 
 \section*{Where to check each step}
 
@@ -1602,15 +1614,15 @@ The installed twelve-port response and the gauge algebra
 \(\mathfrak u(1)\oplus\mathfrak{su}(2)\oplus\mathfrak{su}(3)\) of that instrument (OPH-06) & \tagSupplied, \tagProved &
 \lawref{installed-response}{installed response}, gauge theorem \cite{ophGauge}; the theorem from its dimension
 hypotheses, \leanref{Screen/SMStructureAdequacySurface}{forced\_gauge\_type}\\
-Matched debits and credits; the balance of one count; forecast stamps on a chain; a certified opening surplus
+Matched debits and credits; the balance of one count; forecast clock readings on a chain; a certified opening surplus
 (Section~\ref{sec:repairlaw}) & \tagRecorded[R1, R29, R31] & \lawref{runs}{runs and their domains}\\
 One shortage followed by two sets of readers; later payments that the books force; two differences at one observer
 (Sections~\ref{sec:repairlaw} and~\ref{sec:open}) & \tagRecorded[R1, R30, R38] & \lawref{runs}{runs and their domains}\\
 Three conserved readings and a common payment. Work after a shutter and a matched arrival &
-\tagPrepared & \href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/charge/README.md}{85 doors},
-\href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/charge/circulation/late/depth/README.md}{donor},
-\href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/photon/angular_aperture/work/README.md}{shutter},
-\href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/photon/crossover/README.md}{common receiver}\\
+\tagPrepared & \href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/charge/README.md}{three conserved values},
+\href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/charge/circulation/late/depth/README.md}{donor named after capture},
+\href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/photon/angular_aperture/work/README.md}{work after a shutter},
+\href{\ophrepo/model/candidate_laws/level_indexed_repair/experiments/particle_identification/photon/crossover/README.md}{four sources at one receiver}\\
 A count that persists until it is absorbed; additive rest work; one additive unit at every site; a static channel and
 a carried sign (Sections~\ref{sec:repairlaw} and~\ref{sec:open}) & \tagPrepared[R59, R60, R61, R62] &
 \lawref{runs}{runs and their domains}\\
@@ -1660,7 +1672,7 @@ The supplied pieces of these records, listed in Section~\ref{sec:repairlaw}, and
 \bibitem{ophConsensus}
 B.\ M\"uller, K.\ Xue, J.\ Kim, K.\ A.\ Anirudha, D.\ Matscheko, and J.\ Hill,
 \emph{Reality as a Consensus Protocol: The Fixed-Point Computation That Implements Physics}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2086/paper/reality_as_consensus_protocol.pdf}
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2087/paper/reality_as_consensus_protocol.pdf}
 
 \bibitem{ophExecutable}
 B.\ M\"uller, M.\ Poneder, J.\ Kim, D.\ A.\ Friedman, B.\ de La Fourni\`ere, S.~Norland, and J.\ Greavu,
@@ -1670,7 +1682,7 @@ B.\ M\"uller, M.\ Poneder, J.\ Kim, D.\ A.\ Friedman, B.\ de La Fourni\`ere, S.~
 \bibitem{ophScreen}
 B.\ M\"uller, A.\ Osika, K.\ Xue, B.\ Cassie, B.\ de La Fourni\`ere, and D.\ A.\ Friedman,
 \emph{Twelve-Port Icosahedral Carriers and Native Seam Repair: The Carrier Layer of Observer Patch Holography}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2086/paper/screen_microphysics_and_observer_synchronization.pdf}
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2087/paper/screen_microphysics_and_observer_synchronization.pdf}
 
 \bibitem{rsclasses}
 Pragma Research, \emph{Defect classes are centre classes: classes, reactions and gradings in exact arithmetic},
@@ -1679,7 +1691,7 @@ Pragma Research, \emph{Defect classes are centre classes: classes, reactions and
 \bibitem{ophGauge}
 B.\ M\"uller, M.\ Poneder, A.\ Osika, K.\ Xue, P.\ Nguyen, D.\ Matscheko, and D.\ A.\ Friedman,
 \emph{Standard Model Gauge Structure under Complete-Response and Observer-Transport Premises}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2086/paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf}
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2087/paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf}
 
 \bibitem{wigner1939}
 E.\ Wigner, \emph{On unitary representations of the inhomogeneous Lorentz group}, Ann.\ of Math.\ \textbf{40}, 149--204

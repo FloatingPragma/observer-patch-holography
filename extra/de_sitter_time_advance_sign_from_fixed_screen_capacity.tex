@@ -61,7 +61,7 @@ The largest entropy left to the horizon is then highest when the observer holds 
 \(-\log(1-f)\) when the observer holds a fraction \(f\). So a pulse that leaves the observer can only give states back. Take
 the screen to be the observer's horizon and read its entropy as its area, as in Einstein's theory. The horizon then moves
 outwards, away from the incoming signal. We prove the advance for a round pulse of light in the vacuum case and express its
-size through the count alone. The same fixed count sets the vacuum term that a late observer reads from its horizon,
+size through the count alone. The same fixed count sets the vacuum term that an observer like us reads from its horizon,
 \(\Lambda=12\pi/A\). It lies 1.7 percent below the value of Planck's fit and is in tension with fits to galaxy distances
 and with the distance ladder. With a ruler and a clock, an empty region around the observer is the static patch of de
 Sitter space; whether the observers' own records supply that ruler and clock is open.
@@ -73,10 +73,10 @@ Sitter space; whether the observers' own records supply that ruler and clock is 
 Light that passes the Sun comes back late, and in flat space and around black holes positive energy always delays the
 light that crosses it. Yet an observer in de Sitter space who sends a pulse of light away receives the signals that follow
 sooner. This looks strange only while the horizon is pictured as a fixed place in a container that is the same for
-everyone. Drop the container. The horizon is the edge of what one observer's records can say, and the screen gives that edge
-a fixed number of states, shared with the observer. Think of a shore that moves. A swimmer heading for you from near the
-shore gets a head start when the shore moves out behind them. Energy that crosses a horizon makes it grow: around you that
-means outwards, behind every incoming signal, and around a black hole it means after the signal that tries to leave.
+everyone. Drop the container. The horizon is the edge of what one observer's records can say, and the screen, the
+surface on which the records are written, gives that edge a fixed number of states, shared with the observer. Think of a
+shore that moves. A swimmer heading for you from near the shore gets a head start when the shore moves out behind them.
+Energy that crosses a horizon makes it grow: around you that means outwards, behind every incoming signal, and around a black hole it means after the signal that tries to leave.
 Theorem~\ref{thm:transfersign} proves that the horizon's count can only rise when the observer gives something away, and
 Lean checks it. Theorem~\ref{thm:advance} proves the head start on an exact solution of Einstein's equation. Reading it as
 a time on an observer's own clock holds given a ruler and a clock.
@@ -91,6 +91,8 @@ waiting at its edge, so the signal comes in.}
 \label{fig:glance}
 \end{figure}
 
+Each step carries a tag for its kind of evidence: \tagProved\ and \tagLean\ a written or a machine-checked proof,
+\tagSupplied\ a premise put in by hand, \tagConditional\ a result that holds given the premises it names.
 \begin{enumerate}
 \item A screen has a fixed, finite number \(M_0\) of states. An observer that holds a fraction \(f\) of them lowers the
 largest entropy of the horizon by exactly \(-\log(1-f)\), so it is highest at \(f=0\) (Theorem~\ref{thm:transfersign}),
@@ -107,11 +109,12 @@ a delay. \tagProved
 (Corollary~\ref{cor:count}). \tagProved
 \item A pulse that is not round advances signals on average over all directions (Lemma~\ref{lem:mu2},
 Proposition~\ref{prop:mean}). The shock equation is taken from the literature. \tagSupplied\ On one cell of the screen the
-operator has the signs of the smooth one under two stated premises (Proposition~\ref{prop:spectrum}). \tagConditional[C1, C2]
-\item Under the horizon premise of item~2 the same fixed count sets the vacuum term that a late observer reads from its
-horizon, \(\Lambda=12\pi/A\), with \(w=-1\) in that observer's effective description (Section~\ref{sec:vacuum},
-equation~\eqref{eq:lambda}). \tagLean\ With the two fixed inputs of the model the value lies \(1.7\) percent below that
-of Planck's fit; fits to galaxy distances want a stronger vacuum and the distance ladder a faster present expansion.
+operator has the signs of the smooth one under two premises, C1 and C2 (Proposition~\ref{prop:spectrum}). \tagConditional[C1, C2]
+\item Under the horizon premise of item~2 the same fixed count sets the vacuum term that a late observer, one like us,
+reads from its horizon, \(\Lambda=12\pi/A\), with \(w=-1\) in that observer's effective description
+(Section~\ref{sec:vacuum}, equation~\eqref{eq:lambda}). \tagLean\ With the number of cells, the one input chosen to match
+the sky, and the area of one cell, the value lies \(1.7\) percent below that of Planck's fit; fits to galaxy distances
+want a stronger vacuum and the distance ladder a faster present expansion.
 \end{enumerate}
 
 \paragraph{The puzzles.} Radar echoes that pass the Sun come back late \cite{shapiro1964}, and in Einstein's theory
@@ -122,11 +125,10 @@ which a path integral with an observer's worldline computes a trace over the sta
 the observer's horizon, would need the opposite sign \cite{chenStanfordTangYang2026}. Three questions follow. Why does the
 sign flip? Why do an observer's empty surroundings read as de Sitter space at all? And why is the vacuum term that a late
 observer reads so small, with \(w=-1\) in its effective description? This paper answers them from one premise: the screen
-on which every observer's records are written has a fixed, finite number of states, and its edge is the observer's
-horizon.
+has a fixed, finite number of states, and its edge is the observer's horizon.
 
-\paragraph{Where it belongs in observer patch holography.} In this theory every observer reconstructs a ball of space around
-itself from records on a settled, two-dimensional screen of fixed size, and observers who compare records agree on one
+\paragraph{Where it belongs in observer patch holography (OPH).} In this theory every observer reconstructs a ball of space
+around itself from records on a two-dimensional screen of fixed size, and observers who compare records agree on one
 causal order. This paper derives what a ball with an edge around the observer and a fixed finite screen imply for a signal
 that crosses the edge and for the vacuum term that a late observer reads from its horizon.
 
@@ -138,8 +140,8 @@ that crosses the edge and for the vacuum term that a late observer reads from it
 positions. \tagModel\ The screen as horizon and entropy as area are premises. \tagSupplied\ In the sketch, on a bounded
 region of the sphere of size \(202\), a flat and a positive-\(\Lambda\) description both fit two surveys by four fixed
 stations, with a supplied collector and ruler (Section~\ref{sec:horizon}). \tagPrepared[R15]\ The static patch's ruler and
-clock unit are open. A sideways range with an independently calibrated clock would supply them, and three echo delays would
-test the horizon (Section~\ref{sec:vacuum}). \tagOpen
+clock unit are open. A sideways range, a light return timed between stations side by side, with an independently
+calibrated clock would supply them, and three echo delays would test the horizon (Section~\ref{sec:vacuum}). \tagOpen
 
 \section{Sharing a fixed number of states}
 \label{sec:count}
@@ -300,8 +302,7 @@ response fixes the surveyed lengths. \tagSupplied\ A sideways range with a clock
 would replace the ruler and the conversion, and it is open on the law (scorecard rows OPH-09 and OPH-10, elapsed time and
 a common metric). \tagOpen\ Clock rates together with
 light echoes leave only de Sitter space among empty static round regions. \tagProved\ A three-dimensional reconstruction
-with gravity is conditional, and holographic decoding into three dimensions is open. Whether the repair law with nothing
-supplied is the final law, the one that unifies the theory and discharges all premises, is open.
+with gravity is conditional, and holographic decoding into three dimensions is open.
 
 The spacetime paper counts what the boundary of a ball leaves open by its area, at one positive rate \(\eta\) that
 observers agree on as their unit, and Einstein's equation then has \(G=1/(4\eta)\) \cite{ophSpacetime}. We read the
@@ -654,8 +655,8 @@ enormous cancellation. Drop the container. The vacuum term each observer infers 
 if the screen is that horizon, \(\Lambda\) is fixed by the area of the screen. A hard disk of fixed size keeps its
 capacity however many files are written, moved or deleted. With about \(10^{123}\) cells, \(\Lambda\) times the Planck area is
 \(12\pi\) over the number of cells times their area, \(2.8\times10^{-122}\), and one refinement more or fewer changes it by a
-factor of four, so there is nothing to tune. Equation
-\eqref{eq:lambda} follows from the horizon premise and the two fixed inputs of the model, Lean checks \(\Lambda\) from the
+factor of four, so the only choice is the whole number of refinements, made to match the sky. Equation
+\eqref{eq:lambda} follows from the horizon premise and the two inputs of the model, Lean checks \(\Lambda\) from the
 area and \(w=-1\) from a fixed count, and Banks and
 Bousso read the same relation the other way. The value lies \(1.7\) percent below that of Planck's fit, and the comparisons
 below say where it disagrees with other fits.
@@ -668,7 +669,7 @@ horizon of area \(A\) has the radius \(L=\sqrt{A/4\pi}\), and so
 \label{eq:lambda}
 \end{equation}
 \tagLean\ This is the vacuum term in the late observer's effective description, under the horizon premise (the vacuum
-paper's theorem \emph{The count fixes the vacuum}~\cite{ophVacuum}). The two fixed
+paper's theorem \emph{The count fixes the vacuum}~\cite{ophVacuum}). The two
 inputs of the model, the size \(202\) and the area \(P\,\ell_P^2\) of one home with \(P=1.6309682414\), give
 \(A=20\cdot4^{202}\,P\,\ell_P^2=3.52057\times10^{53}\,\mathrm m^2\). Then
 \(L=1.67379\times10^{26}\,\mathrm m\), \(\Lambda=1.070823\times10^{-52}\,\mathrm m^{-2}\) and the vacuum rate is
@@ -678,8 +679,9 @@ change along the chart: the equation of state is \(w=-1\). A count that grew alo
 shrank \(w<-1\) \cite{ophVacuum}. Nothing in this chain can be changed alone:
 one refinement more multiplies the number of cells by four and divides \(\Lambda\) by four.
 
-\paragraph{Where it disagrees with fits of the standard model.} The size is a whole number, and one coarse comparison with
-the sky located it. Galaxy distances and the ages of galaxies put the vacuum rate between \(39.03\) and \(90.97\)
+\paragraph{Where it disagrees with fits of the standard model.} The size is a whole number, the one number of the model
+chosen to match observation, by one coarse comparison with the sky. Galaxy distances and the ages of galaxies put the
+vacuum rate between \(39.03\) and \(90.97\)
 km\,s\(^{-1}\)\,Mpc\(^{-1}\) at \(95\) percent confidence, the size \(202\) gives \(55.27\), and one subdivision more or
 fewer halves or doubles the rate \cite{ophVacuum}. Nothing continuous is fitted, so every finer comparison tests the
 hypothesis, and the comparison with fits of the standard cosmological model is not uniformly good. The central values of

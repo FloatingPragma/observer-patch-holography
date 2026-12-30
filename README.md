@@ -79,12 +79,14 @@ three things about a simple architecture that runs one fixed repair rule.
    agree with measurement, and new predictions are
    [frozen](docs/FROZEN_PREDICTION_LADDER.md) before they are tested.
 
-Two numbers fix the screen, and no comparison with observation adjusts either.
-Split the sphere 202 times and it holds 20 × 4²⁰² ≈ 8.3 × 10¹²² cells and about
-4.86 × 10¹²² bits, each cell with an area of 1.631 Planck areas. If the screen
-is a late observer’s horizon, its radius is 17.7 billion light-years and the
-cosmological constant comes out 1.7 percent below Planck’s fit, with nothing
-fitted. One fewer split halves the radius. One more doubles it. With the
+Two numbers fix the screen. The area of one cell, 1.631 Planck areas, comes
+from the electromagnetic coupling and uses no astronomical data. The number of
+splits is the one input chosen to match the sky. Split the sphere 202 times and
+it holds 20 × 4²⁰² ≈ 8.3 × 10¹²² cells and about 4.86 × 10¹²² bits. If the
+screen is a late observer’s horizon, its radius is 17.7 billion light-years and
+the cosmological constant comes out 1.7 percent below Planck’s fit. One fewer
+split halves the radius and one more doubles it, and either misses the constant
+by a factor of four. With the
 measured matter fraction of 0.3153, a ΛCDM reconstruction then assigns an
 expansion rate of 66.79 km/s/Mpc and an age of 13.92 billion years.
 [The comparisons](docs/EMPIRICAL_STATUS.md#the-cosmos-from-the-size-of-the-screen)
@@ -440,8 +442,10 @@ Three things speak for the hypothesis.
   splits and by the area of one cell, which the electromagnetic coupling fixes as
   the one fixed point of a declared chain. That capacity bounds every
   observer's world. Read as the horizon, it makes the cosmological constant 12π
-  divided by its area. It is tiny because the screen is large, and one split more
-  or fewer misses it by a factor of four, so there is nothing to tune. Galaxy
+  divided by its area. It is tiny because the screen is large. The number of splits
+  is the one input chosen to match the sky, and one split more or fewer misses
+  the constant by a factor of four, so the comparison picks a single whole
+  number. Galaxy
   distances from DESI, read with the microwave sky in a flat model with a
   constant vacuum term, ask for 4.3 standard errors more vacuum energy, and
   they are the hardest test of the number.

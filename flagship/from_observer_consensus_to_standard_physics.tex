@@ -125,7 +125,7 @@ each observer reconstructs a three-dimensional space around itself, and that spa
 computation, the rule gives observers who detect that the work has ended with no stop signal, read a hidden clock from
 the traffic around it, and follow a released unit until it is absorbed. If the
 screen is the horizon of a late observer, a screen of about \(10^{123}\) cells of one fixed area gives the cosmological constant
-\(1.7\) percent below the value of Planck's fit, with nothing fitted. Some links are conditional on
+\(1.7\) percent below the value of Planck's fit. Some links are conditional on
 premises that we list. OPH predicts that wherever the chain is complete,
 the world that emerges on such a screen is indistinguishable, for its late observers, from our Universe. Our hypothesis
 is that we are those observers, and that in reconstructing the Universe from our records we are the Universe
@@ -166,8 +166,8 @@ Einstein's equation follow. The puzzles do not come back with them.
 \paragraph{What becomes natural.} Each puzzle gets a plain reason, and each reason is a theorem whose premises are named.
 Nobody finds a true state of rest, because the order in which the cells work leaves no record (Theorem~\ref{thm:one-history})
 and, where the turns of a cell act as rotations of the reconstructed space, they leave one round light cone
-\cite[Theorem~3.11]{ophSpacetime}. Nothing outruns light, because news passes one contact per exchange
-and a journal is a ball (Theorem~\ref{thm:one-history}(b)). Observers who disagree about what happened at the same time agree
+\cite[Theorem~3.11]{ophSpacetime}. Nothing outruns light, because news passes one neighbour per exchange
+and what an observer knows is a ball (Theorem~\ref{thm:one-history}(b)). Observers who disagree about what happened at the same time agree
 about what caused what, because a cause is a record that was read (Theorem~\ref{thm:order}), and a fact is a record that all
 who can compare it agree on (Theorem~\ref{thm:patch-observer}). A measurement has one outcome because it writes a record.
 Before that there are expectations, which obey the Born rule, change by L\"uders' rule when a record is learnt and carry no
@@ -175,7 +175,7 @@ signal, so nothing physical collapses (Theorem~\ref{thm:records}). Space has thr
 is read twice shows its own observers a third (Theorem~\ref{thm:third-direction}). The forces have the algebra
 \(\su(3)\oplus\su(2)\oplus\mathfrak u(1)\) because port responses that are faithful, reversible and closed, with every turn
 of the cell among them, have no other (Theorem~\ref{thm:gauge}), and charges
-come in fixed units because they count what crossed a seam (Proposition~\ref{prop:gauss}). Matter bends space where a
+come in fixed units because they count what crossed an edge between cells (Proposition~\ref{prop:gauss}). Matter bends space where a
 boundary at its entropy ceiling pays for entropy inside with area at fixed volume (Theorem~\ref{thm:trade}). Each observer's space grows around it and
 ends at a horizon, and where it holds nothing but the vacuum a ruler and a clock read it as a static patch of de Sitter space
 (Theorem~\ref{thm:static-patch}). The cosmological
@@ -186,8 +186,7 @@ readings of the same records (Section~\ref{sec:holographic}).
 This paper explains the main hypothesis of OPH and the results that support it, in five parts.
 \begin{enumerate}[label=\arabic*.,leftmargin=1.4em,itemsep=1pt,topsep=3pt]
 \item \emph{Self-reference} (Section~\ref{sec:hypothesis}). A universe whose observers recover its rules from its records, and
-build the machine that runs them, needs nothing outside itself: \(T(U)=U\). Our architecture is a candidate solution, and a
-finite program that meets them shows that the premises of one history and of the gauge theorem hold together.
+build the machine that runs them, needs nothing outside itself: \(T(U)=U\). Our architecture is a candidate solution.
 \item \emph{The architecture} (Section~\ref{sec:architecture}): local repair by one law, global consensus and settling. The
 laws of physics are what it leaves.
 \item \emph{Histories} (Section~\ref{sec:histories}). Observers read out their histories. Under the premises named there
@@ -196,16 +195,19 @@ together they form one causal set.
 \item \emph{The holographic world} (Section~\ref{sec:holographic}). Every observer reconstructs a ball of space around itself.
 Boundaries at their entropy ceiling give Einstein's equation, and in the vacuum case a ruler and a clock read the ball as a
 static de Sitter patch.
-\item \emph{Our Universe} (Section~\ref{sec:cosmos}). The size \(202\) and the area of a cell are fixed inputs. With the screen
-as a late observer's horizon, a premise, the cosmological constant follows with nothing fitted. Records decide every
+\item \emph{Our Universe} (Section~\ref{sec:cosmos}). Its screen is the \emph{sphere of size \(202\)}, the twenty
+triangles of an icosahedron divided into four \(202\) times over. The size is chosen to match observation, the area of a
+cell is fixed by the electromagnetic coupling, and with the screen as a late observer's horizon, a premise, the
+cosmological constant follows. Records decide every
 experiment (Proposition~\ref{prop:records-decide}), and the theorems derive the description that observers form from
 properties of their records, so OPH predicts that, wherever the chain is complete, the world in that sphere is
 indistinguishable, for its late observers, from ours. Our hypothesis is that we are those observers, and that in reconstructing the Universe we are the Universe
 reverse-engineering itself.
 \end{enumerate}
 
-Figure~\ref{fig:chain} shows the chain. Each step uses the steps above it, and each statement carries its kind: part of the
-model, proved, recorded or prepared on a named screen that the law's own repair settled, supplied, or open.
+Figure~\ref{fig:chain} shows the chain. Each step uses the steps above it, and each statement carries a tag for its kind: part
+of the model, proved, with Lean for a machine-checked proof, recorded or prepared on a named screen that the law's own
+repair settled, supplied, or open. A label such as R29 names a run of the executable-model paper.
 Two kinds of things are put in. \emph{The model} is the solution that we propose: the sphere of size \(202\), its cells
 with their ports, and the rule, called level-indexed repair, in the two forms of Section~\ref{sec:the-model}. A proposal has
 no proof. It is run and tried out. \emph{Units} are what observers agree on, as they agree
@@ -217,9 +219,9 @@ make from their records are those of independent instruments, an area survey and
 counter of a source, in any state of motion. It is the natural reading, and its proof belongs to the holographic
 reconstruction. The geometry that ruler and clock give, the vacuum case included, and Einstein's equation as a law of their
 world are conditional on it \tagConditional[ruler and clock]. The other theorems stand on proofs, and the main ones are
-proved here. Where a longer proof or a full record stands in a component paper
-\cite{ophConsensus,ophExecutable,ophMicro,ophGauge,ophParticles,ophSpacetime,ophVacuum}, we name the theorem there and give
-its idea. Each theorem names what the repair law has to supply. Table~\ref{tab:executable-thread} gives the standing of
+proved here. Where a longer proof or a record stands in a component paper
+\cite{ophConsensus,ophExecutable,ophMicro,ophGauge,ophParticles,ophSpacetime,ophVacuum}, we name it there and give
+its idea. Table~\ref{tab:executable-thread} gives the standing of
 each chain on the law, and Table~\ref{tab:supplied} every piece that its experiments supply.
 
 \begin{figure}[p]
@@ -239,18 +241,18 @@ each chain on the law, and Table~\ref{tab:supplied} every piece that its experim
 \chainbox{b}{[xshift=1.5mm,yshift=-0.5mm]h2.south west}{ophnative}{2}{One fair rule.}{Locality, conservation, fairness and a
   written record leave one way to even out a difference. \tagProved}
 \chainbox{c}{[yshift=-3mm]b.south west}{ophnative}{3}{One shared history.}{Repairs that end and join settle alike in every
-  order of work. On the law the payments end, and under fixed priorities every order of independent work gives one history.
+  order of work. On the law the transfers end, and under fixed priorities every order of independent work gives one history.
   \tagLean\ \tagProved}
 \chainbox{d}{[yshift=-3mm]c.south west}{ophnative}{4}{Forces.}{Twelve port responses that are faithful, reversible and closed,
-  with every turn of the cell among them, have the algebra \(\su(3)\oplus\su(2)\oplus\mathfrak u(1)\). On the law an installed
-  instrument meets the four demands, and ordinary payments apply no response. \tagProved\ \tagSupplied\ \tagOpen}
+  with every turn of the cell among them, have the algebra \(\su(3)\oplus\su(2)\oplus\mathfrak u(1)\). On the law a response
+  installed by hand meets the four demands, and ordinary transfers apply none. \tagProved\ \tagSupplied\ \tagOpen}
 \chainbox{e}{[yshift=-3mm]d.south west}{ophnative}{5}{What lasts.}{What repair cannot remove lasts. Charges and forced pairs
-  of a labelled code stay distinguishable. Under the rule alone one extra unit travels as one chain of payments until it is
-  absorbed, over \(1{,}839\) paid contacts on the complete sphere of size \(4\), and the rest work of two captures adds
-  exactly on one supplied anchor. \tagProved\ \tagSupplied\ \tagRecorded[R29]\ \tagPrepared[R59, R60]}
+  of a declared code of charged units stay distinguishable. Under the rule alone one extra unit travels as one chain of
+  transfers until it is absorbed, over \(1{,}839\) transfers on the complete sphere of size \(4\), and two captured units replace
+  exactly twice the outside funding that one replaces, read on one supplied anchor. \tagProved\ \tagSupplied\ \tagRecorded[R29]\ \tagPrepared[R59, R60]}
 \node[head=ophchecked] (h3) at ([xshift=-1.5mm,yshift=-2mm]e.south west) {3\enspace Observers read out their histories};
 \chainbox{f}{[xshift=1.5mm,yshift=-0.5mm]h3.south west}{ophchecked}{6}{A field in two dimensions.}{A patch of observers is an
-  observer, and a history that takes the wave step reads as a quantum field in two dimensions of space and one of time. The
+  observer, and a history that follows a discrete wave equation reads as a quantum field in two dimensions of space and one of time. The
   records of the law admit a field of whole-number flows with a local balance, and a quantum field is open. \tagLean\
   \tagProved\ \tagModel\ \tagOpen}
 \chainbox{g}{[yshift=-3mm]f.south west}{ophchecked}{7}{Quantum rules.}{Chances of records that add up are traces of one state,
@@ -259,7 +261,7 @@ each chain on the law, and Table~\ref{tab:supplied} every piece that its experim
   not commute are open. \tagLean\ \tagPrepared[R49]\ \tagSupplied\ \tagOpen}
 \chainbox{h}{[yshift=-3mm]g.south west}{ophchecked}{8}{One causal set.}{Who read whose record is one order for everybody, and
   each observer keeps its own account of it. With a calibration its counts measure four-volume, one pair in ten is ordered,
-  and caps on the sky carry the Lorentz group. Under the rule alone several geometries fit the books of bounded regions of
+  and caps on the sky carry the Lorentz group. Under the rule alone several geometries fit the records of bounded parts of
   the sphere of size \(202\), and an independent clock unit is open. \tagLean\ \tagRecorded[R4, R28]\ \tagOpen}
 \node[head=ophchecked] (h4) at ([xshift=-1.5mm,yshift=-2mm]h.south west) {4\enspace The holographic world around each observer};
 \chainbox{i}{[xshift=1.5mm,yshift=-0.5mm]h4.south west}{ophchecked}{9}{A ball that grows.}{Counts give each observer nested
@@ -267,7 +269,7 @@ each chain on the law, and Table~\ref{tab:supplied} every piece that its experim
   \tagLean\ \tagProved\ \tagOpen}
 \chainbox{j}{[yshift=-3mm]i.south west}{ophchecked}{10}{The vacuum case.}{A ruler and a clock made of records read an empty
   ball as a static patch of de Sitter space, and with the order they leave one metric. On the law neighbours read a hidden
-  clock from its boundary and returned work gives a ruler. A proper range and an independent clock unit are open.
+  clock from the traffic at its boundary, and work sent out and returned gives a ruler. A proper range and an independent clock unit are open.
   \tagProved\ \tagPrepared[R54, R55]\ \tagConditional[ruler and clock]}
 \chainbox{k}{[yshift=-3mm]j.south west}{ophchecked}{11}{Gravity.}{A full boundary trades entropy for area. Ten balls give
   Einstein's equation, exact at the centre of every observer's ball, and released bodies fall. \tagLean\ \tagProved\
@@ -276,12 +278,12 @@ each chain on the law, and Table~\ref{tab:supplied} every piece that its experim
   font=\footnotesize,anchor=north west] (l) at ([yshift=-3mm]k.south west)
   {\textbf{The premise that awaits a proof.}\enspace The calibrated ruler and clock are those of independent instruments: one
   area survey and one clock read the same events as the counter of the source, in ten states of motion. On the repair law
-  one register of six histories reaches a finite entropy ceiling \tagPrepared[R57]. The ceiling for a proper area at a
+  one of the two registers of a cell holds six histories and reaches a finite entropy ceiling \tagPrepared[R57]. The ceiling for a proper area at a
   fixed proper volume is open, and these instruments are unread. \tagOpen};
 \node[head=ophdeclared] (h5) at ([xshift=-1.5mm,yshift=-2mm]l.south west) {5\enspace The sphere of size 202 and our Universe};
-\chainbox{m}{[xshift=1.5mm,yshift=-0.5mm]h5.south west}{ophdeclared}{12}{Two fixed numbers.}{The size \(202\) and the area
-  of a cell are fixed inputs. With the screen as a late observer's horizon, a premise, the cosmological constant follows with
-  nothing fitted, \(1.7\) percent below the value of Planck's fit. \tagLean\ \tagSupplied}
+\chainbox{m}{[xshift=1.5mm,yshift=-0.5mm]h5.south west}{ophdeclared}{12}{Two numbers.}{The size \(202\) is chosen to match
+  observation, and the area of a cell is fixed by the electromagnetic coupling. With the screen as a late observer's horizon,
+  a premise, the cosmological constant follows, \(1.7\) percent below the value of Planck's fit. \tagLean\ \tagSupplied}
 \chainbox{n}{[yshift=-3mm]m.south west}{ophdeclared}{13}{The hypothesis.}{Records decide every experiment, so wherever the
   chain is complete the world in that sphere is indistinguishable, for its late observers, from ours. We propose that we are
   they, the Universe reverse-engineering itself, and experiment decides. \tagLean}
@@ -289,7 +291,7 @@ each chain on the law, and Table~\ref{tab:supplied} every piece that its experim
 \draw[-{Stealth[length=3mm]},line width=1.1pt,draw=ophdeclared,densely dashed,rounded corners=4pt]
   (n.east) -- ++(0.75,0) |- (a.east);
 \node[rotate=90,font=\sffamily\small,text=ophdeclared,anchor=south] at ([xshift=13.5mm]$(a.east)!0.5!(n.east)$)
-  {\(T(U)=U\): observers of layer 2 recover the rule and build layer 1};
+  {\(T(U)=U\): observers like us recover the rule and build the cells that run it};
 \end{tikzpicture}}
 \caption{The argument in five parts. Solid arrows are steps of this paper. The dashed arrow closes the loop.}
 \label{fig:chain}
@@ -333,19 +335,19 @@ layers of observers appear in this sentence. \emph{Native observers}, layer~\(1\
 think. They execute one fixed repair rule, and the laws of physics are what their repairs leave. \emph{Composite observers},
 layer~\(2\), are patches of very many cells that act as one, inside the world that those laws make. We are among them.
 
-\paragraph{The opening and the runs.} A run of the screen starts from an \emph{opening}, which names the funding of the homes, their hands
-and their collectors. The \emph{standard opening} is defined in \cite{ophExecutable}, and a record below that
-starts from another names its preparation. \tagSupplied\ \emph{The region} is the bounded region of the sphere of size
-\(202\) on which the law runs, \(3{,}226\) homes out to \(50\) contacts from one home with an absorbing boundary. Every
-recorded or prepared statement names its run by its label in the register of runs of \cite{ophExecutable}, as in
-\tagRecorded[R1]. The opening is the first entry of the computation's own account, and
-no observer dates it. Repair then runs until the screen is \emph{settled}, when no home has a payment to make, and it stops
+\paragraph{The opening and the runs.} The cells of the screen are its \emph{homes}. A home holds whole units, and one with
+more than one \emph{pays} a unit to the neighbour that a pointer, its \emph{hand}, shows (Section~\ref{sec:the-model}). A run starts from an \emph{opening}, which gives every home its units and its hand and names
+the \emph{collectors}, homes that keep what they receive. The \emph{standard opening} is defined in \cite{ophExecutable},
+and a record below that starts from another names its preparation. \tagSupplied\ \emph{The region} is the part of the
+sphere of size \(202\) on which the law runs, the \(3{,}226\) homes within \(50\) steps of one home, with an
+absorbing boundary. The opening is the first entry of the computation's own account, and no
+observer dates it. Repair then runs until the screen is \emph{settled}, when no home has a payment to make, and it stops
 by itself. Whatever the observers of the settled screen call a beginning, an age or a size is a number of their own
 reconstruction of the records (Section~\ref{sec:cosmos}).
 
 \paragraph{When the loop closes.} The \emph{account} \(s\) of a sphere is a finite text with the size \(L\), the rule,
 the opening and the priority among payments that arrive together \cite{ophExecutable}. \tagModel\ Write \(R(s)\) for
-the history that it generates, for every home its ordered journal of debits and credits and the records it holds.
+the history that it generates, for every home its ordered journal of payments made and received and the records it holds.
 If \(U=R(s)\) and the observers in \(U\) recover an account \(s'\) and run it, then \(T(U)=R(s')\).
 
 \begin{proposition}[The loop closes]
@@ -367,10 +369,12 @@ at once.
 
 \begin{proof}
 (a) A set of premises that something satisfies contains no contradiction. The repair law is a finite program. Its payments
-end for every opening with a finite stock and a path from every home to a collector, and the final stocks, hands and gateway
-counts are the same for every order of work with the same grants \cite[Theorems~4.1 and~4.2]{ophExecutable}. \tagProved\ Its cell has an installed twelve-port response
-that meets the four demands of Theorem~\ref{thm:gauge} \cite[Proposition~6.1]{ophExecutable}. \tagSupplied\ So one finite object meets both sets of premises.
-(b) holds by the alternating-lane argument for the law in Section~\ref{sec:history} \cite[Theorem~4.3]{ophExecutable}. \tagProved\ (c) is
+end for every opening with finitely many units and a path from every home to a collector, and the final units, hands and
+payment counts of every home are the same for every order of work with the same added units
+\cite[Theorems~4.1 and~4.2]{ophExecutable}. \tagProved\ Its cell carries a twelve-port response, installed
+by hand, that meets the four demands of Theorem~\ref{thm:gauge} \cite[Proposition~6.1]{ophExecutable}. \tagSupplied\ So
+one finite object meets both sets of premises. (b) holds by the argument for the law in Section~\ref{sec:history}
+\cite[Theorem~4.3]{ophExecutable}. \tagProved\ (c) is
 \(T(U)=R(s')\) and \(U=R(s)\). The fair repair
 of Theorem~\ref{thm:fair} is no premise of~(a), since the repair law is its deterministic relative (Section~\ref{sec:rule}).
 \end{proof}
@@ -380,11 +384,12 @@ starts another history under the same rule, and the theorems of this paper hold 
 That observers of layer~\(2\) arise on a sphere of this size and recover
 the account is the content of our proposal. No theorem says that they do, and none is needed for (a) to (c).
 
-\paragraph{What can be recovered from inside.} Where every exchange publishes, a finished journal holds the first reading of every cell
-that a chain of contacts joins to its observer \home{ophConsensus}{Theorem~7.3}{One set of settled journals}. \tagLean\ On the
-repair law a record travels only with a unit, so a book ends where the funding ends, and an observer recovers the part of
-the order that its book holds. On the complete sphere of size \(0\), with \(20\) homes, the rule alone settles the standard
-opening, and all \(3{,}070\) debits between working homes match their credits by contact \cite{ophExecutable}. \tagRecorded[R1]\ Part of an
+\paragraph{What can be recovered from inside.} Where every exchange passes on all records, the finished journal of an
+observer, all that it has heard, holds the first reading of every cell that a chain of neighbours joins to it
+\home{ophConsensus}{Theorem~7.3}{One set of settled journals}. \tagLean\ On the repair law a record travels only with a
+unit, so the records of an observer reach as far as the units travel, and it recovers the part of the order that they
+hold. On the complete sphere of size \(0\), with \(20\) homes, the rule alone settles the standard opening, and each of the
+\(3{,}070\) payments that do not go to a collector is booked alike by payer and receiver \cite{ophExecutable}. \tagRecorded[R1]\ Part of an
 opening can be read back. On the complete sphere of size \(1\), under the rule alone, two direct messages certify
 to a second observer how many units an observer's home opened with above the supplied background, in \(96\) of \(108\)
 trials \cite{ophExecutable}. \tagRecorded[R29]\ The messages do not exclude a second source elsewhere. \tagOpen
@@ -426,7 +431,8 @@ such a demand is made, and they do not show that every law is forced.
 
 \paragraph{What goes in by hand.} Table~\ref{tab:supplied} names every piece that the cited experiments on the repair law
 supply, and a piece is tagged where it is used. The labelled code, the field step and the row of six homes with its
-detectors are instruments of the theorems and no experiments on the law, and the units \(\ell_0\), \(\eta\) and the second
+detectors (Sections~\ref{sec:rule}, \ref{sec:patch-field} and~\ref{sec:ruler-clock}) are instruments of the theorems and
+no experiments on the law, and the units \(\ell_0\), \(\eta\) and the second
 are conventions.
 
 {\footnotesize\setlength{\tabcolsep}{4pt}\setlength{\LTcapwidth}{\linewidth}
@@ -454,9 +460,9 @@ exact odds, no timing leak and no supplied randomness\\
 The reference weights of the hand and the tick in seconds&a clock unit calibrated independently of the payments that it
 times\\
 The anchor of \(511\) keV for one capture&a rest energy read as a frequency on a calibrated clock of the same records\\
-In the sketch: publishing at every service and funded stations&the same deliveries on paid contacts of the rule alone\\
-For late observers in the sketch: light, the growth history, the hot sky, matter and particle detectors, constants
-benches \cite{ophExecutable}. Every calibrated reading at size \(202\) equals ours by construction&an echo forecast from
+In the sketch: publishing at every service and the funding of named homes&the same deliveries on paid contacts of the rule alone\\
+For late observers in the sketch: light, the growth history, the microwave sky, matter and particle detectors, benches
+for the constants \cite{ophExecutable}. Every calibrated reading at size \(202\) equals ours by construction&an echo forecast from
 legs timed separately, the timed drift of two free probes, an excitation followed from emission to absorption\\
 The horizon identification, a premise, with \(\Lambda\) and the vacuum rate&a horizon area that an observer reads on its
 own clock\\
@@ -512,7 +518,8 @@ for every order of work with the same grants, while the outcome of the fair repa
 % the hand counts as the home's own record, or name the rule as a departure from them (report 11.6, item 2).
 
 \paragraph{Charges and the books.} A \emph{labelled code} of units carries charges: a
-single carries one of the charges \(\frac13,\frac13,\frac13,0,-1\), a double carries \(-1\), and an empty cell \(0\). The labels
+\emph{single}, a cell with one unit, carries one of the charges \(\frac13,\frac13,\frac13,0,-1\), a \emph{double}, a cell
+with two, carries \(-1\), and an empty cell \(0\). The labels
 and their charges are declared, and the theorems on them say what observers would read if a law carried them
 \cite[Section~4]{ophParticles}. \tagSupplied\ At a tie the two cells keep or exchange their whole contents. At a double beside
 an empty cell charge conservation leaves one possibility, since among the charges of a single only \(0\) and \(-1\) add up to
@@ -543,7 +550,7 @@ one contact, so on any region the change of stock is what enters less what leave
 \leanref{ObserverPatchHolography/PayRule/RegionBalance}{balance\_\allowbreak{}books}).
 \tagLean\ The count has one unit: every additive reading that the pooled collection and the later response fix gives a
 grant the same value at every site (\lirref{experiments/particle_identification/charge/Charge.lean}{\texttt{real\_\allowbreak charge\_\allowbreak uniform}}),
-on the complete sphere of size \(0\) and at all \(6{,}426\) working registers of a bounded region of the sphere of size \(202\)
+on the complete sphere of size \(0\) and at all \(6{,}426\) sites that are not collectors on a bounded region of the sphere of size \(202\)
 \cite{ophExecutable}. \tagPrepared[R61]\ An electric calibration on products that observers isolate and a transported gauge
 current are open (OPH-07). \tagOpen
 
@@ -575,10 +582,8 @@ Wolfram and Gorard a close relative of it is called causal invariance.
 \end{intuition}
 
 This is Newman's lemma \cite{newman42}. Its proof is an induction on \(\mu(x)\), in which two complete chains from \(x\)
-are joined after their first steps. The repair law reaches the same end by a direct argument. Its payments end for every
-opening with a finite stock and a path from every home to a collector, and the final stocks, the final hands and the number
-of payments through every gateway are the same for every order of work that grants the same units at every home
-\cite[Theorems~4.1 and~4.2]{ophExecutable}. \tagProved\ Let
+are joined after their first steps. The repair law reaches the same end by a direct argument for every order of work with the same
+grants (Section~\ref{sec:the-model}, \cite[Theorems~4.1 and~4.2]{ophExecutable}). \tagProved\ Let
 \(d(i,o)\) be the least number of contacts between cells \(i\) and \(o\), infinite if no chain of
 contacts joins them.
 
@@ -599,8 +604,8 @@ written at least as many versions as it has itself, or has settled. Every order 
 (a) Let \(\mu\) count the contacts that wait to be served. Two contacts that are ready share no cell, since the one of lower priority
 would have to wait. Each service reads the two readings of its seam and writes only its two cells and their records, so two
 ready contacts can be served in either order with the same result, and joining holds. The waiting contact of highest priority
-is always ready, so the work ends when all are served. Apply Theorem~\ref{thm:confluence}. The repair law works in two
-alternating lanes, and within a visit no payer receives. By induction on the visits, with the priorities fixed, every
+is always ready, so the work ends when all are served. Apply Theorem~\ref{thm:confluence}. The repair law serves its homes in two
+alternating groups, and within a visit no payer receives. By induction on the visits, with the priorities fixed, every
 permutation of independent senders and of independent receivers gives one history \cite[Theorem~4.3]{ophExecutable}, and
 under an arbitrary legal order only the totals agree \cite[Remark~4.5]{ophExecutable}. \tagProved
 
@@ -614,7 +619,7 @@ An observer's history is therefore written on the surface around it. After \(k\)
 \(k\), and nothing beyond that ball has any influence on it \home{ophConsensus}{Theorem~7.1}{A journal is a ball}. \tagLean\ Statement (b) is that of the sketch, in which a home publishes at every service \cite{ophExecutable}. \tagRecorded[R9]\
 In the rule alone a record travels only with a unit, so a book is the part of that ball which the funding reaches, and
 under fixed priorities every order of independent work delivers the same books \cite[Theorem~4.3]{ophExecutable}. \tagProved\
-How do neighbours learn that the screen is settled, when nobody announces it? Records passed between working registers
+How do neighbours learn that the screen is settled, when nobody announces it? Records passed between working homes
 never show it, because the last payment goes to a collector and leaves them unchanged
 (\leanref{ObserverPatchHolography/PayRule/LastPayment}{no\_\allowbreak shared\_\allowbreak reading}). \tagLean\ A page of two
 accounts per contact shows it. The payer's budget for its working contacts and the recipient's count of arrivals differ on
@@ -622,7 +627,7 @@ every causal cut by exactly the unspent surplus plus the payments in flight, so 
 \(1\) all contacts agree exactly at the complete record, with no stopping message
 (\lirref{experiments/settlement_accounts/SettlementAccounts.lean}{\texttt{agreement\_\allowbreak iff}}).
 \tagRecorded[R48]\ The opening and the priority are supplied (Table~\ref{tab:supplied}), the page is a chosen shared
-question, and agreement on all overlaps of patches and under refinement is open (A2 and OPH-01). \tagOpen
+question, and agreement on all overlaps of patches and under refinement is open (OPH-01). \tagOpen
 
 \begin{intuition}
 Why can nothing outrun light? Think of villages that pass news only to the next village, once a day. After \(k\) days a
@@ -735,7 +740,7 @@ irreducible types of the group, whose dimensions are \(1,3,3,4,5\) \home{ophGaug
 \centering
 \scalebox{0.9}{\input{tex_fragments/figures/FIG_GAUGE_LIE_TYPE.tex}}
 \caption{The sixty turns sort the twelve port settings into four kinds. Signs show a setting along the vertical axis. The braces show
-which part of the algebra each kind drives in the five-level code. The twisted tilt uses a second icosahedron with the same rotations, in which near and
+which part of the algebra each kind drives in the declared code of five levels defined below. The twisted tilt uses a second icosahedron with the same rotations, in which near and
 next-near neighbours have traded places.}
 \label{fig:sorting}
 \end{figure}
@@ -804,8 +809,8 @@ adds up in one copy of the icosahedron and cancels in the other. So tilts turn t
 
 \paragraph{The gauge step on the law.} Theorem~\ref{thm:gauge} holds for every cell that meets the four demands. \tagProved\
 On the repair law a supplied instrument meets them. The installed response has rank twelve, all \(144\) brackets
-of two port responses are responses, all \(60\) proper turns are answers, and closure forces the ratio of its two ring
-strengths \cite[Proposition~6.1 and Section~6]{ophExecutable}. \tagModel\ \tagSupplied\ Ordinary payments record their gateway and
+of two port responses are responses, all \(60\) proper turns are answers, and closure forces the ratio of its strengths on the
+near and the far ring of ports \cite[Proposition~6.1 and Section~6]{ophExecutable}. \tagModel\ \tagSupplied\ Ordinary payments record their gateway and
 apply no response, and no record of a running law shows the response acting on a content that observers follow. The current,
 the charges, the global form of the group and the strengths are open (OPH-07 and OPH-08). \tagOpen
 
@@ -853,10 +858,10 @@ counter and a hand are hardware, and what observers follow is a difference betwe
 certify. One extra unit at an observer's opening travels as one unbranched chain of payments, which carries exactly one
 unit across every causal cut until a collector takes it \cite[Corollary~4.4]{ophExecutable}. Every extra payment has to be
 funded by the one extra unit, so a conserved count cannot spread out. \tagProved\ Under the rule alone the books show the
-chain with a forecast stamp that a second observer reads, on the complete spheres of sizes \(0\), \(1\), \(2\) and \(4\) and
+chain, and a second observer finds in its book the credit that the chain forecasts, on the complete spheres of sizes \(0\), \(1\), \(2\) and \(4\) and
 on the region \cite{ophExecutable}. \tagRecorded[R29]\ On the complete sphere of size \(4\) one released unit travels
-\(1{,}835\) to \(1{,}839\) paid contacts to one catcher, a vacancy on the path stops the flight after \(920\) payments,
-and one grant there resumes the other \(919\). \tagPrepared[R59]\ On the same sphere and on the region two sets of
+\(1{,}835\) to \(1{,}839\) payments to the home that absorbs it, an empty home on the path stops it after \(920\)
+payments, and one grant there resumes the other \(919\). \tagPrepared[R59]\ On the same sphere and on the region two sets of
 observers with no common home follow one shortage through thirty detections and agree on all thirty, each set from its own
 books \cite{ophExecutable}. \tagRecorded[R30]\ A state can also be weighed, by the outside funding that it replaces for one fixed
 job with the apparatus put back. On a bounded region of the sphere of size \(202\) a capture that ordinary service holds
@@ -1192,7 +1197,7 @@ one state.
 
 \paragraph{The rules on the law.} On the repair law a detector mounted on a home writes its own arrivals
 (Section~\ref{sec:the-model}). One part of the premise is on record, for questions that commute. On the
-complete sphere of size \(0\) one observer selects every one of the eight subsets of the three signs of a resident. On an
+complete sphere of size \(0\) one observer selects every one of the eight subsets of the three signs of the unit that a settled home keeps. On an
 accepted pair its complete book is the same for both signs, and a second observer names the sign afterwards, so the
 selection is sharp and keeps what it told apart. For every mixture of the preparations the accepted branch carries the
 weights of the selected signs, disjoint selections add, and one selection after another is their intersection
@@ -1370,13 +1375,13 @@ For \(D=20\), \(a=45\), \(b=32\) and \(V=65\) the order of these events has a ch
 The proof, with the general conditions on the counts, is in \home{ophSpacetime}{Proposition~3.3}{Three directions, no fewer}. Its idea is a squeeze. On a flat sheet, two neighbours of \(O\) that hear early from \(F\) and late from \(X\) would both have to lie in one narrow wedge, less than one step apart. Their own
 records say that they are two contacts apart. Only a third direction gives them room. The order fits a space at rest as well as an expanding one, and that is the limit of what an order can say.
 The books of the repair law hold an order with the same consequence. Under the rule alone, on the complete sphere of size
-\(1\), a reader that erases the supplied source labels takes the first paid issue of five stations, and for each of the ten
-pairs some receipt has exactly those two issues in its paid past \cite{ophExecutable}. \tagRecorded[R44]\ Read with every
+\(1\), a reader that erases the supplied source labels takes the first payment issued by each of five chosen homes, and for
+each of the ten pairs some credit has exactly those two among the payments before it \cite{ophExecutable}. \tagRecorded[R44]\ Read with every
 absent paid path as spacelike, this order has no flat chart with two directions of space: the routes would draw the
 complete graph on five points in a plane, where two edges without a common end cross (Hanani and Tutte
-\cite{Chojnacki1934,Tutte1970}). A flat chart with three directions holds the order, and so does the law's own network of
-two lanes, a surface with five handles. \tagProved\ The order alone does not decide between the two, the same choice of
-stations has a chart in a plane on the complete sphere of size \(2\) and on the region, and a proper range held outside
+\cite{Chojnacki1934,Tutte1970}). A flat chart with three directions holds the order, and so does the law's own wiring of its
+two alternating groups, a surface with five handles. \tagProved\ The order alone does not decide between the two, the same choice of
+homes has a chart in a plane on the complete sphere of size \(2\) and on the region, and a proper range held outside
 the calibration would decide (Section~\ref{sec:ruler-clock}). \tagOpen
 
 
@@ -1442,7 +1447,7 @@ Each observer turns its patch into nested balls around itself, and the view grow
 homes forces four numbers per cell, so the one count leaves three coordinates and no fewer. \tagProved\ The long form is
 \home{ophSpacetime}{Theorem~4.2}{An inside-out ball for every observer}. On the repair law the premise that the counts fit a
 code of four numbers per cell is open (OPH-10). Under the rule alone, on the region, a static chart of \(50\) homes in
-three dimensions predicts all \(128\) withheld deliveries and all \(104\) withheld stamps of two observers, and a second
+three dimensions predicts all \(128\) withheld deliveries and all \(104\) withheld clock stamps of two observers, and a second
 chart and a plane fit the same books \cite{ophExecutable}. \tagRecorded[R4]\ The three coordinates are no lengths, and the count is
 no duration. What fills the ball is the field of Section~\ref{sec:patch-field}, read twice.
 
@@ -1645,12 +1650,12 @@ depths \home{ophSpacetime}{Theorem~5.8}{Three surveys fix static de Sitter space
 \paragraph{The clock that every cell carries, and what the records select.} On the repair law an observer's clock is its
 own record. Every credit turns the clock hand by a fixed modular phase, a counter keeps the laps, and a debit leaves the
 clock hand where it stands \cite[Proposition~5.3]{ophExecutable}. \tagProved\ The reference weights are supplied, and the
-sketch supplies one Planck time per tick. \tagSupplied\ Nobody has to synchronize these clocks, because a count of receipts
-obeys a law of Gauss. With \(C\) the receipts of a home, \(X\) the payments that reach its three neighbours from outside,
-\(\delta_u\) their door positions, \(N\) the grants and \(\Delta\) the change of stock, \(2C=X+\sum_u\delta_u+N-\Delta\)
+sketch supplies one Planck time per tick. \tagSupplied\ Nobody has to synchronize these clocks, because a count of credits
+obeys a law of Gauss. With \(C\) the credits of a home, \(X\) the payments that reach its three neighbours from outside,
+\(\delta_u\) terms from their first and last hand positions, \(N\) the grants and \(\Delta\) the change of stock, \(2C=X+\sum_u\delta_u+N-\Delta\)
 (\lirref{experiments/transverse_survey/reciprocal_beams/boundary_range/free_return/triangle_clock/traffic_control/Traffic.lean}{\texttt{local\_\allowbreak clock\_\allowbreak balance}}). \tagLean\ On a bounded region of
-the sphere of size \(202\) three neighbours forecast a hidden clock in this way on all \(5{,}120\) flights, and without the
-door terms it fails on \(658\) of \(1{,}024\) \cite{ophExecutable}. \tagPrepared[R54]\ The same books give a ruler.
+the sphere of size \(202\) three neighbours forecast a hidden clock in this way on all \(5{,}120\) paths of released units, and without the
+hand terms it fails on \(658\) of \(1{,}024\) \cite{ophExecutable}. \tagPrepared[R54]\ The same books give a ruler.
 Returned work between two homes, read as a squared distance, converges to the effective resistance of the wiring, since
 forwarding by turns tracks a random walk. It fits no flat space of three dimensions, and a sixth observer's reserved range,
 \(195\) to \(198\) counts against a forecast of \(51\) to \(187\), excludes the hyperbolic and the spherical space that fit
@@ -1782,9 +1787,9 @@ logarithm \(K\) of the histories that a date leaves, so \(H+K\le\log_26\). On a 
 \(202\) one of eight held windows reaches the bound, with unequal counts of the six histories, and there a bit gained by
 one side is a bit lost by the other, \(H'=-1\) and \(K'=+1\), a finite form of \(\delta S+\eta\,\delta A=0\). At a fixed
 mean work volume the gain that balances the date entropy against the mean area of a tetrahedron of work distances is
-\(814.3\) and \(821.6\) bits per unit of work area on two collars at \(96\) grants, and \(-300.3\) at \(24\)
-\cite{ophExecutable}. \tagPrepared[R57]\ Seven windows miss the bound, the gains are readings at a finite dose in work
-units, and at a large dose the work ruler gives the same ranges with a source formed and with its home vacant.
+\(814.3\) and \(821.6\) bits per unit of work area on two bounded regions at \(96\) grants, and \(-300.3\) at \(24\)
+\cite{ophExecutable}. \tagPrepared[R57]\ Seven windows miss the bound, the gains are readings in units of work at a finite
+number of grants, and with many grants the work ruler gives the same ranges with a source formed and with its home vacant.
 \tagPrepared[R58]\ For two unit rulers at a right angle on one patch, \eqref{eq:stationarity} and a measured rate \(x'\)
 of the first fix the forecast \(y'=-S'/(\eta A)-x'\) for the second
 \home{ophSpacetime}{Corollary~7.2}{Two rulers on one patch}. \tagLean\ The reading that would show the ceiling on the law
@@ -1925,7 +1930,7 @@ report by report, and the two agree at every strength of the source.
 
 The proof and the setting are in \home{ophSpacetime}{Theorem~9.1}{Einstein's equation at the centre of an observer's ball}. The
 duration of a report and the unit of volume are agreed among the observers, as the length \(\ell_0\) is. \tagSupplied\ Ten surveys
-predict a held eleventh, a test that can fail. The premises of the tower
+predict a held eleventh, a test that can fail. The premises of Corollary~\ref{cor:einstein}
 concern balls centred on one event, and each observer surveys its own ball, centred on itself. So the comparison holds at the
 event of every observer that makes it. Away from the centre one observer's chart continues its survey, and there the identity at
 finite drive fails by a term of second order in the drive, which a clock at the far event can test.
@@ -2089,9 +2094,9 @@ yet it pays bills. A survey of a galaxy region by region misses in the same way 
 The boundary of a full ball counts every record, listed or not, so the unlisted part pulls too.
 \end{intuition}
 
-A list of what shines in each region leaves out the entropy that the regions share. The tower is a statement about the whole record of a ball, so
+A list of what shines in each region leaves out the entropy that the regions share. The chain to Einstein's equation is a statement about the whole record of a ball, so
 the omitted entropy enters Einstein's equation at the ordinary strength, as one symmetric tensor read in the ten states of motion, and clocks, orbits and light respond to it as they
-do to matter \home{ophDark}{Theorem~5.3}{The omitted entropy is the source}, \home{ophSpacetime}{Theorem~10.5}{A measured overlap stress enters at the ordinary coupling}. \tagLean\ On the repair law two writers each read one bit of a joint source, a distant observer buys both answers, and
+do to matter \home{ophDark}{Theorem~5.3}{The omitted entropy is the source}, \home{ophSpacetime}{Theorem~10.5}{A measured overlap stress enters at the ordinary coupling}. \tagLean\ On the repair law two writers each read one bit of a joint source, a distant observer pays for both answers, and
 the reports have a joint interaction of \(+\ln6\) \cite{ophExecutable}. \tagPrepared[R58]\ Its normalization as a source of
 gravity, with the excess motion and lensing that it predicts, is open (OPH-14 and OPH-17). \tagOpen\ For galaxies two supplied rules fix this extra gravity up to one constant, which is fitted on some galaxies and then
 tried on others. \tagSupplied\ These rules then give the accelerations of held-out spiral galaxies typically within a factor of
@@ -2121,11 +2126,11 @@ small cosmological constant, and as the book does not change while one reads, ev
 \end{intuition}
 
 The screen has \(N=20\cdot4^{202}=8.2632\times10^{122}\) cells, and each cell has the area \(P\,\ell_P^2\), with the Planck
-length \(\ell_P\) and \(P=1.63097\). The size and \(P\) are the two fixed inputs of the hypothesis. \(P\) is the root of a declared
+length \(\ell_P\) and \(P=1.63097\). The size and \(P\) are the two inputs of the hypothesis. \(P\) is the root of a declared
 self-consistency chain for the electromagnetic coupling: one cell, read from outside as area and from inside as electric coupling, gives one answer. The chain was written when the
 coupling was known, gives \(1/\alpha=137.03566\) where the measured value is \(137.035999\), a miss of \(2.5\) parts in a million, and uses no astronomical data \cite{ophAlpha}.
-The size is a whole number. One coarse comparison with the sky, good to a factor of two in the vacuum rate, located it,
-nothing continuous was fitted, and every later comparison is a test of the hypothesis. The screen also bounds the world that every observer reconstructs. No record that an observer can ever read lies
+The size is the one number chosen to match observation, and it is a whole number. One coarse comparison with the sky,
+good to a factor of two in the vacuum rate, located it, and every later comparison is a test of the hypothesis. The screen also bounds the world that every observer reconstructs. No record that an observer can ever read lies
 outside it, and in the vacuum case the ball of Section~\ref{sec:ruler-clock} ends at a horizon. We take as a premise that the horizon which a late observer reads is the
 whole screen. \tagSupplied\ No record of the repair law supplies this premise, and the rule has settled bounded regions of the sphere of size~\(202\) and no complete sphere of that size.
 
@@ -2151,7 +2156,7 @@ Why is the cosmological constant so small? Summed over the fields that live on a
 many orders of magnitude too large, unless something cancels it. Here the constant is one over an area. Measured in the
 smallest natural unit of area, the screen is about \(10^{123}\) units large, so the constant is a few times \(10^{-122}\).
 Nothing is balanced against anything else to make it that small. One counts cells, and one size more or fewer changes the
-constant by a factor of four, so there is nothing to tune. And as no cell is added or lost, every reading of the vacuum term,
+constant by a factor of four, so the one choice is a whole number, matched to the sky. And as no cell is added or lost, every reading of the vacuum term,
 at any redshift, gives the same number. Banks argued that the entropy of the horizon counts all the states of such a universe, which makes the constant an input,
 and Bousso that no observer can see more. Here the input is the number of cells.
 \end{intuition}
@@ -2481,7 +2486,7 @@ One stock, read as area (Proposition~\ref{prop:stock})&\tagLean&\leanref{Observe
 The opening at fixed total load&\tagProved&\coderef{finite_screen_audit/README.md}{load weights and completion counts}, \cite{norland}\\
 Entropy for area (Theorem~\ref{thm:trade}), the two rulers and the exact first variation (Section~\ref{sec:boundary})&\tagLean\ \tagProved\ \tagRecorded[R32]\ \tagPrepared[R57, R58]\ \tagOpen&\leanref{ObserverPatchHolography/EinsteinBranch/StationarityReadout}{saturated\_ceiling\_on\_fixed\_volume\_path}, \leanref{ObserverPatchHolography/EinsteinBranch/FixedVolumeRulers}{two\_\allowbreak rulers\_\allowbreak on\_\allowbreak one\_\allowbreak patch}, \leanref{ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall}{two\_stock\_area\_interval}, \cite[Theorem~7.1, Corollary~7.2, Proposition~7.4]{ophSpacetime}\\
 Ten balls (Theorem~\ref{thm:ten-balls}, Corollary~\ref{cor:einstein})&\tagLean\ \tagProved&\leanref{ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall}{small\_ball\_tensor\_bound}, \leanref{ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall}{tensor\_tendsto\_zero}; text; \cite[Lemmas~8.2 and~8.3, Theorem~8.4, Corollary~8.5]{ophSpacetime}\\
-Einstein's equation at the centre (Proposition~\ref{prop:centre}) and the premises of the tower (Table~\ref{tab:tower})&\tagProved\ \tagLean\ \tagOpen&\archiveref{proofs/common/settled/raytensor/coincidence/Agreement.lean}{\texttt{relative}}, \cite[Theorem~9.1 and Table~1]{ophSpacetime}\\
+Einstein's equation at the centre (Proposition~\ref{prop:centre}) and the premises of Einstein's equation (Table~\ref{tab:tower})&\tagProved\ \tagLean\ \tagOpen&\archiveref{proofs/common/settled/raytensor/coincidence/Agreement.lean}{\texttt{relative}}, \cite[Theorem~9.1 and Table~1]{ophSpacetime}\\
 Gravity beyond the list (Section~\ref{sec:source})&\tagLean\ \tagSupplied\ \tagOpen&\leanref{ObserverPatchHolography/EinsteinBranch/DarkSector}{overlap\_response\_difference\_bound}, \leanref{ObserverPatchHolography/EinsteinBranch/SharedRecordGravity}{shared\_record\_\allowbreak tensor\_bound}, \cite[Theorem~5.3]{ophDark}, \cite[Theorem~10.5]{ophSpacetime}\\
 Around a source (Theorem~\ref{thm:finite-radius}, Corollary~\ref{cor:every-radius}, Proposition~\ref{prop:attraction})&\tagProved&text; \cite[Theorem~10.1, Propositions~10.2 and~10.3]{ophSpacetime}\\
 The count fixes the vacuum (Theorem~\ref{thm:count})&\tagLean\ \tagSupplied&\leanref{ObserverPatchHolography/EinsteinBranch/ObservedSphere}{level202\_amplitudes\_from\_horizon\_area}, \leanref{ObserverPatchHolography/EinsteinBranch/FixedCapacityWLaw}{w\_eq\_drift}, \coderef{cosmology/level202_screen/discrete_spherical_refinement.py}{numbers}, \cite{ophVacuum,ophAlpha}\\

@@ -116,6 +116,9 @@ meets the curve once.}
 \label{fig:glance}
 \end{figure}
 
+Each step carries a tag for its kind of evidence: \tagProved\ a complete written proof, \tagLean\ a proof that is also
+machine-checked, and \tagModel\ a fact checked case by case. The table at the end lists the checked statements and
+says where they are narrower than ours. Section~\ref{sec:related} says which parts are classical.
 \begin{enumerate}[leftmargin=2em,itemsep=2pt]
 \item Let steps keep the visible data and stop exactly at consistent states. Then all
 starts with the same visible data settle alike, in every order of work, exactly when
@@ -152,17 +155,17 @@ Without such structure it is as hard to tell whether a print settles the picture
 show that a puzzle has no solution (Theorem~\ref{thm:complexity}). \tagProved
 \end{enumerate}
 
-A statement tagged \emph{Lean} also has a machine-checked proof. The table at the end
-lists it and says where the checked statement is narrower than ours.
-Section~\ref{sec:related} says which parts are classical.
-
 \paragraph{Why Observer Patch Holography uses these results.}
-In the executable model of Observer Patch Holography~\cite{ophExecutable} the repair law
-puts one observer on each triangular cell of a holographic screen, a fixed sphere. A cell
-that holds more than one unit pays one through the gateway its hand shows, moves the hand
-to the next of its three gateways and hands over its records, and no record is revised.
-An opening names the funding, the hands and the collectors, cells that keep what they
-receive.
+The executable model of Observer Patch Holography~\cite{ophExecutable} runs one
+local rule, the repair law, on a holographic screen: a fixed sphere on which all records are
+written, made of \(20\cdot4^L\) triangular cells at size \(L\) by dividing the faces of an
+icosahedron into four \(L\) times, with one observer on each cell. A cell meets its three
+neighbours through three gateways, and two cells that meet form a contact. It holds a stock
+of whole units, a hand that points at one gateway, and a journal of records. A cell that holds
+more than one unit pays one through the gateway its hand shows, moves the hand to the next of
+its three gateways and hands over its records. The payer writes a debit and the receiver a
+credit, and no record is revised. An opening names the funding, the hands and the
+collectors, cells that keep what they receive.
 Take a state to be an opening together with the payments made from it, the opening as the
 observation, and the states with no payment due as the consistent ones. With a finite
 stock and a path from every cell to a collector every sequence of payments ends, and the
@@ -170,17 +173,18 @@ final stocks, the final hands and the number of payments through every gateway a
 same for every order of work (the theorems \emph{The payments end} and \emph{The same
 counts for every order of work} of the executable-model paper~\cite{ophExecutable}).
 \tagProved\ This is condition~(b) of Theorem~\ref{thm:cross-source-modulo} for the
-equivalence that compares stocks, hands and gateway counts. Under the law's own rule of
-service, with its supplied priorities, every permutation of the independent senders and of
-the independent receivers gives the same books as well (its theorem \emph{One history under
+equivalence that compares stocks, hands and gateway counts. Under the law's own order of
+service, the lane rule, in which senders and receivers act in alternating rounds with
+supplied priorities, every permutation of the independent senders and of the independent
+receivers gives the same journals as well (its theorem \emph{One history under
 the lane rule}), which is the condition with equality for those orders; under an arbitrary
 legal order only the counts agree. \tagProved\ For journals kept in versions on any graph of
 contacts, where each further version adds what the neighbours held at the version
 before, the consensus
 paper~\cite{ophConsensusProtocol} proves in its theorem \emph{A journal is a ball}
 that version \(r\) holds exactly the cells within \(r\) contacts, and in its theorem
-\emph{One set of settled journals} that each publication lowers a count by one, that
-two publications commute, and that the settled journals are the same for every order
+\emph{One set of settled journals} that each publication, a step in which a cell posts a new
+version, lowers a count by one, that two publications commute, and that the settled journals are the same for every order
 of work. There the first readings are the observation, and the statement is
 Theorem~\ref{thm:cross-source-modulo} with equality, reached by the count of
 Section~\ref{sec:settling}. A version counts contacts. Elapsed time is a calibrated
@@ -190,11 +194,13 @@ reading of an observer's own clock, which these theorems do not supply.
 The repair law is the reference candidate in the search for the unifying repair law, and
 the final law has not been found~\cite{ophExecutable}. By the three theorems above every
 order of work ends with the same stocks, hands and gateway counts, and under the lane rule
-with the same books. \tagProved\ In the rule alone, on the
-complete sphere of \(20\) cells from its standard opening, all \(3{,}070\) debits match
-their credits. \tagRecorded[R1]\ The opening and the priority among payments that arrive
-together are supplied. \tagSupplied\ Agreement on all overlaps of patches and under
-refinement is open. \tagOpen\ For refinement Theorem~\ref{thm:limit} asks for a
+with the same journals. \tagProved\ With the rule alone, on the complete sphere of \(20\)
+cells from its standard opening, all \(3{,}070\) debits match their credits.
+\tagRecorded[R1]\ This tag marks a reading computed from the records of a run, and R1 names
+the run in the register of the executable-model paper. The opening and the
+priority among payments that arrive together are supplied, put in by hand. \tagSupplied\
+Agreement between observers on all overlaps of their regions and under refinement is open.
+\tagOpen\ For refinement Theorem~\ref{thm:limit} asks for a
 coarsening between neighbouring sizes of the screen whose errors have a finite sum.
 
 \paragraph{What becomes natural.}

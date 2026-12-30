@@ -83,11 +83,12 @@ the law, [chapter 36](37-chapter-36.md#a-late-inhabitants-notes) explains why so
 other chapters report what observers record and what the theorems make of it. Statements about experience and
 ethics rest on further steps named in the last chapters.
 
-The two numbers are the size 202 of the sphere and the area of one home, about 1.631 Planck areas, and no
-comparison with observation adjusts either. [Chapter 29](30-chapter-29.md#counting-the-sphere-from-inside)
+The two numbers are the size 202 of the sphere and the area of one home, about 1.631 Planck areas.
+[Chapter 29](30-chapter-29.md#counting-the-sphere-from-inside)
 explains where they come from: the area from a self-consistency calculation for the strength of electricity,
-written when that strength was known, and the size from one coarse comparison with the sky that located it among
-the whole numbers. Given both, the cosmological constant follows with nothing fitted and lies 1.7 percent below
+written when that strength was known and using no astronomical data, and the size from one coarse comparison with
+the sky that chose it among the whole numbers. The size is the one number fitted to observation. Given both, the
+cosmological constant lies 1.7 percent below
 the value of Planck's fit, and on the spheres of sizes 201 and 203 it would be four times larger and four times
 smaller. The cosmology starts with what a late observer measures today and keeps the repair history, that
 observer's history and a reconstructed cosmological history apart. De Sitter space enters as the vacuum case and

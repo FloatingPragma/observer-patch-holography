@@ -50,7 +50,7 @@ The Carrier Layer of Observer Patch Holography}
 \end{center}
 
 \begin{abstract}
-Observer Patch Holography models the Universe as a holographic screen, a sphere of triangular cells. Each cell is a
+Observer Patch Holography (OPH) models the Universe as a holographic screen, a sphere of triangular cells. Each cell is a
 simple observer with twelve ports at the corners of an icosahedron. How should neighbouring cells repair their
 differences? We prove that if a repair of two neighbouring counts is local, keeps the total, favours neither side and
 writes down what happened, one rule is left among all quantum operations. A unit that this fair repair cannot share out
@@ -79,12 +79,16 @@ rounds swing by a simple rule, and the village rings like a drum.
 % TODO(refactor): the storyline of this paper was that native observers execute the one rule that four requirements
 % leave. With the payment rule as the repair law, the fair rule is the theorem for repairs of loads and the law
 % is stated beside it as a departure (Section sec:fair). The author decides whether this framing stands.
-In the story that Observer Patch Holography tells, this paper carries layer~1, the
-native observers: their cell of twelve ports, the repair law that pays whole units
-through three of them, the one repair of two loads that four plain requirements leave,
-and where the law departs from it. For the
-claim that a patch is a history it supplies the field description: the settled seams
-of a patch, read in two space dimensions and one time. It ends with how observers
+In the story that OPH tells, the world is computed on a sphere of triangles, the
+\emph{homes}, which meet across their edges, the \emph{seams}. At each home sits one
+very simple observer, a \emph{native observer} of layer~1, and observers like us are
+layer~2, patches of very many homes. This paper carries layer~1, the carrier layer: the
+cell of twelve ports that carries the records of a home, the repair law that pays whole
+units through three of the ports, the one native repair of two \emph{loads}, the
+numbers of units that two neighbouring cells hold, that four plain requirements leave at
+a seam, and where the law departs from it. For the claim that the patch around an
+observer holds its history it supplies the field description: the values on the seams
+of a patch whose repairs have ended, read in two space dimensions and one time. It ends with how observers
 without a common clock compare their clocks. A native observer has no choice, no goal
 and no experience. Fairness is a property of a rule. Figure~\ref{fig:glance} shows the
 argument in four pictures.
@@ -98,15 +102,8 @@ time has a direction although the laws of motion run equally well backwards. The
 picture is the natural view from where we stand, and the field theories built in
 it stay right as the descriptions that observers make. This paper starts one step
 earlier. The screen holds homes, whole units, seams and records, and no positions and
-no times. With the records first, the puzzles do not arise. A fair rule for two loads
-is what four plain requirements leave (Theorem~\ref{thm:fair}). A unit that fairness
-cannot share out is never removed and moves whole, and where each repair marks what
-it moves, the neighbours read the change on their seams
-(Propositions~\ref{prop:lasting} and~\ref{prop:gauss}). A clock is a count of records, records only accumulate, and
-the motions that write no record can run backwards
-(Proposition~\ref{prop:arrow}). The order of independent work leaves no record,
-so above the scale of one cell nothing marks a state of rest
-(Section~\ref{sec:noframe}).
+no times. With the records first, the puzzles do not arise, as items 2 to 4 and 10 of
+the list below show.
 
 \begin{figure}[!ht]
 \centering
@@ -118,11 +115,15 @@ the step of the field description of Section~\ref{sec:step}.}
 \label{fig:glance}
 \end{figure}
 
+A tag gives the kind of a statement (Section~\ref{sec:the-model}): \tagModel\ by the
+definition of the law, \tagProved\ or \tagLean\ by a written or machine-checked proof,
+\tagSupplied\ put in by hand, \tagOpen\ open.
 \begin{enumerate}[leftmargin=*, itemsep=2pt, topsep=4pt]
 \item \textbf{The screen and its law.} A sphere of triangular homes. A home is an
 address with three neighbours, and the native observer at it is a cell with twelve
-ports, three of them gateways. A home with more than one unit pays one through the
-gateway its hand shows (Section~\ref{sec:the-model}). \tagModel\ The payments end with
+ports, three of them gateways to the neighbours. A home with more than one unit pays
+one through the gateway that its pointer, the \emph{hand}, shows
+(Section~\ref{sec:the-model}). \tagModel\ The payments end with
 one outcome for every order of work (Proposition~\ref{prop:law}). \tagLean\ Up to
 Section~\ref{sec:quiet} a cell means a home.
 \item \textbf{One fair rule.} Locality, conservation, fairness and recording
@@ -135,7 +136,7 @@ moves only whole, with any label and charge it carries
 \item \textbf{A written balance.} A repair that writes the charge it moves on its
 seam keeps the balance of readings and charge at every cell, and only this amount
 does (Proposition~\ref{prop:gauss}). \tagProved\ The payments of the repair law are
-such writes for changes of stock. \tagModel
+such writes for changes of the stock, the units a home holds. \tagModel
 \item \textbf{A finer screen.} Cells split into four, as often as one likes, and
 exactly twelve corners keep five cells (Proposition~\ref{prop:twelve}).
 \tagProved
@@ -144,8 +145,8 @@ given by one value per corner (Lemma~\ref{lem:circulation}). \tagProved
 \item \textbf{A step for the free values.} The simplest exchange between seam
 and corner values is reversible, keeps every balance and an energy, and has a
 finite speed (Theorem~\ref{thm:step}). Among local brackets it keeps exactly one
-(Theorem~\ref{thm:bracket}). \tagProved\ The step is a declared piece
-(Table~\ref{tab:supplied}). \tagSupplied
+(Theorem~\ref{thm:bracket}). \tagProved\ The step is declared, put in by hand in this
+paper (Table~\ref{tab:supplied}). \tagSupplied
 \item \textbf{The fine screen is a drum.} Frequencies and pulses of the step
 converge to those of the wave equation on the surface of the icosahedron
 (Theorem~\ref{thm:refinement}), and the quantum ground state of the field
@@ -170,13 +171,12 @@ open on it. \tagOpen
 
 \paragraph{Where the executable model enters.} From the repair law the theorems here
 need repairs that end and are written on their seam, records never revised and a clock
-in each observer's own records. Its payments end with one outcome for every order of
-work (Proposition~\ref{prop:law}). \tagLean\ In the rule alone, on the complete sphere
-of size \(0\) with the standard opening, every debit to a home other than a collector
+in each observer's own records. In the rule alone, on the complete sphere
+of size \(0\) with the standard opening of the executable-model paper, every debit to a home other than a collector
 matches its credit \cite{ophExecutable}. \tagRecorded[R1]\ The opening, priority,
-clock weights and twelve-port response are supplied. Open are a charge that
-observers read on a moving excitation, a field description that moves by the step and
-an independently calibrated clock unit. A calibrated probe with opposite answers to a
+clock weights and twelve-port response are supplied, and a charge that observers read on
+a moving excitation, a field description that moves by the step and an independently
+calibrated clock unit are open. A calibrated probe with opposite answers to a
 moving surplus and shortage would close the first.
 
 % TODO(refactor): this proposition restates the three settlement theorems and the corollary on one extra unit of
@@ -186,7 +186,8 @@ moving surplus and shortage would close the first.
 Let an opening have a finite stock and a path from every home to a collector. (a) The
 payments end. (b) The final stocks, the final hands and the number of payments through
 every gateway are the same for every order of work with the same grants at every home.
-\tagLean\ (c) Under the alternating lanes with fixed priorities, every permutation of the
+\tagLean\ (c) Let every home hold two registers in two \emph{lanes} that pay in turn. Under
+these alternating lanes with fixed priorities, every permutation of the
 independent payers and of the independent receivers writes the same journals, entry for
 entry, and no entry is revised. Another legal order keeps the counts of (b) and can
 change the journals. (d) If every home opens with at least one unit, one unit more at
@@ -218,10 +219,10 @@ keeps a hand that points at one of three fences and moves on with every coin pai
 \end{intuition}
 
 \paragraph{What a repair may be.} Two neighbouring cells hold loads
-\(a,b\in\{0,1,\dots,M\}\). We let quantum mechanics set the
+\(a,b\in\{0,1,\dots,M\}\). Quantum mechanics sets the
 limits. The two loads form a system with basis states \(\ket{a,b}\), and a
 repair is any quantum operation \(\Phi\) that takes a state of this system to a
-state of the two loads together with a record \(R\) of the operation's own.
+state of the two loads together with a record \(R\) of its own.
 Every rule of classical probability is a special case. We ask four things.
 \begin{description}[leftmargin=1.2em, itemsep=2pt, topsep=4pt]
 \item[Locality.] \(\Phi\) uses the two loads and its own fresh record, and
@@ -299,9 +300,8 @@ screen in one stroke. Without conservation, both ends could take the larger load
 Without fairness, the odd unit could stay with the cell that brought it, or
 nothing could be done at all. Without recording, the repair could prepare
 \((\ket{l,u}+\ket{u,l})/\sqrt2\), which is local, conserving and fair, and
-in which the place of the odd unit is no fact. So the rule cannot be changed
-alone: any other action on the loads breaks one of the four requirements, and
-none of the four can be spared.
+in which the place of the odd unit is no fact. So any other action on the loads
+breaks one of the four requirements, and none of the four can be spared.
 
 \begin{figure}[!ht]
 \centering
@@ -311,12 +311,10 @@ passes all four is one rule.}
 \label{fig:fair}
 \end{figure}
 
-\paragraph{The repair law and the four demands.} The project looks for the unifying
-repair law, with which observers reconstruct exactly our Universe, and the repair law
-described here is the reference candidate in that search. It is level-indexed repair
-(Section~\ref{sec:the-model}), a rule of whole units as well. In its
-executable form a home holds two registers in two lanes, and in one half of a service
-one lane pays and the other receives. A register with more than one unit pays one unit
+\paragraph{The repair law and the four demands.} The repair law of
+Section~\ref{sec:the-model} is a rule of whole units as well. In its executable form, with the two lanes
+of Proposition~\ref{prop:law}, one lane pays and the other receives in each half of a
+service. A register with more than one unit pays one unit
 at a time through the gateway its hand shows and moves the hand on, at most three
 units in that half, and a register takes at most one payment from each neighbour
 \cite{ophExecutable}. Three payments in a row use each gateway once, and the step of
@@ -401,7 +399,7 @@ diagonal.
 \paragraph{Repairs even out.} With \(d=a-b\) one has
 \(a^2+b^2=\frac12(s^2+d^2)\). A fair repair leaves \(d\) at \(0\) or \(\pm1\), so it
 never raises the sum of squared loads, and it lowers it by two exactly when a
-double meets an empty cell.
+\emph{double}, a cell of load two, meets an empty cell.
 
 A payment of the repair law can widen a difference, since the payer does not read the
 receiver's stock. \tagModel\ Why many repairs, served in any legal order, end in one
@@ -423,7 +421,7 @@ with the charges
 \text{charge, in thirds}&0&1&1&1&0&-3&-3
 \end{array}
 \]
-This table is declared. \tagSupplied\ A single keeps its label when it moves. So at a tie
+This table is declared. \tagSupplied\ A \emph{single}, a cell of load one, keeps its label when it moves. So at a tie
 either nothing moves or the two cells exchange their whole contents, with
 probability \(\frac12\) each. At a double beside an empty cell the table itself
 decides which singles appear.
@@ -520,14 +518,14 @@ whole unit that no fair repair can share out.
 parts of the rule and are no particles. Observers follow a difference of one unit that
 travels. By Proposition~\ref{prop:law}(d) one unit more at the opening travels as
 one unbranched chain of extra payments \tagProved, and in the rule alone the books show
-the chain and a forecast stamp that a paid neighbour reads in its own book, on four
+the chain, and a neighbour that it pays reads the forecast credit stamp in its own book, on four
 complete spheres and on the bounded region of the sphere of size \(202\).
 \tagRecorded[R29]\ Within one
 settlement on that region and on the complete sphere of size \(4\), two sets of readers
 with no home in common follow one shortage on two tracks selected for length, each from
-its own books \cite{ophExecutable}. \tagRecorded[R30]\ The count persists until it is
-absorbed and rest work on one anchored standard is additive \tagPrepared[R59, R60], and
-its identity through a meeting, the species, the inertia of a moving body, a frequency
+its own books \cite{ophExecutable}. \tagRecorded[R30]\ A released unit persists until it is
+absorbed, and the outside funding that captured units replace on a fixed task adds exactly
+over two captures \tagPrepared[R59, R60]. Its identity through a meeting, the species, the inertia of a moving body, a frequency
 and an electric or a gravitational detector response are open (OPH-18)
 \cite{ophParticles}. \tagOpen
 
@@ -591,12 +589,12 @@ payer's debit and the receiver's credit name the same contact \cite{ophExecutabl
 \tagModel\ Proposition~\ref{prop:gauss} therefore holds on the law for changes of
 stock, and stocks, collected units and units in flight add up to the opening stocks and
 grants \cite{ophExecutable}. \tagProved\ On the spheres of sizes \(0\) and \(1\) a
-payer's budget for its working contacts and the recipient's count of arrivals differ on every causal cut by the unspent surplus plus the working payments in flight,
-so all contacts agree at the complete record of this chosen page, where on the sphere of size \(0\) all \(3{,}070\) working debits match their credits
+payer's budget for its \emph{working} contacts, those with homes that are not collectors, and the recipient's count of arrivals differ on every causal cut by the unspent surplus plus the working payments in flight,
+so all contacts agree at the complete record of this chosen readout, where on the sphere of size \(0\) all \(3{,}070\) working debits match their credits
 (\lirref{experiments/settlement_accounts/SettlementAccounts.lean}{\lean{agreement\_iff}}). \tagRecorded[R1, R48]\
 Records exchanged between working registers alone never detect settlement, since the last payment goes to a collector (\leanref{ObserverPatchHolography/PayRule/LastPayment}{no\_shared\_reading}) \tagLean,
-and why the page counts collector entries is open, as is agreement on all overlaps and under refinement. \tagOpen\
-The payment books are a candidate for the conserved current: every additive real reading of the pooled collection and the later response values a grant alike at every site (\lirref{experiments/particle_identification/charge/Charge.lean}{\lean{real\_charge\_uniform}}) \tagLean, with coefficient one at all \(6{,}426\) working homes of bounded Level~\(202\). \tagPrepared[R61]\
+and why the readout counts collector entries is open, as is agreement on all overlaps and under refinement. \tagOpen\
+The payment books are a candidate for the conserved current: every additive real reading of the pooled collection and the later response values a grant alike at every site (\lirref{experiments/particle_identification/charge/Charge.lean}{\lean{real\_charge\_uniform}}) \tagLean, with coefficient one at all \(6{,}426\) working registers of the bounded region of the sphere of size \(202\). \tagPrepared[R61]\
 An electric calibration, opposite species and an independent probe response would identify the count with a charge and are open,
 as is a transported current, where a tested clock-stepped Amp\`ere update fails (OPH-07). \tagOpen
 
@@ -706,7 +704,7 @@ each stroke can be taken back.
 \end{intuition}
 
 \paragraph{A declared piece.} A field is an effective description that an observer applies to its recorded history as it experiences it along its own clock
-(Section~\ref{sec:the-model}). This section declares once the readings on which such a description is tested: the step below, and in Section~\ref{sec:quiet} its quantum form and quiet state (Table~\ref{tab:supplied}). \tagSupplied\
+(Section~\ref{sec:the-model}). This section declares once the readings on which such a description is tested: the step below, and in Section~\ref{sec:quiet} its quantum form and ground state, the quiet state (Table~\ref{tab:supplied}). \tagSupplied\
 We call these declared readings with their step the \emph{screen field}. The description assigns a real value \(E_s\) to every seam and a real value \(b_f\) to every
 face, and like every field it is no part of the screen. Let \(A\) be the diagonal matrix of face areas,
 \(A_f=\frac16\times(\text{number of cells around }f)\), which is \(1\) for a ring
@@ -744,7 +742,7 @@ so its two faces are the rings around its two ends.}
 \label{fig:step}
 \end{figure}
 
-If some contacts are not enrolled, their seams carry no value. The faces on their
+If some contacts are not enrolled in the description, their seams carry no value. The faces on their
 two sides merge into one face with one value and the sum of the areas. Everything
 below holds for these screens too, unless a full sphere is named.
 
@@ -885,8 +883,8 @@ reading of \(X\) changes before step \(\rho+1\), and
 
 \begin{intuition}
 A field disturbance travels from corner to corner, and every triangle has three
-corners, so a step can carry it across two cells at once. A record handed from
-cell to cell crosses one contact per exchange. After as many steps as exchanges the
+corners, so a step can carry it across two cells at once. A record crosses one
+contact per exchange. After as many steps as exchanges the
 field can reach every cell the record reaches, and more.
 \end{intuition}
 
@@ -1110,8 +1108,7 @@ spacetime paper \cite{ophEinstein} starts from its readings in one flat patch.
 
 \begin{intuition}
 A quantum drum is never quite at rest. Each tone keeps a small tremble, larger
-for low tones and smaller for high ones. The screen has a tremble for each of its
-modes in the same way. On fine screens the low modes are the tones of the drum, so
+for low tones and smaller for high ones. So does each mode of the screen. On fine screens the low modes are the tones of the drum, so
 their trembles agree. The modes near the size of a cell tremble differently, and a
 reading that averages over many cells does not feel them.
 \end{intuition}
@@ -1875,7 +1872,7 @@ stopped and resumed elsewhere. What must be carried over so that the observers
 cannot tell? Call a \emph{checkpoint} of an observer its records, its state
 restricted to what it can access, its interface with its neighbours and the
 instruments that act on it in the future. Worker numbers, queue positions,
-timestamps and retries belong to the computation and are no part of it.
+timestamps and retries belong to the computation alone.
 
 \begin{theorem}[A checkpoint carries the future]
 \label{thm:checkpoint}
@@ -2186,14 +2183,15 @@ For the supplied instrument the installed twelve-port algebra is shown (OPH-06)
 \cite{ophGauge}. \tagProved\ Not shown on the law are an electric charge that observers read
 on a moving excitation (OPH-07), a field description that moves by the step~\eqref{eq:step}
 (OPH-11), an independently calibrated clock unit (OPH-09) and the twelve-port response
-acting on matter that observers follow (A1, OPH-07). \tagOpen\
+acting on matter that observers follow (OPH-07 and premise A1 of the executable-model
+paper, a complete port response). \tagOpen\
 Sections~\ref{sec:gauss} and~\ref{sec:step} name the readings that would show the first
 two, and Table~\ref{tab:supplied} those that would show the last two.
 
 \paragraph{What goes in by hand.} Table~\ref{tab:supplied} names every piece that the
 runs cited here supply and every piece that this paper declares. \tagSupplied\ The
 priority changes compared records: on the complete sphere of size \(4\) reversing every
-priority list moves one observer's page of one source pair from its credit \(76\) to
+priority list moves the record one observer holds of one source pair from its credit \(76\) to
 \(78\) \cite{ophExecutable}. \tagRecorded[R3]
 
 {\footnotesize\setlength{\LTcapwidth}{\textwidth}
@@ -2217,7 +2215,7 @@ Proposition~\ref{prop:law}\\
 The priority among payments that arrive together & Which home writes a record first; no
 count & A priority from the homes' own records, or agreement of each compared reading
 under every priority\\
-The absorbing boundary of the bounded region of the sphere of size \(202\) and of bounded Level~\(202\) & Every
+The absorbing boundary of the bounded regions of the sphere of size \(202\) & Every
 record of the region, \(3{,}226\) homes out to \(50\) contacts from one home & The
 complete sphere of that size, or a bound that protects the readers' records from the
 exterior\\

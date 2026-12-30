@@ -84,13 +84,14 @@ de réparation fixe.
    nouvelles prédictions sont [figées](docs/FROZEN_PREDICTION_LADDER.md) avant
    d’être testées.
 
-Deux nombres fixent l’écran, et aucune comparaison avec l’observation ne règle
-l’un ou l’autre. Divisée 202 fois, la sphère compte 20 × 4²⁰² ≈ 8,3 × 10¹²²
-cellules et environ 4,86 × 10¹²² bits, chaque cellule ayant une aire de 1,631
-aire de Planck. Si l’écran est l’horizon d’un observateur tardif, son rayon est
-de 17,7 milliards d’années-lumière et la constante cosmologique sort 1,7 % sous
-l’ajustement de Planck, sans rien ajuster. Une division de moins réduit le rayon
-de moitié. Une de plus le double. Avec la part de matière mesurée de 0,3153, une
+Deux nombres fixent l’écran. L’aire d’une cellule, 1,631 aire de Planck, vient
+du couplage électromagnétique et n’utilise aucune donnée astronomique. Le nombre
+de divisions est la seule donnée choisie pour correspondre au ciel. Divisée 202
+fois, la sphère compte 20 × 4²⁰² ≈ 8,3 × 10¹²² cellules et environ 4,86 × 10¹²²
+bits. Si l’écran est l’horizon d’un observateur tardif, son rayon est de 17,7
+milliards d’années-lumière et la constante cosmologique sort 1,7 % sous
+l’ajustement de Planck. Une division de moins réduit le rayon de moitié, une de
+plus le double, et chacune manque la constante d’un facteur quatre. Avec la part de matière mesurée de 0,3153, une
 reconstruction ΛCDM attribue alors un taux d’expansion de 66,79 km/s/Mpc et un
 âge de 13,92 milliards d’années.
 [Les comparaisons](docs/EMPIRICAL_STATUS.md#the-cosmos-from-the-size-of-the-screen)
@@ -482,8 +483,9 @@ Trois choses parlent en faveur de l’hypothèse.
   électromagnétique détermine comme l’unique point fixe d’une chaîne déclarée.
   Cette capacité borne le monde de chaque observateur. Lue comme l’horizon, elle
   donne une constante cosmologique égale à 12π divisé par son aire. Elle est minuscule parce que l’écran
-  est grand, et une division de plus ou de moins la manque d’un facteur quatre : il
-  n’y a donc rien à régler. Les distances de galaxies de DESI, lues avec le ciel
+  est grand. Le nombre de divisions est la seule donnée choisie pour correspondre
+  au ciel, et une division de plus ou de moins manque la constante d’un facteur
+  quatre : la comparaison désigne donc un seul nombre entier. Les distances de galaxies de DESI, lues avec le ciel
   micro-onde dans un modèle plat à terme de vide constant, demandent 4,3 écarts
   types de plus d’énergie du vide, et elles sont le test le plus dur de ce nombre.
   [Constantes et comparaisons](cosmology/README.md)
