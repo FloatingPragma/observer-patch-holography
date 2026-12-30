@@ -123,6 +123,14 @@ def main():
         assert error > threshold
         print("one-dimensional fit must change at least one of six ranges by more than", threshold)
         slack,axial = distances(squared)
+        shift = EPS / 16
+        # The quarter-side triangular aperture has inradius EPS/(4 sqrt(2)).
+        assert 32 * shift**2 < EPS**2 and 2 * shift < slack - 2 * EPS
+        for home in (18, 35):
+            lo, hi = sqrt_bounds(squared[5, home])
+            contrast = (4 * lo * shift / 3, 4 * hi * shift / 3)
+            print("home", home, "opposite squared-distance contrasts of magnitude in",
+                  decimal_bounds(contrast), "millionths")
         half,quarter = [volume_interval(axial,s) for s in (Q(1,2),Q(1,4))]
         assert quarter[1] < half[0]
         print("bid",bid,"minimum triangle slack >",Q((1000*slack).__floor__(),1000),

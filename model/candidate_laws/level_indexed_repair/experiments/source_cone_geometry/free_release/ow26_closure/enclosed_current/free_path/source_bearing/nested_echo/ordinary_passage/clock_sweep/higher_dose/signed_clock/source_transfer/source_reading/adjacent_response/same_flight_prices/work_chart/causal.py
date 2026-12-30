@@ -14,8 +14,10 @@ W = run_path(str(PASSAGE / "independent_clock/window_ratio/window.py"))
 SCALE = 10**8
 
 
-def graph():
-    _,books,paid,received=next(x for x in W["preparations"]() if x[0]==(97,))
+def graph(preparation=None):
+    if preparation is None:
+        preparation = next(x for x in W["preparations"]() if x[0] == (97,))
+    _,books,paid,received = preparation
     nodes={(int(u),i) for u,t in books.items() for i in range(1,len(t)//2+1)}
     parents={e:set() for e in nodes}
     for e in nodes:
