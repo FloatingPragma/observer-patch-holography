@@ -26,14 +26,14 @@ def pages(bank, loc):
     }
 
 
-def source_bids(bank, loc):
+def source_bids(bank, loc, home=S):
     result = []
     for n in (0, 1, 2):
-        unit = {loc[S]: n}
+        unit = {loc[home]: n}
         copy = reserve(bank, unit)
-        begin = int(copy.credit[loc[S]] + copy.debit[loc[S]])
+        begin = int(copy.credit[loc[home]] + copy.debit[loc[home]])
         advance_reserved(copy, unit)
-        result.append(copy.words(loc[S])[begin:].tobytes().hex())
+        result.append(copy.words(loc[home])[begin:].tobytes().hex())
     return result
 
 
