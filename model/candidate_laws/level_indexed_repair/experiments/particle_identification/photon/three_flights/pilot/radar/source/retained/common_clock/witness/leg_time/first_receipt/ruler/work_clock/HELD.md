@@ -1,0 +1,3 @@
+# Check the same clock on the other published acknowledgements
+
+Use the existing two-reply exposure at marks 437 and 637 to select a positive weight and station origins. One half works. Freeze that weight, those origins and the within-gap placement of outgoing events. Test them on the original repeating block and on the separately acquired single acknowledgements at receipts 400, 401 and 437. The first two cover opposite phases of the pilot. Every selected payment must follow its issue and every local book must remain strictly ordered. A failure keeps the positive two-reply result on its own domain.
