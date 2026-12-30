@@ -38,7 +38,7 @@ The two bounds give a positive guaranteed margin when $B^2<125851/55195$, or $B<
 
 There is a concrete remaining ambiguity in elapsed time. On each release give the three returns the midpoints of their observed X bins. On 356 double all durations after the second science return. On 358 double those before it. The reader verifies that the complete order of every send and receipt admits those three bin midpoints. Each subsequent stretch preserves that order. Each X period then has length between 1 and 2 in its trial. The corresponding physical fractions **337/431 and 290/337** reverse order. 293 stays at its station. Its signal travels through 240 to 195. The records time arrivals at 195 and do not supply the proper age, velocity or travelled distance of any moving product. The third source has a supplied shutter and shares the opportunity programme with the older pilots; its funding is independent, while any common change of pace can be invisible. Establishing a material frequency or a gravitational rate requires the appropriate moving or local clock on that same flight. For the gravity group’s [nested echo](../DRIFT.md#checking-the-same-calibration-on-a-nested-echo), the equivalent test would put an independently funded arrival train through that echo’s own receiving observer.
 
-[Native acquisition](acquire.py) · [Signed records and dated grants](books.json.gz) · [Independent reader and exact inequalities](read.py)
+[A shared five-payment passage in the gravity and particle experiments](TRANSFER.md) · [Native acquisition](acquire.py) · [Signed records and dated grants](books.json.gz) · [Independent reader and exact inequalities](read.py)
 
 ```sh
 python3 -IBS read.py
