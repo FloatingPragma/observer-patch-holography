@@ -24,6 +24,8 @@ O (32676864) observes T–B–P–Y–R with either five workers or the sixth wo
 
 Write $p,y$ for the two translations due to one deposit. On the clocks alone $3p=8y$ and $414p=0$. Even a nonlinear function of the two repeating words gaining a constant $a$ for either deposit on the translation orbit must satisfy $5a=414a=0$. This forces $a=0$. Keeping the initial transients, paid grants or other detector words changes the question.
 
+The [independent clock study](../receipt_phase/README.md) also finds the three versus eight and 414 versus zero coincidences. Its [cumulative counts](../receipt_phase/LIFT.md) recover both source totals for mixtures restricted to P and Y. The [four-source panel](../receipt_phase/panel/README.md) handles a wider menu. Here O discards loading totals and transients. The extra information comes from either exterior reader of the two faces.
+
 ## 2b · Deriving the common counter
 
 Let $L$ be the line advance relative to the withheld copy. We need a correction to a reading on the two faces that cancels the reported difference between 8 and 21. Work modulo 360. Use the same door potential as in the [symmetric calculation](README.md), but allow the two sides to have different prices. For a correction $-bL$ the near prices must be $1+8b$ and $1+21b$. The correction is well defined when $144b=0$ modulo 360. Propagate the two near prices by the three-door balance down the two faces and check the last pair. One solution has $b=50$.

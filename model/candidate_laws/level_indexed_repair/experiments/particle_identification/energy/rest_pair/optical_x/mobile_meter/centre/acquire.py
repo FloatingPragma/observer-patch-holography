@@ -12,12 +12,15 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 R = run_path(str(HERE / "rig.py"))
 A = run_path(str(HERE.parent / "acquire.py"))
-# Allocate journal space for the two full working faces, tags and receivers.
-A["SCOPE"].update(R["SITES"])
+
+
+def instrument(parent, roster):
+    """Allocate extra space only where this copy can write."""
+    return A["Lab"](A["clone"](parent.b, parent.ids, roster=roster), parent.ids)
 
 
 def assay(parent, mode, u, k):
-    lab = parent.copy()
+    lab = instrument(parent, R["SITES"])
     b, ids = lab.b, lab.ids
     before = b.credit + b.debit
     if k < 0 or mode == "replace":

@@ -9,11 +9,11 @@ import sys
 HERE = Path(__file__).resolve().parent
 A = run_path(str(HERE / "acquire.py"))
 C = run_path(str(HERE / "clocks.py"))
-A["A"]["SCOPE"].update(set(C["EDGES"]).union(*C["EDGES"].values()))
+SITES = set(C["EDGES"]).union(*C["EDGES"].values())
 
 
 def clock(parent, donor, count, period):
-    lab = parent.copy()
+    lab = A["instrument"](parent, SITES)
     workers = C["CIRCUITS"][period]
     ids, b = lab.ids, lab.b
     pilot = C["K"]
