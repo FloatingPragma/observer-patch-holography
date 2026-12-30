@@ -48,10 +48,20 @@ def collar(labels, width):
     ), loc
 
 
-def collect(level, width=1):
+def pair_mount(level, near):
     anchor, turn, n = ANCHORS[level]
+    return mount(n, near, anchor, turn)
+
+
+def pair_runs(level, labels):
+    for key, word, delay, present in releases(level):
+        hands, src, _, ends = wire(labels, word, delay)
+        yield key, hands, src, ends, present
+
+
+def collect(level, width=1, *, chart=pair_mount, menu=pair_runs):
     if level == 202:
-        labels = mount(n, contacts, anchor, turn)
+        labels = chart(level, contacts)
         base, loc = collar(labels, width)
     else:
         base = prepare(level, stock=1)
@@ -60,7 +70,7 @@ def collect(level, width=1):
         def near(u):
             return [v if v != base.sink else None for v in table[u]]
 
-        labels = mount(n, near, anchor, turn)
+        labels = chart(level, near)
 
         def loc(u):
             return u
@@ -78,8 +88,7 @@ def collect(level, width=1):
         roster[str(u)] = physical
     reverse = np.sort(base.priority, axis=1)[:, ::-1].copy()
     cases = {}
-    for key, word, delay, present in releases(level):
-        hands, src, _, ends = wire(labels, word, delay)
+    for key, hands, src, ends, present in menu(level, labels):
         stock = base.stock.copy()
         stock[[loc(u) for u in ends]] = 0
         stock[[loc(u) for u in src]] += present
@@ -99,16 +108,15 @@ def collect(level, width=1):
     return dict(roster=roster, cases=cases)
 
 
-def run(record):
-    data = {str(level): collect(level) for level in ANCHORS}
-    assert collect(202, 2) == data["202"]
+def run(record, path=HERE / "books.json.gz", **kwargs):
+    data = {str(level): collect(level, **kwargs) for level in ANCHORS}
+    assert collect(202, 2, **kwargs) == data["202"]
     raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
-    path = HERE / "books.json.gz"
     if record:
         with path.open("xb") as f:
             f.write(gzip.compress(raw, mtime=0))
     assert gzip.decompress(path.read_bytes()) == raw
-    print("Both priorities match every book at five levels and both Level 202 collars.")
+    print(path.name, "both priorities match on five levels and both Level 202 collars.")
 
 
 if __name__ == "__main__":

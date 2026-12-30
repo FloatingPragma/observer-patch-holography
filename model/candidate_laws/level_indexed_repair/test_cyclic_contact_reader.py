@@ -202,6 +202,22 @@ def test_only_one_counter_setting_transfers_to_every_opening():
         reader["LAB"]["audit"](mount, data["offsets"]["00"]["ABBB"], "ABBB", False, (0, 1))
 
 
+def test_two_payments_through_one_inlet_and_no_second_channel():
+    import gzip
+    import json
+
+    folder = ROOT.parent / "free_pair"
+    reader = runpy.run_path(str(folder / "inlet_read.py"))
+    reader["check"]()
+    block = json.loads(gzip.decompress((folder / "inlet.json.gz").read_bytes()))["202"]
+    a, b = [block["cases"][f"30/11/{mode}/11"][0] for mode in "AB"]
+    assert a["3752559"] == b["3752559"] == "05020500"
+    assert a["3752742"] != b["3752742"]
+    a["3752742"] = b["3752742"]
+    with pytest.raises(AssertionError):
+        reader["audit"](202, block)
+
+
 def test_unmarked_pair_loses_the_payer_later_than_the_binary_report():
     import gzip
     import json
