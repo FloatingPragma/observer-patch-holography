@@ -202,6 +202,98 @@ def test_only_one_counter_setting_transfers_to_every_opening():
         reader["LAB"]["audit"](mount, data["offsets"]["00"]["ABBB"], "ABBB", False, (0, 1))
 
 
+def test_fresh_copies_agree_on_the_catcher_credit_even_with_identical_words():
+    reader = runpy.run_path(str(ROOT.parent / "free_pair/page_read.py"))
+    reader["check"]()
+    data = reader["load"]("pages.json.gz")["202"]
+    a, b = [data["cases"][f"30/11/{x}/V"][0]["W"][1]["4080859"] for x in "AB"]
+    assert a == ["3d38", {"3": [4178739, 1]}]
+    assert b == ["3d38", {"3": [4178739, 2]}]
+    b[1] = a[1]
+    with pytest.raises(AssertionError):
+        reader["audit"](202, data, reader["load"]("inlet.json.gz")["202"])
+
+
+def test_single_grant_order_and_common_continuation():
+    runpy.run_path(str(ROOT.parent / "free_pair/order_read.py"))["check"]()
+
+
+def test_neighbour_block_decoder_and_minimum_block_size():
+    reader = runpy.run_path(str(ROOT.parent / "free_pair/three_read.py"))
+    reader["check"]()
+    # With one resident, a receipt must be paid out before a second arrives.
+    with pytest.raises(AssertionError):
+        reader["starts"]("0303", 1, 4)
+
+
+def test_two_stops_generate_all_permutations_and_compare_paired_answers():
+    runpy.run_path(str(ROOT.parent / "free_pair/chamber_read.py"))["check"]()
+
+
+def test_two_payments_through_one_inlet_and_no_second_channel():
+    import gzip
+    import json
+
+    folder = ROOT.parent / "free_pair"
+    reader = runpy.run_path(str(folder / "inlet_read.py"))
+    reader["check"]()
+    block = json.loads(gzip.decompress((folder / "inlet.json.gz").read_bytes()))["202"]
+    a, b = [block["cases"][f"30/11/{mode}/11"][0] for mode in "AB"]
+    assert a["3752559"] == b["3752559"] == "05020500"
+    assert a["3752742"] != b["3752742"]
+    a["3752742"] = b["3752742"]
+    with pytest.raises(AssertionError):
+        reader["audit"](202, block)
+
+
+def test_unmarked_pair_loses_the_payer_later_than_the_binary_report():
+    import gzip
+    import json
+
+    folder = ROOT.parent / "free_pair"
+    reader = runpy.run_path(str(folder / "read.py"))
+    data = json.loads(gzip.decompress((folder / "books.json.gz").read_bytes()))
+    block = data["2"]
+    result, detectors = reader["audit"](2, block)
+    assert result["comparisons"] == 64
+    key = str(detectors[1])
+    a, b = [block["cases"][f"TII/{d}/11"][0] for d in ("10", "01")]
+    assert a[key] != b[key]
+    # Substituting the other book preserves both prefix bits and every count.
+    a[key] = b[key]
+    with pytest.raises(AssertionError):
+        reader["audit"](2, block)
+
+
+def test_two_panels_recover_the_held_settings_despite_identical_counts():
+    folder = ROOT.parent / "free_pair"
+    survey = runpy.run_path(str(folder / "fan_read.py"))
+    readings = survey["check"]()
+    assert readings["001002"] == "001010"
+    assert readings["002001"] == "010000"
+    assert readings["002002"] == readings["012012"]
+
+
+def test_central_reversal_alone_misses_the_odd_harmonic():
+    folder = ROOT.parent / "free_pair"
+    local, joint = runpy.run_path(str(folder / "shared.py"))["check"]()
+    assert local != joint and sum(joint) == sum(local) == 0
+    runpy.run_path(str(folder / "orientation.py"))["check"]()
+
+
+def test_fixed_receivers_read_the_intermediate_drive_and_lose_the_full_history():
+    folder = ROOT.parent / "free_pair"
+    runpy.run_path(str(folder / "cuts.py"))["check"]()
+
+
+def test_arrival_slots_needed_to_preserve_the_measured_permutations():
+    runpy.run_path(str(ROOT.parent / "free_pair/timing.py"))["check"]()
+
+
+def test_fifth_turn_comparisons_cancel_the_weak_pair_on_every_face():
+    runpy.run_path(str(ROOT.parent / "free_pair/colour.py"))["check"]()
+
+
 def test_isolated_answer_does_not_replace_the_shifted_survey():
     reader = runpy.run_path(str(ROOT.parent / "turns/single.py"))
     data = reader["FLIGHT"]["load"](ROOT.parent / "turns/single.json.gz")

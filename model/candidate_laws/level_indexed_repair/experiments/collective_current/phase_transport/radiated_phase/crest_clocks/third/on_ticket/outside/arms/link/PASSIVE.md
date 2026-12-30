@@ -1,0 +1,9 @@
+# Can the separation reach 1945 without powered repeaters?
+
+Before acquisition, use the same three openings and replace the paid junction at 63201 with a rotating one. Give it two units and point it at 63206. Let 63206 pay back first. Its next door is 63203. The two arrivals from 63112 should now leave separately, first through 63152 and then through 63206. Retain the report to 63112 that funds the second announcement. Give the two lines one resident per station. Turn each to its successor. No further funding, collection, pilot, guide, holds or gate intervention is allowed after opening.
+
+The first line has 395 stations and enters 1945 from 1922. The second enters from 1932. Vary only the second route. Replacing two contacts by four round a ring adds two stations. Use 387, 389 and 395 stations. Give 1945 zero residents and point it to empty 1950. Check the ten source entries, the match to both lines and the final acknowledgement by 1950.
+
+**2a · Prediction.** Read which payer appears first at 1945. For a source separation of n transfers the second report arrives n + L − 395 transfers after the first on the installed routes, where L is the second length. A negative value puts 1932 first. At equality the ordinary priority puts 1922 first, and a swapped priority puts 1932 first. On the equal routes expect identical receiver books. On the 389 and 387 routes expect respectively 11, 01 and 00 for the three source settings, with one meaning 1932 first. Flip the priority to check the threshold convention.
+
+**2b · Comparison.** Compare those two reception orders on separate copies with the readings from the earlier guide pilot. Require the local settings at the source to have the same records throughout each comparison. Test a wider collar and opposite service enumeration. This is a new apparatus comparison. The passive run has no pilot clock.
