@@ -79,6 +79,8 @@ def run():
         "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/read.py",
         "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/after_intake/read.py",
         "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/code.py",
+        "../experiments/source_cone_geometry/free_release/source_motion/approach/guide_control/after_source/radial_control/two_job_clocks/local_probe/clock_transfer/flight_pair/fork_echo/gate_controls/virtual_frame/common_readings/held_order.py",
+        "../experiments/particle_identification/joint/recurring_charge/pilot/read.py",
         "../experiments/source_cone_geometry/free_release/source_motion/approach/guide_control/after_source/radial_control/two_job_clocks/local_probe/clock_transfer/flight_pair/fork_echo/gate_controls/virtual_frame/common_readings/read.py",
         "../experiments/particle_identification/joint/exit_charge/cyclic/turns/controller_crossover/joined_flight/central_support/read.py",
         "../experiments/particle_identification/joint/free_probe/two_catches/calibration/relaunch/read.py",

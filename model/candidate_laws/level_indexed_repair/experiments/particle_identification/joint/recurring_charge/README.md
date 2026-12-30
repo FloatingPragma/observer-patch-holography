@@ -25,3 +25,5 @@ Draw a boundary just beyond D. Initially every working register inside holds at 
 The clock reading is its own receipt ordinal. The contact numbers are a count reconstructed from the bilateral tickets of a single unreplenished flight. No clock report is copied downstream in this measurement, and contacts have no assigned duration. The circuit was selected from exploratory door settings, then enrolled for the native experiment. Demonstrating an optical frequency would require a phase measurement and an independent time calibration.
 
 Run `python3 -IBS read.py` to verify the archive in the standard library. Run `python3 -IB acquire.py` with the candidate's native dependencies to reacquire the 20 releases and controls on both collars. [Independent reader](read.py) · [Acquisition](acquire.py)
+
+[Two local clocks on three passages](pilot/README.md) date the same circulating grant and predict the third transferred bracket under two held changes of receipt order.

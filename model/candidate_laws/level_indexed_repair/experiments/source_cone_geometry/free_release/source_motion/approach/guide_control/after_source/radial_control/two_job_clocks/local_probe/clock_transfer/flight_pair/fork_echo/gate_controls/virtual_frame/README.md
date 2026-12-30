@@ -29,3 +29,5 @@ The attainable clock dates and the network response are also compatible with fla
 For a replay run `python3 -IBS clock.py`, `python3 -IBS bound.py` and `python3 -IBS ruler.py` here. In the reference simulator environment run `python -IB acquire.py 21` and `python -IB acquire.py 39`. These scripts verify the saved measurements. Run `python3 -IBS locate.py` for the anonymous readout. The sixth-station page gives its separate held replay.
 
 [A common calibration on the signed return](common_readings/README.md). Two pilot counts predict the independently purchased source bid on the tested preparations. Two fixed straight baselines leave an independent third separation and volume to measure.
+
+[Sixth buyer and 3D distance order](common_readings/README.md#a-sixth-buyer-distinguishes-two-genuinely-three-dimensional-accounts) tests how far a ruler calibrated at the first five stations transfers.

@@ -1,0 +1,5 @@
+# Date the three circuit visits against an independent terminal motor
+
+Use the two original closed six-contact circuits. C=32676893 receives science from N, B and A. X=32676889 shares N with C. Fund the established three-door motor L=32676876 at the opening. Its independent payments graduate X’s book. Following N's first issued science payment to C, give N six separately funded turns. Each sends a matched payment to C and X. Retire the pilot units at their receiving contacts before further service. Compare the complete filtered science books to the archived clock-free release, including the actual priority inside each receiving book.
+
+Fit the mapping from shared N payments to X’s L clock on the first two N payments. Hold out the third through sixth. If the first two science dates six paid contacts apart predict the third by equal spacing, check that prediction as well and retain a failed forecast when the first date is only bounded. Withhold the N pilot and repeat with a gap in the circuit. Let pilot work escape at X as an intrusive control. Test both payer priorities and both source signs. A clock alignment between runs is unnecessary.
