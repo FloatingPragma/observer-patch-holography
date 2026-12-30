@@ -4,12 +4,17 @@ from itertools import combinations
 from math import cos, pi, sin, sqrt
 from pathlib import Path
 from runpy import run_path
+import sys
 
 import numpy as np
 
 
 HERE = Path(__file__).resolve().parent
-PORTS = run_path(str(HERE.parents[4] / "ports.py"))
+sys.path.insert(0, str(HERE.parents[4]))
+try:
+    PORTS = run_path(str(HERE.parents[4] / "ports.py"))
+finally:
+    sys.path.pop(0)
 GATE = PORTS["GATEWAYS"]
 D = 1 / sqrt(5)
 Z = np.exp(2j * pi / 3)

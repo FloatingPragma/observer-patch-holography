@@ -5,6 +5,7 @@ import gzip
 from itertools import product
 import json
 from pathlib import Path
+from runpy import run_path
 import sys
 
 import numpy as np
@@ -64,6 +65,32 @@ def ready(bank):
             and np.array_equal(bank.page[u] != 0, bank.page[v] != 0))
 
 
+def verify(reader, bank):
+    """Check the reconstructed packets and both reported clock histories."""
+    workers = reader.workers
+    for field in ("hand", "credit", "known"):
+        assert np.array_equal(getattr(bank, field)[workers],
+                              [getattr(reader, field)[u] for u in workers])
+    for u in workers:
+        assert bank.mask[u] == reader.labels[u] and bank.debit[u] == reader.sent[u]
+        for k, bits in enumerate((3, 5, 9, 17, 6, 10, 18, 12, 20, 24)):
+            stored = int(bank.page[u, k])
+            page = (stored % (1 << 32) - 1, stored >> 32) if stored else None
+            assert reader.pages[u].get(bits) == page
+    assert list(bank.direct[:2]) == reader.peer
+    for i, marks in enumerate(reader.front):
+        assert np.array_equal(bank.front[i, :len(marks)], marks)
+
+
+def extend(reader, bank, text, rows):
+    from copy import deepcopy
+    copy = deepcopy(reader)
+    for x, section in zip(text, rows, strict=True):
+        copy.read(section, x)
+    verify(copy, bank)
+    return copy
+
+
 def record(trial, reverse):
     prepare, settlement, reserve, advance = library()
     level, seed, priority = trial
@@ -95,6 +122,10 @@ def record(trial, reverse):
         raise AssertionError("Preparation limit")
     base = reserve(cold, donors(a, BLOCK*(duration+1)))
     grant(base, BLOCK*(duration+1), warm)
+    if not reverse:
+        read = run_path(str(HERE / "read.py"))
+        opened = read["opening"](a, warm)
+        verify(opened, base)
     test = reserve(base, donors(a, WORDS[0] + BLOCK*LIMIT))
     grant(test, WORDS[0], None)
     threshold = test.credit[[0, a.bea]].copy()
@@ -124,12 +155,17 @@ def record(trial, reverse):
             value = getattr(later, field)
             assert np.array_equal(future.setdefault(field, value), value)
         assert future.setdefault("lane", int(later.progress[0]) % 2) == later.progress[0] % 2
+        if not reverse:
+            first = extend(opened, encoded, word, record_word)
+            second = extend(first, later, BLOCK*wait, continuation)
         answers = []
         for parent, question in product((encoded, later), ASK):
             end = reserve(parent, donors(a, question))
             records = []
             grant(end, question, records)
             digests.append(end.fingerprint())
+            if not reverse:
+                extend(first if parent is encoded else second, end, question, records)
             answers.append(records)
         result[word] = [record_word, continuation, answers]
     return [trial, warm, result, digests]
