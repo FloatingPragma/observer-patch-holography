@@ -1,0 +1,145 @@
+{
+  "id": "calibrated-echo-clocks",
+  "title": "Can Ada predict an echo after Bea waits?",
+  "rows": [
+    "OW-03",
+    "OW-20",
+    "OW-30"
+  ],
+  "preparation": "Ada at 32670721 releases one payment on a six-station ring. Bea at 33363969 can reply immediately, or wait for ticks from her own prepaid clock before funding a reply.",
+  "scope": "Local paid clocks on the complete Level 1 sphere and a bounded Level 202 patch. The experiment tests clock calibration and proposed conversions between work and echo range. A physical wave speed and a matter frequency remain open.",
+  "frames": [
+    {
+      "label": "Read the two notebooks",
+      "substrate": "On the Level 202 guide, one payment travels four contacts from Ada to Bea and two more back to Ada. Each clock ticks when a separate neighbour pays its observer.",
+      "observer": "Ada issues at her tick 1, receives the return at 3 and sends her next payment at 4. Bea receives and replies at her tick 3. With Bea vacant and the reply grant withheld, she still receives the inquiry and Ada gets no return during the test.",
+      "clock": "A receipt and the following issue can both lie between the same two clock payments.",
+      "reading": "Ada measures two ticks from launch to return. Using her next outgoing acknowledgment as the closing event gives three.",
+      "values": [
+        {
+          "label": "Ada launches",
+          "value": "1"
+        },
+        {
+          "label": "Ada receives",
+          "value": "3"
+        },
+        {
+          "label": "Ada acknowledges",
+          "value": "4"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Withhold the four-tick wait",
+      "substrate": "Start Bea vacant. Fund her reply first after one tick, then after two. Keep the science contacts and the original intake priority fixed. Reserve the four-tick wait for the prediction.",
+      "observer": "On Bea’s direct clock the first two waits give Ada return dates 4 and 5. They predict 7 after four Bea ticks. Bea’s notebook dates the held receipt and reply at 3 and 7. Ada records the return at 7 and acknowledges at 8.",
+      "clock": "On these three runs Ada launches at tick 1. Her dates and Bea’s dates are read separately.",
+      "reading": "Each extra tick Bea waits adds one tick to Ada’s round trip with this clock.",
+      "values": [
+        {
+          "label": "One-tick wait",
+          "value": "return at 4"
+        },
+        {
+          "label": "Two-tick wait",
+          "value": "return at 5"
+        },
+        {
+          "label": "Held four-tick wait",
+          "value": "return at 7"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Change Bea’s clock",
+      "substrate": "A second motor pays Bea’s clock relay. The relay pays Bea on every third pass. The inquiry and reply follow the same science contacts.",
+      "observer": "At Ada’s launch date 1, Bea now receives at 0 and replies at 4. Ada receives at 13 and acknowledges at 14. At launch date 4, Bea receives at 1 and replies at 5. Ada receives at 16 and acknowledges at 17.",
+      "clock": "The one- and two-tick calibration now gives three additional Ada ticks for each extra Bea tick.",
+      "reading": "At launch dates 1 and 4, both predicted intervals match on all 864 withheld runs across the two tested levels. Those launch dates are one full divided-clock cycle apart.",
+      "values": [
+        {
+          "label": "Bea’s held wait",
+          "value": "4 ticks"
+        },
+        {
+          "label": "Ada’s round trip",
+          "value": "12 ticks"
+        },
+        {
+          "label": "Round trip to acknowledgment",
+          "value": "13 ticks"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Launch between the calibrated dates",
+      "substrate": "Move the launch to Ada’s tick 2. Keep the same six-contact route. Bea still waits four ticks of her divided clock.",
+      "observer": "The old calibration predicts a round trip of 12 Ada ticks. Ada issues at 2 and receives at 16, an interval of 14. A one-tick Bea wait at this launch costs five Ada ticks. Adding three Ada ticks for each further Bea tick predicts 14.",
+      "clock": "Ada times the round trip. The change of launch shifts where Bea’s motor is in its three-payment cycle.",
+      "reading": "At launch dates 2 and 3 the original timing forecast passes 648 of 648 direct runs and misses all 648 divided runs. On 48 fresh trials with common clock startup, Bea’s first receipt date lets Ada predict every return. Ignoring that date misses all 24 divided-clock returns.",
+      "values": [
+        {
+          "label": "Original prediction",
+          "value": "12 ticks"
+        },
+        {
+          "label": "Measured round trip",
+          "value": "14 ticks"
+        },
+        {
+          "label": "Recalibrated prediction",
+          "value": "14 ticks"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Compare two reflectors",
+      "substrate": "On the same Level 202 opening, designate station 2 and then station 3 as the immediate reflector. Both enrolled echoes take the same six contacts around the ring.",
+      "observer": "Ada counts two ticks on both round trips. Separate 96-grant work purchases on copies of the exact cold openings give squared ranges of 284/288 for station 2 and 312/288 for station 3. Both clock motors are present and unfunded during each purchase.",
+      "clock": "The comparison uses launch to return on Ada’s own clock. A clock count leaves the location of each event within its tick unresolved.",
+      "reading": "The equal counts do not give an exact conversion to these two work ranges. Within one tick of timing uncertainty a common scale is still possible.",
+      "values": [
+        {
+          "label": "Ada’s two echoes",
+          "value": "2 and 2"
+        },
+        {
+          "label": "Station 2 work range²",
+          "value": "284/288"
+        },
+        {
+          "label": "Station 3 work range²",
+          "value": "312/288"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Keep the two work readings identical",
+      "substrate": "Keep Ada and her first reflector, station 5, fixed. Change the starting doors. The two circuits follow 0→5→4→5→0 and 0→5→4→3→4→5→0.",
+      "observer": "On separate copies of each exact opening, buy the same 96-grant work survey. All four endpoint payment counts agree: 209, 215, 120 and 118. Ada receives the echoes one and two ticks after launch. She acknowledges at two and three ticks.",
+      "clock": "Ada closes on her next issue after receiving the echo. Her closing issue sets the end date and is excluded from the circuit payment count.",
+      "reading": "Across 90 previously unenrolled circuits at each level, two science payments per closing tick predicted every result. Even identical endpoint work counts on the two tested openings leave Ada’s guided travel times distinct.",
+      "values": [
+        {
+          "label": "Both work ranges²",
+          "value": "186/288"
+        },
+        {
+          "label": "4-contact route closes",
+          "value": "2 ticks"
+        },
+        {
+          "label": "6-contact route closes",
+          "value": "3 ticks"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}
