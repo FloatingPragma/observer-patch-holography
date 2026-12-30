@@ -20,6 +20,8 @@ Two complete intervals at 20 fit inside one interval at 27 on the short echo. On
 
 **OW-26 stays Conditional.** A measured source effect with a complete finite implication to an inverse-square attraction of unfitted strength would suffice. The signed work bid, direction of a turn and echo comparisons above discharge narrower premises. The moving balance and physical source calibration in the attraction implication remain open. [Balance implication](../experiments/source_cone_geometry/free_release/BALANCES.md)
 
+**Which part of the echo took longer?** On the five-grant X echo the caller H counted one motor turn after donor formation and three on either control. X dated the interval from hearing the pulse to sending its reply on its own separately funded motor and counted one and three too. Bracketing every endpoint with actual motor receipts permits the same travel time on all legs. Reversing who pays already rules out transferring the earlier ordinary receipt calendar. [Four local dates and controls](../experiments/source_cone_geometry/free_release/clock_ruler/local_phases/README.md) · [Reversed pulse measurement](../experiments/source_cone_geometry/free_release/clock_ruler/reverse/README.md)
+
 **OW-27 stays Conditional.** The clock and direction records are reproducible. Assigning the ratio to a stationary gravitational clock shift and the port angle to gravitational bending still requires physical standards that survive the funding, occupancy and path controls. Both grades are internal. [Scorecard](../SCORECARD.md)
 
 ### Can the entropy measurement predict an area?

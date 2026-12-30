@@ -2,6 +2,8 @@
 
 H (…788046) sends a pulse to T (…788043). The detector pairs the first direct payment T receives from H with the first direct reply T sends back. Each observer records its own receipts. We assume those selected transfers take the same positive time each way and allow the reflector to wait before answering. Under that assumption one radar distance and one clock calibration per source preparation work on two previously measured volleys and on all ten new programmes that returned an echo on each Level 202 patch. Six of those ten produced changed journals. Two further programmes delivered the outward payment and ended without a reply.
 
+**When the payer changes.** In a [held reversal](reverse/README.md), T or X funded the signal. All ten source-silent replies on each collar violated the earlier dates. With two independently driven [local motor clocks](local_phases/README.md), X itself recorded one turn between receiving and replying on the donor-formed opening and three on either control. A single common propagation time accounts for all the H-funded first echoes with these clocks. The tentative gravitational rates below are specific to H-funded receipt clocks and the stated physical assumptions.
+
 ### A ruler the two observers can actually use
 
 Use one H receipt period as the time unit. Date H's receipt i at i and T's receipt j at o + qj. Hence q is the number of H periods occupied by one T period in this reconstruction. The two clock origins can differ. The selected one-way transit is d in the same units. A sender can use the two transferred tickets to separate propagation from the reflector's wait. Its radar range is half the timing-corrected round trip multiplied by its signal speed.
