@@ -37,6 +37,7 @@ def run():
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/passage.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/adjacent.py",
         "../experiments/collective_current/phase_transport/radiated_phase/work_ruler/held_receivers/read.py",
+        "../experiments/collective_current/phase_transport/radiated_phase/work_ruler/held_receivers/marks.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/independent_clock/read.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/independent_clock/source_control.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/forecast.py",

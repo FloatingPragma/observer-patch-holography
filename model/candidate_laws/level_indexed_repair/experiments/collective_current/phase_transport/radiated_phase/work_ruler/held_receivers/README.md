@@ -95,3 +95,40 @@ python3 -IB acquire.py --local
 python3 -IB acquire.py --work
 python3 -IB acquire.py --wide-work
 ```
+
+## A prospective work calibration for ten receiver comparisons
+
+On a new **56-contact** preparation both launch orders produced the forecast
+crests on the five observers’ own marks **2, 4, 6, 8 and 10**. Each had a
+trough on its next mark. The blank and either arm alone gave zero on all
+**105** scored intakes across the fifteen control books. All five receivers
+closed their windows. [Forecast frozen before acquisition](MARKS_PLAN.md) ·
+[Observer and purchase books](marks.json.gz)
+
+At 192 grants, three fixed cuts on the ten pair prices predicted **all ten
+differences between the two crest ordinals**. The calibration used only six
+detected pairs among the first four observers on width 44 at 96 grants.
+There was no detected four-step pair on that preparation. The last cut
+extrapolates the last gap between measured classes. A width-64 check was
+retrospective; the cuts and extrapolation were public before width 56.
+
+| Predicted difference in local mark counts | Price numerator, denominator 576 | Pairs observed |
+| ---: | --- | ---: |
+| 2 | 749, 750, 752, 756 | 4/4 |
+| 4 | 963, 967, 970 | 3/3 |
+| 6 | 1085, 1093 | 2/2 |
+| 8 | 1175 | 1/1 |
+
+The cuts in these numerators were **857, 1025 and 1147**. The nearest
+held price cleared its cut by 28/576. Each of the five buyers funded a
+separate continuation after clearance; no payment reached the artificial
+survey rim. The ten comparisons share five receiver marks and five grant
+experiments. They establish a portable empirical conversion from work
+to a difference in receipt ordinals for this launched disturbance. This
+conversion supplies no clock rate, elapsed time or physical distance
+between stations. [Cold reader and native acquisition](marks.py)
+
+```sh
+python3 -IBS marks.py
+python3 -IB marks.py --native
+```
