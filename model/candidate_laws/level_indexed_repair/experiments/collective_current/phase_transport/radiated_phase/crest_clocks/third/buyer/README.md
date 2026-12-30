@@ -18,3 +18,5 @@ At radius 52 doubling the last gap doubles ordinary paying traffic over the inte
 If a recovered grant fixes the energy per crest and the gap fixes its frequency on a common uniform pilot, any one value of the action scale predicts energies proportional to 1/2 and 1/4. Relative to the measured unit, the errors are |K/2−1| and |K/4−1|. Their maximum is at least **1/3**, attained at K=8/3. Changing units cannot make these assignments agree at both settings. A photon wave packet can have a carrier frequency independent of how often the source emits packets. The assay measures an incremental purchase and the time between arrivals; a carrier phase and total radiation energy are separate physical readings.
 
 Run `python3 -IBS read.py` to verify the local dates, work purchases and matched interventions. Run `python3 -IB acquire.py` in the law's NumPy environment to reproduce all 32 exposures on the two outer windows/service orders. [Acquisition](acquire.py)
+
+[Timing both incoming crests on a fourth clock](rate/README.md) tests whether an unmeasured change of the local rate could make their intervals equal.
