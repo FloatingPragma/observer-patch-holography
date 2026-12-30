@@ -1,0 +1,5 @@
+# Which exterior purchases let the laboratory recover the earlier donor sign?
+
+Use the prejoined complete Level 0 opening with clear guide 5 and the four original sources 6 (+), 4 (−), 12 and 34 (zero). After the paid catch 5 → Ada 0, allow full ordinary service after each additional grant. Enumerate all fixed choices up to two grants at all 38 working sites. Compare fresh words of Ada 0, Bea 11, beacon 14 and motor 18 with and without separating the purchases in the records. A successful result requires separating every unlike-sign pair.
+
+The finite search selected a purchase at 17 then at 34. Test both receiver orders natively. Buy further grants at 14,18,0,0 to deliver a positive event at Bea for every enrolled sign. Park the captured product or withdraw it partway along the earlier flight, leaving the changed guides available. Include a local replenishment without that flight. As an independent test of what was identified, apply this four-source decoding table to every other single-grant source in the same opening that gives the very same 5→0 first intake.

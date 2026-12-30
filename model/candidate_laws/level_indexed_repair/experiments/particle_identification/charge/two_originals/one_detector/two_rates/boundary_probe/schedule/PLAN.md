@@ -1,0 +1,3 @@
+# One purchase at Bea's desk
+
+Repeat the parent experiment without a clearance interval between grants. Once Ada receives the original product, keep it or take it away. Give Bea her entire assay budget in one admission. Run unmodified ordinary service with all working sites active. Classify the conserved source sign using only a positive prefix of Bea's own later issues and receipts; its endpoint must exist on every enrolled run. Enumerate the nineteen eligible donors, both retention controls and both priority orders. Include a wrong dose and check how the answer changes. Test whether a sufficient reserve at Bea fixes the finite prefix for all larger doses directly from its issue-minus-receipt bound.

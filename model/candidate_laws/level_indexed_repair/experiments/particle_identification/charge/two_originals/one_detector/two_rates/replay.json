@@ -31,6 +31,24 @@
       "reading": "A slower test resolves a third turn from zero even after allowing sub-tick uncertainty on a uniformly graduated pilot. The sign of the source inventory gives no contrast.",
       "values": [{"label": "Equal-work donor signs", "value": "+, −, 0, 0"}, {"label": "Post-reset phase residual", "value": "0"}, {"label": "Slow two-rate bin bound", "value": "≤⅑ turn"}],
       "evidence": "README.md"
+    },
+    {
+      "label": "Can Bea identify the sign of the source?",
+      "substrate": "Repeat the same catch from each of 19 enrolled sources. After arrival at Ada, keep the original there or withdraw it to an inactive reserve before Bea’s first purchase. Admit ordinary return payments from the guide.",
+      "observer": "Bea counts incoming tickets during five of her own service grants. Her five counts identify the calibrated source sign in both arms, even if she is never told whether Ada still holds the original.",
+      "clock": "Read grant windows 8, 11, 14, 17 and 19 in order on Bea’s local service record.",
+      "reading": "The guide preserves source information after the product is removed. With all outside payments and reports excluded, positive source 6 and negative source 4 give the four observers identical histories under every permitted local inquiry. Electric action by the product remains open.",
+      "values": [{"label": "Parked 6 (+), tickets", "value": "0, 2, 1, 3, 0"}, {"label": "Parked 4 (−), tickets", "value": "0, 1, 0, 4, 0"}, {"label": "Cases correctly read", "value": "38 of 38"}],
+      "evidence": "boundary_probe/README.md"
+    },
+    {
+      "label": "Can Bea identify the source with one purchase?",
+      "substrate": "After the common catch, leave the original with Ada or remove it. Prepay 33 units at Bea’s desk once. Let ordinary service run with the guide open.",
+      "observer": "Bea reads her own sequence of payments and receipts. With the original removed and the intake priority reversed, negative source 10 and neutral source 34 give her the same first 97 entries.",
+      "clock": "At entry 98 Bea receives from Ada for source 10, but pays observer 14 for source 34. Every enrolled run reaches that entry.",
+      "reading": "Her first 98 entries identify the calibrated sign across all 19 sources, both custody choices and both priorities. At a budget of 36, parked positive source 6 and parked neutral source 21 give exactly the same complete book. The assay reads the guide’s memory.",
+      "values": [{"label": "Smallest sufficient purchase", "value": "33 units"}, {"label": "Local entries needed", "value": "98"}, {"label": "Identical entries at budget 36", "value": "111 of 111"}],
+      "evidence": "boundary_probe/schedule/README.md"
     }
   ]
 }
