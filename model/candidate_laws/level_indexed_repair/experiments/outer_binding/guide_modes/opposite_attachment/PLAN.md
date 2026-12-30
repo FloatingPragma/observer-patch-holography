@@ -7,3 +7,14 @@ On each ±6 guide use the existing flat-work purchase and the measured first doo
 **Basis of the forecast.** Solve the guide’s measured closed-turn balance for a unit drive at the target, then divide all responses by that target's response. The target is then valued at one and an exterior capture at zero. The harmonic value at a ±6 source is 2255/198949631. Each worker can make an arbitrary number of full turns with zero error and a final partial turn of zero, one or two issues. Sum the local prefix bounds only on the side accessible before the target. Their total width exceeds one reading by less than one launch's predicted contribution. The integer counts can therefore be much better resolved than the small mean signal suggests.
 
 **Scope.** This is a retrospective design using the known 4,096-shot archives. A preliminary calculation also explored stopped paths through 300,000 launches. The million-grant totals and twelfth-arrival readings are held. If a repeated path is established from a native matched ticket book and a local door comparison, distinguish the proved repetitions from direct simulator calls. The grants index source attempts. An elapsed time requires an additional recorded clock. A measurement of energy-level splitting would also require a common bound excitation, its frequency and an independent energy measurement.
+
+The exact source-ordinal windows from [the independent work calculation](forecast.py) are below. Each interval includes both endpoints.
+
+| Mount and source | First remote receipt | Twelfth remote receipt |
+|---|---:|---:|
+| Level 3, −6 | 22,193 | 992,679 |
+| Level 3, +6 | 29,304–29,305 | 999,790–999,791 |
+| Bounded Level 202, −6 | 24,384–24,385 | 994,870–994,871 |
+| Bounded Level 202, +6 | 30,142 | 1,000,628 |
+
+The receiver is prepared vacant so its first receipt stops the shot and can later be redeemed. It occupies the attachment of the independently surveyed intact guide. To check that this substitution preserves the approach, compare the original point-release books until that receiver is first reached.
