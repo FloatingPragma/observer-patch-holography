@@ -33,7 +33,15 @@ SLOTS = {
 }
 
 
-def run(width, opening_number=15, axis=1, held=False, paired_only=False, bids=False):
+def run(
+    width,
+    opening_number=15,
+    axis=1,
+    held=False,
+    paired_only=False,
+    bids=False,
+    unlabelled=False,
+):
     mesh, ids, _ = G["LAB"]["LAB"]["apparatus"](width)
     names = {i: u for u, i in ids.items()}
     ring, rim = SITES[:6], SITES[6:12]
@@ -111,7 +119,9 @@ def run(width, opening_number=15, axis=1, held=False, paired_only=False, bids=Fa
             else ("recorded", "fresh", "unmarked", "primed")
         ):
             stock = live.copy()
-            marks = mask.copy() if mode != "unmarked" else np.zeros_like(mask)
+            marks = (
+                np.zeros_like(mask) if unlabelled or mode == "unmarked" else mask.copy()
+            )
             if mode != "fresh":
                 if mode != "staggered_R":
                     stock[ids[ring[axis]]] += 1
