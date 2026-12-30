@@ -1,0 +1,7 @@
+# Do paid clocks retain the order of the half turns?
+
+**2a and 2b.** Run the same [optical approach](FLIGHT.md) to W (32670721) with drive A. Check both panels report 2 after admission. Buy one further A to reach 4. On this reading U = AB and V = BA each return to 4, via 3 or 2 respectively. Test every ordering of three U and four V. Read both pairs after each letter. Ask at 3 and then 5 after the final survey.
+
+The [five answers](FRAME.md) predict exactly 100 admissions at each donor for each of the 35 words. Each U spends twelve on each side and each V spends sixteen. Predict identical total traffic at **every** station, identical final surveys and identical later exits 5 and 4. The intermediate paid reports should give the entire order to both pairs. Use Level 202 collars 5 and 6, each with both circulation senses. Repeat UVVUUVV and VUUVUVV with an intercepted admission and a local replacement.
+
+For an independent calculation assign A and B the matrices with rows (1,1),(0,1) and (1,0),(2,1) modulo five. Multiply in execution order. These chosen lifts should cover eight distinct answers on the 35 words. In particular UVVUUVV and VUUVUVV should have opposite matrices despite identical actions on the five readings. Check the necessity of eight possible records over each reading if a reversible refinement of the measured action is to distinguish the central sign. These are formal comparisons on level-indexed repair v0.1. No quantum phase is supplied to the service. The final law remains open.
