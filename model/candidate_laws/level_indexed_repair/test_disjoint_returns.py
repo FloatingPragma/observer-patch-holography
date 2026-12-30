@@ -253,6 +253,18 @@ def test_ordinary_pair_orders_and_reverse_priority():
     assert lock["period"](485, 2) == (lock["Fraction"](120, 121), lock["Fraction"](121, 120))
 
 
+def test_priority_independent_ticks_and_delayed_clock_failure():
+    reader = run_path(str(HERE / "answer.py"))
+    reader["check"]()
+    ticks = reader["ticks"]
+    received, issued = (False, 7), (True, 5)
+    assert list(ticks([received, (False, 3), issued, issued], 7)) == [2]
+    with pytest.raises(ValueError, match="Two pilot receipts"):
+        list(ticks([received, received, issued], 7))
+    with pytest.raises(ValueError, match="without a following issue"):
+        list(ticks([issued, received], 7))
+
+
 def test_live_clocks_and_changed_hands():
     run_path(str(HERE / "beat_read.py"))["check"]()
 

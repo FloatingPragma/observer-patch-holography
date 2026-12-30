@@ -71,7 +71,11 @@ def chain(books, x, y, relay, px, py):
     return ticks
 
 
-def predecessors(books, clocks):
+def receipt_indices(events, pilot):
+    return (i for i, row in enumerate(events) if row == (False, pilot))
+
+
+def predecessors(books, clocks, indices=receipt_indices):
     """Independent check with the local orders and all internal matched payments."""
     rows = {h: list(PANEL["events"](site)) for h, site in books.items()}
     incoming = defaultdict(int)
@@ -86,7 +90,7 @@ def predecessors(books, clocks):
         for i in range(1, len(events)):
             edge((h, i-1), (h, i))
         if h in clocks:
-            ticks[h] = [(h, i) for i, row in enumerate(events) if row == (False, clocks[h])]
+            ticks[h] = [(h, i) for i in indices(events, clocks[h])]
         for v in rows.keys() - {h}:
             issues = (i for i, row in enumerate(events) if row == (True, v))
             receipts = (j for j, row in enumerate(rows[v]) if row == (False, h))

@@ -64,6 +64,22 @@ Compare the first and last bounds to eliminate the offset b. For N > 2d + 1 this
 
 At 485 ticks the ordinary interval is (241/242, 242/241). The reversed interval is (120/121, 121/120). At 1,088 ticks the complete-sphere implication gives (1085/1087, 1087/1085). These intervals are conditional on regularity. Applying the same strictly increasing nonlinear change to every date preserves every recorded order and can change the relative durations of successive intervals. The books alone therefore leave uniform proper periods, a comparison under motion and the physical scale unresolved.
 
+## A tick that survives the priority change
+
+The receipt clock above gives a different answer if a clerk enters the pilot before another payer. The [follow-up](ANSWER.md) keeps the pilots but uses the **first issue after a pilot receipt** as a tick, whoever receives that payment. The reader needs no relay entry to set its own clock.
+
+### 2a · Why every pilot receipt gets a tick
+
+For any ordinary opening with positive initial holdings, a working register always retains at least one unit. A receipt therefore forces an issue at the next opportunity. The same pilot can pay at most once per intake, since three consecutive issues use different doors. Each receipt from the pilot thus has a distinct following issue. Neither this pairing nor its position among the issues depends on the order in which the receiver enters a batch.
+
+### 2b · What the two readers can agree on
+
+Within the guaranteed span, the new tick j at the first end occurs no later in its book than the payment back to the relay after the jth intake. The relay receives that payment before its (j + 1)st payment to the other end. The other end records that receipt before its first issue after intake j + 1, **in either priority**. This proves the one-tick bound without any priority restriction, including in the [complete-sphere calculation](lock_sphere.py). Keep the original receipt result for comparison.
+
+Even after the guaranteed span, the order constraints among issues survive every permutation of receipt priority. Indeed, the senders and outgoing partners depend on holdings and starting doors. Each intake contributes the same number of units and the same union of marks under any permutation, so induction gives the same issues. Within the graph of the three books, the dependencies of an issue are the previous local issue and the senders of all matched receipts since that issue, including their predecessors. Reordering those receipts changes none of these dependencies. Deleting receipts from this graph after carrying those dependencies forward therefore leaves the same order on issues. Agreement to one tick can still end as the streams thin out.
+
+The [reader](answer.py) checks all twelve pairs of opposite priorities, two, three and six units at each of the four levels. The tick positions among issues and both lists of required opposite ticks agree through settlement on every pair. On the bounded six-unit comparison they stay within one through **562 ticks** in both orders. At tick 563 of observer 10 the three books require just 561 ticks of observer 0. The final counts are 1,060 and 1,072. The four-unit bounded comparison first permits a lead of two at tick 237. These extensions past the predicted lengths are observations on those seeds. No elapsed time or physical rate enters either check.
+
 ## Replay
 
-Run `python -IB lock.py` and `python -IB lock_sphere.py`. The [original acquisition](../../../../../../../flight_clocks/contact_clocks/acquire.py) reproduces the [four-unit records](../../../../../../../flight_clocks/contact_clocks/pointer-books.json.gz) (SHA-256 `932fcf8e66036494e3b31bdf118004469993d2afa7f30a316c76cb232af4be7a`) and [other openings](../../../../../../../flight_clocks/contact_clocks/books.json.gz) (SHA-256 `f0054e025b7200ba30fa2cd0b95c76ea3343fb00db4a8cda7171af29bc6b5fa0`).
+Run `python -IB lock.py`, `python -IB lock_sphere.py` and `python -IBS answer.py`. The [original acquisition](../../../../../../../flight_clocks/contact_clocks/acquire.py) reproduces the [four-unit records](../../../../../../../flight_clocks/contact_clocks/pointer-books.json.gz) (SHA-256 `932fcf8e66036494e3b31bdf118004469993d2afa7f30a316c76cb232af4be7a`) and [other openings](../../../../../../../flight_clocks/contact_clocks/books.json.gz) (SHA-256 `f0054e025b7200ba30fa2cd0b95c76ea3343fb00db4a8cda7171af29bc6b5fa0`).
