@@ -16,9 +16,9 @@ DOSES = (96, 192, 6480)
 FILE = HERE / "order.json.xz"
 
 
-def neighbours(i):
+def neighbours(i, ring=RING):
     """Plus and minus neighbours of the station in slot i."""
-    before, after = RING[i - 1], RING[(i + 1) % len(RING)]
+    before, after = ring[i - 1], ring[(i + 1) % len(ring)]
     return (after, before) if i % 2 else (before, after)
 
 
@@ -32,14 +32,14 @@ def edges():
     return {LAB["EDGE"](u, v) for u, v in zip(PATH, PATH[1:])}
 
 
-def first(sites, order, bits):
+def first(sites, order, bits, ring=RING):
     """Match the first issue and receipt in each direction and check local order."""
-    assert set(sites) == set(range(38))
+    buyers = tuple(h for h in ring if h % 2 == 0)
     sent, received, controls = {}, {}, {}
-    for i, h in enumerate(RING):
-        plus, minus = neighbours(i)
+    for i, h in enumerate(ring):
+        plus, minus = neighbours(i, ring)
         near, priority, tape = sites[h]
-        initial = bits & (1 << BUYERS.index(h)) if h in BUYERS else 0
+        initial = bits & (1 << buyers.index(h)) if h in buyers else 0
         known = initial
         outgoing, incoming = [], []
         for j, t in enumerate(bytes.fromhex(tape)):
@@ -58,8 +58,8 @@ def first(sites, order, bits):
                     received[v, h] = mark
                     # A relay learns the sender's bit. A source learns the other
                     # source's bit by way of their shared relay.
-                    source = v if v in BUYERS else next(u for u in neighbours(RING.index(v)) if u != h)
-                    bit = 1 << BUYERS.index(source)
+                    source = v if v in buyers else next(u for u in neighbours(ring.index(v), ring) if u != h)
+                    bit = 1 << buyers.index(source)
                     assert not (known & bit) and mark & bit == bits & bit
                     controls[v, h] = (bit, j)
                 known |= mark
@@ -67,7 +67,7 @@ def first(sites, order, bits):
                 break
         assert outgoing == ([plus, minus] if order == "reversed" else [minus, plus])
         assert incoming == ([plus, minus] if order == "opposed" else [minus, plus])
-    assert len(sent) == 16 and sent == received
+    assert len(sent) == 2 * len(ring) and sent == received
     return controls
 
 
@@ -75,6 +75,7 @@ def switch(trials, order):
     assert len(trials) == 16
     for bits, rows in enumerate(trials):
         sites = dict(enumerate(rows))
+        assert set(sites) == set(range(38))
         LAB["FLIGHT"]["tickets"]["network"](sites)
         controls = first(sites, order, bits)
         for h, (near, priority, tape) in sites.items():

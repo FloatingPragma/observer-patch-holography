@@ -16,14 +16,14 @@ NATIVE = RUN["NATIVE"]
 RING = TEST["RING"]
 
 
-def prepare(order, bits, seed=31000):
+def prepare(order, bits, seed=31000, ring=RING):
     a = NATIVE["prepare"](level=0, seed=seed, stock=4, placement=1)
     a.mask.fill(0)
-    a.sources = list(TEST["BUYERS"])
+    a.sources = [h for h in ring if h % 2 == 0]
     for k, u in enumerate(a.sources):
         a.mask[u] = bits & (1 << k)
-    for i, u in enumerate(RING):
-        plus, minus = TEST["neighbours"](i)
+    for i, u in enumerate(ring):
+        plus, minus = TEST["neighbours"](i, ring)
         a.hand[u] = a.near[u].tolist().index(plus if order == "reversed" else minus)
         first = [plus, minus] if order == "opposed" else [minus, plus]
         third, = [v for v in a.priority[u] if v not in first]
