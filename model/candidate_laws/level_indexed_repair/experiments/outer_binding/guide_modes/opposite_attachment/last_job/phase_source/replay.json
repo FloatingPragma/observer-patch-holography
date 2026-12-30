@@ -31,6 +31,24 @@
       "reading": "On 358 both settings give the same four returns, and both clocks put the second one earlier than on 356. With uniform marks within each run, 195 distinguishes two disjoint duration ranges even though the payer order agrees.",
       "values": [{"label":"358 · 195 / 240","value":"12 / 9"},{"label":"356 · science / reference","value":"13/16 < ratio < 15/16"},{"label":"358 · science / reference","value":"11/16 < ratio < 13/16"}],
       "evidence":"README.md#where-two-records-of-arrival-order-agree"
+    },
+    {
+      "label": "Resolve the timing gap with a finer clock",
+      "substrate": "Keep both held short releases, the pilot at 240 and all science and reference payments. At 195 buy a mark every two service opportunities instead of every three.",
+      "observer": "195 reads both arrivals and 240 brackets them independently.",
+      "clock": "At each station, bin zero contains the first science return. Divide the interval to the second science return by the interval to the reference.",
+      "reading": "The reference stays in bin 24 at 195. The science returns fall in bins 21 and 18. If its marks are uniform within each run, the ratios differ by more than 1/24 even with separate tick units.",
+      "values": [
+        {
+          "label": "356 · science / reference",
+          "value": "20/24 < ratio < 22/24"
+        },
+        {
+          "label": "358 · science / reference",
+          "value": "17/24 < ratio < 19/24"
+        }
+      ],
+      "evidence": "finer_clock/README.md"
     }
   ]
 }
