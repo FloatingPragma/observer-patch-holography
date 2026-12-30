@@ -1,6 +1,6 @@
 # Two observers recover the same incident reading on their own clocks
 
-[Testing the same dates at a gravity fork](CLOCK.md) gives a sharp limit on a common issue and receipt calibration.
+[Testing the same dates at a gravity fork](CLOCK.md) gives a sharp limit on a common issue and receipt calibration. A [directed pilot clock](TRANSFER.md) transfers across the two instruments. Z alone reads a count modulo 18 that selects one of the three proposed ternary assignments.
 
 **Z's first issue and N's local book through its seventh new receipt recover the incoming contribution (1, 1) on three different paths.** These two observers use a new series of purchases, all at Z = 33358343. They reproduce the [previous six buyers' answer](../README.md) on both measured Level 202 collars. No individual grant ordinals, ready doors, labels or earlier deposits enter this decoder.
 

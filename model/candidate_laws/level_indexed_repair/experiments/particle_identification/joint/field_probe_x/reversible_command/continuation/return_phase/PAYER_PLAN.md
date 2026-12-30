@@ -1,0 +1,5 @@
+# Keep the receivers, change the payer
+
+After deriving the incompatible common weights, allow fixed nonnegative local weights for N and Z separately. Compare cycles of Z, N and W additions on the same aligned opening. Hold P back. Count local issues and receipts. Demand equal duration of each recurring pair of books on repetition. Use only these two types of entry for the main fit.
+
+W and Z should each drive N through nine issues and nine receipts. At Z the Z drive should give 21 issues and three receipts, the W drive three of each. This would force the Z clock to count receipts only. The six-grant N cycle should give N nine issues and three receipts, forcing its clock to count issues only. The surviving scale would put three N issues per Z receipt. Test P and both directions of the joint contact. On the gravity fork compare the role rule on all receipts to a version counting just the motor at Y. A pilot clock that discards science payments can establish shared progress and still miss the wait inside one interval.
