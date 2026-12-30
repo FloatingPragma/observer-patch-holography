@@ -24,3 +24,5 @@ python3 -IBS check.py
 ```
 
 The reader pairs scientific issues with received ticket words under each of two receiver priorities, checks the cold and capture price panels, and reconstructs the twelve occupied sites at capture. Each permitted further payment to V decreases the payer's local signed inventory by `q(V)` and increases V's by the same amount modulo three. Three guides give 69,051 explored payment prefixes and three give 61,915 with the seven-resident allowance. These counts describe distinct partial payment paths and carry no probability weights. The search covers these six openings, their measured ternary comparison, and the stated resident and door changes. Other preparations, continuous electric charge and electron identity remain open.
+
+[Following the whole regional change](continuous/README.md) gives a different bound. At radius four a single guide delivers either sign or zero on the same fifteenth payment into 32674307. Two nearby task prices recover the sign even if a missing resident stops the last payment.
