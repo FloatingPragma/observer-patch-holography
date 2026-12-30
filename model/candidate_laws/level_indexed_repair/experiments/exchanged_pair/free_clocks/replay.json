@@ -1,0 +1,84 @@
+{
+  "id": "two-free-return-clocks",
+  "title": "Can two observers agree on a free return clock?",
+  "rows": [
+    "OW-03",
+    "OW-04"
+  ],
+  "preparation": "Two unsteered surpluses on a settled complete Level 1 sphere, two receivers, four combinations of launch sites, and source controls.",
+  "scope": "Relative periods of repeat arrivals on the measured releases. Proper duration at rest and a particle frequency remain open.",
+  "frames": [
+    {
+      "label": "Trace both inputs",
+      "substrate": "One surplus starts at each of two homes on the settled sphere. Ordinary transfers carry both to collection.",
+      "observer": "72 and 12 classify receipts by the neighbour who issued them. The matched books trace both origins.",
+      "clock": "Each station reads its own local order up to collection.",
+      "reading": "The same settings work when the two original launch pairs are crossed.",
+      "values": [
+        {
+          "label": "Separated source pairs",
+          "value": "4"
+        },
+        {
+          "label": "Blindly crossed pairs",
+          "value": "2"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Count all arrivals",
+      "substrate": "Neither input receives further funding between release and collection.",
+      "observer": "72 sees ABBABBABBABBA. Observer 12 sees BAABAABAA.",
+      "clock": "Each A or B arrival marks the corresponding return stream.",
+      "reading": "The receivers require disjoint ratios of A period to B period in any constant local units.",
+      "values": [
+        {
+          "label": "72 requires",
+          "value": "7/4 < r < 5/2"
+        },
+        {
+          "label": "12 requires",
+          "value": "1/3 < r < 2/3"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Keep one inlet per source",
+      "substrate": "Both ordinary releases are reconstructed from signed histories.",
+      "observer": "72 listens to 45 and 65. Observer 12 listens to 49 and 3.",
+      "clock": "The local words become ABABABABA and BABABA.",
+      "reading": "Every ratio strictly between 3/4 and 3/2 fits the complete causal history. Equal periods are one option.",
+      "values": [
+        {
+          "label": "Lower bound",
+          "value": "3/4"
+        },
+        {
+          "label": "Upper bound",
+          "value": "3/2"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Give both grants to one launcher",
+      "substrate": "Admit two grants at the same home on an independently settled copy.",
+      "observer": "On its first two accepted receipts 72 reads AA or BA for the four single-origin doubles and AB for every split.",
+      "clock": "72 uses its own credits 554 and 555. Observer 12 sees the same entire word on both-at-65 and on a split.",
+      "reading": "72 identifies whether one or two of the enrolled sources launched the work. One grant alone can activate both inlet labels, so counting labels cannot establish how many sources fired.",
+      "values": [
+        {
+          "label": "Matched-dose splits",
+          "value": "4"
+        },
+        {
+          "label": "Held doubles",
+          "value": "4"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}
