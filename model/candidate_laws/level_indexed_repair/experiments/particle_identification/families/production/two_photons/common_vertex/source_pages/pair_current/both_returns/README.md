@@ -17,6 +17,8 @@ The routes first join at 33360898. On simultaneous redemption this relay receive
 
 The writer dates belong to the original feeders. Both remote buyers can read and later compare those dates without synchronizing their clocks. Separate purchases on the *same continuation* let both buyers pay their next independent job for one grant each, in either order. After withholding both redemptions they each need two. Redeeming the shorter catcher twice reproduces both discounts at both sites. [Bilateral purchase tickets](bids.json.gz)
 
+Three observers can identify all 20 encounters feeding these catchers with the ink disabled. Two complete remote first-receipt books alone have an exact ten-encounter ambiguity. [Three-observer measurement and control](THIRD.md)
+
 ### What can a remote observer certify?
 
 * **Both distinct catchers paid.** For each of the 20 source settings where the benchmark finds a live meeting followed by these two stops, the page from 33363969 at 33360908 identifies a mixed redemption on the eight tested funding schedules. The 19 other openings were held out after the comparison at opening 15. Both ring priorities reproduce it. With the ink removed from the reading, two positive receipts still identify a mixed redemption. Observer 33363971 hears from 33363974, and 33360908 hears from 33360921. Across the complete eight-schedule menu every individual observer's unmarked book has at least one ambiguity. Suppressing production and paying fresh local grants can reproduce every unmarked payout. [Independent reader](read.py) · [Held schedules](held.json.gz)
@@ -26,3 +28,5 @@ The writer dates belong to the original feeders. Both remote buyers can read and
 This closes the selection of a shared production event by two remote buyers on this preparation. It bears on OW-08 and the electric-identification premise of OW-01. The routes, label apparatus, inward drive and capture work standard are supplied. Opposite signed work at the original catchers and spendable deposits at the two remote buyers establish a comparison to test with an independent electric or radiation probe. Physical conjugacy and annihilation to photons remain open.
 
 Run `python3 -IBS read.py`. With the reference law’s NumPy environment run `python -IB acquire.py` with no arguments, then separately with `--held`, `--all` and `--bids`. Each acquisition compares widths 8 and 10. [Prospective tests and controls](PLAN.md)
+
+[Independent work probes on the same 20 source histories and the common detector control](JOIN.md)

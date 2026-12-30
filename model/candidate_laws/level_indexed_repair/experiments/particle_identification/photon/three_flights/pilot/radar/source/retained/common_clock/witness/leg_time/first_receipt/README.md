@@ -42,3 +42,5 @@ On each guide, 1950 counts t marks from launch to return. Its 2t payments delimi
 These records do not identify a photon or a gravitational delay. The final repair law remains open.
 
 Run `python3 -IBS read.py` to check the [ordinal comparisons](read.py), pilot controls and rational bounds. Replay the guide exposures in the simulation environment with `python -IB acquire.py`.
+
+[Follow-up with complete dates, different payers and a bound using only R’s clock](joint_dates/README.md)

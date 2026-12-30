@@ -1,0 +1,58 @@
+{
+  "id": "shared-guide-clock-phases",
+  "title": "Can two observers carry their clock calibration across launches?",
+  "rows": ["OW-03", "OW-29", "OW-30"],
+  "preparation": "Send a marked payment along two Level 202 guides that share the directed contact from 1940 to 2035. Each observer counts receipts from the same local payer on both runs.",
+  "scope": "Tests which clock offsets and travel times fit these guide records. Each launch can have its own origin. A common period and a time conversion from measured work are trial calibrations. Particle frequency and a universal light speed remain open.",
+  "frames": [
+    {
+      "label": "Measure the shared contact",
+      "substrate": "Both guides carry a payment from 1940 to 2035. Independent work purchases price that contact using 96 grants.",
+      "observer": "1940 and 2035",
+      "clock": "1940 counts receipts from 1943. 2035 counts receipts from 2038.",
+      "reading": "The same two payers supply 36 marks per receiver on each run. A shared clock calibration gives the same offset between equally numbered marks on both runs.",
+      "values": [
+        {"label": "Squared work length on each run", "value": "95/144"},
+        {"label": "Marks per receiver per run", "value": "36"}
+      ],
+      "evidence": "GUIDE_OFFSETS.md"
+    },
+    {
+      "label": "Bracket the first flight with fourth marks",
+      "substrate": "On negative guide 4/1/1603, 1940 pays 2035. The payment arrives before 2035's next issue.",
+      "observer": "1940 and 2035",
+      "clock": "Each observer compares its issue with its own fourth pilot receipt.",
+      "reading": "1940 issues before its fourth mark. 2035 issues onward after its fourth mark. The flight plus the wait at 2035 lasts longer than the offset between their fourth marks.",
+      "values": [
+        {"label": "1940 issues", "value": "Entry 5, before mark 4"},
+        {"label": "2035 issues onward", "value": "Entry 6, after mark 4"}
+      ],
+      "evidence": "GUIDE_OFFSETS.md"
+    },
+    {
+      "label": "Bracket the second flight with third marks",
+      "substrate": "On negative guide 4/2/189, 1940 receives the signal and then pays 2035 over the same contact.",
+      "observer": "1940 and 2035",
+      "clock": "Each observer compares its incoming signal with its own third pilot receipt.",
+      "reading": "1940 receives after its third mark. 2035 receives before its third mark. The wait at 1940 plus the flight is shorter than the same offset. If the flight time transfers, the first run's wait at 2035 must be longer.",
+      "values": [
+        {"label": "1940 receives", "value": "Entry 4, after mark 3"},
+        {"label": "2035 receives", "value": "Entry 3, before mark 3"}
+      ],
+      "evidence": "GUIDE_OFFSETS.md"
+    },
+    {
+      "label": "Test the same calibration on sixteen guides",
+      "substrate": "Match every science issue and receipt and preserve every recorded order. Allow individual relays to wait for different durations.",
+      "observer": "Pilot receivers on all 16 guides",
+      "clock": "One fixed offset per receiver and payer across every launch. One guide period is the time unit.",
+      "reading": "All records admit a mean relay wait of half a period with either travel conversion shown. They also admit means of 0.49 and 0.51 at the first conversion. The measured orders discriminate a constant delay but leave the scale open.",
+      "values": [
+        {"label": "Travel periods per work-length unit", "value": "1/100 or 1/150"},
+        {"label": "Shared pilot offsets", "value": "61"},
+        {"label": "Entries checked", "value": "137,024"}
+      ],
+      "evidence": "GUIDE_OFFSETS.md"
+    }
+  ]
+}
