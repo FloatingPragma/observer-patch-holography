@@ -20,6 +20,8 @@ On the released optical catch, a disjoint eight-station meter follows one payabl
 
 On the ordinary seed-1477 opening, retiring one received unit in turn at each of five relays breaks the natural six-contact circuit at that relay. With a 150-contact collar, observer 1209 still receives the exact signed return at receipt 1495 in every case. The intermediate witnesses distinguish causal histories that the endpoint alone cannot. [Relay withdrawals, narrow opening and restorations](experiments/particle_identification/propagation/ordinary_front/single_issue/absorbers/recombine/circulation/natural/relay_shutter/README.md)
 
+On the same X preparation, D and R each start empty, bank 4,096 direct receipts and pay out 4,095 jobs after beam shutdown. A real payout from each reduces the restored job at X from eight grants to seven. The corresponding net radiative energy at those banks remains uncalibrated. [Terminal work, substitutions and electron thresholds](experiments/particle_identification/joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/stored_outputs/README.md)
+
 [Full criteria and theorem references](../REQUIREMENTS.md)
 
 ### OPH premises and predictions
