@@ -27,3 +27,5 @@ The [joint timing check](prefix.py) also imposes one constant positive time in e
 For OW-27 this measures a change in how the caller’s and reflector’s clocks fit between each other’s records. The two preparations with an occupied C still differ. A conversion of these ticks to proper time and a prediction for freely propagating light around an independently weighed source remain open.
 
 Run `python3 -ISB read.py` and `python3 -ISB prefix.py` on the [original signed books](../books.json.gz).
+
+A retrospective [single-echo check](single_echo.py) tests the 276 earlier programmes on both collars. Among 120 C3/vacant pairs with the same returned ticket route, retained bids and silent B and C, only 12 pairs of nonempty caller/reflector windows share their receipt indices across arms; ten have equal lengths in ticks. None reverses containment, even allowing ties. Including the archived formation receipts gives 35 window pairs and still no reversal. The first two continuing volleys supply additional clock records.
