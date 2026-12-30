@@ -33,3 +33,5 @@ There is a positive prediction for the same trial. On the all-forwarding mount, 
 These six observers can distinguish a simple point-source potential from the response to a returning boundary using only paid records. A Coulomb theory with the actual boundary conditions could give a different prediction. The measured quantity here is an exterior payment rate. To establish electric force, the observers still need work on a separately calibrated test charge, independent range readings on the same preparation and, for the strength claim, a prediction of the coupling. OW-20 remains Partial.
 
 Run `python -IB geometry.py` in the reference-law environment with SymPy to verify the source and receiver records on both mountings of the screen and all three experiments.
+
+A [separate work-range survey](work/README.md) at these six stations tests the Coulomb fit and its extension to positive massive components.
