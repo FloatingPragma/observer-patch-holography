@@ -35,8 +35,11 @@ def charts(bank, pos, pages):
                 for group in (bank.near, bank.priority)] for u in pages}
 
 
-def run(key, old, when, reverse):
+def run(key, old, when, reverse, meter=None):
     opening, _, pos = scene(key)
+    extra = None
+    if meter is not None:
+        opening, pos, extra = meter(opening, pos)
     a, d = old["donors"]
     x, y = old["inner"][3], old["trap"]
     witness = old["path"][-2]
@@ -47,30 +50,40 @@ def run(key, old, when, reverse):
         bank.advance(limit=1, reverse=reverse)
         assert not bank.settled
     assert bank.debit[pos[a]] == 1 and not bank.credit[pos[a]]
-    bank = W.reserve(bank, [pos[a], pos[d]])
-    release = [pos[a], pos[d]] if when == "early" else [pos[a]]
+    drive = [] if extra is None else [pos[extra]]
+    bank = W.reserve(bank, [pos[a], pos[d], *drive])
+    release = [pos[a], *drive]
+    if when == "early":
+        release.append(pos[d])
     W.advance_reserved(bank, release, limit=0)
+    # The late trigger names the fork's ticket, even with an extra payer at Y.
+    fork = old["path"][-1]
     trigger = {"early": None, "together": witness, "late": y}[when]
+    gate = W.chart(fork).index(y)
     tests = {}
     while not bank.settled:
         previous = deepcopy(bank)
         bank.advance(limit=1, reverse=reverse)
-        for u in (x, y):
+        for u in ((x, y) if meter is None else (x,)):
             if previous.credit[pos[u]] == 0 and bank.credit[pos[u]]:
                 assert bank.credit[pos[u]] == 1
                 tests[u] = [basket(b, pos, u) for b in (previous, bank)]
-        if trigger is not None and bank.credit[pos[trigger]] == 1:
+        if trigger is not None and (bank.sent[pos[fork], gate] if trigger == y
+                                    else bank.credit[pos[witness]]):
             W.advance_reserved(bank, [pos[d]], limit=0)
             trigger = None
     assert not bank.remaining and trigger is None
     assert not bank.stock[bank.a.sink]
-    assert bank.funding_log == {(pos[a], 1): (1,), (pos[d], 0): (1,)}
+    expected = {(pos[a], 1): (1,), (pos[d], 0): (1,)}
+    if drive:
+        expected[drive[0], 0] = (1,)
+    assert bank.funding_log == expected
     pages = words(bank, pos)
     assert sum(map(len, pages.values())) == 2*int((bank.credit + bank.debit).sum())
-    assert set(tests) == {x, y}
+    assert set(tests) == ({x, y} if meter is None else {x})
     controls = [basket(bank, pos, x, e) for e in range(3)]
     names = set(pages)
-    for probe in [*tests[x], *tests[y], *controls]:
+    for probe in [*tests[x], *tests.get(y, []), *controls]:
         names.update(probe[1])
     return dict(pages=pages, tests=tests, controls=controls,
                 charts=charts(bank, pos, names), digest=bank.fingerprint()), bank
