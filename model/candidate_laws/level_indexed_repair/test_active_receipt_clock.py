@@ -21,6 +21,7 @@ def test_active_resolution_and_ordinary_limits():
 
 def test_all_held_arrivals():
     ACTIVE["main"]()
+    ACTIVE["check_load"]()
 
 
 def test_moved_receipt_preserves_counts_but_breaks_the_prediction():

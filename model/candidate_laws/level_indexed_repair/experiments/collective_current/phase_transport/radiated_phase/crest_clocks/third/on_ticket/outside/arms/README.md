@@ -1,5 +1,7 @@
 # Two groups time the same releases
 
+[Two receipt clocks](ACTIVE.md) put all 298 consecutive answers in the predicted slots at 1945. A four-value counter permits equal flight time on that apparatus. On the [ordinary train](RECEIPTS.md), a proposed receipt ratio failed in all six transfer trials.
+
 [Seventeen first deliveries](CEILING.md) fit between two pilot receipts at 62737. A single change of clock units can reconcile the selected work and waiting constraints only below a calculable limit.
 
 [Two ordinary pilot clocks](TOGETHER.md) stay within one tick for 485 ticks on the six-unit Level 202 patch. The comparison works in both directions without constant travel times.

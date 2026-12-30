@@ -55,6 +55,21 @@ def calibration():
         yield dates
 
 
+def check_load():
+    # Earlier exposures only archived the four changing books. Explicitly
+    # supply the 150 ordinary copies for the untouched homes.
+    root = CLOCK["RULER"]
+    ordinary = READER["load"](root / "feedback/period.json.gz")
+    base = {u: w*150 for u, w in ordinary.items()}
+    changes = READER["load"](root / "work_clock/load_test/marks.json.gz")
+    for n in (1, 2, 3, 10):
+        row = changes[str(n)]
+        assert set(row) == {"1945", "1947", "1949", "1950"}
+        for dates in calibration():
+            verify(base | row, tuple(437+20*k for k in range(n)), dates)
+    print("Both clocks cover all four previous load controls.")
+
+
 def main():
     data = READER["load"](HERE / "active.json.gz")
     assert set(data) == {"mixed", "dense"}
@@ -68,3 +83,4 @@ if __name__ == "__main__":
     if not __debug__ or sys.argv[1:]:
         raise SystemExit("Enable assertions and run without arguments.")
     main()
+    check_load()
