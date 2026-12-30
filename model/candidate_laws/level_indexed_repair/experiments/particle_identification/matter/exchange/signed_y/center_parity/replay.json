@@ -1,0 +1,35 @@
+{
+  "id": "exchange-at-one-junction",
+  "rows": ["OW-07"],
+  "title": "Can one observer tell whether two releases exchanged?",
+  "preparation": "Two initially separate spendable units start at A and T on a Level 202 three-arm guide. The two junctions have independently priced equal signed work savings of +⅓ or −⅓. The central observer C reads its incoming and outgoing tickets.",
+  "scope": "The readings identify the actual exchange of the two work trajectories. OW-07 still requires an interference measurement that distinguishes positive and negative exchange phase.",
+  "frames": [
+    {
+      "label": "Match the first receipt and the first payout",
+      "substrate": "On either four-site junction, C issues to D, A and T in that order. Both releases use all six directed contacts exactly once. A different sequence of service permissions lets C receive its second unit from T or D.",
+      "observer": "C first receives from A and pays D in both runs. With inputs A, T, D it changes arms on all three passages and the releases exchange. With A, D, T it changes arms twice, then pays back to T. The releases end where they started.",
+      "clock": "C at 33358336 or 32674305 sees three alternating receipts and issues. The two initial entries agree across the runs. Each of the six matched payments identifies its payer and recipient.",
+      "reading": "Every cross-branch passage exchanges one release with the vacant leaf. When both original sites are occupied again, an odd count means the releases traded places. Both signed junctions give the same rule.",
+      "values": [
+        {"label": "First two entries", "value": "A → C → D in both"},
+        {"label": "Exchanged", "value": "3 changes of arm"},
+        {"label": "Direct", "value": "2 changes of arm"}
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Park the second release farther down one arm",
+      "substrate": "Give the T branch one more station and move its initial unit there. Allow the other release to make three passages through C, from A to T, T to D, and D back to A.",
+      "observer": "C counts three changes of arm. The separate bilateral tickets show that the moving unit returned to A and the parked unit made no payment. In the original four-site opening a different control, releasing both units freely, makes C receive both before its first payout.",
+      "clock": "C reads the active payer and the next recipient on each of its three passages. Knowing the initial branch occupancies lets C also track which branch contains the other unit.",
+      "reading": "The short rule fails on a longer arm. A comparison that also keeps the order of the two units along their branches correctly reads a direct return. Two simultaneous arrivals instead leave the pairing ambiguous.",
+      "values": [
+        {"label": "Changes of arm", "value": "3"},
+        {"label": "Exchanges", "value": "0"},
+        {"label": "Ungated control", "value": "2 receipts before payout"}
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}
