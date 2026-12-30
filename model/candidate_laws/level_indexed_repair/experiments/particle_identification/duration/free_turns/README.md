@@ -6,6 +6,8 @@
 
 The law is level-indexed repair v0.1. The final law remains open. These are exact finite counts on supplied openings. A proper time calibration against an independent instrument remains open.
 
+**Ordinary traffic breaks the period.** With four residents initially, a [five-payment detour](TRAFFIC.md) overturns the calibration that two direct books alone would permit. The bounded Level 202 comparison forces more than 10% variation across the two readers' three-interval spans.
+
 ## 1 and 2a · What a receiver can predict
 
 Start with at most one resident per working register. Release one additional unit at an occupied register and let the law clear. At most one unit can move. A visit ends the flight on reaching a vacancy or collector. Match working payments by sender, side and ordinal, using the two local books. For this single flight the matching and local order give one causal chain. A complete chain is a comparison of the books. An individual home sees just its entries.

@@ -12,13 +12,19 @@ LAB = run_path(str(HERE / "acquire.py"))
 P = LAB["P"]
 
 
-def pair(level, seed, reverse_priority):
+def pair(level, seed, reverse_priority, relay=False):
     opening = LAB["prepare"](level, seed=seed, reverse_priority=reverse_priority)
     left = P.Settlement(opening).advance()
     right = P.Settlement(opening).advance(reverse=True)
     assert left.settled and right.settled
     assert (left.tape == right.tape).all() and (left.credit == right.credit).all()
     assert (left.debit == right.debit).all()
+
+    if relay:
+        return {str(u): [[int(i) for i in opening.near[u]],
+                         [int(i) for i in opening.priority[u]],
+                         left.words(u).tobytes().hex()]
+                for u in range(opening.sink) if opening.active[u]}
 
     def book(u, v):
         return dict(address=opening.address(u), slot=int(u),
@@ -30,12 +36,17 @@ def pair(level, seed, reverse_priority):
                 tape_hash=sha256(left.tape.tobytes()).hexdigest())
 
 
-def main(record):
-    rows = {f"{level}/{arm}": pair(level, seed, priority)
-            for level in (0, 1, 2, 3, 202)
-            for arm, seed, priority in (("default", 1477, False), ("doors", 2026, False),
-                                        ("priority", 1477, True))}
-    path = HERE / "traffic.json.gz"
+def main(record, relay):
+    if relay:
+        rows = {name: pair(1, 1477, rev, True)
+                for name, rev in (("default", False), ("priority", True))}
+        path = HERE / "relays.json.gz"
+    else:
+        rows = {f"{level}/{arm}": pair(level, seed, priority)
+                for level in (0, 1, 2, 3, 202)
+                for arm, seed, priority in (("default", 1477, False), ("doors", 2026, False),
+                                            ("priority", 1477, True))}
+        path = HERE / "traffic.json.gz"
     if record:
         with path.open("xb") as writer:
             text = json.dumps(rows, sort_keys=True, separators=(",", ":"))
@@ -49,4 +60,6 @@ if __name__ == "__main__":
     parser.add_argument("--record", action="store_true")
     if not __debug__:
         raise SystemExit("Enable assertions.")
-    main(parser.parse_args().record)
+    parser.add_argument("--relay", action="store_true")
+    args = parser.parse_args()
+    main(args.record, args.relay)

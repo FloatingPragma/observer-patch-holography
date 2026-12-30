@@ -23,6 +23,19 @@ def test_earned_single_flight_and_terminal_collector():
     run_path(str(directory / "compare.py"))["main"]()
 
 
+def test_stationary_periods_and_five_hop_exclusion():
+    strain = run_path(str(Path(__file__).parent / "experiments/particle_identification/duration/free_turns/strain.py"))
+    strain["main"]()
+    # With no comparisons any two regular streams can share one rate.
+    # An inflated bound fails the lower certificate.
+    with pytest.raises(AssertionError, match="lower certificate"):
+        strain["sharp"]((8, 8, [], []), 3, "11/10")
+    # Two forward periods inside a single period require spread at least two.
+    with pytest.raises(AssertionError):
+        strain["sharp"]((7, 4, [(7, 4)], [(1, 1)]), 3, "11/10")
+    strain["sharp"]((7, 4, [(7, 4)], [(1, 1)]), 3, "2")
+
+
 def test_period_witness_and_a_nested_cycle_that_cannot_fit():
     clocks = run_path(str(Path(__file__).parent / "experiments/particle_identification/duration/free_turns/read.py"))
     # Four arrivals at 2 between the first and fourth at 1 are forbidden.
