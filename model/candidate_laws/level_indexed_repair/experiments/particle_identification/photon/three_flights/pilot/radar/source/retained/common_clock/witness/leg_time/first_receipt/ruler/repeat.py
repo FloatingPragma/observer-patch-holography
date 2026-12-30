@@ -132,6 +132,10 @@ def trial(
                     reply_count += int(j == 0)
                     keep = False
                 elif u in durations:
+                    # The native drain already booked this deposit.
+                    if extra_drives and u in extra_drives and not bk.a.active[loc[v]]:
+                        assert bk.a.near[i, chart(u).index(v)] == bk.a.sink
+                        continue
                     keep = False
                 elif u in helpers:
                     keep = v == helpers[u]
