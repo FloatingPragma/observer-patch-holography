@@ -72,7 +72,21 @@ def compare(panel, signatures):
         for readings in (first, blank, remote):
             assert (readings[a, p] != readings[b, p]) == expected, (a, b, p)
         resolved[counts, expected] += 1
-    return resolved, [len(set(v.values())) for v in (first, blank, remote)]
+    assert resolved == {((1, 1), False): 6, ((1, 3), True): 12,
+                        ((3, 3), True): 4, ((3, 3), False): 2}
+    # Each view partitions the same 56 preparations identically, even though
+    # the local authors on a freshly written two-mark page can differ.
+    triples = {(first[k], blank[k], remote[k]) for k in first}
+    assert len(triples) == 24
+    for readings in (first, blank, remote):
+        assert len(set(readings.values())) == 24
+        assert len({readings[s, 0] for s in LIMIT["SOURCES"]}) == 8
+        multiplicity = Counter()
+        for p in LIMIT["SETTINGS"]:
+            multiplicity |= Counter(readings[s, p] for s in LIMIT["SOURCES"])
+        assert Counter(multiplicity.values()) == {1: 16, 2: 8}
+    assert len({(remote[k], signatures[k]) for k in first}) == 24
+    return resolved, (len(triples), sum(multiplicity.values()))
 
 
 def check():
