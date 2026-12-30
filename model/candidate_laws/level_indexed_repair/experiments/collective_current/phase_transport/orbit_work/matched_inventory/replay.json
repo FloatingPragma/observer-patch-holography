@@ -1,0 +1,36 @@
+{
+  "id": "phase-at-equal-work",
+  "title": "Can one receiver distinguish two releases at the same work price?",
+  "rows": ["OW-03"],
+  "preparation": "Make two early neighbouring payments on either side of the same Level 202 guide. Add two grants to each preparation so every local balance agrees, then let repair clear without further funding.",
+  "scope": "The work assay and a source-dependent reading share the same receiver and pilot mark. The original alternation changes after matching balances, and the rest-energy frequency remains open.",
+  "frames": [
+    {
+      "label": "Match every starting balance",
+      "substrate": "Perform either pair of early payments, or neither. Local make-up grants leave exactly one additional unit each at 65166 and 65180 in all three cases.",
+      "observer": "Work buyers 65166, 65176, 65178 and 65180",
+      "clock": "Each buyer prices six consecutive transfers on a copy at release",
+      "reading": "The four prices agree across all three preparations. Giving 65166 one additional work unit lowers its bill by one while preserving every sale receipt.",
+      "values": [{"label": "Four work prices", "value": "3, 5, 4, 4"}, {"label": "65166 with one extra unit", "value": "2"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Wait for the eleventh payment",
+      "substrate": "Release both sources. A receiver outside both early paths listens to an independent payer and records who else pays in the same intake.",
+      "observer": "65163 and its independent clock payer 65252",
+      "clock": "The receiver counts payments from 65252 and closes the group at its next issue",
+      "reading": "The first 63 entries at 65163 agree. In its eleventh clock group, it also hears from 65166 on the first release and from 65178 on the opposite release. The clock payer's 66 entries through this mark agree. The wider mounting reproduces the prediction.",
+      "values": [{"label": "First release", "value": "65166"}, {"label": "Opposite release", "value": "65178"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Buy work at the same mark",
+      "substrate": "On a copy just after this intake, let 65163 buy six ordinary transfers. Supply a fresh grant only after a refusal.",
+      "observer": "65163 and all three payees",
+      "clock": "The whole intake containing payment eleven from 65252, before 65163's next issue",
+      "reading": "Both single releases cost four fresh grants. The blank costs three. A further grant reduces each bill by one. The receiver can tell the releases apart at this cut even though the work price agrees.",
+      "values": [{"label": "Both single releases", "value": "4 each"}, {"label": "Matched blank", "value": "3"}],
+      "evidence": "README.md"
+    }
+  ]
+}
