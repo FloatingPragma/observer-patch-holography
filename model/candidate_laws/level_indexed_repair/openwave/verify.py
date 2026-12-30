@@ -503,6 +503,8 @@ def run():
         "../experiments/particle_identification/joint/exit_charge/cyclic/turns/electric_standard/read.py",
         "../experiments/particle_identification/joint/exit_charge/cyclic/turns/controller_crossover/read.py",
         "../experiments/collective_current/phase_transport/half_rate/spatial/read.py",
+        "../experiments/collective_current/phase_transport/half_rate/independent_time/read.py",
+        "../experiments/collective_current/phase_transport/half_rate/independent_time/transfer.py",
         "../experiments/collective_current/phase_transport/half_rate/spatial/local_price/read.py",
         "../experiments/collective_current/phase_transport/half_rate/work_ruler/read.py",
         "../experiments/collective_current/phase_transport/half_rate/subclock/work_ticks/read.py",

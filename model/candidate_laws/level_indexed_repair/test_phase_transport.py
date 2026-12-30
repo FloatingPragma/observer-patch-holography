@@ -390,3 +390,45 @@ def test_forecast_on_new_radii():
             assert stats[level, size, name, "right"] == 180
             assert not stats[level, size, name, "wrong"]
             assert not stats[level, size, name, "unknown"]
+
+
+@pytest.mark.parametrize("file", ["read.py", "transfer.py"])
+def test_work_rates_on_settled_books(file):
+    run_path(str(ROOT / "half_rate/independent_time" / file))["check"]()
+
+
+def test_exterior_timing_withholds_the_three_detectors():
+    lab = run_path(str(ROOT / "half_rate/independent_time/read.py"))
+    paths, readers, circuits, chart, _ = lab["LAB"]["layout"](202)
+    row = lab["load"]()["202/0"]["ofo"]
+    books, offers = lab["validate_release"](chart, circuits, "ofo", row)
+    exterior = {u: books[u] for path in paths for u, _, _ in path}
+    assert set(exterior).isdisjoint(set().union(*circuits))
+    assert len(exterior) == 13
+    check = lab["CLOCK"]["compare"]
+    check(paths, circuits, chart, exterior, 6)
+    u = readers[1][0]
+    with pytest.raises(AssertionError):
+        check(paths, circuits, chart, exterior | {u: books[u]}, 6)
+    # Keep every door intact and change the payload of the first receipt.
+    word = bytearray(exterior[64135])
+    i = next(i for i, op in enumerate(word) if op % 8 == 3+chart[64135][1].index(64130))
+    word[i] ^= 8
+    with pytest.raises(AssertionError):
+        check(paths, circuits, chart, exterior | {64135: bytes(word)}, 6)
+    _, offer, _ = offers[str(u)][0]
+    payee = str(chart[u][0][0])
+    offer[1][payee] = offer[1][payee][2:]
+    with pytest.raises(AssertionError):
+        lab["bill"](u, chart, offer)
+
+
+def test_elapsed_time_requires_strict_causal_extension():
+    calendar = run_path(str(ROOT / "half_rate/independent_time/calendars.py"))
+    # 1 pays 2. Only after hearing that payment can 2 reply.
+    books = {1: bytes([0, 3]), 2: bytes([3, 0])}
+    chart = {1: ([2], [2]), 2: ([1], [1])}
+    stamps = {(1, 2, 1): 3, (2, 1, 1): 4}
+    calendar["compare_books"](chart, books, [stamps])
+    with pytest.raises(AssertionError):
+        calendar["compare_books"](chart, books, [stamps | {(1, 2, 1): 4}])

@@ -2,6 +2,8 @@
 
 On a prepared Level 202 guide, observer **65180** watches payments from 65157. On each receipt it asks whether a second neighbour paid in the same intake. After two early payments on the guide and no further intervention, it reads **0, 1, 0, 1**. Change which two early payments are made and the same observer reads **1, 0, 1, 0**. Three separated observers can predict their own readings from its first bit. Each uses a different clock payer whose recorded prefix agrees byte for byte with the unperturbed traffic. [Funded preparation](acquire.py) · [Observer books](books.json.gz) · [Finite and observational checks](read.py)
 
+[An external return](independent_time/README.md) times the alternating work bill. [Changing two stripes](independent_time/TRANSFER.md) connects both clock contacts at each of three readers without using a response time at any circuit station. The rate comparison assumes repeatable exterior passages.
+
 ## What the observers record (2a, 2b)
 
 Prepare a four-stripe region with one or two units available at each first even dispatch. No source grants are added. In the first release, use existing stock to pay 65178 → 65183 → 65180 before unrestricted settlement. In the opposite release pay 65176 → 65165 → 65166. The receipts survive in both issuers’ and payees’ books. The two controls perform neither pair or both. The work subsequently performed by the medium was supplied in the opening.

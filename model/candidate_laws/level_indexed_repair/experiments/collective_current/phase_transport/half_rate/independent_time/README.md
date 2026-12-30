@@ -4,6 +4,8 @@ At **65180** a bill alternates between **10 and 11 grants** at consecutive prima
 
 These are free releases on the prepared four stripes of level-indexed repair v0.1. The final law remains open. Use the [previous opening](../spatial/README.md) with descending intake priority at rotation zero, on the bounded Level 202 patch and the complete Level 5 sphere. The two levels each supply their own unit. [Plan](PLAN.md) · [Pilot and fixed paths](ROUTES.md) · [Records](books.json.gz)
 
+A [six-stripe preparation](TRANSFER.md) times both marks without a delay model at the readers.
+
 ## 2b · Timing without using the detector
 
 Identify a payment by issuer, recipient and ordinal after release. Give its receipt a date in an effective description of the comparisons. Dates need only preserve the local orders and place each issue before its delivery. No service timestamps enter. For each passage used below, suppose the delay from a receipt to delivery of an immediate issue is positive and repeats at that station for the same incoming and outgoing contacts and the same complete intake and issue words. Individual receipts can have different dates. The proof uses no equality of delays at different stations. The price of this hypothesis is that sufficiently old history and remote conditions cannot change the response at fixed inputs.

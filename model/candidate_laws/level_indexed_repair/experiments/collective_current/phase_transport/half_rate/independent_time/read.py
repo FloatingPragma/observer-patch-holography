@@ -35,42 +35,43 @@ def bill(u, chart, offer):
     return codes.count(8)
 
 
-def phases(reader, chart, books, early, mode, n, offers, counts):
+def phases(reader, chart, books, early, mode, n, offers, counts, limit):
+    """Price all enrolled intakes, even after the first missed forecast."""
     u, companion, primary, secondary = reader
     stock = 2 + sum((q == u) - (p == u) for p, q, *_ in early)
-    groups = groupby(books[u], key=lambda a: a % 8 >= 3)
-    marks = []
     pos = 0
-    for incoming, block in groups:
+    first = 2*n
+    bills = []
+    for incoming, block in groupby(books[u], key=lambda a: a % 8 >= 3):
         ops = list(block)
-        if incoming:
-            payers = tuple(chart[u][1][a % 8-3] for a in ops)
-            clock = (primary, secondary)[len(marks) % 2]
-            bit = int(companion in payers)
-            assert sorted(payers) == sorted([clock] + [companion]*bit)
-            stock += len(payers)
-        else:
-            if pos:
-                j = len(marks)
-                price = 13-stock
-                assert price == 11-bit
-                assert bit == int(EXPECTED[mode][j % 4])
-                if offers:
-                    length, offer, control = offers[j]
-                    assert payers[-1] == clock and length == pos
-                    assert bill(u, chart, offer) == price
-                    assert bill(u, chart, control) == price-1
-                    counts["purchases"] += 1
-                counts["later companion"] += payers[-1] != clock
-                marks.append(price)
-                if len(marks) == 2*n:
-                    break
+        pos += len(ops)
+        if not incoming:
             stock -= len(ops)
             assert stock == 1
-        pos += len(ops)
-    assert len(marks) == 2*n
-    counts["marks"] += len(marks)
-    return marks
+            continue
+        stock += len(ops)
+        assert books[u][pos] % 8 < 3
+        j = len(bills)
+        payers = tuple(chart[u][1][a % 8-3] for a in ops)
+        clock = (primary, secondary)[j % 2]
+        price = 13-stock
+        wanted = int(EXPECTED[mode][j % 4])
+        if sorted(payers) != sorted([clock] + [companion]*wanted) or price != 11-wanted:
+            first = min(first, j)
+        if offers:
+            cut, bid, extra = offers[j]
+            assert pos == cut
+            assert bill(u, chart, bid) == price
+            assert bill(u, chart, extra) == price-1
+            counts["purchases"] += 1
+        if j < 2*limit and j < first:
+            counts["later companion"] += payers[-1] != clock
+        bills.append(price)
+        if len(bills) == 2*n:
+            break
+    assert len(bills) == 2*n
+    counts["marks"] += len(bills)
+    return bills, first
 
 
 def add_responses(surface, reader, chart, books, n, primary, secondary, calendars):
@@ -107,13 +108,17 @@ def add_responses(surface, reader, chart, books, n, primary, secondary, calendar
 
 def compare_rates(measured, reference):
     # With memory of 2m previous turns discard the first m comparisons
-    # of the comparison (one comparison per two local turns).
+    # (one comparison per two local turns).
     for i, visits in enumerate(measured):
         for m in range(len(visits)):
             example = CLOCK["key"](visits[m], 2*m)
             assert all(len(history) == 2*m for _, _, history in example)
             assert reference.setdefault((i, m), example) == example
             assert all(CLOCK["key"](v, 2*m) == example for v in visits[m:])
+
+
+_PAYLOAD = bytes(k//8 for k in range(256))
+_DROP = [bytes(k for k in range(256) if k % 8 != side) for side in range(6)]
 
 
 def validate_release(chart, circuits, setting, row):
@@ -130,8 +135,7 @@ def validate_release(chart, circuits, setting, row):
         for i, v in enumerate(out):
             if v in chart:
                 j = 3+chart[v][1].index(u)
-                assert [a//8 for a in books[u] if a % 8 == i] == [
-                    b//8 for b in books[v] if b % 8 == j]
+                assert books[u].translate(_PAYLOAD, _DROP[i]) == books[v].translate(_PAYLOAD, _DROP[j])
     return books, purchases
 
 
@@ -159,7 +163,8 @@ def check():
                     u = reader[0]
                     offers = purchases.get(str(u), [])
                     assert len(offers) == (2*n if buy else 0)
-                    bills[u] = phases(reader, chart, books, row[0], mode, n, offers, counts)
+                    bills[u], first = phases(reader, chart, books, row[0], mode, n, offers, counts, n)
+                    assert first == 2*n
                 bits = {u: [11-v for v in prices[::2]] for u, prices in bills.items()}
                 calendars = [DATES["dates"](paths, readers, chart, measured, n, delay, bits)
                              for delay in ((16, 16), (24, 24), (24, 16))]

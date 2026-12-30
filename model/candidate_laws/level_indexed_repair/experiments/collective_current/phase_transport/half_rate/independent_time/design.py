@@ -12,6 +12,7 @@ TABLE = (((0, 1), (0, 2), (1, 1), (0, 2), (0, 1), (0, 2)),
          ((2, 2), (1, 1), (0, 1), (0, 2), (2, 2), (1, 1)))
 LOOP = ((63104, 63111), (63111, 63106), (63106, 63111), (63111, 63104))
 LEVELS = {202: 7, 5: 5}
+LONG = {202: 12, 5: 5}
 
 
 def sides(row):
@@ -82,6 +83,11 @@ def check():
     assert not any(list(designs(w)) for w in range(1, 6))
     result = list(designs(6))
     assert len(result) == 7 and result[0] == TABLE
+    stationary = [i for i, t in enumerate(result)
+                  if all(ROUTES["cycles"](t, s)[1] == {(0, 0)} for s in (-1, 1))]
+    assert stationary == [1, 2, 4]
+    assert [i for i in stationary if all(result[i][j][:4] == TABLE[j][:4]
+                                         for j in (0, 1))] == [1, 2]
     # Independent check on all the surviving openings.
     for even, odd in result:
         assert ROUTES["deliver"](even, 0) == tuple(n for _, n in odd)
