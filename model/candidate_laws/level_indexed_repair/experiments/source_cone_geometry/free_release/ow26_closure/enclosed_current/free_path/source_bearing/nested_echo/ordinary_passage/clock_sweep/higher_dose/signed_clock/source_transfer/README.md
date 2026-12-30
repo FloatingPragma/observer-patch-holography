@@ -17,4 +17,4 @@ On the same bounded Level 202 patch, observer 5 makes a different purchase befor
 
 The reference-law engine reproduced all 120 exposures in both service enumerations. The 13,152 science and pilot payments were matched at both ends. The separate source preparation at 128 has one numbered payment into the collecting boundary. The source ledger accounts for that outflow. Across the 120 held exposures, 118 revisited both clocks and 106 sent at least two signals each way. Each repeat and ineligible preparation is retained in the [raw books](books.json.gz).
 
-Run `python3 -IBS read.py` and `python3 -IBS small_signal.py` from this directory. The reference-law NumPy environment can rerun `python -IB acquire.py` from the same directory to reproduce the archive. [Source-96 timing controls](../README.md)
+Run `python3 -IBS read.py`, `python3 -IBS small_signal.py` and `python3 -IBS gap_order.py` from this directory. The reference-law NumPy environment can rerun `python -IB acquire.py` from the same directory to reproduce the archive. [Source-96 timing controls](../README.md)
