@@ -19,6 +19,10 @@ def run():
         digest, filename = entry.split("  ", 1)
         assert sha256((HERE / filename).read_bytes()).hexdigest() == digest, filename
     for script in (
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/work_prediction.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/uncaptured/forecast.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/uncaptured/read.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/work_range/whole_turns/forecast.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/work_range/whole_turns/read.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/work_range/whole_turns/signals.py",

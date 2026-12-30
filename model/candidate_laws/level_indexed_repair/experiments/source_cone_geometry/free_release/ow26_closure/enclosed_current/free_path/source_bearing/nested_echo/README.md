@@ -26,4 +26,6 @@ Both clocks made separately funded, complete three-door turns. The laboratory re
 
 The programme supplies twelve permission slots between successive science payments, with one local clock purchase every three slots at 9 and every four at 18. The controls add 24 slots at the specified payer. This apparatus establishes a duration comparison under that programme. The uninstrumented flight’s timing, natural clock pacing and gravitational cause remain open.
 
+The [ordinary funding control](uncaptured/README.md) repeats the purchase with every deposit left on the sphere and proves when a prepayment necessarily changes the free flight.
+
 Run `python3 -IBS read.py` for the ticket, interval and timing-witness checks, and `python3 -IBS work_prediction.py` for the independent work ruler. In the native law environment run `python -IB acquire.py` to reproduce the three trials in both service enumerations. [Clocked books](books.json.gz) · [Earlier free-flight measurements](../README.md)
