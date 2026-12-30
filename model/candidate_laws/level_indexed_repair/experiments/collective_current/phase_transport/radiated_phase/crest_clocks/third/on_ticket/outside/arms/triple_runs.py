@@ -38,15 +38,14 @@ def prepare(arm, bits):
     return a
 
 
-def shot(arm, bits):
-    a = prepare(arm, bits)
+def settle(a, panel):
     bank = LAB["Settlement"](a).advance()
     assert bank.settled
     assert bank.fingerprint() == LAB["Settlement"](a).advance(reverse=True).fingerprint()
     for name, value in LAB["run"](a).items():
         assert np.array_equal(value, getattr(bank, name)), name
     books = {h: [a.address(h), a.near[h].tolist(), a.priority[h].tolist(),
-                 bank.words(h).tobytes().hex()] for h in PANEL}
+                 bank.words(h).tobytes().hex()] for h in panel}
     return [books, sha256(bank.tape.tobytes()).hexdigest()]
 
 
@@ -56,7 +55,7 @@ def capture():
     for arm in range(3):
         group = []
         for bits in range(32):
-            group.append(shot(arm, bits))
+            group.append(settle(prepare(arm, bits), PANEL))
             if bits % 8 == 7:
                 print(arm, bits + 1, flush=True)
         trials.append(group)

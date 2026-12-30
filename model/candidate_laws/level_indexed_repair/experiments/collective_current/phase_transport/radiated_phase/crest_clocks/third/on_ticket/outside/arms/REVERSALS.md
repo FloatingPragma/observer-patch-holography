@@ -30,7 +30,7 @@ A connected graph lets one freely choose the value at the first vertex and recov
 
 For any such table of positive sums choose a separation L larger than every r_i + s_i and positive. As a consistency witness index the half-services by n. Assign each issue by i in that service the date nL − s_i, each receipt at j the date nL + r_j. Trips have exactly the selected durations and the next issue after an intake is later than that intake. Entries within one operation may tie. This extends to all working payments throughout the books without changing their order or labels. The index is used to exhibit alternatives. An observer never obtains elapsed time from it.
 
-Combining [two simultaneous circuits at observer 0](THREE.md) tests what the date ambiguity would mean for a single receiving clock on a different preparation.
+Combining [two circuits at observer 0](THREE_DATES.md) tests what the date ambiguity means for a single receiving clock on a different preparation.
 
 ## Replay
 

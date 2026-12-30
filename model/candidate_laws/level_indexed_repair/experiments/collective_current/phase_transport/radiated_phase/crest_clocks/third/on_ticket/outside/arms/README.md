@@ -1,5 +1,7 @@
 # Two groups time the same releases
 
+Two waves of fresh messages give [twelve observers a common return interval](CYCLE.md) if delivery times survive order changes and repetition. The [first three messages at observer 0](THREE_DATES.md) and [36 complete-sphere circuits](REVERSALS.md) test the competing claim that each new receipt measures a positive time step.
+
 On seven complete Level 0 openings, [paired returns](CIRCUITS.md) rule out converting reciprocal work length to travel time at one speed with a fixed delay per station. The exclusion holds at every positive integer dose.
 
 [Four independent switches](FOUR.md) test the optical price on first deliveries alone. The bound on a common price needs no repeated passage delays.

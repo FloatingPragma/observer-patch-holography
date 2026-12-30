@@ -149,6 +149,30 @@ def test_first_delivery_order_and_outside_doors():
         reader["first"](sites, "mixed", 14)
 
 
+def test_reverse_order_and_elapsed_time():
+    run_path(str(HERE / "span.py"))["check"]()
+    reader = run_path(str(HERE / "triple.py"))
+    reader["check"]()
+    trials = reader["json"].loads(reader["lzma"].decompress(reader["FILE"].read_bytes()))
+    with pytest.raises(AssertionError):
+        reader["verify"](trials[2], 1)
+    # Interchanging responder dates cannot make order changes invisible.
+    trials[1], trials[2] = trials[2], trials[1]
+    with pytest.raises(AssertionError):
+        reader["sharp"](trials)
+
+
+def test_twelve_local_intervals_need_both_waves():
+    reader = run_path(str(HERE / "double.py"))
+    reader["check"]()
+    group, _ = reader["json"].loads(reader["lzma"].decompress(reader["FILE"].read_bytes()))
+    with pytest.raises(AssertionError):
+        reader["comparison"](group, True)
+    group["all"] = group["turned"]
+    with pytest.raises(AssertionError):
+        reader["comparison"](group, False)
+
+
 def test_live_clocks_and_changed_hands():
     run_path(str(HERE / "beat_read.py"))["check"]()
 
