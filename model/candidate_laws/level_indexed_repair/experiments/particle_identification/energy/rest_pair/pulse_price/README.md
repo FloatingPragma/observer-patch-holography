@@ -1,5 +1,7 @@
 # Read the price and the response to reversing the probes
 
+[Four entries at M alone](FOUR.md) suffice on the restored apparatus. Here is how the two-observer test found the clock interference and how the independent prices were measured.
+
 **M and one guide predict three readings from a single exposure.** They can tell how many fresh grants the [original two-capture job](../README.md) needs. They also predict what W will count between two clock marks when the left probe goes first and when the right probe goes first. On the ordinary apparatus the two single captures cost the same. Their signed responses are opposite. The same responses occur after direct deposits.
 
 These are paid comparisons on level-indexed repair v0.1. The final law remains open. Use the original bounded Level 202 apparatus, both intake priorities and collars three and five. There are no withdrawals, renewed drives, source labels or permissions to hold a payment. The laboratory supplies the guides, openings, purchases and cuts between settled runs. Two other experiments explain [which delays an observer can miss](../../../../source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/return_clock/ordinary/RELAY.md) and [why the starting order matters](../../../../source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/return_clock/ordinary/PRICES.md).

@@ -29,7 +29,7 @@ def brackets(rest, buy, ids, probes, diagnostic):
 def panel(width, rev, reverse, family, mark=None, priority=None):
     roster = {}
     cuts = family != "books"
-    transfer = family in ("transfer", "inlet", "priority")
+    transfer = family in ("transfer", "inlet", "priority", "match")
 
     def record(bank, ids, u):
         if str(u) in roster:
@@ -57,8 +57,11 @@ def panel(width, rev, reverse, family, mark=None, priority=None):
     settings = [(m, j) for m in ("normal", "resident") for j in range(3)]
     if not cuts:
         settings = [("normal", 0), ("resident", 0), ("side", 2)]
+    if family == "match":
+        settings = [("normal", 0), ("resident", 0)]
     for mode, door in settings:
-        base, ids = LAB["opening"](width, rev, mode, True)
+        mount = "normal" if family == "match" else mode
+        base, ids = LAB["opening"](width, rev, mount, True)
         if door:
             hand = base.a.hand.copy()
             assert hand[ids[SIDE]] == 0
@@ -86,7 +89,20 @@ def panel(width, rev, reverse, family, mark=None, priority=None):
                       for a, x in zip("-df", (None, BASE["A"], BASE["DONORS"]["A"]))
                       for b, y in zip("-df", (None, BASE["B"], BASE["DONORS"]["B"]))}
         for label, inputs_at_rest in inputs.items():
-            rest, capture = buy(base, ids, inputs_at_rest)
+            if family == "match":
+                if "d" in label and "f" in label:
+                    continue
+                hand = base.a.hand.copy()
+                for route, arm in zip((LAB["F"], LAB["G"]), label, strict=True):
+                    if arm != "f":
+                        for u in route[:-1]:
+                            hand[ids[u]] = (hand[ids[u]] + 1) % 3
+                origin = P.Settlement(replace(base.a, hand=hand)).advance()
+                rest, capture = buy(origin, ids, inputs_at_rest)
+                rest, changes = buy(rest, ids, [M] if mode == "resident" else [])
+                assert not changes
+            else:
+                rest, capture = buy(base, ids, inputs_at_rest)
             row = {"capture": capture}
             for setting in (("AB",) if transfer else ("", "A", "B", "AB")):
                 probes = [u for k, u in zip("AB", BASE["PROBES"]) if k in setting]
@@ -106,9 +122,11 @@ def panel(width, rev, reverse, family, mark=None, priority=None):
                 doses = (14, 17) if transfer else (13, 16, 19)
                 if priority is not None:
                     doses = (12, 16)
+                if family == "match":
+                    doses = (13, 16, 19)
                 clocks = {str(n): buy(rest, ids, probes + [K]*n)[1] for n in doses}
                 row[setting] = data = {"probe": probe, "tests": tests, "clocks": clocks}
-                if cuts:
+                if cuts and family != "match":
                     data["later"] = {str(n): buy(loaded, ids, [K]*n)[1] for n in doses}
                     if transfer:
                         data["brackets"] = {
@@ -153,7 +171,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true")
     choices = parser.add_mutually_exclusive_group()
-    for family in ("cuts", "transfer", "inlet", "priority"):
+    for family in ("cuts", "transfer", "inlet", "priority", "match"):
         choices.add_argument("--"+family, action="store_const", const=family, dest="family")
     args = parser.parse_args()
     main(args.record, args.family or "books")

@@ -43,6 +43,40 @@ def test_pulse_price_and_three_held_readings():
     assert PRICE["check"]()["transfer"] == 864
 
 
+def test_matched_pair_reader_and_misleading_clock():
+    plain = run_path(str(PRICE["HERE"] / "four.py"))
+    assert plain["check"]()["opposite miss"] == 192
+    inquiry = run_path(str(PRICE["HERE"] / "inlet.py"))
+    assert inquiry["check"]()["fresh"] == 864
+
+
+def test_identical_first_three_contacts_can_hide_opposite_orders():
+    four = run_path(str(PRICE["HERE"] / "four.py"))["four"]
+    priority = (32676868, 32674328, 32674310)
+    # Both traps filled. One additional issue gives away the resident.
+    assert four(priority, bytes.fromhex("03040105")) == ((0, 1, 1), 0, (1, 1))
+    assert four(priority, bytes.fromhex("03040102")) == ((1, 1, 1), 0, (0, 0))
+    with pytest.raises(AssertionError):
+        four(priority, bytes.fromhex("030401"))
+
+
+def test_flipping_a_probe_bit_preserves_contacts_but_fails_delivery():
+    inquiry = run_path(str(PRICE["HERE"] / "inlet.py"))
+    copies = PRICE["load"](PRICE["HERE"] / "inlet.json.gz")["5"][0]
+    panel = copies[str(inquiry["DONOR"])]
+    chart = {int(h): row for h, row in panel["roster"].items()}
+
+    def exposure(case):
+        return case["panels"]["normal/0"]["-f"]["AB"]["clocks"]["15"]
+
+    marked = exposure(panel)
+    tape = bytearray.fromhex(marked[str(PRICE["M"])])
+    tape[0] ^= 8
+    marked[str(PRICE["M"])] = tape.hex()
+    with pytest.raises(AssertionError):
+        inquiry["labels"](chart, exposure(copies["None"]), marked, inquiry["DONOR"])
+
+
 def test_false_single_requires_both_reports():
     data = PRICE["load"](PRICE["HERE"] / "cuts.json.gz")["5"][0]
     chart = {int(h): row for h, row in data["roster"].items()}

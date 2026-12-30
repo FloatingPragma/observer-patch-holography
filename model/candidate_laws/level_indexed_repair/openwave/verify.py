@@ -62,6 +62,8 @@ def run():
         "../experiments/exchanged_pair/free_clocks/equal_work.py",
         "../experiments/particle_identification/energy/rest_pair/hold_clock/read.py",
         "../experiments/particle_identification/energy/rest_pair/pulse_price/verify.py",
+        "../experiments/particle_identification/energy/rest_pair/pulse_price/inlet.py",
+        "../experiments/particle_identification/energy/rest_pair/pulse_price/four.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/third_read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/stops.py",
