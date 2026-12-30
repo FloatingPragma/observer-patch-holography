@@ -8,6 +8,9 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "matter/signed/order_probe/read.py",
+    "photon/polarization/flight_analyser/complementary/passive/late_axes/absorption/read.py",
+    "photon/polarization/flight_analyser/complementary/passive/late_axes/compatibility.py",
     "photon/polarization/flight_analyser/complementary/passive/late_axes/read.py",
     "families/face_returns/signed/double_interval/clock/read.py",
     "photon/static_response/mass_support/charged_probe/packet/same_port/read.py",
@@ -400,6 +403,8 @@ READERS = (
     "matter/lineage/check.py",
 )
 ACQUISITIONS = (
+    "matter/signed/order_probe/acquire.py",
+    "photon/polarization/flight_analyser/complementary/passive/late_axes/absorption/acquire.py",
     "photon/polarization/flight_analyser/complementary/passive/late_axes/acquire.py",
     "families/face_returns/signed/double_interval/clock/acquire.py",
     "families/face_returns/signed/double_interval/clock/rendezvous.py",
