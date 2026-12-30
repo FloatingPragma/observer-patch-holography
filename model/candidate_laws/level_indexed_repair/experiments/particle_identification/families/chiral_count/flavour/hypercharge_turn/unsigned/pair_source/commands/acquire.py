@@ -14,13 +14,15 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 BASE = run_path(str(HERE.parent / "read.py"))
 BENCH = run_path(str(BASE["STATIC"] / "mass_support/one_grant/acquire.py"))["BENCH"]
-from engine import FIELDS, View, native  # path installed by the native bench
 
 DONORS = list(combinations(range(6), 2))
 WORD = (0, 1, 3, 4)
 
 
 def acquire(width):
+    # The native bench installs its local engine before acquisition.
+    from engine import FIELDS, View, native
+
     mesh, ids, _ = BENCH["API"]["LAB"]["apparatus"](width)
     ref = BASE["load"](BASE["PAIR"])
     names = ref["sites"][:12] + ref["sites"][12::2]
