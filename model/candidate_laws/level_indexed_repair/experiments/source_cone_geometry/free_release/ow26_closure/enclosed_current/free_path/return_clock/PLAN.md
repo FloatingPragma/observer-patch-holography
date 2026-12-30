@@ -4,7 +4,7 @@
 
 ## Choose the clocks before paying them
 
-Use every working station H that occurs more than once in the predicted route and has a working neighbour K outside that route. This includes a launch that returns. Each eligible H occurs exactly twice and has one such neighbour. Install all its K clocks together. There are 365 eligible intervals on 112 of 192 paths. Of these, 45 start at the launcher. Keep the 80 other paths as coverage controls.
+Use every working station H that occurs more than once in the predicted route and has a working neighbour K outside that route. This includes a launch that returns. Each eligible H occurs exactly twice and has one such neighbour. Install all its K clocks together. There are 365 eligible intervals on 122 of 192 paths. Of these, 45 start at the launcher. Keep the 70 other paths as coverage controls.
 
 Let i and j be the two positions of H in the forecast, with launch at position zero. Predict **(j − i)/2** paid marks after the endpoint correction. Expect one to 82 marks, with the largest at 106 on opening 202/2026 after 96 grants at 3 and a launch at 9. On that same source preparation expect 44 marks at 10 on launch 8. Contacts here predict the reading of a different paid instrument. They have no supplied physical time price.
 
