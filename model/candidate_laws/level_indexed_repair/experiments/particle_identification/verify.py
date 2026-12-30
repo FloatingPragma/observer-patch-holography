@@ -344,6 +344,7 @@ READERS = (
     "joint/exit_charge/cyclic/turns/cover.py",
     "joint/exit_charge/cyclic/turns/ticket_bound.py",
     "joint/exit_charge/cyclic/turns/harmonics.py",
+    "joint/exit_charge/cyclic/turns/electric_standard/read.py",
     "joint/exit_charge/cyclic/turns/choose.py",
     "joint/exit_charge/cyclic/turns/release_read.py",
     "joint/exit_charge/cyclic/turns/three_read.py",
