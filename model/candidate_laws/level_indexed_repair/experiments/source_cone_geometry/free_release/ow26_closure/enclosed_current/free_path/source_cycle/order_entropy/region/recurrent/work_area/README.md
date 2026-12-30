@@ -21,4 +21,6 @@ The parent experiment recorded actual last issues after six uninterrupted purcha
 
 Let $p$ be the probability that 0's last issue crossed the cut. Under the measured stationary reference $p=2/3$. Varying $p$ as registered, the interior entropy changes at **+ln(3/2)** nats per unit probability and the mean log exterior door capacity at **−ln(3/2)**. The midpoint area changes at **zero** while the volume stays fixed. No constant times this area provides the cancelling entropy slope on this variation. Straight work edges, affine midpoints and uniform affine volume define the geometric reconstruction tested here. Identifying the observers’ proper area and volume requires an independent physical calibration.
 
+The same obstruction applies to every fixed area or volume formula whose only inputs are these six 18-grant prices and the same labelled cut. Each setting supplies exactly the same six inputs. A proposed physical area with a nonzero slope therefore needs an independent reading that changes on this family. Individual histories, directional signals and lower-budget work records remain distinguishable.
+
 Run `python3 -IBS read.py` for the receipt, geometry and entropy checks and `python -IB acquire.py` in the native environment for the byte-for-byte acquisition replay.
