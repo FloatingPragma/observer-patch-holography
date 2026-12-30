@@ -1,0 +1,34 @@
+# Can a source change the separation of two passing signals?
+
+Yes, on the operational work ruler. On complete Level 3, seed 2026, stations **12 and 25** each launch a single free grant on a restored copy. Station 7 either spends 24 grants and clears before launch, or makes no payment. Each launcher keeps its original first payee, 25 and 30 respectively. On the blank the signals pass through **147 and 27** on the depth-five detector shell. With the source they **both pass through 27**. All four flights continue. Each pair later lands together, so its terminal width is zero in both preparations. The change is visible at the intermediate observers. [Protocol for the pair analysis](PLAN.md) · [Original forecast and signed held flights](../../README.md)
+
+The limiting squared separation on that intermediate shell falls by **1.29837 work units squared**. Independent equipment resolves the sign at ordinary budgets. At 96 grants per buyer the blank ruler prices the two separations at $121/96$ and zero. The source-treated ruler gives $41/32$ and zero. The reverse also occurs. On Level 3, seed 1477, the same launch addresses under a 96-grant pulse at 0 move from a common passage at 147 to separate passages at 147 and 537. Both pairs still land together. Their intermediate squared width increases by **1.73252**. [Additional native purchase records](purchases.json.gz) · [Purchase registration](PURCHASES.md)
+
+### All launch pairs
+
+The 192 flights give 48 matched combinations of level, door seed, source address and source dose. Each combination supplies four launch addresses studied on separate copies. We compared all six unordered pairs. Exactly two pairs per combination start on neighbouring working stations. The common detector is the first receiver six contacts from station 0, just outside the originally occupied five layers. A separate through-flight test uses the last occupied layer, where a grant can be detected before landing. These counts are paired comparisons, and several pairs reuse the same flight.
+
+| Capture rule and domain | Narrower | Same width | Wider | Missing |
+|---|---:|---:|---:|---:|
+| Depth six, all 288 pairs | 88 | 75 | 122 | 3 |
+| Depth six, 96 neighbouring pairs | 17 | 53 | 26 | 0 |
+| Depth six, 32 neighbouring bounded Level 202 pairs | 11 | 10 | 11 | 0 |
+| Depth six, both first outgoing doors fixed, neighbouring launches | 1 | 8 | 4 | 0 |
+| Depth five, both first outgoing doors fixed, both launches inside and all four flights continue | 2 | 5 | 5 | 0 |
+| Actual landing, neighbouring launches | 17 | 50 | 27 | 2 |
+
+In all five changed depth-six widths with both first doors fixed, **both** receiving addresses changed. At the through-flight detector this stronger test holds once. On Level 2, seed 1477, with a 24-grant source at 0, launchers 2 and 25 both pass 51 on their blank routes. They instead pass 63 and 15, opening a squared separation of 1.35438 before either is caught. Their original first payments are directed toward one another.
+
+The 13 neighbouring launch pairs retaining both first doors now have all four finite surveys (24 and 96 grants per buyer on the blank and treated openings) for the depth-five and depth-six detectors. **All 104** sign comparisons agree with the limiting ruler. The new acquisition bought 84 missing columns. Across the entire archive, none of the 279 paired comparisons with four working landing events preserved the identities of both terminal catchers, even allowing the two identities to exchange places. Four matched-edge pairs changed width at the through-flight detector with zero terminal width on both arms. We can control terminal separation in these examples. A comparison at identical terminal stations across source and blank requires new releases.
+
+### What the bounded Level 202 panel actually resolves
+
+Only one adjacent Level 202 pair keeps both original first doors. On seed 2026, 7 pays 96 and 1 and 2 launch toward 2 and 9 respectively. Both blank flights hit 58 at depth six. Both treated flights hit 22. The observer pair sees a common change of receiving station and **zero change in width**. Both source readings and the aperture must be held fixed when interpreting any of the other eleven apparent widenings or narrowings as a change in direction.
+
+The squared work range is a squared Euclidean distance in the graph's resistance embedding. Polarizing four measured ranges gives the dot product of two initial work chords. For all 13 fixed-door controls the cosine is below 0.174, giving angles greater than 79.9 degrees. Four pairs traverse the same bond in opposite directions. Even the Level 202 pair has distinguishable distances of closest approach to source 7 along its forward straight work rays, bounded by $(1.1052,1.1054)$ and $(1.0114,1.0117)$ work units. These are projections on a specified ruler. Physical transverse impact parameters, coherent optical phases, null travel and a common instant of reception have yet to be calibrated. The tracked objects are individual unlabelled grants, identified by signed transfers in a one-mobile-unit exposure. A simultaneous two-grant release would be a different preparation. [Geometry of the work embedding](../SPATIAL.md)
+
+### Source measurement and gravity
+
+The reader verifies the independent source-only books for every one of the 48 preparations. Across **each** of the four closed contact cuts at depths two through five, the net outward payments equal the admitted 24 or 96 grants. This gives a source-strength reading separate from the later trajectories. The same books and surveyed local prices and next doors already predict the complete routes by ordinary redistribution of work. An active gravitational mass or normalized null stress for that pulse has yet to be measured. The separately cashed three-site source uses a different preparation. To infer focusing by gravity, the same source would need to predict widths for calibrated transverse light launches and timed or angular readings independently of receiving-site selection. To infer Newtonian acceleration, it would also need a calibrated source mass and a freely released material probe. [Source current](../../../README.md) · [Separate source assay](../../../../source_normalization/README.md) · [Exterior gravity balances](../../../../../BALANCES.md)
+
+Run `python3 -IBS read.py` to reconstruct the earlier held routes, pair the detector hits, verify the integer Green residuals and read the native purchases. In the simulator environment `python3 -IB purchase.py` repeats the 84 purchases and `python3 -IB acquire.py` independently proposes the 158 new Green columns on the existing grounded graphs. The statistical comparison of pairs was designed after the individual route forecasts had been verified. [Independent reader](read.py) · [Grounded work-range proof](../limit/README.md)
