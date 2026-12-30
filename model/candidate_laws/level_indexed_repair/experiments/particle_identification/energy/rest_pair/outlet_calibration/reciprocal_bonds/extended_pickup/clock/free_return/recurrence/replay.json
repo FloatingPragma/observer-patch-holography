@@ -31,6 +31,46 @@
       "reading": "The minimum side support on this opening is two residents. With both residents present but the original side doors, only one exchange completes. The blank and withheld grant give none.",
       "values": [{"label":"Both residents, aligned","value":"2 returns"},{"label":"Either resident alone","value":"1 return"}],
       "evidence": "README.md"
+    },
+    {
+      "label": "Buy the clock phase at eight gravity receipts",
+      "substrate": "On the bounded Level 202 gravity flight, stop a copy at each of the first four receipts at 5 and 7. Purchase the next outgoing door with the arriving grant, then repeat with an independently supplied replacement.",
+      "observer": "At credits 147–150 observer 5 sells doors 2, 0, 1, 2. At credits 94–97 observer 7 sells 1, 2, 0, 1. Both purchase methods preserve all 68 free transfers. Adding an extra grant changes the books.",
+      "clock": "Assign three positive door durations at each home, normalized to sum to one locally. Allow each home its own scale and origin when fitting the signed order.",
+      "reading": "Six flights require the weights of 5→0 and 7→0 to sum above one. Two others require 5→14 and 7→16 to sum above one, including the reversed nesting with loads (4,5,5) and launch at 52. Together these require more than the two entire turns, so no fixed pair of positive door tables can date all eight flights.",
+      "values": [
+        {
+          "label": "Six flights require",
+          "value": "p₅(0) + p₇(0) > 1"
+        },
+        {
+          "label": "Two flights require",
+          "value": "p₅(14) + p₇(16) > 1"
+        }
+      ],
+      "evidence": "gravity_receipts/README.md"
+    },
+    {
+      "label": "Carry a fixed clock ratio to new releases",
+      "substrate": "Count receipts at neighbouring observers one or two contacts away. Omit the central observer from its own neighbourhood. On the first 22 gravity flights choose a relative conversion of 6/5. Freeze the groups and scale before testing 254 new launches on 127 source preparations.",
+      "observer": "Both 5 and 7 reach four receipts in 25 new flights. All 25 signed orderings fit 6/5; all 25 also fit equal scale. The original and new flights together require 1 < k < 16/11 for a common ratio.",
+      "clock": "The responder neighbourhood's receipt count is multiplied by k. Each release may have a different relative origin. First compare four receipts at each home. Then keep every later receipt and test the same conversion.",
+      "reading": "Keeping all later receipts reduces the 6/5 fit to 19 of 25 eligible new gravity flights and 41 of 380 complete-sphere releases. The genuine B flight has exactly four receipts at each end and passes in full. Even the first eight receipts of 37→100 require 6/7 < k < 1.",
+      "values": [
+        {
+          "label": "Held gravity · first eight / all",
+          "value": "25/25 → 19/25"
+        },
+        {
+          "label": "Complete spheres · first eight / all",
+          "value": "235/380 → 41/380"
+        },
+        {
+          "label": "37→100",
+          "value": "6/7 < k < 1"
+        }
+      ],
+      "evidence": "nearby_clocks/README.md"
     }
   ]
 }
