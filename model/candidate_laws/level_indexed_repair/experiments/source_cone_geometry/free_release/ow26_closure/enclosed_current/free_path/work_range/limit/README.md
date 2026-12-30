@@ -7,7 +7,7 @@ At Level 202, seed 1477, station 0 spends 96 grants and the source traffic clear
 | 1 | 4 → 6 | (−0.161128065, −0.161128062) | 1,253 |
 | 2 | 9 → 1 | (+0.163520920, +0.163520923) | 1,143 |
 
-The signs also apply to the work lengths themselves. Each comparison holds the launch station fixed and compares where the *two* first payments arrive. The ranges run from station 0 to those two recipients. None of the intervals measures acceleration or departure from rest.
+Ten independent [purchases at 1,253](../threshold/README.md) confirm both signs on both openings. The signs also apply to the work lengths themselves. Each comparison holds the launch station fixed and compares where the *two* first payments arrive. The ranges run from station 0 to those two recipients. None of the intervals measures acceleration or departure from rest.
 
 | Sphere opening | Working registers | Doors into the common collector | Closer / equal / farther on the two seeds combined |
 |---|---:|---:|---:|

@@ -24,6 +24,7 @@ def run():
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/work_range/read.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/work_range/dimensions.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/work_range/limit/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/work_range/threshold/read.py",
         "../experiments/particle_identification/pair_capture_work/central_source/recurring/pulse_order/read.py",
         "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/source_before_launch/read.py",
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/fork_balance/read.py",
