@@ -1,0 +1,54 @@
+{
+  "id": "two-paid-originals",
+  "rows": ["OW-01", "OW-12"],
+  "title": "Did two independent payments carry the same original?",
+  "preparation": "On a complete Level 0 sphere, two writers distribute copies of the same marked pair to four pockets. Ada receives the science release and Bea receives an independently funded reference on fixed final contacts.",
+  "scope": "These ordinary releases transfer a measurable record of origin. Controls distinguish a carried original from an older original at the guide. Electrical calibration remains open.",
+  "frames": [
+    {
+      "label": "Compare the two independently caught originals",
+      "substrate": "Writer 9 paid copies to 6 and 4. Writer 23 paid copies to 12 and 34. Release a science surplus at 6 or 12 and a reference surplus at 4 or 34.",
+      "observer": "Ada hears 3 on her first receipt. Bea hears 14 on hers. Each holds one spendable unit and can inspect the writer and its credit.",
+      "clock": "Read both originals on credit 1, before the direct exchange. An earlier paid contact at writer 9 advances both its delivered dates to 2.",
+      "reading": "At each fixed priority the detector words agree across every trial. The two independent originals agree on the paired branches and differ on the crossed branches.",
+      "values": [{"label": "Clear-guide comparisons, match / differ", "value": "16 / 16"}, {"label": "Writer 9 before / after earlier payment", "value": "credit 1 / 2"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Replace the incoming product with a local grant",
+      "substrate": "Give one grant at the final science payer 3, leaving its original-page slot empty. Keep the reference flight and its funding fixed.",
+      "observer": "Ada receives the same payment with one spendable holding. Its original is now absent. On the later return from Bea, Ada acquires Bea’s copy.",
+      "clock": "Ada’s first receipt captures the science payment. The next receipt is Bea’s return.",
+      "reading": "The original on the first receipt distinguishes the incoming release from its local replacement. Reading only after the two observers exchange their copies can hide this difference.",
+      "values": [{"label": "Ada’s science holdings, flight / replacement", "value": "1 / 1"}, {"label": "Science originals, flight / replacement", "value": "1 / 0"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Give the guide a competing original",
+      "substrate": "Fill the initially vacant guide at 3 from one source. After clearance, release the second surplus from the other pocket along its ordinary path.",
+      "observer": "When 12 brings writer 23’s original into a guide that already heard 6, Ada reads writer 9. Reversing the two sources gives writer 23.",
+      "clock": "Both opposing inputs are paid before the guide forwards to Ada on her first credit.",
+      "reading": "The old page wins every comparison. Matching two page origins does not measure electric charge. Two pockets carrying matching originals have opposite calibrated ternary source readings.",
+      "values": [{"label": "Rival inputs retaining the guide’s old page", "value": "48 / 48"}, {"label": "Source meter at matching pockets 6 and 4", "value": "+1 / −1"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Ask one receiver about opposite sources",
+      "substrate": "Release one grant at each of four pockets on separate copies. All four ordinary paths pay six times and end on the same 5→Ada ticket. Ada and Bea then exchange the received original.",
+      "observer": "On credit 2 Ada reports writer 9 for pocket 6 and for pocket 4. Their separately calibrated ternary readings are +1 and −1. The two zero-reading pockets give writer 23.",
+      "clock": "Ada captures the common payment on credit 1. Bea receives Ada’s page on her first credit and pays it back. The complete enrolled detector reports agree between the opposite inputs.",
+      "reading": "Preparing the three marks together in advance erases every writer distinction while preserving every paid door. On these preparations the shared incoming record identifies the writer under the original marking conditions.",
+      "values": [
+        {
+          "label": "Pockets 6 / 4 · reported writer",
+          "value": "9 / 9"
+        },
+        {
+          "label": "Pockets 12 / 34 · reported writer",
+          "value": "23 / 23"
+        }
+      ],
+      "evidence": "one_detector/README.md"
+    }
+  ]
+}
