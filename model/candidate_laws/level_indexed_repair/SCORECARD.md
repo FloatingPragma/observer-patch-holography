@@ -10,6 +10,8 @@ We grade what follows for observers on the specified law and preparation. The si
 
 ## Common scorecard
 
+On the Level 202 optical preparation, each direct and reflected pilot pays one downstream job with the clocks stopped. Opening and holding the catch separates its work from an equal total on its three neighbours. Matched relay records cancel the eight local waits under a common clock calibration. The change in the one-way command time remains free. These controls constrain the optical and charged candidates. Physical energy per pilot, free propagation and electric charge per unit of work remain open. [Returned work](experiments/particle_identification/joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/returned_energy/README.md) · [Exterior work currents](experiments/particle_identification/photon/charged_target/converted_pair/witness_charge/regional_current/README.md) · [Timing comparison](experiments/particle_identification/joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/range/dwell/README.md)
+
 [Full criteria and theorem references](../REQUIREMENTS.md)
 
 ### OPH premises and predictions
