@@ -13,7 +13,7 @@ LAB = run_path(str(M["SOURCE"] / "acquire.py"))
 TURNS = 10
 
 
-def series(width, cuts):
+def series(width, cuts, *, flight_instrument=None):
     panel = M["load"](HERE.parent / "books.json.gz")[str(width)]
     arms = iter(("C3", "blank", "direct"))
 
@@ -61,6 +61,12 @@ def series(width, cuts):
                 ("ZY", stations[2], stations[1]),
             ):
                 programs[label] = (u, 6, v)
+            observer = None
+            if flight_instrument is not None:
+                observer = flight_instrument(
+                    arm, h, stations, motors, opening, loc, register, words, clock, bids
+                )
+            sampled = set()
             data = {}
             home_cuts = arm_cuts.setdefault(str(h), {})
             for label, (caller, amount, target) in programs.items():
@@ -100,6 +106,19 @@ def series(width, cuts):
                             op = int(w) % 8
                             if not launched:
                                 continue
+                            if (
+                                observer
+                                and label == "flight"
+                                and s in stations[1:]
+                                and s not in sampled
+                            ):
+                                previous = stations[stations.index(s) - 1]
+                                if (
+                                    op >= 3
+                                    and register(s)["incoming"][op - 3] == previous
+                                ):
+                                    sampled.add(s)
+                                    observer(s, bank, turns)
                             if target is not None and s == target:
                                 if (
                                     op >= 3

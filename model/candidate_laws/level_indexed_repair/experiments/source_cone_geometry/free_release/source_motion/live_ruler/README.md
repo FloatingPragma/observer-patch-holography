@@ -15,7 +15,7 @@ For each shot, call the mean change in radius per local calibrated duration on t
 
 ### How much do the prices matter?
 
-The previous common ruler used the vacant opening before release. It placed equal inward speeds on the formed …788043 flight at a second-to-first duration ratio of 1.594. The 96-grant survey during that flight puts equality at **1.905**. At 24 and 192 grants the ratios are 1.397 and 1.664. Both clock reconstructions, 5/4 and 2, straddle each observed threshold. Pricing at 12 also changes the numerical thresholds. The [three-motor records](../leg_times/README.md) and [separately repowered radar](../leg_times/witness/README.md) time the same first two ordinary transfers. Those trials fund extra clocks. This survey follows the original unclocked release. Transferring its prices to a clocked trial requires a check on that apparatus.
+The previous common ruler used the vacant opening before release. It placed equal inward speeds on the formed …788043 flight at a second-to-first duration ratio of 1.594. The 96-grant survey during that flight puts equality at **1.905**. At 24 and 192 grants the ratios are 1.397 and 1.664. Both clock reconstructions, 5/4 and 2, straddle each observed threshold. Pricing at 12 also changes the numerical thresholds. The [three-motor records](../leg_times/README.md) and [separately repowered radar](../leg_times/witness/README.md) time the same first two ordinary transfers. Those trials fund extra clocks. This survey follows the original unclocked release. The [subsequent same-mount purchase](motors/README.md) finds that all ten distances change on the formed …788043 flight when the motors run.
 
 ### Could one radial kick explain the difference?
 
