@@ -1,5 +1,7 @@
 # Two groups time the same releases
 
+[Four independent switches](FOUR.md) test the optical price on first deliveries alone. The bound on a common price needs no repeated passage delays.
+
 [Three clocks date new messages](MESSAGES.md). Five contacts around the writers suffice for the tested first arrivals. A delayed departure can change the reading by two beats along the same route.
 
 [Two local observers](RETURN.md) alternate witnesses to count uninterrupted returns on ordinary traffic. Changing one starting hand breaks the prediction of which clock will run.

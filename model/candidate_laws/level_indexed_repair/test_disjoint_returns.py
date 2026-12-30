@@ -97,6 +97,19 @@ def test_a_missing_branch_hides_the_early_reply():
         nearby["Copies"](keep)
 
 
+def test_price_floor_on_four_first_deliveries():
+    reader = run_path(str(HERE / "news.py"))
+    reader["check"]()
+    group = reader["json"].loads(reader["lzma"].decompress((HERE / "news.json.xz").read_bytes()))
+    row = group["0/15"]
+    word = bytearray.fromhex(row["books"]["zero"]["62737"])
+    # The answer reaches F at entry 5. Put it on a still earlier receipt.
+    word[0] |= 2 * 8
+    row["books"]["zero"]["62737"] = word.hex()
+    with pytest.raises(AssertionError):
+        reader["first"](row, 15)
+
+
 def test_live_clocks_and_changed_hands():
     run_path(str(HERE / "beat_read.py"))["check"]()
 
