@@ -1,4 +1,4 @@
-"""Identify the reply phase split using the original 17-station direction books."""
+"""Identify the reply phase split using the original direction books."""
 
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -75,6 +75,11 @@ def check():
                 continue
             base, wait = key.rsplit("/", 1)
             books = row["cuts"]["zero"] if name == "survey" else row["books"]
+            stations = {62737, 62739, 62741, 62742, 62744, 62746, 62748, 62751,
+                        62832, 62834, 63112, 64132, 64146, 64157, 64158}
+            if name == "survey":
+                stations.update((62793, 62839))
+            assert set(map(int, books)) == stations
             groups[base][wait] = row, books
         assert len(groups) == size
         seen, tally = {}, Counter()

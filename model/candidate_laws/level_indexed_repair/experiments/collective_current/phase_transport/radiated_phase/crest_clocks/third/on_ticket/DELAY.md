@@ -24,7 +24,7 @@ $$0<x<c,\qquad 0<e_0<e_1,\qquad y>0,\qquad c+e_1+y<1.$$
 
 **Necessity.** F issues after its tick $k$ and R receives at its tick $k$. R sends after its tick $j$ and F hears the reply before its tick $j+1$. The ordered pair at entries 52 and 57 needs strictly increasing phases. The [reader](delay.py) checks the brackets at both ends and matches the reply by payment number.
 
-**Sufficiency.** The 16 marked [survey histories](survey.json.gz) share eight underlying records through settlement. The 144 marked transfer histories share 36 through the recorded cut. For each group the reader checks equality of all 17 direction books, then pins the union of the marked exchanges, giving any shared event just one date. Of the 24 survey replies, 22 are first and two later. Of 208 transfer replies, 186 are first and 22 later. These totals count replies under each policy.
+**Sufficiency.** The 16 marked [survey histories](survey.json.gz) share eight underlying records through settlement. The 144 marked transfer histories share 36 through the recorded cut. For each group the reader checks equality of every direction book (17 stations in the survey and 15 in the transfer), then pins the union of the marked exchanges, giving any shared event just one date. Of the 24 survey replies, 22 are first and two later. Of 208 transfer replies, 186 are first and 22 later. These totals count replies under each policy.
 
 The [precedence check](chronology.py) finds strictly positive slack along every pinned path for each of the two assignments below. All times in the table are phases within an F period, in sixteenths.
 
