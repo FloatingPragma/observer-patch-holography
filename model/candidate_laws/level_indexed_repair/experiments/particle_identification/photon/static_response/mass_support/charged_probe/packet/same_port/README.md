@@ -29,3 +29,5 @@ At X’s second receipt, two further grants at A pay for the inquiry on a copy. 
 The prepayment and its bypass both cost two grants. All twelve workers have identical initial holdings. Their measured ready doors differ only at 32670726. On the positive flight the preparation leaves the entire unmarked common approach and the X,Y readings above unchanged. Two receipt priorities and three mark settings give the same work and inquiry outcomes. Thus X can distinguish the original unmarked preparations by reaching back to a door that one donor used. An electric sign carried through its port would need an independent distinction surviving this guide control. This comparison measures neither inertial response nor lepton species.
 
 Run `python3 -IBS read.py` for the independent book and calibration checks and `python3 -IB acquire.py` for the two-collar acquisition. [Receipt books and refused bids](books.json.gz) · [Verifier](read.py)
+
+[Independent paid probes at X and Y](closing/README.md) now distinguish the two proposed return readings by measuring the preceding transfer and the enclosed total.
