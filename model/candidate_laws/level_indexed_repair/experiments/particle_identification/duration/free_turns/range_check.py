@@ -43,6 +43,56 @@ def constraints(panels, variable):
     return rank, forced
 
 
+# Paired paths for the retrospective comparison between bids. Both start and
+# finish at the same individual payments. Steps give payee and contact ordinal.
+VIA_96 = (69, (44, 69, 1),
+          [(96, 2), (69, 1), (44, 3), (69, 2)],
+          [(44, 2), (27, 1), (44, 1), (69, 2)])
+VIA_71 = (27, (12, 27, 1),
+          [(46, 2), (71, 1), (46, 1), (27, 2)],
+          [(44, 2), (27, 1), (46, 3), (27, 2)])
+
+
+def compare_bids(chart, panels, path, other, larger):
+    """Cancel even exit-dependent handling when the signed local past repeats."""
+    buyer, start, left, right = path
+    signatures = []
+    for n in (6, 12):
+        packet = panels[str(n)][str(buyer)]
+        books = packet["books"]
+        index = C["tickets"](chart, books)
+        homes = set(start[:2]) | {v for v, _ in left+right}
+        terms = {(a, b): k for a, b, k, _ in P["passages"](chart, books, homes, True)}
+        history = [packet["purchase"][:2]]
+        row = {}
+        ends = []
+        for sign, steps in ((1, left), (-1, right)):
+            leg = start
+            for v, ordinal in steps:
+                u = leg[1]
+                following = u, v, ordinal
+                issue, _ = index[u, v][ordinal-1]
+                prefix = bytes.fromhex(books[str(u)])[:issue+1]
+                history.append((terms[leg, following], prefix))
+                add(row, {length(u, v): sign})
+                leg = following
+            ends.append(leg)
+        assert ends[0] == ends[1]
+        assert row == {length(*other): 2, length(27, 44): -2}
+        signatures.append(history)
+
+        # Count issues directly at both ends on each separate purchase.
+        def numerator(i, j):
+            def issues(a, b):
+                tape = panels[str(n)][str(a)]["books"][str(b)]
+                return sum(op < 3 for op in bytes.fromhex(tape))
+            return issues(i, i) + issues(j, j) - issues(i, j) - issues(j, i)
+
+        assert numerator(27, 44) == 2*n
+        assert numerator(*other) == (12 if n == 6 else larger)
+    assert signatures[0] == signatures[1]
+
+
 def short_proof(panel, n, chart):
     """Check three pairs of dated paths directly, without solving for any dates."""
     homes = set(LOOPS[1])
@@ -72,8 +122,7 @@ def short_proof(panel, n, chart):
                 [(46, 2), (27, 1), (44, 3)])
         compare(27, (27, 44, 4), [(27, 2), (46, 4), (71, 2), (96, 1)],
                 [(69, 2), (96, 1), (71, 1), (96, 1)])
-        compare(69, (44, 69, 1), [(96, 2), (69, 1), (44, 3), (69, 2)],
-                [(44, 2), (27, 1), (44, 1), (69, 2)])
+        compare(*VIA_96)
     else:
         compare(27, (27, 46, 2), [(71, 1), (46, 1), (27, 2)],
                 [(27, 1), (46, 3), (27, 2)])
@@ -128,6 +177,8 @@ def main():
     for doors, _ in chart.values():
         doors[:] = [-1 if v == data["sink"] else v for v in doors]
     assert len(homes) == 23
+    compare_bids(chart, data["panels"], VIA_96, (69, 96), 26)
+    compare_bids(chart, data["panels"], VIA_71, (46, 71), 25)
     sites = set().union(*LOOPS)
     expected = {6: [[13, 11, 12, 13, 12, 11], [12, 10, 12, 13, 12, 11]],
                 12: [[23, 23, 24, 23, 23, 24], [24, 24, 26, 24, 25, 23]]}

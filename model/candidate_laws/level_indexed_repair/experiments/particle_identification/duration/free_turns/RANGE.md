@@ -66,7 +66,22 @@ Here is a retrospective check independent of the elimination. Name the six succe
 
 Each expression vanishes. At either bid the three rows add to Va − Vb + Vc − Vd + Ve − Vf. Each station occurs once with each sign, so handling cancels. Multiplication by c/2 gives exactly the signed length difference tested above. The timing paths need the six loop stations plus 12 at the smaller bid and only the six at the larger bid.
 
-### What can still fit?
+### A tie that breaks when the bid doubles
+
+A retrospective comparison removes the need to transfer **lengths** to the 97-grant purchases. It asks instead if the **handling** repeats across bids when the entire local sequence of signed contacts through the issue repeats. Allow it to depend on the individual payer, exit, intake, burst width and slot too. The laboratory changes the funded amount. The assumption excludes a separate response to that amount at otherwise identical contacts.
+
+When 69 buys, start with the first payment from 44 to 69. End at the second payment from 44 to 69. The books give two paths between these payments. Each step below names the next payee and the ordinal on that directed contact.
+
+    Via 96     96#2 → 69#1 → 44#3 → 69#2
+    Via 27     44#2 → 27#1 → 44#1 → 69#2
+
+Each path has one leg in each direction between 44 and 69. The other round trip goes over 69–96 on the first path and 27–44 on the second. Contact offsets cancel inside each comparison. Across bids the signed prefixes through the four issues match byte for byte, with lengths 6, 4, 12, 8 on the first path and 7, 4, 2, 8 on the second. The local response arguments match too. Subtract the two path equations at each bid. The handling difference is therefore the same on both occasions, in a common unit.
+
+At six grants the two round trips have equal work lengths, both with numerator 12 per leg. Any common travel rule within this bid gives equal trip times. Hence the handling difference vanishes. At twelve grants the numerators are **26 and 24**. Any strictly increasing travel time as a function of work length now contradicts the same path equality. The function can change between bids. No linear relation or numerical speed is required. A second pair of paths when 27 buys gives the same contradiction on 46–71 against 27–44, from 12 against 12 to **25 against 24**. The [checker](range_check.py) gives both pairs in full.
+
+**Control.** The purchase entry itself distinguishes six from twelve. A response to the grant amount can break this argument. For instance, in the first comparison an extra delay on the buyer's issue to 44 at local entry seven could compensate for the longer trip via 96 at twelve grants. This would restore this one equality. The records do not establish such a delay. The argument tests a joint interpretation of the two prices and timing paths, with no claim that a finite work distance must be a physical range.
+
+### What can still fit at a single bid?
 
 Allow handling to depend on the exit. Choose a constant D larger than every proposed travel time. Setting handling to D − L(u,v)/c and all offsets to zero leaves every delay equal to D. Equal delays solve the recorded cycle equations. Even conditioning just on the individual incoming contact permits the same cancellation with handling D − L(p,u)/c and offset φ(u,v) = −L(u,v)/c. These examples exhibit ambiguity in the equations. They do not measure those handling times. Distinguishing transit from processing still needs an independent timing comparison.
 
