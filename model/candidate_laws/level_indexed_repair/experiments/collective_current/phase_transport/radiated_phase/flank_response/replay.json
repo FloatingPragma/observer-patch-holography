@@ -1,0 +1,66 @@
+{
+  "id": "two-flank-receipt-dates",
+  "rows": [
+    "OW-29",
+    "OW-30"
+  ],
+  "title": "Can one travelling signal explain both flank receivers?",
+  "preparation": "Two independently selected paid paths produce separate, joint and reversed-order releases. Three receivers count their original flank payments on their own clock receipts.",
+  "scope": "A test of one stationary linear response in the registered local tick bins, and a scalar detector control. The records leave transverse polarization and physical clock units open.",
+  "frames": [
+    {
+      "label": "Predict the last flank payment",
+      "substrate": "Compare the two separately released sources using the delayed four-tick spacing.",
+      "observer": "At 64157 the first release removes a flank payment on tick 3 and the second on tick 7. At 62737 the first removes a payment on tick 7 and adds one on tick 10.",
+      "clock": "64157 counts marks from 64132. Observer 62737 counts marks from 63112. Both compare the occurrence of a receipt on a fixed, separately named flank contact.",
+      "reading": "One common scalar signal with fixed linear source-to-receiver filters on these tick bins would require the second release to remove one far payment on tick 11. The blank and the second release both record zero.",
+      "values": [
+        {
+          "label": "Far tick 11, predicted change",
+          "value": "−1"
+        },
+        {
+          "label": "Observed change",
+          "value": "0"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Test a counter with limited output",
+      "substrate": "Delay the upstream flank deficit by two clock marks per detector interval. Add each downstream blank payment to a queue. A deficit holds the output for one tick. Otherwise one waiting payment can come out.",
+      "observer": "After an early held payment, 62737 records it at tick 10 when the blank has stopped paying. With only the later source there is nothing waiting at tick 11.",
+      "clock": "The rule uses the measured upstream book and the downstream blank. The tested clock correspondence belongs to this preparation.",
+      "reading": "It predicts each original nine- or eleven-tick flank record on the separate and combined releases, including both train spacings and launch orders.",
+      "values": [
+        {
+          "label": "Nonblank bins per station pair",
+          "value": "496 / 496"
+        },
+        {
+          "label": "Distinct ordered station pairs",
+          "value": "3"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Read beyond the original window",
+      "substrate": "Keep the payment books open until the last comparable local clock marks. Include both service orders on the same material radius.",
+      "observer": "On either train spacing the rule predicts all 2,938 measured bins for each separately released source across the three pairs. On joined releases 62737 records zero on tick 79 when the rule predicts one.",
+      "clock": "The original joint-launch preparation also diverges at 62751 on local tick 44. These later ticks were outside the registered early windows.",
+      "reading": "One scalar and a limited counter suffice for the early data. The later record rejects this particular counter as a description of the complete flight.",
+      "values": [
+        {
+          "label": "First joint-launch miss",
+          "value": "tick 44"
+        },
+        {
+          "label": "First two-pulse train miss",
+          "value": "tick 79"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

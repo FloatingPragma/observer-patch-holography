@@ -1,0 +1,66 @@
+{
+  "id": "shutters-after-launch",
+  "rows": [
+    "OW-07",
+    "OW-29"
+  ],
+  "title": "What does the receiver learn when shutters change after launch?",
+  "preparation": "Release one of twelve preparations from 1940. After its paid transfer to 2035, fork the same opening and fund the current apertures locally. Observer 160 counts every enrollment, including misses.",
+  "scope": "Native delayed shutter choices and a separate calculated memory control on a measured chamber standard. Physical transfer of a coherent phase remains open.",
+  "frames": [
+    {
+      "label": "Set the shutters after the first payment",
+      "substrate": "Start with all three mouths closed. Once 1940 pays 2035, fund the shutters to open on that copy. Repeat on two widths with all eight masks.",
+      "observer": "Observer 160 receives either a signal from 417 and a closing receipt from 167, or only the closing receipt. All 55 stations reproduce their preset-shutter paid words.",
+      "clock": "The 1940→2035 ticket precedes the switch funding. The 167 receipt lets 160 close even a dark trial.",
+      "reading": "Sampling all twelve source preparations equally gives zero hits for closed, one per twelve for either single mouth, and two per twelve for the pair.",
+      "values": [
+        {
+          "label": "Launches / dark trials",
+          "value": "192 / 16"
+        },
+        {
+          "label": "Hits per 12, closed / single / pair",
+          "value": "0 / 1 / 2"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Let a detector remember its last thirteen trials",
+      "substrate": "For this control, restore the guide but hold the same shutter setting across trials. Give the detector its previous thirteen hit bits and the three measured chamber reference responses.",
+      "observer": "A fixed decoder uses no shutter names. In calculation, it gives zero mean for the blank and singles, and 24.9526 for the pair. The proposed coherent comparison has a 24.6336 threshold.",
+      "clock": "The decoder uses only earlier enrolled hits. Each present launched trial, including a miss, contributes to the mean.",
+      "reading": "This calculation shows how a receiver with memory can pass a numerical contrast test on a fixed-setting block. The late-shutter flight itself did not deliver those signed chamber responses.",
+      "values": [
+        {
+          "label": "Calculated pair contrast",
+          "value": "24.9526"
+        },
+        {
+          "label": "Coherent-model threshold",
+          "value": "24.6336"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Branch the present choice from a common past",
+      "substrate": "At a fixed earlier history and current source sector compare pair, first alone, second alone and closed. Withhold the switch labels and funding records from the detector.",
+      "observer": "For every enrolled sector the pair’s complete present paid record equals one of the singles, while the other single equals closed. A common earlier history then gives the same decoder input on each matched pair.",
+      "clock": "The choice is made after the same first paid ticket. A statistical repeat must keep the source and earlier history equally distributed across choices.",
+      "reading": "The four-arm mean difference is exactly zero for any such records-only detector, even with arbitrarily long memory. A nonzero controlled result would require an additional physical input to the receiver.",
+      "values": [
+        {
+          "label": "Four-arm identities per width",
+          "value": "36"
+        },
+        {
+          "label": "Predicted records-only contrast",
+          "value": "0"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}
