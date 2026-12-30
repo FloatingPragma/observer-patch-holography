@@ -370,6 +370,7 @@ def run():
         "../experiments/outer_binding/guide_modes/opposite_attachment/last_job/reference/durations.py",
         "../experiments/outer_binding/guide_modes/opposite_attachment/last_job/phase_source/read.py",
         "../experiments/outer_binding/guide_modes/opposite_attachment/last_job/reference/deadline_sale/read.py",
+        "../experiments/outer_binding/guide_modes/opposite_attachment/last_job/winding_work/read.py",
         "../experiments/outer_binding/guide_modes/paired_buyers/read.py",
         "../experiments/outer_binding/guide_modes/timed/read.py",
         "../experiments/outer_binding/local_work/read.py",
