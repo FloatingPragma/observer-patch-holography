@@ -20,6 +20,7 @@ def interval(bounds):
 
 def build():
     result = run_path(str(HERE / "read.py"))["audit"]()
+    run_path(str(HERE / "ordered_peaks.py"))["check"]()
     a, b = result["A/202"], result["B/202"]
     return dict(
         id="local-work-optical-lines",
@@ -71,6 +72,18 @@ def build():
                         "Observed peaks",
                         f"{float(b['peaks'][0][0]):.5f} / {float(b['peaks'][1][0]):.5f}",
                     ),
+                ],
+            ),
+            dict(
+                label="Keep the four peaks in order",
+                substrate="Use the original and raised-source optical scans at the same frequency resolution.",
+                observer="Ada and Bea independently find the first four consecutive maxima.",
+                clock="Frequencies are in steps of the mounted scan. One step is 1/1024 of its frequency unit.",
+                reading="Hydrogenic spacing fits the original four within half a step. On the changed source, the peak nearest the predicted third line is the seventh maximum.",
+                values=[
+                    value("Original maxima", "383, 455, 479, 491"),
+                    value("Changed-source maxima", "466, 644, 677, 691"),
+                    value("Smallest worst-case discrepancies", "4/9 and 613/42 steps"),
                 ],
             ),
         ],
