@@ -50,6 +50,7 @@ def run():
         "../experiments/particle_identification/charge/ordinary_source/moving_region/read.py",
         "../experiments/particle_identification/charge/ordinary_source/interrogation/read.py",
         "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/read.py",
+        "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/chamber/read.py",
         "../experiments/particle_identification/photon/three_apertures/late_choice/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/flank_response/read.py",
         "../experiments/outer_binding/guide_modes/escape/read.py",

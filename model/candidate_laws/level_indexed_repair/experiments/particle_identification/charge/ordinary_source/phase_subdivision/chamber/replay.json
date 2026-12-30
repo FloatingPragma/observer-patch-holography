@@ -1,0 +1,69 @@
+{
+  "id": "blind-phase-standards",
+  "rows": [
+    "OW-01"
+  ],
+  "title": "Can Ada and Bea distinguish a third turn from zero?",
+  "preparation": "Supply eight masked wave settings to the commissioned chamber at bins 31 and 32. Decode Ada’s and Bea’s paid reports before opening the shuffled loader key.",
+  "scope": "The bounded Level 202 detector tests supplied phase standards against an independent gain. A separate Level 5 comparison asks what signal an actual arriving product could give this instrument.",
+  "frames": [
+    {
+      "label": "Classify the anonymous loads",
+      "substrate": "Supply equal amplitudes spanning the monitored link at zero or either third of a turn. Repeat after changing the common phase. Two more loads lie wholly on one side of the link.",
+      "observer": "The earlier real and imaginary standards set the gain. With the key sealed, one work reading separates a zero phase, a third turn of either sign, and a load outside the monitored link.",
+      "clock": "Ada at home 0 and Bea at home 5 receive the twelve words by their own credits 25,405 and 51,546.",
+      "reading": "The chamber returns −255.999705 for zero relative phase, +128.000015 for either third, and zero for each off-link control.",
+      "values": [
+        {
+          "label": "Zero phase",
+          "value": "−255.999705"
+        },
+        {
+          "label": "Either third",
+          "value": "+128.000015"
+        },
+        {
+          "label": "Off-link",
+          "value": "0"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Open the perpendicular work reading",
+      "substrate": "Reserve the second work channel. For a slot classified as a third turn, the earlier standards predict magnitude 128√3 on that channel. For zero phase and the two off-link controls they predict zero.",
+      "observer": "The two journals give −221.701524 in slots 2 and 3, +221.701524 in slots 5 and 6, and zero in the other four. The sign is relative to the earlier positive imaginary standard.",
+      "clock": "Each masked exposure uses 230,854 paid transfers. The held channel comes from the same pair of dated reports as the first channel.",
+      "reading": "Opening the key confirms all eight slots. Changing the common phase preserves every word. The measured quantities are in chamber work units.",
+      "values": [
+        {
+          "label": "Resolved third-turn orientations",
+          "value": "−221.701524 / +221.701524"
+        },
+        {
+          "label": "Blind slots confirmed",
+          "value": "8 of 8"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Compare what reaches the actual catcher",
+      "substrate": "On a separate complete Level 5 sphere, release one unit from donor 0, 10, 4 or 2. All four histories reach observer 1574 by the same incoming payment from 1571.",
+      "observer": "The four Level 5 catches have the same opening hand and the same first new compact word, fc. A loader that reads just this input selects the same setting for every donor.",
+      "clock": "Payer 1571 records issue 2322. Observer 1574 confirms the receipt on its own credit 2320.",
+      "reading": "For donor 2, a conserved additive phase that composes three equal exposures predicts a third turn in the calibrated orientation. Transferring that product response into the chamber remains the test. Only supplied standards gave the resolved phase here.",
+      "values": [
+        {
+          "label": "Incoming word on four releases",
+          "value": "fc on all four"
+        },
+        {
+          "label": "Donor 2 conditional forecast",
+          "value": "+⅓ turn"
+        }
+      ],
+      "evidence": "../README.md"
+    }
+  ]
+}
