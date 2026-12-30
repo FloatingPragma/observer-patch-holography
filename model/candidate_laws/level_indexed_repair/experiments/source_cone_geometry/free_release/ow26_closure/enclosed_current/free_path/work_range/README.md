@@ -34,3 +34,5 @@ Run `python3 -IBS read.py` for all comparisons or `python3 -IBS read.py --case 2
 [Five of these stations test the flat three-dimensional interpretation of their measured ruler.](SPATIAL.md)
 
 [The price limit resolves all 192 first receivers without choosing a survey budget.](limit/README.md)
+
+[Which of these same five buyers can date a round trip?](echoes/README.md)
