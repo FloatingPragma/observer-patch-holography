@@ -93,7 +93,8 @@ def audit(data, case, script, absorb=True):
         if absorb:
             for u in pilots:
                 for _ in range(3):
-                    assert pay(u) not in held
+                    # A marker can pay another pilot. Withdraw each such job.
+                    assert pay(u) not in ring
 
     def survey():
         mark()
