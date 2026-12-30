@@ -67,4 +67,6 @@ An influence from $i$ to $j$ would carry a causal chain from P through both to Q
 
 **Faithful flat control.** Take P $(0,0)$, U $(1,3)$, X $(2,4)$, V $(3,1)$, Y $(4,2)$ and Q $(5,5)$ in the same null coordinates. Comparing both components recovers precisely the 11 native strict comparisons. Each cross-branch pair has opposite coordinate orderings. Both coordinates increase from P to Q, so their separation is timelike. Flat spacetime thus admits all the native relations and nonrelations on these six events. The four-pair cost applies specifically to their direct-null localization. A reconstruction on more events, its physical dimension and a calibration in observer time remain separate questions.
 
+The [common joining receipt at 252](common_join/README.md) forces a timelike separation in every smooth reconstruction that reflects the measured order. A finite test characterizes the branch orders compatible with a first-light interval.
+
 Run `python3 -IBS read.py` for the causal bounds and all bilateral books. In the model’s environment `python3 -IB acquire.py` reacquires the 66 native preparations. [Flight clock and single-event energy](../README.md) · [Earlier timelike-relay premise](../../../../../../joint/flight_interval/README.md)
