@@ -31,4 +31,6 @@ The release train, prepared door order and ideal collection are laboratory input
 
 For gravity and dark-matter tests, a persistent deflection or flux excess attributed solely to this passive count must obey the bound above. The experiment supplies a local source instrument and a prediction at remote detectors. It leaves the identification of gravitational mass, proper delay, calibrated bending angle and free-probe attraction open.
 
+Keeping the emitter's identity reveals a [repeatable change at one detector door](incidence/README.md). Reordering the emitters reverses it while their total count stays fixed.
+
 Run `python3 -IBS read.py` on the receipts and `python3 -IBS verify_lean.py` for the finite proof. In the simulator environment `python3 -IB acquire.py` and `python3 -IB acquire.py --shift` recreate both archives.

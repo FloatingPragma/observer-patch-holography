@@ -15,10 +15,24 @@ READERS = (
     "charge/ordinary_source/eight/read.py",
     "charge/ordinary_source/caught_response/read.py",
     "charge/ordinary_source/caught_response/full_books/read.py",
+    "charge/two_originals/read.py",
+    "charge/two_originals/one_detector/read.py",
+    "charge/two_originals/one_detector/phases.py",
+    "charge/two_originals/one_detector/two_rates/read.py",
+    "charge/ordinary_source/phase_subdivision/common_catch/relative_doors/read.py",
+    "photon/static_response/mass_support/one_grant/three_clocks/time_choice/returned_arrival/read.py",
+    "photon/static_response/return_spectrum/independent_clock/ordered_marks/read.py",
+    "joint/field_probe_x/reversible_command/continuation/return_phase/coast/read.py",
+    "joint/field_probe_x/reversible_command/continuation/return_phase/coast/coincidence/read.py",
+    "joint/field_probe_x/reversible_command/continuation/return_phase/coast/coincidence/fork.py",
+    "joint/field_probe_x/reversible_command/continuation/return_phase/coast/bracket.py",
+    "charge/ordinary_source/phase_subdivision/packets/read.py",
     "charge/ordinary_source/moving_region/read.py",
     "charge/ordinary_source/interrogation/read.py",
     "charge/ordinary_source/phase_subdivision/read.py",
     "charge/ordinary_source/phase_subdivision/chamber/read.py",
+    "charge/ordinary_source/phase_subdivision/common_catch/read.py",
+    "charge/ordinary_source/phase_subdivision/common_catch/code.py",
     "joint/field_probe_x/reversible_command/read.py",
     "joint/field_probe_x/reversible_command/continuation/sector.py",
     "joint/field_probe_x/reversible_command/continuation/read.py",
@@ -519,7 +533,20 @@ ACQUISITIONS = (
     "charge/ordinary_source/eight/acquire.py",
     "charge/ordinary_source/caught_response/acquire.py",
     "charge/ordinary_source/caught_response/full_books/acquire.py",
+    "charge/two_originals/acquire.py",
+    "charge/two_originals/one_detector/acquire.py",
+    "charge/two_originals/one_detector/two_rates/acquire.py",
+    "charge/ordinary_source/phase_subdivision/common_catch/relative_doors/acquire.py",
+    "photon/static_response/mass_support/one_grant/three_clocks/time_choice/returned_arrival/acquire.py",
+    "photon/static_response/return_spectrum/independent_clock/ordered_marks/acquire.py",
+    "joint/field_probe_x/reversible_command/continuation/return_phase/coast/acquire.py",
+    "joint/field_probe_x/reversible_command/continuation/return_phase/coast/coincidence/acquire.py",
+    "joint/field_probe_x/reversible_command/continuation/return_phase/coast/held.py",
+    "charge/ordinary_source/phase_subdivision/packets/acquire.py",
     "charge/ordinary_source/phase_subdivision/chamber/acquire.py",
+    "charge/ordinary_source/phase_subdivision/common_catch/acquire.py",
+    "charge/ordinary_source/phase_subdivision/common_catch/region.py",
+    "charge/ordinary_source/phase_subdivision/common_catch/triples.py",
     "charge/ordinary_source/moving_region/acquire.py",
     "charge/ordinary_source/interrogation/acquire.py",
     "joint/field_probe_x/reversible_command/acquire.py",
@@ -903,6 +930,10 @@ if __name__ == "__main__":
         replay("families/capture_clock/echo.py", "--switch")
         replay("charge/return/run.py", "--held")
         replay("charge/loop/native.py", "--within")
+        replay("charge/two_originals/one_detector/two_rates/acquire.py", "--periodic")
+        replay("charge/two_originals/one_detector/two_rates/acquire.py", "--slow")
+        replay("charge/two_originals/one_detector/two_rates/acquire.py", "--held")
+        replay("charge/ordinary_source/phase_subdivision/common_catch/relative_doors/acquire.py", "--distant")
         replay("joint/exit_charge/cyclic/impulses/acquire.py", "--holdout")
         replay("joint/exit_charge/cyclic/impulses/acquire.py", "--turns")
     for suite in ("energy/verify.py", "photon/verify.py"):

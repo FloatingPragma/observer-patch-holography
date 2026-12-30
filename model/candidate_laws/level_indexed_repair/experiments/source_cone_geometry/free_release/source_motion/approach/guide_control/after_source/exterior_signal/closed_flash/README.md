@@ -24,3 +24,5 @@ This establishes which optical and motion records this transient paid circuit ca
 Run `python3 -IBS read.py` and `python3 -IBS echo_read.py` for the paired records. In the simulator environment run `python3 -IB acquire.py`, `python3 -IB echo.py`, and `python3 -IB echo.py --late` to reproduce the archives. From the RER Lean project run `lake env lean /absolute/path/to/Splice.lean`.
 
 A separate [weighed-source experiment](stock_source/README.md) fills one or more measured vacancies before the free pulses. Reversing the order of source and science grants predicts which terminal doors gain a click and bounds the total excess by the number of source units.
+
+A [two-observer beacon test](beacon_rate/README.md) follows 40 separately timed pulses. The source flash adds one receiver mark to the first observed interval. The next two intervals reproduce the control.

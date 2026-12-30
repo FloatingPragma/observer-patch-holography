@@ -13,6 +13,8 @@
 
 **Local decision.** Solved for the [finite anchored-work test](../../../../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#8-rows-1-2-4-and-7). The repair holds the localized preparation. Its value in work is the external funding it can replace at rest while leaving the same paid result and the same capacity for future work. The comparison uses one common work supply. It tests the anchor on a second preparation and an independently read joint load. The scale comes from the allowed calibration. This does not derive the electron mass in SI units, establish the particle's species or measure its inertia. OpenWave awards its own grades.
 
+Two independently switched captures also test the buyer’s response to both at once. An occupied buyer gives an apparent half on two whole units. [Post-capture gates and held transmission test](partition/README.md)
+
 ## 1 · What comes to rest?
 
 On a bounded Level 202 region the laboratory opens two vacancies six contacts apart. It releases one surplus payment from 32670726 or 32674318, both or neither. The first flight travels four contacts to A (32676894), the second two to B (32674330). The launch settings, initially occupied guides and vacant traps are laboratory choices. The [ordinary repair](../../../../SPEC.md#opening-and-service) carries the payments without intervention. No work crosses the outer boundary.

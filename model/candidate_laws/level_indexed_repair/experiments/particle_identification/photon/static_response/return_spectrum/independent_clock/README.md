@@ -16,3 +16,5 @@ The 33-grant motor freely pays eleven complete three-door turns. It runs through
 The earlier [return-dependent spatial response](../README.md) used the science packet's own returns as dates. The prepaid clock adds a distinct unit on two of those same histories. Measuring an optical oscillation frequency or inertial mass would require a different observable.
 
 Run `python3 -IBS read.py` and `python3 -IBS check_race.py` for the independent checks. Run `python3 -IB acquire.py` and `python3 -IB race.py` in the project environment to reproduce the native books.
+
+Matching the same three ordered departures across free flights constrains their proposed interpretation as material phase marks. [Measurement and controls](ordered_marks/README.md)

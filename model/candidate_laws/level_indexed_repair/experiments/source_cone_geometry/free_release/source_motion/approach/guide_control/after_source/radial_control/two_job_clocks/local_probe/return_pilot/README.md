@@ -36,4 +36,6 @@ In measurable terms let *b* be O's elapsed time for the two issues following pil
 
 The earlier control powered O at full capacity, then split its batch exactly at the calibration pilot and refilled before the next eligible service. The mark-22 bracket fits the original fine clock graduations with the other motors stopped after turn 19. Keeping F→Y live also fits. Keeping K→O live contradicts those same fine graduations in the vacant ring, even when the calibration return is withheld. An earlier split at mark 19 with the original motors active fails too. The continuous two, three, three funding sequence above allows both K and F to stay active through the held test. [Split-batch records](books.json.gz) · [Calibration checks](split_read.py)
 
+Y can also date the distant events by earlier and later tickets on [its own unwrapped credit clock](../observer_clock/README.md). That comparison gives a sharp whole-tick ceiling of 16/3 at the original launch.
+
 Run `python3 -IBS read.py` and `python3 -IBS split_read.py` for the signed-record checks. Use `python3 -IB acquire.py` in the simulator environment to reproduce both archives.

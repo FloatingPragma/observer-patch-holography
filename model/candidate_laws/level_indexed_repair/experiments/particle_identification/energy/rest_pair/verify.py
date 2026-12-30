@@ -56,6 +56,7 @@ if __name__ == "__main__":
     if not options.native_only:
         for script in (
             "read.py",
+            "partition/read.py",
             "endpoint.py",
             "reset.py",
             "standard.py",
@@ -69,6 +70,7 @@ if __name__ == "__main__":
             run_path(str(HERE / script), run_name="__main__")
         controls()
     if options.native_only or options.native:
+        subprocess.run([sys.executable, "-IB", str(HERE / "partition/acquire.py")], check=True)
         for setting in (
             "",
             "--paid",

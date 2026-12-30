@@ -1,0 +1,36 @@
+{
+  "id": "tripled-source-queries",
+  "rows": ["OW-01", "OW-12"],
+  "title": "What can observer 2330 distinguish after tripling the source?",
+  "preparation": "On the cleared Level 5 sphere, distribute 40,447 grants among 19,571 homes. Use the even register in each home for E and the odd register for O. After clearance, 2330 buys one more grant.",
+  "scope": "The phase is a calibrated sum of paid door changes. The query measures later compact payment words. The electric response of a separately held product remains open.",
+  "frames": [
+    {
+      "label": "Buy one grant at 2330",
+      "substrate": "E and O use the same grant budget at the same homes. Their door readings are two thirds and one third of a turn on the calibrated meter.",
+      "observer": "After E, 2330 pays through side 0 and later receives a return. After O it pays the collector through side 1.",
+      "clock": "2330 has received 905 payments before either query. Its next issue is 911 after E and 909 after O.",
+      "reading": "The prespecified first doors resolve the two preparations. Counting the entire query flight to collection gives 81 payments after E and one after O.",
+      "values": [{"label": "First side, E / O", "value": "0 / 1"}, {"label": "Whole-flight payments", "value": "81 / 1"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Triple the preparation and repeat",
+      "substrate": "Place three times as many grants in each selected register. After clearance all 40,800 working registers have matching stocks and ready doors across the two arms.",
+      "observer": "2330 pays side 2 in both trials. All 66 working participants record identical fresh compact payment words throughout the query.",
+      "clock": "2330 starts both queries on credit 1,356. The total of 163 payments counts the flight across all its participants.",
+      "reading": "A later inquiry driven only by those fresh compact words gives the same answers under matched funding. A phase inferred there cannot reproduce the one-third contrast if both tripling the exposure and tripling the preparation compose.",
+      "values": [{"label": "Whole-flight payments, 3E / 3O", "value": "163 / 163"}, {"label": "Matching new compact books", "value": "66 of 66"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Let 2330 consult its earlier counts",
+      "substrate": "Keep the same four trials. Allow 2330 to compare its issue and receipt totals with the original clearance and pool the collection total.",
+      "observer": "Its earlier counts reveal six admissions at its own register in 3E and zero in 3O. The final query words alone concealed this difference.",
+      "clock": "Just before the probe, 2330 has issued 1,365 payments after 3E and 1,359 after 3O, at the same credit 1,356.",
+      "reading": "A supplied clock-and-collection calibration reproduces the original four angles. At one third of its scale, it gives a one-third-turn contrast on the tripled preparations. This identifies an alternative using earlier information.",
+      "values": [{"label": "Earlier issues, 3E / 3O", "value": "1,365 / 1,359"}, {"label": "Rescaled control contrast", "value": "+⅓ turn"}],
+      "evidence": "README.md"
+    }
+  ]
+}

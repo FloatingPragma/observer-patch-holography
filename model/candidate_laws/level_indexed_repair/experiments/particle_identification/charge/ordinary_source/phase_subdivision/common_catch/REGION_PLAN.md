@@ -1,0 +1,3 @@
+# Enlarge the control region
+
+After inspecting the first nine source cuts, reuse the independently archived cleared door table to select a second group with all nine digits. The donors 19590, 17272, 17164, 17236, 19612, 17154, 19606, 17162 and 17262 should share 1740 final paid contacts through 1571 → 1574. They were selected by geometry and contact sequence. Compare actual bilateral ticket dates and **all** changes in the retained local fields, including marks and pages. No identical marks were required in selecting this group. Test whether any record within 82 working contacts of the caught payment distinguishes the donors. Find the first radius that does. Keep the funded and passive controls separate.
