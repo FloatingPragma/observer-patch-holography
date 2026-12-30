@@ -26,6 +26,8 @@ def buy(start, grants, reverse):
 
 def opening(chart, reverse):
     mesh = A["prepare"](202, seed=2026)
+    for h, doors in run_path(str(HERE / "weigh.py"))["EXTRA"].items():
+        assert list(mesh.near[h]) == doors and list(mesh.priority[h]) == sorted(doors)
     assert tuple(mesh.priority[64]) == NATIVE
     mesh.priority[64] = chart
     mesh.stock[:] = 0
