@@ -1,5 +1,11 @@
 # A receiver can detect a travelling shortage before the first message about it
 
+On the [stock-four opening](paid_returns/README.md), six receivers
+read a three-way source choice by counting replies. A change at one
+station sends the shortage along a detour. The last four receivers
+keep identical payment records through that test. One spare unit on
+the bypass stops the signal.
+
 On five prepared paths on the complete Level 202 geometry, a receiver identifies a source decision on a positive payment from a known neighbor. If the source lets one payment go missing, the receiver learns that decision **two of its own receipt ticks before any marked payment from the source can reach it**. At two contacts the receiver can send an independently chosen answer back. In a separate two-route exposure a junction identifies both the incoming route and a source mark. Beyond their common exit the first receipt distinguishes a shortage from full flow, but every route and mark gives the same first reading in the shortage arm. [Five-path plan](PLAN.md) · [Two-route plan](APERTURE_PLAN.md) · [Scored observer records](readings.json)
 
 On the [standard opening with seeded initial hands](ordinary_front/README.md), a mark from 158 reached all 234 nearby receivers at the earliest contact depth. Each receiver counted payments from a fixed outward neighbour to date the arrival. The same pilot forecast misses at two receivers in the eleventh shell.

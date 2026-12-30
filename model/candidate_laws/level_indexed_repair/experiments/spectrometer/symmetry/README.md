@@ -2,6 +2,10 @@
 
 **Two gateway commands suffice to generate the installed Standard Model Lie algebra.** The payment books identify which gateway was used. They do not record the response to a pair of reversible commands. Even all twelve single-command frequency spectra admit an explicit commuting rival.
 
+[One sequence of fifteen pulses](LOOP.md) restores the installed response on every input while reversing a weak reading on the paper's five-level code. This comparison uses supplied operations. It tests how much the final instrument can tell us about matter, even if all of its coordinates are available.
+
+[Two questions after clearance](late/README.md) separate a remembered order from a repeatable weak turn. Two old receipts identify the message. After one common block the new packets agree for all four messages. A pair of local frames can retain the order, but the measured turns fail a fixed calibration test.
+
 [Reader](read.py) · [Three settlements and algebra checks](receipt.json) · [Unmodified rule](../../../RULE.md). Run `python3 -B read.py --verify` here. The only nonstandard Python dependency is NumPy. The ordinary settlement also uses a C compiler.
 
 ## 2a and 2b · What charge could Bea follow?
