@@ -138,6 +138,26 @@ def test_work_legs_and_clock_on_the_weighed_cut():
     assert relative[0] <= Fraction(1, 3) <= relative[1]
 
 
+@pytest.mark.parametrize("name", ["remote_check", "clock_read", "page_read", "positive_read"])
+def test_witness_books(name):
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    run_path(str(folder / f"{name}.py"))["main"]()
+
+
+def test_reader_uses_the_receipt_within_its_intake_and_preserves_ambiguity():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(folder / "positive_read.py"))
+    call, mark = reader["detector"], reader["STAMP"]
+    first = [75, 1, [156, 161], [0, 0]]
+    assert call([first]) is None
+    assert call([first, [76, 0, [159, 164], [mark, 0]]]) == 6
+    assert call([first, [76, 0, [159, 164], [0, mark]]]) == 7
+    assert call([first, [76, 0, [159, 164], [mark, mark]]]) is None
+    assert call([first, [76, 0, [159, 164], [0, 0]]]) is None
+    assert call([first, [80, 1, [156, 161], [0, 0]]]) == 3
+    assert call([first, [80, 0, [156, 161], [0, 0]]]) is None
+
+
 def test_period_witness_and_a_nested_cycle_that_cannot_fit():
     clocks = run_path(str(Path(__file__).parent / "experiments/particle_identification/duration/free_turns/read.py"))
     # Four arrivals at 2 between the first and fourth at 1 are forbidden.

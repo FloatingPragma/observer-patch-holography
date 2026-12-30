@@ -13,7 +13,7 @@ S = R["S"]
 A = S["A"]
 
 
-def release(opening, row, reverse, reads):
+def release(opening, row, reverse, reads, sample=None):
     grants = {}
     entries = row["grants"] if "grants" in row else [row["purchase"]]
     for u, cut, n in entries:
@@ -30,6 +30,8 @@ def release(opening, row, reverse, reads):
         for pos in range(first, len(word)):
             if word[pos] & 7 == 3:
                 reads.append([pos+1, len(word), int(bank.page[44, 0])])
+                if sample is not None:
+                    sample(bank, pos)
     if not bank.settled:
         bank.advance(reverse=reverse)
     assert bank.settled and not bank.remaining
