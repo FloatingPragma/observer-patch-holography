@@ -115,6 +115,7 @@ def run():
         "../experiments/particle_identification/families/production/two_photons/common_vertex/source_pages/pair_current/both_returns/read.py",
         "../experiments/particle_identification/families/production/two_photons/common_vertex/source_pages/pair_current/both_returns/third.py",
         "../experiments/particle_identification/families/production/two_photons/common_vertex/source_pages/pair_current/both_returns/join.py",
+        "../experiments/particle_identification/families/production/two_photons/common_vertex/source_pages/pair_current/both_returns/local_drive/read.py",
         "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/bound.py",
         "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/train.py",
         "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/guide.py",
