@@ -88,6 +88,14 @@ def run():
         "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/geodesic/read.py",
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/read.py",
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/bounds.py",
+        "../experiments/particle_identification/charge/transfer/second/extension/continuous/custody/read.py",
+        "../experiments/particle_identification/charge/transfer/second/extension/continuous/composition/read.py",
+        "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/read.py",
+        "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/matched_intake/read.py",
+        "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/matched_intake/anchors.py",
+        "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/admission.py",
+        "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/directions.py",
+        "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/paid_carry/read.py",
         "../experiments/particle_identification/photon/three_apertures/late_choice/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/flank_response/read.py",
         "../experiments/outer_binding/guide_modes/escape/read.py",
@@ -251,6 +259,7 @@ def run():
         "spin_order/charge_turns/two_apertures/orbit/enclosed/read.py",
     ):
         subprocess.run([sys.executable, "-I", "-B", str(HERE / script)], check=True)
+    subprocess.run([sys.executable, "-I", "-B", str(HERE / "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/admission.py"), "--all"], check=True)
     print("31 observer comparisons checked, including funding assignments, late observers and vertex controls")
 
 

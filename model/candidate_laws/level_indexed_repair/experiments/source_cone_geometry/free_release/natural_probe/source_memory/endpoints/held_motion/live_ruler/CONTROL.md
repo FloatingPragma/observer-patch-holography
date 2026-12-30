@@ -1,0 +1,5 @@
+# A second centre and a test for a central orbit
+
+The source-free central-acceleration control is necessary: the first three paid positions turn partly toward the vacancy even when it holds no new unit. Before purchasing more geometry, select the third standard emitter at each level as a comparison centre. It received none of the retained formation amount. Buy the same ranges and repeat the sign test towards both centres on the same first landing.
+
+In a time-independent Euclidean reconstruction with an inverse-square force from one centre alone an individual trajectory remains in one plane containing that centre. Any reconstruction with three distinct noncollinear probe positions and a centre outside their plane fails this necessary consequence, even allowing a different elapsed time for each segment or an eccentric orbit. Compute the separation of the source from the flight plane. Test whether that separation survives independent 1% uncertainties in all six measured lengths. A curved or non-Euclidean spatial ruler requires a different test.
