@@ -115,6 +115,24 @@
         }
       ],
       "evidence": "pilot/README.md"
+    },
+    {
+      "label": "Which of two consecutive intervals lasted longer at 195?",
+      "substrate": "Run 176,454 launches from 1091 without resetting the guide or stopping the clock. Retain every signed transfer. Repeat with four extra full turns of the independent pilot before each launch.",
+      "observer": "195 hears all three arrivals through the science door and hears 152's continuing clock through a different door.",
+      "clock": "Difference between the numbers of paid pilot marks preceding consecutive arrivals at 195.",
+      "reading": "The same two intervals span 88,226 then 88,227 source launches. At 195 the second spans two fewer pilot marks with immediate funding and two more after the four-turn wait. Uniform marks within each run suffice for the elapsed ordering to reverse even with unresolved arrival positions.",
+      "values": [
+        {
+          "label": "Immediate reissue",
+          "value": "119,130 then 119,128"
+        },
+        {
+          "label": "Four extra pilot turns",
+          "value": "472,034 then 472,036"
+        }
+      ],
+      "evidence": "pilot/long/README.md"
     }
   ]
 }
