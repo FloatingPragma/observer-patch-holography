@@ -16,14 +16,17 @@ A = LAB["A"]
 DOSES = (1, 3, 7, 17, 29)
 
 
-def release(start, after, reverse, *, keep=False, extra=0):
+def release(start, after, reverse, *, keep=False, extra=0, gate=None):
     """Only 2 sees 'after'. Only the local book at 52 can stop its refills."""
     assert all(start.stock[h] == 1 for h in (1, 2, 52))
     assert not (keep and extra)
     limit = 48
     triggered = False
     budget = 3*(limit + extra)
-    bank = A["reserve"](start, {1: 270, 2: 2, 52: budget})
+    funds = {1: 270, 2: 2, 52: budget}
+    if gate is not None:
+        funds.update(gate.funds)
+    bank = A["reserve"](start, funds)
     A["advance_reserved"](bank, {1: 270, 52: 3}, limit=0)
     turns = refund = 0
     launch = False
@@ -31,6 +34,8 @@ def release(start, after, reverse, *, keep=False, extra=0):
     while not bank.settled:
         cuts = {h: len(bank.words(h)) for h in (1, 2, 52)}
         bank.advance(limit=1, reverse=reverse)
+        if gate is not None:
+            gate.observe(bank)
         for h in (1, 52):
             if h == 52 and turns == limit:
                 continue
@@ -70,14 +75,19 @@ def release(start, after, reverse, *, keep=False, extra=0):
     assert turns == limit and budget - bank.remaining[52] == 3*turns + refund
     expected = start.stock.copy()
     expected[bank.a.sink] += 270 + 3*turns + refund
+    if gate is not None:
+        expected[bank.a.sink] += gate.collected
     if launch:
         expected[43] += 1
     assert np.array_equal(bank.stock, expected)
-    return {"words": PAIR["additions"](start, bank), "answer": snapshot,
-            "turns": turns, "refund": refund}
+    trial = {"words": PAIR["additions"](start, bank), "answer": snapshot,
+             "turns": turns, "refund": refund}
+    if gate is not None:
+        trial["readers"] = gate.readers(bank)
+    return trial
 
 
-def capture(source, order, reverse, dose):
+def purchase(source, order, reverse):
     start = A["reserve"](source, {order[0]: 1})
     for i, h in enumerate(PLAN["LABELS"]):
         start.mask[h] = 1 << i
@@ -86,6 +96,11 @@ def capture(source, order, reverse, dose):
     for h in order[1:]:
         start, entries = LAB["shot"](start, h, 1, reverse=reverse)
         prep.append(entries)
+    return start, prep
+
+
+def capture(source, order, reverse, dose):
+    start, prep = purchase(source, order, reverse)
     result = {"prep": prep}
     if dose:
         for extra in DOSES if order == (77,) else (dose,):

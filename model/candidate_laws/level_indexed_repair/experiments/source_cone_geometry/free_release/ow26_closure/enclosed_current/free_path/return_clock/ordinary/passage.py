@@ -24,7 +24,7 @@ def listen(words):
     return stop - begin - 1, early, remote
 
 
-def remove(words, roster, turns):
+def remove(words, roster, turns, *, direct=90):
     """Strip equal numbers of paid turns on both sides, checking their marks."""
     remaining = defaultdict(bytearray)
     paid = defaultdict(list)
@@ -40,12 +40,12 @@ def remove(words, roster, turns):
             else:
                 u, v = roster[h][1][slot-3], h
                 journal = received
-            limit = {1: 90, 52: turns}.get(u, 0)
+            limit = {1: direct, 52: turns}.get(u, 0)
             if len(journal[u, v]) >= limit:
                 remaining[name].append(tag)
             journal[u, v].append(tag//8)
     assert paid == received
-    for h, n in [(1, 90), (52, turns)]:
+    for h, n in [(1, direct), (52, turns)]:
         for v in roster[h][0]:
             assert len(paid[h, v]) >= n
     return {h: b.hex() for h, b in remaining.items()}
