@@ -1,5 +1,7 @@
 # Two groups time the same releases
 
+[Two ordinary pilot clocks](TOGETHER.md) stay within one tick for 485 ticks on the six-unit Level 202 patch. The comparison works in both directions without constant travel times.
+
 [Three neighbours count up to four units](INPUTS.md) after changing the first door at 8 defeats both remote pilot counters. The new comparison needs no label on the input.
 
 [Two separately funded clocks](COUNTERS.md) agree on one, two or three pilot payments for every choice of starting doors on their Level 202 preparation. The proof uses the first intake carrying each message and allows a second copy in that intake.

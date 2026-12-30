@@ -235,6 +235,24 @@ def test_reject_delayed_return_and_disambiguate_false_pilot_count():
     assert reader["combine"](reports) is None
 
 
+def test_ordinary_pair_orders_and_reverse_priority():
+    lock = run_path(str(HERE / "lock.py"))
+    lock["check"]()
+    direct, reverse = lock["records"]()[-2:]
+    for sites, lead in ((direct, 1), (reverse, 2)):
+        books = {v: sites[v] for v in (0, 3, 10)}
+        dates = lock["predecessors"](books, {0: 7, 10: 25})
+        assert dates[0][485] == dates[10][485] == 485 - lead
+        # The relay is necessary. A missing payment cannot be re-paired silently.
+        broken = dict(books)
+        broken[3] = {**books[3], "words": ""}
+        with pytest.raises(ValueError):
+            lock["predecessors"](broken, {0: 7, 10: 25})
+
+    assert lock["period"](485, 1) == (lock["Fraction"](241, 242), lock["Fraction"](242, 241))
+    assert lock["period"](485, 2) == (lock["Fraction"](120, 121), lock["Fraction"](121, 120))
+
+
 def test_live_clocks_and_changed_hands():
     run_path(str(HERE / "beat_read.py"))["check"]()
 
