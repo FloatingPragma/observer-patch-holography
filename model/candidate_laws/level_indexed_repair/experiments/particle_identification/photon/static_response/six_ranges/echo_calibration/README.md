@@ -38,7 +38,7 @@ For seven selected configurations per level we repeated the work purchase on the
 | 0→5→4→5→0 | 209, 215, 120, 118 | 186/288 | 1 | 2 |
 | 0→5→4→3→4→5→0 | 209, 215, 120, 118 | 186/288 | 2 | 3 |
 
-On Level 1 the same two routes each give 200, 200, 104 and 105 issues and a squared work range of 191/288. The same difference in return times survives. Even the **four individual endpoint counts** leave the guided duration ambiguous. A reciprocal radar distance needs a rule selecting the path and accounting for the reply.
+On Level 1 the same two routes each give 200, 200, 104 and 105 issues and a squared work range of 191/288. The same difference in return times survives. Even the **four individual endpoint counts** leave the guided duration ambiguous. Ada can distinguish these two preparations in her ordered work book. When she buys the 96 grants, its first twenty entries agree. Entry 21 is a receipt on the four-contact preparation and an issue on the six-contact one. This retrospective comparison holds on both levels. A reciprocal radar distance needs a rule selecting the path and accounting for the reply.
 
 The converse also survives the matched purchase. On the Level 202 holding mount, station 0's squared work ranges to 1, 2 and 3 are 191/288, 284/288 and 312/288. Their native immediate return times are 0, 2 and 2 elapsed caller ticks. A tick count of zero means launch and return lie in one local clock bin. The two more distant stations share one six-payment circuit and the same timed return despite their different work prices.
 

@@ -199,6 +199,17 @@ def verify(level, evidence):
     assert two[1] != three[1] and two[2:] == three[2:]
     four, six = (results[f"near/0/5/{j}"] for j in (17, 28))
     assert four[:2] == six[:2] and four[2] != six[2] and four[3] != six[3]
+    caller = str(sites[0])
+    short_book, long_book = (
+        bytes.fromhex(evidence["groups"][f"near/0/5/{j}"]["runs"]["A"][caller])
+        for j in (17, 28)
+    )
+    assert short_book[:20] == long_book[:20]
+    assert short_book[20] >= 3 and long_book[20] < 3
+    print(
+        "On her own purchase, Ada's entry 21 is a receipt on the four-contact route"
+        " and an issue on the six-contact route."
+    )
     return results
 
 
