@@ -18,7 +18,7 @@ def coincidence(prefix):
     return second
 
 
-def replay(roster, hands, src, present, ends, reverse):
+def replay(roster, hands, src, present, ends, reverse, *, filled=None):
     """Scalar service by pushing the funded frontier, with no supplied timings."""
     balance = Counter({u: 1 for u in hands})
     for u, extra in zip(src, present):
@@ -54,7 +54,9 @@ def replay(roster, hands, src, present, ends, reverse):
                 funded.add(v)
         lane ^= 1
     assert all(balance[u] == 1 for u in hands)
-    assert [balance[u] for u in ends] == [1, sum(present) - 1]
+    if filled is None:
+        filled = ends[:sum(present)]
+    assert all(balance[u] == int(u in filled) for u in ends)
     return {u: bytes(b) for u, b in books.items()}
 
 
