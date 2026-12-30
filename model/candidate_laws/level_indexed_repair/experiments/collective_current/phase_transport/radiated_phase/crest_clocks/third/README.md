@@ -31,3 +31,5 @@ At radius 44 on the immediate unequal train, the last path alone gives **zero** 
 The result establishes three resolved propagating changes under ordinary repair, with a variable final spacing and a directly checked far date. The source sets the spacing. An intrinsic frequency, a phase or polarization read at fixed work, and energy and momentum of the same excitation are still open. Run `python3 -IBS read.py` for the full replay or `python3 -IB acquire.py` in the law's NumPy environment for the native acquisitions. [Source and acquisition](acquire.py)
 
 [Purchase the third crest’s outgoing payment](buyer/README.md). At both final spacings a neighbouring buyer can pay a specified return for one fewer grant. Selectively withholding the payout removes that saving.
+
+[A reflector acknowledges the second and third crests](echo/README.md). Changing its wait by one local payment shifts one return by a pilot tick and the other by four local entries within a tick.
