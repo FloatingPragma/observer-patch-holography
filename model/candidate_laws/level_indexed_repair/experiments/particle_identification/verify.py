@@ -43,6 +43,7 @@ READERS = (
     "photon/three_flights/pilot/radar/source/retained/joint_calibration/read.py",
     "families/production/two_photons/common_vertex/shared_analyzer/source_reports/read.py",
     "families/production/two_photons/common_vertex/shared_analyzer/read.py",
+    "families/production/two_photons/common_vertex/shared_analyzer/cleared_junction/read.py",
     "energy/guide_balance/reactions/contrasts/spread/read.py",
     "photon/polarization/flight_analyser/complementary/oblique/basis_choice/read.py",
     "joint/recurring_charge/pilot/read.py",
