@@ -23,6 +23,7 @@ READERS = (
     "joint/field_probe_x/reversible_command/continuation/read.py",
     "joint/field_probe_x/reversible_command/continuation/compare.py",
     "joint/field_probe_x/reversible_command/continuation/return_phase/read.py",
+    "joint/field_probe_x/reversible_command/continuation/return_phase/clock.py",
     "photon/charged_target/converted_pair/rest_probe/phase_survey/mass_resolution/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/levels.py",
