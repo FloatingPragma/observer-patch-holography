@@ -6,6 +6,8 @@
 
 The law is level-indexed repair v0.1. The final law remains open. These are exact finite counts on supplied openings. A proper time calibration against an independent instrument remains open.
 
+**How long between replies?** N hears K every three credits. On the [weighed release](WEIGHED_PERIOD.md) the first gap spans five measured returns and the last spans 163 if local delays repeat. Separate purchases test each of the 32 repeated payers on this path. A longer memory can change the third gap.
+
 **Ordinary traffic breaks the period.** With four residents initially, a [five-payment detour](TRAFFIC.md) overturns the calibration that two direct books alone would permit. The bounded Level 202 comparison forces more than 10% variation across the two readers' three-interval spans.
 
 For **completed replies on one bond**, the [two-ended bound](BOND.md) gives the least equipment for each answer. Nine require only 103 additions to the original nineteen residents. Withdrawing any one of the additions lets N read the missing layer by counting replies.

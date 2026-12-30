@@ -209,10 +209,38 @@ def test_quiet_path_requires_both_originals_even_when_the_credits_agree():
     "remote_check", "clock_read", "page_read", "positive_read",
     "vacancy_read", "dose_read", "dose_extent", "exchange_read", "placement_read",
     "radar_read", "seal_read", "guard_read", "page_count_read",
+    "weighed_time", "weighed_repeats",
 ])
 def test_witness_books(name):
     folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
     run_path(str(folder / f"{name}.py"))["main"]()
+
+
+def test_weighed_clock_uses_the_withheld_book_only_for_comparison():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(folder / "weighed_time.py"))
+    with pytest.raises(AssertionError):
+        reader["forks"]({}, {str(reader["N"]): ""})
+    for m in (-1, 0):
+        pair = ([12], [10]) if m < 0 else ([12], [13])
+        reader["compare"]({(1, 1): m}, *pair)
+        with pytest.raises(AssertionError):
+            reader["compare"]({(1, 1): m}, *reversed(pair))
+    # Filtering for speed must retain coefficients, including even ones.
+    row = {"a": 2, "b": -3}
+    assert list(reader["thin"]([row, {"a": 4, "b": -6}])) == [row]
+
+
+def test_marked_passage_requires_the_same_two_single_intakes():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(folder / "weighed_repeats.py"))
+    mark = reader["remembered"]
+    chart = {3: [[4, 5, 6], [6, 5, 4]]}
+    key = (6, 3, (6,), 4, 1, 0)
+    panel = [((6, 3, 2), (3, 4, 1), key, (6,))]
+    assert next(mark(chart, {"3": "03000300"}, panel))[2] == key + (1,)
+    assert next(mark(chart, {"3": "030400010300"}, panel))[2] == key
+    assert next(mark(chart, {"3": "030003040001"}, panel))[2] == key
 
 
 def test_clock_report_uses_only_the_page_available_at_the_deadline():

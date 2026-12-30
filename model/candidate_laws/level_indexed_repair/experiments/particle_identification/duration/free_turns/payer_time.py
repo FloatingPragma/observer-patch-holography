@@ -23,6 +23,11 @@ PANEL = set(T["SOURCE"] + T["ARMS"][69])
 def passages(chart, books, homes, launch=False):
     """Vertex (i,j,n) is payment number n on i to j. Include all payers in S."""
     C["tickets"](chart, books)
+    yield from local_passages(chart, books, homes, launch)
+
+
+def local_passages(chart, books, homes, launch=False):
+    """Read each station separately. A withheld receiver can confirm ordinals later."""
     for k, tape in books.items():
         u = int(k)
         if u not in homes:
@@ -64,9 +69,11 @@ def reduce_row(row, basis):
 
 
 class Calibration:
-    def __init__(self, *panels):
+    def __init__(self, *panels, select=None):
         # Never connect events belonging to different runs. Only delays repeat.
         rows = [r for panel in panels for r in T["circuits"](panel)]
+        if select is not None:
+            rows = list(select(rows))
         counts = Counter(k for row in rows for k in row)
         # Clear rare terms first to keep the rows sparse.
         self.keys = {k: i for i, k in enumerate(sorted(counts, key=lambda x: (-counts[x], x)))}

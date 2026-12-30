@@ -23,19 +23,41 @@ def collar(radius):
     return inside
 
 
-def releases(radius, reverse, seeds):
+def probes():
     sites = sorted(collar(8))
     assert len(sites) == 122 and all(not P.drain(u // 2) for u in sites)
+    for seed in range(194, 215):
+        rng = Random(seed)
+        yield str(seed), {u: (1 + int(4*rng.random()), rng.randrange(3)) for u in sites}
+
+
+def returns():
+    study = run_path(str(HERE / "weighed_time.py"))
+    for p, u, v in study["targets"]():
+        doors = P.chart(p)
+        placed = {p: (2, doors.index(u))}
+        for x in doors:
+            back = P.chart(x).index(p)
+            side = [P.chart(x)[(back+i) % 3] for i in (1, 2)]
+            placed[x] = (2 if x != u and p % 2 == 0 else 1, back)
+            for y in side:
+                dose = 4 if x != u and p % 2 and y == side[0] else 1
+                placed[y] = dose, P.chart(y).index(x)
+        assert len(placed) == 10 and all(not P.drain(x // 2) for x in placed)
+        assert P.chart(u)[(placed[u][1]+1) % 3] == v
+        yield str(u), placed
+
+
+def releases(radius, reverse, settings):
     base = P.native_map(collar(radius))
     names = {2*j+i: 2*h+i for j, h in enumerate(base.names) for i in (0, 1)}
     ids = {h: j for j, h in names.items()}
-    for seed in seeds:
+    for key, placed in settings:
         stock = np.zeros_like(base.stock)
         hand = base.hand.copy()
-        rng = Random(seed)
-        for u in sites:
-            stock[ids[u]] = 1 + int(4*rng.random())
-            hand[ids[u]] = rng.randrange(3)
+        for u, (amount, door) in placed.items():
+            stock[ids[u]] = amount
+            hand[ids[u]] = door
         opening = replace(base, stock=stock, hand=hand, mask=np.zeros_like(base.mask))
         run = P.Settlement(opening).advance(reverse=reverse)
         assert run.settled
@@ -49,22 +71,22 @@ def releases(radius, reverse, seeds):
             assert order == sorted(ports, reverse=True)
             chart[str(u)] = [ports, order]
             books[str(u)] = run.words(j).tobytes().hex()
-        yield seed, chart, books
+        yield key, chart, books
 
 
-def collect(seeds):
+def collect(settings):
     chart, pulses = {}, {}
     for radius, reverse in ((24, False), (26, True)):
-        for seed, local, books in releases(radius, reverse, seeds):
+        for key, local, books in releases(radius, reverse, settings()):
             for u, pair in local.items():
                 assert chart.setdefault(u, pair) == pair
-            assert pulses.setdefault(str(seed), books) == books
+            assert pulses.setdefault(key, books) == books
     return dict(chart=chart, pulses=pulses)
 
 
-def main(record):
-    data = collect(range(194, 215))
-    path = HERE / "weighed_pulses.json.gz"
+def main(record, repeat):
+    data = collect(returns if repeat else probes)
+    path = HERE / ("weighed_repeats.json.gz" if repeat else "weighed_pulses.json.gz")
     if record:
         with path.open("xb") as writer:
             text = json.dumps(data, sort_keys=True, separators=(",", ":"))
@@ -78,4 +100,6 @@ if __name__ == "__main__":
         raise SystemExit("Enable assertions.")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true")
-    main(parser.parse_args().record)
+    parser.add_argument("--repeat", action="store_true")
+    args = parser.parse_args()
+    main(args.record, args.repeat)
