@@ -12,7 +12,7 @@ PAY = LAB["LAB"]["OLD"]["WORK"]
 RAY = LAB["BASE"]["RAY"]
 
 
-def acquire(width, dose, timed=None):
+def acquire(width, dose, timed=None, *, timed_after_two=False):
     from continuation import reserve, advance_reserved
 
     fixture = LAB["load"](HERE.parents[2] / "books.json.gz")[str(width)]
@@ -95,7 +95,7 @@ def acquire(width, dose, timed=None):
                         assert nxt.settled and nxt.stock[loc(y)] == stage.stock[loc(y)]
                         branches["next_service"] = words(stage, nxt)
                         stage = nxt
-                    if timed is not None and steps == 0:
+                    if timed is not None and steps == (2 if timed_after_two else 0):
                         branches["timing"] = timed(
                             stage, paths, h, landmarks, loc, register, words, clock
                         )
