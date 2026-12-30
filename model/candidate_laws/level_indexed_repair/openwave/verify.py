@@ -19,6 +19,15 @@ def run():
         digest, filename = entry.split("  ", 1)
         assert sha256((HERE / filename).read_bytes()).hexdigest() == digest, filename
     for script in (
+        "../experiments/exchanged_pair/free_clocks/causal.py",
+        "../experiments/exchanged_pair/free_clocks/read.py",
+        "../experiments/exchanged_pair/free_clocks/equal_work.py",
+        "../experiments/particle_identification/energy/rest_pair/hold_clock/read.py",
+        "../experiments/particle_identification/energy/rest_pair/outlet_calibration/read.py",
+        "../experiments/particle_identification/energy/rest_pair/outlet_calibration/third_read.py",
+        "../experiments/particle_identification/energy/rest_pair/outlet_calibration/stops.py",
+        "../experiments/particle_identification/energy/rest_pair/outlet_calibration/passage.py",
+        "../experiments/collective_current/phase_transport/radiated_phase/work_ruler/held_receivers/read.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/independent_clock/read.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/independent_clock/source_control.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/forecast.py",
