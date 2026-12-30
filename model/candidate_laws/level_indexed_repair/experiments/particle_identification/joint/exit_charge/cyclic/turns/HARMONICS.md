@@ -56,6 +56,16 @@ The triplet factors through the sixty rotations and has trace $\varphi$ on a por
 
 As an independent check, the regular action contains each irreducible with multiplicity its dimension. The kernel consists of the constant, three triplets and two doublets by the dimensions above. Writing $t(g)=\mathrm{Tr}(K R_g)$, the character of one triplet plus one doublet is $(5t(g)-t(zg)-4)/12$. Applying the two Fourier sums to that character gives all 144 traces $\mathrm{Tr}(H_pH_q)$ exactly. They are 2 at equal ports, 0 at opposite ports and $4/5$ elsewhere.
 
-With arbitrary continuous pulse lengths the [group calculation](../../../../../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L747) now applies. The common push gives $(4,4,4,-6,-6)$. Adding the selected twisted tilt in the paper's normalization gives $(1/3,1/3,1/3,0,-1)$ for charge. A full turn of charge acts by a colour centre element, so colour singlets have integral charge. This uses the declared charge axis and unit. The 120 finite turns alone do not generate the continuous group.
+## Why the sign memory alone is too small
+
+A classical frame register can distinguish the central sign on [24 symbols](TICKETS.md). There is a stronger requirement if **ordinary complex functions on register values** must contain the weak doublet, with transformations acting by permutations of those values. Then at least **120** values are needed.
+
+Indeed, the doublet is faithful. Its action on the three traceless matrices is a nontrivial action of the simple rotation group, and $z$ acts as minus the identity on the doublet. Evaluation at any register value where the doublet is visible gives a nonzero covector fixed by the stabilizer of that value. A determinant-one unitary in dimension two fixing a nonzero covector is the identity. The stabilizer is therefore trivial, so the orbit has size 120. The regular action just used attains the bound. This rules out a readout of that kind on the forty cosets as well. It leaves open a detector carrying its own phases.
+
+## What the group fixes
+
+Summing the twelve pulses gives $(4,4,4,-6,-6)$ by irreducibility and trace. In the paper's calibration add a twisted tilt to one twelfth of that sum. The tilt adds $+1/2$ and $-1/2$ on the two weak directions and zero on colour. The charge spectrum is then $(1/3,1/3,1/3,0,-1)$. The choice of axis and charge unit is an input.
+
+With arbitrary continuous pulse lengths the [group calculation](../../../../../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L747) applies. In the map $(C,W,t)\mapsto\operatorname{diag}(t^2C,t^{-3}W)$, identity requires $C=t^{-2}I_3$, $W=t^3 I_2$ and $t^6=1$. These six choices give the quotient on this code. A full turn of charge acts by a colour centre element, so colour singlets have integral charge. Generating the 120 finite turns alone does not establish a continuous pulse response or select a global gauge group on the links between observers.
 
 The missing comparison is a transported excitation whose independent detector readings select the odd channel and the signed pulse without reading the programme. A recorder that forgets the sign and one that keeps it give the same late surveys. Neither programme recognition nor the integer-charge implication identifies an electron, calibrates proper time or measures a rest energy.
