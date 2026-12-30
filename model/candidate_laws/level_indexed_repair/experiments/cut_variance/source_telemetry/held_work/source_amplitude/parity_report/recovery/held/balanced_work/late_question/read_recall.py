@@ -148,6 +148,23 @@ def check():
     assert all(
         b[30] == table[m, q, 0, 0][0][30] for (m, q, _, _), (b, t, w) in table.items()
     )
+    # Fixed local prefixes also transform by an involution. The cold
+    # opening is common, as are all extensions after the deadline.
+    assert (
+        len(
+            {
+                tuple((c, tuple(ns)) for h, c, ns in log if h == 30)
+                for log in raw["funding"].values()
+            }
+        )
+        == 1
+    )
+    prefixes = {}
+    for a, b in perm.items():
+        assert len(a) == len(b)
+        for n in range(len(a) + 1):
+            assert prefixes.setdefault(a[:n], b[:n]) == b[:n]
+    assert all(prefixes[t] == b for b, t in prefixes.items())
     print(
         "Words of 30",
         len(perm),

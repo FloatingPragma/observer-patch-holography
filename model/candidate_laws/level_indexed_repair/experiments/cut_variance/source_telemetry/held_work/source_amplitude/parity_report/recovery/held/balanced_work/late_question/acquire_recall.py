@@ -61,10 +61,10 @@ def transmit(parent, original):
     return bank
 
 
-def read_30(bank, index):
+def read_30(bank, index, expected=7):
     # Only locally marked receipt pairs. Index 6 alone suffices in the control.
     cuts = sorted(c for (h, c), ns in bank.funding_log.items() if h == 30 and 1 in ns)
-    assert len(cuts) == 7
+    assert len(cuts) == expected
     word = bank.words(30)[cuts[index] : cuts[index] + 2]
     assert len(word) == 2 and all(int(b) % 8 >= 3 for b in word)
     pair = [int(bank.priority[30, int(b) % 8 - 3]) for b in word]
@@ -91,9 +91,8 @@ def ask(parent, task, polarity):
     return bank
 
 
-def deliver(parent, memory, flip):
+def deliver(parent, early):
     # Same permissions and funding as the original deadline.
-    early = decide(parent, memory) ^ flip
     grants = {30: 3, 76: 3}
     bank = rig.reserve(parent, grants)
     rig.advance_reserved(bank, grants, limit=0)
@@ -157,7 +156,7 @@ def run():
                 ask=rig.since(posed, rig.checkpoint(reports)), arms={}
             )
             for mem, flip in product((0, 1), repeat=2):
-                end = deliver(posed, mem, flip)
+                end = deliver(posed, decide(posed, mem) ^ flip)
                 assert int(end.stock.sum() - start.stock.sum()) == 153
                 grants = funding(end)
                 signature = forward(end)
