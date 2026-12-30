@@ -130,6 +130,7 @@ def run():
         "../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/third/on_ticket/outside/arms/active.py",
         "../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/third/on_ticket/outside/arms/receipt_ratio.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/nested_clocks/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/nested_clocks/local/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/third/on_ticket/waits/read.py",
         "../experiments/particle_identification/families/production/two_photons/common_vertex/shared_analyzer/source_reports/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/crest_clocks/third/buyer/rate/read.py",

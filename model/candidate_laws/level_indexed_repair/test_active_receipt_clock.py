@@ -48,5 +48,28 @@ def test_opposite_nestings_on_the_free_grant():
         reader["forecast"](7)
 
 
+def test_endpoint_instruments():
+    free = (Path(__file__).parent / "experiments/source_cone_geometry/free_release"
+            / "ow26_closure/enclosed_current/free_path/nested_clocks")
+    reader = run_path(str(free / "local/read.py"))
+    assert reader["read"]()[None] == 108
+    order = reader["local_order"]
+    # At home 3 the other observer turns on 8, then 16. Test every
+    # interleaving, including those absent from these 151 launches.
+    for i, first in enumerate((0, 8, 24)):
+        for j, last in enumerate((0, 8, 24)):
+            if j < i:
+                continue
+            tape = bytes((3 | first << 3, 0, 3 | first << 3, 1, 3 | last << 3))
+            result = order(3, tape.hex())
+            assert result == (23,)*i + (3,) + (23,)*(j-i) + (3,) + (23,)*(2-j)
+    with pytest.raises(ValueError):
+        order(3, "03")
+    with pytest.raises(AssertionError):
+        order(3, "030383")  # Closing mark without an opening mark.
+    with pytest.raises(AssertionError):
+        order(3, "434303")  # A previously delivered opening mark disappears.
+
+
 def test_receipt_ratios_and_failed_transfer():
     run_path(str(HERE / "receipt_ratio.py"))["check"]()
