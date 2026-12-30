@@ -40,6 +40,8 @@ def run():
         "../experiments/collective_current/phase_transport/radiated_phase/loop_response/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/loop_response/spectrum.py",
         "../experiments/collective_current/phase_transport/radiated_phase/loop_response/read_release.py",
+        "../experiments/collective_current/phase_transport/radiated_phase/source_front/read.py",
+        "../experiments/collective_current/phase_transport/radiated_phase/loop_response/dynamic/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/payable_work/read.py",
         "../experiments/collective_current/phase_transport/orbit_work/read.py",
         "../experiments/collective_current/phase_transport/half_rate/subclock/read.py",
