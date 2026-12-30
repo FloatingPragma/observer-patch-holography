@@ -40,3 +40,5 @@ For example, take the previous **supplied** masses 1, 2, 4 and projected velocit
 The measured result is the exact cancellation for the specified books and controls. The impulse numbers in the example are forecasts from one competing account. Converting a paid side task or an arrival time to a signed physical impulse remains open for OW-02 and OW-30. A new probe can change the flight. Recheck the matched histories, the destination exchange and the velocity calibration with that probe mounted.
 
 From this directory run `python3 -IBS check.py`. From the repository's `Lean/` directory run `lake env lean ../model/candidate_laws/level_indexed_repair/experiments/particle_identification/energy/guide_balance/reactions/contrasts/MassDifferences.lean`.
+
+[An inertia measurement from lengths](spread/README.md) bounds the largest mass gap under calibrated total recoil and proper velocities. Five live gate labels test the proposed witness calibration.

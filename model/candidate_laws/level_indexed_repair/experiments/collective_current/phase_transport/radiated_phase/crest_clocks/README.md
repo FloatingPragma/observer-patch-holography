@@ -18,3 +18,5 @@ Across the two spacings, two launch dates, two outer windows and three stations,
 For a radar comparison, send separately identifiable outbound pulses, match their echoes, record the reflector's wait, and date those round trips against these same local crest records. A blank and a changed wait can test the clock while checking that the science receipts survive. A third distinguishable crest would then permit a held timing prediction using the two calibrated standards. The existing work ruler measures purchase prices between these three receivers. The separately demonstrated radar clock uses other contacts. [Work ruler on this train](../work_ruler/README.md) · [Paid mirrors and imposed wait on the other mounting](../../../../particle_identification/energy/rest_pair/optical_x/common_radar/README.md)
 
 Run `python3 -IBS read.py` here for the archive-only check. [Reader](read.py)
+
+[Three travelling crests](third/README.md) test the far date when only the final launch spacing changes. A fourth station independently brackets the successful third arrivals.

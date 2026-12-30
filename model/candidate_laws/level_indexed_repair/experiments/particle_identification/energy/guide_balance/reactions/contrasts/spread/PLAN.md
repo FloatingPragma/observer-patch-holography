@@ -1,0 +1,5 @@
+# Can a rotation-invariant recoil reading distinguish donor inertias?
+
+Use the existing short and long four-release comparisons from the same donors. At 2025 and 1873 compare the first receipts from 1960 and 1896. First fit on the previously recorded isolated gate marks (1,2,4). A spread built from the two signed contrasts and their difference should survive permuting those labels. Test the stronger requirement that merely changing the passive mark encoding preserves the proposed physical mass spread while the same three gate identities and every mechanical science ticket survive.
+
+Enroll two fresh, fully distinguishable three-gate settings before acquisition: nested marks (1,3,7) and separated marks (3,12,16). Predict the squared scalar contrast norm with bit 1 as its readout to be 0 and 1, respectively. Predict the squared vector norm using all five bit readings with equal weights to be 2 and 5, respectively, compared with 3 at (1,2,4). Check each input gate bitset on the paid bilateral tickets and remove only the payload to compare with the original unmarked science. Keep the 1841 crossed destinations and guide reactions explicit in the inertia implication.
