@@ -14,9 +14,9 @@ $$
 d(W)=\tfrac14\operatorname{tr}\big[\rho(I-R(W))^\dagger(I-R(W))\big].
 $$
 
-Choose the three ports $p,q,r$ of a face. Put $\zeta=e^{2\pi i/5}$, $U_p=\exp(2\pi iH_p/5)$ and $C_p=U_p U_{\bar p}$ with the opposite port $\bar p$. Compare the words
+Choose the three ports $p,q,r$ of a face. Put $\zeta=e^{2\pi i/5}$, $U_p=\exp(2\pi iH_p/5)$ and $B_p=U_p U_{\bar p}$ with the opposite port $\bar p$. Both pulses in $B_p$ run forward. The [paper's frame turn](../../../../../../../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L839) $C_p=U_{\bar p}^{-1} U_p$ reverses the opposite pulse. Compare the words
 
-$$W_{pq}=C_p C_q^{-1},\qquad W_{pr}=C_p C_r^{-1}$$
+$$W_{pq}=B_p B_q^{-1},\qquad W_{pr}=B_p B_r^{-1}$$
 
 separately against the bypass. The rightmost pulse acts first. The comparison needs the actual inverse, including its phase. Using only the [finite turns](../turns/HARMONICS.md) in place of the individual pulses makes both words identity, even on colour. This control would give two false dark readings on a triplet.
 
@@ -24,7 +24,7 @@ separately against the bypass. The rightmost pulse acts first. The comparison ne
 
 Write $s=1/\sqrt5$ and $N_p=n_p n_p^\top$. Opposite colour projectors are orthogonal with sum $I-N_p$. Opposite weak projectors sum to identity. Hence
 
-$$C_p=\zeta[I+(\zeta^{-1}-1)N_p]\ \oplus\ \zeta^{-1}I_2.$$
+$$B_p=\zeta[I+(\zeta^{-1}-1)N_p]\ \oplus\ \zeta^{-1}I_2.$$
 
 On colour $W_{pq}$ fixes the normal to the plane of $n_p,n_q$. It has determinant one. Since $\operatorname{tr}N_pN_q=s^2=1/5$, the other two eigenvalues $e^{\pm i\theta}$ satisfy
 
