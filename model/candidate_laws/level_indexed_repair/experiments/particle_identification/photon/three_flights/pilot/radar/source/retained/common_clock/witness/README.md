@@ -2,6 +2,8 @@
 
 On the [timed Level 202 return](../README.md), let observer 417 wait zero, one or two extra payments from 422 before passing the unit to 160. Let the clocks at 1950 and 1947 separately miss zero to three pilot marks during that trip. Both receivers can keep **identical complete journals for two different waits**. They recover the duration on all 384 returning trials when they compare the payment records with either pilot issuer. [Initial test](PLAN.md) · [Closing protocol](CLOSING.md)
 
+The [relay comparison](leg_time/README.md) identifies the locations of extra waits from local payment books and checks how far the timing rule transfers to a second laboratory.
+
 ### Compare the same events
 
 1950 releases the unit on its second receipt from 1945. If the unit returns from 1949, it funds one part of a three-payment report. Two more units were held for this purpose. The third payment reaches 1947, which already received the launch and now acknowledges the report. The apparatus collects the two spill payments. On 16 trials with an empty selected store the flight stops there and the two reserved units produce no report.
