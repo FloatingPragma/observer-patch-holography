@@ -30,6 +30,8 @@ READERS = (
     "joint/pair_line/return_scan/speed/radar/coast_gate/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/final_contact/read.py",
+    "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/range/read.py",
+    "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/range/read_crossings.py",
     "energy/rest_pair/optical_x/common_radar/work/read.py",
     "photon/static_response/six_ranges/work/echo_clock/read.py",
     "energy/recoil/shared_motion_reading/echo_clocks/read.py",
