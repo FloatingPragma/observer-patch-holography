@@ -45,3 +45,5 @@ Run `python3 -IBS read.py` for the archive-only comparison, including every paid
 A second survey reconstructs the same static response from work that competing receivers can buy. [Experiment and controls](target_work/README.md)
 
 Six observers used these same counts to fit a three-dimensional inverse-distance law. Two arrangements admit a fit. On the asymmetric arrangement neither predicted placement of the sixth station reproduces its withheld reading. [Observer ranges and exact test](six_ranges/README.md)
+
+[One grant on two rings](carried_circulation/README.md). Six extra units of source-face contrast leave the second ring and terminal work unchanged on a matched single flight. Turning the receiving ring reverses its own face reading.

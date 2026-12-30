@@ -1,0 +1,35 @@
+{
+  "id": "refined-matter-wave-ruler",
+  "rows": ["OW-30"],
+  "title": "Do the same three wavelengths keep their frequency ratio?",
+  "preparation": "Keep the walls and phase clock fixed. Ada and Bea compare packets with 256, 768 and 1280 half-waves. They repeat the measurement after a mounted box with 4,095 interior bins is refined to 8,191.",
+  "scope": "The experiment tests the scalar hopping chamber and a known massive wave. Both use the native paid channels to deliver readings. Identifying a coherent matter wave under ordinary repair remains open.",
+  "frames": [
+    {
+      "label": "Predict the new ratio before changing the ruler",
+      "substrate": "Use the three original standing-wave frequencies. Divide the gap between the upper two by the gap between the lower two. A common additive frequency zero and a change of clock units cancel.",
+      "observer": "Ada and Bea read a ratio near 1.848 for the scalar hopping chamber. Fixed physical mass and speed would preserve that ratio when the same wavelengths are measured on a finer grid. The nearest-neighbour hopping law instead predicts the square root of 2 plus the original ratio.",
+      "clock": "The temporal instrument measures signed phase at two dwells. The observers separately decode the result from their own receipts on complete Level 4 and bounded Level 202.",
+      "reading": "The two forecasts have disjoint intervals. The change in bin spacing belongs to the chamber. The physical box and the elapsed time per instrument dwell are held fixed.",
+      "values": [
+        {"label": "Original ratio", "value": "1.847394–1.848108"},
+        {"label": "Fixed-mass forecast", "value": "Unchanged"},
+        {"label": "Hopping forecast", "value": "1.961477–1.961660"}
+      ],
+      "evidence": "PLAN.md"
+    },
+    {
+      "label": "Open the held fine-grid readings",
+      "substrate": "Prepare each grating directly on the refined box. Verify its half-wave count and purity before reading its evolution. Repeat on the known massive positive control.",
+      "observer": "Both observers obtain 1.961346–1.961793 on the hopping arm, matching the independent hopping forecast. On the massive control the original ratio is 1.819343–1.820062; the refined reading stays inside that interval.",
+      "clock": "The survival phases after both short dwells give compatible readings for every mode. Ada and Bea receive identical decoded numbers on each sphere mounting.",
+      "reading": "Further refinement of this hopping band forces the ratio to 2 at fixed nonzero wavelength scale. A massive square-root dispersion with fixed finite mass and nonzero speed gives a ratio strictly below 2. The control shows the instrument can detect a ratio that stays fixed.",
+      "values": [
+        {"label": "Refined hopping ratio", "value": "1.961346–1.961793"},
+        {"label": "Refined massive ratio", "value": "1.819551–1.819994"},
+        {"label": "Hopping continuum limit", "value": "2"}
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}

@@ -16,3 +16,5 @@ At Level 2 the observers were 276 and 283 on the blank and direct preparations. 
 The precision applies to the mean interval of the funded pilot at B relative to A’s on the tested preparation. It supplies neither seconds per pilot period nor the gravitational rate of an unfunded modular clock.
 
 Run `python3 -IBS read.py` to verify all four archives. For a native replay use RER’s simulation Python and run `python -IB acquire.py LEVEL N` for levels 2 and 202, with N equal to 257 or 1025. The reader checks both pilot doors, the full marked paths, the wait and withdrawal controls and the clock bounds. [Registered comparisons](PLAN.md)
+
+The two openings also permit a source-information comparison with the clocks running. On the Level 202 ring, two local door readings identify the choice of holding. On the bypass these two readings coincide. With equally weighted holdings, this gives one shared bit on the ring and zero on the bypass at the same radar rate. [Read both quantities from the recorded exchanges](source_information.py)

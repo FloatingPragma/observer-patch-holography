@@ -43,3 +43,5 @@ This calibration measures a source's inlet price from its consequences on the fr
 ## Replay
 
 Run `python3 -IBS forecast.py`, `python3 -IBS read.py`, `python3 -IBS decode.py` and `python3 -IBS mixed.py` here to check the forecasts, independent paired tickets, inverse calibration and mixed-dose controls. In the law environment run `python -IB survey.py`, `python -IB acquire.py`, `python -IB inverse.py` and `python -IB mixed.py --native` to reacquire both physical widths. [Test plan](PLAN.md) · [Opening books](survey.json.gz) · [Mixed-dose books](mixed.json.gz)
+
+[Catch, relaunch and signed source](relaunch/README.md). One of three guide orientations sends the third flight back through the signed preparation. In the other two, all twelve flight records agree for opposite signs.

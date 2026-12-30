@@ -4,6 +4,8 @@ Level-indexed repair v0.1 is the OPH reference repair law. A station with more t
 
 The [executable-observer paper](../../../paper/executable_observer_construction.tex) studies the reference law’s repair, settlement and observer records. The [particle register](experiments/particle_identification/README.md) records which species its observers can distinguish. [Repair laws in RER](../README.md)
 
+[How observers read time, distance, particles, entropy and gravity](OBSERVABLES.md) gives the common protocol and a worked Level 2 comparison.
+
 ## Settle a screen
 
 From the RER repository root, with Python 3.10 or later, NumPy and a C11 compiler available as `cc`, run

@@ -41,3 +41,5 @@ python3 -IB acquire.py
 ```
 
 The reader retraces each exposure from the bilateral receipts, checks interception and the local replacements, and audits all four terminal books and their paid pilot surveys. [Native acquisitions](acquire.py) · [Independent reader](read.py) · [Ten histories and the guide settings](books.json.gz)
+
+[Which angular states could carry the full frame response?](central_support/README.md) A fixed terminal survey distinguishes 120 controls. A uniform spin rotation on a solitary spin-½ state cannot supply the central distinction.
