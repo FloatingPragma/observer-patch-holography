@@ -47,3 +47,5 @@ For the three-position reading, date P’s issue, Y’s receipt and O’s receip
 Run `python -IBS read.py` and `python -IBS clock_read.py` to check the geometry and time bounds. In the simulator environment run `python -IB acquire.py`, `python -IB acquire.py --held` and `python -IB clocked.py` to reproduce the records.
 
 Moving the assumed centre gives a stricter [three-phase direction test](central_direction/README.md). The [two-job probe clocks](two_job_clocks/README.md) identify a single fractional reading at the near fork that would exclude the remaining inward-projection account on the held ruler.
+
+The two fork observers also made [clocked round trips to both possible landings](radar_comparison/README.md). The mirrors record different local turnaround intervals; the measurements constrain how the paid work ruler can be identified with a physical propagation range.
