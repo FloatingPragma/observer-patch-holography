@@ -4,7 +4,7 @@ At **65180** a bill alternates between **10 and 11 grants** at consecutive prima
 
 These are free releases on the prepared four stripes of level-indexed repair v0.1. The final law remains open. Use the [previous opening](../spatial/README.md) with descending intake priority at rotation zero, on the bounded Level 202 patch and the complete Level 5 sphere. The two levels each supply their own unit. [Plan](PLAN.md) · [Pilot and fixed paths](ROUTES.md) · [Records](books.json.gz)
 
-A [six-stripe preparation](TRANSFER.md) times both marks without a delay model at the readers.
+A [six-stripe preparation](TRANSFER.md) times both marks without a delay model at the readers. [Exterior probes](RIM.md) recover the total spendable work and test the phase with every circuit book hidden.
 
 ## 2b · Timing without using the detector
 

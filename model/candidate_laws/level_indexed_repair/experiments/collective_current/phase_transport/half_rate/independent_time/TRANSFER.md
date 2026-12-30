@@ -4,7 +4,7 @@
 
 The [four-stripe experiment](README.md) needed cross-launch controls and a memory restriction at the signal reader to time its second clock. The reader can remember its entire previous history in the new comparison. Level-indexed repair v0.1 is unchanged. The final law remains open. [First plan](SIX_PLAN.md) · [Revised plan](TRANSFER_PLAN.md) · [Native releases](six_run.py) · [Independent comparison](transfer.py)
 
-[Two local payments](LOAN.md) reproduce the later records of the signal with no excess on any of seven work meters.
+[Two local payments](LOAN.md) reproduce the later records of the signal with no excess on any of seven work meters. [Two outside replies](RIM.md) distinguish the alternating response and predict all seven bills on the whole Level 5 mounting.
 
 ## 1 · Designing the preparation
 
