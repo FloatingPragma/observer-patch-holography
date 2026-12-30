@@ -2,6 +2,8 @@
 
 On the same released 1940 flight, three deposits at P and eight at Y both advance observer O’s two repeating words by **24 and 24**. At the two faces the receivers distinguish these purchases. Combining **one** of O’s words with either receiver’s complete word gives a count with **360 distinct positions** and the same increment at both stops. No count with a larger period is possible from all three outputs together under this comparison.
 
+[One uninterrupted experiment](CONTINUOUS.md) lets both receivers keep their loading receipts. The extra counts resolve 217 versus 577 without a reference copy. A third permitted input can still make two grants look like three.
+
 [First prediction](CLOCK_PLAN.md) · [First measurements](clocks.json.gz) · [Held prediction](COMPOSITE_PLAN.md) · [Held measurements](combined.json.gz) · [Preparation](clocks.py) · [Acquisition](clock_acquire.py) · [Reader and finite checks](clock_read.py)
 
 ## 2a · What the clocks report

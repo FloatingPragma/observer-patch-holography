@@ -222,6 +222,28 @@ def test_two_clock_coincidences_on_the_actual_flight():
         assert repeating(a) == repeating(b) != repeating(stop["9"]["576"])
 
 
+def test_continuous_income_and_aperture_control():
+    import json
+    root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/centre"
+    raw = gzip.decompress((root / "continuous.json.gz").read_bytes())
+    assert sha256(raw).hexdigest() == "9524fb0054bded8fa8429e783bcd2dc74ff3bb1b9e9826bf4e9a0073e14dbb3f"
+    replay = run_path(str(root / "continuous_read.py"))
+    assert replay["check"]() == 72
+    trial = json.loads(raw)["1/6"]["trials"]
+    for i, (v, s, _) in enumerate(replay["READERS"]):
+        def incoming(name):
+            return bytes.fromhex(trial[name]["pages"][str(v)])
+        signal = bytes([replay["R"]["SLOT"](s, v)])
+        assert incoming("577").count(signal) - incoming("217").count(signal) == (88, 8)[i]
+        assert incoming("empty").count(signal) == incoming("at Y").count(signal)
+        assert incoming("empty") != incoming("at Y")
+        assert incoming("three") == incoming("other")
+        with pytest.raises(AssertionError):
+            replay["income"](i, incoming("at Y")[:-1].hex())
+    with pytest.raises(AssertionError):
+        replay["solve"](41, 20)
+
+
 def test_six_parallel_weak_inputs():
     """Construct the input in 64 dimensions and apply the paper's matrices directly."""
     import numpy as np
