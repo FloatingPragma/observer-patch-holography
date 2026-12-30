@@ -18,6 +18,8 @@ R reads six marked intervals of zero to five ticks on the stopped catch. If a ti
 
 On the released optical catch, a disjoint eight-station meter follows one payable surplus through P and Y. It measures −1 at P and −3 at Y, with the balancing +2 retained in P’s next paid direction. [Transport and calibrated outlet controls](experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/README.md)
 
+On the ordinary seed-1477 opening, retiring one received unit in turn at each of five relays breaks the natural six-contact circuit at that relay. With a 150-contact collar, observer 1209 still receives the exact signed return at receipt 1495 in every case. The intermediate witnesses distinguish causal histories that the endpoint alone cannot. [Relay withdrawals, narrow opening and restorations](experiments/particle_identification/propagation/ordinary_front/single_issue/absorbers/recombine/circulation/natural/relay_shutter/README.md)
+
 [Full criteria and theorem references](../REQUIREMENTS.md)
 
 ### OPH premises and predictions
