@@ -45,6 +45,7 @@ def collect(bank, ix, roster, reverse, wait):
         return near[u], [names.get(v) for v in end.priority[i]], word.hex()
 
     wide, small = groups(near), groups(near, 5)
+    assert all(bank.a.stock[ix[u]] >= 1 for u in wide[P] | wide[R] | {F})
     return dict(books={u: book(u) for u in wide[P] | wide[R] | {F}},
                 arms=[sorted(wide[u]) for u in (P, R)],
                 small=[sorted(small[u]) for u in (P, R)])

@@ -1,5 +1,7 @@
 # Two receipt clocks with different senders
 
+[Two separate groups](arms/README.md) find unequal return counts between successive R ticks on this same blank. The constant-period comparison below uses order alone.
+
 **On a single blank Level 202 train, four comparisons bound the ratio of two uniform periods between 251/252 and 155/154.** Two different senders supply the ticks. The same open interval works across 120 trains if each preparation can set its own offset. A third clock fails a stronger test. On 30 trains no constant periods and offsets can work for that clock and the new one together.
 
 This is level-indexed repair v0.1. The final law remains open. The [selection](SEPARATE.md) used the earlier data. The [transfer plan](TRANSFER.md) fixed the test before the last 54 trains. [Books and full comparisons](pair.json.gz) · [Reader](separate.py) · [Native replay](continue_pair.py)
