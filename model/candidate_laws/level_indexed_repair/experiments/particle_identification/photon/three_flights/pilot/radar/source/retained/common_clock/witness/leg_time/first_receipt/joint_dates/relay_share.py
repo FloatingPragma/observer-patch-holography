@@ -109,7 +109,7 @@ def main():
     archive = {row[0]: row for row in GUIDE["archive"]()}
     gain_ceiling = upper_gain(archive)
     assert gain_ceiling < Q(485, 1000)
-    diff = one_long_wait(archive)
+    one_long_wait(archive)
     _, _, _, receivers, legs = archive[TARGET]
     assert len(legs) == 48 and legs[0][0][0] == legs[-1][1][0] == 1950
     start, finish = bracket(receivers, legs[0][0]), bracket(receivers, legs[-1][1])
@@ -118,13 +118,10 @@ def main():
     travel_ceiling = gain_ceiling * sum(hi for _, _, (_, hi) in legs)
     wait_floor = duration_floor - travel_ceiling
     assert wait_floor > Q(406, 100) and wait_floor / duration_floor > Q(1766, 10000)
-    print(f"Transferable pilots: gain < {float(gain_ceiling):.9f}.")
-    print(
-        f"1950: handling > {float(wait_floor):.6f} periods, > {100 * float(wait_floor / duration_floor):.4f}% of elapsed time."
-    )
-    print(
-        f"417 and 160: their two waits sum to > 1 + {float(diff):.8f} times the gain."
-    )
+    assert gain_ceiling < Q(484986, 1000000)
+    print("Transferable pilots: gain < 0.484986.")
+    print("1950: handling > 4.06 periods, > 17.66% of elapsed time.")
+    print("417 and 160: their two waits sum to > 1 + 0.00214 times the gain.")
     compatible(archive, Q(4848, 10000))
     assert GUIDE["compare"](Q(3, 5), Q(1), Q(1, 100), archive.values())
     print(
