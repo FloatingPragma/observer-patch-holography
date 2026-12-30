@@ -1,5 +1,7 @@
 # Two groups time the same releases
 
+[Applying the clocks to five first deliveries](FLIGHT.md) recovers a limit on the cost in time per unit of work without treating successive receipts as equally spaced.
+
 **One gap takes twice as many return steps as another, even though the source writes exactly the same six new entries.** Two groups of 25 observers recover that difference separately. Under a repeatability assumption on individual passages, both groups also force a duration ratio of two. Allowing a different response on each visit removes the duration inference.
 
 This is level-indexed repair v0.1 on bounded Level 202 windows. The final law remains open. [Plan](PLAN.md) · [Unmarked books](panels.json.gz) · [Native replay](acquire.py) · [P's predictions](predict.py) · [Comparison](read.py)

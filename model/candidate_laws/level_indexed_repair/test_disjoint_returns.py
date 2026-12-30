@@ -15,6 +15,10 @@ def test_transfer_and_unchanged_word():
     run_path(str(HERE / "read.py"))["check"]()
 
 
+def test_price_limit_and_each_one_direction_control():
+    run_path(str(HERE / "price.py"))["check"]()
+
+
 def test_prediction_without_second_group():
     row = PREDICT["load"]()["62/1"]
     # Remove the other books, even the membership list. P only gets F's

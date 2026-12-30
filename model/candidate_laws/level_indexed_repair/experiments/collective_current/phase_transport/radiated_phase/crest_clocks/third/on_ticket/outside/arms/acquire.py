@@ -51,14 +51,23 @@ def collect(bank, ix, roster, reverse, wait):
                 small=[sorted(small[u]) for u in (P, R)])
 
 
-def check(create):
+def check(create, flight=False):
     records = {}
-    for radius, rev in [(64, 1)] + [(n, v) for n in (46, 54, 62, 66) for v in (0, 1)]:
-        design = ("three", 6, 1, radius, rev, "last", "blank")
+    if flight:
+        runs = [(n, v) for n in (52, 48, 56, 60) for v in (0, 1)]
+        paths = LAB["THREE"]["paths"](2)
+        names = LAB["RIG"]["layout"](202, paths)[0]
+        prepared = {names[x] for path in paths for x in path}
+    else:
+        runs = [(64, 1)] + [(n, v) for n in (46, 54, 62, 66) for v in (0, 1)]
+    for radius, rev in runs:
+        design = ("three", 2 if flight else 6, 1, radius, rev, "last", "three" if flight else "blank")
         trial = LAB["native_trial"](design, "plain", survey=collect, blind=True)
+        if flight:
+            assert prepared.isdisjoint(trial["cuts"]["books"])
         records[f"{radius}/{rev}"] = trial["cuts"]
     raw = json.dumps(records, sort_keys=True, separators=(",", ":")).encode()
-    file = HERE / "panels.json.gz"
+    file = HERE / ("flights.json.gz" if flight else "panels.json.gz")
     if create:
         with file.open("xb") as dst:
             dst.write(gzip.compress(raw, mtime=0))
@@ -67,6 +76,7 @@ def check(create):
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
-        raise SystemExit("Enable assertions. --record creates a missing archive.")
-    check(bool(sys.argv[1:]))
+    args = sys.argv[1:]
+    if not __debug__ or args not in ([], ["--record"], ["--flight"], ["--flight", "--record"]):
+        raise SystemExit("Enable assertions. Use [--flight] [--record] to create a missing archive.")
+    check("--record" in args, "--flight" in args)
