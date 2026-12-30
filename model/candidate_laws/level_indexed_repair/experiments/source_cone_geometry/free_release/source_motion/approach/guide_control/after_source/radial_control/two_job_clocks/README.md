@@ -17,3 +17,5 @@ Two strict replays use exactly the same station phases and the same 3/4-period t
 Run `python3 -IBS read.py` and `python3 -IBS fine.py` here for the exact checks. Run `python3 -IB acquire.py` in the simulator environment to reproduce the native clocks and both source controls.
 
 Does Y's own interval modular flow fix that fraction? Three local marks would imply a wait of at least 3/5 period on the incoming-credit clock. A fourth mark on the same notebook rules out extending that uniform-period calibration across the gate. [Measured indices and modular-clock test](MODULAR.md)
+
+A [fifth motor](local_probe/README.md) subsequently placed two independently issued marks inside Y's actual turn. The receiving observer O counted two further payments on one guide and zero on the bypass with the same vacant source. A measured separation of 1/39 turn at Y would now suffice for this apparatus.
