@@ -1,0 +1,3 @@
+# Date each optical arrival on one clock
+
+Use the same 1936 motor and fixed 16-contact reference for every trial. Its neighbour 1943 receives the source and the motor's actual payments. Hold this observer until a selected motor receipt, allow one payout into the fixed path, then park it. Park the other two motor payees to prevent spill. Every science and closing worker serves freely. Test thresholds 1 through 6, an underfunded clock and omitted science, both priorities at 160 and independent fixed-source guide delays. Compare the selected receipt with the unmounted motor and passive comparator. Read order and resolution at the receiver. Treat the three local service permissions as supplied timing apparatus.

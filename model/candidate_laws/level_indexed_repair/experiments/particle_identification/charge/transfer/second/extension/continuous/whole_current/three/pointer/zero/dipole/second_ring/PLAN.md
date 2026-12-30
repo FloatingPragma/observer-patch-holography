@@ -1,0 +1,5 @@
+# First rotationally invariant distinction beyond the nearest neighbours
+
+Compare the two alternating triples in the second ring around C. On matched settled copies give one grant at each site of the selected triple. Include a control that supplies one grant at each initially vacant second-ring site before the scientific releases, so every single grant can move. Preserve empty, local, positive and opposite 1940 openings. Read the two apertures and track the single-source controls to their first vacancy. Check each proposed source sign against the receiving station's own held record.
+
+Keep the 120-degree symmetry and relocate the whole preparation by a translation or by a half turn around the midpoint of C and W. Reserve the sign at the turned centre. The two triangles have equal total work, first moments and quadratic moments. Test their difference with a cubic harmonic weight and determine whether a difference surviving threefold rotation could still come from the shape of the source. Use the original 46-worker frame and its two settled-copy surveys. Tests 1, 2a and 2b.

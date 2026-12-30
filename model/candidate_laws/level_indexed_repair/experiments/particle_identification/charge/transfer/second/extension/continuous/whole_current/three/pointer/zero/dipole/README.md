@@ -25,3 +25,5 @@ For either coordinate weight $f$, each inner worker satisfies $3f(u)=\sum_{v\sim
 [Plan](PLAN.md) · [Archived payments](books.json.gz) · [Independent reader](read.py). Run `python3 -IBS read.py` and, in the project environment, `python -IB acquire.py`. The 100 preparations agree at both collar widths. The reader verifies all three fresh surveys and both ends of payments from the original archived launch.
 
 [Three rotated preparations pooled](rotations/README.md) give the same fresh compact payments as three references. The sum of the three additive contrasts vanishes.
+
+[Second-ring release](second_ring/README.md). Two symmetric preparations have opposite third moments and can pay the same catcher.
