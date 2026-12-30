@@ -14,7 +14,7 @@ from acquire import Settlement, collar, contacts, prepare
 from fan import ANCHORS, mount, trials
 
 
-def collect(level, width=1):
+def setup(level, width, anchors):
     if level == 202:
         near = contacts
     else:
@@ -24,7 +24,7 @@ def collect(level, width=1):
         def near(u):
             return [v if v != mesh.sink else None for v in table[u]]
 
-    labs = [mount(near, *anchor) for anchor in ANCHORS[level]]
+    labs = [mount(near, *anchor) for anchor in anchors]
     sites = sorted(u for src, hands, _, ends in labs for u in (*src, *hands, *ends))
     assert len(set(u // 2 for u in sites)) == len(sites)
     if level == 202:
@@ -47,14 +47,22 @@ def collect(level, width=1):
         for u, v in hands.items():
             hand[loc(u)] = near(u).index(v)
 
+    mesh = replace(mesh, stock=stock, hand=hand, mask=blank)
+    return mesh, loc, labs, roster
+
+
+def collect(level, width=1):
+    mesh, loc, labs, roster = setup(level, width, ANCHORS[level])
+    ids = [loc(u) for u in sorted(map(int, roster))]
+
     def serve(assignment, priority):
         # The native service copies the opening. Only the six-worker rows
         # and their grants vary between releases.
         for (src, _, _, _), (digits, extra) in zip(labs, assignment, strict=True):
             for i, u in enumerate(src):
-                hand[loc(u)] = (near(u).index(src[i-1]) + int(digits[i])) % 3
-                stock[loc(u)] = 2 if extra < 0 else (5, 1, 2, 2, 2, 1)[(i-extra) % 6]
-        opening = replace(mesh, hand=hand, stock=stock, mask=blank, priority=priority)
+                mesh.hand[loc(u)] = (roster[str(u)].index(src[i-1]) + int(digits[i])) % 3
+                mesh.stock[loc(u)] = 2 if extra < 0 else (5, 1, 2, 2, 2, 1)[(i-extra) % 6]
+        opening = replace(mesh, priority=priority)
         bank = Settlement(opening).advance()
         assert bank.settled and not bank.stock[mesh.sink]
         cells = [bank.words(i).tobytes().hex() for i in ids]

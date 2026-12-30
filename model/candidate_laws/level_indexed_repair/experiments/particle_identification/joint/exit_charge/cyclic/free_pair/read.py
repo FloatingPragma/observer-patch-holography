@@ -18,14 +18,14 @@ def coincidence(prefix):
     return second
 
 
-def replay(roster, hands, src, present, ends, reverse, *, filled=None):
+def replay(roster, hands, src, present, ends, reverse, *, filled=None, first_lane=0):
     """Scalar service by pushing the funded frontier, with no supplied timings."""
     balance = Counter({u: 1 for u in hands})
     for u, extra in zip(src, present):
         balance[u] += extra
     door = {u: roster[u].index(v) for u, v in hands.items()}
     books = defaultdict(bytearray)
-    lane = 0
+    lane = first_lane
     funded = {u for u in src if balance[u] > 1}
     work = 0
     while funded:

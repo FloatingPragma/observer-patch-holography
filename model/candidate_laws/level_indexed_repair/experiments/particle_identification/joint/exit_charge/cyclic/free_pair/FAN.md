@@ -4,6 +4,8 @@
 
 This is a prepared experiment on level-indexed repair v0.1. The final law remains open. The apparatus supplies the guides, the repeated copies and the cyclic mounting. It sends information about a source. Identifying a particle that keeps its properties under an independent intervention remains open.
 
+[Driving the source in place](CUTS.md) changes two remote readings when one earlier payment moves. The two complete drives give identical final releases.
+
 [Plan](FAN_PLAN.md) · [Layout](fan.py) · [Native service](fan_acquire.py) · [All records](fan.json.gz) · [Independent replay](fan_read.py) · [Sign comparison](SIGN.md) · [Colour test on the paper's code](COLOUR.md)
 
 ## 2a · What reaches each panel
