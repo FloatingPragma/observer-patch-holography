@@ -306,6 +306,7 @@ def run():
         "charge/returned_commands/controls.py",
         "../experiments/outer_binding/guide_modes/cards.py",
         "../experiments/outer_binding/guide_modes/work_ratio/native.py",
+        "../experiments/outer_binding/guide_modes/paired_buyers/read.py",
         "../experiments/outer_binding/guide_modes/timed/read.py",
         "../experiments/outer_binding/local_work/read.py",
         "../experiments/outer_binding/local_work/remote_counts/read.py",
