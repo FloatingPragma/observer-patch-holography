@@ -1,12 +1,14 @@
 """Reconstruct arrival comparisons without consulting Bea's later book."""
 
-from collections import Counter, defaultdict
+from bisect import bisect_left, bisect_right
+from collections import defaultdict
 from hashlib import sha256
 import gzip
 import json
 from pathlib import Path
 from runpy import run_path
 import sys
+from heapq import heappop, heappush
 
 import numpy as np
 
@@ -29,7 +31,7 @@ def split(book):
     return tuple(group[side == i] for i in range(6)), intake[finish]
 
 
-def component(links):
+def component(links, start):
     """Use only the first two paid coincidences to calibrate a common interval."""
     near = defaultdict(set)
     for (u, v), (left, right) in links.items():
@@ -37,8 +39,8 @@ def component(links):
         if len(left) > 1 and (left[1], right[0], right[1]) == (1, 0, 1):
             near[u].add(v)
             near[v].add(u)
-    group = {0}
-    queue = [0]
+    group = {start}
+    queue = [start]
     for u in queue:
         for v in near[u] - group:
             group.add(v)
@@ -73,17 +75,18 @@ def solve(size, left, right, cost):
     return root, value
 
 
-def reconstruct(near, priority, bea, books):
-    """Keep local order at the exterior stations, including their receipts."""
-    assert bea not in books
-    sites = {}
-    bases = {}
+def reconstruct(a, target, peer, books):
+    """Use exterior contacts only to date dispatches, in local charts."""
+    assert target not in books
+    near, priority = a.near.tolist(), a.priority.tolist()
+    sites, bases, spills = {}, {}, []
     size = 1  # Index zero is the common origin of the relative charts.
     for u, book in books.items():
         sites[u], ticks = split(book)
-        if u == 0:
-            ada = ticks
+        if u == peer:
+            own = ticks
         bases[u] = size
+        spills.extend((size+1+np.flatnonzero(np.diff(ticks) == 0)).tolist())
         size += len(ticks)
     assert size < 2**30
     links = {}
@@ -92,73 +95,161 @@ def reconstruct(near, priority, bea, books):
             if v in sites:
                 slot = priority[v].index(u)
                 links[u, v] = sites[u][k], sites[v][slot+3]
-    eligible = component(links)
-    # First contacts at Bea are the enrollment. Her later entries stay hidden.
-    senders = sorted(near[bea])
-    assert len(set(senders)) == 3 and senders[0] == 0 and set(senders) <= eligible
+    eligible = component(links, peer)
+    senders = near[target]
+    assert len(set(senders)) == 3 and set(senders) <= eligible
     origins = np.array([bases[u] for u in eligible], dtype=np.int32)
     x = [np.zeros_like(origins)]
     y = [origins]
     shifts = [np.zeros_like(origins)]
-    for (u, v), (a, b) in links.items():
+    for (u, v), (left, right) in links.items():
         if u in eligible and v in eligible:
-            x.append(bases[u]+a)
-            y.append(bases[v]+b)
-            shifts.append(np.full_like(a, b[0]))
+            x.append(bases[u]+left)
+            y.append(bases[v]+right)
+            shifts.append(np.full_like(left, right[0]))
     root, value = solve(size, np.concatenate(x), np.concatenate(y), np.concatenate(shifts))
-    labels = {}
-    for u in senders:
-        group = sites[u][near[u].index(bea)]
-        ix = group + bases[u]
-        labels[u] = (root[ix].tolist(), value[ix].tolist())
-        if u == 0:
-            own = ada[group].tolist()
-    return len(eligible), labels, own
+
+    def contact(index):
+        return list(zip(root[index].tolist(), value[index].tolist(), strict=True))
+
+    def ports():
+        incoming, outgoing = {}, {}
+        for u in senders:
+            incoming[u] = contact(bases[u] + sites[u][near[u].index(target)])
+            outgoing[u] = contact(bases[u] + sites[u][3 + priority[u].index(target)])
+        return incoming, outgoing
+
+    labels, _ = ports()
+    counts = own[sites[peer][near[peer].index(target)]].tolist()
+    if eligible != set(sites):
+        return labels, counts, None, len(books)-len(eligible)
+    # Optional additional comparison for an issue with no fresh intake.
+    if spills:
+        end = np.array(spills, dtype=np.int32)
+        start = end-1
+        nodes, inv = np.unique(np.r_[root[start], root[end]], return_inverse=True)
+        l, r = np.split(inv, 2)
+        roots, delta = solve(len(nodes), l, r, 1 + value[start]-value[end])
+        old = root.copy()
+        for u, w, d in zip(nodes, nodes[roots], delta, strict=True):
+            if u != w:
+                mask = old == u
+                root[mask] = w
+                value[mask] += d
+    return labels, counts, (*ports(), len(spills)), 0
 
 
-def predict(labels):
+def predict(labels, peer):
     """Count distinct arrival groups strictly inside each covered interval."""
     by_root = defaultdict(lambda: defaultdict(list))
-    for u, (groups, dates) in labels.items():
-        for i, (g, t) in enumerate(zip(groups, dates, strict=True)):
-            by_root[g][u].append((i, t))
+    for u, events in labels.items():
+        for i, (g, t) in enumerate(events):
+            by_root[g][u].append((t, i))
     known = {}
     for family in by_root.values():
-        if 0 not in family:
-            continue
-        for (i, start), (j, end) in zip(family[0], family[0][1:]):
+        for (start, i), (end, j) in zip(family[peer], family[peer][1:]):
             if j != i+1:
                 continue
             assert end > start
             inside = set()
-            for u, (groups, dates) in labels.items():
-                if u == 0:
+            for u, events in labels.items():
+                if u == peer:
                     continue
                 rows = family[u]
-                # A missing occurrence is outside if bounded by the ordered book.
-                before = max((k for k, t in rows if t <= start), default=-1)
-                after = min((k for k, t in rows if t >= end), default=len(groups))
-                if any(groups[k] != labels[0][0][i] for k in range(before+1, after)):
+                # All unconnected occurrences must lie outside the interval.
+                lo = bisect_right(rows, (start, len(events)))
+                hi = bisect_left(rows, (end, -1))
+                before = rows[lo-1][1] if lo else -1
+                after = rows[hi][1] if hi < len(rows) else len(events)
+                if after-before-1 != hi-lo:
                     break
-                inside.update(dates[before+1:after])
+                inside.update(t for t, _ in rows[lo:hi])
             else:
                 known[i] = 1 + len(inside)
     return known
 
 
-def score(a, labels, own, known, hidden):
+def recover(incoming, outgoing, senders, first, early):
+    """Date further components by matching real receipts of the target's replies."""
+    undated = defaultdict(list)
+    for u, events in incoming.items():
+        for i, (g, t) in enumerate(events):
+            undated[g].append((t, u, i))
+    origins = {}
+    arrivals = []
+
+    def anchor(g, offset, now):
+        if g in origins:
+            return origins[g] == offset
+        origins[g] = offset
+        for t, u, i in undated.pop(g, []):
+            if t+offset <= now:
+                return False
+            heappush(arrivals, (t+offset, u, i))
+        return True
+
+    if not anchor(0, 0, -1):
+        return None
+    used = dict.fromkeys(senders, 0)
+    dates = {u: [] for u in senders}
+    hand, spare, due = first, 3, -1 if early else 0
+    overflow = 0
+    while arrivals or spare:
+        instant = due if spare else arrivals[0][0]
+        if arrivals and arrivals[0][0] < instant:
+            return None
+        if instant != (-1 if early else 0) and (not arrivals or arrivals[0][0] > instant):
+            overflow += 1
+        while arrivals and arrivals[0][0] == instant:
+            _, u, i = heappop(arrivals)
+            if i != len(dates[u]) or (i and dates[u][-1] >= instant):
+                return None
+            dates[u].append(instant)
+            spare += 1
+        for _ in range(min(spare, 3)):
+            v = senders[hand]
+            if used[v] >= len(outgoing[v]):
+                return None
+            g, t = outgoing[v][used[v]]
+            if not anchor(g, instant+1-t, instant):
+                return None
+            used[v] += 1
+            hand = (hand+1) % 3
+            spare -= 1
+        due = instant+1
+    if undated or any(used[u] != len(outgoing[u]) for u in senders):
+        return None
+    rank = {t: j for j, t in enumerate(sorted({t for row in dates.values() for t in row}), 1)}
+    return {u: [rank[t] for t in row] for u, row in dates.items()}, overflow
+
+
+def forecast(a, target, peer, exterior):
+    labels, own, portal, excluded = reconstruct(a, target, peer, exterior)
+    single = predict(labels, peer)
+    guesses = {}
+    if portal is not None:
+        incoming, outgoing, _ = portal
+        for first in range(3):
+            result = recover(incoming, outgoing, a.near[target].tolist(), first, target == 0)
+            if result is not None:
+                guesses[first] = result
+    return labels, own, single, guesses, excluded, None if portal is None else portal[2]
+
+
+def score(a, target, peer, result, hidden):
     """Only now open the recipient's entries to test the predictions."""
+    labels, own, known, guesses, excluded, spills = result
     groups, ticks = split(hidden)
     actual = {}
     for u in labels:
-        slot = list(a.priority[a.bea]).index(u)
+        slot = list(a.priority[target]).index(u)
         actual[u] = ticks[groups[slot+3]].tolist()
         assert actual[u][0] == 1
     # Order and coincidences within each connected component, in linear space.
     checks = defaultdict(dict)
-    paired = Counter()
-    for u, (parts, dates) in labels.items():
-        for g, t, measured in zip(parts, dates, actual[u], strict=True):
+    paired = defaultdict(int)
+    for u, events in labels.items():
+        for (g, t), measured in zip(events, actual[u], strict=True):
             assert checks[g].setdefault(t, measured) == measured
             paired[g, u] += 1
     for table in checks.values():
@@ -166,21 +257,31 @@ def score(a, labels, own, known, hidden):
         assert all(y > x for x, y in zip(values, values[1:]))
     n = sum(paired[g, u]*paired[g, v] for g in checks for u in labels for v in labels if u < v)
     total = sum(len(actual[u])*len(actual[v]) for u in labels for v in labels if u < v)
-    assert all(actual[0][i+1]-actual[0][i] == value for i, value in known.items())
+    truth = np.diff(actual[peer]).tolist()
+    assert all(truth[i] == value for i, value in known.items())
     trials = [i for i in range(len(own)-1) if own[i] > 0]
-    gaps = [i for i in trials if own[i+1]-own[i] != actual[0][i+1]-actual[0][i]]
+    gaps = [i for i in trials if own[i+1]-own[i] != truth[i]]
+    common = set()
+    overflow = None
+    if not excluded:
+        first = next(x & 7 for x in hidden if (x & 7) < 3)
+        assert guesses[first][0] == actual
+        overflow = guesses[first][1]
+        for i in trials:
+            if all(row[peer][i+1]-row[peer][i] == truth[i] for row, _ in guesses.values()):
+                common.add(i)
     return [total, n, len(trials), sum(i in known for i in trials),
-            len(gaps), sum(i in known for i in gaps)]
+            len(gaps), sum(i in known for i in gaps), len(guesses),
+            len(common), len(common.intersection(gaps)), excluded, spills, overflow,
+            int(bool(guesses) and all(books == actual for books, _ in guesses.values()))]
 
 
 def compare(trial, panel):
-    level, seed, priority = trial
+    level, _, priority = trial
     a = cold["reader"]["prepare"](level, reverse_priority=priority)
-    exterior = {u: b for u, b in panel.items() if u != a.bea}
-    count, labels, own = reconstruct(a.near.tolist(), a.priority.tolist(), a.bea, exterior)
-    interval = predict(labels)
-    result = score(a, labels, own, interval, panel[a.bea])
-    return [count, *result]
+    for target, peer in ((a.bea, 0), (0, a.bea)):
+        result = forecast(a, target, peer, {u: b for u, b in panel.items() if u != target})
+        yield score(a, target, peer, result, panel[target])
 
 def replay(trial):
     level, seed, priority = trial
@@ -199,4 +300,4 @@ if __name__ == "__main__":
         if trial[0] > 1:
             break
         digest, books = replay(trial)
-        print(trial, compare(trial, books), flush=True)
+        print(trial, list(compare(trial, books)), flush=True)

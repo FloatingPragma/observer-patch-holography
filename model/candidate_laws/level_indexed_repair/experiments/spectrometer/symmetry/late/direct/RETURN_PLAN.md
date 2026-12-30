@@ -37,3 +37,17 @@ remain. Repeat both methods on the reserved openings, seed
 each fresh target only after reconstructing the alternatives.
 A result depending on the service rule is an inference on that
 law. No identification of service with proper time is made.
+
+## Stronger check before Levels 2 and 3 and the fresh seed
+
+The first Level 0 and 1 openings each leave a single first
+door for either hidden observer. Extend the test. For each
+surviving alternative predict the entire ordered contact book,
+including the marks on each payment and the foreign credit and
+first door on direct receipts. For this further prediction allow
+the incoming payers' outbound marks, the assigned starting mask
+and the receiver's priority. Exclude its actual outbound masks
+at other stations from the calculation. Check whether a single
+book survives. Report alternatives and missing coverage.
+Test both the original and the fresh openings. The extra forecast
+is retrospective on the first two levels of the original set.
