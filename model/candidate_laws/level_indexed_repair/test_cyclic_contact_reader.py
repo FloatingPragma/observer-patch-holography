@@ -113,6 +113,14 @@ def test_optical_release_on_all_five_openings():
         runpy.run_path(str(ROOT.parent / "turns" / name))["main"]()
 
 
+def test_order_on_equal_bills_and_central_sign():
+    reader = runpy.run_path(str(ROOT.parent / "turns/cover.py"))
+    reader["main"]()
+    # Independent products for the two opposite lifts on equal budgets.
+    assert reader["lift"]("UVVUUVV") == (4, 1, 2, 2)
+    assert reader["lift"]("VUUVUVV") == (1, 4, 3, 3)
+
+
 def test_isolated_answer_does_not_replace_the_shifted_survey():
     reader = runpy.run_path(str(ROOT.parent / "turns/single.py"))
     data = reader["FLIGHT"]["load"](ROOT.parent / "turns/single.json.gz")

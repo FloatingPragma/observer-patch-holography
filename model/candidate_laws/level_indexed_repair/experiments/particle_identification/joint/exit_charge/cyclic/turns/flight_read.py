@@ -44,7 +44,7 @@ def check_preparation(shot, origin):
         assert pair == [1, shot["roster"][str(u)][2]]
 
 
-def check_shot(data, key, shot):
+def check_shot(data, key, shot, *, tail=None):
     switch, drive, mode = key.split("/")
     route = data["routes"][switch]
     origin = route[0]
@@ -108,6 +108,16 @@ def check_shot(data, key, shot):
     assert shot["cost"] == 10
     case = dict(books=books, costs=[10, 1] if admitted else [10], collected=0)
     script = [drive, admitted or []]
+    if tail is not None:
+        letters, continuation = tail
+        for c, (cost, wave, panel) in zip(letters, continuation["steps"], strict=True):
+            for batch in (wave, panel):
+                for u, word in batch.items():
+                    books[u] += word
+            script.append(c)
+            case["costs"].append(cost)
+        case["purchase"] = continuation["purchase"]
+        return LAB["audit"](apparatus, case, script)
     result = LAB["audit"](apparatus, case, script)
     target = {"A": 2, "B": 3, None: 1}[admitted]
     assert result == [0, 1, target]

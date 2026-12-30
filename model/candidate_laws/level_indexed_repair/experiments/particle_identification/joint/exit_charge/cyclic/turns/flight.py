@@ -25,7 +25,7 @@ CREW = set(RING + PILOTS + ROUTES["A"] + ROUTES["B"])
 SCOPE = CREW | {v for u in CREW for v in LAB["G"]["PEERS"](u)}
 
 
-def run(parent, ids, switch, drive, mode, *, expanded=False):
+def run(parent, ids, switch, drive, mode, *, expanded=False, tail=None):
     b = LAB["clone"](parent, ids, space=2048, roster=SCOPE)
     lab = LAB["Lab"](b, ids)
     assert not b.mask.any()
@@ -84,9 +84,7 @@ def run(parent, ids, switch, drive, mode, *, expanded=False):
         last = next(int(d) for d in reversed(b.words(u)) if d < 3)
         return b.near[u, last] == ids[RIM[i]]
 
-    first = survey()
-    drives = []
-    for c in drive:
+    def perform(c):
         old = b.credit + b.debit
         for cost in range(1, 41):
             question(2 if c == "A" else 5)
@@ -94,7 +92,10 @@ def run(parent, ids, switch, drive, mode, *, expanded=False):
                 break
         else:
             raise AssertionError("Missing drive stop")
-        drives.append([cost, lab.pages(old), survey()])
+        return [cost, lab.pages(old), survey()]
+
+    first = survey()
+    drives = [perform(c) for c in drive]
     assert b.stock[:b.a.sink].max() == 1
     starts = {str(u): [int(b.debit[ids[u]]), int(b.credit[ids[u]])] for u in CREW}
     old = b.credit + b.debit
@@ -144,6 +145,12 @@ def run(parent, ids, switch, drive, mode, *, expanded=False):
     else:
         ((cost, command, ready),) = drives
         result.update(cost=cost, command=command, ready=ready)
+    if tail is not None:
+        more = [perform(c) for c in tail]
+        old = b.credit + b.debit
+        question(3)
+        question(5)
+        return result, dict(steps=more, purchase=lab.pages(old))
     return result
 
 

@@ -122,6 +122,11 @@ def audit(data, case, script, absorb=True, *, extended=False):
     if extended:
         surveys.append(survey((1, 2, 3, 4, 5, 0)))
         exits = (ask(3), ask(5))
+    if "purchase" in case:
+        assert all(steps[u] == len(w) for u, w in words.items())
+        for u, raw in case["purchase"].items():
+            words[int(u)] = words.get(int(u), b"") + bytes.fromhex(raw)
+        assert (ask(3), ask(5)) == ((5,), (4,))
     assert costs == case["costs"] and collected == case["collected"]
     assert dict(steps) == {u: len(w) for u, w in words.items()}
     if not absorb:
