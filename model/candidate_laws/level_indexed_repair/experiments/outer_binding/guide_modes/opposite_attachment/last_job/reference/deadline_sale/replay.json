@@ -1,0 +1,67 @@
+{
+  "id": "work-at-the-return-deadline",
+  "title": "Spend a free return before a paid deadline",
+  "rows": [
+    "OW-02",
+    "OW-03",
+    "OW-04"
+  ],
+  "preparation": "Release one priced job at 195. Use its first payment to open a separate reference at 240.",
+  "scope": "A refundable timing marker determines when work can be spent on this bounded Level 202 guide.",
+  "frames": [
+    {
+      "label": "Refund the marker on receipt",
+      "substrate": "195 holds its two terminal deposits after its second science issue.",
+      "observer": "195 and the reference payer 152",
+      "clock": "The first receipt from 152 opens the sale at 195.",
+      "reading": "195 refunds the marker to 152. If its second science return has arrived, it can also pay 240.",
+      "values": [
+        {
+          "label": "354 opening",
+          "value": "Refund only"
+        },
+        {
+          "label": "355 opening",
+          "value": "Refund and payment to 240"
+        }
+      ],
+      "evidence": "README.md#the-two-sales"
+    },
+    {
+      "label": "Buy two jobs at the second observer",
+      "substrate": "The refund starts a close through 117, 154 and 197. Three alignment grants buy the same seven payments in every trial.",
+      "observer": "240 attempts jobs to 293 and 195.",
+      "clock": "At its own receipt from 197, observer 240 opens its sale.",
+      "reading": "The closing receipt buys the first job. Only the extra early return buys the second. Separate bids price exactly the missing grant.",
+      "values": [
+        {
+          "label": "354 opening",
+          "value": "1 job"
+        },
+        {
+          "label": "355 opening",
+          "value": "2 jobs"
+        }
+      ],
+      "evidence": "README.md#the-two-sales"
+    },
+    {
+      "label": "Change the guide or delay the sale",
+      "substrate": "On 356 or 358, the same five guide stations switch between their two measured settings.",
+      "observer": "195 and 240 compare their paid books.",
+      "clock": "Each sale uses the same named incoming payment as before.",
+      "reading": "The switch changes the price on 356. The 358 route bypasses those sites. Waiting for both arrivals lets 240 pay twice on both original openings.",
+      "values": [
+        {
+          "label": "356, long / short",
+          "value": "1 / 2 jobs"
+        },
+        {
+          "label": "358, long / short",
+          "value": "2 / 2 jobs"
+        }
+      ],
+      "evidence": "README.md#what-sets-the-price"
+    }
+  ]
+}

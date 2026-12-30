@@ -1,0 +1,87 @@
+{
+  "id": "repeated-channel-half-turn",
+  "rows": [
+    "OW-01"
+  ],
+  "title": "Can the catcher identify a half-turn?",
+  "preparation": "1679 and 1689 pay 1676 one marked grant each. At four openings and two door settings, 1301 closes on two consecutive receipts from 1394.",
+  "scope": "The first two frames reread ordinary Level 202 observer books. The last two give mathematical predictions on a qualified binary product. No electric phase has been measured here.",
+  "frames": [
+    {
+      "label": "Predict the other outlet",
+      "substrate": "With two mark-1 inputs, station 1311 counts payments to collector 1306. In openings 42, 2, 15 and 0 its counts are 0, 2, 1, 1. Advancing one door changes them to 0, 1, 1, 1.",
+      "observer": "In each reserved trial, read 1676’s first issue after the two source receipts. Predict a hit at 1301 if that issue carries both marks and the matched 1311 calibration paid once.",
+      "clock": "1301 counts its own marked collector debits before its pair of closing receipts from 1394.",
+      "reading": "All 24 reserved readings agree, including the changed result on opening 2. These are predictions reconstructed retrospectively from archived books.",
+      "values": [
+        {
+          "label": "Reserved readings",
+          "value": "24/24"
+        },
+        {
+          "label": "Calibrating openings per mounting",
+          "value": "4"
+        }
+      ],
+      "evidence": "../books.json.gz"
+    },
+    {
+      "label": "Change the source pairing",
+      "substrate": "Keep the two local source marks individually fair on the primary mounting. Give all four openings equal weight within every enrolled pair.",
+      "observer": "1301 records a hit in one quarter of trials for independent marks. If one mark copies the other the rate is zero. Opposite marks give one half.",
+      "clock": "Use exactly the same local closing rule for all three preparations.",
+      "reading": "At any common source bias the deficit from the independent rate equals the covariance of the two source marks. Observer 1676 can compare both before issuing.",
+      "values": [
+        {
+          "label": "Independent",
+          "value": "1/4"
+        },
+        {
+          "label": "Copied",
+          "value": "0"
+        },
+        {
+          "label": "Opposite",
+          "value": "1/2"
+        }
+      ],
+      "evidence": "check.py"
+    },
+    {
+      "label": "Test a physical half-turn",
+      "substrate": "A proposed experiment uses two independent copies with a resolved dip and a fixed command on one retained copy. Both sharp basis inputs must survive that command.",
+      "observer": "Apply the command once, then on matched preparations twice. Average trials with opposite choices of driven port. A changed first rate and exact second-use recovery force a relative half-turn on this binary mode.",
+      "clock": "Count successive physical command uses by the same product. Keep the detector opening independent of the source.",
+      "reading": "In a balanced pure-source example with an antisymmetric detector, the predicted idle, one-use and two-use rates are 0, 1/2 and 0. The native independent source still gives 1/4 at idle.",
+      "values": [
+        {
+          "label": "Conditional one-use rate",
+          "value": "1/2"
+        },
+        {
+          "label": "Conditional two-use rate",
+          "value": "0"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Reserve the third use",
+      "substrate": "Two mathematical controls have the same first rate on the balanced source. One rotates by a phase with real part −3/5. The other reduces coherence to −3/5 of its starting value.",
+      "observer": "After two uses the rotation gives 8/25 and the damped response gives 4/25. Those two readings, together with the first, fix the third in each case.",
+      "clock": "Three successive uses of the same channel are required. Changing the command on the third use can defeat the forecast.",
+      "reading": "Agreement would test repeatability on the prepared mode. An electric identification still needs the independently qualified electron standard and the gauge comparison on these products.",
+      "values": [
+        {
+          "label": "Rotation, third use",
+          "value": "2/125"
+        },
+        {
+          "label": "Damped, third use",
+          "value": "38/125"
+        }
+      ],
+      "evidence": "check.py"
+    }
+  ]
+}
