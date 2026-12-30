@@ -92,6 +92,7 @@ def run():
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/composition/read.py",
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/read.py",
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/matched_intake/read.py",
+        "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/matched_intake/anchors.py",
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/admission.py",
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/directions.py",
         "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/paid_carry/read.py",

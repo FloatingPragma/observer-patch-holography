@@ -36,3 +36,19 @@ Keep the opening, guide, grants and detector fixed and independently mark A with
 **Can C recover the unsigned prediction?** Give A label 1 and B label 2 on the same opening. On its first credit, still from V’s third issue, C reads **1, 3, 3, 2** for AA, AB, BA, BB. It sends the same word on its next issue to 32674416. On this enrolled menu of exactly two inlet receipts and one direct grant, 1 and 2 identify a repeated inlet, while 3 identifies both distinct inlets in either order. C can therefore forecast a magnitude of **3, 0, 0, 3** under *every* admitted directional integer convention. The independent receiver-only half convention predicts zero throughout. The message copies the enrolled inlet labels. An independently calibrated signed probe is still needed to distinguish the conventions or fix the orientation. The inference uses the known number of receipts; a repeated message bit alone does not count the number of its arrivals.
 
 Run `python3 -IBS read.py` to match both ends of every payment and check the contrasts. With NumPy and the native compiler, `python3 -IB acquire.py` repeats all fourteen preparations under each incoming priority and on both collar widths and compares the resulting archive.
+
+
+## Two calibrations on the same marked receiver
+
+Keep both inlet labels in place and repeat the three-direct-grant and restored mixed preparations. In two additional acquisitions, C’s **first** receipt from V’s **third** issue carries word 0 on direct funding and word 3 on one payment from each inlet. Earlier, in this identical mounting, receipts AA and BB gave words 1 and 2. The two working collars and both receiving priorities agree. [Additional books](anchors.json.gz) · [Reader](anchors.py)
+
+Calibrate a binary indication of magnitude three versus zero in source units. Both proposed current accounts predict three for direct and zero for mixed. Require the magnitude indication to be invariant under interchanging the two named inlets. There are exactly two ways to assign indications to C’s four measured words:
+
+| Indicate magnitude three when C receives | Direct | Mixed | Two A | Two B |
+|---|---:|---:|---:|---:|
+| Neither inlet is marked in the receipt | 3 | 0 | 0 | 0 |
+| The receipt does not carry both marks | 3 | 0 | 3 | 3 |
+
+The first reading realizes the recipient-only account and the second realizes the directional integer account on this finite menu. Both can be reconstructed from C’s identical raw notebook. Consequently one independent magnitude measurement on **either** repeated inlet suffices to choose between these two calibrated predictions if its response is qualified and the assumed current transfers to this preparation. A second origin label or more readings of the same two calibration preparations cannot make that choice. The independently input labels identify the sources of the work; calling either binary indication electric requires a separate coupling measurement.
+
+Run `python3 -IBS anchors.py` and, for native replay, `python3 -IB acquire.py --anchors`.

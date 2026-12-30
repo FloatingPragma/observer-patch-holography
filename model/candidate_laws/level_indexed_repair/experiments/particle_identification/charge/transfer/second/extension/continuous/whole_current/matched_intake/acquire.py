@@ -17,7 +17,7 @@ V, A, B, C = 32674326, 32674323, 32674325, 32674321
 CASES = ("direct", "mixed", "AA", "AB", "BA", "BB", "mixed-returned")
 
 
-def collect(width, reverse):
+def collect(width, reverse, anchors=False):
     base, ids, _ = FLIGHTS["apparatus"](width, reverse, None)
     assert base.stock.sum() == np.count_nonzero(base.stock) == 29
     names = {j: u for u, j in ids.items()}
@@ -36,6 +36,8 @@ def collect(width, reverse):
         ("marked-", tagged, ("direct", "mixed", "mixed-returned")),
         ("two-marks-", distinguished, ("AA", "AB", "BA", "BB")),
     ]
+    if anchors:
+        studies = [("two-marks-", distinguished, ("direct", "mixed-returned"))]
     out = {}
     for key, case, opening in (
         (prefix + case, case, opening)
@@ -130,17 +132,26 @@ def collect(width, reverse):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true")
+    parser.add_argument(
+        "--anchors",
+        action="store_true",
+        help="apply both provenance marks to the two calibration preparations",
+    )
     args = parser.parse_args()
     assert __debug__
     data = {}
     for reverse in (False, True):
-        answer = collect(4, reverse)
-        assert answer == collect(7, reverse)
+        answer = collect(4, reverse, args.anchors)
+        assert answer == collect(7, reverse, args.anchors)
         data[str(int(reverse))] = answer
     raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
-    path = HERE / "books.json.gz"
+    path = HERE / ("anchors.json.gz" if args.anchors else "books.json.gz")
     if args.record:
         with path.open("xb") as f:
             f.write(gzip.compress(raw, mtime=0))
     assert gzip.decompress(path.read_bytes()) == raw
-    print("Fourteen preparations replayed on two collars and two incoming priorities.")
+    print(
+        "Both calibration preparations reproduced."
+        if args.anchors
+        else "Fourteen preparations replayed on two collars and two incoming priorities."
+    )

@@ -53,6 +53,7 @@ READERS = (
     "charge/transfer/second/extension/continuous/composition/read.py",
     "charge/transfer/second/extension/continuous/whole_current/read.py",
     "charge/transfer/second/extension/continuous/whole_current/matched_intake/read.py",
+    "charge/transfer/second/extension/continuous/whole_current/matched_intake/anchors.py",
     "charge/transfer/second/extension/continuous/whole_current/admission.py",
     "charge/transfer/second/extension/continuous/whole_current/directions.py",
     "charge/ordinary_source/phase_subdivision/common_catch/paid_carry/read.py",
@@ -960,6 +961,7 @@ if __name__ == "__main__":
         replay("families/capture_clock/echo.py", "--switch")
         replay("charge/return/run.py", "--held")
         replay("charge/loop/native.py", "--within")
+        replay("charge/transfer/second/extension/continuous/whole_current/matched_intake/acquire.py", "--anchors")
         replay("charge/two_originals/one_detector/two_rates/acquire.py", "--periodic")
         replay("charge/two_originals/one_detector/two_rates/acquire.py", "--slow")
         replay("charge/two_originals/one_detector/two_rates/acquire.py", "--held")
