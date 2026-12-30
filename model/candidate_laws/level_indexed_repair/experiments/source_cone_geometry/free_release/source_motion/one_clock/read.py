@@ -108,6 +108,25 @@ def floor_root(times, value):
     return isqrt(value.numerator * times**2 // value.denominator)
 
 
+def check_retirements(shot, col, opening, chart):
+    book = col["book"]
+    ledger = shot["cut_log"] + col["retired"]
+    assert len(ledger) == 30
+    for i in range(0, len(ledger), 3):
+        assert [(v[0], v[1]) for v in ledger[i : i + 3]] == [
+            (shot["motor"], v) for v in chart[str(shot["motor"])]["doors"]
+        ]
+    for index, (motor, v, credit, debit) in enumerate(col["retired"]):
+        _, c0, d0 = opening[str(v)]
+        end = credit - c0 + debit - d0
+        assert end > 0
+        entries = bytes.fromhex(book[str(v)])[:end]
+        slot = chart[str(v)]["incoming"].index(motor)
+        assert len(entries) == end
+        assert sum(b % 8 >= 3 for b in entries) == credit - c0
+        assert sum(b % 8 == 3 + slot for b in entries) == index // 3 + 1
+
+
 def check(box, old, filename):
     chart = box["roster"]
     rows = {}
@@ -168,21 +187,7 @@ def check(box, old, filename):
                 RAY["certify_column"](book, chart)
                 gross = initial + work(book)
                 assert common_count.setdefault(label, gross) == gross
-                ledger = shot["cut_log"] + col["retired"]
-                assert len(ledger) == 30
-                for i in range(0, len(ledger), 3):
-                    assert [(v[0], v[1]) for v in ledger[i : i + 3]] == [
-                        (shot["motor"], v) for v in chart[str(shot["motor"])]["doors"]
-                    ]
-                for index, (motor, v, credit, debit) in enumerate(col["retired"]):
-                    _, c0, d0 = survey["local"][str(v)]
-                    end = credit - c0 + debit - d0
-                    assert end > 0
-                    entries = bytes.fromhex(book[str(v)])[:end]
-                    slot = chart[str(v)]["incoming"].index(motor)
-                    assert len(entries) == end
-                    assert sum(b % 8 >= 3 for b in entries) == credit - c0
-                    assert sum(b % 8 == 3 + slot for b in entries) == index // 3 + 1
+                check_retirements(shot, col, survey["local"], chart)
                 return {str(h): book.get(str(h), "") for h in survey["watched"]}
 
             prices = {

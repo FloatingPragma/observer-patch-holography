@@ -27,6 +27,8 @@ For the compact enrolled opening and a quiet exterior, the 18-contact experiment
 
 At 192 grants the same six work distances survive at both launchers on Level 7 and Level 202. Yet at one launcher the first 764 purchase entries match, and then X hears a different sender on its 294th lifetime receipt. At dose 96, launcher 12 also distinguishes the levels with the ruler itself. Its six squared work prices in order YX, YO, YF, XO, XF, OF are (191, 191, 190, 286, 284, 285)/288 on Level 7 and (191, 191, 190, 284, 285, 285)/288 on Level 202. An identical four-station reconstruction at one dose therefore leaves detectable differences elsewhere in the same observer’s journal. These statements apply to the stated funding and quiet preparation. [Native replay at both levels](native_levels/README.md) · [All dose totals](levels.py)
 
+When the same receiver also asks where the source lies relative to that plane, two additional source neighbours resolve a discrepancy in the common 3D work map. At 192 grants even a 10% calibration allowance falls short on the enlarged survey. [Source and held landmarks](source_chart/README.md)
+
 ### Reproduce
 
 From this directory, run `python -IBS read.py`, `python -IBS support.py` and `python -IBS levels.py`. In the reference simulator environment run `python -IB acquire.py`, `python -IB acquire.py --held` and `python -IB native_levels/replay.py`. The acquisition compares each complete panel with the respective [48/96-grant archive](books.json.gz) and [192-grant archive](held.json.gz). The staged native replay checks the [sparse opening](opening.json) against the actual source preparation.

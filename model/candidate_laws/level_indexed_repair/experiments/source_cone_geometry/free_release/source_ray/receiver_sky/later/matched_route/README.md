@@ -34,4 +34,6 @@ For example, the first occupied C reply followed C mark 4 and preceded E mark 5.
 
 Equal periods remain possible. The two short-run accounts with the occupied period at 127/128 or 129/128 of E's are excluded; changes as small as 1/4096 in either direction still fit the paired books on that arm. Allowing the vacant period to vary as well bounds the occupied-to-vacant ratio between 76/77 and 151/149 relative to the same emitter standard. The route and recorded clock comparison transfer across both collar widths, 14 and 18. A gravitational interpretation would require an independently predicted dependence on the source and its distance beyond this detector's measured waiting rule.
 
+There is also a direct comparison that allows both clocks to drift arbitrarily. Between C’s two reply issues it counts exactly 300 motor receipts. The same exchanged tickets restrict E to 299, 300 or 301 receipts during that interval. [Counts between the same recorded events](counts/README.md)
+
 Run `python -IBS read.py` and `python -IBS clock_bounds.py` here for the independent checks. On the NumPy simulator environment, `python -IB acquire.py`, `python -IB acquire.py --long` and `python -IB acquire.py --paired` reproduce the three archives.
