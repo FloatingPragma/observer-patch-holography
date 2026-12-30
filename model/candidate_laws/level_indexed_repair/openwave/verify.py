@@ -72,6 +72,8 @@ def run():
         f"{WORK_CHART}/turnaround/forecast.py",
         f"{WORK_CHART}/turnaround/read.py",
         f"{WORK_CHART}/turnaround/nested_clocks.py",
+        f"{WORK_CHART}/turnaround/interval_clocks/forecast.py",
+        f"{WORK_CHART}/turnaround/interval_clocks/read.py",
         f"{WORK_CHART}/source_meter/source_profile/forecast.py",
         f"{WORK_CHART}/source_meter/source_profile/read.py",
         f"{WORK_CHART}/source_meter/source_profile/exterior_flights/forecast.py",
