@@ -1,0 +1,7 @@
+# Test two choices of admission time
+
+The single-grant histories give 88 direct returns and one return after 13 payments among the 320 recurrent openings at the original source. Use them as forecasts for an apparatus with separately funded clocks at **all six** outlets. Equip every receiver with an exterior motor. Buy one full turn at each motor before each possible science issue. Hold every exterior deposit. Read each science arrival as a pair of outlet identity and number of preceding pilot receipts at that outlet.
+
+On a fresh copy of each opening admit a single grant at ring station 0 after the first pilot round. On another copy admit it after round 13. End both windows at 28 pilot receipts per detector. Test if there is just one common arrival cell, the original outlet after 14 marks with counts 1 and 88. Check the other five launch sites separately at the same two settings. Withhold the science grant for the blank. At station 0 delay admission one more round as a disjoint control. Repeat on complete Level 1 and both Level 202 collars.
+
+Test a common passive linear map from two orthogonal launch alternatives to one complex amplitude per resolved cell, with squared magnitudes equal to the fractions of all launches. Each detected column has unit norm if every grant arrives. Then distinct columns must be orthogonal. A single shared cell with positive weights would make this impossible. Compare to retaining the guide setting as a separate outcome. No coherent superposition source or uniform physical clock is assumed in the acquisition.

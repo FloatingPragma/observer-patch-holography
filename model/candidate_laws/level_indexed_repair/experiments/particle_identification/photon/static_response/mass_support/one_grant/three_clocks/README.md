@@ -33,4 +33,6 @@ At $z=1$ the three-against-three product test passes exactly. At $z=1/2$ the mea
 
 A [paid follow-up after matched arrivals](return_query/README.md) recovers the launch direction from the next job of a previously visited relay. Two shortened inputs reproduce the prices even though neither started at the remote source.
 
+[Six simultaneous pilot trains](time_choice/README.md) give a separate test of a lossless scalar model. Moving the launch by twelve marks leaves exactly one common arrival. Moving it one more mark removes the overlap.
+
 Run `python3 -IBS read.py` for both receipt archives. Run `python -IB acquire.py` in the scientific environment to reacquire the complete Level 1 and both physical Level 202 collar widths. Each level has 1,920 science trials and two blanks.
