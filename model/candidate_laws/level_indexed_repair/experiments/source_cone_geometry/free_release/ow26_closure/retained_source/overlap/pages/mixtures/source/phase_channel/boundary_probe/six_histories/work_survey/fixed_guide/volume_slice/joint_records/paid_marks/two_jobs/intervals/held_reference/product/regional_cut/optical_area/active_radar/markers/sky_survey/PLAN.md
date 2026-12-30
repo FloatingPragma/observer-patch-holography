@@ -1,0 +1,3 @@
+# Rebuy the volume and measure the receiver's three directions at detection
+
+At the first committed service in which M holds the three real response tags, fork the unchanged native traffic. Buy the original Z,L,M,R tetrahedron again and the M-plus-three-incoming-neighbours tetrahedron on those copies. Use a zero-grant background and separate funded columns at all six distinct homes. Test 96 and 48 grants per buyer, all eight source controls at the gate-40 forecast and gates 2 and 43. Use the actual arrival port for each direction to obtain the angular separation of L and R on this independently priced ruler. Report a common work volume only where the purchased values verify it.
