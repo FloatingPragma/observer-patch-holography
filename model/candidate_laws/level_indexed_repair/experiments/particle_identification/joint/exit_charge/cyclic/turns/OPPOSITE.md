@@ -99,4 +99,16 @@ Suppose the two clocks are to assign the same lengths to these intervals after a
 
 Even the **complete books at those two catchers** are identical across all nine offsets for this word. At 00 the two terminal panels read 447. At 10 they read 401, the opening answer. The first is the central partner of the second in the calibrated frame table. No function of those two catcher books alone distinguishes the different terminal readings. This explains why calibrating by returns needs the later panels.
 
+### Can two independent readers agree on how many commands passed?
+
+**Yes, including the order of the commands.** Keep just one bit per entry, issue (x) or receipt (o). On Level 2 worker 70 reads alone. Worker 65 uses its own book and one closing bit from 67. On Level 3 the same roles are 2, 7 and 133. The two readers recover every command on the 2,208 Level 2 and 193 Level 3 trials. They use no pilot books, direction labels, terminal panel answers or command counts. The laboratory still supplies the opening, funding rule, survey orders and a finished book with a known end.
+
+The [decoder](binary.py) builds the words for one command at each of the five first-ring openings by composing the earlier isolated launches. Each grant settles before the next. The stop reports and resulting opening determine which local word comes next. Pilot grants miss the workers and the other rings are disjoint. Thus the same table applies to each repetition in the ideal protocol. The test on the new books is retrospective.
+
+* Discard the fixed preparation AAA and reserve the last five entries of each worker for the closing survey. At worker 2 in ring order, A starts with x and B with o. Read the calibrated number of entries for that opening and command. Update the opening and repeat.
+* At worker 1 in ring order, A leaves no entry at openings 1 and 3. It takes the ring to 2 or 0 respectively, where the next command always leaves entries. For these two openings read B, AA or AB. At all others read A or B. At each opening the first five bits of the alternatives are distinct. Read a full block before updating the opening.
+* A final silent A can still be missing. At opening 3 worker 1 can tell from its closing survey. At opening 1 both endings give xoxox. The first bit of worker 3's closing survey is x without the A and o with it. In particular AAA and AAAA give the same entire binary book at 65 and different closing bits at 67. One extra bit is necessary in the worst case for this reader and sufficient.
+
+This decodes a shared command count once the records close. It neither equates durations per command nor tells either reader which of the nine controller settings was used. Run `python -IBS binary.py` to check the two readings.
+
 Run `python -IBS transport.py` for the classification, `python -IBS opposite_read.py` for the receipt checks and `python -IB opposite.py` for the native comparison. Run `python -IBS return_read.py` and `python -IB returns.py` for the Level 3 checks.

@@ -188,6 +188,7 @@ def test_only_one_counter_setting_transfers_to_every_opening():
     turns = ROOT.parent / "turns"
     runpy.run_path(str(turns / "transport.py"))["main"]()
     runpy.run_path(str(turns / "return_read.py"))["main"]()
+    runpy.run_path(str(turns / "binary.py"))["main"]()
     reader = runpy.run_path(str(turns / "opposite_read.py"))
     reader["main"]()
     load = runpy.run_path(str(turns / "flight_read.py"))["load"]

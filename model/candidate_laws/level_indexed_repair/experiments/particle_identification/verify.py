@@ -334,6 +334,7 @@ READERS = (
     "joint/exit_charge/cyclic/turns/opposite_read.py",
     "joint/exit_charge/cyclic/turns/transport.py",
     "joint/exit_charge/cyclic/turns/return_read.py",
+    "joint/exit_charge/cyclic/turns/binary.py",
     "joint/exit_charge/cyclic/quarter/read.py",
     "joint/exit_charge/cyclic/impulses/verify.py",
     "joint/exit_charge/cyclic/impulses/translations.py",
