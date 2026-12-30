@@ -34,8 +34,9 @@ def frontier(books, pay, receive, kind):
                 if kind == "work":
                     count[u, str(op)] += 1
                 if op >= 3:
-                    if kind == "word" and previous:
-                        count[u, tape[previous:page].hex()] += 1
+                    if kind in ("word", "both_inlets") and previous:
+                        start = previous-1 if kind == "both_inlets" else previous
+                        count[u, tape[start:page].hex()] += 1
                     marks[u,page] = len(words.setdefault(u,[]))+1
                     words[u].append(((u,page),dict(count)))
                     previous = page
