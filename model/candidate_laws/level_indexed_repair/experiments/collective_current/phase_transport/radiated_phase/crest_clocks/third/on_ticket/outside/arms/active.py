@@ -14,7 +14,7 @@ DENSE = tuple(range(400, 698))
 
 def predict(dates, marks):
     """Expand ordinary times, add each response, and sort to predict the books."""
-    rows = {u: [(48*k+int(t), side, v) for k in range(150)
+    rows = {u: [(48*k+t, side, v) for k in range(150)
                 for t, (side, v, _) in zip(dates[u], word, strict=True)] for u, word in LOG.items()}
     for m in marks:
         pilot = 24*(m-400)
@@ -53,6 +53,7 @@ def calibration():
         assert all(t == int(t) for row in dates.values() for t in row)
         assert list(dates[1950]) == [0, 24]
         yield dates
+    yield from CLOCK["extremes"]()
 
 
 def check_load():
@@ -67,7 +68,7 @@ def check_load():
         assert set(row) == {"1945", "1947", "1949", "1950"}
         for dates in calibration():
             verify(base | row, tuple(437+20*k for k in range(n)), dates)
-    print("Both clocks cover all four previous load controls.")
+    print("All four clocks cover all four previous load controls.")
 
 
 def main():

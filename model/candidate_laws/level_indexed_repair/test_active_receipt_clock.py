@@ -19,6 +19,15 @@ def test_active_resolution_and_ordinary_limits():
         trial(24, 1, 34, 43, 3, 34, 1, replies=True)
 
 
+def test_two_local_gaps_at_the_extremes():
+    for value, dates in zip((125, 135), ACTIVE["CLOCK"]["extremes"](), strict=True):
+        first, _, second, third, *_ = dates[62737]
+        assert 12*(second-first) == value*(third-second)
+        # No integer rounding when expanding the block for the comparison.
+        row = ACTIVE["predict"](dates, ())[62737]
+        assert 4*(row[2][0]-row[0][0]) == value
+
+
 def test_all_held_arrivals():
     ACTIVE["main"]()
     ACTIVE["check_load"]()

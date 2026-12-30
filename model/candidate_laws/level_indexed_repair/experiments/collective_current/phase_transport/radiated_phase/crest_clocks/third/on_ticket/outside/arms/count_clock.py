@@ -110,6 +110,13 @@ E = D[:-2]+[(62737, 4), (62742, 5)]
 F = [(1945, 1), (1945, 2), (1945, 3)]
 G = D[:3]+B[7:]+[(62737, 4), (62742, 5)]
 H = [(62836, 0), (62839, 0), (62839, 1)]
+# Additional closed walks for the gap at 62737. The first differs from B
+# only at its sixth link. Give the second walk its own explicit itinerary.
+LOW = B[:5] + [(62836, 0)] + B[6:]
+HIGH = [(62737, 0), (62832, 5), (62832, 0), (62798, 1), (62798, 2),
+        (63154, 3), (63159, 1), (63159, 2), (63201, 1), (63201, 2),
+        (63112, 2), (63119, 2), (63119, 3), (62739, 1), (62748, 0),
+        (62742, 1), (62742, 5)]
 WALKS = [
     (A, (Q(8, 3), 0, -2, 0, 0, 0)),
     (B, (Q(2, 3), 0, 1, 0, -1, -2)),
@@ -119,7 +126,28 @@ WALKS = [
     (F, (0, 0, 0, 0, -2, 0)),
     (G, (Q(-1, 3), 2, 1, -1, 1, 0)),
     (H, (-2, 2, 0, 1, 0, 0)),
+    (LOW, (Q(2, 3), 2, 1, 0, -1, -2)),
+    (HIGH, (Q(-16, 3), 4, 1, 0, 2, 2)),
 ]
+
+
+def extremes():
+    """Extremal active clocks with one pilot period equal to 24."""
+    # At maximum margin, E and the pilot reply force t = m = 1, y0 = 3.
+    # A gives x0 >= 67/2. Evaluate both cuts at that smallest possible x0.
+    x = Q(67, 2)
+    zero = relative(24, 1, x, 0, 3, 0)
+    assert walk(zero, A, 24) == -len(A)
+    lo = (walk(zero, LOW, 24)+len(LOW))/2
+    hi = (-walk(zero, HIGH, 24)-len(HIGH))/2
+    assert (lo, hi) == (Q(125, 4), Q(135, 4))
+    assert [v for side, v, _ in LOG[62737] if side == "in"] == [62742, 62832, 63112]
+    assert gaps(LOG[62737]) == {0: 2, 2: 1, 3: 0}
+    for y in (lo, hi):
+        dates = witness(24, 1, x, Q(85, 2), 3, y, 1, replies=True)
+        a, _, b, c, *_ = dates[62737]
+        assert (b-a, c-b) == (y, 3)
+        yield dates
 
 
 def certify():
