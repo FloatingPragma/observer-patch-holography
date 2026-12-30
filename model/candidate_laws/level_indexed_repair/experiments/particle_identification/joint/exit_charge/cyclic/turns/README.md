@@ -8,6 +8,8 @@ The [optical release](FLIGHT.md) can pay for a turn on four of ten combinations 
 
 Four [individual memories](TICKETS.md) can follow the same lift. Changing the timing of one mark breaks their agreement. A [frequency test](HARMONICS.md) on the lifted histories gives a triplet and pair under a specified rule. Only a constant survives on the final survey alone.
 
+A different stop on the same ring leaves a sign [visible in two late payments](RELEASE.md) without a dial. With three coupled rings on one complete Level 2 sphere, [two panels read all 120 lifted frames](THREE.md). The controller decides which payments to buy. A response of moving matter independent of that controller remains open.
+
 ## 2a · Who measures the response?
 
 Each of six workers has one resident. Its next payment goes to its predecessor, then to its successor, then to its outside catcher. Grant one unit at one worker and let the ordinary service clear. Set aside the payment when it reaches an outside catcher. This is one question. The laboratory supplies the grants, compares the reports and keeps the exterior from paying back.

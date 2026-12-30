@@ -144,6 +144,45 @@ def test_mark_timing_and_two_observer_frame_recovery():
         frames["recover"](mount, 0)
 
 
+def test_unmarked_end_receivers_and_equal_work():
+    turns = ROOT.parent / "turns"
+    reader = runpy.run_path(str(turns / "release_read.py"))
+    reader["main"]()
+    load = runpy.run_path(str(turns / "flight_read.py"))["load"]
+    mount = load(turns / "release.json.gz")["0/3"]
+    shot = mount["cases"]["0/VUUVUUV/bare"]
+    # On a complete sphere both panels can identify the paid arm from
+    # their own positive receipt alone. Erasing a relay breaks the audit.
+    for site, pair, expected in ((26, (1, 4), "4"), (1, (2, 5), "5")):
+        single = {str(site): shot["books"][str(site)]}
+        assert reader["hear"](mount, single, pair, False) == expected
+        with pytest.raises(AssertionError):
+            reader["hear"](mount, {str(site): single[str(site)]*2}, pair, False)
+    del shot["books"]["31"]
+    with pytest.raises(KeyError):
+        reader["audit"](mount, shot, "02234", "VUUVUUV", "bare")
+
+
+def test_two_panels_recover_the_lift_after_the_last_turn():
+    turns = ROOT.parent / "turns"
+    reader = runpy.run_path(str(turns / "three_read.py"))
+    frames = reader["main"]()
+    assert frames[reader["GROUP"]["MINUS"]] == (4, 4, 7)
+    load = runpy.run_path(str(turns / "flight_read.py"))["load"]
+    mount = load(turns / "three.json.gz")
+    # Discard every preparation, controller and worker ticket.
+    for side, observers in enumerate(((96, 135, 55, 50, 150, 147), (130, 25, 21, 185, 116, 346))):
+        for word, answer in (("ABBABAAB", (4, 1, 4)), ("BAABABBA", (4, 7, 0))):
+            case = mount["forward"][word]
+            books = {str(i): case["books"][str(i)] for i in observers}
+            assert reader["panel"](mount, books, side) == answer
+            books[str(observers[0])] = books[str(observers[0])][2:]
+            with pytest.raises(AssertionError):
+                reader["panel"](mount, books, side)
+    with pytest.raises(AssertionError):
+        reader["audit"](mount, mount["forward"]["AABAB"], "AABAB", True)
+
+
 def test_isolated_answer_does_not_replace_the_shifted_survey():
     reader = runpy.run_path(str(ROOT.parent / "turns/single.py"))
     data = reader["FLIGHT"]["load"](ROOT.parent / "turns/single.json.gz")

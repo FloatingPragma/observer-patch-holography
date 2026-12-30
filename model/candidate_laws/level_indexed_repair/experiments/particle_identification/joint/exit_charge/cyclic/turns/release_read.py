@@ -69,85 +69,104 @@ def hear(data, books, panel, survey):
     return "".join(hits)
 
 
-def audit(data, case, header, word, mode, fixed=None):
+class Ledger:
     """Trace grants independently using the paid doors, including all stopping cuts."""
-    ring, rim = data["ring"], data["rim"]
-    roster = {int(k): row for k, row in data["roster"].items()}
-    pages = {int(k): bytes.fromhex(v) for k, v in case["books"].items()}
-    count, sent = Counter(), Counter()
-    for i, u in enumerate(ring):
-        row, _, f = roster[u]
-        assert row[f:] + row[:f] == [ring[i-1], ring[(i+1) % 6], rim[i]]
 
-    def take(u):
-        count[u] += 1
-        return pages[u][count[u]-1]
+    def __init__(self, data, case):
+        self.roster = {int(k): row for k, row in data["roster"].items()}
+        self.pages = {int(k): bytes.fromhex(v) for k, v in case["books"].items()}
+        self.count, self.sent = Counter(), Counter()
+        self.stops = []
 
-    def pay(u):
-        row, _, f = roster[u]
-        d = take(u)
-        assert d == (f + sent[u]) % 3
-        sent[u] += 1
+    def take(self, u):
+        self.count[u] += 1
+        return self.pages[u][self.count[u]-1]
+
+    def pay(self, u):
+        row, _, f = self.roster[u]
+        d = self.take(u)
+        assert d == (f + self.sent[u]) % 3
+        self.sent[u] += 1
         v = row[d]
-        assert take(v) == 3 + roster[v][1].index(u)
+        assert self.take(v) == 3 + self.roster[v][1].index(u)
         return v
 
-    def flight(digit):
-        u = ring[int(digit)]
-        while u in ring:
-            u = pay(u)
-        return rim.index(u)
+    def mark(self, pilots):
+        for p in pilots:
+            assert {self.pay(p) for _ in range(3)} == set(self.roster[p][0])
 
-    def done():
-        return all(sent[ring[i]] > 0 and sent[ring[i]] % 3 == 0 for i in (0, 1, 3))
+    def finish(self, stops):
+        assert self.stops == stops
+        assert dict(self.count) == {u: len(t) for u, t in self.pages.items()}
 
+
+class Ring:
+    def __init__(self, ledger, ring, rim):
+        self.book, self.ring, self.rim = ledger, ring, rim
+        for i, u in enumerate(ring):
+            row, _, f = ledger.roster[u]
+            assert row[f:] + row[:f] == [ring[i-1], ring[(i+1) % 6], rim[i]]
+
+    def flight(self, digit):
+        u = self.ring[int(digit)]
+        while u in self.ring:
+            u = self.book.pay(u)
+        return self.rim.index(u)
+
+    def done(self):
+        issues = self.book.sent
+        return all(issues[self.ring[i]] > 0 and issues[self.ring[i]] % 3 == 0 for i in (0, 1, 3))
+
+    def stop(self, group):
+        for n in range(1, 41):
+            for t in group:
+                self.flight(t)
+            if self.done():
+                self.book.stops.append(n)
+                return group*n
+        raise AssertionError("Group never stopped")
+
+    def blocks(self, c):
+        groups = ("5", "00145") if c == "U" else ("04", "2234")
+        return "".join(self.stop(group) for group in groups)
+
+
+def audit(data, case, header, word, mode, fixed=None):
+    book = Ledger(data, case)
+    ring = Ring(book, data["ring"], data["rim"])
     for t in header:
-        flight(t)
-    assert done()
-    before = sum(sent.values())
-    drive, reps = "", []
+        ring.flight(t)
+    assert ring.done()
+    before = sum(book.sent.values())
     if fixed is None:
-        for c in word:
-            for group in (("5", "00145") if c == "U" else ("04", "2234")):
-                for n in range(1, 41):
-                    for t in group:
-                        flight(t)
-                    if done():
-                        break
-                else:
-                    raise AssertionError("Group never stopped")
-                reps.append(n)
-                drive += group*n
+        drive = "".join(ring.blocks(c) for c in word)
     else:
         drive = fixed
         for t in drive:
-            flight(t)
-    assert reps == case["rounds"]
-    cost = sum(sent.values()) - before
+            ring.flight(t)
+    cost = sum(book.sent.values()) - before
     paths = {int(k): p for k, p in data["arms"].items()}
-    assert all(not count[u] for p in paths.values() for u in p[1:])
+    assert all(not book.count[u] for p in paths.values() for u in p[1:])
     survey = mode == "survey"
     active = (0, 1, 2, 4) if survey else (1, 2, 4, 5)
 
     def mark():
         if survey:
-            for i in active:
-                p = paths[i][-1]
-                assert {pay(p) for _ in range(3)} == set(roster[p][0])
+            book.mark(paths[i][-1] for i in active)
 
     mark()
     visited = set()
     for digit in ("103245" if survey else "41" if mode == "swap" else "14"):
-        i = flight(digit)
+        i = ring.flight(digit)
         assert i not in visited
         visited.add(i)
         if i in active:
             path = paths[i][:-2 if mode == "empty" else -1]
-            assert path[0] == rim[i]
+            assert path[0] == ring.rim[i]
             for u, v in zip(path[:-1], path[1:], strict=True):
-                assert pay(u) == v
+                assert book.pay(u) == v
         mark()
-    assert dict(count) == {u: len(t) for u, t in pages.items()}
+    book.finish(case["rounds"])
     return drive, cost
 
 
