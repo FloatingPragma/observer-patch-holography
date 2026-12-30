@@ -18,7 +18,7 @@ SITES, OUT = G["REMOTE"], G["OUT"]
 PHASES = G["phases"]()
 
 
-def free_flight(width, sense, route, mode):
+def free_flight(width, sense, route, mode, *, on_arrival=None):
     bank, ids, origin = A["TRAP"]["mounted"](width, sense, "flight", X)
     lab = A["Lab"](A["clone"](bank, ids), ids)
     bank = lab.b
@@ -57,6 +57,8 @@ def free_flight(width, sense, route, mode):
                 before.park(P)
             if t[1] == endpoint:
                 assert bank.stock[ids[endpoint]] == 2
+                if on_arrival is not None:
+                    on_arrival(lab)
                 lab.park(endpoint)
         if bank.settled:
             break
