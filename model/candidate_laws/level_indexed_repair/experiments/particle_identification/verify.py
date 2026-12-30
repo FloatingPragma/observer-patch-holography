@@ -40,6 +40,7 @@ READERS = (
     "charge/ordinary_source/phase_subdivision/common_catch/read.py",
     "charge/ordinary_source/phase_subdivision/common_catch/after_intake/read.py",
     "charge/ordinary_source/phase_subdivision/common_catch/code.py",
+    "photon/polarization/flight_analyser/complementary/oblique/basis_choice/read.py",
     "joint/recurring_charge/pilot/read.py",
     "joint/exit_charge/cyclic/turns/controller_crossover/joined_flight/central_support/read.py",
     "joint/free_probe/two_catches/calibration/relaunch/read.py",
