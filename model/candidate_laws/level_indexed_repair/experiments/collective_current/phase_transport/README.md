@@ -233,3 +233,5 @@ the same readings wherever the contact neighbourhood
 agrees. It cannot test a scale that depends on a larger
 region. The sign labels a relative advance. Electric
 response, spin, a rest clock and mass remain unmeasured.
+
+On a four-stripe guide, [four observers time a returning disturbance](half_rate/README.md) from actual payments on independently witnessed clocks. Two launch payments suffice for a signal at half the local clock frequency.
