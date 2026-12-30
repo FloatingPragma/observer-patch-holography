@@ -1,0 +1,3 @@
+# Can the sixth station's readings identify it?
+
+Before reading the sixth buyer's archive, fix the 26 distinct contact positions and the same 64-by-64 work-response model registered for the five held lengths. Use only each preparation's five measured work lengths to the known buyers Y, F, O, P and K. Hide the identity of the sixth buyer during decoding. Retain every candidate position whose predicted vector agrees with all five measurements within 2.5% of each predicted length. Report the entire surviving set, including an empty set or multiple candidates. Compare against a one-anchor reading from Y alone. This tests operational location on the finite catalogue and neither assigns physical units nor assumes that every point in a continuum belongs to the catalogue.
