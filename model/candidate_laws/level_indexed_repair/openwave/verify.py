@@ -123,6 +123,7 @@ def run():
         "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/guide_means.py",
         "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/received.py",
         "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/receiver_dates.py",
+        "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/period_dates.py",
         "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/return_bin/forecast.py",
         "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/return_bin/full.py",
         "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/payers.py",

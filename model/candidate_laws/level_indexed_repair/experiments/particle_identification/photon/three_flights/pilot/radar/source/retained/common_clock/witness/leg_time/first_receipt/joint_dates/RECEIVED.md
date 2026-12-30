@@ -15,7 +15,7 @@ This resolves a previously ambiguous choice on the recurrent apparatus. In the e
 
 ## Do uniform clocks fit the finite records?
 
-The complete joined orders on 21 finite exposures admit R marks at dates 2i and 1950 marks at j, for mark numbers i and j. This uses different paid sources at the two receivers. The finite books alone allow an open R-to-guide period ratio from 451/592 to 652/265 if both periods and one relative phase are to transfer. At ratio two, the permitted offset of R’s first-index origin spans (−548, 184) guide periods. The narrow *mean* above comes from the longer, proved repetition. The sign and time of a single leg require independent measurements. [Cold check on the complete orders](receiver_dates.py)
+The complete joined orders on 21 finite exposures admit R marks at dates 2i and 1950 marks at j, for mark numbers i and j. This uses different paid sources at the two receivers. The finite books alone allow an open R-to-guide period ratio from 451/592 to 652/265 if both periods and one relative phase are to transfer. At ratio two, the permitted offset of R’s first-index origin spans (−548, 184) guide periods. The narrow *mean* above comes from the longer, proved repetition. The sign and time of a single leg require independent measurements. [Cold check on the complete orders](receiver_dates.py) The exact two-to-one setting also extends through the finite repetition. Strict dates for a complete block fit between the observed prefix and suffix, and the next copy can start two guide periods later at every station. [Periodic construction and native cut](RECEIVER_DATES.md)
 
 ## Can an observer predict a single return?
 
