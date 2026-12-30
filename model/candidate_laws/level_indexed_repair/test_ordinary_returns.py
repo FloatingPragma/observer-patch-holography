@@ -111,6 +111,23 @@ def test_delay_equations_preserve_unmeasured_burst_slots():
     assert reader["residual"]({single: 1, terms[1][0]: -1}, base)
 
 
+def test_same_payer_duration_with_distinct_dates_inside_an_intake():
+    clock = run_path(str(Path(__file__).parent / "experiments/particle_identification/duration/free_turns/payer_time.py"))
+    clock["main"]()
+    # Two distinct runs can reuse ticket names. Neither run contains a loop.
+    x, y = (1, 2, 1), (2, 3, 1)
+    left = [(x, y, "a", None)]
+    right = [(x, y, "b", None)]
+    assert not clock["Calibration"](left, right).implies({"a": 1, "b": -1})
+    # Two routes to the same ticket in a single run have equal total duration.
+    z, w = (2, 4, 1), (4, 3, 1)
+    diamond = [*left, (y, w, "a", None), (x, z, "b", None), (z, w, "c", None)]
+    fit = clock["Calibration"](diamond)
+    assert fit.implies({"a": 2, "b": -1, "c": -1})
+    assert not fit.implies({"a": 1, "b": -1})
+    assert not fit.implies({"a": 1, "unknown": -1})
+
+
 def test_period_witness_and_a_nested_cycle_that_cannot_fit():
     clocks = run_path(str(Path(__file__).parent / "experiments/particle_identification/duration/free_turns/read.py"))
     # Four arrivals at 2 between the first and fourth at 1 are forbidden.

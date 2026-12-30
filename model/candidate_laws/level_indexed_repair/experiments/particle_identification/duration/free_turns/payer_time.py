@@ -119,9 +119,20 @@ def extend(chart, data):
         assert chart.setdefault(int(u), pair) == pair
 
 
+def original_pulse():
+    return C["R"]["load"](C["OLD"].parents[6] / "books.json.gz",
+                          "0a15835af179cf282939ae99803bec89581c3a5755d78ac4972697b90672dd9f")
+
+
+def measure_unit(panel):
+    # Consecutive payments at 12, through one intervening payment by 12.
+    index = {(a, b): k for a, b, k, _ in panel}
+    reply = (12, 27, 2)
+    return {index[(27, 12, 4), reply]: 1, index[reply, (27, 12, 5)]: 1}
+
+
 def calibration():
-    original = C["R"]["load"](C["OLD"].parents[6] / "books.json.gz",
-                              "0a15835af179cf282939ae99803bec89581c3a5755d78ac4972697b90672dd9f")
+    original = original_pulse()
     pulse = C["R"]["load"]("payer_pulses.json.gz",
                           "86fe60855ffdbcb498d215d452834b154229216c5741fb265d5d10d22ae92ef0")
     chart = {int(k): pair for k, pair in original["roster"].items()}
@@ -138,6 +149,7 @@ def calibration():
     assert list(map(len, panels)) == [2001, 2661, 2639]
     short = Calibration(*panels[1:])
     assert (len(short.keys), len(short.basis)) == (864, 683)
+    assert short.implies(add(measure_unit(panels[1]), R, -1))
     for n, arm in enumerate(ARMS.values(), 4):
         assert short.implies(add(reference(arm), R, -n))
     # Every test below is about these retained equations alone.
@@ -169,6 +181,23 @@ def trace(live, first, path):
     return start, terms
 
 
+def compare(chart, books, homes, aim):
+    assert extra_memory(chart, books) == [0]
+    live = list(passages(chart, books, homes, launch=True))
+    root = (12, 27, 1)
+    first, direct = trace(live, root, [27, 12])
+    later, branch = trace(live, root, ARMS[aim])
+    assert first == (27, 12, 1) and later == (27, 12, 2)
+    assert add(branch, direct, -1) == reference(ARMS[aim])
+    other, account = trace(live, first, T["SOURCE"][1:])
+    assert other == (5, 12, 1) and account == through(T["SOURCE"])
+    if aim == 69:
+        a, part = trace(live, other, [12, 25])
+        b, second = trace(live, later, [12, 25])
+        assert a == b == (12, 25, 1)
+        assert add(add(account, part), second, -1) == corrected_source(((5, 27), 25, 2, 0))
+
+
 def launches(chart, homes):
     data = C["R"]["load"]("payer_launch.json.gz",
                          "1d686e1f92b3c31aa879782822089a32957fd53a4438d176b638a16927f6ca31")
@@ -192,25 +221,104 @@ def launches(chart, homes):
         assert C["preserve"](index, route) == prefix and sum(map(len, index.values())) == total
         assert C["entries"](chart, books, 207) == [162]
         assert C["entries"](chart, books, 12)[:7] == [-27]+word
-        assert extra_memory(chart, books) == [0]
-        live = list(passages(chart, books, homes, launch=True))
-        root = (12, 27, 1)
-        first, direct = trace(live, root, [27, 12])
-        later, branch = trace(live, root, ARMS[aim])
-        assert first == (27, 12, 1) and later == (27, 12, 2)
-        assert add(branch, direct, -1) == reference(ARMS[aim])
-        other, account = trace(live, first, T["SOURCE"][1:])
-        assert other == (5, 12, 1) and account == through(T["SOURCE"])
-        if aim == 69:
-            a, part = trace(live, other, [12, 25])
-            b, second = trace(live, later, [12, 25])
-            assert a == b == (12, 25, 1)
-            assert add(add(account, part), second, -1) == corrected_source(((5, 27), 25, 2, 0))
+        compare(chart, books, homes, aim)
+
+
+def identical_words(panel, chart, books, fit):
+    # A path through earlier calibration tickets need not run forward.
+    graph = {}
+    for a, b, key, _ in panel:
+        graph.setdefault(a, []).append((b, key, 1))
+        graph.setdefault(b, []).append((a, key, -1))
+    contacts = C["entries"](chart, books, 12)
+    indices = [i for i, payer in enumerate(contacts) if payer == 27]
+    for j, at, turns in ((3, 164, 2), (5, 167, 3), (40, 239, 1)):
+        lo, hi = indices[j-1:j+1]
+        assert contacts[lo:hi+1] == [27, -5, 5, 27]
+        assert 160 + sum(v > 0 for v in contacts[:lo+1]) == at
+        start, stop = (27, 12, j), (27, 12, j+1)
+        dates = {start: {}}
+        queue = [start]
+        for u in queue:
+            if u == stop:
+                break
+            for v, key, sign in graph[u]:
+                if v not in dates:
+                    dates[v] = add(dates[u].copy(), {key: sign})
+                    queue.append(v)
+        assert fit.implies(add(dates[stop], R, -turns))
+
+
+def serial():
+    data = C["R"]["load"]("serial.json.gz", "1af313026ec02a33eee126ed2b2ac880d62f861e03a93d87fb60eba37d3f715a")
+    original = original_pulse()
+    chart = {int(k): pair for k, pair in original["roster"].items()}
+    extend(chart, data)
+    homes = PANEL | {v for u in PANEL for v in chart[u][0]}
+    for doors, _ in chart.values():
+        doors[:] = [-1 if v == data["sink"] else v for v in doors]
+    pulses = [original["panels"]["97"]["source"]] + [row["books"] for row in data["pulses"]]
+    assert all(not extra_memory(chart, pulse) for pulse in pulses)
+    panels = [list(passages(chart, b, homes)) for b in pulses]
+    assert list(map(len, panels)) == [2001, 2661, 2863]
+    short = Calibration(*panels[1:])
+    full = Calibration(*panels)
+    # A retrospective enlargement for the two-pulse fit only.
+    larger = homes | {29, 42, 50}
+    wide = Calibration(*(passages(chart, b, larger) for b in pulses[1:]))
+    assert (len(short.basis), len(full.basis), len(wide.basis)) == (681, 740, 873)
+    identical_words(panels[1], chart, pulses[1], full)
+    for fit in (short, full, wide):
+        assert fit.implies(add(measure_unit(panels[1]), R, -1))
+        assert fit.implies(add(corrected_source(((5, 27), 25, 2, 0)), R, -5)) == (fit is full)
+        for n, arm in enumerate(ARMS.values(), 4):
+            assert fit.implies(add(reference(arm), R, -n)) == (fit is not short or n == 4)
+
+    # Recount grant positions and credit offsets, including every apparatus payment.
+    version = {k: v[0] for k, v in data["before"].items()}
+    credit = {k: v[1] for k, v in data["before"].items()}
+    assert (version["12"], credit["12"]) == (326, 160)
+
+    def advance(books):
+        C["tickets"](chart, books)
+        for k, tape in books.items():
+            raw = bytes.fromhex(tape)
+            version[k] += len(raw)
+            credit[k] += sum(op >= 3 for op in raw)
+
+    for u, pulse in zip((46, 5), data["pulses"], strict=True):
+        assert pulse["buyer"] == u and pulse["cut"] == version[str(u)]
+        advance(pulse["books"])
+    for row, aim, setup, at, delta, jobs, signature in zip(
+        data["launches"], ARMS, (19, 11, 18), (456, 460, 468), (2, 3, 3),
+        (1, 1, 2), (C["EARLY"], C["MATCH"], C["LATE"]), strict=True
+    ):
+        assert row["aim"] == aim and len(row["actions"]) == setup
+        paid = {k: bytearray() for k in row["paid"]}
+        for (u, n, amount), v in row["actions"]:
+            assert n == version[str(u)]+len(paid[str(u)]) and amount == 1
+            paid[str(u)].append(chart[u][0].index(v))
+            paid[str(v)].append(3+chart[v][1].index(u))
+        assert {k: tape.hex() for k, tape in paid.items()} == row["paid"]
+        advance(row["paid"])
+        assert row["grants"] == [[u, version[str(u)], 1] for u in (12, 46)]
+        assert row["clock"] == [credit[k] for k in ("12", "27", "207")]
+        assert credit["12"] == at
+        word = C["entries"](chart, row["books"], 12)
+        # In the early trial an additional receipt from 25 follows the one from 5.
+        assert word[:6] == [-27]+signature[:5]
+        start = word.index(27)
+        stop = word.index(27, start+1)
+        assert sum(u > 0 for u in word[:stop+1]) == delta
+        assert sum(u < 0 for u in word[start:stop]) == jobs
+        compare(chart, row["books"], homes, aim)
+        advance(row["books"])
 
 
 def main():
     chart, homes = calibration()
     launches(chart, homes)
+    serial()
     print("Consecutive 27 to 12 payments span 4, 5 and 6 standard returns.")
 
 

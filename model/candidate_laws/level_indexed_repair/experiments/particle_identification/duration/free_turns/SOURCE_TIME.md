@@ -32,4 +32,6 @@ Subtract the first arrival from 27 at 12. The source makes five round trips. The
 
 Allow the preceding payer to affect the next delay at a station. The retained calibration has no single receipt from 12 at 5 followed by a single issue to 0, and no single receipt from 27 at 46 followed by a single issue to 27. Either term can then change without affecting any retained calibration equation. The actual joint return supplies information missing from that enlarged calibration. A recurrence of these same local conditions in an independent comparison would test transfer.
 
+A [separate comparison](PAYER.md) uses additional purchases to cover the missing payers. It also removes the need to date a whole intake at once.
+
 Even exact equality of total delays leaves travel and processing [indistinguishable](../../../collective_current/flight_clocks/contact_clocks/widths/wire/FLIGHT.md). No independent proper clock, species assignment or rest mass follows from a job price and this comparison.
