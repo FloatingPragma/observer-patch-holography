@@ -1,0 +1,16 @@
+# Can opposite paid drives give a common signed unit at D and N?
+
+**2a and 2b.** Use the weighed Level 202 B flight and the previous three-worker exchange. Add its original donor D=32674318 and receiving buyer N=32674335 to the working homes B=32674330, I=32674315 and J=32674325. Exterior payees hold all incoming jobs. Match the workers' initial doors and top up the vacant B on every copy. Warm a blank working pickup to a recurrent opening before buying repeated drive periods. Record signed issues and receipts throughout. Use both inlet priorities, both worker service orders, and collars three and five.
+
+Build two reversible source programmes with funding only at I,J,D,N. Each row gives the positive minus negative funding at those four sites. A negative number means positive grants on the *other* copy. Each exposure has equal total fresh funding on the two copies. Compare 141 identical programmes on each restored batch. A worker counts its completed three-door turns on its own signed pages. Divide the difference between the two drives by 141. Reverse the drive by exchanging the incoming funding schedules.
+
+| Programme | I | J | D | N | Grants per arm |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| A | 22 | −19 | −5 | 2 | 24 |
+| B | 27 | −28 | −4 | 5 | 32 |
+
+The full-turn balance predicts that D and N each read +1 under A and +2 under B. The independently held B worker should read +1 under both. Thus normalized to either independent unit standard, a common observer compares one and one half at **the same resting address**, using actual paid drive differences. The programme is held fixed when the weighed travelling single, a directly funded replacement or an empty B supplies the test product.
+
+Check the reciprocal measurement on the original single catch. Use the previously observed payees X=32674404, Y=32674418, T=32674317 and K=32674328 as the four pickup ends adjacent to I,J,D,N respectively. Their signed weights are the four drive numbers in the corresponding row. The other exterior receivers have gain zero. At each worker independently buy its next issue before and after the capture clears. Add to the signed receiving counts the change in ready-door value fixed by the *independent driven* full-turn calibration. The flight's caught work should have the same readings as the direct replacement and the blank should give zero. The original D→I→B paid guide changes must account for zero on A and one raw unit on B, i.e. half on B after normalization.
+
+**Check for an actual interaction.** On a second opening include the received single or the matched blank together with either direction of the full drive. Record every directed payment. Compare the extra contact counts caused by that single between the two funding directions. With complete working-door restoration on the blank, ordinary payment conservation predicts identical marginal counts in both directions, even when the bookings are simultaneous. A nonzero mixed response would distinguish a physical interaction in these counts from the reciprocal calibration. Keep any failure of restoration or any changed marginal. The test concerns the actual paid drives and products. Electric coupling and the independence of the electric drive at the two standards and at the captured product are physical hypotheses.
