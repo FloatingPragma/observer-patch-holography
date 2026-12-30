@@ -11,11 +11,31 @@ far = m["FAR"]
 load = m["load"]
 
 
+def length_bounds(squares):
+    lo = hi = Q(0)
+    for q in squares:
+        a, b = m["root"](q)
+        assert 0 <= a < b and a * a <= q < b * b
+        lo += a
+        hi += b
+    return lo, hi
+
+
 def guides():
     data = load(HERE / "labels.json.gz")
     controls = load(HERE.parent / "service.json.gz")
     phase = load(HERE.parents[1] / "phase.json.gz")
     assert len(data) == 16 and data.keys() == controls.keys()
+    purchases = {
+        f"{sense}/{key}": bids
+        for sense, source in (
+            (1, m["TRAIN"] / "echo/aperture/common.json.gz"),
+            (-1, HERE.parent / "held.json.gz"),
+        )
+        for key, bids in load(source).items()
+    }
+    assert purchases.keys() == data.keys()
+    routes = {}
     count = 0
     for key, row in data.items():
         bare = phase[key]["bare"]
@@ -28,7 +48,11 @@ def guides():
         normal = controls[key]["normal"]["2/0"]
         assert row["0"] == normal
         marks = relay["measure"](normal, path, bare, "normal")
-        assert marks[1950] == (2, (len(path) - 1) // 2)
+        launch, ticks = marks[1950]
+        assert launch == 2 and len(path) - 1 == 2 * ticks
+        bids = purchases[key]
+        assert set(map(int, bids)) == set(path)
+        intervals = 0
         if key == "1/4/2/189":
             assert marks[1950] == (2, 24)
         quiet, _ = relay["L"]["signed"](row["quiet"], False)
@@ -53,10 +77,20 @@ def guides():
                 for _, _, bits in log[v][:j]:
                     prior |= bits
                 if ink == 3:
-                    assert received & ~prior & (2 if i else 1)
+                    bit = 2 if i else 1
+                    assert received & ~prior & bit
+                    if v != 1950:
+                        peer, carried = next(
+                            (w, z) for side, w, z in log[v][j + 1 :] if side == "out"
+                        )
+                        assert peer == path[i + 2] and carried & bit
+                        intervals += 1
                     count += 1
-    assert count == 688
-    print("16 guides, first deliveries with both bits present", count)
+        assert intervals == 2 * ticks - 1
+        routes[key] = (ticks, intervals, *length_bounds(m["squares"](bids, path)))
+    assert count == 688 and sum(row[1] for row in routes.values()) == 672
+    print("16 guides, 688 first deliveries, 672 intervals to the next issue")
+    return routes
 
 
 def train():
@@ -76,6 +110,7 @@ def train():
         (F, 54, B, 54, 4),
         (B, 55, F, 56, 0),
     ]
+    windows = []
     for win in (0, 1):
         prefix = f"{win}/2/three/"
         row = cases[prefix + "prompt"]
@@ -95,55 +130,79 @@ def train():
         assert words[F][44] == words[F][56] == -P
         assert words[F][:45].count(-P) == 8 and words[F][:57].count(-P) == 10
         assert row["authored"] == [[F, 1, 45], [R, 4, 46], [F, 2, 57], [R, 8, 58]]
-        total = Q(0)
+        squares = []
+        waits = []
         last, n = F, 45
-        for u, i, v, j, bit in chain:
+        for leg, (u, i, v, j, bit) in enumerate(chain):
             assert last == u and n < i
             dest, z = events[u][i - 1]
             assert dest == v and events[v][j - 1] == (-u, z)
             assert words[u][:i].count(v) == words[v][:j].count(-u)
+            prior = 0
+            for _, bits in events[v][: j - 1]:
+                prior |= bits
+            for author, bits, after in row["authored"]:
+                if author == v and after < j:
+                    prior |= bits
+            fresh = z & ~prior
             if bit:
-                assert z & bit
-                assert not any(b & bit for _, b in events[v][: j - 1])
-                assert not any(
-                    a == v and k < j and b & bit for a, b, k in row["authored"]
+                assert fresh & bit
+                squares.append(ds[u, v])
+                k, peer, carried = next(
+                    (k, w, bits)
+                    for k, (w, bits) in enumerate(events[v][j:], j + 1)
+                    if w > 0
                 )
-                total += m["root"](ds[u, v])[0]
+                sender, departure = chain[leg + 1][:2]
+                assert sender == v and k <= departure and carried & bit
+                waits.append((v, j, k, peer, departure))
+            else:
+                assert not fresh
             last, n = v, j
         assert (last, n) == (F, 56)
-        assert total > Q(4084, 1000) and 2 / total < Q(48965, 100000)
-        print(
-            "window",
-            win,
-            "minimum distance",
-            float(total),
-            "maximum conversion",
-            float(2 / total),
-        )
+        assert waits == [
+            (R, 46, 47, U, 47),
+            (U, 45, 47, 63116, 48),
+            (V, 48, 50, 62725, 52),
+            (F, 53, 54, B, 54),
+            (B, 54, 55, F, 55),
+        ]
+        lo, hi = length_bounds(squares)
+        assert lo > Q(4084, 1000) and 2 / lo < Q(48965, 100000)
+        print("window", win, "five deliveries, K >=", float(lo), "g <", float(2 / lo))
+        windows.append((lo, hi))
+    return windows
 
 
-def long_return():
-    key = "4/2/189"
-    route = m["LOCAL"]["R"]["free_path"](
-        load(HERE.parents[1] / "phase.json.gz")["1/" + key]["bare"], 1950
-    )
-    purchases = load(m["TRAIN"] / "echo/aperture/common.json.gz")[key]
-    a, b = m["path_bounds"](purchases, route)
-    assert len(route) == 49 and b < Q(39045, 1000)
-    assert 23 / b > Q(589, 1000)
-    assert 23 - Q(48965, 100000) * b > Q(388, 100)
-    print(
-        "long guide total",
-        float(a),
-        float(b),
-        "lower conversion without service",
-        float(23 / b),
-    )
+def compare(windows, routes):
+    # With a common mean, gK + 5s < 2 gives gL + ms < 2 max(L/K, m/5).
+    # At equal periods, the fraction of time outside gL exceeds 1 - 2L/[K(t-1)].
+    for win, (klo, khi) in enumerate(windows):
+        g, wait = Q(1, 200), Q(49, 100)
+        assert g * khi + 4 * wait < 2
+        shares = []
+        for key, (ticks, intervals, lo, hi) in routes.items():
+            lower = ticks - 1
+            ceiling = 2 * max(hi / klo, Q(intervals, 5))
+            assert ceiling < lower and 2 * hi < klo * lower
+            factor = Q(5 * lower, 2 * intervals)
+            share = 1 - 2 * hi / (klo * lower)
+            assert factor >= Q(45, 37) and share > Q(1595, 10000)
+            shares.append(share)
+            if ticks == 24:
+                assert factor == Q(115, 94)
+            if key == "1/4/2/189":
+                assert ceiling / lower < Q(83122, 100000) and share > Q(1687, 10000)
+                assert hi < Q(39045, 1000) and lower / hi > Q(589, 1000)
+                assert lower - 2 * hi / klo > Q(388, 100)
+                print(key, "r <", float(ceiling / lower), "share >", float(share))
+            # Strictly inside the guide's endpoint bounds with only four train waits.
+            handling = intervals * wait
+            assert lower < g * lo + handling <= g * hi + handling < ticks + 1
+        print("window", win, "all 16 service shares above", float(min(shares)))
 
 
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions.")
-    guides()
-    train()
-    long_return()
+    compare(train(), guides())
