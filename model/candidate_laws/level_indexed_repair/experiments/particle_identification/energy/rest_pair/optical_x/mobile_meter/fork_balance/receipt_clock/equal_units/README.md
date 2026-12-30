@@ -11,3 +11,5 @@ Label the Z windows by their starting index j. At each of those same dates, the 
 The earlier experiment independently priced the same two positive inputs on the eight-worker signed apparatus. It also showed that Z can pay a job that the enrolled phase panel cannot see. Testing the clock’s common calibration with these two positive standards therefore matters before using a clock angle to infer a particle's charge. [Paid standards](../../../single_redemption/README.md) · [Z’s held purchase](../../../receipt_phase/panel/README.md)
 
 The [locally triggered two-purchase experiment](two_buyers/README.md) separates the positive pair of single-input references from the neutral pair by total cost, and tests precisely where that classification stops working on mixtures.
+
+With [two clocks and two spending stations](batch_meter/README.md), a second apparatus can recover that missing information for every batch of the eight stock sources under the transferred calibration.
