@@ -1,0 +1,18 @@
+# What E hears when C is a beacon
+
+C sends E a pulse every **15 marks of C’s own clock**. Move one resting unit to C and later take it away. E hears all 21 pulses, **15 E marks apart** throughout. On the same contact the [earlier echo experiment](../crossover/README.md) gave spacings of 9 and 21. There C had to wait to fund its answer. Here C pays for its own emissions. E makes no outgoing payment. [Protocol](PLAN.md) · [Both native recordings](books.json.gz)
+
+| Instrument | What changes between the seventh and eighth pulses? | E marks between arrivals 7 and 8 | E marks between arrivals 14 and 15 |
+|---|---|---:|---:|
+| C beacon, E listening | C receives the resting unit, then returns it before pulse 15 | 15 | 15 |
+| C beacon, E listening | C gives up the unit, then gets it back | 15 | 15 |
+| C beacon, E listening | The unit stays at the idle station | 15 | 15 |
+| C beacon, E motor temporarily unfunded | C receives the unit. E’s motor exhausts its initial fuel and restarts when E receives pulse 8 | 9 | 15 |
+
+**A control E can detect.** In the last trial C’s seventh and eighth issues follow its marks 93 and 108. The corresponding arrivals follow E’s marks 93 and 102. E receives the eighth pulse on its local entry 110 after its motor has delivered all 102 initially purchased marks. The motor resumes upon that receipt. All later arrival spacings return to 15. With the motor fully funded, the signed books of *every* participant agree word for word across all three source placements. The independently measured price of C’s next payment changes between two grants when vacant and one when occupied. With C’s transmit funding withheld, both clocks keep marking and E receives zero science pulses.
+
+**How a shot works.** C and E receive local marks from separate, prepaid three-door motors. At its marks 3, 18, …, 303, C is given four units. On its next ordinary visit it pays all three doors, including the enrolled contact to E. The detector withdraws the three delivered units and one residual at C. C’s resident, next payee and next-payment price are restored after every shot. Each bilateral science ticket can be paired by its door, absolute local ordinal and tag in the two signed journals. The protocol buys one direction of the route. Each source switch is triggered on C’s clock. The observations stop at C mark 313, when E has 312 marks with its motor fully funded. [Native acquisition](acquire.py)
+
+**Which 300 marks?** Across the first and last pulses C measures 300 marks between *issues* and E measures 300 between *arrivals* with the motor fully funded. If E asks how many of its marks occurred between the two *C issues*, every integer from **0 to 303** fits the signed causal order. C can send to E, but E never sends anything back that can tell C how far E’s clock has progressed. The reader checks the order constraints and constructs complete orderings for the endpoints. Moving between two admissible orderings by adjacent swaps of unrelated events changes the enclosed count by at most one at a time. Every intervening integer is attainable. In the [reciprocal experiment](../README.md), two replies and the outward tickets limit the analogous count to **299, 300 or 301**. This one-way measurement distinguishes C’s wait from E’s fuel interruption on this apparatus. Physical clock periods, proper delays and source-distance dependence still require an independent calibration.
+
+Run `python -IBS read.py` to verify all signed tickets, all pulse spacings, the motor interruption and the attainable counts. In the reference simulator environment `python -IB acquire.py` reproduces the archive on collars 14 and 18.

@@ -14,7 +14,7 @@ load = PARENT["load"]
 RING = (788060, 788051, 788054, 788053, 788058, 788063, 788060)
 
 
-def capture(width, held, matched=False):
+def capture(width, held, matched=False, prepared=None):
     from continuation import reserve, advance_reserved
 
     archive = load(HERE.parents[1] / "books.json.gz")[str(width)]
@@ -103,6 +103,9 @@ def capture(width, held, matched=False):
             ready = {str(h): offers(start, h) for h in [c, *wanted]}
             assert all(ready[str(h)][:2] == (1, dest) for h, dest in wanted.items())
             assert ready[str(c)][:2] == (1, ring[1])
+            if prepared is not None:
+                output[mode] = prepared(start, ring, loc, register, words, clock, bids)
+                continue
             trial = output[mode] = {"guide": guide, "ready": ready, "sources": {}}
             for resident in (False, True):
                 original = reserve(start, [])

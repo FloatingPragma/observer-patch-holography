@@ -1,0 +1,7 @@
+# Can Z measure the writers’ joint entropy using only dates?
+
+Freeze before extending W beyond grant 144. Continue its ordinary and early-peer preparations for 48 further grants each. Keep the existing selection of adjacent driver tickets, original and reversed exposures of A and B, the named acknowledgement and both-late control. Split at 168 without an overlapping ticket pair across the split. Retain the new driver and writer/receiver books.
+
+For each early/early window let Q be the fraction of ordered pairs of Z acknowledgement dates (sampling its finite list twice with replacement) with the same parity. Predict a writer entropy of ln 2 + h((1 + sqrt(2Q−1))/2) from this number alone. Compare with the four outcome frequencies that A and B actually recorded. Use unpaired original exposures and both-late controls to test the assumption that each parity class contains two equally probable writer words. For the unpaired originals the prediction is an upper bound. For the late control the meter should overestimate by ln 2.
+
+For the four published symmetric reference ensembles, test whether a fixed mean area from at most three independent specimens could match the required entropy derivative around all four at once, allowing any single area normalization. Distinguish a probability measured from a finite list from a physical area, and mathematical mixing from a native distribution over universes.

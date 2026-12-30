@@ -1,0 +1,7 @@
+# A transmitter at C and a listener at E
+
+Keep the crossover mount, the two local three-door clock motors, the reciprocal contact and the 21 launches at marks 3, 18, …, 303. Use C's own motor receipts to trigger launches. Supply four units at C per shot. In the very next ordinary visit C can pay all three of its doors whether it began with zero or one unit. Retire the three outputs and withdraw one unit at C. Check the local price and door after every shot. E listens throughout and spends none of its receipts.
+
+Move the resting unit from the idle site to C and back between shots 7/8 and 14/15. Reverse that order on a second copy. Leave it parked on a third. Record both ends of every payment and the stock measurement before and after each switch. Do the two pulse intervals across the source changes still appear as 9 and 21 marks at E? If the earlier changes came from C's wait for sufficient funding, direct emission should remove both. Any persistent change at E for unchanged emission spacing would distinguish this instrument from that forecast. Withhold all C pulses on a fourth copy to test for a background signal.
+
+For a sensitivity control, buy only 102 turns initially for E's motor. Refill it upon the eighth pulse received at E. Keep C's motor running. This should shorten the interval the receiver records even though C issues regularly and the source follows the same switches. Read off the actual spacing from the journals. Repeat at collar widths 14 and 18. Every time in this protocol is a count of an observer's local receipts.

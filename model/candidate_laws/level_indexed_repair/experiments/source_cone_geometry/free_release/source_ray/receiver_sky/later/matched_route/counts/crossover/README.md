@@ -17,3 +17,5 @@ If E compared only the spacing of the returns with its emission cadence, its two
 **Control for handling the resident.** On a supplemental copy C stays vacant. The apparatus withdraws and returns the idle site's unit before each switching deadline. The two crossover arms and this control each use three admissions and two withdrawals of the preparation unit. The sham has one intervening mark with the unit withdrawn before each replacement. Its complete issued and received words, instrument retirements and all 21 science exchanges reproduce the undisturbed parked control. Neither change in pulse spacing occurs. [Handling control](reparked.json.gz)
 
 Run `python -IBS read.py` to verify the clock comparisons. In the reference simulator environment run `python -IB acquire.py` and `python -IB acquire.py --repark` to reproduce both archives.
+
+A [direct beacon at C](../one_way/README.md) measures the outgoing cadence without waiting for E's request. [Exact travel-time bounds](transit/README.md) give the full set of constant directional travel times compatible with the original signed echoes.

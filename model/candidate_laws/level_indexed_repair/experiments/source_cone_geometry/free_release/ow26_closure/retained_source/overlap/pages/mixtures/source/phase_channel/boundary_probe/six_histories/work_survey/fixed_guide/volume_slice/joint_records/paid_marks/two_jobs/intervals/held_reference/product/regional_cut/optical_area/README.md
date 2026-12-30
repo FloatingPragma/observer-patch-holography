@@ -20,3 +20,5 @@ The values displayed also hold on a **single untouched continuation with no addi
 The physical question left for excess gravity is which independently calibrated proper boundary and volume, and which physical stationary reference, describe these same agreed records. A source-label-blind, single-run mean area would need a change of at least one of the tested assumptions to compensate these equal entropy gains about both references. Nothing here assigns a galaxy’s mass or gravitational deflection to an optical return.
 
 [Acquisition plan](PLAN.md) · [Frozen held prediction](HELD.md) · [96-grant books](books.json.gz) · [48-grant books](held.json.gz). Use `python3 -ISB read.py` for the independent readout, and in the simulator environment `python -IB acquire.py` and `python -IB acquire.py --held` to regenerate both native acquisitions. Run `lake env lean /absolute/path/to/Boundary.lean` from the RER Lean project for the finite implications.
+
+On [112 new specimens](entropy_meter/README.md), Z and one neighbour recover both writers at unequal frequencies. Four measured references also constrain which boundary readings could make a common entropy balance stationary.
