@@ -65,9 +65,26 @@ Walk A uses consecutive issues at 63159, 63201 and 63203. Equal flight preserves
 * Half of A, half of F, G and H give 18m + 4t ≤ 1. Hence m ≤ 1/22. The ordinary witnesses attain it.
 * With an even reply, 1945's entries 2 and 5 must enclose the outgoing pilot trip, two local gaps at 1950, the reply trip and one more local gap at 1945. Including entry 1 gives 2y₀ ≥ 2t + 4m by F. Substitution in E gives 11m + 5t ≤ 2/3. Hence **m ≤ 1/24**. Both settings attain the bound. The return must use the second of 1950's three issues for this argument.
 
+### How much time can the same records leave open?
+
+At 62737 take three successive arrivals from 62742, 62832 and 63112. Under the maximum separation rule above, the first gap can take **every value from 125/96 to 135/96 pilot periods**. The second is exactly 3/24. This is a range of compatible calibrations for a specified instrument design. It gives no error bar on physical proper time.
+
+Measure dates in twenty-fourths of a pilot period. At m = 1 the active bound forces t = 1. The reply gives y₀ ≥ 3 and E gives y₀ ≤ 3. Walk A then requires x₀ ≥ 67/2. Two more closed walks from the [clock reader](count_clock.py) bound the first gap y₁. Each difference is at most −1.
+
+| Walk | Sum in these units | Bound |
+| --- | --- | ---: |
+| LOW | 15 + x₀ − 2y₁ | −14 |
+| HIGH | −118 + x₀ + 2y₁ | −17 |
+
+Thus 125/4 ≤ y₁ ≤ 135/4. Both endpoints work with x₀ = 67/2, x₁ = 85/2. The [reply reader](active.py) checks both assignments against every payment on the dense and irregular runs. Mixing the two dates of each event with the same fraction preserves every linear constraint, including the minimum gap. Every intermediate value therefore works too.
+
+The two successive gaps have a ratio between 125/12 and 135/12. An independent comparison at this one home could test whether the first gap lasts at least eleven times the second. It would separate the endpoints without synchronizing with another home. Repeating the existing reply schedule or relabelling the same payments cannot supply that comparison. Even an exact ratio would still need an independent link to proper time.
+
 ### The one-bit alternative
 
 Give fraction p of the two periods to first receipts after an issue, divided equally, and the rest equally to all receipts. At homes without starts use equal shares. With common transit this fails A since x₀ = 1 − p. With individual transits at least t, **every** 0 < p < 1 and 0 < t < p/2 fits. At 62737 the interval from hearing 63112 to next hearing 62742 is (2+p)/3. Inside it fit two flights and the interval at 62742 from hearing 62737 to hearing 62739, of length 2(1−p)/3. Strict order gives 2t < p. Zero bonus fails, and p = 1 ties adjacent receipts. The [floor reader](intake.py) verifies the three closed triangle vertices allowing ties and a strict interior point. Mixing a small positive share of the latter with the vertices supplies every interior point.
+
+The [larger clock survey](survey/README.md) adds paid marks at the passive receivers and changes the order of the incoming payments. It tests a different timing class.
 
 ### Replay
 

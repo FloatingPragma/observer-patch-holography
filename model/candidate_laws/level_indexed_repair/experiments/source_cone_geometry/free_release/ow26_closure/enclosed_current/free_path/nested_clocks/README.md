@@ -4,6 +4,8 @@
 
 This is level-indexed repair v0.1, bounded Level 202, seed 2026. The final law remains open. [Plan](PLAN.md) · [Frozen routes](predictions.json.gz) · [Settled books](flights.json.gz) · [Order reader](read.py)
 
+With a [separate instrument](local/README.md), each observer reads the order of the four events from its own marked receipts on all 43 releases with both intervals complete.
+
 ## 2a · What the two observers receive
 
 Use the [free-release preparation](../README.md). Let observer 3 spend a pulse of 96 grants. After settlement, on separate copies, release one grant at 8 or 9. Both launches give the following complete local books after the common preparation.

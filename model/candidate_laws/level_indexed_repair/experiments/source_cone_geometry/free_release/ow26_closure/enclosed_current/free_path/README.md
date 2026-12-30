@@ -1,5 +1,7 @@
 # Predicting a freely released probe from a measured source pulse
 
+[Local clocks on these routes](return_clock/README.md) · Two slower instruments resolve returns that look identical to the launcher without a clock.
+
 At Level 202, station 2 can release one grant after station 5 has paid a pulse of 96. The total number of payments between each pair of stations allows two possible first receivers, 1 and 9. Before launch a separate buyer measured which door pays first. Combining that reading with the source receipts predicted **1 first, then 13 more transfers, ending at 64**. The held books record exactly that flight on opening 2026. [Frozen forecasts](forecasts.json.gz) · [Held books](held.json.gz)
 
 The same two independent procedures predicted **all 4,819 transfers in 192 flights**. We used complete Levels 2 and 3 and a bounded Level 202 patch, each with two initial door settings. Each opening has four source positions, two pulse sizes and four launch positions. Both service enumerations gave identical held books. The detector read each issue and its matching receipt on the two participants' local records. A collector has no journal and is identified only by the last working payer's exit door.

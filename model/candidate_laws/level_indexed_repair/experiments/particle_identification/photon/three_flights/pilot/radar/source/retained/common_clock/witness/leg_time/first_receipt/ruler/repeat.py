@@ -1,6 +1,7 @@
 """Acquire repeated direct passages and reports timed at observers 1945 and 1950."""
 
 from collections import Counter
+from dataclasses import replace
 import json
 import gzip
 from pathlib import Path
@@ -28,17 +29,38 @@ def trial(
     pairs=False,
     sector=4,
     target=1603,
+    extra_drives=None,
+    report_selection=None,
+    inlet_orders=None,
 ):
     settings, arm, base, loc = opening(width, sector, target)
     net = set(arm) | {63201}
     selected = (1, 2, n + 1, n + 2) if pairs else (1, n + 1)
     assert not (pairs and dense)
+    if report_selection is not None:
+        assert not (dense or pairs or late)
+        selected = tuple(report_selection)
+        assert selected and tuple(sorted(set(selected))) == selected
+        assert selected[0] >= 1 and selected[-1] <= n+2
+    if inlet_orders:
+        assert not base.credit.any() and not base.debit.any()
+        priority = base.a.priority.copy()
+        for u, order in inlet_orders.items():
+            assert sorted(order) == [0, 1, 2] and min(priority[loc[u]]) >= 0
+            priority[loc[u]] = priority[loc[u], list(order)]
+        base = type(base)(replace(base.a, priority=priority)).advance()
+        assert not base.credit.any() and not base.debit.any()
     names = {i: k for k, i in loc.items()}
     next_hop = {63201: arm[0], **dict(zip(arm, (*arm[1:], 1945), strict=True))}
     previous = {63201: P, **dict(zip(arm, (63201, *arm[:-1]), strict=True))}
     # The paid conditions and collections all use local entry ordinals.
     guide = lab["GUIDE"]
     durations = {1945: 207 + 2 * n + 7, 1930: 36, 422: 36}
+    for u, count in (extra_drives or {}).items():
+        # An independently driven receiver collects every outgoing deposit.
+        assert u not in durations and u not in settings and u not in net and u != 1950
+        assert isinstance(count, int) and count > 0
+        durations[u] = count
     grants = {u: 1 + 3 * q - int(base.stock[loc[u]]) for u, q in durations.items()}
     init = {u: q - 1 for u, (q, _) in settings.items() if q > 1}
     install = grants | init | {1950: 1}
@@ -126,6 +148,10 @@ def trial(
                     reply_count += int(j == 0)
                     keep = False
                 elif u in durations:
+                    # The native drain already booked this deposit.
+                    if extra_drives and u in extra_drives and not bk.a.active[loc[v]]:
+                        assert bk.a.near[i, chart(u).index(v)] == bk.a.sink
+                        continue
                     keep = False
                 elif u in helpers:
                     keep = v == helpers[u]

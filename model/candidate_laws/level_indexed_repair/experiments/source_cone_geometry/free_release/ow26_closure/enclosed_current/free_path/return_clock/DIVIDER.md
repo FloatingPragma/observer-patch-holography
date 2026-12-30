@@ -1,0 +1,11 @@
+# Can another clock resolve the same source contrast?
+
+**2a and 2b.** Run level-indexed repair v0.1. The final law remains open. Select the largest absolute clock contrast on moving a fixed-strength source in the [free return panel](PLAN.md), keeping the seed, level, launching address, reader and clock address unchanged. This selection uses known readings. On bounded Level 202 seed 2026 station 2 pays 9, hears back from 9 and pays 11 on both preparations. With 96 grants at 3 the clock paid 43 marks from release to return. With 96 at 7 it paid one. The long journey crosses 86 contacts before returning, the short one two.
+
+## Hold the installation fixed and change its rate
+
+First keep only the driver at 1 on each preparation. Give it 300 grants and collect all its deliveries. Compare this with two new devices whose driving stations are 4 and 6 separately. In either case give the driver 300 grants after source clearance. Collect its exterior payments but keep its payments to 1. Leave 1 to pay by ordinary service, with no grants there. Collect all payments from 1. Both candidate drivers have one resident, as does 1. No pulses are programmed after starting the motor. The apparatus releases one science grant at 2 on receipt of its second mark from 1. Repeat on the seventh and on the thirteenth as phase controls. Retain the drive-only records.
+
+Predict 100 marks from the direct drive. In either replacement 1 should receive 100 single credits at its driving door and pay 100 times in total. The initial pointing may change the first mark and leave either 33 or 34 marks. The gap between marks should always cost exactly three driving credits at 1.
+
+Station 2 must recover the same three science entries. Before the returning payment, including any clock payment ranked ahead of it but excluding the trigger, predict 43 versus one mark on the direct clock and **14 versus zero** on each replacement. The return through 9 may arrive between marks on the slower device. The receiving order at 2 gives the door from 1 priority over 9. Consult just the book at 2 for the classification. Match all transfers independently. Check the original empty-clock release, a motor without a release and reversed service. Keep changed routing distinct from slower propagation on the same route.
