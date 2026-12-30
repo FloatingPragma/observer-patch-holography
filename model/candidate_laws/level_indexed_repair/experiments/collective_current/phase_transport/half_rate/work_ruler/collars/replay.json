@@ -1,0 +1,36 @@
+{
+  "id": "finite-survey-boundary",
+  "title": "How far do the three observers’ work purchases reach?",
+  "rows": ["OW-30"],
+  "preparation": "Keep the three phase readers’ original stripe and buy 96 or 192 extra jobs independently at each reader. Move the artificial edge outward on the same Level 202 screen.",
+  "scope": "Finite-dose work on a prepared screen with a quiet exterior. The measured prices can be checked from each receiver’s signed books. Converting them to physical distances needs an independent calibration.",
+  "frames": [
+    {
+      "label": "Test the apparent equal spacing",
+      "substrate": "Start with the central phase reader and the observers four paid steps away on either side.",
+      "observer": "At 192 grants the two sides give equal squared work prices on the radius-28 chart. Enlarge the chart to radius 50 and the same purchases distinguish the sides.",
+      "clock": "The first and third clock receipts at 65180 identify the original survey cuts. The purchase is read after local traffic clears.",
+      "reading": "The apparent equality of the sides depends on where the survey stops.",
+      "values": [{"label":"Radius 28, left / right","value":"750 / 750"},{"label":"Radius 50, left / right","value":"754 / 747"},{"label":"Price denominator","value":"576"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Watch the last payment at the edge",
+      "substrate": "Keep every outside working station quiet until it receives an actual payment.",
+      "observer": "At radius 96 one to three payments still leave through the artificial edge. At radius 150 all seven purchases, including the blank, end at genuine collectors. The furthest issuing station is 105 contacts from the chart centre.",
+      "clock": "These are actual paid contacts and local settled accounts. The shell number counts neighbouring links.",
+      "reading": "On this opening the unvisited remainder of the sphere can be restored without changing any reading.",
+      "values": [{"label":"Absolute artificial exits at 150","value":"0 of all payments"},{"label":"Furthest issue at dose 96","value":"shell 97"},{"label":"Furthest at dose 192","value":"shell 105"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Compare all three prices",
+      "substrate": "Have each observer buy 192 grants on an independent copy, with a separate zero-grant reference.",
+      "observer": "65266, 65180 and 64128 confirm one another’s incident payments. Their squared work prices have numerators 755 for the left pair, 747 for the right pair and 962 for the outer pair, all over 576.",
+      "clock": "A second radius-220 mounting gives the same complete accounts; ordered tickets at the three observers check the final prices.",
+      "reading": "This fixes the three work readings for the quiet full-screen preparation. Physical length per unit of work remains to be measured.",
+      "values": [{"label":"Left / right at 96 grants","value":"379 / 378, over 288"},{"label":"Left / right at 192 grants","value":"755 / 747, over 576"},{"label":"Outer pair at 192 grants","value":"962 / 576"}],
+      "evidence": "README.md"
+    }
+  ]
+}

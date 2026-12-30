@@ -34,3 +34,5 @@ $$d^2=\frac{4ab-(a+b-c)^2}{4(2a+2b-c)}>0.$$
 For equal sides that direction is the outer chord, giving $d^2=c/4$. On the larger Level 202 collar the held 192-grant triangle gives $d^2=1953479/4693248$ in squared work units. A wave constant transverse to that direction can take exactly the same enrolled sample values as the three-mode comparison. The instrument therefore supplies spatial constraints while leaving frequency aliases and the identification of a propagating matter phase open. Phase samples use the enrolled ordinal correspondence on the three local clocks.
 
 Run `python3 -IBS read.py` to audit all charts and projections. With the reference Python environment, `python3 -IB acquire.py` and `python3 -IB acquire.py --complement` reproduce the original and complementary purchases. [Native acquisition](acquire.py)
+
+[Widening the same preparation](collars/README.md) gives enough room for the full 96- and 192-grant surveys to clear without a payment reaching an artificial edge.
