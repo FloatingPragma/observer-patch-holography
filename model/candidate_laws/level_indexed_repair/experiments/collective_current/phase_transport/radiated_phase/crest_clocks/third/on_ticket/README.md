@@ -54,6 +54,8 @@ In the [unmarked books](survey.json.gz), the spacings first differ at **F entry 
 
 Consequently any fixed area and volume computed solely from those six lengths are constant on this menu. Change the short fraction p around 1/4. The shared information derivative is log(3) nats per unit p, while the area derivative is zero. **No finite area coefficient cancels that change.** At equal weights the derivative vanishes and gives no such test. This excludes using that source information and that work area together in an exact stationary balance for this variation. The [gravity implication](../../../../../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean) needs the entropy and proper area of the same physical ball at fixed volume on an admissible variation. The mixing weights are supplied, and neither equilibrium nor that identification follows here. No gravitational acceleration or coupling is inferred.
 
+The [joint clock and wait test](waits/README.md) adds the observed buyer loop and compares the same travel conversion against the trips at 1950. Fitting one wait per laboratory leaves the travel conversion undetermined by those trip totals.
+
 ### Reproduce
 
 Run `python3 -IBS read.py` and `python3 -IBS common.py`. In the law's NumPy environment run `python -IB` on each of [acquire.py](acquire.py), [survey.py](survey.py), [transfer.py](transfer.py), [aperture.py](aperture.py) and [the buyer](../buyer/acquire.py) to compare native output with the stored records. The paired trials establish clock and detector prerequisites for OW-03 and OW-29 and test one proposed premise for OW-26.
