@@ -87,6 +87,42 @@
         {"label": "Time at relays with transferable pilots", "value": ">17.66% of elapsed time"}
       ],
       "evidence": "RELAY_SHARE.md"
+    },
+    {
+      "label": "Buy a clock comparison before the signal arrives",
+      "substrate": "At its twelfth pilot receipt, 160 pays three grants for a turn on all its doors. One payment reaches 417. The original science signal later crosses the same contact in reverse.",
+      "observer": "160 and 417",
+      "clock": "160 counts receipts from 1601. 417 counts receipts from 422. Compare the dates of their fourteenth marks in one common pilot period.",
+      "reading": "With equal uniform periods, 160’s fourteenth receipt comes later on the first guide and earlier on the second. Removing the six report entries restores every original book and label. A one-percent difference in periods lets the same positive offset fit both.",
+      "values": [
+        {
+          "label": "160 minus 417, negative guide 4/1/1603",
+          "value": "0 to 1 period, exclusive"
+        },
+        {
+          "label": "160 minus 417, negative guide 4/2/189",
+          "value": "−1 to 0 periods, exclusive"
+        }
+      ],
+      "evidence": "MARK_REPORTS.md"
+    },
+    {
+      "label": "Which clock reaches its twelfth receipt first?",
+      "substrate": "At its own twelfth pilot receipt, each observer independently buys a turn. A payment crosses their shared contact in each direction.",
+      "observer": "417 and 160",
+      "clock": "417 counts 422’s payments. 160 counts 1601’s. Each compares its own twelfth and thirteenth receipts.",
+      "reading": "417’s twelfth mark comes first on the first opening. On the second, 160’s comes first. In each case the first sender hears the returning payment before its own thirteenth mark. The same reversal occurs with the science launch withheld. Removing the reports restores all original readings and labels.",
+      "values": [
+        {
+          "label": "Negative guide 4/1/1603",
+          "value": "417’s 12th < 160’s 12th < 417’s 13th"
+        },
+        {
+          "label": "Negative guide 4/2/189",
+          "value": "160’s 12th < 417’s 12th < 160’s 13th"
+        }
+      ],
+      "evidence": "EARLY_REPORTS.md"
     }
   ]
 }

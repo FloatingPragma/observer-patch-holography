@@ -20,6 +20,11 @@ def run():
         assert sha256((HERE / filename).read_bytes()).hexdigest() == digest, filename
     for script in (
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/work_range/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/work_range/dimensions.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/work_range/limit/read.py",
+        "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/work_range/threshold/read.py",
         "../experiments/particle_identification/pair_capture_work/central_source/recurring/pulse_order/read.py",
         "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/source_before_launch/read.py",
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/fork_balance/read.py",
@@ -155,6 +160,10 @@ def run():
         "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/guide_means.py",
         "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/relay_share.py",
         "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/mark14.py",
+        "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/mark_report_read.py",
+        "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/early_report_read.py",
+        "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/report_travel.py",
+        "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/unequal_rates.py",
         "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/received.py",
         "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/receiver_dates.py",
         "../experiments/particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/joint_dates/period_dates.py",
