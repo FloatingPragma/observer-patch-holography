@@ -1,0 +1,66 @@
+{
+  "id": "earned-work-return-clocks",
+  "rows": [
+    "OW-02",
+    "OW-03"
+  ],
+  "title": "How many clock returns can the work from B buy?",
+  "preparation": "Observers N and K receive payments from the original weighed B apparatus. B is then disconnected. N and K alternate, giving up the turn when they pay their partner. The other recipients retain their payments.",
+  "scope": "This converts measured work into a count of two-sided clock exchanges on a specified apparatus. Elapsed proper time and an excitation’s undriven frequency remain open.",
+  "frames": [
+    {
+      "label": "Run two clocks on collected work",
+      "substrate": "After the 5,421-grant discharge, two neighbouring buyers retain 2,584 and 147 new receipts. Their surveyed first doors cost one and three payments respectively to reach the partner.",
+      "observer": "Each buyer records its own payments and the other buyer’s replies. The starter counts completed returns.",
+      "clock": "The two local books supply both dates of each exchange.",
+      "reading": "The measured starting funds and doors predict 73 complete returns from either starting buyer, with no further deposits.",
+      "values": [
+        {
+          "label": "N starts",
+          "value": "73 returns"
+        },
+        {
+          "label": "K starts",
+          "value": "73 returns"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Remove one receipt from K",
+      "substrate": "Park one of K’s 147 earned units before either buyer starts. Repeat both orders with the same ready doors.",
+      "observer": "The buyers compare bilateral payments until the active buyer can no longer pay.",
+      "clock": "The first visit to the partner has its measured cost. Each later visit costs three issues, and each incoming partner payment contributes one unit.",
+      "reading": "Removing one unit changes which clock can close the final exchange. The buyer starting second already receives a payment before its first turn.",
+      "values": [
+        {
+          "label": "N starts · held reading",
+          "value": "73 returns"
+        },
+        {
+          "label": "K starts · held reading",
+          "value": "72 returns"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Buy one return from a single capture",
+      "substrate": "On the ordinary setting the single B capture pays N once. On matched copies, two prior purchases aim K at N. Their payments are set aside before running the clocks.",
+      "observer": "On the aligned copy N pays K on entry 2. K receives on entry 3 and replies on entry 4. N receives that payment on its entry 3.",
+      "clock": "Each endpoint verifies the signed call and answer in its own book.",
+      "reading": "The genuine resting capture and a local replacement each buy one complete exchange after alignment. The blank and the withheld-single control buy none. On the ordinary setting the single reaches K and stops.",
+      "values": [
+        {
+          "label": "Genuine B · ordinary / aligned",
+          "value": "0 / 1 return"
+        },
+        {
+          "label": "Aligned blank / withheld unit",
+          "value": "0 / 0"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}
