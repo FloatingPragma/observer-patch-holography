@@ -32,3 +32,5 @@ The operational frequency is **one cycle per two receipts from the local clock p
 [Buying the same work at each phase](../orbit_work/README.md) tests whether this returning disturbance changes the work available at one observer and over the full route.
 
 [A second clock contact](subclock/README.md) distinguishes all four launch preparations within the first pair of local marks.
+
+[Three translated clocks](spatial/README.md) compare the uniform and alternating spatial patterns. A [separate work ruler](work_ruler/README.md) prices the same three separations on matched copies.

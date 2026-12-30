@@ -1,0 +1,66 @@
+{
+  "id": "three-orbit-phase",
+  "title": "Can three clocks distinguish two wavelengths?",
+  "rows": [
+    "OW-03",
+    "OW-30"
+  ],
+  "preparation": "On four-stripe traffic, pay two contacts early at each of three separated readers to select each sign. Release the preparation and close the receipt books after free settlement.",
+  "scope": "Measured local clock signs on complete Level 5 and two bounded Level 202 openings, with independent local sources. A single freely propagating massive field and its physical clock and length scales remain open.",
+  "frames": [
+    {
+      "label": "Line up three independent clocks",
+      "substrate": "The three translated guides are four working contacts apart, with actual receipts in both directions along both routes.",
+      "observer": "65266, 65180 and 64128 each check whether a companion paid in the intake of their own clock receipt.",
+      "clock": "Each reader starts from its own first post-release payment from the enrolled clock payer.",
+      "reading": "With all three launches in the first phase, the readers record 000, 111, 000 on the bounded Level 202 guide.",
+      "values": [
+        {
+          "label": "Left path",
+          "value": "4 contacts"
+        },
+        {
+          "label": "Right path",
+          "value": "4 contacts"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Reverse both neighbours",
+      "substrate": "Advance the opposite pair of jobs at the two outer sites. Keep the central launch and the three clock contacts fixed.",
+      "observer": "The first three sets of reports become 101, 010, 101. The central observer’s own responses stay 0, 1, 0.",
+      "clock": "The correspondence uses tick ordinals previously enrolled on the uniform launch.",
+      "reading": "The normalized central spatial difference changes from zero to −4. Its temporal difference stays −4 on both preparations.",
+      "values": [
+        {
+          "label": "Uniform spatial difference",
+          "value": "0"
+        },
+        {
+          "label": "Alternating spatial difference",
+          "value": "−4"
+        }
+      ],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Test the sampling ambiguity",
+      "substrate": "Compare the acquired phase records with one independent oscillator per site and with standing modes of one positive-speed comparison equation.",
+      "observer": "Observers get the same eight enrolled three-source sign patterns from both accounts. The frequencies of the comparison modes are in ratio 1 : 3 : 5.",
+      "clock": "On the assumed equal tick interval T, all three comparison modes reverse sign at every enrolled tick.",
+      "reading": "A phase-aligned quarter-tick measurement can distinguish the two pure examples. One spatially tracked, independently weighed mode is still needed for the physical dispersion test.",
+      "values": [
+        {
+          "label": "Level 5 enrolled bits",
+          "value": "864 / 864"
+        },
+        {
+          "label": "Bounded 202 enrolled bits",
+          "value": "1,296 / 1,296"
+        }
+      ],
+      "evidence": "README.md"
+    }
+  ]
+}
