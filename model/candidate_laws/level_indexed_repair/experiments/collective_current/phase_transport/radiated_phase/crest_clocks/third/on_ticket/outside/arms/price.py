@@ -64,8 +64,8 @@ def check_graph(links, repeat):
 
 def check(extended=False):
     original = run_path(str(FLIGHT["FIRST"] / "read.py"))
-    original["train"]()
-    original["long_return"]()
+    # The first-receipt reader checks the long guide's bounds inside compare().
+    original["compare"](original["train"](), original["guides"]())
     upper, guide = Q(305392, 1000000), Q(39045, 1000)
     assert Q(23)/(upper*guide) > Q(1928, 1000)
     assert 23-upper*guide > Q(11075, 1000)
