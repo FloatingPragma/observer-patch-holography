@@ -31,6 +31,7 @@ def run():
         "../experiments/particle_identification/energy/rest_pair/electric_bridge/driven_pickup/neighbour_read.py",
         "../experiments/particle_identification/families/production/two_photons/common_vertex/interior_receipts/third_receipt/read.py",
         "flavour_survival/three_catchers/read.py",
+        "charge/three_arm/return_path/read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/extended_pickup/clock/free_return/recurrence/nearby_clocks/read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/extended_pickup/clock/free_return/recurrence/nearby_clocks/order.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/extended_pickup/clock/free_return/recurrence/nearby_clocks/later.py",
