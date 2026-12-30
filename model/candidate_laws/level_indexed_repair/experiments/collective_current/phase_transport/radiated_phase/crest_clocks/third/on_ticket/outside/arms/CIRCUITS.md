@@ -2,7 +2,7 @@
 
 **No single speed works on any of seven complete Level 0 openings if each station has a fixed handling time and the reciprocal work ruler measures travel.** Changing the number of grants cannot repair that combination. These are tests of level-indexed repair v0.1. The final law and a proper-time calibration remain open.
 
-[Plan](LOOPS.md) · [Native purchases](loop_runs.py) · [Return and price checks](loops.py) · [All positive doses](doses.py) · [First-delivery design](ORDER.md)
+[Plan](LOOPS.md) · [Native purchases](loop_runs.py) · [Return and price checks](loops.py) · [All positive doses](doses.py) · [First deliveries without a fixed delay](PRIORITY.md)
 
 ## 2a · What the 38 observers can compare
 

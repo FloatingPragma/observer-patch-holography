@@ -138,6 +138,17 @@ def test_complete_sphere_work_and_all_doses():
         reader["counts"](sites, books, 96)
 
 
+def test_first_delivery_order_and_outside_doors():
+    reader = run_path(str(HERE / "order.py"))
+    reader["check"]()
+    run_path(str(HERE / "other.py"))["check"]()
+    sites = dict(enumerate(reader["load"]()["mixed"]["trials"][15]))
+    with pytest.raises(AssertionError):
+        reader["first"](sites, "opposed", 15)
+    with pytest.raises(AssertionError):
+        reader["first"](sites, "mixed", 14)
+
+
 def test_live_clocks_and_changed_hands():
     run_path(str(HERE / "beat_read.py"))["check"]()
 

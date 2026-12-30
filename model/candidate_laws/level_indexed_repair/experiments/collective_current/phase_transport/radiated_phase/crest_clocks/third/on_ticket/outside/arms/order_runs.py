@@ -16,8 +16,8 @@ NATIVE = RUN["NATIVE"]
 RING = TEST["RING"]
 
 
-def prepare(order, bits):
-    a = NATIVE["prepare"](level=0, seed=31000, stock=4, placement=1)
+def prepare(order, bits, seed=31000):
+    a = NATIVE["prepare"](level=0, seed=seed, stock=4, placement=1)
     a.mask.fill(0)
     a.sources = list(TEST["BUYERS"])
     for k, u in enumerate(a.sources):
@@ -78,12 +78,38 @@ def capture():
     return json.dumps(result, sort_keys=True, separators=(",", ":")).encode()
 
 
+def decisive():
+    """Direct checks on surviving doses, in addition to the count proof."""
+    for order, seed, doses in (("opposed", 31001, (6,)), ("reversed", 31000, (10, 16))):
+        bank, sites = settle(prepare(order, 15, seed))
+        for q in doses:
+            payments = {str(q): survey(bank, sites, q)}
+            d = TEST["issues"](dict(enumerate(sites)), payments, q)
+            w = TEST["LAB"]["prices"](d, TEST["edges"](), q)
+            gap = -TEST["LAB"]["disagreement"](TEST["PATH"], w)
+            assert gap == {6: 172581218727, 10: -164964315366, 16: -37987848114}[q]
+            print(order, seed, q, gap)
+
+
+def transfer():
+    assert NATIVE["VERSION"] == "level_indexed_repair/0.1"
+    result = []
+    for seed in range(31001, 31009):
+        bank, sites = settle(prepare("opposed", 15, seed))
+        purchases = {str(q): survey(bank, sites, q) for q in (96, 192)}
+        result.append([seed, sites, purchases])
+    return json.dumps(result, sort_keys=True, separators=(",", ":")).encode()
+
+
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
-        raise SystemExit("Enable assertions. Use --record only for a missing archive.")
-    raw = capture()
-    file = TEST["FILE"]
-    if sys.argv[1:]:
+    if not __debug__ or sys.argv[1:] not in ([], ["--record"], ["--other"], ["--other", "--record"]):
+        raise SystemExit("Enable assertions. Use [--other] [--record] to create a missing archive.")
+    other = "--other" in sys.argv
+    if other:
+        decisive()
+    raw = transfer() if other else capture()
+    file = HERE / "other.json.xz" if other else TEST["FILE"]
+    if "--record" in sys.argv:
         with file.open("xb") as dst:
             dst.write(lzma.compress(raw))
     assert lzma.decompress(file.read_bytes()) == raw
