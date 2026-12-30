@@ -79,6 +79,24 @@
         }
       ],
       "evidence": "README.md"
+    },
+    {
+      "label": "Read the complete spectrum on the source counter",
+      "substrate": "Renew the funding and carry forward the last paid door through a full cycle. All doors return to their original positions.",
+      "observer": "Each far buyer reports the launches on which it received a grant.",
+      "clock": "One count per launch at the source.",
+      "reading": "Across a complete period each buyer records 2,254 gaps of 88,226 launches and one of 88,227. The long gap fixes the sidebands of the driven line. A free particle frequency still requires a different measurement.",
+      "values": [
+        {
+          "label": "Shortest repeating record",
+          "value": "198,949,631 launches"
+        },
+        {
+          "label": "Power at bin 2,255, relative to DC",
+          "value": "0.999999999577"
+        }
+      ],
+      "evidence": "README.md#what-spectrum-does-the-buyer-actually-see"
     }
   ]
 }

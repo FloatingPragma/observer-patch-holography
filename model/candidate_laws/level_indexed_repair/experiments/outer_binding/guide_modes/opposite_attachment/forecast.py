@@ -20,7 +20,7 @@ def window(number, gain, lower, upper):
     return ceil((number - upper) / gain), floor((number - 1 - lower) / gain) + 1
 
 
-def forecast(d, source):
+def work_bounds(d, source):
     FLAT["flat_calibration"](d, WORK)
     target = 30 - source
     vector = WORK["solve"]([Q(i == target) for i in range(31)], 6)
@@ -46,6 +46,11 @@ def forecast(d, source):
         upper += max(prefix)
     assert 1 < upper - lower < 1 + gain
     assert ceil(DOSE * gain + lower) == floor(DOSE * gain + upper) == 12
+    return gain, lower, upper
+
+
+def forecast(d, source):
+    gain, lower, upper = work_bounds(d, source)
     return [window(n, gain, lower, upper) for n in range(1, 13)]
 
 

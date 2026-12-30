@@ -39,3 +39,21 @@ The earlier receipts show a regular train on a **driven** source counter. The he
 ### Reproduction
 
 Run `python3 -IBS read.py` to check the forecasts, ordered paths, receipts, pilot controls, late prefix and purchase prices. With the reference NumPy environment run `python3 -IB acquire.py` and `python3 -IB late.py`. The measurement driver calls the unchanged reference `rotor.c` once per launch on the surveyed contacts. With one surplus there is at most one payer, and a vacancy ends its path. Every payee of every reached worker is present in the chart. The full signed service engine independently repeats the first and twelfth arrivals and both late distinguishing shots. The long prefixes also agree in *every directed payment total and closing door* with a single legal batched settlement in which all terminal deposits remain absorbed. [Native launch driver](counter.c) · [Acquisition](acquire.py) · [Late acquisition](late.py)
+
+### What spectrum does the buyer actually see?
+
+Write one for a funded launch that reaches the far attachment and zero for a miss. On each of the four openings this record has **least period D = 198,949,631 source launches**. There are M = 2,255 arrivals per period. Of the cyclic gaps, **2,254 last 88,226 launches and one lasts 88,227**. The four openings give the same power spectrum.
+
+The [finite reconstruction](spectrum.py) checks the complete cycle. Between consecutive work-predicted windows every arrival is excluded. Carrying the doors through that batch and settling each of the one or two candidates separately fixes every hit. At D the workers’ doors all return to their own openings. Renewing the same stocks and continuing the same source therefore repeats the whole binary tape. Any shorter least period would repeat a number of times dividing both D and M. Since D = 88,226 M + 1, these counts are coprime. The gap histogram is checked independently of that divisibility argument.
+
+The Fourier bin k represents k cycles per D launches. Normalize power by M², so the zero-frequency component has power one. Starting immediately after the long gap, the arrivals form a finite geometric sum with step 88,226. At every nonzero bin modulo D the exact normalized power is
+
+`P(k) = [sin(πk/D) / (M sin(π × 88,226 × k/D))]².`
+
+| Bin on the source counter | Normalized power, rounded |
+|---:|---:|
+| 2,254 | 1.284 × 10⁻¹⁰ |
+| 2,255 | 0.999999999577 |
+| 2,256 | 1.286 × 10⁻¹⁰ |
+
+The work bounds also give a frequency prediction without opening the individual arrival words. Relative to a uniform M-point grid, all hit-time offsets fit an interval narrower than two launches. At bin M the phasors lie on one short arc. At either adjacent bin the ideal grid phasors cancel. Using the exact interval width gives power above 0.999999995 at M and below 0.000000005 on both sides. Other harmonics can also be bright. The line belongs to the far buyer's recorded response to repeated funding. To interpret it as a free excitation's frequency or as an energy requires an independent clock calibration and a phase that persists when the source is switched off. Run `python3 -IBS spectrum.py`.

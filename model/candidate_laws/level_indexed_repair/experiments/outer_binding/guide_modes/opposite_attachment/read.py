@@ -128,15 +128,10 @@ def million(d, source, intact, row, windows):
     )
 
 
-def late(d, source, first, row):
-    target, workers = setup(d, source, True)
-    expected = first + 198949631
-    assert expected == first + 2255 * 88226 + 1
-    # Stop two shots before the later arrival. Keeping all terminal deposits
-    # in absorbing collectors lets us settle the prefix by whole turns.
+def counted(d, source, workers, hands, launches):
+    """Settle a batch to held vacancies. Update the working doors in place."""
     load = [0] * (len(d["sites"]) + 1)
-    load[source] = expected - 2
-    hands = d["hands"].copy() + [0]
+    load[source] = launches
     totals = [[0, 0, 0] for _ in load]
     while any(load[u] for u in workers):
         for u in workers:
@@ -148,6 +143,17 @@ def late(d, source, first, row):
                 totals[u][j] += amount
                 load[d["chart"][u][0][j]] += amount
             hands[u] = (hands[u] + tail) % 3
+    return load, totals
+
+
+def late(d, source, first, row):
+    target, workers = setup(d, source, True)
+    expected = first + 198949631
+    assert expected == first + 2255 * 88226 + 1
+    # Stop two shots before the later arrival. Keeping all terminal deposits
+    # in absorbing collectors lets us settle the prefix by whole turns.
+    hands = d["hands"].copy() + [0]
+    load, totals = counted(d, source, workers, hands, expected - 2)
     assert (load[target], hands, totals) == (row["before"], row["hands"], row["totals"])
     assert load[target] == 2255
     for trial, number, price in zip(
