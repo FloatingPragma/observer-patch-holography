@@ -62,6 +62,29 @@ def anchors(ev, delta):
     return out
 
 
+def sharp_bound(ev, marks, short_prompt):
+    """Check the forced bracketing and the anchor phases of the open triangle proof."""
+    f, r = directions(ev)[F], directions(ev)[R]
+
+    def tagged(u, peer, bit):
+        return next(j for j, (d, z) in enumerate(ev[u]) if d == peer and z & bit)
+
+    # With both durations 1/8 the only marked phases are 3,4,5,6 eighths.
+    # A strictly increasing regrading within each F period preserves the order
+    # for all positive outward x, return y with x+y<1. See the proof.
+    phases = {(F, R): 3, (R, -F): 4, (R, F): 5, (F, -R): 6}
+    for (u, j), v in marks.items():
+        assert v % 8 == phases[u, ev[u][j][0]]
+    if short_prompt:
+        ft = [j for j, d in enumerate(f) if d == -P]
+        rt = [j for j, d in enumerate(r) if d == -F]
+        for bit, n in ((1, 8), (2, 10)):
+            assert ft[n - 1] < tagged(F, R, bit)
+            assert rt[n - 1] == tagged(R, -F, bit)
+        assert rt[8] < tagged(R, F, 4)
+        assert tagged(F, -R, 4) < ft[9]
+
+
 def blind(row, wait):
     """Determine the writers from the books without a launch time or source gap."""
     ev = decode(row, row["books"])
@@ -161,6 +184,7 @@ def check():
                     assert plain["books"][u].startswith(
                         raw + price["branches"]["free"]["contacts"][u]
                     )
+                shared = {}
                 for wait in ("prompt", "period"):
                     row = cases[base + wait]
                     assert (
@@ -192,7 +216,26 @@ def check():
                         for t in (1, 2):
                             marks = anchors(ev, t)
                             assert len(marks) == 4 * len(measured)
+                            if t == 1:
+                                for e, date in marks.items():
+                                    # The slower answer may use the next issue
+                                    # in the same R tick. Separate both pins.
+                                    if wait == "period" and date % 8 in (5, 6):
+                                        date += Q(1, 2)
+                                    assert shared.setdefault(e, date) == date
+                                sharp_bound(
+                                    ev,
+                                    marks,
+                                    (gap, arm, wait) == (2, "three", "prompt"),
+                                )
                             assert C["precedences"](directions(ev), panel, marks)[1] > 0
+                if arm != "blank":
+                    assert (
+                        C["precedences"](
+                            directions(decode(plain, untouched)), panel, shared
+                        )[1]
+                        > 0
+                    )
                 # Both outer windows finish with source-independent
                 # work geometry at a fixed dose within each window.
                 chart = {int(u): c for u, c in row["chart"].items()}
