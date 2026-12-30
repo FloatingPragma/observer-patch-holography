@@ -164,7 +164,7 @@ def signed(a, u, book, end, q):
 
 
 def exits(raw):
-    counts, ties = Counter(), {}
+    counts, ties, prefixes, pairs = Counter(), {}, {}, {}
     q = prices["meter"](1, 1)
     assert [q[u] for u in (X, Y, *LINE, 4915, 4913)] == [1]*7 + [2, 0]
     for d, a, books in runs["unpack"](raw, runs["exit_designs"], runs["exit_opening"]):
@@ -172,6 +172,13 @@ def exits(raw):
         lost = predict(books[R], a.near[R])
         rows, use = on_line(a, books)
         payers, jobs, offers = rows[R]
+        # All readings up to the second return match. The third receipt differs.
+        book = books[R]
+        assert prefixes.setdefault((seed, first), book[:77]) == book[:77]
+        i = 75 + len(payers)
+        work = book[i:i+len(jobs)]
+        assert [x & 7 for x in work] == [(first+j) % 3 for j in range(len(jobs))]
+        assert pairs.setdefault((seed, first), work[:2]) == work[:2]
         assert set(a.near[R]) - set(jobs) == ({lost} if lost is not None else set())
         assert (lost is not None) == (name in ("both", "early"))
         before = signed(a, R, books[R], 75, q)

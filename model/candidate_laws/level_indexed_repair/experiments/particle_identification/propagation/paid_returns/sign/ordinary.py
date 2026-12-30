@@ -14,6 +14,7 @@ runs = run_path(str(HERE / "runs.py"))
 native = runs["runs"]
 LINE = runs["LINE"]
 SEEDS = range(108171, 108175)
+FRESH = range(108181, 108183)
 ARCHIVE = HERE / "ordinary.json.gz"
 
 
@@ -25,17 +26,17 @@ def capture(a, reverse):
             {str(u): bank.words(u).tobytes().hex() for u in sites})
 
 
-def acquire():
+def acquire(seeds=SEEDS):
     assert native["VERSION"] == "level_indexed_repair/0.1"
-    for seed in SEEDS:
+    for seed in seeds:
         a = native["prepare"](4, seed=seed)
         sample = capture(a, False)
         assert capture(a, True) == sample
         yield seed, sample
 
 
-def unpack(raw):
-    for (seed, (digest, size, payload)), expected in zip(json.loads(raw), SEEDS, strict=True):
+def unpack(raw, seeds=SEEDS):
+    for (seed, (digest, size, payload)), expected in zip(json.loads(raw), seeds, strict=True):
         assert seed == expected and len(bytes.fromhex(digest)) == 32
         assert 0 < size <= 1_000_000_000
         a = native["prepare"](4, seed=seed)
@@ -116,9 +117,8 @@ def replies(a, books, events, links, u, stop):
     return offered, answers, [links[u, i][0] for i in range(mid, end)]
 
 
-def forecasts(a, books):
+def forecasts(a, books, events, links):
     """Select on u's replies and v's answering offer, without v's later outcomes."""
-    events, links = index(a, books)
     for u in LINE:
         for _, mid, stop, _ in groups(books[u]):
             if stop - mid != 3:
@@ -137,23 +137,44 @@ def forecasts(a, books):
                 yield (u, stop), (v, end), n
 
 
+def guaranteed(books, events, origins, v, end, exclude):
+    """Use only the previous group of V and the payers through those purchases."""
+    start, mid, stop, stock = events[v, end - 1]
+    assert stop == end and stock == 1 and end - mid == 3
+    for j in range(start, mid):
+        u, i = origins[v, j]
+        if u == exclude:
+            continue
+        _, first, last, held = events[u, i]
+        # Independent reconstruction. Read nothing past this payment to v.
+        prefix = books[u][:i + 1]
+        balance = 4 + 2 * sum(w & 7 >= 3 for w in prefix) - len(prefix)
+        more = min(3 - (i + 1 - first), balance - 1)
+        assert i + 1 + more == last and balance - more == held
+        if balance >= 3:
+            yield u
+
+
 def score(a, books):
-    picked = list(forecasts(a, books))
     events, links = index(a, books)
+    picked = list(forecasts(a, books, events, links))
+    origins = {peer: here for here, peer in links.items()}
     for src, dst, n in picked:
         u, stop = src
         v, end = dst
+        sure = set(guaranteed(books, events, origins, v, end, u))
         other, answers, paid = replies(a, books, events, links, v, end)
         assert other[u][:2] == (stop + n, stop + 2*n)
         assert (u in answers) == (n == 3)
+        assert sure <= answers.keys()
         assert len(answers) == len(paid)
-        yield src, dst, n, len(answers)
+        yield src, dst, n, len(answers), len(sure)
 
 
 def paths(rows):
     """Maximal straight runs. Match the exact answering offer at each step."""
     forward = {}
-    for src, dst, n, count in rows:
+    for src, dst, n, count, _ in rows:
         if n == count == 2:
             direction = LINE.index(dst[0]) - LINE.index(src[0])
             assert (src, direction) not in forward
@@ -167,25 +188,33 @@ def paths(rows):
             yield tuple(route)
 
 
-def report(raw):
-    for seed, a, books in unpack(raw):
+def report(raw, seeds=SEEDS):
+    for seed, a, books in unpack(raw, seeds):
         rows = list(score(a, books))
-        counts = Counter((n, size) for _, _, n, size in rows)
+        counts = Counter((n, size) for _, _, n, size, _ in rows)
+        coverage = Counter((n, sure) for _, _, n, _, sure in rows)
         routes = list(paths(rows))
         assert sum(len(route) - 1 for route in routes) == counts[2, 2]
-        yield seed, counts, routes
+        yield seed, counts, routes, coverage
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"], ["--read"]):
+    mode = sys.argv[1:]
+    seeds = SEEDS
+    if mode and mode[0] == "--fresh":
+        mode = mode[1:]
+        seeds = FRESH
+        ARCHIVE = HERE / "fresh.json.gz"
+    if not __debug__ or mode not in ([], ["--record"], ["--read"]):
         raise SystemExit("Use assertions and --read, no arguments to replay or --record once.")
     if "--read" not in sys.argv:
-        raw = json.dumps(list(acquire()), separators=(",", ":")).encode()
+        raw = json.dumps(list(acquire(seeds)), separators=(",", ":")).encode()
         if "--record" in sys.argv:
             with ARCHIVE.open("xb") as f:
                 f.write(gzip.compress(raw, mtime=0))
         assert gzip.decompress(ARCHIVE.read_bytes()) == raw
     raw = gzip.decompress(ARCHIVE.read_bytes())
     print(sha256(raw).hexdigest())
-    for seed, counts, routes in report(raw):
+    for seed, counts, routes, coverage in report(raw, seeds):
+        print(coverage)
         print(seed, counts, Counter(len(path) - 1 for path in routes))

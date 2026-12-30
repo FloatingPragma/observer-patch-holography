@@ -41,6 +41,12 @@ same detector into a reader of either loss. The first
 locations failed on a whole sphere. Two replacements
 work around collectors already present in the law.
 
+[Which sign travels?](sign/README.md) On Level 4, observer
+4918 predicts who misses the next payment. What that
+neighbour reads depends on the exit. A [three-port
+test](sign/FACE.md) would distinguish the weak pair
+on the paper's code given a calibrated phase reader.
+
 ## 2a · What each observer reads
 
 Start with four units per worker on both lanes, placement
