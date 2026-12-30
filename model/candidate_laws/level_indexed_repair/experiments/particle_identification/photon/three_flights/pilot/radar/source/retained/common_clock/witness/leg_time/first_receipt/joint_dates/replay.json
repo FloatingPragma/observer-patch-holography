@@ -105,6 +105,24 @@
         }
       ],
       "evidence": "MARK_REPORTS.md"
+    },
+    {
+      "label": "Which clock reaches its twelfth receipt first?",
+      "substrate": "At its own twelfth pilot receipt, each observer independently buys a turn. A payment crosses their shared contact in each direction.",
+      "observer": "417 and 160",
+      "clock": "417 counts 422’s payments. 160 counts 1601’s. Each compares its own twelfth and thirteenth receipts.",
+      "reading": "417’s twelfth mark comes first on the first opening. On the second, 160’s comes first. In each case the first sender hears the returning payment before its own thirteenth mark. The same reversal occurs with the science launch withheld. Removing the reports restores all original readings and labels.",
+      "values": [
+        {
+          "label": "Negative guide 4/1/1603",
+          "value": "417’s 12th < 160’s 12th < 417’s 13th"
+        },
+        {
+          "label": "Negative guide 4/2/189",
+          "value": "160’s 12th < 417’s 12th < 160’s 13th"
+        }
+      ],
+      "evidence": "EARLY_REPORTS.md"
     }
   ]
 }

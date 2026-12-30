@@ -38,8 +38,8 @@ def report(service, base, loc, pilots, sender, call_mark, reply_mark, mode, live
         ):
             ready.append(sender)
         if (
-            mode == "reply"
-            and sender in sent
+            mode in ("reply", "independent")
+            and (mode == "independent" or sender in sent)
             and receiver not in funded
             and ticks[pilots[receiver]] >= reply_mark
         ):
@@ -96,7 +96,7 @@ def report(service, base, loc, pilots, sender, call_mark, reply_mark, mode, live
                 cp.stock[cp.a.sink] += 1
         assert cp.stock.min() >= 0
     assert (
-        sent == ({"one": {sender}, "reply": {sender, receiver}, "blank": set()}[mode])
+        sent == ({"one": {sender}, "reply": {sender, receiver}, "independent": {sender, receiver}, "blank": set()}[mode])
     )
     assert set(ticks.values()) == {36}
     raw = rig["TURN"]["increments"](rig["pages"](base, loc), rig["pages"](cp, loc))
