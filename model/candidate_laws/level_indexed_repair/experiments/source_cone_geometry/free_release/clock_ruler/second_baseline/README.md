@@ -1,0 +1,17 @@
+# H ranges a third observer
+
+**A travel time predicted from the first baseline fits the returns on the second.** Observer H (…788046) sent to X (…788045), its only other reciprocal neighbour with an independently purchased work distance. A source-off work survey put H–T and H–X at squared lengths 96/144 and 95/144. Before running these echoes we set the first transit to 1/8 of an H receipt period and assumed a common conversion from work length to optical distance. This gave a prospective H–X transit of **√(95/96)/8 ≈ 0.12435 H periods**. T and X also purchased their work distance, but they have no direct door for a third optical leg. [Registered prediction](PLAN.md) · [Work survey](../../source_motion/README.md)
+
+| Caller grants on a fresh opening | Donor formed C | C vacant | One grant directly at C |
+|---|---|---|---|
+| 4 then 4 | 1, then 4 H receipts. C participated in the second volley. | No first return | No first return |
+| 6 then 6 | 1, 4 | 2, 2 | 2, 2 |
+| 8 then 8, held out | 1, 4 | 2, 2 | 2, 2 |
+
+The numbers count H's own receipts from the first issue to X until its first direct reply. X received no experimental funding. Both six- and eight-grant programmes preserved both independent source bid books and neither source took part. In the formed four-grant programme, the second volley changed C's bid record while its minimum price stayed at one. Only its first volley contributed to the quiet calibration. The mirrors on the two controls sent no qualifying first reply with four grants. Both bounded Level 202 collars reproduced identical books.
+
+**What the held reading decided.** Set H's receipt dates to their consecutive numbers and date X's (j)-th new receipt by (o+qj), counting from the opening of each copy. On both controls, the complete eight-grant records put **H's third receipt before X's fourth**, hence (o+4q>3). The four- and six-grant calibration permitted (q=5/8, o=1/4), which reverses this order. The surviving example (q=3/4, o=1/8) meets it. On the donor-formed preparation, the held books repeated the six-grant books in full. There (q=1, o=-1/2) works. Equal periods at the two stations fail on both controls. These fits use the same predicted propagation time in both directions and respect every local entry and bilateral payment order. On C's formation arm X already had one receipt and one issue before these measurements.
+
+**How much distance did the returns determine?** Allow any positive reciprocal transit while keeping one clock calibration per preparation across programmes. The exact intervals are (0<d<2/3) H periods on the formed opening and (0<d<1/3) on both controls. The held clock comparison narrows the controls' allowed periods and offsets without narrowing these transit intervals. The predicted H–X time fits; the original H–T time of 1/8 also fits, and one full H period is excluded. These two baselines therefore cannot resolve their small predicted length difference. Treating the designated tickets as light, assigning a speed, and converting work distance to optical distance are supplied calibrations. H gives the elapsed standard for this comparison.
+
+Run `python3 -ISB read.py` to inspect the [returned records](books.json.gz), or `python -IB acquire.py` in the simulator environment to replay all purchases. The reader checks the irrational prediction with exact rational inequalities. Archive SHA-256: `0c7c2080e8e7cc3825f9b87d82b3a6850cafbfbcbacf27e5c263ca71769b3e70`.
