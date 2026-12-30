@@ -12,6 +12,8 @@ We grade what follows for observers on the specified law and preparation. The si
 
 On the Level 202 optical preparation, each direct and reflected pilot pays one downstream job with the clocks stopped. Opening and holding the catch separates its work from an equal total on its three neighbours. Matched relay records cancel the eight local waits under a common clock calibration. The change in the one-way command time remains free. These controls constrain the optical and charged candidates. Physical energy per pilot, free propagation and electric charge per unit of work remain open. [Returned work](experiments/particle_identification/joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/returned_energy/README.md) · [Exterior work currents](experiments/particle_identification/photon/charged_target/converted_pair/witness_charge/regional_current/README.md) · [Timing comparison](experiments/particle_identification/joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/range/dwell/README.md)
 
+Across 32 cycles on the same catch, J receives 32 returns that each pay an external job. A free, initially resting target returning one backward projectile out of three per cycle must exceed 32 projectile masses if the incident velocity is common and the projectile species is conserved. Identical free speeds across a single elastic reversal would force zero projectile mass. Neither free recoil nor equal free speeds is established here. [Cycles, controls and finite implications](experiments/particle_identification/joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/README.md)
+
 [Full criteria and theorem references](../REQUIREMENTS.md)
 
 ### OPH premises and predictions

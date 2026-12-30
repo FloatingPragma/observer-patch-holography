@@ -1,0 +1,24 @@
+# W and V run through both optical shots
+
+**On a single direct-then-reflected history, W and V each count 13 tick boundaries between the two commands. With their order reversed, both count 12.** W dates its own issues and V dates receipt of those same payments. The two intervals can now be compared without resetting either clock or synchronizing their origins. Their difference is the change in outbound command transit. The remaining uncertainty can be arbitrarily close to one W period in either direction. [Plan](PLAN.md) · [Signed books and purchases](books.json.gz)
+
+W retains its original V,H,S inlet priority. W reads the prepaid S train, and V reads an independently prepaid train from R, the first relay on the nine-contact coast. H also pays W throughout. The 60 full turns bought at each motor outlast every exposure. One optical capture supplies the opening. After the first pilot and coast, paid single issues restore the ready doors required for the next pilot. Each of these deposits is retired. Both local books and all three trains run uninterrupted through this preparation. The second shot gets fresh marks at J and, on reflection, X. J’s book distinguishes its actual X return from direct release. Fresh marks reach all nine enrolled contacts on both completed shots. With the second command withheld, the second pilot still reaches V and none of the nine contacts carries its fresh mark.
+
+The R clock is an intervention on the aperture. Ordinarily all three of its payments are retired at their destinations. After it receives the marked release from V, its next full turn leaves one payment with the next science relay and retires a unit at R instead. S's marked clock payment registers the completed coast at W. The retirement tally counts one withdrawn unit per motor door in either case. The new apparatus shares the original contact route, while its clock and forwarding procedure require a separate timing calibration. [Original relay comparison](../README.md) · [Acquisition](acquire.py)
+
+### What do the clocks resolve?
+
+| Source order | Completed W ticks at the two command issues | Completed V ticks at the two receipts | V period in W periods if each is uniform |
+| --- | --- | --- | --- |
+| Direct, reflected | 6, 19 | 5, 18 | $(12/13,19/18)$ |
+| Reflected, direct | 7, 19 | 6, 18 | $(11/12,19/18)$ |
+| Direct, direct | 6, 18 | 5, 17 | $(11/12,18/17)$ |
+| Reflected, reflected | 7, 20 | 6, 19 | $(12/13,20/19)$ |
+
+Both original optical senses and both Level 202 collars agree. Write $S_i$ for W’s receipt of S's $i$th turn and $R_j$ for V’s receipt of R’s $j$th turn. In the first row, signed chains give $R_6<S_7<S_{19}<R_{19}$ and $S_1<R_1<R_{19}<S_{20}$. Thirteen V periods therefore enclose twelve W periods, and eighteen V periods fit inside nineteen W periods. The reader derives the table bounds from all such ordered pairs. It uses no shared origin, signal speed or reciprocal-flight assumption.
+
+Let $w_i$ be the date W issues command $i$ and $v_i$ the date V receives it. For an elapsed-time calibration in common units, the change in one-way transit is $(v_2-v_1)-(w_2-w_1)$. Each actual release and tagged acknowledgement falls between the same two adjacent W ticks, so each command transit lies strictly between zero and one W period. **The full open interval $(-1,1)$ for its change is sharp**, even granting equal uniform periods to W’s two motors and V's independent one. The [exact reader](read.py) dates every local entry and every bilateral transfer. Limiting charts allow transit pairs $(0,1)$ and $(1,0)$ with the same three clock epochs in both charts. Another chart has both transits $1/4$ and every physical edge strictly positive. Interpolation reaches every difference strictly between the two limits. Reversing the source choices and repeating one source give the same resolution. An ordinal equality at the two locations leaves their within-tick offsets unmeasured.
+
+The next distinguishing reading is either the within-tick phase of each actual command at both ends on a finer independent calendar, or an independent positive lower bound on the total free coast time large enough that a one-period uncertainty is tolerable. A claim about the freely moving projectile also needs calibrated lengths, transfer from the clocked guide and a common mass shell. On that shell two unequal total energies at exactly equal free speed imply zero rest mass. An isolated elastic backward scatter off a free target initially at rest would force an energy loss without specifying its fraction; the native pilot’s signed X return alone does not establish that recoil. [Finite scattering implications](../../../repeated_return/RecoilCycle.lean)
+
+Run `python3 -IBS read.py` to check the local records, rate inequalities and strict timing alternatives. Run `python3 -IB acquire.py` for the ten continuous programmes on each collar.

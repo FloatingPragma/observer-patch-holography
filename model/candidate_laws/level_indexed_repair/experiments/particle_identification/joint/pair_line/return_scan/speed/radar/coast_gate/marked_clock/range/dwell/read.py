@@ -57,7 +57,8 @@ def extract(row, lastbit=1):
             anchors[n] = UNIT * ht - UNIT // 8
         if (p, q) == (S, W):
             st += 1
-            anchors[n] = UNIT * st
+            if st <= 15:  # S has fifteen independently funded full turns.
+                anchors[n] = UNIT * st
     legs = []
     for a, b in zip(PATH, PATH[1:]):
         pairs = [

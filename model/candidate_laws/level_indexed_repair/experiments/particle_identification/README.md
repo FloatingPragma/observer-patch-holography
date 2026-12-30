@@ -192,6 +192,8 @@ An independent work standard now reads the same emission. After an accepted angu
 
 ## Electron
 
+Illuminate the **same optical catch** 96 times on J’s door. X returns 32 payments to J, each buying a further job, and sends 64 to two side collectors. For three equal-mass products per cycle at one common incident velocity, one backward exit per cycle requires an isolated, initially resting target to exceed 32 projectile masses. For collinear photons the mean backward energy must lie below 1/64 of the target rest energy. The recorded work and door resets supply the counts. External impulse, physical bearings and particle identity through the encounter remain open. [Repeated returns and finite mass bounds](joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/README.md)
+
 Two equally signed work surpluses exchange starting stations on either signed arm. The central payer book distinguishes exchange from direct return even when every peripheral book agrees. Measuring an exchange phase still requires a coherent comparison that includes this record. [Same-sign exchange and collision controls](matter/exchange/signed_y/README.md)
 
 Three successive receivers on a bounded Level 202 flow detect a one-unit shortage. On prepared complete Level 202, two traps each hold one arrival for equal and distinguishable source marks alike. Another occupied junction can pay the same door twice. A separate two-axis test distinguishes lane parity from a spinor turn. Electron identification requires linking a transported electric response, spin-½, fermionic exchange and rest energy to the same preparation. [Matter and spin controls](matter/README.md) · [Passive deflection and energy readout](energy/README.md)
