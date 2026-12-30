@@ -19,4 +19,14 @@ Reversing the within-lane visit order reproduced every recorded word under ordin
 
 A second installation at 54 tested the detector independently. The laboratory opened the two branches together at a supplied release cut. Science alone gave 240 then 242, the reference alone gave 152, and both suppressed gave an empty book. The active trials replicated the table on both doses. This installation required 46 new residents and 32 door-alignment payments. The locally triggered trial above removes that supplied start coincidence. [Independent-source books and dark controls](receipts.json)
 
+## What the order determines about duration
+
+Start 195's interval on its first science return. Suppose its delay to the reference arrival is transferable and choose that delay as one unit. Then its next science return takes less than one unit on 355 and more than one on 354. **Every pair of durations on those two open intervals fits all the ordinary race records**, even if each of the reference's 51 issues and 51 receipts is required to have the same date on both copies.
+
+To check sharpness, join the two causal orders at those 102 events and the four signed events of the initial contact and first reply. The resulting 314 distinct events admit a linear extension. The actual receiver words put its first return, the 355 second return, the reference and the 354 second return in that order. Assign any desired strictly ordered dates 0, a, 1, b to these four events. Interpolation along the extension gives strictly increasing dates to every intervening local entry and every matched transfer while preserving all shared dates. For example, both (a,b) = (0.999,1.001) and (0.1,10) work. Thus the strict ordering survives, and the books alone supply no positive lower bound or finite upper bound on the difference in these units.
+
+Allow a separately dated reference and the books even admit equal science intervals. A science interval of one on both preparations fits with reference delays of one half and two. The measured payer ordering is the same in all these reconstructions. [Exact clock constructions](durations.py)
+
 Run `python3 -IB read.py` for the standard-library reader. For native reproduction, run `python -IB acquire.py` and `python -IB common.py` in the reference law’s NumPy environment. Each acquisition compares all newly produced books with the committed archive.
+
+Run `python3 -IBS durations.py` to check both date constructions.
