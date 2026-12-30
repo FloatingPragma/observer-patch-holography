@@ -36,6 +36,16 @@ def test_stationary_periods_and_five_hop_exclusion():
     strain["sharp"]((7, 4, [(7, 4)], [(1, 1)]), 3, "2")
 
 
+def test_two_ended_clock_minimum_and_missing_layer():
+    bound = run_path(str(Path(__file__).parent / "experiments/particle_identification/duration/free_turns/bound.py"))
+    bound["main"]()
+    # A four-cycle with a second layer-one neighbour on each side.
+    # Sideways edges must not count as inward arrivals.
+    chart = {0: [[1, 3, 4]], 1: [[0, 2, 5]], 2: [[1, 3, 6]],
+             3: [[0, 2, 7]], 4: [[0, 8, 9]], 5: [[1, 10, 11]]}
+    assert bound["minimum"](chart, 0, 1, 2) == {0: 4, 1: 4, 2: 1, 3: 1, 4: 1, 5: 1}
+
+
 def test_period_witness_and_a_nested_cycle_that_cannot_fit():
     clocks = run_path(str(Path(__file__).parent / "experiments/particle_identification/duration/free_turns/read.py"))
     # Four arrivals at 2 between the first and fourth at 1 are forbidden.

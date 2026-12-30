@@ -38,7 +38,7 @@ def layers(chart):
     return distance
 
 
-def audit_setup(chart, trial, prior, occupied, inward, distance):
+def audit_setup(chart, trial, prior, occupied, inward, distance, *, bond=None):
     state = {int(h): list(row) for h, row in prior["residents"].items()}
     pages = defaultdict(bytearray)
     parked = 0
@@ -65,10 +65,17 @@ def audit_setup(chart, trial, prior, occupied, inward, distance):
     for u, (count, side) in state.items():
         stock, hand = trial["residents"][str(u)]
         assert count == stock and side in (None, hand)
-        if inward and u != N:
+        if inward and u != N and (bond is None or u in bond):
             peers = chart[u][0]
             ordering = [distance.get(v, 11) for v in peers[hand:]+peers[:hand]]
-            assert ordering == sorted(ordering)
+            if bond is None:
+                assert ordering == sorted(ordering)
+            elif u == K:
+                assert peers[hand] == N
+            else:
+                # A two-ended layer can also contain sideways contacts.
+                later = [depth >= distance[u] for depth in ordering]
+                assert later == sorted(later)
     assert trial["residents"][str(N)][1] == chart[N][0].index(K)
 
 
@@ -90,7 +97,7 @@ def read(chart, row, active, inward, distance, d):
         assert not words and row["sink"] == row["end_sink"]
         assert row["end"] == {u: 1 for u in row["residents"]}
         return []
-    witnesses = {str(h): words[str(h)] for h in (K, B, X)}
+    witnesses = {str(h): words.get(str(h), "") for h in (K, B, X)}
     turns, exact = predict(chart, witnesses)
     clocks = R["local_clocks"](chart, words)
     n = len(clocks[2][N])
