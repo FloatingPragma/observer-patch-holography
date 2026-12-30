@@ -90,6 +90,7 @@ def opening(panel, prices):
         out, inc = panel[u][0].index(v), 3 + panel[v][1].index(u)
         a, b = panel[u][2][:i], panel[v][2][:j]
         assert a[-1] == out and b[-1] == inc and a.count(out) == b.count(inc)
+        assert 288*prices[u, v] == (193 if R in (u, v) else 192)
         length += M["root"](prices[u, v])[0]
     word = panel[F][2]
     assert word[9] == panel[F][0].index(R) and word[:10].count(word[9]) == 2
