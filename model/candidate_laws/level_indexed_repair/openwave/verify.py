@@ -78,6 +78,7 @@ def run():
         "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/read.py",
         "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/after_intake/read.py",
         "../experiments/particle_identification/charge/ordinary_source/phase_subdivision/common_catch/code.py",
+        "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/matched_intake/working_phase/weak_test/read.py",
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/returns/read.py",
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/whole_current/returns/paired.py",
         "../experiments/particle_identification/charge/transfer/second/extension/continuous/light/causality/check.py",
