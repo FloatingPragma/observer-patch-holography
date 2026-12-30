@@ -28,6 +28,10 @@ On fresh copies start the paid drive at 1. Collect each of its deposits immediat
 
 The [reader](listen.py) decodes all 135 answers before comparing with the independently reconstructed trajectories. Every answer matches. Separating out the instrument payments recovers the no-probe clock and the entire triggered flight. Removing the labels restores every unmarked contact. All trials repeat under the opposite service enumeration. A new route can share an existing code. A reader given a new population needs a new check.
 
+## Does the reading survive two earlier purchases?
+
+[Two simultaneous clocks and a first payer at 83](INTERVALS.md) let observers compare the count on 317 preparations. The clock swap narrows the possible duration. A separate reader using first-pair pages gives two false route identifications on the larger menu.
+
 ## Reproduce the comparison
 
 [Ordinary plan](PLAN.md) · [Report controls](MARKS.md) · [Joint prediction](JOINT.md)

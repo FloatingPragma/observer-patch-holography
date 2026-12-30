@@ -4,6 +4,8 @@
 
 These are paid instruments on level-indexed repair v0.1. The final law remains open. The Level 202 tests use a bounded patch. The free grant receives no forwarding subsidy. The drives, collections and release triggers are apparatus. The observers count payments. Physical clock rates remain open.
 
+[Extra purchases](ordinary/README.md) give different routes at identical counts. Putting [two clocks on the same return](ordinary/INTERVALS.md) bounds its duration under a common fast period and unchanged travel time across the swap.
+
 ## 2a · One return on three clocks
 
 On opening 2026 let 96 grants clear at 3 or at 7. Release one at 2. This was the largest of seven matched contrasts in the survey below. The source position changes the route. The forecast has 86 transfers before the first return in one case and two in the other. This comparison cannot attribute the difference to a change in speed along one path.

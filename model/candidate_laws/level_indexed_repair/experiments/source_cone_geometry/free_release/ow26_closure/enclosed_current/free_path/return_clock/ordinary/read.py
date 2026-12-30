@@ -55,7 +55,6 @@ def read(s, books, forecast):
 def compare(routes, trials):
     eligible, pairs = LAB["classify"](routes)
     assert len(eligible) == 135 and len(pairs) == 17
-    indiscernible = 0
     for h, k, length in pairs:
         left, right = (trials[str(u)] for u in (h, k))
         for row in (left, right):
@@ -75,8 +74,6 @@ def compare(routes, trials):
             if u not in (h, k):
                 assert left["purchase"].get(str(u)) != right["purchase"].get(str(u))
         assert differences
-        indiscernible += 1
-    assert indiscernible == 17
     print("Different routes at identical launcher counts", Counter(n for _, _, n in pairs))
 
 
