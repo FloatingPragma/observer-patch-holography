@@ -1,0 +1,88 @@
+{
+  "id": "reversed-probes-weighed-captures",
+  "title": "Can W distinguish the two weighed captures when the probes exchange places?",
+  "rows": [
+    "OW-01",
+    "OW-12"
+  ],
+  "preparation": "The original A and B flights end six contacts apart. Compare a blank, each resting single, and both captures on separate copies. Fund both donors, one diagnostic grant, and two local three-grant clock turns.",
+  "scope": "W reads signed changes in the order of actual payments. The response also occurs on fresh holdings in the same positions. Coupling to the electric generator remains open.",
+  "frames": [
+    {
+      "label": "Exchange the two probe orders",
+      "substrate": "On one copy probe A, grant the common buyer M one unit, then probe B. On the next copy probe B first. The two clock purchases and all funding are the same.",
+      "observer": "W counts M payments between its two incoming payments from clock buyer K.",
+      "clock": "K buys a full three-door turn on either side of the diagnostic purchase. W sees one K receipt per turn.",
+      "reading": "With M initially vacant, W reads opposite differences on the weighed singles. The double and blank each give a zero difference.",
+      "values": [
+        {
+          "label": "A · A-first / B-first",
+          "value": "1 / 0"
+        },
+        {
+          "label": "B · A-first / B-first",
+          "value": "0 / 1"
+        },
+        {
+          "label": "Blank / double differences",
+          "value": "0 / 0"
+        }
+      ],
+      "evidence": "README.md#ws-experiment"
+    },
+    {
+      "label": "Read when the payment arrived",
+      "substrate": "Repeat after adding one quiet resident at the buyer. This reverses the sign of W’s between-marks count.",
+      "observer": "W now compares the position of its sole M receipt across the two complete books. No knowledge of M’s initial balance enters this reading.",
+      "clock": "Date the M receipt by the number of K marks preceding it in W’s own book.",
+      "reading": "For either starting balance, A’s receipt comes one mark earlier under A-first and B’s one mark later. The two orders have the same total payment count on every directed contact.",
+      "values": [
+        {
+          "label": "A-first shift on A",
+          "value": "1 mark earlier"
+        },
+        {
+          "label": "A-first shift on B",
+          "value": "1 mark later"
+        }
+      ],
+      "evidence": "README.md#reading-the-whole-book"
+    },
+    {
+      "label": "Distinguish a blank from a double",
+      "substrate": "The occupied-buyer blank and vacant-buyer double give K,M,K twice under the two diagnostic drives. Buy a third A-first run, moving the middle grant to a spare vacancy at the same price.",
+      "observer": "W reads only the three words in its own books.",
+      "clock": "The same two K arrivals bracket the third purchase.",
+      "reading": "The ambiguous blank now gives K,K and the double K,K,M. Across the ordinary guide trials the three readings distinguish all eight combinations of capture occupancy and buyer balance.",
+      "values": [
+        {
+          "label": "Distinct two-drive signatures",
+          "value": "7 across 8 cases"
+        },
+        {
+          "label": "Distinct three-drive signatures",
+          "value": "8 of 8"
+        }
+      ],
+      "evidence": "README.md#reading-the-whole-book"
+    },
+    {
+      "label": "Divert one route or replace its source",
+      "substrate": "Divert just A’s last guide, then just B’s. On separate copies restore both guides and replace the original captures by fresh deposits.",
+      "observer": "W keeps the same two neighbours, drive settings and price.",
+      "clock": "Count between the same paid K receipts on each preparation.",
+      "reading": "Diverting one route erases just its contribution. Fresh grants reproduce every post-capture book. The assay distinguishes where recoverable work was held; electrical charge and its unit still need independent identification.",
+      "values": [
+        {
+          "label": "Native drive trials",
+          "value": "768"
+        },
+        {
+          "label": "Collars compared",
+          "value": "3 and 5"
+        }
+      ],
+      "evidence": "README.md#what-the-controls-establish"
+    }
+  ]
+}
