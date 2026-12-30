@@ -1,0 +1,7 @@
+# Repeated illumination of the optically weighed target
+
+**2a and 2b.** On the real optical preparation, use the same J-to-X and X-to-J contacts as the timed reflection. Fund only J, one grant at a time. Allow ordinary service at both J and X. Enroll the two other neighbours of J and the two other neighbours of X as external collectors. Retire each external receipt before it can re-enter the experiment. All exposure boundaries are settled. Check each payment at both ends and distinguish a return paid to J from an external job purchased with a return.
+
+Predict one exact repeat of all working holdings and ready doors after three J-to-X incidences and eight one-grant admissions when J and X initially face one another. One returned deposit at J should buy a job at its next neighbour without extra fuel. Two other outgoing contacts should be separately witnessed. Test 32 repeats without reloading X. On disposable copies intercept an actual return, test zero and one replacement grant, and challenge the target after one, two or three incidences. A vacant-X control should change the first reflection. Compare two circulation senses and two independently prepared collar widths.
+
+For collinear incoming radiation, a backward ray of energy e costs 2e in energy minus forward momentum, regardless of the incident energies or the side bearings. Derive the cumulative budget for a surviving freely recoiling target and state exactly which calibrated work, impulse or source terms would have to be measured before applying it.

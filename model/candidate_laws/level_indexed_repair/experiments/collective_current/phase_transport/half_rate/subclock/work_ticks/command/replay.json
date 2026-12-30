@@ -1,0 +1,27 @@
+{
+  "id": "optical-command-clock-gap",
+  "title": "How precisely do W and V date a command?",
+  "rows": ["OW-03"],
+  "preparation": "Read two successive optical shots with all three prepaid clocks running. Keep the nine-contact coast and W's inlet order fixed.",
+  "scope": "The receipts establish an order and a sharp timing bound conditional on an independently measured clock gap.",
+  "frames": [
+    {
+      "label": "Find both ends of each command",
+      "substrate": "After S pays W, W issues to S, H and then V. V receives W's command immediately before its next receipt from R.",
+      "observer": "V acknowledges the command. W records that acknowledgment, H's next tick and then S's next tick.",
+      "clock": "W reads its own S and H receipts. V reads its own R receipts.",
+      "reading": "This order holds for two direct shots, two reflected shots and both mixed orders.",
+      "values": [{"label":"Two-shot programmes","value":"4"},{"label":"Optical senses","value":"2"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Hold every clock epoch fixed",
+      "substrate": "Give the three clocks equal uniform periods. In these two example calendars H precedes S by a quarter tick and V's R follows the earlier S by half a tick.",
+      "observer": "Every paid issue and receipt fits both calendars. The first gives command transits of one eighth and three eighths. Reversing those durations fits the same books.",
+      "clock": "In W periods the transit change is +1/4 or −1/4 at the same clock epochs.",
+      "reading": "A measured H-to-S gap of at least h gives an exact worst-case magnitude below 1−h ticks. W's books alone supply no numerical lower bound on h.",
+      "values": [{"label":"Two compatible changes","value":"+1/4, −1/4"},{"label":"Assumed H-to-S gap","value":"1/4"}],
+      "evidence": "README.md"
+    }
+  ]
+}

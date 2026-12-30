@@ -18,6 +18,8 @@ With the motors running, their 54 remaining earmarked payments are retired befor
 
 **Changing the pilot source budget does not create a second measured incident energy.** Buy zero, one, two or three grants at W before the pilot leaves. Zero gives no pilot. At every positive dose exactly one payment takes W's original door to V. On the reflected shots X records exactly one incoming J payment and one paid return. The second and third grants buy W's other doors; their actual receivers collect them. With the clocks then quiet, every positive dose funds one ordinary job at W. Its payee rotates through S, H and V as the original funding advances W's own ready door. The direct and reflected shots agree at each dose. The extra funding is accounted for before the encounter, so it cannot be quoted as a larger incident energy at X. [Emitter-dose books](source.json.gz)
 
+The registered W and S contacts also occur on the static ring. One earlier contact distinguishes the sources. The shared spectroscopic response needed to transfer the ring’s zero-mass support to this flight has a quantitative [overlap bound and controls](spectral_overlap/README.md).
+
 ### What does the work ratio imply about energy?
 
 The direct branch prices what reaches V after bypassing X. The reflected branch prices what reaches V after the genuine J→X→J exchange. Treating the direct branch as an incident-energy standard at X is an additional physical premise. If each travelling unit in both preparations carries the same physical energy, the inferred returned fraction is one. That assignment is incompatible with backward elastic scattering of a moving projectile off any isolated finite-mass target initially at rest. In units with light speed one, the target would acquire energy

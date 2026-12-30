@@ -1,0 +1,36 @@
+{
+  "id": "interleaved-orbit-clocks",
+  "title": "What does a second clock read between phase reports?",
+  "rows": ["OW-03", "OW-30"],
+  "preparation": "After the two early paid contacts, let the eight-contact orbit settle freely. Compare four preparations at the same receiver and all three neighbouring payers.",
+  "scope": "The second clock produces a distinct ordered receipt between the original ticks. The physical fraction of the interval, a continuous oscillation frequency and its dispersion are still uncalibrated.",
+  "frames": [
+    {
+      "label": "Read an intervening clock contact",
+      "substrate": "Keep the original orbit and record the two off-orbit payers 65157 and 65171. A local issue closes each incoming group at 65180.",
+      "observer": "At each clock receipt the receiver asks if 65183 also paid in that group. A local issue separates the two clock groups, so reversing the intake priority preserves the intervening event.",
+      "clock": "Only each named payer's actual issue and its matching incoming receipt mark the interval.",
+      "reading": "Both payer prefixes match their blanks on the enrolled exposures. The 160 phase reports agree across the two tested levels.",
+      "values": [{"label":"Original clock payer","value":"65157"},{"label":"Second payer","value":"65171"},{"label":"Checked bits","value":"160"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Distinguish all four preparations",
+      "substrate": "Apply neither, both, or one of the two early phase preparations. Read the same orbit neighbour at both clock marks.",
+      "observer": "The blank gives 10, both releases give 01, and the two individual releases give 00 and 11. The second clock bit resolves all four before a second original tick.",
+      "clock": "The four forecasts refer to the first closed receipt group from each off-orbit payer.",
+      "reading": "The original first phase bit alone gives two outcomes. The combined reading gives four.",
+      "values": [{"label":"Original first-bit outcomes","value":"2"},{"label":"Resolved with two marks","value":"4"},{"label":"First / opposite pairs","value":"00 / 11"}],
+      "evidence": "README.md"
+    },
+    {
+      "label": "Test the remaining frequency ambiguity",
+      "substrate": "Subtract the two individual source readings on corresponding clock marks. The common signed contrast is 1, 1, −1, −1.",
+      "observer": "Even if the new clock marks exact half intervals, a fundamental and a third harmonic with different unmeasured quadratures can give the very same contrast.",
+      "clock": "If an independent instrument instead placed the second mark exactly one third into the interval, the third harmonic would have to reverse sign there.",
+      "reading": "The paid books confirm the intervening mark and its phase bit. A fractional-duration or signed-quadrature calibration can distinguish the proposed tones.",
+      "values": [{"label":"Signed four-mark contrast","value":"1, 1, −1, −1"},{"label":"Indistinguishable harmonics at half ticks","value":"1 and 3"}],
+      "evidence": "README.md"
+    }
+  ]
+}

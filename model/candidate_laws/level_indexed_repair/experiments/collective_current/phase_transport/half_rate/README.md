@@ -30,3 +30,7 @@ At the fourth dispatch, the local traffic has repeated but the change is at the 
 The operational frequency is **one cycle per two receipts from the local clock payer**. This establishes a recurring phase of an autonomous change in payment order on a prepared background. The rate in physical time, the rest energy of that change, and its frequency as a function of freely translating wavelength remain open. The closed contact path has no calibrated length in an observer’s three-dimensional reconstruction. This marks a prerequisite for OW-03 and OW-30. No independently calibrated Maxwell polarization or limiting speed was measured here.
 
 [Buying the same work at each phase](../orbit_work/README.md) tests whether this returning disturbance changes the work available at one observer and over the full route.
+
+[A second clock contact](subclock/README.md) distinguishes all four launch preparations within the first pair of local marks.
+
+[Three translated clocks](spatial/README.md) compare the uniform and alternating spatial patterns. A [separate work ruler](work_ruler/README.md) prices the same three separations on matched copies.
