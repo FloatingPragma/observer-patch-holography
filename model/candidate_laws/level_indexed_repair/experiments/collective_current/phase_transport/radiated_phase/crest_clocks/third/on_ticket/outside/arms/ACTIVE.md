@@ -4,6 +4,8 @@
 
 This is level-indexed repair v0.1 on a funded bounded Level 202 preparation. The final law remains open. [Initial question](INTAKE.md) · [Frozen predictions](ACTIVE_PLAN.md) · [Native runs](active_runs.py) · [Books](active.json.gz) · [Comparison](active.py)
 
+On [freely released probes](../../../../../../../../source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/nested_clocks/README.md), two receivers repeat their entire local books while their interval order reverses. Another observer can predict the order. The recurring instrument and the free releases have different preparations.
+
 ## 2a · How the observers tell
 
 Use the [joined source and pilot](../../../../../../../../particle_identification/photon/three_flights/pilot/radar/source/retained/common_clock/witness/leg_time/first_receipt/ruler/feedback/README.md). In an ordinary block 1945 hears from 1932, then twice pays 1932, 1950 and 1922 in that order. Observer 1950 counts the two arrivals from 1945. Use one of these pilot periods as the unit. Count the marks from the original enrollment.

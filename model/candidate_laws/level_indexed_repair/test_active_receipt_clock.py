@@ -38,5 +38,15 @@ def test_moved_receipt_preserves_counts_but_breaks_the_prediction():
         ACTIVE["verify"](row, ACTIVE["MIXED"], next(ACTIVE["calibration"]()))
 
 
+def test_opposite_nestings_on_the_free_grant():
+    free = (Path(__file__).parent / "experiments/source_cone_geometry/free_release"
+            / "ow26_closure/enclosed_current/free_path/nested_clocks")
+    reader = run_path(str(free / "read.py"))
+    result = reader["check"]()
+    assert result[8] == 23 and result[9] == 3
+    with pytest.raises(KeyError):
+        reader["forecast"](7)
+
+
 def test_receipt_ratios_and_failed_transfer():
     run_path(str(HERE / "receipt_ratio.py"))["check"]()
