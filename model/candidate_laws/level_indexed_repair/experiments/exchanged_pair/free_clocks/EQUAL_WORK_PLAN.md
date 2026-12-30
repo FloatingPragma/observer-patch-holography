@@ -1,0 +1,5 @@
+# Can observer 72 distinguish two launchers from one at the same total work?
+
+At 72 use the first two accepted receipts only. Admit one incoming door for each bin as in the published [clock test](PLAN.md). Write A for 45 and B for 65. Predict AB when one unit is admitted at either 2 or 63 and one at either 65 or 70. All four combinations have now been read. Singles at 2 or 63 start AA; singles at 65 or 70 start BA. Can one origin given the same **two** grants produce AB? The operational forecast is that the sign of the second occupied source can be distinguished even with total granted work matched: each of the four unseen double-at-one admissions should give a prefix other than AB. Retain all four failures if present.
+
+Use the same settled copy and measure both ordinary service enumerations. Admit both units together at the opening of the single chosen home. Funding on that book must record one two-unit admission. Do not attribute individual ancestry wherever two units can pay. Report also the full two observers' narrow words across controls. An AB prefix at one of those doubles falsifies the proposed discrimination on this panel.
