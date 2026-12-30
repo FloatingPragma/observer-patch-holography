@@ -93,6 +93,46 @@ def outside_integer(route, amount):
         yield v, {j: n for j, n in local.items() if n and j not in BALL(v, 4)}
 
 
+def check_resolution(routes):
+    # For each source and receipt, these are the signed exterior balances
+    # in the eleven-term contrast. Every named stop is a first receipt.
+    bills = {
+        32676866: {33358343: ((32674310, -1),)},
+        33360896: {
+            32674323: ((33360896, 1),),
+            32674332: ((33363971, 1), (33363969, 1)),
+            32674309: ((33363974, 1),),
+        },
+        33360898: {
+            32674321: ((32674310, 1), (33360898, -1)),
+            33360908: ((32674307, 1),),
+            32674307: ((33360900, 1), (33360926, 1)),
+            32674310: ((33360925, 1),),
+        },
+    }
+    contrast = Counter()
+    used = 0
+    for route in routes:
+        source = route[0]
+        if source not in bills:
+            continue
+        local = defaultdict(Counter)
+        local[source][source] = 1
+        credits = Counter()
+        for u, v in zip(route, route[1:]):
+            credits[v] += 1
+            local[u][v] -= 1
+            local[v][v] += 1
+            if credits[v] == 1:
+                for site, multiplier in bills[source].get(v, ()):
+                    assert site not in BALL(v, 4)
+                    for k, coefficient in local[site].items():
+                        contrast[k] += multiplier * coefficient
+                    used += 1
+    assert used == 11
+    assert {k: n for k, n in contrast.items() if n} == {33360896: 3, 33360898: -3}
+
+
 def common_intake(corrections):
     archive = EARLIER["prior"]["book"](HERE.parent / "books.json.gz")
     panel = archive["rosters"][0]
@@ -147,10 +187,12 @@ def main():
             assert tuple(doors) == CONTACTS(int(k))
             assert peers == sorted(filter(WORKING, doors), reverse=panel["reverse"])
         equations = set()
+        recovered = []
         links = set()
         for p, trial in zip(openings, panel["cases"], strict=True):
             route = recover(p[0], p[-1], trial, roster)
             assert list(route) == p
+            recovered.append(route)
             equations |= outside_equations(route)
             links.update(zip(route, route[1:]))
             assert all(not rem for _, rem in outside_integer(route, edge_amount))
@@ -161,6 +203,7 @@ def main():
         assert {WEIGHT.get(u, 0) for u in columns} == {-1, 0, 1}
         assert all(sum(n for _, n in row) == 0 for row in equations)
         assert rank_mod_five(equations) == 140
+        check_resolution(recovered)
     common_intake(corrections)
     print(
         "438 transfers: exact real rank 140 on 141 sites; only a common receipt weight survives."
