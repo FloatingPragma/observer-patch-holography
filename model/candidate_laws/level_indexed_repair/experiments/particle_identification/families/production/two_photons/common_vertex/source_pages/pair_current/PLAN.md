@@ -1,0 +1,5 @@
+# Carry a certified pair's pages to the same analyzer
+
+On opening 15, axis 1, retain the two genuine source labels and the third label at the six catchers. Select the +1 or −1 catcher on independent continuations. Use the previously verified guides, inlet, two current polarities and quiet control. Inspect the source-pair page at the analyzer and the ordinary receipt/payout sequence separately. Repeat with reversed incoming priority at all six ring workers.
+
+The selected feed writer's second receipt should reach 32670734 if downstream registers have no previous page for the two labels. At fixed current, only this page should distinguish the two selections. Moving the third label from the catchers to the first guide relays should preserve the physical catcher as writer, while guarding the common analyzer alone should preserve only the common inlet's page. Test serial source funding, paying the first passive relay while both original products stay held, and two fresh local grants with both sources withheld. The opening and work-sign response are fixed independently of these new page measurements.

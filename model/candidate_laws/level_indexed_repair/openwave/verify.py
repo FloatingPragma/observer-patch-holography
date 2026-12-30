@@ -92,6 +92,8 @@ def run():
         "../experiments/particle_identification/photon/static_response/carried_circulation/read.py",
         "../experiments/particle_identification/families/production/two_photons/common_vertex/read.py",
         "../experiments/particle_identification/families/production/two_photons/common_vertex/source_pages/read.py",
+        "../experiments/particle_identification/families/production/two_photons/common_vertex/source_pages/pair_current/read.py",
+        "../experiments/particle_identification/families/production/two_photons/common_vertex/source_pages/pair_current/all_meetings.py",
         "../experiments/particle_identification/photon/polarization/flight_analyser/complementary/passive/late_axes/joint_flight/read.py",
         "../experiments/particle_identification/joint/target_sign/transport/interference/retained/readiness/crossed_currents/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/one_turn/read.py",

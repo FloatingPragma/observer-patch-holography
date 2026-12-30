@@ -18,3 +18,5 @@ Each row includes 1,977 jointly funded exposures with no meeting and 4,374 succe
 The reading establishes a common interaction site followed by two separately payable products, conditional on the preparation and a positive report. Product charge, the identities of the incident and outgoing signals, and energy or momentum conversion remain open. In particular the sign of a terminal work measurement alone does not identify an electron or a positron.
 
 Run `python3 -IBS read.py` here to reconstruct all pages from bilateral tickets and check the two finite menus. In the native law environment run `python3 -IB acquire.py` and `python3 -IB acquire.py --reverse-priority` to reproduce both archives. [Check the implication](read.py) · [Replay the catcher comparison](https://ldc.floatingpragma.ai/?view=openwave&experiment=two-catcher-meeting)
+
+The two products can reach the same analyzer through the same inlet. At fixed drive their work responses agree, while the analyzer distinguishes the feeder pages when the catchers carry the third label. [Native common-analyzer experiment](pair_current/README.md) · [Transfer on all 210 meetings](pair_current/TRANSFER.md)
