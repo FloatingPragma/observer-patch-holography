@@ -51,10 +51,18 @@ The independent [route selector](passage.py) prints all 32 middle-stop values. T
 
 More generally, fix the response to one at all twelve non-B working sites. The sharp range for B under strictly positive exterior gains is **1/3 < q < 2**. B alone touches the two outlets 32674315 and 32674325, whose gains must sum to (3q-1). B’s sole internal neighbour, 32674335, touches working site 32674328 and outlet 32674332, so that outlet must have gain (2-q). Positivity gives both strict inequalities. Conversely, divide (3q-1) equally between the two B outlets, give 32674332 gain (2-q), and use unit gain at every other outlet. Every surveyed full-turn equation then holds. This is a post-hoc characterization of detector gains. Applying the unit prediction to electric charge requires a physical reason for equal gains and for transport without electric response retained in the payer’s door.
 
+## Two neighbouring calibrations determine B’s complete outlet response
+
+Can an observer determine what each receiver will read on B before choosing any detector gains? One complete turn at N (32674335) pays B, K (32674328) and exterior receiver Z (32674332) once each. On separate copies, N and K received 4,032 new grants apiece. All thirteen working doors returned to their measured opening positions. The twelve counts in both new columns agreed with their public forecast on both intake orders, both service orders and both collar widths.
+
+Let **n** and **k** be those measured count vectors. The full-turn balance at N gives **b** = 3**n** − **k** − 4,032 **e**<sub>Z</sub>, where the last vector counts a direct receipt at Z. At Z the prediction is 3 × 1,773 − 696 − 4,032 = **591**. Omitting the direct payment gives 4,623. All twelve predicted entries match B’s previously recorded batch. This is a prospective test of the two new calibrations and an independent reconstruction of the earlier B measurement. Applying any fixed linear receiver gains to the vector gives that meter’s response. An independent electric interaction is still needed to identify a charge meter. [Forecast and all twelve counts](ADJACENT_PLAN.md) · [New signed books](adjacent.json.gz) · [Cold reader and native replay](adjacent.py)
+
 [Signed original trials](books.json.gz) · [Native acquisition](acquire.py) · [Full-turn certificates and aperture census](read.py)
 
 ```sh
 python3 -IBS read.py
+python3 -IBS adjacent.py
+python3 -IB adjacent.py --native
 python3 -IBS third_read.py
 python3 -IBS stops.py
 python3 -IBS passage.py
