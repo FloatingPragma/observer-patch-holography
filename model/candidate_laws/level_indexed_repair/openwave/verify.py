@@ -27,6 +27,7 @@ def run():
         "../experiments/collective_current/phase_transport/radiated_phase/capture_work/support.py",
         "../experiments/collective_current/phase_transport/radiated_phase/chronology/read.py",
         "../experiments/collective_current/phase_transport/radiated_phase/ordinary/read.py",
+        "../experiments/collective_current/phase_transport/radiated_phase/ordinary/independent_region/read.py",
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/common_turn/read.py",
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/departure_residue/read.py",
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/receipt_phase/read.py",
