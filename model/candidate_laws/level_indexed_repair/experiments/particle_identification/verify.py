@@ -8,6 +8,10 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 READERS = (
+    "photon/static_response/mass_support/ordinary/read.py",
+    "charge/ordinary_source/read.py",
+    "charge/ordinary_source/far_flight.py",
+    "charge/ordinary_source/binary.py",
     "photon/charged_target/converted_pair/rest_probe/phase_survey/mass_resolution/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/read.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/levels.py",
@@ -482,6 +486,9 @@ ACQUISITIONS = (
     "energy/rest_pair/optical_x/two_analysers/pages.py",
     "energy/rest_pair/optical_x/two_analysers/fork/acquire.py",
     "energy/rest_pair/optical_x/two_analysers/fork/clock.py",
+    "photon/static_response/mass_support/ordinary/bounds.py",
+    "photon/static_response/mass_support/ordinary/acquire.py",
+    "charge/ordinary_source/acquire.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/acquire.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/bearings/acquire.py",
     "joint/pair_line/return_scan/speed/radar/coast_gate/marked_clock/repeated_return/bearings/fifth/acquire.py",

@@ -160,6 +160,8 @@ On [two successive circuits](charge/circulation/README.md), one extra unit gives
 
 ## Photon
 
+On the [ordinary complete sphere](photon/static_response/mass_support/ordinary/README.md), a single surplus carries the first distinguishable mark after clearance. Physical collection forces exponential decline in a static response with zero added term. [Existing traffic](../collective_current/phase_transport/radiated_phase/ordinary/symbol_range/README.md) can transmit a different mark to the same observer without any increase in work. Neither result fixes the speed or spin of a propagating quantum.
+
 The counted optical release triggers an independently assayed local pair of opposite ternary changes. The original optical face readings and the target response can be varied independently. [Same flight and measured target](photon/charged_target/README.md)
 
 On the 1940 flight the paid shutter tasks locate the deposit. A conserved charge meter restricted to the tested 48-contact collar and the grounded additive class gives zero for every possible stock weight there. Its silence therefore leaves electric neutrality open. [Charge sensitivity and positive control](photon/charge_assay/README.md)
@@ -193,6 +195,8 @@ An independent work standard now reads the same emission. After an accepted angu
 **A direct comparison with four other sources.** Observer 160 receives exactly the same ticket at the same reference interval from the optical source and four independently tested donors. Witness 162 records the same completed task. A return distinguishes the earlier routes at observer 320. A common timing and work response therefore leaves the identity of the incoming excitation open. [Five launches on one apparatus](photon/crossover/README.md)
 
 ## Electron
+
+[A conserved source label](charge/ordinary_source/README.md) on complete Level 5 moves into changed ready doors. No fixed nonzero grounded stock charge persists throughout either tested flight. A binary reading chosen from the flight does agree for 542 consecutive payments.
 
 After X releases and is emptied, a single payable surplus reaches a disjoint detector. Its calibrated signed response is −1 at P and −3 at Y one transfer later. P retains the compensating +2 in its next paid direction. This identifies where the signed response goes during transport. Coupling of the moving surplus to an independent electric probe remains open. [Moving deposit on a second detector](energy/rest_pair/optical_x/mobile_meter/README.md)
 

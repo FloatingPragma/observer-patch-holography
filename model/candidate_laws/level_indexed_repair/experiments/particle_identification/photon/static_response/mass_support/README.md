@@ -1,5 +1,7 @@
 # What the static ring measures about a positive mass spectrum
 
+The [ordinary complete sphere](ordinary/README.md) now gives the same zero added term for the mean static channel without an installed ring. On Level 202 its physical collectors still force exponentially declining normalized response.
+
 Two exterior receivers [predict the signed circulation](mixed_response/README.md), including opposite signs when one collector moves. A [charged-probe test](charged_probe/README.md) on this mounting distinguishes the direction of a paid pulse from the sign of the released stock.
 
 The same ring now has a [four-release signed circulation with equal work on every bond](one_grant/solenoidal/README.md), [matched paths around one loop](ward/README.md), and [three adjacent clocked outlets](one_grant/three_clocks/interior/README.md). A separately funded buyer detects the circulation contrast. Dating the catches breaks the single scalar equation that holds at clearance. With a [vacancy closing one arm](one_grant/bridge_amplitude/README.md), the earliest counts also test a common scalar amplitude with direct intensity detection.
