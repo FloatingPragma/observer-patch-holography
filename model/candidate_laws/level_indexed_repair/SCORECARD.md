@@ -24,6 +24,8 @@ On the same X preparation, D and R each start empty, bank 4,096 direct receipts 
 
 On the three-station travelling pulse, the full passage restores the payment count on every contact. At 62832 the crest pays for one more job after its other two input payments are matched. Reserving this unit before departure at 62737 removes that job and changes a different outlet on the blank. [Recipient work and shutters](experiments/collective_current/phase_transport/radiated_phase/payable_work/README.md). [Directional control and six held exterior books](experiments/collective_current/phase_transport/radiated_phase/paired_traffic/README.md)
 
+Two equal-work optical preparations retain different signed source records after the original catch is emptied. The same incident payment and paid guide settings give the same motion on 96 arms. For these source marks, the native mechanical transition forces equal outcomes under all common work- and receipt-controlled interventions. [Equal coasts, complete returns and held work bearings](experiments/particle_identification/energy/rest_pair/optical_x/impulse/marked_fork/README.md)
+
 [Full criteria and theorem references](../REQUIREMENTS.md)
 
 ### OPH premises and predictions
