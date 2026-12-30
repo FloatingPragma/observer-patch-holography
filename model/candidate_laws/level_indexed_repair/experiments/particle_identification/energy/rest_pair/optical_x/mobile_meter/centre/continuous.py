@@ -16,7 +16,7 @@ R = TEST["R"]
 WORK, EDGES = R["WORK"], R["EDGES"]
 
 
-def run(opening, ids, stop, retire, extras):
+def run(opening, ids, stop, retire, extras, *, reserve_grants=False, withdraw=()):
     # Reuse only the common optical catch before installing the laboratory.
     b = A["clone"](opening, ids, space=9000, roster=A["SCOPE"] | R["SITES"])
     lab = A["Lab"](b, ids)
@@ -70,8 +70,15 @@ def run(opening, ids, stop, retire, extras):
     assert len(path) == stop
     if retire:
         lab.park(path[-1][1])
+    for u in withdraw:
+        assert reserve_grants and u in WORK
+        lab.park(u)
     for u, k in extras.items():
         lab.funds(u, k)
+    if reserve_grants:
+        prefill = {u: int(b.stock[ids[u]]) for u in WORK}
+        for u in WORK:
+            lab.funds(u, 1)
     while any(b.stock[ids[u]] > 1 for u in WORK):
         for u in WORK:
             while b.stock[ids[u]] > 1:
@@ -79,7 +86,10 @@ def run(opening, ids, stop, retire, extras):
     assert all(b.stock[ids[u]] == 1 for u in WORK)
     mark()
     window(384)
-    return dict(prep=prep, start=initial, path=path, pages=lab.pages(before))
+    result = dict(prep=prep, start=initial, path=path, pages=lab.pages(before))
+    if reserve_grants:
+        result["before_fill"] = prefill
+    return result
 
 
 if __name__ == "__main__":

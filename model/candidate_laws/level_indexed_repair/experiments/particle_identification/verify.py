@@ -34,6 +34,7 @@ READERS = (
     "energy/rest_pair/optical_x/mobile_meter/centre/read.py",
     "energy/rest_pair/optical_x/mobile_meter/centre/clock_read.py",
     "energy/rest_pair/optical_x/mobile_meter/centre/continuous_read.py",
+    "energy/rest_pair/optical_x/mobile_meter/centre/vacancies.py",
     "energy/rest_pair/optical_x/impulse/marked_fork/read.py",
     "joint/field_probe_x/read.py",
     "joint/field_probe_x/exchange_identity/read.py",
@@ -824,6 +825,7 @@ if __name__ == "__main__":
     if native:
         for script in ACQUISITIONS:
             replay(script)
+        replay("energy/rest_pair/optical_x/mobile_meter/centre/vacancies.py", "--acquire")
         replay("photon/polarization/flight_analyser/complementary/passive/source_swap.py", "--acquire")
         replay("matter/signed/catch_return/acquire.py", "--reverse")
         replay("energy/recoil/equal_impulse/support/during/acquire.py", "--load")

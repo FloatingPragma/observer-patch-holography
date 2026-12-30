@@ -244,6 +244,38 @@ def test_continuous_income_and_aperture_control():
         replay["solve"](41, 20)
 
 
+def test_continuous_resident_withdrawals_and_missing_word():
+    centre = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/centre"
+    check = run_path(str(centre / "vacancies.py"))
+    assert check["check"]() == 8
+
+    # Exercise a distinct opening and do not refill the removed P resident.
+    r = check["READER"]
+    cycle = r["BASE"]["C"]
+    far = r["R"]["FAR"]
+    units = cycle["UNITS"]
+    state = 479
+    for _ in range(386):
+        state = cycle["pay"](state, far)[0]
+    assert state == 30389
+    vacancy = r["P"]
+    words = [0, 0]
+    for _ in range(384):
+        u = far
+        while u in units and u != vacancy:
+            place = units[u]
+            side = state // place % 3
+            state += place if side < 2 else -2 * place
+            u = r["EDGES"][u][side]
+        if u == vacancy:
+            vacancy = None
+        for i, (v, _, _) in enumerate(r["READERS"]):
+            words[i] = 4 * words[i] + int(u == v)
+    tables = cycle["decoder"]()
+    assert vacancy is None and state == tables[0][words[0]] == 13202
+    assert words[1] not in tables[1]
+
+
 def test_six_parallel_weak_inputs():
     """Construct the input in 64 dimensions and apply the paper's matrices directly."""
     import numpy as np

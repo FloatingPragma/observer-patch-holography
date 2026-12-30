@@ -14,7 +14,7 @@ GAIN = ((41, 91, 32, 232, 55, 110, 23, 43, 14, 19),
         (19, 14, 43, 23, 110, 55, 232, 32, 91, 41))
 
 
-def income(i, raw):
+def income(i, raw, *, reserve_grants=False):
     """No other receiver, reference copy, door, exposure type or launch label."""
     v, source, tag = READERS[i]
     h = dict(zip(WORK, GAIN[i], strict=True))
@@ -33,7 +33,10 @@ def income(i, raw):
 
     delta = terminal(marks[387:-1]) - terminal(marks[2:386])
     hits = sum(map(len, marks[386:-1]))
-    return 495 * hits + delta - 384 * h[R["FAR"]]
+    known_inputs = 384 * h[R["FAR"]]
+    if reserve_grants:
+        known_inputs += sum(h[u] for u in WORK)
+    return 495 * hits + delta - known_inputs
 
 
 def solve(a, b):
@@ -43,7 +46,7 @@ def solve(a, b):
     return p, y
 
 
-def bilateral(case, anchor, width, spec):
+def bilateral(case, anchor, width, spec, *, reserve_grants=False, withdraw=()):
     """Audit the paid experiment separately from the receiver-only decoder."""
     assert case["start"] == anchor["start"] and case["prep"] == anchor["prep"]
     hand = {int(u): j for u, (_, j) in case["start"].items()}
@@ -89,7 +92,12 @@ def bilateral(case, anchor, width, spec):
     extra = Counter(extras)
     if not retire:
         extra[case["path"][-1][1]] += 1
+    extra.subtract(withdraw)
     assert set(extra) <= set(WORK)
+    if reserve_grants:
+        assert case["before_fill"] == {str(u): 1 + extra[u] for u in WORK}
+        extra.update(WORK)
+    assert all(count >= 0 for count in extra.values())
     while extra.total():
         for u in WORK:
             while extra[u]:
