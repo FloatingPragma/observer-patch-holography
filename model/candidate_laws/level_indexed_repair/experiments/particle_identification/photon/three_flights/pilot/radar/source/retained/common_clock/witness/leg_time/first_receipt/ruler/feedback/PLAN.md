@@ -1,0 +1,5 @@
+# Can a single clock bound the source even if the report times drift?
+
+Test the continuously powered report line after the initial traffic reaches its end. Each paid forwarder also pays the preceding station through a different door. Seek a causal path from an issue by 1945 to the train and another from the train back to an issue by 1945. Check all selected ordinals and each station's local order.
+
+Choose two adjacent copies of the repeated source period. Verify the native holdings, ready doors, pilot funds and reporting conditions repeat up to counted expenditures. With a longer finite supply, an identical causal order in each additional repetition would allow many four-payment source intervals inside an interval bounded on both ends by 1945. Establish finite guards and budgets. A shorter run on the existing two layouts must first reproduce all recorded dense books. Keep reception and issue distinct. The final comparison assumes that 1945's actual payment periods are uniform in the duration being tested. The first native half-service and all cut indices used to compare simulator states have no role as observer times.
