@@ -54,3 +54,5 @@ Allowing the total dose to vary at arbitrary targets matters. Equal halves at 32
 **Physical scope.** The apparatus identifies the support of recoverable work on these thirteen homes, including the two weighed products and the three stopped transfers. To apply the conclusion to electric charge requires an independently established common, additive coupling for independently isolatable charged products. Opposite signed contributions, products invisible to both collectors, and destinations outside this pickup are outside the proved domain. OW-01 and OW-12 retain this premise.
 
 Run `python3 -IBS read.py` for the cold reconstruction and `python3 -IB acquire.py` with the model dependencies to reproduce the new signed books. The [native archive](books.json.gz) has SHA-256 `0a4c32a4291c99ed55d7806e9c55779b0917d27cb0e273264e50fb2728947a01`. [Collider replay](replay.json)
+
+On a [second opening around B](../extended_pickup/README.md), two receivers redeemed 2,731 of 5,421 payments for the same number of witnessed jobs. Transferring these two unit gains and requiring the other gains to be nonnegative excludes the earlier half-unit calibration on this opening.
