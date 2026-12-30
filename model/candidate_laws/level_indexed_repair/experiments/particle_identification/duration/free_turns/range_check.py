@@ -36,7 +36,11 @@ def constraints(panels, variable):
         if T["residual"](row, basis):
             pivot = max(row)
             basis[pivot] = {e: Fraction(x, row[pivot]) for e, x in row.items()}
-    return tuple(not T["residual"](alternating(loop), basis) for loop in LOOPS)
+    # Every handling column sorts above every travel column. Rows with a travel
+    # pivot therefore span all the constraints on lengths alone.
+    rank = sum(key[0] == 0 for key in basis)
+    forced = tuple(not T["residual"](alternating(loop), basis) for loop in LOOPS)
+    return rank, forced
 
 
 def short_proof(panel, n, chart):
@@ -131,8 +135,8 @@ def main():
         panel = data["panels"][str(n)]
         assert set(map(int, panel)) == ({5, 46} if n == 97 else sites)
         counts, panels = prices(panel, n, chart, homes)
-        assert constraints(panels, False) == (n != 6, True)
-        assert constraints(panels, True) == (n == 97, n == 97)
+        assert constraints(panels, False) == (1 if n == 6 else 3, (n != 6, True))
+        assert constraints(panels, True) == (3 if n == 97 else 0, (n == 97, n == 97))
         if n == 97:
             continue
         short_proof(panel, n, chart)
