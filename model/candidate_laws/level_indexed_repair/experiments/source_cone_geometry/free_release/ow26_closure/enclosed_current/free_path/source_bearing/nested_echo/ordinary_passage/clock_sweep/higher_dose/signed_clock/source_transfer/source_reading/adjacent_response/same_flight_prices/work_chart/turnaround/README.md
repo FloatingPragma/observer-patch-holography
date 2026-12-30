@@ -35,6 +35,8 @@ These same two launch trials also test a clock that prices different local excha
 
 The [installed modular dial](../../../../../../../../../../../../../../../../pulse_diamond/area_test/volume_matching/paid_cut/echo_survey/triangle/single_reply/waits/README.md) assigns a fixed phase advance to each receipt. With its laps kept, it gives six equal advances up to the chosen local units in the eight-event test above. Its local readings are well defined. Identifying them with a common chart by one constant factor per observer fails that test. A native phase that responds to the recorded change of incoming contact, or a varying relation between proper time and common dates, makes a different physical proposal.
 
+Two [fresh source preparations](interval_clocks/README.md) test a bounded-interval conversion directly. Moving one of twelve grants changed which clock descriptions fit the receivers’ dated records.
+
 An earlier trial gives a return with **no remote purchase** on a different preparation. On the same underlying 97 opening, station 12 first bought 16 units, waited for settlement, then released the single travelling grant. From 5 the grant went through 0, 7 and 18 to 35. Observer 35 paid it straight back to 18, and 5 received it after 18 transfers in total. With 15 units in the preparation, the grant reached 5 once and missed both remote stations. With 17 it missed all three. This was a retrospective check of earlier signed purchases. [Independent probe archive](../source_meter/books.json.gz)
 
 Run `python3 -IBS forecast.py` and `python3 -IBS read.py`. In the reference-law NumPy environment, `python -IB acquire.py` repeats the paid query and all controls on both native service orders.
