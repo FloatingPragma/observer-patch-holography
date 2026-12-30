@@ -23,7 +23,12 @@ F, P, R, B = 62737, 63112, 62742, 62832
 SOURCE = {F: (1, P), P: (3, 63119), R: (2, 62741), B: (2, F),
           62739: (2, R), 62793: (2, B), 62839: (2, B),
           63119: (1, 63116), 63116: (1, 63119)}
-CONTROL = {"plain": (), "late": (2,), "both": (1, 2), "cut": ()}
+SINGLE = ("plain", "late", "both", "cut")
+DELAY = {"plain": (), "first": (1,), "late": (2,), "both": (1, 2), "cut": ()}
+PAIRS = (("plain", "plain"), ("late", "late"), ("cut", "cut")) + tuple(
+    pair for key in ("first", "late", "both", "cut")
+    for pair in ((key, "plain"), ("plain", key))
+)
 
 
 def guide_sites():
@@ -34,30 +39,39 @@ def guide_sites():
     return sites
 
 
-@lru_cache(maxsize=1)
-def line():
+def path(start, end, forbidden):
     # Order equal-length choices by local door. Keep a collar around each
     # apparatus except the specified connections.
     occupied = guide_sites() | set(SOURCE)
     avoid = occupied | {v for u in occupied for v in chart(u)}
-    avoid.update((63152, 1922))
-    avoid.discard(1932)
-    q = deque([63206])
-    parent = {63206: None}
+    avoid.discard(end)
+    avoid.update(forbidden)
+    q = deque([start])
+    parent = {start: None}
     while q:
         u = q.popleft()
-        if u == 1932:
+        if u == end:
             path = []
             while u is not None:
                 path.append(u)
                 u = parent[u]
-            return (63201, *reversed(path))
+            return tuple(reversed(path))
         for v in chart(u):
             if (v not in parent and v not in avoid
                     and not any(MODEL["drain"](w//2) for w in (v, *chart(v)))):
                 parent[v] = u
                 q.append(v)
     raise AssertionError("No line")
+
+
+@lru_cache(maxsize=2)
+def lines(double):
+    first = path(63206, 1932, {63152, 1922, 63159} if double else {63152, 1922})
+    if not double:
+        return (first,)
+    # 62845 receives a source spill before the first report reaches it.
+    second = path(63152, 1922, {63201, 62845, *first})
+    return first, second
 
 
 def source(route):
@@ -71,8 +85,8 @@ def source(route):
     return opening
 
 
-def prepare(width, target, settings):
-    cells = guide_sites() | set(SOURCE) | set(line())
+def prepare(width, target, settings, relays):
+    cells = guide_sites() | set(SOURCE) | relays
     for _ in range(width):
         cells |= {v for u in cells for v in chart(u)}
     mesh = MODEL["native_map"](cells)
@@ -85,9 +99,9 @@ def prepare(width, target, settings):
     for u, (n, v) in settings.items():
         stock[loc[u]] = min(n, 1)
         hand[loc[u]] = chart(u).index(v)
-    for u in line():
+    for u in relays:
         stock[loc[u]] = 1
-    assert all(mesh.active[loc[u]] for u in set(SOURCE) | set(line()))
+    assert all(mesh.active[loc[u]] for u in set(SOURCE) | relays)
     # Keep absent doors after all real payers, as in the guide decoder.
     # Otherwise a neighbouring drain can shift the receipt slot by one.
     priority = np.sort(np.where(base.priority < 0, mesh.sink, base.priority), axis=1)
@@ -102,12 +116,13 @@ def prepare(width, target, settings):
     return bank, loc
 
 
-def acquire(width, target, control, reverse, name):
+def acquire(width, target, controls, reverse, name):
     settings = source(name)
-    base, loc = prepare(width, target, settings)
+    arms = lines(len(controls) == 2)
+    relays = {63201}.union(*arms)
+    base, loc = prepare(width, target, settings, relays)
     advance = GUIDE["advance"]
-    route = (P, *line(), 1945)
-    repeat = {loc[h]: h for h in line()}
+    repeat = {loc[h] for h in relays}
     # A grant at a motor funds complete turns. Keep the two auxiliary
     # motors exactly as on the guide, extend the 1945 supply past arrival.
     periods = {1945: 216, 1930: 36, 422: 36}
@@ -117,17 +132,21 @@ def acquire(width, target, control, reverse, name):
     grants[loc[1950]] = 1
     # Reserve for both possible requests at every relay and for collection.
     bank = GUIDE["reserve"](base, {**grants, loc[1950]: 2, **dict.fromkeys(repeat, 4)})
-    # Each three-door payment leaves one selected output on the wire.
-    # The first repeater also returns a unit to P to fund its second signal.
-    collect = {}
-    inputs = {}
-    for previous, h, onward in zip(route, route[1:], route[2:]):
+    # The splitter returns one unit to P. A selected branch takes one of
+    # its other payments. All receipts, including retired spills, stay signed.
+    inputs, collect, gates = {}, {}, {}
+
+    def arm(h, previous, keep):
         i = loc[h]
         inputs[i] = 3 + list(bank.priority[i]).index(loc[previous])
-        keep = {onward, P} if h == 63201 else {onward}
         collect[i] = [loc[v] for v in chart(h) if v not in keep]
-    # Count both reports at 1945 without using them to fund the pilot.
-    collect[loc[1932]].append(loc[1945])
+
+    arm(63201, P, {P, *(branch[0] for branch in arms)})
+    for branch, control in zip(arms, controls, strict=True):
+        gates[loc[branch[len(branch)//2]]] = control
+        for previous, h, onward in zip((63201, *branch), branch, (*branch[1:], 1945)):
+            # Count reports at 1945 without using them to fund the pilot.
+            arm(h, previous, set() if onward == 1945 else {onward})
     for h in periods:
         collect[loc[h]] = [loc[v] for v in chart(h)]
     assert all(bank.a.active[v] for arr in collect.values() for v in arr)
@@ -146,10 +165,9 @@ def acquire(width, target, control, reverse, name):
         for u in collect[loc[1945]]:
             retire(u)
 
-    gate = loc[line()[len(line()) // 2]]
     origin = loc[1950]
     requests = {}
-    sleeping = 0
+    sleeping = {}
     while not bank.settled:
         # Match the original guide. Launch after the second pilot payment
         # and collect the returning unit. No report can fund the guide.
@@ -169,12 +187,13 @@ def acquire(width, target, control, reverse, name):
                     retire(v)
         if bank.debit[origin] and bank.stock[origin] == 2:
             retire(origin)
-        if sleeping:
-            sleeping -= 1
-            if sleeping == 0:
+        for i in list(sleeping):
+            sleeping[i] -= 1
+            if sleeping[i] == 0:
+                del sleeping[i]
                 bank.stock[bank.a.sink] -= 1
-                bank.stock[gate] += 1
-                pending[gate] = 2
+                bank.stock[i] += 1
+                pending[i] = 2
         for i in np.flatnonzero(bank.credit != credit):
             if i not in repeat:
                 continue
@@ -182,12 +201,13 @@ def acquire(width, target, control, reverse, name):
                 continue
             requests[i] = requests.get(i, 0) + 1
             assert requests[i] <= 2
-            if i == gate and control == "cut" and requests[i] == 2:
+            control = gates.get(i, "plain")
+            if control == "cut" and requests[i] == 2:
                 retire(i)
-            elif i == gate and requests[i] in CONTROL[control]:
-                assert not sleeping
+            elif requests[i] in DELAY[control]:
+                assert i not in sleeping
                 retire(i)
-                sleeping = 2
+                sleeping[i] = 2
             else:
                 pending[i] = 2
     assert not pending and not sleeping
@@ -200,16 +220,18 @@ def acquire(width, target, control, reverse, name):
     return TURN["increments"](GUIDE["pages"](base, loc), GUIDE["pages"](bank, loc))
 
 
-def replay(create):
+def replay(double, create):
     runs = {}
+    choices = PAIRS if double else [(x,) for x in SINGLE]
     for target in (1603, 189):
         for name in ("direct", "one", "two"):
-            for control in CONTROL:
-                books = acquire(2, target, control, False, name)
-                assert books == acquire(3, target, control, True, name)
-                runs[f"{target}/{name}/{control}"] = books
-    raw = json.dumps(dict(line=line(), runs=runs), sort_keys=True, separators=(",", ":")).encode()
-    file = HERE / "books.json.gz"
+            for controls in choices:
+                books = acquire(2, target, controls, False, name)
+                assert books == acquire(3, target, controls, True, name)
+                runs["/".join((str(target), name, *controls))] = books
+    wiring = {"lines": lines(True)} if double else {"line": (63201, *lines(False)[0])}
+    raw = json.dumps(dict(runs=runs, **wiring), sort_keys=True, separators=(",", ":")).encode()
+    file = HERE / ("second.json.gz" if double else "books.json.gz")
     if create:
         with file.open("xb") as out:
             out.write(gzip.compress(raw, mtime=0))
@@ -218,6 +240,7 @@ def replay(create):
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
-        raise SystemExit("Enable assertions. Use --record only for initial acquisition.")
-    replay(bool(sys.argv[1:]))
+    args = sys.argv[1:]
+    if not __debug__ or set(args) - {"--double", "--record"}:
+        raise SystemExit("Enable assertions. Use --double for both lines, --record to create.")
+    replay("--double" in args, "--record" in args)
