@@ -89,6 +89,12 @@ def settings(stage):
     elif stage == "span":
         for aim in (27, 69, 67):
             yield from launches(aim, base(aim), ("off", "opening", "early", "late"))
+    elif stage == "warm":
+        mount, grants, _ = choices("route")["warm"]
+        eight = {**dict(mount), 0: 5, 5: 12, 12: 25, 25: 10}
+        nine = {**dict(mount), 0: 3, 5: 14, 14: 31, 110: 83, 83: 110}
+        yield "eight", tuple(eight.items()), grants + ((0, 1),), None
+        yield "nine", tuple(nine.items()), grants + ((0, 1), (5, 1)), None
     elif stage == "route":
         mount, grants, _ = choices("match")["long"]
         common = dict(mount)
@@ -164,7 +170,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stage", choices=("span", "unit", "change", "extra", "race",
                                           "first", "loop", "repeat", "seven", "match", "dial",
-                                          "transfer", "route", "reserve"))
+                                          "transfer", "route", "reserve", "warm"))
     parser.add_argument("--record", action="store_true", help="Create a missing comparison archive.")
     args = parser.parse_args()
     if not __debug__:
