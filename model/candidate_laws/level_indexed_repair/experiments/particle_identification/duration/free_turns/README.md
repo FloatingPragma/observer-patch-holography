@@ -1,6 +1,6 @@
 # What time can a single free payment keep?
 
-**On the [68-transfer journey](PEER_SCALE.md), 52 bounds a single return between 12 and 14 calibrated increments.** The limits use two controlled launch orders and repeatable handling. Compatible instruments approach either limit.
+**On the 68-transfer journey, [six meetings](PEER_CROSS.md) bound a return at 52 between 12 and 19 increments without any intervention after launch.** [Two controlled launches](PEER_SCALE.md) reduce the upper limit to 14. The limits need repeatable delays. Small percentage errors alone can lose the upper limit.
 
 **On [one mobile purchase](PEER_WEIGHT.md), 12 and 52 agree on three successive increases in return time.** On matched copies the surplus saves one grant at both pairs of marks and at the stop. With full local histories, any single baseline remains free under a shift of registration dates.
 

@@ -1,0 +1,212 @@
+"""Cross two observed routes. No trigger orders or simulator times enter the reader."""
+
+from collections import Counter
+from pathlib import Path
+from runpy import run_path
+import sys
+
+V = run_path(str(Path(__file__).with_name("peer_memory.py")))
+L, D, P, Z, X, Y, diff = (V[k] for k in ("L", "D", "P", "Z", "X", "Y", "diff"))
+MISSED = "c954c340863b70f013ed254763cc16255a0270f1b2e6f318600916ca00b132df"
+PAIRED = "8a0bdd53cd9885815de270d0d1b7d55f390516ea7de8984b0abb7f88e637418f"
+START = (102, 139, 1)
+SIGNS = {"AA": 1, "BB": -1, "AB": 1, "BA": 1, "AA2": -1, "AA7": -1}
+
+
+def edges(chart, row):
+    books = row["books"]
+    base = L["B"]["histories"](chart, books, set(map(int, books)))
+    return [(a, b, V["keep"](row, k), p) for a, b, k, p in base]
+
+
+def opening(chart, row, u, *entries):
+    # Station 0 can pay or receive. Keep the two kinds of entry distinct.
+    out, incoming = chart[u]
+    tape = bytes.fromhex(row["books"][str(u)])
+    assert [(out[c],) if c < 3 else incoming[c-3] for c in tape[:len(entries)]] == list(entries)
+
+
+def arms(chart, row, stop):
+    """Trace to the same receipt, through each of the two payers at the meeting."""
+    u, v, left, right = (9, 20, 18, 2) if stop == "A" else (3, 8, 0, 10)
+    opening(chart, row, u, min(left, right), max(left, right), (v,))
+    panel = edges(chart, row)
+    for skip, next_home in ((right, 102), (left, 106)):
+        graph = P["graph"]([e for e in panel if e[0] != (skip, u, 1)])
+        terms = L["S"]["span"](graph, START, (u, v, 1))
+        assert terms and set(terms.values()) == {1}
+        assert [k[3] for k in terms if k[:2] == START[:2]] == [next_home]
+        yield terms
+
+
+def crossing(chart, rows, times):
+    assert rows.keys() == SIGNS.keys() | {"early", "late"}
+    for row in rows.values():
+        L["issued"](chart, row)
+        assert not row["prefix"] and row["grants"] == [[178, 20, 1], [102, 66, 1]]
+        opening(chart, row, 139, 102, 178, (102,), (106,))
+    opening(chart, rows["early"], 9, 18, (20,), 2)
+    opening(chart, rows["late"], 9, 2, (20,), 18)
+    inner, outer = {}, {}
+    for key, sign in SIGNS.items():
+        first, second = arms(chart, rows[key], key[1])
+        P["add"](inner, first, sign)
+        P["add"](outer, second, sign)
+    assert not outer
+    # The six meetings force inner to vanish. Move T2 and T7 to the
+    # other side. The twelve remaining terms and T1 must sum to 7g.
+    for n in (2, 7):
+        P["add"](inner, diff(times[n], times[1]))
+    rest = diff(inner, times[1])
+    assert len(rest) == 12 and set(rest.values()) == {1}
+    return rest
+
+
+# Nonnegative increments of possible dates for the upper limit. Each
+# passage to a receipt from u at v adds the value below, otherwise zero.
+COST = {
+    (1, 2): 5, (2, 9): 1, (14, 29): 5, (39, 20): 1, (48, 29): 1,
+    (50, 31): 1, (56, 83): 1, (69, 96): 2, (71, 46): 1, (71, 100): 1,
+    (73, 48): 1, (73, 50): 1, (75, 104): 1, (77, 50): 1, (79, 52): 7,
+    (83, 110): 1, (94, 67): 2, (96, 71): 1, (102, 73): 1, (104, 137): 1,
+    (108, 145): 1, (110, 79): 1, (114, 83): 1, (137, 102): 1, (145, 184): 1,
+    (145, 186): 1, (147, 110): 1, (151, 188): 1, (184, 231): 1, (184, 147): 1,
+    (188, 147): 1, (219, 264): 1,
+}
+
+
+def slopes(chart, row, panel, cost):
+    """Construct a shift preserving the whole local order, including untimed payments."""
+    bounds = []
+    for h, raw in row["books"].items():
+        u, prev, count = int(h), None, Counter()
+        for op in bytes.fromhex(raw):
+            pair = (u, chart[u][0][op]) if op < 3 else (chart[u][1][op-3], u)
+            count[pair] += 1
+            dest = (*pair, count[pair])
+            if prev is not None and pair[1] != 6452:
+                bounds.append((prev, dest, 0))
+            if op >= 3:
+                prev = dest
+    shifts = Counter()
+    if cost is not None:
+        for a, b, _, _ in panel:
+            t = cost.get(b[:2], 0)
+            bounds.extend(((a, b, t), (b, a, -t)))
+    else:
+        shifts[Y] = shifts[29, 16, 1] = 1
+    for _ in range(len(bounds)+1):
+        changed = False
+        for a, b, t in bounds:
+            if shifts[b] < shifts[a]+t:
+                shifts[b] = shifts[a]+t
+                changed = True
+        if not changed:
+            assert all(shifts[b] >= shifts[a]+t for a, b, t in bounds)
+            return shifts
+    raise AssertionError("Incompatible shift")
+
+
+def witnesses(chart, original, extra, times):
+    seen, changes, stretch = {}, {}, {}
+    slips = {}
+    for index, row in enumerate(original + extra):
+        panel = edges(chart, row)
+        for sign, dates in D["dates"](chart, row["books"], panel, [], seen):
+            if "purchase" in row:
+                assert D["minus"](dates[Y], dates[X]) == (210-8*sign, 26-2*sign)
+        # One direction approaches the upper endpoint. A second raises
+        # every T by one, at the cost of discrepancies on a single contact.
+        high = slopes(chart, row, panel, COST)
+        slip = slopes(chart, row, panel, None)
+        slow = slopes(chart, row, panel, {(139, 102): 1, (10, 3): 1})
+        for a, b, k, _ in panel:
+            value = high[b]-high[a]
+            assert changes.setdefault(k, value) == value
+            value = slow[b]-slow[a]
+            assert stretch.setdefault(k, value) == value
+            slips.setdefault(k, set()).add(slip[b]-slip[a])
+        if index == len(original)-1:
+            assert all(len(s) == 1 for s in slips.values())
+        if "purchase" in row:
+            assert high[Y]-high[X] == 19 and slip[Y]-slip[X] == 1 and slow[Y] == slow[X]
+    conflicts = [k for k, s in slips.items() if len(s) > 1]
+    assert len(conflicts) == 2
+    for k in conflicts:
+        assert k[:4] == (25, 10, (25,), 3) and slips[k] == {0, 1} and stretch[k] == 1
+    for n, span in times.items():
+        assert sum(changes[k]*v for k, v in span.items()) == 6+n
+        assert all(not stretch[k] and len(slips[k]) == 1 for k in span)
+        assert sum(next(iter(slips[k]))*v for k, v in span.items()) == 1
+
+
+def certificate(chart, rows, paired, times):
+    """Bound the effect of pairwise additive errors by integer cancellation."""
+    # The target is 12 times the work interval less 19 times the difference
+    # of the long and short calibration intervals. Add only zero circuits.
+    # We keep occurrences separate until the cancellations within each run.
+    weights = {
+        "1/0/0": 17, "13/8/4": 7, "2/0/1": -17, "2/1/0": 5,
+        "3/1/1": 2, "3/2/0": -2, "4/2/1": 2, "4/3/0": -2,
+        "5/3/1": 2, "5/4/0": -2, "6/1/4": -7, "6/4/1": 2,
+        "6/5/0": 5, "7/5/1": -5, "7/6/0": -7, "8/6/1": 7,
+        "8/7/0": -7, "9/7/1": 7, "9/8/0": -7,
+    }
+    total = {}
+    cost = 0
+
+    def count(terms):
+        nonlocal cost
+        P["add"](total, terms)
+        cost += sum(v for v in terms.values() if v > 0)
+
+    count({k: 12*v for k, v in times[13].items()})
+    for key, weight in weights.items():
+        n = int(key.split("/")[0])
+        (t, h, r, x, a), panel = V["panel"](chart, rows[key], L["START"])
+        assert times[n] == t
+        # No delay label represents two different passages on these paths.
+        assert len(panel) == len(set().union(t, h, r, x, a))
+        circuit = diff(diff(P["add"](P["add"](t.copy(), h), x), r), a)
+        terms = {k: weight*v for k, v in circuit.items()}
+        P["add"](terms, t, {"1/0/0": 19, "13/8/4": -19}.get(key, 0))
+        count(terms)
+    for key, sign in SIGNS.items():
+        left, right = arms(chart, paired[key], key[1])
+        labels = left.keys() | right.keys()
+        assert len(labels) == len(left)+len(right)
+        assert sum(k in labels for _, _, k, _ in edges(chart, paired[key])) == len(labels)
+        count({k: 12*sign*v for k, v in diff(right, left).items()})
+    assert len(total) == 12 and set(total.values()) == {-12}
+    assert cost == 4508 and sum(times[13].values()) == 26
+
+
+def check():
+    chart, *_ = Z["inputs"]()
+    # Discard every triggered trial, including the two original order constraints.
+    rows = {k: r for k, r in P["new_cases"](chart, "memory", V["FIRST"]).items()
+            if not r.get("prefix")}
+    assert len(rows) == 27 and "work" in rows
+    times = V["calibrate"](chart, rows)
+    work = rows["work"]
+    V["W"]["mount"](chart, work)
+    _, route, _, inside = V["W"]["read"](chart, work["books"])
+    assert V["attach"](work, inside) == times[13]
+    V["W"]["prices"](chart, work, route)
+    missed = P["new_cases"](chart, "cross", MISSED)
+    paired = P["new_cases"](chart, "paired", PAIRED)
+    assert missed.keys() == paired.keys()
+    for row in missed.values():
+        L["issued"](chart, row)
+        opening(chart, row, 102, (137,))
+        opening(chart, row, 139, 178, (102,), 102)
+    crossing(chart, paired, times)
+    certificate(chart, rows, paired, times)
+    witnesses(chart, list(rows.values()), [*paired.values(), *missed.values()], times)
+    print("No trigger orders. Twelve positive delays and T1 give 7g. Both limits checked.")
+
+
+if __name__ == "__main__":
+    if not __debug__ or sys.argv[1:]:
+        raise SystemExit("Enable assertions. No arguments needed.")
+    check()

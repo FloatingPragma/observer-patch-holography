@@ -15,6 +15,53 @@ HERE = (Path(__file__).parent / "experiments/particle_identification/energy"
         / "recoil/shared_motion_reading/hold")
 
 
+def test_untriggered_clock_and_drift():
+    """Trace both payments forward. Check the cancellation on the raw paths."""
+    from collections import Counter
+
+    root = HERE.parents[3] / "duration/free_turns"
+    lab = run_path(str(root / "peer_cross_read.py"))
+    lab["check"]()
+    chart, *_ = lab["Z"]["inputs"]()
+    rows = lab["P"]["new_cases"](chart, "paired", lab["PAIRED"])
+    mem = lab["P"]["new_cases"](chart, "memory", lab["V"]["FIRST"])
+    times = lab["V"]["calibrate"](chart, mem)
+    remainder = Counter()
+    for name in ("AA", "AB", "BA", "BB", "AA2", "AA7"):
+        edges = lab["edges"](chart, rows[name])
+        dest = (9, 20, 1) if name[1] == "A" else (3, 8, 1)
+        for door in (102, 106):
+            mark = (102, 139, 1)
+            path = []
+            while mark != dest:
+                [(mark, term)] = [(b, k) for a, b, k, _ in edges if a == mark
+                                  and (path or b[1] == door)
+                                  and (mark[1] != dest[0] or b == dest)]
+                assert term not in path
+                path.append(term)
+            positive = (door == 102) == (name in ("AA", "AB", "BA"))
+            if positive:
+                remainder.update(path)
+            else:
+                remainder.subtract(path)
+    remainder.update(times[2])
+    remainder.update(times[7])
+    remainder.subtract({k: 3*v for k, v in times[1].items()})
+    assert not -remainder
+    # The twelve surviving terms start at Y and return to X across trials.
+    loop = [79, 52, 35, 18, 7, 16, 29, 14, 5, 0, 7, 16, 33, 52]
+    assert Counter((k[0], k[1], k[3]) for k in remainder.elements()) == Counter(
+        zip(loop, loop[1:], loop[2:]))
+    with pytest.raises(AssertionError):
+        lab["crossing"](chart, rows | {"AA": rows["early"]}, times)
+    with pytest.raises(AssertionError):
+        lab["crossing"](chart, rows | {"AA7": rows["AA2"]}, times)
+    # A missing passage in the proposed upper witness breaks the equations.
+    wrong = lab["COST"] | {(79, 52): 6}
+    with pytest.raises(AssertionError):
+        lab["slopes"](chart, rows["AA"], lab["edges"](chart, rows["AA"]), wrong)
+
+
 def test_include_the_paid_setup_in_the_timing_comparison():
     root = HERE.parents[3] / "duration/free_turns"
     lab = run_path(str(root / "peer_memory.py"))

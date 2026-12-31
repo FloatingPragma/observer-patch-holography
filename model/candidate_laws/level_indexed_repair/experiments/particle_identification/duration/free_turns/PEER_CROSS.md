@@ -1,0 +1,69 @@
+# Can the observers bound a return without a launch signal?
+
+**Yes, under repeatable local delays.** Observer 52 hears 33, pays 79 and hears 79. Call the receipts X and Y. On the [68-transfer work flight](PEER_SCALE.md#keeping-the-whole-paid-preparation) the interval between them is strictly between 12 and 19 calibrated increments, including handling. The earlier upper limit of 14 used two externally ordered purchases. Here every purchase is made at opening. The wider limits are sharp for these comparisons.
+
+This is level-indexed repair v0.1, bounded Level 202, q97, seed 1477. We still supply the preparation, grant settings and the repeatability rule below. The final law, proper time and rest mass remain open.
+
+## 1 · What changed at the fork?
+
+On each copy of the settled account, pay for the first exits, then fund 178 and 102 once each. The [first eight releases](peer_cross.json.gz) missed the fork. The setting for the return at 102 took precedence over its first payment. It paid 137 first. We kept these records and [specified the correction](PEER_CROSS_PLAN.md) before repeating the test.
+
+In the [repeat](peer_paired.json.gz), 102 first paid 139. Observer 139 heard 102 and 178 and paid 102 and 106. There was no later intervention. Both orders of service gave identical journals.
+
+## 2a · What the listeners predicted
+
+Start both paths at the first receipt at 139 from 102. Follow the payments by contact and occurrence. One path goes through 102 and the other through 106. End both on the same receipt of a payment from 9 or 3. No two incoming receipts need the same date.
+
+| Release | Route through 102 | Return setting at 52 | Opening at the meeting |
+|---|---|---:|---|
+| AA | 33 to 18 | 1 | 9 heard 2 and 18, then paid 20 |
+| BB | 29 to 0 | absent | 3 heard 0 and 10, then paid 8 |
+| AB | 33 to 18, then 29 to 0 | 1 | 3 heard 0 and 10, then paid 8 |
+| BA | 29 to 0, then 33 to 18 | 1 | 9 heard 2 and 18, then paid 20 |
+| AA2 | 33 to 18 | 2 | 9 heard 2 and 18, then paid 20 |
+| AA7 | 33 to 18 | 7 | 9 heard 2 and 18, then paid 20 |
+
+AB and BA connect the two routes through 7 and 16. All six meetings occurred. Exchanging only the route through 106 between AA and AA2 broke both meetings as predicted. Observer 9 heard 18, paid 20 and heard 2 in the first control. It heard 2, paid 20 and heard 18 in the second.
+
+## 2b · Where the positive unit comes from
+
+For each passage from one receipt to the next along a payment path use the [full local comparison](PEER_MEMORY_PLAN.md) at both ends. Include the paid setup word, local purchases, the ordered history up to each mark, the intake groups and the position of the issue. Assume a common additive time scale with positive delays that repeat for identical descriptions. The [24 untriggered calibration meetings](PEER_SCALE.md#keeping-the-whole-paid-preparation) give \(T_n=T_1+(n-1)g\) for the thirteen returns from X to Y. This step uses no sign for g.
+
+Add the path durations in AA, AB and BA and subtract those in BB, AA2 and AA7. The result is the same on both sides because each meeting shares its start and finish.
+
+* On the side through 106 every delay cancels.
+* On the side through 102 the result is \(3T_1-T_2-T_7+H\). The twelve terms of H follow the consecutive triples in the list below. For example, the first is the delay from 52 hearing 79 to 35 hearing 52.
+
+~~~text
+79  52  35  18  7  16  29  14  5  0  7  16  33  52
+~~~
+
+These are passages across releases. No single payment went around this list. Each term is strictly positive. Substitution gives
+
+\[
+ 7g=T_1+H>0,\qquad 0<T_1<7g,\qquad 12g<T_{13}<19g .
+\]
+
+Only the calibration releases enter the equations. Every label on the return of the separately funded [work flight](peer_memory.json.gz) matches setting 13. No work price, scheduler date or conversion to seconds enters the calculation.
+
+## How much repeatability is needed?
+
+**A bound on absolute drift gives a finite error.** Allow any two passages with the same label to differ by at most \(\epsilon\). On the calibration releases 13/8/4 and 1/0/0 take the difference between their X to Y intervals and divide by twelve. Call this \(g_*\). With exact repeatability it equals g. For the work flight W the [integer calculation](peer_cross_read.py) gives
+
+\[
+ 12g_*-26\epsilon < W < 19g_*+\frac{4508}{12}\epsilon .
+\]
+
+The lower limit pairs the 26 passages on the work flight with the long calibration return. The short calibration return is positive. For the upper limit start with \(12W-228g_*\). Add the zero differences between paths at the meetings with the integer weights in `certificate`. First combine coefficients on each actual passage within its own release. Then pair occurrences of the same label with opposite signs across releases. The 4,508 pairs cost at most \(4{,}508\epsilon\) in all. Twelve labels retain strictly negative coefficients. This is a sufficient allowance. The experiment supplies no value for \(\epsilon\).
+
+**Percentage drift alone can lose the upper limit.** The following constructions check every local order and matched delay in the comparison. They use possible dates, never measured times.
+
+1. With only the earlier untriggered trials, postpone Y and the first receipt at 16 from 29 wherever present. Postpone every receipt forced later by local order or payment. The same shift on this set increases each return equally and preserves all matched delays across copies in the sense that their changes agree. Thus g stays fixed while W can grow without limit.
+2. With the crossing trials added, the same change breaks repeatability only on two labels for the passage from 10 hearing 25 to 3 hearing 10. A second shift increases all passage delays ending on payments from 139 to 102 or from 10 to 3 by a common amount. All others stay fixed. It changes no return at 52. By making the second shift large enough, the first shift can be arbitrarily large at arbitrarily small fractional disagreement on those two labels.
+3. For exact matches the [earlier lower limit](PEER_SCALE.md#why-the-interval-cannot-be-narrowed-from-these-comparisons) survives. To approach the upper limit add a positive multiple of the shifts in `COST` to the strict dates. The reader checks that a consistent assignment exists for all orders and that each \(T_n\) increases by \(6+n\) per multiple. Hence g increases by one and W by nineteen. Neither endpoint can be improved using the stated measurements and assumptions.
+
+The next comparison needs an independent limit on delays or their absolute variation. Identical replay journals alone do not measure drift.
+
+## Replay
+
+Run `python -IBS peer_cross_read.py` to check the pinned journals and both limits. The [independent test](../../../../test_clocked_target.py) follows each payment forward from the fork and checks the twelve surviving terms. With the native dependencies run `python -IB peer_cross.py` and `python -IB peer_cross.py --paired` to reproduce the original and corrected records in both service orders.
