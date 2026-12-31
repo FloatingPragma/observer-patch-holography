@@ -79,6 +79,7 @@ Each clock is an observer’s own count of receipts. Which comparisons between c
 
 | Experiment | Reading to reproduce |
 | --- | --- |
+| [Recover the spacing of four readings](experiments/clock_crossing/diamond/README.md) | Four interval counts recover 545 sampling schedules. [Three arms and two diagonals](experiments/clock_crossing/diamond/GEOMETRY.md) exclude direct travel at one speed between stationary points in three model spaces under an exact delivery threshold. |
 | [Two identical journals and opposite clock ratios](experiments/clock_crossing/README.md) | A mark identifies an earlier receipt in 2,718 new readings. Two complete books can still leave the second crossing unresolved. [Three clocks constrain motion](experiments/clock_crossing/MOTION.md). |
 | [Same clock readings, different signals](experiments/clock_crossing/two_lines/README.md) | Changing one distant door splits three labels that reached 1455 on the same payment. The payment sequence and clock reports at both readers still agree through the measurement. |
 | [Paired clock readings](experiments/paired_ticks/README.md) | Two stations distinguish journeys with the same local exchanges. The twelve enrolled clocks require a relative Lorentz factor above 43 in a flat 3+1 chart if each keeps a steady rate. |
