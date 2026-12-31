@@ -1,0 +1,7 @@
+# Could either receipt count be a clock by itself?
+
+Apply the [separately funded turn test](../../../../../../source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep/higher_dose/signed_clock/source_transfer/source_reading/adjacent_response/same_flight_prices/work_chart/turnaround/interval_clocks/carried_source/peer_turn/README.md) to U and W on the [two-source data](DUAL.md). This is level-indexed repair v0.1 on bounded Level 202. The final law remains open.
+
+**2b · Discovery.** All receipts with one constant period per observer give incompatible ratios across the final 768 settings. Selecting just D at U and L at W leaves an open interval from 6/5 to 22/17. The relative origin can vary freely on each release. Test a ratio of 5/4 from inside this interval on earlier, separately recorded combinations of powers. The ratio is picked from the interval. The test asks whether the records permit that guess.
+
+**2b · Transfer.** Use the 768 double-supply stopped-branch trials and the 768 width-ten cleared trials. Keep the failed optical settings in the comparison. Predict that 5/4 still works for the selected receipts. Report all misses and the interval for each new set. Separately check whether the two clocks can have identical periods through their seventh selected receipts. This tests consistency of a prefix with the full causal order. It does not impose a rate on later receipts.
