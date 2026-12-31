@@ -87,7 +87,25 @@ def turns(n, ref, fresh):
     return left + far + tip + right if fresh else tip + left + right + far
 
 
+def separate():
+    """Local launches only. The omitted input changes the intake at 73."""
+    left, right = ((33, 1),), ((48, 1), (14, 1))
+    for n in range(7, 11):
+        first = ((33, 52),) + tuple(turn for turn in turns(n, 7, True) if turn[0] != 102)
+        yield f"{n}/left", first, left, None
+        for ref in (8, 9):
+            second = ((48, 73), (14, 31), (31, 50), (50, 73), (73, 102),
+                      (102, 137 if ref == 8 else 139), (137, 102), (139, 102))
+            if n == 7:
+                yield f"{ref}/right", second, right, None
+            yield f"{n}/{ref}/both", first + second, left + right, None
+            yield f"{n}/{ref}/omit", first + second, left + right[:1], None
+
+
 def settings(stage):
+    if stage == "separate":
+        yield from separate()
+        return
     if stage == "loop":
         for i in (0, 1):
             for m in (2, 3):
@@ -205,7 +223,7 @@ if __name__ == "__main__":
     parser.add_argument("stage", choices=("span", "unit", "change", "extra", "race",
                                           "first", "loop", "repeat", "seven", "match", "dial",
                                           "transfer", "route", "reserve", "warm", "source",
-                                          "listen", "gate", "step", "sign", "hold"))
+                                          "listen", "gate", "step", "sign", "hold", "separate"))
     parser.add_argument("--record", action="store_true", help="Create a missing comparison archive.")
     args = parser.parse_args()
     if not __debug__:

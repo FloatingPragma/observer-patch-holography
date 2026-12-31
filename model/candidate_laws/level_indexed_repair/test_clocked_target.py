@@ -15,6 +15,21 @@ HERE = (Path(__file__).parent / "experiments/particle_identification/energy"
         / "recoil/shared_motion_reading/hold")
 
 
+def test_two_funded_return_readers():
+    root = HERE.parents[3] / "duration/free_turns"
+    lab = run_path(str(root / "peer_separate.py"))
+    lab["check"]()
+    # Read the two announcements with no launch records or other local books.
+    chart, *_ = lab["Z"]["inputs"]()
+    assert lab["left"](chart, {"79": "0302"}) == 7
+    assert lab["left"](chart, {"79": "03010502", "110": "030005010402"}) == 10
+    assert lab["right"](chart, {"102": "030205000401"}) == 9
+    with pytest.raises(ValueError):
+        lab["right"](chart, {"102": "0302050004"})
+    with pytest.raises(KeyError):
+        lab["left"](chart, {"79": "03010502"})
+
+
 def test_history_steps_and_separate_ordering_control():
     """Cancel the signed terms explicitly with ten circuits, without elimination."""
     from collections import Counter

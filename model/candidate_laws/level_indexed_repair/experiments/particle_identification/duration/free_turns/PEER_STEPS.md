@@ -1,5 +1,7 @@
 # Four equal, positive changes at observer 7
 
+The [separate clocks at 52 and 73](PEER_SEPARATE.md) measure the same change with different listeners and no purchase during flight.
+
 **A comparison of two releases determines which way the clock changes.** Use level-indexed repair v0.1, the bounded Level 202 q97 account with seed 1477. At 7 mark the second and third receipts from 16 after release. With both arms at setting i call the interval between those marks D(i). The apparatus has five settings from 5 through 9. On the routes through 67, through 69 and with the detour at 96, the records imply
 
 \[
