@@ -31,12 +31,13 @@ def visit(u, active):
             yield u
 
 
-def turns(j, m):
+def turns(j, m, extra=False):
     left = [176, 221, 176, 223, 180, 141, 112, 81, 54, 33, 52]
-    left += [*S["visit"](52, S["LEFT"][:j]), 35, 18, 7, 16, 7]
+    left += [*S["visit"](52, S["LEFT"][:j+int(extra)]), 35, 18, 7, 16, 7]
     short = [44, 67, 44, 69, 98, 133, 168, 131, 170, 135, 174]
     right = [178, 221, 178, 139, 106, 143, 174, 135, 100, 71, 46, 31]
-    right += [*S["visit"](31, S["RIGHT"][:j]), 14, 29, 16]
+    selected = S["RIGHT"][:j] + ((77,) if extra else ())
+    right += [*S["visit"](31, selected), 14, 29, 16]
     outer = [174, 219, 264, *visit(264, SELECT[:m]), 219, 268, 229, 182, 225, 178]
     assert len(outer) == 9 + 2*m
     doors = dict(S["first_exits"](left, short, right, outer))
@@ -44,26 +45,32 @@ def turns(j, m):
     return tuple(doors.items())
 
 
-def measure(bank, reverse, j, m, mode):
+def supply(bank):
     # This empty contact must be funded before it can return a payment.
     supplied = Q["reserve"](bank, {266: 1})
     assert supplied.stock[266] == 0
     grant = Q["admit"](supplied, 266, 1)
     assert supplied.stock[266] == 1
-    settings = dict(turns(j, m))
+    return supplied, [grant]
+
+
+def measure(bank, reverse, j, m, mode):
+    supplied, fill = supply(bank)
+    settings = dict(turns(j, m, mode == "extra"))
     if mode != "first":
         settings[44] = 69
     funds = ((264, 1),) if mode == "solo" else ((221, 3), (44, 1))
     row = S["LAB"]["run"](supplied, reverse, tuple(settings.items()), funds)
-    row["fill"] = [grant]
+    row["fill"] = fill
     return row
 
 
-def acquire(move):
+def acquire(modes):
     cases = {}
     for bank, reverse in S["W"]["S"]["openings"]():
-        for mode in (("fast", "solo") if move else ("first",)):
-            for j in ((7,) if mode == "solo" else range(5, 9)):
+        for mode in modes:
+            choices = {"solo": (7,), "extra": (5, 6)}
+            for j in choices.get(mode, range(5, 9)):
                 for m in range(17, 21):
                     key = f"solo/{m}" if mode == "solo" else f"{j}/{m}"
                     row = measure(bank, reverse, j, m, mode)
@@ -76,13 +83,16 @@ def acquire(move):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true", help="Create a missing archive.")
-    parser.add_argument("--move", action="store_true", help="Shorten the feeder and release 264 alone.")
+    select = parser.add_mutually_exclusive_group()
+    select.add_argument("--move", action="store_true", help="Shorten the feeder and release 264 alone.")
+    select.add_argument("--extra", action="store_true", help="Add one excursion to 77.")
     args = parser.parse_args()
     if not __debug__:
         sys.exit("Enable assertions.")
-    data = acquire(args.move)
+    data = acquire(("fast", "solo") if args.move else ("extra" if args.extra else "first",))
     raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
-    path = HERE / ("peer_move.json.gz" if args.move else "peer_double.json.gz")
+    name = "move" if args.move else "fourth" if args.extra else "double"
+    path = HERE / f"peer_{name}.json.gz"
     if args.record:
         with path.open("xb") as f:
             f.write(gzip.compress(raw, mtime=0))
