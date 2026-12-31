@@ -434,7 +434,28 @@ def test_exterior_phase_uses_three_books_from_the_same_shot():
         read(chart, rings[1], panel | {1937: panel[1937][:5]})
 
 
-@pytest.mark.parametrize("file", ["read.py", "transfer.py", "loan.py", "rim.py", "one.py"])
+def test_passive_prediction_survives_cut_but_rejects_borrowed_or_damaged_mark():
+    lab = run_path(str(ROOT / "half_rate/independent_time/passive.py"))
+    chart, at = lab["layout"](5, False)
+    books = next(lab["trials"](lab["load"]()["5/0/0"]))
+    panel = {u: books[u] for u in lab["READERS"]}
+    read = lab["decide"]
+    labels, cuts = read(chart, at, panel)
+    prefixes = {u: books[u][:j+1] for u, j in cuts}
+    assert read(chart, at, prefixes) == (labels, cuts)
+    with pytest.raises(AssertionError):
+        read(chart, at, panel | {2034: books[2034]})
+    with pytest.raises(AssertionError):
+        read(chart, at, prefixes | {2045: prefixes[2045][:-1]})
+    # Flip a payload bit at A. The payer's matching issue has not changed.
+    word = bytearray(books[2034])
+    k = next(i for i, op in enumerate(word) if op % 8 >= 3)
+    word[k] ^= 8
+    with pytest.raises(AssertionError):
+        lab["spend"](chart, at, books | {2034: bytes(word)})
+
+
+@pytest.mark.parametrize("file", ["read.py", "transfer.py", "loan.py", "rim.py", "one.py", "passive.py"])
 def test_work_rates_on_settled_books(file):
     run_path(str(ROOT / "half_rate/independent_time" / file))["check"]()
 
