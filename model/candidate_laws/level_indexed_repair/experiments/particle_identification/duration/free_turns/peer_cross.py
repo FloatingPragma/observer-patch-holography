@@ -38,10 +38,13 @@ def proposed(start, stop, n=1, extra=None):
     return tuple(settings.items())
 
 
-def acquire():
+def acquire(paired):
     settings = {s: proposed(*s) for s in ("AA", "BB", "AB", "BA")}
     settings.update(AA2=proposed("A", "A", 2), AA7=proposed("A", "A", 7),
                     early=proposed("A", "A", 1, 2), late=proposed("A", "A", 2, 0))
+    if paired:
+        settings = {key: ((102, 139),) + tuple((u, v) for u, v in turns if u != 102)
+                    for key, turns in settings.items()}
     cases = {}
     for bank, reverse in LAB["S"]["openings"]():
         for key, turns in settings.items():
@@ -55,11 +58,12 @@ def acquire():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true", help="Create a missing archive.")
+    parser.add_argument("--paired", action="store_true", help="Start 102 at 139.")
     args = parser.parse_args()
     if not __debug__:
         raise SystemExit("Enable assertions.")
-    raw = json.dumps(acquire(), sort_keys=True, separators=(",", ":")).encode()
-    path = HERE / "peer_cross.json.gz"
+    raw = json.dumps(acquire(args.paired), sort_keys=True, separators=(",", ":")).encode()
+    path = HERE / ("peer_paired.json.gz" if args.paired else "peer_cross.json.gz")
     if args.record:
         with path.open("xb") as f:
             f.write(gzip.compress(raw, mtime=0))

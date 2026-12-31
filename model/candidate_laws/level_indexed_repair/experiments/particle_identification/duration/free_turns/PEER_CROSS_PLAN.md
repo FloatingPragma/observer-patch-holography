@@ -24,3 +24,7 @@ At 9 expect the first three entries to be 2, 18, pay 20. At 3 expect 0, 10, pay 
 For each meeting start at 139's first receipt from 102 and finish on the receipt of the specified payment. The two paths have equal total duration. Take AA, AB and BA with a plus sign and BB, AA2 and AA7 with a minus sign. Every term through 106 should cancel, including the delays at each end. On the other side predict twelve positive passages plus three copies of the shortest return at 52, less returns 2 and 7. Check every label at both ends, including the entire local preparation. No reading on a different preparation can fill a missing term.
 
 The [24 meetings](PEER_MEMORY_PLAN.md) give \(T_n=T_1+(n-1)g\) with no sign assumed for g. If the cancellation holds, the twelve positive terms and \(T_1\) sum to \(7g\). This would give \(g>0\) and \(12g<T_{13}<19g\) on the separately funded work flight. Test the untriggered calibration without the crossing as a control for what the new releases add. A finite bound under repeatable delays would still leave the physical timing of the instrument to establish.
+
+## Repeat with the first payment corrected
+
+The first eight releases failed at the fork. The first path set 102 toward 137 before the second path could set it toward 139. The first payment from 102 therefore went to 137. Retain all eight records. Set 102 to pay 139 first. The next door takes it to 137 after the return. Repeat the same six predictions and both controls with this change only.
