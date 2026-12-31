@@ -1,0 +1,11 @@
+# Change one guide door before the signed reading
+
+The [earlier timing test](TRANSFER_PLAN.md) varies a comparison route and adds simple returns. Now keep the comparison route fixed, change the route to Y and repeat the signed measurement **at Y itself**. Use level-indexed repair v0.1. The final law remains open.
+
+**1 · Switch.** Use the two delivered triggers, two first comparison returns (through 32676893 and 32674328), both optical senses and both larger widths. Prepare all alternatives on every copy. At 32670748 aim the first issue at 32670725, 32670751 or 32670739 using zero, one or two paid turns after the common preparation. Collect those setting payments. Predict identical working balances and identical first doors except at that one station. The control after three turns should reproduce the first release despite the extra preparation history. After launch there is no controller action.
+
+The usual passage from 32670748 to 32670726 runs through 32670725. The second runs through 32670751, 32670744 and 32670723. The third returns to 32670739, whose next door should take the payment through 32670742, 32670741, 32670746 and then the second branch from 32670751. The comparison route always has twelve payments.
+
+**2b · Timing.** Predict guide lengths 10, 12, 16, 10. From the first trigger receipt at X to the receipt from P at Y, predict changes of **0, R, 3R, 0** relative to the first guide on the B calibration. Test the actual terms including the second response of 32670739. None of the four dates may use T's book. Separately predict the arrival difference at T as h plus **−1, 0, 2, −1** times R. In the marked controls expect U to read **1, 3, 2, 1**. Test ordinary and missing-X launches.
+
+**2a · Same instrument.** On an unmarked copy stop on the first receipt at Y. Match the entire measured prefix through that event. Repeat the paid single redemption after isolating pending pilot work. Predict the same nine measured totals and signed value −3 on all settings, with one job saved at E after settlement on the free copies. Check whether Y's own first word, or the pre-meeting books of its immediate neighbours, can discriminate the routes. The two arrival orders depend on the comparison apparatus. A different duration along a different path would give no speed at a fixed path length.
