@@ -15,3 +15,11 @@ At 3 expect to hear 0 and pay 10 before the purchase. Expect the next entry to b
 Try 9 against 7 and 7 against 9. On both, predict that 5 hears 12 and 14 together on their second arrivals, then pays 0. Check the first eight entries at 5 against the late release through 27 at 7 against 5. Require a second route from P to Q using only regular passages, excluding station 3. Compare it with Q to P on the old late release. Predict that the sum equals 2g with the full ordered histories at **both** ends of each passage.
 
 Allow calibration on the 60 through 67, the four shorter returns and the earlier cases through 27 other than the two comparison releases. Keep the new releases out of those calibration equations. Report the two directions separately. The test is for a positive difference in an instrument with a supplied controller. It does not set an absolute rate or grant the observer a proper-time clock.
+
+## Follow-up after the first two purchases
+
+The purchase really did put the issue to 0 at entry three at 3. Without it, entry three was an incoming payment from 10 instead. The expected second joint intake at 5 failed both times. Instead of hearing 27 for a third time, 12 heard 25 first. The second payment by 10 went to 25, which paid 42. A reply via 65 let 42 pay 67 and then 25. The first six entries at 5 matched. With 3 removed from the timing comparisons, the two paths had no common endpoint for timing P against Q.
+
+**1 and 2a.** Repeat the two pairs with and without the conditional purchase, changing just the first exit at 65 from 92 to 40. Expect 65 to pay 40 and 92 before it pays 42. Test whether this allows the third receipt from 27 at 12 to precede the reply from 25. Keep all earlier predictions, including the two separate signs and the missing reply at entry three in the controls. Use the same law, funding and service orders.
+
+**2b.** Keep 3 outside the graph. Use only 67, the four shorter returns and 10 against 8 early through 27 for the timing calibration. Test both 9 against 7 and 7 against 9 with the purchase against 7 and 5 late through 27. The predicted sum remains 2g.
