@@ -2,7 +2,7 @@
 
 **On one release U can tell how much later the optical deposit reached T.** U (33360900) counts payments from its own clock source D (33360925). The first reply from T (33360903) carries a record of which two reports T learned first. Two short flights have identical clock counts and identical local payment words at U. That one record separates them. For the longest flight U has to wait for a second reply.
 
-This is a prepared bounded Level 202 measurement under level-indexed repair v0.1. The final law remains open. The six delays are differences from the shortest path on the [B calibration](README.md#from-bs-clock-to-the-arrival-order-at-t) **if** the specified payment delays repeat. Without that assumption U distinguishes six route classes and a blank. There is no common start date for D and X in the reading.
+This is a prepared bounded Level 202 measurement under level-indexed repair v0.1. The final law remains open. The six delays are differences from the shortest path on the [B calibration](README.md#2b--from-bs-clock-to-the-arrival-order-at-t) **if** the specified payment delays repeat. Without that assumption U distinguishes six route classes and a blank. There is no common start date for D and X in the reading.
 
 [Two readers without marks](JOINT.md) recover all six classes and vacancy by comparing one bit at the first shared payment.
 

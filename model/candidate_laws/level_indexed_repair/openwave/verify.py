@@ -110,6 +110,8 @@ def run():
         f"{WORK_CHART}/turnaround/interval_clocks/carried_source/read.py",
         f"{WORK_CHART}/turnaround/interval_clocks/carried_source/exterior_balance/forecast.py",
         f"{WORK_CHART}/turnaround/interval_clocks/carried_source/exterior_balance/read.py",
+        f"{WORK_CHART}/turnaround/interval_clocks/carried_source/peer_turn/read.py",
+        f"{WORK_CHART}/turnaround/interval_clocks/carried_source/peer_turn/period_ratio.py",
         "../experiments/source_cone_geometry/free_release/ow26_closure/enclosed_current/free_path/source_cycle/order_entropy/region/recurrent/clocked_sky/boundary_capacity/area_reading/survey_geometry/modular_cost/work_angle.py",
         f"{WORK_CHART}/source_meter/source_profile/continuing/forecast.py",
         f"{WORK_CHART}/source_meter/source_profile/continuing/read.py",
