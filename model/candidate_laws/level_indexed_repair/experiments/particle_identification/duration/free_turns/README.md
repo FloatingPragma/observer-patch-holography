@@ -1,5 +1,7 @@
 # What time can a single free payment keep?
 
+**[Can we cancel a delay in the detector?](PEER_CLOSE.md)** Observers 135 and 215 finish on the same payers they started with. Four preliminary trips match their last 24 local entries at both ends. Two disjoint calibration samples predict the same duration for the two returns under a stronger rule for repeated delays. The previous interval at 135 ended earlier, on another payer.
+
 **[How long are the two inner returns?](PEER_ARC.md)** On the shortest corrected work setting their sum lies strictly between 22 and 27 increments with repeatable delays and the supplied launch orders. [Without launch orders](PEER_RING.md) the sharp limits are 22 and 47. The full return has no finite upper limit. The earlier studies below give the limits on their own sets of releases.
 
 **[One listener](PEER_GUIDE.md) can distinguish all seven changes on the two-clock route.** Observer 12 compares two signals on at most two prepared copies. The first guide shared a setup payment with the work apparatus. The rerouted guide transfers the increment to seven separate purchases under repeatable delays. The two baseline durations can vary independently.

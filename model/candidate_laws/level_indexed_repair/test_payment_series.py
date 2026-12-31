@@ -290,3 +290,60 @@ def test_clock_closure_without_launch_orders():
                 target.subtract({k: coefficient*n for k, n in Counter(inside).items()})
     assert not any(guides.values())
     assert [n for n in arms.values() if n] == [1]*32
+
+
+def test_same_payer_returns():
+    read = run_path(str(ROOT / "peer_close_read.py"))
+    read["check"]()
+    # Independent backward walks. Count the intermediate receipts and check
+    # the detour has been removed on just one path. Counts are not times.
+    old, chart = records("close")
+    short, other = records("trim")
+    for key, row in short.items():
+        before, after = paths(old[key], chart), paths(row, other)
+        for p, h in ((170, 135), (264, 215), (217, 172), (211, 166)):
+            start, end = (p, h, 1), (p, h, 2)
+            a, = before(start, end)
+            b, = after(start, end)
+            homes = [term[-1][0] for term in a]
+            if h == 166:
+                i = homes.index(98)
+                assert homes[i:i+4] == [98, 129, 98, 133]
+                del homes[i+1:i+3]
+            assert homes == [term[-1][0] for term in b]
+    for key, row in old.items():
+        if key.endswith("/stop"):
+            back = paths(row, chart)
+            for p, h in ((170, 135), (264, 215)):
+                with pytest.raises(KeyError):
+                    back((p, h, 1), (p, h, 2))
+
+
+def test_paid_history_is_part_of_the_clock():
+    read = run_path(str(ROOT / "peer_close_read.py"))
+    period, chart = records("period")
+    close, _ = records("close")
+    for key, row in period.items():
+        for h in ("135", "215"):
+            word = bytes.fromhex(row["paid"][h])
+            for trip in row["history"]:
+                assert h not in trip["paid"]
+                word += bytes.fromhex(trip["books"][h])
+            tape = bytes.fromhex(row["books"][h])
+            marks = [i for i, op in enumerate(tape) if op == tape[0]]
+            assert marks == [0, 6]
+            words = [word+tape[:i] for i in marks]
+            common = next(i for i, (x, y) in enumerate(zip(*map(reversed, words))) if x != y)
+            assert common == 24
+        assert close[key]["books"] == row["books"]
+    k = "10/17/two"
+    for change in ("reset", "payment", "missing"):
+        broken = deepcopy(period[k])
+        if change == "reset":
+            broken["history"][1]["paid"]["215"] = "04"
+        elif change == "payment":
+            broken["history"][2]["actions"][0][0][1] += 1
+        else:
+            broken["history"].pop()
+        with pytest.raises(AssertionError):
+            read["warm_returns"](chart, broken, close[k])
