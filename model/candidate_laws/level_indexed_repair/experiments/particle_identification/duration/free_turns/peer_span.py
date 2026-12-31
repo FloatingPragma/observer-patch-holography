@@ -89,6 +89,15 @@ def settings(stage):
     elif stage == "span":
         for aim in (27, 69, 67):
             yield from launches(aim, base(aim), ("off", "opening", "early", "late"))
+    elif stage == "route":
+        mount, grants, _ = choices("match")["long"]
+        common = dict(mount)
+        common.update({79: 110, 110: 79, 0: 7})
+        yield "eight", tuple(common.items()), grants[:2], None
+        warm = {**common, 7: 18, 18: 9, 9: 20}
+        yield "warm", tuple(warm.items()), grants, None
+        nine = {**common, 7: 18, 18: 7, 110: 83, 83: 110}
+        yield "nine", tuple(nine.items()), grants[:2], None
     elif stage == "transfer":
         # Extend both branches of the separate comparison at 33.
         mount, grants, _ = choices("match")["long"]
@@ -155,14 +164,16 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stage", choices=("span", "unit", "change", "extra", "race",
                                           "first", "loop", "repeat", "seven", "match", "dial",
-                                          "transfer"))
+                                          "transfer", "route", "reserve"))
     parser.add_argument("--record", action="store_true", help="Create a missing comparison archive.")
     args = parser.parse_args()
     if not __debug__:
         raise SystemExit("Enable assertions.")
-    if args.stage in ("unit", "extra"):
+    buyers = {"unit": (7, 16, 18, 0, 29, 33, 52, 54), "extra": (44, 67, 94, 35, 25, 42),
+              "reserve": (48, 79, 110, 83)}
+    if args.stage in buyers:
         collect = run_path(str(HERE / "payer_pulses.py"))["collect"]
-        data = collect((7, 16, 18, 0, 29, 33, 52, 54) if args.stage == "unit" else (44, 67, 94, 35, 25, 42))
+        data = collect(buyers[args.stage])
     else:
         data = acquire(args.stage)
     raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
