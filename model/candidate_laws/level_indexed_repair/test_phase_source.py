@@ -52,3 +52,52 @@ def test_transients_and_integer_bounds():
             else:
                 raise AssertionError((extra, hand))
     assert latest == 62
+
+
+def test_fringe_rates_and_false_agreement():
+    r = run_path(str(SOURCE / "fringes.py"))
+    assert r["check"]() == {"correct": 24192, "repeat": 168, "caught": 152, "alias": 8}
+    for bins, bound, shifts in [((55, 21), 0.00950691704433, (55, 89)),
+                                ((55, 21, 18, 48), 0.9863302539371, (63, 81))]:
+        loss, places = r["losses"](bins)
+        assert abs(loss-bound) < 1e-12 and places == shifts
+
+
+def test_three_paths_on_complete_spheres():
+    r = run_path(str(SOURCE / "three.py"))
+    assert r["check"]() == {"joint": 7285, "withheld_bits": 4250304, "alias": 94, "paired": 92}
+
+
+def test_three_paths_on_every_initial_hand():
+    from itertools import combinations_with_replacement
+
+    r = run_path(str(SOURCE / "three.py"))
+    model = r["R"]["P"]
+    contacts = r["load"]()[0]["contacts"]
+    doors = r["tagged"]({int(h): pair[0] for h, pair in contacts.items()})
+    for path in r["ARMS"]:
+        model["WEIGHT"].update(zip(path, r["G"]["WEIGHTS"]))
+        orbit = model["cycle"](path, 144, doors)
+        latest = 0
+        for hand in product(range(3), repeat=5):
+            for pair in combinations_with_replacement(range(6), 2):
+                state = hand, tuple(pair.count(i+1) for i in range(5))
+                phase = -model["coordinate"](path, state, 144, doors)
+                for t in range(63):
+                    if state == orbit[(phase+t) % 144][0]:
+                        latest = max(t, latest)
+                        break
+                    state = model["step"](path, state, doors)[0]
+                else:
+                    raise AssertionError((path, hand, pair))
+        assert latest == 62
+
+
+def test_the_unknown_appointment_over_its_full_range():
+    r = run_path(str(SOURCE / "three.py"))
+    lookup = r["table"]()
+    for k in range(144):
+        for s in r["G"]["MENU"]:
+            phases = tuple((k-w) % 144 for w in r["delays"](s))
+            assert r["decode"](phases, lookup) == (k, s)
+        assert r["decode"]((k, k, k), lookup) == (k, ())

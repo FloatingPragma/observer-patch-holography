@@ -6,6 +6,8 @@ These are prepared instruments on complete Level 3 under level-indexed repair v0
 
 [First plan](PLAN.md) · [Second plan](PAIR_PLAN.md) · [Contact lists](design.py) · [One-unit reader](read.py) · [Two-unit reader](pair.py)
 
+[Two frequencies and a false interval](FRINGES.md) · [Three clocks separate the date from the disturbance](THREE.md)
+
 ## 2a · What reaches each reader?
 
 The first group reads 370, 609 and 530. The second reads 282, 527 and 516. Each group links its three intakes by the matched payments along its [route](PLAN.md). The receivers differ. The routes share some links, and both groups use the same calibration and the same early answer when available. They are two checks on an opening.
