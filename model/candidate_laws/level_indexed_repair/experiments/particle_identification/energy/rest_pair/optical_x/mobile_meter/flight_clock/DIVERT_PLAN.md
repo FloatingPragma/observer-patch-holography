@@ -1,0 +1,9 @@
+# Can the clock keep its rate without confusing the last guide with a blank?
+
+The [backward turn at H](COMPENSATE_PLAN.md) restored the timing comparisons in the pilot analysis. The old joint reader lost the longest guide and failed to classify the next longest. Keep those failures. This is a new prediction on the same bounded Level 202 level-indexed repair v0.1 apparatus. The final law remains open.
+
+**1 · Proposed mechanism.** When full H starts at door two, it pays 33360921 on its first credit. At 33360921 the fourth H payment funds the first issue to K (33360898). K starts empty. It hears T, then 33360921. Its next payment goes back to T. On the longest guide with the adjusted H, T records that return from K before paying U. On the original empty-H guide the return from K arrives later. This would let T pay Y without having heard Y at all.
+
+**2a · Intervention.** Keep H full and facing door two. At K alone buy one forward turn, retiring its payout and the preparatory deposit so K still starts empty. K's first outgoing payment now goes to the empty 32674309. Compare with the backward-H runs at 25 and 28 grants at D and make fresh predictions at **26 and 29**. Use all twelve guides with and without X, both optical senses, both priorities, both widths and opposite scans. Require all releases to settle. On matched copies require the same working balances and starting doors apart from K. Predict no K payment to T before T's first issue to Y. Use the original two-reader comparison unchanged and predict all seven answers and the [first reply counts](RATE_PLAN.md). Keep every miss. A late change after the first readings is allowed.
+
+**2b · Timing.** Use the frozen eight-purchase calibration, the same censored books and the same rate and phase tests as before. Predict all four U intervals and all nine intervals with both detector books hidden. The new door is supplied. No part of the test converts the resulting rates to physical proper time.
