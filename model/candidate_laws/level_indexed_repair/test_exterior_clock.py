@@ -70,7 +70,7 @@ def test_supply_counterexample_at_both_priorities():
     assert reader["possible"](code(659, 57)) == [(338, 0), (659, 57)]
 
 
-def test_clock_selection_uses_ordinals_and_two_co_located_meters_respond_differently():
+def test_clock_selection_uses_ordinals_and_distinct_neighbours_change_supply():
     c = run_path(str(HERE / "cut_clock.py"))
     for row in c["rows"]():
         arms = c["devices"](row)
@@ -81,6 +81,27 @@ def test_clock_selection_uses_ordinals_and_two_co_located_meters_respond_differe
         intakes = [dict(block) for incoming, block in c["B"]["blocks"](row, 524) if incoming]
         payers = Counter(v for block in intakes[100:600] for v in block)
         assert payers == {527: 500, 275: 309, 537: 472 if row["straight"] else 468}
+
+
+def test_local_source_ratio_between_identified_issue_triples():
+    reader = run_path(str(HERE / "branches.py"))
+    for row in reader["rows"]():
+        # Count entries directly from the book, independently of the phase reader.
+        raw = bytes.fromhex(row["words"]["527"])
+        issues = [i for i, x in enumerate(raw) if x % 8 < 3]
+        start, stop = (issues[3*k-1] for k in (111, 753))
+        for end in (start, stop):
+            assert {x % 8 for x in raw[end-2:end+1]} == {0, 1, 2}
+            assert raw[end+1] % 8 >= 3
+        span = raw[start+1:stop+1]
+        assert sum(x % 8 < 3 for x in span) == 1926
+        assert len(span) - 1926 == (1739 if row["straight"] else 1737)
+
+        for u in ("520", "524"):
+            balance = 0
+            for entry in bytes.fromhex(row["words"][u]):
+                balance += 1 if entry % 8 >= 3 else -1
+                assert 0 <= balance <= 3
 
 
 def test_clock_table_threshold_and_credit_control():

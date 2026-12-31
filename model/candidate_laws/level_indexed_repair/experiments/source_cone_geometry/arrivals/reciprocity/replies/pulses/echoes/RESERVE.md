@@ -6,7 +6,20 @@
 
 The [cut experiment](CUT.md) presumes full funding on every exterior working contact for the observation window. Its reports require matching by ordinal and payload. In those books the matched root intake includes 527's ticket with zero-based ordinal equal to the call number minus two. This holds for every complete tree at either priority. The phase calculation discards those ordinals, but a participant with all the matching information can read the date directly. The [outside comparison](OUTSIDE.md) tests what 527 can recover from a window with no ticket numbers.
 
-There is a second warning even within the funded preparations. Take intakes 101 through 600 at 524, each marked by the next payment from 527. At either priority the branches give 309 payments from 275 and 468 from 537. The straight control gives 309 and 472. Changing the reserves at 514 and 516 and balancing them at 0 changes the ratio of the two counters in the same book. A common rescaling of time alone cannot account for this difference if each stream is assumed to have a fixed rate. Both counters are sensitive to the apparatus.
+At 524 take intakes 101 through 600, each marked by the next payment from 527. At either priority the branches give 309 payments from 275 and 468 from 537. The straight control gives 309 and 472. Changing the reserves at 514 and 516 and balancing them at 0 changes the ratio of two incoming streams. These are reports about different neighbours. A single receiver reading both streams does not make them two clocks at rest together.
+
+### Two counters at one station
+
+At funded station 527 count the entries strictly after the close of its 111th triple of issues through the close of its 753rd, numbering from one. In both [original openings](BRANCHES.md) this gives 1,926 issues. At either priority the straight control gives 1,739 receipts and the active branches give 1,737. These totals use only 527's own book. The endpoints have the same definition in separate runs. We have no calibration saying they enclose equal physical durations.
+
+Consider any counter that adds a fixed \(a\ge0\) per issue and \(b\ge0\) per receipt, the same in both runs, with \(a+b>0\). Its branch reading divided by its control reading lies in the exact range
+\[
+  \frac{1737}{1739}\ \le\
+  \frac{1926a+1737b}{1926a+1739b}\ \le\ 1 .
+\]
+This is a weighted mean of the endpoints, with weights \(1739b\) and \(1926a\). Each endpoint is attained. Two such counters agree exactly on the ratio only if their pairs of weights are proportional, by cross multiplication. This excludes an exact common rate change for all these counters. The difference is only two receipts, so an allowance of that size in the branch total could erase it. No comparison here selects a counter to measure proper time.
+
+A station starting with just its resident has a different restriction. It receives at most three units between visits and issues the entire excess at each visit. Inductively the unpaid balance is always between zero and three. On any interval issues and receipts then differ by at most three, and the same counter differs from \((a+b)\) times receipts by at most \(3a\). Agreement over many receipts can follow just from payment balance. The reserve at 527 removes that restriction.
 
 ### The changed opening
 
