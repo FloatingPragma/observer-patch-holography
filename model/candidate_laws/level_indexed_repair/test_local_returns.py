@@ -547,3 +547,53 @@ def test_minimum_winding_from_two_independent_lift_indices():
             t2 = -3*g+(3*g//period+1)*period
             if t1+t2 < g:
                 assert 3*max(Fraction(abs(a), 144), Fraction(abs(b), 107)) >= worst
+
+
+def test_time_invariant_classes_of_payment_balances():
+    # Build B from the matched contact table. Evaluate det(B) without
+    # eliminating leaves and check the drive generator on every site.
+    from math import lcm
+
+    m = run_path(str(ECHOES / "memory.py"))
+    row = next(m["C"]["rows"]())
+    arms = m["C"]["devices"](row)
+    periods, sizes = [], []
+    for root, first, end, factor in ((520, 273, 567, 48), (524, 275, 516, -107)):
+        sites = sorted(arms[root])
+        near, children = m["C"]["tree"](row, root, arms[root])
+        matrix = [[Fraction(3*(i == j)-(j in near[i])) for j in sites] for i in sites]
+        determinant = 1
+        for k, pivot in enumerate(matrix):
+            assert pivot[k] > 0
+            determinant *= pivot[k]
+            for i in range(k+1, len(sites)):
+                multiple = matrix[i][k]/pivot[k]
+                matrix[i] = [a-multiple*b for a, b in zip(matrix[i], pivot)]
+        sizes.append(determinant)
+        x = m["C"]["weights"](children, first)
+        assert all(3*x[u]-sum(x.get(v, 0) for v in near[u]) == (u == first) for u in sites)
+        periods.append(lcm(*(v.denominator for v in x.values())))
+        y = m["C"]["weights"](children, end)
+        assert all((9*factor*y[u]-m["W"][u]) % 9 == 0 for u in sites)
+        assert factor*x[end] == (Fraction(1, 3) if root == 520 else -Fraction(1, 3))
+    assert sizes == [144, 963] and periods == [144, 321]
+    assert sizes[0]*sizes[1] == 9*lcm(*periods)
+    # This one register generates all nine values.
+    assert m["W"][516] == 1
+    assert sum(m["W"][u]*(3-sum(v in m["W"] for v in row["contacts"][str(u)][0])
+                         -(u in (273, 275))) for u in m["W"]) % 9 == 0
+
+
+def test_prepared_messages_in_both_codes():
+    m = run_path(str(ECHOES / "memory.py"))
+    origin, results, control = m["score"]()
+    assert origin == 2 and control == (4, 2472, 6468)
+    assert set(results) == {(reverse, q, second)
+                            for reverse, q, second in product((False, True), range(9), (False, True))
+                            if q or not second}
+    for (reverse, q, second), row in results.items():
+        seen, missing, errors, changed = row
+        assert seen + missing == 891 and 257 <= seen <= 276
+        assert changed == seen and errors == 0
+        assert results[not reverse, q, second] == row
+    assert tuple(map(sum, zip(*results.values()))) == (8940, 21354, 0, 8940)

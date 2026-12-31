@@ -35,22 +35,24 @@ def prepare(reverse, straight):
     return replace(a, stock=stock)
 
 
+def settle(a, readers):
+    bank = A["Settlement"](a).advance()
+    assert bank.settled
+    digest = bank.fingerprint()
+    contacts = {u: [a.near[u].tolist(), a.priority[u].tolist()] for u in readers}
+    words = {u: bank.words(u)[:6000].tobytes().hex() for u in readers}
+    del bank
+    other = A["Settlement"](a).advance(reverse=True)
+    assert other.settled and other.fingerprint() == digest
+    return dict(digest=digest, contacts=contacts, words=words)
+
+
 def capture(readers=READERS):
     for straight in (False, True):
         for reverse in (False, True):
-            a = prepare(reverse, straight)
-            bank = A["Settlement"](a).advance()
-            assert bank.settled
-            digest = bank.fingerprint()
-            contacts = {u: [a.near[u].tolist(), a.priority[u].tolist()] for u in readers}
-            words = {u: bank.words(u)[:6000].tobytes().hex() for u in readers}
-            del bank
-            other = A["Settlement"](a).advance(reverse=True)
-            assert other.settled and other.fingerprint() == digest
-            del other
-            print(straight, reverse, digest, flush=True)
-            yield dict(straight=straight, reverse=reverse, digest=digest,
-                       contacts=contacts, words=words)
+            row = settle(prepare(reverse, straight), readers)
+            print(straight, reverse, row["digest"], flush=True)
+            yield dict(straight=straight, reverse=reverse, **row)
 
 
 if __name__ == "__main__":

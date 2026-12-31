@@ -66,4 +66,6 @@ There is a short independent check. The first fraction requires \(g>L/2\) since 
 
 A further successful date at a complete turn would leave all these alternatives in place. To test a free clock, use a comparison that survives a change in relative input timing and whose calibration does not use either of the two measured currents. Test a prediction at an identified intermediate event. Keep the report delay separate from any measured phase. The rejection here concerns the proposed intermediate cuts and specific rate hypotheses. It leaves other clocks, event correspondences and physical interpretations of a complete turn open.
 
+The [classification of additive balances](MEMORY.md) separates the nine invariant messages from the repeatable advance due to the incoming payments.
+
 Run `python -IBS intake.py` for the intermediate comparisons and both frequency searches.
