@@ -24,6 +24,8 @@ Stock two loses the early exchange pattern in all three groups on all four openi
 
 ## 2b · Extract the unit from returns
 
+The [earlier contact comparison](../../../../../collective_current/flight_clocks/contact_clocks/README.md) dates a later paired broadcast given a reference listener's receipt. Here we reconstruct a sequence without disclosing any later pair. The [traffic comparison](../../../../../collective_current/flight_clocks/contact_clocks/widths/README.md) studies a different way of allowing delays to change.
+
 An intake is the whole block of consecutive receipts before the next issue. Every nonempty intake forces an issue. The first three issues after the intake, or all if fewer, form its immediate dispatch. Count any further issues for ticket numbering only. A directed ticket matches by contact and ordinal in the two books. Call the date assigned to intake i at u \(t_u(i)\). Require strict increase locally. The hypothesis to test assigns a fixed positive delay \(d_{uv}\) to the transfer from a dispatching intake to the receiving intake, including handling. Each direction has its own delay. The origin at each station is immaterial to differences.
 
 Across each internal edge, in one direction the first two immediate transfers match intake pairs \((1,1),(2,2)\). Backwards they match \((1,2),(2,3)\). Thus subtracting the first two equations in the first direction gives the same positive period \(P=t_u(2)-t_u(1)\) at both ends. The round trip reads P. The same subtraction on the two opening payments to 408 makes all three groups' periods agree at the receiver. There is no need to specify which way takes longer.

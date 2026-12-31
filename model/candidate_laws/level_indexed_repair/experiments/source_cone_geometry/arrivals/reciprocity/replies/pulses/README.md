@@ -27,6 +27,8 @@ Both preparations spend 10,200 units over all 2,550 working registers. The first
 
 ### Why these periods?
 
+The [general period proof](TERMINAL.md) follows the missing payments in reverse door order. It also shows how two detectors recover a count between zero and 167 and why a large reserve can hide the rhythm for many periods.
+
 Consider a path from the collector outwards. Assign its sites successive weights
 \(1,3,8,21,55\), starting with \(w_0=0,w_1=1\) and continuing by
 \(w_{i+1}=3w_i-w_{i-1}\). Work modulo the next weight beyond the path. Set weights outside the path to zero. At each site three times the local weight equals the sum over its three neighbours modulo that number. This gives periods 8, 21 and 144 for two, three and five sites.

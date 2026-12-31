@@ -310,3 +310,49 @@ def test_sharp_drift_on_three_independently_dated_stops():
             assert t[:5] == [0, 500, 1000, 1500, 2000]
             assert all(499 <= y-x <= 501 for x, y in zip(t, t[1:]))
             assert t[-1]-t[1] == 1000*n+sign*(2*n-3)
+
+
+def test_two_finite_phases_and_the_first_repeated_reading():
+    t = run_path(str(HERE / "pulses/terminal.py"))
+    assert t["check"]() == [(8064, 48), (4032, 24)]
+    assert t["possible"]((3, 5), (3, 5), (8, 144), 168) == [0, 144]
+    with pytest.raises(AssertionError):
+        t["local_phase"]([1]*8)
+    with pytest.raises(AssertionError):
+        t["local_phase"]([0, 0, 1])
+
+
+def test_periods_from_direct_paid_doors_on_a_powered_path():
+    # A calculation on the powered device only. Use actual paid doors and
+    # compare the first repeated configuration, without assuming the period.
+    q, previous = 1, 0
+    for length in range(1, 9):
+        q, previous = 3*q-previous, q
+        for direction in (1, -1):
+            # Door zero points left, one right, two out of the path.
+            hand = [(i+direction) % 3 for i in range(length)]
+            stock = [2*i+1 for i in range(length)]  # available above the resident
+            seen, terminal = {}, []
+            while (key := (tuple(hand), tuple(stock))) not in seen:
+                assert len(seen) < 50000
+                seen[key] = len(terminal)
+                hit = 0
+                for lane in (0, 1):
+                    for i in range(lane, length, 2):
+                        for _ in range(min(3, stock[i])):
+                            door = hand[i]
+                            hand[i] = (door + (1 if i % 2 else direction)) % 3
+                            stock[i] -= 1
+                            if door == 0 and i > 0:
+                                stock[i-1] += 1
+                            elif door == 1 and i+1 < length:
+                                stock[i+1] += 1
+                            elif i == length-1 and door == 2:
+                                hit += 1
+                    for i in range(1-lane, length, 2):
+                        stock[i] += 1+(i == length-1)
+                terminal.append(hit)
+            word = terminal[seen[key]:]
+            assert len(word) == q and word.count(0) == 1 and sum(word) == q-1
+            if length == 8:
+                assert seen[key] == (20475 if direction == 1 else 20538)
