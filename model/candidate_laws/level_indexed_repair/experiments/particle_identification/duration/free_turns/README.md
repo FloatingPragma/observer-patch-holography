@@ -1,5 +1,13 @@
 # What time can a single free payment keep?
 
+**[Can five observers agree on a return interval?](PEER_CLOSE.md)** Observers 135, 174, 219, 264 and 215 each finish on the payer they started with. Four preliminary trips match their last 24 local entries at both ends. If delays on the four links repeat on those histories, all five intervals agree on an additive scale. That comparison followed inspection of the preliminary trips. Putting numbers on them requires a stronger rule. The previous interval at 135 ended earlier, on another payer.
+
+**[How long are the two inner returns?](PEER_ARC.md)** On the shortest corrected work setting their sum lies strictly between 22 and 27 increments with repeatable delays and the supplied launch orders. [Without launch orders](PEER_RING.md) the sharp limits are 22 and 47. The first route to the junctions lost an endpoint at 229 and the first crossing series failed the setup match at 133. Both were repeated. The full return has no finite upper limit. The earlier studies below give the limits on their own sets of releases.
+
+**[One listener](PEER_GUIDE.md) can distinguish all seven changes on the two-clock route.** Observer 12 compares two signals on at most two prepared copies. The first guide shared a setup payment with the work apparatus. The rerouted guide transfers the increment to seven separate purchases under repeatable delays. The two baseline durations can vary independently.
+
+**[Two clocks on one work route](PEER_SERIES.md) share a change of duration.** Under repeatable delays both sets of 16 flights through 215 and 52 give the same increment. Only the second set matches both calibrations term by term. A [rotation of the source](PEER_PHASE.md) tests when the payments that prepared the experiment must enter that assumption. On the second set the return to 135 has a sharp lower limit and no finite upper limit in those units.
+
 **A [second instrument](PULSE.md) recovers the twelve equal changes at 52.** Selecting a later pulse at 178 adds one increment to the response under repeatable delays. The same records allow any positive gap between the second and third pulses at 178 in those units.
 
 **[Six meetings on separate releases](PEER_CROSS.md), together with the 24 calibration meetings, bound a return at 52 on the 68-transfer journey between 12 and 19 increments without any intervention after launch.** [Two controlled launches](PEER_SCALE.md) reduce the upper limit to 14. The limits need repeatable delays. Small percentage errors alone can lose the upper limit.
