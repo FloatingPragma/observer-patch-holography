@@ -1,5 +1,6 @@
 """Verify the frozen level-indexed pulse, motion and interval comparisons."""
 
+from collections import defaultdict
 from fractions import Fraction
 from itertools import product
 from pathlib import Path
@@ -242,3 +243,65 @@ def test_opposite_beacon_orders_and_flat_reporting_delay():
             flash["construction"](data, dates, scale=Fraction(866025, 1000000),
                                   delay=Fraction(717, 10000), radius=2000000)
     assert flash["check"]("thin") is None
+
+
+@pytest.mark.parametrize("key", ("4", "3", "reverse", "202"))
+def test_static_clock_forecast_and_date_constraints(key):
+    dates = runpy.run_path(str(HERE / "ring_dates.py"))
+    ring = dates["R"]
+    assert ring["check"](key) == dict(
+        calibration=2144, outside=135126, band=9188, implied=197940,
+        paths=44494, absences=50308, violations=0, hex_errors=0, enrolled_dates=759, third=61)
+    assert dates["audit"](ring["labels"](ring["source"](key))) == (775, 787)
+    if key == "4":
+        assert ring["check"]("thin") is None
+        # The two sums in the bound must have the same endpoints,
+        # regardless of how the local clocks vary between readings.
+        for mark in range(15):
+            assert sum((i+8 == mark)-(i == mark) for i in range(7)) == sum(
+                (i+7 == mark)-(i == mark) for i in range(8))
+        assert Fraction(101, 100)**2 < Fraction(49, 48) < Fraction(1011, 1000)**2
+
+
+def test_level_four_forward_paths():
+    """Independently carry each individual mark forward through the saved books."""
+    ring = runpy.run_path(str(HERE / "ring.py"))
+    data = ring["source"]("4")
+    points = ring["labels"](data)
+    sends, receipts, out = defaultdict(list), defaultdict(list), defaultdict(list)
+    marks = {}
+    for address, (neighbours, order, words) in data["books"].items():
+        u = int(address)
+        arrivals = [0]
+        for i, byte in enumerate(bytes.fromhex(words), 1):
+            slot = byte % 8
+            if slot < 3:
+                sends[u, neighbours[slot]].append((i, byte >> 3))
+            else:
+                receipts[order[slot-3], u].append((i, byte >> 3))
+                arrivals.append(i)
+        if u in points:
+            marks[u] = arrivals[::3][:15]
+            assert len(marks[u]) == 15
+    for (u, v), calls in sends.items():
+        for (i, first), (j, second) in zip(calls, receipts[u, v]):
+            assert first == second
+            out[u].append((i, v, j))
+    for calls in out.values():
+        calls.sort(reverse=True)
+
+    for u, (x, y) in points.items():
+        for mark, start in enumerate(marks[u]):
+            pending = [u]
+            seen = {u: start}
+            for a in pending:
+                for i, b, j in out[a]:
+                    if i <= seen[a]:
+                        break
+                    if j < seen.get(b, 121):
+                        seen[b] = j
+                        pending.append(b)
+            for v, (r, s) in points.items():
+                delay = (abs(x-r)+abs(y-s)+abs(x+y-r-s))//2
+                for n in range(mark, 15):
+                    assert (seen.get(v, 121) <= marks[v][n]) == (n-mark >= delay)

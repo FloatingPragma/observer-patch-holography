@@ -4,6 +4,8 @@
 
 This calculation uses the [existing settled books](MOVING.md) of level-indexed repair v0.1. The final law remains open. A static flat description here means stations at rest together in a Minkowski chart. Each flash can come from an arbitrary point at an arbitrary time. The result also holds for plane fronts and in any spatial dimension. It leaves motion, other propagation laws, clock changes and reporting delays as alternatives to curvature.
 
+A [separate comparison of 61 clocks](RING.md) allows every local rate to vary and tests what follows when receivers also use missing paths.
+
 ## 2a · What the receivers compare
 
 A close at local index \(n\) is the end of receipt \(3n\). Close zero is that book's opening. Number the three beacon labels in their launch roster order. Select the receivers whose first receipts carrying each label fall at the six permutations of groups 4, 8 and 12. For example, 1470 first hears label 1 on receipt 11 and label 2 on receipt 34 in the ordinary priority. At 1886 the order reverses.
