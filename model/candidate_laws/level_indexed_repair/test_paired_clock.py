@@ -433,3 +433,43 @@ def test_empty_and_filled_circuit_references():
             break
     else:
         pytest.fail("both translated pairs of saturated sites were not reached")
+
+
+def test_clock_patterns_in_return_books():
+    study = run_path(str(HERE / "paired_clock" / "clock_pattern.py"))
+    assert study["check"]() == {
+        (202, 3): 4, (202, 6): 4, (202, 12): 24, (5, "excluded through 12"): 32,
+    }
+
+    # Expand the upper certificates. Date every retained receipt in sequence.
+    # This check matches directed contacts without using the bound search.
+    for design, books, marks in study["LAB"]["records"](True):
+        if design[0] != 202:
+            continue
+        p = study["predicted"](design[-1] % 16)
+        offsets = study["dates"](books, study["contacts"](books), marks, p)
+        sends, receipts = {}, {}
+        arrival = {}
+        for x, word in books.items():
+            credit = 0
+            date = None
+            for op in word:
+                y = study["LAB"]["LAB"]["step"](x, op % 3)
+                if op < 3:
+                    sends.setdefault((x, y), []).append(date)
+                else:
+                    turn, place = divmod(credit, p)
+                    new = offsets[x][place]+turn*len(books)*p
+                    assert date is None or new > date
+                    date = new
+                    credit += 1
+                    arrival[x, credit] = new
+                    receipts.setdefault((y, x), []).append(new)
+        for link, sent in sends.items():
+            if link[1] in books:
+                for start, stop in zip(sent, receipts[link], strict=True):
+                    assert start is None or start < stop
+        for pair in marks:
+            for (x, _, seq), (y, _, _) in zip(pair, reversed(pair), strict=True):
+                for i, j in enumerate(seq, 1):
+                    assert not j or arrival[y, j] < arrival[x, i]

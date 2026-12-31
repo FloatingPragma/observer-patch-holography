@@ -20,6 +20,11 @@ opening admits a description with three missing pairs when
 the reference can pay all three doors at once. We bound that
 ambiguity for the same hands and aligned issue counts.
 
+[How many ticks must a clock distinguish?](PATTERN.md) On
+the bounded patch three neighbours force a minimum pattern
+of twelve ticks for a single pair. The complete Level 5
+panel excludes even this pattern on the retained books.
+
 ## 2a · What the three readers measure
 
 Each receipt advances a reader's credit by one. A group of
