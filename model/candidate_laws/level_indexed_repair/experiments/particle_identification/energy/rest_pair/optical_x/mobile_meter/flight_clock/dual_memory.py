@@ -84,8 +84,38 @@ def intervals(chart, area, raw):
         yield row
 
 
+def wait_difference(cal, control, standard, flights):
+    """Use a subset of passage equations present in *every* early flight."""
+    first, last = (B["T"], U, 1), (D, U, 12)
+    shared = set.intersection(*(set(edges) for edges in flights))
+    rows = [e for e in flights[0] if e in shared and e[2] in cal.keys
+            and max(e[0][2], e[1][2]) <= 12]
+    assert len(rows) == 272
+    current = B["span"](B["graph"](rows), first, last)
+    assert current
+    # Retain the calibration pivots. These circuits involve only terms
+    # already observed in calibration, and no other release's book.
+    basis = cal.basis.copy()
+    for loop in A["T"]["circuits"](rows):
+        row = A["reduce_row"](cal.encode(loop), basis)
+        if row:
+            basis[max(row)] = row
+    target = add(add(current, control, -1), standard, -1)
+    assert not A["reduce_row"](cal.encode(target), basis)
+
+
+def reply(chart, local):
+    """Read the previous door at both ends of U's wait."""
+    t = B["T"]
+    u = bytes.fromhex(local[str(U)])
+    m = u[:u.index(5)].count(4)
+    assert B["previous_doors"](chart, local, t, U)[0] == {8: 1, 9: 2, 10: 0, 11: 1}[m]
+    assert B["previous_doors"](chart, local, D, U)[11] == 0
+    return m
+
+
 def transfer(chart, area, purchases, swap):
-    """Use only the calibration circuits. Keep every flight out of the fit."""
+    """Calibrate the common standard before using any flight circuits."""
     assert len(purchases) == 42
     training = [panel(chart, area, raw) for raw in purchases.values()]
     cal = A["Calibration"](*training, select=C["W"]["thin"])
@@ -99,7 +129,11 @@ def transfer(chart, area, purchases, swap):
     blank = baseline[f"24/22/0/vacant/0/{swap}"]["books"]
     reference, other = intervals(chart, area, visible(blank))
     assert cal.implies(add(other, reference, -1))
-    seen = set()
+    assert reply(chart, visible(blank)) == 11
+    first, last = (B["T"], U, 1), (D, U, 12)
+    control = B["span"](B["graph"](panel(chart, area, visible(blank))), first, last)
+    assert control
+    seen, early, counts = set(), [], {}
     trials = 0
     for label, lab in B["load"]("exit").items():
         if not label.startswith("10/"):
@@ -110,12 +144,21 @@ def transfer(chart, area, purchases, swap):
                     continue
                 trials += 1
                 local = visible(record["books"])
+                m = reply(chart, local)
+                counts[m] = counts.get(m, 0) + 1
                 stamp = tuple(sorted(local.items()))
                 if stamp not in seen:
                     for row in intervals(chart, area, local):
                         assert cal.implies(add(row, reference, -1))
+                    if m == 8:
+                        early.append(panel(chart, area, local))
+                    if m == 11:
+                        wait = B["span"](B["graph"](panel(chart, area, local)), first, last)
+                        assert wait and cal.implies(add(wait, control, -1))
                     seen.add(stamp)
-    assert (trials, len(seen)) == (384, 60)
+    assert (trials, len(seen), len(early)) == (384, 60, 12)
+    assert counts == {8: 64, 9: 48, 10: 32, 11: 240}
+    wait_difference(cal, control, reference, early)
 
 
 def check():
@@ -136,6 +179,7 @@ def check():
     switched = B["reversed_books"](base, "reversed") | B["reversed_books"](extra, "network")
     transfer(reverse[0], area, switched, 1)
     print("42 purchases per priority: U and W recover the empty-launch span on all 768 settings.")
+    print("U waits one extra calibrated span on 128 early replies and matches the control on 480.")
 
 
 if __name__ == "__main__":

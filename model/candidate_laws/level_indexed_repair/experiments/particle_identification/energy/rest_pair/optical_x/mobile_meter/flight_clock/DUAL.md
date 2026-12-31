@@ -62,6 +62,21 @@ W's corresponding span on that control equals S. On all 384 final settings per p
 
 The original 34-purchase alternative cannot satisfy these additional comparisons. We have no conversion of S to proper seconds. The longer comparison uses the surrounding records including I. It still assumes that the same specified local circumstances give the same response across releases. Longer memory or changes to the instruments could matter.
 
+## Using S to compare an optical reply
+
+**The records fix a change of one whole calibrated span in U’s wait.** Use the same 42 purchases and previous-door response model. From T's first payment to the twelfth D payment, U waits B on the earlier empty control. Group the final settings by m, the number of receipts from D through that first T payment. Each group includes both priorities at I. Use B and S from the corresponding priority.
+
+| m | Settings | Previous door at the T receipt | Wait |
+| ---: | ---: | ---: | --- |
+| 8 | 128 | 1 | B + S |
+| 9 | 96 | 2 | Open |
+| 10 | 64 | 0 | Open |
+| 11 | 480 | 1 | B |
+
+The last endpoint always follows door zero. For m = 11 the difference from B reduces to zero using the purchases alone. For m = 8 the proof also uses 272 passages present in each such release at the same priority. Keep only terms seen in calibration and payments numbered at most twelve on each directed contact. The [reader](dual_memory.py) verifies the shared subset in each book collection, adds its circuit equations and obtains exactly S for the difference from B. Each flight suffices separately. T's own book stays hidden.
+
+This comparison follows inspection. For m = 9 or 10 a small registration delay at U just on T receipts following the indicated door changes that wait without changing B, S or any observed order. The stronger handling model therefore keeps the full-span difference but loses two intermediate assignments from the [earlier table](RATE.md). S includes handling. It measures no speed or rest energy by itself.
+
 ## 2b · Can either count supply a permanent rate?
 
 **The same early interval can coexist with different later rates.** Use the [peer turn comparison](DUAL_ORDER_PLAN.md) on both supplies at width ten, including the earlier failures. This part uses only local orders and matching receipts. For a clock at U assign successive marks dates i. At W give mark j date b + rj with r positive. Allow a fresh offset b on each release. Test first every receipt and then only receipts from D at U and L at W.
