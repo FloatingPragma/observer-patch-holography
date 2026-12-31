@@ -20,7 +20,7 @@ def join(first, second):
     return {k: first.get(k, "") + second.get(k, "") for k in first.keys() | second.keys()}
 
 
-def mount(chart, row):
+def preparation(chart, row):
     pages = defaultdict(bytearray)
     versions = {}
     for (u, index, amount), v in row["actions"]:
@@ -29,8 +29,15 @@ def mount(chart, row):
         pages[u].append(chart[u][0].index(v))
         pages[v].append(3 + chart[v][1].index(u))
     assert {str(u): w.hex() for u, w in pages.items()} == row["paid"]
+    roster = {u: ([-1 if v == 6452 else v for v in dest], slots)
+              for u, (dest, slots) in chart.items()}
+    C["R"]["local_clocks"](roster, join(row["paid"], row["books"]))
+    return versions
+
+
+def mount(chart, row):
+    preparation(chart, row)
     assert row["purchase"] == [27, 220, 1] and "27" not in row["paid"]
-    C["R"]["local_clocks"](chart, join(row["paid"], row["books"]))
 
 
 def prices(chart, row, route):

@@ -49,21 +49,32 @@ def mount(n, j, s):
     return first_exits(left, right)
 
 
-def acquire(work):
+def journeys(stage):
+    if stage == "carrier":
+        yield "work", LEFT
+    else:
+        for n in range(2, 13):
+            yield f"full/{n}", LEFT[:n]
+        for n in range(7, 14):
+            yield f"cut/{n}", set(LEFT[:n]) - {56, 114}
+
+
+def acquire(stage):
     cases = {}
     for bank, reverse in W["S"]["openings"]():
-        if work:
-            turns = first_exits([7, 16, 33, 52, *visit(52, LEFT), 35, 52], [18, 7])
-            row = W["flight"](bank, turns, reverse)
-            assert cases.setdefault("work", row) == row
+        if stage != "scale":
+            for label, chosen in journeys(stage):
+                turns = first_exits([7, 16, 33, 52, *visit(52, chosen), 35, 52], [18, 7])
+                row = W["flight"](bank, turns, reverse)
+                assert cases.setdefault(label, row) == row
             continue
         tests = [(1+j+s, j, s) for s in range(5) for j in (range(9) if s < 2 else (0, 8))]
         for n, j, s in tests + [(13, 8, 3), (12, 8, 4)]:
             row = LAB["run"](bank, reverse, mount(n, j, s), ((176, 1), (178, 1)))
             assert cases.setdefault(f"{n}/{j}/{s}", row) == row
     seen = {u for row in cases.values() for k in ("paid", "books") for u in row[k]}
-    if work:
-        for cut in cases["work"]["cuts"].values():
+    for row in cases.values():
+        for cut in row.get("cuts", {}).values():
             for arm in cut["arms"].values():
                 seen.update(arm["price"]["books"])
     chart = {u: [bank.near[int(u)].tolist(), bank.priority[int(u)].tolist()] for u in seen}
@@ -72,12 +83,12 @@ def acquire(work):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("scale", "carrier"))
+    parser.add_argument("stage", choices=("scale", "carrier", "mix"))
     parser.add_argument("--record", action="store_true", help="Create a missing archive.")
     args = parser.parse_args()
     if not __debug__:
         raise SystemExit("Enable assertions.")
-    raw = json.dumps(acquire(args.stage == "carrier"), sort_keys=True, separators=(",", ":")).encode()
+    raw = json.dumps(acquire(args.stage), sort_keys=True, separators=(",", ":")).encode()
     path = HERE / f"peer_{args.stage}.json.gz"
     if args.record:
         with path.open("xb") as f:

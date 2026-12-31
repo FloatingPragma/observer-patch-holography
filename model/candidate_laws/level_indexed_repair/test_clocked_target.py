@@ -15,6 +15,74 @@ HERE = (Path(__file__).parent / "experiments/particle_identification/energy"
         / "recoil/shared_motion_reading/hold")
 
 
+def test_bounds_on_a_timed_purchase():
+    """Cancel the path equations directly, without solving for the passage delays."""
+    from collections import Counter
+
+    root = HERE.parents[3] / "duration/free_turns"
+    lab = run_path(str(root / "peer_scale_read.py"))
+    lab["check"]()
+    run_path(str(root / "peer_limits.py"))["check"]()
+    chart, *_ = lab["Z"]["inputs"]()
+
+    def archive(key):
+        return lab["P"]["new_cases"](chart, key, lab["PINS"][key])
+
+    scale = archive("scale")
+    returns = {}
+
+    def equation(j, s):
+        n = 1+j+s
+        row = scale[f"{n}/{j}/{s}"]
+        (t, tail, right, x, r), _ = lab["paths"](chart, row, lab["START"])
+        assert returns.setdefault(n, t) == t
+        total = Counter(x)
+        total.update(t)
+        total.update(tail)
+        total.subtract(r)
+        total.subtract(right)
+        return total
+
+    unit = equation(0, 1)
+    unit.subtract(equation(0, 0))
+
+    def rise(m):
+        total = Counter()
+        for j in range(m):
+            total.update(equation(j, 1))
+            total.subtract(equation(j, 0))
+            total.subtract(unit)
+        return total
+
+    proof = equation(8, 4)
+    proof.subtract(equation(0, 4))
+    proof.subtract(equation(8, 0))
+    proof.update(equation(0, 0))
+    proof.update(rise(4))
+    proof.update(rise(8))
+    proof.subtract(returns[13])
+    proof.update(returns[1])
+    for _ in range(12):
+        proof.update(returns[2])
+        proof.subtract(returns[1])
+    assert not any(proof.values())
+
+    # Identical local journals do not prove that the controller waited.
+    ordered = archive("limit")
+    assert ordered["long/ordered"]["books"] == ordered["long/both"]["books"]
+    ordered["long/ordered"]["prefix"] = {}
+    with pytest.raises(AssertionError):
+        lab["bracket"](chart, ordered, archive("first_mark"))
+    # Neither a missed intake nor an old two-listener label earns a reading.
+    with pytest.raises(AssertionError):
+        lab["paths"](chart, scale["13/8/3"], lab["START"])
+    cut = archive("mix")["cut/13"]["books"]
+    full = archive("carrier")["work"]["books"]
+    assert {u: cut[u] for u in ("79", "110")} == {u: full[u] for u in ("79", "110")}
+    assert lab["reports"](chart, cut)[83] == (110,)
+    assert lab["reports"](chart, full)[83] == (110, 114, 56)
+
+
 def test_time_and_work_on_one_free_purchase():
     """Reconstruct single-flight prefixes without the timing graph."""
     root = HERE.parents[3] / "duration/free_turns"

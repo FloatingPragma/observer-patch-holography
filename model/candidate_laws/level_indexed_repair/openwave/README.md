@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Bounds on a single return (OW-03, OW-26).** On a bounded Level 202 flight, [observer 52 and its listeners](../experiments/particle_identification/duration/free_turns/PEER_SCALE.md) place the return strictly between 12 and 14 calibrated increments. The limits use repeatable local delays and two supplied launch orders. They include handling and leave proper time open.
+
 **Timing one mobile purchase (OW-03, OW-26).** On bounded Level 202, [12 and 52 agree on changes in return time](../experiments/particle_identification/duration/free_turns/PEER_WEIGHT.md) under a calibrated delay rule. The surplus saves a grant at both marks and at the stop on separate copies. Matching local histories still allow different baseline intervals. Proper time and mass remain open.
 
 **A measured change at two stations (OW-03, OW-26).** On a bounded Level 202 preparation, [12 and 16 agree on a change of one return](../experiments/particle_identification/duration/free_turns/PEER_SPAN.md) under a calibrated local response rule. Observer 16 also distinguishes which of two replies comes first on eight prepared races. Two shorter guides give the same journal there. The mount and the trigger are supplied. Proper time remains open.
