@@ -1,5 +1,7 @@
 # What time can a single free payment keep?
 
+**On [one mobile purchase](PEER_WEIGHT.md), 12 and 52 agree on three successive increases in return time.** On matched copies the surplus saves one grant at both pairs of marks and at the stop. With full local histories, any single baseline remains free under a shift of registration dates.
+
 **On the gravity preparation, [12 and 16 agree on a change of one return](PEER_SPAN.md).** Observer 16 also predicts which reply it will hear first across a change of route. The interval comparison includes handling and assumes that specified local responses repeat.
 
 **A turn of three receipts works as a common period on every isolated flight.** The claim concerns compatibility with causal order. The three parts of a turn may have different durations at different observers. Even allowing individual rates, neither one nor two receipt intervals per period works in general. The first example below uses only records from three homes on a complete Level 1 sphere.

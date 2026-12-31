@@ -153,6 +153,11 @@ def settings(stage):
             grants = ((12, 1), (46, 1), (16, 3))
             yield f"{n}/{ref}/control", mount, grants, "arm"
             yield f"{n}/{ref}/permit", mount, grants + ((3, 1),), "arm"
+    elif stage == "bridge":
+        sides = dict(turns(9, 9, True))
+        sides.update({79: 108, 108: 79, 110: 79})
+        mount = base(67) + ((67, 44),) + tuple(sides.items())
+        yield from launches("108", mount, TRIGGERS)
     elif stage == "step":
         for n in (7, 8):
             mount = base(67) + ((67, 44),) + turns(n, 5, False) + ((14, 31),)
@@ -223,7 +228,8 @@ if __name__ == "__main__":
     parser.add_argument("stage", choices=("span", "unit", "change", "extra", "race",
                                           "first", "loop", "repeat", "seven", "match", "dial",
                                           "transfer", "route", "reserve", "warm", "source",
-                                          "listen", "gate", "step", "sign", "hold", "separate"))
+                                          "listen", "gate", "step", "sign", "hold", "separate",
+                                          "bridge"))
     parser.add_argument("--record", action="store_true", help="Create a missing comparison archive.")
     args = parser.parse_args()
     if not __debug__:

@@ -15,6 +15,54 @@ HERE = (Path(__file__).parent / "experiments/particle_identification/energy"
         / "recoil/shared_motion_reading/hold")
 
 
+def test_time_and_work_on_one_free_purchase():
+    """Reconstruct single-flight prefixes without the timing graph."""
+    root = HERE.parents[3] / "duration/free_turns"
+    lab = run_path(str(root / "peer_weight_read.py"))
+    durations = lab["check"]()
+    data = lab["S"]["load"]("peer_weight.json.gz", lab["WEIGHT"])
+    chart = {int(h): pair for h, pair in data["chart"].items()}
+    for key, row in data["cases"].items():
+        books = row["books"]
+        # Follow each issue to its own signed receipt. Stop on the next visit to 12.
+        seen = {int(u): bytearray() for u in books}
+        tapes = {int(u): iter(bytes.fromhex(t)) for u, t in books.items()}
+        u = 27
+        marks = []
+        while True:
+            op = next(tapes[u])
+            assert op < 3
+            seen[u].append(op)
+            v = chart[u][0][op]
+            receipt = next(tapes[v])
+            assert receipt == 3 + chart[v][1].index(u)
+            marks.append((u, v, bytes(seen[v])))
+            seen[v].append(receipt)
+            if (u, v) == (5, 12):
+                break
+            u = v
+        path = durations[key]
+        endpoints = {((k[0], k[1], k[-2]), (k[1], k[3], k[-1])) for k in path}
+        assert endpoints == set(zip(marks, marks[1:]))
+        assert len(path) == len(marks) - 1
+        assert lab["boundary"](path) == {marks[0]: -1, marks[-1]: 1}
+
+    # Swapping two same-count flights preserves every entry at 12.
+    reference = data["cases"]["9"]["books"]
+    control = data["cases"]["control"]["books"]
+    assert reference["12"] == control["12"]
+    assert lab["read"](chart, control)[0] == "control"
+    assert lab["read"](chart, reference)[0] == "9"
+    assert durations["9"] != durations["control"]
+    assert not lab["boundary"](lab["diff"](durations["9"], durations["control"]))
+
+    # Removing a job from an invoice must fail even with the whole route intact.
+    damaged = deepcopy(data["cases"]["control"])
+    damaged["cuts"]["52/2"]["arms"]["parked"]["price"]["bids"][0].clear()
+    with pytest.raises(AssertionError):
+        lab["prices"](chart, damaged, lab["read"](chart, control)[1])
+
+
 def test_two_funded_return_readers():
     root = HERE.parents[3] / "duration/free_turns"
     lab = run_path(str(root / "peer_separate.py"))
