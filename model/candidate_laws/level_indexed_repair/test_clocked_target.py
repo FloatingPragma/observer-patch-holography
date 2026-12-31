@@ -92,6 +92,31 @@ def test_x_rate_and_the_return_that_hides_a_guide():
     assert lab["check_gap"](graph, cal, unit, lab["U"], 10) == "."
 
 
+def test_x_two_separately_funded_clocks():
+    root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
+    study = run_path(str(root / "dual_memory.py"))
+    lab = study["B"]
+    lab["check"]()
+    study["check"]()
+    chart, _, _, _, cal, unit, _, _ = lab["train"]()
+    run = lab["load"]("exit")["10/1"]["trials"]["0/0"]["books"]
+    raw = run["26/23/0/plain/0/0"]["books"]
+    for p, u, mark in lab["PAIRS"]:
+        pair = {k: raw[k] for k in (str(p), str(u))}
+        assert lab["contact"](chart, pair, p, u, mark, cal, unit) == "+"
+        for hidden in pair:
+            with pytest.raises(KeyError):
+                lab["contact"](chart, {k: v for k, v in pair.items() if k != hidden},
+                               p, u, mark, cal, unit)
+
+    # Reversing the registration order must change I's word even when
+    # neither isolated comparison needs that book.
+    other = run["26/23/0/plain/0/1"]["books"]
+    assert raw.keys() == other.keys()
+    assert {k for k in raw if raw[k] != other[k]} == {str(lab["I"])}
+    assert {lab["D"], lab["H"]}.isdisjoint({lab["L"], lab["W"], lab["V"]})
+
+
 def test_far_clock_on_x_with_two_replies():
     root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
     lab = run_path(str(root / "far_read.py"))

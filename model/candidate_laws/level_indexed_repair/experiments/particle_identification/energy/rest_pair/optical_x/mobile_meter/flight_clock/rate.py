@@ -16,15 +16,15 @@ P = run_path(str(HERE.parents[4] / "duration/free_turns/weighed_pulses.py"))
 D, H, K = 33360925, 33360926, 33360898
 
 
-def pulses():
-    sites = {D}
+def pulses(center=D, first=700):
+    sites = {center}
     law = P["P"]
     for _ in range(3):
         sites |= {v for u in sites for v in law.chart(u) if not law.drain(v // 2)}
-    for seed in range(700, 708):
+    for seed in range(first, first+8):
         r = Random(seed)
         setting = {u: (r.randrange(1, 5), r.randrange(3)) for u in sorted(sites)}
-        setting[D] = 14 + r.randrange(6), 0
+        setting[center] = 14 + r.randrange(6), 0
         yield str(seed), setting
 
 
