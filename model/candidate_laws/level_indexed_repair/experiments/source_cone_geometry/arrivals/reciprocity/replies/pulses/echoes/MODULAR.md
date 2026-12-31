@@ -4,6 +4,8 @@
 
 The construction uses the paper's [three-sector reference](../../../../../../../../../../paper/executable_observer_construction.tex). It adds a memory of the joint rhythm, with a choice of quantum reference on it. The law supplies neither that reference nor an independently timed intermediate measurement. The construction concerns the marks at a single observer. It does not repair the [common credit scale](WINDING.md) or specify a time for every individual credit.
 
+The [individual receipt test](CREDITS.md) derives the exact memory cost of advancing at each credit and asks when a second frequency is possible.
+
 ## 2a · The sampled clock
 
 Use \(n=168,C=433\) at 197 or \(n=165,C=431\) at 774. During the measured periodic window, let \(j\) be the position read from the two input words and \(s\) the current sector. A gap with \(c_j\) receipts gives the permutation

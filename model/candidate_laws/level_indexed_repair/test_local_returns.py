@@ -281,3 +281,57 @@ def test_three_direction_time_limit_and_clock_uncertainty():
         bounds = limits[i:]+limits[:i]
         assert lab["ceiling"](g, bounds) == 72
         assert max(lab["chord"](g, y) for y in product(*bounds)) < 72
+
+
+def test_receipt_prediction_and_tag_control():
+    from math import isclose
+
+    lab = run_path(str(ECHOES / "credits.py"))
+    got = lab["check"]()
+    for reverse in (False, True):
+        for u, c, length, changes, ratio, probability in [
+            (197, 433, 53, 497, 20, 0.40230405985250556),
+            (774, 431, 124, 490, Fraction(52, 3), 0.8542225838808659),
+        ]:
+            entry = next(r for r in got if r[:2] == (reverse, u))
+            assert entry[2:8] == (c, length, 1720, changes, changes-1+reverse, ratio)
+            assert isclose(entry[8], probability, rel_tol=0, abs_tol=1e-10)
+
+
+def test_lag_bound_independent_of_phase_lookups():
+    """Reconstruct the masks from raw slot positions and intersect all slot matches."""
+    lab = run_path(str(ECHOES / "credits.py"))
+    for row in lab["T"]["rows"]():
+        for u, c in ((197, 433), (774, 431)):
+            raw = bytes.fromhex(row["words"][str(u)])
+            slots = [b % 8 for b in raw if b % 8 >= 3][-2620:]
+            masks = [sum(1 << i for i, x in enumerate(slots) if x == r) for r in (3, 4)]
+            for dial, d in ((False, c), (True, 3*c)):
+                ties = []
+                for lag in range(1, 2*d):
+                    if dial and lag % 3:
+                        continue
+                    top = (1 << (len(slots)-lag))-1
+                    if all((m ^ (m >> lag)) & top == 0 for m in masks):
+                        ties.append(lag)
+                assert ties == [d]
+    # Two perfect copies are not sufficient for the doubling test in general.
+    assert 5 not in lab["distinguishing_lags"]((0, 1, 0)*2, 3, False)
+
+
+def test_modular_credit_construction():
+    from cmath import exp
+    from math import log, pi
+
+    lab = run_path(str(ECHOES / "credits.py"))
+    delta = 2*pi/(3*log(3))
+    for c, ratio in ((433, 20), (431, 52/3)):
+        for size in (3, c):
+            weights = [3**(3*a/size) for a in range(size)]
+            for a, weight in enumerate(weights):
+                assert abs(exp(1j*delta*log(weight))-exp(2j*pi*a/size)) < 1e-12
+        z = exp(1j*delta*log(ratio))**(3*c)
+        u = 197 if c == 433 else 774
+        cycle, _, _ = lab["read"](lab["payers"](lab["T"]["rows"]()[0], u))
+        predicted = lab["extension"](cycle)
+        assert abs(abs((1+z)/2)**2-predicted[1]) < 1e-10
