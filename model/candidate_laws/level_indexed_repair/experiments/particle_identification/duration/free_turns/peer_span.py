@@ -51,12 +51,19 @@ def acquire():
     return dict(cases=cases, chart=chart, sink=bank.a.sink)
 
 
+def pulses():
+    collect = run_path(str(HERE / "payer_pulses.py"))["collect"]
+    return collect((7, 16, 18, 0, 29, 33, 52, 54))
+
+
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
-        raise SystemExit("Enable assertions. --record creates the comparison archive.")
-    raw = json.dumps(acquire(), sort_keys=True, separators=(",", ":")).encode()
-    path = HERE / "peer_span.json.gz"
-    if sys.argv[1:]:
+    if not __debug__ or sys.argv[1:] not in ([], ["--record"], ["pulses"], ["pulses", "--record"]):
+        raise SystemExit("Enable assertions. Optional arguments are pulses and --record.")
+    calibration = "pulses" in sys.argv
+    data = pulses() if calibration else acquire()
+    raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
+    path = HERE / ("peer_unit.json.gz" if calibration else "peer_span.json.gz")
+    if "--record" in sys.argv:
         with path.open("xb") as f:
             f.write(gzip.compress(raw, mtime=0))
     assert gzip.decompress(path.read_bytes()) == raw
