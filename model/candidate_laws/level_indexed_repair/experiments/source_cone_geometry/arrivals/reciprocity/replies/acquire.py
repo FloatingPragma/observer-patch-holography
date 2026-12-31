@@ -63,31 +63,35 @@ def capture():
     assert VERSION == "level_indexed_repair/0.1"
     for seed, flip in itertools.product((1477, 31091), (False, True)):
         a = prepare(level=3, placement=1, seed=seed, stock=4, reverse_priority=flip)
-        active = np.flatnonzero(a.active).tolist()
-        assert len(active) == 2550 and set(STATIONS) <= set(active)
-        contacts, silence, arms = {}, {}, {}
-        for caller, responder, witness in itertools.permutations(STATIONS):
-            if caller not in silence:
-                off = experiment(a, caller, responder, False, ())
-                other = experiment(a, caller, responder, True, ())
-                assert off.fingerprint() == other.fingerprint()
-                assert not (off.tape & 240).any()
-                silence[caller] = off.fingerprint()
-                if not contacts:
-                    start, base = off.start.copy(), off.tape & 7
-                    contacts = {h: [a.near[h].tolist(), a.priority[h].tolist(),
-                                    bytes(off.words(h)[:384] & 7).hex()] for h in active}
-                assert np.array_equal(start, off.start) and np.array_equal(base, off.tape & 7)
-            bank = experiment(a, caller, responder, False, WAITS)
-            replay = experiment(a, caller, responder, True, WAITS)
-            assert np.array_equal(start, bank.start) and np.array_equal(base, bank.tape & 7)
-            assert bank.fingerprint() == replay.fingerprint()
-            arms[f"{caller}/{responder}"] = dict(
-                fingerprint=bank.fingerprint(), firsts=firsts(bank, active),
-                words={h: bytes(bank.words(h)[:384]).hex() for h in STATIONS},
-            )
-            print(seed, flip, caller, responder, witness, flush=True)
-        yield dict(seed=seed, reverse=flip, contacts=contacts, silence=silence, arms=arms)
+        yield series(a, seed, flip, itertools.permutations(STATIONS), 384)
+
+
+def series(a, seed, flip, roles, length):
+    active = np.flatnonzero(a.active).tolist()
+    assert len(active) == 2550 and set(STATIONS) <= set(active)
+    contacts, silence, arms = {}, {}, {}
+    for caller, responder, witness in roles:
+        if caller not in silence:
+            off = experiment(a, caller, responder, False, ())
+            other = experiment(a, caller, responder, True, ())
+            assert off.fingerprint() == other.fingerprint()
+            assert not (off.tape & 240).any()
+            silence[caller] = off.fingerprint()
+            if not contacts:
+                start, base = off.start.copy(), off.tape & 7
+                contacts = {h: [a.near[h].tolist(), a.priority[h].tolist(),
+                                bytes(off.words(h)[:length] & 7).hex()] for h in active}
+            assert np.array_equal(start, off.start) and np.array_equal(base, off.tape & 7)
+        bank = experiment(a, caller, responder, False, WAITS)
+        replay = experiment(a, caller, responder, True, WAITS)
+        assert np.array_equal(start, bank.start) and np.array_equal(base, bank.tape & 7)
+        assert bank.fingerprint() == replay.fingerprint()
+        arms[f"{caller}/{responder}"] = dict(
+            fingerprint=bank.fingerprint(), firsts=firsts(bank, active),
+            words={h: bytes(bank.words(h)[:length]).hex() for h in STATIONS},
+        )
+        print(seed, flip, caller, responder, witness, flush=True)
+    return dict(seed=seed, reverse=flip, contacts=contacts, silence=silence, arms=arms)
 
 
 def save(path, data, record):
