@@ -10,11 +10,14 @@ S = run_path(str(HERE / "settle.py"))
 A, G = S["A"], S["G"]
 
 
-def capture(flexible):
-    if flexible:
-        seeds, initial, horizon, unused = (57241,), 11, 840, 818
-    else:
-        seeds, initial, horizon, unused = (55733, 56503), 9, 680, 420
+EXPOSURES = {
+    "winding": ((55733, 56503), 9, 680, 420),
+    "phases": ((57241,), 11, 840, 818),
+    "trains": ((59183,), 13, 960, 2398),
+}
+
+
+def capture(seeds, initial, horizon, unused):
     for seed in seeds:
         for flip in (False, True):
             a = A["prepare"](level=3, placement=1, seed=seed, stock=initial, reverse_priority=flip)
@@ -35,8 +38,16 @@ def capture(flexible):
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--flexible"], ["--record-flexible"]):
-        sys.exit("Enable assertions. Use --flexible to check only the second exposure.")
-    if not sys.argv[1:]:
-        A["save"](HERE / "winding.json.gz", list(capture(False)), False)
-    A["save"](HERE / "phases.json.gz", list(capture(True)), "--record-flexible" in sys.argv)
+    from argparse import ArgumentParser
+
+    if not __debug__:
+        sys.exit("Enable assertions.")
+    parser = ArgumentParser()
+    group = parser.add_mutually_exclusive_group()
+    for flag, name in (("flexible", "phases"), ("trains", "trains")):
+        group.add_argument("--"+flag, dest="selection", action="store_const", const=(name, False))
+        group.add_argument("--record-"+flag, dest="selection", action="store_const", const=(name, True))
+    selected, record = parser.parse_args().selection or (None, False)
+    for name, setup in EXPOSURES.items():
+        if selected is None or selected == name:
+            A["save"](HERE / (name+".json.gz"), list(capture(*setup)), record)
