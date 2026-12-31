@@ -18,11 +18,20 @@ STATIONS = (492, 1838, 1026)
 WAITS = (0, 3, 9, 21)
 
 
-def experiment(a, caller, responder, reverse, waits):
+def experiment(a, caller, responder, reverse, waits, at=0):
     """Release each reply as soon as its local receipt arrives, before any more issues."""
     mark = np.zeros_like(a.mask)
-    mark[caller] = 1
+    if not at:
+        mark[caller] = 1
     bank = Settlement(replace(a, mask=mark))
+    if at:
+        while int(bank.credit[caller]) < at:
+            assert not bank.settled
+            bank.advance(1, reverse=reverse)
+        word = bank.words(caller)
+        pos = np.flatnonzero((word & 7) >= 3)[at-1]
+        assert ((word[pos:] & 7) >= 3).all()
+        bank.mask[caller] |= 1
     pending = 0
     heard = None
     if waits:
