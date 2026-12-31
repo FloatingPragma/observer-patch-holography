@@ -28,3 +28,7 @@ The [24 meetings](PEER_MEMORY_PLAN.md) give \(T_n=T_1+(n-1)g\) with no sign assu
 ## Repeat with the first payment corrected
 
 The first eight releases failed at the fork. The first path set 102 toward 137 before the second path could set it toward 139. The first payment from 102 therefore went to 137. Retain all eight records. Set 102 to pay 139 first. The next door takes it to 137 after the return. Repeat the same six predictions and both controls with this change only.
+
+## Repeat without timing the contact between 10 and 3
+
+The [drift calculation](PEER_CROSS.md#how-much-repeatability-is-needed) points to this contact. Replace both meetings. From 10 send the outer route through 23 and 38 to 21. For endings A continue through 8, 19, 6 and 1 to 2. Expect 2 to hear 1 then 9 and pay 11. For endings B expect 21 to hear 8 then 38 and pay 36. The two mismatches at 2 should give 9 then pay 11 then 1, and 1 then pay 11 then 9. Predict the same twelve positive terms apart from possible differences in local setup labels. Neither direction of the contact between 10 and 3 may enter a timing comparison, including the calibration and work interval. Check whether a discrepancy confined to another single contact could still lose the limit.
