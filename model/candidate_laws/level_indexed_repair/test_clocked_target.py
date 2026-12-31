@@ -15,6 +15,50 @@ HERE = (Path(__file__).parent / "experiments/particle_identification/energy"
         / "recoil/shared_motion_reading/hold")
 
 
+def test_x_flight_clock_on_the_optical_deposit():
+    root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
+    lab = run_path(str(root / "timing.py"))
+    guide = lab["LAB"]
+    guide["check"]()
+    lab["check"]()
+    row = guide["load"]()["6/1"]
+    turn = row["trials"]["4"]
+    chart = {int(u): pair for u, pair in row["chart"].items()}
+    assert guide["motion"](chart, 4, turn) == 3
+    # Change an incoming mark without changing the paired payment.
+    damaged = deepcopy(turn)
+    for k in ("fresh", "real"):
+        damaged[k]["books"][str(lab["U"])] = "0b"
+    with pytest.raises(AssertionError):
+        guide["motion"](chart, 4, damaged)
+    # A missing guide deposit cannot pay for E's extra job.
+    damaged = deepcopy(turn)
+    damaged["vacant"]["price"].pop(0)
+    with pytest.raises(AssertionError):
+        guide["motion"](chart, 4, damaged)
+
+
+def test_x_timing_without_receiver_or_later_payments():
+    root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
+    lab = run_path(str(root / "timing.py"))
+    chart = {int(u): pair for u, pair in lab["W"]["archive"]()["chart"].items()}
+    t, y = str(lab["T"]), str(lab["Y"])
+    pages = lab["load"]()["1"]["63"]["plain"]
+    upstream = {k: v for k, v in pages.items()
+                if int(k) not in (lab["T"], lab["U"], lab["LAB"]["E"])}
+    paths, early = lab["prefixes"](upstream, chart)
+    assert len(early[y]) < len(upstream[y])
+    assert lab["prefixes"](early, chart) == (paths, early)
+    with pytest.raises(AssertionError):
+        lab["prefixes"](early | {t: ""}, chart)
+    with pytest.raises(AssertionError):
+        lab["prefixes"](early | {y: early[y][:-2]}, chart)
+    # Two distinct consecutive receipts from one payer cannot share a slot.
+    layout = {0: ([1], [1]), 1: ([0], [0])}
+    windows = lab["ranks"](layout, {"0": "0000", "1": "0303"}, [])
+    assert windows[0, 1, 2] >= windows[0, 1, 1]+2
+
+
 def test_readings():
     read = run_path(str(HERE / "read.py"))
     rows = read["check"]()
