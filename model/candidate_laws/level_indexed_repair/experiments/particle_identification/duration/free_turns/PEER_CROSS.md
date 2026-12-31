@@ -46,6 +46,20 @@ These are passages across releases. No single payment went around this list. Eac
 
 Only the calibration releases enter the equations. Every label on the return of the separately funded [work flight](peer_memory.json.gz) matches setting 13. No work price, scheduler date or conversion to seconds enters the calculation.
 
+## How much of the interval is travel?
+
+**Any fraction strictly between zero and one is compatible with these records.** This result uses the 83 releases below, including the misses. It holds even with one constant transit time on every contact. Two choices can agree on the date of every receipt and disagree about the dates of issues. The timing comparisons include handling.
+
+Use the 27 untriggered releases from the [paid setup](PEER_MEMORY_PLAN.md) and the four crossing archives (8, 8, 8 and 32 releases). Only the ordered journals after each opening supply time inequalities. The earlier paid words still distinguish labels. The price tests on separate copies supply no timing assumptions.
+
+1. For each delivery e take the integer label \(k_e\) from the [order check](PEER_SCALE.md#why-the-interval-cannot-be-narrowed-from-these-comparisons). It never decreases along a local word. It increases by one along every timed passage. Equal labels on adjacent entries occur only for two issues or two receipts.
+2. Whenever two consecutive local entries have equal labels, require the directed contact of the second to have greater height than the first. Pool the requirements across all releases. They have no cycle. The longest chain has two steps. The [reader](peer_cross_read.py) assigns each contact the length h of the longest chain ending there, zero if there is none.
+3. Choose a transit time \(0<t<1\) and \(0<d<(1-t)/2\). Date a receipt by \(k_e+d h_e\) and its issue by \(k_e+d h_e-t\). At equal labels the heights give strict order. Otherwise the margin is at least \(1-2d-t>0\). Each receipt follows its issue. Each of the 10,492 timed passages takes \(1+d(h_{\rm out}-h_{\rm in})\). Even the three stations alone determine this value, so every required repeat agrees. Subtracting t leaves positive handling.
+
+Both endpoint contacts at 52 and its first issue to 79 have height zero. Thus \(T_n=2n\), \(g=2\), and the work return takes 26. The 26 transmissions account for \(26t\) of it. For any two choices of t use the same d small enough for both. With \(d=0.001\) the checker compares \(t=0.003\) and \(t=0.997\) on every entry. The delay from X to the issue at 52 is 0.997 in the first case and 0.003 in the second.
+
+This is a construction of compatible dates. No integer label measures time. In particular, even exact repeatability and a common transit rate cannot separate travel from handling here. An independent measurement of the interval from X to the issue would distinguish these examples.
+
 ## How much repeatability is needed?
 
 **A bound on absolute drift gives a finite error.** Allow any two passages with the same label to differ by at most \(\epsilon\). On the calibration releases 13/8/4 and 1/0/0 take the difference between their X to Y intervals and divide by twelve. Call this \(g_*\). With exact repeatability it equals g. For the work flight W the [integer calculation](peer_cross_read.py) gives

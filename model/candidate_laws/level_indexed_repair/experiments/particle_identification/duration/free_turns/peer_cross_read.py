@@ -1,6 +1,7 @@
 """Cross two observed routes. No trigger orders or simulator times enter the reader."""
 
 from collections import Counter
+from graphlib import TopologicalSorter
 from pathlib import Path
 from runpy import run_path
 import sys
@@ -93,18 +94,66 @@ COST = {
 }
 
 
-def slopes(chart, row, panel, cost, mark=None):
-    """Construct a shift preserving the whole local order, including untimed payments."""
-    bounds = []
-    for h, raw in row["books"].items():
-        u, prev, count = int(h), None, Counter()
+def entries(chart, books):
+    """Match both ends by direction and occurrence, retaining local entry order."""
+    for h, raw in books.items():
+        u, count, word = int(h), Counter(), []
         for op in bytes.fromhex(raw):
             pair = (u, chart[u][0][op]) if op < 3 else (chart[u][1][op-3], u)
             count[pair] += 1
-            dest = (*pair, count[pair])
-            if prev is not None and pair[1] != 6452:
+            word.append(((*pair, count[pair]), op < 3))
+        yield word
+
+
+def split(chart, rows):
+    """Keep the same receipt dates while varying a uniform transit delay."""
+    parents, cases = {}, []
+    for row in rows:
+        books = row["books"]
+        panel = edges(chart, row)
+        rank = P["ranks"](chart, books, panel)
+        words = list(entries(chart, books))
+        for word in words:
+            for (a, issued), (b, next_issued) in zip(word, word[1:]):
+                assert rank[a] <= rank[b]
+                if rank[a] == rank[b]:
+                    assert issued == next_issued
+                    parents.setdefault(b[:2], set()).add(a[:2])
+        cases.append((words, rank, panel))
+    height = Counter()
+    for b in TopologicalSorter(parents).static_order():
+        height[b] = max((height[a]+1 for a in parents.get(b, ())), default=0)
+    assert max(height.values()) == 2 and height[X[:2]] == height[Y[:2]] == height[52, 79] == 0
+    assert len(cases) == 83 and sum(len(panel) for _, _, panel in cases) == 10492
+
+    # For 0 < tau < 1 and 0 < delta < (1-tau)/2 every rank change
+    # dominates the height and issue corrections. At a tie only height
+    # changes. Check the two examples in integer thousandths as well.
+    seen = {}
+    for words, rank, panel in cases:
+        dates = {e: 1000*k + height[e[:2]] for e, k in rank.items()}
+        for a, b, k, _ in panel:
+            label = (k[0], k[1], k[3])
+            assert label == (*a[:2], b[1]) and a[1] == b[0]
+            assert rank[b] == rank[a]+1
+            duration = dates[b]-dates[a]
+            assert seen.setdefault(label, duration) == duration
+        for tau in (3, 997):
+            for word in words:
+                local = [dates[e] - tau*issued for e, issued in word]
+                assert all(x < y for x, y in zip(local, local[1:]))
+    return height
+
+
+def slopes(chart, row, panel, cost, mark=None):
+    """Construct a shift preserving the whole local order, including untimed payments."""
+    bounds = []
+    for word in entries(chart, row["books"]):
+        prev = None
+        for dest, issued in word:
+            if prev is not None and dest[1] != 6452:
                 bounds.append((prev, dest, 0))
-            if op >= 3:
+            if not issued:
                 prev = dest
     shifts = Counter()
     if cost is not None:
@@ -304,6 +353,7 @@ def check():
     extra.extend(trials.values())
     witnesses(chart, original, extra, times, (25, 10))
     common_contacts(chart, original, extra, lines, times)
+    split(chart, original + extra)
     print("No trigger orders. Twelve positive delays and T1 give 7g. Both limits checked.")
 
 
