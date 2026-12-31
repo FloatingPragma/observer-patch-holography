@@ -338,3 +338,77 @@ def test_equal_first_span_and_different_second_spans():
                           (lambda t: log(3)*3**(t/7)/2, 21)]:
         assert abs(span(scale, 0)-7) < 1e-7
         assert abs(span(scale, 7)-second) < 1e-7
+
+
+def test_all_expansion_count_bounds():
+    counter = runpy.run_path(str(HERE / "optical_counts.py"))
+    totals = []
+    for key in ("4", "3", "reverse", "202"):
+        result = counter["check"](key)
+        assert len(result) == 6
+        totals.extend(counter["bounds"](rows) for rows in result.values())
+        if key == "4":
+            assert result[52] == ((1053, 1045, 1038, 990, 1066, 1103),
+                                  *((156, 156, 159, 142, 163, 173),)*3)
+            assert counter["bounds"](result[52]) == (3159, 478, Fraction(495, 71),
+                                                     Fraction(1621, 7939))
+    assert max(r[2] for r in totals) == Fraction(1026, 127) < 10
+    assert min(r[3] for r in totals) > Fraction(14, 100)
+    assert counter["check"]("thin") is None
+    assert Fraction(3159, 478) < (1+Fraction(877, 1000))**3
+    assert Fraction(3159, 4780) < 1-Fraction(36, 5)/Fraction(461, 100)**2
+
+
+def test_overlapping_diamond_weights():
+    def height(t, a, b):
+        return max(0, min(t-a, b-t))
+    # All four functions are affine between successive knots. Check the
+    # decomposition there and on a finer grid with a varying density.
+    volumes = [0]*4
+    for i in range(12*17+1):
+        t = Fraction(i, 17)
+        h = [height(t, a, b) for a, b in ((0, 12), (0, 6), (3, 9), (6, 12))]
+        assert h[0] == h[1]+2*h[2]+h[3]
+        for j, r in enumerate(h):
+            volumes[j] += (1+(i % 7)**4)*r**3
+    assert volumes[0] >= volumes[1]+8*volumes[2]+volumes[3]
+
+
+def test_receiver_52_count_from_two_independent_cuts():
+    # Build lower and upper book positions by passing thresholds along
+    # complete matched payments. No masks or recursive ancestry calls.
+    from bisect import bisect_left, bisect_right
+    data = runpy.run_path(str(HERE / "ring.py"))["source"]("4")
+    sends, receives = defaultdict(list), defaultdict(list)
+    arrivals = defaultdict(list)
+    for address, (near, order, words) in data["books"].items():
+        u = int(address)
+        for k, byte in enumerate(bytes.fromhex(words), 1):
+            slot = byte % 8
+            if slot < 3:
+                sends[u, near[slot]].append(k)
+            else:
+                receives[order[slot-3], u].append(k)
+                arrivals[u].append(k)
+    out, back = defaultdict(list), defaultdict(list)
+    for (u, v), calls in sends.items():
+        for i, j in zip(calls, receives[u, v]):
+            out[u].append((i, v, j))
+            back[v].append((-j, u, -i))
+
+    def thresholds(edges, pos):
+        todo = [52]
+        start = {52: pos}
+        for u in todo:
+            for i, v, j in edges[u]:
+                if i >= start[u] and j < start.get(v, 121):
+                    start[v] = j
+                    todo.append(v)
+        return start
+
+    for a, b, count in [(1, 13, 3159), (1, 7, 478), (4, 10, 478), (7, 13, 478)]:
+        lo = thresholds(out, arrivals[52][3*a-1])
+        hi = thresholds(back, -arrivals[52][3*b-1])
+        total = sum(bisect_right(arrivals[u], -hi[u])-bisect_left(arrivals[u], lo[u])
+                    for u in lo.keys() & hi.keys() if lo[u] <= -hi[u])
+        assert total-2 == count

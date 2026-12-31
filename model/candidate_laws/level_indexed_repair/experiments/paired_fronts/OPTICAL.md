@@ -79,6 +79,8 @@ Set \(L=b^2\) and \(t=\min(M_i,M_j)/\max(M_i,M_j)\). Then
 \]
 since \(L/(2-L)\le t\le1\). Thus \(L^2-6L+4\ge0\), giving the bound. With \(q=1\) the polynomial is exactly \(-31/4096\) at \(L=49/64\).
 
+The [volume comparison](OPTICAL_COUNTS.md) tests whether the number of receipts supplies another measurement, allowing any homogeneous expansion history.
+
 ## 2b · Why one elapsed-time calibration is insufficient
 
 Suppose service can delay a payment despite causal contact. Use the plane fit with \(q=7/\sqrt{48}\) and mark dates \(\eta=k\) from the panel proof. The entire table is unchanged by either of these positive factors
