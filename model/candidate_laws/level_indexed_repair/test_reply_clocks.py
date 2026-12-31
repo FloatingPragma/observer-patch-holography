@@ -150,3 +150,13 @@ def test_two_missing_payments_without_reading_the_outputs():
         assert sum(op >= 3 for op in ops[:bounds[due-1]]) == credit
         misses = [j for j in range(151, 295) if slot not in ops[bounds[j-1]+1:bounds[j]]]
         assert misses == [due]
+
+
+def test_ordinary_stock_does_not_transfer_the_calibration():
+    scan = run_path(str(HERE / "pulses/scan.py"))
+    assert scan["check"]() == {
+        46: dict(windows=75948, calibrated=4122, best=21, all=0, with_groups=0),
+        54: dict(windows=74028, calibrated=117, best=13, all=0, with_groups=0),
+        238: dict(windows=66108),
+        246: dict(windows=64188),
+    }

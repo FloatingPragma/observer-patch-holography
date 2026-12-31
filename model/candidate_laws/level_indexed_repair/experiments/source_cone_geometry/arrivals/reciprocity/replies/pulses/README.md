@@ -99,6 +99,21 @@ Take the last eligible letter among the last 30 of the calibration. Follow 527's
 
 The table at 527 dates that letter on the 144-cycle. For each phase the rule predicts whether 541 pays each of its two external doors. The omissions are at phases 40 and 95. Subtract the reference phase modulo 144 to predict the positions on both books. Each reader checks its own next 144 intervals between payments to 541.
 
+## 2a · Does the clock occur without these supplies?
+
+**We found no complete continuation on the ordinary openings.** In the [transfer test](ORDINARY_PLAN.md), we exchanged the roles of the two branches. Station 524 now fed L, 520 fed R and the latter paid the corresponding doors in the other cyclic order. This changes the shortest sufficient words from 46 to 54 and from 238 to 246. With the new supply purchases the clock predicted all 400 later letters on four short preparations and all 249 on 32 longer ones. The intakes also agreed on which consecutive letters arrived together.
+
+We then gave each working register four units. On each opening, 30 receivers sit midway along a simple path of four contacts between two distinct registers next to collectors. Try both assignments of L and R, both clock designs and both orientations, using each receiver's own priority. The complete streams contain 695 to 840 selected receipts. Try every position with enough room for both calibration and test. The windows overlap.
+
+| Calibration length | Windows tested | Matching openings of the word | Longest correct continuation | Required |
+|---|---:|---:|---:|---:|
+| 46 | 75,948 | 4,122 | 21 | 400 |
+| 54 | 74,028 | 117 | 13 | 400 |
+| 238 | 66,108 | 0 | — | 249 |
+| 246 | 64,188 | 0 | — | 249 |
+
+Seeds 9239 and 79333, each at both priorities, give four complete Level 3 settlements at placement one. The acquisition enumerates eligible readers by walking from the collector neighbours. The [reader](scan.py) reconstructs them by looking out from the centres. A matching prefix alone would admit 4,239 failed forecasts. This tests those words on those openings. Other locations, scales, power histories and clocks remain possible.
+
 ## Scope and replay
 
 These comparisons show how to read a repeatable local clock, an enduring relative phase and a response elsewhere from the same contacts. All the checks use supplied power over finite windows. Two commensurate frequencies can still repeat, so an isolated word cannot count whole elapsed periods before its first letter. The response can be a driven property of the apparatus. It establishes no free particle, electric charge, rest energy or independent metric.
@@ -111,4 +126,6 @@ python -IBS phase.py
 python -IBS omissions.py
 python -IB settle.py
 python -IB extend.py
+python -IBS scan.py
+python -IB ordinary.py
 ```
