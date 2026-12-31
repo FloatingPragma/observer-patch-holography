@@ -89,6 +89,19 @@ def settings(stage):
     elif stage == "span":
         for aim in (27, 69, 67):
             yield from launches(aim, base(aim), ("off", "opening", "early", "late"))
+    elif stage == "dial":
+        for label, mount, grants, trigger in settings("race"):
+            n, when = label.split("/")
+            for ref in range(5, 9):
+                turns = ((50, 31 if ref == 5 else 73 if ref == 6 else 77),
+                         (73, 50 if ref == 6 else 102), (102, 137 if ref == 8 else 73))
+                if ref == 8:
+                    turns += ((137, 102), (104, 75))
+                # Set each door once. Keep the original setup for the replay.
+                sides = dict(mount)
+                if ref != 7:
+                    sides.update(turns)
+                yield f"{n}/{ref}/{when}", tuple(sides.items()), grants, trigger
     elif stage == "race":
         for n, (a, b) in enumerate(((33, 52), (35, 52), (79, 52), (79, 110)), 5):
             mount = base(67) + ((67, 44), (102, 73), (35, 52), (110, 79), (52, a), (79, b))
@@ -119,7 +132,7 @@ def acquire(stage):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stage", choices=("span", "unit", "change", "extra", "race",
-                                          "first", "loop", "repeat", "seven", "match"))
+                                          "first", "loop", "repeat", "seven", "match", "dial"))
     parser.add_argument("--record", action="store_true", help="Create a missing comparison archive.")
     args = parser.parse_args()
     if not __debug__:
