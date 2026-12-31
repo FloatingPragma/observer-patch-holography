@@ -212,3 +212,85 @@ def test_release_on_the_empty_control():
                     assert len(meetings) >= 4 and all(m[:2] == (1, 6) for m in meetings)
                 else:
                     assert len(meetings) >= 2 and set(meetings) == {(1, 2, 1)}
+
+
+T = run_path(str(HERE / "paired_clock" / "transfer.py"))
+
+
+def test_transfer_by_actual_issue_lists():
+    from collections import Counter
+
+    T["prove"]()
+    lab = T["LAB"]
+    directions = ((1, 0), (0, 1), (-1, -1))
+
+    def visit(t, x, f):
+        h, n = lab["first"](t, x)
+        # Issue on the actual cyclic hand, including the previous visit's offset.
+        prev = f[t-2][x]
+        k = n+f[t][x]-prev
+        sign = 1-2*(t % 2)
+        for j in range(k):
+            dx, dy = directions[(h+prev+j) % 3]
+            yield x[0]+sign*dx, x[1]+sign*dy
+
+    base = lab["frames"](0, 27)
+    # Verify that one repeating tile gives the next ordinary payment counts.
+    for t, y in product(range(4), range(8)):
+        sign = 1-2*(t % 2)
+        x = ((1-t % 2-y) % 3, y)
+        neighbours = [(x[0]-sign*i, y-sign*j) for i, j in directions]
+        assert sum(x in visit(t, p, base) for p in neighbours) == lab["first"](t+1, x)[1]
+
+    for q in range(128):
+        f = lab["frames"](q, 27)
+        for t in range(-8, 27):
+            delta = Counter()
+            for x in set(f[t-2]) | set(f[t]):
+                delta.update(visit(t, x, f))
+                delta.subtract(visit(t, x, base))
+            delta.update(f[t-1])
+            assert delta == f[t+1]
+        a, b, l, m, n, u, v = (q >> j & 1 for j in range(7))
+        main = max(0, min(u+v-n*(1-u), a+b+2*u+v-l-m-n))
+        assert main == T["scatter"](q)[1] == f[11][T["M"]]
+
+
+@pytest.mark.parametrize("later", [False, True])
+def test_six_local_outputs_and_remote_gate_limits(later):
+    stats = T["audit"](later)
+    gates = T["M"], T["N"], T["P"]
+    for level in (5, 202):
+        expected = 116 if later else 188
+        assert stats[level, "cases"] == expected
+        assert stats[level, "swaps"] == (30 if later else 42)
+        agreement = (expected,)*3 if level == 202 else (
+            (116, 93, 53) if later else (188, 147, 95))
+        assert tuple(stats[level, "agreed", x] for x in gates) == agreement
+        assert all(not stats[level, "missing", x] for x in gates)
+        for x in (gates if level == 202 else gates[:1]):
+            assert stats[level, "paths", x] == (63 if later else 93)
+        if not later:
+            assert stats[level, "control"] == 64
+            assert stats[level, "old"] == (159 if level == 5 else 188)
+            assert stats[level, "missing"] == (94 if level == 5 else 0)
+            assert tuple(stats[level, "end", x] for x in gates) == (
+                (24, 18, 6) if level == 5 else (24, 24, 24))
+            assert stats[level, "pilots"] == (12 if level == 5 else 15)
+            assert tuple(stats[level, "pilot", x] for x in gates) == (
+                (6, 0, 6) if level == 5 else (15, 10, 0))
+
+
+@pytest.mark.parametrize("later", [False, True])
+def test_turning_one_hand_reveals_which_input(later):
+    stats = T["changed_reader"](later)
+    n = 128 if later else 64
+    for level in (5, 202):
+        assert stats[level, "012"] == stats[level, "12"] == n//2
+        assert stats[level, "distinct"] == 6
+        expected = (n, n, n) if level == 202 else (
+            (128, 106, 68) if later else (64, 54, 36))
+        assert tuple(stats[level, x] for x in (T["M"], T["N"], T["P"])) == expected
+    masks = [j for j in range(0, 128, 4)
+             if T["turned_gate"](j+1) != T["turned_gate"](j+2)]
+    assert masks == [44, 52, 68, 108, 116, 124]

@@ -20,6 +20,10 @@ stable frequency ratio here leaves proper time open. There is
 no particle identification or mass measurement. The final law
 remains open.
 
+A [second preparation](TRANSFER.md) lets the stationary count
+control the travelling count. It uses a different table, anchor
+and set of gates. Its drive can supply both moving branches.
+
 ## 2a · What the receivers can tell
 
 In a local book collect consecutive receipts up to the next
