@@ -29,4 +29,6 @@ At X, P and Y the complete local release words agree across all four settings, b
 
 A path-dependent travel time and a reproducible work reading do not give an inertial mass. The paths differ in their intermediate contacts. The detector also gives the same signed value on a replacement at Y. An independent impulse, velocity change and electric coupling on the same excitation remain open.
 
+[A distant clock](FAR.md) separates six delays and a blank with two replies at one receiver.
+
 Run `python -IBS switch_read.py` here and `python -IB switch.py` in the native environment. The decompressed archive has SHA-256 `527168dd613e3b688f9886a33bd4275832c46c2e3dd5061d5fc5446985710357`.

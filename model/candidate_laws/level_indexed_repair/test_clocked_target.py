@@ -43,6 +43,34 @@ def test_x_signed_response_after_paid_guide_turns():
     run_path(str(root / "switch_read.py"))["check"]()
 
 
+def test_far_clock_on_x_with_two_replies():
+    root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
+    lab = run_path(str(root / "far_read.py"))
+    lab["check"]()
+
+    # Withhold the later book and any record of T's intake. The first
+    # U prefix alone cannot distinguish the longest route from vacancy.
+    entry = lab["load"]("second")["1"]["panels"]["1/1"]
+    runs = entry["trials"]["2"]
+    key = str(lab["U"])
+    for mode, value in (("vacant", -1), ("marked", 5)):
+        shot = runs[mode]
+        word, pages = shot["reply"][key]
+        first = bytes.fromhex(word)
+        assert lab["report"](first, pages) is None
+        second = [q for q in bytes.fromhex(shot["books"][key]) if q % 8 == 5][1]
+        assert lab["report"](first, pages, second) == value
+
+    # A forged page credit leaves the masks, counts and classifier intact.
+    # It must still fail the independent bilateral reconstruction.
+    panel = lab["load"]("second")["1"]["panels"]["0/0"]
+    altered = deepcopy(panel["trials"]["0"]["marked"])
+    altered["reply"][key][1][0][1] += 1
+    with pytest.raises(AssertionError):
+        lab["audit"](panel["setup"]["opening"], 0, "marked",
+                     altered["books"], budget=30, shot=altered)
+
+
 def test_x_timing_without_receiver_or_later_payments():
     root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
     lab = run_path(str(root / "timing.py"))
