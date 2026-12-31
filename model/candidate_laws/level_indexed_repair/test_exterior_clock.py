@@ -81,3 +81,33 @@ def test_clock_selection_uses_ordinals_and_two_co_located_meters_respond_differe
         intakes = [dict(block) for incoming, block in c["B"]["blocks"](row, 524) if incoming]
         payers = Counter(v for block in intakes[100:600] for v in block)
         assert payers == {527: 500, 275: 309, 537: 472 if row["straight"] else 468}
+
+
+def test_clock_table_threshold_and_credit_control():
+    reader = run_path(str(HERE / "scale.py"))
+    outs, absent, ecc, ticks = reader["certificate"]()
+    assert outs == [[902, 903], [903], []] and absent == [903]
+    assert ecc == {4: 416, 5: 495, 6: 196} and ticks == [2, 1]
+
+    # Reconstruct the components independently by joining the indexed
+    # rotations of just the initial histories in each opening.
+    seen, histories = reader["pairs"]()
+    assert len(seen) == 26
+    for n, size in ((209, 1105), (210, 1106), (211, 1107)):
+        parent = list(range(1107))
+
+        def find(index):
+            while parent[index] != index:
+                index = parent[index]
+            return index
+
+        for seq in seen.values():
+            i, j = seq[0]
+            cycle, r = divmod(j-144, 321)
+            for k in range(n-1):
+                parent[find((i+k) % 144)] = find(144+321*cycle+(r+k) % 321)
+        assert sum(find(p) == find(0) for p in range(1107)) == size
+
+    a, b = histories[0, 0]
+    assert a[371-144:371] == a[371:515]
+    assert (a[371], b[371]) != (a[515], b[515])

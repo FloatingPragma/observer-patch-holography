@@ -2,7 +2,7 @@
 
 **Yes.** Observer 527 can read the message using its own payer sequence, with no ticket numbers or absolute date. Observers 368 and 284 recover the same answer across a separate chain of payments. From the first reading 527 also predicts which payments will be absent at 539. All 205 absences and 7,880 presences on the 49 openings outside the calibration set agree.
 
-This is level-indexed repair v0.1. The final law remains open. The signal identifies a preparation class on two funded paths. The two instruments share a drive. The measurements do not identify a freely moving particle, a charge under a gauge symmetry or elapsed proper time.
+This is level-indexed repair v0.1. The final law remains open. The signal identifies a preparation class on two funded paths. The two instruments share a drive. The measurements do not identify a freely moving particle, a charge under a gauge symmetry or elapsed proper time. · [Can each stream measure a common duration?](SCALE.md)
 
 [Plan](OUTSIDE_PLAN.md) · [Native acquisition](outside_settle.py) · [Blind readers](outside.py) · [Finite proof](exterior_proof.py) · [Archive](outside.json.gz)
 

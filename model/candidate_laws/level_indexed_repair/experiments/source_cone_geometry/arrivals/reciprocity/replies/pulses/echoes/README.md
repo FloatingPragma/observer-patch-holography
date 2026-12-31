@@ -4,6 +4,8 @@
 
 These are complete Level 3 settlements of level-indexed repair v0.1. The laboratory supplies the openings, paths and reserves. The final law remains open. [Plan](PLAN.md) · [Follow-up question](PAIRS.md) · [Sharp limits on the period ratio](BOUNDS.md) · [Two walks with the same station counts](LOOPS.md) · [Can a receipt have one common duration?](WINDING.md)
 
+A [separate preparation](OUTSIDE.md) lets 527 read nine messages without ticket numbers and predict the payments at 539. A [supply change](RESERVE.md) separates clock advance from missed inputs. The [calibration test](SCALE.md) gives an exact threshold for equal whole intervals under two phase readings.
+
 ## 2a · Two readings of the same interval
 
 At 197 mark the first issue of each complete dispatch of three. In the gap from one such mark to the next, did 770 pay? Did 220 pay? Each answer is one bit. Observer 774 does the same with 771 and 773. Each observer uses its own book alone. The dispatches separate the gaps even when several payments arrive. The two inputs at one observer come from separate paths. They share the receiver, the dividers between gaps and the supplied environment.
