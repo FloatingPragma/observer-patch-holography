@@ -47,17 +47,41 @@ def proposed(start, stop, n=1, extra=None, *, bypass=False):
     return tuple(settings.items())
 
 
-def acquire(paired, bypass):
+def independent(settings):
+    """Start at 73 and recalibrate each setting through 225 instead of 139."""
+    for key, turns in settings.items():
+        doors = dict(turns)
+        doors.update({50: 73, 102: 73, 73: 50, 139: 102, 31: 50, 77: 106, 112: 141})
+        if key.startswith("B"):
+            doors[141] = 112
+        else:
+            doors.update({180: 227, 227: 180})
+        yield key, tuple(doors.items()), ((50, 1), (102, 1))
+    mount = run_path(str(HERE / "peer_scale.py"))["mount"]
+    for s in range(5):
+        for j in (range(9) if s < 2 else (int(s == 4), 8)):
+            n = 1+j+s
+            doors = dict(mount(n, j, s, memory=True))
+            del doors[139], doors[106]
+            doors.update({56: 83, 270: 221, 178: 225, 225: 182, 182: 143})
+            yield f"{n}/{j}/{s}", tuple(doors.items()), ((176, 1), (270, 1))
+
+
+def acquire(stage):
+    bypass = stage in ("bypass", "second")
     settings = {s: proposed(*s, bypass=bypass) for s in ("AA", "BB", "AB", "BA")}
     for label, n, extra in (("AA2", 2, 2), ("AA7", 7, 12), ("early", 1, 2), ("late", 2, 0)):
         settings[label] = proposed("A", "A", n, extra, bypass=bypass)
-    if paired or bypass:
+    if stage in ("paired", "bypass"):
         settings = {key: ((102, 139),) + tuple((u, v) for u, v in turns if u != 102)
                     for key, turns in settings.items()}
     cases = {}
+    trials = [(k, v, ((178, 1), (102, 1))) for k, v in settings.items()]
+    if stage == "second":
+        trials = list(independent(settings))
     for bank, reverse in LAB["S"]["openings"]():
-        for key, turns in settings.items():
-            row = LAB["run"](bank, reverse, turns, ((178, 1), (102, 1)))
+        for key, turns, funding in trials:
+            row = LAB["run"](bank, reverse, turns, funding)
             assert cases.setdefault(key, row) == row
     seen = {u for row in cases.values() for k in ("paid", "books") for u in row[k]}
     chart = {u: [bank.near[int(u)].tolist(), bank.priority[int(u)].tolist()] for u in seen}
@@ -70,12 +94,12 @@ if __name__ == "__main__":
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--paired", action="store_true", help="Start 102 at 139.")
     mode.add_argument("--bypass", action="store_true", help="Use meetings at 2 and 21.")
+    mode.add_argument("--second", action="store_true", help="Move the fork to 73 and recalibrate.")
     args = parser.parse_args()
     if not __debug__:
         raise SystemExit("Enable assertions.")
-    data = acquire(args.paired, args.bypass)
-    raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
-    stage = "bypass" if args.bypass else "paired" if args.paired else "cross"
+    stage = next((k for k in ("second", "bypass", "paired") if getattr(args, k)), "cross")
+    raw = json.dumps(acquire(stage), sort_keys=True, separators=(",", ":")).encode()
     path = HERE / f"peer_{stage}.json.gz"
     if args.record:
         with path.open("xb") as f:

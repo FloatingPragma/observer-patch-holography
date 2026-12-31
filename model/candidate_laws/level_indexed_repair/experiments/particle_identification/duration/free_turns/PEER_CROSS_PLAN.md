@@ -32,3 +32,7 @@ The first eight releases failed at the fork. The first path set 102 toward 137 b
 ## Repeat without timing the contact between 10 and 3
 
 The [drift calculation](PEER_CROSS.md#how-much-repeatability-is-needed) points to this contact. Replace both meetings. From 10 send the outer route through 23 and 38 to 21. For endings A continue through 8, 19, 6 and 1 to 2. Expect 2 to hear 1 then 9 and pay 11. For endings B expect 21 to hear 8 then 38 and pay 36. The two mismatches at 2 should give 9 then pay 11 then 1, and 1 then pay 11 then 9. Predict the same twelve positive terms apart from possible differences in local setup labels. Neither direction of the contact between 10 and 3 may enter a timing comparison, including the calibration and work interval. Check whether a discrepancy confined to another single contact could still lose the limit.
+
+## Move the common start as well
+
+Both sets of meetings at 139 still admit the same loss of the upper limit from drift on payments from 139 to 106. Release at 50 and 102 instead. Expect 73 to hear 50 and 102 and pay both in that order. Predict the same openings at 2 and 21 and the same two misses. Repeat all 24 calibrations with the second grant at 270 instead of 178. The right route goes through 225 and 182 to 143. Require matching return labels at 52 and an upper limit using neither suspect contact in either direction. A change at one location cannot establish stability elsewhere. Check for a remaining shared sensitivity.
