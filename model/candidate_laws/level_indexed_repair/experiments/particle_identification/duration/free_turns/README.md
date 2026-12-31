@@ -6,6 +6,10 @@
 
 The law is level-indexed repair v0.1. The final law remains open. These are exact finite counts on supplied openings. A proper time calibration against an independent instrument remains open.
 
+**How long between replies?** N hears K every three credits. On the [weighed release](WEIGHED_PERIOD.md) the first gap spans five measured returns and the last spans 163 if local delays repeat. Separate purchases test all 32 repeats of a single payer on this path. A longer memory can change the third gap. The [work ruler on the same apparatus](WEIGHED_RULER.md) conflicts with strictly increasing travel time at fixed station handling.
+
+**Which signal left first?** Reversing the [launch order](WEIGHED_BURST.md) leaves every downstream book unchanged. If the downstream timing repeats and the first contacts take fixed times, the issues cannot mark strictly ordered departures.
+
 **Ordinary traffic breaks the period.** With four residents initially, a [five-payment detour](TRAFFIC.md) overturns the calibration that two direct books alone would permit. The bounded Level 202 comparison forces more than 10% variation across the two readers' three-interval spans.
 
 For **completed replies on one bond**, the [two-ended bound](BOND.md) gives the least equipment for each answer. Nine require only 103 additions to the original nineteen residents. Withdrawing any one of the additions lets N read the missing layer by counting replies.
@@ -19,6 +23,14 @@ For **completed replies on one bond**, the [two-ended bound](BOND.md) gives the 
 **One continuous history.** [The same two endpoints](PAYER.md) give 12 a return standard and later spans of four, five and six returns. The new comparison allows every incoming payer to affect the delay. It assigns a date to each payment and tests which calibrations suffice.
 
 **Can we separate travel from handling?** [Two loops on the weighed account](RANGE.md) test the work ruler at six and twelve grants. One loop contradicts a common speed with fixed station handling at both bids. Allowing the response to vary with the intake changes which comparisons decide the test.
+
+**A clock report travels intact.** [Changing a remote purchase](REMOTE.md) reverses work distances while preserving the earlier signed histories, even at fixed funding. [Two measured returns](TWO_CLOCKS.md) distinguish intervals that the local receipt counts put in the opposite order. In the case the forecast missed, a [third label](PAGES.md) lets 44 read which reply reached 5 at credit 163.
+
+**Two groups measure the same loss.** On [three whole spheres](VACANCY.md), one, two or three missing payments can produce a single gap. Two teams recover the amount independently. A path around both disturbed stations compares the durations under an explicit response assumption.
+
+**How many reports made a round trip?** Two [compared books](EXCHANGE.md) identify a return through sixteen payments that the receiver alone cannot recognise. A one-bit addition to each clock mark lets a local reader recover the count. The comparison includes waiting.
+
+**An alarm for a late reply.** A [missing payment on each route](RADAR.md) adds one return at fixed endpoints. Even when all the endpoint payments continue, [one ordinary page](SEAL.md) distinguishes three returns from four. The calculation gives every three-label placement for this reader under independent local orders. On fresh releases all 132 calls for a late page matched the two clocks.
 
 ## 1 and 2a · What a receiver can predict
 

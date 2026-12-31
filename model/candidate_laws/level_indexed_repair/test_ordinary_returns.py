@@ -138,6 +138,199 @@ def test_work_legs_and_clock_on_the_weighed_cut():
     assert relative[0] <= Fraction(1, 3) <= relative[1]
 
 
+def test_one_bit_for_all_monotone_pairs_through_five_credits():
+    from itertools import combinations_with_replacement, product
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(folder / "exchange_read.py"))
+    valid = invalid = 0
+    for n, m in product(range(6), repeat=2):
+        for f, g in product(combinations_with_replacement(range(m+1), n),
+                            combinations_with_replacement(range(n+1), m)):
+            cycle = any(i <= g[j-1] for i, j in enumerate(f, 1) if j)
+            try:
+                a, b = reader["joined"]((list(f), list(g)))
+            except ValueError:
+                assert cycle
+                invalid += 1
+                continue
+            assert not cycle
+            for side, (own, peer, marks) in enumerate(((a, b, f), (b, a, g))):
+                bits = [peer[j] % 2 for j in marks]
+                assert own == reader["local"](side, marks, bits)
+                assert own == [0] + [max([0] + [v+1-side for v in peer[1:j+1]]) for j in marks]
+            valid += 1
+    assert (valid, invalid) == (36099, 74934)
+
+
+def test_exchange_clock_rejects_cycles_and_distinguishes_a_missing_acknowledgement():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(folder / "exchange_read.py"))
+    with pytest.raises(ValueError):
+        reader["joined"](([1], [1]))
+    assert reader["joined"](([0, 0, 1], [2])) == ([0, 0, 0, 1], [0, 0])
+    # A report with the right credit and the wrong parity misses a return.
+    data = reader["load"]()
+    packet, wire, clock, _ = reader["replay"](data["0"])
+    alternative, other, slower, _ = reader["replay"](data["26"])
+    assert packet == alternative and clock[0][5] == 3 and slower[0][5] == 2
+    marks = data["0"]["fronts"][0]
+    assert reader["local"](0, marks, wire) == clock[0]
+    assert reader["local"](0, marks, other) == slower[0]
+    wire[4] ^= 1
+    assert reader["local"](0, marks, wire)[5] != clock[0][5]
+
+
+def test_loss_must_leave_the_reported_step_short_and_later_marks_one_behind():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(folder / "vacancy_read.py"))
+    intakes = [[(7, 0), (33, 0), (65, 0)]] * 6
+    marks = [m for m in (3, 5, 8, 11, 14, 17) for _ in range(3)]
+    assert reader["zero"](intakes, marks) == 2
+    marks[6] = 9
+    with pytest.raises(AssertionError):
+        reader["zero"](intakes, marks)
+
+
+def test_quiet_path_requires_both_originals_even_when_the_credits_agree():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(folder / "vacancy_read.py"))
+    sample = reader["load"]()["4"]
+    chart = {int(h): row for h, row in sample["chart"].items()}
+    words = sample["rows"]["1477/0/25/0"]["words"]
+    assert reader["compare"](512, chart, words)
+    # The receipt at 0 from 1025 carries a different label on every turn.
+    tape = bytes.fromhex(words["0"])
+    words["0"] = bytes(x ^ 8 if (x & 7) == 5 else x for x in tape).hex()
+    with pytest.raises(AssertionError):
+        reader["compare"](512, chart, words)
+
+
+@pytest.mark.parametrize("name", [
+    "remote_check", "clock_read", "page_read", "positive_read",
+    "vacancy_read", "dose_read", "dose_extent", "exchange_read", "placement_read",
+    "radar_read", "seal_read", "guard_read", "page_count_read",
+    "weighed_time", "weighed_repeats", "weighed_ruler_read", "weighed_burst",
+])
+def test_witness_books(name):
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    run_path(str(folder / f"{name}.py"))["main"]()
+
+
+def test_weighed_clock_uses_the_withheld_book_only_for_comparison():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(folder / "weighed_time.py"))
+    with pytest.raises(AssertionError):
+        reader["forks"]({}, {str(reader["N"]): ""})
+    for m in (-1, 0):
+        pair = ([12], [10]) if m < 0 else ([12], [13])
+        reader["compare"]({(1, 1): m}, *pair)
+        with pytest.raises(AssertionError):
+            reader["compare"]({(1, 1): m}, *reversed(pair))
+    # Filtering for speed must retain coefficients, including even ones.
+    row = {"a": 2, "b": -3}
+    assert list(reader["thin"]([row, {"a": 4, "b": -6}])) == [row]
+
+
+def test_marked_passage_requires_the_same_two_single_intakes():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(folder / "weighed_repeats.py"))
+    mark = reader["remembered"]
+    chart = {3: [[4, 5, 6], [6, 5, 4]]}
+    key = (6, 3, (6,), 4, 1, 0)
+    panel = [((6, 3, 2), (3, 4, 1), key, (6,))]
+    assert next(mark(chart, {"3": "03000300"}, panel))[2] == key + (1,)
+    assert next(mark(chart, {"3": "030400010300"}, panel))[2] == key
+    assert next(mark(chart, {"3": "030003040001"}, panel))[2] == key
+
+
+def test_return_ruler_needs_both_error_certificates():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    ruler = run_path(str(folder / "weighed_ruler_read.py"))
+    # On a regular six-ring all lengths agree. No positive lower bound holds.
+    ring = ruler["EXTREME"][6][1]
+    edges = {tuple(sorted((u, v))): 12 for u, v in zip(ring, ring[1:]+ring[:1])}
+    assert len(list(ruler["hexagons"](edges))) == 1
+    with pytest.raises(AssertionError):
+        ruler["check_error"](edges, 6)
+    # A single long edge makes the advertised upper bound fail instead.
+    edges[next(iter(edges))] = 100
+    with pytest.raises(AssertionError):
+        ruler["check_error"](edges, 6)
+
+
+def test_rotations_need_every_order_and_the_full_change_of_three_slots():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    check = run_path(str(folder / "weighed_burst.py"))["reversal"]
+    check([(0, 2), (2, 1), (1, 0)])
+    with pytest.raises(AssertionError):
+        check([(0, 2), (2, 1), (2, 1)])
+    with pytest.raises(AssertionError):
+        check([(0, 2), (1, 1), (2, 0)])
+
+
+def test_clock_report_uses_only_the_page_available_at_the_deadline():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(folder / "seal_read.py"))
+    pages = [[3*i, [0]] for i in range(1, 8)]
+    pages[6][1][0] = (11 << 32) + 1
+    assert reader["call"](pages, True) == 4  # News at credit 21 is too late.
+    pages[5][1][0] = (13 << 32) + 8
+    assert reader["call"](pages, False) == 4
+    assert reader["call"](pages, True) == 3
+    pages[5][0] = 17
+    with pytest.raises(AssertionError):
+        reader["call"](pages, True)
+
+
+def test_echo_order_can_create_a_spurious_page_and_a_guard_can_prevent_it():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    writes = run_path(str(folder / "guard_read.py"))["writes"]
+    assert writes(0, [2, 1, 5])
+    assert not writes(0, [2, 5, 1])
+    assert not writes(0, [2, 9, 5])
+    assert not writes(3, [0, 0])
+
+
+def test_radar_marks_and_quiet_passages_must_survive_independent_checks():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(folder / "radar_read.py"))
+    panel = reader["load"]("radar.json.gz", "54c627cdec2553b204a59e9dde8b82f962c36c025ec0326a1f77287aa44b626f")
+    trial = panel["2/0"]
+    chart = {int(k): v for k, v in trial["chart"].items()}
+    row = trial["rows"]["4/4"]
+    _, _, _, books = reader["check"](32, 0, chart, row, 4, 4)
+    books[33][1][2].pop()
+    with pytest.raises(AssertionError):
+        reader["calibration"](32, books)
+    row["marks"][0][9] = 9  # Invent the very reply that both routes missed.
+    with pytest.raises(AssertionError):
+        reader["check"](32, 0, chart, row, 4, 4)
+
+
+def test_inverse_page_rule_must_check_partial_intakes():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    solve = run_path(str(folder / "page_count_read.py"))["solutions"]
+    # A full mask of seven blocks the pair only if no earlier prefix
+    # already contains the two target bits by themselves.
+    assert list(solve(7, [{3, 7}], {7})) == [(0, 2, 4)]
+    assert not list(solve(7, [{3, 7}], {3, 7}))
+    assert not list(solve(7, [{3, 7}, {7}], {7}))
+
+
+def test_reader_uses_the_receipt_within_its_intake_and_preserves_ambiguity():
+    folder = Path(__file__).parent / "experiments/particle_identification/duration/free_turns"
+    reader = run_path(str(folder / "positive_read.py"))
+    call, mark = reader["detector"], reader["STAMP"]
+    first = [75, 1, [156, 161], [0, 0]]
+    assert call([first]) is None
+    assert call([first, [76, 0, [159, 164], [mark, 0]]]) == 6
+    assert call([first, [76, 0, [159, 164], [0, mark]]]) == 7
+    assert call([first, [76, 0, [159, 164], [mark, mark]]]) is None
+    assert call([first, [76, 0, [159, 164], [0, 0]]]) is None
+    assert call([first, [80, 1, [156, 161], [0, 0]]]) == 3
+    assert call([first, [80, 0, [156, 161], [0, 0]]]) is None
+
+
 def test_period_witness_and_a_nested_cycle_that_cannot_fit():
     clocks = run_path(str(Path(__file__).parent / "experiments/particle_identification/duration/free_turns/read.py"))
     # Four arrivals at 2 between the first and fourth at 1 are forbidden.

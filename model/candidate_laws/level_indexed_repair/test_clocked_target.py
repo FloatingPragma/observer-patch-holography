@@ -15,6 +15,99 @@ HERE = (Path(__file__).parent / "experiments/particle_identification/energy"
         / "recoil/shared_motion_reading/hold")
 
 
+def test_x_flight_clock_on_the_optical_deposit():
+    root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
+    lab = run_path(str(root / "timing.py"))
+    guide = lab["LAB"]
+    guide["check"]()
+    lab["check"]()
+    row = guide["load"]()["6/1"]
+    turn = row["trials"]["4"]
+    chart = {int(u): pair for u, pair in row["chart"].items()}
+    assert guide["motion"](chart, 4, turn) == 3
+    # Change an incoming mark without changing the paired payment.
+    damaged = deepcopy(turn)
+    for k in ("fresh", "real"):
+        damaged[k]["books"][str(lab["U"])] = "0b"
+    with pytest.raises(AssertionError):
+        guide["motion"](chart, 4, damaged)
+    # A missing guide deposit cannot pay for E's extra job.
+    damaged = deepcopy(turn)
+    damaged["vacant"]["price"].pop(0)
+    with pytest.raises(AssertionError):
+        guide["motion"](chart, 4, damaged)
+
+
+def test_x_signed_response_after_paid_guide_turns():
+    root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
+    run_path(str(root / "switch_read.py"))["check"]()
+
+
+def test_x_comparing_unmarked_books_with_one_bit():
+    root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
+    lab = run_path(str(root / "joint_read.py"))
+    lab["check"]()
+    # Hide every later payment and swap just the count bit between
+    # the two cases with identical release books at T.
+    runs = lab["load"]()["1"]["panels"]["1/1"]["trials"]
+    for flip in (0, 1):
+        a, b = [lab["L"]["decode"](runs[f"33/{i}/plain/{flip}"]) for i in (0, 1)]
+        t = a[lab["T"]]
+        assert t == b[lab["T"]]
+        for j, books in enumerate((a, b)):
+            u = books[lab["U"]]
+            assert lab["compare"](t[:t.index(2)+1], u[:u.index(5)+1], flip) == 2+j
+
+
+def test_far_clock_on_x_with_two_replies():
+    root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
+    lab = run_path(str(root / "far_read.py"))
+    lab["check"]()
+
+    # Withhold the later book and any record of T's intake. The first
+    # U prefix alone cannot distinguish the longest route from vacancy.
+    entry = lab["load"]("second")["1"]["panels"]["1/1"]
+    runs = entry["trials"]["2"]
+    key = str(lab["U"])
+    for mode, value in (("vacant", -1), ("marked", 5)):
+        shot = runs[mode]
+        word, pages = shot["reply"][key]
+        first = bytes.fromhex(word)
+        assert lab["report"](first, pages) is None
+        second = [q for q in bytes.fromhex(shot["books"][key]) if q % 8 == 5][1]
+        assert lab["report"](first, pages, second) == value
+
+    # A forged page credit leaves the masks, counts and classifier intact.
+    # It must still fail the independent bilateral reconstruction.
+    panel = lab["load"]("second")["1"]["panels"]["0/0"]
+    altered = deepcopy(panel["trials"]["0"]["marked"])
+    altered["reply"][key][1][0][1] += 1
+    with pytest.raises(AssertionError):
+        lab["audit"](panel["setup"]["opening"], 0, "marked",
+                     altered["books"], budget=30, shot=altered)
+
+
+def test_x_timing_without_receiver_or_later_payments():
+    root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
+    lab = run_path(str(root / "timing.py"))
+    chart = {int(u): pair for u, pair in lab["W"]["archive"]()["chart"].items()}
+    t, y = str(lab["T"]), str(lab["Y"])
+    pages = lab["load"]()["1"]["63"]["plain"]
+    upstream = {k: v for k, v in pages.items()
+                if int(k) not in (lab["T"], lab["U"], lab["LAB"]["E"])}
+    paths, early = lab["prefixes"](upstream, chart)
+    assert len(early[y]) < len(upstream[y])
+    assert lab["prefixes"](early, chart) == (paths, early)
+    with pytest.raises(AssertionError):
+        lab["prefixes"](early | {t: ""}, chart)
+    with pytest.raises(AssertionError):
+        lab["prefixes"](early | {y: early[y][:-2]}, chart)
+    # Two distinct consecutive receipts from one payer cannot share a slot.
+    layout = {0: ([1], [1]), 1: ([0], [0])}
+    windows = lab["ranks"](layout, {"0": "0000", "1": "0303"}, [])
+    assert windows[0, 1, 2] >= windows[0, 1, 1]+2
+
+
 def test_readings():
     read = run_path(str(HERE / "read.py"))
     rows = read["check"]()

@@ -1,6 +1,6 @@
 # The same moving unit reads −1 and then −3 at a second signed detector
 
-[What two independent receivers can follow through the handoff](centre/README.md)
+[What two independent receivers can follow through the handoff](centre/README.md) · [A second route times the X release](flight_clock/README.md)
 
 **After the original optical catcher X was emptied, a single surplus travelled to a second laboratory and paid for a further job there.** Eight payments brought it to P (33363969). The ninth took it from P to Y (33360896). On the tenth, Y paid observer 33360903. The second laboratory measures **−1 at P and −3 at Y** on one calibrated instrument. The −3 at Y matches X's original signed response. At the crossing P retains a measurable +2 change in its ready door. [Optical catch and signed standard](../../../../photon/charged_target/converted_pair/CATCH.md) · [Science and controls](books.json.gz)
 

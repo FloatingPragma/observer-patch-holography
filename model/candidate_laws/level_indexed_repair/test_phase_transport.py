@@ -390,3 +390,108 @@ def test_forecast_on_new_radii():
             assert stats[level, size, name, "right"] == 180
             assert not stats[level, size, name, "wrong"]
             assert not stats[level, size, name, "unknown"]
+
+
+def test_work_rates_require_every_later_receipt():
+    lab = run_path(str(ROOT / "half_rate/independent_time/loan.py"))
+    pages = {"65180": ["0001", "", "040302"]}
+    lab["same_future"](pages, {"65180": ["", "03", "040302"]})
+    for damaged in ({"65180": ["", "03", "0403"]}, {}):
+        with pytest.raises(AssertionError):
+            lab["same_future"](pages, damaged)
+
+
+def test_exterior_scale_uses_only_complete_outside_records():
+    lab = run_path(str(ROOT / "half_rate/independent_time/rim.py"))
+    _, _, rings, chart, _ = lab["LAYOUT"](5)
+    ring = rings[1]
+    _, _, pages, shots, _ = lab["load"]("aliases")[0]
+    outside = {int(u): bytes.fromhex(w) for u, w in pages.items() if int(u) not in ring}
+    read = lab["INV"]["crossings"]
+    assert len(read(chart, ring, outside, 10)) == 10
+    with pytest.raises(AssertionError):
+        read(chart, ring, outside | {2034: b""}, 10)
+    with pytest.raises(AssertionError):
+        read(chart, ring, {u: w for u, w in outside.items() if u != 1941}, 10)
+    # A reply requires a subsequent local issue. A controller cut cannot replace it.
+    with pytest.raises(AssertionError):
+        lab["bit"](bytes([3, 0, 4]), 1, 2)
+    shots[0][0][1][3] ^= 8
+    with pytest.raises(AssertionError):
+        lab["shot"](chart, ring, lab["LAYOUT"](5)[1][1], 3, 0, 2, shots[0])
+
+
+def test_exterior_phase_uses_three_books_from_the_same_shot():
+    lab = run_path(str(ROOT / "half_rate/independent_time/one.py"))
+    _, _, rings, chart, _ = lab["LAB"]["LAYOUT"](5)
+    _, _, ordinary, shots, _ = lab["LAB"]["load"]("aliases")[0]
+    panel = {u: bytes.fromhex(shots[2][1][str(u)][1]) for u in (1937, 1576, 1616)}
+    read = lab["signature"]
+    assert len(read(chart, rings[1], panel)) == 4
+    with pytest.raises(AssertionError):
+        read(chart, rings[1], panel | {2034: bytes.fromhex(ordinary["2034"])})
+    with pytest.raises(AssertionError):
+        read(chart, rings[1], panel | {1937: panel[1937][:5]})
+
+
+def test_passive_prediction_survives_cut_but_rejects_borrowed_or_damaged_mark():
+    lab = run_path(str(ROOT / "half_rate/independent_time/passive.py"))
+    chart, at = lab["layout"](5, False)
+    books = next(lab["trials"](lab["load"]()["5/0/0"]))
+    panel = {u: books[u] for u in lab["READERS"]}
+    read = lab["decide"]
+    labels, cuts = read(chart, at, panel)
+    prefixes = {u: books[u][:j+1] for u, j in cuts}
+    assert read(chart, at, prefixes) == (labels, cuts)
+    with pytest.raises(AssertionError):
+        read(chart, at, panel | {2034: books[2034]})
+    with pytest.raises(AssertionError):
+        read(chart, at, prefixes | {2045: prefixes[2045][:-1]})
+    # Flip a payload bit at A. The payer's matching issue has not changed.
+    word = bytearray(books[2034])
+    k = next(i for i, op in enumerate(word) if op % 8 >= 3)
+    word[k] ^= 8
+    with pytest.raises(AssertionError):
+        lab["spend"](chart, at, books | {2034: bytes(word)})
+
+
+@pytest.mark.parametrize("file", ["read.py", "transfer.py", "loan.py", "rim.py", "one.py", "passive.py"])
+def test_work_rates_on_settled_books(file):
+    run_path(str(ROOT / "half_rate/independent_time" / file))["check"]()
+
+
+def test_exterior_timing_withholds_the_three_detectors():
+    lab = run_path(str(ROOT / "half_rate/independent_time/read.py"))
+    paths, readers, circuits, chart, _ = lab["LAB"]["layout"](202)
+    row = lab["load"]()["202/0"]["ofo"]
+    books, offers = lab["validate_release"](chart, circuits, "ofo", row)
+    exterior = {u: books[u] for path in paths for u, _, _ in path}
+    assert set(exterior).isdisjoint(set().union(*circuits))
+    assert len(exterior) == 13
+    check = lab["CLOCK"]["compare"]
+    check(paths, circuits, chart, exterior, 6)
+    u = readers[1][0]
+    with pytest.raises(AssertionError):
+        check(paths, circuits, chart, exterior | {u: books[u]}, 6)
+    # Keep every door intact and change the payload of the first receipt.
+    word = bytearray(exterior[64135])
+    i = next(i for i, op in enumerate(word) if op % 8 == 3+chart[64135][1].index(64130))
+    word[i] ^= 8
+    with pytest.raises(AssertionError):
+        check(paths, circuits, chart, exterior | {64135: bytes(word)}, 6)
+    _, offer, _ = offers[str(u)][0]
+    payee = str(chart[u][0][0])
+    offer[1][payee] = offer[1][payee][2:]
+    with pytest.raises(AssertionError):
+        lab["bill"](u, chart, offer)
+
+
+def test_elapsed_time_requires_strict_causal_extension():
+    calendar = run_path(str(ROOT / "half_rate/independent_time/calendars.py"))
+    # 1 pays 2. Only after hearing that payment can 2 reply.
+    books = {1: bytes([0, 3]), 2: bytes([3, 0])}
+    chart = {1: ([2], [2]), 2: ([1], [1])}
+    stamps = {(1, 2, 1): 3, (2, 1, 1): 4}
+    calendar["compare_books"](chart, books, [stamps])
+    with pytest.raises(AssertionError):
+        calendar["compare_books"](chart, books, [stamps | {(1, 2, 1): 4}])
