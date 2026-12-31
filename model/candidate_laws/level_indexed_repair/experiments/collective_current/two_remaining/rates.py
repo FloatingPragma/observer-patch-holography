@@ -4,6 +4,7 @@ from bisect import bisect_left
 from collections import Counter
 from fractions import Fraction
 import gzip
+from itertools import groupby
 import json
 from pathlib import Path
 
@@ -55,6 +56,56 @@ def error_limit(bounds):
     return limit, rate, phase
 
 
+def intake_cuts(reader):
+    """The local credit at the end of each run of receipts, including the opening cut."""
+    cuts = [0]
+    for receiving, entries in groupby(reader.word, key=lambda x: x % 8 >= 3):
+        if receiving:
+            cuts.append(cuts[-1] + len(list(entries)))
+    assert cuts[-1] == len(reader.stamps) - 1
+    return cuts
+
+
+def intake_brackets(a, b, through=None):
+    """Give all credits of one intake the same date and retain both directions."""
+    x, y = intake_cuts(a), intake_cuts(b)
+    assert set(a.stamps) <= set(y) and set(b.stamps) <= set(x)
+    reach = [x.index(b.stamps[j]) for j in y]
+    n = len(x) - 1 if through is None else x.index(through)
+    result = {}
+    for i in range(1, n+1):
+        lo = y.index(a.stamps[x[i]])
+        j = bisect_left(reach, i)
+        hi = j if j < len(y) else None
+        assert hi is None or lo < hi
+        result[i] = lo, hi
+    return result
+
+
+def period_limits(bounds):
+    """Lower and upper rate constraints from nested intervals in the marks."""
+    rows = [(i, k, k-i) for i in bounds for k in bounds if i < k]
+    lower = max(Fraction(bounds[k][0] - bounds[i][1], d)
+                for i, k, d in rows if bounds[k][0] and bounds[i][1] is not None)
+    upper = min(Fraction(bounds[k][1] - bounds[i][0], d)
+                for i, k, d in rows if bounds[i][0] and bounds[k][1] is not None)
+    assert lower > 0 and upper > 0
+    return lower, upper
+
+
+def date_receipts(bounds, shortest, longest):
+    """Place A in B units with consecutive gaps in [shortest, longest] and strict reports."""
+    lower, upper = period_limits(bounds)
+    assert 0 < shortest <= longest and shortest < upper and lower < longest
+    # Each positive lower report gives a function with two slopes.
+    dates = {i: max(lo + (i-h)*(shortest if i >= h else longest)
+                    for h, (lo, _) in bounds.items() if lo)
+             for i in bounds}
+    slack = min(bounds[i][1] - t for i, t in dates.items() if bounds[i][1] is not None)
+    assert slack > 0
+    return {i: t + slack/2 for i, t in dates.items()}
+
+
 def spreads(bounds, length):
     """Range of longest minus shortest block with a common choice at every cut."""
     assert length in (9, 27)
@@ -88,6 +139,8 @@ if __name__ == "__main__":
         raise SystemExit("Run with assertions enabled.")
     results = list(check())
     print("B marks at A90", Counter(r[1] for r in results))
+    limits = (period_limits(brackets(a, b)) for _, a, b in readings())
+    print("Longest over shortest, product limits", Counter(lo/hi for lo, hi in limits))
     print("Error limits in B periods", min(r[2] for r in results), max(r[2] for r in results))
     for index, length in ((3, 9), (4, 27)):
         print(length, "minimum spreads", Counter(r[index] for r in results))

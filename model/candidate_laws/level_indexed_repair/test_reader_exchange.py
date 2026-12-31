@@ -16,6 +16,69 @@ C = run_path(str(HERE / "conditioning.py"))
 E = run_path(str(HERE / "exchange.py"))
 
 
+def test_sharp_period_variation_against_raw_marks():
+    from fractions import Fraction as F
+
+    rates = run_path(str(HERE / "rates.py"))
+    ratios = Counter()
+    for key, a, b in rates["readings"]():
+        bounds = rates["brackets"](a, b)
+        lower, upper = rates["period_limits"](bounds)
+        ratios[lower/upper] += 1
+        if key == ("stamps", False, 0, 0):
+            assert (lower, upper) == (3, F(1, 2))
+            assert (bounds[88][1], bounds[89][0]) == (100, 103)
+            assert (bounds[1][0], bounds[3][1]) == (3, 4)
+        # Approach the strict boundary and verify both directions without brackets.
+        shortest, longest = upper - F(1, 100000), lower + F(1, 100000)
+        t = rates["date_receipts"](bounds, shortest, longest)
+        assert all(shortest <= t[i+1] - t[i] <= longest for i in range(1, 90))
+        assert all(t[i] > j for i, j in enumerate(a[:90], 1) if j)
+        assert all(t[min(i, 90)] < j for j, i in enumerate(b, 1) if i)
+    assert ratios == {F(1961, 1920): 4, F(53, 51): 3, F(689, 660): 5, 4: 16, 6: 8}
+
+
+def test_grouping_receipts_by_intake_and_extending_the_window():
+    from fractions import Fraction as F
+
+    rates = run_path(str(HERE / "rates.py"))
+    pairs = run_path(str(HERE / "pair_time.py"))["prefixes"]()
+    failed = Counter()
+    ordinary = {}
+    for (key, x, y), (reverse, (a, b)) in zip(rates["readings"](), pairs, strict=True):
+        name, flip, i, j = key
+        assert flip == reverse and a.stamps[1:] == x and b.stamps[1:] == y
+        cuts = [rates["intake_cuts"](reader) for reader in (a, b)]
+        issues = [[v for v in reader.word if v % 8 < 3] for reader in (a, b)]
+        for through in (90, None):
+            brackets = rates["intake_brackets"](a, b, through)
+            if name == "stamps":
+                if reverse:
+                    assert ordinary[i, j, through] == (cuts, issues, brackets)
+                else:
+                    ordinary[i, j, through] = cuts, issues, brackets
+            lower, upper = rates["period_limits"](brackets)
+            if lower >= upper:
+                failed[through, name, reverse] += 1
+                if through == 90:
+                    assert i == 2 and upper == F(28, 27)
+                    assert lower == {1: F(12, 11), 2: F(4, 3)}[j]
+                continue
+            rate = (lower + upper)/2
+            t = rates["date_receipts"](brackets, rate, rate)
+            if through == 90 and name == "stamps":
+                t = {k: F(73, 152) + k*F(77, 76) for k in t}
+            # Verify against every raw mark, including those inside each intake.
+            xa, xb = cuts
+            for k, s in t.items():
+                assert all(s > xb.index(q) for q in a.stamps[xa[k-1]+1:xa[k]+1] if q)
+            for k in range(1, len(xb)):
+                assert all(t[min(xa.index(q), len(t))] < k
+                           for q in b.stamps[xb[k-1]+1:xb[k]+1] if q)
+    assert failed == {(90, "stamps_controls", False): 2, (None, "stamps_controls", False): 11,
+                      (None, "stamps", False): 4, (None, "stamps", True): 4}
+
+
 def test_two_receipt_clocks_have_no_constant_conversion():
     from fractions import Fraction as F
 

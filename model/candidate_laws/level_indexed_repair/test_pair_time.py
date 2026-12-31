@@ -54,6 +54,18 @@ def test_predict_without_the_response_and_reject_a_wrong_rank():
         P["measure"](x, y)
 
 
+def test_equal_pair_readings_can_hide_a_second_dispatch():
+    reader = run_path(str(HERE / "dispatch.py"))
+    raw = gzip.decompress(reader["FILE"].read_bytes())
+    assert sha256(raw).hexdigest() == "9d75ae037951f81cc529b7e1600d7ff1b62ebf19b05aeb1100fc284f29516be7"
+    rows = C["load"]("dispatch")
+    reader["check"](rows)
+    # A single altered incoming mark breaks the indistinguishable prefix.
+    rows[1][0][0][3][100] -= 1
+    with pytest.raises(AssertionError):
+        reader["check"](rows)
+
+
 def test_same_ticket_numbers_and_alternative_weights():
     results = dict(C["reserved"]())
     assert len(results) == 16

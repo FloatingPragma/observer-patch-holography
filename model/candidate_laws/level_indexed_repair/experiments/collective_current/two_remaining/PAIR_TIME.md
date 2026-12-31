@@ -36,6 +36,23 @@ A can list every possible \(i'\) from its own book. Include \(i\) and the A cred
 
 The list lies in \(\{i,i+1,i+2\}\). After paying B, A can issue at most twice before the same door comes round. If a later dispatch carries a newer mark, it must pay at least as many units as arrived in its funding intake, since there are at most three arrivals and a resident unit remains. A previously funded dispatch without a new intake carries no newer credit. Applying this bound through the last issue before the reply proves the claim. The list is an upper bound on the alternatives. No assertion that every entry can occur is needed.
 
+## Can the sender tell whether B answered at once?
+
+**Even four exact readings can hide a second dispatch.** On Level 202 take the [paired preparation](EXCHANGE.md) with seed 86068 at ordinary priority, A at 123592 and B at 123599. Advance the starting door at 123637 by two. Compare with the same preparation after advancing the door at 123609 by one as well. The [native replay](dispatch.py) settles both interiors of radii 118 and 120, reversing work order on the larger one. This is a counterexample found by search.
+
+In both openings A sends payment 35 to B at credit 100. B registers it at 115 and sends payment 40 back at 117. A receives it at 101. The four pair readings are 214, 215, 217 and 218. A predicts both intermediate values. The opening and all 204 further entries at A through the reply agree field for field, including the marks. Now ask B what happened between accepting the request and issuing the answer, inclusive. Write C for a credit and D for a debit.
+
+| Starting doors changed | B's entries | Dispatch containing the answer | Next entry at A |
+| --- | --- | --- | --- |
+| 123637 alone | CCDDCD | Second | Credit |
+| Both | CCCDDD | First | Debit |
+
+In either case two other issues precede the answer. In the first case a new intake intervenes. There must be a second dispatch. In the other case the three consecutive issues form one dispatch. After the intake a dispatch with fewer than three issues spends all spare stock, so it cannot resume without a receipt. Both cases begin with the request in first place.
+
+Any rule restricted to A's book through the reply must give the same answer on both preparations. One bit from B suffices to tell them apart. Did a receipt follow an issue before the answer? The next local entry at A also separates this pair. The example does not exclude a later decision. It shows that the two units of activity at B do not determine the number of dispatches, even with no indirect update. Neither choice assigns a duration to a dispatch.
+
+The [records](dispatch.json.gz) hold both readers' local words and marks, a digest of the common journal prefix and each settlement fingerprint. Run `python -IB dispatch.py` to reproduce them and compare the expanded entries directly.
+
 ## 1 · How the long way beats the reply
 
 If \(i'>i\), a newer report reached B even though A made no further direct payment to B before the answer returned. Follow the [matched tickets](pair_acquire.py) backwards from B's answer. At each register take the last receipt on each incoming side before the selected issue. Earlier payments on that side are already in the corresponding sender's prefix. Search until an issue from A with the newer credit is found. The search uses payment identities, local order and labels. It does not propagate the two clock marks.

@@ -26,13 +26,13 @@ Fix a reader with three working neighbours. After its \(i\)th receipt write \(n_
 
 A single run installs only two monitored readers. We obtain the three \(M_v\) by repeating the monitoring comparison on unchanged ordinary books. This is a calculation on the law. Each mark separately is a native reading. The estimator below needs only the one observer's book.
 
-**Bound.** Before the first direct payment \(M_v=0\). The first dispatch pays all three doors and an indirect path cannot arrive earlier. Thereafter let \(k=3n_v-c\) be the issue number at \(v\) of the last direct payment, with \(c\) fixed in \(\{0,1,2\}\) by its first door. Consider a dispatch carrying the latest known credit \(M_v\). Choose the direct dispatch or, if a later report has reached the reader, the later dispatch carrying that report. At its end the cumulative number of issues \(F\) obeys
+**Bound.** Before the first direct payment \(M_v=0\). The first dispatch pays all three doors and an indirect path cannot arrive earlier. Thereafter let \(k=3n_v-c\) be the issue number at \(v\) of the last direct payment, with \(c\) fixed in \(\{0,1,2\}\) by its first door. Take the last dispatch at \(v\) whose report has reached this cut, directly or indirectly. Its mark is \(M_v\), even when several dispatches carry that same credit. At its end the cumulative number of issues \(F\) obeys
 
 \[
  k\le F\le k+2.
 \]
 
-Otherwise the next direct payment would already have arrived. Even if it shared a dispatch with the indirect report, it would beat the indirect route. If \(e\) is the spare stock retained by \(v\) after that dispatch, conservation gives \(M_v=F-3+e\). At most three units arrive between sending opportunities. Thus \(0\le e\le3\), and a neighbour on lane zero retains zero because its first dispatch precedes its first intake. If \(e>0\), every dispatch so far was full, so \(F=3n_v\). If \(e=0\), \(F\le k+2\). Hence
+Otherwise the next direct payment would already have arrived. With distinct contacts the other routes between opposite lanes require at least three payments. Thus even a direct payment in the same dispatch arrives before an indirect report of that dispatch, including at a cut inside an intake. If \(e\) is the spare stock retained by \(v\) after that dispatch, conservation gives \(M_v=F-3+e\). At most three units arrive between sending opportunities. Thus \(0\le e\le3\), and a neighbour on lane zero retains zero because its first dispatch precedes its first intake. If \(r\le 3\) units arrive, the next visit leaves \(\max(0,e+r-3)\) spares. This never exceeds \(e\). If \(e>0\), every dispatch so far was full, so \(F=3n_v\). If \(e=0\), \(F\le k+2\). Hence
 
 \[
  -5\le M_v-3n_v\le0 .
