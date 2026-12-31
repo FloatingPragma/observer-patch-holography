@@ -241,6 +241,31 @@ stationary inputs remove deficits that would otherwise consume
 the moving branches. Tracking a difference between two openings
 cannot establish that the same carrier accelerated.
 
+### A control for the origin of the moving pair
+
+The full opening without the extra turn has mask 127. Separate
+the two inputs and deficits l and m (mask 15) from n, u and v
+(mask 112). Through step 3 their signed changes occupy disjoint
+sites. The update at a site depends only on the change there, so
+the two sets of contributions add. At step 4 mask 15 is empty.
+It stays empty. The later moving counts in the full opening
+therefore agree exactly with mask 112, which has neither input.
+The split is specific to the preparation. It holds for 95 of
+the 128 masks through step 27. For example, with just l and u
+(mask 36), the separate calculations already fail to add at step 3.
+
+There is a direct check on the primary records. At rotation zero
+with increasing priority and rotation one with decreasing priority,
+exactly the same eleven masks give the same five gate books as 127
+on each level. They are 112, 113, 114, 115, 117, 118, 119, 121, 122,
+123 and 127. The [comparison](../../../../test_paired_clock.py)
+uses every byte in the recorded prefix, including source bits.
+Between 112 and 127, 185 of 201 books agree. S in 127 reads the
+same book as S in 15. Thus the original inputs can control which
+branches of the drive survive without becoming the moving branches
+themselves. The exterior comparison below tests what extra reading
+can reveal the choice of input.
+
 ### A payment test that covers arbitrary exterior traffic
 
 Call the five sites a=(−1,−2), b=(0,−3), c=(1,−1), S and R=(−1,−4).

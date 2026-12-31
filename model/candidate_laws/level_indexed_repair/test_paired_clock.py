@@ -294,3 +294,47 @@ def test_turning_one_hand_reveals_which_input(later):
     masks = [j for j in range(0, 128, 4)
              if T["turned_gate"](j+1) != T["turned_gate"](j+2)]
     assert masks == [44, 52, 68, 108, 116, 124]
+
+
+def test_disjoint_routes_and_indistinguishable_gate_books():
+    import gzip
+    import json
+
+    lab = T["LAB"]
+    fields = [lab["frames"](q, 27) for q in range(128)]
+
+    def additive(i, j):
+        for t in range(-10, 28):
+            combined = fields[i][t].copy()
+            combined.update(fields[j][t])  # Counter addition would discard deficits
+            if combined != fields[i | j][t]:
+                return False
+        return True
+
+    assert [i for i in range(1, 64) if additive(i, 127-i)] == [15]
+    assert all(not fields[15][t].keys() & fields[112][t].keys() for t in range(-10, 4))
+    assert not fields[15][4]
+    assert sum(additive(q & 15, q & 112) for q in range(128)) == 95
+    assert not additive(4, 32)
+
+    # Compare complete archived words, including the source bits omitted by the reader.
+    panels = {}
+    for key in ("FILE", "TEST"):
+        for (level, rot, desc, q, anchor, short), _, _, words, _ in json.loads(
+                gzip.decompress(lab[key].read_bytes())):
+            if anchor or short or (rot, desc) not in ((0, False), (1, True)):
+                continue
+            width = lab["radius"](level, False, False)
+            keep = lab["placement"](level, rot, 0, width)[1]
+            panel = panels.setdefault((level, rot), {})
+            assert q not in panel
+            panel[q] = dict(zip(keep, words, strict=True))
+    assert set(panels) == set(product((5, 202), (0, 1)))
+    for panel in panels.values():
+        reference = panel[127]
+        tied = [q for q in range(128) if all(
+            panel[q][x] == reference[x] for x in lab["GATES"])]
+        assert tied == [112, 113, 114, 115, 117, 118, 119, 121, 122, 123, 127]
+        assert panel[15][T["S"]] == reference[T["S"]]
+        assert len(reference) == 201
+        assert sum(panel[112][x] == word for x, word in reference.items()) == 185
