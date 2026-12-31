@@ -2,7 +2,7 @@
 
 **Even a clock that varies its pace with every phase fails this test.** On a longer opening of level-indexed repair v0.1, the common scale would make the interval between two marks at 197 longer than 425 credits and shorter than 422. The test allows unknown travel and handling times, provided every recorded cause precedes its effect. It concerns a common dating of specified events. Proper clocks on different paths need not admit that dating. The final law remains open.
 
-[First prediction](WINDING_PLAN.md) · [Test with unequal steps](PHASE_PLAN.md) · [What the original clocks read](README.md) · [Order and calibration](BOUNDS.md)
+[First prediction](WINDING_PLAN.md) · [Test with unequal steps](PHASE_PLAN.md) · [What the original clocks read](README.md) · [Order and calibration](BOUNDS.md) · [A possible modular clock and its cost](MODULAR.md)
 
 ## 2a · What the two observers read
 

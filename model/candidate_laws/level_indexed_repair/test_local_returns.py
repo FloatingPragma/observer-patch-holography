@@ -123,3 +123,15 @@ def test_uniform_steps_and_unequal_phases():
     assert p["slack"](*p["dates"](716)) <= 0
     for a, d, e in [(215, 214, Fraction(1, 143)), (213, 212, Fraction(7, 425))]:
         assert (431-e)/(433+e) == Fraction(d, a) < Fraction(431, 433)
+
+
+def test_modular_reference_distance_and_unmeasured_half_step():
+    result = run_path(str(ECHOES / "modular.py"))["check"]()
+    assert result[168][0] == (156340, 75)
+    assert result[165][0] == (154349, 74)
+    first, second = result[168][1]
+    assert 0.810593 < first < 0.810594
+    assert 0.000070 < second < 0.000071
+    first, second = result[165][1]
+    assert abs(first-1/165**2) < 1e-12
+    assert abs(second-1) < 1e-12
