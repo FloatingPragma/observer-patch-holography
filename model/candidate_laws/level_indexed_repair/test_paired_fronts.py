@@ -374,6 +374,21 @@ def test_overlapping_diamond_weights():
     assert volumes[0] >= volumes[1]+8*volumes[2]+volumes[3]
 
 
+def test_round_sphere_at_both_diameter_ranges():
+    census = runpy.run_path(str(HERE / "optical_counts.py"))
+    errors = census["round_errors"]
+    table = census["check"]("4", census["ROUND"])
+    assert set(table) == {52, 4, 1548, 1620, 900, 972}
+    for u, vectors in table.items():
+        counts = tuple(sum(v[3:]) for v in vectors)
+        assert min(errors(counts)) > 0
+        if u == 52:
+            assert counts == (168, 35, 35, 35, 3959, 1897, 1897, 718)
+            assert errors(counts) == (Fraction(883, 8471), Fraction(1, 9))
+            assert min(errors(counts)) > Fraction(104, 1000)
+            assert all(min(errors(slot)) > 0 for slot in zip(*vectors, strict=True))
+
+
 def test_receiver_52_count_from_two_independent_cuts():
     # Build lower and upper book positions by passing thresholds along
     # complete matched payments. No masks or recursive ancestry calls.
@@ -406,7 +421,11 @@ def test_receiver_52_count_from_two_independent_cuts():
                     todo.append(v)
         return start
 
-    for a, b, count in [(1, 13, 3159), (1, 7, 478), (4, 10, 478), (7, 13, 478)]:
+    for a, b, count in [
+        (1, 13, 3159), (1, 7, 478), (4, 10, 478), (7, 13, 478),
+        (1, 5, 168), (1, 3, 35), (2, 4, 35), (3, 5, 35),
+        (1, 14, 3959), (1, 11, 1897), (4, 14, 1897), (4, 11, 718),
+    ]:
         lo = thresholds(out, arrivals[52][3*a-1])
         hi = thresholds(back, -arrivals[52][3*b-1])
         total = sum(bisect_right(arrivals[u], -hi[u])-bisect_left(arrivals[u], lo[u])
