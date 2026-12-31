@@ -64,3 +64,5 @@ The controlled dial rotations at either end do not change these memory probabili
 One half-step prediction survives any branch choice under a specified preparation. Write \(K=\sigma^{i\tau/2}\) and prepare the uniform mixture on \(P_0\). The probability of \(j\) is proportional to \(\|P_j K P_0\|_2^2\), with the Hilbert–Schmidt norm. Taking adjoints, using \(K^\dagger=K U^\dagger\) and shifting both indices by \(1-j\) preserves the norm and gives \(\|P_{1-j} K P_0\|_2^2\). Thus for even \(n\) the two parities have equal probability. No midpoint was identified in the archive. Splitting a scheduled service in half would supply the missing time by hand.
 
 Run `python -IBS modular.py` for the [arithmetic check](modular.py). It uses the actual advances from the four longer clock comparisons, brackets the geometric tails using integers and computes the half-step probabilities in the joint basis. No spectrum in energy units follows from the construction.
+
+[Keeping every second or fourth mark](STRIDE.md) makes some intermediate positions observable and tests which logarithms can preserve them.

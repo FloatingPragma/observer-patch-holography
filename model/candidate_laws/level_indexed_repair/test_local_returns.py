@@ -135,3 +135,24 @@ def test_modular_reference_distance_and_unmeasured_half_step():
     first, second = result[165][1]
     assert abs(first-1/165**2) < 1e-12
     assert abs(second-1) < 1e-12
+
+
+def test_hidden_positions_and_logarithm_branches():
+    from cmath import exp
+    from math import pi
+
+    lab = run_path(str(ECHOES / "stride.py"))
+    assert lab["check"]() == {
+        (197, 2): {("period", 84): 6, "unmatched": 1180, "omitted": 1180},
+        (774, 2): {("period", 165): 6, "omitted": 1180, "first": 1180, "retained": 1180},
+        (774, 4): {("period", 165): 6, "omitted": 780, "first": 260, "retained": 260},
+    }
+    n = 165
+    for m in (2, 4):
+        shift = pow(m, -1, n)
+        exact = [m*((shift*a) % n) for a in range(n)]
+        assert all(index % n == a for a, index in enumerate(exact))
+        assert max(exact)-min(exact) == m*(n-1)
+        for indices, p in ((range(n), 1/n**2), (exact, 1)):
+            amp = sum(exp(2j*pi*(z-m*shift*a)/(m*n)) for a, z in enumerate(indices))/n
+            assert abs(abs(amp)**2-p) < 1e-12
