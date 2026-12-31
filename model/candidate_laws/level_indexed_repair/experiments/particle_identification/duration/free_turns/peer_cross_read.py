@@ -10,6 +10,7 @@ L, D, P, Z, X, Y, diff = (V[k] for k in ("L", "D", "P", "Z", "X", "Y", "diff"))
 MISSED = "c954c340863b70f013ed254763cc16255a0270f1b2e6f318600916ca00b132df"
 PAIRED = "8a0bdd53cd9885815de270d0d1b7d55f390516ea7de8984b0abb7f88e637418f"
 BYPASS = "d67c3e058d9bc816d238d8e4ecf7007f7e3ad9132253d5876f72315b6a55761b"
+SECOND = "1b71315914cb10009930f516d075857d28a69b1ac7d0beb826c447e647dad47e"
 START = (102, 139, 1)
 SIGNS = {"AA": 1, "BB": -1, "AB": 1, "BA": 1, "AA2": -1, "AA7": -1}
 
@@ -27,7 +28,7 @@ def opening(chart, row, u, *entries):
     assert [(out[c],) if c < 3 else incoming[c-3] for c in tape[:len(entries)]] == list(entries)
 
 
-def arms(chart, row, stop, bypass=False):
+def arms(chart, row, stop, bypass=False, start=START):
     """Trace to the same receipt, through each of the two payers at the meeting."""
     if bypass:
         u, v, left, right = (2, 11, 9, 1) if stop == "A" else (21, 36, 8, 38)
@@ -35,20 +36,26 @@ def arms(chart, row, stop, bypass=False):
         u, v, left, right = (9, 20, 18, 2) if stop == "A" else (3, 8, 0, 10)
     opening(chart, row, u, min(left, right), max(left, right), (v,))
     panel = edges(chart, row)
-    for skip, next_home in ((right, 102), (left, 106)):
+    outer = 106 if start == START else 50
+    for skip, next_home in ((right, 102), (left, outer)):
         graph = P["graph"]([e for e in panel if e[0] != (skip, u, 1)])
-        terms = L["S"]["span"](graph, START, (u, v, 1))
+        terms = L["S"]["span"](graph, start, (u, v, 1))
         assert terms and set(terms.values()) == {1}
-        assert [k[3] for k in terms if k[:2] == START[:2]] == [next_home]
+        assert [k[3] for k in terms if k[:2] == start[:2]] == [next_home]
         yield terms
 
 
-def crossing(chart, rows, times, bypass=False):
+def crossing(chart, rows, times, bypass=False, start=START):
     assert rows.keys() == SIGNS.keys() | {"early", "late"}
     for row in rows.values():
         L["issued"](chart, row)
-        assert not row["prefix"] and row["grants"] == [[178, 20, 1], [102, 66, 1]]
-        opening(chart, row, 139, 102, 178, (102,), (106,))
+        assert not row["prefix"]
+        if start == START:
+            assert row["grants"] == [[178, 20, 1], [102, 66, 1]]
+            opening(chart, row, 139, 102, 178, (102,), (106,))
+        else:
+            assert start == (50, 73, 1) and row["grants"] == [[50, 140, 1], [102, 69, 1]]
+            opening(chart, row, 73, 50, 102, (50,), (102,))
     if bypass:
         opening(chart, rows["early"], 2, 9, (11,), 1)
         opening(chart, rows["late"], 2, 1, (11,), 9)
@@ -57,9 +64,9 @@ def crossing(chart, rows, times, bypass=False):
         opening(chart, rows["late"], 9, 2, (20,), 18)
     inner, outer = {}, {}
     for key, sign in SIGNS.items():
-        first, second = arms(chart, rows[key], key[1], bypass)
+        first, second = arms(chart, rows[key], key[1], bypass, start)
         if bypass:
-            avoid_contact(first, second)
+            avoid_contact(first, second, both=start != START)
         P["add"](inner, first, sign)
         P["add"](outer, second, sign)
     assert not outer
@@ -75,16 +82,16 @@ def crossing(chart, rows, times, bypass=False):
 # Nonnegative increments of possible dates for the upper limit. Each
 # passage to a receipt from u at v adds the value below, otherwise zero.
 COST = {
-    (1, 2): 6, (14, 29): 5, (39, 20): 1, (48, 29): 1, (50, 31): 1, (56, 83): 1,
-    (69, 96): 2, (71, 46): 1, (71, 100): 1, (73, 48): 1, (73, 50): 1, (75, 104): 1,
+    (1, 2): 6, (14, 29): 5, (39, 20): 1, (48, 29): 1, (50, 31): 1, (50, 73): 1,
+    (56, 83): 1, (71, 46): 1, (71, 100): 1, (73, 48): 1, (73, 102): 1, (75, 104): 1,
     (77, 50): 1, (79, 52): 7, (83, 110): 1, (83, 114): 1, (94, 67): 2, (96, 71): 1,
-    (102, 73): 1, (104, 137): 1, (108, 145): 1, (110, 79): 1, (137, 102): 1, (145, 184): 1,
-    (147, 110): 1, (184, 147): 1, (186, 145): 1, (188, 147): 1, (188, 151): 1, (231, 184): 1,
-    (264, 215): 1,
+    (104, 137): 1, (110, 79): 1, (133, 98): 2, (137, 102): 1, (145, 108): 1, (145, 184): 1,
+    (147, 110): 1, (174, 219): 1, (184, 147): 1, (184, 231): 1, (186, 145): 1, (188, 147): 1,
+    (188, 151): 1,
 }
 
 
-def slopes(chart, row, panel, cost, fork=False):
+def slopes(chart, row, panel, cost, mark=None):
     """Construct a shift preserving the whole local order, including untimed payments."""
     bounds = []
     for h, raw in row["books"].items():
@@ -104,8 +111,8 @@ def slopes(chart, row, panel, cost, fork=False):
             bounds.extend(((a, b, t), (b, a, -t)))
     else:
         shifts[Y] = shifts[29, 16, 1] = 1
-        if fork and any(b == Y for a, b, _, _ in panel):
-            shifts[139, 106, 1] = 1
+        if mark and any(b == Y for a, b, _, _ in panel):
+            shifts[(*mark, 1)] = 1
     for _ in range(len(bounds)+1):
         changed = False
         for a, b, t in bounds:
@@ -118,7 +125,8 @@ def slopes(chart, row, panel, cost, fork=False):
     raise AssertionError("Incompatible shift")
 
 
-def witnesses(chart, original, extra, times, fork=False):
+def witnesses(chart, original, extra, times, contact):
+    partner = {(10, 3): (139, 102), (139, 106): (139, 102), (25, 10): (104, 75)}[contact]
     seen, changes, stretch = {}, {}, {}
     slips = {}
     for index, row in enumerate(original + extra):
@@ -129,11 +137,9 @@ def witnesses(chart, original, extra, times, fork=False):
         # One direction approaches the upper endpoint. A second raises
         # every T by one, at the cost of discrepancies on a single contact.
         high = slopes(chart, row, panel, COST)
-        move_fork = fork and index >= len(original)
-        slip = slopes(chart, row, panel, None, move_fork)
-        costs = {(139, 102): 1, (139, 106): 1} if move_fork else {}
-        if not fork:
-            costs = {(139, 102): 1, (10, 3): 1}
+        move = index >= len(original) and contact != (10, 3)
+        slip = slopes(chart, row, panel, None, contact if move else None)
+        costs = {contact: 1, partner: 1} if move or contact == (10, 3) else {}
         slow = slopes(chart, row, panel, costs)
         for a, b, k, _ in panel:
             value = high[b]-high[a]
@@ -146,9 +152,9 @@ def witnesses(chart, original, extra, times, fork=False):
         if "purchase" in row:
             assert high[Y]-high[X] == 19 and slip[Y]-slip[X] == 1 and slow[Y] == slow[X]
     conflicts = [k for k, s in slips.items() if len(s) > 1]
-    assert len(conflicts) == (3 if fork else 2)
+    assert len(conflicts) == (3 if contact == (139, 106) else 2)
     for k in conflicts:
-        assert (k[1], k[3]) == ((139, 106) if fork else (10, 3))
+        assert (k[1], k[3]) == contact
         assert slips[k] == {0, 1} and stretch[k] == 1
     for n, span in times.items():
         assert sum(changes[k]*v for k, v in span.items()) == 6+n
@@ -197,9 +203,11 @@ def certificate(chart, rows, paired, times):
     assert cost == 4508 and sum(times[13].values()) == 26
 
 
-def avoid_contact(*spans):
+def avoid_contact(*spans, both=False):
     for span in spans:
         assert all({k[1], k[3]} != {10, 3} for k in span)
+        if both:
+            assert all({k[1], k[3]} != {139, 106} for k in span)
 
 
 def check():
@@ -224,16 +232,33 @@ def check():
     crossing(chart, paired, times)
     certificate(chart, rows, paired, times)
     extra = [*paired.values(), *missed.values()]
-    witnesses(chart, list(rows.values()), extra, times)
+    original = list(rows.values())
+    witnesses(chart, original, extra, times, (10, 3))
 
     bypass = P["new_cases"](chart, "bypass", BYPASS)
-    avoid_contact(inside)
+    avoid_contact(inside, both=True)
     for name, row in rows.items():
         if name[0].isdigit():
             spans, _ = V["panel"](chart, row, L["START"])
             avoid_contact(*spans)
     crossing(chart, bypass, times, bypass=True)
-    witnesses(chart, list(rows.values()), extra + list(bypass.values()), times, fork=True)
+    extra.extend(bypass.values())
+    witnesses(chart, original, extra, times, (139, 106))
+
+    second = P["new_cases"](chart, "second", SECOND)
+    trials = {key: row for key, row in second.items() if not key[0].isdigit()}
+    calibration = {key: row for key, row in second.items() if key not in trials}
+    assert len(calibration) == 24
+    other = V["calibrate"](chart, calibration, other=(270, 2))
+    assert other == times
+    for row in calibration.values():
+        opening(chart, row, 221, 176, 270, (176,), (178,))
+        spans, _ = V["panel"](chart, row, L["START"])
+        avoid_contact(*spans, both=True)
+    crossing(chart, trials, other, bypass=True, start=(50, 73, 1))
+    original.extend(calibration.values())
+    extra.extend(trials.values())
+    witnesses(chart, original, extra, times, (25, 10))
     print("No trigger orders. Twelve positive delays and T1 give 7g. Both limits checked.")
 
 

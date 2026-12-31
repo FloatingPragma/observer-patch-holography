@@ -64,6 +64,22 @@ The lower limit pairs the 26 passages on the work flight with the long calibrati
 
 The next comparison needs an independent limit on delays or their absolute variation. Identical replay journals alone do not measure drift.
 
+## Can a second instrument avoid the suspect contact?
+
+**Two changes of apparatus recover the same limits.** The [first change](peer_bypass.json.gz) keeps the fork at 139 but moves both meetings. The [second](peer_second.json.gz) also moves the fork to 73 and repeats the 24 calibrations. Both follow the [predictions](PEER_CROSS_PLAN.md#repeat-without-timing-the-contact-between-10-and-3).
+
+* In both versions 2 heard 1 and 9 before paying 11 on AA, BA, AA2 and AA7. On AB and BB, 21 heard 8 and 38 before paying 36. Both controls at 2 put the payment between the two receipts, in opposite orders as predicted.
+* At the new fork 73 heard 50 and 102 and paid both in that order. On the new calibration, 221 heard 176 and 270. All thirteen return descriptions at 52 matched the first calibration term by term. The new comparison uses no timed passage across 10 and 3 or across 139 and 106, in either direction. Some of these stations still participate in the experiment.
+
+**The instruments still share a vulnerability.** The proof of both limits survives all the new records. The construction for percentage drift also survives, with a different contact. To check it, use the postponement in step 1 above. In crossing trials containing Y also postpone the first receipt on the indicated payment and everything forced later. For the common increase in step 2 use the two indicated payments on crossing trials only. Check both changes against every matched passage, including both misses and the failed first setup.
+
+| Trials included with the calibration and work flight | Extra receipt to postpone | Payments whose delays increase together | Where matched delays can differ |
+|---|---|---|---|
+| Both pairs of meetings at the first fork | 139 to 106 | 139 to 106 and 139 to 102 | 139 to 106 |
+| Both forks and both calibrations | 25 to 10 | 25 to 10 and 104 to 75 | 25 to 10 |
+
+The last comparison leaves two mismatched labels, both on the same payment from 25 to 10. For any proposed fractional tolerance, choose the common increase much larger than the postponement divided by that tolerance. The difference between copies then fits the tolerance while the work interval can exceed any fixed multiple of g. This describes possible clocks, without asserting that such drift actually occurs.
+
 ## Replay
 
-Run `python -IBS peer_cross_read.py` to check the pinned journals and both limits. The [independent test](../../../../test_clocked_target.py) follows each payment forward from the fork and checks the twelve surviving terms. With the native dependencies run `python -IB peer_cross.py` and `python -IB peer_cross.py --paired` to reproduce the original and corrected records in both service orders.
+Run `python -IBS peer_cross_read.py` to check the pinned journals and both limits. The [independent test](../../../../test_clocked_target.py) follows each payment forward from the fork and checks the twelve surviving terms. With the native dependencies run `python -IB peer_cross.py` and `python -IB peer_cross.py --paired` to reproduce the original and corrected records in both service orders. Repeat with `--bypass` and `--second` for the two changes of apparatus.

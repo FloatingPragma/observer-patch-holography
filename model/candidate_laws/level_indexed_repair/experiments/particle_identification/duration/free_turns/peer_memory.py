@@ -69,7 +69,7 @@ def compare(chart, rows, correction):
     return a[0], b[0]
 
 
-def calibrate(chart, rows):
+def calibrate(chart, rows, *, other=(178, 19)):
     pairs, times, equations = {}, {}, []
     for s in range(5):
         for j in (range(9) if s < 2 else (int(s == 4), 8)):
@@ -77,7 +77,7 @@ def calibrate(chart, rows):
             row = rows[f"{n}/{j}/{s}"]
             assert not row["prefix"]
             version = 23 + len(bytes.fromhex(row["paid"].get("176", "")))
-            assert row["grants"] == [[176, version, 1], [178, 19, 1]]
+            assert row["grants"] == [[176, version, 1], [*other, 1]]
             spans, circuit = panel(chart, row, L["START"])
             assert times.setdefault(n, spans[0]) == spans[0]
             equations.append(circuit)
