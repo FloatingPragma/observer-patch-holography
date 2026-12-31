@@ -507,6 +507,7 @@ def run():
         "../experiments/collective_current/phase_transport/half_rate/independent_time/transfer.py",
         "../experiments/collective_current/phase_transport/half_rate/independent_time/loan.py",
         "../experiments/collective_current/phase_transport/half_rate/independent_time/rim.py",
+        "../experiments/collective_current/phase_transport/half_rate/independent_time/one.py",
         "../experiments/collective_current/phase_transport/half_rate/spatial/local_price/read.py",
         "../experiments/collective_current/phase_transport/half_rate/work_ruler/read.py",
         "../experiments/collective_current/phase_transport/half_rate/subclock/work_ticks/read.py",

@@ -4,7 +4,7 @@
 
 These results concern level-indexed repair v0.1 on the [third six-stripe preparation](TRANSFER.md). The final law remains open. The probes compare copies. The original periodic response needs no probe to run. The two alternating phases, the constant responses and the [late internal exchange](LOAN.md) give no reason to infer a positive excess of spendable work from the oscillation alone. The result gives neither proper time nor a rest energy.
 
-[First plan](RIM_PLAN.md) · [Test on every compatible start](ALIASES_PLAN.md) · [Control after the misses](STROBE_PLAN.md) · [Exterior inference](rim_inverse.py) · [Independent checks](rim.py)
+[Single-release test on Level 202](#2a-and-2b--one-release-instead-of-two-copies) · [First plan](RIM_PLAN.md) · [Test on every compatible start](ALIASES_PLAN.md) · [Control after the misses](STROBE_PLAN.md) · [Exterior inference](rim_inverse.py) · [Independent checks](rim.py)
 
 ## 2b · Weigh a region without opening its books
 
@@ -59,6 +59,29 @@ On four standard starts at three locations use both service orders on the whole 
 The first paid probe met all **192** forecasts. The second met **180 of 192**. The first job alone and ordinary traffic gave no positive replies. These totals count repeated mountings. The tested k values were 3 and 4 at Level 5 and 3 through 8 at Level 202. On the left at Level 5, receiver 1658 missed positive replies at k = 3 and 4. On the left at Level 202, 65260 missed them at k = 8. Each missed its own outgoing payment to the relay before listening.
 
 The [follow-up](strobe_run.py) holds funding fixed. After the receiver's fourth door-1 issue at Level 5 or ninth at Level 202, give it one grant. Let it pay immediately through door 2 on one copy and leave it to ordinary service on the other. Immediate permission restores the predicted replies at the first missed comparison on both levels. The other copy stays silent. At Level 5 the early correction alone also restores the next probe. Waiting until the fifth door-1 issue to intervene fails. With two grants at successive stops and permission at both, every launch including the blank gives a positive reply to the later two-job probe. The one-job control stays silent. A detector can make or hide this distinction by changing its own payments.
+
+## 2a and 2b · One release instead of two copies
+
+**Three outside observers can recognize the switching class from one paid probe.** This uses the second route at k = 3. On the central Level 5 mounting, 1937, 1576 and 1616 each count intakes from release. Ask four questions in this order.
+
+| Reader | Intake | Did this neighbour pay? |
+|---|---:|---|
+| 1937 | 12 | 2032 |
+| 1576 | 10 | 1641 |
+| 1937 | 9 | 2032 |
+| 1616 | 10 | 1623 |
+
+A yes gives 1. Read 1010 as the first route's 10 switch and 1111 as its 01 switch. All other words predict no switch. Each observer waits for its own next issue to close the selected intake. The three compare results afterwards. The reader receives only these three books, without preparation labels, controller stops or a second exposure.
+
+We selected the questions on the 96 central Level 5 shots. Among the six recorded exterior stations, take the three possible payers at each of the first twelve intakes. There are 216 fixed binary questions. Discard those that distinguish no pair of different target classes and group together questions separating exactly the same pairs. Eight distinct sets remain. Covering all such pairs takes at least four sets. Four choices of four suffice. This minimum applies only to these fixed questions on this training set.
+
+We [froze the rule](ONE_PLAN.md) and translated each door relative to its circuit contact. In the central bounded Level 202 experiment, 65173 checks for 65178, 65266 checks for 65277 and 65252 checks for 65255. The 159 exterior books on the **ordinary** copies have identical archived prefixes across all 96 preparations within each collar. The **probed** records give three 01 switches, two 10 switches and 91 constant responses on each collar. All match the classification from the independent ordinary circuit calculation. On each collar the five switches correctly predict all 35 prices and 35 first recipients in the separate purchase test after 65171's fifth payment to 65180. The second collar repeats the preparations with the scan reversed.
+
+The [separate location test](rim.json.gz) applies the frozen rule to the four standard launches. All 24 bounded Level 202 classifications agree with their first-route measurements. On Level 5, 20 of 24 agree. The two alternating launches on the left give false negatives in both service orders. A positive identification here concerns an experimentally recognizable phase on this apparatus. The test leaves open whether the same excitation survives a change of apparatus or propagates freely.
+
+[Three-book reader](one.py) · [New Level 202 shots](one.json.gz) · [Native experiment](one_run.py)
+
+Run `python -IBS one.py` for the classification and `python -IB one_run.py` to reacquire the two panels. The decompressed archive has SHA-256 `68c430fd4ec5c06d7afce420b6807a5cf9255ebfeed2f8c169dbc3eef0b30b31`.
 
 ## Replay
 

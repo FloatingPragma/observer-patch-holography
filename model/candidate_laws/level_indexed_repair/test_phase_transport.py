@@ -421,7 +421,20 @@ def test_exterior_scale_uses_only_complete_outside_records():
         lab["shot"](chart, ring, lab["LAYOUT"](5)[1][1], 3, 0, 2, shots[0])
 
 
-@pytest.mark.parametrize("file", ["read.py", "transfer.py", "loan.py", "rim.py"])
+def test_exterior_phase_uses_three_books_from_the_same_shot():
+    lab = run_path(str(ROOT / "half_rate/independent_time/one.py"))
+    _, _, rings, chart, _ = lab["LAB"]["LAYOUT"](5)
+    _, _, ordinary, shots, _ = lab["LAB"]["load"]("aliases")[0]
+    panel = {u: bytes.fromhex(shots[2][1][str(u)][1]) for u in (1937, 1576, 1616)}
+    read = lab["signature"]
+    assert len(read(chart, rings[1], panel)) == 4
+    with pytest.raises(AssertionError):
+        read(chart, rings[1], panel | {2034: bytes.fromhex(ordinary["2034"])})
+    with pytest.raises(AssertionError):
+        read(chart, rings[1], panel | {1937: panel[1937][:5]})
+
+
+@pytest.mark.parametrize("file", ["read.py", "transfer.py", "loan.py", "rim.py", "one.py"])
 def test_work_rates_on_settled_books(file):
     run_path(str(ROOT / "half_rate/independent_time" / file))["check"]()
 
