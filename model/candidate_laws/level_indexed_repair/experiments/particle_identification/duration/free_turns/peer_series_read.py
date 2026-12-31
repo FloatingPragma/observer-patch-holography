@@ -74,17 +74,28 @@ def clocks(chart, cases, times):
     return units
 
 
-def assay(chart, row):
-    """Match the six withdrawal tests to the receipts in one delivered route."""
+def assay(chart, row, *, close=False, extra=False):
+    """Match the withdrawal tests to numbered receipts in one delivered route."""
     chart = D["roster"](chart)
     follow = W["C"]["R"]["follow"]
     route = follow(chart, row["books"], 170)
     stops = [START, U, VEND, X, Y, BACK]
-    index, offsets = 0, {135: 45, 215: 15, 52: 77}
+    if close:
+        stops.extend([(170, 135, 2), (264, 215, 2)])
+    if extra:
+        stops[2:2] = [(217, 172, 1), (211, 166, 1)]
+        stops.extend([(217, 172, 2), (211, 166, 2)])
+    index, offsets = 0, {135: 45, 215: 15, 52: 77, 172: 12, 166: 24}
     assert len(row["cuts"]) == len(stops)
-    for a, b, _ in stops:
-        index = route.index(b, index+1)
-        assert route[index-1] == a
+    occurrences = Counter()
+    marks = {}
+    for i, pair in enumerate(zip(route, route[1:]), 1):
+        occurrences[pair] += 1
+        marks[(*pair, occurrences[pair])] = i
+    for mark in stops:
+        _, b, _ = mark
+        assert marks[mark] > index
+        index = marks[mark]
         visit = route[:index+1].count(b)
         cut = row["cuts"][f"{b}/{visit}"]
         pre, arms = cut["prefix"], cut["arms"]
