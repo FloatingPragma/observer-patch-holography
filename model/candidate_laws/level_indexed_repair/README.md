@@ -79,6 +79,7 @@ Each clock is an observer’s own count of receipts. Which comparisons between c
 
 | Experiment | Reading to reproduce |
 | --- | --- |
+| [Two identical journals and opposite clock ratios](experiments/clock_crossing/README.md) | A mark identifies an earlier receipt in 2,718 new readings. Two complete books can still leave the second crossing unresolved. [Three clocks constrain motion](experiments/clock_crossing/MOTION.md). |
 | [Paired clock readings](experiments/paired_ticks/README.md) | Two stations distinguish journeys with the same local exchanges. The twelve enrolled clocks require a relative Lorentz factor above 43 in a flat 3+1 chart if each keeps a steady rate. |
 | [Two marks on one receipt](experiments/paired_fronts/README.md) | The same calibrated signal interval takes one, two or three receipts. [An independent return clock](experiments/paired_fronts/SILENCE.md) reveals a missing interval and predicts a later signal. [Clock test at 57 and 34](experiments/paired_fronts/CALENDARS.md) |
 | [Two clocks on a line](experiments/paired_fronts/MOVING.md) | Opposite stations predict each other's return readings. The [fourth root of the transverse count](experiments/paired_fronts/VOLUME.md) fails a moving comparison. A [single released unit](experiments/paired_fronts/ROUTES.md) distinguishes equally early outlets by their hit probabilities. |
