@@ -15,6 +15,28 @@ HERE = (Path(__file__).parent / "experiments/particle_identification/energy"
         / "recoil/shared_motion_reading/hold")
 
 
+def test_include_the_paid_setup_in_the_timing_comparison():
+    root = HERE.parents[3] / "duration/free_turns"
+    lab = run_path(str(root / "peer_memory.py"))
+    lab["check"]()
+    chart, *_ = lab["Z"]["inputs"]()
+    rows = lab["P"]["new_cases"](chart, "memory", lab["FIRST"])
+    corrected = lab["P"]["new_cases"](chart, "unturned", lab["FIX"])
+    # Substituting the old attempt still passes the order test, but its
+    # purchase history cannot calibrate the shorter interval.
+    corrected["long/ordered"] = rows["long/ordered"]
+    corrected["long/first"] = rows["long/first"]
+    with pytest.raises(AssertionError):
+        lab["compare"](chart, rows, corrected)
+
+    old = lab["P"]["new_cases"](chart, "carrier", lab["L"]["PINS"]["carrier"])["work"]
+    now = rows["work"]
+    assert now["books"] == old["books"]
+    terms = lab["W"]["read"](chart, old["books"])[3]
+    changed = [key for key in terms if lab["keep"](old, key) != lab["keep"](now, key)]
+    assert sorted((k[1], k[3]) for k in changed) == [(108, 145), (145, 108)]
+
+
 def test_bounds_on_a_timed_purchase():
     """Cancel the path equations directly, without solving for the passage delays."""
     from collections import Counter

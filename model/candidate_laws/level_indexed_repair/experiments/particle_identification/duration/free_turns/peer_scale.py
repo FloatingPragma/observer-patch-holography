@@ -59,12 +59,16 @@ def journeys(stage):
             yield f"cut/{n}", set(LEFT[:n]) - {56, 114}
 
 
-def memory(bank, reverse):
+def memory(bank, reverse, fix=False):
     """Match the earlier paid turns as well as the release histories."""
     original = {key: turns for key, turns, _, _ in LAB["limits"]()}
     for arm in ("short", "long"):
         for mode in ("fork", "ordered", "first"):
+            if fix and (arm != "long" or mode == "fork"):
+                continue
             settings = dict(original[arm + "/fork"])
+            if fix:
+                del settings[110], settings[83]
             settings.update({18: 9, 9: 18, 31: 50, 50: 31 if arm == "short" else 73,
                              73: 48, 48: 73})
             if mode == "fork":
@@ -77,6 +81,8 @@ def memory(bank, reverse):
                     if arm == "long":
                         funds = funds[::-1]
             yield arm + "/" + mode, LAB["run"](bank, reverse, tuple(settings.items()), funds, trigger)
+    if fix:
+        return
     for s in range(5):
         for j in (range(9) if s < 2 else (int(s == 4), 8)):
             n = 1 + j + s
@@ -90,8 +96,8 @@ def memory(bank, reverse):
 def acquire(stage):
     cases = {}
     for bank, reverse in W["S"]["openings"]():
-        if stage == "memory":
-            for key, row in memory(bank, reverse):
+        if stage in ("memory", "unturned"):
+            for key, row in memory(bank, reverse, fix=stage == "unturned"):
                 assert cases.setdefault(key, row) == row
             continue
         if stage != "scale":
@@ -115,7 +121,7 @@ def acquire(stage):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("scale", "carrier", "mix", "memory"))
+    parser.add_argument("stage", choices=("scale", "carrier", "mix", "memory", "unturned"))
     parser.add_argument("--record", action="store_true", help="Create a missing archive.")
     args = parser.parse_args()
     if not __debug__:

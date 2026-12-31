@@ -68,9 +68,19 @@ Choose any \(W\ge8\). Give a receipt in incoming slot \(i=0,1,2\) the date \(Wk+
 
 In both assignments \(g=2W\). At 52 the incoming slots of X and Y are 0 and 2. Thus \(T_n=2nW+2-2\sigma(W-4)\). As W grows the ratio \(T_{13}/g\) approaches either 12 or 14 while preserving the readings. Neither endpoint is attained. This is a range over compatible clocks, with no sampling distribution or conversion to seconds. A narrower claim requires a further restriction on the response of the instruments.
 
+## Keeping the whole paid preparation
+
+**The limits also hold on a second instrument that keeps the earlier local journal.** The [comparison with mounting payments](PEER_MEMORY_PLAN.md) starts at the same settled q97 account. At both ends of each passage retain the word of issues and receipts during setup, the cut, the local purchases and the subsequent ordered history up to the mark. Every setup issue uses one grant. Each delivery goes to the receiver and is then parked. This still assumes repeatable delays given those records. Dependence on unrecorded conditions or earlier physical durations remains possible.
+
+On the first attempt 110 paid 79 during setup on the ordered long route. That one extra entry at 79 changed both terms of the shortest return. [Omitting two unused settings](peer_unturned.json.gz) restored the match. The [first attempts](peer_memory.json.gz) remain in the archive. The two control launches that waited for X separated the arrivals as predicted.
+
+The new calibration first fixes j, then subtracts the s = 0 comparison. This cancels the setup differences on the common paths even where the paths differ across j. The change to the path reaching R depends only on s. Use j from 0 to 8 at s = 1, use 0 and 8 at s = 2 and 3, and use **1 and 8** at s = 4 to keep the first exit at 31 fixed. The last subtraction gives the same rise from the sixth interval to the thirteenth as from the second to the ninth.
+
+Turning 81 toward 54 before release gave 108 the same setup receipt as in the calibration. The 68 transfers, all five work comparisons and every withdrawal and replacement record remained identical. Only this remounted flight matched all the extended labels. The [reader](peer_memory.py) verifies both sharp limits using the first two intervals of this calibration to define its own increment. No conversion between the two clock units is required.
+
 ## Replay
 
-Run `python -IBS peer_scale_read.py` and `python -IBS peer_limits.py` to check the pinned journals. The [independent calculation](../../../../test_clocked_target.py) cancels the equations for the longest return explicitly. With the native dependencies run the following to reproduce the five archives under both service orders.
+Run `python -IBS peer_scale_read.py` and `python -IBS peer_limits.py` to check the pinned journals. The [independent calculation](../../../../test_clocked_target.py) cancels the equations for the longest return explicitly. With the native dependencies run the following to reproduce the seven archives under both service orders.
 
 ```sh
 python -IB peer_span.py limit
@@ -78,4 +88,7 @@ python -IB peer_span.py first_mark
 python -IB peer_scale.py scale
 python -IB peer_scale.py carrier
 python -IB peer_scale.py mix
+python -IB peer_scale.py memory
+python -IB peer_scale.py unturned
+python -IBS peer_memory.py
 ```
