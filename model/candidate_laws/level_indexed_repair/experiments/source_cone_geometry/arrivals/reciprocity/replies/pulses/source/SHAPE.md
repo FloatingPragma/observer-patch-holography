@@ -45,4 +45,16 @@ Leave the 120 double purchases and 19 second-seed openings within the promise ou
 
 This identifies the only repeatable assignment of lengths up to scale in the stated class. A clock whose rate depends on unrecorded history can evade the proof. A common retiming of every physical process can preserve the recorded comparisons while changing the durations assigned to them, as in the [delay bound](../../crossing/TIME.md). Verifying the clock reports does not establish a proper metric.
 
+## 2b · Can the records themselves enforce the transfer hypothesis?
+
+They allow a counterexample. Give successive dispatch opportunities at a caller a separation of one and put the opposite lane halfway between. Around each dispatch place the preceding receipts and the individual issues in their recorded order in a short block. The call has a fixed position in its block. An issue reaches the other lane's next block. This supplies one possible assignment of positive contact delays, purely as a witness to the order.
+
+Choose any one recurring word at 370. Move every block at 370 with that word later by a fixed \(a\), with \(0<a<1/2\). Choose the width of every block smaller than \(1/2-a\). All contact delays stay positive. All local orders, contents and ticket matches survive. Both changes of step length at 370 repeat across the preparations. The step entering that word has length \(1+a\), the next has length \(1-a\), and the other steps have length one. The other callers still have unit steps. Their affine correspondence to 370 fails. The dates in this argument are alternative descriptions of the same observations. The program supplies no measured duration for a dispatch opportunity.
+
+There is also a way to state the required precision of a future comparison. Suppose on a matched leg the two dates obey \(y_j=b+c x_j+e_j\), \(c>0\), where the **total** delay departure satisfies \(|e_j|\le D\) in the receiving clock's units. Suppose each mapped source interval is at least \(m>2D\). Each received interval then differs from the mapped one by a factor between \(1-2D/m\) and \(1+2D/m\). Taking two consecutive intervals gives the graph-edge tolerance
+\[
+  \epsilon=\log\frac{m+2D}{m-2D}.
+\]
+Use the largest applicable bound across pairs. If only comparisons to 370 have this certificate, allow twice their maximum for the edge between the other two clocks by the triangle inequality. These are sufficient conditions. A bound on the total delay must include processing and propagation, and must be obtained independently of the clock agreement being tested.
+
 Run `python -IBS shape.py` here to reconstruct the graph, find the three-opening witness and test the held reports.
