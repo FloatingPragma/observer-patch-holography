@@ -4,6 +4,8 @@
 
 This result uses level-indexed repair v0.1. The final law remains open. [Predictions before settlement](RATES.md) · [A count that does transfer](OUTLETS.md) · [Local reader](read.py)
 
+[Three separate groups](TIME.md) recover when later payments will meet. The order of their exchanges supplies timing information lost in the totals.
+
 ## 2a · Let the elapsed times be unknown
 
 408 starts just after its first receipt and stops on receipt number 859 from 415. These ordinals were fixed by a separate reference. Here are the readings at Level 3, placement one, seed 46021 with the ordinary priority. Only grants three and four working contacts away change. The two arms have the same total funding.

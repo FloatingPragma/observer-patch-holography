@@ -244,3 +244,47 @@ def test_collector_pair_for_every_possible_short_visit():
             assert b == a+1 and (2+a) % 3 == (1+b) % 3
         else:
             assert b == a and left == right == {0, 1, 2}
+
+
+def test_three_panels_date_the_held_out_book():
+    m = run_path(str(HERE / "crossing/meetings.py"))
+    totals = m["check"]()
+    for name, available, immediate, streams in (
+        ("ordinary", 3776, 6888, ((1048, 114, 3020, 3704), (862, 56, 2530, 2864),
+                                  (1200, 194, 3386, 3710))),
+        ("reserve", 30522, 65640, ((16380, 636, 48470, 58348), (14966, 202, 44692, 47894),
+                                    (16792, 822, 49494, 58368))),
+    ):
+        data = totals[name]
+        assert (data["available"], data["immediate"]) == (available, immediate)
+        for tag, expected in zip(("primary", "short", "joined"), streams):
+            assert not data[tag, "abstain"]
+            assert tuple(data[tag, k] for k in ("held", "irregular", "receipts", "dates")) == expected
+    assert totals["low"]["available"] == 1784
+    assert totals["ordinary"]["primary", "longest"] == 774
+    assert totals["reserve"]["primary", "longest"] == 1660
+    for tag in ("primary", "short", "joined"):
+        assert totals["low"][tag, "abstain"] == 4
+
+
+def test_irregular_meeting_from_three_separate_arms():
+    m = run_path(str(HERE / "crossing/meetings.py"))
+    panels = m["P"]["PANELS"]
+    assert len({h for group in panels for h in group} | {408}) == 16
+    row = m["load"]()[0]
+    assert row["seed"] == 48131 and not row["reverse"]
+    words = row["arms"]["ordinary"]["words"]
+    # Supply the opening order by hand. No book at 408 enters this reader.
+    roster = {int(k): v for k, v in row["roster"].items() if k != "408"}
+    views = {int(k): m["P"]["redact"](w) for k, w in words.items()}
+    full = (387, 397, 415)
+    guess, clocks = m["forecast"](roster, views, [full, full])
+    assert len(guess) == 244 and guess[:128] == [full]*128
+    assert guess[128:130] == [(397, 415), full]
+    # The first missed slot is followed by a payment with one fewer tick
+    # on the payee counter. The other clocks are still in step.
+    assert clocks[387][0][129] == 129
+    assert clocks[397][0][129] == clocks[415][0][129] == 128
+    assert m["forecast"](roster, views, [full, (397, 415)])[0] is None
+    changed = bytes(v if v % 8 >= 3 else 0 for v in bytes.fromhex(words["387"]))
+    assert m["P"]["redact"](changed.hex())[1] == views[387][1]
