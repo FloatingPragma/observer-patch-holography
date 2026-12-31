@@ -1,5 +1,7 @@
 # Comparing return intervals on two paths
 
+The [three-listener experiment](PEER_CLOCK.md) varies both return paths and tests what remains measurable when the detector remembers its previous door.
+
 **Two sets of observers can compare whole intervals.** On twelve releases one group recovers six or seven returns at 12 and a second group recovers five, six or seven at 7 and 18. They use separate flight records and share a calibration. The intervals match in four releases. The [comparison](#2b--whole-intervals-from-separate-books) allows a different delay on the first response at each station.
 
 **Two detours change two clocks separately.** Observer 12 compares consecutive receipts from 27. Observer 16 compares consecutive receipts from 33. At each instrument the detour adds one measured return, even allowing a special delay on a station's first response. The observers need other stations' books and a repeatable local response for this comparison. In a separate race 16 alone distinguishes which of two replies arrives first.

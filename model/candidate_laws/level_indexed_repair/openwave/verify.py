@@ -149,6 +149,8 @@ def run():
         "../experiments/particle_identification/duration/free_turns/payer_time.py",
         "../experiments/particle_identification/duration/free_turns/peer_span_read.py",
         "../experiments/particle_identification/duration/free_turns/peer_response.py",
+        "../experiments/particle_identification/duration/free_turns/peer_clock.py",
+        "../experiments/particle_identification/duration/free_turns/peer_steps.py",
         "../experiments/particle_identification/duration/free_turns/range_check.py",
         "../experiments/particle_identification/duration/free_turns/remote_check.py",
         "../experiments/particle_identification/duration/free_turns/clock_read.py",

@@ -15,6 +15,10 @@ PINS = {
     "loop": "87aaf1af49a6a2fd6a33715a5efb8b3c04fb8cd3625e46e584015aa165d262c8",
     "repeat": "77d41c5423920009cf763845444091f6e39254f8bf60326fe2331fbfcbf21e99",
 }
+SPLITS = {
+    "seven": "6371bbb36ce3c39668b8e4b7e53c28da02fcf218cc4c3b38d759637ed0b4ed58",
+    "match": "976a480e2ac1e0e95a05ccedb8a7e199505eaabd534f494571dcdc218cf0aec6",
+}
 # Add epsilon times the value below on a first single response only.
 SHIFT = {(18, 9, 18): 1, (18, 35, 18): -1, (33, 52, 79): 1, (52, 35, 52): -1,
          (108, 79, 52): -1, (108, 79, 110): -1, (108, 145, 108): 1}
@@ -186,7 +190,7 @@ def split_readings(chart, books):
 
 
 def whole_intervals(chart, homes, pulses, controls, changes):
-    seven = new_cases(chart, "seven", "6371bbb36ce3c39668b8e4b7e53c28da02fcf218cc4c3b38d759637ed0b4ed58")
+    seven = new_cases(chart, "seven", SPLITS["seven"])
     assert len(seven) == 6
     opening = [[12, 328, 1], [46, 179, 1]]
     for name in ("direct", "later"):
@@ -207,7 +211,7 @@ def whole_intervals(chart, homes, pulses, controls, changes):
         i, j, _ = key.split("/")
         verify(cal, unit, row["books"], int(i), int(j))
 
-    pair = new_cases(chart, "match", "976a480e2ac1e0e95a05ccedb8a7e199505eaabd534f494571dcdc218cf0aec6")
+    pair = new_cases(chart, "match", SPLITS["match"])
     assert set(pair) == {"short", "long"}
     assert pair["short"]["grants"] == [[54, 85, 1], [16, 173, 2]]
     assert pair["long"]["grants"] == [[54, 85, 1], [16, 173, 1], [7, 199, 1]]

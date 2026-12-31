@@ -36,7 +36,7 @@ def run(bank, reverse, mount, funds, trigger=None):
     paid, actions = S["turn"](b, mount)
     assert np.array_equal(b.stock[:b.a.sink], bank.stock[:b.a.sink])
     cut = b.credit + b.debit
-    grants, prefix = [], {}
+    grants, prefix, permit = [], {}, None
     for u, n in funds:
         if trigger is not None and u == 16:
             event = ARM if trigger == "arm" else TRIGGERS[trigger]
@@ -47,7 +47,7 @@ def run(bank, reverse, mount, funds, trigger=None):
     b.advance(reverse=reverse)
     assert b.settled and max(b.stock[:b.a.sink]) <= 1
     result = dict(paid=paid, actions=actions, grants=grants, prefix=prefix, books=Q["words"](b, cut))
-    if trigger == "arm" and (3, 1) in funds:
+    if permit is not None:
         result["permit"] = permit
     return result
 
@@ -127,9 +127,11 @@ def settings(stage):
     elif stage == "span":
         for aim in (27, 69, 67):
             yield from launches(aim, base(aim), ("off", "opening", "early", "late"))
-    elif stage == "sign":
+    elif stage in ("sign", "hold"):
         for n, ref in ((9, 7), (7, 9)):
             mount = base(27) + ((67, 44),) + turns(n, ref, True) + ((3, 10), (10, 23))
+            if stage == "hold":
+                mount += ((65, 40),)
             grants = ((12, 1), (46, 1), (16, 3))
             yield f"{n}/{ref}/control", mount, grants, "arm"
             yield f"{n}/{ref}/permit", mount, grants + ((3, 1),), "arm"
@@ -203,7 +205,7 @@ if __name__ == "__main__":
     parser.add_argument("stage", choices=("span", "unit", "change", "extra", "race",
                                           "first", "loop", "repeat", "seven", "match", "dial",
                                           "transfer", "route", "reserve", "warm", "source",
-                                          "listen", "gate", "step", "sign"))
+                                          "listen", "gate", "step", "sign", "hold"))
     parser.add_argument("--record", action="store_true", help="Create a missing comparison archive.")
     args = parser.parse_args()
     if not __debug__:

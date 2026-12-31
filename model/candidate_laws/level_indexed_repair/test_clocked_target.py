@@ -15,6 +15,72 @@ HERE = (Path(__file__).parent / "experiments/particle_identification/energy"
         / "recoil/shared_motion_reading/hold")
 
 
+def test_history_steps_and_separate_ordering_control():
+    """Cancel the signed terms explicitly with ten circuits, without elimination."""
+    from collections import Counter
+
+    root = HERE.parents[3] / "duration/free_turns"
+    lab = run_path(str(root / "peer_steps.py"))
+    lab["check"]()
+    chart, area, _, _, records, _ = lab["Z"]["inputs"]()
+    area = area - {3}
+    step, hold = (lab["P"]["new_cases"](chart, name, lab["PINS"][name])
+                  for name in ("step", "hold"))
+
+    def read(row):
+        return lab["histories"](chart, row["books"], area)
+
+    training = records["67"] | step
+
+    def circuit(pair):
+        panel = read(training[pair + "/late"])
+        row = max(lab["A"]["T"]["circuits"](panel), key=len)
+        assert [v for k, v in row.items() if k[:2] == (16, 33) and k[3] == 52] == [-1]
+        return row
+
+    readings = [lab["Z"]["elapsed"](read(records["gate"][f"{i}/{i}/early"])) for i in range(5, 10)]
+    for j, weights in enumerate((
+        {"7/7": 1, "10/7": -1, "10/6": 1, "6/6": -2, "9/6": 1, "9/5": -1, "5/5": 1},
+        {"7/4": -1, "9/6": 1, "9/5": -1, "8/4": 1, "6/6": -1, "5/5": 1},
+        {"9/6": 1, "8/5": -1, "6/6": -1, "5/5": 1},
+    ), start=1):
+        residual = Counter(readings[j+1])
+        residual.subtract(readings[j])
+        residual.subtract(readings[1])
+        residual.update(readings[0])
+        for pair, weight in weights.items():
+            residual.update({key: weight*n for key, n in circuit(pair).items()})
+        assert not any(residual.values())
+
+    # Matching release books alone cannot authenticate a conditional purchase.
+    paid = deepcopy(hold["9/7/permit"])
+    del paid["permit"]["29"]
+    with pytest.raises((AssertionError, KeyError)):
+        lab["paid_order"](chart, paid, True, True)
+    with pytest.raises(AssertionError):
+        lab["paid_order"](chart, hold["9/7/control"], True, True)
+
+
+def test_three_listeners_and_an_unlicensed_duration():
+    root = HERE.parents[3] / "duration/free_turns"
+    lab = run_path(str(root / "peer_clock.py"))
+    lab["check"]()
+
+    # Two hops with no supporting calibration equations cannot earn one unit.
+    read = lab["timer"](lab["A"]["Calibration"](), {("other",): 2})
+    a, b, c = (16, 7, 2), (7, 16, 2), (16, 7, 3)
+    path = [(a, b, (1,), (16,)), (b, c, (2,), (7,))]
+    assert read(path[:1]) is None
+    with pytest.raises(AssertionError):
+        read(path)
+
+    # A two-query tree can choose its second listener from the first answer.
+    rows = {k: {"books": dict(zip("abc", k, strict=True))}
+            for k in ("000", "010", "100", "101")}
+    answers = {"000": 5, "010": 6, "100": 7, "101": 8}
+    assert not lab["two_queries_fail"](rows, answers)
+
+
 def test_turn_inside_two_calibrated_marks():
     root = HERE.parents[3] / "duration/free_turns"
     lab = run_path(str(root / "peer_span_read.py"))
