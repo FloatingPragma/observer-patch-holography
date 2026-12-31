@@ -155,3 +155,8 @@ matched events would still be needed to convert that modular increment
 to physical time. The order cycle survives either reference. It tests
 the travel assumption separately. The physical clock, gravity and the
 final law remain open.
+
+[Four timed replies](replies/README.md) test a different question.
+Can two receivers recover the same wait at one sender? A single payment
+can carry two replies together on one route. Redistributing the same
+opening budget keeps them apart and allows a two-way range test.
