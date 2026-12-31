@@ -1,0 +1,7 @@
+# Give L its own calibration
+
+On one pilot (positive sense, short live guide, both settings 25, ordinary priorities), the [original clock test](DUAL_PLAN.md) with T hidden recovered the fourth-to-fifth gaps at U and H. Its chosen paths at W and V did not certify the prediction. Keep that test unchanged. This follow-up uses level-indexed repair v0.1 on bounded Level 202. The final law remains open.
+
+**2a · Additional purchases.** Take eight new purchases numbered 800 to 807. Use the same random holdings and opening procedure as the D calibration with the centre moved to L (33360919). Give D no opening funds. No optical measurement goes into calibration. Check opposite scans on radii 24 and 26.
+
+**2b · Clock comparison.** Keep the same passage hypothesis including ordered intakes at both ends. Include the old purchases and the new ones within three contacts of either driver. Keep R and C unchanged. On the [cleared setup](DUAL_GUARD_PLAN.md) with normal I priority, hide T again. Check all four proposed intervals, the reply wait and the separate rates without using I's book. Try first with calibration equations alone, then allow circuit equations on the visible flight. Distinguish an interval missing a path from one lacking a rate. Check whether any pair of consecutive L payments to W or V measures R even when the proposed fourth-to-fifth comparison fails. This last search is exploratory. A successful interval comparison still needs an independent physical interpretation.
