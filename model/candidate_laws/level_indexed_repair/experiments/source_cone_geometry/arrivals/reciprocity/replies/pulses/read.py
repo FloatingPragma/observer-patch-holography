@@ -71,8 +71,10 @@ def blocks(books, u, powered=False):
                 incoming = {}
 
 
-def compare(books, shared):
+def compare(books, shared, long=False):
     """Make two independent maps from matched tickets to each reference count."""
+    sensor, reference, limit = (514, 261, 312) if long else (542, 541, 360)
+
     def joint(u, other):
         return {got[527]: got[other] for got, _ in blocks(books, u)
                 if 527 in got and other in got}
@@ -90,22 +92,38 @@ def compare(books, shared):
                 raise AssertionError("Missing reference")
             assert len(sent) == 3 and sent[target] in shared
             stamps[sent[target]] = n
-            if len(stamps) == 360:
+            if len(stamps) == limit:
                 break
-        assert len(stamps) == 360
+        assert len(stamps) == limit
         return stamps, train
 
     l, first = markers(609, 560, 520, 520)
-    r, second = markers(542, 541, 537, 537)
-    bridge = {sent[524]: got[542] for got, sent in blocks(books, 537)
-              if 542 in got and 524 in sent}
+    r, second = markers(sensor, reference, 537, 537)
+    inbound, outbound = {}, {}
+    for got, sent in blocks(books, 537):
+        if got.get(sensor) in r:
+            if 524 in sent:
+                inbound[sent[524]] = r[got[sensor]]
+            if 524 in got:
+                outbound[got[524]] = r[got[sensor]]
     left = {t: l[v] for t, v in joint(520, 609).items() if v in l}
-    right = {t: r[bridge[v]] for t, v in joint(524, 537).items()
-             if v in bridge and bridge[v] in r}
-    return left, right, first, second
+    right = {t: inbound[v] for t, v in joint(524, 537).items() if v in inbound}
+    reverse = {got[527]: outbound[sent[537]] for got, sent in blocks(books, 524)
+               if 527 in got and sent.get(537) in outbound}
+    return left, right, first, second, reverse
 
 
-def observations(books, shared, left, right):
+def join(right, reverse):
+    """Use one common reading to relate the two routes and check all other overlaps."""
+    common = right.keys() & reverse.keys()
+    anchor = min(common)
+    delta = reverse[anchor] - right[anchor]
+    assert delta == 1 and len(common) > 100
+    assert all(reverse[t]-right[t] == delta for t in common)
+    return right | {t: v-delta for t, v in reverse.items()}
+
+
+def observations(books, shared, left, right, start=126, length=400):
     """The scoring view has the issue tickets. The forecast never receives this view."""
     events = []
     credit = 0
@@ -116,8 +134,8 @@ def observations(books, shared, left, right):
                 continue
             assert ticket in shared and sent[520] in shared and sent[524] in shared
             events.append(("L" if h == 520 else "R", credit, left[sent[520]], right.get(sent[524])))
-            if len(events) == 526:
-                return events[126:]
+            if len(events) == start+length:
+                return events[start:]
     raise AssertionError("Incomplete test window")
 
 
@@ -139,7 +157,7 @@ def audit(row, key, table):
     assert predicted and "".join(c for c, t in predicted) == sample[126:526]
 
     books, shared = tickets(row, trial)
-    a, b, first, second = compare(books, shared)
+    a, b, first, second, _ = compare(books, shared)
     scored = observations(books, shared, a, b)
     assert len(scored) == len(predicted) == 400
     assert all(x[0] == y[0] for x, y in zip(scored, predicted))
@@ -151,7 +169,7 @@ def audit(row, key, table):
 
 
 def check():
-    assert P["prove"](P["LEFT"], 8) == 5
+    assert P["prove"](P["LEFT"], 8) == 9
     assert P["prove"](P["RIGHT"], 21) == 32
     total = Counter()
     for row in archive():
@@ -160,7 +178,7 @@ def check():
         total["loss"] += 1
         earlier = {}
         for mode in ("full", "traffic"):
-            for extra in (0, *P["DOORS"]):
+            for extra in (0, *P["LEFT"], *P["RIGHT"]):
                 scored, left, right = audit(row, f"{mode}/{extra}", table)
                 total["events"] += len(scored)
                 total["missing"] += sum(e[3] is None for e in scored)

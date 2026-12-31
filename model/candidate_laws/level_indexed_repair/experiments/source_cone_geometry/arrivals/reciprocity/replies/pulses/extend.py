@@ -51,6 +51,6 @@ def capture():
 
 
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:]:
+    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
         sys.exit("Enable assertions. Use --record only for a new archive.")
     A["save"](HERE / "phase.json.gz", list(capture()), bool(sys.argv[1:]))
