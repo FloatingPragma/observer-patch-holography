@@ -169,12 +169,13 @@ def test_quad_bounds():
     side = Counter(i for j in range(2, 12, 2) for i in range(j, j+12))
     short = Counter(i for j in range(2, 14, 2) for i in range(j, j+10))
     assert side == short
-    margins = []
-    for u, v in product((Fraction(0), Fraction(2, 5)), repeat=2):
+    for a, b, c, d in product((Fraction(0), Fraction(1, 5)), repeat=4):
+        u, v = a+c, b+d
         diagonal = (Fraction(11, 6)-u)**2 + (Fraction(5, 6)-v)**2
-        upper = 4-4*(u+v)+2*(u*u+v*v+u*v)
-        margins.append(diagonal-upper)
-    assert min(margins) == Fraction(13, 450)
+        upper = sum((1-x-y)**2 for x, y in product((a, c), (b, d)))
+        bound = Fraction(1, 18)+2*u/15+(Fraction(32, 15)-2*u)*v
+        assert diagonal-upper >= bound >= Fraction(1, 18)
+        assert (diagonal-upper == Fraction(1, 18)) == (u+v == 0)
 
 
 @pytest.mark.parametrize("key", list(F["DIGESTS"]))

@@ -13,6 +13,9 @@ in different traffic removes the first passing signal.
 On [six stripes](MOVING.md) two changes meet, split and
 meet again at a new reader. An intervention removes one
 branch while either single launch gets through.
+[Eight stripes](paired_clock/README.md) support both repeats
+on one preparation. A [delayed report](paired_clock/ECHO.md)
+distinguishes one arriving branch from zero or two.
 [Reverse a loop](RINGS.md) and two arrivals can look
 exactly like separate launches. [What the later pages
 reveal](PAGES.md) tests their earlier encounter with

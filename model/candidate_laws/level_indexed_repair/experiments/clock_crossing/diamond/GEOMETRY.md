@@ -99,19 +99,23 @@ V=u(B)+u(D). Both are in [0,2/5]. The squared diagonal sum exceeds
 
     (11/6−U)² + (5/6−V)².
 
-Each side has length at most one minus its two costs. Squaring
-and summing bounds the squared side sum above by
+Each side has length at most one minus its two costs.
+Let S be the sum of all four squared costs. Squaring the
+four side bounds and adding gives at most
 
-    4−4(U+V)+2(U²+V²+UV).
+    4−4(U+V)+2S+2UV.
 
-Here the two squared costs at opposite corners sum to at most
-the square of their sum. The difference of the displayed bounds is
+Subtracting this from the diagonal bound gives
 
-    1/18 + U/3 + 7V/3 − (U+V)².
+    1/18 + U/3 + 7V/3 + (U−V)² − 2S.
 
-This is concave. Its minimum on the box is 13/450 at U=2/5,
-V=0. Thus the sum of the squared diagonals **exceeds** the
-sum of the four squared sides.
+Since U²+V² ≥ S and S ≤ (U+V)/5, this is at least
+
+    1/18 + 2U/15 + (32/15−2U)V ≥ 1/18.
+
+Thus the sum of the squared diagonals **exceeds** the
+sum of the four squared sides. The smallest margin in
+these bounds occurs with zero station costs.
 
 ## Two geometric checks
 
@@ -149,6 +153,13 @@ Add the corresponding bound for D in place of B. The triangle
 inequality gives L(BD)² ≤ 2 L(BM)² + 2 L(DM)². Hence the squared
 side sum is at least the squared diagonal sum, contradicting
 the two-diagonal readings.
+
+The arms are essential to the conclusion about spheres.
+Take a sphere of circumference 24 with A and C at its poles,
+B and D six apart on the equator and O halfway along that
+equatorial arc. All ten distances among O and the four
+corners agree with the selection lengths. This example
+addresses only those five points.
 
 The argument uses minimum paths. It need not survive obstacles,
 other topologies, moving readers or different speeds along
