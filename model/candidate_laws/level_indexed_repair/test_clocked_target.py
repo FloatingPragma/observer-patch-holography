@@ -44,13 +44,22 @@ def test_first_response_and_two_changes():
     lab = run_path(str(root / "peer_response.py"))
     lab["check"]()
     # Only one incoming followed by one outgoing qualifies at opening.
-    chart, _, training, _, _ = lab["S"]["inputs"]()
+    chart, _, training, data, _ = lab["S"]["inputs"]()
     lab["calibration_books"](chart, training)
     single = {"31": "0401"}
     first = list(lab["initial_singles"](chart, single, {31, 46}))
     assert len(first) == 1 and first[0][:2] == ((46, 31, 1), (31, 46, 1))
     for word in ("03040102", "000401", "040102"):
         assert not list(lab["initial_singles"](chart, {"31": word}, {14, 31, 46, 50}))
+
+    books = data["change"]["cases"]["1/1/late"]["books"]
+    # A book outside both panels must be irrelevant, but losing a needed
+    # book on either path must stop the comparison.
+    read = lab["split_readings"]
+    assert read(chart, dict(books, **{"29": "ff"})) == read(chart, books)
+    for station in ("44", "52"):
+        with pytest.raises(AssertionError):
+            read(chart, {u: word for u, word in books.items() if u != station})
 
 
 def test_x_flight_clock_on_the_optical_deposit():

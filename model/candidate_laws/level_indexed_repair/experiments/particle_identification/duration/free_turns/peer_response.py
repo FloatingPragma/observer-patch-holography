@@ -2,6 +2,7 @@
 
 from pathlib import Path
 from runpy import run_path
+import json
 import sys
 
 HERE = Path(__file__).resolve().parent
@@ -107,29 +108,39 @@ def calibration_books(chart, training):
     return [v["books"] for v in (*loop.values(), *repeat.values())]
 
 
-def routes(edges, i, j):
-    """Trace both contacts on the flight without fitting its circuit equations."""
+def first_path(edges, i):
     root = 12, 27, 1
     short, direct = A["trace"](edges, root, [27, 12])
     path = [27, 44, 67] + [94, 67]*i + [44, 69, 44, 27, 46, 71, 46, 31, 46, 27, 12]
     long, branch = A["trace"](edges, root, path)
     assert (short, long) == ((27, 12, 1), (27, 12, 2))
+    return add(branch, direct, -1)
+
+
+def routes(edges, i, j):
+    """Trace both contacts on the flight without fitting its circuit equations."""
     other = [16, 7, 18, 7, 0, 7, 16, 33, 52] + [35, 52]*j + [33, 16]
     end, loop = A["trace"](edges, (33, 16, 1), other)
     assert end == (33, 16, 2)
-    return add(branch, direct, -1), loop
+    return first_path(edges, i), loop
 
 
-def compare(chart, homes, pulses, controls, changes):
+def calibrate(chart, homes, pulses, controls):
     fits = []
     for books, launch in [(b, False) for b in pulses] + [(b, True) for b in controls]:
         edges = evidence(chart, books, homes, launch)
         ranks(chart, books, edges)
         fits.append(edges)
-    assert len(fits) == 25 + 9
+    assert len(pulses) == 25
     cal = A["Calibration"](*fits, select=K["W"]["thin"])
     unit = gap(graph(fits[0]), 5, 12, 2)
     assert sum(unit.values()) == 2
+    return cal, unit
+
+
+def compare(chart, homes, pulses, controls, changes):
+    assert len(controls) == 9
+    cal, unit = calibrate(chart, homes, pulses, controls)
 
     def read(label):
         i, j, _ = label.split("/")
@@ -145,11 +156,82 @@ def compare(chart, homes, pulses, controls, changes):
             assert cal.implies(add(diff, unit, -n))
 
 
+def new_cases(chart, name, pin):
+    archive = S["load"](f"peer_{name}.json.gz", pin)
+    A["extend"](chart, archive)
+    for row in archive["cases"].values():
+        S["ORDER"]["ledger"](row["books"], chart, 6452)
+    return archive["cases"]
+
+
+def split_readings(chart, books):
+    """Use disjoint local books on this flight. No trigger or mount labels."""
+    left = {12, 27, 44, 67, 94, 69, 46, 71, 31}
+    right = {0, 7, 16, 18, 33, 52, 79, 35}
+    assert left.isdisjoint(right)
+
+    def panel(sites):
+        part = {str(h): books[str(h)] for h in sites if str(h) in books}
+        return evidence(chart, part, sites, True)
+
+    a = panel(left)
+    to = next(v for v in C["entries"](chart, {"67": books["67"]}, 67) if v < 0)
+    assert to in (-44, -94)
+    at12 = first_path(a, int(to == -94))
+    b = graph(panel(right))
+    at7, at18 = gap(b, 16, 7, 2), gap(b, 7, 18)
+    # These are rotations of one circuit, so count them only once.
+    assert at7 == at18
+    return at12, at7
+
+
+def whole_intervals(chart, homes, pulses, controls, changes):
+    seven = new_cases(chart, "seven", "6371bbb36ce3c39668b8e4b7e53c28da02fcf218cc4c3b38d759637ed0b4ed58")
+    assert len(seven) == 6
+    opening = [[12, 328, 1], [46, 179, 1]]
+    for name in ("direct", "later"):
+        row = seven[name]
+        assert row["grants"] == opening + [[5, 421, 1], [25, 222, 1]] * (name == "later")
+        assert C["entries"](chart, row["books"], 27)[:7] == [12, 46, -12, -44, 12, 44, -46]
+
+    def verify(cal, unit, books, i, j):
+        at12, at7 = split_readings(chart, books)
+        assert cal.implies(add(at12, unit, -(6+i)))
+        assert cal.implies(add(at7, unit, -(5+j)))
+
+    # The first eight need only the later response at 27. No test flight
+    # supplies a calibration equation, even for the final four comparisons.
+    trained = [*controls, seven["later"]["books"]]
+    cal, unit = calibrate(chart, homes, pulses, trained)
+    for key, row in changes.items():
+        i, j, _ = key.split("/")
+        verify(cal, unit, row["books"], int(i), int(j))
+
+    pair = new_cases(chart, "match", "976a480e2ac1e0e95a05ccedb8a7e199505eaabd534f494571dcdc218cf0aec6")
+    assert set(pair) == {"short", "long"}
+    assert pair["short"]["grants"] == [[54, 85, 1], [16, 173, 2]]
+    assert pair["long"]["grants"] == [[54, 85, 1], [16, 173, 1], [7, 199, 1]]
+    for row in pair.values():
+        assert C["entries"](chart, row["books"], 33)[:7] == [16, 54, -52, -16, 16, 52, -54]
+        trained.append(row["books"])
+    cal, unit = calibrate(chart, homes | {79}, pulses, trained)
+    route = json.loads((S["PEER"].parent / "forecast.json").read_text())["source"]
+    for i in (0, 1):
+        for when in ("early", "late"):
+            row = seven[f"{i}/{when}"]
+            books = S["check_launch"](chart, row, when, when == "early", 23+3*i, route)
+            assert C["entries"](chart, books, 16)[11:14] == [33, -7, 29]
+            verify(cal, unit, books, i, 2)
+    print("Twelve releases on disjoint panels: 6 or 7 U at 12 and 5, 6 or 7 U at 7 and 18.")
+
+
 def check():
     chart, homes, pulses, data, previous = S["inputs"]()
     counterexample(chart, data, previous)
     controls = calibration_books(chart, pulses)
-    compare(chart, homes | {94, 96, 98, 100}, pulses, controls, data["change"]["cases"])
+    area = homes | {94, 96, 98, 100}
+    compare(chart, area, pulses, controls, data["change"]["cases"])
+    whole_intervals(chart, area, pulses, controls, data["change"]["cases"])
     print("Both independent changes equal the measured return even with a separate first response.")
 
 

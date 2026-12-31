@@ -1,4 +1,6 @@
-# Two observers measure a change of one return
+# Comparing return intervals on two paths
+
+**Two sets of observers can compare whole intervals.** On twelve releases one group recovers six or seven returns at 12 and a second group recovers five, six or seven at 7 and 18. They use separate flight records and share a calibration. The intervals match in four releases. The [comparison](#2b--whole-intervals-from-separate-books) allows a different delay on the first response at each station.
 
 **Two detours change two clocks separately.** Observer 12 compares consecutive receipts from 27. Observer 16 compares consecutive receipts from 33. At each instrument the detour adds one measured return, even allowing a special delay on a station's first response. The observers need other stations' books and a repeatable local response for this comparison. In a separate race 16 alone distinguishes which of two replies arrives first.
 
@@ -79,6 +81,27 @@ The [last five controls](PEER_REPEAT_PLAN.md) change the first responses on both
 
 The final calculation uses 25 pulses and nine separate comparison releases. Keep the 26 homes within two contacts of 12, 16, 5, 0, 7 or 27, plus 94, 96, 98 and 100. Trace each of the eight flights separately with **no flight equations in the calibration**. Subtract the direct late result. Both paths give the table above. This establishes the changes on this instrument, with a special first response allowed. Dependence on the particular earlier doors or still longer history remains open. There is no independent physical clock conversion here.
 
+## 2b · Whole intervals from separate books
+
+Keep the first-response rule and the receiving intake. Measure the first-to-second receipt gap from 27 at 12. On the other path use the second-to-third gap from 16 at 7 and the first-to-second gap from 7 at 18. These last two trace the same circuit starting one passage apart. They give one comparison with 12.
+
+| First exit from 67 | First exit from 52 | At 12 | At 7 and 18 |
+|---:|---:|---:|---:|
+| 44 | 33 | 6U | 5U |
+| 44 | 35 | 6U | 6U |
+| 44 | 79 | 6U | 7U |
+| 94 | 33 | 7U | 5U |
+| 94 | 35 | 7U | 6U |
+| 94 | 79 | 7U | 7U |
+
+Each row holds for both triggers. As above, U is the gap between the second and third receipts from 5 at 12 on the original opening. The [reader](peer_response.py) restricts the flight books before tracing the paths. The first group can use 12, 27, 44, 67, 94, 69, 46, 71 and 31. The second can use 0, 7, 16, 18, 33, 52, 79 and 35. They need no common origin. Equality of the inferred lengths leaves the endpoints distinct.
+
+**Calibration at 27.** The [first plan](PEER_SEVEN_PLAN.md) predicted a comparison after inspecting the earlier eight releases. On two calibration releases 27 hears 12 and 46, pays 12 and 44, hears 12 and 44 and pays 46. Add only the release in which 5 and 25 have paid before responding. That one extra circuit fixes the whole interval at 12 on the earlier flights. The first two choices at 52 give five or six U on the other path.
+
+**Calibration at 33.** The four new flights send 52's first payment to 79. In all four, 16 hears 33, pays 7 and hears 29 as predicted. The first calculation missed two responses even after adding 79. We then planned [two separate releases](PEER_MATCH_PLAN.md). In both, 33 hears 16 and 54, pays 52 and 16, hears 16 and 52 and pays 54. Adding these two circuits and 79 to the calibration recovers seven U at 7 and 18. The four flights had already been seen when we designed this correction. None of the twelve flights enters the calibration.
+
+The comparison concerns the calibrated apparatus. Its repeatability rule still ignores which door a station last used. A test of dependence on that history would help distinguish detector handling from elapsed proper time.
+
 ## Replay
 
 Run the two readers with the standard library. The collector needs the native reference environment. Each command checks an existing archive.
@@ -94,4 +117,6 @@ python -IB peer_span.py race
 python -IB peer_span.py first
 python -IB peer_span.py loop
 python -IB peer_span.py repeat
+python -IB peer_span.py seven
+python -IB peer_span.py match
 ```
