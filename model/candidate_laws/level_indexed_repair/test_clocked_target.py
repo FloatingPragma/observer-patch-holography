@@ -43,6 +43,22 @@ def test_x_signed_response_after_paid_guide_turns():
     run_path(str(root / "switch_read.py"))["check"]()
 
 
+def test_x_comparing_unmarked_books_with_one_bit():
+    root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
+    lab = run_path(str(root / "joint_read.py"))
+    lab["check"]()
+    # Hide every later payment and swap just the count bit between
+    # the two cases with identical release books at T.
+    runs = lab["load"]()["1"]["panels"]["1/1"]["trials"]
+    for flip in (0, 1):
+        a, b = [lab["L"]["decode"](runs[f"33/{i}/plain/{flip}"]) for i in (0, 1)]
+        t = a[lab["T"]]
+        assert t == b[lab["T"]]
+        for j, books in enumerate((a, b)):
+            u = books[lab["U"]]
+            assert lab["compare"](t[:t.index(2)+1], u[:u.index(5)+1], flip) == 2+j
+
+
 def test_far_clock_on_x_with_two_replies():
     root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
     lab = run_path(str(root / "far_read.py"))

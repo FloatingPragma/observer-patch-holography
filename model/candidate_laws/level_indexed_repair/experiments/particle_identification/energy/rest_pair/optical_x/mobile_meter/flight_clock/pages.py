@@ -55,20 +55,25 @@ def release(parent, turns, mode, reverse, test):
     return dict(start=start, reply=reply, books=books)
 
 
+def guide(parent, extra, last):
+    lab, setup = F["panel"](parent, 2, extra)
+    if last:
+        before = lab.b.credit + lab.b.debit
+        commands = []
+        lab.face(Y, 32674305, commands)
+        lab.face(32674305, Y, commands)
+        setup.update(last=commands, records=lab.pages(before),
+                     opening=lab.price_state(sorted(ROSTER)))
+    return lab, setup
+
+
 def collect(width, sense, test):
     controls = ("flip",) if test else ("erase",)
     parent, ref = F["rig"](width, sense)
     trials = {}
     for extra in (0, 1):
         for last in (0, 1):
-            lab, setup = F["panel"](parent, 2, extra)
-            if last:
-                before = lab.b.credit + lab.b.debit
-                commands = []
-                lab.face(Y, 32674305, commands)
-                lab.face(32674305, Y, commands)
-                setup.update(last=commands, records=lab.pages(before),
-                             opening=lab.price_state(sorted(ROSTER)))
+            lab, setup = guide(parent, extra, last)
             rows = {}
             for turns in range(3):
                 rows[str(turns)] = {m: release(lab, turns, m, width == 9, test)

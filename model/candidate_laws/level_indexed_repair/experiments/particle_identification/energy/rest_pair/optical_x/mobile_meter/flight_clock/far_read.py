@@ -55,7 +55,7 @@ def report(first, pages, second=None):
     return count - 7
 
 
-def audit(opening, turns, mode, raw, budget=27, resident=0, shot=None):
+def audit(opening, turns, mode, raw, budget=27, resident=0, shot=None, reverse_t=False):
     """Follow issues and matched receipts in causal order, including first-page priority."""
     books = L["decode"](raw)
     stock = {int(u): n for u, (n, _) in opening.items()}
@@ -101,7 +101,8 @@ def audit(opening, turns, mode, raw, budget=27, resident=0, shot=None):
                     assert not rest or books[u][end] % 8 == adj(T).index(Y)
                     snapshots[T] = [books[u][:end+rest].hex(), pages[u].copy()]
             else:
-                p = sorted(adj(u), reverse=not (mode == "flip" and u == T))[slot-3]
+                flipped = (mode == "flip" or reverse_t) and u == T
+                p = sorted(adj(u), reverse=not flipped)[slot-3]
                 if not pending[p, u]:
                     continue
                 tag, copied, origins = pending[p, u].popleft()

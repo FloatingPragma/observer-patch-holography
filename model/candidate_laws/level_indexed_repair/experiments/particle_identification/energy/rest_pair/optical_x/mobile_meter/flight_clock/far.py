@@ -45,7 +45,7 @@ def rig(width, sense):
     return lab, ref
 
 
-def arm(parent, turns, resident, mode):
+def arm(parent, turns, resident, mode, budget=27):
     lab = clone(parent)
     for _ in range(turns):
         lab.funds(J, 1)
@@ -58,7 +58,7 @@ def arm(parent, turns, resident, mode):
     if mode in ("tag", "empty_tag"):
         lab.b.mask[lab.ids[GUIDE[2]]] = 1
     lab.funds(U, resident)
-    lab.funds(D, 27)
+    lab.funds(D, budget)
     for u in (GUIDE[1], CLOCK[1]):
         lab.funds(u, 1)
     b = lab.b

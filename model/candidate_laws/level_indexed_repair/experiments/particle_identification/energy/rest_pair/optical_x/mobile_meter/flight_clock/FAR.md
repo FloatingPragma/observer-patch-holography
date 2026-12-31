@@ -4,6 +4,8 @@
 
 This is a prepared bounded Level 202 measurement under level-indexed repair v0.1. The final law remains open. The six delays are differences from the shortest path on the [B calibration](README.md#from-bs-clock-to-the-arrival-order-at-t) **if** the specified payment delays repeat. Without that assumption U distinguishes six route classes and a blank. There is no common start date for D and X in the reading.
 
+[Two readers without marks](JOINT.md) recover all six classes and vacancy by comparing one bit at the first shared payment.
+
 ## 2a · What U can say on its own
 
 Begin with the [catch from 1940](SWITCH.md) in either optical direction. Use its two trigger payments at X. End the unused comparison arm at 32676871. On the guide, one switch gives 10, 12 or 16 payments from X to T. Two independent return trips, from 32670721 through 32676864 and from Y through 32674305, add two payments each. Use all twelve combinations. Ordinary service runs to settlement.
