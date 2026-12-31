@@ -1,6 +1,6 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
-**Returns from the same payer (OW-03, OW-26).** On bounded Level 202 [two observers](../experiments/particle_identification/duration/free_turns/PEER_CLOSE.md) saw the return on 80 releases and lost it on 16 diversions. Four preliminary trips cancel registration shifts that depend on the last 24 local payment entries. The duration ratio still depends on repeatable passage delays for each payer, home and next recipient. Proper time remains open.
+**Returns from the same payer (OW-03, OW-26).** On bounded Level 202 [two observers](../experiments/particle_identification/duration/free_turns/PEER_CLOSE.md) saw the return on 80 releases and lost it on 16 diversions. On 16 further releases, five receivers match their preceding 24 entries. Their intervals agree on a shared additive scale if the four intervening passage delays repeat on those histories. The values in clock units require a stronger rule. Proper time remains open.
 
 **Return intervals (OW-03, OW-26).** On bounded Level 202 [sixteen junctions](../experiments/particle_identification/duration/free_turns/PEER_ARC.md) transfer the calibration at 52 to the return at 215. With repeatable passage delays their two intervals on the shortest corrected route add to more than 22 increments. [Crossing two paths](../experiments/particle_identification/duration/free_turns/PEER_RING.md) puts the sum below 47. Supplied launch orders lower that limit to 27. The full return at 135 can still take arbitrarily long.
 

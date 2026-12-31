@@ -1,6 +1,6 @@
 # What time can a single free payment keep?
 
-**[Can we cancel a delay in the detector?](PEER_CLOSE.md)** Observers 135 and 215 finish on the same payers they started with. Four preliminary trips match their last 24 local entries at both ends. Two disjoint calibration samples predict the same duration for the two returns under a stronger rule for repeated delays. The previous interval at 135 ended earlier, on another payer.
+**[Can five observers agree on a return interval?](PEER_CLOSE.md)** Observers 135, 174, 219, 264 and 215 each finish on the payer they started with. Four preliminary trips match their last 24 local entries at both ends. If delays on the four links repeat on those histories, all five intervals agree on an additive scale. Putting numbers on them requires a stronger rule. The previous interval at 135 ended earlier, on another payer.
 
 **[How long are the two inner returns?](PEER_ARC.md)** On the shortest corrected work setting their sum lies strictly between 22 and 27 increments with repeatable delays and the supplied launch orders. [Without launch orders](PEER_RING.md) the sharp limits are 22 and 47. The full return has no finite upper limit. The earlier studies below give the limits on their own sets of releases.
 

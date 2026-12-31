@@ -64,7 +64,29 @@ On every [fifth release](peer_period.json.gz) the entire free journal equals the
 
 Allow an additive registration shift at each receipt. In a passage the correction is the shift at the end less the shift at the start. In every calibration circuit these terms cancel. Along a flight only the endpoint shifts survive. When the shift is a fixed function of the contact and the preceding 24 local entries, those two shifts agree at each of the two warmed detectors. Their ratio of durations is again one under the stated rule for passage delays. The other two detectors have no such guarantee.
 
-This test leaves room for a shift using the 25th entry, a counter that remembers earlier visits or a change in the passage delay itself. Equal registration shifts alone cannot establish proper time. An independent clock must distinguish changes in handling or travel from a change in rate at the detector. No conversion to rest mass follows.
+### Can the delays themselves depend on the last 24 entries?
+
+**Yes for agreement across five observers.** This further result came from inspecting the preliminary trips. It needs neither pulse sample. In each final flight the same payment sequence occurs twice.
+
+~~~text
+170 → 135 → 174 → 219 → 264 → 215
+~~~
+
+Each of the five receivers hears its indicated payer at entries one and seven of the final flight. At each home the preceding 24 entries match, including through the three intermediate homes. No reset transaction reaches them. The next issue also matches at each home. We checked both traversals in all 16 cases.
+
+Suppose receipt dates admit one additive comparison. On each of the four links between receivers, allow the delay from receipt to receipt to be any fixed function of the link, the two current contacts and the previous 24 payment entries at both ends. The functions can differ by link and by flight. Put no delay rule on the rest of the trip.
+
+For neighbours x and y, write t(x, i) for the date of the indicated receipt on traversal i. The arguments of that link's delay function agree, so
+
+\[
+ t(y,2)-t(x,2) = t(y,1)-t(x,1)
+ \quad\Longrightarrow\quad
+ t(y,2)-t(y,1) = t(x,2)-t(x,1).
+\]
+
+Applying this comparison four times gives equal return intervals at all five homes. It fixes no value in g. The numeric table still needs the stronger assumption above.
+
+A delay that uses the 25th entry can break the comparison. For example, shift the opening receipt at 135 by a small amount when the last 25 entries match its opening history. That history differs at the closing receipt. The previous flight orders survive for sufficiently small shifts. The delay changes on the first link by the difference in the two endpoint shifts. A changing rate or a counter that remembers earlier visits also remains possible. An independent clock must distinguish these alternatives before we can infer proper time. No conversion to rest mass follows.
 
 ## Replay
 

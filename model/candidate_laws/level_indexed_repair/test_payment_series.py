@@ -324,7 +324,13 @@ def test_paid_history_is_part_of_the_clock():
     period, chart = records("period")
     close, _ = records("close")
     for key, row in period.items():
-        for h in ("135", "215"):
+        back = paths(row, chart)
+        a, = back((170, 135, 1), (264, 215, 1))
+        b, = back((170, 135, 2), (264, 215, 2))
+        for path in (a, b):
+            assert [step[0][0] for step in path] == [135, 174, 219, 264]
+            assert [step[-1][0] for step in path] == [174, 219, 264, 215]
+        for h in ("135", "174", "219", "264", "215"):
             word = bytes.fromhex(row["paid"][h])
             for trip in row["history"]:
                 assert h not in trip["paid"]
@@ -333,16 +339,33 @@ def test_paid_history_is_part_of_the_clock():
             marks = [i for i, op in enumerate(tape) if op == tape[0]]
             assert marks == [0, 6]
             words = [word+tape[:i] for i in marks]
-            common = next(i for i, (x, y) in enumerate(zip(*map(reversed, words))) if x != y)
-            assert common == 24
+            assert words[0][-24:] == words[1][-24:]
+            if h in ("135", "215"):
+                assert words[0][-25] != words[1][-25]
+            if h == "135":
+                # A detector recognizing the full opening suffix can separate
+                # the readings with one more entry than the matched window.
+                flags = [w.endswith(words[0][-25:]) for w in words]
+                assert flags == [True, False]
+                # Apply the shift to one strict assignment of dates from the
+                # actual passages, leaving the other four receivers unchanged.
+                edges = read["K"]["edges"](chart, row)
+                ranks = read["P"]["ranks"](chart, row["books"], edges)
+                def span(p, u):
+                    return 16*(ranks[p, u, 2]-ranks[p, u, 1])
+
+                assert span(170, 135) == span(264, 215)
+                assert span(170, 135)+flags[1]-flags[0] < span(264, 215)
         assert close[key]["books"] == row["books"]
     k = "10/17/two"
-    for change in ("reset", "payment", "missing"):
+    for change in ("reset", "payment", "middle", "missing"):
         broken = deepcopy(period[k])
         if change == "reset":
             broken["history"][1]["paid"]["215"] = "04"
         elif change == "payment":
             broken["history"][2]["actions"][0][0][1] += 1
+        elif change == "middle":
+            broken["history"][0]["books"]["219"] = broken["history"][0]["books"]["174"]
         else:
             broken["history"].pop()
         with pytest.raises(AssertionError):

@@ -149,6 +149,29 @@ def compare(chart, samples, row, key, ref, original=None):
             assert cal.implies(A["add"](interval.copy(), unit, -number))
 
 
+def bridge(chart, row, prefix):
+    """Match both traversals, retaining the inputs to each local delay."""
+    chain = (170, 135, 174, 219, 264, 215)
+    trip = route(chart, row["books"])
+    crossings = [trip[i:i+len(chain)] for i in range(len(trip)-1)
+                 if trip[i:i+2] == list(chain[:2])]
+    assert crossings == [list(chain)]*2
+    for p, h in zip(chain, chain[1:]):
+        word = bytes.fromhex(row["books"][str(h)])
+        assert len(word) == 8
+        mark = 3+chart[h][1].index(p)
+        assert [i for i, op in enumerate(word) if op == mark] == [0, 6]
+        assert word[:2] == word[6:]
+        for cycle in row["history"]:
+            assert str(h) not in cycle["paid"]
+            assert bytes.fromhex(cycle["books"][str(h)]) == word[:6]
+        start = bytes.fromhex(prefix[str(h)])
+        end = start+word[:6]
+        assert start[-24:] == end[-24:]
+        if h in (135, 215):
+            assert start[-25:] != end[-25:]
+
+
 def warm_returns(chart, row, old):
     """Check all four preliminary trips and the full history on the last one."""
     assert all(row[k] == old[k] for k in ("fill", "paid", "actions", "books", "prefix"))
@@ -185,14 +208,7 @@ def warm_returns(chart, row, old):
         costs.append(len(cycle["actions"]))
     assert len(set(costs)) == 1
     assert row["grants"] == [[170, page, 1]]
-    for p, h in CONTACTS[:2]:
-        word = bytes.fromhex(row["books"][str(h)])
-        assert word[0] == word[6] == 3+chart[h][1].index(p)
-        assert all(bytes.fromhex(c["books"][str(h)]) == word[:6] for c in row["history"])
-        start = bytes.fromhex(prefix[str(h)])
-        end = start+word[:6]
-        assert start[-24:] == end[-24:]
-        assert start[-25:] != end[-25:]
+    bridge(chart, row, prefix)
     return sum(costs)
 
 
