@@ -4,6 +4,8 @@
 
 These are ordinary settlements of level-indexed repair v0.1. We chose the opening stock, the contacts to read and the clocks. The reference payments drive the devices. The final law, physical proper time and identification of a particle remain open.
 
+[Which grant moved the pulse?](source/README.md) · [Does the clock run faster?](source/RATES.md)
+
 ## 2a · A payment the clock predicts
 
 In the [last comparison](EXIT_PLAN.md) we kept two records out of the prediction. Observer 516 counts payments it makes to 541. Between each such payment and the next it asks whether 541 paid it back. Observer 530 does the same. In 144 successive intervals each should miss once. Use the same reference on the two books by matching their payments to one intake at 541.
