@@ -6,7 +6,7 @@ Seven observers then launch calls after local readings. They recover reciprocal 
 
 The [two-payer clock](pulses/README.md) goes further. It keeps the order of just two payers at 527, drops the dates and predicts which payments two other observers will miss while a third payer changes traffic.
 
-[Observer 408](crossing/README.md) can test two clocks on the same pair of events. Distant changes in funding move their counts in opposite directions. A separate [outlet count](crossing/OUTLETS.md) remains predictable on ordinary stock four.
+[Observer 408](crossing/README.md) can test two clocks on the same pair of events. Distant changes in funding move their counts in opposite directions. A separate [outlet count](crossing/OUTLETS.md) can be reconstructed to within five ticks on ordinary stock four, from surrounding records that include later ones.
 
 ## 2a · What the listeners see
 
