@@ -203,3 +203,81 @@ def test_static_lapse_and_inertial_motion_limits():
     for lower, printed in ((Fraction(1746, 1739), 17939), (713*b_rate/720, 17025),
                            (Fraction(213*431, 212*433), 2469)):
         assert printed < 200000*acosh(lower) < printed+1
+
+
+def test_integrated_signals_and_static_ranges():
+    lab = run_path(str(ECHOES / "trains.py"))
+    assert lab["check"]() == [
+        ((832, 793, 520), 2155, Fraction(8357, 10), i < 7) for i in range(8)
+    ] + [((832, 792, 520), 2155, Fraction(4178, 5), False)]
+    assert Fraction(2155*168, 433)-Fraction(8357, 10) == Fraction(1819, 4330)
+    regular, uneven = run_path(str(ECHOES / "spacing.py"))["check"]()
+    # Independent first arrivals from the spine. The two issues are the
+    # third and second respectively in their payers' triples.
+    assert regular[197][198] == Fraction(1, 2)+Fraction(4, 11)+Fraction(2, 1000)
+    assert regular[774][769] == Fraction(37, 100)+Fraction(4, 11)+Fraction(1, 1000)
+    assert uneven[197][198] == Fraction(872, 1000)
+    assert uneven[774][769] == Fraction(621, 1000)
+    assert Fraction(1, 4)+2*Fraction(5, 14) == Fraction(27, 28) > Fraction(8, 9)
+
+
+def test_delay_limits_by_eliminating_unknown_pulse_origins():
+    """Use the actual orders with no widths, coprimality or fitted phases."""
+    from itertools import combinations, permutations
+
+    lab = run_path(str(ECHOES / "trains.py"))
+    rows = lab["rows"]()
+    for u, spans in ((197, {198: 0, 220: Fraction(19, 20), 770: Fraction(4, 5)}),
+                     (774, {769: 0, 771: Fraction(1, 2), 773: Fraction(5, 4)})):
+        for exposures in ([rows[0]], [rows[1]], rows):
+            # Each edge bounds the difference of two free pulse origins
+            # strictly by cost + flag * D. Origin 0 stands for the gap marks.
+            costs = {}
+
+            def tighten(v, w, cost, flag):
+                if (v, w) not in costs or cost < costs[v, w][0]:
+                    costs[v, w] = (cost, flag)
+
+            for row in exposures:
+                assert lab["widths"](lab["predict"](row, u)[0]) == spans
+                seen = dict.fromkeys(spans, 0)
+                for i, gap in enumerate(lab["appointments"](row, u)[1][lab["ZERO"]:]):
+                    z = {v: seen[v]/lab["RATES"][u][v]-i for v in gap}
+                    for v in gap:
+                        tighten(v, 0, 1-z[v], 0)
+                        tighten(0, v, z[v], 1)
+                        seen[v] += 1
+                    for v, w in combinations(gap, 2):
+                        tighten(v, w, z[w]-z[v], 1)
+            limits = []
+            for n in range(2, 5):
+                for cycle in permutations((0, *spans), n):
+                    edges = list(zip(cycle, cycle[1:]+cycle[:1]))
+                    if all(edge in costs for edge in edges):
+                        c, count = zip(*(costs[edge] for edge in edges))
+                        limits.append(-sum(c)/sum(count))
+            assert max(limits) == Fraction(7 if len(exposures) == 2 else 3, 8)
+
+
+def test_three_direction_time_limit_and_clock_uncertainty():
+    lab = run_path(str(ECHOES / "bearings.py"))
+    planar, required, tilted = lab["check"]()
+    assert required == Fraction(2155*168, 433)**2
+    assert planar == Fraction(209384599, 300) and tilted == planar*Fraction(256, 255)
+    assert planar < required < planar*Fraction(1000, 999)**2 < tilted
+    # In the planar example the three directions sum to zero. Reconstruct
+    # the time and both spatial components at the upper corner directly.
+    u, v, w = top = [hi for _, hi in lab["bands"]((832, 793, 520))]
+    time = sum(top)/3
+    assert planar == time**2-(time-u)**2-(w-v)**2/3
+    # Positive signal weights give the supporting plane at that corner.
+    assert min(sum(top)-2*y for y in top) > 0
+    # The maximum need not be at a corner. Here the last projection can
+    # lie in the interior at y2=(y0+y1)/2.
+    for i in range(3):
+        gram = (Fraction(2), Fraction(1), Fraction(1))
+        limits = ((7, 9), (6, 8), (8, 10))
+        g = gram[i:]+gram[:i]
+        bounds = limits[i:]+limits[:i]
+        assert lab["ceiling"](g, bounds) == 72
+        assert max(lab["chord"](g, y) for y in product(*bounds)) < 72

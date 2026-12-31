@@ -4,6 +4,8 @@
 
 Both a moving clock in flat spacetime and free clocks in curved spacetime can realize the sampled order and these durations. A sideways release would distinguish predictions left open by the timing data. These are comparison models for [level-indexed repair v0.1](WINDING.md). The final law remains open.
 
+[Counting all the signals between these marks](TRAINS.md) tests a way around missing rapid motion.
+
 ## 2b · Compare elapsed times without synchronizing clocks
 
 The ordinary [order test](WINDING.md) puts both sets of marks on a single increasing scale. Proper time along a path poses a different question. A journey between two marks of 197 can pass through an interval on 774's path if matched chains connect both ends in the right order. The trip can then accumulate at least the proper time of that enclosed interval. This uses only causal connections and nonnegative time on the connecting legs.
