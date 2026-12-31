@@ -73,4 +73,6 @@ Thus as \(N/s\) grows, each arm separately provides a nonvanishing phase compari
 
 For the first-site charge \(x=p\), every successive spine ratio is below \(1/2\). Beyond spine position \(r\ge2\) the total weight, including the attached leaves, is at most \((4/3)2^{-r}\). Each omitted door correction has magnitude at most \(3x_u\) using the integer exit convention in the conservation proof. Each omitted outward term costs at most the receiving site's weight. If a complete report is available, discarding the tail including transfers into it changes the phase by at most \((16/3)2^{-r}\) cycles in circular distance. This is a precision bound for a truncated reading. It does not make an unsuccessful full match a success.
 
+The [three individual receipts](INTAKE.md) distinguish the input weights even when the fractional phases agree at complete turns.
+
 Run `python -IB cut_settle.py` for the native replay and `python -IBS cut_clock.py` for the comparison and its controls.

@@ -115,10 +115,15 @@ def phase(near, x, report, complete):
     return value % 1
 
 
-def reports(row):
+def devices(row):
     arms = {520: {273, 520, 609, 560, 567}, 524: {275, 524, 537, 542, 541}}
     if not row["straight"]:
         arms[524].update((514, 516))
+    return arms
+
+
+def reports(row):
+    arms = devices(row)
     sent, calls = match(row, arms[520] | arms[524])
     read, rates = {}, []
     for root, first in ((520, 273), (524, 275)):

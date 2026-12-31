@@ -488,3 +488,62 @@ def test_cut_weights_and_availability():
             assert 1/(3-alpha) < alpha and alpha/(1-alpha) < Fraction(619, 1000)
             assert 1/(3-y) < z and 1/(Fraction(8, 3)-z) < y
             assert (1+z*(1+4*y/3)/(1-z*y))/(3-z) < Fraction(670, 1000)
+
+
+def test_phases_inside_a_funded_turn():
+    lab = run_path(str(ECHOES / "intake.py"))
+    for row in lab["C"]["rows"]():
+        counts, common = lab["compare"](row)
+        assert len(common) == (0 if row["straight"] else 27)
+        for root, summaries in counts.items():
+            branched = root == 524 and not row["straight"]
+            order = (273, 527, 609) if root == 520 else (275, 527, 537)
+            n, d = (41, 107) if branched else (55, 144)
+            assert len(summaries) == 1
+            ((observed, phases, paid), count), = summaries.items()
+            assert count == (212 if root == 520 else 148 if branched else 178)
+            step = -1 if row["reverse"] else 1
+            assert observed == order[::step]
+            # Exterior flux from each subtree. The tail has the balance
+            # after excluding the collector, first working site and root.
+            a, b = Fraction(n, d), Fraction(3*n-d, d)
+            left = (a, b, 1-2*a-b)
+            right = (b, 3*b, 1-5*b)
+            assert paid == (left[::step], right[::step])
+            assert a*right[1]-b*right[0] == b > 0
+            assert tuple(3*x-y for x, y in zip(left, right)) == (1, 0, 0)
+            for advances, inputs in zip(phases, paid):
+                assert tuple((1-f) % 1 for f in inputs) == advances
+                assert lab["shortest_arc"](advances) == b
+
+
+def test_minimum_winding_from_two_independent_lift_indices():
+    lab = run_path(str(ECHOES / "intake.py"))
+    rates = (Fraction(55, 144), Fraction(7, 48), Fraction(41, 107), Fraction(16, 107))
+    period = 144*107
+    for positive, optimum in ((False, Fraction(56694, 107)), (True, Fraction(64965, 107))):
+        worst, lifted, slots = lab["best_lifts"](rates, positive)
+        assert max(map(abs, lifted)) == worst == optimum < 608
+        assert min(slots) > 0 and sum(slots) == 1
+        for f, h in zip(rates, lifted):
+            assert h % 1 == f and (not positive or h > 0)
+            for s, c in zip(slots, (-1, -3, 5)):
+                assert (h*s-c*f) % 1 == 0
+
+        # Independently search over the first-site lifts, not over divisors.
+        # The first slot forces g > period/2. Hence 3h_first-h_root,
+        # an integer multiple of g of magnitude < 4*608, must vanish.
+        # A better solution would have |h_first| < 608/3 on both arms.
+        choices = range(0 if positive else -204, 204)
+        for i, j in product(choices, repeat=2):
+            a, b = 55+144*i, 41+107*j
+            g = gcd(a, b)
+            if 2*g <= period:
+                continue
+            # For these two primitive rates all solutions for the
+            # individual slots differ by period/g. Test the first
+            # positive representative and the time left for the last.
+            t1 = -g+(g//period+1)*period
+            t2 = -3*g+(3*g//period+1)*period
+            if t1+t2 < g:
+                assert 3*max(Fraction(abs(a), 144), Fraction(abs(b), 107)) >= worst
