@@ -77,6 +77,8 @@ What can a station learn from one receipt, and what does a meter change?
 
 Each clock is an observer’s own count of receipts. Which comparisons between clocks hold?
 
+[An interval comparison](experiments/interval_balance/README.md) starts two payments together. One observer sees which arrives first or receives both before paying again. A second observer reads the result on a single payment. On a prepared Level 202 sphere, comparing 80 adjustable delays constrains their sums under explicit timing assumptions. The comparison leaves proper time open. [An earlier payment](experiments/interval_balance/PASSAGES.md) changes the reading after the unit has gone. A preset door and a misplaced unit test what the observer can infer about its cause.
+
 | Experiment | Reading to reproduce |
 | --- | --- |
 | [Paired clock readings](experiments/paired_ticks/README.md) | Two stations distinguish journeys with the same local exchanges. The twelve enrolled clocks require a relative Lorentz factor above 43 in a flat 3+1 chart if each keeps a steady rate. |
