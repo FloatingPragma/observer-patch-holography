@@ -24,10 +24,11 @@ def wait_for(b, start, pair, reverse):
     return Q["words"](b, start)
 
 
-def run(bank, aim, when, reverse):
+def run(bank, aim, when, reverse, extra=()):
     # As in payer_launch, reserve unused space for the parked deliveries.
-    b = Q["reserve"](bank, {12: 4, 46: 2, 69: 2, 44: 2, 16: 3})
-    paid, actions = S["turn"](b, ((12, 27), (46, 27), (69, 44), (44, aim)))
+    reserve = {12: 4, 46: 2, 69: 2, 44: 2, 16: 3} | {u: 2 for u, _ in extra}
+    b = Q["reserve"](bank, reserve)
+    paid, actions = S["turn"](b, ((12, 27), (46, 27), (69, 44), (44, aim), *extra))
     assert np.array_equal(b.stock[:b.a.sink], bank.stock[:b.a.sink])
     cut = b.credit + b.debit
     grants = [Q["admit"](b, u, 1) for u in (12, 46)]
@@ -39,31 +40,46 @@ def run(bank, aim, when, reverse):
     return dict(paid=paid, actions=actions, grants=grants, prefix=prefix, books=Q["words"](b, cut))
 
 
-def acquire():
-    cases = {}
-    for bank, reverse in S["openings"]():
+def settings(change):
+    if change:
+        for i in (0, 1):
+            for j in (0, 1):
+                extra = ((67, 94 if i else 44), (94, 67), (52, 35 if j else 33), (35, 52))
+                for when in TRIGGERS:
+                    yield f"{i}/{j}/{when}", 67, when, extra
+    else:
         for aim in (27, 69, 67):
             for when in ("off", "opening", "early", "late"):
-                case = run(bank, aim, when, reverse)
-                assert cases.setdefault(f"{aim}/{when}", case) == case
+                yield f"{aim}/{when}", aim, when, ()
+
+
+def acquire(change):
+    cases = {}
+    for bank, reverse in S["openings"]():
+        for name, aim, when, extra in settings(change):
+            case = run(bank, aim, when, reverse, extra)
+            assert cases.setdefault(name, case) == case
     seen = {u for row in cases.values() for k in ("paid", "books") for u in row[k]}
     chart = {u: [bank.near[int(u)].tolist(), bank.priority[int(u)].tolist()] for u in seen}
     return dict(cases=cases, chart=chart, sink=bank.a.sink)
 
 
-def pulses():
-    collect = run_path(str(HERE / "payer_pulses.py"))["collect"]
-    return collect((7, 16, 18, 0, 29, 33, 52, 54))
-
-
 if __name__ == "__main__":
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"], ["pulses"], ["pulses", "--record"]):
-        raise SystemExit("Enable assertions. Optional arguments are pulses and --record.")
-    calibration = "pulses" in sys.argv
-    data = pulses() if calibration else acquire()
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("stage", choices=("span", "unit", "change", "extra"))
+    parser.add_argument("--record", action="store_true", help="Create a missing comparison archive.")
+    args = parser.parse_args()
+    if not __debug__:
+        raise SystemExit("Enable assertions.")
+    if args.stage in ("unit", "extra"):
+        collect = run_path(str(HERE / "payer_pulses.py"))["collect"]
+        data = collect((7, 16, 18, 0, 29, 33, 52, 54) if args.stage == "unit" else (44, 67, 94, 35, 25, 42))
+    else:
+        data = acquire(args.stage == "change")
     raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
-    path = HERE / ("peer_unit.json.gz" if calibration else "peer_span.json.gz")
-    if "--record" in sys.argv:
+    path = HERE / f"peer_{args.stage}.json.gz"
+    if args.record:
         with path.open("xb") as f:
             f.write(gzip.compress(raw, mtime=0))
     assert gzip.decompress(path.read_bytes()) == raw
