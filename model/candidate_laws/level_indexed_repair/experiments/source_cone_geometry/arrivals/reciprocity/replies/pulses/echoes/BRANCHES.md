@@ -28,6 +28,8 @@ Take one window ending at triple 440. The predicted frequencies are the fraction
 
 The unreduced denominators are the registered window lengths. Every predicted next bit for 500 further appointments agreed on all four lines in all four settlements. This checks 8,000 individual bits, many from overlapping windows. It checks periodicity on those windows only.
 
+The [single comparison](CUT.md) uses the internal issue doors and outward payments to recover a phase even without a Fourier window. Its signal survives in the ideal family under the stated supply conditions.
+
 ## 2b · Withhold the interval
 
 Given the quotient of the new coefficient by the reference coefficient, find the displacement modulo the reduced denominator. The two residues select one displacement modulo the least common multiple. Give the decoder neither the appointment number nor an external clock. Score the smallest nonnegative answer against intervals 1 through 500.

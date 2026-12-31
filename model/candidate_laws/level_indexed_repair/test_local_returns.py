@@ -425,3 +425,66 @@ def test_common_continuous_time_bound():
     lifts = tuple(a+(-int(a*period)*pow(period, -1, 101)) % 101 for a in f)
     assert prod((x*offset).denominator for x in lifts) == 1
     assert all((x-y).denominator == 1 for x, y in zip(lifts, f))
+
+
+def test_synchronized_phases_with_missing_payments():
+    lab = run_path(str(ECHOES / "cut_clock.py"))
+    for row in lab["rows"]():
+        read, rates = lab["reports"](row)
+        summary = lab["check"](read, rates)
+        four = lab["short_clock"](read, rates)
+        three = lab["short_clock"](read, rates, 3)
+        if row["straight"]:
+            assert summary == ((212, 343, 344, 91), (103, 2106, 0, 288, 107, 107))
+            assert four == {"wrong": 500}
+            assert three == {"wrong": 482, "refused": 18}
+        else:
+            assert summary == ((275, 280, 251, 184), (103, 2050, 0, 388, 146, 0))
+            assert four == {"correct": 500}
+            assert three == {"correct": 481, "refused": 19}
+        # Verify the increments against the frequency from the exterior
+        # receiver's word, including cases before the reference.
+        signals = lab["B"]["signals"](row)
+        for k, book in enumerate(read.values()):
+            for j in (0, 1):
+                line = signals[k+2*(1-j)]
+                f = rates[2*k+j]
+                p = 321 if k and not row["straight"] else 144
+                assert f == Fraction(sum(line[440-p:440]), p)
+                prev = None
+                for t in book:
+                    if prev is not None:
+                        # Each whole payment drops out modulo one turn.
+                        assert (book[t][j]-book[prev][j]+f*(t-prev)) % 1 == 0
+                    prev = t
+
+
+def test_cut_weights_and_availability():
+    lab = run_path(str(ECHOES / "cut_clock.py"))
+    for leaf in (False, True):
+        for d in (2, 3, 5, 12, 24):
+            edges = [(i, i+1) for i in range(1, d)]
+            if leaf:
+                edges += [(i, -i) for i in range(3, d+1, 2)]
+            nodes = set().union(*edges)
+            neighbours = {u: {v for x, y in edges for v in (x, y)
+                              if u in (x, y) and v != u} for u in nodes}
+            # Root at 2 so that site 1 is at the far end of an edge.
+            todo, children = [2], {}
+            for u in todo:
+                children[u] = neighbours[u]-set(todo)
+                todo.extend(sorted(children[u]))
+            for i in nodes:
+                x = lab["weights"](children, i)
+                assert min(x.values()) > 0 and sum(x.values()) <= 2
+                for v in nodes:
+                    assert 3*x[v]-sum(x[w] for w in neighbours[v]) == (v == i)
+                if i == 1:
+                    assert sum(x.values()) < Fraction(67, 100)
+                    for r in range(2, d+1):
+                        assert sum(x[j] for j in nodes if abs(j) > r) <= Fraction(4, 3*2**r)
+            # Directly bound the weights by a rational supersolution.
+            alpha, z, y = Fraction(382, 1000), Fraction(39053, 100000), Fraction(43935, 100000)
+            assert 1/(3-alpha) < alpha and alpha/(1-alpha) < Fraction(619, 1000)
+            assert 1/(3-y) < z and 1/(Fraction(8, 3)-z) < y
+            assert (1+z*(1+4*y/3)/(1-z*y))/(3-z) < Fraction(670, 1000)
