@@ -3,7 +3,7 @@
 from collections import Counter, defaultdict
 
 
-def ranks(chart, books, panel):
+def ranks(chart, books, panel, *, after=()):
     """Integer labels for matched deliveries, built from local order only.
 
     Even labels place a payment at an odd receiver. Use only certified
@@ -41,6 +41,10 @@ def ranks(chart, books, panel):
         graph[a].append((b, 1))
         graph[b].append((a, -1))
 
+    # The controller may require a particular receipt before an issue.
+    # Place the issue in a later window than the triggering receipt.
+    for trigger, delivery in after:
+        waits.append((trigger, delivery, 2 if parity[delivery] == parity[trigger] else 1))
     root, q = {}, {}
     for e in parity:
         if e in root:

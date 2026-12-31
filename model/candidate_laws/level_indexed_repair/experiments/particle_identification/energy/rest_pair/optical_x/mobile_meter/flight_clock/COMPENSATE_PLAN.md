@@ -1,0 +1,9 @@
+# Does compensating the first payment restore the rate comparison?
+
+The [extra grant](RATE_PLAN.md) changed the contact pattern at D. With T and U withheld, all flights that started H full lost the comparison across the tenth and eleventh receipts from D. Yet the joint reader still classified the route. The payment rule suggests a specific correction on this same level-indexed repair v0.1 apparatus. The final law remains open.
+
+**1 · Compensate a full receiver.** H normally keeps the first credit from D. When H starts full, the first credit already funds an issue. Set its door one position back by paying two turns, with both payouts retired before launch. The first credit should now send a payment to 33360921 and leave H facing its usual door for credit two. H's subsequent output would agree with the empty case if that extra payment caused no feedback. No claim about its return is assumed. Also test the other possible door, one paid turn forward, preserving the same opening balances. Use no intervention on the free release.
+
+**2a · Test before extending the calibration.** Repeat the whole two-budget test at 25 and 28 with these two new doors, both widths, opposite scans, both optical senses, both priorities and all live and vacant settings. Predict the same first reply counts and guide readings for the backward setting. Compare the entire U and T books, including any late changes, with the empty-H controls. Retain all errors.
+
+**2b · Independent comparison.** Freeze the eight purchases and the return at H. At the backward setting predict that the previous two blind comparisons work again, including all three consecutive spans at all three neighbours without either detector book. Keep the forward setting as a control with no rate forecast. Never supply a duration for an uninterrupted sequence of six issues. Check separately whether revealing the detector books changes what follows from the records.

@@ -11,10 +11,10 @@ HERE = Path(__file__).resolve().parent
 S = run_path(str(HERE / "source_race.py"))
 
 
-def collect():
+def collect(buyers=(5, 46)):
     records = {}
     for bank, reverse in S["openings"]():
-        for u in (5, 46):
+        for u in buyers:
             end, books, amounts = S["spend"](bank, {u: 97}, reverse)
             cut = int(bank.credit[u]+bank.debit[u])
             assert amounts == {str(u): 97} and end.settled

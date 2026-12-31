@@ -1,0 +1,9 @@
+# Can a second source check the clock during the same optical release?
+
+On the [corrected guide](RATE.md), D drives U, H and I. Give L (33360919) its own budget. It faces I (33360914) and also pays W (33360912) and V (33360916). Predict the following on the bounded Level 202 level-indexed repair v0.1 patch. The final law remains open.
+
+**1 · Independent funding.** Keep the corrected H and K preparation, both optical senses, all twelve guides with and without X, both T priorities, opposite scans and both widths. Cross 25 and 28 extra payments at D with initial holdings 25 and 28 at the otherwise empty L. Keep both hands. Require settlement without a boundary payment. Through the first eight outgoing triples each payer can cover every payment even if it receives nothing. Check this from each opening and its signed issues. The clocks can interact. This is independence of the opening budgets.
+
+**2a · Test before using any durations.** Predict that the first sixteen receipts from these two sources at I alternate D then L eight times, reversing on an independent reversal of I's priority. Other payers do not count. Test the frozen [two-book reader](JOINT.md) and the [first T reply counts](RATE.md) on every setting. Predict both survive, including the empty launch. Compare to the no-extra-funding runs. Check each contact on both books and retain all failures.
+
+**2b · Test of the rate.** Hide T's book. Freeze the calibration allowing for the [receiving intake](RATE.md). Test whether the fourth-to-fifth intervals at U and H from D, and at W and V from L, all equal the same R. Test the same wait at U from its first T reply to the twelfth D receipt. For the rate test use ordinary I priority only. A missing comparison leaves the interval open. Keep that outcome separate from a wrong prediction. No registration order or alternation establishes proper time.

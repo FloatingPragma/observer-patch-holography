@@ -69,10 +69,15 @@ def bursts():
             yield f"{stem}/{hand}", {**placed, s: (4, hand)}
 
 
-def releases(radius, reverse, settings):
+def releases(radius, reverse, settings, *, reverse_at=None):
     base = P.native_map(collar(radius))
     names = {2*j+i: 2*h+i for j, h in enumerate(base.names) for i in (0, 1)}
     ids = {h: j for j, h in names.items()}
+    if reverse_at is not None:
+        priority = base.priority.copy()
+        i = ids[reverse_at]
+        priority[i] = priority[i, ::-1].copy()
+        base = replace(base, priority=priority)
     for key, placed in settings:
         stock = np.zeros_like(base.stock)
         hand = base.hand.copy()
@@ -89,16 +94,16 @@ def releases(radius, reverse, settings):
             order = [names.get(int(v), -1) for v in base.priority[j]]
             # Even a silent truncated edge could change a payer's slot.
             assert ports == [-1 if P.drain(v // 2) else v for v in P.chart(u)]
-            assert order == sorted(ports, reverse=True)
+            assert order == sorted(ports, reverse=(u != reverse_at))
             chart[str(u)] = [ports, order]
             books[str(u)] = run.words(j).tobytes().hex()
         yield key, chart, books
 
 
-def collect(settings):
+def collect(settings, *, reverse_at=None):
     chart, pulses = {}, {}
     for radius, reverse in ((24, False), (26, True)):
-        for key, local, books in releases(radius, reverse, settings()):
+        for key, local, books in releases(radius, reverse, settings(), reverse_at=reverse_at):
             for u, pair in local.items():
                 assert chart.setdefault(u, pair) == pair
             assert pulses.setdefault(key, books) == books
