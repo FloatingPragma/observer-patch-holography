@@ -4,7 +4,7 @@
 
 These are ordinary settlements of level-indexed repair v0.1. We chose the opening stock, the contacts to read and the clocks. The reference payments drive the devices. The final law, physical proper time and identification of a particle remain open.
 
-[Which grant moved the pulse?](source/README.md) · [Does the clock run faster?](source/RATES.md)
+[Which grant moved the pulse?](source/README.md) · [Does the clock run faster?](source/RATES.md) · [Can two clocks tell a late reply from a rate change?](echoes/README.md)
 
 ## 2a · A payment the clock predicts
 

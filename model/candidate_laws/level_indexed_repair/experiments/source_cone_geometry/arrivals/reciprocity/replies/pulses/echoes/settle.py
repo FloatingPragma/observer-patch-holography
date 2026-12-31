@@ -35,10 +35,29 @@ def budget(a, drop):
     return stock
 
 
+def shortest(a):
+    """Check that the archive contains every route tying the fastest contact path."""
+    start, finish = G["ENDS"]
+    for u, neighbours in enumerate(a.near):
+        if not a.active[u]:
+            continue
+        for v in neighbours:
+            if v != a.sink:
+                assert a.active[v] and u in a.near[v]
+                assert u % 2 != v % 2
+    paths = {(start,)}
+    for _ in range(len(G["MAIN"])-1):
+        assert all(p[-1] != finish for p in paths)
+        paths = {p+(int(v),) for p in paths for v in a.near[p[-1]]
+                 if v != a.sink and v not in p}
+    assert {p for p in paths if p[-1] == finish} == {G["MAIN"]}
+
+
 def capture():
     for seed in G["SEEDS"]:
         for flip in (False, True):
             a = A["prepare"](level=3, placement=1, seed=seed, stock=4, reverse_priority=flip)
+            shortest(a)
             contacts = {h: [a.near[h].tolist(), a.priority[h].tolist()]
                         for h in G["SITES"] | G["SUPPLY"]}
             trials = []
