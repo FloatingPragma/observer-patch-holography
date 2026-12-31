@@ -1,7 +1,8 @@
 """Cross-check interval transfer and the geometry control from local reply marks."""
 
 from collections import Counter
-from itertools import combinations
+from fractions import Fraction
+from itertools import combinations, product
 from pathlib import Path
 from runpy import run_path
 
@@ -160,3 +161,86 @@ def test_ordinary_stock_does_not_transfer_the_calibration():
         238: dict(windows=66108),
         246: dict(windows=64188),
     }
+
+
+def test_hidden_outlet_readings_and_clock_errors():
+    reader = run_path(str(HERE / "crossing/read.py"))
+    scores, changes, errors = reader["check"]()
+    assert scores == {
+        "unbracketed": 8, "readings": 3668, "exact brackets": 2540,
+        "third fails": 1980, "third anchor": 8,
+        ("blind", 2): 328, ("blind", 3): 1672, ("blind", 4): 896, ("blind", 5): 772,
+        ("calibrated", 0): 266, ("calibrated", 1): 1734,
+        ("calibrated", 2): 1292, ("calibrated", 3): 376,
+    }
+    assert changes == [[257, 258]]*2 + [[258, 257]]*2 + [[258, 258]]*4
+    assert errors == [(24, Fraction(605, 213), Fraction(4340, 1149)),
+                      (84, Fraction(250, 151), Fraction(20345, 1593))]
+
+
+def test_two_intervals_certify_the_best_rate_without_the_optimizer():
+    reader = run_path(str(HERE / "crossing/read.py"))
+    row = reader["load"]("crossing")[3]
+    assert row["seed"] == 42049 and row["reverse"]
+    _, priority, words = row["books"]["408"]
+    counts = Counter()
+    marks = []
+    for value in bytes.fromhex(words):
+        if (value & 7) >= 3:
+            payer = priority[(value & 7)-3]
+            counts[payer] += 1
+            if payer == 397:
+                marks.append((counts[387], counts[415]))
+    assert [marks[i-1] for i in (1, 122, 321)] == [(0, 1), (121, 122), (312, 328)]
+    # At t=109/213 the two opposing inequalities coincide. Verify all
+    # other intervals too, allowing neither a different rate nor a phase.
+    assert 242*109-121*213 == 206*213-397*109 == 605
+    assert max(abs(104*(d-b)-109*(c-a))
+               for (a, b), (c, d) in combinations(marks, 2)) == 605
+
+
+def test_rate_on_short_words_against_all_pair_constraints():
+    solver = run_path(str(HERE / "crossing/conversion.py"))
+    for steps in product(((0, 0), (0, 2), (3, 0), (1, 1), (2, 1)), repeat=4):
+        points = [(0, 0)]
+        for a, b in steps:
+            n, y = points[-1]
+            points.append((n+a+b, y+b))
+        n, y = points[-1]
+        if y in (0, n):
+            continue
+        # Every nonempty interval bounds the allowable rate from both sides.
+        intervals = [(m-n, z-y) for (n, y), (m, z) in combinations(points, 2) if m > n]
+        expected = max(Fraction(b*m-c*n, m+n)
+                       for (n, b), (m, c) in product(intervals, repeat=2))
+        t, e, _, _ = solver["fit"](points)
+        assert e == expected and all(abs(b-n*t) <= e for n, b in intervals)
+
+
+def test_distant_arms_by_ticket_alone():
+    reader = run_path(str(HERE / "crossing/read.py"))
+    row = reader["load"]("rates")[0]
+    assert row["seed"] == 46021 and not row["reverse"]
+    for tag, expected in (("0/-1", (815, 862)), ("0/1", (827, 850))):
+        arm = row["arms"][tag]
+        paid = Counter()
+        for value in bytes.fromhex(arm["words"]["408"]):
+            if (value & 7) >= 3:
+                paid[row["roster"]["408"][1][(value & 7)-3]] += 1
+            if paid[415] == 859:
+                break
+        assert sum(paid.values()) == 2537
+        assert (paid[387]-1, paid[397]) == expected
+
+
+def test_collector_pair_for_every_possible_short_visit():
+    # The extra hand is on door 1. Remove only that collector contact.
+    for available in range(7):
+        a, b = min(available, 3), min(available+1, 3)
+        left = {(2+j) % 3 for j in range(a)}
+        right = {(1+j) % 3 for j in range(b)}
+        assert left-{1} == right-{1}
+        if a < 3:
+            assert b == a+1 and (2+a) % 3 == (1+b) % 3
+        else:
+            assert b == a and left == right == {0, 1, 2}
