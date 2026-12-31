@@ -59,6 +59,39 @@ def test_x_comparing_unmarked_books_with_one_bit():
             assert lab["compare"](t[:t.index(2)+1], u[:u.index(5)+1], flip) == 2+j
 
 
+def test_x_rate_and_the_return_that_hides_a_guide():
+    root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
+    study = run_path(str(root / "rate_context.py"))
+    lab = study["R"]
+    lab["check"]()
+    study["check"]()
+    t, u = map(str, (lab["T"], lab["U"]))
+    for name in ("compensate", "divert"):
+        panels = lab["load"](name)["1"]["panels"]
+        for flip in range(2):
+            key = f"{3 if name == 'compensate' else 4}/25/2/"
+            live = panels["1/1"]["trials"][key+f"plain/{flip}"]
+            blank = panels["0/0"]["trials"][key+f"vacant/{flip}"]
+            # In both configurations U reports the same prefix at its
+            # first reply. In only one does T lose the whole distinction.
+            def first(books):
+                word = bytes.fromhex(books[u])
+                return word[:word.index(5)+1]
+
+            assert first(live) == first(blank)
+            assert (live[t] == blank[t]) == (name == "compensate")
+
+    # The graph comparison must work with both detector words removed.
+    base = lab["load"]("rate")
+    chart, homes, cal, unit = lab["train"](base["training"])
+    hidden = {k: v for k, v in live.items() if k not in (u, t)}
+    graph = lab["view"](chart, homes, hidden, set())
+    assert lab["check_gap"](graph, cal, unit, lab["U"], 10) == "+"
+    del hidden[str(lab["D"])]
+    graph = lab["view"](chart, homes, hidden, set())
+    assert lab["check_gap"](graph, cal, unit, lab["U"], 10) == "."
+
+
 def test_far_clock_on_x_with_two_replies():
     root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
     lab = run_path(str(root / "far_read.py"))
