@@ -66,6 +66,42 @@ def test_pulse_calibration_on_the_same_purchase():
             lab["independent"](chart, cases | {"0/0/0/0": cases[bad]})
 
 
+def test_extreme_pulse_gaps_keep_the_same_transfer_delay():
+    """Evaluate two extreme gap ratios directly in a four-grant meeting."""
+    lab = run_path(str(HERE.parents[3] / "duration/free_turns/peer_pulse_read.py"))
+    chart, *_ = lab["Z"]["inputs"]()
+    cases = lab["P"]["new_cases"](chart, "common", lab["COMMON"])
+    factor = 10**6
+    for index, n in (("0/0/1/1", 2), ("8/3/1/1", 13)):
+        row = cases[index]
+        panel = lab["K"]["edges"](chart, row)
+        rank = lab["P"]["ranks"](chart, row["books"], panel)
+        lengthen, compress = lab["pulse_slopes"](rank, 4, True)
+        words = list(lab["K"]["entries"](chart, row["books"]))
+        # Assign offsets within ties separately on each purchase.
+        offset = dict.fromkeys(rank, 0)
+        for _ in range(len(rank)):
+            changed = False
+            for word in words:
+                for (a, _), (b, _) in zip(word, word[1:]):
+                    if rank[a] == rank[b] and offset[b] <= offset[a]:
+                        offset[b] = offset[a] + 1
+                        changed = True
+            if not changed:
+                break
+        assert max(offset.values()) < 500
+        for direction, p, q in ((lengthen, factor, 1), (compress, 1, factor)):
+            scale = (factor-1)*(2000 if p > 1 else 1000)
+            date = {a: 1000*k + offset[a] + scale*direction[a] for a, k in rank.items()}
+            for word in words:
+                stamps = [date[e]-500*issue for e, issue in word]
+                assert all(a < b for a, b in zip(stamps, stamps[1:]))
+            # Measure both gaps directly on the receipts, including handling.
+            work = date[lab["Y"]] - date[lab["X"]]
+            gap = date[lab["THIRD"]] - date[lab["SECOND"]]
+            assert gap*q*n == work*p
+
+
 def test_untriggered_clock_and_drift():
     """Trace both payments forward. Check the cancellation on the raw paths."""
     from collections import Counter

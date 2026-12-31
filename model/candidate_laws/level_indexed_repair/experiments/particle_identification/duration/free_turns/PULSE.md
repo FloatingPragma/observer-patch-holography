@@ -62,15 +62,25 @@ In the four-grant meetings let F be the date of the second receipt at 178 from 2
 g=W+(F_3-F_2)+(R'_3-R'_2).
 \]
 
-The first correction compares how the two branches start. The last compares how 178 and 139 respond. If the total correction is bounded by b, then \(|W-g|\le b\). Each correction alone can change the answer. Here are possible dates in a common arbitrary unit with \(g=2000\). Each row works for all 44 pairs.
+The first correction compares how the two branches start. The last compares how 178 and 139 respond. If the total correction is bounded by b, then \(|W-g|\le b\). Each correction alone can change the answer.
 
-| Dating | Change in F | W | Change in R' |
-|---|---:|---:|---:|
-| Equal offsets | 0 | 2000 | 0 |
-| Register the second credit earlier | −490 | 2490 | 0 |
-| Register the third credit earlier | 0 | 1510 | 490 |
+**Every positive value of W/g fits these comparisons.** This includes the earlier 83 releases and the 275 tests, with one transit delay on every contact. Here is a construction. Dates only witness compatibility with the records.
 
-**Check against all the books.** Use the [same construction of ordered dates](PEER_CROSS.md#how-much-of-the-interval-is-travel) for the 83 earlier releases and the 275 tests. Distinguish the issuing order at the funded 221 from the earlier fork when assigning heights. At ties the longest chain now has three steps. Give a receipt of rank k and height h the date \(1000k+h\). In the second and third examples advance the indicated receipt from 221 by 490 only where 178 started by hearing 221 and paying 225. In each example put every issue 500 before its receipt. The [reader](peer_pulse_read.py) checks strict local order and all 49,198 passages against 1,481 repeated or individual delay labels. The examples establish ambiguity even with uniform transit. The ranks and heights serve only to exhibit possible dates.
+Use the [earlier order labels](PEER_CROSS.md#how-much-of-the-interval-is-travel). When assigning heights, distinguish the issuing order at the funded 221 from the earlier fork. The longest chain of ties now has three steps. Give a receipt of rank k and height h the date \(1000k+h\). Put every issue 500 before its receipt. This gives \(g=W=2000\). The [reader](peer_pulse_read.py) checks strict local order and all 49,198 passages against 1,481 distinct delay labels.
+
+Add a nonnegative multiple of either column below to the dates. Each addition is the same at both ends of a payment, so transit stays fixed. The entries give the changes per unit multiplier.
+
+| Reading | Increase W | Increase g |
+|---|---:|---:|
+| Each \(T_n\) | 0 | \(2n\) |
+| W | 1 | 0 |
+| Change in F between selections | −1 | 0 |
+| Change in R' between selections | 0 | 2 |
+
+* **Increase W.** Change only four-grant purchases selecting the third pulse. Leave the first payments from 221 to 178, 176 and 270 in place, along with the first returns from 270 and 176 to 221. Do the same for the first payment on each leg from 178 through 225 and 274 to 331. Also leave the second payment from 221 to 178 in place. Add one everywhere else on those purchases.
+* **Increase g.** Start with k on every payment. On every five-grant test subtract one on the first payment from 176 to 221. On either new instrument when the third pulse is selected, subtract one on the first payment from 178 to 221 and two on the third from 221 to 178.
+
+The additions never decrease along a local word. Their differences across passages are nonnegative and equal on matching labels, including matches between experiments. The reader checks these inequalities and equalities directly. Thus every multiplier \(x\ge0\) preserves the strict orders and repeatability. The ratios \((2000+x)/2000\) and \(2000/(2000+2x)\) cover the positive numbers. The examples change just one offset difference at a time. They also show that a bound on either difference alone would leave one side uncontrolled.
 
 A separate measurement of both offsets, or a bound on their sum, would test whether the pulse spacing itself transfers. No conversion to seconds or mass follows from the count.
 

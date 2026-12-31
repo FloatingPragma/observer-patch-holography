@@ -129,8 +129,57 @@ def response(chart, rows, intervals):
                     assert baseline == terms
 
 
-def witnesses(chart, original, five, four):
-    """Check all labels and strict orders in three possible datings."""
+def pulse_slopes(rank, dose, third):
+    """Two weakly ordered additions to both dates of each delivery."""
+    # On a four-grant third selection leave the first wave and pulse
+    # two in place. The branches through 176 and 178 can both wait.
+    early = {SECOND, (221, 178, 1), (221, 176, 1), (221, 270, 1), (270, 221, 1),
+             (176, 221, 1), (178, 225, 1), (225, 274, 1), (274, 331, 1)}
+    longer = {e: int(dose == 4 and third and e not in early) for e in rank}
+
+    # Speed up the local echo relative to the rest of the comparison.
+    shorter = rank.copy()
+    if dose == 5:
+        shorter[176, 221, 1] -= 1
+    if dose in (4, 5) and third:
+        shorter[178, 221, 1] -= 1
+        shorter[THIRD] -= 2
+    return longer, shorter
+
+
+def ratios(chart, cases, height, intervals):
+    """Verify both rays on every order and delay, then evaluate g and W."""
+    slopes = {}
+    controls = Counter()
+    for row, words, panel, rank, key in cases:
+        dose = next((n for h, _, n in row.get("grants", []) if h == 221), 0)
+        third = bytes.fromhex(row["books"].get("178", ""))[:2] == bytes(
+            [3+chart[178][1].index(221), chart[178][0].index(225)])
+        longer, shorter = pulse_slopes(rank, dose, third)
+        base = {a: 1000*k + height[key[a]] for a, k in rank.items()}
+        for direction in (longer, shorter):
+            for word in words:
+                assert all(direction[a] <= direction[b] for (a, _), (b, _) in zip(word, word[1:]))
+        for a, b, label, _ in panel:
+            value = tuple(q[b]-q[a] for q in (base, longer, shorter))
+            assert min(value) >= 0 and slopes.setdefault(label, value) == value
+        if dose == 4:
+            selected = THIRD if third else SECOND
+            for i, q in enumerate((base, longer, shorter)):
+                controls[i, third, q[SECOND]-q[221, 176, 2],
+                         q[selected]-q[SECOND], q[OUTPUT]-q[selected]] += 1
+    assert len(slopes) == 1481 and all(v[0] > 500 for v in slopes.values())
+    # The entries are the base and the two slopes, in that order.
+    for n, span_terms in intervals.items():
+        total = tuple(sum(slopes[k][j]*v for k, v in span_terms.items()) for j in range(3))
+        assert total == (2000*n, 0, 2*n)
+    assert controls == {(0, False, -2, 0, 2001): 88, (0, True, -2, 2000, 2001): 88,
+                        (1, False, 0, 0, 0): 88, (1, True, -1, 1, 0): 88,
+                        (2, False, 0, 0, 2): 88, (2, True, 0, 0, 4): 88}
+
+
+def witnesses(chart, original, five, four, intervals):
+    """Construct a strict timing and check two families of alternatives."""
     parents, cases = defaultdict(set), []
     for row in [*original, *five, *four]:
         # A funded 221 issues in a different order from the old two-way fork.
@@ -152,30 +201,11 @@ def witnesses(chart, original, five, four):
     assert max(height.values()) == 3 and len(cases) == 358
     assert sum(len(panel) for _, _, panel, _, _ in cases) == 49198
 
-    for moved, change in ((None, 0), (SECOND, 490), (THIRD, -490)):
-        durations, readouts = {}, Counter()
-        for row, words, panel, rank, key in cases:
-            date = {a: 1000*k + height[key[a]] for a, k in rank.items()}
-            # Earlier registration only after 178 hears 221 and first pays 225.
-            tape = bytes.fromhex(row["books"].get("178", ""))
-            delayed = tape[:2] == bytes([3+chart[178][1].index(221), chart[178][0].index(225)])
-            if moved in date and delayed:
-                date[moved] -= 490
-            for word in words:
-                local = [date[a]-500*issued for a, issued in word]
-                assert all(x < y for x, y in zip(local, local[1:]))
-            for a, b, label, _ in panel:
-                time = date[b] - date[a]
-                assert time > 500 and durations.setdefault(label, time) == time
-            if row.get("grants") and row["grants"][0][::2] == [221, 4]:
-                selected = THIRD if delayed else SECOND
-                offset = date[SECOND]-date[221, 176, 2]
-                tail = date[OUTPUT]-date[selected]
-                elapsed = date[selected]-date[SECOND]
-                readouts[offset, elapsed, tail] += 1
-        assert len(durations) == 1481
-        assert readouts == {(-2, 0, 2001): 88,
-                            (-2-max(0, change), 2000+change, 2001-min(0, change)): 88}
+    for _, words, _, rank, key in cases:
+        for word in words:
+            local = [1000*rank[a]+height[key[a]]-500*issued for a, issued in word]
+            assert all(x < y for x, y in zip(local, local[1:]))
+    ratios(chart, cases, height, intervals)
 
 
 def check():
@@ -196,8 +226,9 @@ def check():
     for name in ("cross", "bypass", "second"):
         pin = K["MISSED" if name == "cross" else name.upper()]
         original.extend(P["new_cases"](chart, name, pin).values())
-    witnesses(chart, original, [r for k, r in five.items() if k.count("/") == 2], four.values())
-    print("All 275 opening orders. Twelve equal increments. Three possible pulse periods.")
+    tests = [r for k, r in five.items() if k.count("/") == 2]
+    witnesses(chart, original, tests, four.values(), intervals)
+    print("All 275 opening orders. Twelve equal increments. Every positive pulse gap ratio fits.")
 
 
 if __name__ == "__main__":
