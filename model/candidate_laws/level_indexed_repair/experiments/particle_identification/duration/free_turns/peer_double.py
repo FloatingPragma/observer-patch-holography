@@ -44,24 +44,30 @@ def turns(j, m):
     return tuple(doors.items())
 
 
-def measure(bank, reverse, j, m):
+def measure(bank, reverse, j, m, mode):
     # This empty contact must be funded before it can return a payment.
     supplied = Q["reserve"](bank, {266: 1})
     assert supplied.stock[266] == 0
     grant = Q["admit"](supplied, 266, 1)
     assert supplied.stock[266] == 1
-    row = S["LAB"]["run"](supplied, reverse, turns(j, m), ((221, 3), (44, 1)))
+    settings = dict(turns(j, m))
+    if mode != "first":
+        settings[44] = 69
+    funds = ((264, 1),) if mode == "solo" else ((221, 3), (44, 1))
+    row = S["LAB"]["run"](supplied, reverse, tuple(settings.items()), funds)
     row["fill"] = [grant]
     return row
 
 
-def acquire():
+def acquire(move):
     cases = {}
     for bank, reverse in S["W"]["S"]["openings"]():
-        for j in range(5, 9):
-            for m in range(17, 21):
-                row = measure(bank, reverse, j, m)
-                assert cases.setdefault(f"{j}/{m}", row) == row
+        for mode in (("fast", "solo") if move else ("first",)):
+            for j in ((7,) if mode == "solo" else range(5, 9)):
+                for m in range(17, 21):
+                    key = f"solo/{m}" if mode == "solo" else f"{j}/{m}"
+                    row = measure(bank, reverse, j, m, mode)
+                    assert cases.setdefault(key, row) == row
     seen = {u for row in cases.values() for k in ("paid", "books") for u in row[k]}
     chart = {u: [bank.near[int(u)].tolist(), bank.priority[int(u)].tolist()] for u in seen}
     return dict(cases=cases, chart=chart, sink=bank.a.sink)
@@ -70,12 +76,13 @@ def acquire():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true", help="Create a missing archive.")
+    parser.add_argument("--move", action="store_true", help="Shorten the feeder and release 264 alone.")
     args = parser.parse_args()
     if not __debug__:
         sys.exit("Enable assertions.")
-    data = acquire()
+    data = acquire(args.move)
     raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
-    path = HERE / "peer_double.json.gz"
+    path = HERE / ("peer_move.json.gz" if args.move else "peer_double.json.gz")
     if args.record:
         with path.open("xb") as f:
             f.write(gzip.compress(raw, mtime=0))
