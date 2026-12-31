@@ -16,7 +16,7 @@ Give the estimator only the exterior books, those two through six working contac
 
 ## 2b · Shared events
 
-On the first 300 intakes at 408, take every meeting of payments from 387 and 397 for which the same immediate issues also pay 516 and 530 respectively. Predict how many payments from 541 each has received through its own marked intake. Select by the two senders and 408 alone. Match the outside records by ticket and local order as in the [gap comparison](../../../../../../collective_current/two_remaining/GAPS.md). Exclude a meeting from the numerical test if the exterior cannot bracket the required side counts. Report the reason and the coverage.
+On the first 300 intakes at 408, take every meeting of payments from 387 and 397 for which the same immediate issues also pay 516 and 530 respectively. Predict how many payments from 541 each has received through its own marked intake. Select by the two senders and 408 alone. Match the outside records by ticket and local order as in the [gap comparison](../../../../../collective_current/two_remaining/GAPS.md). Exclude a meeting from the numerical test if the exterior cannot bracket the required side counts. Report the reason and the coverage.
 
 For each hidden neighbour look at its two other payees in the exterior. Their counts bound what it paid to the path by cyclic order. At the comparison cut include the last inputs from even neighbours, exclude the current payments from odd neighbours. Each even site has paid all available units. At most two internal payments to each even site remain in transit. An odd site can retain at most three extras, reduced by the minimum cumulative missed inputs. Use only visible exchanges to establish the cut. No scheduler index is a clock.
 
