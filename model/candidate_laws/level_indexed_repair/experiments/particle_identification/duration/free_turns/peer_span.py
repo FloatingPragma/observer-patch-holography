@@ -38,8 +38,8 @@ def run(bank, reverse, mount, funds, trigger=None):
     cut = b.credit + b.debit
     grants, prefix, permit = [], {}, None
     for u, n in funds:
-        if grants and trigger in ("short", "long"):
-            mark = (79, 52) if trigger == "short" else (46, 31)
+        if grants and trigger in ("short", "long", "first"):
+            mark = {"short": (79, 52), "long": (46, 31), "first": (33, 52)}[trigger]
             prefix = wait_for(b, cut, mark, reverse)
         if trigger is not None and u == 16:
             event = ARM if trigger == "arm" else TRIGGERS[trigger]
@@ -121,6 +121,11 @@ def limits():
 
 
 def settings(stage):
+    if stage == "first_mark":
+        for name, mount, _, _ in limits():
+            if name.endswith("/both"):
+                yield name.split("/")[0], mount, ((33, 1), (46, 1)), "first"
+        return
     if stage == "limit":
         yield from limits()
         return
@@ -250,7 +255,7 @@ if __name__ == "__main__":
                                           "first", "loop", "repeat", "seven", "match", "dial",
                                           "transfer", "route", "reserve", "warm", "source",
                                           "listen", "gate", "step", "sign", "hold", "separate",
-                                          "bridge", "limit"))
+                                          "bridge", "limit", "first_mark"))
     parser.add_argument("--record", action="store_true", help="Create a missing comparison archive.")
     args = parser.parse_args()
     if not __debug__:
