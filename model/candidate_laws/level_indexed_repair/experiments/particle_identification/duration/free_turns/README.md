@@ -1,5 +1,7 @@
 # What time can a single free payment keep?
 
+**[Two clocks on one work route](PEER_SERIES.md) share a change of duration.** The 32 flights through 215 and 52 give the same increment under repeatable delays. A [rotation of the source](PEER_PHASE.md) tests when the payments that prepared the experiment must enter that assumption. The return to 135 has a sharp lower limit and no finite upper limit in those units.
+
 **A [second instrument](PULSE.md) recovers the twelve equal changes at 52.** Selecting a later pulse at 178 adds one increment to the response under repeatable delays. The same records allow any positive gap between the second and third pulses at 178 in those units.
 
 **On the 68-transfer journey, [six meetings](PEER_CROSS.md) bound a return at 52 between 12 and 19 increments without any intervention after launch.** [Two controlled launches](PEER_SCALE.md) reduce the upper limit to 14. The limits need repeatable delays. Small percentage errors alone can lose the upper limit.
