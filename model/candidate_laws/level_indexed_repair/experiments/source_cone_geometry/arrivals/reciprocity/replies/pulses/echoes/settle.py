@@ -10,9 +10,9 @@ G = run_path(str(HERE / "design.py"))
 A = run_path(str(HERE.parents[1] / "acquire.py"))
 
 
-def budget(a, drop):
+def budget(a, drop, t=G["TURNS"]):
     assert A["VERSION"] == "level_indexed_repair/0.1"
-    arms, supply, t = G["ARMS"], G["SUPPLY"], G["TURNS"]
+    arms, supply = G["ARMS"], G["SUPPLY"]
     for path in arms:
         for i, u in enumerate(path):
             near = set(a.near[u])
@@ -29,7 +29,8 @@ def budget(a, drop):
         credit = sum(t-1 if v in regular else (t-2)*inputs.get(v, 0)//3 for v in a.near[h])
         stock[h] += 3*t-credit
     stock[32] += 3*t-2*(t-1)
-    assert a.stock.sum()-stock.sum() == 166
+    if t == G["TURNS"]:
+        assert a.stock.sum()-stock.sum() == 166
     if drop is not None:
         stock[drop] = 1
     return stock

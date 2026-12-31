@@ -94,10 +94,10 @@ def predict(route, k, channels, bridge=None):
     return away, h//2-k, tuple(waits)
 
 
-def index(books):
+def index(books, count=G["TURNS"]):
     dispatch, incoming = {}, {}
     for u in books:
-        blocks = list(islice(R["blocks"](books, u, True), G["TURNS"]))
+        blocks = list(islice(R["blocks"](books, u, True), count))
         dispatch[u] = [paid for _, paid in blocks]
         for j, (got, _) in enumerate(blocks):
             for t in got.values():
