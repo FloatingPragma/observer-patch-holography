@@ -1,0 +1,7 @@
+# Close the two paths at 44
+
+On the eight [first-response purchases](PEER_FIRST_PLAN.md) we saw the first issue from 67 to 94. Within the earlier 27 stations, that passage entered no circuit. Observer 16's increment reduced to one return with the separate first response. The one at 12 stayed open. This test tries to connect the missing observation without using 12's flight to calibrate it.
+
+**2a and 2b · Independent comparison.** On copies of the same quiet account use level-indexed repair v0.1, q97, bounded Level 202, seed 1477. The final law remains open. Supply the following paid settings. Have 27 pay 44 and 69 pay first 44 then 98. Start 44 toward 67, 94 toward 67 and 98 toward 133. Start 67 toward 44 or toward 94. Cross that choice with two or three grants at 69. When paying three, send the initial traffic through 96 toward 131. With two have 96 pay back to 69. Pay one at 27. Make no further intervention. Verify both service orders.
+
+Predict that 44 first hears 27 and 69 together and pays 67 then 69. After a direct return from 67, expect 67 first with two grants at 69 and a joint intake with three. After a return through 94, expect a joint intake with two and 69 first with three. In a joint case 44's next issue should go to 27. Subtract the equations across the two joint cases. Test whether the detour through 96 fixes the increment through 94 when the payer model allows a distinct first response. Test the receiving-intake model separately. The physical duration of an issue and the repeatability of a local response remain separate questions.
