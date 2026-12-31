@@ -13,6 +13,9 @@ v0.1. We can predict one station's reading from the other. The
 identification with physical proper time and the final law remain
 open. [Original count plan](MOVING_PLAN.md) · [Follow-up on a line](AXIS_PLAN.md)
 
+[Three flashes and six receivers](TRIANGLE.md) bound how much reporting
+delay a static flat interpretation of the first arrivals needs.
+
 ## 1 · What is an event here?
 
 Use the complete Level 3 sphere around O = 2302 and the bounded

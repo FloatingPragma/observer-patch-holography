@@ -219,3 +219,26 @@ def test_first_route_payments(key, late):
 def test_routes_on_the_ordinary_front():
     ordinary = runpy.run_path(str(HERE / "ordinary.py"))
     assert ordinary["check"]() == ([6, 18, 42, 90, 186, 378], (41, 755, 754))
+
+
+def test_opposite_beacon_orders_and_flat_reporting_delay():
+    flash = runpy.run_path(str(HERE / "triangle.py"))
+    for key, homes, spans in [
+        ("3", (1502, 1470, 1854, 2462, 1886, 2526), ((23, 24), (24, 23), (23, 24))),
+        ("reverse", (1502, 1470, 1854, 2462, 1886, 2526), ((24, 23), (23, 24), (24, 23))),
+        ("202", (570, 748, 1326, 1604, 2414, 2426), ((24, 24), (24, 23), (23, 22))),
+    ]:
+        assert flash["check"](key) == (homes, spans, (Fraction(299, 49900), 61773))
+        # Verify the bound using exact squares, with a different scale
+        # and a positive but much tighter margin than in the main witness.
+        data = flash["panel"](key)
+        dates = flash["arrivals"](data)
+        assert flash["construction"](data, dates, scale=Fraction(86602, 100000),
+                                     delay=Fraction(72, 1000), radius=200000)[0] > 0
+        # Even with no finite-radius penalty, 0.0717 cannot reach the limit.
+        assert (7-Fraction(717, 10000))**2 > 48
+        assert (7-Fraction(718, 10000))**2 < 48
+        with pytest.raises(AssertionError):
+            flash["construction"](data, dates, scale=Fraction(866025, 1000000),
+                                  delay=Fraction(717, 10000), radius=2000000)
+    assert flash["check"]("thin") is None
