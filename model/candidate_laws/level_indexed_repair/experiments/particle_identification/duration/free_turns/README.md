@@ -1,5 +1,7 @@
 # What time can a single free payment keep?
 
+**[How long are the two inner returns?](PEER_ARC.md)** On the shortest corrected work setting their sum lies strictly between 22 and 27 increments with repeatable delays and the supplied launch orders. Without launch orders the lower bound still holds. The full return has no finite upper limit. The earlier studies below give the limits on their own sets of releases.
+
 **[One listener](PEER_GUIDE.md) can distinguish all seven changes on the two-clock route.** Observer 12 compares two signals on at most two prepared copies. The first guide shared a setup payment with the work apparatus. The rerouted guide transfers the increment to seven separate purchases under repeatable delays. The two baseline durations can vary independently.
 
 **[Two clocks on one work route](PEER_SERIES.md) share a change of duration.** Under repeatable delays both sets of 16 flights through 215 and 52 give the same increment. Only the second set matches both calibrations term by term. A [rotation of the source](PEER_PHASE.md) tests when the payments that prepared the experiment must enter that assumption. On the second set the return to 135 has a sharp lower limit and no finite upper limit in those units.

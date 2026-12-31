@@ -48,7 +48,7 @@ This transfers the increment to the seven separate purchases without equating th
 
 ## Which durations are still free?
 
-On the [corrected single work flight](PEER_SERIES.md), let B be the full return at 135. The exact joint range with the separate guide is
+On the [corrected single work flight](PEER_SERIES.md), let B be the full return at 135. For the 1,096 releases here, before adding the [sixteen junctions](PEER_ARC.md), the exact joint range with the separate guide is
 
 \[
  (B_{10,17}/g,\ G_0/g)\in(9,\infty)\times(0,\infty).

@@ -208,3 +208,59 @@ def test_joint_remainders_from_books():
             outside = Counter(arm)-Counter(inside)
             assert sum(outside.values()) == size
             assert fixed.setdefault(size, outside) == outside
+
+
+def test_clock_baselines_from_backwards_paths():
+    """Independently remove both inner returns, starting at each recorded destination."""
+    x, y = (33, 52, 1), (79, 52, 1)
+    u, v = (264, 215, 1), (260, 215, 1)
+    start, finish = (100, 135, 1), (106, 143, 1)
+    window, chart = records("window")
+    short, fixed, tails = {}, {}, {}
+    for key in ("1/last", "3/first", "3/both", "4/other"):
+        walk = paths(window[key], chart)
+        r, = walk(u, v)
+        assert short.setdefault(2, r) == r
+        for end in (y, v):
+            arm, = walk(end, finish)
+            assert tails.setdefault(end, arm) == arm
+
+    data, chart = records("reroute")
+    road = (85, 114, 151, 188, 147, 184, 145, 186, 149, 112, 141, 104,
+            137, 102, 139, 106, 143, 182)
+    for k in range(2, 18):
+        h = road[k-1]
+        for n in (1, 2):
+            size = k+n-1
+            row = data[f"{k}/{n}/{size}"]
+            walk = paths(row, chart)
+            tape = bytes.fromhex(row["books"][str(h)])
+            assert sorted(chart[h][1][i-3] for i in tape[:2]) == sorted((road[k-2], road[k]))
+            dest = chart[h][0][tape[2]]
+            assert dest in chart
+            routes = walk(start, (h, dest, 1))
+            assert len(routes) == 2
+            t, = walk(x, y)
+            r, = walk(u, v)
+            assert short.setdefault(size, r) == r
+            for side, inside in enumerate((t, r)):
+                full, = (Counter(a) for a in routes if Counter(a) >= Counter(inside))
+                rest = full-Counter(inside)
+                assert fixed.setdefault((k, side), rest) == rest
+    data, chart = records("refit")
+    for key, row in data.items():
+        m = int(key.split("/")[1])
+        turn, = paths(row, chart)(u, v)
+        assert turn == short[m-2]
+
+
+def test_two_baseline_bounds():
+    reader = run_path(str(ROOT / "peer_arc_read.py"))
+    reader["check"]()
+    cases, chart = records("window")
+    cases["1/last"]["prefix"] = cases["1/first"]["prefix"]
+    with pytest.raises(AssertionError):
+        reader["window"](chart, cases, {})
+
+    limits = run_path(str(ROOT / "peer_arc_limits.py"))
+    limits["check"]()
