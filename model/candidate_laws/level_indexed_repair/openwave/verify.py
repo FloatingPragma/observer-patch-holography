@@ -490,6 +490,7 @@ def run():
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/flight_clock/rate_context.py",
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/flight_clock/dual_read.py",
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/flight_clock/dual_memory.py",
+        "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/flight_clock/dual_order.py",
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/single_redemption/integrality/read.py",
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/single_redemption/integrality/measurement.py",
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/single_redemption/integrality/calibration.py",

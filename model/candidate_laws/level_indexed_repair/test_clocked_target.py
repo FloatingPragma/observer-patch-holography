@@ -117,6 +117,18 @@ def test_x_two_separately_funded_clocks():
     assert {lab["D"], lab["H"]}.isdisjoint({lab["L"], lab["W"], lab["V"]})
 
 
+def test_x_constant_periods_against_all_signed_orders():
+    root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
+    study = run_path(str(root / "dual_order.py"))
+    study["check"]()
+    # Both boundary ratios are excluded. Equal arrivals on a strict
+    # issue-receipt path would violate a recorded order.
+    interval = study["bounds"](((1, 3), (11, 13)), ((4, 2), (13, 10)))
+    assert not study["inside"](interval, interval[0])
+    assert not study["inside"](interval, interval[1])
+    assert study["inside"](interval, 1)
+
+
 def test_far_clock_on_x_with_two_replies():
     root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
     lab = run_path(str(root / "far_read.py"))

@@ -62,6 +62,24 @@ W's corresponding span on that control equals S. On all 384 final settings per p
 
 The original 34-purchase alternative cannot satisfy these additional comparisons. We have no conversion of S to proper seconds. The longer comparison uses the surrounding records including I. It still assumes that the same specified local circumstances give the same response across releases. Longer memory or changes to the instruments could matter.
 
+## 2b · Can either count supply a permanent rate?
+
+**The same early interval can coexist with different later rates.** Use the [peer turn comparison](DUAL_ORDER_PLAN.md) on both supplies at width ten, including the earlier failures. This part uses only local orders and matching receipts. For a clock at U assign successive marks dates i. At W give mark j date b + rj with r positive. Allow a fresh offset b on each release. Test first every receipt and then only receipts from D at U and L at W.
+
+| Both supplies, 768 settings per opening | All receipts exclude equal periods | Driver receipts exclude equal periods | Common r for driver receipts | Misses at 5/4 |
+| --- | ---: | ---: | --- | ---: |
+| Clear 33364017 | 528 | 192 | (1, 10/9) | 432 |
+| Also clear 32670742 | 384 | 192 | (1, 19/16) | 96 |
+| Restore 32670742 and clear 32670828 | 520 | 384 | (6/5, 22/17) | 0 |
+
+On the final opening the empty launch alone gives a contradiction for a fixed conversion of all receipts. Use positive sense, 0/0, zero turns and ordinary priorities. At powers 29 and 23 the only possible ratios lie strictly between 14/11 and 7/5. At 26 and 27 they lie between 22/23 and 28/23. These intervals are disjoint. On 48 settings of the first opening even a separate choice of ratio on each release cannot make both receipt streams uniform.
+
+Selecting driver receipts looks more promising on the final opening. Yet the [transfer test](DUAL_ORDER_PLAN.md) at 5/4 failed on 528 earlier settings. The three ranges in the table have empty intersection. There is also a direct check on the comparison above. Each fourth-to-seventh span includes three receipt gaps, on either selection. Therefore the equality from the calibrated passages rules out any uniform extension with unequal periods. Where the causal order also excludes equal periods, no such uniform extension exists.
+
+**How far does equal pacing work?** Keep every causal constraint, including those through unselected receipts. Put a uniform clock only on the first fourteen driver receipts at each site. All 2,304 settings give exactly 7/11 < r < 11/7. At r = 1 the allowed offset is −2 < b < 2. At fifteen marks some settings already exclude b = 0. If each site takes as many marks as the shorter driver stream supplies, equal periods still fit in every case with a suitable offset. The unmatched tail matters. This is a compatibility result. The order also admits unequal periods.
+
+**Proof.** The [order reader](dual_order.py) propagates the last preceding mark at each site along the full directed graph of local entries and matched payments. A path from U's mark i to W's mark j forces b > i − rj. A path the other way forces b < i − rj. Keep only the latest preceding mark in each case because both clocks increase strictly. Every lower bound must lie strictly below every upper bound. The peer reader eliminates b using rational arithmetic. The inequalities suffice because one can order the dated marks by their assigned dates, put incomparable tied marks together and insert the remaining events in topological order in the open gaps. The original traversal independently checks the four empty examples at the stated settings.
+
 ## Replay
 
 Run the readers here with the standard library. The collector needs the native environment. Each command checks the saved contents. The reversed calibration stores the changed words at I and a digest over all the reconstructed books.
@@ -69,6 +87,7 @@ Run the readers here with the standard library. The collector needs the native e
 ```sh
 python -IBS dual_read.py
 python -IBS dual_memory.py
+python -IBS dual_order.py
 python -IB dual.py open
 python -IB dual.py pilot
 python -IB dual.py guard
