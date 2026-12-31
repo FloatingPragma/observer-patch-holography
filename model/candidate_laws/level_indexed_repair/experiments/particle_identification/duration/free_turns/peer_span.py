@@ -89,6 +89,24 @@ def settings(stage):
     elif stage == "span":
         for aim in (27, 69, 67):
             yield from launches(aim, base(aim), ("off", "opening", "early", "late"))
+    elif stage == "transfer":
+        # Extend both branches of the separate comparison at 33.
+        mount, grants, _ = choices("match")["long"]
+        sides = dict(mount)
+        sides.update({79: 110, 110: 79, 29: 48, 48: 29})
+        yield "calibration", tuple(sides.items()), grants, None
+        original = choices("dial")
+        for n, refs in ((8, (9,)), (9, range(5, 10)), (10, (8, 9))):
+            for ref in refs:
+                mount, _, _ = original[f"8/{min(ref, 8)}/early"]
+                sides = dict(mount)
+                if ref == 9:
+                    sides.update({102: 139, 139: 102})
+                if n >= 9:
+                    sides.update({110: 83, 83: 110})
+                if n == 10:
+                    sides.update({110: 147, 147: 110})
+                yield from launches(f"{n}/{ref}", tuple(sides.items()), TRIGGERS)
     elif stage == "dial":
         for label, mount, grants, trigger in settings("race"):
             n, when = label.split("/")
@@ -118,6 +136,10 @@ def settings(stage):
                         yield f"{i}/{u}", mount, ((u, 97),), None
 
 
+def choices(stage):
+    return {key: (mount, funds, when) for key, mount, funds, when in settings(stage)}
+
+
 def acquire(stage):
     cases = {}
     for bank, reverse in S["openings"]():
@@ -132,7 +154,8 @@ def acquire(stage):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stage", choices=("span", "unit", "change", "extra", "race",
-                                          "first", "loop", "repeat", "seven", "match", "dial"))
+                                          "first", "loop", "repeat", "seven", "match", "dial",
+                                          "transfer"))
     parser.add_argument("--record", action="store_true", help="Create a missing comparison archive.")
     args = parser.parse_args()
     if not __debug__:
