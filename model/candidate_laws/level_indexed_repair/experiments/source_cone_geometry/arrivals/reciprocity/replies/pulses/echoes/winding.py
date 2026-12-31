@@ -26,9 +26,9 @@ def archive():
     return rows
 
 
-def instrument(book, u):
+def instrument(book, u, count):
     """Use only the two pre-registration inputs to forecast the local clock."""
-    bits = C["presence"](book, u, G["PAYERS"][u], ZERO+1+HOLD)
+    bits = C["presence"](book, u, G["PAYERS"][u], ZERO+1+count)
     trained = C["calibrate"](bits, ZERO)
     positions = C["table"](trained)
     p = len(positions)
@@ -41,13 +41,13 @@ def instrument(book, u):
     return bits, trained, positions, advance, correction[:-1]
 
 
-def verify(book, u):
-    bits, trained, positions, advance, correction = instrument(book, u)
+def verify(book, u, count=HOLD):
+    bits, trained, positions, advance, correction = instrument(book, u, count)
     p, total = len(advance), sum(advance)
-    assert C["transfers"](bits, ZERO, trained, HOLD)
+    assert C["transfers"](bits, ZERO, trained, count)
     blocks = R["blocks"]({u: book}, u, True)
-    window = list(islice(blocks, ZERO, ZERO+1+HOLD))
-    assert len(window) == HOLD+1
+    window = list(islice(blocks, ZERO, ZERO+1+count))
+    assert len(window) == count+1
     marks, states, paid = {}, {}, [0]
     for k, (got, sent) in enumerate(window):
         marks[next(iter(sent.values()))] = k

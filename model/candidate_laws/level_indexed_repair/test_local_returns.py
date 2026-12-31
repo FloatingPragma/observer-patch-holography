@@ -110,3 +110,16 @@ def test_shortest_balanced_walks_and_residuals():
         assert detail["directional"] == direction
         assert detail["shifted"] == shifted
         assert tuple(detail.get(("duration", i), 0) for i in (5, 6, 7)) == times
+
+
+def test_uniform_steps_and_unequal_phases():
+    w = run_path(str(ECHOES / "winding.py"))
+    b = Fraction(431, 165)/Fraction(433, 168)
+    assert w["check"]() == [b]*4
+    assert [n-(n-7)*b for n in (526, 527)] == [Fraction(x, 23815) for x in (106, -215)]
+    p = run_path(str(ECHOES / "phases.py"))
+    assert p["check"]() == [(425, 426, 138), (425, 422, 136), (425, 418, 134)]*2
+    assert p["slack"](*p["dates"](715)) == 1
+    assert p["slack"](*p["dates"](716)) <= 0
+    for a, d, e in [(215, 214, Fraction(1, 143)), (213, 212, Fraction(7, 425))]:
+        assert (431-e)/(433+e) == Fraction(d, a) < Fraction(431, 433)
