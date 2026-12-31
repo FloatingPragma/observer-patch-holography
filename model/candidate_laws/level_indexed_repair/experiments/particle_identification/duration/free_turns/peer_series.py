@@ -26,7 +26,7 @@ def mounting(n, m):
     return tuple(doors.items())
 
 
-def flight(bank, reverse, n, m, fix, *, tail=(), close=False):
+def flight(bank, reverse, n, m, fix, *, tail=(), close=False, extra=False):
     mounted, fill = D["supply"](bank)
     settings = mounting(n, m) + tail
     assert len(dict(settings)) == len(settings)
@@ -49,7 +49,8 @@ def flight(bank, reverse, n, m, fix, *, tail=(), close=False):
         u = int(arrivals[0])
         visits[u] += 1
         earlier = u in (135, 215, 52) and visits[u] <= 2
-        if earlier or (close and u in (135, 215) and visits[u] == 4):
+        late = close and u in (135, 215) and visits[u] == 4
+        if earlier or late or (extra and u in (172, 166) and visits[u] in (1, 3)):
             cuts[f"{u}/{visits[u]}"] = W["assay"](b, cut, u, reverse)
     assert max(b.stock[:b.a.sink]) <= 1
     return dict(paid=paid, actions=actions, grants=[grant], fill=fill, cuts=cuts,

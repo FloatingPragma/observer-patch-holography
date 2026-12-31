@@ -21,13 +21,18 @@ TAILS = {
 }
 
 
-def acquire():
+def acquire(trim):
     cases = {}
     for bank, reverse in S["W"]["S"]["openings"]():
         for n in range(10, 14):
             for m in range(17, 21):
                 for name, settings in TAILS.items():
-                    row = S["flight"](bank, reverse, n, m, True, tail=settings, close=True)
+                    if trim:
+                        if name not in ("two", "split"):
+                            continue
+                        settings += ((98, 133),)
+                    row = S["flight"](bank, reverse, n, m, True, tail=settings,
+                                      close=True, extra=trim)
                     assert cases.setdefault(f"{n}/{m}/{name}", row) == row
     seen = {h for row in cases.values() for k in ("paid", "books") for h in row[k]}
     for row in cases.values():
@@ -40,7 +45,8 @@ def acquire():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true", help="Create a missing archive.")
+    parser.add_argument("--trim", action="store_true", help="Shorten the return at 166.")
     args = parser.parse_args()
     if not __debug__:
         sys.exit("Enable assertions.")
-    W["archive"](acquire(), "close", args.record)
+    W["archive"](acquire(args.trim), "trim" if args.trim else "close", args.record)
