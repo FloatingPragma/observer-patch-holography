@@ -24,6 +24,10 @@ A [second preparation](TRANSFER.md) lets the stationary count
 control the travelling count. It uses a different table, anchor
 and set of gates. Its drive can supply both moving branches.
 
+A third preparation gives a [closed circuit](CIRCUIT.md). One
+observer can date departure and return and read a report from
+the other meeting. Its ordinary traffic varies by site.
+
 ## 2a · What the receivers can tell
 
 In a local book collect consecutive receipts up to the next

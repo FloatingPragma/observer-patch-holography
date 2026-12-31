@@ -338,3 +338,49 @@ def test_disjoint_routes_and_indistinguishable_gate_books():
         assert panel[15][T["S"]] == reference[T["S"]]
         assert len(reference) == 201
         assert sum(panel[112][x] == word for x, word in reference.items()) == 185
+
+
+def test_shortest_return_with_two_different_meeting_sites():
+    circ = run_path(str(HERE / "paired_clock" / "circuit_bound.py"))
+    assert circ["verify_tile"]() and circ["verify_trains"]()
+    for period, counts in ((8, (27, 79)), (12, (472, 369, 817, 2620))):
+        for other, visited in enumerate(counts, 3):
+            assert circ["search"](period, other) == (False, visited)
+    # The pruning must admit the explicit 16-step cycle.
+    cells = circ["LAB"]
+    fields = cells["offsets"](0, 3, 16)
+    domains = {}
+    for t in range(16):
+        targets = []
+        for x, v in fields[t].items():
+            mask = cells["MASKS"][x[0] % 12, x[1] % 12]
+            domains[x] = frozenset({mask})
+            choices = circ["options"](x, t % 4, v == 2)
+            move, = (ends for ends, permitted in choices.items() if mask in permitted)
+            targets.extend(move)
+        assert sorted(targets) == sorted(fields[t+1].elements())
+        for x in domains:
+            assert circ["possible"](x, domains)
+
+
+@pytest.mark.parametrize("train", [False, True])
+def test_circuit_clock_and_early_report(train):
+    reader = run_path(str(HERE / "paired_clock" / "circuit.py"))
+    stats = reader["audit"](train)
+    for level in (5, 202):
+        n = 288 if train else 432
+        assert stats[level, "checks"] == n
+        assert stats[level, "schedule"] == (n if level == 202 else (200 if train else 404))
+        assert stats[level, "exceptions"] == (8 if train and level == 5 else 0)
+        hits = (48, 72) if train else (24, 36)
+        assert stats[level, "alarm", True, False, True] == hits[int(level == 202)]
+        assert stats[level, "alarm", False, True, True] == (
+            (40 if level == 5 else 72) if train else 0)
+        if not train:
+            assert stats[level, "return"] == (4 if level == 5 else 20)
+            assert stats[level, "blanks"] == 8
+            assert stats[level, "same C marks"] == (4 if level == 5 else 8)
+            assert stats[level, "timed", 4] == (4 if level == 5 else 6)
+        assert stats[level, "lag", 6] == ((48 if level == 5 else 56) if train else (
+            12 if level == 5 else 14))
+        assert stats[level, "censored"] == (0 if level == 5 else (16 if train else 4))
