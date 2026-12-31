@@ -137,13 +137,13 @@ def motion(chart, i, row):
     return predict(i)
 
 
-def signed(chart, i, row, columns, weights):
+def signed(chart, guide, isolated, row, columns, weights):
     record = row["signed"]
     prefix, full = decode(record["prefix"]), decode(row["plain"]["books"])
     assert all(full[u].startswith(word) for u, word in prefix.items())
     assert len(prefix[Y]) == 1 and prefix[Y][0] == 3+chart[Y][1].index(P)
-    assert match(chart, prefix) >= Counter(zip(GUIDE, GUIDE[1:-1]))
-    assert record["held"] == {0: [], 4: [33360898], 12: [32674310]}[i]
+    assert match(chart, prefix) >= Counter(zip(guide, guide[1:-1]))
+    assert record["held"] == isolated
     # The pending comparison grant may be at one of the paid pilots.
     # Check its local inflow minus outflow before and after isolation.
     cut = record["course"]
@@ -218,7 +218,8 @@ def check():
             i = int(name)
             hist[motion(chart, i, row)] += 1
             if i in R["ASSAYS"]:
-                signed(chart, i, row, columns, weights)
+                isolated = {0: [], 4: [33360898], 12: [32674310]}[i]
+                signed(chart, GUIDE, isolated, row, columns, weights)
         assert hist == {1: 22, 2: 22, 3: 20}
         if width == "5":
             compare_widths(case, raw["6/"+sense])

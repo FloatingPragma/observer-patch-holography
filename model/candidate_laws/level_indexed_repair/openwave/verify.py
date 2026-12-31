@@ -481,6 +481,7 @@ def run():
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/single_redemption/read.py",
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/flight_clock/read.py",
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/flight_clock/timing.py",
+        "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/flight_clock/switch_read.py",
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/single_redemption/integrality/read.py",
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/single_redemption/integrality/measurement.py",
         "../experiments/particle_identification/energy/rest_pair/optical_x/mobile_meter/single_redemption/integrality/calibration.py",

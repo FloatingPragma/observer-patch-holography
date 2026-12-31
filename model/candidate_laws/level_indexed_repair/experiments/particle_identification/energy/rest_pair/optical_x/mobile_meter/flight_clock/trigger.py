@@ -12,11 +12,11 @@ A = run_path(str(HERE / "acquire.py"))
 X, GUIDE, CLOCK, ROSTER = (A[k] for k in ("X", "GUIDE", "CLOCK", "ROSTER"))
 
 
-def fire(parent, mode, reverse):
-    lab = A["copy_bank"](parent)
+def launch(parent, mode, roster=ROSTER):
+    lab = A["copy_bank"](parent, A["SPACE"] | roster)
     b = lab.b
     b.priority = b.priority.copy()
-    for u in ROSTER:
+    for u in roster:
         idx = lab.ids[u]
         ordered = sorted(A["R"]["PEERS"](u), reverse=True)
         b.priority[idx] = [lab.ids[v] for v in ordered]
@@ -28,12 +28,8 @@ def fire(parent, mode, reverse):
         b.mask[lab.ids[CLOCK[2]]] = 2
     for v in (GUIDE[1], CLOCK[1]):
         lab.funds(v, 1)
-    old = b.credit + b.debit
-    sink = int(b.stock[-1])
     b.progress[1] = 0
-    A["settle"](lab, reverse)
-    assert b.stock[-1] == sink
-    return lab.pages(old)
+    return lab
 
 
 def collect(width, sense):
@@ -47,7 +43,13 @@ def collect(width, sense):
             lab.face(v, X, jobs)
         row = dict(jobs=jobs, setup=lab.pages(setup))
         for mode in ("plain", "vacant", "tagged"):
-            row[mode] = fire(lab, mode, width == 6)
+            arm = launch(lab, mode)
+            b = arm.b
+            old = b.credit + b.debit
+            sink = int(b.stock[-1])
+            A["settle"](arm, width == 6)
+            assert b.stock[-1] == sink
+            row[mode] = arm.pages(old)
         trials[str(i)] = row
     return trials
 

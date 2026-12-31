@@ -38,6 +38,11 @@ def test_x_flight_clock_on_the_optical_deposit():
         guide["motion"](chart, 4, damaged)
 
 
+def test_x_signed_response_after_paid_guide_turns():
+    root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
+    run_path(str(root / "switch_read.py"))["check"]()
+
+
 def test_x_timing_without_receiver_or_later_payments():
     root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
     lab = run_path(str(root / "timing.py"))

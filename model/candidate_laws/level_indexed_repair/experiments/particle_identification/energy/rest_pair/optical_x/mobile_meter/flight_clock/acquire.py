@@ -23,8 +23,8 @@ X, P, Y, T, U, E, V, GUIDE, CLOCK, ROSTER = (
 SPACE = ROSTER | {v for u in ROSTER for v in R["PEERS"](u)}
 
 
-def copy_bank(lab):
-    return A["Lab"](A["clone"](lab.b, lab.ids, space=64, roster=SPACE), lab.ids)
+def copy_bank(lab, space=SPACE):
+    return A["Lab"](A["clone"](lab.b, lab.ids, space=64, roster=space), lab.ids)
 
 
 def settle(lab, reverse, limit=-1):
@@ -90,8 +90,7 @@ def prepare(parent, mode):
     return lab
 
 
-def experiment(parent, mode, reverse):
-    lab = prepare(parent, mode)
+def experiment(lab, reverse):
     b = lab.b
     old, sink = b.debit + b.credit, int(b.stock[-1])
     settle(lab, reverse)
@@ -109,8 +108,7 @@ def experiment(parent, mode, reverse):
     return dict(books=books, price=price)
 
 
-def assay(parent, reverse):
-    lab = prepare(parent, "plain")
+def assay(lab, reverse):
     b = lab.b
     start = b.debit + b.credit
     while not b.settled:
@@ -136,9 +134,9 @@ def collect(width, sense):
     for i in range(64):
         lab, row = commission(initial, i)
         for mode in ("real", "reverse", "plain", "vacant", "fresh"):
-            row[mode] = experiment(lab, mode, reverse)
+            row[mode] = experiment(prepare(lab, mode), reverse)
         if i in R["ASSAYS"]:
-            row["signed"] = assay(lab, reverse)
+            row["signed"] = assay(prepare(lab, "plain"), reverse)
         trials[str(i)] = row
     result["trials"] = trials
     return result

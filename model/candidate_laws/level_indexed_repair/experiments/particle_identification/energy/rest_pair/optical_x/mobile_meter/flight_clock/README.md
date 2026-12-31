@@ -6,6 +6,8 @@ We also applied an earlier clock calibration on a **different** preparation, the
 
 These are bounded Level 202 experiments under level-indexed repair v0.1. The final law remains open. [First plan](PLAN.md) · [Second launch and timing predictions](TRANSFER_PLAN.md) · [Original signed guide](../README.md)
 
+A [change of one guide door](SWITCH.md) adds one or three measured returns to the journey **to Y itself** under the same hypothesis. X, P and Y each retain their original release words. U distinguishes the routes.
+
 ## 2a · What the receivers read
 
 Use both original optical preparations. A release at 1940 reaches X (32676889) after 5,167 or 5,169 ordinary payments. Check the original capture and signed standard before the paid turns that prepare the guide. X then faces the comparison arm first. Give it two grants. With its resident still present it pays twice. Without the resident it pays the comparison arm alone.
