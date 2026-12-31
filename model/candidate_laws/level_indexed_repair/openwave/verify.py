@@ -157,6 +157,7 @@ def run():
         "../experiments/particle_identification/duration/free_turns/peer_limits.py",
         "../experiments/particle_identification/duration/free_turns/peer_memory.py",
         "../experiments/particle_identification/duration/free_turns/peer_cross_read.py",
+        "../experiments/particle_identification/duration/free_turns/peer_pulse_read.py",
         "../experiments/particle_identification/duration/free_turns/range_check.py",
         "../experiments/particle_identification/duration/free_turns/remote_check.py",
         "../experiments/particle_identification/duration/free_turns/clock_read.py",

@@ -50,10 +50,22 @@ def trials():
     yield "near", tuple(turns.items()), 0, 57
 
 
-def acquire():
+def common():
+    for s in range(5):
+        for j in range(9):
+            if j+s == 12:
+                continue
+            for i in range(2):
+                for d in range(2):
+                    doors = dict(S["mount"](1+j+s+i, j, s, memory=True))
+                    doors.update({221: 178, 178: (221, 225)[d], 225: 274, 56: 83})
+                    yield f"{j}/{s}/{i}/{d}", tuple(doors.items()), 221, 4
+
+
+def acquire(campaign):
     cases = {}
     for bank, reverse in S["W"]["S"]["openings"]():
-        for key, turns, home, dose in trials():
+        for key, turns, home, dose in campaign():
             row = S["LAB"]["run"](bank, reverse, turns, ((home, dose),))
             assert cases.setdefault(key, row) == row
     seen = {u for row in cases.values() for k in ("paid", "books") for u in row[k]}
@@ -64,11 +76,13 @@ def acquire():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true", help="Create a missing archive.")
+    parser.add_argument("--common", action="store_true", help="Start both arms on one receipt.")
     args = parser.parse_args()
     if not __debug__:
         raise SystemExit("Enable assertions.")
-    raw = json.dumps(acquire(), sort_keys=True, separators=(",", ":")).encode()
-    path = HERE / "peer_pulse.json.gz"
+    data = acquire(common if args.common else trials)
+    raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
+    path = HERE / ("peer_common.json.gz" if args.common else "peer_pulse.json.gz")
     if args.record:
         with path.open("xb") as f:
             f.write(gzip.compress(raw, mtime=0))

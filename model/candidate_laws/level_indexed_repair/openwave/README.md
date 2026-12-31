@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Selecting a pulse (OW-03, OW-26).** On bounded Level 202 [observer 16 confirmed the predicted order](../experiments/particle_identification/duration/free_turns/PULSE.md) on 275 settings. Under repeatable delays, 88 meetings recover the twelve equal changes in return time at 52 independently of the earlier equations. The incoming pulse period and proper time remain open.
+
 **Bounds on a single return (OW-03, OW-26).** On a bounded Level 202 flight, [six meetings](../experiments/particle_identification/duration/free_turns/PEER_CROSS.md) put the return at 52 strictly between 12 and 19 increments with no intervention after launch. [Two controlled launches](../experiments/particle_identification/duration/free_turns/PEER_SCALE.md) reduce the upper limit to 14. Both comparisons assume repeatable local delays, include handling and leave proper time open.
 
 **Timing one mobile purchase (OW-03, OW-26).** On bounded Level 202, [12 and 52 agree on changes in return time](../experiments/particle_identification/duration/free_turns/PEER_WEIGHT.md) under a calibrated delay rule. The surplus saves a grant at both marks and at the stop on separate copies. Matching local histories still allow different baseline intervals. Proper time and mass remain open.

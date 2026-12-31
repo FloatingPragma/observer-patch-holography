@@ -1,5 +1,7 @@
 # What time can a single free payment keep?
 
+**A [second instrument](PULSE.md) recovers the twelve equal changes at 52.** Selecting a later pulse at 178 adds one increment to the response under repeatable delays. Three possible clocks give the same records with different incoming periods.
+
 **On the 68-transfer journey, [six meetings](PEER_CROSS.md) bound a return at 52 between 12 and 19 increments without any intervention after launch.** [Two controlled launches](PEER_SCALE.md) reduce the upper limit to 14. The limits need repeatable delays. Small percentage errors alone can lose the upper limit.
 
 **On [one mobile purchase](PEER_WEIGHT.md), 12 and 52 agree on three successive increases in return time.** On matched copies the surplus saves one grant at both pairs of marks and at the stop. With full local histories, any single baseline remains free under a shift of registration dates.

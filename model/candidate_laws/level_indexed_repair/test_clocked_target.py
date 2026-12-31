@@ -15,6 +15,57 @@ HERE = (Path(__file__).parent / "experiments/particle_identification/energy"
         / "recoil/shared_motion_reading/hold")
 
 
+def test_pulse_calibration_on_the_same_purchase():
+    """Follow individual doors and rederive the return spacings independently."""
+    root = HERE.parents[3] / "duration/free_turns"
+    lab = run_path(str(root / "peer_pulse_read.py"))
+    lab["check"]()
+    chart, *_ = lab["Z"]["inputs"]()
+    cases = lab["P"]["new_cases"](chart, "common", lab["COMMON"])
+    equations, returns = [], {}
+
+    def walk(panel, arm):
+        start = (176, 221, 1)
+        here, path = start, {}
+        while here != (16, 7, 1):
+            # The first joint intake has three exits. At the second
+            # follow the payment back to 7, ignoring the other exit.
+            [(here, label)] = [(b, k) for a, b, k, _ in panel if a == here
+                               and (a != start or b == (221, arm, 2))
+                               and (a[1] != 16 or b == (16, 7, 1))]
+            assert label not in path
+            path[label] = here
+        return path
+
+    for key, row in cases.items():
+        j, s, i, d = map(int, key.split("/"))
+        if i != d:
+            continue
+        panel = lab["K"]["edges"](chart, row)
+        left, right = walk(panel, 176), walk(panel, 178)
+        x, y = (list(left.values()).index(lab[k]) for k in ("X", "Y"))
+        inner = dict.fromkeys(list(left)[x+1:y+1], 1)
+        n = j+s+i+1
+        assert len(inner) == 2*n and returns.setdefault(n, inner) == inner
+        assert len(left) == len(right) == 14 + 2*n
+        assert (lab["THIRD"] in right.values()) == bool(d)
+        # One exact row per meeting. No cancellation between releases
+        # until both paths have been traced from the observer books.
+        equations.append(lab["diff"](dict.fromkeys(left, 1), dict.fromkeys(right, 1)))
+
+    assert len(equations) == 88
+    cal = lab["L"]["A"]["Calibration"](select=lambda _: equations)
+    g = lab["diff"](returns[2], returns[1])
+    assert not cal.implies(g)
+    for n in range(2, 14):
+        assert cal.implies(lab["diff"](lab["diff"](returns[n], returns[n-1]), g))
+    # Exchange two genuine joint records. The same opening at 16
+    # cannot certify the choice at 178 or the duration at 52.
+    for bad in ("0/0/1/1", "1/0/0/0"):
+        with pytest.raises(AssertionError):
+            lab["independent"](chart, cases | {"0/0/0/0": cases[bad]})
+
+
 def test_untriggered_clock_and_drift():
     """Trace both payments forward. Check the cancellation on the raw paths."""
     from collections import Counter
