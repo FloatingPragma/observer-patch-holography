@@ -2,7 +2,7 @@
 
 **H can time a return with D's book. W can time another with L's book.** The two pairs use disjoint flight records. Under the [repeatable response assumption](RATE.md), both measure the same interval R. Removing the other supply preserves each comparison. With both supplies present, T and U also distinguish the six guide delays and the empty launch on all 768 final settings.
 
-This is a prepared bounded Level 202 experiment under level-indexed repair v0.1. The final law remains open. The sources can exchange payments through I. They have separate budgets and a common calibration. An exact [alternative response](#what-can-change-the-comparison) leaves proper time open. The timing test gives neither particle identity nor rest mass.
+This is a prepared bounded Level 202 experiment under level-indexed repair v0.1. The final law remains open. The sources can exchange payments through I. They have separate budgets and a common calibration. An exact [alternative response](#2b--what-can-change-the-comparison) leaves proper time open. The timing test gives neither particle identity nor rest mass.
 
 ## 2a · What the two pairs see
 

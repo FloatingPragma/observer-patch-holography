@@ -6,11 +6,11 @@
 
 **A [second instrument](PULSE.md) recovers the twelve equal changes at 52.** Selecting a later pulse at 178 adds one increment to the response under repeatable delays. The same records allow any positive gap between the second and third pulses at 178 in those units.
 
-**On the 68-transfer journey, [six meetings](PEER_CROSS.md) bound a return at 52 between 12 and 19 increments without any intervention after launch.** [Two controlled launches](PEER_SCALE.md) reduce the upper limit to 14. The limits need repeatable delays. Small percentage errors alone can lose the upper limit.
+**[Six meetings on separate releases](PEER_CROSS.md), together with the 24 calibration meetings, bound a return at 52 on the 68-transfer journey between 12 and 19 increments without any intervention after launch.** [Two controlled launches](PEER_SCALE.md) reduce the upper limit to 14. The limits need repeatable delays. Small percentage errors alone can lose the upper limit.
 
-**On [one mobile purchase](PEER_WEIGHT.md), 12 and 52 agree on three successive increases in return time.** On matched copies the surplus saves one grant at both pairs of marks and at the stop. With full local histories, any single baseline remains free under a shift of registration dates.
+**On [four routes, each with one mobile purchase](PEER_WEIGHT.md), 12 and the listeners at 52 recover the same three successive increases in return time.** The two comparisons on each flight share a path. The route is reported by 79 and, where needed, 110. On matched copies the surplus saves one grant at both pairs of marks and at the stop. With full local histories, any single baseline remains free under a shift of registration dates.
 
-**On the gravity preparation, [12 and 16 agree on a change of one return](PEER_SPAN.md).** Observer 16 also predicts which reply it will hear first across a change of route. The interval comparison includes handling and assumes that specified local responses repeat.
+**On the gravity preparation, [two detours change two clocks separately](PEER_SPAN.md).** Each adds one measured return, one to an interval at 12 and one to an interval at 16. In a separate race 16's own journal shows which of two replies arrives first, in the order forecast before the releases. The interval comparison needs other stations' books, includes handling and assumes that specified local responses repeat.
 
 **A turn of three receipts works as a common period on every isolated flight.** The claim concerns compatibility with causal order. The three parts of a turn may have different durations at different observers. Even allowing individual rates, neither one nor two receipt intervals per period works in general. The first example below uses only records from three homes on a complete Level 1 sphere.
 
