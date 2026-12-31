@@ -89,6 +89,18 @@ def settings(stage):
     elif stage == "span":
         for aim in (27, 69, 67):
             yield from launches(aim, base(aim), ("off", "opening", "early", "late"))
+    elif stage == "source":
+        menu = choices("dial")
+        menu.update(choices("transfer"))
+        del menu["calibration"]
+        for ref in (5, 6, 7):
+            for when in TRIGGERS:
+                mount, funds, trigger = menu[f"9/{ref}/{when}"]
+                longer = {**dict(mount), 110: 147, 147: 110}
+                menu[f"10/{ref}/{when}"] = tuple(longer.items()), funds, trigger
+        for key, (mount, funds, trigger) in menu.items():
+            sides = {**dict(mount), 44: 69}
+            yield key, tuple(sides.items()), funds, trigger
     elif stage == "warm":
         mount, grants, _ = choices("route")["warm"]
         eight = {**dict(mount), 0: 5, 5: 12, 12: 25, 25: 10}
@@ -170,7 +182,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stage", choices=("span", "unit", "change", "extra", "race",
                                           "first", "loop", "repeat", "seven", "match", "dial",
-                                          "transfer", "route", "reserve", "warm"))
+                                          "transfer", "route", "reserve", "warm", "source"))
     parser.add_argument("--record", action="store_true", help="Create a missing comparison archive.")
     args = parser.parse_args()
     if not __debug__:
