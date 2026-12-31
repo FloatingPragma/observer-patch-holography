@@ -1,6 +1,6 @@
 # The signed reading survives a change in travel time
 
-**The first receipt at Y is identical across three routes.** From the two trigger payments at X, one route takes an extra return to reach Y and another takes three extra returns under the [earlier B calibration](README.md#from-bs-clock-to-the-arrival-order-at-t). In each case the nine outlets read −3. The second route arrives in the same intake at T as the comparison arm. The other routes arrive on opposite sides of it.
+**The first receipt at Y is identical across three routes.** From the two trigger payments at X, one route takes an extra return to reach Y and another takes three extra returns under the [earlier B calibration](README.md#2b--from-bs-clock-to-the-arrival-order-at-t). In each case the nine outlets read −3. The second route arrives in the same intake at T as the comparison arm. The other routes arrive on opposite sides of it.
 
 This experiment uses the [two-trigger launch](TRANSFER_PLAN.md) of level-indexed repair v0.1. The final law remains open. [Predictions before release](SWITCH_PLAN.md) · [Acquisition](switch.py) · [Records](switch.json.gz) · [Independent check](switch_read.py)
 
