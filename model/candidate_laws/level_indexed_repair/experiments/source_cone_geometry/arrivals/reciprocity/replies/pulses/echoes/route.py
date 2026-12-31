@@ -71,7 +71,9 @@ def predict(route, k, channels, bridge=None):
     def active(x, y, h):
         if x == 32 and bridge is not None:
             assert h >= crossing and (h-crossing) % 2 == 0
-            return bridge[y][(h-crossing)//2]
+            paid = bridge[y][(h-crossing)//2]
+            assert paid is not None
+            return paid
         if x not in channels:
             return True
         reader, word = channels[x]
@@ -103,23 +105,42 @@ def index(books):
     return dispatch, incoming
 
 
-def trace(route, start, dispatch, incoming, shared):
-    """Resolve each contact at both ends. Follow the first available ticket."""
+def follow(leg, start, dispatch, incoming, shared):
+    """Match the first available ticket at both ends of each contact."""
     j = start
     waits = []
     relay = None
-    for leg in (route, route[::-1]):
-        for u, v in zip(leg, leg[1:]):
-            if u == 32 and relay is None:
-                relay = j
-            w = next(i for i in range(3) if v in dispatch[u][j+i])
-            t = dispatch[u][j+w][v]
-            assert t in shared
-            waits.append(w)
-            j = incoming[t]
-        if leg == route:
-            turn = j
-    return turn, j, tuple(waits), relay
+    for u, v in zip(leg, leg[1:]):
+        if u == 32:
+            relay = j
+        w = next(i for i in range(3) if v in dispatch[u][j+i])
+        t = dispatch[u][j+w][v]
+        assert t in shared
+        waits.append(w)
+        j = incoming[t]
+    return t, j, tuple(waits), relay
+
+
+def trace(route, start, dispatch, incoming, shared):
+    _, turn, out, relay = follow(route, start, dispatch, incoming, shared)
+    _, home, back, _ = follow(route[::-1], turn, dispatch, incoming, shared)
+    return turn, home, out+back, relay
+
+
+def duplicates(leg, start, dispatch, incoming, shared):
+    """Give the decoder only whether the last two direct tickets coincide."""
+    tickets = [follow(leg, start+j, dispatch, incoming, shared)[0] for j in range(121)]
+    return tuple(a == b for a, b in zip(tickets, tickets[1:]))
+
+
+def reconstruct(straight, forward, reverse):
+    """Align the two trains at the relay using the direct registration alone."""
+    crossing = straight.index(32)
+    offset = len(straight)-1-crossing+int(forward[0])
+    return {
+        straight[crossing+1]: tuple(not b for b in forward),
+        straight[crossing-1]: (None,)*offset + tuple(not b for b in reverse),
+    }
 
 
 def compare(books, shared, doors, cut, start, scores):
@@ -137,6 +158,13 @@ def compare(books, shared, doors, cut, start, scores):
     channels = learn(doors, calibration)
     # This additional diagnostic knows the relay's actual later departures.
     relay = {v: tuple(v in paid for paid in dispatch[32][slot:]) for v in (193, 641)}
+    forward = duplicates(straight, root, dispatch, incoming, shared)
+    reverse = duplicates(straight[::-1], target, dispatch, incoming, shared)
+    recovered = reconstruct(straight, forward, reverse)
+    shifted = reconstruct(straight, forward[1:], reverse[1:])
+    scores["shared_arrivals"] += sum(forward[:G["HOLD"]])
+    for door, inferred in recovered.items():
+        assert all(w is None or w == relay[door][j] for j, w in enumerate(inferred))
 
     def read(u, mark):
         return C["read"](bits[u], calibration[u], mark, positions[u])
@@ -159,6 +187,12 @@ def compare(books, shared, doors, cut, start, scores):
             scores[group+"_wait_miss"] += int(waits != predicted[2])
             scores[group+"_length_miss"] += int(duration != len(route)-1)
             scores[group+"_times", duration] += 1
+            if straight_leg:
+                assert delta-forward[k]+forward[0] == k
+            assert predict(route, k, channels, recovered) == actual
+            misplaced = predict(route, k, channels, shifted)
+            scores[group+"_shift_miss"] += int(misplaced != actual)
+            scores[group+"_shift_return_miss"] += int(misplaced[1] != duration)
             if cut:
                 assert predict(route, k, channels, relay) == actual
             else:
