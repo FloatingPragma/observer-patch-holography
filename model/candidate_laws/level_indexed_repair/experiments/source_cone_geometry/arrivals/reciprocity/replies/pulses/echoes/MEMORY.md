@@ -82,4 +82,6 @@ All openings give between 257 and 276 complete reports each. Even when the plan 
 
 **Scope.** The proof classifies the fractional balances under the specified supply. The runs show that all nine classes can actually be prepared and distinguished during the observation window. Nothing here establishes a freely evolving clock, survival after the supply ends, motion of this memory through a reconstructed space or a gauge action on it.
 
+The [outside instruments](OUTSIDE.md) recover the same message from ordinary receipts, with no internal books.
+
 Run `python -IB memory_settle.py` to reproduce the archive and `python -IBS memory.py` for the readings and controls.

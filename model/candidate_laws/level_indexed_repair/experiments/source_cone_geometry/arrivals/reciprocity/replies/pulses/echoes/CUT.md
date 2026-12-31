@@ -47,6 +47,8 @@ Among the first 990 appointments at 527, each priority gives the following count
 
 The first joint report in the calibration interval is 103 in each opening. Compare every complete tree through 940 except that anchor, once per weight choice. On the active branches all 2,050 phase comparisons agree. Omitting the in-transit terms breaks 388. In the control the figures are 2,106 and 288. These counts are per priority.
 
+Matching uses the original ticket numbers. The [reserve check](RESERVE.md) shows where those numbers carry the date and how losing exterior payments can misdate an interval. At [527 alone](OUTSIDE.md) the detector can instead use a stretch of payers from an unknown starting call.
+
 Lookup by the four phase differences gives \(N\) modulo 15,408 with the active branches and modulo 144 in the control. For appointments 441 through 940 take the smallest positive answer. With the branches all 146 joint readings are correct. In the control all 107 joint readings wrap and give a wrong answer under this convention. The calculation has no information about whole periods before the first reading.
 
 ### How many calls must the reader keep?

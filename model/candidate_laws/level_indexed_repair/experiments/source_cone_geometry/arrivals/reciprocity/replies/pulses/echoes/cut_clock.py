@@ -163,7 +163,7 @@ def check(read, rates):
     for t in sorted(both):
         if 440 < t <= 940:
             key = tuple((book[start][j]-book[t][j]) % 1 for book in read.values() for j in (0, 1))
-            guesses[t-start] = lookup[key]
+            guesses[t-start] = lookup.get(key)
     return tuple(availability[a, b] for a, b in ((1, 1), (1, 0), (0, 1), (0, 0))), (
         start, checked, misses, bare, len(guesses), sum(h != g for h, g in guesses.items()))
 
@@ -178,7 +178,7 @@ def decode(anchor, snapshots, rates, lookup):
                 break
         else:
             return None
-    return lookup[tuple(key)]
+    return lookup.get(tuple(key))
 
 
 def short_clock(read, rates, length=4):
