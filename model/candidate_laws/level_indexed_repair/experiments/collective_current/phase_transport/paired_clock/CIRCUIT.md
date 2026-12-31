@@ -15,6 +15,11 @@ reports where both reports close. The same timing occurs without
 the travelling pair. This leaves the conversion to proper time
 open. The final law remains open.
 
+[Which sign did the circuit carry?](REFERENCE.md) The same
+opening admits a description with three missing pairs when
+the reference can pay all three doors at once. We bound that
+ambiguity for the same hands and aligned issue counts.
+
 ## 2a · What the three readers measure
 
 Each receipt advances a reader's credit by one. A group of

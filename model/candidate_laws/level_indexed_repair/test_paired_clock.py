@@ -384,3 +384,52 @@ def test_circuit_clock_and_early_report(train):
         assert stats[level, "lag", 6] == ((48 if level == 5 else 56) if train else (
             12 if level == 5 else 14))
         assert stats[level, "censored"] == (0 if level == 5 else (16 if train else 4))
+
+
+def test_empty_and_filled_circuit_references():
+    from collections import Counter, deque
+
+    ref = run_path(str(HERE / "paired_clock" / "circuit_reference.py"))
+    sites, large = ref["filled"]()
+    assert len(sites) == 23
+    assert large == {(0, 0), (-2, 0), (-3, -3), (-5, -3)}
+    required = ref["force"]()
+    assert Counter(required.values()) == {1: 74, 2: 67, 3: 246}
+    translates = ((0, 12), (-2, 12), (-12, 0), (-14, 0))
+    assert all(required[x] == 3 for x in translates)
+
+    # Asynchronous implication check without the rank table. For each new
+    # incoming contact enumerate all four legal phase choices from the counts.
+    lab = ref["LAB"]
+    queue = deque()
+    incoming = Counter()
+    paid = set()
+    forced = Counter()
+    for x in (ref["A"], ref["B"]):
+        for t in (sum(x) % 3, 2+sum(x) % 3):
+            forced[x, t] = 3-lab["ordinary"](x, t)[1]
+        queue.append(x)
+    for _ in range(4000):
+        x = queue.popleft()
+        for t in (sum(x) % 3, 2+sum(x) % 3):
+            h, n = lab["ordinary"](x, t)
+            for i in range(forced[x, t]):
+                if (x, t, i) in paid:
+                    continue
+                paid.add((x, t, i))
+                y = lab["step"](x, h+n+i)
+                a, b = (t+1) % 4, (t+3) % 4
+                incoming[y, a] += 1
+                c = lab["ordinary"](y, a)[1]
+                fits = [(u, v) for u, v in product(range(4-c), range(1+c))
+                        if 1 <= c+u-v <= 2 and u >= incoming[y, a] and v >= incoming[y, b]]
+                assert fits
+                for phase, values in zip((a, b), zip(*fits), strict=True):
+                    if min(values) > forced[y, phase]:
+                        forced[y, phase] = min(values)
+                        queue.append(y)
+        if all(forced[y, t] == 3-lab["ordinary"](y, t)[1]
+               for y in translates for t in (sum(y) % 3, 2+sum(y) % 3)):
+            break
+    else:
+        pytest.fail("both translated pairs of saturated sites were not reached")
