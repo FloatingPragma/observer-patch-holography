@@ -15,7 +15,7 @@ GUIDE = (133, 98, 129, 94, 127, 92, 65, 40, 23, 38, 21, 8, 3, 0, 7,
 LOW = (71, 46, 27, 12, 27, 44, 67, 42, 25, 12, 5, 14, 31, 50, 73)
 
 
-def mounting(route, u, long):
+def mounting(route, u, long, matched):
     start, stop = route
     high = [135, 174, 219, 264, *D["visit"](264, (215, 319, *ARC["TREE"][:u])),
             219, 268, 229, 182, 143, 106, 139]
@@ -28,15 +28,17 @@ def mounting(route, u, long):
     exits[106] = 139 if stop == "A" else 77
     exits[50] = 73 if stop == "B" else 77
     exits[7] = 18 if long else 16
+    if matched:
+        exits.setdefault(172, 211)
     return tuple(exits.items())
 
 
-def acquire():
+def acquire(matched):
     cases = {}
     for bank, reverse in LAB["S"]["openings"]():
         b, fill = D["supply"](bank)
         for key, (u, long) in TRIALS.items():
-            settings = mounting(key[:2] if key.startswith(("A", "B")) else "AA", u, long)
+            settings = mounting(key[:2] if key.startswith(("A", "B")) else "AA", u, long, matched)
             row = LAB["run"](b, reverse, settings, ((131, 1), (133, 1)))
             row["fill"] = fill
             assert cases.setdefault(key, row) == row
@@ -48,7 +50,8 @@ def acquire():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true", help="Create a missing archive.")
+    parser.add_argument("--match", action="store_true", help="Mount the turn at 172 on every branch.")
     args = parser.parse_args()
     if not __debug__:
         sys.exit("Enable assertions.")
-    W["archive"](acquire(), "ring", args.record)
+    W["archive"](acquire(args.match), "ring_match" if args.match else "ring", args.record)
