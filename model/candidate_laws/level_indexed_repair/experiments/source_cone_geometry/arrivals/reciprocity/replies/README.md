@@ -4,6 +4,8 @@
 
 Seven observers then launch calls after local readings. They recover reciprocal round trips. These measure the routes of the reports. Treating them as direct ranges in a flat space fails even with a full tick of error. The final law and the conversion to proper time remain open.
 
+The [two-payer clock](pulses/README.md) goes further. It keeps the order of just two payers at 527, drops the dates and predicts which payments two other observers will miss while a third payer changes traffic.
+
 ## 2a · What the listeners see
 
 Use placement one, seeds 1477 and 31091, each with ordinary and reversed receiving priority. In the [first test](PLAN.md) we rotate the roles of caller, responder and witness among 492, 1838 and 1026. Each call uses a separate settlement. The caller opens with a mark. At the responder a supplied writer adds a fresh mark on the first marked receipt and after 3, 9 and 21 further receipts, before the next payment. Every mark travels in the ordinary reports. The writer neither buys nor holds a payment.

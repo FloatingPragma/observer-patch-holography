@@ -103,3 +103,50 @@ def test_reject_a_wrong_copy_and_a_merged_anchor():
     words["492"] = word.hex()
     with pytest.raises(AssertionError):
         R["payloads"](sites, words, 492)
+
+
+def test_two_frequencies_and_the_fresh_comparisons():
+    pulses = HERE / "pulses"
+    assert run_path(str(pulses / "read.py"))["check"]() == {
+        "events": 19200, "missing": 984, "two": 18216, "first_only": 1512,
+        "gaps": 19152, "changed": 504, "compared": 9576, "span": 24, "loss": 4,
+    }
+    assert run_path(str(pulses / "phase.py"))["check"]() == (
+        dict(trials=24, events=9600, by_reverse=494),
+        dict(trials=112, events=27888, by_reverse=1680, changed=336, compared=13888),
+    )
+
+
+def test_unique_phase_and_the_shorter_alias():
+    p = run_path(str(HERE / "pulses/period.py"))
+    for reverse in (False, True):
+        table = p["calibrate"](reverse, long=True)
+        assert len(table) == 8*249
+        shorter = {}
+        for word, (d, _, _, _, _) in table.items():
+            shorter.setdefault(word[:-1], set()).add(d)
+        assert any(len(options) > 1 for options in shorter.values())
+        assert p["predict"](table, "L"*238) is None
+        # Independently determine when either outlet must miss on the orbit.
+        orbit = p["cycle"](p["LONG"], 144)
+        for u, gap in ((516, 40), (530, 95)):
+            assert [j for j in range(144) if u not in orbit[j][1]] == [gap]
+
+
+def test_two_missing_payments_without_reading_the_outputs():
+    lab = run_path(str(HERE / "pulses/omissions.py"))
+    assert lab["check"]() == (
+        dict(positions=32256, gaps=224, shift_misses=448), {0: 108, 1: 4},
+    )
+    row = lab["PHASE"]["archive"]()[0]
+    trial = row["trials"]["full/273/0"]
+    # Independent check at both ends using just the local opcodes. Do not
+    # read the clock, the reply writer or the sender's phase.
+    for h, due, credit in ((516, 195, 526), (530, 250, 652)):
+        door = row["contacts"][str(h)][0].index(541)
+        slot = row["contacts"][str(h)][1].index(541)+3
+        ops = [v % 8 for v in bytes.fromhex(trial["words"][str(h)])]
+        bounds = [i for i, op in enumerate(ops) if op == door]
+        assert sum(op >= 3 for op in ops[:bounds[due-1]]) == credit
+        misses = [j for j in range(151, 295) if slot not in ops[bounds[j-1]+1:bounds[j]]]
+        assert misses == [due]
