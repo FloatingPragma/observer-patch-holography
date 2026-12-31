@@ -13,6 +13,8 @@ the two repeats. They follow different routes in the ordinary
 traffic. The [release calculation](release.py) bounds the
 size and timing of a disturbance that could set the stationary
 pair in motion without leaving a trace in the signed counts.
+At that minimum size the [control](control.py) proves the
+push alone would send a branch through the late moving meetings.
 The [return comparison](ECHO.md) shows why even a
 stable frequency ratio here leaves proper time open. There is
 no particle identification or mass measurement. The final law
@@ -138,7 +140,7 @@ the two bounded settlements separately.
 ### Reproduce
 
 From this directory use Python 3.10 or later. The first
-four commands use only the standard library. The last three
+five commands use only the standard library. The last three
 require NumPy and a C11 compiler. Each acquisition compares
 the decompressed archive exactly. The readers pin its SHA-256
 and the native fingerprints identify the settlements.
@@ -146,6 +148,7 @@ and the native fingerprints identify the settlements.
 ```sh
 python3 -IBS catalogue.py
 python3 -IBS release.py
+python3 -IBS control.py
 python3 -IBS read.py
 python3 -IBS radar.py
 python3 -IB acquire.py

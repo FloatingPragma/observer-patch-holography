@@ -164,6 +164,90 @@ The test leaves larger impulses, earlier contact, changes
 in traffic, extended wakes and other observer descriptions
 open. It establishes no general lower bound on physical work.
 
+### Would the same push on a blank also travel?
+
+Put the same impulse of two counts per sign on the opening
+without the stationary pair. Call this the control. On these
+eight stripes, **if the loaded run ever becomes just a moving
+pair, the control carries at least one positive count through
+each of its joint meetings from step 24 onwards**. In particular
+the control cannot become blank. Step zero is the impulse.
+The statement allows arbitrary initial sites and all translates
+of the positive moving cycle. It concerns the signed recurrence
+on the repeating interior, including impulses which might
+have no legal opening. It is not a measurement of a force.
+
+Here is the finite reduction in [control.py](control.py).
+Write the impulse as X−D with disjoint positive and negative
+parts. The previous bound restricts D to 32 phase and site
+choices. A moving meeting is disjoint from Q and repeats every
+eight steps. Hence there can never be cancellation of differences
+from Q in a successful run. By step eight the deficits cover Q
+and the loaded run consists of just two positives.
+
+For each D also propagate −D **alone**. On step eight its two
+counts are separate. The following table gives their possible
+second coordinates and the recurrent first routes of positives.
+The positive columns are residues modulo eight. Every positive
+first route is recurrent by step eight.
+
+| Phase | Moving | Fixed | Negative alone |
+| ---: | --- | ---: | --- |
+| 0 | 0, 1 | 5 | −4, −3, −1 |
+| 1 | 1, 2 | 6 | −4, −3, −1 |
+| 2 | 1, 2 | 7 | −5, −3, −2 |
+| 3 | 0, 1 | 6 | −5, −4, −1 |
+
+Each column maps bijectively to its next row by the indicated
+first route. This follows by applying the three-door rule.
+Coordinates in the same row and stripe translate by the same
+step. The separated negatives therefore stay separate and
+cannot reach a moving first route after step eight.
+
+Trace an ordinary positive first route from each site in X.
+Suppose one avoids both Q and the negative-only sites from
+step zero through eight.
+
+* In the loaded run it carries a positive difference through
+  step eight. At each departure Q is absent there and positive
+  differences cannot cancel. In the control the same route
+  stays positive. Indeed the control dominates the negative-only
+  run everywhere by monotonicity. At each step the route sends
+  at least one more count to its next site than the negative-only
+  run, whose total there is zero.
+* From step eight the loaded run has only positives. Its route
+  continues through every later meeting. To reach a moving
+  meeting it must already be on the moving cycle at eight.
+  The negative-only sites can never intercept it again.
+  Thus it continues through the same meetings in the control.
+
+It remains to check when **both** starting routes hit Q or
+the negative-only sites by step eight. Take every first-route
+preimage back to the initial phase, remove sites of D and try
+all unordered pairs with repetition. This gives 904 cases.
+
+| Phase | Lost difference by eight | Stay apart | Rest | Move with control present |
+| ---: | ---: | ---: | ---: | ---: |
+| 0 | 117 | 211 | 3 | 15 |
+| 1 | 55 | 89 | 2 | 9 |
+| 2 | 98 | 79 | 5 | 5 |
+| 3 | 113 | 87 | 14 | 2 |
+
+After excluding losses, inspect the first meeting in steps
+16 through 24 inclusive. If there is none, both paths have
+followed first routes separately for eight steps and cannot
+meet later. Every meeting found is either the stationary
+cycle or the moving one. In all 31 moving cases the control
+has exactly one positive count there. Its first route follows
+every subsequent meeting, protected by the same separation
+from the negative-only sites.
+
+A control carrying one branch and a loaded run carrying two
+can still have distinguishable readings. This result excludes
+a clean release with a silent signed control. A larger drive,
+a wake, or changes in the ordinary traffic require a different
+comparison. No rule for physical inertia follows from this test.
+
 ## Exhausting the tables
 
 Choose chart steps (1,0), (0,1), (−1,−1) on the even lane

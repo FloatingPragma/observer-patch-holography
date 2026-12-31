@@ -144,3 +144,71 @@ def test_minimal_pulse_by_forward_enumeration():
             if tuple(sorted((x, y))) == bound["erased"](t+9):
                 found.add(pair)
         assert found == layers[t]
+
+
+def test_release_on_the_empty_control():
+    from collections import Counter
+    from functools import lru_cache
+    from itertools import combinations_with_replacement
+
+    check = run_path(str(HERE / "paired_clock" / "control.py"))
+    assert check["audit"]() == [
+        (117, 211, 3, 15), (55, 89, 2, 9), (98, 79, 5, 5), (113, 87, 14, 2)]
+    bound = check["BOUND"]
+    rest = bound["REST"]
+    table = R["LAB"]["TABLE"]
+
+    @lru_cache(None)
+    def walk(t, sign, x, j):
+        return C["ROUTES"]["walk"](table, sign, t, x, j)
+
+    def advance(t, counts):
+        out = Counter()
+        for x, n in counts.items():
+            sign = 1 if n > 0 else -1
+            for j in range(abs(n)):
+                out[walk(t % 4, sign, x, j)] += sign
+        return out
+
+    # Instead of taking preimages, scan the box containing all eight-step cones.
+    for t, layer in enumerate(bound["ancestors"]()):
+        for d in layer:
+            negative = Counter()
+            negative.subtract(d)
+            targets = []
+            for k in range(t, t+9):
+                targets.append(set(rest[k % 4]) | set(-negative))
+                negative = advance(k, negative)
+            assert all(max(abs(i), abs(j)) <= 10 for group in targets for i, j in group)
+            pool = []
+            for start in product(range(-18, 19), repeat=2):
+                if start in d:
+                    continue
+                x = start
+                for h, sites in enumerate(targets):
+                    if x in sites:
+                        pool.append(start)
+                        break
+                    x = walk((t+h) % 4, 1, x, 0)
+            assert pool == check["pool"](t, d)
+            for a in combinations_with_replacement(pool, 2):
+                expected = check["compare"](t, d, a)
+                if expected == "loss":
+                    continue
+                blank = Counter(a)
+                blank.subtract(d)
+                loaded = blank.copy()
+                loaded.update(rest[t])
+                meetings = []
+                for h in range(41):
+                    if h >= 24 and len(+loaded) == 1:
+                        gate, = +loaded
+                        meetings.append(((t+h) % 4, gate[1] % 8, blank[gate]))
+                    blank = advance(t+h, blank)
+                    loaded = advance(t+h, loaded)
+                if expected == "apart":
+                    assert not meetings
+                elif expected == "rest":
+                    assert len(meetings) >= 4 and all(m[:2] == (1, 6) for m in meetings)
+                else:
+                    assert len(meetings) >= 2 and set(meetings) == {(1, 2, 1)}
