@@ -473,3 +473,41 @@ def test_clock_patterns_in_return_books():
             for (x, _, seq), (y, _, _) in zip(pair, reversed(pair), strict=True):
                 for i, j in enumerate(seq, 1):
                     assert not j or arrival[y, j] < arrival[x, i]
+
+
+def test_twelve_transfers_if_ordinary_visits_can_skip_all_doors():
+    from collections import Counter
+
+    lab = run_path(str(HERE / "paired_clock" / "circuit_run.py"))
+    rows = ("01 12 .. 12 22 ..", "02 .. 22 20 .. 00", ".. 22 21 .. 02 02",
+            "12 02 .. 11 12 ..", "11 .. 11 11 .. 00", ".. 13 22 .. 02 01")
+    tile = {(i, j): tuple(map(int, pair)) for i, row in enumerate(rows)
+            for j, pair in enumerate(row.split()) if pair != ".."}
+
+    def traffic(x, t):
+        h, n = tile[x[0] % 6, x[1] % 6]
+        return (h, n) if t % 4 < 2 else ((h+n) % 3, 3-n)
+
+    step = lab["step"]
+    for t in range(4):
+        for x in tile:
+            if sum(x) % 3 != t % 2:
+                continue
+            count = 0
+            for i in range(3):
+                h, n = traffic(step(x, i), t-1)
+                count += (i-h) % 3 < n
+            assert count == traffic(x, t)[1]
+
+    pair = Counter({(0, 0): 2})
+    meetings = {}
+    for t in range(13):
+        if len(pair) == 1:
+            meetings[t], = pair
+        following = Counter()
+        for x, k in pair.items():
+            h, n = traffic(x, t)
+            assert n+k <= 3
+            following.update(step(x, h+n+i) for i in range(k))
+        pair = following
+    assert meetings == {0: (0, 0), 9: (2, 2), 12: (0, 0)}

@@ -222,6 +222,29 @@ this relaxation leaves no shorter route.
 | 8 | 3, 4 | 27, 79 | 0 |
 | 12 | 3, 4, 5, 6 | 472, 369, 817, 2620 | 0 |
 
+That restriction on ordinary visits matters. With zero or
+three payments allowed, there is a shorter example. In the
+table below each entry gives the first door and payment count
+for phase 0 or 1. Take x and y modulo six for the row and
+column. Dots mark unused positions. On the other visit,
+advance by that count modulo three and pay the remaining
+doors.
+
+    01 12 .. 12 22 ..
+    02 .. 22 20 .. 00
+    .. 22 21 .. 02 02
+    12 02 .. 11 12 ..
+    11 .. 11 11 .. 00
+    .. 13 22 .. 02 01
+
+At all 24 positions, counting the incoming payments gives
+the stated ordinary counts. Launch two changes from (0,0)
+at phase zero and follow the first unpaid doors. Both reach
+(2,2) after nine transfers and both return after twelve.
+This is a calculation on a different repeating chart. The
+[tests](../../../../test_paired_clock.py) check its balance
+and return.
+
 ### Attainment
 
 The [opening](circuit_run.py) repeats a tile with both chart
