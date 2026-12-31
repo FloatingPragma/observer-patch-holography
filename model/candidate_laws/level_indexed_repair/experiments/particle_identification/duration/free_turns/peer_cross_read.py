@@ -45,7 +45,7 @@ def arms(chart, row, stop, bypass=False, start=START):
         yield terms
 
 
-def crossing(chart, rows, times, bypass=False, start=START):
+def crossing(chart, rows, times, bypass=False, start=START, lines=None):
     assert rows.keys() == SIGNS.keys() | {"early", "late"}
     for row in rows.values():
         L["issued"](chart, row)
@@ -67,6 +67,8 @@ def crossing(chart, rows, times, bypass=False, start=START):
         first, second = arms(chart, rows[key], key[1], bypass, start)
         if bypass:
             avoid_contact(first, second, both=start != START)
+        if lines is not None:
+            lines.append(tuple({(k[1], k[3]) for k in arm} for arm in (first, second)))
         P["add"](inner, first, sign)
         P["add"](outer, second, sign)
     assert not outer
@@ -210,6 +212,47 @@ def avoid_contact(*spans, both=False):
             assert all({k[1], k[3]} != {139, 106} for k in span)
 
 
+def common_contacts(chart, original, extra, lines, times):
+    """Test one faulty contact at a time, retaining all other exact ties."""
+    left, right = [set.intersection(*side) for side in zip(*lines, strict=True)]
+    assert left == {(139, 102), (102, 137), (137, 104), (104, 141), (141, 104), (104, 75)}
+    assert right == {(106, 143), (143, 174), (71, 46), (46, 27), (27, 12), (12, 25), (25, 10)}
+    # A common increase over all trials plus six steps on each crossing arm.
+    always = {(106, 143): 1, (143, 174): 1, (225, 182): 1, (141, 104): 2, (81, 54): 2}
+    added = Counter(left | (right - {(106, 143), (143, 174)}))
+    added[25, 10] += 1
+    slow, changes = {}, {p: {} for p in left | right}
+    for i, row in enumerate(original + extra):
+        panel = edges(chart, row)
+        trial = i >= len(original)
+        costs = Counter(always)
+        if trial:
+            costs.update(added)
+        d = slopes(chart, row, panel, costs)
+        for a, b, k, _ in panel:
+            value = d[b]-d[a]
+            assert slow.setdefault(k, value) == value
+        has_return = any(b == Y for a, b, _, _ in panel)
+        # On the inner side choose the mismatch on the trials missing Y.
+        # On the outer side choose the mismatch on the trials containing Y.
+        for contact, mapping in changes.items():
+            if trial and contact in left and not has_return:
+                slip = slopes(chart, row, panel, {contact: 1, (25, 10): 1})
+            else:
+                mark = (25, 10) if contact in left else contact
+                slip = slopes(chart, row, panel, None, mark if trial else None)
+            for a, b, k, _ in panel:
+                mapping.setdefault(k, set()).add(slip[b]-slip[a])
+    for contact, mapping in changes.items():
+        bad = [k for k, s in mapping.items() if len(s) > 1]
+        assert bad
+        for k in bad:
+            assert (k[1], k[3]) == contact and mapping[k] == {0, 1} and slow[k] > 0
+        for span in times.values():
+            assert all(not slow[k] and len(mapping[k]) == 1 for k in span)
+            assert sum(next(iter(mapping[k]))*v for k, v in span.items()) == 1
+
+
 def check():
     chart, *_ = Z["inputs"]()
     # Discard every triggered trial, including the two original order constraints.
@@ -229,7 +272,8 @@ def check():
         L["issued"](chart, row)
         opening(chart, row, 102, (137,))
         opening(chart, row, 139, 178, (102,), 102)
-    crossing(chart, paired, times)
+    lines = []
+    crossing(chart, paired, times, lines=lines)
     certificate(chart, rows, paired, times)
     extra = [*paired.values(), *missed.values()]
     original = list(rows.values())
@@ -241,7 +285,7 @@ def check():
         if name[0].isdigit():
             spans, _ = V["panel"](chart, row, L["START"])
             avoid_contact(*spans)
-    crossing(chart, bypass, times, bypass=True)
+    crossing(chart, bypass, times, bypass=True, lines=lines)
     extra.extend(bypass.values())
     witnesses(chart, original, extra, times, (139, 106))
 
@@ -255,10 +299,11 @@ def check():
         opening(chart, row, 221, 176, 270, (176,), (178,))
         spans, _ = V["panel"](chart, row, L["START"])
         avoid_contact(*spans, both=True)
-    crossing(chart, trials, other, bypass=True, start=(50, 73, 1))
+    crossing(chart, trials, other, bypass=True, start=(50, 73, 1), lines=lines)
     original.extend(calibration.values())
     extra.extend(trials.values())
     witnesses(chart, original, extra, times, (25, 10))
+    common_contacts(chart, original, extra, lines, times)
     print("No trigger orders. Twelve positive delays and T1 give 7g. Both limits checked.")
 
 

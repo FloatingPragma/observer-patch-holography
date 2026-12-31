@@ -80,6 +80,17 @@ The next comparison needs an independent limit on delays or their absolute varia
 
 The last comparison leaves two mismatched labels, both on the same payment from 25 to 10. For any proposed fractional tolerance, choose the common increase much larger than the postponement divided by that tolerance. The difference between copies then fits the tolerance while the work interval can exceed any fixed multiple of g. This describes possible clocks, without asserting that such drift actually occurs.
 
+**Which contacts would need checking?** Intersect the actual paths on each side across all eighteen successful meetings. Thirteen directed payments occur on their respective sides every time.
+
+| Side | Directed payments common to every meeting |
+|---|---|
+| Through 102 | 139 to 102, 102 to 137, 137 to 104, 104 to 141, 141 to 104, 104 to 75 |
+| Through 106 | 106 to 143, 143 to 174, 71 to 46, 46 to 27, 27 to 12, 12 to 25, 25 to 10 |
+
+**Any one of the thirteen suffices to lose the upper limit.** The checker tests each payment separately. For a payment on the side through 106, postpone its first receipt in crossing trials with Y. For a payment on the side through 102, postpone the first receipt from 25 at 10 in those trials. On crossing trials without Y increase delays on the chosen payment and on 25 to 10 by one unit instead. Retain the original postponement on the calibration and work trials.
+
+For each choice the reader checks that all mismatched labels occur on the chosen payment alone. The function `common_contacts` constructs one further shift with positive increases for every such label, equal on matched occurrences, and zero on every timed return at 52. This gives the same arbitrarily small percentage discrepancy as above. These thirteen individual failures concern the limits of this comparison. The test does not classify contacts used in only some meetings.
+
 ## Replay
 
 Run `python -IBS peer_cross_read.py` to check the pinned journals and both limits. The [independent test](../../../../test_clocked_target.py) follows each payment forward from the fork and checks the twelve surviving terms. With the native dependencies run `python -IB peer_cross.py` and `python -IB peer_cross.py --paired` to reproduce the original and corrected records in both service orders. Repeat with `--bypass` and `--second` for the two changes of apparatus.
