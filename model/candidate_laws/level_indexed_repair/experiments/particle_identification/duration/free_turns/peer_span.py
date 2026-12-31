@@ -38,6 +38,9 @@ def run(bank, reverse, mount, funds, trigger=None):
     cut = b.credit + b.debit
     grants, prefix, permit = [], {}, None
     for u, n in funds:
+        if grants and trigger in ("short", "long"):
+            mark = (79, 52) if trigger == "short" else (46, 31)
+            prefix = wait_for(b, cut, mark, reverse)
         if trigger is not None and u == 16:
             event = ARM if trigger == "arm" else TRIGGERS[trigger]
             prefix = wait_for(b, cut, event, reverse)
@@ -102,7 +105,25 @@ def separate():
             yield f"{n}/{ref}/omit", first + second, left + right[:1], None
 
 
+def limits():
+    """Two carriers from a common intake, then two from conditional purchases."""
+    common = ((33, 52), (52, 79), (35, 18), (18, 7), (7, 16), (16, 7),
+              (46, 31), (14, 29), (29, 16), (50, 73), (73, 50))
+    fork = ((137, 176), (221, 176), (176, 137), (104, 75), (75, 54), (54, 33),
+            (178, 139), (139, 106), (106, 77), (77, 100), (100, 71), (71, 46))
+    for label, door in (("short", 14), ("long", 50)):
+        route = common + ((31, door),)
+        loop = ((79, 52),) if label == "short" else ((79, 110), (110, 83), (83, 110))
+        yield label + "/fork", route + loop + fork, ((137, 1), (221, 1)), None
+        funds = ((33, 1), (46, 1)) if label == "short" else ((46, 1), (33, 1))
+        yield label + "/ordered", route + ((79, 52),), funds, label
+        yield label + "/both", route + ((79, 52),), funds, None
+
+
 def settings(stage):
+    if stage == "limit":
+        yield from limits()
+        return
     if stage == "separate":
         yield from separate()
         return
@@ -229,7 +250,7 @@ if __name__ == "__main__":
                                           "first", "loop", "repeat", "seven", "match", "dial",
                                           "transfer", "route", "reserve", "warm", "source",
                                           "listen", "gate", "step", "sign", "hold", "separate",
-                                          "bridge"))
+                                          "bridge", "limit"))
     parser.add_argument("--record", action="store_true", help="Create a missing comparison archive.")
     args = parser.parse_args()
     if not __debug__:

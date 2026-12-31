@@ -24,3 +24,9 @@ Predict that 16 hears 7 then 29 before paying 7 on all four flights. With both p
 Require the same signed path from Y to the first payment from 16 to 7 in every race, and the same path from R to that payment for both launches of each route. In the calibration, subtract the two branches between a common receipt at 176 and that common finish. The increase from the short to the long path after R should equal the increase from setting 7 to 9 at 52. Check it against the earlier 2g using every ordered prefix since release.
 
 For the conditional launches, the short R path plus the positive wait from Y to R should equal the suffix from Y. The long R path should equal the positive wait from R to X plus the interval X to Y at setting 7 plus the same suffix. Thus the single interval at 52 should lie strictly between zero and 2g. Test the identical passage labels on the earlier mobile purchases. Predict that setting 10 there takes strictly between 3g and 5g at 52. A bound on a response including handling would leave the exact duration, proper time and rest mass open.
+
+## Follow-up after the two controls
+
+Both calibration releases and both conditional releases produced the predicted meeting. Buying both grants at the opening broke the short meeting as predicted. On the long route the whole release journal remained identical to that of the ordered experiment. It cannot certify the order of the grants. Keep the controller receipts as separate evidence.
+
+Now fund 33 on both routes and wait until X before funding 46. Predict that 16 will hear 29, pay 7 and hear 7 on the short route, and hear 7, pay 7 and hear 29 on the long one. On neither route should the two branches meet before the first payment to 7. Use the same first exits, level, preparation and two service orders.
