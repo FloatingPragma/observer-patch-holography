@@ -17,7 +17,7 @@ These are all the contributing stations' local slot counts pooled by slot. Run `
 
 ## 2b · An inequality that allows arbitrary expansion
 
-The [count clock theorem](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex) requires a suitable population of events measuring volume. The [split test](../interval_clock/SPLIT.md) checks flat spacetime even with unknown motion. Here the receiver is comoving and the scale factor is arbitrary. Test whether a count can estimate the volume of each metric diamond even if some individual payments miss possible signals. This aggregate hypothesis is weaker than identifying each path with causal contact.
+The [count clock theorem](../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex) requires a suitable population of events measuring volume. The [split test](../interval_clock/SPLIT.md) checks flat spacetime even with unknown motion. Here the receiver is comoving and the scale factor is arbitrary. Test whether a count can estimate the volume of each metric diamond even if some individual payments miss possible signals. The hypothesis of a common conversion from counts to volume is separate from the interpretation of individual paths.
 
 Take the minimizing panel dates as conformal dates. At the six corners these dates are fixed up to origin and unit under the [static criterion](RING.md#why-all-minimizers-agree). This is an explicit choice of dating. Use the same dates for the comparison with curved spaces. Assume
 \[
