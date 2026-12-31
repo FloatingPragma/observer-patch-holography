@@ -50,7 +50,17 @@ This [longer comparison](DUAL_PHASE_PLAN.md) follows inspection of the data. It 
 
 The [counterexample](dual_memory.py) changes the two long spans by different amounts. It eliminates the circuit equations, chooses a free coefficient in their residual comparison and solves for the remaining changes of delay. It then integrates these changes along the actual payments in each release and checks every edge individually. Scale the changes down to preserve the strict orders and positive delays. A strict starting assignment exists. For example, space successive service visits apart, put the three possible issues in increasing order and put the receipts later in incoming slot order. After the first intake each immediate response used here reaches its recipient on the next service of the paying lane. This construction witnesses consistency only. The reader uses no service dates as measurements.
 
-This refutes identification from these equations when the previous doors can affect handling. It does not show that the law selects either timing or that other measurements cannot distinguish them.
+This rules out identification from the initial 34 purchases and that flight under this larger response model.
+
+## 2b · Eight more purchases resolve the ambiguity
+
+**U and W each recover the span of an earlier empty launch even when both previous doors can affect handling.** The [additional test](DUAL_HANDLING_PLAN.md) uses the [network purchases](../../../../../duration/free_turns/WEIGHED_NETWORK_PLAN.md) numbered 215 to 222. Keep 212 to 214 outside the calibration. Use a separate set of 42 purchases for each receiving priority at I. The previous door at either end of a passage means its last recorded outgoing door before the corresponding receipt, with a separate value for no issue yet since opening.
+
+For each priority use the earlier stopped-branch control with width ten, positive sense, extra settings 0/0, zero turns, ordinary T priority, X vacant, 24 extra at D and 22 at L. Call U's fourth-to-seventh span on this control S. Hide T. From each book set on the 26 sites form signed sums along paths between the required receipts. Reduce the difference of each sum from S against **only the independent purchase circuits**. No equation from the empty control or the optical flights enters this calibration.
+
+W's corresponding span on that control equals S. On all 384 final settings per priority, both U and W give S. Within each set there are 60 distinct visible book collections. The two widths agree by contact. These are exact checks on the sample. The comparison with the empty control followed inspection. The extra purchases with reversed I priority tested a prediction about the existing records.
+
+The original 34-purchase alternative cannot satisfy these additional comparisons. We have no conversion of S to proper seconds. The longer comparison uses the surrounding records including I. It still assumes that the same specified local circumstances give the same response across releases. Longer memory or changes to the instruments could matter.
 
 ## Replay
 
@@ -66,4 +76,5 @@ python -IB dual.py pulses
 python -IB dual.py holdout
 python -IB dual.py exit
 python -IB dual.py reversed
+python -IB dual.py network
 ```

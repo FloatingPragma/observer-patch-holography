@@ -114,11 +114,14 @@ def collect(width, sense, stage):
     return dict(trials=trials, chart=chart, source=ref["source"], original=ref["original"])
 
 
-def purchases(reverse=False):
+def purchases(reverse=False, network=False):
     rate = run_path(str(HERE / "rate.py"))
     lab = rate["P"]
 
     def settings():
+        if network:
+            yield from ((k, v) for k, v in lab["boundary"]() if k != "pair")
+            return
         if reverse:
             yield from rate["pulses"]()
             yield from ((k, v) for k, v in lab["probes"]() if int(k) <= 211)
@@ -136,8 +139,8 @@ def purchases(reverse=False):
 
 
 def main(stage, record):
-    calibration = stage in ("pulses", "reversed")
-    data = purchases(stage == "reversed") if calibration else {}
+    calibration = stage in ("pulses", "reversed", "network")
+    data = purchases(stage != "pulses", stage == "network") if calibration else {}
     senses = () if calibration else (1,) if stage == "pilot" else (1, -1)
     for sense in senses:
         for width in (9, 10):
@@ -155,7 +158,7 @@ def main(stage, record):
 
 
 if __name__ == "__main__":
-    stages = ("open", "pilot", "guard", "holdout", "exit", "pulses", "reversed")
+    stages = ("open", "pilot", "guard", "holdout", "exit", "pulses", "reversed", "network")
     if (not __debug__ or len(sys.argv) < 2 or sys.argv[1] not in stages
             or sys.argv[2:] not in ([], ["--record"])):
         raise SystemExit(f"Choose one of {stages}. --record creates a missing archive.")

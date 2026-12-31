@@ -18,6 +18,7 @@ J, A = R["J"], R["A"]
 L, V, W, EDGE, BRANCH = 33360919, 33360916, 33360912, 33364017, 32670742
 PAIRS = ((D, H, 3), (L, V, 3), (L, W, 3), (L, W, 6))
 HASHES = {
+    "network": "0139f68afa4f95fd1d91387b6b100f72c71a1efa79a7ea1ee40058ce0f495c78",
     "reversed": "86d6415e946f33b4b1411661e968106adfca8a6ce3e79927278e734b8afb1e3a",
     "open": "8dc36aa55be1f7092ed58913044180b9aed555f6f38b67201f1c8c309e961317",
     "pilot": "f028146e245894d13e0b2cff4487f3cc8273b429bf701a11d073ccfeafe8e5b8",
@@ -57,14 +58,20 @@ def train():
     return chart, homes, area, old, new, unit, tail, reverse
 
 
-def reverse_calibration(chart, area, homes, chosen):
-    data = load("reversed")
+def reversed_books(chosen, name):
+    data = load(name)
+    chosen = chosen.copy()
     assert set(chosen) == set(data["changed"])
     for k, word in data["changed"].items():
         if word is not None:
             chosen[k] = chosen[k] | {str(I): word}
     encoded = json.dumps(chosen, sort_keys=True, separators=(",", ":")).encode()
     assert sha256(encoded).hexdigest() == data["digest"]
+    return chosen
+
+
+def reverse_calibration(chart, area, homes, chosen):
+    chosen = reversed_books(chosen, "reversed")
     reverse = chart | {I: [chart[I][0], chart[I][1][::-1]]}
     panels = [list(C["passages"](reverse, area, raw)) for raw in chosen.values()]
     cal = A["Calibration"](*panels, select=PRIOR["thin"])
