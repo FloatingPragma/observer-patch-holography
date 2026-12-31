@@ -163,6 +163,7 @@ def run():
         "../experiments/particle_identification/duration/free_turns/peer_series_limits.py",
         "../experiments/particle_identification/duration/free_turns/peer_guide_read.py",
         "../experiments/particle_identification/duration/free_turns/peer_arc_read.py",
+        "../experiments/particle_identification/duration/free_turns/peer_ring_read.py",
         "../experiments/particle_identification/duration/free_turns/peer_arc_limits.py",
         "../experiments/particle_identification/duration/free_turns/range_check.py",
         "../experiments/particle_identification/duration/free_turns/remote_check.py",

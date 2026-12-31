@@ -264,3 +264,29 @@ def test_two_baseline_bounds():
 
     limits = run_path(str(ROOT / "peer_arc_limits.py"))
     limits["check"]()
+
+
+def test_clock_closure_without_launch_orders():
+    """Trace both directions backwards. Use no information about elapsed time."""
+    read = run_path(str(ROOT / "peer_ring_read.py"))
+    read["check"]()
+    data, chart = records("ring_match")
+    reroute, other = records("reroute")
+    arms, guides = Counter(), Counter()
+    for key, coefficient in (("AA", 1), ("BB", -1), ("AB", 1), ("BA", 1), ("AA11", -2)):
+        walk = paths(data[key], chart)
+        start = (131, 168, 1)
+        end = (73, 102, 1) if key in ("AB", "BB") else (139, 178, 1)
+        both = walk(start, end)
+        assert len(both) == 2
+        for path in both:
+            target = arms if path[0][-1][0] == 131 else guides
+            target.update({k: coefficient*n for k, n in Counter(path).items()})
+            if target is arms and key != "BB":
+                case = "11/1/11" if key == "AA11" else "2/1/2"
+                clock = paths(reroute[case], other)
+                inside, = clock((264, 215, 1), (260, 215, 1))
+                assert Counter(path) >= Counter(inside)
+                target.subtract({k: coefficient*n for k, n in Counter(inside).items()})
+    assert not any(guides.values())
+    assert [n for n in arms.values() if n] == [1]*32

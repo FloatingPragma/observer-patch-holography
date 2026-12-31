@@ -1,6 +1,6 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
-**Return intervals (OW-03, OW-26).** On bounded Level 202 [sixteen junctions](../experiments/particle_identification/duration/free_turns/PEER_ARC.md) transfer the calibration at 52 to the return at 215. With repeatable passage delays their two intervals on the shortest corrected route add to more than 22 increments. The upper bound of 27 requires supplied launch orders. The full return at 135 can still take arbitrarily long.
+**Return intervals (OW-03, OW-26).** On bounded Level 202 [sixteen junctions](../experiments/particle_identification/duration/free_turns/PEER_ARC.md) transfer the calibration at 52 to the return at 215. With repeatable passage delays their two intervals on the shortest corrected route add to more than 22 increments. [Crossing two paths](../experiments/particle_identification/duration/free_turns/PEER_RING.md) puts the sum below 47. Supplied launch orders lower that limit to 27. The full return at 135 can still take arbitrarily long.
 
 **One listener (OW-03, OW-26).** On bounded Level 202 [observer 12 distinguishes seven changes](../experiments/particle_identification/duration/free_turns/PEER_GUIDE.md) from arrival order on at most two copies. All 224 races and 32 controls matched the predictions. Setup at 160 affected the first guide at 123. The rerouted guide gives equal increments under repeatable passage delays. Both baseline durations remain open.
 
