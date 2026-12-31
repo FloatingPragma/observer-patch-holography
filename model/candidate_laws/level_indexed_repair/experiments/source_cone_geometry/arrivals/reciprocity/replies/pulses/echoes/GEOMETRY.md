@@ -61,3 +61,34 @@ Take the smooth value at zero. The positive factor preserves the causal cones. I
 Here \(Y=e^{\phi(x_s,0)}y+o(y)\) and the first derivatives of the metric vanish at the station. Opposite signs of \(\kappa\) therefore predict opposite relative accelerations. A free probe near 774 in the flat example can keep a constant separation. The [metric theorem](../../../../../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex) requires clock information through every event. Even eight complete paths on one line leave this transverse comparison missing.
 
 A physical test would need independent evidence of transverse separation, initial relative rest and release, plus a reading sensitive to the subsequent separation. A change in the [waiting time of a paid walk](LOOPS.md) alone cannot establish those premises. Run `python -IBS geometry.py` here for the order and interval checks. The geometric examples are explicit alternatives to distinguish, with no inference of Einstein gravity or a measured proper-time unit.
+
+## 2b · How much motion would Minkowski spacetime require?
+
+A local instrument on 197 could test a prediction of every realization in a single Minkowski chart, even if it cannot see 774 move. Take light speed one in the comparison model. Let \(q\) denote coordinate time per unit proper time at 197 in a static chart with both clocks at rest and 774's rate set to one. In a static metric this is the ratio of the lapse at 774 to that at 197. Here we retain the positive causal comparisons. We leave travel and handling free and make no demand that a missing comparison be spacelike.
+
+| Proposed proper durations | Exact open interval for static \(q\) | Lower limit on accumulated proper acceleration in Minkowski spacetime |
+|---|---|---:|
+| Count each receipt between marks | \((1746/1739,1846/1805)\) | 0.17939 |
+| Spread each cycle uniformly | \((713b/720,720b/713)\) | 0.17025 |
+| Keep only the two cycle totals | \((213\cdot431/(212\cdot433),427\cdot431/(414\cdot433))\) | 0.02469 |
+
+The last column is dimensionless, rounded down. It applies to 197 over the window of 720 gaps, for any motion of 774. Each row makes a different clock assumption. No accelerometer reading was used.
+
+**Limits from the books.** With both local origins zero, the dates \(q A_i\) and \(B_j+c\) must satisfy
+\[
+ \max_{0\le i\le716}(q A_i-B_{i+4})<c<
+ \min_{0\le j\le717}(q A_{j+3}-B_j).
+\]
+In both longer openings the raw interval from \(A_{21}\) to \(A_{696}\) counts 1,739 receipts. The enclosed interval from \(B_{25}\) to \(B_{693}\) counts 1,746. In the reverse direction \(B_{11}\) to \(B_{718}\) counts 1,846 and encloses 1,805 from \(A_{14}\) to \(A_{714}\). These give the first row's bounds. The reader checks all comparisons weakly at each endpoint and strictly at an interior point. Mixing dates gives the whole interior. The second row follows from the [uniform bound](BOUNDS.md) and the third from the [phase bounds](WINDING.md) with ratio \(431/(433q)\).
+
+**A bound independent of frame.** Write \(L\) for the left limit in the relevant row. In every inertial frame 197 must reach a Lorentz factor greater than \(L\). The first two rows each give an enclosing interval at 197 with an enclosed duration at 774 equal to \(L\) times its own. For the third, the 67 enclosed durations sum to \(213\cdot431\) and the enclosing durations sum to \(212\cdot433-(A_{50}-A_{48})\). At least one ratio exceeds \(L\). In any inertial frame the enclosing coordinate interval must exceed the enclosed proper duration, since the connecting chains take positive coordinate time. Divide by the enclosing proper duration to bound the mean Lorentz factor of 197 on that interval.
+
+The lower limit is sharp for the **peak Lorentz factor** over all flat realizations and choices of frame with the stated positive comparisons. For any interior \(q\), keep 774 at rest. Choose feasible dates and extend them to all intermediate station marks in order. This is possible by [insertion](BOUNDS.md). Pick the station spacing so small that all required comparisons between stations are timelike. Between successive marks let 197 complete a circle at speed \(\sqrt{1-q^{-2}}\) with period equal to that coordinate gap. Use the same initial tangent each time so velocity is continuous. This gives exactly the chosen proper gaps. The same dates also admit the free static construction above with \(q\) replacing \(b\) and the new spacing. These witnesses need only the marked events. No optical path, force law or spatial resolution was supplied.
+
+**A local test.** Let \(V=\int|\boldsymbol{\alpha}|\,d\tau\) be integrated proper acceleration at 197. Assume a continuous, piecewise smooth four-velocity. Choose the inertial frame instantaneously at rest with 197 halfway through this accumulated amount. In this frame its four-velocity is \((\cosh\rho,\sinh\rho\,\mathbf n)\) for unit direction \(\mathbf n\). Differentiating with respect to proper time gives
+\[
+ |\boldsymbol{\alpha}|^2=\dot\rho^2+\sinh^2\rho\,|\dot{\mathbf n}|^2 .
+\]
+Thus rapidity from rest is at most \(V/2\) in either direction along the path, including by continuity at rest. The peak bound forces \(V>2\operatorname{arcosh} L\). This gives the table. We make no claim that this acceleration bound is optimal. With error at most \(e\) on every full cycle, the third lower ratio becomes \(213(431-e)/(212(433+e))\). It exceeds one only for \(e<7/425\).
+
+An independent upper limit on \(V\) below this threshold would exclude even accelerated motion in Minkowski spacetime under the chosen clock assumption. A clock conversion error remains an alternative to curvature. Neither a sum of payment delays nor the motion in the example supplies such an instrument.

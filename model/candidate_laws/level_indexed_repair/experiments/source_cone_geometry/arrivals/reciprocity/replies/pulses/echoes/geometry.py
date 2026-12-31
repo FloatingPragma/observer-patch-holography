@@ -65,6 +65,30 @@ def chains(row, n):
     return count
 
 
+def receipt_limits(row):
+    """Test the raw clock hypothesis directly from the first issues."""
+    marks, _, _ = letters(row, 720)
+
+    def counts(u):
+        m = marks[u]
+        return [k-m[0]-3*i for i, k in enumerate(m)]
+
+    a, b = counts(197), counts(774)
+    assert all(x < y for v in (a, b) for x, y in zip(v, v[1:]))
+    assert (b[693]-b[25], a[696]-a[21]) == (1746, 1739)
+    assert (b[718]-b[11], a[714]-a[14]) == (1846, 1805)
+
+    def room(p, q):
+        # q times the remaining freedom in the origin, at ratio p/q.
+        lower = max(p*x-q*y for x, y in zip(a, b[4:]))
+        upper = min(p*x-q*y for x, y in zip(a[3:], b))
+        return upper-lower
+
+    assert room(1746, 1739) == room(1846, 1805) == 0
+    assert room(24136, 23815) > 0
+    return a, b
+
+
 def excess(n, gaps):
     """Enclosed B duration minus enclosing A duration at the specified starts."""
     assert len(gaps) == 168 and min(gaps) > 0 and sum(gaps) == 433
@@ -100,7 +124,9 @@ def check():
     assert sha256(raw).hexdigest() == P["PIN"]
     rows = json.loads(gzip.decompress(raw))
     counts = [chains(row, 560) for row in P["W"]["archive"]()]
-    counts.extend(chains(row, 720) for row in rows)
+    for row in rows:
+        counts.append(chains(row, 720))
+        receipt_limits(row)
     b = Fraction(431, 165)/Fraction(433, 168)
     assert b > 1 and 0 < 1-1/b**2 < 1
     return counts, gain(716), gain(720), 713*Fraction(431, 165)-720*Fraction(433, 168)

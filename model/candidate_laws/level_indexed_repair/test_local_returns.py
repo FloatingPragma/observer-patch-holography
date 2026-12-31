@@ -177,3 +177,29 @@ def test_enclosed_proper_time_and_alternative_geometries():
             for offset in range(-5, 6):
                 dt = 2*offset+v % 2-u % 2
                 assert (dt >= h) == (7*dt > 6*h)
+
+
+def test_static_lapse_and_inertial_motion_limits():
+    import gzip
+    import json
+    from math import acosh
+
+    g = run_path(str(ECHOES / "geometry.py"))
+    for row in json.loads(gzip.decompress((ECHOES / "phases.json.gz").read_bytes())):
+        a, b = g["receipt_limits"](row)
+        # Compare every lower origin bound to every upper one directly.
+        low, high = Fraction(0), Fraction(2)
+        for i in range(717):
+            for j in range(718):
+                x, y = a[j+3]-a[i], b[j]-b[i+4]
+                if x > 0 and y*low.denominator > x*low.numerator:
+                    low = Fraction(y, x)
+                elif x < 0 and y*high.denominator > x*high.numerator:
+                    high = Fraction(y, x)
+                elif not x:
+                    assert y < 0
+        assert (low, high) == (Fraction(1746, 1739), Fraction(1846, 1805))
+    b_rate = Fraction(431, 165)/Fraction(433, 168)
+    for lower, printed in ((Fraction(1746, 1739), 17939), (713*b_rate/720, 17025),
+                           (Fraction(213*431, 212*433), 2469)):
+        assert printed < 200000*acosh(lower) < printed+1
