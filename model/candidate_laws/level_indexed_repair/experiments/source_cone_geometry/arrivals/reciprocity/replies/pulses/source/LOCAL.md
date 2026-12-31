@@ -4,6 +4,8 @@
 
 This is level-indexed repair v0.1. The final law remains open. [Plan](LOCAL_PLAN.md) · [Openings and supplies](THREE.md) · [Local reader](local.py) · [Changes of preparation](changes.py)
 
+[When the measured comparisons force uniform steps](SHAPE.md)
+
 ## 2a · Assemble one reading
 
 | Caller | Sites in order of reading | Far receiver |

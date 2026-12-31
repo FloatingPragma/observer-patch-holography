@@ -89,7 +89,7 @@ def returns(books, shared, observer, payer):
     return values
 
 
-def linked(books, shared, clocks, scores):
+def linked(books, shared, clocks):
     """Match the three calls through 375 and the two outward routes."""
     outgoing = {}
     for route in T["G"]["ROUTES"]:
@@ -115,12 +115,18 @@ def linked(books, shared, clocks, scores):
         if all(t in clocks for t in ends):
             groups.append(tuple(clocks[t] for t in (call, *ends)))
     assert len(groups) == 138
+    return groups
+
+
+def verify_transfer(reports, instruments, scores):
+    ordered = (instruments[2], instruments[0], instruments[1])
+    groups = [tuple(dial[word] for word, (dial, _) in zip(triple, ordered)) for triple in reports]
     # The first two comparisons choose the positive affine map on the
     # enrolled range. No unwrapping outside one period is claimed.
     elapsed = [tuple((x-y) % Q for x, y in zip(group, groups[0])) for group in groups]
     assert elapsed[1] == (1, 1, 1)
-    for a, b, c in elapsed[2:]:
-        assert 1 < a == b == c
+    for i, (a, b, c) in enumerate(elapsed[2:], 2):
+        assert i == a == b == c
         scores["linked"] += 1
 
 
@@ -133,7 +139,7 @@ def compare(books, shared, doors, instruments, counts, steps):
                     for t in calls[69:214]]
         assert len(readings) == Q+1
         positions = [lookup[w] for w in readings]
-        clocks.update(zip(calls[69:214], positions))
+        clocks.update(zip(calls[69:214], readings))
         assert len(set(positions)) == Q and positions[0] == positions[-1]
         for gap, phase in enumerate(positions):
             assert (phase-positions[0]) % Q == gap % Q
@@ -149,17 +155,21 @@ def compare(books, shared, doors, instruments, counts, steps):
                 counts["bits"] += len(actual)
                 counts["near_tie" if observer == near else "far_tie"] += int(shifted == actual)
                 counts["shifted_errors"] += sum(a != b for a, b in zip(actual, shifted))
-    linked(books, shared, clocks, counts)
+    reports = linked(books, shared, clocks)
+    verify_transfer(reports, instruments, counts)
+    return reports
 
 
-def check():
+def check(cohorts=None):
     scores, steps = Counter(), Counter()
     for row in T["load"]():
         doors = {int(h): p[0] for h, p in row["contacts"].items()}
         instruments = [dial(path, T["tagged"](doors)) for path in ARMS]
         for trial in row["trials"]:
             books, shared = R["tickets"](row, trial)
-            compare(books, shared, doors, instruments, scores, steps)
+            triples = compare(books, shared, doors, instruments, scores, steps)
+            if cohorts is not None:
+                cohorts.append((row["reverse"], tuple(trial["extra"]), triples))
     return dict(scores), dict(steps)
 
 

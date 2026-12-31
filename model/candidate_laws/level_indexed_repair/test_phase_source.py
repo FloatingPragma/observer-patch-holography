@@ -105,10 +105,13 @@ def test_the_unknown_appointment_over_its_full_range():
 
 def test_local_readings_and_affine_transfer():
     local = run_path(str(SOURCE / "local.py"))
-    assert local["check"]() == ({
+    raw = []
+    assert local["check"](raw) == ({
         "correct": 67824, "repeat": 471, "bits": 5463600, "near_tie": 0,
         "shifted_errors": 2124676, "far_tie": 48846, "linked": 21352,
     }, {0: 231922, 1: 41258})
+    shape = run_path(str(SOURCE / "shape.py"))
+    assert shape["audit"](raw) == (4, ((329,), (527,), (356,)), 18904, 272)
 
 
 def test_local_dial_for_both_orders_at_every_site():
