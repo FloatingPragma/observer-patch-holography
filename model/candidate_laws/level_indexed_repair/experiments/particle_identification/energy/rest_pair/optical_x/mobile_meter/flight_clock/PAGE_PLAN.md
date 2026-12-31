@@ -1,0 +1,12 @@
+# Can U read the whole timing result on one release?
+
+**2a · One observer.** On the [D-first clock](PHASE_PLAN.md), U alone counts 8, 8, 9, 10, 11 or 11 D receipts through T's first reply on the five guide lengths and the vacant control. The paired unmarked prefixes at U coincide exactly. T's own prefix distinguishes both pairs. Supply three ordinary labels and leave the payments untouched. Predict a **single-copy** reader at U from its count, first T mask and retained page for AB at that alarm. No clocks from other releases enter.
+
+* A (bit 1) starts at T, B (bit 2) at 32670739 on the guide, C (bit 4) at 33360919 in the powered clock. The unlabelled discovery records put the first payment from that last source in the past of D's seventh payment to U. Predict C reaches U there and T on the following return from U.
+* For 10 guide payments from X to T, B should precede C at T. T should seal AB on its second new credit. At 12 payments, C should enter first on the same intake as B. T should seal AC instead. Both first replies should carry ABC. U should have C before either reply and thus copy the original without replacing it. Predict that the AB author distinguishes the two records.
+* For 14 and 16 payments predict counts 9 and 10. For 18 and vacancy predict 11, distinguished by the presence of B on T's reply. As an erasure control omit C. U should create its own AB page on both short routes, losing their timing distinction even though T remembers it. The two early first replies should then carry AB.
+* With no local supply left at X predict no B in the first reply. Replace X's unit with a local grant and expect the original payment and page results.
+
+**2b · Independent prediction.** On new copies add a return at Y via 32674305 before Y pays T. Use each of the three routes without the other return and again with it. From the two contact changes predict the same readings at fixed total length. The 20-payment path would arrive after the last clock alarm. Predict a tie with vacancy at U and check Y and T independently.
+
+**1 · Control.** Use level-indexed repair v0.1, the two original optical senses and both larger collars with opposite scans. Use the actual page registers of the service and save what U has by the first reply. Check their origins independently against both ends of each exchange. T's absolute credit includes earlier preparation, so classify by presence of the AB original, without borrowing a remote starting credit. Preserve failed controls. The final law remains open.
