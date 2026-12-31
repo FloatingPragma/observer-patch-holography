@@ -158,3 +158,53 @@ def test_two_clock_limits():
     rows[0][-1] = "0"
     with pytest.raises(AssertionError):
         checker["certificate"](chart, cases, rows)
+
+
+def test_single_home_clock():
+    reader = run_path(str(ROOT / "peer_guide_read.py"))
+    reader["check"]()
+    for name in ("guide", "joint"):
+        cases, chart = records(name)
+        for n in range(10, 14):
+            for m in range(17, 21):
+                requests = []
+
+                def ask(r):
+                    requests.append(r)
+                    row = cases[f"{n}/{m}/{r}/2"]
+                    tape = bytes.fromhex(row["books"]["12"])
+                    # Reveal nothing after the first issue. No route or setup data.
+                    return tape[:tape.index(chart[12][0].index(27))+1].hex()
+
+                first = reader["read"](chart[12], ask)
+                assert first == n+m-27
+                assert requests == ([3] if first == 3 else [3, 1 if first < 3 else 5])
+        with pytest.raises(ValueError):
+            reader["order"](chart[12], "03")
+        with pytest.raises(AssertionError):
+            reader["order"](chart[12], "0301")
+
+
+def test_joint_remainders_from_books():
+    """Trace both payments back from 27, keeping all intake and funding details."""
+    cases, chart = records("joint")
+    single, _ = records("refit")
+    solo = {}
+    for r in range(7):
+        back = paths(cases[f"solo/{r}"], chart)
+        solo[r], = back((170, 131, 1), (10, 25, 1))
+    fixed = {}
+    for key, row in single.items():
+        n, m = map(int, key.split("/"))
+        r = n+m-27
+        earlier = paths(row, chart)
+        first, = earlier((264, 215, 1), (260, 215, 1))
+        second, = earlier((33, 52, 1), (79, 52, 1))
+        back = paths(cases[f"{key}/{r}/2"], chart)
+        arms = back((131, 170, 1), (12, 27, 1))
+        assert len(arms) == 2
+        for size, inside in ((31, first+second), (3, solo[r])):
+            arm, = (a for a in arms if Counter(a) >= Counter(inside))
+            outside = Counter(arm)-Counter(inside)
+            assert sum(outside.values()) == size
+            assert fixed.setdefault(size, outside) == outside

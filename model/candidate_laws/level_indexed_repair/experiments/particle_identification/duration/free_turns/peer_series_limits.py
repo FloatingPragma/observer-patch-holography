@@ -31,7 +31,7 @@ def load(chart):
     return cases
 
 
-def certificate(chart, cases, source):
+def certificate(chart, cases, source, expected=49):
     slopes = {}
     for name, key, *data in source:
         a, b, i, c, j, slope = map(int, data)
@@ -39,7 +39,7 @@ def certificate(chart, cases, source):
         label, = (k for target, k in adj[a, b, i] if target == (b, c, j))
         assert label not in slopes and slope > 0
         slopes[label] = slope
-    assert len(slopes) == 49
+    assert len(slopes) == expected
     return slopes
 
 
@@ -73,7 +73,19 @@ def signatures(chart, row, rank):
     return keys
 
 
-def limits(chart, cases, slopes, times):
+def launches(name, key):
+    # Only the initial payments on the active arms move. In particular
+    # a one-grant control can send money to the idle arm much later.
+    early = set()
+    if name == "joint":
+        if not key.startswith("solo/"):
+            early.update(((135, 170, 1), START))
+        if not key.endswith("/3/1"):
+            early.update(((131, 170, 1), (170, 131, 1)))
+    return early
+
+
+def limits(chart, cases, slopes, times, *, extended=False):
     parents = defaultdict(set)
     panels = {}
     for case, row in cases.items():
@@ -99,30 +111,38 @@ def limits(chart, cases, slopes, times):
     for (name, key), (rank, sig, edges, pairs) in panels.items():
         series = name in ("series", "refit")
         low = offsets(rank, pairs, edges, slopes)
-        high = {a: -int(series and a == START) for a in rank}
+        high = {a: -int((series or name == "guide") and a == START) for a in rank}
+        early = launches(name, key)
+        assert early <= rank.keys()
+        guide = {a: -int(a in early) for a in rank}
         base = {a: 32*k+height[sig[a]] for a, k in rank.items()}
         for a, b, issued, following in pairs:
             assert base[a]-16*issued < base[b]-16*following
-            assert low[a] <= low[b] and high[a] <= high[b]
+            assert low[a] <= low[b] and high[a] <= high[b] and guide[a] <= guide[b]
             # Alternative with different travel times. A receiver orders
             # tied receipts by incoming slot. Issue order uses the local word.
             if rank[a] == rank[b] and not issued:
                 assert a[1] == b[1] and chart[a[1]][1].index(a[0]) < chart[b[1]][1].index(b[0])
         for a, b, label, _ in edges:
-            values = tuple(q[b]-q[a] for q in (base, low, high))
+            values = tuple(q[b]-q[a] for q in (base, low, high, guide))
             assert rank[b] == rank[a]+1
-            assert values[0] > 16 and values[1] == slopes.get(label, 0) and values[2] >= 0
+            assert values[0] > 16 and values[1] == slopes.get(label, 0) and min(values[2:]) >= 0
             assert seen.setdefault(label, values) == values
             passages += 1
+        if (170, 131, 1) in early:
+            r = int(key.split("/")[1 if key.startswith("solo/") else 2])
+            a, b = (170, 131, 1), (10, 25, 1)
+            assert base[b]-base[a] == 2495+64*r
+            assert low[b]-low[a] == r and high[b] == high[a] and guide[b]-guide[a] == 1
         if series:
             n, m = map(int, key.split("/"))
             assert low[BACK]-low[START] == n+m-18
-            assert high[BACK]-high[START] == 1
+            assert high[BACK]-high[START] == 1 and guide[BACK] == guide[START]
             assert base[BACK]-base[START] == 64*(n+m+15)
-    assert (len(seen), passages) == (1925, 118521)
+    assert (len(seen), passages) == ((2276, 192810) if extended else (1925, 118521))
     for n, terms in times.items():
-        assert tuple(sum(seen[k][j]*count for k, count in terms.items()) for j in range(3)) == (
-            64*n, n-1, 0)
+        assert tuple(sum(seen[k][j]*count for k, count in terms.items()) for j in range(4)) == (
+            64*n, n-1, 0, 0)
 
 
 def check():
