@@ -74,7 +74,14 @@ def settings(stage):
             funds = ((12, 1), (46, 1)) + (((16, 3),) if when != "off" else ())
             yield f"{label}/{when}", mount, funds, when if when in TRIGGERS else None
 
-    if stage == "span":
+    if stage == "seven":
+        common = base(67) + ((27, 12), (67, 44), (0, 3), (3, 8), (42, 65), (65, 92))
+        yield "direct", common + ((5, 12), (25, 12)), ((12, 1), (46, 1)), None
+        yield "later", common + ((5, 0), (25, 42)), ((12, 1), (46, 1), (5, 1), (25, 1)), None
+        for i in (0, 1):
+            mount = base(67) + ((67, 94 if i else 44), (94, 67), (52, 79), (35, 52), (79, 52))
+            yield from launches(i, mount, TRIGGERS)
+    elif stage == "span":
         for aim in (27, 69, 67):
             yield from launches(aim, base(aim), ("off", "opening", "early", "late"))
     elif stage == "race":
@@ -106,7 +113,8 @@ def acquire(stage):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("span", "unit", "change", "extra", "race", "first", "loop", "repeat"))
+    parser.add_argument("stage", choices=("span", "unit", "change", "extra", "race",
+                                          "first", "loop", "repeat", "seven"))
     parser.add_argument("--record", action="store_true", help="Create a missing comparison archive.")
     args = parser.parse_args()
     if not __debug__:
