@@ -288,3 +288,25 @@ def test_irregular_meeting_from_three_separate_arms():
     assert m["forecast"](roster, views, [full, (397, 415)])[0] is None
     changed = bytes(v if v % 8 >= 3 else 0 for v in bytes.fromhex(words["387"]))
     assert m["P"]["redact"](changed.hex())[1] == views[387][1]
+
+
+def test_sharp_drift_on_three_independently_dated_stops():
+    m = run_path(str(HERE / "crossing/meetings.py"))
+    for row in m["load"]():
+        n, ordinals = {48131: (243, (232, 236, 241)),
+                       48611: (283, (265, 271, 277))}[row["seed"]]
+        arm = row["arms"]["ordinary"]
+        roster = {int(k): p for k, p in row["roster"].items()}
+        views = {int(k): m["P"]["redact"](w) for k, w in arm["words"].items()}
+        full = tuple(roster[408][1])
+        seq, clocks = m["forecast"](roster, views, [full, full])
+        assert len(seq) == n+1 and seq[-1] == full
+        for u, k in zip((387, 397, 415), ordinals):
+            assert sum(u in g for g in seq) == k and clocks[u][0][k] == n
+        # P = 1000 and epsilon = 1. Check both extremal assignments at every
+        # possible link, even when some events did not occur on this branch.
+        for sign in (-1, 1):
+            t = [500*j+sign*max(0, j-4) for j in range(2*n+2)]
+            assert t[:5] == [0, 500, 1000, 1500, 2000]
+            assert all(499 <= y-x <= 501 for x, y in zip(t, t[1:]))
+            assert t[-1]-t[1] == 1000*n+sign*(2*n-3)

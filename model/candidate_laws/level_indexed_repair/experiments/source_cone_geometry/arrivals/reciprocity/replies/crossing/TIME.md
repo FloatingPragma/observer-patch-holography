@@ -54,6 +54,31 @@ Suppose each directed delay differs from its first measured transfer delay by at
 
 The longest forward paths to dated launches have 774 links on the ordinary openings and 1,660 with the reserve, including isolated dates. Even a separation of one period is safe under the latter worst-case bound only if the delay tolerance is below P divided by 13,282. The path bound is sufficient and can be loose when errors cancel.
 
-The books establish the ordered coincidences. They supply no independent bound on delay drift in proper time. Even a strictly increasing nonlinear change of dates that leaves the calibration events in place preserves every order and coincidence, while changing later elapsed times and many delays. Another physical process would need to constrain that change.
+## 2b · Exactly how stable would the delays have to be?
+
+There is a sharp answer when the two opening transfers used on every directed link have the same delay. Grant that calibration. All later immediate transfers on a link may differ from its opening delay by at most \(\epsilon\), where \(0\le\epsilon<P/2\). Take a payment at 408 with a forward certificate of relative date n, for \(n\ge2\). The interval T from the first intake at 408 to this one has the exact attainable range
+
+\[
+       nP-(2n-3)\epsilon \ \le T\le\
+       nP+(2n-3)\epsilon .
+\]
+
+**Upper bound on the error.** From a payer's first intake the forward path to its later launch alternates increments 0 and 1. It has \(2n\) links before the final link to 408. Its first four matches are \((1,1),(1,2),(2,2),(2,3)\), all covered by calibration. Each subsequent link contributes at most one delay error in the subtracted equation. This includes the final link. There are \(2n+1-4\) such terms. The unit P agrees throughout by the opening comparisons.
+
+**Attainment, even with all three witnesses.** For an existence proof assign duration \(P/2\) per successive receiving opportunity. Choose the origin at the first payer intake, so the first intake of 408 is at \(P/2\). This gives a feasible assignment on these preparations. Every member has the complete opening exchanges, and later immediate payments join consecutive opportunities even across gaps in a local book. The latest calibration arrival is at \(2P\). Replace each assigned date t by
+
+\[
+       f(t)=t+\lambda\max(0,t-2P),
+       \qquad -2\epsilon/P\le\lambda\le2\epsilon/P .
+\]
+
+This function is strictly increasing, preserves all coincidences and fixes the calibration. Each later delay changes by at most \(\epsilon\). The stop date was \((n+1/2)P\). Varying \(\lambda\) realizes the entire interval above **on the same books**. Multiple agreeing routes cannot average away this common freedom. The assignment is a mathematical witness. Only the matched tickets enter the inference of n.
+
+| Ordinary seed | Last intake in the continuous prediction | Ticket from 387 | From 397 | From 415 | n | Sharp error |
+|---|---:|---:|---:|---:|---:|---:|
+| 48131 | 244 | 232 | 236 | 241 | 243 | 483ε |
+| 48611 | 284 | 265 | 271 | 277 | 283 | 563ε |
+
+At each stop three differently numbered tickets give the same n. To keep the duration error strictly below half a period on both stops, an independent measurement must give \(\epsilon/P<1/1126\) in this model, or constrain the allowed changes in another way. The books alone give no physical value for this tolerance. Exact calibration here is an assumption on the initial delays. The earlier, looser bound allows error even at calibration.
 
 Run `python -IBS meetings.py` here to check the pinned archive. Run `python -IB probe.py` with NumPy and a C compiler to settle all 36 openings again, reverse independent traversal, check native fingerprints and reproduce the saved data.
