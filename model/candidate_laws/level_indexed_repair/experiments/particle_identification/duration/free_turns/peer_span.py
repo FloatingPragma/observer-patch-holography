@@ -40,8 +40,13 @@ def run(bank, aim, when, reverse, extra=()):
     return dict(paid=paid, actions=actions, grants=grants, prefix=prefix, books=Q["words"](b, cut))
 
 
-def settings(change):
-    if change:
+def settings(stage):
+    if stage == "race":
+        for n, (a, b) in enumerate(((33, 52), (35, 52), (79, 52), (79, 110)), 5):
+            extra = ((67, 44), (102, 73), (35, 52), (110, 79), (52, a), (79, b))
+            for when in TRIGGERS:
+                yield f"{n}/{when}", 67, when, extra
+    elif stage == "change":
         for i in (0, 1):
             for j in (0, 1):
                 extra = ((67, 94 if i else 44), (94, 67), (52, 35 if j else 33), (35, 52))
@@ -53,10 +58,10 @@ def settings(change):
                 yield f"{aim}/{when}", aim, when, ()
 
 
-def acquire(change):
+def acquire(stage):
     cases = {}
     for bank, reverse in S["openings"]():
-        for name, aim, when, extra in settings(change):
+        for name, aim, when, extra in settings(stage):
             case = run(bank, aim, when, reverse, extra)
             assert cases.setdefault(name, case) == case
     seen = {u for row in cases.values() for k in ("paid", "books") for u in row[k]}
@@ -67,7 +72,7 @@ def acquire(change):
 if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("span", "unit", "change", "extra"))
+    parser.add_argument("stage", choices=("span", "unit", "change", "extra", "race"))
     parser.add_argument("--record", action="store_true", help="Create a missing comparison archive.")
     args = parser.parse_args()
     if not __debug__:
@@ -76,7 +81,7 @@ if __name__ == "__main__":
         collect = run_path(str(HERE / "payer_pulses.py"))["collect"]
         data = collect((7, 16, 18, 0, 29, 33, 52, 54) if args.stage == "unit" else (44, 67, 94, 35, 25, 42))
     else:
-        data = acquire(args.stage == "change")
+        data = acquire(args.stage)
     raw = json.dumps(data, sort_keys=True, separators=(",", ":")).encode()
     path = HERE / f"peer_{args.stage}.json.gz"
     if args.record:
