@@ -1,0 +1,7 @@
+# Test the surviving calibration on independent links
+
+On the standard Level 1 opening with only intake priorities reversed, the direct book comparison survived the [traffic test](TRANSFER_PLAN.md). Ada is slot 0, Bea slot 7. Let the ratio be Bea’s duration per three receipt intervals divided by Ada’s, with both durations stationary. The direct brackets require it strictly between 117/118 and one. The value 192/193 works on those two books.
+
+**2b · Held comparison.** Freeze that value. Match every signed transfer at all working homes on the *same* settlement using the contact and its ordinal. Order events by local precedence and each issue before its receipt. Do not supply delays, missing contacts or lane dates. Test whether the assignment can survive every additional causal constraint on these two receivers. Check the two limiting ratios separately with weak inequalities. Keep a failure and test whether a smaller interval survives. Also test whether all stations could share the same type of stationary reading at independent rates by looking for a single adjacent pair whose direct comparisons exclude it. A two-observer success need not describe the rest of the sphere.
+
+**Control.** Repeat on the ordinary priority at the same seed. Verify the raw two-reader tapes and the complete tape digest against the first experiment. Reacquire with both independent work orders. Any fitted comparison is conditional on the stationary clock model. The same contact data may also support nonstationary clocks.

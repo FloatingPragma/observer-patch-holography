@@ -16,7 +16,7 @@ LAB = run_path(str(GRAVITY / "acquire.py"))
 A, F = LAB["A"], LAB["F"]
 
 
-def panel(quiet, prepared, reference, reverse):
+def panel(quiet, prepared, reference, reverse, *, maximum=6):
     bank, pages = LAB["shot"](quiet, 5, 97, reverse=reverse)
     assert pages == prepared["source"]
     science = LAB["weak"](bank, prepared["trials"][F["WEAK"]], reverse)
@@ -25,8 +25,8 @@ def panel(quiet, prepared, reference, reverse):
     sites = (5, 12, 25)
     cases, roster = {}, {}
     cuts = opening.credit + opening.debit
-    for counts in product(range(7), repeat=3):
-        if max(counts) != 6:
+    for counts in product(range(maximum+1), repeat=3):
+        if max(counts) != maximum:
             continue
         wallet = {u: n for u, n in zip(sites, counts, strict=True) if n}
         cleared, paid, admitted = LAB["spend"](opening, wallet, reverse)
@@ -47,7 +47,7 @@ def panel(quiet, prepared, reference, reverse):
         cases[",".join(map(str, counts))] = dict(
             admissions=admissions, paid=paid, buyers=buyers
         )
-    assert len(cases) == 127
+    assert len(cases) == (maximum+1)**3 - maximum**3
     return dict(
         roster=roster,
         cases=cases,
@@ -55,9 +55,7 @@ def panel(quiet, prepared, reference, reverse):
     )
 
 
-def main():
-    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
-        raise SystemExit("Enable assertions. --record creates the archive once.")
+def acquire(maximum):
     data = F["calibration"]()[0]["panels"]["97"]
     reference = F["BASE"]["load_file"](F["HERE"] / "books.json.gz")["books"]["97"][
         "flights"
@@ -69,8 +67,16 @@ def main():
         replace(mesh, stock=stock, mask=np.zeros_like(mesh.mask))
     ).advance()
     assert quiet.settled
-    run = panel(quiet, data, reference, False)
-    assert run == panel(quiet, data, reference, True)
+    run = panel(quiet, data, reference, False, maximum=maximum)
+    assert run == panel(quiet, data, reference, True, maximum=maximum)
+    return run
+
+
+def main():
+    if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
+        raise SystemExit("Enable assertions. --record creates the archive once.")
+    run = acquire(6)
+    assert len(run["cases"]) == 127
     raw = json.dumps(run, sort_keys=True, separators=(",", ":")).encode()
     path = HERE / "holdout.json.gz"
     if sys.argv[1:]:

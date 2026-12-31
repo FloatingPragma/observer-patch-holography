@@ -71,6 +71,8 @@ The [optical capture at X](optical_x/README.md) saves one grant on this same cal
 
 [Mass resolution at the nucleon targets](resolution/README.md) gives the exact gap that this work standard can distinguish.
 
+[A single clock exposure](pulse_price/README.md) tests the same price against W's receipt order. Two other observers predict the price and the response to reversing the probes. A payment from the clock itself can imitate one capture.
+
 ## Reproduce
 
 Run `python3 -IBS verify.py` here for the independent receipt reconstruction, the altered-record checks and the [replay values](replay.json). Run `python3 -IB verify.py --native` with the model dependencies to repeat all acquisitions at both intake priorities and both collar widths (three and five). Each archive stores the matching local books once per priority. The native run checks equality on the wider region. Check `RestWork.lean` with `lake env lean` from the repository's Lean environment.

@@ -1,0 +1,7 @@
+# Predict the return at 2 in a single clocked book
+
+**2a and 2b.** Same level-indexed repair v0.1 exposures as [the witness plan](MARKS.md). The final law remains open. Before the new label runs, add the direct paid drive at 1 on every eligible release. Launch on the eleventh mark. Keep the three witnesses and the trigger unchanged. No payment from the ordinary flight reaches 1. Predict that deleting clock contacts gives the triggered flight and deleting the payload gives ordinary contacts on the same route. Count the marks at 2 through the first receipt from 9. On this chart 1 ranks before 9. Count only marks after launch.
+
+For all 135 earlier purchases predict half the number of transfers to first return and the three flags in the [registered comparison](MARKS.md). The 26 different paths to first return should have 26 different pairs of count and flags on 2's own book. Decode using only that prefix and the finite dictionary set by the **earlier unmarked** forecast. Require another reader to reconstruct every route independently from the new ordinary payment tickets, including the direction on every repeat visit. Report all ties when using the count or the flags alone. This is a closed set of known paths. A new path outside it can give an existing answer.
+
+Use a no-probe drive at every opening. Run both enumerations for every instrument. A pulse from 1, its collection and the switch settings are supplied, even though no other reporter receives funding. No procedure here assumes that a payment takes one unit of proper time.

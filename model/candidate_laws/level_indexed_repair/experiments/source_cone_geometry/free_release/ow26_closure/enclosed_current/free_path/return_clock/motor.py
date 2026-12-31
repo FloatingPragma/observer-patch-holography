@@ -14,7 +14,7 @@ LAB = run_path(str(HERE / "acquire.py"))
 A = LAB["A"]
 
 
-def release(start, motor, after, reverse, funds, phase):
+def release(start, motor, after, reverse, funds, phase, *, reports=None):
     assert start.stock[1] == start.stock[2] == start.stock[motor] == 1
     bank = A["reserve"](start, {motor: funds, 2: 2})
     A["advance_reserved"](bank, {motor: funds}, limit=0)
@@ -23,6 +23,8 @@ def release(start, motor, after, reverse, funds, phase):
     while not bank.settled:
         previous = bank.debit.copy()
         bank.advance(limit=1, reverse=reverse)
+        if reports is not None:
+            reports.receive(bank)
         for u in {1, motor}:
             n = int(bank.debit[u]-previous[u])
             if not n:
@@ -41,6 +43,8 @@ def release(start, motor, after, reverse, funds, phase):
             if bank.debit[1] < target:
                 continue
             assert bank.debit[1] == target and bank.debit[2] == start.debit[2]
+            if reports is not None:
+                reports.launch(bank)
             A["advance_reserved"](bank, {2: 1}, limit=0)
             trigger = 0
     assert not trigger
