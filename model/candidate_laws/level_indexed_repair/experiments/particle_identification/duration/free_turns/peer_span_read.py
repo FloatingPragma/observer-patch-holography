@@ -67,11 +67,16 @@ def check_launch(chart, row, trigger, enclosed, projection, route):
     grants = [[12, 328, 1], [46, 179, 1]]
     assert row["grants"] == grants + [[16, 172, 3]] * (trigger != "off")
     paid = defaultdict(bytearray)
-    for (u, _, amount), v in row["actions"]:
+    before = {}
+    for (u, index, amount), v in row["actions"]:
         assert amount == 1
+        assert before.setdefault(u, index-len(paid[u])) + len(paid[u]) == index
         paid[u].append(chart[u][0].index(v))
         paid[v].append(3 + chart[v][1].index(u))
     assert {str(u): w.hex() for u, w in paid.items()} == row["paid"]
+    for u, index, _ in grants:
+        if u in before:
+            assert before[u] + len(paid[u]) == index
     prefix = row["prefix"]
     if trigger in ("early", "late"):
         p, h = (0, 7) if trigger == "early" else (5, 12)
@@ -185,6 +190,7 @@ def race(chart, homes, training, data, route):
     cases = data["race"]["cases"]
     assert len(cases) == 8
     for trigger in ("early", "late"):
+        assert cases[f"5/{trigger}"]["books"]["16"] == cases[f"6/{trigger}"]["books"]["16"]
         start = richer(cases[f"5/{trigger}"]["books"])
         for n in range(5, 9):
             row = cases[f"{n}/{trigger}"]

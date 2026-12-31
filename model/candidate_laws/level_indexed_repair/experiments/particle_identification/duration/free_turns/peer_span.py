@@ -5,7 +5,7 @@ from pathlib import Path
 from runpy import run_path
 import gzip
 import json
-import sys
+import argparse
 
 import numpy as np
 
@@ -24,71 +24,80 @@ def wait_for(b, start, pair, reverse):
     return Q["words"](b, start)
 
 
-def run(bank, aim, when, reverse, extra=(), buyer=None, loop=None):
-    # As in payer_launch, reserve unused space for the parked deliveries.
-    reserve = {12: 4, 46: 2, 69: 2, 44: 2, 16: 3} | {u: 2 for u, _ in extra}
-    mount = ((12, 27), (46, 27), (69, 44), (44, aim), *extra)
-    if loop is not None:
-        mount = extra
-        reserve[27] += 1
-        reserve[69] += loop
-    elif buyer is not None:
-        reserve[buyer] = reserve.get(buyer, 0) + 97
+def run(bank, reverse, mount, funds, trigger=None):
+    # The unspent page at 12 keeps space for the parked deliveries.
+    reserve = {u: 2 for u, _ in mount}
+    reserve[12] = reserve.get(12, 0) + 1
+    for u, n in funds:
+        reserve[u] = reserve.get(u, 0) + n
     b = Q["reserve"](bank, reserve)
     paid, actions = S["turn"](b, mount)
     assert np.array_equal(b.stock[:b.a.sink], bank.stock[:b.a.sink])
     cut = b.credit + b.debit
-    prefix = {}
-    if loop is not None:
-        grants = [Q["admit"](b, 27, 1), Q["admit"](b, 69, loop)]
-    elif buyer is None:
-        grants = [Q["admit"](b, u, 1) for u in (12, 46)]
-        if when in TRIGGERS:
-            prefix = wait_for(b, cut, TRIGGERS[when], reverse)
-        if when != "off":
-            grants.append(Q["admit"](b, 16, 3))
-    else:
-        grants = [Q["admit"](b, buyer, 97)]
+    grants, prefix = [], {}
+    for u, n in funds:
+        if trigger is not None and u == 16:
+            prefix = wait_for(b, cut, TRIGGERS[trigger], reverse)
+        grants.append(Q["admit"](b, u, n))
     b.advance(reverse=reverse)
     assert b.settled and max(b.stock[:b.a.sink]) <= 1
     return dict(paid=paid, actions=actions, grants=grants, prefix=prefix, books=Q["words"](b, cut))
+
+
+def loop_mount(i, m):
+    return ((27, 44), (69, 44), (44, 67), (94, 67), (98, 133),
+            (67, 94 if i else 44), (96, 69 if m == 2 else 131))
 
 
 def settings(stage):
     if stage == "loop":
         for i in (0, 1):
             for m in (2, 3):
-                mount = ((27, 44), (69, 44), (44, 67), (94, 67), (98, 133),
-                         (67, 94 if i else 44), (96, 69 if m == 2 else 131))
-                yield f"{i}/{m}", None, m, mount
-    elif stage == "first":
-        for i in (0, 1):
-            extra = ((67, 94 if i else 44), (94, 67), (52, 35 if i else 33), (35, 52))
-            for u in (27, 44, 16, 33):
-                yield f"{i}/{u}", 67, u, extra
+                yield f"{i}/{m}", loop_mount(i, m), ((27, 1), (69, m)), None
+        return
+    if stage == "repeat":
+        mount = tuple(item for item in loop_mount(1, 2) if item[0] not in (67, 94))
+        mount += ((67, 42), (94, 129), (42, 65), (129, 166))
+        yield "44", mount, ((27, 1), (69, 2), (67, 1), (94, 1)), None
+        for arm in (29, 31):
+            for buyer in (29, 31):
+                mount = ((27, 46), (71, 46), (46, 71), (100, 71), (12, 25), (44, 67),
+                         (96, 131), (50, 77), (31, 14 if buyer == 31 else 46), (29, 14), (14, arm))
+                yield f"{arm}/{buyer}", mount, ((27, 3), (71, 2), (buyer, 1)), None
+        return
+
+    def base(aim):
+        return ((12, 27), (46, 27), (69, 44), (44, aim))
+
+    def launches(label, mount, triggers):
+        for when in triggers:
+            funds = ((12, 1), (46, 1)) + (((16, 3),) if when != "off" else ())
+            yield f"{label}/{when}", mount, funds, when if when in TRIGGERS else None
+
+    if stage == "span":
+        for aim in (27, 69, 67):
+            yield from launches(aim, base(aim), ("off", "opening", "early", "late"))
     elif stage == "race":
         for n, (a, b) in enumerate(((33, 52), (35, 52), (79, 52), (79, 110)), 5):
-            extra = ((67, 44), (102, 73), (35, 52), (110, 79), (52, a), (79, b))
-            for when in TRIGGERS:
-                yield f"{n}/{when}", 67, when, extra
-    elif stage == "change":
+            mount = base(67) + ((67, 44), (102, 73), (35, 52), (110, 79), (52, a), (79, b))
+            yield from launches(n, mount, TRIGGERS)
+    else:
+        assert stage in ("first", "change")
         for i in (0, 1):
             for j in (0, 1):
-                extra = ((67, 94 if i else 44), (94, 67), (52, 35 if j else 33), (35, 52))
-                for when in TRIGGERS:
-                    yield f"{i}/{j}/{when}", 67, when, extra
-    else:
-        for aim in (27, 69, 67):
-            for when in ("off", "opening", "early", "late"):
-                yield f"{aim}/{when}", aim, when, ()
+                mount = base(67) + ((67, 94 if i else 44), (94, 67), (52, 35 if j else 33), (35, 52))
+                if stage == "change":
+                    yield from launches(f"{i}/{j}", mount, TRIGGERS)
+                elif i == j:
+                    for u in (27, 44, 16, 33):
+                        yield f"{i}/{u}", mount, ((u, 97),), None
 
 
 def acquire(stage):
     cases = {}
     for bank, reverse in S["openings"]():
-        for name, aim, when, extra in settings(stage):
-            case = run(bank, aim, when, reverse, extra, buyer=when if stage == "first" else None,
-                       loop=when if stage == "loop" else None)
+        for name, mount, funds, trigger in settings(stage):
+            case = run(bank, reverse, mount, funds, trigger)
             assert cases.setdefault(name, case) == case
     seen = {u for row in cases.values() for k in ("paid", "books") for u in row[k]}
     chart = {u: [bank.near[int(u)].tolist(), bank.priority[int(u)].tolist()] for u in seen}
@@ -96,9 +105,8 @@ def acquire(stage):
 
 
 if __name__ == "__main__":
-    import argparse
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("span", "unit", "change", "extra", "race", "first", "loop"))
+    parser.add_argument("stage", choices=("span", "unit", "change", "extra", "race", "first", "loop", "repeat"))
     parser.add_argument("--record", action="store_true", help="Create a missing comparison archive.")
     args = parser.parse_args()
     if not __debug__:

@@ -15,6 +15,44 @@ HERE = (Path(__file__).parent / "experiments/particle_identification/energy"
         / "recoil/shared_motion_reading/hold")
 
 
+def test_turn_inside_two_calibrated_marks():
+    root = HERE.parents[3] / "duration/free_turns"
+    lab = run_path(str(root / "peer_span_read.py"))
+    lab["check"]()
+    chart, _, _, data, _ = lab["inputs"]()
+    cases = data["race"]["cases"]
+    # One local book distinguishes the reversal but cannot separate 5 from 6.
+    for n, same in ((5, {5, 6}), (6, {5, 6}), (7, {7}), (8, {8})):
+        detector = {"16": cases[f"{n}/early"]["books"]["16"]}
+        for forecast in range(5, 9):
+            if forecast in same:
+                lab["race_word"](chart, detector, forecast)
+            else:
+                with pytest.raises(AssertionError):
+                    lab["race_word"](chart, detector, forecast)
+    # The same first two marks at 12 and first turn at 16 need the other
+    # journals to decide which issues lie strictly between the marks.
+    early, late = (cases[f"7/{s}"]["books"] for s in ("early", "late"))
+    assert early["12"] == late["12"] and early["16"][:18] == late["16"][:18]
+    assert lab["bracket"](early, chart) and not lab["bracket"](late, chart)
+    with pytest.raises(AssertionError):
+        lab["bracket"]({h: early[h] for h in ("12", "16")}, chart)
+
+
+def test_first_response_and_two_changes():
+    root = HERE.parents[3] / "duration/free_turns"
+    lab = run_path(str(root / "peer_response.py"))
+    lab["check"]()
+    # Only one incoming followed by one outgoing qualifies at opening.
+    chart, _, training, _, _ = lab["S"]["inputs"]()
+    lab["calibration_books"](chart, training)
+    single = {"31": "0401"}
+    first = list(lab["initial_singles"](chart, single, {31, 46}))
+    assert len(first) == 1 and first[0][:2] == ((46, 31, 1), (31, 46, 1))
+    for word in ("03040102", "000401", "040102"):
+        assert not list(lab["initial_singles"](chart, {"31": word}, {14, 31, 46, 50}))
+
+
 def test_x_flight_clock_on_the_optical_deposit():
     root = HERE.parents[2] / "rest_pair/optical_x/mobile_meter/flight_clock"
     lab = run_path(str(root / "timing.py"))
