@@ -34,16 +34,16 @@ def first_exits(*paths):
     return tuple(doors.items())
 
 
-def mount(n, j, s):
+def mount(n, j, s, memory=False):
     left = [176, 221, 176, 223, 180, 141, 112, 81, 54, 33, 52]
     left += [*visit(52, LEFT[:n]), 35, 18, 7, 16, 7]
     right = [178, 221, 178, 139, 106, 143, 174]
-    right += [219, 264, 215] if s >= 3 else [135]
+    right += [219, 264, 215] if s >= 3 or (memory and s == 1) else [135]
     right += [170, 131]
     if s >= 2:
         right += [168, 133, 98, 69]
     right += [96, 71]
-    if s in (1, 4):
+    if s == 4 or (not memory and s == 1):
         right += [100, 71]
     right += [46, 31, *visit(31, RIGHT[:j]), 14, 29, 16]
     return first_exits(left, right)
@@ -59,9 +59,41 @@ def journeys(stage):
             yield f"cut/{n}", set(LEFT[:n]) - {56, 114}
 
 
+def memory(bank, reverse):
+    """Match the earlier paid turns as well as the release histories."""
+    original = {key: turns for key, turns, _, _ in LAB["limits"]()}
+    for arm in ("short", "long"):
+        for mode in ("fork", "ordered", "first"):
+            settings = dict(original[arm + "/fork"])
+            settings.update({18: 9, 9: 18, 31: 50, 50: 31 if arm == "short" else 73,
+                             73: 48, 48: 73})
+            if mode == "fork":
+                funds, trigger = ((137, 1), (221, 1)), None
+            else:
+                settings[79] = 52
+                funds, trigger = ((33, 1), (46, 1)), "first"
+                if mode == "ordered":
+                    trigger = arm
+                    if arm == "long":
+                        funds = funds[::-1]
+            yield arm + "/" + mode, LAB["run"](bank, reverse, tuple(settings.items()), funds, trigger)
+    for s in range(5):
+        for j in (range(9) if s < 2 else (int(s == 4), 8)):
+            n = 1 + j + s
+            settings = dict(mount(n, j, s, memory=True))
+            settings[56] = 83
+            yield f"{n}/{j}/{s}", LAB["run"](bank, reverse, tuple(settings.items()), ((176, 1), (178, 1)))
+    turns = first_exits([81, 54], [7, 16, 33, 52, *visit(52, LEFT), 35, 52], [18, 7])
+    yield "work", W["flight"](bank, turns, reverse)
+
+
 def acquire(stage):
     cases = {}
     for bank, reverse in W["S"]["openings"]():
+        if stage == "memory":
+            for key, row in memory(bank, reverse):
+                assert cases.setdefault(key, row) == row
+            continue
         if stage != "scale":
             for label, chosen in journeys(stage):
                 turns = first_exits([7, 16, 33, 52, *visit(52, chosen), 35, 52], [18, 7])
@@ -83,7 +115,7 @@ def acquire(stage):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("scale", "carrier", "mix"))
+    parser.add_argument("stage", choices=("scale", "carrier", "mix", "memory"))
     parser.add_argument("--record", action="store_true", help="Create a missing archive.")
     args = parser.parse_args()
     if not __debug__:

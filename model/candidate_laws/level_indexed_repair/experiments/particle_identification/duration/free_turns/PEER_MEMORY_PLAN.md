@@ -21,3 +21,9 @@ Predict joint intake at 16 in all 24 cases. Keep the old 68-transfer work flight
 Across the two forks through 176, predict matching paths to X and R, matching tails after Y and the same delays from R as on the ordered purchases of the respective paths.
 
 For each j, subtract the equation at s equal to zero from that at s equal to one. The parts on the way to X and after Y should cancel. The change on the way to R should be identical for all j. Other terms on the path to R can depend on j. Use the same subtraction against zero for each of the three longer extensions. Predict thirteen intervals with twelve equal differences. Define the unit anew from the first two intervals. Test for the same strict limits in units of that difference, including on the new work flight. Do not equate the units across different assumptions without a comparison. The instrument does not yet measure proper time or mass.
+
+## Correction after the longer ordered launch
+
+The 24 comparisons and the work flight had the expected terms. Both orders and both missed meetings also matched. The first interval on the long ordered purchase still differed from its intended standard. Although 79 paid 52 directly, we had turned 110 for the longer return. It paid 79 during preparation. This added a receipt at 79, after its issue to 110. Both passages of the shortest return consequently had different labels.
+
+On the long ordered purchase and its control that waits for X, omit the turns at 110 and 83. Leave the forks intact. Predict that 79 now has only its issue during preparation, that both first intervals match the shortest standard and that both opening sequences at 16 remain unchanged. Preserve both original releases. The first test of the bound with preparation history failed.
