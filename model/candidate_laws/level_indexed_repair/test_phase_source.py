@@ -101,3 +101,30 @@ def test_the_unknown_appointment_over_its_full_range():
             phases = tuple((k-w) % 144 for w in r["delays"](s))
             assert r["decode"](phases, lookup) == (k, s)
         assert r["decode"]((k, k, k), lookup) == (k, ())
+
+
+def test_local_readings_and_affine_transfer():
+    local = run_path(str(SOURCE / "local.py"))
+    assert local["check"]() == ({
+        "correct": 67824, "repeat": 471, "bits": 5463600, "near_tie": 0,
+        "shifted_errors": 2124676, "far_tie": 48846, "linked": 21352,
+    }, {0: 231922, 1: 41258})
+
+
+def test_local_dial_for_both_orders_at_every_site():
+    local = run_path(str(SOURCE / "local.py"))
+    contacts = local["T"]["load"]()[0]["contacts"]
+    doors = local["T"]["tagged"]({int(h): pair[0] for h, pair in contacts.items()})
+    for path in local["ARMS"]:
+        for order in product((1, -1), repeat=5):
+            layout = {u: doors[u][::i] for u, i in zip(path, order)}
+            dial, _ = local["dial"](path, layout)
+            assert set(dial.values()) == set(range(144))
+            # Dropping even one reading must leave an ambiguous pair.
+            for i in range(5):
+                assert len({w[:i]+w[i+1:] for w in dial}) < len(dial)
+
+
+def test_same_total_between_separate_preparations():
+    changes = run_path(str(SOURCE / "changes.py"))
+    assert changes["check"]() == {"same": 7379, "changed": 158766, "alias": 46}

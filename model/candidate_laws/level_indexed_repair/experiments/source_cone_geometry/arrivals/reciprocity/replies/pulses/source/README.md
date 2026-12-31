@@ -6,7 +6,7 @@ These are prepared instruments on complete Level 3 under level-indexed repair v0
 
 [First plan](PLAN.md) · [Second plan](PAIR_PLAN.md) · [Contact lists](design.py) · [One-unit reader](read.py) · [Two-unit reader](pair.py)
 
-[Two frequencies and a false interval](FRINGES.md) · [Three clocks separate the date from the disturbance](THREE.md)
+[Two frequencies and a false interval](FRINGES.md) · [Three clocks separate the date from the disturbance](THREE.md) · [Five directions measure an interval without the initial settings](LOCAL.md)
 
 ## 2a · What reaches each reader?
 
