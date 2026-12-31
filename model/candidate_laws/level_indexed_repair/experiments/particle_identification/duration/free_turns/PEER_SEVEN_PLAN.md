@@ -1,0 +1,11 @@
+# Predict a whole interval on both sides of the comparison
+
+**2a and 2b · Missing calibration.** We have inspected the [eight settings](PEER_CHANGE_PLAN.md). Under the [first-response and receiving-intake rule](PEER_SPAN.md), 7's second-to-third receipt gap from 16 and 18's first-to-second from 7 both give five or six units U as the path through 52 changes. They use overlapping records. To compare them with the span at 12 we need the first split at 27. The earlier calibration purchases do not connect its two issues. The following prediction comes from the circuit equations before acquisition.
+
+Apply level-indexed repair v0.1 to the same q97 account, bounded Level 202, seed 1477. The final law remains open. Use the same paid mount and two service orders.
+
+**Calibration release.** Start 12 and 46 toward 27 and 27 toward 12. Send 44 to 67 and 67 and 69 back to 44. Give one at 12 and one at 46. On one copy set 5 and 25 directly toward 12. On another give one at each of 5 and 25 through 0 and 42, putting their next doors toward 12. Send these extra payments out through 0 to 3 to 8 and through 42 to 65 to 92.
+
+Predict that 27 hears 12 and 46 together, pays 12 and 44, then hears 12 and 44 together before paying 46. The paths are 12 to 5 to 12 to 25 to 12 to 27 and 44 to 67 to 44 to 69 to 44 to 27. On the second copy the responses at 5 and 25 are later issues. The circuit formed through 27's shared exit should fix the span at 12 in the earlier eight releases at six or seven U according to the choice at 67. Use only this second copy and the [earlier calibration](PEER_REPEAT_PLAN.md). The first copy alone may fail to supply this relation.
+
+**New test.** Keep the two detours and triggers of the earlier eight releases but start 52 toward 79 and 79 back to 52. After the extra return through 79, 52 should still pay 35 and then 33. Predict seven U at 7 and 18 for both choices at 67 and both triggers. Expect six U at 12 if 67 pays 44 directly, seven U if it pays 94 first. Expect 16's second receipt from 33 before its second from 29 with an issue between them. Check the source projection and the enclosed turn, and keep the new flights out of the calibration. The spans need not have common endpoints. The comparison includes handling and leaves proper time open.
