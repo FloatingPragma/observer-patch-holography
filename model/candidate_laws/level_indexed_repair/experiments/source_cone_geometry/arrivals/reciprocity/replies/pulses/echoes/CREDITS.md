@@ -17,6 +17,8 @@ Take the final 2,620 incoming payments in each saved prefix. This common window 
 
 One fewer payer leaves two identical windows with different next payers. The scores overlap. The original [dispatch calibration](WINDING.md) on other seeds predicts these cycle lengths without the payer lookup. At 197 the 168 gaps of a cycle contain 433 receipts. At 774 the 165 gaps contain 431. Each \(C\) is coprime to three. Appending the receipt number modulo three gives joint period \(d=3C\). The sector is a count, with an arbitrary starting position. A coherent implementation of the sector is a separate premise.
 
+A [separate preparation](BRANCHES.md) uses three receivers to distinguish intervals by four phases. The [real-duration bound](SENSITIVITY.md) quantifies the calibration it would require.
+
 ## 2a · A sharp lower bound without observing the hidden motion
 
 Ask for a single finite clock that gives the reported payer and sector with certainty at each credit. Use an arbitrary preparation, one fixed readout, and one fixed unitary advance per credit, with no reset, fresh input, feedback or count argument to the readout. A readout can be tested on a separate copy at each elapsed step. This hypothesis asks the clock to predict the record. A device driven by the payer on every use is outside the test.

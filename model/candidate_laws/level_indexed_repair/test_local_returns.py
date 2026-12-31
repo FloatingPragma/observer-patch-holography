@@ -335,3 +335,93 @@ def test_modular_credit_construction():
         cycle, _, _ = lab["read"](lab["payers"](lab["T"]["rows"]()[0], u))
         predicted = lab["extension"](cycle)
         assert abs(abs((1+z)/2)**2-predicted[1]) < 1e-10
+
+
+def test_branch_forecasts_and_control():
+    reader = run_path(str(ECHOES / "branches.py"))
+    for row in reader["rows"]():
+        pairs, errors, strengths = reader["check"](row)
+        assert pairs == ([(48, 453), (144, 357)] if row["straight"]
+                         else [(5136, 0), (15408, 0)])
+        assert errors == (0, 0, 0, 0)
+        assert min(strengths) > 16
+
+
+def test_branch_lines_from_direct_issue_cuts():
+    """Use whole words and polynomial reduction instead of floating-point phases."""
+    reader = run_path(str(ECHOES / "branches.py"))
+    for row in reader["rows"]():
+        lines = reader["signals"](row)
+        for i, (u, source) in enumerate(((527, 520), (527, 524), (520, 273), (524, 275))):
+            near, order = row["contacts"][str(u)]
+            word = bytes.fromhex(row["words"][str(u)])
+            sent = [k for k, b in enumerate(word) if b % 8 < 3]
+            received = [k for k, b in enumerate(word)
+                        if b % 8 >= 3 and order[b % 8-3] == source]
+            if u == 527:
+                ends = sent[::3][:990]
+                starts = [0]+[k+3 for k in ends[:-1]]
+            else:
+                from bisect import bisect_left
+                links = [k for k, b in enumerate(word)
+                         if b % 8 >= 3 and order[b % 8-3] == 527][:990]
+                cuts = [bisect_left(sent, pay) for pay in links]
+                starts = [sent[k-1]+1 if k else 0 for k in cuts]
+                ends = [sent[k] for k in cuts]
+            bits = [int(not any(lo <= k < hi for k in received)) for lo, hi in zip(starts, ends)]
+            assert bits == lines[i]
+            period = 321 if i % 2 and not row["straight"] else 144
+            at = bits[440-period:440]
+            assert bits[440:940] == (at*4)[:500]
+            if period == 321:
+                # A vanishing sum of primitive 107th roots has coefficient
+                # total divisible by 107 (the degree-106 cyclotomic polynomial).
+                assert sum(at) in (48, 123) and sum(at) % 107
+            else:
+                # Phi_48 and Phi_144 have the form X^(2s) - X^s + 1.
+                step = 8 if i < 2 else 24
+                assert sum(at) == (21 if i < 2 else 55)
+                coefficients = at.copy()
+                for j in reversed(range(2*step, period)):
+                    coefficients[j-step] += coefficients[j]
+                    coefficients[j-2*step] -= coefficients[j]
+                assert any(coefficients[:2*step])
+
+
+def test_branch_rates_from_balance():
+    lab = run_path(str(ECHOES / "branches.py"))
+    for d in range(2, 20):
+        for branches in (False, True):
+            first, second = lab["rates"](d, branches)
+            # Propagate from the near end to the far end, including each
+            # branch explicitly and verifying the zero exterior value.
+            assert second == 3*first-1
+            prev, curr = Fraction(1), first
+            for i in range(1, d+1):
+                leaf = curr/3 if i > 1 and i % 2 and branches else 0
+                assert 0 < curr < prev
+                prev, curr = curr, 3*curr-prev-leaf
+            assert curr == 0
+
+
+def test_common_continuous_time_bound():
+    from math import prod
+    lab = run_path(str(ECHOES / "sensitivity.py"))
+    f = lab["lines"](5)
+    assert f == (Fraction(7, 48), Fraction(16, 107), Fraction(55, 144), Fraction(41, 107))
+    for group, period, least, turns in (
+        (f[:2], 5136, Fraction(64, 1150825), (39, 40)),
+        (f[2:], 15408, Fraction(361, 69490441), (1, 1)),
+        (f, 15408, Fraction(373932, 39923933), (5, 5, 13, 13)),
+    ):
+        p, (q, t, k) = lab["sensitivity"](group)
+        assert (p, q, k) == (period, least, turns)
+        assert sum(a*(t*a-b) for a, b in zip(group, k)) == 0
+        assert sum((t*a-round(t*a))**2 for a in group) == q
+    # Change only integer turns. The new zero is inside the comparison range.
+    period = 15408
+    offset = Fraction(period, 101)
+    assert Fraction(1, 2) < offset < 500
+    lifts = tuple(a+(-int(a*period)*pow(period, -1, 101)) % 101 for a in f)
+    assert prod((x*offset).denominator for x in lifts) == 1
+    assert all((x-y).denominator == 1 for x, y in zip(lifts, f))
