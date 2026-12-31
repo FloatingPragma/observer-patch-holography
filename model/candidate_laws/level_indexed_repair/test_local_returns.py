@@ -72,3 +72,41 @@ def test_exact_order_bounds_and_change_of_units():
     assert b["interval"](lower, upper) == late
     assert b["interval"]([(j, i) for i, j in upper], [(j, i) for i, j in lower]) == (
         1/late[1], 1/late[0])
+
+
+def test_shortest_balanced_walks_and_residuals():
+    from collections import Counter
+
+    lab = run_path(str(ECHOES / "loops.py"))
+    x, y = lab["X"], lab["Y"]
+
+    def counts(w):
+        nodes = Counter(w[:-1])
+        edges = Counter(tuple(sorted(pair)) for pair in zip(w, w[1:]))
+        return tuple(nodes[i] for i in range(6)), tuple(
+            edges[tuple(sorted((i, (i+1) % 6)))] for i in range(6))
+
+    assert counts(x)[0] == counts(y)[0]
+    assert tuple(a-b for a, b in zip(counts(x)[1], counts(y)[1])) == (-1, 1)*3
+    for length in range(2, 10, 2):
+        found = {}
+        for moves in product((-1, 1), repeat=length):
+            walk = [0]
+            for move in moves:
+                walk.append((walk[-1]+move) % 6)
+            if walk[-1] == 0:
+                sites, links = counts(walk)
+                assert found.setdefault(sites, links) == links
+
+    scores = lab["check"]()
+    for reader, alternate, direction, shifted, times in [
+        (197, 2800, 1608, 6818, (5206, 3590, 804)),
+        (774, 708, 516, 1288, (8840, 760, 0)),
+    ]:
+        detail = scores[reader]
+        assert detail["trials"] == 3200
+        assert detail["varying"] == detail["varying_direction"] == 32
+        assert detail["alternating"] == detail["lost_skip"] == alternate
+        assert detail["directional"] == direction
+        assert detail["shifted"] == shifted
+        assert tuple(detail.get(("duration", i), 0) for i in (5, 6, 7)) == times

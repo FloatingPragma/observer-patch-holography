@@ -2,7 +2,7 @@
 
 **They can recover an extra wait on the route, even when both clocks run as usual.** On the direct route a late payment makes two calls reach the same final ticket. The observers can use those coincidences to recover the times of returns by three other routes. There remains a separate question. Even with equal steps on each clock, their records allow either clock to run a little faster than the other.
 
-These are complete Level 3 settlements of level-indexed repair v0.1. The laboratory supplies the openings, paths and reserves. The final law remains open. [Plan](PLAN.md) · [Follow-up question](PAIRS.md) · [Sharp limits on the period ratio](BOUNDS.md)
+These are complete Level 3 settlements of level-indexed repair v0.1. The laboratory supplies the openings, paths and reserves. The final law remains open. [Plan](PLAN.md) · [Follow-up question](PAIRS.md) · [Sharp limits on the period ratio](BOUNDS.md) · [Two walks with the same station counts](LOOPS.md)
 
 ## 2a · Two readings of the same interval
 
@@ -64,6 +64,7 @@ python -IB settle.py
 python -IBS read.py
 python -IBS route.py
 python -IBS bounds.py
+python -IBS loops.py
 ```
 
 Archive SHA-256 for [the retained books](echoes.json.gz) is
