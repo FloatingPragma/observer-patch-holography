@@ -156,3 +156,24 @@ def test_hidden_positions_and_logarithm_branches():
         for indices, p in ((range(n), 1/n**2), (exact, 1)):
             amp = sum(exp(2j*pi*(z-m*shift*a)/(m*n)) for a, z in enumerate(indices))/n
             assert abs(abs(amp)**2-p) < 1e-12
+
+
+def test_enclosed_proper_time_and_alternative_geometries():
+    g = run_path(str(ECHOES / "geometry.py"))
+    assert g["check"]() == ([31332]*4+[40292]*2, Fraction(3, 68), Fraction(7, 67),
+                            Fraction(7771, 1155))
+    # Check every coefficient of the excess sum independently by adding
+    # almost the whole cycle to each phase in turn.
+    for j in range(168):
+        gaps = [1]*168
+        gaps[j] += 433-168
+        assert sum(g["excess"](716, gaps)) == 3+gaps[44]
+        assert sum(g["excess"](720, gaps)) == 7+gaps[48]+gaps[49]
+    for i, u in enumerate(g["SPINE"]):
+        for k, v in enumerate(g["SPINE"]):
+            if k == i:
+                continue
+            h = abs(k-i)
+            for offset in range(-5, 6):
+                dt = 2*offset+v % 2-u % 2
+                assert (dt >= h) == (7*dt > 6*h)
