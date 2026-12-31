@@ -26,10 +26,13 @@ def mounting(n, m):
     return tuple(doors.items())
 
 
-def flight(bank, reverse, n, m):
+def flight(bank, reverse, n, m, fix):
     mounted, fill = D["supply"](bank)
     settings = mounting(n, m)
-    b = Q["reserve"](mounted, {u: 2 for u, _ in settings} | {170: 3, 12: 1})
+    if fix:
+        settings = ((133, 168),) + settings
+    # Station 12 is itself mounted here and can need both setup grants.
+    b = Q["reserve"](mounted, {u: 2 for u, _ in settings} | {170: 3, 12: 3})
     paid, actions = W["S"]["turn"](b, settings)
     assert np.array_equal(b.stock[:b.a.sink], mounted.stock[:b.a.sink])
     cut = b.credit + b.debit
@@ -51,12 +54,12 @@ def flight(bank, reverse, n, m):
                 prefix={}, books=Q["words"](b, cut))
 
 
-def acquire():
+def acquire(fix):
     cases = {}
     for bank, reverse in W["S"]["openings"]():
         for n in range(10, 14):
             for m in range(17, 21):
-                row = flight(bank, reverse, n, m)
+                row = flight(bank, reverse, n, m, fix)
                 assert cases.setdefault(f"{n}/{m}", row) == row
     seen = {u for row in cases.values() for k in ("paid", "books") for u in row[k]}
     for row in cases.values():
@@ -70,11 +73,12 @@ def acquire():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true", help="Create a missing archive.")
+    parser.add_argument("--fix", action="store_true", help="Restore the earlier payment to 172.")
     args = parser.parse_args()
     if not __debug__:
         sys.exit("Enable assertions.")
-    raw = json.dumps(acquire(), sort_keys=True, separators=(",", ":")).encode()
-    path = HERE / "peer_series.json.gz"
+    raw = json.dumps(acquire(args.fix), sort_keys=True, separators=(",", ":")).encode()
+    path = HERE / ("peer_refit.json.gz" if args.fix else "peer_series.json.gz")
     if args.record:
         with path.open("xb") as f:
             f.write(gzip.compress(raw, mtime=0))
