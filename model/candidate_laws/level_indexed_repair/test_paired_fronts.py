@@ -305,3 +305,36 @@ def test_level_four_forward_paths():
                 delay = (abs(x-r)+abs(y-s)+abs(x+y-r-s))//2
                 for n in range(mark, 15):
                     assert (seen.get(v, 121) <= marks[v][n]) == (n-mark >= delay)
+
+
+def test_comoving_premises_and_positive_curvature_bound():
+    optical = runpy.run_path(str(HERE / "optical.py"))
+    for key, centre, corners in [
+        ("4", 612, (52, 4, 1548, 1620, 900, 972)),
+        ("3", 2302, (1502, 1470, 2462, 2526, 1886, 1854)),
+        ("reverse", 2302, (1502, 1470, 2462, 2526, 1886, 1854)),
+        ("202", 1338, (570, 748, 1604, 2426, 2414, 1326)),
+    ]:
+        assert optical["check"](key) == (centre, corners, {4: 264, 7: 96})
+    assert optical["check"]("thin") is None
+    # Even the weaker twice-iterated adjacent ratio suffices at q=1.
+    b = Fraction(7, 8)
+    t = (b/(2-b))**2
+    assert b*b*(1+t)**2 > 1+t+t*t
+    # Check the sharper bound, including the displayed decimal, exactly.
+    for q in (1, Fraction(10011, 10000)):
+        ell = (b/q)**2
+        assert ell**2-6*ell+4 < 0
+    assert b**4-6*b*b+4 == Fraction(-31, 4096)
+
+
+def test_equal_first_span_and_different_second_spans():
+    from math import log
+    # Numerically integrate the three proposed comoving clocks, independently
+    # of the closed-form integral. All three are strictly positive.
+    def span(a, begin, n=4096):
+        return 7*sum(a(begin+7*(i+0.5)/n) for i in range(n))/n
+    for scale, second in [(lambda t: 1, 7), (lambda t: log(2)*2**(t/7), 14),
+                          (lambda t: log(3)*3**(t/7)/2, 21)]:
+        assert abs(span(scale, 0)-7) < 1e-7
+        assert abs(span(scale, 7)-second) < 1e-7

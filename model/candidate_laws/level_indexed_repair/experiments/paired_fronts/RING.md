@@ -17,6 +17,8 @@ The third tag arrived in group \(8-x-y\) at all 61. The labels select pairs for 
 
 A path follows local order and [matched payments](paths.py). Compare sender, recipient, ordinal on that route and payload. The saved first 120 entries per working book, or the end of that book, suffice to trace all incoming dependencies of the tested marks. A missing payment path says how this traffic travelled. Interpreting it as a limit on the time available for any signal is an extra assumption.
 
+[Seven receivers](OPTICAL.md) test the effect of spatial curvature and expansion. They also show what a second clock interval could distinguish.
+
 ## 2b · A static description with free clock readings
 
 Give each receiver \(u\) a fixed point \(X_u\) in a Euclidean space of any dimension. Let \(d_{uv}=|X_v-X_u|\). Give it strictly increasing dates \(t_{u,k}\), with no common origin, steady rate or synchrony imposed. Choose units with signal speed one. For a comparison from \(u,k\) to \(v,l\) impose
