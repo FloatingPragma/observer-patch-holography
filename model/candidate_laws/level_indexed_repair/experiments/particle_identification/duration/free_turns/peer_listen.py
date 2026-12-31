@@ -26,3 +26,28 @@ def reading(chart, books):
         return {(73, 137): 8, (73, 139): 9}[hear(chart, books, 102, 2)]
     return {(48, 102, 50, 48, 102): 5, (48, 50, 102, 50, 48): 6,
             (48, 50, 102, 50, 102): 7}[first]
+
+
+def revised(chart, books):
+    """For the enlarged source menu. Return None if the second source cuts the path."""
+    gate = hear(chart, books, 16, 5)
+    assert gate[:4] == (7, 29, 33, 7)
+    if gate[4] == 33:
+        marker = hear(chart, books, 110, 2)
+        if marker == (79, 83):
+            return {(33, 35): 5, (33, 79): 7}[hear(chart, books, 52, 2)]
+        return {(83, 79): 6, (79, 79): 8}[marker]
+    assert gate[4] == 29
+    marker = hear(chart, books, 102, 3)
+    if marker == (73, 137, 139):
+        return {(31, 31, 77): 5, (31, 77, 31): 5, (31, 73, 31): 6,
+                (31, 73, 77): 6, (31, 77, 73): 7}[hear(chart, books, 50, 3)]
+    if marker == (73, 137, 73):
+        return 8
+    assert marker == (73, 139, 137)
+    third = hear(chart, books, 31, 3)
+    if third == (46, 14, 50):
+        return 9
+    assert third == (46, 14, 46)
+    # Was the next local entry at the gate another receipt or an issue?
+    return 8 if bytes.fromhex(books["16"])[12] >= 3 else None

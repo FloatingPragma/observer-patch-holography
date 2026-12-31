@@ -89,6 +89,21 @@ def settings(stage):
     elif stage == "span":
         for aim in (27, 69, 67):
             yield from launches(aim, base(aim), ("off", "opening", "early", "late"))
+    elif stage == "listen":
+        # Complete the two menus, then change the source on the full grid.
+        old = choices("dial") | choices("transfer")
+        recent = choices("source")
+        for arm, prior in ((67, old), (69, recent), (27, {})):
+            for n in range(5, 11):
+                for ref in range(5, 10):
+                    if f"{n}/{ref}/early" in prior:
+                        continue
+                    mount, _, _ = recent[f"{n}/8/early"]
+                    other, _, _ = recent[f"9/{ref}/early"]
+                    sides = {u: v for u, v in mount if u not in (50, 73, 102, 137, 139, 104)}
+                    sides.update((u, v) for u, v in other if u in (50, 73, 102, 137, 139, 104))
+                    sides[44] = arm
+                    yield from launches(f"{arm}/{n}/{ref}", tuple(sides.items()), TRIGGERS)
     elif stage == "source":
         menu = choices("dial")
         menu.update(choices("transfer"))
@@ -182,7 +197,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stage", choices=("span", "unit", "change", "extra", "race",
                                           "first", "loop", "repeat", "seven", "match", "dial",
-                                          "transfer", "route", "reserve", "warm", "source"))
+                                          "transfer", "route", "reserve", "warm", "source", "listen"))
     parser.add_argument("--record", action="store_true", help="Create a missing comparison archive.")
     args = parser.parse_args()
     if not __debug__:
