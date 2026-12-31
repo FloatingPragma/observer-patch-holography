@@ -39,14 +39,14 @@ def calibrate(doors, hands):
     return zero
 
 
-def observe(route, terminals, zero, books, shared):
+def observe(route, terminals, zero, books, shared, turns=288, starts=range(164, 276)):
     """Link the three appointments by actual tickets. No other arm's answers."""
     following, position = {}, {}
     sequence = {v: [] for v in terminals}
     for i, v in enumerate(route):
         ref = route[i-1 if i else 1]
-        trips = list(islice(R["blocks"](books, v, True), 288))
-        assert len(trips) == 288
+        trips = list(islice(R["blocks"](books, v, True), turns))
+        assert len(trips) == turns
         for got, paid in trips:
             assert len(paid) == 3
             if not got:
@@ -63,7 +63,7 @@ def observe(route, terminals, zero, books, shared):
             if i+1 < len(route):
                 following[t] = paid[route[i+1]]
 
-    for k in range(164, 276):
+    for k in starts:
         ticket = route[1], route[0], k
         readings = {}
         for i, v in enumerate(route):
