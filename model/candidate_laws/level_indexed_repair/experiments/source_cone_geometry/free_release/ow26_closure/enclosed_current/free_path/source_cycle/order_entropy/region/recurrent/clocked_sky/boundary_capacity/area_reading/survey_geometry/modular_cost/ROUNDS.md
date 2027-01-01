@@ -8,6 +8,8 @@ Changing how often this happens leaves every numbered path frequency fixed, even
 
 [A single deposit](ENTRIES.md) samples the four-home lists on an enlarged apparatus and shows which forecasts can differ even with equal list frequencies.
 
+[Timing two changes](TIMED.md) tests how much the first question at a leaf can reveal about that entropy slope.
+
 ## Where a round ends
 
 Use the reversed [four homes](PULSE.md#what-33-will-hear) on Level 2, seed 2026. Use each of the 54 recurrent openings with one resident unit per home. Write $s$ for the four opening doors in order 0,7,33,65. They are also the first issue doors the four observers can compare. Initially only 33 carries a label.
