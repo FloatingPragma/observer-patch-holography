@@ -2,6 +2,16 @@
 
 **1 January 2027** · [Reference law](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave comparisons](../openwave/README.md) · [Replay](verify.py)
 
+**Can observers test which order is possible?** [Two calibrations](switch/ROUTES.md) characterize finite permutation routes with arbitrary noise in the final label. On an ideal quantum switch, [three pairs of laboratory settings](switch/ORDER.md) separate it from any classical choice of order by at least 0.1 on one of five probabilities. The bound is attained. This is a conditional quantum process theorem.
+
+**How early can both observers confirm the answer?** By [F’s 43rd receipt from P](measurement/clock/AGREEMENT.md), U and W each have the first bit and enough evidence that the other can read it. At 42 two releases on each placement still fail this test.
+
+**What returns after two pulses?** [W’s clock](measurement/clock/CHOICE.md) recovers both commands and the opening from three adaptive advances. The click total returns while the complete records distinguish the preparations.
+
+**Which facts can the payees compare?** On the reference repair law [one bit each](measurement/clock/PARITY.md) identifies all eight dates of F’s live detector. A single extra clock question can make a classical description possible. [Three](measurement/clock/ROBUSTNESS.md) and [five](measurement/clock/FIVE.md) settings give different sharp noise bounds on a more restricted report.
+
+**Which calibration would gravity require?** In the [four-arm grant experiment](switch/GRANT.md) two observers read the first-order entropy score on their own clocks. The transfer to motion and light is conditional. [A ring of local angles and clock comparisons](switch/RING.md) tests the sign and three predicted zeros. [Ten complete books](switch/THRESHOLD.md) independently fix a sharp lower limit on clock variation. [Two laboratories behind a conserved mass cut](clock/GLUE.md) cannot recover the ideal shell entanglement with purely local stores under the stated independence conditions.
+
 **Does a calibration transfer when two observers share one more receipt?** [Six distinct records](measurement/clock/EXPOSURE.md) at F give five sharp comparisons. [Two additional comparisons](measurement/clock/DIAGONAL.md) exclude commuting transverse observables for a matrix description that identifies equal public mixtures. When each report also carries one actual payment bit, [even the three original settings conflict](measurement/clock/PENDING.md) with that assumption. On the two live openings mixed equally, [releasing both raw payments](measurement/clock/PENDING.md#when-can-two-raw-payments-restore-a-calibration) makes the six weights identifiable and permits a classical model.
 
 **Can the same observers compare field phase and relative acceleration?** In a [reduced gravitational wave model](switch/FIELD.md) two geometric coefficients predict twice the phase, with a sign ambiguity resolved by another orientation reading. In the [three-echo records](switch/TURN.md) a separate test excludes affine credit time at 18 if the echo duration and turn calibration transfer. Recovering either geometric detector on the reference law remains open.
@@ -22,6 +32,7 @@ On the four U57 grant choices, [a change of registered clock](switch/CONTACT.md)
 
 | Public problem | What was established | Scope and outstanding check |
 |---|---|---|
+| [PC-001202 · Relative records in indefinite order](https://openrsi.foundation/openrsi-physics/commons/p/PC-001202/) | [Reconstruction and cyclic causal model](switch/ROUTES.md) with an [exact test of competing orders](switch/ORDER.md). | Proposed solution on independently calibrated permutation routes including the switch. Trusted quantum interfaces and a supplied spacetime implementation. |
 | [PC-002472 · Mediation of gravity](https://openrsi.foundation/openrsi-physics/commons/p/PC-002472/) | [Two measured clock ratios and a beat](clock/NESTED.md) predict a joint phase and an independent tidal signal in constrained spherical gravity. | Conditional on pins, boundary clock and dressed operations. The physical implementation of local analyzers remains open. |
 | [PC-002475 · Higher orders in gravity](https://openrsi.foundation/openrsi-physics/commons/p/PC-002475/) | [Any final event probability](clock/LIMIT.md) changes by less than 7 × 10⁻¹⁵ from Newtonian order within the stated budgets, even with feedback. | Reduced hold dynamics only. No bound on new microscopic interactions. |
 | [PC-015017 · Clock visibility](https://openrsi.foundation/openrsi-physics/commons/p/PC-015017/) | [25 comparisons](clock/VISIBILITY.md) bound the squared-visibility residual on every pure two-level input by five times the largest sample residual. | Conditional calibration theorem. The clock superpositions and fringe measurement are supplied. |

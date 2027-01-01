@@ -1,5 +1,15 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**When do both witnesses have the first bit (OW-03)?** At [F’s 43rd receipt from P](../openRSI/measurement/clock/AGREEMENT.md), both have the answer and a delivered count confirming the other has enough evidence too. The second pulse comes after group 64.
+
+**Does a returning signal erase the record (OW-03)?** [W’s three adaptive comparisons](../openRSI/measurement/clock/CHOICE.md) recover both pulses and the opening on 64 releases. The raw advances distinguish two pulses from none at fixed opening.
+
+**What sets the boundary entropy response (OW-26)?** At [equal exposure on 1502](../openRSI/switch/GRANT.md), 21 and 36 independently read the depth-3 score from whether their own credit increased. Four larger cuts have zero first variation. The comparison predicts a sign and a held bending test under the stated area and geometry hypotheses. [Local angles and clock rates](../openRSI/switch/RING.md) give a separate test on each of the four bands.
+
+**Can ten clock assignments coexist (OW-27)?** On one full Level 4 sphere [eight loops](../openRSI/switch/THRESHOLD.md) give a sharp lower bound on within-book variation. The closer the assignments come to that bound, the less time remains for 28 recorded causal links.
+
+**Who knows the measurement dates (OW-03)?** On 262 completed releases [one parity per payee](../openRSI/measurement/clock/PARITY.md) identifies the sample. [Five settings](../openRSI/measurement/clock/FIVE.md) give a sharp noise threshold for a supplied matrix description of the earlier sign reports. No intrinsic rate of free phase evolution follows.
+
 **Which payments must the phase model explain (OW-03)?** On 256 marked releases [one gap](../openRSI/measurement/clock/EXPOSURE.md) predicts eight readings on the other payee’s clock. [Two binary selections](../openRSI/measurement/clock/DIAGONAL.md) constrain the transverse axes. Adding [one payment to each report](../openRSI/measurement/clock/PENDING.md) excludes a matrix calibration identifying all equal mixtures. The laboratory selects the comparison. The origin of the frequencies in free evolution remains open.
 
 **How far does the count persist (OW-03)?** [P and H](clock_response/paired/COUNTER.md) distinguish 25 grants by contact 62. A [closed 24-dimensional predictor](clock_response/paired/DIMENSION.md) exact on 0 through 23 has a wrong answer on 24. No clock period per grant has been established.

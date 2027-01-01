@@ -1,0 +1,32 @@
+"""Verify the common source price independently of a fit to the later order."""
+from pathlib import Path
+from runpy import run_path
+
+HERE = Path(__file__).parent / "experiments"
+READERS = (HERE / "source_cone_geometry/free_release/ow26_closure/enclosed_current"
+           / "free_path/source_bearing/nested_echo/ordinary_passage/clock_sweep"
+           / "higher_dose/signed_clock/source_transfer/source_reading/adjacent_response"
+           / "same_flight_prices/work_chart/turnaround/interval_clocks/carried_source"
+           / "exterior_balance/three_readers")
+
+
+def test_shared_price_and_matched_issues():
+    run_path(str(READERS/"transfer.py"))["check"]()
+
+
+def test_radial_contrast_and_return():
+    run_path(str(HERE/"cut_variance/nested_sources/annular_balance/motion_and_light/chords.py"))["check"]()
+
+
+def test_spatial_turn_and_fixed_volume():
+    run_path(str(HERE/"cut_variance/nested_sources/annular_balance/motion_and_light/rings.py"))["check"]()
+
+
+def test_unchanged_path_and_held_ratio():
+    reader = run_path(str(READERS/"loops.py"))
+    reader["proof"](reader["paths"]())
+
+
+def test_independent_speeds_and_clock_ratio():
+    source = HERE/"cut_variance/nested_sources/annular_balance/motion_and_light/two_speeds.py"
+    run_path(str(source))["check"]()

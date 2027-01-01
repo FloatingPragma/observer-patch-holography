@@ -64,7 +64,7 @@ def cycle(bank, target, feeder):
     return dict(target=target,feeder=feeder,purchases=purchases,custody=custody,books=words(bank,start))
 
 
-def measure(cut, label, arm, reverse):
+def measure(cut, label, arm, reverse, observe=None, follow=None):
     u,v=F["CUTS"][label]
     refs=F["REFS"]
     # An unused reservation supports ordinary continuation after removal to custody.
@@ -88,23 +88,29 @@ def measure(cut, label, arm, reverse):
     after = bank.credit+bank.debit
     bank.advance(reverse=reverse)
     suffix=words(bank,after)
+    if follow is not None:
+        follow(bank, label, arm, reverse)
     probes={}
     for owner in (7,52):
         test=reserve(bank,{owner:1})
         start=test.credit+test.debit
         ticket=admit(test,owner,1)
+        if observe is not None:
+            observe(test, label, arm, owner, reverse)
         test.advance(reverse=reverse)
         assert test.settled
         probes[str(owner)]=dict(purchase=ticket,books=words(test,start))
     return dict(intervention=intervention,replacement=replacement,meters=meters,suffix=suffix,probes=probes)
 
 
-def collect():
+def collect(observe=None, *, reporter=None, follow=None):
     lab=L["R"]["LAB"]["F"]
     panel=lab["calibration"]()[0]["panels"]["97"]
     old=lab["BASE"]["load_file"](L["R"]["PURCHASE"]["METER"].parents[1]/"books.json.gz")
     previous=json.loads(gzip.decompress((HERE.parent/"books.json.gz").read_bytes()))
     mesh=A["prepare"](202,seed=1477)
+    if reporter is not None:
+        mesh=replace(mesh, bea=reporter)
     stock=np.zeros_like(mesh.stock)
     stock[list(A["layers"](mesh))]=1
     quiet=A["Settlement"](replace(mesh,stock=stock,mask=np.zeros_like(mesh.mask))).advance()
@@ -129,7 +135,7 @@ def collect():
             arms=(*F["ARMS"],"reference-control") if label=="first12" else F["ARMS"]
             cuts[label]={}
             for arm in arms:
-                sample=measure(carrier,label,arm,reverse)
+                sample=measure(carrier,label,arm,reverse,observe,follow)
                 cuts[label][arm]=sample
                 for meter in sample["meters"]:
                     for name in meter["books"]:
