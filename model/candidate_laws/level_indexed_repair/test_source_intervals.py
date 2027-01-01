@@ -23,3 +23,12 @@ def test_occupied_turns_and_single_grant_returns():
     changed = (132, 332, 346, 67, [(1, 12), (63, 0), (63, 32)])
     assert lab["check"]() == {
         "3,3,0,0,0": ordinary, "4,1,1,0,0": changed, "4,0,1,0,1": ordinary}
+
+
+def test_identically_priced_clocks_at_the_initial_neighbours():
+    from fractions import Fraction
+
+    lab = run_path(str(HERE / "turns/opening/read.py"))
+    assert lab["check"]() == [
+        (-2, 7, Fraction(119, 16)), (2, 8, Fraction(135, 16)),
+        (2, 9, Fraction(151, 16)), (-2, 9, Fraction(151, 16))]

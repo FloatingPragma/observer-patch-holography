@@ -17,9 +17,13 @@ DIGEST = "0c3cae80bc4cf13665b21b3ab75436588bd0d60e45905753875fd49e023cf632"
 def replay(roster, sink, row, control):
     grants = {int(k): v for k, v in row["grants"].items()}
     assert grants == {0: 5+control, 14: 3, 16: 3-control, 18: 5, 48: 3, 52: 3, 54: 3}
+    assert row["opening"]["7"] == row["opening"]["16"] == [1, 0]
+    return settle(roster, sink, row, grants)
+
+
+def settle(roster, sink, row, grants):
     stock = {int(k): a for k, (a, _) in row["opening"].items()}
     index = {int(k): b for k, (_, b) in row["opening"].items()}
-    assert stock[7] == stock[16] == 1 and index[7] == index[16] == 0
     assert all(roster[u][0][index[u]] >= 0 for u in stock)
     for u, n in grants.items():
         stock[u] += n

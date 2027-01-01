@@ -129,3 +129,8 @@ Run `python3 -IB acquire.py` with the native simulator to rebuild the
 [paid records](books.json.gz). These retain twelve operations per
 reader and settlement totals and fingerprints. The [single-grant
 archive](../../books.json.gz) retains the full exposures.
+
+A [test at the initial opening](opening/README.md) rejects the
+fifteen-position clock on a further preparation. It distinguishes
+two nineteen-position clocks with the same prediction cost and
+bounds the ratio of the two measured contacts' transit durations.
