@@ -64,6 +64,8 @@
 
 **Does B forget its previous report?** [One count at P](community/path/tally/README.md) selects two readings with the exact frequencies of independent conditional draws. At the third comparison every displacement repeats the first, including when the schedule restarts on the longer releases.
 
+**What if only two reports matter?** For 32 and 33 the [shortest list on these two buyers](community/sphere/LOCAL.md) has 77,760 positions. [Two complete runs](community/sphere/TWO.md) confirm the joint prediction. Withholding grant order can change which reports belong together even with all local books available.
+
 **How can the readers obtain uniform frequencies?** [Ten sites](community/sphere/TEN.md) suffice for a tour through every last-door pattern on complete Level 0. Nine cannot. The original five preserve a bit that 19 observers can compare.
 
 **Do the response predictions survive an ordinary opening?** [On a complete Level 0 sphere](community/sphere/README.md) nine of 15 pairs have positive covariance where the count prediction is negative. [Four neighbours](community/sphere/ORDER.md) can predict the original reports from two ordered purchases under arbitrary weights.

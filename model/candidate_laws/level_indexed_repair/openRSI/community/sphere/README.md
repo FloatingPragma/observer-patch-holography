@@ -4,6 +4,8 @@
 
 On the ordinary stock-four preparation, observers 32 and 33 report their collector doors together **more often** than the product of their separate frequencies. The proposed rule from their two mean responses predicts **less often**. The sign disagrees on nine of fifteen pairs in this finite experiment, including distinct homes. A [different measurement by four neighbours](ORDER.md#on-one-running-bank) predicts both hidden reports on every tested bank, without assuming a sampling distribution.
 
+**How many of those buyers are needed for two reports?** Preserving the distribution under grants at [just the two exit workers](LOCAL.md) suffices for their collector bits. On [77,760 matched positions](TWO.md) the joint count predicted for 32 and 33 is exactly the observed 23,104. Distinguishing all three doors at both workers requires a stronger test.
+
 **Which preparation gives the predicted covariance?** A [schedule with ten buyers](TEN.md) visits every allowed pattern once. Nine buyers leave a detectable parity unchanged.
 
 ## The prediction being tested
