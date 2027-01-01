@@ -51,6 +51,8 @@ Adding just one bit to the turns, whether the first or second collector outlet w
 
 There is a [sharp prediction](SUPPORTED.md) for the extra bit. If signed turns pass all deletions, a prior grant at 0 increases the second-outlet frequency by at least 1/6 for some leaf buyer. Mixing the three four-opening groups equally gives exactly 1/6 for each leaf. The [separate reader](supported.py) checks this using the same banks.
 
+[Three middle deletions](VARIATION.md) guarantee a difference of at least 1/17 in total variation on one of the three tests of turns with the outlet bit, for every common preparation even if the turns themselves fail deletion.
+
 ## What works for every opening?
 
 With the bare grant, any path report passing deletion at **every** opening is constant for each buyer. For a buyer $j$, prepending any other buyer $i$ must leave the report unchanged at every opening. The three other grants generate all 54 openings from 0000, as checked by traversal. Iterate the equality for these individual maps. This uses only pair comparisons, even though the algebraic argument may compose a map repeatedly.
