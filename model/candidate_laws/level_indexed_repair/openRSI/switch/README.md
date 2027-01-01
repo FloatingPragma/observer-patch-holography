@@ -4,6 +4,10 @@
 
 | Preparation | What the observers can predict | What fails |
 |---|---|---|
+| [Relative reports in a quantum switch](ROUTES.md) | Two tests fix the final channel on calibrated routes. | [Five signed and population readings](ORDER.md) distinguish an ideal switch from every ordered mixture. |
+| [A polygon of light](RING.md) | Two bearings per corner and independent clock rates give the spatial turn under a static spherical interpretation. | A conformal change hides from the angles alone. |
+| [A single clock question at 21 and 36](GRANT.md) | Two grants and a bystander control fix a boundary entropy variation. | Recomputing the entropy after pooling can change the slope of the same originals. |
+| [Ten observers on one complete sphere](THRESHOLD.md) | Eight loops give an exact threshold on variation of local durations. | At the threshold 28 causal advances collapse. |
 | [Common physical predictions](COMMON.md) | O and B predict a finite tidal comparison at C with no shared clock unit. | A rival curvature fits the first reading and fails the held test. This is a calculation on supplied geometries. |
 | [Unpaired registrations](SELECTION.md) | Two reports per copy suffice for an ensemble, with [sharp sensitivity to preparation differences](DRIFT.md). | A single report cannot determine the date distribution. |
 | [Relative motion at 7](RELATIVE.md) | A separation ratio tests two timings. [Four dates](FOUR.md) would recover the constant anisotropic tide from distances alone. | No such free separations have been measured on these histories. |
