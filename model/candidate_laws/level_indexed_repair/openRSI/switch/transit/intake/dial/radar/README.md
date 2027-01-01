@@ -4,6 +4,8 @@
 
 [Preparation](../returns/peer/MENU.md) · [Return comparison](../returns/peer/relay/README.md) · [Pulse records](pulses.json.gz) · [Exact check](check.py) · [Reconstruction](rebuild.py)
 
+[Later payments separate dispatch from waiting](DISPATCH.md) under a clock calibration tested on 3,257 settings.
+
 ## Which pulses?
 
 Use the cut at 18’s credit 57 and the ordinary receiving priorities. Keep every receipt but mark three recurring signals. Each reader numbers its own marked receipts from 1 after the cut.

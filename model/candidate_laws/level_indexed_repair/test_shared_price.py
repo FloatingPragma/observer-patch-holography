@@ -277,3 +277,8 @@ def test_clock_phase_bounds():
 def test_three_pulse_trains():
     path = HERE.parent / "openRSI/switch/transit/intake/dial/radar/check.py"
     run_path(str(path))["check"]()
+
+
+def test_later_dispatches():
+    path = HERE.parent / "openRSI/switch/transit/intake/dial/radar/dispatch.py"
+    run_path(str(path))["check"]()
