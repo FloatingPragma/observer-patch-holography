@@ -13,10 +13,12 @@ F = M["F"]
 PAIRS = ((662829, 663006), (1727653, 1728332))
 
 
-def registered():
+def registered(payee=False):
     base, ids, _ = F["OPT"]["DRIVE"]["mount"](5, 1, "flight", "V-first")
     records = json.loads(decompress((HERE / "shift.json.gz").read_bytes()))
     for (sites, q, g, chart, runs), pair in zip(records, PAIRS, strict=True):
+        if payee:
+            pair = (sites[5], sites[0 if q else 2])
         a, lookup = F["REG"]["register"](base, ids, readers=pair[::-1])
         marks = []
         for date, old in enumerate(runs, g):
@@ -32,10 +34,13 @@ def registered():
 
 
 if __name__ == "__main__":
+    payee = "--payee" in sys.argv
+    if payee:
+        sys.argv.remove("--payee")
     if not __debug__ or sys.argv[1:] not in ([], ["--record"]):
         raise SystemExit("Enable assertions. Optional --record creates a new archive.")
-    raw = json.dumps(list(registered()), separators=(",", ":")).encode()
-    path = HERE / "relay.json.gz"
+    raw = json.dumps(list(registered(payee)), separators=(",", ":")).encode()
+    path = HERE / ("payee.json.gz" if payee else "relay.json.gz")
     if sys.argv[1:]:
         with path.open("xb") as out:
             out.write(compress(raw, mtime=0))

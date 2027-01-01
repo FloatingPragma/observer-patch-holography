@@ -33,3 +33,21 @@ The [count](pooled.py) holds on each of the earlier 256 completed releases and a
 ## Reproduce
 
 Run `python3 -IBS witness.py` for the [independent path replay](witness.py) of [the ordinary books and Y,H marks](shift.json.gz) and [the V,W registration](relay.json.gz). Run `python3 -IBS pooled.py` for the eight-date comparison on the earlier releases. To regenerate and check both archives with NumPy and a C compiler, run `python3 -IB acquire.py` and `python3 -IB register.py`. The [second registration](register.py) checks every door word against the [first run](acquire.py).
+
+## Can one recipient read both payments?
+
+**Yes for the same dated sample. Which dates to use is a separate measurement.** Register U with F and let U count its own successive triples of issues. For each date accepted at F, U can read both payments $U(t-1)$ and $U(j+4)$ from that single book. Both placements have $t=j+2$. No second trial enters either pair. F itself can select and read both from its own issues. Whether the public detector reports them is an instrument choice.
+
+Keep the two placements and single reserved unit above. Add a third release with that unit arriving one group later again. Here are the counts for preparation L, with each accepted date used once. The same table holds on both placements. The command is hidden from the payees in the comparison.
+
+| Unit after F group | $U(g+1),V(g+2)$ | First accepted 7 at index | Counts of 00, 01, 10, 11 |
+|---|---|---|---|
+| $g$ | 11 | $g$ | 0, 1, 1, 6 |
+| $g+1$ | 01 | $g+5$ | 0, 2, 1, 5 |
+| $g+2$ | 00 | $g+4$ | 0, 1, 1, 6 |
+
+On the last two releases **U's entire ordered payment book and all its received F marks agree through settlement**. Only F and V have different payment words. Thus U cannot choose the correct dates from its recorded word and marks alone, even retrospectively. A single yes/no answer from V about its group $g+2$ suffices on this family. In the first two moving rotations V misses one group after U, so U compares its own bit at $j$ to its bit at $j+1$ to recover the agreement. Use the table to locate the first accepted 7. In the middle row reject the earlier transient at $g$. This recovers every accepted index and code for all five preparations on all six books. It is a comparison after pooling records. No live message from V to U is presumed.
+
+The [two-payment calibration](../../../../../../../../../../../../../openRSI/measurement/clock/PENDING.md#when-can-two-raw-payments-restore-a-calibration) sees different joint counts in these rows. Recording the second bit, identifying its trial, and giving a downstream observer access to the result are three separate premises. The calculation here establishes access at F and recovery by comparison for U on the stated command family.
+
+Run `python3 -IBS two_bits.py` for the [joint check](two_bits.py) of all the [registered marks](payee.json.gz), [third releases](third.json.gz) and their causal deliveries. Regenerate with `python3 -IB register.py --payee` and `python3 -IB third.py`. The [third command](third.py) was chosen after testing the two-counter projection.
