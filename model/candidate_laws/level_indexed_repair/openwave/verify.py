@@ -20,6 +20,7 @@ def run():
         digest, filename = entry.split("  ", 1)
         assert sha256((HERE / filename).read_bytes()).hexdigest() == digest, filename
     for script in (
+        "clock_response/check.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/single_source/read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/two_sources/read.py",
