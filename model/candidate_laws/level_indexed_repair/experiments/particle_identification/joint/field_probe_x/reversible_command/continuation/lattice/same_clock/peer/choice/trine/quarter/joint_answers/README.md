@@ -1,5 +1,7 @@
 # Two answers from a single observer's three receipts
 
+[One earlier comparison](balance/README.md) adds four measured phase directions. On the specified preparations the complete range of balanced binary tests can now be calculated.
+
 **2a · A physical limit on the second measurement.** Give a junction a quiet [three-pair source](../README.md). Ask about its reference sign Z and a phase-sensitive sign M. How much of both readings can the junction keep from **one release**, with no new source? On the ten tested pairs of preparations the exact answer is **half the contrast of each separate test**. Even pooling all the exterior readers cannot do better on this panel.
 
 [Predictions](PLAN.md) · [New payment books](books.json.gz) · [Replay](verify.py) · [Proof](LIMIT.md) · [What changes with errors](ERRORS.md)
