@@ -121,3 +121,47 @@ distinct measurement of elapsed time is needed to choose a clock.
 Run `python -IBS memory.py` here. These tests concern a clock assigned
 to local operations. They establish neither absolute transit times
 nor the energy of a freely propagating mode.
+
+## What W can time after comparing its book with N
+
+Keep the original longer tour, before any intervention. On each mounting
+W (32670721) has two receipt gaps with **the same 236 codes through
+the opening receipt and the same two codes 05 through the closing one**.
+The next older code differs. This pair was found by searching the books.
+What can W learn by asking N to identify the corresponding tickets?
+
+For each endpoint, the left bound is the N issue paying W. The right
+bound is the N receipt of a later issue by W. In the table N and W
+indices are lifetime receipt counts. The added numbers count N’s
+issues since that receipt, in the proposed unit. Each bound is strict.
+
+| W endpoint | After | Before |
+|---|---|---|
+| 26275 | N30323 + 1 | N30324 |
+| 26276 | N30324 + 3 | N30325 |
+| 26647 | N30756 + 7 | N30757 |
+| 26648 | N30759 + 1 | N30760 |
+
+For the first pair the N to W payments are numbers 26274 and 26275
+in the retained tour. The W to N payments are 11763 and 11764.
+For the second pair they are 26646 and 26647, then 11923 and 11924
+respectively. The checker matches directions and ordinals on both
+signed books. It never uses the controller’s ordering to date an issue.
+
+With N’s assigned receipt period p, subtraction gives
+
+    3 < W26276 − W26275 < 2p − 1
+    2p + 1 < W26648 − W26647 < 4p − 7.
+
+For p = 8 these are (3,15) and (17,25). Even equal receipt spacing at N
+alone puts the gaps on opposite sides of two N periods, by order.
+Thus no W clock assigning each step from the current and at most 236
+previous operation codes works with that N calibration. The bounds
+allow arbitrary positive delivery delays. Their disjointness uses
+neither an origin at W nor a shared constant rate there.
+
+This is a lower bound on the history required by that W reader.
+It leaves dependence on earlier records, a retained internal counter,
+a local measurement of waiting, or unequal spacing of N’s individual
+receipts within the fourteen-receipt intervals. The two decay comparisons
+at the interval boundaries alone cannot choose between them.

@@ -87,6 +87,43 @@ def tour(name, length, word):
     assert delta == Counter(bytes(map(int, s)) for s in ("0120120", "1201201", "2012012"))
 
 
+def neighbour(row):
+    """Read four W endpoints from W’s own words, then enclose them from N."""
+    n, w = 33358336, 32670721
+    assert row["offsets"][str(n)] == [2, 1] and row["offsets"][str(w)] == [3, 1]
+    words = {x: bytes.fromhex(row["words"][str(x)]) for x in (n, w)}
+    # W's next two operations, and the 236 preceding codes at their start.
+    short, long = 61560, 62412
+    book = words[w]
+    assert book[short-236:short+2] == book[long-236:long+2]
+    assert book[short:short+2] == bytes((0, 5))
+    assert book[short-237] != book[long-237]
+
+    # Pair the two physical doors by directed ordinal from the start of
+    # the registered tour. Operation positions are one-based in these words.
+    positions = {}
+    for x, word in words.items():
+        for op in (2, 3) if x == n else (0, 5):
+            positions[x, op] = [i for i, value in enumerate(word, 1) if value == op]
+    assert len(positions[n, 2]) == len(positions[w, 5])
+    assert len(positions[w, 0]) == len(positions[n, 3])
+    dates = coefficients(words[n])
+    for start, receipt, issue, k, c0, c1, c2, c3 in (
+        (short, 26275, 11763, 26274, 30323, 30324, 30324, 30325),
+        (long, 26647, 11923, 26646, 30756, 30757, 30759, 30760),
+    ):
+        assert 1 + book[:start].count(5) == receipt
+        assert positions[w, 5][k-1:k+1] == [start, start+2]
+        first, second = positions[w, 0][issue-1:issue+1]
+        assert first == start+1 and second > start+2
+        out1, out2 = positions[n, 2][k-1:k+1]
+        back1, back2 = positions[n, 3][issue-1:issue+1]
+        assert dates[out1] == (1, c0-2, 1 if start == short else 7)
+        assert dates[back1] == (1, c1-2, 0)
+        assert dates[out2] == (1, c2-2, 3 if start == short else 1)
+        assert dates[back2] == (1, c3-2, 0)
+
+
 def constraints(books, sources):
     """Project every paid path ending on the pair to its affine inequality."""
     _, sent = LAB["LEDGER"](books)
@@ -122,6 +159,8 @@ def check():
         data = read(NBOOK / (name + ".json.gz"), digest)
         for mounting in ("5/1", "6/-1"):
             tour(name, length, bytes.fromhex(data[mounting]["words"]["33358336"]))
+            if name == "later":
+                neighbour(data[mounting])
 
     rotation = read(NBOOK / "rotation.json.gz",
                     "13700657fad8de85bb30dd58e2d670df08b5be4bffbde4b746c906c5b2ec40eb")
