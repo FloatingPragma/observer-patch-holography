@@ -59,7 +59,7 @@ def opening(a, ids, sites, key, run, reverse, t, words, balance):
     return b
 
 
-def trials(b, ids, sites, roster):
+def trials(b, ids, sites, roster, cases, test):
     cp = APP["DEVICE"]["clone"](b, ids, space=500, roster=roster)
     cp.front = np.pad(cp.front, ((0, 0), (0, 500)))
     lab = LAB(cp, ids)
@@ -85,9 +85,9 @@ def trials(b, ids, sites, roster):
         return restore
 
     reset = save()
-    for params in READ["TRIALS"]:
+    for params in cases:
         reset()
-        yield trial(lab, ids, sites, save, *params)
+        yield test(lab, ids, sites, save, *params)
 
 
 def trial(lab, ids, sites, save, da, db, length):
@@ -129,7 +129,7 @@ def trial(lab, ids, sites, save, da, db, length):
     return [before, bill, purchase, lab.pages(at)]
 
 
-def acquire():
+def acquire(cases=READ["TRIALS"], test=trial):
     panels = READ["load"](TURN / "books.json.gz", READ["ORIGINAL"])
     base, ids, _ = F["OPT"]["DRIVE"]["mount"](5, 1, "flight", "V-first")
     for panel in panels:
@@ -143,7 +143,7 @@ def acquire():
 
             def arm(reverse):
                 at = opening(a, lookup, sites, key, run, reverse, *match)
-                return list(trials(at, lookup, sites, sorted(roster)))
+                return list(trials(at, lookup, sites, sorted(roster), cases, test))
 
             data = arm(False)
             assert data == arm(True)

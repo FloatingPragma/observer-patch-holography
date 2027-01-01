@@ -22,6 +22,7 @@ def run():
     for script in (
         "clock_response/check.py",
         "clock_response/pause/read.py",
+        "clock_response/pause/repeat/check.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/single_source/read.py",
         "../experiments/particle_identification/energy/rest_pair/outlet_calibration/reciprocal_bonds/two_sources/read.py",

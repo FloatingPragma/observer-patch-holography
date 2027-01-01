@@ -1,5 +1,7 @@
 # Which OpenWave readings does Level Indexed Repair explain?
 
+**Two readings of one prepared response (OW-02, OW-03).** P can [read and restore the response](clock_response/pause/repeat/README.md) with at most six grants to S or X. A fixed probe needs eight. The second reading changes in every seven-grant control. H funds the markers separately. This is a price of interrogation on the mounted apparatus.
+
 **A powered reader during a pause (OW-02, OW-03).** On [32 bounded Level 202 histories](clock_response/pause/README.md) the branch at its last identified reply has no work left for P's purchase. P distinguishes eight prepared responses with an independent probe. Their answers stay fixed over zero to eight receipts from H. This measures retained distinctions. The reading gives neither an undriven frequency nor rest energy.
 
 **What sustains the eight-payment response (OW-03).** On [170 bounded Level 202 releases](clock_response/README.md) S and X have spent their spare units at each identified return. Further deposits predict all 18,148 subsequent S receipts at P. Six changes of answer [exclude one proposed energy and period assignment](clock_response/ENERGY.md) for a closed predictor even with unequal spacing. The observed pair is driven. An undriven material phase and its independent energy calibration remain open.

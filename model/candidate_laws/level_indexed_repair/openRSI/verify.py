@@ -36,6 +36,7 @@ def main():
     run("clock/test_clock.py")
     run("../openwave/clock_response/check.py")
     run("../openwave/clock_response/pause/read.py")
+    run("../openwave/clock_response/pause/repeat/check.py")
 
 
 if __name__ == "__main__":

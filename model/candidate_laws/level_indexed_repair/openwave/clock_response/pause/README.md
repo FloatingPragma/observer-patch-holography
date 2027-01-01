@@ -44,6 +44,10 @@ The table follows by advancing the recorded doors once per payment. After prepar
 
 This rules out further spendable work at that cut on the tested purchase boundary. It also separates retained, readable phase from a reset to one response during silence. A phase invisible to this probe or completing whole cycles between markers still fits. The supplied payments, placements, clock and permissions do not identify a freely moving or resting particle, a proper duration, an action unit or a rest energy. The self-starting rest-frequency question remains open.
 
+## Can P read it twice?
+
+On [new copies](repeat/README.md), P identifies the response and recovers it for a second reading with six grants in the worst case by using the replies to select the next grant. A fixed sequence needs eight. The grants, H markers and controller are supplied.
+
 ## Replay
 
 Run `python3 -IBS read.py` here with Python 3.10 or later. The [reader](read.py) matches the original ordinals, reconstructs all follow-up payment pages from the chart and verifies the price and phase tests. The [new books](books.json.gz) contain 2,592 interventions, each with a separate purchase. Run `python3 -IBu acquire.py` with Python 3.10 or later, NumPy and a C11 compiler available as `cc` in the [native environment](../../../experiments/particle_identification/joint/field_probe_x/reversible_command/continuation/lattice/same_clock/peer/two_returns/README.md#replay) for both frontier orders through the cut and the specified mounted order thereafter. The selected sites and cut are retrospective. The subsequent interventions are new.
