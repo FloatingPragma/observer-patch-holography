@@ -1,0 +1,7 @@
+## Can 3 identify the same clicks?
+
+**2a and 2b · Original 1486 opening only.** On each receipt from 8, observer 3 checks its preceding completed intake and the issues it funded. Score one if that intake contained just a receipt from 10 and the ensuing issue went to 8. Ignore empty services, which neither observer must count. Observer 8 scores its own detector and tags each issue to 3 with that bit when comparing records. Every click of 8 includes such an issue. Match the payments by directed ordinal. No one reads the other’s book to score the bit.
+
+The [proof](peer.py) visits all 92 reachable cases starting from the unmodified opening. Keep the six door positions and three pending counts from the [counting argument](../README.md), plus whether 3’s pending intake consists only of 10 and whether its last completed service qualifies. Try both grant decisions each time. The two bits agree on every matched payment from the first mark while 19 can pay every visit. Change to opening 1 and grant at marks 3 and 5 only. At mark 6 observer 3 scores one and 8 scores zero.
+
+Run `python3 -IBS peer.py`. Replaying the original 160 lists at this opening with both priorities reproduces the archived seven-book digests. Across both priorities 560,870 shared payments give 11,426 clicks with no discrepancy. Only 8’s book was stored in full. These are two local readings of the same events. They do not give 3 the number of intervening sponsor receipts or an independent physical time scale.

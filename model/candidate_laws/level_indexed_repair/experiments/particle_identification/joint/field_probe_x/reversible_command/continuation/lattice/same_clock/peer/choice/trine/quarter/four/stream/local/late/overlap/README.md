@@ -59,3 +59,5 @@ From [a short prefix at 0](prefix.json.gz) we [froze](forecast.json) the full su
 The first 26,311 complete groups repeat with those periods. The counts are coprime to their periods, excluding shorter repeats. Compare the sender's own receipt numbers on matched payments from 0 one period apart. **One startup exception** occurs on 3's first interval under ordinary priority, 2,582 rather than 2,583. Every later matched interval has the stated length. The net units are issues from 0 less receipts back. Independently, the stations report 14,506 and 15,952 payments to collection over the whole baseline purchase on the two branches. These are predicted work counts. Their identification with physical energy remains open.
 
 [Acquisition and forecast](held.py) · [Books including the pilot](held.json.gz) · [Why 0 can infer these answers, and what it cannot infer from isolated payments](READOUT.md)
+
+[The price of a pulse](bids/README.md) compares three paid jobs at each sender against the two rates heard at 0.

@@ -51,3 +51,5 @@ If the apparatus could prevent all intermediate registrations, let $R_j$ be the 
 Keep the measured one-command value $R_1=3/8$. Testing the matrix on four ones gives $4+6k_1+4k_2+2k_3\ge0$. Hence **one of $R_2,R_3$ must reach at least $95/216$**. If $R_2$ still equals $43/128$, testing $(1,x,x,1)$ at $x=-(k_1+k_2)/(1+k_1)$ gives $k_3\ge(k_1+k_2)^2/(1+k_1)-1$. Now $R_3\ge27937/38912$, over 71%. Repeated sharp registration with fresh tickets predicts $683/2048$, just over 33%. This is a prospective physical test. Erasing a notebook line cannot implement it.
 
 Run `python3 -IBS paired_generator.py` here. The reader decodes N's signed book on both placements with the original calibration.
+
+[A paid middle inquiry](blind/README.md) reveals a distinction absent from the ten books when the inquiry is left out. Its extra receipts and altered schedule limit what it establishes about these clock laws.
