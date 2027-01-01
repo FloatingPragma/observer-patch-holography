@@ -6,6 +6,8 @@
 
 [Replay the prediction and later reading](https://ldc.floatingpragma.ai/?view=openwave&experiment=positive-transfer)
 
+[Follow-up with fresh grants at 23](list/README.md) tests what changes when payments break the repetition.
+
 ## A forecast on later receipts
 
 Use the two bounded Level 202 settings at seed 1486 without opening overrides. Give them equal weight. On 8’s intake clock let $D$ be left receipts minus right receipts. Sum two consecutive readings, $Y_t=D_t+D_{t+1}$, and advance six intakes per sample. Average $Y_tY_{t+6j}$ over every starting mark in one repeat of each setting to obtain $C_j$. The mean is zero. The starting points are equally weighted by design.
